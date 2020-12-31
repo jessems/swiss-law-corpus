@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi COVID-19)"
 lang: "fr"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20201219/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20201219-fr-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale <br>sur les bases légales des ordonnances du Conseil fédéral v
 
 (Loi COVID-19)
 
-du 25 septembre 2020 (Etat le 19 décembre 2020)
+du 25 septembre 2020 (Etat le 1<sup>er</sup> janvier 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -206,22 +206,24 @@ La Confédération soutient par des contributions à fonds perdu d’un montant 
 
 <sup>4</sup> Pour chaque match, elles représentent au maximum deux tiers de la recette moyenne de billetterie que le club a réalisée lors des matches du championnat national pour la saison 2018/2019. Les recettes effectives des ventes de billets à partir du 29 octobre 2020 sont déduites du montant.
 
-<sup>5</sup> Si un club au sens de l’al. 1, let. b, a droit à des contributions en vertu du présent article et à des prestations en espèces au titre de l’aide financière que la Confédération octroie à Swiss Olympic pour stabiliser le système sportif, il ne peut faire valoir qu’une des deux contributions.
+<sup>5</sup> ...[^30]
 
 <sup>6</sup>
 
 L’octroi des contributions est soumis aux conditions suivantes:
 
 - a. pendant une période de cinq ans après l’octroi des contributions, le club ne peut pas distribuer de dividendes ou de tantièmes, ni rembourser d’apports en capital;
-- b. au moment du versement des contributions, le club doit ramener au montant maximal du gain assuré dans l’assurance-accidents obligatoire ou réduire de 20 % au moins le revenu moyen, y compris les primes, bonus et autres avantages financiers liés aux revenus qui dépassent ce montant maximal. Les revenus des employés durant la saison 2018/2019 sont déterminants pour calculer le revenu moyen. Le Conseil fédéral peut, sur demande, tenir compte aussi des revenus des employés à la date du 13 mars 2020. Les réductions salariales déjà opérées dans le cadre des mesures prises par la Confédération en raison de l’épidémie de COVID-19 sont prises en compte. Le Conseil fédéral peut prévoir des exceptions pour les clubs dont la masse salariale globale est bien inférieure à la moyenne de la ligue;
-- c. le revenu moyen visé à la let. b ne peut augmenter d’un montant supérieur à celui de la hausse de l’indice suisse des prix à la consommation pendant les cinq ans qui suivent l’octroi des contributions; le Conseil fédéral peut prévoir des exceptions pour les clubs qui passent dans une ligue supérieure;
+- b. au moment du versement des contributions, le club doit ramener au montant maximal du gain assuré dans l’assurance-accidents obligatoire ou réduire de 20 % au moins le revenu moyen, y compris les primes, bonus et autres avantages financiers liés aux revenus qui dépassent ce montant maximal. Les revenus des employés durant la saison 2018/2019 sont déterminants pour calculer le revenu moyen. Le Conseil fédéral peut, sur demande, tenir compte aussi des revenus des employés à la date du 13 mars 2020. Les réductions salariales déjà opérées dans le cadre des mesures prises par la Confédération en raison de l’épidémie de COVID-19 sont prises en compte. Le Conseil fédéral peut prévoir des exceptions pour les clubs dont la masse salariale globale est bien inférieure à la moyenne de la ligue. Si le club ne baisse pas les salaires ou ne les baisse pas dans la mesure requise, il perçoit une contribution dont le montant s’élève au plus à 50 % de la perte de recette de billetterie visée à l’al. 4;[^31]
+- c.[^32] la masse salariale globale de tous les collaborateurs et de tous les joueurs ne peut augmenter d’un montant supérieur à celui de la hausse de l’indice suisse des prix à la consommation pendant les cinq ans qui suivent l’octroi des contributions; la masse salariale versée durant la saison 2019/2020 est déterminante; le Conseil fédéral peut prévoir des exceptions pour les clubs qui passent dans une ligue supérieure;
 - d. pendant cinq ans au moins, les clubs poursuivent leur travail d’encouragement de la relève et de la promotion des femmes au moins dans la même mesure que durant la saison 2018/2019.
 
-<sup>7</sup> Les clubs font chaque année rapport à la Confédération sur le respect des conditions mentionnées à l’al. 6. Le Conseil fédéral fixe les modalités du rapport et de sa publication.
+<sup>7</sup> Les clubs font chaque année rapport à la Confédération sur le respect des conditions mentionnées à l’al. 6. Le Conseil fédéral fixe les modalités du rapport et de sa publication. Il peut édicter des dispositions visant à prévenir les abus.[^33]
 
-<sup>8</sup> Si les conditions mentionnées à l’al. 6 ou l’obligation visée à l’al. 7, 1<sup>re</sup> phrase, ne sont pas respectées, la restitution des contributions est régie par la loi fédérale du 5 octobre 1990 sur les subventions[^30].
+<sup>8</sup> Si les conditions mentionnées à l’al. 6 ou l’obligation visée à l’al. 7, 1<sup>re</sup> phrase, ne sont pas respectées, la restitution des contributions est régie par la loi fédérale du 5 octobre 1990 sur les subventions[^34].
 
-###### Art. 13[^31] Mesures dans le domaine du sport: prêts aux clubs de sports d’équipe professionnels et semi-professionnels
+<sup>9</sup> Les demandes concernant des matches qui se sont tenus entre le 29 octobre 2020 et le 31 décembre 2020 peuvent être déposées jusqu’au 30 avril 2021.[^35]
+
+###### Art. 13[^36] Mesures dans le domaine du sport: prêts aux clubs de sports d’équipe professionnels et semi-professionnels
 
 <sup>1</sup> La Confédération peut soutenir les clubs visés à l’art. 12*b*, al. 1, qui sont en principe solvables, mais qui font face à un manque de liquidités même après l’octroi des contributions visées à l’art. 12*b*, au moyen de prêts sans intérêts d’un montant total de 235 millions de francs au maximum. Les prêts doivent être remboursés dans un délai de dix ans au plus. Les bénéficiaires des prêts fournissent des garanties reconnues par la Confédération à hauteur de 25 % au moins.
 
@@ -235,7 +237,7 @@ L’octroi des contributions est soumis aux conditions suivantes:
 
 Le Conseil fédéral prend les mesures suivantes dans le domaine des médias:
 
-- a. la Confédération prend entièrement en charge les coûts de la distribution régulière par La Poste Suisse des quotidiens et hebdomadaires en abonnement de la presse locale et régionale (art. 16, al. 4, let. a, de la loi du 17 décembre 2010 sur la poste[^32]) aux tarifs en vigueur le 1<sup>er</sup> juin 2020;
+- a. la Confédération prend entièrement en charge les coûts de la distribution régulière par La Poste Suisse des quotidiens et hebdomadaires en abonnement de la presse locale et régionale (art. 16, al. 4, let. a, de la loi du 17 décembre 2010 sur la poste[^37]) aux tarifs en vigueur le 1<sup>er</sup> juin 2020;
 - b. elle participe aux coûts pour la distribution régulière par La Poste Suisse des quotidiens et hebdomadaires en abonnement de la presse suprarégionale et nationale à hauteur de 27 centimes par exemplaire;
 - c. les coûts d’abonnement des services de base textes de l’agence de presse Keystone-ATS, s’agissant des droits d’utilisation pour les médias électroniques, sont financés aux tarifs en vigueur le 1<sup>er</sup> juin 2020 au moyen du produit non utilisé de la redevance de radio-télévision; un plafond de 10 millions de francs doit être respecté.
 
@@ -249,9 +251,9 @@ Le Conseil fédéral prend les mesures suivantes dans le domaine des médias:
 
 ###### Art. 15 Mesures en cas de perte de gain
 
-<sup>1</sup> Le Conseil fédéral peut prévoir le versement d’allocations pour perte de gain aux personnes qui doivent interrompre ou limiter de manière significative leur activité lucrative à cause de mesures prises pour surmonter l’épidémie de COVID-19. Seules les personnes frappées par une perte de gain ou de salaire et qui, dans leur entreprise, ont subi une perte de chiffre d’affaires d’au moins 40 % par rapport au chiffre d’affaires moyen des années 2015 à 2019 sont considérées comme ayant dû limiter de manière significative leur activité lucrative.[^33]
+<sup>1</sup> Le Conseil fédéral peut prévoir le versement d’allocations pour perte de gain aux personnes qui doivent interrompre ou limiter de manière significative leur activité lucrative à cause de mesures prises pour surmonter l’épidémie de COVID-19. Seules les personnes frappées par une perte de gain ou de salaire et qui, dans leur entreprise, ont subi une perte de chiffre d’affaires d’au moins 40 % par rapport au chiffre d’affaires moyen des années 2015 à 2019 sont considérées comme ayant dû limiter de manière significative leur activité lucrative.[^38]
 
-<sup>2</sup> Ont également droit à l’allocation notamment les personnes qui exercent une activité lucrative indépendante au sens de l’art. 12 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^34] et les personnes qui occupent une position assimilable à celle d’un employeur.
+<sup>2</sup> Ont également droit à l’allocation notamment les personnes qui exercent une activité lucrative indépendante au sens de l’art. 12 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^39] et les personnes qui occupent une position assimilable à celle d’un employeur.
 
 <sup>3</sup>
 
@@ -273,19 +275,19 @@ Le Conseil fédéral peut prévoir que, pour surmonter des manques de liquidité
 
 ###### Art. 17 Mesures dans le domaine de l’assurance-chômage
 
-Le Conseil fédéral peut édicter des dispositions dérogeant à la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^35] sur:
+Le Conseil fédéral peut édicter des dispositions dérogeant à la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^40] sur:
 
 - a. le droit à l’indemnité et le versement de l’indemnité en cas de réduction de l’horaire de travail pour les formateurs qui s’occupent d’apprentis;
-- b.[^36] la non-prise en compte des périodes de décompte durant lesquelles la perte de travail a été supérieure à 85 % de l’horaire normal de l’entreprise (art. 35, al. 1<sup>bis</sup>, LACI), à partir du 1<sup>er</sup> mars 2020;
+- b.[^41] la non-prise en compte des périodes de décompte durant lesquelles la perte de travail a été supérieure à 85 % de l’horaire normal de l’entreprise (art. 35, al. 1<sup>bis</sup>, LACI), à partir du 1<sup>er</sup> mars 2020;
 - c. la prolongation des délais-cadres applicables à la période d’indemnisation et à la période de cotisation des assurés qui ont eu droit à 120 indemnités journalières au plus entre le 1<sup>er</sup> mars et le 31 août 2020;
 - d. le déroulement de la procédure de préavis et d’indemnisation de la réduction de l’horaire de travail ainsi que sur la forme du versement de l’indemnité;
 - e. le droit à l’indemnité et le versement de l’indemnité en cas de réduction de l’horaire de travail pour les travailleurs sur appel qui ont un contrat de travail à durée indéterminée;
-- f. [^37] le droit à l’indemnité et le versement de l’indemnité en cas de réduction de l’horaire de travail pour les personnes visées à l’art. 33, al. 1, let. e, LACI;
-- g.[^38] le délai d’attente visé à l’art. 32, al. 2, LACI.
+- f. [^42] le droit à l’indemnité et le versement de l’indemnité en cas de réduction de l’horaire de travail pour les personnes visées à l’art. 33, al. 1, let. e, LACI;
+- g.[^43] le délai d’attente visé à l’art. 32, al. 2, LACI.
 
-###### Art. 17a[^39] Calcul de l’indemnité en cas de réduction de l’horaire de travail pour les revenus modestes
+###### Art. 17a[^44] Calcul de l’indemnité en cas de réduction de l’horaire de travail pour les revenus modestes
 
-En dérogation à la LACI[^40], l’indemnité en cas de réduction de l’horaire de travail se calcule comme suit:
+En dérogation à la LACI[^45], l’indemnité en cas de réduction de l’horaire de travail se calcule comme suit:
 
 - a.
   en cas d’occupation à plein temps:
@@ -294,9 +296,13 @@ En dérogation à la LACI[^40], l’indemnité en cas de réduction de l’horai
   - 3. pour un revenu mensuel à partir de 4340 francs, l’art. 34, al. 1, LACI est applicable sans changement;
 - b. en cas d’occupation à temps partiel, le revenu et le montant minimum de l’indemnité en cas de réduction de l’horaire de travail, en vertu de la let. a, sont calculés proportionnellement au taux d’occupation.
 
-###### Art. 17b[^41] Préavis, durée et octroi rétroactif de la réduction de l’horaire de travail
+###### Art. 17b[^46] Préavis, durée et octroi rétroactif de la réduction de l’horaire de travail
 
-En dérogation à l’art. 36, al. 1, LACI[^42], aucun délai de préavis ne doit être observé pour la réduction de l’horaire de travail. Le préavis doit être renouvelé lorsque la réduction de l’horaire de travail dure plus de six mois. À partir du 1<sup>er</sup> juillet 2021, une réduction de l’horaire de travail pour une durée de plus de trois mois ne peut être autorisée que jusqu’au 31 décembre 2021 au plus tard. Toute modification rétroactive d’un préavis existant doit faire l’objet d’une demande auprès de l’autorité cantonale jusqu’au 30 avril 2021 au plus tard.
+<sup>1</sup> En dérogation à l’art. 36, al. 1, LACI[^47], aucun délai de préavis ne doit être observé pour la réduction de l’horaire de travail. Le préavis doit être renouvelé lorsque la réduction de l’horaire de travail dure plus de six mois. À partir du 1<sup>er</sup> juillet 2021, une réduction de l’horaire de travail pour une durée de plus de trois mois ne peut être autorisée que jusqu’au 31 décembre 2021 au plus tard. Toute modification rétroactive d’un préavis existant doit faire l’objet d’une demande auprès de l’autorité cantonale jusqu’au 30 avril 2021 au plus tard.
+
+<sup>2</sup> ...
+
+<sup>3</sup> ...
 
 ###### Art. 18 Dispositions pénales
 
@@ -310,7 +316,7 @@ Le Conseil fédéral règle l’exécution des mesures prévues par la présente
 
 ###### Art. 20 Modification d’un autre acte
 
-...[^43]
+...[^48]
 
 ###### Art. 21 Référendum, entrée en vigueur et durée de validité
 
@@ -324,13 +330,13 @@ Le Conseil fédéral règle l’exécution des mesures prévues par la présente
 
 <sup>5</sup> L’art. 15 a effet jusqu’au 30 juin 2021.
 
-<sup>6</sup> La durée de validité de l’art. 1 mentionnée à l’al. 4 est prolongée jusqu’au 31 décembre 2031.[^44]
+<sup>6</sup> La durée de validité de l’art. 1 mentionnée à l’al. 4 est prolongée jusqu’au 31 décembre 2031.[^49]
 
-<sup>7</sup> La durée de validité de l’art. 17, let. a et c, mentionnée à l’al. 4 est prolongée jusqu’au 31 décembre 2023.[^45]
+<sup>7</sup> La durée de validité de l’art. 17, let. a et c, mentionnée à l’al. 4 est prolongée jusqu’au 31 décembre 2023.[^50]
 
-<sup>8</sup> La durée de validité de l’art. 9, let. c, est prolongée jusqu’au 31 décembre 2031.[^46]
+<sup>8</sup> La durée de validité de l’art. 9, let. c, est prolongée jusqu’au 31 décembre 2031.[^51]
 
-<sup>9</sup> En dérogation à l’al. 2, l’art. 17, let. e, entre en vigueur rétroactivement au 1<sup>er</sup> septembre 2020 et a effet jusqu’au 31 décembre 2021.[^47]
+<sup>9</sup> En dérogation à l’al. 2, l’art. 17, let. e, entre en vigueur rétroactivement au 1<sup>er</sup> septembre 2020 et a effet jusqu’au 31 décembre 2021.[^52]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
@@ -344,7 +350,7 @@ Le Conseil fédéral règle l’exécution des mesures prévues par la présente
 [^10]: RS 220
 [^11]: RS 281.1
 [^12]: RS 220
-[^13]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 1er nov. 2020 au 31 déc. 2021 (RO 2021 153; FF 2021 285).
+[^13]: Nouvelle teneur selon la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 1er nov. 2020 au 31 déc. 2021 (RO 2021 153; FF 2021 285).
 [^14]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
 [^15]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
 [^16]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
@@ -361,21 +367,26 @@ Le Conseil fédéral règle l’exécution des mesures prévues par la présente
 [^27]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2031 (RO 2020 5821; FF 2020 8505).
 [^28]: RS 831.10
 [^29]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
-[^30]: RS 616.1
-[^31]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
-[^32]: RS 783.0
-[^33]: Nouvelle teneur de la phrase selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
-[^34]: RS 830.1
-[^35]: RS 837.0
-[^36]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er sept. 2020 au 31 déc. 2023 (RO 2020 5821; FF 2020 8505).
-[^37]: Introduite par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
-[^38]: Introduite par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er sept. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
-[^39]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er déc. 2020 au 30 juin 2021 (RO 2020 5821; 2021 153; FF 2020 8505; 2021 285).
+[^30]: Abrogé par le ch. 1 de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), avec effet du 1er janv. au 31 déc. 2021 (RO 2021 153; FF 2021 285).
+[^31]: Sixième phrase introduite par le ch. 1 de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 1er janv. au 31 déc. 2021 (RO 2021 153; FF 2021 285).
+[^32]: Nouvelle teneur selon le ch. 1 de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 1er janv. au 31 déc. 2021 (RO 2021 153; FF 2021 285).
+[^33]: Phrase introduite par le ch. 1 de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 1er janv. au 31 déc. 2021 (RO 2021 153; FF 2021 285).
+[^34]: RS 616.1
+[^35]: Introduit par le ch. 1 de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 1er janv. au 31 déc. 2021 (RO 2021 153; FF 2021 285).
+[^36]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^37]: RS 783.0
+[^38]: Nouvelle teneur de la phrase selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^39]: RS 830.1
 [^40]: RS 837.0
-[^41]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 1er sept. 2020 au 31 déc. 2021, al. 2 et 3 en vigueur du 20 mars 2021 au 31 déc. 2021 (RO 2021 153; FF 2021 285).
-[^42]: RS 837.0
-[^43]: La mod. peut-être consultée au RO 2020 3835.
-[^44]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
-[^45]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
-[^46]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
-[^47]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^41]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er sept. 2020 au 31 déc. 2023 (RO 2020 5821; FF 2020 8505).
+[^42]: Introduite par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^43]: Introduite par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er sept. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^44]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er déc. 2020 au 31 mars 2021 (RO 2020 5821; FF 2020 8505).
+[^45]: RS 837.0
+[^46]: Introduit par le ch. 1 de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 1er sept. 2020 au 31 déc. 2021, sous réserve des al. 2 et 3, en vigueur du 20 mars au 31 déc. 2021 (RO 2021 153; FF 2021 285).
+[^47]: RS 837.0
+[^48]: La mod. peut-être consultée au RO 2020 3835.
+[^49]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^50]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^51]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^52]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).

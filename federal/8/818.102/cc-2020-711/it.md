@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Legge federale del 25 settembre 2020 sulle basi legali delle ordinanze del Consiglio federale volte a far fronte all'epidemia di COVID-19 (Legge COVID-19)"
 lang: "it"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20201219/it/xml/fedlex-data-admin-ch-eli-cc-2020-711-20201219-it-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sulle basi legali delle ordinanze del Consiglio federale <br>v
 
 (Legge COVID-19)
 
-del 25 settembre 2020 (Stato 19 dicembre 2020)
+del 25 settembre 2020 (Stato 1° gennaio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -207,22 +207,24 @@ La Confederazione sostiene mediante contributi a fondo perso per un importo mass
 
 <sup>4</sup> Tali contributi ammontano, per ciascuna partita, al massimo a due terzi delle entrate medie realizzate dalla biglietteria per le partite del club nel campionato nazionale della stagione 2018/2019. Da tale importo sono dedotte le entrate effettive generate dall’eventuale vendita di biglietti a partire dal 29 ottobre 2020.
 
-<sup>5</sup> Se un club secondo il capoverso 1 lettera b ha diritto sia a contributi in virtù del presente articolo sia a prestazioni in denaro previste dal pacchetto di aiuti che la Confederazione ha concesso a Swiss Olympic per la stabilizzazione del settore dello sport, può far valere soltanto uno di tali diritti.
+<sup>5</sup> ...[^31]
 
 <sup>6</sup>
 
 I contributi sono concessi alle condizioni seguenti:
 
 - a. per un periodo di cinque anni dalla ricezione dei contributi, il club non può distribuire dividendi o tantièmes e non può restituire gli apporti di capitale;
-- b. al momento del versamento dei contributi, il club deve ridurre all’importo massimo del guadagno assicurato nell’assicurazione obbligatoria contro gli infortuni, o almeno nella misura del 20 per cento, il reddito medio, comprensivo di tutti i premi, dei bonus e degli altri vantaggi pecuniari legati al reddito, che supera tale importo massimo. Per stabilire il reddito medio sono determinanti i redditi dei dipendenti nella stagione 2018/2019. Su richiesta, il Consiglio federale può tenere conto anche dei redditi dei dipendenti al 13 marzo 2020. Le riduzioni salariali già effettuate nell’ambito dei provvedimenti adottati dalla Confederazione a seguito dell’epidemia di COVID-19 sono prese in considerazione. Il Consiglio federale può prevedere eccezioni a favore dei club la cui massa salariale è considerevolmente inferiore alla media della lega;
-- c. per cinque anni a decorrere dalla ricezione dei contributi, il reddito medio di cui alla lettera b può aumentare al massimo in misura equivalente all’aumento dell’indice nazionale dei prezzi al consumo. Il Consiglio federale può prevedere eccezioni per i club promossi in una lega superiore;
+- b. al momento del versamento dei contributi, il club deve ridurre all’importo massimo del guadagno assicurato nell’assicurazione obbligatoria contro gli infortuni, o almeno nella misura del 20 per cento, il reddito medio, comprensivo di tutti i premi, dei bonus e degli altri vantaggi pecuniari legati al reddito, che supera tale importo massimo. Per stabilire il reddito medio sono determinanti i redditi dei dipendenti nella stagione 2018/2019. Su richiesta, il Consiglio federale può tenere conto anche dei redditi dei dipendenti al 13 marzo 2020. Le riduzioni salariali già effettuate nell’ambito dei provvedimenti adottati dalla Confederazione a seguito dell’epidemia di COVID-19 sono prese in considerazione. Il Consiglio federale può prevedere eccezioni a favore dei club la cui massa salariale è considerevolmente inferiore alla media della lega. Se il club non riduce i salari o non li riduce nella misura richiesta, il contributo accordatogli ammonta al 50 per cento al massimo delle entrate non realizzate dalla biglietteria secondo il capoverso 4;[^32]
+- c.[^33] per cinque anni a decorrere dalla ricezione dei contributi, la massa salariale di tutti i collaboratori e di tutti i giocatori può aumentare al massimo in misura equivalente all’aumento dell’indice nazionale dei prezzi al consumo; è determinante la massa salariale versata nella stagione 2019/2020. Il Consiglio federale può prevedere eccezioni per i club promossi in una lega superiore;
 - d. per cinque anni almeno, i club proseguono l’attuazione delle misure di promozione dei giovani e dello sport femminile perlomeno nella stessa misura della stagione 2018/2019.
 
-<sup>7</sup> Il club presenta annualmente alla Confederazione un rapporto sul rispetto delle condizioni di cui al capoverso 6. Il Consiglio federale definisce i dettagli concernenti tali rapporti e la loro pubblicazione.
+<sup>7</sup> Il club presenta annualmente alla Confederazione un rapporto sul rispetto delle condizioni di cui al capoverso 6. Il Consiglio federale definisce i dettagli concernenti tali rapporti e la loro pubblicazione. Può emanare disposizioni volte a prevenire gli abusi.[^34]
 
-<sup>8</sup> Se le condizioni di cui al capoverso 6 o l’obbligo di cui al capoverso 7 primo periodo non sono osservati, la restituzione dei contributi è retta dalla legge del 5 ottobre 1990[^31] sui sussidi.
+<sup>8</sup> Se le condizioni di cui al capoverso 6 o l’obbligo di cui al capoverso 7 primo periodo non sono osservati, la restituzione dei contributi è retta dalla legge del 5 ottobre 1990[^35] sui sussidi.
 
-###### Art. 13[^32] Provvedimenti nel settore dello sport: mutui per club degli sport di squadra di livello professionistico e semiprofessionistico
+<sup>9</sup> Le richieste concernenti partite disputate tra il 29 ottobre 2020 e il 31 dicembre 2020 possono essere presentate sino al 30 aprile 2021.[^36]
+
+###### Art. 13[^37] Provvedimenti nel settore dello sport: mutui per club degli sport di squadra di livello professionistico e semiprofessionistico
 
 <sup>1</sup> La Confederazione può sostenere i club di cui all’articolo 12*b* capoverso 1 fondamentalmente solvibili, ma minacciati da problemi di liquidità anche dopo la concessione dei contributi secondo l’articolo 12*b*, accordando mutui senza interessi per un importo massimo totale di 235 milioni di franchi. I mutui devono essere rimborsati entro dieci anni al più tardi. I beneficiari dei mutui forniscono garanzie riconosciute dalla Confederazione pari almeno al 25 per cento del mutuo.
 
@@ -236,7 +238,7 @@ I contributi sono concessi alle condizioni seguenti:
 
 Nel settore dei media il Consiglio federale adotta i seguenti provvedimenti:
 
-- a. la Confederazione assume i costi complessivi per la distribuzione regolare da parte della Posta Svizzera dei quotidiani e settimanali in abbonamento della stampa regionale e locale (art. 16 cpv. 4 lett. a della legge del 17 dicembre 2010[^33] sulle poste); tali costi sono determinati in base alle tariffe vigenti il 1° giugno 2020;
+- a. la Confederazione assume i costi complessivi per la distribuzione regolare da parte della Posta Svizzera dei quotidiani e settimanali in abbonamento della stampa regionale e locale (art. 16 cpv. 4 lett. a della legge del 17 dicembre 2010[^38] sulle poste); tali costi sono determinati in base alle tariffe vigenti il 1° giugno 2020;
 - b. la Confederazione partecipa, con 27 centesimi per esemplare, ai costi per la distribuzione regolare da parte della Posta Svizzera dei quotidiani e settimanali in abbonamento della stampa sovraregionale e nazionale;
 - c. i costi dell’abbonamento ai servizi di base «testo» dell’agenzia di stampa Keystone-ATS relativi ai diritti di utilizzazione per i media elettronici, determinati in base alle tariffe vigenti il 1° giugno 2020, sono finanziati, sino a un massimo di 10 milioni di franchi, con la quota dei proventi del canone radiotelevisivo non utilizzata.
 
@@ -250,9 +252,9 @@ Nel settore dei media il Consiglio federale adotta i seguenti provvedimenti:
 
 ###### Art. 15 Provvedimenti volti a indennizzare la perdita di guadagno
 
-<sup>1</sup> Il Consiglio federale può prevedere che sia versata un’indennità per perdita di guadagno alle persone che devono interrompere o limitare in modo considerevole l’attività lucrativa a causa di provvedimenti adottati per far fronte all’epidemia di COVID‑19. Sono ritenute aver subito una limitazione considerevole dell’attività lucrativa soltanto le persone che hanno subito una perdita di guadagno o salariale e la cui impresa ha registrato una diminuzione della cifra d’affari del 40 per cento almeno rispetto alla cifra d’affari media degli anni 2015–2019.[^34]
+<sup>1</sup> Il Consiglio federale può prevedere che sia versata un’indennità per perdita di guadagno alle persone che devono interrompere o limitare in modo considerevole l’attività lucrativa a causa di provvedimenti adottati per far fronte all’epidemia di COVID‑19. Sono ritenute aver subito una limitazione considerevole dell’attività lucrativa soltanto le persone che hanno subito una perdita di guadagno o salariale e la cui impresa ha registrato una diminuzione della cifra d’affari del 40 per cento almeno rispetto alla cifra d’affari media degli anni 2015–2019.[^39]
 
-<sup>2</sup> Hanno in particolare diritto all’indennità anche gli indipendenti ai sensi dell’articolo 12 della legge federale del 6 ottobre 2000[^35] sulla parte generale del diritto delle assicurazioni sociali (LPGA) e le persone la cui posizione è assimilabile a quella di un datore di lavoro.
+<sup>2</sup> Hanno in particolare diritto all’indennità anche gli indipendenti ai sensi dell’articolo 12 della legge federale del 6 ottobre 2000[^40] sulla parte generale del diritto delle assicurazioni sociali (LPGA) e le persone la cui posizione è assimilabile a quella di un datore di lavoro.
 
 <sup>3</sup>
 
@@ -274,19 +276,19 @@ Per permettere loro di sormontare problemi di liquidità, il Consiglio federale 
 
 ###### Art. 17 Provvedimenti nel settore dell’assicurazione contro la disoccupazione
 
-Il Consiglio federale può emanare disposizioni che deroghino alla legge del 25 giugno 1982[^36] sull’assicurazione contro la disoccupazione (LADI) con riguardo a:
+Il Consiglio federale può emanare disposizioni che deroghino alla legge del 25 giugno 1982[^41] sull’assicurazione contro la disoccupazione (LADI) con riguardo a:
 
 - a. il diritto all’indennità per lavoro ridotto dei formatori professionali che si occupano di apprendisti e il versamento di tale indennità;
-- b.[^37] la non considerazione dei periodi di conteggio a partire dal 1° marzo 2020 nei quali la perdita di lavoro è ammontata a oltre l’85 per cento dell’orario normale di lavoro dell’azienda (art. 35 cpv. 1<sup>bis</sup> LADI);
+- b.[^42] la non considerazione dei periodi di conteggio a partire dal 1° marzo 2020 nei quali la perdita di lavoro è ammontata a oltre l’85 per cento dell’orario normale di lavoro dell’azienda (art. 35 cpv. 1<sup>bis</sup> LADI);
 - c. il prolungamento del termine quadro per la riscossione della prestazione e per il periodo di contribuzione degli assicurati che, tra il 1° marzo e il 31 agosto 2020, hanno avuto diritto a un massimo di 120 indennità giornaliere supplementari;
 - d. lo svolgimento della procedura relativa al preannuncio di lavoro ridotto e al versamento dell’indennità per lavoro ridotto nonché la forma di tale versamento;
 - e. il diritto all’indennità per lavoro ridotto dei lavoratori su chiamata con un rapporto di lavoro di durata indeterminata e il versamento di tale indennità;
-- f. [^38] il diritto all’indennità per lavoro ridotto e il versamento di tale indennità per le persone di cui all’articolo 33 capoverso 1 lettera e LADI;
-- g.[^39] il periodo d’attesa di cui all’articolo 32 capoverso 2 LADI.
+- f. [^43] il diritto all’indennità per lavoro ridotto e il versamento di tale indennità per le persone di cui all’articolo 33 capoverso 1 lettera e LADI;
+- g.[^44] il periodo d’attesa di cui all’articolo 32 capoverso 2 LADI.
 
-###### Art. 17a[^40] Calcolo dell’indennità per lavoro ridotto per i redditi modesti
+###### Art. 17a[^45] Calcolo dell’indennità per lavoro ridotto per i redditi modesti
 
-In deroga alla LADI[^41], l’indennità per lavoro ridotto è determinata come segue:
+In deroga alla LADI[^46], l’indennità per lavoro ridotto è determinata come segue:
 
 - a.
   in caso di occupazione a tempo pieno:
@@ -295,11 +297,13 @@ In deroga alla LADI[^41], l’indennità per lavoro ridotto è determinata come 
   - 3. per i redditi mensili pari almeno a 4340 franchi, l’indennità è determinata conformemente all’articolo 34 capoverso 1 LADI;
 - b. in caso di occupazione a tempo parziale, il reddito e l’importo minimo dell’indennità per lavoro ridotto sono determinati conformemente alla lettera a in proporzione alla percentuale lavorativa.
 
-###### Art. 17b[^42] Preannuncio, durata e concessione retroattiva del lavoro ridotto
+###### Art. 17b[^47] Preannuncio, durata e concessione retroattiva del lavoro ridotto
 
-<sup>1</sup> In deroga all’articolo 36 capoverso 1 LADI[^43], per il lavoro ridotto non è previsto alcun termine di preannuncio. Il preannuncio deve essere rinnovato se il lavoro ridotto dura più di sei mesi. Dal 1° luglio 2021, il lavoro ridotto di durata superiore a tre mesi può essere autorizzato al massimo sino al 31 dicembre 2021. La modifica retroattiva di un preannuncio deve essere chiesta al servizio cantonale entro il 30 aprile 2021.
+<sup>1</sup> In deroga all’articolo 36 capoverso 1 LADI[^48], per il lavoro ridotto non è previsto alcun termine di preannuncio. Il preannuncio deve essere rinnovato se il lavoro ridotto dura più di sei mesi. Dal 1° luglio 2021, il lavoro ridotto di durata superiore a tre mesi può essere autorizzato al massimo sino al 31 dicembre 2021. La modifica retroattiva di un preannuncio deve essere chiesta al servizio cantonale entro il 30 aprile 2021.
 
-<sup>2</sup> e <sup>3 ...</sup>
+<sup>2</sup> ...
+
+<sup>3</sup> ...
 
 ###### Art. 18 Disposizioni penali
 
@@ -313,7 +317,7 @@ Il Consiglio federale disciplina l’esecuzione dei provvedimenti previsti dalla
 
 ###### Art. 20 Modifica di un altro atto normativo
 
-...[^44]
+...[^49]
 
 ###### Art. 21 Referendum, entrata in vigore e durata di validità
 
@@ -327,13 +331,13 @@ Il Consiglio federale disciplina l’esecuzione dei provvedimenti previsti dalla
 
 <sup>5</sup> L’articolo 15 ha effetto sino al 30 giugno 2021.
 
-<sup>6</sup> La durata di validità dell’articolo 1 di cui al capoverso 4 è prorogata sino al 31 dicembre 2031.[^45]
+<sup>6</sup> La durata di validità dell’articolo 1 di cui al capoverso 4 è prorogata sino al 31 dicembre 2031.[^50]
 
-<sup>7</sup> La durata di validità degli articoli 17 lettere a e c di cui al capoverso 4 è prorogata sino al 31 dicembre 2023.[^46]
+<sup>7</sup> La durata di validità degli articoli 17 lettere a e c di cui al capoverso 4 è prorogata sino al 31 dicembre 2023.[^51]
 
-<sup>8</sup> La durata di validità dell’articolo 9 lettera c è prorogata sino al 31 dicembre 2031.[^47]
+<sup>8</sup> La durata di validità dell’articolo 9 lettera c è prorogata sino al 31 dicembre 2031.[^52]
 
-<sup>9</sup> In deroga al capoverso 2, l’articolo 17 lettera e entra retroattivamente in vigore il 1° settembre 2020 con effetto sino al 31 dicembre 2021.[^48]
+<sup>9</sup> In deroga al capoverso 2, l’articolo 17 lettera e entra retroattivamente in vigore il 1° settembre 2020 con effetto sino al 31 dicembre 2021.[^53]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
@@ -365,21 +369,26 @@ Il Consiglio federale disciplina l’esecuzione dei provvedimenti previsti dalla
 [^28]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2031 (RU 2020 5821; FF 2020 7713).
 [^29]: RS 831.10
 [^30]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
-[^31]: RS 616.1
-[^32]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
-[^33]: RS 783.0
-[^34]: Nuovo testo del per. giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
-[^35]: RS 830.1
-[^36]: RS 837.0
-[^37]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° set. 2020 al 31 dic. 2023 (RU 2020 5821; FF 2020 7713).
-[^38]: Introdotta dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
-[^39]: Introdotta dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° set. 2020 al 31 dic. 2021 023 (RU 2020 5821; FF 2020 7713).
-[^40]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° dic. 2020 al 30 giu. 2021 (RU 2020 5821; 2021 153; FF 2020 7713; 2021 285).
+[^31]: Abrogato dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), con effetto dal 1° gen. 2021 al 31 dic. 2021 (RU 2021 153; FF 2021 285).
+[^32]: Sesto per. introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 1° gen. 2021 al 31 dic. 2021 (RU 2021 153; FF 2021 285).
+[^33]: Nuovo testo giusta il n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 1° gen. 2021 al 31 dic. 2021 (RU 2021 153; FF 2021 285).
+[^34]: Terzo per. introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 1° gen. 2021 al 31 dic. 2021 (RU 2021 153; FF 2021 285).
+[^35]: RS 616.1
+[^36]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 1° gen. 2021 al 31 dic. 2021 (RU 2021 153; FF 2021 285).
+[^37]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
+[^38]: RS 783.0
+[^39]: Nuovo testo del per. giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
+[^40]: RS 830.1
 [^41]: RS 837.0
-[^42]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 1° set. 2020 al 31 dic. 2021, cpv. 2 e 3 dal 20 mar. 2021 al 31 dic. 2021 (RU 2021 153; FF 2021 285).
-[^43]: RS 837.0
-[^44]: La mod. può essere consultata alla RU 2020 3835.
-[^45]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
-[^46]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
-[^47]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
-[^48]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
+[^42]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° set. 2020 al 31 dic. 2023 (RU 2020 5821; FF 2020 7713).
+[^43]: Introdotta dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
+[^44]: Introdotta dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° set. 2020 al 31 dic. 2021 023 (RU 2020 5821; FF 2020 7713).
+[^45]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° dic. 2020 al 31 mar. 2021 (RU 2020 5821; FF 2020 7713).
+[^46]: RS 837.0
+[^47]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 1° set. 2020 al 31 dic. 2021, i cpv. 2 e 3 entrano in vigore il 20 mar. 2021 al 31 dic. 2021 (RU 2021 153; FF 2021 285).
+[^48]: RS 837.0
+[^49]: La mod. può essere consultata alla RU 2020 3835.
+[^50]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
+[^51]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
+[^52]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
+[^53]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
