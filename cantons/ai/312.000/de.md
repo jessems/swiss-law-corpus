@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "312.000"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2015-04-26"
-source: "https://www.lexfind.ch/tolv/1934/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192503/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/719"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung
 (EG StPO)
-vom 26. April 2009 (Stand 26. April 2015)
+vom 26. April 2009 (Stand 1. Januar 2021)
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 gestützt auf Art. 445 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) und Art. 20 der Kantonsverfassung
 vom 24. Wintermonat 1872,
@@ -74,9 +74,9 @@ Der Staatsanwalt1) leitet das Vorverfahren, führt die Untersuchung durch
 und erhebt Anklage und vertritt diese gegebenenfalls (Art. 12 lit. b StPO).
 1
 
-Er kann Untersuchungsbeamte mit Einvernahmen und Beweiserhebungen
-beauftragen (Art. 142 Abs. 1 und Art. 311 Abs. 1 StPO) sowie die Einvernahmen von Zeugen an Angehörige der Kantonspolizei delegieren (Art. 142
-Abs. 2 StPO).
+Er kann Untersuchungsbeamte mit Einvernahmen (Art. 142 Abs. 1 StPO),
+Beweiserhebungen (Art. 311 Abs. 1 StPO) und dem Erlass von Strafbefehlen beauftragen sowie die Einvernahmen von Zeugen an Angehörige der
+Kantonspolizei delegieren (Art. 142 Abs. 2 StPO). *
 2
 
 Der Staatsanwalt ist ferner zuständig für die interkantonale und die internationale Rechtshilfe in Strafsachen.
@@ -90,9 +90,56 @@ Die Standeskommission wählt den Staatsanwalt und dessen Stellvertreter
 in der erforderlichen Anzahl (Art. 14 Abs. 2 StPO).
 1
 
-Sie ist Aufsichtsinstanz über die Strafverfolgungsbehörden, enthält sich
-aber Einwirkungen auf die Gestaltung hängiger Verfahren.
 2
+
+Sie führt die Aufsicht über die Strafverfolgungsbehörden. Diese umfasst: *
+
+a) *
+b) *
+c) *
+
+die organisatorischen, administrativen und personellen Belange;
+die Abwicklung der Fälle (Geschäftsführung), ausgenommen die
+Rechtsanwendung im konkreten Einzelfall;
+die Beurteilung von Aufsichtsbeschwerden, soweit die eidgenössischen Strafprozessvorschriften keine andere Zuständigkeit vorsehen.
+
+Sie hat zur Wahrnehmung ihrer Aufgabe ein Einsichts- und Auskunftsrecht,
+und sie kann Weisungen erteilen. In Verfahrensakten kann sie nur Einsicht
+nehmen, wenn dies für die Beurteilung einer Aufsichtsbeschwerde erforderlich ist oder das Verfahren rechtskräftig abgeschlossen ist. *
+3
+
+Art. 7a *
+
+Fachkommission
+
+Der Grosse Rat wählt eine unabhängige Fachkommission, bestehend aus
+drei Mitgliedern mit Fachkenntnissen im Straf- und Strafprozessrecht.
+1
+
+1)
+
+2
+
+Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Kanton Appenzell Innerrhoden
+
+312.000
+
+Die Kommission führt im Auftrag der Standeskommission fachliche Abklärungen bei den Strafverfolgungsbehörden durch. Der Grosse Rat kann die
+Standeskommission zur Erteilung solcher Aufträge verpflichten; die Standeskommission berichtet in diesem Fall dem Grossen Rat über die Ergebnisse
+in geeigneter Form, beispielsweise mittels einer anonymisierten Fassung
+des Berichts der Fachkommission.
+2
+
+Für die Erfüllung dieser Aufträge steht der Kommission gegenüber den
+Strafverfolgungsbehörden ein Auskunftsrecht und ein Einsichtsrecht in die
+Akten zu.
+3
+
+Die Kommission erstattet der Standeskommission jährlich Bericht und kann
+Anträge stellen. Für aufsichtsrechtliche Massnahmen bleibt die Standeskommission zuständig.
+4
 
 Art. 8
 
@@ -118,16 +165,7 @@ Die kantonsgerichtliche Kommission für Entscheide in Strafsachen amtet
 als Beschwerdeinstanz (Art. 13 lit. c StPO).
 1
 
-1)
-
-2
-
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Kanton Appenzell Innerrhoden
 Art. 11
-
-312.000
 
 b) Abteilung Zivil- und Strafgericht
 
@@ -142,8 +180,12 @@ Verfahrenssprache
 
 Die Verfahrenssprache ist Deutsch (Art. 67 StPO).
 
+3
+
+312.000
 Art. 13
 
+Kanton Appenzell Innerrhoden
 Belohnungen
 
 Die Standeskommission kann auf Antrag des Staatsanwaltes Privaten für
@@ -180,27 +222,30 @@ Die Standeskommission kann Weisungen erlassen, insbesondere über die
 Anzeigeerstattung durch die Beratungskommission.
 4
 
-3
-
-312.000
 Art. 16
 1
-
-Kanton Appenzell Innerrhoden
-Vollzug
 
 Im Rahmen des Strafvollzuges sind zuständig (Art. 363 Abs. 3 StPO):
 
 a)
 
 b)
-c)
+
+4
+
+Vollzug
 
 die Standeskommission für die Entlassung oder die Aufhebung von
 Massnahmen einschliesslich eines allfälligen Widerrufes nach Art.
 62b, Art. 62c Abs. 1–5, Art. 62d, Art. 63a Abs. 1–2, Art. 64a Abs. 1,
 Art. 64b Abs. 1 und Art. 86–89 StGB;
 das Justiz-, Polizei- und Militärdepartement für den Straf- und Massnahmenvollzug (Art. 372 StGB) sowie die Durchführung von gemeinnütziger Arbeit (Art. 375 StGB);
+
+Kanton Appenzell Innerrhoden
+c)
+
+312.000
+
 die Verfahrensleitung der den Endentscheid fällenden Behörde für
 Geldstrafen, Bussen, Kosten und Einziehungen (Art. 374 StGB).
 
@@ -239,22 +284,17 @@ Das Gesetz tritt nach Annahme durch die Landsgemeinde auf den gleichen
 Zeitpunkt wie die Strafprozessordnung1) in Kraft.
 1
 
-1)
-
-4
-
-Inkrafttreten: 1. Januar 2011 (BRB vom 31. März 2010).
-
-Kanton Appenzell Innerrhoden
 Art. 21
-
-312.000
 
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 Erlasse aufgehoben, insbesondere das Gesetz über die Strafprozessordnung vom 27. April 1986 (StPO).
 1
+
+1)
+
+Inkrafttreten: 1. Januar 2011 (BRB vom 31. März 2010).
 
 5
 
@@ -293,6 +333,76 @@ geändert
 
 -
 
+28.04.2019
+
+01.01.2021
+
+Art. 6 Abs. 2
+
+geändert
+
+2020-28
+
+28.04.2019
+
+01.01.2021
+
+Art. 7 Abs. 2
+
+geändert
+
+2020-28
+
+28.04.2019
+
+01.01.2021
+
+Art. 7 Abs. 2, a)
+
+eingefügt
+
+2020-28
+
+28.04.2019
+
+01.01.2021
+
+Art. 7 Abs. 2, b)
+
+eingefügt
+
+2020-28
+
+28.04.2019
+
+01.01.2021
+
+Art. 7 Abs. 2, c)
+
+eingefügt
+
+2020-28
+
+28.04.2019
+
+01.01.2021
+
+Art. 7 Abs. 3
+
+eingefügt
+
+2020-28
+
+28.04.2019
+
+01.01.2021
+
+Art. 7a
+
+eingefügt
+
+2020-28
+
 6
 
 312.000
@@ -319,6 +429,76 @@ Erlass
 Erstfassung
 
 -
+
+Art. 6 Abs. 2
+
+28.04.2019
+
+01.01.2021
+
+geändert
+
+2020-28
+
+Art. 7 Abs. 2
+
+28.04.2019
+
+01.01.2021
+
+geändert
+
+2020-28
+
+Art. 7 Abs. 2, a)
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-28
+
+Art. 7 Abs. 2, b)
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-28
+
+Art. 7 Abs. 2, c)
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-28
+
+Art. 7 Abs. 3
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-28
+
+Art. 7a
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-28
 
 Art. 19 Abs. 2
 
