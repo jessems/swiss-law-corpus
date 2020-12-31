@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "10.1"
 title: "Verfassung des Kantons Freiburg"
 lang: "fr"
-version: "2009-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/10.1/versions/5891/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/10.1/versions/8069/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Constitution du canton de Fribourg
 
 (Cst.)
 
-du 16.05.2004 (version entrée en vigueur le 01.01.2009)
+du 16.05.2004 (version entrée en vigueur le 01.01.2021)
 
 Nous, peuple du canton de Fribourg,
 
@@ -43,7 +43,9 @@ Nous nous donnons la présente Constitution.
 
 <sup>2</sup> Sa capitale est la ville de Fribourg, Freiburg en allemand.
 
-<sup>3</sup> Ses armoiries sont: «Coupé de sable et d'argent»[^1].
+<sup>3</sup> Ses armoiries sont: «Coupé de sable et d'argent».
+
+[Bild]
 
 ###### Art. 3 Buts de l'Etat
 
@@ -988,6 +990,20 @@ Nous nous donnons la présente Constitution.
 
 <sup>1</sup> Les partis politiques contribuent de manière importante au fonctionnement de la démocratie; l'Etat et les communes peuvent les soutenir financièrement.
 
+###### Art. 139a Obligation de transparence
+
+<sup>1</sup> Les partis politiques, les groupements politiques, les comités de campagne ainsi que les organisations prenant part à des campagnes électorales ou de votations doivent publier leurs comptes. Doivent en particulier être publiés:
+
+- a) lors de campagnes électorales ou de votations, les sources de financement ainsi que le budget total de la campagne correspondante;
+- b) pour le financement des organisations susmentionnées, la raison sociale des personnes morales participant au financement desdites organisations, de même que le montant des versements;
+- c) l'identité des personnes physiques participant au financement desdites organisations, à l'exception de celles dont les versements n'excèdent pas 5000 francs par année civile.
+
+<sup>2</sup> Les membres élus des autorités cantonales publient, au début de l'année civile, les revenus qu'ils tirent de leur mandat ainsi que les revenus des activités en lien avec celui-ci.
+
+<sup>3</sup> Les données publiées en vertu des alinéas 1 et 2 sont vérifiées par l'administration cantonale ou une entité indépendante. Une fois vérifiées, ces données sont mises à disposition en ligne et sur papier.
+
+<sup>4</sup> Pour le surplus, la loi règle l'application. Elle tient notamment compte du secret professionnel.
+
 # 9 Eglises et communautés religieuses
 
 ###### Art. 140 Principes
@@ -1091,11 +1107,13 @@ La Constitution a été garantie par le Conseil des Etats le 08.06.2005 et par l
 
 La modification du 20.06.2008 a été garantie par le Conseil des Etats le 01.06.2010 et par le Conseil national le 08.06.2010.
 
+La modification du 09.02.2017 a été garantie par le Conseil des Etats le 12.03.2019 et par le Conseil national le 22.03.2019.
+
 2004_035
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Armoiries (Art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/1)
+- [Annexe 1: Armoiries (Art. 2)](#)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -1103,6 +1121,7 @@ La modification du 20.06.2008 a été garantie par le Conseil des Etats le 01.06
 |---|---|---|---|---|
 | 16.05.2004 | Acte | acte de base | 01.01.2005 | 2004_035 |
 | 20.06.2008 | Art. 68 | modifié | 01.01.2009 | 2008_073 |
+| 09.02.2017 | Art. 139a | introduit | 01.01.2021 | 2017_011 |
 
 # Tableau des modifications – Par article
 
@@ -1110,5 +1129,4 @@ La modification du 20.06.2008 a été garantie par le Conseil des Etats le 01.06
 |---|---|---|---|---|
 | Acte | acte de base | 16.05.2004 | 01.01.2005 | 2004_035 |
 | Art. 68 | modifié | 20.06.2008 | 01.01.2009 | 2008_073 |
-
-[^1]: Représentation graphique: voir annexe 1.
+| Art. 139a | introduit | 09.02.2017 | 01.01.2021 | 2017_011 |

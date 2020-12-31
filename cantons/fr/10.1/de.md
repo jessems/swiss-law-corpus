@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "10.1"
 title: "Verfassung des Kantons Freiburg"
 lang: "de"
-version: "2009-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/10.1/versions/5891/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/10.1/versions/8069/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfassung des Kantons Freiburg
 
 (KV)
 
-vom 16.05.2004 (Fassung in Kraft getreten am 01.01.2009)
+vom 16.05.2004 (Fassung in Kraft getreten am 01.01.2021)
 
 Wir, das Volk des Kantons Freiburg,
 
@@ -43,7 +43,9 @@ geben uns folgende Verfassung:
 
 <sup>2</sup> Die Hauptstadt ist Freiburg, auf Französisch Fribourg.
 
-<sup>3</sup> Das Wappen ist: Von Schwarz und Weiss geteilt.[^1]
+<sup>3</sup> Das Wappen ist: Von Schwarz und Weiss geteilt.
+
+[Bild]
 
 ###### Art. 3 Staatsziele
 
@@ -328,7 +330,7 @@ geben uns folgende Verfassung:
 
 <sup>2</sup> 6000 Stimmberechtigte müssen sie unterzeichnen. Die Unterschriften sind innert 90 Tagen zu sammeln.
 
-###### Art. 43 Volksinitiative – Gültigkei
+###### Art. 43 Volksinitiative – Gültigkeit
 
 <sup>1</sup> Der Grosse Rat erklärt Volksinitiativen ganz oder teilweise ungültig, wenn sie gegen übergeordnetes Recht verstossen, die Einheit der Form oder der Materie nicht wahren oder undurchführbar sind.
 
@@ -988,6 +990,20 @@ geben uns folgende Verfassung:
 
 <sup>1</sup> Die politischen Parteien stellen eine bedeutende demokratische Kraft dar; Staat und Gemeinden können sie finanziell unterstützen.
 
+###### Art. 139a Verpflichtung zur Transparenz
+
+<sup>1</sup> Politische Parteien, politische Gruppierungen, Kampagnenkomitees und Organisationen, die sich an Wahl- oder Abstimmungskampagnen beteiligen, müssen ihre Rechnung offenlegen. Insbesondere müssen offengelegt werden:
+
+- a) bei Wahl- und Abstimmungskampagnen die Finanzierungsquellen und das Gesamtbudget der entsprechenden Kampagne;
+- b) für die Finanzierung der obgenannten Organisationen, der Firmenname der juristischen Personen, die sich an der Finanzierung dieser Organisationen beteiligen, sowie der Betrag der Zahlungen;
+- c) die Identität der natürlichen Personen, die sich an der Finanzierung dieser Organisationen beteiligen; ausgenommen sind Personen, deren Zahlungen pro Kalenderjahr 5000 Franken nicht übersteigen.
+
+<sup>2</sup> Die gewählten Mitglieder der kantonalen Behörden veröffentlichen zu Beginn des Kalenderjahres die Einkommen, die sie mit ihrem Mandat und im Zusammenhang mit diesem erzielen.
+
+<sup>3</sup> Die veröffentlichten Daten gemäss den Absätzen 1 und 2 werden von der Verwaltung oder einer unabhängigen Stelle geprüft. Sobald diese Daten geprüft worden sind, werden sie online und auf Papier zur Verfügung gestellt.
+
+<sup>4</sup> Im Übrigen regelt das Gesetz die Anwendung. Es berücksichtigt insbesondere das Berufsgeheimnis.
+
 # 9 Kirchen und Religionsgemeinschaften
 
 ###### Art. 140 Grundsätze
@@ -1091,11 +1107,13 @@ Die Staatsverfassung ist am 08.06.2005 vom Ständerat und am 13.06.2005 vom Nati
 
 Die Änderung vom 20.06.2008 ist am 01.06.2010 vom Ständerat und am 08.06.2010 vom Nationalrat gewährleistet worden.
 
+Die Änderung vom 09.02.2017 ist am 12.03.2019 vom Ständerat und am 22.03.2019 vom Nationalrat gewährleistet worden.
+
 2004_035
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Wappen (Art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/2)
+- [Anhang 1: Wappen (Art. 2)](#)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -1103,6 +1121,7 @@ Die Änderung vom 20.06.2008 ist am 01.06.2010 vom Ständerat und am 08.06.2010 
 |---|---|---|---|---|
 | 16.05.2004 | Erlass | Grunderlass | 01.01.2005 | 2004_035 |
 | 20.06.2008 | Art. 68 | geändert | 01.01.2009 | 2008_073 |
+| 09.02.2017 | Art. 139a | eingefügt | 01.01.2021 | 2017_011 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1110,5 +1129,4 @@ Die Änderung vom 20.06.2008 ist am 01.06.2010 vom Ständerat und am 08.06.2010 
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.05.2004 | 01.01.2005 | 2004_035 |
 | Art. 68 | geändert | 20.06.2008 | 01.01.2009 | 2008_073 |
-
-[^1]: Grafische Darstellung: siehe Anhang 1.
+| Art. 139a | eingefügt | 09.02.2017 | 01.01.2021 | 2017_011 |
