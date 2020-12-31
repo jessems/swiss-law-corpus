@@ -4,849 +4,395 @@ sr: "412.101.222.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/710"
 title: "Verordnung des SBFI vom 27. Juli 2016 über die berufliche Grundbildung Architekturmodellbauerin/Architekturmodellbauer mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-710-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/710/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-710-20210101-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung des SBFI
-über die berufliche Grundbildung
-
 412.101.222.29
 
-Architekturmodellbauerin/Architekturmodellbauer
-mit eidgenössischem Fähigkeitszeugnis (EFZ)
-vom 27. Juli 2016 (Stand am 1. Januar 2018)
+Verordnung des SBFI<br>über die berufliche Grundbildung<br>Architekturmodellbauerin/Architekturmodellbauer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-54603
+vom 27. Juli 2016 (Stand am 1. Januar 2021) (Stand am 1. Januar 2021)
 
-Architekturmodellbauerin EFZ / Architekturmodellbauer EFZ
-Maquettiste d’architecture CFC
-Costruttrice di plastici architettonici AFC /
-Costruttore di plastici architettonici AFC
+| 54603 | Architekturmodellbauerin EFZ / Architekturmodellbauer EFZ Maquettiste d’architecture CFC Costruttrice di plastici architettonici AFC / <br>Costruttore di plastici architettonici AFC |
+|---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20021,
-auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20032 (BBV)
-und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung
-vom 28. September 20073 (ArGV 5),
-verordnet:4
 
-1. Abschnitt: Gegenstand und Dauer
-Art. 1
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-Berufsbild
+verordnet:*[^4]*
 
-Architekturmodellbauerinnen und Architekturmodellbauer auf Stufe EFZ beherrschen namentlich die folgenden Tätigkeiten und zeichnen sich durch folgende
-Kenntnisse, Fähigkeiten und Haltungen aus:
-a.
+# 1. Abschnitt: Gegenstand und Dauer
 
-Sie beschäftigen sich mit der Planung und Herstellung von Architekturmodellen; dabei berechnen sie Offerten für die zu erstellenden Modelle, planen die verschiedenen Arbeitsschritte und entwerfen und gestalten Anschauungsmodelle für Präsentationen, Instruktion und Verkauf; sie leisten einen
-wichtigen Beitrag zur Planung und Kommunikation von Design und Bauprojekten, indem sie die Projekte dreidimensional visualisieren.
+###### Art. 1 Berufsbild
 
-b.
+Architekturmodellbauerinnen und Architekturmodellbauer auf Stufe EFZ beherrschen namentlich die folgenden Tätigkeiten und zeichnen sich durch folgende Kenntnisse, Fähigkeiten und Haltungen aus:
 
-Sie zeichnen sich aus durch kreatives Handeln sowie räumliches und gestalterisches Vorstellungsvermögen; sie verfügen über technisches Verständnis,
-Interesse an Informatik und über ein hohes Mass an Selbstständigkeit; sie
+- a. Sie beschäftigen sich mit der Planung und Herstellung von Architekturmodellen; dabei berechnen sie Offerten für die zu erstellenden Modelle, planen die verschiedenen Arbeitsschritte und entwerfen und gestalten Anschauungsmodelle für Präsentationen, Instruktion und Verkauf; sie leisten einen wichtigen Beitrag zur Planung und Kommunikation von Design und Bauprojekten, indem sie die Projekte dreidimensional visualisieren.
+- b. Sie zeichnen sich aus durch kreatives Handeln sowie räumliches und gestalterisches Vorstellungsvermögen; sie verfügen über technisches Verständnis, Interesse an Informatik und über ein hohes Mass an Selbstständigkeit; sie arbeiten sorgfältig und stellen damit eine hohe Qualität ihrer Arbeit und des Produktionsprozesses sicher.
+- c. Sie sind fähig, Probleme und Aufgaben ganzheitlich und ressourceneffizient zu lösen; dabei berücksichtigen sie mit den geeigneten Massnahmen die Aspekte des Umweltschutzes, des Gesundheitsschutzes, der Arbeitssicherheit und der effizienten Energienutzung.
 
-AS 2016 4241
-1
-SR 412.10
-2
-SR 412.101
-3
-SR 822.115
-4
-Fassung gemäss Ziff. I 170 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
+###### Art. 2 Dauer und Beginn
 
-1
+<sup>1</sup> Die berufliche Grundbildung dauert vier Jahre.
 
-412.101.222.29
+<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
 
-Berufsbildung
+# 2. Abschnitt: Ziele und Anforderungen
 
-arbeiten sorgfältig und stellen damit eine hohe Qualität ihrer Arbeit und des
-Produktionsprozesses sicher.
-c.
+###### Art. 3 Grundsätze
 
-Sie sind fähig, Probleme und Aufgaben ganzheitlich und ressourceneffizient
-zu lösen; dabei berücksichtigen sie mit den geeigneten Massnahmen die Aspekte des Umweltschutzes, des Gesundheitsschutzes, der Arbeitssicherheit
-und der effizienten Energienutzung.
+<sup>1</sup> Die Ziele und die Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen, gruppiert nach Handlungskompetenzbereichen, festgelegt.
 
-Art. 2
+<sup>2</sup> Die Handlungskompetenzen umfassen Fach-, Methoden-, Sozial- und Selbstkompetenzen.
 
-Dauer und Beginn
+<sup>3</sup> Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte zusammen. Sie koordinieren die Inhalte der Ausbildung und der Qualifikationsverfahren.
 
-1 Die berufliche Grundbildung dauert vier Jahre.
-2 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
-
-zuständigen Berufsfachschule.
-
-2. Abschnitt: Ziele und Anforderungen
-Art. 3
-
-Grundsätze
-
-1 Die Ziele und die Anforderungen der beruflichen Grundbildung werden in Form
-
-von Handlungskompetenzen, gruppiert nach Handlungskompetenzbereichen, festgelegt.
-2 Die Handlungskompetenzen umfassen Fach-, Methoden-, Sozial- und Selbstkom-
-
-petenzen.
-3 Beim Aufbau der Handlungskompetenzen arbeiten alle Lernorte zusammen. Sie
-
-koordinieren die Inhalte der Ausbildung und der Qualifikationsverfahren.
-Art. 4
-
-Handlungskompetenzen
+###### Art. 4 Handlungskompetenzen
 
 Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachstehenden Handlungskompetenzen:
 
-2
+- a.
+  Planen der Aufträge und Organisieren der Arbeiten:
+  - 1. Aufträge analysieren und Offerten erstellen,
+  - 2. Arbeiten vorbereiten und organisieren;
+- b.
+  Entwerfen und Gestalten von Architekturmodellen:
+  - 1. Werkstoffe verarbeiten und bearbeiten,
+  - 2. Bauelemente entwickeln und konstruieren,
+  - 3. komplexe Modelle erstellen,
+  - 4. Arbeitssicherheit und Gesundheitsschutz sicherstellen,
+  - 5. Umweltschutz sicherstellen,
+  - 6. Werkzeuge, Geräte und Anlagen instand halten.
 
-a.
+# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-Planen der Aufträge und Organisieren der Arbeiten:
-1. Aufträge analysieren und Offerten erstellen,
-2. Arbeiten vorbereiten und organisieren;
+###### Art. 5[^5]
 
-b.
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
-Entwerfen und Gestalten von Architekturmodellen:
-1. Werkstoffe verarbeiten und bearbeiten,
-2. Bauelemente entwickeln und konstruieren,
-3. komplexe Modelle erstellen,
-4. Arbeitssicherheit und Gesundheitsschutz sicherstellen,
-5. Umweltschutz sicherstellen,
-6. Werkzeuge, Geräte und Anlagen instand halten.
+<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
 
-Berufliche Grundbildung Architekturmodellbauerin/
-Architekturmodellbauer mit EFZ. V des SBFI
+<sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen, vermittelt.
 
-412.101.222.29
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
-3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
-Art. 55
-1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
+<sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
-und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
-ihnen.
-2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
+# 4. Abschnitt: Umfang der Bildung an den einzelnen Lernorten <br>und Unterrichtssprache
 
-den Qualifikationsverfahren berücksichtigt.
-3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
+###### Art. 6 Bildung in beruflicher Praxis im Betrieb und an vergleichbaren Lernorten
 
-insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
-wirtschaftlichen Interessen, vermittelt.
-4 In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach
+Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der beruflichen Grundbildung im Durchschnitt vier Tage pro Woche.
 
-Artikel 4 Absatz 4 ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen
-werden.
-5 Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entspre-
+###### Art. 7 Berufsfachschule
 
-chend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden;
-diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
+<sup>1</sup> Der obligatorische Unterricht an der Berufsfachschule umfasst 1440 Lektionen. Diese teilen sich gemäss nachfolgender Tabelle auf:
 
-4. Abschnitt:
-Umfang der Bildung an den einzelnen Lernorten
-und Unterrichtssprache
-Art. 6
+| Unterricht | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr | 4. Lehrjahr | Total |
+|---|---|---|---|---|---|
+| a. Berufskenntnisse |  |  |  |  |  |
+| – Planen der Aufträge und Organisieren der Arbeiten | 120 | 120 | 80 | 80 | 400 |
+| – Entwerfen und Gestalten von Architekturmodellen | 80 | 80 | 120 | 120 | 400 |
+| Total | 200 | 200 | 200 | 200 | 800 |
+| b. Allgemeinbildung | 120 | 120 | 120 | 120 | 480 |
+| c. Sport | 40 | 40 | 40 | 40 | 160 |
+| Total Lektionen | 360 | 360 | 360 | 360 | 1440 |
 
-Bildung in beruflicher Praxis im Betrieb und an vergleichbaren
-Lernorten
+<sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der
-beruflichen Grundbildung im Durchschnitt vier Tage pro Woche.
-Art. 7
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-Berufsfachschule
+<sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
-1 Der obligatorische Unterricht an der Berufsfachschule umfasst 1440 Lektionen.
+<sup>5</sup> Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weiteren Landessprache oder in Englisch ist empfohlen.
 
-Diese teilen sich gemäss nachfolgender Tabelle auf:
+<sup>6</sup> Die Kantone können andere Unterrichtssprachen zulassen.
 
-5
+###### Art. 8 Überbetriebliche Kurse
 
-Fassung gemäss Ziff. II 170 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
+<sup>1</sup> Die überbetrieblichen Kurse umfassen neunundzwanzig Tage zu acht Stunden.
 
-3
+<sup>2</sup>
 
-412.101.222.29
+Die Tage und die Inhalte sind wie folgt auf fünf Kurse aufgeteilt:
 
-Berufsbildung
+- a.
+  Kurs I (Maschinen) findet im ersten Lehrjahr statt, umfasst zwölf Tage und beinhaltet folgende Handlungskompetenzen:
+  - 1. Arbeiten vorbereiten und organisieren;
+  - 2. Werkstoffe verarbeiten und bearbeiten;
+  - 3. Arbeitssicherheit und Gesundheitsschutz sicherstellen;
+  - 4. Werkzeuge, Geräte und Anlagen instand halten.
+- b.
+  Kurs II (Giesstechnik) findet im zweiten Lehrjahr statt, umfasst drei Tage und beinhaltet folgende Handlungskompetenzen:
+  - 1. Arbeiten vorbereiten und organisieren;
+  - 2. Werkstoffe verarbeiten und bearbeiten;
+  - 3. Arbeitssicherheit und Gesundheitsschutz sicherstellen;
+  - 4. Umweltschutz sicherstellen.
+- c.
+  Kurs III (Farbmittel) findet im zweiten Lehrjahr statt, umfasst zwei Tage und beinhaltet folgende Handlungskompetenzen:
+  - 1. Arbeiten vorbereiten und organisieren;
+  - 2. Werkstoffe verarbeiten und bearbeiten;
+  - 3. Bauelemente entwickeln und konstruieren;
+  - 4. Arbeitssicherheit und Gesundheitsschutz sicherstellen;
+  - 5. Umweltschutz sicherstellen.
+- d.
+  Kurs IV (CAD/2D) findet im zweiten Lehrjahr statt, umfasst vier Tage und beinhaltet folgende Handlungskompetenzen:
+  - 1. Aufträge analysieren und Offerten erstellen;
+  - 2. Arbeiten vorbereiten und organisieren.
+- e.
+  Kurs V (CAD/3D) findet im dritten Lehrjahr statt, umfasst acht Tage und beinhaltet folgende Handlungskompetenzen:
+  - 1. Aufträge analysieren und Offerten erstellen;
+  - 2. Arbeiten vorbereiten und organisieren;
+  - 3. Werkstoffe verarbeiten und bearbeiten.
 
-Unterricht
+<sup>3</sup> Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
 
-1. Lehrjahr 2. Lehrjahr 3. Lehrjahr 4. Lehrjahr
+# 5. Abschnitt: Bildungsplan
 
-a. Berufskenntnisse
-– Planen der Aufträge und Organisieren
-der Arbeiten
-– Entwerfen und Gestalten von Architekturmodellen
+###### Art. 9
 
-Total
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt wird.
 
-120
+<sup>2</sup>
 
-120
+Der Bildungsplan hat folgenden Inhalt:
 
-80
+- a.
+  Er enthält das Qualifikationsprofil; dieses besteht aus:
+  - 1. dem Berufsbild;
+  - 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
+  - 3. dem Anforderungsniveau des Berufes.
+- b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
-80
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^7]
 
-400
+# 6. Abschnitt: Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
-80
+###### Art. 10 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
 
-80
+Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
-120
+- a. Architekturmodellbauerin EFZ oder Architekturmodellbauer EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- b. gelernte Architekturmodellbauerin oder gelernter Architekturmodellbauer mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- c. eidgenössisches Fähigkeitszeugnis mit den notwendigen Berufskenntnissen im Bereich der Architekturmodellbauerin oder des Architekturmodellbauers und mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet;
+- d. einschlägiger Abschluss einer Fachhochschule mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet.
 
-120
+###### Art. 11 Höchstzahl der Lernenden
 
-400
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
-Total
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
-200
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
 
-200
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 
-200
+<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-200
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation
 
-800
+###### Art. 12 Lerndokumentation
 
-b. Allgemeinbildung
-c. Sport
+<sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
-120
-40
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-120
-40
+###### Art. 13 Bildungsbericht
 
-120
-40
+<sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
-120
-40
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und Massnahmen schriftlich fest.
 
-480
-160
+<sup>3</sup> Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
 
-Total Lektionen
+<sup>4</sup> Werden die Ziele der vereinbarten Massnahmen nicht erreicht oder ist der Ausbildungserfolg gefährdet, teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-360
+###### Art. 14 Leistungsdokumentation in der Berufsfachschule
 
-360
+Die Berufsfachschulen dokumentieren die Leistungen der Lernenden in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-360
+# 8. Abschnitt: Qualifikationsverfahren
 
-360
+###### Art. 15 Zulassung
 
-1440
+Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung absolviert hat:
 
-2 Geringfügige Abweichungen von der vorgegebenen Anzahl Lektionen pro Lehr-
+- a. nach den Bestimmungen dieser Verordnung;
+- b. in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
+- c.
+  ausserhalb eines geregelten Bildungsganges und:
+  - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
+  - 2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der Architekturmodellbauerin EFZ oder des Architekturmodellbauers EFZ erworben hat, und
+  - 3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
-jahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt
-möglich.
-3 Für
+###### Art. 16 Gegenstand
 
-den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom
-27. April 20066 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach Artikel 4 erworben worden sind.
 
-4 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
-5 Zweisprachiger Unterricht in der Landessprache des Schulortes und in einer weite-
+###### Art. 17 Umfang und Durchführung des Qualifikationsverfahrens <br>mit Abschlussprüfung
 
-ren Landessprache oder in Englisch ist empfohlen.
-6 Die Kantone können andere Unterrichtssprachen zulassen.
+<sup>1</sup>
 
-Art. 8
+Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
 
-Überbetriebliche Kurse
+- a. Praktische Arbeit. Die zuständige kantonale Behörde entscheidet, in welcher der folgenden beiden Prüfungsformen diese Arbeit erbracht werden muss:
+- 1. Als vorgegebene praktische Arbeit (VPA) im Umfang von 32 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
 
-1 Die überbetrieblichen Kurse umfassen neunundzwanzig Tage zu acht Stunden.
-2 Die Tage und die Inhalte sind wie folgt auf fünf Kurse aufgeteilt:
+| Position | Handlungskompetenzbereiche | Gewichtung |
+|---|---|---|
+| 1 | Planen der Aufträge und Organisieren der Arbeiten | 30 % |
+| 2 | Entwerfen und Gestalten von Architekturmodellen | 70 % |
 
-6
+- 2. Als individuelle praktische Arbeit (IPA) im Umfang von 40–120 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden. Der Qualifikationsbereich beinhaltet alle Handlungskompetenzbereiche und umfasst die folgenden Positionen mit den nachstehenden Gewichtungen:
 
-4
+| Position | Handlungskompetenzbereiche | Gewichtung |
+|---|---|---|
+| 1 | Ausführung und Resultat der Arbeit | 60 % |
+| 2 | Dokumentation | 10 % |
+| 3 | Präsentation | 10 % |
+| 4 | Fachgespräch | 20 % |
 
-a.
+- b. Berufskenntnisse, im Umfang von vier Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Der Qualifikationsbereich Berufskenntnisse umfasst die folgenden Handlungskompetenzbereiche, die schriftlich im nachstehenden Umfang geprüft und wie folgt gewichtet werden:
 
-Kurs I (Maschinen) findet im ersten Lehrjahr statt, umfasst zwölf Tage und
-beinhaltet folgende Handlungskompetenzen:
-1. Arbeiten vorbereiten und organisieren;
-2. Werkstoffe verarbeiten und bearbeiten;
-3. Arbeitssicherheit und Gesundheitsschutz sicherstellen;
-4. Werkzeuge, Geräte und Anlagen instand halten.
+| Position | Handlungskompetenzbereiche | Dauer | Gewichtung |
+|---|---|---|---|
+| 1 | Planen der Aufträge und Organisieren der Arbeiten | 90 Min. | 35 % |
+| 2 | Entwerfen und Gestalten von Architekturmodellen | 150 Min. | 65 % |
 
-b.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
-Kurs II (Giesstechnik) findet im zweiten Lehrjahr statt, umfasst drei Tage
-und beinhaltet folgende Handlungskompetenzen:
-1. Arbeiten vorbereiten und organisieren;
-2. Werkstoffe verarbeiten und bearbeiten;
-3. Arbeitssicherheit und Gesundheitsschutz sicherstellen;
-4. Umweltschutz sicherstellen.
+<sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
-SR 412.101.241
+###### Art. 18 Bestehen, Notenberechnung, Notengewichtung
 
-Berufliche Grundbildung Architekturmodellbauerin/
-Architekturmodellbauer mit EFZ. V des SBFI
+<sup>1</sup>
 
-412.101.222.29
+Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
-c.
+- a. der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4 bewertet wird; und
+- b. die Gesamtnote mindestens 4 beträgt.
 
-Kurs III (Farbmittel) findet im zweiten Lehrjahr statt, umfasst zwei Tage
-und beinhaltet folgende Handlungskompetenzen:
-1. Arbeiten vorbereiten und organisieren;
-2. Werkstoffe verarbeiten und bearbeiten;
-3. Bauelemente entwickeln und konstruieren;
-4. Arbeitssicherheit und Gesundheitsschutz sicherstellen;
-5. Umweltschutz sicherstellen.
+<sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und der gewichteten Erfahrungsnote.
 
-d.
+<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten für den Unterricht in den Berufskenntnissen.
 
-Kurs IV (CAD/2D) findet im zweiten Lehrjahr statt, umfasst vier Tage und
-beinhaltet folgende Handlungskompetenzen:
-1. Aufträge analysieren und Offerten erstellen;
-2. Arbeiten vorbereiten und organisieren.
+<sup>4</sup>
 
-e.
+Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-Kurs V (CAD/3D) findet im dritten Lehrjahr statt, umfasst acht Tage und
-beinhaltet folgende Handlungskompetenzen:
-1. Aufträge analysieren und Offerten erstellen;
-2. Arbeiten vorbereiten und organisieren;
-3. Werkstoffe verarbeiten und bearbeiten.
+- a. praktische Arbeit: 50 %;
+- b. Berufskenntnisse: 15 %;
+- c. Allgemeinbildung: 20 %
+- d. Erfahrungsnote 15 %.
 
-3 Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen
+###### Art. 19 Wiederholungen
 
-Kurse mehr statt.
+<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
 
-5. Abschnitt: Bildungsplan
-Art. 9
-1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
+<sup>2</sup> Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
 
-zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt wird.
-2 Der Bildungsplan hat folgenden Inhalt:
+<sup>3</sup> Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufskenntnissen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-a.
+###### Art. 20 Spezialfall
 
-Er enthält das Qualifikationsprofil; dieses besteht aus:
-1. dem Berufsbild;
-2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
-3. dem Anforderungsniveau des Berufes.
+<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
 
-b.
+<sup>2</sup>
 
-Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt
-und gelernt werden.
+Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-5
+- a. praktische Arbeit: 50 %;
+- b. Berufskenntnisse: 30 %;
+- c. Allgemeinbildung: 20 %.
 
-412.101.222.29
+# 9. Abschnitt: Ausweise und Titel
 
-Berufsbildung
+###### Art. 21
 
-3 Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der
+<sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis (EFZ).
 
-Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.7
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Architekturmodellbauerin EFZ» oder «Architekturmodellbauer EFZ» zu führen.
 
-6. Abschnitt:
-Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner
-und Höchstzahl der Lernenden im Betrieb
-Art. 10
+<sup>3</sup>
 
-Fachliche Mindestanforderungen an Berufsbildnerinnen
-und Berufsbildner
+Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben
-a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine
-der folgenden Qualifikationen verfügt:
-a.
+- a. die Gesamtnote;
+- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 20 Absatz 1, die Erfahrungsnote.
 
-Architekturmodellbauerin EFZ oder Architekturmodellbauer EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+# 10. Abschnitt: Qualitätsentwicklung und Organisation
 
-b.
+###### Art. 22 SchweizerischeKommission für Berufsentwicklung und Qualität fürArchitekturmodellbauerin und Architekturmodellbauer
 
-gelernte Architekturmodellbauerin oder gelernter Architekturmodellbauer
-mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+<sup>1</sup>
 
-c.
+Die Schweizerische Kommission für Berufsentwicklung und Qualität für Architekturmodellbauerin und Architekturmodellbauer setzt sich zusammen aus:
 
-eidgenössisches Fähigkeitszeugnis mit den notwendigen Berufskenntnissen
-im Bereich der Architekturmodellbauerin oder des Architekturmodellbauers
-und mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet;
+- a. drei bis sechs Vertreterinnen oder Vertretern der Association Romande des Maquettistes Professionnels (ARMP) und des Verbandes Architekturmodellbau (VAM);
+- b. einer Vertreterin oder einem Vertreter der Fachlehrerschaft;
+- c. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.
 
-d.
+<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-einschlägiger Abschluss einer Fachhochschule mit mindestens drei Jahren
-beruflicher Praxis im Lehrgebiet.
+<sup>3</sup> Die Kommission konstituiert sich selbst.
 
-Art. 11
+<sup>4</sup>
 
-Höchstzahl der Lernenden
+Sie hat insbesondere folgende Aufgaben:
 
-1 Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder
+- a. Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+- b. Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
+- c. Sie stellt der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans, sofern die beobachteten Entwicklungen eine Anpassung des Bildungsplans erfordern.
+- d. Sie nimmt Stellung zu den Instrumenten für die Validierung von Bildungsleistungen.
+- e. Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über die Qualifikationsverfahren.
 
-zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
-2 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
+###### Art. 23 Trägerschaft und Organisation der überbetrieblichen Kurse
 
-zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
-Betrieb ausgebildet werden.
-3 Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössi-
+<sup>1</sup>
 
-sches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
-4 In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite
+Träger für die überbetrieblichen Kurse sind:
 
-lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
-5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
+- a. die Association Romande des Maquettistes Professionnels (ARMP);
+- b. der Verband Architekturmodellbau (VAM).
+- [tab] <sup>2</sup> Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwirkung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
+- [tab] <sup>3</sup> Die Kantone regeln mit der Trägerschaft die Organisation und Durchführung der überbetrieblichen Kurse.
+- [tab] <sup>4</sup> Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
 
-Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+# 11. Abschnitt: Schlussbestimmungen
 
-7
+###### Art. 24 Aufhebung anderer Erlasse und Widerruf einer Genehmigung
 
-6
+<sup>1</sup>
 
-Fassung gemäss Ziff. III 40 der V des SBFI vom 24. Nov. 2017 über die Änderung von
-Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit
-1. Jan. 2018 (AS 2017 7331).
+Es werden aufgehoben:
 
-Berufliche Grundbildung Architekturmodellbauerin/
-Architekturmodellbauer mit EFZ. V des SBFI
+- a. das Reglement vom 17. Januar 1995[^9] über die Ausbildung und die Lehrabschlussprüfung der Architekturmodellbauerin oder des Architekturmodellbauers;
+- b. der Lehrplan vom 17. Januar 1995[^10] für den beruflichen Unterricht der Architekturmodellbauerin oder des Architekturmodellbauers.
 
-412.101.222.29
+<sup>2</sup> Die Genehmigung des Reglements vom 9. Oktober 2001 über die Einführungskurse für Architekturmodellbauer-Lehrlinge wird widerrufen.
 
-7. Abschnitt:
-Lerndokumentation, Bildungsbericht und Leistungsdokumentation
-Art. 12
+###### Art. 25 Übergangsbestimmungen
 
-Lerndokumentation
+<sup>1</sup> Lernende, die ihre Bildung als Architekturmodellbauerin oder Architekturmodellbauer vor dem 1. Januar 2017 begonnen haben, schliessen sie nach bisherigem Recht ab.
 
-1 Die lernende Person führt während der Bildung in beruflicher Praxis eine Lern-
+<sup>2</sup> Wer das Qualifikationsverfahren mit Abschlussprüfung für Architekturmodellbauerin oder Architekturmodellbauer bis zum 31. Dezember 2022 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-dokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit
-den zu erwerbenden Handlungskompetenzen festhält.
-2 Die
+###### Art. 26 Inkrafttreten
 
-Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
-Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
-Art. 13
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2017 in Kraft.
 
-Bildungsbericht
+<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–21) treten am 1. Januar 2021 in Kraft.
 
-1 Die
-
-Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den
-Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt
-sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über
-die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie
-oder er bespricht den Bildungsbericht mit der lernenden Person.
-
-2 Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren
-
-wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen.
-Sie halten die getroffenen Entscheide und Massnahmen schriftlich fest.
-3 Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten
-
-Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
-4 Werden die Ziele der vereinbarten Massnahmen nicht erreicht oder ist der Ausbil-
-
-dungserfolg gefährdet, teilt die Berufsbildnerin oder der Berufsbildner dies den
-Vertragsparteien und der kantonalen Behörde schriftlich mit.
-Art. 14
-
-Leistungsdokumentation in der Berufsfachschule
-
-Die Berufsfachschulen dokumentieren die Leistungen der Lernenden in den unterrichteten Handlungskompetenzbereichen und in der Allgemeinbildung und stellen
-ihnen am Ende jedes Semesters ein Zeugnis aus.
-
-8. Abschnitt:8 Qualifikationsverfahren
-Art. 15
-
-Zulassung
-
-Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
-absolviert hat:
-a.
-8
-
-nach den Bestimmungen dieser Verordnung;
-In Kraft ab 1. Jan. 2021.
-
-7
-
-412.101.222.29
-
-Berufsbildung
-
-b.
-
-in einer vom Kanton dafür anerkannten Bildungsinstitution; oder
-
-c.
-
-ausserhalb eines geregelten Bildungsganges und:
-1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-2. von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der
-Architekturmodellbauerin EFZ oder des Architekturmodellbauers EFZ
-erworben hat, und
-3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
-
-Art. 16
-
-Gegenstand
-
-In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
-nach Artikel 4 erworben worden sind.
-Art. 17
-
-Umfang und Durchführung des Qualifikationsverfahrens
-mit Abschlussprüfung
-
-1 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompe-
-
-tenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
-a.
-
-Praktische Arbeit. Die zuständige kantonale Behörde entscheidet, in welcher
-der folgenden beiden Prüfungsformen diese Arbeit erbracht werden muss:
-1. Als vorgegebene praktische Arbeit (VPA) im Umfang von 32 Stunden.
-Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die
-geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der
-überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden. Der
-Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
-
-2.
-
-8
-
-Position
-
-Handlungskompetenzbereiche
-
-Gewichtung
-
-1
-2
-
-Planen der Aufträge und Organisieren der Arbeiten
-Entwerfen und Gestalten von Architekturmodellen
-
-30 %
-70 %
-
-Als individuelle praktische Arbeit (IPA) im Umfang von 40–120 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen
-Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig
-ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-Der
-Qualifikationsbereich
-beinhaltet
-alle
-Handlungskompetenzbereiche und umfasst die folgenden Positionen
-mit den nachstehenden Gewichtungen:
-
-Berufliche Grundbildung Architekturmodellbauerin/
-Architekturmodellbauer mit EFZ. V des SBFI
-
-b.
-
-c.
-
-412.101.222.29
-
-Position
-
-Handlungskompetenzbereiche
-
-Gewichtung
-
-1
-2
-3
-4
-
-Ausführung und Resultat der Arbeit
-Dokumentation
-Präsentation
-Fachgespräch
-
-60 %
-10 %
-10 %
-20 %
-
-Berufskenntnisse, im Umfang von vier Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Der Qualifikationsbereich Berufskenntnisse umfasst die folgenden Handlungskompetenzbereiche, die schriftlich im nachstehenden Umfang geprüft und wie folgt
-gewichtet werden:
-Position
-
-Handlungskompetenzbereiche
-
-Dauer
-
-Gewichtung
-
-1
-2
-
-Planen der Aufträge und Organisieren der Arbeiten
-Entwerfen und Gestalten von Architekturmodellen
-
-90 Min. 35 %
-150 Min. 65 %
-
-Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 20069 über die Mindestvorschriften für die
-Allgemeinbildung in der beruflichen Grundbildung.
-
-2 In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen
-
-oder -experten die Leistungen.
-Art. 18
-
-Bestehen, Notenberechnung, Notengewichtung
-
-1 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
-
-a.
-
-der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4
-bewertet wird; und
-
-b.
-
-die Gesamtnote mindestens 4 beträgt.
-
-2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
-
-gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und
-der gewichteten Erfahrungsnote.
-3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
-
-Summe der acht Semesterzeugnisnoten für den Unterricht in den Berufskenntnissen.
-4 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
-
-tet:
-
-9
-
-a.
-
-praktische Arbeit: 50 %;
-
-b.
-
-Berufskenntnisse: 15 %;
-
-c.
-
-Allgemeinbildung: 20 %
-
-d.
-
-Erfahrungsnote 15 %.
-
-SR 412.101.241
-
-9
-
-412.101.222.29
-Art. 19
-
-Berufsbildung
-
-Wiederholungen
-
-1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
-2 Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit
-
-zu wiederholen.
-3 Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufs-
-
-kenntnissen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der
-Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
-Art. 20
-
-Spezialfall
-
-1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
-
-Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote.
-2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
-
-tet:
-a.
-
-praktische Arbeit: 50 %;
-
-b.
-
-Berufskenntnisse: 30 %;
-
-c.
-
-Allgemeinbildung: 20 %.
-
-9. Abschnitt:10 Ausweise und Titel
-Art. 21
-1 Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenös-
-
-sische Fähigkeitszeugnis (EFZ).
-2 Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Architektur-
-
-modellbauerin EFZ» oder «Architekturmodellbauer EFZ» zu führen.
-3 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
-
-erworben worden, so werden im Notenausweis aufgeführt:
-
-10
-
-10
-
-a.
-
-die Gesamtnote;
-
-b.
-
-die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
-dem Vorbehalt von Artikel 20 Absatz 1, die Erfahrungsnote.
-
-In Kraft ab 1. Jan. 2021.
-
-Berufliche Grundbildung Architekturmodellbauerin/
-Architekturmodellbauer mit EFZ. V des SBFI
-
-412.101.222.29
-
-10. Abschnitt: Qualitätsentwicklung und Organisation
-Art. 22
-
-Schweizerische Kommission für Berufsentwicklung und Qualität für
-Architekturmodellbauerin und Architekturmodellbauer
-
-1 Die Schweizerische Kommission für Berufsentwicklung und Qualität für Architek-
-
-turmodellbauerin und Architekturmodellbauer setzt sich zusammen aus:
-a.
-
-drei bis sechs Vertreterinnen oder Vertretern der Association Romande
-des Maquettistes Professionnels (ARMP) und des Verbandes Architekturmodellbau (VAM);
-
-b.
-
-einer Vertreterin oder einem Vertreter der Fachlehrerschaft;
-
-c.
-
-je mindestens einer Vertreterin oder einem Vertreter des Bundes und der
-Kantone.
-
-2 Die Sprachregionen müssen gebührend vertreten sein.
-3 Die Kommission konstituiert sich selbst.
-4 Sie hat insbesondere folgende Aufgaben:
-
-a.
-
-Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische
-und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
-
-b.
-
-Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
-
-c.
-
-Sie stellt der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans, sofern die beobachteten Entwicklungen eine Anpassung des Bildungsplans erfordern.
-
-d.
-
-Sie nimmt Stellung zu den Instrumenten für die Validierung von Bildungsleistungen.
-
-e.
-
-Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über
-die Qualifikationsverfahren.
-
-Art. 23
-
-Trägerschaft und Organisation der überbetrieblichen Kurse
-
-1 Träger für die überbetrieblichen Kurse sind:
-
-a.
-
-die Association Romande des Maquettistes Professionnels (ARMP);
-
-b.
-
-der Verband Architekturmodellbau (VAM).
-
-2 Die Kantone können die Durchführung der überbetrieblichen Kurse unter Mitwir-
-
-kung der zuständigen Organisationen der Arbeitswelt einer anderen Trägerschaft
-übertragen, namentlich wenn die Qualität oder die Durchführung der überbetrieblichen Kurse nicht mehr gewährleistet ist.
-11
-
-412.101.222.29
-
-Berufsbildung
-
-3 Die Kantone regeln mit der Trägerschaft die Organisation und Durchführung der
-
-überbetrieblichen Kurse.
-4 Die zuständigen Behörden der Kantone haben jederzeit Zutritt zu den Kursen.
-
-11. Abschnitt: Schlussbestimmungen
-Art. 24
-
-Aufhebung anderer Erlasse und Widerruf einer Genehmigung
-
-1 Es werden aufgehoben:
-
-a.
-
-das Reglement vom 17. Januar 199511 über die Ausbildung und die Lehrabschlussprüfung der Architekturmodellbauerin oder des Architekturmodellbauers;
-
-b.
-
-der Lehrplan vom 17. Januar 199512 für den beruflichen Unterricht der Architekturmodellbauerin oder des Architekturmodellbauers.
-
-2 Die Genehmigung des Reglements vom 9. Oktober 2001 über die Einführungskurse für Architekturmodellbauer-Lehrlinge wird widerrufen.
-
-Art. 25
-
-Übergangsbestimmungen
-
-1 Lernende, die ihre Bildung als Architekturmodellbauerin oder Architekturmodell-
-
-bauer vor dem 1. Januar 2017 begonnen haben, schliessen sie nach bisherigem Recht
-ab.
-2 Wer
-
-das Qualifikationsverfahren mit Abschlussprüfung für Architekturmodellbauerin oder Architekturmodellbauer bis zum 31. Dezember 2022 wiederholt, kann
-verlangen, nach bisherigem Recht beurteilt zu werden.
-Art. 26
-
-Inkrafttreten
-
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2017 in Kraft.
-2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–21)
-treten am 1. Januar 2021 in Kraft.
-
-11
-12
-
-12
-
-BBl 1995 III 441
-BBl 1995 III 441
+[^1]: SR 412.10
+[^2]: SR 412.101
+[^3]: SR 822.115
+[^4]: Fassung gemäss Ziff. I 170 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^5]: Fassung gemäss Ziff. II 170 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^6]: SR 412.101.241
+[^7]: Fassung gemäss Ziff. III 40 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^8]: SR 412.101.241
+[^9]: BBl 1995 III 441
+[^10]: BBl 1995 III 441
