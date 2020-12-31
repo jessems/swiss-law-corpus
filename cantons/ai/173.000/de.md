@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/2540/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/838"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Gerichtsorganisationsgesetz
 (GOG)
-vom 25. April 2010 (Stand 1. August 2014)
+vom 25. April 2010 (Stand 1. Januar 2021)
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
 1872,
@@ -329,10 +329,15 @@ Art. 18
 
 b. Ausnahmen
 
-Der Präsident entscheidet in dessen Zuständigkeits- und Aufsichtsbereich,
-ob Gerichtsakten herauszugeben oder über Gerichtsverfahren Auskünfte zu
-erteilen sind.
+Über die Herausgabe von Gerichtsakten oder die Erteilung von Auskünften
+über Gerichtsverfahren entscheidet: *
 1
+
+a) *
+b) *
+
+der Gerichtspräsident für sein Gericht;
+der Bezirksgerichtspräsident bei Vermittlern und Schlichtungsstellen.
 
 Vorbehalten bleibt eine allgemeine Regelung der Ausnahmen vom Amtsgeheimnis durch Reglement oder Weisung.
 2
@@ -353,41 +358,83 @@ Zuständigkeit
 
 Die Aufsicht obliegt:
 
-a)
-b)
+a) *
+b) *
 
-dem Bezirksgerichtspräsidenten über die Vermittler und die Schlichtungsstellen;
-dem Kantonsgerichtspräsidenten über die Rechtspflege im Allgemeinen, insbesondere über den Bezirksgerichtspräsidenten, das Bezirksgericht und das Jugendgericht.
+dem Kantonsgerichtspräsidenten über das Bezirksgericht und das
+Jugendgericht;
+dem Bezirksgerichtspräsidenten über die Vermittler und die Schlichtungsstellen.
 
-Das Bezirksgericht und das Jugendgericht erstatten dem Kantonsgerichtspräsidenten jährlich Statistiken über ihre Amtstätigkeit. Ein Fall gilt in der
-Statistik als erledigt, wenn der Endentscheid versandt ist.
+Der Kantonsgerichtspräsident kann zudem zur Gewährleistung einer zielgerichteten und gleichförmigen Rechtspflege allgemeine Weisungen erlassen, die auch in den Aufsichtsbereich des Bezirksgerichtspräsidenten reichen können und dessen Weisungen vorgehen. *
 2
 
 6
 
 Kanton Appenzell Innerrhoden
+
+173.000
+
+Der Kantonsgerichtspräsident kann zur Wahrnehmung der Aufsicht weitere
+Mitglieder des Kantonsgerichts beiziehen. *
+3
+
+Der Kantons- und der Bezirksgerichtspräsident sind unter Vorbehalt anderweitiger gesetzlicher Regelungen in ihrem Aufsichtsbereich für Aufsichtsbeschwerden zuständig. *
+4
+
 Art. 21
 1
 
 Weisungen
 
-Die Aufsichtsbehörde kann Weisungen über die Geschäftsführung erteilen.
+Die Aufsicht umfasst: *
+
+a) *
+b) *
+c) *
+
+die organisatorischen, administrativen und personellen Belange;
+die Abwicklung der Fälle (Geschäftsführung), ausgenommen die
+Rechtsanwendung im konkreten Einzelfall;
+die Beurteilung von Aufsichtsbeschwerden, soweit die Rüge nicht mit
+einem anderen Rechtsmittel geltend gemacht werden kann oder
+konnte.
+
+Die Aufsichtsbehörde hat zur Wahrnehmung ihrer Aufgabe ein Einsichtsund Auskunftsrecht, und sie kann Weisungen erteilen. In Verfahrensakten
+kann sie nur Einsicht nehmen, wenn dies für die Beurteilung einer Aufsichtsbeschwerde erforderlich ist oder das Verfahren rechtskräftig abgeschlossen
+ist. *
+2
+
+3
+
+Jährlich erstatten über ihre Amtstätigkeit mit Statistiken Bericht: *
+
+a)
+b)
+
+das Bezirksgericht und das Jugendgericht dem Kantonsgerichtspräsidenten;
+die Vermittler und die Schlichtungsstellen dem Bezirksgerichtspräsidenten.
 
 Art. 22
 1
 
-173.000
-
 Oberaufsicht des Grossen Rates
 
-Die Gerichte unterstehen der Oberaufsicht des Grossen Rates.
+Der Grosse Rat hat die Oberaufsicht über die Gerichte. *
 
-Der Kantonsgerichtspräsident erstattet dem Grossen Rat jährlich Bericht
-über die Amtsführung der Gerichte.
+Er nimmt jährlich den Bericht des Kantonsgerichtspräsidenten über die
+Amtsführung der Gerichte entgegen; er kann für die Berichterstattung Weisungen erteilen. *
 2
 
+Der Grosse Rat kann eine Kommission bezeichnen, die bei Bedarf Gespräche mit dem Kantonsgerichtspräsidenten führt. Die Kommission erstattet
+dem Grossen Rat in angemessener Weise Bericht. *
+3
+
+7
+
+173.000
 Art. 23
 
+Kanton Appenzell Innerrhoden
 Lastenteilung
 a. Kanton
 
@@ -428,12 +475,6 @@ Der Richter ist in der Rechtsprechung unabhängig und nur an das Recht
 gebunden.
 1
 
-7
-
-173.000
-
-Kanton Appenzell Innerrhoden
-
 Ein Rückweisungsentscheid bindet die untere Instanz an die Rechtsauffassung, die ihm zugrunde liegt.
 2
 
@@ -450,7 +491,12 @@ Stimmenthaltung ist nicht zulässig.
 
 Bei Stimmengleichheit gibt die Stimme des Präsidenten den Ausschlag.
 
+8
+
+Kanton Appenzell Innerrhoden
 Art. 27
+
+173.000
 
 b. Änderung der Zusammensetzung
 
@@ -491,14 +537,9 @@ oder die amtliche Verteidigung bewilligt wird, zu einem reduzierten Tarif zu
 übernehmen.
 3
 
-8
-
-Kanton Appenzell Innerrhoden
 Art. 30
 
-173.000
-
-Bevollmächtigte Regel
+Weitere Vertretungen und Verbeiständungen *
 
 Soweit das Gesetz es nicht ausdrücklich ausschliesst, kann eine Partei die
 Prozessführung oder Verbeiständung vor den Gerichten Personen, die mit
@@ -510,8 +551,12 @@ Die Handlungen und Unterlassungen des Bevollmächtigten sind für den
 Vollmachtgeber ebenso verbindlich, wie wenn sie von ihm selbst ausgegangen wären.
 2
 
+9
+
+173.000
 Art. 31
 
+Kanton Appenzell Innerrhoden
 Vollmacht
 a. Form
 
@@ -545,12 +590,6 @@ c. Erlöschen
 Die Prozessvollmacht erlischt mit dem Tode, mit dem Verlust der Handlungsfähigkeit und dem Konkurse des Vollmachtgebers oder des Bevollmächtigten. Tritt dieser Fall beim Vollmachtgeber ein, so bleibt der Bevollmächtigte verpflichtet, die zur Wahrung der Interessen des Auftraggebers erforderlichen Vorkehren zu treffen, bis der Rechtsnachfolger oder die zur Interessenwahrung verpflichtete Behörde in der Lage ist, es selbst zu tun.
 1
 
-9
-
-173.000
-
-Kanton Appenzell Innerrhoden
-
 Die Vollmacht erlischt ferner durch Widerruf seitens des Vollmachtgebers
 oder durch Verzicht des Bevollmächtigten. Im letzteren Falle ist der Bevollmächtigte aber verpflichtet, noch während 14 Tagen für den Vollmachtgeber
 zu handeln, soweit dies nötig ist, um ihn vor Rechtsnachteilen zu schützen.
@@ -560,7 +599,12 @@ Widerruf und Verzicht sind der Gegenpartei und dem Gerichte mitzuteilen;
 sie erlangen diesem gegenüber erst Gültigkeit mit dieser Mitteilung.
 3
 
+10
+
+Kanton Appenzell Innerrhoden
 Art. 34
+
+173.000
 
 Handeln ohne Vollmacht
 
@@ -609,16 +653,10 @@ geheim.
 Die Öffentlichkeit ist ausgeschlossen:
 
 a)
-10
+b)
 
 wenn ohne Verhandlung aufgrund schriftlicher Eingaben entschieden
 wird;
-
-Kanton Appenzell Innerrhoden
-b)
-
-173.000
-
 wenn ein überwiegendes öffentliches Interesse oder schutzwürdige
 Privatinteressen es erfordern.
 
@@ -626,8 +664,12 @@ Der Gerichtspräsident kann im Fall des Ausschlusses der Öffentlichkeit
 einzelne Personen zulassen, wenn ein begründetes Interesse geltend gemacht wird und aus ihrer Anwesenheit keine Nachteile erwachsen.
 3
 
+11
+
+173.000
 Art. 38
 
+Kanton Appenzell Innerrhoden
 b. Beschränkung
 
 Zuhörer werden zu den öffentlichen Verhandlungen zugelassen, soweit
@@ -680,21 +722,25 @@ Der Präsident kann während des Verfahrens seine Befugnisse einem Gerichtsmitgl
 2
 
 Er leitet Haupt- und Schlussverhandlung selbst.
-11
 
-173.000
 Art. 42
 1
-
-Kanton Appenzell Innerrhoden
-Präsidialentscheid
 
 Der Präsident kann entscheiden über:
 
 a)
-b)
+
+12
+
+Präsidialentscheid
 
 Nichteintreten auf offensichtlich verspätete oder sonstwie unzulässige und unbegründete Eingaben;
+
+Kanton Appenzell Innerrhoden
+b)
+
+173.000
+
 Abschreibung eines Verfahrens, wenn kein Urteil und kein Nichteintretensbescheid zu fällen ist.
 
 Er begründet das Erkenntnis kurz und setzt den Beteiligten eine Frist von
@@ -744,18 +790,18 @@ Der Gebührenrahmen erhöht sich in besonders aufwendigen Fällen und
 bei Streitwerten von mehr als Fr. 1'000'000.-- auf das Vierfache.
 2
 
-12
-
-Kanton Appenzell Innerrhoden
-
-173.000
-
 Der Gebührenrahmen ist indexgebunden (Landesindex der Konsumentenpreise, Stand 31. März 2010).
 3
 
 Die nähere Ausgestaltung des Gebührentarifs wird durch den Grossen Rat
 auf dem Verordnungsweg geregelt.
 4
+
+13
+
+173.000
+
+Kanton Appenzell Innerrhoden
 
 D. Schlussbestimmungen
 Art. 46
@@ -780,7 +826,7 @@ Der Grosse Rat bestimmt das Inkrafttreten dieses Gesetzes1).
 
 Gemäss GrRB vom 6. Dezember 2010 am 1. Januar 2011 in Kraft getreten.
 
-13
+14
 
 173.000
 
@@ -937,7 +983,203 @@ geändert
 
 -
 
-14
+28.04.2019
+
+01.01.2021
+
+Art. 18 Abs. 1
+
+geändert
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 18 Abs. 1, a)
+
+eingefügt
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 18 Abs. 1, b)
+
+eingefügt
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 20 Abs. 1, a)
+
+geändert
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 20 Abs. 1, b)
+
+geändert
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 20 Abs. 2
+
+geändert
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 20 Abs. 3
+
+eingefügt
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 20 Abs. 4
+
+eingefügt
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 21 Abs. 1
+
+geändert
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 21 Abs. 1, a)
+
+eingefügt
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 21 Abs. 1, b)
+
+eingefügt
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 21 Abs. 1, c)
+
+eingefügt
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 21 Abs. 2
+
+eingefügt
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 21 Abs. 3
+
+eingefügt
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 22 Abs. 1
+
+geändert
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 22 Abs. 2
+
+geändert
+
+2020-27
+
+28.04.2019
+
+01.01.2021
+
+Art. 22 Abs. 3
+
+eingefügt
+
+2020-27
+
+15
+
+173.000
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+28.04.2019
+
+01.01.2021
+
+Art. 30
+
+Titel geändert
+
+2020-27
+
+16
 
 173.000
 
@@ -1054,6 +1296,36 @@ geändert
 
 -
 
+Art. 18 Abs. 1
+
+28.04.2019
+
+01.01.2021
+
+geändert
+
+2020-27
+
+Art. 18 Abs. 1, a)
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-27
+
+Art. 18 Abs. 1, b)
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-27
+
 Art. 20
 
 29.04.2012
@@ -1063,6 +1335,156 @@ Art. 20
 geändert
 
 -
+
+Art. 20 Abs. 1, a)
+
+28.04.2019
+
+01.01.2021
+
+geändert
+
+2020-27
+
+Art. 20 Abs. 1, b)
+
+28.04.2019
+
+01.01.2021
+
+geändert
+
+2020-27
+
+Art. 20 Abs. 2
+
+28.04.2019
+
+01.01.2021
+
+geändert
+
+2020-27
+
+Art. 20 Abs. 3
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-27
+
+Art. 20 Abs. 4
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-27
+
+Art. 21 Abs. 1
+
+28.04.2019
+
+01.01.2021
+
+geändert
+
+2020-27
+
+Art. 21 Abs. 1, a)
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-27
+
+Art. 21 Abs. 1, b)
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-27
+
+Art. 21 Abs. 1, c)
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-27
+
+Art. 21 Abs. 2
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-27
+
+Art. 21 Abs. 3
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-27
+
+Art. 22 Abs. 1
+
+28.04.2019
+
+01.01.2021
+
+geändert
+
+2020-27
+
+Art. 22 Abs. 2
+
+28.04.2019
+
+01.01.2021
+
+geändert
+
+2020-27
+
+Art. 22 Abs. 3
+
+28.04.2019
+
+01.01.2021
+
+eingefügt
+
+2020-27
+
+Art. 30
+
+28.04.2019
+
+01.01.2021
+
+Titel geändert
+
+2020-27
 
 Art. 31 Abs. 2
 
@@ -1084,6 +1506,22 @@ eingefügt
 
 -
 
+17
+
+173.000
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 46a
 
 11.03.2014
@@ -1094,4 +1532,4 @@ aufgehoben
 
 -
 
-15
+18
