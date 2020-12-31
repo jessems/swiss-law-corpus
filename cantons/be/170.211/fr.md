@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191754/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192533/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les conférences régionales (OCR)
-du 24.10.2007 (état au 01.11.2020)
+du 24.10.2007 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 139, alinéa 1 de la loi du 16 mars 1998 sur les communes (LCo 1)),
@@ -230,10 +230,9 @@ de l'arrondissement administratif de la Haute-Argovie (faisant partie de la rég
 Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach,
 Busswil bei Melchnau, Eriswil, Farnern, Gondiswil, Graben, Heimenhausen,
 Herzogenbuchsee, Huttwil, Inkwil, Langenthal, Lotzwil, Madiswil, Melchnau,
-Niederbipp, Niederönz, Oberbipp, Obersteckholz, Ochlenberg, Oeschenbach,
-Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen,
-Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei
-Niederbipp, Walliswil bei Wangen, Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wynau, Wyssachen. *
+Niederbipp, Niederönz, Oberbipp, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei Niederbipp,
+Walliswil bei Wangen, Walterswil (BE), Wangen an der Aare, Wangenried,
+Wiedlisbach, Wynau, Wyssachen. *
 Art. A1-3 Conférence régionale de l'Emmental
 1
 Périmètre: La conférence régionale de l'Emmental englobe le territoire de l'arrondissement administratif de l'Emmental (faisant partie de la région administrative de l'Emmental-Haute-Argovie) qui comprend les communes énumérées
@@ -247,9 +246,7 @@ ci-dessous.
 
 Aefligen, Affoltern im Emmental, Alchenstorf, Bätterkinden, Burgdorf, Dürrenroth, Eggiwil, Ersigen, Hasle bei Burgdorf, Heimiswil, Hellsau, Hindelbank,
 Höchstetten, Kernenried, Kirchberg (BE), Koppigen, Krauchthal, Langnau im
-Emmental, Lauperswil, Lützelflüh, Lyssach, Mötschwil, Oberburg, Röthenbach
-im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti
-bei Lyssach, Schangnau, Signau, Sumiswald, Trachselwald, Trub, Trubschachen, Utzenstorf, Wiler bei Utzenstorf, Willadingen, Wynigen, Zielebach. *
+Emmental, Lauperswil, Lützelflüh, Lyssach, Oberburg, Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti bei Lyssach, Schangnau, Signau, Sumiswald, Trachselwald, Trub, Trubschachen, Utzenstorf, Wiler bei Utzenstorf, Willadingen, Wynigen, Zielebach. *
 Art. A1-4 Conférence régionale de Berne-Mittelland
 1
 Périmètre: La conférence régionale de Berne-Mittelland englobe le territoire
@@ -261,9 +258,9 @@ Allmendingen, Arni (BE), Bäriswil, Belp, Bern, Biglen, Bolligen, Bowil, Bremgar
 Grosshöchstetten, Guggisberg, Gurbrü, Häutligen, Herbligen, Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchlindach, Köniz, Konolfingen, Kriechenwil, Landiswil, Laupen, Linden, Mattstetten, Meikirch,
 Mirchel, Moosseedorf, Mühleberg, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen, Niedermuhlern, Oberbalm,
 Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Ostermundigen, Riggisberg,
-Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schwarzenburg, Stettlen, Thurnen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen, Wichtrach,
-Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil, Zollikofen, Zuzwil
-(BE). *
+Rubigen, Rüeggisberg, Rüschegg, Schwarzenburg, Stettlen, Thurnen, Toffen,
+Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen, Wichtrach, Wiggiswil,
+Wileroltigen, Wohlen bei Bern, Worb, Zäziwil, Zollikofen, Zuzwil (BE). *
 Art. A1-5 Conférence régionale de Thoune-Oberland occidental
 1
 Périmètre: La conférence régionale de Thoune-Oberland occidental englobe
@@ -332,6 +329,9 @@ Décision
 06.11.2019
 06.11.2019
 02.09.2020
+14.10.2020
+14.10.2020
+16.12.2020
 
 Entrée en vigueur
 01.01.2008
@@ -364,6 +364,9 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.11.2020
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -401,8 +404,14 @@ Art. A1-2 al. 2
 Art. A1-4 al. 2
 Art. A1-5 al. 2
 Art. 9 al. 2
+Art. A1-2 al. 2
+Art. A1-3 al. 2
+Art. A1-4 al. 2
 
 première version
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -463,6 +472,9 @@ modifié
 19-068
 19-068
 20-091
+20-104
+20-104
+20-141
 
 9
 
@@ -487,7 +499,10 @@ Art. A1-2 al. 2
 Art. A1-2 al. 2
 Art. A1-2 al. 2
 Art. A1-2 al. 2
+Art. A1-2 al. 2
 Art. A1-3 al. 2
+Art. A1-3 al. 2
+Art. A1-4 al. 2
 Art. A1-4 al. 2
 Art. A1-4 al. 2
 Art. A1-4 al. 2
@@ -518,7 +533,9 @@ Art. A1-6 al. 2
 01.12.2010
 28.10.2015
 06.11.2019
+14.10.2020
 28.10.2015
+14.10.2020
 15.10.2008
 15.10.2008
 11.11.2009
@@ -531,6 +548,7 @@ Art. A1-6 al. 2
 22.11.2017
 28.11.2018
 06.11.2019
+16.12.2020
 06.11.2013
 06.11.2019
 06.11.2013
@@ -550,7 +568,9 @@ Entrée en vigueur
 01.01.2011
 01.01.2016
 01.01.2020
+01.01.2021
 01.01.2016
+01.01.2021
 01.01.2010
 01.01.2009
 01.01.2010
@@ -563,6 +583,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2014
 01.01.2020
 01.01.2014
@@ -572,6 +593,9 @@ Modification
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -616,7 +640,9 @@ modifié
 10-105
 15-89
 19-068
+20-104
 15-89
+20-104
 08-115
 08-115
 09-142
@@ -629,6 +655,7 @@ modifié
 17-063
 18-101
 19-068
+20-141
 13-98
 19-068
 13-98
