@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.611"
 title: "Ausführungsbestimmungen zur Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2016-03-15"
-source: "https://www.lexfind.ch/tolv/70277/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/220902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13878"
 format: "pdf"
 ---
@@ -13,7 +13,8 @@ format: "pdf"
 Ausführungsbestimmungen
 zur Verordnung betreffend die Einführung des
 Kindes- und Erwachsenenschutzrechts
-vom 12. Juni 2012 (Stand 15. März 2016)
+(AB KESR)
+vom 12. Juni 2012 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 3 Absatz 3, 23 Absatz 3, 24 Absatz 3, 25 und 29 der
 Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 3. Mai 2012 (EV KESR) 1),
@@ -22,8 +23,6 @@ beschliesst:
 Art. 1
 
 Einzelzuständigkeit
-
-1
 
 In die Zuständigkeit eines Mitgliedes fallen folgende Geschäfte des Kindesschutzes:
 a.
@@ -43,6 +42,8 @@ Abs. 2 und 298b Abs. 4 ZGB);
 g. * …
 h. * Feststellung der gemeinsamen elterlichen Sorge (Art. 298a Abs. 1
 und 2 ZGB);
+1
+
 1)
 2)
 
@@ -85,8 +86,6 @@ q1. * Anordnung von vorsorglichen und superprovisorischen Massnahmen (Art. 445 Z
 r.
 Erhebung eines Strafantrags (Art. 30 Abs. 2 des Schweizerischen
 Strafgesetzbuches5)).
-2
-
 In die Zuständigkeit eines Mitgliedes fallen folgende Geschäfte des Erwachsenenschutzes:
 a.
 Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrages sowie Einweisung der beauftragten Person in ihre Pflichten (Art. 363
@@ -94,6 +93,7 @@ und 364 ZGB);
 b.
 Zustimmung zu Rechtshandlungen des Ehegatten im Rahmen der
 ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB);
+2
 
 3)
 4)
@@ -142,10 +142,9 @@ Art. 2
 
 Erweiterung des Spruchkörpers
 
-1
-
 Das einzelzuständige Mitglied ist in besonderen Fällen berechtigt, die
 Sache dem Kollegium zum Entscheid vorzulegen.
+1
 
 6)
 
@@ -158,8 +157,6 @@ Art. 3
 
 Abgeltung
 
-1
-
 Den Gemeinden werden jährlich, bis spätestens Mitte Februar des dem
 Rechnungsjahr folgenden Jahres, verrechnet bzw. in Rechnung gestellt:
 a.
@@ -168,36 +165,37 @@ KESR) durch das Finanzdepartement;
 b.
 die Kosten der Massnahmen, die vom Kanton vorfinanziert wurden
 und nicht aus dem Vermögen der betroffenen Person bezahlt werden können (Art. 24 EV KESR), durch die Kindes- und Erwachsenenschutzbehörde.
+1
+
 3. Entschädigungen und Spesenersatz
 Art. 4
 
 Allgemeines
 
-1
-
 Die Kindes- und Erwachsenenschutzbehörde legt die Entschädigung
 und den Spesenersatz der Beiständinnen und Beistände in der Regel mit
 der Abnahme des Rechenschaftsberichtes fest.
-2
+1
 
 Die Entschädigung und der Spesenersatz werden dem verwalteten Vermögen der betreuten Person belastet oder unterstützungspflichtigen Dritten in Rechnung gestellt, soweit dies zumutbar erscheint.
-3
+2
 
 Bei Vermögenslosigkeit oder Fehlen von unterstützungspflichtigen Dritten werden die Entschädigung und der Spesenersatz von der zuständigen
 Einwohnergemeinde getragen. Als vermögenslos gilt eine Person, deren
 Reinvermögen weniger als Fr. 25 000.– beträgt.
-4
+3
 
 Bei Schlussberichten zufolge Tod der betreuten Person werden die Entschädigung und der Spesenersatz dem Nachlassvermögen belastet, soweit dieses ausreicht. Die restlichen Kosten trägt die zuständige
 Einwohnergemeinde.
-5
+4
 
 Private Mandatsträger können auf eine Entschädigung zu Gunsten des
 Vermögens der betreuten Person verzichten. Der Verzicht ist bei Abnahme des Rechenschaftsberichtes ausdrücklich der Kindes- und Erwachsenenschutzbehörde mitzuteilen.
-6
+5
 
 Die Kindes- und Erwachsenenbehörde kann in einem Reglement die
 Entschädigung und den Spesenersatz näher regeln.
+6
 
 4
 
@@ -206,126 +204,132 @@ Art. 5
 
 Bemessung der Entschädigung
 
-1
-
 Die Entschädigung richtet sich nach dem Umfang und der Komplexität
 der Aufgaben, die den Beiständinnen und Beiständen durch das eidgenössische oder kantonale Recht sowie durch die Kindes- und Erwachsenenschutzbehörde zugewiesen werden.
-2
+1
 
 Bemühungen, die nicht zu den eigentlichen Aufgaben der Beiständinnen
 oder Beistände gehören, jedoch notwendig sind, können separat entschädigt werden.
-3
+2
 
 Solche Bemühungen sind vorgängig mit der Kindes- und Erwachsenenschutzbehörde zu vereinbaren.
+3
+
 Art. 6
 
 Höhe der Entschädigung und des Spesenersatzes
 
+Die Entschädigung der Beiständin oder des Beistandes für die Mandatsführung beträgt höchstens Fr. 5 000.– pro Jahr. *
 1
-
-Die Entschädigung der Beiständin oder des Beistandes für die Mandatsführung beträgt mindestens Fr. 350.–, jedoch höchstens Fr. 5 000.– pro
-Jahr.
-2
 
 Ausnahmsweise kann eine höhere Entschädigung festgelegt werden,
 wenn sehr umfangreiche, komplexe oder spezielle Aufgaben übertragen
 wurden.
+2
+
+Fahrspesen werden zusätzlich mit einer jährlichen Pauschale im Betrage von Fr. 100.– bis maximal Fr. 300.–, je nach Aufwand, abgegolten. Höhere Fahrspesen sind gesamthaft detailliert auszuweisen.
 3
 
-Fahrspesen werden zusätzlich mit einer jährlichen Pauschale im Betrage von Fr. 100.– bis maximal Fr. 300.–, je nach Aufwand, abgegolten.
-Höhere Fahrspesen sind gesamthaft detailliert auszuweisen.
+Für die Barauslagen wie Porti, Telefon usw. kann anstelle einer detaillierten Abrechnung eine Jahrespauschale von in der Regel Fr. 200.– bezogen werden. Höhere Barauslagen sind gesamthaft detailliert auszuweisen.
 4
 
-Für die Barauslagen wie Porti, Telefon usw. kann anstelle einer detaillierten Abrechnung eine Jahrespauschale von in der Regel Fr. 200.– bezogen werden. Höhere Barauslagen sind gesamthaft detailliert auszuweisen.
 Art. 7
 
 Entschädigung von privaten Fachpersonen
 
-1
-
 Für die Entschädigung von privaten Fachpersonen, insbesondere von
-Rechtsanwälten und Treuhändern, gelten grundsätzlich die Ansätze
-gemäss Art. 6 dieser Ausführungsbestimmungen.
-2
+Rechtsanwälten und Treuhändern, gelten grundsätzlich die Ansätze gemäss Art. 6 dieser Ausführungsbestimmungen.
+1
 
 Sind mit der Mandatsführung Aufgaben verbunden, die spezifische
 Fachkenntnisse voraussetzen und sich nicht mit den Aufgaben der Beiständin oder des Beistandes decken, kann die Entschädigung gemäss
 detaillierten Honorarnoten nach Ermessen festgesetzt werden. Soweit
 vorhanden sind die unteren Tarife des jeweiligen Berufsverbundes heranzuziehen.
+2
 
 5
 
 211.611
 4. Schluss- und Übergangsbestimmungen
+Art. 7a *
+
+Hinterlegung von Vorsorgeaufträgen
+
+Personen mit Wohnsitz im Kanton Obwalden können ihre Vorsorgeaufträge bei der Kindes- und Erwachsenenschutzbehörde hinterlegen.
+1
+
+Bei einem Wohnsitzwechsel in einen anderen Kanton hat die hinterlegende Person den Vorsorgeauftrag bei der Kindes- und Erwachsenenschutzbehörde abzuholen und gegebenenfalls das Zivilstandsamt über
+den neuen Hinterlegungsort zu informieren.
+2
+
 Art. 8
 
 Übergabe der Akten
 
-1
-
 Die kommunalen Vormundschaftsbehörden übergeben die Akten der
 hängigen Fälle bis spätestens 31. Dezember 2012 der Kindes- und Erwachsenenschutzbehörde gemäss deren Anweisungen.
-2
+1
 
 Die Akten der abgeschlossenen Fälle behalten die Vormundschaftsbehörden in den Gemeindearchiven. Die Akten sind mindestens 10 Jahre
 zuhanden der Kindes- und Erwachsenenschutzbehörde aufzubewahren.
 Danach sind die Akten vor einer allfälligen Vernichtung dem Staatsarchiv
 anzubieten; dieses nimmt allenfalls Rücksprache mit der Kindes- und Erwachsenenschutzbehörde.
+2
+
 Art. 9
 
 Entschädigungen und Spesenersatz
 
-1
-
 Wird die Entschädigung und der Spesenersatz der Beiständinnen und
 der Beistände noch von der zuständigen Vormundschaftsbehörde bis
 31. Dezember 2012 festgelegt, wendet sie für die gesamte Entschädigungsperiode das betreffende kommunale Gebührenreglement an.
-2
+1
 
 Wird die Entschädigung und der Spesenersatz der Beiständinnen und
 der Beistände von der Kindes- und Erwachsenenschutzbehörde festgelegt, wendet sie für die Bemühungen bis 31. Dezember 2012 das betreffende kommunale Gebührenreglement an, für die Bemühungen ab 1. Januar 2013 die vorliegenden Ausführungsbestimmungen.
-Art. 10
-1
-
-7)
+2
 
 6
+
+211.611
+Art. 10
+1
 
 Aufhebung und Änderung bisherigen Rechts
 
 ...7)
+
+Art. 11
+
+Inkrafttreten
+
+Diese Ausführungsbestimmungen treten mit Ausnahme von Art. 8 und 9,
+die bereits auf den 1. August 2012 in Kraft treten, am 1. Januar 2013 in
+Kraft.
+1
+
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2012, 48
+geändert durch:
+- Nachtrag vom 2. Februar 2016, in Kraft seit 15. März 2016 (OGS 2016,
+11),
+- Nachtrag vom 7. Dezember 2020, in Kraft seit 1. Januar 2021 (OGS
+2020, 58)
+
+7)
 
 Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2012, 48 konsultiert werden. Mit diesen Ausführungsbestimmungen werden die Ausführungsbestimmungen zum Bundesgesetz über internationaleKindesentführung und die Haager Übereinkommen zum Schutz von
 Kindern- und Erwachsenen vom 1. Juli 2009 (OGS 2009, 35, OGS 2010, 86 Ziff. 5)
 und Ausführungsbestimmungen über die fürsorgerische Freiheitsentziehung vom
 16. Dezember 1980 (OGS 1980, 65, OGS 1986, 21, OGS 2007, 26 und 35, OGS
 2010, 86 Ziff. 12) aufgehoben
-
-211.611
-Art. 11
-
-Inkrafttreten
-
-1
-
-Diese Ausführungsbestimmungen treten mit Ausnahme von Art. 8 und 9,
-die bereits auf den 1. August 2012 in Kraft treten, am 1. Januar 2013 in
-Kraft.
-
-Informationen zum Erlass
-Ursprüngliche Fundstelle: OGS 2012, 48
-geändert durch:
-- Nachtrag vom 2. Februar 2016, in Kraft seit 15. März 2016 (OGS 2016,
-11)
-
 7
 
 211.611
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
+Änderungstabelle - Nach Beschlussdatum
+Beschlussda- Inkrafttreten
+tum
 
 Element
 
@@ -399,6 +403,18 @@ OGS 2016, 11
 15.03.2016
 15.03.2016
 
+geändert
+eingefügt
+
+OGS 2016, 11
+OGS 2016, 11
+
+07.12.2020
+07.12.2020
+
+01.01.2021
+01.01.2021
+
 Erlass
 Art. 1 Abs. 1, f.
 Art. 1 Abs. 1, g.
@@ -415,13 +431,16 @@ q1.
 Art. 1 Abs. 2,
 k1.
 Art. 1 Abs. 2, l.
-Art. 1 Abs. 2, l1.
+Art. 1 Abs. 2,
+l1.
+Art. 6 Abs. 1
+Art. 7a
 
 geändert
 eingefügt
 
-OGS 2016, 11
-OGS 2016, 11
+OGS 2020, 58
+OGS 2020, 58
 
 8
 
@@ -430,9 +449,8 @@ OGS 2016, 11
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
-
-Inkrafttreten
+Beschlussda- Inkrafttreten
+tum
 
 Änderung
 
@@ -454,7 +472,10 @@ q1.
 Art. 1 Abs. 2,
 k1.
 Art. 1 Abs. 2, l.
-Art. 1 Abs. 2, l1.
+Art. 1 Abs. 2,
+l1.
+Art. 6 Abs. 1
+Art. 7a
 
 12.06.2012
 02.02.2016
@@ -527,5 +548,17 @@ eingefügt
 
 OGS 2016, 11
 OGS 2016, 11
+
+07.12.2020
+07.12.2020
+
+01.01.2021
+01.01.2021
+
+geändert
+eingefügt
+
+OGS 2020, 58
+OGS 2020, 58
 
 9
