@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/129282/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/201944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte (PRG)
-vom 05.06.2012 (Stand 01.01.2020)
+vom 05.06.2012 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 55 bis 63 sowie Artikel 73 und 85 der Kantonsverfassung1) und gestützt auf Artikel 6, Artikel 7 Absatz 1, 2 und 4, Artikel 8 Absatz 1,
@@ -2532,8 +2532,8 @@ Thurnen
 22 Linden,
 23 * …
 24 Mirchel,
-25 * …
-26 * …
+25–26 *
+…
 27 Münsingen,
 28 Niederhünigen,
 29 Niedermuhlern,
@@ -2546,7 +2546,7 @@ Thurnen
 36 Riggisberg,
 37 Rubigen,
 38 Rüeggisberg,
-39 Rümligen,
+39 * …
 40 Rüschegg,
 41 * …
 42 Schwarzenburg,
@@ -2856,6 +2856,10 @@ Inkrafttreten
 
 01.01.2020
 
+16.12.2020
+
+01.01.2021
+
 Element
 Art. 111 Abs. 1
 Art. 111 Abs. 1a
@@ -2881,6 +2885,8 @@ Art. A2-1 Abs. 1,
 23
 Art. A2-1 Abs. 1,
 26
+Art. A2-1 Abs. 1,
+39
 
 Änderung
 geändert
@@ -2931,6 +2937,10 @@ aufgehoben
 aufgehoben
 
 19-067
+
+aufgehoben
+
+20-140
 
 141.1
 
@@ -3180,6 +3190,8 @@ Art. A2-1 Abs. 1,
 Art. A2-1 Abs. 1,
 30
 Art. A2-1 Abs. 1,
+39
+Art. A2-1 Abs. 1,
 41
 Art. A2-1 Abs. 1,
 43
@@ -3268,6 +3280,14 @@ aufgehoben
 aufgehoben
 
 17-062
+
+16.12.2020
+
+01.01.2021
+
+aufgehoben
+
+20-140
 
 22.11.2017
 
