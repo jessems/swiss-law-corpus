@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "813.11"
 title: "Vollzugsverordnung zum Finanzausgleichsgesetz"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/813.11/versions/2397/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/813.11/versions/3122/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14189"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum Finanzausgleichsgesetz
 
-vom 30.10.2007 (Stand 01.05.2018)
+vom 30.10.2007 (Stand 01.01.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -43,7 +43,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Beiträge aus dem Ressourcenausgleich und dem allgemeinen Sonderlastenausgleich werden den Gemeinden während des Ausgleichsjahres in höchstens vier Teilzahlungen ausgerichtet.\*
 
-<sup>2</sup> Beiträge aus dem partiellen Steuerfussausgleich sowie dem Übergangsausgleich werden den Gemeinden während des Ausgleichsjahres in höchstens drei Teilzahlungen ausgerichtet.\*
+<sup>2</sup> …\*
 
 # (2.) II. Ressourcenausgleich
 
@@ -135,12 +135,12 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die politische Gemeinde meldet der zuständigen Stelle des Kantons bis Ende Mai des dem Ausgleichsjahr vorangehenden Jahres:
 
-- a)\* den ihr entstandenen Nettoaufwand für die Unterbringung bei Pflegeeltern nach Art. 17c Abs. 1 Bst. a Ziff. 2 des Finanzausgleichsgesetzes vom 23. September 2007[^7];
-- b)\* den ihr entstandenen Nettoaufwand für die sozialpädagogische Familienbegleitung nach Art. 17c Abs. 1 Bst. a Ziff. 3 des Finanzausgleichsgesetzes vom 23. September 2007[^8];
-- c)\* den ihr entstandenen Nettoaufwand für die finanzielle Sozialhilfe nach Art. 17e Abs. 1 Bst. a Ziff. 1 des Finanzausgleichsgesetzes vom 23. September 2007[^9];
-- d)\* den ihr entstandenen Nettoaufwand für die arbeitsmarktlichen Projekte nach Art. 17e Abs. 1 Bst. a Ziff. 4 des Finanzausgleichsgesetzes vom 23. September 2007[^10];
-- e)\* den ihr entstandenen Nettoaufwand für Elternschaftsbeiträge nach Art. 17e Abs. 1 Bst. a Ziff. 2 des Finanzausgleichsgesetzes vom 23. September 2007[^11];
-- f)\* den ihr entstandenen Nettoaufwand für Vorschüsse für Unterhaltsbeiträge nach Art. 17e Abs. 1 Bst. a Ziff. 3 des Finanzausgleichsgesetzes vom 23. September 2007[^12].
+- a)\* den ihr entstandenen Nettoaufwand für Familie und Jugend nach Art. 17c Abs. 1 Bst. a des Finanzausgleichsgesetzes vom 23. September 2007[^7];
+- b)\* …
+- c)\* den ihr entstandenen Nettoaufwand für die finanzielle Sozialhilfe nach Art. 17e Abs. 1 Bst. a des Finanzausgleichsgesetzes vom 23. September 2007[^8];
+- d)\* …
+- e)\* …
+- f)\* …
 
 ## (3.2.) 2. Sonderlastenausgleich Schule
 
@@ -233,82 +233,35 @@ als Verordnung:[^2]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 35 Übergangsausgleich a) Schulgemeinden
+###### Art. 35\* …
 
-<sup>1</sup> Die Bestimmungen über den Übergangsausgleich werden sachgemäss auf die auf dem Gebiet der politischen Gemeinde bestehenden Schulgemeinden angewendet.
+###### Art. 36\* …
 
-###### Art. 36 b) ordentliche Aufgaben
+###### Art. 37\* …
 
-<sup>1</sup> Als ordentliche Aufgaben gelten Aufgaben, die:
+###### Art. 38\* …
 
-- a) der Gemeinde durch die Gesetzgebung vorgeschrieben sind;
-- b) die Gemeinde im unmittelbaren öffentlichen Interesse selbst wählt, wie Kulturförderung, Wanderwege, Sport, Tourismus, Entwicklungsförderung sowie freiwillige Aufgaben im Rahmen des allgemeinen Schulzwecks. Vorbehalten bleibt die vorgängige Zustimmung des zuständigen Departementes.
+###### Art. 39\* …
 
-<sup>2</sup> Die Aufgaben sind nach wirtschaftlichen Grundsätzen und nach ihrer Dringlichkeit zu erfüllen.
+###### Art. 40\* …
 
-<sup>3</sup> Für die Beurteilung der finanziellen Tragbarkeit und der zeitlichen Angemessenheit einer Ausgabe wird die Finanzplanung der Gemeinde beigezogen.
+###### Art. 41\* …
 
-###### Art. 37 c) Abschreibungen auf dem Verwaltungsvermögen
+###### Art. 42\* …
 
-<sup>1</sup> Die Abschreibungen auf dem Buchwert betragen höchstens:
+###### Art. 43\* …
 
-- a) auf Mobilien, Maschinen, Fahrzeugen und Planungsausgaben 35 Prozent;
-- b) auf Gemeindestrassen 15 Prozent;
-- c) auf dem übrigen Verwaltungsvermögen 10 Prozent.
-
-<sup>2</sup> Bei Abschreibungen auf dem Anschaffungs- oder dem Erstellungswert werden die ordentlichen Abschreibungssätze nach Abs. 1 dieser Bestimmung halbiert.
-
-###### Art. 38 d) Abschreibungen auf dem Finanzvermögen
-
-<sup>1</sup> Die Abschreibungen auf dem Finanzvermögen sind im Rahmen der Wertverminderungen oder Verluste vorzunehmen, soweit sie dauernd sind.
-
-###### Art. 39 e) Investitionsausgaben
-
-<sup>1</sup> Das zuständige Departement setzt die Investitionsausgaben fest.
-
-<sup>2</sup> Übersteigen die anrechenbaren Investitionsausgaben den Betrag von Fr. 1 000 000.–, ist die Zustimmung der Regierung erforderlich.
-
-###### Art. 40\* f) Reserve zur Entwicklung der Infrastruktur
-
-<sup>1</sup> Einlagen in eine Reserve zur Entwicklung der Infrastruktur sind zulässig, soweit sie die Zinsvergünstigungen nicht übersteigen, die der Bund nach dem Bundesgesetz über die Investitionshilfe für Berggebiete vom 21. März 1997[^13] gewährt hat.
-
-<sup>2</sup> Der Bestand der Reserve ist auf die fünffache Jahreszinsvergünstigung des Bundes begrenzt.
-
-<sup>3</sup> Die Reserve ist für Aufwendungen der politischen Gemeinde und der Schulgemeinden ausserhalb des Übergangsausgleichs zu verwenden. Sie wird durch die politische Gemeinde verwaltet.
-
-###### Art. 41 g) Globalkredit
-
-<sup>1</sup> Der Globalkredit gilt als Voranschlagskredit.
-
-<sup>2</sup> Er entspricht dem Saldo aus Kosten und Erlösen einer Dienststelle oder einer Produktegruppe. Er ist mit einem Leistungsauftrag verknüpft.
-
-<sup>3</sup> Das zuständige Departement regelt das Verfahren bei Globalkreditabweichungen.
-
-###### Art. 42 h) Einnahmequellen
-
-<sup>1</sup> Die Gemeinde, die einen Beitrag aus dem Übergangsausgleich beansprucht, hat die gemeindeeigenen Einnahmequellen angemessen auszuschöpfen. Art. 27 dieses Erlasses in der Fassung vor Vollzugsbeginn des V. Nachtrags vom 7. Februar 2017 wird sachgemäss angewendet.\*
-
-###### Art. 43 i) Festsetzung des Ausgleichsbeitrags
-
-<sup>1</sup> Der Ausgleichsbeitrag wird aufgrund der Jahresrechnung festgesetzt. Die zuständige Stelle des Kantons ermittelt ihn aufgrund des Voranschlags provisorisch.
-
-<sup>2</sup> Sie teilt den definitiven Beitrag der politischen Gemeinde spätestens sechs Wochen nach der Prüfung der Jahresrechnung mit.
-
-<sup>3</sup> Weicht der definitive vom provisorischen Beitrag ab, wird die Differenz mit Nachzahlungen oder Rückerstattungen ausgeglichen.
-
-###### Art. 44 j) Nachweis der zumutbaren Anstrengungen
-
-<sup>1</sup> Die Gemeinde, die einen Beitrag aus dem Übergangsausgleich beansprucht, hat auf Verlangen der zuständigen Stelle des Kantons in einem Bericht darzulegen, welche zumutbaren eigenen Anstrengungen sie unternimmt, um die künftige Steuerbelastung zu senken.
+###### Art. 44\* …
 
 ###### Art. 45\* …
 
-###### Art. 46 [^14]
+###### Art. 46 [^9]
 
-###### Art. 47 [^15]
+###### Art. 47 [^10]
 
 ###### Art. 48 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober 1985[^16] wird aufgehoben.
+<sup>1</sup> Die Vollzugsverordnung zum Finanzausgleichsgesetz vom 8. Oktober 1985[^11] wird aufgehoben.
 
 ###### Art. 49 Vollzugsbeginn
 
@@ -316,7 +269,11 @@ als Verordnung:[^2]
 
 ###### Art. 50\* Übergangsbestimmung des V. Nachtrags vom 7. Februar 2017
 
-<sup>1</sup> Solange den Gemeinden nach Art. 64a des Finanzausgleichsgesetzes vom 23. September 2007[^17] der partielle Steuerfussausgleich zur Verfügung steht, richtet sich der Vollzug nach Art. 22 bis 24 sowie 26 bis 30 der Vollzugsverordnung zum Finanzausgleichsgesetz vom 30. Oktober 2007[^18] in der Fassung vor Vollzugsbeginn dieses Nachtrags.
+<sup>1</sup> Solange den Gemeinden nach Art. 64a des Finanzausgleichsgesetzes vom 23. September 2007[^12] der partielle Steuerfussausgleich zur Verfügung steht, richtet sich der Vollzug nach Art. 22 bis 24 sowie 26 bis 30 der Vollzugsverordnung zum Finanzausgleichsgesetz vom 30. Oktober 2007[^13] in der Fassung vor Vollzugsbeginn dieses Nachtrags.
+
+###### Art. 51\* Übergangsbestimmung des VI. Nachtrags vom 23. Februar 2021
+
+<sup>1</sup> Solange den Gemeinden nach Art. 49 des Finanzausgleichsgesetzes vom 23. September 2007[^14] der Übergangsausgleich zur Verfügung steht, richtet sich der Vollzug nach Art. 35 bis 44 der Vollzugsverordnung zum Finanzausgleichsgesetz vom 30. Oktober 2007[^15] in der Fassung vor Vollzugsbeginn dieses Nachtrags.
 
 nGS 43–39
 
@@ -331,6 +288,7 @@ nGS 43–39
 | Art. 4, Abs. 1 | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
 | Art. 4, Abs. 2 | eingefügt | 2014-044 | 11.02.2014 | 01.01.2014 |
 | Art. 4, Abs. 2 | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
+| Art. 4, Abs. 2 | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
 | Art. 5 | geändert | 48–76 | 11.02.2013 | 01.01.2013 |
 | Art. 6, Abs. 1 | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
 | Art. 6, Abs. 2, a) | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
@@ -354,12 +312,18 @@ nGS 43–39
 | Art. 11a | eingefügt | 2014-044 | 11.02.2014 | 01.01.2014 |
 | Art. 11b | eingefügt | 2014-044 | 11.02.2014 | 01.01.2014 |
 | Art. 11b, Abs. 1, a) | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
+| Art. 11b, Abs. 1, a) | geändert | 2021-021 | 23.02.2021 | 01.01.2021 |
 | Art. 11b, Abs. 1, b) | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
+| Art. 11b, Abs. 1, b) | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
 | Art. 11b, Abs. 1, c) | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
+| Art. 11b, Abs. 1, c) | geändert | 2021-021 | 23.02.2021 | 01.01.2021 |
 | Art. 11b, Abs. 1, d) | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
+| Art. 11b, Abs. 1, d) | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
 | Art. 11b, Abs. 1, e) | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
 | Art. 11b, Abs. 1, e) | geändert | 2018-034 | 03.04.2018 | 01.05.2018 |
+| Art. 11b, Abs. 1, e) | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
 | Art. 11b, Abs. 1, f) | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
+| Art. 11b, Abs. 1, f) | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
 | Art. 12 | geändert | 48–76 | 11.02.2013 | 01.01.2013 |
 | Art. 12, Abs. 3 | geändert | 2014-044 | 11.02.2014 | 01.01.2014 |
 | Art. 12, Abs. 4 | eingefügt | 2014-044 | 11.02.2014 | 01.01.2014 |
@@ -395,11 +359,22 @@ nGS 43–39
 | Art. 32a | aufgehoben | 2017-021 | 07.02.2017 | 01.01.2017 |
 | Art. 33 | aufgehoben | 2017-021 | 07.02.2017 | 01.01.2017 |
 | Art. 34 | aufgehoben | 2017-021 | 07.02.2017 | 01.01.2017 |
+| Art. 35 | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
+| Art. 36 | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
+| Art. 37 | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
+| Art. 38 | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
+| Art. 39 | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
 | Art. 40 | geändert | 48–76 | 11.02.2013 | 01.01.2013 |
+| Art. 40 | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
+| Art. 41 | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
+| Art. 42 | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
 | Art. 42, Abs. 1 | geändert | 2017-021 | 07.02.2017 | 01.01.2017 |
+| Art. 43 | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
+| Art. 44 | aufgehoben | 2021-021 | 23.02.2021 | 01.01.2021 |
 | Art. 45 | geändert | 47–109 | 03.07.2012 | 01.07.2012 |
 | Art. 45 | aufgehoben | 2014-044 | 11.02.2014 | 01.01.2014 |
 | Art. 50 | eingefügt | 2017-021 | 07.02.2017 | 01.01.2017 |
+| Art. 51 | eingefügt | 2021-021 | 23.02.2021 | 01.01.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -481,6 +456,24 @@ nGS 43–39
 | 07.02.2017 | 01.01.2017 | Art. 42, Abs. 1 | geändert | 2017-021 |
 | 07.02.2017 | 01.01.2017 | Art. 50 | eingefügt | 2017-021 |
 | 03.04.2018 | 01.05.2018 | Art. 11b, Abs. 1, e) | geändert | 2018-034 |
+| 23.02.2021 | 01.01.2021 | Art. 4, Abs. 2 | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 11b, Abs. 1, a) | geändert | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 11b, Abs. 1, b) | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 11b, Abs. 1, c) | geändert | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 11b, Abs. 1, d) | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 11b, Abs. 1, e) | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 11b, Abs. 1, f) | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 35 | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 36 | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 37 | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 38 | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 39 | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 40 | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 41 | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 42 | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 43 | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 44 | aufgehoben | 2021-021 |
+| 23.02.2021 | 01.01.2021 | Art. 51 | eingefügt | 2021-021 |
 
 [^1]: sGS 813.1.
 [^2]: nGS 43–39. Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007, 3640 ff.; in Vollzug ab 1. Januar 2008.
@@ -490,13 +483,10 @@ nGS 43–39
 [^6]: sGS 813.1.
 [^7]: sGS 813.1.
 [^8]: sGS 813.1.
-[^9]: sGS 813.1.
-[^10]: sGS 813.1.
-[^11]: sGS 813.1.
+[^9]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^10]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^11]: nGS 41–34 (sGS 813.11).
 [^12]: sGS 813.1.
-[^13]: AS 1997 2995 (SR 901.1), aufgehoben.
-[^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^16]: nGS 41–34 (sGS 813.11).
-[^17]: sGS 813.1.
-[^18]: sGS 813.11.
+[^13]: sGS 813.11.
+[^14]: sGS 813.1.
+[^15]: sGS 813.11.
