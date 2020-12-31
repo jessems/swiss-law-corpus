@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/40974/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192738/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza della legge d'applicazione della legge federale
 sulla circolazione stradale (OLALCStr)
-del 8 dicembre 2008 (stato 1 gennaio 2020)
+del 8 dicembre 2008 (stato 1 gennaio 2021)
 
 emanata dal Governo l'8 dicembre 2008
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -223,9 +223,9 @@ Riduzione d'ufficio
 1
 L'imposta di circolazione viene ridotta:
 a) * del 60 per cento per veicoli a motore leggeri con emissioni massime di CO2 di
-110 g/km;
+105 g/km (secondo il NEDC1)) o di 125 g/km (secondo la WLTP2));
 b) * dell'80 per cento per veicoli a motore leggeri con emissioni massime di CO2
-di 95 g/km;
+di 90 g/km (secondo il NEDC) o di 110 g/km (secondo la WLTP);
 c)
 dell'80 percento per veicoli a motore pesanti della classe EURO con i limiti
 più severi ottenibile sul mercato svizzero.
@@ -258,6 +258,15 @@ Trasferimento delle targhe di controllo
 1
 Le targhe di controllo sono trasferibili a terzi.
 
+1)
+2)
+
+Nuovo ciclo di guida europeo
+Worldwide harmonized Light vehicles Test Procedure
+
+5
+
+870.110
 5. Biciclette e ciclomotori
 Art. 18
 Servizi emittenti per vignette e targhe di controllo
@@ -265,12 +274,7 @@ Servizi emittenti per vignette e targhe di controllo
 L'Ufficio della circolazione è il servizio emittente per le vignette delle biciclette per
 l'assicurazione collettiva cantonale di responsabilità civile. Esso può delegare questo
 compito a terzi.
-
-5
-
-870.110
 2
-
 I comuni sono i servizi emittenti per le targhe di controllo dei ciclomotori. L'Ufficio della circolazione mette loro a disposizione le targhe di controllo.
 3
 I comuni devono fatturare entro il 15 novembre le tasse e i premi riscossi. Essi tengono degli elenchi delle targhe di controllo distribuite e dei cambiamenti e li tengo no a disposizione dell'Ufficio della circolazione.
@@ -299,21 +303,26 @@ per quanto riguarda l'incasso e la procedura amministrativa.
 Se i presupposti per una multa disciplinare non sono soddisfatti, il comune deve
 denunciare l'infrazione alla procura pubblica tramite la Polizia cantonale. La riscossione di cauzioni si conforma al diritto federale.
 
+1)
+2)
+
+6
+
+CSC 870.100
+CSC 350.100
+
+870.110
 7. Disposizioni finali
 Art. 21
 Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° gennaio 2009. Essa sostituisce l'ordinanza d'esecuzione del Governo del 24 ottobre 19773).
 
-1)
-2)
 3)
 
-6
-
-CSC 870.100
-CSC 350.100
 AGS 1977, 209 e modifiche secondo indice della Collezione ufficiale delle leggi cantonali
+
+7
 
 870.110
 
@@ -334,6 +343,10 @@ Decisione
 19.12.2017
 10.12.2019
 10.12.2019
+10.11.2020
+10.11.2020
+
+8
 
 Entrata in vigore
 01.01.2009
@@ -351,6 +364,8 @@ Entrata in vigore
 01.01.2018
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
 
 Elemento
 atto normativo
@@ -368,6 +383,8 @@ Art. 2 cpv. 1
 Art. 2 cpv. 1, b)
 Art. 20
 Art. 20 cpv. 1
+Art. 15 cpv. 1, a)
+Art. 15 cpv. 1, b)
 
 Cambiamento
 prima versione
@@ -385,6 +402,8 @@ modifica
 modifica
 modifica titolo
 abrogazione
+modifica
+modifica
 
 Rimando AGS
 2010, 4817
@@ -397,8 +416,8 @@ Rimando AGS
 2017-048
 2019-030
 2019-030
-
-7
+2020-051
+2020-051
 
 870.110
 
@@ -412,6 +431,8 @@ Art. 3 cpv. 1, d)
 Art. 14 cpv. 1
 Art. 15 cpv. 1, a)
 Art. 15 cpv. 1, a)
+Art. 15 cpv. 1, a)
+Art. 15 cpv. 1, b)
 Art. 15 cpv. 1, b)
 Art. 15 cpv. 1, b)
 Art. 16 cpv. 1, b)
@@ -419,8 +440,6 @@ Art. 19 cpv. 3
 Art. 20
 Art. 20
 Art. 20 cpv. 1
-
-8
 
 Decisione
 08.12.2008
@@ -431,8 +450,10 @@ Decisione
 09.09.2014
 09.09.2014
 27.09.2016
+10.11.2020
 09.09.2014
 27.09.2016
+10.11.2020
 09.09.2014
 21.12.2010
 21.12.2010
@@ -448,8 +469,10 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2017
+01.01.2021
 01.01.2015
 01.01.2017
+01.01.2021
 01.10.2014
 01.01.2011
 01.01.2011
@@ -469,6 +492,8 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
 revisione totale
 modifica titolo
 abrogazione
@@ -479,8 +504,12 @@ Rimando AGS
 2017-048
 2010, 4817
 2016-022
+2020-051
 2016-022
+2020-051
 2010, 4817
 2010, 4817
 2019-030
 2019-030
+
+9
