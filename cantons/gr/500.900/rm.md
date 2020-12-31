@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.900"
 title: "Gesetz über die Psychiatrischen Dienste Graubünden"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45658/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/244974/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8518"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 500.900
 
 Lescha davart ils servetschs psichiatrics dal Grischun
-dals 23-10-2012 (versiun dals 01-01-2018)
+dals 23-10-2012 (versiun dals 01-01-2021)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 87 da la constituziun chantunala2)
-suenter avair gì invista da la missiva da la regenza dals 3 da fanadur 2012 3),
+suenter avair gì invista da la missiva da la regenza dals 3 da fanadur 20123),
 concluda:
 
 1. Disposiziuns generalas
@@ -39,9 +39,9 @@ ambulanta – in provediment psichiatric segir, efficazi, confurm al temp ed eff
 che sa referescha al pazient e che porscha a tuts las medemas schanzas d'access a las
 prestaziuns. *
 2
-Per far quai mainan els clinicas psichiatricas, plazzas d'abitar, da lavur e da
-structuras dal di protegidas per umans cun impediments psichics e prestan il
-servetsch consiliar per ils ospitals publics en il Grischun.
+Per far quai mainan els clinicas psichiatricas, ina scola da clinica, plazzas d'abitar,
+da lavur e da structuras dal di protegidas per umans cun impediments psichics e
+prestan il servetsch consiliar per ils ospitals publics en il Grischun. *
 1)
 2)
 3)
@@ -283,12 +283,12 @@ persunas cun impediments psichics dal chantun Grischun dals 10 da zercladur 2001
 Art. 19
 Referendum, entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 1).
+Questa lescha è suttamessa al referendum facultativ4).
 2
-La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
+La regenza fixescha il termin da l'entrada en vigur5) da questa lescha.
 
-1)
-2)
+4)
+5)
 
 6
 
@@ -301,21 +301,26 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 23-10-2012
 30-08-2017
+26-08-2020
 
 Entrada en vigur
 01-01-2013
 01-01-2018
+01-01-2021
 
 Element
 relasch
 Art. 3 al. 1
+Art. 3 al. 2
 
 Modificaziun
 emprima versiun
 midada
+midada
 
 Publicaziun en la CUL
 2017-050
+2020-060
 
 7
 
@@ -325,20 +330,25 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 3 al. 1
+Art. 3 al. 2
 
 8
 
 Conclus
 23-10-2012
 30-08-2017
+26-08-2020
 
 Entrada en vigur
 01-01-2013
 01-01-2018
+01-01-2021
 
 Modificaziun
 emprima versiun
 midada
+midada
 
 Publicaziun en la CUL
 2017-050
+2020-060

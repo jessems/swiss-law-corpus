@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.900"
 title: "Gesetz über die Psychiatrischen Dienste Graubünden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45658/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/244974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8518"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 500.900
 
 Gesetz über die Psychiatrischen Dienste Graubünden
-Vom 23. Oktober 2012 (Stand 1. Januar 2018)
+Vom 23. Oktober 2012 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 87 der Kantonsverfassung2),
-nach Einsicht in die Botschaft der Regierung vom 3. Juli 2012 3),
+nach Einsicht in die Botschaft der Regierung vom 3. Juli 20123),
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -35,7 +35,8 @@ Auftrag
 Die Psychiatrischen Dienste Graubünden stellen stationär und ergänzend ambulant
 eine sichere, wirksame, patientenbezogene, zeitgerechte und effiziente psychiatrische Versorgung der Erwachsenen, Jugendlichen und Kinder im Kanton mit chancengleichem Zugang zu den Leistungen sicher. *
 2
-Sie führen dazu psychiatrische Kliniken, geschützte Wohn-, Arbeits- und Tages strukturplätze für Menschen mit psychischer Behinderung und erbringen den Konsiliardienst für die öffentlichen Spitäler im Kanton.
+Sie führen dazu psychiatrische Kliniken, eine Klinikschule, geschützte Wohn-,
+Arbeits- und Tagesstrukturplätze für Menschen mit psychischer Behinderung und erbringen den Konsiliardienst für die öffentlichen Spitäler im Kanton. *
 
 1)
 2)
@@ -147,7 +148,7 @@ Sie ist für alle Geschäfte zuständig, die keinem anderen Organ übertragen si
 Art. 11
 Revisionsstelle
 1
-Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnung den gesetzlichen Anforderungen entsprechen, und erstattet dem Verwaltungsrat und der Regie rung Bericht.
+Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnung den gesetzlichen Anforderungen entsprechen, und erstattet dem Verwaltungsrat und der Regierung Bericht.
 
 3. Personalrechtliche Entscheide
 Art. 12
@@ -170,7 +171,7 @@ Die Beschwerde gegen personalrechtliche Entscheide der Direktion an den Verwaltu
 Art. 13
 Mittel
 1
-Die zur Erfüllung der Aufgaben erforderlichen Mittel werden insbesondere aufge bracht durch:
+Die zur Erfüllung der Aufgaben erforderlichen Mittel werden insbesondere aufgebracht durch:
 a)
 Entgelte für Dienstleistungen;
 b)
@@ -243,12 +244,12 @@ Kantonalen Psychiatrischen Dienste und Wohnheime für psychisch behinderte Mensc
 Art. 19
 Referendum, Inkrafttreten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 1).
+Dieses Gesetz untersteht dem fakultativen Referendum4).
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 2) dieses Gesetzes.
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens5) dieses Gesetzes.
 
-1)
-2)
+4)
+5)
 
 Die Referendumsfrist ist am 30. Januar 2013 unbenutzt abgelaufen.
 Mit RB vom 11. Februar 2013 rückwirkend auf den 1. Januar 2013 in Kraft gesetzt.
@@ -261,23 +262,28 @@ Mit RB vom 11. Februar 2013 rückwirkend auf den 1. Januar 2013 in Kraft gesetzt
 Beschluss
 23.10.2012
 30.08.2017
+26.08.2020
 
 6
 
 Inkrafttreten
 01.01.2013
 01.01.2018
+01.01.2021
 
 Element
 Erlass
 Art. 3 Abs. 1
+Art. 3 Abs. 2
 
 Änderung
 Erstfassung
 geändert
+geändert
 
 AGS Fundstelle
 2017-050
+2020-060
 
 500.900
 
@@ -285,20 +291,25 @@ AGS Fundstelle
 Element
 Erlass
 Art. 3 Abs. 1
+Art. 3 Abs. 2
 
 Beschluss
 23.10.2012
 30.08.2017
+26.08.2020
 
 Inkrafttreten
 01.01.2013
 01.01.2018
+01.01.2021
 
 Änderung
 Erstfassung
 geändert
+geändert
 
 AGS Fundstelle
 2017-050
+2020-060
 
 7
