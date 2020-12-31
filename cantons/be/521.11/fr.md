@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "521.11"
-title: "Kantonale Verordnung über den Zivilschutz"
+title: "Kantonale Zivilschutzverordnung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/111881/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/242619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20781"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ format: "pdf"
 521.11
 
 Ordonnance
-cantonale sur la protection civile (OCPCi)
-du 03.12.2014 (état au 01.01.2017)
+cantonale sur la protection civile * (OCPCi)
+du 03.12.2014 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 47, alinéa 3, 62, alinéa 3, 82, alinéa 5 et 90 de la loi cantonale
@@ -34,25 +34,22 @@ les grades et les désignations des fonctions, ainsi que le financement.
 Art. 2
 Structure standard
 1
-La structure standard d'une organisation de protection civile (OPC) comprend
-a
-b
-c
-d
-e
-f
-
-le commandement,
-le soutien à la conduite,
-la protection et l'assistance,
-la protection des biens culturels,
-l'appui,
-la logistique.
+Une organisation de protection civile (OPC) est généralement organisée en
+bataillon (structure standard) et comprend *
+a * le commandement du bataillon,
+b * l'état-major du bataillon,
+c * une compagnie d'état-major,
+d * une compagnie d'intervention,
+e * plusieurs compagnies mixtes ou organisées par domaine.
+f* …
+1a
+Elle peut être structurée en compagnie lorsqu'il n'est pas possible de mettre
+en place un bataillon en raison de la topographie ou de la tactique d'intervention. *
 2
-Des exceptions à la structure standard et aux effectifs minimaux définis à l'article 47, alinéa 2 LCPPCi peuvent être autorisées par l'Office de la sécurité civile, du sport et des affaires militaires (OSSM), en présence de conditions topographiques et démographiques particulières de même que sur la base d'une
-analyse des dangers et d'une évaluation des risques.
 
 1)
+
+…*
 
 RSB 521.1
 * Tableaux des modifications à la fin du document
@@ -99,10 +96,9 @@ astreinte.
 
 3 Compétences
 Art. 5
-Direction de la police et des affaires militaires
+Direction de la sécurité *
 1
-D'entente avec la Direction de l'instruction publique, la Direction de la police
-et des affaires militaires (POM)
+D'entente avec la Direction de l'instruction publique et de la culture, la Direction de la sécurité *
 a
 b
 
@@ -114,7 +110,7 @@ menacés.
 Art. 6
 OSSM
 1
-Au sein de la POM, l'OSSM est l'unité en charge de la protection civile.
+Au sein de la Direction de la sécurité, l'OSSM est l'unité en charge de la protection civile. *
 
 3
 2
@@ -124,62 +120,56 @@ Au sein de la POM, l'OSSM est l'unité en charge de la protection civile.
 
 a
 
-b
-c
-d
-e
-f
-g
-h
-i
-k
-
-l
-m
-
-n
-o
-1)
-2)
-
 définir, conformément au mandat relatif au controlling et au pilotage du
 système, les indicateurs de prestation et les normes applicables notamment à l'instruction, aux interventions, au personnel et à la tenue des
 contrôles, et formuler des recommandations relatives à l'acquisition de
 matériel;
+b
 assumer la responsabilité de l'homogénéité des instructions (instruction
 de base et complémentaire, formation et perfectionnement des cadres);
+c
 coordonner l'instruction avec la Confédération, les centres d'instruction de
 la protection civile du canton de Berne et les autres cantons;
-vérifier périodiquement la capacité d'engagement des OPC selon les
-prescriptions fédérales et cantonales;
-régler la préparation, l'équipement, l'instruction et la tenue des contrôles
-des formations cantonales ainsi que diriger et engager ces formations;
+c1 * coordonner l'affectation à la réserve nationale de personnel et l'attribution
+de cette réserve aux OPC régionales et aux formations cantonales;
+c2 * régler l'intervention des personnes astreintes des formations cantonales
+en faveur de la Confédération;
+d * vérifier périodiquement, selon les prescriptions fédérales et cantonales,
+1 * la disponibilité opérative des OPC dans le cadre d'un exercice d'intervention planifié par l'OPC;
+2 * le respect des prescriptions en procédant à des visites de contrôle;
+3 * les secrétariats en procédant à des contrôles administratifs.
+e * régler la préparation, l'équipement, l'instruction et la tenue des contrôles
+des formations cantonales ainsi qu'engager et diriger ces formations;
+f
 statuer sur l'admission au service volontaire au sein des formations cantonales de protection civile;
+g
 assurer le respect des limites légales concernant le nombre maximal de
 jours de service accomplis par les personnes astreintes incorporées dans
 les formations cantonales;
+h
 coordonner l'aide supralocale lors d'interventions de formations de la protection civile;
-approuver l'organigramme et les tableaux des effectifs des OPC;
-évaluer et autoriser, par voie de décision, les interventions des OPC en
-faveur de la collectivité conformément à l'ordonnance fédérale du 6 juin
-2008 sur les interventions de la protection civile en faveur de la collectivité
-(OIPCC)1);
-évaluer et autoriser les travaux de remise en état et statuer sur les dérogations;
-évaluer et statuer sur les demandes de libération anticipée de l'obligation
-de servir dans la protection civile afin de rejoindre une organisation partenaire, conformément à l'article 20 de la loi fédérale du 4 octobre 2002 sur
-la protection de la population et sur la protection civile (LPPCi) 2);
-statuer, dans son domaine de compétence, sur les demandes en dommages-intérêts et sur les actions récursoires portant sur des dommages
-occasionnés par des membres de la protection civile pendant leur service;
-édicter des instructions relevant de son domaine de compétence.
-RS 520.14
+i * approuver l'organigramme des OPC;
+k * par voie de décision, évaluer les interventions des OPC en faveur de la
+collectivité conformément aux prescriptions fédérales et autoriser ces interventions au niveau local, régional et cantonal;
+l* …
+m * évaluer et statuer sur les demandes de libération anticipée de l'obligation
+de servir dans la protection civile afin de rejoindre une organisation partenaire, conformément à l'article 37 de la loi fédérale du 20 décembre 2019
+sur la protection de la population et sur la protection civile (LPPCi)2);
+2)
+
 RS 520.1
 
 521.11
 
 4
 
-3
+n
 
+statuer, dans son domaine de compétence, sur les demandes en dommages-intérêts et sur les actions récursoires portant sur des dommages
+occasionnés par des membres de la protection civile pendant leur service;
+o * édicter des instructions relevant de son domaine de compétence;
+p * conseiller les communes et les associations de communes sur des questions techniques.
+3
 D'entente avec l'Office de la culture, il exécute les tâches suivantes dans le
 domaine spécifique de la protection des biens culturels:
 a
@@ -215,7 +205,7 @@ culturels archivistiques.
 2
 
 Les tâches des Archives de l'État en matière de protection des biens culturels
-sont régies par la loi du 31 mars 2009 sur l'archivage (LArch) 1).
+sont régies par la loi du 31 mars 2009 sur l'archivage (LArch)3).
 Art. 9
 Commission spéciale PCi
 1
@@ -223,32 +213,33 @@ La Commission spéciale PCi est consultée par l'OSSM sur des questions de
 principe relatives à la protection civile et dans le cadre de projets concrets. Ses
 membres sont chargés d'informer les commandants et commandantes de la
 protection civile de leur région administrative.
-2
 
-a
-b
-c
-d
-1)
+3)
 
-La Commission spéciale PCi se compose
-d'un commandant délégué ou d'une commandante déléguée de la protection civile pour chacune des cinq régions administratives,
-d'un représentant ou d'une représentante des centres d'instruction régionaux,
-d'un délégué ou d'une déléguée de l'Association bernoise pour la protection civile,
-de représentants et représentantes de l'OSSM.
 RSB 108.1
 
 5
-3
+2
 
 521.11
-Elle est dirigée par l'OSSM qui en assure également le secrétariat.
+La Commission spéciale PCi se compose
 
+a
+
+d'un commandant délégué ou d'une commandante déléguée de la protection civile pour chacune des cinq régions administratives,
+b
+d'un représentant ou d'une représentante des centres d'instruction régionaux,
+c
+d'un délégué ou d'une déléguée de l'Association bernoise pour la protection civile,
+d
+de représentants et représentantes de l'OSSM.
+3
+Elle est dirigée par l'OSSM qui en assure également le secrétariat.
 4
 
 Les membres de la Commission spéciale PCi et les spécialistes éventuellement consultés sont indemnisés conformément à l'ordonnance du 2 juillet 1980
 concernant les indemnités journalières et de déplacement des membres des
-commissions cantonales1).
+commissions cantonales4).
 Art. 10
 Communes
 1
@@ -261,22 +252,30 @@ commune, dans le cadre du système coordonné de protection de la population et 
 b
 fournir de tels moyens en vue d'intervenir à l'échelle supralocale sous la
 direction du canton, dans le cadre de l'état de préparation accrue;
-c
-fournir de tels moyens en vue d'intervenir à l'échelle supralocale sous la
-direction du canton, en application de l'article 9 LCPPCi;
-d
-pourvoir à l'instruction des personnes astreintes, conformément à l'article
-60 LCPPCi;
+c * fournir de tels moyens en vue d'intervenir à l'échelle supralocale sous la
+direction du canton, en application de l'article 11 LCPPCi;
+d * pourvoir à l'instruction des personnes astreintes, conformément au chapitre 3.4 de l'ordonnance du 25 novembre 2020 portant introduction de la
+loi fédérale sur la protection de la population et sur la protection civile (Oi
+LPPCi)5);
 e
 délivrer l'autorisation pour le service volontaire de protection civile dans
 les OPC;
 f
 régler les compétences de convocation et les compétences financières;
-g
-régler les obligations et attributions du commandant ou de la commandante de l'OPC, de la personne responsable du secrétariat de la protection civile ainsi que de leurs suppléants ou suppléantes;
-h
-choisir et nommer le commandant ou la commandante de l'OPC, la personne responsable du secrétariat de la protection civile ainsi que leurs
-suppléants ou suppléantes;
+g * régler les obligations et attributions du commandant ou de la commandante de l'OPC, de la personne responsable du secrétariat de la protection civile ainsi que de leurs suppléants et suppléantes;
+
+4)
+5)
+
+RSB 152.256
+RSB 521.111
+
+521.11
+
+6
+
+h * choisir et nommer le commandant ou la commandante de l'OPC, la personne responsable du secrétariat de la protection civile ainsi que leurs
+suppléants et suppléantes;
 i
 garantir le respect des limites légales concernant le nombre maximal de
 jours de service accomplis par les personnes astreintes;
@@ -284,22 +283,15 @@ k
 saisir les jours de service effectués dans le système d'information sur le
 personnel de l'armée (SIPA), selon les prescriptions de la Confédération
 et de l'OSSM;
-l
-statuer, dans leur domaine de compétence, sur les demandes en dommages-intérêts et sur les actions récursoires portant sur des dommages
-occasionnés par des membres de la protection civile pendant leur service.
+l * statuer, dans leur domaine de compétence, sur les demandes en dommages-intérêts et sur les actions récursoires portant sur des dommages
+occasionnés par des membres de la protection civile pendant leur service;
+m * communiquer annuellement à l'OSSM l'organigramme des OPC mentionné à l'article 6, alinéa 2, lettre i et les effectifs de ces dernières.
 2
 Il leur incombe en outre de
 a
-1)
-
-régler la procédure de regroupement des OPC de plusieurs communes;
-RSB 152.256
-
-521.11
 b
 
-6
-
+régler la procédure de regroupement des OPC de plusieurs communes;
 désigner les biens culturels d'importance locale et d'approuver les listes
 correspondantes.
 
@@ -314,21 +306,26 @@ assistance psychologique et spirituelle d'urgence,
 soutien aux services d'intervention ABC en vue de maîtriser des événements majeurs et des catastrophes de ce type,
 c
 soutien à la conduite des organes de conduite cantonaux,
-d
-conseil spécialisé aux OPC régionales en matière de protection des biens
-culturels,
+d* …
 e
 interventions à titre subsidiaire en faveur des OPC régionales,
+e1 * activités en faveur de la Confédération,
 f
 tâches supplémentaires particulières relevant de la protection de la population et dont l'exécution ne peut être assurée par les OPC régionales.
 2
 L'incorporation dans les formations cantonales intervient en règle générale
 lors du recrutement.
+2a
+
+Les personnes astreintes accomplissant des tâches en faveur de la Confédération sont incorporées dans la formation cantonale. *
 3
 
-Les sportifs et sportives d'élite bénéficiant du programme d'encouragement
-de Swiss Olympic et qui sont astreints à la protection civile sont incorporés
-dans la formation cantonale.
+Les personnes astreintes faisant partie de groupes associés au sport de compétition et d'élite définis par Swiss Olympic sont incorporées dans la formation
+cantonale. *
+
+7
+
+521.11
 
 4 Interventions
 Art. 12
@@ -336,7 +333,7 @@ Convocation
 1
 Les communes règlent, d'entente avec le service en charge de la protection
 civile, la procédure applicable à la convocation des personnes astreintes,
-conformément à l'article 54 LCPPCi.
+conformément à l'article 14 Oi LPPCi. *
 2
 
 L'OSSM peut contraindre une OPC à participer à des interventions supralocales et charger le service communal de protection civile de procéder aux
@@ -351,16 +348,11 @@ leur est communiquée au moins un an à l'avance.
 
 Il est compétent pour les convocations adressées aux formations cantonales.
 
-7
-
-521.11
-
 Art. 13
 Forme de la convocation et délai
 1
-Les convocations sont en règle générale effectuées par écrit, au moins 42
-jours avant le début de l'intervention. Des délais plus brefs sont admissibles
-dans des cas exceptionnels et dûment motivés.
+Les convocations sont en règle générale effectuées par écrit, au moins six semaines avant le début de l'intervention. Des délais plus brefs sont admissibles
+dans des cas exceptionnels et dûment motivés. *
 2
 
 Lorsque la situation l'exige, les convocations verbales ou transmises par un
@@ -369,122 +361,116 @@ moyen technique ont force obligatoire.
 
 Le service chargé de la convocation confirme ultérieurement par écrit les
 convocations verbales ou transmises par un moyen technique.
-Art. 14
-Convocation du personnel de réserve
-1
-Les personnes astreintes qui sont au bénéfice d'une instruction de base et incorporées dans le personnel de réserve sont convoquées
-a
+Art. 14 *
 
-en cas de catastrophe et de situation d'urgence, si le nombre des personnes astreintes actives incorporées dans une OPC est insuffisant pour
-maîtriser la situation;
-b
-pour des travaux de remise en état, à condition que les moyens prévus à
-l'article 56, alinéa 2 LCPPCi soient épuisés;
-c
-en vue d'interventions en faveur de la collectivité.
-2
-Les membres du personnel de réserve au sens de l'alinéa 1 doivent être équipés avant le début de l'intervention et effectuer une instruction d'urgence au
-sein du service technique, durant laquelle ils sont informés de l'intervention et
-des prescriptions de sécurité correspondantes.
+…
+
 Art. 15
 Catastrophes, situations d'urgence et événements majeurs
 1
-Les interventions prévues à l'article 2 LCPPCi en cas de catastrophes, de situations d'urgence ou d'événements majeurs comprennent la lutte contre les
-dommages, les mesures immédiates de prévention contre les dommages
-consécutifs, la sauvegarde à brève échéance des infrastructures vitales et les
-travaux de déblaiement qui ne peuvent être différés.
-2
+Les interventions prévues à l'article 2 LCPPCi en cas de catastrophes, de situations d'urgence ou d'événements majeurs comprennent *
+a*
+b*
+c*
+d*
+e*
+f*
 
-L'organe de conduite civil décide, en collaboration avec les organes communaux compétents, de la fin des interventions en cas d'événement majeur, de
-catastrophe ou de situation d'urgence.
-Art. 16
-Travaux de remise en état
-1
-Les interventions en vue de travaux de remise en état font suite à une catastrophe, à une situation d'urgence ou à un événement majeur.
+la lutte contre les dommages;
+les mesures immédiates de prévention contre les dommages consécutifs;
+la sauvegarde à brève échéance des infrastructures vitales;
+les travaux de déblaiement qui ne peuvent être différés;
+le soutien en vue de maintenir l'exploitation d'infrastructures critiques et
+d'activités ayant une importance systémique dans l'approvisionnement
+économique;
+le soutien aux institutions de santé, d'assistance et de formation;
 
 521.11
 
 8
 
+g * le soutien aux organisations d'intervention d'urgence en cas d'événements majeurs;
+h * d'autres tâches sur mandat des organes de conduite civils.
 2
+L'organe de conduite civil décide, en collaboration avec les organes communaux compétents, de la fin des interventions en cas de catastrophes, de situations d'urgence ou d'événements majeurs. *
+Art. 16–17 *
 
-Les travaux de remise en état prévus à l'article 56 LCPPCi dont l'exécution
-n'est pas approuvée dans la planification annuelle conformément à l'article 21,
-alinéa 1 doivent être préalablement soumis à l'OSSM, 70 jours au moins avant
-le début de l'intervention et selon les prescriptions de ce dernier; l'OSSM les
-examine avant d'accorder son autorisation. Dans des cas exceptionnels et dûment motivés, le délai est de 20 jours avant le début de l'intervention.
-Art. 17
-Interventions en faveur de la collectivité
-1
-Les interventions de la protection civile en faveur de la collectivité au sens de
-l'article 57 LCPPCi doivent être conformes aux exigences de l'OIPCC; dans
-chaque cas, elles font l'objet d'une demande présentée 100 jours au moins
-avant le début de l'intervention, au moyen du formulaire mis à disposition par
-l'OSSM, par la voie hiérarchique. Dans des cas exceptionnels et dûment motivés, le délai est de 20 jours avant le début de l'intervention.
-2
-
-L'OSSM autorise les interventions en faveur de la collectivité par voie de décision.
-3
-
-Il est impliqué dans la coordination d'interventions d'envergure sur le plan régional, liées à des grandes manifestations.
-4
-
-Il coordonne les interventions nécessitant le soutien de plusieurs OPC. La
-conduite incombe en principe à l'OPC compétente à raison du lieu.
+…
 
 5 Instruction
 Art. 18
 Convocation
 1
-Les convocations aux services prévus à l'article 61 LCPPCi sont effectuées
-par les services compétents du canton ou des communes en vertu de l'article
-60 LCPPCi, au moins 42 jours avant le début du service.
+Les convocations aux services prévus à l'article 22 Oi LPPCi sont effectuées
+par les services compétents du canton ou des communes en vertu de l'article 20 Oi LPPCi, au moins six semaines avant le début du service. *
 Art. 19
 Cours de répétition
 1
-Les buts des cours de répétition visés à l'article 61, alinéa 1, lettre e LCPPCi
-sont les suivants:
+Les buts des cours de répétition sont les suivants: *
 a
 b
-c
+c*
 
 la consolidation des compétences techniques,
 la mise en œuvre de la capacité d'engagement et son maintien,
-la collaboration avec les organisations partenaires.
+le maintien et le renforcement de la collaboration avec les organisations
+partenaires.
 2
 Les communes assurent le déroulement des cours de répétition selon les
 prescriptions de l'OSSM.
+Art. 19a * Interventions en faveur de la collectivité
+1
+Les interventions de la protection civile en faveur de la collectivité doivent être
+conformes aux exigences de la Confédération; elles font l'objet d'une demande
+présentée 100 jours au moins avant le début de l'intervention, par la voie hiérarchique, à l'OSSM, dans le respect des prescriptions de ce dernier. Dans des
+cas exceptionnels et dûment motivés, le délai est de 20 jours avant le début de
+l'intervention.
+2
+
+a
+
+L'OSSM
+autorise les interventions en faveur de la collectivité au niveau local, régional et cantonal par voie de décision et
 
 9
 
 521.11
 
+b
+
+communique à l'OFPP les données relatives à l'intervention conformément à l'article 56 de l'ordonnance du 11 novembre 2020 sur la protection
+civile6).
+3
+Il doit être impliqué dans la coordination d'interventions d'envergure sur le
+plan régional, liées à des grandes manifestations.
+4
+
+Il coordonne les interventions nécessitant le soutien de plusieurs OPC. La
+conduite incombe en principe à l'OPC compétente à raison du lieu.
 Art. 20
 Recommandation en vue de la poursuite de l'instruction
 1
 Seuls les membres de la protection civile ayant reçu, au cours de la dernière
-période de service, une recommandation écrite de l'organisme d'instruction
-correspondant ou du commandement de la protection civile sont admis aux formations prévues à l'article 61, alinéa 1, lettres b à d LCPPCi.
+période de service, une recommandation écrite soit de l'organisme d'instruction
+correspondant soit du commandement de la protection civile sont admis en vue
+de la poursuite de l'instruction; la décision incombe au commandement de la
+protection civile. *
 Art. 21
 Remise de la planification annuelle et du programme d'instruction
 1
-La planification annuelle des cours de répétition établie en vertu de l'article
-61, alinéa 1, lettre e LCPPCi et les travaux de remise en état susceptibles de
-planification doivent être communiqués à l'OSSM au plus tard le 15 novembre
-de chaque année par les commandements de la protection civile sous forme
-écrite, au moyen du modèle cantonal.
+La planification annuelle des cours de répétition doit être communiquée à
+l'OSSM au plus tard le 15 novembre de chaque année par les commandements de la protection civile sous forme écrite, au moyen du modèle cantonal. *
 2
 
 L'OSSM approuve la planification annuelle après s'être assuré du respect des
 prescriptions légales.
 3
 
-Une fois approuvée par l'OSSM, la planification annuelle a valeur d'autorisation pour les cours de répétition et les travaux de remise en état susceptibles
-de planification.
+Une fois approuvée par l'OSSM, la planification annuelle a valeur d'autorisation pour les cours de répétition. *
 4
 
 Une copie du programme sommaire des cours de répétition, établi en conformité avec les prescriptions de la Confédération et celles de l'OSSM, doit être
-remise à ce dernier 56 jours avant le début du service.
+remise à ce dernier huit semaines avant le début du service. *
 5
 
 L'OSSM approuve ce programme après examen de son contenu.
@@ -495,6 +481,15 @@ Séances d'information
 L'OSSM met sur pied des séances d'information destinées aux commandants
 et commandantes des OPC, ainsi qu'aux responsables des secrétariats de la
 protection civile et à leurs suppléants et suppléantes.
+
+6)
+
+RS 520.11
+
+521.11
+
+10
+
 Art. 23
 Personnel d'instruction
 1
@@ -503,10 +498,6 @@ Le personnel d'instruction professionnel des centres d'instruction de la protect
 
 Pour l'instruction relevant du Care Team et de la protection des biens culturels, notamment, mais aussi pour des modules spécifiques de formations techniques, il est possible d'engager des spécialistes et des formateurs et formatrices qui ne remplissent pas les conditions posées par l'article 62, alinéa 2
 LCPPCi. L'OSSM peut accorder d'autres exceptions.
-
-521.11
-
-10
 
 6 Grades et désignations des fonctions
 Art. 24
@@ -547,35 +538,25 @@ c
 à un soldat de la protection civile, le grade d'appointé,
 à un caporal, le grade de sergent,
 à un lieutenant, le grade de premier lieutenant.
-2
-Toute promotion prévue à l'alinéa 1 implique que la personne concernée ait
-fait la preuve de qualifications supérieures à la moyenne lors de formations
-et/ou d'interventions, d'un grand engagement, et qu'elle ait accompli les services annuels d'instruction et les interventions correspondantes.
-Art. 28
-Spécialistes
-1
-Les spécialistes et leurs grades sont réglés à l'annexe 1. *
-a*
-b*
-c*
-d*
-e*
-
-…
-…
-…
-…
-…
 
 11
 
 521.11
 
-f* …
-g* …
-h* …
 2
+
+Toute promotion prévue à l'alinéa 1 implique que la personne concernée ait
+fait la preuve de qualifications supérieures à la moyenne lors de formations et/
+ou d'interventions, d'un grand engagement, et qu'elle ait accompli les services
+annuels d'instruction et les interventions correspondantes.
+Art. 28
+Spécialistes
+1
+Les spécialistes et leurs grades sont réglés à l'annexe 1. *
+2
+
 …*
+
 3
 
 La nomination à une fonction de spécialiste est subordonnée à l'accomplissement d'une instruction complémentaire reconnue par l'OSSM. Elle relève de la
@@ -607,6 +588,11 @@ L'aide supralocale apportée par des OPC dans le cadre de travaux de remise
 en état est facturée aux personnes et collectivités requérant l'intervention de la
 protection civile, sur la base de l'offre soumise par les OPC engagées sur le
 terrain.
+
+521.11
+
+12
+
 Art. 31
 
 Prise en charge des frais consécutifs à des interventions en faveur de la collectivité
@@ -614,16 +600,12 @@ Prise en charge des frais consécutifs à des interventions en faveur de la coll
 Lors d'interventions en faveur de la collectivité menées par des OPC dans le
 cadre d'une aide supralocale, la répartition des frais est réglée par le biais
 d'une convention de prestations passée avec la personne ou collectivité requérante.
-
-521.11
-
-12
-
 Art. 32
 Prise en charge des frais d'instruction
 1
-Les interventions de membres du personnel de l'OSSM en matière d'instruction (professeurs de classe, etc.) sont facturées aux mandants; les tarifs sont
-régis par l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (ordonnance sur les émoluments, OEmo)1).
+Les interventions de membres du personnel de l'OSSM en matière d'instruction (maîtres et maîtresses de classe, etc.) sont facturées aux mandants; les
+tarifs sont régis par l'ordonnance du 22 février 1995 fixant les émoluments de
+l'administration cantonale (ordonnance sur les émoluments; OEmo)7). *
 2
 
 Le canton ne verse aucune indemnité pour les séances d'information visées à
@@ -631,8 +613,9 @@ l'article 22. Les communes supportent les frais relatifs à la solde, aux repas,
 transport et à l'hébergement.
 3
 
-Lors de formations au sens de l'article 61, alinéas 2 et 4 LCPPCi, les communes supportent les frais relatifs à la solde, aux repas, au transport et à l'hébergement, ainsi que d'autres coûts externes. Le droit aux allocations pour
-perte de gain est garanti.
+Lors de formations entrant dans leur domaine de compétence, les communes
+supportent les frais relatifs à la solde, aux repas, au transport et à l'hébergement, ainsi que d'autres coûts externes. Le droit aux allocations pour perte de
+gain est garanti. *
 
 8 Disposition transitoire et dispositions finales
 Art. 33
@@ -654,26 +637,34 @@ La présente ordonnance entre en vigueur le 1er janvier 2015.
 2
 
 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
-sur les publications officielles (LPO)2) (publication extraordinaire).
-
-Berne, le 3 décembre 2014
-
-1)
-2)
+sur les publications officielles (LPO)8) (publication extraordinaire).
+7)
+8)
 
 RSB 154.21
 RSB 103.1
 
+13
+Berne, le 3 décembre 2014
+
+521.11
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Auer
 
-13
-
 521.11
+
+14
 
 Tableau des modifications par date de décision
 Décision
+
+Elément
+
+Modification
+
+Référence ROB
+
 03.12.2014
 02.11.2016
 02.11.2016
@@ -707,12 +698,6 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 
-Elément
-
-Modification
-
-Référence ROB
-
 Texte législatif
 Art. 24 al. 1
 Art. 24 al. 3
@@ -728,23 +713,6 @@ Art. 28 al. 1, h
 Art. 28 al. 2
 Art. 28 al. 3
 Annexe 1
-
-première version
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-Titre et contenu
-modifiés
 
 15-5
 16-073
@@ -762,16 +730,606 @@ modifiés
 16-073
 16-073
 
+25.11.2020
+
+01.01.2021
+
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Titre de l'acte législatif
+Art. 2 al. 1
+Art. 2 al. 1, a
+Art. 2 al. 1, b
+Art. 2 al. 1, c
+Art. 2 al. 1, d
+Art. 2 al. 1, e
+Art. 2 al. 1, f
+Art. 2 al. 1a
+Art. 2 al. 2
+Art. 5
+Art. 5 al. 1
+Art. 6 al. 1
+Art. 6 al. 2, c1
+Art. 6 al. 2, c2
+Art. 6 al. 2, d
+Art. 6 al. 2, d, 1
+Art. 6 al. 2, d, 2
+Art. 6 al. 2, d, 3
+Art. 6 al. 2, e
+Art. 6 al. 2, i
+Art. 6 al. 2, k
+Art. 6 al. 2, l
+Art. 6 al. 2, m
+
+première version
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+Titre et contenu
+modifiés
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+abrogé
+titre modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+
+20-130
+
+15
+Décision
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+
+521.11
+Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 6 al. 2, o
+Art. 6 al. 2, p
+Art. 10 al. 1, c
+Art. 10 al. 1, d
+Art. 10 al. 1, g
+Art. 10 al. 1, h
+Art. 10 al. 1, l
+Art. 10 al. 1, m
+Art. 11 al. 1, d
+Art. 11 al. 1, e1
+Art. 11 al. 2a
+Art. 11 al. 3
+Art. 12 al. 1
+Art. 13 al. 1
+Art. 14
+Art. 15 al. 1
+Art. 15 al. 1, a
+Art. 15 al. 1, b
+Art. 15 al. 1, c
+Art. 15 al. 1, d
+Art. 15 al. 1, e
+Art. 15 al. 1, f
+Art. 15 al. 1, g
+Art. 15 al. 1, h
+Art. 15 al. 2
+Art. 16
+Art. 17
+Art. 18 al. 1
+Art. 19 al. 1
+Art. 19 al. 1, c
+Art. 19a
+Art. 20 al. 1
+Art. 21 al. 1
+Art. 21 al. 3
+Art. 21 al. 4
+Art. 32 al. 1
+Art. 32 al. 3
+Annexe 1
+
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+Contenu modifié
+
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+
 521.11
 
-14
+16
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
+Modification
+
+Référence ROB
+
+03.12.2014
+25.11.2020
+
+Entrée en vigueur
+01.01.2015
+01.01.2021
+
 Texte législatif
+Titre de l'acte législatif
+Art. 2 al. 1
+Art. 2 al. 1, a
+Art. 2 al. 1, b
+Art. 2 al. 1, c
+Art. 2 al. 1, d
+Art. 2 al. 1, e
+Art. 2 al. 1, f
+Art. 2 al. 1a
+Art. 2 al. 2
+Art. 5
+Art. 5 al. 1
+Art. 6 al. 1
+Art. 6 al. 2, c1
+Art. 6 al. 2, c2
+Art. 6 al. 2, d
+Art. 6 al. 2, d, 1
+Art. 6 al. 2, d, 2
+Art. 6 al. 2, d, 3
+Art. 6 al. 2, e
+Art. 6 al. 2, i
+Art. 6 al. 2, k
+Art. 6 al. 2, l
+Art. 6 al. 2, m
+Art. 6 al. 2, o
+Art. 6 al. 2, p
+Art. 10 al. 1, c
+Art. 10 al. 1, d
+Art. 10 al. 1, g
+Art. 10 al. 1, h
+Art. 10 al. 1, l
+Art. 10 al. 1, m
+Art. 11 al. 1, d
+Art. 11 al. 1, e1
+Art. 11 al. 2a
+Art. 11 al. 3
+Art. 12 al. 1
+Art. 13 al. 1
+Art. 14
+
+première version
+modifié
+
+15-5
+20-130
+
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+abrogé
+titre modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+
+17
+
+521.11
+
+Elément
+
+Décision
+
+Art. 15 al. 1
+Art. 15 al. 1, a
+Art. 15 al. 1, b
+Art. 15 al. 1, c
+Art. 15 al. 1, d
+Art. 15 al. 1, e
+Art. 15 al. 1, f
+Art. 15 al. 1, g
+Art. 15 al. 1, h
+Art. 15 al. 2
+Art. 16
+Art. 17
+Art. 18 al. 1
+Art. 19 al. 1
+Art. 19 al. 1, c
+Art. 19a
+Art. 20 al. 1
+Art. 21 al. 1
+Art. 21 al. 3
+Art. 21 al. 4
 Art. 24 al. 1
 Art. 24 al. 3
 Art. 28 al. 1
@@ -785,9 +1343,30 @@ Art. 28 al. 1, g
 Art. 28 al. 1, h
 Art. 28 al. 2
 Art. 28 al. 3
+Art. 32 al. 1
+Art. 32 al. 3
 Annexe 1
 
-03.12.2014
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 02.11.2016
 02.11.2016
 02.11.2016
@@ -801,10 +1380,31 @@ Annexe 1
 02.11.2016
 02.11.2016
 02.11.2016
+25.11.2020
+25.11.2020
 02.11.2016
 
 Entrée en vigueur
-01.01.2015
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -818,13 +1418,40 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2021
+01.01.2021
 01.01.2017
+
+Annexe 1
+
+25.11.2020
+
+01.01.2021
 
 Modification
 
 Référence ROB
 
-première version
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 abrogé
 modifié
@@ -837,11 +1464,33 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
+modifié
 modifié
 Titre et contenu
 modifiés
+Contenu modifié
 
-15-5
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
+20-130
 16-073
 16-073
 16-073
@@ -855,14 +1504,17 @@ modifiés
 16-073
 16-073
 16-073
+20-130
+20-130
 16-073
+20-130
 
 1
 
 521.11-A1
 
 Annexe 1 à l'article 24, alinéa 1 et à l'article 28, alinéa 1
-(État au 01.01.2017)
+(État au 01.01.2021)
 
 Grades et désignations des fonctions
 1. Grades de la protection civile
@@ -874,7 +1526,7 @@ Grade
 Commandant ou commandante de bataillon
 (cdt bat)
 
-Lieutenantcolonel (lt col)
+Lieutenant-colonel (lt col)
 
 Responsable de
 la nomination
@@ -888,10 +1540,10 @@ Suppléant ou suppléante du commandant
 de bataillon
 (cdt bat rempl)
 
-Supérieur hiérarchique de l'OPC
-
 Major
 (maj)
+
+Supérieur hiérarchique de l'OPC
 maj
 
 Commandant ou commandante de compagnie (cdt cp)
@@ -905,9 +1557,9 @@ Suppléant ou suppléante du commandant
 de compagnie (cdt cp
 rempl)
 
-Supérieur hiérarchique ou cdt bat
+Premier-lieutenant (plt)
 
-Premierlieutenant (plt)
+Supérieur hiérarchique ou cdt bat
 plt
 
 Titulaires de fonctions
@@ -915,10 +1567,8 @@ d'aide à la conduite:
 Chef ou cheffe du personnel
 Officier ou officière à la
 disposition du commandant
-Officier ou officière à la
-disposition de l'organe
 
-Premierlieutenant (plt),
+Premier-lieutenant (plt),
 lieutenant (lt)
 
 Commandant ou
@@ -929,9 +1579,10 @@ plt
 lt
 
 2
-Fonction
 
 521.11-A1
+Fonction
+
 Grade
 (abréviation)
 
@@ -940,13 +1591,14 @@ la nomination
 
 Insigne
 
+Officier ou officière à la
+disposition de l'organe
 de conduite
 Chef ou cheffe de l'aide
 à la conduite
 Chef ou cheffe du suivi
 de la situation
-Chef ou cheffe de la
-télématique
+Chef ou cheffe de la télématique
 Chef ou cheffe de
 l'information
 Chef ou cheffe de la
@@ -961,8 +1613,7 @@ Team
 Chef pionnier ou cheffe
 pionnière
 Chef ou cheffe de la
-protection des biens
-culturels
+protection des biens culturels
 
 Chef ou cheffe de
 section:
@@ -975,14 +1626,13 @@ Officier pionnier ou officière pionnière
 Officier ou officière de la
 logistique
 Officier ou officière de la
-protection des biens
-culturels
+protection des biens culturels
 
 Commandant ou
 commandante de
 la protection civile
 
-Premierlieutenant (plt),
+Premier-lieutenant (plt),
 lieutenant (lt)
 plt
 
@@ -991,7 +1641,6 @@ lt
 3
 
 521.11-A1
-
 Fonction
 
 Grade
@@ -1025,19 +1674,21 @@ four
 
 Chef ou cheffe de
 groupe:
-Sous-officier ou sousofficière de la télématique
-Sous-officier ou sousofficière de l'aide à la
-conduite
-Sous-officier ou sousofficière d'assistance
-Sous-officier ou sousofficière sanitaire
+Sous-officier ou sous-officière de la télématique
+Sous-officier ou sous-officière de l'aide à la conduite
+Sous-officier ou sous-officière d'assistance
+Sous-officier ou sous-officière sanitaire
 Sous-officier pionnier ou
 sous-officière pionnière
 Chef ou cheffe de cuisine
-Sous-officier ou sousofficière du matériel
-Sous-officier ou sousofficière des constructions
-Sous-officier ou sousofficière des transports
-Sous-officier ou sousofficière de la protection
+Sous-officier ou sous-officière du matériel
+Sous-officier ou sous-officière des constructions
+Sous-officier ou sous-officière des transports
+Sous-officier ou sous-officière de la protection
 des biens culturels
+
+Spécialiste:
+Détecteur ou détectrice A
 
 Commandant ou
 commandante de
@@ -1047,19 +1698,21 @@ Sergent (sgt),
 caporal (cpl)
 sgt
 
+Appointé (app),
+soldat (sdt)
+
 cpl
+
+OSSM
 
 4
 
 521.11-A1
-
 Fonction
 
 Grade
 (abréviation)
 
-Spécialiste:
-Détecteur ou détectrice A
 Spécialiste de la radioprotection
 Spécialiste en décontamination
 Spécialiste en défense
@@ -1073,10 +1726,6 @@ Spécialiste en sauvetage en profondeur
 Conducteur ou
 conductrice
 Spécialiste de la protection des biens culturels
-
-Appointé (app),
-soldat (sdt)
-
 Fonctions de base:
 Collaborateur ou collaboratrice d'état-major
 Préposé ou préposée à
@@ -1088,15 +1737,10 @@ aux constructions
 Préposé ou préposée
 au matériel
 
-Appointé (app),
-soldat (sdt)
-
 Responsable de
 la nomination
 
 Insigne
-
-OSSM
 app
 
 sdt
@@ -1104,6 +1748,9 @@ sdt
 Commandant ou
 commandante de
 la protection civile
+
+Appointé (app),
+soldat (sdt)
 app
 
 sdt
@@ -1165,7 +1812,7 @@ Chef suppléant ou
 cheffe suppléante de la
 protection civile du canton de Berne
 
-Lieutenantcolonel (lt col)
+Lieutenant-colonel (lt col)
 
 OSSM
 lt col
@@ -1185,9 +1832,9 @@ inspectrice cantonale de
 la protection civile (en
 formation)
 
-OSSM
-
 Capitaine (cap)
+
+OSSM
 cap
 
 4. Grades et désignations des fonctions du personnel des centres d'instruction
@@ -1236,7 +1883,7 @@ Instructeur professionnel ou instructrice professionnelle de protection civile (
 Service compétent
 du centre d'instruction de la protection
 
-Premierlieutenant (plt)
+Premier-lieutenant (plt)
 plt
 
 Responsable du Care
@@ -1254,35 +1901,34 @@ ou suppléante du Care
 Team du canton de
 Berne
 
-OSSM
-
 Capitaine (cap)
+
+OSSM
 cap
 
 Responsable d'intervention du Care Team du
 canton de Berne
 
-OSSM
-
 Capitaine (cap)
+
+OSSM
 cap
 
 Officier ou officière
 d'assistance
 (Care Profi)
 
-Premierlieutenant (plt)
+Premier-lieutenant (plt)
+
+Sous-officier ou sous-ofCaporal
+ficière d'assistance
+(cpl)
+(Care Giver)
 
 Aucun insigne de
 grade
 
 OSSM
-
-Sous-officier ou sousofficière d'assistance
-(Care Giver)
-
-Caporal
-(cpl)
 
 Aucun insigne de
 grade
