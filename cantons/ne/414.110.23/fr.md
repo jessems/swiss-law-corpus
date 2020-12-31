@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.23"
 title: "Règlement des filières de formation initiale des écoles techniques"
 lang: "fr"
-version: "2019-08-19"
-source: "https://www.lexfind.ch/tolv/63964/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194337/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12224"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ octobre
 Règlement
 des filières de formation initiale des écoles techniques
 
-État en
-août 2019
+État au
+1er janvier 2021
 
 La conseillère d'État, cheffe du département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -63,8 +63,8 @@ La direction de l’école est responsable de son application.
 But
 
 Art. 2 La formation professionnelle initiale, assurée à travers l’apprentissage,
-procure l’habileté et les connaissances qu’exige l’exercice d’une profession.
-Elle élargit la culture générale, favorise l’épanouissement de la personnalité et
+procure l’habileté et les connaissances qu’exige l’exercice d’une profession. Elle
+élargit la culture générale, favorise l’épanouissement de la personnalité et
 FO 2017 No 49
 1) RS 412.10
 2) RSN 414.10
@@ -77,13 +77,13 @@ FO 2017 No 49
 1
 
 414.110.23
-développe le sens des responsabilités. Elle constitue, en outre, le fondement
-du perfectionnement professionnel.
-L’apprentissage peut se dérouler pour les personnes en formation par
-le biais :
-
+développe le sens des responsabilités. Elle constitue, en outre, le fondement du
+perfectionnement professionnel.
 Voies de formation Art. 3
 
+L’apprentissage peut se dérouler pour les personnes en formation par le
+
+biais :
 a) d’un contrat d’apprentissage avec une entreprise formatrice (mode dual) ;
 b) d’un contrat de formation en école à plein temps.
 Nature de la
@@ -95,8 +95,7 @@ L’apprentissage se compose de deux volets :
 
 1
 
-a) une formation pratique acquise dans les ateliers de l’école ou en
-entreprise ;
+a) une formation pratique acquise dans les ateliers de l’école ou en entreprise ;
 b) un enseignement comprenant les branches de culture générale, d’éducation
 physique et sportive, et de connaissances professionnelles.
 Des branches supplémentaires obligatoires peuvent être mises à l’horaire des
@@ -116,8 +115,8 @@ s’ajoutent à ceux qui figurent au plan de formation.
 Règlement
 d’établissement
 
-Art. 6 Pour le surplus, les personnes en formation sont soumises au
-règlement interne de l’établissement qu’elles fréquentent.
+Art. 6 Pour le surplus, les personnes en formation sont soumises au règlement
+interne de l’établissement qu’elles fréquentent.
 
 TITRE II
 Admission et fréquentation des cours
@@ -129,32 +128,44 @@ En-dessous de 15 ans, ils ou elles doivent bénéficier d’une autorisation de
 l’office de l’inspection du travail.
 2
 
-Conditions
-d’admission
+Condition
+d’admission en
+formation duale
 
-Art. 88) 1Les apprenti-e-s en formation duale doivent être au bénéfice d’un
+Art. 88) Les apprenti-e-s en formation duale doivent être au bénéfice d’un
 contrat d’apprentissage.
-Les conditions d’admission en filière de formation professionnelle à plein
-temps sont les suivantes :
+
+Conditions
+d’admission en
+formation à plein
+temps
+
+Art. 8a9) 1Peuvent s’inscrire en formation à plein temps les élèves qui
+comptabilisent 16 points dans les 4 disciplines suivantes : français,
+mathématiques, allemand et sciences de la nature à la fin du premier semestre
+de 11e.
 2
 
-a) être promu-e en fin de 11e année ;
-b) avoir obtenu en fin d’année au moins 16 points calculés dans les 4
-disciplines suivantes : français (FRA), mathématiques (MAT), allemand
-(ALL) et sciences de la nature (SCN) ;
-Pour s’inscrire, l’élève doit avoir réuni au 1er semestre de 11e au minimum les
-conditions fixées par directive du département. Ces conditions font partie
-3
+Sont admis comme élève régulier les élèves promus en fin de 11e, pendant
+l’année civile en cours ou précédente, et qui comptabilisent 16 points en fin de
+11e dans les 4 disciplines suivantes : français, mathématiques, allemand et
+sciences de la nature.
 
 8)
 
+9)
+
 2
 
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
+(FO 2020 N° 33) avec effet au 1er janvier 2021
+Introduit par A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
 
 414.110.23
-intégrante des conditions d’admission ; si elles ne sont pas atteintes, l’élève
-n’est pas admissible en fin d’année.
+Les conditions d’inscription font partie intégrante des conditions d’admission ;
+si elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
+3
+
 4
 
 Pour calculer le nombre de points requis, les moyennes du premier semestre
@@ -171,24 +182,25 @@ Facteur de pondération
 
 1,5
 
-Les élèves provenant d’une école officielle d’un autre canton sont admis en
-qualité d’élèves réguliers s’ils satisfont aux conditions de leur canton.
+Les conditions d’admission en filière maturité sont régies par le règlement
+général des filières de maturité professionnelle10).
 5
 
+Cas particuliers
+
+Art. 8b11) 1Les élèves provenant d’une école officielle d’un autre canton sont
+admis en qualité d’élèves réguliers s’ils satisfont aux conditions de leur canton.
 L’admission des élèves issus d’une école non reconnue est traitée dans une
 directive séparée du département.
-6
-
-Les conditions d’admission en filière maturité sont régies par le règlement
-général des filières de maturité professionnelle.
-7
+2
 
 Examen
 d’admission
 
-Art. 9 Dans des cas exceptionnels, les candidat-e-s qui ne satisfont pas aux
-conditions définies à l’article 8 peuvent, sur décision de la direction de l’école
-être soumis-e-s à un examen d’admission ou être admis-e-s sur dossier.
+Art. 912) Dans des cas exceptionnels ou pour les élèves issus de classes
+terminales, les candidats-es qui ne satisfont pas aux conditions définies à
+l’article 8 peuvent, sur décision de la direction de l’école, être soumis-es à un
+examen d’admission ou être admis-es sur dossier.
 
 Capacité d’accueil
 
@@ -197,9 +209,9 @@ conditions d’admission est supérieur à la capacité d’accueil, la directio
 l’école décide des mesures jugées adéquates et peut organiser un concours
 d’entrée pour les filières en école à plein temps.
 
-Inscription
+Contrat
 
-Art. 11 1L’inscription n’est définitive qu’après la signature d’un contrat de
+Art. 1113) 1L’inscription n’est définitive qu’après la signature d’un contrat de
 formation ou d’apprentissage établi conformément aux dispositions légales en
 la matière.
 2
@@ -217,13 +229,24 @@ l’orientation (ci-après : SFPO).
 Période probatoire
 
 Art. 12 1Le premier semestre de la formation en école à plein temps constitue
-une période probatoire au terme de laquelle les conditions de promotion
-prévues par le présent règlement doivent être remplies.
+une période probatoire au terme de laquelle les conditions de promotion prévues
+par le présent règlement doivent être remplies.
 Si au terme de la période probatoire, cette condition n’est pas réalisée, la
 personne en formation ne peut en principe pas poursuivre en école à plein
 temps.
 2
 
+10)
+
+RSN 414.110.1
+Introduit par A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
+12) Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
+13) Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
+11)
+
+3
+
+414.110.23
 La direction de l’école statue sur chaque dossier en fonction des résultats des
 personnes en formation et de leur investissement. Le préavis du conseil de
 classe peut être requis.
@@ -236,9 +259,6 @@ Art. 13 1Le passage en cours de formation dans une autre profession à plein
 temps en école est possible. Les conditions de transfert sont fixées par la
 direction de l’école. Le transfert dans la nouvelle profession fait l’objet d’un
 nouveau contrat de formation.
-3
-
-414.110.23
 2
 
 En cas de changement de profession en mode dual, un nouveau contrat
@@ -249,21 +269,21 @@ formation
 
 Art. 14 1La personne en formation met tout en œuvre pour atteindre le but de
 l’apprentissage.
+Son représentant légal ou sa représentante légale appuie de son mieux l’école
+dans sa tâche et favorise la bonne entente entre les parties au contrat.
 2
 
-Son représentant légal ou sa représentante légale appuie de son mieux
-l’école dans sa tâche et favorise la bonne entente entre les parties au contrat.
 Fréquentation des
 cours
 
-Art. 15 1La personne en formation a l’obligation de suivre tous les cours
-prévus à l’horaire.
+Art. 15 1La personne en formation a l’obligation de suivre tous les cours prévus
+à l’horaire.
 2
 
 Elle peut être mise au bénéfice de dispenses de cours accordées par la
-direction de l’école ou de procédures de qualification accordées par le SFPO,
-si elle peut justifier de connaissances étendues dans une ou plusieurs
-branches figurant au plan de formation.
+direction de l’école ou de procédures de qualification accordées par le SFPO, si
+elle peut justifier de connaissances étendues dans une ou plusieurs branches
+figurant au plan de formation.
 En cas d’absences trop fréquentes, de manque d’assiduité manifeste
 ou de problèmes disciplinaires, la direction de l’école peut rompre le contrat de
 formation.
@@ -273,8 +293,8 @@ ou exclusion
 
 1
 
-Dans l’apprentissage en mode dual, l’exclusion ne peut être prononcée
-qu’avec l’accord du SFPO.
+Dans l’apprentissage en mode dual, l’exclusion ne peut être prononcée qu’avec
+l’accord du SFPO.
 2
 
 TITRE III
@@ -282,9 +302,8 @@ Système de notation
 Évaluations
 
 Art. 17 1Les compétences de la personne en formation sont évaluées de
-manière continue pour chaque branche figurant au programme
-d’enseignement par des épreuves écrites, des interrogations orales ou par des
-travaux pratiques.
+manière continue pour chaque branche figurant au programme d’enseignement
+par des épreuves écrites, des interrogations orales ou par des travaux pratiques.
 2
 
 Les épreuves ont un caractère obligatoire. Les personnes absentes sont
@@ -292,30 +311,26 @@ astreintes à une épreuve de rattrapage qui peut se dérouler en dehors de
 l’horaire régulier des cours.
 3
 
-Pour toute absence non justifiée à une évaluation annoncée, la note de 1.0
-est attribuée. Cette note est remplacée par la note de l’épreuve de rattrapage,
-le cas échéant.
+Pour toute absence non justifiée à une évaluation annoncée, la note de 1.0 est
+attribuée. Cette note est remplacée par la note de l’épreuve de rattrapage, le
+cas échéant.
 4
 
-La personne en formation qui se soustrait aux épreuves de rattrapage peut
-être exclue par la direction de l’école. En mode dual, l’exclusion doit être
-validée au préalable par le SFPO.
+La personne en formation qui se soustrait aux épreuves de rattrapage peut être
+exclue par la direction de l’école. En mode dual, l’exclusion doit être validée au
+préalable par le SFPO.
 Échelle de notes
 
-Art. 189) 1Les résultats obtenus aux évaluations sont exprimés selon l’échelle
+4
+
+414.110.23
+Art. 1814) 1Les résultats obtenus aux évaluations sont exprimés selon l’échelle
 fédérale des notes :
 6 = très bien, qualitativement et quantitativement
 5 = bien, correspond au but fixé
 4 = travail satisfaisant aux exigences
 3 = faible, incomplet
 2 = très faible
-9)
-
-4
-
-Teneur selon A du 26 mars 2018 (FO 2018 N° 14) avec effet rétroactif au 15 janvier 2018
-
-414.110.23
 1 = inutilisable ou non exécuté.
 2
 
@@ -329,11 +344,11 @@ Résultats
 
 Art. 19 1Les résultats sont consignés dans une liste de notes détaillées
 consultable en tout temps sur le guichet sécurisé unique cantonal par la
-personne en formation, son représentant légal ou sa représentante légale et
-ses parents si elle est mineure.
+personne en formation, son représentant légal ou sa représentante légale et ses
+parents si elle est mineure.
 Conformément à l’arrêté concernant l’accès aux prestations du service de
 l’enseignement obligatoire et du service des formations postobligatoires et de
-l’orientation, du 30 octobre 201310), l’accès à cette liste peut être accordé à
+l’orientation, du 30 octobre 201315), l’accès à cette liste peut être accordé à
 certaines conditions :
 2
 
@@ -371,9 +386,20 @@ interne de l’école.
 Calcul des
 moyennes
 
-Art. 2211) 1Toutes les moyennes sont calculées au centième de point et
+Art. 2216) 1Toutes les moyennes sont calculées au centième de point et
 arrondies au demi supérieur à partir de vingt-cinq centièmes ou à l’entier
 supérieur à partir de septante-cinq centièmes.
+
+14)
+
+Teneur selon A du 26 mars 2018 (FO 2018 N° 14) avec effet rétroactif au 15 janvier 2018
+RSN 410.194
+16) Teneur selon A du 26 mars 2018 (FO 2018 N° 14) avec effet rétroactif au 15 janvier 2018
+15)
+
+5
+
+414.110.23
 2
 
 Certaines branches peuvent être regroupées, selon les plans de formation
@@ -386,18 +412,8 @@ branches qui composent ce regroupement.
 4
 
 La moyenne annuelle de branche ou de regroupement de branches est
-calculée sur la base des moyennes semestrielles de l’année scolaire et
-arrondie au demi-point.
-
-10)
-11)
-
-RSN 410.194
-Teneur selon A du 26 mars 2018 (FO 2018 N° 14) avec effet rétroactif au 15 janvier 2018
-
-5
-
-414.110.23
+calculée sur la base des moyennes semestrielles de l’année scolaire et arrondie
+au demi-point.
 Pour les branches de l’enseignement de la culture générale (« société » et
 « langue et communication »), en dernière année de formation la note
 semestrielle équivaut à la note annuelle.
@@ -412,7 +428,7 @@ TITRE IV
 Promotion
 Promotion
 
-Art. 2312) 1Pour être promue, la personne en formation en école à plein temps
+Art. 2317) 1Pour être promue, la personne en formation en école à plein temps
 doit remplir les conditions cumulatives suivantes :
 a) une moyenne générale annuelle de 4.0 au moins ;
 b) une moyenne de 4.0 au moins dans toutes les branches pratiques ;
@@ -457,12 +473,17 @@ En mode dual, un avenant au contrat doit être transmis par l’entreprise tant 
 SFPO qu’à l’école.
 3
 
-Rupture du contrat Art. 27 Si les résultats d’un élève en école à plein temps sont très
-en cas de résultats
-insuffisants, la direction de l’école peut rompre le contrat de formation en tout
-très insuffisants
+17)
 
-temps.
+6
+
+Teneur selon A du 12 août 2019 (FO 2019 N° 33) avec effet à la rentrée scolaire 2019-2020
+
+414.110.23
+Rupture du contrat Art. 27 Si les résultats d’un élève en école à plein temps sont très insuffisants,
+en cas de résultats
+la direction de l’école peut rompre le contrat de formation en tout temps.
+très insuffisants
 
 TITRE V
 Procédure de qualification - titres
@@ -471,13 +492,6 @@ qualification
 
 Art. 28 1Au terme de leur apprentissage, les personnes en formation se
 présentent aux procédures de qualification pour l’obtention du certificat fédéral
-12)
-
-6
-
-Teneur selon A du 12 août 2019 (FO 2019 N° 33) avec effet à la rentrée scolaire 2019-2020
-
-414.110.23
 de capacité (CFC) ou de l’attestation fédérale de formation professionnelle
 (AFP).
 2
@@ -488,10 +502,8 @@ Admission à
 l’examen de
 culture générale
 
-Art. 29 1Pour être admis-e-s à l’examen final de culture générale, les
-candidat-e-s doivent avoir déposé leur travail personnel d’approfondissement
-(TPA) dans les délais fixés. Le CFC n’est délivré qu’aux candidat-e-s qui se
-sont présenté-e-s à la procédure de qualification complète.
+Art. 29 1Pour être admis-e-s à l’examen final de culture générale, les candidate-s doivent avoir déposé leur travail personnel d’approfondissement (TPA) dans
+les délais fixés. Le CFC n’est délivré qu’aux candidat-e-s qui se sont présentée-s à la procédure de qualification complète.
 Pour qu’un TPA soit considéré déposé, il doit être conforme aux consignes du
 guide méthodique. Un travail manifestement tiré d’un livre, d’internet ou d’un
 autre travail (plagiat), est considéré comme travail non déposé.
@@ -501,10 +513,10 @@ Répétition de la
 procédure de
 qualification
 
-Art. 30 Les conditions de répétition de la procédure de qualification sont
-régies par l’article 33 de l’ordonnance fédérale sur la formation professionnelle
-(OFPr), du 19 novembre 200313), ainsi que par les ordonnances sur la
-formation professionnelle initiale.
+Art. 30 Les conditions de répétition de la procédure de qualification sont régies
+par l’article 33 de l’ordonnance fédérale sur la formation professionnelle (OFPr),
+du 19 novembre 200318), ainsi que par les ordonnances sur la formation
+professionnelle initiale.
 
 Titre délivré
 
@@ -530,24 +542,10 @@ l’éducation et de la famille (DEF).
 
 Le recours doit être adressé par écrit, dans les trente jours dès la
 communication de la décision, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 197914).
+juridiction administratives (LPJA), du 27 juin 197919).
 
-TITRE VII
-Dispositions transitoires et finales
-Disposition
-transitoire
-
-Art. 33 Pour les élèves qui ont terminé leur scolarité obligatoire avant 2018,
-sont admis en filière de formation professionnelle en école à plein temps, les
-candidat-e-s promu-e-s des sections maturité ou moderne en fin de 11ème
-année, sous réserve de la réussite du concours d’entrée en cas d’inscriptions
-supérieures à la capacité d’accueil.
-
-Abrogation
-
-Art. 34 Le présent règlement abroge :
-13)
-14)
+18)
+19)
 
 RS 412.101
 RSN 152.130
@@ -555,10 +553,25 @@ RSN 152.130
 7
 
 414.110.23
+TITRE VII
+Dispositions transitoires et finales
+Disposition
+transitoire
+
+Art. 33 Pour les élèves qui ont terminé leur scolarité obligatoire avant 2018,
+sont admis en filière de formation professionnelle en école à plein temps, les
+candidat-e-s promu-e-s des sections maturité ou moderne en fin de 11ème année,
+sous réserve de la réussite du concours d’entrée en cas d’inscriptions
+supérieures à la capacité d’accueil.
+
+Abrogation
+
+Art. 34 Le présent règlement abroge :
 a) le règlement des études des personnes en formation au CIFOM-ET
-(admission, promotion, procédure de qualification), du 30 juin 200915) ;
+(admission, promotion, procédure de qualification), du 30 juin 200920) ;
 b) le règlement de l’École technique du CPLN, filière de formation initiale en
-école à plein temps, du 10 août 200916).
+école à plein temps, du 10 août 200921).
+
 Entrée en vigueur
 
 Art. 35
@@ -569,11 +582,11 @@ Le présent règlement entre en vigueur le 1er février 2018.
 
 2
 
-Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
-législation neuchâteloise.
+Il sera publié dans la Feuille officielle et sera inséré au Recueil de la législation
+neuchâteloise.
 
-15)
-16)
+20)
+21)
 
 8
 
