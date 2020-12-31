@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.100"
 title: "Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft"
 lang: "de"
-version: "2019-12-23"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.100/versions/4727/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.100/versions/5567/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3257"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 3. Juni 2015 (Stand 23. Dezember 2019)
+Vom 3. Juni 2015 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -44,6 +44,8 @@ beschliesst:
 ###### § 3
 
 <sup>1</sup> Amts- und Verfahrenssprache ist Deutsch.
+
+<sup>2</sup> Die Gerichte verwenden eine für alle Parteien verständliche Sprache, insbesondere werden die besonderen Bedürfnisse von Personen mit einer Sinnesbeeinträchtigung sowie Personen mit kognitiven Beeinträchtigungen berücksichtigt. Soweit die schriftliche Eröffnung eines Urteils vorgesehen ist, können die Parteien mit Behinderungen bei Bedarf eine kurze mündliche Erklärung beantragen. \*
 
 ## 1.4. Publikationen
 
@@ -991,7 +993,7 @@ beschliesst:
   -  Rückversetzung in den Verwahrungsvollzug gemäss Art. 64a Abs. 3 StGB;
   -  nachträgliche Änderung der Verwahrung oder der Freiheitsstrafe in eine stationäre therapeutische Massnahme gemäss Art. 65 Abs. 1 StGB.
 - 5. Berufungen gegen Urteile des Jugendgerichts (Art. 7 Abs. 3, 39 und 40 JStPO);
-- 6. Berufungen gemäss Art. 308 ZPO, sofern in der ersten Instanz nicht eine Kammer des Zivilgerichts geurteilt hat sowie für Beschwerden gemäss Art. 319 ZPO;
+- 6. Berufungen gemäss Art. 308 ZPO, sofern in der ersten Instanz nicht eine Kammer des Zivilgerichts geurteilt hat, sowie für Beschwerden gemäss Art. 319 ZPO;
 - 7. Beschwerden und Revisionsgesuche gegen Schiedssprüche (Art. 390, 396 ZPO);
 - 8. Entgegennahme des Schiedsspruchs zur Hinterlegung und die Bescheinigung der Vollstreckbarkeit (Art. 356 Abs. 1 ZPO);
 - 9. Tarifierung von Anwaltsrechnungen;
@@ -1147,6 +1149,7 @@ KB 06.06.2015
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 03.06.2015 | 01.07.2016 | Erlass | Erstfassung | KB 06.06.2015 |
+| 18.09.2019 | 01.01.2021 | § 3 Abs. 2 | eingefügt | KB 19.10.2019 |
 | 16.10.2019 | 23.12.2019 | § 87 Abs. 1 | geändert | KB 23.10.2019 |
 
 # Änderungstabelle - Nach Artikel
@@ -1154,6 +1157,7 @@ KB 06.06.2015
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.06.2015 | 01.07.2016 | Erstfassung | KB 06.06.2015 |
+| § 3 Abs. 2 | 18.09.2019 | 01.01.2021 | eingefügt | KB 19.10.2019 |
 | § 87 Abs. 1 | 16.10.2019 | 23.12.2019 | geändert | KB 23.10.2019 |
 
 [^1]: SG 111.100.
