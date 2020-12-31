@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/191055/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/208758/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi sur le statut de la fonction publique
 (RSt)
 
 Etat au
-1er mai 2019
+1er janvier 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -588,12 +588,12 @@ au père à la naissance du ou des enfants.
 
 Sauf circonstances exceptionnelles, les 5 premiers jours débutent le jour de la
 naissance et sont octroyés de manière ininterrompue.
+Le solde de 15 jours doit être fixé d’entente avec le ou la chef-fe de service, au
+moins 10 jours à l’avance, et il se répartit comme suit:
 3
 
-Les 15 jours complémentaires peuvent être pris durant les 12 mois qui suivent
-la naissance et sont fixés d’entente avec le ou la chef-fe de service en prenant
-en considération les propositions du titulaire, formulées 10 jours à l’avance, et
-la bonne marche du service.
+a) 5 jours doivent être pris dans les six mois qui suivent la naissance;
+b) 10 jours peuvent être pris dans les 12 mois qui suivent la naissance.
 4
 
 Ce congé est pris obligatoirement en nature et ne peut pas donner lieu à une
@@ -640,12 +640,12 @@ accordés.
 
 21)
 
-Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
-Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019 et A du 21
+décembre 2020 (FO 2020 N° 52) avec effet au 1er janvier 2021
+22) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 23) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 24) RS 834.1
 25) Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
-22)
 
 8
 
@@ -657,7 +657,7 @@ fonction
 
 Art. 3526) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
 une titulaire de fonction publique, le montant à payer est fixé dans chaque cas,
-lors de la nomination ou de l'engagement, par le Département de la justice, de
+lors de la nomination ou de l'engagement, par le Département de l’économie, de
 la sécurité et de la culture.
 2
 
@@ -708,9 +708,11 @@ neuchâteloise.
 
 26)
 
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
 27) Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 er octobre 2018
 28) FO 1996 N° 5
 
