@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "111.200"
 title: "Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/86031/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17501"
 format: "pdf"
 ---
@@ -12,16 +12,14 @@ format: "pdf"
 111.200
 Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer
 und zum Asylgesetz (Migrationsgesetz) 1
-(Vom 21. Mai 2008) 2
+
+(Vom 21. Mai 2008)2
 
 Der Kantonsrat des Kantons Schwyz,
-in Ausführung des Bundesgesetzes über die Ausländerinnen und Ausländer
-(AuG) vom 16. Dezember 20053 und des Asylgesetzes (AsylG) vom 26. Juni
-1998,4
+in Ausführung des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG)
+vom 16. Dezember 20053 und des Asylgesetzes (AsylG) vom 26. Juni 1998,4
 nach Einsicht in Bericht und Vorlage des Regierungsrates,
-
 beschliesst:
-
 I. Allgemeine Bestimmungen
 §1
 
@@ -36,32 +34,29 @@ II. Zuständigkeiten
 1. Kanton
 a) Regierungsrat
 
-Der Regierungsrat übt die Oberaufsicht über den Vollzug der Ausländer- und
+1 Der Regierungsrat übt die Oberaufsicht über den Vollzug der Ausländer- und
+
 Asylgesetzgebung im Kanton aus.
-2
-Er erfüllt die ihm nach der Gesetzgebung zustehenden Aufgaben und regelt im
+2 Er erfüllt die ihm nach der Gesetzgebung zustehenden Aufgaben und regelt im
+
 Übrigen Zuständigkeiten und Verfahren des Vollzugs, soweit dieses Gesetz keine
 Bestimmungen enthält.
-3
-Er setzt eine Kommission ein, die ihn und die Verwaltung in Integrationsfragen
+3 Er setzt eine Kommission ein, die ihn und die Verwaltung in Integrationsfragen
 berät.
-1
-
 §3
 
 b) Departement
 
-Das vom Regierungsrat bezeichnete Departement nimmt für den Regierungsrat
-die Aufsicht über den Vollzug der Ausländer- und Asylgesetzgebung durch Behörden, Amtsstellen und Dritte wahr.
-2
-Es erfüllt die ihm nach der Gesetzgebung zustehenden Aufgaben und fördert
-die Zusammenarbeit der Departemente, Amtsstellen, Gemeinwesen untereinander und mit Dritten.
-3
-Es entscheidet über die Erteilung von Aufenthaltsbewilligungen in Härtefällen
-(Art. 30 Abs. 1 Bst. b und Art. 84 Abs. 5 AuG; Art. 14 Abs. 2 AsylG).
-1
+1 Das vom Regierungsrat bezeichnete Departement nimmt für den Regierungsrat
 
-SRSZ 1.2.2018
+die Aufsicht über den Vollzug der Ausländer- und Asylgesetzgebung durch Behörden, Amtsstellen und Dritte wahr.
+2 Es erfüllt die ihm nach der Gesetzgebung zustehenden Aufgaben und fördert die
+Zusammenarbeit der Departemente, Amtsstellen, Gemeinwesen untereinander
+und mit Dritten.
+3 Es entscheidet über die Erteilung von Aufenthaltsbewilligungen in Härtefällen
+(Art. 30 Abs. 1 Bst. b und Art. 84 Abs. 5 AuG; Art. 14 Abs. 2 AsylG).
+
+SRSZ 1.2.2021
 
 1
 
@@ -70,18 +65,14 @@ SRSZ 1.2.2018
 
 c) Amt
 
-Das zuständige Amt vollzieht die Ausländer- und Asylgesetzgebung und trifft
-alle notwendigen Massnahmen und Verfügungen, die nicht ausdrücklich einer
-anderen Behörde oder Amtsstelle zugewiesen sind.
-2
-Insbesondere erteilt, verweigert oder widerruft es die Bewilligungen gemäss
+1 Das zuständige Amt vollzieht die Ausländer- und Asylgesetzgebung und trifft alle
+
+notwendigen Massnahmen und Verfügungen, die nicht ausdrücklich einer anderen
+Behörde oder Amtsstelle zugewiesen sind.
+2 Insbesondere erteilt, verweigert oder widerruft es die Bewilligungen gemäss
 Bundesrecht und ist zudem zuständig für die Anordnung der Ausschaffung sowie
 von Entfernungs-, Fernhalte- und Zwangsmassnahmen.
-3
-Es ist als Koordinationsstelle in Asylfragen zuständig für die Verteilung von
-zugewiesenen Personen an die Gemeinden und für den Verkehr mit dem Bund.
-1
-
+3 Es ist als Koordinationsstelle in Asylfragen zuständig für die Verteilung von zugewiesenen Personen an die Gemeinden und für den Verkehr mit dem Bund.
 §5
 
 d) Ansprechstelle für Integrationsfragen
@@ -92,395 +83,329 @@ die kantonalen Integrationsmassnahmen koordiniert.
 
 e) Arbeitsmarktbehörde
 
-Die kantonale Arbeitsmarktbehörde erlässt die für eine ausländerrechtliche
-Bewilligung erforderlichen Vorentscheide (Art. 40 Abs. 2 AuG).
-2
-Sie erteilt Bewilligungen zur Erwerbstätigkeit gemäss Asylgesetz (Art. 43, 61
-und 75 AsylG).
-1
+1 Die kantonale Arbeitsmarktbehörde erlässt die für eine ausländerrechtliche Be-
 
+willigung erforderlichen Vorentscheide (Art. 40 Abs. 2 AuG).
+2 Sie erteilt Bewilligungen zur Erwerbstätigkeit gemäss Asylgesetz (Art. 43, 61
+und 75 AsylG).
 §75
 
 f) Richterliche Behörde
 
-Sieht das Bundesrecht die richterliche Überprüfung einer Zwangsmassnahme
+1 Sieht das Bundesrecht die richterliche Überprüfung einer Zwangsmassnahme
+
 oder die Zustimmung zu einer Zwangsmassnahme vor, so urteilt als kantonale
 richterliche Behörde die Einzelrichterin oder der Einzelrichter des Zwangsmassnahmengerichts.
-2
-Für die Anordnung der Durchsuchung von Wohnungen und Räumen nach
-einem erstinstanzlichen Entscheid (Art. 70 Abs. 2 AuG) ist die kantonale
-Staatsanwaltschaft zuständig.
-1
-
+2 Für die Anordnung der Durchsuchung von Wohnungen und Räumen nach einem
+erstinstanzlichen Entscheid (Art. 70 Abs. 2 AuG) ist die Staatsanwaltschaft zuständig.
 §8
 
 2. Gemeinden
 
-Die Gemeinden erfüllen die ihnen nach der Gesetzgebung übertragenen Aufgaben, insbesondere
+Die Gemeinden erfüllen die ihnen nach der Gesetzgebung übertragenen Aufgaben,
+insbesondere
 a) nehmen sie Gesuche für die Regelung des Aufenthalts sowie An- und Abmeldungen von Ausländerinnen und Ausländern entgegen;
-b) sorgen sie in Zusammenarbeit mit dem Kanton und geeigneten Stellen für
-die Integration der ausländischen Bevölkerung;
-c) gewährleisten sie die Sozialhilfe an Personen, die gestützt auf das Ausländer- oder das Asylrecht Wohnsitz in der Gemeinde haben, soweit dafür nicht
-der Kanton aufkommt.
-
-2
-
-111.200
+b) sorgen sie in Zusammenarbeit mit dem Kanton und geeigneten Stellen für die
+Integration der ausländischen Bevölkerung;
+c) gewährleisten sie die Sozialhilfe an Personen, die gestützt auf das Ausländeroder das Asylrecht Wohnsitz in der Gemeinde haben, soweit dafür nicht der
+Kanton aufkommt.
 §9
 
 3. Dritte
 
 Zur Erfüllung ihrer Aufgaben können Kanton und Gemeinden miteinander Vereinbarungen abschliessen oder diese Aufgaben geeigneten öffentlich-rechtlichen
 Körperschaften oder Privaten übertragen.
+2
 
+111.200
 III. Begründung und Beendigung des Aufenthalts
 § 10 6
 
 1. An- und Abmeldung
 
-Ausländerinnen und Ausländer, die sich mehr als drei Monate in der Schweiz
-aufhalten wollen, stellen beim Einwohneramt der Gemeinde ein Gesuch zur
-Regelung ihres Aufenthalts.
-2
-Ausländerinnen und Ausländer, die in eine andere Gemeinde, einen anderen
+1 Ausländerinnen und Ausländer, die sich mehr als drei Monate in der Schweiz
+
+aufhalten wollen, stellen beim Einwohneramt der Gemeinde ein Gesuch zur Regelung ihres Aufenthalts.
+2 Ausländerinnen und Ausländer, die in eine andere Gemeinde, einen anderen
 Kanton oder ins Ausland ziehen, melden sich beim Einwohneramt der Gemeinde
 ab (Art. 12 – 15 AuG).
-3
-Die Einwohnerämter der Gemeinden leiten Aufenthaltsgesuche sowie An- und
+3 Die Einwohnerämter der Gemeinden leiten Aufenthaltsgesuche sowie An- und
 Abmeldungen dem zuständigen kantonalen Amt weiter.
-1
-
 § 11
 
 2. Unterbringung in einem kantonalen Durchgangszentrum
 
-1
-Der Kanton betreibt für Personen, die ihm vom Bund zugewiesen werden,
-mindestens ein kantonales Durchgangszentrum.
-2
-Die Kosten für den Betrieb trägt der Kanton.
+1 Der Kanton betreibt für Personen, die ihm vom Bund zugewiesen werden, min-
 
+destens ein kantonales Durchgangszentrum.
+2 Die Kosten für den Betrieb trägt der Kanton.
 § 12
 
 3. Verteilung zugewiesener Personen
 a) Verteilschlüssel
 
-1
-Nach dem Aufenthalt in einem kantonalen Durchgangszentrum werden die vom
-Bund zugewiesenen Personen gemäss innerkantonalem Verteilschlüssel einer
-Gemeinde zugewiesen.
-2
-Der Regierungsrat legt den innerkantonalen Verteilschlüssel fest und das zuständige Amt weist den Gemeinden die jeweiligen Personen zu.
-3
-Die zugewiesenen Personen begründen in der entsprechenden Gemeinde
-Wohnsitz.
+1 Nach dem Aufenthalt in einem kantonalen Durchgangszentrum werden die vom
 
+Bund zugewiesenen Personen gemäss innerkantonalem Verteilschlüssel einer Gemeinde zugewiesen.
+2 Der Regierungsrat legt den innerkantonalen Verteilschlüssel fest und das zuständige Amt weist den Gemeinden die jeweiligen Personen zu.
+3 Die zugewiesenen Personen begründen in der entsprechenden Gemeinde Wohnsitz.
 § 13
 
 b) Ersatzvornahme
 
-Übernimmt eine Gemeinde die ihr zugewiesenen Asylsuchenden nicht innert
+1 Übernimmt eine Gemeinde die ihr zugewiesenen Asylsuchenden nicht innert
+
 Frist, verfügt das zuständige Departement die Ersatzvornahme durch den Kanton
 auf Kosten der pflichtigen Gemeinde.
-2
-Muss der Kanton zugewiesene Personen einer pflichtigen Gemeinde übernehmen, so wird die Abgeltung des Bundes einbehalten und von der pflichtigen
-Gemeinde zusätzlich eine Ersatzabgabe erhoben, die nach Zahl und Aufenthaltsdauer der zugewiesenen Personen progressiv ausgestaltet wird.
-3
-Der Regierungsrat regelt die Einzelheiten.
-1
-
-SRSZ 1.2.2018
-
-3
-
-111.200
+2 Muss der Kanton zugewiesene Personen einer pflichtigen Gemeinde übernehmen, so wird die Abgeltung des Bundes einbehalten und von der pflichtigen Gemeinde zusätzlich eine Ersatzabgabe erhoben, die nach Zahl und Aufenthaltsdauer der zugewiesenen Personen progressiv ausgestaltet wird.
+3 Der Regierungsrat regelt die Einzelheiten.
 § 14
 
 4. Ausschluss aus der Sozialhilfe und den Asylstrukturen
 
-Personen, auf deren Asylgesuch nicht eingetreten oder deren Wegweisung verfügt wurde, sind von der Sozialhilfe und den Asylstrukturen ausgeschlossen (Art.
-82 Abs. 1 – 4 und Art. 83a AsylG).
+Personen, auf deren Asylgesuch nicht eingetreten oder deren Wegweisung verfügt
+wurde, sind von der Sozialhilfe und den Asylstrukturen ausgeschlossen (Art. 82
+Abs. 1 – 4 und Art. 83a AsylG).
+
+SRSZ 1.2.2021
+
+3
+
+111.200
 IV. Integration
 § 15
 
 1. Information
 
-Die kantonalen Behörden informieren die Bevölkerung über die Migrationspolitik und die Situation der ausländischen Bevölkerung im Kanton.
-2
-Die Gemeinden informieren Ausländerinnen und Ausländer über das Leben in
-der Schweiz, über ihre Rechte und Pflichten und über die verschiedenen Integrationsangebote (Art. 56 AuG).
-3
-Die zuständige kantonale Stelle stellt den Gemeinden Informationsmittel zur
-Verfügung.
-1
+1 Die kantonalen Behörden informieren die Bevölkerung über die Migrationspolitik
 
+und die Situation der ausländischen Bevölkerung im Kanton.
+2 Die Gemeinden informieren Ausländerinnen und Ausländer über das Leben in
+
+der Schweiz, über ihre Rechte und Pflichten und über die verschiedenen Integrationsangebote (Art. 56 AuG).
+3 Die zuständige kantonale Stelle stellt den Gemeinden Informationsmittel zur
+Verfügung.
 § 16
 
 2. Integrationsangebote
 a) allgemein
 
-Kanton und Gemeinden fördern die Integration der Ausländerinnen und Ausländer, indem sie Projekte im Sinne von Art. 53 AuG mit Beiträgen unterstützen
-oder sie selber realisieren.
-2
-Der Regierungsrat ist zuständig für den Abschluss von Programmvereinbarungen mit dem Bund.
-1
+1 Kanton und Gemeinden fördern die Integration der Ausländerinnen und Aus-
 
+länder, indem sie Projekte im Sinne von Art. 53 AuG mit Beiträgen unterstützen
+oder sie selber realisieren.
+2 Der Regierungsrat ist zuständig für den Abschluss von Programmvereinbarungen
+mit dem Bund.
 § 17
 
 b) für besondere Gruppen
 
-Der Kanton organisiert Bildungs- und Beschäftigungsprogramme für Asylsuchende.
-2
-Die zuständige Stelle bietet in Absprache mit der kantonalen Arbeitsmarktbehörde für vorläufig Aufgenommene und Flüchtlinge Programme zur Förderung
-ihrer beruflichen Integration an.
-3
-Der Kanton finanziert diese Programme.
-1
+1 Der
 
+Kanton organisiert Bildungs- und Beschäftigungsprogramme für Asylsuchende.
+2 Die zuständige Stelle bietet in Absprache mit der kantonalen Arbeitsmarktbehörde für vorläufig Aufgenommene und Flüchtlinge Programme zur Förderung
+ihrer beruflichen Integration an.
+3 Der Kanton finanziert diese Programme.
 § 18
 
 3. Berücksichtigung der Integration bei Entscheiden
 
-Das zuständige Amt berücksichtigt bei seinen Entscheiden den Grad der Integration (Art. 54 AuG).
-2
-Es kann mit Einzelpersonen Integrationsvereinbarungen abschliessen.
-1
+1 Das zuständige Amt berücksichtigt bei seinen Entscheiden den Grad der Integ-
 
+ration (Art. 54 AuG).
+2 Es kann mit Einzelpersonen Integrationsvereinbarungen abschliessen.
 V. Sozialhilfe
 § 19
 
 1. Grundsatz
 
-1
-Für die Sozialhilfe für Personen, die sich gestützt auf das Ausländer- oder
-Asylrecht in der Schweiz aufhalten, ist die jeweilige Wohnsitzgemeinde zuständig.
+1 Für die Sozialhilfe für Personen, die sich gestützt auf das Ausländer- oder Asyl-
+
+recht in der Schweiz aufhalten, ist die jeweilige Wohnsitzgemeinde zuständig.
+2 Die persönliche und wirtschaftliche Hilfe richtet sich nach der kantonalen Gesetzgebung über die Sozialhilfe.7
 
 4
 
 111.200
-Die persönliche und wirtschaftliche Hilfe richtet sich nach der kantonalen
-Gesetzgebung über die Sozialhilfe.7
-
-2
-
 § 20
 
 2. Ausnahmen
 a) Aufenthalt im kantonalen Durchgangszentrum
 
-1
-Während des Aufenthalts in einem kantonalen Durchgangszentrum bis zur
-Zuweisung in eine Gemeinde ist der Kanton für die Sozialhilfe zuständig.
-2
-Der Regierungsrat regelt Anspruch und Umfang der persönlichen und wirtschaftlichen Hilfe.
+1 Während des Aufenthalts in einem kantonalen Durchgangszentrum bis zur Zu-
 
+weisung in eine Gemeinde ist der Kanton für die Sozialhilfe zuständig.
+2 Der Regierungsrat regelt Anspruch und Umfang der persönlichen und wirtschaftlichen Hilfe.
 § 21
 
 b) Asylsuchende und vorläufig Aufgenommene in den Gemeinden
 
-1
-Sobald Asylsuchende und vorläufig Aufgenommene einer Gemeinde zugewiesen werden, ist die Wohnsitzgemeinde für die Sozialhilfe zuständig.
-2
-Der Regierungsrat erlässt über Art und Umfang der Sozialhilfe an Asylsuchende
-und vorläufig Aufgenommene besondere Vorschriften, die von der kantonalen
-Gesetzgebung über die Sozialhilfe abweichen können.
+1 Sobald Asylsuchende und vorläufig Aufgenommene einer Gemeinde zugewiesen
 
+werden, ist die Wohnsitzgemeinde für die Sozialhilfe zuständig.
+2 Der Regierungsrat erlässt über Art und Umfang der Sozialhilfe an Asylsuchende
+
+und vorläufig Aufgenommene besondere Vorschriften, die von der kantonalen Gesetzgebung über die Sozialhilfe abweichen können.
 § 22
 
 c) Asylsuchende mit Nichteintretens- oder Wegweisungsentscheid
 
-Der Kanton ist zuständig für die Nothilfe an Personen, die von der Sozialhilfe
+1 Der Kanton ist zuständig für die Nothilfe an Personen, die von der Sozialhilfe
+
 und den Asylstrukturen ausgeschlossen sind.
-2
-Das zuständige Amt richtet das dafür nötige Angebot ein.
-1
+2 Das zuständige Amt richtet das dafür nötige Angebot ein.
 
 § 22a 8
 
 d) Personen mit einer rechtskräftigen Landesverweisung
 
-Personen mit einer rechtskräftigen Landesverweisung haben Anspruch auf
-Nothilfe. Vorbehalten bleiben weitergehende Ansprüche gemäss übergeordnetem
-Recht.
-2
-Im Übrigen gelten die §§ 19 ff. sinngemäss.
-1
+1 Personen mit einer rechtskräftigen Landesverweisung haben Anspruch auf Not-
 
+hilfe. Vorbehalten bleiben weitergehende Ansprüche gemäss übergeordnetem
+Recht.
+2 Im Übrigen gelten die §§ 19 ff. sinngemäss.
 § 23
 
 3. Finanzierung
 
-Der Kanton trägt die Kosten, die im Zusammenhang mit der Erstunterbringung
+1 Der Kanton trägt die Kosten, die im Zusammenhang mit der Erstunterbringung
+
 von bedürftigen Personen in einem Durchgangszentrum sowie für die Nothilfe
 entstehen.
-2
-Die Gemeinden finanzieren die Betreuung, Unterstützung und Unterbringung
+2 Die Gemeinden finanzieren die Betreuung, Unterstützung und Unterbringung
 der in der Gemeinde wohnhaften bedürftigen Personen, die sich gestützt auf das
 Ausländer- oder Asylrecht in der Schweiz aufhalten.
-1
-
 § 24
 
 4. Beiträge an die Gemeinden
 
-Die Gemeinden erhalten pauschale Beiträge an die Sozialhilfekosten für die
-ihnen zugewiesenen Personen.
-2
-Pauschalen werden nur für diejenigen Personen ausbezahlt, die auch der Bund
-bei der Berechnung der Globalpauschalen berücksichtigt.
-1
+1 Die
 
-SRSZ 1.2.2018
+Gemeinden erhalten pauschale Beiträge an die Sozialhilfekosten für die
+ihnen zugewiesenen Personen.
+2 Pauschalen werden nur für diejenigen Personen ausbezahlt, die auch der Bund
+bei der Berechnung der Globalpauschalen berücksichtigt.
+3 Der Regierungsrat legt die Voraussetzungen und die Berechnungsgrundlage für
+die Pauschalen fest.
+
+SRSZ 1.2.2021
 
 5
 
 111.200
-Der Regierungsrat legt die Voraussetzungen und die Berechnungsgrundlage für
-die Pauschalen fest.
-
-3
-
 VI. Verfahren und Rechtsschutz
 § 25
 
 1. Verfahren
 
-Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich
-unter Vorbehalt des Bundesrechts nach dem Verwaltungsrechtspflegegesetz.
-2
-Der Regierungsrat kann weitere Verfahrensvorschriften erlassen, die insbesondere die Verfahrensabläufe und Verfahrensgarantien sowie die Haftbedingungen
-bei Zwangsmassnahmen regeln.
-1
+1 Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich unter
 
+Vorbehalt des Bundesrechts nach dem Verwaltungsrechtspflegegesetz.
+2 Der Regierungsrat kann weitere Verfahrensvorschriften erlassen, die insbeson-
+
+dere die Verfahrensabläufe und Verfahrensgarantien sowie die Haftbedingungen
+bei Zwangsmassnahmen regeln.
 § 26 9
 
 2. Richterliche Überprüfung
 
-Das Zwangsmassnahmengericht beurteilt einzelrichterlich die Anordnung und
+1 Das Zwangsmassnahmengericht beurteilt einzelrichterlich die Anordnung und
+
 Verlängerung von Zwangsmassnahmen gemäss Bundesrecht.
-2
-Sieht das Bundesrecht für eine Beschwerde oder ein Gesuch keine Frist vor,
-sind Eingaben innert 20 Tagen mit Antrag und Begründung einzureichen.
-3
-Verfügungen und Entscheide des Zwangsmassnahmengerichts über Zwangsmassnahmen sind kostenlos.
-4
-Gegen den Entscheid des Zwangsmassnahmengerichts kann gemäss Verwaltungsrechtspflegegesetz innert 20 Tagen beim Verwaltungsgericht Beschwerde
+2 Sieht das Bundesrecht für eine Beschwerde oder ein Gesuch keine Frist vor, sind
+
+Eingaben innert 20 Tagen mit Antrag und Begründung einzureichen.
+und Entscheide des Zwangsmassnahmengerichts über Zwangsmassnahmen sind kostenlos.
+4 Gegen den Entscheid des Zwangsmassnahmengerichts kann gemäss Verwaltungsrechtspflegegesetz innert 20 Tagen beim Verwaltungsgericht Beschwerde
 erhoben werden.
-1
+3 Verfügungen
 
 § 27
 
 3. Beschwerdeverfahren
 
 Verfügungen und Entscheide kantonaler Ämter und des Departementes können
-gemäss Verwaltungsrechtspflegegesetz innert 20 Tagen mit Beschwerde beim
-Regierungsrat angefochten werden, sofern nicht ausdrücklich eine richterliche
-Behörde zuständig ist.
+gemäss Verwaltungsrechtspflegegesetz innert 20 Tagen mit Beschwerde beim Regierungsrat angefochten werden, sofern nicht ausdrücklich eine richterliche Behörde zuständig ist.
 § 28
 
 4. Gebühren
 
-Für Verfügungen und Amtshandlungen erhebt der Kanton Gebühren.
-Der Regierungsrat legt die Höhe der Gebühren unter Berücksichtigung der
-Höchstgrenzen gemäss Bundesrecht fest.
-3
-Er bestimmt den Anteil, der den Gemeinden zufällt.
-1
-2
+1 Für Verfügungen und Amtshandlungen erhebt der Kanton Gebühren.
+2 Der
 
+Regierungsrat legt die Höhe der Gebühren unter Berücksichtigung der
+Höchstgrenzen gemäss Bundesrecht fest.
+3 Er bestimmt den Anteil, der den Gemeinden zufällt.
 § 29
 
 5. Datenschutz
 
-Unter Vorbehalt des Bundesrechts gelten die kantonalen Datenschutzbestimmungen.
+1 Unter Vorbehalt des Bundesrechts gelten die kantonalen Datenschutzbestim-
 
-1
-
-6
-
-111.200
-Insbesondere sind das zuständige Amt und die Beschwerdeinstanzen in Erfüllung ihrer Aufgaben ermächtigt, bei den zuständigen eidgenössischen, kantonalen und kommunalen Stellen Auskünfte einzuholen über:
+mungen.
+2 Insbesondere sind das zuständige Amt und die Beschwerdeinstanzen in Erfüllung ihrer Aufgaben ermächtigt, bei den zuständigen eidgenössischen, kantonalen
+und kommunalen Stellen Auskünfte einzuholen über:
 a) Vorstrafen und hängige Strafverfahren,
 b) den früheren und aktuellen Bezug von wirtschaftlicher Hilfe,
 c) Betreibungen und Zahlungsausstände,
 d) die Steuerveranlagung und Steuerausstände.
-3
-Die angefragten Stellen sind ermächtigt und verpflichtet, dem zuständigen Amt
+3 Die angefragten Stellen sind ermächtigt und verpflichtet, dem zuständigen Amt
 die Auskünfte zu erteilen.
-2
+6
 
+111.200
 § 30 10
 
 6. Anwendbarkeit des Justizgesetzes11
 
-Die Bestimmungen über die Rechte und Pflichten der inhaftierten Person, der
+1 Die Bestimmungen über die Rechte und Pflichten der inhaftierten Person, der
+
 medizinischen Zwangsmassnahmen und des Hungerstreiks gemäss §§ 122 ff. JG
-finden auch im Vollzug von Freiheitsentzügen gestützt auf das Bundesgesetz
-über die Ausländerinnen und Ausländer sowie das Asylgesetz Anwendung.
-2
-Beim Verwaltungsgericht können mit Beschwerde angefochten werden:
+finden auch im Vollzug von Freiheitsentzügen gestützt auf das Bundesgesetz über
+die Ausländerinnen und Ausländer sowie das Asylgesetz Anwendung.
+2 Beim Verwaltungsgericht können mit Beschwerde angefochten werden:
 a) Verfügungen gemäss § 122 JG innert 20 Tagen;
 b) Verfügung gemäss §§ 122a Abs. 2 Bst. a und b JG oder 122c JG innert
 10 Tagen.
-3
-In den Fällen von Abs. 2 Bst. b kommt der Beschwerde keine aufschiebende
+3 In den Fällen von Abs. 2 Bst. b kommt der Beschwerde keine aufschiebende
 Wirkung zu. Die Rechtsmittelinstanz kann die aufschiebende Wirkung auf Antrag
 gewähren.
-1
-
 VII. Schlussbestimmungen
 § 31 12
 
 Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
-2
-Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-3
-Es tritt auf den 1. Januar 2009 in Kraft.13
-1
+1 Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantons-
 
-1
+verfassung.
+2 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3 Es tritt auf den 1. Januar 2009 in Kraft.13
 
-GS 22-8 mit Änderungen vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54c), vom
+1 GS 22-8 mit Änderungen vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54c), vom
+
 18. November 2009 (Justizverordnung, GS 22-82k) vom 25. September 2013 (KRB Anpassung
-an neue Kantonsverfassung, GS 23-80y), vom 17. Dezember 2013 (RRB Anpassung an neue
-Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9c).
-2
-Angenommen in der Volksabstimmung vom 28. September 2008 mit 20 412 Ja gegen 9798
+an neue Kantonsverfassung, GS 23-80y), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und
+Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9c) und vom 14. März 2018
+(KRB Übertragung der Aufgaben der Strafverfolgung und des Strafvollzugs auf den Kanton, GS
+25-24b).
+2 Angenommen in der Volksabstimmung vom 28. September 2008 mit 20 412 Ja gegen 9798
 Nein (Abl 2008 2035).
-3
-SR 142.20.
-4
-SR 142.31.
-5
-Abs. 1 und 2 in der Fassung vom 18. November 2009.
-
-SRSZ 1.2.2018
-
-7
-
-111.200
-6
-
-Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2008.
-Gesetz über die Sozialhilfe vom 18. Mai 1983, SRSZ 380.100; Vollziehungsverordnung zum
+3 SR 142.20.
+4 SR 142.31.
+5 Abs. 1 in der Fassung vom 18. November 2009, Abs. 2 in der Fassung vom 14. März 2018.
+6 Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2008.
+7 Gesetz über die Sozialhilfe vom 18. Mai 1983, SRSZ 380.100; Vollziehungsverordnung zum
 Gesetz über die Sozialhilfe vom 30. Oktober 1984, SRSZ 380.111.
-8
-Neu eingefügt am 25. Oktober 2017.
-9
-Abs. 1, 3 und 4 (neu) in der Fassung vom 18. November 2009.
-10
-Neu eingefügt am 25. Oktober 2017.
-11
-SRSZ 231.110.
-12
-Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-13
-Abl 2008 1096; Änderungen vom 17. Dezember 2008 am 1. Januar 2009 (Abl 2009 307),
-vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 25. September 2013 am 1.
-Januar 2014 (Abl 2013 2851) vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974)
-und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83 in Kraft getreten.
-7
+8 Neu eingefügt am 25. Oktober 2017.
+9 Abs. 1, 3 und 4 (neu) in der Fassung vom 18. November 2009.
+10 Neu eingefügt am 25. Oktober 2017.
+11 SRSZ 231.110.
+12 Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+13 Abl 2008 1096; Änderungen vom 17. Dezember 2008 am 1. Januar 2009 (Abl 2009 307), vom
+18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 25. September 2013 am 1. Januar
+2014 (Abl 2013 2851) vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) und vom 14. März 2018 am 1. Januar 2021 (Abl
+2020 1251) in Kraft getreten.
 
-8
+SRSZ 1.2.2021
+
+7
