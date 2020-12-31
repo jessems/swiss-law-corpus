@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.5"
 title: "Gesetz über den kantonalen Berufsbildungsfonds"
 lang: "de"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.5/versions/1736/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.5/versions/2738/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18845"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den kantonalen Berufsbildungsfonds
 
 (GBBF)
 
-vom 17.06.2005 (Stand 01.01.2013)
+vom 17.06.2005 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -43,7 +43,8 @@ verordnet:
 
 - a) die finanziellen Aufwendungen der Berufsbildung auf sämtliche Betriebe aller Branchen des Kantons zu verteilen;
 - b) die Betriebe, welche Lehrlinge ausbilden, durch die Übernahme der anfallenden Ausbildungskosten im Sinne der gesetzlichen Vorschriften zu fördern;
-- c) innovative Massnahmen im Bereich der Berufsbildung, der beruflichen Weiterbildung und des beruflichen Nachwuchses zu fördern.
+- c) \* innovative Massnahmen im Bereich der Berufsbildung, der beruflichen Weiterbildung und des beruflichen Nachwuchses zu fördern;
+- d) \* die Weiterbildung gemäss Weiterbildungsgesetz (WBG) zu unterstützen.
 
 <sup>2</sup> Der Fonds ersetzt nicht:
 
@@ -63,7 +64,8 @@ verordnet:
 - f) \* …
 - g) von der kantonalen Aufsichtsbehörde genehmigte Betriebspraktika;
 - h) kollektive Förderaktionen für die Berufsbildung und den beruflichen Nachwuchs;
-- i) andere Massnahmen im Zusammenhang mit der Berufsbildung, der beruflichen Weiterbildung, der Lehrstellenbesetzung und der Eingliederung Jugendlicher.
+- i) \* andere Massnahmen im Zusammenhang mit der Berufsbildung, der beruflichen Weiterbildung, der Lehrstellenbesetzung und der Eingliederung Jugendlicher;
+- j) \* Weiterbildung für Erwachsene.
 
 <sup>2</sup> Falls für das Inkasso des Beitrags ein Branchenfonds an die Stelle des Fonds tritt, müssen dessen Leistungen mindestens gleichwertig wie jene des Fonds sein, insbesondere was die Übernahme der Kosten der überbetrieblichen Kurse betrifft. \*
 
@@ -106,6 +108,8 @@ verordnet:
 <sup>1</sup> Die Höhe des Beitrages wird jährlich durch den Staatsrat, auf Vorschlag der Verwaltungskommission, in Promille der gesamten AHV-pflichtigen Lohnsumme festgelegt.
 
 <sup>2</sup> Der Beitragssatz darf ein Promille der Lohnsumme nicht überschreiten.
+
+<sup>3</sup> Der Anteil des Kantonalen Berufsbildungsfonds variiert je nach Bedarf zwischen 0,03 und 0,06 Promille. Der Arbeitgeberbeitrag liegt zwischen 0,02 und 0,04 Promille und der Arbeitnehmerbeitrag zwischen 0,01 und 0,02 Promille. \*
 
 ###### Art. 10 Inkasso - Organe
 
@@ -208,16 +212,26 @@ CSW BO/Abl. 27/2005
 | 13.12.2012 | 01.01.2013 | Art. 11 | aufgehoben | BO/Abl. 10/2013, 37/2013 |
 | 13.12.2012 | 01.01.2013 | Art. 14 Abs. 2 | geändert | BO/Abl. 10/2013, 37/2013 |
 | 13.12.2012 | 01.01.2013 | Art. 18 Abs. 2 | eingefügt | BO/Abl. 10/2013, 37/2013 |
+| 13.03.2020 | 01.01.2021 | Art. 3 Abs. 1, c) | geändert | RO/AGS 2020-101, 2020-102 |
+| 13.03.2020 | 01.01.2021 | Art. 3 Abs. 1, d) | eingefügt | RO/AGS 2020-101, 2020-102 |
+| 13.03.2020 | 01.01.2021 | Art. 4 Abs. 1, i) | geändert | RO/AGS 2020-101, 2020-102 |
+| 13.03.2020 | 01.01.2021 | Art. 4 Abs. 1, j) | eingefügt | RO/AGS 2020-101, 2020-102 |
+| 13.03.2020 | 01.01.2021 | Art. 9 Abs. 3 | eingefügt | RO/AGS 2020-101, 2020-102 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 17.06.2005 | 01.01.2006 | Erstfassung | BO/Abl. 27/2005 |
+| Art. 3 Abs. 1, c) | 13.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-101, 2020-102 |
+| Art. 3 Abs. 1, d) | 13.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-101, 2020-102 |
 | Art. 4 Abs. 1, c) | 13.12.2012 | 01.01.2013 | aufgehoben | BO/Abl. 10/2013, 37/2013 |
 | Art. 4 Abs. 1, f) | 13.12.2012 | 01.01.2013 | aufgehoben | BO/Abl. 10/2013, 37/2013 |
+| Art. 4 Abs. 1, i) | 13.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-101, 2020-102 |
+| Art. 4 Abs. 1, j) | 13.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-101, 2020-102 |
 | Art. 4 Abs. 2 | 13.12.2012 | 01.01.2013 | eingefügt | BO/Abl. 10/2013, 37/2013 |
 | Art. 8 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | BO/Abl. 10/2013, 37/2013 |
+| Art. 9 Abs. 3 | 13.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-101, 2020-102 |
 | Art. 10 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | BO/Abl. 10/2013, 37/2013 |
 | Art. 11 | 13.12.2012 | 01.01.2013 | aufgehoben | BO/Abl. 10/2013, 37/2013 |
 | Art. 14 Abs. 2 | 13.12.2012 | 01.01.2013 | geändert | BO/Abl. 10/2013, 37/2013 |
