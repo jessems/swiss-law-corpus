@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2020-12-01"
-source: "https://www.lexfind.ch/tolv/192286/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192574/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zur Arbeitszeit
-Vom 4. Januar 2000 (Stand 1. Dezember 2020)
+Vom 4. Januar 2000 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 39 Abs. 2 des Gesetzes vom 25. September 19971) über die
@@ -143,8 +143,8 @@ Jahresende 80 Plusstunden übersteigen. Ende August 2021 verfällt der über
 …*
 6
 Bei Auflösung des Arbeitsverhältnisses ist ein positiver Zeitsaldo abzutragen,
-wobei die Anstellungsbehörde im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten kann. Bei Mitarbeitenden in den Lohnklassen 1-7 legt der oder die Vorgesetzte dem Antrag eine Stellungnahme des
-Personalamts bei. *
+wobei die Anstellungsbehörde im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten kann. Bei Mitarbeitenden in den Lohnbändern 1–7 legt der oder die Vorgesetzte dem Antrag eine Stellungnahme
+des Personalamts bei. *
 7
 Ein verbleibender, negativer Saldo wird bei Auflösung des Arbeitsverhältnisses mit dem letzten Lohn verrechnet oder in Rechnung gestellt. *
 § 7a *
@@ -435,10 +435,10 @@ GS 33.1033
 § 25 *
 Definition
 1
-Überzeit ist die in den Lohnklassen 8–28 über die Sollarbeitszeit hinaus im
+Überzeit ist die in den Lohnbändern 8–28 über die Sollarbeitszeit hinaus im
 Voraus angeordnete oder nachträglich innert 1 Woche genehmigte Arbeitszeit. *
 2
-In den Lohnklassen 1–7 kann, mit Ausnahme der Verpflichtung zur Leistung
+In den Lohnbändern 1–7 kann, mit Ausnahme der Verpflichtung zur Leistung
 von Pikettdienst, keine Überzeit angeordnet werden. *
 § 26 *
 Höchstdauer
@@ -467,7 +467,7 @@ kompensiert werden. In derselben Woche darf Gleitzeit nur stundenweise kompensie
 § 29
 Barvergütung
 1
-Die Barvergütung ist die Ausnahme und nur in den Lohnklassen 8–28 möglich. *
+Die Barvergütung ist die Ausnahme und nur in den Lohnbändern 8–28 möglich. *
 2
 Die Ausrichtung einer Barvergütung ist von der oder dem Vorgesetzten
 schriftlich zu beantragen. Die Anstellungsbehörde entscheidet.
@@ -503,7 +503,7 @@ Die von der Anstellungsbehörde bezeichnete Stelle ordnet die Nacht-, Samstags-,
 § 33
 Zulage
 1
-Die Zulage für die in den Lohnklassen 28 bis und mit 11 eingereihten Mitarbeiterinnen und Mitarbeitern für angeordnete Nacht- Samstags- und Sonntagsarbeit beträgt je Stunde CHF 10.–. *
+Die Zulage für die in den Lohnbändern 28 bis und mit 11 eingereihten Mitarbeiterinnen und Mitarbeitern für angeordnete Nacht-, Samstags- und Sonntagsarbeit beträgt je Stunde CHF 10.–. *
 2
 Die Zulagen werden bezogen auf die Arbeitsdauer pro rata ausbezahlt. Die
 minimale Anrechnungszeit beträgt 15 Minuten pro Stunde.
@@ -573,7 +573,7 @@ schriftlich an.
 Höhe der Zulage
 1
 Die Pikettentschädigung beträgt für Mitarbeiterinnen und Mitarbeiter in den
-Lohnklassen 28 bis und mit 11 pro Stunde CHF 2.–. *
+Lohnbändern 28 bis und mit 11 pro Stunde CHF 2.–. *
 2
 Sie ist für die Dauer des Pikettdienstes bis zu einem allfälligen Einsatz geschuldet.
 3
@@ -613,8 +613,8 @@ Bis zum 31. Dezember 2001 ist die 170 Stunden übersteigende Arbeitszeit
 gemäss § 26 anzupassen.
 § 39a * Übergangsbestimmung zur Änderung vom 27. Januar 2015
 1
-In den Lohnklassen 1–7 bereits angeordnete Überzeit ist zu kompensieren
-und darf nicht vergütet werden.
+In den Lohnklassen 1-7 bereits angeordnete Überzeit ist zu kompensieren
+und darf nicht vergütet werden. *
 2
 Bei Auflösung des Arbeitsverhältnisses kann der Regierungsrat, resp. die Geschäftsleitung der Gerichte, im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten.
 § 40
@@ -1454,6 +1454,93 @@ geändert
 
 GS 2017.076
 
+10.11.2020
+
+01.01.2021
+
+§ 7 Abs. 6
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 25 Abs. 1
+
+geändert
+
+GS 2020.087
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+16
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+10.11.2020
+
+01.01.2021
+
+§ 25 Abs. 2
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 29 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 33 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 36 Abs. 1
+
+geändert
+
+GS 2020.087
+
+10.11.2020
+
+01.01.2021
+
+§ 39a Abs. 1
+
+geändert
+
+GS 2020.087
+
 08.12.2020
 
 01.12.2020
@@ -1480,7 +1567,7 @@ GS 33.1033
 
 153.11
 
-16
+17
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1652,6 +1739,16 @@ GS 2015.002
 geändert
 
 GS 2015.002
+
+§ 7 Abs. 6
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 § 7 Abs. 7
 
@@ -1863,23 +1960,13 @@ aufgehoben
 
 GS 37.1039
 
-§ 18
-
-18.09.2012
-
-01.01.2013
-
-totalrevidiert
-
-GS 37.1039
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
 
 153.11
 
-17
+18
 Element
 
 Beschluss
@@ -1889,6 +1976,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 18
+
+18.09.2012
+
+01.01.2013
+
+totalrevidiert
+
+GS 37.1039
 
 § 18
 
@@ -1980,6 +2077,16 @@ geändert
 
 GS 2015.002
 
+§ 25 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
 § 25 Abs. 2
 
 27.01.2015
@@ -1999,6 +2106,16 @@ GS 2015.002
 geändert
 
 GS 2015.093
+
+§ 25 Abs. 2
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 § 26
 
@@ -2110,6 +2227,16 @@ geändert
 
 GS 2015.093
 
+§ 29 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
 § 29 Abs. 3
 
 18.09.2012
@@ -2169,6 +2296,16 @@ GS 37.1039
 geändert
 
 GS 37.1039
+
+§ 33 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 § 33 Abs. 4
 
@@ -2250,6 +2387,23 @@ eingefügt
 
 GS 2015.093
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+19
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 36 Abs. 1
 
 18.09.2012
@@ -2259,6 +2413,16 @@ GS 2015.093
 geändert
 
 GS 37.1039
+
+§ 36 Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
 
 § 36 Abs. 3
 
@@ -2300,14 +2464,16 @@ eingefügt
 
 GS 2015.002
 
+§ 39a Abs. 1
+
+10.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.087
+
 * Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-18
-
-* Änderungstabellen am Schluss des Erlasses
-
-153.11
 
 GS 33.1033
