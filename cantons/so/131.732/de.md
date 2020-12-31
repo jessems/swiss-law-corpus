@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SO"
 number: "131.732"
-title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2020"
+title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2021"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/81351/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16485"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 131.732
 Steuerungsgrössen im Finanz- und
 Lastenausgleich der
-Einwohnergemeinden für das Jahr 2020*
-Vom 1. September 2015 (Stand 1. Januar 2020)
+Einwohnergemeinden für das Jahr 2021*
+Vom 1. September 2015 (Stand 1. Januar 2021)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 32 und die §§ 10, 11, 13, 14, 15, 16 und 34 des Gesetzes über
@@ -63,8 +63,6 @@ GS 2015, 44
 1
 
 131.732
-3
-
 Bei der Berechnung der Ausländerquote werden folgende Nationalitäten
 nicht berücksichtigt:
 a)
@@ -73,16 +71,33 @@ b)
 Österreichische Staatsangehörige;
 c)
 Liechtensteinische Staatsangehörige.
+3
+
 § 5
 Zentrumslastenabgeltung
 1
 Die Prozentanteile der einzelnen Städte betragen:
 a)*
-für Solothurn: 56.50 Prozent;
+für Solothurn: 55.08 Prozent;
 b)*
-für Grenchen: 5.50 Prozent;
+für Grenchen: 8.99 Prozent;
 c)*
-für Olten: 38.00 Prozent.
+für Olten: 35.93 Prozent.
+§ 5bis* Arbeitsmarktlicher Lastenausgleich
+1
+Die minimale Abweichung vom Medianwert (mAM) für die Vollzeitäquivalente an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten
+und dritten Sektors pro Einwohner pro Gemeinde beträgt 1.25.
+2
+Die maximale Abweichung vom Medianwert (maxAM) für die Vollzeitäquivalente an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des
+zweiten und dritten Sektors pro Einwohner pro Gemeinde beträgt 3.00.
+3
+Die minimale Abweichung vom Medianwert (mAM) für die steuerpflichtigen Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und
+Genossenschaften mit Sitz in der betreffenden Gemeinde pro Einwohner
+pro Gemeinde beträgt 1.25.
+4
+Die maximale Abweichung vom Medianwert (maxAM) für die steuerpflichtigen Aktiengesellschaften, Gesellschaften mit beschränkter Haftung
+und Genossenschaften mit Sitz in der betreffenden Gemeinde pro
+Einwohner pro Gemeinde beträgt 2.00.
 § 6
 Dotation der Mittel
 1
@@ -97,9 +112,19 @@ für die EL-Quote beim soziodemografischen Lastenausgleich:
 d)
 für die Ausländerquote beim soziodemografischen Lastenausgleich:
 4'500'000 Franken;
-e)
-für die Zentrumslastenabgeltung: 1'000'000 Franken.
+e)*
+für die Zentrumslastenabgeltung: 1'150'000 Franken;
+f)*
+für eine überdurchschnittliche Anzahl an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten und dritten Sektors pro
+Einwohner beim arbeitsmarktlichen Lastenausgleich: 16’965’000
+Franken;
+g)*
+für eine überdurchschnittliche Anzahl an Aktiengesellschaften, Gesellschaften mit beschränkter Haftung und Genossenschaften mit
+Sitz in der betreffenden Gemeinde pro Einwohner beim arbeitsmarktlichen Lastenausgleich: 1’885’000 Franken.
 
+2
+
+131.732
 2. …*
 § 7*
 
@@ -121,7 +146,8 @@ Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 18. Dezember 2015 unbenutzt abgelaufen.
 Inkrafttreten am 1. Januar 2016.
 Publiziert im Amtsblatt vom 8. Januar 2016.
-2
+
+3
 
 131.732
 * Änderungstabelle - Nach Beschluss
@@ -151,6 +177,16 @@ Beschluss
 03.09.2019
 03.09.2019
 03.09.2019
+08.09.2020
+08.09.2020
+08.09.2020
+08.09.2020
+08.09.2020
+08.09.2020
+08.09.2020
+08.09.2020
+
+4
 
 Inkrafttreten
 01.01.2017
@@ -178,6 +214,14 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlasstitel
@@ -205,6 +249,14 @@ Erlasstitel
 Titel 2.
 §7
 Titel 3.
+Erlasstitel
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, c)
+§ 5bis
+§ 6 Abs. 1, e)
+§ 6 Abs. 1, f)
+§ 6 Abs. 1, g)
 
 Änderung
 geändert
@@ -232,6 +284,14 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2016, 28
@@ -259,8 +319,14 @@ GS 2019, 29
 GS 2019, 29
 GS 2019, 29
 GS 2019, 29
-
-3
+GS 2020, 51
+GS 2020, 51
+GS 2020, 51
+GS 2020, 51
+GS 2020, 51
+GS 2020, 51
+GS 2020, 51
+GS 2020, 51
 
 131.732
 * Änderungstabelle - Nach Artikel
@@ -269,6 +335,7 @@ Erlasstitel
 Erlasstitel
 Erlasstitel
 Erlasstitel
+Erlasstitel
 § 1 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
@@ -280,24 +347,30 @@ Erlasstitel
 § 5 Abs. 1, a)
 § 5 Abs. 1, a)
 § 5 Abs. 1, a)
+§ 5 Abs. 1, a)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
+§ 5 Abs. 1, b)
 § 5 Abs. 1, c)
 § 5 Abs. 1, c)
 § 5 Abs. 1, c)
 § 5 Abs. 1, c)
+§ 5 Abs. 1, c)
+§ 5bis
+§ 6 Abs. 1, e)
+§ 6 Abs. 1, f)
+§ 6 Abs. 1, g)
 Titel 2.
 §7
 Titel 3.
-
-4
 
 Beschluss
 30.08.2016
 05.09.2017
 04.09.2018
 03.09.2019
+08.09.2020
 03.09.2019
 30.08.2016
 03.09.2019
@@ -309,13 +382,20 @@ Beschluss
 05.09.2017
 04.09.2018
 03.09.2019
+08.09.2020
 05.09.2017
 04.09.2018
 03.09.2019
+08.09.2020
 30.08.2016
 05.09.2017
 04.09.2018
 03.09.2019
+08.09.2020
+08.09.2020
+08.09.2020
+08.09.2020
+08.09.2020
 03.09.2019
 03.09.2019
 03.09.2019
@@ -325,6 +405,7 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2020
 01.01.2017
 01.01.2020
@@ -336,13 +417,20 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2020
 01.01.2020
 01.01.2020
@@ -370,6 +458,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 geändert
@@ -379,6 +475,7 @@ GS 2016, 28
 GS 2017, 42
 GS 2018, 19
 GS 2019, 29
+GS 2020, 51
 GS 2019, 29
 GS 2016, 28
 GS 2019, 29
@@ -390,13 +487,22 @@ GS 2016, 28
 GS 2017, 42
 GS 2018, 19
 GS 2019, 29
+GS 2020, 51
 GS 2017, 42
 GS 2018, 19
 GS 2019, 29
+GS 2020, 51
 GS 2016, 28
 GS 2017, 42
 GS 2018, 19
 GS 2019, 29
+GS 2020, 51
+GS 2020, 51
+GS 2020, 51
+GS 2020, 51
+GS 2020, 51
 GS 2019, 29
 GS 2019, 29
 GS 2019, 29
+
+5
