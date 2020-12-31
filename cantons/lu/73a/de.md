@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188938/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
 (BVO)
-vom 24. September 2002 (Stand 1. Juli 2020)
+vom 24. September 2002 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 25 Absätze 4 und 6, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und
@@ -826,6 +826,7 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
 Anhang 4
 Anhang 5
 Anhang 5
@@ -880,6 +881,7 @@ Beschlussdatum
 30.04.2013
 15.12.2015
 11.06.2019
+05.01.2021
 22.11.2011
 22.11.2011
 07.04.2014
@@ -934,6 +936,7 @@ Inkrafttreten
 01.06.2013
 01.01.2016
 01.07.2019
+01.01.2021
 01.01.2012
 01.01.2012
 01.07.2014
@@ -988,6 +991,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 aufgehoben
 Inhalt geändert
 Inhalt geändert
@@ -1035,13 +1039,14 @@ G 2006 377
 G 2014 81
 G 2011 319
 G 2014 81
-G 2011 319
 G 2011 340
+G 2011 319
 G 2012 318
 G 2013 164
 G 2013 187
 G 2015 367
 G 2019-020
+G 2021-005
 G 2011 319
 G 2011 319
 G 2014 181
@@ -1106,6 +1111,7 @@ Beschlussdatum
 20.11.2018
 11.06.2019
 04.02.2020
+05.01.2021
 
 Inkrafttreten
 01.01.2003
@@ -1160,6 +1166,7 @@ Inkrafttreten
 01.01.2019
 01.07.2019
 01.07.2020
+01.01.2021
 
 Element
 Erlass
@@ -1214,6 +1221,7 @@ Ingress
 § 34 Abs. 1
 Anhang 3
 § 33 Abs. 2
+Anhang 3
 
 Änderung
 Erstfassung
@@ -1268,6 +1276,7 @@ eingefügt
 geändert
 Inhalt geändert
 geändert
+Inhalt geändert
 
 Fundstelle G
 G 2002 379
@@ -1289,8 +1298,8 @@ G 2011 319
 G 2011 319
 G 2011 319
 G 2011 319
-G 2011 319
 G 2011 340
+G 2011 319
 G 2011 319
 G 2011 319
 G 2011 319
@@ -1322,6 +1331,7 @@ G 2018-073
 G 2018-073
 G 2019-020
 G 2020-011
+G 2021-005
 
 Nr. 73a-A1
 
@@ -6044,11 +6054,8 @@ Führung der Organisation relevanten Aufgaben
 sehr gute Kenntnisse der für die Organisation
 relevanten politischen Prozesse und Abläufe
 
-Nr. 73a-A3
-
-1
 Anhang 3
-(Stand 01.07.2019)
+(Stand 01.01.2021)
 
 Entschädigungen für Kommissionsmitglieder
 und für Angestellte im Nebenamt gemäss § 5
@@ -6092,10 +6099,6 @@ Fr. 63.–/Std.
 Fr. 84.–/Std.
 Fr. 63.–/Std.
 
-2
-
-Nr. 73a-A3
-
 Justiz- und Sicherheitsdepartement
 – Präsident oder Präsidentin des Einigungsamtes
 – Vizepräsident oder Vizepräsidentin und Mitglieder
@@ -6103,7 +6106,7 @@ des Einigungsamtes
 – ...
 – ...
 Gesundheits- und Sozialdepartement
-– Amtsarzt oder -ärztin sowie deren Stellvertretung für die
+– Amtlicher Arzt oder amtliche Ärztin für die
 Erstellung des Jahresberichts und die Teilnahme an Sitzungen
 – Schatzungsexperte oder -expertin in der Tierseuchenbekämpfung
 – Präsident oder Präsidentin der Schlichtungsstelle
@@ -6145,7 +6148,6 @@ Fr. 80.–/Std.
 
 Fr. 74.–/Std.
 
-Nr. 73a-A3
 Bau-, Umwelt- und Wirtschaftsdepartement
 – Präsident oder Präsidentin der Kostenverteilerkommission
 für Landzusammenlegungen
@@ -6172,8 +6174,6 @@ Miete und Pacht
 gemäss Enteignungsgesetz (ohne Präsident oder Präsidentin
 und Vizepräsident oder Vizepräsidentin)
 – ...
-
-3
 
 Fr. 63.–/Std.
 Fr. 58.–/Std.
