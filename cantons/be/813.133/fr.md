@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "813.133"
 title: "Verordnung über die Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/105189/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192549/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20112"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur la Commission cantonale de promotion de la santé et de lutte contre
 les dépendances (OCPSD)
-du 19.09.2007 (état au 01.01.2015)
+du 19.09.2007 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 37 de la loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et
@@ -29,30 +29,30 @@ arrête:
 Art. 1
 But
 1
-La Commission cantonale de promotion de la santé et de lutte contre les
-dépendances est un organe consultatif de la Direction de la santé publique et
-de la prévoyance sociale.
+La Commission cantonale de promotion de la santé et de lutte contre les dépendances est un organe consultatif de la Direction de la santé, des affaires
+sociales et de l'intégration. *
 2
 
-Elle s’occupe des questions de promotion de la santé, de prévention des
-dépendances et d’aide aux personnes dépendantes.
+Elle s’occupe des questions de promotion de la santé, de prévention des dépendances et d’aide en cas d'addiction. *
 Art. 2 *
 Composition
 1
 La Commission se compose des personnes suivantes:
-a
+a*
 
 b
+c*
 
 1)
 
-un représentant ou une représentante du partenaire stratégique de
-chacun des domaines de prestations que sont la consultation et la
-thérapie ambulatoire, la sociothérapie résidentielle, la médecine de
-l’addiction et la psychiatrie, la substitution, la réduction des risques, le
-logement et le travail ainsi que la promotion de la santé et la répression,
-un représentant ou une représentante de chacune des plateformes
-régionales,
+un représentant ou une représentante des partenaires de l’aide en cas
+d’addiction dans chacun des cinq domaines de prestations que sont la
+consultation et la thérapie, la sociothérapie, la substitution, la réduction
+des risques ainsi que le logement et le travail,
+un représentant ou une représentante de chacune des plateformes régionales,
+respectivement un représentant ou une représentante de la Direction de
+l’intérieur et de la justice, de la Direction de l’instruction publique et de la
+culture et de la Direction de la sécurité,
 
 RSB 152.01
 RSB 860.1
@@ -64,38 +64,30 @@ RSB 860.1
 
 2
 
-c
+d*
 
-respectivement un représentant ou une représentante de la Direction de
-l’instruction publique, de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques et de la Direction de la police
-et des affaires militaires,
-d
-un représentant ou une représentante de l’Office fédéral de la santé
-publique,
-e
-un représentant ou une représentante de chacun des partis
-gouvernementaux,
-f
-des représentants et représentantes de l’Office des affaires sociales,
-g
-d’autres membres.
+un représentant ou une représentante des partenaires de la médecine de
+l’addiction,
+e * un représentant ou une représentante des partenaires de la psychiatrie,
+f * un représentant ou une représentante des partenaires de la promotion de
+la santé et de la prévention,
+g * des représentants et représentantes de la Direction de la santé, des affaires sociales et de l’intégration,
+h * d’autres membres.
 2
 Les autres membres de la Commission sont issus de milieux directement
 concernés par la promotion de la santé et la lutte contre les dépendances.
 Art. 3 *
 Nomination et constitution *
 1
-Le Conseil-exécutif nomme, sur proposition de la Direction de la santé
-publique et de la prévoyance sociale, les membres de la Commission pour un
-mandat de quatre ans.
+Le Conseil-exécutif nomme le président ou la présidente de la Commission
+sur proposition de la Direction de la santé, des affaires sociales et de l’intégration. Cette dernière nomme les autres membres. *
 2
 
-Il nomme le président ou la présidente de la Commission. Pour le reste, la
-Commission se constitue elle-même. *
+La vice-présidence peut être exercée conjointement par deux personnes. Par
+ailleurs, la Commission se constitue elle-même. *
 3
 
-La vice-présidence peut être exercée conjointement par deux personnes.
+Le mandat est de quatre ans. Il peut être reconduit. *
 
 Art. 4
 Séances
@@ -108,8 +100,8 @@ Les affaires urgentes et celles qui ne revêtent pas d’importance majeure
 peuvent être réglées par voie de circulation.
 3
 
-La Direction de la santé publique et de la prévoyance sociale peut en tout
-temps demander que la Commission se réunisse.
+La Direction de la santé, des affaires sociales et de l'intégration peut en tout
+temps demander que la Commission se réunisse. *
 Art. 5
 Groupes de travail
 1
@@ -118,8 +110,8 @@ déterminées. Les groupes de travail se constituent eux-mêmes.
 Art. 6
 Experts
 1
-La Commission peut faire appel à des experts pour participer aux séances et
-collaborer au sein des groupes de travail.
+La Commission peut faire appel à des experts et expertes pour participer aux
+séances et collaborer au sein des groupes de travail. *
 
 3
 
@@ -128,9 +120,7 @@ collaborer au sein des groupes de travail.
 Art. 7
 Décisions
 1
-Les membres de la Commission disposent chacun d’une voix; en cas
-d’égalité des suffrages, le président ou la présidente a voix prépondérante. Les
-experts participant aux séances ont voix consultative.
+Les membres de la Commission disposent chacun d’une voix; en cas d’égalité des suffrages, le président ou la présidente a voix prépondérante. Les experts et expertes participant aux séances ont voix consultative. *
 2
 
 Le quorum est atteint lorsque la majorité des membres ayant le droit de voter
@@ -142,8 +132,7 @@ voix des membres ayant le droit de voter.
 Art. 8
 Secrétariat, procès-verbal
 1
-Le secrétariat de la Commission et des groupes de travail est tenu par la
-Direction de la santé publique et de la prévoyance sociale.
+Le secrétariat de la Commission et des groupes de travail est tenu par la Direction de la santé, des affaires sociales et de l'intégration. *
 2
 
 Un procès-verbal est rédigé pour chaque séance de la Commission et des
@@ -152,23 +141,21 @@ Art. 9
 Signature
 1
 Le président ou la présidente, ou le vice-président ou la vice-présidente qui
-assure sa suppléance, signe au nom de la Commission. Le pouvoir de
-signature peut, à titre exceptionnel, être conféré à un des membres de la
-Commission.
+assure sa suppléance, signe au nom de la Commission. Le pouvoir de signature peut, à titre exceptionnel, être conféré à un des membres de la Commis sion.
 Art. 10 *
 Indemnités
 1
 L'indemnisation des membres de la Commission est régie par l'ordonnance
 du 2 juillet 1980 concernant les indemnités journalières et de déplacement des
-membres de commissions cantonales, sous réserve de l'alinéa 2.
+membres de commissions cantonales1). *
 2
 
-La Direction de la santé publique et de la prévoyance sociale fixe
-l'indemnisation du président ou de la présidente à 10'000 francs par an au
-maximum.
+…*
+
 3
 
-Elle fixe au cas par cas les indemnités versées aux experts.
+La Direction de la santé, des affaires sociales et de l'intégration fixe au cas
+par cas les indemnités versées aux experts et expertes. *
 
 2 Tâches et activités de la Commission
 Art. 11
@@ -177,16 +164,19 @@ Tâches
 La Commission
 a
 
+1)
+
 conseille le Conseil-exécutif et l’administration cantonale sur les questions
 de promotion de la santé et de lutte contre les dépendances,
+RSB 152.256
 
 813.133
 b*
-c
-d
+c*
+d*
 
 e
-f
+f*
 g*
 
 4
@@ -194,25 +184,21 @@ g*
 prend position au sujet des questions spécifiques, des stratégies et des
 projets, ainsi que des actes législatifs et des interventions parlementaires
 traitant de la promotion de la santé et de la lutte contre les dépendances;
-se prononce sur d’autres dossiers que lui soumet la Direction de la santé
-publique et de la prévoyance sociale,
-peut demander à la Direction de la santé publique et de la prévoyance
-sociale d’étudier, de mettre en œuvre et de coordonner des mesures de
-promotion de la santé, de prévention, de conseil, de thérapie, de
-répression et de réduction des risques,
+se prononce sur d’autres dossiers que lui soumet la Direction de la santé,
+des affaires sociales et de l'intégration,
+peut demander à la Direction de la santé, des affaires sociales et de l'intégration d’étudier, de mettre en œuvre et de coordonner des mesures de
+promotion de la santé, de prévention, de conseil, de thérapie, de répression et de réduction des risques,
 s’exprime au sujet des mesures de pilotage et de régulation de l’offre,
-peut émettre des recommandations à l’intention de la Direction de la
-santé publique et de la prévoyance sociale ainsi que du Conseil-exécutif,
-évalue les besoins et valide le programme d’aide aux personnes
-dépendantes prévu par la Direction de la santé publique et de la
-prévoyance sociale.
+peut émettre des recommandations à l’intention de la Direction de la santé, des affaires sociales et de l'intégration ainsi que du Conseil-exécutif,
+évalue les besoins et valide le programme d’aide en cas d'addiction prévu
+par la Direction de la santé, des affaires sociales et de l'intégration.
 
 Art. 12
 Relations avec les autorités
 1
-Les relations avec d’autres autorités sont réservées à la Direction de la santé
-publique et de la prévoyance sociale qui peut, de cas en cas, transférer cette
-compétence à la Commission.
+Les relations avec d’autres autorités sont réservées à la Direction de la santé,
+des affaires sociales et de l'intégration qui peut, de cas en cas, transférer cette
+compétence à la Commission. *
 
 3 Dispositions finales
 Art. 13
@@ -230,22 +216,20 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
+Berne, le 19 septembre 2007
+
 1)
+
+Au nom du Conseil-exécutif,
+le président: Gasche
+le chancelier: Nuspliger
 
 Abrogée par O du 20. 6. 2012 portant introduction de la législation fédérale sur les stupéfiants
 (OiLStup); RSB 813.131
 
 5
-Berne, le 19 septembre 2007
 
 813.133
-Au nom du Conseil-exécutif,
-le président: Gasche
-le chancelier: Nuspliger
-
-813.133
-
-6
 
 Tableau des modifications par date de décision
 Décision
@@ -259,9 +243,33 @@ Décision
 24.10.2012
 24.10.2012
 29.10.2014
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2008
 01.07.2008
 01.07.2008
@@ -272,6 +280,31 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2015
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -289,6 +322,31 @@ Art. 4 al. 1
 Art. 11 al. 1, b
 Art. 11 al. 1, g
 Art. 10
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 2 al. 1, a
+Art. 2 al. 1, c
+Art. 2 al. 1, d
+Art. 2 al. 1, e
+Art. 2 al. 1, f
+Art. 2 al. 1, g
+Art. 2 al. 1, h
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 4 al. 3
+Art. 6 al. 1
+Art. 7 al. 1
+Art. 8 al. 1
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11 al. 1, c
+Art. 11 al. 1, d
+Art. 11 al. 1, f
+Art. 11 al. 1, g
+Art. 12 al. 1
 
 première version
 modifié
@@ -299,6 +357,31 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 07-98
@@ -311,10 +394,35 @@ modifié
 12-99
 12-99
 14-106
-
-7
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
 
 813.133
+
+6
 
 Tableau des modifications par disposition
 Elément
@@ -322,39 +430,113 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 1
+Art. 1 al. 2
 Art. 2
 Art. 2
+Art. 2 al. 1, a
+Art. 2 al. 1, c
+Art. 2 al. 1, d
+Art. 2 al. 1, e
+Art. 2 al. 1, f
+Art. 2 al. 1, g
+Art. 2 al. 1, h
 Art. 3
 Art. 3
+Art. 3
+Art. 3 al. 1
 Art. 3 al. 2
+Art. 3 al. 2
+Art. 3 al. 3
 Art. 4 al. 1
+Art. 4 al. 3
+Art. 6 al. 1
+Art. 7 al. 1
+Art. 8 al. 1
 Art. 10
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
 Art. 11 al. 1, b
+Art. 11 al. 1, c
+Art. 11 al. 1, d
+Art. 11 al. 1, f
 Art. 11 al. 1, g
+Art. 11 al. 1, g
+Art. 12 al. 1
 
 19.09.2007
+18.11.2020
+18.11.2020
 02.04.2008
 24.10.2012
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 02.04.2008
 02.04.2008
+18.11.2020
+18.11.2020
 24.10.2012
+18.11.2020
+18.11.2020
 24.10.2012
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 29.10.2014
+18.11.2020
+18.11.2020
+18.11.2020
 24.10.2012
+18.11.2020
+18.11.2020
+18.11.2020
 24.10.2012
+18.11.2020
+18.11.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2008
+01.01.2021
+01.01.2021
 01.07.2008
 01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.07.2008
 01.07.2008
+01.01.2021
+01.01.2021
 01.01.2013
+01.01.2021
+01.01.2021
 01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2015
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2013
+01.01.2021
+01.01.2021
 
 Modification
 
@@ -364,20 +546,70 @@ première version
 modifié
 modifié
 modifié
-titre modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
 modifié
 introduit
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 
 07-98
+20-126
+20-126
 08-41
 12-99
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
 08-41
 08-41
+20-126
+20-126
 12-99
+20-126
+20-126
 12-99
+20-126
+20-126
+20-126
+20-126
 14-106
+20-126
+20-126
+20-126
 12-99
+20-126
+20-126
+20-126
 12-99
+20-126
+20-126
