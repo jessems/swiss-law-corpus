@@ -2,327 +2,189 @@
 jurisdiction: "CH"
 sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
-title: "Bundesgesetz vom 21. Juni 1991 über den Wasserbau (Wasserbaugesetz, WBG)"
+title: "Bundesgesetz vom 21. Juni 1991 über den Wasserbau"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20110101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20210101-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über den Wasserbau
-
 721.100
 
-vom 21. Juni 1991 (Stand am 1. Januar 2011)
+Bundesgesetz<br>über den Wasserbau
+
+vom 21. Juni 1991 (Stand am 1. Januar 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 24 und 24bis der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 25. Mai 19882,
+
+gestützt auf die Artikel 24 und 24<sup>bis</sup> der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 25. Mai 1988[^2],
+
 beschliesst:
 
-1. Abschnitt: Zweck und Geltungsbereich
-Art. 1
-1 Dieses Gesetz bezweckt den Schutz von Menschen und erheblichen Sachwerten
+# 1. Abschnitt: Zweck und Geltungsbereich
 
-vor schädlichen Auswirkungen des Wassers, insbesondere vor Überschwemmungen,
-Erosionen und Feststoffablagerungen (Hochwasserschutz).
-2 Es gilt für alle oberirdischen Gewässer.
+###### Art. 1
 
-2. Abschnitt: Zuständigkeit und Massnahmen
-Art. 2
+<sup>1</sup> Dieses Gesetz bezweckt den Schutz von Menschen und erheblichen Sachwerten vor schädlichen Auswirkungen des Wassers, insbesondere vor Überschwemmungen, Erosionen und Feststoffablagerungen (Hochwasserschutz).
 
-Zuständigkeit
+<sup>2</sup> Es gilt für alle oberirdischen Gewässer.
+
+# 2. Abschnitt: Zuständigkeit und Massnahmen
+
+###### Art. 2 Zuständigkeit
 
 Der Hochwasserschutz ist Aufgabe der Kantone.
-Art. 3
 
-Massnahmen
+###### Art. 3 Massnahmen
 
-1 Die Kantone gewährleisten den Hochwasserschutz in erster Linie durch den Unter-
+<sup>1</sup> Die Kantone gewährleisten den Hochwasserschutz in erster Linie durch den Unterhalt der Gewässer und durch raumplanerische Massnahmen.
 
-halt der Gewässer und durch raumplanerische Massnahmen.
-2 Reicht dies nicht aus, so müssen Massnahmen wie Verbauungen, Eindämmungen,
+<sup>2</sup> Reicht dies nicht aus, so müssen Massnahmen wie Verbauungen, Eindämmungen, Korrektionen, Geschiebe- und Hochwasserrückhalteanlagen sowie alle weiteren Vorkehrungen, die Bodenbewegungen verhindern, getroffen werden.
 
-Korrektionen, Geschiebe- und Hochwasserrückhalteanlagen sowie alle weiteren
-Vorkehrungen, die Bodenbewegungen verhindern, getroffen werden.
-3 Diese Massnahmen sind mit jenen aus anderen Bereichen gesamthaft und in ihrem
+<sup>3</sup> Diese Massnahmen sind mit jenen aus anderen Bereichen gesamthaft und in ihrem Zusammenwirken zu beurteilen.
 
-Zusammenwirken zu beurteilen.
+###### Art. 4 Anforderungen
 
-AS 1993 234
-1
-[BS 1 3; AS 1976 715]. Den genannten Bestimmungen entspricht heute Art. 76 der BV
-vom 18. April 1999 (SR 101).
-2
-BBl 1988 II 1333
+<sup>1</sup> Gewässer, Ufer und Werke des Hochwasserschutzes müssen so unterhalten werden, dass der vorhandene Hochwasserschutz, insbesondere die Abflusskapazität, erhalten bleibt.
 
-1
+<sup>2</sup>
 
-721.100
-Art. 4
+Bei Eingriffen in das Gewässer muss dessen natürlicher Verlauf möglichst beibehalten oder wiederhergestellt werden. Gewässer und Gewässerraum müssen so gestaltet werden, dass:[^3]
 
-Öffentliche Werke
+- a. sie einer vielfältigen Tier- und Pflanzenwelt als Lebensraum dienen können;
+- b. die Wechselwirkungen zwischen ober- und unterirdischen Gewässern weitgehend erhalten bleiben;
+- c. eine standortgerechte Ufervegetation gedeihen kann.
 
-Anforderungen
+<sup>3</sup> In überbauten Gebieten kann die Behörde Ausnahmen von Absatz 2 bewilligen.
 
-1 Gewässer, Ufer und Werke des Hochwasserschutzes müssen so unterhalten werden,
+<sup>4</sup> Für die Schaffung künstlicher Fliessgewässer und die Wiederinstandstellung bestehender Verbauungen nach Schadenereignissen gilt Absatz 2 sinngemäss.
 
-dass der vorhandene Hochwasserschutz, insbesondere die Abflusskapazität, erhalten
-bleibt.
-2 Bei Eingriffen in das Gewässer muss dessen natürlicher Verlauf möglichst beibe-
+###### Art. 5 Interkantonale Gewässer
 
-halten oder wiederhergestellt werden. Gewässer und Gewässerraum müssen so
-gestaltet werden, dass:3
-a.
+<sup>1</sup> Bei interkantonalen Gewässern koordinieren die Kantone ihre Massnahmen und verständigen sich über die Aufteilung der Kosten.
 
-sie einer vielfältigen Tier- und Pflanzenwelt als Lebensraum dienen können;
+<sup>2</sup> Können sich die Kantone über die erforderlichen Massnahmen oder über die Aufteilung der Kosten nicht einigen, so entscheidet der Bundesrat.
 
-b.
+# 3. Abschnitt: Finanzielle Leistungen des Bundes
 
-die Wechselwirkungen zwischen ober- und unterirdischen Gewässern weitgehend erhalten bleiben;
+###### Art. 6[^4] Abgeltungen an Massnahmen des Hochwasserschutzes
 
-c.
+<sup>1</sup> Der Bund fördert im Rahmen der bewilligten Kredite Massnahmen, die dazu dienen, Menschen und erhebliche Sachwerte vor den Gefahren des Wassers zu schützen.
 
-eine standortgerechte Ufervegetation gedeihen kann.
+<sup>2</sup>
 
-3 In überbauten Gebieten kann die Behörde Ausnahmen von Absatz 2 bewilligen.
-4 Für die Schaffung künstlicher Fliessgewässer und die Wiederinstandstellung beste-
+Er leistet Abgeltungen namentlich für:
 
-hender Verbauungen nach Schadenereignissen gilt Absatz 2 sinngemäss.
-Art. 5
+- a. die Erstellung, die Instandstellung und den Ersatz von Schutzbauten und ‑anlagen;
+- b. die Erstellung von Gefahrenkatastern und Gefahrenkarten, die Einrichtung und den Betrieb von Messstellen sowie den Aufbau von Frühwarndiensten zur Sicherung von Siedlungen und Verkehrswegen.
 
-Interkantonale Gewässer
+###### Art. 7[^5]
 
-1 Bei interkantonalen Gewässern koordinieren die Kantone ihre Massnahmen und
+###### Art. 8[^6] Form der Beiträge
 
-verständigen sich über die Aufteilung der Kosten.
-2 Können sich die Kantone über die erforderlichen Massnahmen oder über die Auf-
+<sup>1</sup> Der Bund gewährt den Kantonen die Abgeltungen als globale Beiträge auf der Grundlage von Programmvereinbarungen.
 
-teilung der Kosten nicht einigen, so entscheidet der Bundesrat.
+<sup>2</sup> Für besonders aufwendige Projekte können den Kantonen die Abgeltungen einzeln gewährt werden.
 
-3. Abschnitt: Finanzielle Leistungen des Bundes
-Art. 64
+###### Art. 9[^7] Voraussetzungen der Beiträge
 
-Abgeltungen an Massnahmen des Hochwasserschutzes
+<sup>1</sup> Beiträge werden nur gewährt für Massnahmen, die auf einer zweckmässigen Planung beruhen, die gesetzlichen Anforderungen erfüllen und ein gutes Kosten-Nutzen-Verhältnis aufweisen.
 
-1 Der Bund fördert im Rahmen der bewilligten Kredite Massnahmen, die dazu die-
+<sup>2</sup> Der Bundesrat regelt die Voraussetzungen im Einzelnen und erlässt Vorschriften namentlich über die Höhe der Beiträge und die anrechenbaren Kosten.
 
-nen, Menschen und erhebliche Sachwerte vor den Gefahren des Wassers zu schützen.
-2 Er leistet Abgeltungen namentlich für:
+###### Art. 10[^8] Bereitstellung der Mittel
 
-3
-4
+<sup>1</sup> Die Bundesversammlung bewilligt mit einem einfachen Bundesbeschluss einen Rahmenkredit für jeweils vier Jahre für die ordentlichen Fördermassnahmen.
 
-2
+<sup>2</sup> Die Mittel für Beiträge an ausserordentliche Hochwasserschutzmassnahmen, die nach Naturereignissen nötig werden, werden durch besondere Kreditbeschlüsse bereitgestellt.
 
-a.
+<sup>3</sup> Verpflichtungskredite für Grossprojekte, die über einen längeren Zeitraum erhebliche Mittel beanspruchen, sind der Bundesversammlung mit separater Botschaft vorzulegen.
 
-die Erstellung, die Instandstellung und den Ersatz von Schutzbauten und
--anlagen;
+# 4. Abschnitt: Vollzug und Aufsicht
 
-b.
+###### Art. 11 Bund
 
-die Erstellung von Gefahrenkatastern und Gefahrenkarten, die Einrichtung
-und den Betrieb von Messstellen sowie den Aufbau von Frühwarndiensten
-zur Sicherung von Siedlungen und Verkehrswegen.
+<sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan.
-2011 (AS 2010 4285; BBl 2008 8043 8079).
-Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+<sup>2</sup> Er beaufsichtigt den kantonalen Vollzug dieses Gesetzes.
 
-721.100
+<sup>3</sup> Er kann Massnahmen, die den Hochwasserschutz gefährden, verbieten oder verlangen, dass sie rückgängig gemacht werden.
 
-Wasserbau. BG
+###### Art. 12 Kantone
 
-Art. 75
-Art. 86
+<sup>1</sup> Die Kantone vollziehen dieses Gesetz, soweit nicht der Bund dafür zuständig ist.
 
-Form der Beiträge
+<sup>2</sup> Sie erlassen die erforderlichen Vorschriften.
 
-1 Der Bund gewährt den Kantonen die Abgeltungen als globale Beiträge auf der
+<sup>3</sup> Sie unterbreiten Projekte im Sinne von Artikel 3 Absatz 2 den Fachstellen des Bundes zur Stellungnahme; davon ausgenommen sind unbedeutende Vorhaben.
 
-Grundlage von Programmvereinbarungen.
-2 Für besonders aufwendige Projekte können den Kantonen die Abgeltungen einzeln
+# 5. Abschnitt: Grundlagenbeschaffung
 
-gewährt werden.
-Art. 97
+###### Art. 13 Bund
 
-Voraussetzungen der Beiträge
+<sup>1</sup>
 
-1 Beiträge werden nur gewährt für Massnahmen, die auf einer zweckmässigen Pla-
+Der Bund führt Erhebungen von gesamtschweizerischem Interesse durch über:
 
-nung beruhen, die gesetzlichen Anforderungen erfüllen und ein gutes Kosten-Nutzen-Verhältnis aufweisen.
-2 Der Bundesrat regelt die Voraussetzungen im Einzelnen und erlässt Vorschriften
+- a. die Belange des Hochwasserschutzes;
+- b. die hydrologischen Verhältnisse.
 
-namentlich über die Höhe der Beiträge und die anrechenbaren Kosten.
-Art. 108
+<sup>2</sup> Er stellt die Ergebnisse und die Auswertung der Erhebungen Interessierten zur Verfügung.
 
-Bereitstellung der Mittel
+<sup>3</sup> Der Bundesrat regelt die Durchführung der Erhebungen und ihre Auswertung.
 
-1 Die Bundesversammlung bewilligt mit einem einfachen Bundesbeschluss einen
+<sup>4</sup> Die Bundesstellen erlassen fachtechnische Weisungen und beraten die Erhebungsstellen.
 
-Rahmenkredit für jeweils vier Jahre für die ordentlichen Fördermassnahmen.
-2 Die Mittel für Beiträge an ausserordentliche Hochwasserschutzmassnahmen, die
+###### Art. 14 Kantone
 
-nach Naturereignissen nötig werden, werden durch besondere Kreditbeschlüsse
-bereitgestellt.
-3 Verpflichtungskredite für Grossprojekte, die über einen längeren Zeitraum erheb-
+Die Kantone führen weitere Erhebungen durch, die für den Vollzug dieses Gesetzes erforderlich sind. Sie teilen die Ergebnisse den Bundesstellen mit.
 
-liche Mittel beanspruchen, sind der Bundesversammlung mit separater Botschaft
-vorzulegen.
+###### Art. 15 Aufteilung der Kosten
 
-4. Abschnitt: Vollzug und Aufsicht
-Art. 11
+Die Kosten für Erhebungen und Forschungsarbeiten, die sowohl im gesamtschweizerischen Interesse als auch im Interesse von Kantonen oder Dritten liegen, werden nach der Interessenlage aufgeteilt. Können sich die Beteiligten nicht einigen, so entscheidet das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^9] (Departement).
 
-Bund
+# 6. Abschnitt: Verfahren
 
-1 Der Bundesrat erlässt die Ausführungsbestimmungen.
-2 Er beaufsichtigt den kantonalen Vollzug dieses Gesetzes.
-3 Er kann Massnahmen, die den Hochwasserschutz gefährden, verbieten oder ver-
+###### Art. 16 Rechtsschutz
 
-langen, dass sie rückgängig gemacht werden.
-5
-6
-7
+Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^10]
 
-8
+###### Art. 17 Enteignung
 
-Aufgehoben durch Ziff. II 1 des BG vom 11. Dez. 2009 (Renaturierung), mit Wirkung
-seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan.
-2011 (AS 2010 4285; BBl 2008 8043 8079).
-Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+<sup>1</sup> Soweit der Vollzug dieses Gesetzes es erfordert, können die Kantone die notwendigen Rechte enteignen oder diese Befugnis Dritten übertragen.
 
-3
+<sup>2</sup> Die Kantone können in ihren Ausführungsvorschriften das Bundesgesetz vom 20. Juni 1930[^11] über die Enteignung als anwendbar erklären. Sie sehen vor, dass die Kantonsregierung über streitig gebliebene Einsprachen entscheidet.[^12]
 
-721.100
-Art. 12
+<sup>3</sup> Für Gemeinschaftswerke verschiedener Kantone und Werke, die das Gebiet mehrerer Kantone beanspruchen, ist das eidgenössische Enteignungsrecht anwendbar. Das Departement entscheidet über die Enteignung.
 
-Öffentliche Werke
+# 7. Abschnitt: Schlussbestimmungen
 
-Kantone
+###### Art. 18 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Kantone vollziehen dieses Gesetz, soweit nicht der Bund dafür zuständig ist.
-2 Sie erlassen die erforderlichen Vorschriften.
-3 Sie unterbreiten Projekte im Sinne von Artikel 3 Absatz 2 den Fachstellen des
+...[^13]
 
-Bundes zur Stellungnahme; davon ausgenommen sind unbedeutende Vorhaben.
+###### Art. 19[^14]
 
-5. Abschnitt: Grundlagenbeschaffung
-Art. 13
+###### Art. 20 Referendum und Inkrafttreten
 
-Bund
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-1 Der Bund führt Erhebungen von gesamtschweizerischem Interesse durch über:
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-a.
+Datum des Inkrafttretens: 1. Januar 1993[^15]
 
-die Belange des Hochwasserschutzes;
-
-b.
-
-die hydrologischen Verhältnisse.
-
-2 Er stellt die Ergebnisse und die Auswertung der Erhebungen Interessierten zur
-
-Verfügung.
-3 Der Bundesrat regelt die Durchführung der Erhebungen und ihre Auswertung.
-4 Die Bundesstellen erlassen fachtechnische Weisungen und beraten die Erhebungs-
-
-stellen.
-Art. 14
-
-Kantone
-
-Die Kantone führen weitere Erhebungen durch, die für den Vollzug dieses Gesetzes
-erforderlich sind. Sie teilen die Ergebnisse den Bundesstellen mit.
-Art. 15
-
-Aufteilung der Kosten
-
-Die Kosten für Erhebungen und Forschungsarbeiten, die sowohl im gesamtschweizerischen Interesse als auch im Interesse von Kantonen oder Dritten liegen, werden
-nach der Interessenlage aufgeteilt. Können sich die Beteiligten nicht einigen, so entscheidet das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation9 (Departement).
-
-6. Abschnitt: Verfahren
-Art. 16
-
-Rechtsschutz
-
-Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.10
-9
-10
-
-4
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Fassung gemäss Anhang Ziff. 66 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in
-Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-
-721.100
-
-Wasserbau. BG
-
-Art. 17
-
-Enteignung
-
-1 Soweit der Vollzug dieses Gesetzes es erfordert, können die Kantone die notwen-
-
-digen Rechte enteignen oder diese Befugnis Dritten übertragen.
-2 Die Kantone können in ihren Ausführungsvorschriften das Enteignungsgesetz vom
-
-20. Juni 193011 als anwendbar erklären. Sie sehen vor, dass:
-a.
-
-die Kantonsregierung über streitig gebliebene Einsprachen entscheidet;
-
-b.
-
-der Präsident der Eidgenössischen Schätzungskommission das abgekürzte
-Verfahren bewilligen kann, wenn sich die von der Enteignung Betroffenen
-genau bestimmen lassen.
-
-3 Für Gemeinschaftswerke verschiedener Kantone und Werke, die das Gebiet meh-
-
-rerer Kantone beanspruchen, ist das eidgenössische Enteignungsrecht anwendbar.
-Das Departement entscheidet über die Enteignung.
-
-7. Abschnitt: Schlussbestimmungen
-Art. 18
-
-Aufhebung und Änderung bisherigen Rechts
-
-...12
-Art. 1913
-Art. 20
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Januar 199314
-
-11
-12
-13
-14
-
-SR 711
-Die Änderungen können unter AS 1993 234 konsultiert werden.
-Aufgehoben durch Ziff. II 29 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-BRB vom 13. Jan. 1993
-
-5
-
-721.100
-
-6
-
-Öffentliche Werke
+[^1]: AS 1993 234 [BS 1 3; AS 1976 715]. Den genannten Bestimmungen entspricht heute Art. 76 der BV vom 18. April 1999 (SR 101).
+[^2]: BBl 1988 II 1333
+[^3]: Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^4]: Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^5]: Aufgehoben durch Ziff. II 1 des BG vom 11. Dez. 2009 (Renaturierung), mit Wirkung seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^6]: Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+[^7]: Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^8]: Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^9]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Pu-blikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^10]: Fassung gemäss Anhang Ziff. 66 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^11]: SR 711
+[^12]: Fassung gemäss Anhang Ziff. 7 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^13]: Die Änderungen können unter AS 1993 234 konsultiert werden.
+[^14]: Aufgehoben durch Ziff. II 29 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^15]: BRB vom 13. Jan. 1993
