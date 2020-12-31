@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2019-09-03"
-source: "https://www.lexfind.ch/tolv/190557/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193851/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -306,27 +306,31 @@ c) copie de la décision admettant la dispense au sens de l'article 25, pour les
 d) preuve du paiement de l'émolument d’inscription (art. 57, al. 4, et 58, al. 2, lettre a ou b).
 5 La demande d’inscription ne réalisant pas les conditions prévues aux alinéas 3 et 4 n'est pas prise en compte.
 6 Lorsque la demande d’inscription est refusée en raison du dépassement du délai cadre au sens de l’article 27, alinéa 1, le service rend une décision constatatoire.
-Art. 24 Examens
-1 Les examens donnant droit à l'obtention du diplôme prévu par l'article 16, alinéa 1, de la loi portent sur 13 épreuves, regroupées dans les 4 thèmes suivants :
-a) thème 1 – Protection du consommateur :
-1° loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015, et son règlement d’exécution, du 28 octobre 2015,
-2° loi fédérale sur l’alcool, du 21 juin 1932,
-3° prévention des incendies,
-4° premiers secours,
-5° drogues, alcool et prévention des dépendances,
-6° aspects environnementaux;
-b) thème 2 – Cuisine et hygiène :
-7° sécurité et hygiène alimentaires,
-8° cuisine;
-c) thème 3 – Protection des travailleurs :
-9° santé et sécurité au travail,
-10° connaissances de droit (titre dixième du code des obligations, CCNT),
-11° salaires et assurances sociales;
-d) thème 4 – Gestion :
-12° comptabilité,
-13° service.
-2 Les examens donnant droit à l'obtention du diplôme partiel prévu à l'article 16, alinéa 2, de la loi portent sur les thèmes 1 à 3 (épreuves n os 1 à 11).
-3 Les examens comprennent uniquement des épreuves écrites.
+Art. 24(10) Examens
+1 Les examens donnant droit à l'obtention du diplôme prévu par l'article 16, alinéa 1, de la loi portent sur 16 branches, regroupées dans les 5 thèmes suivants :
+a) thème 1 – Cadre légal genevois :
+1° loi sur la restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015, et son règlement d'exécution, du 28 octobre 2015;
+b) thème 2 – Connaissances des autres lois et métiers :
+2° loi fédérale sur l'alcool, du 21 juin 1932,
+3° drogues, alcool et prévention des dépendances,
+4° cuisine,
+5° service et boissons,
+6° prévention des incendies,
+7° premiers secours,
+8° santé et sécurité au travail,
+9° déchets et aspects environnementaux;
+c) thème 3 – Sécurité et hygiène alimentaires :
+10° sécurité et hygiène alimentaires;
+d) thème 4 – Droit général et du travail :
+11° salaire et assurances sociales,
+12° calcul du salaire,
+13° droit du travail,
+14° connaissances générales du droit;
+e) thème 5 – Comptabilité :
+15° base de comptabilité,
+16° gestion de l'entreprise.
+2 Les examens donnant droit à l'obtention du diplôme partiel prévu à l'article 16, alinéa 2, de la loi portent sur les thèmes 1 à 4 (épreuves n os 1 à 14).
+3 Les examens comprennent uniquement des épreuves écrites sur support informatique.
 Art. 25 Dispense d’examens
 1 Le service peut dispenser de tout ou partie des examens les titulaires d’un diplôme jugé équivalent (art. 17 de la loi).
 Conditions
@@ -338,54 +342,54 @@ comme correspondant au diplôme prévu par la présente loi, sont dispensés de 
 implantée sont dispensés pour toutes les épreuves, à l’exception de l’examen portant sur la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars
 2015, et son règlement d’exécution, du 28 octobre 2015, à savoir l’épreuve n° 1.
 5 Les titulaires d'un certificat fédéral de capacité (ci-après : CFC) délivré dans les métiers de bouche (cuisinier, boucher-charcutier, boulanger-pâtissier-confiseur) sont dispensés pour
-les épreuves concernant la cuisine, la sécurité et l’hygiène alimentaires, ainsi que les premiers secours. Ils doivent se présenter à toutes les autres épreuves, à savoir aux épreuves n os
-1, 2, 3, 5, 6, 9, 10, 11, 12 et 13.
-6 Les titulaires d'un CFC de spécialiste en restauration sont dispensés pour l’épreuve en matière de service. Ils doivent se présenter à toutes les autres épreuves, à savoir aux épreuves
-n os 1 à 12.
-7 Les titulaires d'un autre CFC ou d'un diplôme de fin d'études délivré par une école suisse sont dispensés de tout ou partie des examens, pour autant qu'une dispense leur soit
-reconnue.
-8 Les titulaires d'un diplôme de fin d'études délivré par une école étrangère sont dispensés de tout ou partie des examens, pour autant qu'une équivalence leur soit reconnue.
+les épreuves concernant la sécurité et l’hygiène alimentaires. Ils doivent se présenter à toutes les autres épreuves.(10)
+6 Les titulaires d'un autre CFC ou d'un diplôme de fin d'études délivré par une école suisse sont dispensés de tout ou partie des examens, pour autant qu'une dispense leur soit
+reconnue.(10)
+7 Les titulaires d'un diplôme de fin d'études délivré par une école étrangère sont dispensés de tout ou partie des examens, pour autant qu'une équivalence leur soit reconnue. (10)
 Procédure
 
-9 La demande de dispense doit être faite par écrit, sur formule officielle disponible auprès du service, et préciser les épreuves pour lesquelles la dispense est demandée.
-10 Elle doit être déposée auprès du service, au plus tôt 3 mois avant le début d’une session d'examens et au plus tard à l'échéance du délai d'inscription pour la session concernée.
-11 Pour être traitée, la demande doit être accompagnée des pièces suivantes :
-a) copie du/des diplôme(s) visé(s) aux alinéas 2 à 8 du présent article;
+8 La demande de dispense doit être faite par écrit, sur formule officielle disponible auprès du service, et préciser les thèmes pour lesquels la dispense est demandée. (10)
+9 Elle doit être déposée auprès du service au plus tard à l'échéance du délai d'inscription pour la session concernée. (10)
+10 Pour être traitée, la demande doit être accompagnée des pièces suivantes :
+a) copie du/des diplôme(s) visé(s) aux alinéas 2 à 7 du présent article;
 b) descriptif détaillé du plan de formation ayant mené au(x) diplôme(s);
-c) preuve du paiement de l’émolument de dispense (art. 57, al. 5, et 58, al. 2, lettre c, du présent règlement).
-12 Les documents visés à l’alinéa 11, lettres a et b, du présent article doivent être traduits en langue française, lorsque le diplôme a été délivré par une école sise dans un canton ou un
-pays non francophone. L’article 20, alinéa 2, lettre c, deuxième phrase, du présent règlement est applicable par analogie.
-13 Le service statue, après avoir requis, si nécessaire, l'avis d'un ou de plusieurs membres de la commission d’examens, dans un délai de 2 mois à compter de la réception de la
-demande complète.
-Art. 26 Conditions de réussite, décisions de la commission d’examens et délivrance du diplôme
-1 Les connaissances du candidat sont appréciées selon une échelle de notes allant de 1 à 6, avec demi-notes, le 6 étant la note la plus élevée.
-2 Pour l’obtention du diplôme, le candidat doit satisfaire aux conditions cumulatives suivantes :
-a) obtenir pour chacun des 4 thèmes d'épreuves au minimum la moyenne arithmétique de 4;
-b) ne pas obtenir, dans plus d’une épreuve, une note équivalente ou inférieure à 2,5.
-3 Les membres de la commission d'examens corrigent et évaluent les épreuves correspondant à leur domaine d'expertise. La commission d’examens se réunit ensuite en séance
+c) preuve du paiement de l’émolument de dispense (art. 57, al. 5, et 58, al. 2, lettre c, du présent règlement). (10)
+11 Les documents visés à l’alinéa 10, lettres a et b, du présent article doivent être traduits en langue française, lorsque le diplôme a été délivré par une école sise dans un canton ou un
+pays non francophone. L’article 20, alinéa 2, lettre c, deuxième phrase, du présent règlement est applicable par analogie. (10)
+12 Le service statue, après avoir requis, si nécessaire, l'avis d'un ou de plusieurs membres de la commission d’examens, dans un délai de 2 mois à compter de la réception de la
+demande complète. (10)
+Art. 26(10) Conditions de réussite, décisions de la commission d'examens et délivrance du diplôme
+1 Les connaissances du candidat sont appréciées selon une échelle de notes allant de 1 à 6, 6 étant la note la plus élevée.
+2 Pour l’obtention du diplôme ou du diplôme partiel, le candidat doit obtenir pour chacun des thèmes au minimum la note de 4.
 
-plénière, à huis clos, pour statuer sur le résultat d’ensemble du candidat.
-4 Un procès-verbal est dressé pour chaque candidat inscrit à la session, mentionnant les notes obtenues à chaque épreuve ou les conséquences du défaut ou désistement au sens de
-l’article 27, alinéa 3. Lorsque le candidat échoue lors de la 3e tentative, le procès-verbal précise que le candidat est en échec définitif au sens de l’article 27, alinéa 4.
-5 Le procès-verbal est signé par le président de la commission d’examens et notifié au candidat.
-6 Lorsque le candidat remplit les conditions de réussite telles que définies à l’alinéa 2, la commission d’examens délivre le diplôme, respectivement le diplôme partiel. Il est signé par le
+3 Les membres de la commission d'examens notent les résultats obtenus par les candidats dans les épreuves correspondant à leur domaine d'expertise et décident de la réussite ou de
+l'échec à l’examen. La commission d’examens se réunit ensuite en séance plénière, à huis clos, pour statuer sur le résultat d’ensemble du candidat.
+4 Un procès-verbal est dressé pour chaque candidat inscrit à la session, mentionnant les notes obtenues à chaque thème ou les conséquences du défaut ou désistement au sens de
+l’article 27, alinéa 3. Lorsque le candidat échoue lors de la 3e tentative, le procès-verbal précise que le candidat est en échec définitif au sens de l’article 27, alinéa 5. Le procès-verbal
+est signé par le président de la commission d’examens et notifié au candidat.
+5 Lorsque le candidat remplit les conditions de réussite telles que définies à l’alinéa 2, la commission d’examens délivre le diplôme, respectivement le diplôme partiel. Il est signé par le
 président de la commission d’examens.
-Art. 27 Echecs
-1 Le candidat qui ne remplit pas les conditions de réussite dispose de 2 tentatives supplémentaires dans un délai maximum de 3 ans (délai cadre), à compter de la première session.
-2 Le candidat est dispensé de se représenter aux thèmes pour lesquels il a obtenu la moyenne arithmétique de 4. En cas d'échec à un thème, les épreuves dans lesquelles il a obtenu
-une note égale ou supérieure à 5 lui sont acquises.
-3 Le défaut ou le désistement sans motif valable ou hors délai à une session à laquelle le candidat s’était dûment inscrit est assimilé à un échec total aux épreuves de la session et fait
-perdre au candidat une tentative, à moins qu'il ne produise, dans les 10 jours qui suivent la fin de la session, la preuve du motif valable de son empêchement.
-4 Le candidat qui a épuisé ses tentatives et/ou n’a pas réussi les examens dans le délai cadre de 3 ans visé à l'alinéa 1 est en situation d'échec définitif, respectivement ne peut plus se
-représenter aux examens.
+6 Le candidat peut consulter ses épreuves après la publication officielle des résultats, à une date prévue à cet effet. Le droit de consulter les épreuves appartient au seul candidat.
+7 Le lieu et le moment de cette consultation sont fixés par l’organisateur de l’examen et communiqués au candidat en même temps que ses résultats.
+8 Les examens sont propriété de l’organisateur de l’examen. Le candidat a un strict droit de consultation sans possibilité de prendre des notes, ni d'effectuer des copies.
+Art. 27(10) Echecs
+1 Le candidat qui ne remplit pas les conditions de réussite dispose de 2 tentatives supplémentaires, à compter de la première session à laquelle il a pris part. Il peut les faire valoir dans
+un délai de 6 sessions consécutives (délai cadre).
+2 Le candidat est dispensé de se représenter aux thèmes pour lesquels il a obtenu la note de 4.
+3 Le défaut ou le désistement, sans motif valable ou hors délai, à une session à laquelle le candidat s’est dûment inscrit est assimilé à un échec total aux épreuves de la session et fait
+perdre au candidat une tentative, à moins qu'il ne produise, dans les 5 jours qui suivent la fin de la session, la preuve du motif valable de son empêchement.
+4 Par suite d'annulation du fait de l'organisateur conséquente à un cas de force majeure, les sessions annulées ne sont pas prises en compte dans la comptabilisation des 6 sessions
+prévues à l'alinéa 1.
+5 Le candidat qui a épuisé ses tentatives sans remplir les conditions de réussite ou qui ne s'est pas représenté dans le cadre des 6 sessions consécutives est en situation d'échec
+définitif, respectivement ne peut plus se représenter aux examens.
 Art. 28 Fraudes
 Toute fraude ou tentative de fraude entraîne, pour le candidat, l’une des sanctions suivantes prononcées par la commission d’examens, selon la gravité du cas :
 a) diminution de la note de l’épreuve, respectivement des épreuves concernées;
 b) attribution de la note zéro à l’épreuve, respectivement aux épreuves concernées;
 c) échec à la session d’examens.
 Art. 29 Contestation des décisions relatives aux examens
-1 Les décisions du service fondées sur les articles 23, alinéa 6 (dépassement du délai cadre), et 25, alinéa 13 (dispense d’examens), ainsi que les décisions de la commission
-d’examens visées à l’article 26, alinéa 4 (procès-verbaux relatifs aux notes, sanctions pour fraude ou absence du candidat), peuvent être contestées.
+1 Les décisions du service fondées sur les articles 23, alinéa 6 (dépassement du délai cadre), et 25, alinéa 12 (dispense d’examens), ainsi que les décisions de la commission
+d’examens visées à l’article 26, alinéa 4 (procès-verbaux relatifs aux notes, sanctions pour fraude ou absence du candidat), peuvent être contestées.(10)
 2 L’article 62 régit les voies de droit.
 
 Section 3 Procédure d’examen des requêtes en autorisation
@@ -442,6 +446,7 @@ b) informer en tout temps le service de toute modification des informations vis�
 4 Pour le surplus, le service suit la procédure ordinaire visée à l’article 31 du présent règlement. L’article 20 du présent règlement (documents nécessaires à l'examen de la requête)
 s'applique.
 Art. 33 Autorisation accessoire de dérogation relative aux horaires (art. 7 de la loi)
+
 Forme de la requête et délais de dépôt
 
 1 La demande de dérogation doit être faite au moyen de la formule officielle, établie par le service.
@@ -451,7 +456,6 @@ Conditions générales d'octroi et durée maximale de l'autorisation
 
 3 Le service tient compte des éventuelles infractions à la loi commises avant le dépôt de la requête. La dérogation pour laquelle l’autorisation est sollicitée doit en outre être compatible
 avec les intérêts publics poursuivis par la loi.
-
 4 Le service se réfère notamment à une cartographie établissant une échelle des risques de troubles à la tranquillité publique en regard de l'implantation géographique de
 l'établissement considéré.
 5 Selon le degré de risque établi, le service peut exiger du requérant qu'il :
@@ -540,6 +544,7 @@ Forme de la requête et délais de dépôt
 pièces propres à établir les conditions d'octroi.
 6 Le service peut le cas échéant exiger du requérant la production d’une étude acoustique validée par le service de l'air, du bruit et des rayonnements non ionisants, en vue de l’examen
 de la requête.
+
 7 Lorsque la demande vise l'octroi d'une autorisation trimestrielle ou annuelle, la requête doit être déposée au moins 30 jours avant la date prévue de l'animation; lorsqu'elle vise une
 dérogation ponctuelle, elle doit être déposée au moins 15 jours avant.
 Conditions générales d'octroi
@@ -549,7 +554,6 @@ changement de catégorie. Cette condition est notamment réalisée lorsque la su
 au calcul de la taxe annuelle. En principe, les installations ne peuvent donc pas être permanentes.
 9 Le service tient compte des éventuelles infractions à la loi commises avant le dépôt de la requête. L’animation pour laquelle l’autorisation est sollicitée doit en outre être compatible
 avec les intérêts publics poursuivis par la loi.
-
 10 Le service peut en outre requérir le préavis du service de l'air, du bruit et des rayonnements non ionisants, de l’office de l’enfance et de la jeunesse et des autorités de police. Il peut
 également consulter la commune du lieu de situation de l'établissement concerné.
 11 Les autorités et, le cas échéant, la commune consultées doivent formuler leur préavis dans un délai de 15 jours. Passé ce délai, le service peut statuer, considérant que le défaut de
@@ -639,6 +643,7 @@ Annonce du changement de propriétaire
 
 6 Tout changement de propriétaire doit être immédiatement communiqué par écrit au service. L’annonce doit être faite tant par le repreneur que par l’ancien propriétaire de
 l’établissement. Une formule d’annonce est disponible sur le site Internet du service ainsi qu'à ses guichets.
+
 7 Le changement de propriétaire entraîne la nécessité de requérir une nouvelle autorisation d’exploiter, conformément à l’article 18, alinéa 1, lettre a, deuxième phrase, du présent
 règlement. Lorsque la requête complète est déposée avant l’échéance du délai légal mentionné à l’article 13, alinéa 4, de la loi, la continuité de l’exploitation peut être assurée aux
 conditions précisées à l’article 37, alinéa 6, du présent règlement.
@@ -647,7 +652,6 @@ Art. 40 Obligations de l’exploitant
 Définition de l’exploitant (art. 3, lettre n, de la loi)
 
 1 L’exploitant d'une entreprise vouée à la restauration, au débit de boissons ou à l’hébergement est la personne physique responsable de l’entreprise qui exerce effectivement et à titre
-
 personnel toutes les tâches relevant de la gestion de celle-ci au sens de l’alinéa 3 du présent article.
 2 Pour la catégorie des buvettes associatives, l’exploitant au sens de la loi peut être une ou plusieurs personnes. C’est le cas, lorsque plusieurs membres de l’entité visée à l’article 15,
 alinéa 1, du présent règlement sont responsables de l’entreprise et exercent effectivement et à titre collectif toutes les tâches relevant de la gestion de l’établissement.
@@ -820,15 +824,14 @@ Buvettes accessoires (art. 49 de la loi)
 catégories visées aux articles 13 à 15 du présent règlement et en respecter les caractéristiques.(1)
 5 Pour pouvoir être exploitées, les buvettes doivent au préalable avoir obtenu une autorisation délivrée par le service. L’alinéa 3 du présent article est applicable. (1)
 6 Pour le surplus, elles sont soumises au titre II de la loi, à l'exception de ses articles 32 et 36 à 38 ainsi qu’au titre II du présent règlement, à l’exception de son article 35.
-
-(1)
-
 Art. 51 Droits, obligations et contrôle (art. 48 de la loi)
 Le chapitre III du titre II de la loi, à l'exception de son article 32, ainsi que le chapitre III du titre II du présent règlement s'appliquent par analogie.
 
 Chapitre II Evénements de divertissement public
 Art. 52 Evénements de divertissement public d’importance cantonale et restriction d’âge
 Définition (art. 3, lettre e, de la loi)
+
+(1)
 
 1 Sont notamment considérés comme événements de divertissement public d’importance cantonale au sens de l’article 3, lettre e, de la loi, les événements suivants : la Fête de
 l’Espoir, la Fête de la Musique, la Lake Parade, les Pré-Fêtes et Fêtes de Genève, la Coupe du monde de football, Eurofoot, les festivités du 31 décembre.
@@ -838,7 +841,6 @@ Restriction d’âge (art. 45 de la loi)
 atteinte à leur développement physique ou psychique.
 Art. 53 Autorisation d’exploiter
 1 Tout événement de divertissement public d’importance cantonale quel que soit son genre doit au préalable avoir fait l’objet d’une autorisation d’exploiter délivrée par le service.
-
 2 La requête en autorisation d’exploiter assortie des pièces requises, comportant notamment la liste visée à l’article 54, alinéa 3, de la loi, doit être déposée au service 30 jours au
 moins avant la date prévue de l’événement.(8)
 3 L’autorisation d’exploiter est délivrée à l’organisateur. Elle couvre l’événement de divertissement public d’importance cantonale ainsi que les buvettes d’événements qui sont
@@ -952,14 +954,14 @@ i) requête en autorisation annuelle d'animation musicale, de danse et de prése
 
 Diplôme, dispense et réclamation en rapport avec les examens
 
-2 Les émoluments prévus en matière de diplôme, de dispense d’examens ou de réclamation en rapport avec les examens (art. 58, al. 1, lettres c et d, de la loi) sont les suivants :
+2 Les émoluments prévus en matière de diplôme, de dispense d’examens ou de réclamation en rapport avec les examens sont les suivants (art. 58, al. 1, lettres c et d, de la loi) : (10)
 a) examens de diplôme
 
-400 fr.
+500 fr.(10)
 
 b) examens de diplôme partiel
 
-340 fr.
+400 fr.(10)
 
 c) demande de dispense de tout ou partie des examens
 
@@ -1084,6 +1086,7 @@ Décisions de la commission d’examens (art. 26, al. 4, du présent règlement)
 service. Elle n'est possible que sur rendez-vous.
 6 La réclamation doit indiquer le motif de contestation et, s’il y a lieu, être assortie des pièces justificatives :
 a) pour les contestations relatives aux notes et/ou sanction pour fraude, la réclamation doit préciser quelles épreuves sont visées et pour quel motif la sanction pour fraude,
+
 respectivement les notes attribuées sont contestées;
 b) pour les contestations relatives au défaut ou désistement, la réclamation doit préciser les raisons de l’empêchement. Les pièces établissant que l’empêchement est fondé sur
 un motif valable doivent être jointes.
@@ -1093,7 +1096,6 @@ administrative, du 12 septembre 1985.
 Décisions sur réclamation du président de la commission d’examens
 
 9 Les décisions sur réclamation rendues par le président de la commission d’examens peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice dans les 30
-
 jours à compter de leur notification. L’alinéa 3 du présent article s’applique.
 
 Titre VII Dispositions finales et transitoires
@@ -1116,6 +1118,14 @@ l’entrée en vigueur de la loi.
 Infractions commises sous l’empire de l’ancienne législation
 
 5 Les faits constatés avant l'entrée en vigueur de la loi se poursuivent selon le nouveau droit.
+Modifications du 16 décembre 2020
+
+6 Les candidats qui n'ont pas rempli les conditions de réussite aux examens, sans avoir, au 1 er janvier 2021, épuisé leurs tentatives, respectivement le délai cadre prévu, disposent de
+3 tentatives supplémentaires qu'ils peuvent faire valoir dans un délai de 6 sessions consécutives, à compter du 1er janvier 2021.(10)
+7 Les candidats ayant obtenu la note minimale de 4 aux épreuves couvrant l'ensemble d'un thème au sens de l'article 24, alinéa 1, du présent règlement peuvent obtenir une
+équivalence pour le thème en question. Les autres notes obtenues supérieures à 4 qui ne couvrent que partiellement un thème sont caduques.(10)
+8 Seules les dispenses permettant de couvrir l'ensemble d'un thème peuvent être prises en considération. Les dispenses délivrées avant le 1 er janvier 2021 ne remplissant pas cette
+condition sont caduques.(10)
 
 RSG
 
@@ -1145,6 +1155,7 @@ Entrée en vigueur
 14.05.2019
 26.06.2019
 03.09.2019
+16.12.2020
 
 01.01.2017
 22.04.2017
@@ -1154,6 +1165,7 @@ Entrée en vigueur
 14.05.2019
 03.07.2019
 03.09.2019
+01.01.2021
 
 Modifications :
 1. n. : (d. : 49/4-8 >> 49/5-9) 49/4;
@@ -1167,3 +1179,6 @@ a. : 50/3 (d. : 50/4 >> 50/3), 50/5-6 ( d. : 50/7-9 >> 50/4-6), 53/2 ( d. : 53/3
 7. n.t. : rectification selon 7C/1, B 2 05 (3/1, 56/5, 56/8)
 8. n.t. : 53/2
 9. n.t. : rectification selon 7C/1, B 2 05 (56/5, 56/8)
+10. n. : 65/6, 65/7, 65/8;
+n.t. : 24, 25/5, 25/6, 25/7, 25/8, 25/9, 25/10, 25/11, 25/12, 26, 27, 29/1, 58/2 phr. 1, 58/2a, 58/2b;
+a. : 25/13
