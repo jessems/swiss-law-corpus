@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "731"
 title: "Gesetz über den Bevölkerungsschutz und den Zivilschutz im Kanton Basel-Landschaft"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/184137/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192606/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3611"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über den Bevölkerungsschutz und den Zivilschutz im
 Kanton Basel-Landschaft
-Vom 5. Februar 2004 (Stand 1. September 2004)
+Vom 5. Februar 2004 (Stand 1. Januar 2021)
 
 Der Landrat,
 gestützt auf die §§ 63 und 93 der Verfassung des Kantons Basel-Landschaft
@@ -389,6 +389,10 @@ GS 35.0203
 
 731
 
+§ 27a * Übergangsbestimmung Schutzdienstpflicht
+1
+Schutzdienstpflichtige, die ihre Schutzdienstpflicht in der Zeit vom 1. Januar 2021 bis zum 31. Dezember 2025 erfüllen, bleiben schutzdienstpflichtig bis
+zum Ende des Jahres, in dem sie 40 Jahre alt werden.
 3.3 Zuständigkeiten im Zivilschutz
 § 28
 Zuständigkeit des Kantons
@@ -437,10 +441,6 @@ die Beschaffung und die Instandhaltung des Materials und der Fahrzeuge
 ihrer Zivilschutzkompanien;
 g.
 die Erstellung der Verzeichnisse und der Kurzdokumentationen der Kulturgüter von regionaler und lokaler Bedeutung;
-h.
-Einsätze zugunsten der Gemeinschaft, sofern nicht der Kanton deren
-Kosten übernimmt.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0203
@@ -448,6 +448,11 @@ GS 35.0203
 9
 
 731
+
+h.
+
+Einsätze zugunsten der Gemeinschaft, sofern nicht der Kanton deren
+Kosten übernimmt.
 
 3.4 Schutzbauten
 § 30
@@ -488,11 +493,6 @@ Kostentragung durch den Kanton
 Der Kanton trägt die Kosten für:
 a.
 die administrativen Arbeiten, die im Zusammenhang mit seiner Zuständigkeit stehen;
-b.
-die Grund-, Zusatz-, Kaderaus- und Weiterbildungskurse, sofern sie nicht
-vom Bund getragen werden;
-c.
-die Wiederholungskurse der kantonalen Formationen;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0203
@@ -501,14 +501,19 @@ GS 35.0203
 
 731
 
-d.
+b.
 
+die Grund-, Zusatz-, Kaderaus- und Weiterbildungskurse, sofern sie nicht
+vom Bund getragen werden;
+die Wiederholungskurse der kantonalen Formationen;
 die Beschaffung und den Unterhalt des Materials und der Fahrzeuge der
 kantonalen Formationen;
 die vom Kanton erstellten Schutzräume;
 die vom Bund nicht gedeckten Ausgaben für den Unterhalt der kantonalen Schutzanlagen;
 die Einsatzbereitschaft der kantonalen Zivilschutzkompanien.
 
+c.
+d.
 e.
 f.
 g.
@@ -548,9 +553,6 @@ Die Justiz-, Polizei- und Militärdirektion1) entscheidet erstinstanzlich über:
 a.
 Schadenersatzansprüche und Rückgriffsforderungen für Schäden, die
 während kantonalen oder kommunalen Dienstleistungen entstanden sind;
-b.
-Ansprüche vermögensrechtlicher Art von oder gegen den Kanton oder die
-Gemeinden, die sich auf die Bundesgesetzgebung über den Bevölkerungsschutz stützen.
 
 1) Heute: Sicherheitsdirektion.
 
@@ -558,9 +560,14 @@ Gemeinden, die sich auf die Bundesgesetzgebung über den Bevölkerungsschutz st�
 
 GS 35.0203
 
+11
+
 731
 
-11
+b.
+
+Ansprüche vermögensrechtlicher Art von oder gegen den Kanton oder die
+Gemeinden, die sich auf die Bundesgesetzgebung über den Bevölkerungsschutz stützen.
 
 § 39
 Verfahrensrecht
@@ -618,6 +625,26 @@ Erstfassung
 
 GS 35.0203
 
+10.09.2020
+
+01.01.2021
+
+§ 27a
+
+eingefügt
+
+GS 2020.093
+
+10.09.2020
+
+01.01.2021
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2020.093
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0203
@@ -647,6 +674,26 @@ Erstfassung
 
 GS 35.0203
 
+§ 27a
+
+10.09.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.093
+
+Anhang 1
+
+10.09.2020
+
+01.01.2021
+
+Name und Inhalt geändert
+
+GS 2020.093
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0203
@@ -662,22 +709,27 @@ SGS-Nr.
 
 GS-Nr.
 
-35.203
+35.0203
 
-Erlassdatum 5. Februar 2004 (Traktandum 2; LRV 2003-205)
+Erlassdatum
+
+05.02.2004 (LRV 2003/205)
+
 In Kraft seit
 
-1. September 2004
+01.09.2004
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+10.09.2020 2020.093
 
-Bemerkungen
+In Kraft seit Bemerkungen
+01.01.2021 2020/317, § 27a, Übergangsbestimmung
+Schutzdienstpflicht
