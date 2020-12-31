@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "618.181"
 title: "Prämientarif der Solothurnischen Gebäudeversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188036/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14895"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 618.181
 Prämientarif der Solothurnischen
 Gebäudeversicherung
-Vom 13. August 2019 (Stand 1. Januar 2020)
+Vom 13. August 2019 (Stand 1. Januar 2021)
 
 Die Verwaltungskommission der Solothurnischen Gebäudeversicherung
 gestützt auf § 36 des Gesetzes über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe (Gebäudeversicherungsgesetz) vom 24. September 19721)
@@ -68,38 +68,70 @@ gilt für das ganze Gebäude die Zweckbestimmung mit dem höchsten Risikozuschla
 
 3. Prävention/Intervention
 § 6
-Der Beitrag für Prävention/Intervention wird so angesetzt, dass die Einnahmen ausreichen, um die Vorgaben gemäss §§ 16 bis 36 der Vollzugsverordnung zum Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe zu erfüllen sowie die im Bereich Prävention/Intervention anfallenden Personal- und Verwaltungskosten zu decken.
-
 1
+Der Beitrag für Prävention/Intervention wird so angesetzt, dass die Einnahmen ausreichen, um die Vorgaben gemäss §§ 16 bis 36 der Vollzugsverordnung zum Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe zu erfüllen sowie die im Bereich Prävention/Intervention anfallenden Personal- und Verwaltungskosten zu decken.
 
 4. Mindestrechnungsbetrag
 § 7
-Der Mindestrechnungsbetrag ist in jedem Fall 10 Franken pro Rechnung.
-
 1
+Teilprämien unter 5 Franken sowie Prämien für Bauzeitversicherungen
+unter 5 Franken werden nicht erhoben. Jahresprämien werden ungeachtet
+ihrer Höhe immer in Rechnung gestellt.*
 
 5. Gutschrift
 § 8
+1
 Ungeachtet ihrer Höhe werden sämtliche Gutschriften rückerstattet. Bei
 bestehenden Ausständen zugunsten der Solothurnischen Gebäudeversicherung erfolgt jedoch eine Verrechnung der Gutschrift.
 
-1
-
 6. Prämien
 § 9
-Es gelten folgende Ansätze:
-
 1
-
+Es gelten folgende Ansätze:
+2
+Öffentliche Gebäude
 2
 
 618.181
-2
+Tarifcode
 
-Öffentliche Gebäude
+Zweckbestimmung
 
-Tarifcode Zweckbestimmung
 100
+
+Verwaltung:
+Bank, Büro,
+Post, Praxis,
+Rathaus
+Ausbildung: 27.0
+Fachhochschule, Kindergarten, Schule,
+Uni
+Sakralbaute: 15.0
+Glockenturm,
+Kapelle, Kirche, Moschee,
+Synagoge,
+Tempel
+Aufbahrungs- 27.0
+halle, Friedhofgebäude,
+Kloster, Krematorium
+Gesundheit: 27.0
+Klinik, Krankenhaus, Psychiatrie, Sanatorium
+Öffentliche
+27.0
+Spezialbaute:
+Bushaltestelle,
+Feuerwehr,
+Kaserne, Polizei, Schutzraum, Strafvollzug, Toilettenanlage
+Kultur und
+27.0
+Freizeit: Bibliothek, Kino,
+Klubhaus,
+Konzerthalle,
+Museum,
+Pfadiheim,
+Theater,
+Waldhaus
+
 110
 
 120
@@ -112,8 +144,6 @@ Tarifcode Zweckbestimmung
 
 160
 
-170
-
 Grundprämie RisikozuPrävention/
 in Rp. pro Fr. schlag in Rp. Intervention
 1'000
@@ -123,38 +153,6 @@ pro Fr. 1'000 in Rp. pro Fr.
 00.0
 17.0
 
-Verwaltung:
-Bank, Büro, Post,
-Praxis, Rathaus
-Ausbildung:
-27.0
-Fachhochschule,
-Kindergarten,
-Schule, Uni
-Sakralbaute:
-15.0
-Glockenturm,
-Kapelle, Kirche,
-Moschee, Synagoge, Tempel
-Aufbahrungs27.0
-halle, Friedhofgebäude,
-Kloster, Krematorium
-Gesundheit: Kli- 27.0
-nik, Krankenhaus, Psychiatrie, Sanatorium
-Öffentliche Spe- 27.0
-zialbaute: Bushaltestelle, Feuerwehr, Kaserne,
-Polizei, Schutzraum, Strafvollzug, Toilettenanlage
-Kultur und Frei- 27.0
-zeit: Bibliothek,
-Kino, Klubhaus,
-Konzerthalle,
-Museum, Pfadiheim, Theater,
-Waldhaus
-Sport: Eislauf,
-27.0
-Garderobe, Hallenbad, Reithalle,
-Tennishalle, Tribüne, Turnhalle
-
 00.0
 
 17.0
@@ -172,10 +170,6 @@ Tennishalle, Tribüne, Turnhalle
 17.0
 
 00.0
-
-17.0
-
-11.0
 
 17.0
 
@@ -186,22 +180,7 @@ Tennishalle, Tribüne, Turnhalle
 3
 
 618.181
-3
-
-Wohngebäude
-
 Tarifcode
-
-200
-210
-220
-230
-250
-260
-280
-290
-
-4
 
 Zweckbestimmung
 
@@ -210,68 +189,100 @@ in Rp. pro Fr. schlag in Rp. Intervention
 1'000
 pro Fr. 1'000 in Rp. pro Fr.
 1'000
-Einfamilienhaus, 27.0
-00.0
+170
+Sport: Eislauf, 27.0
+11.0
 17.0
-Mehrfamilienhaus, Ferienhaus
-Wohnen mit
+Garderobe,
+Hallenbad,
+Reithalle, Tennishalle, Tribüne, Turnhalle
+3
+Wohngebäude
+Tarifcode
+
+Zweckbestimmung
+
+200
+
+Grundprämie RisikozuPrävention/
+in Rp. pro Fr. schlag in Rp. Intervention
+1'000
+pro Fr. 1'000 in Rp. pro Fr.
+1'000
 27.0
 00.0
 17.0
+
+Einfamilienhaus, Mehrfamilienhaus,
+Ferienhaus
+210
+Wohnen mit 27.0
 Büro, Praxis,
 Verwaltung
-Altersheim, Asyl- 27.0
-11.0
-17.0
-unterkunft, Studentenheim
-Wohnen mit
+220
+Altersheim,
 27.0
-11.0
-17.0
-Scheune, Schopf
-Wohnen mit
-27.0
-11.0
-17.0
+Asylunterkunft, Studentenheim
+230
+Wohnen mit 27.0
+Scheune,
+Schopf
+250
+Wohnen mit 27.0
 Handel, Lager,
 Verkauf
-Wohnen mit
-27.0
-11.0
-17.0
+260
+Wohnen mit 27.0
 Gewerbe
-Wohnen mit
-27.0
-11.0
-17.0
+280
+Wohnen mit 27.0
 Gastgewerbe
-Bienenhaus, Gar- 27.0
-11.0
-17.0
-tenhaus, Gewächshaus,
+290
+Bienenhaus, 27.0
+Gartenhaus,
+Gewächshaus,
 Kleintierstall,
 Schopf
-
+4
 Landwirtschaftliche Gebäude
-
 Tarifcode
 
 Zweckbestimmung
 
 310
 
-Wohn- und Betriebsgebäude
-Bienenhaus, Fut- 27.0
-tersilo, Gartenhaus, Gewächshaus, Kleintierstall, Scheune,
-Schopf, Stall
-Landwirtschaft 27.0
-mit Gastgewerbe
-
-320
-
-380
+Wohn- und
+Betriebsgebäude
 
 4
+
+00.0
+
+17.0
+
+11.0
+
+17.0
+
+11.0
+
+17.0
+
+11.0
+
+17.0
+
+11.0
+
+17.0
+
+11.0
+
+17.0
+
+11.0
+
+17.0
 
 Grundprämie RisikozuPrävention/
 in Rp. pro Fr. schlag in Rp. Intervention
@@ -280,196 +291,176 @@ pro Fr. 1'000
 27.0
 11.0
 17.0
-11.0
-
-17.0
-
-11.0
-
-17.0
 
 618.181
+Tarifcode
+
+Zweckbestimmung
+
+320
+
+Grundprämie RisikozuPrävention/
+in Rp. pro Fr. schlag in Rp. Intervention
+1'000
+pro Fr. 1'000
+27.0
+11.0
+17.0
+
+Bienenhaus,
+Futtersilo,
+Gartenhaus,
+Gewächshaus,
+Kleintierstall,
+Scheune,
+Schopf, Stall
+380
+Landwirtschaft 27.0
+mit Gastgewerbe
 5
-
 Gebäude des Verkehrswesens
+Tarifcode
+
+Zweckbestimmung
 
 Tarifcode
 
 Zweckbestimmung
 
+11.0
+
+17.0
+
+Grundprämie RisikozuPrävention/
+in Rp. pro Fr. schlag in Rp. Intervention
+1'000
+pro Fr. 1'000 in Rp. pro Fr.
+1'000
 400
-
-Garage, Auto-,
+Garage, Auto-, 27.0
+11.0
+17.0
 Fahrrad-, Motorradunterstand
-Bahnhof, Schie- 27.0
-nenverkehr,
-Stellwerk
-Wasserverkehr 27.0
-Flugverkehr
-27.0
-Einstellhalle,
-27.0
-Parkhaus
-Brücke, Tunnel, 27.0
-Unterführung
-Seilbahn, Stati- 27.0
-onsgebäude
-
 410
-420
-430
-440
-450
-460
-
-6
-
-11.0
-
-17.0
-
-11.0
-11.0
-11.0
-
-17.0
-17.0
-17.0
-
-11.0
-
-17.0
-
-11.0
-
-17.0
-
-Gebäude mit Detailhandel
-
-Tarifcode
-
-500
-510
-520
-
-7
-
-Grundprämie RisikozuPrävention/
-in Rp. pro Fr. schlag in Rp. Intervention
-1'000
-pro Fr. 1'000 in Rp. pro Fr.
-1'000
+Bahnhof,
 27.0
 11.0
 17.0
-
-Zweckbestimmung
-
+Schienenverkehr, Stellwerk
+420
+Wasserverkehr 27.0
+11.0
+17.0
+430
+Flugverkehr 27.0
+11.0
+17.0
+440
+Einstellhalle, 27.0
+11.0
+17.0
+Parkhaus
+450
+Brücke, Tun- 27.0
+11.0
+17.0
+nel, Unterführung
+460
+Seilbahn, Sta- 27.0
+11.0
+17.0
+tionsgebäude
+6
+Gebäude mit Detailhandel
 Grundprämie RisikozuPrävention/
 in Rp. pro Fr. schlag in Rp. Intervention
 1'000
 pro Fr. 1'000 in Rp. pro Fr.
 1'000
-Einkaufszentrum, 27.0
+500
+Einkaufszent- 27.0
 11.0
 17.0
-Laden, Markthalle
-Kühlhaus, Lager- 27.0
+rum, Laden,
+Markthalle
+510
+Kühlhaus, La- 27.0
 11.0
 17.0
-gebäude, Lagersilo
-Tankstelle, Tank- 27.0
+gergebäude,
+Lagersilo
+520
+Tankstelle,
+27.0
 11.0
 17.0
-stellenshop
-
+Tankstellenshop
+7
 Gebäude mit Gewerbe oder Industrie
 
-Tarifcode
-
-Zweckbestimmung
-
-600
-
-Baugewerbe,
-Gewerbegebäude, Werkstatt
-Holzverarbeitung 27.0
-Nahrungsmittel, 27.0
-Getränke
-
-610
-620
-
-Grundprämie RisikozuPrävention/
-in Rp. pro Fr. schlag in Rp. Intervention
-1'000
-pro Fr. 1'000 in Rp. pro Fr.
-1'000
-27.0
-11.0
-17.0
-11.0
-11.0
-
-17.0
-17.0
-
 5
 
 618.181
 Tarifcode
 
-630
-
-640
-
-650
-
-660
-
-8
+Zweckbestimmung
 
 Grundprämie RisikozuPrävention/
 in Rp. pro Fr. schlag in Rp. Intervention
 1'000
 pro Fr. 1'000 in Rp. pro Fr.
 1'000
-Apparate, Dreh- 27.0
+600
+Baugewerbe, 27.0
 11.0
 17.0
-teile, Giesserei,
-Haushaltartikel,
-Maschinen, Medizinaltechnik,
-Papier, Textilien,
-Uhren
-Autowaschanla- 27.0
+Gewerbegebäude, Werkstatt
+610
+Holzverarbei- 27.0
 11.0
 17.0
-ge, Bau und Reparatur von
+tung
+620
+Nahrungsmit- 27.0
+11.0
+17.0
+tel, Getränke
+630
+Apparate,
+27.0
+11.0
+17.0
+Drehteile,
+Giesserei,
+Haushaltartikel, Maschinen, Medizinaltechnik,
+Papier, Textilien, Uhren
+640
+Autowaschan- 27.0
+11.0
+17.0
+lage, Bau und
+Reparatur von
 Fahrzeugen,
-Carrosserie und
-Automalerei
-Energie, Elektri- 27.0
+Carrosserie
+und Automalerei
+650
+Energie, Elekt- 27.0
 11.0
 17.0
-zität, Gas, Heizzentrale, Telefonzentrale,
-Wasser
-Kläranlage, Keh- 27.0
+rizität, Gas,
+Heizzentrale,
+Telefonzentrale, Wasser
+660
+Kläranlage,
+27.0
 11.0
 17.0
-richtverbrennung, Chemie
-
+Kehrichtverbrennung,
+Chemie
+8
 Gebäude mit Gastgewerbe
-
 Tarifcode
 
-800
-810
-
-9
-
-Zweckbestimmung
-
 Zweckbestimmung
 
 Grundprämie RisikozuPrävention/
@@ -477,42 +468,79 @@ in Rp. pro Fr. schlag in Rp. Intervention
 1'000
 pro Fr. 1'000 in Rp. pro Fr.
 1'000
+800
 Hotel
 27.0
 11.0
 17.0
-Gasthof, Restau- 27.0
+810
+Gasthof, Res- 27.0
 11.0
 17.0
-rant, Tearoom
-
+taurant, Tearoom
+9
 Bauversicherung
 
-Tarifcode
+6
 
-Zweckbestimmung
+618.181
+Tarifcode
 
 900
 
-Versicherung
-zum steigenden
-Wert
-
-6
+Zweckbestimmung
 
 Grundprämie RisikozuPrävention/
 schlag in Rp. Intervention
 pro Fr. 1'000 in Rp. pro Fr.
 1'000
-22.0
+Versicherung 22.0
 00.0
 17.0
+zum steigenden Wert
 
-618.181
 7. Schlussbestimmungen
 § 10
+1
 Dieser Tarif tritt am 1. Januar 2020 in Kraft und ersetzt denjenigen vom
 26. Februar 2014.
-1
 
 7
+
+618.181
+* Änderungstabelle - Nach Beschluss
+Beschluss
+17.12.2020
+
+8
+
+Inkrafttreten
+01.01.2021
+
+Element
+§ 7 Abs. 1
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2020, 91
+
+618.181
+* Änderungstabelle - Nach Artikel
+Element
+§ 7 Abs. 1
+
+Beschluss
+17.12.2020
+
+Inkrafttreten
+01.01.2021
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2020, 91
+
+9
