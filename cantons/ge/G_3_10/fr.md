@@ -3,92 +3,101 @@ jurisdiction: "GE"
 number: "G 3 10"
 title: "Loi sur le service sanitaire coordonné"
 lang: "fr"
-version: "1990-08-01"
-source: "https://www.lexfind.ch/tolv/173236/fr"
+version: "2021-01-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_g3_10.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31221"
-format: "pdf"
+format: "portal-html"
 ---
 
-Loi sur le service sanitaire coordonné
-(LSSC)
+**Dernières modifications au 1<sup>er</sup> janvier 2021**
 
-G 3 10
+Loi sur le service sanitaire coordonné<br>(LSSC)
 
-Tableau historique
 du 14 février 1980
+
 (Entrée en vigueur : 29 mars 1980)
 
 Le GRAND CONSEIL de la République et canton de Genève
+
 décrète ce qui suit :
 
-Chapitre I But
-Art. 1 Définition
-1 Le service sanitaire coordonné a pour but, par l'engagement de tous les moyens sanitaires du canton, de permettre le traitement et les soins aux patients dans les cas stratégiques de
-protection de neutralité, de défense et d'occupation.
-2 L'organisation des secours lors de catastrophes en temps de paix, notamment la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers, du 25 janvier
-1990, et le règlement concernant l'intervention, les secours et l'information lors de sinistres, du 13 avril 1988, remplace le service sanitaire coordonné dans les autres cas
-stratégiques.(1)
-3 Le terme de « patient » s'applique à tous les blessés et malades, civils et militaires, sans distinction de sexe, d'âge et de nationalité.
+# Chapitre I But
 
-Chapitre II Compétences
-Art. 2 Compétences
-En cas de nécessité, le Conseil d'Etat décide de l'engagement du service sanitaire coordonné sur le territoire cantonal. Compte tenu des circonstances, l'engagement peut être
-progressif, partiel ou total.
-Art. 3 Organisation
-1 Le Conseil d'Etat désigne par voie réglementaire les organes dirigeants nécessaires en matière de service sanitaire.
-2 Ces organes dirigeants coordonnent les services sanitaires, notamment dans les domaines de l'hospitalisation, des transports et des liaisons; ils règlent les problèmes de
-subordination et d'attribution des installations sanitaires ainsi que celui de l'utilisation des réserves de matériel sanitaire.
+###### Art. 1 Définition
 
-Chapitre III Entrée en vigueur du service sanitaire coordonné
-Art. 4 Engagement
-1 La déclaration d'engagement du service sanitaire coordonné par le Conseil d'Etat implique l'entrée en vigueur des dispositions qui suivent.
-2 Dès l'engagement du service sanitaire coordonné, le Conseil d'Etat informe la population de la situation et fait rapport à la prochaine session du Grand Conseil sur les mesures
-prises.
-Art. 5 Suppression du libre choix
-Pour les patients pris en charge par le service sanitaire coordonné, le droit au libre choix du médecin et de l'hôpital peut être suspendu.
-Art. 6 Obligation de servir
-1 Le Conseil d'Etat peut astreindre au service, dans le cadre du service sanitaire coordonné, l'ensemble du personnel médical soignant, médico-thérapeutique, médico-technique,
-administratif et technique employé dans les hôpitaux de droit public et de droit privé, ainsi que dans les cabinets médicaux, dentaires et dans les pharmacies. Les conventions
-internationales sont réservées.
-2 Le Conseil d'Etat peut également soumettre à cette obligation les personnes formées dans les professions médicales et soignantes qui n'exercent plus leur activité.
-3 Il décrète leur mise sur pied. Il peut aussi ordonner la mise sur pied d'autres personnes nécessaires pour maîtriser une catastrophe sur le plan sanitaire.
-Art. 7 Hôpitaux
-Les hôpitaux de droit public ou de droit privé et les autres installations sanitaires sont tenus d'admettre les patients qui leur sont confiés par le service sanitaire coordonné.
-Art. 8 Réquisition
+<sup>1</sup> Le service sanitaire coordonné a pour but, par l’engagement de tous les moyens sanitaires du canton, de permettre le traitement et les soins aux patients dans les cas stratégiques de protection de neutralité, de défense et d’occupation.
+
+<sup>2</sup> L’organisation des secours lors de catastrophes en temps de paix, notamment la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 30 octobre 2020, et le règlement concernant l’intervention, les secours et l’information lors de sinistres, du 13 avril 1988, remplace le service sanitaire coordonné dans les autres cas stratégiques.[^1]
+
+<sup>3</sup> Le terme de « patient » s’applique à tous les blessés et malades, civils et militaires, sans distinction de sexe, d’âge et de nationalité.
+
+# Chapitre II Compétences
+
+###### Art. 2 Compétences
+
+En cas de nécessité, le Conseil d’Etat décide de l’engagement du service sanitaire coordonné sur le territoire cantonal. Compte tenu des circonstances, l’engagement peut être progressif, partiel ou total.
+
+###### Art. 3 Organisation
+
+<sup>1</sup> Le Conseil d’Etat désigne par voie réglementaire les organes dirigeants nécessaires en matière de service sanitaire.
+
+<sup>2</sup> Ces organes dirigeants coordonnent les services sanitaires, notamment dans les domaines de l’hospitalisation, des transports et des liaisons; ils règlent les problèmes de subordination et d’attribution des installations sanitaires ainsi que celui de l’utilisation des réserves de matériel sanitaire.
+
+# Chapitre III Entrée en vigueur du service sanitaire coordonné
+
+###### Art. 4 Engagement
+
+<sup>1</sup> La déclaration d’engagement du service sanitaire coordonné par le Conseil d’Etat implique l’entrée en vigueur des dispositions qui suivent.
+
+<sup>2</sup> Dès l’engagement du service sanitaire coordonné, le Conseil d’Etat informe la population de la situation et fait rapport à la prochaine session du Grand Conseil sur les mesures prises.
+
+###### Art. 5 Suppression du libre choix
+
+Pour les patients pris en charge par le service sanitaire coordonné, le droit au libre choix du médecin et de l’hôpital peut être suspendu.
+
+###### Art. 6 Obligation de servir
+
+<sup>1</sup> Le Conseil d’Etat peut astreindre au service, dans le cadre du service sanitaire coordonné, l’ensemble du personnel médical soignant, médico-thérapeutique, médico-technique, administratif et technique employé dans les hôpitaux de droit public et de droit privé, ainsi que dans les cabinets médicaux, dentaires et dans les pharmacies. Les conventions internationales sont réservées.
+
+<sup>2</sup> Le Conseil d’Etat peut également soumettre à cette obligation les personnes formées dans les professions médicales et soignantes qui n’exercent plus leur activité.
+
+<sup>3</sup> Il décrète leur mise sur pied. Il peut aussi ordonner la mise sur pied d’autres personnes nécessaires pour maîtriser une catastrophe sur le plan sanitaire.
+
+###### Art. 7 Hôpitaux
+
+Les hôpitaux de droit public ou de droit privé et les autres installations sanitaires sont tenus d’admettre les patients qui leur sont confiés par le service sanitaire coordonné.
+
+###### Art. 8 Réquisition
+
 Les dispositions fédérales en matière de réquisition sont applicables.
-Art. 9 Fin de l'engagement du service sanitaire
-Dès que la situation le permet, le Conseil d'Etat décrète la fin de l'engagement du service sanitaire coordonné. Les dispositions prévues aux articles 4 à 8 sont dès lors caduques.
 
-Chapitre IV Prestations en cas d'engagement
-Art. 10 Frais, indemnités, assurances
-1 Le Conseil d'Etat fixe par voie réglementaire le mode de couverture des frais, les indemnités, les assurances et la responsabilité.
-2 Il tient compte des dispositions existantes au niveau fédéral et consulte les organismes publics et privés intéressés.
+###### Art. 9 Fin de l’engagement du service sanitaire
 
-Chapitre V Dispositions finales et transitoires
-Art. 11 Entraide intercantonale
-Le Conseil d'Etat est compétent pour régler par des concordats ou par des conventions l'entraide intercantonale.
-Art. 12 Exécution
-Le Conseil d'Etat édicte les dispositions nécessaires à l'exécution de la présente loi.
+Dès que la situation le permet, le Conseil d’Etat décrète la fin de l’engagement du service sanitaire coordonné. Les dispositions prévues aux articles 4 à 8 sont dès lors caduques.
 
-RSG
+# Chapitre IV Prestations en cas d’engagement
 
-Intitulé
+###### Art. 10 Frais, indemnités, assurances
 
-G 3 10
+<sup>1</sup> Le Conseil d’Etat fixe par voie réglementaire le mode de couverture des frais, les indemnités, les assurances et la responsabilité.
 
-L sur le service sanitaire coordonné
+<sup>2</sup> Il tient compte des dispositions existantes au niveau fédéral et consulte les organismes publics et privés intéressés.
 
-Date d'adoption
+# Chapitre V Dispositions finales et transitoires
 
-Entrée en vigueur
+###### Art. 11 Entraide intercantonale
 
-14.02.1980
+Le Conseil d’Etat est compétent pour régler par des concordats ou par des conventions l’entraide intercantonale.
 
-29.03.1980
+###### Art. 12 Exécution
 
-25.01.1990
+Le Conseil d’Etat édicte les dispositions nécessaires à l’exécution de la présente loi.
 
-01.08.1990
+# Tableau des modifications
 
-Modification :
-1. n.t. : 1/2
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| G 3 10 L sur le service sanitaire coordonné | 14.02.1980 | 29.03.1980 |
+
+[^1]: *n.t.* : 1/2 (adopté 30.10.2020, en vigueur 01.01.2021)
+[^2]: *n.t.* : 1/2 (adopté 25.01.1990, en vigueur 01.08.1990)
