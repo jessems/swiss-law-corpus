@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.21"
 title: "Verordnung über die Errichtung eines kantonalen Sozialfonds"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/29960/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/220434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6255"
 format: "pdf"
 ---
@@ -12,21 +12,19 @@ format: "pdf"
 831.0.21
 Verordnung über die Errichtung eines kantonalen
 Sozialfonds
-vom 05.12.2006 (Fassung in Kraft getreten am 01.05.2010)
+vom 05.12.2006 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Artikel 11 Abs. 4 des Lotteriegesetzes vom 14. Dezember
 2000;
 gestützt auf die Verordnung vom 6. Oktober 2003 über den Fonds der Lotterieabgaben;
 in Erwägung:
-Mit einer Motion, die am 9. September 2005 eingereicht und begründet
-wurde, ersuchten die Grossräte Benoît Rey und Bernard Bavaud um die Errichtung eines Solidaritätsfonds zugunsten der Benachteiligten im Kanton;
-dieser solle durch einen jährlichen Beitrag des Staates gespeist werden.
+Mit einer Motion, die am 9. September 2005 eingereicht und begründet wurde, ersuchten die Grossräte Benoît Rey und Bernard Bavaud um die Errichtung eines Solidaritätsfonds zugunsten der Benachteiligten im Kanton; dieser
+solle durch einen jährlichen Beitrag des Staates gespeist werden.
 In seiner Antwort vom 31. Januar 2006 an den Grossen Rat erklärte der
-Staatsrat, er sei sich bewusst, dass er Garant eines Staates sein müsse, in
-dem der soziale Zusammenhalt sicherzustellen sei; er erklärte sich bereit,
-um weiterhin zu einer dynamischen Gesellschaft beizutragen, einen kantonalen Sozialfonds einzuführen. Dieser soll wie schon der kantonale Kulturfonds und der kantonale Fonds für Sport ausschliesslich aus dem Ertrag der
-Lotterieabgaben gespeist werden.
+Staatsrat, er sei sich bewusst, dass er Garant eines Staates sein müsse, in dem
+der soziale Zusammenhalt sicherzustellen sei; er erklärte sich bereit, um weiterhin zu einer dynamischen Gesellschaft beizutragen, einen kantonalen Sozialfonds einzuführen. Dieser soll wie schon der kantonale Kulturfonds und der
+kantonale Fonds für Sport ausschliesslich aus dem Ertrag der Lotterieabgaben gespeist werden.
 Am 15. Mai 2006 zogen die beiden Grossräte ihre Motion zurück und ersuchten den Staatsrat, in diesem Sinne zu handeln.
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
@@ -59,9 +57,8 @@ Art. 3
 Mittel
 1
 Der Fonds wird gespeist durch:
-a) den Anteil der Direktion für Gesundheit und Soziales (die Direktion)
-am Ertrag der Abgaben nach dem Lotteriegesetz, höchstens jedoch bis
-zu dem Betrag nach der Verordnung über den Fonds der Lotterieabga ben;
+a) den Anteil an den Nettogewinnen der Gesellschaft der Loterie Romande
+gemäss der Verordnung über die Verteilung der Nettogewinne der Gesellschaft der Loterie Romande, das heisst jährlich 500 000 Franken;
 b) Legate und Schenkungen;
 c) den Ertrag aus dem Vermögen des Fonds;
 d) weitere Mittel, die ihm zugeteilt werden können.
@@ -69,45 +66,51 @@ Art. 4
 Verwendung des Fonds
 1
 Die Direktion entscheidet über die Erteilung und die Höhe des Beitrags
-nach Artikel 2 Bst. b.
+nach Artikel 2 Abs. 1 Bst. b.
 2
 Entscheide über Beiträge in der Höhe von mehr als 50'000 Franken unterbreitet sie dem Staatsrat zur Genehmigung.
 3
-Die Direktion richtet die nötigen Beträge bis maximal in Höhe des Kapi tals aus, das in der Verordnung über die Errichtung eines Entschuldungsfonds für natürliche Personen festgesetzt ist.
+Die Direktion richtet die nötigen Beträge bis maximal in Höhe des Kapitals
+aus, das in der Verordnung über die Errichtung eines Entschuldungsfonds für
+natürliche Personen festgesetzt ist.
 4
-Sie finanziert den Preis des Staates Freiburg für Sozial- und Jugendarbeit
-in den Grenzen nach der Verordnung über diesen Preis.
+Sie finanziert den Preis des Staates Freiburg für Sozial- und Jugendarbeit in
+den Grenzen nach der Verordnung über diesen Preis.
 Art. 5
 Verwaltung des Fonds
 1
-Der Fonds wird vom Kantonalen Sozialamt verwaltet. Er wird in die Bilanz des Staates aufgenommen.
+Der Fonds wird vom Kantonalen Sozialamt verwaltet. Er wird in die Bilanz
+des Staates aufgenommen.
 2
 Das Finanzinspektorat kontrolliert die Rechnung des Fonds.
 Art. 6
 Begünstigte
 1
-Nur private Sozialeinrichtungen, die ihren Sitz seit mindestens drei Jahren
-im Kanton Freiburg haben, können einen Beitrag nach Artikel 2 Bst. b erhalten.
+Nur private Sozialeinrichtungen, die ihren Sitz in der Schweiz haben und
+einen sozialen Zweck im Kanton Freiburg verfolgen, können einen Beitrag
+nach Artikel 2 Bst. b erhalten.
 
 2
 
 831.0.21
 
 Kantonaler Sozialfonds – V
-2
 
-Die Personen nach Artikel 2 Bst. b oder die von den subventionierten
-Sozialprojekten betroffenen Personen müssen im Kanton Freiburg wohnen.
+Die Personen nach Artikel 2 Abs. 1 Bst. b oder die von den subventionierten
+Sozialprojekten betroffenen Personen müssen im Kanton Freiburg wohnhaft
+sein.
 3
 Der Beitrag bildet keinen Rechtsanspruch für die Einrichtung, die ihn beantragt.
+2
+
 Art. 7
 Verfahren
 1
 Das schriftliche Beitraggesuch wird mit den nötigen Unterlagen an das
-Kantonale Sozialamt gerichtet; dieses leitet das Gesuch zusammen mit seiner Stellungnahme an die Direktion weiter.
+Kantonale Sozialamt gerichtet; dieses leitet das Gesuch zusammen mit seiner
+Stellungnahme an die Direktion weiter.
 2
-Das Kantonale Sozialamt fordert alle nötigen Zusatzinformationen oder
-Belege bei der Einrichtung an, die das Gesuch gestellt hat (die Einrichtung).
+Das Kantonale Sozialamt fordert alle nötigen Zusatzinformationen oder Belege bei der Einrichtung an, die das Gesuch gestellt hat (die Einrichtung).
 Art. 8
 Inhalt des Beitragsgesuchs
 1
@@ -116,8 +119,7 @@ a) die Entstehungsgeschichte des Projekts, dem das Beitragsgesuch gilt;
 b) den Zweck und die Ziele des Projekts;
 c) die Typologie der vom Projekt Begünstigten;
 d) die erzielten Ergebnisse, wenn das Projekt schon läuft;
-e) das Budget des laufenden Jahres, die Rechnung und die Bilanz des
-letzten Geschäftsjahrs der Einrichtung;
+e) das Budget des laufenden Jahres, die Rechnung und die Bilanz des letzten Geschäftsjahrs der Einrichtung;
 f)
 die von der Einrichtung bezogenen staatlichen oder privaten Beiträge;
 g) die Höhe des beantragten Beitrags.
@@ -140,43 +142,86 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 831.0.21
 
 Kantonaler Sozialfonds – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 05.12.2006
 27.04.2010
+09.12.2020
+09.12.2020
+09.12.2020
+09.12.2020
 
 Berührtes Element
 Erlass
 Art. 4
+Art. 3 Abs. 1, a)
+Art. 4 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2007
-2006_158
 01.05.2010
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Quelle (ASF seit 2002)
+2006_158
 2010_054
+2020_179
+2020_179
+2020_179
+2020_179
+
+Inkrafttreten
+01.01.2007
+01.01.2021
+01.05.2010
+01.01.2021
+01.01.2021
+01.01.2021
+
+Quelle (ASF seit 2002)
+2006_158
+2020_179
+2010_054
+2020_179
+2020_179
+2020_179
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 3 Abs. 1, a)
 Art. 4
+Art. 4 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
+geändert
+geändert
 
 Beschluss
 05.12.2006
+09.12.2020
 27.04.2010
+09.12.2020
+09.12.2020
+09.12.2020
 
 4
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2007
-2006_158
-01.05.2010
-2010_054

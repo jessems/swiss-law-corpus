@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.21"
 title: "Verordnung über die Errichtung eines kantonalen Sozialfonds"
 lang: "fr"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/29960/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/220434/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6255"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 831.0.21
 Ordonnance concernant la création d'un Fonds cantonal de
 l'action sociale
-du 05.12.2006 (version entrée en vigueur le 01.05.2010)
+du 05.12.2006 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 11 al. 4 de la loi du 14 décembre 2000 sur les loteries;
@@ -24,13 +24,11 @@ Rey et Bernard Bavaud souhaitent la constitution d'un fonds de solidarité en
 faveur des personnes défavorisées du canton, qui serait alimenté par une
 contribution annuelle de l'Etat.
 Dans sa réponse du 31 janvier 2006 adressée au Grand Conseil, le Conseil
-d'Etat, conscient qu'il doit être le garant d'un Etat où la cohésion sociale
-doit être assurée pour rester le ferment d'une société dynamique, se dit prêt
-à instaurer un Fonds cantonal de l'action sociale. Ce dernier sera alimenté
-exclusivement par le produit des taxes sur les loteries tel qu'en bénéficient
-déjà le Fonds cantonal pour la culture et le Fonds cantonal pour le sport.
-En date du 15 mai 2006, les députés précités retirent leur motion et invitent
-le Conseil d'Etat à agir dans le sens qu'il propose.
+d'Etat, conscient qu'il doit être le garant d'un Etat où la cohésion sociale doit
+être assurée pour rester le ferment d'une société dynamique, se dit prêt à instaurer un Fonds cantonal de l'action sociale. Ce dernier sera alimenté exclusivement par le produit des taxes sur les loteries tel qu'en bénéficient déjà le
+Fonds cantonal pour la culture et le Fonds cantonal pour le sport.
+En date du 15 mai 2006, les députés précités retirent leur motion et invitent le
+Conseil d'Etat à agir dans le sens qu'il propose.
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête:
@@ -55,8 +53,8 @@ b)
 c)
 
 d'accorder des subventions à des institutions sociales privées, en principe non subventionnées par l'Etat, reconnues d'utilité publique, sans
-but lucratif, qui développent ou gèrent des projets sociaux en faveur
-de personnes vivant dans la précarité ou la pauvreté;
+but lucratif, qui développent ou gèrent des projets sociaux en faveur de
+personnes vivant dans la précarité ou la pauvreté;
 de financer le prix de l'Etat de Fribourg pour le travail social et pour le
 travail auprès de la jeunesse.
 
@@ -64,8 +62,9 @@ Art. 3
 Ressources
 1
 Le Fonds est alimenté par:
-a) le produit des taxes relevant de la loi sur les loteries attribué à la Di rection de la santé et des affaires sociales (ci-après: la Direction), au
-maximum jusqu'à concurrence du montant fixé dans l'ordonnance relative à la constitution du Fonds des taxes sur les loteries;
+a) la part des bénéfices nets de la Société de la Loterie de la Suisse romande visée par l'ordonnance concernant la répartition des bénéfices
+nets de la Société de la Loterie de la Suisse romande, soit 500'000
+francs annuellement;
 b) les legs et dons consentis en sa faveur;
 c) le produit de la fortune du Fonds;
 d) toutes les autres ressources qui peuvent lui être affectées.
@@ -73,45 +72,46 @@ Art. 4
 Utilisation du Fonds
 1
 La Direction décide de l'octroi et du montant de la subvention au sens de
-l'article 2 let. b.
+l'article 2 al. 1 let. b.
 2
 Elle soumet au Conseil d'Etat, pour approbation, les décisions d'octroi de
 subvention d'un montant supérieur à 50'000 francs.
 3
-Elle verse, au maximum jusqu'à concurrence du capital fixé dans l'ordonnance concernant la création d'un Fonds de désendettement en faveur des
-personnes physiques, les montants nécessaires.
+Elle verse, au maximum jusqu'à concurrence du capital fixé dans l'ordonnance concernant la création d'un Fonds de désendettement en faveur des personnes physiques, les montants nécessaires.
 4
 Elle finance, dans les limites fixées par l'ordonnance instituant un prix de
-l'Etat de Fribourg pour le travail social et pour le travail auprès de la jeu nesse, ledit prix.
+l'Etat de Fribourg pour le travail social et pour le travail auprès de la jeunesse, ledit prix.
 Art. 5
 Gestion du Fonds
 1
-Le Fonds est géré par le Service de l'action sociale. Il est intégré au bilan
-de l'Etat.
+Le Fonds est géré par le Service de l'action sociale. Il est intégré au bilan de
+l'Etat.
 2
 L'Inspection des finances contrôle les comptes du Fonds.
 Art. 6
 Bénéficiaires
 1
-Seules les institutions sociales privées ayant leur siège social dans le can ton de Fribourg depuis au moins trois ans peuvent bénéficier d'une subvention au sens de l'article 2 let. b.
-
+Seules les institutions sociales privées ayant leur siège social en Suisse et
+poursuivant un but social dans le canton de Fribourg peuvent bénéficier d'une
+subvention au sens de l'article 2 al. 1 let. b.
 2
 
 831.0.21
 
 Fonds cantonal de l'action sociale – O
-2
 
-Les personnes au sens de l'article 2 let. b ou les personnes concernées par
-les projets sociaux subventionnés doivent être domiciliées dans le canton de
-Fribourg.
+Les personnes au sens de l'article 2 al. 1 let. b ou les personnes concernées
+par les projets sociaux subventionnés doivent être domiciliées dans le canton
+de Fribourg.
 3
 La subvention ne constitue pas un droit pour l'institution qui la sollicite.
+2
+
 Art. 7
 Procédure
 1
 La demande de subvention est adressée par écrit, avec un dossier à l'appui,
-au Service de l'action sociale qui la transmet, avec son préavis, à la Direc tion.
+au Service de l'action sociale qui la transmet, avec son préavis, à la Direction.
 2
 Le Service requiert toutes les informations complémentaires ou les pièces
 justificatives nécessaires auprès de l'institution qui a formé la demande.
@@ -123,7 +123,8 @@ a) la genèse du projet concerné par la demande de subvention;
 b) les buts et objectifs du projet;
 c) la typologie des bénéficiaires concernés;
 d) les résultats obtenus si le projet est déjà en cours;
-e) le budget de l'année en cours, les comptes et le bilan du dernier exercice de l'institution qui présente la demande;
+e) le budget de l'année en cours, les comptes et le bilan du dernier exercice
+de l'institution qui présente la demande;
 f)
 les subventions étatiques ou privées perçues par l'institution;
 g) le montant de la subvention sollicitée.
@@ -141,14 +142,13 @@ désendettement en faveur des personnes physiques (RSF 831.0.51) est modifiée c
 Art. 11
 Entrée en vigueur
 1
-La présente ordonnance entre en vigueur le 1 er janvier 2007.
+La présente ordonnance entre en vigueur le 1er janvier 2007.
 
 3
 
 831.0.21
 
 Fonds cantonal de l'action sociale – O
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -156,47 +156,87 @@ Elément touché
 
 05.12.2006
 27.04.2010
+09.12.2020
+09.12.2020
+09.12.2020
+09.12.2020
 
 Acte
 Art. 4
+Art. 3 al. 1, a)
+Art. 4 al. 1
+Art. 6 al. 1
+Art. 6 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
 modifié
 
 Entrée en
 vigueur
 01.01.2007
 01.05.2010
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2007
+01.01.2021
 01.05.2010
+01.01.2021
+01.01.2021
+01.01.2021
 
 Source (ROF depuis 2002)
 
 2006_158
 2010_054
+2020_179
+2020_179
+2020_179
+2020_179
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 3 al. 1, a)
 Art. 4
+Art. 4 al. 1
+Art. 6 al. 1
+Art. 6 al. 2
 
 Type de
 modification
 acte de base
 modifié
+modifié
+modifié
+modifié
+modifié
 
 Adoption
 05.12.2006
+09.12.2020
 27.04.2010
+09.12.2020
+09.12.2020
+09.12.2020
 
 4
 
 2006_158
+2020_179
 2010_054
+2020_179
+2020_179
+2020_179
