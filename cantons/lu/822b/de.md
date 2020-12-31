@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822b"
 title: "Patientenreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2017-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/822b/versions/3076/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/822b/versions/3700/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11683"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Patientenreglement<br>für die Luzerner Psychiatrie
 
-vom 18.01.2008 (Stand 01.07.2017)
+vom 18.01.2008 (Stand 01.01.2021)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
@@ -282,9 +282,9 @@ beschliesst:
 
 <sup>1</sup> Die Behandlungsdokumentation muss durch angemessene Massnahmen gegen unbefugte Einsicht, unbefugtes Bearbeiten und gegen Verlust geschützt werden.
 
-<sup>2</sup> Sie ist während 10 Jahren nach Abschluss der letzten Behandlung aufzubewahren.
+<sup>2</sup> Sie ist während mindestens 20 Jahren nach Abschluss der letzten Behandlung aufzubewahren. \*
 
-<sup>3</sup> Behandlungsdokumentationen von Kindern und Jugendlichen bis 18 Jahren sowie Unterlagen, die den Geburtsverlauf betreffen, sind bis zum 20. Altersjahr der betroffenen Person aufzubewahren.
+<sup>3</sup> … \*
 
 <sup>4</sup> Behandlungsunterlagen von besonderem medizinischem oder historischem Interesse, sowie Unterlagen, die über Behandlungen erstellt wurden, deren Risiken sich nach dem gewöhnlichen Lauf der Dinge erst später verwirklichen, können länger aufbewahrt werden.
 
@@ -502,6 +502,8 @@ G 2008 40
 | § 14 Abs. 4 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
 | § 27 | 10.04.2014 | 01.07.2014 | aufgehoben | G 2014 198 |
 | § 31 Abs. 3 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
+| § 34 Abs. 2 | 16.12.2020 | 01.01.2021 | geändert | G 2021-003 |
+| § 34 Abs. 3 | 16.12.2020 | 01.01.2021 | aufgehoben | G 2021-003 |
 | § 39 Abs. 5 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
 | § 40 | 10.04.2014 | 01.07.2014 | geändert | G 2014 198 |
 | § 41 | 10.04.2014 | 01.07.2014 | aufgehoben | G 2014 198 |
@@ -553,6 +555,8 @@ G 2008 40
 | 10.04.2014 | 01.07.2014 | § 55 | aufgehoben | G 2014 198 |
 | 18.05.2017 | 01.07.2017 | § 6 Abs. 1, a. | geändert | G 2017-064 |
 | 18.05.2017 | 01.07.2017 | § 12 Abs. 2 | geändert | G 2017-064 |
+| 16.12.2020 | 01.01.2021 | § 34 Abs. 2 | geändert | G 2021-003 |
+| 16.12.2020 | 01.01.2021 | § 34 Abs. 3 | aufgehoben | G 2021-003 |
 
 [^1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
