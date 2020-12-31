@@ -5,313 +5,188 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/146"
 title: "Verordnung vom 15. Februar 2017 zum Bundesgesetz über die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 (AFZFV)"
 short: "AFZFV"
 lang: "de"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/146/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-146-20170401-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/146/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2017-146-20210101-de-xml-7.xml"
+format: "akn"
 ---
 
-Verordnung
-zum Bundesgesetz über die Aufarbeitung
-der fürsorgerischen Zwangsmassnahmen und
-Fremdplatzierungen vor 1981
-
 211.223.131
+
+Verordnung<br>zum Bundesgesetz über die Aufarbeitung <br>der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981
 
 (AFZFV)
-vom 15. Februar 2017 (Stand am 1. April 2017)
+
+vom 15. Februar 2017 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 10 Absatz 1, 18 und 19 des Bundesgesetzes
-vom 30. September 20161 über die Aufarbeitung der fürsorgerischen
-Zwangsmassnahmen und Fremdplatzierungen vor 1981 (AFZFG),
+
+gestützt auf die Artikel 10 Absatz 1, 18 und 19 des Bundesgesetzes vom 30. September 2016[^1] über die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 (AFZFG),
+
 verordnet:
 
-1. Abschnitt: Zuständige Behörde
-Art. 1
-Die für den Vollzug des AFZFG zuständige Behörde des Bundes ist das Bundesamt
-für Justiz (BJ).
+# 1. Abschnitt: Zuständige Behörde
 
-2. Abschnitt: Solidaritätsbeitrag
-Art. 2
+###### Art. 1
 
-Einreichung der Gesuche
+Die für den Vollzug des AFZFG zuständige Behörde des Bundes ist das Bundesamt für Justiz (BJ).
 
-1 Gesuche um Gewährung des Solidaritätsbeitrags sind spätestens am 31. März 2018
+# 2. Abschnitt: Solidaritätsbeitrag
 
-beim BJ einzureichen.
-2 Für die Gesuchseinreichung stellt das BJ ein Formular und eine Wegleitung zur
+###### Art. 2 Einreichung der Gesuche
 
-Verfügung.
-Art. 3
+<sup>1</sup> Gesuche um Gewährung des Solidaritätsbeitrags sind beim BJ einzureichen.[^2]
 
-Opfereigenschaft
+<sup>2</sup> Für die Gesuchseinreichung stellt das BJ ein Formular und eine Wegleitung zur Verfügung.
 
-1 Zum Nachweis ihrer Opfereigenschaft beschreibt die gesuchstellende Person im
+###### Art. 3 Opfereigenschaft
 
-Gesuchsformular die früheren Erlebnisse.
-2 Sie legt dem Gesuch zudem die Unterlagen bei, die geeignet sind, ihre Opfereigen-
+<sup>1</sup> Zum Nachweis ihrer Opfereigenschaft beschreibt die gesuchstellende Person im Gesuchsformular die früheren Erlebnisse.
 
-schaft aufzuzeigen, und die mit vertretbarem Aufwand beschafft werden können.
-3 Geeignete Unterlagen sind insbesondere:
+<sup>2</sup> Sie legt dem Gesuch zudem die Unterlagen bei, die geeignet sind, ihre Opfereigenschaft aufzuzeigen, und die mit vertretbarem Aufwand beschafft werden können.
 
-a.
+<sup>3</sup>
 
-Akten von Heimen;
+Geeignete Unterlagen sind insbesondere:
 
-AS 2017 763
-1
-SR 211.223.13
+- a. Akten von Heimen;
+- b. Akten von Vormundschaftsbehörden;
+- c. Akten von Erziehungs- oder Strafeinrichtungen;
+- d. medizinische oder psychiatrische Akten;
+- e. Auszüge aus Gemeinderatsprotokollen;
+- f. Schulzeugnisse;
+- g.[^3] Bestätigungen des Wohnsitzes zur fraglichen Zeit.
 
-1
+<sup>4</sup> Für die Beschaffung der Unterlagen kann die gesuchstellende Person die Unterstützung durch die Archive und die kantonalen Anlaufstellen in Anspruch nehmen.
 
-211.223.131
+<sup>5</sup> Sind keine Unterlagen vorhanden, namentlich weil sie zerstört worden oder nicht mehr auffindbar sind oder Unterlagen gar nie erstellt wurden, so können auch mündliche Darlegungen genügen.
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+###### Art. 4 Prüfung der Gesuche
 
-b.
+<sup>1</sup> Das BJ prüft Gesuche von Personen, die älter als 75 Jahre sind, die nachweislich schwer krank sind oder deren Opfereigenschaft im Rahmen der Soforthilfe bereits anerkannt worden ist, prioritär.
 
-Akten von Vormundschaftsbehörden;
+<sup>2</sup> Im Übrigen prüft es die Gesuche in der Reihenfolge ihres Eingangs.
 
-c.
+###### Art. 5 Beratende Kommission
 
-Akten von Erziehungs- oder Strafeinrichtungen;
+<sup>1</sup> Die Beratende Kommission für die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 ist eine ausserparlamentarische Kommission nach Artikel 57*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^4].[^5]
 
-d.
+<sup>2</sup> Sie besteht aus 7–9 Personen, davon 3–4 Personen, die selbst Betroffene oder Opfer sind.[^6]
 
-medizinische oder psychiatrische Akten;
+<sup>3</sup> Sie wird vom BJ für die Beurteilung der Gesuche beigezogen und äussert sich insbesondere zu Fragen des Vorgehens, zu Grundsatzfragen sowie zu Gesuchen, die besonders heikle Fragen aufwerfen.
 
-e.
+###### Art. 6 Entscheid und Auszahlung des Solidaritätsbeitrags
 
-Auszüge aus Gemeinderatsprotokollen;
+<sup>1</sup> Das BJ entscheidet mittels Verfügung über die Anspruchsberechtigung und nimmt die Auszahlungen vor.
 
-f.
+<sup>2</sup> und <sup>3</sup> …[^7]
 
-Schulzeugnisse;
+###### Art. 6a[^8] Solidaritätsbeitrag im Todesfall des Opfers
 
-g.
+Fällt der Solidaritätsbeitrag eines Opfers im Todesfall in die Erbmasse, so finden die Bestimmungen über die steuerrechtliche, schuldbetreibungsrechtliche sowie sozial- und sozialversicherungsrechtliche Privilegierung nach Artikel 4 Absatz 6 AFZFG keine Anwendung.
 
-Wohnortsbestätigungen.
+###### Art. 6b[^9] Rechtsschutz
 
-4 Für die Beschaffung der Unterlagen kann die gesuchstellende Person die Unter-
+<sup>1</sup> Die Einsprache ist auch bei Entscheiden gegen offensichtlich unbegründete Gesuche zulässig.
 
-stützung durch die Archive und die kantonalen Anlaufstellen in Anspruch nehmen.
-5 Sind keine Unterlagen vorhanden, namentlich weil sie zerstört worden oder nicht
+<sup>2</sup>
 
-mehr auffindbar sind oder Unterlagen gar nie erstellt wurden, so können auch mündliche Darlegungen genügen.
-Art. 4
+Offensichtlich unbegründet ist ein Gesuch namentlich dann, wenn:
 
-Prüfung der Gesuche
+- a. die angegebene fürsorgerische Zwangsmassnahme oder Fremdplatzierung klar ausserhalb des zeitlichen Geltungsbereichs des AFZFG liegt;
+- b. die gesuchstellende Person offensichtlich kein Opfer im Sinne von Artikel 2 Buchstabe d AFZFG ist;
+- c. ein Gesuch keinerlei Angaben enthält, die für die Beurteilung der Opfereigenschaft notwendig sind.
 
-1 Das BJ prüft Gesuche von Personen, die älter als 75 Jahre sind, die nachweislich
+# 3. Abschnitt: Aufbewahrung und Archivierung
 
-schwer krank sind oder deren Opfereigenschaft im Rahmen der Soforthilfe bereits
-anerkannt worden ist, prioritär.
-2 Im Übrigen prüft es die Gesuche in der Reihenfolge ihres Eingangs.
+###### Art. 7 Aufbewahrung und Archivierung beim Bund
 
-Art. 5
+Die Aufbewahrung und die Archivierung der Akten zu den fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 beim Bund richten sich nach den Vorschriften der Archivierungsgesetzgebung des Bundes[^10].
 
-Beratende Kommission
+###### Art. 8 Administrative Aufbewahrung
 
-1 Das Eidgenössische Justiz- und Polizeidepartement setzt die beratende Kommis-
+Akten zu den fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 sind, unabhängig davon, wo sie aufbewahrt werden, für eine Dauer von mindestens zehn Jahren nach Inkrafttreten dieser Verordnung weiterhin aufzubewahren. Eine Neubewertung kann frühestens nach Ablauf dieser Frist vorgenommen werden.
 
-sion ein.
-2 Die Kommission besteht aus 7–9 Personen, davon 3–4 Personen, die selbst Be-
+###### Art. 9 Schutzfrist und Einsichtnahme während der Schutzfrist
 
-troffene oder Opfer sind.
-3 Sie wird vom BJ für die Beurteilung der Gesuche beigezogen und äussert sich
+<sup>1</sup>
 
-insbesondere zu Fragen des Vorgehens, zu Grundsatzfragen sowie zu Gesuchen, die
-besonders heikle Fragen aufwerfen.
-Art. 6
+Soweit keine kantonalen Archivierungsvorschriften bestehen, die eine angemessene Regelung der Schutzfrist und der Einsichtnahme während der Schutzfrist enthalten, gelten die Absätze 2 und 3 dieses Artikels auch für:
 
-Entscheid und Auszahlung des Solidaritätsbeitrags
+- a. die kantonalen Archive;
+- b. die weiteren staatlichen Archive, die der kantonalen Gesetzgebung unterstehen;
+- c. die Archive der Institutionen nach Artikel 10 Absatz 4 AFZFG.
 
-1 Das BJ entscheidet mittels Verfügung über die Anspruchsberechtigung und nimmt
+<sup>2</sup> Akten mit Personendaten unterliegen einer Schutzfrist von 80 Jahren. Diese Schutzfrist endet nach dem Tod der betroffenen Person und, falls deren Todesdatum ungewiss ist, 100 Jahre nach ihrer Geburt.
 
-die Auszahlungen vor.
-2 Falls gesamthaft nicht mehr als 12 000 Gesuche eingereicht werden, wird auf
+<sup>3</sup>
 
-Teilzahlungen verzichtet und der Maximalbetrag von 25 000 Franken pro Opfer
-ausgerichtet.
-3 Bei
+Betroffene haben jederzeit Anspruch auf Zugang zu den sie betreffenden Akten. Angehörige haben Anspruch auf Zugang zu diesen Akten, wenn die betroffene Person:
 
-der Zählung der eingereichten Gesuche werden solche, die offensichtlich
-unbegründet sind, nicht berücksichtigt. Offensichtlich unbegründet ist ein Gesuch
-namentlich dann, wenn:
-a.
+- a. der Einsichtnahme zustimmt; oder
+- b. verstorben ist.
 
-2
+<sup>4</sup>
 
-die angegebene fürsorgerische Zwangsmassnahme oder Fremdplatzierung
-klar ausserhalb des zeitlichen Geltungsbereichs des AFZFG liegt;
+Für Zwecke der Forschung oder der Statistik kann der Zugang gewährt werden, wenn die beiden folgenden Voraussetzungen erfüllt sind:
 
-V zum BG über die Aufarbeitung der fürsorgerischen
-Zwangsmassnahmen und Fremdplatzierungen vor 1981
+- a. Die Betroffenen haben in die Verwendung von Akten mit ihren Personendaten eingewilligt oder die Akten werden, sobald es der Bearbeitungszweck erlaubt, anonymisiert oder ohne direkte Personenkennzeichnung verwendet.
+- b. Die Ergebnisse werden so bekannt gegeben, dass die betroffenen Personen nicht bestimmbar sind.
 
-211.223.131
+# 4. Abschnitt:[^11] Fördermassnahmen
 
-b.
+###### Art. 10 Förderung von Selbsthilfeprojekten
 
-die gesuchstellende Person offensichtlich kein Opfer im Sinne von Artikel 2
-Buchstabe d AFZFG ist;
+<sup>1</sup>
 
-c.
+Das BJ kann:
 
-ein Gesuch keinerlei Angaben enthält, die für die Beurteilung der Opfereigenschaft notwendig sind.
+- a. Selbsthilfeprojekte von Organisationen von Opfern und anderen Betroffenen fördern, die zu einer Verbesserung der Situation einer Vielzahl von Opfern und Betroffenen führen können;
+- b. Projekte anderer Organisationen unterstützen, welche die Selbsthilfe von Opfern und Betroffenen fördern.
 
-3. Abschnitt: Aufbewahrung und Archivierung
-Art. 7
+<sup>2</sup> Die Förderung erfolgt namentlich durch die Leistung von Finanzhilfen, durch Beratung, Abgabe von Empfehlungen oder in Form der Übernahme von Patronaten.
 
-Aufbewahrung und Archivierung beim Bund
+###### Art. 11 Gesuche um Finanzhilfen für Selbsthilfeprojekte
 
-Die Aufbewahrung und die Archivierung der Akten zu den fürsorgerischen
-Zwangsmassnahmen und Fremdplatzierungen vor 1981 beim Bund richten sich nach
-den Vorschriften der Archivierungsgesetzgebung des Bundes2.
-Art. 8
+<sup>1</sup> Die Trägerschaften von Selbsthilfeprojekten reichen Gesuche um finanzielle Unterstützung des Bundes beim BJ ein. Das BJ stellt hierfür ein Formular sowie eine Wegleitung zur Verfügung.
 
-Administrative Aufbewahrung
+<sup>2</sup>
 
-Akten zu den fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor
-1981 sind, unabhängig davon, wo sie aufbewahrt werden, für eine Dauer von mindestens zehn Jahren nach Inkrafttreten dieser Verordnung weiterhin aufzubewahren.
-Eine Neubewertung kann frühestens nach Ablauf dieser Frist vorgenommen werden.
-Art. 9
+Die Gesuche müssen mindestens enthalten:
 
-Schutzfrist und Einsichtnahme während der Schutzfrist
+- a. einen Projektbeschrieb, der über die Ziele des Projekts, dessen Durchführungsmodalitäten sowie über die zeitliche Planung informiert;
+- b. einen Finanzierungsplan sowie das Budget des Projekts mit Angabe der nachgesuchten Finanzhilfe des Bundes;
+- c. je nach Rechtsform der Projektträgerschaft die Statuten, ein Leitbild oder einen Organisationsbeschrieb, aus denen die Verantwortlichkeiten ersichtlich werden.
 
-1 Soweit keine kantonalen Archivierungsvorschriften bestehen, die eine angemesse-
+<sup>3</sup> Das BJ prüft die Gesuche und gewährt Finanzhilfen im Rahmen der bewilligten Kredite.
 
-ne Regelung der Schutzfrist und der Einsichtnahme während der Schutzfrist enthalten, gelten die Absätze 2 und 3 dieses Artikels auch für:
-a.
+<sup>4</sup> Übersteigen die eingereichten Gesuche die verfügbaren Mittel, so werden diejenigen Gesuche prioritär berücksichtigt, bei denen mit Blick auf die angestrebte Selbsthilfe der beste Wirkungsgrad erwartet werden kann und die einen besonders innovativen Charakter haben.
 
-die kantonalen Archive;
+<sup>5</sup> Das BJ begleitet die Projekte über ihre ganze Dauer und führt bei Bedarf auch Audits durch. Es betreibt ein wirksames Controlling aller Selbsthilfeprojekte und veröffentlicht jährlich eine Liste der bewilligten Projekte.
 
-b.
+<sup>6</sup> Die Projektträgerschaft berichtet dem BJ regelmässig über den Projektverlauf und reicht ihm spätestens sechs Monate nach Projektabschluss einen Schlussbericht ein.
 
-die weiteren staatlichen Archive, die der kantonalen Gesetzgebung unterstehen;
+###### Art. 12 Informations- und Erfahrungsaustausch
 
-c.
+Das BJ organisiert oder fördert den Informations- und Erfahrungsaustausch zwischen den Opfern und anderen Betroffenen und trägt auf diese Weise insbesondere zur besseren Entwicklung und Entfaltung ihrer persönlichen Ressourcen bei.
 
-die Archive der Institutionen nach Artikel 10 Absatz 4 AFZFG.
+###### Art. 12a Plattform für Suchdienste
 
-2 Akten
+Das BJ fördert die Einrichtung und den Betrieb einer gemeinsamen Plattform der verschiedenen Suchdienste, die Betroffenen bei ihrer Suche nach Angehörigen oder anderen ihnen nahestehenden Personen helfen.
 
-mit Personendaten unterliegen einer Schutzfrist von 80 Jahren. Diese
-Schutzfrist endet nach dem Tod der betroffenen Person und, falls deren Todesdatum
-ungewiss ist, 100 Jahre nach ihrer Geburt.
+# 5. Abschnitt: Inkrafttreten
 
-3 Betroffene haben jederzeit Anspruch auf Zugang zu den sie betreffenden Akten.
+###### Art. 13
 
-Angehörige haben Anspruch auf Zugang zu diesen Akten, wenn die betroffene
-Person:
-a.
-
-der Einsichtnahme zustimmt; oder
-
-b.
-
-verstorben ist.
-
-4 Für Zwecke der Forschung oder der Statistik kann der Zugang gewährt werden,
-
-wenn die beiden folgenden Voraussetzungen erfüllt sind:
-
-2
-
-SR 152.1; 152.11
-
-3
-
-211.223.131
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-a.
-
-Die Betroffenen haben in die Verwendung von Akten mit ihren Personendaten eingewilligt oder die Akten werden, sobald es der Bearbeitungszweck
-erlaubt, anonymisiert oder ohne direkte Personenkennzeichnung verwendet.
-
-b.
-
-Die Ergebnisse werden so bekannt gegeben, dass die betroffenen Personen
-nicht bestimmbar sind.
-
-4. Abschnitt:
-Plattform für Suchdienste und weitere Fördermassnahmen
-Art. 10
-
-Plattform für Suchdienste
-
-1 Das BJ unterstützt die Einrichtung einer gemeinsamen Plattform der verschiedenen
-
-Suchdienste, die Betroffenen bei ihrer Suche nach Angehörigen oder anderen ihnen
-nahestehenden Personen helfen.
-2 Es erleichtert den Zugang zu diesen Suchdiensten.
-
-Art. 11
-
-Weitere Fördermassnahmen
-
-1 Das
-
-BJ organisiert den Informations- und Erfahrungsaustausch zwischen den
-Opfern und anderen Betroffenen und trägt auf diese Weise zur Entwicklung und
-Entfaltung ihrer persönlichen und beruflichen Ressourcen bei.
-
-2 Es kann Selbsthilfeprojekte von Organisationen von Opfern und anderen Betroffe-
-
-nen sowie Projekte anderer Organisationen, die der Selbsthilfe von Opfern und
-Betroffenen dienen, finanziell unterstützen.
-3 Es kann solche Projekte auch durch andere Massnahmen unterstützen, namentlich
-
-durch Beratung, die Abgabe von Empfehlungen und die Übernahme von Patronaten.
-Art. 12
-
-Finanzielle Unterstützung von Selbsthilfeprojekten
-
-1 Die Trägerschaften von Projekten nach Artikel 11 Absatz 2 reichen Gesuche um
-
-finanzielle Unterstützung des Bundes beim BJ ein.
-2 Die Gesuche müssen enthalten:
-
-a.
-
-den Projektbeschrieb, der über die Ziele des Projekts, dessen Durchführungsmodalitäten sowie die zeitliche Planung informiert;
-
-b.
-
-den Finanzierungsplan und das Budget des Projekts mit Angabe der erforderlichen Finanzhilfe des Bundes;
-
-c.
-
-je nach Rechtsform der Projektträgerschaft die Statuten, ein Leitbild oder
-einen Organisationsbeschrieb, aus denen die Verantwortlichkeiten ersichtlich werden.
-
-3 Das BJ prüft die Gesuche und gewährt Finanzhilfen im Rahmen der bewilligten
-
-Kredite.
-4 Übersteigen die eingereichten Gesuche die verfügbaren Mittel, so werden diejeni-
-
-gen Gesuche prioritär berücksichtigt, bei denen mit Blick auf die angestrebte Selbst4
-
-V zum BG über die Aufarbeitung der fürsorgerischen
-Zwangsmassnahmen und Fremdplatzierungen vor 1981
-
-211.223.131
-
-hilfe der beste Wirkungsgrad erwartet werden kann und die einen besonders innovativen Charakter haben.
-5 Die
-
-Projektträgerschaft berichtet dem BJ jährlich über den Projektverlauf und
-reicht ihm spätestens sechs Monate nach Projektabschluss einen Schlussbericht ein.
-
-5. Abschnitt: Inkrafttreten
-Art. 13
 Diese Verordnung tritt am 1. April 2017 in Kraft.
 
-5
-
-211.223.131
-
-6
-
-Ergänzungs- und Ausführungserlasse zum ZGB
+[^1]: SR 211.223.13
+[^2]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5405).
+[^3]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5405).
+[^4]: SR 172.010
+[^5]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5405).
+[^6]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5405).
+[^7]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5405).
+[^8]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5405).
+[^9]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5405).
+[^10]: SR 152.1; 152.11
+[^11]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5405).

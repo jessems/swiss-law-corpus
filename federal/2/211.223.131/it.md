@@ -5,316 +5,188 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/146"
 title: "Ordinanza del 15 febbraio 2017 relativa alla legge federale sulle misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 (OMCCE)"
 short: "OMCCE"
 lang: "it"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/146/20170401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-146-20170401-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/146/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2017-146-20210101-it-xml-6.xml"
+format: "akn"
 ---
 
 211.223.131
-Ordinanza
-relativa alla legge federale sulle misure coercitive a scopo
-assistenziale e i collocamenti extrafamiliari prima del 1981
+
+Ordinanza<br>relativa alla legge federale sulle misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981
+
 (OMCCE)
-del 15 febbraio 2017 (Stato 1° aprile 2017)
+
+del 15 febbraio 2017 (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
-visti gli articoli 10 capoverso 1, 18 e 19 della legge federale del 30 settembre 20161
-sulle misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima
-del 1981 (LMCCE),
+
+visti gli articoli 10 capoverso 1, 18 e 19 della legge federale del 30 settembre 2016[^1] sulle misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 (LMCCE),
+
 ordina:
 
-Sezione 1: Autorità competente
-Art. 1
-L’Ufficio federale di giustizia (UFG) è l’autorità della Confederazione competente
-per l’esecuzione della LMCCE.
+# Sezione 1: Autorità competente
 
-Sezione 2: Contributo di solidarietà
-Art. 2
+###### Art. 1
 
-Presentazione delle domande
+L’Ufficio federale di giustizia (UFG) è l’autorità della Confederazione competente per l’esecuzione della LMCCE.
 
-1 Le
+# Sezione 2: Contributo di solidarietà
 
-domande per la concessione del contributo di solidarietà vanno presentate
-all’UFG al più tardi il 31 marzo 2018.
+###### Art. 2 Presentazione delle domande
 
-2 L’UFG mette a disposizione un modulo e una guida per la presentazione della
+<sup>1</sup> Le domande per la concessione del contributo di solidarietà vanno presentate all’UFG.[^2]
 
-domanda.
-Art. 3
+<sup>2</sup> L’UFG mette a disposizione un modulo e una guida per la presentazione della domanda.
 
-Qualità di vittima
+###### Art. 3 Qualità di vittima
 
-1 Per
+<sup>1</sup> Per dimostrare la sua qualità di vittima il richiedente descrive sul modulo di domanda le proprie esperienze passate.
 
-dimostrare la sua qualità di vittima il richiedente descrive sul modulo di
-domanda le proprie esperienze passate.
+<sup>2</sup> Inoltre, allega alla domanda i documenti idonei a illustrare la sua qualità di vittima e reperibili con un onere ragionevole.
 
-2 Inoltre, allega alla domanda i documenti idonei a illustrare la sua qualità di vittima
-e reperibili con un onere ragionevole.
-3 Documenti idonei sono in particolare:
+<sup>3</sup>
 
-a.
+Documenti idonei sono in particolare:
 
-atti di istituti;
+- a. atti di istituti;
+- b. atti di autorità tutorie;
+- c. atti di istituti educativi o penitenziari;
+- d. cartelle mediche o psichiatriche;
+- e. estratti da verbali di consigli comunali;
+- f. certificati scolastici;
+- g.[^3] attestati di domicilio del periodo in questione.
 
-RU 2017 763
-1
-RS 211.223.13
+<sup>4</sup> Il richiedente può ricorrere al sostegno degli archivi e dei servizi di contatto cantonali per procurarsi i documenti.
 
-1
+<sup>5</sup> Se non sono disponibili documenti, specialmente perché sono stati distrutti o non sono più reperibili oppure non sono mai stati redatti, possono essere sufficienti anche testimonianze orali.
 
-211.223.131
+###### Art. 4 Esame delle domande
 
-Disposizioni di complemento e d’applicazione del CC
+<sup>1</sup> L’UFG esamina in via prioritaria le domande di persone di oltre 75 anni, di persone affette da una malattia grave comprovata o di persone la cui qualità di vittima è stata già riconosciuta nell’ambito dell’aiuto immediato.
 
-b.
+<sup>2</sup> Per il resto l’UFG esamina le domande nell’ordine cronologico di inoltro.
 
-atti di autorità tutorie;
+###### Art. 5 Commissione consultiva
 
-c.
+<sup>1</sup> La commissione consultiva per le misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 è una commissione extraparlamentare ai sensi dell’articolo 57*a* della legge del 21 marzo 1997[^4] sull’organizzazione del Governo e dell’Amministrazione.[^5]
 
-atti di istituti educativi o penitenziari;
+<sup>2</sup> La commissione conta da 7 a 9 persone, 3 o 4 delle quali sono oggetto di misure o vittime.[^6]
 
-d.
+<sup>3</sup> La commissione è coinvolta dall’UFG nella valutazione delle domanda e si esprime in particolare su questioni legate al modo di procedere e su altre questioni di principio, nonché su domande che sollevano questioni particolarmente delicate.
 
-cartelle mediche o psichiatriche;
+###### Art. 6 Decisione e versamento del contributo di solidarietà
 
-e.
+<sup>1</sup> L’UFG emana una decisione sul diritto al contributo di solidarietà e procede ai versamenti.
 
-estratti da verbali di consigli comunali;
+<sup>2</sup> e <sup>3</sup> ...[^7]
 
-f.
+###### Art. 6a[^8] Contributo di solidarietà in caso di decesso della vittima
 
-certificati scolastici;
+Se in caso di decesso della vittima il contributo di solidarietà confluisce nella massa ereditaria, non si applicano le disposizioni sui privilegi in materia fiscale, in materia di esecuzione e fallimento nonché in materia di aiuto sociale e di assicurazioni sociali di cui all’articolo 4 capoverso 6 LMCCE.
 
-g.
+###### Art. 6b[^9] Rimedi giuridici
 
-attestati di domicilio.
+<sup>1</sup> L’opposizione è ammessa anche in caso di decisioni contro domande manifestamente infondate.
 
-4 Il richiedente può ricorrere al sostegno degli archivi e dei servizi di contatto canto-
+<sup>2</sup>
 
-nali per procurarsi i documenti.
-5 Se non sono disponibili documenti, specialmente perché sono stati distrutti o non
+Una domanda è manifestamente infondata segnatamente se:
 
-sono più reperibili oppure non sono mai stati redatti, possono essere sufficienti
-anche testimonianze orali.
-Art. 4
+- a. la misura coercitiva a scopo assistenziale o il collocamento extrafamiliare indicati esulano chiaramente dal campo d’applicazione temporale della LMCCE;
+- b. il richiedente non è manifestamente una vittima ai sensi dell’articolo 2 lettera d LMCCE;
+- c. la domanda non contiene nessun tipo di indicazione necessaria per valutare la qualità di vittima.
 
-Esame delle domande
+# Sezione 3: Conservazione e archiviazione
 
-1 L’UFG esamina in via prioritaria le domande di persone di oltre 75 anni, di per-
+###### Art. 7 Conservazione e archiviazione presso la Confederazione
 
-sone affette da una malattia grave comprovata o di persone la cui qualità di vittima è
-stata già riconosciuta nell’ambito dell’aiuto immediato.
-2 Per il resto l’UFG esamina le domande nell’ordine cronologico di inoltro.
+L’archiviazione e la conservazione presso la Confederazione degli atti riguardanti le misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 sono rette dalle disposizioni dalla legislazione federale in materia di archiviazione[^10].
 
-Art. 5
+###### Art. 8 Conservazione amministrativa
 
-Commissione consultiva
+Gli atti riguardanti le misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 vanno conservati, a prescindere dal luogo di conservazione, almeno per altri dieci anni dall’entrata in vigore della presente ordinanza. Non si può procedere a una nuova valutazione prima dello scadere di tale termine.
 
-1 Il Dipartimento federale di giustizia e polizia istituisce la commissione consultiva.
-2 La commissione conta da 7 a 9 persone, 3 o 4 delle quali sono oggetto di misure o
+###### Art. 9 Termine di protezione e consultazione durante detto termine
 
-vittime.
-3 La commissione è coinvolta dall’UFG nella valutazione delle domanda e si espri-
+<sup>1</sup>
 
-me in particolare su questioni legate al modo di procedere e su altre questioni di
-principio, nonché su domande che sollevano questioni particolarmente delicate.
-Art. 6
+Se non vi sono disposizioni cantonali in materia di archiviazione che disciplinano in modo adeguato il termine di protezione e la consultazione durante detto termine, i capoversi 2 e 3 del presente articolo si applicano anche agli:
 
-Decisione e versamento del contributo di solidarietà
+- a. archivi cantonali;
+- b. altri archivi dell’ente pubblico che sottostanno alla legislazione cantonale;
+- c. archivi delle istituzioni di cui all’articolo 10 capoverso 4 LMCCE
 
-1 L’UFG emana una decisione sul diritto al contributo di solidarietà e procede ai
+<sup>2</sup> Gli atti contenenti dati personali sottostanno a un termine di protezione di 80 anni. Detto termine scade alla morte della persona oggetto di misure e, se la data del suo decesso non è certa, 100 anni dopo la sua nascita.
 
-versamenti.
-2 Se complessivamente non sono presentate più di 12 000 domande, si rinuncia alla
+<sup>3</sup>
 
-rateizzazione e si versa l’importo massimo pari a 25 000 franchi per vittima.
-3 Nel conteggio delle domande presentate non sono considerate quelle manifesta-
+Le persone oggetto di misure hanno diritto in ogni momento ad accedere agli atti che le riguardano. I congiunti hanno diritto ad accedere a detti atti se la persona oggetto di misure:
 
-mente infondate. Una domanda è manifestamente infondata soprattutto se:
+- a. autorizza la consultazione; o
+- b. è deceduta.
 
-2
+<sup>4</sup>
 
-a.
+Può essere concesso l’accesso per scopi statistici o di ricerca, se entrambi i presupposti seguenti sono soddisfatti:
 
-la misura coercitiva a scopo assistenziale o il collocamento extrafamiliare
-indicati esulano chiaramente dal campo d’applicazione temporale della
-LMCCE;
+- a. le persone oggetto di misure hanno acconsentito all’utilizzo di atti contenenti i loro dati personali oppure gli atti sono utilizzati in forma anonima o senza indicare direttamente la persona, non appena lo scopo del trattamento lo permette;
+- b. i risultati sono divulgati in modo tale da non permettere l’identificazione delle persone oggetto di misure.
 
-b.
+# Sezione 4:[^11] Misure di promozione
 
-il richiedente non è manifestamente una vittima ai sensi dell’articolo 2 lettera d LMCCE;
+###### Art. 10 Promozione di progetti di aiuto reciproco
 
-Legge federale sulle misure coercitive a scopo assistenziale
-e collocamenti extrafamiliari prima del 1981. O
+<sup>1</sup>
 
-c.
+L’UFG può:
 
-211.223.131
+- a. promuovere progetti di aiuto reciproco di organizzazioni di vittime e persone oggetto di misure volti a migliorare le condizioni di molte vittime e persone oggetto di misure;
+- b. sostenere progetti di altre organizzazioni che promuovono l’aiuto reciproco di vittime e persone oggetto di misure.
 
-una domanda non contiene nessun tipo di indicazione necessaria per valutare
-la qualità di vittima.
+<sup>2</sup> La promozione avviene sotto forma di aiuti finanziari, di consulenze, di raccomandazioni o mediante l’assunzione di patrocini.
 
-Sezione 3: Conservazione e archiviazione
-Art. 7
+###### Art. 11 Presentazione delle domande per progetti di aiuto reciproco
 
-Conservazione e archiviazione presso la Confederazione
+<sup>1</sup> I promotori di progetti di aiuto reciproco presentano domanda all’UFG per un sostegno finanziario della Confederazione. L’UFG mette a disposizione un modulo e una guida per la presentazione della domanda.
 
-L’archiviazione e la conservazione presso la Confederazione degli atti riguardanti le
-misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del
-1981 sono rette dalle disposizioni dalla legislazione federale in materia di archiviazione2.
-Art. 8
+<sup>2</sup>
 
-Conservazione amministrativa
+Le domande devono contenere almeno:
 
-Gli atti riguardanti le misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 vanno conservati, a prescindere dal luogo di conservazione,
-almeno per altri dieci anni dall’entrata in vigore della presente ordinanza. Non si può
-procedere a una nuova valutazione prima dello scadere di tale termine.
-Art. 9
+- a. una descrizione del progetto, che ne illustra gli obiettivi, le modalità di esecuzione nonché la pianificazione temporale;
+- b. un piano di finanziamento e il preventivo del progetto con indicazione del necessario aiuto finanziario della Confederazione;
+- c. in base alla forma giuridica del promotore del progetto, lo statuto, la filo-sofia o una descrizione dell’organizzazione da cui si evincono le responsa-bilità.
 
-Termine di protezione e consultazione durante detto termine
+<sup>3</sup> L’UFG esamina le domande e concede aiuti finanziari nell’ambito dei crediti stanziati.
 
-1 Se non vi sono disposizioni cantonali in materia di archiviazione che disciplinano
+<sup>4</sup> Se le domande presentate eccedono i mezzi finanziari disponibili, sono prese in considerazione in via prioritaria le domande per le quali si può prevedere il miglior grado di efficacia nell’ottica dell’aiuto reciproco auspicato e che presentano un carattere particolarmente innovativo.
 
-in modo adeguato il termine di protezione e la consultazione durante detto termine, i
-capoversi 2 e 3 del presente articolo si applicano anche agli:
-a.
+<sup>5</sup> L’UFG segue i progetti durante la loro intera durata ed esegue verifiche laddove necessario. Effettua un controllo efficace di tutti i progetti di aiuto reciproco e pubblica ogni anno un elenco dei progetti approvati.
 
-archivi cantonali;
+<sup>6</sup> Il promotore del progetto fa regolarmente rapporto all’UFG in merito all’andamento del progetto e al più tardi sei mesi dopo la conclusione dello stesso gli presenta un rapporto finale.
 
-b.
+###### Art. 12 Scambio di informazioni ed esperienze
 
-altri archivi dell’ente pubblico che sottostanno alla legislazione cantonale;
+L’UFG organizza o promuove lo scambio di informazioni ed esperienze tra le vittime e le altre persone oggetto di misure e contribuisce in questo modo a sviluppare e valorizzare le loro risorse personali.
 
-c.
+###### Art. 12a Piattaforma per servizi di ricerca
 
-archivi delle istituzioni di cui all’articolo 10 capoverso 4 LMCCE
+L’UFG promuove l’istituzione e la gestione di una piattaforma comune dei vari servizi di ricerca che aiutano le persone oggetto di misure nella ricerca di congiunti o altre persone a loro vicine.
 
-2 Gli atti contenenti dati personali sottostanno a un termine di protezione di 80 anni.
+# Sezione 5: Entrata in vigore
 
-Detto termine scade alla morte della persona oggetto di misure e, se la data del suo
-decesso non è certa, 100 anni dopo la sua nascita.
-3 Le persone oggetto di misure hanno diritto in ogni momento ad accedere agli atti
+###### Art. 13
 
-che le riguardano. I congiunti hanno diritto ad accedere a detti atti se la persona
-oggetto di misure:
-a.
-
-autorizza la consultazione; o
-
-b.
-
-è deceduta.
-
-4 Può essere concesso l’accesso per scopi statistici o di ricerca, se entrambi i presup-
-
-posti seguenti sono soddisfatti:
-a.
-
-2
-
-le persone oggetto di misure hanno acconsentito all’utilizzo di atti contenenti
-i loro dati personali oppure gli atti sono utilizzati in forma anonima o senza
-
-RS 152.1; 152.11
-
-3
-
-211.223.131
-
-Disposizioni di complemento e d’applicazione del CC
-
-indicare direttamente la persona, non appena lo scopo del trattamento lo
-permette;
-b.
-
-i risultati sono divulgati in modo tale da non permettere l’identificazione
-delle persone oggetto di misure.
-
-Sezione 4:
-Piattaforma per servizi di ricerca e altre misure di promozione
-Art. 10
-
-Piattaforma per servizi di ricerca
-
-1 L’UFG sostiene l’istituzione di una piattaforma comune dei vari servizi di ricerca,
-
-che aiutano le persone oggetto di misure nella ricerca di congiunti o altre persone a
-loro vicine.
-2 L’UFG agevola l’accesso a questi servizi di ricerca.
-
-Art. 11
-
-Altre misure di promozione
-
-1 L’UFG organizza lo scambio di informazioni ed esperienze tra le vittime e le altre
-
-persone oggetto di misure e contribuisce in questo modo a sviluppare e valorizzare
-le loro risorse personali e professionali.
-2 L’UFG può sostenere finanziariamente progetti di aiuto reciproco di organizzazio-
-
-ni di vittime e di altre persone oggetto di misure, nonché progetti di altre organizzazioni che servono all’aiuto reciproco di vittime e persone oggetto di misure.
-3 L’UFG
-
-può sostenere tali progetti anche attraverso altre misure, specialmente
-fornendo consulenze, emanando raccomandazioni e assumendo patrocini.
-Art. 12
-
-Sostegno finanziario di progetti di aiuto reciproco
-
-1I
-
-promotori di progetti di cui all’articolo 11 capoverso 2 presentano domanda
-all’UFG per un sostegno finanziario della Confederazione.
-
-2 Le domande devono contenere:
-
-a.
-
-la descrizione del progetto, che ne illustra gli obiettivi, le modalità di esecuzione nonché la pianificazione temporale;
-
-b.
-
-il piano di finanziamento e il preventivo del progetto con indicazione del necessario aiuto finanziario della Confederazione;
-
-c.
-
-in base alla forma giuridica del promotore del progetto, lo statuto, la filosofia o una descrizione dell’organizzazione da cui si evincono le responsabilità.
-
-3 L’UFG
-
-esamina le domande e concede aiuti finanziari nell’ambito dei crediti
-
-stanziati.
-4 Se le domande presentate eccedono i mezzi finanziari disponibili, sono prese in
-
-considerazione in via prioritaria le domande per le quali si può prevedere il miglior
-grado di efficacia nell’ottica dell’aiuto reciproco auspicato e che presentano un
-carattere particolarmente innovativo.
-
-4
-
-Legge federale sulle misure coercitive a scopo assistenziale
-e collocamenti extrafamiliari prima del 1981. O
-
-211.223.131
-
-5 Il
-
-promotore del progetto fa annualmente rapporto all’UFG in merito
-all’andamento del progetto e al più tardi sei mesi dopo la conclusione del progetto
-gli presenta un rapporto finale.
-
-Sezione 5: Entrata in vigore
-Art. 13
 La presente ordinanza entra in vigore il 1° aprile 2017.
 
-5
-
-211.223.131
-
-6
-
-Disposizioni di complemento e d’applicazione del CC
+[^1]: RS 211.223.13
+[^2]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5405).
+[^3]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5405).
+[^4]: RS 172.010
+[^5]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5405).
+[^6]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5405).
+[^7]: Abrogati dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5405).
+[^8]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5405).
+[^9]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5405).
+[^10]: RS 152.1, 152.11
+[^11]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5405).
