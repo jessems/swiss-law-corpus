@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2019-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/36b61fc7-8d26-40d1-9000-43607705e895/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fdd47127-67d5-453f-a483-d0004e58579a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -19,15 +19,15 @@ du 8 janvier 2001
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 18 décembre 1934, chargeant le Conseil d'Etat de fixer les émoluments à percevoir pour les actes ou décisions émanant du Conseil d'Etat ou de ses départements
+vu la loi du 18 décembre 1934, chargeant le Conseil d'Etat de fixer les émoluments à percevoir pour les actes ou décisions émanant du Conseil d'Etat ou de ses départements[^1]
 
-vu les préavis des départements
+vu les préavis des départements[^2]
 
 arrête
 
 # Chapitre I Département de la sécurité et de l'environnement
 
-###### Art. 1[^1]
+###### Art. 1[^3]
 
 <sup>1</sup> Le Département de la sécurité et de l'environnement perçoit les émoluments suivants :
 
@@ -43,7 +43,7 @@ arrête
 - 4. Octroi, renouvellement ou refus de l'autorisation d'exploiter une entreprise de sécurité ou d'engager un chef de succursale d'entreprise de sécurité : Fr. 200.- à Fr. 500.-
 - 5. Octroi, renouvellement ou refus de l'autorisation d'engager un agent de sécurité : Fr. 100.- à Fr. 300.-
 - 6. Octroi, renouvellement ou refus de l'autorisation d'exercer une activité de sécurité : Fr. 100.- à Fr. 300.-
-- 7. Reconnaissance d'autorisations délivrées par d'autres cantons en matière l'entreprises de sécurité, excepté les cantons disposant d'une législation équivalente au concordat du 18 octobre 1996 sur les entreprises de sécurité : Fr. 100.- à Fr. 300.-
+- 7. Reconnaissance d'autorisations délivrées par d'autres cantons en matière l'entreprises de sécurité, excepté les cantons disposant d'une législation équivalente au concordat du 18 octobre 1996 sur les entreprises de sécurité[^4] : Fr. 100.- à Fr. 300.-
 - 8. Octroi, renouvellement ou refus d'une autorisation temporaire d'engager un agent de sécurité ou d'exercer une activité de sécurité (par personne) : Fr. 100.- à Fr. 300.-
 - 9. Examens prévus par le concordat du 18 octobre 1996 sur les entreprises de sécurité :
   - a. une partie : Fr. 200.-
@@ -61,7 +61,7 @@ arrête
   - a. plan d'intervention (selon importance) : Fr. 1000.- à Fr. 3000.-
   - b. mise à jour d'un plan d'intervention : Fr. 500.- à Fr. 2000.-
   - c. décision de mise hors service d'un dispositif d'alarmes : Fr. 300.- à Fr. 500.-
-- 14e. Emolument pour décision administrative formelle de facturation de fausse alarme, tapage nocturne, violence conjugale ou domestique, troubles à l'ordre public etc. en vertu du règlement du 23 mars 1995 fixant les frais dus pour certaines interventions de la police cantonale : Fr. 150.-à Fr. 300.-
+- 14e. Emolument pour décision administrative formelle de facturation de fausse alarme, tapage nocturne, violence conjugale ou domestique, troubles à l'ordre public etc. en vertu du règlement du 23 mars 1995 fixant les frais dus pour certaines interventions de la police cantonale[^5] : Fr. 150.-à Fr. 300.-
 - 14f. Rapports techniques de l'identité judiciaire : Fr. 75.- à Fr. 2000.-
 - 14g. Cahiers photographiques de l'identité judiciaire : Fr. 45.- à Fr. 2000.-
 - 14h. Emolument pour l'établissement d'une autorisation de manifestation (selon l'importance) : Fr. 40.- à Fr. 2000.-
@@ -136,9 +136,9 @@ arrête
 - 39. Autorisation relative au maintien des biotopes : Fr. 200.-à Fr. 1400.-
 - 40. Contrôle de véhicules utilisés professionnellement pour le transport d'animaux vivants : Fr. 40.-
 
-# Chapitre II Département de la formation, de la jeunesse et de la culture[^2]
+# Chapitre II Département de la formation, de la jeunesse et de la culture[^6]
 
-###### Art. 2[^3]
+###### Art. 2[^7]
 
 <sup>1</sup> Le Département de la formation, de la jeunesse et de la culture perçoit les émoluments suivants :
 
@@ -158,7 +158,7 @@ arrête
   - e. ...
   - f. frais de chancellerie pour renseignements divers et fourniture de documents officiels (directives, listes, formules) : Fr. 20.- à Fr. 100.-
 - 7. Examen d'une demande d'équivalence de titre pour l'enseignement dans les écoles publiques : Fr. 200.-
-- 8. Mesures prises en application du mandat d'évaluation dans le cadre d'une procédure en divorce (art. 20, al. 3 LProMin et art. 22 RLProMin) : Fr. 500.- à Fr. 2000.-
+- 8. Mesures prises en application du mandat d'évaluation dans le cadre d'une procédure en divorce (art. 20, al. 3 LProMin[^8] et art. 22 RLProMin[^9]) : Fr. 500.- à Fr. 2000.-
 - 9. Mesures prises en application du mandat de curatelle de surveillance des relations personnelles (art. 22, al. 3 LProMin et art. 25 RLProMin) : Fr. 500.- à Fr. 2000.- 9bis. Autorisation d'accueillir un enfant en vue de son adoption, suivi de l'enfant, enquête art. 268a CC : Fr. 500.- à Fr. 2000.-
 - 10. Fixation de l'âge d'admission à une représentation cinématographique (avec visionnage du film) : Fr. 200.-
 - 11. Dérogation à l'âge d'admission à une représentation cinématographique dans le cadre scolaire, parascolaire ou éducatif, ou lors d'une manifestation, pour une avant-première ou pour la diffusion de films anciens (sur documentation) :
@@ -169,9 +169,9 @@ arrête
 - 12. Détermination de l'âge de location et de vente d'un vidéogramme ou d'un logiciel de loisirs : Fr. 50.-
 - 13. Décision sur opposition en matière de fixation de l'âge d'admission à une représentation cinématographique : Fr. 400.-
 
-# Chapitre III Département des institutions et de la sécurité[^4]
+# Chapitre III Département des institutions et de la sécurité[^10]
 
-###### Art. 3[^5]
+###### Art. 3[^11]
 
 <sup>1</sup> Le Département des institutions et de la sécurité perçoit les émoluments suivants :
 
@@ -191,7 +191,7 @@ arrête
   - 11. Règlement de succession ou d'affaires particulières à l'étranger : Fr. 35.- à Fr. 150.- plus 0,5 % du capital perçu par l'intermédiaire du département
   - 12. Autorisation d'acquérir des immeubles ou des droits réels immobiliers accordés à certaines personnes morales (art. 31, al. 1, LVCC) : Fr. 65.- à Fr. 1500.-
   - 13. Recherches de personnes disparues (en sus des déboursés) : Fr. 15.- à Fr. 65.-
-  - 14. Opérations de contrôle des habitants effectuées par la gendarmerie (art. 23 LCH)
+  - 14. Opérations de contrôle des habitants effectuées par la gendarmerie (art. 23 LCH[^12])
     - a enregistrement d'une déclaration d'arrivée ou de départ
       - Suisse : selon règlement communal
       - étranger : Fr. 6.-
@@ -209,7 +209,7 @@ arrête
   - 22. ...
   - 23. ...
   - 24. Presse
-    - a. attestation pour inscription d'un journal ou périodique (loi sur la presse) : Fr. 25.- à Fr. 65.-
+    - a. attestation pour inscription d'un journal ou périodique (loi sur la presse[^13]) : Fr. 25.- à Fr. 65.-
     - b. modification de l'inscription : Fr. 20.-
   - 25. ...
   - 26. ...
@@ -238,7 +238,7 @@ arrête
     - n. Autres mesures relevant du droit de la surveillance (selon le temps requis) : Fr. 100.- à Fr. 350.-/H
     - o. Frais liés à des demandes de renseignements, de liste de fondations ou de copies de pièces : Fr. 50.- à Fr. 500.-
   - 36. Formules officielles agréées en matière de droit du bail à loyer : Fr. 200.-
-  - 37. Examen préalable des dossiers comprenant des logements destinés à la reconnaissance d'utilité publique au sens de l'article 27 de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif (LPPPL) : Fr. 100.- à Fr. 500.-
+  - 37. Examen préalable des dossiers comprenant des logements destinés à la reconnaissance d'utilité publique au sens de l'article 27 de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif (LPPPL)[^14] : Fr. 100.- à Fr. 500.-
   - 38. Reconnaissance d'utilité publique des logements (art. 27 LPPPL) : Fr. 100.- à Fr. 500.-
   - 39. Décisions administratives liées au volet "préservation" de la LPPPL
     - a. Autorisation de travaux, ou de changement d'affectation en procédure simplifiée ou d'aliénation d'appartement loués (art. 5 LPPPL) : Fr. 70.- à Fr. 1800.-
@@ -246,88 +246,238 @@ arrête
 
 # Chapitre IV Département de la santé et de l'action sociale
 
-###### Art. 4[^6]
+###### Art. 4[^15]
 
-<sup>1</sup> Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
+<sup>1</sup> ...
 
-- 1. Autorisation de pratiquer les professions ci-après :
+- 1. ...
   - a.
-    - 1. médecin, médecin-dentiste, pharmacien : Fr. 565.-
-    - 2. médecin exerçant dans une région limitée du canton de Vaud : Fr. 240.-
-    - 3. médecin consultant uniquement : Fr. 240.-
-    - 4. médecin pratiquant des assistances opératoires uniquement : Fr. 160.-
-  - b. pharmacien assistant : Fr. 160.- / prolongation : Fr. 80.-
-  - c.
-    - 1. chiropraticien : Fr. 565.-
+    - 1. ...
     - 2. ...
-  - d. droguiste : Fr. 160.-
-  - e. opticien : Fr. 160.-
-  - f. infirmière et infirmier diplômés : Fr. 160.-
-  - g. sage-femme : Fr. 160.-
-  - h. physiothérapeute : Fr. 160.-
-  - i. podologue : Fr. 160.-
-  - j. psychothérapeute non médecin : Fr. 565.-
-  - k. ergothérapeute : Fr. 160.-
-  - l. logopédiste-orthophoniste : Fr. 160.-
-  - m. diététicien : Fr. 160.-
-  - n. ostéopathe (autorisation provisoire ou définitive) : Fr. 160.-
-  - o. thérapeute de la psychomotricité : Fr. 160.-
-  - p. hygiéniste dentaire : Fr. 160.-
-  - q. ambulancier : Fr. 160.-
-  - r. autorisation de diriger un établissement sanitaire : Fr. 565.-
-  - s. autorisation de diriger un service d'ambulances ou d'hélicoptères assurant la prise en charge des urgences préhospitalières et le transport des patients : Fr. 400.-
-- 2.
-  - a. autorisation pour un médecin, un médecin-dentiste, un chiropraticien, un psychothérapeute non médecin, un ostéopathe de s'adjoindre un assistant (pour les professionnels responsables d'un établissement reconnu d'intérêt public, le 50% de la taxe) : Fr. 160.- / prolongation Fr. 80.-
-  - b. autorisation pour un médecin, un médecin-dentiste de se faire remplacer : Fr. 50.-
-  - c. autorisation pour un pharmacien de se faire remplacer par un pharmacien assistant : Fr. 50.-
-  - d. autorisation pour un droguiste ou un pharmacien de se faire remplacer : Fr. 80.-
-- 2bis. Attestation délivrée aux professionnels de la santé ayant le droit d'exercer pendant 90 jours au plus par année civile : Fr. 100.-
-- 3. Autorisation d'exploitation
-  - a. établissement sanitaire (autorisation nominative pour une durée de 5 ans; lorsqu'il y a des lits Fr. 20.- par lit dans les limites suivantes) : Fr. 125.- à Fr. 2000.-
-  - b. établissements apparentés aux établissements sanitaires (autorisation nominative pour une durée de 5 ans ; lorsqu'il y a des lits, Fr. 20.- par lit dans les limites suivantes) : Fr. 125.- à Fr. 2000.-
+    - 3. ...
+    - 4. ...
+  - b. ...
   - c. ...
-  - d. nouvelle pharmacie (pour 5 ans) : Fr. 200.-
-  - e. pharmacie, renouvellement ou changement de pharmacien responsable (pour 5 ans) : Fr. 150.-
+    - 1. ...
+    - 2. ...
+  - d. ...
+  - e. ...
   - f. ...
   - g. ...
   - h. ...
-  - i. droguerie (pour 5 ans) : Fr. 150.-
-  - j. droguerie, renouvellement pour 5 ans ou changement de droguiste responsable : Fr. 150.-
-  - k. commerce d'optique (pour 5 ans) : Fr. 345.-
-  - l. commerce d'optique, renouvellement pour 5 ans ou changement d'opticien responsable : Fr. 160.-
-  - m. organisation de soins à domicile (pour 5 ans) : Fr. 125.- à Fr. 2000.-
-  - n. organisation d'ergothérapie (pour 5 ans) : Fr. 345.-
-  - o. home non médicalisé (autorisation nominative pour une durée de 5 ans) : Fr. 100.- par lit
-  - p. service d'ambulances ou d'hélicoptères assurant la prise en charge des urgences préhospitalières et le transport des patients (pour 5 ans) : Fr. 500.- à Fr. 1000.-
-- 4. Autorisations liées aux produits thérapeutiques
-  - a. préparation, détention, commerce de stupéfiants et/ou de précurseur (pour 5 ans) : Fr. 250.- à Fr. 1200.-
-  - b. autorisation de fabriquer des médicaments (pour 5 ans) : Fr. 200.- à Fr. 1000.- / renouvellement Fr. 50.-
-  - c. autorisation de mise sur le marché d'un médicament (pour 5 ans) : Fr. 100.-; / renouvellement : Fr. 50.-
-  - d. autorisation de commerces de moyens et appareils thérapeutiques et diagnostiques (pour 5 ans) : Fr. 200.- / renouvellement : Fr. 50.-
-  - e. autorisation de vente par correspondance de médicaments (pour 5 ans) : Fr. 200.- / renouvellement : Fr. 100.-
-  - f. inspection des fabriques de produits pharmaceutiques et/ou commerces de gros (par jour) : Fr. 625.- à Fr. 4400.-
-  - g. inspection de commerces de détail de produits thérapeutiques : Fr. 250.- à Fr. 1000.-
-- 5. Autorisation pour un médecin de dispenser des médicaments : Fr. 70.-
-- 6.
-  - a. authentification de signature d'une personne pratiquant une profession médicale : Fr. 20.-
-  - b. déclaration concernant l'autorisation de pratiquer une profession relevant de la loi sur la santé publique : Fr. 20.-
-  - c. déclaration concernant l'autorisation d'exploiter un établissement sanitaire : Fr. 20.-
-  - d. délivrance d'un "certificate of good standing" pour un médecin : Fr. 20.- à Fr. 50.-
-- 7. Autorisation d'exploiter une entreprise de pompes funèbres (pour 5 ans) : Fr. 565.- à Fr. 3900.-
-- 8. Autorisation d'exhumer : Fr. 160.-
-- 9. Autorisation de transférer un cadavre à l'étranger (délivrance du laissez-passer et perception de l'émolument par le préfet) : Fr. 40.-
-- 10. Déplacement du personnel (en relation avec le chiffre 9) 1 journée : Fr. 170.-, ½ journée : Fr. 100.-, ¼ journée : Fr. 60.-
-- 11. Autorisation de pratiquer la procréation médicalement assistée : Fr. 565.-
-- 12. Autre autorisation ou inspection prévue par la législation cantonale ou fédérale : Fr. 200.- à Fr. 1000.-
-- 13. Autorisation liée à la mise en place d'un dispositif sanitaire lors de manifestations : Fr. 0.- à Fr. 3000.-
+  - i. ...
+  - j. ...
+  - k. ...
+  - l. ...
+  - m. ...
+  - n. ...
+  - o. ...
+  - p. ...
+  - q. ...
+  - r. ...
+  - s. ...
+- 2. ...
+  - a. ...
+  - b. ...
+  - c. ...
+  - d. ...
+- 2bis. ...
+- 3. ...
+  - a. ...
+  - b. ...
+  - c. ...
+  - d. ...
+  - e. ...
+  - f. ...
+  - g. ...
+  - h. ...
+  - i. ...
+  - j. ...
+  - k. ...
+  - l. ...
+  - m. ...
+  - n. ...
+  - o. ...
+  - p. ...
+- 4. ...
+  - a. ...
+  - b. ...
+  - c. ...
+  - d. ...
+  - e. ...
+  - f. ...
+  - g. ...
+- 5. ...
+- 6. ...
+  - a. ...
+  - b. ...
+  - c. ...
+  - d. ...
+- 7. ...
+- 8. ...
+- 9. ...
+- 10. ...
+- 11. ...
+- 12. ...
+- 13. ...
 
-# Chapitre V Département de l'économie et du sport[^7]
+###### Art. 4a Autorisation de pratiquer les professions médicales universitaires au sens de la LPMéd[^16]
 
-###### Art. 5[^8]
+<sup>1</sup> Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
+
+- a. médecin Fr. 750.-
+  - 1. médecin-assistant hors UE/AELE Fr.100.-
+- b. médecin-dentiste Fr. 750.-
+- c. chiropraticien Fr. 750.-
+- d. pharmacien Fr. 750.-
+  - 1. pharmacien assistant Fr. 500.-
+
+###### Art.4b Autorisation de pratiquer les professions de la santé au sens de la LPSan[^17]
+
+<sup>1</sup> Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
+
+- a. diététicien Fr. 500.-
+- b. ergothérapeute Fr. 500.-
+- c. infirmier Fr. 500.-
+- d. optométriste Fr. 500.-
+- e. ostéopathe Fr. 500.-
+- f. physiothérapeute Fr. 500.-
+- g. sage-femme Fr. 500.-
+
+###### Art.4c Autorisation de pratiquer la profession de la santé au sens de la LPsy[^18]
+
+<sup>1</sup> Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
+
+- a. psychologue psychothérapeute Fr. 600.-
+
+###### Art.4d Autorisation de pratiquer les professions de la santé au sens de la LSP[^19]
+
+<sup>1</sup> Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
+
+- a. ambulancier Fr. 500.-
+- b. assistant en soins et santé communautaire Fr. 500.-
+- c. droguiste Fr. 500.-
+- d. hygiéniste dentaire Fr. 500.-
+- e. infirmier praticien spécialisé Fr. 500.-
+- f. infirmier assistant Fr. 500.-
+- g. logopédiste-orthophoniste Fr. 500.-
+- h. masseur médical Fr. 500.-
+- i. opticien Fr. 500.-
+- j. orthoptiste Fr. 500.-
+- k. podologue Fr. 500.-
+- l. technicien en analyses biomédicales Fr. 500.-
+- m. technicien en radiologie médicale Fr. 500.-
+- n. technicien de salle d'opération Fr. 500.-
+- o. thanatopracteur Fr. 600.-
+  - 1. thanatopracteur à titre provisoire Fr. 300.-
+- p. thérapeute de la psychomotricité Fr. 500.-
+
+###### Art.4e Autres autorisations[^20]
+
+<sup>1</sup> Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
+
+- a. attestation délivrée aux professions médicales universitaires ayant le droit d'exercer pendant 90 jours au plus par année civile de Fr. 700.- à Fr. 900.-
+- b. attestation délivrée aux professions de la santé au sens de LPSan, LPsy et LSP[^21] ayant le droit d'exercer pendant 90 jours au plus par année civile de Fr. 500.- à Fr. 600.-
+- c. autorisation pour un professionnel de la santé de s'adjoindre un assistant Fr. 200.-
+- d. autorisation pour un professionnel de la santé de se faire remplacer Fr. 100.-
+- e. autorisation de pratiquer la procréation médicalement assistée de Fr. 700.- à Fr. 900.-
+- f. prolongation ou renouvellement de l'autorisation de pratiquer pour des professionnels de la santé désireux de poursuivre leur activité professionnelle au-delà de 70 ans Fr. 200.-
+
+###### Art.4f Registre des autorisations[^22]
+
+<sup>1</sup> Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
+
+- a. Mise à jour du registre des intérêts de Fr. 150.- à Fr. 300.-
+
+###### Art.4g Autorisation pour les hôpitaux et cliniques de soins aigus (somatiques et psychiatriques), les centres de traitement et de réadaptation, les établissements médicaux de soins ambulatoires, les centres de procréation médicalement assistée, les maisons de naissance, les établissements médicaux-sociaux et les établissements apparentés, notamment les instituts de radiologie, les laboratoires d'analyses médicales et autres institutions où sont dispensées des prestations médicales sans effet thérapeutique direct) ainsi que les établissements psycho-sociaux médicalisés[^23]
+
+<sup>1</sup> Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
+
+- a. autorisation d'exploiter (autorisation pour une durée de 5 ans)
+  - 1. toute structure confondue et structure disposant jusqu'à 99 lits Fr. 2'000.-
+  - 2. structure disposant 100 lits et plus Fr. 3'000.-
+- b. modification de l'autorisation d'exploiter Fr. 1'000.-
+- c. renouvellement de l'autorisation d'exploiter sans visite de contrôle Fr. 1'000.-
+- d. renouvellement de l'autorisation d'exploiter avec visite de contrôle Fr. 1'500.-
+- e. supplément de visite de contrôle Fr. 250.-/h
+- f. autorisation de diriger pour le responsable de l'exploitation Fr. 600.-
+- g. autorisation de facturer à charge de l'assurance obligatoire de soins
+  - 1. 1<sup>er</sup> examen Fr. 300.-
+  - 2. lors de l'octroi définitif Fr. 450.-
+
+###### Art.4h Autorisation pour les pharmacies, les drogueries, les commerces d'optique, les organisations de soins à domicile, les organisations d'ergothérapie, de physiothérapie et de diététique, les homes non médicalisés, les services d'ambulances ou d'hélicoptères assurant la prise en charge des urgences préhospitalières et le transport de patients, les entreprises de pompes funèbres[^24]
+
+<sup>1</sup> Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
+
+- a. autorisation d'exploiter (autorisation pour une durée de 5 ans) Fr. 1'000.-
+- b. modification de l'autorisation d'exploiter Fr. 300.-
+- c. renouvellement de l'autorisation d'exploiter sans visite de contrôle Fr. 500.-
+- d. renouvellement de l'autorisation d'exploiter avec visite de contrôle Fr. 750.-
+- e. supplément de visite de contrôle Fr. 250.-/h
+- f. autorisation spécifique pour les services d'ambulances ou d'hélicoptères assurant la prise en charge des urgences préhospitalières
+  - 1. autorisation de diriger pour le responsable de l'établissement Fr. 600.-
+- g. autorisations spécifiques pour les entreprises de pompes funèbres
+  - 1. autorisation d'exhumer Fr. 500.-
+  - 2. déplacement de personnel en relation avec 7.1. Fr. 250.-/h
+
+###### Art.4i Autorisations liées aux produits thérapeutiques[^25]
+
+<sup>1</sup> Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
+
+- a. acquisition, stockage et utilisation de stupéfiants et/ou de précurseur (pour 5 ans) Fr. 500.-
+  - 1. renouvellement Fr. 150.-
+  - 2. modification Fr. 150.-
+- b. autorisation de fabrication (pour 5 ans) de Fr. 250.- à Fr. 1'000.-
+  - 1. renouvellement Fr. 100.-
+  - 2. modification Fr. 100.-
+- c. autorisation de mise sur le marché d'un médication de spécialités de comptoir (pour 5 ans) de Fr. 100.- à Fr. 250.-
+  - 1. renouvellement de Fr. 50.- à Fr. 100.-
+  - 2. modification Fr. 100.-
+- d. autorisation de commerces de moyens et appareils thérapeutiques et diagnostics (pour 5 ans) Fr. 500.-
+  - 1. renouvellement Fr. 150.-
+  - 2. modification Fr. 150.-
+- e. autorisation de vente par correspondance de médicaments (pour 5 ans) Fr. 500.-
+  - 1. renouvellement Fr. 150.-
+  - 2. modification Fr. 150.-
+- f. inspection de tout lieu de pratique Fr. 250.-/h
+- g. autorisation pour un médecin de dispenser des médicaments Fr. 500.-
+
+###### Art.4j Autorisation liée au dispositif sanitaire lors de manifestations[^26]
+
+<sup>1</sup> Le Département de la santé et de l'action sociale perçoit des émoluments allant de Fr. 100.- à Fr. 3'000.-.
+
+###### Art.4k Autres autorisations ou inspections prévues par la législation cantonale ou fédérale[^27]
+
+<sup>1</sup> Le Département de la santé et de l'action sociale perçoit des émoluments allant jusqu'à Fr. 3'000.-.
+
+###### Art.4l Autres émoluments[^28]
+
+<sup>1</sup> Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
+
+- a. authentification de signature Fr. 100.-
+- b. déclaration concernant une autorisation de pratiquer, d'exploiter et/ou de diriger Fr. 100.-
+- c. délivrance d'une attestation de bonne conduite Fr. 100.-
+- d. attestations, duplicatas et déclarations divers Fr. 100.-
+- e. frais supplémentaires d'instruction liés à une demande incomplète Fr. 100.-
+- f. frais d'investigation Fr. 250.-
+- g. dépôt de dossiers de patients auprès du médecin cantonal
+  - 1. dossiers en ordre Fr. 1500.-
+  - 2. dossiers en désordre ou en vrac Fr. 5'000.-
+  - 3. envoi des dossiers en courrier recommandé selon tarif postal
+- h. inspection de tout lieu de pratique (par inspecteur) Fr. 250.-/h
+- i. audit administratif de Fr. 1'000.- à Fr. 10'000.-
+- j. validation de plans Fr. 250.-/h
+- k. validation de règlement de cimetière Fr. 250.-/h
+- l. exhumation Fr. 200.-
+- m. laisser-passer mortuaire Fr. 40.-
+
+# Chapitre V Département de l'économie et du sport[^29]
+
+###### Art. 5[^30]
 
 <sup>1</sup> Le Département de l'économie perçoit les émoluments suivants :
 
-- 1. Patentes, permis et autres autorisations prévus par la loi sur les auberges et les débits de boissons : Fr. 40.- à Fr. 1900.-
+- 1. Patentes, permis et autres autorisations prévus par la loi sur les auberges et les débits de boissons[^31] : Fr. 40.- à Fr. 1900.-
 - 2. Patentes et autorisations de prêteurs sur gages et de marchands d'occasions, de maîtres de ski : Fr. 40.- à Fr. 250.-
 - 3. Autorisation de loterie et tombola : Fr. 25.- à Fr. 500.-
 - 4. Approbation des plans de construction, de transformation ou d'agrandissement des entreprises : Fr. 50.- à Fr. 1700.-
@@ -381,7 +531,7 @@ arrête
 - 39.
   - a. Autorisation d'expériences sur animaux vivants (durée maximum 3 ans) : Fr. 150.- à Fr. 500.-
   - b. Autorisation exceptionnelle (en cours d'autorisation selon lettre a) : Fr. 50.- à Fr. 100.-
-- 40. Décision sur recours jugé téméraire au sens de l'article 103, alinéa 4, de la loi fédérale sur l'assurance-chômage du 25 juin 1982 : Fr. 100.-
+- 40. Décision sur recours jugé téméraire au sens de l'article 103, alinéa 4, de la loi fédérale sur l'assurance-chômage du 25 juin 1982[^32] : Fr. 100.-
 - 41. Requête fondée sur la loi concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (LDTR), lorsque le Département de l'économie est seul à se prononcer
   - a. autorisation : Fr. 120.- à Fr. 1800.-
   - b. dispense d'autorisation : (art. 1, al. 2, du règlement d'application de la LDTR) : Fr. 25.- à Fr. 120.-
@@ -391,7 +541,7 @@ arrête
 
 # Chapitre VI Département des infrastructures
 
-###### Art. 6[^9]
+###### Art. 6[^33]
 
 <sup>1</sup> Le Département des infrastructures perçoit les émoluments suivants :
 
@@ -435,9 +585,9 @@ arrête
 - 20. Mise à l'enquête publique des projets sur routes cantonales, hors traversée de localité, pour des bénéficiaires privés : Fr. 500.- à Fr. 20'000.- (selon le temps consacré et la complexité du dossier)
 - 21. Procédure d'exécution par substitution de l'établissement du plan d'immatriculation aux frais du propriétaire : Fr. 250.- à Fr. 2000.-
 
-# Chapitre VII Département des finances et des relations extérieures[^10]
+# Chapitre VII Département des finances et des relations extérieures[^34]
 
-###### Art. 7[^11]
+###### Art. 7[^35]
 
 <sup>1</sup> Le Département des finances perçoit les émoluments suivants :
 
@@ -446,7 +596,7 @@ arrête
 - 2bis. Sommation de déposer la déclaration d'impôt des personnes physiques : Fr. 50.-
 - 3. Décisions préjudicielles, accords préalables : Fr. 100.- à Fr. 10'000.-
 - 4. Attestations fournies à la demande des contribuables et des mandataires : Fr. 100.-
-- 5. Frais occasionnés par le contrôle des comptes effectués par l'autorité fiscale au sens de l'article 253 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI) : Fr. 250.- à Fr. 5000.-
+- 5. Frais occasionnés par le contrôle des comptes effectués par l'autorité fiscale au sens de l'article 253 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[^36] : Fr. 250.- à Fr. 5000.-
 - 6. Autres études faites pour les contribuables ou les mandataires et conseils : Fr. 200.- par heure
 - 7. Décision sur recours en matière de Registre foncier : Fr. 90.- à Fr. 900.-
 - 8. ...
@@ -467,7 +617,7 @@ arrête
 
 # Chapitre IX Dispositions communes à tous les départements
 
-###### Art. 10[^12]
+###### Art. 10[^37]
 
 <sup>1</sup> Examen de toute demande d'autorisation spéciale ou de préavis en relation avec la construction, la démolition, la reconstruction, l'agrandissement, la transformation ou le changement de destination d'un bâtiment, d'un terrain, d'une installation ou d'un équipement : Fr. 120.- à Fr.10'000.- (selon le temps consacré et la complexité du dossier).
 
@@ -485,11 +635,11 @@ arrête
 
 <sup>2</sup> Sont en outre réservés les différents émoluments prévus dans les lois et arrêtés spéciaux.
 
-###### Art. 11a[^13]
+###### Art. 11a[^38]
 
 <sup>1</sup> Décisions de suspension de travaux, de remise en état et toutes autres décisions, prestations, expertises liées à une construction illicite hors de la zone à bâtir ainsi que les frais de gestion du dossier : Fr. 500.- à Fr. 10'000.-. Ces émoluments sont perçus par le Département des institutions et des relations extérieures.
 
-###### Art. 11b[^14]
+###### Art. 11b[^39]
 
 <sup>1</sup> Examen des plans d'aménagement du territoire et autres documents de référence d'aménagement du territoire, y compris frais de gestion du dossier : Fr. 250.- à Fr. 5000.-. Ces émoluments sont perçus par le Département des institutions et des relations extérieures.
 
@@ -505,7 +655,7 @@ arrête
 
 <sup>1</sup> Les départements peuvent exiger le dépôt préalable, par les intéressés, d'une somme équivalente aux émoluments, frais spéciaux et débours, qui peuvent être perçus en application du présent règlement.
 
-###### Art. 15[^15]
+###### Art. 15[^40]
 
 <sup>1</sup> Pour chaque perception faite en application du présent règlement, il sera apposé l'estampille sur les documents soumis à l'émolument ou il sera délivré une quittance dont le double restera attaché à la souche pour le contrôle.
 
@@ -525,37 +675,49 @@ arrête
 
 <sup>1</sup> Les départements sont chargés de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2001.
 
-[^1]: Historique: Modif. 5 du 11.02.2004 (Modification Al. 1 ch.29; entrée en vigueur au 01.03.2004; Abrogation Al. 1 ch.30 a; entrée en vigueur au 01.03.2004) / Modif. 8 du 07.07.2004 (Modification Al. 1 ch.4-14e; entrée en vigueur au 01.07.2004) / Modif. 13 du 31.08.2005 (Introduction Al. 1 ch.1a; entrée en vigueur au 01.09.2005) / Modif. 16 du 23.11.2005 (Introduction Al. 1 ch.14f,14g; entrée en vigueur au 01.01.2006; Abrogation Al. 1 ch.23; entrée en vigueur au 01.01.2006; Modification Al. 1 ch.24; entrée en vigueur au 01.01.2006) / Modif. 24 du 13.12.2006 (Introduction Al. 1 ch.14g; entrée en vigueur au 01.01.2007) / Modif. 31 du 18.09.2013 (Abrogation Al. 1 ch.1a; entrée en vigueur au 01.10.2013) / Modif. 47 du 26.11.2025 (Modification Al. 1, 1; entrée en vigueur au 01.01.2026; Introduction Al. 1, 1, Tiret 1-2; entrée en vigueur au 01.01.2026)
-[^2]: Historique: Modif. 34 du 20.01.2016 (Modification ; entrée en vigueur au 01.01.2016)
-[^3]: Historique: Modif. 6 du 03.03.2004 (Introduction Al. 1 ch.7; entrée en vigueur au 15.03.2004) / Modif. 9 du 02.02.2005 (Modification Al. 1 ch. 6d; entrée en vigueur au 01.02.2005; Introduction Al. 1 ch. 8-9; entrée en vigueur au 01.02.2005) / Modif. 18 du 07.12.2005 (Modification Al. 1 ch.7; entrée en vigueur au 01.01.2006) / Modif. 23 du 29.11.2006 (Introduction Al. 1 ch.10-13; entrée en vigueur au 01.12.2006) / Modif. 27 du 24.03.2010 (Modification Al. 1 ch.5-6; entrée en vigueur au 01.05.2010; Introduction Al. 1 ch.9bis; entrée en vigueur au 01.05.2010) / Modif. 34 du 20.01.2016 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 36 du 05.04.2017 (Modification Al. 1 ch.8, ch.9, ch.9bis; entrée en vigueur au 01.05.2017)
-[^4]: Historique: Modif. 32 du 26.03.2014 (Modification ; entrée en vigueur au 01.04.2014)
-[^5]: Historique: Modif. 1 du 04.03.2002 (Abrogation Al. 1 B ch.15-18; entrée en vigueur au 04.03.2002) / Modif. 2 du 16.12.2002 (Abrogation Al. 1 B ch.20-23; entrée en vigueur au 01.01.2003) / Modif. 10 du 06.04.2005 (Modification Al. 1 B ch.25-28; entrée en vigueur au 01.05.2005; Introduction Al. 1 B ch. 29-33; entrée en vigueur au 01.05.2005) / Modif. 20 du 21.12.2005 (Introduction Al. 1 ch.34; entrée en vigueur au 01.02.2006) / Modif. 26 du 05.11.2008 (Introduction Al. 1 ch.35; entrée en vigueur au 01.01.2009) / Modif. 32 du 26.03.2014 (Introduction Al. 1 ch.36; entrée en vigueur au 01.04.2014) / Modif. 37 du 21.03.2018 (Abrogation Al. 1 ch.25-ch.33; entrée en vigueur au 01.01.2018) / Modif. 38 du 03.10.2018 (Modification Al. 1; entrée en vigueur au 01.11.2018) / Modif. 39 du 13.03.2019 (Modification Al. 1, b, 19, a; entrée en vigueur au 01.04.2019; Abrogation Al. 1, b, 19, b; entrée en vigueur au 01.04.2019) / Modif. 42 du 15.06.2022 (Abrogation Al. 1, b, 10,4,5,6,7,8,9; entrée en vigueur au 01.07.2022) / Modif. 45 du 19.03.2025 (Modification Al. 1; entrée en vigueur au 19.03.2025; Modification Al. 1, b, 36; entrée en vigueur au 19.03.2025; Introduction Al. 1, b, 36, a-c; entrée en vigueur au 19.03.2025; Modification Al. 1, b, 38; entrée en vigueur au 19.03.2025)
-[^6]: Historique: Modif. 19 du 07.12.2005 (Modification Al. 1; entrée en vigueur au 01.01.2006) / Modif. 22 du 04.10.2006 (Modification Al. 1 ch.3 o; entrée en vigueur au 01.11.2006) / Modif. 29 du 26.01.2011 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 40 du 01.07.2020 (Abrogation Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 4a; entrée en vigueur au 01.01.2021; Introduction Art.4b; entrée en vigueur au 01.01.2021; Introduction Art.4c; entrée en vigueur au 01.01.2021; Introduction Art.4d; entrée en vigueur au 01.01.2021; Introduction Art.4e; entrée en vigueur au 01.01.2021; Introduction Art.4f; entrée en vigueur au 01.01.2021; Introduction Art.4g; entrée en vigueur au 01.01.2021; Introduction Art.4h; entrée en vigueur au 01.01.2021; Introduction Art.4i; entrée en vigueur au 01.01.2021; Introduction Art.4j; entrée en vigueur au 01.01.2021; Introduction Art.4k; entrée en vigueur au 01.01.2021; Introduction Art.4l; entrée en vigueur au 01.01.2021)
-[^7]: Historique: Modif. 33 du 29.10.2014 (Modification ; entrée en vigueur au 01.11.2014)
-[^8]: Historique: Modif. 4 du 10.09.2003 (Modification Al. 1 ch.25,27-39; entrée en vigueur au 01.11.2003) / Modif. 14 du 28.09.2005 (Modification Al. 1 ch.11-23,2; entrée en vigueur au 01.11.2005; Introduction Al. 1 ch.23a-23b; entrée en vigueur au 01.11.2005) / Modif. 21 du 05.07.2006 (Modification Al. 1 ch.5-7,ch.9; entrée en vigueur au 01.07.2006; Abrogation Al. 1 ch.8; entrée en vigueur au 01.07.2006) / Modif. 33 du 29.10.2014 (Modification Al. 1 ch.13-14; entrée en vigueur au 01.11.2014) / Modif. 41 du 18.05.2022 (Modification Al. 1; entrée en vigueur au 01.08.2022; Modification Al. 1, 27; entrée en vigueur au 01.08.2022; Abrogation Al. 1, 31; entrée en vigueur au 01.08.2022; Modification Al. 1, 39; entrée en vigueur au 01.08.2022; Introduction Al. 1, 39, 1-4; entrée en vigueur au 01.08.2022) / Modif. 45 du 19.03.2025 (Introduction Art. 3, Al. 1, b, 36, a-c; entrée en vigueur au 19.03.2025; Abrogation Al. 1, 41-42; entrée en vigueur au 19.03.2025)
-[^9]: Historique: Modif. 12 du 10.08.2005 (Modification Al. 1 ch.14; entrée en vigueur au 01.09.2005) / Modif. 17 du 30.11.2005 (Modification Al. 1 ch.1,2,8,9,10; entrée en vigueur au 01.01.2006; Introduction Al. 1 ch.19,20; entrée en vigueur au 01.01.2006) / Modif. 20 du 21.12.2005 (Modification Al. 1 ch.18; entrée en vigueur au 01.02.2006) / Modif. 28 du 16.06.2010 (Abrogation Al. 1 ch.18; entrée en vigueur au 25.06.2010) / Modif. 30 du 16.03.2011 (Introduction Al. 1 ch.21; entrée en vigueur au 01.04.2011)
-[^10]: Historique: Modif. 35 du 18.05.2016 (Modification ; entrée en vigueur au 01.01.2017)
-[^11]: Historique: Modif. 3 du 05.02.2003 (Modification Art. 7; entrée en vigueur au 01.03.2003) / Modif. 7 du 23.06.2004 (Introduction Al. 1 ch.8; entrée en vigueur au 01.07.2004) / Modif. 11 du 22.06.2005 (Modification Al. 1 ch.8; entrée en vigueur au 01.07.2005) / Modif. 25 du 20.12.2006 (Modification Al. 1 a-h; entrée en vigueur au 01.03.2007; Introduction Al. 1 i; entrée en vigueur au 01.03.2007) / Modif. 26 du 05.11.2008 (Abrogation Al. 1 ch.8; entrée en vigueur au 01.01.2009) / Modif. 35 du 18.05.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
-[^12]: Historique: Modif. 15 du 09.11.2005 (Modification Al. 1, 4; entrée en vigueur au 01.12.2005; Abrogation Al. 2, 3; entrée en vigueur au 01.12.2005)
-[^13]: Historique: Modif. 20 du 21.12.2005 (Introduction Art. 11a; entrée en vigueur au 01.02.2006)
-[^14]: Historique: Modif. 20 du 21.12.2005 (Introduction Art. 11b; entrée en vigueur au 01.02.2006)
-[^15]: Historique: Modif. 35 du 18.05.2016 (Introduction Al. 3; entrée en vigueur au 01.01.2017)
-[^16]: L’art. 103 de la loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0) a été abrogé par la loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
-[^17]: Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
-[^18]: Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
-[^19]: Règlement du 22.10.1997 fixant la procédure de recours devant les autorités administratives inférieures ( BLV 172.53.1). Abrogé par arrêté du 24.03.2010 épurant la législation vaudoise à fin 2009
-[^20]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^21]: Loi du 14.12.1937 sur la presse (BLV 449.11)
-[^22]: Règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection des mineurs ( BLV 850.41.1)
-[^23]: Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
-[^24]: Loi du 11.12.1989 concernant l'aliénation d'appartements loués (BLV 840.13)
-[^25]: Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (RS 837.0)
-[^26]: Règlement du 06.05.1988 appliquant la loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation ainsi que l'utilisation de logements à d'autres fins que l'habitation (BLV 840.15.1)
-[^27]: Concordat du 18.10.1996 sur les entreprises de sécurité (BLV 935.91)
-[^28]: Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (BLV 840.15)
-[^29]: Règlement du 23.03.1995 fixant les frais dus pour certaines interventions de la police cantonale (BLV 133.12.1)
-[^30]: Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
-[^31]: Voir l'organigramme de l'Etat de Vaud
-[^32]: Loi du 18.12.1934 chargeant le Conseil d’Etat de fixer, par voie d’arrêtés, les émoluments à percevoir pour les actes ou décisions émanant du Conseil d’Etat ou de ses départements (BLV 172.55)
-[^33]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-[^34]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
+[^1]: Loi du 18.12.1934 chargeant le Conseil d’Etat de fixer, par voie d’arrêtés, les émoluments à percevoir pour les actes ou décisions émanant du Conseil d’Etat ou de ses départements (BLV 172.55)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 5 du 11.02.2004 (Modification Al. 1 ch.29; entrée en vigueur au 01.03.2004; Abrogation Al. 1 ch.30 a; entrée en vigueur au 01.03.2004) / Modif. 8 du 07.07.2004 (Modification Al. 1 ch.4-14e; entrée en vigueur au 01.07.2004) / Modif. 13 du 31.08.2005 (Introduction Al. 1 ch.1a; entrée en vigueur au 01.09.2005) / Modif. 16 du 23.11.2005 (Introduction Al. 1 ch.14f,14g; entrée en vigueur au 01.01.2006; Abrogation Al. 1 ch.23; entrée en vigueur au 01.01.2006; Modification Al. 1 ch.24; entrée en vigueur au 01.01.2006) / Modif. 24 du 13.12.2006 (Introduction Al. 1 ch.14g; entrée en vigueur au 01.01.2007) / Modif. 31 du 18.09.2013 (Abrogation Al. 1 ch.1a; entrée en vigueur au 01.10.2013) / Modif. 47 du 26.11.2025 (Modification Al. 1, 1; entrée en vigueur au 01.01.2026; Introduction Al. 1, 1, Tiret 1-2; entrée en vigueur au 01.01.2026)
+[^4]: Concordat du 18.10.1996 sur les entreprises de sécurité (BLV 935.91)
+[^5]: Règlement du 23.03.1995 fixant les frais dus pour certaines interventions de la police cantonale (BLV 133.12.1)
+[^6]: Historique: Modif. 34 du 20.01.2016 (Modification ; entrée en vigueur au 01.01.2016)
+[^7]: Historique: Modif. 6 du 03.03.2004 (Introduction Al. 1 ch.7; entrée en vigueur au 15.03.2004) / Modif. 9 du 02.02.2005 (Modification Al. 1 ch. 6d; entrée en vigueur au 01.02.2005; Introduction Al. 1 ch. 8-9; entrée en vigueur au 01.02.2005) / Modif. 18 du 07.12.2005 (Modification Al. 1 ch.7; entrée en vigueur au 01.01.2006) / Modif. 23 du 29.11.2006 (Introduction Al. 1 ch.10-13; entrée en vigueur au 01.12.2006) / Modif. 27 du 24.03.2010 (Modification Al. 1 ch.5-6; entrée en vigueur au 01.05.2010; Introduction Al. 1 ch.9bis; entrée en vigueur au 01.05.2010) / Modif. 34 du 20.01.2016 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 36 du 05.04.2017 (Modification Al. 1 ch.8, ch.9, ch.9bis; entrée en vigueur au 01.05.2017)
+[^8]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
+[^9]: Règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection des mineurs ( BLV 850.41.1)
+[^10]: Historique: Modif. 32 du 26.03.2014 (Modification ; entrée en vigueur au 01.04.2014)
+[^11]: Historique: Modif. 1 du 04.03.2002 (Abrogation Al. 1 B ch.15-18; entrée en vigueur au 04.03.2002) / Modif. 2 du 16.12.2002 (Abrogation Al. 1 B ch.20-23; entrée en vigueur au 01.01.2003) / Modif. 10 du 06.04.2005 (Modification Al. 1 B ch.25-28; entrée en vigueur au 01.05.2005; Introduction Al. 1 B ch. 29-33; entrée en vigueur au 01.05.2005) / Modif. 20 du 21.12.2005 (Introduction Al. 1 ch.34; entrée en vigueur au 01.02.2006) / Modif. 26 du 05.11.2008 (Introduction Al. 1 ch.35; entrée en vigueur au 01.01.2009) / Modif. 32 du 26.03.2014 (Introduction Al. 1 ch.36; entrée en vigueur au 01.04.2014) / Modif. 37 du 21.03.2018 (Abrogation Al. 1 ch.25-ch.33; entrée en vigueur au 01.01.2018) / Modif. 38 du 03.10.2018 (Modification Al. 1; entrée en vigueur au 01.11.2018) / Modif. 39 du 13.03.2019 (Modification Al. 1, b, 19, a; entrée en vigueur au 01.04.2019; Abrogation Al. 1, b, 19, b; entrée en vigueur au 01.04.2019) / Modif. 42 du 15.06.2022 (Abrogation Al. 1, b, 10,4,5,6,7,8,9; entrée en vigueur au 01.07.2022) / Modif. 45 du 19.03.2025 (Modification Al. 1; entrée en vigueur au 19.03.2025; Modification Al. 1, b, 36; entrée en vigueur au 19.03.2025; Introduction Al. 1, b, 36, a-c; entrée en vigueur au 19.03.2025; Modification Al. 1, b, 38; entrée en vigueur au 19.03.2025)
+[^12]: Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
+[^13]: Loi du 14.12.1937 sur la presse (BLV 449.11)
+[^14]: Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
+[^15]: Historique: Modif. 19 du 07.12.2005 (Modification Al. 1; entrée en vigueur au 01.01.2006) / Modif. 22 du 04.10.2006 (Modification Al. 1 ch.3 o; entrée en vigueur au 01.11.2006) / Modif. 29 du 26.01.2011 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 40 du 01.07.2020 (Abrogation Al. 1; entrée en vigueur au 01.01.2021)
+[^16]: Historique: Modif. 40 du 01.07.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 4a; entrée en vigueur au 01.01.2021)
+[^17]: Historique: Modif. 40 du 01.07.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art.4b; entrée en vigueur au 01.01.2021)
+[^18]: Historique: Modif. 40 du 01.07.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art.4c; entrée en vigueur au 01.01.2021)
+[^19]: Historique: Modif. 40 du 01.07.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art.4d; entrée en vigueur au 01.01.2021)
+[^20]: Historique: Modif. 40 du 01.07.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art.4e; entrée en vigueur au 01.01.2021) / Modif. 43 du 06.07.2022 (Introduction Al. 1, g-h; entrée en vigueur au 01.05.2022) / Modif. 44 du 21.09.2022 (Modification Al. 1, g; entrée en vigueur au 02.05.2022; Abrogation Al. 1, g, 1-2; entrée en vigueur au 02.05.2022) / Modif. 46 du 02.07.2025 (Modification Al. 1, g; entrée en vigueur au 02.07.2025)
+[^21]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^22]: Historique: Modif. 40 du 01.07.2020 (Introduction Art.4f; entrée en vigueur au 01.01.2021)
+[^23]: Historique: Modif. 40 du 01.07.2020 (Introduction Art.4g; entrée en vigueur au 01.01.2021) / Modif. 43 du 06.07.2022 (Introduction Art.4e, Al. 1, g-h; entrée en vigueur au 01.05.2022; Modification tArt; entrée en vigueur au 01.05.2022; Modification Al. 1, g; entrée en vigueur au 01.05.2022; Abrogation Al. 1, g, 1-2; entrée en vigueur au 01.05.2022)
+[^24]: Historique: Modif. 40 du 01.07.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art.4h; entrée en vigueur au 01.01.2021) / Modif. 43 du 06.07.2022 (Introduction Art.4e, Al. 1, g-h; entrée en vigueur au 01.05.2022; Modification Al. 1, g, 2; entrée en vigueur au 01.05.2022)
+[^25]: Historique: Modif. 40 du 01.07.2020 (Introduction Art.4i; entrée en vigueur au 01.01.2021)
+[^26]: Historique: Modif. 40 du 01.07.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art.4j; entrée en vigueur au 01.01.2021)
+[^27]: Historique: Modif. 40 du 01.07.2020 (Introduction Art.4k; entrée en vigueur au 01.01.2021)
+[^28]: Historique: Modif. 40 du 01.07.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art.4l; entrée en vigueur au 01.01.2021)
+[^29]: Historique: Modif. 33 du 29.10.2014 (Modification ; entrée en vigueur au 01.11.2014)
+[^30]: Historique: Modif. 4 du 10.09.2003 (Modification Al. 1 ch.25,27-39; entrée en vigueur au 01.11.2003) / Modif. 14 du 28.09.2005 (Modification Al. 1 ch.11-23,2; entrée en vigueur au 01.11.2005; Introduction Al. 1 ch.23a-23b; entrée en vigueur au 01.11.2005) / Modif. 21 du 05.07.2006 (Modification Al. 1 ch.5-7,ch.9; entrée en vigueur au 01.07.2006; Abrogation Al. 1 ch.8; entrée en vigueur au 01.07.2006) / Modif. 33 du 29.10.2014 (Modification Al. 1 ch.13-14; entrée en vigueur au 01.11.2014) / Modif. 41 du 18.05.2022 (Modification Al. 1; entrée en vigueur au 01.08.2022; Modification Al. 1, 27; entrée en vigueur au 01.08.2022; Abrogation Al. 1, 31; entrée en vigueur au 01.08.2022; Modification Al. 1, 39; entrée en vigueur au 01.08.2022; Introduction Al. 1, 39, 1-4; entrée en vigueur au 01.08.2022) / Modif. 45 du 19.03.2025 (Introduction Art. 3, Al. 1, b, 36, a-c; entrée en vigueur au 19.03.2025; Abrogation Al. 1, 41-42; entrée en vigueur au 19.03.2025)
+[^31]: Loi du 26.03.2002 sur les auberges et les débits de boissons ( BLV 935.31)
+[^32]: Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (RS 837.0)
+[^33]: Historique: Modif. 12 du 10.08.2005 (Modification Al. 1 ch.14; entrée en vigueur au 01.09.2005) / Modif. 17 du 30.11.2005 (Modification Al. 1 ch.1,2,8,9,10; entrée en vigueur au 01.01.2006; Introduction Al. 1 ch.19,20; entrée en vigueur au 01.01.2006) / Modif. 20 du 21.12.2005 (Modification Al. 1 ch.18; entrée en vigueur au 01.02.2006) / Modif. 28 du 16.06.2010 (Abrogation Al. 1 ch.18; entrée en vigueur au 25.06.2010) / Modif. 30 du 16.03.2011 (Introduction Al. 1 ch.21; entrée en vigueur au 01.04.2011)
+[^34]: Historique: Modif. 35 du 18.05.2016 (Modification ; entrée en vigueur au 01.01.2017)
+[^35]: Historique: Modif. 3 du 05.02.2003 (Modification Art. 7; entrée en vigueur au 01.03.2003) / Modif. 7 du 23.06.2004 (Introduction Al. 1 ch.8; entrée en vigueur au 01.07.2004) / Modif. 11 du 22.06.2005 (Modification Al. 1 ch.8; entrée en vigueur au 01.07.2005) / Modif. 25 du 20.12.2006 (Modification Al. 1 a-h; entrée en vigueur au 01.03.2007; Introduction Al. 1 i; entrée en vigueur au 01.03.2007) / Modif. 26 du 05.11.2008 (Abrogation Al. 1 ch.8; entrée en vigueur au 01.01.2009) / Modif. 35 du 18.05.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
+[^36]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^37]: Historique: Modif. 15 du 09.11.2005 (Modification Al. 1, 4; entrée en vigueur au 01.12.2005; Abrogation Al. 2, 3; entrée en vigueur au 01.12.2005)
+[^38]: Historique: Modif. 20 du 21.12.2005 (Introduction Art. 11a; entrée en vigueur au 01.02.2006)
+[^39]: Historique: Modif. 20 du 21.12.2005 (Introduction Art. 11b; entrée en vigueur au 01.02.2006)
+[^40]: Historique: Modif. 35 du 18.05.2016 (Introduction Al. 3; entrée en vigueur au 01.01.2017)
+[^41]: L’art. 103 de la loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0) a été abrogé par la loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
+[^42]: Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
+[^43]: Règlement du 22.10.1997 fixant la procédure de recours devant les autorités administratives inférieures ( BLV 172.53.1). Abrogé par arrêté du 24.03.2010 épurant la législation vaudoise à fin 2009
+[^44]: Loi du 11.12.1989 concernant l'aliénation d'appartements loués (BLV 840.13)
+[^45]: Règlement du 06.05.1988 appliquant la loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation ainsi que l'utilisation de logements à d'autres fins que l'habitation (BLV 840.15.1)
+[^46]: Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (BLV 840.15)
