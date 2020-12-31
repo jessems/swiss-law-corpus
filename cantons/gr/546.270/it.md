@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/44470/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192729/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legge cantonale sull'assistenza *
 (DELCAss)
-del 8 novembre 2005 (stato 1 gennaio 2020)
+del 8 novembre 2005 (stato 1 gennaio 2021)
 
 emanate dal Governo l'8 novembre 2005
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 18 della legge cantonale
@@ -24,7 +24,7 @@ Art. 1
 Principio
 1
 Per la valutazione dell'assistenza da parte del comune competente ai sensi dell'articolo 2 della legge sono determinanti i Concetti e indicazioni della Conferenza svizzera delle istituzioni dell'azione sociale per il calcolo dell'aiuto sociale dell'aprile
-2005 incluso il capitolo "Guida pratica" con le seguenti concretizzazioni e limitazioni.
+2005 con le seguenti concretizzazioni e limitazioni. *
 Art. 2
 Minimo vitale rilevante per l'assistenza
 1
@@ -44,8 +44,8 @@ le spese per il conseguimento del reddito;
 g)
 le spese per la frequenza di scuole, corsi, formazioni, formazioni continue e
 perfezionamenti professionali riconosciuti dal comune competente, più le spese di vitto e alloggio nel caso in cui non sia possibile far rientro a casa;
-h)
-le spese per la partecipazione a misure di integrazione.
+h) * le spese per la partecipazione a misure di integrazione;
+i) * prestazioni circostanziali che rientrano nel sostegno di base (prestazioni di sostegno di base).
 1)
 2)
 
@@ -169,8 +169,7 @@ Affitto
 1
 Nel calcolo del minimo vitale deve essere considerato l'affitto medio sul mercato
 locale di un appartamento economicamente vantaggioso per la rispettiva grandezza
-del nucleo familiare, più le spese accessorie. Spese di alloggio giudicate eccessiva mente elevate devono essere finanziate soltanto fino al prossimo termine di disdetta,
-al massimo tuttavia per sei mesi.
+del nucleo familiare, più le spese accessorie. Spese di alloggio giudicate eccessiva mente elevate devono essere finanziate soltanto fino al prossimo termine di disdetta. *
 Art. 9
 Assicurazioni complementari
 1
@@ -633,16 +632,40 @@ Decisione
 Entrata in vigore
 01.01.2020
 
+10.11.2020
+10.11.2020
+10.11.2020
+10.11.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
 Elemento
 Art. 3 cpv. 1, tabella,
 "per ogni persona supplementare" / "Forfait
 per mese"
+Art. 1 cpv. 1
+Art. 2 cpv. 1, h)
+Art. 2 cpv. 1, i)
+Art. 8 cpv. 1
 
 Cambiamento
 modifica
 
 Rimando AGS
 2019-008
+
+modifica
+modifica
+introduzione
+modifica
+
+2020-053
+2020-053
+2020-053
+2020-053
 
 9
 
@@ -653,6 +676,9 @@ Elemento
 atto normativo
 titolo dell'atto normativo
 Titolo 1.
+Art. 1 cpv. 1
+Art. 2 cpv. 1, h)
+Art. 2 cpv. 1, i)
 Art. 3
 Art. 3 cpv. 1
 Art. 3 cpv. 1, tabella, "1
@@ -688,6 +714,7 @@ Art. 6 cpv. 1, b)
 Art. 6 cpv. 2
 Art. 6 cpv. 3
 Art. 6 cpv. 3
+Art. 8 cpv. 1
 Art. 9a
 Art. 9a cpv. 1
 Art. 9a cpv. 2
@@ -707,10 +734,6 @@ Titolo 2.
 Art. 12a
 Art. 12b
 Art. 12c
-Art. 12c cpv. 1, c)
-Art. 12c cpv. 1, d)
-Art. 12d
-Art. 13
 
 10
 
@@ -718,6 +741,9 @@ Decisione
 08.11.2005
 14.04.2015
 24.01.2017
+10.11.2020
+10.11.2020
+10.11.2020
 06.11.2012
 25.06.2019
 25.06.2019
@@ -726,12 +752,18 @@ Entrata in vigore
 01.01.2006
 01.05.2015
 01.01.2017
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2013
 01.01.2020
 01.01.2020
 
 Cambiamento
 prima versione
+modifica
+introduzione
+modifica
 modifica
 introduzione
 revisione totale
@@ -741,6 +773,9 @@ modifica
 Rimando AGS
 2015-016
 2017-001
+2020-053
+2020-053
+2020-053
 2019-008
 2019-008
 
@@ -816,6 +851,7 @@ modifica
 15.12.2015
 12.12.2006
 15.12.2015
+10.11.2020
 24.01.2012
 18.06.2013
 18.06.2013
@@ -835,10 +871,6 @@ modifica
 24.01.2017
 24.01.2017
 24.01.2017
-06.02.2018
-06.02.2018
-24.01.2017
-15.12.2015
 
 01.01.2007
 01.01.2016
@@ -848,6 +880,7 @@ modifica
 01.01.2016
 01.01.2007
 01.01.2016
+01.01.2021
 01.02.2012
 01.08.2013
 01.08.2013
@@ -867,10 +900,6 @@ modifica
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2018
-01.01.2018
-01.01.2017
-01.01.2016
 
 modifica
 modifica
@@ -880,6 +909,7 @@ abrogazione
 modifica
 modifica
 abrogazione
+modifica
 introduzione
 modifica
 introduzione
@@ -899,16 +929,13 @@ introduzione
 introduzione
 introduzione
 introduzione
-modifica
-introduzione
-introduzione
-modifica titolo
 
 2015-048
 2015-048
 2015-048
 2015-048
 2015-048
+2020-053
 2015-016
 2015-048
 2015-048
@@ -918,25 +945,41 @@ modifica titolo
 2017-001
 2017-001
 2017-001
-2018-001
-2018-001
-2017-001
-2015-048
 
 546.270
 Elemento
+Art. 12c cpv. 1, c)
+Art. 12c cpv. 1, d)
+Art. 12d
+Art. 13
 Art. 13 cpv. 2
 
 Decisione
+06.02.2018
+06.02.2018
+24.01.2017
+15.12.2015
 15.12.2015
 
 Entrata in vigore
+01.01.2018
+01.01.2018
+01.01.2017
+01.01.2016
 01.01.2016
 
 Cambiamento
 modifica
+introduzione
+introduzione
+modifica titolo
+modifica
 
 Rimando AGS
+2018-001
+2018-001
+2017-001
+2015-048
 2015-048
 
 11
