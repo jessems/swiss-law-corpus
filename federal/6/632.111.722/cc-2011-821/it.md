@@ -4,1680 +4,319 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/821"
 title: "Ordinanza del 23 novembre 2011 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-821-20130101-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2011-821-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
 632.111.722
-Ordinanza
-concernente gli elementi di protezione industriale
-e gli elementi mobili applicabili all’importazione
-di prodotti agricoli trasformati
-del 23 novembre 2011 (Stato 1° gennaio 2013)
+
+Ordinanza<br>concernente gli elementi di protezione industriale<br>e gli elementi mobili applicabili all’importazione<br>di prodotti agricoli trasformati
+
+del 23 novembre 2011 (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
-visti gli articoli 1 e 10 della legge federale del 13 dicembre 19741 su l’importazione
-e l’esportazione dei prodotti agricoli trasformati,
+
+visti gli articoli 1 e 4 capoversi 1 e 2 della legge federale del 15 dicembre 2017[^1] sull’importazione di prodotti agricoli trasformati,[^2]
+
 ordina:
-Art. 1
 
-Principio
+###### Art. 1 Principio
 
-Le aliquote di dazio applicabili all’importazione di prodotti agricoli trasformati sono
-composte da un elemento di protezione industriale e da un elemento mobile; sono
-fatti salvi i regimi preferenziali particolari.
-Art. 2
+Le aliquote di dazio applicabili all’importazione di prodotti agricoli trasformati sono composte da un elemento di protezione industriale e da un elemento mobile; sono fatti salvi i regimi preferenziali particolari.
 
-Elementi di protezione industriale
+###### Art. 2 Elementi di protezione industriale
 
-Gli elementi di protezione industriale applicabili ai diversi prodotti sono stabiliti
-nell’allegato.
-Art. 3
+Gli elementi di protezione industriale applicabili ai diversi prodotti sono stabiliti nell’allegato.
 
-Determinazione degli elementi mobili
+###### Art. 3 Determinazione degli elementi mobili
 
-1 D’intesa
+<sup>1</sup> D’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^3], il Dipartimento federale delle finanze (DFF) stabilisce l’importo degli elementi mobili.
 
-con il Dipartimento federale dell’economia, della formazione e della
-ricerca (DEFR)2, il Dipartimento federale delle finanze (DFF) stabilisce l’importo
-degli elementi mobili.
+<sup>2</sup> L’importo degli elementi mobili è esaminato ogni anno e all’occorrenza ridefinito, salvo che variazioni di prezzo importanti o una modifica delle aliquote di dazio dei rispettivi prodotti di base richiedano termini più brevi.
 
-2 L’importo degli elementi mobili è esaminato ogni anno e all’occorrenza ridefinito,
+###### Art. 4 Calcolo degli elementi mobili per importazioni in regime preferenziale da Paesi membri dell’UE
 
-salvo che variazioni di prezzo importanti o una modifica delle aliquote di dazio dei
-rispettivi prodotti di base richiedano termini più brevi.
-Art. 4
+<sup>1</sup> Per le importazioni in regime preferenziale da Paesi membri dell’UE, l’elemento mobile è calcolato secondo le disposizioni contenute nella tabella IV del Protocollo n. 2 del 22 luglio 1972[^4] riguardante taluni prodotti agricoli trasformati.
 
-Calcolo degli elementi mobili per importazioni in regime
-preferenziale da Paesi membri dell’UE
+<sup>2</sup> Il DFF, d’intesa con il DEFR, può adattare temporaneamente gli elementi mobili, in base alla differenza tra i prezzi nazionali e i prezzi del mercato UE o a una modifica delle aliquote di dazio dei rispettivi prodotti di base. Gli importi di base secondo la tabella IV del Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati non devono essere superati.
 
-1 Per le importazioni in regime preferenziale da Paesi membri dell’UE, l’elemento
+###### Art. 5 Calcolo degli elementi mobili per importazioni in regime preferenziale da Paesi non membri dell’UE
 
-mobile è calcolato secondo le disposizioni contenute nella tabella IV del Protocollo
-n. 2 del 22 luglio 19723 riguardante taluni prodotti agricoli trasformati.
+<sup>1</sup>
 
-RU 2011 5927
-1
-RS 632.111.72
-2
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-3
-RS 0.632.401.2
+Fatti salvi gli obblighi internazionali contrari, per le importazioni in regime preferenziale da Paesi non membri dell’UE l’elemento mobile è calcolato in base:
 
-1
+- a. alla differenza tra i prezzi nazionali e i prezzi del mercato mondiale; e
+- b. alle quantità medie dei prodotti di base contenute nel prodotto trasformato (ricette standard), secondo quanto definito nell’allegato.
 
-632.111.722
+<sup>2</sup> La differenza tra i prezzi nazionali e i prezzi del mercato mondiale, determinante per il calcolo degli elementi mobili, non deve superare le aliquote di dazio applicabili all’importazione dei rispettivi prodotti di base, salvo che gli interessi dell’economia svizzera esigano elementi mobili più elevati.
 
-Tariffa doganale svizzera
+<sup>3</sup> Il DEFR rileva i prezzi rappresentativi dei prodotti di base per calcolare l’importo degli elementi mobili.
 
-2 Il DFF, d’intesa con il DEFR, può adattare temporaneamente gli elementi mobili,
+<sup>4</sup> Per calcolare il prezzo della farina di grano tenero sul mercato mondiale è determinante il prezzo del grano tenero sul mercato mondiale.
 
-in base alla differenza tra i prezzi nazionali e i prezzi del mercato UE o a una modifica delle aliquote di dazio dei rispettivi prodotti di base. Gli importi di base secondo
-la tabella IV del Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati non devono essere superati.
-Art. 5
+<sup>5</sup> Per le uova, il grasso vegetale e lo zucchero cristallizzato la differenza tra i prezzi nazionali e quelli esteri dei prodotti di base corrisponde ai tributi riscossi all’importazione di uova in guscio della voce 0407.2110, di olio di girasole o di cartamo della voce 1512.1998, rispettivamente di zucchero cristallizzato della voce 1701.9999 della tariffa doganale.
 
-Calcolo degli elementi mobili per importazioni in regime
-preferenziale da Paesi non membri dell’UE
+<sup>6</sup> Alle importazioni in regime preferenziale dal Regno Unito si applicano gli elementi mobili conformemente all’articolo 4.[^5]
 
-1 Fatti salvi gli obblighi internazionali contrari, per le importazioni in regime prefe-
+###### Art. 6 Pubblicazione
 
-renziale da Paesi non membri dell’UE l’elemento mobile è calcolato in base:
-a.
+L’Amministrazione federale delle dogane pubblica le fonti rispettive dei prezzi rappresentativi dei prodotti di base nonché i prezzi nazionali ed esteri dei prodotti di base su cui si fonda il calcolo degli elementi mobili.
 
-alla differenza tra i prezzi nazionali e i prezzi del mercato mondiale; e
+###### Art. 7 Diritto previgente: abrogazione
 
-b.
+L’ordinanza del 22 dicembre 2004[^6] concernente gli elementi di protezione industriale e gli elementi mobili applicabili all’importazione di prodotti agricoli trasformati è abrogata.
 
-alle quantità medie dei prodotti di base contenute nel prodotto trasformato
-(ricette standard), secondo quanto definito nell’allegato.
-
-2 La differenza tra i prezzi nazionali e i prezzi del mercato mondiale, determinante
-
-per il calcolo degli elementi mobili, non deve superare le aliquote di dazio applicabili all’importazione dei rispettivi prodotti di base, salvo che gli interessi dell’economia svizzera esigano elementi mobili più elevati.
-3 Il DEFR rileva i prezzi rappresentativi dei prodotti di base per calcolare l’importo
-degli elementi mobili.
-4 Per calcolare il prezzo della farina di grano tenero sul mercato mondiale è determi-
-
-nante il prezzo del grano tenero sul mercato mondiale.
-5 Per le uova, il grasso vegetale e lo zucchero cristallizzato la differenza tra i prezzi
-
-nazionali e quelli esteri dei prodotti di base corrisponde ai tributi riscossi
-all’importazione di uova in guscio della voce 0407.2110, di olio di girasole o di
-cartamo della voce 1512.1998, rispettivamente di zucchero cristallizzato della voce
-1701.9999 della tariffa doganale.
-Art. 6
-
-Pubblicazione
-
-L’Amministrazione federale delle dogane pubblica le fonti rispettive dei prezzi
-rappresentativi dei prodotti di base nonché i prezzi nazionali ed esteri dei prodotti di
-base su cui si fonda il calcolo degli elementi mobili.
-Art. 7
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 22 dicembre 20044 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all’importazione di prodotti agricoli trasformati è abrogata.
-Art. 8
-
-Entrata in vigore
+###### Art. 8 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2012.
 
-4
-
-2
-
-[RU 2005 523, 2006 2861, 2010 3543]
-
-632.111.722
-
-Elementi di protezione industriale ed elementi mobili
-applicabili all’importazione di prodotti agricoli trasformati
-
 Allegato
+
 (art. 2 e 5 cpv. 1)
 
-Fr. per
-100 kg
-lordi
-
-0403.1010
-0403.1020
-0403.9031
-0403.9041
-0403.9049
-0403.9061
-0403.9072
-0403.9079
-0405.2011
-0405.2091
-0710.4000
-1517.1062
-1517.1067
-1517.1072
-1517.1077
-1517.1082
-1517.1087
-1517.1092
-1517.1097
-1517.9062
-1517.9067
-1704.1010
-1704.1020
-1704.1030
-1704.9010
-1704.9020
-1704.9031
-
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-41.—
-41.—
-41.—
-53.—
-53.—
-53.—
-
-Grasso vegetale
-
-Patate fresche
-
-Uova
-
-Zucchero cristallizzato
-
-Burro
-
-Latte scremato in
-polvere
-
-Latte intero in polvere
-
-Farina di grano tenero
-
-Mais
-
-Orzo
-
-Segala
-
-Grano duro
-
-Grano tenero
-
-Voce della
-tariffa
-doganale
-svizzera
-
-Elemento di
-protezione industriale
-
-Elementi di protezione industriale e ricette standard applicabili
-
-Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
-
-6
-10
-20
-10
-10
-20
-15
-8
-
-8
-8
-
-20
-15
-18
-
-8
-8
-20
-12
-12
-6
-6
-
-85
-85
-
-15
-15
-15
-9
-9
-
-100
-15
-15
-15
-15
-15
-15
-15
-15
-15
-15
-16
-32
-40
-20
-21
-16
-
-80
-80
-40
-40
-25
-25
-10
-10
-85
-85
-74
-65
-52
-45
-53
-40
-
-3
-
-632.111.722
-
-Fr. per
-100 kg
-lordi
-
-1704.9032
-1704.9041
-1704.9042
-1704.9043
-1704.9050
-1704.9060
-1704.9091
-1704.9092
-1704.9093
-1806.1010
-1806.1020
-1806.2011
-1806.2012
-1806.2013
-1806.2014
-1806.2015
-1806.2019
-1806.2071
-1806.2072
-1806.2073
-1806.2074
-1806.2079
-1806.2081
-1806.2082
-1806.2083
-1806.2084
-1806.2085
-1806.2089
-1806.3111
-1806.3119
-1806.3121
-1806.3129
-
-4
-
-1.—
-53.—
-53.—
-53.—
-53.—
-53.—
-53.—
-53.—
-53.—
-10.—
-10.—
-1.—
-1.—
-1.—
-1.—
-1.—
-1.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-
-Grasso vegetale
-
-Patate fresche
-
-Uova
-
-Zucchero cristallizzato
-
-Burro
-
-Latte scremato in
-polvere
-
-Latte intero in polvere
-
-Farina di grano tenero
-
-Mais
-
-Orzo
-
-Segala
-
-Grano duro
-
-Grano tenero
-
-Elemento di
-protezione industriale
-
-Voce della
-tariffa
-doganale
-svizzera
-
-Tariffa doganale svizzera
-
-Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
-
-16
-24
-56
-72
-61
-61
-
-10
-80
-60
-37
-46
-45
-80
-60
-40
-90
-60
-
-11
-
-105
-85
-45
-70
-25
-70
-28
-20
-11
-
-6
-6
-6
-
-12
-6
-
-8
-8
-8
-
-2
-8
-
-15
-30
-10
-55
-10
-50
-50
-55
-55
-55
-45
-45
-45
-45
-45
-55
-40
-45
-45
-55
-
-10
-
-20
-8
-20
-8
-30
-10
-5
-15
-
-Fr. per
-100 kg
-lordi
-
-1806.3211
-1806.3212
-1806.3213
-1806.3290
-1806.9031
-1806.9032
-1806.9033
-1806.9049
-1806.9051
-1806.9052
-1806.9053
-1806.9069
-1901.1011
-1901.1014
-1901.1015
-1901.1016
-1901.1019
-1901.1021
-1901.1022
-1901.2011
-1901.2012
-1901.2018
-1901.2019
-1901.2081
-1901.2082
-1901.2084
-1901.2085
-1901.2089
-1901.2091
-1901.2092
-1901.2094
-
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-20.—
-20.—
-5.—
-5.—
-5.—
-5.—
-10.—
-10.—
-10.—
-10.—
-10.—
-20.—
-20.—
-20.—
-
-Grasso vegetale
-
-Patate fresche
-
-Zucchero cristallizzato
-
-Burro
-
-Latte scremato in
-polvere
-
-Latte intero in polvere
-
-Farina di grano tenero
-
-Mais
-
-Orzo
-
-Segala
-
-Grano duro
-
-Grano tenero
-
-Elemento di
-protezione industriale
-
-Voce della
-tariffa
-doganale
-svizzera
-
-Uova
-
-632.111.722
-
-Elementi di protezione industriale ed elementi mobili
-applicabili all’importazione di prodotti agricoli trasformati
-
-Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
-
-28
-17
-9
-6
-6
-6
-6
-
-30
-35
-
-30
-40
-40
-40
-40
-55
-65
-50
-50
-50
-50
-55
-70
-52
-52
-52
-50
-50
-55
-
-50
-25
-15
-10
-4
-
-50
-50
-55
-55
-45
-45
-45
-45
-45
-45
-45
-55
-20
-20
-20
-20
-20
-18
-
-8
-8
-8
-8
-
-10
-18
-18
-18
-
-10
-10
-10
-10
-5
-10
-10
-8
-6
-
-40
-20
-10
-4
-1
-50
-22
-12
-
-15
-15
-15
-25
-20
-
-17
-12
-6
-17
-12
-6
-
-4
-4
-4
-4
-
-8
-8
-8
-8
-
-5
-5
-5
-5
-
-8
-8
-8
-
-5
-5
-5
-
-10
-
-5
-
-632.111.722
-
-Fr. per
-100 kg
-lordi
-
-1901.2095
-1901.2096
-1901.2098
-1901.9011
-1901.9012
-1901.9018
-1901.9019
-1901.9021
-1901.9022
-1901.9031
-1901.9032
-1901.9033
-1901.9034
-1901.9035
-1901.9036
-1901.9037
-1901.9041
-1901.9042
-1901.9043
-1901.9044
-1901.9045
-1901.9046
-1901.9047
-1901.9081
-1901.9082
-1901.9089
-1901.9091
-1901.9092
-1901.9093
-1901.9094
-1901.9095
-1901.9096
-
-6
-
-20.—
-20.—
-20.—
-5.—
-5.—
-5.—
-5.—
-20.—
-20.—
-1.35
-3.—
-25.—
-37.—
-31.—
-41.—
-1.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-10.—
-10.—
-10.—
-20.—
-20.—
-20.—
-20.—
-20.—
-20.—
-
-Grasso vegetale
-
-Patate fresche
-
-Uova
-
-Zucchero cristallizzato
-
-Burro
-
-Latte scremato in
-polvere
-
-Latte intero in polvere
-
-Farina di grano tenero
-
-Mais
-
-Orzo
-
-Segala
-
-Grano duro
-
-Grano tenero
-
-Elemento di
-protezione industriale
-
-Voce della
-tariffa
-doganale
-svizzera
-
-Tariffa doganale svizzera
-
-Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
-
-55
-55
-90
-60
-60
-60
-60
-
-6
-3
-
-20
-20
-20
-
-5
-5
-5
-5
-
-10
-10
-2
-2
-2
-2
-
-5
-5
-5
-5
-
-166
-140
-10
-15
-5
-5
-50
-50
-15
-15
-
-25
-25
-25
-85
-40
-4
-
-100
-70
-40
-
-40
-40
-
-25
-40
-
-60
-40
-40
-10
-10
-
-40
-12
-
-15
-30
-
-5
-15
-10
-
-10
-
-15
-15
-
-20
-45
-50
-54
-35
-50
-55
-60
-
-30
-10
-55
-10
-10
-
-50
-20
-8
-60
-22
-
-15
-15
-5
-25
-20
-20
-20
-20
-
-8
-
-5
-
-20
-5
-8
-
-30
-
-Fr. per
-100 kg
-lordi
-
-1902.1110
-1902.1190
-1902.1910
-1902.1990
-1902.2000
-1902.3000
-1902.4011
-1902.4019
-1902.4090
-1904.1010
-1904.1090
-1904.2000
-1904.3000
-1904.9010
-1904.9090
-1905.1010
-1905.1020
-1905.2011
-1905.2012
-1905.2013
-1905.2020
-1905.2030
-1905.3111
-1905.3112
-1905.3113
-1905.3114
-1905.3191
-1905.3192
-1905.3193
-1905.3194
-1905.3210
-
-3.—
-3.—
-3.—
-3.—
-44.—
-44.—
-3.—
-3.—
-44.—
-44.—
-1.—
-44.—
-10.—
-5.—
-44.—
-15.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-60.—
-27.—
-
-Grasso vegetale
-
-Patate fresche
-
-Zucchero cristallizzato
-
-Burro
-
-Latte scremato in
-polvere
-
-Latte intero in polvere
-
-Farina di grano tenero
-
-Mais
-
-Orzo
-
-Segala
-
-Grano duro
-
-Grano tenero
-
-Elemento di
-protezione industriale
-
-Voce della
-tariffa
-doganale
-svizzera
-
-Uova
-
-632.111.722
-
-Elementi di protezione industriale ed elementi mobili
-applicabili all’importazione di prodotti agricoli trasformati
-
-Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
-
-145
-30 115
-160
-30 130
-60
-60
-160
-30 130
-60
-25
-35
-
-15
-15
-
-5
-
-15
-110
-5
-3
-
-5
-
-13
-20
-6
-
-2
-
-120
-80
-100
-
-20
-20
-
-10
-10
-
-20
-
-10
-5
-
-5
-136
-125
-35
-35
-35
-35
-50
-50
-50
-50
-50
-50
-50
-50
-50
-95
-
-10
-8
-3
-
-20
-15
-6
-3
-
-10
-25
-25
-25
-25
-25
-20
-20
-20
-20
-20
-20
-20
-20
-
-15
-
-3
-9
-12
-20
-13
-5
-2.5
-
-7
-
-632.111.722
-
-Fr. per
-100 kg
-lordi
-
-1905.3220
-1905.4010
-1905.4021
-1905.4029
-1905.9025
-1905.9029
-1905.9031
-1905.9032
-1905.9039
-1905.9071
-1905.9072
-1905.9078
-1905.9079
-1905.9081
-1905.9082
-1905.9083
-1905.9084
-1905.9085
-1905.9086
-1905.9089
-2001.9020
-2004.1012
-2004.1014
-2004.1092
-2004.1094
-2004.9013
-2004.9043
-2005.2011
-2005.2012
-2007.1000
-2007.9120
-2007.9921
-
-8
-
-60.—
-27.—
-60.—
-60.—
-1.—
-1.—
-15.—
-15.—
-15.—
-5.—
-5.—
-5.—
-5.—
-27.—
-27.—
-60.—
-60.—
-60.—
-60.—
-60.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-10.—
-
-Grasso vegetale
-
-Patate fresche
-
-Uova
-
-Zucchero cristallizzato
-
-Burro
-
-Latte scremato in
-polvere
-
-Latte intero in polvere
-
-Farina di grano tenero
-
-Mais
-
-Orzo
-
-Segala
-
-Grano duro
-
-Grano tenero
-
-Elemento di
-protezione industriale
-
-Voce della
-tariffa
-doganale
-svizzera
-
-Tariffa doganale svizzera
-
-Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
-
-40
-90
-80
-40
-105
-95
-110
-105
-95
-50
-50
-50
-50
-5
-85
-35
-105
-35
-105
-50
-
-16
-
-16
-
-20
-
-25
-5
-5
-15
-
-5
-25
-
-10
-10
-10
-10
-
-8
-8
-8
-8
-370
-8
-
-25
-
-8
-
-25
-
-8
-
-5
-5
-5
-5
-35
-10
-
-15
-
-25
-
-100
-5
-5
-5
-5
-
-570
-570
-570
-570
-
-5
-
-570
-8 410
-
-100
-100
-2
-10
-50
-50
-
-2
-
-Fr. per
-100 kg
-lordi
-
-2007.9929 10.—
-2008.1110 44.—
-2008.9998 10.—
-2101.1211 44.—
-2101.1291 44.—
-2101.1299 44.—
-2101.2011 44.—
-2101.2091 44.—
-2101.2099 44.—
-2104.2000
-2.—
-2105.0010 10.—
-2105.0020 10.—
-2105.0030 10.—
-2105.0040 10.—
-2105.0051 10.—
-2105.0052 10.—
-2105.0053 10.—
-2106.1011 44.—
-2106.9021 120.—
-2106.9022 120.—
-2106.9023 120.—
-2106.9040 44.—
-2106.9050 44.—
-2106.9060 44.—
-2106.9061 44.—
-2106.9062 44.—
-2106.9063 44.—
-2106.9064 44.—
-2106.9065 44.—
-2106.9066 44.—
-2106.9067 44.—
-
-Grasso vegetale
-
-Patate fresche
-
-Zucchero cristallizzato
-
-Burro
-
-Latte scremato in
-polvere
-
-Latte intero in polvere
-
-Farina di grano tenero
-
-Mais
-
-Orzo
-
-Segala
-
-Grano duro
-
-Grano tenero
-
-Elemento di
-protezione industriale
-
-Voce della
-tariffa
-doganale
-svizzera
-
-Uova
-
-632.111.722
-
-Elementi di protezione industriale ed elementi mobili
-applicabili all’importazione di prodotti agricoli trasformati
-
-Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
-
-50
-25
-100
-20
-10
-6
-20
-10
-6
-
-45
-35
-5
-55
-35
-5
-
-15
-10
-10
-
-5
-
-10
-
-40
-
-12
-
-10
-10
-10
-10
-10
-10
-10
-10
-
-19
-14
-11
-7
-
-20
-20
-20
-20
-20
-20
-20
-10
-75
-55
-45
-
-3
-
-13
-7
-5
-
-120
-15
-
-1
-
-10
-10
-10
-
-5
-100
-50
-50
-35
-35
-20
-12
-6
-
-5
-
-5
-
-10
-40
-40
-5
-5
-5
-
-30
-30
-30
-
-9
-
-632.111.722
-
-Fr. per
-100 kg
-lordi
-
-2106.9068
-2106.9069
-2106.9071
-2106.9072
-2106.9073
-2106.9074
-2106.9075
-2106.9076
-2106.9094
-2106.9095
-2106.9096
-2905.4300
-3501.1010
-3501.1090
-3501.9019
-3501.9099
-
-10
-
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-44.—
-1.50
-1.—
-1.—
-1.—
-1.—
-
-Grasso vegetale
-
-Patate fresche
-
-Uova
-
-Zucchero cristallizzato
-
-Burro
-
-Latte scremato in
-polvere
-
-Latte intero in polvere
-
-Farina di grano tenero
-
-Mais
-
-Orzo
-
-Segala
-
-Grano duro
-
-Grano tenero
-
-Elemento di
-protezione industriale
-
-Voce della
-tariffa
-doganale
-svizzera
-
-Tariffa doganale svizzera
-
-Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
-
-10
-10
-
-10
-5
-20
-20
-15
-15
-10
-10
-5
-
-30
-30
-
-25
-25
-35
-35
-60
-35
-
-40
-
-6
-6
-
-20
-300
-301
-301
-301
-301
-
-30
-30
-70
-50
-32
-18
-10
-5
+# Elementi di protezione industriale e ricette standard applicabili
+
+| Voce della tariffa doganale svizzera | Elemento di protezione industriale | Grano tenero | Grano duro | Segala | Orzo | Mais | Farina di grano tenero | Latte intero in polvere | Latte scremato in polvere | Burro | Zucchero cristallizzato | Uova | Patate fresche | Grasso vegetale |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | Fr. per 100 kg lordi | Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito |  |  |  |  |  |  |  |  |  |  |  |  |
+| 0403.1010 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 20 |  |  |  |
+| 0403.1020 | 10.— |  |  |  |  |  |  | 10 | 8 |  | 15 |  |  |  |
+| 0403.9031 | 10.— |  |  |  |  |  |  | 20 |  | 18 |  |  |  |  |
+| 0403.9041 | 10.— |  |  |  |  |  |  | 10 | 8 |  |  |  |  |  |
+| 0403.9049 | 10.— |  |  |  |  |  |  | 10 | 8 |  |  |  |  |  |
+| 0403.9061 | 10.— |  |  |  |  |  |  | 20 |  | 20 | 15 |  |  |  |
+| 0403.9072 | 10.— |  |  |  |  |  |  | 15 | 12 |  | 15 |  |  |  |
+| 0403.9079 | 10.— |  |  |  |  |  |  | 8 | 12 |  | 15 |  |  |  |
+| 0405.2011 | 10.— |  |  |  |  |  |  |  | 6 | 85 | 9 |  |  |  |
+| 0405.2091 | 10.— |  |  |  |  |  |  |  | 6 | 85 | 9 |  |  |  |
+| 0710.4000 | 10.— |  |  |  |  | 100 |  |  |  |  |  |  |  |  |
+| 1517.1062 | 10.— |  |  |  |  |  |  |  |  | 15 |  |  |  | 80 |
+| 1517.1067 | 10.— |  |  |  |  |  |  |  |  | 15 |  |  |  | 80 |
+| 1517.1072 | 10.— |  |  |  |  |  |  |  |  | 15 |  |  |  | 40 |
+| 1517.1077 | 10.— |  |  |  |  |  |  |  |  | 15 |  |  |  | 40 |
+| 1517.1082 | 10.— |  |  |  |  |  |  |  |  | 15 |  |  |  | 25 |
+| 1517.1087 | 10.— |  |  |  |  |  |  |  |  | 15 |  |  |  | 25 |
+| 1517.1092 | 10.— |  |  |  |  |  |  |  |  | 15 |  |  |  | 10 |
+| 1517.1097 | 10.— |  |  |  |  |  |  |  |  | 15 |  |  |  | 10 |
+| 1517.9062 | 10.— |  |  |  |  |  |  |  |  | 15 |  |  |  | 85 |
+| 1517.9067 | 10.— |  |  |  |  |  |  |  |  | 15 |  |  |  | 85 |
+| 1704.1010 | 41.— |  |  |  |  | 16 |  |  |  |  | 74 |  |  |  |
+| 1704.1020 | 41.— |  |  |  |  | 32 |  |  |  |  | 65 |  |  |  |
+| 1704.1030 | 41.— |  |  |  |  | 40 |  |  |  |  | 52 |  |  |  |
+| 1704.9010 | 53.— |  |  |  |  |  |  | 20 |  |  | 45 |  |  |  |
+| 1704.9020 | 53.— |  |  |  |  | 21 |  |  |  |  | 53 |  |  |  |
+| 1704.9031 | 53.— |  |  |  |  | 16 |  |  |  |  | 40 |  |  |  |
+| 1704.9032 | 1.— |  |  |  |  | 16 |  |  |  |  | 10 |  |  |  |
+| 1704.9041 | 53.— |  |  |  |  | 24 |  |  |  |  | 80 |  |  |  |
+| 1704.9042 | 53.— |  |  |  |  | 56 |  |  |  |  | 60 |  |  |  |
+| 1704.9043 | 53.— |  |  |  |  | 72 |  |  |  |  | 37 |  |  |  |
+| 1704.9050 | 53.— |  |  |  |  | 61 |  |  |  |  | 46 |  |  | 10 |
+| 1704.9060 | 53.— |  |  |  |  | 61 |  | 11 |  |  | 45 |  |  |  |
+| 1704.9091 | 53.— |  |  |  |  |  |  |  |  |  | 80 |  |  |  |
+| 1704.9092 | 53.— |  |  |  |  |  |  |  |  |  | 60 |  |  |  |
+| 1704.9093 | 53.— |  |  |  |  |  |  |  |  |  | 40 |  |  |  |
+| 1806.1010 | 10.— |  |  |  |  |  |  |  |  |  | 90 |  |  |  |
+| 1806.1020 | 10.— |  |  |  |  |  |  |  |  |  | 60 |  |  |  |
+| 1806.2011 | 1.— |  |  |  |  |  |  |  |  | 105 |  |  |  |  |
+| 1806.2012 | 1.— |  |  |  |  |  |  |  |  | 85 | 15 |  |  |  |
+| 1806.2013 | 1.— |  |  |  |  |  |  |  |  | 45 | 30 |  |  |  |
+| 1806.2014 | 1.— |  |  |  |  |  |  | 70 |  |  | 10 |  |  |  |
+| 1806.2015 | 1.— |  |  |  |  |  |  | 25 |  |  | 55 |  |  |  |
+| 1806.2019 | 1.— |  |  |  |  |  |  |  | 70 |  | 10 |  |  |  |
+| 1806.2071 | 10.— |  |  |  |  |  |  | 28 |  |  | 50 |  |  |  |
+| 1806.2072 | 10.— |  |  |  |  |  |  | 20 |  |  | 50 |  |  |  |
+| 1806.2073 | 10.— |  |  |  |  |  |  | 11 |  |  | 55 |  |  |  |
+| 1806.2074 | 10.— |  |  |  |  |  |  |  |  |  | 55 |  |  | 20 |
+| 1806.2079 | 10.— |  |  |  |  |  |  |  |  |  | 55 |  |  | 8 |
+| 1806.2081 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 45 |  |  | 20 |
+| 1806.2082 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 45 |  |  | 8 |
+| 1806.2083 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 45 |  |  |  |
+| 1806.2084 | 10.— |  |  |  |  |  |  |  |  |  | 45 |  |  | 30 |
+| 1806.2085 | 10.— |  |  |  |  |  |  |  |  |  | 45 |  |  | 10 |
+| 1806.2089 | 10.— |  |  |  |  |  |  |  |  |  | 55 |  |  |  |
+| 1806.3111 | 10.— |  |  |  |  |  |  | 12 | 2 |  | 40 |  |  | 5 |
+| 1806.3119 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 45 |  |  |  |
+| 1806.3121 | 10.— |  |  |  |  |  |  |  |  |  | 45 |  |  | 15 |
+| 1806.3129 | 10.— |  |  |  |  |  |  |  |  |  | 55 |  |  |  |
+| 1806.3211 | 10.— |  |  |  |  |  |  | 28 |  |  | 50 |  |  |  |
+| 1806.3212 | 10.— |  |  |  |  |  |  | 17 |  |  | 50 |  |  |  |
+| 1806.3213 | 10.— |  |  |  |  |  |  | 9 |  |  | 55 |  |  |  |
+| 1806.3290 | 10.— |  |  |  |  |  |  |  |  |  | 55 |  |  |  |
+| 1806.9031 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 45 |  |  | 17 |
+| 1806.9032 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 45 |  |  | 12 |
+| 1806.9033 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 45 |  |  | 6 |
+| 1806.9049 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 45 |  |  |  |
+| 1806.9051 | 10.— |  |  |  |  |  |  |  |  |  | 45 |  |  | 17 |
+| 1806.9052 | 10.— |  |  |  |  |  |  |  |  |  | 45 |  |  | 12 |
+| 1806.9053 | 10.— |  |  |  |  |  |  |  |  |  | 45 |  |  | 6 |
+| 1806.9069 | 10.— |  |  |  |  |  |  |  |  |  | 55 |  |  |  |
+| 1901.1011 | 10.— |  |  |  |  |  | 30 | 50 |  |  | 20 |  |  |  |
+| 1901.1014 | 10.— |  |  |  |  |  | 40 | 25 | 10 |  | 20 |  |  | 4 |
+| 1901.1015 | 10.— |  |  |  |  |  | 40 | 15 | 18 |  | 20 |  |  | 4 |
+| 1901.1016 | 10.— |  |  |  |  |  | 40 | 10 | 18 |  | 20 |  |  | 4 |
+| 1901.1019 | 10.— |  |  |  |  |  | 40 | 4 | 18 |  | 20 |  |  | 4 |
+| 1901.1021 | 20.— |  | 30 |  |  |  | 55 |  |  |  | 18 |  |  |  |
+| 1901.1022 | 20.— |  |  |  |  | 35 | 65 |  |  |  |  |  |  |  |
+| 1901.2011 | 5.— |  |  |  |  |  | 50 |  | 10 |  |  | 8 |  | 5 |
+| 1901.2012 | 5.— |  |  |  |  |  | 50 |  | 10 |  |  | 8 |  | 5 |
+| 1901.2018 | 5.— |  |  |  |  |  | 50 |  | 10 |  |  | 8 |  | 5 |
+| 1901.2019 | 5.— |  |  |  |  |  | 50 |  | 10 |  |  | 8 |  | 5 |
+| 1901.2081 | 10.— |  |  |  |  |  | 55 | 5 |  | 40 |  |  |  |  |
+| 1901.2082 | 10.— |  |  |  |  |  | 70 | 10 |  | 20 |  |  |  |  |
+| 1901.2084 | 10.— |  |  |  |  |  | 52 | 10 |  | 10 | 15 | 8 |  | 5 |
+| 1901.2085 | 10.— |  |  |  |  |  | 52 | 8 |  | 4 | 15 | 8 |  | 5 |
+| 1901.2089 | 10.— |  |  |  |  |  | 52 | 6 |  | 1 | 15 | 8 |  | 5 |
+| 1901.2091 | 20.— |  |  |  |  |  | 50 |  |  | 50 |  |  |  |  |
+| 1901.2092 | 20.— |  |  |  |  |  | 50 |  |  | 22 | 25 |  |  |  |
+| 1901.2094 | 20.— |  |  |  |  |  | 55 |  |  | 12 | 20 |  |  | 10 |
+| 1901.2095 | 20.— |  |  |  |  |  | 55 |  |  | 6 | 20 |  |  | 10 |
+| 1901.2096 | 20.— |  |  |  |  |  | 55 |  |  | 3 | 20 |  |  | 10 |
+| 1901.2098 | 20.— |  |  |  |  |  | 90 |  |  |  | 20 |  |  |  |
+| 1901.9011 | 5.— |  |  |  |  |  | 60 |  | 5 |  |  | 2 |  | 5 |
+| 1901.9012 | 5.— |  |  |  |  |  | 60 |  | 5 |  |  | 2 |  | 5 |
+| 1901.9018 | 5.— |  |  |  |  |  | 60 |  | 5 |  |  | 2 |  | 5 |
+| 1901.9019 | 5.— |  |  |  |  |  | 60 |  | 5 |  |  | 2 |  | 5 |
+| 1901.9021 | 20.— |  |  |  | 166 |  |  |  |  |  |  |  |  |  |
+| 1901.9022 | 20.— |  |  |  | 140 |  |  |  |  |  |  |  |  |  |
+| 1901.9031 | 1.35 |  |  |  |  |  | 10 | 25 |  | 100 |  |  |  |  |
+| 1901.9032 | 3.— |  |  |  |  |  | 15 | 25 |  | 70 |  |  |  |  |
+| 1901.9033 | 25.— |  |  |  |  |  |  | 25 |  | 40 | 30 |  |  |  |
+| 1901.9034 | 37.— |  |  |  |  |  | 5 | 85 |  |  | 10 |  |  |  |
+| 1901.9035 | 31.— |  |  |  |  |  | 5 | 40 |  |  | 55 |  |  |  |
+| 1901.9036 | 41.— |  |  |  |  |  | 50 | 4 | 40 |  | 10 |  |  |  |
+| 1901.9037 | 1.— |  |  |  |  |  | 50 |  | 40 |  | 10 |  |  |  |
+| 1901.9041 | 44.— |  |  |  |  |  | 15 | 25 |  | 60 |  |  |  |  |
+| 1901.9042 | 44.— |  |  |  |  |  | 15 | 40 |  | 40 |  |  |  | 10 |
+| 1901.9043 | 44.— |  |  |  |  |  |  |  |  | 40 |  |  |  |  |
+| 1901.9044 | 44.— |  |  |  |  |  |  | 40 |  | 10 |  |  |  |  |
+| 1901.9045 | 44.— |  |  |  |  |  |  |  |  | 10 |  |  |  |  |
+| 1901.9046 | 44.— |  |  |  |  |  |  | 12 |  |  | 15 |  |  |  |
+| 1901.9047 | 44.— |  |  |  |  |  |  |  | 20 |  | 15 |  |  |  |
+| 1901.9081 | 10.— |  |  |  |  |  | 45 | 5 |  | 50 |  |  |  |  |
+| 1901.9082 | 10.— |  |  |  |  |  | 50 | 15 |  | 20 | 15 |  |  |  |
+| 1901.9089 | 10.— |  |  |  |  |  | 54 | 10 | 8 |  | 15 | 8 |  | 5 |
+| 1901.9091 | 20.— |  |  |  |  |  | 35 |  |  | 60 | 5 |  |  |  |
+| 1901.9092 | 20.— |  |  |  |  |  | 50 |  |  | 22 | 25 |  |  |  |
+| 1901.9093 | 20.— |  |  |  |  | 15 | 55 |  |  |  | 20 |  |  | 20 |
+| 1901.9094 | 20.— |  |  |  |  | 30 | 60 |  |  |  | 20 |  |  |  |
+| 1901.9095 | 20.— |  |  |  |  |  |  |  |  |  | 20 |  |  | 5 |
+| 1901.9096 | 20.— |  |  |  |  |  |  |  |  |  | 20 | 8 | 30 |  |
+| 1902.1110 | 3.— |  | 145 |  |  |  |  |  |  |  |  | 15 |  |  |
+| 1902.1190 | 3.— | 30 | 115 |  |  |  |  |  |  |  |  | 15 |  |  |
+| 1902.1910 | 3.— |  | 160 |  |  |  |  |  |  |  |  |  |  |  |
+| 1902.1990 | 3.— | 30 | 130 |  |  |  |  |  |  |  |  |  |  |  |
+| 1902.2000 | 44.— |  | 60 |  |  |  |  |  |  |  |  | 20 |  | 10 |
+| 1902.3000 | 44.— |  | 60 |  |  |  |  |  |  |  |  | 20 |  | 10 |
+| 1902.4011 | 3.— |  | 160 |  |  |  |  |  |  |  |  |  |  |  |
+| 1902.4019 | 3.— | 30 | 130 |  |  |  |  |  |  |  |  |  |  |  |
+| 1902.4090 | 44.— |  | 60 |  |  |  |  |  |  |  |  | 20 |  | 10 |
+| 1904.1010 | 44.— | 25 |  |  |  | 15 | 5 |  |  |  | 13 |  |  | 5 |
+| 1904.1090 | 1.— |  |  |  |  | 110 |  |  |  |  | 20 |  |  |  |
+| 1904.2000 | 44.— | 35 |  | 5 | 5 | 3 |  |  | 2 |  | 6 |  |  |  |
+| 1904.3000 | 10.— |  | 120 |  |  |  |  |  |  |  |  |  |  |  |
+| 1904.9010 | 5.— |  | 80 |  |  |  |  |  |  |  |  |  |  |  |
+| 1904.9090 | 44.— |  | 100 |  |  |  |  |  |  |  |  |  |  | 5 |
+| 1905.1010 | 15.— |  |  | 136 |  |  |  |  |  |  |  |  |  |  |
+| 1905.1020 | 60.— |  |  | 125 |  |  |  |  |  |  | 10 |  |  |  |
+| 1905.2011 | 60.— |  |  |  |  |  | 35 |  |  | 10 | 25 |  |  |  |
+| 1905.2012 | 60.— |  |  |  |  |  | 35 |  |  | 8 | 25 |  |  |  |
+| 1905.2013 | 60.— |  |  |  |  |  | 35 |  |  | 3 | 25 |  |  |  |
+| 1905.2020 | 60.— |  |  |  |  |  | 35 |  |  |  | 25 |  |  | 15 |
+| 1905.2030 | 60.— |  |  |  |  |  | 50 |  |  |  | 25 |  |  |  |
+| 1905.3111 | 60.— |  |  |  |  |  | 50 |  |  | 20 | 20 |  |  |  |
+| 1905.3112 | 60.— |  |  |  |  |  | 50 |  |  | 15 | 20 |  |  | 3 |
+| 1905.3113 | 60.— |  |  |  |  |  | 50 |  |  | 6 | 20 |  |  | 9 |
+| 1905.3114 | 60.— |  |  |  |  |  | 50 |  |  | 3 | 20 |  |  | 12 |
+| 1905.3191 | 60.— |  |  |  |  |  | 50 |  |  |  | 20 |  |  | 20 |
+| 1905.3192 | 60.— |  |  |  |  |  | 50 |  |  |  | 20 |  |  | 13 |
+| 1905.3193 | 60.— |  |  |  |  |  | 50 |  |  |  | 20 |  |  | 5 |
+| 1905.3194 | 60.— |  |  |  |  |  | 50 |  |  |  | 20 |  |  | 2.5 |
+| 1905.3210 | 27.— |  |  |  |  |  | 95 |  |  |  |  |  |  |  |
+| 1905.3220 | 60.— |  |  |  |  |  | 40 |  |  |  | 20 |  |  | 25 |
+| 1905.4010 | 27.— |  |  |  |  |  | 90 |  |  |  |  |  |  | 5 |
+| 1905.4021 | 60.— |  |  |  |  |  | 80 |  |  |  | 5 |  |  | 5 |
+| 1905.4029 | 60.— |  |  |  |  |  | 40 |  |  |  | 25 |  |  | 15 |
+| 1905.9025 | 1.— |  |  |  |  |  | 105 |  |  |  |  |  |  |  |
+| 1905.9029 | 1.— |  |  |  | 16 |  | 95 |  |  |  |  |  |  |  |
+| 1905.9031 | 15.— |  |  |  |  |  | 110 |  |  |  |  |  |  |  |
+| 1905.9032 | 15.— |  |  |  |  |  | 105 |  |  |  |  |  |  |  |
+| 1905.9039 | 15.— |  |  |  | 16 |  | 95 |  |  |  |  |  |  |  |
+| 1905.9071 | 5.— |  |  |  |  |  | 50 |  | 10 |  |  | 8 |  | 5 |
+| 1905.9072 | 5.— |  |  |  |  |  | 50 |  | 10 |  |  | 8 |  | 5 |
+| 1905.9078 | 5.— |  |  |  |  |  | 50 |  | 10 |  |  | 8 |  | 5 |
+| 1905.9079 | 5.— |  |  |  |  |  | 50 |  | 10 |  |  | 8 |  | 5 |
+| 1905.9081 | 27.— |  |  |  |  |  | 5 |  |  |  |  |  | 370 | 35 |
+| 1905.9082 | 27.— |  |  |  |  |  | 85 |  |  |  |  |  |  | 10 |
+| 1905.9083 | 60.— |  |  |  |  |  | 35 |  |  | 8 | 25 | 8 |  |  |
+| 1905.9084 | 60.— |  |  |  |  |  | 105 |  |  |  |  |  |  |  |
+| 1905.9085 | 60.— |  |  |  |  |  | 35 |  |  |  | 25 | 8 |  | 15 |
+| 1905.9086 | 60.— |  |  |  |  |  | 105 |  |  |  |  |  |  |  |
+| 1905.9089 | 60.— |  |  |  |  |  | 50 |  |  |  | 25 |  |  |  |
+| 2001.9020 | 10.— |  |  |  |  | 100 |  |  |  |  |  |  |  |  |
+| 2004.1012 | 10.— |  |  |  |  |  |  |  | 5 |  |  |  | 570 |  |
+| 2004.1014 | 10.— |  |  |  |  |  |  |  | 5 |  |  |  | 570 |  |
+| 2004.1092 | 10.— |  |  |  |  |  |  |  | 5 |  |  |  | 570 |  |
+| 2004.1094 | 10.— |  |  |  |  |  |  |  | 5 |  |  |  | 570 |  |
+| 2004.9013 | 10.— |  |  |  |  | 100 |  |  |  |  |  |  |  |  |
+| 2004.9043 | 10.— |  |  |  |  | 100 |  |  |  |  |  |  |  |  |
+| 2005.2011 | 10.— |  |  |  |  |  |  |  | 5 |  |  |  | 570 |  |
+| 2005.2012 | 10.— |  |  |  |  |  |  | 2 |  |  |  | 8 | 410 | 2 |
+| 2007.1000 | 10.— |  |  |  |  |  |  |  |  |  | 10 |  |  |  |
+| 2007.9120 | 10.— |  |  |  |  |  |  |  |  |  | 50 |  |  |  |
+| 2007.9921 | 10.— |  |  |  |  |  |  |  |  |  | 50 |  |  |  |
+| 2007.9929 | 10.— |  |  |  |  |  |  |  |  |  | 50 |  |  |  |
+| 2008.1110 | 44.— |  |  |  |  |  |  |  |  |  |  |  |  | 25 |
+| 2008.9998 | 10.— |  |  |  |  | 100 |  |  |  |  |  |  |  |  |
+| 2101.1211 | 44.— |  |  |  |  |  |  | 20 |  |  | 45 |  |  | 15 |
+| 2101.1291 | 44.— |  |  |  |  |  |  | 10 |  |  | 35 |  |  | 10 |
+| 2101.1299 | 44.— |  |  |  |  |  |  | 6 |  |  | 5 |  |  | 10 |
+| 2101.2011 | 44.— |  |  |  |  |  |  | 20 |  |  | 55 |  |  |  |
+| 2101.2091 | 44.— |  |  |  |  |  |  | 10 |  |  | 35 |  |  |  |
+| 2101.2099 | 44.— |  |  |  |  |  |  | 6 |  |  | 5 |  |  |  |
+| 2104.2000 | 2.— |  |  |  |  |  | 5 |  |  |  |  |  | 40 | 3 |
+| 2105.0010 | 10.— |  |  |  |  |  |  |  | 10 | 19 | 20 |  |  |  |
+| 2105.0020 | 10.— |  |  |  |  |  |  |  | 10 | 14 | 20 |  |  |  |
+| 2105.0030 | 10.— |  |  |  |  |  |  |  | 10 | 11 | 20 |  |  |  |
+| 2105.0040 | 10.— |  |  |  |  |  |  |  | 10 | 7 | 20 |  |  |  |
+| 2105.0051 | 10.— |  |  |  |  |  |  |  | 10 |  | 20 |  |  | 13 |
+| 2105.0052 | 10.— |  |  |  |  |  |  |  | 10 |  | 20 |  |  | 7 |
+| 2105.0053 | 10.— |  |  |  |  |  |  |  | 10 |  | 20 |  |  |  |
+| 2106.1011 | 44.— |  |  |  |  | 10 |  | 12 | 10 |  | 10 |  |  | 5 |
+| 2106.9021 | 120.— |  |  |  |  |  |  |  |  |  | 75 |  |  |  |
+| 2106.9022 | 120.— |  |  |  |  |  |  |  |  |  | 55 |  |  |  |
+| 2106.9023 | 120.— |  |  |  |  |  |  |  |  |  | 45 |  |  |  |
+| 2106.9040 | 44.— |  |  |  |  | 120 |  |  |  |  |  |  |  |  |
+| 2106.9050 | 44.— |  |  |  |  |  | 15 | 1 |  | 5 |  | 5 |  | 5 |
+| 2106.9060 | 44.— |  |  |  |  |  |  |  |  | 100 | 10 |  |  |  |
+| 2106.9061 | 44.— |  |  |  |  |  |  |  |  | 50 |  |  |  | 40 |
+| 2106.9062 | 44.— |  |  |  |  |  |  |  |  | 50 |  |  |  |  |
+| 2106.9063 | 44.— |  |  |  |  |  |  |  |  | 35 |  |  |  | 40 |
+| 2106.9064 | 44.— |  |  |  |  |  |  |  |  | 35 |  |  |  |  |
+| 2106.9065 | 44.— |  |  |  |  |  |  | 10 |  | 20 | 5 |  |  | 30 |
+| 2106.9066 | 44.— |  |  |  |  |  |  | 10 |  | 12 | 5 |  |  | 30 |
+| 2106.9067 | 44.— |  |  |  |  |  |  | 10 |  | 6 | 5 |  |  | 30 |
+| 2106.9068 | 44.— |  |  |  |  |  |  | 10 | 10 |  | 30 |  |  | 30 |
+| 2106.9069 | 44.— |  |  |  |  |  |  | 10 | 5 |  | 30 |  |  | 30 |
+| 2106.9071 | 44.— |  |  |  |  |  |  |  | 20 |  |  |  |  | 70 |
+| 2106.9072 | 44.— |  |  |  |  |  |  |  | 20 |  |  |  |  | 50 |
+| 2106.9073 | 44.— |  |  |  |  |  |  |  | 15 |  | 25 | 6 |  | 32 |
+| 2106.9074 | 44.— |  |  |  |  |  |  |  | 15 |  | 25 | 6 |  | 18 |
+| 2106.9075 | 44.— |  |  |  |  |  |  |  | 10 |  | 35 |  |  | 10 |
+| 2106.9076 | 44.— |  |  |  |  |  |  |  | 10 |  | 35 |  |  | 5 |
+| 2106.9094 | 44.— |  |  |  |  |  |  |  |  |  | 60 |  |  |  |
+| 2106.9095 | 44.— |  |  |  |  |  |  |  | 5 |  | 35 |  |  |  |
+| 2106.9096 | 44.— |  |  |  | 40 |  |  |  |  |  |  | 20 |  |  |
+| 2905.4300 | 1.50 |  |  |  |  |  |  |  |  |  | 300 |  |  |  |
+| 3501.1010 | 1.— |  |  |  |  |  |  |  | 301 |  |  |  |  |  |
+| 3501.1090 | 1.— |  |  |  |  |  |  |  | 301 |  |  |  |  |  |
+| 3501.9019 | 1.— |  |  |  |  |  |  |  | 301 |  |  |  |  |  |
+| 3501.9099 | 1.— |  |  |  |  |  |  |  | 301 |  |  |  |  |  |
+
+[^1]: RS 632.111.72
+[^2]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° gen. 2021 (RU 2020 6431).
+[^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^4]: RS 0.632.401.2
+[^5]: Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° gen. 2021 (RU 2020 6431).
+[^6]: [RU 2005 523, 2006 2861, 2010 3543]
