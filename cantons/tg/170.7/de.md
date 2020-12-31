@@ -3,16 +3,16 @@ jurisdiction: "TG"
 number: "170.7"
 title: "Gesetz über den Datenschutz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/184578/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/214082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17664"
 format: "pdf"
 ---
 
 170.7
 
-Gesetz über den Datenschutz
-vom 9. November 1987 (Stand 1. Juli 2012)
+Gesetz über den Datenschutz (TG DSG)
+vom 9. November 1987 (Stand 1. Januar 2021)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -56,7 +56,7 @@ Straftaten und die dafür verhängten Strafen oder Massnahmen.
 
 170.7
 
-Datenschutzgesetz (TG DSG)
+TG DSG
 
 Datensammlung ist jede nach Personen erschlossene oder erschliessbare Erfassung
 von Personendaten.
@@ -90,11 +90,11 @@ Person selbst zu erheben.
 
 2
 
-Datenschutzgesetz (TG DSG)
+170.7
+
+TG DSG
 
 § 7a *
-
-170.7
 
 Vorabkontrolle
 
@@ -133,7 +133,9 @@ Grenzüberschreitender Datenverkehr
 Organisationen unterliegen, die nicht Vertragspartei des Übereinkommens zum
 Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
 sind, nur übermittelt werden, wenn diese Staaten oder Organisationen einen angemessenen Schutz für die beabsichtigte Datenübermittlung bieten.
-2 Vorbehalten bleiben die Zustimmung der betroffenen Person im Einzelfall und Artikel 2 Absatz 2 des Zusatzprotokolls vom 8. November 2001 zum Abkommen gemäss Absatz 1.
+2 Vorbehalten bleiben die Zustimmung der betroffenen Person im Einzelfall und
+Art. 2 Abs. 2 des Zusatzprotokolls vom 8. November 2001 zum Abkommen gemäss
+Abs. 1.
 § 10
 Weitere Einschränkungen
 1 Die Bekanntgabe von Personendaten kann aus wichtigen öffentlichen oder schutzwürdigen privaten Interessen eingeschränkt oder mit Auflagen verbunden werden.
@@ -143,7 +145,7 @@ Weitere Einschränkungen
 170.7
 § 11
 
-Datenschutzgesetz (TG DSG)
+TG DSG
 
 Bearbeitung für nicht personenbezogene Zwecke
 
@@ -152,7 +154,7 @@ mehr personenbezogen verwendet oder weitergegeben und die Ergebnisse nicht so
 bekanntgegeben werden, dass Rückschlüsse auf Betroffene möglich sind.
 2 Das verantwortliche Organ darf Personendaten an Private bekanntgeben, sofern zusätzlich gewährleistet ist, dass sie nicht an Dritte weitergegeben werden und dass für
 die Datensicherung gesorgt ist.
-3 Werden die Personendaten ausschliesslich für nicht personenbezogene Zwecke bearbeitet, sind die §§ 4 Absatz 3 sowie 8 und 9 nicht anwendbar.
+3 Werden die Personendaten ausschliesslich für nicht personenbezogene Zwecke bearbeitet, sind § 4 Abs. 3 sowie § 8 und § 9 nicht anwendbar.
 1
 
 § 12
@@ -180,7 +182,7 @@ Zugriff unbefugter Personen geschützt sind. Es regelt die Zugangsberechtigung.
 
 4
 
-Datenschutzgesetz (TG DSG)
+TG DSG
 
 170.7
 
@@ -207,8 +209,7 @@ Zentrale Register
 Vernichtung, Archivierung
 1 Das verantwortliche Organ legt für jede Datensammlung fest, wann Personendaten
 zu vernichten sind.
-2 Vorbehalten bleiben Vorschriften des Regierungsrates über die Ablieferungspflicht
-an das Staatsarchiv oder an andere öffentliche Archive.
+2 Vorbehalten bleiben die Bestimmungen des Gesetzes über Aktenführung und Archivierung1). *
 
 4. Aufsicht
 § 17
@@ -219,19 +220,21 @@ Aufgaben unabhängig erfüllt. *
 1.
 Organe des Kantons sowie kantonaler öffentlich-rechtlicher Körperschaften
 und Anstalten,
-2.
-private Personen und Organe von privaten Organisationen, soweit ihnen
-kantonale öffentliche Aufgaben übertragen sind.
+1)
+
+RB 432.10
 
 5
 
 170.7
-3
 
-Datenschutzgesetz (TG DSG)
+TG DSG
 
-Die Gemeinden bezeichnen eigene Aufsichtsstellen. *
+2.
 
+private Personen und Organe von privaten Organisationen, soweit ihnen
+kantonale öffentliche Aufgaben übertragen sind.
+3 Die Gemeinden bezeichnen eigene Aufsichtsstellen. *
 § 18
 Aufgaben
 1 Der Beauftragte für den Datenschutz hat folgende Aufgaben:
@@ -263,25 +266,20 @@ Rechtsmittel einlegen;
 bei Verstössen gegen das Datenschutzgesetz Strafantrag stellen.
 2 Die verantwortlichen Organe haben den Beauftragten für den Datenschutz zu unterstützen.
 
+6
+
+TG DSG
+
+170.7
+
 5. Rechte der Betroffenen
 § 19
 Einsicht in Register
 1 Jedermann kann in die Register der Datensammlungen Einsicht nehmen.
-
-6
-
-Datenschutzgesetz (TG DSG)
-
 § 20
-
-170.7
-
 Einsicht in Daten
-
-Jedermann kann vom verantwortlichen Organ Einsicht in Daten verlangen, die über
+1 Jedermann kann vom verantwortlichen Organ Einsicht in Daten verlangen, die über
 ihn in einer im Register enthaltenen Datensammlung vorhanden sind.
-1
-
 § 20a * Unentgeltlichkeit
 1 Die Einsichtnahme und allfällige Auskunftserteilungen sind grundsätzlich unentgeltlich.
 2 Verursacht die Gewährung der Einsicht oder die Erteilung einer Auskunft einen
@@ -304,23 +302,25 @@ ohne weiteres zumutbar ist.
 3 Kann aufgrund der Natur der Daten weder die Richtigkeit noch die Unrichtigkeit
 von Personendaten bewiesen werden, insbesondere bei Werturteilen, kann die
 betroffene Person die Aufnahme einer Gegendarstellung verlangen. *
+
+7
+
+170.7
 § 23
+
+TG DSG
+
 Unterlassung, Beseitigung, Feststellung
-1 Ein Betroffener kann vom verantwortlichen Organ verlangen, dass:
+
+Ein Betroffener kann vom verantwortlichen Organ verlangen, dass:
 1.
 eine widerrechtliche Bearbeitung von Personendaten eingestellt oder unterlassen wird,
 2.
 Personendaten, die widerrechtlich erhoben, aufbewahrt oder verwendet worden sind, vernichtet und die Folgen der widerrechtlichen Bearbeitung beseitigt
 werden,
-
-7
-
-170.7
 3.
-
-Datenschutzgesetz (TG DSG)
-
 die Widerrechtlichkeit einer Bearbeitung festgestellt wird.
+1
 
 § 23a * Sperrung
 1 Wer ein schutzwürdiges Interesse glaubhaft macht, kann vom verantwortlichen Organ verlangen, dass es die Bekanntgabe von bestimmten Personendaten sperrt.
@@ -357,7 +357,7 @@ In Kraft gesetzt auf den 1. Januar 1989.
 
 170.7
 
-Datenschutzgesetz (TG DSG)
+TG DSG
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -365,6 +365,7 @@ Erlass
 § 7a
 § 9a
 § 13a
+§ 16 Abs. 2
 § 17 Abs. 1
 § 17 Abs. 3
 § 18 Abs. 2
@@ -384,6 +385,7 @@ Beschluss
 19.12.2007
 19.12.2007
 09.01.2012
+20.05.2020
 19.12.2007
 19.12.2007
 19.12.2007
@@ -403,6 +405,7 @@ Inkrafttreten
 05.12.2008
 05.12.2008
 01.07.2012
+01.01.2021
 05.12.2008
 05.12.2008
 05.12.2008
@@ -426,6 +429,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -441,6 +445,7 @@ ABl. 49/1988
 52/2007
 52/2007
 46/2011
+23/2020
 52/2007
 52/2007
 52/2007
