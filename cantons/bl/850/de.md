@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850"
 title: "Gesetz über die Sozial- und die Jugendhilfe"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/191902/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3444"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Sozial- und die Jugendhilfe * (Sozialhilfegesetz,
 SHG)
-Vom 21. Juni 2001 (Stand 1. Januar 2017)
+Vom 21. Juni 2001 (Stand 1. Januar 2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1, § 103, § 105 und § 107 Abs. 2 der Kantonsverfassung
@@ -90,8 +90,8 @@ Zuständigkeit
 Zuständig für die hilfesuchenden Personen ist die Gemeinde am Unterstützungswohnsitz der hilfesuchenden Person. Bei Personen ohne Unterstützungswohnsitz ist die Gemeinde am Aufenthaltsort der hilfesuchenden Person
 zuständig.
 2
-Für die Bestimmung des Unterstützungswohnsitzes, des Aufenthaltsortes und
-des Abschiebungsverbotes gelten die Vorschriften des Bundesgesetzes vom
+Für die Bestimmung des Unterstützungswohnsitzes, des Aufenthaltsorts und
+des Abschiebungsverbots gelten die Vorschriften des Bundesgesetzes vom
 24. Juni 19772) über die Zuständigkeit für die Unterstützung Bedürftiger sinngemäss.
 2.1 Materielle Unterstützungen
 § 4b *
@@ -174,18 +174,18 @@ Der Regierungsrat regelt das Mass der Unterstützungen und stuft sie nach
 der Grösse des Haushalts und Alterskategorie ab. Er kann sich dabei an den
 Richtlinien der Schweizerischen Konferenz für Sozialhilfe orientieren. *
 § 6a *
-Besitz, Unterhalt und Betrieb eines Motorfahrzeuges
+Besitz, Unterhalt und Betrieb eines Motorfahrzeugs
 1
 An die Aufwendungen für den Besitz, Unterhalt und Betrieb eines
-Motorfahrzeuges werden keine Unterstützungen gewährt, sofern es nicht aus
+Motorfahrzeugs werden keine Unterstützungen gewährt, sofern es nicht aus
 medizinischen oder beruflichen Gründen benötigt wird.
 2
-Sofern die Benützung eines Motorfahrzeuges nicht beruflich oder gesundheitlich benötigt wird, sind die Nummernschilder zu deponieren.
+Sofern die Benützung eines Motorfahrzeugs nicht beruflich oder gesundheitlich benötigt wird, sind die Nummernschilder zu deponieren.
 3
 Ein Motorfahrzeug, das durch Dritte dauerhaft zur Verfügung gestellt wird, gilt
 als sonstige Leistung Dritter. Wird es nicht aus medizinischen oder beruflichen
 Gründen benötigt, werden die Besitz-, Unterhalts- und Betriebskosten des
-Motorfahrzeuges von der materiellen Unterstützung in Abzug gebracht.
+Motorfahrzeugs von der materiellen Unterstützung in Abzug gebracht.
 § 7
 Einkünfte und Vermögen
 1
@@ -206,7 +206,8 @@ Ein gefestigtes Konkubinat ist anzunehmen:
 a.
 wenn seit mindestens 2 Jahren ein gemeinsamer Haushalt geführt wird,
 b.
-wenn die beiden Personen mit einem oder mehreren gemeinsamen Kindern zusammenleben oder
+wenn die beiden Personen mit 1 oder mehreren gemeinsamen Kindern
+zusammenleben oder
 c.
 bei in der Schweiz nicht anerkannten Eheschliessungen.
 § 8*
@@ -285,7 +286,7 @@ Umfang zurückzuerstatten, als ihr nachträglich gesetzliche oder vertragliche
 Leistungen Dritter für den Unterstützungszeitraum zufliessen.
 2
 Das unterstützende Gemeinwesen kann die Leistungen Dritter direkt bei diesen einfordern und mit der zurückzuerstattenden Unterstützung verrechnen.
-§ 13 *
+§ 13
 Rückerstattung aufgrund wirtschaftlicher Verhältnisse
 1
 Die unterstützte Person ist verpflichtet, bezogene Unterstützungen zurückzuerstatten, wenn sich ihre wirtschaftlichen Verhältnisse so weit gebessert haben, dass eine Rückerstattung ganz oder teilweise zumutbar ist. *
@@ -315,7 +316,7 @@ Die Rückerstattungsschuld ist unverzinslich. Sie ist in dem Umfang vererblich,
 soweit sie die Erbschaft nicht überschuldet.
 3
 Die Rückerstattungsforderungen gemäss den §§ 12 und 13 verjähren nach
-10 Jahren seit Ende des Unterstützungszeitraumes. *
+10 Jahren seit Ende des Unterstützungszeitraums. *
 4
 Die durch ein Grundpfand gesicherte Rückerstattung unterliegt keiner Verjährung. *
 
@@ -349,9 +350,9 @@ wie angenommen, ist die Überbrückungshilfe in eine Unterstützung umzuwandeln.
 Förderungsprogramme
 1
 Die Gemeinden bieten unterstützten Personen Programme an, die deren
-Arbeitsmarktfähigkeit fördern (kurz: Förderungsprogramme).
+Arbeitsmarktfähigkeit fördern (kurz: Förderungsprogramme). *
 2
-Sie können die Teilnahme an Förderungsprogrammen anordnen.
+Sie können die Teilnahme an Förderungsprogrammen anordnen. *
 3
 Die Förderungsprogramme umfassen alle zweckgerichteten Arten von Tätigkeiten, Schulungen und Weiterbildungen und sind auf bereits erfolgte Förderungsmassnahmen abzustimmen. Sie sind auf die Vereinbarkeit von beruflichen und familiären Aufgaben auszurichten und haben die Verbesserung der
 Geschlechtervertretung in den verschiedenen Funktionen zu fördern.
@@ -372,9 +373,10 @@ Der Regierungsrat legt die Betreuungspauschale fest.
 
 GS 34.0143
 
+8
+
 850
 
-8
 2
 
 Die Gemeinden überprüfen mindestens einmal jährlich den Grad der Leistungsreduktion.
@@ -400,33 +402,38 @@ Der Kanton bestimmt die anerkannten Fachstellen.
 Unterstützungen für stationäre Drogentherapien
 1
 Der Kanton gewährt bedürftigen Personen materielle Unterstützungen für stationäre, freiwillige oder aufgrund des Kindes- und Erwachsenenschutzrechts
-angeordnete Drogentherapien. Die Therapien müssen die Abstinenz und die
-Rehabilitation zum Ziel haben. *
+angeordnete Drogentherapien. Die Therapien müssen die Rehabilitation und
+so weit als möglich die Abstinenz zum Ziel haben. *
+2
+Bei Drogentherapien von Minderjährigen richtet der Kanton Beiträge aus, welche sich an den Bestimmungen der Jugendhilfe über die Beiträge an die Unterbringung in Wohnheimen orientieren. Die Unterhaltspflichtigen beteiligen sich
+gemäss § 28a an den Beiträgen. Der Regierungsrat regelt die Einzelheiten. *
+3
+Geht die Therapie über die Volljährigkeit hinaus, wird ab diesem Zeitpunkt
+eine Unterstützung gemäss Abs. 1 ausgerichtet. *
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+9
 5 Bevorschussung und Vollstreckungshilfe für Unterhaltsbeiträge *
 5.1 Bevorschussung
+
 § 22 *
 Unterhaltsbeiträge für Kinder
 1
 Der Kanton bevorschusst Kindern mit Niederlassung im Kanton die vormundschaftlich genehmigten oder gerichtlich verfügten Unterhaltsbeiträge, wenn ihre
-Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen.
+Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen. *
 2
-Die Bevorschussung erfolgt längstens bis zum vollendeten 20. Altersjahr.
+Die Bevorschussung erfolgt längstens bis zum vollendeten 20. Altersjahr. *
 § 23
 Einschränkungen
 1
 Die Unterhaltsbeiträge werden nur bis zur Höhe der maximalen vollständigen
 AHV-Waisen-rente bevorschusst.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-9
-
-850
-
 2
-
 Erzielt das Kind Einkünfte, wird die Bevorschussung entsprechend herabgesetzt. *
 3
 Keine Bevorschussung von Unterhaltsbeiträgen für Kinder erfolgt, wenn sich
@@ -457,7 +464,16 @@ der von der Kindesschutzbehörde genehmigten oder gerichtlich verfügten Unterha
 Er hilft geschiedenen oder getrennten Ehegatten mit Niederlassung im
 Kanton bei der Vollstreckung der gerichtlich verfügten Unterhaltsansprüche,
 wenn ihre Unterhaltspflichtigen der Zahlungspflicht nicht nachkommen. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+10
+
+850
+
 2bis
+
 Abs. 2 gilt auch für Personen in aufgelöster eingetragener Partnerschaft sowie für Partner und Partnerinnen in eingetragener Partnerschaft, deren Getrenntleben gerichtlich geregelt ist. *
 3
 Die Unterhaltspflichtigen sowie die unterhaltsberechtigten Ehegatten oder
@@ -467,15 +483,6 @@ Vollstreckungsgebühren ersatzpflichtig. *
 Unterhaltsberechtigte Ehegatten und Partner und Partnerinnen in guten
 wirtschaftlichen Verhältnissen entrichten im Falle einer erfolgreichen Vollstreckung eine Gebühr für die kantonale Hilfe bei der Vollstreckung ihrer Unterhaltsansprüche (kurz: Inkassogebühr). Die Inkassogebühr beträgt höchstens
 CHF 1'000.–. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-10
-
-850
-
 § 25a * Beschränkung bei der Inkassohilfe
 1
 Für fällig gewordene Unterhaltsbeiträge wird die Inkassohilfe nur gewährt,
@@ -500,6 +507,14 @@ Betreuung tags- oder nachtsüber gewährt.
 5
 Für die Alters- und Pflegeheime sowie für die Heime für Personen mit Behinderung gelten die speziellen Regelungen. *
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+11
+
+850
+
 7 Jugendhilfe *
 7.1 Heime, Pflegefamilien und Einrichtungen *
 § 27
@@ -515,16 +530,7 @@ Beratung sowie Aus- und Weiterbildung an. Er kann diese Aufgabe Privaten
 3
 Der Regierungsrat ist zum endgültigen Abschluss von Staatsverträgen über
 Wohnheime für Kinder und Jugendliche sowie über das Pflegekinderwesen ermächtigt. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-11
 7.2 Beiträge
-
 § 28 *
 Jugendhilfe
 1
@@ -552,9 +558,17 @@ Die Beteiligungspflicht gemäss Abs. 1 gilt auch für minderjährige Jugendliche
 Die finanzielle Leistungskraft der Unterhaltspflichtigen bestimmt sich unter
 Einbezug des Beistands der gesetzlich verpflichteten Personen sowie einer
 anderen Person in einer gefestigten Lebensgemeinschaft. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+12
 1quater
+
 Eine Lebensgemeinschaft gilt als gefestigt, wenn sie seit mindestens
-2 Jahren besteht oder wenn ihr eines oder mehrere Kinder entsprungen sind. *
+2 Jahren besteht oder wenn ihr 1 oder mehrere Kinder entsprungen sind. *
 2
 Der Regierungsrat legt eine obere Beteiligungsgrenze fest.
 § 29 *
@@ -574,14 +588,6 @@ Fachlichkeit. Die Abstufungen sind massgebend für die Beitragshöhe. *
 
 …
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-12
-
-850
-
 8 Besondere Vollzugsbestimmungen
 § 31
 Im Bereich der Unterstützung bedürftiger Personen
@@ -591,7 +597,7 @@ Die Gemeinden vollziehen die Bestimmungen über die Unterstützung bedürftiger 
 Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen,
 die in ihr Unterstützungswohnsitz haben. Vorbehalten bleibt die Weiterbelastung der Kosten aufgrund des Zuständigkeitsgesetzes 1). *
 3
-Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen, *
+Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen: *
 a. * die keinen Unterstützungswohnsitz und keinen Aufenthaltsort haben;
 b.
 für die der Kanton aufgrund des Zuständigkeitsgesetzes vergütungspflichtig ist.
@@ -607,13 +613,24 @@ a.
 weist den Gemeinden die Asylsuchenden anteilsmässig zu;
 b.
 richtet den Gemeinden die bundesrechtlliche Entschädigung aus;
+1) SR 851.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+13
+
+850
+
 c.
+
 sorgt für die Bereitstellung der bundesrechtlichen Programme für Asylsuchende;
 d.
 kann Erstaufnahmeheime führen.
 3
 Der Regierungsrat regelt die Einzelheiten.
-§ 33 *
+§ 33
 Im Bereich der Rückerstattung *
 1
 Die Gemeinde, die den Beschluss über die materielle Hilfe gefasst hat, klärt
@@ -625,17 +642,6 @@ Der Kanton übernimmt auf Gesuch einer Gemeinde die Prüfung und Geltendmachung 
 4
 Die Gemeinde entschädigt den Kanton für den Aufwand. Der Regierungsrat
 legt die Ansätze fest. *
-
-1) SR 851.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-13
-
-850
-
 § 34 *
 Im Bereich der Eingliederung bedürftiger Personen
 1
@@ -652,7 +658,8 @@ Im Bereich der Unterstützungen für stationäre Drogentherapien
 Der Kanton vollzieht die Bestimmungen über die Unterstützungen für stationäre Drogentherapien und trägt die damit zusammenhängenden Kosten. Vorbehalten bleibt Abs. 2.
 2
 Die Niederlassungsgemeinde vergütet dem Kanton 1/4 seiner Kosten für die
-Unterstützungen für eine stationäre Drogentherapie. *
+Unterstützungen für eine stationäre Drogentherapie. Davon ausgenommen
+sind die Kosten für die Beiträge des Kantons an Drogentherapien von Minderjährigen bis zum Erreichen der Volljährigkeit gemäss § 21 Abs. 2. *
 § 36
 Im Bereich der Jugendhilfe
 1
@@ -661,6 +668,13 @@ Der Kanton vollzieht die Bestimmungen über die Jugendhilfe und trägt die damit
 ... *
 3
 Die Trägerschaft für die Schulkosten von Kindern und Jugendlichen in anerkannten Heimen richtet sich nach den Bestimmungen des Bildungsgesetzes. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+14
+
+850
 
 9 Allgemeine Bestimmungen
 § 37
@@ -671,41 +685,32 @@ Gemeindeaufgaben dieses Gesetzes (kurz: Sozialhilfebehörde).
 2
 Die Gemeindeordnung bestimmt das Wahlorgan der Sozialhilfebehörde sowie
 die Zahl derer Mitglieder. Sie kann vorsehen, dass ein Mitglied dem Gemeinderat angehört. *
-§ 38 *
+§ 38
 Schweigepflicht
 1
 Personen, die mit dem Vollzug dieses Gesetzes und seiner Ausführungsbestimmungen betraut sind, haben über Angelegenheiten, die ihnen dabei zur
 Kenntnis gelangen, zu schweigen. *
 2
-Die Schweigepflicht entfällt insbesondere, wenn: *
+Die Schweigepflicht entfällt, insbesondere wenn: *
 a.
-die betroffene Person zur Auskunftserteilung ermächtigt hat,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-14
-
-850
-
+die betroffene Person zur Auskunftserteilung ermächtigt hat;
 b.
+eine Straftat zur Anzeige gebracht wird; oder
 c.
-
-eine Straftat zur Anzeige gebracht wird oder
 aufgrund einer gesetzlichen Bestimmung ein Auskunftsrecht oder eine
 Auskunftspflicht besteht.
-
 § 38a * Informationsbeschaffung
 1
-Die für den Vollzug dieses Gesetzes benötigten Informationen sind in 1. Linie
-im Rahmen der Mitwirkungspflicht gemäss § 11 Abs. 2 bei der Person, die Unterstützung beantragt oder beansprucht, zu beschaffen.
+Die für den Vollzug dieses Gesetzes benötigten Informationen sind in erster
+Linie im Rahmen der Mitwirkungspflicht gemäss § 11 Abs. 2 bei der Person,
+die Unterstützung beantragt oder beansprucht, zu beschaffen.
 2
 Ist dies nicht möglich oder sinnvoll, können die Informationen gestützt auf die
 nachstehenden Bestimmungen direkt bei Dritten eingeholt werden.
 3
 Können die benötigten Informationen gestützt auf Abs. 1 und 2 nicht eingeholt
 werden, kann sich die Sozialhilfebehörde Informationen gestützt auf eine bei
-der Person, die Unterstützung beantragt oder beansprucht, eingeholte Vollmacht beschaffen.
+der Person, die Unterstützung beantragt oder beansprucht, eingeholten Vollmacht beschaffen.
 § 38b * Weitergabe von Informationen unter den Sozialhilfebehörden
 1
 Die Sozialhilfebehörden können untereinander die für das Erfüllen der Sozialhilfeaufgaben zwingend erforderlichen Informationen austauschen, die für eine
@@ -719,6 +724,14 @@ a.
 die erfolgten Abklärungen bezüglich Subsidiaritäten;
 b.
 die ergangenen Verfügungen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+15
+
+850
+
 § 38c * Auskunftspflicht und Mitteilungsrecht
 1
 Können die Informationen gemäss § 38a Abs. 1 nicht bei der Person, die Unterstützung beantragt oder beansprucht, beschafft werden, sind gegenüber den
@@ -734,16 +747,7 @@ die Arbeitgeberinnen und Arbeitgeber von Personen, die Unterstützung
 beantragen oder beanspruchen;
 d.
 Vermieterinnen und Vermieter von Wohnraum an Personen, die Unterstützung beantragen oder beanspruchen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-15
 2
-
 Die in Abs. 1 genannten Personen und Behörden sind namentlich verpflichtet,
 Auskünfte zu erteilen zur Abklärung:
 a.
@@ -761,7 +765,7 @@ Sozialhilfe beantragen oder beanspruchen und die Informationen für die Abkläru
 § 39
 Verfügungen und Einsprache
 1
-Die Begründung, Aufhebung oder Änderung von Rechten und Pflichten aufgrund dieses Gesetzes erfolgt in Form von Verfügungen. ... *
+Die Begründung, Aufhebung oder Änderung von Rechten und Pflichten aufgrund dieses Gesetzes erfolgt in Form von Verfügungen. *
 2
 Erstinstanzliche Verfügungen der Gemeinden im Bereich der Unterstützung
 bedürftiger Personen sind durch Einsprache anfechtbar.
@@ -778,8 +782,19 @@ Vorbehalt von § 20 Abs. 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vo
 Die Kosten der unentgeltlichen Rechtspflege gehen:
 a.
 für das Einspracheverfahren zulasten der Gemeinde;
+1) SGS 175
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+16
 b.
+
 für das Beschwerdeverfahren zulasten des Kantons.
+
 § 40 *
 
 …
@@ -793,16 +808,6 @@ CHF 10‘000.– bestraft. Gehilfenschaft und Versuch sind strafbar.
 Beiträge an private Sozialinstitutionen
 1
 Die Gemeinden können privaten Sozialinstitutionen Beiträge ausrichten.
-1) SGS 175
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-16
-
 § 42
 Aufsicht und Fortbildung *
 1
@@ -836,7 +841,16 @@ c.
 der Arbeitsfähigkeit und
 d.
 der Einkommens- und Vermögensverhältnisse.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+17
 5
+
 Im Rahmen von Leistungsabklärungen werden Beweismittel gemäss
 § 9 Abs. 3 des Verwaltungsverfahrensgesetzes Basel-Landschaft 1) erhoben.
 6
@@ -853,34 +867,25 @@ Der Regierungsrat regelt die Einzelheiten.
 
 …
 
-1) SGS 175
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-17
 10 Schlussbestimmungen
-
 § 44
 Änderung des Einführungsgesetzes zur AHV und IV
 1
-Das Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) vom
-22. September 19941) wird wie folgt geändert: ...2)
+Das Einführungsgesetz vom 22. September 1994 2) zu den Bundesgesetzen
+über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung
+(EG AHVG/IVG - BL) wird wie folgt geändert: ... 3)
 § 45
 Änderung des Einführungsgesetzes zur Krankenversicherung
 1
-Das Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
-vom 25. März 19963) wird wie folgt geändert: ...4)
+Das Einführungsgesetz vom 25. März 19964) zum Bundesgesetz über die
+Krankenversicherung wird wie folgt geändert: ... 5)
 § 46
 Änderung des Gesundheitsgesetzes
 1
 Das Gesundheitsgesetz vom 10. Dezember
-geändert: ...6)
+geändert: ...7)
 
-1973 5)
+1973 6)
 
 wird
 
@@ -891,37 +896,28 @@ folgt
 § 47
 Änderung des Jugendstrafrechtspflegegesetzes
 1
-Das Gesetz vom 1. Dezember 1980 7) über die Jugendstrafrechtspflege wird
-wie folgt geändert: ...8)
-§ 48
-Änderung des Gemeindegesetzes
-1
-Das Gesetz über die Organisation und die Verwaltung der Gemeinden
-(Gemeindegesetz) vom 28. Mai 19709) wird wie folgt geändert: ...10)
-§ 49
-Änderung des Steuer- und Finanzgesetzes
-1
-Das Gesetz über die Staats- und Gemeindesteuern und den Finanzausgleich
-(Steuer- und Finanzgesetz) vom 7. Februar 197411) wird wie folgt geändert: ...12)
-§ 50
-Aufhebung bisherigen Rechts
-1
-Es werden aufgehoben:
-a.
-das Gesetz vom 24. September 1951 13) über die Kinder- und Erziehungsheime;
-1) SGS 831
-2) GS 34.154
-3) SGS 362
-4) GS 34.154
-5) GS 25.379, SGS 901
-6) GS 34.154
-7) GS 27.672, SGS 242
-8) GS 34.155
-9) SGS 180
-10) GS 34.155
-11) SGS 331
-12) GS 34.156
-13) GS 20.352, SGS 855
+Das Gesetz vom 1. Dezember 1980 8) über die Jugendstrafrechtspflege wird
+wie folgt geändert: ...9)
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+
+SGS 175
+SGS 831
+GS 34.154
+SGS 362
+GS 34.154
+GS 25.379
+GS 34.154
+GS 27.672
+GS 34.155
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -931,49 +927,59 @@ GS 34.0143
 
 850
 
+§ 48
+Änderung des Gemeindegesetzes
+1
+Das Gesetz vom 28. Mai 19701) über die Organisation und die Verwaltung der
+Gemeinden (Gemeindegesetz) wird wie folgt geändert: ... 2)
+§ 49
+Änderung des Steuer- und Finanzgesetzes
+1
+Das Gesetz vom 7. Februar 1974 3) über die Staats- und Gemeindesteuern
+und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt
+geändert: ...4)
+§ 50
+Aufhebung bisherigen Rechts
+1
+Es werden aufgehoben:
+a.
+das Gesetz vom 24. September 1951 5) über die Kinder- und Erziehungsheime;
 b.
-
 das Gesetz vom 29. April 1965 6) betreffend das Fürsorgewesen für Alkoholgefährdete;
+c.
 das Dekret vom 27. September 1965 7) über das Fürsorgewesen für Alkoholgefährdete;
+d.
 das Fürsorgegesetz vom 6. Mai 19748);
+e.
 das Fürsorgedekret vom 17. April 19759);
+f.
 die Verordnung von 17. Oktober 1983 10) über die Bevorschussung von
 Alimenten;
+g.
 die Verordnung vom 27. Mai 1997 11) über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
-§ 13 Absatz 2 des Ergänzungsleistungsgesetzes vom 15. Februar 1973 12)
+h.
+§ 13 Abs. 2 des Ergänzungsleistungsgesetzes vom 15. Februar 197312)
 zur AHV und IV,
-§ 16a Absatz 4 des Spitalgesetzes vom 24. Juni 197613);
+i.
+§ 16a Abs. 4 des Spitalgesetzes vom 24. Juni 197613);
+k.
 § 22 Satz 2 des Gesetzes vom 7. Januar 1980 14) über die Erbschafts- und
 die Schenkungssteuer.
 
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-k.
-
-§ 51
-Inkrafttreten
-1
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 15). Er kann ein
-gestaffeltes Inkrafttreten vorsehen.
-§ 52 *
-
-…
-
-6) GS 23.164, SGS 852
+1) SGS 180
+2) GS 34.155
+3) SGS 331
+4) GS 34.156
+5) GS 20.352, SGS 855
+6) GS 23.164
 7) GS 23.183, SGS 852.1
 8) GS 25.568, SGS 851
 9) GS 25.829, SGS 851.1
 10) GS 28.514, SGS 851.2
 11) GS 32.822, SGS 837.11
 12) GS 25.130, SGS 833
-13) GS 26.187, SGS 930
+13) GS 26.187
 14) GS 27.476, SGS 334
-15) Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -982,6 +988,25 @@ GS 34.0143
 850
 
 19
+
+§ 51
+Inkrafttreten
+1
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 11). Er kann ein
+gestaffeltes Inkrafttreten vorsehen.
+§ 52 *
+
+…
+
+11) Vom Regierungsrat am 25. September 2001 auf den 1. Januar 2002 in Kraft gesetzt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+20
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1004,45 +1029,15 @@ Erstfassung
 
 GS 34.0143
 
-01.12.1999
+05.06.2003
 
-01.01.2000
+01.08.2003
 
-§8
+§ 36 Abs. 2
 
-totalrevidiert
+geändert
 
-GS 2015.$$$
-
-01.12.1999
-
-01.01.2000
-
-§ 13
-
-totalrevidiert
-
-GS 2015.$$$
-
-01.12.1999
-
-01.01.2000
-
-§ 33
-
-totalrevidiert
-
-GS 2015.$$$
-
-01.12.1999
-
-01.01.2000
-
-§ 38
-
-totalrevidiert
-
-GS 2015.$$$
+GS 34.1134
 
 05.06.2003
 
@@ -1052,7 +1047,7 @@ GS 2015.$$$
 
 geändert
 
-GS 34.1130
+GS 34.1134
 
 10.06.2004
 
@@ -1062,7 +1057,7 @@ GS 34.1130
 
 eingefügt
 
-GS 35.304
+GS 35.0304
 
 23.06.2005
 
@@ -1072,7 +1067,17 @@ GS 35.304
 
 eingefügt
 
-GS 35.688
+GS 35.0688
+
+23.06.2005
+
+01.01.2006
+
+§ 33 Abs. 3
+
+geändert
+
+GS 35.0688
 
 26.01.2006
 
@@ -1142,7 +1147,7 @@ GS 35.1013
 
 eingefügt
 
-GS 35.1013
+GS 35.1014
 
 26.01.2006
 
@@ -1152,7 +1157,77 @@ GS 35.1013
 
 eingefügt
 
-GS 35.1013
+GS 35.1014
+
+26.01.2006
+
+01.01.2007
+
+§ 31 Abs. 3
+
+geändert
+
+GS 35.1014
+
+22.06.2006
+
+01.01.2007
+
+§ 16 Abs. 1
+
+geändert
+
+GS 35.0969
+
+22.06.2006
+
+01.01.2007
+
+§ 16 Abs. 2
+
+geändert
+
+GS 35.0969
+
+22.06.2006
+
+01.01.2007
+
+§ 19
+
+totalrevidiert
+
+GS 35.0969
+
+22.06.2006
+
+01.01.2007
+
+§ 52
+
+totalrevidiert
+
+GS 35.0970
+
+02.11.2006
+
+01.01.2007
+
+§ 8 Abs. 1
+
+geändert
+
+GS 36.0009
+
+02.11.2006
+
+01.01.2007
+
+§ 23 Abs. 3
+
+geändert
+
+GS 36.0009
 
 02.11.2006
 
@@ -1162,7 +1237,7 @@ GS 35.1013
 
 Titel geändert
 
-GS 36.9
+GS 36.0009
 
 02.11.2006
 
@@ -1172,7 +1247,7 @@ GS 36.9
 
 eingefügt
 
-GS 36.9
+GS 36.0009
 
 02.11.2006
 
@@ -1182,7 +1257,7 @@ GS 36.9
 
 geändert
 
-GS 36.9
+GS 36.0009
 
 02.11.2006
 
@@ -1192,7 +1267,7 @@ GS 36.9
 
 geändert
 
-GS 36.9
+GS 36.0010
 
 21.06.2007
 
@@ -1202,7 +1277,7 @@ GS 36.9
 
 geändert
 
-GS 36.268
+GS 36.0268
 
 21.06.2007
 
@@ -1212,7 +1287,7 @@ GS 36.268
 
 Titel geändert
 
-GS 36.268
+GS 36.0268
 
 21.06.2007
 
@@ -1222,7 +1297,7 @@ GS 36.268
 
 geändert
 
-GS 36.268
+GS 36.0268
 
 21.06.2007
 
@@ -1232,7 +1307,7 @@ GS 36.268
 
 eingefügt
 
-GS 36.268
+GS 36.0268
 
 21.06.2007
 
@@ -1242,7 +1317,7 @@ GS 36.268
 
 geändert
 
-GS 36.271
+GS 36.0271
 
 21.06.2007
 
@@ -1252,7 +1327,7 @@ GS 36.271
 
 eingefügt
 
-GS 36.371
+GS 36.0271
 
 21.02.2008
 
@@ -1262,7 +1337,7 @@ GS 36.371
 
 aufgehoben
 
-GS 36.690
+GS 36.0690
 
 25.06.2009
 
@@ -1272,7 +1347,7 @@ GS 36.690
 
 geändert
 
-GS 36.1180
+GS 36.1181
 
 25.06.2009
 
@@ -1282,7 +1357,7 @@ GS 36.1180
 
 aufgehoben
 
-GS 36.1180
+GS 36.1181
 
 26.11.2009
 
@@ -1292,7 +1367,7 @@ GS 36.1180
 
 geändert
 
-GS 37.62
+GS 37.0062
 
 26.11.2009
 
@@ -1302,7 +1377,7 @@ GS 37.62
 
 eingefügt
 
-GS 37.62
+GS 37.0062
 
 26.11.2009
 
@@ -1312,7 +1387,7 @@ GS 37.62
 
 eingefügt
 
-GS 37.62
+GS 37.0062
 
 26.11.2009
 
@@ -1322,57 +1397,7 @@ GS 37.62
 
 totalrevidiert
 
-GS 37.62
-
-26.11.2009
-
-01.07.2010
-
-Titel 5
-
-geändert
-
-GS 37.62
-
-26.11.2009
-
-01.07.2010
-
-§ 23 Abs. 2
-
-geändert
-
-GS 37.62
-
-26.11.2009
-
-01.07.2010
-
-§ 23 Abs. 3
-
-geändert
-
-GS 37.62
-
-26.11.2009
-
-01.07.2010
-
-Titel 5.2
-
-geändert
-
-GS 37.62
-
-26.11.2009
-
-01.07.2010
-
-§ 25 Abs. 2
-
-geändert
-
-GS 37.62
+GS 37.0062
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1380,7 +1405,7 @@ GS 34.0143
 
 850
 
-20
+21
 Beschluss
 
 Inkraft seit
@@ -1395,11 +1420,81 @@ Publiziert mit
 
 01.07.2010
 
+Titel 5
+
+geändert
+
+GS 37.0063
+
+26.11.2009
+
+01.07.2010
+
+§ 22 Abs. 2
+
+geändert
+
+GS 37.0063
+
+26.11.2009
+
+01.07.2010
+
+§ 23 Abs. 2
+
+geändert
+
+GS 37.0063
+
+26.11.2009
+
+01.07.2010
+
+§ 23 Abs. 3
+
+geändert
+
+GS 37.0063
+
+26.11.2009
+
+01.07.2010
+
+Titel 5.2
+
+geändert
+
+GS 37.0063
+
+26.11.2009
+
+01.07.2010
+
+§ 25 Abs. 1
+
+geändert
+
+GS 37.0063
+
+26.11.2009
+
+01.07.2010
+
+§ 25 Abs. 2
+
+geändert
+
+GS 37.0063
+
+26.11.2009
+
+01.07.2010
+
 § 25a
 
 eingefügt
 
-GS 37.62
+GS 37.0063
 
 26.11.2009
 
@@ -1409,7 +1504,17 @@ GS 37.62
 
 geändert
 
-GS 37.62
+GS 37.0063
+
+26.11.2009
+
+01.07.2010
+
+§ 28a Abs. 1bis
+
+eingefügt
+
+GS 37.0063
 
 26.11.2009
 
@@ -1419,7 +1524,7 @@ GS 37.62
 
 geändert
 
-GS 37.62
+GS 37.0063
 
 26.11.2009
 
@@ -1429,7 +1534,7 @@ GS 37.62
 
 geändert
 
-GS 37.62
+GS 37.0064
 
 26.11.2009
 
@@ -1439,7 +1544,7 @@ GS 37.62
 
 aufgehoben
 
-GS 37.62
+GS 37.0064
 
 26.11.2009
 
@@ -1449,7 +1554,27 @@ GS 37.62
 
 geändert
 
-GS 37.62
+GS 37.0064
+
+26.11.2009
+
+01.07.2010
+
+§ 33 Abs. 3
+
+geändert
+
+GS 37.0064
+
+26.11.2009
+
+01.07.2010
+
+§ 34 Abs. 2
+
+geändert
+
+GS 37.0064
 
 26.11.2009
 
@@ -1459,7 +1584,7 @@ GS 37.62
 
 geändert
 
-GS 37.62
+GS 37.0064
 
 26.11.2009
 
@@ -1469,7 +1594,7 @@ GS 37.62
 
 geändert
 
-GS 37.62
+GS 37.0064
 
 26.11.2009
 
@@ -1479,7 +1604,7 @@ GS 37.62
 
 geändert
 
-GS 37.62
+GS 37.0064
 
 08.03.2012
 
@@ -1489,17 +1614,17 @@ GS 37.62
 
 geändert
 
-wg. GS 37.893
+GS 37.0916
 
 08.03.2012
 
 01.01.2013
 
-§ 21 Abs. 1
+§ 22 Abs. 1
 
 geändert
 
-wg. GS 37.893
+GS 37.0916
 
 08.03.2012
 
@@ -1509,7 +1634,7 @@ wg. GS 37.893
 
 geändert
 
-wg. GS 37.893
+GS 37.0916
 
 08.03.2012
 
@@ -1519,7 +1644,7 @@ wg. GS 37.893
 
 geändert
 
-wg. GS 37.893
+GS 37.0916
 
 08.03.2012
 
@@ -1529,7 +1654,7 @@ wg. GS 37.893
 
 geändert
 
-wg. GS 37.893
+GS 37.0916
 
 08.03.2012
 
@@ -1539,7 +1664,7 @@ wg. GS 37.893
 
 geändert
 
-wg. GS 37.893
+GS 37.0916
 
 25.04.2013
 
@@ -1549,7 +1674,7 @@ wg. GS 37.893
 
 eingefügt
 
-GS 38.204
+GS 38.0204
 
 25.04.2013
 
@@ -1559,7 +1684,7 @@ Titel 3
 
 geändert
 
-GS 38.204
+GS 38.0204
 
 25.04.2013
 
@@ -1569,7 +1694,7 @@ GS 38.204
 
 totalrevidiert
 
-GS 38.204
+GS 38.0204
 
 25.04.2013
 
@@ -1579,57 +1704,7 @@ GS 38.204
 
 totalrevidiert
 
-GS 38.204
-
-25.04.2013
-
-01.01.2014
-
-§ 18
-
-totalrevidiert
-
-GS 38.204
-
-25.04.2013
-
-01.01.2014
-
-§ 19
-
-totalrevidiert
-
-GS 38.204
-
-25.04.2013
-
-01.01.2014
-
-§ 22
-
-totalrevidiert
-
-GS 38.204
-
-25.04.2013
-
-01.01.2014
-
-§ 34
-
-totalrevidiert
-
-GS 38.204
-
-25.04.2013
-
-01.01.2014
-
-§ 39 Abs. 1
-
-aufgehoben
-
-GS 38.204
+GS 38.0204
 
 25.04.2013
 
@@ -1639,7 +1714,57 @@ GS 38.204
 
 aufgehoben
 
-GS 38.204
+GS 38.0204
+
+25.04.2013
+
+01.01.2014
+
+§ 18
+
+totalrevidiert
+
+GS 38.0205
+
+25.04.2013
+
+01.01.2014
+
+§ 19
+
+totalrevidiert
+
+GS 38.0205
+
+25.04.2013
+
+01.01.2014
+
+§ 22
+
+totalrevidiert
+
+GS 38.0205
+
+25.04.2013
+
+01.01.2014
+
+§ 34
+
+totalrevidiert
+
+GS 38.0205
+
+25.04.2013
+
+01.01.2014
+
+§ 39 Abs. 1
+
+geändert
+
+GS 38.0205
 
 30.05.2013
 
@@ -1649,7 +1774,7 @@ GS 38.204
 
 geändert
 
-GS 38.229
+GS 38.0229
 
 30.05.2013
 
@@ -1659,7 +1784,7 @@ GS 38.229
 
 geändert
 
-GS 38.229
+GS 38.0229
 
 30.05.2013
 
@@ -1669,7 +1794,7 @@ GS 38.229
 
 geändert
 
-GS 38.229
+GS 38.0229
 
 30.05.2013
 
@@ -1679,7 +1804,7 @@ GS 38.229
 
 Titel geändert
 
-GS 38.229
+GS 38.0229
 
 30.05.2013
 
@@ -1689,7 +1814,7 @@ GS 38.229
 
 geändert
 
-GS 38.229
+GS 38.0229
 
 30.05.2013
 
@@ -1699,9 +1824,26 @@ GS 38.229
 
 geändert
 
-GS 38.229
+GS 38.0229
 
-30.06.2015
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+22
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+31.10.2013
 
 01.08.2015
 
@@ -1711,7 +1853,7 @@ eingefügt
 
 GS 2015.045
 
-30.06.2015
+31.10.2013
 
 01.08.2015
 
@@ -1721,7 +1863,7 @@ eingefügt
 
 GS 2015.045
 
-30.06.2015
+31.10.2013
 
 01.08.2015
 
@@ -1800,23 +1942,6 @@ GS 2015.071
 geändert
 
 GS 2015.071
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-21
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 10.09.2015
 
@@ -2128,6 +2253,23 @@ eingefügt
 
 GS 2015.071
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+23
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 10.09.2015
 
 01.01.2016
@@ -2227,23 +2369,6 @@ GS 2015.071
 Titel geändert
 
 GS 2015.071
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-22
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 10.09.2015
 
@@ -2405,13 +2530,63 @@ Inhalt geändert
 
 GS 2016.071
 
+19.11.2020
+
+01.01.2021
+
+§ 21 Abs. 1
+
+geändert
+
+GS 2021.007
+
+19.11.2020
+
+01.01.2021
+
+§ 21 Abs. 2
+
+eingefügt
+
+GS 2021.007
+
+19.11.2020
+
+01.01.2021
+
+§ 21 Abs. 3
+
+eingefügt
+
+GS 2021.007
+
+19.11.2020
+
+01.01.2021
+
+§ 35 Abs. 2
+
+geändert
+
+GS 2021.007
+
+19.11.2020
+
+01.01.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.007
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
 
 850
 
-23
+24
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2462,7 +2637,7 @@ GS 2016.071
 
 geändert
 
-GS 37.62
+GS 37.0062
 
 § 1 Abs. 2, lit. e.
 
@@ -2512,7 +2687,7 @@ GS 2016.071
 
 eingefügt
 
-GS 37.62
+GS 37.0062
 
 § 3a
 
@@ -2572,7 +2747,7 @@ GS 2015.071
 
 geändert
 
-GS 38.229
+GS 38.0229
 
 § 5 Abs. 2
 
@@ -2582,7 +2757,7 @@ GS 38.229
 
 geändert
 
-GS 38.229
+GS 38.0229
 
 § 5 Abs. 3
 
@@ -2592,7 +2767,7 @@ GS 38.229
 
 eingefügt
 
-GS 37.62
+GS 37.0062
 
 § 5 Abs. 3
 
@@ -2676,23 +2851,13 @@ GS 2015.071
 
 §8
 
-01.12.1999
-
-01.01.2000
-
-totalrevidiert
-
-GS 2015.$$$
-
-§8
-
 26.11.2009
 
 01.07.2010
 
 totalrevidiert
 
-GS 37.62
+GS 37.0062
 
 §8
 
@@ -2703,6 +2868,16 @@ GS 37.62
 Titel geändert
 
 GS 2015.071
+
+§ 8 Abs. 1
+
+02.11.2006
+
+01.01.2007
+
+geändert
+
+GS 36.0009
 
 § 8 Abs. 1
 
@@ -2752,7 +2927,7 @@ GS 2015.071
 
 geändert
 
-GS 38.229
+GS 38.0229
 
 § 11 Abs. 2, lit. b.
 
@@ -2802,7 +2977,7 @@ GS 2015.071
 
 eingefügt
 
-GS 38.204
+GS 38.0204
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2810,7 +2985,7 @@ GS 34.0143
 
 850
 
-24
+25
 Element
 
 Beschluss
@@ -2870,16 +3045,6 @@ GS 2015.071
 eingefügt
 
 GS 2015.071
-
-§ 13
-
-01.12.1999
-
-01.01.2000
-
-totalrevidiert
-
-GS 2015.$$$
 
 § 13 Abs. 1
 
@@ -2949,7 +3114,7 @@ Titel 3
 
 geändert
 
-GS 38.204
+GS 38.0204
 
 § 16
 
@@ -2959,7 +3124,27 @@ GS 38.204
 
 totalrevidiert
 
-GS 38.204
+GS 38.0204
+
+§ 16 Abs. 1
+
+22.06.2006
+
+01.01.2007
+
+geändert
+
+GS 35.0969
+
+§ 16 Abs. 2
+
+22.06.2006
+
+01.01.2007
+
+geändert
+
+GS 35.0969
 
 § 17
 
@@ -2969,7 +3154,7 @@ GS 38.204
 
 totalrevidiert
 
-GS 38.204
+GS 38.0204
 
 § 18
 
@@ -2979,7 +3164,17 @@ GS 38.204
 
 totalrevidiert
 
-GS 38.204
+GS 38.0205
+
+§ 19
+
+22.06.2006
+
+01.01.2007
+
+totalrevidiert
+
+GS 35.0969
 
 § 19
 
@@ -2989,7 +3184,7 @@ GS 38.204
 
 totalrevidiert
 
-GS 38.204
+GS 38.0205
 
 § 21 Abs. 1
 
@@ -2999,17 +3194,37 @@ GS 38.204
 
 geändert
 
-wg. GS 37.893
+GS 37.0916
 
 § 21 Abs. 1
 
-08.03.2012
+19.11.2020
 
-01.01.2013
+01.01.2021
 
 geändert
 
-wg. GS 37.893
+GS 2021.007
+
+§ 21 Abs. 2
+
+19.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2021.007
+
+§ 21 Abs. 3
+
+19.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2021.007
 
 Titel 5
 
@@ -3019,7 +3234,7 @@ Titel 5
 
 geändert
 
-GS 37.62
+GS 37.0063
 
 § 22
 
@@ -3029,7 +3244,27 @@ GS 37.62
 
 totalrevidiert
 
-GS 38.204
+GS 38.0205
+
+§ 22 Abs. 1
+
+08.03.2012
+
+01.01.2013
+
+geändert
+
+GS 37.0916
+
+§ 22 Abs. 2
+
+26.11.2009
+
+01.07.2010
+
+geändert
+
+GS 37.0063
 
 § 23 Abs. 2
 
@@ -3039,7 +3274,17 @@ GS 38.204
 
 geändert
 
-GS 37.62
+GS 37.0063
+
+§ 23 Abs. 3
+
+02.11.2006
+
+01.01.2007
+
+geändert
+
+GS 36.0009
 
 § 23 Abs. 3
 
@@ -3049,7 +3294,7 @@ GS 37.62
 
 geändert
 
-GS 37.62
+GS 37.0063
 
 Titel 5.2
 
@@ -3059,7 +3304,7 @@ Titel 5.2
 
 geändert
 
-GS 37.62
+GS 37.0063
 
 § 25
 
@@ -3069,7 +3314,17 @@ GS 37.62
 
 Titel geändert
 
-GS 36.9
+GS 36.0009
+
+§ 25 Abs. 1
+
+26.11.2009
+
+01.07.2010
+
+geändert
+
+GS 37.0063
 
 § 25 Abs. 1
 
@@ -3079,7 +3334,7 @@ GS 36.9
 
 geändert
 
-wg. GS 37.893
+GS 37.0916
 
 § 25 Abs. 2
 
@@ -3089,7 +3344,7 @@ wg. GS 37.893
 
 geändert
 
-GS 37.62
+GS 37.0063
 
 § 25 Abs. 2bis
 
@@ -3099,7 +3354,7 @@ GS 37.62
 
 eingefügt
 
-GS 36.9
+GS 36.0009
 
 § 25 Abs. 3
 
@@ -3109,7 +3364,7 @@ GS 36.9
 
 geändert
 
-GS 36.9
+GS 36.0009
 
 § 25 Abs. 4
 
@@ -3119,7 +3374,7 @@ GS 36.9
 
 eingefügt
 
-GS 35.688
+GS 35.0688
 
 § 25 Abs. 4
 
@@ -3129,7 +3384,7 @@ GS 35.688
 
 geändert
 
-GS 36.9
+GS 36.0010
 
 § 25a
 
@@ -3139,7 +3394,7 @@ GS 36.9
 
 eingefügt
 
-GS 37.62
+GS 37.0063
 
 § 26 Abs. 5
 
@@ -3150,6 +3405,23 @@ GS 37.62
 geändert
 
 GS 2016.071
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+26
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 Titel 7
 
@@ -3231,23 +3503,6 @@ totalrevidiert
 
 GS 35.1013
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-25
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 28 Abs. 2
 
 08.03.2012
@@ -3256,7 +3511,7 @@ Publiziert mit
 
 geändert
 
-wg. GS 37.893
+GS 37.0916
 
 § 28 Abs. 3
 
@@ -3266,7 +3521,7 @@ wg. GS 37.893
 
 geändert
 
-wg. GS 37.893
+GS 37.0916
 
 § 28a
 
@@ -3276,7 +3531,7 @@ wg. GS 37.893
 
 eingefügt
 
-GS 35.1013
+GS 35.1014
 
 § 28a Abs. 1
 
@@ -3286,7 +3541,17 @@ GS 35.1013
 
 geändert
 
-GS 37.62
+GS 37.0063
+
+§ 28a Abs. 1bis
+
+26.11.2009
+
+01.07.2010
+
+eingefügt
+
+GS 37.0063
 
 § 28a Abs. 1bis
 
@@ -3296,11 +3561,11 @@ GS 37.62
 
 geändert
 
-wg. GS 37.893
+GS 37.0916
 
 § 28a Abs. 1ter
 
-30.06.2015
+31.10.2013
 
 01.08.2015
 
@@ -3310,7 +3575,7 @@ GS 2015.045
 
 § 28a Abs. 1quater
 
-30.06.2015
+31.10.2013
 
 01.08.2015
 
@@ -3336,7 +3601,7 @@ GS 2016.071
 
 geändert
 
-GS 36.271
+GS 36.0271
 
 § 29 Abs. 1bis
 
@@ -3346,7 +3611,7 @@ GS 36.271
 
 eingefügt
 
-GS 36.371
+GS 36.0271
 
 § 29 Abs. 2
 
@@ -3356,7 +3621,7 @@ GS 36.371
 
 geändert
 
-GS 36.268
+GS 36.0268
 
 § 30
 
@@ -3366,7 +3631,7 @@ GS 36.268
 
 Titel geändert
 
-GS 36.268
+GS 36.0268
 
 § 30 Abs. 1
 
@@ -3376,7 +3641,7 @@ GS 36.268
 
 geändert
 
-GS 36.268
+GS 36.0268
 
 § 30 Abs. 2
 
@@ -3386,7 +3651,7 @@ GS 36.268
 
 eingefügt
 
-GS 35.1013
+GS 35.1014
 
 § 30a
 
@@ -3396,7 +3661,7 @@ GS 35.1013
 
 eingefügt
 
-GS 36.268
+GS 36.0268
 
 § 30a
 
@@ -3416,7 +3681,7 @@ GS 2016.071
 
 geändert
 
-GS 37.62
+GS 37.0063
 
 § 31 Abs. 2
 
@@ -3430,13 +3695,23 @@ GS 2015.071
 
 § 31 Abs. 3
 
+26.01.2006
+
+01.01.2007
+
+geändert
+
+GS 35.1014
+
+§ 31 Abs. 3
+
 26.11.2009
 
 01.07.2010
 
 geändert
 
-GS 37.62
+GS 37.0064
 
 § 31 Abs. 3, lit. a.
 
@@ -3456,17 +3731,7 @@ GS 2015.071
 
 aufgehoben
 
-GS 37.62
-
-§ 33
-
-01.12.1999
-
-01.01.2000
-
-totalrevidiert
-
-GS 2015.$$$
+GS 37.0064
 
 § 33
 
@@ -3476,7 +3741,7 @@ GS 2015.$$$
 
 Titel geändert
 
-GS 38.229
+GS 38.0229
 
 § 33 Abs. 1
 
@@ -3486,7 +3751,7 @@ GS 38.229
 
 geändert
 
-GS 37.62
+GS 37.0064
 
 § 33 Abs. 1
 
@@ -3506,7 +3771,7 @@ GS 2015.071
 
 geändert
 
-GS 38.229
+GS 38.0229
 
 § 33 Abs. 2
 
@@ -3520,13 +3785,33 @@ GS 2015.071
 
 § 33 Abs. 3
 
+23.06.2005
+
+01.01.2006
+
+geändert
+
+GS 35.0688
+
+§ 33 Abs. 3
+
+26.11.2009
+
+01.07.2010
+
+geändert
+
+GS 37.0064
+
+§ 33 Abs. 3
+
 30.05.2013
 
 01.01.2014
 
 geändert
 
-GS 38.229
+GS 38.0229
 
 § 33 Abs. 3
 
@@ -3548,6 +3833,23 @@ eingefügt
 
 GS 2015.071
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+27
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 34
 
 25.04.2013
@@ -3556,7 +3858,17 @@ GS 2015.071
 
 totalrevidiert
 
-GS 38.204
+GS 38.0205
+
+§ 34 Abs. 2
+
+26.11.2009
+
+01.07.2010
+
+geändert
+
+GS 37.0064
 
 § 34 Abs. 2
 
@@ -3586,7 +3898,17 @@ GS 2015.071
 
 geändert
 
-GS 37.62
+GS 37.0064
+
+§ 35 Abs. 2
+
+19.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2021.007
 
 § 36 Abs. 1
 
@@ -3596,7 +3918,17 @@ GS 37.62
 
 geändert
 
-GS 36.1180
+GS 36.1181
+
+§ 36 Abs. 2
+
+05.06.2003
+
+01.08.2003
+
+geändert
+
+GS 34.1134
 
 § 36 Abs. 2
 
@@ -3606,7 +3938,7 @@ GS 36.1180
 
 aufgehoben
 
-GS 36.1180
+GS 36.1181
 
 § 36 Abs. 3
 
@@ -3616,7 +3948,7 @@ GS 36.1180
 
 geändert
 
-GS 34.1130
+GS 34.1134
 
 § 37 Abs. 2
 
@@ -3626,17 +3958,7 @@ GS 34.1130
 
 geändert
 
-GS 37.62
-
-§ 38
-
-01.12.1999
-
-01.01.2000
-
-totalrevidiert
-
-GS 2015.$$$
+GS 37.0064
 
 § 38 Abs. 1
 
@@ -3657,23 +3979,6 @@ GS 2015.071
 eingefügt
 
 GS 2015.071
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-26
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 38a
 
@@ -3711,9 +4016,9 @@ GS 2015.071
 
 01.01.2014
 
-aufgehoben
+geändert
 
-GS 38.204
+GS 38.0205
 
 § 39a
 
@@ -3723,7 +4028,7 @@ GS 38.204
 
 eingefügt
 
-GS 35.304
+GS 35.0304
 
 § 39a Abs. 2
 
@@ -3733,7 +4038,7 @@ GS 35.304
 
 geändert
 
-GS 37.62
+GS 37.0064
 
 § 40
 
@@ -3793,7 +4098,17 @@ GS 2015.071
 
 aufgehoben
 
-GS 36.690
+GS 36.0690
+
+§ 52
+
+22.06.2006
+
+01.01.2007
+
+totalrevidiert
+
+GS 35.0970
 
 § 52
 
@@ -3803,11 +4118,11 @@ GS 36.690
 
 aufgehoben
 
-GS 38.204
+GS 38.0204
 
 Anhang 1
 
-30.06.2015
+31.10.2013
 
 01.08.2015
 
@@ -3835,6 +4150,16 @@ Inhalt geändert
 
 GS 2016.071
 
+Anhang 1
+
+19.11.2020
+
+01.01.2021
+
+Inhalt geändert
+
+GS 2021.007
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
@@ -3849,140 +4174,122 @@ SGS-Nr.
 
 GS-Nr.
 
-34.143
+34.0143
 
-Erlassdatum 21. Juni 2001 (LRV 2000-092)
+Erlassdatum 21.06.2001 (2000-092, Erlass des Sozialhilfegesetzes)
 In Kraft seit
 
-1. Januar 2002
+01.01.2002
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+19.11.2020 2021.007
 
-29.09.2016
+01.01.2021 2020/314, Stationäre Drogentherapien
+von Minderjährigen
 
-2016.071
+29.09.2016 2016.071
 
-01.01.2017
+01.01.2017 2015-243, Erlass Behindertenhilfegesetz
 
-LRV 2015-243
+10.09.2015 2015.071
 
-10.09.2015
+01.01.2016 2015-125, Teilrevision wegen diverser
+Vorstösse aus Landrat und Gemeinden
 
-2015.071
+31.10.2013 2015.045
 
-01.01.2016
-
-LRV 2015-125
-
-31.10.2013
-
-2015.045
-
-01.08.2015
-
-LRV 2013-137
+01.08.2015 2013-137, Reduktion Subventionen
+durch neue Berechnungsgrundlage
 
 30.05.2013
 
-38.229
+38.0229
 
-01.01.2014
+01.01.2014 2013-067, Aufhebung Verwandtenunterstützungspflicht
 
 25.04.2013
 
-38.204
+38.0204
 
-01.01.2014
+01.01.2014 2012-162, Eingliederung unterstützungsberechtigter Personen
 
 08.03.2012
 
-37.893
+37.0916
 
-01.01.2013
+01.01.2013 2011-295, EG ZGB (Kindes- und Erwachsenenschutzrecht)
 
 26.11.2009
 
-37.62
+37.0062
 
-01.07.2010
+01.07.2010 2009-069, Anpassung an bundesgerichtliche Rechtsprechung zum Thema
+Konkubinat
 
 25.06.2009
 
 36.1180
 
-01.01.2010
-
-Mit Finanzhaushaltsgesetz
+01.01.2010 2009-078, Totalrevision Finanzausgleichsgesetz
 
 21.02.2008
 
-36.690
+36.0690
 
-01.09.2008
-
-LRV 2007-274
+01.09.2008 2007-174, Kantonales Statistikgesetz
 
 21.06.2007
 
-36.271
+36.0268
 
-01.01.2008
+01.01.2008 2007-021, Gesetz über die Umsetzung
 
-LRV 2007-021
+36.0271
+
+NFA und die Lastenverteilung auf Kanton und Gemeinden
 
 02.11.2006
 
-36.9
+36.0009
 
-01.01.2007
-
-LRV 2006-163
+01.01.2007 2006-163, Anpassung von Erlassen an
+die Bundesgesetzgebung über die eingetragene Partnerschaft gleichgeschlechtlicher Paare
 
 22.06.2006
 
-35.969
+35.0969
 
-01.01.2007
+01.01.2007 2006-091, Eingliederung unterstützungsberechtigter Personen
 
 26.01.2006
 
 35.1013
 
-01.01.2007
+01.01.2007 2005-150, Revision Pflegekinderrecht
 
 23.06.2005
 
-35.688
+35.0688
 
-01.01.2006
-
-LRV 2005-076
+01.01.2006 2005-076, Entlastungspaket GAP
 
 10.06.2004
 
-35.304
+35.0304
 
-01.01.2005
-
-LRV 2004-001
+01.01.2005 2004-001, Teilrevision Verwaltungsverfahrensgesetz
 
 05.06.2003
 
 34.1130
 
-01.08.2003
-
-LRV 2002-223
-
-wg. Kindesschutz; EG ZGB
+01.08.2003 2002-223, Erlass des Finanzausgleichsgesetzes
