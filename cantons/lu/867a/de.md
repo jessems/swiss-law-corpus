@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "867a"
 title: "Verordnung zum Betreuungs- und Pflegegesetz"
 lang: "de"
-version: "2017-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/867a/versions/2966/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/867a/versions/3677/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11795"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Betreuungs- und Pflegegesetz \*
 
 (BPV)
 
-vom 30.11.2010 (Stand 01.02.2017)
+vom 30.11.2010 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -113,7 +113,7 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 <sup>1</sup> Die Leistungserbringer der ambulanten Krankenpflege führen eine Leistungsstatistik sowie eine Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger umfasst. Für die Kostenrechnung ist das Finanzmanual 2011 des "Spitex Verbandes Schweiz" massgebend.
 
-<sup>2</sup> Die Leistungserbringer der Krankenpflege im Pflegeheim sowie die Tages- und Nachtstrukturen führen eine Leistungsstatistik sowie eine Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger umfasst. Für die Kostenrechnung sind die Handbücher «Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime 2011» sowie «Anlagebuchhaltung für Alters- und Pflegeheime» von Curaviva, H+ die Spitäler der Schweiz und SenéSuisse massgebend. Bei mehreren Betriebsstandorten sind die Kostenrechnung und die Leistungsstatistik pro Zahlstellenregister-Nummer (ZSR-Nummer) zu führen.
+<sup>2</sup> Die Leistungserbringer der Krankenpflege im Pflegeheim sowie die Tages- und Nachtstrukturen führen eine Leistungsstatistik sowie eine Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger umfasst. Für die Kostenrechnung sind die Handbücher «Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime, Version 2019» sowie «Anlagebuchhaltung für Alters- und Pflegeheime, Version 2019» von Curaviva Schweiz, H+ Die Spitäler der Schweiz und Senesuisse massgebend. Bei mehreren Betriebsstandorten sind die Kostenrechnung und die Leistungsstatistik pro Zahlstellenregister-Nummer (ZSR-Nummer) zu führen. \*
 
 <sup>3</sup> Die Dienststelle Soziales und Gesellschaft erlässt nach Rücksprache mit dem Finanzdepartement Weisungen zur Gewährleistung einer einheitlichen Kostenrechnung.
 
@@ -187,34 +187,45 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 ###### § 5c \* Aufsicht
 
-<sup>1</sup> Der Regierungsrat ernennt für die Aufsicht und die Kontrolle über die Beitragserhebung und -verteilung der Verbände sowie für die Evaluation der Förderung der Ausbildung eine Kommission. Dieser gehören je eine Vertretung des SKL, der Association Spitex privée Suisse, von Curaviva Luzern, des Verbandes Luzerner Gemeinden und des Gesundheits- und Sozialdepartementes an. Die Gemeindevertretung führt den Vorsitz. Im Übrigen konstituiert sich die Kommission selbst. \*
+<sup>1</sup> Der Regierungsrat ernennt für die Aufsicht und die Kontrolle über die Beitragserhebung und -verteilung der Verbände sowie für die Evaluation der Förderung der Ausbildung eine Kommission. Dieser gehören je eine Vertretung des SKL, der Association Spitex privée Suisse, von Curaviva Luzern, von Senesuisse, des Verbandes Luzerner Gemeinden und des Gesundheits- und Sozialdepartementes an. Die Gemeindevertretung führt den Vorsitz. Im Übrigen konstituiert sich die Kommission selbst. \*
+
+<sup>1<sup>bis</sup></sup> Die Kommission kann für die Kontrolle der Beitragserhebung und -verteilung Dritte beiziehen. Die beitragserhebenden und -verteilenden Verbände haben diesen Einsicht in die Unterlagen zu gewähren und Auskunft zu erteilen. \*
 
 <sup>2</sup> Die Verbände erstellen jährlich einen Bericht zuhanden der Kommission. Dieser gibt insbesondere Aufschluss über die eingezogenen und die ausbezahlten Ausbildungsbeiträge.
+
+<sup>2<sup>bis</sup></sup> Die Kommission hat spätestens drei Jahre nach Einführung der Möglichkeit zur Übertragung von Ausbildungsleistungen gemäss § 5f Absatz 3 deren Auswirkungen zu überprüfen und dem Regierungsrat einen Bericht vorzulegen. \*
 
 <sup>3</sup> Die Verbände, die Gemeinden und der Kanton tragen die Kosten ihrer Vertretung selbst.
 
 ###### § 5d \* Geltungsbereich
 
-<sup>1</sup> Zur Leistung eines Ausbildungsbeitrages an den sachlich zuständigen Verband verpflichtet sind Spitex-Organisationen, Tages- und Nachtstrukturen und Pflegeheime, \*
+<sup>1</sup> Zur Leistung eines Ausbildungsbeitrages an den sachlich zuständigen Verband verpflichtet sind Spitex-Organisationen, Tages- und Nachtstrukturen und Pflegeheime, die im Kanton Luzern Leistungen gemäss Artikel 25a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^3] erbringen. \*
 
-- a. welche für im Kanton Luzern erbrachte Pflegeleistungen Beiträge nach dem Pflegefinanzierungsgesetz[^3] erhalten und
-- b. \* welche sich nicht bereits mittels Verbandsbeitrag, welcher unmittelbar der finanziellen Unterstützung der Ausbildung von Betreuungs- und Pflegepersonal in den Betrieben dient, an der Ausbildung beteiligen, Zahlungen in einen Berufsbildungsfonds nach Artikel 60 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^4] leisten oder einer Ausbildungsverpflichtung nach den Bestimmungen des Spitalgesetzes vom 11. September 2006[^5] unterstehen.
+- a. \* …
+- b. \* …
+
+<sup>1<sup>bis</sup></sup> Leistungserbringer, die sich mittels Verbandsbeitrag, welcher der finanziellen Unterstützung der Ausbildung von Betreuungs- und Pflegepersonal in den Betrieben dient, an der Ausbildung beteiligen oder einer Ausbildungsverpflichtung nach den Bestimmungen des Spitalgesetzes vom 11. September 2006[^4] unterstehen, sind von der Beitragsverpflichtung befreit. \*
+
+<sup>1<sup>ter</sup></sup> Die Ausbildungsverpflichtung für neue Leistungserbringer entsteht bei Betriebseröffnung in der ersten Jahreshälfte ab dem auf die Neueröffnung folgenden Kalenderjahr, bei Betriebseröffnung in der zweiten Jahreshälfte ab dem übernächsten Kalenderjahr. \*
+
+<sup>1<sup>quater</sup></sup> Die Dienststelle Soziales und Gesellschaft meldet dem zur Beitragserhebung ermächtigten Verband jeweils zu Jahresbeginn die Pflegeheime sowie die Tages- und Nachtstrukturen, denen sie im Vorjahr erstmals eine Bewilligung nach § 1a erteilt hat. Die Gemeinden melden dem zur Beitragserhebung ermächtigten Verband die Spitex-Organisationen, denen sie im Vorjahr erstmals eine Bewilligung nach § 39 des Gesundheitsgesetzes vom 13. September 2005 (GesG)[^5] erteilt haben, und die Spitex-Organisationen, für deren Pflegeleistungen sie im Vorjahr Restfinanzierungsbeiträge nach Artikel 25a Absatz 5 KVG[^6] geleistet haben. \*
 
 <sup>2</sup> Als Betreuungs- und Pflegepersonal gelten die Angehörigen folgender Berufe: \*
 
-- a. Ausbildungsniveau Assistenzstufe
+- a. \* Ausbildungsniveau Sekundarstufe II EBA (Assistenzstufe)
   -  Assistent oder Assistentin Gesundheit und Soziales EBA
-- b. Ausbildungsniveau Sekundarstufe II
+- b. \* Ausbildungsniveau Sekundarstufe II EFZ
   -  Fachmann oder Fachfrau Gesundheit (FaGe) EFZ
-  -  Fachmann oder Fachfrau Langzeitpflege und -betreuung FA
+  -  …
   -  Fachmann oder Fachfrau Betreuung (FaBe) EFZ
 - c. Ausbildungsniveau Tertiärstufe
   -  dipl. Pflegefachmann oder dipl. Pflegefachfrau HF
   -  dipl. Pflegefachmann oder dipl. Pflegefachfrau FH
+  -  Fachmann oder Fachfrau Langzeitpflege und -betreuung FA
 
 ###### § 5e \* Bemessung der zu erbringenden Ausbildungsleistung
 
-<sup>1</sup> Der sachlich zuständige Verband bestimmt für jeden Leistungserbringer jährlich die zu erbringende Ausbildungsleistung für das laufende Jahr. Diese entspricht dem Total der Soll-Werte für die Betreuungs- und Pflegeberufe der drei Ausbildungsniveaus. \*
+<sup>1</sup> Der sachlich zuständige Verband bestimmt für jeden Leistungserbringer jährlich die zu erbringende Ausbildungsleistung für das laufende Jahr. Diese entspricht dem Total der Soll-Werte für die Betreuungs- und Pflegeberufe der drei Ausbildungsniveaus, abzüglich der für das entsprechende Jahr in einen Berufsbildungsfonds nach Artikel 60 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002 (BBG)[^7] einbezahlten Grundgebühr und Fachkräftebeiträge. \*
 
 <sup>2</sup> Der Soll-Wert eines Ausbildungsniveaus ist das Produkt der vom Leistungserbringer im vergangenen Jahr im Kanton Luzern erbrachten Pflegestunden im Sinn der KLV, des Bedarfsfaktors dieses Ausbildungsniveaus für die ambulante Krankenpflege oder die Krankenpflege im Pflegeheim sowie der für dieses Ausbildungsniveau anrechenbaren Kosten gemäss Anhang 2.
 
@@ -222,21 +233,25 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 <sup>4</sup> Die Leistungserbringer sind verpflichtet, dem sachlich zuständigen Verband die für die Bemessung der zu erbringenden Ausbildungsleistung erforderlichen Daten zur Verfügung zu stellen.
 
-###### § 5f \* Erbringung der Ausbildungsleistung
+###### § 5f \* Erbringung und Übertragung der Ausbildungsleistung \*
 
 <sup>1</sup> Die Leistungserbringer bestimmen selbst, in welchen Berufen gemäss § 5d Absatz 2 sie Personal ausbilden, um die Ausbildungsleistung zu erbringen. \*
 
 <sup>2</sup> Sie können die Ausbildungsleistung im eigenen Betrieb erbringen oder Ausbildungsverbünde mit Leistungserbringern im Sinn von § 5d Absatz 1 bilden. Mit Bewilligung des zuständigen Verbandes nach § 5b kann die Ausbildungsleistung auch in einem Ausbildungsverbund mit einem Spital mit Standort im Kanton Luzern erbracht werden. \*
 
+<sup>3</sup> Leistungserbringer, die Fachkräfte auf der Sekundarstufe II EFZ und der Tertiärstufe ausbilden und das Soll im Ausbildungsniveau Tertiärstufe zu mindestens 50 Prozent erfüllen, können Ausbildungsleistungen an andere Leistungserbringer übertragen. Die übertragenen Ausbildungsleistungen werden ausschliesslich dem beziehenden Leistungserbringer angerechnet. Die Kommission legt das Vorgehen fest. \*
+
+<sup>4</sup> Vereinbarungen betreffend die Übertragung von Ausbildungsleistungen sind schriftlich abzuschliessen und von dem gemäss § 5b zur Beitragserhebung ermächtigten Verband zu genehmigen. Überträgt ein Leistungserbringer in einem Kalenderjahr Ausbildungsleistungen an mehrere Leistungserbringer, hat er zusätzlich eine Übersicht über alle besetzten Ausbildungsplätze einzureichen und anzugeben, wie viele davon an welchen Leistungserbringer übertragen wurden. \*
+
 ###### § 5g \* Ermittlung der erbrachten Ausbildungsleistung
 
 <sup>1</sup> Die von einem Leistungserbringer erbrachte Ausbildungsleistung entspricht der Summe der Ist-Werte der drei Ausbildungsniveaus.
 
-<sup>2</sup> Der Ist-Wert eines Ausbildungsniveaus ist das Produkt der Zahl der in einem Ausbildungsniveau Auszubildenden, des Bedarfsfaktors dieses Ausbildungsniveaus für die ambulante Krankenpflege oder die Krankenpflege im Pflegeheim im Sinn von § 5e Absatz 3 sowie der für dieses Ausbildungsniveau anrechenbaren Kosten gemäss Anhang 2.
+<sup>2</sup> Der Ist-Wert eines Ausbildungsniveaus ist das Produkt der Zahl der in einem Ausbildungsniveau Auszubildenden und der für dieses Ausbildungsniveau anrechenbaren Kosten gemäss Anhang 2. \*
 
 <sup>3</sup> Für die Ermittlung der Zahl der Auszubildenden anrechenbar sind grundsätzlich alle Personen, welche einen Ausbildungsgang besuchen, der zu einem Abschluss in einem Beruf nach § 5d Absatz 2 führt. Massgebend ist die Zahl der Auszubildenden per 31. Dezember des Vorjahres. Ebenfalls angerechnet werden können: \*
 
-- a. \* Personen, die sich auf die Berufsprüfung Fachmann oder Fachfrau Langzeitpflege und -betreuung FA vorbereiten, für das Ausbildungsniveau Sekundarstufe II für maximal ein Jahr,
+- a. \* Personen, die sich auf die Berufsprüfung Fachmann oder Fachfrau Langzeitpflege und -betreuung FA vorbereiten, für das Ausbildungsniveau Tertiärstufe für maximal ein Jahr,
 - b. \* Personen in der ergänzenden Bildung zum Fachmann oder zur Fachfrau Pflege beziehungsweise Betreuung EFZ (Validationsverfahren) mit maximal zwei Jahren. Bei Ausbildungsverbünden können die Leistungserbringer den Auszubildenden oder die Auszubildende anteilmässig im Umfang der im jeweiligen Betrieb absolvierten Ausbildungsdauer anrechnen. Praktikantinnen und Praktikanten, die sich in Ausbildung zum dipl. Pflegefachmann HF oder zur dipl. Pflegefachfrau HF befinden, sind nur für den Hauptausbildungsbetrieb anrechenbar. Solche, die sich in Ausbildung zum Fachmann oder zur Fachfrau Gesundheit EFZ oder Betreuung EFZ befinden und deren Praktikum sechs Monate oder weniger dauert, dürfen von dem Leistungserbringer angerechnet werden, mit welchem der Lehrvertrag besteht.
 
 ###### § 5h \* Ausbildungsbeitrag
@@ -262,6 +277,14 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 ###### § 6
 
 <sup>1</sup> Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
+
+###### § 7 \* Übergangsbestimmungen zur Änderung vom 27. November 2020
+
+<sup>1</sup> Auf die nach Inkrafttreten der Änderung vom 27. November 2020 auf Basis der Daten 2020 zu berechnenden Ausbildungsbeiträge ist vorbehältlich nachfolgender Abweichungen das neue Recht anwendbar.
+
+<sup>2</sup> Der für die Bemessung der zu erbringenden Ausbildungsleistung massgebliche Bedarfsfaktor (§ 5e Abs. 3) wird im Erhebungsjahr 2021 gestützt auf den kantonalen Bedarf gemäss Anhang 3 des bisherigen Rechts ermittelt.
+
+<sup>3</sup> Für Leistungserbringer der ambulanten Krankenpflege ist im Erhebungsjahr 2022 ein Erfüllungsgrad von 50 Prozent und im Erhebungsjahr 2023 ein Erfüllungsgrad von 75 Prozent des Soll-Wertes massgebend.
 
 # A1 Anhang 1: CH-Index 2011 (§ 4a Abs. 1c) \*
 
@@ -291,19 +314,20 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 <sup>1</sup> Für die Bemessung der zu erbringenden Ausbildungsleistung sind folgende Kosten pro Auszubildenden und Auszubildende und Jahr anrechenbar:
 
 - a. Ausbildungsniveau Tertiärstufe: ambulante Krankenpflege Fr. 12 000 / Krankenpflege im Pflegeheim Fr. 8000
-- b. Ausbildungsniveau Sekundarstufe II: ambulante Krankenpflege Fr. 8000 / Krankenpflege im Pflegeheim Fr. 6000
-- c. Ausbildungsniveau Assistenzstufe: Krankenpflege im Pflegeheim Fr. 4000
+- b. \* Ausbildungsniveau Sekundarstufe II EFZ: ambulante Krankenpflege Fr. 8000 / Krankenpflege im Pflegeheim Fr. 6000
+- c. \* Ausbildungsniveau Sekundarstufe II EBA (Assistenzstufe): ambulante Krankenpflege Fr. 5000 / Krankenpflege im Pflegeheim Fr. 4000
 
 <sup>2</sup> Für die Ermittlung der erbrachten Ausbildungsleistungen sind folgende Kosten pro Auszubildenden und Auszubildende und Jahr anrechenbar:
 
 - a. Ausbildungsniveau Tertiärstufe
   -  dipl. Pflegefachmann / dipl. Pflegefachfrau HF: ambulante Krankenpflege Fr. 12 000 / Krankenpflege im Pflegeheim Fr. 8000
   -  dipl. Pflegefachmann / dipl. Pflegefachfrau FH: ambulante Krankenpflege Fr. 12 000 / Krankenpflege im Pflegeheim Fr. 8000
-- b. Ausbildungsniveau Sekundarstufe II
-  -  Fachmann/Fachfrau Gesundheit (FaGe) EFZ: ambulante Krankenpflege Fr. 8000 / Krankenpflege im Pflegeheim Fr. 6000
   -  Fachmann/Fachfrau Langzeitpflege und -betreuung FA: Krankenpflege im Pflegeheim Fr. 6000
+- b. \* Ausbildungsniveau Sekundarstufe II EFZ
+  -  Fachmann/Fachfrau Gesundheit (FaGe) EFZ: ambulante Krankenpflege Fr. 8000 / Krankenpflege im Pflegeheim Fr. 6000
+  -  …
   -  Fachmann/Fachfrau Betreuung EFZ: Krankenpflege im Pflegeheim Fr. 6000
-- c. Ausbildungsniveau Assistenzstufe: Assistent/Assistentin Gesundheit und Soziales EBA: Krankenpflege im Pflegeheim Fr. 4000
+- c. \* Ausbildungsniveau Sekundarstufe II EBA (Assistenzstufe): Assistent/Assistentin Gesundheit und Soziales EBA: ambulante Krankenpflege Fr. 5000 / Krankenpflege im Pflegeheim Fr. 4000
 
 # A3 Anhang 3: Kantonaler Bedarf an Abschlüssen (§ 5e Abs. 3) \*
 
@@ -313,17 +337,17 @@ Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
 
 | Ausbildungsniveau | jährlicher Bedarf Abschlüsse | Ausbildungsjahre bis zum Abschluss | kantonaler Bedarf |
 |---|---|---|---|
-| Ausbildungsniveau Tertiärstufe | 23 | 3 | 69 |
-| Ausbildungsniveau Sekundarstufe II | 35 | 3 | 105 |
-| Ausbildungsniveau Assistenzstufe | offen | 2 | offen |
+| Tertiärstufe \* | 53 \* | 3 | 159 \* |
+| Sekundarstufe II EFZ \* | 62 \* | 3 | 186 \* |
+| Sekundarstufe II EBA (Assistenzstufe) \* | 11 \* | 2 | 22 \* |
 
 <sup>2</sup> Krankenpflege im Pflegeheim
 
 | Ausbildungsniveau | jährlicher Bedarf Abschlüsse | Ausbildungsjahre bis zum Abschluss | kantonaler Bedarf |
 |---|---|---|---|
-| Ausbildungsniveau Tertiärstufe | 43 | 3 | 129 |
-| Ausbildungsniveau Sekundarstufe II | 65 | 3 | 195 |
-| Ausbildungsniveau Assistenzstufe | 35 | 2 | 70 |
+| Tertiärstufe \* | 68 \* | 3 | 204 \* |
+| Sekundarstufe II EFZ \* | 88 \* | 3 | 264 \* |
+| Sekundarstufe II EBA (Assistenzstufe) \* | 58 \* | 2 | 116 \* |
 
 G 2010 308
 
@@ -350,6 +374,7 @@ G 2010 308
 | § 3 Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | Titel 1b.2 | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
 | § 3a | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
+| § 3a Abs. 2 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § 3b | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
 | Titel 2 | 17.01.2017 | 01.02.2017 | aufgehoben | G 2017-009 |
 | Titel 2.1 | 17.01.2017 | 01.02.2017 | aufgehoben | G 2017-009 |
@@ -376,33 +401,77 @@ G 2010 308
 | § 5c | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5c Abs. 1 | 13.05.2014 | 01.06.2014 | geändert | G 2014 251 |
 | § 5c Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § 5c Abs. 1 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § 5c Abs. 1<sup>bis</sup> | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
+| § 5c Abs. 2<sup>bis</sup> | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
 | § 5d | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5d Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § 5d Abs. 1 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § 5d Abs. 1, a. | 27.11.2020 | 01.01.2021 | aufgehoben | G 2020-094 |
 | § 5d Abs. 1, b. | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § 5d Abs. 1, b. | 27.11.2020 | 01.01.2021 | aufgehoben | G 2020-094 |
+| § 5d Abs. 1<sup>bis</sup> | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
+| § 5d Abs. 1<sup>ter</sup> | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
+| § 5d Abs. 1<sup>quater</sup> | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
 | § 5d Abs. 2 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § 5d Abs. 2, a. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § 5d Abs. 2, b. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § 5d Abs. 2, b., 2. | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § 5d Abs. 2, b., 2. | 27.11.2020 | 01.01.2021 | aufgehoben | G 2020-094 |
 | § 5d Abs. 2, b., 3. | 17.01.2017 | 01.02.2017 | eingefügt | G 2017-009 |
+| § 5d Abs. 2, c., 3. | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
 | § 5e | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5e Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § 5e Abs. 1 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § 5f | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
+| § 5f | 27.11.2020 | 01.01.2021 | Titel geändert | G 2020-094 |
 | § 5f Abs. 1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5f Abs. 2 | 13.05.2014 | 01.06.2014 | geändert | G 2014 251 |
+| § 5f Abs. 3 | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
+| § 5f Abs. 4 | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
 | § 5g | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
+| § 5g Abs. 2 | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § 5g Abs. 3 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § 5g Abs. 3, a. | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § 5g Abs. 3, a. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § 5g Abs. 3, b. | 13.05.2014 | 01.06.2014 | geändert | G 2014 251 |
 | § 5h | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5i | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § 5j | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
+| § 7 | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
 | Titel A1 | 01.02.2011 | 01.01.2011 | eingefügt | G 2011 76 |
 | Titel A1 | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
 | § A1-1 | 01.02.2011 | 01.01.2011 | eingefügt | G 2011 76 |
 | Titel A2 | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § A2-1 | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
+| § A2-1 Abs. 1, b. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A2-1 Abs. 1, c. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A2-1 Abs. 2, a., 3. | 27.11.2020 | 01.01.2021 | eingefügt | G 2020-094 |
+| § A2-1 Abs. 2, b. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | § A2-1 Abs. 2, b., 2. | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § A2-1 Abs. 2, b., 2. | 27.11.2020 | 01.01.2021 | aufgehoben | G 2020-094 |
 | § A2-1 Abs. 2, b., 3. | 17.01.2017 | 01.02.2017 | geändert | G 2017-009 |
+| § A2-1 Abs. 2, c. | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 | Titel A3 | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
 | § A3-1 | 03.12.2013 | 01.01.2014 | eingefügt | G 2013 630 |
+| § A3-1 Abs. 1, Tabelle, "Tertiärstufe" | 27.11.2020 | 01.01.2021 | umbenannt | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Tertiärstufe" / "jährlicher Bedarf Abschlüsse" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Tertiärstufe" / "kantonaler Bedarf" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" | 27.11.2020 | 01.01.2021 | umbenannt | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" / "jährlicher Bedarf Abschlüsse" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" / "kantonaler Bedarf" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" | 27.11.2020 | 01.01.2021 | umbenannt | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "jährlicher Bedarf Abschlüsse" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "kantonaler Bedarf" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Tertiärstufe" | 27.11.2020 | 01.01.2021 | umbenannt | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Tertiärstufe" / "jährlicher Bedarf Abschlüsse" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Tertiärstufe" / "kantonaler Bedarf" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" | 27.11.2020 | 01.01.2021 | umbenannt | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" / "jährlicher Bedarf Abschlüsse" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" / "kantonaler Bedarf" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" | 27.11.2020 | 01.01.2021 | umbenannt | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "jährlicher Bedarf Abschlüsse" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
+| § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "kantonaler Bedarf" | 27.11.2020 | 01.01.2021 | geändert | G 2020-094 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -480,9 +549,56 @@ G 2010 308
 | 17.01.2017 | 01.02.2017 | Titel A1 | geändert | G 2017-009 |
 | 17.01.2017 | 01.02.2017 | § A2-1 Abs. 2, b., 2. | geändert | G 2017-009 |
 | 17.01.2017 | 01.02.2017 | § A2-1 Abs. 2, b., 3. | geändert | G 2017-009 |
+| 27.11.2020 | 01.01.2021 | § 3a Abs. 2 | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5c Abs. 1 | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5c Abs. 1<sup>bis</sup> | eingefügt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5c Abs. 2<sup>bis</sup> | eingefügt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5d Abs. 1 | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5d Abs. 1, a. | aufgehoben | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5d Abs. 1, b. | aufgehoben | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5d Abs. 1<sup>bis</sup> | eingefügt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5d Abs. 1<sup>ter</sup> | eingefügt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5d Abs. 1<sup>quater</sup> | eingefügt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5d Abs. 2, a. | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5d Abs. 2, b. | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5d Abs. 2, b., 2. | aufgehoben | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5d Abs. 2, c., 3. | eingefügt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5e Abs. 1 | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5f | Titel geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5f Abs. 3 | eingefügt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5f Abs. 4 | eingefügt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5g Abs. 2 | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 5g Abs. 3, a. | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § 7 | eingefügt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A2-1 Abs. 1, b. | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A2-1 Abs. 1, c. | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A2-1 Abs. 2, a., 3. | eingefügt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A2-1 Abs. 2, b. | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A2-1 Abs. 2, b., 2. | aufgehoben | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A2-1 Abs. 2, c. | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 1, Tabelle, "Tertiärstufe" | umbenannt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 1, Tabelle, "Tertiärstufe" / "jährlicher Bedarf Abschlüsse" | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 1, Tabelle, "Tertiärstufe" / "kantonaler Bedarf" | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" | umbenannt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" / "jährlicher Bedarf Abschlüsse" | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EFZ" / "kantonaler Bedarf" | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" | umbenannt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "jährlicher Bedarf Abschlüsse" | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 1, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "kantonaler Bedarf" | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 2, Tabelle, "Tertiärstufe" | umbenannt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 2, Tabelle, "Tertiärstufe" / "jährlicher Bedarf Abschlüsse" | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 2, Tabelle, "Tertiärstufe" / "kantonaler Bedarf" | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" | umbenannt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" / "jährlicher Bedarf Abschlüsse" | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EFZ" / "kantonaler Bedarf" | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" | umbenannt | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "jährlicher Bedarf Abschlüsse" | geändert | G 2020-094 |
+| 27.11.2020 | 01.01.2021 | § A3-1 Abs. 2, Tabelle, "Sekundarstufe II EBA (Assistenzstufe)" / "kantonaler Bedarf" | geändert | G 2020-094 |
 
 [^1]: SRL Nr. 867 (G 2010 276)
 [^2]: SR 832.112.31. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^3]: SRL Nr. 867
-[^4]: SR 412.10
-[^5]: SRL Nr. 800a
+[^3]: SR 832.10
+[^4]: SRL Nr. 800a
+[^5]: SRL Nr. 800
+[^6]: SR 832.10
+[^7]: SR 412.10
