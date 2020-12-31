@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180.10"
 title: "Verordnung über die Rechnungslegung der Einwohnergemeinden"
 lang: "de"
-version: "2019-12-31"
-source: "https://www.lexfind.ch/tolv/182971/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/221680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2952"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über die Rechnungslegung der Einwohnergemeinden
 (Gemeinderechnungsverordnung)
-Vom 14. Februar 2012 (Stand 31. Dezember 2019)
-
+Vom 14. Februar 2012 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Kantonsverfassung vom 17. Mai 19841) sowie auf
 die §§ 100 Abs. 4 und 165 Abs. 2 Satz 2 des Gesetzes vom 28. Mai 19702)
@@ -112,7 +111,6 @@ a.
 das Finanzvermögen,
 b.
 das Verwaltungsvermögen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -120,13 +118,13 @@ GS 37.0836
 180.10
 
 3
-3
-
 Die Passiven umfassen:
 a.
 das Fremdkapital,
 b.
 das Eigenkapital.
+3
+
 § 7
 Finanzvermögen
 1
@@ -177,10 +175,10 @@ GS 37.0836
 
 180.10
 
-4
-
 Die Abschreibung beginnt im Jahr nach der Nutzungszuführung des Sachwerts. Dies gilt in der Regel auch für Anlagen, die gebraucht erworben oder
 aus dem Finanzvermögen übertragen werden.
+4
+
 § 12
 Übertragung ins andere Vermögen
 1
@@ -274,7 +272,6 @@ b.
 von Gemeinden mit bis zu 5'000 Einwohnerinnen und
 Einwohnern
 bis CHF 50'000.–;
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -326,7 +323,8 @@ Als Fonds sind zu führen:
 a.
 die Ersatzabgaben für nicht erstellte Schutzraumbauten,
 b. * die Ersatzabgaben für nicht erstellte Fahrzeugabstellplätze,
-c. * die Mehrwertabgabe.
+c. * die Mehrwertabgabe,
+d. * die Überschüsse aus dem Asyl- und Flüchtlingsbereich.
 3
 Die Gemeinden können durch Reglement weitere Fonds vorsehen. Deren
 mittel- oder unmittelbare Finanzierung durch Steuern ist unzulässig.
@@ -335,7 +333,6 @@ Privatrechtliche Zweckbindungen
 1
 Mittel, die aufgrund des Privatrechts zweckgebunden sind und keinem Fonds
 zugewiesen werden können, sind besonders auszuweisen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -390,7 +387,6 @@ Vorbehalten bleibt Abs. 4. *
 Die Rechtsgrundlage gemäss Abs. 2 besteht für Investitionen unterhalb der
 Sondervorlagenlimite während weiterer 2 Jahre. Die ungetätigten Ausgabenbeträge sind in den folgenden Budgets einzustellen und gelten als gebundene
 Ausgaben. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -455,7 +451,6 @@ Die funktional gegliederte Detailinvestitionsrechnung ist hinsichtlich der wesen
 Auflistung der Investitionen ins Verwaltungsvermögen *
 1
 Die Auflistung der Investitionen ins Verwaltungsvermögen umfasst die beschlossenen und die beabsichtigten Investitionen. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -463,8 +458,6 @@ GS 37.0836
 9
 
 180.10
-
-2
 
 Sie enthält für jede beschlossene Investition folgende Angaben:
 a.
@@ -498,6 +491,8 @@ d.
 der beabsichtigte Ausgabenbetrag im Budgetjahr;
 e.
 der beabsichtigte, verbleibende Ausgabenbetrag am Ende des Budgetjahres.
+2
+
 § 29a * Auflistung der Investitionen ins Finanzvermögen
 1
 Die Auflistung der Investitionen ins Finanzvermögen umfasst die beschlossenen und die beabsichtigten Investitionen.
@@ -526,8 +521,6 @@ GS 37.0836
 
 180.10
 
-2
-
 Zusätzlich ist einzureichen:
 a.
 der Gemeindeversammlungs- oder Einwohnerratsbeschluss,
@@ -538,6 +531,8 @@ der Bericht der Rechnungsprüfungskommission.
 3
 Fristgerecht eingereichte Budgets, zu denen die Direktion den Gemeinden bis
 zum 31. März keinen Bericht erstattet hat, haben passiert.
+2
+
 § 33
 Verspäteter Beschluss des Budgets (§ 158 Absatz 1 GemG)
 1
@@ -921,7 +916,6 @@ die Vornahme von Wirksamkeitsprüfungen.
 
 c.
 d.
-
 e.
 
 § 53
@@ -967,8 +961,6 @@ GS 37.0836
 
 180.10
 
-2
-
 Sie prüft insbesondere die Buchführung, den Rechnungsabschluss sowie die
 Einhaltung der Gesetzes- und Verordnungsvorschriften.
 3
@@ -987,6 +979,8 @@ b.
 Prüfung der Dokumente, die mit der Rechnungsführung zusammenhängen.
 5
 Die Direktion erstellt eine Wegleitung für die Rechnungsprüfungskommissionen.
+2
+
 § 56
 Berichterstattung, Anzeige (§ 99 Abs. 2 GemG)
 1
@@ -1018,8 +1012,6 @@ GS 37.0836
 
 180.10
 
-3
-
 Der Regierungsrat kann im Einzelfall und auf Gesuch hin Abschreibungssätze
 auf dem bestehenden Verwaltungsvermögen bewilligen, die von dieser Verordnung abweichen. Das Gesuch ist spätestens bis 30. Juni 2014 dem Amt einzureichen.
 4
@@ -1030,6 +1022,8 @@ dem Amt bis am 31. Oktober 2014 einzureichen. *
 5
 Die Nachführung der Jahresrechnungen 2012 und 2013 für die §§ 26 Abs. 2
 und § 34 Abs. 3 ist fakultativ.
+3
+
 § 57a * Ausfinanzierung der BLPK
 1
 Für die Ausfinanzierung der Basellandschaftlichen Pensionskasse sind per
@@ -1069,17 +1063,17 @@ GS 37.0836
 § 59
 Änderung der Finanzausgleichsverordnung
 1
-Die Finanzausgleichsverordnung vom 15. Dezember 2009 1) wird wie folgt geändert: ...2)
+Die Finanzausgleichsverordnung vom 15. Dezember 2009 3) wird wie folgt geändert: ...4)
 § 60
 
 Änderung der Verordnung über Sprachentwicklung und Kommunikation
 1
-Die Verordnung vom 9. November 2004 3) über den Förderunterricht in
-Sprachentwicklung und Kommunikation wird wie folgt geändert: ... 4)
+Die Verordnung vom 9. November 2004 5) über den Förderunterricht in
+Sprachentwicklung und Kommunikation wird wie folgt geändert: ... 6)
 § 61
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 24. November 1998 5) über den Finanzhaushalt und das
+Die Verordnung vom 24. November 1998 7) über den Finanzhaushalt und das
 Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) wird aufgehoben.
 § 62
 Inkrafttreten
@@ -1087,11 +1081,11 @@ Inkrafttreten
 § 4 Abs. 7 von § 59 sowie § 60 treten rückwirkend auf den 1. Januar 2012 in
 Kraft. Die übrigen Bestimmungen treten am 1. Januar 2014 in Kraft.
 
-1)
-2)
 3)
 4)
 5)
+6)
+7)
 
 GS 36.1288, SGS 185.11
 Mit GS 37.836
@@ -1107,8 +1101,8 @@ GS 37.0836
 
 20
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1448,6 +1442,26 @@ eingefügt
 
 GS 2020.004
 
+17.11.2020
+
+01.01.2021
+
+§ 22 Abs. 2, lit. c.
+
+geändert
+
+GS 2020.090
+
+17.11.2020
+
+01.01.2021
+
+§ 22 Abs. 2, lit. d.
+
+eingefügt
+
+GS 2020.090
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -1459,7 +1473,7 @@ GS 37.0836
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1566,6 +1580,26 @@ GS 2020.004
 eingefügt
 
 GS 2020.004
+
+§ 22 Abs. 2, lit. c.
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.090
+
+§ 22 Abs. 2, lit. d.
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.090
 
 § 24 Abs. 2
 
