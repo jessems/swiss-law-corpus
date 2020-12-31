@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.160"
 title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung in Graubünden"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/182530/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/238007/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7757"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 Verordnung über die Förderung der wirtschaftlichen
 Entwicklung in Graubünden (VWE,
 Wirtschaftsentwicklungsverordnung)
-Vom 22. Dezember 2015 (Stand 1. Februar 2020)
+Vom 22. Dezember 2015 (Stand 1. Januar 2021)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) und Art. 32 Abs. 1 des Gesetzes
-über die Förderung der wirtschaftlichen Entwicklung in Graubünden 2)
+über die Förderung der wirtschaftlichen Entwicklung in Graubünden2)
 von der Regierung erlassen am 22. Dezember 2015
 
 1. Allgemeine Bestimmungen
@@ -99,6 +99,8 @@ Massnahmen betreffend touristische Infrastrukturen müssen auf die strategische
 Ausrichtung der Tourismusdestination (Destinationsstrategie) abgestimmt sein.
 3
 Die Massnahmen sind zu priorisieren.
+4
+Die Präsidentinnen- oder Präsidentenkonferenzen beziehungsweise die Präsidentinnen oder Präsidenten der beteiligten Gemeinden sind zuständig für die Genehmigung der regionalen Standortentwicklungsstrategien. *
 
 2
 
@@ -158,7 +160,7 @@ Unternehmen ihren Aufbau finanziell unterstützen.
 3
 
 932.160
-3. Standortentwicklung
+3. Regional- und Standortentwicklung *
 Art. 13
 Regionale Entwicklung
 1
@@ -167,8 +169,7 @@ a)
 die Attraktivität oder Wettbewerbsfähigkeit von Gemeinden, Regionen oder
 Branchen erhöht wird; und
 b)
-Grundlagen oder Voraussetzungen geschaffen werden, damit die Unternehmen
-Wertschöpfung und attraktive Arbeitsplätze schaffen können.
+Grundlagen oder Voraussetzungen geschaffen werden, damit die Unternehmen Wertschöpfung und attraktive Arbeitsplätze schaffen können.
 2
 Beiträge und Darlehen an Vorhaben zur Stärkung regionaler Zentren können
 gewährt werden, wenn:
@@ -176,8 +177,7 @@ a)
 sie zur langfristigen Weiterentwicklung des Zentrums als Arbeitsplatz- und
 Wohnstandort beitragen;
 b)
-sie zur regionalen Versorgung bezüglich Dienstleistungen, öffentlicher Dienste
-und Infrastrukturen beitragen;
+sie zur regionalen Versorgung bezüglich Dienstleistungen, öffentlicher Dienste und Infrastrukturen beitragen;
 c)
 sie in der regionalen Standortentwicklungsstrategie enthalten sind;
 d)
@@ -193,20 +193,30 @@ Trägerschaft übertragen. *
 Art. 14
 Regionale Trägerschaften
 1
-Beiträge an regionale Trägerschaften können gewährt werden, wenn diese mit ihren
-Tätigkeiten und Projekten die wirtschaftliche Entwicklung auf ihrem Gebiet fördern.
+Beiträge an regionale Trägerschaften können gewährt werden, wenn diese mit ihren Tätigkeiten und Projekten die wirtschaftliche Entwicklung auf ihrem Gebiet fördern.
 2
-Die Förderung erfolgt über einen Leistungsauftrag mit dem Departement.
+Beiträge an den Personalaufwand regionaler Trägerschaften für die Regionalentwicklung können gewährt werden, wenn die Trägerschaft mindestens zwei Drittel
+der Einwohnerinnen und Einwohner einer Region umfasst. *
+3
+Die Regierung legt anhand eines Verteilschlüssels alle vier Jahre die Höhe der Beiträge für die jeweiligen Trägerschaften fest. *
+4
+Die regionale Trägerschaft reicht jährlich eine Massnahmenplanung sowie einen
+Tätigkeitsbericht auf der Basis der regionalen Standortentwicklungsstrategie ein. *
+5
+Die Förderung erfolgt über einen Leistungsauftrag mit dem Departement. *
 Art. 15
 Systemrelevante Infrastrukturen
 1
 Beiträge an systemrelevante Infrastrukturen können gewährt werden, wenn:
 a)
-es sich um ein besonders innovatives Vorhaben oder um eines mit besonderem
-volkswirtschaftlichem Nutzen handelt;
+es sich um ein besonders innovatives Vorhaben oder um eines mit besonderem volkswirtschaftlichem Nutzen handelt;
 b)
 bestehende Infrastrukturen berücksichtigt sind;
+4
+
+932.160
 c)
+
 die zumutbaren Eigenleistungen erbracht und mögliche Drittleistungen ausgeschöpft sind;
 d)
 ein Betriebskonzept vorliegt;
@@ -218,19 +228,14 @@ sie in der Regel für die Öffentlichkeit zugänglich sind.
 Das Vorhaben entspricht einem gesamtwirtschaftlichen Bedürfnis, wenn es überdies:
 a)
 in seiner Ausstrahlung und Wirkung die wirtschaftliche Entwicklung stärkt;
-4
-
-932.160
 b)
-c)
-d)
-
 Potenzial zur Schaffung von privatwirtschaftlichen Arbeitsplätzen sowie zur
 Steigerung der Wertschöpfung entlang einer Wertschöpfungskette hat;
+c)
 für verschiedene vor- und nachgelagerte Unternehmen von wirtschaftlichem
 Nutzen ist; und
+d)
 für die Regionalwirtschaft von besonderem volkswirtschaftlichem Nutzen ist.
-
 Art. 16
 Sportanlagen
 1
@@ -261,6 +266,10 @@ c)
 ein angemessener Eigenkapitaleinsatz sichergestellt ist; und
 d)
 eine marktübliche Grundfinanzierung vorliegt.
+
+5
+
+932.160
 Art. 18
 2. Bergbahnen
 1
@@ -273,10 +282,6 @@ b)
 die zumutbaren Eigenleistungen erbracht und mögliche Drittleistungen ausgeschöpft sind; und
 c)
 die betriebswirtschaftliche Tragbarkeit aufgezeigt ist.
-
-5
-
-932.160
 Art. 19
 3. Andere touristische Infrastrukturen
 1
@@ -317,6 +322,9 @@ Der Leistungsauftrag umfasst touristische Vermarktungsaktivitäten insbesondere 
 den Bereichen der Markt- und Produktentwicklung, des Themenmarketings sowie
 der Systeminnovation.
 
+6
+
+932.160
 5. Weitere Massnahmen
 Art. 22
 Institutionen und Organisationen
@@ -331,10 +339,6 @@ Standortpromotion
 1
 Beiträge können an Vorhaben zur Bewerbung des Wirtschafts- und Wohnstandorts
 Graubünden gewährt werden.
-
-6
-
-932.160
 Art. 24
 Regionenmarke
 1
@@ -367,46 +371,106 @@ diese Unternehmen von regionaler Bedeutung sind.
 Beschluss
 22.12.2015
 10.12.2019
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
 
 8
 
 Inkrafttreten
 01.01.2016
 01.02.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
 Art. 13 Abs. 4
+Art. 7 Abs. 4
+Titel 3.
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Art. 14 Abs. 5
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
 2015-057
 2019-032
+2020-065
+2020-065
+2020-065
+2020-065
+2020-065
+2020-065
 
 932.160
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 7 Abs. 4
+Titel 3.
 Art. 13 Abs. 4
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Art. 14 Abs. 5
 
 Beschluss
 22.12.2015
+15.12.2020
+15.12.2020
 10.12.2019
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
 
 Inkrafttreten
 01.01.2016
+01.01.2021
+01.01.2021
 01.02.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Änderung
 Erstfassung
 eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-057
+2020-065
+2020-065
 2019-032
+2020-065
+2020-065
+2020-065
+2020-065
 
 9
