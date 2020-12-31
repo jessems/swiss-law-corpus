@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.7"
 title: "Organisationsverordnung der Baudirektion"
 lang: "de"
-version: "2016-03-01"
-source: "https://zh.odat.ch/cc/172.110.7-092.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/172.110.7-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23888"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -48,13 +48,13 @@ Die Baudirektion gliedert sich in folgende Verwaltungseinheiten:
 
 ## B. Generalsekretariat
 
-###### § 3[^3] Gliederung und Aufgaben
+###### § 3 Gliederung und Aufgaben
 
-<sup>1</sup> Das Generalsekretariat ist die allgemeine Stabsstelle der Direktion und gliedert sich in die Abteilungen Stab, Finanzen und Controlling (F+C), Koordination Bau und Umwelt (KOBU), Kommunikation (BDkom) sowie Organisation und Informatik (O+I).
+<sup>1</sup> Das Generalsekretariat ist die allgemeine Stabsstelle der Direktion und gliedert sich in die Abteilungen Stab, Finanzen und Controlling (F+C), Koordination Bau und Umwelt (KOBU), Kommunikation (BDkom) sowie Projekte und Informatik (P+I).[^3]
 
 <sup>2</sup> Das Generalsekretariat erbringt für die Direktion zentrale Dienstleistungen und unterstützt und begleitet die Ämter sowie das HR in deren Aufgabenerfüllung.
 
-<sup>3</sup> Es koordiniert insbesondere die direktionsinternen Gremien in den Querschnittbereichen, behandelt Rekurse gegen Verfügungen der Ämter sowie Aufsichtsbeschwerden gegen Ämter und Gemeinden, leitet und wirkt mit bei Rechtsetzungsvorhaben, nimmt die Finanzplanung und das Controlling auf Stufe der Direktion wahr, koordiniert Baubewilligungen und führt Umweltverträglichkeitsprüfungen durch, gewährleistet die Information und Kommunikation, betreibt die IT-Infrastruktur soweit nicht für einzelne Verwaltungseinheiten Ausnahmen gelten, entwickelt und betreibt strategische Instrumente für das Projekt-, Prozess- und Qualitätsmanagement.
+<sup>3</sup> Es koordiniert insbesondere die direktionsinternen Gremien in den Querschnittbereichen, behandelt Rekurse gegen Verfügungen der Ämter sowie Aufsichtsbeschwerden gegen Ämter und Gemeinden, leitet und wirkt mit bei Rechtsetzungsvorhaben, koordiniert die finanzielle Planung und Rechnungslegung auf Stufe Direktion, koordiniert Baubewilligungen und führt Umweltverträglichkeitsprüfungen durch, gewährleistet die Information und Kommunikation, verantwortet und organisiert die Informatik in Zusammenarbeit mit Outsourcing-Partnern, trägt die IT-Gesamtverantwortung für BD-Fachapplikationen, soweit nicht für einzelne Verwaltungseinheiten Ausnahmen gelten, entwickelt und betreibt strategische Instrumente für das Projekt-, Prozess- und Qualitätsmanagement.[^3]
 
 <sup>4</sup> Es führt zudem eine Liste der Ausschlüsse im Sinne von § 4 b der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen[^4].
 
@@ -68,9 +68,9 @@ Die Baudirektion gliedert sich in folgende Verwaltungseinheiten:
 
 ## C. Ämter
 
-###### § 5 Aufgaben
+###### § 5[^3] Aufgaben
 
-Die Ämter der Direktion erfüllen insbesondere die ihnen durch die Rechtsordnung zugewiesenen Aufgaben, erledigen Aufträge der Direktionsvorsteherin oder des Direktionsvorstehers, erarbeiten sie betreffende Regierungs- und Direktionsgeschäfte, führen ihre Finanzplanung (Budget, KEF, Zwischenberichte) und Rechnung im Rahmen der Vorgaben der Finanzdirektion und der Direktion.
+Die Ämter der Direktion erfüllen insbesondere die ihnen durch die Rechtsordnung zugewiesenen Aufgaben, erledigen Aufträge der Direktionsvorsteherin oder des Direktionsvorstehers, erarbeiten sie betreffende Regierungs- und Direktionsgeschäfte, führen ihre finanzielle Planung, Rechnungslegung und Steuerung im Rahmen der übergeordneten Vorgaben.
 
 ## D. Human Resources (HR)
 
@@ -108,11 +108,11 @@ Das HR ist zuständig für die gesamte Personaladministration, Personalentwicklu
 
 <sup>1</sup> Die Leiterinnen und Leiter der Verwaltungseinheiten regeln schriftlich
 
-- a. die Ausgabenkompetenzen, die Delegation von Aufgaben und Entscheidkompetenzen und bringen diese Regelungen der Direktionsvorsteherin oder dem Direktionsvorsteher zur Kenntnis,
-- b. ihre Stellvertretung in Absprache mit der Direktionsvorsteherin oder dem Direktionsvorsteher,
-- c. die Anweisungsberechtigungen und Rechnungsführung mit ihren Stellvertretungen in einer Liste mit aktuellen Unterschriften.
+- a. ihre Stellvertretung in Absprache mit der Direktionsvorsteherin oder dem Direktionsvorsteher,
+- b. die Ausgabenkompetenzen, die Delegation von Aufgaben und Entscheidkompetenzen und bringen diese Regelungen der Direktionsvorsteherin oder dem Direktionsvorsteher zur Kenntnis,
+- c. die Anweisungsberechtigungen und Rechnungsführung.
 
-<sup>2</sup> Die Regelungen über die Ausgabenkompetenzen und die Liste mit den Unterschriften der Anweisungsberechtigungen und Rechnungsführung sind dem F+C des Generalsekretariats mitzuteilen. Dieses leitet sie an die Finanzdirektion und die Finanzkontrolle weiter.
+<sup>2</sup> Die Verwaltungseinheiten führen eine aktuelle Liste der Anweisungsberechtigungen und Rechnungsführenden mit Unterschriftenmustern und Angabe der detaillierten Berechtigungen. Sie übermitteln diese Liste dem F+C zur Genehmigung durch die Generalsekretärin oder den Generalsekretär und zur Weiterleitung an die zentrale Kasse der Baudirektion und an die Finanzverwaltung.
 
 # 3. Abschnitt: Führung und Zusammenarbeit
 
@@ -124,7 +124,7 @@ Das HR ist zuständig für die gesamte Personaladministration, Personalentwicklu
 
 - a. unterstützt und berät die Direktionsvorsteherin oder den Direktionsvorsteher in Fragen der Führung und Aufgabenerfüllung der Direktion,
 - b. erarbeitet die normativen und strategischen Vorgaben in den Querschnittaufgaben,
-- c. [^3] sorgt für den Informationsaustausch innerhalb der Direktion und koordiniert ämterübergreifende Schlüsselprojekte.
+- c. [^7] sorgt für den Informationsaustausch innerhalb der Direktion und koordiniert ämterübergreifende Schlüsselprojekte.
 
 <sup>3</sup> Es finden regelmässig Sitzungen und Klausurtagungen der Geschäftsleitung statt.
 
@@ -149,9 +149,11 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher führt periodisch ein Kad
 
 <sup>1</sup> Die Verwaltungseinheiten beschliessen über neue und gebundene Ausgaben sowie über Vergaben an Dritte bis zu den im Anhang genannten Beträgen.
 
-<sup>2</sup> Die Weiterdelegation an Personen ausserhalb der Verwaltung ist nicht gestattet. Ausnahme bildet die Weiterdelegation an Beauftragte im Rahmen eines Planervertrages bis Fr. 5000. Weitere Ausnahmen müssen von der Direktionsvorsteherin oder dem Direktionsvorsteher bewilligt werden.[^3]
+<sup>2</sup> Die Kompetenzen gelten auch für Verträge, die zu Einnahmen führen.[^8]
 
-<sup>3</sup> Die Weiterdelegation der Kompetenzen innerhalb des Natur- und Heimatschutzfonds und des Denkmalpflegefonds erfolgt durch das Generalsekretariat.
+<sup>3</sup> Die Weiterdelegation an Personen ausserhalb der Verwaltung ist nicht gestattet. Ausnahme bildet die Weiterdelegation an Beauftragte im Rahmen eines Planervertrages bis Fr. 5000. Weitere Ausnahmen müssen von der Direktionsvorsteherin oder dem Direktionsvorsteher bewilligt werden.[^7]
+
+<sup>4</sup> Die Weiterdelegation der Kompetenzen innerhalb des Natur- und Heimatschutzfonds und des Denkmalpflegefonds erfolgt durch das Generalsekretariat.
 
 ###### § 14 Budgetdeckung
 
@@ -161,13 +163,13 @@ Die Verantwortung für die Budgetdeckung liegt bei der jeweiligen Verwaltungsein
 
 Ausgaben werden ab Fr. 50 000 mittels begründeter Verfügung bewilligt. Bis Fr. 50 000 genügt die Freigabe des Rechnungsbelegs durch die anweisungsberechtigte Person.
 
-###### § 16 Entscheide im Vergabeverfahren
+###### § 16[^3] Entscheide im Vergabeverfahren
 
-Die für das Geschäft verantwortlichen Verwaltungseinheiten können in laufenden Vergabeverfahren unabhängig von der Vergabekompetenz über die Auswahl der Teilnehmerinnen und Teilnehmer im selektiven Verfahren, den Ausschluss von Anbietenden sowie den Abbruch des Verfahrens entscheiden. Sie erlassen die entsprechenden Verfügungen.
+Die für das Geschäft verantwortlichen Verwaltungseinheiten können in laufenden Vergabeverfahren unabhängig von der Vergabekompetenz über die Auswahl der Teilnehmerinnen und Teilnehmer im selektiven Verfahren, den Ausschluss von Anbietenden und den Abbruch des Verfahrens entscheiden. Sie erlassen die entsprechenden Verfügungen. Die Verwaltungseinheiten erlassen nach dem Vergabeentscheid die Zuschlagsverfügung.
 
 ###### § 17 Verträge zur Umsetzung von Vergabeentscheiden
 
-<sup>1</sup> Die für das Geschäft zuständigen Verwaltungseinheiten schliessen die Verträge zur Umsetzung der Vergabeentscheide ab.
+<sup>1</sup> Die für das Geschäft zuständigen Verwaltungseinheiten schliessen die Verträge zur Umsetzung der Vergabeentscheide ab. Ab Fr. 50 000 muss ein schriftlicher Vertrag abgeschlossen werden.[^3]
 
 <sup>2</sup> Verträge sind mit Doppelunterschrift zu unterzeichnen. Ausgenommen davon sind öffentlich zu beurkundende Verträge.
 
@@ -187,11 +189,11 @@ Die Direktion stellt den Mitarbeitenden Informationen von allgemeinem Interesse 
 
 <sup>1</sup> Medienmitteilungen werden durch die BDkom verfasst. Sie werden über die Kommunikationsabteilung des Regierungsrates verbreitet.
 
-<sup>2</sup> Medienkonferenzen zu Themen der Direktion werden durch die BDkom organisiert. Über Inhalte und Teilnehmende entscheidet die Direktionsvorsteherin oder der Direktionsvorsteher oder die Leiterin oder der Leiter der Verwaltungseinheit in Absprache mit der BDkom. Die Einladung erfolgt durch die Staatskanzlei.[^3]
+<sup>2</sup> Medienkonferenzen zu Themen der Direktion werden durch die BDkom organisiert. Über Inhalte und Teilnehmende entscheidet die Direktionsvorsteherin oder der Direktionsvorsteher oder die Leiterin oder der Leiter der Verwaltungseinheit in Absprache mit der BDkom. Die Einladung erfolgt durch die Staatskanzlei.[^7]
 
 ###### § 21 Äusseres Erscheinungsbild
 
-<sup>1</sup> Logo, Bezeichnung der Verwaltungseinheit, Briefkopf und Schriftbild sind für die ganze Direktion einheitlich und entsprechen dem Corporate Design des Kantons Zürich.[^3]
+<sup>1</sup> Logo, Bezeichnung der Verwaltungseinheit, Briefkopf und Schriftbild sind für die ganze Direktion einheitlich und entsprechen dem Corporate Design des Kantons Zürich.[^7]
 
 <sup>2</sup> Treten Mitarbeitende der Direktion in der Öffentlichkeit auf, haben Inhalt und Erscheinung ihres Auftritts der Bedeutung der Angelegenheit und der Funktion der Mitarbeitenden zu entsprechen.
 
@@ -200,6 +202,8 @@ Die Direktion stellt den Mitarbeitenden Informationen von allgemeinem Interesse 
 <sup>1</sup> Die Verwaltungseinheiten sind dafür verantwortlich, dass die Vorgaben des Datenschutzes sowie des Öffentlichkeitsprinzips in ihrem Zuständigkeitsbereich erfüllt sind.
 
 <sup>2</sup> Betrifft ein Gesuch um Informationszugang die ganze Direktion oder den Aufgabenbereich mehrere Verwaltungseinheiten der Direktion, ist es dem Generalsekretariat zu überweisen.
+
+<sup>3</sup> Das Generalsekretariat entscheidet über Gesuche betreffend die Herausgabe von Regierungsratsbeschlüssen, die vor dem 1. Oktober 2008 gefasst wurden.[^8]
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -211,25 +215,27 @@ Diese Verordnung tritt am 1. Oktober 2012 Kraft.
 
 # Übersicht Ausgabenkompetenzen
 
-|  | Leitungen der Ämter und des Generalsekretariats Ausgabenkompetenzen bis Fr. |  | Direktionsvorsteherin oder Direktionsvorsteher Ausgabenkompetenzen bis Fr. |  |
+|  | **Leitungen der Ämter**<br>**und des Generalsekretariats**<br>**Ausgabenkompetenzen bis Fr.** |  | **Direktionsvorsteherin**<br>**oder Direktionsvorsteher**<br>**bis Fr.** |  |
 |---|---|---|---|---|
-| **Bereich** | einmalig | wiederkehrend jährlich | einmalig | wiederkehrend jährlich |
-| Neue oder gebundene Ausgaben | ≤ 250 000 | ≤ 50 000 | ≤ 1 Mio. | ≤ 200 000 |
-| Beitragszusicherungen<br>von Investitionsbeiträgen | ≤ 500 000 |  | ≤ 1 Mio. |  |
-| Neue oder gebundene Ausgaben<br>im Zusammenhang mit Bauten<br>des Kantons | ≤ 500 000 | ≤ 100 000 | ≤ 1 Mio. | ≤ 200 000 |
-| Gebundene wiederkehrende Ausgaben<br>zulasten eines der im Anhang 1 FCV<sup>[^7]</sup> <br>aufgeführten Konten | – | ≤ 200 000 | – | > 200 000 (nach oben unbegrenzt) |
-| Gebundene Ausgaben, sofern sie<br>aufgrund einer der im Anhang 2<br>FCV<sup>[^7]</sup> aufgeführten Bestimmungen<br>bewilligt werden | ≤ 250 000 | ≤ 200 000 | > 1 Mio. (nach oben unbegrenzt) | > 200 000 (nach oben unbegrenzt) |
-| Ausgaben für Miet-, Baurechts- und Pachtverträge | – | ≤ 150 000 | – | ≤ 200 000 |
-| Vergabe von Aufträgen an Dritte | ≤ 250 000 | ≤ 50 000 | ≤ 1 Mio. | ≤ 200 000 |
-| Vergabe von Aufträgen<br>im Zusammenhang mit<br>Bauten des Kantons | ≤ 1,5 Mio. |  | ≤ 3 Mio. |  |
-| Prozesse führen und Vergleiche<br>abschliessen bis zu einem<br>Streitwert von | ≤ 200 000 |  | ≤ 400 000 |  |
-| Übertragung nicht mehr benötigter<br>Vermögenswerte des<br>Verwaltungsvermögens in das<br>Finanzvermögen sowie deren<br>Veräusserung | ≤ 250 000 |  | ≤ 1 Mio. |  |
-| Übertragung nicht mehr benötigter<br>Immobilien des Verwaltungsvermögens in das Finanzvermögen<br>sowie deren Veräusserung | ≤ 500 000 (nur IMA) |  | ≤ 1 Mio. |  |
+| **Bereich** | **einmalig** | **wiederkehrend**<br>**jährlich** | **einmalig** | **wiederkehrend**<br>**jährlich** |
+| Neue oder gebundene Ausgaben | ≤500 000 | ≤100 000 | ≤1 Mio. | ≤200 000 |
+| Gebundene wiederkehrende Ausgaben<br>zulasten eines der im Anhang 1 FCV<sup>[^9]</sup> <br>aufgeführten Konten | – | ≤500 000 | – | >500 000<br>(nach oben<br>unbegrenzt) |
+| Gebundene Ausgaben, sofern sie<br>aufgrund einer der im Anhang 2<br>FCV<sup>[^9]</sup> aufgeführten Bestimmungen<br>bewilligt werden | ≤500 000 | ≤500 000 | >500 000<br>(nach oben<br>unbegrenzt) | >500 000<br>(nach oben<br>unbegrenzt) |
+| Miet-, Baurechts- und Pachtverträge<br>(nur IMA) | – | ≤200 000 | – | ≤200 000 |
+| Beitragszusicherungen von<br>Investitionsbeiträgen | ≤500 000 | – | ≤1 Mio. | – |
+| Vergabe von Aufträgen an Dritte | ≤500 000 | ≤100 000 | ≤1 Mio. | ≤200 000 |
+| Vergabe von Aufträgen<br>im Zusammenhang mit<br>Bauten des Kantons | ≤1,5 Mio. |  | ≤3 Mio. |  |
+| Prozesse führen und Vergleiche<br>abschliessen bis zu einem<br>Streitwert von | ≤500 000 |  | ≤1 Mio. |  |
+| Übertragung nicht mehr<br>benötigter Vermögenswerte<br>des Verwaltungsvermögens<br>in das Finanzvermögen sowie<br>deren Veräusserung | ≤500 000 |  | ≤1 Mio. |  |
+| Übertragung nicht mehr benötigter<br>Immobilien des Verwaltungsvermögens in das Finanzvermögen<br>(nur IMA) | ≤1 Mio. |  | ≤1 Mio. |  |
+| Abschluss und Vollzug von dinglichen Rechtsgeschäften (nur IMA) | ≤1 Mio. |  | ≤1 Mio. |  |
 
 [^1]: OS 67, 307; Begründung siehe ABl 2012-08-03.
 [^2]: LS 172.11.
-[^3]: Fassung gemäss Vfg. vom 8. Dezember 2015 (OS 71, 63; ABl 2015-12-18). In Kraft seit 1. März 2016.
-[^4]: LS 720.1.
+[^3]: Fassung gemäss Vfg. vom 29. Oktober 2020 (OS 75, 558; ABl 2020-11-06). In Kraft seit 1. Januar 2021.
+[^4]: Obsolet.
 [^5]: LS 177.10 ff.
 [^6]: Eingefügt durch Vfg. vom 8. Dezember 2015 (OS 71, 63; ABl 2015-12-18). In Kraft seit 1. März 2016.
-[^7]: LS 611.2.
+[^7]: Fassung gemäss Vfg. vom 8. Dezember 2015 (OS 71, 63; ABl 2015-12-18). In Kraft seit 1. März 2016.
+[^8]: Eingefügt durch Vfg. vom 29. Oktober 2020 (OS 75, 558; ABl 2020-11-06). In Kraft seit 1. Januar 2021.
+[^9]: LS 611.2.
