@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.150"
 title: "Dekret über die Verfahrenskosten"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.150/versions/2825/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.150/versions/2914/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1142"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Verfahrenskosten
 
 (Verfahrenskostendekret, VKD)
 
-Vom 24.11.1987 (Stand 01.01.2018)
+Vom 24.11.1987 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -205,6 +205,10 @@ beschliesst:
 ###### § 21 \* 7. Revisionsverfahren \*
 
 <sup>1</sup> Wird ein Revisionsgesuch abgewiesen, beträgt die Gerichtsgebühr Fr. 150.– bis Fr. 10'000.–, im Jugendstrafverfahren Fr. 100.– bis Fr. 800.–. \*
+
+###### § 21a \* 8. Pauschalgebühren in einfachen Fällen
+
+<sup>1</sup> Die zuständige Entscheidbehörde kann in einfachen Fällen innerhalb der Gebührenrahmen gemäss den §§ 16–21 Pauschalgebühren festlegen, die auch die Auslagen enthalten.
 
 ### 2.1.3. Verwaltungsrechtspflege
 
@@ -404,6 +408,7 @@ Bd. 12 S. 473
 | 08.12.2015 | 01.01.2016 | § 22 Abs. 1, lit. e) | geändert | 2015/6-32 |
 | 08.12.2015 | 01.01.2016 | § 24 Abs. 1 | geändert | 2015/6-32 |
 | 27.06.2017 | 01.01.2018 | § 14 Abs. 2, lit. b) | geändert | 2017/9-11 |
+| 15.09.2020 | 01.01.2021 | § 21a | eingefügt | 2020/15-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -469,6 +474,7 @@ Bd. 12 S. 473
 | § 21 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-04 |
 | § 21 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-04 |
 | § 21 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | 2015/6-32 |
+| § 21a | 15.09.2020 | 01.01.2021 | eingefügt | 2020/15-09 |
 | § 22 Abs. 1 | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
 | § 22 Abs. 1, lit. a) | 08.12.2015 | 01.01.2016 | geändert | 2015/6-32 |
 | § 22 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-04 |
