@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique dans l'enseignement"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/54927/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10326"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi sur le statut de la fonction publique
 dans l'enseignement (RSten)
 
 Etat au
-1er juillet 2019
+1er janvier 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
@@ -1131,16 +1131,15 @@ au père à la naissance du ou des enfants.
 2
 
 Sauf circonstances exceptionnelles, les 5 premiers jours débutent le jour de la
-naissance et sont octroyés de manière ininterrompue. Si ce congé se produit
-pendant les vacances scolaires, aucun congé compensatoire n’est accordé.
+naissance et sont octroyés de manière ininterrompue, samedi et dimanche non
+compris. Si ce congé se produit pendant les vacances scolaires, aucun congé
+compensatoire n’est accordé.
+Le solde de 15 jours doit être fixé d’entente avec l’autorité, au moins 20 jours à
+l’avance. Il est pris par semaine complète et réparti comme suit:
 3
 
-Les 15 jours complémentaires doivent être pris par semaines complètes (lundi
-au vendredi) durant les 12 mois qui suivent la naissance et sont fixés d’entente
-avec l’autorité en prenant en considération les propositions du titulaire,
-formulées 20 jours à l’avance, et la bonne marche de l’établissement. Si la
-semaine de congé comprend un ou plusieurs jours fériés, le congé est prolongé
-dans sa continuité.
+a) 5 jours doivent être pris dans les six mois qui suivent la naissance;
+b) 10 jours peuvent être pris dans les 12 mois qui suivent la naissance.
 4
 
 Ce congé est pris obligatoirement en nature et ne peut pas donner lieu à une
@@ -1151,7 +1150,8 @@ rétribution en espèces s’il n’a pas pu être épuisé.
 Teneur selon A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1er janvier 2019
 Introduit par A du 8 janvier 2019 (FO 2019 N° 2) avec effet au 1er janvier 2019
 40) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
-41) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+41) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019 et A du 21
+décembre 2020 (FO 2020 N° 52) avec effet au 1er janvier 2021
 39)
 
 14
@@ -1230,7 +1230,7 @@ retraite anticipée peuvent la prendre partiellement.
 
 42)
 
-Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 44) Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
 45) Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
