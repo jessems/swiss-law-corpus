@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Standing Orders of the National Council of 3 October 2003 (SO-NC)"
 short: "SO-NC"
 lang: "en"
-version: "2020-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20200907/en/xml/fedlex-data-admin-ch-eli-cc-2003-514-20200907-en-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2003-514-20210101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Standing Orders of the National Council
 
 (SO-NC)
 
-of 3 October 2003 (Status as of 7 September 2020)
+of 3 October 2003 (Status as of 1 January 2021)
 
 The National Council,
 
@@ -739,7 +739,7 @@ On the list of names, an indication is given for each member of the Council if h
 - b. voted no;
 - c. abstained;
 - d. did not participate in the vote; or
-- e.[^52] is excused; a person is excused when he or she has given notice of his or her absence for the entire sitting by the start of the sitting at the latest due to being on business for the standing delegations in accordance with Article 60 ParlA or due to the death of a close relative, maternity leave, accident or illness.[^53]
+- e.[^52] is excused; a person is excused when he or she has given notice of his or her absence for the entire sitting by the start of the sitting at the latest due to being on business for the standing delegations in accordance with Article 60 ParlA or due to the death of a close relative, maternity or paternity leave, accident or illness.[^53]
 
 <sup>5</sup> ...[^54]
 
@@ -884,14 +884,14 @@ Article 28 paragraph 2 second sentence applies to procedural requests that are o
 [^49]: Inserted by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
 [^50]: Third sentence inserted by No I of the NC Decree of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
 [^51]: Amended by No I of the NC Decree of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
-[^52]: Amended by No I of the NC Decree of 26 Sept. 2014 (Death of close relative as ground for being excused), in force since 24 Nov. 2014 (AS 2014 3621; BBl 2014 7209).
+[^52]: Amended by No I of the NC Decree of 18 March 2022 (Improving the Functioning of Parliament, in particular in Crisis Situations), in force since 1 Jan. 2021 (AS 2022 295; BBl 2022 301, 433).
 [^53]: Amended by No I of the NC Decree of 1 Oct. 2010 (Excused absences on name lists for votes), in force since 29 Nov. 2010 (AS 2011 1; BBl 2010 5997 6007).
 [^54]: Repealed by No I of the NC Decree of 3 Oct. 2008, with effect from 2 March 2009 (AS 2009 733; BBl 2008 1869 3177).
 [^55]: Amended by No I of the NC Decree of 15 June 2018, in force since 2 Dec. 2019 (AS 2018 3473; BBl 2017 6797 6865).
 [^56]: Inserted by No I of the NC Decree of 4 May 2020 (Sessions outside the Parliament Building), in force from 4 May 2020 until the NC sits in the Parliament Building again (7 Sept. 2020) (AS 2020 1601; BBl 2020 4305).
 [^57]: Repealed by No I of the NC Decree of 15 June 2018, with effect from 26 Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
 [^58]: Repealed by No I of the NC Decree of 15 June 2018, with effect from 26 Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
-[^59]: [AS 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782, 1999 161 2612]
+[^59]: [AS 1990 954; 1991 2158; 1992 505; 1994 362, 2150; 1995 530, 4358; 1998 782; 1999 161, 2612]
 [^60]: SR 101. This Art. came into force on 1 Jan. 2007.
 [^61]: AS 2009 733
 [^62]: AS 2015 649

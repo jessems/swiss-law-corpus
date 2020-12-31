@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Règlement du Conseil national du 3 octobre 2003 (RCN)"
 short: "RCN"
 lang: "fr"
-version: "2020-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20200907/fr/xml/fedlex-data-admin-ch-eli-cc-2003-514-20200907-fr-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-514-20210101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement du Conseil national
 
 (RCN)
 
-du 3 octobre 2003 (Etat le 7 septembre 2020)
+du 3 octobre 2003 (Etat le 1<sup>er</sup> janvier 2021)
 
 Le Conseil national,
 
@@ -737,7 +737,7 @@ Pour chacun des députés, une des mentions suivantes figure sur la liste nomina
 - b. non;
 - c. abstention;
 - d. n’a pas participé au vote;
-- e.[^53] excusé; le député qui, avant le début de la séance, a annoncé son absence pour l’ensemble de la séance en raison d’un mandat qui lui a été confié par une délégation permanente au sens de l’art. 60 LParl ou pour cause de décès d’un parent proche, de maternité, d’accident ou de maladie est considéré comme excusé.[^54]
+- e.[^53] excusé; le député qui, avant le début de la séance, a annoncé son absence pour l’ensemble de la séance en raison d’un mandat qui lui a été confié par une délégation permanente au sens de l’art. 60 LParl ou pour cause de décès d’un parent proche, de maternité, de paternité, d’accident ou de maladie est considéré comme excusé.[^54]
 
 <sup>5</sup> ...[^55]
 
@@ -834,63 +834,63 @@ L’art. 28, al. 2, 2<sup>e</sup> phrase, s’applique aux interventions qui son
 [^1]: RS 171.10
 [^2]: FF 2003 3062
 [^3]: RS 161.1
-[^4]: Nouvelle teneur selon le ch. I de l’A du CN du 30 sept. 2011 (Commission de l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4633; FF 2010 6719 6759).
+[^4]: Nouvelle teneur selon le ch. I de l’A du CN du 30 sept. 2011 (Commission de l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4633; FF 2010 6719, 6759).
 [^5]: Nouvelle teneur selon le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), en vigueur depuis le 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
-[^6]: Introduit par le ch. I de l’A du CN du 30 sept. 2011 (Commission de l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4633; FF 2010 6719 6759).
+[^6]: Introduit par le ch. I de l’A du CN du 30 sept. 2011 (Commission de l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4633; FF 2010 6719, 6759).
 [^7]: RS 161.1
-[^8]: Nouvelle teneur selon le ch. I de l’A du CN du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3473; FF 2017 6425 6493).
-[^9]: Introduite par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-[^10]: Abrogé par le ch. I de l’A du CN du 3 oct. 2008, avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-[^11]: Nouvelle teneur selon le ch. I de l’A du CN du 1er oct. 2010, en vigueur depuis le 5 déc. 2011 (RO 2010 4543; FF 2010 5431 5437).
-[^12]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur au début de la session d’hiver 2011 (RO 2009 733; FF 2008 1687 2813).
-[^13]: Introduit par le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), en vigueur depuis le 26 nov. 2018 (RO 2018 3473; FF 2017 6425 6493).
-[^14]: Abrogé par le ch. I de l’A du CN du 30 sept. 2011 (Commission de l’immunité), avec effet au 5 déc. 2011 (RO 2011 4633; FF 2010 6719 6759).
+[^8]: Nouvelle teneur selon le ch. I de l’A du CN du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3473; FF 2017 6425, 6493).
+[^9]: Introduite par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^10]: Abrogé par le ch. I de l’A du CN du 3 oct. 2008, avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^11]: Nouvelle teneur selon le ch. I de l’A du CN du 1er oct. 2010, en vigueur depuis le 5 déc. 2011 (RO 2010 4543; FF 2010 5431, 5437).
+[^12]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur au début de la session d’hiver 2011 (RO 2009 733; FF 2008 1687, 2813).
+[^13]: Introduit par le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), en vigueur depuis le 26 nov. 2018 (RO 2018 3473; FF 2017 6425, 6493).
+[^14]: Abrogé par le ch. I de l’A du CN du 30 sept. 2011 (Commission de l’immunité), avec effet au 5 déc. 2011 (RO 2011 4633; FF 2010 6719, 6759).
 [^15]: Introduit par le ch. I de l’A du CN du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CN siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1601; FF 2020 4199).
-[^16]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-[^17]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-[^18]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+[^16]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^17]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^18]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
 [^19]: Phrase introduite par le ch. I de l’A du CN du 12 déc. 2014 (Traitement prioritaire d’interventions combattues), en vigueur depuis le 2 mars 2015 (RO 2015 649; FF 2014 9213). Voir aussi la disp. trans. de cette mod. à la fin du texte.
-[^20]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^21]: Introduit par le ch. I de l’A du CN du 17 déc. 2010 (RO 2011 637; FF 2010 7367 7375). Abrogé par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261 6297).
-[^22]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813). Voir aussi les disp. trans. de cette mod., à la fin du texte.
-[^23]: Abrogé par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261 6297).
+[^20]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^21]: Introduit par le ch. I de l’A du CN du 17 déc. 2010 (RO 2011 637; FF 2010 7367, 7375). Abrogé par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
+[^22]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813). Voir aussi les disp. trans. de cette mod., à la fin du texte.
+[^23]: Abrogé par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
 [^24]: Introduit par le ch. I de l’A du CN du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CN siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1601; FF 2020 4199).
-[^25]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-[^26]: Nouvelle teneur selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261 6297).
-[^27]: Nouvelle teneur selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261 6297).
-[^28]: Introduit selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261 6297).
-[^29]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+[^25]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^26]: Nouvelle teneur selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
+[^27]: Nouvelle teneur selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
+[^28]: Introduit selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
+[^29]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
 [^30]: Introduit par le ch. I de l’A du CN du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CN siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1601; FF 2020 4199).
-[^31]: Introduite par le ch. I de l’A du CN du 22 juin 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 3773 5231; FF 2006 1803 1825).
+[^31]: Introduite par le ch. I de l’A du CN du 22 juin 2007, en vigueur depuis le 1er déc. 2007 (RO 2007 3773, 5231; FF 2006 1803, 1825).
 [^32]: Abrogé par le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), avec effet au 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
 [^33]: Abrogé par le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), avec effet au 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
 [^34]: Nouvelle teneur selon le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), en vigueur depuis le 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
-[^35]: Introduit par le ch. I de l’A du CN du 19 déc. 2008 (Rapport de gestion du Conseil fédéral) (RO 2009 699; FF 2008 985 995). Abrogé par le ch. I de l’A du CN du 29 sept. 2017 (Rapport de gestion du Conseil fédéral), avec effet au 1er janv. 2018 (RO 2017 5141; FF 2017 3241 3247).
-[^36]: Introduite par le ch. I de l’A du CN du 30 sept. 2011 (Commission de l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4633; FF 2010 6719 6759).
-[^37]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+[^35]: Introduit par le ch. I de l’A du CN du 19 déc. 2008 (Rapport de gestion du Conseil fédéral) (RO 2009 699; FF 2008 985, 995). Abrogé par le ch. I de l’A du CN du 29 sept. 2017 (Rapport de gestion du Conseil fédéral), avec effet au 1er janv. 2018 (RO 2017 5141; FF 2017 3241, 3247).
+[^36]: Introduite par le ch. I de l’A du CN du 30 sept. 2011 (Commission de l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4633; FF 2010 6719, 6759).
+[^37]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
 [^38]: Abrogée par le ch. I de l’A du CN du 26 sept. 2014 (Faire du décès d’un parent proche un motif d’empêchement), avec effet au 24 nov. 2014 (RO 2014 3621; FF 2014 6945).
 [^39]: Nouvelle teneur selon le ch. I de l’A du CN du 26 sept. 2014 (Faire du décès d’un parent proche un motif d’empêchement), en vigueur depuis le 24 nov. 2014 (RO 2014 3621; FF 2014 6945).
 [^40]: RS 101
-[^41]: Anciennement ch. III. Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-[^42]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-[^43]: Nouvelle teneur selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261 6297).
-[^44]: Introduit par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261 6297).
+[^41]: Anciennement ch. III. Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^42]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^43]: Nouvelle teneur selon le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
+[^44]: Introduit par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
 [^45]: Nouvelle teneur selon le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), en vigueur depuis le 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
 [^46]: Abrogé par le ch. I de l’A du CN du 25 sept. 2015 (Procédure applicable au programme de la législature), avec effet au 30 nov. 2015 (RO 2015 4485; FF 2015 6405).
-[^47]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-[^48]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-[^49]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-[^50]: Phrase introduite par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261 6297).
-[^51]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-[^52]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-[^53]: Nouvelle teneur selon le ch. I de l’A du CN du 26 sept. 2014 (Faire du décès d’un parent proche un motif d’empêchement), en vigueur depuis le 24 nov. 2014 (RO 2014 3621; FF 2014 6945).
-[^54]: Nouvelle teneur selon le ch. I de l’A du CN du 1er oct. 2010 (Députés excusés sur les listes nominatives présentant le résultat des votes), en vigueur depuis le 29 nov. 2010 (RO 2011 1; FF 2010 5451 5461).
-[^55]: Abrogé par le ch. I de l’A du CN du 3 oct. 2008, avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-[^56]: Nouvelle teneur selon le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), en vigueur depuis le 26 nov. 2018 (RO 2018 3473; FF 2017 6425 6493).
+[^47]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^48]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^49]: Introduit par le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^50]: Phrase introduite par le ch. I de l’A du CN du 21 juin 2013 (Amélioration de l’organisation et des procédures du Parlement), avec effet au 25 nov. 2013 (RO 2013 3693; FF 2011 6261, 6297).
+[^51]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^52]: Nouvelle teneur selon le ch. I de l’A du CN du 3 oct. 2008, en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^53]: Nouvelle teneur selon le ch. I de l’A du CN du 18 mars 2022 (Amélioration du fonctionnement du Parlement, notamment en situation de crise), en vigueur depuis le 1er janv. 2021 (RO 2022 295; FF 2022 301, 433).
+[^54]: Nouvelle teneur selon le ch. I de l’A du CN du 1er oct. 2010 (Députés excusés sur les listes nominatives présentant le résultat des votes), en vigueur depuis le 29 nov. 2010 (RO 2011 1; FF 2010 5451, 5461).
+[^55]: Abrogé par le ch. I de l’A du CN du 3 oct. 2008, avec effet au 2 mars 2009 (RO 2009 733; FF 2008 1687, 2813).
+[^56]: Nouvelle teneur selon le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), en vigueur depuis le 26 nov. 2018 (RO 2018 3473; FF 2017 6425, 6493).
 [^57]: Introduit par le ch. I de l’A du CN du 4 mai 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement), en vigueur depuis le 4 mai 2020 jusqu’à ce que le CN siège de nouveau au Palais du Parlement (7 sept. 2020) (RO 2020 1601; FF 2020 4199).
-[^58]: Abrogé par le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), avec effet au 26 nov. 2018 (RO 2018 3473; FF 2017 6425 6493).
-[^59]: Abrogé par le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), avec effet au 26 nov. 2018 (RO 2018 3473; FF 2017 6425 6493).
-[^60]: [RO 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782, 1999 161 2612]
+[^58]: Abrogé par le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), avec effet au 26 nov. 2018 (RO 2018 3473; FF 2017 6425, 6493).
+[^59]: Abrogé par le ch. I de l’A du CN du 15 juin 2018 (Droit parlementaire. Mod. diverses), avec effet au 26 nov. 2018 (RO 2018 3473; FF 2017 6425, 6493).
+[^60]: [RO 1990 954; 1991 2158; 1992 505; 1994 362, 2150; 1995 530, 4358; 1998 782; 1999 161, 2612]
 [^61]: RS 101. Cet art. est entré en vigueur le 1er janv. 2007.
 [^62]: RO 2009 733
 [^63]: RO 2015 649
