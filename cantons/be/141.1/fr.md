@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/129282/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/201944/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les droits politiques (LDP)
-du 05.06.2012 (état au 01.01.2020)
+du 05.06.2012 (état au 01.01.2021)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 55 à 63, 73 et 85 de la Constitution cantonale 1) et vu
@@ -2573,8 +2573,8 @@ Thurnen
 22 Linden,
 23 * …
 24 Mirchel,
-25 * …
-26 * …
+25–26 *
+…
 27 Münsingen,
 28 Niederhünigen,
 29 Niedermuhlern,
@@ -2587,7 +2587,7 @@ Thurnen
 36 Riggisberg,
 37 Rubigen,
 38 Rüeggisberg,
-39 Rümligen,
+39 * …
 40 Rüschegg,
 41 * …
 42 Schwarzenburg,
@@ -2860,10 +2860,12 @@ Entrée en vigueur
 06.11.2019
 06.11.2019
 06.11.2019
+16.12.2020
 
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
 
 Elément
 
@@ -2886,6 +2888,7 @@ Art. A2-1 al. 1,
 Art. A2-1 al. 1, 18
 Art. A2-1 al. 1, 23
 Art. A2-1 al. 1, 26
+Art. A2-1 al. 1, 39
 
 modifié
 titre modifié
@@ -2914,10 +2917,12 @@ introduit
 abrogé
 abrogé
 abrogé
+abrogé
 
 19-067
 19-067
 19-067
+20-140
 
 141.1
 
@@ -3183,6 +3188,7 @@ Art. A2-1 al. 1, 23
 Art. A2-1 al. 1, 25
 Art. A2-1 al. 1, 26
 Art. A2-1 al. 1, 30
+Art. A2-1 al. 1, 39
 Art. A2-1 al. 1, 41
 Art. A2-1 al. 1, 43
 
@@ -3206,6 +3212,7 @@ introduit
 22.11.2017
 06.11.2019
 22.11.2017
+16.12.2020
 22.11.2017
 16.11.2016
 
@@ -3215,6 +3222,7 @@ introduit
 01.01.2018
 01.01.2020
 01.01.2018
+01.01.2021
 01.01.2018
 01.01.2017
 
@@ -3226,6 +3234,7 @@ abrogé
 abrogé
 abrogé
 abrogé
+abrogé
 
 17-062
 19-067
@@ -3233,5 +3242,6 @@ abrogé
 17-062
 19-067
 17-062
+20-140
 17-062
 16-081
