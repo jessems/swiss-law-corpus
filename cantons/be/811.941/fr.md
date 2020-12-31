@@ -3,375 +3,182 @@ jurisdiction: "BE"
 number: "811.941"
 title: "Verordnung über die Entschädigungsansätze für amtliche Verrichtungen im Rahmen der Tierseuchenbekämpfung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/105657/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/253530/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20160"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur les barèmes des indemnités perçues pour les actes accomplis dans le cadre de la lutte contre les épizooties (OHE)
 
-811.941
-
-Ordonnance
-sur les barèmes des indemnités perçues pour les actes accomplis dans
-le cadre de la lutte contre les épizooties (OHE)
-du 19.12.2012 (état au 01.01.2013)
+du 19.12.2012 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 59, alinéa 1 de la loi fédérale du 1 er juillet 1966 sur les épizooties
-(LFE)1) et l’article 51, alinéa 1 de la loi cantonale du 16 juin 1997 sur
-l’agriculture (LCAB)2),
+
+vu l’article 59, alinéa 1 de la loi fédérale du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)[^1] et l’article 51, alinéa 1 de la loi cantonale du 16 juin 1997 sur l’agriculture (LCAB)[^2],
+
 sur proposition de la Direction de l’économie publique,
+
 arrête:
-Art. 1
-Objet
-1
-La présente ordonnance fixe les barèmes d’après lesquels sont facturés les
-soins et travaux effectués par les vétérinaires et les inspecteurs et inspectrices
-d’abeilles pour la lutte contre les épizooties, sur l’ordre du Service vétérinaire
-cantonal (Svét).
-2
 
-Le Conseil-exécutif peut arrêter des barèmes particuliers lorsque des
-interventions de grande ampleur sont ordonnées dans une région ou dans
-l’ensemble du canton.
-Art. 2
-Principes
-1
-Les indemnités des vétérinaires et des inspecteurs et inspectrices d’abeilles
-pour les actes accomplis dans le cadre de la lutte contre les épizooties sur
-l’ordre du Svét sont fixées d’après les barèmes en annexe.
-2
+###### Art. 1 Objet
 
-Les indemnités versées conformément à ces barèmes couvrent tous les frais
-engendrés par les soins et travaux concernés, sous réserve de l’alinéa 3.
-3
+<sup>1</sup> La présente ordonnance fixe les barèmes d’après lesquels sont facturés les soins et travaux effectués par les vétérinaires et les inspecteurs et inspectrices des ruchers pour la lutte contre les épizooties, sur mandat de l'Office des affaires vétérinaires (OVET). \*
 
-La taxe sur la valeur ajoutée n’est pas incluse dans les barèmes. Les frais de
-médicaments doivent être présentés séparément. Les éventuels frais de port
-ne sont indemnisés que sur présentation d’une facture.
+<sup>2</sup> Le Conseil-exécutif peut arrêter des barèmes particuliers lorsque des interventions de grande ampleur sont ordonnées dans une région ou dans l’ensemble du canton.
 
-1)
+###### Art. 2 Principes
 
-RS 916.40
-RSB 910.1
-* Tableaux des modifications à la fin du document
-13-6
-2)
+<sup>1</sup> Les indemnités des vétérinaires et des inspecteurs et inspectrices des ruchers pour les actes accomplis dans le cadre de la lutte contre les épizooties sur mandat de l'OVET sont fixées d’après les barèmes indiqués à l'annexe 1. \*
 
-811.941
+<sup>2</sup> Les indemnités versées conformément à ces barèmes couvrent tous les frais engendrés par les soins et travaux concernés, sous réserve de l’alinéa 3.
 
-2
+<sup>3</sup> La taxe sur la valeur ajoutée n’est pas incluse dans les barèmes. Les frais de médicaments doivent être présentés séparément. Les éventuels frais de port ne sont indemnisés que sur présentation d’une facture.
 
-4
+<sup>4</sup> Les visites ordinaires d’exploitations dans la région où exerce le ou la vétérinaire ou dans les communes qui lui sont attribuées doivent être facturées selon le barème fixé à l'article A1-1, alinéa 1, chiffre 1.1 de l’annexe 1 ; dans l’éventualité d’un déplacement à pied indispensable, celui-ci peut être indemnisé d’après l'article A1-1, alinéa 1, chiffre 2.3 de l’annexe 1. \*
 
-Les visites ordinaires d’exploitations dans la région où exerce le ou la
-vétérinaire ou dans les communes qui lui sont attribuées doivent être facturées
-selon le barème fixé au chiffre 1.1 de l’annexe; dans l’éventualité d’un
-déplacement à pied indispensable, celui-ci peut être indemnisé d’après le
-chiffre 2.3 de l’annexe.
-5
+<sup>5</sup> Les indemnités d’après les barèmes de l'article A1-1, alinéa 1, chiffre 2 de l’annexe 1 ne peuvent être octroyées, sous réserve de l'alinéa 4, que pour des missions vétérinaires de l'OVET requérant un investissement de temps exceptionnel ou effectuées dans des conditions topographiques difficiles. En cas de réquisition en dehors des heures de travail normales (de 20 h à 7 h ainsi que les dimanches et les jours fériés), une majoration de 50 pour cent est appliquée à ces barèmes. \*
 
-Les indemnités d’après les barèmes des chiffres 2.1 et 2.2 de l’annexe ne
-peuvent être octroyées que pour des missions vétérinaires requérant un
-investissement de temps exceptionnel ou effectuées dans des conditions
-topographiques difficiles. En cas de réquisition en dehors des heures de travail
-normales (de 20 h à 7 h ainsi que les dimanches et les jours fériés), une
-majoration de 50 pour cent est appliquée à ces barèmes.
-Art. 3
-Réévaluation des barèmes d’indemnisation
-1
-La Direction de l’économie publique réévalue les présents barèmes
-d’indemnisation sur demande de la Société des vétérinaires bernois et soumet,
-le cas échéant, une proposition de modification au Conseil-exécutif.
-Art. 4
-Abrogation d’un acte législatif
-1
-L’ordonnance du 24 août 1994 sur les barèmes des honoraires des
-vétérinaires (OHV) (RSB 811.941) est abrogée.
-Art. 5
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2013.
-2
+###### Art. 3 Réévaluation des barèmes d’indemnisation
 
-Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
-sur les publications officielles (LPO)1) (publication extraordinaire).
+<sup>1</sup> La Direction de l’économie, de l'énergie et de l'environnement réévalue les présents barèmes d’indemnisation sur demande de la Société des vétérinaires bernois et soumet, le cas échéant, une proposition de modification au Conseil-exécutif. \*
 
-A1 Annexe 1: à l'article 2: Barèmes des indemnités
-Art. A1-1
+###### Art. 4 Abrogation d’un acte législatif
+
+<sup>1</sup> L’ordonnance du 24 août 1994 sur les barèmes des honoraires des vétérinaires (OHV) (RSB 811.941) est abrogée.
+
+###### Art. 5 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2013.
+
+<sup>2</sup> Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993 sur les publications officielles (LPO)[^3] (publication extraordinaire).
+
+# A1 Annexe 1 à l'article 2: Barèmes des indemnités \*
+
+###### Art. A1-1
+
 1
 
-CHF
-1.1
-
-1)
-
-RSB 103.1
-
-Taxe de base pour visite
-ordinaire d'une exploitation par
-un ou une vétérinaire (y c.
-indemnités de déplacement,
-horaire et frais de transport)
-
-41.90
-
-3
-
-811.941
-CHF
-
-1.2
-
-Taxes supplémentaires pour
-soins et travaux dans le cadre
-de la visite ordinaire
-
-1.2.1
-
-Certificats et attestations
-d'après formulaires
-
-21.45
-
-1.2.2
-
-Rapports et certificats sur
-mandat spécial
-
-en fonction du temps requis
-
-1.2.3
-
-Prélèvement sanguin
-
-1.2.3.1
-
-premier animal
-
-14.60
-
-1.2.3.2
-
-par animal en sus
-
-8.80
-
-1.2.4
-
-Injections
-
-4.90
-
-1.2.5
-
-Injections lors de campagnes
-de vaccination ou à la chaîne
-
-3.90
-
-1.2.6
-
-Prélèvement de lait par sujet
-
-7.80
-
-1.2.7
-
-Echantillon de lait du tank ou
-de la boille
-
-4.90
-
-1.2.8
-
-Echantillons cutanés d'oreilles
-BVD
-
-11.50
-
-1.2.9
-
-Prélèvement cutané/biopsie
-cutanée
-
-8.60
-
-1.2.10
-
-Prélèvement d'arrière-faix en
-cas d'avortement
-
-16.60
-
-1.2.11
-
-Prélèvement de matières
-fécales/frottis anaux
-
-1.2.11.1
-
-premier animal
-
-8.60
-
-1.2.11.2
-
-par animal en sus
-
-7.20
-
-811.941
-
-4
-CHF
-
-2.
-
-Autre mandat vétérinaire
-ordonné par le Svét, dans la
-limite du plafond des coûts
-convenu
-
-2.1
-
-Par heure de travail
-
-2.2
-
-Frais de transport par kilomètre 0.68
-
-2.3
-
-Déplacement à pied, par heure 143.30
-
-3.
-
-Participation à des cours et
-manifestations vétérinaires
-
-3.1
-
-Demi-journée
-
-287.60
-
-3.2
-
-Journée entière
-
-502.00
-
-4.
-
-Indemnités pour l'inspection
-des ruchers
-
-4.1
-
-Frais de transport, par
-kilomètre
-
-0.70
-
-4.2
-
-Indemnité par heure de travail
-(séances, assainissements,
-etc.)
-
-30.00
-
-4.3
-
-Participation à des cours et
-manifestations, par journée
-
-240.00
-
-4.4
-
-Taxe de base par visite
-ordinaire
-
-25.00
-
-4.5
-
-Contrôle des colonies, par
-colonie
-
-10.00
-
-4.6
-
-Contrôle périodique des
-ruchers, par ruche
-
-40.00
-
-4.7
-
-Prélèvement sur une abeille/un 6.00
-rayon, par échantillon
-
-158.00
-
-5
-Berne, le 19 décembre 2012
-
-811.941
-Au nom du Conseil-exécutif,
-le président: Rickenbacher
-le chancelier: Nuspliger
-
-811.941
-
-6
+|  |  |  |  | CHF |  |
+|---|---|---|---|---|---|
+| 1. \* |  | Indemnités pour visites ordinaires d'exploitations \* |  | \* |  |
+| 1.1 \* |  | Taxe de base pour visite ordinaire d'une exploitation par un ou une vétérinaire (y c. indemnités de déplacement, horaire et frais de transport) |  | 50.00 |  |
+| 1.2 |  | Taxes supplémentaires pour soins et travaux dans le cadre de la visite ordinaire |  | \* |  |
+| 1.2.1 |  | Certificats et attestations d'après formulaires |  | 35.00 \* |  |
+| 1.2.2 |  | Rapports et certificats sur mandat spécial |  | en fonction du temps requis \* |  |
+| 1.2.3 |  | Prélèvement sanguin |  | 14.60 \* |  |
+| 1.2.3.1 |  | ... \* |  | ... \* |  |
+| 1.2.3.2 |  | ... \* |  | ... \* |  |
+| 1.2.4 |  | Injections \* |  | 4.90 \* |  |
+| 1.2.5 |  | Injections lors de campagnes de vaccination ou à la chaîne |  | 3.90 |  |
+| 1.2.6 |  | Prélèvement de lait par sujet |  | 7.80 |  |
+| 1.2.7 |  | Echantillon de lait du tank ou de la boille |  | 4.90 |  |
+| 1.2.8 |  | Echantillons cutanés d'oreilles BVD |  | 11.50 |  |
+| 1.2.9 |  | Prélèvement cutané/biopsie cutanée |  | 8.60 |  |
+| 1.2.10 |  | Prélèvement d'arrière-faix en cas d'avortement |  | 25.00 \* |  |
+| 1.2.11 |  | Prélèvement de matières fécales/frottis anaux |  | 8.60 \* |  |
+| 1.2.11.1 |  | ... \* |  | ... \* |  |
+| 1.2.11.2 |  | ... \* |  | ... \* |  |
+| 2. |  | Autre mandat vétérinaire ordonné par le Svét, dans la limite du plafond des coûts convenu \* |  | \* |  |
+| 2.1 |  | Par heure de travail \* |  | 200.00 \* |  |
+| 2.2 |  | Frais de transport par kilomètre |  | 0.68 \* |  |
+| 2.3 |  | Déplacement à pied, par heure |  | 200.00 \* |  |
+| 3. |  | Participation à des cours et manifestations vétérinaires |  | \* |  |
+| 3.1 |  | Demi-journée |  | 287.60 |  |
+| 3.2 |  | Journée entière |  | 502.00 |  |
+| 4. |  | Indemnités pour l'inspection des ruchers |  |  |  |
+| 4.1 |  | Frais de transport, par kilomètre |  | 0.70 |  |
+| 4.2 |  | Indemnité par heure de travail (séances, assainissements, etc.) |  | 50.00 \* |  |
+| 4.3 |  | Participation à des cours et manifestations, par journée |  | 240.00 \* |  |
+| 4.4 |  | Taxe de base par visite ordinaire |  | 25.00 |  |
+| 4.5 |  | Contrôle des colonies, par colonie |  | 10.00 |  |
+| 4.6 |  | Contrôle périodique des ruchers, par ruche |  | 40.00 |  |
+| 4.7 |  | Prélèvement sur une abeille/un rayon, par échantillon |  | 6.00 |  |
+
+Berne, le 19 décembre 2012 Au nom du Conseil-exécutif, le président: Rickenbacher le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-19.12.2012
 
-Entrée en
-vigueur
-01.01.2013
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-13-6
-
-7
-
-811.941
+| Décision |  | Entrée en vigueur |  | Elément |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 19.12.2012 |  | 01.01.2013 |  | Texte législatif |  | première version |  | 13-6 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. 1 al. 1 |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. 2 al. 1 |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. 2 al. 4 |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. 2 al. 5 |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. 3 al. 1 |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Titre A1 |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1." |  | renommé |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1." / "" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1." / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.1" |  | introduit |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.1" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.2" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.3" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.3.1" / "" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.3.1" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.3.2" / "" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.3.2" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.4" / "" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.4" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.10" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.11" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.11.1" / "" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.11.1" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.11.2" / "" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "1.2.11.2" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "2." / "" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "2." / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "2.1" / "" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "2.1" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "2.2" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "2.3" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "3." / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "4.2" / "CHF" |  | modifié |  | 20-127 |  |
+| 25.11.2020 |  | 01.01.2021 |  | Art. A1-1 al. 1, Tableau, "4.3" / "CHF" |  | modifié |  | 20-127 |  |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément |  | Décision |  | Entrée en vigueur |  | Modification |  | Référence ROB |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Texte législatif |  | 19.12.2012 |  | 01.01.2013 |  | première version |  | 13-6 |  |
+| Art. 1 al. 1 |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. 2 al. 1 |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. 2 al. 4 |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. 2 al. 5 |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. 3 al. 1 |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Titre A1 |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1." |  | 25.11.2020 |  | 01.01.2021 |  | renommé |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1." / "" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1." / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.1" |  | 25.11.2020 |  | 01.01.2021 |  | introduit |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.1" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.2" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.3" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.3.1" / "" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.3.1" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.3.2" / "" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.3.2" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.4" / "" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.4" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.10" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.11" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.11.1" / "" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.11.1" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.11.2" / "" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "1.2.11.2" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "2." / "" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "2." / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "2.1" / "" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "2.1" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "2.2" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "2.3" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "3." / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "4.2" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
+| Art. A1-1 al. 1, Tableau, "4.3" / "CHF" |  | 25.11.2020 |  | 01.01.2021 |  | modifié |  | 20-127 |  |
 
-Texte législatif
-
-19.12.2012
-
-Entrée en
-vigueur
-01.01.2013
-
-Modification
-
-Référence ROB
-
-première version
-
-13-6
+[^1]: RS 916.40
+[^2]: RSB 910.1
+[^3]: RSB 103.1
