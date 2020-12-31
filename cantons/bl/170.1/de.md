@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170.1"
 title: "Dekret zum Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/170.1/versions/2893/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/170.1/versions/2960/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2992"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>zum Gesetz über die Organisation der Gerichte \*
 
 (Gerichtsorganisationsdekret, GOD)
 
-Vom 22.02.2001 (Stand 01.01.2019)
+Vom 22.02.2001 (Stand 01.01.2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -54,7 +54,7 @@ beschliesst:
 
 <sup>2</sup> Die Abteilung Zivilrecht besteht aus 2 Präsidien mit einem Gesamtpensum von 130 % und insgesamt 2 Richterinnen und Richtern. \*
 
-<sup>2<sup>bis</sup></sup> Die Abteilung Strafrecht besteht aus 2 Präsidien mit einem Gesamtpensum von 170 % und insgesamt 6 Richterinnen und Richtern. \*
+<sup>2<sup>bis</sup></sup> Die Abteilung Strafrecht besteht aus 2 Präsidien mit einem Gesamtpensum von 200 % und insgesamt 6 Richterinnen und Richtern. \*
 
 <sup>3</sup> Die Abteilung Sozialversicherungsrecht besteht aus 2 Präsidien mit einem Gesamtpensum von 130 % und 6 Richterinnen und Richtern. \*
 
@@ -128,7 +128,7 @@ GS 34.0216
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9012)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9014)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -174,6 +174,8 @@ GS 34.0216
 | 17.05.2018 | 01.01.2019 | Titel 2a | eingefügt | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 7b | eingefügt | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
+| 11.03.2021 | 01.01.2021 | § 2 Abs. 2<sup>bis</sup> | geändert | GS 2021.026 |
+| 11.03.2021 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2021.026 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -192,6 +194,7 @@ GS 34.0216
 | § 2 Abs. 2 | 17.10.2013 | 01.04.2014 | geändert | GS 38.267 |
 | § 2 Abs. 2 | 11.12.2014 | 01.01.2015 | geändert | GS 2014.116 |
 | § 2 Abs. 2<sup>bis</sup> | 17.10.2013 | 01.04.2014 | geändert | GS 38.267 |
+| § 2 Abs. 2<sup>bis</sup> | 11.03.2021 | 01.01.2021 | geändert | GS 2021.026 |
 | § 2 Abs. 3 | 12.11.2009 | 01.04.2010 | geändert | GS 36.1233 |
 | § 2 Abs. 4 | 08.05.2008 | 01.01.2009 | geändert | GS 36.654 |
 | § 2 Abs. 4 | 04.09.2014 | 01.01.2015 | geändert | GS 2014.090 |
@@ -219,6 +222,7 @@ GS 34.0216
 | Anhang 1 | 04.09.2014 | 01.01.2015 | Inhalt geändert | GS 2014.090 |
 | Anhang 1 | 11.12.2014 | 01.01.2015 | Inhalt geändert | GS 2014.116 |
 | Anhang 1 | 17.05.2018 | 01.01.2019 | Inhalt geändert | GS 2018.069 |
+| Anhang 1 | 11.03.2021 | 01.01.2021 | Inhalt geändert | GS 2021.026 |
 
 [^1]: SGS 170
 [^2]: GS 32.820, SGS 170.5
