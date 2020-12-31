@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "154.111"
 title: "Vollzugsverordnung zum Gesetz über den Finanzausgleich"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/83473/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16903"
 format: "pdf-layout"
 ---
@@ -29,12 +29,12 @@ beschliesst:
 - b) den Bezug der Beiträge der Bezirke und Gemeinden zu Gunsten des Steuerkraftausgleichs;
 - c) die Auszahlung der Beiträge an die Bezirke und Gemeinden aus dem Steuerkraftausgleich und aus dem Normaufwandausgleich.
 
-###### § 2 2. Bezirke und Gemeinden
+###### § 2[^3] 2. Bezirke und Gemeinden
 
 Die Bezirke und Gemeinden haben dem Finanzdepartement für die jährliche Gemeindefinanzstatistik einzureichen:
 
-- a) Voranschlag und Finanzplan bis 31. Dezember jeden Jahres;
-- b) Rechnung bis 15. Mai jeden Jahres.
+- a) Finanzplan (einschliesslich Voranschlag) bis 31. Dezember jeden Jahres;
+- b) Jahresrechnung bis 15. Mai jeden Jahres.
 
 ###### § 3 3. Bemessungsgrundlagen
 
@@ -46,7 +46,7 @@ Die Bezirke und Gemeinden haben dem Finanzdepartement für die jährliche Gemein
 - d) die Strukturzuschläge zum Normaufwand;
 - e) den Normsteuerfuss.
 
-<sup>2</sup> Der Regierungsrat stellt den Bezirken und Gemeinden die Bemessungsgrundlagen sowie die Beitragsverpflichtungen und –zusicherungen für das kommende Rechnungsjahr bis 30. September jeden Jahres in einem Sammelbeschluss zu.
+<sup>2</sup> Der Regierungsrat stellt den Bezirken und Gemeinden die Bemessungsgrundlagen sowie die Beitragsverpflichtungen und -zusicherungen für das kommende Rechnungsjahr bis 30. September jeden Jahres in einem Sammelbeschluss zu.
 
 ###### § 4 4. Zahlungstermine
 
@@ -56,10 +56,11 @@ Die Bezirke und Gemeinden haben dem Finanzdepartement für die jährliche Gemein
 
 ###### § 5 5. Schlussbestimmungen
 
-<sup>1</sup> Die Vollzugsverordnung zum Gesetz über den Finanzausgleich vom 19. Dezember 1995[^3] wird aufgehoben.
+<sup>1</sup> Die Vollzugsverordnung zum Gesetz über den Finanzausgleich vom 19. Dezember 1995[^4] wird aufgehoben.
 
 <sup>2</sup> Diese Verordnung tritt am 1. Januar 2002 in Kraft. Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: Abl 2002 162.
+[^1]: Abl 2002 162 mit Änderungen vom 25. Juni 2019 (FHV-BG, GS 25-56c).
 [^2]: SRSZ 154.100.
-[^3]: Abl 1995 1835.
+[^3]: Fassung vom 25. Juni 2019.
+[^4]: Abl 1995 1835; Änderungen vom 25. Juni 2019 am 1. Januar 2021 (Abl 2019 1581) in Kraft getreten.
