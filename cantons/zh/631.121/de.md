@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.121"
 title: "Verordnung über die elektronische Einreichung der Steuererklärung"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/631.121-075.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/631.121-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23861"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -43,7 +43,7 @@ Das kantonale Steueramt speichert die mittels ZHprivateTax erfassten und elektro
 - c. damit das Steuergeheimnis gemäss § 120 StG[^3] gewährleistet ist und keine unberechtigten Personen Zugang zu den Daten haben und
 - d. damit jederzeit nachvollzogen werden kann, welche Personen auf welche Daten Zugriff haben.
 
-<sup>2</sup> Die Steuerämter dürfen die gemäss § 8 elektronisch eingereichten Steuererklärungsdaten erst einsehen und bearbeiten, wenn die Freigabequittung beim zuständigen Gemeindesteueramt oder dem von diesem bezeichneten Scan-Center eingegangen ist. Die erfassten Daten werden verschlüsselt übermittelt und auf dem KStA-E-Gov-Server abgelegt.
+<sup>2</sup> Die Steuerämter dürfen die Steuererklärungsdaten erst einsehen und bearbeiten, wenn die steuerpflichtige Person sie gemäss § 8 eingereicht hat. Die erfassten Daten werden verschlüsselt übermittelt und auf dem KStA-E-Gov-Server abgelegt.[^4]
 
 # B. Ablauf der elektronischen Einreichung der Steuererklärung
 
@@ -51,21 +51,15 @@ Das kantonale Steueramt speichert die mittels ZHprivateTax erfassten und elektro
 
 <sup>1</sup> Zusammen mit dem Steuererklärungsformular sendet das zuständige Gemeindesteueramt der steuerpflichtigen Person einen persönlichen Zugangscode. Gemeinsam steuerpflichtige Ehegatten erhalten mit dem Steuererklärungsformular einen gemeinsamen Zugangscode.
 
-<sup>2</sup> Steuerpflichtigen, welche die Steuererklärung im Vorjahr elektronisch eingereicht und auf der Freigabequittung eine entsprechende Erklärung abgegeben haben, kann nur der persönliche Zugangscode zugestellt werden.
+<sup>2</sup> Steuerpflichtigen, welche die Steuererklärung im Vorjahr elektronisch eingereicht haben oder neu im Kanton Zürich steuerpflichtig sind, wird nur der persönliche Zugangscode zugestellt.[^4]
 
 <sup>3</sup> Der Zugang zu ZHprivateTax erfolgt über die von der Staatskanzlei betriebene Transaktionsplattform ZHservices.
 
-###### § 5 Authentifizierung – a. Mobile Transaktionsnummer (mTAN)
+###### § 5[^4] Authentifizierung
 
-<sup>1</sup> Für den Zugang zu ZHprivateTax muss sich die steuerpflichtige Person mit einer Mobiltelefonnummer und weiteren eindeutigen Merkmalen gemäss den Vorgaben von ZHservices registrieren.
+Für den Zugang zu ZHprivateTax muss sich die steuerpflichtige Person gemäss den Vorgaben von ZHservices authentifizieren.
 
-<sup>2</sup> Bei jedem Einloggen auf ZHprivateTax erhält die steuerpflichtige Person auf die registrierte Mobiltelefonnummer eine von ZHprivateTax automatisch generierte Textnachricht mit einem Zugangscode (mobile Transaktionsnummer, mTAN).
-
-<sup>3</sup> Für den erstmaligen Zugriff auf ihre Daten in ZHprivateTax muss die steuerpflichtige Person zudem den gemäss § 4 zugestellten Zugangscode eingeben.
-
-###### § 6 b. Zertifikat
-
-Anstelle des mTAN-Verfahrens kann die Authentifizierung auch mit dem Zertifikat SuisseID oder mit einem anderen, von der Transaktionsplattform ZHservices unterstützten Zertifikat erfolgen. Dieses Zertifikat ist durch die steuerpflichtige Person auf eigene Kosten zu beschaffen.
+###### § 6[^5]
 
 ###### § 7 Erfassung der Steuererklärung
 
@@ -73,40 +67,35 @@ Anstelle des mTAN-Verfahrens kann die Authentifizierung auch mit dem Zertifikat 
 
 <sup>2</sup> ZHprivateTax erlaubt die Übernahme der aktuellen Stammdaten der steuerpflichtigen Person und von ausgewählten, auf dem KStA-E-Gov-Server gespeicherten Steuererklärungsdaten der Vorperiode.
 
-<sup>3</sup> Bis zur elektronischen Übermittlung gemäss § 8 Abs. 1 lit. a kann die steuerpflichtige Person die erfassten Daten jederzeit ändern oder löschen.
+<sup>3</sup> Bis zur elektronischen Einreichung gemäss § 8 kann die steuerpflichtige Person die erfassten Daten jederzeit ändern oder löschen.[^4]
 
-###### § 8 Einreichung der Steuererklärung
+###### § 8[^4] Einreichung der Steuererklärung
 
-<sup>1</sup> Eine Steuererklärung gilt als elektronisch eingereicht, wenn die steuerpflichtige Person
+<sup>1</sup> Die Steuererklärung gilt als elektronisch eingereicht, wenn die steuerpflichtige Person die auf ZHprivateTax erfasste Steuererklärung elektronisch an den KStA-E-Gov-Server übermittelt und dabei elektronisch bestätigt, dass die Steuererklärung wahrheitsgemäss und vollständig ausgefüllt ist.
 
-- a. die auf ZHprivateTax erfasste Steuerklärung elektronisch an den KStA-E-Gov-Server übermittelt hat und
-- b. die von ZHprivateTax generierte Freigabequittung auf Papier ausgedruckt, persönlich unterzeichnet und dem zuständigen Gemeindesteueramt oder dem von diesem bezeichneten Scan-Center eingereicht hat. Gemeinsam steuerpflichtige Ehegatten unterschreiben die Freigabequittung gemeinsam.
+<sup>2</sup> Gemeinsam steuerpflichtige Ehegatten und eingetragene Partnerinnen und Partner geben die elektronische Bestätigung gemeinsam ab.
 
-<sup>2</sup> Zusammen mit der Freigabequittung sind auch die erforderlichen Beilagen zur Steuererklärung einzureichen.
+<sup>3</sup> Die erforderlichen Beilagen sind zusammen mit der Steuererklärung elektronisch einzureichen.
 
-###### § 9 Weitere Erfassungen
+###### § 9[^4] Weitere Erfassungen
 
-<sup>1</sup> Nach der elektronischen Übermittlung gemäss § 8 Abs. 1 lit. a oder der Einreichung gemäss § 8 Abs. 1 kann die steuerpflichtige Person in ZHprivateTax eine berichtigte Steuererklärung eröffnen, ausfüllen und gemäss § 8 Abs. 1 einreichen.
+Nach der elektronischen Einreichung gemäss § 8 kann die steuerpflichtige Person in ZHprivateTax eine berichtigte Steuererklärung eröffnen, ausfüllen und gemäss § 8 einreichen.
 
-<sup>2</sup> Solche berichtigte Steuererklärungen können über ZHprivateTax nur in begrenzter Anzahl erfasst werden. Zusätzliche berichtigte Steuererklärungen können nur in Papierform eingereicht werden.
+###### § 10[^4] Weiterbearbeitung der Steuererklärungsdaten
 
-###### § 10 Weiterbearbeitung der Steuererklärungsdaten
-
-Die Freigabequittung und die Beilagen werden eingescannt, im Steuereinschätzungsverfahren zusammen mit den elektronisch übermittelten Steuererklärungsdaten weiterbearbeitet und zusammen mit den elektronisch übermittelten Steuererklärungsdaten aufbewahrt.
+Die elektronisch eingereichten Steuererklärungsdaten werden zusammen mit den Beilagen im Steuererklärungsverfahren weiterbearbeitet und in elektronischer Form aufbewahrt.
 
 # C. Vertretung und Treuhänder-Register
 
-###### § 11 Vertretung der steuerpflichtigen Person
+###### § 11[^4] Vertretung der steuerpflichtigen Person
 
-<sup>1</sup> Die steuerpflichtige Person kann Drittpersonen durch Übergabe des Zugangscodes bevollmächtigen, ihre Steuererklärungsdaten über ZHprivateTax zu erfassen und elektronisch an den KStA-E-Gov-Server zu übermitteln.
+<sup>1</sup> Die steuerpflichtige Person kann Drittpersonen durch Übergabe des Zugangscodes bevollmächtigen, ihre Steuererklärungsdaten über ZHprivateTax zu erfassen und die Steuererklärung elektronisch einzureichen.
 
-<sup>2</sup> Die von ZHprivateTax generierte Freigabequittung muss durch die steuerpflichtige Person persönlich unterzeichnet werden.
-
-<sup>3</sup> Die steuerpflichtige Person kann die Vollmacht jederzeit widerrufen, indem sie vom kantonalen Steueramt einen neuen Zugangscode verlangt. Der neue Zugangscode wird per Post an die im Steuerregister aufgeführte Adresse der steuerpflichtigen Person gesandt.
+<sup>2</sup> Die steuerpflichtige Person kann die Vollmacht jederzeit widerrufen, indem sie vom kantonalen Steueramt einen neuen Zugangscode verlangt. Der neue Zugangscode wird per Post an die im Steuerregister aufgeführte Adresse der steuerpflichtigen Person gesandt.
 
 ###### § 12 Treuhänder-Register
 
-<sup>1</sup> Unternehmen, welche über eine Unternehmens-Identifikationsnummer gemäss Bundesgesetz über die Unternehmens-Identifikationsnummer vom 18. Juni 2010[^4] verfügen und gewerbsmässig Steuererklärungen für Dritte erstellen, können über die Transaktionsplattform ZHservices ihre Aufnahme in ein Register gewerbsmässiger Steuervertreter (Treuhänder-Register) beantragen.
+<sup>1</sup> Unternehmen, welche über eine Unternehmens-Identifikationsnummer gemäss Bundesgesetz über die Unternehmens-Identifikationsnummer vom 18. Juni 2010[^6] verfügen und gewerbsmässig Steuererklärungen für Dritte erstellen, können über die Transaktionsplattform ZHservices ihre Aufnahme in ein Register gewerbsmässiger Steuervertreter (Treuhänder-Register) beantragen.
 
 <sup>2</sup> Das kantonale Steueramt überprüft die Unternehmens-Identifikationsnummer. Es verweigert Unternehmen, welche offensichtlich nicht gewerbsmässig Steuererklärungen für Dritte erstellen, die Aufnahme in das Register. Weitere Abklärungen werden nicht vorgenommen.
 
@@ -136,4 +125,6 @@ Diese Verordnung tritt in Kraft für Steuerpflichtige
 [^1]: OS 66, 916; Begründung siehe ABl 2011, 3104.
 [^2]: Inkrafttreten gemäss § 14: Für die Pilotgemeinden 1. Januar 2012, für die übrigen Gemeinden 1. Januar 2013.
 [^3]: LS 631.1.
-[^4]: SR 431.03.
+[^4]: Fassung gemäss Vfg. vom 9. November 2020 (OS 75, 605; ABl 2020-11-13). In Kraft seit 1. Januar 2021.
+[^5]: Aufgehoben durch Vfg. vom 9. November 2020 (OS 75, 605; ABl 2020-11-13). In Kraft seit 1. Januar 2021.
+[^6]: SR 431.03.
