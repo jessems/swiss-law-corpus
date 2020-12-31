@@ -5,2633 +5,1080 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Verordnung vom 15. August 2018 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2020-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20200615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-493-20200615-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2018-493-20210101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Einreise und die Visumerteilung
-
 142.204
+
+Verordnung <br>über die Einreise und die Visumerteilung
 
 (VEV)
-vom 15. August 2018 (Stand am 15. Juni 2020)
+
+vom 15. August 2018 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf das Ausländer- und Integrationsgesetz vom 16. Dezember 20051 (AIG)2,
+
+gestützt auf das Ausländer- und Integrationsgesetz vom 16. Dezember 2005[^1] (AIG)[^2],
+
 verordnet:
 
-1. Abschnitt: Gegenstand, Geltungsbereich und Begriffe
-Art. 1
+# 1. Abschnitt: Gegenstand, Geltungsbereich und Begriffe
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung regelt die Einreise in die Schweiz, den Flughafentransit sowie
+<sup>1</sup> Diese Verordnung regelt die Einreise in die Schweiz, den Flughafentransit sowie die Visumerteilung an Ausländerinnen und Ausländer.
 
-die Visumerteilung an Ausländerinnen und Ausländer.
-2 Sie gilt, soweit die Schengen-Assoziierungsabkommen (SAA) keine abweichenden
+<sup>2</sup> Sie gilt, soweit die Schengen-Assoziierungsabkommen (SAA) keine abweichenden Bestimmungen enthalten.
 
-Bestimmungen enthalten.
-3 Die SAA sind in Anhang 1 aufgeführt.
-4 Die
+<sup>3</sup> Die SAA sind in Anhang 1 aufgeführt.
 
-Verordnung regelt auch die Kompetenz zum Abschluss völkerrechtlicher
-Verträge von beschränkter Tragweite in Verbindung mit den folgenden EU-Verordnungen:
-a.
+<sup>4</sup>
 
-Verordnung (EU) Nr. 514/20143;
+Die Verordnung regelt auch die Kompetenz zum Abschluss völkerrechtlicher Verträge von beschränkter Tragweite in Verbindung mit den folgenden EU-Verordnungen:
 
-b.
+- a. Verordnung (EU) Nr. 514/2014[^3];
+- b. Verordnung (EU) Nr. 515/2014[^4];
+- c. Verordnung (EG) Nr. 810/2009[^5] (Visakodex);
+- d.[^6] Verordnung (EU) 2019/817[^7];
+- e.[^8] Verordnung (EU) 2019/818[^9];
+- f.[^10] Verordnung (EG) Nr. 1683/95[^11];
+- g.[^12] Verordnung (EG) Nr. 1030/2002[^13].[^14]
 
-Verordnung (EU) Nr. 515/20144;
-
-c.
-
-Verordnung (EG) Nr. 810/20095 (Visakodex);
-
-AS 2018 3087
-1
-SR 142.20
-2
-Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
-18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im
-ganzen Text vorgenommen.
-3
-Verordnung (EU) Nr. 514/2014 des Europäischen Parlaments und des Rates vom
-16. April 2014 zur Festlegung allgemeiner Bestimmungen für den Asyl-, Migrations- und
-Integrationsfonds und das Instrument für die finanzielle Unterstützung der polizeilichen
-Zusammenarbeit, der Kriminalprävention und Kriminalitätsbekämpfung und des Krisenmanagements, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 112.
-4
-Verordnung (EU) Nr. 515/2014 des Europäischen Parlaments und des Rates vom
-16. April 2014 zur Schaffung eines Instruments für die finanzielle Unterstützung für Aussengrenzen und Visa im Rahmen des Fonds für die innere Sicherheit und zur Aufhebung
-der Entscheidung Nr. 574/2007/EG, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 143.
-5
-Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom 13. Juli
-2009 über einen Visakodex der Gemeinschaft (Visakodex), ABl. L 243 vom 15.9.2009,
-S. 1; zuletzt geändert durch Verordnung (EU) 2019/1155, ABl. L 188 vom 12.7.2019,
-S. 25.
-
-1
-
-142.204
-
-Migration
-
-d.6 Verordnung (EU) 2019/8177;
-e.8 Verordnung (EU) 2019/8189;
-f.10 Verordnung (EG) Nr. 1683/9511;
-g.12 Verordnung (EG) Nr. 1030/200213.14
-Art. 2
-
-Begriffe
+###### Art. 2 Begriffe
 
 In dieser Verordnung bedeuten:
 
-6
-7
+- a. *kurzfristiger Aufenthalt:* Aufenthalt von höchstens 90 Tagen innerhalb eines Zeitraums von 180 Tagen im Schengen-Raum;
+- b. *längerfristiger Aufenthalt:* Aufenthalt von mehr als 90 Tagen innerhalb eines Zeitraums von 180 Tagen im Schengen-Raum;
+- c. *Flughafentransit:* Durchreise durch die internationalen Transitzonen der Flughäfen der Staaten, die durch eines der SAA[^15] gebunden sind (Schengen-Staaten);
+- d.
+  *Visum für einen kurzfristigen Aufenthalt (Schengen-Visum, Typ C):* Dokument in Form einer Vignette, das von einem Schengen-Staat ausgestellt wird und bescheinigt, dass die Inhaberin oder der Inhaber die Voraussetzungen für einen kurzfristigen Aufenthalt erfüllt; das Visum für einen kurzfristigen Aufenthalt ist entweder:
+  - 1. *einheitlich:* für das Hoheitsgebiet aller Schengen-Staaten gültig, oder
+  - 2. *räumlich beschränkt:* nur für das Hoheitsgebiet eines oder mehrerer Schengen-Staaten gültig;
+- e.
+  *Visum für den Flughafentransit (Schengen-Visum, Typ A):* Dokument in Form einer Vignette, das von einem Schengen-Staat ausgestellt wird und bescheinigt, dass die Inhaberin oder der Inhaber die Voraussetzungen für einen Flughafentransit erfüllt; das Visum für den Flughafentransit ist entweder:
+  - 1. *einheitlich:* für die Durchreise durch die internationalen Transitzonen der Flughäfen aller Schengen-Staaten gültig, oder
+  - 2. *räumlich beschränkt**:* nur für die Durchreise durch die internationalen Transitzonen der Flughäfen eines oder mehrerer Schengen-Staaten gültig;
+- f. *Visum für einen längerfristigen Aufenthalt (nationales Visum, Typ D):* Dokument in Form einer Vignette, das von einem Schengen-Staat ausgestellt wird und bescheinigt, dass die Inhaberin oder der Inhaber die Voraussetzungen für einen längerfristigen Aufenthalt erfüllt.
 
-8
-9
+# 2. Abschnitt: Bestimmungen zur Einreise in die Schweiz und zum Flughafentransit
 
-10
-11
+###### Art. 3 Einreisevoraussetzungen für kurzfristige Aufenthalte
 
-12
-13
+<sup>1</sup> Die Einreisevoraussetzungen für kurzfristige Aufenthalte richten sich nach Artikel 6 des Schengener Grenzkodex[^16].
 
-14
-15
+<sup>2</sup> Die Mittel zur Bestreitung des Lebensunterhalts im Sinne von Artikel 6 Absatz 1 Buchstabe c des Schengener Grenzkodex gelten insbesondere als ausreichend, wenn sichergestellt ist, dass während des Aufenthalts im Schengen-Raum keine Sozialhilfeleistungen bezogen werden.
 
-2
+<sup>3</sup>
 
-a.
+Der Nachweis ausreichender Mittel zur Bestreitung des Lebensunterhalts (Art. 14–18) kann erbracht werden mit:
 
-kurzfristiger Aufenthalt: Aufenthalt von höchstens 90 Tagen innerhalb eines
-Zeitraums von 180 Tagen im Schengen-Raum;
+- a. Bargeld;
+- b. Bankguthaben;
+- c. einer Verpflichtungserklärung; oder
+- d. einer anderen Sicherheit.
 
-b.
+<sup>4</sup>
 
-längerfristiger Aufenthalt: Aufenthalt von mehr als 90 Tagen innerhalb eines
-Zeitraums von 180 Tagen im Schengen-Raum;
+Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) und das Staatssekretariat für Migration (SEM) können im Rahmen ihrer Zuständigkeiten aus humanitären Gründen oder zur Wahrung nationaler Interessen oder internationaler Verpflichtungen (Art. 25 des Visakodex[^17]) die Einreise in die Schweiz für einen kurzfristigen Aufenthalt bewilligen für Drittstaatsangehörige:
 
-c.
+- a. die eine oder mehrere Einreisevoraussetzungen nicht erfüllen (Art. 6 Abs. 5 Bst. a und c des Schengener Grenzkodex); oder
+- b. gegen die Einwände eines oder mehrerer Schengen-Staaten im Rahmen der Schengener Konsultation bestehen (Art. 22 des Visakodex).
 
-Flughafentransit: Durchreise durch die internationalen Transitzonen der
-Flughäfen der Staaten, die durch eines der SAA15 gebunden sind (SchengenStaaten);
+<sup>5</sup> Für Personen, die der Visumpflicht unterstehen und denen nach Absatz 4 die Einreise bewilligt wurde, wird ein Visum mit räumlich beschränkter Gültigkeit für die Schweiz ausgestellt.
 
-d.
+###### Art. 4 Einreisevoraussetzungen für einen längerfristigen Aufenthalt
 
-Visum für einen kurzfristigen Aufenthalt (Schengen-Visum, Typ C): Dokument in Form einer Vignette, das von einem Schengen-Staat ausgestellt wird
-und bescheinigt, dass die Inhaberin oder der Inhaber die Voraussetzungen
-für einen kurzfristigen Aufenthalt erfüllt; das Visum für einen kurzfristigen
-Aufenthalt ist entweder:
+<sup>1</sup>
 
-Eingefügt durch Ziff. I der V vom 13. Mai 2020, in Kraft seit 15. Juni 2020
-(AS 2020 1837).
-Verordnung (EU) 2019/817 des Europäischen Parlaments und des Rates vom 20. Mai
-2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen in den Bereichen Grenzen und Visa und zur Änderung der Verordnungen (EG)
-Nr. 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/240, (EU) 2018/1726 und
-(EU) 2018/1861 des Europäischen Parlaments und des Rates, der Entscheidung
-2004/512/EG des Rates und des Beschlusses 2008/633/JI des Rates, Fassung gemäss
-ABl. L 135 vom 22.5.2019, S. 27.
-Eingefügt durch Ziff. I der V vom 13. Mai 2020, in Kraft seit 15. Juni 2020
-(AS 2020 1837).
-Verordnung (EU) 2019/818 des Europäischen Parlaments und des Rates vom 20. Mai
-2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen (polizeiliche und justizielle Zusammenarbeit, Asyl und Migration) und zur Änderung der Verordnungen (EU) 2018/1726, (EU) 2018/1862 und (EU) 2019/816, Fassung
-gemäss ABl. L 135 vom 22.5.2019, S. 85.
-Eingefügt durch Ziff. I der V vom 13. Mai 2020, in Kraft seit 15. Juni 2020
-(AS 2020 1837).
-Verordnung (EG) Nr. 1683/95 des Rates vom 29. Mai 1995 über eine einheitliche Visagestaltung, ABl. L 164 vom 14.7.1995, S. 1; zuletzt geändert durch Verordnung (EU)
-2017/1370, ABl. L 198 vom 28.7.2017, S. 24.
-Eingefügt durch Ziff. I der V vom 13. Mai 2020, in Kraft seit 15. Juni 2020
-(AS 2020 1837).
-Verordnung (EG) Nr. 1030/2002 des Rates vom 13. Juni 2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatenangehörige, ABl. L 157 vom 15.6.2002, S. 1;
-zuletzt geändert durch Verordnung (EU) 2017/1954, ABl. L 286 vom 1.11.2017, S. 9.
-Fassung gemäss Ziff. I der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020
-(AS 2019 2633).
-Diese Abkommen sind in Anhang 1 aufgeführt.
+Für einen längerfristigen Aufenthalt müssen Ausländerinnen und Ausländer neben den Voraussetzungen nach Artikel 6 Absatz 1 Buchstaben a, d und e des Schengener Grenzkodex[^18] zusätzlich folgende Einreisevoraussetzungen erfüllen:
 
-Einreise und Visumerteilung. V
+- a. Sie müssen, sofern erforderlich, über ein Visum für einen längerfristigen Aufenthalt nach Artikel 9 verfügen.
+- b. Sie müssen die ausländerrechtlichen Zulassungsvoraussetzungen für den beabsichtigten Aufenthaltszweck erfüllen.
 
-1.
-2.
+<sup>2</sup> Ausländerinnen und Ausländern, die die Voraussetzungen von Absatz 1 nicht erfüllen, kann in begründeten Fällen aus humanitären Gründen die Einreise in die Schweiz für einen längerfristigen Aufenthalt bewilligt werden. Ein solcher Fall liegt insbesondere dann vor, wenn die betreffende Person im Herkunftsstaat unmittelbar, ernsthaft und konkret an Leib und Leben gefährdet ist.
 
-142.204
+###### Art. 5 Voraussetzungen für den Flughafentransit
 
-einheitlich: für das Hoheitsgebiet aller Schengen-Staaten gültig, oder
-räumlich beschränkt: nur für das Hoheitsgebiet eines oder mehrerer
-Schengen-Staaten gültig;
+Für einen Flughafentransit müssen Ausländerinnen und Ausländer die folgenden Voraussetzungen erfüllen:
 
-e.
+- a. Sie müssen ein gültiges und anerkanntes Reisedokument nach Artikel 6 besitzen.
+- b. Sie müssen, sofern erforderlich, über ein Visum für den Flughafentransit nach Artikel 10 verfügen.
+- c. Sie müssen über die für die Einreise in den Zielstaat erforderlichen Reisedokumente und Visa verfügen.
+- d. Sie müssen ein Flugticket für die Reise bis zum Bestimmungsort besitzen und die notwendigen Buchungen vorgenommen haben.
+- e. Sie dürfen nicht im Schengener Informationssystem (SIS) oder in den nationalen Datenbanken der Schweiz zur Einreiseverweigerung ausgeschrieben sein.
+- f. Sie dürfen keine Gefahr für die öffentliche Ordnung, die innere Sicherheit, die öffentliche Gesundheit oder die internationalen Beziehungen der Schweiz darstellen.
 
-Visum für den Flughafentransit (Schengen-Visum, Typ A): Dokument in
-Form einer Vignette, das von einem Schengen-Staat ausgestellt wird und bescheinigt, dass die Inhaberin oder der Inhaber die Voraussetzungen für einen
-Flughafentransit erfüllt; das Visum für den Flughafentransit ist entweder:
-1. einheitlich: für die Durchreise durch die internationalen Transitzonen
-der Flughäfen aller Schengen-Staaten gültig, oder
-2. räumlich beschränkt: nur für die Durchreise durch die internationalen
-Transitzonen der Flughäfen eines oder mehrerer Schengen-Staaten gültig;
+###### Art. 6 Reisedokument
 
-f.
+<sup>1</sup> Ausländerinnen und Ausländer müssen für einen kurz- oder längerfristigen Aufenthalt sowie für den Flughafentransit ein gültiges und von der Schweiz anerkanntes Reisedokument besitzen. Abweichende Regelungen in bilateralen oder multilateralen Abkommen bleiben vorbehalten.
 
-Visum für einen längerfristigen Aufenthalt (nationales Visum, Typ D): Dokument in Form einer Vignette, das von einem Schengen-Staat ausgestellt
-wird und bescheinigt, dass die Inhaberin oder der Inhaber die Voraussetzungen für einen längerfristigen Aufenthalt erfüllt.
+<sup>2</sup>
 
-2. Abschnitt:
-Bestimmungen zur Einreise in die Schweiz und zum Flughafentransit
-Art. 3
+Das Reisedokument muss folgende Voraussetzungen erfüllen:
 
-Einreisevoraussetzungen für kurzfristige Aufenthalte
+- a. Es muss noch mindestens drei Monate nach der geplanten Ausreise aus dem Schengen-Raum gültig sein.
+- b. Es muss innerhalb der vorangegangenen zehn Jahre ausgestellt worden sein.
+- c. Es muss bei Einreichung des Visumgesuchs mindestens zwei leere Seiten aufweisen, sofern seine Inhaberin oder sein Inhaber der Visumpflicht untersteht.
 
-1 Die Einreisevoraussetzungen für kurzfristige Aufenthalte richten sich nach Arti-
+<sup>3</sup>
 
-kel 6 des Schengener Grenzkodex16.
-2 Die Mittel zur Bestreitung des Lebensunterhalts im Sinne von Artikel 6 Absatz 1
+Die zuständigen Behörden können verzichten auf:
 
-Buchstabe c des Schengener Grenzkodex gelten insbesondere als ausreichend, wenn
-sichergestellt ist, dass während des Aufenthalts im Schengen-Raum keine Sozialhilfeleistungen bezogen werden.
-3 Der Nachweis ausreichender Mittel zur Bestreitung des Lebensunterhalts (Art. 14–
-18) kann erbracht werden mit:
+- a. die Anforderung nach Absatz 2 Buchstabe a bei einer Einreise für einen kurzfristigen Aufenthalt in begründeten Notfällen;
+- b. die Anforderungen nach Absatz 2 bei einer Einreise für einen längerfristigen Aufenthalt in begründeten Fällen.
 
-a.
+<sup>4</sup>
 
-Bargeld;
+Ein Reisedokument wird vom SEM anerkannt, wenn es folgende Voraussetzungen erfüllt:
 
-b.
+- a. Aus ihm gehen die Identität der Inhaberin oder des Inhabers sowie die Zugehörigkeit zum ausstellenden Staat oder zur ausstellenden Gebietskörperschaft hervor.
+- b. Ein von der Schweiz anerkannter Staat oder eine von der Schweiz anerkannte Gebietskörperschaft oder internationale Organisation hat es ausgestellt.
+- c. Der ausstellende Staat oder die ausstellende Gebietskörperschaft gewährleistet jederzeit die Rückreise seiner beziehungsweise ihrer Angehörigen.
+- d. Es verfügt über die den internationalen Standards entsprechenden Sicherheitsmerkmale; diesbezüglich ist insbesondere Anhang 9 des Übereinkommens vom 7. Dezember 1944[^19] über die internationale Zivilluftfahrt anwendbar.
 
-Bankguthaben;
+<sup>5</sup> Das SEM kann in begründeten Fällen Reisedokumente anerkennen, die nicht den Voraussetzungen nach Absatz 4 entsprechen. Dies betrifft insbesondere Reisedokumente von Personen, die nicht die Staatsangehörigkeit des ausstellenden Staates besitzen, sich aber legal im ausstellenden Staat aufhalten.
 
-c.
+###### Art. 7 Ausnahmen von der Reisedokumentenpflicht
 
-einer Verpflichtungserklärung; oder
+Das SEM kann in begründeten Fällen Ausnahmen von der Reisedokumentenpflicht bewilligen, insbesondere aus humanitären Gründen oder zur Wahrung nationaler Interessen.
 
-d.
+###### Art. 8 Visumpflicht für kurzfristige Aufenthalte
 
-einer anderen Sicherheit.
+<sup>1</sup> Staatsangehörige von Staaten, die in Anhang I der Verordnung (EU) 2018/1806[^20] aufgeführt sind, unterstehen der Visumpflicht für kurzfristige Aufenthalte.[^21]
 
-4 Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) und das
+<sup>2</sup>
 
-Staatssekretariat für Migration (SEM) können im Rahmen ihrer Zuständigkeiten aus
-humanitären Gründen oder zur Wahrung nationaler Interessen oder internationaler
+In Abweichung von Absatz 1 sind folgende Personen von der Visumpflicht für kurzfristige Aufenthalte befreit:
 
-16
+- a. Inhaberinnen und Inhaber eines anerkannten und gültigen Reisedokuments sowie eines Visums für einen längerfristigen Aufenthalt oder eines gültigen Aufenthaltstitels, der von einem Schengen-Staat ausgestellt wurde (Art. 6 Abs. 1 Bst. b und 39 Abs. 1 Bst. a des Schengener Grenzkodex[^22]);
+- b. Inhaberinnen und Inhaber eines gültigen Diplomaten-, Dienst-, Spezial- oder offiziellen Passes von Bolivien, Marokko sowie von anderen Staaten, mit denen entsprechende bilaterale oder multilaterale Abkommen bestehen;
+- c. Pilotinnen und Piloten von Luftfahrzeugen und anderes Flugbesatzungspersonal nach Anhang VII Ziffer 2 des Schengener Grenzkodex;
+- d. Inhaberinnen und Inhaber von gültigen Laissez-passer der Vereinten Nationen;
+- e. Schülerinnen und Schüler von Nichtmitgliedstaaten der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA) mit Wohnsitz in einem EU- oder EFTA-Mitgliedstaat, sofern ihr Name auf einer Schülerliste steht, die von der zuständigen Behörde des betreffenden Staats nach dem Beschluss 94/795/JI[^23] ausgestellt beziehungsweise beglaubigt wurde;
+- f.[^24] Inhaberinnen und Inhaber eines gültigen Reiseausweises für Flüchtlinge, der von einem EU- oder EFTA-Mitgliedstaat oder vom Vereinigten Königreich nach dem Abkommen vom 15. Oktober 1946[^25] über die Abgabe eines Reiseausweises an Flüchtlinge, die unter dem Schutze des Intergouvernementalen Komitees für die Flüchtlinge stehen, oder nach dem Abkommen vom 28. Juli 1951[^26] über die Rechtsstellung der Flüchtlinge ausgestellt wurde, sofern sie sich in diesem Staat aufhalten;
+- g.[^27] Inhaberinnen und Inhaber eines gültigen Reiseausweises für Staatenlose, der von einem EU- oder EFTA-Mitgliedstaat oder vom Vereinigten Königreich nach dem Übereinkommen vom 28. September 1954[^28] über die Rechtsstellung der Staatenlosen ausgestellt wurde, sofern sie sich in diesem Staat aufhalten.
 
-Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates vom 9. März
-2016 über einen Gemeinschaftskodex für das Überschreiten der Grenzen durch Personen
-(Schengener Grenzkodex), Fassung gemäss ABl. L 77 vom 23.3.2016, S. 1.
+<sup>3</sup> Angehörige von Staaten und anderen Gebietskörperschaften, die in Anhang II der Verordnung (EU) 2018/1806 aufgeführt sind, unterstehen nicht der Visumpflicht für kurzfristige Aufenthalte.[^29]
 
-3
+<sup>4</sup>
 
-142.204
+In Abweichung von Absatz 3 gelten bei Aufenthalten mit Erwerbstätigkeit folgende Regelungen:
 
-Migration
+- a. Angehörige der in Anhang 2 aufgeführten Staaten und Gebietskörperschaften unterstehen ab dem ersten Tag der Erwerbstätigkeit der Visumpflicht für kurzfristige Aufenthalte.
+- b. Angehörige der in Anhang 3 aufgeführten Staaten und Gebietskörperschaften unterstehen der Visumpflicht für kurzfristige Aufenthalte, sofern die Erwerbstätigkeit länger als acht Tage innerhalb eines Kalenderjahres ausgeübt wird; üben diese Personen eine Tätigkeit im Bauhaupt- oder Baunebengewerbe, im Gastgewerbe, im Reinigungsgewerbe in Betrieben oder Haushalten, im Überwachungs- und Sicherheitsdienst, im Reisendengewerbe, im Erotikgewerbe oder im Garten- und Landschaftsbau aus, so unterstehen sie ab dem ersten Tag der Visumpflicht.
+- c. Britische Bürgerinnen und Bürger, die nicht Staatsangehörige des Vereinigten Königreichs Grossbritannien und Nordirland sind (British Nationals Overseas, British Overseas Territories Citizens, British Overseas Citizens, British Subjects sowie British Protected Persons), unterstehen der Visumpflicht für kurzfristige Aufenthalte, sofern die Erwerbstätigkeit länger als acht Tage innerhalb eines Kalenderjahres ausgeübt wird; üben diese Personen eine Tätigkeit im Bauhaupt- oder Baunebengewerbe, im Gastgewerbe, im Reinigungsgewerbe in Betrieben oder Haushalten, im Überwachungs- und Sicherheitsdienst, im Reisendengewerbe, im Erotikgewerbe oder im Garten- und Landschaftsbau aus, so unterstehen sie ab dem ersten Tag der Visumpflicht.
 
-Verpflichtungen (Art. 25 des Visakodex17) die Einreise in die Schweiz für einen
-kurzfristigen Aufenthalt bewilligen für Drittstaatsangehörige:
-a.
+<sup>5</sup> Das Eidgenössische Justiz- und Polizeidepartement (EJPD) passt Anhang 3 an, sobald die Schweiz über den Abschluss eines Abkommens zwischen der EU und einem der in Anhang II der Verordnung (EU) 2018/1806 genannten Staaten oder einer der dort genannten Gebietskörperschaften zur Aufhebung der Visumpflicht informiert worden ist.[^30]
 
-die eine oder mehrere Einreisevoraussetzungen nicht erfüllen (Art. 6 Abs. 5
-Bst. a und c des Schengener Grenzkodex); oder
+###### Art. 9 Visumpflicht für längerfristige Aufenthalte
 
-b.
+<sup>1</sup> Staatsangehörige von Nichtmitgliedstaaten der EU und der EFTA benötigen für einen längerfristigen Aufenthalt in der Schweiz ein entsprechendes Visum.
 
-gegen die Einwände eines oder mehrerer Schengen-Staaten im Rahmen der
-Schengener Konsultation bestehen (Art. 22 des Visakodex).
+<sup>2</sup> In Abweichung von Absatz 1 sind Staatsangehörige folgender Staaten von der Visumpflicht für längerfristige Aufenthalte befreit: Andorra, Brunei Darussalam, Japan, Malaysia, Monaco, Neuseeland, San Marino, Singapur, Vatikanstadt und Vereinigtes Königreich.[^31]
 
-5 Für Personen, die der Visumpflicht unterstehen und denen nach Absatz 4 die
+###### Art. 10 Visumpflicht für den Flughafentransit
 
-Einreise bewilligt wurde, wird ein Visum mit räumlich beschränkter Gültigkeit für
-die Schweiz ausgestellt.
-Art. 4
+<sup>1</sup> Flugpassagiere, die nach den Artikeln 8 und 9 der Visumpflicht unterstehen, benötigen kein Visum für den Flughafentransit, sofern sie die Voraussetzungen von Artikel 5 Buchstaben a und c–f erfüllen.
 
-Einreisevoraussetzungen für einen längerfristigen Aufenthalt
+<sup>2</sup>
 
-1 Für einen längerfristigen Aufenthalt müssen Ausländerinnen und Ausländer neben
+In Abweichung von Absatz 1 benötigen folgende Personen ein Visum für den Flughafentransit:
 
-den Voraussetzungen nach Artikel 6 Absatz 1 Buchstaben a, d und e des Schengener
-Grenzkodex18 zusätzlich folgende Einreisevoraussetzungen erfüllen:
-a.
+- a. Staatsangehörige der in Anhang IV des Visakodex[^32] genannten Staaten (Art. 3 Abs. 1 des Visakodex);
+- b. Staatsangehörige der in Anhang 4 genannten Staaten, für die das EJPD eine Visumpflicht für den Flughafentransit eingeführt hat, weil Flugpassagiere im Transit in grosser Zahl illegal in die Schweiz gelangen (Art. 3 Abs. 2 des Visakodex).
 
-Sie müssen, sofern erforderlich, über ein Visum für einen längerfristigen
-Aufenthalt nach Artikel 9 verfügen.
+<sup>3</sup> Das EJPD ist befugt, Anhang 4 periodisch an die Migrationslage anzupassen.
 
-b.
+<sup>4</sup>
 
-Sie müssen die ausländerrechtlichen Zulassungsvoraussetzungen für den beabsichtigten Aufenthaltszweck erfüllen.
+Gestützt auf Artikel 3 Absatz 5 des Visakodex sind folgende Personen von der Visumpflicht für den Flughafentransit ausgenommen:
 
-2 Ausländerinnen
+- a. Inhaberinnen und Inhaber eines von einem EU- oder EFTA-Mitgliedstaat ausgestellten gültigen Aufenthaltstitels;
+- b.[^33]
+  Staatsangehörige von Nichtmitgliedstaaten der EU und der EFTA, die über einen der folgenden Aufenthaltstitel verfügen:
+  - 1. einen von Andorra, Japan, Kanada, San Marino oder den Vereinigten Staaten ausgestellten gültigen Aufenthaltstitel nach Anhang V des Visakodex, der die vorbehaltlose Rückübernahme der Inhaberin oder des Inhabers garantiert,
+  - 2. einen gültigen Aufenthaltstitel für ein überseeisches Land oder Gebiet der Niederlande: Aruba, Curaçao, Sint Maarten, Bonaire, Sint Eustatius und Saba;
+- c.[^34]
+  Staatsangehörige von Nichtmitgliedstaaten der EU und der EFTA, die über ein gültiges Visum der folgenden Staaten verfügen:
+  - 1. eines EU-Mitgliedstaates, der den Visakodex nicht übernimmt oder noch nicht vollständig anwendet,
+  - 2. von Japan, Kanada oder den Vereinigten Staaten,
+  - 3. eines überseeischen Landes oder Gebietes der Niederlande: Aruba, Curaçao, Sint Maarten, Bonaire, Sint Eustatius und Saba;
+- d. Familienangehörige von Staatsangehörigen eines EU-Mitgliedstaates nach Anhang I Artikel 3 des Abkommens vom 21. Juni 1999[^35] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen);
+- e. Inhaberinnen und Inhaber eines anerkannten und gültigen Diplomatenpasses, der von einem der in Absatz 2 genannten Staaten ausgestellt wurde;
+- f. Flugbesatzungsmitglieder, die Staatsangehörige eines Vertragsstaats des Übereinkommens vom 7. Dezember 1944[^36] über die internationale Zivilluftfahrt sind.
 
-und Ausländern, die die Voraussetzungen von Absatz 1 nicht
-erfüllen, kann in begründeten Fällen aus humanitären Gründen die Einreise in die
-Schweiz für einen längerfristigen Aufenthalt bewilligt werden. Ein solcher Fall liegt
-insbesondere dann vor, wenn die betreffende Person im Herkunftsstaat unmittelbar,
-ernsthaft und konkret an Leib und Leben gefährdet ist.
-Art. 5
+<sup>4bis</sup> Treten die Staatsangehörigen nach Absatz 4 Buchstabe c die Rückreise nach Ablauf des Visums an, so gilt die Befreiung von der Visumpflicht nur, wenn sie aus dem Staat zurückkehren, der das Visum erteilt hat.[^37]
 
-Voraussetzungen für den Flughafentransit
+<sup>5</sup> Flugpassagiere, die von der Visumpflicht nach den Artikeln 8 und 9 befreit sind, sind ebenfalls von der Visumpflicht für den Flughafentransit befreit.
 
-Für einen Flughafentransit müssen Ausländerinnen und Ausländer die folgenden
-Voraussetzungen erfüllen:
+# 3. Abschnitt: Visa für kurzfristige Aufenthalte und Visa für den Flughafentransit
 
-17
-18
-
-4
-
-a.
-
-Sie müssen ein gültiges und anerkanntes Reisedokument nach Artikel 6 besitzen.
-
-b.
-
-Sie müssen, sofern erforderlich, über ein Visum für den Flughafentransit
-nach Artikel 10 verfügen.
-
-c.
-
-Sie müssen über die für die Einreise in den Zielstaat erforderlichen Reisedokumente und Visa verfügen.
-
-d.
-
-Sie müssen ein Flugticket für die Reise bis zum Bestimmungsort besitzen
-und die notwendigen Buchungen vorgenommen haben.
-
-e.
-
-Sie dürfen nicht im Schengener Informationssystem (SIS) oder in den nationalen Datenbanken der Schweiz zur Einreiseverweigerung ausgeschrieben
-sein.
-
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
-
-Einreise und Visumerteilung. V
-
-f.
-
-142.204
-
-Sie dürfen keine Gefahr für die öffentliche Ordnung, die innere Sicherheit,
-die öffentliche Gesundheit oder die internationalen Beziehungen der
-Schweiz darstellen.
-
-Art. 6
-
-Reisedokument
-
-1 Ausländerinnen und Ausländer müssen für einen kurz- oder längerfristigen Auf-
-
-enthalt sowie für den Flughafentransit ein gültiges und von der Schweiz anerkanntes
-Reisedokument besitzen. Abweichende Regelungen in bilateralen oder multilateralen Abkommen bleiben vorbehalten.
-2 Das Reisedokument muss folgende Voraussetzungen erfüllen:
-
-a.
-
-Es muss noch mindestens drei Monate nach der geplanten Ausreise aus dem
-Schengen-Raum gültig sein.
-
-b.
-
-Es muss innerhalb der vorangegangenen zehn Jahre ausgestellt worden sein.
-
-c.
-
-Es muss bei Einreichung des Visumgesuchs mindestens zwei leere Seiten
-aufweisen, sofern seine Inhaberin oder sein Inhaber der Visumpflicht untersteht.
-
-3 Die zuständigen Behörden können verzichten auf:
-
-a.
-
-die Anforderung nach Absatz 2 Buchstabe a bei einer Einreise für einen
-kurzfristigen Aufenthalt in begründeten Notfällen;
-
-b.
-
-die Anforderungen nach Absatz 2 bei einer Einreise für einen längerfristigen
-Aufenthalt in begründeten Fällen.
-
-4 Ein Reisedokument wird vom SEM anerkannt, wenn es folgende Voraussetzungen
-erfüllt:
-
-a.
-
-Aus ihm gehen die Identität der Inhaberin oder des Inhabers sowie die Zugehörigkeit zum ausstellenden Staat oder zur ausstellenden Gebietskörperschaft hervor.
-
-b.
-
-Ein von der Schweiz anerkannter Staat oder eine von der Schweiz anerkannte Gebietskörperschaft oder internationale Organisation hat es ausgestellt.
-
-c.
-
-Der ausstellende Staat oder die ausstellende Gebietskörperschaft gewährleistet jederzeit die Rückreise seiner beziehungsweise ihrer Angehörigen.
-
-d.
-
-Es verfügt über die den internationalen Standards entsprechenden Sicherheitsmerkmale; diesbezüglich ist insbesondere Anhang 9 des Übereinkommens vom 7. Dezember 194419 über die internationale Zivilluftfahrt anwendbar.
-
-5 Das SEM kann in begründeten Fällen Reisedokumente anerkennen, die nicht den
-
-Voraussetzungen nach Absatz 4 entsprechen. Dies betrifft insbesondere Reisedokumente von Personen, die nicht die Staatsangehörigkeit des ausstellenden Staates
-besitzen, sich aber legal im ausstellenden Staat aufhalten.
-
-19
-
-SR 0.748.0
-
-5
-
-142.204
-Art. 7
-
-Migration
-
-Ausnahmen von der Reisedokumentenpflicht
-
-Das SEM kann in begründeten Fällen Ausnahmen von der Reisedokumentenpflicht
-bewilligen, insbesondere aus humanitären Gründen oder zur Wahrung nationaler
-Interessen.
-Art. 8
-
-Visumpflicht für kurzfristige Aufenthalte
-
-1 Staatsangehörige von Staaten, die in Anhang I der Verordnung (EU) 2018/180620
-
-aufgeführt sind, unterstehen der Visumpflicht für kurzfristige Aufenthalte.21
-2 In Abweichung von Absatz 1 sind folgende Personen von der Visumpflicht für
-
-kurzfristige Aufenthalte befreit:
-
-20
-
-21
-22
-23
-
-24
-25
-
-6
-
-a.
-
-Inhaberinnen und Inhaber eines anerkannten und gültigen Reisedokuments
-sowie eines Visums für einen längerfristigen Aufenthalt oder eines gültigen
-Aufenthaltstitels, der von einem Schengen-Staat ausgestellt wurde (Art. 6
-Abs. 1 Bst. b und 39 Abs. 1 Bst. a des Schengener Grenzkodex22);
-
-b.
-
-Inhaberinnen und Inhaber eines gültigen Diplomaten-, Dienst-, Spezial- oder
-offiziellen Passes von Bolivien, Marokko sowie von anderen Staaten, mit
-denen entsprechende bilaterale oder multilaterale Abkommen bestehen;
-
-c.
-
-Pilotinnen und Piloten von Luftfahrzeugen und anderes Flugbesatzungspersonal nach Anhang VII Ziffer 2 des Schengener Grenzkodex;
-
-d.
-
-Inhaberinnen und Inhaber von gültigen Laissez-passer der Vereinten Nationen;
-
-e.
-
-Schülerinnen und Schüler von Nichtmitgliedstaaten der Europäischen Union
-(EU) und der Europäischen Freihandelsassoziation (EFTA) mit Wohnsitz in
-einem EU- oder EFTA-Mitgliedstaat, sofern ihr Name auf einer Schülerliste
-steht, die von der zuständigen Behörde des betreffenden Staats nach dem
-Beschluss 94/795/JI23 ausgestellt beziehungsweise beglaubigt wurde;
-
-f.
-
-Inhaberinnen und Inhaber eines gültigen Reiseausweises für Flüchtlinge, der
-von einem EU- oder EFTA-Mitgliedstaat nach dem Abkommen vom
-15. Oktober 194624 über die Abgabe eines Reiseausweises an Flüchtlinge,
-die unter dem Schutze des Intergouvernementalen Komitees für die Flüchtlinge stehen, oder nach dem Abkommen vom 28. Juli 195125 über die
-Verordnung (EU) 2018/1806 des Europäischen Parlaments und des Rates vom
-14. November 2018 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige
-beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen, sowie
-der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind,
-Fassung gemäss ABl. L 303 vom 28.11.2018, S. 1.
-Fassung gemäss Ziff. I der V vom 16. Jan. 2019, in Kraft seit 15. Febr. 2019
-(AS 2019 431).
-Siehe Fussnote zu Art. 3 Abs. 1.
-Beschluss 94/795/JI des Rates vom 30. November 1994 über die vom Rat aufgrund von
-Artikel K.3 Absatz 2 Buchstabe b) des Vertrages über die Europäische Union beschlossene gemeinsame Massnahme über Reiseerleichterungen für Schüler von Drittstaaten mit
-Wohnsitz in einem Mitgliedstaat, Fassung gemäss ABl. L 327 vom 19.12.1994, S. 1.
-SR 0.142.37
-SR 0.142.30
-
-Einreise und Visumerteilung. V
-
-142.204
-
-Rechtsstellung der Flüchtlinge ausgestellt wurde, sofern sie sich in diesem
-Staat aufhalten;
-g.
-
-Inhaberinnen und Inhaber eines gültigen Reiseausweises für Staatenlose, der
-von einem EU- oder EFTA-Mitgliedstaat nach dem Übereinkommen vom
-28. September 195426 über die Rechtsstellung der Staatenlosen ausgestellt
-wurde, sofern sie sich in diesem Staat aufhalten.
-
-3 Angehörige von Staaten und anderen Gebietskörperschaften, die in Anhang II der
-Verordnung (EU) 2018/1806 aufgeführt sind, und die im Teil 3 dieses Anhangs
-aufgeführten Gruppen britischer Bürgerinnen und Bürger unterstehen nicht der
-Visumspflicht für kurzfristige Aufenthalte.27
-4 In Abweichung von Absatz 3 gelten bei Aufenthalten mit Erwerbstätigkeit folgen-
-
-de Regelungen:
-a.
-
-Angehörige der in Anhang 2 aufgeführten Staaten und Gebietskörperschaften unterstehen ab dem ersten Tag der Erwerbstätigkeit der Visumpflicht für
-kurzfristige Aufenthalte.
-
-b.
-
-Angehörige der in Anhang 3 aufgeführten Staaten und Gebietskörperschaften unterstehen der Visumpflicht für kurzfristige Aufenthalte, sofern die Erwerbstätigkeit länger als acht Tage innerhalb eines Kalenderjahres ausgeübt
-wird; üben diese Personen eine Tätigkeit im Bauhaupt- oder Baunebengewerbe, im Gastgewerbe, im Reinigungsgewerbe in Betrieben oder Haushalten, im Überwachungs- und Sicherheitsdienst, im Reisendengewerbe, im
-Erotikgewerbe oder im Garten- und Landschaftsbau aus, so unterstehen sie
-ab dem ersten Tag der Visumpflicht.
-
-c.
-
-Britische Bürgerinnen und Bürger, die nicht Staatsangehörige des Vereinigten Königreichs Grossbritannien und Nordirland sind (British Nationals
-Overseas, British Overseas Territories Citizens, British Overseas Citizens,
-British Subjects sowie British Protected Persons), unterstehen der Visumpflicht für kurzfristige Aufenthalte, sofern die Erwerbstätigkeit länger als
-acht Tage innerhalb eines Kalenderjahres ausgeübt wird; üben diese Personen eine Tätigkeit im Bauhaupt- oder Baunebengewerbe, im Gastgewerbe,
-im Reinigungsgewerbe in Betrieben oder Haushalten, im Überwachungsund Sicherheitsdienst, im Reisendengewerbe, im Erotikgewerbe oder im
-Garten- und Landschaftsbau aus, so unterstehen sie ab dem ersten Tag der
-Visumpflicht.
-
-5 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) passt Anhang 3 an,
-
-sobald die Schweiz über den Abschluss eines Abkommens zwischen der EU und
-einem der in Anhang II der Verordnung (EU) 2018/1806 genannten Staaten oder
-einer der dort genannten Gebietskörperschaften zur Aufhebung der Visumpflicht
-informiert worden ist.28
-26
-27
-28
-
-SR 0.142.40
-Fassung gemäss Ziff. I der V vom 16. Jan. 2019, in Kraft seit 15. Febr. 2019
-(AS 2019 431).
-Fassung gemäss Ziff. I der V vom 16. Jan. 2019, in Kraft seit 15. Febr. 2019
-(AS 2019 431).
-
-7
-
-142.204
-Art. 9
-
-Migration
-
-Visumpflicht für längerfristige Aufenthalte
-
-1 Staatsangehörige von Nichtmitgliedstaaten der EU und der EFTA benötigen für
-
-einen längerfristigen Aufenthalt in der Schweiz ein entsprechendes Visum.
-2 In Abweichung von Absatz 1 sind Staatsangehörige folgender Staaten von der
-
-Visumpflicht für längerfristige Aufenthalte befreit: Andorra, Brunei Darussalam,
-Japan, Malaysia, Monaco, Neuseeland, San Marino, Singapur und Vatikanstadt.
-Art. 10
-
-Visumpflicht für den Flughafentransit
-
-1 Flugpassagiere, die nach den Artikeln 8 und 9 der Visumpflicht unterstehen, benö-
-
-tigen kein Visum für den Flughafentransit, sofern sie die Voraussetzungen von
-Artikel 5 Buchstaben a und c–f erfüllen.
-2 In Abweichung von Absatz 1 benötigen folgende Personen ein Visum für den
-
-Flughafentransit:
-a.
-
-Staatsangehörige der in Anhang IV des Visakodex29 genannten Staaten
-(Art. 3 Abs. 1 des Visakodex);
-
-b.
-
-Staatsangehörige der in Anhang 4 genannten Staaten, für die das EJPD eine
-Visumpflicht für den Flughafentransit eingeführt hat, weil Flugpassagiere im
-Transit in grosser Zahl illegal in die Schweiz gelangen (Art. 3 Abs. 2 des Visakodex).
-
-3 Das EJPD ist befugt, Anhang 4 periodisch an die Migrationslage anzupassen.
-4 Gestützt auf Artikel 3 Absatz 5 des Visakodex sind folgende Personen von der
-
-Visumpflicht für den Flughafentransit ausgenommen:
-a.
-
-Inhaberinnen und Inhaber eines von einem EU- oder EFTA-Mitgliedstaat
-ausgestellten gültigen Aufenthaltstitels;
-
-b.30 Staatsangehörige von Nichtmitgliedstaaten der EU und der EFTA, die über
-einen der folgenden Aufenthaltstitel verfügen:
-1. einen von Andorra, Japan, Kanada, San Marino oder den Vereinigten
-Staaten ausgestellten gültigen Aufenthaltstitel nach Anhang V des Visakodex, der die vorbehaltlose Rückübernahme der Inhaberin oder des
-Inhabers garantiert,
-2. einen gültigen Aufenthaltstitel für ein überseeisches Land oder Gebiet
-der Niederlande: Aruba, Curaçao, Sint Maarten, Bonaire, Sint Eustatius
-und Saba;
-c.31 Staatsangehörige von Nichtmitgliedstaaten der EU und der EFTA, die über
-ein gültiges Visum der folgenden Staaten verfügen:
-1. eines EU-Mitgliedstaates, der den Visakodex nicht übernimmt oder
-noch nicht vollständig anwendet,
-29
-30
-31
-
-8
-
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
-Fassung gemäss Ziff. I der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020
-(AS 2019 2633).
-Fassung gemäss Ziff. I der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020
-(AS 2019 2633).
-
-Einreise und Visumerteilung. V
-
-2.
-3.
-
-142.204
-
-von Japan, Kanada oder den Vereinigten Staaten,
-eines überseeischen Landes oder Gebietes der Niederlande: Aruba,
-Curaçao, Sint Maarten, Bonaire, Sint Eustatius und Saba;
-
-d.
-
-Familienangehörige von Staatsangehörigen eines EU-Mitgliedstaates nach
-Anhang I Artikel 3 des Abkommens vom 21. Juni 199932 zwischen der
-Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit
-(Freizügigkeitsabkommen);
-
-e.
-
-Inhaberinnen und Inhaber eines anerkannten und gültigen Diplomatenpasses,
-der von einem der in Absatz 2 genannten Staaten ausgestellt wurde;
-
-f.
-
-Flugbesatzungsmitglieder, die Staatsangehörige eines Vertragsstaats des
-Übereinkommens vom 7. Dezember 194433 über die internationale Zivilluftfahrt sind.
-
-4bis Treten die Staatsangehörigen nach Absatz 4 Buchstabe c die Rückreise nach
-Ablauf des Visums an, so gilt die Befreiung von der Visumpflicht nur, wenn sie aus
-dem Staat zurückkehren, der das Visum erteilt hat.34
-5 Flugpassagiere, die von der Visumpflicht nach den Artikeln 8 und 9 befreit sind,
-
-sind ebenfalls von der Visumpflicht für den Flughafentransit befreit.
-
-3. Abschnitt:
-Visa für kurzfristige Aufenthalte und Visa für den Flughafentransit
-Art. 11
-
-Erteilung von Visa für kurzfristige Aufenthalte
+###### Art. 11 Erteilung von Visa für kurzfristige Aufenthalte
 
 Ein Visum für einen kurzfristigen Aufenthalt wird in folgenden Fällen erteilt:
-a.
 
-kurzfristiger Aufenthalt mit oder ohne Arbeitsbewilligung in der Schweiz;
+- a. kurzfristiger Aufenthalt mit oder ohne Arbeitsbewilligung in der Schweiz;
+- b. Einreise in die Schweiz nach Artikel 3 Absatz 4.
 
-b.
+###### Art. 12 Anwendung der Bestimmungen des Visakodex
 
-Einreise in die Schweiz nach Artikel 3 Absatz 4.
+<sup>1</sup> Die Verfahren und die Voraussetzungen für die Erteilung von Visa für kurzfristige Aufenthalte oder für den Flughafentransit richten sich nach den Bestimmungen von Titel III (Art. 4–36) des Visakodex[^38].
 
-Art. 12
+<sup>2</sup> Diese Bestimmungen werden durch die Artikel 13–19 dieser Verordnung ergänzt.
 
-Anwendung der Bestimmungen des Visakodex
+###### Art. 13 Fingerabdrücke
 
-1 Die Verfahren und die Voraussetzungen für die Erteilung von Visa für kurzfristige
+<sup>1</sup> Die Fingerabdrücke der Personen, die ein Visum für einen kurzfristigen Aufenthalt beantragen, werden nach der Visa-Informationssystem-Verordnung vom 18. Dezember 2013[^39] abgenommen.
 
-Aufenthalte oder für den Flughafentransit richten sich nach den Bestimmungen von
-Titel III (Art. 4–36) des Visakodex35.
-2 Diese Bestimmungen werden durch die Artikel 13–19 dieser Verordnung ergänzt.
+<sup>2</sup> Sie können zudem verwendet werden, um die Identität der Gesuchstellerin oder des Gesuchstellers nach Artikel 102 Absatz 1 AIG festzustellen.
 
-32
-33
-34
-35
+###### Art. 14 Verpflichtungserklärung
 
-SR 0.142.112.681
-SR 0.748.0
-Eingefügt durch Ziff. I der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020
-(AS 2019 2633).
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
+<sup>1</sup> Zum Nachweis ausreichender Mittel zur Bestreitung des Lebensunterhalts (Art. 3 Abs. 2) können die zuständigen Bewilligungsbehörden von einer Ausländerin oder einem Ausländer die Verpflichtungserklärung einer zahlungsfähigen natürlichen oder juristischen Person mit Wohnsitz oder Sitz in der Schweiz verlangen. Ist die natürliche Person verheiratet, so ist die schriftliche Zustimmung der Ehegattin oder des Ehegatten erforderlich. Die gleiche Regelung gilt bei eingetragenen Partnerschaften.
 
-9
+<sup>2</sup> Bei Ausländerinnen und Ausländern, die sich nicht auf das Freizügigkeitsabkommen[^40] berufen können, dürfen die Grenzkontrollorgane die Verpflichtungserklärung verlangen.
 
-142.204
-Art. 13
+<sup>3</sup>
 
-Migration
+Eine Verpflichtungserklärung abgeben können:
 
-Fingerabdrücke
+- a. Schweizerbürgerinnen und -bürger;
+- b. Ausländerinnen und Ausländer mit einer Aufenthaltsbewilligung (Art. 33 AIG) oder einer Niederlassungsbewilligung (Art. 34 AIG);
+- c. im Handelsregister eingetragene juristische Personen.
 
-1 Die Fingerabdrücke der Personen, die ein Visum für einen kurzfristigen Aufenthalt
+###### Art. 15 Umfang der Verpflichtungserklärung
 
-beantragen, werden nach der Visa-Informationssystem-Verordnung vom 18. Dezember 201336 abgenommen.
-2 Sie können zudem verwendet werden, um die Identität der Gesuchstellerin oder
+<sup>1</sup>
 
-des Gesuchstellers nach Artikel 102 Absatz 1 AIG festzustellen.
-Art. 14
+Die Verpflichtungserklärung umfasst die ungedeckten Kosten, die dem Gemeinwesen oder einem privaten Erbringer von medizinischen Dienstleistungen durch den Aufenthalt der Ausländerin oder des Ausländers im Schengen-Raum entstehen, das heisst:
 
-Verpflichtungserklärung
+- a. die Kosten für den Lebensunterhalt (Unterbringung und Nahrung);
+- b. die Kosten für Unfall und Krankheit;
+- c. die Kosten für die Rückreise.
 
-1 Zum Nachweis ausreichender Mittel zur Bestreitung des Lebensunterhalts (Art. 3
+<sup>2</sup> Die Verpflichtungserklärung ist unwiderruflich.
 
-Abs. 2) können die zuständigen Bewilligungsbehörden von einer Ausländerin oder
-einem Ausländer die Verpflichtungserklärung einer zahlungsfähigen natürlichen
-oder juristischen Person mit Wohnsitz oder Sitz in der Schweiz verlangen. Ist die
-natürliche Person verheiratet, so ist die schriftliche Zustimmung der Ehegattin oder
-des Ehegatten erforderlich. Die gleiche Regelung gilt bei eingetragenen Partnerschaften.
-2 Bei Ausländerinnen und Ausländern, die sich nicht auf das Freizügigkeitsabkommen37 berufen können, dürfen die Grenzkontrollorgane die Verpflichtungserklärung
-verlangen.
-3 Eine Verpflichtungserklärung abgeben können:
+<sup>3</sup> Die Verpflichtung wird wirksam mit dem Datum der Einreise in den Schengen-Raum und endet zwölf Monate nach diesem Datum.
 
-a.
+<sup>4</sup> Die während der Dauer der Verpflichtung entstandenen ungedeckten Kosten können während fünf Jahren geltend gemacht werden.
 
-Schweizerbürgerinnen und -bürger;
+<sup>5</sup> Die Garantiesumme beträgt für Einzelpersonen sowie für gemeinsam reisende Gruppen und Familien bis höchstens zehn Personen 30 000 Franken.
 
-b.
+###### Art. 16 Verfahren für die Verpflichtungserklärung
 
-Ausländerinnen und Ausländer mit einer Aufenthaltsbewilligung (Art. 33
-AIG) oder einer Niederlassungsbewilligung (Art. 34 AIG);
+<sup>1</sup> Die zuständige kantonale oder kommunale Behörde kontrolliert die Verpflichtungserklärung.
 
-c.
+<sup>2</sup> Sie kann den interessierten Behörden, namentlich den Sozialhilfebehörden, in begründeten Einzelfällen Daten über die Verpflichtungserklärung bekannt geben.
 
-im Handelsregister eingetragene juristische Personen.
+###### Art. 17 Reisekrankenversicherung
 
-Art. 15
+<sup>1</sup> Wer ein Visum für einen kurzfristigen Aufenthalt beantragt, muss nachweisen, dass sie oder er über eine Reisekrankenversicherung im Sinne von Artikel 15 des Visakodex[^41] verfügt.
 
-Umfang der Verpflichtungserklärung
+<sup>2</sup>
 
-1 Die Verpflichtungserklärung umfasst die ungedeckten Kosten, die dem Gemeinwe-
+Von der Pflicht zum Abschluss einer Reisekrankenversicherung sind befreit:
 
-sen oder einem privaten Erbringer von medizinischen Dienstleistungen durch den
-Aufenthalt der Ausländerin oder des Ausländers im Schengen-Raum entstehen, das
-heisst:
-a.
+- a. Personen, bei denen aufgrund ihrer beruflichen Situation davon ausgegangen werden kann, dass ein angemessener Versicherungsschutz besteht (Art. 15 Abs. 6 des Visakodex);
+- b. Inhaberinnen und Inhaber eines Diplomatenpasses (Art. 15 Abs. 7 des Visakodex).
 
-die Kosten für den Lebensunterhalt (Unterbringung und Nahrung);
+<sup>3</sup> Für Visumgesuche, die an der Grenze erteilt werden, ist eine Krankenversicherung nicht erforderlich. Das SEM kann jedoch in Ausnahmefällen diese Pflicht wieder vorsehen.
 
-b.
+###### Art. 18 Andere Sicherheiten
 
-die Kosten für Unfall und Krankheit;
+Mit Zustimmung der zuständigen Bewilligungsbehörden können Ausländerinnen und Ausländer den Nachweis ausreichender Mittel zur Bestreitung des Lebensunterhalts (Art. 3 Abs. 2) mit einer Bankgarantie einer schweizerischen Bank oder mit anderen vergleichbaren Sicherheiten erbringen.
 
-c.
+###### Art. 19 Visumgebühr
 
-die Kosten für die Rückreise.
+Für die Bearbeitung eines Visumgesuchs für einen kurzfristigen Aufenthalt oder für den Flughafentransit wird eine Gebühr erhoben nach Artikel 16 des Visakodex[^42] und nach der Gebührenverordnung AIG vom 24. Oktober 2007[^43] (GebV-AIG).
 
-2 Die Verpflichtungserklärung ist unwiderruflich.
-3 Die Verpflichtung wird wirksam mit dem Datum der Einreise in den SchengenRaum und endet zwölf Monate nach diesem Datum.
-4 Die während der Dauer der Verpflichtung entstandenen ungedeckten Kosten können während fünf Jahren geltend gemacht werden.
+###### Art. 20 Übertragung von Aufgaben im Rahmen des Visumverfahrens
 
-36
-37
+<sup>1</sup> Das EDA und das SEM stellen sicher, dass eine Aufgabenübertragung nach Artikel 98*b* AIG nur an externe Dienstleistungserbringer erfolgt, die ein angemessenes Datenschutzniveau garantieren.
 
-10
+<sup>2</sup> Das EDA schliesst mit den Dienstleistungserbringern, die mit der Erfüllung bestimmter Aufgaben im Rahmen des Visumverfahrens beauftragt werden, eine Vereinbarung nach Artikel 43 Absatz 2 und Anhang X des Visakodex[^44] ab.
 
-SR 142.512
-SR 0.142.112.681
+<sup>3</sup>
 
-Einreise und Visumerteilung. V
+Das EDA muss:
 
-142.204
+- a. die Solvenz und Zuverlässigkeit der beauftragten Dienstleistungserbringer prüfen;
+- b. die Einhaltung der in der Vereinbarung nach Absatz 2 festgehaltenen Bedingungen und Modalitäten prüfen;
+- c. die Durchführung der Vereinbarung nach Absatz 2 gemäss Artikel 43 Absatz 11 des Visakodex überwachen;
+- d. den externen Dienstleistungserbringer einweisen und ihm die Kenntnisse vermitteln, die er benötigt, um den Gesuchstellerinnen und Gesuchstellern eine angemessene Dienstleistung anbieten und hinlängliche Informationen erteilen zu können;
+- e. sicherstellen, dass die elektronisch an die schweizerischen Vertretungen übermittelten Daten im Sinne von Artikel 44 des Visakodex gesichert sind.
 
-5 Die Garantiesumme beträgt für Einzelpersonen sowie für gemeinsam reisende
-Gruppen und Familien bis höchstens zehn Personen 30 000 Franken.
+<sup>4</sup> Die schweizerischen Vertretungen können in Zusammenarbeit mit anderen Vertretungen der Schengen-Staaten denselben Dienstleistungserbringer teilen. In diesem Fall werden die Aufgaben nach Absatz 3 in Zusammenarbeit erfüllt.
 
-Art. 16
+<sup>5</sup> Externe Dienstleistungserbringer können nach dem Grundsatz der Deckung der effektiven Kosten zusätzlich zu den üblicherweise für die Visumerteilung erhobenen Gebühren Dienstleistungsgebühren nach Artikel 17 Absätze 4, 4*a* und 4*b* des Visakodex erheben.[^45]
 
-Verfahren für die Verpflichtungserklärung
+<sup>6</sup> Nach Artikel 42 des Visakodex können die Honorarkonsulinnen und -konsuln ebenfalls einige oder alle der Aufgaben nach Artikel 43 Absatz 6 des Visakodex ausführen.
 
-1 Die zuständige kantonale oder kommunale Behörde kontrolliert
+# 4. Abschnitt: Visa für längerfristige Aufenthalte
 
-die Verpflich-
+###### Art. 21 Erteilung von Visa für längerfristige Aufenthalte
 
-tungserklärung.
-2 Sie
+<sup>1</sup>
 
-kann den interessierten Behörden, namentlich den Sozialhilfebehörden, in
-begründeten Einzelfällen Daten über die Verpflichtungserklärung bekannt geben.
-Art. 17
+Ein Visum für einen längerfristigen Aufenthalt wird in folgenden Fällen erteilt:
 
-Reisekrankenversicherung
+- a. Wiedereinreise in die Schweiz (Rückreisevisum nach Abs. 2);
+- b. Aufenthalt in der Schweiz nach den Artikeln 10 Absatz 2 und 11 Absatz 1 AIG;
+- c. Einreise in die Schweiz nach Artikel 4 Absatz 2.
 
-1 Wer ein Visum für einen kurzfristigen Aufenthalt beantragt, muss nachweisen,
+<sup>2</sup>
 
-dass sie oder er über eine Reisekrankenversicherung im Sinne von Artikel 15 des
-Visakodex38 verfügt.
-2 Von der Pflicht zum Abschluss einer Reisekrankenversicherung sind befreit:
+Ein Rückreisevisum wird erteilt, wenn:
 
-a.
+- a. die Ausländerin oder der Ausländer die Voraussetzungen für den Aufenthalt in der Schweiz erfüllt, aber vorläufig noch über keine Aufenthalts- oder Niederlassungsbewilligung verfügt;
+- b. der Ausländerin oder dem Ausländer der Aufenthalt im Verlauf des Bewilligungsverfahrens nach Artikel 17 Absatz 2 AIG gestattet wurde; oder
+- c. die Voraussetzungen nach den Artikeln 7 und 9 der Verordnung vom 14. November 2012[^46] über die Ausstellung von Reisedokumenten für ausländische Personen erfüllt sind.
 
-Personen, bei denen aufgrund ihrer beruflichen Situation davon ausgegangen
-werden kann, dass ein angemessener Versicherungsschutz besteht (Art. 15
-Abs. 6 des Visakodex);
+###### Art. 22 Territoriale Zuständigkeit der Schweizerischen Auslandvertretungen
 
-b.
+<sup>1</sup> Ausländerinnen und Ausländer müssen ihr Visumgesuch für einen längerfristigen Aufenthalt grundsätzlich bei der für ihren Wohnort zuständigen Auslandvertretung einreichen.
 
-Inhaberinnen und Inhaber eines Diplomatenpasses (Art. 15 Abs. 7 des Visakodex).
+<sup>2</sup> Die kantonale Migrationsbehörde kann Ausnahmen genehmigen für Ausländerinnen und Ausländer, die häufig und innerhalb kurzer Zeit den Ort wechseln, beispielsweise Angestellte internationaler Unternehmen, Künstlerinnen und Künstler, Athletinnen und Athleten oder andere Fachleute.
 
-3 Für Visumgesuche, die an der Grenze erteilt werden, ist eine Krankenversicherung
+<sup>3</sup> Die Vertretung kann das Gesuch einer ausländischen Person, die nicht in ihrem Konsularbezirk wohnhaft ist, entgegennehmen, wenn sie die Gründe, weshalb diese Person ihr Gesuch nicht bei der für ihren Wohnsitz zuständigen Vertretung einreichen konnte, als annehmbar erachtet.
 
-nicht erforderlich. Das SEM kann jedoch in Ausnahmefällen diese Pflicht wieder
-vorsehen.
-Art. 18
+###### Art. 23 Persönliches Erscheinen
 
-Andere Sicherheiten
+<sup>1</sup> Die Ausländerin oder der Ausländer muss grundsätzlich nicht persönlich bei der Vertretung erscheinen, um das Visumgesuch einzureichen.
 
-Mit Zustimmung der zuständigen Bewilligungsbehörden können Ausländerinnen
-und Ausländer den Nachweis ausreichender Mittel zur Bestreitung des Lebensunterhalts (Art. 3 Abs. 2) mit einer Bankgarantie einer schweizerischen Bank oder mit
-anderen vergleichbaren Sicherheiten erbringen.
-Art. 19
+<sup>2</sup> Das SEM kann das persönliche Erscheinen der Gesuchstellerin oder es Gesuchstellers zur Identifikation oder für weitere Abklärungen verlangen.
 
-Visumgebühr
+<sup>3</sup> In den Fällen nach Artikel 4 Absatz 2 ist das persönliche Erscheinen grundsätzlich zwingend. Das SEM kann bei Vorliegen ausserordentlicher Umstände von dieser Pflicht absehen.
 
-Für die Bearbeitung eines Visumgesuchs für einen kurzfristigen Aufenthalt oder für
-den Flughafentransit wird eine Gebühr erhoben nach Artikel 16 des Visakodex39 und
-nach der Gebührenverordnung AIG vom 24. Oktober 200740 (GebV-AIG).
-Art. 20
+###### Art. 24 Begleitdokumente bei Visumgesuchen für einen längerfristigen Aufenthalt
 
-Übertragung von Aufgaben im Rahmen des Visumverfahrens
+Das SEM bestimmt die Liste der erforderlichen Dokumente zum Nachweis, dass die Voraussetzungen für die Erteilung eines Visums für einen längerfristigen Aufenthalt erfüllt sind.
 
-1 Das EDA und das SEM stellen sicher, dass eine Aufgabenübertragung nach Arti-
+###### Art. 25 Visumgebühr
 
-kel 98b AIG nur an externe Dienstleistungserbringer erfolgt, die ein angemessenes
-Datenschutzniveau garantieren.
-38
-39
-40
+Für die Behandlung von Visumgesuchen für einen längerfristigen Aufenthalt wird eine Gebühr nach der GebV-AIG[^47] erhoben.
 
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
-SR 142.209
+###### Art. 26 Fingerabdrücke
 
-11
+<sup>1</sup> Die Fingerabdrücke der Personen, die ein Visum für einen längerfristigen Aufenthalt beantragen, werden nicht abgenommen.
 
-142.204
+<sup>2</sup> In Abweichung von Absatz 1 können die Fingerabdrücke abgenommen werden, um die Identität der Gesuchstellerin oder des Gesuchstellers nach Artikel 102 Absatz 1 AIG festzustellen.
 
-Migration
+<sup>3</sup> In den Fällen nach Artikel 4 Absatz 2 werden in jedem Fall die Fingerabdrücke erfasst.
 
-2 Das EDA schliesst mit den Dienstleistungserbringern, die mit der Erfüllung be-
+###### Art. 27 Gültigkeitsdauer der Visa für einen längerfristigen Aufenthalt
 
-stimmter Aufgaben im Rahmen des Visumverfahrens beauftragt werden, eine Vereinbarung nach Artikel 43 Absatz 2 und Anhang X des Visakodex41 ab.
-3 Das EDA muss:
+<sup>1</sup> Die Gültigkeitsdauer der Visa für einen längerfristigen Aufenthalt beträgt maximal 90 Tage.
 
-a.
+<sup>2</sup> In Abweichung von Absatz 1 und nach Artikel 18 Absatz 2 des Schengener Durchführungsübereinkommens[^48] kann Ausländerinnen und Ausländern, die innerhalb von zwölf Monaten insgesamt längstens vier Monate in der Schweiz erwerbstätig sind (Art. 19 Abs. 4 Bst. a der Verordnung vom 24. Oktober 2007[^49] über Zulassung, Aufenthalt und Erwerbstätigkeit), ein Visum für einen längerfristigen Aufenthalt mit einer Gültigkeitsdauer von 120 Tagen erteilt werden.
 
-die Solvenz und Zuverlässigkeit der beauftragten Dienstleistungserbringer
-prüfen;
+# 5. Abschnitt: Verfahren an der Grenze
 
-b.
+###### Art. 28 Überschreiten der Grenze
 
-die Einhaltung der in der Vereinbarung nach Absatz 2 festgehaltenen Bedingungen und Modalitäten prüfen;
+Die Regelung der Ein- und der Ausreise richtet sich nach dem Schengener Grenzkodex[^50]. Vorbehalten bleiben die zollrechtlichen Vorschriften nach dem Zollgesetz vom 18. März 2005[^51] und die entsprechenden Ausführungsbestimmungen.
 
-c.
+###### Art. 29 Schengener Aussengrenzen
 
-die Durchführung der Vereinbarung nach Absatz 2 gemäss Artikel 43 Absatz 11 des Visakodex überwachen;
+<sup>1</sup> Das SEM legt im Einvernehmen mit der Eidgenössischen Zollverwaltung und den für die Personenkontrollen zuständigen Behörden des Bundes und der Kantone sowie dem Bundesamt für Zivilluftfahrt die Schengener Aussengrenzen der Schweiz fest.
 
-d.
+<sup>2</sup> Die Regelung der Personenkontrollen an den Schengener Aussengrenzen bei der Ein- und Ausreise auf dem Land- und Luftweg richtet sich nach Artikel 8 und Anhang VI Ziffern 1 und 2 des Schengener Grenzkodex[^52].
 
-den externen Dienstleistungserbringer einweisen und ihm die Kenntnisse
-vermitteln, die er benötigt, um den Gesuchstellerinnen und Gesuchstellern
-eine angemessene Dienstleistung anbieten und hinlängliche Informationen
-erteilen zu können;
+<sup>3</sup> Für Einreisen an Flugplätzen, die nicht zu den Schengener Aussengrenzen gehören, wird eine vorgängige Bewilligung der für die Personenkontrollen am Landeort zuständigen Behörde benötigt.
 
-e.
+###### Art. 30 Wiedereinführung von Grenzkontrollen an den Binnengrenzen
 
-sicherstellen, dass die elektronisch an die schweizerischen Vertretungen
-übermittelten Daten im Sinne von Artikel 44 des Visakodex gesichert sind.
+<sup>1</sup> Sind die nach Artikel 25 Absatz 1 des Schengener Grenzkodex[^53] vorgesehenen Voraussetzungen erfüllt, so entscheidet der Bundesrat über die Wiedereinführung der Grenzkontrollen an den Binnengrenzen.
 
-4 Die schweizerischen Vertretungen können in Zusammenarbeit mit anderen Vertre-
+<sup>2</sup> In dringenden Fällen ordnet das EJPD die sofort notwendigen Massnahmen zur Wiedereinführung von Grenzkontrollen an. Es unterrichtet den Bundesrat umgehend darüber.
 
-tungen der Schengen-Staaten denselben Dienstleistungserbringer teilen. In diesem
-Fall werden die Aufgaben nach Absatz 3 in Zusammenarbeit erfüllt.
-5 Externe Dienstleistungserbringer können nach dem Grundsatz der Deckung der
+<sup>3</sup> Die Grenzkontrollen an den Binnengrenzen werden vom Grenzwachtkorps (GWK) im Einvernehmen mit den Grenzkantonen durchgeführt.
 
-effektiven Kosten zusätzlich zu den üblicherweise für die Visumerteilung erhobenen
-Gebühren Dienstleistungsgebühren nach Artikel 17 Absätze 4, 4a und 4b des Visakodex erheben.42
-6 Nach Artikel 42 des Visakodex können die Honorarkonsulinnen und -konsuln
-ebenfalls einige oder alle der Aufgaben nach Artikel 43 Absatz 6 des Visakodex
-ausführen.
+###### Art. 31 Zuständigkeit für die Personenkontrollen
 
-4. Abschnitt: Visa für längerfristige Aufenthalte
-Art. 21
+<sup>1</sup> Das EJPD regelt die Durchführung der Personenkontrollen an den Aussen- und den Binnengrenzen.
 
-Erteilung von Visa für längerfristige Aufenthalte
+<sup>2</sup> Die Kantone und das GWK erledigen die Personenkontrollen an der Grenze. Das GWK übt diese Tätigkeit sowohl im Rahmen seiner ordentlichen Aufgaben als auch gemäss den Vereinbarungen zwischen dem Eidgenössischen Finanzdepartement und den Kantonen aus (Art. 9 Abs. 2 AIG und Art. 97 des Zollgesetzes vom 18. März 2005[^54]).
 
-1 Ein Visum für einen längerfristigen Aufenthalt wird in folgenden Fällen erteilt:
+<sup>3</sup> ...[^55]
 
-41
-42
+<sup>4</sup> Die Kantone können das GWK ermächtigen, die Wegweisungsverfügung nach Artikel 64 Absatz 1 Buchstaben a und b AIG erlassen und zu eröffnen.
 
-12
+# 6. Abschnitt: Sorgfalts- und Betreuungspflicht der Luftverkehrsunternehmen
 
-a.
+###### Art. 32 Umfang der Sorgfaltspflicht
 
-Wiedereinreise in die Schweiz (Rückreisevisum nach Abs. 2);
+<sup>1</sup>
 
-b.
+Als zumutbare Vorkehren für Luftverkehrsunternehmen nach Artikel 92 Absatz 1 AIG gelten die folgenden Massnahmen:
 
-Aufenthalt in der Schweiz nach den Artikeln 10 Absatz 2 und 11 Absatz 1
-AIG;
+- a. sorgfältige Auswahl, Instruktion und Überwachung des Personals;
+- b. zweckmässige Organisation des Check-in und der Einsteigekontrolle und Bereitstellung der erforderlichen technischen Ausstattung.
 
-c.
+<sup>2</sup>
 
-Einreise in die Schweiz nach Artikel 4 Absatz 2.
+Mit den Massnahmen nach Absatz 1 ist sicherzustellen, dass:
 
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
-Fassung gemäss Ziff. I der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020
-(AS 2019 2633).
+- a. vor der Abreise kontrolliert wird, ob die für die Einreise in den Schengen-Raum oder für den Flughafentransit erforderlichen Reisedokumente, Visa und Aufenthaltstitel gültig und anerkannt sind;
+- b. Fälschungen oder Verfälschungen von Reisedokumenten, Visa oder Aufenthaltstiteln, die für geschulte Personen mit durchschnittlichem Sehvermögen von blossem Auge erkennbar sind, erkannt werden;
+- c. erkannt wird, wenn ein Reisedokument, Visum oder Aufenthaltstitel offensichtlich nicht der zu befördernden Person zusteht;
+- d. sich die zulässigen Aufenthaltstage oder Einreisen aufgrund der Stempelungen des Reisedokuments ermitteln lassen.
 
-Einreise und Visumerteilung. V
+<sup>3</sup>
 
-142.204
+Das SEM kann von den Luftverkehrsunternehmen zusätzliche Massnahmen verlangen, wenn:
 
-2 Ein Rückreisevisum wird erteilt, wenn:
+- a. bei bestimmten Verkehrsverbindungen ein erhebliches Migrationsrisiko besteht; oder
+- b. die Anzahl der Personen stark ansteigt, die nicht über die für die Einreise in den Schengen-Raum oder für den Flughafentransit erforderlichen Reisedokumente, Visa und Aufenthaltstitel verfügen.
 
-a.
+<sup>4</sup> Als zusätzliche Massnahme gilt insbesondere das Erstellen von Kopien von Reisedokumenten, Visa oder Aufenthaltstiteln vor dem Abflug.
 
-die Ausländerin oder der Ausländer die Voraussetzungen für den Aufenthalt
-in der Schweiz erfüllt, aber vorläufig noch über keine Aufenthalts- oder
-Niederlassungsbewilligung verfügt;
+###### Art. 33 Modalitäten der Zusammenarbeit
 
-b.
+<sup>1</sup>
 
-der Ausländerin oder dem Ausländer der Aufenthalt im Verlauf des Bewilligungsverfahrens nach Artikel 17 Absatz 2 AIG gestattet wurde; oder
+Die Modalitäten der Zusammenarbeit nach Artikel 94 Absatz 1 AIG umfassen namentlich:
 
-c.
+- a. die Mitwirkung des SEM bei der beruflichen Aus- und Weiterbildung auf dem Gebiet der einschlägigen Rechtsvorschriften sowie der Methoden zur Verhinderung der Einreise von Personen, die nicht über die erforderlichen Reisedokumente, Visa und Aufenthaltstitel verfügen;
+- b. die Beratung durch das SEM im Hinblick auf die Prävention und die Erkennung von Ausweis- und Visumfälschungen;
+- c. die Durchführung des Rückweisungsverfahrens und die Umsetzung der Betreuungs- und Rückbeförderungspflicht der Luftverkehrsunternehmen bei Passagieren, denen die Ein- oder Durchreise verweigert wurde;
+- d. die Zusammenarbeit der Luftverkehrsunternehmen mit den Behörden betreffend die Ausschaffung von Personen in ihren Heimat- oder Herkunftsstaat oder in einen Drittstaat.
 
-die Voraussetzungen nach den Artikeln 7 und 9 der Verordnung vom
-14. November 201243 über die Ausstellung von Reisedokumenten für ausländische Personen erfüllt sind.
+<sup>2</sup> Wurden kostendeckende Pauschalen nach Artikel 94 Absatz 2 Buchstabe b AIG vereinbart, so übernimmt das SEM die Lebenshaltungs- und Betreuungskosten der Passagiere nach Artikel 93 AIG.
 
-Art. 22
+# 7. Abschnitt: Zuständige Behörden
 
-Territoriale Zuständigkeit der Schweizerischen Auslandvertretungen
+###### Art. 34 Abschluss völkerrechtlicher Verträge im Zusammenhang mit dem Einreise- und Ausreisesystem und dem Fonds für die innere Sicherheit[^56]
 
-1 Ausländerinnen und Ausländer müssen ihr Visumgesuch für einen längerfristigen
+<sup>1</sup> Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten, welche die Europäische Kommission zur Entwicklung und technischen Umsetzung des Einreise- und Ausreisesystems gestützt auf Artikel 36 der Verordnung (EU) 2017/2226[^57] erlassen hat, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^58] (RVOG) darstellen.
 
-Aufenthalt grundsätzlich bei der für ihren Wohnort zuständigen Auslandvertretung
-einreichen.
-2 Die kantonale Migrationsbehörde kann Ausnahmen genehmigen für Ausländerin-
+<sup>2</sup> Es ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission, welche die Verfahren für die Berichterstattung über die Betriebskostenunterstützung im Rahmen der nationalen Programme der Schengen-Staaten betreffen und gestützt auf die Artikel 10 Absatz 6 und 11 Absatz 6 der Verordnung (EU) Nr. 515/2014[^59] erlassen wurden, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG darstellen.
 
-nen und Ausländer, die häufig und innerhalb kurzer Zeit den Ort wechseln, beispielsweise Angestellte internationaler Unternehmen, Künstlerinnen und Künstler,
-Athletinnen und Athleten oder andere Fachleute.
-3 Die Vertretung kann das Gesuch einer ausländischen Person, die nicht in ihrem
+<sup>2bis</sup> Es ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von delegierten Rechtsakten der Europäischen Kommission, welche die Einführung eines Programms für die Entwicklung von IT-Systemen zur Unterstützung der Steuerung von Migrationsströmen über die Aussengrenzen betreffen und gestützt auf Artikel 5 Absatz 5 Buchstaben b und Artikel 15 und 17 der Verordnung (EU) Nr. 515/2014 erlassen wurden, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG darstellen.[^60]
 
-Konsularbezirk wohnhaft ist, entgegennehmen, wenn sie die Gründe, weshalb diese
-Person ihr Gesuch nicht bei der für ihren Wohnsitz zuständigen Vertretung einreichen konnte, als annehmbar erachtet.
-Art. 23
+<sup>3</sup>
 
-Persönliches Erscheinen
+Es ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von delegierten und Durchführungsrechtsakten der Europäischen Kommission zur Verordnung (EU) Nr. 514/2014[^61], sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG darstellen und:[^62]
 
-1 Die Ausländerin oder der Ausländer muss grundsätzlich nicht persönlich bei der
+- a. die Meldungen der finanziellen Unregelmässigkeiten betreffen und gestützt auf Artikel 5 Absatz 6 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+- b. das Arbeitsprogramm und die Soforthilfe betreffen und gestützt auf Artikel 6 Absatz 2 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+- c. das Muster, nach dem die nationalen Programme erstellt werden, betreffen und gestützt auf Artikel 14 Absatz 4 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+- d. die Bedingungen und Modalitäten des elektronischen Datenaustauschsystems betreffen und gestützt auf Artikel 24 Absatz 5 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+- d<sup>bis</sup>.[^63] die Mindestvoraussetzungen für die Benennung der zuständigen Behörden in Bezug auf deren internes Umfeld, Kontrolltätigkeiten, Information, Kommunikation und Monitoring sowie Verfahrensregeln für die Erteilung und die Aufhebung der Benennung betreffen und gestützt auf Artikel 26 Absatz 4 Buchstabe a der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+- d<sup>ter</sup>.[^64] die Regeln für die Überwachung und das Verfahren für die Überprüfung der Benennung der zuständigen Behörden betreffen und gestützt auf Artikel 26 Absatz 4 Buchstabe b der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+- [tab] d<sup>quater</sup>.[^65] die Pflichten der zuständigen Behörden im Rahmen der öffentlichen Massnahmen sowie den Inhalt ihrer Verwaltungs- und Kontrollaufgaben betreffen und gestützt auf Artikel 26 Absatz 4 Buchstabe c der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+- e. die Verfahren und Vorschriften zwecks Vereinheitlichung der Kontrollen durch die zuständige Behörden betreffen und gestützt auf Artikel 27 Absatz 5 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+- f. die Muster für den Antrag auf Zahlung des Jahressaldos betreffen und gestützt auf Artikel 44 Absatz 3 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+- g. die Modalitäten für das jährliche Rechnungsabschlussverfahren betreffen und gestützt auf Artikel 45 Absatz 2 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+- h. die Modalitäten für die Vornahme des Konformitätsabschlusses betreffen und gestützt auf Artikel 47 Absatz 6 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+- i. die technischen Anforderungen für Informations- und Bekanntmachungsmassnahmen betreffen und gestützt auf Artikel 53 Absatz 5 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+- j. die Muster für die jährlichen Durchführungsberichte und den Schlussbericht betreffen und gestützt auf Artikel 54 Absatz 8 der Verordnung (EU) Nr. 514/2014 erlassen wurden.
 
-Vertretung erscheinen, um das Visumgesuch einzureichen.
-2 Das SEM kann das persönliche Erscheinen der Gesuchstellerin oder es Gesuchstel-
+###### Art. 34a[^66] Abschluss völkerrechtlicher Verträge im Zusammenhang mit dem Europäischen Reiseinformations- und ‑genehmigungssystem
 
-lers zur Identifikation oder für weitere Abklärungen verlangen.
-3 In den Fällen nach Artikel 4 Absatz 2 ist das persönliche Erscheinen grundsätzlich
+<sup>1</sup>
 
-zwingend. Das SEM kann bei Vorliegen ausserordentlicher Umstände von dieser
-Pflicht absehen.
-Art. 24
+Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission zur Verordnung (EU) 2018/1240[^67], sofern die Durchführungsrechtsakte gestützt auf die nachfolgend genannten Artikel und Absätze der Verordnung (EU) 2018/1240 erlassen wurden und sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG[^68] darstellen und Folgendes regeln:
 
-Begleitdokumente bei Visumgesuchen für einen längerfristigen
-Aufenthalt
+- a. ein Formular, das die Meldung von Missbrauch seitens gewerblicher Mittlerorganisationen ermöglicht (Art. 15 Abs. 5);
+- b. den Betrieb der öffentlichen Website und die Anwendung für Mobilgeräte sowie die entsprechenden Bestimmungen in Bezug auf Datenschutz und Datensicherheit (Art. 16 Abs. 10);
+- c. die Anforderungen an das Format der Personendaten, die in das Gesuchsformular aufzunehmen sind, sowie die Parameter und die Überprüfungen, die durchzuführen sind, um die Vollständigkeit des Gesuchs und die Kohärenz dieser Daten sicherzustellen (Art. 17 Abs. 9);
+- d. die Anforderungen an die Audio- und Videokommunikationsmittel sowie deren Einsatz (Art. 27 Abs. 5);
+- e. die Anforderungen im Bereich der Risiken (Art. 33 Abs. 3);
+- f. die technischen Spezifikationen der Überwachungsliste des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS) und das Bewertungsinstrument dieser Liste (Art. 35 Abs. 7);
+- g. das Standardformular für die Verweigerung, Annullierung oder Aufhebung einer ETIAS-Reisegenehmigung (Art. 38 Abs. 3);
+- h. die Voraussetzungen für den Betrieb des Zugangs für Beförderungsunternehmen und die geltenden Datenschutz- und Sicherheitsvorschriften (Art. 45 Abs. 2);
+- i. das Authentifizierungssystem, das ausschliesslich den Beförderungsunternehmen vorbehalten ist (Art. 45 Abs. 3);
+- j. die Einzelheiten des Ausweichverfahrens (Art. 46 Abs. 4);
+- k. die Muster-Notfallpläne für den Fall, dass der Datenzugriff an den Schengen-Aussengrenzen technisch nicht möglich ist (Art. 48 Abs. 4);
+- l. das Muster eines Sicherheitsplans sowie eines Notfallplans zur Aufrechterhaltung und Wiederherstellung des Betriebs (Art. 59 Abs. 4);
+- m. die Massnahmen, die für die Entwicklung und die technische Implementierung des ETIAS-Zentralsystems, der einheitlichen nationalen Schnittstellen, der Kommunikationsinfrastruktur und des Zugangs für Beförderungsunternehmen notwendig sind (Art. 73 Abs. 3 Bst. b);
+- n. den Mechanismus und das Verfahren für die Durchführung von Qualitätskontrollen in Bezug auf die Daten im ETIAS-Zentralsystem sowie die Voraussetzungen für die Einhaltung der Datenqualität (Art. 74 Abs. 5);
+- o. die Merkblätter, die den Reisenden während des Übergangszeitraums abgegeben werden (Art. 83 Abs. 4);
+- p. den Betrieb des Zentralregisters und die für das Zentralregister geltenden Datenschutz- und Sicherheitsvorschriften (Art. 84 Abs. 2);
+- q. die Spezifikationen der technischen Lösung zur Generierung von Statistiken (Art. 92 Abs. 8).
 
-Das SEM bestimmt die Liste der erforderlichen Dokumente zum Nachweis, dass die
-Voraussetzungen für die Erteilung eines Visums für einen längerfristigen Aufenthalt
-erfüllt sind.
+<sup>2</sup>
 
-43
+Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von delegierten Rechtsakten der Europäischen Kommission zur Verordnung (EU) 2018/1240, sofern die delegierten Rechtsakte gestützt auf die nachfolgend genannten Artikel und Absätze der Verordnung (EU) 2018/1240 erlassen wurden und sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG darstellen und Folgendes regeln:
 
-SR 143.5
+- a. die Anforderungen des Dienstes für sichere Konten, der es den Gesuchstellerinnen und Gesuchstellern ermöglicht, im Bedarfsfall zusätzliche Angaben oder Unterlagen zu übermitteln (Art. 6 Abs. 4);
+- b. die Festlegung der Liste der Berufsgruppen (Art. 17 Abs. 3 und 5);
+- c. den Inhalt und das Format der Fragen an die Gesuchstellerin oder den Gesuchsteller (Art. 17 Abs. 5);
+- d. den Inhalt und das Format der zusätzlichen Fragen sowie die vorgegebene Liste von Antworten (Art. 17 Abs. 6);
+- e. die Zahlungsmethoden und das Gebührenabwicklungsverfahren für die Reisegenehmigung und die Änderungen der Höhe dieser Gebühr (Art. 18 Abs. 4);
+- f. den Inhalt und das Format der vorgegebenen Liste von Optionen zur Übermittlung zusätzlicher Angaben oder Unterlagen an die nationale ETIAS-Stelle (Art. 27 Abs. 3);
+- g. die Definition des Überprüfungsinstruments, das es den Gesuchstellerinnen und Gesuchstellern ermöglicht, den Status der Bearbeitung ihres Gesuchs sowie die Gültigkeitsdauer und den Status ihrer Reisegenehmigung zu überprüfen (Art. 31);
+- h. die genauere Definition des Risikos für die Sicherheit, des Risikos der illegalen Einwanderung oder des hohen Epidemierisikos (Art. 33 Abs. 2);
+- i. die Schutzvorkehrungen, die Konflikte mit Ausschreibungen in anderen Informationssystemen vermeiden sollen, und die Kennzeichnung der Reisegenehmigung (Art. 36 Abs. 4);
+- j. die Art der zusätzlichen Angaben, die hinzugefügt werden können, sowie die zu verwendende Sprache und die zu verwendenden Formate und Kennzeichnungsgründe (Art. 39 Abs. 2);
+- k. das Instrument, mit dessen Hilfe die Gesuchstellerinnen und Gesuchsteller ihre Einwilligung erteilen und widerrufen können (Art. 54 Abs. 2);
+- l. die Verlängerung des Zeitraums für die fakultative Nutzung des ETIAS (Art. 83 Abs. 1);
+- m. die Verlängerung der Schonfrist (Art. 83 Abs. 3);
+- n. die genaue Definition der finanziellen Unterstützung für die Schengen-Staaten zur Deckung ihrer Ausgaben für die Anpassung und Automatisierung der Grenzübertrittskontrollen zur Umsetzung des ETIAS (Art. 85 Abs. 3).
 
-13
+###### Art. 34b[^69] Abschluss völkerrechtlicher Verträge im Zusammenhang mit dem Visakodex
 
-142.204
-Art. 25
+Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission zum Visakodex[^70], sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG[^71] darstellen und sofern die Durchführungsrechtsakte gestützt auf die nachfolgend genannten Artikel und Absätze des Visakodex erlassen wurden und Folgendes regeln:
 
-Migration
+- a. die Festlegung einer einheitlichen Liste von Belegen, die in den einzelnen Konsularbezirken zu verwenden ist (Art. 14 Abs. 5*a*);
+- b. die in den einzelnen Konsularbezirken geltenden Bedingungen für die Erteilung von Visa für die mehrfache Einreise (Art. 24 Abs. 2*d*);
+- c. das Ausfüllen der Visummarke (Art. 27 Abs. 1);
+- d. das Anbringen der Visummarke (Art. 29 Abs. 1*a*);
+- e. Weisungen zur Erteilung von Visa an den Schengener Aussengrenzen an Seeleute (Art. 36 Abs. 2*a*);
+- f. Weisungen zur praktischen Anwendung des Visakodex (Art. 51).
 
-Visumgebühr
+###### Art. 34c[^72] Abschluss völkerrechtlicher Verträge im Zusammenhang <br>mit der Interoperabilität zwischen den Schengen/Dublin-Informationssystemen
 
-Für die Behandlung von Visumgesuchen für einen längerfristigen Aufenthalt wird
-eine Gebühr nach der GebV-AIG44 erhoben.
-Art. 26
+<sup>1</sup>
 
-Fingerabdrücke
+Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission zu den Verordnungen (EU) 2019/817[^73] und (EU) 2019/818[^74], sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG[^75] darstellen und sofern die Durchführungsrechtsakte gestützt auf die nachfolgend genannten Artikel und Absätze der Verordnungen (EU) 2019/817 und (EU) 2019/818 erlassen wurden und Folgendes regeln:
 
-1 Die Fingerabdrücke der Personen, die ein Visum für einen längerfristigen Aufent-
+- a. ein Formular, das der Information einer betroffenen Person bei Vorliegen einer roten Verknüpfung zwischen zwei oder mehreren Schengen/Dublin-Informationssystemen dient (Art. 32 Abs. 5 der Verordnungen [EU] 2019/<br> 817 und [EU] 2019/818);
+- b. ein Formular, das der Information einer betroffenen Person bei Vorliegen einer weissen Verknüpfung zwischen zwei oder mehreren Schengen/Dublin-Informationssystemen dient (Art. 33 Abs. 6 der Verordnungen [EU] 2019/<br> 817 und [EU] 2019/818).
 
-halt beantragen, werden nicht abgenommen.
-2 In Abweichung von Absatz 1 können die Fingerabdrücke abgenommen werden,
+<sup>2</sup>
 
-um die Identität der Gesuchstellerin oder des Gesuchstellers nach Artikel 102 Absatz 1 AIG festzustellen.
-3 In den Fällen nach Artikel 4 Absatz 2 werden in jedem Fall die Fingerabdrücke
-erfasst.
+Es ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von delegierten Rechtsakten der Europäischen Kommission zu den Verordnungen (EU) 2019/817 und (EU) 2019/818, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG darstellen und sofern die delegierten Rechtsakte gestützt auf die nachfolgend genannten Artikel und Absätze der Verordnungen (EU) 2019/817 und (EU) 2019/818 erlassen wurden und Folgendes regeln:
 
-Art. 27
+- a. das Verfahren für die Bestimmung der Fälle, in denen Identitätsdaten als identisch oder ähnlich angesehen werden können (Art. 28 Abs. 5 der Verordnungen [EU] 2019/817 und [EU] 2019/818);
+- b. die Details zum Web-Portal zur Ausübung der Rechte auf Auskunft über Personendaten, deren Berichtigung, Löschung oder Einschränkung der Bearbeitung (Art. 49 Abs. 6 der Verordnungen [EU] 2019/817 und [EU] 2019/818).
 
-Gültigkeitsdauer der Visa für einen längerfristigen Aufenthalt
+###### Art. 34d[^76] Abschluss völkerrechtlicher Verträge im Zusammenhang mit <br>der einheitlichen Gestaltung von Visa und Ausländerausweisen <br>für Drittstaatsangehörige
 
-1 Die Gültigkeitsdauer der Visa für einen längerfristigen Aufenthalt beträgt maximal
+<sup>1</sup> Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission zur Verordnung (EG) Nr. 1683/95[^77], sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG[^78] darstellen und sofern die Durchführungsrechtsakte gestützt auf Artikel 2 der Verordnung (EG) Nr. 1683/95 erlassen wurden und technische Spezifikationen für die einheitliche Visagestaltung festlegen.
 
-90 Tage.
-2 In Abweichung von Absatz 1 und nach Artikel 18 Absatz 2 des Schengener Durch-
+<sup>2</sup>
 
-führungsübereinkommens45 kann Ausländerinnen und Ausländern, die innerhalb
-von zwölf Monaten insgesamt längstens vier Monate in der Schweiz erwerbstätig
-sind (Art. 19 Abs. 4 Bst. a der Verordnung vom 24. Oktober 200746 über Zulassung,
-Aufenthalt und Erwerbstätigkeit), ein Visum für einen längerfristigen Aufenthalt mit
-einer Gültigkeitsdauer von 120 Tagen erteilt werden.
+Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von Durchführungsrechtsakten der Europäischen Kommission zur Verordnung (EG) Nr. 1030/2002[^79], sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* RVOG darstellen und sofern die Durchführungsrechtsakte gestützt auf die nachfolgend genannten Artikel der Verordnung (EG) Nr. 1030/2002 erlassen wurden und Folgendes regeln:
 
-5. Abschnitt: Verfahren an der Grenze
-Art. 28
+- a. technische Spezifikationen für die einheitliche Gestaltung des Ausländerausweises für Drittstaatsangehörige (Art. 2 und 3);
+- b. technische Spezifikationen für die Erfassung der biometrischen Daten (Art. 4*b*).
 
-Überschreiten der Grenze
+###### Art. 35 Staatssekretariat für Migration
 
-Die Regelung der Ein- und der Ausreise richtet sich nach dem Schengener Grenzkodex47. Vorbehalten bleiben die zollrechtlichen Vorschriften nach dem Zollgesetz
-vom 18. März 200548 und die entsprechenden Ausführungsbestimmungen.
-Art. 29
+<sup>1</sup> Das SEM ist zuständig für die Bewilligung oder Verweigerung der Einreise in die Schweiz. Vorbehalten bleiben die Zuständigkeiten des EDA nach Artikel 38 und der kantonalen Migrationsbehörden nach Artikel 39.
 
-Schengener Aussengrenzen
+<sup>2</sup> Es ist zuständig für die Bewilligung der Einreise in die Schweiz von Personen nach Artikel 4 Absatz 2.
 
-1 Das SEM legt im Einvernehmen mit der Eidgenössischen Zollverwaltung und den
+<sup>3</sup>
 
-für die Personenkontrollen zuständigen Behörden des Bundes und der Kantone sowie
-dem Bundesamt für Zivilluftfahrt die Schengener Aussengrenzen der Schweiz fest.
-44
-45
+Es ist für alle weiteren Aufgaben zuständig, die keiner anderen Bundesbehörde zugewiesen werden, namentlich:
 
-46
-47
-48
+- a. Erlassen von Weisungen zu Visa und Grenzkontrolle, soweit diese nicht unter die europäischen Rechtsvorschriften fallen;
+- b. Erlassen von Weisungen zum Entzug von Reisedokumenten, Identitätsausweisen und anderen Nachweisen, die falsch oder gefälscht sind oder für die konkrete Hinweise für eine missbräuchliche Verwendung bestehen;
+- c. Erstellen von Lagebildern über die illegale Migration für die Umsetzung der Visumpraxis, der Grenzkontrollen an den Schengener Aussengrenzen und der nationalen Ersatzmassnahmen an den Binnengrenzen; dabei arbeitet das SEM mit interessierten in- und ausländischen Behörden und Organisationen zusammen;
+- d. Mitwirkung bei der Aus- und Weiterbildung der mit dem Vollzug dieser Verordnung beauftragten Behörden;
+- e. Berichterstattung über erteilte und verweigerte Visa und Erstellen der Visumstatistik;
+- f. Entwicklung der schweizerischen Strategie für eine integrierte Grenzverwaltung zusammen mit den betroffenen Behörden des Bundes und der Kantone.
 
-14
+###### Art. 36 Auslandvertretungen
 
-SR 142.209
-Übereinkommen vom 14. Juni 1985 zur Durchführung des Übereinkommens von Schengen zwischen den Regierungen der Staaten der Benelux-Wirtschaftsunion, der Bundesrepublik Deutschland und der Französischen Republik betreffend den schrittweisen Abbau
-der Kontrollen an den gemeinsamen Grenzen; ABl. L 239 vom 22.9.2000, S. 19.
-SR 142.201
-Siehe Fussnote zu Art. 3 Abs. 1.
-SR 631.0
+Die Auslandvertretungen sind zuständig für die Erteilung, Verweigerung, Annullierung und Aufhebung von Visa für kurzfristige oder längerfristige Aufenthalte oder Visa für den Flughafentransit im Namen der zuständigen Behörden, das heisst des SEM, des EDA und der Kantone.
 
-Einreise und Visumerteilung. V
+###### Art. 37 Für die Kontrolle der Einreisevoraussetzungen an den Aussengrenzen und der Voraussetzungen für den Flughafentransit zuständige Behörden
 
-142.204
+Die für die Kontrolle der Einreisevoraussetzungen an den Aussengrenzen und der Voraussetzungen für den Flughafentransit zuständigen Behörden sind zuständig für die Erteilung, Verweigerung, Annullierung und Aufhebung von Visa für kurzfristige oder längerfristige Aufenthalte oder Visa für den Flughafentransit im Namen der zuständigen Behörden, das heisst des SEM, des EDA und der Kantone.
 
-2 Die Regelung der Personenkontrollen an den Schengener Aussengrenzen bei der
+###### Art. 38 Eidgenössisches Departement für auswärtige Angelegenheiten
 
-Ein- und Ausreise auf dem Land- und Luftweg richtet sich nach Artikel 8 und Anhang VI Ziffern 1 und 2 des Schengener Grenzkodex49.
-3 Für Einreisen an Flugplätzen, die nicht zu den Schengener Aussengrenzen gehö-
+<sup>1</sup>
 
-ren, wird eine vorgängige Bewilligung der für die Personenkontrollen am Landeort
-zuständigen Behörde benötigt.
-Art. 30
+Das EDA ist zuständig für die Bewilligung oder Verweigerung der Einreise in die Schweiz von:
 
-Wiedereinführung von Grenzkontrollen an den Binnengrenzen
+- a. Personen, die aufgrund ihrer politischen Stellung die internationalen Beziehungen der Schweiz berühren;
+- b. Inhaberinnen und Inhabern eines Diplomaten-, Dienst- oder Sonderpasses, die in die Schweiz einreisen oder durch die Schweiz durchreisen;
+- c. Personen, die aufgrund des Völkerrechts oder aufgrund von Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 2007[^80] Vorrechte, Immunitäten und Erleichterungen geniessen.
 
-1 Sind die nach Artikel 25 Absatz 1 des Schengener Grenzkodex50 vorgesehenen
+<sup>2</sup> Es ist zuständig für die Verlängerung von Visa für kurzfristige Aufenthalte und für den Flughafentransit, die nach Absatz 1 erteilt werden. Diese Kompetenz kann an die Kantone übertragen werden.
 
-Voraussetzungen erfüllt, so entscheidet der Bundesrat über die Wiedereinführung
-der Grenzkontrollen an den Binnengrenzen.
-2 In dringenden Fällen ordnet das EJPD die sofort notwendigen Massnahmen zur
-Wiedereinführung von Grenzkontrollen an. Es unterrichtet den Bundesrat umgehend
-darüber.
-3 Die Grenzkontrollen an den Binnengrenzen werden vom Grenzwachtkorps (GWK)
+<sup>3</sup> Das EDA erlässt Weisungen zu den Visa in seinem Zuständigkeitsbereich.
 
-im Einvernehmen mit den Grenzkantonen durchgeführt.
-Art. 31
+###### Art. 39 Kantonale Migrationsbehörden
 
-Zuständigkeit für die Personenkontrollen
+<sup>1</sup> Die kantonalen Migrationsbehörden sind zuständig für die Visumerteilung, wenn der Aufenthalt durch den Kanton zu bewilligen ist.
 
-1 Das EJPD regelt die Durchführung der Personenkontrollen an den Aussen- und den
+<sup>2</sup>
 
-Binnengrenzen.
-2 Die Kantone und das GWK erledigen die Personenkontrollen an der Grenze. Das
+Sie sind zuständig für:
 
-GWK übt diese Tätigkeit sowohl im Rahmen seiner ordentlichen Aufgaben als auch
-gemäss den Vereinbarungen zwischen dem Eidgenössischen Finanzdepartement und
-den Kantonen aus (Art. 9 Abs. 2 AIG und Art. 97 des Zollgesetzes vom 18. März
-200551).
-3 ...52
-4 Die Kantone können das GWK ermächtigen, die Wegweisungsverfügung nach
+- a. die Erteilung von Visa für kurzfristige Aufenthalte nach einem längerfristigen Aufenthalt in der Schweiz; und
+- b. für die Verlängerung von Visa für kurzfristige Aufenthalte im Namen des SEM und des EDA.
 
-Artikel 64 Absatz 1 Buchstaben a und b AIG erlassen und zu eröffnen.
+###### Art. 40 Aufsicht
 
-6. Abschnitt:
-Sorgfalts- und Betreuungspflicht der Luftverkehrsunternehmen
-Art. 32
+<sup>1</sup> Das EDA und das EJPD beaufsichtigen den Vollzug der Visumbestimmungen.
 
-Umfang der Sorgfaltspflicht
+<sup>2</sup> Das EJPD beaufsichtigt den Vollzug der übrigen Einreisebestimmungen.
 
-1 Als zumutbare Vorkehren für Luftverkehrsunternehmen nach Artikel 92 Absatz 1
+# 8. Abschnitt: Zusammenarbeit der Behörden
 
-AIG gelten die folgenden Massnahmen:
-a.
-49
-50
-51
-52
+###### Art. 41 Konsultation und Unterrichtung im Visumverfahren
 
-sorgfältige Auswahl, Instruktion und Überwachung des Personals;
-Siehe Fussnote zu Art. 3 Abs. 1.
-Siehe Fussnote zu Art. 3 Abs. 1.
-SR 631.0
-Aufgehoben durch Ziff. I der V vom 1. Mai 2019, mit Wirkung seit 1. Juni 2019
-(AS 2019 1435).
+<sup>1</sup>
 
-15
+Das EDA und das SEM unterbreiten Gesuche von Personen, welche die öffentliche Sicherheit und Ordnung oder die internationalen Beziehungen der Schweiz gefährden könnten, folgenden Behörden zur Stellungnahme:
 
-142.204
-b.
+- a. dem Bundesamt für Polizei;
+- b. dem Staatssekretariat für Wirtschaft;
+- c. der Eidgenössischen Finanzverwaltung;
+- d. den kantonalen Migrationsbehörden;
+- e. dem Nachrichtendienst des Bundes.
 
-Migration
+<sup>2</sup> Verlangt ein Schengen-Staat eine Konsultation (Art. 22 des Visakodex[^81]), so leitet die zuständige Auslandvertretung das Visumgesuch an das SEM weiter. Dieses übermittelt es an die zuständige ausländische Behörde. Das Verfahren richtet sich nach Artikel 22 des Visakodex.
 
-zweckmässige Organisation des Check-in und der Einsteigekontrolle und
-Bereitstellung der erforderlichen technischen Ausstattung.
+<sup>3</sup> Das SEM unterrichtet in den nach den Artikeln 31 und 34 des Visakodex vorgesehenen Fällen die anderen Schengen-Staaten.
 
-2 Mit den Massnahmen nach Absatz 1 ist sicherzustellen, dass:
+###### Art. 42 Stellvertretung im Visumverfahren
 
-a.
+<sup>1</sup> Für die Regelung der Stellvertretung im Visumverfahren zwischen den Auslandvertretungen der Schengen-Staaten gelten die Artikel 5 Absatz 4 und 8 des Visakodex[^82]. Vorbehalten bleiben besondere bilaterale Abkommen.
 
-vor der Abreise kontrolliert wird, ob die für die Einreise in den SchengenRaum oder für den Flughafentransit erforderlichen Reisedokumente, Visa
-und Aufenthaltstitel gültig und anerkannt sind;
+<sup>2</sup> Das EDA kann im Einvernehmen mit dem EJPD mit den Schengen-Staaten Verträge über die gegenseitige Stellvertretung im Visumverfahren abschliessen. Es berücksichtigt dabei die völkerrechtlichen Verpflichtungen sowie die Gesamtheit der Beziehungen der Schweiz zu den betroffenen Staaten.
 
-b.
+###### Art. 43 Konsularische Zusammenarbeit vor Ort
 
-Fälschungen oder Verfälschungen von Reisedokumenten, Visa oder Aufenthaltstiteln, die für geschulte Personen mit durchschnittlichem Sehvermögen
-von blossem Auge erkennbar sind, erkannt werden;
+Für die Zusammenarbeit im Visumverfahren zwischen den Auslandvertretungen der Schengen-Staaten gilt Artikel 48 des Visakodex[^83].
 
-c.
+###### Art. 44 Innerstaatliche Zusammenarbeit der Behörden
 
-erkannt wird, wenn ein Reisedokument, Visum oder Aufenthaltstitel offensichtlich nicht der zu befördernden Person zusteht;
+Die für den Vollzug der Einreisebestimmungen zuständigen Behörden des Bundes und der Kantone arbeiten eng zusammen.
 
-d.
+# 9. Abschnitt: Automatisierte Grenzkontrolle an den Schengener Aussengrenzen am Flughafen
 
-sich die zulässigen Aufenthaltstage oder Einreisen aufgrund der Stempelungen des Reisedokuments ermitteln lassen.
+###### Art. 45 Automatisierte Grenzkontrolle
 
-3 Das SEM kann von den Luftverkehrsunternehmen zusätzliche Massnahmen ver-
+<sup>1</sup> Die für die Grenzkontrollen zuständigen Behörden können an den Schengener Aussengrenzen am Flughafen eine automatisierte Grenzkontrolle durchführen, um die Personenkontrollen zu vereinfachen.
 
-langen, wenn:
-a.
+<sup>2</sup>
 
-bei bestimmten Verkehrsverbindungen ein erhebliches Migrationsrisiko besteht; oder
+Bei der automatisierten Grenzkontrolle werden:
 
-b.
+- a. bei der Ein- oder Ausreise die biometrischen Daten, die in der Teilnehmerkarte oder dem biometrischen Pass gespeichert sind, mit den entsprechenden biometrischen Merkmalen der reisenden Person abgeglichen; und
+- b. die Personendaten im automatisierten Fahndungssystem (RIPOL) nach Artikel 1 der RIPOL-Verordnung vom 26. Oktober 2016[^84] und im SIS nach der N-SIS-Verordnung vom 8. März 2013[^85] überprüft.
 
-die Anzahl der Personen stark ansteigt, die nicht über die für die Einreise in
-den Schengen-Raum oder für den Flughafentransit erforderlichen Reisedokumente, Visa und Aufenthaltstitel verfügen.
+<sup>3</sup> Ist eine Person im RIPOL oder im SIS ausgeschrieben, so ist die Ein- oder Ausreise durch die automatisierte Grenzkontrolle nicht möglich. Treffer im RIPOL oder SIS sind den für die Grenzkontrollen zuständigen Behörden mit geeigneten technischen Massnahmen anzuzeigen.
 
-4 Als zusätzliche Massnahme gilt insbesondere das Erstellen von Kopien von Reise-
+###### Art. 46 Teilnahme an der automatisierten Grenzkontrolle
 
-dokumenten, Visa oder Aufenthaltstiteln vor dem Abflug.
-Art. 33
+<sup>1</sup>
 
-Modalitäten der Zusammenarbeit
+An der automatisierten Grenzkontrolle können ausschliesslich Personen teilnehmen, die:
 
-1 Die Modalitäten der Zusammenarbeit nach Artikel 94 Absatz 1 AIG umfassen
+- a. die Schweizer Staatsangehörigkeit haben oder sich auf das Freizügigkeitsabkommen[^86] berufen können;
+- b. volljährig sind;
+- c. einen gültigen Reisepass besitzen, der nicht im RIPOL oder im SIS ausgeschrieben ist; und
+- d. nicht im RIPOL oder im SIS ausgeschrieben oder von einer Fernhaltemassnahme oder von einer Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs[^87] oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^88] betroffen sind.
 
-namentlich:
-a.
+<sup>2</sup> Wer an der automatisierten Grenzkontrolle teilnehmen will, muss sich im Informationssystem nach Artikel 48 registrieren lassen; davon ausgenommen sind Inhaberinnen und Inhaber eines biometrischen Passes.
 
-die Mitwirkung des SEM bei der beruflichen Aus- und Weiterbildung auf
-dem Gebiet der einschlägigen Rechtsvorschriften sowie der Methoden zur
-Verhinderung der Einreise von Personen, die nicht über die erforderlichen
-Reisedokumente, Visa und Aufenthaltstitel verfügen;
+<sup>3</sup> Die für die Grenzkontrollen zuständigen Behörden informieren die Personen, die an der automatisierten Grenzkontrolle teilnehmen wollen, über die Details der Teilnahme.
 
-b.
+###### Art. 47 Teilnehmerkarte
 
-die Beratung durch das SEM im Hinblick auf die Prävention und die Erkennung von Ausweis- und Visumfälschungen;
+<sup>1</sup> Wer im Informationssystem nach Artikel 48 registriert ist, erhält eine Teilnehmerkarte für die automatisierte Grenzkontrolle.
 
-c.
+<sup>2</sup>
 
-die Durchführung des Rückweisungsverfahrens und die Umsetzung der Betreuungs- und Rückbeförderungspflicht der Luftverkehrsunternehmen bei
-Passagieren, denen die Ein- oder Durchreise verweigert wurde;
+Zur Ausstellung der Teilnehmerkarte für die automatisierte Grenzkontrolle können die für die Grenzkontrolle zuständigen Behörden folgende biometrischen Daten erheben:
 
-d.
+- a. Fingerabdrücke;
+- b. Gesichtsbilder.
 
-die Zusammenarbeit der Luftverkehrsunternehmen mit den Behörden betreffend die Ausschaffung von Personen in ihren Heimat- oder Herkunftsstaat
-oder in einen Drittstaat.
+<sup>3</sup> Sobald die Daten auf der Teilnehmerkarte registriert sind, werden keine biometrischen Daten mehr aufbewahrt.
 
-2 Wurden kostendeckende Pauschalen nach Artikel 94 Absatz 2 Buchstabe b AIG
-vereinbart, so übernimmt das SEM die Lebenshaltungs- und Betreuungskosten der
-Passagiere nach Artikel 93 AIG.
+<sup>4</sup> Der Inhalt des Datenchips der Teilnehmerkarte ist durch geeignete Massnahmen zu schützen.
 
-16
+###### Art. 48 Informationssystem
 
-Einreise und Visumerteilung. V
+<sup>1</sup> Die für die Grenzkontrollen zuständigen Behörden betreiben ein Informationssystem zur Bearbeitung von Daten der Personen, die sich für die automatisierte Grenzkontrolle registrieren lassen.
 
-142.204
+<sup>2</sup>
 
-7. Abschnitt: Zuständige Behörden
-Art. 34
+Im Informationssystem können die folgenden Daten bearbeitet werden:
 
-Abschluss völkerrechtlicher Verträge im Zusammenhang
-mit dem Einreise- und Ausreisesystem und dem Fonds für
-die innere Sicherheit53
+- a. Name;
+- b. Allianzname;
+- c. Vorname;
+- d. Geschlecht;
+- e. Geburtsdatum und Geburtsort;
+- f. Staatsangehörigkeit;
+- g. Zivilstand;
+- h. Adresse;
+- i. Art, Nummer und Ablaufdatum des Reisepasses;
+- j. Registrierungs- und Erfassungsdatum;
+- k. Berechtigung zur Teilnahme an der automatisierten Grenzkontrolle.
 
-1 Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur
-Übernahme von Durchführungsrechtsakten, welche die Europäische Kommission
-zur Entwicklung und technischen Umsetzung des Einreise- und Ausreisesystems
-gestützt auf Artikel 36 der Verordnung (EU) 2017/222654 erlassen hat, sofern sie
-völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7a des
-Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199755 (RVOG)
-darstellen.
-2 Es ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernah-
+<sup>3</sup> Im Informationssystem werden zudem Journale geführt über die bei der Registrierung erfolgte Überprüfung der Teilnahmevoraussetzungen.
 
-me von Durchführungsrechtsakten der Europäischen Kommission, welche die Verfahren für die Berichterstattung über die Betriebskostenunterstützung im Rahmen
-der nationalen Programme der Schengen-Staaten betreffen und gestützt auf die
-Artikel 10 Absatz 6 und 11 Absatz 6 der Verordnung (EU) Nr. 515/201456 erlassen
-wurden, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne
-von Artikel 7a RVOG darstellen.
-2bis Es ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernahme von delegierten Rechtsakten der Europäischen Kommission, welche die
-Einführung eines Programms für die Entwicklung von IT-Systemen zur Unterstützung der Steuerung von Migrationsströmen über die Aussengrenzen betreffen und
-gestützt auf Artikel 5 Absatz 5 Buchstaben b und Artikel 15 und 17 der Verordnung
-(EU) Nr. 515/2014 erlassen wurden, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7a RVOG darstellen.57
-3 Es ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernah-
+<sup>4</sup> Die Personen, die sich für die automatisierte Grenzkontrolle registrieren, müssen ihre schriftliche Einwilligung zur Bearbeitung der Personendaten geben. Sie sind vor der Registrierung über den Inhaber des Informationssystems, den Zweck der Datenbearbeitung und die Kategorien der Datenempfänger zu informieren.
 
-me von delegierten und Durchführungsrechtsakten der Europäischen Kommission
-zur Verordnung (EU) Nr. 514/201458, sofern sie völkerrechtliche Verträge von
-beschränkter Tragweite im Sinne von Artikel 7a RVOG darstellen und:59
-53
-54
+###### Art. 49 Datenbekanntgabe
 
-55
-56
-57
-58
-59
+<sup>1</sup> Die im Informationssystem erfassten Daten einer Person, die oder deren Reisepass im RIPOL oder im SIS ausgeschrieben ist, dürfen der ausschreibenden Behörde bekannt gegeben werden.
 
-Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 1. April 2019
-(AS 2019 907).
-Verordnung (EU) 2017/2226 des Europäischen Parlaments und des Rates vom 30. November 2017 über ein Einreise-/Ausreisesystem (EES) zur Erfassung der Ein- und Ausreisedaten sowie der Einreiseverweigerungsdaten von Drittstaatsangehörigen an den Aussengrenzen der Mitgliedstaaten und zur Festlegung der Bedingungen für den Zugang zum
-EES zu Gefahrenabwehr- und Strafverfolgungszwecken und zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen sowie der Verordnungen (EG) Nr. 767/2008 und (EU) Nr. 1077/2011, Fassung gemäss ABl. L 327 vom
-9.12.2017, S. 20.
-SR 172.010
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. b.
-Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit 1. Febr. 2019
-(AS 2019 153).
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. a.
-Fassung gemäss Ziff. I der V vom 19. Dez. 2018, in Kraft seit 1. Febr. 2019
-(AS 2019 153).
+<sup>2</sup> Die für die Grenzkontrollen zuständigen Behörden können den Flughafenbetreiber oder eine von diesem beauftragte Drittperson informieren, welche Personen im Informationssystem nach Artikel 48 registriert sind.
 
-17
+###### Art. 50 Verantwortlichkeit und Löschung der Daten
 
-142.204
+<sup>1</sup> Die für die Grenzkontrollen zuständigen Behörden sind für das Informationssystem sowie für die Bearbeitung der Personendaten verantwortlich.
 
-Migration
+<sup>2</sup>
 
-a.
+Die im Informationssystem erfassten Daten einer Person werden unverzüglich gelöscht, wenn:
 
-die Meldungen der finanziellen Unregelmässigkeiten betreffen und gestützt
-auf Artikel 5 Absatz 6 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+- a. die Person auf die weitere Teilnahme an der automatisierten Grenzkontrolle verzichtet;
+- b. bekannt wird, dass die Teilnahmevoraussetzungen nach Artikel 46 Absatz 1 nicht mehr erfüllt sind.
 
-b.
+<sup>3</sup> Unrichtige Daten sind von Amtes wegen zu berichtigen.
 
-das Arbeitsprogramm und die Soforthilfe betreffen und gestützt auf Artikel 6
-Absatz 2 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+###### Art. 51 Rechte der Betroffenen
 
-c.
+<sup>1</sup> Wird das Informationssystem von einer kantonalen Behörde betrieben, so richten sich die Rechte der Betroffenen, namentlich das Auskunftsrecht und das Recht, Daten berichtigen oder löschen zu lassen, nach dem für den Flughafen geltenden kantonalen Datenschutzgesetz.
 
-das Muster, nach dem die nationalen Programme erstellt werden, betreffen
-und gestützt auf Artikel 14 Absatz 4 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+<sup>2</sup> Gewährleisten die kantonalen Datenschutzvorschriften keinen angemessenen Schutz, so findet das Bundesgesetz vom 19. Juni 1992[^89] über den Datenschutz (DSG) Anwendung.
 
-d.
+<sup>3</sup> Will eine betroffene Person Rechte geltend machen, so muss sie sich über ihre Identität ausweisen und ein schriftliches Gesuch bei der für die Grenzkontrollen zuständigen Behörde einreichen.
 
-die Bedingungen und Modalitäten des elektronischen Datenaustauschsystems betreffen und gestützt auf Artikel 24 Absatz 5 der Verordnung (EU)
-Nr. 514/2014 erlassen wurden;
+###### Art. 52 Datensicherheit
 
-dbis.60 die Mindestvoraussetzungen für die Benennung der zuständigen Behörden
-in Bezug auf deren internes Umfeld, Kontrolltätigkeiten, Information,
-Kommunikation und Monitoring sowie Verfahrensregeln für die Erteilung
-und die Aufhebung der Benennung betreffen und gestützt auf Artikel 26 Absatz 4 Buchstabe a der Verordnung (EU) Nr. 514/2014 erlassen wurden;
-dter.61 die Regeln für die Überwachung und das Verfahren für die Überprüfung
-der Benennung der zuständigen Behörden betreffen und gestützt auf Artikel 26 Absatz 4 Buchstabe b der Verordnung (EU) Nr. 514/2014 erlassen
-wurden;
-dquater.62 die Pflichten der zuständigen Behörden im Rahmen der öffentlichen
-Massnahmen sowie den Inhalt ihrer Verwaltungs- und Kontrollaufgaben betreffen und gestützt auf Artikel 26 Absatz 4 Buchstabe c der Verordnung
-(EU) Nr. 514/2014 erlassen wurden;
+<sup>1</sup> Wird das Informationssystem von einer kantonalen Behörde betrieben, so richtet sich die Datensicherheit nach dem für den Flughafen geltenden kantonalen Datenschutzgesetz.
 
-60
-61
-62
+<sup>2</sup> Gewährleisten die kantonalen Datenschutzvorschriften keinen angemessenen Schutz, so richtet sich die Datensicherheit nach der Verordnung vom 14. Juni 1993[^90] zum Bundesgesetz über den Datenschutz und nach der Cyberrisikenverordnung vom 27. Mai 2020[^91].[^92]
 
-18
+<sup>3</sup> Die zuständigen Behörden treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
 
-e.
+###### Art. 53 Statistik und Auswertung
 
-die Verfahren und Vorschriften zwecks Vereinheitlichung der Kontrollen
-durch die zuständige Behörden betreffen und gestützt auf Artikel 27 Absatz 5 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+<sup>1</sup> Wird das Informationssystem von einer kantonalen Behörde betrieben, so richtet sich die Bearbeitung der im Informationssystem enthaltenen Daten nach dem für den Flughafen geltenden kantonalen Datenschutzgesetz.
 
-f.
+<sup>2</sup> Gewährleisten die kantonalen Datenschutzvorschriften keinen angemessenen Schutz, so findet das DSG[^93] Anwendung.
 
-die Muster für den Antrag auf Zahlung des Jahressaldos betreffen und gestützt auf Artikel 44 Absatz 3 der Verordnung (EU) Nr. 514/2014 erlassen
-wurden;
+<sup>3</sup> Die Daten müssen so bearbeitet werden, dass jegliche Zuordnung zu den betroffenen Personen ausgeschlossen ist.
 
-g.
+# 10. Abschnitt : Überwachung der Ankunft am Flughafen
 
-die Modalitäten für das jährliche Rechnungsabschlussverfahren betreffen
-und gestützt auf Artikel 45 Absatz 2 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+###### Art. 54 Gesichtserkennungssystem
 
-h.
+Die für die Grenzkontrollen zuständigen Behörden können als technisches Erkennungsverfahren nach Artikel 103 Absatz 1 AIG ein Gesichtserkennungssystem betreiben. Es beruht auf einem biometrischen Verfahren zur Vermessung der Gesichter ankommender Personen am Flughafen.
 
-die Modalitäten für die Vornahme des Konformitätsabschlusses betreffen
-und gestützt auf Artikel 47 Absatz 6 der Verordnung (EU) Nr. 514/2014 erlassen wurden;
+###### Art. 55 Inhalt des Gesichtserkennungssystems
 
-Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit 1. Febr. 2019
-(AS 2019 153).
-Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit 1. Febr. 2019
-(AS 2019 153).
-Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit 1. Febr. 2019
-(AS 2019 153).
+<sup>1</sup>
 
-Einreise und Visumerteilung. V
+Im Gesichtserkennungssystem werden folgende Daten erfasst und gespeichert:
 
-142.204
+- a. eine Einzelbildaufnahme des Gesichts (Erstbild);
+- b. Name, Vornamen und Aliasnamen der betroffenen Person;
+- c. Geburtsdatum;
+- d. Geschlecht;
+- e. Staatsangehörigkeit;
+- f. Abflugort;
+- g. Bildaufnahmen der Reisedokumente, von anderen persönlichen Ausweisen und von Flugdokumenten;
+- h. Ort, Datum und Zeit der Erfassung.
 
-i.
+<sup>2</sup> Das Gesichtserkennungssystem vermisst die Einzelbildaufnahme des Gesichts und speichert die daraus gewonnenen biometrischen Daten.
 
-die technischen Anforderungen für Informations- und Bekanntmachungsmassnahmen betreffen und gestützt auf Artikel 53 Absatz 5 der Verordnung
-(EU) Nr. 514/2014 erlassen wurden;
+<sup>3</sup> Die Daten nach Absatz 1 Buchstaben a–f werden aus den Reisedokumenten und den Flugdokumenten übernommen. Für Daten, die sich nicht aus diesen Dokumenten entnehmen lassen, wird auf die mündlichen Angaben der betroffenen Person abgestellt.
 
-j.
+###### Art. 56 Voraussetzungen für die Datenerfassung
 
-die Muster für die jährlichen Durchführungsberichte und den Schlussbericht
-betreffen und gestützt auf Artikel 54 Absatz 8 der Verordnung (EU)
-Nr. 514/2014 erlassen wurden.
+Das Gesichtserkennungssystem darf eingesetzt werden bei einer Person, die auf dem Luftweg in die Schweiz einreist und bei der ein Verdacht auf illegale Migration oder auf eine konkrete Gefährdung der inneren oder äusseren Sicherheit der Schweiz besteht.
 
-Art. 34a63
+###### Art. 57 Voraussetzungen für die Datenabfrage
 
-Abschluss völkerrechtlicher Verträge im Zusammenhang mit dem
-Europäischen Reiseinformations- und -genehmigungssystem
+Die im Gesichtserkennungssystem gespeicherten Daten dürfen abgefragt werden zur Feststellung der Identität oder der Herkunft einer Person, die:
 
-1 Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur
-Übernahme von Durchführungsrechtsakten der Europäischen Kommission zur
-Verordnung (EU) 2018/124064, sofern die Durchführungsrechtsakte gestützt auf die
-nachfolgend genannten Artikel und Absätze der Verordnung (EU) 2018/1240 erlassen wurden und sofern sie völkerrechtliche Verträge von beschränkter Tragweite im
-Sinne von Artikel 7a RVOG65 darstellen und Folgendes regeln:
+- a. in den Transitzonen des Flughafens polizeilich kontrolliert wird, dort ein Asylgesuch stellt oder die Passkontrolle passieren will; und
+- b. dabei keine gültigen oder keine ihr zustehenden Reisedokumente oder keine Flugdokumente vorweist.
 
-63
-64
+###### Art. 58 Vorgehen bei der Datenabfrage
 
-65
+<sup>1</sup> Sind die Voraussetzungen nach den Artikeln 56 und 57 erfüllt, so wird eine Einzelbildaufnahme des Gesichts der betreffenden Person erstellt. Das Gesichtserkennungssystem vermisst die Einzelbildaufnahme und vergleicht die daraus gewonnenen Daten mit den im Gesichtserkennungssystem gespeicherten biometrischen Daten.
 
-a.
+<sup>2</sup> Stimmen die biometrischen Daten überein, so zeigt das Gesichtserkennungssystem die Daten nach Artikel 55 Absatz 1 an.
 
-ein Formular, das die Meldung von Missbrauch seitens gewerblicher Mittlerorganisationen ermöglicht (Art. 15 Abs. 5);
+###### Art. 59 Datenbekanntgabe
 
-b.
+Die Daten nach Artikel 55 Absatz 1 können im Einzelfall folgenden Amtsstellen weitergegeben werden, sofern diese sie für ein Asyl- oder Wegweisungsverfahren benötigen:
 
-den Betrieb der öffentlichen Website und die Anwendung für Mobilgeräte
-sowie die entsprechenden Bestimmungen in Bezug auf Datenschutz und Datensicherheit (Art. 16 Abs. 10);
+- a. SEM;
+- b. kantonale Migrationsbehörden;
+- c. Auslandvertretungen.
 
-c.
+###### Art. 60 Löschung der Daten
 
-die Anforderungen an das Format der Personendaten, die in das Gesuchsformular aufzunehmen sind, sowie die Parameter und die Überprüfungen,
-die durchzuführen sind, um die Vollständigkeit des Gesuchs und die Kohärenz dieser Daten sicherzustellen (Art. 17 Abs. 9);
+<sup>1</sup> Die im Gesichtserkennungssystem gespeicherten Daten müssen innerhalb von 30 Tagen gelöscht werden.
 
-d.
+<sup>2</sup> Werden die gespeicherten Daten für ein hängiges straf-, asyl- oder ausländerrechtliches Verfahren benötigt, so werden sie gelöscht, sobald ein rechtskräftiger Entscheid vorliegt oder das Verfahren eingestellt wird.
 
-die Anforderungen an die Audio- und Videokommunikationsmittel sowie
-deren Einsatz (Art. 27 Abs. 5);
+<sup>3</sup> Die bei einer Datenabfrage für den Vergleich mit dem Erstbild erstellte Einzelbildaufnahme und die dazugehörenden biometrischen Daten müssen unmittelbar nach der Datenabfrage vernichtet werden.
 
-e.
+###### Art. 61 Verantwortlichkeit
 
-die Anforderungen im Bereich der Risiken (Art. 33 Abs. 3);
+Die für die Grenzkontrollen zuständigen Behörden sind verantwortlich für die Sicherheit des Gesichtserkennungssystems und die Rechtmässigkeit der Bearbeitung der Personendaten.
 
-f.
+###### Art. 62 Rechte der Betroffenen, Datensicherheit, Statistik und Auswertung
 
-die technischen Spezifikationen der Überwachungsliste des Europäischen
-Reiseinformations- und -genehmigungssystems (ETIAS) und das Bewertungsinstrument dieser Liste (Art. 35 Abs. 7);
+Die Rechte der Betroffenen, die Datensicherheit, die Statistik und die Auswertung richten sich sinngemäss nach den Artikeln 50 Absatz 3 und 51–53.
 
-g.
+# 11. Abschnitt : Dokumentenberaterinnen und -berater
 
-das Standardformular für die Verweigerung, Annullierung oder Aufhebung
-einer ETIAS-Reisegenehmigung (Art. 38 Abs. 3);
+###### Art. 63 Abkommen über den Einsatz von Dokumentenberaterinnen und ‑beratern
 
-h.
+<sup>1</sup> Das EJPD kann im Einvernehmen mit dem EDA, dem Eidgenössischen Finanzdepartement und den zuständigen Grenzkontrollbehörden mit ausländischen Staaten Abkommen über den Einsatz von Dokumentenberaterinnen und -beratern (Art. 100*a* Abs. 3 AIG) abschliessen.
 
-die Voraussetzungen für den Betrieb des Zugangs für Beförderungsunternehmen und die geltenden Datenschutz- und Sicherheitsvorschriften (Art. 45
-Abs. 2);
+<sup>2</sup> In den Abkommen nach Absatz 1 ist namentlich festzulegen, welchen Tätigkeiten die Dokumentenberaterinnen und -berater im Hoheitsgebiet des anderen Staates nachgehen dürfen, wie sie sich anmelden müssen und welchen Status sie innehaben.
 
-Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 1. April 2019
-(AS 2019 907).
-Verordnung (EU) 2018/1240 des Europäischen Parlaments und des Rates vom
-12. September 2018 über die Einrichtung eines Europäischen Reiseinformationsund -genehmigungssystems (ETIAS) und zur Änderung der Verordnungen (EU)
-Nr. 1077/2011, (EU) Nr. 515/2014, (EU) 2016/399, (EU) 2016/1624 und
-(EU) 2017/2226, Fassung gemäss ABl. L 236 vom 19.9.2018, S. 1.
-SR 172.010
-
-19
-
-142.204
-i.
-
-Migration
-
-das Authentifizierungssystem, das ausschliesslich den Beförderungsunternehmen vorbehalten ist (Art. 45 Abs. 3);
-
-j.
-
-die Einzelheiten des Ausweichverfahrens (Art. 46 Abs. 4);
-
-k.
-
-die Muster-Notfallpläne für den Fall, dass der Datenzugriff an den Schengen-Aussengrenzen technisch nicht möglich ist (Art. 48 Abs. 4);
-
-l.
-
-das Muster eines Sicherheitsplans sowie eines Notfallplans zur Aufrechterhaltung und Wiederherstellung des Betriebs (Art. 59 Abs. 4);
-
-m. die Massnahmen, die für die Entwicklung und die technische Implementierung des ETIAS-Zentralsystems, der einheitlichen nationalen Schnittstellen,
-der Kommunikationsinfrastruktur und des Zugangs für Beförderungsunternehmen notwendig sind (Art. 73 Abs. 3 Bst. b);
-n.
-
-den Mechanismus und das Verfahren für die Durchführung von Qualitätskontrollen in Bezug auf die Daten im ETIAS-Zentralsystem sowie die Voraussetzungen für die Einhaltung der Datenqualität (Art. 74 Abs. 5);
-
-o.
-
-die Merkblätter, die den Reisenden während des Übergangszeitraums abgegeben werden (Art. 83 Abs. 4);
-
-p.
-
-den Betrieb des Zentralregisters und die für das Zentralregister geltenden
-Datenschutz- und Sicherheitsvorschriften (Art. 84 Abs. 2);
-
-q.
-
-die Spezifikationen der technischen Lösung zur Generierung von Statistiken
-(Art. 92 Abs. 8).
-
-2 Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur
-Übernahme von delegierten Rechtsakten der Europäischen Kommission zur Verordnung (EU) 2018/1240, sofern die delegierten Rechtsakte gestützt auf die nachfolgend genannten Artikel und Absätze der Verordnung (EU) 2018/1240 erlassen
-wurden und sofern sie völkerrechtliche Verträge von beschränkter Tragweite im
-Sinne von Artikel 7a RVOG darstellen und Folgendes regeln:
-
-20
-
-a.
-
-die Anforderungen des Dienstes für sichere Konten, der es den Gesuchstellerinnen und Gesuchstellern ermöglicht, im Bedarfsfall zusätzliche Angaben
-oder Unterlagen zu übermitteln (Art. 6 Abs. 4);
-
-b.
-
-die Festlegung der Liste der Berufsgruppen (Art. 17 Abs. 3 und 5);
-
-c.
-
-den Inhalt und das Format der Fragen an die Gesuchstellerin oder den Gesuchsteller (Art. 17 Abs. 5);
-
-d.
-
-den Inhalt und das Format der zusätzlichen Fragen sowie die vorgegebene
-Liste von Antworten (Art. 17 Abs. 6);
-
-e.
-
-die Zahlungsmethoden und das Gebührenabwicklungsverfahren für die Reisegenehmigung und die Änderungen der Höhe dieser Gebühr (Art. 18 Abs.
-4);
-
-f.
-
-den Inhalt und das Format der vorgegebenen Liste von Optionen zur Übermittlung zusätzlicher Angaben oder Unterlagen an die nationale ETIASStelle (Art. 27 Abs. 3);
-
-Einreise und Visumerteilung. V
-
-142.204
-
-g.
-
-die Definition des Überprüfungsinstruments, das es den Gesuchstellerinnen
-und Gesuchstellern ermöglicht, den Status der Bearbeitung ihres Gesuchs
-sowie die Gültigkeitsdauer und den Status ihrer Reisegenehmigung zu überprüfen (Art. 31);
-
-h.
-
-die genauere Definition des Risikos für die Sicherheit, des Risikos der illegalen Einwanderung oder des hohen Epidemierisikos (Art. 33 Abs. 2);
-
-i.
-
-die Schutzvorkehrungen, die Konflikte mit Ausschreibungen in anderen Informationssystemen vermeiden sollen, und die Kennzeichnung der Reisegenehmigung (Art. 36 Abs. 4);
-
-j.
-
-die Art der zusätzlichen Angaben, die hinzugefügt werden können, sowie die
-zu verwendende Sprache und die zu verwendenden Formate und Kennzeichnungsgründe (Art. 39 Abs. 2);
-
-k.
-
-das Instrument, mit dessen Hilfe die Gesuchstellerinnen und Gesuchsteller
-ihre Einwilligung erteilen und widerrufen können (Art. 54 Abs. 2);
-
-l.
-
-die Verlängerung des Zeitraums für die fakultative Nutzung des ETIAS
-(Art. 83 Abs. 1);
-
-m. die Verlängerung der Schonfrist (Art. 83 Abs. 3);
-n.
-
-die genaue Definition der finanziellen Unterstützung für die SchengenStaaten zur Deckung ihrer Ausgaben für die Anpassung und Automatisierung der Grenzübertrittskontrollen zur Umsetzung des ETIAS (Art. 85
-Abs. 3).
-
-Art. 34b66
-
-Abschluss völkerrechtlicher Verträge im Zusammenhang
-mit dem Visakodex
-
-Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur
-Übernahme von Durchführungsrechtsakten der Europäischen Kommission zum
-Visakodex67, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im
-Sinne von Artikel 7a RVOG68 darstellen und sofern die Durchführungsrechtsakte
-gestützt auf die nachfolgend genannten Artikel und Absätze des Visakodex erlassen
-wurden und Folgendes regeln:
-
-66
-67
-68
-
-a.
-
-die Festlegung einer einheitlichen Liste von Belegen, die in den einzelnen
-Konsularbezirken zu verwenden ist (Art. 14 Abs. 5a);
-
-b.
-
-die in den einzelnen Konsularbezirken geltenden Bedingungen für die Erteilung von Visa für die mehrfache Einreise (Art. 24 Abs. 2d);
-
-c.
-
-das Ausfüllen der Visummarke (Art. 27 Abs. 1);
-
-d.
-
-das Anbringen der Visummarke (Art. 29 Abs. 1a);
-
-Eingefügt durch Ziff. I der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020
-(AS 2019 2633).
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
-SR 172.010
-
-21
-
-142.204
-
-Migration
-
-e.
-
-Weisungen zur Erteilung von Visa an den Schengener Aussengrenzen an
-Seeleute (Art. 36 Abs. 2a);
-
-f.
-
-Weisungen zur praktischen Anwendung des Visakodex (Art. 51).
-
-Art. 34c69
-
-Abschluss völkerrechtlicher Verträge im Zusammenhang
-mit der Interoperabilität zwischen den Schengen/DublinInformationssystemen
-
-1 Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur
-Übernahme von Durchführungsrechtsakten der Europäischen Kommission zu den
-Verordnungen (EU) 2019/81770 und (EU) 2019/81871, sofern sie völkerrechtliche
-Verträge von beschränkter Tragweite im Sinne von Artikel 7a RVOG72 darstellen
-und sofern die Durchführungsrechtsakte gestützt auf die nachfolgend genannten
-Artikel und Absätze der Verordnungen (EU) 2019/817 und (EU) 2019/818 erlassen
-wurden und Folgendes regeln:
-
-a.
-
-ein Formular, das der Information einer betroffenen Person bei Vorliegen
-einer roten Verknüpfung zwischen zwei oder mehreren Schengen/DublinInformationssystemen dient (Art. 32 Abs. 5 der Verordnungen [EU] 2019/
-817 und [EU] 2019/818);
-
-b.
-
-ein Formular, das der Information einer betroffenen Person bei Vorliegen
-einer weissen Verknüpfung zwischen zwei oder mehreren Schengen/DublinInformationssystemen dient (Art. 33 Abs. 6 der Verordnungen [EU] 2019/
-817 und [EU] 2019/818).
-
-2 Es ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur Übernah-
-
-me von delegierten Rechtsakten der Europäischen Kommission zu den Verordnungen (EU) 2019/817 und (EU) 2019/818, sofern sie völkerrechtliche Verträge von
-beschränkter Tragweite im Sinne von Artikel 7a RVOG darstellen und sofern die
-delegierten Rechtsakte gestützt auf die nachfolgend genannten Artikel und Absätze
-der Verordnungen (EU) 2019/817 und (EU) 2019/818 erlassen wurden und Folgendes regeln:
-
-69
-70
-71
-72
-
-22
-
-a.
-
-das Verfahren für die Bestimmung der Fälle, in denen Identitätsdaten als
-identisch oder ähnlich angesehen werden können (Art. 28 Abs. 5 der Verordnungen [EU] 2019/817 und [EU] 2019/818);
-
-b.
-
-die Details zum Web-Portal zur Ausübung der Rechte auf Auskunft über
-Personendaten, deren Berichtigung, Löschung oder Einschränkung der Bearbeitung (Art. 49 Abs. 6 der Verordnungen [EU] 2019/817 und [EU]
-2019/818).
-
-Eingefügt durch Ziff. I der V vom 13. Mai 2020, in Kraft seit 15. Juni 2020
-(AS 2020 1837).
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. d.
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. e.
-SR 172.010
-
-Einreise und Visumerteilung. V
-
-Art. 34d73
-
-142.204
-
-Abschluss völkerrechtlicher Verträge im Zusammenhang mit
-der einheitlichen Gestaltung von Visa und Ausländerausweisen
-für Drittstaatsangehörige
-
-1 Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur
-Übernahme von Durchführungsrechtsakten der Europäischen Kommission zur Verordnung (EG) Nr. 1683/9574, sofern sie völkerrechtliche Verträge von beschränkter
-Tragweite im Sinne von Artikel 7a RVOG75 darstellen und sofern die Durchführungsrechtsakte gestützt auf Artikel 2 der Verordnung (EG) Nr. 1683/95 erlassen
-wurden und technische Spezifikationen für die einheitliche Visagestaltung festlegen.
-2 Das SEM ist zuständig für den Abschluss von völkerrechtlichen Verträgen zur
-Übernahme von Durchführungsrechtsakten der Europäischen Kommission zur Verordnung (EG) Nr. 1030/200276, sofern sie völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7a RVOG darstellen und sofern die Durchführungsrechtsakte gestützt auf die nachfolgend genannten Artikel der Verordnung
-(EG) Nr. 1030/2002 erlassen wurden und Folgendes regeln:
-
-a.
-
-technische Spezifikationen für die einheitliche Gestaltung des Ausländerausweises für Drittstaatsangehörige (Art. 2 und 3);
-
-b.
-
-technische Spezifikationen für die Erfassung der biometrischen Daten
-(Art. 4b).
-
-Art. 35
-
-Staatssekretariat für Migration
-
-1 Das SEM ist zuständig für die Bewilligung oder Verweigerung der Einreise in die
-
-Schweiz. Vorbehalten bleiben die Zuständigkeiten des EDA nach Artikel 38 und der
-kantonalen Migrationsbehörden nach Artikel 39.
-2 Es ist zuständig für die Bewilligung der Einreise in die Schweiz von Personen nach
-
-Artikel 4 Absatz 2.
-3 Es ist für alle weiteren Aufgaben zuständig, die keiner anderen Bundesbehörde
-
-zugewiesen werden, namentlich:
-
-73
-74
-75
-76
-
-a.
-
-Erlassen von Weisungen zu Visa und Grenzkontrolle, soweit diese nicht unter die europäischen Rechtsvorschriften fallen;
-
-b.
-
-Erlassen von Weisungen zum Entzug von Reisedokumenten, Identitätsausweisen und anderen Nachweisen, die falsch oder gefälscht sind oder für die
-konkrete Hinweise für eine missbräuchliche Verwendung bestehen;
-
-c.
-
-Erstellen von Lagebildern über die illegale Migration für die Umsetzung der
-Visumpraxis, der Grenzkontrollen an den Schengener Aussengrenzen und
-der nationalen Ersatzmassnahmen an den Binnengrenzen; dabei arbeitet das
-SEM mit interessierten in- und ausländischen Behörden und Organisationen
-zusammen;
-Eingefügt durch Ziff. I der V vom 13. Mai 2020, in Kraft seit 15. Juni 2020
-(AS 2020 1837).
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. f.
-SR 172.010
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. g.
-
-23
-
-142.204
-
-Migration
-
-d.
-
-Mitwirkung bei der Aus- und Weiterbildung der mit dem Vollzug dieser
-Verordnung beauftragten Behörden;
-
-e.
-
-Berichterstattung über erteilte und verweigerte Visa und Erstellen der Visumstatistik;
-
-f.
-
-Entwicklung der schweizerischen Strategie für eine integrierte Grenzverwaltung zusammen mit den betroffenen Behörden des Bundes und der Kantone.
-
-Art. 36
-
-Auslandvertretungen
-
-Die Auslandvertretungen sind zuständig für die Erteilung, Verweigerung, Annullierung und Aufhebung von Visa für kurzfristige oder längerfristige Aufenthalte oder
-Visa für den Flughafentransit im Namen der zuständigen Behörden, das heisst des
-SEM, des EDA und der Kantone.
-Art. 37
-
-Für die Kontrolle der Einreisevoraussetzungen an den
-Aussengrenzen und der Voraussetzungen für den Flughafentransit
-zuständige Behörden
-
-Die für die Kontrolle der Einreisevoraussetzungen an den Aussengrenzen und der
-Voraussetzungen für den Flughafentransit zuständigen Behörden sind zuständig für
-die Erteilung, Verweigerung, Annullierung und Aufhebung von Visa für kurzfristige
-oder längerfristige Aufenthalte oder Visa für den Flughafentransit im Namen der
-zuständigen Behörden, das heisst des SEM, des EDA und der Kantone.
-Art. 38
-
-Eidgenössisches Departement für auswärtige Angelegenheiten
-
-1 Das EDA ist zuständig für die Bewilligung oder Verweigerung der Einreise in die
-
-Schweiz von:
-a.
-
-Personen, die aufgrund ihrer politischen Stellung die internationalen Beziehungen der Schweiz berühren;
-
-b.
-
-Inhaberinnen und Inhabern eines Diplomaten-, Dienst- oder Sonderpasses,
-die in die Schweiz einreisen oder durch die Schweiz durchreisen;
-
-c.
-
-Personen, die aufgrund des Völkerrechts oder aufgrund von Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 200777 Vorrechte, Immunitäten
-und Erleichterungen geniessen.
-
-2 Es ist zuständig für die Verlängerung von Visa für kurzfristige Aufenthalte und für
-
-den Flughafentransit, die nach Absatz 1 erteilt werden. Diese Kompetenz kann an
-die Kantone übertragen werden.
-3 Das EDA erlässt Weisungen zu den Visa in seinem Zuständigkeitsbereich.
-
-77
-
-24
-
-SR 192.12
-
-Einreise und Visumerteilung. V
-
-Art. 39
-
-142.204
-
-Kantonale Migrationsbehörden
-
-1 Die kantonalen Migrationsbehörden sind zuständig für die Visumerteilung, wenn
-
-der Aufenthalt durch den Kanton zu bewilligen ist.
-2 Sie sind zuständig für:
-
-a.
-
-die Erteilung von Visa für kurzfristige Aufenthalte nach einem längerfristigen Aufenthalt in der Schweiz; und
-
-b.
-
-für die Verlängerung von Visa für kurzfristige Aufenthalte im Namen des
-SEM und des EDA.
-
-Art. 40
-
-Aufsicht
-
-1 Das EDA und das EJPD beaufsichtigen den Vollzug der Visumbestimmungen.
-2 Das EJPD beaufsichtigt den Vollzug der übrigen Einreisebestimmungen.
-
-8. Abschnitt: Zusammenarbeit der Behörden
-Art. 41
-
-Konsultation und Unterrichtung im Visumverfahren
-
-1 Das EDA und das SEM unterbreiten Gesuche von Personen, welche die öffentliche
-
-Sicherheit und Ordnung oder die internationalen Beziehungen der Schweiz gefährden könnten, folgenden Behörden zur Stellungnahme:
-a.
-
-dem Bundesamt für Polizei;
-
-b.
-
-dem Staatssekretariat für Wirtschaft;
-
-c.
-
-der Eidgenössischen Finanzverwaltung;
-
-d.
-
-den kantonalen Migrationsbehörden;
-
-e.
-
-dem Nachrichtendienst des Bundes.
-
-2 Verlangt ein Schengen-Staat eine Konsultation (Art. 22 des Visakodex78), so leitet
-
-die zuständige Auslandvertretung das Visumgesuch an das SEM weiter. Dieses
-übermittelt es an die zuständige ausländische Behörde. Das Verfahren richtet sich
-nach Artikel 22 des Visakodex.
-3 Das SEM unterrichtet in den nach den Artikeln 31 und 34 des Visakodex vorgese-
-
-henen Fällen die anderen Schengen-Staaten.
-Art. 42
-
-Stellvertretung im Visumverfahren
-
-1 Für die Regelung der Stellvertretung im Visumverfahren zwischen den Ausland-
-
-vertretungen der Schengen-Staaten gelten die Artikel 5 Absatz 4 und 8 des Visakodex79. Vorbehalten bleiben besondere bilaterale Abkommen.
-
-78
-79
-
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
-
-25
-
-142.204
-
-Migration
-
-2 Das EDA kann im Einvernehmen mit dem EJPD mit den Schengen-Staaten Ver-
-
-träge über die gegenseitige Stellvertretung im Visumverfahren abschliessen. Es
-berücksichtigt dabei die völkerrechtlichen Verpflichtungen sowie die Gesamtheit der
-Beziehungen der Schweiz zu den betroffenen Staaten.
-Art. 43
-
-Konsularische Zusammenarbeit vor Ort
-
-Für die Zusammenarbeit im Visumverfahren zwischen den Auslandvertretungen der
-Schengen-Staaten gilt Artikel 48 des Visakodex80.
-Art. 44
-
-Innerstaatliche Zusammenarbeit der Behörden
-
-Die für den Vollzug der Einreisebestimmungen zuständigen Behörden des Bundes
-und der Kantone arbeiten eng zusammen.
-
-9. Abschnitt:
-Automatisierte Grenzkontrolle an den Schengener Aussengrenzen
-am Flughafen
-Art. 45
-
-Automatisierte Grenzkontrolle
-
-1 Die für die Grenzkontrollen zuständigen Behörden können an den Schengener
-
-Aussengrenzen am Flughafen eine automatisierte Grenzkontrolle durchführen, um
-die Personenkontrollen zu vereinfachen.
-2 Bei der automatisierten Grenzkontrolle werden:
-
-a.
-
-bei der Ein- oder Ausreise die biometrischen Daten, die in der Teilnehmerkarte oder dem biometrischen Pass gespeichert sind, mit den entsprechenden
-biometrischen Merkmalen der reisenden Person abgeglichen; und
-
-b.
-
-die Personendaten im automatisierten Fahndungssystem (RIPOL) nach Artikel 1 der RIPOL-Verordnung vom 26. Oktober 201681 und im SIS nach der
-N-SIS-Verordnung vom 8. März 201382 überprüft.
-
-3 Ist eine Person im RIPOL oder im SIS ausgeschrieben, so ist die Ein- oder Ausrei-
-
-se durch die automatisierte Grenzkontrolle nicht möglich. Treffer im RIPOL oder
-SIS sind den für die Grenzkontrollen zuständigen Behörden mit geeigneten technischen Massnahmen anzuzeigen.
-Art. 46
-
-Teilnahme an der automatisierten Grenzkontrolle
-
-1 An der automatisierten Grenzkontrolle können ausschliesslich Personen teilneh-
-
-men, die:
-
-80
-81
-82
-
-26
-
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
-SR 361.0
-SR 362.0
-
-Einreise und Visumerteilung. V
-
-142.204
-
-a.
-
-die Schweizer Staatsangehörigkeit haben oder sich auf das Freizügigkeitsabkommen83 berufen können;
-
-b.
-
-volljährig sind;
-
-c.
-
-einen gültigen Reisepass besitzen, der nicht im RIPOL oder im SIS ausgeschrieben ist; und
-
-d.
-
-nicht im RIPOL oder im SIS ausgeschrieben oder von einer Fernhaltemassnahme oder von einer Landesverweisung nach Artikel 66a oder 66abis des
-Strafgesetzbuchs84 oder Artikel 49a oder 49abis des Militärstrafgesetzes vom
-13. Juni 192785 betroffen sind.
-
-2 Wer an der automatisierten Grenzkontrolle teilnehmen will, muss sich im Informa-
-
-tionssystem nach Artikel 48 registrieren lassen; davon ausgenommen sind Inhaberinnen und Inhaber eines biometrischen Passes.
-3 Die für die Grenzkontrollen zuständigen Behörden informieren die Personen, die
-an der automatisierten Grenzkontrolle teilnehmen wollen, über die Details der Teilnahme.
-
-Art. 47
-
-Teilnehmerkarte
-
-1 Wer im Informationssystem nach Artikel 48 registriert ist, erhält eine Teilnehmer-
-
-karte für die automatisierte Grenzkontrolle.
-2 Zur Ausstellung der Teilnehmerkarte für die automatisierte Grenzkontrolle können
-die für die Grenzkontrolle zuständigen Behörden folgende biometrischen Daten
-erheben:
-
-a.
-
-Fingerabdrücke;
-
-b.
-
-Gesichtsbilder.
-
-3 Sobald die Daten auf der Teilnehmerkarte registriert sind, werden keine biometri-
-
-schen Daten mehr aufbewahrt.
-4 Der Inhalt des Datenchips der Teilnehmerkarte ist durch geeignete Massnahmen zu
-
-schützen.
-Art. 48
-
-Informationssystem
-
-1 Die für die Grenzkontrollen zuständigen Behörden betreiben ein Informationssys-
-
-tem zur Bearbeitung von Daten der Personen, die sich für die automatisierte Grenzkontrolle registrieren lassen.
-2 Im Informationssystem können die folgenden Daten bearbeitet werden:
-
-83
-84
-85
-
-a.
-
-Name;
-
-b.
-
-Allianzname;
-
-c.
-
-Vorname;
-SR 0.142.112.681
-SR 311.0
-SR 321.0
-
-27
-
-142.204
-
-Migration
-
-d.
-
-Geschlecht;
-
-e.
-
-Geburtsdatum und Geburtsort;
-
-f.
-
-Staatsangehörigkeit;
-
-g.
-
-Zivilstand;
-
-h.
-
-Adresse;
-
-i.
-
-Art, Nummer und Ablaufdatum des Reisepasses;
-
-j.
-
-Registrierungs- und Erfassungsdatum;
-
-k.
-
-Berechtigung zur Teilnahme an der automatisierten Grenzkontrolle.
-
-3 Im Informationssystem werden zudem Journale geführt über die bei der Registrie-
-
-rung erfolgte Überprüfung der Teilnahmevoraussetzungen.
-4 Die Personen, die sich für die automatisierte Grenzkontrolle registrieren, müssen
-
-ihre schriftliche Einwilligung zur Bearbeitung der Personendaten geben. Sie sind vor
-der Registrierung über den Inhaber des Informationssystems, den Zweck der Datenbearbeitung und die Kategorien der Datenempfänger zu informieren.
-Art. 49
-
-Datenbekanntgabe
-
-1 Die im Informationssystem erfassten Daten einer Person, die oder deren Reisepass
-
-im RIPOL oder im SIS ausgeschrieben ist, dürfen der ausschreibenden Behörde
-bekannt gegeben werden.
-2 Die für die Grenzkontrollen zuständigen Behörden können den Flughafenbetreiber
-
-oder eine von diesem beauftragte Drittperson informieren, welche Personen im
-Informationssystem nach Artikel 48 registriert sind.
-Art. 50
-
-Verantwortlichkeit und Löschung der Daten
-
-1 Die für die Grenzkontrollen zuständigen Behörden sind für das Informationssystem
-
-sowie für die Bearbeitung der Personendaten verantwortlich.
-2 Die
-
-im Informationssystem erfassten Daten einer Person werden unverzüglich
-gelöscht, wenn:
-a.
-
-die Person auf die weitere Teilnahme an der automatisierten Grenzkontrolle
-verzichtet;
-
-b.
-
-bekannt wird, dass die Teilnahmevoraussetzungen nach Artikel 46 Absatz 1
-nicht mehr erfüllt sind.
-
-3 Unrichtige Daten sind von Amtes wegen zu berichtigen.
-
-Art. 51
-
-Rechte der Betroffenen
-
-1 Wird das Informationssystem von einer kantonalen Behörde betrieben, so richten
-
-sich die Rechte der Betroffenen, namentlich das Auskunftsrecht und das Recht,
-Daten berichtigen oder löschen zu lassen, nach dem für den Flughafen geltenden
-kantonalen Datenschutzgesetz.
-28
-
-Einreise und Visumerteilung. V
-
-142.204
-
-2 Gewährleisten
-
-die kantonalen Datenschutzvorschriften keinen angemessenen
-Schutz, so findet das Bundesgesetz vom 19. Juni 199286 über den Datenschutz
-(DSG) Anwendung.
-3 Will eine betroffene Person Rechte geltend machen, so muss sie sich über ihre
-
-Identität ausweisen und ein schriftliches Gesuch bei der für die Grenzkontrollen
-zuständigen Behörde einreichen.
-Art. 52
-
-Datensicherheit
-
-1 Wird das Informationssystem von einer kantonalen Behörde betrieben, so richtet
-
-sich die Datensicherheit nach dem für den Flughafen geltenden kantonalen Datenschutzgesetz.
-2 Gewährleisten
-
-die kantonalen Datenschutzvorschriften keinen angemessenen
-Schutz, richtet sich die Datensicherheit nach der Verordnung vom 14. Juni 199387
-zum Bundesgesetz über den Datenschutz, nach den Bestimmungen zur Informatiksicherheit in der Bundesinformatikverordnung vom 9. Dezember 201188 sowie nach
-den Empfehlungen des Informatiksteuerungsorgans des Bundes.
-
-3 Die zuständigen Behörden treffen in ihrem Bereich die angemessenen organisatori-
-
-schen und technischen Massnahmen zur Sicherung der Personendaten.
-Art. 53
-
-Statistik und Auswertung
-
-1 Wird das Informationssystem von einer kantonalen Behörde betrieben, so richtet
-
-sich die Bearbeitung der im Informationssystem enthaltenen Daten nach dem für den
-Flughafen geltenden kantonalen Datenschutzgesetz.
-2 Gewährleisten
-
-die kantonalen Datenschutzvorschriften keinen angemessenen
-Schutz, so findet das DSG89 Anwendung.
-
-3 Die Daten müssen so bearbeitet werden, dass jegliche Zuordnung zu den betroffe-
-
-nen Personen ausgeschlossen ist.
-
-10. Abschnitt: Überwachung der Ankunft am Flughafen
-Art. 54
-
-Gesichtserkennungssystem
-
-Die für die Grenzkontrollen zuständigen Behörden können als technisches Erkennungsverfahren nach Artikel 103 Absatz 1 AIG ein Gesichtserkennungssystem
-betreiben. Es beruht auf einem biometrischen Verfahren zur Vermessung der Gesichter ankommender Personen am Flughafen.
-
-86
-87
-88
-89
-
-SR 235.1
-SR 235.11
-SR 172.010.58
-SR 235.1
-
-29
-
-142.204
-Art. 55
-
-Migration
-
-Inhalt des Gesichtserkennungssystems
-
-1 Im Gesichtserkennungssystem werden folgende Daten erfasst und gespeichert:
-
-a.
-
-eine Einzelbildaufnahme des Gesichts (Erstbild);
-
-b.
-
-Name, Vornamen und Aliasnamen der betroffenen Person;
-
-c.
-
-Geburtsdatum;
-
-d.
-
-Geschlecht;
-
-e.
-
-Staatsangehörigkeit;
-
-f.
-
-Abflugort;
-
-g.
-
-Bildaufnahmen der Reisedokumente, von anderen persönlichen Ausweisen
-und von Flugdokumenten;
-
-h.
-
-Ort, Datum und Zeit der Erfassung.
-
-2 Das Gesichtserkennungssystem vermisst die Einzelbildaufnahme des Gesichts und
-
-speichert die daraus gewonnenen biometrischen Daten.
-3 Die Daten nach Absatz 1 Buchstaben a–f werden aus den Reisedokumenten und
-
-den Flugdokumenten übernommen. Für Daten, die sich nicht aus diesen Dokumenten entnehmen lassen, wird auf die mündlichen Angaben der betroffenen Person
-abgestellt.
-Art. 56
-
-Voraussetzungen für die Datenerfassung
-
-Das Gesichtserkennungssystem darf eingesetzt werden bei einer Person, die auf dem
-Luftweg in die Schweiz einreist und bei der ein Verdacht auf illegale Migration oder
-auf eine konkrete Gefährdung der inneren oder äusseren Sicherheit der Schweiz
-besteht.
-Art. 57
-
-Voraussetzungen für die Datenabfrage
-
-Die im Gesichtserkennungssystem gespeicherten Daten dürfen abgefragt werden zur
-Feststellung der Identität oder der Herkunft einer Person, die:
-a.
-
-in den Transitzonen des Flughafens polizeilich kontrolliert wird, dort ein
-Asylgesuch stellt oder die Passkontrolle passieren will; und
-
-b.
-
-dabei keine gültigen oder keine ihr zustehenden Reisedokumente oder keine
-Flugdokumente vorweist.
-
-Art. 58
-
-Vorgehen bei der Datenabfrage
-
-1 Sind die Voraussetzungen nach den Artikeln 56 und 57 erfüllt, so wird eine Ein-
-
-zelbildaufnahme des Gesichts der betreffenden Person erstellt. Das Gesichtserkennungssystem vermisst die Einzelbildaufnahme und vergleicht die daraus gewonnenen Daten mit den im Gesichtserkennungssystem gespeicherten biometrischen
-Daten.
-
-30
-
-Einreise und Visumerteilung. V
-
-142.204
-
-2 Stimmen die biometrischen Daten überein, so zeigt das Gesichtserkennungssystem
-die Daten nach Artikel 55 Absatz 1 an.
-
-Art. 59
-
-Datenbekanntgabe
-
-Die Daten nach Artikel 55 Absatz 1 können im Einzelfall folgenden Amtsstellen
-weitergegeben werden, sofern diese sie für ein Asyl- oder Wegweisungsverfahren
-benötigen:
-a.
-
-SEM;
-
-b.
-
-kantonale Migrationsbehörden;
-
-c.
-
-Auslandvertretungen.
-
-Art. 60
-
-Löschung der Daten
-
-1 Die
-
-im Gesichtserkennungssystem gespeicherten Daten müssen innerhalb von
-30 Tagen gelöscht werden.
-2 Werden die gespeicherten Daten für ein hängiges straf-, asyl- oder ausländerrechtliches Verfahren benötigt, so werden sie gelöscht, sobald ein rechtskräftiger Entscheid vorliegt oder das Verfahren eingestellt wird.
-3 Die bei einer Datenabfrage für den Vergleich mit dem Erstbild erstellte Einzelbildaufnahme und die dazugehörenden biometrischen Daten müssen unmittelbar nach
-der Datenabfrage vernichtet werden.
-
-Art. 61
-
-Verantwortlichkeit
-
-Die für die Grenzkontrollen zuständigen Behörden sind verantwortlich für die Sicherheit des Gesichtserkennungssystems und die Rechtmässigkeit der Bearbeitung
-der Personendaten.
-Art. 62
-
-Rechte der Betroffenen, Datensicherheit, Statistik und Auswertung
-
-Die Rechte der Betroffenen, die Datensicherheit, die Statistik und die Auswertung
-richten sich sinngemäss nach den Artikeln 50 Absatz 3 und 51–53.
-
-11. Abschnitt: Dokumentenberaterinnen und -berater
-Art. 63
-
-Abkommen über den Einsatz von Dokumentenberaterinnen
-und -beratern
-
-1 Das EJPD kann im Einvernehmen mit dem EDA, dem Eidgenössischen Finanzde-
-
-partement und den zuständigen Grenzkontrollbehörden mit ausländischen Staaten
-Abkommen über den Einsatz von Dokumentenberaterinnen und -beratern (Art. 100a
-Abs. 3 AIG) abschliessen.
-
-31
-
-142.204
-
-Migration
-
-2 In den Abkommen nach Absatz 1 ist namentlich festzulegen, welchen Tätigkeiten
-die Dokumentenberaterinnen und -berater im Hoheitsgebiet des anderen Staates
-nachgehen dürfen, wie sie sich anmelden müssen und welchen Status sie innehaben.
-
-Art. 64
-
-Zusammenarbeit
+###### Art. 64 Zusammenarbeit
 
 Das SEM, die entsendenden Grenzkontrollbehörden und die Konsularische Direktion des EDA (KD) regeln ihre Zusammenarbeit, insbesondere:
-a.
 
-die Modalitäten für die Entsendung der schweizerischen Dokumentenberaterinnen und -berater;
+- a. die Modalitäten für die Entsendung der schweizerischen Dokumentenberaterinnen und -berater;
+- b. die Verteilung der Kosten für den Einsatz der schweizerischen Dokumentenberaterinnen und -berater;
+- c. die Modalitäten für den Einsatz der ausländischen Dokumentenberaterinnen und -berater in der Schweiz.
 
-b.
+###### Art. 65 Einsatz schweizerischer Dokumentenberaterinnen und -berater im Ausland
 
-die Verteilung der Kosten für den Einsatz der schweizerischen Dokumentenberaterinnen und -berater;
+<sup>1</sup> Das SEM bestimmt die Einsatzorte und die Einsatzdauer der schweizerischen Dokumentenberaterinnen und -berater im Einvernehmen mit den entsendenden Grenzkontrollbehörden und der KD.
 
-c.
+<sup>2</sup>
 
-die Modalitäten für den Einsatz der ausländischen Dokumentenberaterinnen
-und -berater in der Schweiz.
+Die KD kann im Einvernehmen mit dem SEM und der entsendenden Grenzkontrollbehörde mit ausländischen Entsendungsbehörden Vereinbarungen über die operative Zusammenarbeit am Einsatzort abschliessen. Die Vereinbarungen können namentlich beinhalten:
 
-Art. 65
+- a. die Festlegung gemeinsamer Ziele;
+- b. die Regelung des Informationsaustausches unter den Dokumentenberaterinnen und -beratern;
+- c. die Regelung von gegenseitigen Ausbildungen am Einsatzort.
 
-Einsatz schweizerischer Dokumentenberaterinnen und -berater
-im Ausland
+<sup>3</sup> Die entsendenden Grenzkontrollbehörden sind für die operative Umsetzung der Einsätze der Dokumentenberaterinnen und -berater zuständig.
 
-1 Das
+###### Art. 66 Einsatz ausländischer Dokumentenberaterinnen und -berater in der Schweiz
 
-SEM bestimmt die Einsatzorte und die Einsatzdauer der schweizerischen
-Dokumentenberaterinnen und -berater im Einvernehmen mit den entsendenden
-Grenzkontrollbehörden und der KD.
+<sup>1</sup> Das SEM bestimmt die Einsatzorte und die Einsatzdauer der ausländischen Dokumentenberaterinnen und -berater im Einvernehmen mit den ausländischen Entsendungsbehörden, den schweizerischen Grenzkontrollbehörden und dem EDA.
 
-2 Die
+<sup>2</sup>
 
-KD kann im Einvernehmen mit dem SEM und der entsendenden Grenzkontrollbehörde mit ausländischen Entsendungsbehörden Vereinbarungen über die
-operative Zusammenarbeit am Einsatzort abschliessen. Die Vereinbarungen können
-namentlich beinhalten:
-a.
+Es kann im Einvernehmen mit den schweizerischen Grenzkontrollbehörden mit den ausländischen Entsendungsbehörden Vereinbarungen über die operative Zusammenarbeit am Einsatzort abschliessen. Die Vereinbarungen können namentlich beinhalten:
 
-die Festlegung gemeinsamer Ziele;
+- a. die Festlegung gemeinsamer Ziele;
+- b. die Verhaltens-, Einsatz- und Kompetenzregelung;
+- c. die Regelung von gegenseitigen Ausbildungen am Einsatzort.
 
-b.
+<sup>3</sup> Die schweizerischen Grenzkontrollbehörden am Einsatzort sind für die operative Umsetzung der Einsätze ausländischer Dokumentenberaterinnen und -berater in der Schweiz zuständig.
 
-die Regelung des Informationsaustausches unter den Dokumentenberaterinnen und -beratern;
+# 12. Abschnitt : Einreiseverweigerung und Rechtsschutz
 
-c.
+###### Art. 67 Kurzfristiger Aufenthalt und Flughafentransit
 
-die Regelung von gegenseitigen Ausbildungen am Einsatzort.
+<sup>1</sup> Verfügungen über die Verweigerung, Annullierung oder Aufhebung von Visa für einen kurzfristigen Aufenthalt oder für den Flughafentransit werden im Namen des SEM (Art. 35) oder des EDA (Art. 38) mit dem Standardformular nach Anhang VI des Visakodex[^94] erlassen.
 
-3 Die entsendenden Grenzkontrollbehörden sind für die operative Umsetzung der
+<sup>2</sup> Wird einer Ausländerin oder einem Ausländer am Flughafen die Einreise in die Schweiz verweigert, so erlässt das SEM eine beschwerdefähige Verfügung nach Artikel 65 Absatz 2 AIG.
 
-Einsätze der Dokumentenberaterinnen und -berater zuständig.
-Art. 66
+<sup>3</sup> Gegen Verfügungen der kantonalen Migrationsbehörden nach Artikel 39 stehen die kantonalen Rechtswege offen.
 
-Einsatz ausländischer Dokumentenberaterinnen und -berater
-in der Schweiz
+###### Art. 68 Längerfristiger Aufenthalt
 
-1 Das SEM bestimmt die Einsatzorte und die Einsatzdauer der ausländischen Dokumentenberaterinnen und -berater im Einvernehmen mit den ausländischen Entsendungsbehörden, den schweizerischen Grenzkontrollbehörden und dem EDA.
-2 Es kann im Einvernehmen mit den schweizerischen Grenzkontrollbehörden mit
+<sup>1</sup> Gegen Verfügungen der kantonalen Migrationsbehörden nach Artikel 39 stehen die kantonalen Rechtswege offen.
 
-den ausländischen Entsendungsbehörden Vereinbarungen über die operative Zusammenarbeit am Einsatzort abschliessen. Die Vereinbarungen können namentlich
-beinhalten:
+<sup>2</sup> Verfügungen über die Verweigerung, Annullierung oder Aufhebung von Visa nach Artikel 21 Absatz 1 Buchstabe c werden im Namen des SEM mit einem Formular erlassen.
 
-32
+# 13. Abschnitt : Schlussbestimmungen
 
-a.
+###### Art. 69 Aufhebung und Änderung anderer Erlasse
 
-die Festlegung gemeinsamer Ziele;
+<sup>1</sup> Die Verordnung vom 22. Oktober 2008[^95] über die Einreise und die Visumerteilung wird aufgehoben.
 
-b.
+<sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-die Verhaltens-, Einsatz- und Kompetenzregelung;
+...[^96]
 
-Einreise und Visumerteilung. V
+###### Art. 70 Übergangsbestimmung
 
-c.
+Verfahren, die bei Inkrafttreten dieser Verordnung hängig sind, werden nach neuem Recht fortgeführt.
 
-142.204
-
-die Regelung von gegenseitigen Ausbildungen am Einsatzort.
-
-3 Die schweizerischen Grenzkontrollbehörden am Einsatzort sind für die operative
-
-Umsetzung der Einsätze ausländischer Dokumentenberaterinnen und -berater in der
-Schweiz zuständig.
-
-12. Abschnitt: Einreiseverweigerung und Rechtsschutz
-Art. 67
-
-Kurzfristiger Aufenthalt und Flughafentransit
-
-1 Verfügungen über die Verweigerung, Annullierung oder Aufhebung von Visa für
-
-einen kurzfristigen Aufenthalt oder für den Flughafentransit werden im Namen des
-SEM (Art. 35) oder des EDA (Art. 38) mit dem Standardformular nach Anhang VI
-des Visakodex90 erlassen.
-2 Wird einer Ausländerin oder einem Ausländer am Flughafen die Einreise in die
-
-Schweiz verweigert, so erlässt das SEM eine beschwerdefähige Verfügung nach
-Artikel 65 Absatz 2 AIG.
-3 Gegen Verfügungen der kantonalen Migrationsbehörden nach Artikel 39 stehen die
-
-kantonalen Rechtswege offen.
-Art. 68
-
-Längerfristiger Aufenthalt
-
-1 Gegen Verfügungen der kantonalen Migrationsbehörden nach Artikel 39 stehen die
-
-kantonalen Rechtswege offen.
-2 Verfügungen über die Verweigerung, Annullierung oder Aufhebung von Visa nach
-
-Artikel 21 Absatz 1 Buchstabe c werden im Namen des SEM mit einem Formular
-erlassen.
-
-13. Abschnitt: Schlussbestimmungen
-Art. 69
-
-Aufhebung und Änderung anderer Erlasse
-
-1 Die Verordnung vom 22. Oktober 200891 über die Einreise und die Visumerteilung
-
-wird aufgehoben.
-2 Die nachstehenden Erlasse werden wie folgt geändert:
-
-...92
-
-90
-91
-
-92
-
-Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
-[AS 2008 5441 6273 Ziff. III, 2009 5097 6937 Anhang 4 Ziff. II 6, 2010 1205 5763 5767,
-2011 3317, 2012 3817 4891, 2013 2733, 2014 1393, 2015 1849 Ziff. I 2 1867 3035 3723
-4237 Ziff. III, 2016 1283 3721, 2017 563 Ziff. I 2 1683 2549 3273]
-Die Änderungen können unter AS 2018 3087 konsultiert werden.
-
-33
-
-142.204
-Art. 70
-
-Migration
-
-Übergangsbestimmung
-
-Verfahren, die bei Inkrafttreten dieser Verordnung hängig sind, werden nach neuem
-Recht fortgeführt.
-Art. 71
-
-Inkrafttreten
+###### Art. 71 Inkrafttreten
 
 Diese Verordnung tritt am 15. September 2018 in Kraft.
 
-34
-
-Einreise und Visumerteilung. V
-
-142.204
 Anhang 1
+
 (Art. 1 Abs. 3)
 
-Schengen-Assoziierungsabkommen
+# Schengen-Assoziierungsabkommen
+
 Die Schengen-Assoziierungsabkommen umfassen:
 
-93
-94
-95
-96
-97
-98
+- a. Abkommen vom 26. Oktober 2004[^97] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004[^98] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011[^99] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004[^100] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005[^101] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008[^102] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
-a.
+Anhang 2
 
-Abkommen vom 26. Oktober 200493 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
-über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und
-Entwicklung des Schengen-Besitzstands;
-
-b.
-
-Abkommen vom 26. Oktober 200494 in Form eines Briefwechsels zwischen
-dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-
-c.
-
-Vereinbarung vom 22. September 201195 zwischen der Europäischen Union
-sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich
-Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung
-dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission
-bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-
-d.
-
-Übereinkommen vom 17. Dezember 200496 zwischen der Schweizerischen
-Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
-die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
-und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-
-e.
-
-Abkommen vom 28. April 200597 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
-und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
-Gemeinschaft basieren;
-
-f.
-
-Protokoll vom 28. Februar 200898 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
-dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft,
-der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
-SR 0.362.31
-SR 0.362.1
-SR 0.362.11
-SR 0.362.32
-SR 0.362.33
-SR 0.362.311
-
-35
-
-142.204
-
-Migration
-
-Anhang 299
 (Art. 8 Abs. 4 Bst. a)
 
-Staaten und Gebietskörperschaften, deren Angehörige
-ab dem ersten Tag der Erwerbstätigkeit der Visumpflicht
-für kurzfristige Aufenthalte unterstehen
+# Staaten und Gebietskörperschaften, deren Angehörige ab dem ersten Tag der Erwerbstätigkeit der Visumpflicht für kurzfristige Aufenthalte unterstehen
+
 Albanien
+
 Bosnien und Herzegowina
+
 Georgien
+
 Nordmazedonien
+
 Moldau
+
 Montenegro
+
 Serbien
+
 Taiwan (Chinesisches Taipei)
+
 Ukraine
 
-99
-
-36
-
-Bereinigt durch Berichtigung vom 4. Dez. 2018 (AS 2018 4559).
-
-142.204
-
-Einreise und Visumerteilung. V
-
 Anhang 3
+
 (Art. 8 Abs. 4 Bst. b)
 
-Staaten und Gebietskörperschaften, deren Angehörige
-ab dem neunten Tag der Erwerbstätigkeit oder
-ab dem ersten Tag der Erwerbstätigkeit im Bauhaupt- oder Baunebengewerbe, im Gastgewerbe, im Reinigungsgewerbe in
-Betrieben oder Haushalten, im Überwachungs- und Sicherheitsdienst, im Reisendengewerbe, im Erotikgewerbe oder im Gartenund Landschaftsbau der Visumpflicht für kurzfristige
-Aufenthalte unterstehen
-Antigua und Barbuda
+# Staaten und Gebietskörperschaften, deren Angehörige ab dem neunten Tag der Erwerbstätigkeit oder ab dem ersten Tag der Erwerbstätigkeit im Bauhaupt- oder Baunebengewerbe, im Gastgewerbe, im Reinigungsgewerbe in Betrieben oder Haushalten, im Überwachungs- und Sicherheitsdienst, im Reisendengewerbe, im Erotikgewerbe oder im Garten- und Landschaftsbau der Visumpflicht für kurzfristige Aufenthalte unterstehen
 
-Mikronesien
-
-Argentinien
-
-Nicaragua
-
-Australien
-
-Palau
-
-Bahamas
-
-Panama
-
-Barbados
-
-Paraguay
-
-Brasilien
-
-Peru
-
-Chile
-
-Republik Korea
-
-Costa Rica
-
-Salomoninseln
-
-Dominica
-
-Samoa
-
-El Salvador
-
-Seychellen
-
-Grenada
-
-St. Kitts und Nevis
-
-Guatemala
-
-St. Lucia
-
-Honduras
-
-St. Vincent und die Grenadinen
-
-Hongkong
-
-Timor-Leste
-
-Israel
-
-Tonga
-
-Kanada
-
-Trinidad und Tobago
-
-Kiribati
-
-Tuvalu
-
-Kolumbien
-
-Uruguay
-
-Macau
-
-Vanuatu
-
-Marshallinseln
-
-Venezuela
-
-Mauritius
-
-Vereinigte Arabische Emirate
-
-Mexiko
-
-Vereinigte Staaten
-
-37
-
-142.204
-
-Migration
+| Antigua und Barbuda | Mikronesien |
+|---|---|
+| Argentinien | Nicaragua |
+| Australien | Palau |
+| Bahamas | Panama |
+| Barbados | Paraguay |
+| Brasilien | Peru |
+| Chile | Republik Korea |
+| Costa Rica | Salomoninseln |
+| Dominica | Samoa |
+| El Salvador | Seychellen |
+| Grenada | St. Kitts und Nevis |
+| Guatemala | St. Lucia |
+| Honduras | St. Vincent und die Grenadinen |
+| Hongkong | Timor-Leste |
+| Israel | Tonga |
+| Kanada | Trinidad und Tobago |
+| Kiribati | Tuvalu |
+| Kolumbien | Uruguay |
+| Macau | Vanuatu |
+| Marshallinseln | Venezuela |
+| Mauritius | Vereinigte Arabische Emirate |
+| Mexiko | Vereinigte Staaten |
 
 Anhang 4
+
 (Art. 10 Abs. 2 Bst. b)
 
-Staaten, für die das EJPD eine Visumpflicht für den
-Flughafentransit eingeführt hat, weil Flugpassagiere im Transit
-in grosser Zahl illegal in die Schweiz gelangen
-(Art. 3 Abs. 2 des Visakodex)
+# Staaten, für die das EJPD eine Visumpflicht für den Flughafentransit eingeführt hat, weil Flugpassagiere im Transit in grosser Zahl illegal in die Schweiz gelangen <br>(Art. 3 Abs. 2 des Visakodex)
+
 Syrien
+
 Türkei
 
-38
+[^1]: SR 142.20
+[^2]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^3]: Verordnung (EU) Nr. 514/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 zur Festlegung allgemeiner Bestimmungen für den Asyl-, Migrations- und Integrationsfonds und das Instrument für die finanzielle Unterstützung der polizeilichen Zusammenarbeit, der Kriminalprävention und Kriminalitätsbekämpfung und des Krisenmanagements, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 112.
+[^4]: Verordnung (EU) Nr. 515/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 zur Schaffung eines Instruments für die finanzielle Unterstützung für Aussengrenzen und Visa im Rahmen des Fonds für die innere Sicherheit und zur Aufhebung der Entscheidung Nr. 574/2007/EG, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 143.
+[^5]: Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über einen Visakodex der Gemeinschaft (Visakodex), ABl. L 243 vom 15.9.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1155, ABl. L 188 vom 12.7.2019, S. 25.
+[^6]: Eingefügt durch Ziff. I der V vom 13. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 1837).
+[^7]: Verordnung (EU) 2019/817 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen in den Bereichen Grenzen und Visa und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/240, (EU) 2018/1726 und (EU) 2018/1861 des Europäischen Parlaments und des Rates, der Entscheidung 2004/512/EG des Rates und des Beschlusses 2008/633/JI des Rates, Fassung gemäss ABl. L 135 vom 22.5.2019, S. 27.
+[^8]: Eingefügt durch Ziff. I der V vom 13. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 1837).
+[^9]: Verordnung (EU) 2019/818 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen (polizeiliche und justizielle Zusammenarbeit, Asyl und Migration) und zur Änderung der Verordnungen (EU) 2018/1726, (EU) 2018/1862 und (EU) 2019/816, Fassung gemäss ABl. L 135 vom 22.5.2019, S. 85.
+[^10]: Eingefügt durch Ziff. I der V vom 13. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 1837).
+[^11]: Verordnung (EG) Nr. 1683/95 des Rates vom 29. Mai 1995 über eine einheitliche Visagestaltung, ABl. L 164 vom 14.7.1995, S. 1; zuletzt geändert durch Verordnung (EU) 2017/1370, ABl. L 198 vom 28.7.2017, S. 24.
+[^12]: Eingefügt durch Ziff. I der V vom 13. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 1837).
+[^13]: Verordnung (EG) Nr. 1030/2002 des Rates vom 13. Juni 2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatenangehörige, ABl. L 157 vom 15.6.2002, S. 1; zuletzt geändert durch Verordnung (EU) 2017/1954, ABl. L 286 vom 1.11.2017, S. 9.
+[^14]: Fassung gemäss Ziff. I der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020 (AS 2019 2633).
+[^15]: Diese Abkommen sind in Anhang 1 aufgeführt.
+[^16]: Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates vom 9. März 2016 über einen Gemeinschaftskodex für das Überschreiten der Grenzen durch Personen (Schengener Grenzkodex), Fassung gemäss ABl. L 77 vom 23.3.2016, S. 1.
+[^17]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
+[^18]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
+[^19]: SR 0.748.0
+[^20]: Verordnung (EU) 2018/1806 des Europäischen Parlaments und des Rates vom 14. November 2018 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl. L 303 vom 28.11.2018, S. 39; zuletzt geändert durch die Verordnung (EU) 2019/592, ABl. L 103l vom 12.4.2019, S. 1.
+[^21]: Fassung gemäss Ziff. I der V vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6415).
+[^22]: Siehe Fussnote zu Art. 3 Abs. 1.
+[^23]: Beschluss 94/795/JI des Rates vom 30. November 1994 über die vom Rat aufgrund von Artikel K.3 Absatz 2 Buchstabe b) des Vertrages über die Europäische Union beschlossene gemeinsame Massnahme über Reiseerleichterungen für Schüler von Drittstaaten mit Wohnsitz in einem Mitgliedstaat, Fassung gemäss ABl. L 327 vom 19.12.1994, S. 1.
+[^24]: Fassung gemäss Ziff. I der V vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6415).
+[^25]: SR 0.142.37
+[^26]: SR 0.142.30
+[^27]: Fassung gemäss Ziff. I der V vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6415).
+[^28]: SR 0.142.40
+[^29]: Fassung gemäss Ziff. I der V vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6415).
+[^30]: Fassung gemäss Ziff. I der V vom 16. Jan. 2019, in Kraft seit 15. Febr. 2019 (AS 2019 431).
+[^31]: Fassung gemäss Ziff. I der V vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6415).
+[^32]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
+[^33]: Fassung gemäss Ziff. I der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020 (AS 2019 2633).
+[^34]: Fassung gemäss Ziff. I der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020 (AS 2019 2633).
+[^35]: SR 0.142.112.681
+[^36]: SR 0.748.0
+[^37]: Eingefügt durch Ziff. I der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020 (AS 2019 2633).
+[^38]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
+[^39]: SR 142.512
+[^40]: SR 0.142.112.681
+[^41]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
+[^42]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
+[^43]: SR 142.209
+[^44]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
+[^45]: Fassung gemäss Ziff. I der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020 (AS 2019 2633).
+[^46]: SR 143.5
+[^47]: SR 142.209
+[^48]: Übereinkommen vom 14. Juni 1985 zur Durchführung des Übereinkommens von Schengen zwischen den Regierungen der Staaten der Benelux-Wirtschaftsunion, der Bundesrepublik Deutschland und der Französischen Republik betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen; ABl. L 239 vom 22.9.2000, S. 19.
+[^49]: SR 142.201
+[^50]: Siehe Fussnote zu Art. 3 Abs. 1.
+[^51]: SR 631.0
+[^52]: Siehe Fussnote zu Art. 3 Abs. 1.
+[^53]: Siehe Fussnote zu Art. 3 Abs. 1.
+[^54]: SR 631.0
+[^55]: Aufgehoben durch Ziff. I der V vom 1. Mai 2019, mit Wirkung seit 1. Juni 2019 (AS 2019 1435).
+[^56]: Fassung gemäss Ziff. I der V vom 13. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 907).
+[^57]: Verordnung (EU) 2017/2226 des Europäischen Parlaments und des Rates vom 30. November 2017 über ein Einreise-/Ausreisesystem (EES) zur Erfassung der Ein- und Ausreisedaten sowie der Einreiseverweigerungsdaten von Drittstaatsangehörigen an den Aussengrenzen der Mitgliedstaaten und zur Festlegung der Bedingungen für den Zugang zum EES zu Gefahrenabwehr- und Strafverfolgungszwecken und zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen sowie der Verordnungen (EG) Nr. 767/2008 und (EU) Nr. 1077/2011, Fassung gemäss ABl. L 327 vom 9.12.2017, S. 20.
+[^58]: SR 172.010
+[^59]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. b.
+[^60]: Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 153).
+[^61]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. a.
+[^62]: Fassung gemäss Ziff. I der V vom 19. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 153).
+[^63]: Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 153).
+[^64]: Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 153).
+[^65]: Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 153).
+[^66]: Eingefügt durch Ziff. I der V vom 13. Febr. 2019, in Kraft seit 1. April 2019 (AS 2019 907).
+[^67]: Verordnung (EU) 2018/1240 des Europäischen Parlaments und des Rates vom 12. September 2018 über die Einrichtung eines Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS) und zur Änderung der Verordnungen (EU) Nr. 1077/2011, (EU) Nr. 515/2014, (EU) 2016/399, (EU) 2016/1624 und (EU) 2017/2226, Fassung gemäss ABl. L 236 vom 19.9.2018, S. 1.
+[^68]: SR 172.010
+[^69]: Eingefügt durch Ziff. I der V vom 14. Aug. 2019, in Kraft seit 2. Febr. 2020 (AS 2019 2633).
+[^70]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
+[^71]: SR 172.010
+[^72]: Eingefügt durch Ziff. I der V vom 13. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 1837).
+[^73]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. d.
+[^74]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. e.
+[^75]: SR 172.010
+[^76]: Eingefügt durch Ziff. I der V vom 13. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 1837).
+[^77]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. f.
+[^78]: SR 172.010
+[^79]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. g.
+[^80]: SR 192.12
+[^81]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
+[^82]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
+[^83]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
+[^84]: SR 361.0
+[^85]: SR 362.0
+[^86]: SR 0.142.112.681
+[^87]: SR 311.0
+[^88]: SR 321.0
+[^89]: SR 235.1
+[^90]: SR 235.11
+[^91]: SR 120.73
+[^92]: Fassung gemäss Anhang Ziff. 2 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^93]: SR 235.1
+[^94]: Siehe Fussnote zu Art. 1 Abs. 4 Bst. c.
+[^95]: [AS 2008 5441 6273 Ziff. III, 2009 5097 6937 Anhang 4 Ziff. II 6, 2010 1205 5763 5767, 2011 3317, 2012 3817 4891, 2013 2733, 2014 1393, 2015 1849 Ziff. I 2 1867 3035 3723 4237 Ziff. III, 2016 1283 3721, 2017 563 Ziff. I 2 1683 2549 3273]
+[^96]: Die Änderungen können unter AS 2018 3087 konsultiert werden.
+[^97]: SR 0.362.31
+[^98]: SR 0.362.1
+[^99]: SR 0.362.11
+[^100]: SR 0.362.32
+[^101]: SR 0.362.33
+[^102]: SR 0.362.311
