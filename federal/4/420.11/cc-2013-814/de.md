@@ -5,1602 +5,793 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Verordnung vom 29. November 2013 zum Bundesgesetz über die Förderung der Forschung und der Innovation (Forschungs- und Innovationsförderungsverordnung, V-FIFG)"
 short: "V-FIFG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-814-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2013-814-20210101-de-xml-1.xml"
+format: "akn"
 ---
 
 420.11
-Verordnung
-zum Bundesgesetz über die Förderung der Forschung
-und der Innovation
+
+Verordnung<br>zum Bundesgesetz über die Förderung der Forschung <br>und der Innovation
+
 (Forschungs- und Innovationsförderungsverordnung, V-FIFG)
-vom 29. November 2013 (Stand am 1. Januar 2018)
+
+vom 29. November 2013 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 10 Absatz 4 zweiter Satz, 15 Absatz 6, 16 Absatz 6
-zweiter Satz, 19 Absatz 2 Buchstabe d, 23 Absatz 2, 29 Absatz 2, 47 Absatz 1
-und 56 des Bundesgesetzes vom 14. Dezember 20121 über die Förderung
-der Forschung und der Innovation (FIFG)
-sowie auf Artikel 1 Absatz 5 des Innosuisse-Gesetzes vom 17. Juni 20162 (SAFIG),3
+
+gestützt auf die Artikel 10 Absatz 4 zweiter Satz, 15 Absatz 6, 16 Absatz 6 <br>zweiter Satz, 19 Absatz 2 Buchstabe d, 23 Absatz 2, 29 Absatz 2, 47 Absatz 1 <br>und 56 des Bundesgesetzes vom 14. Dezember 2012[^1] über die Förderung <br>der Forschung und der Innovation (FIFG) <br>sowie auf Artikel 1 Absatz 5 des Innosuisse-Gesetzes vom 17. Juni 2016[^2] (SAFIG),[^3]
+
 verordnet:
 
-1. Kapitel:
-Themenorientierte Förderprogramme der Forschungsförderungsinstitutionen und der Schweizerischen Agentur für
-Innovationsförderung4
-1. Abschnitt: Allgemeine Bestimmungen
+# 1. Kapitel: Themenorientierte Förderprogramme der Forschungsförderungsinstitutionen und der Schweizerischen Agentur für Innovationsförderung[^4]
+
+## 1. Abschnitt: Allgemeine Bestimmungen
+
 (Art. 7 Abs. 3 FIFG)
 
-Art. 1
+###### Art. 1 Grundsätze
 
-Grundsätze
+<sup>1</sup> Themenorientierte Förderprogramme müssen einem gesamtschweizerischen Interesse dienen.
 
-1 Themenorientierte Förderprogramme müssen einem gesamtschweizerischen Inte-
+<sup>2</sup>
 
-resse dienen.
-2 Die Durchführung themenorientierter Förderprogramme kann erfolgen:
+Die Durchführung themenorientierter Förderprogramme kann erfolgen:
 
-a.
+- a.
+  über die Förderinstrumente der folgenden Förderorgane (Förderorgane):
+  - 1. der Forschungsförderungsinstitutionen nach Artikel 4 Buchstabe a FIFG,
+  - 2. der Schweizerischen Agentur für Innovationsförderung (Innosuisse[^5]);
+- b. über Sondermassnahmen; diese müssen im Rahmen der Förderzuständigkeiten der Förderorgane getroffen werden.
 
-über die Förderinstrumente der folgenden Förderorgane (Förderorgane):
-1. der Forschungsförderungsinstitutionen nach Artikel 4 Buchstabe a
-FIFG,
-2. der Schweizerischen Agentur für Innovationsförderung (Innosuisse5);
+<sup>3</sup> Themenorientierte Förderprogramme sind befristet.
 
-b.
+<sup>4</sup> Bei Bedarf werden dem Einzelfall angepasste Massnahmen zur Evaluation der Programme, insbesondere zur Wirkungsprüfung, festgelegt.
 
-über Sondermassnahmen; diese müssen im Rahmen der Förderzuständigkeiten der Förderorgane getroffen werden.
+###### Art. 2 Verfahren
 
-AS 2013 4593
-1
-SR 420.1
-2
-SR 420.2
-3
-Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607).
-4
-Ausdruck gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-5
-Ausdruck gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+<sup>1</sup> Der Auftrag zur Durchführung eines themenorientierten Förderprogramms erfolgt gestützt auf den entsprechenden Finanzbeschluss der Bundesversammlung im Rahmen der periodischen Botschaften zur Förderung von Bildung, Forschung und Innovation (BFI) nach Artikel 35 Absatz 1 Buchstabe a FIFG.
 
-1
+<sup>2</sup> In dringlichen Fällen kann für einen Auftrag auch ein Finanzbeschluss mit einer spezifischen Botschaft zur Förderung der Forschung und der Innovation nach Artikel 35 Absatz 1 Buchstabe b FIFG beantragt werden.
 
-420.11
+## 2. Abschnitt: Nationale Forschungsprogramme des Schweizerischen Nationalfonds
 
-Förderung der Forschung und Innovation
-
-3 Themenorientierte Förderprogramme sind befristet.
-4 Bei Bedarf werden dem Einzelfall angepasste Massnahmen zur Evaluation der
-
-Programme, insbesondere zur Wirkungsprüfung, festgelegt.
-Art. 2
-
-Verfahren
-
-1 Der Auftrag zur Durchführung eines themenorientierten Förderprogramms erfolgt
-
-gestützt auf den entsprechenden Finanzbeschluss der Bundesversammlung im Rahmen der periodischen Botschaften zur Förderung von Bildung, Forschung und
-Innovation (BFI) nach Artikel 35 Absatz 1 Buchstabe a FIFG.
-2 In dringlichen Fällen kann für einen Auftrag auch ein Finanzbeschluss mit einer
-
-spezifischen Botschaft zur Förderung der Forschung und der Innovation nach Artikel 35 Absatz 1 Buchstabe b FIFG beantragt werden.
-
-2. Abschnitt:
-Nationale Forschungsprogramme des Schweizerischen Nationalfonds
 (Art. 10 Abs. 2 Bst. c FIFG)
 
-Art. 3
+###### Art. 3 Begriff, Zweck und Gegenstände
 
-Begriff, Zweck und Gegenstände
+<sup>1</sup> Mit den nationalen Forschungsprogrammen (NFP) des Schweizerischen Nationalfonds (SNF) sollen untereinander koordinierte und auf ein gemeinsames Ziel ausgerichtete Forschungsprojekte ausgelöst und durchgeführt werden.
 
-1 Mit den nationalen Forschungsprogrammen (NFP) des Schweizerischen National-
+<sup>2</sup>
 
-fonds (SNF) sollen untereinander koordinierte und auf ein gemeinsames Ziel ausgerichtete Forschungsprojekte ausgelöst und durchgeführt werden.
-2 Als Gegenstand der NFP eignen sich vor allem Problemstellungen:
+Als Gegenstand der NFP eignen sich vor allem Problemstellungen:
 
-a.
+- a. zu deren Lösung die schweizerische Forschung einen besonderen Beitrag leisten kann;
+- b. zu deren Lösung Forschungsbeiträge aus verschiedenen Disziplinen erforderlich sind;
+- c. deren Erforschung innerhalb von etwa fünf Jahren Ergebnisse erwarten lässt, die für die Praxis verwertbar sind.
 
-zu deren Lösung die schweizerische Forschung einen besonderen Beitrag
-leisten kann;
+<sup>3</sup> In begründeten Ausnahmefällen kann ein NFP auch dafür eingesetzt werden, gezielt zusätzliches Forschungspotenzial in der Schweiz zu schaffen.
 
-b.
+<sup>4</sup>
 
-zu deren Lösung Forschungsbeiträge aus verschiedenen Disziplinen erforderlich sind;
+Bei der Auswahl wird auch berücksichtigt, ob:
 
-c.
+- a. die erwarteten Resultate aus dem Programm als wissenschaftliche Grundlage für Regierungs- und Verwaltungsentscheide dienen können;
+- b. das Programm im Rahmen der internationalen Zusammenarbeit durchgeführt werden kann.
 
-deren Erforschung innerhalb von etwa fünf Jahren Ergebnisse erwarten lässt,
-die für die Praxis verwertbar sind.
+###### Art. 4 Einreichung, Sichtung und Priorisierung der Themenvorschläge
 
-3 In
+<sup>1</sup> Die Bundesstellen und jede natürliche oder juristische Person können dem Staatssekretariat für Bildung, Forschung und Innovation (SBFI) Vorschläge für NFP einreichen.
 
-begründeten Ausnahmefällen kann ein NFP auch dafür eingesetzt werden,
-gezielt zusätzliches Forschungspotenzial in der Schweiz zu schaffen.
+<sup>2</sup> Das SBFI sichtet periodisch die eingereichten Vorschläge. Es konsultiert die im interdepartementalen Koordinationsausschuss für Ressortforschung vertretenen Bundesstellen und erstellt gestützt darauf eine Prioritätenliste.
 
-4 Bei der Auswahl wird auch berücksichtigt, ob:
+<sup>3</sup> Es erarbeitet für die hoch priorisierten Themen kurze Programmvorschläge, welche die zugehörigen Fragestellungen präzisieren sowie den massgeblichen Forschungsauftrag und weitere Programmvorgaben darlegen.
 
-2
+###### Art. 5 Prüfung der Machbarkeit, Ausarbeitung der Programmkonzepte[^6]
 
-a.
+<sup>1</sup> Das SBFI beauftragt den SNF, die Programmvorschläge auf ihre Machbarkeit hin zu überprüfen und zu konkretisieren.
 
-die erwarteten Resultate aus dem Programm als wissenschaftliche Grundlage
-für Regierungs- und Verwaltungsentscheide dienen können;
+<sup>2</sup>
 
-b.
+Gestützt auf die Ergebnisse der Machbarkeitsprüfung formuliert der SNF im Programmkonzept für die als machbar befundenen Vorschläge den Forschungsauftrag in wissenschaftlich bearbeitbare Fragen und Problemstellungen aus. Dabei berücksichtigt er die nachfolgenden Eckpunkte des möglichen Programms:
 
-das Programm im Rahmen der internationalen Zusammenarbeit durchgeführt
-werden kann.
+- a. Ziele und Schwerpunkte des Programms;
+- b. Forschungsdauer des Programms;
+- c. Grobaufteilung der finanziellen Mittel auf die Schwerpunkte;
+- d. nationales und internationales Forschungsumfeld;
+- e. Adressatinnen und Adressaten und praktischer Nutzen.[^7]
 
-Forschungs- und Innovationsförderungsverordnung
+<sup>3</sup> Bei wirtschaftsnahen Forschungsthemen stellt der SNF bei der Erstellung der Programmkonzepte die Mitwirkung der Innosuisse sicher.[^8]
 
-Art. 4
+<sup>4</sup> In besonderen Fällen, namentlich bei aktuellen gesellschaftlich relevanten Themen von gesamtschweizerischer Bedeutung, kann das SBFI im Auftrag des Bundesrates oder des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF), in Abweichung vom Verfahren gemäss Artikel 4 Absätze 2 und 3, den SNF direkt mit der Prüfung der Machbarkeit beauftragen. Es teilt dem SNF zu diesem Zweck die Fragestellungen und weitere Vorgaben für das zu prüfende Programm mit.
 
-420.11
+###### Art. 6 Prüfung und Wahl der Programme
 
-Einreichung, Sichtung und Priorisierung der Themenvorschläge
+<sup>1</sup> Das SBFI veranlasst, dass die im interdepartementalen Koordinationsausschuss für Ressortforschung vertretenen Bundesstellen die Programmkonzepte hinsichtlich Relevanz und Dringlichkeit der Programme für Bundesaufgaben prüfen. Es kann zudem eine Stellungnahme des Schweizerischen Wissenschaftsrates (SWR)[^9] einholen.[^10]
 
-1 Die Bundesstellen und jede natürliche oder juristische Person können dem Staats-
+<sup>2</sup> Es unterbreitet dem WBF periodisch eine Auswahl von Vorschlägen für neue Programme.
 
-sekretariat für Bildung, Forschung und Innovation (SBFI) Vorschläge für NFP
-einreichen.
-2 Das SBFI sichtet periodisch die eingereichten Vorschläge. Es konsultiert die im
+<sup>3</sup> Das WBF beantragt dem Bundesrat periodisch die Durchführung von ein bis drei NFP. Dabei berücksichtigt es das in der BFI-Botschaft ausgewiesene und in der Leistungsvereinbarung mit dem SNF festgelegte Finanzvolumen pro Beitragsperiode.
 
-interdepartementalen Koordinationsausschuss für Ressortforschung vertretenen
-Bundesstellen und erstellt gestützt darauf eine Prioritätenliste.
-3 Es erarbeitet für die hoch priorisierten Themen kurze Programmvorschläge, welche
+###### Art. 7[^11] Ausschreibungsunterlagen und Durchführung der Programme
 
-die zugehörigen Fragestellungen präzisieren sowie den massgeblichen Forschungsauftrag und weitere Programmvorgaben darlegen.
-Art. 5
+<sup>1</sup> Der SNF erstellt für jedes Programm eine Ausschreibungsunterlage gemäss dem Entscheid des Bundesrates.
 
-Prüfung der Machbarkeit, Ausarbeitung der Programmkonzepte6
+<sup>2</sup> Er setzt für jedes Programm eine Leitungsgruppe ein oder errichtet eine andere geeignete Leitungsstruktur.
 
-1 Das SBFI beauftragt den SNF, die Programmvorschläge auf ihre Machbarkeit hin
+<sup>3</sup> Das SBFI bezeichnet für jedes Programm Personen innerhalb der Bundesverwaltung (Bundesbeobachterinnen und -beobachter), die zuständig sind für den Informationsfluss und den Wissenstransfer zwischen dem Programm und den betreffenden Ämtern.
 
-zu überprüfen und zu konkretisieren.
-2 Gestützt auf die Ergebnisse der Machbarkeitsprüfung formuliert der SNF im Pro-
+<sup>4</sup> Das WBF genehmigt die Ausschreibungsunterlagen. Es kann diese Kompetenz an das SBFI übertragen. Die interessierten Stellen der Bundesverwaltung werden vor einer Genehmigung konsultiert.
 
-grammkonzept für die als machbar befundenen Vorschläge den Forschungsauftrag
-in wissenschaftlich bearbeitbare Fragen und Problemstellungen aus. Dabei berücksichtigt er die nachfolgenden Eckpunkte des möglichen Programms:
-a.
+<sup>5</sup> Der SNF veröffentlicht die Ausschreibung, evaluiert die eingereichten Projektvorschläge und entscheidet über die im Rahmen der Programme durchzuführenden Projekte.
 
-Ziele und Schwerpunkte des Programms;
+###### Art. 8 Berichterstattung, Wissenstransfer und Wirkungsprüfung
 
-b.
+<sup>1</sup> Der SNF informiert die Öffentlichkeit und die Zielgruppen aus Forschung, Wirtschaft und Gesellschaft regelmässig über den Stand und den Fortgang der Arbeiten in den NFP.
 
-Forschungsdauer des Programms;
+<sup>2</sup> Er ist für den Wissenstransfer der Ergebnisse an die Zielgruppen zuständig.
 
-c.
+<sup>3</sup> Nach Abschluss eines NFP veröffentlicht er eine Zusammenfassung der Hauptergebnisse des Programms.
 
-Grobaufteilung der finanziellen Mittel auf die Schwerpunkte;
+<sup>4</sup> Er erstellt einen Schlussbericht zuhanden des Bundesrates, in dem er darlegt, inwieweit die Ziele des NFP erreicht wurden.
 
-d.
+<sup>5</sup> Das SBFI entscheidet nach Rücksprache mit dem SNF, ob ein abgeschlossenes NFP oder das Instrument NFP an sich einer Wirkungsprüfung unterzogen wird. Es beschliesst nach Rücksprache mit dem SNF die Modalitäten der Prüfung und erteilt die entsprechenden Aufträge.
 
-nationales und internationales Forschungsumfeld;
+###### Art. 9 Ausführungsbestimmungen
 
-e.
+Das WBF regelt in einer Verordnung die Einzelheiten des Verfahrens zur Sichtung und Prüfung der Themen für NFP sowie zur Wirkungsprüfung.
 
-Adressatinnen und Adressaten und praktischer Nutzen.7
+## 3. Abschnitt: Nationale Forschungsschwerpunkte des SNF
 
-3 Bei
-
-wirtschaftsnahen Forschungsthemen stellt der SNF bei der Erstellung der
-Programmkonzepte die Mitwirkung der Innosuisse sicher.8
-
-4 In besonderen Fällen, namentlich bei aktuellen gesellschaftlich relevanten Themen
-
-von gesamtschweizerischer Bedeutung, kann das SBFI im Auftrag des Bundesrates
-oder des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung
-(WBF), in Abweichung vom Verfahren gemäss Artikel 4 Absätze 2 und 3, den SNF
-direkt mit der Prüfung der Machbarkeit beauftragen. Es teilt dem SNF zu diesem
-Zweck die Fragestellungen und weitere Vorgaben für das zu prüfende Programm
-mit.
-
-6
-7
-8
-
-Fassung gemäss Ziff. I der V vom 30. Sept. 2016, in Kraft seit 1. Nov. 2016
-(AS 2016 3565).
-Fassung gemäss Ziff. I der V vom 30. Sept. 2016, in Kraft seit 1. Nov. 2016
-(AS 2016 3565).
-Fassung gemäss Ziff. I der V vom 30. Sept. 2016, in Kraft seit 1. Nov. 2016
-(AS 2016 3565).
-
-3
-
-420.11
-Art. 6
-
-Förderung der Forschung und Innovation
-
-Prüfung und Wahl der Programme
-
-1 Das SBFI veranlasst, dass die im interdepartementalen Koordinationsausschuss für
-
-Ressortforschung vertretenen Bundesstellen die Programmkonzepte hinsichtlich
-Relevanz und Dringlichkeit der Programme für Bundesaufgaben prüfen. Es kann
-zudem eine Stellungnahme des Schweizerischen Wissenschaftsrates (SWR)9 einholen.10
-2 Es unterbreitet dem WBF periodisch eine Auswahl von Vorschlägen für neue
-
-Programme.
-3 Das WBF beantragt dem Bundesrat periodisch die Durchführung von ein bis drei
-
-NFP. Dabei berücksichtigt es das in der BFI-Botschaft ausgewiesene und in der
-Leistungsvereinbarung mit dem SNF festgelegte Finanzvolumen pro Beitragsperiode.
-Art. 711
-
-Ausschreibungsunterlagen und Durchführung der Programme
-
-1 Der SNF erstellt für jedes Programm eine Ausschreibungsunterlage gemäss dem
-
-Entscheid des Bundesrates.
-2 Er setzt für jedes Programm eine Leitungsgruppe ein oder errichtet eine andere
-
-geeignete Leitungsstruktur.
-3 Das SBFI bezeichnet für jedes Programm Personen innerhalb der Bundesverwal-
-
-tung (Bundesbeobachterinnen und -beobachter), die zuständig sind für den Informationsfluss und den Wissenstransfer zwischen dem Programm und den betreffenden
-Ämtern.
-4 Das WBF genehmigt die Ausschreibungsunterlagen. Es kann diese Kompetenz an
-
-das SBFI übertragen. Die interessierten Stellen der Bundesverwaltung werden vor
-einer Genehmigung konsultiert.
-5 Der SNF veröffentlicht die Ausschreibung, evaluiert die eingereichten Projektvor-
-
-schläge und entscheidet über die im Rahmen der Programme durchzuführenden
-Projekte.
-Art. 8
-
-Berichterstattung, Wissenstransfer und Wirkungsprüfung
-
-1 Der SNF informiert die Öffentlichkeit und die Zielgruppen aus Forschung, Wirt-
-
-schaft und Gesellschaft regelmässig über den Stand und den Fortgang der Arbeiten
-in den NFP.
-2 Er ist für den Wissenstransfer der Ergebnisse an die Zielgruppen zuständig.
-3 Nach Abschluss eines NFP veröffentlicht er eine Zusammenfassung der Haupter-
-
-gebnisse des Programms.
-9
-10
-11
-
-4
-
-Ausdruck gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 30. Sept. 2016, in Kraft seit 1. Nov. 2016
-(AS 2016 3565).
-Fassung gemäss Ziff. I der V vom 30. Sept. 2016, in Kraft seit 1. Nov. 2016
-(AS 2016 3565).
-
-Forschungs- und Innovationsförderungsverordnung
-
-420.11
-
-4 Er
-
-erstellt einen Schlussbericht zuhanden des Bundesrates, in dem er darlegt,
-inwieweit die Ziele des NFP erreicht wurden.
-
-5 Das SBFI entscheidet nach Rücksprache mit dem SNF, ob ein abgeschlossenes
-
-NFP oder das Instrument NFP an sich einer Wirkungsprüfung unterzogen wird. Es
-beschliesst nach Rücksprache mit dem SNF die Modalitäten der Prüfung und erteilt
-die entsprechenden Aufträge.
-Art. 9
-
-Ausführungsbestimmungen
-
-Das WBF regelt in einer Verordnung die Einzelheiten des Verfahrens zur Sichtung
-und Prüfung der Themen für NFP sowie zur Wirkungsprüfung.
-
-3. Abschnitt: Nationale Forschungsschwerpunkte des SNF
 (Art. 10 Abs. 2 Bst. c FIFG)
 
-Art. 10
+###### Art. 10 Begriff und Zweck
 
-Begriff und Zweck
+<sup>1</sup>
 
-1 Ein nationaler Forschungsschwerpunkt (NFS) hat folgende Eigenschaften:
+Ein nationaler Forschungsschwerpunkt (NFS) hat folgende Eigenschaften:
 
-a.
+- a. Er ist ein Forschungsvorhaben von gesamtschweizerischer Bedeutung und ist einem klar bezeichneten und thematisch abgegrenzten Forschungsgebiet zugeordnet.
+- b. Er ist an einer oder mehreren Heiminstitutionen angesiedelt und verfügt über ein Netz von Partnern und Partnerinstitutionen innerhalb oder ausserhalb des Hochschulbereichs.
 
-Er ist ein Forschungsvorhaben von gesamtschweizerischer Bedeutung und
-ist einem klar bezeichneten und thematisch abgegrenzten Forschungsgebiet
-zugeordnet.
+<sup>2</sup> Als Heiminstitutionen kommen nur Hochschulforschungsstätten in Frage.
 
-b.
+<sup>3</sup> Alleinige Heiminstitution können nur Institutionen sein, die sämtliche Ziele des jeweiligen NFS nach Absatz 4 in eigener Kompetenz erfüllen können.
 
-Er ist an einer oder mehreren Heiminstitutionen angesiedelt und verfügt über
-ein Netz von Partnern und Partnerinstitutionen innerhalb oder ausserhalb des
-Hochschulbereichs.
+<sup>4</sup>
 
-2 Als Heiminstitutionen kommen nur Hochschulforschungsstätten in Frage.
-3 Alleinige Heiminstitution können nur Institutionen sein, die sämtliche Ziele des
+Mit der Errichtung eines NFS werden namentlich die folgenden Ziele angestrebt:
 
-jeweiligen NFS nach Absatz 4 in eigener Kompetenz erfüllen können.
-4 Mit der Errichtung eines NFS werden namentlich die folgenden Ziele angestrebt:
+- a. die Erhaltung und nachhaltige Stärkung der Position der Schweiz in strategisch wichtigen Forschungsbereichen durch Förderung der Forschung von höchster Qualität;
+- b. die nachhaltige Erneuerung und Optimierung innovativer Forschungsstrukturen durch den Aufbau zusätzlicher Lehr- und Forschungskapazitäten, die Förderung der Arbeitsteilung und die Koordination unter den Forschungsinstitutionen sowie deren internationale Vernetzung;
+- c. die Umsetzung einer kohärenten Strategie der Forschung, des Wissens- und Technologietransfers, der Ausbildung des wissenschaftlichen Nachwuchses sowie der Wissenschaftskommunikation.
 
-a.
+###### Art. 11 Dauer
 
-die Erhaltung und nachhaltige Stärkung der Position der Schweiz in strategisch wichtigen Forschungsbereichen durch Förderung der Forschung von
-höchster Qualität;
+<sup>1</sup> Ein NFS hat eine Laufzeit von höchstens zwölf Jahren.
 
-b.
+<sup>2</sup> Die Laufzeit ist in höchstens vierjährige Finanzierungsperioden unterteilt.
 
-die nachhaltige Erneuerung und Optimierung innovativer Forschungsstrukturen durch den Aufbau zusätzlicher Lehr- und Forschungskapazitäten, die
-Förderung der Arbeitsteilung und die Koordination unter den Forschungsinstitutionen sowie deren internationale Vernetzung;
+###### Art. 12 Organisation
 
-c.
+<sup>1</sup> Die in der Heiminstitution angesiedelte NFS-Leitung leitet den NFS in organisatorischer und wissenschaftlicher Hinsicht.
 
-die Umsetzung einer kohärenten Strategie der Forschung, des Wissens- und
-Technologietransfers, der Ausbildung des wissenschaftlichen Nachwuchses
-sowie der Wissenschaftskommunikation.
+<sup>2</sup>
 
-Art. 11
+Sie trifft im Rahmen des NFS-Vertrags (Art. 15) selbstständig Entscheide. Ihr obliegen namentlich:
 
-Dauer
+- a. die Koordination aller am NFS beteiligten Partnerinstitutionen und Forschergruppen;
+- b. die wissenschaftliche Leitung und Gesamtausrichtung des NFS;
+- c. die operative Steuerung des NFS sowie die Zuteilung und Kontrolle der Finanzmittel.
 
-1 Ein NFS hat eine Laufzeit von höchstens zwölf Jahren.
-2 Die Laufzeit ist in höchstens vierjährige Finanzierungsperioden unterteilt.
+<sup>3</sup> Die Heiminstitutionen optimieren und verstärken ihre Forschungsstrukturen in den jeweiligen Forschungsgebieten des NFS. Sie liefern zudem angemessene Eigenbeiträge an die Finanzierung des NFS, namentlich für die NFS-Leitung.
 
-5
+###### Art. 13 Auswahl- und Entscheidverfahren
 
-420.11
-Art. 12
+<sup>1</sup> Der SNF führt im Auftrag des WBF die Ausschreibung für die NFS durch.
 
-Förderung der Forschung und Innovation
+<sup>2</sup> Das Auswahl- und Entscheidverfahren läuft über zwei Stufen: zuerst über Skizzen und anschliessend über Gesuche.
 
-Organisation
+<sup>3</sup> Der SNF ist für die wissenschaftliche und die strukturelle Beurteilung der Eingaben nach den Zielen von Artikel 10 Absatz 4 verantwortlich. Dazu zieht er internationale Expertinnen und Experten bei.
 
-1 Die in der Heiminstitution angesiedelte NFS-Leitung leitet den NFS in organisato-
+<sup>4</sup> Er empfiehlt dem SBFI eine Auswahl wissenschaftlich und strukturell hoch bewerteter Gesuche für NFS zur Durchführung.
 
-rischer und wissenschaftlicher Hinsicht.
-2 Sie trifft im Rahmen des NFS-Vertrags (Art. 15) selbstständig Entscheide. Ihr
+<sup>5</sup>
 
-obliegen namentlich:
-a.
+Das SBFI ist für die forschungs- und hochschulpolitische Beurteilung zuständig. Im Rahmen des Auswahl- und Entscheidverfahrens:
 
-die Koordination aller am NFS beteiligten Partnerinstitutionen und Forschergruppen;
+- a. leitet es die erforderlichen Abklärungen und Verhandlungen mit den involvierten Hochschulen und Forschungsinstitutionen;
+- b. holt es die Stellungnahme der im interdepartementalen Koordinationsausschuss für die Ressortforschung vertretenen Bundesstellen hinsichtlich der Bedeutung der Vorhaben für Bundesaufgaben ein;
+- c. holt es die Stellungnahme der Innosuisse hinsichtlich der Bedeutung der Vorhaben für die Innovationsförderung ein;
+- d. hält es Rücksprache mit dem SNF hinsichtlich finanzieller und struktureller Auflagen;
+- e. holt es die Stellungnahme des SWR hinsichtlich der Gesamtbewertung der Vorhaben ein.
 
-b.
+<sup>6</sup> Es stellt dem WBF einen begründeten Antrag zur Errichtung von NFS.
 
-die wissenschaftliche Leitung und Gesamtausrichtung des NFS;
+<sup>7</sup> Das WBF entscheidet über die zu errichtenden NFS. Dabei legt es für jeden NFS die Auflagen und den Finanzrahmen für die erste Beitragsperiode fest.
 
-c.
+###### Art. 14 Eröffnung der Entscheide
 
-die operative Steuerung des NFS sowie die Zuteilung und Kontrolle der Finanzmittel.
+<sup>1</sup> Der SNF eröffnet seine Verfügungen über Gesuche, die er nicht zur Durchführung empfiehlt.
 
-3 Die Heiminstitutionen optimieren und verstärken ihre Forschungsstrukturen in den
+<sup>2</sup> Das WBF eröffnet seine Verfügungen über Gesuche, die der SNF zur Durchführung empfiehlt.
 
-jeweiligen Forschungsgebieten des NFS. Sie liefern zudem angemessene Eigenbeiträge an die Finanzierung des NFS, namentlich für die NFS-Leitung.
-Art. 13
+###### Art. 15 NFS-Vertrag
 
-Auswahl- und Entscheidverfahren
+<sup>1</sup> Der SNF, die Heiminstitutionen und die NFS-Leitung schliessen für jede Finanzierungsperiode einen NFS-Vertrag ab.
 
-1 Der SNF führt im Auftrag des WBF die Ausschreibung für die NFS durch.
-2 Das Auswahl- und Entscheidverfahren läuft über zwei Stufen: zuerst über Skizzen
+<sup>2</sup> Der SNF unterbreitet den Vertrag vor dessen Unterzeichnung dem SBFI zur Genehmigung. Dieses prüft die vorgesehenen Regelungen hinsichtlich der Einhaltung des gesetzten Finanzrahmens, der Auflagen und der damit verbundenen Rechte und Pflichten der Beteiligten.
 
-und anschliessend über Gesuche.
-3 Der SNF ist für die wissenschaftliche und die strukturelle Beurteilung der Einga-
+###### Art. 16 Durchführung der NFS
 
-ben nach den Zielen von Artikel 10 Absatz 4 verantwortlich. Dazu zieht er internationale Expertinnen und Experten bei.
-4 Er empfiehlt dem SBFI eine Auswahl wissenschaftlich und strukturell hoch bewer-
+<sup>1</sup> Der SNF finanziert, begleitet und überwacht die NFS.
 
-teter Gesuche für NFS zur Durchführung.
-5 Das SBFI ist für die forschungs- und hochschulpolitische Beurteilung zuständig.
+<sup>2</sup> Er entscheidet nach einer abgelaufenen Finanzierungsperiode über die Verlängerung der Unterstützung gestützt auf ein Gesuch der NFS-Leitung. Einem solchen Gesuch muss ein Schreiben der Heiminstitutionen beiliegen, in dem diese ihre finanzielle Ausstattung des NFS und ihre strukturellen Ausbaupläne zusichern. Der SNF berücksichtigt bei seinem Entscheid auch die Ergebnisse seiner Zwischenevaluation.
 
-Im Rahmen des Auswahl- und Entscheidverfahrens:
-a.
+<sup>3</sup> Heisst der SNF ein Verlängerungsgesuch gut, so wird für die neue Beitragsperiode ein neuer Vertrag nach Artikel 15 geschlossen.
 
-leitet es die erforderlichen Abklärungen und Verhandlungen mit den involvierten Hochschulen und Forschungsinstitutionen;
+###### Art. 17 Monitoring, Berichterstattung und Evaluation
 
-b.
+<sup>1</sup> Der SNF sorgt für ein kontinuierliches Monitoring der laufenden NFS. Er setzt für das Monitoring jedes NFS ein internationales Begleitkomitee ein.
 
-holt es die Stellungnahme der im interdepartementalen Koordinationsausschuss für die Ressortforschung vertretenen Bundesstellen hinsichtlich der
-Bedeutung der Vorhaben für Bundesaufgaben ein;
+<sup>2</sup> Er erarbeitet für jeden abgeschlossenen NFS einen Schlussbericht. Dieser erhält den finanziellen Abschluss sowie einen Bericht über die wissenschaftlichen und die strukturellen Ergebnisse. Er nimmt darin eine abschliessende Bewertung hinsichtlich der mit dem NFS verfolgten Hauptziele vor. Dazu stützt er sich auf entsprechende Schlussberichte der NFS-Leitung sowie auf die Beurteilung des internationalen Begleitkomitees.
 
-c.
+<sup>3</sup> Das SBFI entscheidet nach Rücksprache mit dem SNF, ob ein abgeschlossener NFS oder eine abgeschlossene NFS-Serie oder das Instrument NFS an sich im Auftrag des SBFI einer umfassenden Wirkungsprüfung unter der Leitfrage der Zielerreichung unterzogen wird. Es entscheidet nach Rücksprache mit dem SNF über die Modalitäten einer allfälligen Prüfung und erteilt die entsprechenden Aufträge.
 
-holt es die Stellungnahme der Innosuisse hinsichtlich der Bedeutung der
-Vorhaben für die Innovationsförderung ein;
+###### Art. 18 Abbruch von NFS
 
-d.
+<sup>1</sup> Heisst der SNF ein Verlängerungsgesuch für einen NFS nicht gut, so beantragt er dem WBF dessen Abbruch.
 
-hält es Rücksprache mit dem SNF hinsichtlich finanzieller und struktureller
-Auflagen;
+<sup>2</sup> Das WBF entscheidet vor Ablauf einer Finanzierungsperiode darüber, ob der NFS nach Ablauf der Finanzierungsperiode weitergeführt wird. Das Entscheidverfahren richtet sich sinngemäss nach den Bestimmungen von Artikel 13 Absätze 2–7.
 
-e.
+<sup>3</sup> Sofern die Umstände es erfordern, kann das WBF auf Antrag des SNF auch entscheiden, dass ein NFS während einer laufenden Finanzierungsperiode abgebrochen wird.
 
-holt es die Stellungnahme des SWR hinsichtlich der Gesamtbewertung der
-Vorhaben ein.
+<sup>4</sup> Der SNF gewährt im Falle eines Abbruchs eines NFS eine Auslauffinanzierung von höchstens zwölf Monaten.
 
-6 Es stellt dem WBF einen begründeten Antrag zur Errichtung von NFS.
-7 Das WBF entscheidet über die zu errichtenden NFS. Dabei legt es für jeden NFS
-
-die Auflagen und den Finanzrahmen für die erste Beitragsperiode fest.
-
-6
-
-Forschungs- und Innovationsförderungsverordnung
-
-Art. 14
-
-420.11
-
-Eröffnung der Entscheide
-
-1 Der SNF eröffnet seine Verfügungen über Gesuche, die er nicht zur Durchführung
-
-empfiehlt.
-2 Das WBF eröffnet seine Verfügungen über Gesuche, die der SNF zur Durchfüh-
-
-rung empfiehlt.
-Art. 15
-
-NFS-Vertrag
-
-1 Der SNF, die Heiminstitutionen und die NFS-Leitung schliessen für jede Finanzie-
-
-rungsperiode einen NFS-Vertrag ab.
-2 Der SNF unterbreitet den Vertrag vor dessen Unterzeichnung dem SBFI zur Ge-
-
-nehmigung. Dieses prüft die vorgesehenen Regelungen hinsichtlich der Einhaltung
-des gesetzten Finanzrahmens, der Auflagen und der damit verbundenen Rechte und
-Pflichten der Beteiligten.
-Art. 16
-
-Durchführung der NFS
-
-1 Der SNF finanziert, begleitet und überwacht die NFS.
-2 Er entscheidet nach einer abgelaufenen Finanzierungsperiode über die Verlänge-
-
-rung der Unterstützung gestützt auf ein Gesuch der NFS-Leitung. Einem solchen
-Gesuch muss ein Schreiben der Heiminstitutionen beiliegen, in dem diese ihre
-finanzielle Ausstattung des NFS und ihre strukturellen Ausbaupläne zusichern. Der
-SNF berücksichtigt bei seinem Entscheid auch die Ergebnisse seiner Zwischenevaluation.
-3 Heisst der SNF ein Verlängerungsgesuch gut, so wird für die neue Beitragsperiode
-ein neuer Vertrag nach Artikel 15 geschlossen.
-
-Art. 17
-
-Monitoring, Berichterstattung und Evaluation
-
-1 Der SNF sorgt für ein kontinuierliches Monitoring der laufenden NFS. Er setzt für
-
-das Monitoring jedes NFS ein internationales Begleitkomitee ein.
-2 Er erarbeitet für jeden abgeschlossenen NFS einen Schlussbericht. Dieser erhält
-
-den finanziellen Abschluss sowie einen Bericht über die wissenschaftlichen und die
-strukturellen Ergebnisse. Er nimmt darin eine abschliessende Bewertung hinsichtlich
-der mit dem NFS verfolgten Hauptziele vor. Dazu stützt er sich auf entsprechende
-Schlussberichte der NFS-Leitung sowie auf die Beurteilung des internationalen
-Begleitkomitees.
-3 Das SBFI entscheidet nach Rücksprache mit dem SNF, ob ein abgeschlossener
-
-NFS oder eine abgeschlossene NFS-Serie oder das Instrument NFS an sich im
-Auftrag des SBFI einer umfassenden Wirkungsprüfung unter der Leitfrage der
-Zielerreichung unterzogen wird. Es entscheidet nach Rücksprache mit dem SNF
-über die Modalitäten einer allfälligen Prüfung und erteilt die entsprechenden Aufträge.
-
-7
-
-420.11
-
-Förderung der Forschung und Innovation
-
-Art. 18
-
-Abbruch von NFS
-
-1 Heisst der SNF ein Verlängerungsgesuch für einen NFS nicht gut, so beantragt er
-
-dem WBF dessen Abbruch.
-2 Das WBF entscheidet vor Ablauf einer Finanzierungsperiode darüber, ob der NFS
-
-nach Ablauf der Finanzierungsperiode weitergeführt wird. Das Entscheidverfahren
-richtet sich sinngemäss nach den Bestimmungen von Artikel 13 Absätze 2–7.
-3 Sofern die Umstände es erfordern, kann das WBF auf Antrag des SNF auch ent-
-
-scheiden, dass ein NFS während einer laufenden Finanzierungsperiode abgebrochen
-wird.
-4 Der SNF gewährt im Falle eines Abbruchs eines NFS eine Auslauffinanzierung
-
-von höchstens zwölf Monaten.
-Art. 19
-
-Verfahren
+###### Art. 19 Verfahren
 
 Das WBF regelt in einer Verordnung die Einzelheiten des Verfahrens zur Ausschreibung, Auswahl und Evaluation der NFS.
 
-2. Kapitel: Forschungsförderung durch die Bundesverwaltung
-1. Abschnitt:
-Beiträge an Forschungseinrichtungen von nationaler Bedeutung
+# 2. Kapitel: Forschungsförderung durch die Bundesverwaltung
+
+## 1. Abschnitt: Beiträge an Forschungseinrichtungen von nationaler Bedeutung
+
 (Art. 15 FIFG)
 
-Art. 20
+###### Art. 20 Gesuchs- und Prüfverfahren; Entscheid
 
-Gesuchs- und Prüfverfahren; Entscheid
+<sup>1</sup> Forschungseinrichtungen reichen ihre Gesuche um Beiträge dem SBFI ein.
 
-1 Forschungseinrichtungen reichen ihre Gesuche um Beiträge dem SBFI ein.
-2 Das Gesuch muss enthalten:
+<sup>2</sup>
 
-a.
+Das Gesuch muss enthalten:
 
-Angaben über Aufgaben und Organisation der gesuchstellenden Einrichtung;
+- a. Angaben über Aufgaben und Organisation der gesuchstellenden Einrichtung;
+- b. eine Darstellung der gegenwärtigen und der geplanten Tätigkeiten und der Gründe, warum dafür ein Bundesbeitrag geleistet werden soll;
+- c. eine Übersicht über die zur Erfüllung der Aufgaben benötigten Aufwendungen, die finanzielle Situation und die vom Bund erwarteten Leistungen.
 
-b.
+<sup>3</sup> Das WBF regelt das Prüfverfahren in einer Verordnung.
 
-eine Darstellung der gegenwärtigen und der geplanten Tätigkeiten und der
-Gründe, warum dafür ein Bundesbeitrag geleistet werden soll;
+<sup>4</sup> Es entscheidet im Rahmen des verfügbaren Kredits über die Beiträge.
 
-c.
+###### Art. 21 Bemessung der Beiträge für Forschungsinfrastrukturen <br>und Forschungsinstitutionen
 
-eine Übersicht über die zur Erfüllung der Aufgaben benötigten Aufwendungen, die finanzielle Situation und die vom Bund erwarteten Leistungen.
+<sup>1</sup> Die Beitragssätze nach Artikel 15 Absatz 5 FIFG sowie die im Einzelfall massgeblichen Beitragssätze gelten als Durchschnittswerte für die jeweilige BFI-Periode.
 
-3 Das WBF regelt das Prüfverfahren in einer Verordnung.
-4 Es entscheidet im Rahmen des verfügbaren Kredits über die Beiträge.
+<sup>2</sup> Die Kostenbeteiligung der Kantone, der anderen öffentlichen Gemeinwesen, der Hochschulen und der Privaten kann in Form von Geld- oder Sachleistungen erfolgen.
 
-Art. 21
+<sup>3</sup> Eine Kostenbeteiligung ausschliesslich über Sachleistungen ist nur bei Hochschulen zulässig.
 
-Bemessung der Beiträge für Forschungsinfrastrukturen
-und Forschungsinstitutionen
+<sup>4</sup> Im Falle von Sachleistungen müssen diese zudem eindeutig als Einnahmen der Forschungsinfrastruktur oder der Forschungsinstitution ausweisbar sein.
 
-1 Die Beitragssätze nach Artikel 15 Absatz 5 FIFG sowie die im Einzelfall massge-
+###### Art. 22 Bemessung der Beiträge für Technologiekompetenzzentren
 
-blichen Beitragssätze gelten als Durchschnittswerte für die jeweilige BFI-Periode.
-2 Die Kostenbeteiligung der Kantone, der anderen öffentlichen Gemeinwesen, der
+<sup>1</sup> Die Beitragssätze nach Artikel 15 Absatz 5 FIFG sowie die im Einzelfall massgeblichen Beitragssätze gelten als Durchschnittswerte für die jeweilige BFI-Periode.
 
-Hochschulen und der Privaten kann in Form von Geld- oder Sachleistungen erfolgen.
-8
+<sup>2</sup> Die Kostenbeteiligung der Kantone, der anderen öffentlichen Gemeinwesen, der Hochschulen und der Privaten und die Beiträge der Wirtschaft aus Forschungs- und Entwicklungskooperationen können in Form von Geld- oder Sachleistungen erfolgen.
 
-Forschungs- und Innovationsförderungsverordnung
+<sup>3</sup> Eine Kostenbeteiligung ausschliesslich über Sachleistungen ist nur bei Hochschulen zulässig.
 
-420.11
+<sup>4</sup> Im Falle von Sachleistungen müssen diese zudem eindeutig als Einnahmen des Technologiekompetenzzentrums ausweisbar sein.
 
-3 Eine Kostenbeteiligung ausschliesslich über Sachleistungen ist nur bei Hochschu-
+<sup>5</sup> Neue Aktivitätsgebiete im Sinne von Artikel 15 Absatz 6 FIFG müssen von bestehenden Forschungsschwerpunkten anderer Hochschulforschungsstätten abgrenzbar und von nationaler Bedeutung sein.
 
-len zulässig.
-4 Im Falle von Sachleistungen müssen diese zudem eindeutig als Einnahmen der
+<sup>6</sup> Beim Aufbau neuer Aktivitätsgebiete können bei der Berechnung der Grundfinanzierung allfällige kompetitive Forschungsmittel während höchstens zweier BFI-Perioden berücksichtigt werden. Die Anrechnung der entsprechenden Forschungsmittel setzt voraus, dass diese dem neuen Aktivitätsgebiet zugeordnet werden können.
 
-Forschungsinfrastruktur oder der Forschungsinstitution ausweisbar sein.
-Art. 22
+###### Art. 23 Weitere Voraussetzungen für Beiträge <br>an Technologiekompetenzzentren
 
-Bemessung der Beiträge für Technologiekompetenzzentren
+Für die Gewährung von Beiträgen an Technologiekompetenzzentren, die im Rahmen ihrer Aufgaben nach Artikel 15 Absatz 4 Buchstabe a FIFG eigene Start-ups gründen oder sich an deren Gründung beteiligen, gelten die folgenden weiteren Voraussetzungen:
 
-1 Die Beitragssätze nach Artikel 15 Absatz 5 FIFG sowie die im Einzelfall massge-
+- a. Das Technologiekompetenzzentrum gründet eigene Start-ups oder beteiligt sich an der Gründung von Start-ups nur dann, wenn die entsprechende Technologie (Produkte oder Verfahren) im Rahmen eines seiner Forschungsprogramme entwickelt oder verbessert wurde.
+- b. Es gründet eigene Start-ups nur dann, wenn am Forschungsprogramm nach Buchstabe a beteiligte Industriepartner auf die wirtschaftliche Verwertung des generierten geistigen Eigentums verzichten.
+- c. Es erbringt zugunsten des Start-up keine Geldleistungen und keine nicht abgegoltenen Sachleistungen. Hingegen kann es dem jeweiligen Start-up aus dem massgeblichen Forschungsprojekt generiertes geistiges Eigentum sowie zugehörige Nutzungsrechte unentgeltlich übertragen.
+- d. Es weist Einkünfte aus Patentverkäufen, Lizenzzahlungen und Veräusserungen von Beteiligungen an Start-ups aus und investiert diese nachweislich in den ordentlichen Betrieb.
 
-blichen Beitragssätze gelten als Durchschnittswerte für die jeweilige BFI-Periode.
-2 Die Kostenbeteiligung der Kantone, der anderen öffentlichen Gemeinwesen, der
+## 2. Abschnitt: Ressortforschung des Bundes
 
-Hochschulen und der Privaten und die Beiträge der Wirtschaft aus Forschungs- und
-Entwicklungskooperationen können in Form von Geld- oder Sachleistungen erfolgen.
-3 Eine Kostenbeteiligung ausschliesslich über Sachleistungen ist nur bei Hochschu-
-
-len zulässig.
-4 Im Falle von Sachleistungen müssen diese zudem eindeutig als Einnahmen des
-
-Technologiekompetenzzentrums ausweisbar sein.
-5 Neue Aktivitätsgebiete im Sinne von Artikel 15 Absatz 6 FIFG müssen von beste-
-
-henden Forschungsschwerpunkten anderer Hochschulforschungsstätten abgrenzbar
-und von nationaler Bedeutung sein.
-6 Beim Aufbau neuer Aktivitätsgebiete können bei der Berechnung der Grundfinan-
-
-zierung allfällige kompetitive Forschungsmittel während höchstens zweier BFIPerioden berücksichtigt werden. Die Anrechnung der entsprechenden Forschungsmittel setzt voraus, dass diese dem neuen Aktivitätsgebiet zugeordnet werden können.
-Art. 23
-
-Weitere Voraussetzungen für Beiträge
-an Technologiekompetenzzentren
-
-Für die Gewährung von Beiträgen an Technologiekompetenzzentren, die im Rahmen ihrer Aufgaben nach Artikel 15 Absatz 4 Buchstabe a FIFG eigene Start-ups
-gründen oder sich an deren Gründung beteiligen, gelten die folgenden weiteren
-Voraussetzungen:
-a.
-
-Das Technologiekompetenzzentrum gründet eigene Start-ups oder beteiligt
-sich an der Gründung von Start-ups nur dann, wenn die entsprechende
-Technologie (Produkte oder Verfahren) im Rahmen eines seiner Forschungsprogramme entwickelt oder verbessert wurde.
-
-b.
-
-Es gründet eigene Start-ups nur dann, wenn am Forschungsprogramm nach
-Buchstabe a beteiligte Industriepartner auf die wirtschaftliche Verwertung
-des generierten geistigen Eigentums verzichten.
-
-c.
-
-Es erbringt zugunsten des Start-up keine Geldleistungen und keine nicht abgegoltenen Sachleistungen. Hingegen kann es dem jeweiligen Start-up aus
-dem massgeblichen Forschungsprojekt generiertes geistiges Eigentum sowie
-zugehörige Nutzungsrechte unentgeltlich übertragen.
-9
-
-420.11
-d.
-
-Förderung der Forschung und Innovation
-
-Es weist Einkünfte aus Patentverkäufen, Lizenzzahlungen und Veräusserungen von Beteiligungen an Start-ups aus und investiert diese nachweislich in
-den ordentlichen Betrieb.
-
-2. Abschnitt: Ressortforschung des Bundes
 (Art. 16 FIFG)
 
-Art. 24
+###### Art. 24 Bundesmittel für die Ressortforschung
 
-Bundesmittel für die Ressortforschung
+<sup>1</sup> Bundesbeiträge zur Durchführung von Forschungsprogrammen sowie Overheadbeiträge nach Artikel 39 werden im Rahmen von Verträgen oder von Verfügungen festgelegt.
 
-1 Bundesbeiträge zur Durchführung von Forschungsprogrammen sowie Overhead-
+<sup>2</sup> Im Falle von Auftragsforschung vergütet die Bundesverwaltung Aufwendungen, die zur Vertragserfüllung notwendig sind.
 
-beiträge nach Artikel 39 werden im Rahmen von Verträgen oder von Verfügungen
-festgelegt.
-2 Im Falle von Auftragsforschung vergütet die Bundesverwaltung Aufwendungen,
+###### Art. 25 Qualitätssicherung und Verwertung der Ressortforschungsresultate
 
-die zur Vertragserfüllung notwendig sind.
-Art. 25
+<sup>1</sup> Der interdepartementale Koordinationsausschuss für die Ressortforschung berücksichtigt beim Erlass seiner Richtlinien über die Qualitätssicherung die Grundsätze der Qualitätssicherung der Förderorgane.
 
-Qualitätssicherung und Verwertung der Ressortforschungsresultate
+<sup>2</sup> Die Bundesstellen regeln in den Verträgen oder den Verfügungen im Bereich der Ressortforschung die Rechte an den gewonnenen Forschungsresultaten und deren Nutzung.
 
-1 Der interdepartementale Koordinationsausschuss für die Ressortforschung berück-
+# 3. Kapitel: Innovationsförderung
 
-sichtigt beim Erlass seiner Richtlinien über die Qualitätssicherung die Grundsätze
-der Qualitätssicherung der Förderorgane.
-2 Die Bundesstellen regeln in den Verträgen oder den Verfügungen im Bereich der
+(Art. 18–25 FIFG; Art. 23 SAFIG)[^12]
 
-Ressortforschung die Rechte an den gewonnenen Forschungsresultaten und deren
-Nutzung.
+###### Art. 26 Grundlagen für die Innovationsförderung (Art. 18 Abs. 3 FIFG)
 
-3. Kapitel: Innovationsförderung
-(Art. 18–25 FIFG; Art. 23 SAFIG)12
+<sup>1</sup> Das SBFI erarbeitet Grundlagen für die Innovationsförderung, namentlich die innovationspolitische Strategie, und unterbreitet sie dem Bundesrat alle vier Jahre im Rahmen der BFI-Botschaft.
 
-Art. 26
+<sup>2</sup> Es koordiniert sich dabei mit der Innosuisse sowie mit anderen Bundesstellen und sichert in geeigneter Form den Einbezug der Wirtschaft sowie der Hochschulorgane.[^13]
 
-Grundlagen für die Innovationsförderung
-(Art. 18 Abs. 3 FIFG)
-
-1 Das
-
-SBFI erarbeitet Grundlagen für die Innovationsförderung, namentlich die
-innovationspolitische Strategie, und unterbreitet sie dem Bundesrat alle vier Jahre im
-Rahmen der BFI-Botschaft.
-
-2 Es koordiniert sich dabei mit der Innosuisse sowie mit anderen Bundesstellen und
-
-sichert in geeigneter Form den Einbezug der Wirtschaft sowie der Hochschulorgane.13
-
-12
-13
-
-10
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607).
-
-Forschungs- und Innovationsförderungsverordnung
-
-Art. 26a14
-
-420.11
-
-Sitz der Innosuisse
-(Art. 1 Abs. 5 SAFIG)
+###### Art. 26a[^14] Sitz der Innosuisse (Art. 1 Abs. 5 SAFIG)
 
 Die Innosuisse hat ihren Sitz in Bern.
-Art. 27
 
-Evaluation der Innovationsförderung
-(Art. 18 Abs. 4 FIFG)
+###### Art. 27 Evaluation der Innovationsförderung (Art. 18 Abs. 4 FIFG)
 
-1 Das SBFI stellt die Evaluation der Wirksamkeit und der Effizienz der Innovations-
+<sup>1</sup> Das SBFI stellt die Evaluation der Wirksamkeit und der Effizienz der Innovationsförderung sicher.
 
-förderung sicher.
-2 Es erstattet dem Bundesrat über das Ergebnis alle vier Jahre im Rahmen der BFI-
+<sup>2</sup> Es erstattet dem Bundesrat über das Ergebnis alle vier Jahre im Rahmen der BFI-Botschaft Bericht.
 
-Botschaft Bericht.
-Art. 2815
-Art. 29
+###### Art. 28[^15]
 
-Beiträge der Innosuisse für Innovationsprojekte
-(Art. 19 FIFG)16
+###### Art. 29 Beiträge der Innosuisse für Innovationsprojekte (Art. 19 FIFG)[^16]
 
-Die Innosuisse unterstützt Innovationsprojekte mit Beiträgen nur dann, wenn die
-beteiligten Umsetzungspartner aufzeigen, dass eine wirkungsvolle Umsetzung der
-Forschungsergebnisse eines Projekts am Markt oder für die Gesellschaft erwartet
-werden kann. Dabei sind zu berücksichtigen:
-a.
+Die Innosuisse unterstützt Innovationsprojekte mit Beiträgen nur dann, wenn die beteiligten Umsetzungspartner aufzeigen, dass eine wirkungsvolle Umsetzung der Forschungsergebnisse eines Projekts am Markt oder für die Gesellschaft erwartet werden kann. Dabei sind zu berücksichtigen:
 
-die voraussichtlichen Auswirkungen des Projekts auf die Wettbewerbsfähigkeit der Umsetzungspartner oder auf die Volkswirtschaft;
+- a. die voraussichtlichen Auswirkungen des Projekts auf die Wettbewerbsfähigkeit der Umsetzungspartner oder auf die Volkswirtschaft;
+- b. die mit der Umsetzung verbundene voraussichtliche Wertschöpfung in der Schweiz;
+- c. der beim Umsetzungspartner voraussichtlich resultierende wirtschaftliche oder gesellschaftliche Nutzen.
 
-b.
+###### Art. 30 Beteiligung der Umsetzungspartner (Art. 19 Abs. 2 Bst. d FIFG)
 
-die mit der Umsetzung verbundene voraussichtliche Wertschöpfung in der
-Schweiz;
+<sup>1</sup>
 
-c.
+Die Innosuisse kann die Beteiligung des Umsetzungspartners an den Projektkosten ausnahmsweise auf weniger als 50 Prozent festsetzen, wenn:[^17]
 
-der beim Umsetzungspartner voraussichtlich resultierende wirtschaftliche
-oder gesellschaftliche Nutzen.
+- a. das Projekt überdurchschnittlich hohe Realisierungsrisiken und gleichzeitig das Potenzial für einen überdurchschnittlichen wirtschaftlichen Erfolg oder für einen hohen gesellschaftlichen Nutzen aufweist;
+- b. die zu erwartenden Ergebnisse nicht allein dem Umsetzungspartner, sondern auch einem breiten im Projekt nicht beteiligten Kreis von Nutzern zugutekommen können; oder
+- c. die Beteiligung des Umsetzungspartners zusammen mit einer Drittfinanzierung, die nicht aus Bundesmitteln stammt, mindestens eine hälftige Beteiligung ausmacht.
 
-Art. 30
+<sup>2</sup>
 
-Beteiligung der Umsetzungspartner
-(Art. 19 Abs. 2 Bst. d FIFG)
+Sie kann überdies die Beteiligung der Umsetzungspartner an den Projektkosten auf weniger als 50 Prozent festsetzen, wenn es sich um ein Innovationsprojekt handelt, an dem ausschliesslich Unternehmen mit einem Beschäftigtenanteil von höchstens 500 Vollzeitäquivalenten teilnehmen. Dabei beträgt die Beteiligung der Umsetzungspartner jedoch:
 
-1 Die Innosuisse kann die Beteiligung des Umsetzungspartners an den Projektkosten
+- a. mindestens 30 Prozent;
+- b.
+  mindestens 20 Prozent bei Projekten, die:
+  - 1. zur Bewältigung des Strukturwandels beitragen, insbesondere durch die Erarbeitung neuer Geschäftsmodelle oder die Umsetzung radikaler oder disruptiver Innovationsvorhaben, und
+  - 2. den Beizug von Drittleistungen spezialisierter Leistungserbringer nötig machen.[^18]
 
-ausnahmsweise auf weniger als 50 Prozent festsetzen, wenn:17
-a.
+###### Art. 31 und 32[^19]
 
-14
-15
-16
-17
+# 4. Kapitel: Beiträge zur Abgeltung des Overhead
 
-das Projekt überdurchschnittlich hohe Realisierungsrisiken und gleichzeitig
-das Potenzial für einen überdurchschnittlichen wirtschaftlichen Erfolg oder
-für einen hohen gesellschaftlichen Nutzen aufweist;
+## 1. Abschnitt: Allgemeine Bestimmungen
 
-Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607).
-Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018
-(AS 2017 6607).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607).
-Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607).
+###### Art. 33 Zweck der Overheadbeiträge
 
-11
+Beiträge für indirekte Forschungskosten (Overhead) dienen dazu, den Institutionen die Kosten teilweise abzugelten, die ihnen durch Forschungsvorhaben entstehen, die der SNF, die Innosuisse und die Bundesverwaltung im Rahmen ihrer Forschungs- und Innovationsförderung unterstützen.
 
-420.11
+###### Art. 34 Berichterstattung und Kontrolle
 
-Förderung der Forschung und Innovation
+<sup>1</sup> Der SNF und die Innosuisse erstatten dem SBFI pro Beitragsperiode Bericht über ihre Overheadbeitragszusprachen. Sie legen dabei namentlich die Beitragsverteilung nach Institutionen, nach Förderinstrumenten und nach Fachbereichen dar.
 
-b.
+<sup>2</sup> Das SBFI prüft im Rahmen seiner Kontrollaufgaben, ob der im massgeblichen Finanzierungsbeschluss festgelegte Beitragshöchstsatz eingehalten ist, und genehmigt gegebenenfalls den Bericht.
 
-die zu erwartenden Ergebnisse nicht allein dem Umsetzungspartner, sondern
-auch einem breiten im Projekt nicht beteiligten Kreis von Nutzern zugutekommen können; oder
+<sup>3</sup> Die Einheiten der Bundesverwaltung erstatten gemäss Artikel 52 FIFG Bericht.
 
-c.
+## 2. Abschnitt: Overheadbeiträge des SNF
 
-die Beteiligung des Umsetzungspartners zusammen mit einer Drittfinanzierung, die nicht aus Bundesmitteln stammt, mindestens eine hälftige Beteiligung ausmacht.
-
-2 …18
-
-Art. 31 und 3219
-
-4. Kapitel: Beiträge zur Abgeltung des Overhead
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 33
-
-Zweck der Overheadbeiträge
-
-Beiträge für indirekte Forschungskosten (Overhead) dienen dazu, den Institutionen
-die Kosten teilweise abzugelten, die ihnen durch Forschungsvorhaben entstehen, die
-der SNF, die Innosuisse und die Bundesverwaltung im Rahmen ihrer Forschungsund Innovationsförderung unterstützen.
-Art. 34
-
-Berichterstattung und Kontrolle
-
-1 Der SNF und die Innosuisse erstatten dem SBFI pro Beitragsperiode Bericht über
-
-ihre Overheadbeitragszusprachen. Sie legen dabei namentlich die Beitragsverteilung
-nach Institutionen, nach Förderinstrumenten und nach Fachbereichen dar.
-2 Das SBFI prüft im Rahmen seiner Kontrollaufgaben, ob der im massgeblichen
-
-Finanzierungsbeschluss festgelegte Beitragshöchstsatz eingehalten ist, und genehmigt gegebenenfalls den Bericht.
-3 Die Einheiten der Bundesverwaltung erstatten gemäss Artikel 52 FIFG Bericht.
-
-2. Abschnitt: Overheadbeiträge des SNF
 (Art. 10 Abs. 4 zweiter Satz FIFG)
 
-Art. 35
+###### Art. 35 Bemessung, Ausrichtung und Auszahlung
 
-Bemessung, Ausrichtung und Auszahlung
+<sup>1</sup>
 
-1 Der SNF bemisst die Overheadbeiträge aufgrund der von ihm im Vorjahr bewillig-
+Der SNF bemisst die Overheadbeiträge aufgrund der von ihm im Vorjahr bewilligten Projektbeiträge im Rahmen:
 
-ten Projektbeiträge im Rahmen:
-a.
-18
-19
+- a. der bewilligten Kredite; und
+- b. des Beitragshöchstsatzes, den das Parlament im massgeblichen Finanzierungsbeschluss festgelegt hat.
 
-12
+<sup>2</sup> Er bewilligt die Beiträge mittels Verfügung.
 
-der bewilligten Kredite; und
-Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft vom 1. Juli bis 31. Dez. 2016
-(AS 2016 1843).
-Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018
-(AS 2017 6607).
+<sup>3</sup> Die Auszahlung der Beiträge erfolgt je zur Hälfte am Ende des ersten und des dritten Quartals des Kalenderjahres.
 
-Forschungs- und Innovationsförderungsverordnung
+###### Art. 36 Reglement
 
-b.
+<sup>1</sup>
 
-420.11
+Der SNF erlässt ein Reglement über die Overheadbeiträge. Darin regelt er namentlich:
 
-des Beitragshöchstsatzes, den das Parlament im massgeblichen Finanzierungsbeschluss festgelegt hat.
+- a. die Förderinstrumente, die ein Anrecht auf Overheadbeiträge geben können;
+- b. die Rückzahlung von Overheadbeiträgen in begründeten Fällen wie beispielsweise bei Nichtdurchführung eines Projekts.
 
-2 Er bewilligt die Beiträge mittels Verfügung.
-3 Die Auszahlung der Beiträge erfolgt je zur Hälfte am Ende des ersten und des
+<sup>2</sup> Das Reglement bedarf der Genehmigung durch den Bundesrat.
 
-dritten Quartals des Kalenderjahres.
-Art. 36
+## 3. Abschnitt: Overheadbeiträge der Innosuisse
 
-Reglement
+(Art. 23 Abs. 2 FIFG)[^20]
 
-1 Der SNF erlässt ein Reglement über die Overheadbeiträge. Darin regelt er nament-
+###### Art. 37[^21] Bemessung, Ausrichtung und Auszahlung
 
-lich:
-a.
+<sup>1</sup>
 
-die Förderinstrumente, die ein Anrecht auf Overheadbeiträge geben können;
+Die Innosuisse bemisst die Overheadbeiträge aufgrund der von ihr im Kalenderjahr bewilligten Projektbeiträge im Rahmen:
 
-b.
+- a. der bewilligten Kredite; und
+- b. des Beitragshöchstsatzes, den das Parlament im massgeblichen Finanzierungsbeschluss festgelegt hat.
 
-die Rückzahlung von Overheadbeiträgen in begründeten Fällen wie beispielsweise bei Nichtdurchführung eines Projekts.
+<sup>2</sup> Sie legt die Beitragshöhe im Rahmen der Projektgenehmigung fest.
 
-2 Das Reglement bedarf der Genehmigung durch den Bundesrat.
+<sup>3</sup> Die Auszahlung der Overheadbeiträge erfolgt im Rahmen der Auszahlung der Beiträge für die direkten Forschungskosten.
 
-3. Abschnitt: Overheadbeiträge der Innosuisse
-(Art. 23 Abs. 2 FIFG)20
+###### Art. 38[^22] Beitragsverordnung
 
-Art. 3721
+Die Innosuisse legt die Einzelheiten der Gewährung von Overheadbeiträgen in ihrer Beitragsverordnung fest.
 
-Bemessung, Ausrichtung und Auszahlung
+## 4. Abschnitt: Overheadbeiträge in der Ressortforschung
 
-1 Die Innosuisse bemisst die Overheadbeiträge aufgrund der von ihr im Kalenderjahr
-
-bewilligten Projektbeiträge im Rahmen:
-a.
-
-der bewilligten Kredite; und
-
-b.
-
-des Beitragshöchstsatzes, den das Parlament im massgeblichen Finanzierungsbeschluss festgelegt hat.
-
-2 Sie legt die Beitragshöhe im Rahmen der Projektgenehmigung fest.
-3 Die Auszahlung der Overheadbeiträge erfolgt im Rahmen der Auszahlung der
-
-Beiträge für die direkten Forschungskosten.
-Art. 3822
-
-Beitragsverordnung
-
-Die Innosuisse legt die Einzelheiten der Gewährung von Overheadbeiträgen in ihrer
-Beitragsverordnung fest.
-
-20
-21
-22
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607).
-In Kraft seit 1. Jan. 2017.
-Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607).
-
-13
-
-420.11
-
-Förderung der Forschung und Innovation
-
-4. Abschnitt: Overheadbeiträge in der Ressortforschung
 (Art. 16 Abs. 6 zweiter Satz FIFG)
 
-Art. 39
-1 Die Bundesverwaltung weist Overheadbeiträge für Massnahmen nach Artikel 16
+###### Art. 39
 
-Absatz 2 Buchstaben b und c FIFG in ihren Entscheiden gesondert aus.
-2 Für die Berechnung der Overheadbeiträge gilt höchstens der vom Parlament fest-
+<sup>1</sup> Die Bundesverwaltung weist Overheadbeiträge für Massnahmen nach Artikel 16 Absatz 2 Buchstaben b und c FIFG in ihren Entscheiden gesondert aus.
 
-gelegte Beitragshöchstsatz für die Overheadbeiträge des SNF.
-3 Die Auszahlung der Overheadbeiträge erfolgt im Rahmen der Auszahlung der
+<sup>2</sup> Für die Berechnung der Overheadbeiträge gilt höchstens der vom Parlament festgelegte Beitragshöchstsatz für die Overheadbeiträge des SNF.
 
-Beiträge für die direkten Forschungskosten.
+<sup>3</sup> Die Auszahlung der Overheadbeiträge erfolgt im Rahmen der Auszahlung der Beiträge für die direkten Forschungskosten.
 
-5. Kapitel:
-Massnahmen zur Förderung der Verwertung von Forschungsresultaten
-als zusätzliche Fördervoraussetzungen
+# 5. Kapitel: Massnahmen zur Förderung der Verwertung von Forschungsresultaten als zusätzliche Fördervoraussetzungen
+
 (Art. 27 FIFG)
 
-Art. 40
+###### Art. 40 Massnahmen zur Förderung der Verwertung <br>von Forschungsresultaten
 
-Massnahmen zur Förderung der Verwertung
-von Forschungsresultaten
+<sup>1</sup> Die Förderorgane entscheiden im Einzelfall, ob sie die Gewährung von Bundesmitteln an Bedingungen über die Verwendung von Forschungsresultaten im Sinne von Artikel 27 Absätze 1 und 2 FIFG knüpfen wollen.
 
-1 Die Förderorgane entscheiden im Einzelfall, ob sie die Gewährung von Bundesmit-
+<sup>2</sup>
 
-teln an Bedingungen über die Verwendung von Forschungsresultaten im Sinne von
-Artikel 27 Absätze 1 und 2 FIFG knüpfen wollen.
-2 Entscheiden die Förderorgane im Sinne von Absatz 1, so gelten die folgenden
+Entscheiden die Förderorgane im Sinne von Absatz 1, so gelten die folgenden Regeln:
 
-Regeln:
+- a. Forschende, die in Ausübung ihrer mit Bundesmitteln finanzierten Tätigkeiten immaterialgüterrechtlich relevante Forschungsresultate erzeugen, haben die arbeitgebende Hochschulforschungsstätte zu informieren.
+- b. Forschende und ihre arbeitgebenden Hochschulforschungsstätten verpflichten sich, den Schutz des geistigen Eigentums an Forschungsresultaten nicht durch vorzeitige Veröffentlichungen oder in anderer Weise zu beeinträchtigen.
+- c. Verwertet die arbeitgebende Hochschulforschungsstätte Immaterialgüterrechte an Forschungsresultaten, so leistet sie den Forschenden eine angemessene Entschädigung nach den Grundsätzen von Artikel 332 Absatz 4 des Obligationenrechts[^23]. Vorbehalten bleiben spezialrechtliche Bestimmungen.
+- d. Trifft die arbeitgebende Hochschulforschungsstätte nach erfolgter Information durch die Forschenden innerhalb fallweise zu vereinbarender Zeit keine Massnahmen, um die Verwertung der Immaterialgüterrechte an den Forschungsresultaten zu fördern, so können die Forschenden die Rückübertragung der Immaterialgüterrechte verlangen.
+- e. Werden an einer Hochschulforschungsstätte in Ausübung einer mit Bundesmitteln sowie Mitteln Dritter finanzierten Tätigkeit immaterialgüterrechtlich relevante Forschungsresultate erzeugt, so ist die Hochschulforschungsstätte mindestens im Verhältnis der Bundesmittel zu den Gesamtkosten des betreffenden Forschungsprojekts an den Einnahmen aus der Verwertung der Immaterialgüterrechte beteiligt. Vorbehalten bleibt Artikel 41.
 
-23
+<sup>3</sup> Kommt eine arbeitgebende Hochschulforschungsstätte oder nichtkommerzielle Forschungsstätte ausserhalb des Hochschulbereichs ihren an die Gewährung von Bundesmitteln geknüpften Verpflichtungen zur Verwertung der Forschungsresultate nicht nach, so können die Förderorgane die zugesagten Beiträge kürzen oder die ausbezahlten Beiträge zurückfordern.
 
-14
+###### Art. 41 Regelung des geistigen Eigentums und der Nutzungsrechte <br>in Innovationsprojekten
 
-a.
+<sup>1</sup> Die Innosuisse entscheidet bei jedem Gesuch, ob sie die Gewährung von Beiträgen an die Bedingung knüpfen will, dass die Forschungs- und die Umsetzungspartner eine Vereinbarung über das geistige Eigentum und die Nutzungsrechte vorlegen.
 
-Forschende, die in Ausübung ihrer mit Bundesmitteln finanzierten Tätigkeiten immaterialgüterrechtlich relevante Forschungsresultate erzeugen, haben
-die arbeitgebende Hochschulforschungsstätte zu informieren.
+<sup>2</sup>
 
-b.
+Eine Vereinbarung nach Absatz 1 muss Folgendes enthalten:
 
-Forschende und ihre arbeitgebenden Hochschulforschungsstätten verpflichten sich, den Schutz des geistigen Eigentums an Forschungsresultaten nicht
-durch vorzeitige Veröffentlichungen oder in anderer Weise zu beeinträchtigen.
+- a. eine Regelung über die Eigentumsrechte an den Ergebnissen des unterstützten Innovationsprojekts;
+- b. eine Regelung über die Nutzung und Verwertung des aus dem unterstützten Innovationsprojekt resultierenden geistigen Eigentums;
+- c. eine Regelung über die Nutzung und Verwertung eines allfälligen in das unterstützte Innovationsprojekt eingebrachten geistigen Eigentums*;*
+- d. allfällige Entschädigungsansprüche;
+- e. Geheimhaltungspflichten und Publikationsrechte.
 
-c.
+<sup>3</sup> Die Umsetzungspartner haben im Bereich ihrer Güter und Dienstleistungen mindestens das Recht auf die unentgeltliche, nicht-exklusive Nutzung und Verwertung der Ergebnisse des unterstützten Innovationsprojekts. Dieses Recht muss in der Vereinbarung festgelegt werden.
 
-Verwertet die arbeitgebende Hochschulforschungsstätte Immaterialgüterrechte an Forschungsresultaten, so leistet sie den Forschenden eine angemessene Entschädigung nach den Grundsätzen von Artikel 332 Absatz 4 des
-Obligationenrechts23. Vorbehalten bleiben spezialrechtliche Bestimmungen.
+<sup>4</sup> Das Nutzungs- und Verwertungsrecht der Umsetzungspartner nach Absatz 3 kann dann exklusiv sein, wenn es sich aufgrund der Situation der Umsetzungspartner auf dem Markt aufdrängt. Die Vereinbarung berücksichtigt die Interessen der Forschungspartner.
 
-d.
+<sup>5</sup>
 
-Trifft die arbeitgebende Hochschulforschungsstätte nach erfolgter Information durch die Forschenden innerhalb fallweise zu vereinbarender Zeit keine
-Massnahmen, um die Verwertung der Immaterialgüterrechte an den Forschungsresultaten zu fördern, so können die Forschenden die Rückübertragung der Immaterialgüterrechte verlangen.
+Bei der Festlegung einer Entschädigung für eine exklusive Nutzung und Verwertung von Projektergebnissen des unterstützten Innovationsprojekts durch einen Umsetzungspartner ist insbesondere zu beachten:
 
-SR 220
+- a. der Anteil der Umsetzungspartner an der Finanzierung des unterstützten Innovationsprojekts; und
+- b. dass die Entschädigungspflicht die erfolgreiche Verwertung der Projektergebnisse nicht gefährden darf; eine allfällige Gefährdung ist von den Umsetzungspartnern darzulegen.
 
-Forschungs- und Innovationsförderungsverordnung
+# 5a. Kapitel:[^24] Datenbekanntgabe durch Forschungsförderungsinstitutionen (Art. 9 FIFG)
 
-e.
+###### Art. 41a
 
-420.11
+<sup>1</sup> Die Forschungsförderungsinstitutionen können den arbeitgebenden Institutionen für Kontroll- und Vollzugszwecke Daten aus den eingegangenen Beitragsgesuchen und den Förderentscheiden durch ein Abrufverfahren zugänglich machen.
 
-Werden an einer Hochschulforschungsstätte in Ausübung einer mit Bundesmitteln sowie Mitteln Dritter finanzierten Tätigkeit immaterialgüterrechtlich relevante Forschungsresultate erzeugt, so ist die Hochschulforschungsstätte mindestens im Verhältnis der Bundesmittel zu den Gesamtkosten des
-betreffenden Forschungsprojekts an den Einnahmen aus der Verwertung der
-Immaterialgüterrechte beteiligt. Vorbehalten bleibt Artikel 41.
+<sup>2</sup>
 
-3 Kommt
+Die arbeitgebende Institution hat Zugriff ausschliesslich auf Daten über Forschungsvorhaben, die die Forschenden an dieser Institution ausführen oder auszuführen beabsichtigen. Sie verwendet die Daten für:
 
-eine arbeitgebende Hochschulforschungsstätte oder nichtkommerzielle
-Forschungsstätte ausserhalb des Hochschulbereichs ihren an die Gewährung von
-Bundesmitteln geknüpften Verpflichtungen zur Verwertung der Forschungsresultate
-nicht nach, so können die Förderorgane die zugesagten Beiträge kürzen oder die
-ausbezahlten Beiträge zurückfordern.
-Art. 41
+- a. Stellungnahmen und Bestätigungen, die die Forschungsförderungsinstitutionen für die Bearbeitung dieser Gesuche und für die Ausrichtung der Beiträge benötigen;
+- b. die Beitragsverwaltung;
+- c. die Evaluation der Verwendung von Drittmitteln.
 
-Regelung des geistigen Eigentums und der Nutzungsrechte
-in Innovationsprojekten
+<sup>3</sup> Über das Abrufverfahren sind keine besonders schützenswerten Personendaten oder Persönlichkeitsprofile im Sinne von Artikel 3 Buchstabe c beziehungsweise d des Bundesgesetzes vom 19. Juni 1992[^25] über den Datenschutz zugänglich.
 
-1 Die Innosuisse entscheidet bei jedem Gesuch, ob sie die Gewährung von Beiträgen
+# 6. Kapitel: Internationale Zusammenarbeit
 
-an die Bedingung knüpfen will, dass die Forschungs- und die Umsetzungspartner
-eine Vereinbarung über das geistige Eigentum und die Nutzungsrechte vorlegen.
-2 Eine Vereinbarung nach Absatz 1 muss Folgendes enthalten:
+## 1. Abschnitt: Verträge und Absichtserklärungen, Teilnahme der Schweiz <br>an internationalen Kooperationen
 
-a.
-
-eine Regelung über die Eigentumsrechte an den Ergebnissen des unterstützten Innovationsprojekts;
-
-b.
-
-eine Regelung über die Nutzung und Verwertung des aus dem unterstützten
-Innovationsprojekt resultierenden geistigen Eigentums;
-
-c.
-
-eine Regelung über die Nutzung und Verwertung eines allfälligen in das unterstützte Innovationsprojekt eingebrachten geistigen Eigentums;
-
-d.
-
-allfällige Entschädigungsansprüche;
-
-e.
-
-Geheimhaltungspflichten und Publikationsrechte.
-
-3 Die Umsetzungspartner haben im Bereich ihrer Güter und Dienstleistungen min-
-
-destens das Recht auf die unentgeltliche, nicht-exklusive Nutzung und Verwertung
-der Ergebnisse des unterstützten Innovationsprojekts. Dieses Recht muss in der
-Vereinbarung festgelegt werden.
-4 Das Nutzungs- und Verwertungsrecht der Umsetzungspartner nach Absatz 3 kann
-
-dann exklusiv sein, wenn es sich aufgrund der Situation der Umsetzungspartner auf
-dem Markt aufdrängt. Die Vereinbarung berücksichtigt die Interessen der Forschungspartner.
-5 Bei der Festlegung einer Entschädigung für eine exklusive Nutzung und Verwer-
-
-tung von Projektergebnissen des unterstützten Innovationsprojekts durch einen
-Umsetzungspartner ist insbesondere zu beachten:
-a.
-
-der Anteil der Umsetzungspartner an der Finanzierung des unterstützten Innovationsprojekts; und
-
-b.
-
-dass die Entschädigungspflicht die erfolgreiche Verwertung der Projektergebnisse nicht gefährden darf; eine allfällige Gefährdung ist von den Umsetzungspartnern darzulegen.
-15
-
-420.11
-
-Förderung der Forschung und Innovation
-
-5a. Kapitel:24
-Datenbekanntgabe durch Forschungsförderungsinstitutionen
-(Art. 9 FIFG)
-
-Art. 41a
-1 Die Forschungsförderungsinstitutionen können den arbeitgebenden Institutionen
-
-für Kontroll- und Vollzugszwecke Daten aus den eingegangenen Beitragsgesuchen
-und den Förderentscheiden durch ein Abrufverfahren zugänglich machen.
-2 Die
-
-arbeitgebende Institution hat Zugriff ausschliesslich auf Daten über Forschungsvorhaben, die die Forschenden an dieser Institution ausführen oder auszuführen beabsichtigen. Sie verwendet die Daten für:
-a.
-
-Stellungnahmen und Bestätigungen, die die Forschungsförderungsinstitutionen für die Bearbeitung dieser Gesuche und für die Ausrichtung der Beiträge
-benötigen;
-
-b.
-
-die Beitragsverwaltung;
-
-c.
-
-die Evaluation der Verwendung von Drittmitteln.
-
-3 Über
-
-das Abrufverfahren sind keine besonders schützenswerten Personendaten
-oder Persönlichkeitsprofile im Sinne von Artikel 3 Buchstabe c beziehungsweise d
-des Bundesgesetzes vom 19. Juni 199225 über den Datenschutz zugänglich.
-
-6. Kapitel: Internationale Zusammenarbeit
-1. Abschnitt:
-Verträge und Absichtserklärungen, Teilnahme der Schweiz
-an internationalen Kooperationen
 (Art. 28 Abs. 2 FIFG)
 
-Art. 42
+###### Art. 42 Verträge und Absichtserklärungen
 
-Verträge und Absichtserklärungen
+<sup>1</sup> Das WBF ist befugt, im Rahmen der internationalen Zusammenarbeit im Bereich von Forschung und Innovation völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^26] abzuschliessen. Vorbehalten bleiben spezialrechtliche Bestimmungen.
 
-1 Das WBF ist befugt, im Rahmen der internationalen Zusammenarbeit im Bereich
+<sup>2</sup> Das WBF ist im Rahmen seiner Kompetenz nach Absatz 1 befugt, Absichtserklärungen zur Förderung der internationalen Zusammenarbeit im Bereich von Forschung und Innovation abzuschliessen, namentlich im Rahmen der Europäischen Zusammenarbeit auf dem Gebiet der wissenschaftlichen und technischen Forschung (COST).
 
-von Forschung und Innovation völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7a Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199726 abzuschliessen. Vorbehalten bleiben spezialrechtliche Bestimmungen.
-2 Das WBF ist im Rahmen seiner Kompetenz nach Absatz 1 befugt, Absichtserklä-
+<sup>3</sup> Es kann die Kompetenzen nach den Absätzen 1 und 2 dem SBFI übertragen.
 
-rungen zur Förderung der internationalen Zusammenarbeit im Bereich von Forschung und Innovation abzuschliessen, namentlich im Rahmen der Europäischen
+###### Art. 43 Erneuerung von Schweizer Delegationen im Rahmen <br>internationaler Kooperationen
 
-24
-25
-26
+<sup>1</sup> Das SBFI ist befugt, im Rahmen der völkerrechtlichen Verträge über die internationale Zusammenarbeit im Bereich von Forschung und Innovation die Wiederwahl oder Erneuerung der Schweizer Delegationen in den Ausschüssen von internationalen Organisationen, Programmen und Zusammenarbeitsprojekten zu beschliessen.
 
-16
+<sup>2</sup> Es lädt weitere Bundesstellen und die Forschungsorgane, die aufgrund ihres Tätigkeitsgebiets am Einsitz in Delegationen mitinteressiert sein könnten, ein, Vorschläge für Delegationsmitglieder sowie Expertinnen und Experten zu unterbreiten.
 
-Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1843).
-SR 235.1
-SR 172.010
+###### Art. 44[^27]
 
-Forschungs- und Innovationsförderungsverordnung
+## 2. Abschnitt: Beiträge zur Förderung schweizerischer Mitarbeit an Vorhaben internationaler Organisationen und Programme; Information und Beratung
 
-420.11
-
-Zusammenarbeit auf dem Gebiet der wissenschaftlichen und technischen Forschung
-(COST).
-3 Es kann die Kompetenzen nach den Absätzen 1 und 2 dem SBFI übertragen.
-
-Art. 43
-
-Erneuerung von Schweizer Delegationen im Rahmen
-internationaler Kooperationen
-
-1 Das SBFI ist befugt, im Rahmen der völkerrechtlichen Verträge über die internati-
-
-onale Zusammenarbeit im Bereich von Forschung und Innovation die Wiederwahl
-oder Erneuerung der Schweizer Delegationen in den Ausschüssen von internationalen Organisationen, Programmen und Zusammenarbeitsprojekten zu beschliessen.
-2 Es lädt weitere Bundesstellen und die Forschungsorgane, die aufgrund ihres Tätig-
-
-keitsgebiets am Einsitz in Delegationen mitinteressiert sein könnten, ein, Vorschläge
-für Delegationsmitglieder sowie Expertinnen und Experten zu unterbreiten.
-Art. 4427
-
-2. Abschnitt:
-Beiträge zur Förderung schweizerischer Mitarbeit an Vorhaben
-internationaler Organisationen und Programme; Information und
-Beratung
 (Art. 29 Abs. 1 Bst. a, b, f und g FIFG)
 
-Art. 45
+###### Art. 45 Zweck der Beiträge
 
-Zweck der Beiträge
+<sup>1</sup>
 
-1 Die Beiträge ermöglichen es interessierten schweizerischen Stellen, im Rahmen
+Die Beiträge ermöglichen es interessierten schweizerischen Stellen, im Rahmen einer Institution oder Organisation:
 
-einer Institution oder Organisation:
-a.
+- a. sich auf internationale Projekte und Programme vorzubereiten oder an ihnen teilzunehmen;
+- b. sich in Vorhaben zu integrieren, die für die zukünftige schweizerische Forschungs- und Innovationspolitik, für den Wissenschaftsstandort Schweiz oder für die Präsenz der Schweizer Wissenschaft im Ausland von grosser Bedeutung sind;
+- c. die Infrastruktur internationaler wissenschaftlicher Organisationen zu nutzen.
 
-sich auf internationale Projekte und Programme vorzubereiten oder an ihnen
-teilzunehmen;
+<sup>2</sup> Vorbehalten bleiben völkerrechtliche Verträge sowie spezialrechtliche Bestimmungen, namentlich für die Teilnahme an den Forschungsrahmenprogrammen der Europäischen Union.
 
-b.
+###### Art. 46 Beitragsvoraussetzungen und -bemessungen
 
-sich in Vorhaben zu integrieren, die für die zukünftige schweizerische Forschungs- und Innovationspolitik, für den Wissenschaftsstandort Schweiz oder für die Präsenz der Schweizer Wissenschaft im Ausland von grosser Bedeutung sind;
+<sup>1</sup>
 
-c.
+Beiträge werden den Institutionen und Organisationen gewährt, wenn das Vorhaben:
 
-die Infrastruktur internationaler wissenschaftlicher Organisationen zu nutzen.
+- a. von gesamtschweizerischem Interesse ist;
+- b. nicht ausreichend anders finanziert werden kann und die Beteiligung der Schweiz ohne Finanzhilfen des Bundes nicht möglich ist;
+- c. von einer Institution oder Organisation getragen wird, die Gewähr bietet, dass die Beiträge effizient eingesetzt und der administrative Aufwand gering gehalten wird.
 
-2 Vorbehalten
+<sup>2</sup> Beiträge werden jeweils für höchstens fünf Jahre gewährt. Eine oder mehrere Verlängerungen der Unterstützung um jeweils höchstens fünf Jahre sind möglich. Vor jeder Verlängerung wird die Berechtigung überprüft.
 
-bleiben völkerrechtliche Verträge sowie spezialrechtliche Bestimmungen, namentlich für die Teilnahme an den Forschungsrahmenprogrammen der
-Europäischen Union.
-
-27
-
-Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018
-(AS 2017 6607).
-
-17
-
-420.11
-
-Förderung der Forschung und Innovation
-
-Art. 46
-
-Beitragsvoraussetzungen und -bemessungen
-
-1 Beiträge werden den Institutionen und Organisationen gewährt, wenn das Vorha-
-
-ben:
-a.
-
-von gesamtschweizerischem Interesse ist;
-
-b.
-
-nicht ausreichend anders finanziert werden kann und die Beteiligung der
-Schweiz ohne Finanzhilfen des Bundes nicht möglich ist;
-
-c.
-
-von einer Institution oder Organisation getragen wird, die Gewähr bietet,
-dass die Beiträge effizient eingesetzt und der administrative Aufwand gering
-gehalten wird.
-
-2 Beiträge werden jeweils für höchstens fünf Jahre gewährt. Eine oder mehrere
-
-Verlängerungen der Unterstützung um jeweils höchstens fünf Jahre sind möglich.
-Vor jeder Verlängerung wird die Berechtigung überprüft.
-Art. 47
-
-Antrag
+###### Art. 47 Antrag
 
 Die Gesuche um Beiträge sind beim SBFI einzureichen. Sie müssen folgende Angaben enthalten:
-a.
 
-den Namen der Gesuchstellerin oder des Gesuchstellers;
+- a. den Namen der Gesuchstellerin oder des Gesuchstellers*;*
+- b. die Institution oder Organisation, der ein Beitrag gewährt werden soll;
+- c. eine Beschreibung des Vorhabens (Programm oder Projekt), einschliesslich Finanzrahmen;
+- d. Eigenleistungen und sonstige Beteiligungen sowie weitere Finanzierungsquellen und Leistungen Dritter;
+- e. eine Begründung für eine schweizerische Teilnahme, insbesondere Angaben über die wissenschaftliche Bedeutung und das Interesse der Schweiz;
+- f. den beantragten Beitrag des Bundes.
 
-b.
+###### Art. 48 Konsultationen
 
-die Institution oder Organisation, der ein Beitrag gewährt werden soll;
+Das SBFI konsultiert andere Ämter oder Forschungsorgane, die durch das Vorhaben betroffen sein oder ein Interesse haben können.
 
-c.
+###### Art. 49 Entscheid
 
-eine Beschreibung des Vorhabens (Programm oder Projekt), einschliesslich
-Finanzrahmen;
+<sup>1</sup> Über Beiträge bis 1 Million Franken entscheidet das SBFI.
 
-d.
+<sup>2</sup> Über Beiträge von mehr als 1 Million Franken entscheidet das WBF. Das SBFI stellt Antrag.
 
-Eigenleistungen und sonstige Beteiligungen sowie weitere Finanzierungsquellen und Leistungen Dritter;
+<sup>3</sup> Für Beiträge von mehr als 2 Millionen Franken muss vorgängig die Zustimmung des Eidgenössischen Finanzdepartementes eingeholt werden. Kommt in einem solchen Fall keine Einigung zustande, so entscheidet der Bundesrat auf Antrag des WBF.
 
-e.
+<sup>4</sup> Die Beiträge können durch Verfügungen oder im Rahmen von Verträgen gewährt werden.
 
-eine Begründung für eine schweizerische Teilnahme, insbesondere Angaben
-über die wissenschaftliche Bedeutung und das Interesse der Schweiz;
+###### Art. 50[^28] Information und Beratung
 
-f.
+Das SBFI kann Forschungsorgane, Organisationen und Unternehmen mit Sitz in der Schweiz über die vom Bund unterstützten Aktivitäten bezüglich internationaler Programme und Projekte informieren und sie bei der Erarbeitung und Einreichung von Gesuchen beraten.
 
-den beantragten Beitrag des Bundes.
+## 3. Abschnitt: Beiträge zur bilateralen wissenschaftlichen Zusammenarbeit <br>ausserhalb internationaler Programme und Organisationen
 
-Art. 48
-
-Konsultationen
-
-Das SBFI konsultiert andere Ämter oder Forschungsorgane, die durch das Vorhaben
-betroffen sein oder ein Interesse haben können.
-Art. 49
-
-Entscheid
-
-1 Über Beiträge bis 1 Million Franken entscheidet das SBFI.
-2 Über Beiträge von mehr als 1 Million Franken entscheidet das WBF. Das SBFI
-
-stellt Antrag.
-3 Für Beiträge von mehr als 2 Millionen Franken muss vorgängig die Zustimmung
-
-des Eidgenössischen Finanzdepartementes eingeholt werden. Kommt in einem
-solchen Fall keine Einigung zustande, so entscheidet der Bundesrat auf Antrag des
-WBF.
-
-18
-
-Forschungs- und Innovationsförderungsverordnung
-
-420.11
-
-4 Die Beiträge können durch Verfügungen oder im Rahmen von Verträgen gewährt
-
-werden.
-Art. 5028
-
-Information und Beratung
-
-Das SBFI kann Forschungsorgane, Organisationen und Unternehmen mit Sitz in der
-Schweiz über die vom Bund unterstützten Aktivitäten bezüglich internationaler
-Programme und Projekte informieren und sie bei der Erarbeitung und Einreichung
-von Gesuchen beraten.
-
-3. Abschnitt:
-Beiträge zur bilateralen wissenschaftlichen Zusammenarbeit
-ausserhalb internationaler Programme und Organisationen
 (Art. 29 Abs. 1 Bst. c FIFG)
 
-Art. 51
+###### Art. 51 Grundsätze
 
-Grundsätze
+<sup>1</sup> Es können Beiträge an Hochschulforschungsstätten ausgerichtet werden für die Zusammenarbeit und den Austausch mit den im Rahmen der internationalen Forschungs- und Innovationspolitik der Schweiz bestimmten Schwerpunktländern und ‑regionen.
 
-1 Es können Beiträge an Hochschulforschungsstätten ausgerichtet werden für die
+<sup>2</sup> Die Zusammenarbeit zwischen schweizerischen und ausländischen Hochschulforschungsstätten wird umgesetzt über gemeinsame Forschungsprogramme, die gemeinsame Nutzung von Laboratorien, die Verleihung von gemeinsamen Hochschulabschlüssen, die Finanzierung von Stipendien für den Austausch von Studierenden und Forschenden sowie durch punktuelle Projekte und Pilot-Aktivitäten.
 
-Zusammenarbeit und den Austausch mit den im Rahmen der internationalen Forschungs- und Innovationspolitik der Schweiz bestimmten Schwerpunktländern und
--regionen.
-2 Die Zusammenarbeit zwischen schweizerischen und ausländischen Hochschulfor-
+<sup>3</sup> Programme und Projekte werden unterstützt, wenn die Partnerländer die Reziprozität gewährleisten.
 
-schungsstätten wird umgesetzt über gemeinsame Forschungsprogramme, die gemeinsame Nutzung von Laboratorien, die Verleihung von gemeinsamen Hochschulabschlüssen, die Finanzierung von Stipendien für den Austausch von Studierenden
-und Forschenden sowie durch punktuelle Projekte und Pilot-Aktivitäten.
-3 Programme und Projekte werden unterstützt, wenn die Partnerländer die Reziprozi-
+<sup>4</sup> Rechtfertigen es das wissenschaftspolitische Interesse für die Schweiz und die wissenschaftliche Exzellenz eines Projekts, so kann vom Grundsatz der Reziprozität abgesehen werden, sofern die Träger der Projekte oder die Forschungsförderungsinstitutionen angemessene Mittel zur Verfügung stellen.
 
-tät gewährleisten.
-4 Rechtfertigen es das wissenschaftspolitische Interesse für die Schweiz und die
+###### Art. 52 Verfahren für gemeinsame Projektausschreibungen <br>mit Schwerpunktländern und -regionen
 
-wissenschaftliche Exzellenz eines Projekts, so kann vom Grundsatz der Reziprozität
-abgesehen werden, sofern die Träger der Projekte oder die Forschungsförderungsinstitutionen angemessene Mittel zur Verfügung stellen.
-Art. 52
+<sup>1</sup> Das SBFI setzt für die Schwerpunktländer oder -regionen nationale Steuerungsausschüsse ein. Diese bestimmen, gegebenenfalls in Abstimmung mit dem zuständigen Leading House nach Absatz 2, die Ausrichtung des Zusammenarbeitsprogramms aus nationaler Sicht.
 
-Verfahren für gemeinsame Projektausschreibungen
-mit Schwerpunktländern und -regionen
+<sup>2</sup> Das SBFI kann für jedes Schwerpunktland oder jede Schwerpunktregion eine Schweizer Hochschulforschungsstätte als Leading House bestimmen, das mit der Koordination und der Umsetzung des Zusammenarbeitsprogramms beauftragt werden kann. Dazu konsultiert das SBFI vorgängig die Rektorenkonferenz der schweizerischen Hochschulen.[^29] Ist für ein Schwerpunktland oder eine Schwerpunktregion kein Leading House eingesetzt, so trifft das SBFI die erforderlichen Massnahmen und Entscheide.
 
-1 Das SBFI setzt für die Schwerpunktländer oder -regionen nationale Steuerungsaus-
+<sup>3</sup> Der SNF ist im Auftrag des SBFI für die Ausschreibung der gemeinsamen Forschungsprojekte im Rahmen der bilateralen wissenschaftlichen Zusammenarbeit sowie für deren Evaluation zuständig und entscheidet gemäss den Kriterien seines Beitragsreglements über die Aufnahme der Projekte in die engere Wahl.
 
-schüsse ein. Diese bestimmen, gegebenenfalls in Abstimmung mit dem zuständigen
-Leading House nach Absatz 2, die Ausrichtung des Zusammenarbeitsprogramms aus
-nationaler Sicht.
-2 Das
+<sup>4</sup> Die bilateralen Vereinbarungen mit dem Partnerland regeln die Bildung von gemeinsamen Arbeitsgruppen und deren Aufgaben. Die Arbeitsgruppen entscheiden namentlich über die Gutheissung oder Ablehnung der im Rahmen der Programme eingereichten Projektgesuche.
 
-SBFI kann für jedes Schwerpunktland oder jede Schwerpunktregion eine
-Schweizer Hochschulforschungsstätte als Leading House bestimmen, das mit der
+<sup>5</sup> Das WBF regelt in einer Verordnung die Einzelheiten des Verfahrens.
 
-28
+###### Art. 53 Festsetzung der Beiträge, Leistungsaufträge
 
-Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607).
+<sup>1</sup> Das WBF legt im Rahmen der bewilligten Kredite für jedes Zusammenarbeitsprogramm mit einem Schwerpunktland oder einer Schwerpunktregion den Höchstbetrag für die Durchführung des Programms fest, der für die jeweilige Beitragsperiode zugesprochen werden kann.
 
-19
+<sup>2</sup> Das SBFI schliesst mit jedem Leading House einen Leistungsvertrag ab, der die Ziele der bilateralen Zusammenarbeit, die vom Leading House zu erbringenden Leistungen und die Vorgaben zur Berichterstattung (Reporting und Controlling) festlegt. Das SBFI kann dem Leading House im Leistungsvertrag eine Entscheidungskompetenz für die Auswahl einzelner Projekte und Pilot-Aktivitäten übertragen.
 
-420.11
+<sup>3</sup> Die Einzelheiten der Aufgaben des SNF und die entsprechenden Beiträge werden in der Leistungsvereinbarung mit dem SNF festgelegt.
 
-Förderung der Forschung und Innovation
+# 7. Kapitel: Koordination, Planung und nachhaltige Entwicklung
 
-Koordination und der Umsetzung des Zusammenarbeitsprogramms beauftragt werden kann. Dazu konsultiert das SBFI vorgängig die Rektorenkonferenz der schweizerischen Hochschulen.29 Ist für ein Schwerpunktland oder eine Schwerpunktregion
-kein Leading House eingesetzt, so trifft das SBFI die erforderlichen Massnahmen
-und Entscheide.
-3 Der SNF ist im Auftrag des SBFI für die Ausschreibung der gemeinsamen For-
+## 1. Abschnitt: Koordination durch den Bundesrat
 
-schungsprojekte im Rahmen der bilateralen wissenschaftlichen Zusammenarbeit
-sowie für deren Evaluation zuständig und entscheidet gemäss den Kriterien seines
-Beitragsreglements über die Aufnahme der Projekte in die engere Wahl.
-4 Die bilateralen Vereinbarungen mit dem Partnerland regeln die Bildung von ge-
-
-meinsamen Arbeitsgruppen und deren Aufgaben. Die Arbeitsgruppen entscheiden
-namentlich über die Gutheissung oder Ablehnung der im Rahmen der Programme
-eingereichten Projektgesuche.
-5 Das WBF regelt in einer Verordnung die Einzelheiten des Verfahrens.
-
-Art. 53
-
-Festsetzung der Beiträge, Leistungsaufträge
-
-1 Das WBF legt im Rahmen der bewilligten Kredite für jedes Zusammenarbeitspro-
-
-gramm mit einem Schwerpunktland oder einer Schwerpunktregion den Höchstbetrag
-für die Durchführung des Programms fest, der für die jeweilige Beitragsperiode
-zugesprochen werden kann.
-2 Das SBFI schliesst mit jedem Leading House einen Leistungsvertrag ab, der die
-
-Ziele der bilateralen Zusammenarbeit, die vom Leading House zu erbringenden
-Leistungen und die Vorgaben zur Berichterstattung (Reporting und Controlling)
-festlegt. Das SBFI kann dem Leading House im Leistungsvertrag eine Entscheidungskompetenz für die Auswahl einzelner Projekte und Pilot-Aktivitäten übertragen.
-3 Die Einzelheiten der Aufgaben des SNF und die entsprechenden Beiträge werden
-
-in der Leistungsvereinbarung mit dem SNF festgelegt.
-
-7. Kapitel: Koordination, Planung und nachhaltige Entwicklung
-1. Abschnitt: Koordination durch den Bundesrat
 (Art. 41 und 42 FIFG)
 
-Art. 54
+###### Art. 54 Wissenschaftsaussenpolitik
 
-Wissenschaftsaussenpolitik
+<sup>1</sup>
 
-1 Das SBFI erarbeitet periodisch oder nach Bedarf zuhanden des Bundesrates einen
+Das SBFI erarbeitet periodisch oder nach Bedarf zuhanden des Bundesrates einen Bericht im Rahmen der Vorgaben nach Artikel 41 Absatz 3 FIFG zum Stand und zur Entwicklung der schweizerischen Wissenschaftsaussenpolitik. Es berücksichtigt dabei:
 
-Bericht im Rahmen der Vorgaben nach Artikel 41 Absatz 3 FIFG zum Stand und zur
-Entwicklung der schweizerischen Wissenschaftsaussenpolitik. Es berücksichtigt
-dabei:
-a.
-29
+- a. die Verpflichtungen der Schweiz aus völkerrechtlichen Verträgen;
+- b. die Entwicklungen im europäischen und im aussereuropäischen Forschungs- und Innovationsraum;
+- c. die Massnahmen nach Artikel 29 FIFG, die im Rahmen der internationalen Zusammenarbeit im Bereich von Forschung und Innovation getroffen wurden.
 
-20
+<sup>2</sup> Es koordiniert sich dabei mit den für die Aussenpolitik zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten sowie mit weiteren interessierten Bundesstellen und konsultiert den SNF und die Innosuisse namentlich hinsichtlich der an sie delegierten Aufgaben nach Artikel 30 FIFG und Artikel 3 Absatz 3 SAFIG.[^30]
 
-die Verpflichtungen der Schweiz aus völkerrechtlichen Verträgen;
-In Kraft seit 1. Jan. 2015.
+<sup>3</sup> Der Bundesrat nimmt vom Bericht nach Absatz 1 Kenntnis und beschliesst die notwendigen Koordinationsmassnahmen.
 
-Forschungs- und Innovationsförderungsverordnung
+###### Art. 55 Forschungsinfrastrukturen
 
-420.11
+<sup>1</sup>
 
-b.
+Das SBFI erarbeitet periodisch oder nach Bedarf zuhanden des Bundesrates einen Bericht zum Stand und zur Entwicklung von Forschungsinfrastrukturen, insbesondere von internationalen Grossforschungseinrichtungen und weiteren international koordinierten Forschungsinfrastrukturen unter Beteiligung der Schweiz. Es berücksichtigt dabei:
 
-die Entwicklungen im europäischen und im aussereuropäischen Forschungsund Innovationsraum;
+- a. die Verpflichtungen der Schweiz aus völkerrechtlichen Verträgen;
+- b. die Entwicklungen insbesondere im europäischen Forschungs- und Innovationsraum hinsichtlich der Einrichtung und des Betriebs international koordinierter Forschungsinfrastrukturen;
+- c. die Entwicklungsprioritäten der Fachgebiete und Disziplinen in der Schweiz im Bereich von Forschung und Innovation;
+- d. die entsprechenden Entwicklungsprioritäten im ETH-Bereich und an den übrigen Hochschulen.
 
-c.
+<sup>2</sup> Es konsultiert dabei die Förderorgane, betroffene Bundesstellen sowie bei Bedarf den SWR, und stellt die notwendige wissenschaftliche Expertise sicher.
 
-die Massnahmen nach Artikel 29 FIFG, die im Rahmen der internationalen
-Zusammenarbeit im Bereich von Forschung und Innovation getroffen wurden.
+<sup>3</sup> Es stellt im Weiteren sicher, dass in Fällen, wo sich ein direkter Zusammenhang mit den besonders kostenintensiven Bereichen nach dem Hochschulförderungs- und -koordinationsgesetz vom 30. September 2011[^31] (HFKG) ergibt, eine sachliche Abstimmung zwischen forschungs- und innovationspolitischer Planung nach FIFG und hochschulpolitischer Koordination nach HFKG erfolgt.[^32]
 
-2 Es koordiniert sich dabei mit den für die Aussenpolitik zuständigen Stellen des
+<sup>4</sup> Der Bundesrat nimmt vom Bericht Kenntnis und beschliesst die notwendigen Koordinationsmassnahmen.
 
-Eidgenössischen Departements für auswärtige Angelegenheiten sowie mit weiteren
-interessierten Bundesstellen und konsultiert den SNF und die Innosuisse namentlich
-hinsichtlich der an sie delegierten Aufgaben nach Artikel 30 FIFG und Artikel 3
-Absatz 3 SAFIG.30
-3 Der Bundesrat nimmt vom Bericht nach Absatz 1 Kenntnis und beschliesst die
+###### Art. 56 Nationale Förderinitiativen
 
-notwendigen Koordinationsmassnahmen.
-Art. 55
+<sup>1</sup> Das WBF koordiniert nationale Förderinitiativen im Sinne von Artikel 41 Absatz 5 FIFG hinsichtlich Planung und Durchführung.
 
-Forschungsinfrastrukturen
+<sup>2</sup> Es koordiniert diese Initiativen mit dem ordentlichen Planungsverfahren (Art. 58 und 59) und stellt sicher, dass allfällige Anträge auf Fördermassnahmen im Rahmen der periodischen BFI-Botschaften erfolgen.
 
-1 Das SBFI erarbeitet periodisch oder nach Bedarf zuhanden des Bundesrates einen
+###### Art. 57 Interdepartementaler Koordinationsausschuss <br>für die Ressortforschung des Bundes
 
-Bericht zum Stand und zur Entwicklung von Forschungsinfrastrukturen, insbesondere von internationalen Grossforschungseinrichtungen und weiteren international
-koordinierten Forschungsinfrastrukturen unter Beteiligung der Schweiz. Es berücksichtigt dabei:
-a.
+<sup>1</sup>
 
-die Verpflichtungen der Schweiz aus völkerrechtlichen Verträgen;
+Der interdepartementale Koordinationsausschuss für die Ressortforschung besteht aus Vertreterinnen und Vertretern:
 
-b.
+- a. der einzelnen Bundesstellen, die Aufgaben im Bereich der Ressortforschung wahrnehmen;
+- b. der Eidgenössischen Finanzverwaltung.
 
-die Entwicklungen insbesondere im europäischen Forschungs- und Innovationsraum hinsichtlich der Einrichtung und des Betriebs international koordinierter Forschungsinfrastrukturen;
+<sup>2</sup> Die Mitglieder nach Absatz 1 vertreten die Direktionen oder Geschäftsleitungen der jeweiligen Bundesstellen. Die Ernennung erfolgt durch die zuständigen Bundesstellen.
 
-c.
+<sup>3</sup> An den Sitzungen des Ausschusses nehmen Vertreterinnen und Vertreter des SNF, der Innosuisse und des ETH-Rats mit beratender Stimme teil.
 
-die Entwicklungsprioritäten der Fachgebiete und Disziplinen in der Schweiz
-im Bereich von Forschung und Innovation;
+<sup>4</sup> Die Staatssekretärin oder der Staatssekretär des SBFI leitet den Ausschuss. Sie oder er kann eine Vertreterin oder einen Vertreter bestimmen.
 
-d.
+## 2. Abschnitt: Planung
 
-die entsprechenden Entwicklungsprioritäten im ETH-Bereich und an den übrigen Hochschulen.
-
-2 Es konsultiert dabei die Förderorgane, betroffene Bundesstellen sowie bei Bedarf
-
-den SWR, und stellt die notwendige wissenschaftliche Expertise sicher.
-3 Es stellt im Weiteren sicher, dass in Fällen, wo sich ein direkter Zusammenhang
-
-mit den besonders kostenintensiven Bereichen nach dem Hochschulförderungs- und
--koordinationsgesetz vom 30. September 201131 (HFKG) ergibt, eine sachliche
-Abstimmung zwischen forschungs- und innovationspolitischer Planung nach FIFG
-und hochschulpolitischer Koordination nach HFKG erfolgt.32
-4 Der
-
-Bundesrat nimmt vom Bericht Kenntnis und beschliesst die notwendigen
-Koordinationsmassnahmen.
-
-30
-31
-32
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607).
-SR 414.20
-In Kraft seit 1. Jan. 2015
-
-21
-
-420.11
-
-Förderung der Forschung und Innovation
-
-Art. 56
-
-Nationale Förderinitiativen
-
-1 Das WBF koordiniert nationale Förderinitiativen im Sinne von Artikel 41 Absatz 5
-
-FIFG hinsichtlich Planung und Durchführung.
-2 Es koordiniert diese Initiativen mit dem ordentlichen Planungsverfahren (Art. 58
-
-und 59) und stellt sicher, dass allfällige Anträge auf Fördermassnahmen im Rahmen
-der periodischen BFI-Botschaften erfolgen.
-Art. 57
-
-Interdepartementaler Koordinationsausschuss
-für die Ressortforschung des Bundes
-
-1 Der interdepartementale Koordinationsausschuss für die Ressortforschung besteht
-
-aus Vertreterinnen und Vertretern:
-a.
-
-der einzelnen Bundesstellen, die Aufgaben im Bereich der Ressortforschung
-wahrnehmen;
-
-b.
-
-der Eidgenössischen Finanzverwaltung.
-
-2 Die Mitglieder nach Absatz 1 vertreten die Direktionen oder Geschäftsleitungen
-
-der jeweiligen Bundesstellen. Die Ernennung erfolgt durch die zuständigen Bundesstellen.
-3 An den Sitzungen des Ausschusses nehmen Vertreterinnen und Vertreter des SNF,
-
-der Innosuisse und des ETH-Rats mit beratender Stimme teil.
-4 Die Staatssekretärin oder der Staatssekretär des SBFI leitet den Ausschuss. Sie
-
-oder er kann eine Vertreterin oder einen Vertreter bestimmen.
-
-2. Abschnitt: Planung
 (Art. 43–48 FIFG)
 
-Art. 58
+###### Art. 58 Mehrjahresprogramme (Art. 45 FIFG)
 
-Mehrjahresprogramme
-(Art. 45 FIFG)
+<sup>1</sup>
 
-1 Mit ihren Mehrjahresprogrammen geben die Forschungsorgane Auskunft über die
+Mit ihren Mehrjahresprogrammen geben die Forschungsorgane Auskunft über die beabsichtigten Tätigkeiten in der nächsten BFI-Periode, vor allem darüber:
 
-beabsichtigten Tätigkeiten in der nächsten BFI-Periode, vor allem darüber:
-a.
+- a. welche Schwerpunkte und Prioritäten sie setzen wollen und inwieweit diese mit der strategischen Ausrichtung der Forschungs- und Innovationsförderungspolitik des Bundes übereinstimmen;
+- b. wie sie ihre Mittel im Vergleich zur bisherigen Tätigkeit aufzuteilen beabsichtigen;
+- c. wie sie ihre Tätigkeiten intern und mit den andern Forschungsorganen koordinieren wollen;
+- d. welche personellen und finanziellen Auswirkungen zu erwarten sind.
 
-welche Schwerpunkte und Prioritäten sie setzen wollen und inwieweit diese
-mit der strategischen Ausrichtung der Forschungs- und Innovationsförderungspolitik des Bundes übereinstimmen;
+<sup>2</sup> Das SBFI setzt den Förderorganen eine Frist, in der sie ihre Mehrjahresprogramme einzureichen haben.
 
-b.
+###### Art. 59 Jährlicher Förderplan der Forschungsförderungsinstitutionen (Art. 48 FIFG)
 
-wie sie ihre Mittel im Vergleich zur bisherigen Tätigkeit aufzuteilen beabsichtigen;
+<sup>1</sup> Bei der Erstellung ihres jährlichen Förderplans überprüft jede Forschungsförderungsinstitution ihr Mehrjahresprogramm auf dessen Gültigkeit. Abweichungen von den auf die Mehrjahresprogramme abgestützten Leistungsvereinbarungen sind zu begründen.
 
-c.
+<sup>2</sup> Der Förderplan zeigt, wie die Mittel im kommenden Jahr verwendet werden sollen. Die Darstellung erfolgt in Franken und Anteilen am Gesamtaufwand; zum Vergleich werden die entsprechenden Zahlen der beiden Vorjahre angeführt. Die geplante Förderung ist zu begründen.
 
-wie sie ihre Tätigkeiten intern und mit den andern Forschungsorganen koordinieren wollen;
+## 3. Abschnitt: Nachhaltige Entwicklung
 
-d.
-
-welche personellen und finanziellen Auswirkungen zu erwarten sind.
-
-2 Das SBFI setzt den Förderorganen eine Frist, in der sie ihre Mehrjahresprogramme
-
-einzureichen haben.
-
-22
-
-Forschungs- und Innovationsförderungsverordnung
-
-Art. 59
-
-420.11
-
-Jährlicher Förderplan der Forschungsförderungsinstitutionen
-(Art. 48 FIFG)
-
-1 Bei der Erstellung ihres jährlichen Förderplans überprüft jede Forschungsförde-
-
-rungsinstitution ihr Mehrjahresprogramm auf dessen Gültigkeit. Abweichungen von
-den auf die Mehrjahresprogramme abgestützten Leistungsvereinbarungen sind zu
-begründen.
-2 Der Förderplan zeigt, wie die Mittel im kommenden Jahr verwendet werden sollen.
-
-Die Darstellung erfolgt in Franken und Anteilen am Gesamtaufwand; zum Vergleich
-werden die entsprechenden Zahlen der beiden Vorjahre angeführt. Die geplante
-Förderung ist zu begründen.
-
-3. Abschnitt: Nachhaltige Entwicklung
 (Art. 6 Abs. 3 Bst. a FIFG)
 
-Art. 60
-1 Die Förderorgane verlangen im Rahmen der Gesuchsverfahren Angaben über den
+###### Art. 60
 
-Beitrag der Projekte zur nachhaltigen Entwicklung.
-2 Die Forschungsförderungsinstitutionen und die Bundesverwaltung geben im Rah-
+<sup>1</sup> Die Förderorgane verlangen im Rahmen der Gesuchsverfahren Angaben über den Beitrag der Projekte zur nachhaltigen Entwicklung.
 
-men ihrer Berichterstattung nach Artikel 52 FIFG sowie die Innosuisse in ihrem
-Geschäftsbericht nach Artikel 7 Absatz 1 Buchstabe o SAFIG Auskunft darüber, wie
-sie bei der Erfüllung ihrer Fördertätigkeit die Bundesziele für eine nachhaltige
-Entwicklung von Gesellschaft, Wirtschaft und Umwelt berücksichtigt haben.33
+<sup>2</sup> Die Forschungsförderungsinstitutionen und die Bundesverwaltung geben im Rahmen ihrer Berichterstattung nach Artikel 52 FIFG sowie die Innosuisse in ihrem Geschäftsbericht nach Artikel 7 Absatz 1 Buchstabe o SAFIG Auskunft darüber, wie sie bei der Erfüllung ihrer Fördertätigkeit die Bundesziele für eine nachhaltige Entwicklung von Gesellschaft, Wirtschaft und Umwelt berücksichtigt haben.[^33]
 
-8. Kapitel: Schweizerischer Wissenschaftsrat
+# 8. Kapitel: Schweizerischer Wissenschaftsrat
+
 (Art. 54 und 55 FIFG)
 
-Art. 61
-1 Der Schweizerische Wissenschaftsrat (SWR) ist eine ständige Verwaltungskommission nach Artikel 8a Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199834. Er ist administrativ dem WBF zugeordnet.
-2 Er führt eine eigene Geschäftsstelle.
-3 Die Mittel für den Betrieb des SWR werden im Voranschlag des SBFI eingestellt.
+###### Art. 61
 
-33
-34
+<sup>1</sup> Der Schweizerische Wissenschaftsrat (SWR) ist eine ständige Verwaltungskommission nach Artikel 8*a* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^34]. Er ist administrativ dem WBF zugeordnet.
 
-Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607).
-SR 172.010.1
+<sup>2</sup> Er führt eine eigene Geschäftsstelle.
 
-23
+<sup>3</sup> Die Mittel für den Betrieb des SWR werden im Voranschlag des SBFI eingestellt.
 
-420.11
+# 9. Kapitel: Schlussbestimmungen
 
-Förderung der Forschung und Innovation
+###### Art. 62 Aufhebung und Änderung anderer Erlasse
 
-9. Kapitel: Schlussbestimmungen
-Art. 62
+<sup>1</sup> Die Forschungs- und Innovationsförderungsverordnung vom 10. Juni 1985[^35] wird aufgehoben.
 
-Aufhebung und Änderung anderer Erlasse
+<sup>2</sup> Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1 Die Forschungs- und Innovationsförderungsverordnung vom 10. Juni 198535 wird
+...[^36]
 
-aufgehoben.
-2 Die nachstehenden Verordnungen werden wie folgt geändert:
+###### Art. 63 Übergangsbestimmungen
 
-…36
-Art. 63
+<sup>1</sup> Für die Gewährung der Overheadbeiträge der Innosuisse sowie für die Einzelheiten der Beitragsbemessung gilt bis zum Inkrafttreten der Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel des HFKG[^37], längstens jedoch bis zum 31. Dezember 2016, Artikel 10*s* Absätze 6 und 7 mit Anhang sowie die dazugehörige Übergangsbestimmung vom 24. November 2010[^38] der Forschungs- und Innovationsförderungsverordnung vom 10. Juni 1985.
 
-Übergangsbestimmungen
+<sup>2</sup> Bis zum Inkrafttreten der Kapitel 1–5 des HFKG hat Artikel 52 Absatz 2, zweiter Satz folgenden Wortlaut:
 
-1 Für die Gewährung der Overheadbeiträge der Innosuisse sowie für die Einzelheiten
+...[^39]
 
-der Beitragsbemessung gilt bis zum Inkrafttreten der Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel des HFKG37,
-längstens jedoch bis zum 31. Dezember 2016, Artikel 10s Absätze 6 und 7 mit
-Anhang sowie die dazugehörige Übergangsbestimmung vom 24. November 201038
-der Forschungs- und Innovationsförderungsverordnung vom 10. Juni 1985.
-2 Bis zum Inkrafttreten der Kapitel 1–5 des HFKG hat Artikel 52 Absatz 2, zweiter
+###### Art. 64 Inkrafttreten
 
-Satz folgenden Wortlaut:
-…39
-Art. 64
+<sup>1</sup> Diese Verordnung tritt, unter Vorbehalt der Absätze 2 und 3, am 1. Januar 2014 in Kraft.
 
-Inkrafttreten
+<sup>2</sup> Artikel 55 Absatz 3 tritt gleichzeitig mit den Kapiteln 1–5 des HFKG[^40] in Kraft.
 
-1 Diese Verordnung tritt, unter Vorbehalt der Absätze 2 und 3, am 1. Januar 2014 in
+<sup>3</sup> Die Artikel 37 und 38 treten gleichzeitig mit den Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel HFKG, spätestens jedoch am 1. Januar 2017 in Kraft.
 
-Kraft.
-2 Artikel 55 Absatz 3 tritt gleichzeitig mit den Kapiteln 1–5 des HFKG40 in Kraft.
-3 Die Artikel 37 und 38 treten gleichzeitig mit den Bestimmungen über die Finanzie-
-
-rung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel HFKG, spätestens
-jedoch am 1. Januar 2017 in Kraft.
-
-35
-36
-37
-38
-39
-40
-
-24
-
-[AS 1985 775, 1996 1807, 2000 187 Art. 21 Ziff. 3 1861, 2004 4263 4871, 2008 683
-4617 5747 Anhang Ziff. 8, 2010 5461, 2012 3631 Ziff. I 8, 2013 2641]
-Die Änderungen können unter AS 2013 4593 konsultiert werden.
-SR 414.20
-AS 2010 5461
-Eingefügt in der genannten Bestimmung bis 31. Dez. 2014
-SR 414.20
+[^1]: SR 420.1
+[^2]: SR 420.2
+[^3]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^4]: Ausdruck gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^5]: Ausdruck gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^6]: Fassung gemäss Ziff. I der V vom 30. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3565).
+[^7]: Fassung gemäss Ziff. I der V vom 30. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3565).
+[^8]: Fassung gemäss Ziff. I der V vom 30. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3565).
+[^9]: Ausdruck gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^10]: Fassung gemäss Ziff. I der V vom 30. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3565).
+[^11]: Fassung gemäss Ziff. I der V vom 30. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3565).
+[^12]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^13]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^14]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^15]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6607).
+[^16]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^17]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^18]: Eingefügt durch Ziff. I der V vom 3. Juni 2016 (AS 2016 1843). Fassung gemäss Ziff. I der V vom 11. Dez. 2020, in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2022 (AS 2020 5427).
+[^19]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6607).
+[^20]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^21]: In Kraft seit 1. Jan. 2017.
+[^22]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^23]: SR 220
+[^24]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1843).
+[^25]: SR 235.1
+[^26]: SR 172.010
+[^27]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6607).
+[^28]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^29]: In Kraft seit 1. Jan. 2015.
+[^30]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^31]: SR 414.20
+[^32]: In Kraft seit 1. Jan. 2015
+[^33]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^34]: SR 172.010.1
+[^35]: [AS 1985 775, 1996 1807, 2000 187 Art. 21 Ziff. 3 1861, 2004 4263 4871, 2008 683 4617 5747 Anhang Ziff. 8, 2010 5461, 2012 3631 Ziff. I 8, 2013 2641]
+[^36]: Die Änderungen können unter AS 2013 4593 konsultiert werden.
+[^37]: SR 414.20
+[^38]: AS 2010 5461
+[^39]: Eingefügt in der genannten Bestimmung bis 31. Dez. 2014
+[^40]: SR 414.20
