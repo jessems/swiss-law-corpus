@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/128563/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/201952/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur l'organisation du Conseil-exécutif et de l'administration (Loi
 d'organisation, LOCA)
-du 20.06.1995 (état au 01.01.2020)
+du 20.06.1995 (état au 01.01.2021)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -436,11 +436,7 @@ Les Directions et la Chancellerie d'Etat se composent d'offices et d'unités adm
 
 Le Conseil-exécutif désigne par voie d'ordonnance les offices et les unités
 administratives qui leur sont assimilées. *
-3
-
-…*
-
-4
+3–4
 
 …*
 
@@ -474,35 +470,7 @@ une autre personne qui lui est directement subordonnée si la commission
 donne son accord.
 
 2.2.2 … *
-Art. 27 *
-
-…
-
-Art. 28 *
-
-…
-
-Art. 29 *
-
-…
-
-Art. 30 *
-
-…
-
-Art. 31 *
-
-…
-
-Art. 32 *
-
-…
-
-Art. 33 *
-
-…
-
-Art. 34 *
+Art. 27–34 *
 
 …
 
@@ -521,11 +489,6 @@ groupe d'organisation spécialement constitués.
 La Chancellerie d'Etat planifie et coordonne les affaires qui relèvent de la
 compétence de plusieurs Directions, à moins que la responsabilité n'incombe à
 une Direction particulière.
-
-152.01
-
-10
-
 4
 
 Au surplus, toutes les parties concernées échangent spontanément et en
@@ -539,6 +502,11 @@ y sont intéressés, le service auquel incombe la responsabilité principale org
 
 La Direction responsable des finances prend position sur les affaires relatives
 aux finances cantonales, conformément à la législation sur les finances. *
+
+152.01
+
+10
+
 Art. 37
 Recours à des spécialistes externes
 1
@@ -574,10 +542,8 @@ création, à la suppression ou à la fusion de communes. Il adapte l’annexe l
 
 …*
 
-11
 Art. 39 *
 
-152.01
 …
 
 2.4 Administration cantonale décentralisée *
@@ -589,6 +555,11 @@ subdivisions administratives décentralisées ordinaires du canton.
 
 Les régions administratives comprennent chacune un ou plusieurs arrondissements administratifs et constituent les zones de compétence des bureaux du
 registre foncier et des offices des poursuites et des faillites. *
+
+11
+
+152.01
+
 3
 
 Le territoire cantonal est subdivisé comme suit en cinq régions administratives avec leurs arrondissements administratifs:
@@ -622,11 +593,6 @@ Art. 39b *
 Tâches des autorités des régions et des arrondissements administratifs
 1
 La législation spéciale fixe les tâches des autorités des régions administratives et des arrondissements administratifs.
-
-152.01
-
-12
-
 Art. 40 *
 Langue officielle dans la région administrative du Seeland
 1
@@ -639,14 +605,19 @@ de la majorité des parties.
 
 a
 b
-c
-d
 
 La langue utilisée est
 en procédure administrative et en procédure de justice administrative, la
 langue des particuliers participant à la procédure ou de la majorité d'entre
 eux;
 en procédure civile, la langue de la partie défenderesse ou de la partie requise;
+
+152.01
+c
+d
+
+12
+
 en procédure de poursuite pour dettes et de faillite, la langue du débiteur
 ou de la débitrice;
 en procédure pénale, la langue de la personne inculpée.
@@ -676,11 +647,6 @@ Les autorités, organisations et particuliers qui ne comptent pas parmi les dest
 
 Les prises de position peuvent être consultées auprès du service compétent
 de la Direction ou de la Chancellerie d'Etat.
-
-13
-
-152.01
-
 Art. 42
 Garantie de l'autonomie communale
 1
@@ -699,7 +665,13 @@ c
 revêt un caractère éminemment technique,
 est régie par des circonstances en constante évolution ou
 est de portée mineure.
+
+13
+
+152.01
+
 2
+
 Les offices de l'administration cantonale ne sont pas habilités à édicter des
 ordonnances.
 Art. 44 *
@@ -738,15 +710,14 @@ pour la durée des essais sont indiquées de manière détaillée dans l’ordon
 4
 
 Aussitôt qu’il édicte une ordonnance exploratoire, le Conseil-exécutif en informe le Grand Conseil et lui fait parvenir les documents correspondants.
-
-152.01
-
-14
-
 5
 
 Le Grand Conseil peut, sur proposition du Conseil-exécutif, prolonger une
 seule fois la validité d’une ordonnance exploratoire de trois ans au maximum.
+
+152.01
+
+14
 
 3.2 Incompatibilités, liens de parenté et d'alliance
 Art. 45
@@ -1012,11 +983,7 @@ District germanophone d'Aarwangen, ayant pour chef-lieu Aarwangen:
 a) * Commune municipale d'Aarwangen, Commune municipale d'Auswil,
 Commune municipale de Bannwil, Commune municipale de Bleienbach, Commune municipale de Busswil bei Melchnau, Commune
 municipale de Gondiswil, Commune municipale de Langenthal, Commune municipale de Lotzwil, Commune municipale de Madiswil,
-Commune municipale de Melchnau, Commune municipale d'Obersteckholz, Commune municipale d'Öschenbach, Commune municipale de Reisiswil, Commune municipale de Roggwil (BE), Commune
-municipale de Rohrbach, Commune municipale de Rohrbachgraben,
-Commune municipale de Rütschelen, Commune municipale de
-Schwarzhäusern, Commune municipale de Thunstetten, Commune
-municipale d'Ursenbach, Commune municipale de Wynau.
+Commune municipale de Melchnau, Commune municipale d'Öschenbach, Commune municipale de Reisiswil, Commune municipale de Roggwil (BE), Commune municipale de Rohrbach, Commune municipale de Rohrbachgraben, Commune municipale de Rütschelen, Commune municipale de Schwarzhäusern, Commune municipale de Thunstetten, Commune municipale d'Ursenbach, Commune municipale de Wynau.
 District germanophone de Berne, ayant pour chef-lieu Bern:
 a) Commune municipale de Bern, Commune municipale de Bolligen,
 Commune municipale de Bremgarten bei Bern, Commune municipale d'Ittigen, Commune municipale de Kirchlindach, Commune municipale de Köniz, Commune municipale de Muri bei Bern, Commune
@@ -1046,9 +1013,7 @@ a) * Commune municipale d'Aefligen, Commune municipale d'Alchenstorf, Commune mu
 Burgdorf, Commune municipale d'Ersigen, Commune municipale de
 Hasle bei Burgdorf, Commune municipale de Heimiswil, Commune
 municipale de Hellsau, Commune municipale de Hindelbank, Commune municipale de Höchstetten, Commune municipale de Kernenried, Commune municipale de Kirchberg (BE), Commune municipale
-de Koppigen, Commune municipale de Krauchtal, Commune municipale de Lyssach, Commune municipale de Mötschwil, Commune
-municipale d'Oberburg, Commune municipale de Rüdtligen–Alchenflüh, Commune municipale de Rumendingen, Commune municipale
-de Rüti bei Lyssach, Commune municipale de Willadingen, Commune municipale de Wynigen.
+de Koppigen, Commune municipale de Krauchtal, Commune municipale de Lyssach, Commune municipale d'Oberburg, Commune municipale de Rüdtligen–Alchenflüh, Commune municipale de Rumendingen, Commune municipale de Rüti bei Lyssach, Commune municipale de Willadingen, Commune municipale de Wynigen.
 District francophone de Courtelary, ayant pour chef-lieu Courtelary:
 a) * Commune municipale de Corgémont, Commune municipale de Cormoret, Commune municipale de Cortébert, Commune municipale de
 Courtelary, Commune municipale de La Ferrière, Commune municipale de Mont-Tramelan, Commune municipale d'Orvin, Commune
@@ -1155,10 +1120,10 @@ a) * Commune municipale de Guggisberg, Commune mixte de Rüschegg, Commune munic
 a) * Commune municipale de Belp, Commune municipale de Burgistein,
 Commune municipale de Gerzensee, Commune municipale de Gurzelen, Commune municipale de Jaberg, Commune municipale de
 Kaufdorf, Commune municipale de Kehrsatz, Commune municipale
-de Kirchdorf (BE), Commune municipale de Niedermuhlern, Commune municipale de Riggisberg, Commune municipale de Rüeggisberg, Commune municipale de Rümligen, Commune municipale de
-Seftigen, Commune municipale de Thurnen, Commune municipale
-de Toffen, Commune municipale d'Uttigen, Commune municipale de
-Wald (BE), Commune municipale de Wattenwil,
+de Kirchdorf (BE), Commune municipale de Niedermuhlern, Commune municipale de Riggisberg, Commune municipale de Rüeggisberg, Commune municipale de Seftigen, Commune municipale de
+Thurnen, Commune municipale de Toffen, Commune municipale
+d'Uttigen, Commune municipale de Wald (BE), Commune municipale
+de Wattenwil,
 23. District germanophone de Signau, ayant pour chef-lieu Langnau:
 a) Commune municipale d'Eggiwil, Commune municipale de Langnau
 im Emmental, Commune municipale de Lauperswil, Commune municipale de Rüthenbach im Emmental, Commune municipale de Rüderswil, Commune municipale de Schangnau, Commune municipale
@@ -1262,14 +1227,14 @@ de Graben, Commune municipale de Heimenhausen, Commune municipale de Herzogenbuc
 Commune municipale d'Inkwil, Commune municipale de Langenthal,
 Commune municipale de Lotzwil, Commune municipale de Madiswil,
 Commune municipale de Melchnau, Commune municipale de Niederbipp, Commune municipale de Niederönz, Commune municipale
-d'Obersteckholz, Commune municipale d'Oberbipp, Commune municipale d'Ochlenberg, Commune municipale d'Oeschenbach, Commune municipale de Reisiswil, Commune municipale de Roggwil
-(BE), Commune municipale de Rohrbach, Commune municipale de
-Rohrbachgraben, Commune municipale de Rumisberg, Commune
-municipale de Rütschelen, Commune municipale de Schwarzhäusern, Commune municipale de Seeberg, Commune municipale de
-Thörigen, Commune municipale de Thunstetten, Commune municipale d'Ursenbach, Commune municipale de Walliswil bei Niederbipp,
-Commune municipale de Walliswil bei Wangen, Commune municipale de Walterswil (BE), Commune municipale de Wangen an der
-Aare, Commune municipale de Wangenried, Commune municipale
-de Wiedlisbach, Commune municipale de Wynau, Commune municipale de Wyssachen.
+d'Oberbipp, Commune municipale d'Ochlenberg, Commune municipale d'Oeschenbach, Commune municipale de Reisiswil, Commune
+municipale de Roggwil (BE), Commune municipale de Rohrbach,
+Commune municipale de Rohrbachgraben, Commune municipale de
+Rumisberg, Commune municipale de Rütschelen, Commune municipale de Schwarzhäusern, Commune municipale de Seeberg, Commune municipale de Thörigen, Commune municipale de Thunstetten,
+Commune municipale d'Ursenbach, Commune municipale de Walliswil bei Niederbipp, Commune municipale de Walliswil bei Wangen,
+Commune municipale de Walterswil (BE), Commune municipale de
+Wangen an der Aare, Commune municipale de Wangenried, Commune municipale de Wiedlisbach, Commune municipale de Wynau,
+Commune municipale de Wyssachen.
 
 29
 
@@ -1280,11 +1245,14 @@ municipale d'Alchenstorf, Commune municipale de Bätterkinden,
 Commune municipale de Burgdorf, Commune municipale de Dürrenroth, Commune municipale d'Eggiwil, Commune municipale d'Ersigen, Commune municipale de Hasle bei Burgdorf, Commune municipale de Heimiswil, Commune municipale de Hellsau, Commune municipale de Hindelbank, Commune municipale de Höchstetten, Commune municipale de Kernenried, Commune municipale de Kirchberg
 (BE), Commune municipale de Koppigen, Commune municipale de
 Krauchthal, Commune municipale de Langnau im Emmental, Commune municipale de Lauperswil, Commune municipale de Lützelflüh,
-Commune municipale de Lyssach, Commune municipale de Mötschwil, Commune municipale d'Oberburg, Commune municipale de Röthenbach im Emmental, Commune municipale de Rüderswil, Commune municipale de Rüdtligen-Alchenflüh, Commune municipale de
-Rüegsau, Commune municipale de Rumendingen, Commune municipale de Rüti bei Lyssach, Commune municipale de Schangnau,
-Commune municipale de Signau, Commune municipale de Sumiswald, Commune municipale de Trachselwald, Commune municipale
-de Trub, Commune municipale de Trubschachen, Commune municipale d'Utzenstorf, Commune municipale de Willadingen, Commune
-municipale de Wynigen, Commune municipale de Wiler bei Utzenstorf, Commune municipale de Zielebach.
+Commune municipale de Lyssach, Commune municipale d'Oberburg, Commune municipale de Röthenbach im Emmental, Commune
+municipale de Rüderswil, Commune municipale de Rüdtligen-Alchenflüh, Commune municipale de Rüegsau, Commune municipale
+de Rumendingen, Commune municipale de Rüti bei Lyssach, Commune municipale de Schangnau, Commune municipale de Signau,
+Commune municipale de Sumiswald, Commune municipale de
+Trachselwald, Commune municipale de Trub, Commune municipale
+de Trubschachen, Commune municipale d'Utzenstorf, Commune
+municipale de Willadingen, Commune municipale de Wynigen, Commune municipale de Wiler bei Utzenstorf, Commune municipale de
+Zielebach.
 
 152.01
 4.
@@ -1315,11 +1283,8 @@ de Niederhünigen, Commune municipale de Niedermuhlern, Commune municipale d'Obe
 d'Oberthal, Commune municipale d'Oppligen, Commune municipale
 d'Ostermundigen, Commune municipale de Riggisberg, Commune
 municipale de Rubigen, Commune municipale de Rüeggisberg,
-Commune municipale de Rümligen, Commune municipale de Rüschegg, Commune municipale de Stettlen, Commune municipale de
-Thurnen, Commune municipale de Toffen, Commune municipale
-d'Urtenen-Schönbühl, Commune municipale de Vechigen, Commune
-municipale de Schwarzenburg, [Teneur du 19. 10. 2010] Commune
-municipale de Wald (BE), Commune municipale de Walkringen,
+Commune municipale de Rüschegg, Commune municipale de Stettlen, Commune municipale de Thurnen, Commune municipale de
+Toffen, Commune municipale d'Urtenen-Schönbühl, Commune municipale de Vechigen, Commune municipale de Schwarzenburg, [Teneur du 19. 10. 2010] Commune municipale de Wald (BE), Commune municipale de Walkringen, Commune municipale de Wich-
 
 152.01
 
@@ -1327,9 +1292,10 @@ municipale de Wald (BE), Commune municipale de Walkringen,
 
 32
 
-Commune municipale de Wichtrach, Commune municipale de Wiggiswil, Commune municipale de Wileroltigen, Commune municipale
-de Wohlen bei Bern, Commune municipale de Worb, Commune municipale de Zäziwil, Commune municipale de Zollikofen, Commune
-municipale de Zuzwil (BE).
+trach, Commune municipale de Wiggiswil, Commune municipale de
+Wileroltigen, Commune municipale de Wohlen bei Bern, Commune
+municipale de Worb, Commune municipale de Zäziwil, Commune
+municipale de Zollikofen, Commune municipale de Zuzwil (BE).
 Région administrative germanophone de l'Oberland
 a) * Arrondissement administratif de Thoune: Commune municipale
 d'Amsoldingen, Commune municipale de Blumenstein, Commune
@@ -1347,15 +1313,15 @@ b) * Arrondissement administratif du Haut-Simmental et de Gessenay:
 Commune municipale de Boltigen, Commune municipale de Gsteig,
 Commune municipale de Lauenen, Commune municipale de Lenk,
 Commune municipale de Saanen, Commune municipale de St. Stephan, Commune municipale de Zweisimmen.
-
-33
-
-152.01
 c) * Arrondissement administratif de Frutigen et du Bas-Simmental: Commune municipale d'Adelboden, Commune mixte d'Aeschi bei Spiez,
 Commune municipale de Därstetten, Commune mixte de Diemtigen,
 Commune municipale d'Erlenbach im Simmental, Commune municipale de Frutigen, Commune municipale de Kandergrund, Commune
 municipale de Kandersteg, Commune municipale de Krattigen, Commune municipale d'Oberwil im Simmental, Commune municipale de
 Reichenbach im Kandertal, Commune municipale de Spiez, Commune municipale de Wimmis.
+
+33
+
+152.01
 d) * Arrondissement administratif d'Interlaken-Oberhasli: Commune municipale de Beatenberg, Commune municipale de Bönigen, Commune municipale de Brienz (BE), Commune mixte de Brienzwiler,
 Commune municipale de Därligen, Commune municipale de Grindelwald, Commune municipale de Gsteigwiler, Commune municipale de
 Gündlischwand, Commune municipale de Guttannen, Commune municipale de Habkern, Commune municipale de Hasliberg, Commune
@@ -2812,6 +2778,30 @@ Entrée en vigueur
 
 01.01.2020
 
+14.10.2020
+
+01.01.2021
+
+14.10.2020
+
+01.01.2021
+
+14.10.2020
+
+01.01.2021
+
+14.10.2020
+
+01.01.2021
+
+16.12.2020
+
+01.01.2021
+
+16.12.2020
+
+01.01.2021
+
 Elément
 
 Modification
@@ -2828,6 +2818,18 @@ Art. A2-1 al. 1, 4.,
 a)
 Art. A2-1 al. 1, 5.,
 a)
+Art. A1-1 al. 1, 2.,
+a)
+Art. A1-1 al. 1, 6.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A1-1 al. 1,
+22., a)
+Art. A2-1 al. 1, 4.,
+a)
 
 modifié
 
@@ -2848,6 +2850,30 @@ modifié
 modifié
 
 19-067
+
+modifié
+
+20-103
+
+modifié
+
+20-103
+
+modifié
+
+20-103
+
+modifié
+
+20-103
+
+modifié
+
+20-140
+
+modifié
+
+20-140
 
 41
 
@@ -3342,9 +3368,13 @@ Art. A1-1 al. 1, 2.,
 a)
 Art. A1-1 al. 1, 2.,
 a)
+Art. A1-1 al. 1, 2.,
+a)
 Art. A1-1 al. 1, 4.,
 a)
 Art. A1-1 al. 1, 5.,
+a)
+Art. A1-1 al. 1, 6.,
 a)
 Art. A1-1 al. 1, 6.,
 a)
@@ -3367,10 +3397,6 @@ Art. A1-1 al. 1,
 Art. A1-1 al. 1,
 11., a)
 Art. A1-1 al. 1, 12.
-Art. A1-1 al. 1,
-12., a)
-Art. A1-1 al. 1,
-12., a)
 Art. A1-1 al. 1,
 12., a)
 Art. A1-1 al. 1,
@@ -3410,6 +3436,14 @@ modifié
 
 10-42
 
+14.10.2020
+
+01.01.2021
+
+modifié
+
+20-103
+
 15.12.2004
 
 01.01.2005
@@ -3433,6 +3467,14 @@ modifié
 modifié
 
 15-88
+
+14.10.2020
+
+01.01.2021
+
+modifié
+
+20-103
 
 06.11.2013
 
@@ -3534,22 +3576,6 @@ modifié
 
 12-103
 
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
-16.11.2016
-
-01.01.2017
-
-modifié
-
-16-081
-
 152.01
 
 44
@@ -3562,11 +3588,15 @@ Modification
 
 Référence ROB
 
-22.11.2017
+06.11.2013
 
 Entrée en vigueur
-01.01.2018
+01.01.2014
 
+Art. A1-1 al. 1,
+12., a)
+Art. A1-1 al. 1,
+12., a)
 Art. A1-1 al. 1,
 12., a)
 Art. A1-1 al. 1,
@@ -3609,10 +3639,22 @@ Art. A1-1 al. 1,
 22., a)
 Art. A1-1 al. 1,
 22., a)
-Art. A1-1 al. 1,
-24., a)
-Art. A1-1 al. 1,
-24., a)
+
+modifié
+
+13-97
+
+16.11.2016
+
+01.01.2017
+
+modifié
+
+16-081
+
+22.11.2017
+
+01.01.2018
 
 modifié
 
@@ -3778,22 +3820,6 @@ modifié
 
 19-067
 
-08.08.2006
-
-01.01.2007
-
-modifié
-
-06-99
-
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
 45
 
 152.01
@@ -3806,11 +3832,17 @@ Modification
 
 Référence ROB
 
-06.11.2019
+16.12.2020
 
 Entrée en vigueur
-01.01.2020
+01.01.2021
 
+Art. A1-1 al. 1,
+22., a)
+Art. A1-1 al. 1,
+24., a)
+Art. A1-1 al. 1,
+24., a)
 Art. A1-1 al. 1,
 24., a)
 Art. A1-1 al. 1,
@@ -3850,12 +3882,30 @@ Art. A2-1 al. 1, 3.,
 a)
 Art. A2-1 al. 1, 3.,
 a)
-Art. A2-1 al. 1, 3.,
-a)
-Art. A2-1 al. 1, 3.,
-a)
-Art. A2-1 al. 1, 3.,
-a)
+
+modifié
+
+20-140
+
+08.08.2006
+
+01.01.2007
+
+modifié
+
+06-99
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+06.11.2019
+
+01.01.2020
 
 modifié
 
@@ -4009,9 +4059,69 @@ modifié
 
 09-107
 
+152.01
+
+46
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 27.04.2010
 
+Entrée en vigueur
 01.01.2011
+
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
 
 modifié
 
@@ -4033,73 +4143,21 @@ modifié
 
 15-88
 
-152.01
-
-46
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
 06.11.2019
 
-Entrée en vigueur
 01.01.2020
-
-Art. A2-1 al. 1, 3.,
-a)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 5.,
-a)
-Art. A2-1 al. 1, 5.,
-a)
-Art. A2-1 al. 1, 5.,
-a)
 
 modifié
 
 19-067
+
+14.10.2020
+
+01.01.2021
+
+modifié
+
+20-103
 
 16.10.2007
 
@@ -4156,6 +4214,14 @@ modifié
 modifié
 
 15-88
+
+14.10.2020
+
+01.01.2021
+
+modifié
+
+20-103
 
 05.08.2008
 
@@ -4237,9 +4303,43 @@ modifié
 
 17-062
 
+47
+
+152.01
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 28.11.2018
 
+Entrée en vigueur
 01.01.2019
+
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 5.,
+b)
+Art. A2-1 al. 1, 5.,
+c)
+Art. A2-1 al. 1, 5.,
+d)
+Art. A2-1 al. 1, 5.,
+d)
 
 modifié
 
@@ -4252,6 +4352,14 @@ modifié
 modifié
 
 19-067
+
+16.12.2020
+
+01.01.2021
+
+modifié
+
+20-140
 
 05.08.2008
 
@@ -4277,31 +4385,9 @@ modifié
 
 19-067
 
-47
-
-152.01
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
 05.08.2008
 
-Entrée en vigueur
 01.01.2009
-
-Art. A2-1 al. 1, 5.,
-b)
-Art. A2-1 al. 1, 5.,
-c)
-Art. A2-1 al. 1, 5.,
-d)
-Art. A2-1 al. 1, 5.,
-d)
 
 modifié
 
