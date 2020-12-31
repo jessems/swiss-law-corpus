@@ -3,46 +3,67 @@ jurisdiction: "GE"
 number: "D 1 15.03"
 title: "Règlement relatif aux taux d'intérêt de la caisse des consignations"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/190355/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/201252/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31239"
 format: "pdf"
 ---
 
-Règlement relatif aux taux d'intérêt de la caisse
-des consignations
+rsGE D 1 15.03: Règlement relatif aux taux d'intérêt de la caisse des consignations ...
+
+Texte en vigueur
+Dernières modifications au 1er janvier 2021
+
+Règlement relatif aux taux
+d'intérêt de la caisse des
+consignations
 (RTICC)
 
 D 1 15.03
 
-Tableau historique
 du 4 décembre 2013
 (Entrée en vigueur : 1er janvier 2014)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 2 de la loi sur la caisse des consignations de l'Etat, du 9 juillet 1817,
 arrête :
-Art. 1 (6) Taux d'intérêt pour espèces déposées en francs suisses
-Le taux d'intérêt applicable aux espèces déposées en francs suisses à la caisse des consignations de l'Etat est fixé à 0,00% pour l'année 2020.
-Art. 2 Taux d'intérêt pour espèces déposées en monnaies étrangères
-Le taux d'intérêt applicable aux espèces déposées en monnaies étrangères à la caisse des consignations de l’Etat est déterminé par le taux moyen de rémunération des dépôts pour
-chaque monnaie étrangère concernée, déduction faite des frais de gestion et administratifs.
-Art. 3 Clause abrogatoire
-Le règlement relatif aux taux d'intérêt, pour 2013, de la caisse des consignations, du 28 novembre 2012, est abrogé.
-Art. 4 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er janvier 2014.
+Art. 1(7)
+Taux d'intérêt pour espèces déposées en francs suisses
+Le taux d'intérêt applicable aux espèces déposées en francs suisses à la caisse des consignations de l'Etat est
+fixé à 0,00% pour l'année 2021.
+Art. 2
+Taux d'intérêt pour espèces déposées en monnaies étrangères
+Le taux d'intérêt applicable aux espèces déposées en monnaies étrangères à la caisse des consignations de
+l’Etat est déterminé par le taux moyen de rémunération des dépôts pour chaque monnaie étrangère concernée,
+déduction faite des frais de gestion et administratifs.
+Art. 3
+Clause abrogatoire
+Le règlement relatif aux taux d'intérêt, pour 2013, de la caisse des consignations, du 28 novembre 2012, est
+abrogé.
+Art. 4
+Entrée en vigueur
+Le présent règlement entre en vigueur le 1er janvier 2014.
 
 RSG
 
 Intitulé
 
-D 1 15.03
+D 1 15.03 R relatif aux taux d’intérêt de la
+caisse des consignations
+Modifications :
+1. n.t. : 1
+2. n.t. : 1
+3. n.t. : 1
+4. n.t. : 1
+5. n.t. : 1
+6. n.t. : 1
+7. n.t. : 1
 
-R relatif aux taux d’intérêt de la caisse des consignations
+Date
+d'adoption
 
-Date d'adoption
-
-Entrée en vigueur
+Entrée en
+vigueur
 
 04.12.2013
 
@@ -54,6 +75,7 @@ Entrée en vigueur
 22.11.2017
 05.12.2018
 18.12.2019
+09.12.2020
 
 25.02.2015
 01.01.2016
@@ -61,11 +83,6 @@ Entrée en vigueur
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 
-Modifications :
-1. n.t. : 1
-2. n.t. : 1
-3. n.t. : 1
-4. n.t. : 1
-5. n.t. : 1
-6. n.t. : 1
+silgeneve, 1
