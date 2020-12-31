@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang)"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/182295/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32208"
 format: "pdf"
 ---
@@ -15,11 +15,9 @@ Anhang 521.11
 
 Anhang zur Steuerverordnung
 1
-
-Bewertung von Naturalbezügen
-
 1.1
 
+Bewertung von Naturalbezügen
 Naturaleinkünfte von Unselbstständigerwerbenden6
 
 Für Naturalbezüge der Unselbstständigerwerbenden gelten die Ansätze
@@ -65,7 +63,7 @@ Fr.
 Autos
 Fr.
 
-Stand: 1. Januar 2018
+Stand: 1. Januar 2021
 
 700.-.40
 -.70
@@ -177,7 +175,6 @@ Die Pauschale für die Verwahrung und Verwaltung von Wertschriften beträgt 3 Pr
 6
 
 Krankheits- und Unfallkosten sowie behinderungsbedingte Kosten6
-
 Der Pauschalabzug bei einer ärztlich angeordneten, lebensnotwendigen
 Diät beträgt Fr. 2 500.-.
 Der Pauschalabzug für behinderungsbedingte Kosten beträgt für Bezügerinnen und Bezüger einer Hilflosenentschädigung:
@@ -187,8 +184,13 @@ Fr. 5 000.3. Behinderung schweren Grades:
 Fr. 7 500.Unabhängig vom Bezug einer Hilflosenentschädigung können einen Pauschalabzug von Fr. 2 500.- geltend machen:
 1. Gehörlose;
 2. Nierenkranke, die sich einer Dialyse unterziehen müssen.
+6a
 
-Stand: 1. Januar 2018
+Forschungs- und Entwicklungsaufwand17
+
+Der Prozentsatz gemäss Art. 78a Abs. 1 des Steuergesetzes beträgt
+0 Prozent.
+Stand: 1. Januar 2021
 
 37
 
@@ -238,21 +240,14 @@ Unbewegliches Vermögen
 
 Der Prozentsatz gemäss Art. 49 Abs. 2 des Steuergesetzes beträgt
 100 Prozent.
+Zinssätze17
+1 Der Verzugszinssatz gemäss Art. 236 Abs. 2 des Steuergesetzes beträgt 4 Prozent.
+2 Der Zinssatz für Vorauszahlungen gemäss § 82 und zu viel bezahlte
+Steuern gemäss § 83 beträgt 0,1 Prozent.
+3 Der Zinssatz für zu niedrige oder verspätete Zahlungen aller Steuern,
+Gebühren und Bussen gemäss § 84 beträgt 0,1 Prozent. Der gleiche
+Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind.
 8
-
-Zinssätze15
-
-1 Der Verzugszinssatz gemäss Art. 238 Abs. 1 des Steuergesetzes beträgt nach der letzten Schlussrechnung gemäss § 84 der Steuerverordnung 4 Prozent.
-2 Der Vergütungszinssatz für Vorauszahlungen gemäss Art. 238 Abs. 3
-des Steuergesetzes beträgt 0,1 Prozent.16
-3 Der Ausgleichszinssatz gemäss Art. 238 Abs. 5 des Steuergesetzes
-beträgt 0,1 Prozent. Der gleiche Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind.16
-
-38
-
-Steuerverordnung, StV
-
-Anhang 521.11
 
 910
 
@@ -265,16 +260,26 @@ Abzüge für Berufskosten; Zweitverdienerabzug
 Die Pauschale für die Berufskosten beträgt 5 Prozent des Bruttolohnes,
 höchstens jedoch Fr. 7 000.- je Jahr, und der Abzug für Fahrkosten und
 auswärtige Verpflegung Fr. 3 900.-.
+38
+
+Steuerverordnung, StV
+
+Anhang 521.11
+
 Beim zweitverdienenden Ehegatten wird zusätzlich zu Abs. 1 Fr. 1 100.in Abzug gebracht.
 9.2
 
-Versicherungsprämien
+17
+
+Abzüge für Versicherungsprämien
 
 Der Abzug für Versicherungsprämien wird in folgendem Ausmass angerechnet:
-1. AHV/IV/EO-Beiträge: 5,15 %;
-2.13 Beiträge an die Arbeitslosenkasse: bis Fr. 126 000.- 1,1 %, höchstens Fr. 1 386.-, ab Fr. 126 001.- 0,5 %;
-3. Beiträge an die Nichtberufsunfallversicherung: 1,3 %, höchstens
-Fr. 1 638.-;
+1.17 AHV/IV/EO-Beiträge: 5,3 %;
+2.17 Beiträge an die Arbeitslosenkasse:
+a) bis Fr. 148 200.- : 1,1 %, höchstens Fr. 1 630.20;
+b) ab Fr. 148 201.- : 0,5 %;
+3.17 Beiträge an die Nichtberufsunfallversicherung: 1,0 %, höchstens
+Fr. 1 482.-;
 4. Berufliche Vorsorge: 5,5 %;
 5. Prämien für Krankenkassen, Unfall- und Lebensversicherungen:
 a) Ledige: 3 %, höchstens Fr. 1 700.-;
@@ -282,29 +287,100 @@ b) Verheiratete: 5 %, höchstens Fr. 3 500.-, zuzüglich Fr. 700.- je
 Kind.
 9.3
 
-Abzüge für Familienlasten
+Abzüge für Familienlasten17
 
-Die Abzüge für Familienlasten gemäss Art. 39 des Steuergesetzes betragen Fr. 5 400.- (Kinderabzug) zuzüglich Fr. 3 000.- (Eigenbetreuungsabzug) für jedes Kind.
+Der Abzug für Familienlasten beträgt Fr. 6 000.- für den Kinderabzug und
+Fr. 3 000.- für den Eigenbetreuungsabzug.
 9.4
 
-Steuerfuss13
+Tarifcode G17
 
-Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des
-gewogenen Mittels 2013 ein Steuerfuss von 5,06 Einheiten zugrunde gelegt.
-9.5
+Die Quellensteuer auf Ersatzeinkünften mit dem Tarifcode G beträgt:
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
 
-Quellensteuertarife13
+Fr. 12 000.- jährliche Bruttoeinkünfte
+und für je weitere Fr. 100.- jährliche Bruttoeinkünfte
+Fr. 18 000.- jährliche Bruttoeinkünfte
+und für je weitere Fr. 100.- jährliche Bruttoeinkünfte
+Fr. 24 000.- jährliche Bruttoeinkünfte
+und für je weitere Fr. 100.- jährliche Bruttoeinkünfte
+Fr. 36 000.- jährliche Bruttoeinkünfte
+und für je weitere Fr. 100.- jährliche Bruttoeinkünfte
+Fr. 60 000.- jährliche Bruttoeinkünfte
+und für je weitere Fr. 100.- jährliche Bruttoeinkünfte
+Fr. 90 000.- jährliche Bruttoeinkünfte
+und für je weitere Fr. 100.- jährliche Bruttoeinkünfte
+Fr. 120 000.- jährliche Bruttoeinkünfte
+und für je weitere Fr. 100.- jährliche Bruttoeinkünfte
+Fr. 180 000.- jährliche Bruttoeinkünfte
+und für je weitere Fr. 100.- jährliche Bruttoeinkünfte
+Fr. 819 000.- jährliche Bruttoeinkünfte
+und für je weitere Fr. 100.- jährliche Bruttoeinkünfte
 
-Die Quellensteuertarife können beim Kantonalen Steueramt oder im Internet14 eingesehen werden.
+Stand: 1. Januar 2021
 
-Stand: 1. Januar 2018
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+
+0.00
+2.45
+147.00
+5.75
+492.00
+8.95
+1 566.00
+10.70
+4 134.00
+11.00
+7 434.00
+11.40
+10 854.00
+12.10
+18 114.00
+11.00
+88 404.00
+11.00
 
 39
 
 521.11 Anhang
+9.5
 
 Steuerverordnung, StV
 
+Steuerfuss17
+
+Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des
+gewogenen Mittels 2020 ein Steuerfuss von 4,97 Einheiten zugrunde gelegt.
+9.6
+
+Quellensteuertarife17
+
+Die Quellensteuertarife können beim Kantonalen Steueramt oder im Internet14 eingesehen werden.
 ____________________
 1
 
@@ -354,5 +430,8 @@ Kraft seit 1. Januar 2016
 16
 Fassung gemäss Regierungsratsbeschluss vom 5. Dezember 2017, A 2017,2140; in
 Kraft seit 1. Januar 2018
+17
+Fassung gemäss Regierungsratsbeschluss vom 1. Dezember 2020, A 2020, 2392; in
+Kraft seit 1. Januar 2021
 
 40
