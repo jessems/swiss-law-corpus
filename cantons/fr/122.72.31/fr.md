@@ -1,28 +1,28 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2020"
+title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2021"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/24588/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192664/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
 Ordonnance concernant la fixation des échelles
-de traitements du personnel de l'Etat pour l'année 2020
-du 16.12.2019 (version entrée en vigueur le 01.01.2020)
+de traitements du personnel de l'Etat pour l'année 2021
+du 09.12.2020 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 81 de la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
 Considérant:
 L'indice suisse des prix à la consommation, qui sert de référence au calcul du
-renchérissement, a enregistré une baisse de 1,1 point entre le mois de novembre 2010 (indice = 109,6 pts) et le mois de novembre 2019 (indice =
-108,5 pts). Toutefois, l'indice retenu pour fixer les échelles de traitements
-pour l'année 2020 est maintenu au niveau de celui de novembre 2010, soit
+renchérissement, a enregistré une baisse de 1,9 point entre le mois de novembre 2010 (indice = 109,6 pts) et le mois de novembre 2020 (indice =
+107,7 pts). Toutefois, l'indice retenu pour fixer les échelles de traitements
+pour l'année 2021 est maintenu au niveau de celui de novembre 2010, soit
 109,6 points.
-En revanche, en application de l'article 81 al. 4 LPers, le Conseil d'Etat a décidé d'accorder une augmentation réelle de 0,3 % au personnel de l'Etat.
+En revanche, en application de l'article 81 al. 4 LPers, le Conseil d'Etat a décidé d'accorder une augmentation réelle de 0,25 % au personnel de l'Etat.
 Sur la proposition de la Direction des finances,
 
 Arrête:
@@ -33,12 +33,12 @@ L'échelle générale des traitements et l'échelle spéciale des traitements du
 personnel de l'Etat (échelles de traitements) sont maintenues au niveau de
 l'indice de novembre 2010, soit 109,6 points (mai 2000 = 100 pts).
 2
-Les échelles de traitements font l'objet d'une revalorisation réelle de 0,3 %.
+Les échelles de traitements font l'objet d'une revalorisation réelle de 0,25 %.
 Art. 2
-Echelle générale au 1er janvier 2020
+Echelle générale au 1er janvier 2021
 1
 L'échelle générale déterminante pour la fixation du traitement de base du
-personnel de l'Etat au 1er janvier 2020 est consignée dans le tableau suivant:
+personnel de l'Etat au 1er janvier 2021 est consignée dans le tableau suivant:
 Echelle Minimum
 
 Minimum (y c. 13e salaire) Maximum
@@ -47,33 +47,13 @@ Maximum (y c. 13e salaire)
 
 01
 
-41'080.80
+44 616.00
 
-44'504.20
+64 363.65
 
-59'257.20
+41 184.00
 
-64'195.30
-
-02
-
-41'934.60
-
-45'429.15
-
-61'162.80
-
-66'259.70
-
-03
-
-42'891.60
-
-46'465.90
-
-63'224.40
-
-68'493.10
+59 412.60
 
 1
 
@@ -86,269 +66,275 @@ Minimum (y c. 13e salaire) Maximum
 
 Maximum (y c. 13e salaire)
 
+02
+
+42 039.60
+
+45 542.90
+
+61 320.60
+
+66 430.65
+
+03
+
+42 999.00
+
+46 582.25
+
+63 384.60
+
+68 666.65
+
 04
 
-43'957.80
+44 068.80
 
-47'620.95
+47 741.20
 
-65'369.40
+65 533.20
 
-70'816.85
+70 994.30
 
 05
 
-45'132.00
+45 249.00
 
-48'893.00
+49 019.75
 
-67'674.00
+67 843.80
 
-73'313.50
+73 497.45
 
 06
 
-46'430.40
+46 553.40
 
-50'299.60
+50 432.85
 
-69'999.00
+70 174.20
 
-75'832.25
+76 022.05
 
 07
 
-47'837.40
+47 957.40
 
-51'823.85
+51 953.85
 
-72'484.20
+72 683.40
 
-78'524.55
+78 740.35
 
 08
 
-49'352.40
+49 486.80
 
-53'465.10
+53 610.70
 
-75'077.40
+75 265.20
 
-81'333.85
+81 537.30
 
 09
 
-50'987.40
+51 115.20
 
-55'236.35
+55 374.80
 
-77'712.60
+77 919.00
 
-84'188.65
+84 412.25
 
 10
 
-52'752.00
+52 884.00
 
-57'148.00
+57 291.00
 
-80'476.20
+80 687.40
 
-87'182.55
+87 411.35
 
 11
 
-54'636.60
+54 773.40
 
-59'189.65
+59 337.85
 
-83'413.20
+83 629.20
 
-90'364.30
+90 598.30
 
 12
 
-56'635.20
+56 777.40
 
-61'354.80
+61 508.85
 
-86'516.40
+86 737.20
 
-93'726.10
+93 965.30
 
 13
 
-58'698.00
+58 845.60
 
-63'589.50
+63 749.40
 
-89'684.40
+89 910.60
 
-97'158.10
+97 403.15
 
 14
 
-60'924.00
+61 077.60
 
-66'001.00
+66 167.40
 
-92'935.80
+93 168.60
 
-100'680.45
+100 932.65
 
 15
 
-63'269.40
+63 432.00
 
-68'541.85
+68 718.00
 
-96'281.40
+96 522.60
 
-104'304.85
+104 566.15
 
 16
 
-65'746.80
+65 917.80
 
-71'225.70
+71 410.95
 
-99'784.20
-
-108'099.55
+100 034.40 108 370.60
 
 17
 
-68'349.00
+68 528.40
 
-74'044.75
+74 239.10
 
-103'359.60 111'972.90
+103 618.20 112 253.05
 
 18
 
-71'077.20
+71 266.80
 
-77'000.30
+77 205.70
 
-107'087.40 116'011.35
+107 355.60 116 301.90
 
 19
 
-73'908.60
+74 093.40
 
-80'067.65
+80 267.85
 
-110'970.60 120'218.15
+111 260.40 120 532.10
 
 20
 
-76'885.80
+77 078.40
 
-83'292.95
+83 501.60
 
-115'026.60 124'612.15
+115 324.80 124 935.20
 
 21
 
-79'978.80
+80 179.20
 
-86'643.70
+86 860.80
 
-119'250.60 129'188.15
+119 556.00 129 519.00
 
 22
 
-83'202.60
+83 411.40
 
-90'136.15
+90 362.35
 
-123'658.20 133'963.05
+123 972.00 134 303.00
 
 23
 
-86'573.40
+86 790.60
 
-93'787.85
+94 023.15
 
-128'212.80 138'897.20
+128 535.00 139 246.25
 
 24
 
-90'058.80
+90 286.80
 
-97'563.70
+97 810.70
 
-132'855.60 143'926.90
+133 188.60 144 287.65
 
 25
 
-93'678.60
+93 918.00
 
-101'485.15
+101 744.50
 
-137'685.00 149'158.75
+138 029.40 149 531.85
 
 26
 
-97'442.40
+97 694.40
 
-105'562.60
+105 835.60
 
-142'685.40 154'575.85
+143 042.40 154 962.60
 
 27
 
-101'347.20 109'792.80
+101 611.80 110 079.45
 
-147'800.40 160'117.10
+148 170.00 160 517.50
 
 28
 
-105'391.80 114'174.45
+105 669.00 114 474.75
 
-153'106.80 165'865.70
+153 489.60 166 280.40
 
 29
 
-109'529.40 118'656.85
+109 803.60 118 953.90
 
-158'533.80 171'744.95
+158 939.40 172 184.35
 
 30
 
-113'826.60 123'312.15
+114 111.60 123 620.90
 
-164'172.60 177'853.65
+164 589.00 178 304.75
 
 31
 
-118'269.60 128'125.40
+118 565.40 128 445.85
 
-169'930.20 184'091.05
+170 358.00 184 554.50
 
 32
 
-122'866.80 133'105.70
+123 175.20 133 439.80
 
-175'790.40 190'439.60
+176 230.20 190 916.05
 
 33
 
-127'609.80 138'243.95
+127 933.20 138 594.30
 
-181'875.00 197'031.25
-
-34
-
-132'486.00 143'526.50
-
-188'171.40 203'852.35
-
-35
-
-137'500.80 148'959.20
-
-194'554.20 210'767.05
+182 330.40 197 524.60
 
 2
 
@@ -357,25 +343,37 @@ Maximum (y c. 13e salaire)
 Personnel de l'Etat, échelles de traitements – O
 Echelle Minimum
 
-36
-
 Minimum (y c. 13e salaire) Maximum
-
-142'635.00 154'521.25
 
 Maximum (y c. 13e salaire)
 
-201'161.40 217'924.85
+34
+
+132 825.60 143 894.40
+
+188 642.40 204 362.60
+
+35
+
+137 856.00 149 344.00
+
+195 040.80 211 294.20
+
+36
+
+142 992.00 154 908.00
+
+201 676.20 218 482.55
 
 L'échelle correspond à l'indice des prix à la consommation de novembre
 2010, soit 109,6 points (mai 2000 = 100 pts).
 2
 
 Art. 3
-Echelle spéciale au 1er janvier 2020
+Echelle spéciale au 1er janvier 2021
 1
 L'échelle spéciale déterminante pour la fixation du traitement de base de
-certaines catégories de personnel de l'Etat au 1er janvier 2020 est consignée
+certaines catégories de personnel de l'Etat au 1er janvier 2021 est consignée
 dans le tableau suivant:
 Echelle Minimum
 
@@ -385,27 +383,27 @@ Maximum (y c. 13e salaire)
 
 H01
 
-147'938.40 160'266.60
+148 308.60 160 667.65
 
-207'885.00 225'208.75
+208 413.00 225 780.75
 
 H02
 
-153'414.60 166'199.15
+153 798.60 166 615.15
 
-214'887.00 232'794.25
+215 429.40 233 381.85
 
 H03
 
-159'023.40 172'275.35
+159 421.20 172 706.30
 
-221'916.60 240'409.65
+222 472.20 241 011.55
 
 H04
 
-164'776.80 178'508.20
+165 192.60 178 958.65
 
-229'195.20 248'294.80
+229 768.80 248 916.20
 
 L'échelle correspond à l'indice des prix à la consommation de novembre
 2010, soit 109,6 points (mai 2000 = 100 pts).
@@ -427,7 +425,7 @@ Adoption
 
 Elément touché
 
-16.12.2019
+09.12.2020
 
 Acte
 
@@ -437,17 +435,17 @@ acte de base
 
 Entrée en
 vigueur
-01.01.2020
+01.01.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.01.2020
+01.01.2021
 
 Source (ROF depuis 2002)
 
-2019_106
+2020_177
 
 Tableau des modifications – Par article
 Elément touché
@@ -458,8 +456,8 @@ modification
 acte de base
 
 Adoption
-16.12.2019
+09.12.2020
 
 4
 
-2019_106
+2020_177
