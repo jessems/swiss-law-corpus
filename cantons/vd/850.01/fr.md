@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.01"
 title: "LOI sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/193629/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22343"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2017 (Actuelle)
-Document généré le : 06.01.2021
+Entrée en vigueur dès le 01.01.2021 jusqu'au 31.12.2021 (Actuelle)
+Document généré le : 27.04.2021
 
 LOI
 850.01
@@ -120,7 +120,7 @@ j.
 k.
 
 loi du 24 février 2009 d'application de la loi fédérale du 23 mars 2007 sur l'aide aux
-victimes d'infractions (LVLAVI) [I] ;
+victimes d'infractions (LVLAVI) ;
 
 l.
 
@@ -132,24 +132,24 @@ m.
 
 n.
 
-loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA) [J] ;
+loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA) [I] ;
 
 o.
 
-loi du 29 mai 1985 sur la santé publique (LSP) [K] ;
+loi du 29 mai 1985 sur la santé publique (LSP) [J] ;
 
 p.
 
-loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (LAEF) [L] ;
+loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (LAEF) [K] ;
 
 q.
 
 loi du 23 novembre 2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont (LPCFam) [M] ;
+prestations cantonales de la rente-pont (LPCFam) [L] ;
 
 r.
 
-loi du 24 avril 2012 sur le financement résiduel des soins de longue durée en EMS (LFR-EMS) [N] .
+loi du 24 avril 2012 sur le financement résiduel des soins de longue durée en EMS (LFR-EMS) [M] .
 
 2
 
@@ -169,18 +169,15 @@ BLV 832.01)
 invalidité (RSV 831.21)
 [G] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 [H] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
-[I] Loi du 24.02.2009 d'application de la loi fédérale du 23.03.2007 sur l'aide aux
-
-victimes d'infractions (RSV 312.41)
-[J] Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV
+[I] Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV
 
 142.21)
-[K] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[L] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
-[M] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
+[J] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[K] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
+[L] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 
 prestations cantonales de la rente-pont (BLV 850.053)
-[N] Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS (BLV 810.04)
+[M] Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS (BLV 810.04)
 
 Art. 3
 
@@ -257,9 +254,9 @@ conformément à l'article 8.
 
 Art. 6
 
-Présidence
+Présidence 12
 
-1 Le 7e membre mentionné à l'article 5 ci-dessus assume la présidence du Conseil.
+1 Le 10e membre mentionné à l'article 5 ci-dessus assume la présidence du Conseil.
 2 Le mandat du président dure une législature. II peut être reconduit.
 
 Art. 7
@@ -269,8 +266,10 @@ Organisation
 1 Le Conseil fixe son organisation dans un règlement.
 
 11
+12
 
 Modifié par la loi du 14.03.2017 entrée en vigueur le 01.07.2017
+Modifié par la loi du 06.10.2020 entrée en vigueur le 01.01.2021
 
 4
 
@@ -302,7 +301,7 @@ département).
 
 Art. 10
 
-Compétences
+Compétences 13
 
 1 Le Conseil :
 
@@ -313,13 +312,19 @@ s'applique la présente loi;
 
 b.
 
-participe à l'élaboration de leurs règlements d'application;
+participe à l'élaboration de leurs règlements d'application y compris les règlements définissant
+l'organisation territoriale ou les missions confiées aux régions ;
 
 c.
 
 est informé et consulté lors de décisions importantes dans les domaines réglés par les lois
 énumérées à l'article 2 de la présente loi;
 
+cbis. participe au niveau stratégique à l'élaboration des conventions entre le DSAS et les associations
+régionales pour la délivrance des prestations soumises à la présente loi ; il donne son avis au sujet
+de la gouvernance globale des régions, du développement de leurs prestations, de leur organisation
+territoriale. A cet effet, il met sur pied un organe délégataire dans lequel chaque région est
+représentée ;
 d.
 
 décide en matière d'octroi des subventions aux organismes selon l'article 15, lettre f quelles
@@ -340,6 +345,14 @@ g.
 vérifie la conformité des dépenses et revenus faisant partie de la répartition financière entre l'Etat et
 les communes;
 
+11
+13
+
+Modifié par la loi du 14.03.2017 entrée en vigueur le 01.07.2017
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+
+5
+
 h.
 
 décide, en cas de désaccord, sur la mise à la charge des autorités d'application concernées des
@@ -351,12 +364,6 @@ i.
 participe au niveau stratégique, dans le cadre de l'application de la LASV, à l'élaboration et la mise en
 oeuvre des contrats de prestations ou conventions avec les associations régionales;
 
-11
-
-Modifié par la loi du 14.03.2017 entrée en vigueur le 01.07.2017
-
-5
-
 j.
 
 propose ses bons offices en vue de prévenir et régler les conflits entre l'Etat et les communes en
@@ -367,7 +374,7 @@ k.
 sert de lieu d'information et d'échange réciproques entre l'Etat et les communes sur la politique
 sociale.
 
-2 Dans tous les cas énumérés aux lettres a, b, c et i du présent article, l'autorité compétente, à
+2 Dans tous les cas énumérés aux lettres a, b, c, cbis et i de l'alinéa 1er, l'autorité compétente, à
 
 l'exception du Grand Conseil, fait mention de l'avis du Conseil dans sa décision. Si elle s'en écarte, elle
 la motive brièvement.
@@ -419,13 +426,13 @@ a.
 assiste le département, et le Conseil pour les objets de la compétence de celui-ci, dans l'élaboration
 et la mise en oeuvre des politiques sociale et familiale cantonales;
 
+6
+
 b.
 
 donne son avis au département, et au Conseil pour les objets de la compétence de celui-ci, d'office
 ou sur requête, et fait des propositions sur toute question relative aux politiques sociale et familiale
 cantonales.
-
-6
 
 Chapitre IV
 Art. 14
@@ -499,14 +506,9 @@ présent article ;
 
 l.
 
-la participation financière cantonale prévue par la LACI [O] .
+la participation financière cantonale prévue par la LACI [N] .
 
 2 Un règlement précise la nature des dépenses afférentes aux différentes lois énumérées à l'article 2.
-
-[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[O] Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
-
-d’insolvabilité (RS 837.0)
 
 4
 6
@@ -517,6 +519,11 @@ Modifié par la loi du 02.06.2009 entrée en vigueur le 01.01.2010
 Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
 
 7
+
+[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[N] Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+
+d’insolvabilité (RS 837.0)
 
 Art. 16
 
@@ -545,7 +552,7 @@ les loyers et revenus d'immeubles.
 
 Art. 17
 
-Répartition entre Etat et communes
+Participation à la cohésion sociale 13
 
 1 Les dépenses de l'Etat engagées en vertu de l'article 15 sont à la charge des communes à raison de
 
@@ -557,38 +564,38 @@ contribution financière de celles-ci.
 
 Art. 17a
 
-Adaptations de la répartition 6, 10
+Adaptations de la participation à la cohésion sociale 6, 10, 13
 
 1 Dès l'année 2016 et pour les années suivantes, le montant qui dépasse les dépenses de l'Etat
 
 engagées en vertu de l'article 15 de la présente loi par rapport au décompte de l'année 2015 n'est à la
 charge des communes qu'à raison d'un tiers (33,3%).
-2 Si les dépenses de l'Etat engagées en vertu de l'article 15 sont pendant deux années consécutives
+2 ...
+3 ...
+4 ...
+5 ...
 
-inférieures ou supérieures de plus de CHF 15 millions à l'évolution prévisible des dépenses selon la
-courbe de référence fixée à l'alinéa 5 ci-dessous, des négociations entre l'Etat et communes sont
-engagées.
+Art. 17b
 
-3 A défaut d'un accord entre l'Etat et les communes, le montant à la charge des communes pour l'année
+Rééquilibrage financier en faveur des communes 13
 
-suivante est augmenté de CHF 15 millions si les dépenses de l'Etat ont augmenté selon les conditions
-prévues à l'alinéa 2 ci-dessus ou est diminué de CHF 15 millions si les dépenses de l'Etat ont diminué
-selon les conditions prévues à l'alinéa 2 ci-dessus.
-4 Le mécanisme de l'alinéa 3 ne peut donner lieu qu'une seule fois à une augmentation ou à une
+1 Il est procédé à un rééquilibrage financier d'un montant de 150 millions de francs en faveur des
 
-diminution du montant à la charge des communes.
-
-5 La courbe de référence de l'évolution des dépenses sera fixée en fonction des dépenses de
-
-l'année 2015 en tenant compte d'une augmentation moyenne annuelle de 4.5% des dépenses.
+communes.
 
 Modifié par la loi du 02.06.2009 entrée en vigueur le 01.01.2010
 Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
+13 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
 10 Modifié par la loi du 05.11.2013 entrée en vigueur le 01.01.2014
 6
 7
 
 8
+
+3 Compte tenu de ces diverses mesures, la participation des communes à la cohésion sociale au sens
+
+des articles 17 et 17a de la présente loi sera réduite de manière à ce que le rééquilibrage global
+atteigne le montant mentionné à l'alinéa 1er.
 
 Art. 18
 
@@ -596,18 +603,72 @@ Répartition entre communes 2, 7
 
 1 La contribution annuelle de chaque commune est calculée conformément aux articles 2, 3, 4, 5 et 6 de
 
-la loi du 15 juin 2010 sur les péréquations intercommunales [P] .
+la loi du 15 juin 2010 sur les péréquations intercommunales [O] .
 
-[P] Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
+[O] Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
 
 Art. 19
 
 …1
 
 Chapitre V
-Art. 20
+Art. 19a
 
 Dispositions finales
+
+Dispositions transitoires de la loi du 8 décembre 2020 13
+
+1 Le rééquilibrage financier prévu à l'article 17b est mis en œuvre progressivement à partir de 2021 et
+
+jusqu'en 2028 selon le calendrier suivant :
+Année
+
+2021 2022 2023 2024 2025 2026 2027 2028
+
+Montant du
+
+25
+mio
+
+rééquilibrage
+
+60
+mio
+
+70
+mio
+
+80
+mio
+
+90
+mio
+
+100
+mio
+
+125
+mio
+
+150
+mio
+
+2 Si, au budget 2021, l'augmentation de la participation à la cohésion sociale est supérieure à CHF 25
+
+millions, le montant du rééquilibrage sera augmenté d'autant, mais au maximum jusqu'à CHF 30
+millions.
+
+3 En cas de résultat positif des comptes annuels de l'Etat, le Conseil d'Etat est autorisé, conformément
+
+à l'engagement pris dans le Protocole d'accord entre l'Etat de Vaud et l'Union des communes vaudoises
+du 25 août 2020, à accélérer la progression du rééquilibrage financier, de manière à atteindre le
+montant-cible prévu à l'article 17b dès 2026.
+4 Dans tous les cas, si les comptes de l'Etat présentent un déficit qui contraint celui-ci à prendre des
+
+mesures d'assainissement au sens de l'article 165 de la Constitution cantonale, le Conseil d'Etat pourra
+proposer des dérogations au mécanisme de rééquilibrage financier prévu à l'article 17b.
+
+Art. 20
 
 Entrée en vigueur
 
@@ -616,12 +677,12 @@ Entrée en vigueur
 l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-2
-7
-1
-
 Modifié par la loi du 28.06.2005 entrée en vigueur le 01.01.2006
 Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
+1
 Modifié par la loi du 24.05.2005 entrée en vigueur le 01.01.2006
+13 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+2
+7
 
 9
