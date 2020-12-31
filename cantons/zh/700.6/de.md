@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/182545/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193147/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ h. Werk- und Lagerplätze in Industriezonen, soweit sie nicht mehr
 als 1/5 der vermarkten Grundstücksfläche belegen,
 44
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 1
 
@@ -139,7 +139,7 @@ Höhenkoten, wobei eingetragen sein müssen:
 – die Dachaufbauten und Dacheinschnitte,
 – die Treppen- und Gangbreiten,
 – die Boden- und Fensterflächen sowie die lichten Höhen,
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 3
 
@@ -232,7 +232,7 @@ zession oder Genehmigung) anderer, namentlich kantonaler Stellen.
 2 Die besonderen Bestimmungen des Wasser- und Strassenrechts
 über das Verfahren und die Zuständigkeiten bleiben vorbehalten.26
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 5
 
@@ -315,7 +315,7 @@ a. Vordächer,
 1. Untergeordb.45 Balkone, Nischen, rückspringende und vorspringende Gebäude- nete Bedeutung
 teile,
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 7
 
@@ -403,7 +403,7 @@ VI.43 Beschleunigte kantonale Beurteilungen20
 bezeichneten Beurteilungen kantonaler Stellen gilt eine abgekürzte BehandlungsBehandlungsfrist von 30 Tagen auch für Vorhaben, die keiner Bewil- frist
 ligung der örtlichen Baubehörde bedürfen oder im ordentlichen Verfahren behandelt werden.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 9
 
@@ -481,7 +481,7 @@ halten.
 2 Das örtliche Bauamt zieht die weiteren Stellen, die Bewilligungen
 zu erteilen hatten, auf ihr Verlangen zu den sie betreffenden Kontrollen bei.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 11
 
@@ -578,7 +578,7 @@ Kraft seit 1. November 2015 (ABl 2015-09-25).
 Kraft seit 1. Juli 2016 (OS 71, 177; ABl 2016-03-18).
 21
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 13
 
@@ -600,6 +600,8 @@ In Kraft seit 1. Februar 2020.
 50 Fassung gemäss RRB vom 20. November 2019 (OS 75, 27; ABl 2019-11-29). In
 Kraft seit 1. Februar 2020.
 51 Aufgehoben durch RRB vom 20. November 2019 (OS 75, 27; ABl 2019-1129). In Kraft seit 1. Februar 2020.
+52 Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 653; ABl 2020-12-11). In
+Kraft seit 1. Januar 2021.
 
 14
 
@@ -618,7 +620,8 @@ Stellen (§ 318 PBG2; § 7 BVV) bedarf;
 32
 Spalte 2:
 die beantragenden Stellen mit folgenden Kurzbezeichnungen:
-AFV Amt für Verkehr (Volkswirtschaftsdirektion)
+AFM52 Amt für Mobilität
+(Volkswirtschaftsdirektion)
 ALN Amt für Landschaft und Natur
 (Baudirektion)
 ARE33 Amt für Raumentwicklung (Baudirektion)
@@ -641,7 +644,7 @@ Spalte 5:
 30 Tagen gemäss § 19 BVV gilt, soweit nicht die Behandlung innert der für das ordentliche Verfahren geltenden Fristen angeordnet wird.
 b. Weitere Prüfungen und Bewilligungen aufgrund der Spezialgesetzgebung des Bundes und des Kantons bleiben vorbehalten.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 15
 
@@ -678,7 +681,7 @@ Bauten und Anlagen in besonderer Lage27
 1.1
 
 an Staatsstrassen und Nationalstrassen
-1.1.1 an bestehenden oder geplanten Staatsstrassen AFV
+1.1.1 an bestehenden oder geplanten Staatsstrassen TBA52
 und an Routen für Ausnahmetransporte
 (Baupolizei)32
 (ausserhalb der Städte Zürich und Winterthur)
@@ -695,11 +698,10 @@ des Strassenkörpers allgemein
 (Reklamen bedürfen keiner kantonalen
 strassenpolizeilichen Beurteilung)
 1.1.2 innerhalb von Projektierungszonen oder
-AFV
+TBA52
 Baulinien für Nationalstrassen
 (Baupolizei)32
-33
-1.1.3 mit Beanspruchung von kantonalem
+1.1.333 mit Beanspruchung von kantonalem
 TBA
 öffentlichem Grund
 (Fachstelle)
@@ -747,7 +749,7 @@ einer überkommunalen Schutzanordnung
 
 1.433
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 Zum Entscheid
 zuständige Stelle
@@ -758,14 +760,9 @@ zuständige Stelle
 §
 19
 
-AFV32
+TBA52
 
-x
-
-AFV32
-
-x
-
+TBA52
 TBA
 
 ARE
@@ -952,7 +949,7 @@ Bodenauftrag, Bodenabtrag oder Bodenverbrauch
 1.8.1 auf mehr als 500 m2 Fläche
 1.8.2
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 2
 
@@ -1213,7 +1210,7 @@ bezüglich ihrer Übereinstimmung mit den Vorschriften über die Luftreinhaltung
 4.333 Landwirtschaftliche Tierhaltung (ausserhalb der
 Städte Zürich und Winterthur)
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 §
 19
@@ -1340,7 +1337,7 @@ AWEL
 (Fachstelle)
 AWEL
 (Fachstelle)
-AFV (Stab)
+AFM52
 
 AWEL/
 Baudirektion
@@ -1360,7 +1357,7 @@ x
 
 x
 
-AFV
+AFM52
 
 AWEL
 (Fachstelle)
@@ -1401,17 +1398,17 @@ von untergeordneter Bedeutung ausserhalb
 von Flugplätzen nach Aussenlandeverordnung
 vom 14. Mai 201412
 
-AFV (Stab)
+AFM52
 
-AFV/
+AFM52/
 (BAZL)
 
-AFV (Stab)
+AFM52
 
-AFV/
+AFM52/
 (BAZL)
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 23
 
