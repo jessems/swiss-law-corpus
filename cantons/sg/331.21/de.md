@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.21"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/185328/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16956"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Pflegefinanzierung
-vom 14. Dezember 2010 (Stand 1. Januar 2019)
+vom 14. Dezember 2010 (Stand 1. Januar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -231,9 +231,9 @@ b) Meldepflicht
 Leistungserbringer melden Änderungen, welche die Pflegekosten der versicherten Person betreffen, unverzüglich der Sozialversicherungsanstalt.
 1
 
-Die versicherte Person in einem ausserkantonalen Heim meldet Änderungen,
-welche die Pflegekosten betreffen, unverzüglich der Sozialversicherungsanstalt.
 2
+
+…*
 
 Art. 7
 
@@ -259,16 +259,17 @@ sGS 331.2.
 
 331.21
 Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar
-des Folgejahres die Jahresabrechnung über die tatsächlich an die versicherten Personen zurückerstatteten Pflegekosten ein. Die Jahresabrechnung enthält wenigstens folgende Angaben über die tatsächlich an die versicherten Personen zurückerstatteten Pflegekosten:*
+des Folgejahres die Jahresabrechnung über die an die Leistungserbringer erstatteten Pflegekostenbeiträge ein. Die Jahresabrechnung enthält wenigstens folgende
+Angaben über die erstatteten Pflegekostenbeiträge:*
 a)* Summe je politische Gemeinde, die für die Kostentragung im Zeitpunkt der
 Abrechnung als zuständig gilt;
 b)* Übersicht je versicherte Person mit Angabe der Beträge und Rückerstattungsperiode.
 2
 
-Das Departement des Innern stellt der politischen Gemeinde die tatsächlich an
-die versicherten Personen zurückerstatteten Pflegekosten in Rechnung. Bestreitet
-die politische Gemeinde die Kostentragungspflicht zum Zeitpunkt der Abrechnung, erfolgt die Rechnungstellung im Folgejahr des rechtskräftigen Entscheids
-über die Zuständigkeit zur Kostentragung.*
+Das Departement des Innern stellt der politischen Gemeinde die erstatteten Pflegekostenbeiträge nach Abs. 2 Bst. a dieser Bestimmung in Rechnung. Bestreitet die
+politische Gemeinde die Kostentragungspflicht zum Zeitpunkt der Abrechnung,
+erfolgt die Rechnungstellung im Folgejahr des rechtskräftigen Entscheids über die
+Zuständigkeit zur Kostentragung.*
 3
 
 Art. 8
@@ -279,9 +280,7 @@ Der Kanton entschädigt die Sozialversicherungsanstalt für den dieser mit der
 Durchführung der Pflegefinanzierung entstehenden Verwaltungsaufwand.
 1
 
-Die politischen Gemeinden beteiligen sich am Verwaltungsaufwand mit einem
-Beitrag von insgesamt Fr. 350 000.–. Der Beitrag je politische Gemeinde je Jahr bemisst sich nach der Zahl der versicherten Personen, für die eine politische
-Gemeinde zur Kostentragung zuständig ist.*
+Der Beitrag je politische Gemeinde je Jahr an die Kosten für den Verwaltungsaufwand der Sozialversicherungsanstalt bemisst sich nach der Zahl der versicherten Personen, für die eine politische Gemeinde zur Kostentragung zuständig ist.*
 1bis
 
 Das Departement des Innern:*
@@ -645,17 +644,23 @@ Art. 5
 Art. 5, Abs. 2
 Art. 5a
 Art. 5b
+Art. 6, Abs. 2
+Art. 7, Abs. 2
 Art. 7, Abs. 2
 Art. 7, Abs. 2, a)
 Art. 7, Abs. 2, b)
 Art. 7, Abs. 3
+Art. 7, Abs. 3
 Art. 8
+Art. 8, Abs. 1bis
 Art. 8, Abs. 1bis
 Art. 8, Abs. 2
 Art. 8, Abs. 2, a)
 Art. 8, Abs. 2, b)
 Art. 8, Abs. 3
 Art. 8a
+
+8
 
 Änderungstyp
 geändert
@@ -729,12 +734,16 @@ Artikeltitel geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 Artikeltitel geändert
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -756,6 +765,41 @@ eingefügt
 2014–029
 2014–029
 2014–029
+2021-010
+2014–029
+2021-010
+2014–029
+2014–029
+2014–029
+2021-010
+2014–029
+
+17.12.2013
+17.12.2013
+17.12.2013
+09.02.2021
+17.12.2013
+09.02.2021
+17.12.2013
+17.12.2013
+17.12.2013
+09.02.2021
+17.12.2013
+
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2021
+01.01.2014
+
+2014–029
+2021-010
 2014–029
 2014–029
 2014–029
@@ -763,31 +807,7 @@ eingefügt
 2014–029
 
 17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-
-2014–029
-2014–029
-2014–029
-2014–029
-2014–029
-2014–029
-
-17.12.2013
+09.02.2021
 17.12.2013
 17.12.2013
 17.12.2013
@@ -795,36 +815,30 @@ eingefügt
 17.12.2013
 
 01.01.2014
+01.01.2021
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-14.12.2010
-01.01.2011
-Erlass
-17.12.2013
-01.01.2014
-Art. 4a
-
-8
-
-Änderungstyp
-Grunderlass
-eingefügt
-
-nGS-Fundstelle
-46–8
-2014–029
 
 331.21
-Erlassdatum Vollzugsbeginn Bestimmung
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+14.12.2010
 17.12.2013
+17.12.2013
+
+Vollzugsbeginn
+01.01.2011
 01.01.2014
+01.01.2014
+
+Bestimmung
+Erlass
+Art. 4a
 Art. 5
+
 17.12.2013
 17.12.2013
 17.12.2013
@@ -908,10 +922,6 @@ Art. 8
 
 01.01.2019
 
-03.04.2018
-
-01.01.2019
-
 Art. 8, Abs. 1bis
 Art. 8, Abs. 2
 Art. 8, Abs. 2, a)
@@ -944,11 +954,10 @@ Art. 2, Abs. 1, Tabelle,
 Tag"
 Art. 2, Abs. 1, Tabelle,
 "5" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"5" / "Gesamt Franken je
-Tag"
 
 Änderungstyp
+Grunderlass
+eingefügt
 Artikeltitel geändert
 eingefügt
 eingefügt
@@ -967,15 +976,13 @@ eingefügt
 eingefügt
 
 nGS-Fundstelle
+46–8
+2014–029
 2014–029
 
 eingefügt
 
 2018-020
-
-geändert
-
-2018-041
 
 geändert
 
@@ -1033,6 +1040,11 @@ geändert
 
 331.21
 Erlassdatum Vollzugsbeginn Bestimmung
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"5" / "Gesamt Franken je
+Tag"
 03.04.2018
 01.01.2019
 Art. 2, Abs. 1, Tabelle,
@@ -1099,6 +1111,18 @@ je Tag"
 03.04.2018
 01.07.2018
 Art. 2, Abs. 2
+09.02.2021
+01.01.2021
+Art. 6, Abs. 2
+09.02.2021
+01.01.2021
+Art. 7, Abs. 2
+09.02.2021
+01.01.2021
+Art. 7, Abs. 3
+09.02.2021
+01.01.2021
+Art. 8, Abs. 1bis
 
 10
 
@@ -1160,6 +1184,18 @@ geändert
 
 2018-041
 
-eingefügt
+geändert
 
 2018-041
+
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+
+2018-041
+2021-010
+2021-010
+2021-010
+2021-010
