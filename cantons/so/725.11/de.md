@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "725.11"
 title: "Strassengesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/725.11/versions/4814/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/725.11/versions/4994/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15324"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Strassengesetz
 
-Vom 24.09.2000 (Stand 01.01.2019)
+Vom 24.09.2000 (Stand 01.01.2021)
 
 Der Kantonsrat von Solothurn
 
-gestützt auf Artikel 120 der Verfassung des Kantons Solothurn vom 8. Juni 1986[^1]
+gestützt auf Artikel 40 Absatz 2 und Artikel 120 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^1]
 
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 28. Februar 2000
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 28. Februar 2000\*
 
 beschliesst:
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat kann eine Organisation, die mit den zuständigen Bundesstellen Leistungsvereinbarungen im Sinne von Absatz 2 abschliesst, gründen oder sich an einer solchen Organisation beteiligen.
 
-<sup>4</sup> Der Regierungsrat ist ermächtigt, alle dazu nötigen Massnahmen zu beschliessen. Er ist insbesondere ermächtigt, Vereinbarungen mit anderen Kantonen abzuschliessen. Die dazu erforderlichen Mittel sind dem Strassenbaufonds zu entnehmen.
+<sup>4</sup> Der Regierungsrat ist ermächtigt, alle dazu nötigen Massnahmen zu beschliessen. Er ist insbesondere ermächtigt, Vereinbarungen mit anderen Kantonen abzuschliessen.\*
 
 ###### § 3 Kantonsstrassen
 
@@ -65,7 +65,17 @@ beschliesst:
 
 <sup>1</sup> Gemeindestrassen sind alle öffentlichen Strassen, die nicht Nationalstrassen oder Kantonsstrassen sind. Sie dienen als Erschliessungs- oder Sammelstrassen vorwiegend dem Verkehr innerhalb der Gemeinde, erschliessen Bauzonen und stellen die Verbindung zu den Kantonsstrassen her. Es können auch Hauptverkehrsstrassen zum Strassennetz der Gemeinde gehören.
 
-<sup>2</sup> Auf Feld-, Flur-, Wald-, Reit-, Ufer-, Fuss- und Wanderwege sowie Radwege, welche nicht im Eigentum von Bürgergemeinden oder Privaten stehen, findet das Gesetz subsidiär Anwendung.
+<sup>2</sup> Auf Feld-, Flur-, Wald-, Reit-, Ufer-, Fuss- und Wanderwege sowie Velowege, welche nicht im Eigentum von Bürgergemeinden oder Privaten stehen, findet das Gesetz subsidiär Anwendung.\*
+
+###### § 4<sup>bis</sup>\* Velowege und Fusswege
+
+<sup>1</sup> Velo- und Fusswege können auf oder getrennt von Kantons- oder Gemeindestrassen geführt werden.
+
+<sup>2</sup> Velo- und Fusswege, welche getrennt von der Strasse geführt werden, werden jener Strasse zugeordnet, welcher sie funktional angehören.
+
+<sup>3</sup> Planung, Bau, Finanzierung und Unterhalt der spezifischen Ausgestaltung von Velowegen von kantonaler Bedeutung, die über Gemeindestrassen führen, liegen in der Zuständigkeit des Kantons.
+
+<sup>4</sup> Der Regierungsrat bezeichnet die Velowege von kantonaler Bedeutung. Die kantonale Velowegplanung unterliegt § 3 des Planungs- und Baugesetzes vom 3. Dezember 1978[^2].
 
 ###### § 5 Kantonsstrassenverzeichnis
 
@@ -79,33 +89,47 @@ beschliesst:
 
 ###### § 6 Strassenareal
 
-<sup>1</sup> Zum Strassenareal gehören Fahrbahn, Rad- und Gehwege, Bushaltestellen, alle technischen Anlagen und Kunstbauten sowie Böschungen, Bankette und integrierte Gestaltungselemente.
+<sup>1</sup> Zum Strassenareal gehören Fahrbahn, Velo- und Fusswege, Bushaltestellen, alle technischen Anlagen und Kunstbauten sowie Böschungen, Bankette und integrierte Gestaltungselemente.\*
 
-# 2. Zuständigkeiten, Planung und Projektierung
+# 2. Planung und Finanzierung\*
 
 ###### § 7 Planung
 
-<sup>1</sup> Die Planung der Strassen erfolgt aufgrund der Bestimmungen des Planungs- und Baugesetzes vom 3. Dezember 1978[^2].
+<sup>1</sup> Die Planung der Strassen erfolgt aufgrund der Bestimmungen des Planungs- und Baugesetzes vom 3. Dezember 1978[^3].
 
 <sup>2</sup> Der Strassenraum ist entsprechend seiner Funktion unter Berücksichtigung der Verkehrs- und Siedlungsplanung, des Landschafts- und Ortsbildes sowie des Natur- und Umweltschutzes so zu planen und zu gestalten, dass dieser einerseits den Anforderungen der Verkehrstechnik und Verkehrssicherheit genügt und andererseits dem Charakter von Siedlung und Landschaft entspricht.
 
-###### § 8 Kantonsstrassen
+###### § 8\* …
 
-<sup>1</sup> Der Kantonsrat beschliesst aufgrund eines vom Regierungsrat erstellten Mehrjahresprogramms die Kredite für den Neubau, die Änderung und den Unterhalt der Kantonsstrassen. Der Beschluss untersteht dem Finanzreferendum, sofern nicht Mittel des Strassenbaufonds Verwendung finden.
+###### § 8<sup>bis</sup>\* Grundsatz Finanzierung
 
-<sup>2</sup> Für Projekte, die nicht dem Finanzreferendum unterstehen und deren Nettokosten mehr als 25 Mio. Franken betragen, kann auf Begehren von 1'500 Stimmberechtigten oder fünf Einwohnergemeinden eine Volksabstimmung verlangt werden.
+<sup>1</sup> Die Kosten für Planung, Projektierung, Bau und Unterhalt der Strassen trägt das für die Arbeit zuständige Gemeinwesen.
 
-<sup>3</sup> Der Betrag nach Absatz 2 wird bei jeder Änderung des Schweizerischen Baupreisindexes um jeweils 5% der Teuerung angepasst.
+###### § 8<sup>ter</sup>\* Finanzierung Kantonsstrassen
 
-###### § 9 Gemeindestrassen
+<sup>1</sup> Der Kanton finanziert seine Strassenbau- und Strassenunterhaltskosten in erster Linie aus den Steuern und Gebühren für Motorfahrzeuge und im Weiteren mit den Beiträgen des Bundes aus dem Treibstoffzoll und dem Ertrag der leistungsabhängigen Schwerverkehrsabgabe.
 
-<sup>1</sup> Über Neubau und Änderung von Gemeindestrassen beschliesst die Einwohnergemeinde.
+<sup>2</sup> Der Kantonsrat entscheidet im Rahmen des Budgets über den Anteil der dem Kanton zustehenden leistungsabhängigen Schwerverkehrsabgabe, welche nicht der Strassenrechnung zugewiesen wird.
 
-###### § 10 Radwege
+<sup>3</sup> Der Kantonsrat beschliesst aufgrund eines vom Regierungsrat erstellten Mehrjahresprogramms die Verpflichtungskredite für den Neubau, die Änderung und den baulichen Unterhalt von Kantonsstrassen unter Vorbehalt von Absatz 4.
 
-<sup>1</sup> Über Radwege, die räumlich unabhängig von Kantonsstrassen geführt werden, funktionell aber die gleiche Bedeutung haben wie die Strasse begleitende Anlagen, beschliesst der Kanton im Rahmen des Mehrjahresprogramms.
+<sup>4</sup> Kantonsratsbeschlüsse über Verpflichtungskredite für Strassenprojekte mit Nettokosten von mehr als 25 Mio. Franken unterstehen dem fakultativen Referendum.
 
-<sup>2</sup> Das Gleiche gilt für entsprechende Fusswege, wenn der Kanton dadurch auf den Bau von Trottoirs entlang der Kantonsstrassen verzichten kann.
+###### § 8<sup>quater</sup>\* Beiträge der Gemeinden
+
+<sup>1</sup> Die Gemeinden beteiligen sich an den Kosten für Planung, Projektierung und Bau von Kantonsstrassen sowie für die spezifische Ausgestaltung von Velowegen von kantonaler Bedeutung, die über Gemeindestrassen führen oder Netzlücken schliessen, mit einem Beitrag von 5-50%, sofern mit dem Projekt Verkehrsbeziehungen neu geschaffen oder wesentlich verändert werden.
+
+<sup>2</sup> Die Höhe des Beitrags richtet sich nach einem durch Verordnung des Regierungsrates festgesetzten Schlüssels, der die Funktion der Strasse, das Interesse der Gemeinde und deren Einwohnerzahl berücksichtigt.
+
+<sup>3</sup> Bei ausserordentlich hohen Kosten für Kunstbauten wie Hangsicherungen, Brücken, Unterführungen u.a. kann der Regierungsrat den Beitragssatz der Gemeinde für diese Aufwendungen maximal auf die Hälfte reduzieren.
+
+<sup>4</sup> Der Regierungsrat kann ausnahmsweise auch dann eine vom Schlüssel nach Absatz 2 abweichende Kostenbeteiligung festsetzen, wenn ein Sonderbauwerk auf dem Gebiet mehrerer Gemeinden liegt und die Anwendung des Schlüssels zu offensichtlich stossenden Ergebnissen führt.
+
+<sup>5</sup> Der Kanton erhebt, unter Vorbehalt von § 14, keine Erschliessungsbeiträge von Privaten.
+
+###### § 9\* …
+
+###### § 10\* …
 
 # 3. Bau (Neubau, Änderung und Sanierung)
 
@@ -113,9 +137,9 @@ beschliesst:
 
 <sup>1</sup> Kantonsstrassen baut der Kanton, Gemeindestrassen die Einwohnergemeinde.
 
-<sup>2</sup> Der Bau öffentlicher Abstellplätze für Motorfahrzeuge und Fahrräder ist Sache der Gemeinde.
+<sup>2</sup> Öffentliche Abstellplätze für Motorfahrzeuge und Fahrräder sind Sache der Gemeinde.\*
 
-<sup>3</sup> Rad- und Fusswege im Sinne von § 10 erstellt der Kanton. Die Anlagen gehen mit ihrer Vollendung auf Beschluss des Regierungsrates in das Eigentum der Gemeinde über.
+<sup>3</sup> …\*
 
 ###### § 12 Beleuchtung u.a.
 
@@ -131,7 +155,7 @@ beschliesst:
 
 <sup>1</sup> Muss der Kanton wegen Anlagen Dritter (Einkaufszentren, Lagerhäuser, Kiesgruben, Industrieanlagen, Grossüberbauungen, Parkierungsanlagen usw.) Kantonsstrassen erstellen oder ausbauen, so hat er die Kosten durch Erhebung von Beiträgen ganz oder teilweise auf die Privaten abzuwälzen.
 
-<sup>2</sup> §§ 111 und 112 des Planungs- und Baugesetzes[^3] sind sinngemäss anwendbar. Zuständig ist das Bau-Departement.
+<sup>2</sup> §§ 111 und 112 des Planungs- und Baugesetzes[^4] sind sinngemäss anwendbar. Zuständig ist das Bau-Departement.
 
 ###### § 15 Behindertengerechtes Bauen
 
@@ -165,7 +189,7 @@ beschliesst:
 
 <sup>1</sup> Der Unterhalt obliegt bei Kantonsstrassen dem Kanton, bei Gemeindestrassen der Gemeinde.
 
-<sup>2</sup> Die Regelung des Unterhaltes von überregionalen Radwanderwegen, welche nicht den Gemeinden gehören, obliegt dem Kanton.
+<sup>2</sup> …\*
 
 <sup>3</sup> Die Stromkosten für die Beleuchtung der Kantonsstrassen trägt innerorts die Gemeinde.
 
@@ -182,37 +206,17 @@ beschliesst:
 - a) für Kantonsstrassen dem Kanton unter Vorbehalt der Absätze 3 und 4;
 - b) für Gemeindestrassen den Gemeinden.
 
-<sup>3</sup> Der Winterdienst des Kantons beschränkt sich auf die Freihaltung und Glatteisbekämpfung der Fahrbahnen. Die Gemeinden sind zur Schneeräumung und Glatteisbekämpfung auf den Geh- und Radwegen an Kantonsstrassen verpflichtet.
+<sup>3</sup> Der Winterdienst des Kantons beschränkt sich auf die Freihaltung und Glatteisbekämpfung der Fahrbahnen. Die Gemeinden sind zur Schneeräumung und Glatteisbekämpfung auf den Fuss- und Velowegen an Kantonsstrassen verpflichtet.\*
 
 <sup>4</sup> Der Kanton kann die Schneeräumung von Kantonsstrassen durch Vertrag Gemeinden übertragen, die über geeignete Fahrzeuge und Einrichtungen verfügen.
 
-# 5. Finanzielle Bestimmungen
+# 5. …\*
 
-###### § 22 Grundsatz
+###### § 22\* …
 
-<sup>1</sup> Die Kosten für Planung, Projektierung, Bau und Unterhalt der Strassen trägt das für die Arbeit zuständige Gemeinwesen.
+###### § 23\* …
 
-###### § 23 Beiträge der Gemeinden
-
-<sup>1</sup> Die Gemeinden beteiligen sich an den Kosten für Planung, Projektierung und Bau von Kantonsstrassen und Radwegen auf ihrem Gemeindegebiet mit einem Beitrag von 5-50%, sofern mit dem Projekt Verkehrsbeziehungen neu geschaffen oder wesentlich verändert werden.\*
-
-<sup>2</sup> Die Höhe des Beitrags richtet sich nach einem durch Verordnung des Regierungsrates festgesetzten Schlüssel, der die Funktion der Strasse, das Interesse der Gemeinde und deren Einwohnerzahl berücksichtigt.
-
-<sup>3</sup> Bei ausserordentlich hohen Kosten für Kunstbauten wie Hangsicherungen, Brücken, Unterführungen u.a. kann der Regierungsrat den Beitragssatz der Gemeinde für diese Aufwendungen maximal auf die Hälfte reduzieren.
-
-<sup>4</sup> …\*
-
-<sup>5</sup> Der Regierungsrat kann ausnahmsweise auch dann eine vom Schlüssel nach Absatz 2 abweichende Kostenbeteiligung festsetzen, wenn ein Sonderbauwerk auf dem Gebiet mehrerer Gemeinden liegt und die Anwendung des Schlüssels zu offensichtlich stossenden Ergebnissen führt.
-
-<sup>6</sup> Der Kanton erhebt, unter Vorbehalt von § 14, keine Erschliessungsbeiträge von Privaten.
-
-###### § 24 Finanzierung
-
-<sup>1</sup> Der Kanton finanziert seine Strassenbau und -unterhaltskosten in erster Linie aus den Steuern und Gebühren für Motorfahrzeuge, und im Weiteren mit den Beiträgen des Bundes aus dem Treibstoffzoll und dem Ertrag der leistungsabhängigen Schwerverkehrsabgabe.
-
-<sup>2</sup> Der Kantonsrat entscheidet im Rahmen des Budgets über die Zuteilung der Bundesmittel in den Strassenbaufonds.
-
-<sup>3</sup> Die Gemeinden finanzieren die Strassenbaukosten durch Erschliessungsbeiträge der Privaten nach den Bestimmungen des Planungs- und Baugesetzes[^4] und aus Steuermitteln.
+###### § 24\* …
 
 # 6. Benützung der Strassen
 
@@ -311,17 +315,57 @@ GS 95, 258
 | 29.08.2007 | 01.01.2008 | § 2<sup>bis</sup> | eingefügt | - |
 | 12.12.2018 | 01.01.2019 | § 23 Abs. 1 | geändert | GS 2018, 33 |
 | 12.12.2018 | 01.01.2019 | § 23 Abs. 4 | aufgehoben | GS 2018, 33 |
+| 23.06.2020 | 01.01.2021 | Ingress | geändert | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 2<sup>bis</sup> Abs. 4 | geändert | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 4 Abs. 2 | geändert | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 4<sup>bis</sup> | eingefügt | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 6 Abs. 1 | geändert | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | Titel 2. | geändert | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 8 | aufgehoben | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 8<sup>bis</sup> | eingefügt | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 8<sup>ter</sup> | eingefügt | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 8<sup>quater</sup> | eingefügt | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 9 | aufgehoben | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 10 | aufgehoben | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 11 Abs. 2 | geändert | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 11 Abs. 3 | aufgehoben | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 20 Abs. 2 | aufgehoben | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 21 Abs. 3 | geändert | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | Titel 5. | aufgehoben | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 22 | aufgehoben | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 23 | aufgehoben | GS 2020, 36 |
+| 23.06.2020 | 01.01.2021 | § 24 | aufgehoben | GS 2020, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.09.2000 | 01.01.2001 | Erstfassung | GS 95, 258 |
+| Ingress | 23.06.2020 | 01.01.2021 | geändert | GS 2020, 36 |
 | § 2 Abs. 2 | 29.08.2007 | 01.01.2008 | geändert | - |
 | § 2<sup>bis</sup> | 29.08.2007 | 01.01.2008 | eingefügt | - |
+| § 2<sup>bis</sup> Abs. 4 | 23.06.2020 | 01.01.2021 | geändert | GS 2020, 36 |
 | § 3 Abs. 2 | 28.08.2007 | 01.01.2008 | aufgehoben | - |
+| § 4 Abs. 2 | 23.06.2020 | 01.01.2021 | geändert | GS 2020, 36 |
+| § 4<sup>bis</sup> | 23.06.2020 | 01.01.2021 | eingefügt | GS 2020, 36 |
+| § 6 Abs. 1 | 23.06.2020 | 01.01.2021 | geändert | GS 2020, 36 |
+| Titel 2. | 23.06.2020 | 01.01.2021 | geändert | GS 2020, 36 |
+| § 8 | 23.06.2020 | 01.01.2021 | aufgehoben | GS 2020, 36 |
+| § 8<sup>bis</sup> | 23.06.2020 | 01.01.2021 | eingefügt | GS 2020, 36 |
+| § 8<sup>ter</sup> | 23.06.2020 | 01.01.2021 | eingefügt | GS 2020, 36 |
+| § 8<sup>quater</sup> | 23.06.2020 | 01.01.2021 | eingefügt | GS 2020, 36 |
+| § 9 | 23.06.2020 | 01.01.2021 | aufgehoben | GS 2020, 36 |
+| § 10 | 23.06.2020 | 01.01.2021 | aufgehoben | GS 2020, 36 |
+| § 11 Abs. 2 | 23.06.2020 | 01.01.2021 | geändert | GS 2020, 36 |
+| § 11 Abs. 3 | 23.06.2020 | 01.01.2021 | aufgehoben | GS 2020, 36 |
+| § 20 Abs. 2 | 23.06.2020 | 01.01.2021 | aufgehoben | GS 2020, 36 |
+| § 21 Abs. 3 | 23.06.2020 | 01.01.2021 | geändert | GS 2020, 36 |
+| Titel 5. | 23.06.2020 | 01.01.2021 | aufgehoben | GS 2020, 36 |
+| § 22 | 23.06.2020 | 01.01.2021 | aufgehoben | GS 2020, 36 |
+| § 23 | 23.06.2020 | 01.01.2021 | aufgehoben | GS 2020, 36 |
 | § 23 Abs. 1 | 12.12.2018 | 01.01.2019 | geändert | GS 2018, 33 |
 | § 23 Abs. 4 | 12.12.2018 | 01.01.2019 | aufgehoben | GS 2018, 33 |
+| § 24 | 23.06.2020 | 01.01.2021 | aufgehoben | GS 2020, 36 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 711.1.
