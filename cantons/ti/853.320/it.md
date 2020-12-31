@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "853.320"
-title: "Decreto esecutivo concernente le basi di calcolo per l’applicazione delle riduzioni di premio LAMal per l’anno 2019"
+title: "Decreto esecutivo concernente le basi di calcolo per l’applicazione delle riduzioni di premio LAMal per l’anno 2021"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/104560/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192959/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20050"
 format: "pdf"
 ---
@@ -12,41 +12,35 @@ format: "pdf"
 853.320
 
 Decreto esecutivo
-concernente le basi di calcolo per l’applicazione delle riduzioni
-di premio LAMal per l’anno 2019
-(del 19 dicembre 2018)
+concernente le basi di calcolo per l’applicazione delle riduzioni di premio
+LAMal per l’anno 2021
+(del 14 ottobre 2020)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge di applicazione della legge federale sull’assicurazione malattie del 26 giugno 1997
 (LCAMal),
 decreta:
 Art. 1
-Le basi di calcolo per le riduzioni di premio nell’assicurazione malattie per l’anno 2019
+Le basi di calcolo per le riduzioni di premio nell’assicurazione malattie per l’anno 2021
 sono definite come segue:
-a) Periodo fiscale per l’accertamento del reddito disponibile di riferimento: classificazioni
-dell’imposta cantonale per l’anno 2016.
-b) Premio medio di riferimento:
+a) periodo fiscale per l’accertamento del reddito disponibile di riferimento: classificazioni
+dell’imposta cantonale per l’anno 2018.
+b) premio medio di riferimento:
 – adulti:
-fr. 5’766.–
-– giovani adulti: fr. 4’594.–
+fr. 6018.−
+– giovani adulti:
+fr. 4594.−
 – minorenni:
-fr. 1’332.–.
-c) Costante per il calcolo del reddito disponibile massimo:
+fr. 1390.−
+c) costante per il calcolo del reddito disponibile massimo:
 – unità di riferimento senza figli:
-3.6;
+3.8
 – unità di riferimento con figli:
-4.5.
-d) Per i proprietari o usufruttuari di sostanza immobiliare, ai fini del calcolo del reddito disponibile
-di riferimento ai sensi dell’art. 30 LCAMal, il valore della sostanza immobiliare registrato nella
-tassazione di riferimento di ciascun membro dell’unità di riferimento è maggiorato con la
-percentuale di adeguamento prevista dall’Ufficio cantonale di stima.
+4.7
+1Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi.
 Art. 2
-Il decreto esecutivo concernente le basi di calcolo per l’applicazione delle riduzioni di
-premio LAMal per l’anno 2019 del 7 novembre 2018 è abrogato.
-1Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi.
-Art. 3
-2Esso entra in vigore il 1° gennaio 2019 e mantiene la sua validità fino al 31 dicembre 2019.
+2Esso entra in vigore il 1° gennaio 2021 e mantiene la sua validità fino al 31 dicembre 2021.
 
-Pubblicato nel BU 2018, 470.
+Pubblicato nel BU 2020, 301.
 
 1
