@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/131/versions/2741/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/131/versions/2860/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3217"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Geschäftsführung des Landrats
 
 (Landratsgesetz)
 
-Vom 21.11.1994 (Stand 01.01.2018)
+Vom 21.11.1994 (Stand 01.01.2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -281,7 +281,7 @@ beschliesst[^2]:
 
 <sup>1</sup> Die Fraktionen werden im Verhältnis zu ihrer Stärke berücksichtigt: \*
 
-- a. \* bei der Wahl der Geschäftsleitungsmitglieder;
+- a. \* …
 - b. \* bei der Wahl der Präsidien, des Vizepräsidiums sowie der übrigen Mitglieder der Kommissionen.
 
 <sup>2</sup> Fraktionen, die aufgrund ihrer Mitgliederzahl keinen proportionalen Anspruch auf eine Vertretung in den einzelnen Kommissionen gemäss § 27 Abs. 1 hätten, erhalten insgesamt mindestens so viele Sitze in diesen Kommissionen, wie dies ihrem proportionalen Anspruch an der Summe aller Sitze dieser Kommissionen entspricht.
@@ -762,7 +762,7 @@ GS 32.58
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8356)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8923)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -912,6 +912,8 @@ GS 32.58
 | 28.09.2017 | 01.01.2018 | § 17 Abs. 5, Bst. f. | geändert | GS 2017.083 |
 | 28.09.2017 | 01.01.2018 | § 17 Abs. 5, Bst. g. | eingefügt | GS 2017.083 |
 | 28.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.083 |
+| 22.10.2020 | 01.01.2021 | § 27 Abs. 1, Bst. a. | aufgehoben | GS 2021.001 |
+| 22.10.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2021.001 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -961,6 +963,7 @@ GS 32.58
 | § 26 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 27 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 27 Abs. 1, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 27 Abs. 1, Bst. a. | 22.10.2020 | 01.01.2021 | aufgehoben | GS 2021.001 |
 | § 27 Abs. 1, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 27 Abs. 2<sup>bis</sup> | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
 | § 27 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
@@ -1061,6 +1064,7 @@ GS 32.58
 | Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.063 |
 | Anhang 1 | 15.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.077 |
 | Anhang 1 | 28.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.083 |
+| Anhang 1 | 22.10.2020 | 01.01.2021 | Inhalt geändert | GS 2021.001 |
 
 [^1]: SGS 100
 [^2]: In der Volksabstimmung vom 12. März 1995 angenommen.
