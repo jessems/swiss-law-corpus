@@ -5,866 +5,322 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/611"
 title: "Ordinanza del 2 settembre 2015 sull'utilizzo di indicazioni di provenienza svizzere per le derrate alimentari (OIPSDA)"
 short: "OIPSDA"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-611-20200101-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-611-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-sull’utilizzo di indicazioni di provenienza svizzere
-per le derrate alimentari
-
 232.112.1
+
+Ordinanza<br>sull’utilizzo di indicazioni di provenienza svizzere<br>per le derrate alimentari
 
 (OIPSDA)
-del 2 settembre 2015 (Stato 1° gennaio 2020)
+
+del 2 settembre 2015 (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
-visti gli articoli 48 capoverso 4, 48b capoversi 1, 4 e 50 della legge del
-28 agosto 19921 sulla protezione dei marchi (LPM),
+
+visti gli articoli 48 capoverso 4, 48*b* capoversi 1, 4 e 50 della legge del 28 agosto 1992[^1] sulla protezione dei marchi (LPM),
+
 ordina:
 
-Art. 1
+###### Art. 1 Oggetto
 
-Oggetto
+<sup>1</sup>
 
-1 In vista dell’utilizzo di indicazioni di provenienza svizzere per le derrate alimen-
+In vista dell’utilizzo di indicazioni di provenienza svizzere per le derrate alimentari, la presente ordinanza disciplina:
 
-tari, la presente ordinanza disciplina:
-a.
+- a. come si calcola la quota minima necessaria di materie prime svizzere secondo l’articolo 48*b* capoversi 2–4 LPM (quota minima necessaria), in particolare quali prodotti naturali sono esclusi dal calcolo;
+- b. come si stabilisce se la quota minima necessaria è adempiuta.
 
-come si calcola la quota minima necessaria di materie prime svizzere secondo l’articolo 48b capoversi 2–4 LPM (quota minima necessaria), in particolare quali prodotti naturali sono esclusi dal calcolo;
+<sup>2</sup> Disciplina inoltre quali zone di frontiera possono parimenti essere considerate come luogo di provenienza per le indicazioni di provenienza svizzere.
 
-b.
+###### Art. 2 Zone di frontiera
 
-come si stabilisce se la quota minima necessaria è adempiuta.
+<sup>1</sup>
 
-2 Disciplina inoltre quali zone di frontiera possono parimenti essere considerate
+Oltre al territorio nazionale svizzero e alle enclavi doganali sono considerate luogo di provenienza di prodotti naturali giusta l’articolo 48 capoverso 4 LPM anche le seguenti superfici agricole utili:
 
-come luogo di provenienza per le indicazioni di provenienza svizzere.
-Art. 2
+- a. le superfici di aziende agricole svizzere nella zona di confine estera di cui all’articolo 43 della legge del 18 marzo 2005[^2] sulle dogane, gestite ininterrottamente da queste aziende almeno dal 1° gennaio 2014;
+- b. le zone franche del Paese di Gex e dell’Alta Savoia.
 
-Zone di frontiera
+<sup>2</sup>
 
-1 Oltre al territorio nazionale svizzero e alle enclavi doganali sono considerate luogo
+Se una derrata alimentare contiene latte proveniente da bestiame da latte tradizionalmente estivato da un gestore domiciliato in Svizzera in aziende d’estivazione ubicate in zone transfrontaliere o in prossimità dei confini nazionali, per tale derrata alimentare si può utilizzare un’indicazione di provenienza svizzera se:
 
-di provenienza di prodotti naturali giusta l’articolo 48 capoverso 4 LPM anche le
-seguenti superfici agricole utili:
-a.
+- a. sono soddisfatte le condizioni della presente ordinanza; e
+- b. la derrata alimentare è prodotta nell’azienda d’estivazione.
 
-le superfici di aziende agricole svizzere nella zona di confine estera di cui
-all’articolo 43 della legge del 18 marzo 20052 sulle dogane, gestite ininterrottamente da queste aziende almeno dal 1° gennaio 2014;
+###### Art. 3 Calcolo della quota minima necessaria
 
-b.
+<sup>1</sup> Il calcolo della quota minima necessaria avviene sulla base della ricetta.
 
-le zone franche del Paese di Gex e dell’Alta Savoia.
+<sup>2</sup> Le specifiche determinanti per il calcolo di cui all’articolo 48*b* capoverso 3 LPM sono fissate nell’allegato 1 e nell’ordinanza del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) secondo gli articoli 8 e 9 capoverso 1.
 
-2 Se una derrata alimentare contiene latte proveniente da bestiame da latte tradizio-
+<sup>3</sup> Se la ricetta contiene acqua, questa è esclusa dal calcolo. L’acqua può essere considerata nel calcolo se, per una bevanda, è una componente essenziale e non è utilizzata per diluirla.
 
-nalmente estivato da un gestore domiciliato in Svizzera in aziende d’estivazione
-ubicate in zone transfrontaliere o in prossimità dei confini nazionali, per tale derrata
-alimentare si può utilizzare un’indicazione di provenienza svizzera se:
-a.
+<sup>4</sup>
 
-sono soddisfatte le condizioni della presente ordinanza; e
+Singoli prodotti naturali e le materie prime che ne derivano, nonché microrganismi, additivi e coadiuvanti tecnologici giusta l’articolo 2 capoverso 1 lettere k, l e n dell’ordinanza del 23 novembre 2005[^3] sulle derrate alimentari e gli oggetti d’uso (ODerr) possono essere ignorati nel calcolo, se:
 
-b.
+- a. non sono né evocativi né rilevanti per le caratteristiche sostanziali della derrata alimentare; e
+- b. sono trascurabili dal profilo del peso.
 
-la derrata alimentare è prodotta nell’azienda d’estivazione.
+<sup>5</sup> Se la ricetta contiene prodotti semilavorati, questi possono essere considerati nel calcolo come singola materia prima. Essi devono essere considerati nella misura del 100 per cento.
 
-RU 2015 3659
-1
-RS 232.11
-2
-RS 631.0
+###### Art. 4 Adempimento della quota minima necessaria
 
-1
+<sup>1</sup> L’adempimento della quota minima necessaria per una determinata materia prima può essere stabilito in base ai flussi di merci medi di un anno civile.
 
-232.112.1
-Art. 3
+<sup>2</sup> Se i prodotti semilavorati considerati nel calcolo della quota minima necessaria come singola materia prima soddisfano le condizioni per l’utilizzo di indicazioni di provenienza svizzere, sono considerati nella misura dell’80 per cento per l’adempimento della quota minima necessaria.
 
-Proprietà industriale
+<sup>3</sup>
 
-Calcolo della quota minima necessaria
+Se i prodotti naturali provengono dalla Svizzera, possono essere sempre considerati nello stabilire se la quota minima necessaria è adempiuta. Sono fatti salvi:
 
-1 Il calcolo della quota minima necessaria avviene sulla base della ricetta.
-2 Le specifiche determinanti per il calcolo di cui all’articolo 48b capoverso 3 LPM
-sono fissate nell’allegato 1 e nell’ordinanza del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) secondo gli articoli 8 e 9 capoverso 1.
-3 Se la ricetta contiene acqua, questa è esclusa dal calcolo. L’acqua può essere
+- a. l’acqua che non può essere considerata nel calcolo della quota minima necessaria in virtù dell’articolo 3 capoverso 3 primo periodo; e
+- b. i prodotti che vengono ignorati nel calcolo in virtù dell’articolo 3 capoverso 4.
 
-considerata nel calcolo se, per una bevanda, è una componente essenziale e non è
-utilizzata per diluirla.
-4 Singoli prodotti naturali e le materie prime che ne derivano, nonché microrganismi,
+###### Art. 5 Disposizioni particolari
 
-additivi e coadiuvanti tecnologici giusta l’articolo 2 capoverso 1 lettere k, l e n
-dell’ordinanza del 23 novembre 20053 sulle derrate alimentari e gli oggetti d’uso
-(ODerr) possono essere ignorati nel calcolo, se:
-a.
+<sup>1</sup>
 
-non sono né evocativi né rilevanti per le caratteristiche sostanziali della derrata alimentare; e
+Se una derrata alimentare è etichettata indicando una regione o una località svizzera, deve soddisfare condizioni supplementari se:
 
-b.
+- a. una determinata qualità o a un’altra caratteristica della derrata alimentare viene sostanzialmente attribuita alla sua origine geografica; oppure
+- b. la regione o la località ha una particolare notorietà per la derrata alimentare.
 
-sono trascurabili dal profilo del peso.
+<sup>2</sup> Se una derrata alimentare è composta da più prodotti naturali, si applicano le percentuali di cui all’articolo 48*b* capoverso 2 LPM.
 
-5 Se la ricetta contiene prodotti semilavorati, questi possono essere considerati nel
+<sup>3</sup> Per le derrate alimentari costituite esclusivamente da prodotti naturali importati e dalle materie prime che ne derivano non possono essere utilizzate indicazioni di provenienza svizzere.
 
-calcolo come singola materia prima. Essi devono essere considerati nella misura del
-100 per cento.
-Art. 4
+<sup>4</sup> Per il cioccolato costituito esclusivamente da prodotti naturali che non possono essere ottenuti in Svizzera a causa di caratteristiche naturali possono essere utilizzate indicazioni di provenienza svizzere se esso viene fabbricato interamente in Svizzera. Per il caffè possono essere utilizzate indicazioni di provenienza svizzere se i chicchi vengono trasformati interamente in Svizzera.
 
-Adempimento della quota minima necessaria
+<sup>5</sup>
 
-1 L’adempimento della quota minima necessaria per una determinata materia prima
+Per singole materie prime di una derrata alimentare che non soddisfa le condizioni per l’utilizzo di indicazioni di provenienza svizzere, le indicazioni relative alla provenienza possono essere fornite solo con colore, dimensione e caratteri identici a quelli impiegati per le altre indicazioni nell’elenco degli ingredienti giusta l’articolo 26 ODerr[^4]. È fatta salva l’indicazione di provenienza di una singola materia prima che proviene nella misura del 100 per cento dalla Svizzera, è rilevante dal profilo del peso, è evocativa o caratteristica e costituisce una componente essenziale di una derrata alimentare interamente fabbricata in Svizzera; nella fattispecie:
 
-può essere stabilito in base ai flussi di merci medi di un anno civile.
-2 Se i prodotti semilavorati considerati nel calcolo della quota minima necessaria
+- a. l’indicazione di provenienza svizzera della materia prima non deve essere riportata in caratteri di dimensioni superiori a quelli impiegati per la denominazione specifica della derrata alimentare;
+- b. non è ammesso l’uso della croce svizzera;
+- c. l’indicazione di provenienza svizzera della materia prima non deve lasciare supporre che si riferisca alla derrata alimentare nel suo insieme.
 
-come singola materia prima soddisfano le condizioni per l’utilizzo di indicazioni di
-provenienza svizzere, sono considerati nella misura dell’80 per cento per l’adempimento della quota minima necessaria.
-3 Se i prodotti naturali provengono dalla Svizzera, possono essere sempre considerati
+<sup>6</sup> Persiste l’obbligo, giusta la legislazione sulle derrate alimentari, di indicare il Paese di produzione.
 
-nello stabilire se la quota minima necessaria è adempiuta. Sono fatti salvi:
-a.
-
-l’acqua che non può essere considerata nel calcolo della quota minima
-necessaria in virtù dell’articolo 3 capoverso 3 primo periodo; e
-
-b.
-
-i prodotti che vengono ignorati nel calcolo in virtù dell’articolo 3 capoverso 4.
-
-Art. 5
-
-Disposizioni particolari
-
-1 Se una derrata alimentare è etichettata indicando una regione o una località sviz-
-
-zera, deve soddisfare condizioni supplementari se:
-3
-
-2
-
-[RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025,
-2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041
-n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all.
-n. 5. RU 2017 283 art. 95 cpv. 1]. Vedi ora l’O del 16 dic. 2016 sulle derrate alimentari e
-gli oggetti d’uso (RS 817.02).
-
-Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari. O
-
-232.112.1
-
-a.
-
-una determinata qualità o a un’altra caratteristica della derrata alimentare
-viene sostanzialmente attribuita alla sua origine geografica; oppure
-
-b.
-
-la regione o la località ha una particolare notorietà per la derrata alimentare.
-
-2 Se una derrata alimentare è composta da più prodotti naturali, si applicano le
-
-percentuali di cui all’articolo 48b capoverso 2 LPM.
-3 Per le derrate alimentari costituite esclusivamente da prodotti naturali importati e
-
-dalle materie prime che ne derivano non possono essere utilizzate indicazioni di
-provenienza svizzere.
-4 Per il cioccolato costituito esclusivamente da prodotti naturali che non possono
-
-essere ottenuti in Svizzera a causa di caratteristiche naturali possono essere utilizzate
-indicazioni di provenienza svizzere se esso viene fabbricato interamente in Svizzera.
-Per il caffè possono essere utilizzate indicazioni di provenienza svizzere se i chicchi
-vengono trasformati interamente in Svizzera.
-5 Per singole materie prime di una derrata alimentare che non soddisfa le condizioni
-
-per l’utilizzo di indicazioni di provenienza svizzere, le indicazioni relative alla
-provenienza possono essere fornite solo con colore, dimensione e caratteri identici a
-quelli impiegati per le altre indicazioni nell’elenco degli ingredienti giusta l’articolo 26 ODerr4. È fatta salva l’indicazione di provenienza di una singola materia
-prima che proviene nella misura del 100 per cento dalla Svizzera, è rilevante dal
-profilo del peso, è evocativa o caratteristica e costituisce una componente essenziale
-di una derrata alimentare interamente fabbricata in Svizzera; nella fattispecie:
-a.
-
-l’indicazione di provenienza svizzera della materia prima non deve essere
-riportata in caratteri di dimensioni superiori a quelli impiegati per la denominazione specifica della derrata alimentare;
-
-b.
-
-non è ammesso l’uso della croce svizzera;
-
-c.
-
-l’indicazione di provenienza svizzera della materia prima non deve lasciare
-supporre che si riferisca alla derrata alimentare nel suo insieme.
-
-6 Persiste l’obbligo, giusta la legislazione sulle derrate alimentari, di indicare il
-
-Paese di produzione.
-Art. 6
-
-Prodotti naturali non disponibili
+###### Art. 6 Prodotti naturali non disponibili
 
 Il DEFR può modificare nell’allegato 1 l’elenco dei prodotti naturali che non possono essere ottenuti in Svizzera a causa di caratteristiche naturali.
 
-4
+###### Art. 7 Definizione del grado di autoapprovvigionamento di prodotti naturali
 
-[RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025,
-2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041
-n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all.
-n. 5. RU 2017 283 art. 95 cpv. 1]. Vedi ora l’O del 16 dic. 2016 sulle derrate alimentari e
-gli oggetti d’uso (RS 817.02).
+<sup>1</sup> Il DEFR definisce il grado di autoapprovvigionamento di prodotti naturali. Questo è definito annualmente sulla base della media dei gradi di autoapprovvigionamento di tre anni civili consecutivi. Il grado di autoapprovvigionamento dei singoli prodotti naturali è riportato nell’allegato 1.
 
-3
+<sup>2</sup> Per grado di autoapprovvigionamento s’intende la quota della produzione indigena rispetto al consumo interno. Il consumo interno equivale alla somma della produzione indigena e delle importazioni di materie prime meno le variazioni delle scorte. Nel consumo interno è compreso anche il consumo per la fabbricazione di prodotti d’esportazione.
 
-232.112.1
-Art. 7
+<sup>3</sup> La variazione delle scorte si ottiene sottraendo dall’inventario di fine anno quello di inizio anno.
 
-Proprietà industriale
+###### Art. 8 Prodotti naturali temporaneamente non disponibili
 
-Definizione del grado di autoapprovvigionamento di prodotti
-naturali
+Il DEFR definisce in un’ordinanza dipartimentale i prodotti naturali che, a causa di caratteristiche inaspettate o che si presentano irregolarmente, come la perdita di raccolto, temporaneamente non possono essere ottenuti in Svizzera o non in quantità sufficiente. Con l’inserimento di un prodotto naturale nell’ordinanza dipartimentale il DEFR stabilisce per quanto tempo lo stesso è escluso dal calcolo giusta l’articolo 48*b* capoverso 3 lettera b LPM.
 
-1 Il DEFR definisce il grado di autoapprovvigionamento di prodotti naturali. Questo
+###### Art. 9 Prodotti naturali non disponibili in Svizzera per determinati scopi d’utilizzo
 
-è definito annualmente sulla base della media dei gradi di autoapprovvigionamento
-di tre anni civili consecutivi. Il grado di autoapprovvigionamento dei singoli prodotti
-naturali è riportato nell’allegato 1.
-2 Per grado di autoapprovvigionamento s’intende la quota della produzione indigena
+<sup>1</sup> Il DEFR, su richiesta, può escludere dal calcolo giusta l’articolo 48*b* capoverso 3 lettera a LPM prodotti naturali che non possono essere ottenuti in Svizzera secondo i requisiti tecnici necessari per un determinato scopo d’utilizzo. Può farlo soltanto per un periodo limitato. Definisce questi prodotti naturali in un’ordinanza dipartimentale.
 
-rispetto al consumo interno. Il consumo interno equivale alla somma della produzione indigena e delle importazioni di materie prime meno le variazioni delle scorte.
-Nel consumo interno è compreso anche il consumo per la fabbricazione di prodotti
-d’esportazione.
-3 La variazione delle scorte si ottiene sottraendo dall’inventario di fine anno quello
-di inizio anno.
+<sup>2</sup> Le richieste possono essere inoltrate da organizzazioni dell’agricoltura e della filiera alimentare rappresentative del prodotto naturale o delle derrate alimentari che ne derivano. Le organizzazioni devono prima consultare altre organizzazioni interessate dalla richiesta.
 
-Art. 8
+<sup>3</sup>
 
-Prodotti naturali temporaneamente non disponibili
+La richiesta deve contenere in particolare:
 
-Il DEFR definisce in un’ordinanza dipartimentale i prodotti naturali che, a causa di
-caratteristiche inaspettate o che si presentano irregolarmente, come la perdita di
-raccolto, temporaneamente non possono essere ottenuti in Svizzera o non in quantità
-sufficiente. Con l’inserimento di un prodotto naturale nell’ordinanza dipartimentale
-il DEFR stabilisce per quanto tempo lo stesso è escluso dal calcolo giusta l’articolo
-48b capoverso 3 lettera b LPM.
-Art. 9
+- a. la prova che i prodotti naturali ottenuti in Svizzera non sono adatti alla produzione della derrata alimentare;
+- b. la prova che la derrata alimentare non può essere prodotta in altro modo.
 
-Prodotti naturali non disponibili in Svizzera per determinati scopi
-d’utilizzo
+###### Art. 10 Utilizzo di indicazioni di provenienza svizzere in seguito a una modifica degli allegati
 
-1 Il DEFR, su richiesta, può escludere dal calcolo giusta l’articolo 48b capoverso 3
-lettera a LPM prodotti naturali che non possono essere ottenuti in Svizzera secondo i
-requisiti tecnici necessari per un determinato scopo d’utilizzo. Può farlo soltanto per
-un periodo limitato. Definisce questi prodotti naturali in un’ordinanza dipartimentale.
-2 Le richieste possono essere inoltrate da organizzazioni dell’agricoltura e della
+Qualora con una modifica di un allegato risultino requisiti più elevati per l’utilizzo di indicazioni di provenienza svizzere per una derrata alimentare, per 12 mesi dall’entrata in vigore della modifica è ancora possibile effettuare il calcolo in base al diritto precedente e utilizzare un’indicazione di provenienza svizzera, a condizione che la derrata alimentare soddisfi le rispettive condizioni previgenti.
 
-filiera alimentare rappresentative del prodotto naturale o delle derrate alimentari che
-ne derivano. Le organizzazioni devono prima consultare altre organizzazioni interessate dalla richiesta.
-3 La richiesta deve contenere in particolare:
+###### Art. 11 Disposizione transitoria
 
-a.
+Per le derrate alimentari prodotte prima dell’entrata in vigore della presente ordinanza possono essere utilizzate fino al 31 dicembre 2018 indicazioni di provenienza corrispondenti al diritto precedente.
 
-la prova che i prodotti naturali ottenuti in Svizzera non sono adatti alla produzione della derrata alimentare;
-
-b.
-
-la prova che la derrata alimentare non può essere prodotta in altro modo.
-
-Art. 10
-
-Utilizzo di indicazioni di provenienza svizzere in seguito a una
-modifica degli allegati
-
-Qualora con una modifica di un allegato risultino requisiti più elevati per l’utilizzo
-di indicazioni di provenienza svizzere per una derrata alimentare, per 12 mesi
-4
-
-Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari. O
-
-232.112.1
-
-dall’entrata in vigore della modifica è ancora possibile effettuare il calcolo in base al
-diritto precedente e utilizzare un’indicazione di provenienza svizzera, a condizione
-che la derrata alimentare soddisfi le rispettive condizioni previgenti.
-Art. 11
-
-Disposizione transitoria
-
-Per le derrate alimentari prodotte prima dell’entrata in vigore della presente ordinanza possono essere utilizzate fino al 31 dicembre 2018 indicazioni di provenienza
-corrispondenti al diritto precedente.
-Art. 12
-
-Entrata in vigore
+###### Art. 12 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2017.
 
-5
+Allegato 1
 
-232.112.1
-
-Proprietà industriale
-
-Allegato 15
 (art. 3 cpv. 2, 6 e 7 cpv. 1)
 
-Prodotti naturali non disponibili e grado di
-autoapprovvigionamento di prodotti naturali
-I prodotti naturali di cui all’articolo 6 che non possono essere ottenuti in Svizzera a
-causa di caratteristiche naturali (prodotti naturali non disponibili) sono contrassegnati con una «x».
-Gruppo
-
-Sottogruppo
-
-Cereali
-
-Prodotto naturale
-
-Non
-Grado di
-disponibile autoapprov(art. 6)
-vigionamento
-in % (art. 7)
-
-Avena
-Grano duro
-Grano tenero
-Granoturco, senza
-granoturco verdura
-Orzo
-Riso
-Segale
-Spelta
-Cereali, altri (come
-wild rice)
-
-<5
-<5
-60,3
-<5
-
-Patate, altre radici
-e tuberi
-
-Patate
-Radici di cicoria
-Radici e tuberi, altri
-
-74,7
-<5
-<5
-
-Zucchero e miele
-
-Barbabietole da zucchero
-Canna da zucchero
-Glucosio
-Miele
-Saccarosio
-
-Leguminose, essiccate
-
-Frutta a guscio
-
-5
-
-6
-
-Carrube
-Ceci
-Lenticchie
-Leguminose, essiccate,
-altre
-Frutta a guscio,
-non tropicale
-
-Castagne
-Noci
-Nocciole
-
-<5
-<5
-76,8
-55,7
-24,6
-
-55,2
-x
-<5
-30,5
-53,1
-<5
-x
-<5
-<5
-<5
-14,5
-<5
-
-Nuovo testo giusta il n. I dell’O del DEFR del 19 nov. 2019, in vigore dal 1° gen. 2020
-(RU 2019 4293).
-
-Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari. O
-
-Gruppo
-
-232.112.1
-
-Sottogruppo
-
-Prodotto naturale
-
-Non
-Grado di
-disponibile autoapprov(art. 6)
-vigionamento
-in % (art. 7)
-
-Frutta a guscio,
-tropicale
-
-Anacardi
-Mandorle
-Noci del Brasile
-Noci di cola
-Noci macadamia
-Pistacchi
-Frutta a guscio, altra
-
-x
-x
-x
-x
-x
-x
-
-Arachidi
-Cuori di palma
-Noci di cocco
-Olive
-Semi di cartamo
-Semi di colza
-Semi di cotone
-Semi di girasole
-Semi di karité
-Semi di lino
-Semi di papavero
-Semi di ricino
-Semi di senape
-Semi di sesamo
-Soia
-Semi oleosi, altri
-
-x
-x
-x
-
-Frutta a guscio,
-altra
-Semi oleosi
-
-Ortaggi, funghi incl. Ortaggi a radice
-e a tubero
-
-Agliacee
-
-Cavoli
-
-Barbabietole
-Carote
-Finocchi
-Ramolacci
-Rape
-Ravanelli
-Scorzonera
-Sedano rapa
-Ortaggi a radice, altri
-(come prezzemolo tuberoso)
-Aglio
-Cipolle
-Porro
-Agliacee, altre
-Broccoli
-
-<5
-
-<5
-<5
-71,2
-x
-9,1
-x
-12,5
-9,7
-x
-<5
-x
-11,2
-<5
-95,8
-97,4
-44,2
-66,9
-97,8
-87,0
-70,2
-100
-65,0
-<5
-70,0
-77,8
-34,5
-32,5
-
-7
-
-232.112.1
-
-Gruppo
-
-Proprietà industriale
-
-Sottogruppo
-
-Insalate
-
-Altri ortaggi a
-foglia e a coste
-
-Ortaggi a frutto
-
-Leguminose
-
-8
-
-Prodotto naturale
-
-Non
-Grado di
-disponibile autoapprov(art. 6)
-vigionamento
-in % (art. 7)
-
-Cavolfiore
-Cavolini di Bruxelles
-Cavolo bianco
-Cavolo cinese
-Cavolo pak-choi
-Cavolo rapa
-Cavolo riccio
-Cavolo rosso
-Verza
-Cavoli, altri
-Atreplici (bietoloni rossi
-o dei giardini)
-Cicoria
-Cicoria bianca
-Indivia
-Lattuga cappuccio
-Lattuga iceberg
-Radicchio
-Trevisana
-Valerianella
-Insalate, altre
-Asparagi
-Bietole
-Rabarbaro
-Sedano coste
-Spinaci
-Ortaggi a foglia e a coste,
-altri (come crescione, prezzemolo, carciofi, tarassaco,
-erbe aromatiche)
-Angurie
-x
-Cetrioli
-Melanzane
-Meloni
-Peperoni
-Pomodori
-Zucca
-Zucchine
-Fagioli
-Piselli
-Taccole
-
-47,7
-28,2
-93,4
-92,1
-37,7
-53,7
-73,3
-97,7
-96,7
-<5
-<5
-59,1
-73,3
-45,4
-72,2
-56,3
-82,2
-39,4
-92,2
-100
-6,1
-67,9
-76,0
-56,8
-91,6
-43,8
-
-35,7
-34,5
-<5
-<5
-29,6
-67,0
-34,4
-58,0
-52,5
-<5
-
-Utilizzo di indicazioni di provenienza svizzere per le derrate alimentari. O
-
-Gruppo
-
-Sottogruppo
-
-Prodotto naturale
-
-232.112.1
-
-Non
-Grado di
-disponibile autoapprov(art. 6)
-vigionamento
-in % (art. 7)
-
-Granoturco verdura
-Funghi
-Altri ortaggi
-Frutta
-
-Frutta a granelli
-
-Frutta a nocciolo
-
-Bacche e kiwi
-
-Uva
-
-Banane
-Agrumi
-Frutta e bacche,
-tropicali e
-subtropicali
-
-Granoturco dolce
-Prataioli
-Funghi, altri
-Ortaggi, altri
-
-<5
-49,3
-<5
-<5
-
-Cotogne
-Mele da sidro
-Mele per la distillazione
-Mele, altre
-Pere da sidro
-Pere per la distillazione
-Pere, altre
-Albicocche
-Ciliegie da tavola
-Ciliegie per la distillazione
-Ciliegie, altre (come
-conserve di ciliegie)
-Pesche
-Prugne e susine da tavola
-Prugne e susine per
-la distillazione
-Fragole
-Lamponi
-Mirtilli
-More
-Ribes a grappoli
-Ribes nero
-Uva spina
-Altre bacche (come bacche
-di sambuco, cinorrodonte,
-more-lamponi, more di
-gelso) nonché kiwi
-Uva da tavola
-Uva per vino bianco
-Uva per vino rosso
-Uva, altra
-Banane
-x
-Banane da cuocere
-x
-Agrumi
-x
-Frutta e bacche, tropicali x
-e subtropicali
-
-50,7
-100
-80,6
-86,2
-100
-89,2
-55,7
-30,3
-44,0
-50,0
-31,0
-<5
-25,8
-50,2
-31,1
-45,2
-<5
-75,6
-90,6
-92,9
-88,8
-<5
-
-<5
-73,6
-50,8
-<5
-
-9
-
-232.112.1
-
-Gruppo
-
-Stimolanti
-
-Proprietà industriale
-
-Sottogruppo
-
-Prodotto naturale
-
-Altra frutta
-
-Altra frutta
-
-Caffè
-Cacao
-Tè
-
-Caffè
-Cacao
-Mate
-Tè nero
-Erbe da tisana
-Stimolanti, altri
-
-Stimolanti, altri
-Spezie
-
-Spezie
-
-Animali
-
-Pollame
-
-Conigli
-Selvaggina
-Animali, pesci escl., altri
-Uova
-
-Non
-Grado di
-disponibile autoapprov(art. 6)
-vigionamento
-in % (art. 7)
-
-<5
-x
-x
-x
-x
-<5
-<5
-
-Spezie
-
-<5
-
-Bovini
-Caprini
-Equini
-Ovini
-Suini
-Vitelli
-Galline da ingrasso e
-ovaiole
-Tacchini
-Pollame, altro
-(come anatre, oche,
-galline faraone)
-Conigli
-Selvaggina
-Animali, pesci escl., altri
-
-71,8
-65,9
-9,4
-38,6
-78,7
-96,9
-57,4
-
-Uova di gallina (uova
-di Gallus domesticus)
-Uova, altre (come di
-struzzo, di quaglia,
-d’anatra)
-
-57,3
-
-14,7
-<5
-45,0
-30,1
-<5
-
-83,9
-
-Pesci e animali
-acquatici
-
-Pesci d’acqua dolce
-Pesci e animali acquatici,
-altri
-
-Latte
-
-Latte di vacca, di capra,
-di pecora, di bufala
-
-88,1
-
-Altro
-
-Etanolo
-Maltodestrina
-Sale (escl. sale marino)
-
-<5
-<5
-100
-
-10
-
-18,6
-x
+# Prodotti naturali non disponibili e grado di autoapprovvigionamento di prodotti naturali
+
+I prodotti naturali di cui all’articolo 6 che non possono essere ottenuti in Svizzera a causa di caratteristiche naturali (prodotti naturali non disponibili) sono contrassegnati con una «x».
+
+| Gruppo | Sottogruppo | Prodotto naturale | Non disponibile (art. 6) | Grado di autoapprovvigionamento in % (art. 7) |
+|---|---|---|---|---|
+| Cereali |  | Avena |  | < 5 |
+|  |  | Grano duro |  | < 5 |
+|  |  | Grano tenero |  | 63,6 |
+|  |  | Granoturco, senza granoturco verdura |  | < 5 |
+|  |  | Orzo |  | < 5 |
+|  |  | Riso |  | < 5 |
+|  |  | Segale |  | 81,9 |
+|  |  | Spelta |  | 61,0 |
+|  |  | Cereali, altri (come wild rice) |  | 34,9 |
+| Patate, altre radici e tuberi |  | Patate |  | 79,5 |
+|  |  | Radici di cicoria |  | < 5 |
+|  |  | Radici e tuberi, altri |  | < 5 |
+| Zucchero e miele |  | Barbabietole da zucchero |  | 56,4 |
+|  |  | Canna da zucchero | x |  |
+|  |  | Glucosio |  | < 5 |
+|  |  | Miele |  | 30,1 |
+|  |  | Saccarosio |  | 54,3 |
+| Leguminose, essiccate |  | Carrube |  | < 5 |
+|  |  | Ceci | x |  |
+|  |  | Lenticchie |  | < 5 |
+|  |  | Leguminose, essiccate, altre |  | < 5 |
+| Frutta a guscio | Frutta a guscio, <br>non tropicale | Castagne |  | < 5 |
+|  |  | Noci |  | 13,6 |
+|  |  | Nocciole |  | < 5 |
+|  | Frutta a guscio, tropicale | Anacardi | x |  |
+|  |  | Mandorle | x |  |
+|  |  | Noci del Brasile | x |  |
+|  |  | Noci di cola | x |  |
+|  |  | Noci macadamia | x |  |
+|  |  | Pistacchi | x |  |
+|  | Frutta a guscio, <br>altra | Frutta a guscio, altra |  | < 5 |
+| Semi oleosi |  | Arachidi | x |  |
+|  |  | Cuori di palma | x |  |
+|  |  | Noci di cocco | x |  |
+|  |  | Olive |  | < 5 |
+|  |  | Semi di cartamo |  | < 5 |
+|  |  | Semi di colza |  | 70,4 |
+|  |  | Semi di cotone | x |  |
+|  |  | Semi di girasole |  | 10,0 |
+|  |  | Semi di karité | x |  |
+|  |  | Semi di lino |  | 13,2 |
+|  |  | Semi di papavero |  | 8,9 |
+|  |  | Semi di ricino | x |  |
+|  |  | Semi di senape |  | < 5 |
+|  |  | Semi di sesamo | x |  |
+|  |  | Soia |  | 12,3 |
+|  |  | Semi oleosi, altri |  | < 5 |
+| Ortaggi, funghi incl. | Ortaggi a radice <br>e a tubero | Barbabietole |  | 100 |
+|  |  | Carote |  | 99,3 |
+|  |  | Finocchi |  | 42,8 |
+|  |  | Ramolacci |  | 66,2 |
+|  |  | Rape |  | 94,9 |
+|  |  | Ravanelli |  | 85,3 |
+|  |  | Scorzonera |  | 65,0 |
+|  |  | Sedano rapa |  | 100 |
+|  |  | Ortaggi a radice, altri (come prezzemolo <br>tuberoso) |  | 66,4 |
+|  | Agliacee | Aglio |  | < 5 |
+|  |  | Cipolle |  | 69,3 |
+|  |  | Porro |  | 80,0 |
+|  |  | Agliacee, altre |  | 31,1 |
+|  | Cavoli | Broccoli |  | 31,9 |
+|  |  | Cavolfiore |  | 47,8 |
+|  |  | Cavolini di Bruxelles |  | 28,4 |
+|  |  | Cavolo bianco |  | 92,5 |
+|  |  | Cavolo cinese |  | 88,5 |
+|  |  | Cavolo pak-choi |  | 34,7 |
+|  |  | Cavolo rapa |  | 52,8 |
+|  |  | Cavolo riccio |  | 71,8 |
+|  |  | Cavolo rosso |  | 97,7 |
+|  |  | Verza |  | 96,3 |
+|  |  | Cavoli, altri |  | < 5 |
+|  | Insalate | Atreplici (bietoloni rossi <br>o dei giardini) |  | < 5 |
+|  |  | Cicoria |  | 59,3 |
+|  |  | Cicoria bianca |  | 73,7 |
+|  |  | Indivia |  | 45,3 |
+|  |  | Lattuga cappuccio |  | 72,1 |
+|  |  | Lattuga iceberg |  | 55,6 |
+|  |  | Radicchio |  | 83,6 |
+|  |  | Trevisana |  | 38,8 |
+|  |  | Valerianella |  | 92,0 |
+|  |  | Insalate, altre |  | 100 |
+|  | Altri ortaggi a foglia e a coste | Asparagi |  | 6,3 |
+|  |  | Bietole |  | 67,7 |
+|  |  | Rabarbaro |  | 75,7 |
+|  |  | Sedano coste |  | 53,4 |
+|  |  | Spinaci |  | 91,1 |
+|  |  | Ortaggi a foglia e a coste, altri (come crescione, prezzemolo, carciofi, tarassaco, erbe aromatiche) |  | 45,0 |
+|  | Ortaggi a frutto | Angurie | x |  |
+|  |  | Cetrioli |  | 33,8 |
+|  |  | Melanzane |  | 34,1 |
+|  |  | Meloni |  | < 5 |
+|  |  | Peperoni |  | < 5 |
+|  |  | Pomodori |  | 29,0 |
+|  |  | Zucca |  | 71,0 |
+|  |  | Zucchine |  | 33,0 |
+|  | Leguminose | Fagioli |  | 57,3 |
+|  |  | Piselli |  | 57,4 |
+|  |  | Taccole |  | <5 |
+|  | Granoturco verdura |  |  |  |
+|  |  | Granoturco dolce |  | < 5 |
+|  | Funghi | Prataioli |  | 48,7 |
+|  |  | Funghi, altri |  | 5,0 |
+|  | Altri ortaggi | Ortaggi, altri |  | < 5 |
+| Frutta | Frutta a granelli | Cotogne |  | 56,9 |
+|  |  | Mele da sidro |  | 100 |
+|  |  | Mele per la distillazione |  | 85,3 |
+|  |  | Mele, altre |  | 85,1 |
+|  |  | Pere da sidro |  | 100 |
+|  |  | Pere per la distillazione |  | 76,7 |
+|  |  | Pere, altre |  | 60,5 |
+|  | Frutta a nocciolo | Albicocche |  | 30,5 |
+|  |  | Ciliegie da tavola |  | 48,3 |
+|  |  | Ciliegie per la distillazione |  | 52,6 |
+|  |  | Ciliegie, altre (come conserve di ciliegie) |  | 46,5 |
+|  |  | Pesche |  | < 5 |
+|  |  | Prugne e susine da tavola |  | 26,2 |
+|  |  | Prugne e susine per la distillazione |  | 61,4 |
+|  | Bacche e kiwi | Fragole |  | 31,0 |
+|  |  | Lamponi |  | 45,7 |
+|  |  | Mirtilli |  | <5 |
+|  |  | More |  | 78,2 |
+|  |  | Ribes a grappoli |  | 90,6 |
+|  |  | Ribes nero |  | 91,9 |
+|  |  | Uva spina |  | 90,5 |
+|  |  | Altre bacche (come bacche di sambuco, cinorrodonte, more-lamponi, more di gelso) nonché kiwi |  | < 5 |
+|  | Uva | Uva da tavola |  | < 5 |
+|  |  | Uva per vino bianco |  | 70,5 |
+|  |  | Uva per vino rosso |  | 48,5 |
+|  |  | Uva, altra |  | < 5 |
+|  | Banane | Banane | x |  |
+|  |  | Banane da cuocere | x |  |
+|  | Agrumi | Agrumi | x |  |
+|  | Frutta e bacche, tropicali e subtropicali | Frutta e bacche, tropicali e subtropicali | x |  |
+|  | Altra frutta | Altra frutta |  | < 5 |
+| Stimolanti | Caffè | Caffè | x |  |
+|  | Cacao | Cacao | x |  |
+|  | Tè | Mate | x |  |
+|  |  | Tè nero | x |  |
+|  |  | Erbe da tisana |  | < 5 |
+|  | Stimolanti, altri | Stimolanti, altri |  | < 5 |
+| Spezie | Spezie | Spezie |  | < 5 |
+| Animali |  | Bovini |  | 72,2 |
+|  |  | Caprini |  | 70,7 |
+|  |  | Equini |  | 9,3 |
+|  |  | Ovini |  | 41,3 |
+|  |  | Suini |  | 76,8 |
+|  |  | Vitelli |  | 97,0 |
+|  | Pollame | Galline da ingrasso e ovaiole |  | 58,2 |
+|  |  | Tacchini |  | 15,8 |
+|  |  | Pollame, altro <br>(come anatre, oche, <br>galline faraone) |  | < 5 |
+|  | Conigli | Conigli |  | 44,1 |
+|  | Selvaggina | Selvaggina |  | 31,2 |
+|  | Animali, pesci escl., altri | Animali, pesci escl., altri |  | < 5 |
+| Uova |  | Uova di gallina (uova di *Gallus domesticus*) |  | 58,1 |
+|  |  | Uova, altre (come di struzzo, di quaglia, d’anatra) |  | 84,0 |
+| Pesci e animali acquatici |  |  |  |  |
+|  |  | Pesci d’acqua dolce |  | 18,6 |
+|  |  | Pesci e animali acquatici, altri | x |  |
+| Latte |  | Latte di vacca, di capra, di pecora, di bufala |  | 87,9 |
+| Altro |  | Etanolo |  | < 5 |
+|  |  | Maltodestrina |  | < 5 |
+|  |  | Sale (escl. sale marino) |  | 100 |
+
+[^1]: RS 232.11
+[^2]: RS 631.0
+[^3]: [RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5. RU 2017 283 art. 95 cpv. 1]. Vedi ora l’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso (RS 817.02).
+[^4]: [RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5. RU 2017 283 art. 95 cpv. 1]. Vedi ora l’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso (RS 817.02).
