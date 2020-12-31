@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "414.11.1"
 title: "RÈGLEMENT d'application de la loi du 6 juillet 2004 sur l'Université de Lausanne"
 lang: "fr"
-version: "2019-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d97ad0ea-4408-46b6-adc3-ec023f0a4e7d/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d41aeda5-39fb-493c-83cb-875f640a2bf8/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18682"
 format: "portal-html"
 ---
@@ -21,7 +21,7 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu la loi du 6 juillet 2004 sur l'Université de Lausanne[^1]
 
-vu le préavis du Département de la formation, de la jeunesse et de la culture
+vu le préavis du Département de la formation, de la jeunesse et de la culture[^2]
 
 arrête
 
@@ -57,7 +57,7 @@ arrête
 
 ###### Art. 3 Surveillance de l'Etat
 
-<sup>1</sup> Afin de permettre le contrôle des missions de l'Université, la Direction adresse chaque année au département en charge des affaires universitaires (ci-après : le département) un rapport de gestion portant sur l'exercice écoulé.
+<sup>1</sup> Afin de permettre le contrôle des missions de l'Université, la Direction adresse chaque année au département en charge des affaires universitaires (ci-après : le département)[^2] un rapport de gestion portant sur l'exercice écoulé.
 
 <sup>2</sup> Ce rapport contient notamment des informations sur le suivi du plan stratégique pluriannuel.
 
@@ -70,13 +70,13 @@ arrête
 - a. les objectifs que l'Université se propose de poursuivre durant la période considérée ;
 - b. les critères et les indicateurs d'atteinte de ces objectifs.
 
-###### Art. 5 Evaluation des activités de l'Université[^2]
+###### Art. 5 Evaluation des activités de l'Université[^3]
 
 <sup>1</sup> L'évaluation des activités de l'Université a lieu périodiquement à l'aide d'indicateurs fondés sur des critères quantitatifs et qualitatifs.
 
 <sup>2</sup> Les standards, critères et calendrier sont ceux appliqués par l'Agence suisse d'accréditation et d'assurance qualité.
 
-###### Art. 6 Collaboration entre hautes écoles[^3]
+###### Art. 6 Collaboration entre hautes écoles[^4]
 
 <sup>1</sup> Les accords de collaboration entre hautes écoles sont négociés et conclus par la Direction et transmis par elle pour information au Conseil de l'Université et au département.
 
@@ -126,7 +126,7 @@ arrête
 
 ### Section I Direction
 
-###### Art. 14 Commission de sélection[^4]
+###### Art. 14 Commission de sélection[^5]
 
 <sup>1</sup> Le Conseil de l'Université met sur pied une commission chargée de susciter et d'examiner les candidatures au poste de recteur ainsi que de lui faire rapport.
 
@@ -166,7 +166,7 @@ arrête
 
 ###### Art. 20 Statut du recteur et des autres membres de la Direction
 
-<sup>1</sup> Sauf dispositions particulières du présent règlement ou du contrat d'engagement entre le Conseil d'Etat et le recteur, la législation sur le personnel de l'Etat de Vaud[^5] s'applique à leurs rapports.
+<sup>1</sup> Sauf dispositions particulières du présent règlement ou du contrat d'engagement entre le Conseil d'Etat et le recteur, la législation sur le personnel de l'Etat de Vaud[^6] s'applique à leurs rapports.
 
 <sup>2</sup> Il en va de même des rapports entre les autres membres de la Direction de l'Université.
 
@@ -264,7 +264,7 @@ arrête
 
 ###### Art. 36 Commission du personnel
 
-<sup>1</sup> La Commission du personnel est créée conformément aux dispositions de la législation sur le personnel de l'Etat de Vaud[^5] . Elle exerce les attributions qui y sont prévues.
+<sup>1</sup> La Commission du personnel est créée conformément aux dispositions de la législation sur le personnel de l'Etat de Vaud[^6] . Elle exerce les attributions qui y sont prévues.
 
 <sup>2</sup> Le RI fixe le mode d'élection de la Commission et détermine les conditions de désignation de ses membres.
 
@@ -288,7 +288,7 @@ arrête
 
 <sup>2</sup> Ce titre ne donne droit à aucune rémunération. Il est conféré pour une durée de six ans, renouvelable.
 
-###### Art. 40 Professeur invité[^6]
+###### Art. 40 Professeur invité[^7]
 
 <sup>1</sup> Peut être engagé comme professeur invité :
 
@@ -301,7 +301,7 @@ arrête
 
 <sup>2</sup> Sa charge hebdomadaire ne peut excéder quatre heures.
 
-###### Art. 42 Maître d'enseignement et de recherche[^7]
+###### Art. 42 Maître d'enseignement et de recherche[^8]
 
 <sup>1</sup> Peuvent être engagés dans la fonction de maître d'enseignement et de recherche :
 
@@ -347,13 +347,13 @@ arrête
 
 <sup>2</sup> Tout poste du corps professoral mis au concours fait l'objet d'une annonce publique, sous réserve des dispositions prévues aux articles 51 et 52 du présent règlement.
 
-###### Art. 48 Commission de présentation :[^8] – a) constitution
+###### Art. 48 Commission de présentation :[^9] – a) constitution
 
 <sup>1</sup> Le Décanat constitue une commission de présentation, dont la composition est fixée par la Direction.
 
 <sup>2</sup> Si la mise au concours d'un poste est proposée par la Direction, la commission est composée par elle.
 
-###### Art. 49 b) mission[^9]
+###### Art. 49 b) mission[^10]
 
 <sup>1</sup> La commission de présentation est chargée de rechercher les candidats, d'examiner les candidatures et de formuler des propositions d'engagement conformément à la procédure arrêtée par la Direction.
 
@@ -363,7 +363,7 @@ arrête
 
 <sup>4</sup> Les travaux de la commission sont strictement confidentiels.
 
-###### Art. 50 Octroi du titre de professeur associé ou de professeur ordinaire à des collaborateurs d'autres établissements de droit public[^10]
+###### Art. 50 Octroi du titre de professeur associé ou de professeur ordinaire à des collaborateurs d'autres établissements de droit public[^11]
 
 <sup>1</sup> Le titre de professeur associé ou celui de professeur ordinaire peut être conféré à un collaborateur du CHUV, de l'un de ses établissements affiliés ou de la PMU.
 
@@ -387,7 +387,7 @@ arrête
 
 ### Section III Prétitularisation conditionnelle
 
-###### Art. 53 Mise au concours[^11]
+###### Art. 53 Mise au concours[^12]
 
 <sup>1</sup> Les conditions générales, y compris le niveau de poste obtenu en cas de titularisation, sont énoncées dans l'annonce de mise au concours.
 
@@ -403,7 +403,7 @@ arrête
 
 ### Section IV Engagement des membres du corps intermédiaire et des autres catégories d'enseignants
 
-###### Art. 55 Conditions générales[^12]
+###### Art. 55 Conditions générales[^13]
 
 <sup>1</sup> Les candidats à une fonction ne relevant pas du corps professoral doivent attester de leur aptitude à l'enseignement et à la recherche.
 
@@ -417,7 +417,7 @@ arrête
 
 <sup>1</sup> Les postes de maîtres d'enseignement et de recherche de types 1 et 2 et de maîtres assistants mis au concours font l'objet d'une annonce publique.
 
-###### Art. 57 Maître d'enseignement et de recherche de types 1 et 2 et maître assistant[^13]
+###### Art. 57 Maître d'enseignement et de recherche de types 1 et 2 et maître assistant[^14]
 
 <sup>1</sup> Les candidatures à un poste de maître d'enseignement et de recherche de types 1 ou 2 ou de maître assistant sont examinées par une commission d'au moins trois membres, désignés par le Décanat. Les travaux de la commission sont strictement confidentiels.
 
@@ -431,7 +431,7 @@ arrête
 
 <sup>1</sup> La procédure de désignation des privat-docents fait l'objet d'une directive spécifique de la Direction.
 
-###### Art. 60 Professeur titulaire[^14]
+###### Art. 60 Professeur titulaire[^15]
 
 <sup>1</sup> La procédure d'octroi du titre de professeur titulaire fait l'objet d'une proposition préparée par une commission d'au moins trois membres désignée par le Décanat, qui est soumise par le Décanat au Conseil de faculté et transmise à la Direction.
 
@@ -447,7 +447,7 @@ arrête
 
 <sup>2</sup> L'évaluation porte sur la qualité du dossier scientifique, la qualité de l'enseignement et l'intégration de l'intéressé dans l'institution.
 
-###### Art. 63 Durée de l'engagement des assistants[^15]
+###### Art. 63 Durée de l'engagement des assistants[^16]
 
 <sup>1</sup> Les dispositions de l'article 65, 2ème alinéa, LUL[^1] s'appliquent aux postes d'assistants financés par le budget ordinaire de l'Université, ainsi qu'à ceux financés par des fonds externes mais spécifiquement destinés à la préparation d'une thèse de doctorat.
 
@@ -481,7 +481,7 @@ arrête
 
 ### Section VII Dispositions diverses
 
-###### Art. 68 Suppléances[^16]
+###### Art. 68 Suppléances[^17]
 
 <sup>1</sup> Les fonctions de professeur ordinaire et de professeur associé peuvent être temporairement assurées par un professeur remplaçant.
 
@@ -501,212 +501,307 @@ arrête
 
 <sup>3</sup> Le barème des indemnités est fixé par le Conseil d'Etat.
 
-###### Art. 69a Garantie de l'intégrité scientifique et de bonnes pratiques scientifiques[^17]
+###### Art. 69a Garantie de l'intégrité scientifique et de bonnes pratiques scientifiques[^18]
 
 <sup>1</sup> L'Université prend les mesures nécessaires pour que les membres de la communauté universitaire exerçant une activité de recherche respectent les règles de l'intégrité scientifique et de bonnes pratiques scientifiques.
 
-<sup>2</sup> Les conséquences pour les chercheurs qui contreviennent aux règles de l'intégrité scientifique et de bonnes pratiques scientifiques sont régies par les dispositions de la loi sur le personnel de l'Etat de Vaud[^5].
+<sup>2</sup> Les conséquences pour les chercheurs qui contreviennent aux règles de l'intégrité scientifique et de bonnes pratiques scientifiques sont régies par les dispositions de la loi sur le personnel de l'Etat de Vaud[^6].
 
-# Titre V Etudiants, doctorants et auditeurs[^18]
+# Titre V Etudiants, auditeurs et formation continue[^19]
 
 ## Chapitre I Etudiants
 
 ### Section I Immatriculation
 
-###### Art. 70 Principe[^19]
+###### Art. 70 Principe[^20]
 
-<sup>1</sup> L'immatriculation n'est possible que pour le début de l'année académique, sauf décision contraire de la Direction.
+<sup>1</sup> L'immatriculation en vue d'études en cursus de bachelor (baccalauréat universitaire) ainsi qu'auprès de l'Ecole de français langue étrangère (ci-après : EFLE) n'est possible que pour le début du semestre d'automne, sauf décision contraire de la Direction.
 
-<sup>2</sup> L'étudiant déjà immatriculé dans une Haute école ne peut s'immatriculer à l'Université, sauf dérogation accordée par la Direction.
+<sup>2</sup> ...
 
-###### Art. 71 Equivalence des titres[^20]
+<sup>3</sup> L'immatriculation en vue d'études en cursus de master (maîtrise universitaire) et en doctorat est possible pour le début du semestre d'automne ou du semestre de printemps, si l'organisation du plan d'études le permet.
 
-<sup>1</sup> La Direction détermine l'équivalence des titres mentionnés aux articles 73, 74, 80, 81 et 83 du présent règlement et fixe les éventuelles exigences complémentaires, compte tenu des recommandations émanant des organes de coordination universitaires.
+###### Art. 71 Equivalence des titres[^21]
+
+<sup>1</sup> La Direction détermine l'équivalence des titres mentionnés dans le règlement et fixe les éventuelles exigences complémentaires, compte tenu des recommandations émanant des organes de coordination universitaires.
 
 ###### Art. 72 Délais
 
-<sup>1</sup> Les demandes d'immatriculation doivent être déposées auprès du Service des immatriculations et inscriptions dans les délais arrêtés par la Direction.
+<sup>1</sup> Les demandes d'immatriculation doivent être déposées auprès du Service des immatriculations[^2] et inscriptions dans les délais arrêtés par la Direction.
 
 <sup>2</sup> La Direction veille à ce que les étudiants soient informés suffisamment tôt des délais à observer.
 
-###### Art. 73 Immatriculation en cas d'études antérieures : Principe[^21]
+###### Art. 73 Immatriculation en cas d'études antérieures : Principe[^22]
 
-<sup>1</sup> Les personnes étant au bénéfice d'un bachelor (baccalauréat universitaire) ou d'un titre jugé équivalent peuvent être immatriculées en vue de l'obtention d'un master (maîtrise universitaire) ou d'un second bachelor pour autant qu'elles remplissent les conditions d'inscription dans le cursus considéré.
+<sup>1</sup> ...
 
-###### Art. 74 Conditions particulières à l'immatriculation en cas d'études antérieures[^22]
+###### Art. 74 Conditions particulières à l'immatriculation en cas d'études antérieures[^23]
 
-<sup>1</sup> Sous réserve de l'article 73 du présent règlement, la personne qui a déjà effectué des études dans une autre haute école peut être admise à l'immatriculation en vue de l'obtention d'un bachelor (baccalauréat universitaire) ou dans un cursus proposé par l'Ecole de français langue étrangère pour autant qu'elle ait obtenu, pendant ses six derniers semestres d'études auprès de ladite haute école, au moins soixante crédits ECTS ("European Credit Transfer and Accumulation System") dans un programme donné ou des attestations certifiant de résultats équivalents.
+<sup>1</sup> ...
 
-<sup>2</sup> Demeurent réservées les conditions générales précisées aux articles 70, 71 et 72 du présent règlement.
+<sup>2</sup> ...
 
-<sup>3</sup> L'étudiant qui n'a pas obtenu, pendant ses six derniers semestres d'études auprès d'une haute école, au moins soixante crédits ECTS dans un cursus donné ou des attestations certifiant de résultats équivalents peut néanmoins être immatriculé si un délai d'au moins huit années académiques s'est écoulé depuis l'interruption des études antérieures suite à son exclusion ou son exmatriculation notamment en raison d'un échec définitif.
+<sup>3</sup> ...
 
-###### Art. 75 Refus d'immatriculation[^23]
+###### Art. 75 Refus d'immatriculation[^24]
 
-<sup>1</sup> L'étudiant qui a été exclu d'une haute école pour des motifs disciplinaires ne peut plus s'immatriculer à l'Université.
+<sup>1</sup> L'étudiant qui a été exclu de l‘Université de Lausanne ou d'une autre haute école pour des motifs disciplinaires ne peut plus s'immatriculer à l'Université.
 
-<sup>2</sup> La Direction, après examen des motifs d'exclusion, peut néanmoins déroger à l'alinéa 1 si un délai d'au moins huit années académiques s'est écoulé depuis l'interruption des études antérieures.
+<sup>2</sup> La Direction, après examen des motifs d'exclusion, peut néanmoins déroger à l'alinéa 1 si une durée d'au moins huit années s'est écoulée depuis l'interruption des études antérieures.
+
+<sup>3</sup> La Direction peut refuser l'immatriculation lorsque les agissements d'un candidat permettent de conclure, preuves à l'appui, que son immatriculation pourrait menacer la sécurité des membres de l'Université.
+
+<sup>4</sup> La Direction peut refuser l'immatriculation lorsqu'un candidat tente frauduleusement d'obtenir une admission, notamment en fournissant des données fausses ou incomplètes, ou en remettant des documents faux ou falsifiés.
+
+<sup>5</sup> En cas de refus d'immatriculation au sens des alinéas 3 et 4, le candidat ne peut présenter de nouvelle demande avant une durée d'au moins huit années.
 
 ###### Art. 76 Candidats étrangers aux études de médecine
 
-<sup>1</sup> L'admission des candidats étrangers aux études de médecine fait l'objet d'un règlement spécifique du Conseil d'Etat[^24] .
+<sup>1</sup> L'admission des candidats étrangers aux études de médecine fait l'objet d'un règlement spécifique du Conseil d'Etat[^25] .
 
 ### Section II Inscription
 
 #### Sous-section I Dispositions générales
 
-###### Art. 77 Conditions particulières d'inscription et équivalences au sein des facultés[^25]
+###### Art. 77 Conditions d'inscription et équivalences au sein des facultés[^26]
 
-<sup>1</sup> Sous réserve du droit fédéral, les règlements d'études des facultés déterminent les conditions particulières d'inscription en leur sein, notamment en cas d'échec dans une autre faculté ou haute école. Ils règlent les questions relatives à la reconnaissance et à l'équivalence des études faites dans une autre haute école.
+<sup>1</sup> Les règlements d'études des facultés déterminent les conditions d'inscription en leur sein. Ils règlent les questions relatives à l'équivalence des études faites dans une autre haute école.
 
 <sup>1bis</sup> Les règlements d'études précisent les conditions de la validation des acquis de l'expérience (VAE).
 
 <sup>2</sup> …
 
-<sup>3</sup> Dans le cas où une période d'au moins huit années s'est écoulée depuis l'élimination ou l'interdiction, le candidat bénéficie des mêmes conditions que les autres candidats qui se présentent à l'inscription et qui commencent leurs études universitaires, y compris dans le choix d'une orientation. En revanche, aucune équivalence ne pourra lui être octroyée pour son cursus antérieurement interrompu ou échoué.
+<sup>3</sup> ...
 
 <sup>4</sup> Demeurent réservées les conventions interuniversitaires.
 
-###### Art. 78 Changement de faculté[^26]
+###### Art. 77a Double inscription[^27]
 
-<sup>1</sup> L'étudiant qui désire changer de faculté doit remplir les conditions d'inscription et d'accès aux examens de sa nouvelle faculté.
+<sup>1</sup> Les étudiants sont autorisés à s'inscrire simultanément dans deux formations enseignées à l'Université de Lausanne pour autant qu'ils en remplissent les conditions d'admission.
 
-<sup>2</sup> Le changement de faculté ou de cursus est possible pour autant que l'étudiant réponde aux critères prévus par les articles 74 et 75 appliqués par analogie.
+<sup>2</sup> Ils ne peuvent cependant exiger aucun aménagement du fait de la double inscription.
 
-<sup>3</sup> L'étudiant qui a été exclu d'une faculté de l'Université ou d'une autre haute école et qui est admis à s'inscrire dans une autre faculté ne bénéficie que d'une seule tentative à la première série d'examens, à moins qu'une période d'au moins huit années académiques ne se soit écoulée depuis l'exclusion. Dans ce cas, il bénéficie des mêmes conditions que les candidats qui se présentent à l'inscription et qui commencent leurs études universitaires, y compris dans le choix d'une orientation. En revanche, aucune équivalence ne pourra lui être octroyée pour son cursus antérieurement interrompu ou échoué. Des équivalences en regard de la VAE peuvent être octroyées.
+###### Art. 78 Changement de faculté ou de formation[^28]
 
-###### Art. 78a Refus d'inscription[^27]
+<sup>1</sup> L'étudiant qui désire changer de faculté ou de formation doit remplir les conditions d'immatriculation, ainsi que les conditions d'inscription et d'accès aux examens de sa nouvelle faculté ou formation.
 
-<sup>1</sup> L'étudiant qui a été éliminé d'un cursus de bachelor ou de master au sein de l'Université de Lausanne ne peut plus s'inscrire dans ce même cursus.
+<sup>2</sup> ...
+
+<sup>2bis</sup> Si l'étudiant a déjà été immatriculé au sein de l'Université de Lausanne ou dans une ou plusieurs autres hautes écoles et inscrit successivement dans deux cursus d'études, sans y avoir obtenu un bachelor, respectivement un master ou un titre jugé équivalent, il ne peut être inscrit dans un troisième cursus, à moins que l'inscription dans un seul des cursus ne se soit limitée à un semestre.
+
+<sup>3</sup> ...
+
+<sup>3bis</sup> Dans le cas où une durée d'au moins huit années s'est écoulée depuis la fin d'inscription dans le deuxième cursus, l'étudiant bénéficie des mêmes conditions que les autres candidats qui se présentent à l'inscription et qui commencent leurs études universitaires, y compris dans le choix d'une orientation ou discipline. En revanche, aucune équivalence ne pourra lui être octroyée pour ses cursus antérieurement interrompus ou échoués.
+
+###### Art. 78a Refus d'inscription[^29]
+
+<sup>1</sup> L'étudiant qui a été exclu d'un cursus de bachelor, de master, du doctorat ou de l'EFLE au sein de l'Université de Lausanne ne peut plus s'inscrire dans cette même formation.
 
 <sup>2</sup> L'étudiant qui n'est plus autorisé à poursuivre ses études dans une autre haute école suisse ou étrangère n'est pas autorisé à s'inscrire dans la même orientation ou discipline à l'Université.
 
-###### Art. 79 Délais[^28]
+<sup>3</sup> Dans le cas où une durée d'au moins huit années s'est écoulée depuis l'exclusion, l'étudiant bénéficie des mêmes conditions que les autres candidats qui se présentent à l'inscription et qui commencent leurs études universitaires, y compris dans le choix d'une orientation ou discipline. En revanche, aucune équivalence ne pourra lui être octroyée pour ses cursus antérieurement interrompus ou échoués.
 
-<sup>1</sup> Les délais d'inscription aux cours, aux examens et ceux impartis pour le changement de faculté ou d'université sont fixés par la Direction.
+###### Art. 79 Délais[^30]
+
+<sup>1</sup> La Direction est compétente pour fixer les délais, notamment les délais d'inscription aux enseignements, aux examens et ceux impartis pour le changement de formation ou de faculté.
 
 <sup>2</sup> La Direction veille à ce que les étudiants en soient informés suffisamment tôt.
 
-###### Art. 80 Connaissances linguistiques[^29]
+###### Art. 80 Connaissances linguistiques[^31]
 
-<sup>1</sup> Pour les cursus de bachelor (baccalauréat universitaire) enseignés en français ainsi que les programmes de mise à niveau préalables des masters, la personne dont la langue maternelle n'est pas le français doit, avant la confirmation de son inscription, réussir un examen de français à l'Université de Lausanne, à moins qu'elle n'établisse d'une autre manière qu'elle possède des compétences linguistiques suffisantes dans cette langue. La liste des diplômes permettant d'être dispensé de l'examen de français susmentionné est fixée par la Direction.
+<sup>1</sup> Pour les cursus de bachelor enseignés en français ainsi que les programmes, enseignés en français, de mise à niveau préalable des masters, la personne dont la langue maternelle n'est pas le français doit, avant la confirmation de son inscription, réussir un examen de français à l'Université de Lausanne, à moins qu'elle n'établisse d'une autre manière qu'elle possède des compétences linguistiques suffisantes dans cette langue. La liste des diplômes permettant d'être dispensé de l'examen de français susmentionné est fixée par la Direction.
 
-<sup>2</sup> Les titulaires d'un certificat de maturité suisse, d'un certificat de maturité cantonal reconnu sur le plan suisse (selon l'Ordonnance fédérale du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale[^30] et le Règlement de la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) du 16 janvier 1995 sur la reconnaissance des certificats de maturité gymnasiale)[^31] ou d'un titre suisse jugé équivalent, sont dispensés de l'examen de français.
+<sup>2</sup> Les titulaires d'un certificat de maturité suisse, d'un certificat de maturité cantonal reconnu sur le plan suisse (selon l'Ordonnance fédérale du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale[^32] et le Règlement de la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) du 16 janvier 1995 sur la reconnaissance des certificats de maturité gymnasiale)[^33] ou d'un titre suisse jugé équivalent par la Direction, sont dispensés de l'examen de français.
 
-#### Sous-section II Inscription en vue de l'obtention d'un bachelor (baccalauréat universitaire)[^32]
+<sup>3</sup> Pour une admission à l'EFLE, le niveau de français du candidat est évalué dans le cadre de l'examen d'entrée à l'EFLE. Suivant les résultats de cet examen, le candidat est classé dans le niveau correspondant à ses connaissances. Si elles sont inférieures au niveau du programme le plus élémentaire de l'EFLE, l'admission du candidat est refusée.
 
-###### Art. 81 Inscription sur titre[^33]
+#### Sous-section II Inscription en vue de l'obtention d'un bachelor ou en vue d'une formation à l'EFLE[^34]
 
-<sup>1</sup> Sous réserve des articles 73, 74, 75, 77, alinéa 2 , 78, alinéa 2, 80 et 84 à 88 du présent règlement, sont admises à l'inscription en vue de l'obtention d'un bachelor les personnes qui possèdent un certificat de maturité suisse ou un certificat de maturité cantonal reconnu sur le plan suisse (selon l'Ordonnance fédérale du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale[^30] et le Règlement de la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) du 16 janvier 1995 sur la reconnaissance des certificats de maturité gymnasiale)[^31] ou un titre jugé équivalent ou reconnu sous réserve de compléments.
+###### Art. 81 Admission sur titre[^35]
 
-<sup>2</sup> Sont également admis les titulaires d'un bachelor d'une Haute école spécialisée ou d'une Haute école pédagogique.
+<sup>1</sup> Sous réserve de remplir les autres conditions fixées par le règlement, sont admises à l'inscription en vue de l'obtention d'un bachelor ou en vue d'une formation à l'EFLE les personnes qui possèdent un certificat de maturité suisse ou un certificat de maturité cantonal reconnu sur le plan suisse (selon l'Ordonnance fédérale du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale[^32] et le Règlement de la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) du 16 janvier 1995 sur la reconnaissance des certificats de maturité gymnasiale)[^33] ou un titre jugé équivalent par la Direction ou reconnu par la Direction sous réserve de compléments.
 
-###### Art. 82 Examen préalable d'admission[^34]
+<sup>2</sup> Sont également admis les titulaires d'un titre de bachelor, master ou doctorat, reconnu par la Direction.
 
-<sup>1</sup> Sous réserve des articles 73, 74, 75, 77, alinéa 2 , 78, alinéa 2, et 84 à 88 du présent règlement, les personnes âgées de 20 ans révolus au début des études, ayant réussi l'examen préalable d'admission organisé par une faculté, sont admises à l'inscription en vue d'un bachelor de cette faculté.
+<sup>2bis</sup> Les candidats dont la langue de référence, respectivement de culture est le français, ne peuvent en principe s'inscrire dans les formations de l'EFLE, même s'ils sont admissibles à l'Université. La Direction peut cependant ouvrir l'accès à certaines formations à ces candidats.
 
-#### Sous-section III Inscription en vue de l'obtention d'un master (maîtrise universitaire)[^35]
+###### Art. 82 Admission suite à la réussite de l'examen préalable d'admission a) Principe[^36]
 
-###### Art. 83 Conditions générales[^36]
+<sup>1</sup> ...
 
-<sup>1</sup> Sont admises à l'inscription en vue de l'obtention d'un master (maîtrise universitaire) les personnes qui possèdent un bachelor (baccalauréat universitaire) délivré par une université suisse ou un autre titre universitaire jugé équivalent par la Direction, dans un domaine identique ou apparenté à celui du master choisi.
+<sup>1bis</sup> Sous réserve que les autres conditions fixées par le règlement soient remplies, la réussite de l'examen préalable d'admission organisé par une faculté permet l'inscription en vue d'un bachelor au sein de cette faculté.
 
-<sup>2</sup> Les personnes qui possèdent un bachelor HES dans un domaine apparenté sont admises à condition de rattraper les bases théoriques manquantes pendant le cursus menant à l'obtention du master.
+<sup>2</sup> L'inscription à l'examen préalable d'admission est réservée aux candidats qui ne sont pas admissibles sur titre. Les modalités de l'examen préalable sont fixées par la Direction.
 
-<sup>3</sup> Lorsque le bachelor et le master relèvent de domaines différents, les candidats au master sont admis à condition de rattraper les bases théoriques manquantes, pour autant que le nombre de crédits manquants ne soit pas supérieur à ce que prévoient les règles internes de l'Université avant l'entrée dans le cursus menant à l'obtention du master.
+<sup>3</sup> Ne peuvent s'inscrire à l'examen préalable d'admission les candidats qui ont précédemment subi un échec définitif à l'examen préalable d'admission de la faculté choisie, à moins qu'une durée d'au moins huit années ne se soit écoulée depuis ledit échec définitif.
 
-<sup>4</sup> Les règlements ou les plans d'études des facultés spécifient les bases théoriques indispensables.
+<sup>4</sup> Est réservé l'examen préalable d'admission spécifique aux formations de l'EFLE.
 
-### Section III Admission sur dossier en vue de l'obtention d'un bachelor (baccalauréat universitaire)[^37]
+###### Art. 82a b) Conditions[^37]
 
-###### Art. 84 Principe[^38]
+<sup>1</sup> L'inscription à l'examen préalable est réservée aux personnes ayant 20 ans révolus au début des études.
 
-<sup>1</sup> Sous réserve des articles 73, 74, 77 et 78 du présent règlement, toute personne non titulaire d'un certificat de maturité, âgée d'au moins vingt-cinq ans au moment du début prévu des études, peut être immatriculée pour des études à l'Université si elle remplit les conditions énumérées à l'article 85 du présent règlement.
+<sup>2</sup> Peuvent s'inscrire à l'examen préalable d'admission :
 
-<sup>2</sup> Sont exclus les candidats qui ont précédemment subi un échec définitif à l'examen préalable d'admission organisé, le cas échéant, par la faculté choisie, à moins qu'un délai d'au moins huit années académiques ne se soit écoulé depuis ledit échec définitif.
+- a. les candidats de nationalité suisse et les ressortissants de la Principauté du Liechtenstein ;
+- b. les étrangers établis en Suisse (avec permis C) et les étrangers domiciliés en Suisse au bénéfice d'un permis de travail suisse (y compris, dans le cadre d'un regroupement familial, les personnes au bénéfice d'un permis de séjour sans permis de travail). Le candidat doit être titulaire de son permis au plus tard au délai fixé pour l'inscription à l'examen ;
+- c. les candidats titulaires d'un permis B réfugiés et les étrangers admis à titre provisoire (permis F).
 
-###### Art. 85 Conditions administratives[^39]
+<sup>3</sup> La Direction peut en outre limiter l'inscription à l'examen préalable aux candidats qui disposent :
 
-<sup>1</sup> Peuvent déposer un dossier de candidature : les candidats de nationalité suisse, les ressortissants du Liechtenstein, les étrangers établis en Suisse (avec permis C), les autres étrangers domiciliés en Suisse au bénéfice d'un permis de travail suisse depuis trois ans au moins ainsi que les réfugiés politiques, pour autant qu'ils remplissent en outre les conditions suivantes :
+- a. d'un diplôme du secondaire supérieur ne permettant pas l'admission sur titre ou
+- b. d'un certificat fédéral de capacité ou d'une autre formation professionnelle d'une durée de trois ans au moins.
+
+###### Art. 82b Admission sur dossier a) Principe[^38]
+
+<sup>1</sup> Toute personne non admissible sur titre peut être admise sur dossier à l'inscription en vue de l'obtention d'un bachelor, sous réserve que les autres conditions fixées par le règlement soient remplies.
+
+<sup>2</sup> Sont exclus les candidats qui ont précédemment subi un échec définitif à l'examen préalable d'admission organisé par la faculté choisie, à moins qu'une durée d'au moins huit années ne se soit écoulée depuis ledit échec définitif.
+
+<sup>3</sup> La procédure est réglée par la Direction.
+
+###### Art. 82c b) Conditions[^39]
+
+<sup>1</sup> L'admission sur dossier est réservée aux personnes ayant 25 ans révolus au début des études.
+
+<sup>2</sup> Peuvent déposer un dossier de candidature :
+
+- a. les candidats de nationalité suisse et les ressortissants de la Principauté du Liechtenstein ;
+- b. les étrangers établis en Suisse (avec permis C) et les étrangers domiciliés en Suisse au bénéfice d'un permis de travail suisse depuis trois ans au moment du dépôt du dossier;
+- c. les candidats titulaires d'un permis B réfugiés et les étrangers admis à titre provisoire (permis F).
+
+<sup>3</sup> Les candidats doivent remplir les conditions suivantes :
 
 - a. disposer d'une formation professionnelle ou du secondaire supérieur certifiée ;
 - b. disposer d'une pratique professionnelle à plein temps subséquente équivalant à une durée de trois ans ;
 - c. constituer et déposer un dossier ;
-- d. franchir avec succès les différentes étapes de la procédure d'admission prévue à l'art. 87 ;
-- e. remplir les formalités administratives d'immatriculation.
+- d. franchir avec succès les différentes étapes de la procédure d'admission prévue par la Direction ;
+- e. remplir les formalités administratives d'immatriculation et d'inscription.
 
-<sup>2</sup> Les dossiers de candidats remplissant ces conditions administratives sont transmis à la faculté concernée par la Direction.
+<sup>4</sup> Les dossiers de candidats remplissant ces conditions administratives sont transmis à la faculté concernée par la Direction.
 
-###### Art. 86 Commission d'admission[^40]
+#### Sous-section III Inscription en vue de l'obtention d'un master[^40]
 
-<sup>1</sup> Chaque faculté désigne en son sein une commission d'admission (ci-après : commission) chargée d'examiner les dossiers déposés.
+###### Art. 83 Conditions[^41]
 
-<sup>2</sup> La commission est composée de deux professeurs, d'un représentant du Décanat concerné et d'un représentant du Service orientation et carrières.
+<sup>1</sup> Sont admises à l'inscription en vue de l'obtention d'un master les personnes qui possèdent un bachelor délivré par une université suisse ou un autre titre universitaire jugé équivalent par la Direction, dans un domaine identique ou apparenté à celui du master choisi.
 
-<sup>3</sup> La présidence est assurée par un professeur.
+<sup>2</sup> Les personnes qui possèdent un bachelor délivré par une haute école spécialisée ou pédagogique suisse, ou un autre titre jugé équivalent par la Direction dans un domaine apparenté, sont admises à condition de rattraper les bases théoriques manquantes pendant le cursus menant à l'obtention du master.
 
-###### Art. 87 Procédure[^41]
+<sup>3</sup> Lorsque le bachelor et le master relèvent de domaines différents, les candidats au master sont admis à condition de rattraper les bases théoriques manquantes, pour autant que le nombre de crédits manquants ne soit pas supérieur à ce que prévoient les règlements d'études avant l'entrée dans le cursus menant à l'obtention du master.
 
-<sup>1</sup> Les candidats déposent, dans le délai fixé par la Direction, un dossier complet auprès de cette dernière, qui procède à un examen des conditions administratives.
+<sup>4</sup> Les règlements ou les plans d'études des facultés spécifient les bases théoriques indispensables.
 
-<sup>2</sup> Après analyse et évaluation des dossiers, la commission procède à la sélection des candidats qui seront convoqués à un entretien. Le préavis motivé d'acceptation ou de refus des candidatures est rendu au Décanat sur la base d'un procès-verbal.
+#### Sous-section IV Inscription en vue de l'obtention d'un doctorat[^42]
 
-<sup>3</sup> L'entretien avec les candidats est conduit par la commission. Il a pour but de vérifier leurs motivations, les connaissances acquises (savoirs), les expériences professionnelles correspondant au projet d'études, ainsi que la justesse de leur choix.
+###### Art. 83a Conditions d'admission[^43]
 
-<sup>4</sup> A l'issue de cet entretien, la commission transmet au Décanat son préavis motivé d'acceptation ou de refus d'admission. En cas d'acceptation, la commission d'admission peut proposer de subordonner l'admission à la réussite d'un examen d'admission ad hoc, comportant tout ou partie de l'examen d'admission à la faculté. Chaque épreuve imposée doit être réussie indépendamment des autres.
+<sup>1</sup> Sont admises à l'inscription en vue de l'obtention d'un doctorat les personnes qui possèdent un master délivré par une université suisse ou un grade jugé équivalent par la Direction. Des dérogations sont possibles par décision de la Direction.
 
-###### Art. 88 Décision[^42]
+<sup>2</sup> Les conditions supplémentaires à remplir sont fixées par la Direction ainsi que dans les règlements de faculté.
 
-<sup>1</sup> Sur la base du préavis de la commission, le Décanat adresse une décision motivée d'acceptation ou de refus au candidat avec, cas échéant, indication des conditions supplémentaires qui lui sont imposées, ainsi que des voie et délai de recours.
+###### Art. 83b Candidat au doctorat[^44]
 
-<sup>2</sup> En cas d'acceptation, le Décanat précise la durée de validité de la décision.
+<sup>1</sup> Le candidat qui prépare une thèse de doctorat reste immatriculé et inscrit dès le début de son travail de thèse et ce jusqu'à l'obtention du grade. A ce titre, il continue d'être astreint au paiement des taxes universitaires.
 
-<sup>3</sup> Copie de la décision et du procès-verbal est adressée à la Direction pour suite à donner au dossier.
+<sup>2</sup> Les conditions d'inscription aux examens de doctorat et d'obtention du grade sont fixées par les règlements d'études des facultés.
+
+### Section III Admission sur dossier en vue de l'obtention d'un bachelor[^45]
+
+###### Art. 84 Principe[^46]
+
+<sup>1</sup> ...
+
+<sup>2</sup> ...
+
+###### Art. 85 Conditions administratives[^47]
+
+<sup>1</sup> ...
+
+- a. ...
+- b. ...
+- c. ...
+- d. ...
+- e. ...
+
+<sup>2</sup> ...
+
+###### Art. 86 Commission d'admission[^48]
+
+<sup>1</sup> ...
+
+<sup>2</sup> ...
+
+<sup>3</sup> ...
+
+###### Art. 87 Procédure[^49]
+
+<sup>1</sup> ...
+
+<sup>2</sup> ...
+
+<sup>3</sup> ...
+
+<sup>4</sup> ...
+
+###### Art. 88 Décision[^50]
+
+<sup>1</sup> ...
+
+<sup>2</sup> ...
+
+<sup>3</sup> ...
 
 ### Section IV Exclusion, renvoi, exmatriculation
 
-###### Art. 89 Exclusion de la faculté[^43]
+###### Art. 89 Exclusion d'une formation[^51]
 
-<sup>1</sup> Est exclu de la faculté :
+<sup>1</sup> ...
 
-- a. l'étudiant qui a subi un échec définitif selon les modalités du règlement de la faculté concernée sous réserve des articles 74, alinéa 3 et 75 du présent règlement ;
-- b. l'étudiant qui ne se présente pas aux examens ou qui ne termine pas ses études dans les délais fixés par le règlement de la faculté concernée. L'exclusion ne peut être prononcée que si l'étudiant en a été préalablement averti par la faculté concernée.
+- a. ...
+- b. ...
 
-###### Art. 90 Renvoi[^44]
+<sup>1bis</sup> Est exclu d'un cursus de bachelor, de master, du doctorat ou de l'EFLE, l'étudiant en situation d'échec définitif selon les modalités du règlement de la faculté concernée, notamment en cas d'absences répétées non justifiées aux examens ou de dépassement de la durée maximale des études.
 
-<sup>1</sup> Sur préavis de la faculté concernée, la Direction prononce le renvoi, valant exmatriculation, de l'étudiant qui, après avoir été averti par écrit, ne se présente pas aux examens, s'en retire à plusieurs reprises ou y subit des échecs répétés. Sauf circonstance nouvelle, le renvoi exclut toute nouvelle immatriculation à l'Université, sous réserve des articles 74, 75, 77 et 78 du présent règlement.
+<sup>1ter</sup> Dans les deux derniers cas mentionnés à l'alinéa précédent, l'exclusion ne peut être prononcée que si l'étudiant en a été préalablement averti par la faculté concernée.
 
-###### Art. 91 Exmatriculation[^45]
+###### Art. 90 Renvoi[^52]
+
+<sup>1</sup> Sur préavis de la faculté concernée, la Direction prononce le renvoi, valant exmatriculation, de l'étudiant qui, après avoir été averti par écrit, ne se présente pas aux examens, s'en retire à plusieurs reprises ou y subit des échecs répétés.
+
+<sup>2</sup> Sauf circonstance nouvelle, le renvoi exclut toute nouvelle immatriculation à l'Université.
+
+###### Art. 91 Exmatriculation[^53]
 
 <sup>1</sup> La Direction exmatricule d'office :
 
 - a. l'étudiant qui quitte l'Université ;
 - b. l'étudiant qui n'est pas ou plus inscrit au sein d'une faculté ;
 - c. l'étudiant qui ne s'acquitte pas de ses taxes universitaires ;
-- d. l'étudiant qui est exclu pour motif disciplinaire.
+- d. l'étudiant qui est suspendu ou exclu pour motif disciplinaire.
 
-### Section V Dispositions diverses[^46]
+### Section V Autres dispositions[^54]
 
-###### Art. 92 Congés[^47]
+###### Art. 92 Congé a) Définition[^55]
 
-<sup>1</sup> Le congé est une période d'un ou deux semestres pendant laquelle l'étudiant ne suit aucun enseignement à l'Université de Lausanne.
+<sup>1</sup> Le congé est une période d'un ou deux semestres pendant laquelle l'étudiant inscrit en cursus de bachelor, master ou auprès de l'EFLE ne suit aucun enseignement à l'Université de Lausanne.
 
-###### Art. 93 Formes de congé[^48]
+###### Art. 93 b) Formes[^56]
 
 <sup>1</sup> Le congé peut être complet ou restreint. Le Décanat de la faculté auprès de laquelle l'étudiant est inscrit décide de la forme du congé.
 
-###### Art. 94 Motifs de congé[^49]
+###### Art. 94 c) Motifs[^57]
 
 <sup>1</sup> Le congé peut être accordé pour les motifs suivants :
 
-- a. fréquentation de cours dans une autre Haute école suisse ou étrangère, en dehors d'un programme de mobilité ;
+- a. fréquentation d'enseignements dans une autre haute école suisse ou étrangère, en dehors d'un programme de mobilité ;
 - b. accomplissement d'un stage pratique ;
 - c. préparation d'un examen ;
 - d. engagement particulier au service de la communauté universitaire ;
 - e. accomplissement d'un service militaire ou civil ;
 - f. grossesse, maternité ou raison médicale dûment attestée.
 
-###### Art. 95 Octroi et renouvellement du congé[^50]
+###### Art. 95 d) Octroi et renouvellement[^58]
 
 <sup>1</sup> L'étudiant dépose une demande écrite auprès du Décanat de sa faculté d'inscription dans les délais arrêtés par la Direction.
 
@@ -714,11 +809,11 @@ arrête
 
 <sup>3</sup> Le congé est renouvelable aux conditions fixées par la Direction.
 
-###### Art. 96 Statut de l'étudiant en congé[^51]
+###### Art. 96 e) Statut de l'étudiant[^59]
 
 <sup>1</sup> L'étudiant en congé reste immatriculé et inscrit. Il est astreint au paiement d'une taxe d'inscription aux cours réduite et de la taxe semestrielle.
 
-###### Art. 97 Acquisition de crédits ECTS, comptabilisation des semestres dans la durée des études[^52]
+###### Art. 97 f) Acquisition de crédits ECTS, comptabilisation des semestres dans la durée des études[^60]
 
 <sup>1</sup> L'étudiant au bénéfice d'un congé complet ne peut acquérir aucun crédit ECTS. Le ou les semestres de congé ne sont pas comptabilisés dans la durée des études.
 
@@ -734,31 +829,49 @@ arrête
 
 <sup>1</sup> Les bourses et prêts aux étudiants sont régis par des dispositions légales et réglementaires spéciales.
 
-###### Art. 100 Modalités d'obtention des grades[^53]
+###### Art. 99a Définitions[^61]
 
-<sup>1</sup> Les grades universitaires sont conférés sur la base d'examens et de validations de travaux dont l'organisation et les modalités sont définies par les règlements des facultés.
+<sup>1</sup> Le cursus désigne un programme d'études ou un ensemble de programmes d'études débouchant sur l'acquisition d'un bachelor ou d'un master.
 
-###### Art. 101 Condition d'obtention des grades[^54]
+<sup>2</sup> La formation est un terme générique recouvrant les différents types de l'offre d'enseignement de l'Université, notamment le bachelor, master, doctorat, diplôme, attestation d'acquisition de crédits d'études dans une discipline.
 
-<sup>1</sup> Les grades universitaires ne peuvent être obtenus que par des étudiants régulièrement immatriculés à l'Université et inscrits dans une faculté.
+###### Art. 100 Grades[^62]
+
+<sup>1</sup> 1 Les grades délivrés par l'Université sont :
+
+- a. le bachelor ;
+- b. le master ;
+- c. le doctorat.
+
+<sup>2</sup> Ils sont conférés sur la base d'examens et de validations de travaux dont l'organisation et les modalités sont définies par les règlements des facultés.
+
+###### Art. 100a Modalités d'obtention d'attestations et de diplômes[^63]
+
+<sup>1</sup> Les facultés délivrent des attestations sur la base d'examens et de validations de travaux dont l'organisation et les modalités sont définies par les règlements des facultés.
+
+<sup>2</sup> Sur proposition de la Faculté des lettres, l'Université décerne les diplômes de l'EFLE.
+
+###### Art. 101 Condition d'obtention des grades, attestations et diplômes[^64]
+
+<sup>1</sup> Les grades universitaires, attestations et diplômes ne peuvent être obtenus que par des étudiants régulièrement immatriculés à l'Université, inscrits dans une faculté et dans le programme d'études idoine.
 
 ## Chapitre II Doctorants
 
-###### Art. 102 Conditions d'admission[^55]
+###### Art. 102 Conditions d'admission[^65]
 
-<sup>1</sup> Sont admises à l'inscription en vue de l'obtention d'un doctorat les personnes qui possèdent un master délivré par une université suisse ou un grade jugé équivalent par la Direction. Des dérogations sont possibles par décision de la Direction. Les conditions supplémentaires à remplir sont fixées par la Direction ainsi que dans les règlements de faculté.
+<sup>1</sup> ...
 
-###### Art. 103 Candidat au doctorat[^56]
+###### Art. 103 Candidat au doctorat[^66]
 
-<sup>1</sup> Le candidat qui prépare une thèse de doctorat reste immatriculé et inscrit dès le début de son travail de thèse et ce jusqu'à l'obtention du grade. A ce titre, il continue d'être astreint au paiement des taxes universitaires.
+<sup>1</sup> ...
 
-<sup>2</sup> Les conditions d'inscription aux examens de doctorat et d'obtention du grade sont fixées par les règlements d'études des facultés.
+<sup>2</sup> ...
 
 ## Chapitre III Auditeurs
 
-###### Art. 104 Auditeurs[^57]
+###### Art. 104 Auditeurs[^67]
 
-<sup>1</sup> L'auditeur est tenu de s'inscrire aux cours qu'il se propose de suivre et de s'acquitter des taxes universitaires.
+<sup>1</sup> L'auditeur est tenu de s'inscrire aux enseignements qu'il se propose de suivre et de s'acquitter des taxes d'inscription forfaitaires semestrielles.
 
 <sup>2</sup> L'auditeur peut être autorisé par la faculté concernée à se présenter aux évaluations organisées pour les étudiants ; il peut recevoir une attestation ad hoc mais ne peut prétendre à un grade universitaire, ni obtenir des crédits ECTS, ni faire valoir ultérieurement des évaluations réussies.
 
@@ -766,25 +879,55 @@ arrête
 
 <sup>4</sup> Sur proposition du doyen de la faculté concernée, la Direction peut restreindre le nombre des auditeurs lorsque les conditions de l'enseignement l'exigent.
 
+## Chapitre IV Formation continue[^68]
+
+###### Art. 104a Titres de formation continue[^69]
+
+<sup>1</sup> La formation continue certifiante est structurée de la manière suivante :
+
+- a. Certificate of Advanced Studies (CAS);
+- b. Diploma of Advanced Studies (DAS);
+- c. Master of Advanced Studies (MAS).
+
+<sup>2</sup> L'Université peut également offrir des formations continues non certifiantes.
+
+###### Art. 104b Modalités d'obtention des titres de formation continue[^70]
+
+<sup>1</sup> Les titres mentionnés à l'article 104a alinéa 1 sont délivrés sur la base d'examens et de validations de travaux dont l'organisation et les modalités sont définies dans les règlements d'études des CAS, DAS et MAS.
+
+<sup>2</sup> Les titres de CAS et de DAS sont décernés par les facultés concernées.
+
+<sup>3</sup> Le titre de MAS est décerné par l'Université.
+
 # Titre VI Discipline
 
-###### Art. 105 Ouverture de l'enquête[^58]
+###### Art. 105 Ouverture de l'enquête[^71]
 
-<sup>1</sup> Toute réclamation ou plainte contre un étudiant est adressée au doyen qui la transmet à la Direction, laquelle saisit les autorités compétentes.
+<sup>1</sup> Toute dénonciation en matière de fraude, de tentative de fraude ou de plagiat formulée contre un étudiant ou un auditeur est adressée au doyen de la faculté concernée, qui la transmet à la Direction, laquelle saisit le Conseil de discipline.
+
+<sup>1bis</sup> Toutes les autres dénonciations formulées contre un étudiant ou un auditeur sont adressées à la Direction, qui peut saisir le Conseil de discipline.
+
+<sup>1ter</sup> La Direction peut également saisir le Conseil de discipline lorsqu'elle a connaissance, sans qu'une dénonciation n'ait été formulée, d'agissements passibles de sanctions disciplinaires de la part d'un étudiant ou d'un auditeur.
 
 <sup>2</sup> La décision d'ouvrir une enquête disciplinaire est prise, d'office ou sur dénonciation, par le président du Conseil de discipline. L'étudiant en est informé.
 
 <sup>3</sup> Le président peut refuser de donner suite à toute plainte ou dénonciation manifestement mal fondée.
 
-###### Art. 106 Instruction[^59]
+###### Art. 106 Instruction[^72]
 
-<sup>1</sup> L'autorité disciplinaire instruit l'enquête elle-même ou en charge un enquêteur.
+<sup>1</sup> Le Conseil de discipline instruit l'enquête lui-même ou en charge un enquêteur.
 
 ###### Art. 107 Audition
 
 <sup>1</sup> L'étudiant est entendu sur les faits qui lui sont imputés. La possibilité lui est donnée d'expliquer son comportement et les mobiles auxquels il a obéi.
 
 <sup>2</sup> L'intéressé peut se faire assister d'un mandataire.
+
+###### Art. 107a Mesures provisionnelles[^73]
+
+<sup>1</sup> Lorsque la bonne marche de l'Université l'exige, le Président du Conseil de discipline peut, après avoir entendu l'étudiant ou l'auditeur, prononcer des mesures provisionnelles pouvant aller jusqu'à la suspension provisoire des études, pour la durée de la procédure disciplinaire.
+
+<sup>2</sup> En cas de péril en la demeure, des mesures provisionnelles urgentes peuvent être ordonnées sans audition préalable de l'étudiant ou de l'auditeur.
 
 ###### Art. 108 Consultation du dossier
 
@@ -808,11 +951,11 @@ arrête
 
 <sup>2</sup> Le président de la commission est choisi en dehors de l'Université. Il doit avoir des connaissances juridiques étendues. Les autres membres doivent être compétents dans le domaine d'activité de la commission.
 
-###### Art. 111 Secrétariat[^60]
+###### Art. 111 Secrétariat[^74]
 
 <sup>1</sup> Le secrétariat de la commission est assuré par le président. Les frais y afférents sont pris en charge par l'Université.
 
-###### Art. 112 Statut des membres[^61]
+###### Art. 112 Statut des membres[^75]
 
 <sup>1</sup> Le président, le vice-président et les autres membres de la commission exercent leur fonction à titre accessoire. Ils sont indemnisés par l'Université.
 
@@ -832,69 +975,82 @@ arrête
 
 ###### Art. 115 Mise en vigueur
 
-<sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2014.
+<sup>1</sup> Le Département de la formation, de la jeunesse et de la culture[^2] est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2014.
 
 [^1]: Loi du 06.07.2004 sur l'Université de Lausanne (BLV 414.11)
-[^2]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 2; entrée en vigueur au 01.05.2016)
-[^3]: Historique: Modif. 1 du 11.05.2016 (Modification Art. 6; entrée en vigueur au 01.05.2016)
-[^4]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 2; entrée en vigueur au 01.05.2016)
-[^5]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^6]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1 a; entrée en vigueur au 01.05.2016)
-[^7]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 2; entrée en vigueur au 01.05.2016) / Modif. 2 du 10.04.2019 (Modification Al. 2; entrée en vigueur au 01.05.2019)
-[^8]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 2; entrée en vigueur au 01.05.2016)
+[^4]: Historique: Modif. 1 du 11.05.2016 (Modification Art. 6; entrée en vigueur au 01.05.2016)
+[^5]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 2; entrée en vigueur au 01.05.2016)
+[^6]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^7]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1 a; entrée en vigueur au 01.05.2016)
+[^8]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 2; entrée en vigueur au 01.05.2016) / Modif. 2 du 10.04.2019 (Modification Al. 2; entrée en vigueur au 01.05.2019)
 [^9]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016)
-[^10]: Historique: Modif. 2 du 10.04.2019 (Modification tArt; entrée en vigueur au 01.05.2019; Modification Al. 1-3; entrée en vigueur au 01.05.2019)
-[^11]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016)
+[^10]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016)
+[^11]: Historique: Modif. 2 du 10.04.2019 (Modification tArt; entrée en vigueur au 01.05.2019; Modification Al. 1-3; entrée en vigueur au 01.05.2019)
 [^12]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016)
-[^13]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 2; entrée en vigueur au 01.05.2016)
-[^14]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016)
-[^15]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 2; entrée en vigueur au 01.05.2016)
-[^16]: Historique: Modif. 1 du 11.05.2016 (Abrogation Al. 5; entrée en vigueur au 01.05.2016)
-[^17]: Historique: Modif. 1 du 11.05.2016 (Introduction Art. 69a; entrée en vigueur au 01.05.2016)
-[^18]: Historique: Modif. 3 du 04.11.2020 (Modification ; entrée en vigueur au 01.01.2021)
-[^19]: Historique: Modif. 3 du 04.11.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Abrogation Al. 2; entrée en vigueur au 01.01.2021; Introduction Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^20]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^21]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^22]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1,3; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Abrogation Al. 1-3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^23]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Modification Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^24]: Règlement du 26.06.2013 sur l'admission des candidats étrangers aux études de médecine é l'Université de Lausanne (BLV 414.11.4)
-[^25]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1,3; entrée en vigueur au 01.05.2016; Introduction Al. 1bis; entrée en vigueur au 01.05.2016; Abrogation Al. 2; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Abrogation Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021) / Modif. 4 du 30.04.2025 (Modification Al. 1; entrée en vigueur au 01.05.2025; Introduction Art. 104, Al. 2bis; entrée en vigueur au 01.05.2025; Introduction Art. 104a, Al. 1, d; entrée en vigueur au 01.05.2025)
-[^26]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 3; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Abrogation Al. 2; entrée en vigueur au 01.01.2021; Introduction Al. 2bis; entrée en vigueur au 01.01.2021; Abrogation Al. 3; entrée en vigueur au 01.01.2021; Introduction Al. 3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^27]: Historique: Modif. 1 du 11.05.2016 (Introduction Art. 78a; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^28]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^29]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Modification Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^30]: Ordonnance du 15.02.1995 sur la reconnaissance des certificats de maturité gymnasiale (RS 413.11)
-[^31]: Règlement du 16.01.1995 sur la reconnaissance des certificats de maturité gymnasiale (FAO 1995, p.3829)
-[^32]: Historique: Modif. 3 du 04.11.2020 (Modification ; entrée en vigueur au 01.01.2021)
-[^33]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^34]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^35]: Historique: Modif. 3 du 04.11.2020 (Modification ; entrée en vigueur au 01.01.2021)
-[^36]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 3; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-3; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^37]: Historique: Modif. 3 du 04.11.2020 (Modification ; entrée en vigueur au 01.01.2021)
-[^38]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Abrogation Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^39]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1 d; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Abrogation Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^40]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 2; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Abrogation Al. 1-3; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^41]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Abrogation Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^42]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Abrogation Al. 1-3; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^43]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^44]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^45]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Modification Al. 1, d; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^46]: Historique: Modif. 3 du 04.11.2020 (Modification ; entrée en vigueur au 01.01.2021)
-[^47]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^48]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^49]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1, a; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^50]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^51]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^52]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^53]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^54]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^55]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^56]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Abrogation Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^57]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021) / Modif. 4 du 30.04.2025 (Modification Al. 2; entrée en vigueur au 01.05.2025; Introduction Al. 2bis; entrée en vigueur au 01.05.2025; Introduction Art. 104a, Al. 1, d; entrée en vigueur au 01.05.2025)
-[^58]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^59]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 70, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 75, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 77a; entrée en vigueur au 01.01.2021; Introduction Art. 78, Al. 2bis,3bis; entrée en vigueur au 01.01.2021; Introduction Art. 78a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 80, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 81, Al. 2bis; entrée en vigueur au 01.01.2021; Introduction Art. 82, Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021; Introduction Art. 82b; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021; Introduction Art. 89, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Introduction Art. 90, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 99a; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 100, Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 100a; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021; Introduction Art. 105, Al. 1bis,1ter; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
-[^60]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016)
-[^61]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016)
-[^62]: Voir l'ensemble de la section 172.300
-[^63]: Voir l'organigramme de l'Etat de Vaud
-[^64]: Loi du 06.07.2004 sur l'Université de Lausanne ( BLV 414.11)
+[^13]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016)
+[^14]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 2; entrée en vigueur au 01.05.2016)
+[^15]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016)
+[^16]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 2; entrée en vigueur au 01.05.2016)
+[^17]: Historique: Modif. 1 du 11.05.2016 (Abrogation Al. 5; entrée en vigueur au 01.05.2016)
+[^18]: Historique: Modif. 1 du 11.05.2016 (Introduction Art. 69a; entrée en vigueur au 01.05.2016)
+[^19]: Historique: Modif. 3 du 04.11.2020 (Modification ; entrée en vigueur au 01.01.2021)
+[^20]: Historique: Modif. 3 du 04.11.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Abrogation Al. 2; entrée en vigueur au 01.01.2021; Introduction Al. 3; entrée en vigueur au 01.01.2021)
+[^21]: Historique: Modif. 3 du 04.11.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^22]: Historique: Modif. 3 du 04.11.2020 (Abrogation Al. 1; entrée en vigueur au 01.01.2021)
+[^23]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1,3; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Abrogation Al. 1-3; entrée en vigueur au 01.01.2021)
+[^24]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Modification Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Al. 3-5; entrée en vigueur au 01.01.2021)
+[^25]: Règlement du 26.06.2013 sur l'admission des candidats étrangers aux études de médecine é l'Université de Lausanne (BLV 414.11.4)
+[^26]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1,3; entrée en vigueur au 01.05.2016; Introduction Al. 1bis; entrée en vigueur au 01.05.2016; Abrogation Al. 2; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Abrogation Al. 3; entrée en vigueur au 01.01.2021) / Modif. 4 du 30.04.2025 (Modification Al. 1; entrée en vigueur au 01.05.2025; Introduction Art. 104, Al. 2bis; entrée en vigueur au 01.05.2025; Introduction Art. 104a, Al. 1, d; entrée en vigueur au 01.05.2025)
+[^27]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 77a; entrée en vigueur au 01.01.2021)
+[^28]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 3; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Abrogation Al. 2; entrée en vigueur au 01.01.2021; Introduction Al. 2bis; entrée en vigueur au 01.01.2021; Abrogation Al. 3; entrée en vigueur au 01.01.2021; Introduction Al. 3bis; entrée en vigueur au 01.01.2021)
+[^29]: Historique: Modif. 1 du 11.05.2016 (Introduction Art. 78a; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 3; entrée en vigueur au 01.01.2021)
+[^30]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^31]: Historique: Modif. 3 du 04.11.2020 (Modification Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Al. 3; entrée en vigueur au 01.01.2021)
+[^32]: Ordonnance du 15.02.1995 sur la reconnaissance des certificats de maturité gymnasiale (RS 413.11)
+[^33]: Règlement du 16.01.1995 sur la reconnaissance des certificats de maturité gymnasiale (FAO 1995, p.3829)
+[^34]: Historique: Modif. 3 du 04.11.2020 (Modification ; entrée en vigueur au 01.01.2021)
+[^35]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Al. 2bis; entrée en vigueur au 01.01.2021)
+[^36]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1bis,2,3,4; entrée en vigueur au 01.01.2021)
+[^37]: Historique: Modif. 3 du 04.11.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-3; entrée en vigueur au 01.01.2021; Introduction Art. 82a; entrée en vigueur au 01.01.2021)
+[^38]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 82b; entrée en vigueur au 01.01.2021)
+[^39]: Historique: Modif. 3 du 04.11.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 82c; entrée en vigueur au 01.01.2021)
+[^40]: Historique: Modif. 3 du 04.11.2020 (Modification ; entrée en vigueur au 01.01.2021)
+[^41]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 3; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-3; entrée en vigueur au 01.01.2021)
+[^42]: Historique: Modif. 3 du 04.11.2020 (Introduction ; entrée en vigueur au 01.01.2021)
+[^43]: Historique: Modif. 3 du 04.11.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 83a; entrée en vigueur au 01.01.2021)
+[^44]: Historique: Modif. 3 du 04.11.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 83b; entrée en vigueur au 01.01.2021)
+[^45]: Historique: Modif. 3 du 04.11.2020 (Modification ; entrée en vigueur au 01.01.2021)
+[^46]: Historique: Modif. 3 du 04.11.2020 (Abrogation Al. 1-2; entrée en vigueur au 01.01.2021)
+[^47]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1 d; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Abrogation Al. 1-2; entrée en vigueur au 01.01.2021)
+[^48]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 2; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Abrogation Al. 1-3; entrée en vigueur au 01.01.2021)
+[^49]: Historique: Modif. 3 du 04.11.2020 (Abrogation Al. 1-4; entrée en vigueur au 01.01.2021)
+[^50]: Historique: Modif. 3 du 04.11.2020 (Abrogation Al. 1-3; entrée en vigueur au 01.01.2021)
+[^51]: Historique: Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1bis,1ter; entrée en vigueur au 01.01.2021)
+[^52]: Historique: Modif. 3 du 04.11.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 2; entrée en vigueur au 01.01.2021)
+[^53]: Historique: Modif. 3 du 04.11.2020 (Modification Al. 1, d; entrée en vigueur au 01.01.2021)
+[^54]: Historique: Modif. 3 du 04.11.2020 (Modification ; entrée en vigueur au 01.01.2021)
+[^55]: Historique: Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^56]: Historique: Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021)
+[^57]: Historique: Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1, a; entrée en vigueur au 01.01.2021)
+[^58]: Historique: Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021)
+[^59]: Historique: Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021)
+[^60]: Historique: Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021)
+[^61]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 99a; entrée en vigueur au 01.01.2021)
+[^62]: Historique: Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Al. 2; entrée en vigueur au 01.01.2021)
+[^63]: Historique: Modif. 3 du 04.11.2020 (Introduction Art. 100a; entrée en vigueur au 01.01.2021)
+[^64]: Historique: Modif. 3 du 04.11.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^65]: Historique: Modif. 3 du 04.11.2020 (Abrogation Al. 1; entrée en vigueur au 01.01.2021)
+[^66]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016) / Modif. 3 du 04.11.2020 (Abrogation Al. 1-2; entrée en vigueur au 01.01.2021)
+[^67]: Historique: Modif. 3 du 04.11.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021) / Modif. 4 du 30.04.2025 (Modification Al. 2; entrée en vigueur au 01.05.2025; Introduction Al. 2bis; entrée en vigueur au 01.05.2025; Introduction Art. 104a, Al. 1, d; entrée en vigueur au 01.05.2025)
+[^68]: Historique: Modif. 3 du 04.11.2020 (Introduction ; entrée en vigueur au 01.01.2021)
+[^69]: Historique: Modif. 3 du 04.11.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 104a; entrée en vigueur au 01.01.2021) / Modif. 4 du 30.04.2025 (Introduction Art. 104, Al. 2bis; entrée en vigueur au 01.05.2025; Introduction Al. 1, d; entrée en vigueur au 01.05.2025)
+[^70]: Historique: Modif. 3 du 04.11.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-3; entrée en vigueur au 01.01.2021; Introduction Art. 104b; entrée en vigueur au 01.01.2021) / Modif. 4 du 30.04.2025 (Introduction Art. 104, Al. 2bis; entrée en vigueur au 01.05.2025; Introduction Art. 104a, Al. 1, d; entrée en vigueur au 01.05.2025; Modification Al. 1-2; entrée en vigueur au 01.05.2025)
+[^71]: Historique: Modif. 3 du 04.11.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1bis,1ter; entrée en vigueur au 01.01.2021)
+[^72]: Historique: Modif. 3 du 04.11.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^73]: Historique: Modif. 3 du 04.11.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 107a; entrée en vigueur au 01.01.2021)
+[^74]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016)
+[^75]: Historique: Modif. 1 du 11.05.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016)
+[^76]: Voir l'ensemble de la section 172.300
+[^77]: Loi du 06.07.2004 sur l'Université de Lausanne ( BLV 414.11)
