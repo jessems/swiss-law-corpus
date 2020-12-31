@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.14"
 title: "Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus"
 lang: "de"
-version: "2020-06-20"
-source: "https://bgs.zg.ch/api/de/texts_of_law/612.14/versions/2106/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/612.14/versions/2186/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32428"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Cor
 
 (COVID-19-Lotterie- und Sportfondsverordnung)
 
-Vom 7. April 2020 (Stand 20. Juni 2020)
+Vom 7. April 2020 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -29,13 +29,13 @@ beschliesst:
 
 ###### § 2 Umfang
 
-<sup>1</sup> Vom Konto 2980.30 (Überschüsse Bewirtschaftung Fondsvermögen ab 2009) werden im Rahmen des Rechnungsabschlusses 2020 maximal fünf Millionen Franken dem Lotteriefonds sowie maximal fünf Millionen Franken dem Sportfonds gutgeschrieben.
+<sup>1</sup> Vom Konto 2980.30 (Überschüsse Bewirtschaftung Fondsvermögen ab 2009) werden im Rahmen des Rechnungsabschlusses 2020 sowie des Rechnungsabschlusses 2021 gesamthaft maximal fünf Millionen Franken dem Lotteriefonds sowie gesamthaft maximal fünf Millionen Franken dem Sportfonds gutgeschrieben. \*
 
 ###### § 3 Äufnung
 
-<sup>1</sup> Die Äufnung der beiden Fonds erfolgt per Ende 2020.
+<sup>1</sup> Die Äufnung der beiden Fonds erfolgt per Ende 2020 sowie per Ende 2021. \*
 
-<sup>2</sup> Die kantonale Finanzverwaltung nimmt per 31. Dezember 2020 die notwendigen Buchungen vor.
+<sup>2</sup> Die kantonale Finanzverwaltung nimmt per 31. Dezember 2020 sowie per 31. Dezember 2021 die notwendigen Buchungen vor. \*
 
 ###### § 4 Lotteriefonds
 
@@ -74,12 +74,18 @@ GS 2020/015
 | 07.04.2020 | 10.04.2020 | Erlass | Erstfassung | GS 2020/015 |
 | 09.06.2020 | 20.06.2020 | § 4 Abs. 3 | geändert | GS 2020/028 |
 | 09.06.2020 | 20.06.2020 | § 4 Abs. 4 | eingefügt | GS 2020/028 |
+| 15.12.2020 | 01.01.2021 | § 2 Abs. 1 | geändert | GS 2020/091 |
+| 15.12.2020 | 01.01.2021 | § 3 Abs. 1 | geändert | GS 2020/091 |
+| 15.12.2020 | 01.01.2021 | § 3 Abs. 2 | geändert | GS 2020/091 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.04.2020 | 10.04.2020 | Erstfassung | GS 2020/015 |
+| § 2 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | GS 2020/091 |
+| § 3 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | GS 2020/091 |
+| § 3 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | GS 2020/091 |
 | § 4 Abs. 3 | 09.06.2020 | 20.06.2020 | geändert | GS 2020/028 |
 | § 4 Abs. 4 | 09.06.2020 | 20.06.2020 | eingefügt | GS 2020/028 |
 
