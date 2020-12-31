@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "146.71"
 title: "Dienstordnung des Amts für Kultur"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/191665/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3085"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 des Amts für Kultur (Do AfK)
-Vom 10. Januar 2017 (Stand 1. Januar 2017)
+Vom 10. Januar 2017 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 8 des Gesetzes vom 6. Juni 19831) über die Organisation des
@@ -65,9 +65,9 @@ SGS 792.1
 
 GS 2017.003
 
-2
-
 146.71
+
+2
 
 d.
 Hauptabteilung Kulturelles;
@@ -78,42 +78,53 @@ Das Organigramm gemäss Anhang ist Bestandteil dieser Dienstordnung.
 § 4
 Dienststellenleitung
 1
-Das Amt für Kultur wird von der Kulturkonferenz geleitet.
-2
-Die Kulturkonferenz setzt sich aus allen Leiterinnen und Leitern der Hauptabteilungen zusammen, wobei ihr aus der Hauptabteilung Archäologie und
-Kantonsmuseum je der Leiter oder die Leiterin beider Bereiche angehören.
-3
-In der Regel für jeweils 2 Jahre übernimmt ein Mitglied der Kulturkonferenz
-die Funktion der Dienststellenleiterin oder des Dienststellenleiters. Er oder sie
-hat in dieser Zeit den Vorsitz der Kulturkonferenz inne.
-4
-Für denselben Zeitraum übernimmt ein weiteres Mitglied der Kulturkonferenz
-die Stellvertretung der Dienststellenleitung.
-5
-Die Kulturkonferenz und der Dienststellenleiter oder die Dienststellenleiterin
-werden administrativ und projektweise unterstützt durch die Stabsstelle des
-Amts für Kultur.
-§ 5
-Zuständigkeiten der Dienststellenleitung
-1
-Die Kulturkonferenz hat folgende Aufgaben:
+Die Dienststellenleitung führt die Dienststelle gemäss den Führungsrichtlinien
+der Direktion. *
+1bis
+Zu den Aufgaben der Dienststellenleitung gehören insbesondere: *
 a.
-Sie verabschiedet das Budget des Amts für Kultur zuhanden der Direktion.
+die Führung der Dienststelle gegen innen;
 b.
-Sie verabschiedet Stellungnahmen, Anträge sowie Vorlagen an Regierungsrat und Landrat von kulturpolitischer Bedeutung zuhanden der Direktion.
+die Führung der Dienststelle gegen aussen;
 c.
-Sie vertritt kulturpolitische Anliegen und Interessen gegenüber dem Regierungsrat, dem Landrat, der Verwaltung und den Gemeinden.
+die Beratung der Direktionsvorsteherin oder des Direktionsvorstehers in
+strategischen und kulturpolitischen Fragen;
 d.
-Sie verabschiedet Anträge betreffend Swisslos-Fonds Gesuche kulturellen Inhalts, die nicht von anderen Stellen behandelt werden, zuhanden
-der Direktion.
+die Koordination des Finanzplanungs- und Rechnungslegungsprozesses,
+die Antragstellung sowie die Durchsetzung der Finanzvorgaben der Direktion;
+e.
+die einheitliche Gestaltung der Prozesse in den Bereichen Administration,
+Personalwesen und Informatik;
+f.
+die Koordinations- und Führungsfunktion gegenüber den ihr unterstellten
+Hauptabteilungen;
+g.
+die Förderung der hauptabteilungs-, dienstellen- und direktionsübergreifenden Zusammenarbeit;
+h.
+die Erhaltung des Kulturerbes und die Weiter-entwicklung kultureller Themen.
 2
-Der Dienststellenleiter oder die Dienststellenleiterin hat folgende Aufgaben:
-a.
-Er oder sie vertritt das Amt für Kultur in den Leitungsgremien der Direktion.
-b.
-Er oder sie nimmt eine Koordinations- und Informationsfunktion für die
-Hauptabteilungen des Amts für Kultur gegenüber dem Direktionsvorsteher oder der Direktionsvorsteherin, der kantonalen Verwaltung und den
-Direktionen wahr.
+*
+…
+3
+…*
+4
+Die Stellvertretung der Dienststellenleitung übernimmt bei Abwesenheit der
+Dienststellenleitung deren Aufgaben mit allen dazu gehörenden Rechten und
+Pflichten. *
+5
+Die Dienststellenleiterin oder der Dienststellenleiter wird administrativ und
+projektweise durch die Stabsstelle des Amts für Kultur unterstützt. *
+§ 5*
+
+…
+
+§ 6
+Zuständigkeiten Hauptabteilungsleitung
+1
+Die Hauptabteilungen des Amts für Kultur üben ihre Amtstätigkeit inhaltlich
+und operativ selbständig aus.
+2
+Sie werden von einem Hauptabteilungsleiter oder einer Hauptabteilungsleiterin geführt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -123,14 +134,8 @@ GS 2017.003
 
 146.71
 
-§ 6
-Zuständigkeiten Hauptabteilungsleitung
-1
-Die Hauptabteilungen des Amts für Kultur üben ihre Amtstätigkeit inhaltlich
-und operativ selbständig aus.
-2
-Sie werden von einem Hauptabteilungsleiter oder einer Hauptabteilungsleiterin geführt.
 3
+
 Die Hauptabteilungsleiter und Hauptabteilungsleiterinnen haben insbesondere folgende Aufgaben:
 a.
 Sie führen ihre Hauptabteilung fachlich und operativ.
@@ -168,17 +173,7 @@ Fachkommission Theater Board Augusta Raurica.
 Hauptabteilung Archäologie und Museum
 1
 Die Hauptabteilung Archäologie und Museum wird von einem Ausschuss geleitet.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.003
-
-4
-
-146.71
-
 2
-
 Der Ausschuss setzt sich aus den Leiterinnen oder Leitern der Kantonsarchäologie und des Kantonsmuseums sowie aus der Stabsstelle Zentrale
 Dienste zusammen. Ihm steht der Leiter oder die Leiterin der Kantonsarchäologie oder des Kantonsmuseums vor.
 3
@@ -187,6 +182,14 @@ a.
 Abteilung Kantonsmuseum;
 b.
 Abteilung Kantonsarchäologie;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.003
+
+4
+
+146.71
+
 c.
 Stabsstelle Zentrale Dienste;
 d.
@@ -227,6 +230,14 @@ die Geschäfte der Fachkommission Theater Board Augusta Raurica, sowie,
 gestützt auf die Vereinbarung vom 18. August 20081) über die gemeinsamen
 Fachausschüsse in den Kantonen Basel-Stadt und Basel-Landschaft für die
 projektorientierte Kunst- und Kulturförderung, der ihr zugewiesenen Fachausschüsse.
+§ 10
+Hauptabteilung Kantonsbibliothek
+1
+Die Hauptabteilung Kantonsbibliothek wird von der Geschäftsleitung unter
+dem Vorsitz der Kantonsbibliothekarin oder des Kantonsbibliothekars geleitet.
+Der Geschäftsleitung gehören zudem der stellvertretende Kantonsbibliothekar
+oder die stellvertretende Kantonsbibliothekarin sowie die 3 Teamleiter oder
+Teamleiterinnen an.
 1) SGS 149.61
 
 * Änderungstabellen am Schluss des Erlasses
@@ -237,15 +248,8 @@ GS 2017.003
 
 146.71
 
-§ 10
-Hauptabteilung Kantonsbibliothek
-1
-Die Hauptabteilung Kantonsbibliothek wird von der Geschäftsleitung unter
-dem Vorsitz der Kantonsbibliothekarin oder des Kantonsbibliothekars geleitet.
-Der Geschäftsleitung gehören zudem der stellvertretende Kantonsbibliothekar
-oder die stellvertretende Kantonsbibliothekarin sowie die 3 Teamleiter oder
-Teamleiterinnen an.
 2
+
 Sie ist verantwortlich für die der Kantonsbibliothek im Gesetz über die Kulturförderung und der Verordnung über die Kulturförderung zugewiesenen Aufgaben. Zudem:
 a.
 führt sie zusammen mit der kantonalen Bibliothekskommission den Ausbildungskurs für Bibliothekarinnen und Bibliothekare SAB durch;
@@ -256,6 +260,12 @@ c.
 Schulen aus.
 3
 Ihr ist die Kantonale Bibliothekskommission beigegeben.
+4
+Sie ist verantwortlich für die dem Kantonsverlag im Gesetz vom 4. Juni 2015 2)
+über die Kulturförderung und der Verordnung vom 20. Dezember 2016 3) zugewiesenen Arbeiten.
+
+2) GS 2016.001, SGS 600
+3) GS 2018.23, SGS 600.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -286,6 +296,76 @@ Erstfassung
 
 GS 2017.003
 
+27.10.2020
+
+01.01.2021
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2020.083
+
+27.10.2020
+
+01.01.2021
+
+§ 4 Abs. 1bis
+
+eingefügt
+
+GS 2020.083
+
+27.10.2020
+
+01.01.2021
+
+§ 4 Abs. 2
+
+aufgehoben
+
+GS 2020.083
+
+27.10.2020
+
+01.01.2021
+
+§ 4 Abs. 3
+
+aufgehoben
+
+GS 2020.083
+
+27.10.2020
+
+01.01.2021
+
+§ 4 Abs. 4
+
+geändert
+
+GS 2020.083
+
+27.10.2020
+
+01.01.2021
+
+§ 4 Abs. 5
+
+geändert
+
+GS 2020.083
+
+27.10.2020
+
+01.01.2021
+
+§5
+
+aufgehoben
+
+GS 2020.083
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.003
@@ -314,6 +394,76 @@ Erlass
 Erstfassung
 
 GS 2017.003
+
+§ 4 Abs. 1
+
+27.10.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.083
+
+§ 4 Abs. 1bis
+
+27.10.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.083
+
+§ 4 Abs. 2
+
+27.10.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.083
+
+§ 4 Abs. 3
+
+27.10.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.083
+
+§ 4 Abs. 4
+
+27.10.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.083
+
+§ 4 Abs. 5
+
+27.10.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.083
+
+§5
+
+27.10.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.083
 
 * Änderungstabellen am Schluss des Erlasses
 
