@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188307/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192720/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -1145,7 +1145,7 @@ Rimando AGS
 170.100-A1
 
 Allegato 1: art. 1 cpv. 2
-(Stato 1° gennaio 2020)
+(Stato 1° gennaio 2021)
 
 I comuni sono attribuiti ai circondari elettorali come segue1:
 Circondario elettorale
@@ -1173,6 +1173,7 @@ Mesocco
 Engadina Alta
 
 Poschiavo
+Ramosch
 1
 
 Comuni
@@ -1191,7 +1192,7 @@ Disentis/Mustér, Medel (Lucmagn),
 Sumvitg, Trun, Tujetsch
 Domleschg, Fürstenau, Rothenbrunnen,
 Scharans, Sils i.D.
-Haldenstein, Landquart, Trimmis, Untervaz, Zizers
+Landquart, Trimmis, Untervaz, Zizers
 Falera, Ilanz/Glion, Laax, Obersaxen
 Mundaun, Sagogn, Schluein
 Fideris, Furna, Jenaz
@@ -1202,23 +1203,22 @@ Luzein
 Fläsch, Jenins, Maienfeld, Malans
 Lostallo, Mesocco, Soazza
 Bever, Celerina/Schlarigna, Madulain,
-Pontresina, La Punt-Chamues-ch, Samedan, St. Moritz, S-chanf, Sils i.E./Segl,
+Pontresina, La Punt Chamues-ch, Samedan, St. Moritz, S-chanf, Sils i.E./Segl,
 Silvaplana, Zuoz
 Poschiavo
+Samnaun, Valsot
 
 Lo stato e le designazioni dei comuni vengono adeguati ogni anno in modo informale conformemente alle aggregazioni di comuni.
 
 1
 
 170.100-A1
-Ramosch
 Rhäzüns
 Rheinwald
 Roveredo
 Ruis
 Safien
 Schams
-
 Schanfigg
 Schiers
 Seewis
@@ -1231,13 +1231,13 @@ Val Müstair
 
 2
 
-Samnaun, Valsot
 Bonaduz, Domat/Ems, Rhäzüns
 Rheinwald, Sufers
 Cama, Grono, Roveredo, San Vittore
 Breil/Brigels
 Safiental
-Andeer, Casti-Wergenstein, Donat, Ferrera, Lohn, Mathon, Rongellen, ZillisReischen
+Andeer, Ferrera, Muntogna da Schons,
+Rongellen, Zillis-Reischen
 Arosa
 Grüsch, Schiers
 Seewis

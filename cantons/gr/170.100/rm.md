@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "rm"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188307/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192720/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -1289,7 +1289,7 @@ Publicaziun en la CUL
 170.100-A1
 
 Agiunta 1: Art. 1 al. 2
-(versiun dal 1. da schaner 2020)
+(versiun dal 1. da schaner 2021)
 
 Las vischnancas èn attribuidas als circuls electorals sco suonda1:
 Circul electoral
@@ -1317,6 +1317,7 @@ Mesauc
 Engiadin'ota
 
 Puschlav
+Ramosch
 1
 
 Vischnancas
@@ -1335,8 +1336,7 @@ Medel (Lucmagn), Mustér, Sumvitg,
 Trun, Tujetsch
 Farschno, Giuvaulta, Scharàns, Seglias,
 Tumleastga
-Haldenstein, Landquart, Trimmis, Vaz
-sut, Zizers
+Landquart, Trimmis, Vaz sut, Zizers
 Falera, Glion, Laax, Sagogn, Schluein,
 Sursaissa Mundaun
 Fideris, Furna, Jenaz
@@ -1346,9 +1346,10 @@ Lumnezia, Val S. Pieder
 Luzein
 Fläsch, Jenins, Maiavilla, Malans
 Lostallo, Mesauc, Soazza
-Bever, Schlarigna, Madulain, Puntraschigna, La Punt-Chamues-ch, Samedan,
+Bever, Schlarigna, Madulain, Puntraschigna, La Punt Chamues-ch, Samedan,
 San Murezzan, S-chanf, Segl, Silvaplauna, Zuoz
 Puschlav
+Samignun, Valsot
 
 Il stadi e las designaziuns da las vischnancas vegnan adattads mintga onn nunformalmain
 confurm a las fusiuns da vischnancas.
@@ -1356,7 +1357,6 @@ confurm a las fusiuns da vischnancas.
 1
 
 170.100-A1
-Ramosch
 Razén
 Valragn
 Roveredo
@@ -1375,14 +1375,13 @@ Val Müstair
 
 2
 
-Samignun, Valsot
 Domat, Panaduz, Razén
 Sufers, Valragn
 Cama, Grono, Roveredo, San Vittore
 Breil
 Val Stussavgia
-Andeer, Casti-Vargistagn, Donat, Farera,
-Lon, Maton, Runtgaglia, Ziràn-Reschen
+Andeer, Farera, Muntogna da Schons,
+Runtgaglia, Ziràn-Reschen
 Arosa
 Grüsch, Schiers
 Seewis
