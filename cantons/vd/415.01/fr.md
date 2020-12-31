@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "415.01"
 title: "LOI sur l'éducation physique et le sport"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/193628/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/209283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20527"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2013 (Actuelle)
-Document généré le : 06.01.2021
+Entrée en vigueur dès le 01.01.2021 (Actuelle)
+Document généré le : 05.10.2021
 
 LOI
 sur l'éducation physique et le sport
@@ -94,7 +94,7 @@ de la formation.
 législation fédérale[B] et cantonale sur l'éducation physique et sportive.
 
 [B] Loi fédérale du 17.06.2011 sur l'encouragement du sport et de l'activité physique (RS 415.0)
-[C] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[C] Voir l'organigramme de l'Etat de Vaud
 
 Art. 3
 
@@ -156,7 +156,7 @@ d'information et de sensibilisation, de formation et de coordination.
 
 2
 
-[C] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[C] Voir l'organigramme de l'Etat de Vaud
 
 Art. 4
 
@@ -369,7 +369,7 @@ veillent en particulier à la qualité de l'enseignement et au respect des mesur
 collaboration avec les directions des établissements scolaires et le département en charge de la
 formation[C].
 [B] Loi fédérale du 17.06.2011 sur l'encouragement du sport et de l'activité physique (RS 415.0)
-[C] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[C] Voir l'organigramme de l'Etat de Vaud
 
 Chapitre IV
 Art. 20
@@ -929,7 +929,7 @@ l'article 19 de la loi sur les subventions [H] .
 
 Art. 51
 
-Compétence et voies de recours
+Compétence et voies de recours 1
 
 a) Décisions
 
@@ -937,11 +937,15 @@ a) Décisions
 
 1.
 
-lorsqu'elles dépassent CHF 1'000'000.--, le Conseil d'Etat ;
+jusqu'à CHF 100'000.-, le département, avec compétence de délégation en son sein ;
 
 2.
 
-lorsqu'elles dépassent CHF 100'000.--, le département.
+jusqu'à CHF 250'000.-, le chef du département ;
+
+3.
+
+au-delà de CHF 250'000.-, le Conseil d'Etat.
 
 2 Sauf disposition particulière, le service est compétent pour les autres décisions prises en application
 
@@ -956,13 +960,18 @@ Art. 52
 b) Recours
 
 1 Les décisions du service sont susceptibles de recours auprès du département.
+
+1
+
+Modifié par la loi du 06.10.2020 entrée en vigueur le 01.01.2021
+
+13
+
 2 Le Conseil d'Etat est compétent en dernière instance cantonale en matière d'aide aux infrastructures,
 
 d'aide à l'implantation des organisations internationales de sport et d'aide aux manifestations
 internationales.
 3 La loi sur la procédure administrative [I] est pour le surplus applicable.
-
-13
 
 [I] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
