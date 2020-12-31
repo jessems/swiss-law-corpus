@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.112"
 title: "Verordnung zur Pflegefinanzierung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/210928/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/229476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13518"
 format: "pdf"
 ---
@@ -13,14 +13,13 @@ format: "pdf"
 Verordnung
 zur Pflegefinanzierung
 (Pflegefinanzierungsverordnung, PFV)
-vom 21. Dezember 2010 (Stand 1. Januar 2019)
+vom 21. Dezember 2010 (Stand 1. Januar 2021)
 
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 28j,
-28m und 37 des Einführungsgesetzes vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz,
-kKVG)1),
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 28i,
+28k, 28m und 37 des Einführungsgesetzes vom 25. Oktober 2006 zum
+Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)1), *
 beschliesst:
-
 1 Beiträge an Pflegeleistungen
 § 1
 
@@ -80,12 +79,16 @@ Tiers payant vereinbart haben; oder
 die versicherte Person auf dem Antragsformular den Leistungserbringer mit dem Inkasso der kantonalen Beiträge beauftragt hat.
 2
 
+Einzelvergütungen sind durch diejenige Person, welche die zuschlagsberechtigte Leistung bezahlt hat, beim Amt in Rechnung zu stellen. *
+3
+
 § 4a *
 
 Zuschlagsberechtigte Leistungen
+1. Zuschläge mit Taxen *
 
-Zuschlagsberechtigte Leistungen gemäss Art. 28f Abs. 1 Ziff. 2 kKVG2)
-sind:
+Zuschlagsberechtigte Leistungen, die gestützt auf eine pauschalisierte
+Taxe vergütet werden, sind: *
 1.
 die Pflege von akut oder chronisch kranken, behinderten und
 sterbenden Minderjährigen;
@@ -99,6 +102,41 @@ Bei ambulanten Pflegeleistungen der Pflegeheime, die als Organisationen der Kran
 Die Direktion führt die zuschlagsberechtigten Leistungen in einer
 Richtlinie aus.
 3
+
+§ 4b *
+
+2. Einzelverfügungen2)
+
+Für Kosten für Mittel und Gegenstände besteht ein Anspruch auf eine
+Einzelvergütung, wenn:
+1.
+sie vom Arzt verordnet wurden;
+2.
+sie im Rahmen von Pflegeleistungen der Pflegefachperson oder
+der Organisation der Krankenpflege und Hilfe zu Hause verwendet wurden;
+3.
+sie eine Produktegruppe gemäss der Mittel- und GegenständeListe3) betreffen, deren Produkte in der Regel direkt an der Patientin oder am Patienten angebracht oder verwendet werden;
+4.
+mit dem Gesuch um Einzelvergütung die Bezahlung der Kosten
+glaubhaft gemacht wird; und
+1
+
+2)
+3)
+
+2
+
+befristet bis 30. September 2021
+SR 832.112.31 (Anhang 2)
+
+742.112
+5.
+
+der Leistungserbringer die Einhaltung der Ziff. 1-3 schriftlich bestätigt.
+
+Die Direktion bezeichnet die anerkannten Produktegruppen gemäss
+Abs. 1 Ziff. 3 in einer Richtlinie.
+2
 
 § 5
 
@@ -131,19 +169,10 @@ Das Amt entscheidet über die Beiträge:
 1.
 je Kalenderjahr gestützt auf die Abrechnung gemäss § 5, wenn
 eine Voraussetzung gemäss § 4 Abs. 2 erfüllt ist;
-1
-
-2)
-
-2
-
-NG 742.1
-
-742.112
 2.
-
 je Monat gestützt auf die durch die versicherte Person eingereichte Abrechnung des Krankenversicherers und die Rechnung des
 Leistungserbringers.
+1
 
 Es stellt der versicherten Person einen formlosen Entscheid zu. Diese
 kann den Erlass einer Verfügung verlangen.
@@ -162,6 +191,9 @@ Im Falle von § 4 Abs. 1 zahlt das Amt die Beiträge gestützt auf den
 Entscheid gemäss § 6 Abs. 1 Ziff. 2 an die versicherte Person.
 2
 
+3
+
+742.112
 § 8
 
 Pflegeleistungen der Pflegefachpersonen sowie der
@@ -195,20 +227,24 @@ Die Abrechnung ist je Monat einzureichen. Das Amt bestimmt die Pflegefachpersone
 zu Hause, welche die Abrechnung je Kalenderjahr einzureichen haben.
 3
 
+Für Einzelvergütungen für zuschlagsberechtigte Leistungen können
+die Leistungserbringer mit Zustimmung des Amtes monatlich Sammelabrechnungen für mehrere versicherte Personen einreichen. *
+4
+
 § 9
-1
 
 2. Entscheid
 
-Das Amt hat je Abrechnung einen Entscheid zu erlassen.
+Das Amt hat je Abrechnung einen formlosen Entscheid zu erlassen.
+Die versicherte Person kann eine Verfügung verlangen. *
+1
 
-Es stellt der versicherten Person einen formlosen Entscheid zu. Diese
-kann den Erlass einer Verfügung verlangen.
+Zu Einzelvergütungen für zuschlagsberechtigte Leistungen werden
+keine formlosen Entscheide erlassen. Versicherte Personen können zu
+Einzelvergütungen gestützt auf den formlosen Entscheid gemäss Abs. 1
+eine Verfügung verlangen. *
 2
 
-3
-
-742.112
 § 10
 
 3. Auszahlung
@@ -220,8 +256,12 @@ die Leistungserbringer; oder
 die versicherte Person im Falle von § 4 Abs. 1.
 1
 
+4
+
+742.112
 An jene Leistungserbringer, die jährlich abrechnen, leistet das Amt
-quartalsweise Akontozahlungen und eine jährliche Schlusszahlung.
+quartalsweise Akontozahlungen und eine jährliche Schlusszahlung. Einzelvergütungen für zuschlagsberechtigte Leistungen werden monatlich
+ausbezahlt. *
 2
 
 § 11
@@ -229,7 +269,7 @@ quartalsweise Akontozahlungen und eine jährliche Schlusszahlung.
 Rückerstattung
 
 Die versicherte Person, die für Pflegeleistungen am selben Pflegetag
-neben der Kostenbeteiligung gemäss Art. 64 KVG3) insgesamt mehr als
+neben der Kostenbeteiligung gemäss Art. 64 KVG4) insgesamt mehr als
 20 Prozent des höchsten vom Bundesrat festgelegten Pflegebeitrages
 bezahlte, hat Anspruch auf Rückerstattung.
 1
@@ -249,6 +289,15 @@ Es stellt der versicherten Person einen formlosen Entscheid zu. Diese
 kann den Erlass einer Verfügung verlangen.
 4
 
+1A FESTLEGUNG DER PFLEGETAXE *
+§ 11a *
+
+Einreichung der Führungsinstrumente und Anträge
+
+Die Leistungserbringer haben ihre Kostenrechnung und Leistungsstatistik sowie allfällige Anträge zur Höhe der Pflegetaxen gemäss Art. 28k
+kKVG5) bis spätestens am 30. April bei der Direktion einzureichen.
+1
+
 2 Akut- und Übergangspflege
 § 12
 
@@ -266,11 +315,14 @@ der Akut- und Übergangspflege sowie das Vorliegen der entsprechenden ärztliche
 
 Es legt den kantonalen Betrag fest und zahlt ihn aus.
 
-3)
+4)
 
 SR 832.10
+NG 742.1
 
-4
+5)
+
+5
 
 742.112
 3 Schlussbestimmungen
@@ -279,7 +331,7 @@ SR 832.10
 Änderung der Regierungsratsverordnung
 
 Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz
-über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)4) wird wie folgt geändert: …
+über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)6) wird wie folgt geändert: …
 1
 
 § 14
@@ -290,14 +342,13 @@ Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2011 in Kraft.
 
-4)
+6)
 
 NG 152.11
 
-5
+6
 
 742.112
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -339,10 +390,119 @@ geändert
 
 A 2018, 1662
 
-6
+14.12.2021
+
+01.01.2021
+
+Ingress
+
+geändert
+
+A 2021, 2299
+
+14.12.2021
+
+01.01.2021
+
+§ 4 Abs. 3
+
+eingefügt
+
+A 2021, 2299
+
+14.12.2021
+
+01.01.2021
+
+§ 4a
+
+Titel geändert
+
+A 2021, 2299
+
+14.12.2021
+
+01.01.2021
+
+§ 4a Abs. 1
+
+geändert
+
+A 2021, 2299
+
+14.12.2021
+
+01.01.2021
+
+§ 4b
+
+eingefügt
+
+A 2021, 2299
+
+14.12.2021
+
+01.01.2021
+
+§ 8 Abs. 4
+
+eingefügt
+
+A 2021, 2299
+
+14.12.2021
+
+01.01.2021
+
+§ 9 Abs. 1
+
+geändert
+
+A 2021, 2299
+
+14.12.2021
+
+01.01.2021
+
+§ 9 Abs. 2
+
+geändert
+
+A 2021, 2299
+
+14.12.2021
+
+01.01.2021
+
+§ 10 Abs. 2
+
+geändert
+
+A 2021, 2299
+
+14.12.2021
+
+01.01.2021
+
+Titel 1A
+
+eingefügt
+
+A 2021, 2299
+
+14.12.2021
+
+01.01.2021
+
+§ 11a
+
+eingefügt
+
+A 2021, 2299
+
+7
 
 742.112
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -364,6 +524,26 @@ Erstfassung
 
 A 2011, 14
 
+Ingress
+
+14.12.2021
+
+01.01.2021
+
+geändert
+
+A 2021, 2299
+
+§ 4 Abs. 3
+
+14.12.2021
+
+01.01.2021
+
+eingefügt
+
+A 2021, 2299
+
 § 4a
 
 24.09.2018
@@ -373,6 +553,36 @@ A 2011, 14
 eingefügt
 
 A 2018, 1662
+
+§ 4a
+
+14.12.2021
+
+01.01.2021
+
+Titel geändert
+
+A 2021, 2299
+
+§ 4a Abs. 1
+
+14.12.2021
+
+01.01.2021
+
+geändert
+
+A 2021, 2299
+
+§ 4b
+
+14.12.2021
+
+01.01.2021
+
+eingefügt
+
+A 2021, 2299
 
 § 8 Abs. 1, 3.
 
@@ -384,4 +594,64 @@ geändert
 
 A 2018, 1662
 
-7
+§ 8 Abs. 4
+
+14.12.2021
+
+01.01.2021
+
+eingefügt
+
+A 2021, 2299
+
+§ 9 Abs. 1
+
+14.12.2021
+
+01.01.2021
+
+geändert
+
+A 2021, 2299
+
+§ 9 Abs. 2
+
+14.12.2021
+
+01.01.2021
+
+geändert
+
+A 2021, 2299
+
+§ 10 Abs. 2
+
+14.12.2021
+
+01.01.2021
+
+geändert
+
+A 2021, 2299
+
+Titel 1A
+
+14.12.2021
+
+01.01.2021
+
+eingefügt
+
+A 2021, 2299
+
+§ 11a
+
+14.12.2021
+
+01.01.2021
+
+eingefügt
+
+A 2021, 2299
+
+8
