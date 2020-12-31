@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "112.51"
 title: "Verordnung über die Namen der Gemeinden und deren Zugehörigkeit zu den Verwaltungsbezirken"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/32364/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194659/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6631"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 112.51
 Ordonnance indiquant les noms des communes et leur
 rattachement aux districts administratifs (ONCD)
-du 24.11.2015 (version entrée en vigueur le 01.01.2020)
+du 24.11.2015 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 2 al. 2 de la Constitution du canton de Fribourg du 16 mai 2004;
@@ -35,7 +35,7 @@ Champ d'application
 La présente ordonnance:
 a) dresse la liste des communes fribourgeoises et indique leur rattachement aux districts administratifs;
 b) règle la procédure de modification des noms de communes;
-c) contient, dans son annexe 1, la liste historisée des communes (mutations dues à des modifications territoriales ou de noms).
+c) contient, dans son Annexe 1, la liste historisée des communes (mutations dues à des modifications territoriales ou de noms).
 Art. 2
 Principes
 1
@@ -60,16 +60,16 @@ Communes par district administratif
 Art. 3
 District de la Sarine
 1
-Le district de la Sarine est composé des vingt-huit communes suivantes:
-Arconciel, Autigny, Avry, Belfaux, La Brillaz, Chénens, Corminbœuf, Cottens (FR), Ependes (FR), Ferpicloz, Fribourg, Gibloux, Givisiez, GrangesPaccot, Grolley, Hauterive (FR), Marly, Matran, Le Mouret, Neyruz (FR),
-Pierrafortscha, Ponthaux, Prez, Senèdes, La Sonnaz, Treyvaux, Villarsel-surMarly, Villars-sur-Glâne.
+Le district de la Sarine est composé des vingt-six communes suivantes:
+Autigny, Avry, Belfaux, Bois-d'Amont, La Brillaz, Chénens, Corminbœuf,
+Cottens (FR), Ferpicloz, Fribourg, Gibloux, Givisiez, Granges-Paccot, Grolley, Hauterive (FR), Marly, Matran, Le Mouret, Neyruz (FR), Pierrafortscha,
+Ponthaux, Prez, La Sonnaz, Treyvaux, Villarsel-sur-Marly, Villars-sur-Glâne.
 Art. 4
 District de la Singine
 1
-Le district de la Singine est composé des dix-sept communes suivantes:
-Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Plaffeien,
-Plasselb, Rechthalten, St. Antoni, St. Silvester, St. Ursen, Schmitten (FR),
-Tafers, Tentlingen, Ueberstorf, Wünnewil-Flamatt.
+Le district de la Singine est composé des quinze communes suivantes:
+Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Plaffeien, Plasselb,
+Rechthalten, St. Silvester, St. Ursen, Schmitten (FR), Tafers, Tentlingen, Ueberstorf, Wünnewil-Flamatt.
 Art. 5
 District de la Gruyère
 1
@@ -88,7 +88,8 @@ Art. 7
 District de la Glâne
 1
 Le district de la Glâne est composé des dix-huit communes suivantes:
-
+Auboranges, Billens-Hennens, Chapelle (Glâne), Le Châtelard, Châtonnaye,
+Ecublens (FR), Grangettes, Massonnens, Mézières (FR), Montet (Glâne), Romont (FR), Rue, Siviriez, Torny, Ursy, Villaz, Villorsonnens, Vuisternensdevant-Romont.
 1)
 
 Note d'auteur: Usage selon l'article 10 al.1; dans le répertoire fédéral, le nom est Murten.
@@ -99,14 +100,13 @@ Note d'auteur: Usage selon l'article 10 al.1; dans le répertoire fédéral, le 
 
 Noms des communes – O
 
-Auboranges, Billens-Hennens, Chapelle (Glâne), Le Châtelard, Châtonnaye,
-Ecublens (FR), Grangettes, Massonnens, Mézières (FR), Montet (Glâne), Romont (FR), Rue, Siviriez, Torny, Ursy, Villaz, Villorsonnens, Vuisternensdevant-Romont.
 Art. 8
 District de la Broye
 1
-Le district de la Broye est composé des dix-neuf communes suivantes:
-Belmont-Broye, Châtillon (FR), Cheiry, Cheyres-Châbles, Cugy (FR), Delley-Portalban, Estavayer, Fétigny, Gletterens, Lully (FR), Ménières, Montagny (FR), Les Montets, Nuvilly, Prévondavaux, Saint-Aubin (FR), Sévaz,
-Surpierre, Vallon.
+Le district de la Broye est composé des dix-huit communes suivantes:
+Belmont-Broye, Châtillon (FR), Cheyres-Châbles, Cugy (FR), Delley-Portalban, Estavayer, Fétigny, Gletterens, Lully (FR), Ménières, Montagny (FR),
+Les Montets, Nuvilly, Prévondavaux, Saint-Aubin (FR), Sévaz, Surpierre,
+Vallon.
 Art. 9
 District de la Veveyse
 1
@@ -138,18 +138,17 @@ de fusion ne soit définitivement arrêté.
 Le Service des communes lance la procédure d'examen préalable sur la base
 d'une demande des communes parties au projet ou d'une demande de leur
 mandataire pour la fusion.
+3
+Le préavis de la Commission de nomenclature est joint à la demande d'examen adressée à l'autorité fédérale. En cas d'urgence, le préavis de la Commission de nomenclature peut être requis simultanément au dépôt de la demande
+d'examen préalable.
+4
+A défaut d'accord sur le nom proposé dans un projet de convention de fusion, le Conseil d'Etat se détermine. La procédure fédérale demeure réservée.
 
 3
 
 112.51
 
 Noms des communes – O
-
-Le préavis de la Commission de nomenclature est joint à la demande d'examen adressée à l'autorité fédérale. En cas d'urgence, le préavis de la Commission de nomenclature peut être requis simultanément au dépôt de la demande
-d'examen préalable.
-4
-A défaut d'accord sur le nom proposé dans un projet de convention de fusion, le Conseil d'Etat se détermine. La procédure fédérale demeure réservée.
-3
 
 Art. 12
 Examen final
@@ -188,6 +187,11 @@ Modifications
 1
 L'adaptation éventuelle des actes législatifs utilisant le nom d'une commune
 existante ou fusionnée se fera ultérieurement et par acte législatif séparé.
+Art. 18
+Suppression de la publication d'une liste
+1
+La liste chronologique des fusions, divisions et changements de noms des
+communes (RSF 141.1.2) est retirée des publications systématiques de la législation.
 
 4
 
@@ -195,282 +199,151 @@ existante ou fusionnée se fera ultérieurement et par acte législatif séparé
 
 Noms des communes – O
 
-Art. 18
-Suppression de la publication d'une liste
-1
-La liste chronologique des fusions, divisions et changements de noms des
-communes (RSF 141.1.2) est retirée des publications systématiques de la législation.
 Art. 19
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2016.
+A1
 
-ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
-Annexe 1:
+ANNEXE 1 – Liste historisée des communes (art. 1 al. 1 let. c)
 
-Liste historisée des communes (art. 1 let. c)
+Art. A1-1 Division territoriale de communes
+1
+La division territoriale de communes a entraîné la mutation suivante:
+Nom de l'ancienne commune
 
-5
-
-112.51
-
-Noms des communes – O
-Tableau des modifications – Par date d'adoption
-Adoption
-
-Elément touché
-
-24.11.2015
-31.10.2016
-31.10.2016
-31.10.2016
-31.10.2016
-31.10.2016
-27.08.2019
-27.08.2019
-27.08.2019
-
-Acte
-Art. 3
-Art. 4
-Art. 6
-Art. 8
-Annexe 1
-Art. 3 al. 1
-Art. 7 al. 1
-Annexe 1
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-contenu modifié
-modifié
-modifié
-contenu modifié
-
-Entrée en
-vigueur
-01.01.2016
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2020
-01.01.2020
-01.01.2020
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.2016
-01.01.2017
-01.01.2020
-01.01.2017
-01.01.2017
-01.01.2020
-01.01.2017
-01.01.2017
-01.01.2020
-
-Source (ROF depuis 2002)
-
-2015_119
-2016_134
-2016_134
-2016_134
-2016_134
-2016_134
-2019_067
-2019_067
-2019_067
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 3
-Art. 3 al. 1
-Art. 4
-Art. 6
-Art. 7 al. 1
-Art. 8
-Annexe 1
-Annexe 1
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-contenu modifié
-contenu modifié
-
-Adoption
-24.11.2015
-31.10.2016
-27.08.2019
-31.10.2016
-31.10.2016
-27.08.2019
-31.10.2016
-31.10.2016
-27.08.2019
-
-6
-
-2015_119
-2016_134
-2019_067
-2016_134
-2016_134
-2019_067
-2016_134
-2016_134
-2019_067
-
-112.51
-
-Noms des communes – O
-
-ANNEXE 1
-Liste historisée des communes (art. 1 let. c)
-1. Mutation due à une division territoriale d’une commune
-Nom de l’ancienne
-commune
-
-Noms des nouvelles
-communes
+Nom des nouvelles communes
 
 Düdingen
 
 Düdingen,
 Schmitten (FR)
 
-Entrée
-en vigueur
+Entrée en vigueur
 
-Acte d’approbation
-du Grand Conseil
+Approbation du Approbation du
+Grand Conseil – Grand Conseil –
 Forme
-
 Date
 
 Décret
 
 21.11.1922
 
-2. Mutations dues à des fusions de communes
-Noms des anciennes
-communes
+Art. A1-2 Fusions de communes
+1
+Les fusions de communes ont entraîné les mutations suivantes:
+Nom des anciennes communes
 
-Noms des nouvelles
-communes
+Nom des nouvelles communes
 
-Entrée
-en vigueur
+Entrée en vigueur
 
-Acte d’approbation
-du Grand Conseil
+Approbation du Approbation du
+Grand Conseil – Grand Conseil –
 Forme
-
 Date
 
-Chavannes-sousChavannes-sousOrsonnens,
-13.09.1866 Décision 07.09.1866
-Orsonnens
-Granges-la-Battiaz
-Arruffens, Romont Romont (FR)
+ChavannesChavannessous-Orsonsous-Orsonnens, Granges- nens
+la-Battiaz
+
+13.09.1866
+
+Décision
+
+07.09.1866
 
 Décret
 
 20.05.1868
+
+Arruffens, Romont
+
+Romont (FR)
 
 La Rougève,
 Semsales
 
 Semsales
 
-01.01.1968 Décret
+01.01.1968
+
+Décret
 
 22.09.1967
 
-Ecublens,
-Eschiens,
-Villangeaux
+Ecublens, Eschiens, Villangeaux
 
 Ecublens (FR)
 
-01.03.1969 Décret
+01.03.1969
+
+Décret
 
 06.02.1969
 
-Marly-le-Grand,
-Marly-le-Petit
+Marly-leGrand, Marlyle-Petit
 
 Marly
 
-01.02.1970 Décret
+01.02.1970
+
+Décret
 
 25.11.1969
 
 Pont-en-Ogoz,
-Villars-d’Avry
+Villars-d'Avry
 
 Le Bry
 
-01.02.1970 Décret
+01.02.1970
+
+Décret
 
 25.11.1969
 
-Neuhaus, Plasselb
+Neuhaus, Plas- Plasselb
+selb
 
-Plasselb
+01.01.1971
 
-01.01.1971 Décret
+Décret
 
 20.11.1970
 
-Illens, Rossens
+Illens, Rossens Rossens
 
-Rossens
+01.06.1972
 
-01.06.1972 Décret
+Décret
 
 04.05.1972
 
-1
+5
 
 112.51
 
 Noms des communes – O
+Nom des anciennes communes
 
-Acte d’approbation
-du Grand Conseil
+Nom des nouvelles communes
 
-Noms des anciennes
-communes
+Entrée en vigueur
 
-Noms des nouvelles
-communes
-
-Entrée
-en vigueur
+Approbation du Approbation du
+Grand Conseil – Grand Conseil –
+Forme
+Date
 
 Macconnens,
 Villarimboud
 
 Villarimboud
 
-01.01.1973 Décret
+01.01.1973
+
+Décret
 
 15.11.1972
 
@@ -479,7 +352,9 @@ Coussiberlé
 
 Courlevon
 
-15.02.1974 Décret
+15.02.1974
+
+Décret
 
 07.02.1974
 
@@ -487,55 +362,64 @@ Burg, Morat
 
 Morat
 
-01.01.1975 Décret
+01.01.1975
+
+Décret
 
 15.11.1974
 
-Chésalles, Marly
+Chésalles,
+Marly
 
 Marly
 
-01.01.1976 Décret
+01.01.1976
+
+Décret
 
 14.11.1975
 
-Belfaux, Cutterwil Belfaux
+Belfaux, Cutterwil
 
-01.01.1977 Décret
+Belfaux
 
-02.11.1976
+01.01.1977
 
-Ependes, Sales
-
-Ependes (FR)
-
-01.01.1977 Décret
+Décret
 
 02.11.1976
 
-Le Saulgy,
-Siviriez,
-Villaranon
+Ependes, Sales Ependes (FR)
 
-Siviriez
+01.01.1977
 
-01.01.1978 Décret
+Décret
+
+02.11.1976
+
+Le Saulgy, Siviriez, Villaranon
+
+01.01.1978
+
+Décret
 
 10.05.1977
 
-Fuyens, VillazSaint-Pierre
+Fuyens, Villaz- Villaz-SaintSaint-Pierre
+Pierre
 
-Villaz-SaintPierre
+01.01.1978
 
-01.01.1978 Décret
+Décret
 
 17.11.1977
 
-Grossguschelmuth,
-Guschelmuth
-Kleinguschelmuth
+Grossguschel- Guschelmuth
+muth, Kleinguschelmuth
 
-01.01.1978 Décret
+01.01.1978
+
+Décret
 
 17.11.1977
 
@@ -544,7 +428,9 @@ Monterschu
 
 Gurmels
 
-01.01.1978 Décret
+01.01.1978
+
+Décret
 
 09.02.1978
 
@@ -553,16 +439,18 @@ Romont
 
 Romont (FR)
 
-01.01.1981 Décret
+01.01.1981
+
+Décret
 
 14.05.1980
 
-Nierlet-les-Bois,
-Ponthaux
+Nierlet-lesPonthaux
+Bois, Ponthaux
 
-Ponthaux
+01.01.1981
 
-01.01.1981 Décret
+Décret
 
 18.09.1980
 
@@ -570,88 +458,93 @@ Montborget,
 Murist, La
 Vounaise
 
-Murist
+01.01.1981
 
-01.01.1981 Décret
+Décret
 
 20.11.1980
 
-Formangueires,
+Formangueires, Lossy-Forman- 01.01.1982
 Lossy
+gueires
 
-LossyFormangueires
-
-01.01.1982 Décret
+Décret
 
 10.11.1981
-
-2
-
-Forme
-
-Date
-
-112.51
-
-Noms des communes – O
-
-Acte d’approbation
-du Grand Conseil
-
-Noms des anciennes
-communes
-
-Noms des nouvelles
-communes
-
-Entrée
-en vigueur
 
 Chandossel,
 Villarepos
 
-Villarepos
+01.01.1983
 
-01.01.1983 Décret
+Décret
 
 11.11.1982
 
-Bonnefontaine,
+Bonnefontaine, Bonnefontaine
 Montécu
 
-Bonnefontaine
+01.01.1989
 
-01.01.1989 Décret
+Décret
 
 23.11.1988
 
 Altavilla, Morat
 
-Morat
+01.01.1991
 
-01.01.1991 Décret
-
-14.11.1990
-
-Morlens,
-Vuarmarens
-
-Vuarmarens
-
-01.01.1991 Décret
+Décret
 
 14.11.1990
 
-Les Friques, SaintSaint-Aubin (FR) 01.01.1991 Décret
-Aubin
-
-06.02.1991
-
-Franex, Murist
+Siviriez
 
 Murist
 
-01.01.1992 Décret
+Villarepos
+
+Morat
+
+6
+
+112.51
+
+Noms des communes – O
+Nom des anciennes communes
+
+Nom des nouvelles communes
+
+Entrée en vigueur
+
+Approbation du Approbation du
+Grand Conseil – Grand Conseil –
+Forme
+Date
+
+Morlens, Vuar- Vuarmarens
+marens
+
+01.01.1991
+
+Décret
+
+14.11.1990
+
+Les Friques,
+Saint-Aubin
+
+01.01.1991
+
+Décret
+
+06.02.1991
+
+Franex, Murist Murist
+
+01.01.1992
+
+Décret
 
 21.05.1992
 
@@ -659,25 +552,30 @@ Blessens, Rue
 
 Rue
 
-01.01.1993 Décret
+01.01.1993
+
+Décret
 
 06.05.1993
 
-Chandon,
-Léchelles
+Chandon, Léchelles
 
 Léchelles
 
-01.09.1994 Décret
+01.09.1994
+
+Décret
 
 27.05.1994
 
-Farvagny-leGrand, Farvagnyle-Petit, Grenilles,
-Posat
+Farvagny-leGrand, Farvagny-le-Petit,
+Grenilles, Posat
 
 Farvagny
 
-01.01.1996 Décret
+01.01.1996
+
+Décret
 
 14.11.1995
 
@@ -685,22 +583,31 @@ Cormérod,
 Cournillens,
 Courtion, Misery
 
-Misery-Courtion 01.01.1997 Décret
+Misery-Courtion
+
+01.01.1997
+
+Décret
 
 24.09.1996
 
 Billens, Hennens
 
-Billens-Hennens 01.01.1998 Décret
+Billens-Hennens
+
+01.01.1998
+
+Décret
 
 20.05.1997
 
 Corpataux,
 Magnedens
 
-CorpatauxMagnedens
+Corpataux-Ma- 01.01.1999
+gnedens
 
-01.01.1999 Décret
+Décret
 
 02.02.1999
 
@@ -709,200 +616,197 @@ Kleingurmels
 
 Gurmels
 
-01.01.2000 Décret
+01.01.2000
+
+Décret
 
 11.02.2000
 
-01.01.2000 Décret
+Montagny-laVille, Montagny-les-Monts
+
+Montagny (FR) 01.01.2000
+
+Décret
 
 11.02.2000
-
-Montagny-la-Ville,
-Montagny-lesMontagny (FR)
-Monts
-3
-
-Forme
-
-Date
-
-112.51
-
-Noms des communes – O
-
-Acte d’approbation
-du Grand Conseil
-
-Noms des anciennes
-communes
-
-Noms des nouvelles
-communes
-
-Entrée
-en vigueur
 
 Corsalettes,
 Grolley
 
 Grolley
 
-01.01.2000 Décret
+01.01.2000
+
+Décret
 
 22.03.2000
 
-Marsens, Vuippens Marsens
+Marsens, Vuip- Marsens
+pens
 
-01.01.2001 Décret
+01.01.2001
+
+Décret
 
 11.02.2000
 
-Ecuvillens,
-Posieux
+Ecuvillens, Po- Hauterive (FR) 01.01.2001
+sieux
 
-Hauterive (FR)
-
-01.01.2001 Décret
+Décret
 
 17.10.2000
 
-Avry-sur-Matran,
-Corjolens
+Avry-sur-Ma- Avry
+tran, Corjolens
 
-Avry
+01.01.2001
 
-01.01.2001 Décret
+Décret
 
 16.11.2000
 
-Lentigny, Lovens,
-Onnens
+Lentigny, Lovens, Onnens
+
+01.01.2001
+
+Décret
+
+16.11.2000
+
+Saint-Aubin
+(FR)
 
 La Brillaz
 
-01.01.2001 Décret
-
-16.11.2000
-
-Chavannes-sousOrsonnens,
-Orsonnens,
-Villargiroud,
-Villarsiviriaux
-
-Villorsonnens
-
-01.01.2001 Décret
-
-16.11.2000
-
-Maules,
-Romanens,
-RueyresTreyfayes, Sâles
-
-Sâles
-
-01.01.2001 Décret
-
-14.12.2000
-
-Bionnens, Mossel,
-Ursy
-Ursy, Vauderens
-
-01.01.2001 Décret
-
-14.12.2000
-
-Gillarens,
-Promasens, Rue
-
-Rue
-
-01.01.2001 Décret
-
-14.12.2000
-
-Albeuve, Lessoc,
-Montbovon,
-Neirivue
-
-Haut-Intyamon
-
-01.01.2002 Décret
-
-18.09.2001
-
-01.01.2003 Décret
-
-17.09.2002
-
-Bonnefontaine,
-Essert, Montévraz,
-Oberried,
-Le Mouret
-Praroman,
-Zénauva
-4
-
-Forme
-
-Date
+7
 
 112.51
 
 Noms des communes – O
+Nom des anciennes communes
 
-Noms des anciennes
-communes
+Nom des nouvelles communes
 
-Noms des nouvelles
-communes
+Entrée en vigueur
 
-Entrée
-en vigueur
-
-Acte d’approbation
-du Grand Conseil
+Approbation du Approbation du
+Grand Conseil – Grand Conseil –
 Forme
-
 Date
 
-Avry-devant-Pont,
+Chavannessous-Orsonnens, Orsonnens, Villargiroud, Villarsiviriaux
+
+Villorsonnens
+
+01.01.2001
+
+Décret
+
+16.11.2000
+
+Maules, Roma- Sâles
+nens, RueyresTreyfayes,
+Sâles
+
+01.01.2001
+
+Décret
+
+14.12.2000
+
+Bionnens,
+Mossel, Ursy,
+Vauderens
+
+Ursy
+
+01.01.2001
+
+Décret
+
+14.12.2000
+
+Gillarens, Promasens, Rue
+
+Rue
+
+01.01.2001
+
+Décret
+
+14.12.2000
+
+Albeuve, Lessoc, Montbovon, Neirivue
+
+Haut-Intyamon 01.01.2002
+
+Décret
+
+18.09.2001
+
+Bonnefontaine, Le Mouret
+Essert, Montévraz, Oberried,
+Praroman, Zénauva
+
+01.01.2003
+
+Décret
+
+17.09.2002
+
+Avry-devantPont, Le Bry,
+Gumefens
+
+01.01.2003
+
+Décret
+
+17.09.2002
+
+01.01.2003
+
+Décret
+
+17.09.2002
+
 Pont-en-Ogoz
-Le Bry, Gumefens
 
-01.01.2003 Décret
+Gurmels, Gu- Gurmels
+schelmuth, Liebistorf, Wallenbuch
 
-17.09.2002
+8
 
-Gurmels,
-Guschelmuth,
-Liebistorf,
-Wallenbuch
+112.51
 
-01.01.2003 Décret
+Noms des communes – O
+Nom des anciennes communes
 
-17.09.2002
+Nom des nouvelles communes
 
-Les Ecasseys,
-Estévenens, La
+Entrée en vigueur
+
+Approbation du Approbation du
+Grand Conseil – Grand Conseil –
+Forme
+Date
+
+Les Ecasseys, Vuisternens01.01.2003
+Estévenens, La devant-Romont
 Joux, Lieffrens, La
-Magne,
-VuisternensSommentier,
-devant-Romont
-Villariaz,
-Vuisternensdevant-Romont
+Magne, Sommentier, Villariaz, Vuisternens-devantRomont
 
-01.01.2003 Décret
+Décret
 
 17.09.2002
 
-Estavayer-leGibloux, RueyresSaint-Laurent,
-Le Glèbe
-Villarlod,
-Villarsel-leGibloux
+Estavayer-leLe Glèbe
+Gibloux,
+Rueyres-SaintLaurent, Villarlod, Villarselle-Gibloux
 
-01.01.2003 Décret
+01.01.2003
+
+Décret
 
 14.11.2002
 
@@ -911,111 +815,120 @@ Courtepin
 
 Courtepin
 
-01.01.2003 Décret
+01.01.2003
+
+Décret
 
 14.11.2002
 
 La Corbaz,
-Cormagens,
-LossyFormangueires
-
 La Sonnaz
+Cormagens,
+Lossy-Formangueires
 
-01.01.2004 Décret
+01.01.2004
+
+Décret
 
 12.09.2003
 
 MannensGrandsivaz,
 Montagny
 
-Montagny (FR)
+Montagny (FR) 01.01.2004
 
-01.01.2004 Décret
+Décret
 
 12.09.2003
 
 Besencens,
-Fiaugères, SaintMartin
+Fiaugères,
+Saint-Martin
 
 Saint-Martin
 (FR)
 
-01.01.2004 Décret
+01.01.2004
+
+Décret
 
 12.09.2003
-
-Gurmels
-
-5
-
-112.51
-
-Noms des communes – O
-
-Acte d’approbation
-du Grand Conseil
-
-Noms des anciennes
-communes
-
-Noms des nouvelles
-communes
-
-Entrée
-en vigueur
 
 Bouloz, Pont,
 Porsel
 
 Le Flon
 
-01.01.2004 Décret
+01.01.2004
+
+Décret
 
 08.10.2003
 
-Enney,
-Estavannens,
-Villars-sous-Mont
+Enney, EstaBas-Intyamon
+vannens, Villars-sous-Mont
 
-Bas-Intyamon
+01.01.2004
 
-01.01.2004 Décret
+Décret
+
+06.11.2003
+
+Chavannes-les- Siviriez
+Forts, Prezvers-Siviriez,
+Siviriez, Villaraboud
+
+01.01.2004
+
+Décret
 
 06.11.2003
 
-Chavannes-lesForts, Prez-versSiviriez, Siviriez,
-Villaraboud
+9
 
-Siviriez
+112.51
 
-01.01.2004 Décret
+Noms des communes – O
+Nom des anciennes communes
 
-06.11.2003
+Nom des nouvelles communes
+
+Entrée en vigueur
+
+Approbation du Approbation du
+Grand Conseil – Grand Conseil –
+Forme
+Date
 
 La Neirigue,
+Vuisternens01.01.2004
 Vuisternensdevant-Romont
+devant-Romont
 
-Vuisternensdevant-Romont
-
-01.01.2004 Décret
+Décret
 
 06.11.2003
 
-Le Crêt,
-Grattavache,
-Progens
+Le Crêt, Grattavache, Progens
 
 La Verrerie
 
-01.01.2004 Décret
+01.01.2004
+
+Décret
 
 06.11.2003
 
-Aumont, Frasses,
-Granges-de-Vesin, Les Montets
-Montet (Broye)
+Aumont,
+Frasses,
+Granges-deVesin, Montet
+(Broye)
 
-01.01.2004 Décret
+Les Montets
+
+01.01.2004
+
+Décret
 
 02.12.2003
 
@@ -1023,15 +936,18 @@ Berlens, Mézières
 
 Mézières (FR)
 
-01.01.2004 Décret
+01.01.2004
+
+Décret
 
 02.12.2003
 
-Middes, Torny-leGrand
+Middes, Torny- Torny
+le-Grand
 
-Torny
+01.01.2004
 
-01.01.2004 Décret
+Décret
 
 02.12.2003
 
@@ -1039,16 +955,19 @@ Cugy, Vesin
 
 Cugy (FR)
 
-01.01.2005 Décret
+01.01.2005
+
+Décret
 
 15.06.2004
 
-Lussy,
-Villarimboud
+Lussy, Villarimboud
 
 La Folliaz
 
-01.01.2005 Décret
+01.01.2005
+
+Décret
 
 13.10.2004
 
@@ -1056,93 +975,103 @@ Cordast, Gurmels
 
 Gurmels
 
-01.01.2005 Décret
+01.01.2005
+
+Décret
 
 18.11.2004
 
 Delley, Portalban
 
-Delley-Portalban 01.01.2005 Décret
+Delley-Portalban
+
+01.01.2005
+
+Décret
 
 18.11.2004
 
-Chapelle (Broye),
-Cheiry
+Chapelle
+(Broye), Cheiry
 
 Cheiry
+
+01.01.2005
+
+Décret
 
 16.12.2004
 
-Forme
+Praratoud, Sur- Surpierre
+pierre
 
-01.01.2005 Décret
+01.01.2005
 
-6
+Décret
 
-Date
+16.12.2004
+
+Botterens, Vil- Botterens
+larbeney
+
+01.01.2006
+
+Décret
+
+18.11.2004
+
+Bulle, La Tour- Bulle
+de-Trême
+
+01.01.2006
+
+Décret
+
+18.11.2004
+
+Esmonts, Vuar- Vuarmarens
+marens
+
+01.01.2006
+
+Décret
+
+16.03.2005
+
+Autavaux, Forel, Montbrelloz
+
+01.01.2006
+
+Décret
+
+16.03.2005
+
+Vernay
+
+10
 
 112.51
 
 Noms des communes – O
+Nom des anciennes communes
 
-Acte d’approbation
-du Grand Conseil
+Nom des nouvelles communes
 
-Noms des anciennes
-communes
+Entrée en vigueur
 
-Noms des nouvelles
-communes
+Approbation du Approbation du
+Grand Conseil – Grand Conseil –
+Forme
+Date
 
-Entrée
-en vigueur
+Agriswil, Ried
+bei Kerzers
 
-Praratoud,
-Surpierre
+Ried bei Kerzers
 
-Surpierre
+01.01.2006
 
-01.01.2005 Décret
-
-16.12.2004
-
-Botterens,
-Villarbeney
-
-Botterens
-
-01.01.2006 Décret
-
-18.11.2004
-
-Bulle, La Tour-deBulle
-Trême
-
-01.01.2006 Décret
-
-18.11.2004
-
-Esmonts,
-Vuarmarens
-
-Vuarmarens
-
-01.01.2006 Décret
-
-16.03.2005
-
-Autavaux, Forel,
-Montbrelloz
-
-Vernay
-
-01.01.2006 Décret
-
-16.03.2005
-
-Agriswil, Ried bei
-Ried bei Kerzers 01.01.2006 Décret
-Kerzers
+Décret
 
 21.06.2005
 
@@ -1151,14 +1080,14 @@ Seiry
 
 Lully (FR)
 
-01.01.2006 Décret
+01.01.2006
+
+Décret
 
 21.06.2005
 
-Corbières,
-Villarvolard
-
-Corbières
+Corbières, Vil- Corbières
+larvolard
 
 01.01.2011
 
@@ -1166,9 +1095,8 @@ Loi
 
 12.11.2010
 
-Ursy, Vuarmarens
-
-Ursy
+Ursy, Vuarma- Ursy
+rens
 
 01.01.2012
 
@@ -1176,18 +1104,16 @@ Loi
 
 15.12.2010
 
-Estavayer-le-Lac,
-Font
+Estavayer-leLac, Font
 
-Estavayer-le-Lac 01.01.2012
+01.01.2012
 
 Loi
 
 20.01.2011
 
-Büchslen, Morat
-
-Morat
+Büchslen, Mo- Morat
+rat
 
 01.01.2013
 
@@ -1197,96 +1123,86 @@ Loi
 
 Cerniat, Charmey
 
-Val-de-Charmey 01.01.2014
+01.01.2014
 
 Loi
 
 09.10.2013
 
-CorpatauxMagnedens,
-Farvagny, Le
-Glèbe, Rossens,
-Vuisternens-enOgoz
+Corpataux-Ma- Gibloux
+gnedens, Farvagny, Le
+Glèbe, Rossens, Vuisternens-en-Ogoz
 
-Gibloux
+01.01.2016
 
 Loi
 
 20.05.2015
 
+Courlevon,
+Jeuss, Lurtigen, Morat,
+Salvenach
+
 01.01.2016
 
-7
+Loi
 
-Forme
+20.05.2015
 
-Date
+Domdidier,
+Belmont-Broye 01.01.2016
+Dompierre, Léchelles, Russy
+
+Loi
+
+20.05.2015
+
+Autafond, Bel- Belfaux
+faux
+
+01.01.2016
+
+Loi
+
+23.06.2015
+
+Bas-Vully,
+Haut-Vully
+
+01.01.2016
+
+Loi
+
+23.06.2015
+
+Estavayer-leLac
+
+Val-de-Charmey
+
+Morat
+
+Mont-Vully
+
+11
 
 112.51
 
 Noms des communes – O
+Nom des anciennes communes
 
-Noms des anciennes
-communes
+Nom des nouvelles communes
 
-Noms des nouvelles
-communes
+Entrée en vigueur
 
-Entrée
-en vigueur
-
-Courlevon, Jeuss,
-Lurtigen, Morat,
-Salvenach
-
-Morat
-
-Domdidier,
-Dompierre,
-Léchelles, Russy
-
-Belmont-Broye
-
-Acte d’approbation
-du Grand Conseil
+Approbation du Approbation du
+Grand Conseil – Grand Conseil –
 Forme
-
 Date
 
-01.01.2016
-
-Loi
-
-20.05.2015
-
-01.01.2016
-
-Loi
-
-20.05.2015
-
-Autafond, Belfaux Belfaux
-
-01.01.2016
-
-Loi
-
-23.06.2015
-
-Bas-Vully, HautVully
-
-Mont-Vully
-
-01.01.2016
-
-Loi
-
-23.06.2015
-
 Bussy (FR),
-Estavayer-le-Lac,
-Morens (FR),
-Murist, Rueyresles-Prés, Vernay,
+Estavayer-leLac, Morens
+(FR), Murist,
+Rueyres-lesPrés, Vernay,
 Vuissens
 
 Estavayer
@@ -1297,8 +1213,7 @@ Loi
 
 13.10.2015
 
-Surpierre,
-Villeneuve (FR)
+Surpierre, Villeneuve (FR)
 
 Surpierre
 
@@ -1320,8 +1235,10 @@ Loi
 16.12.2015
 
 Oberschrot,
+Plaffeien,
+Zumholz
+
 Plaffeien
-Plaffeien, Zumholz
 
 01.01.2017
 
@@ -1330,11 +1247,8 @@ Loi
 16.12.2015
 
 Barberêche,
-Courtepin,
-Villarepos,
-Wallenried
-
 Courtepin
+Courtepin, Villarepos, Wallenried
 
 01.01.2017
 
@@ -1342,68 +1256,94 @@ Loi
 
 16.12.2015
 
-Châbles, Cheyres
+Châbles,
+Cheyres
 
-Cheyres-Châbles 01.01.2017
+01.01.2017
 
 Loi
 
 16.12.2015
 
-Corserey, Noréaz,
-Prez-vers-Noréaz
+Corserey, No- Prez
+réaz, Prez-versNoréaz
 
-Prez
+01.01.2020
 
-01.01.2020 Décret
+Décret
 
 25.06.2019
 
-8
+La Folliaz, Vil- Villaz
+laz-Saint-Pierre
+
+01.01.2020
+
+Décret
+
+25.06.2019
+
+Alterswil, St.
+Antoni, Tafers
+
+Tafers
+
+01.01.2021
+
+Décret
+
+17.12.2019
+
+Arconciel,
+Ependes, Senèdes
+
+Bois-d'Amont
+
+01.01.2021
+
+Décret
+
+27.05.2020
+
+Cheiry, Surpierre
+
+Surpierre
+
+01.01.2021
+
+Décret
+
+27.05.2020
+
+CheyresChâbles
+
+Art. A1-3 Changements de noms de communes
+1
+Les changements de noms de communes ont entraîné les mutations suivantes:
+
+12
 
 112.51
 
 Noms des communes – O
-
-Noms des anciennes
-communes
-
-Noms des nouvelles
-communes
-
-La Folliaz, VillazVillaz
-Saint-Pierre
-
-Entrée
-en vigueur
-
-Acte d’approbation
-du Grand Conseil
-Forme
-
-01.01.2020 Décret
-
-Date
-
-25.06.2019
-
-3. Mutations dues à des changements de nom d’une commune
-Entrée
-en vigueur
-
-Date de l’arrêté
-d’approbation
-du Conseil d’Etat
-
-Ancien nom
-de commune
+Ancien nom de
+la commune
 
 Nouveau nom
-de commune
+de la commune
+
+Entrée en vigueur
+
+Approbation du Approbation du
+Conseil d'Etat – Conseil d'Etat –
+Forme
+Date
 
 Wünnewil
 
 Wünnewil-Flamatt
+
+Arrêté
 
 26.12.1973
 
@@ -1411,12 +1351,186 @@ Vully-le-Bas
 
 Bas-Vully
 
+Arrêté
+
 24.05.1977
 
 Vully-le-Haut
 
 Haut-Vully
 
+Arrêté
+
 24.05.1977
 
-9
+ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
+Annexe 1:
+
+…
+
+13
+
+112.51
+
+Noms des communes – O
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+24.11.2015
+31.10.2016
+31.10.2016
+31.10.2016
+31.10.2016
+31.10.2016
+27.08.2019
+27.08.2019
+27.08.2019
+17.08.2020
+17.08.2020
+17.08.2020
+17.08.2020
+
+Acte
+Art. 3
+Art. 4
+Art. 6
+Art. 8
+Annexe 1
+Art. 3 al. 1
+Art. 7 al. 1
+Annexe 1
+Art. 3 al. 1
+Art. 4 al. 1
+Art. 8 al. 1
+Annexe 1
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+modifié
+contenu modifié
+modifié
+modifié
+contenu modifié
+modifié
+modifié
+modifié
+titre et contenu modifiés
+
+Entrée en
+vigueur
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.2016
+01.01.2017
+01.01.2020
+01.01.2021
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2020
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2020
+01.01.2021
+
+Source (ROF depuis 2002)
+
+2015_119
+2016_134
+2016_134
+2016_134
+2016_134
+2016_134
+2019_067
+2019_067
+2019_067
+2020_091
+2020_091
+2020_091
+2020_091
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 1
+Art. 4
+Art. 4 al. 1
+Art. 6
+Art. 7 al. 1
+Art. 8
+Art. 8 al. 1
+Annexe 1
+Annexe 1
+Annexe 1
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+contenu modifié
+contenu modifié
+titre et contenu modifiés
+
+Adoption
+24.11.2015
+31.10.2016
+27.08.2019
+17.08.2020
+31.10.2016
+17.08.2020
+31.10.2016
+27.08.2019
+31.10.2016
+17.08.2020
+31.10.2016
+27.08.2019
+17.08.2020
+
+14
+
+2015_119
+2016_134
+2019_067
+2020_091
+2016_134
+2020_091
+2016_134
+2019_067
+2016_134
+2020_091
+2016_134
+2019_067
+2020_091
