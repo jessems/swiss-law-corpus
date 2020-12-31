@@ -5,233 +5,118 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Ordonnance du DFI du 18 octobre 2011 sur les réserves dans l'assurance-maladie sociale (ORe-DFI)"
 short: "ORe-DFI"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20200101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-676-20210101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance du DFI
-sur les réserves dans l’assurance-maladie sociale
-
 832.102.15
+
+Ordonnance du DFI<br>sur les réserves dans l’assurance-maladie sociale
 
 (ORe-DFI)
-du 18 octobre 2011 (Etat le 1er janvier 2020)
+
+du 18 octobre 2011 (État le 1<sup>er</sup> janvier 2021)
 
 Le Département fédéral de l’intérieur (DFI),
-vu les art. 10, al. 5, 11, al. 2, et 13, al. 3, de l’ordonnance du 18 novembre 2015
-sur la surveillance de l’assurance-maladie sociale (OSAMal)1,2
+
+vu les art. 10, al. 5, 11, al. 2, et 13, al. 3, de l’ordonnance du 18 novembre 2015 sur la surveillance de l’assurance‑maladie sociale (OSAMal)[^1],[^2]
+
 arrête:
 
-Section 1
+# Section 1 Évaluation des actifs et des engagements
 
-Évaluation des actifs et des engagements
+###### Art. 1 Évaluation des actifs
 
-Art. 1
+<sup>1</sup> Sont notamment considérés comme actifs pour lesquels il existe une valeur de marché sûre les espèces, les emprunts d’État et les actions cotées en bourse.
 
-Évaluation des actifs
+<sup>2</sup> Seuls les instruments financiers cotés sont considérés comme actifs comparables au sens de l’art. 10, al. 2, OSAMal[^3].
 
-1 Sont notamment considérés comme actifs pour lesquels il existe une valeur de
+<sup>3</sup>
 
-marché sûre les espèces, les emprunts d’État et les actions cotées en bourse.
-2 Seuls les instruments financiers cotés sont considérés comme actifs comparables
+S’il n’existe pas d’actifs comparables, la valeur proche du marché peut être déterminée sur la base d’un modèle:
 
-au sens de l’art. 10, al. 2, OSAMal3.
-3 S’il n’existe pas d’actifs comparables, la valeur proche du marché peut être déter-
+- a. reconnu actuariellement;
+- b. reposant dans la mesure du possible sur des grandeurs du marché observées, et
+- c. intégré dans les processus internes de l’entreprise d’assurance.
 
-minée sur la base d’un modèle:
-a.
+###### Art. 2 Évaluation des engagements
 
-reconnu actuariellement;
+<sup>1</sup> Sont notamment considérés comme des engagements les comptes à payer, les comptes de régularisation passifs et les provisions.
 
-b.
+<sup>2</sup> Une provision appropriée doit être constituée pour les engagements encore à payer.
 
-reposant dans la mesure du possible sur des grandeurs du marché observées,
-et
+<sup>3</sup> L’évaluation doit se rapporter exclusivement à l’espérance mathématique des engagements. Elle ne peut comprendre ni suppléments implicites ou explicites de sécurité ou de fluctuation, ni d’autres suppléments pour le risque d’assurance ou les risques des placements de capitaux.
 
-c.
+# Section 2 Modèle pour le calcul du niveau minimal des réserves
 
-intégré dans les processus internes de l’entreprise d’assurance.
+###### Art. 3 Risque actuariel
 
-Art. 2
+<sup>1</sup> Le risque actuariel est quantifié sur une année normale.
 
-Évaluation des engagements
+<sup>2</sup> Il est calculé séparément pour l’assurance obligatoire des soins, l’assurance d’indemnités journalières (individuelle et collective) et pour la réassurance selon l’art. 28 de la loi fédérale du 26 septembre 2014 sur l’assurance-maladie sociale (LSAMal)[^4] [^5].
 
-1 Sont notamment considérés comme des engagements les comptes à payer, les
+<sup>3</sup> La répartition du résultat actuariel possible est estimée sur la base d’une loi de Gauss. Sa moyenne correspond au résultat prévu par l’assureur au début de l’année. La variance est calculée pour chaque branche d’assurance mentionnée à l’al. 2, en tenant compte du risque de fluctuations aléatoires dans les prestations ainsi que d’une évolution inattendue des prestations et de la compensation des risques.
 
-comptes de régularisation passifs et les provisions.
-2 Une provision appropriée doit être constituée pour les engagements encore à payer.
-3 L’évaluation
+<sup>4</sup> Si l’assureur a fait réassurer des prestations selon l’art. 28 LSAMal[^6], la diminution du risque qui en résulte sera prise en compte.
 
-doit se rapporter exclusivement à l’espérance mathématique des
-engagements. Elle ne peut comprendre ni suppléments implicites ou explicites de
-sécurité ou de fluctuation, ni d’autres suppléments pour le risque d’assurance ou les
-risques des placements de capitaux.
+###### Art. 4 Risque de marché
 
-RO 2011 4767
-1
-RS 832.121
-2
-Nouvelle teneur selon l’art. 3 de l’O du DFI du 25 nov. 2015 sur les régions de primes, en
-vigueur depuis le 1er janv. 2016 (RO 2015 5099).
-3
-Le renvoi a été adapté au 1er janv. 2016 en application de l’art. 12 al. 2 de la LF du
-18 juin 2004 sur les publications officielles (RS 170.512).
+<sup>1</sup> Le risque de marché est quantifié sur une année normale.
 
-1
+<sup>2</sup> La quantification du risque de marché tient compte du risque de fluctuation possible des taux d’intérêts, du cours des actions, des taux de change, des prix de l’immobilier et des grandeurs du marché comparables pour les actifs et pour les passifs.
 
-832.102.15
+<sup>3</sup> La répartition du résultat possible du marché financier est estimée sur la base d’une loi de Gauss. Sa moyenne correspond au résultat prévu par l’assureur au début de l’année. La variance est calculée sur la base des facteurs de risque mentionnés à l’al. 2.
 
-Assurance en cas de maladie et d’accidents
+###### Art. 5 Risque de crédit
 
-Section 2
+Le risque de crédit comprend les risques de solvabilité et de défaillance que l’assureur doit prendre en compte pour les créances envers les tiers, notamment pour les emprunts d’État ou pour les créances envers des clients ou des réassureurs.
 
-Modèle pour le calcul du niveau minimal des réserves
+###### Art. 6 Scénarios
 
-Art. 3
+<sup>1</sup> Afin de couvrir les risques qui ont des effets plus négatifs sur l’évaluation des actifs ou des passifs que les risques d’une année normale, des événements hypothétiques ou des combinaisons d’événements (scénarios) sont définis et leurs probabilités respectives de survenance sont déterminées.
 
-Risque actuariel
+<sup>2</sup> L’Office fédéral de la santé publique (OFSP) peut autoriser un assureur, à sa demande, à évaluer les scénarios selon des méthodes simplifiées.
 
-1 Le risque actuariel est quantifié sur une année normale.
-2 Il
+###### Art. 7 Procédure d’agrégation
 
-est calculé séparément pour l’assurance obligatoire des soins, l’assurance
-d’indemnités journalières (individuelle et collective) et pour la réassurance selon
-l’art. 28 de la loi fédérale du 26 septembre 2014 sur l’assurance-maladie sociale
-(LSAMal)4 5.
+<sup>1</sup> L’agrégation des répartitions résultant de la quantification du risque actuariel et du risque de marché s’effectue en considérant ces deux risques comme indépendants l’un de l’autre.
 
-3 La répartition du résultat actuariel possible est estimée sur la base d’une loi de
+<sup>2</sup> Les résultats de l’évaluation des scénarios sont pris en compte avec leurs probabilités de survenance.
 
-Gauss. Sa moyenne correspond au résultat prévu par l’assureur au début de l’année.
-La variance est calculée pour chaque branche d’assurance mentionnée à l’al. 2, en
-tenant compte du risque de fluctuations aléatoires dans les prestations ainsi que
-d’une évolution inattendue des prestations et de la compensation des risques.
-4 Si l’assureur a fait réassurer des prestations selon l’art. 28 LSAMal6, la diminution
-du risque qui en résulte sera prise en compte.
+<sup>3</sup> La répartition des réserves possibles à la fin de l’année se détermine sur la base des réserves disponibles au début de l’année, compte tenu de la répartition du risque agrégé selon les al. 1 et 2, et déduction faite d’un montant couvrant le risque de crédit.
 
-Art. 4
+###### Art. 8[^7] Formulaire électronique
 
-Risque de marché
+Les détails du modèle utilisé pour le calcul du niveau minimal des réserves sont décrits dans un formulaire électronique. Le formulaire est prévu en annexe.
 
-1 Le risque de marché est quantifié sur une année normale.
-2 La quantification du risque de marché tient compte du risque de fluctuation pos-
+# Section 3 Délai pour la présentation du rapport
 
-sible des taux d’intérêts, du cours des actions, des taux de change, des prix de
-l’immobilier et des grandeurs du marché comparables pour les actifs et pour les
-passifs.
-3 La répartition du résultat possible du marché financier est estimée sur la base d’une
+###### Art. 9
 
-loi de Gauss. Sa moyenne correspond au résultat prévu par l’assureur au début de
-l’année. La variance est calculée sur la base des facteurs de risque mentionnés à
-l’al. 2.
-Art. 5
+Le rapport sur le test de solvabilité, accompagné du formulaire électronique prévu à l’art. 8, doit être remis chaque année à l’OFSP au 30 avril de l’exercice sous revue au plus tard.
 
-Risque de crédit
+# Section 4 Dispositions finales
 
-Le risque de crédit comprend les risques de solvabilité et de défaillance que
-l’assureur doit prendre en compte pour les créances envers les tiers, notamment pour
-les emprunts d’État ou pour les créances envers des clients ou des réassureurs.
-Art. 6
+###### Art. 10 Disposition transitoire
 
-Scénarios
+Pendant les trois premières années suivant l’entrée en vigueur de la présente ordonnance, l’OFSP peut accorder sur requête, selon l’art. 9, un délai supplémentaire de deux mois au maximum pour la présentation du rapport.
 
-1 Afin de couvrir les risques qui ont des effets plus négatifs sur l’évaluation des
+###### Art. 11 Entrée en vigueur
 
-actifs ou des passifs que les risques d’une année normale, des événements hypothétiques ou des combinaisons d’événements (scénarios) sont définis et leurs probabilités respectives de survenance sont déterminées.
-4
-5
-6
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2012.
 
-2
+Annexe
 
-RS 832.12
-Le renvoi a été adapté au 1er janv. 2016 en application de l’art. 12 al. 2 de la LF du
-18 juin 2004 sur les publications officielles (RS 170.512).
-Le renvoi a été adapté au 1er janv. 2016 en application de l’art. 12 al. 2 de la LF du
-18 juin 2004 sur les publications officielles (RS 170.512).
-
-Réserves dans l’assurance-maladie sociale. O du DFI
-
-832.102.15
-
-2 L’Office fédéral de la santé publique (OFSP) peut autoriser un assureur, à sa
-
-demande, à évaluer les scénarios selon des méthodes simplifiées.
-Art. 7
-
-Procédure d’agrégation
-
-1 L’agrégation des répartitions résultant de la quantification du risque actuariel et du
-
-risque de marché s’effectue en considérant ces deux risques comme indépendants
-l’un de l’autre.
-2 Les résultats de l’évaluation des scénarios sont pris en compte avec leurs probabi-
-
-lités de survenance.
-3 La répartition des réserves possibles à la fin de l’année se détermine sur la base des
-
-réserves disponibles au début de l’année, compte tenu de la répartition du risque
-agrégé selon les al. 1 et 2, et déduction faite d’un montant couvrant le risque de
-crédit.
-Art. 87
-
-Formulaire électronique
-
-Les détails du modèle utilisé pour le calcul du niveau minimal des réserves sont
-décrits dans un formulaire électronique. Le formulaire est prévu en annexe.
-
-Section 3
-
-Délai pour la présentation du rapport
-
-Art. 9
-Le rapport sur le test de solvabilité, accompagné du formulaire électronique prévu à
-l’art. 8, doit être remis chaque année à l’OFSP au 30 avril de l’exercice sous revue
-au plus tard.
-
-Section 4
-
-Dispositions finales
-
-Art. 10
-
-Disposition transitoire
-
-Pendant les trois premières années suivant l’entrée en vigueur de la présente ordonnance, l’OFSP peut accorder sur requête, selon l’art. 9, un délai supplémentaire de
-deux mois au maximum pour la présentation du rapport.
-Art. 11
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2012.
-
-7
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6257).
-
-3
-
-832.102.15
-
-Assurance en cas de maladie et d’accidents
-
-Annexe8
 (art. 8)
 
-Formulaire électronique pour le calcul
-du niveau minimal des réserves9
+# Formulaire électronique pour le calcul du niveau minimal des réserves<sup>[^8]</sup>
 
-8
-
-9
-
-4
-
-Introduite par le ch. II de l’O du DFI du 5 déc. 2011 (RO 2011 6257). Nouvelle teneur
-selon le ch. I de l’O du DFI du 6 sept. 2019, en vigueur depuis le 1er janv. 2020
-(RO 2019 2965).
-Conformément à l’art. 5, al. 1, let. c, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), le formulaire électronique n’est pas publié au RO. Il peut être consulté à l’adresse suivante: www.ofsp.admin.ch > Thèmes > Assurances >
-Assurance-maladie > Assureurs et surveillance > Présentation des rapports >
-Test de solvabilité LAMal.
-La version en vigueur est celle du 6 septembre 2019.
+[^1]: RS 832.121
+[^2]: Nouvelle teneur selon l’art. 3 de l’O du DFI du 25 nov. 2015 sur les régions de primes, en vigueur depuis le 1er janv. 2016 (RO 2015 5099).
+[^3]: Le renvoi a été adapté au 1er janv. 2016 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^4]: RS 832.12
+[^5]: Le renvoi a été adapté au 1er janv. 2016 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^6]: Le renvoi a été adapté au 1er janv. 2016 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6257).
+[^8]: Conformément à l’art. 5, al. 1, let. c, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), le formulaire électronique n’est pas publié dans le RO. Il peut être consulté sous www.ofsp.admin.ch > Assurances > Assurance-maladie > Assureurs et surveillance > Présentation des rapports > Test de solvabilité LAMal. La version en vigueur est celle du 6 novembre 2020.
