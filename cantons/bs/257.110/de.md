@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188876/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/215158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ermittlungsverfahren: Verordnung
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 1. Juli 2020)
+Vom 21. Dezember 2010 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 1) sowie §§ 7, 12, 19 und 28 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG StPO) vom 13. Oktober 2010 2),
 beschliesst:
@@ -69,7 +69,9 @@ nach den Bestimmungen der Art. 306 und 307 StPO.
 
 SR 312.0.
 SG 257.100.
-§ 2 Abs. 3: Reglement über die Zuständigkeit der Bereiche Recht, Bevölkerungsdienste und Migration sowie Rettung zur Durchführung des poli zeilichen Ermittlungsverfahrens bei Übertretungen vom 18. 2. 2014. Dieses Reglement kann unter http://www.jsd.bs.ch/dokumente.htm eingesehen werden.
+Justiz- und Sicherheitsdepartement: Weisung über die Zuständigkeit betreffend die Ermittlungsverfahren bei Übertretungen (Reglement) vom
+1. 10. 2021. Diese Weisung kann eingesehen werden unter: https://my.intranet.bs.ch/jsd/departement/Shared%20Documents/Weisungen/
+211001_Verfahrensweisung.pdf
 Eingefügt am 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
 
 1
@@ -106,15 +108,18 @@ StPO.
 Die Überweisung mit Antrag enthält:
 a)
 die Personalien der beschuldigten Person;
-b) die Angabe der Straftatbestände und der anwendbaren Gesetzesbestimmungen;
+b)
+die Angabe der Straftatbestände und der anwendbaren Gesetzesbestimmungen;
 c)
 die Beschreibung der vorgeworfenen Taten, namentlich Ort, Zeit, Art und Folgen der Tatausführung;
-d) die Auflistung der sichergestellten und beschlagnahmten Gegenstände und Vermögenswerte;
+d)
+die Auflistung der sichergestellten und beschlagnahmten Gegenstände und Vermögenswerte;
 e)
-den Antrag, das Verfahren einzustellen, einen Strafbefehl zu erlassen oder Anklage zu erhe ben;
+den Antrag, das Verfahren einzustellen, einen Strafbefehl zu erlassen oder Anklage zu er heben;
 f)
 den allfälligen Antrag zu den Sanktionen;
-g) die Aufstellung über die Verfahrenskosten.
+g)
+die Aufstellung über die Verfahrenskosten.
 1
 
 Die Überweisung mit Antrag ist der beschuldigten Person durch die überweisende Strafverfolgungsbehörde anzukündigen.
@@ -328,7 +333,7 @@ Ausländer- und Integrationsgesetz
 
 1)
 
-Anhang in der Fassung des RRB vom 5. 5. 2020 (in Kraft seit 1. 7. 2020).
+Anhang in der Fassung des RRB vom 08. 12. 2020 (in Kraft seit 01. 01. 2021).
 
 1
 
@@ -889,9 +894,8 @@ Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen T
 
 ED
 
-Spielcasinogesetz (SG 569.300)
-
-18
+Einführungsgesetz zum Bundesgesetz 10
+über Geldspiele (SG 561.105)
 
 JSD
 
@@ -902,12 +906,11 @@ Gasttaxe (SG 650.400)
 
 WSU
 
-Gesetz über die Nutzung des öffentlichen Raumes (SG 724.100)
+Gesetz über die Nutzung des öffentli-
 
 48
 
 BVD
-
 5
 
 Anhang 2 257.110
@@ -1033,6 +1036,8 @@ Parkraumbewirtschaftung (SG 952.560) 20
 
 JSD
 
+chen Raumes (SG 724.100)
+
 Interkantonale Vereinbarungen (Konkordate)
 Interkantonale Vereinbarung über die
 Anerkennung von Ausbildungsabschlüssen (SG 419.900)
@@ -1045,9 +1050,7 @@ Rheinhafen-Vertrag (SG 955.400)
 
 35
 
-Schweizerische Rheinhäfen (SRH)
-
-6
+Schweizerische Rheinhä6
 
 Anhang 2 257.110
 
@@ -1058,7 +1061,9 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
+fen (SRH)
 
+Kommunale Erlasse
 Ordnung betreffend Gartenarbeiten mit
 motorisch betriebenen Geräten
 (BeE 253.150)
@@ -1119,8 +1124,6 @@ Abfallordnung (RiE 786.100)
 25
 
 Gemeinde Riehen
-
-Kommunale Erlasse
 
 Abkürzungen:
 BeE Gesetzessammlung der Einwohnergemeinde Bettingen
