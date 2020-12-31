@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2020-01-29"
-source: "https://www.lexfind.ch/tolv/188078/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-29 janvier 2020
+1er janvier 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -65,8 +65,7 @@ Les départements disposent:
 a) d'un secrétariat général chargé des tâches de coordination, de planification,
 de conseil et d'information;
 b) des services nécessaires à l'exécution de leurs tâches;
-c) des établissements, institutions et autres organismes qui leur sont
-rattachés.
+c) des établissements, institutions et autres organismes qui leur sont rattachés.
 2
 
 La chancellerie d'Etat dispose des services nécessaires à l'exécution de ses
@@ -99,19 +98,19 @@ justice, de la
 sécurité et de la
 culture
 
-Art. 53) Le Département de la justice, de la sécurité et de la culture assume
-les tâches dévolues à l'Etat dans les domaines de la justice, de la police, de la
+Art. 53) Le Département de la justice, de la sécurité et de la culture assume les
+tâches dévolues à l'Etat dans les domaines de la justice, de la police, de la
 sécurité civile et militaire, de l'exécution des peines, des poursuites et faillites,
 de la culture et du sport, ainsi qu'en matière de services juridiques, de
 ressources humaines, des institutions politiques et de caisse de pensions.
 
 Département de
 Art. 64) Le Département de l’éducation et de la famille (DEF) assume les
-l'éducation et de la tâches dévolues à l’Etat dans les domaines de l’éducation et de la formation,
+l'éducation et de la tâches dévolues à l’Etat dans les domaines de l’éducation et de la formation, de
 famille
 
-de la protection de l’adulte et de l’enfant, des institutions d’éducation
-spécialisée, ainsi qu'en matière de politique familiale et d'égalité.
+la protection de l’adulte et de l’enfant, des institutions d’éducation spécialisée,
+ainsi qu'en matière de politique familiale et d'égalité.
 
 Département du
 développement
@@ -130,14 +129,14 @@ Département de
 l'économie et de
 l'action sociale
 
-Art. 8 Le Département de l’économie et de l'action sociale (DEAS) assume
-les tâches dévolues à l’Etat dans les domaines du développement et de la
-promotion de l’économie et du tourisme, du registre du commerce, de la
-politique régionale, de la statistique, de l’emploi et de la lutte contre le
-chômage, de l’intégration professionnelle, des migrations, de l’intégration des
-étrangers et de la prévention du racisme, de la protection des travailleurs, des
-assurances sociales fédérales AVS, AI et APG, des allocations familiales, ainsi
-qu'en matière d'action sociale et d'assurance-maladie.
+Art. 8 Le Département de l’économie et de l'action sociale (DEAS) assume les
+tâches dévolues à l’Etat dans les domaines du développement et de la
+promotion de l’économie et du tourisme, du registre du commerce, de la politique
+régionale, de la statistique, de l’emploi et de la lutte contre le chômage, de
+l’intégration professionnelle, des migrations, de l’intégration des étrangers et de
+la prévention du racisme, de la protection des travailleurs, des assurances
+sociales fédérales AVS, AI et APG, des allocations familiales, ainsi qu'en
+matière d'action sociale et d'assurance-maladie.
 
 Chancellerie d'Etat Art. 9
 
@@ -181,11 +180,11 @@ départements et de la chancellerie d'Etat, du 28 mai 20136);
 des
 
 c) arrêté portant adaptation provisoire de la réglementation cantonale à l'arrêté
-fixant provisoirement les attributions et l'organisation des départements et
-de la chancellerie d'Etat, du 28 mai 20137);
+fixant provisoirement les attributions et l'organisation des départements et de
+la chancellerie d'Etat, du 28 mai 20137);
 d) arrêté complémentaire portant adaptation provisoire de la réglementation
-cantonale à l'arrêté fixant provisoirement les attributions et l'organisation
-des départements et de la chancellerie d'Etat, du 17 juin 20138);
+cantonale à l'arrêté fixant provisoirement les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 17 juin 20138);
 e) règlement d'organisation du Département de la justice, de la sécurité et des
 finances, du 20 février 20069) (RSN 152.100.01);
 f) arrêté instituant le Département de la justice, de la sécurité et des finances
@@ -194,21 +193,18 @@ mai 200510) (RSN 152.100.010);
 g) arrêté instituant le Département de la justice, de la sécurité et des finances
 comme autorité cantonale de surveillance de l'état civil, du 25 mai 200511)
 (RSN 152.100.011);
-h) règlement d'organisation du Département de la santé et des affaires
-sociales, du 24 mars 201012) (RSN 152.100.02);
+h) règlement d'organisation du Département de la santé et des affaires sociales,
+du 24 mars 201012) (RSN 152.100.02);
 i) règlement d'organisation du Département de la gestion du territoire, du 8
 mars 200613) (RSN 152.100.03);
 j) arrêté instituant le Département de la gestion du territoire comme autorité
-cantonale de surveillance en matière d'exécution de la législation fédérale
-sur le droit foncier rural, du 25 mai 200514) (RSN 152.100.030);
+cantonale de surveillance en matière d'exécution de la législation fédérale sur
+le droit foncier rural, du 25 mai 200514) (RSN 152.100.030);
 k) arrêté instituant le Département de la gestion du territoire comme autorité
 cantonale de surveillance du registre foncier, du 25 mai 200515) (RSN
 152.100.031);
 l) règlement d'organisation du Département de l'économie, du 10 décembre
 200716) (RSN 152.100.04);
-m) arrêté instituant le Département de l'économie comme autorité cantonale
-inférieure de surveillance des offices des poursuites et des faillites, du 25
-mai 200517) (RSN 152.100.040);
 
 5)
 
@@ -229,27 +225,26 @@ FO 2013 N° 22
 3
 
 152.100.0
+m) arrêté instituant le Département de l'économie comme autorité cantonale
+inférieure de surveillance des offices des poursuites et des faillites, du 25 mai
+200517) (RSN 152.100.040);
 n) arrêté instituant le Département de l'économie comme autorité cantonale de
-surveillance du registre du commerce, du 25 mai 200518) (RSN
-152.100.041);
-o) règlement d'organisation du Département de l'éducation, de la culture et
-des sports, du 18 octobre 200619) (RSN 152.100.05);
-p) règlement d'organisation de la chancellerie d'Etat, du 14 février 2007 20)
-(RSN 152.100.06).
-Adaptation du droit Art. 12
+surveillance du registre du commerce, du 25 mai 200518) (RSN 152.100.041);
+o) règlement d'organisation du Département de l'éducation, de la culture et des
+sports, du 18 octobre 200619) (RSN 152.100.05);
+p) règlement d'organisation de la chancellerie d'Etat, du 14 février 200720) (RSN
+152.100.06).
+Adaptation du droit Art. 12 1Le service juridique de l'Etat est chargé d'adapter, sans procédure
 en vigueur
-
-1
-
-Entrée en vigueur
-
-1
-
-Le service juridique de l'Etat est chargé d'adapter, sans procédure
 formelle, les actes du Conseil d'Etat figurant au Recueil systématique de la
+
 législation neuchâteloise (RSN) à la nouvelle dénomination des départements
 et à leurs nouvelles attributions.
+Entrée en vigueur
+
 Art. 13
+
+1
 
 Le présent arrêté entre en vigueur le 1er août 2013.
 
@@ -315,9 +310,9 @@ Service d’accompagnement et d’hébergement de l’adulte (SAHA)
 22)
 
 Teneur selon A du 29 janvier 2020 (FO 2020 N° 5) avec effet immédiat
-Teneur selon A du 27 novembre 2013 (FO 2013 N° 48) avec effet immédiat, A du 19
-novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 er septembre 2014 et A du 30 mai
-2017 (FO 2017 N° 22) avec effet au 1er juin 2017
+Teneur selon A du 27 novembre 2013 (FO 2013 N° 48) avec effet immédiat, A du 19 novembre
+2014 (FO 2014 N° 47) avec effet rétroactif au 1 er septembre 2014 et A du 30 mai 2017 (FO
+2017 N° 22) avec effet au 1er juin 2017
 
 5
 
@@ -337,8 +332,8 @@ Service juridique
 Département de l'éducation et de la famille (DEF)23)
 Secrétariat général
 Caisse de remplacement
-Centre d'accompagnement et de prévention pour les professionnels des
-établissements scolaires (CAPPES)
+Centre d'accompagnement et de prévention pour les professionnels des établissements
+scolaires (CAPPES)
 Office de la politique familiale et de l'égalité
 Service de l'enseignement obligatoire
 Office de la pédagogie et de la scolarité
@@ -356,21 +351,7 @@ Office de protection de l'adulte
 Office des structures d'accueil extrafamilial et des institutions d’éducation spécialisée
 (OSAE)
 
-Département
-(DDTE)24)
-
-du
-
-développement
-
-territorial
-
-et
-
-de
-
-l'environnement
-
+Département du développement territorial et de l'environnement (DDTE) 24)
 Secrétariat général
 Service de l'aménagement du territoire
 Service des transports
@@ -383,6 +364,7 @@ Service de la faune, des forêts et de la nature
 Service de l'agriculture
 Office des améliorations structurelles
 Office des paiements directs
+Office de la viticulture et de l’agroécologie
 23)
 24)
 
@@ -394,12 +376,11 @@ Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet au 19 octobre 2015
 2020 N° 15) avec effet rétroactif au 1er janvier 2020
 
 152.100.0
-Office de la viticulture et de l’agroécologie
 Evologia
 Service de la consommation et des affaires vétérinaires
 Service de la géomatique et du registre foncier
 
-Département de l'économie et de l'action sociale (DEAS) 25)
+Département de l'économie et de l'action sociale (DEAS)25)
 Secrétariat général
 Office de conciliation en matière du travail
 Service de l'économie
@@ -408,11 +389,13 @@ Service de l'emploi
 Office du marché du travail
 Office des relations et des conditions de travail
 Service des migrations
+Direction juridique
+Direction finances et administration
 Office du séjour et de l'établissement
 Office de la main-d'œuvre
-Office de l'asile en premier accueil
-Office de l'asile en second accueil
-Direction juridique
+Office social de l'asile en premier accueil
+Office social de l'asile en second accueil
+Office de l’intégration et de la formation du domaine de l’asile
 Service de la cohésion multiculturelle
 Service de l'action sociale
 Office de l'aide sociale
@@ -427,7 +410,8 @@ Service d'achat, de logistique et des imprimés
 
 25)
 
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017 et A du 19
-décembre 2018 (FO 2018 N° 51) avec effet au 1er janvier 2019
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1er mai 2017, A du 19 décembre
+2018 (FO 2018 N° 51) avec effet au 1er janvier 2019 et A du 16 décembre 2020 (FO 2020 N°
+51) avec effet au 1er janvier 2021
 
 7
