@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "de"
-version: "2020-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.37/versions/6438/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.37/versions/6688/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Referenztarife der Spitäler und Geburtshäuser
 
-vom 07.01.2020 (Fassung in Kraft getreten am 01.04.2020)
+vom 09.12.2020 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -25,7 +25,7 @@ Nach Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG müssen der Versicherer und d
 
 Deshalb müssen Referenztarife festgelegt werden.
 
-Aufgrund der Anpassung der Tarife, auf denen die Berechnung der Referenztarife beruht, wurden sowohl der Referenztarif (*Base Rate*) für Leistungen, die von einem Spital oder Geburtshaus des Kantons Freiburg, das in der Freiburger Spitalliste verzeichnet ist, erbracht werden können, als auch die Tagespauschalen für die kardiovaskuläre Rehabilitation und die Rehabilitation von Paraplegikern angepasst.
+Aufgrund der Anpassung der Parameter, auf denen die Berechnung der Referenztarife beruht, werden sowohl der Referenztarif (Baserate) für Leistungen, die von einem Spital oder Geburtshaus des Kantons Freiburg, das in der Freiburger Spitalliste verzeichnet ist, erbracht werden können, als auch die Tagespauschale für die Rehabilitation von Paraplegikerinnen und Paraplegikern und die Baserate für psychiatrische Spitalaufenthalte angepasst.
 
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Die Referenztarife (*Base Rates*) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG für akutsomatische Spitalaufenthalte werden wie folgt festgesetzt:
+<sup>1</sup> Die Referenztarife (*Baserates*) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG für akutsomatische Spitalaufenthalte werden wie folgt festgesetzt:
 
 - a) Leistungen, die von einem Spital oder Geburtshaus des Kantons Freiburg, das in der Freiburger Spitalliste verzeichnet ist, erbracht werden können
 - b) alle übrigen Leistungen
@@ -45,13 +45,13 @@ beschliesst:
 - a) allgemeine Rehabilitation, allgemeine Neurorehabilitation und respiratorische Rehabilitation
 - b) geriatrische Rehabilitation
 - c) kardiovaskuläre Rehabilitation
-- d) Rehabilitation von Paraplegikern
+- d) Rehabilitation von Paraplegikerinnen und Paraplegikern
 - e) intensive Neurorehabilitation
 - f) andere Formen der Rehabilitation
 
 ###### Art. 3
 
-<sup>1</sup> Der Referenztarif (*Base Rate*) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG für psychiatrische Spitalaufenthalte wird wie folgt festgesetzt:
+<sup>1</sup> Der Referenztarif (*Baserate*) gemäss Artikel 41 Abs. 1<sup>bis</sup>, 2. Satz, KVG für psychiatrische Spitalaufenthalte wird wie folgt festgesetzt:
 
 - a) Psychiatrie
 
@@ -63,16 +63,16 @@ beschliesst:
 
 <sup>1</sup> Die Referenztarife können jederzeit geändert werden. Rückwirkende Änderungen und finanzielle Ausgleiche sind jedoch ausgeschlossen.
 
-2020_005
+2020_176
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 07.01.2020 | Erlass | Grunderlass | 01.04.2020 | 2020_005 |
+| 09.12.2020 | Erlass | Grunderlass | 01.01.2021 | 2020_176 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 07.01.2020 | 01.04.2020 | 2020_005 |
+| Erlass | Grunderlass | 09.12.2020 | 01.01.2021 | 2020_176 |
