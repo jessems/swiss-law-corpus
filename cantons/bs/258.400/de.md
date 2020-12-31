@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "258.400"
 title: "Gesetz über den Vollzug von jugendstrafrechtlichen Sanktionen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/258.400/versions/3332/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/258.400/versions/5115/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4765"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Vollzug von jugendstrafrechtlichen Sanktionen
 
 (Jugendstrafvollzugsgesetz, JStVG)
 
-Vom 13. Oktober 2010 (Stand 1. Januar 2011)
+Vom 13. Oktober 2010 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Der Vollzug von jugendstrafrechtlichen Sanktionen hat zum Ziel, Jugendliche von weiteren Straftaten abzuhalten und sie in ihren Fähigkeiten zu fördern, die für die Führung eines selbstverantwortlichen Lebens notwendig sind.
 
-<sup>2</sup> Die Vollzugsbehörde und die von ihr mit Vollzugsaufgaben beauftragten Dritten achten die Menschenwürde der Jugendlichen. Geburt, Geschlecht, Hautfarbe, ethnische Herkunft, nationale Herkunft, Sprache, Religion, politische Überzeugung und gesellschaftliche oder wirtschaftliche Stellung dürfen sich weder zu deren Vorteil noch zu deren Nachteil auswirken.
+<sup>2</sup> Die Vollzugsbehörde und die von ihr mit Vollzugsaufgaben beauftragten Dritten achten die Menschenwürde der Jugendlichen. Niemand darf diskriminiert werden, namentlich nicht wegen der Geburt, Geschlecht, Behinderung, Hautfarbe, ethnische Herkunft, nationale Herkunft, Sprache, Religion, politische Überzeugung und gesellschaftliche oder wirtschaftliche Stellung. \*
 
 <sup>3</sup> Die Mitwirkungspflichten richten sich nach Art. 12 JStPO.
 
@@ -236,12 +236,14 @@ Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Es wird auf den 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.10.2010 | 01.01.2011 | Erlass | Erstfassung | 16.10.2010 |
+| 18.09.2019 | 01.01.2021 | § 3 Abs. 2 | geändert | KB 19.10.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.10.2010 | 01.01.2011 | Erstfassung | 16.10.2010 |
+| § 3 Abs. 2 | 18.09.2019 | 01.01.2021 | geändert | KB 19.10.2019 |
 
 [^1]: SR 311.1.
 [^2]: SR 312.0.
