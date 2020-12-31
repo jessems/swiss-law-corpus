@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/52253/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192724/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (RVzEGzStPO)
-Vom 21. Dezember 2010 (Stand 1. Januar 2020)
+Vom 21. Dezember 2010 (Stand 1. Januar 2021)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) sowie Art. 7 Abs. 4,
 Art. 11 Abs. 2, Art. 29 Abs. 2, Art. 34 Abs. 1 lit. c und d, Art. 34 Abs. 2,
@@ -142,7 +142,8 @@ Soweit das Inkasso der Finanzverwaltung obliegt, sind ihr die Entscheide im Disp
 4
 Entscheide, in denen unentgeltliche Rechtspflege gewährt wird, sind der Steuerverwaltung im Dispositiv mitzuteilen.
 5
-Dem Amt für Migration und Zivilrecht sind die rechtskräftigen Entscheide mitzuteilen, für deren Vollzug es zuständig ist. *
+Dem Amt für Migration und Zivilrecht sind die rechtskräftigen Entscheide mitzuteilen, für deren Vollzug es zuständig ist, und die rechtskräftigen Entscheide, die das
+Geldspielrecht betreffen. *
 6
 Der Kantonspolizei sind Verurteilungen, Freisprüche, Einstellungen und Nichtanhandnahmeverfügungen mitzuteilen. *
 Art. 7
@@ -164,7 +165,6 @@ e)
 andere disziplinar- oder aufsichtsrechtliche Massnahmen;
 f)
 der Entzug einer ausländerrechtlichen Bewilligung oder andere ausländerrechtliche Massnahmen.
-
 1)
 2)
 3)
@@ -337,20 +337,6 @@ Art. 12
 Die Gebühr zur Deckung des Aufwands von Strafverfahren vor Verwaltungsbehörden setzt sich aus einer Staatsgebühr und den Gebühren für Ausfertigung und Mitteilungen zusammen.
 2
 Die Gebührenansätze richten sich nach den für das Verwaltungsverfahren geltenden Bestimmungen3).
-
-1)
-2)
-
-3)
-
-6
-
-SR 312.1
-Art. 72 VRG. BR 370.100 und VO über die Kosten in Verwaltungsverfahren (VKV) BR
-370.120
-VO über die Kosten in Verwaltungsverfahren, BR 370.120 oder spezialgesetzliche Regelung
-
-350.110
 Art. 13
 Zeugenentschädigung
 1
@@ -361,8 +347,23 @@ Wird ein höherer Erwerbsausfall geltend gemacht, ist dieser von der Zeugin oder
 dem Zeugen nachzuweisen. Die Entschädigung beträgt höchstens 500 Franken pro
 Tag.
 3
-Spesen nach kantonalem Personalrecht1) werden auf Verlangen ausgerichtet.
+Spesen nach kantonalem Personalrecht4) werden auf Verlangen ausgerichtet.
+1)
+2)
 
+3)
+
+4)
+
+6
+
+SR 312.1
+Art. 72 VRG. BR 370.100 und VO über die Kosten in Verwaltungsverfahren (VKV) BR
+370.120
+VO über die Kosten in Verwaltungsverfahren, BR 370.120 oder spezialgesetzliche Regelung
+Art. 26 ff. PV, BR 170.410
+
+350.110
 4. Rechnungswesen
 Art. 14
 Staatsanwaltschaft
@@ -388,13 +389,6 @@ darf erst erfolgen, wenn der Schuldner erfolglos betrieben worden oder die Einle
 4
 Die Entschädigung für die amtliche Verteidigung ist durch die Regionalgerichtskasse auszuzahlen. *
 
-1)
-
-Art. 26 ff. PV, BR 170.410
-
-7
-
-350.110
 5. Schlussbestimmungen
 Art. 16
 Aufhebung von Erlassen
@@ -409,13 +403,27 @@ c)
 Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen vom 16. Dezember 19743);
 d)
 Verordnung über die schriftliche Mitteilung von Strafentscheiden vom 24. Februar 19754).
+1)
+2)
+3)
+4)
+
+AGS 1974, 682
+AGS 1974, 628
+AGS 1974, 687
+AGS 1975, 723
+
+7
+
+350.110
 2
+
 Verweisen geltende Erlasse auf Bestimmungen, die durch diese Verordnung aufgehoben werden, so finden die entsprechenden Bestimmungen der Schweizerischen
-Strafprozessordnung5) beziehungsweise Jugendstrafprozessordnung6) und der kantonalen Einführungsgesetzgebung7) dazu Anwendung.
+Strafprozessordnung1) beziehungsweise Jugendstrafprozessordnung2) und der kantonalen Einführungsgesetzgebung3) dazu Anwendung.
 Art. 17
 Änderung bisherigen Rechts
 1
-Die Änderung von Regierungsverordnungen wird im Anhang8) geregelt.
+Die Änderung von Regierungsverordnungen wird im Anhang4) geregelt.
 Art. 18
 Zuständigkeit von Verwaltungsstrafbehörden
 1
@@ -429,17 +437,9 @@ Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
 2)
 3)
 4)
-5)
-6)
-7)
-8)
 
 8
 
-AGS 1974, 682
-AGS 1974, 628
-AGS 1974, 687
-AGS 1975, 723
 SR 312.0
 SR 312.1
 BR 350.100
@@ -461,6 +461,7 @@ Beschluss
 12.11.2019
 12.11.2019
 12.11.2019
+15.12.2020
 
 Inkrafttreten
 01.01.2011
@@ -475,6 +476,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
 
 Element
 Erlass
@@ -489,6 +491,7 @@ Art. 6 Abs. 6
 Art. 1 Abs. 1, d)
 Art. 9 Abs. 1, b)
 Art. 10a
+Art. 6 Abs. 5
 
 Änderung
 Erstfassung
@@ -503,6 +506,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 2015-019
@@ -515,6 +519,7 @@ AGS Fundstelle
 2019-025
 2019-025
 2019-025
+2020-063
 
 9
 
@@ -525,6 +530,7 @@ Element
 Erlass
 Art. 1 Abs. 1, d)
 Art. 2 Abs. 2
+Art. 6 Abs. 5
 Art. 6 Abs. 5
 Art. 6 Abs. 6
 Art. 9 Abs. 1, b)
@@ -542,6 +548,7 @@ Beschluss
 12.11.2019
 26.11.2013
 20.09.2016
+15.12.2020
 18.12.2018
 12.11.2019
 23.06.2015
@@ -556,6 +563,7 @@ Inkrafttreten
 01.01.2020
 01.01.2014
 01.10.2016
+01.01.2021
 01.01.2019
 01.01.2020
 01.01.2016
@@ -570,6 +578,7 @@ Erstfassung
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -582,6 +591,7 @@ geändert
 AGS Fundstelle
 2019-025
 2016-021
+2020-063
 2018-024
 2019-025
 2015-019
