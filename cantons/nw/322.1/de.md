@@ -1,465 +1,203 @@
 ---
 jurisdiction: "NW"
 number: "322.1"
-title: "Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Kulturgütern bei bewaffneten Konflikten"
+title: "Gesetz über den Schutz der Kulturgüter"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/65951/de"
+version: "2021-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/322.1/versions/591/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12779"
-format: "pdf"
+format: "lexwork"
 ---
 
 322.1
-Einführungsgesetz
-zur Bundesgesetzgebung über den Schutz von
-Kulturgütern bei bewaffneten Konflikten
-(Kantonales Kulturgüterschutzgesetz, kKGSG)8
-vom 29. April 19791
 
-Die Landsgemeinde,
-gestützt auf Art. 22 und 52 der Kantonsverfassung, in Ausführung des
-Bundesgesetzes vom 6. Oktober 1966 über den Schutz der Kulturgüter
-bei bewaffneten Konflikten2 (Bundesgesetz) sowie der zugehörigen
-Verordnung vom 21. August 1968 über den Schutz der Kulturgüter bei
-bewaffneten Konflikten3,
-b e sch li e s st:
-I.
-Art. 1
+Gesetz<br>über den Schutz der Kulturgüter
 
-ALLGEMEINE BESTIMMUNGEN
-Zweck
+(Kantonales Kulturgüterschutzgesetz, kKGSG)
 
-Dieses Gesetz bezweckt die Vorbereitung und Durchführung aller
-Massnahmen, die geeignet sind, im Falle von bewaffneten Konflikten
-oder Katastrophen die im Kanton befindlichen Kulturgüter vor Beschädigung oder Verlust zu schützen.
-Art. 2
+vom 24.06.2020 (Stand 01.01.2021)
 
-Begriff Kulturgüter
+Der Landrat von Nidwalden,
 
-Dieses Gesetz bezieht sich auf Kulturgüter, wie sie in Art. 1 des Bundesgesetzes umschrieben werden, ohne Rücksicht auf Herkunft und
-Eigentumsverhältnisse.
-Art. 3
+gestützt auf Art. 22 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 20. Juni 2014 über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen (KGSG)[^1],
 
-Verpflichtung
+beschliesst:
 
-Die Eigentümer schutzwürdiger Kulturgüter und die zuständigen Behörden sind verpflichtet, die ihnen im Rahmen der Bundesgesetzgebung
-und dieses Gesetzes übertragenen Schutzmassnahmen zu treffen.
+# 1 Allgemeine Bestimmungen
 
-Stand: 1. Januar 2016
+###### Art. 1 Zweck, Geltungsbereich
 
-1
+<sup>1</sup> Dieses Gesetz bezweckt den Schutz und die Sicherung von beweglichen und unbeweglichen Kulturgütern im Kanton vor und bei bewaffneten Konflikten, Katastrophen und Notlagen. Es gilt auch für digitale Kulturgüter.
 
-322.1
-II.
+<sup>2</sup> Dieses Gesetz bezieht sich auf Kulturgüter im Sinne des KGSG[^2], ohne Rücksicht auf Herkunft und Eigentumsverhältnisse.
 
-Kantonales Kulturgüterschutzgesetz, kKGSG
+###### Art. 2 Inventare 1. Kulturgüter von nationaler und regionaler Bedeutung
 
-MASSNAHMEN UND MITTEL
+<sup>1</sup> Die Erstellung und Nachführung der Inventare für Kulturgüter von nationaler und regionaler Bedeutung (A- und B-Objekte) richtet sich nach Bundesrecht.
 
-Art. 4
+<sup>2</sup> Der Kanton teilt die Inventaraufnahme den betroffenen Eigentümerinnen und Eigentümern beziehungsweise Besitzerinnen und Besitzern mit. Diese können eine Verfügung verlangen, in der die Anwendbarkeit der Schutzbestimmungen der Kulturgüterschutzgesetzgebung festgestellt wird.
 
-Schutzmassnahmen
+###### Art. 3 2. Kulturgüter von lokaler Bedeutung
 
-Massnahmen zum Schutze der Kulturgüter sind:
-1. die Erstellung eines Inventars der schutzwürdigen Kulturgüter;
-2. die Erstellung von Sicherstellungsdokumenten (Beschreibungen,
-Pläne, Fotos, fotogrammetrische Aufnahmen, Abgüsse usw.), welche umfassende Kenntnisse über ein Kulturgut vermitteln und notfalls eine Wiederherstellung ermöglichen;
-3. die Mikroverfilmung von Archivbeständen, Text- und Bildkarteien,
-bedeutenden Handschriften, seltenen Druckschriften sowie der unter Ziffer 2 genannten Dokumentationen; die Mikrofilme sind an einem sicheren Ort, getrennt von den Originalen, aufzubewahren und
-periodisch zu kontrollieren;
-4. die Vorbereitung und Ausführung bautechnischer Vorkehren, wie
-Schutzverkleidungen, Stützen, Demontagen, Installation von
-Brandmeldeanlagen usw. für wertvolle Baudenkmäler sowie für
-grössere Sammlungsbestände;
-5. der Bau und die zweckmässige Einrichtung von Schutzräumen zur
-Unterbringung von beweglichen Kulturgütern nach den technischen
-Normen für den Zivilschutz;
-6. die Erstellung von fachtechnischen Einsatzplänen mit detaillierten
-Angaben über den Personal-, Zeit- und Materialbedarf für Hilfseinsätze, wie Evakuationen, bautechnische Massnahmen, Brandbekämpfung usw.;
-7. die Kennzeichnung jener Objekte, denen vom Bundesrat der blauweisse Kulturgüterschild der Haager Konvention4 zuerkannt wird.
-1
+<sup>1</sup> Der Kanton bezeichnet die Kulturgüter von lokaler Bedeutung (C-Objekte).
 
-Bis Schutzräume im Sinne von Absatz 1 Ziffer 5 zur Verfügung stehen, sind provisorische Auslagerungsorte vorzusehen.
-2
+<sup>2</sup> Das Inventar ist im Einvernehmen mit den politischen Gemeinden und Schulgemeinden zu erstellen.
 
-Art. 5
+<sup>3</sup> Vor der Aufnahme eines Kulturguts ins Inventar sind die Eigentümerinnen und Eigentümer sowie die Besitzerinnen und Besitzer anzuhören. Es wird ihnen ein begründeter Entscheid zugestellt.
 
-Kantonaler Plan
+<sup>4</sup> Der Kanton hat die Aufnahme ins Inventar bei unbeweglichen Kulturgütern im Grundbuch anmerken zu lassen.
 
-Die Kulturgüterschutzmassnahmen des Kantons sind in einem besondern Plan festzuhalten.
-Art. 6
+<sup>5</sup> Das Inventar ist regelmässig nachzuführen.
 
-Kommunaler Plan
+# 2 Massnahmen und Mittel
 
-Die Kulturgüterschutzmassnahmen der Gemeinden sind unter Einbezug der von Privaten und von rechtlich selbständigen Institutionen zu
-treffenden Massnahmen in einem besonderen Plan festzuhalten.
-1
+###### Art. 4 Schutzziele, Schutzmassnahmenplanung
 
-2
+<sup>1</sup> Der Kanton legt für die einzelnen Kulturgüter Schutzziele fest, die als Grundlage für die fachliche Schutzmassnahmenplanung dienen.
 
-2
+<sup>2</sup> Er hält die Schutzmassnahmen nach Rücksprache mit den Eigentümerinnen und Eigentümern sowie den Besitzerinnen und Besitzern der Kulturgüter in der Schutzmassnahmenplanung fest.
 
-Er bildet einen Bestandteil des Zivilschutzplanes der Gemeinde.
+<sup>3</sup> Die Schutzmassnahmenplanung hat insbesondere detaillierte Angaben über den Einsatzplan zu enthalten.
 
-Kantonales Kulturgüterschutzgesetz, kKGSG
+<sup>4</sup> Sie ist regelmässig nachzuführen.
 
-322.1
+###### Art. 5 Schutzmassnahmen
 
-Seine Ausfertigung und Nachführung ist Sache der Ortsleitungen des
-Zivilschutzes nach den fachtechnischen Weisungen des Kantons.
-3
+<sup>1</sup> Massnahmen zum Schutz der Kulturgüter sind insbesondere:
 
-Art. 7
+- 1. die Erstellung von Sicherstellungsdokumenten und fotographischen oder digitalen Sicherheitskopien bei besonders schutzwürdigen Kulturgütern;
+- 2. die Vorbereitung und Ausführung bautechnischer Vorkehrungen, wie Schutzverkleidungen, Stützen, Demontagen oder Installation von Brandmeldeanlagen für wertvolle Baudenkmäler sowie für grössere Sammlungsbestände;
+- 3. die Planung von Notfallmassnahmen einschliesslich die Erstellung von fachtechnischen Einsatzplänen mit detaillierten Angaben über den Personal-, Zeit- und Materialbedarf für Hilfseinsätze, wie Evakuationen oder Brandbekämpfung;
+- 4. der Bau und Unterhalt von einem oder mehreren Schutzräumen für bewegliche Kulturgüter (Kulturgüterschutzräume);
+- 5. die Kennzeichnung der Kulturgüter von nationaler Bedeutung.
 
-Personal
+<sup>2</sup> Bis Kulturgüterschutzräume zur Verfügung stehen, sind provisorische Auslagerungsorte vorzusehen.
 
-Das gemäss den Einsatzplänen für Aufgaben des Kulturgüterschutzes im Falle von bewaffneten Konflikten oder Katastrophen benötigte
-Personal wird aus geeigneten Schutzdienstpflichtigen und Freiwilligen
-rekrutiert.
-1
+###### Art. 6 Zuständigkeiten 1. Kanton
 
-Die Dienstleistungspflicht richtet sich nach den gesetzlichen Grundlagen und Richtlinien des Zivilschutzes.
-2
+<sup>1</sup> Der Kanton ist für die Planung und die Durchführung der Schutzmassnahmen für Kulturgüter zuständig, die in seinem Eigentum oder ihm anvertraut sind.
 
-Für die fachtechnische Ausbildung gelten die Richtlinien des Eidgenössischen Departements des Innern.
-3
+<sup>2</sup> Soweit dies nicht durch den Bund erfolgt, ist der Kanton weiter zuständig für:
 
-Das mit Ausweis und Armbinde versehene Personal steht unter völkerrechtlichem Schutz gemäss den Bestimmungen der Haager Konvention.
-4
+- 1. die Festlegung der Schutzziele und der Schutzmassnahmenplanung;
+- 2. die Erstellung der Sicherstellungsdokumente und fotographischen Sicherheitskopien sowie deren Aufbewahrung;
+- 3. die Planung von Notfallmassnahmen;
+- 4. den Bau und die zweckmässige Einrichtung der Kulturgüterschutzräume;
+- 5. die Kennzeichnung der Kulturgüter von nationaler Bedeutung.
 
-Bewachungsaufgaben können auch Personen ausserhalb des Zivilschutzes übertragen werden.
-5
+###### Art. 7 2. politische Gemeinden, Schulgemeinden
 
-III.
-Art. 8
+<sup>1</sup> Jede politische Gemeinde und jede Schulgemeinde ist unter Vorbehalt von Art. 6 für die Vorbereitung und Durchführung der Schutzmassnahmen für Kulturgüter zuständig, die in ihrem Eigentum oder ihnen anvertraut sind.
 
-ZUSTÄNDIGKEITEN
-Kanton
+<sup>2</sup> Die politischen Gemeinden unterstützen den Kanton beim Kulturgüterschutz; die Feuerwehr steht sowohl bei der Einsatzplanung als auch für Einsätze im Falle bewaffneter Konflikte, Katastrophen oder Notlagen zur Verfügung.
 
-Der Kanton übernimmt die Vorbereitung und Durchführung der
-Schutzmassnahmen für Kulturgüter, die Eigentum des Kantons oder
-ihm anvertraut sind.
-1
+###### Art. 8 3. weitere Personen
 
-Der Bau und die zweckmässige Einrichtung eines oder mehrerer
-Schutzräume für die Unterbringung von beweglichen Kulturgütern ist
-Sache des Kantons.
-2
+<sup>1</sup> Weitere Personen sind unter Vorbehalt von Art. 6 und 7 für die Vorbereitung und Durchführung der Schutzmassnahmen der Kulturgüter zuständig, die in ihrem Eigentum oder ihnen anvertraut sind.
 
-Der Kanton kann Massnahmen für den Schutz von Kulturgütern verbindlich vorschreiben; das zuständige kantonale Organ kann für wichtige Massnahmen Fristen setzen und sorgt gegebenenfalls auf Kosten
-des Eigentümers für die Durchführung.
-3
+###### Art. 9 Vollzug 1. Auflagen, Vereinbarungen
 
-Art. 9
+<sup>1</sup> Der Kanton kann Eigentümerinnen und Eigentümer beziehungsweise Besitzerinnen und Besitzer von Kulturgütern verpflichten, die erforderlichen baulichen und technischen Massnahmen zu deren Schutz zu treffen oder zu dulden.
 
-Gemeinde
+<sup>2</sup> Die verbindlich vorgeschriebenen Schutzmassnahmen sind fristgerecht zu treffen.
 
-Jede Gemeinde übernimmt unter Vorbehalt von Art. 8 Absatz 2 die
-Vorbereitung und Durchführung der Schutzmassnahmen für Kulturgüter,
-die Eigentum der Gemeinde oder ihr anvertraut sind.
-1
+<sup>3</sup> Der Kanton kann Vereinbarungen über den Schutz und die Sicherung bedeutender Kulturgüter abschliessen.
 
-Stand: 1. Januar 2016
+###### Art. 10 2. Kontrolle, Meldepflicht
 
-3
+<sup>1</sup> Der Kanton ist berechtigt, Kulturgüter und die getroffenen Schutzmassnahmen jederzeit zu kontrollieren.
 
-322.1
+<sup>2</sup> Stellen Eigentümerinnen und Eigentümer beziehungsweise Besitzerinnen und Besitzer von Kulturgütern Schädigungen dieser Kulturgüter fest, ist dem Kanton unverzüglich Meldung zu erstatten.
 
-Kantonales Kulturgüterschutzgesetz, kKGSG
+# 3 Finanzielle Bestimmungen
 
-Die organisatorische und administrative Durchführung des Kulturgüterschutzes ist der örtlichen Schutzorganisation zu übertragen, soweit
-sie nicht direkt den Besitzern und Eigentümern der schutzwürdigen Kulturgüter zufällt.
-2
+###### Art. 11 Kostentragung 1. Grundsatz
 
-Art. 10
+<sup>1</sup> Der Kanton, die politischen Gemeinden und Schulgemeinden sowie weitere Eigentümerinnen und Eigentümer sowie Besitzerinnen und Besitzer von Kulturgütern übernehmen nach Abzug allfälliger Beiträge Dritter die Kosten für diejenigen Aufgaben, für die sie zuständig sind; vorbehalten bleiben abweichende gesetzliche Bestimmungen zur Kostentragung.
 
-Besitzer und Eigentümer
+###### Art. 12 2. Kostenbeteiligung
 
-Unter Vorbehalt der dem zuständigen kantonalen Organ eingeräumten Befugnisse sind die Besitzer und Eigentümer von schutzwürdigen
-Kulturgütern verantwortlich für die Vorbereitung und Durchführung der
-Massnahmen zur Sicherung und Respektierung der ihnen anvertrauten
-Kulturgüter; sie haben die für den Fall von bewaffneten Konflikten oder
-Katastrophen geplanten Massnahmen fristgerecht und soweit möglich
-mit eigenen Mitteln zu treffen.
-1
+<sup>1</sup> Politische Gemeinden und Schulgemeinden tragen 50 Prozent der Kosten für die Erstellung der Sicherstellungsdokumente und fotographischen Sicherheitskopien bei Kulturgütern in ihrem Zuständigkeitsbereich gemäss Art. 7.
 
-Sie haben der zuständigen kantonalen Stelle jegliche Schädigung
-von Kulturgütern zu melden.
-2
+<sup>2</sup> Weitere Eigentümerinnen und Eigentümer sowie Besitzerinnen und Besitzer von Kulturgütern tragen 25 Prozent der Kosten für die Erstellung der Sicherstellungsdokumente und fotographischen Sicherheitskopien bei Kulturgütern in ihrem Zuständigkeitsbereich gemäss Art. 8.
 
-Art. 11
+<sup>3</sup> Der Kanton hat die betroffenen Personen vor der Erstellung anzuhören.
 
-Unterhalt und Nachführung
+###### Art. 13 Kantonsbeiträge an bauliche Massnahmen 1. allgemein
 
-Die Besitzer und Eigentümer von Schutzräumen oder von bautechnischen Anlagen haben für deren Unterhalt, jene von Sicherstellungsdokumenten und Sicherheitskopien für deren Unterhalt und Nachführung
-zu sorgen.
-1
+<sup>1</sup> Der Kanton leistet auf Gesuch hin und im Rahmen der bewilligten Kredite Beiträge an bauliche und technische Massnahmen zum unmittelbaren Schutz von Kulturgütern.
 
-Als Unterhalt gelten insbesondere die periodische Überprüfung der
-Schutzräume und des Materials für bautechnische Anlagen sowie die
-periodische Überprüfung der Sicherstellungsdokumente und der Sicherheitskopien unter Einschluss des Ersetzens von schadhaften oder gefährdeten Dokumenten.
-2
+<sup>2</sup> Beiträge werden nur gewährt, wenn das Gesuch vor Baubeginn eingereicht und genehmigt wird.
 
-Als Nachführung gelten insbesondere die Ergänzung und Bereinigung der bestehenden Sammlungen von Sicherstellungsdokumenten
-und Sicherheitskopien.
-3
+<sup>3</sup> Der Regierungsrat regelt in einer Verordnung, welche Kosten als beitragsberechtigt gelten.
 
-Art. 12
+###### Art. 14 2. Beitragsansätze
 
-Kontrolle
+<sup>1</sup> Der Kantonsbeitrag an politische Gemeinden, Schulgemeinden und öffentlich-rechtliche Anstalten beträgt 50 Prozent der nach Abzug des Bundesbeitrages verbleibenden beitragsberechtigten Kosten.
 
-Die zuständigen kantonalen Organe sind berechtigt, Schutzmassnahmen jederzeit einer Kontrolle zu unterziehen.
+<sup>2</sup> Der Kantonsbeitrag an weitere Personen beträgt 75 Prozent der nach Abzug des Bundesbeitrages verbleibenden beitragsberechtigten Kosten.
 
-4
+<sup>3</sup> Reichen die bewilligten Kredite nicht aus, erfolgt die Beitragszusicherung nach der Reihenfolge der Gesuche.
 
-Kantonales Kulturgüterschutzgesetz, kKGSG
+###### Art. 15 3. Zweckentfremdung
 
-IV.
+<sup>1</sup> Bautechnische Anlagen und Einrichtungen, für die Kantonsbeiträge ausgerichtet worden sind, dürfen nur mit Bewilligung des Kantons aufgehoben oder beseitigt werden.
 
-FINANZIELLE BESTIMMUNGEN
+<sup>2</sup> Wenn bautechnische Anlagen und Einrichtungen nicht mehr dem Kulturgüterschutz dienen, sind die Kantonsbeiträge soweit zurückzuerstatten, als diese Anlagen oder Einrichtungen für andere Zwecke verwendet werden.
 
-1.
+<sup>3</sup> Beim Vorliegen besonderer Umstände kann der Kanton die Rückerstattung ganz oder teilweise erlassen.
 
-Kostentragung
+# 4 Straf-, Übergangs- und Schlussbestimmungen
 
-Art. 13
+###### Art. 16 Strafbestimmungen
 
-322.1
+<sup>1</sup> Soweit nicht Strafbestimmungen gemäss Bundesrecht zur Anwendung gelangen, wird mit Busse bestraft, wer:
 
-Kanton
+- 1. die vorgeschriebenen Schutzmassnahmen an Kulturgütern, für die die jeweilige Person zuständig ist, nicht fristgerecht durchführt;
+- 2. die Meldepflicht gemäss Art. 10 Abs. 2 missachtet;
+- 3. bautechnische Anlagen und Einrichtungen im Sinne von Art. 15 ohne Bewilligung aufhebt oder beseitigt.
 
-Der Kanton übernimmt nach Abzug allfälliger Bundesbeiträge die Kosten nachstehender Aufgaben:
-1. Inventarisierung der schutzwürdigen Kulturgüter;
-2. Schutzmassnahmen für die Kulturgüter, die dem Kanton gehören
-oder ihm anvertraut sind;
-3. Bau und Einrichtung sowie Unterhalt von Schutzräumen zur Unterbringung von beweglichen Kulturgütern;
-4. Kennzeichnung der Kulturgüter, für welche die Verwendung des
-Kulturgüterschildes bewilligt worden ist;
-5. Ausbildung des Personals.
-Art. 14
+<sup>2</sup> Die für den Kulturgüterschutz zuständigen Instanz des Kantons ist zur Strafanzeige verpflichtet, wenn die Widerhandlung nicht geringfügig ist.
 
-Gemeinde
+<sup>3</sup> Strafentscheide und Einstellungsverfügungen sind der für den Kulturgüterschutz zuständigen kantonalen Instanzen unentgeltlich zuzustellen.
 
-Die politischen Gemeinden übernehmen nach Abzug allfälliger Bundesund Kantonsbeiträge die Kosten nachstehender Aufgaben:
-1. Schutzmassnahmen für Kulturgüter, die der Gemeinde gehören
-oder ihr anvertraut sind, unter Vorbehalt von Art. 13 Ziffer 3;
-2. Erstellung der fachtechnischen Einsatzpläne.
-Art. 15
+###### Art. 17 Vollzug
 
-Besitzer und Eigentümer
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
 
-Die Besitzer und Eigentümer übernehmen nach Abzug allfälliger Bundes- und Kantonsbeiträge die Kosten der vorgeschriebenen Schutzmassnahmen für jene Kulturgüter, die ihnen gehören oder ihnen anvertraut sind.
-2.
+###### Art. 18 Übergangsbestimmung
 
-Kantonsbeiträge
+<sup>1</sup> An Kulturgüterschutzmassnahmen, die vor dem Inkrafttreten dieses Gesetzes getroffen worden sind, werden keine Kantonsbeiträge geleistet.
 
-Art. 16
+###### Art. 19 Änderung bisherigen Rechts
 
-Allgemein
+<sup>1</sup> Das Gesetz vom 17. Dezember 2008 über die Aktenführung und die Archivierung (Archivierungsgesetz, ArchG)[^3] wird wie folgt geändert: …
 
-Der Kanton leistet im Rahmen der verfügbaren Mittel Beiträge an
-Schutzmassnahmen, die im Sinne der Gesetzgebung über den Kulturgüterschutz getroffen werden.
-1
+###### Art. 20 Aufhebung bisherigen Rechts
 
-Massgebend ist das vom Regierungsrat genehmigte Verzeichnis der
-schutzwürdigen Kulturgüter.
-2
+<sup>1</sup> Das Einführungsgesetz vom 29. April 1979 zur Bundesgesetzgebung über den Schutz von Kulturgütern bei bewaffneten Konflikten[^4] wird aufgehoben.
 
-Stand: 1. Januar 2016
+###### Art. 21 Inkrafttreten
 
-5
+<sup>1</sup> Dieses Gesetz unterliegt dem fakultativen Referendum.
 
-322.1
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest.
 
-Kantonales Kulturgüterschutzgesetz, kKGSG
+A 2020, 1384
 
-Beitragsberechtigt sind Gemeinden, Private und rechtlich selbständige Institutionen.
-3
+# Änderungstabelle - Nach Beschluss
 
-Art. 17
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.06.2020 | 01.01.2021 | Erlass | Erstfassung | A 2020, 1384 |
 
-Beitragsberechtigte Massnahmen
+# Änderungstabelle - Nach Artikel
 
-Kantonsbeiträge werden ausgerichtet an:
-1. bauliche und technische Massnahmen zum Schutz von Kulturgütern;
-2. die erstmalige Erstellung von Sicherstellungsdokumenten einschliesslich Sicherheitskopien für unbewegliche Kulturgüter;
-3. die erstmalige Erstellung von Sicherheitskopien für bewegliche
-Kulturgüter.
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.06.2020 | 01.01.2021 | Erstfassung | A 2020, 1384 |
 
-An Mieten, Unterhaltskosten irgendwelcher Art sowie an die Kosten
-der Nachführung von Sicherstellungsdokumenten und Sicherheitskopien
-leistet der Kanton in der Regel keine Beiträge; über Ausnahmen entscheidet der Regierungsrat.
-2
-
-Art. 18
-
-Baukosten
-
-Baukosten im Sinne von Art. 17 Absatz 1 Ziffer 1 sind die tatsächlichen
-Aufwendungen für Projektierung und Bauausführung unter Ausschluss
-der Kosten für den Erwerb von Grundstücken und Rechten, für die Entschädigung an Dritte und für Umgebungsarbeiten sowie unter Ausschluss von Bauzinsen und Gebühren.
-Art. 19
-
-Beitragsansätze
-
-Der Kantonsbeitrag an Gemeinden (politische Gemeinden, Schulgemeinden, Kirch- und Kapellgemeinden) beträgt 50 Prozent der nach
-Abzug des Bundesbeitrages verbleibenden beitragsberechtigten Kosten.
-1
-
-Der Kantonsbeitrag an Private und rechtlich selbständige Institutionen beträgt 75 Prozent der nach Abzug des Bundesbeitrages verbleibenden beitragsberechtigten Kosten.
-2
-
-Art. 20
-
-Vorteilsanrechnung
-
-Wer sich um einen Kantonsbeitrag bewirbt, muss sich bei der Beitragsfestsetzung die kostenmässigen Vorteile anrechnen lassen, welche die
-Durchführung der Schutzmassnahmen voraussichtlich einbringt.
-
-6
-
-Kantonales Kulturgüterschutzgesetz, kKGSG
-
-Art. 21
-
-322.1
-
-Massgeblicher Zeitpunkt
-
-Als Zeitpunkt für den Anspruch auf Auszahlung eines Kantonsbeitrages
-gelten:
-1. bei baulichen Massnahmen des Kulturgüterschutzes die Abnahme
-der Schutzanlage oder Schutzeinrichtung, sofern auch die vollständige Abrechnung vorliegt;
-2. bei nichtbaulichen Massnahmen des Kulturgüterschutzes der Fälligkeitstermin der vom Bund anerkannten Rechnung für die erbrachten Leistungen.
-Art. 22
-
-Teilzahlungen
-
-An die Kosten von baulichen Schutzmassnahmen werden auf Gesuch
-hin im Rahmen der verfügbaren Mittel nach erfolgtem Ausweis der ausgeführten Arbeiten Teilzahlungen bis höchstens 80 Prozent des zugesicherten Kantonsbeitrages ausgerichtet.
-Art. 23
-
-Abrechnung
-
-Die endgültige Beitragshöhe wird aufgrund der Schlussabrechnung
-ermittelt; der Abrechnung sind alle Rechnungs- und Quittungsbelege im
-Original beizulegen.
-1
-
-Die Ausrichtung des Kantonsbeitrages wird vom Ergebnis der Arbeiten an Ort und Stelle abhängig gemacht.
-2
-
-Art. 24
-
-Ausschluss rückwirkender Beiträge
-
-An Kulturgüterschutzmassnahmen von Gemeinden, Privaten und von
-rechtlich selbständigen Institutionen, die vor dem Inkrafttreten dieses
-Gesetzes getroffen worden sind, werden keine Kantonsbeiträge geleistet.
-Art. 25
-
-Zweckentfremdung
-
-Bautechnische Anlagen und Einrichtungen, für die Kantonsbeiträge
-ausgerichtet worden sind, dürfen nur mit Bewilligung der zuständigen
-kantonalen Stelle aufgehoben oder beseitigt werden.
-1
-
-Wenn bautechnische Anlagen und Einrichtungen nicht mehr dem
-Kulturgüterschutz dienen, sind die Kantonsbeiträge soweit zurückzuerstatten, als diese Anlagen oder Einrichtungen für andere Zwecke verwendet werden; beim Vorliegen besonderer Umstände kann die zustän2
-
-Stand: 1. Januar 2016
-
-7
-
-322.1
-
-Kantonales Kulturgüterschutzgesetz, kKGSG
-
-dige kantonale Behörde in begründeten Ausnahmefällen die Rückerstattung ganz oder teilweise erlassen.
-V.
-
-BESCHWERDERECHT UND STRAFBESTIMMUNGEN
-
-Art. 26
-
-…8
-
-Art. 27
-
-Strafnorm
-
-Widerhandlungen gegen Bestimmungen dieses Gesetzes oder der
-sich darauf stützenden Erlasse und Verfügungen werden, soweit nicht
-das Schweizerische Strafgesetzbuch5 oder das Militärstrafgesetz6 zur
-Anwendung gelangen, durch Busse7 bestraft.
-1
-
-In besonders leichten Fällen oder wenn der Täter fahrlässig handelte,
-kann erstmals anstelle der Bestrafung eine Verwarnung ausgesprochen
-werden.
-2
-
-Art. 28
-
-Zustellpflicht von Urteilen
-
-Sämtliche Strafentscheide und Einstellungsverfügungen sind der zuständigen kantonalen Stelle für sie und zur Weiterleitung an die Bundesanwaltschaft in vollständiger Ausfertigung im Doppel unentgeltlich
-zuzustellen.
-VI.
-
-SCHLUSSBESTIMMUNGEN
-
-Art. 29
-
-Vollzug
-
-Der Landrat erlässt auf dem Verordnungsweg die erforderlichen Vollziehungsbestimmungen.
-1
-
-Er ist insbesondere ermächtigt, Vorschriften über die Organisation
-und die Aufgaben der Organe sowie über das Verfahren zu erlassen.
-2
-
-Art. 30
-
-Rechtskraft
-
-Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in
-Kraft.
-1
-
-Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung
-aufzunehmen.
-2
-
-8
-
-Kantonales Kulturgüterschutzgesetz, kKGSG
-
-322.1
-
-1
-
-A 1979, 669
-SR 520.3
-3
-SR 520.31
-4
-SR 0.520.3
-5
-SR 311.0
-6
-SR 321.0
-7
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in
-Kraft seit 1. Januar 2007
-8
-Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
-1. Januar 2016
-2
-
-Stand: 1. Januar 2016
-
-9
+[^1]: SR 520.3
+[^2]: SR 520.3
+[^3]: NG 323.1
+[^4]: A 1979, 669
