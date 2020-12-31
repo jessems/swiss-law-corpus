@@ -3,100 +3,83 @@ jurisdiction: "ZH"
 number: "722.61"
 title: "Verordnung über das Gesamtverkehrsmodell"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/134174/de"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/722.61-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23999"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
 Verordnung über das Gesamtverkehrsmodell (GVMV)
 
-722.61
+(vom 29. April 2015)[^1][^2]
 
-Verordnung
-über das Gesamtverkehrsmodell (GVMV)
-(vom 29. April 2015)1, 2
 Der Regierungsrat beschliesst:
-§ 1. Das Amt für Verkehr (Amt) betreibt zum Zweck der kanto- Gesamtverkehrsnalen Verkehrsplanung ein Gesamtverkehrsmodell, das die Wechsel- modell
-wirkungen zwischen den Verkehrsmitteln sowie zwischen der Ver- a. Grundsatz
-kehrs- und der Siedlungsentwicklung abbildet.
-§ 2. 1 Das Amt kann für die Nutzung und die Weiterentwicklung b. Zusammendes Modells Partnerschaften mit anderen Gemeinwesen oder For- arbeit
-schungseinrichtungen eingehen.
-2 Die Vereinbarung sieht eine den Interessen der Partner entsprechende Beteiligung an den Entwicklungskosten vor.
-3 Bei Partnerschaften entfallen die Gebühren nach §§ 5 und 7.
-§ 3. 1 Das Amt erbringt folgende gewerblichen Dienstleistungen: Nutzung des
-a. Einräumung von Nutzungsrechten am Gesamtverkehrsmodell und Modells
-Unterstützung von Nutzungsberechtigten,
-b. Bereitstellung von Modelldaten.
-2 Die Bereitstellung von Modelldaten gemäss Abs. 1 lit. b kann Partnern gemäss § 2 Abs. 1 übertragen werden.
-§ 4. 1 Das Amt räumt Nutzungsrechte am Modell ein, wenn die Einräumung
-Gesuchstellerin oder der Gesuchsteller folgende Voraussetzungen er- von Nutzungsrechten
-füllt:
-a. Vorausa. Berechtigung zur Benutzung der Basisapplikation,
-setzungen
-b. Kenntnisse über deren korrekte Anwendung,
-c. Erfahrung im Bereich der Verkehrsplanung.
-2 Das Amt kann einen schriftlichen Nachweis über die Erfüllung
-der Voraussetzungen verlangen.
-§ 5. 1 Die Gebühr für die Einräumung der Nutzungsrechte am b. NutzungsModell und dessen Verwendung wird vertraglich festgelegt und richtet gebühren
-sich wahlweise nach einem der im Anhang genannten Gebührenmodelle.
-2 Das Amt kann zu Kontrollzwecken Einsicht in die Auftragsbücher der Nutzungsberechtigten nehmen.
-3 Für die Nutzung des Modells im Auftrag des Kantons werden
-keine Gebühren erhoben.
-1. 10. 15 - 90
 
-1
+###### § 1[^3] Gesamtverkehrsmodell – a. Grundsatz
 
-722.61
+Das Amt für Mobilität (Amt) betreibt zum Zweck der kantonalen Verkehrsplanung ein Gesamtverkehrsmodell, das die Wechselwirkungen zwischen den Verkehrsmitteln sowie zwischen der Verkehrs- und der Siedlungsentwicklung abbildet.
 
-Verordnung über das Gesamtverkehrsmodell (GVMV)
+###### § 2 b. Zusammenarbeit
 
-c. Berichterstattung
+<sup>1</sup> Das Amt kann für die Nutzung und die Weiterentwicklung des Modells Partnerschaften mit anderen Gemeinwesen oder Forschungseinrichtungen eingehen.
 
-§ 6. Die Nutzungsberechtigten erstatten dem Amt Bericht über
-jede Modellanwendung. Dieser enthält die das Modell betreffenden
-Erkenntnisse.
+<sup>2</sup> Die Vereinbarung sieht eine den Interessen der Partner entsprechende Beteiligung an den Entwicklungskosten vor.
 
-Gebühr für
-Unterstützungsleistungen und
-die Bereitstellung von Daten
+<sup>3</sup> Bei Partnerschaften entfallen die Gebühren nach §§ 5 und 7.
 
-§ 7. 1 Für Unterstützungsleistungen gemäss § 3 Abs. 1 lit. a erhebt
-das Amt die im Anhang aufgeführten Gebühren.
-2 Für die Bereitstellung von Daten gemäss § 3 Abs. 1 lit. b werden
-Gebühren nach Massgabe des Gesetzes über die Information und den
-Datenschutz vom 12. Februar 20073 erhoben.
+###### § 3 Nutzung des Modells
 
-1
+<sup>1</sup> Das Amt erbringt folgende gewerblichen Dienstleistungen:
 
-OS 70, 268; Begründung siehe ABl 2015-05-08.
-Inkrafttreten: 1. August 2015.
-3 LS 170.4.
-2
+- a. Einräumung von Nutzungsrechten am Gesamtverkehrsmodell und Unterstützung von Nutzungsberechtigten,
+- b. Bereitstellung von Modelldaten.
 
-2
+<sup>2</sup> Die Bereitstellung von Modelldaten gemäss Abs. 1 lit. b kann Partnern gemäss § 2 Abs. 1 übertragen werden.
 
-Verordnung über das Gesamtverkehrsmodell (GVMV)
+###### § 4 Einräumung von Nutzungsrechten – a. Voraussetzungen
 
-722.61
+<sup>1</sup> Das Amt räumt Nutzungsrechte am Modell ein, wenn die Gesuchstellerin oder der Gesuchsteller folgende Voraussetzungen erfüllt:
 
-Anhang
-1. Nutzungsgebühren gemäss § 5 Abs. 1
-Modell A
-Grundgebühr
-Fr. 500 / Jahr
-Anwendungsgebühr Fr. 150 bis Fr. 2000 pro Anwendung in Abhängigkeit des verwendeten Modellausschnitts und
-der verwendeten Modellzustände
-Modell B
-Pauschalgebühr
+- a. Berechtigung zur Benutzung der Basisapplikation,
+- b. Kenntnisse über deren korrekte Anwendung,
+- c. Erfahrung im Bereich der Verkehrsplanung.
 
-Fr. 5000 / Jahr
+<sup>2</sup> Das Amt kann einen schriftlichen Nachweis über die Erfüllung der Voraussetzungen verlangen.
 
-2. Gebühr für Unterstützungsleistungen gemäss § 7 Abs. 1
-Stundenansatz
+###### § 5 b. Nutzungsgebühren
 
-1. 10. 15 - 90
+<sup>1</sup> Die Gebühr für die Einräumung der Nutzungsrechte am Modell und dessen Verwendung wird vertraglich festgelegt und richtet sich wahlweise nach einem der im Anhang genannten Gebührenmodelle.
 
-Fr. 100 bis Fr. 180 in Abhängigkeit der notwendigen Qualifikation der oder des Mitarbeitenden
+<sup>2</sup> Das Amt kann zu Kontrollzwecken Einsicht in die Auftragsbücher der Nutzungsberechtigten nehmen.
 
-3
+<sup>3</sup> Für die Nutzung des Modells im Auftrag des Kantons werden keine Gebühren erhoben.
+
+###### § 6 c. Berichterstattung
+
+Die Nutzungsberechtigten erstatten dem Amt Bericht über jede Modellanwendung. Dieser enthält die das Modell betreffenden Erkenntnisse.
+
+###### § 7 Gebühr für Unterstützungsleistungen und die Bereitstellung von Daten
+
+<sup>1</sup> Für Unterstützungsleistungen gemäss § 3 Abs. 1 lit. a erhebt das Amt die im Anhang aufgeführten Gebühren.
+
+<sup>2</sup> Für die Bereitstellung von Daten gemäss § 3 Abs. 1 lit. b werden Gebühren nach Massgabe des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^4] erhoben.
+
+# Anhang
+
+# 1. Nutzungsgebühren gemäss § 5 Abs. 1 Modell A
+
+| Grundgebühr | Fr. 500 /Jahr |
+|---|---|
+| Anwendungsgebühr | Fr. 150 bis Fr. 2000 pro Anwendung in Abhängigkeit des verwendeten Modellausschnitts und der verwendeten Modellzustände |
+| Modell B |  |
+| Pauschalgebühr | Fr. 5000/Jahr |
+
+# 2. Gebühr für Unterstützungsleistungen gemäss § 7 Abs. 1
+
+Stundenansatz Fr. 100 bis Fr. 180 in Abhängigkeit der notwendigen Qualifikation der oder des Mitarbeitenden
+
+[^1]: OS 70, 268; Begründung siehe ABl 2015-05-08.
+[^2]: Inkrafttreten: 1. August 2015.
+[^3]: Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 656; ABl 2020-12-11). In Kraft seit 1. Januar 2021.
+[^4]: LS 170.4.
