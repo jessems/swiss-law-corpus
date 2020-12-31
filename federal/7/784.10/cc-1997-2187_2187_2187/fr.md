@@ -5,2151 +5,1248 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Loi du 30 avril 1997 sur les télécommunications (LTC)"
 short: "LTC"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20180301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20180301-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20210101-fr-xml-1.xml"
+format: "akn"
 ---
+
+784.10
 
 Loi sur les télécommunications
 
-784.10
-
 (LTC)
-du 30 avril 1997 (Etat le 1er mars 2018)
+
+du 30 avril 1997 (Etat le 1<sup>er</sup> janvier 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 36 de la constitution1,2
-vu le message du Conseil fédéral du 10 juin 19963,
+
+vu l’art. 92 de la Constitution[^1],[^2]
+
+vu le message du Conseil fédéral du 10 juin 1996[^3],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 But
 
-Art. 1
+<sup>1</sup> La présente loi a pour but d’assurer aux particuliers et aux milieux économiques des services de télécommunication variés, avantageux, de qualité et concurrentiels sur le plan national et international.
 
-But
+<sup>2</sup>
 
-1 La présente loi a pour but d’assurer aux particuliers et aux milieux économiques
+Elle doit en particulier:
 
-des services de télécommunication variés, avantageux, de qualité et concurrentiels
-sur le plan national et international.
-2 Elle doit en particulier:
+- a. garantir qu’un service universel sûr et d’un prix abordable soit fourni à toutes les catégories de la population et dans tout le pays;
+- b. assurer que le trafic des télécommunications ne soit pas perturbé et qu’il respecte les droits de la personnalité et les droits immatériels;
+- c. permettre une concurrence efficace en matière de services de télécommunication;
+- d.[^4] protéger les utilisateurs des services de télécommunication contre la publicité de masse déloyale et les services à valeur ajoutée abusifs;
+- e.[^5] protéger les enfants et les jeunes des dangers résultant de l’utilisation des services de télécommunication.
 
-a.
+###### Art. 2[^6] Objet
 
-garantir qu’un service universel sûr et d’un prix abordable soit fourni à toutes les catégories de la population et dans tout le pays;
+La présente loi règle la transmission d’informations au moyen de techniques de télécommunication, y compris la transmission de programmes de radio et de télévision, pour autant que la loi fédérale du 24 mars 2006 sur la radio et la télévision (LRTV)[^7] n’en dispose pas autrement.
 
-b.
-
-assurer que le trafic des télécommunications ne soit pas perturbé et qu’il respecte les droits de la personnalité et les droits immatériels;
-
-c.
-
-permettre une concurrence efficace en matière de services de télécommunication;
-
-d.4 protéger les utilisateurs des services de télécommunication contre la publicité de masse déloyale et les services à valeur ajoutée abusifs.
-Art. 25
-
-Objet
-
-La présente loi règle la transmission d’informations au moyen de techniques de
-télécommunication, y compris la transmission de programmes de radio et de télévision, pour autant que la loi fédérale du 24 mars 2006 sur la radio et la télévision
-(LRTV)6 n’en dispose pas autrement.
-RO 1997 2187
-1
-[RS 1 3]. A la disp. mentionnée correspond actuellement l’art. 92 de la Cst. du
-18 avr. 1999 (RS 101).
-2
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 6 oct. 2000 sur la surveillance de la
-correspondance par poste et télécommunication, en vigueur depuis le 1er janv. 2002
-(RO 2001 3096; FF 1998 3689).
-3
-FF 1996 III 1361
-4
-Introduite par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-5
-Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la
-télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
-6
-RS 784.40
-
-1
-
-784.10
-Art. 3
-
-Télécommunications
-
-Définitions
+###### Art. 3 Définitions
 
 Au sens de la présente loi, on entend par:
-a.
 
-informations: les signes, signaux, caractères d’écriture, images, sons et
-représentations de tout autre type destinés aux êtres humains, aux autres
-êtres vivants ou aux machines;
+- a. *informations:* les signes, signaux, caractères d’écriture, images, sons et représentations de tout autre type destinés aux êtres humains, aux autres êtres vivants ou aux machines;
+- b. *service de télécommunication:* la transmission d’informations pour le compte de tiers au moyen de techniques de télécommunication;
+- c. *transmission au moyen de techniques de télécommunication:* l’émission ou la réception d’informations, sur des lignes ou par ondes hertziennes, au moyen de signaux électriques, magnétiques ou optiques ou d’autres signaux électromagnétiques;
+- c<sup>bis</sup>.[^8] *service téléphonique public**:*le service de télécommunication permettant de transmettre la parole en temps réel au moyen d’une ou de plusieurs ressources d’adressage prévues à cet effet dans le cadre d’un plan de numérotation national ou international;
+- c<sup>ter</sup>.[^9] *service à valeur ajoutée:* la prestation de service fournie par le biais d’un service de télécommunication et facturée aux clients par leur fournisseur de services de télécommunication en sus de services de télécommunication;
+- d. *installations de télécommunication:* les appareils, lignes ou équipements destinés à transmettre des informations au moyen de techniques de télécommunication ou utilisés à cette fin;
+- d<sup>bis</sup>. et d<sup>ter</sup>.[^10] ...
+- e.[^11] *interconnexion:* l’accès constitué par la liaison des installations et des services de deux fournisseurs de services de télécommunication qui permet leur intégration fonctionnelle grâce à des systèmes logiques et à des techniques de télécommunication et qui ouvre l’accès aux services de tiers;
+- e<sup>bis</sup>.[^12] *lignes louées:* la fourniture de capacités de transmission transparentes par des liaisons de point à point;
+- e<sup>ter</sup>.[^13] *canalisations de câbles:* les conduites souterraines dans lesquelles sont tirées les lignes destinées à la transmission d’informations au moyen de techniques de télécommunication, y compris les chambres d’accès;
+- f.[^14] *ressource d’adressage:* la suite de chiffres, de lettres ou de signes ou toute autre information permettant d’identifier une personne, un processus informatique, une machine, un appareil ou une installation de télécommunication qui intervient dans une opération de télécommunication;
+- g.[^15] *données d’annuaire:* les indications qui identifient ou caractérisent un client au regard d’une ressource d’adressage individuelle lui ayant été attribuée et qui sont destinées à la publication d’un annuaire ou qui sont nécessaires à la fourniture d’un service de télécommunication;
+- h.[^16] *programme de radio et de télévision:* une série d’émissions au sens de l’art. 2 LRTV[^17].
 
-b.
+# Chapitre 2 Services de télécommunication
 
-service de télécommunication: la transmission d’informations pour le
-compte de tiers au moyen de techniques de télécommunication;
+## Section 1 Dispositions communes
 
-c.
+###### Art. 3a[^18] Rapport d’évaluation
 
-transmission au moyen de techniques de télécommunication: l’émission ou
-la réception d’informations, sur des lignes ou par ondes hertziennes, au
-moyen de signaux électriques, magnétiques ou optiques ou d’autres signaux
-électromagnétiques;
+<sup>1</sup>
 
-d.
+Tous les trois ans, le Conseil fédéral rend compte à l’Assemblée fédérale:
 
-installations de télécommunication: les appareils, lignes ou équipements destinés à transmettre des informations au moyen de techniques de télécommunication ou utilisés à cette fin;
+- a. de l’évolution des investissements réalisés à l’échelle de la Suisse;
+- b. de l’évolution du service universel;
+- c. de la qualité et des prix des services de télécommunication proposés;
+- d. de l’évolution de la concurrence en matière de réseaux;
+- e. des coûts et de la garantie de l’accès aux raccordements d’abonné, quelle que soit la technologie utilisée pour ces raccordements.
 
-dbis.7accès totalement dégroupé à la boucle locale: la mise à la disposition d’un
-autre fournisseur de services de télécommunication d’un accès au raccordement d’abonné qui lui permet d’utiliser la totalité du spectre des fréquences
-disponible sur la paire torsadée métallique;
-dter.8 accès à haut débit: l’établissement par un fournisseur de services de télécommunication d’une liaison à haute vitesse vers l’abonné sur la paire torsadée métallique, depuis la centrale jusqu’au bâtiment, et la mise à disposition
-de cette liaison en faveur d’un autre fournisseur en vue de la fourniture de
-services à haut débit;
-e.9 interconnexion: l’accès constitué par la liaison des installations et des services de deux fournisseurs de services de télécommunication qui permet leur
-intégration fonctionnelle grâce à des systèmes logiques et à des techniques
-de télécommunication et qui ouvre l’accès aux services de tiers;
-ebis.10 lignes louées: la fourniture de capacités de transmission transparentes par
-des liaisons de point à point;
-eter.11 canalisations de câbles: les conduites souterraines dans lesquelles sont tirées les lignes destinées à la transmission d’informations au moyen de techniques de télécommunication, y compris les chambres d’accès;
+<sup>2</sup> Le cas échéant, il soumet à l’Assemblée fédérale des propositions visant à promouvoir une concurrence efficace.
 
-7
-8
-9
-10
-11
+###### Art. 4[^19] Enregistrement des fournisseurs de services de télécommunication
 
-2
+<sup>1</sup>
 
-Introduite par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduite par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduite par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduite par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
+L’Office fédéral de la communication (OFCOM) enregistre les fournisseurs de services de télécommunication qui utilisent l’une des ressources suivantes destinées à la fourniture de services de télécommunication:
 
-Télécommunications. L
+- a. fréquences de radiocommunication soumises à concession;
+- b. ressources d’adressage gérées au niveau national.
 
-784.10
+<sup>2</sup> Les fournisseurs enregistrés ne peuvent accorder l’utilisation des ressources visées à l’al. 1 à d’autres fournisseurs de services de télécommunication que si ceux-ci se sont fait préalablement enregistrer.
 
-f.
+<sup>3</sup> L’OFCOM tient et publie une liste des fournisseurs enregistrés et des services de télécommunication qu’ils offrent.
 
-ressources d’adressage: les paramètres de communication ainsi que les éléments de numérotation tels que les indicatifs, les numéros d’appel et les
-numéros courts;
+<sup>4</sup> Le Conseil fédéral règle les modalités de l’enregistrement.
 
-g.
+###### Art. 5[^20] Fournisseurs de services de télécommunication organisés selon une législation étrangère
 
-paramètres de communication: les éléments permettant d’identifier les personnes, les processus informatiques, les machines, les appareils ou les installations de télécommunication qui interviennent dans une opération de télécommunication;
+L’autorité compétente peut interdire aux fournisseurs de services de télécommunication organisés selon une législation étrangère d’utiliser des fréquences de radiocommunication ou des ressources d’adressage au sens de l’art. 4, al. 1, si la réciprocité n’est pas garantie. Les obligations internationales contraires sont réservées.
 
-h.12 programme de radio et de télévision: une série d’émissions au sens de l’art. 2
-LRTV13.
+###### Art. 6[^21] Fournisseurs de services de télécommunication ayant leur siège ou un établissement en Suisse
 
-Chapitre 2
-Section 1
+Les fournisseurs de services de télécommunication ayant leur siège ou un établissement en Suisse doivent:
 
-Services de télécommunication
-Dispositions communes
+- a. respecter le droit du travail et observer les conditions de travail usuelles dans la branche;
+- b. proposer un nombre adéquat de places de formation professionnelle initiale.
 
-Art. 414
+###### Art. 6a[^22] Blocage de l’accès aux services de télécommunication
 
-Obligation d’annoncer
+Les fournisseurs de services de télécommunication bloquent l’accès à la téléphonie et à Internet de leurs clients n’ayant pas souscrit d’abonnement, lorsque ceux-ci, lors de l’ouverture de la relation commerciale:
 
-1 Quiconque fournit un service de télécommunication doit l’annoncer à l’Office
+- a. ont utilisé l’identité d’une personne qui n’existait pas ou qui n’a pas au préalable consenti à l’ouverture de cette relation, ou
+- b. n’ont pas présenté un document conforme aux exigences fixées par le Conseil fédéral selon l’art. 23, al. 1, de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication[^23].
 
-fédéral de la communication (office). Ce dernier enregistre les fournisseurs de
-services de télécommunication annoncés.
-2 Le Conseil fédéral peut prévoir des exceptions, en particulier pour les services de
+###### Art. 7 à 10[^24]
 
-télécommunication de faible importance économique impliquant peu de moyens
-techniques.
-3 Il règle l’annonce et la mise à jour régulière de la liste des fournisseurs de services
+###### Art. 11[^25] Garantie de l’accès aux ressources et services des fournisseurs occupant une position dominante
 
-de télécommunication.
-Art. 515
+<sup>1</sup>
 
-Entreprises organisées selon une législation étrangère
+Les fournisseurs de services de télécommunication occupant une position dominante sur le marché sont tenus de garantir aux autres fournisseurs, de manière transparente et non discriminatoire et à des prix orientés en fonction des coûts, l’accès à leurs ressources et à leurs services dans les formes suivantes:[^26]
 
-Pour autant qu’aucune obligation internationale ne s’y oppose, la Commission
-fédérale de la communication (commission) peut interdire aux entreprises organisées
-selon la législation d’un autre pays de fournir des services de télécommunication en
-Suisse si la réciprocité n’est pas garantie.
-Art. 616
+- a.[^27] accès totalement dégroupé au raccordement d’abonné pour l’utilisation de la totalité du spectre des fréquences disponible sur la paire torsadée métallique;
+- b. et c.[^28] ...
+- d. interconnexion;
+- e. lignes louées;
+- f. accès aux canalisations de câbles, dans la mesure où ces dernières ont une capacité suffisante.
 
-Exigences imposées aux fournisseurs de services de
-télécommunication
+<sup>2</sup> Ils doivent présenter séparément les conditions et les prix de chacune de leurs prestations en matière d’accès.
 
-Quiconque fournit un service de télécommunication doit:
-a.
-12
-13
-14
-15
-16
+<sup>3</sup> Le Conseil fédéral règle les modalités.
 
-disposer des capacités techniques nécessaires;
-Introduite par le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la télévision,
-en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
-RS 784.40
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon l’art. 106 ch. 2 de l’annexe à la LF du 24 mars 2006 sur la radio et
-la télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
+<sup>4</sup> Les fournisseurs de services de télécommunication remettent à l’OFCOM[^29] une copie de leurs accords en matière d’accès. L’OFCOM veille à ce que ces accords puissent être consultés, pour autant qu’aucun intérêt public ou privé prépondérant ne s’y oppose.
 
-3
+<sup>5</sup> Il n’y a pas d’obligation de garantir l’accès en matière de diffusion de programmes de radio et de télévision.
 
-784.10
+###### Art. 11a[^30] Litiges en matière d’accès
 
-Télécommunications
+<sup>1</sup> Si les fournisseurs n’arrivent pas à s’entendre dans un délai de trois mois, la Commission fédérale de la communication (ComCom), à la demande de l’une des parties, fixe les conditions de l’accès sur proposition de l’OFCOM.[^31] À cet égard, elle tient notamment compte des conditions propres à encourager une concurrence efficace ainsi que des effets de sa décision sur les sociétés concurrentes. Elle peut accorder une protection juridique à titre provisoire.
 
-b.
+<sup>2</sup> Pour déterminer si un fournisseur occupe une position dominante, l’OFCOM consulte la Commission de la concurrence. Celle-ci peut rendre publique sa prise de position.
 
-respecter le droit applicable en la matière, notamment la présente loi, la
-LRTV17 ainsi que les dispositions d’exécution pertinentes;
+<sup>3</sup> La ComCom[^32] rend sa décision dans un délai de sept mois à compter de la réception de la demande.
 
-c.
+<sup>4</sup> Elle définit la nature des informations comptables et financières que les fournisseurs de services de télécommunication occupant une position dominante doivent produire dans le cadre de la procédure visée à l’al. 1 ainsi que les principes régissant leur présentation.
 
-respecter le droit du travail et observer les conditions de travail usuelles dans
-la branche;
+###### Art. 11b[^33] Litiges portant sur un accord ou résultant d’une décision en matière d’accès
 
-d.
+Tout litige portant sur un accord ou résultant d’une décision en matière d’accès est jugé par les tribunaux civils.
 
-proposer un nombre adéquat de places d’apprentissage.
+###### Art. 12[^34] Groupage de services
 
-Art. 6a18
+<sup>1</sup> Le fournisseur de services de télécommunication qui occupe une position dominante sur le marché peut grouper ses services pour autant qu’il les offre également séparément.
 
-Blocage de l’accès aux services de télécommunication
+<sup>2</sup> Font exception à cette règle les services qui, pour des motifs techniques ou économiques ou en raison de considérations tenant à la qualité ou à la sécurité, ne peuvent être offerts que groupés.
 
-Les fournisseurs de services de télécommunication bloquent l’accès à la téléphonie
-et à Internet de leurs clients n’ayant pas souscrit d’abonnement, lorsque ceux-ci, lors
-de l’ouverture de la relation commerciale:
-a.
+<sup>3</sup> Les al. 1 et 2 sont applicables lorsqu’un fournisseur de services de télécommunication groupe ses propres services avec ceux d’une entreprise tierce qu’il contrôle ou qui le contrôle.
 
-ont utilisé l’identité d’une personne qui n’existait pas ou qui n’a pas au préalable consenti à l’ouverture de cette relation; ou
+###### Art. 12a[^35] Obligations de transparence et d’information
 
-b.
+<sup>1</sup> Les fournisseurs de services de télécommunication garantissent des prix transparents à l’égard de leurs clients.
 
-n’ont pas présenté un document conforme aux exigences fixées par le Conseil fédéral selon l’art. 23, al. 1, de la loi fédérale du 18 mars 2016 sur la
-surveillance de la correspondance par poste et télécommunication19.
+<sup>2</sup> Ils informent le public sur la qualité des services qu’ils offrent.
 
-Art. 7 à 1020
-Art. 1121
+<sup>3</sup> Le Conseil fédéral détermine les indications que les fournisseurs doivent publier.
 
-Garantie de l’accès aux ressources et services des fournisseurs
-occupant une position dominante
+<sup>4</sup> L’OFCOM peut informer le public sur les divers services de télécommunication offerts par les fournisseurs.
 
-1 Les fournisseurs de services de télécommunication occupant une position domi-
+###### Art. 12a<sup>bis</sup>[^36] Itinérance internationale
 
-nante sur le marché sont tenus de garantir aux autres fournisseurs, à des conditions
-transparentes et non discriminatoires et à des prix orientés en fonction des coûts,
-l’accès à leurs ressources et à leurs services dans les formes suivantes:
-a.
+<sup>1</sup>
 
-accès totalement dégroupé à la boucle locale;
+Dans le domaine de l’itinérance internationale, le Conseil fédéral peut édicter des réglementations pour empêcher des prix de détail excessifs et prendre des mesures pour encourager la concurrence. Il peut en particulier:
 
-b.
+- a. édicter des prescriptions sur les modalités de la facturation;
+- b. obliger les fournisseurs de services de télécommunication mobiles à donner à leurs clients la possibilité d’utiliser à l’étranger des prestations d’itinérance de fournisseurs tiers;
+- c. fixer des prix plafonds sur la base d’accords internationaux;
+- d. obliger les fournisseurs de services de télécommunication mobiles à proposer des offres groupées incluant des prestations d’itinérance et des options permettant de recourir à des prestations d’itinérance à des prix fixes ou à des prix réduits par rapport au tarif normal.
 
-accès à haut débit pendant quatre ans;
+<sup>2</sup> L’OFCOM observe le marché et analyse l’évolution de la technique et des prix. Pour ce faire, il se fonde notamment sur les renseignements obtenus auprès des fournisseurs sur la base de l’art. 59, al. 1, et collabore avec le Surveillant des prix.
 
-c.
+###### Art. 12b[^37] Services à valeur ajoutée
 
-facturation de raccordements du réseau fixe;
+Pour empêcher les abus, le Conseil fédéral réglemente les services à valeur ajoutée, en particulier:
 
-d.
+- a. en fixant des prix plafonds;
+- b. en édictant des dispositions sur l’identification des services à valeur ajoutée;
+- c. en fixant les montants à partir desquels des frais ne peuvent être prélevés qu’avec l’accord exprès de l’utilisateur;
+- d. en prescrivant, dans le respect des engagements internationaux, que les fournisseurs de services à valeur ajoutée doivent avoir leur siège ou un établissement en Suisse.
 
-interconnexion;
+###### Art. 12b<sup>bis</sup>[^38] Raisons de bloquer le raccordement
 
-e.
+Lorsqu’un client conteste la facturation par son fournisseur de services de télécommunication d’autres prestations que des services de télécommunication, le fournisseur ne peut pour ce motif ni bloquer l’accès aux services de télécommunication ni résilier le contrat avant le règlement du litige.
 
-lignes louées;
+###### Art. 12c[^39] Conciliation
 
-f.
+<sup>1</sup> L’OFCOM crée un organe de conciliation ou confie cette tâche à un tiers. Si un différend survient entre un client et un fournisseur de services de télécommunication ou de services à valeur ajoutée, chaque partie peut saisir l’organe de conciliation.
 
-accès aux canalisations de câbles, dans la mesure où ces dernières ont une
-capacité suffisante.
+<sup>2</sup> Celui qui saisit l’organe de conciliation paie un émolument pour le traitement de la requête. Le fournisseur de services de télécommunication ou de services à valeur ajoutée supporte les frais de la procédure, déduction faite de cet émolument.
 
-2 Ils doivent présenter séparément les conditions et les prix de chacune de leurs
+<sup>3</sup> Les parties ne sont pas liées par la décision de l’organe de conciliation.
 
-prestations en matière d’accès.
-17
-18
+<sup>4</sup> Le Conseil fédéral règle les modalités.
 
-19
-20
-21
+###### Art. 12d[^40] Annuaires publics
 
-4
+<sup>1</sup> Les clients des fournisseurs de services de télécommunication décident librement s’ils veulent se faire inscrire ou non dans les annuaires publics. Ils peuvent décider, dans les limites prévues par l’al. 2, quelles données d’annuaire les concernant peuvent être publiées.
 
-RS 784.40
-Introduit par le ch. II 3 de l’annexe à la LF du 18 mars 2016 sur la surveillance de la
-correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018
-(RO 2018 117; FF 2013 2379).
-RS 780.1
-Abrogés par le ch. I de la L du 24 mars 2006, avec effet au 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon l’art. 106 ch. 2 de l’annexe à la LF du 24 mars 2006 sur la radio et
-la télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
+<sup>2</sup> Le Conseil fédéral peut définir quelles sont les données minimales d’une inscription dans un annuaire. Il peut régler les modalités de la publication et de l’utilisation des données.
 
-Télécommunications. L
+###### Art. 12e[^41] Internet ouvert
 
-784.10
+<sup>1</sup> Les fournisseurs d’accès à Internet transmettent des informations sans faire de distinction, sur le plan technique ou économique, entre émetteurs, destinataires, contenus, services, classes de services, protocoles, applications, programmes ou terminaux.
 
-3 Le Conseil fédéral règle les modalités.
-4 Les fournisseurs de services de télécommunication remettent à l’office une copie
+<sup>2</sup>
 
-de leurs accords en matière d’accès. L’office veille à ce que ces accords puissent être
-consultés, pour autant qu’aucun intérêt public ou privé prépondérant ne s’y oppose.
-5 Il n’y a pas d’obligation de garantir l’accès en matière de diffusion de programmes
+Ils peuvent transmettre des informations différemment si cela est nécessaire pour:
 
-de radio et de télévision.
-Art. 11a22
+- a. respecter une disposition légale ou une décision rendue par un tribunal;
+- b. garantir l’intégrité ou la sécurité du réseau, des services fournis grâce au réseau ou des terminaux qui y sont connectés;
+- c. répondre à une demande explicite du client, ou
+- d. lutter contre des congestions temporaires et exceptionnelles du réseau; les flux de données similaires devront alors être traités de la même façon.
 
-Litiges en matière d’accès
+<sup>3</sup> En plus de l’accès à Internet, ils peuvent proposer sur le même raccordement d’autres services qui doivent être optimisés pour certains contenus, applications ou services afin de satisfaire aux exigences des clients en matière de qualité. Les autres services ne peuvent pas être utilisés ni proposés en remplacement des services d’accès à Internet et ils ne doivent pas détériorer la qualité des services d’accès à Internet.
 
-1 Si les fournisseurs n’arrivent pas à s’entendre dans un délai de trois mois, la com-
+<sup>4</sup> Ils doivent informer leurs clients et le public lorsque, lors de la transmission, ils traitent des informations de manière techniquement ou économiquement différenciée.
 
-mission, à la demande de l’une des parties, fixe les conditions de l’accès sur proposition de l’office. A cet égard, elle tient notamment compte des conditions propres à
-encourager une concurrence efficace ainsi que des effets de sa décision sur les
-sociétés concurrentes. Elle peut accorder une protection juridique à titre provisoire.
-2 Pour déterminer si un fournisseur occupe une position dominante, l’office consulte
-la Commission de la concurrence. Celle-ci peut rendre publique sa prise de position.
-3 La commission rend sa décision dans un délai de sept mois à compter de la récep-
+###### Art. 13[^42] Information par l’OFCOM
 
-tion de la demande.
-4 Elle définit la nature des informations comptables et financières que les fournis-
+<sup>1</sup> L’OFCOM fournit sur demande des informations sur le nom et l’adresse du fournisseur de services de télécommunication ou de services à valeur ajoutée ainsi que sur les services qu’il offre et les poursuites et sanctions pénales ou administratives le concernant, pour autant qu’aucun intérêt public ou privé prépondérant ne s’y oppose.
 
-seurs de services de télécommunication occupant une position dominante doivent
-produire dans le cadre de la procédure visée à l’al. 1 ainsi que les principes régissant
-leur présentation.
-Art. 11b23
+<sup>2</sup> Il peut publier ces informations et les rendre accessibles en ligne si elles présentent un intérêt public.
 
-Litiges portant sur un accord ou résultant d’une décision en matière
-d’accès
+<sup>3</sup> Il ne peut donner d’informations sur les poursuites administratives ou pénales en cours, les publier ou les rendre accessibles en ligne, que si un intérêt public ou privé prépondérant le justifie.
 
-Tout litige portant sur un accord ou résultant d’une décision en matière d’accès est
-jugé par les tribunaux civils.
-Art. 1224
+###### Art. 13a[^43] Traitement des données
 
-Groupage de services
+<sup>1</sup> La ComCom et l’OFCOM peuvent traiter les données personnelles, y compris les données sur les poursuites et sanctions administratives ou pénales, ainsi que les profils de la personnalité, si ces données sont nécessaires à l’exécution des tâches qui leur incombent en vertu de la législation sur les télécommunications. Pour ce faire, ils peuvent exploiter un système d’information.
 
-1 Le fournisseur de services de télécommunication qui occupe une position domi-
+<sup>2</sup> Ils prennent les mesures techniques et organisationnelles qui s’imposent pour assurer la protection et la sécurité des données lors de leur traitement, en particulier lors de leur transmission.
 
-nante sur le marché peut grouper ses services pour autant qu’il les offre également
-séparément.
-2 Font exception à cette règle les services qui, pour des motifs techniques ou écono-
+<sup>3</sup> Le Conseil fédéral peut édicter des dispositions d’exécution portant notamment sur l’organisation et l’exploitation du système d’information, les catégories de données à traiter, l’accès aux données ainsi que les autorisations de traitement, la durée de conservation, l’archivage et la destruction des données.
 
-miques ou en raison de considérations tenant à la qualité ou à la sécurité, ne peuvent
-être offerts que groupés.
+###### Art. 13b[^44] Assistance administrative
 
-22
-23
-24
+<sup>1</sup> La ComCom et l’OFCOM transmettent aux autres autorités suisses les données dont elles ont besoin pour accomplir les tâches qui leur incombent de par la loi. Les données sensibles et les profils de la personnalité acquis au cours de procédures administratives ou de procédures pénales administratives font partie des données transmises. Les données sont communiquées séparément, sous forme de listes ou sur des supports de données électroniques.
 
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
+<sup>2</sup>
 
-5
+Sous réserve d’accords internationaux comportant des dispositions contraires, la ComCom et l’OFCOM ne peuvent transmettre des données à des autorités étrangères chargées de tâches de surveillance dans le domaine des télécommunications, y compris des données sensibles et des profils de la personnalité acquis au cours de procédures administratives ou de procédures pénales administratives, que si ces autorités:
 
-784.10
+- a. utilisent ces données uniquement pour surveiller des fournisseurs de services de télécommunication ou le marché;
+- b. sont liées par le secret de fonction ou le secret professionnel;
+- c. ne transmettent ces données à des autorités ou à des organes chargés de tâches de surveillance d’intérêt public qu’avec l’accord préalable de la ComCom ou de l’OFCOM, ou en vertu d’une autorisation générale prévue par un traité international.
 
-Télécommunications
+<sup>3</sup> La ComCom ou l’OFCOM ne peut pas transmettre de données à des autorités pénales étrangères lorsque l’entraide internationale en matière pénale est exclue. La ComCom ou l’OFCOM décide en accord avec l’Office fédéral de la justice.
 
-3 Les al. 1 et 2 sont applicables lorsqu’un fournisseur de services de télécommunica-
+<sup>4</sup> Les autorités suisses transmettent gratuitement à la ComCom et à l’OFCOM les données qui peuvent être utiles à l’application de la législation sur les télécommunications, y compris des données sensibles et des profils de la personnalité. Les données sont communiquées séparément, sous forme de listes ou sur des supports de données électroniques.
 
-tion groupe ses propres services avec ceux d’une entreprise tierce qu’il contrôle ou
-qui le contrôle.
-Art. 12a25
+## Section 2 Concession de service universel[^45]
 
-Informations sur les services de télécommunication
+###### Art. 14[^46] Régime de la concession
 
-1 Le Conseil fédéral oblige les fournisseurs de services de télécommunication à
+<sup>1</sup> La ComCom veille à ce que le service universel soit assuré pour l’ensemble de la population et dans tout le pays. À cet effet, elle octroie périodiquement une ou plusieurs concessions.
 
-prendre des mesures pour garantir aux utilisateurs la transparence des prix.
-2 Le Conseil fédéral peut obliger les fournisseurs de services de télécommunication à
+<sup>2</sup> La concession relative au service universel est liée à l’obligation de fournir tout ou partie des prestations relevant du service universel (art. 16) à l’ensemble de la population de la zone couverte par la concession.
 
-publier des informations sur la qualité des services qu’ils offrent. Il détermine le
-contenu et la forme de la publication.
-3 L’office peut encourager la mise à disposition d’informations sur les services de
+<sup>3</sup> L’octroi de la concession de service universel fait l’objet d’un appel d’offres public. La procédure se déroule selon les principes de l’objectivité, de la non-discrimination et de la transparence. Le Conseil fédéral règle les modalités. Le droit des marchés publics ne s’applique pas.[^47]
 
-télécommunication.
-Art. 12b26
+<sup>4</sup> S’il apparaît d’emblée que l’appel d’offres public ne pourra pas se dérouler dans des conditions de concurrence ou si l’appel d’offres ne suscite aucune candidature adéquate, la ComCom fait appel à un ou plusieurs fournisseurs de services de télécommunication pour assurer le service universel.
 
-Services à valeur ajoutée
+<sup>5</sup> En règle générale, les concessions ont la même durée de validité.
 
-1 Le Conseil fédéral réglemente les services à valeur ajoutée afin d’empêcher les
-
-abus. Il fixe notamment des prix plafonds, édicte des dispositions sur l’indication
-des prix et impose aux parties concernées, dans le respect des engagements internationaux, d’avoir un siège ou un établissement en Suisse.
-2 A partir d’un certain montant, les frais que doit régler l’utilisateur pour obtenir un
-
-service à valeur ajoutée ne peuvent être prélevés sans son accord exprès. Le Conseil
-fédéral fixe ce montant et édicte des dispositions prévoyant que les services à valeur
-ajoutée facturés par les fournisseurs de services de télécommunication en sus des
-autres prestations puissent être identifiés comme tels sur la base des numéros.
-Art. 12c27
-
-Conciliation
-
-1 L’office crée un organe de conciliation ou confie cette tâche à un tiers. Si un diffé-
-
-rend survient entre un client et un fournisseur de services de télécommunication ou
-de services à valeur ajoutée, chaque partie peut saisir l’organe de conciliation.
-2 Celui qui saisit l’organe de conciliation paie un émolument pour le traitement de la
-requête. Le fournisseur de services de télécommunication ou de services à valeur
-ajoutée supporte les frais de la procédure, déduction faite de cet émolument.
-3 Les parties ne sont pas liées par la décision de l’organe de conciliation.
-4 Le Conseil fédéral règle les modalités.
-
-25
-26
-27
-
-6
-
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-
-Télécommunications. L
-
-Art. 12d28
-
-784.10
-
-Annuaires
-
-1 Les annuaires des abonnés de services de télécommunication peuvent être publiés.
-
-Les abonnés décident librement s’ils veulent figurer ou non dans les annuaires.
-2 Le Conseil fédéral définit le contenu minimal d’une inscription dans l’annuaire.
-
-Art. 1329
-
-Information par l’office
-
-1 L’office fournit sur demande des informations sur le nom et l’adresse du fournis-
-
-seur de services de télécommunication ou de services à valeur ajoutée ainsi que sur
-les services qu’il offre et les poursuites et sanctions pénales ou administratives le
-concernant, pour autant qu’aucun intérêt public ou privé prépondérant ne s’y oppose.
-2 Il peut publier ces informations et les rendre accessibles en ligne si elles présentent
-
-un intérêt public.
-3 Il ne peut donner d’informations sur les poursuites administratives ou pénales en
-
-cours, les publier ou les rendre accessibles en ligne, que si un intérêt public ou privé
-prépondérant le justifie.
-Art. 13a30
-
-Traitement des données
-
-1 La commission et l’office peuvent traiter les données personnelles, y compris les
-
-données sur les poursuites et sanctions administratives ou pénales, ainsi que les
-profils de la personnalité, si ces données sont nécessaires à l’exécution des tâches
-qui leur incombent en vertu de la législation sur les télécommunications. Pour ce
-faire, ils peuvent exploiter un système d’information.
-2 Ils
-
-prennent les mesures techniques et organisationnelles qui s’imposent pour
-assurer la protection et la sécurité des données lors de leur traitement, en particulier
-lors de leur transmission.
-
-3 Le Conseil fédéral peut édicter des dispositions d’exécution portant notamment sur
-
-l’organisation et l’exploitation du système d’information, les catégories de données à
-traiter, l’accès aux données ainsi que les autorisations de traitement, la durée de
-conservation, l’archivage et la destruction des données.
-Art. 13b31
-
-Assistance administrative
-
-1 La commission et l’office transmettent aux autres autorités suisses les données
-
-dont elles ont besoin pour accomplir les tâches qui leur incombent de par la loi. Les
-données sensibles et les profils de la personnalité acquis au cours de procédures
-administratives ou de procédures pénales administratives font partie des données
-28
-29
-30
-31
-
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-
-7
-
-784.10
-
-Télécommunications
-
-transmises. Les données sont communiquées séparément, sous forme de listes ou sur
-des supports de données électroniques.
-2 Sous réserve d’accords internationaux comportant des dispositions contraires, la
-
-commission et l’office ne peuvent transmettre des données à des autorités étrangères
-chargées de tâches de surveillance dans le domaine des télécommunications, y
-compris des données sensibles et des profils de la personnalité acquis au cours de
-procédures administratives ou de procédures pénales administratives, que si ces
-autorités:
-a.
-
-utilisent ces données uniquement pour surveiller des fournisseurs de services
-de télécommunication ou le marché;
-
-b.
-
-sont liées par le secret de fonction ou le secret professionnel;
-
-c.
-
-ne transmettent ces données à des autorités ou à des organes chargés de
-tâches de surveillance d’intérêt public qu’avec l’accord préalable de la commission ou de l’office, ou en vertu d’une autorisation générale prévue par un
-traité international.
-
-3 La commission ou l’office ne peut pas transmettre de données à des autorités
-
-pénales étrangères lorsque l’entraide internationale en matière pénale est exclue. La
-commission ou l’office décide en accord avec l’Office fédéral de la justice.
-4 Les autorités suisses transmettent gratuitement à la commission et à l’office les
-
-données qui peuvent être utiles à l’application de la législation sur les télécommunications, y compris des données sensibles et des profils de la personnalité. Les données sont communiquées séparément, sous forme de listes ou sur des supports de
-données électroniques.
-
-Section 2
-
-Concession de service universel32
-
-Art. 1433
-
-Régime de la concession
-
-1 La commission veille à ce que le service universel soit assuré pour l’ensemble de
-
-la population et dans tout le pays. A cet effet, elle octroie périodiquement une ou
-plusieurs concessions.
-2 La concession relative au service universel est liée à l’obligation de fournir tout ou
-
-partie des prestations relevant du service universel (art. 16) à l’ensemble de la population de la zone couverte par la concession.
-3 L’octroi de la concession de service universel fait l’objet d’un appel d’offres
-
-public. La procédure se déroule selon les principes de l’objectivité, de la nondiscrimination et de la transparence. Le Conseil fédéral règle les modalités.
-
-32
-33
-
-8
-
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-
-Télécommunications. L
-
-784.10
-
-4 S’il apparaît d’emblée que l’appel d’offres public ne pourra pas se dérouler dans
-
-des conditions de concurrence ou si l’appel d’offres ne suscite aucune candidature
-adéquate, la commission fait appel à un ou plusieurs fournisseurs de services de
-télécommunication pour assurer le service universel.
-5 En règle générale, les concessions ont la même durée de validité.
-
-Art. 15
-
-Conditions d’octroi de la concession
+###### Art. 15 Conditions d’octroi de la concession
 
 Quiconque veut obtenir une concession de service universel doit:
-a.
 
-disposer des capacités techniques nécessaires;
+- a. disposer des capacités techniques nécessaires;
+- b.[^48] rendre vraisemblable qu’il est en mesure d’assurer l’offre de services, notamment du point de vue financier, ainsi que l’exploitation pendant toute la durée de la concession, et indiquer quelle compensation financière selon l’art. 19 il entend obtenir;
+- c. garantir qu’il respectera le droit applicable en la matière, notamment la présente loi et ses dispositions d’exécution ainsi que la concession;
+- d.[^49] garantir qu’il respectera le droit du travail et observera les conditions de travail usuelles dans la branche.
 
-b.34 rendre vraisemblable qu’il est en mesure d’assurer l’offre de services, notamment du point de vue financier, ainsi que l’exploitation pendant toute la
-durée de la concession, et indiquer quelle compensation financière selon
-l’art. 19 il entend obtenir;
-c.
+###### Art. 16 Étendue du service universel[^50]
 
-garantir qu’il respectera le droit applicable en la matière, notamment la présente loi et ses dispositions d’exécution ainsi que la concession;
+<sup>1</sup>
 
-d.35 garantir qu’il respectera le droit du travail et observera les conditions de travail usuelles dans la branche.
-Art. 16
+Dans la zone couverte par sa concession, le concessionnaire du service universel assure une ou plusieurs des prestations ci-après, qui doivent répondre aux exigences techniques les plus récentes et à la demande du public:[^51]
 
-Etendue du service universel36
+- a.[^52] le service téléphonique public, c’est-à-dire la transmission de la parole en temps réel au moyen de techniques de télécommunication, y compris la transmission de données faisant appel à des débits compatibles avec les voies de transmission de la parole, ainsi que le raccordement et les services additionnels;
+- b. l’accès aux services d’appel d’urgence;
+- c.[^53] des postes téléphoniques payants publics en nombre suffisant;
+- d.[^54] l’accès aux annuaires suisses des abonnés du service téléphonique public; le Conseil fédéral peut imposer à un concessionnaire du service universel de tenir un annuaire de tous les abonnés des prestations du service universel (annuaire universel);
+- e.[^55] …[^56]
 
-1 Dans la zone couverte par sa concession, le concessionnaire du service universel
+<sup>1bis</sup>
 
-assure une ou plusieurs des prestations ci-après, qui doivent répondre aux exigences
-techniques les plus récentes et à la demande du public:37
-a.38 le service téléphonique public, c’est-à-dire la transmission de la parole en
-temps réel au moyen de techniques de télécommunication, y compris la
-transmission de données faisant appel à des débits compatibles avec les
-voies de transmission de la parole, ainsi que le raccordement et les services
-additionnels;
+Les services relevant du service universel doivent être assurés dans tout le pays de manière à pouvoir être utilisés par les personnes handicapées à des conditions qualitativement, quantitativement et économiquement comparables à celles offertes aux personnes non handicapées. À cet effet, le concessionnaire du service universel doit veiller notamment à:
 
-34
-35
-36
-37
-38
-39
+- a. aménager les cabines téléphoniques en fonction des besoins des handicapés sensoriels et des personnes à mobilité réduite;
+- b. mettre un service de relais des messages à la disposition des malentendants;
+- c. mettre à la disposition des malvoyants un service de renseignements et un service de commutation.[^57]
 
-b.
+<sup>2</sup> Le Conseil fédéral règle les modalités d’application. Il peut prévoir des dispositions spéciales pour les raccordements situés hors des zones habitées. Il peut déléguer ces compétences au Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC).[^58]
 
-l’accès aux services d’appel d’urgence;
+<sup>3</sup> Le Conseil fédéral adapte périodiquement les prestations relevant du service universel aux besoins de la société et du monde économique et à l’état de la technique.
 
-c.39
+###### Art. 17 Qualité et prix
 
-des postes téléphoniques payants publics en nombre suffisant;
+<sup>1</sup> Les prestations relevant du service universel doivent être proposées dans tout le pays à un niveau de qualité déterminé. Le Conseil fédéral fixe les critères de qualité.
 
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
+<sup>2</sup> Le Conseil fédéral s’efforce de promouvoir des tarifs indépendants des distances. Il fixe périodiquement, pour les prestations relevant du service universel, des prix plafonds. Ces prix sont uniformes pour toute la région et sont fixés en fonction de l’évolution du marché.
 
-9
+###### Art. 18[^59]
 
-784.10
+###### Art. 19[^60] Compensation financière
 
-Télécommunications
+<sup>1</sup> S’il s’avère, avant l’octroi de la concession, que les coûts liés à la fourniture du service universel dans une zone donnée ne pourront pas être couverts malgré une gestion efficace, le concessionnaire a droit à une compensation financière.
 
-d.40 l’accès aux annuaires suisses des abonnés du service téléphonique public; le
-Conseil fédéral peut imposer à un concessionnaire du service universel de
-tenir un annuaire de tous les abonnés des prestations du service universel
-(annuaire universel);
-e.41 …42
-1bis Les services relevant du service universel doivent être assurés dans tout le pays
-de manière à pouvoir être utilisés par les personnes handicapées à des conditions
-qualitativement, quantitativement et économiquement comparables à celles offertes
-aux personnes non handicapées. A cet effet, le concessionnaire du service universel
-doit veiller notamment à:
+<sup>2</sup> Le concessionnaire qui reçoit une compensation financière doit communiquer chaque année à l’OFCOM toutes les informations nécessaires à l’évaluation et au contrôle des coûts, notamment les informations comptables et financières.
 
-a.
+<sup>3</sup> Le Conseil fédéral règle les modalités.
 
-aménager les cabines téléphoniques en fonction des besoins des handicapés
-sensoriels et des personnes à mobilité réduite;
+###### Art. 19a[^61] Transfert et modification de la concession
 
-b.
+<sup>1</sup> La concession ne peut être transférée en tout ou en partie à un tiers qu’avec l’accord de la ComCom.
 
-mettre un service de relais des messages à la disposition des malentendants;
+### <sup>2</sup> L’art. 24e est applicable à la modification de la concession.
 
-c.
+###### Art. 19b[^62] Publication par l’OFCOM
 
-mettre à la disposition des malvoyants un service de renseignements et un
-service de commutation.43
+L’OFCOM publie le nom et l’adresse du concessionnaire en indiquant l’objet de la concession ainsi que les droits et les obligations attachés à celle-ci, pour autant qu’aucun intérêt public ou privé prépondérant ne s’y oppose.
 
-2 Le Conseil fédéral règle les modalités d’application. Il peut prévoir des disposi-
+## Section 3 Obligations découlant de la fourniture de services spécifiques[^63]
 
-tions spéciales pour les raccordements situés hors des zones habitées. Il peut déléguer ces compétences au Département fédéral de l’environnement, des transports, de
-l’énergie et de la communication44 (département).
-3 Le Conseil fédéral adapte périodiquement les prestations relevant du service uni-
+###### Art. 20[^64] Service d’appel d’urgence
 
-versel aux besoins de la société et du monde économique et à l’état de la technique.
-Art. 17
+<sup>1</sup> Les fournisseurs du service téléphonique public doivent fournir un service permettant aux utilisateurs, en cas de mise en danger de la vie, de l’intégrité corporelle, de la santé ou de la propriété, d’atteindre la centrale d’alarme compétente (service d’appel d’urgence).
 
-Qualité et prix
+<sup>2</sup> Ils doivent garantir l’acheminement et la localisation des appels d’urgence. Le Conseil fédéral peut, en tenant compte des intérêts respectifs de la population et des fournisseurs ainsi que de l’état de la technique et de l’harmonisation internationale, définir des exceptions et prévoir l’utilisation de fonctionnalités de localisation d’installations terminales même sans l’accord exprès de l’utilisateur.
 
-1 Les prestations relevant du service universel doivent être proposées dans tout le
+<sup>3</sup> Le Conseil fédéral peut étendre l’obligation de fournir le service d’appel d’urgence à d’autres services de télécommunication accessibles au public et largement utilisés.
 
-pays à un niveau de qualité déterminé. Le Conseil fédéral fixe les critères de qualité.
-2 Le Conseil fédéral s’efforce de promouvoir des tarifs indépendants des distances. Il
+###### Art. 21[^65] Collecte et mise à disposition des données d’annuaire
 
-fixe périodiquement, pour les prestations relevant du service universel, des prix plafonds. Ces prix sont uniformes pour toute la région et sont fixés en fonction de
-l’évolution du marché.
+<sup>1</sup>
 
-40
-41
-42
-43
-44
+Les fournisseurs du service téléphonique public collectent et tiennent à jour les données d’annuaire de leurs clients. Les règles suivantes sont applicables:
 
-10
+- a. les fournisseurs du service téléphonique public ne sont pas tenus de vérifier l’exactitude des données;
+- b. ils doivent garantir la conformité des données avec les indications fournies par les clients;
+- c. ils peuvent refuser d’inscrire dans les données d’annuaire les indications manifestement inexactes ou servant à des fins illicites; de telles indications peuvent être supprimées des données d’annuaire.
 
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Abrogée par le ch. 5 de l’annexe à la L du 13 déc. 2002 sur l’égalité pour les handicapés,
-avec effet au 1er janv. 2004 (RO 2003 4487; FF 2001 1605).
-Cette liste n’est plus à jour. Voir actuellement l’al. 3 ainsi que l’art. 15 de l’O du 9 mars
-2007 sur les services de télécommunication (RS 784.101.1).
-Introduit par le ch. 5 de l’annexe à la L du 13 déc. 2002 sur l’égalité pour les handicapés,
-en vigueur depuis le 1er janv. 2004 (RO 2003 4487; FF 2001 1605).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+<sup>2</sup> Ils donnent aux fournisseurs de services se fondant sur les données d’annuaire la possibilité d’accéder au contenu minimal des données d’annuaire concernant leurs clients et d’obtenir ces données sous forme électronique.
 
-Télécommunications. L
+<sup>3</sup> Ils garantissent cet accès de manière transparente et non discriminatoire et à des prix orientés en fonction des coûts engendrés par la mise à disposition des données. Ils tiennent compte des normes techniques internationales. Les art. 11*a* et 11*b* sont applicables par analogie au règlement des litiges.
 
-784.10
+<sup>4</sup> Les fournisseurs de services se fondant sur les données figurant dans les annuaires doivent respecter l’intégrité de celles-ci. Ils ne peuvent les modifier qu’avec l’accord du fournisseur du service téléphonique public responsable de la collecte. Ils doivent mettre à jour ou effacer les données conformément aux modifications communiquées par les fournisseurs du service téléphonique public. Le Conseil fédéral peut édicter des dispositions sur le traitement des données d’annuaire.
 
-Art. 1845
-Art. 1946
+<sup>5</sup> Les fournisseurs du service téléphonique public peuvent faire appel à des tiers en vue de remplir leurs obligations.
 
-Compensation financière
+<sup>6</sup> Le Conseil fédéral peut étendre l’application des dispositions du présent article à d’autres services de télécommunication accessibles au public et largement utilisés.
 
-1 S’il s’avère, avant l’octroi de la concession, que les coûts liés à la fourniture du
+###### Art. 21a[^66] Interopérabilité
 
-service universel dans une zone donnée ne pourront pas être couverts malgré une
-gestion efficace, le concessionnaire a droit à une compensation financière.
-2 Le
+<sup>1</sup> Les fournisseurs du service téléphonique public doivent assurer aux utilisateurs de ce service la possibilité de communiquer entre eux (interopérabilité).[^67]
 
-concessionnaire qui reçoit une compensation financière doit communiquer
-chaque année à l’office toutes les informations nécessaires à l’évaluation et au
-contrôle des coûts, notamment les informations comptables et financières.
+<sup>2</sup> Le Conseil fédéral peut étendre l’obligation visée à l’al. 1 à d’autres services de télécommunication accessibles au public et largement utilisés.[^68] Il peut prescrire les interfaces nécessaires pour assurer un accès aux services conforme aux normes internationales. L’OFCOM édicte les prescriptions techniques et administratives nécessaires.
 
-3 Le Conseil fédéral règle les modalités.
+<sup>3</sup> Les fournisseurs tenus d’assurer l’interopérabilité doivent notamment pourvoir à l’interconnexion, même s’ils n’occupent pas une position dominante sur le marché. Les art. 11*a*, al. 1 et 3, et 11*b* s’appliquent par analogie aux litiges portant sur les conditions de l’interconnexion.[^69] Le Conseil fédéral peut imposer d’autres obligations aux fournisseurs tenus d’assurer l’interopérabilité.
 
-Art. 19a47
+###### Art. 21b[^70]
 
-Transfert et modification de la concession
+# Chapitre 3 Radiocommunication
 
-Les art. 24d et 24e sont applicables au transfert et à la modification de la concession
-de service universel.
-Art. 19b48
+###### Art. 22[^71] Utilisation du spectre des fréquences
 
-Publication par l’office
+<sup>1</sup> Le spectre des fréquences peut être utilisé librement dans le respect des prescriptions d’utilisation.
 
-L’office publie le nom et l’adresse du concessionnaire en indiquant l’objet de la concession ainsi que les droits et les obligations attachés à celle-ci, pour autant
-qu’aucun intérêt public ou privé prépondérant ne s’y oppose.
+<sup>2</sup>
 
-Section 3
-Obligations découlant de la fourniture de services spécifiques49
-Art. 2050
+Le Conseil fédéral peut prévoir que l’utilisation de certaines fréquences n’est admise:
 
-Accès aux services d’appels d’urgence
+- a. qu’avec une concession de l’OFCOM ou, dans les cas visés à l’art. 22*a*, de la ComCom;
+- b. qu’après une annonce à l’OFCOM;
+- c. qu’avec un certificat de capacité.
 
-Les fournisseurs de prestations relevant du service universel doivent assurer l’accès
-aux services d’appels d’urgence de telle sorte que les appels puissent être localisés.
+<sup>3</sup>
 
-45
-46
-47
-48
-49
-50
+Il prévoit des restrictions en vertu de l’al. 2 uniquement:
 
-Abrogé par le ch. I de la L du 24 mars 2006, avec effet au 1er avr. 2007 (RO 2007 921;
-FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
+- a. afin d’éviter les perturbations radioélectriques;
+- b. afin de garantir la qualité technique des services de télécommunication et d’autres applications de radiocommunication;
+- c. afin d’assurer une utilisation efficace du spectre des fréquences;
+- d. dans les cas où un autre acte ou un traité international prévoit que le spectre des fréquences ne peut être utilisé qu’avec l’autorisation d’une autorité.
 
-11
+<sup>4</sup> Il ne prévoit aucune des restrictions visées à l’al. 2 concernant les fréquences pour l’assignation desquelles l’armée ou la protection civile sont compétentes en vertu du plan national d’attribution des fréquences.
 
-784.10
-Art. 2151
+<sup>5</sup> Il fixe les prescriptions d’utilisation ainsi que les conditions d’octroi des certificats de capacité.
 
-Télécommunications
+###### Art. 22a[^72] Concessions de radiocommunication pour la fourniture de services de télécommunication
 
-Mise à disposition des données des annuaires
+<sup>1</sup> La ComCom octroie les concessions pour l’utilisation du spectre des fréquences de radiocommunication destiné à la fourniture de services de télécommunication.
 
-1 Les fournisseurs de prestations relevant du service universel tiennent un annuaire
+<sup>2</sup> Lorsqu’il est à prévoir qu’il n’y aura pas assez de fréquences disponibles, elle lance en règle générale un appel d’offres public.
 
-qui recense leurs abonnés.
-2 Ils donnent aux autres fournisseurs de services de télécommunication ou de ser-
+<sup>3</sup> Si aucune pénurie de fréquences au sens de l’al. 2 n’est constatée ni à craindre, elle peut déléguer à l’OFCOM la compétence d’octroyer les concessions de radiocommunication dans des cas particuliers ou de manière générale pour des bandes de fréquences entières.
 
-vices basés sur les données figurant dans les annuaires la possibilité d’accéder au
-contenu minimal défini par le Conseil fédéral en application de l’art. 12d, al. 2, et
-d’obtenir ce contenu sous forme électronique même si l’annuaire n’est pas publié.
-3 Cet accès est garanti à des conditions transparentes et non discriminatoires, à des
+<sup>4</sup> Le Conseil fédéral définit les principes régissant l’octroi de concessions de radiocommunication qui sont entièrement ou partiellement destinées à la diffusion de programmes de radio et de télévision.
 
-prix fixés en fonction des coûts et conformément aux normes internationales. Les
-art. 11a et 11b sont applicables au règlement des litiges.
-Art. 21a52
+###### Art. 23 Conditions d’octroi de la concession
 
-Interopérabilité
+<sup>1</sup>
 
-1 Les fournisseurs de prestations relevant du service universel doivent assurer aux
+Quiconque veut obtenir une concession de radiocommunication doit:
 
-utilisateurs de ces prestations la possibilité de communiquer entre eux (interopérabilité).
-2 Le Conseil fédéral peut étendre cette obligation à d’autres services de télécommu-
+- a.[^73] disposer des capacités techniques nécessaires et, lorsque l’utilisation de fréquences l’exige (art. 22, al. 2, let. c), d’un certificat de capacité idoine;
+- b.[^74] garantir qu’il respectera le droit applicable en la matière, notamment la présente loi, la LRTV[^75] et leurs dispositions d’exécution ainsi que la concession.
 
-nication accessibles au public qui répondent à une large demande. Il peut prescrire
-les interfaces nécessaires pour assurer un accès aux services conforme aux normes
-internationales. L’office édicte les prescriptions techniques et administratives nécessaires.
-3 Les fournisseurs tenus d’assurer l’interopérabilité doivent notamment pourvoir à
+<sup>2</sup> Pour autant qu’aucune obligation internationale ne s’y oppose, l’autorité concédante peut refuser d’octroyer une concession à des entreprises organisées selon la législation d’un autre pays si la réciprocité n’est pas garantie.
 
-l’interconnexion, même s’ils n’occupent pas une position dominante sur le marché.
-Les dispositions des art. 11, al. 4, 11a, al. 1 et 3, et 11b sont applicables aux accords
-et aux décisions relatives à l’interconnexion. Le Conseil fédéral peut imposer
-d’autres obligations aux fournisseurs tenus d’assurer l’interopérabilité.
-Art. 21b53
+<sup>3</sup> La concession est uniquement octroyée si des fréquences sont disponibles en quantité suffisante compte tenu du plan national d’attribution des fréquences.[^76]
 
-Lignes louées
+<sup>4</sup> L’octroi d’une concession de radiocommunication ne doit pas constituer un grave obstacle à une concurrence efficace à moins que cela ne soit justifié par des raisons d’efficacité économique. L’autorité concédante consulte la Commission de la concurrence lorsqu’il s’agit de déterminer si l’octroi d’une concession affecte de manière notable la concurrence ou conduit à la suppression d’une concurrence efficace.[^77]
 
-La commission peut obliger les fournisseurs de services de télécommunication à
-fournir dans certaines zones des lignes louées conformes aux normes internationales
-et à des prix fixés en fonction des coûts. Elle publie ses décisions.
+###### Art. 24[^78] Procédure d’octroi des concessions
 
-Chapitre 3
+<sup>1</sup> Le Conseil fédéral règle la procédure d’octroi des concessions de radiocommunication. Celle-ci obéit aux principes de l’objectivité, de la non-discrimination et de la transparence. Les données fournies par les requérants sont traitées de manière confidentielle.
 
-Radiocommunication
+<sup>2</sup> Le droit des marchés publics ne s’applique pas.
 
-Art. 22
+<sup>3</sup>
 
-Régime de la concession
+Pour la procédure de première instance concernant l’appel d’offres public et pour la procédure de recours, le Conseil fédéral peut, notamment afin d’évaluer les offres et de sauvegarder des secrets d’affaires, déroger aux dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^79] concernant:
 
-1 Quiconque utilise le spectre des fréquences de radiocommunication doit être titu-
+- a. la constatation des faits (art. 12 PA);
+- b. la collaboration des parties (art. 13 PA);
+- c. la consultation des pièces (art. 26 à 28 PA);
+- d. le droit d’être entendu (art. 30 et 31 PA);
+- e. la notification et la motivation des décisions (art. 34 et 35 PA).
 
-laire d’une concession.
-51
-52
-53
+<sup>4</sup> Les décisions incidentes rendues dans la procédure concernant l’appel d’offres public ne sont pas séparément susceptibles de recours.
 
-12
+###### Art. 24a[^80]
 
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
+###### Art. 24b[^81] Dispositions particulières régissant les concessions
 
-Télécommunications. L
+S’il n’existe pas de dispositions régissant un état de fait déterminé qui requiert une concession, l’autorité concédante les fixe au cas par cas.
 
-784.10
-
-2 L’armée et la protection civile ne sont pas tenues d’avoir une concession pour utiliser, dans l’exercice de leurs fonctions, les fréquences qui leur sont attribuées.
-3 Le Conseil fédéral peut prévoir d’autres exceptions lorsque les moyens techniques
-
-mis en œuvre pour utiliser les fréquences sont de faible importance.
-Art. 23
-
-Conditions d’octroi de la concession
-
-1 Quiconque veut obtenir une concession de radiocommunication doit:
-
-a.
-
-disposer des capacités techniques nécessaires;
-
-b.54
-
-garantir qu’il respectera le droit applicable en la matière, notamment la présente loi, la LRTV55 et leurs dispositions d’exécution ainsi que la concession.
-
-2 Pour autant qu’aucune obligation internationale ne s’y oppose, l’autorité concé-
-
-dante peut refuser d’octroyer une concession à des entreprises organisées selon la
-législation d’un autre pays si la réciprocité n’est pas garantie.
-3 La concession est octroyée si des fréquences sont disponibles en quantité suffisante
-
-compte tenu du plan national d’attribution des fréquences.
-4 L’octroi d’une concession de radiocommunication ne doit pas constituer un grave
-
-obstacle à une concurrence efficace à moins que cela ne soit justifié par des raisons
-d’efficacité économique. En cas de doute, l’autorité concédante consulte la Commission de la concurrence.
-Art. 24
-
-Octroi de la concession
-
-1 En règle générale, l’octroi d’une concession de radiocommunication fait l’objet
-
-d’un appel d’offres public si les fréquences utilisées servent à fournir des services de
-télécommunication et qu’il n’existe pas assez de fréquences disponibles pour satisfaire tous les intéressés présents et futurs.
-1bis Le Conseil fédéral définit les principes régissant l’octroi de concessions de
-radiocommunication qui sont entièrement ou partiellement destinées à la diffusion
-de programmes de radio et de télévision.56
-2 Le Conseil fédéral règle la procédure. Celle-ci obéit aux principes de l’objectivité,
-
-de la non-discrimination et de la transparence et garantit la confidentialité des données fournies par les candidats.57
-3 Pour la procédure de première instance concernant l’appel d’offres public et pour
-
-la procédure de recours, le Conseil fédéral peut, notamment afin d’évaluer les offres
-
-54
-55
-56
-57
-
-Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la
-télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
-RS 784.40
-Introduit par le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la télévision,
-en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-
-13
-
-784.10
-
-Télécommunications
-
-et de sauvegarder des secrets d’affaires, déroger aux dispositions de la loi fédérale
-du 20 décembre 1968 sur la procédure administrative (PA)58 concernant:
-a.
-
-la constatation des faits (art. 12 PA);
-
-b.
-
-la collaboration des parties (art. 13 PA);
-
-c.
-
-la consultation des pièces (art. 26 à 28 PA);
-
-d.
-
-le droit d’être entendu (art. 30 et 31 PA);
-
-e.
-
-la notification et la motivation des décisions (art. 34 et 35 PA).59
-
-4 Les
-
-décisions préjudicielles et les autres décisions incidentes rendues dans la
-procédure concernant l’appel d’offres public ne sont pas séparément susceptibles de
-recours.60
-
-Art. 24a61
-
-Autorité concédante
-
-1 L’autorité concédante est la commission.
-2 La commission peut déléguer certaines tâches à l’office.
-
-Art. 24b62
-
-Dispositions particulières régissant les concessions
-
-S’il n’existe pas de dispositions régissant un état de fait déterminé qui requiert une
-concession, l’autorité concédante les fixe au cas par cas.
-Art. 24c63
-
-Durée de la concession
+###### Art. 24c[^82] Durée de la concession
 
 La concession est octroyée pour une durée déterminée. Celle-ci est fixée par l’autorité concédante en fonction du genre et de l’importance de la concession.
-Art. 24d64
 
-Transfert de la concession
+###### Art. 24d[^83] Transfert de la concession et coopération entre concessionnaires
 
-1 La concession ne peut être transférée en tout ou en partie à un tiers qu’avec
+<sup>1</sup> La concession peut être transférée en tout ou en partie.
 
-l’accord de l’autorité concédante. Il en va de même pour le transfert économique de
-la concession.
-2 Il y a transfert économique de la concession lorsqu’une entreprise acquiert le
+<sup>2</sup>
 
-contrôle du concessionnaire dans les conditions prévues par le droit des cartels.
-58
-59
-60
-61
-62
-63
-64
+Le transfert n’est autorisé qu’avec l’accord préalable de l’autorité concédante. L’accord ne peut être refusé que si:
 
-14
+- a. les conditions d’octroi de la concession prévues à l’art. 23 ne sont pas remplies, ou
+- b. l’utilisation des fréquences sans perturbation et de manière efficace n’est pas garantie.
 
-RS 172.021
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
+<sup>3</sup> L’autorité concédante peut, pour certaines bandes de fréquences, prévoir des exceptions à l’exigence de l’accord préalable, lorsqu’une utilisation des fréquences sans perturbation et de manière efficace peut, selon toute probabilité, être encore garantie et que cela n’affecte pas la concurrence de manière notable ni ne conduit à la suppression d’une concurrence efficace. Les transferts qui ne nécessitent pas d’accord doivent être annoncés au préalable à l’autorité concédante.
 
-Télécommunications. L
+<sup>4</sup> L’al. 2 est applicable par analogie au transfert économique de la concession lorsque celle-ci a été octroyée par la ComCom. Il y a transfert économique lorsqu’une entreprise acquiert le contrôle du concessionnaire dans les conditions prévues par le droit des cartels.
 
-Art. 24e65
+<sup>5</sup> L’utilisation conjointe d’éléments de réseaux de radiocommunication par les titulaires de concessions octroyées par la ComCom doit lui être annoncée au préalable. L’utilisation conjointe de fréquences nécessite l’accord visé à al. 2.
 
-784.10
+###### Art. 24e[^84] Modification et révocation de la concession
 
-Modification et révocation de la concession
+<sup>1</sup> L’autorité concédante peut modifier ou révoquer la concession si les conditions de fait ou de droit ont changé et si la modification ou la révocation est nécessaire pour préserver des intérêts publics importants.
 
-1 L’autorité concédante peut modifier ou révoquer la concession si les conditions de
+<sup>2</sup> Le concessionnaire reçoit un dédommagement approprié si les droits concédés sont révoqués ou s’ils sont réduits de manière substantielle.
 
-fait ou de droit ont changé et si la modification ou la révocation est nécessaire pour
-préserver des intérêts publics importants.
-2 Le concessionnaire reçoit un dédommagement approprié si les droits concédés sont
+###### Art. 24f[^85] Information par l’OFCOM
 
-révoqués ou s’ils sont réduits de manière substantielle.
-Art. 24f66
+<sup>1</sup> Pour autant qu’aucun intérêt public ou privé prépondérant ne s’y oppose, l’OFCOM communique sur demande le nom et l’adresse du concessionnaire et fournit des informations sur l’objet de la concession, les droits et les obligations attachés à celle-ci, les assignations de fréquences ainsi que l’emplacement des émetteurs.
 
-Information par l’office
+<sup>2</sup> Il peut publier ces informations et les rendre accessibles en ligne si elles présentent un intérêt public.
 
-1 Pour autant qu’aucun intérêt public ou privé prépondérant ne s’y oppose, l’office
+###### Art. 25 Gestion des fréquences
 
-communique sur demande le nom et l’adresse du concessionnaire et fournit des
-informations sur l’objet de la concession, les droits et les obligations attachés à
-celle-ci, les assignations de fréquences ainsi que l’emplacement des émetteurs.
-2 Il peut publier ces informations et les rendre accessibles en ligne si elles présentent
+<sup>1</sup> L’OFCOM gère le spectre des fréquences ainsi que les droits d’utilisation et les positions orbitales suisses des satellites dans le respect des accords internationaux. Il prend les mesures appropriées pour garantir que ces ressources sont utilisées efficacement et sans perturbation, et pour assurer un accès équitable à celles-ci sur la base du plan national d’attribution des fréquences.
 
-un intérêt public.
-Art. 25
+<sup>1bis</sup> Il établit le plan national d’attribution des fréquences. Ce faisant, il tient compte de façon adéquate des besoins en fréquences découlant des tâches de l’armée et de la protection civile; il collabore avec le service compétent de l’armée.[^86]
 
-Gestion des fréquences
+<sup>2</sup> Le plan national d’attribution des fréquences est soumis à l’approbation du Conseil fédéral.[^87]
 
-1 L’office gère le spectre des fréquences ainsi que les droits d’utilisation et les posi-
+<sup>3</sup> En cas de mise sur pied de la troupe, le Conseil fédéral peut assigner à l’armée, pour la durée de l’engagement, des fréquences supplémentaires, libres ou déjà concédées.[^88]
 
-tions orbitales suisses des satellites dans le respect des accords internationaux. Il
-prend les mesures appropriées pour garantir que ces ressources sont utilisées efficacement et sans perturbation, et pour assurer un accès équitable à celles-ci sur la base
-du plan national d’attribution des fréquences.
-2 Le plan national d’attribution des fréquences est soumis à l’approbation du Conseil
+###### Art. 26 Contrôle technique
 
-fédéral.67
-Art. 26
+<sup>1</sup> L’OFCOM contrôle le spectre des fréquences à des fins de planification et de surveillance.
 
-Contrôle technique
+<sup>2</sup> Il procède à ces contrôles seul ou en collaboration avec d’autres autorités. Le Conseil fédéral règle les modalités de cette collaboration.
 
-1 L’office contrôle le spectre des fréquences à des fins de planification et de surveil-
+<sup>3</sup> L’OFCOM peut procéder à des écoutes ou à des enregistrements du trafic des radiocommunications si cela est nécessaire pour garantir l’absence de perturbation des télécommunications et de la radiodiffusion, et pour autant que d’autres mesures se soient révélées inefficaces ou qu’elles impliquent des moyens disproportionnés.
 
-lance.
-2 Il procède à ces contrôles seul ou en collaboration avec d’autres autorités. Le
+<sup>4</sup> Les informations enregistrées peuvent être utilisées uniquement pour déterminer l’identité du perturbateur ou la cause des perturbations.
 
-Conseil fédéral règle les modalités de cette collaboration.
-3 L’office peut procéder à des écoutes ou à des enregistrements du trafic des radio-
+<sup>5</sup> S’il y a lieu de soupçonner une infraction punissable en vertu de la présente loi, les enregistrements servant de preuve sont remis à l’autorité compétente. Tout autre enregistrement doit être immédiatement détruit.
 
-communications si cela est nécessaire pour garantir l’absence de perturbation des
-télécommunications et de la radiodiffusion, et pour autant que d’autres mesures se
-soient révélées inefficaces ou qu’elles impliquent des moyens disproportionnés.
-4 Les informations enregistrées peuvent être utilisées uniquement pour déterminer
+###### Art. 27[^89] Traitement des données et assistance administrative
 
-l’identité du perturbateur ou la cause des perturbations.
+Les art. 13*a* et 13*b* sur le traitement des données et l’assistance administrative sont applicables.
 
-65
-66
-67
+# Chapitre 4 Ressources d’adressage
 
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la
-télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
+###### Art. 28[^90] Gestion des ressources d’adressage
 
-15
+<sup>1</sup> L’OFCOM gère les ressources d’adressage qui doivent être gérées au niveau national. Il veille à ce que les ressources d’adressage soient en nombre suffisant; ce faisant, il tient compte du développement de la technique et de l’harmonisation internationale.
 
-784.10
+<sup>2</sup> Le Conseil fédéral détermine les ressources d’adressage qui doivent être gérées par l’OFCOM.
 
-Télécommunications
+<sup>3</sup> Il peut prescrire un mode alternatif obligatoire de règlement des litiges opposant les titulaires de ressources d’adressage à des tiers. Il règle la procédure de ce mode de règlement, ainsi que les effets et les conséquences de celui-ci sur la procédure civile, notamment en ce qui concerne la suspension de la prescription et le fardeau de la preuve. Les actions civiles des titulaires de ressources d’adressage et des tiers sont réservées.
 
-5 S’il y a lieu de soupçonner une infraction punissable en vertu de la présente loi, les
+<sup>4</sup> Nul n’a droit à une ressource d’adressage déterminée. Le Conseil fédéral peut prévoir des exceptions.
 
-enregistrements servant de preuve sont remis à l’autorité compétente. Tout autre
-enregistrement doit être immédiatement détruit.
-Art. 2768
+<sup>5</sup> Les fournisseurs de services de télécommunication assurent la portabilité des numéros.
 
-Traitement des données et assistance administrative
+<sup>6</sup>
 
-Les art. 13a et 13b sur le traitement des données et l’assistance administrative sont
-applicables.
+Le Conseil fédéral édicte des dispositions sur la gestion des ressources d’adressage, en particulier sur:
 
-Chapitre 4
+- a. leur attribution, leur utilisation, leur blocage, leur transfert et leur révocation;
+- b. l’établissement des plans de numérotation;
+- c. la délégation de leur gestion à des tiers, la fin de l’activité déléguée ainsi que la surveillance de cette dernière;
+- d. leur sous-attribution;
+- e. la portabilité des numéros.
 
-Ressources d’adressage
+###### Art. 28a[^91] Délégation à des tiers de la gestion de ressources d’adressage
 
-Art. 28
+<sup>1</sup> Dans des cas particuliers, l’OFCOM peut déléguer la gestion de certaines ressources d’adressage à des tiers.
 
-Gestion et attribution
+<sup>2</sup> Il choisit les tiers sur la base d’un appel d’offres public ou d’une invitation à soumissionner. Il les désigne directement si des motifs importants le justifient.
 
-1 L’office gère les ressources d’adressage dans le respect des normes internationales.
+<sup>3</sup> Si l’appel d’offres public ou l’invitation à soumissionner ne suscite aucune candidature adéquate ou que le délégataire ne peut plus remplir ses obligations, l’OFCOM peut obliger un tiers à assumer cette tâche. Pour son activité, celui-ci peut exiger des prix qui couvrent les coûts pertinents et permettent de réaliser un bénéfice approprié.
 
-Il prend les mesures appropriées pour garantir un nombre suffisant d’éléments de
-numérotation et de paramètres de communication. Il peut accorder aux titulaires de
-ressources de base le droit d’attribuer des ressources d’adressage subordonnées.
-2 Dans des cas particuliers, l’office peut transférer la gestion et l’attribution de cer-
+<sup>4</sup> L’art. 24 s’applique par analogie à la procédure de sélection.
 
-taines ressources à des tiers. Le Conseil fédéral règle les modalités d’application,
-notamment la surveillance par l’office des tâches qui ont été déléguées.
-2bis Le Conseil fédéral peut prescrire un mode alternatif obligatoire de règlement des
-différends pour les conflits opposant les titulaires de ressources d’adressage à des
-tiers. Il règle la procédure de ce mode de règlement, ses effets et ses conséquences
-sur la procédure civile, notamment en ce qui concerne la suspension de la prescription et le fardeau de la preuve. Les actions civiles des titulaires de ressources
-d’adressage et des tiers sont réservées.69
-3 La commission approuve les plans nationaux de numérotation.
-4 Les
+###### Art. 28b[^92] Domaines Internet
 
-fournisseurs de services de télécommunication assurent la portabilité des
-numéros et garantissent le libre choix du fournisseur des liaisons nationales et internationales. La commission règle les modalités d’application en tenant compte de
-l’évolution de la technique et de l’harmonisation internationale.
-Art. 29
+Relèvent de la présente loi les domaines Internet suivants:
 
-Obligation d’informer
+- a. le domaine de pays «.ch» et tout autre domaine Internet dont la gestion relève de la Confédération et dont la dénomination alphanumérique désigne la Suisse, y compris leurs transpositions en d’autres alphabets ou systèmes graphiques;
+- b. les domaines génériques dont la gestion relève de collectivités suisses de droit public;
+- c. les domaines génériques dont la gestion relève de personnes ayant leur domicile ou leur siège en Suisse;
+- d. les domaines génériques qui ont une importance politique, culturelle, géographique ou religieuse particulière pour la Suisse au regard de leur dénomination.
 
-Tout titulaire de ressources d’adressage est tenu de fournir à l’autorité compétente
-les renseignements dont elle a besoin pour gérer les ressources d’adressage attribuées.
+###### Art. 28c[^93] Gestion des domaines Internet: compétence
 
-68
-69
+<sup>1</sup> L’OFCOM gère les domaines relevant de la compétence de la Confédération.
 
-16
+<sup>2</sup> Il peut fournir des prestations commerciales à des tiers pour autant que cela soit nécessaire pour la gestion des noms de domaine et que les conditions de l’art. 41*a*, al. 2 et 3, de la loi du 7 octobre 2005 sur les finances[^94] soient remplies.
 
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
+###### Art. 28d[^95] Gestion des domaines Internet: principes
 
-Télécommunications. L
+La gestion des domaines et des noms de domaine qui leur sont subordonnés répond aux principes suivants:
 
-Art. 30
+- a. elle assure la sécurité et la disponibilité de l’infrastructure et des services nécessaires au fonctionnement du système des noms de domaine;
+- b. elle est exercée de manière transparente et non discriminatoire lorsqu’elle relève de collectivités de droit public;
+- c. elle protège les titulaires et requérants de noms de domaine contre l’utilisation abusive de leurs données personnelles.
 
-784.10
+###### Art. 28e[^96] Gestion des domaines Internet: modalités
 
-Dédommagement
+Le Conseil fédéral règle les modalités de la gestion des domaines et des noms de domaine qui leur sont subordonnés en tenant compte des règles qui s’appliquent à l’échelon international. Il peut en particulier:
 
-La modification partielle ou intégrale des plans de numérotation ou des prescriptions
-de gestion des paramètres de communication par les autorités ne donne droit à aucun
-dédommagement.
+- a. fixer les conditions d’attribution, d’utilisation, de blocage, de transfert et de révocation des noms de domaine subordonnés aux domaines dont la gestion relève de la Confédération;
+- b. régler le traitement des données personnelles ressortissant aux domaines qui relèvent de la présente loi, y compris la mise à la disposition du public d’une banque de données qui garantit à toute personne l’accès à des informations relatives aux titulaires de noms de domaine;
+- c. prévoir des mesures contre l’usage de noms de domaine qui présente un caractère illicite ou contraire à l’ordre public et régler la coopération en la matière avec les services privés ou publics spécialisés;
+- d. déterminer l’organisation institutionnelle, fonctionnelle et opérationnelle des domaines dont la gestion relève de la Confédération;
+- e. régler la gestion des domaines qui relèvent de la compétence de collectivités de droit public autres que la Confédération ou de personnes privées sises en Suisse;
+- f. édicter des dispositions s’appliquant aux domaines génériques ayant une importance politique, culturelle, géographique ou religieuse particulière, dans la mesure où cela s’avère nécessaire pour préserver les intérêts de la Suisse.
 
-Chapitre 5
+###### Art. 29 Obligation d’informer
 
-Installations de télécommunication
+Tout titulaire de ressources d’adressage est tenu de fournir à l’autorité compétente les renseignements dont elle a besoin pour gérer les ressources d’adressage attribuées.
 
-Art. 3170
+###### Art. 30[^97] Dédommagement exclu
 
-Offre, mise à disposition sur le marché71 et mise en service
+La modification des plans de numérotation ou des prescriptions de gestion des ressources d’adressage par les autorités ne donne droit à aucun dédommagement.
 
-1 Le Conseil fédéral peut édicter des prescriptions techniques sur l’offre, la mise à
+###### Art. 30a[^98] Traitement des données et assistance administrative
 
-disposition sur le marché et la mise en service d’installations de télécommunication,
-en particulier en ce qui concerne les exigences essentielles en matière de techniques
-de télécommunication, l’évaluation de la conformité, l’attestation de conformité, la
-déclaration de conformité, la caractérisation, l’enregistrement et la preuve obligatoire (art. 3 de la LF du 6 oct. 1995 sur les entraves techniques au commerce72).
-2 Lorsque le Conseil fédéral a fixé les exigences essentielles en matière de tech-
+Les art. 13*a* et 13*b* sur le traitement des données et l’assistance administrative sont applicables.
 
-niques de télécommunication en application de l’al. 1, l’office, sauf exception, les
-concrétise:
-a.
+# Chapitre 5 Installations de télécommunication
 
-en désignant les normes techniques qui, lorsqu’elles sont respectées, permettent de présumer que les exigences essentielles sont remplies; ou
+###### Art. 31[^99] Importation, offre, mise à disposition sur le marché et mise en service[^100]
 
-b.
+<sup>1</sup> Le Conseil fédéral peut édicter des prescriptions techniques sur l’importation, l’offre, la mise à disposition sur le marché et la mise en service d’installations de télécommunication, en particulier en ce qui concerne les exigences essentielles en matière de techniques de télécommunication, l’évaluation de la conformité, l’attestation de conformité, la déclaration de conformité, la caractérisation, l’enregistrement et la preuve obligatoire (art. 3 de la LF du 6 octobre 1995 sur les entraves techniques au commerce[^101]).[^102]
 
-en déclarant obligatoires des normes techniques ou d’autres règles.
+<sup>2</sup>
 
-3 Lors de l’exécution de l’al. 2, l’office tient compte des normes internationales
+Lorsque le Conseil fédéral a fixé les exigences essentielles en matière de techniques de télécommunication en application de l’al. 1, l’OFCOM, sauf exception, les concrétise:
 
-correspondantes; il ne peut s’en écarter qu’avec l’accord du Secrétariat d’Etat à
-l’économie.
-4 Si le Conseil fédéral n’a pas fixé d’exigences essentielles en matière de techniques
+- a. en désignant les normes techniques qui, lorsqu’elles sont respectées, permettent de présumer que les exigences essentielles sont remplies, ou
+- b.[^103] en déclarant obligatoires des normes techniques, des actes de l’Union européenne ou d’autres règles.
 
-de télécommunication en vertu de l’al. 1 ou que l’office ne les a pas concrétisées en
-vertu de l’al. 2, la personne qui offre, met à disposition sur le marché73 ou met en
-service une installation de télécommunication doit veiller à ce que celle-ci corresponde aux règles reconnues de la technique des télécommunications. Sont considérées comme telles en premier lieu les normes techniques harmonisées sur le plan
-international. A défaut, les spécifications techniques de l’office ou, si elles n’existent
-pas, les normes nationales sont applicables.
-5 Lorsque
+<sup>3</sup> Lors de l’exécution de l’al. 2, l’OFCOM tient compte des normes internationales correspondantes; il ne peut s’en écarter qu’avec l’accord du Secrétariat d’État à l’économie.
 
-des raisons relevant de la sécurité technique des télécommunications
-l’exigent, l’office peut prescrire que certaines installations de télécommunication ne
+<sup>3bis</sup> L’OFCOM peut élaborer et publier des normes techniques.[^104]
 
-70
-71
+<sup>4</sup> Si le Conseil fédéral n’a pas fixé d’exigences essentielles en matière de techniques de télécommunication en vertu de l’al. 1 ou que l’OFCOM ne les a pas concrétisées en vertu de l’al. 2, la personne qui offre, met à disposition sur le marché[^105] ou met en service une installation de télécommunication doit veiller à ce que celle-ci corresponde aux règles reconnues de la technique des télécommunications. Sont considérées comme telles en premier lieu les normes techniques harmonisées sur le plan international. À défaut, les spécifications techniques de l’OFCOM ou, si elles n’existent pas, les normes nationales sont applicables.
 
-72
-73
+<sup>5</sup> Lorsque des raisons relevant de la sécurité technique des télécommunications l’exigent, l’OFCOM peut prescrire que certaines installations de télécommunication ne seront remises qu’à des personnes spécialement habilitées. Il peut régler les modalités de cette remise.
 
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle expression selon le ch. 4 de l’annexe à la LF du 16 juin 2017, en vigueur depuis
-le 1er janv. 2018 (RO 2017 5607; FF 2016 6913). Il a été tenu compte de cette mod. dans
-tout le texte.
-RS 946.51
-Nouvelle expression selon le ch. 4 de l’annexe à la LF du 16 juin 2017, en vigueur depuis
-le 1er janv. 2018 (RO 2017 5607; FF 2016 6913). Il a été tenu compte de cette mod. dans
-tout le texte.
+###### Art. 32 Mise en place et exploitation
 
-17
+Une installation de télécommunication ne peut être mise en place et exploitée que si, au moment où elle a été mise à disposition sur le marché, mise en service ou mise en place pour la première fois, elle répondait aux prescriptions en vigueur et si elle a été maintenue dans cet état. Le Conseil fédéral peut définir des exceptions.[^106]
 
-784.10
+###### Art. 32a[^107] Installations de télécommunication destinées à garantir la sécurité publique
 
-Télécommunications
+Le Conseil fédéral réglemente l’importation, l’offre, la mise à disposition sur le marché, la mise en service, la mise en place et l’exploitation des installations de télécommunication dont les autorités doivent disposer pour garantir la sécurité publique.
 
-seront remises qu’à des personnes spécialement habilitées. Il peut régler les modalités de cette remise.
-Art. 32
+###### Art. 32b[^108] Interdiction des installations et dispositifs perturbateurs
 
-Mise en place et exploitation
+<sup>1</sup> La fabrication, l’importation, l’offre, la mise à disposition sur le marché, la possession, la mise en service, la mise en place ou l’exploitation d’installations de radiocommunication ou d’autres dispositifs destinés à perturber ou à empêcher le trafic des télécommunications ou la radiodiffusion, sont interdites.
 
-Une installation de télécommunication ne peut être mise en place et exploitée que si,
-au moment où elle a été mise à disposition sur le marché, mise en service ou mise en
-place pour la première fois, elle répondait aux prescriptions en vigueur et si elle a été
-maintenue dans cet état. Le Conseil fédéral peut définir des exceptions.74
-Art. 32a75
+<sup>2</sup> L’art. 32*a* est réservé.
 
-Installations de télécommunication destinées à garantir la
-sécurité publique
+###### Art. 33 Contrôle
 
-Le Conseil fédéral réglemente l’offre, la mise à disposition sur le marché, la mise en
-service, la mise en place et l’exploitation des installations de télécommunication
-dont les autorités doivent disposer pour garantir la sécurité publique.
-Art. 32b76
+<sup>1</sup> Afin de contrôler que les prescriptions sur l’importation, l’offre, la mise à disposition sur le marché, la mise en service, la mise en place et l’exploitation des installations de télécommunication sont respectées, l’OFCOM a accès, pendant les heures de travail habituelles, aux locaux où se trouvent ces installations.[^109]
 
-Interdiction des installations et dispositifs perturbateurs
+<sup>2</sup> Le Conseil fédéral règle le droit d’accès aux installations de télécommunication qui sont soumises à des dispositions sur le secret militaire.
 
-1 La fabrication, l’importation, l’offre, la mise à disposition sur le marché, la posses-
+<sup>3</sup> Si une installation de télécommunication ne répond pas aux prescriptions, l’OFCOM prend les mesures nécessaires. Il peut en particulier limiter ou interdire la mise en place et l’exploitation ainsi que l’importation, l’offre et la mise à disposition sur le marché de l’installation, ordonner son rappel ou son rétablissement à un état conforme aux prescriptions, ou encore la séquestrer sans dédommagement.[^110]
 
-sion, la mise en service, la mise en place ou l’exploitation d’installations de radiocommunication ou d’autres dispositifs destinés à perturber ou à empêcher le trafic
-des télécommunications ou la radiodiffusion, sont interdites.
-2 L’art. 32a est réservé.
+<sup>4</sup> L’OFCOM peut publier les informations concernant les mesures visées à l’al. 3 et les rendre accessibles en ligne si elles présentent un intérêt public.[^111]
 
-Art. 33
+<sup>5</sup> Il ne peut donner d’informations sur les poursuites administratives ou pénales en cours, les publier ou les rendre accessibles en ligne, que si un intérêt public ou privé prépondérant le justifie.[^112]
 
-Contrôle
+<sup>6</sup> Il peut participer à des bases de données internationales d’échanges d’informations entre autorités de surveillance du marché. Il ne peut y saisir que des données qu’il pourrait transmettre à des autorités étrangères en vertu de l’art. 13*b*.[^113]
 
-1 Afin de contrôler que les prescriptions sur l’offre, la mise à disposition sur le
+###### Art. 34 Perturbations
 
-marché, la mise en place, la mise en service et l’exploitation des installations de
-télécommunication sont respectées, l’office a accès, pendant les heures de travail
-habituelles, aux locaux où se trouvent ces installations.
-2 Le Conseil fédéral règle le droit d’accès aux installations de télécommunication qui
-sont soumises à des dispositions sur le secret militaire.
-3 Si une installation de télécommunication ne répond pas aux prescriptions, l’office
+<sup>1</sup> Si une installation de télécommunication perturbe les télécommunications ou la radiodiffusion, l’OFCOM peut contraindre l’exploitant à la modifier à ses propres frais ou à en suspendre l’exploitation, même si elle répond aux prescriptions relatives à l’importation, à l’offre, à la mise à disposition sur le marché, à la mise en service, à la mise en place et à l’exploitation.[^114]
 
-prend les mesures nécessaires. Il peut en particulier limiter ou interdire la mise en
-place et l’exploitation ainsi que l’offre et la mise à disposition sur le marché de
-l’installation, ordonner son rappel ou son rétablissement à un état conforme aux
-prescriptions, ou encore la séquestrer sans dédommagement.
+<sup>1bis</sup> L’OFCOM peut limiter ou interdire l’offre et la mise à disposition sur le marché d’installations de radiocommunication qui perturbent ou peuvent perturber les utilisations du spectre des fréquences nécessitant une protection accrue. Il peut prendre ces mesures même si ces installations répondent aux prescriptions relatives à l’offre et à la mise à disposition sur le marché.[^115]
 
-74
-75
-76
+<sup>1ter</sup>
 
-18
+Le Conseil fédéral définit les conditions dans lesquelles les autorités suivantes peuvent mettre en place, mettre en service ou exploiter une installation perturbatrice aux fins ci-après:
 
-Phrase introduite par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. 4 de l’annexe à la LF du 16 juin 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+- a. les autorités de police, de poursuite pénale et d’exécution des peines, pour garantir la sécurité publique et l’administration de la justice pénale;
+- b. le Service de renseignement de la Confédération, pour garantir la protection et la sécurité de ses collaborateurs, de ses informations et de ses installations;
+- c. l’armée, pour garantir la défense du pays;
+- d. les autorités compétentes pour effectuer des recherches en cas d’urgence ou des recherches de personnes condamnées, aux fins de ces recherches.[^116]
 
-Télécommunications. L
+<sup>1quater</sup> L’al. 1 est applicable lorsque des perturbations licites portent atteinte de manière excessive à d’autres intérêts publics ou aux intérêts de tiers.[^117]
 
-Art. 34
+<sup>2</sup> Pour déterminer l’origine des perturbations des télécommunications et de la radiodiffusion, l’OFCOM a accès à toutes les installations de télécommunication.[^118]
 
-784.10
+###### Art. 34a[^119] Traitement des données et assistance administrative
 
-Perturbations
+Les art. 13*a* et 13*b* sur le traitement des données et l’assistance administrative sont applicables aux art. 31 à 34.
 
-1 Si une installation de télécommunication perturbe les télécommunications ou la
+###### Art. 35 Utilisation de terrains du domaine public
 
-radiodiffusion, l’office peut contraindre l’exploitant à la modifier à ses propres frais
-ou à en suspendre l’exploitation, même si elle répond aux prescriptions relatives à
-l’offre, à la mise à disposition sur le marché, à la mise en service, à la mise en place
-et à l’exploitation qui lui sont applicables.
-1bis L’office peut limiter ou interdire l’offre et la mise à disposition sur le marché
-d’installations de radiocommunication qui perturbent ou peuvent perturber les utilisations du spectre des fréquences nécessitant une protection accrue. Il peut prendre
-ces mesures même si ces installations répondent aux prescriptions relatives à l’offre
-et à la mise à disposition sur le marché.77
-1ter Le Conseil fédéral définit les conditions dans lesquelles les autorités suivantes
+<sup>1</sup> Le propriétaire d’un terrain qui fait partie du domaine public (tel qu’une route, un chemin pédestre, une place publique, un cours d’eau, un lac ou une rive) a l’obligation d’autoriser les fournisseurs de services de télécommunication à y installer et exploiter des lignes et des postes téléphoniques payants publics dans la mesure où ces installations n’entravent pas l’usage général.[^120]
 
-peuvent mettre en place, mettre en service ou exploiter une installation perturbatrice
-aux fins ci-après:
-a.
+<sup>2</sup> Les fournisseurs de services de télécommunication tiennent compte de l’affectation du fonds utilisé et prennent à leur charge les frais de rétablissement à l’état antérieur.[^121] Ils sont tenus de déplacer leurs lignes lorsque le propriétaire du fonds veut faire de ce dernier un usage incompatible avec la présence des lignes.
 
-la police et les autorités d’exécution des peines, pour garantir la sécurité
-publique;
+<sup>3</sup> Le Conseil fédéral règle les modalités, notamment le devoir de coordination incombant au fournisseur ainsi que les conditions applicables au déplacement des lignes et des postes téléphoniques payants publics.[^122]
 
-b.
+<sup>4</sup> La procédure régissant la délivrance de l’autorisation est simple et rapide. Il peut être perçu des émoluments en vue de couvrir les frais, mais il ne peut être exigé de dédommagement pour l’utilisation d’un fonds, à moins que celle-ci n’entrave l’usage du domaine public.
 
-le Service de renseignement de la Confédération, pour garantir la protection
-et la sécurité de ses collaborateurs, de ses informations et de ses installations.78
+###### Art. 35a[^123] Autres raccordements
 
-1quater L’al. 1 est applicable lorsque des perturbations licites portent atteinte de manière excessive à d’autres intérêts publics ou aux intérêts de tiers.79
-2 Pour déterminer l’origine des perturbations des télécommunications et de la radio-
+<sup>1</sup> Dans la mesure où cela est raisonnablement exigible, le propriétaire doit tolérer, en plus du raccordement de son choix, d’autres raccordements jusque dans les locaux d’habitation ou commerciaux si des fournisseurs de services de télécommunication le demandent et en supportent les coûts.[^124]
 
-diffusion, l’office a accès à toutes les installations de télécommunication.
-Art. 34a80
+<sup>2</sup> Le raccordement d’immeubles selon les dispositions cantonales est réservé.
 
-Traitement des données et assistance administrative
+<sup>3</sup>
 
-Les art. 13a et 13b sur le traitement des données et l’assistance administrative sont
-applicables aux art. 31 à 34.
-Art. 35
+Aucune taxe d’utilisation ne peut être perçue si:
 
-Utilisation de terrains du domaine public
+- a. le locataire ou le fermier renonce d’emblée à utiliser un nouveau raccordement;
+- b. le contrat de raccordement est résilié; le fournisseur de services de télécommunication ou le bailleur prévoit un délai de résiliation raisonnable.
 
-1 Le propriétaire d’un terrain qui fait partie du domaine public (tel qu’une route, un
+<sup>4</sup> Le fournisseur de services de télécommunication ou le bailleur peuvent mettre sous scellés les raccordements non utilisés et contrôler les scellés. Aucun frais ne peut être facturé pour la mise sous scellés ou la réactivation des raccordements.[^125]
 
-chemin pédestre, une place publique, un cours d’eau, un lac ou une rive) a l’obligation d’autoriser les fournisseurs de services de télécommunication à y installer et
+###### Art. 35b[^126] Accès au point d’introduction au bâtiment et co-utilisation d’installations domestiques
 
-77
+<sup>1</sup> Dans la mesure où cela est techniquement envisageable et en l’absence d’autres motifs importants de refus, tout fournisseur de services de télécommunication a le droit d’accéder au point d’introduction au bâtiment et de co-utiliser les installations domestiques qui sont destinées à la transmission d’informations au moyen de techniques de télécommunication.
 
-78
+<sup>2</sup> Les propriétaires et les fournisseurs de services de télécommunication sont tenus de permettre la co-utilisation des installations domestiques de manière transparente et non discriminatoire.
 
-79
-80
+<sup>3</sup> Les propriétaires doivent remettre aux fournisseurs qui le demandent les informations indispensables relatives aux installations domestiques.
 
-Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Nouvelle
-teneur selon le ch. 2 de l'annexe à la LF du 12 juin 2009, en vigueur depuis le
-1er juil. 2010 (RO 2010 2617; FF 2008 6643).
-Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Nouvelle
-teneur selon le ch. II 13 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en
-vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-Introduit par le ch. II 13 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, en
-vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
+<sup>4</sup> Les fournisseurs qui ont financé les installations doivent être dédommagés de manière appropriée.
 
-19
+<sup>5</sup> Sur demande, la ComCom statue sur les litiges entre fournisseurs de services de télécommunication portant sur l’accès au point d’introduction au bâtiment ou sur les conditions de la co-utilisation. L’art. 11*b* est applicable par analogie.
 
-784.10
+###### Art. 36 Droit d’expropriation et de co-utilisation
 
-Télécommunications
+<sup>1</sup> Si la mise en place d’une installation de télécommunication est dans l’intérêt public, le DETEC[^127] confère le droit d’exproprier. La procédure se déroule selon la loi fédérale du 20 juin 1930 sur l’expropriation[^128].
 
-exploiter des lignes et des postes téléphoniques payants publics dans la mesure où
-ces installations n’entravent pas l’usage général.81
-2 Les fournisseurs de services de télécommunication tiennent compte de l’affectation
-du fonds utilisé et prennent à leur charge les frais de rétablissement à l’état antérieur.82 Ils sont tenus de déplacer leurs lignes lorsque le propriétaire du fonds veut
-faire de ce dernier un usage incompatible avec la présence des lignes.
-3 Le
+<sup>2</sup> L’OFCOM peut, sur demande et pour des motifs d’intérêt public, notamment pour tenir compte des exigences liées à l’aménagement du territoire, à la protection du paysage, du patrimoine, de l’environnement, de la nature ou des animaux, ou à des problèmes techniques, contraindre un fournisseur de services de télécommunication à accorder à un tiers, contre un dédommagement approprié, la co-utilisation de ses installations de télécommunication et d’autres installations telles que les canalisations de câbles ou les emplacements d’émetteurs, lorsque ces installations ont une capacité suffisante.[^129]
 
-Conseil fédéral règle les modalités, notamment le devoir de coordination
-incombant au fournisseur ainsi que les conditions applicables au déplacement des
-lignes et des postes téléphoniques payants publics.83
+<sup>3</sup> Aux mêmes conditions, l’OFCOM peut contraindre des fournisseurs de services de télécommunication à mettre en place et à utiliser conjointement des installations de télécommunication ou d’autres installations telles que des canalisations de câbles ou des emplacements d’émetteurs.[^130]
 
-4 La procédure régissant la délivrance de l’autorisation est simple et rapide. Il peut
+###### Art. 36a[^131] Protection des lignes existantes
 
-être perçu des émoluments en vue de couvrir les frais, mais il ne peut être exigé de
-dédommagement pour l’utilisation d’un fonds, à moins que celle-ci n’entrave
-l’usage du domaine public.
-Art. 35a84
+Les lignes existant au moment de l’entrée en vigueur de la modification du 22 mars 2019 qui appartiennent à des fournisseurs de services de télécommunication et se trouvent dans des canalisations installées à des fins d’équipement au sens du droit de l’aménagement du territoire peuvent être enlevées de ces canalisations uniquement si des motifs importants le justifient. Dans la mesure du possible, d’autres canalisations sont proposés aux fournisseurs de services de télécommunication.
 
-Autres raccordements
+###### Art. 37[^132] Propriété des lignes
 
-1 Le propriétaire doit tolérer, en plus du raccordement au sens de l’art. 16, d’autres
+<sup>1</sup> Les lignes destinées à la transmission d’informations au moyen de techniques de télécommunication ainsi que les canalisations de câbles sont la propriété du fournisseur de services de télécommunication qui les a construites ou qu’un tiers lui a cédées.
 
-raccordements si ceux-ci sont exigés par un locataire ou un fermier disposé à en
-supporter les coûts.
-2 Le raccordement d’immeubles selon les dispositions cantonales est réservé.
-3 Aucune taxe d’utilisation ne peut être perçue si:
+<sup>2</sup> Le propriétaire qui endommage sur son propre fonds la ligne ou la canalisation de câbles d’un fournisseur de services de télécommunication est responsable du dommage si celui-ci a été causé intentionnellement ou par suite d’une négligence grave.
 
-a.
+###### Art. 37a[^133] Radiocommunication pour radioamateur
 
-le locataire ou le fermier renonce d’emblée à utiliser un nouveau raccordement;
+<sup>1</sup> Les autorités peuvent prévoir une procédure d’autorisation facilitée pour les antennes filaires et les antennes à tige simples ainsi que les antennes fixées sur des mâts légers similaires à la hampe d’un drapeau.
 
-b.
+<sup>2</sup> L’entretien d’une antenne ou son remplacement par une antenne de taille comparable n’est pas soumis à autorisation.
 
-le contrat de raccordement est résilié; le fournisseur de services de télécommunication ou le bailleur prévoit un délai de résiliation raisonnable.
+# Chapitre 6 Redevances
 
-4 Le fournisseur de services de télécommunication ou le bailleur peuvent mettre sous
+###### Art. 38[^134] Redevance destinée au financement du service universel
 
-scellés et contrôler les raccordements non utilisés.
-Art. 36
+<sup>1</sup> L’OFCOM perçoit auprès des fournisseurs de services de télécommunication une redevance dont le produit sert exclusivement au financement des frais non couverts du service universel au sens de l’art. 16 ainsi que des frais imputables à la gestion du mécanisme de financement.
 
-Droit d’expropriation et de co-utilisation
+<sup>2</sup> Le montant total des redevances doit couvrir les frais visés à l’al. 1; la redevance est fixée proportionnellement au chiffre d’affaires réalisé dans les services de télécommunication offerts.
 
-1 Si la mise en place d’une installation de télécommunication est dans l’intérêt
+<sup>3</sup> Le Conseil fédéral peut exonérer les fournisseurs de services de télécommunication du paiement de la redevance si le chiffre d’affaires qu’ils réalisent dans ces services est inférieur à un certain montant.
 
-public, le département confère le droit d’exproprier. La procédure se déroule selon la
-loi fédérale du 20 juin 1930 sur l’expropriation85.
-2 L’office peut, sur demande et pour des motifs d’intérêt public, notamment pour
+<sup>4</sup> Il règle les modalités de la fourniture des informations nécessaires à la répartition et au contrôle des frais visés à l’al. 1.
 
-tenir compte des exigences liées à l’aménagement du territoire, à la protection du
-paysage, du patrimoine, de l’environnement, de la nature ou des animaux, ou à des
-81
-82
-83
-84
-85
+###### Art. 39[^135] Redevances de concession de radiocommunication
 
-20
+<sup>1</sup> L’autorité concédante perçoit une redevance sur les concessions de radiocommunication. Aucune redevance n’est perçue pour les concessions de radiocommunication destinées à la diffusion de programmes de radio ou de télévision au bénéfice d’une concession selon la LRTV<sup>[^136]</sup>.[^137]
 
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la télévision,
-en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
-RS 711
+<sup>2</sup>
 
-Télécommunications. L
+Le montant des redevances se calcule selon:
 
-784.10
+- a. le domaine de fréquences attribué, la classe de fréquences et la valeur des fréquences;
+- b. la largeur de bande attribuée;
+- c. l’étendue du territoire couvert;
+- d. la durée d’utilisation.
 
-problèmes techniques, contraindre un fournisseur de services de télécommunication
-à accorder à un tiers, contre un dédommagement approprié, la co-utilisation de ses
-installations de télécommunication et d’autres installations telles que les canalisations de câbles ou les emplacements d’émetteurs, lorsque ces installations ont une
-capacité suffisante.86
-3 Aux mêmes conditions, l’office peut contraindre des fournisseurs de services de
+<sup>3</sup> Si, parallèlement à la diffusion de programmes de radio ou de télévision au bénéfice d’une concession, une fréquence peut être utilisée également pour la transmission d’autres informations et programmes de radio ou de télévision, une redevance de concession est perçue au prorata.[^138]
 
-télécommunication à mettre en place et à utiliser conjointement des installations de
-télécommunication ou d’autres installations telles que des canalisations de câbles ou
-des emplacements d’émetteurs.87
-Art. 3788
+<sup>3bis</sup> Pour favoriser l’introduction de nouvelles technologies de diffusion au sens de l’art. 58 LRTV ou pour garantir la diversité de l’offre dans les régions dont la desserte par voie hertzienne terrestre est insuffisante, le Conseil fédéral peut réduire le montant de la redevance de concession pour la diffusion de programmes de radio et de télévision.[^139]
 
-Propriété des lignes
+<sup>4</sup> Lorsque la concession de radiocommunication est octroyée au plus offrant, la redevance de concession correspond au montant offert, déduction faite des émoluments perçus pour l’appel d’offres et l’octroi de la concession de radiocommunication. L’autorité concédante peut fixer une offre minimale.
 
-1 Les lignes destinées à la transmission d’informations au moyen de techniques de
+<sup>5</sup>
 
-télécommunication ainsi que les canalisations de câbles sont la propriété du fournisseur de services de télécommunication qui les a construites ou qu’un tiers lui a
-cédées.
-2 Le propriétaire qui endommage sur son propre fonds la ligne ou la canalisation de
+Le Conseil fédéral peut exonérer de la redevance de concession de radiocommunication, pour autant qu’ils ne fournissent pas de services de télécommunication et qu’ils utilisent rationnellement les fréquences:
 
-câbles d’un fournisseur de services de télécommunication est responsable du dommage si celui-ci a été causé intentionnellement ou par suite d’une négligence grave.
+- a. les autorités ainsi que les collectivités et les établissements de droit public de la Confédération, des cantons et des communes, pour autant qu’ils n’utilisent le spectre des fréquences que pour les tâches dont ils sont seuls à assumer l’accomplissement;
+- b. les entreprises de transports publics;
+- c.[^140] les bénéficiaires institutionnels de privilèges, d’immunités et de facilités visés à l’art. 2, al. 1, let a, b et d à l, de la loi du 22 juin 2007 sur l’État hôte[^141];
+- d.[^142] les personnes morales de droit privé, lorsqu’elles assument des tâches publiques relevant de la Confédération, d’un canton ou d’une commune.
 
-Chapitre 6
+###### Art. 39a[^143] Financement de mesures d’accompagnement
 
-Redevances
+Le Conseil fédéral peut allouer une partie du produit des redevances de concession selon l’art. 39 pour des mesures d’accompagnement telles que la recherche ou les études en lien avec les technologies de radiocommunication.
 
-Art. 3889
+###### Art. 40[^144] Émoluments
 
-Redevance destinée au financement du service universel
+<sup>1</sup>
 
-1 L’office perçoit auprès des fournisseurs de services de télécommunication une
+L’autorité compétente perçoit des émoluments administratifs couvrant les frais de ses décisions et prestations, en particulier pour:
 
-redevance dont le produit sert exclusivement au financement des frais non couverts
-du service universel au sens de l’art. 16 ainsi que des frais imputables à la gestion du
-mécanisme de financement.
-2 Le montant total des redevances doit couvrir les frais visés à l’al. 1; la redevance
+- a.[^145] la surveillance des fournisseurs de services de télécommunication;
+- b.[^146] les décisions prises en matière d’accès, de mise à disposition des données d’annuaire, d’interopérabilité et de co-utilisation d’installations;
+- c. la conciliation en cas de différend entre des utilisateurs et des fournisseurs de services de télécommunication ou de services à valeur ajoutée;
+- d.[^147] l’octroi, la modification et l’annulation des concessions de service universel et de radiocommunication, la surveillance en la matière, ainsi que l’enregistrement d’utilisation de fréquences;
+- e. la gestion et le contrôle technique du spectre des fréquences et des positions orbitales des satellites;
+- f. la gestion, l’attribution et la révocation des ressources d’adressage;
+- g. l’enregistrement et le contrôle des installations de télécommunication.
 
-est fixée proportionnellement au chiffre d’affaires réalisé dans les services de télécommunication offerts.
-3 Le Conseil fédéral peut exonérer les fournisseurs de services de télécommunication
+<sup>1bis</sup> Aucun émolument au sens de l’al. 1, let. d et e, n’est perçu pour les concessions de radiocommunication octroyées à l’armée, à la protection civile, au Corps des gardes-frontière, à la police, aux services du feu, aux services de protection et de sauvetage d’intérêt public exclusivement et aux états-majors civils de conduite.[^148]
 
-du paiement de la redevance si le chiffre d’affaires qu’ils réalisent dans ces services
-est inférieur à un certain montant.
-4 Il règle les modalités de la fourniture des informations nécessaires à la répartition
+<sup>2</sup> Si une activité au sens de l’al. 1 concerne des services de télécommunication ou des concessions de radiocommunication qui servent en tout ou partie à la diffusion de programmes de radio ou de télévision, l’autorité peut tenir compte des ressources financières limitées du diffuseur titulaire du droit d’accès qui est mis à contribution directement ou indirectement.
 
-et au contrôle des frais visés à l’al. 1.
+<sup>3</sup> Lorsqu’une des tâches mentionnées à l’al. 1 a été confiée à un tiers, celui-ci peut être tenu de soumettre le prix de ses services à l’approbation de l’OFCOM, en particulier si ces services ne sont soumis à aucune concurrence.
 
-86
-87
-88
-89
+<sup>4</sup> Le DETEC peut fixer des prix plafonds, notamment si le niveau des prix sur un marché déterminé laisse supposer qu’il y a des abus.
 
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
+###### Art. 41[^149] Fixation et perception des redevances
 
-21
+Le Conseil fédéral règle la perception des redevances; il fixe les modalités du financement du service universel ainsi que le montant des redevances de concession de radiocommunication et des émoluments.
 
-784.10
+###### Art. 42 Sûretés
 
-Télécommunications
+L’autorité qui perçoit les redevances peut exiger de l’assujetti qu’il fournisse des sûretés appropriées.
 
-Art. 3990
+# Chapitre 7 Secret des télécommunications, protection des données et protection des enfants et des jeunes[^150]
 
-Redevances de concession de radiocommunication
+###### Art. 43 Obligation d’observer le secret
 
-1 L’autorité concédante perçoit une redevance sur les concessions de radiocom-
+Il est interdit à toute personne qui a été ou qui est chargée d’assurer un service de télécommunication de donner à des tiers des renseignements sur les communications des usagers; de même, il lui est interdit de donner à quiconque la possibilité de communiquer de tels renseignements à des tiers.
 
-munication. Aucune redevance n’est perçue pour les concessions de radiocommunication destinées à la diffusion de programmes de radio ou de télévision au bénéfice
-d’une concession selon la LRTV91.92
-2 Le montant des redevances se calcule selon:
+###### Art. 44[^151]
 
-a.
+###### Art. 45 Indications fournies à l’usager
 
-le domaine de fréquences attribué, la classe de fréquences et la valeur des
-fréquences;
+<sup>1</sup> L’usager peut exiger du fournisseur de services de télécommunication qu’il lui communique les données utilisées pour la facturation des prestations, notamment les ressources d’adressage, l’heure des communications et la rémunération due.
 
-b.
+<sup>2</sup> Quiconque a besoin de ces données pour identifier des communications abusives ou de la publicité de masse déloyale peut exiger du fournisseur de services de télécommunication qu’il lui communique le nom et l’adresse permettant d’identifier le raccordement appelant.[^152]
 
-la largeur de bande attribuée;
+###### Art. 45a[^153] Publicité de masse déloyale
 
-c.
+<sup>1</sup> Les fournisseurs de services de télécommunication luttent contre la publicité de masse déloyale au sens de l’art. 3, let. o, de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^154].
 
-l’étendue du territoire couvert;
+<sup>2</sup> Le Conseil fédéral peut déterminer les mesures de lutte appropriées qui s’imposent.
 
-d.
+###### Art. 45b[^155] Données de localisation
 
-la durée d’utilisation.
+Les fournisseurs de services de télécommunication ne peuvent traiter les données permettant de localiser leurs clients que pour fournir et facturer des services de télécommunication; ils ne peuvent les utiliser pour fournir d’autres services que si le client y a consenti ou que les données ont été anonymisées.
 
-3 Si, parallèlement à la diffusion de programmes de radio ou de télévision au béné-
+###### Art. 45c[^156] Données enregistrées sur des appareils appartenant à autrui
 
-fice d’une concession, une fréquence peut être utilisée également pour la transmission d’autres informations et programmes de radio ou de télévision, une redevance
-de concession est perçue au prorata.93
-3bis Pour favoriser l’introduction de nouvelles technologies de diffusion au sens de
-l’art. 58 LRTV ou pour garantir la diversité de l’offre dans les régions dont la desserte par voie hertzienne terrestre est insuffisante, le Conseil fédéral peut réduire le
-montant de la redevance de concession pour la diffusion de programmes de radio et
-de télévision.94
-4 Lorsque la concession de radiocommunication est octroyée au plus offrant, la
+Les données enregistrées sur des appareils appartenant à autrui ne peuvent être traitées par voie de télécommunication que dans les cas suivants:
 
-redevance de concession correspond au montant offert, déduction faite des émoluments perçus pour l’appel d’offres et l’octroi de la concession de radiocommunication. L’autorité concédante peut fixer une offre minimale.
-5 Le Conseil fédéral peut exonérer de la redevance de concession de radiocommuni-
+- a. pour fournir et facturer des services de télécommunication;
+- b. lorsque l’utilisateur a été informé du traitement et de sa finalité et avisé qu’il a la possibilité de refuser ce traitement.
 
-cation, pour autant qu’ils ne fournissent pas de services de télécommunication et
-qu’ils utilisent rationnellement les fréquences:
+###### Art. 46 Protection de la personnalité
 
-90
-91
-92
-93
-94
+Le Conseil fédéral réglemente en particulier l’identification de la ligne appelante, la déviation d’appels, l’utilisation des données relatives au trafic des télécommunications et la sécurité des services de télécommunication en matière d’écoute et d’ingérence de la part de personnes non autorisées. Ce faisant, il tient compte de la protection de la personnalité des usagers des télécommunications et des intérêts publics prépondérants.
 
-22
+###### Art. 46a[^157] Protection des enfants et des jeunes
 
-a.
+<sup>1</sup> Le Conseil fédéral peut édicter des dispositions en vue de protéger les enfants et les jeunes des dangers liés à l’utilisation des services de télécommunication. Il peut en particulier obliger les fournisseurs d’accès à Internet à conseiller leurs clients sur les possibilités qui existent en matière de protection des enfants et des jeunes.
 
-les autorités ainsi que les collectivités et les établissements de droit public de
-la Confédération, des cantons et des communes, pour autant qu’ils n’utilisent
-le spectre des fréquences que pour les tâches dont ils sont seuls à assumer
-l’accomplissement;
+<sup>2</sup> L’OFCOM, l’Office fédéral de la police et les services compétents des cantons coordonnent les mesures à prendre pour effacer rapidement et à l’échelon international les informations à caractère pornographique au sens de l’art. 197, al. 4 et 5, du code pénal[^158]. À cette fin, ils peuvent faire appel à des instances d’alerte gérées par des tiers ainsi qu’à des autorités à l’étranger, ou aider ces instances et ces autorités. Le Conseil fédéral règle les modalités.
 
-b.
+<sup>3</sup> Les fournisseurs de services de télécommunication suppriment les informations à caractère pornographique au sens de l’art. 197, al. 4 et 5, du code pénal qui leur sont signalées par l’Office fédéral de la police. Les fournisseurs de services de télécommunication signalent à l’Office fédéral de la police les cas suspects d’informations à caractère pornographique au sens de l’art. 197, al. 4 et 5, du code pénal qu’ils découvrent fortuitement dans le cadre de leurs activités ou que des tiers ont portés à leur connaissance par écrit.
 
-les entreprises de transports publics;
+# Chapitre 8 Intérêts nationaux importants
 
-c.
+###### Art. 47[^159] Prestations de sécurité
 
-les représentations diplomatiques, les missions permanentes, les postes consulaires et les organisations intergouvernementales;
-Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 24 mars 2006 sur la radio et la
-télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
-RS 784.40
-Nouvelle teneur selon le ch. 4 de l’annexe à LF du 26 sept. 2014, en vigueur depuis le
-1er déc. 2017 (RO 2016 2131, 2017 5929; FF 2013 4425).
-Nouvelle teneur selon le ch. 4 de l’annexe à LF du 26 sept. 2014, en vigueur depuis le
-1er déc. 2017 (RO 2016 2131, 2017 5929; FF 2013 4425).
-Introduit par le ch. 4 de l’annexe à LF du 26 sept. 2014, en vigueur depuis le 1er déc. 2017
-(RO 2016 2131, 2017 5929; FF 2013 4425).
+<sup>1</sup> Le Conseil fédéral détermine les services de télécommunication que les fournisseurs de services de télécommunication doivent assurer afin que l’armée, la protection civile, le Corps des gardes-frontière, la police, les services du feu, les services de protection et de sauvetage et les états-majors civils de conduite puissent remplir leurs tâches en toute situation.
 
-Télécommunications. L
+<sup>2</sup> Il peut obliger les fournisseurs de services de télécommunication à mettre à disposition des locaux et des installations et à tolérer le déroulement d’exercices en vue de et lors de situations particulières ou extraordinaires.
 
-d.
+<sup>3</sup> Il réglemente l’indemnisation de ces prestations en tenant équitablement compte de l’intérêt qui en résulte pour le fournisseur.
 
-784.10
+<sup>4</sup> Il peut réquisitionner le personnel nécessaire si une situation extraordinaire l’exige.
 
-les collectivités de droit privé, pour autant qu’elles défendent des intérêts
-publics sur mandat de la Confédération, d’un canton ou d’une commune.
+<sup>5</sup> Les dispositions de la loi du 3 février 1995 sur l’armée[^160] concernant la réquisition et le pouvoir de disposition du général sont réservées.
 
-Art. 4095
+###### Art. 48 Restriction des télécommunications
 
-Emoluments
+<sup>1</sup> Le Conseil fédéral peut ordonner la surveillance, la restriction ou l’interruption des télécommunications lors de situations extraordinaires ou lorsque des intérêts nationaux importants l’exigent. Il réglemente l’indemnisation pour la mise en œuvre de ces mesures en tenant compte de manière adéquate de l’intérêt qui en résulte pour les personnes qui en sont chargées.[^161]
 
-1 L’autorité compétente perçoit des émoluments administratifs couvrant les frais de
+<sup>2</sup> Les mesures décrites à l’al. 1 ne donnent droit ni à des dommages-intérêts, ni à la rétrocession des redevances.
 
-ses décisions et prestations, en particulier pour:
-a.
+###### Art. 48a[^162] Sécurité
 
-l’enregistrement et la surveillance des fournisseurs de services de télécommunication;
+<sup>1</sup> Les fournisseurs de services de télécommunication luttent contre toute manipulation non autorisée d’installations de télécommunication par des transmissions au moyen de techniques de télécommunication. Pour protéger ces installations, ils sont autorisés à dévier ou empêcher des communications et à supprimer des informations.
 
-b.
+<sup>2</sup>
 
-les décisions prises en matière d’accès, de mise à disposition des données
-figurant dans les annuaires, d’interopérabilité, de lignes louées et de coutilisation d’installations;
+À des fins de protection contre les dangers, de prévention des dommages et de réduction des risques, le Conseil fédéral peut édicter des dispositions sur la sécurité des informations et des infrastructures et services de télécommunication, en particulier concernant:
 
-c.
+- a. la disponibilité;
+- b. l’exploitation;
+- c. la garantie d’infrastructures redondantes;
+- d. l’annonce de perturbations;
+- e. la traçabilité d’incidents;
+- f. la déviation ou l’empêchement de communications et la suppression d’informations au sens de l’al. 1.
 
-la conciliation en cas de différend entre des utilisateurs et des fournisseurs
-de services de télécommunication ou de services à valeur ajoutée;
+# Chapitre 9 Dispositions pénales
 
-d.
+###### Art. 49[^163] Falsification ou suppression d’informations
 
-l’octroi, la surveillance, la modification et l’annulation des concessions de
-service universel et de radiocommunication;
+<sup>1</sup>
 
-e.
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, exerçant une activité dans le cadre d’un service de télécommunication:
 
-la gestion et le contrôle technique du spectre des fréquences et des positions
-orbitales des satellites;
+- a. falsifie ou supprime des informations;
+- b. donne à un tiers la possibilité de commettre un tel acte.
 
-f.
+<sup>2</sup> Quiconque, par tromperie, incite une personne exerçant une activité dans le cadre d’un service de télécommunication à falsifier ou à supprimer des informations est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-la gestion, l’attribution et la révocation des ressources d’adressage;
+###### Art. 50[^164] Utilisation abusive d’informations
 
-g.
+Quiconque reçoit au moyen d’une installation de télécommunication des informations non publiques qui ne lui sont pas destinées et, sans droit, les utilise ou les communique à des tiers, est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
 
-l’enregistrement et le contrôle des installations de télécommunication.
+###### Art. 51[^165]
 
-2 Si une activité au sens de l’al. 1 concerne des services de télécommunication ou
+###### Art. 52[^166] Contraventions
 
-des concessions de radiocommunication qui servent en tout ou partie à la diffusion
-de programmes de radio ou de télévision, l’autorité peut tenir compte des ressources
-financières limitées du diffuseur titulaire du droit d’accès qui est mis à contribution
-directement ou indirectement.
-3 Lorsqu’une des tâches mentionnées à l’al. 1 a été confiée à un tiers, celui-ci peut
+<sup>1</sup>
 
-être tenu de soumettre le prix de ses services à l’approbation de l’office, en particulier si ces services ne sont soumis à aucune concurrence.
-4 Le département peut fixer des prix plafonds, notamment si le niveau des prix sur
+Est puni d’une amende de 100 000 francs au plus quiconque:
 
-un marché déterminé laisse supposer qu’il y a des abus.
-Art. 41
+- a.[^167] ...
+- b.[^168]
+  utilise le spectre des fréquences:
+  - 1. sans avoir obtenu la concession requise,
+  - 2. sans l’avoir annoncé préalablement lorsque cela est requis,
+  - 3. sans être titulaire du certificat de capacité requis, ou
+  - 4. en violation des prescriptions d’utilisation ou de la concession octroyée;
+- c.[^169] met en service des ressources d’adressage gérées au niveau national sans en avoir obtenu le droit;
+- d.[^170] importe, offre, met à disposition sur le marché ou met en service des installations de télécommunication qui ne répondent pas aux prescriptions;
+- e. met en place ou exploite des installations de télécommunication qui ne répondent pas aux prescriptions en vigueur;
+- f. remet des installations de télécommunication à des personnes non autorisées:
+- g.[^171] fabrique, importe, offre, met à disposition sur le marché, possède, met en service, met en place ou exploite des installations de radiocommunication ou d’autres dispositifs destinés à perturber ou à empêcher le trafic des télécommunications ou la radiodiffusion.
 
-Fixation et perception des redevances
+<sup>2</sup> Si l’auteur agit par négligence, l’amende est de 50 000 francs au plus.
 
-1 Le Conseil fédéral règle la perception des redevances et les modalités du finance-
+###### Art. 53 Inobservation de prescriptions d’ordre
 
-ment du service universel et fixe le montant des redevances de concession de radiocommunication.96
-2 Le département fixe le montant des émoluments. Il peut déléguer à l’office la fixa-
+Quiconque, intentionnellement ou par négligence, aura enfreint une autre disposition de la législation sur les télécommunications, d’un traité ou d’un accord international en matière de télécommunications ou une décision prise à son endroit sur la base d’une telle disposition et signifiée sous menace de la peine prévue au présent article sera puni d’une amende de 5000 francs au plus.
 
-tion du montant des redevances d’importance mineure.
+###### Art. 54 Autres dispositions pénales
 
-95
-96
+Les art. 14 à 18 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^172] sont applicables.
 
-Nouvelle teneur selon l’art. 106 ch. 2 de l’annexe à la LF du 24 mars 2006 sur la radio et
-la télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
+###### Art. 55 Compétence
 
-23
+<sup>1</sup> Les infractions prévues aux art. 52 à 54 sont poursuivies et jugées par le DETEC conformément aux dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^173].
 
-784.10
-Art. 42
+<sup>2</sup> Le DETEC peut déléguer à l’OFCOM la poursuite et le jugement des infractions ainsi que l’exécution des décisions.
 
-Télécommunications
+# Chapitre 10 Commission de la communication
 
-Sûretés
+###### Art. 56 Commission de la communication
 
-L’autorité qui perçoit les redevances peut exiger de l’assujetti qu’il fournisse des
-sûretés appropriées.
+<sup>1</sup> Le Conseil fédéral institue une Commission fédérale de la communication composée de cinq à sept membres; il en nomme le président et le vice-président. Les membres doivent être des spécialistes indépendants.
 
-Chapitre 7
+<sup>2</sup> La ComCom n’est soumise à aucune directive du Conseil fédéral ou du DETEC en ce qui concerne ses décisions. Elle est indépendante des autorités administratives. Elle dispose de son propre secrétariat.
 
-Secret des télécommunications et protection des données97
+<sup>3</sup> Elle édicte un règlement concernant son organisation et sa gestion, qui doit être approuvé par le Conseil fédéral.
 
-Art. 43
+<sup>4</sup> Les coûts de la ComCom sont couverts par les émoluments. Le Conseil fédéral règle les modalités d’application.
 
-Obligation d’observer le secret
+###### Art. 57 Tâches de la ComCom
 
-Il est interdit à toute personne qui a été ou qui est chargée d’assurer un service de
-télécommunication de donner à des tiers des renseignements sur les communications
-des usagers; de même, il lui est interdit de donner à quiconque la possibilité de
-communiquer de tels renseignements à des tiers.
-Art. 4498
-Art. 45
+<sup>1</sup> La ComCom arrête les décisions qui relèvent de sa compétence en vertu de la présente loi et de ses dispositions d’exécution. Elle informe le public de ses activités et établit chaque année un rapport à l’intention du Conseil fédéral.
 
-Indications fournies à l’usager
+<sup>2</sup> Pour l’exécution de la législation sur les télécommunications, la ComCom peut recourir à l’OFCOM et lui imposer des directives.
 
-1 L’usager peut exiger du fournisseur de services de télécommunication qu’il lui
+# Chapitre 11 Surveillance et voies de droit
 
-communique les données utilisées pour la facturation des prestations, notamment les
-ressources d’adressage, l’heure des communications et la rémunération due.
-2 Quiconque a besoin de ces données pour identifier des communications abusives
+###### Art. 58[^174] Surveillance
 
-ou de la publicité de masse déloyale peut exiger du fournisseur de services de télécommunication qu’il lui communique le nom et l’adresse permettant d’identifier le
-raccordement appelant.99
-Art. 45a100
+<sup>1</sup> L’OFCOM veille à ce que le droit international des télécommunications, la présente loi, ses dispositions d’exécution et les concessions soient respectés. Il peut déléguer certaines tâches de surveillance à des organisations de droit privé et collaborer avec celles-ci.
 
-Publicité de masse déloyale
+<sup>2</sup>
 
-1 Les fournisseurs de services de télécommunication luttent contre la publicité de
+S’il constate une violation du droit, il peut:
 
-masse déloyale au sens de l’art. 3, let. o, de la loi fédérale du 19 décembre 1986
-contre la concurrence déloyale101.
-2 Le Conseil fédéral peut déterminer les mesures de lutte appropriées qui s’imposent.
+- a. sommer la personne morale ou physique responsable de remédier au manquement constaté ou de prendre les mesures propres à prévenir toute récidive; cette personne informe l’OFCOM des dispositions prises;
+- b. obliger la personne morale ou physique responsable à céder à la Confédération l’avantage financier illicitement acquis;
+- c. assortir la concession de charges;
+- d. restreindre, suspendre, révoquer ou retirer la concession ou restreindre, suspendre ou interdire l’activité de la personne morale ou physique responsable;
+- e.[^175] retirer le certificat de capacité ou imposer des charges à son titulaire.
 
-97
+<sup>3</sup> L’OFCOM retire la concession lorsque les conditions essentielles à son octroi ne sont plus remplies.
 
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-98
-Abrogé par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-99
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-100 Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-101 RS 241
+<sup>4</sup> Lorsque la concession a été octroyée par la ComCom, cette dernière prend les mesures correspondantes sur proposition de l’OFCOM.
 
-24
+<sup>5</sup> L’autorité compétente peut ordonner des mesures provisionnelles.
 
-Télécommunications. L
+###### Art. 59 Obligation d’informer
 
-Art. 45b102
+<sup>1</sup> Les personnes soumises à la présente loi sont tenues de fournir à l’autorité compétente les renseignements nécessaires à son exécution et à son évaluation.[^176]
 
-784.10
+<sup>2</sup> Elles sont tenues de fournir régulièrement à l’OFCOM les informations nécessaires à l’élaboration d’une statistique officielle sur les télécommunications.[^177]
 
-Données de localisation
+<sup>2bis</sup>
 
-Les fournisseurs de services de télécommunication ne peuvent traiter les données
-permettant de localiser leurs clients que pour fournir et facturer des services de
-télécommunication; ils ne peuvent les utiliser pour fournir d’autres services que si le
-client y a consenti ou que les données ont été anonymisées.
-Art. 45c103
+Les données collectées ou communiquées à des fins statistiques ne peuvent être utilisées à d’autres fins que dans les cas suivants:
 
-Données enregistrées sur des appareils appartenant à autrui
+- a. une loi fédérale l’autorise expressément;
+- b. la personne concernée y a consenti par écrit;
+- c. ces données servent à évaluer la législation sur les télécommunications;
+- d. ces données servent de base à l’adoption des décisions régulatrices qui s’imposent.[^178]
 
-Les données enregistrées sur des appareils appartenant à autrui ne peuvent être
-traitées par voie de télécommunication que dans les cas suivants:
-a.
+<sup>2ter</sup> L’OFCOM peut publier les parts de marché.[^179]
 
-pour fournir et facturer des services de télécommunication;
+<sup>3</sup> Le Conseil fédéral règle les modalités d’application.
 
-b.
+###### Art. 60[^180] Sanctions administratives
 
-lorsque l’utilisateur a été informé du traitement et de sa finalité et avisé qu’il
-a la possibilité de refuser ce traitement.
+<sup>1</sup> L’entreprise qui contrevient au droit applicable, à la concession ou à une décision entrée en force peut être tenue au paiement d’un montant pouvant aller jusqu’à 10 % du chiffre d’affaires moyen réalisé en Suisse au cours des trois derniers exercices.
 
-Art. 46
+<sup>2</sup> L’OFCOM instruit les infractions. Il les juge, à l’exception des cas relevant de la compétence de la ComCom en vertu de l’art. 58, al. 4.
 
-Protection de la personnalité
+<sup>3</sup> L’autorité compétente prend notamment en compte la gravité de la violation et les conditions financières de l’entreprise pour calculer le montant de la sanction.
 
-Le Conseil fédéral réglemente en particulier l’identification de la ligne appelante, la
-déviation d’appels, l’utilisation des données relatives au trafic des télécommunications et la sécurité des services de télécommunication en matière d’écoute et d’ingérence de la part de personnes non autorisées. Ce faisant, il tient compte de la protection de la personnalité des usagers des télécommunications et des intérêts publics
-prépondérants.
+###### Art. 61[^181]
 
-Chapitre 8
+# Chapitre 12 Dispositions finales
 
-Intérêts nationaux importants
+## Section 1 Exécution et abrogation du droit en vigueur
 
-Art. 47
+###### Art. 62 Exécution
 
-Prestations lors de situations extraordinaires
+<sup>1</sup> Le Conseil fédéral est chargé de l’exécution de la présente loi. Les compétences de la ComCom sont réservées.
 
-1 Le Conseil fédéral fixe les prestations que les fournisseurs de services de télécom-
+<sup>2</sup> Le Conseil fédéral peut déléguer à l’OFCOM le soin d’édicter les prescriptions administratives et techniques nécessaires.
 
-munication doivent assurer pour faire face à des situations extraordinaires, en particulier pour les besoins de l’armée, de la protection civile, de la police, des services
-de protection et de sauvetage ainsi que des états-majors civils de conduite. Il réglemente l’indemnisation en tenant équitablement compte de l’intérêt qui en résulte
-pour le fournisseur.
-2 Si une situation extraordinaire l’exige, le Conseil fédéral peut réquisitionner le personnel nécessaire. Concernant les installations de télécommunication, les dispositions sur la réquisition sont réservées.
-3 L’art. 91 de la loi fédérale du 3 février 1995 sur l’armée et l’administration mili-
+###### Art. 63[^182]
 
-taire104 concernant le pouvoir de disposition du général est réservé.
+###### Art. 64 Coopération et accords internationaux[^183]
 
-102
+<sup>1</sup> Le Conseil fédéral est habilité à conclure des accords internationaux dans le domaine d’application de la présente loi.
 
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-103 Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-104 RS 510.10
+<sup>2</sup> Il peut déléguer cette compétence à l’OFCOM pour des accords internationaux portant sur des questions techniques ou administratives.
 
-25
+<sup>3</sup> La ComCom assume au niveau international les tâches qui relèvent de son domaine de compétence et représente la Suisse dans les organisations internationales concernées.[^184]
 
-784.10
+<sup>4</sup> L’OFCOM représente les intérêts de la Suisse dans les organisations et forums internationaux, y compris dans le domaine de la gouvernance d’Internet.[^185]
 
-Télécommunications
+<sup>5</sup> Pour renforcer la défense des intérêts de la Suisse dans son domaine de compétence, l’OFCOM peut octroyer à des organisations, sur demande, des aides financières qui ne sont pas octroyées dans le cadre d’accords internationaux aux sens des al. 1 et 2.[^186]
 
-Art. 48
+<sup>6</sup> Le montant de l’aide financière dépend de l’importance de l’organisation, du projet ou de la mesure pour la défense des intérêts de la Suisse et des autres possibilités de financement du bénéficiaire. Il est d’au maximum 66 % des coûts totaux de la prestation soutenue.[^187]
 
-Restriction des télécommunications
+###### Art. 65 Abrogation du droit en vigueur
 
-1 Le Conseil fédéral peut ordonner la surveillance, la restriction ou l’interruption des
+La loi fédérale du 21 juin 1991 sur les télécommunications[^188] est abrogée.
 
-télécommunications lors de situations extraordinaires ou lorsque des intérêts nationaux importants l’exigent. Il réglemente l’indemnisation de ces tâches en tenant
-équitablement compte de l’intérêt qui en résulte pour les personnes chargées de leur
-exécution.
-2 Les mesures décrites à l’al. 1 ne donnent droit ni à des dommages-intérêts, ni à la
+## Section 2 Dispositions transitoires
 
-rétrocession des redevances.
-Art. 48a105
+###### Art. 66 à 68[^189]
 
-Sécurité et disponibilité
+###### Art. 68a[^190] Dispositions transitoires relatives à la modification du 24 mars 2006
 
-Le Conseil fédéral peut édicter des prescriptions techniques et administratives sur la
-sécurité et la disponibilité des infrastructures et des services de télécommunication.
+<sup>1</sup> Les services offerts dans le cadre d’une concession de services de télécommunication lors de l’entrée en vigueur de la modification du 24 mars 2006 sont considérés comme annoncés au sens de l’art. 4, al. 1. Les concessions de radiocommunication qui font partie intégrante des concessions de services de télécommunication abrogées conservent leur validité et reprennent les charges et conditions attachées éventuellement à ces dernières.
 
-Chapitre 9
+<sup>2</sup> La concession de service universel fondée sur l’ancien droit reste régie par ce dernier jusqu’à ce qu’elle expire.
 
-Dispositions pénales
+###### Art. 69[^191]
 
-Art. 49106
+## Section 3 Référendum et entrée en vigueur
 
-Falsification ou suppression d’informations
+###### Art. 70
 
-1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
+<sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-niaire quiconque, exerçant une activité dans le cadre d’un service de télécommunication:
-a.
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-falsifie ou supprime des informations;
+<sup>3</sup> …[^192]
 
-b.
-
-donne à un tiers la possibilité de commettre un tel acte.
-
-2 Quiconque, par tromperie, incite une personne exerçant une activité dans le cadre
-
-d’un service de télécommunication à falsifier ou à supprimer des informations est
-puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
-Art. 50107
-
-Utilisation abusive d’informations
-
-Quiconque reçoit au moyen d’une installation de télécommunication des informations non publiques qui ne lui sont pas destinées et, sans droit, les utilise ou les
-communique à des tiers, est puni d’une peine privative de liberté d’un an au plus ou
-d’une peine pécuniaire.
-
-105
-
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-106 Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
-en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-107 Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
-en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-
-26
-
-Télécommunications. L
-
-784.10
-
-Art. 51108
-Art. 52109
-
-Contraventions
-
-1 Est puni d’une amende de 100 000 francs au plus quiconque:
-
-a.
-
-enfreint l’obligation d’annoncer fixée à l’art. 4;
-
-b.
-
-utilise le spectre des fréquences sans avoir obtenu de concession ou en violation de celle-ci;
-
-c.
-
-met en service des ressources d’adressage qui ne lui ont pas été attribuées;
-
-d.
-
-offre, met à disposition sur le marché ou met en service des installations de
-télécommunication qui ne répondent pas aux prescriptions en vigueur;
-
-e.
-
-met en place ou exploite des installations de télécommunication qui ne répondent pas aux prescriptions en vigueur;
-
-f.
-
-remet des installations de télécommunication à des personnes non autorisées:
-
-g.110 fabrique, importe, offre, met à disposition sur le marché, possède, met en
-service, met en place ou exploite des installations de radiocommunication ou
-d’autres dispositifs destinés à perturber ou à empêcher le trafic des télécommunications ou la radiodiffusion.
-2 Si l’auteur agit par négligence, l’amende est de 50 000 francs au plus.
-
-Art. 53
-
-Inobservation de prescriptions d’ordre
-
-Quiconque, intentionnellement ou par négligence, aura enfreint une autre disposition
-de la législation sur les télécommunications, d’un traité ou d’un accord international
-en matière de télécommunications ou une décision prise à son endroit sur la base
-d’une telle disposition et signifiée sous menace de la peine prévue au présent article
-sera puni d’une amende de 5000 francs au plus.
-Art. 54
-
-Autres dispositions pénales
-
-Les art. 14 à 18 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif111
-sont applicables.
-
-108
-
-Abrogé par le ch. 4 de l’annexe à la LF du 16 juin 2017, avec effet au 1er janv. 2018
-(RO 2017 5607; FF 2016 6913).
-109 Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
-en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-110 Introduite par le ch. 4 de l’annexe à la LF du 16 juin 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-111 RS 313.0
-
-27
-
-784.10
-Art. 55
-
-Télécommunications
-
-Compétence
-
-1 Les infractions prévues aux art. 52 à 54 sont poursuivies et jugées par le dépar-
-
-tement conformément aux dispositions de la loi fédérale du 22 mars 1974 sur le droit
-pénal administratif112.
-2 Le département peut déléguer à l’office la poursuite et le jugement des infractions
-
-ainsi que l’exécution des décisions.
-
-Chapitre 10 Commission de la communication
-Art. 56
-
-Commission de la communication
-
-1 Le Conseil fédéral institue une Commission fédérale de la communication compo-
-
-sée de cinq à sept membres; il en nomme le président et le vice-président. Les membres doivent être des spécialistes indépendants.
-2 La commission n’est soumise à aucune directive du Conseil fédéral ou du dépar-
-
-tement en ce qui concerne ses décisions. Elle est indépendante des autorités administratives. Elle dispose de son propre secrétariat.
-3 Elle édicte un règlement concernant son organisation et sa gestion, qui doit être
-
-approuvé par le Conseil fédéral.
-4 Les coûts de la commission sont couverts par les émoluments. Le Conseil fédéral
-
-règle les modalités d’application.
-Art. 57
-
-Tâches de la commission
-
-1 La commission arrête les décisions qui relèvent de sa compétence en vertu de la
-
-présente loi et de ses dispositions d’exécution. Elle informe le public de ses activités
-et établit chaque année un rapport à l’intention du Conseil fédéral.
-2 Pour l’exécution de la législation sur les télécommunications, la commission peut
-
-recourir à l’office et lui imposer des directives.
-
-Chapitre 11 Surveillance et voies de droit
-Art. 58113
-
-Surveillance
-
-1 L’office veille à ce que le droit international des télécommunications, la présente
-
-loi, ses dispositions d’exécution et les concessions soient respectés. Il peut déléguer
-certaines tâches de surveillance à des organisations de droit privé et collaborer avec
-celles-ci.
-2 S’il constate une violation du droit, il peut:
-
-112
-113
-
-28
-
-RS 313.0
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-
-Télécommunications. L
-
-784.10
-
-a.
-
-sommer la personne morale ou physique responsable de remédier au manquement constaté ou de prendre les mesures propres à prévenir toute récidive; cette personne informe l’office des dispositions prises;
-
-b.
-
-obliger la personne morale ou physique responsable à céder à la Confédération l’avantage financier illicitement acquis;
-
-c.
-
-assortir la concession de charges;
-
-d.
-
-restreindre, suspendre, révoquer ou retirer la concession ou restreindre, suspendre ou interdire l’activité de la personne morale ou physique responsable.
-
-3 L’office retire la concession lorsque les conditions essentielles à son octroi ne sont
-
-plus remplies.
-4 Lorsque la concession a été octroyée par la commission, cette dernière prend les
-
-mesures correspondantes sur proposition de l’office.
-5 L’autorité compétente peut ordonner des mesures provisionnelles.
-
-Art. 59
-
-Obligation d’informer
-
-1 Les personnes soumises à la présente loi sont tenues de fournir à l’autorité compé-
-
-tente les renseignements nécessaires à son exécution.114
-2 Les fournisseurs de services de télécommunication soumis à l’obligation d’annon-
-
-cer au sens de l’art. 4 sont tenus de fournir régulièrement à l’office les informations
-nécessaires à l’élaboration d’une statistique officielle sur les télécommunications.115
-2bis Les données collectées ou communiquées à des fins statistiques ne peuvent être
-utilisées à d’autres fins que dans les cas suivants:
-
-a.
-
-une loi fédérale l’autorise expressément;
-
-b.
-
-la personne concernée y a consenti par écrit;
-
-c.
-
-ces données servent à évaluer la législation sur les télécommunications;
-
-d.
-
-ces données servent de base à l’adoption des décisions régulatrices qui
-s’imposent.116
-
-2ter L’office peut publier les parts de marché.117
-3 Le Conseil fédéral règle les modalités d’application.
-
-114
-
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-115 Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-116 Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-117 Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-
-29
-
-784.10
-Art. 60118
-
-Télécommunications
-
-Sanctions administratives
-
-1 L’entreprise qui contrevient au droit applicable, à la concession ou à une décision
-
-entrée en force peut être tenue au paiement d’un montant pouvant aller jusqu’à 10 %
-du chiffre d’affaires moyen réalisé en Suisse au cours des trois derniers exercices.
-2 L’office instruit les infractions. Il les juge, à l’exception des cas relevant de la
-
-compétence de la commission en vertu de l’art. 58, al. 4.
-3 L’autorité compétente prend notamment en compte la gravité de la violation et les
-
-conditions financières de l’entreprise pour calculer le montant de la sanction.
-Art. 61119
-
-Chapitre 12 Dispositions finales
-Section 1
-Exécution et abrogation du droit en vigueur
-Art. 62
-
-Exécution
-
-1 Le Conseil fédéral est chargé de l’exécution de la présente loi. Les compétences de
-
-la commission sont réservées.
-2 Le Conseil fédéral peut déléguer à l’office le soin d’édicter les prescriptions admi-
-
-nistratives et techniques nécessaires.
-Art. 63120
-Art. 64
-
-Accords internationaux
-
-1 Le
-
-Conseil fédéral est habilité à conclure des accords internationaux dans le
-domaine d’application de la présente loi.
-
-2 Il peut déléguer cette compétence à l’office pour des accords internationaux portant
-
-sur des questions techniques ou administratives.
-Art. 65
-
-Abrogation du droit en vigueur
-
-La loi fédérale du 21 juin 1991 sur les télécommunications121 est abrogée.
-
-118
-
-Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-119 Abrogé par le ch. 86 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
-1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-120 Abrogé par le ch. 86 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
-1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-121 [RO 1992 581, 1993 901 annexe ch. 18]
-
-30
-
-Télécommunications. L
-
-Section 2
-
-784.10
-
-Dispositions transitoires
-
-Art. 66 à 68122
-Art. 68a123
-
-Dispositions transitoires relatives à la modification du 24 mars 2006
-
-1 Les services offerts dans le cadre d’une concession de services de télécommunica-
-
-tion lors de l’entrée en vigueur de la modification du 24 mars 2006 sont considérés
-comme annoncés au sens de l’art. 4, al. 1. Les concessions de radiocommunication
-qui font partie intégrante des concessions de services de télécommunication abrogées conservent leur validité et reprennent les charges et conditions attachées éventuellement à ces dernières.
-2 La concession de service universel fondée sur l’ancien droit reste régie par ce
-
-dernier jusqu’à ce qu’elle expire.
-Art. 69124
-
-Section 3
-
-Référendum et entrée en vigueur
-
-Art. 70
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-3 …125
-
-Date de l’entrée en vigueur:126 1er janvier 1998
-Art. 56, 57, 64, 67 et 68: 20 octobre 1997
-
-122
-123
-124
-125
-126
-
-Abrogés par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007
-(RO 2007 921; FF 2003 7245).
-Abrogé par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-Abrogé par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-ACF du 6 oct. 1997
-
-31
-
-784.10
-
-Télécommunications
+Date de l’entrée en vigueur:[^193] 1<sup>er</sup> janvier 1998<br>Art. 56, 57, 64, 67 et 68: 20 octobre 1997
 
 Annexe
 
-Modification du droit en vigueur
-...127
+# Modification du droit en vigueur
 
-127
+...[^194]
 
-32
-
-Les mod. peuvent être consultées au RO 1997 2187.
+[^1]: RS 101
+[^2]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^3]: FF 1996 III 1361
+[^4]: Introduite par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^5]: Introduite par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^6]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 24 mars 2006 sur la radio et la télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
+[^7]: RS 784.40
+[^8]: Introduite par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^9]: Introduite par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^10]: Introduites par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Abrogées par le ch. I de la L du 22 mars 2019, avec effet au 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^11]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^12]: Introduite par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^13]: Introduite par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^14]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^15]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^16]: Introduite par l’annexe ch. II 2 de la LF du 24 mars 2006 sur la radio et la télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
+[^17]: RS 784.40
+[^18]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^19]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^20]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^21]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^22]: Introduit par l’annexe ch. II 3 de la LF du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^23]: RS 780.1
+[^24]: Abrogés par le ch. I de la L du 24 mars 2006, avec effet au 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^25]: Nouvelle teneur selon l’annexe art. 106 ch. 2 de la LF du 24 mars 2006 sur la radio et la télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
+[^26]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^27]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^28]: Abrogées par le ch. I de la L du 22 mars 2019, avec effet au 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^29]: Nouvelle expression selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185). Il a été tenu compte de cette mod. dans tout le texte.
+[^30]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^31]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^32]: Nouvelle expression selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185). Il a été tenu compte de cette mod. dans tout le texte.
+[^33]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^34]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^35]: Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^36]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^37]: Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^38]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^39]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^40]: Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^41]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^42]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^43]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^44]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^45]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^46]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^47]: Phrase introduite par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^48]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^49]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^50]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^51]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^52]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^53]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^54]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^55]: Abrogée par l’annexe ch. 5 de la L du 13 déc. 2002 sur l’égalité pour les handicapés, avec effet au 1er janv. 2004 (RO 2003 4487; FF 2001 1605).
+[^56]: Cette liste n’est plus à jour. Voir actuellement l’al. 3 ainsi que l’art. 15 de l’O du 9 mars 2007 sur les services de télécommunication (RS 784.101.1).
+[^57]: Introduit par l’annexe ch. 5 de la L du 13 déc. 2002 sur l’égalité pour les handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4487; FF 2001 1605).
+[^58]: Nouvelle teneur de la phrase selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^59]: Abrogé par le ch. I de la L du 24 mars 2006, avec effet au 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^60]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^61]: Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^62]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^63]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^64]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^65]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^66]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^67]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^68]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^69]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^70]: Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Abrogé par le ch. I de la L du 22 mars 2019, avec effet au 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^71]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^72]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^73]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^74]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 24 mars 2006 sur la radio et la télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
+[^75]: RS 784.40
+[^76]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^77]: Nouvelle teneur de la phrase selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^78]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^79]: RS 172.021
+[^80]: Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Abrogé par le ch. I de la L du 22 mars 2019, avec effet au 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^81]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^82]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^83]: Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^84]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^85]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^86]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^87]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 24 mars 2006 sur la radio et la télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
+[^88]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^89]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^90]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^91]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^92]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^93]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^94]: RS 611.0
+[^95]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^96]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^97]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^98]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^99]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^100]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^101]: RS 946.51
+[^102]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^103]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^104]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^105]: Nouvelle expression selon l’annexe ch. 4 de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913). Il a été tenu compte de cette mod. dans tout le texte.
+[^106]: Phrase introduite par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^107]: Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Nouvelle teneur selon l’annexe ch. 3 de la L du 22 mars 2019 sur les télécommunications, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^108]: Introduit par l’annexe ch. 4 de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^109]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^110]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^111]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^112]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^113]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^114]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^115]: Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Nouvelle teneur selon le ch. 2 de l'annexe à la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^116]: Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^117]: Introduit par l’annexe ch. II 13 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^118]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^119]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^120]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^121]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^122]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^123]: Introduit par l’annexe ch. II 2 de la LF du 24 mars 2006 sur la radio et la télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
+[^124]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^125]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^126]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^127]: Nouvelle expression selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185). Il a été tenu compte de cette mod. dans tout le texte.
+[^128]: RS 711
+[^129]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^130]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^131]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^132]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^133]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^134]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^135]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 24 mars 2006 sur la radio et la télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
+[^136]: RS 784.40
+[^137]: Nouvelle teneur selon l’annexe ch. 4 de LF du 26 sept. 2014, en vigueur depuis le 1er déc. 2017 (RO 2016 2131, 2017 5929; FF 2013 4425).
+[^138]: Nouvelle teneur selon l’annexe ch. 4 de LF du 26 sept. 2014, en vigueur depuis le 1er déc. 2017 (RO 2016 2131, 2017 5929; FF 2013 4425).
+[^139]: Introduit par l’annexe ch. 4 de LF du 26 sept. 2014, en vigueur depuis le 1er déc. 2017 (RO 2016 2131, 2017 5929; FF 2013 4425).
+[^140]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^141]: RS 192.12
+[^142]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^143]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^144]: Nouvelle teneur selon l’annexe art. 106 ch. 2 de la LF du 24 mars 2006 sur la radio et la télévision, en vigueur depuis le 1er avr. 2007 (RO 2007 737; FF 2003 1425).
+[^145]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^146]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^147]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^148]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^149]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^150]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^151]: Abrogé par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^152]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^153]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^154]: RS 241
+[^155]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^156]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^157]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^158]: RS 311.0
+[^159]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^160]: RS 510.10
+[^161]: Nouvelle teneur de la phrase selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^162]: Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^163]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^164]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^165]: Abrogé par l’annexe ch. 4 de la LF du 16 juin 2017, avec effet au 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^166]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^167]: Abrogée par le ch. I de la L du 22 mars 2019, avec effet au 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^168]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^169]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^170]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^171]: Introduite par l’annexe ch. 4 de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^172]: RS 313.0
+[^173]: RS 313.0
+[^174]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^175]: Introduite par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^176]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^177]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^178]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^179]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^180]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^181]: Abrogé par l’annexe ch. 86 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^182]: Abrogé par l’annexe ch. 86 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^183]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^184]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^185]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^186]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^187]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^188]: [RO 1992 581, 1993 901 annexe ch. 18]
+[^189]: Abrogés par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^190]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^191]: Abrogé par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^192]: Abrogé par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^193]: ACF du 6 oct. 1997
+[^194]: Les mod. peuvent être consultées au RO 1997 2187.
