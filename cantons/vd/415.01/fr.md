@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "415.01"
 title: "LOI sur l'éducation physique et le sport"
 lang: "fr"
-version: "2013-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b44004c0-826c-4adf-8fa5-459220990cad/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c83e6152-7959-4d1d-a348-68e8303770f4/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20527"
 format: "portal-html"
 ---
@@ -53,13 +53,13 @@ décrète
 
 ###### Art. 2 Missions – a) Département
 
-<sup>1</sup> Le département en charge de l'éducation physique et du sport (ci-après : le département) veille à l'exécution de la présente loi. Dans le domaine scolaire, il agit d'entente avec le département en charge de la formation.
+<sup>1</sup> Le département en charge de l'éducation physique et du sport (ci-après : le département)[^4] veille à l'exécution de la présente loi. Dans le domaine scolaire, il agit d'entente avec le département en charge de la formation.
 
 <sup>2</sup> Il coordonne les dispositions prises par les services de l'administration cantonale en application de la législation fédérale[^2] et cantonale sur l'éducation physique et sportive.
 
 ###### Art. 3 b) Service
 
-<sup>1</sup> Le service en charge de l'éducation physique et du sport (ci-après : le service) a notamment pour tâches :
+<sup>1</sup> Le service en charge de l'éducation physique et du sport (ci-après : le service)[^4] a notamment pour tâches :
 
 - a. d'animer et de superviser l'éducation physique et sportive dans les écoles ;
 - b. d'organiser et d'animer le mouvement "Jeunesse+Sport" ;
@@ -82,7 +82,7 @@ décrète
 
 <sup>3</sup> Elle donne un préavis au Conseil d'Etat en matière d'éducation physique et de sport.
 
-<sup>4</sup> La loi sur l'organisation du Conseil d'Etat[^4] et l'arrêté sur les commissions[^5] sont applicables.
+<sup>4</sup> La loi sur l'organisation du Conseil d'Etat[^5] et l'arrêté sur les commissions[^6] sont applicables.
 
 ###### Art. 5 Congés spéciaux
 
@@ -112,7 +112,7 @@ décrète
 
 <sup>1</sup> L'accès aux infrastructures sportives propriété de l'Etat (art. 29) ou qui sont subventionnées (art. 27 et suivants) est facilité aux écoles, aux activités "Jeunesse+Sport", ainsi qu'aux sociétés sportives, y compris durant les vacances scolaires.
 
-<sup>2</sup> Le Conseil d'Etat précise les modalités dans un règlement[^6] .
+<sup>2</sup> Le Conseil d'Etat précise les modalités dans un règlement[^7] .
 
 ###### Art. 9 Prévention
 
@@ -126,7 +126,7 @@ décrète
 
 <sup>2</sup> Il est dispensé par les établissements scolaires et comprend des cours de base, des journées sportives et des camps de sport.
 
-<sup>3</sup> Le règlement[^6] fixe les modalités d'aménagement de cet enseignement ainsi que les dispositions relatives aux tâches déléguées.
+<sup>3</sup> Le règlement[^7] fixe les modalités d'aménagement de cet enseignement ainsi que les dispositions relatives aux tâches déléguées.
 
 ###### Art. 11 b) Dans l'enseignement obligatoire
 
@@ -146,7 +146,7 @@ décrète
 
 ###### Art. 13 2. Ecoles professionnelles
 
-<sup>1</sup> Le règlement[^6] prévoit des dispositions spéciales assurant la pratique du sport pour les écoles professionnelles, en conformité au droit fédéral.
+<sup>1</sup> Le règlement[^7] prévoit des dispositions spéciales assurant la pratique du sport pour les écoles professionnelles, en conformité au droit fédéral.
 
 ###### Art. 14 d) Planification de l'enseignement et évaluation des élèves
 
@@ -160,7 +160,7 @@ décrète
 
 <sup>2</sup> Le service, en collaboration avec les établissements et les communes, en assure la promotion et veille à la qualité des prestations offertes en la matière.
 
-<sup>3</sup> Le règlement[^6] fixe les règles d'organisation et de subventionnement.
+<sup>3</sup> Le règlement[^7] fixe les règles d'organisation et de subventionnement.
 
 ###### Art. 16 b) Répartition des charges entre l'Etat et les communes
 
@@ -176,13 +176,13 @@ décrète
 
 <sup>1</sup> L'éducation physique et sportive est dispensée par des enseignants au bénéfice d'une formation reconnue en la matière par la Conférence suisse des directeurs cantonaux de l'instruction publique.
 
-<sup>2</sup> La formation continue de ces enseignants est assurée par des organismes dont le département tient la liste. Pour le surplus, les dispositions de la loi scolaire[^7] s'appliquent.
+<sup>2</sup> La formation continue de ces enseignants est assurée par des organismes dont le département tient la liste. Pour le surplus, les dispositions de la loi scolaire[^8] s'appliquent.
 
 <sup>3</sup> Des maîtres spécialistes de l'éducation physique et sportive, préparés à des tâches d'animation pédagogique, peuvent apporter un soutien didactique et pédagogique aux maîtres généralistes.
 
 ###### Art. 19 Délégués à l'éducation physique et sportive
 
-<sup>1</sup> Des délégués à l'éducation physique et sportive scolaire sont chargés de contrôler l'application des dispositions fédérales[^2] et cantonales en matière d'éducation physique et sportive dans les écoles. Ils veillent en particulier à la qualité de l'enseignement et au respect des mesures de sécurité, en collaboration avec les directions des établissements scolaires et le département en charge de la formation.
+<sup>1</sup> Des délégués à l'éducation physique et sportive scolaire sont chargés de contrôler l'application des dispositions fédérales[^2] et cantonales en matière d'éducation physique et sportive dans les écoles. Ils veillent en particulier à la qualité de l'enseignement et au respect des mesures de sécurité, en collaboration avec les directions des établissements scolaires et le département en charge de la formation[^4].
 
 # Chapitre IV Mouvement "Jeunesse+Sport"
 
@@ -306,7 +306,7 @@ décrète
 
 <sup>1</sup> L'Etat peut accorder des subventions à des tiers sous forme d'indemnités ou d'aides financières, lorsque la présente loi le prévoit.
 
-<sup>2</sup> Les subventions sont fixées annuellement ou par projet, selon la nature des activités. Elles ne peuvent être octroyées pour une durée excédant 5 ans qu'aux conditions de l'article 15 de la loi sur les subventions[^8] ou si une durée plus longue résulte, directement ou indirectement, du droit fédéral.
+<sup>2</sup> Les subventions sont fixées annuellement ou par projet, selon la nature des activités. Elles ne peuvent être octroyées pour une durée excédant 5 ans qu'aux conditions de l'article 15 de la loi sur les subventions[^9] ou si une durée plus longue résulte, directement ou indirectement, du droit fédéral.
 
 ###### Art. 38 Bénéficiaires
 
@@ -406,11 +406,11 @@ décrète
 - c. contrôles ponctuels par sondages ;
 - d. analyses comparatives.
 
-<sup>3</sup> L'article 19 de la loi sur les subventions[^8] est applicable aux bénéficiaires de la subvention. Cas échéant, les bénéficiaires mettent en oeuvre, dans la mesure décidée par l'autorité de contrôle, la récolte d'informations auprès de tiers.
+<sup>3</sup> L'article 19 de la loi sur les subventions[^9] est applicable aux bénéficiaires de la subvention. Cas échéant, les bénéficiaires mettent en oeuvre, dans la mesure décidée par l'autorité de contrôle, la récolte d'informations auprès de tiers.
 
 ###### Art. 48 Suppression, réduction ou restitution
 
-<sup>1</sup> L'autorité chargée du contrôle, y compris par délégation, décide, à l'encontre des bénéficiaires, de la suppression, de la réduction ou exige la restitution des subventions octroyées en application de la présente loi, conformément aux articles 29 à 31 de la loi sur les subventions[^8] .
+<sup>1</sup> L'autorité chargée du contrôle, y compris par délégation, décide, à l'encontre des bénéficiaires, de la suppression, de la réduction ou exige la restitution des subventions octroyées en application de la présente loi, conformément aux articles 29 à 31 de la loi sur les subventions[^9] .
 
 <sup>2</sup> En cas de retrait ou de suppression de subventions fédérales, les subventions cantonales accordées de manière connexe et selon les mêmes critères peuvent être retirées ou réduites dans la même mesure.
 
@@ -431,14 +431,15 @@ décrète
 
 <sup>2</sup> Les aides individuelles versées indûment sont restituées. Elles sont réduites, en tout ou partie, ou refusées, en cas de non-respect des charges ou conditions.
 
-<sup>3</sup> Les bénéficiaires d'aides individuelles selon la présente loi ont en outre les obligations prévues à l'article 19 de la loi sur les subventions[^8] .
+<sup>3</sup> Les bénéficiaires d'aides individuelles selon la présente loi ont en outre les obligations prévues à l'article 19 de la loi sur les subventions[^9] .
 
-###### Art. 51 Compétence et voies de recours[^9] – a) Décisions
+###### Art. 51 Compétence et voies de recours[^10] – a) Décisions
 
 <sup>1</sup> Sont compétents pour l'octroi de subventions ou d'aides individuelles :
 
-- 1. lorsqu'elles dépassent CHF 1'000'000.--, le Conseil d'Etat ;
-- 2. lorsqu'elles dépassent CHF 100'000.--, le département.
+- 1. jusqu'à CHF 100'000.-, le département, avec compétence de délégation en son sein ;
+- 2. jusqu'à CHF 250'000.-, le chef du département ;
+- 3. au-delà de CHF 250'000.-, le Conseil d'Etat.
 
 <sup>2</sup> Sauf disposition particulière, le service est compétent pour les autres décisions prises en application de la présente loi.
 
@@ -450,11 +451,11 @@ décrète
 
 <sup>2</sup> Le Conseil d'Etat est compétent en dernière instance cantonale en matière d'aide aux infrastructures, d'aide à l'implantation des organisations internationales de sport et d'aide aux manifestations internationales.
 
-<sup>3</sup> La loi sur la procédure administrative[^10] est pour le surplus applicable.
+<sup>3</sup> La loi sur la procédure administrative[^11] est pour le surplus applicable.
 
 ###### Art. 53 c) Crédits d'investissement
 
-<sup>1</sup> Les dispositions de la loi sur les finances[^11] relatives aux investissements sont réservées.
+<sup>1</sup> Les dispositions de la loi sur les finances[^12] relatives aux investissements sont réservées.
 
 # Chapitre IX Dispositions transitoires et finales
 
@@ -469,12 +470,12 @@ décrète
 [^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 [^2]: Loi fédérale du 17.06.2011 sur l'encouragement du sport et de l'activité physique (RS 415.0)
 [^3]: Historique: Modif. 2 du 03.06.2025 (Modification Al. 1-3; entrée en vigueur au 01.11.2025; Modification Al. 3, a-g; entrée en vigueur au 01.11.2025; Introduction Al. 3, gbis,h,i,j,k,kbis,l,m; entrée en vigueur au 01.11.2025; Modification Al. 4; entrée en vigueur au 01.11.2025)
-[^4]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
-[^5]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
-[^6]: Règlement du 20.05.1977 sur l'éducation physique dans les écoles (BLV 415.01.1)
-[^7]: Loi scolaire du 12.06.1984 (BLV 400.01)
-[^8]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^9]: Historique: Modif. 1 du 06.10.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Modification Al. 1, 1-2; entrée en vigueur au 01.01.2021; Introduction Al. 1, 3; entrée en vigueur au 01.01.2021)
-[^10]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^11]: Loi du 20.09.2005 sur les finances (BLV 610.11)
-[^12]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
+[^6]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
+[^7]: Règlement du 20.05.1977 sur l'éducation physique dans les écoles (BLV 415.01.1)
+[^8]: Loi scolaire du 12.06.1984 (BLV 400.01)
+[^9]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^10]: Historique: Modif. 1 du 06.10.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Modification Al. 1, 1-2; entrée en vigueur au 01.01.2021; Introduction Al. 1, 3; entrée en vigueur au 01.01.2021)
+[^11]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^12]: Loi du 20.09.2005 sur les finances (BLV 610.11)
