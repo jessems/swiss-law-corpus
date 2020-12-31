@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.11"
 title: "Kantonale Geoinformationsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/133878/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23901"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ nach den für die amtliche Vermessung geltenden geodätischen Bezugssystemen.
 Grundlage der Informationsebene Liegenschaften der amtlichen Vermessung gemäss Art. 6 Abs. 2 Bst. f der Verordnung vom 18. November
 1992 über die amtliche Vermessung4 erfasst. Soweit zweckmässig, gilt
 dies auch für die behördenverbindlichen Geobasisdaten.
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 1
 
@@ -127,7 +127,7 @@ Stufe C.
 3 Bei der Abgabe von Daten werden Nutzerinnen und Nutzer in
 geeigneter Form über die Qualität, Aktualität und Vollständigkeit der
 Daten informiert.
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 3
 
@@ -217,7 +217,7 @@ d. Festlegung der Geodaten von externen Lieferanten, die durch die
 Abteilung Geoinformation zentral bereitgestellt werden.
 3 Die Umsetzungsstrategie gemäss Abs. 2 lit. b bedarf der Genehmigung durch den Regierungsrat.
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 5
 
@@ -263,6 +263,8 @@ Inkrafttreten: 1. November 2012.
 Kraft seit 1. Januar 2018.
 7 Fassung gemäss RRB vom 30. August 2017 (OS 72, 487; ABl 2017-09-15). In
 Kraft seit 1. Januar 2018.
+8 Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 655; ABl 2020-12-11). In
+Kraft seit 1. Januar 2021.
 2
 
 6
@@ -445,7 +447,7 @@ SR 510.62
 Gemäss Anhang 1 der Verordnung vom 21. Mai 2008 über Geoinformation
 (GeoIV; SR 510.620).
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 7
 
@@ -1024,7 +1026,7 @@ LS 701.12
 Stand der Erschliessung
 Planungszonen
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 LS 700.1
 § 346
@@ -1050,7 +1052,7 @@ Fuss- und Wanderwegnetze
 
 LS 722.1
 
-AFV
+AFM8
 
 A
 
@@ -1061,7 +1063,7 @@ ja
 79A
 
 Gemeinden
-[AFV]
+[AFM8]
 
 A
 
@@ -1092,6 +1094,8 @@ ja
 
 81B
 
+Fuss- und Wanderwegnetze kommunal
+
 Identifikator2
 
 Rechtsgrundlage Kanton
@@ -1110,10 +1114,10 @@ Kantonale Geoinformationsverordnung (KGeoIV)
 
 LS 700.1
 § 30 Abs. 4 lit. d
-
-Fuss- und Wanderwegnetze kommunal LS 722.1
+LS 722.1
 LS 700.1
 § 31 Abs. 2
+
 Hochwasserschutz und -sicherheit
 (kantonale und regionale Oberflächengewässer, Grundlagendaten)
 
@@ -1548,6 +1552,12 @@ ja
 
 153
 
+Gebietsüberwachung
+Schadorganismen
+
+LS 910.1
+§ 161
+
 AWEL/ALN
 
 A
@@ -1559,11 +1569,8 @@ ja
 154
 
 LS 702.25
-Gebietsüberwachung
-Schadorganismen
 
-LS 910.1
-§ 161
+Statische Waldgrenzen
 
 ALN
 
@@ -1579,7 +1586,6 @@ ja
 
 Waldabstandslinien
 
-Statische Waldgrenzen
 LS 700.1
 §§ 66, 262
 
@@ -1611,7 +1617,7 @@ ja
 
 160
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 11
 
@@ -1740,8 +1746,6 @@ ja
 
 174
 
-Radondatenbank
-
 AWEL
 
 B
@@ -1773,7 +1777,7 @@ Kantonale Ausnahmetransportrouten
 LS 722.15
 § 22
 
-AFV
+AFM8
 
 A
 
@@ -1806,6 +1810,8 @@ ja
 ja
 
 187
+
+Radondatenbank
 
 Kantonales Inventar der Kulturgüter
 von lokaler Bedeutung
@@ -2151,7 +2157,7 @@ LS 172.11
 Anhang 1 Kap. D, Ziff. 1
 und 3
 
-AFV
+AFM8
 
 A
 
@@ -2218,7 +2224,7 @@ des kantonalen Rechts in der Zuständigkeit von Kanton und Gemeinden
 Allen Geobasisdaten wird ein eindeutiger numerischer Identifikator zugeordnet.
 Neue Geobasisdaten werden fortlaufend nummeriert.
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 13
 
@@ -2630,7 +2636,7 @@ und Winterthur)
 LS 700.1
 §§ 96–105, 108, 110, 110a
 
-AFV/AWEL
+AFM8/AWEL
 
 X
 
@@ -2651,7 +2657,7 @@ LS 700.1
 §§ 96–105, 108, 110, 110a
 
 Gemeinden
-[AFV/AWEL]
+[AFM8/AWEL]
 
 X
 
@@ -2672,7 +2678,7 @@ LS 700.1
 §§ 96–105, 108–110a
 
 Gemeinden
-[AFV/AWEL]
+[AFM8/AWEL]
 
 X
 
@@ -2692,7 +2698,7 @@ Winterthur)
 LS 700.1
 §§ 106–108, 110, 110a
 
-AFV
+AFM8
 
 A
 
@@ -2710,7 +2716,7 @@ Winterthur)
 LS 700.1
 §§ 106–108, 110, 110a
 
-Gemeinden [AFV]
+Gemeinden [AFM8]
 
 A
 
@@ -2729,7 +2735,7 @@ LS 700.1
 §§ 106–110a
 
 Gemeinden
-[ARE/AFV]
+[ARE/AFM8]
 
 A
 
@@ -2899,7 +2905,7 @@ ja
 
 64-ZH
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 15
 
@@ -3532,7 +3538,7 @@ ja
 
 99-ZH
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 ÖREB-Kataster
 
@@ -3900,7 +3906,7 @@ Seilbahnen und Skilifte
 LS 743.1
 LS 743.2
 
-AFV
+AFM8
 
 A
 
@@ -4165,7 +4171,7 @@ ja
 
 130-ZH
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 ÖREB-Kataster
 
@@ -4612,7 +4618,7 @@ ja
 
 ja
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 ÖREB-Kataster
 
@@ -4668,7 +4674,7 @@ ja
 
 Velonetzplanung
 
-AFV
+AFM8
 
 A
 
@@ -4786,7 +4792,7 @@ ja
 
 Zonen des Verkehrsmodells
 
-AFV
+AFM8
 
 A
 
@@ -4919,7 +4925,7 @@ opt.
 
 Belastungsdaten des Verkehrsmodells
 
-AFV
+AFM8
 
 A
 
@@ -4934,21 +4940,21 @@ Neue Geobasisdaten werden fortlaufend nummeriert.
 
 22
 
-704.11
+Download-Dienst
 
-Bezeichnung
+Freie Nutzung und
+Weitergabe
 
 Zuständige
 Stelle
 
 Zugangsberechtigungsstufe
 
-Freie Nutzung und
-Weitergabe
-
-Download-Dienst
+Bezeichnung
 
 Identifikator4
+
+704.11
 
 Kantonale Geoinformationsverordnung (KGeoIV)
 
@@ -5298,7 +5304,7 @@ ja
 
 56-GIS-ZH
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 23
 
@@ -5360,7 +5366,7 @@ opt.
 
 Veloinfrastruktur (Radweg, Radstreifen)
 
-AFV
+AFM8
 
 A
 
@@ -5498,7 +5504,7 @@ Kantonale Geoinformationsverordnung (KGeoIV)
 
 Anhang 47
 Abkürzungen
-AFV
+AFM8
 ALN
 AMZ
 ARE
@@ -5516,7 +5522,7 @@ VETA
 ZVV
 eGRISDM
 
-Amt für Verkehr
+Amt für Mobilität8
 Amt für Landschaft und Natur
 Amt für Militär und Zivilschutz
 Amt für Raumentwicklung
@@ -5552,6 +5558,6 @@ Sachplan FFF
 Sachplan Fruchtfolgeflächen vom 8. April
 1992 (Bundesratsbeschluss, BBl 1992 II 1649)
 
-1. 1. 18 - 99
+1. 1. 21 - 111
 
 25
