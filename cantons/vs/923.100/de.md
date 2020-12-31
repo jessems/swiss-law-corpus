@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.100"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/96856/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19070"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Fischerei *
 (kVGF)
-vom 19.11.2008 (Stand 01.01.2019)
+vom 19.11.2008 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die Fischerei vom 21. Juni 1991;
@@ -407,12 +407,14 @@ die Talbäche,
 die Kanäle,
 4.
 die Teiche;
-b) * am ersten Sonntag im Juni alle anderen dem Regal unterstellten
-Gewässer.
-
+b) * …
+c) * am dritten Sonntag im April für gepachtete Gewässer, sofern dies im
+Pachtvertrag speziell erwähnt ist;
 8
 
 923.100
+d) * am ersten Sonntag im Juni alle anderen dem Regal unterstellten
+Gewässer.
 Das Fangen von Ködern ist eine Woche vor den in Absatz 1 aufgeführten
 Eröffnungsdaten gestattet.
 2
@@ -425,16 +427,13 @@ Schliessungsperioden
 Die Schliessung der Fischerei ist wie folgt geregelt:
 
 a)
-b)
-
-c)
 
 am ersten Sonntag im Oktober: alle Bäche, inbegriffen die obere Rhone und ihre Zuflüsse von der Massabrücke aufwärts;
-am letzten Sonntag im November: die Bergseen gemäss Artikel 1
-Buchstabe c des 5-Jahresbeschlusses und die Teiche der Rhoneebene;
+b) * am letzten Sonntag im November: die Bergseen gemäss Artikel 4 des
+5-Jahresbeschlusses und die Teiche der Rhoneebene;
+c)
 am letzten Sonntag im Oktober: alle anderen dem Regal unterstellen
 Gewässer.
-
 Art. 21
 
 Schontage
@@ -476,14 +475,14 @@ Folgende Fischarten sind vorübergehend geschützt:
 
 a)
 b)
-c)
 
 die Äsche das ganze Jahr;
 der Hecht vom 1. April bis 31. Mai;
-der Barsch vom 1. Mai bis 31. Mai;
 9
 
 923.100
+c)
+der Barsch vom 1. Mai bis 31. Mai;
 d) * die Bachforelle vom 1. November bis Ende Februar in Fliessgewässern und stehenden Gewässern;
 e) * die Bachforelle vom 30. November bis 31. Mai in Berg- und Stauseen.
 Art. 24
@@ -772,6 +771,10 @@ Beschluss
 28.11.2018
 28.11.2018
 28.11.2018
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 
 12
 
@@ -779,21 +782,37 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Art. 19 Abs. 1, a)
 Art. 19 Abs. 1, b)
 Art. 21 Abs. 1
+Art. 19 Abs. 1, b)
+Art. 19 Abs. 1, c)
+Art. 19 Abs. 1, d)
+Art. 20 Abs. 1, b)
 
 Änderung
 geändert
 geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
 geändert
 
 Quelle Publikation
 RO/AGS 2018-074
 RO/AGS 2018-074
 RO/AGS 2018-074
+RO/AGS 2020-098
+RO/AGS 2020-098
+RO/AGS 2020-098
+RO/AGS 2020-098
 
 923.100
 
@@ -1067,6 +1086,10 @@ RO/AGS 2018-074
 
 923.100
 Element
+Art. 19 Abs. 1, b)
+Art. 19 Abs. 1, c)
+Art. 19 Abs. 1, d)
+Art. 20 Abs. 1, b)
 Art. 21 Abs. 1
 Art. 23 Abs. 1, d)
 Art. 23 Abs. 1, e)
@@ -1074,21 +1097,37 @@ Art. 23 Abs. 1, e)
 14
 
 Beschluss
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 28.11.2018
 27.11.2013
 27.11.2013
 
 Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2019
 01.01.2014
 01.01.2014
 
 Änderung
+aufgehoben
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
 
 Quelle Publikation
+RO/AGS 2020-098
+RO/AGS 2020-098
+RO/AGS 2020-098
+RO/AGS 2020-098
 RO/AGS 2018-074
 BO/Abl. 49/2013
 BO/Abl. 49/2013

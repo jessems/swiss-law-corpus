@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.100"
 title: "Verordnung über die Fischerei"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/96856/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19070"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l'exercice de la pêche *
 (OcPê)
-du 19.11.2008 (état 01.01.2019)
+du 19.11.2008 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur la pêche du 21 juin 1991;
@@ -425,33 +425,32 @@ les rivières de plaine,
 les canaux,
 4.
 les gouilles;
-b) * le premier dimanche de juin pour les autres eaux soumises à la régale.
+b) * …
+c) * le troisième dimanche d'avril pour les eaux affermées, pour autant
+que cette spécification soit inscrite au contrat d'affermage individuel;
+d) * le premier dimanche de juin pour les autres eaux soumises à la régale.
 La capture des appâts est autorisée une semaine avant les dates d'ouverture mentionnées au premier alinéa.
 2
 
+8
+
+923.100
 Art. 20
 1
+
+Périodes de fermeture
 
 La fermeture de la pêche intervient comme il suit:
 
 a)
 
-8
-
-Périodes de fermeture
-
 le premier dimanche d'octobre pour: toutes les rivières, y compris le
 haut Rhône et ses affluents en amont du pont de Massaboden;
-
-923.100
-b)
+b) * le dernier dimanche de novembre: les lacs de montagne selon article
+4 de l'arrêté quinquennal et les gouilles de la plaine du Rhône;
 c)
-
-le dernier dimanche de novembre: les lacs de montagne selon article
-1 lettre c de l'arrêté quinquennal et les gouilles de la plaine du Rhône;
 le dernier dimanche d'octobre pour toutes les autres eaux soumises à
 la régale.
-
 Art. 21
 
 Jours de trêve
@@ -504,6 +503,9 @@ la truite fario: du 1er novembre à la fin février dans les eaux courantes
 et dormantes;
 e) * la truite fario: du 30 novembre au 31 mai dans les lacs de montagne
 et les barrages.
+9
+
+923.100
 Art. 24
 
 Entrée en vigueur
@@ -512,7 +514,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2009 et abroge l'ordonna
 contraires.
 1
 
-9
+10
 
 923.100
 
@@ -781,7 +783,7 @@ RO/AGS 2018-074
 RO/AGS 2018-074
 RO/AGS 2018-074
 
-10
+11
 
 923.100
 Décision
@@ -790,6 +792,12 @@ Décision
 28.11.2018
 28.11.2018
 28.11.2018
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+
+12
 
 Entrée en
 vigueur
@@ -798,6 +806,10 @@ vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -810,20 +822,30 @@ Art. 18 al. 3
 Art. 19 al. 1, a)
 Art. 19 al. 1, b)
 Art. 21 al. 1
+Art. 19 al. 1, b)
+Art. 19 al. 1, c)
+Art. 19 al. 1, d)
+Art. 20 al. 1, b)
 
 modifié
 modifié
 modifié
 modifié
 modifié
+abrogé
+introduit
+introduit
+modifié
 
 RO/AGS 2018-074
 RO/AGS 2018-074
 RO/AGS 2018-074
 RO/AGS 2018-074
 RO/AGS 2018-074
-
-11
+RO/AGS 2020-098
+RO/AGS 2020-098
+RO/AGS 2020-098
+RO/AGS 2020-098
 
 923.100
 
@@ -839,6 +861,20 @@ Acte législatif
 Entrée en
 vigueur
 01.01.2009
+
+Modification
+
+Source publication
+
+01.01.2019
+
+première
+version
+modifié
+
+RO/GS 2008 f 284 | d
+294
+RO/AGS 2018-074
 
 Titre de l'acte
 législatif
@@ -936,22 +972,6 @@ Art. 18 al. 3
 28.11.2018
 28.11.2018
 28.11.2018
-
-12
-
-Modification
-
-Source publication
-
-01.01.2019
-
-première
-version
-modifié
-
-RO/GS 2008 f 284 | d
-294
-RO/AGS 2018-074
 
 01.01.2019
 01.01.2019
@@ -1094,6 +1114,8 @@ RO/AGS 2018-074
 RO/AGS 2018-074
 RO/AGS 2018-074
 
+13
+
 923.100
 Elément
 
@@ -1101,20 +1123,34 @@ Décision
 
 Art. 19 al. 1, a)
 Art. 19 al. 1, b)
+Art. 19 al. 1, b)
+Art. 19 al. 1, c)
+Art. 19 al. 1, d)
+Art. 20 al. 1, b)
 Art. 21 al. 1
 Art. 23 al. 1, d)
 Art. 23 al. 1, e)
 
 28.11.2018
 28.11.2018
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 28.11.2018
 27.11.2013
 27.11.2013
+
+14
 
 Entrée en
 vigueur
 01.01.2019
 01.01.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2019
 01.01.2014
 01.01.2014
@@ -1125,14 +1161,20 @@ Source publication
 
 modifié
 modifié
+abrogé
+introduit
+introduit
+modifié
 modifié
 modifié
 introduit
 
 RO/AGS 2018-074
 RO/AGS 2018-074
+RO/AGS 2020-098
+RO/AGS 2020-098
+RO/AGS 2020-098
+RO/AGS 2020-098
 RO/AGS 2018-074
 BO/Abl. 49/2013
 BO/Abl. 49/2013
-
-13
