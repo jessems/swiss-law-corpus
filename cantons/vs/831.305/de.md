@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.305"
 title: "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2019-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/831.305/versions/2535/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/831.305/versions/2895/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Vergütung von Krankheits- und Behinderungskosten bei den
 
 (RKEL)
 
-vom 27.02.2008 (Stand 01.07.2019)
+vom 27.02.2008 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -43,11 +43,13 @@ beschliesst:
 
 ###### Art. 3 Für die Rückvergütung massgebende Zeitperiode
 
-<sup>1</sup> Ausgewiesene Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
+<sup>1</sup> Ausgewiesene Krankheits-, Behinderungs- und Hilfsmittelkosten werden nur für das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes, mit einer maximalen Dauer von 3 Monaten. \*
 
 <sup>2</sup> In der Regel ist bei einem Kauf auf das Datum der Rechnungsstellung abzustellen. \*
 
 <sup>3</sup> Fällt die jährliche Ergänzungsleistung für den Berechtigten oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden Kosten nach Absatz 1 zu erfolgen. Das gleiche gilt bei Wohnsitzverlegung des Berechtigten, wenn der alte und der neue Wohnsitzkanton für die zeitlich massgebenden Kosten voneinander abweichende Kriterien nach den Absätzen 1 und 2 anwenden.
+
+<sup>4</sup> Die Bestimmungen in Bezug auf den Artikel 19 ELV betreffend die Krankheits- und Behinderungskosten der Kinder, welche in der EL-Berechnung nicht berücksichtigt werden, bleiben vorbehalten. \*
 
 ###### Art. 4 Einreichungsfrist
 
@@ -74,7 +76,11 @@ beschliesst:
 
 ###### Art. 6 Vergütung nach dem Tod des Versicherten
 
-<sup>1</sup> Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden die von ihr verursachten Krankheits- und Behinderungskosten sowie Kosten für Hilfsmittel vergütet, wenn ihre Rechtsnachfolger dies innert zwölf Monaten nach ihrem Tod verlangen.
+<sup>1</sup> Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden die von ihr verursachten Krankheits- und Behinderungskosten sowie Kosten für Hilfsmittel vergütet, wenn ihre Rechtsnachfolger dies innert 12 Monaten nach ihrem Tod verlangen und sofern die Erbmasse den Betrag von 40'000 Franken nicht übersteigt. \*
+
+<sup>2</sup> Die rechtmässig bezogenen Leistungen müssen nach dem Tod des Empfängers zu Lasten der Nachfahren zurück erstattet werden. Die Rückerstattung ist lediglich fällig für den Teil des Nachlasses, der 40'000 Franken übersteigt. \*
+
+<sup>3</sup> Für die Paare entsteht die Rückerstattungsplicht ab dem Tod des überlebenden Partners, unter Vorbehalt der in Artikel 16a Absatz 1 ELG vorgesehenen Rückerstattungsbedingungen. \*
 
 ###### Art. 7 Im Ausland entstandene Krankheits- und Hilfsmittelkosten
 
@@ -110,9 +116,9 @@ beschliesst:
 
 <sup>1</sup> Ausgewiesene Mehrkosten für vom Arzt verordnete lebensnotwendige Diät von Personen, die weder in einem Heim noch in einem Spital leben, gelten als Krankheitskosten. Es darf pro in der EL-Berechnung eingeschlossene Person maximal ein jährlicher Betrag von 2'100 Franken vergütet werden. \*
 
-###### Art. 12 Kosten bei vorübergehendem Aufenthalt in einem Spital
+###### Art. 12 Kosten bei vorübergehendem Aufenthalt in einem Heim oder einem Spital \*
 
-<sup>1</sup> Bei vorübergehendem Aufenthalt in einem Spital wird von der Kostenbeteiligung nach Artikel 8 ein angemessener Betrag für den Lebensunterhalt abgezogen. \*
+<sup>1</sup> Bei vorübergehendem Aufenthalt in einem Heim oder Spital für eine Höchstdauer von 3 Monaten wird von der Kostenbeteiligung nach Artikel 8 ein angemessener Betrag für den Lebensunterhalt abgezogen. \*
 
 ###### Art. 12a \* Kosten bei Aufenthalt in einem Kurzaufenthaltsbett
 
@@ -122,7 +128,7 @@ beschliesst:
 
 ###### Art. 12b \* Kosten bei Aufenthalt in einem Wartebett in Alters- und Pflegeheimen (APH)
 
-<sup>1</sup> Die Kosten für den Aufenthalt in einem vom Kanton bewilligten Wartebett in einem APH werden, nach Abzug eines angemessenen Betrages für den Lebensunterhalt, vergütet.
+<sup>1</sup> Die Kosten für den Aufenthalt von höchstens 3 Monaten in einem vom Kanton bewilligten Wartebett in einem APH werden, nach Abzug eines angemessenen Betrages für den Lebensunterhalt, vergütet. \*
 
 <sup>2</sup> Die Begrenzung der Kosten für den Aufenthalt in einem Heim oder Spital laut Artikel 5 Absatz 3 AGELG gilt sinngemäss auch für den Aufenthalt in einem Wartebett eines APH.
 
@@ -420,6 +426,14 @@ CSW BO/Abl. 15/2008
 | 20.12.2017 | 01.01.2018 | Art. A2-1 Abs. 3, j) | eingefügt | BO/Abl. 52/2017 |
 | 11.04.2018 | 01.01.2018 | Art. 12b | eingefügt | BO/Abl. 16/2018 |
 | 19.06.2019 | 01.07.2019 | Art. 17 Abs. 3 | geändert | RO/AGS 2019-060 |
+| 28.04.2021 | 01.01.2021 | Art. 3 Abs. 1 | geändert | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 3 Abs. 4 | eingefügt | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 6 Abs. 1 | geändert | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 6 Abs. 2 | eingefügt | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 6 Abs. 3 | eingefügt | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 12 | Titel geändert | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 12 Abs. 1 | geändert | RO/AGS 2021-061 |
+| 28.04.2021 | 01.01.2021 | Art. 12b Abs. 1 | geändert | RO/AGS 2021-061 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -427,17 +441,25 @@ CSW BO/Abl. 15/2008
 |---|---|---|---|---|
 | Erlass | 27.02.2008 | 01.01.2008 | Erstfassung | BO/Abl. 15/2008 |
 | Art. 2 Abs. 1 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
+| Art. 3 Abs. 1 | 28.04.2021 | 01.01.2021 | geändert | RO/AGS 2021-061 |
 | Art. 3 Abs. 2 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
+| Art. 3 Abs. 4 | 28.04.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-061 |
 | Art. 5 | 30.10.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 45/2013 |
 | Art. 5a | 30.10.2013 | 01.01.2014 | eingefügt | BO/Abl. 45/2013 |
+| Art. 6 Abs. 1 | 28.04.2021 | 01.01.2021 | geändert | RO/AGS 2021-061 |
+| Art. 6 Abs. 2 | 28.04.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-061 |
+| Art. 6 Abs. 3 | 28.04.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-061 |
 | Art. 8 Abs. 1 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
 | Art. 9 | 30.10.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 45/2013 |
 | Art. 10 Abs. 1 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
 | Art. 10 Abs. 2 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
 | Art. 11 Abs. 1 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
+| Art. 12 | 28.04.2021 | 01.01.2021 | Titel geändert | RO/AGS 2021-061 |
 | Art. 12 Abs. 1 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
+| Art. 12 Abs. 1 | 28.04.2021 | 01.01.2021 | geändert | RO/AGS 2021-061 |
 | Art. 12a | 30.10.2013 | 01.01.2014 | eingefügt | BO/Abl. 45/2013 |
 | Art. 12b | 11.04.2018 | 01.01.2018 | eingefügt | BO/Abl. 16/2018 |
+| Art. 12b Abs. 1 | 28.04.2021 | 01.01.2021 | geändert | RO/AGS 2021-061 |
 | Art. 13 | 30.10.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 45/2013 |
 | Art. 14 Abs. 1 | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. 14 Abs. 3 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
