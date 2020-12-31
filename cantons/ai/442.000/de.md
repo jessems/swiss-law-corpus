@@ -1,139 +1,128 @@
 ---
 jurisdiction: "AI"
 number: "442.000"
-title: "Gesetz über die Errichtung einer Stiftung „Pro Innerrhoden“"
+title: "Gesetz über die Errichtung einer Stiftung «Pro Innerrhoden»"
 lang: "de"
-version: "2006-04-30"
-source: "https://www.lexfind.ch/tolv/187608/de"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/442.000/versions/2106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/730"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-1
+442.000
 
-473
+Gesetz über die Errichtung einer Stiftung «Pro Innerrhoden»
 
-Gesetz
-über die Errichtung einer Stiftung
-„Pro Innerrhoden“
-vom 25. April 19711
+vom 25.04.1971 (Stand 01.01.2021)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
-Art. 13
-Aus Anlass des 900-jährigen Bestehens von Appenzell wird die öffentlich-rechtliche
-Stiftung „Pro Innerrhoden“ mit Sitz in Appenzell errichtet.
 
-Rechtsform
+###### Art. 1 \* Rechtsform
 
-Art. 24
-1
+<sup>1</sup> Aus Anlass des 900-jährigen Bestehens von Appenzell wird die öffentlich-rechtliche Stiftung «Pro Innerrhoden» mit Sitz in Appenzell errichtet.
 
-Die Stiftung fördert das einheimische kulturelle Schaffen und die entsprechenden
-Institutionen und Vereinigungen. Sie pflegt das kulturelle Erbe und unterstützt die
-Erhaltung und Wiederherstellung geschichtlicher und schutzwürdiger Kulturgüter.
+###### Art. 2 \* Zweck
 
-Zweck
+<sup>1</sup> Die Stiftung fördert das einheimische kulturelle Schaffen und die entsprechenden Institutionen und Vereinigungen. Sie pflegt das kulturelle Erbe und unterstützt die Erhaltung und Wiederherstellung geschichtlicher und schutzwürdiger Kulturgüter. \*
 
-2
+<sup>2</sup> Die Stiftung kann wertvolles Kunst- und Kulturgut erwerben.
 
-Die Stiftung kann wertvolles Kunst- und Kulturgut erwerben.
+<sup>3</sup> Die Stiftung betreibt und unterhält das Museum Appenzell und unterstützt dessen Annexbetriebe.
 
-3
+###### Art. 3 \* Mittel
 
-Die Stiftung betreibt und unterhält das Museum Appenzell und unterstützt dessen
-Annexbetriebe.
-Art. 35
-Der Stiftung wird ein Anfangsvermögen von Fr. 100'000.— aus dem Landsäckel
-3
-zugewendet. Alljährlich werden ihr /5 des kantonalen Anteils am Ertrag der Interkantonalen Landeslotterie zugewiesen. Weitere Zuwendungen erfolgen durch Beschluss des Grossen Rates und durch Spenden Dritter.
+<sup>1</sup> Der Stiftung wird ein Anfangsvermögen von Fr. 100'000.-- aus dem Landsäckel zugewendet. Alljährlich werden ihr 48% des kantonalen Anteils am Ertrag aus Grossspielen zugewiesen. Weitere Zuwendungen erfolgen durch Beschluss des Grossen Rates und durch Spenden Dritter. \*
 
-Mittel
+###### Art. 4 \* Beteiligung Dritter
 
-Art. 46
-1
+<sup>1</sup> Die Stiftung leistet nur dann Zuwendungen, wenn den unmittelbar Interessierten die Aufbringung der nötigen Mittel nicht oder nicht gänzlich zugemutet werden kann.
 
-Die Stiftung leistet nur dann Zuwendungen, wenn den unmittelbar Interessierten die
-Aufbringung der nötigen Mittel nicht oder nicht gänzlich zugemutet werden kann.
+<sup>2</sup> Die Stiftung kann ihre Zuwendungen von der Mitwirkung der interessierten öffentlich-rechtlichen Körperschaften oder Privaten abhängig machen.
 
-1 Mit Revisionen vom 26. April 1992, 25. April 1999 und 30. April 2006.
-2 Ingress abgeändert durch LdsgB vom 30. April 2006.
-3 Abgeändert durch LdsgB vom 30. April 2006.
-4 Neue Fassung durch LdsgB vom 25. April 1999. Abgeändert (Abs. 1) durch LdsgB vom 30. April
-2006.
-5 Abgeändert durch LdsgB vom 26. April 1992 und vom 25. April 1999.
-6 Neue Fassung durch LdsgB vom 25. April 1999.
+###### Art. 5 \* Voraussetzungen
 
-Beteiligung Dritter
+<sup>1</sup> Beiträge an Kulturschaffende, Werke oder Kunststätten setzen eine Beziehung zum Kanton voraus.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+<sup>2</sup> Kulturschaffende haben eine Beziehung zum Kanton, wenn sie: \*
 
-473
+- a) seit wenigstens einem Jahr im Kanton wohnen und hauptsächlich im Kanton tätig sind;
+- b) nicht oder weniger als ein Jahr im Kanton wohnen, jedoch einen wesentlichen Lebensabschnitt im Kanton verbracht, einen bedeutenden Teil ihres Werkes im Kanton geschaffen haben oder für das kulturelle Leben des Kantons einen wesentlichen Beitrag leisten.
 
-2
+<sup>3</sup> Werke oder Kulturstätten haben eine Beziehung zum Kanton, wenn sie sich innerhalb des Kantons befinden und: \*
 
-2
+- a) einem grösseren Teil der appenzell-innerrhodischen Bevölkerung zugänglich sind;
+- b) das kulturelle Angebot im Kanton wesentlich erweitern.
 
-Die Stiftung kann ihre Zuwendungen von der Mitwirkung der interessierten öffentlich-rechtlichen Körperschaften oder Privaten abhängig machen.
-Art. 51
-Voraussetzungen
+###### Art. 6 \* Stiftungsrat
 
-1
+<sup>1</sup> Die Stiftung wird von einem Stiftungsrat von mindestens fünf Mitgliedern verwaltet. \*
 
-Beiträge an Kulturschaffende, Werke oder Kunststätten setzen eine Beziehung zum
-Kanton voraus.
-2
-Kulturschaffende haben eine Beziehung zum Kanton, wenn sie:
-a) seit wenigstens einem Jahr im Kanton wohnen und hauptsächlich im Kanton
-tätig sind;
-b) nicht oder weniger als ein Jahr im Kanton wohnen, jedoch einen wesentlichen
-Lebensabschnitt im Kanton verbracht, einen bedeutenden Teil ihres Werkes im
-Kanton geschaffen haben oder für das kulturelle Leben des Kantons einen wesentlichen Beitrag leisten.
-3
+<sup>2</sup> Der Stiftungsrat, der von der Standeskommission gewählt wird, erstattet alljährlich Bericht zu Handen des Grossen Rates.
 
-Werke oder Kulturstätten haben eine Beziehung zum Kanton, wenn sie sich innerhalb des Kantons befinden und:
-a) einem grösseren Teil der appenzell-innerrhodischen Bevölkerung zugänglich
-sind;
-b) das kulturelle Angebot im Kanton wesentlich erweitern.
-Art. 62
-Stiftungsrat
+<sup>3</sup> Die Standeskommission erlässt Vorschriften über die Verwaltung der Stiftung. \*
 
-1
+###### Art. 7 \* Übergangsbestimmungen
 
-Die Stiftung wird von einem Stiftungsrat von mindestens fünf Mitgliedern verwaltet.
+<sup>1</sup> Die bis zum 31. Dezember 1998 bei der Stiftung Museum Appenzell als Schenkungen und Testate eingegangenen Vermögenswerte von Fr. 1'404'724.95 sind zweckgebunden zu fondieren. Der daraus resultierende Ertrag ist ausschliesslich für die Finanzierung des Betriebsdefizites des Museums Appenzell und dessen Annexbetriebe zu verwenden.
 
-2
+###### Art. 8 \* …
 
-Der Stiftungsrat, der von der Standeskommission gewählt wird, erstattet alljährlich
-Bericht zu Handen des Grossen Rates.
-3
+###### Art. 9 \* Inkrafttreten
 
-Die Standeskommission erlässt Vorschriften über die Verwaltung der Stiftung.
-Art. 73
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
-Übergangsbestimmungen
+cGS -
 
-Die bis zum 31. Dezember 1998 bei der Stiftung Museum Appenzell als Schenkungen und Testate eingegangenen Vermögenswerte von Fr. 1'404'724.95 sind zweckgebunden zu fondieren. Der daraus resultierende Ertrag ist ausschliesslich für die
-Finanzierung des Betriebsdefizites des Museums Appenzell und dessen Annexbetriebe zu verwenden.
+# Änderungstabelle – Nach Beschluss
 
-1 Eingefügt durch LdsgB vom 25. April 1999. Abgeändert (Abs. 2 und 3) durch LdsgB vom 30. April
-2006.
-2 Neue Artikelnummer und abgeändert (Abs. 1) durch LdsgB vom 25. April 1999. Abgeändert (Abs. 1
-und 3) durch LdsgB vom 30. April 2006.
-3 Eingefügt durch LdsgB vom 25. April 1999.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 25.04.1971 | 25.04.1971 | Erlass | Erstfassung | - |
+| 26.04.1992 | 26.04.1992 | Art. 3 | geändert | - |
+| 25.04.1999 | 25.04.1999 | Art. 2 | geändert | - |
+| 25.04.1999 | 25.04.1999 | Art. 3 | geändert | - |
+| 25.04.1999 | 25.04.1999 | Art. 4 | geändert | - |
+| 25.04.1999 | 25.04.1999 | Art. 5 | eingefügt | - |
+| 25.04.1999 | 25.04.1999 | Art. 6 | geändert | - |
+| 25.04.1999 | 25.04.1999 | Art. 7 | eingefügt | - |
+| 25.04.1999 | 25.04.1999 | Art. 8 | eingefügt | - |
+| 25.04.1999 | 25.04.1999 | Art. 9 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Ingress | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 1 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 2 Abs. 1 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 5 Abs. 2 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 5 Abs. 3 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 6 Abs. 1 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 6 Abs. 3 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 8 | aufgehoben | - |
+| 30.04.2006 | 30.04.2006 | Art. 9 | geändert | - |
+| 23.08.2020 | 01.01.2021 | Art. 3 Abs. 1 | geändert | 2020-50 |
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-3
+# Änderungstabelle – Nach Artikel
 
-473
-
-Art. 81
-Art. 92
-Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
-
-1 Eingefügt durch LdsgB vom 25. April 1999. Aufgehoben durch LdsgB vom 30. April 2006.
-2 Neue Artikelnummer durch LdsgB vom 25. April 1999. Abgeändert durch LdsgB vom 30. April 2006.
-
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 25.04.1971 | 25.04.1971 | Erstfassung | - |
+| Ingress | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 1 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 2 | 25.04.1999 | 25.04.1999 | geändert | - |
+| Art. 2 Abs. 1 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 3 | 26.04.1992 | 26.04.1992 | geändert | - |
+| Art. 3 | 25.04.1999 | 25.04.1999 | geändert | - |
+| Art. 3 Abs. 1 | 23.08.2020 | 01.01.2021 | geändert | 2020-50 |
+| Art. 4 | 25.04.1999 | 25.04.1999 | geändert | - |
+| Art. 5 | 25.04.1999 | 25.04.1999 | eingefügt | - |
+| Art. 5 Abs. 2 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 5 Abs. 3 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 6 | 25.04.1999 | 25.04.1999 | geändert | - |
+| Art. 6 Abs. 1 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 6 Abs. 3 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 7 | 25.04.1999 | 25.04.1999 | eingefügt | - |
+| Art. 8 | 25.04.1999 | 25.04.1999 | eingefügt | - |
+| Art. 8 | 30.04.2006 | 30.04.2006 | aufgehoben | - |
+| Art. 9 | 25.04.1999 | 25.04.1999 | geändert | - |
+| Art. 9 | 30.04.2006 | 30.04.2006 | geändert | - |
