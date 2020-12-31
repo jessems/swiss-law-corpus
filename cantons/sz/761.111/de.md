@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.111"
 title: "Jagd- und Wildschutzverordnung"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189015/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206623/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17125"
 format: "pdf-layout"
 ---
@@ -25,9 +25,9 @@ beschliesst:
 
 Das Umweltdepartement ist das zuständige Departement im Sinne von § 4 JWG.
 
-###### § 2[^2] b) Departementssekretariat
+###### § 2[^2] b) Amt für Wald und Natur
 
-<sup>1</sup> Das Departementssekretariat des Umweltdepartements ist das zuständige Amt im Sinne von § 5 JWG.
+<sup>1</sup> Das Amt für Wald und Natur ist das zuständige Amt im Sinne von § 5 JWG.
 
 <sup>2</sup> Dem Amtsvorsteher unterstehen der Abteilungsleiter Jagd und die kantonale Wildhut.
 
@@ -725,8 +725,8 @@ Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 
 <sup>2</sup> Sie tritt am 1. Mai 2018 in Kraft[^12].
 
-[^1]: GS 25-21 mit Änderungen vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7k).
-[^2]: Überschrift und Abs. 1 in der Fassung vom 3. Juni 2020.
+[^1]: GS 25-21 mit Änderungen vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7k) und vom 10. November 2020 (GS 26-27).
+[^2]: Überschrift und Abs. 1 in der Fassung vom 10. November 2020.
 [^3]: SR 741.01.
 [^4]: SR 514.54.
 [^5]: SR 922.0.
@@ -736,4 +736,4 @@ Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 [^9]: SRSZ 313.111.
 [^10]: GS 18-156.
 [^11]: GS 18-120.
-[^12]: Abl 2018 705; Änderungen vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) in Kraft getreten.
+[^12]: Abl 2018 705; Änderungen vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) und vom 10. November 2020 am 1. Januar 2021 (Abl 2020 2850) in Kraft getreten.
