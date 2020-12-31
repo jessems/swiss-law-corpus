@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.1"
 title: "Loi sur l’action sociale"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/48412/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199180/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9128"
 format: "pdf"
 ---
@@ -830,19 +830,32 @@ des recettes
 
 Art. 67 Les dépenses de l'action sociale sont couvertes par les recettes
 suivantes :
-a) les restitutions effectuées par d'autres collectivités, lorsque la prise en
-charge du cas leur incombe en vertu de conventions internationales ou
-de la législation fédérale;
-b) les prestations d'assurances, subsides, dons et legs versés à l'autorité
-d'aide sociale pour le compte de la personne secourue;
-c) les contributions alimentaires;
-d) les remboursements;
-e) les contributions des pouvoirs publics.
+a)
+
+b)
+c)
+d)
+e)
+f)17)
+
+les restitutions effectuées par d'autres collectivités, lorsque la prise
+en charge du cas leur incombe en vertu de conventions
+internationales ou de la législation fédérale;
+les prestations d'assurances, subsides, dons et legs versés à
+l'autorité d'aide sociale pour le compte de la personne secourue;
+les contributions alimentaires;
+les remboursements;
+les contributions des pouvoirs publics;
+la part de l'impôt cantonal sur les maisons de jeu pour lutter contre
+les conséquences sociales du jeu;
 
 15
 
 850.1
-
+g)17) la part "prévention" du produit brut des jeux annuel de loteries et des
+paris sportifs au sens des articles 66 du concordat sur les jeux
+d'argent au niveau suisse18) et 6, alinéa 2, lettre e, de la convention
+romande sur les jeux d'argent19).
 2. Répartition
 des charges
 a) Charges
@@ -891,17 +904,17 @@ commune.9)
 3 Ce décret peut disposer qu'une partie des dépenses n'est pas admise à
 
 la répartition des charges (part franche).
+
+16
+
+850.1
+
 d) Acomptes
 
 Art. 71 1 Les communes versent régulièrement des acomptes à l'Etat.
 Les communes dont les prestations versées par elles atteignent ou
 dépassent leur part présumée selon la répartition des charges peuvent
 être dispensées des acomptes ou solliciter des acomptes de l'Etat.
-
-16
-
-850.1
-
 2
 
 Le Service de l'action sociale fixe le montant et l'échéance des
@@ -989,7 +1002,7 @@ Art. 79 1 Toutes les dispositions légales contraires aux dispositions de la
 présente loi sont abrogées.
 2 Sont notamment abrogés :
 
-1. la loi du 26 octobre 1978 sur les oeuvres sociales;
+1. la loi du 26 octobre 1978 sur les œuvres sociales;
 2. le décret du 6 décembre 1978 concernant les allocations spéciales en
 faveur des personnes de condition modeste;
 3. le décret du 6 décembre 1978 sur les contributions des biens de
@@ -1072,10 +1085,15 @@ actes législatifs liés à l'adaptation du droit cantonal au nouveau droit féd
 protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 14) Nouvelle teneur selon le ch. XXXV de la loi du 1 er octobre 2014 portant modification
 des actes législatifs liés au changement de statut des magistrats, fonctionnaires,
-employés de l'Etat et des enseignants, en vigueur depuis le 1 er janvier 2015
+employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 15) Nouvelle teneur selon le ch. I de la loi du 1 er octobre 2014, en vigueur depuis le
 1er janvier 2015
 16) Abrogée par le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er janvier 2017
+17) Introduite par l'article 30, alinéa 2, de la loi du 28 octobre 2020 portant introduction de
+la loi fédérale sur les jeux d'argent (RSJU 935.52), en vigueur depuis le 1er janvier
+2021
+18) RSJU 935.590
+19) RSJU 935.591
 2)
 
 20
