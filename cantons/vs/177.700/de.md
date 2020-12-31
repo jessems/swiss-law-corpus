@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.700"
 title: "Verordnung über den gerichtlichen Rechtsbeistand"
 lang: "de"
-version: "2011-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.700/versions/1398/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.700/versions/2728/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19083"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den gerichtlichen Rechtsbeistand
 
 (VGR)
 
-vom 09.06.2010 (Stand 01.01.2011)
+vom 09.06.2010 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -88,6 +88,12 @@ verordnet:
 <sup>2</sup> Bei Abschluss des Verfahrens wird der nicht verbeiständeten Partei jener Teil der Kosten, der durch ihren Vorschuss nicht gedeckt ist oder diesen unterschreitet, in Rechnung gestellt oder zurückerstattet.
 
 <sup>3</sup> Die der verbeiständeten Partei obliegenden Kosten werden zuhanden des zahlungsverpflichteten Gemeinwesens abgerechnet.
+
+###### Art. 9a \* Akontozahlung
+
+<sup>1</sup> Der Rechtsbeistand kann ein Gesuch um Akontozahlung stellen, welchem er eine Abrechnung nach Artikel 13 Absatz 1 beifügt.
+
+<sup>2</sup> Die ersuchte Behörde gewährt eine Akontozahlung, wenn das Verfahren einen erheblichen Arbeitsaufwand verursacht hat und vor mehr als einem Jahr eingeleitet worden ist oder wenn seit der letzten Akontozahlung ein Jahr vergangen ist.
 
 ###### Art. 10 Auslagen und Honorare des amtlichen Rechtsbeistandes
 
@@ -162,9 +168,11 @@ CSW BO/Abl. 26/2010
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 09.06.2010 | 01.01.2011 | Erlass | Erstfassung | BO/Abl. 26/2010 |
+| 04.11.2020 | 01.01.2021 | Art. 9a | eingefügt | RO/AGS 2020-090 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 09.06.2010 | 01.01.2011 | Erstfassung | BO/Abl. 26/2010 |
+| Art. 9a | 04.11.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-090 |

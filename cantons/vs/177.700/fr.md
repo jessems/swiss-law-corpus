@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.700"
 title: "Verordnung über den gerichtlichen Rechtsbeistand"
 lang: "fr"
-version: "2011-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.700/versions/1398/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.700/versions/2728/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19083"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur l'assistance judiciaire
 
 (OAJ)
 
-du 09.06.2010 (état 01.01.2011)
+du 09.06.2010 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -88,6 +88,12 @@ ordonne:
 <sup>2</sup> En fin de cause, lorsque les avances effectuées par la partie non assistée sont inférieures aux frais mis à sa charge, l'autorité lui facture le solde. Lorsque ces avances sont supérieures aux frais qu'elle doit supporter, l'autorité lui rembourse le surplus.
 
 <sup>3</sup> Les frais incombant à la partie assistée sont décomptés en vue de leur paiement par la collectivité tenue au financement.
+
+###### Art. 9a \* Acompte
+
+<sup>1</sup> Le conseil juridique peut déposer une demande d’acompte à laquelle il joint un décompte selon l’article 13 alinéa 1.
+
+<sup>2</sup> L’autorité saisie octroie un acompte si la procédure a engendré une charge de travail significative et qu’elle a débuté depuis plus d’une année ou qu’un délai d’un an s’est écoulé depuis l’octroi du dernier acompte.
 
 ###### Art. 10 Débours et honoraires du conseil juridique
 
@@ -162,9 +168,11 @@ RCV BO/Abl. 26/2010
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 09.06.2010 | 01.01.2011 | Acte législatif | première version | BO/Abl. 26/2010 |
+| 04.11.2020 | 01.01.2021 | Art. 9a | introduit | RO/AGS 2020-090 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 09.06.2010 | 01.01.2011 | première version | BO/Abl. 26/2010 |
+| Art. 9a | 04.11.2020 | 01.01.2021 | introduit | RO/AGS 2020-090 |
