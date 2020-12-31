@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "165.100"
 title: "Legge sulla procedura amministrativa"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/115022/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192942/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21104"
 format: "pdf"
 ---
@@ -30,18 +30,17 @@ Campo di applicazione
 1La presente legge si applica ai procedimenti di diritto amministrativo definibili mediante
 Art. 1
 decisione di autorità cantonali, comunali, patriziali, consortili e parrocchiali, di enti cantonali e
-comunali autonomi, come pure di istanze ed organismi indipendenti dall’amministrazione
-cantonale che statuiscono nell’adempimento di un compito di diritto pubblico ad essi affidato dal
-Cantone.
+comunali autonomi, come pure di istanze ed organismi indipendenti dall’amministrazione cantonale
+che statuiscono nell’adempimento di un compito di diritto pubblico ad essi affidato dal Cantone.
 2Sono riservate le norme speciali di procedura previste da altre leggi.
 3Le disposizioni del titolo II della legge non si applicano nella prima istanza dei procedimenti
-amministrativi che, per loro natura, sono definibili senza forme scritte con decisioni
-immediatamente esecutive.
+amministrativi che, per loro natura, sono definibili senza forme scritte con decisioni immediatamente
+esecutive.
 Definizioni
 a) decisione
-1Sono decisioni i provvedimenti delle autorità nel singolo caso fondati sul diritto
+1Sono decisioni i provvedimenti delle autorità nel singolo caso fondati sul diritto pubblico
 Art. 2
-pubblico e concernenti:
+e concernenti:
 a) la costituzione, la modificazione o l’annullamento di diritti o di obblighi;
 b) l’accertamento dell’esistenza, dell’inesistenza o dell’estensione di diritti o di obblighi;
 c) la reiezione o la dichiarazione d’inammissibilità di istanze dirette alla costituzione, alla
@@ -50,9 +49,9 @@ modificazione, all’annullamento o all’accertamento di diritti o di obblighi.
 decisioni su opposizione e su reclamo, le decisioni su ricorso e le decisioni in materia di
 interpretazione, di rettifica e di revisione.
 b) parti
-1Sono parti le persone i cui diritti od obblighi possono essere toccati dalla decisione o
+1Sono parti le persone i cui diritti od obblighi possono essere toccati dalla decisione o le
 Art. 3
-le altre persone, le organizzazioni e le autorità a cui spetta un rimedio di diritto contro la decisione.
+altre persone, le organizzazioni e le autorità a cui spetta un rimedio di diritto contro la decisione.
 2Salvo esplicita disposizione di legge, il denunciante non ha qualità di parte.
 Competenza in genere:
 a) divieto di modificazione
@@ -70,29 +69,29 @@ cantonale o federale, e ne dà comunicazione all’istante o ricorrente.
 2I termini si ritengono rispettati se lo furono con le insinuazioni all’autorità incompetente.
 3Se la competenza è dubbia oppure se più autorità cantonali e federali sono adite
 contemporaneamente, prima di decidere sulla competenza si procede ad uno scambio di opinioni.
+
 1
 
 165.100
-
 d) conflitti
 1I conflitti di competenza fra il Consiglio di Stato e il Tribunale cantonale amministrativo
 Art. 7
 sono decisi dal Gran Consiglio.
-2Quelli fra autorità amministrative cantonali inferiori tra loro oppure tra queste e autorità comunali
-o di enti pubblici analoghi, dal Consiglio di Stato.
+2Quelli fra autorità amministrative cantonali inferiori tra loro oppure tra queste e autorità comunali o
+di enti pubblici analoghi, dal Consiglio di Stato.
 3Quelli fra autorità amministrative cantonali e autorità di istituti cantonali autonomi o di organismi
 incaricati di compiti di diritto pubblico, dal Tribunale cantonale amministrativo.
 4Quelli fra autorità giudiziarie civili o penali e autorità amministrative, dal Tribunale di appello.
 Pretese di risarcimento
 Art. 8
-Pretese di risarcimento di privati contro il Cantone, i Comuni o altri enti di diritto
-pubblico, contro i funzionari e gli impiegati degli stessi, così come contro i titolari di concessioni,
-autorizzazioni e patenti pubbliche, sono devolute al giudice civile.
+Pretese di risarcimento di privati contro il Cantone, i Comuni o altri enti di diritto pubblico,
+contro i funzionari e gli impiegati degli stessi, così come contro i titolari di concessioni, autorizzazioni
+e patenti pubbliche, sono devolute al giudice civile.
 Questioni pregiudiziali
 Art. 9
-Insorgendo pregiudiziali di natura civile o penale, l’autorità amministrativa giudicante
-può sospendere il proprio giudizio e rinviare l’interessato al competente foro giudiziario
-assegnandogli, ove occorra, un termine per promuovere l’azione.
+Insorgendo pregiudiziali di natura civile o penale, l’autorità amministrativa giudicante può
+sospendere il proprio giudizio e rinviare l’interessato al competente foro giudiziario assegnandogli,
+ove occorra, un termine per promuovere l’azione.
 TITOLO II
 Norme generali di procedura
 Istanze e ricorsi
@@ -104,15 +103,15 @@ a una rappresentanza diplomatica o consolare svizzera.
 2Gli atti scritti possono essere trasmessi all’autorità per via elettronica. In questo caso, la parte o il
 suo rappresentante devono munire di una firma elettronica riconosciuta il documento contenente
 l’insieme degli atti scritti.1
-3Il Consiglio di Stato disciplina le esigenze a cui è subordinata la presentazione degli allegati per
-via elettronica e può limitare questa possibilità ai procedimenti davanti a determinate autorità.2
+3Il Consiglio di Stato disciplina le esigenze a cui è subordinata la presentazione degli allegati per via
+elettronica e può limitare questa possibilità ai procedimenti davanti a determinate autorità.2
 b) recapito
 1Le parti che presentano conclusioni in un procedimento devono sempre comunicare
 Art. 11
 all’autorità il loro domicilio o la loro sede.
-2Le parti possono anche indicare un recapito elettronico e consentire che le notificazioni siano
-fatte loro per via elettronica. In questo caso, il Consiglio di Stato può prevedere che le parti
-forniscano ulteriori indicazioni.3
+2Le parti possono anche indicare un recapito elettronico e consentire che le notificazioni siano fatte
+loro per via elettronica. In questo caso, il Consiglio di Stato può prevedere che le parti forniscano
+ulteriori indicazioni.3
 3Le parti con domicilio o sede all’estero devono designare un recapito in Svizzera. Se non
 ottemperano a tale incombenza, le notificazioni loro destinate possono avvenire mediante
 pubblicazione nel Foglio ufficiale.
@@ -128,8 +127,9 @@ a) computo
 Art. 13
 decorre a partire dal giorno successivo.
 2Il termine fissato a mesi o ad anni scade nel giorno corrispondente per il numero a quello da cui
-comincia a decorrere. Mancando tale giorno nell’ultimo mese, il termine scade l’ultimo giorno di
-detto mese.
+comincia a decorrere. Mancando tale giorno nell’ultimo mese, il termine scade l’ultimo giorno di detto
+mese.
+
 Cpv. non ancora in vigore - BU 2013, 453.
 Cpv. non ancora in vigore - BU 2013, 453.
 3 Cpv. non ancora in vigore - BU 2013, 453.
@@ -139,11 +139,11 @@ Cpv. non ancora in vigore - BU 2013, 453.
 2
 
 165.100
-3Se
+3Se l’ultimo giorno del termine scade in sabato, in domenica o in un giorno ufficialmente riconosciuto
 
-l’ultimo giorno del termine scade in sabato, in domenica o in un giorno ufficialmente
-riconosciuto come festivo, la scadenza del termine è protratta al prossimo giorno feriale.
+come festivo, la scadenza del termine è protratta al prossimo giorno feriale.
 4Quando la comunicazione di un atto si fa per posta, il termine si reputa osservato se la consegna
+
 alla posta è fatta prima della mezzanotte del giorno della scadenza.
 5Il termine per il pagamento di un anticipo è osservato se l’importo dovuto è versato
 tempestivamente alla posta svizzera, o addebitato a un conto postale o bancario in Svizzera, in
@@ -158,8 +158,8 @@ c) restituzione in intero
 Art. 15
 suo rappresentante può dimostrare di non averli potuti osservare a causa di un impedimento di cui
 non ha colpa.
-2La domanda di restituzione contro il lasso dei termini dev’essere presentata all’autorità
-competente entro 10 giorni dalla cessazione dell’impedimento.
+2La domanda di restituzione contro il lasso dei termini dev’essere presentata all’autorità competente
+entro 10 giorni dalla cessazione dell’impedimento.
 3L’autorità decide senza contraddittorio.
 Ferie
 1I termini stabiliti dalla legge o fissati dall’autorità non decorrono:
@@ -179,17 +179,17 @@ semplice o raccomandato.
 2Quando l’autorità lo ritiene opportuno o se un’intimazione a mezzo posta non è riuscita, la
 notificazione è fatta per mezzo di un usciere di qualunque autorità o di un agente della polizia
 cantonale o comunale.
-3La notificazione è considerata avvenuta quando l’invio è preso in consegna dal destinatario
-oppure da un suo impiegato o da una persona che vive nella stessa economia domestica aventi
-almeno 16 anni.
+3La notificazione è considerata avvenuta quando l’invio è preso in consegna dal destinatario oppure
+da un suo impiegato o da una persona che vive nella stessa economia domestica aventi almeno 16
+anni.
 4La notificazione è pure considerata avvenuta:
 a) in caso di invio postale raccomandato non ritirato dal destinatario o da un terzo autorizzato, il
 settimo giorno dopo il primo tentativo di consegna infruttuoso;
 b) in caso di notificazione in mani proprie, quando il destinatario o un terzo autorizzato rifiuta la
 consegna e il latore ne attesta il rifiuto.
 b) per via elettronica
-Art. 184 1La notificazione di atti può essere fatta per via elettronica alle parti che vi
-acconsentono. Le decisioni devono essere munite di una firma elettronica riconosciuta.
+Art. 184 1La notificazione di atti può essere fatta per via elettronica alle parti che vi acconsentono.
+Le decisioni devono essere munite di una firma elettronica riconosciuta.
 2Il Consiglio di Stato disciplina le esigenze a cui è subordinata la notificazione per via elettronica.
 c) per via edittale
 1L’autorità può notificare le sue decisioni con la pubblicazione nel Foglio ufficiale:
@@ -219,10 +219,10 @@ mandato. Rimangono riservati i casi dove le parti sono tenute ad agire personalm
 da un loro dipendente.
 3La mancata comparsa viene scusata per malattia, infortunio, servizio militare o servizio civile,
 attività parlamentare o altri motivi gravi.
-4Se nella procedura di ricorso una parte si dimostra incapace di discutere la propria causa,
-l’autorità giudicante deve designarle un patrocinatore d’ufficio scelto fra gli avvocati del Cantone.
-La disciplina della difesa d’ufficio è retta dalla legge sul patrocinio d’ufficio e sull’assistenza
-giudiziaria del 15 marzo 2011.
+4Se nella procedura di ricorso una parte si dimostra incapace di discutere la propria causa, l’autorità
+giudicante deve designarle un patrocinatore d’ufficio scelto fra gli avvocati del Cantone. La disciplina
+della difesa d’ufficio è retta dalla legge sul patrocinio d’ufficio e sull’assistenza giudiziaria del 15
+marzo 2011.
 Conseguenze dell’omissione di atti processuali
 1Se una parte non compare, l’autorità ripete la citazione con l’avvertenza che, nel caso
 Art. 22
@@ -279,10 +279,9 @@ dipendente o anche ad una persona ad essa estranea espressamente incaricata.
 2Le parti hanno il diritto di partecipare all’assunzione delle prove. Se l’assunzione rischia di
 pregiudicare interessi degni di protezione pubblici o privati, l’autorità prende i provvedimenti
 necessari a loro tutela.
-3Se la prova dev’essere assunta fuori Cantone, si procede per rogatoria. Eccezionalmente,
-l’autorità può trasferirsi in un Cantone per esperire una prova o per assistervi, in quanto ciò sia
-compatibile con le leggi di quel Cantone. In questi casi, la prova può essere assunta in assenza
-delle parti.
+3Se la prova dev’essere assunta fuori Cantone, si procede per rogatoria. Eccezionalmente, l’autorità
+può trasferirsi in un Cantone per esperire una prova o per assistervi, in quanto ciò sia compatibile
+con le leggi di quel Cantone. In questi casi, la prova può essere assunta in assenza delle parti.
 d) mezzi di prova
 1L’autorità si serve, se necessario, dei seguenti mezzi di prova:
 Art. 28
@@ -291,8 +290,8 @@ b) informazioni delle parti;
 c) informazioni di terzi;
 d) sopralluoghi;
 e) perizie.
-2Se i fatti non possono essere sufficientemente chiariti con i mezzi di prova di cui al capoverso 1,
-le autorità cantonali possono procedere, d’ufficio o su richiesta, all’audizione di testi.
+2Se i fatti non possono essere sufficientemente chiariti con i mezzi di prova di cui al capoverso 1, le
+autorità cantonali possono procedere, d’ufficio o su richiesta, all’audizione di testi.
 e) mezzi di prova ottenuti in modo illecito
 Art. 29
 L’autorità prende in considerazione mezzi di prova ottenuti illecitamente soltanto se
@@ -307,9 +306,9 @@ Art. 31
 L’autorità applica il diritto d’ufficio.
 Esame degli atti
 a) principio
-1Chi è parte in un procedimento amministrativo ha diritto di esaminare gli atti e di
+1Chi è parte in un procedimento amministrativo ha diritto di esaminare gli atti e di farsene
 Art. 32
-farsene inoltre rilasciare copia se ciò non comporta per l’autorità un aggravio eccessivo.
+inoltre rilasciare copia se ciò non comporta per l’autorità un aggravio eccessivo.
 2Se non vi si oppongono interessi pubblici o privati preponderanti, l’autorità può trasmettere gli atti
 ufficiali per consultazione alle parti o ai loro patrocinatori.
 3Per il rilascio di copie e la trasmissione degli atti, l’autorità può prelevare una tassa. Il Consiglio di
@@ -317,38 +316,35 @@ Stato ne stabilisce la tariffa.
 4La consultazione degli atti gestiti unicamente su supporto elettronico avviene secondo le modalità
 stabilite dal Consiglio di Stato.5
 b) eccezioni
-1Il diritto di esaminare gli atti può essere negato soltanto a protezione di legittimi
+1Il diritto di esaminare gli atti può essere negato soltanto a protezione di legittimi interessi
 Art. 33
-interessi pubblici o privati o di un’istruttoria in corso. Il rifiuto deve essere motivato e annotato agli
-atti.
+pubblici o privati o di un’istruttoria in corso. Il rifiuto deve essere motivato e annotato agli atti.
 2L’atto il cui esame è stato negato a una parte può essere adoperato contro di essa soltanto se
-l’autorità gliene ha comunicato oralmente o per iscritto il contenuto essenziale e le ha dato inoltre
-la possibilità di pronunciarsi e di indicare prove contrarie.
+l’autorità gliene ha comunicato oralmente o per iscritto il contenuto essenziale e le ha dato inoltre la
+possibilità di pronunciarsi e di indicare prove contrarie.
 Diritto di essere sentito
 a) principio
 Art. 34
 Le parti hanno il diritto di essere sentite.
 b) modalità
-Art. 35
-5
-
 1Il diritto di essere sentito viene esercitato, di regola, per iscritto.
+Art. 35
+2L’autorità sente le parti prima di adottare una decisione.
+3Essa non è tenuta a sentirle, prima di prendere, in particolare:
+5
 
 Cpv. non ancora in vigore - BU 2013, 453.
 5
 
 165.100
-2L’autorità sente le parti prima di adottare una decisione.
-3Essa non è tenuta a sentirle, prima di prendere, in particolare:
-
 a) una decisione incidentale o pregiudiziale non impugnabile con ricorso a titolo indipendente;
 b) una decisione impugnabile mediante opposizione o reclamo;
 c) una decisione interamente conforme alle domande delle parti;
 d) una misura d’esecuzione.
-4L’autorità non sente le parti prima di adottare una decisione se, in un procedimento di prima
-istanza, vi è pericolo nell’indugio o se un’audizione preventiva può vanificare lo scopo della
-decisione, sempreché la decisione sia impugnabile con ricorso e nessun’altra disposizione
-conferisca alle parti il diritto di essere preliminarmente sentite.
+4L’autorità non sente le parti prima di adottare una decisione se, in un procedimento di prima istanza,
+vi è pericolo nell’indugio o se un’audizione preventiva può vanificare lo scopo della decisione,
+sempreché la decisione sia impugnabile con ricorso e nessun’altra disposizione conferisca alle parti
+il diritto di essere preliminarmente sentite.
 c) procedura speciale
 1Se da una decisione saranno presumibilmente toccate numerose persone o se la
 Art. 36
@@ -364,17 +360,16 @@ Art. 37
 provvisionali.
 2Per il Tribunale cantonale amministrativo la decisione è adottata dal presidente o dal giudice
 delegato. Per il Consiglio di Stato la decisione è adottata dal presidente.
-3La concessione delle misure provvisionali può essere subordinata alla prestazione di una
-garanzia.
+3La concessione delle misure provvisionali può essere subordinata alla prestazione di una garanzia.
 4Le decisioni provvisionali sono immediatamente esecutive. Esse sono suscettibili di ricorso se la
 vertenza è impugnabile nel merito.
 b) risarcimento
 1Se la parte contro la quale è stata pronunciata la misura provvisionale ne subisce un
 Art. 38
-pregiudizio, essa può chiedere alla controparte il risarcimento del danno quando ricorrono gli
-estremi degli articoli 41 e seguenti del Codice delle obbligazioni.
-2L’azione di risarcimento si propone al giudice civile e si prescrive in un anno dalla decadenza
-della provvisionale.
+pregiudizio, essa può chiedere alla controparte il risarcimento del danno quando ricorrono gli estremi
+degli articoli 41 e seguenti del Codice delle obbligazioni.
+2L’azione di risarcimento si propone al giudice civile e si prescrive in un anno dalla decadenza della
+provvisionale.
 c) restituzione della garanzia
 1Decaduta la misura provvisionale e ove sia stata prestata una garanzia, l’autorità
 Art. 39
@@ -399,16 +394,17 @@ I litisconsorzi possono designare un rappresentante comune. In caso contrario, l
 notificazioni sono fatte a ciascuno di loro.
 Successione nel procedimento
 a) a titolo universale
-6
-
-165.100
 Art. 43
 In caso di decesso di una parte o in un altro caso di successione a titolo universale, il
 successore subentra alla parte nel procedimento.
+
+6
+
+165.100
 b) a titolo particolare
-1Se l’oggetto della causa è alienato durante il procedimento, l’acquirente può
+1Se l’oggetto della causa è alienato durante il procedimento, l’acquirente può subentrare
 Art. 44
-subentrare nel procedimento al posto dell’alienante.
+nel procedimento al posto dell’alienante.
 2La parte subentrante risponde per tutte le spese giudiziarie. La parte che si ritira risponde tuttavia
 solidalmente per le spese già maturate.
 3Se non vi è alienazione dell’oggetto di causa, la sostituzione di parte può avvenire solo con il
@@ -425,8 +421,8 @@ Contenuto delle decisioni
 Art. 46
 2L’indicazione del rimedio deve menzionare il rimedio giuridico ordinario ammissibile, l’autorità
 competente e il termine per interporlo.
-3Se la decisione è interamente conforme alle domande delle parti, la motivazione può essere
-ridotta all’essenziale.
+3Se la decisione è interamente conforme alle domande delle parti, la motivazione può essere ridotta
+all’essenziale.
 Spese processuali
 1L’autorità amministrativa può applicare alle proprie decisioni una tassa di giustizia, che
 Art. 47
@@ -434,15 +430,15 @@ viene stabilita in funzione dell’ampiezza e della difficoltà della causa, del
 processuale e della situazione finanziaria delle parti. Il suo importo varia:
 a) da 100 a 5’000 franchi nei procedimenti amministrativi di carattere non pecuniario;
 b) da 100 a 30’000 franchi nei procedimenti amministrativi di carattere pecuniario.
-2Salvo diversa disposizione, la condanna nelle spese contro più persone si intende solidalmente
-fra di loro.
+2Salvo diversa disposizione, la condanna nelle spese contro più persone si intende solidalmente fra
+di loro.
 3L’autorità di ricorso può esigere dal ricorrente non dimorante in Ticino o in mora con il pagamento
-di pubblici tributi cantonali un adeguato anticipo a titolo di garanzia per le spese processuali
-presunte e gli assegna un congruo termine per il pagamento, non sospeso dalle ferie, con la
-comminatoria dell’irricevibilità del ricorso.
+di pubblici tributi cantonali un adeguato anticipo a titolo di garanzia per le spese processuali presunte
+e gli assegna un congruo termine per il pagamento, non sospeso dalle ferie, con la comminatoria
+dell’irricevibilità del ricorso.
 4L’anticipo per le presunte spese processuali è dovuto in ogni caso nella procedura davanti al
-Tribunale cantonale amministrativo. Se motivi particolari lo giustificano, il Tribunale può
-nondimeno rinunciare in tutto o in parte ad esigere l’anticipo.
+Tribunale cantonale amministrativo. Se motivi particolari lo giustificano, il Tribunale può nondimeno
+rinunciare in tutto o in parte ad esigere l’anticipo.
 5Qualora l’istruzione del procedimento nell’interesse di un privato comporti spese considerevoli, la
 relativa prova può essere fatta dipendere dalla prestazione di un congruo anticipo.
 6Agli enti pubblici e agli organismi incaricati di compiti di diritto pubblico non vengono addossate
@@ -457,59 +453,65 @@ Spese ripetibili
 Art. 49
 alla controparte per le spese necessarie causate dalla controversia. Le parti possono presentare
 una nota delle loro spese.
-2Gli enti pubblici e gli organismi incaricati di compiti di diritto pubblico che dispongono di un
-servizio giuridico non hanno diritto a un’indennità per ripetibili. Rimangono riservate le procedure
+2Gli enti pubblici e gli organismi incaricati di compiti di diritto pubblico che dispongono di un servizio
+giuridico non hanno diritto a un’indennità per ripetibili. Rimangono riservate le procedure
 particolarmente complesse e quelle in cui agiscono a tutela dei loro interessi pecuniari.
 3L’articolo 47 capoverso 2 si applica per analogia.
 Ricusazione
 a) motivi
+Art. 50
+Le persone a cui spetti di prendere o di preparare una decisione devono ricusarsi:
+a) se hanno un interesse personale nella causa o in altra vertenza su identica questione di diritto;
+
 7
 
 165.100
-Art. 50
-Le persone a cui spetti di prendere o di preparare una decisione devono ricusarsi:
-a) se hanno un interesse personale nella causa o in altra vertenza su identica questione di
-diritto;
-b) se hanno partecipato alla medesima causa in altra veste, segnatamente come membri di
+b)
+c)
+d)
+e)
+
+se hanno partecipato alla medesima causa in altra veste, segnatamente come membri di
 un’autorità, patrocinatore di una parte, perito, testimone o mediatore;
-c) se sono o sono stati coniugi o partner registrati di una parte, del suo patrocinatore o di una
+se sono o sono stati coniugi o partner registrati di una parte, del suo patrocinatore o di una
 persona che ha partecipato alla medesima causa come membro dell’autorità inferiore oppure
 se convivono di fatto con uno di loro;
-d) se sono parenti o affini in linea retta o in linea collaterale fino al terzo grado incluso con una
+se sono parenti o affini in linea retta o in linea collaterale fino al terzo grado incluso con una
 parte, con il suo patrocinatore o con una persona che ha partecipato alla medesima causa
 come membro dell’autorità inferiore;
-e) se possono avere una prevenzione nella causa, segnatamente in seguito a rapporti di stretta
+se possono avere una prevenzione nella causa, segnatamente in seguito a rapporti di stretta
 amicizia o di personale inimicizia con una parte o con il suo patrocinatore.
+
 b) obbligo di comunicazione
 Art. 51
 La persona che riconosce in sé un motivo di ricusazione deve darne immediata
-comunicazione all’autorità superiore o all’autorità collegiale di cui è membro, indicandone le
-ragioni, e si astiene spontaneamente se ne ritiene dato il motivo.
+comunicazione all’autorità superiore o all’autorità collegiale di cui è membro, indicandone le ragioni,
+e si astiene spontaneamente se ne ritiene dato il motivo.
 c) domanda di ricusazione
-1La parte che intende chiedere la ricusazione di una persona deve presentare
+1La parte che intende chiedere la ricusazione di una persona deve presentare un’istanza
 Art. 52
-un’istanza motivata all’autorità superiore o all’autorità collegiale a cui tale persona appartiene non
-appena viene a conoscenza del motivo di ricusazione.
+motivata all’autorità superiore o all’autorità collegiale a cui tale persona appartiene non appena
+viene a conoscenza del motivo di ricusazione.
 2La domanda viene comunicata all’interessato e alla controparte per le osservazioni.
 d) decisione
 1Se il motivo di ricusazione è contestato, decide l’autorità superiore o, trattandosi di un
 Art. 53
 membro di un’autorità collegiale, questa stessa autorità in assenza del membro ricusato.
-2Se è ricusato l’intero Consiglio di Stato o la maggioranza, la ricusa è decisa dal Tribunale
-cantonale amministrativo. Nel caso di ricusa di quest’ultimo o della maggioranza dei suoi giudici,
-decide l’intero Tribunale di appello senza la presenza dei giudici ricusati.
+2Se è ricusato l’intero Consiglio di Stato o la maggioranza, la ricusa è decisa dal Tribunale cantonale
+amministrativo. Nel caso di ricusa di quest’ultimo o della maggioranza dei suoi giudici, decide l’intero
+Tribunale di appello senza la presenza dei giudici ricusati.
 3In caso di ricusa in blocco o della maggioranza dei loro membri, il Consiglio di Stato e il Tribunale
 cantonale amministrativo possono statuire essi stessi su domande di ricusazione manifestamente
 irricevibili o prive di qualsiasi fondamento.
-4La decisione è impugnabile con i rimedi ordinari di diritto se non è emanata da un’autorità
-cantonale di ultima istanza.
+4La decisione è impugnabile con i rimedi ordinari di diritto se non è emanata da un’autorità cantonale
+di ultima istanza.
 e) violazione delle norme sulla ricusazione
-1Gli atti ai quali ha partecipato una persona tenuta a ricusarsi sono annullati e ripetuti
+1Gli atti ai quali ha partecipato una persona tenuta a ricusarsi sono annullati e ripetuti se
 Art. 54
-se una parte lo domanda entro dieci giorni da quello in cui è venuta a conoscenza del motivo di
+una parte lo domanda entro dieci giorni da quello in cui è venuta a conoscenza del motivo di
 ricusazione.
-2Le misure probatorie non ripetibili possono nondimeno essere prese in considerazione
-dall’autorità a cui compete la decisione.
+2Le misure probatorie non ripetibili possono nondimeno essere prese in considerazione dall’autorità
+a cui compete la decisione.
 3Se il motivo di ricusazione è scoperto soltanto dopo la chiusura del procedimento, si applicano le
 disposizioni sulla revisione.
 Disciplina del procedimento
@@ -517,8 +519,8 @@ Disciplina del procedimento
 Art. 55
 causa, è punito con l’ammonimento o con una multa disciplinare fino a 500 franchi. L’autorità può
 inoltre ordinarne l’allontanamento.
-2In caso di malafede o temerarietà processuale, la parte e il suo patrocinatore possono essere
-puniti con una multa disciplinare fino a 500 franchi e, in caso di recidiva, fino a 1’000 franchi.
+2In caso di malafede o temerarietà processuale, la parte e il suo patrocinatore possono essere puniti
+con una multa disciplinare fino a 500 franchi e, in caso di recidiva, fino a 1’000 franchi.
 3Il provvedimento disciplinare è impugnabile con i rimedi ordinari di diritto se non è adottato da
 un’autorità cantonale d’ultima istanza.
 Esecuzione delle decisioni
@@ -527,16 +529,16 @@ Art. 56
 2L’esecuzione delle decisioni dell’autorità di ricorso è devoluta alla istanza che ha preso il
 provvedimento impugnato.
 3L’esecuzione forzata avviene:
+a) trattandosi di pagamento di una somma di denaro o di prestazione di garanzie, nelle forme della
+legge federale sulla esecuzione e sul fallimento dell’11 aprile 1889;
+b) mediante esecuzione d’ufficio a spese dell’obbligato;
 
 8
 
 165.100
-a)
+c)
 
-trattandosi di pagamento di una somma di denaro o di prestazione di garanzie, nelle forme
-della legge federale sulla esecuzione e sul fallimento dell’11 aprile 1889;
-b) mediante esecuzione d’ufficio a spese dell’obbligato;
-c) mediante coercizione diretta nei confronti dell’obbligato; a tale scopo può essere chiesto
+mediante coercizione diretta nei confronti dell’obbligato; a tale scopo può essere chiesto
 l’intervento della polizia comunale e, in via sussidiaria, della polizia cantonale.
 4Restano riservate le sanzioni del Codice penale per disobbedienza a decisione dell’autorità.
 5L’esecuzione d’ufficio e l’impiego della forza devono essere preceduti, salvo casi urgenti, da una
@@ -575,9 +577,9 @@ Art. 60
 Durante la procedura di revisione, il presidente dell’autorità adita o il giudice delegato
 possono sospendere l’esecuzione della decisione impugnata o ordinare altre misure cautelari.
 e) effetto
-1Se l’autorità ammette l’istanza di revisione, annulla la decisione precedente e
+1Se l’autorità ammette l’istanza di revisione, annulla la decisione precedente e pronuncia
 Art. 61
-pronuncia nuovamente sul merito.
+nuovamente sul merito.
 2L’annullamento di una decisione di rinvio determina la nullità di quella che fu pronunciata
 dall’autorità inferiore a seguito del rinvio.
 3Il giudizio di revisione è impugnabile con i rimedi ordinari di diritto se non emana da un’autorità
@@ -588,23 +590,23 @@ Art. 62
 contraddizione con i considerandi, l’autorità, su richiesta scritta di una delle parti, lo interpreta o lo
 rettifica. Nella domanda devono essere indicati i punti contestati e le modifiche auspicate.
 2L’articolo 59 capoversi 2-4 e l’articolo 60 sono applicabili per analogia.
-3La decisione interpretata o rettificata è impugnabile con i rimedi ordinari di diritto se non emana
-da un’autorità cantonale d’ultima istanza.
+3La decisione interpretata o rettificata è impugnabile con i rimedi ordinari di diritto se non emana da
+un’autorità cantonale d’ultima istanza.
 4L’autorità può correggere in ogni momento gli errori di scrittura o di calcolo o altri errori di svista,
 che non hanno alcun influsso sul dispositivo né sul contenuto essenziale della motivazione.
 Domanda di accertamento
+1La domanda intesa ad accertare l’esistenza, l’inesistenza o l’estensione di diritti od
+Art. 63
+obblighi può essere proposta all’autorità di prima istanza competente nel merito da chi giustifichi un
+
 9
 
 165.100
-1La domanda intesa ad accertare l’esistenza, l’inesistenza o l’estensione di diritti od
-Art. 63
-obblighi può essere proposta all’autorità di prima istanza competente nel merito da chi giustifichi
-un interesse degno di protezione. In particolare, l’istanza può concernere l’accertamento della
-nullità di un atto amministrativo.
+interesse degno di protezione. In particolare, l’istanza può concernere l’accertamento della nullità di
+un atto amministrativo.
 2La decisione di accertamento è impugnabile con i rimedi ordinari di diritto.
 3Nessun pregiudizio può derivare alla parte che abbia agito fondandosi legittimamente su una
 decisione di accertamento.
-
 Decisione per atti materiali
 1Chiunque ha un interesse degno di protezione può esigere che l’autorità competente
 Art. 64
@@ -629,8 +631,8 @@ riconosce tale diritto.
 Decisioni pregiudiziali e incidentali
 1Le decisioni pregiudiziali e incidentali notificate separatamente e concernenti la
 Art. 66
-competenza e le domande di ricusa sono suscettibili di ricorso immediato e non possono più
-essere impugnate ulteriormente.
+competenza e le domande di ricusa sono suscettibili di ricorso immediato e non possono più essere
+impugnate ulteriormente.
 2Le altre decisioni pregiudiziali e incidentali notificate separatamente sono impugnabili a titolo
 indipendente soltanto se:
 a) possono provocare al ricorrente un pregiudizio irreparabile, o
@@ -657,81 +659,79 @@ Art. 69
 a) la violazione del diritto, compreso l’eccesso o l’abuso del potere di apprezzamento;
 b) l’accertamento inesatto o incompleto dei fatti giuridicamente rilevanti;
 c) l’inadeguatezza.
+2La censura di inadeguatezza è ammissibile davanti al Tribunale cantonale amministrativo nei casi
+previsti dalla legge.
 
 10
 
 165.100
-2La censura di inadeguatezza è ammissibile davanti al Tribunale cantonale amministrativo nei casi
-
-previsti dalla legge.
 Contenuto e forma del ricorso
 1Il ricorso, in tante copie quante sono le parti, più una per l’autorità di ricorso, deve
 Art. 70
-contenere le conclusioni, i motivi, l’indicazione dei mezzi di prova richiesti e la firma del ricorrente
-o del suo patrocinatore. Devono essere allegati la decisione impugnata e i documenti indicati
-come mezzi di prova, se sono in possesso del ricorrente.
+contenere le conclusioni, i motivi, l’indicazione dei mezzi di prova richiesti e la firma del ricorrente o
+del suo patrocinatore. Devono essere allegati la decisione impugnata e i documenti indicati come
+mezzi di prova, se sono in possesso del ricorrente.
 2Il ricorso può addurre fatti nuovi e proporre nuovi mezzi di prova. Non sono ammesse nuove
 domande.
 Effetto sospensivo
 Art. 71
 Il ricorso ha effetto sospensivo a meno che la legge o la decisione impugnata non
-dispongano altrimenti. In questo caso, con specifica istanza, il ricorrente può chiedere al
-presidente dell’autorità di ricorso o al giudice delegato la sospensione della decisione.
+dispongano altrimenti. In questo caso, con specifica istanza, il ricorrente può chiedere al presidente
+dell’autorità di ricorso o al giudice delegato la sospensione della decisione.
 Esame preliminare
 Art. 72
-L’autorità di ricorso può, immediatamente o dopo richiamo degli atti, decidere con
-breve motivazione di dichiarare l’istanza o il ricorso irricevibili o di respingerli se si rivelano
-manifestamente infondati.
+L’autorità di ricorso può, immediatamente o dopo richiamo degli atti, decidere con breve
+motivazione di dichiarare l’istanza o il ricorso irricevibili o di respingerli se si rivelano manifestamente
+infondati.
 Risposta
-1Se il ricorso non sembra inammissibile o manifestamente infondato, l’autorità di
+1Se il ricorso non sembra inammissibile o manifestamente infondato, l’autorità di ricorso
 Art. 73
-ricorso lo intima all’autorità che ha pronunciato la decisione impugnata, alle controparti e ad
-eventuali altri interessati ed assegna loro un congruo termine per la risposta, comminando
-contemporaneamente le conseguenze dell’inosservanza. Entro lo stesso termine, l’autorità
-inferiore deve produrre l’incarto completo.
+lo intima all’autorità che ha pronunciato la decisione impugnata, alle controparti e ad eventuali altri
+interessati ed assegna loro un congruo termine per la risposta, comminando contemporaneamente
+le conseguenze dell’inosservanza. Entro lo stesso termine, l’autorità inferiore deve produrre l’incarto
+completo.
 2La risposta dev’essere stesa nella forma e con il contenuto previsti per l’atto di ricorso.
-3Se la risposta non viene presentata nel termine fissato dall’autorità o da questa prorogato, il
-diritto alla risposta si estingue.
+3Se la risposta non viene presentata nel termine fissato dall’autorità o da questa prorogato, il diritto
+alla risposta si estingue.
 Effetto devolutivo del ricorso
-1Con il deposito del ricorso, la trattazione della causa oggetto della decisione
+1Con il deposito del ricorso, la trattazione della causa oggetto della decisione impugnata
 Art. 74
-impugnata passa all’autorità di ricorso.
+passa all’autorità di ricorso.
 2L’istanza inferiore può nondimeno modificare la propria decisione nel senso delle domande del
 ricorrente, di regola fino all’insinuazione della risposta.
-3Essa emana una nuova decisione, che dev’essere comunicata all’autorità di ricorso, e decide
-sulle spese.
+3Essa emana una nuova decisione, che dev’essere comunicata all’autorità di ricorso, e decide sulle
+spese.
 4L’autorità di ricorso esamina il ricorso solo nella misura in cui non sia divenuto privo d’oggetto.
 Replica e duplica
-1L’autorità di ricorso intima la risposta al ricorrente e gli assegna un congruo termine
+1L’autorità di ricorso intima la risposta al ricorrente e gli assegna un congruo termine per
 Art. 75
-per la replica, comminando contemporaneamente le conseguenze dell’inosservanza.
+la replica, comminando contemporaneamente le conseguenze dell’inosservanza.
 2L’autorità di ricorso intima la replica all’autorità che ha pronunciato la decisione, alle controparti e
 agli eventuali altri interessati e assegna loro un congruo termine per la duplica, comminando
 contemporaneamente le conseguenze dell’inosservanza.
 3Se la replica o la duplica non viene presentata nel termine fissato dall’autorità o da questa
 prorogato, il relativo diritto si estingue.
 4L’autorità di ricorso può ordinare eccezionalmente un ulteriore scambio di scritti.
-Congiunzione, disgiunzione e
-sospensione delle cause
+Congiunzione, disgiunzione e sospensione delle cause
 1Quando siano proposti davanti alla stessa autorità più ricorsi il cui fondamento di fatto
 Art. 76
 sia il medesimo, l’autorità può ordinare la congiunzione delle istruttorie, decidere i ricorsi con una
 sola decisione o sospendere una o più procedure in attesa dell’istruzione o della decisione delle
 altre.
-2L’autorità di ricorso può ordinare la disgiunzione delle procedure in ogni momento, quando lo
-reputa necessario e segnatamente quando la loro trattazione congiunta potrebbe complicarne lo
+2L’autorità di ricorso può ordinare la disgiunzione delle procedure in ogni momento, quando lo reputa
+necessario e segnatamente quando la loro trattazione congiunta potrebbe complicarne lo
 svolgimento.
 Discussione finale
+Art. 77
+In caso di assunzione di prove, deve essere data alle parti facoltà di discussione verbale
+o scritta.
+Udienza d’istruzione
 11
 
 165.100
-Art. 77
-In caso di assunzione di prove, deve essere data alle parti facoltà di discussione
-verbale o scritta.
-Udienza d’istruzione
 Art. 78
-In ogni stadio del procedimento, l’autorità di ricorso può convocare le parti ad
-un’udienza d’istruzione e ordinare un dibattimento.
+In ogni stadio del procedimento, l’autorità di ricorso può convocare le parti ad un’udienza
+d’istruzione e ordinare un dibattimento.
 Pubblicazione delle decisioni
 1Le autorità di ricorso procedono alla pubblicazione delle loro decisioni cresciute in
 Art. 79
@@ -745,9 +745,8 @@ Il ricorso al Consiglio di Stato è ammissibile contro:
 a) le decisioni della autorità comunali, patriziali, consortili e parrocchiali, se la legge non prevede
 il ricorso ad altra autorità;
 b) le decisioni dei Dipartimenti, della Cancelleria dello Stato, delle istanze subordinate e di
-commissioni speciali come pure di organismi incaricati di compiti di diritto pubblico, se la
-legge non prevede il ricorso diretto al Tribunale cantonale amministrativo o ad altra autorità di
-ricorso.
+commissioni speciali come pure di organismi incaricati di compiti di diritto pubblico, se la legge
+non prevede il ricorso diretto al Tribunale cantonale amministrativo o ad altra autorità di ricorso.
 Istruzione del ricorso
 1L’istruzione del ricorso e l’assunzione delle prove sono affidate dal Consiglio di Stato
 Art. 81
@@ -762,8 +761,7 @@ Decisione
 1Se il Consiglio di Stato annulla la decisione impugnata, esso decide nel merito o rinvia
 Art. 83
 gli atti all’istanza inferiore per una nuova decisione.
-2Il Consiglio di Stato può modificare la decisione impugnata a vantaggio o a pregiudizio di una
-parte.
+2Il Consiglio di Stato può modificare la decisione impugnata a vantaggio o a pregiudizio di una parte.
 3Se il Consiglio di Stato intende modificare la decisione impugnata a pregiudizio di una parte, deve
 informarla della sua intenzione e darle la possibilità di esprimersi.
 Capitolo terzo
@@ -771,8 +769,8 @@ Del Tribunale cantonale amministrativo quale autorità di ricorso
 Competenza
 Art. 84
 Il ricorso al Tribunale cantonale amministrativo è ammissibile contro:
-a) le decisioni del Consiglio di Stato che non sono dichiarate definitive dalla legge, né
-impugnabili davanti ad un’altra autorità di ricorso;
+a) le decisioni del Consiglio di Stato che non sono dichiarate definitive dalla legge, né impugnabili
+davanti ad un’altra autorità di ricorso;
 b) le decisioni di altre autorità di ricorso che non sono dichiarate definitive dalla legge;
 c) le decisioni di diritto amministrativo degli enti cantonali autonomi, nei casi previsti dalla legge;
 d) le decisioni del Gran Consiglio, nei casi previsti dalla legge;
@@ -784,18 +782,18 @@ Decisione
 1Se il Tribunale cantonale amministrativo annulla la decisione impugnata, esso decide
 Art. 86
 nel merito.
-
-12
-
-165.100
-2Il Tribunale cantonale amministrativo può annullare la decisione impugnata e rinviare la causa
-
-per nuovo giudizio all’istanza inferiore, segnatamente nei casi in cui quest’ultima non è entrata nel
+2Il Tribunale cantonale amministrativo può annullare la decisione impugnata e rinviare la causa per
+nuovo giudizio all’istanza inferiore, segnatamente nei casi in cui quest’ultima non è entrata nel
 merito, ha accertato la fattispecie in modo incompleto o ha violato norme essenziali di procedura.
 3I motivi della sentenza di rinvio devono essere posti a fondamento della nuova decisione.
 4Il Tribunale cantonale amministrativo può modificare la decisione impugnata a vantaggio o a
 pregiudizio di una parte.
+
+12
+
+165.100
 5Se il Tribunale cantonale amministrativo intende modificare la decisione impugnata a pregiudizio
+
 di una parte, deve informarla della sua intenzione e darle la possibilità di esprimersi.
 Esecutività
 Art. 87
@@ -803,22 +801,22 @@ Art. 87
 Le decisioni del Tribunale cantonale amministrativo sono immediatamente esecutive.
 
 Pubblicità
-1Le sedute davanti al Tribunale cantonale amministrativo sono pubbliche, le
+1Le sedute davanti al Tribunale cantonale amministrativo sono pubbliche, le deliberazioni
 Art. 88
-deliberazioni segrete.
+segrete.
 2Se vi è motivo di temere un pericolo per la sicurezza, l’ordine pubblico o i buoni costumi o se
-l’interesse di un partecipante al procedimento lo giustifica, il Tribunale cantonale amministrativo
-può ordinare che si proceda in tutto o in parte a porte chiuse.
+l’interesse di un partecipante al procedimento lo giustifica, il Tribunale cantonale amministrativo può
+ordinare che si proceda in tutto o in parte a porte chiuse.
 Capitolo quarto
 Della giurisdizione del Tribunale cantonale amministrativo nell’ambito del pubblico impiego
 In materia di assunzioni e di nomine
 1Se il Tribunale cantonale amministrativo giudica l’assunzione o la nomina di un
 Art. 89
-dipendente illegittima, esso lo accerta nella propria sentenza.
+dipendente illegittima, esso lo accerta nella propria sentenza; di conseguenza l’assunzione o la
+nomina vengono annullate e gli atti sono rinviati all’autorità di nomina per una nuova decisione.6
 2Il Tribunale cantonale amministrativo non può obbligare l’autorità competente ad assumere o
 nominare un candidato escluso.
-In materia disciplinare o in caso di scioglimento
-del rapporto d’impiego
+In materia disciplinare o in caso di scioglimento del rapporto d’impiego
 a) potere d’esame
 Art. 90
 In caso di provvedimento disciplinare, di disdetta del rapporto d’impiego o di mancata
@@ -831,37 +829,40 @@ disdetta o la mancata conferma ingiustificati, esso lo accerta nella propria sen
 2Secondo la procedura come istanza unica, il Tribunale cantonale amministrativo stabilisce la
 relativa indennità sia che l’autorità competente non intenda più riassumere il funzionario o egli non
 intenda più essere riassunto, sia in caso di riassunzione.
-3Se il Tribunale cantonale amministrativo giudica ingiustificata un’altra misura disciplinare, la
-annulla e può sostituirla con un provvedimento meno grave.
+3Se il Tribunale cantonale amministrativo giudica ingiustificata un’altra misura disciplinare, la annulla
+e può sostituirla con un provvedimento meno grave.
 TITOLO IV
 Del Tribunale cantonale amministrativo quale istanza unica
 Competenza
 Art. 92
 Il Tribunale cantonale amministrativo giudica quale istanza unica:
-a) le contestazioni patrimoniali tra il titolare di una concessione e lo Stato o un altro ente
-pubblico, inerenti agli obblighi e ai diritti derivanti dall’atto di concessione;
+a) le contestazioni patrimoniali tra il titolare di una concessione e lo Stato o un altro ente pubblico,
+inerenti agli obblighi e ai diritti derivanti dall’atto di concessione;
 b) le contestazioni che sorgono da contratti di diritto pubblico in cui lo Stato o un Comune o un
 ente cantonale autonomo o un organismo indipendente incaricato di compiti di diritto pubblico
 è parte;
-c) le contestazioni relative ai rapporti patrimoniali nei casi di aggregazioni e separazioni di
-Comuni o di frazioni;
+c) le contestazioni relative ai rapporti patrimoniali nei casi di aggregazioni e separazioni di Comuni
+o di frazioni;
 d) in tutti gli altri casi previsti dalla legge.
 Petizione
 Art. 93
 La petizione dev’essere presentata al Tribunale cantonale amministrativo in tanti
 esemplari quante sono le parti, più una per il giudice, nella forma prevista dall’articolo 221 CPC.
-13
-
-165.100
-
 Risposta
 Art. 94
 Al convenuto viene assegnato un congruo termine per la risposta, la quale deve essere
 stesa nella forma prevista dall’articolo 222 CPC.
+6
+
+Cpv. modificato dalla L 24.6.2020; in vigore dal 1.1.2021 - BU 2020, 319.
+13
+
+165.100
+
 Replica e duplica
-1La risposta viene notificata all’attore, che può presentare un allegato di replica entro
+1La risposta viene notificata all’attore, che può presentare un allegato di replica entro un
 Art. 95
-un termine di 15 giorni.
+termine di 15 giorni.
 2In questo caso, la replica viene notificata al convenuto, che può presentare un allegato di duplica
 entro un termine di 15 giorni.
 3In casi eccezionali e per giustificati motivi, il Tribunale cantonale amministrativo può prorogare i
@@ -895,8 +896,7 @@ delegato la sospensione della decisione.
 2Alle parti è data facoltà di presentare nuove allegazioni e nuove prove.
 3Il Tribunale di appello può citare le parti per interrogarle sui fatti di causa e assumere prove o
 informazioni supplementari, valendosi se necessario dell’opera di magistrati della giurisdizione
-penale e amministrativa. Alle parti dev’essere garantito il diritto di esprimersi sulle nuove
-risultanze.
+penale e amministrativa. Alle parti dev’essere garantito il diritto di esprimersi sulle nuove risultanze.
 4Per il resto, si applicano le norme della procedura di ricorso davanti al Tribunale cantonale
 amministrativo.
 TITOLO VI
@@ -911,16 +911,16 @@ a) hanno partecipato al procedimento dinanzi all’autorità inferiore o sono st
 possibilità di farlo, e;
 b) sono particolarmente toccate dalla decisione impugnata, e;
 c) hanno un interesse degno di protezione all’annullamento o alla modificazione della stessa.
+2Sono riservate le condizioni previste da altre leggi.
+Termine di ricorso
+Art. 102 1Il ricorso dev’essere presentato per iscritto entro 30 giorni dall’intimazione e, in assenza
+di questa, dalla conoscenza della decisione impugnata.
 14
 
 165.100
-2Sono riservate le condizioni previste da altre leggi.
-
-Termine di ricorso
-Art. 102 1Il ricorso dev’essere presentato per iscritto entro 30 giorni dall’intimazione e, in
-assenza di questa, dalla conoscenza della decisione impugnata.
 2Sono riservati i termini previsti da leggi speciali.
 3Il ricorso per ritardata o denegata giustizia può essere interposto in ogni momento.
+
 Motivi di ricorso
 Art. 103 Il ricorrente può far valere:
 a) la violazione del diritto, compreso l’eccesso o l’abuso del potere di apprezzamento;
@@ -928,9 +928,9 @@ b) l’accertamento inesatto o incompleto dei fatti giuridicamente rilevanti;
 c) l’inadeguatezza.
 Contenuto e forma del ricorso
 Art. 104 1Il ricorso, in tanti esemplari quante sono le parti, più una per il Gran Consiglio, deve
-contenere le conclusioni, i motivi, l’indicazione dei mezzi di prova richiesti e la firma del ricorrente
-o del suo patrocinatore. Devono essere allegati la decisione impugnata e i documenti indicati
-come mezzi di prova, se sono in possesso del ricorrente.
+contenere le conclusioni, i motivi, l’indicazione dei mezzi di prova richiesti e la firma del ricorrente o
+del suo patrocinatore. Devono essere allegati la decisione impugnata e i documenti indicati come
+mezzi di prova, se sono in possesso del ricorrente.
 2Il ricorso può addurre fatti nuovi e proporre nuovi mezzi di prova. Non sono ammesse nuove
 domande.
 Effetto sospensivo
@@ -940,14 +940,14 @@ Risposta
 Art. 106 1Se il ricorso non sembra inammissibile o manifestamente infondato, i servizi del Gran
 Consiglio lo intimano all’autorità che ha pronunciato la decisione impugnata, alle controparti e ad
 eventuali altri interessati ed assegnano loro un congruo termine per la risposta, comminando
-contemporaneamente le conseguenze dell’inosservanza. Entro lo stesso termine, l’autorità
-inferiore deve produrre l’incarto completo.
+contemporaneamente le conseguenze dell’inosservanza. Entro lo stesso termine, l’autorità inferiore
+deve produrre l’incarto completo.
 2La risposta dev’essere stesa nella forma e con il contenuto previsti per l’atto di ricorso.
-3Se la risposta non viene presentata nel termine fissato dall’autorità o da questa prorogato, il
-diritto alla risposta è perento.
+3Se la risposta non viene presentata nel termine fissato dall’autorità o da questa prorogato, il diritto
+alla risposta è perento.
 Effetto devolutivo del ricorso
-Art. 107 1Con il deposito del ricorso, la trattazione della causa oggetto della decisione
-impugnata passa al Gran Consiglio.
+Art. 107 1Con il deposito del ricorso, la trattazione della causa oggetto della decisione impugnata
+passa al Gran Consiglio.
 2L’istanza inferiore può nondimeno modificare la propria decisione nel senso delle domande del
 ricorrente, di regola fino all’insinuazione della risposta.
 3Essa emana una nuova decisione, che dev’essere comunicata al Gran Consiglio, e decide sulle
@@ -960,24 +960,24 @@ il rapporto.
 Replica e duplica
 Art. 109 1La risposta al ricorso viene intimata al ricorrente, che può presentare un allegato di
 replica entro un termine di 15 giorni.
-2In questo caso, la replica viene intimata all’autorità che ha pronunciato la decisione, alle
-controparti e ad eventuali altri interessati, che possono presentare un allegato di duplica entro un
-termine di 15 giorni.
+2In questo caso, la replica viene intimata all’autorità che ha pronunciato la decisione, alle controparti
+e ad eventuali altri interessati, che possono presentare un allegato di duplica entro un termine di 15
+giorni.
 3In casi eccezionali e per giustificati motivi, la Commissione competente può prorogare i termini di
 cui ai capoversi 1 e 2 o fissare un termine superiore a 15 giorni.
-4Il termine per l’inoltro della replica e della duplica è pari al termine di ricorso se, in virtù di una
-legge speciale, questo termine è inferiore a 15 giorni.
+4Il termine per l’inoltro della replica e della duplica è pari al termine di ricorso se, in virtù di una legge
+speciale, questo termine è inferiore a 15 giorni.
 5La Commissione competente può ordinare eccezionalmente un ulteriore scambio di scritti.
-15
-
-165.100
-
 Decisione
 Art. 110 1La decisione del Gran Consiglio è intimata a cura dei servizi del Gran Consiglio ed è
 accompagnata dal rapporto o dai rapporti commissionali. Il dispositivo della decisione è pubblicato
 nel Foglio ufficiale.
-2I servizi del Gran Consiglio, a richiesta delle parti, comunicano in seguito il verbale della seduta
-del Gran Consiglio.
+15
+
+165.100
+2I servizi del Gran Consiglio, a richiesta delle parti, comunicano in seguito il verbale della seduta del
+Gran Consiglio.
+
 Impugnabilità della decisione
 Art. 111 Contro la decisione del Gran Consiglio è dato ricorso al Tribunale cantonale
 amministrativo nei casi previsti dalla legge.
@@ -988,20 +988,19 @@ Art. 112 La modifica del diritto vigente è disciplinata negli allegati I e II.
 Norme transitorie
 Art. 113 1La presente legge si applica alle procedure pendenti al momento della sua entrata in
 vigore.
-2Alle procedure di ricorso si applica soltanto se la decisione impugnata è stata emanata dopo la
-sua entrata in vigore.
+2Alle procedure di ricorso si applica soltanto se la decisione impugnata è stata emanata dopo la sua
+entrata in vigore.
 Disposizione abrogativa
 Art. 114 Riservata la norma dell’articolo 113, la legge di procedura per le cause amministrative
 del 19 aprile 1966 è abrogata.
 Entrata in vigore
-Art. 115 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
-pubblicata nel Bollettino delle leggi e degli atti esecutivi e il Consiglio di Stato ne stabilisce l’entrata
-in vigore.6
+Art. 115 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
+nel Bollettino delle leggi e degli atti esecutivi e il Consiglio di Stato ne stabilisce l’entrata in vigore.7
 2L’entrata in vigore degli articoli 10 capoversi 2 e 3, 11 capoverso 2, 18 e 32 capoverso 4 viene
 differita e sarà fissata successivamente.
 Pubblicata nel BU 2013, 453.
 
-6
+7
 
 16
 
