@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.100"
 title: "Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.100/versions/4917/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.100/versions/5122/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt
 
 (Polizeigesetz, PolG[^1])
 
-Vom 13. November 1996 (Stand 1. Juli 2020)
+Vom 13. November 1996 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -418,7 +418,7 @@ unabhängig davon, ob die gefährdende Person und die gefährdete Person den sel
 
 ###### § 38 Zuführung
 
-<sup>1</sup> Die Kantonspolizei ist berechtigt, Personen, die sich oder andere gefährden, einer für die fürsorgerische Freiheitsentziehung zuständigen Stelle zuzuführen.
+<sup>1</sup> Die Kantonspolizei ist berechtigt, Personen gestützt auf Art. 426 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 einer für die fürsorgerische Unterbringung zuständigen Stelle zuzuführen. \*
 
 <sup>2</sup> Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der elterlichen oder der behördlichen Aufsicht entziehen oder von einem ihnen zugewiesenen Pflegeplatz entweichen, der Inhaberin oder dem Inhaber der elterlichen Sorge[^5] oder der zuständigen Behörde zuzuführen.
 
@@ -852,6 +852,7 @@ KB 16.11.1996
 | 13.02.2019 | 01.07.2020 | § 66a | eingefügt | KB 16.02.2019 |
 | 13.02.2019 | 01.07.2020 | § 66b | eingefügt | KB 16.02.2019 |
 | 13.02.2019 | 01.07.2020 | § 67a | eingefügt | KB 16.02.2019 |
+| 18.09.2019 | 01.01.2021 | § 38 Abs. 1 | geändert | KB 19.10.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -899,6 +900,7 @@ KB 16.11.1996
 | § 37e Abs. 5 | 13.02.2019 | 01.01.2020 | aufgehoben | KB 16.02.2019 |
 | § 37f | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
 | § 37g | 13.02.2019 | 01.01.2020 | eingefügt | KB 16.02.2019 |
+| § 38 Abs. 1 | 18.09.2019 | 01.01.2021 | geändert | KB 19.10.2019 |
 | § 42 Abs. 2 | 13.02.2019 | 01.07.2020 | eingefügt | KB 16.02.2019 |
 | § 42a | 15.10.2008 | 01.04.2009 | eingefügt | - |
 | § 43a Abs. 1 | 11.11.2009 | 01.05.2010 | eingefügt | - |
