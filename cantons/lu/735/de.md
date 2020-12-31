@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "735"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2019-12-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/735/versions/3447/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/735/versions/3665/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11384"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-vom 07.03.1989 (Stand 01.12.2019)
+vom 07.03.1989 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -425,6 +425,63 @@ beschliesst:
 <sup>4</sup> Sie legt für bestimmte Gebiete eine bauliche Mindestnutzung für Neu- und Ersatzbauten fest.
 
 <sup>5</sup> Sie hebt privatrechtliche Baubeschränkungen, die der Siedlungsentwicklung nach innen entgegenstehen, im Verfahren nach Enteignungsgesetz[^11] auf. Der Regierungsrat kann in diesen Fällen das Enteignungsrecht auch Dritten erteilen. Die Höhe der Entschädigung wird im Streitfall von der Schätzungskommission festgesetzt. Die Gemeinde kann den interessierten Grundeigentümern die Kosten der Aufhebung der Baubeschränkungen nach Massgabe des ihnen erwachsenden Vorteils ganz oder teilweise überbinden. \*
+
+###### § 39a \* Erhaltung des Kulturlandes
+
+<sup>1</sup> Für die Landwirtschaft sind genügend grosse Flächen geeigneten Kulturlandes, insbesondere Fruchtfolgeflächen, zu erhalten.
+
+<sup>2</sup> Das Kulturland dient der langfristigen Sicherung der Ernährungsbasis des Landes, der Erhaltung der Landschaft und des Erholungsraums oder dem ökologischen Ausgleich. Es soll entsprechend seinen verschiedenen Funktionen von Überbauungen weitgehend freigehalten werden.
+
+<sup>3</sup> Kulturland darf nur einer Bauzone zugewiesen werden, sofern
+
+- a. die Vorgaben des Bundesrechts und des kantonalen Richtplans eingehalten sind,
+- b. die beanspruchte Fläche auf das Notwendige beschränkt und nach dem Stand der Erkenntnisse optimal genutzt wird,
+- c. möglichst keine Landwirtschaftsflächen zerschnitten werden,
+- d. möglichst kompakte und dichte Siedlungen mit qualitätsvollen und ökologisch wertvollen Freiräumen geschaffen werden und
+- e. eine umfassende Interessenabwägung vorgenommen wird, wobei insbesondere das Interesse an der Erhaltung des Kulturlandes zu berücksichtigen ist.
+
+###### § 39b \* Umgang mit abgetragenem Boden
+
+<sup>1</sup> Abgetragener Boden ist gemäss den Vorgaben des Bundesrechts möglichst vollständig als Boden zu verwerten.
+
+###### § 39c \* Fruchtfolgeflächen
+
+<sup>1</sup> Innert 10 Jahren seit Inkrafttreten dieser Bestimmung sind die Fruchtfolgeflächen vollständig zu kartieren und in den Planungsinstrumenten darzustellen. Wo diese Kartierung noch fehlt oder veraltet ist, ist vor einer Beanspruchung des Bodens im Sinne von Absatz 4 dessen Qualität zu ermitteln.
+
+<sup>2</sup> Fruchtfolgeflächen sind zu erhalten. Der Kanton stellt sicher, dass sein Anteil am Mindestumfang an Fruchtfolgeflächen gemäss den Vorgaben des Bundes dauernd erhalten bleibt.
+
+<sup>3</sup> Fruchtfolgeflächen dürfen nur beansprucht werden, wenn
+
+- a. die Voraussetzungen gemäss § 39a Absatz 3 sinngemäss erfüllt sind,
+- b. die Beanspruchung durch überwiegende öffentliche Interessen gerechtfertigt ist und
+- c. Varianten und Alternativen ohne Beanspruchung von Fruchtfolgeflächen unter Inkaufnahme vertretbarer qualitativer Einbussen bezüglich Orts- und Landschaftsbild oder Wohngebieten geprüft wurden.
+
+<sup>4</sup> Als Beanspruchung von Fruchtfolgeflächen im Sinn dieser Bestimmung gelten deren
+
+- a. Zuweisung in eine Bauzone (Einzonung),
+- b. Überbauung (ausserhalb der Bauzone),
+- c. bodenverändernde, die Fruchtfolgequalität des Bodens vermindernde Nutzung (ausserhalb der Bauzone).
+
+<sup>5</sup> Werden Fruchtfolgeflächen beansprucht, sind diese flächengleich zu kompensieren.
+
+<sup>6</sup> Als Kompensation gilt die Rückzonung von nicht überbautem Land mit der Qualität von Fruchtfolgeflächen in die Landwirtschaftszone oder die Schaffung neuer Fruchtfolgeflächen durch Verbesserung degradierter Böden, namentlich durch die Wiederverwertung des Bodenmaterials aus den beanspruchten Fruchtfolgeflächen.
+
+<sup>7</sup> Der Regierungsrat regelt das Nähere in der Verordnung. Er erlässt insbesondere Vorgaben zum Controlling bei der Verbesserung degradierter Böden.
+
+###### § 39d \* Erhaltung und Aufwertung des Landschaftsraumes
+
+<sup>1</sup> Kanton und Gemeinden sorgen ausserhalb der Bauzonen für die Einschränkung der Zersiedelung und für die Erhaltung und Aufwertung der Landschaft.
+
+<sup>2</sup> Sie treffen zu diesem Zweck insbesondere folgende Massnahmen:
+
+- a. Berücksichtigung der Anliegen des Natur-, des Landschafts- und des Kulturlandschutzes bei Planungen und Projektierungen,
+- b. Festlegung von Schutzzonen zur Erhaltung wertvoller Natur- und Landschaftsräume,
+- c. Sicherstellung einer guten Eingliederung von Bauten und Anlagen in das Landschaftsbild,
+- d. Priorisierung von Umnutzungen und Umbauten bestehender Bauten gegenüber zusätzlichen Neubauten.
+
+<sup>3</sup> Der Kanton erlässt Vorgaben über die Anordnung und Gestaltung der ausserhalb der Bauzonen zulässigen Bauten, Anlagen und Nutzungen, die insbesondere im Baubewilligungsverfahren zu berücksichtigen sind.
+
+<sup>4</sup> Der Regierungsrat erlässt Ausführungsvorschriften. Er bezeichnet insbesondere die Dienststelle, die für die Umsetzung der Vorgaben zur Biodiversität und zur Eingliederung von Bauten und Anlagen in das Landschaftsbild zuständig ist.
 
 ###### § 40 \* …
 
@@ -2217,6 +2274,10 @@ K 1989 376 | G 1989 97
 | § 38a | 17.06.2013 | 01.01.2014 | eingefügt | G 2013 490 |
 | § 39 | 17.06.2013 | 01.01.2014 | geändert | G 2013 490 |
 | § 39 Abs. 5 | 19.06.2017 | 01.01.2018 | eingefügt | G 2017-104 |
+| § 39a | 02.12.2019 | 01.01.2021 | eingefügt | G 2020-095 |
+| § 39b | 02.12.2019 | 01.01.2021 | eingefügt | G 2020-095 |
+| § 39c | 02.12.2019 | 01.01.2021 | eingefügt | G 2020-095 |
+| § 39d | 02.12.2019 | 01.01.2021 | eingefügt | G 2020-095 |
 | § 40 | 17.06.2013 | 01.01.2014 | aufgehoben | G 2013 490 |
 | § 41 | 17.06.2013 | 01.01.2014 | aufgehoben | G 2013 490 |
 | § 42 | 17.06.2013 | 01.01.2014 | aufgehoben | G 2013 490 |
@@ -2909,6 +2970,10 @@ K 1989 376 | G 1989 97
 | 09.09.2019 | 01.12.2019 | § 105 Abs. 3, d. | aufgehoben | G 2019-052 |
 | 09.09.2019 | 01.12.2019 | § 105 Abs. 3<sup>bis</sup> | eingefügt | G 2019-052 |
 | 09.09.2019 | 01.12.2019 | § 105 Abs. 4 | aufgehoben | G 2019-052 |
+| 02.12.2019 | 01.01.2021 | § 39a | eingefügt | G 2020-095 |
+| 02.12.2019 | 01.01.2021 | § 39b | eingefügt | G 2020-095 |
+| 02.12.2019 | 01.01.2021 | § 39c | eingefügt | G 2020-095 |
+| 02.12.2019 | 01.01.2021 | § 39d | eingefügt | G 2020-095 |
 
 [^1]: GR 1986 725
 [^2]: SRL Nr. 150
