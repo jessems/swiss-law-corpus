@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/191004/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192602/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für den Kindergarten und die Primarschule
-Vom 13. Mai 2003 (Stand 1. Januar 2018)
+Vom 13. Mai 2003 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -125,18 +125,19 @@ Diese sind vorgängig dem Lehrerinnen- und Lehrerkonvent zur Stellungnahme zu un
 Zur Hausordnung ist zusätzlich die Stellungnahme der Hauswartin oder des
 Hauswarts einzuholen.
 § 7
-Schul- und Büromaterialverwaltung
+Lehrmittel, Schul- und Büromaterial *
 1
-Die Schul- und Büromaterialverwaltung hat in Bezug auf die Volksschulen
-insbesondere folgende Aufgaben:
-a.
-den Einkauf, die Lagerung und die Abgabe von Lehrmitteln, Schulmaterialien und Büroartikeln;
-b.
-den Einkauf und den Unterhalt von Kopier-, Büro- und anderen Apparaten;
-c.
-die Führung des Sekretariats der Lehrmittelkommissionen;
-d.
-die Leitung der Budgetkommission der Sekundarschule.
+Obligatorische Lehrmittel müssen die Kindergärten und die Primarschulen
+beim Stab Rechnungswesen, Einkauf und Logistik der Bildungs-, Kultur- und
+Sportdirektion beziehen. *
+a. * …
+b. * …
+c. * …
+d. * …
+2
+Bei Bedarf können sie beim Stab Rechnungswesen, Einkauf und Logistik
+auch die übrigen Lehrmittel, Schulmaterial, Büromaterial sowie Drucksachen
+beziehen. *
 
 2 Eintritt in den Kindergarten
 § 8*
@@ -145,21 +146,14 @@ Stichtage
 Kinder, welche bis und mit Stichtag das 4. Altersjahr vollendet haben, treten
 auf Beginn des nächsten Schuljahres in den Kindergarten ein.
 2
-Als Stichtag gilt:
-a.
-für das Schuljahr 2012/2013 der 15. Mai 2012;
-b.
-für das Schuljahr 2013/2014 der 31. Mai 2013;
-c.
-für das Schuljahr 2014/2015 der 15. Juni 2014;
-d.
-für das Schuljahr 2015/2016 der 30. Juni 2015;
-e.
-für das Schuljahr 2016/2017 der 15. Juli 2016;
-f.
-für das Schuljahr 2017/2018 der 31. Juli 2017;
-g.
-für die nachfolgenden Schuljahre der 31. Juli des Jahres, in dem das jeweilige Schuljahr beginnt.
+Als Stichtag gilt der 31. Juli des Jahres, in dem das jeweilige Schuljahr beginnt. *
+a. * …
+b. * …
+c. * …
+d. * …
+e. * …
+f. * …
+g. * …
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -173,12 +167,12 @@ GS 34.0947
 Ausserordentlicher Eintritt in den Kindergarten
 1
 Auf Antrag der Erziehungsberechtigten kann die Schulleitung Kinder, die bis
-zu 15 Tagen vor oder nach dem Stichtag geboren sind, 1 Jahr früher einschulen bzw. die Einschulung um 1 Jahr zurückstellen. Voraussetzung für die frühere Einschulung ist, dass deshalb keine zusätzliche Klasse gebildet werden
-muss.
+zu 15 Tage nach dem Stichtag geboren sind, 1 Jahr früher einschulen. Voraussetzung dafür ist, dass deshalb keine zusätzliche Klasse gebildet werden
+muss. *
 2
-Gestützt auf eine fachliche Beurteilung durch den Schulpsychologischen
-Dienst oder den Kinder- und Jugendpsychiatrischen Dienst können die Erziehungsberechtigten der Schulleitung beantragen, den Schuleintritt ihres Kindes
-um 1 Jahr aufzuschieben.
+Die Erziehungsberechtigten entscheiden nach Rücksprache mit der Schulleitung, ob sie ihr Kind 1 Jahr später einschulen lassen wollen. *
+3
+Der Antrag auf Rückstellung muss zusammen mit der Anmeldung für die Einschulung eingereicht werden. *
 § 9
 Aufnahmeverfahren
 1
@@ -204,14 +198,12 @@ Gesetzes über die familienergänzende Kinderbetreuung vom
 *
 b.
 das Kind während mindestens der Hälfte einer Arbeitswoche in der Tagesaufenthaltsgemeinde von einer verantwortlichen Person oder Einrichtung betreut wird,
-*
-c.
-die externe Tagesbetreuung der Vereinbarkeit von Familie und Beruf
+c. * die externe Tagesbetreuung der Vereinbarkeit von Familie und Beruf
 dient und
-*
-d.
-die Aufnahme des Kindes nicht die Bildung einer zusätzlichen Klasse erfordert.
-
+d. * die Aufnahme des Kindes nicht die Bildung einer zusätzlichen Klasse erfordert.
+3
+Der Gemeinderat der Wohnortgemeinde informiert umgehend die Schulleitung der Tagesaufenthaltsgemeinde, sofern in der Wohnortgemeinde oder am
+Schulort kein Angebot gemäss Abs. 2 Bst. a zur Verfügung steht. *
 1) SGS 852
 
 * Änderungstabellen am Schluss des Erlasses
@@ -221,11 +213,8 @@ GS 34.0947
 641.11
 
 5
-3
-
-Der Gemeinderat der Wohnortgemeinde informiert umgehend die Schulleitung der Tagesaufenthaltsgemeinde, sofern in der Wohnortgemeinde oder am
-Schulort kein Angebot gemäss Abs. 2 Bst. a zur Verfügung steht. *
 4
+
 Der Gemeinderat klärt gegebenfalls die Bedingungen gemäss Abs. 2 Bst. b–d
 ab. *
 5
@@ -269,14 +258,6 @@ Gemeinden verteilt.
 
 …
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-6
-
-641.11
-
 § 12
 Übertrittsverfahren
 1
@@ -285,7 +266,16 @@ Primarschule bei deren Schulleitung.
 2
 Die Schulleitung der Primarschule teilt die Kinder in Klassen ein und gibt den
 Erziehungsberechtigten davon schriftlich Kenntnis.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+6
+
+641.11
+
 3
+
 Erziehungsberechtigte, deren Kinder eine Privatschule besuchen, richten eine
 entsprechende Mitteilung an die Schulleitung.
 § 13 *
@@ -320,6 +310,11 @@ Der Gemeinderat bewilligt das Gesuch, die Primarschule in der Tagesaufenthaltsge
 a. * in der Wohngemeinde oder am Schulort kein Angebot gemäss § 2 des
 Gesetzes über die familienergänzende Kinderbetreuung vom
 21. Mai 20151) zur Verfügung steht,
+*
+b.
+das Kind während mindestens der Hälfte einer Arbeitswoche in der Tagesaufenthaltsgemeinde von einer verantwortlichen Person oder Einrichtung betreut wird,
+c. * die externe Tagesbetreuung der Vereinbarkeit von Familie und Beruf
+dient und
 1) SGS 852
 
 * Änderungstabellen am Schluss des Erlasses
@@ -330,15 +325,8 @@ GS 34.0947
 
 641.11
 
-b. *
+d. *
 
-das Kind während mindestens der Hälfte einer Arbeitswoche in der Tagesaufenthaltsgemeinde von einer verantwortlichen Person oder Einrichtung betreut wird,
-*
-c.
-die externe Tagesbetreuung der Vereinbarkeit von Familie und Beruf
-dient und
-*
-d.
 die Aufnahme des Kindes nicht die Bildung einer zusätzlichen Klasse erfordert.
 3
 Der Gemeinderat der Wohnortgemeinde informiert umgehend die Schulleitung der Tagesaufenthaltsgemeinde, sofern in der Wohnortgemeinde oder am
@@ -2986,6 +2974,186 @@ eingefügt
 
 GS 2017.088
 
+22.09.2020
+
+01.01.2021
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2020.074
+
+22.09.2020
+
+01.01.2021
+
+§ 8 Abs. 2, lit. a.
+
+aufgehoben
+
+GS 2020.074
+
+22.09.2020
+
+01.01.2021
+
+§ 8 Abs. 2, lit. b.
+
+aufgehoben
+
+GS 2020.074
+
+22.09.2020
+
+01.01.2021
+
+§ 8 Abs. 2, lit. c.
+
+aufgehoben
+
+GS 2020.074
+
+22.09.2020
+
+01.01.2021
+
+§ 8 Abs. 2, lit. d.
+
+aufgehoben
+
+GS 2020.074
+
+22.09.2020
+
+01.01.2021
+
+§ 8 Abs. 2, lit. e.
+
+aufgehoben
+
+GS 2020.074
+
+22.09.2020
+
+01.01.2021
+
+§ 8 Abs. 2, lit. f.
+
+aufgehoben
+
+GS 2020.074
+
+22.09.2020
+
+01.01.2021
+
+§ 8 Abs. 2, lit. g.
+
+aufgehoben
+
+GS 2020.074
+
+22.09.2020
+
+01.01.2021
+
+§ 8a Abs. 1
+
+geändert
+
+GS 2020.074
+
+22.09.2020
+
+01.01.2021
+
+§ 8a Abs. 2
+
+geändert
+
+GS 2020.074
+
+22.09.2020
+
+01.01.2021
+
+§ 8a Abs. 3
+
+eingefügt
+
+GS 2020.074
+
+17.11.2020
+
+01.01.2021
+
+§7
+
+Titel geändert
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 7 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 7 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 7 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 7 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2020.092
+
+17.11.2020
+
+01.01.2021
+
+§ 7 Abs. 2
+
+eingefügt
+
+GS 2020.092
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
@@ -3115,6 +3283,76 @@ eingefügt
 
 GS 38.0192
 
+§7
+
+17.11.2020
+
+01.01.2021
+
+Titel geändert
+
+GS 2020.092
+
+§ 7 Abs. 1
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.092
+
+§ 7 Abs. 1, lit. a.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.092
+
+§ 7 Abs. 1, lit. b.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.092
+
+§ 7 Abs. 1, lit. c.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.092
+
+§ 7 Abs. 1, lit. d.
+
+17.11.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.092
+
+§ 7 Abs. 2
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.092
+
 §8
 
 16.08.2011
@@ -3125,6 +3363,86 @@ totalrevidiert
 
 GS 37.630
 
+§ 8 Abs. 2
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.074
+
+§ 8 Abs. 2, lit. a.
+
+22.09.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.074
+
+§ 8 Abs. 2, lit. b.
+
+22.09.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.074
+
+§ 8 Abs. 2, lit. c.
+
+22.09.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.074
+
+§ 8 Abs. 2, lit. d.
+
+22.09.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.074
+
+§ 8 Abs. 2, lit. e.
+
+22.09.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.074
+
+§ 8 Abs. 2, lit. f.
+
+22.09.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.074
+
+§ 8 Abs. 2, lit. g.
+
+22.09.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.074
+
 § 8a
 
 16.08.2011
@@ -3134,6 +3452,36 @@ GS 37.630
 eingefügt
 
 GS 37.630
+
+§ 8a Abs. 1
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.074
+
+§ 8a Abs. 2
+
+22.09.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.074
+
+§ 8a Abs. 3
+
+22.09.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.074
 
 § 9 Abs. 1
 
@@ -3204,6 +3552,23 @@ GS 36.846
 geändert
 
 GS 2017.088
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+32
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 10 Abs. 2, lit. a.
 
@@ -3384,23 +3749,6 @@ GS 35.857
 geändert
 
 GS 2017.088
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-32
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 16 Abs. 2
 
@@ -3632,6 +3980,23 @@ geändert
 
 GS 38.0192
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+33
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 25 Abs. 1
 
 10.01.2006
@@ -3811,23 +4176,6 @@ GS 38.0192
 geändert
 
 GS 35.857
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-33
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 26 Abs. 1, lit. 2.
 
@@ -4059,6 +4407,23 @@ totalrevidiert
 
 GS 37.630
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+34
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 31
 
 18.06.2013
@@ -4238,23 +4603,6 @@ GS 37.661
 geändert
 
 GS 37.661
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-34
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 39
 
@@ -4487,5 +4835,13 @@ eingefügt
 GS 37.661
 
 * Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+35
+
+* Änderungstabellen am Schluss des Erlasses
+
+641.11
 
 GS 34.0947
