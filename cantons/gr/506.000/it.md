@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.000"
 title: "Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/191369/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/237587/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8466"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Legge sulla promozione della cura degli ammalati e
 dell'assistenza alle persone anziane e bisognose di cure
 (Legge sulla cura degli ammalati, LCA)
-del 30 agosto 2017 (stato 1 gennaio 2018)
+del 30 agosto 2017 (stato 1 gennaio 2021)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 87 della Costituzione cantonale2),
@@ -40,7 +40,8 @@ le case per anziani e di cura e le unità di cura che figurano in un elenco dell
 case di cura;
 c)
 i servizi di cura e assistenza a domicilio con un'autorizzazione d'esercizio;
-
+d)
+gli infermieri diplomati ammessi all'attività a carico dell'assicurazione obbligatoria delle cure medico-sanitarie;
 1)
 2)
 3)
@@ -54,9 +55,6 @@ Pagina 5
 1
 
 506.000
-d)
-
-gli infermieri diplomati ammessi all'attività a carico dell'assicurazione obbligatoria delle cure medico-sanitarie;
 e)
 le organizzazioni di salvataggio riconosciute.
 2
@@ -83,16 +81,17 @@ Gestione e presentazione dei conti
 1
 Il Governo può emanare disposizioni sulla gestione, la presentazione dei conti, la
 tariffazione, i piani organici e di classificazione nonché le condizioni d'impiego del
-personale dei fornitori di prestazioni aventi diritto a sussidi. Esso può in ogni mo mento verificare i libri, far esaminare i documenti giustificativi dall'Ufficio competente, controllare la gestione e procedere a confronti tra i singoli fornitori di prestazioni in base a questi rilievi.
+personale dei fornitori di prestazioni aventi diritto a sussidi. Esso può in ogni mo mento verificare i libri, far esaminare i documenti giustificativi dall'Ufficio compe tente, controllare la gestione e procedere a confronti tra i singoli fornitori di prestazioni in base a questi rilievi.
 2
 Esso emana direttive sull'ammontare massimo delle riserve delle case per anziani e
 di cura e dei servizi di cura e assistenza a domicilio aventi diritto a sussidi.
 Art. 5
 Dati da presentare
 1
-I fornitori di prestazioni sussidiati dal Cantone sono tenuti a presentare gratuita mente all'Ufficio competente i dati relativi ai costi e alle prestazioni, riferiti all'esercizio e ai pazienti, necessari per determinare i sussidi d'esercizio. Il Governo defini sce i dati da presentare. L'Ufficio stabilisce il termine entro il quale i dati devono essere presentati.
+I fornitori di prestazioni sussidiati dal Cantone sono tenuti a presentare gratuitamente all'Ufficio competente i dati relativi ai costi e alle prestazioni, riferiti all'esercizio e ai pazienti, necessari per determinare i sussidi d'esercizio. Il Governo defini sce i dati da presentare. L'Ufficio stabilisce il termine entro il quale i dati devono essere presentati.
 2
 Il Cantone può pubblicare i dati dei fornitori di prestazioni. I dati riferiti all'esercizio possono essere pubblicati in forma non anonima.
+
 1)
 
 2
@@ -103,72 +102,90 @@ RS 210
 Art. 6
 Ospedali pubblici
 1
-Sono considerati ospedali pubblici di medicina somatica acuta ai sensi della presente legge l'Ospedale cantonale dei Grigioni a Coira, l'ospedale dell'Engadina Alta
-a Samedan, l'ospedale di Davos a Davos, l'ospedale regionale della Surselva a Ilanz,
-l'ospedale di Thusis a Thusis, l'ospedale dell'Engadina Bassa a Scuol, l'ospedale di
-Schiers a Schiers, l'ospedale di Surses a Savognin, l'ospedale San Sisto a Poschiavo,
-il Centro Sanitario Bregaglia a Promontogno, l'ospedale di Val Müstair a Sta. Maria.
+Sono considerati ospedali pubblici di medicina somatica acuta ai sensi della presente legge l'Ospedale cantonale dei Grigioni a Coira, l'ospedale Oberengadin a Samedan, l'ospedale di Davos a Davos, l'ospedale regionale della Surselva a Ilanz,
+l'ospedale di Thusis a Thusis, l'ospedale del Center da sandà Engiadina Bassa a
+Scuol, l'ospedale di Schiers della Flury-Stiftung a Schiers, l'ospedale del Center da
+Sanadad Savognin a Savognin, l'ospedale San Sisto del Centro Sanitario Valposchiavo a Poschiavo, il Centro Sanitario Bregaglia a Promontogno, l'ospedale del Center
+da sandà Val Müstair a Sta. Maria. *
 2
-Sono considerati ospedali psichiatrici pubblici ai sensi della presente legge le cliniche Waldhaus e Beverin dei Servizi psichiatrici dei Grigioni e il reparto per bambini
-e adolescenti di Psichiatria infantile e giovanile dei Grigioni.
+Sono considerati ospedali psichiatrici pubblici ai sensi della presente legge le cliniche Waldhaus e Beverin e il reparto di psichiatria infantile e dell'adolescenza Fürstenwald dei Servizi psichiatrici dei Grigioni. *
 Art. 7
-Regioni ospedaliere
+
+Regioni di assistenza sanitaria
+1. Suddivisione *
 1
-Il territorio cantonale viene suddiviso nelle seguenti regioni ospedaliere:
-a)
-regione ospedaliera Churer Rheintal con i Comuni di Arosa, Bonaduz, Churwalden, Coira, Domat/Ems, Felsberg, Fläsch, Flims, Haldenstein, Jenins, Landquart, Lantsch/Lenz, Maienfeld, Maladers, Malans, Rhäzüns, Tamins, Trimmis, Trin, Tschiertschen-Praden, Untervaz, Vaz/Obervaz, Zizers;
-b)
-regione ospedaliera Oberengadin con i Comuni di Bever, Celerina/Schlarigna,
-La Punt Chamues-ch, Madulain, Pontresina, Samedan, S-chanf, Sils i.E./Segl,
-Silvaplana, St. Moritz, Zuoz;
-c)
-regione ospedaliera Engiadina bassa con i Comuni di Samnaun, Scuol, Valsot,
-Zernez;
-d)
-regione ospedaliera Davos con i Comuni di Davos, Schmitten;
-e)
-regione ospedaliera Surselva con i Comuni di Andiast, Breil/Brigels,
-Disentis/Mustér, Falera, Ilanz/Glion, Laax, Lumnezia, Medel (Lucmagn),
-Obersaxen Mundaun, Safiental, Sagogn, Schluein, Sumvitg, Trun, Tujetsch,
-Vals, Waltensburg/Vuorz;
-f)
-regione ospedaliera Heinzenberg/Domleschg/Hinterrhein/Albula con i Comuni di Albula/Alvra, Andeer, Avers, Bergün/Bravuogn, Casti-Wergenstein, Cazis, Domleschg, Donat, Ferrera, Filisur, Flerden, Fürstenau, Hinterrhein,
-Lohn, Masein, Mathon, Mutten, Nufenen, Rongellen, Rothenbrunnen, Scharans, Sils i.D., Splügen, Sufers, Thusis, Tschappina, Urmein, Zillis-Reischen;
-g)
-regione ospedaliera Oberhalbstein con il Comune di Surses;
-h)
-regione ospedaliera Prättigau con i Comuni di Conters i.P., Fideris, Furna,
-Grüsch, Jenaz, Klosters-Serneus, Küblis, Luzein, Schiers, Seewis i.P.;
-i)
-regione ospedaliera Val Müstair con il Comune di Val Müstair;
-j)
-regione ospedaliera Poschiavo con i Comuni di Brusio, Poschiavo;
-k)
-regione ospedaliera Bregaglia con il Comune di Bregaglia;
-l)
-regione ospedaliera Mesolcina-Calanca con i Comuni di Buseno, Calanca,
-Cama, Castaneda, Grono, Lostallo, Mesocco, Rossa, Roveredo, San Vittore,
-Soazza, Sta. Maria i.C.
+I comuni vengono attribuiti alle seguenti regioni di assistenza sanitaria: *
+a) * regione di assistenza sanitaria Churer Rheintal con i Comuni di Bonaduz, Domat/Ems, Felsberg, Flims, Rhäzüns, Tamins e Trin nella sottoregione Imboden, i Comuni di Fläsch, Jenins, Landquart, Maienfeld, Malans, Trimmis, Untervaz e Zizers nella sottoregione Landquart nonché i Comuni di Arosa, Churwalden, Coira, Haldenstein e Tschiertschen-Praden nella sottoregione Plessur;
+b) * regione di assistenza sanitaria Oberengadin con i Comuni di Bever, Celerina/
+Schlarigna, La Punt Chamues-ch, Madulain, Pontresina, Samedan, S-chanf,
+Sils i.E./Segl, Silvaplana, St. Moritz, Zuoz;
+c) * regione di assistenza sanitaria Engiadina Bassa con i Comuni di Samnaun,
+Scuol, Valsot, Zernez;
+d) * regione di assistenza sanitaria Davos con il Comune di Davos;
+e) * regione di assistenza sanitaria Surselva con i Comuni di Breil/Brigels, Disentis/Mustér, Falera, Ilanz/Glion, Laax, Lumnezia, Medel (Lucmagn), Obersaxen Mundaun, Safiental, Sagogn, Schluein, Sumvitg, Trun, Tujetsch, Vals;
+f) * regione di assistenza sanitaria Albula/Viamala con i Comuni di Albula/Alvra,
+Andeer, Avers, Bergün Filisur, Casti-Wergenstein, Cazis, Domleschg, Donat,
+Ferrera, Flerden, Fürstenau, Lantsch/Lenz, Lohn, Masein, Mathon, Rheinwald, Rongellen, Rothenbrunnen, Schmitten, Scharans, Sils i.D., Sufers, Thusis, Tschappina, Vaz/Obervaz, Urmein, Zillis-Reischen;
+g) * regione di assistenza sanitaria Surses con il Comune di Surses;
+h) * regione di assistenza sanitaria Prättigau con i Comuni di Conters i.P., Fideris,
+Furna, Grüsch, Jenaz, Klosters, Küblis, Luzein, Schiers, Seewis i.P.;
+i) * regione di assistenza sanitaria Val Müstair con il Comune di Val Müstair;
+j) * regione di assistenza sanitaria Valposchiavo con i Comuni di Brusio, Poschiavo;
+k) * regione di assistenza sanitaria Bregaglia con il Comune di Bregaglia;
 
 3
 
 506.000
-Art. 8
-Regioni di pianificazione
-1
-Sentiti i comuni, il Governo può definire regioni di pianificazione per le offerte per
-la cura e l'assistenza stazionarie a pazienti lungodegenti e persone anziane nonché
-per i servizi di cura e assistenza a domicilio e può attribuire i comuni alle regioni di
-pianificazione.
-Art. 9
-Organizzazione delle regioni ospedaliere e di pianificazione
-1
-I comuni delle singole regioni ospedaliere e delle regioni di pianificazione per la
-cura e l'assistenza stazionarie a pazienti lungodegenti e persone anziane, nonché per
-la cura e l'assistenza a domicilio devono organizzarsi in modo opportuno.
+l) *
+
+regione di assistenza sanitaria Mesolcina-Calanca con i Comuni di Buseno,
+Calanca, Cama, Castaneda, Grono, Lostallo, Mesocco, Rossa, Roveredo, San
+Vittore, Soazza, Sta. Maria i.C.
 2
-Gli enti responsabili dei fornitori di prestazioni devono concedere un adeguato diritto di partecipazione ai comuni della loro regione ospedaliera, rispettivamente alla
-loro regione di pianificazione per la cura e l'assistenza stazionarie a pazienti lungodegenti e persone anziane, nonché per i servizi di cura e assistenza a domicilio.
+Le regioni di assistenza sanitaria possono aggregarsi per l'inizio di un anno civile. *
+Art. 8 *
+
+…
+
+Art. 9
+2. Organizzazione delle regioni di assistenza sanitaria *
+1
+I comuni delle singole regioni di assistenza sanitaria devono organizzarsi in modo
+opportuno. *
+2
+Gli enti responsabili dei fornitori di prestazioni devono concedere ai comuni della
+loro regione di assistenza sanitaria un adeguato diritto di pronunciarsi. A questo scopo la regione di assistenza sanitaria stipula un accordo di prestazioni con gli enti re sponsabili dei fornitori di prestazioni. *
+Art. 9a *
+3. Sussidi
+1
+La politica sanitaria del Cantone si pone quale obiettivo che tutti i fornitori di prestazioni di cui all'articolo 2 capoverso 1 lettere a – c della presente legge di una regione di assistenza sanitaria rispettivamente che tutti i fornitori di prestazioni di cui
+all'articolo 2 capoverso 1 lettere b e c della presente legge delle sottoregioni Imboden, Landquart e Plessur affidino la direzione strategica e operativa a un'organizzazione designata a tale scopo e la sviluppino ulteriormente.
+2
+A tale scopo il Cantone può versare un sussidio pari al massimo al 50 per cento dei
+costi computabili:
+a)
+a favore di progetti per l'affidamento della direzione strategica e operativa di
+tutti i fornitori di prestazioni di cui all'articolo 2 capoverso 1 lettere a – c della
+presente legge di una regione di assistenza sanitaria rispettivamente di tutti i
+fornitori di prestazioni di cui all'articolo 2 capoverso 1 lettere b e c della presente legge delle sottoregioni Imboden, Landquart e Plessur a un'organizzazione designata a tale scopo;
+b)
+a favore di progetti per l'aggregazione di fornitori di prestazioni di cui all'articolo 2 capoverso 1 lettere a – c della presente legge di una regione di assistenza sanitaria rispettivamente di fornitori di prestazioni di cui all'articolo 2 capoverso 1 lettere b e c della presente legge delle sottoregioni Imboden, Landquart e Plessur, se l'aggregazione contribuisce a ottimizzare l'assistenza sanitaria nella regione di assistenza sanitaria;
+c)
+a favore di progetti di messa in rete e di coordinamento dei fornitori di prestazioni di cui all'articolo 2 capoverso 1 lettere a – c della presente legge di una
+regione di assistenza sanitaria rispettivamente dei fornitori di prestazioni di
+cui all'articolo 2 capoverso 1 lettere b e c della presente legge delle sottoregioni Imboden, Landquart e Plessur;
+
+4
+
+506.000
+d)
+
+a favore di progetti per l'ulteriore sviluppo, la messa in rete o l'aggregazione
+delle organizzazioni designate per l'assunzione della direzione strategica e
+operativa all'interno di una regione di assistenza sanitaria conformemente al
+capoverso 1.
+3
+Il Governo stabilisce le condizioni per il sussidio e i costi computabili.
 
 2. Pianificazione ospedaliera ed elenco degli ospedali
 Art. 10
@@ -204,11 +221,7 @@ garantire l'assistenza stazionaria alla popolazione del Cantone e alle persone
 che soggiornano nel Cantone;
 b)
 i mandati di prestazioni conferiti ai singoli istituti sulla base di gruppi di prestazioni mediche, nonché eventuali oneri e condizioni correlati.
-4
-
-506.000
 3
-
 Nel conferimento di mandati di prestazioni per l'assistenza di base si deve tenere
 conto del tempo che la popolazione da assistere necessita per raggiungere l'ospedale.
 4
@@ -217,10 +230,14 @@ essere conferiti mandati di prestazioni che superano il bisogno.
 5
 Agli ospedali non è permesso fornire o lasciare che vengano fornite prestazioni
 mediche che rientrano nel mandato di prestazioni al di fuori dei loro spazi.
+
+5
+
+506.000
 Art. 12
 2. Requisiti per il conferimento di mandati di prestazioni
 1
-I mandati di prestazioni possono essere conferiti a ospedali che soddisfano i se guenti requisiti o che ne garantiscono la soddisfazione a partire dal momento in cui
+I mandati di prestazioni possono essere conferiti a ospedali che soddisfano i seguenti requisiti o che ne garantiscono la soddisfazione a partire dal momento in cui
 il mandato di prestazioni sarà efficace:
 a)
 disponibilità a fornire lo spettro di prestazioni definito dal Governo per garantire l'assistenza del Cantone o di una regione fino alla scadenza del termine di
@@ -258,10 +275,6 @@ Eccezionalmente, per coprire il bisogno possono essere inseriti nell'elenco degl
 ospedali anche ospedali che non soddisfano tutti i requisiti di cui al capoverso 1. Se
 da ciò risultano vantaggi finanziari per l'ospedale, quale compensazione l'ospedale
 deve versare dei tributi per un importo definito dal Governo.
-
-5
-
-506.000
 Art. 13
 3. Obbligo di fornire prestazioni
 1
@@ -274,6 +287,9 @@ Art. 14
 4. Disdetta del mandato di prestazioni
 1
 Il Governo e gli ospedali possono disdire per la fine di un anno il mandato di pre stazioni, nel rispetto di un termine di disdetta di dodici mesi.
+6
+
+506.000
 Art. 15
 5. Sanzioni
 1
@@ -298,17 +314,13 @@ Sussidi agli investimenti
 1
 Il Gran Consiglio può fissare un sussidio agli investimenti supplementare a favore
 di un singolo ospedale per investimenti di interesse sovraregionale.
-
-6
-
-506.000
 Art. 17
 Accordi di prestazioni
 1
 In accordi di prestazioni con gli ospedali pubblici il Governo stabilisce:
 a)
 le prestazioni stazionarie obbligatorie aventi diritto a sussidi conformemente
-alla legge federale sull'assicurazione per l'invalidità 1);
+alla legge federale sull'assicurazione per l'invalidità1);
 b)
 il mandato nei settori della formazione universitaria e della ricerca;
 c)
@@ -327,6 +339,14 @@ e le case per partorienti o fissate dall'autorità.
 2
 La quota dell'ente pubblico stabilita vale anche per le cliniche diurne degli ospedali
 psichiatrici pubblici.
+
+1)
+
+RS 831.20
+
+7
+
+506.000
 Art. 19
 Sussidi d'esercizio dell'ente pubblico
 1
@@ -352,14 +372,6 @@ g)
 dei sussidi a ospedali privati ed extracantonali per garantire l'assistenza sanitaria.
 2
 I sussidi a prestazioni stazionarie vengono versati unicamente se il trattamento stazionario è indicato per motivi medici o sociali.
-
-1)
-
-RS 831.20
-
-7
-
-506.000
 Art. 20
 Ripartizione dei sussidi tra Cantone e comuni
 1
@@ -371,26 +383,33 @@ b)
 Comuni: 10 per cento
 2
 Sono tenuti a versare i sussidi conformemente all'articolo 19 capoverso 1 lettere a e
-b i comuni della regione ospedaliera in cui la persona trattata ha il proprio domicilio
-civile. Nel caso di lavoratori stranieri e di loro familiari assicurati secondo la LA Mal1) e privi di domicilio civile in Svizzera, sono chiamati a contribuire i comuni
-della regione ospedaliera in cui si trova il comune di dimora del lavoratore.
+b i comuni della regione di assistenza sanitaria in cui la persona trattata ha il proprio
+domicilio civile. Nel caso di lavoratori stranieri e di loro familiari assicurati secondo
+la LAMal1) e privi di domicilio civile in Svizzera, sono chiamati a contribuire i comuni della regione di assistenza sanitaria in cui si trova il comune di dimora del lavoratore. *
 3
 Sono tenuti a versare i sussidi conformemente all'articolo 19 capoverso 1 lettere c
-ed e i comuni della rispettiva regione ospedaliera.
+ed e i comuni della rispettiva regione di assistenza sanitaria. *
 4
 Sono a carico del Cantone in misura del 100 per cento i sussidi conformemente
 all'articolo 19 capoverso 1 lettere d, f e g nonché i sussidi conformemente all'articolo 19 capoverso 1 lettera a per persone del settore dell'asilo, se queste soggiornano in
 un alloggio collettivo e non esercitano un'attività lucrativa.
+
+1)
+
+8
+
+RS 832.10
+
+506.000
 Art. 21
 Gran Consiglio
 1
 Il Gran Consiglio fissa annualmente e definitivamente nel preventivo:
-a)
-il credito globale per la quota del Cantone ai sussidi del Cantone e dei comuni
+a) * il credito globale per la quota del Cantone ai sussidi del Cantone e dei comuni
 a favore del servizio pre-ospedaliero di soccorso e trasporto sanitario degli
-ospedali pubblici e della regione ospedaliera Mesolcina-Calanca;
+ospedali pubblici e della regione di assistenza sanitaria Mesolcina-Calanca;
 b)
-il credito globale per i sussidi del Cantone a favore degli ospedali per la for mazione universitaria e la ricerca;
+il credito globale per i sussidi del Cantone a favore degli ospedali per la formazione universitaria e la ricerca;
 c)
 il credito globale per la quota del Cantone ai sussidi del Cantone e dei comuni
 a favore degli ospedali pubblici per prestazioni economicamente di interesse
@@ -401,16 +420,9 @@ Art. 22
 Servizio pre-ospedaliero di soccorso e trasporto sanitario
 1
 Il Governo ripartisce il credito globale per la quota del Cantone ai sussidi del Cantone e dei comuni per il servizio pre-ospedaliero di soccorso e trasporto sanitario tra
-gli ospedali e la regione ospedaliera Mesolcina-Calanca in considerazione del concetto di salvataggio, del grado di copertura dei costi in caso di gestione economica e
-in caso di configurazione e organizzazione adeguate del servizio di salvataggio.
-
-1)
-
-8
-
-RS 832.10
-
-506.000
+gli ospedali e la regione di assistenza sanitaria Mesolcina-Calanca in considerazione
+del concetto di salvataggio nonché del grado di copertura dei costi in caso di gestione economica e in caso di configurazione e organizzazione adeguate del servizio di
+salvataggio. *
 Art. 23
 Formazione universitaria e ricerca
 1
@@ -438,19 +450,24 @@ c)
 prevenzione;
 d)
 servizio sociale;
+9
+
+506.000
 e)
-assistenza spirituale ospedaliera;
 f)
-prevenzione di epidemie;
 g)
-medicina legale;
 h)
-gestione di un ospedale protetto;
 i)
-previdenza medica per situazioni d'emergenza e catastrofi;
 j)
+
+assistenza spirituale ospedaliera;
+prevenzione di epidemie;
+medicina legale;
+gestione di un ospedale protetto;
+previdenza medica per situazioni d'emergenza e catastrofi;
 prestazioni obbligatorie conformemente all'articolo 13 capoverso 2, se i costi
 d'esercizio e d'investimento non sono coperti dalle tariffe.
+
 Art. 25
 Riduzione dei sussidi
 1
@@ -470,13 +487,9 @@ stabilite dal Governo;
 e)
 l'ospedale non mette a disposizione il numero di posti di formazione e perfezionamento professionale per professioni sanitarie stabilito dal Governo.
 2
-La riduzione non può superare i 50 franchi per abitante della regione ospedaliera.
-
-9
-
-506.000
+La riduzione non può superare i 50 franchi per abitante della regione di assistenza
+sanitaria. *
 3
-
 I sussidi che vengono ridotti in applicazione del capoverso 1 lettere d ed e devono
 essere versati proporzionalmente agli ospedali che forniscono prestazioni di formazione per professioni sanitarie in misura superiore a quanto stabilito dal Governo.
 Art. 26
@@ -494,15 +507,18 @@ Sussidi per innovazioni
 Il Cantone può finanziare per al massimo due anni le spese supplementari non coperte dalle convenzioni tariffali, ma necessarie dal profilo economico-aziendale, di
 nuovi metodi diagnostici e terapeutici generalmente riconosciuti dalla scienza.
 
+10
+
+506.000
 4. Pianificazione delle case di cura ed elenco delle case di cura
 Art. 28
 Pianificazione delle case di cura ed elenco delle case di cura
 1
-Il Governo allestisce una pianificazione per la cura e l'assistenza a pazienti lungodegenti e persone anziane secondo le direttive della legislazione sulla cura degli ammalati ed emana un elenco delle case di cura sulla base della pianificazione delle
-case di cura.
+Il Governo allestisce una pianificazione per la cura e l'assistenza a pazienti lungodegenti e persone anziane secondo le direttive della legislazione sulla cura degli ammalati ed emana un elenco delle case di cura sulla base della pianificazione delle case di cura.
 2
 Esso può far dipendere l'inserimento di un'istituzione nell'elenco delle case di cura
-dal consenso dei comuni della regione di pianificazione.
+dal consenso della regione di assistenza sanitaria rispettivamente della sottoregione
+competente della regione di assistenza sanitaria Churer Rheintal. *
 3
 Fanno stato per analogia le disposizioni relative alla pianificazione ospedaliera e
 all'elenco degli ospedali.
@@ -512,17 +528,20 @@ lungodegenti e persone anziane
 Art. 29
 
 Competenza
-1. Comuni
+1. Regioni di assistenza sanitaria *
 1
-I comuni provvedono a un'offerta sufficiente per la cura e l'assistenza semistazionarie e stazionarie a pazienti lungodegenti e persone anziane.
+Le regioni di assistenza sanitaria rispettivamente le sottoregioni della regione di assistenza sanitaria Churer Rheintal provvedono a un'offerta sufficiente per la cura e
+l'assistenza semistazionarie e stazionarie a pazienti lungodegenti e persone anziane. *
 2
-Essi mettono a punto una pianificazione del fabbisogno che corrisponda alle necessità regionali.
+Esse mettono a punto una pianificazione del fabbisogno che corrisponda alle necessità regionali.
 3
 L'ammissione di persone domiciliate fuori Cantone presuppone una garanzia di assunzione delle spese del Cantone di domicilio e/o del comune di domicilio.
-
-10
-
-506.000
+4
+Le regioni di assistenza sanitaria disciplinano la procedura per l'ammissione di una
+persona bisognosa di cure domiciliata all'interno della regione di assistenza sanitaria
+in caso di mancata disponibilità all'ammissione da parte delle case per anziani e di
+cura nonché l'assunzione di eventuali spese non coperte dai contributi previsti dalla
+legge. *
 Art. 30
 2. Cantone
 1
@@ -530,13 +549,17 @@ I Servizi psichiatrici dei Grigioni sono competenti per la cura e l'assistenza d
 loro malattia e del loro handicap.
 2
 Nell'ambito dell'assistenza esterna alla clinica esse offrono sostegno a persone affette da disturbi psichici e bisognose di cure.
+
+11
+
+506.000
 Art. 31
 
 Sussidi agli investimenti
 1. Principio e ammontare
 1
-Per ogni posto letto di cura supplementare creato conformemente alla pianificazione quadro cantonale, il Cantone e i comuni concedono alla regione di pianificazione
-il seguente sussidio agli investimenti:
+Per ogni posto letto di cura supplementare creato conformemente alla pianificazione quadro cantonale, il Cantone e i comuni della regione di assistenza sanitaria rispettivamente delle sottoregioni della regione di assistenza sanitaria Churer Rheintal
+concedono agli enti responsabili il seguente sussidio agli investimenti: *
 a)
 case per anziani e di cura: 160 000 franchi;
 b)
@@ -551,8 +574,9 @@ cura, il Cantone e i comuni concedono, per ogni camera supplementare creata conf
 4
 Il Governo può adeguare al rincaro i sussidi agli investimenti.
 5
-Ogni comune di una regione di pianificazione è tenuto a partecipare ai sussidi agli
-investimenti conformemente al capoverso 1 per offerte nella propria regione. La ripartizione avviene secondo una chiave che deve essere definita dai comuni.
+Ogni comune di una regione di assistenza sanitaria è tenuto a partecipare ai sussidi
+agli investimenti conformemente ai capoversi 1 e 3 per offerte nella propria regione.
+La ripartizione dei sussidi comunali avviene secondo una chiave che deve essere definita dai comuni. *
 Art. 32
 2. Presupposti per i sussidi
 1
@@ -576,14 +600,16 @@ Per le case per anziani e di cura e per le unità di cura che figurano nell'elen
 case di cura il Governo fissa le spese riconosciute e la partecipazione alle spese massima per:
 a)
 le spese di pensione;
-11
-
-506.000
 b)
 le spese di assistenza;
 c)
 le spese di cura.
+
+12
+
+506.000
 2
+
 La base per la determinazione delle spese riconosciute e della partecipazione alle
 spese massima degli ospiti è costituita dalle spese medie secondo la contabilità analitica dell'anno precedente quello della decisione delle case per anziani e di cura e
 delle unità di cura economiche. Nella determinazione il Governo tiene conto delle
@@ -592,7 +618,7 @@ modifiche di spesa rispetto all'anno di base causate da fattori esogeni e dal ri
 Per stabilire la partecipazione massima degli ospiti alle spese di cura è determinante l'importo massimo ammesso secondo il diritto federale.
 4
 Le case per anziani e di cura e le unità di cura aventi diritto a sussidi devono fissare
-le proprie tariffe in modo tale da non superare le riserve massime ammesse confor memente alla direttiva del Governo.
+le proprie tariffe in modo tale da non superare le riserve massime ammesse conformemente alla direttiva del Governo.
 5
 In caso di ospiti straordinariamente bisognosi di cure o di assistenza, il Governo
 fissa spese supplementari riconosciute per la cura e l'assistenza. L'assunzione delle
@@ -626,15 +652,13 @@ della regione di pianificazione nella quale si trova la casa per anziani e di cu
 l'unità di cura sono tenuti a versare i sussidi in proporzione alla popolazione residente oppure secondo una chiave di ripartizione stabilita dai comuni della regione di
 pianificazione.
 
-12
+13
 
 506.000
 5
 
-Se una persona bisognosa di cure e di assistenza stazionarie in seguito a una degenza ospedaliera non può essere trasferita dall'ospedale curante a un fornitore di prestazioni conformemente all'articolo 2 capoverso 1 lettera b, il comune di domicilio
-deve versare all'ospedale l'importo risultante dalla differenza tra il contributo versato
-dall'assicuratore malattia e le spese riconosciute dal Governo per il fabbisogno di
-cura più elevato conformemente all'articolo 33 capoverso 1 lettere a–c.
+Se una persona bisognosa di cure e di assistenza stazionarie in seguito a una degenza ospedaliera non può essere trasferita dall'ospedale curante a un fornitore di prestazioni conformemente all'articolo 2 capoverso 1 lettera b, il comune di domicilio deve versare all'ospedale l'importo risultante dalla differenza tra il contributo versato
+dall'assicuratore malattia e le spese riconosciute dal Governo per il fabbisogno di cura più elevato conformemente all'articolo 33 capoverso 1 lettere a–c.
 Art. 35
 Sussidi per innovazioni
 1
@@ -675,7 +699,7 @@ vengono ammesse persone domiciliate fuori Cantone, senza garanzia di assunzione 
 I sussidi che vengono ridotti in applicazione del capoverso 1 lettere f e g devono
 essere versati proporzionalmente alle case per anziani e di cura che forniscono prestazioni di formazione per professioni sanitarie superiori a quanto stabilito dal Governo.
 
-13
+14
 
 506.000
 6. Servizi di cura e assistenza a domicilio nonché infermieri
@@ -683,9 +707,10 @@ diplomati riconosciuti
 Art. 38
 Competenza
 1
-I comuni provvedono a una sufficiente offerta di servizi di cura e assistenza a domicilio.
+Le regioni di assistenza sanitaria rispettivamente le sottoregioni della regione di assistenza sanitaria Churer Rheintal provvedono a una sufficiente offerta di servizi di
+cura e assistenza a domicilio. *
 2
-Essi mettono a punto una pianificazione del fabbisogno che corrisponda alle necessità regionali.
+Esse mettono a punto una pianificazione del fabbisogno che corrisponda alle necessità regionali.
 Art. 39
 Quota dell'ente pubblico
 1
@@ -711,7 +736,7 @@ il servizio pasti.
 Per stabilire la partecipazione massima degli utenti alle spese di cura è determinante il 50 per cento dell'importo massimo ammesso secondo il diritto federale.
 4
 I servizi di cura e assistenza a domicilio aventi diritto a sussidi devono fissare le
-partecipazioni alle spese degli utenti in modo tale da non superare le riserve massi me ammesse conformemente alla direttiva del Governo.
+partecipazioni alle spese degli utenti in modo tale da non superare le riserve massime ammesse conformemente alla direttiva del Governo.
 Art. 41
 
 Sussidi
@@ -728,21 +753,20 @@ le prestazioni di economia domestica e di assistenza;
 d)
 il servizio pasti.
 
-14
+15
 
 506.000
 2
 
-I sussidi del Cantone e dei comuni ammontano al 55 per cento, rispettivamente al
-45 per cento delle spese riconosciute non coperte dall'assicurazione obbligatoria
-contro le malattie e dalla partecipazione alle spese massima degli utenti.
+Per ciascuna categoria di prestazioni, i sussidi del Cantone e dei comuni ammontano al 55 per cento rispettivamente al 45 per cento delle spese riconosciute non coperte dall'assicurazione obbligatoria contro le malattie e dalla partecipazione alle
+spese massima degli utenti. *
 3
 La base per la determinazione dei sussidi riferiti alle prestazioni è costituita dai dati
 relativi alle spese e alle prestazioni derivati dalla contabilità analitica dei tre anni
 precedenti quello della decisione dei servizi economici. Nella determinazione il Governo tiene conto delle modifiche di spesa rispetto agli anni di base causate da fattori
 esogeni e dal rincaro.
 4
-È tenuto all'erogazione dei sussidi il comune nel quale l'utente ha il proprio domici lio.
+È tenuto all'erogazione dei sussidi il comune nel quale l'utente ha il proprio domicilio.
 5
 Il Governo può limitare il tempo a disposizione per fornire le prestazioni di economia domestica e di assistenza, nonché per il servizio pasti.
 Art. 42
@@ -763,7 +787,7 @@ massima degli utenti.
 3
 L'articolo 41 capoverso 3 fa stato per analogia.
 4
-È tenuto all'erogazione dei sussidi il comune nel quale l'utente ha il proprio domici lio.
+È tenuto all'erogazione dei sussidi il comune nel quale l'utente ha il proprio domicilio.
 5
 Gli infermieri diplomati sono ammessi all'attività a carico dell'assicurazione obbligatoria delle cure medico-sanitarie se:
 a)
@@ -773,14 +797,13 @@ nei giorni feriali sono reperibili telefonicamente per almeno cinque ore;
 c)
 la loro supplenza durante le vacanze e altre assenze è regolamentata;
 d)
-garantiscono la messa a disposizione a breve termine di un servizio di picchet to 24 ore su 24 per gli utenti per i quali vi è da attendersi il sopravvenire di
+garantiscono la messa a disposizione a breve termine di un servizio di picchetto 24 ore su 24 per gli utenti per i quali vi è da attendersi il sopravvenire di
 una situazione di crisi.
 Art. 43
 Diritto a prestazioni
 1
 Il diritto a prestazioni di economia domestica e di assistenza, nonché al servizio pasti è subordinato a una verifica del bisogno standardizzata che tenga conto delle risorse dell'utente e di quelle del suo ambiente sociale.
-
-15
+16
 
 506.000
 2
@@ -830,7 +853,7 @@ a sussidi conformemente al capoverso 1 devono mettere a disposizione.
 3
 Il Governo può fissare il sistema di rimunerazione e il relativo ammontare.
 
-16
+17
 
 506.000
 8. Strutture con appartamenti protetti
@@ -857,7 +880,7 @@ c)
 per l'assistenza di base la struttura mette a disposizione degli ospiti una persona incaricata dell'assistenza nella misura definita dal Governo.
 3
 Il numero minimo di cui al capoverso 2 lettera b può non essere rispettato nei casi
-in cui la struttura sia associata a un'offerta per la cura e l'assistenza stazionarie a pa zienti lungodegenti e persone anziane sita nella medesima ubicazione.
+in cui la struttura sia associata a un'offerta per la cura e l'assistenza stazionarie a pazienti lungodegenti e persone anziane sita nella medesima ubicazione.
 4
 Nel caso di strutture esistenti già prima del 1° gennaio 2017, il riconoscimento può
 essere accordato anche se i requisiti di cui al capoverso 2 lettera a non sono integralmente soddisfatti.
@@ -871,7 +894,7 @@ il riconoscimento della struttura conformemente all'articolo 48;
 b)
 la fruizione di prestazioni di cura, di assistenza o di economia domestica tramite un servizio di cura e assistenza a domicilio o tramite un infermiere diplo mato.
 
-17
+18
 
 506.000
 9. Servizio di salvataggio
@@ -912,9 +935,9 @@ Art. 54
 Servizi di trasporto
 1
 Gli ospedali pubblici sono responsabili per un efficiente servizio pre-ospedaliero di
-soccorso e trasporto sanitario su strada nella loro regione. A questo scopo devono accordarsi con i servizi di guardia medica regionali e indennizzare i medici per il loro
-coinvolgimento nel servizio pre-ospedaliero di soccorso e trasporto sanitario.
-18
+soccorso e trasporto sanitario su strada nella loro regione. A questo scopo devono
+accordarsi con i servizi di guardia medica regionali e indennizzare i medici per il loro coinvolgimento nel servizio pre-ospedaliero di soccorso e trasporto sanitario.
+19
 
 506.000
 2
@@ -925,10 +948,14 @@ spetta alle istituzioni private e pubbliche di salvataggio riconosciute dal Gove
 Art. 55
 Casi speciali
 1
-Se in una regione ospedaliera non vi è alcun ospedale pubblico, la regione ospeda liera deve incaricare un altro ospedale o un'altra organizzazione del servizio preospedaliero di soccorso e trasporto sanitario su strada nella propria regione. L'articolo 20 capoverso 1 e l'articolo 54 capoverso 1 si applicano per analogia.
+Se in una regione di assistenza sanitaria non vi è alcun ospedale pubblico, la regione di assistenza sanitaria deve incaricare un altro ospedale o un'altra organizzazione
+del servizio pre-ospedaliero di soccorso e trasporto sanitario su strada nella propria
+regione. L'articolo 20 capoverso 1 e l'articolo 54 capoverso 1 si applicano per analogia. *
 2
-Il Governo può approvare l'adesione delle regioni ospedaliere a un posto di coordinamento extracantonale, se ciò appare opportuno al fine di soddisfare gli obiettivi
-del servizio di salvataggio nel Cantone. I relativi costi sono a carico del Cantone.
+Il Governo può stipulare accordi con posti di coordinamento extracantonali, se ciò
+appare opportuno al fine di soddisfare gli obiettivi del servizio di salvataggio nel
+Cantone in determinate regioni di assistenza sanitaria. I relativi costi sono a carico
+del Cantone. *
 Art. 56
 Assicurazione
 1
@@ -949,24 +976,23 @@ disciplina i loro compiti e la loro retribuzione.
 Art. 58
 Riduzione dei sussidi
 1
-L'Ufficio può revocare o ridurre i sussidi se il mandato di prestazioni non viene rispettato.
+L'Ufficio può revocare o ridurre i sussidi se il mandato di prestazioni non viene ri spettato.
 Art. 59
 Indennità di picchetto
 1
 Il Cantone può concedere a organizzazioni di salvataggio riconosciute un'indennità
 di picchetto.
+
+20
+
+506.000
 Art. 60
 Spese irrecuperabili
 1
 Se le spese di un trasporto su strada di ammalati e in caso d'emergenza effettuato
 da un'organizzazione riconosciuta sono irrecuperabili, esse vanno a carico del conto
-d'esercizio dell'ospedale della rispettiva regione ospedaliera.
-
-19
-
-506.000
+d'esercizio dell'ospedale della rispettiva regione di assistenza sanitaria. *
 2
-
 Il Cantone può assumersi le spese irrecuperabili di operazioni di ricerca, di soccorso e di salvataggio delle altre organizzazioni coinvolte.
 
 10. Disposizioni finali
@@ -980,44 +1006,424 @@ si conforma all'articolo 49a della revisione parziale del 26 agosto 2004.
 La compensazione dei sussidi agli investimenti erogati dal Cantone agli ospedali si
 conforma all'articolo 53 della revisione parziale del 16 giugno 2011.
 
-20
+21
 
 506.000
 
 Tabella modifiche - Secondo decisione
 Decisione
 30.08.2017
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+
+22
 
 Entrata in vigore
 01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elemento
 atto normativo
+Art. 6 cpv. 1
+Art. 6 cpv. 2
+Art. 7
+Art. 7 cpv. 1
+Art. 7 cpv. 1, a)
+Art. 7 cpv. 1, b)
+Art. 7 cpv. 1, c)
+Art. 7 cpv. 1, d)
+Art. 7 cpv. 1, e)
+Art. 7 cpv. 1, f)
+Art. 7 cpv. 1, g)
+Art. 7 cpv. 1, h)
+Art. 7 cpv. 1, i)
+Art. 7 cpv. 1, j)
+Art. 7 cpv. 1, k)
+Art. 7 cpv. 1, l)
+Art. 7 cpv. 2
+Art. 8
+Art. 9
+Art. 9 cpv. 1
+Art. 9 cpv. 2
+Art. 9a
+Art. 20 cpv. 2
+Art. 20 cpv. 3
+Art. 21 cpv. 1, a)
+Art. 22 cpv. 1
+Art. 25 cpv. 2
+Art. 28 cpv. 2
+Art. 29
+Art. 29 cpv. 1
+Art. 29 cpv. 4
+Art. 31 cpv. 1
+Art. 31 cpv. 5
+Art. 38 cpv. 1
+Art. 41 cpv. 2
+Art. 55 cpv. 1
+Art. 55 cpv. 2
+Art. 60 cpv. 1
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+abrogazione
+modifica titolo
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2017-050
-
-21
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
 
 506.000
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-
-22
+Art. 6 cpv. 1
+Art. 6 cpv. 2
+Art. 7
+Art. 7 cpv. 1
+Art. 7 cpv. 1, a)
+Art. 7 cpv. 1, b)
+Art. 7 cpv. 1, c)
+Art. 7 cpv. 1, d)
+Art. 7 cpv. 1, e)
+Art. 7 cpv. 1, f)
+Art. 7 cpv. 1, g)
+Art. 7 cpv. 1, h)
+Art. 7 cpv. 1, i)
+Art. 7 cpv. 1, j)
+Art. 7 cpv. 1, k)
+Art. 7 cpv. 1, l)
+Art. 7 cpv. 2
+Art. 8
+Art. 9
+Art. 9 cpv. 1
+Art. 9 cpv. 2
+Art. 9a
+Art. 20 cpv. 2
+Art. 20 cpv. 3
+Art. 21 cpv. 1, a)
+Art. 22 cpv. 1
+Art. 25 cpv. 2
+Art. 28 cpv. 2
+Art. 29
+Art. 29 cpv. 1
+Art. 29 cpv. 4
+Art. 31 cpv. 1
+Art. 31 cpv. 5
+Art. 38 cpv. 1
+Art. 41 cpv. 2
+Art. 55 cpv. 1
+Art. 55 cpv. 2
+Art. 60 cpv. 1
 
 Decisione
 30.08.2017
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
 
 Entrata in vigore
 01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+abrogazione
+modifica titolo
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2017-050
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+2020-060
+
+23
