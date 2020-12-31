@@ -1,17 +1,17 @@
 ---
 jurisdiction: "FR"
 number: "17.4"
-title: "Gesetz über den E-Government-Schalter des Staates"
+title: "Gesetz über den E-Government-Schalter des Staates --> 184.1"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/191046/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192657/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6662"
 format: "pdf"
 ---
 
 17.4
 Gesetz über den E-Government-Schalter des Staates (EGovSchG)
-vom 02.11.2016 (Fassung in Kraft getreten am 01.01.2017)
+vom 02.11.2016 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Botschaft 2016-CE-41 des Staatsrats vom 30. August 2016;
@@ -95,8 +95,7 @@ E-Government-Schalter des Staates – G
 Art. 5
 Gemeinden
 1
-Die Gemeinden (einschliesslich der Gemeindeanstalten, der Gemeindeverbände und der Agglomerationen) beteiligen sich an den Informatiklösungen
-des E-Governments gemäss den Bestimmungen von Artikel 20.
+Die Gemeinden (einschliesslich der Gemeindeanstalten und der Gemeindeverbände) beteiligen sich an den Informatiklösungen des E-Governments gemäss den Bestimmungen von Artikel 20.
 2
 Sie können aufgrund einer verwaltungsrechtlichen Vereinbarung mit dem
 Staat auch eigene Dienstleistungen über den virtuellen Schalter anbieten. In
@@ -299,8 +298,8 @@ die Archivierung.
 Art. 20
 Gemeinden
 1
-Soweit möglich nutzen die Gemeinden (einschliesslich der Gemeindeanstalten, der Gemeindeverbände und der Agglomerationen) dieselben technischen
-Lösungen wie der Staat, um ihre digitalen Leistungen zu erbringen.
+Soweit möglich nutzen die Gemeinden (einschliesslich der Gemeindeanstalten und der Gemeindeverbände) dieselben technischen Lösungen wie der
+Staat, um ihre digitalen Leistungen zu erbringen.
 2
 Der Staat und die Gemeinden regeln die Fragen im Zusammenhang mit der
 Schaffung und dem Betrieb der gemeinsam genutzten Lösungen in verwaltungsrechtlichen Vereinbarungen, soweit diese Fragen nicht in einem Gesetz
@@ -379,29 +378,53 @@ E-Government-Schalter des Staates – G
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 02.11.2016
+21.08.2020
+21.08.2020
 
 Berührtes Element
 Erlass
+Art. 5 Abs. 1
+Art. 20 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2017
+01.01.2021
+01.01.2021
+
+Quelle (ASF seit 2002)
 2016_138
+2020_098
+2020_098
+
+Inkrafttreten
+01.01.2017
+01.01.2021
+01.01.2021
+
+Quelle (ASF seit 2002)
+2016_138
+2020_098
+2020_098
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 5 Abs. 1
+Art. 20 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
 Beschluss
 02.11.2016
+21.08.2020
+21.08.2020
 
 10
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2017
-2016_138
