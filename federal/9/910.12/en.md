@@ -2,1095 +2,559 @@
 jurisdiction: "CH"
 sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
-title: "Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung)"
+title: "Ordinance of 28 May 1997 on the Protection of Designations of Origin and Geographical Indications for Agricultural Products and Processed Agricultural Products (PDO/PGI Ordinance)"
 lang: "en"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20190201/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20190201-en-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20210101/en/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20210101-en-xml-2.xml"
+format: "akn"
 ---
 
 910.12
-English is not an official language of the Swiss Confederation. This translation is
-provided for information purposes only and has no legal force.
 
-Ordinance
-on the Protection of Designations of Origin and Geographical
-Indications for Agricultural Products, Processed Agricultural Products,
-Forestry Products and Processed Forestry Products1
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+
+Ordinance<br>on the Protection of Designations of Origin and Geographical Indications for Agricultural Products, Processed Agricultural Products, Forestry Products and Processed Forestry Products**[^1]**
+
 (PDO/PGI Ordinance)
-of 28 May 1997 (Status as of 1 February 2019)
+
+of 28 May 1997 (Status as of 1 January 2021)
 
 The Swiss Federal Council,
-based on Article 14 paragraph 1 letter d, 16 paragraphs 1 and 2 and 177 of the
-Agriculture Act of 29 April 19982 (AgricA)
-and Article 41a of the Forest Act of 4 October 19913 (ForA)4
+
+based on Articles 14 paragraph 1 letter d, 16 paragraphs 1 and 2 and 177 of the Agriculture Act of 29 April 1998[^2] (AgricA)<br>and Article 41*a* of the Forest Act of 4 October 1991[^3] (ForA)[^4]
+
 ordains:
 
-Section 1
+# Section 1 General Provisions
 
-General Provisions
+###### Art. 1 Principle
 
-Art. 1
+<sup>1</sup> Designations of origin and geographical indications for agricultural products, processed agricultural products, forestry products and processed forestry products (products) that have been entered into the Swiss Federal Register are protected.[^5]
 
-Principle
+<sup>2</sup> They may only be used in accordance with the provisions set out in this Ordinance. They may be used by any operator who markets products that meet the relevant product specification.[^6]
 
-1 Designations
+<sup>2bis</sup> Foodstuffs manufactured from agricultural products are deemed equivalent to processed agricultural products at all stages of the production process.[^7]
 
-of origin and geographical indications for agricultural products,
-processed agricultural products, forestry products and processed forestry products
-(products) that have been entered into the Swiss Federal Register are protected.5
+<sup>3</sup> The Wine Ordinance of 14 November 2007[^8] applies to wine designations.[^9]
 
-2 They may only be used in accordance with the provisions set out in this Ordinance.
-They may be used by any operator who markets products that meet the relevant
-product specification.6
-2bis Foodstuffs manufactured from agricultural products are deemed equivalent to
-
-processed agricultural products at all stages of the production process.7
-3 The Wine Ordinance of 14 November 2007 applies to wine designations8.9
-
-AS 1997 1198
-1
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-2
-SR 910.1
-3
-SR 921.0
-4
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-5
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-6
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-7
-Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-8
-SR 916.140
-9
-Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-
-1
-
-910.12
-
-General Support for Agriculture
-
-Art. 1a10
-
-Forestry products and processed forestry products
+###### Art. 1a[^10] Forestry products and processed forestry products
 
 In this Ordinance:
-a.
 
-forestry products means round wood;
+- a. *forestry products* means round wood;
+- b. *processed forestry products* means raw or planed sawn wood products.
 
-b.
+###### Art. 2[^11] Designation of origin
 
-processed forestry products means raw or planed sawn wood products.
+<sup>1</sup>
 
-Art. 211
+The name of a region, a place, or, in exceptional cases, a country used to describe a product:[^12]
 
-Designation of origin
-
-1 The name of a region, a place, or, in exceptional cases, a country used to describe a
-
-product:12
-a.
-
-originating in that particular region, place or country;
-
-b.
-
-the quality or characteristics of which are essentially or exclusively due to a
-particular geographical environment with its inherent natural and human factors; and
-
-c.
-
-the production, processing and refining of which take place in the defined
-geographical area
+- a. originating in that particular region, place or country;
+- b. the quality or characteristics of which are essentially or exclusively due to a particular geographical environment with its inherent natural and human factors; and
+- c. the production, processing and refining of which take place in the defined geographical area
 
 may be registered as a designation of origin.
-2 Traditional names for products that meet the conditions set out in paragraph 1 may
 
-be registered as designations of origin.13
-Art. 314
+<sup>2</sup> Traditional names for products that meet the conditions set out in paragraph 1 may be registered as designations of origin.[^13]
 
-Geographical indication
+###### Art. 3[^14] Geographical indication
 
-1 The name of a region, a place, or, in exceptional cases, a country used to describe a
+<sup>1</sup>
 
-product:15
-a.
+The name of a region, a place, or, in exceptional cases, a country used to describe a product:[^15]
 
-originating in that particular region, place or country;
-
-b.
-
-which possesses a specific quality, reputation or other characteristics which
-can be attributed to that geographical origin; and
-
-c.
-
-the production, processing or refining of which take place in the defined geographical area
+- a. originating in that particular region, place or country;
+- b. which possesses a specific quality, reputation or other characteristics which can be attributed to that geographical origin; and
+- c. the production, processing or refining of which take place in the defined geographical area
 
 may be registered as a geographical indication.
-2 Traditional names for products that meet the conditions set out in paragraph 1 may
 
-be registered as geographical indications.16
-Art. 4
+<sup>2</sup> Traditional names for products that meet the conditions set out in paragraph 1 may be registered as geographical indications.[^16]
 
-Generic name
+###### Art. 4 Generic name
 
-1 A generic name may not be registered as a designation of origin or geographical
+<sup>1</sup> A generic name may not be registered as a designation of origin or geographical indication.
 
-indication.
-10
-11
-12
-13
-14
-15
-16
+<sup>2</sup> A generic name means the name of a product which, although it relates to the place or the region where this product was originally produced or marketed, has become the common name of the product.
 
-2
+<sup>3</sup> To decide whether or not a name has become generic, account shall be taken of all relevant factors, in particular the opinions of producers and consumers, especially those in the region from which the name originates.[^17]
 
-Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+###### Art. 4a[^18] Homonymous names
 
-PDO/PGI Ordinance
+<sup>1</sup> Where an application for registration concerns a name homonymous with a name that has already been registered, and where the homonymous name to be registered leads the public to assume that the products come from a different region or a different place, that name may not be registered even if it is the correct name of the region or place that the products come from.[^19]
 
-910.12
+<sup>2</sup> There must be a clear distinction between use of the homonymous name registered subsequently and use of the name already on the register, so as to ensure that the producers concerned are treated appropriately and consumers are not misled.
 
-2 A generic name means the name of a product which, although it relates to the place
+###### Art. 4b[^20] Name of a plant variety or animal breed
 
-or the region where this product was originally produced or marketed, has become
-the common name of the product.
-3 To decide whether or not a name has become generic, account shall be taken of all
+<sup>1</sup> A name may not be registered as a designation of origin or a geographical indication where it corresponds to the name of a plant variety or an animal breed and is likely to mislead consumers as to the true origin of the product.
 
-relevant factors, in particular the opinions of producers and consumers, especially
-those in the region from which the name originates.17
-Art. 4a18
+<sup>2</sup> Any danger of misleading consumers is in particular excluded where the name is homonymous with a local plant variety or animal breed that has not left its territory of origin or where the name of the plant variety or animal breed can be changed.
 
-Homonymous names
+# Section 2 Registration Procedure
 
-1 Where an application for registration concerns a name homonymous with a name
+###### Art. 5[^21] Entitlement to submit an application for registration
 
-that has already been registered, and where the homonymous name to be registered
-leads the public to assume that the products come from a different region or a different place, that name may not be registered even if it is the correct name of the region
-or place that the products come from.19
-2 There must be a clear distinction between use of the homonymous name registered
+<sup>1</sup> Any group of producers that is representative of a product may submit an application for registration to the Federal Office for Agriculture (FOAG).
 
-subsequently and use of the name already on the register, so as to ensure that the
-producers concerned are treated appropriately and consumers are not misled.
-Art. 4b20
+<sup>2</sup>
 
-Name of a plant variety or animal breed
+In the case of agricultural products and processed agricultural products, a group is deemed to be representative where:
 
-1 A name may not be registered as a designation of origin or a geographical indica-
+- a. its members produce, process and refine at least half of the production volume of the product;
+- b. at least 60% of the producers, 60% of the processors and 60% of the refiners of the product are members thereof; and
+- c. they show that the group is organised on the basis of democratic principles.
 
-tion where it corresponds to the name of a plant variety or an animal breed and is
-likely to mislead consumers as to the true origin of the product.
-2 Any danger of misleading consumers is in particular excluded where the name is
-homonymous with a local plant variety or animal breed that has not left its territory
-of origin or where the name of the plant variety or animal breed can be changed.
+<sup>3</sup> In the case of plant products and processed plant products, only farmers producing a significant quantity of the raw material shall be taken into account in calculating the 60% referred to in paragraph 2 letter b.
 
-Section 2
+<sup>4</sup>
 
-Registration Procedure
+In the case of forestry products and processed forestry products, a group is deemed to be representative where:
 
-Art. 5
+- a. its members produce, process and refine at least half the production volume of the product;
+- b. its members represent at least 60% of the forest area and 60% of the processors; and
+- c. they show that the group is organised on the basis of democratic principles.
 
-Entitlement to submit an application for registration
+<sup>5</sup>
 
-1 Any group of producers that is representative of a product may submit an applica-
+In the case of designations of origin, the group must comprise producers from all production stages, and specifically for each product:
 
-tion for registration to the Federal Office for Agriculture (FOAG21).
-1bis A group is deemed to be representative where:
+- a. those that produce the raw materials;
+- b. those that process the product;
+- c. those that refine it.
 
-a.22 its members produce, process and refine at least half the production volume
-of the product;
-b.
-17
-18
-19
-20
-21
-22
+###### Art. 6 Content of the application[^22]
 
-at least 60% of the producers, 60% of the processors and 60% of the refiners
-of the product are members thereof; and
+<sup>1</sup> The application must demonstrate that the requirements of this Ordinance for the protection of the relevant designation of origin or geographical indication have been met.
 
-Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-Inserted by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008(AS 2007 6109).
-Term amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015
-(AS 2014 3903). This amendment has been made throughout the text.
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+<sup>2</sup>
 
-3
+It shall include in particular:
 
-910.12
-c.
+- a. the name of the applicant group and proof that it is representative;
+- b. the designation of origin or geographical indication to be registered;
+- c. proof that the name to be registered is not a generic name;
+- d. evidence that the product originates in a geographical area in accordance with Article 2 or 3 (history of the product and its traceability);
+- e. evidence demonstrating the link with the geographical environment or geographical origin in accordance with Article 2 or 3 (typical features of the product which derive from the geographically determined natural and human factors *«terroir»*);
+- f. a description of any relevant local, fair and consistently-applied procedures;
+- g.[^23]
+  a summary giving the following information:
+  - – name, address and composition of the applicant group,
+  - – name of the product,
+  - – protection applied for,
+  - – type of product in question,
+  - – proof that the applicant group is representative,
+  - – proof that it is not a generic name,
+  - – description of the product’s history,
+  - – the typical characteristics of the product derived from the *«terroir»*,
+  - – description of the local, fair and consistently-applied procedures,
+  - – the most important elements of the product’s specification (geographical area, description of the product and its main characteristics, description of the production method, certification body, labelling and traceability).
 
-General Support for Agriculture
+<sup>3</sup> The application must be accompanied by the product specification and proof that the application has been approved by the representatives’ meeting of the group.[^24]
 
-they show that the group is organised on the basis of democratic principles.23
+###### Art. 7 Product specification
 
-1ter In the case of forestry products and processed forestry products, a group is
+<sup>1</sup>
 
-deemed to be representative where:
-a.
+The product specification shall contain the following information:
 
-its members produce, process and refine at least half the production volume
-of the product;
+- a. the name of the product comprising the designation of origin or the geographical indication;
+- b. the definition of the geographical area;
+- c.[^25] a description of the product, in particular its raw materials and its principal physical, chemical, microbiological and organoleptic properties; for forestry products and processed forestry products, it contains a description of the type of wood and the physical or other characteristic properties;
+- d. a description of the production process;
+- e.[^26] the designation of one or more certification bodies and the minimum requirements for the control procedures;
+- f.[^27] ...
 
-b.
+<sup>2</sup>
 
-its members represent at least 60% of the forest area and 60% of the processors; and
+It may also contain the following information:
 
-c.
+- a. specific elements of the labelling;
+- b. a description of any specific shape of the product;
+- c. elements of the packaging, where the applicant group is able to justify that the packaging is necessary in order to ensure product quality, as well as to guarantee traceability or control in the defined geographical area.[^28]
 
-they show that the group is organised on the basis of democratic principles.24
+###### Art. 8[^29] Opinions
 
-2 In the case of designations of origin, the group must comprise producers from all
+FOAG shall call upon the relevant cantonal and federal authorities for their opinions.
 
-production stages, and specifically for each product:
-a.
+###### Art. 8a[^30] Procedure for the registration of names from other countries
 
-those that produce the raw materials;
+<sup>1</sup> Where the registration application is submitted by a group from a third country, it must meet the requirements laid down in Articles 5 to 7 and contain proof that the name in question is protected in its country of origin.
 
-b.
+<sup>2</sup> In the case of a name designating a trans-border geographical area or a traditional name connected to a trans-border geographical area, several groups may submit a joint application.
 
-those that process the product;
+<sup>3</sup> The application shall be submitted to FOAG in one of the three official languages, or accompanied by a certified translation into one of these languages, either by the applicant group directly or through the authorities of the third country in question. Where the application is written in another language, FOAG may order a translation to be provided.
 
-c.
+<sup>4</sup> Where the original name is not written in letters of the Latin alphabet, it must also be transcribed into such letters.
 
-those that refine it.
+<sup>5</sup> FOAG shall obtain the opinion of the relevant federal authorities.[^31]
 
-Art. 6
+###### Art. 9 Decision and publication
 
-Content of the application25
+<sup>1</sup> FOAG shall decide whether the application meets the requirements of Articles 2–7.[^32]
 
-1 The application must demonstrate that the requirements of this Ordinance for the
+<sup>2</sup> If FOAG approves the application, it shall publish its decision together with the most important elements of the product specification in the Swiss Official Gazette of Commerce.
 
-protection of the relevant designation of origin or geographical indication have been
-met.
-2 It shall include in particular:
+###### Art. 10 Objections
 
-a.
+<sup>1</sup>
 
-the name of the applicant group and proof that it is representative;
+The following may object to the registration:
 
-b.
+- a. persons asserting a legitimate interest;
+- b.[^33] the cantons, provided the case relates to a Swiss name, a trans-border name in terms of Article 8*a* paragraph 2 or a foreign name that is the same as or similar to that of a cantonal geographical unit.
 
-the designation of origin or geographical indication to be registered;
+<sup>2</sup> An objection must be submitted in writing to FOAG within three months of publication of the registration application.
 
-c.
+<sup>3</sup>
 
-proof that the name to be registered is not a generic name;
+In particular, the following grounds for objection may be asserted:
 
-d.
+- a. the name does not meet the requirements of Article 2 or 3;
+- b. the name is a generic name;
+- c. the group is not representative;
+- d.[^34] the proposed registration would be disadvantageous to a trademark or to an entirely or partly homonymous name in longstanding use.
 
-evidence that the product originates in a geographical area in accordance
-with Article 2 or 3 (history of the product and its traceability);
+###### Art. 11[^35] Decision regarding an objection
 
-e.
+FOAG shall take a decision regarding an objection after hearing the relevant cantonal and federal authorities.
 
-evidence demonstrating the link with the geographical environment or geographical origin in accordance with Article 2 or 3 (typical features of the
-product which derive from the geographically determined natural and human
-factors [«terroir»]);
+###### Art. 12 Registration and publication
 
-f.
+<sup>1</sup>
 
-a description of any relevant local, fair and consistently-applied procedures;
+The name shall be entered in the Register of Designations of Origin and Geographical Indications where:
 
-g.26 a summary giving the following information:
-– name, address and composition of the applicant group,
-– name of the product,
-– protection applied for,
-– type of product in question,
-– proof that the applicant group is representative,
-23
-24
-25
-26
+- a. there has been no objection within the time limit provided;
+- b.[^36] any objections and appeals have been rejected.
 
-4
+<sup>2</sup> Registration shall be published in the Swiss Official Gazette of Commerce.
 
-Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
-Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+###### Art. 13 Register
 
-PDO/PGI Ordinance
+<sup>1</sup> The Register of Designations of Origin and Geographical Indications shall be maintained by FOAG.
 
-–
-–
-–
-–
-–
+<sup>2</sup>
 
-910.12
+The Register shall contain:
 
-proof that it is not a generic name,
-description of the product’s history,
-the typical characteristics of the product derived from the «terroir»,
-description of the local, fair and consistently-applied procedures,
-the most important elements of the product’s specification (geographical area, description of the product and its main characteristics, description of the production method, certification body, labelling and
-traceability).
+- a. the name, the designation «PDO» (Protected Designation of Origin) or «PGI» (Protected Geographical Indication) and its number;
+- b. the name of the group;
+- c. the product specification;
+- d. the date of registration;
+- e. the date of publication of the registration.
 
-3 The application must be accompanied by the product specification and proof that
-the application has been approved by the representatives’ meeting of the group.27
+<sup>3</sup> Anyone may consult the Register and request extracts from it.
 
-Art. 7
+###### Art. 14 Applications to amend the product specification
 
-Product specification
+<sup>1</sup> For amendments to the product specification, the same procedure applies as for registrations.
 
-1 The product specification shall contain the following information:
+<sup>2</sup>
 
-a.
+The following amendments to the product specification shall be decided under the simplified procedure:
 
-the name of the product comprising the designation of origin or the geographical indication;
+- a. inclusion of new certification bodies or deletion of existing bodies;
+- b. amendment of specific elements of the labelling;
+- c. amendment of the description of the geographical area due to changes in the names of the geographical units, in particular in the case of commune mergers.[^37]
 
-b.
+<sup>3</sup> In the simplified procedure, opinions need not be obtained in accordance with Article 8, the decision need not be published in accordance with Article 9, and the objection procedure under Articles 10 and 11 does not apply.[^38]
 
-the definition of the geographical area;
+# Section 2a Cancellation Procedure[^39]
 
-c.28
+###### Art. 15[^40]
 
-a description of the product, in particular its raw materials and its principal
-physical, chemical, microbiological and organoleptic properties; for forestry
-products and processed forestry products, it contains a description of the
-type of wood and the physical or other characteristic properties.
+<sup>1</sup>
 
-d.
+FOAG shall cancel the registration of a protected name:
 
-a description of the production process;
+- a. on request, where the protected name is no longer used or where all users and the relevant cantons are no longer interested in maintaining the registration;
+- b. if it is established that compliance with the product specification of the protected name is no longer ensured for good reason;
+- c.[^41] i fit is no longer protected in its country of origin in accordance with Article 8*a*.
 
-e.29 the designation of one or more certification bodies and the minimum requirements for the control procedures;
-f.30 …
-2 It may also contain the following information:
+<sup>2</sup> In the case of a Swiss name or a trans-border name in terms of Article 8*a* paragraph 2, FOAG shall consult the relevant cantonal and federal authorities in advance. It shall hear the parties pursuant to Article 30*a* of the Federal Act of 20 December 1968[^42] on Administrative Procedure.[^43]
 
-27
-28
-29
-30
-31
+<sup>3</sup> Cancellation of the registration shall be published in the Swiss Official Gazette of Commerce.
 
-a.
+# Section 3 Protection
 
-specific elements of the labelling;
+###### Art. 16[^44] Unlawful use of the designations «AOC», «PDO» or «PGI» or similar designations
 
-b.
+<sup>1</sup> The designations «Registered Designation of Origin», «Protected Designation of Origin» and «Protected Geographical Indication» and their corresponding abbreviations (AOC, PDO, PGI) may not be used for products whose name has not been registered in accordance with this Ordinance.[^45]
 
-a description of any specific shape of the product;
+<sup>2</sup> The use of designations which are similar to those under paragraph 1 or misleading is also prohibited.
 
-c.
+<sup>3</sup> Paragraphs 1 and 2 also apply to products whose names, although registered, have not been certified in accordance with Article 18.[^46]
 
-elements of the packaging, where the applicant group is able to justify that
-the packaging is necessary in order to ensure product quality, as well as to
-guarantee traceability or control in the defined geographical area.31
+<sup>4</sup> Foreign names which are registered in their country of origin are reserved.
 
-Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
-Repealed by No I of the O of 14 Nov. 2007, with effect from 1 Jan. 2008 (AS 2007 6109).
-Inserted by No I of the O of 26 Nov. 2003 (AS 2003 4867). Amended by No I of the O of
-14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+###### Art. 16a[^47] Designations «AOC», «PDO» and «PGI»
 
-5
+<sup>1</sup> The designations «Registered Designation of Origin», «Protected Designation of Origin» and «Protected Geographical Indication» or their corresponding abbreviations (AOC, PDO, PGI) must be written in one of the official languages on the labelling of products whose name has been registered in accordance with this Ordinance.
 
-910.12
+<sup>2</sup> The designations and acronyms in paragraph 1 are optional for products whose names have been registered in accordance with Article 8*a*.
 
-General Support for Agriculture
+###### Art. 17 Scope of protection
 
-Art. 832
+<sup>1</sup>
 
-Opinions
+The direct or indirect commercial use of a protected name is prohibited:
 
-The FOAG shall call upon the relevant cantonal and federal authorities for their
-opinions.
-Art. 8a33
+- a. for similar products which do not meet the product specification;
+- b. for dissimilar products where such use relies on the reputation of the protected name.
 
-Procedure for the registration of names from other countries
+<sup>2</sup>
 
-1 Where the registration application is submitted by a group from a third country, it
+Paragraph 1 applies in particular where:
 
-must meet the requirements laid down in Articles 5 to 7 and contain proof that the
-name in question is protected in its country of origin.
-2 In the case of a name designating a trans-border geographical area or a traditional
+- a. the protected name is imitated or alluded to;
+- b. the protected name is translated;
+- c. the protected name is accompanied by an expression such as «style», «type», «method», «as produced in», «imitation», «using the recipe» or similar;
+- d. the origin of the product is indicated;
+- e.[^48] ...
 
-name connected to a trans-border geographical area, several groups may submit a
-joint application.
-3 The application shall be submitted to the FOAG in one of the three official lan-
+<sup>3</sup>
 
-guages, or accompanied by a certified translation into one of these languages, either
-by the applicant group directly or through the authorities of the third country in
-question. Where the application is written in another language, the FOAG may order
-a translation to be provided.
-4 Where the original name is not written in letters of the Latin alphabet, it must also
+The following are also prohibited:
 
-be transcribed into such letters.
-5 The FOAG shall obtain the opinion of the relevant federal authorities.34
+- a. any false or misleading indication as to its true origin, provenance, manufacturing process, nature or essential characteristics on the inner or outer packaging, advertising material or accompanying documentation of the product;
+- b. any use of a container or packaging which could give rise to a false impression as to the origin of the product;
+- c.[^49] any use of the specific shape of the product referred to in Article 7 (2) (b).
 
-Art. 9
+<sup>4</sup>
 
-Decision and publication
+No reference may be made to the use of a product with a protected name as an ingredient or component in or close to the specific name of a processed product if:
 
-1 The FOAG shall decide whether the application meets the requirements of Articles
+- a. the processed product contains other ingredients or components that are comparable with those with protected names; or
+- b. the ingredient or component does not add any essential characteristic to the processed product.[^50]
+- [tab] <sup>5</sup> In cases that are not prohibited by paragraph 4, if reference is made to the use of a product with a protected name, the graphical representation of a designation under Article 16*a* must not give the erroneous impression that the protected name is that of the processed product itself and not simply that of an ingredient or component.[^51]
 
-2–7.35
-2 If the FOAG approves the application, it shall publish its decision together with the
+###### Art. 17a[^52] Products which do not conform to the product specification
 
-most important elements of the product specification in the Swiss Official Gazette of
-Commerce.
-Art. 10
+<sup>1</sup> Products which fail to meet the requirements for the use of a registered designation of origin or geographical indication, but which have been legally marketed under such indications for at least five years prior to publication of the application for registration, may continue to be produced, packaged and labelled under this indication in accordance with previous legislation for a period of up to two years following publication of the registration. They may continue to be marketed for a period of up to three years following the aforesaid publication.
 
-Objections
+<sup>2</sup> If the product specification referred to in Article 14 (1) is amended, the products in question may continue to be produced, packaged, labelled and marketed under previous legislation for a period of up to two years following publication of the amendment.
 
-1 The following may object to the registration:
+# Section 4 Control Procedures and Enforcement[^53]
 
-32
-33
-34
-35
-36
+###### Art. 18 Designation of certification body
 
-6
+<sup>1</sup> Any person who uses a designation of origin or geographical indication must entrust the certification bodies listed in the product specification with control of the production, processing or refining of the product in question.[^54]
 
-a.
+<sup>1bis</sup> The name or the code number of the certification body must be indicated on the label or the packaging of the product with a PDO or PGI.[^55]
 
-persons asserting a legitimate interest;
+<sup>2</sup> The Federal Department of Economic Affairs, Education and Research[^56] shall lay down the minimum requirements for control procedures.[^57]
 
-b.36
+###### Art. 19[^58] Requirements and conditions for certification bodies
 
-the cantons, provided the case relates to a Swiss name, a trans-border name
-in terms of Article 8a paragraph 2 or a foreign name that is the same as or
-similar to that of a cantonal geographical unit.
+<sup>1</sup> Certification bodies that wish to carry out an activity pursuant to this Ordinance require authorisation from FOAG.
 
-Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019
-(AS 2019 155).
-Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019
-(AS 2019 155).
-Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019
-(AS 2019 155).
-Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+<sup>2</sup>
 
-PDO/PGI Ordinance
+FOAG shall grant authorisation in response to a request, provided the certification body:
 
-910.12
+- a. is accredited for its activities in accordance with the Accreditation and Designation Ordinance of 17 June 1996[^59] (AccDO). The scope of accreditation in respect of each name for which the certification body carries out control procedures must be extended to include the product in question;
+- b. has an organisational structure and a certification and monitoring procedure (standard control procedure) that sets out in particular the criteria to which the businesses that it controls are subject and a suitable plan for the measures to be taken in the event that irregularities are identified;
+- c. offers appropriate guarantees of objectivity and impartiality and has the qualified personnel and resources required to carry out its duties; and
+- d.
+  has and applies written procedures and templates for the following tasks:
+  - 1. establishing a risk-based strategy for controlling the company,
+  - 2. exchanging information with other certification bodies or third parties acting on their behalf and with the enforcement authorities,
+  - 3. complying with the directives issued by FOAG on the basis of Article 21*a* paragraph 5 in the event of irregularities,
+  - 4. complying with the provisions of the Federal Act of 19 June 1992[^60] on Data Protection.
 
-2 An objection must be submitted in writing to the FOAG within three months of
+<sup>3</sup> The certification bodies must also meet the requirements stipulated by the Federal Department of Economic Affairs, Education and Research on the basis of Article 18 paragraph 2.
 
-publication of the registration application.
-3 In particular, the following grounds for objection may be asserted:
+- [tab] <sup>4</sup> FOAG may suspend or withdraw authorisation if the certification body fails to meet the requirements and conditions. It shall inform the Swiss Accreditation Service about the decision without delay.
 
-a.
+###### Art. 19a[^61] Foreign certification bodies
 
-the name does not meet the requirements of Article 2 or 3;
+<sup>1</sup> Following consultation with the Swiss Accreditation Service, FOAG shall recognise foreign certification bodies as practising in Switzerland if the latter are able to show that they hold qualifications equivalent to those required in Switzerland.[^62]
 
-b.
+<sup>2</sup>
 
-the name is a generic name;
+The foreign certification bodies must in particular:
 
-c.
+- a. meet the requirements of Article 19 paragraph 2;
+- b. be familiar with the relevant Swiss legislation;
+- c. have their place of business in Switzerland.
 
-the group is not representative;
+<sup>3</sup> The request for recognition must demonstrate that the requirements set out in paragraphs 1 and 2 are met.
 
-d.37
+<sup>4</sup> Article 18 (3) of the Federal Act of 6 October 1995[^63] on Technical Barriers to Trade is reserved.
 
-the proposed registration would be disadvantageous to a trademark or to an
-entirely or partly homonymous name in longstanding use.
+<sup>5</sup>
 
-Art. 1138
+FOAG may make recognition subject to a time limit and conditions. In particular, the certification body may be required:
 
-Decision regarding an objection
+- a. to tolerate and support FOAG’s monitoring of activities carried out in Switzerland;
+- b. to report in detail to FOAG on activities in Switzerland;
+- c. to use data and information obtained through control activities exclusively for control purposes and to comply with the Swiss provisions on data protection;
+- d. to agree any changes in circumstances relevant to recognition in advance with FOAG;
+- e. to take out suitable liability insurance or establish adequate reserves.
 
-The FOAG shall take a decision regarding an objection after hearing the relevant
-cantonal and federal authorities.
-Art. 12
+<sup>6</sup> It may revoke recognition if the requirements, obligations and conditions are not met.
 
-Registration and publication
+###### Art. 20[^64] Notification of irregularities
 
-1 The name shall be entered in the Register of Designations of Origin and Geograph-
+The certification bodies shall notify FOAG, the cantonal chemist and the groups of any irregularities they find when carrying out control procedures.
 
-ical Indications where:
-a.
+###### Art. 21[^65] Implementation by FOAG
 
-there has been no objection within the time limit provided;
+<sup>1</sup> FOAG shall implement this Ordinance in accordance with the legislation on agriculture, unless foodstuffs are concerned.
 
-b.39 any objections and appeals have been rejected.
-2 Registration shall be published in the Swiss Official Gazette of Commerce.
+<sup>2</sup>
 
-Art. 13
+It is further required:
 
-Register
+- a. to maintain a list of accredited or recognised certification bodies for matters of relevance to this Ordinance;
+- b. to record established infringements and the penalties imposed;
+- c. to supervise the certification bodies (Art. 19 and 19*a*).
 
-1 The Register of Designations of Origin and Geographical Indications shall be
+<sup>3</sup> It may consult specialists.
 
-maintained by the FOAG.
-2 The Register shall contain:
+###### Art. 21a[^66] Monitoring the certification bodies
 
-a.
+<sup>1</sup>
 
-the name, the designation «PDO» (Protected Designation of Origin) or
-«PGI» (Protected Geographical Indication) and its number;
+FOAG’s monitoring activities include in particular:
 
-b.
+- a. assessing the internal procedures of certification bodies for controlling, managing and auditing control dossiers with regard to compliance with the requirements of this Ordinance;
+- b. reviewing the procedures in cases of non-conformity and for objections and appeals.
 
-the name of the group;
+<sup>2</sup> FOAG shall coordinate its monitoring activities with the activities of the SAS.
 
-c.
+<sup>3</sup> FOAG shall ensure as part of its monitoring activities that the requirements of Articles 19 and 19*a* paragraph 2 are met.
 
-the product specification;
+<sup>4</sup> ...[^67]
 
-d.
+<sup>5</sup> It may issue directives to the certification bodies. The directives shall also include a catalogue on the harmonisation of procedures of certification bodies in the event of irregularities.
 
-the date of registration;
+###### Art. 21b[^68] Annual inspection of the certification bodies
 
-e.
+<sup>1</sup> FOAG shall conduct an annual inspection of certification bodies accredited in Switzerland under Articles 19 and 19*a* unless this is guaranteed as part of accreditation.
 
-the date of publication of the registration.
+<sup>2</sup>
 
-3 Anyone may consult the Register and request extracts from it.
+In doing so, FOAG shall verify in particular whether the certification body has and applies written procedures and templates for the following duties:
 
-37
-38
-39
+- a. devising a risk-based strategy for the control of businesses;
+- b. exchanging information with other certification bodies or their third party agents and with the authorities entrusted with enforcement;
+- c. applying and following up the measures taken under Article 21*a* paragraph 5 in the event of irregularities or infringements;
+- d. complying with the provisions of the Federal Act of 19 June 1992[^69] on Data Protection.
 
-Amended by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
-Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019
-(AS 2019 155).
-Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+###### Art. 21c[^70] Enforcement by the cantons
 
-7
+<sup>1</sup> The cantonal food inspection agencies shall enforce Section 3 in accordance with the legislation on foodstuffs, subject to Article 21.
 
-910.12
+<sup>2</sup> They shall report any irregularities to FOAG and the certification bodies.
 
-General Support for Agriculture
+# Section 5 Final Provisions
 
-Art. 14
+###### Art. 22[^71]
 
-Applications to amend the product specification
+###### Art. 23[^72] Transitional provisions relating to the amendment of 14 November 2007
 
-1 For amendments to the product specification, the same procedure applies as for
+<sup>1</sup> Applications for registration which were pending when the amendment of 14 November 2007 comes into force shall be processed in accordance with the new legislation.
 
-registrations.
-2 The following amendments to the product specification shall be decided under the
+<sup>2</sup> Agricultural products and processed agricultural products which use a registered name may, in derogation from Article 16*a*, continue to be labelled under existing law until 1 June 2008, and be marketed until their expiry dates run out.
 
-simplified procedure:
-a.
+<sup>3</sup> The previous Article 17*a* applies to all registered names for which the transitional period has not yet expired.
 
-inclusion of new certification bodies or deletion of existing bodies;
+###### Art. 23a[^73] Transitional provisions to the Amendment of 11 November 2020
 
-b.
+<sup>1</sup> Article 5 paragraph 3 does not apply to names registered before the Amendment of 11 November 2020 comes into force.
 
-amendment of specific elements of the labelling;
+<sup>2</sup> In derogation from Article 18 paragraph 1<sup>bis</sup>, products with a registered name may be labelled until 31 December 2021 in accordance with the previous law.
 
-c.
+<sup>3</sup> Swiss certification bodies that are accredited under Article 19 paragraph 2 letter a and were already carrying out activities pursuant to this Ordinance before the Amendment of 11 November 2020 came into force are deemed to be authorised certification bodies under Article 19 paragraph 1.
 
-amendment of the description of the geographical area due to changes in the
-names of the geographical units, in particular in the case of commune mergers.40
+###### Art. 24 Amendment of current legislation
 
-3 In the simplified procedure, opinions need not be obtained in accordance with
+...[^74]
 
-Article 8, the decision need not be published in accordance with Article 9, and the
-objection procedure under Articles 10 and 11 does not apply.41
+###### Art. 25[^75]
 
-Section 2a
-
-Cancellation Procedure42
-
-Art. 1543
-1 The FOAG shall cancel the registration of a protected indication:
-
-a.
-
-on request, where the protected name is no longer used or where all users
-and the relevant cantons are no longer interested in maintaining the registration;
-
-b.
-
-if it is established that compliance with the product specification of the protected name is no longer ensured for good reason;
-
-c.44 i fit is no longer protected in its country of origin in accordance with Article 8a.
-2 In the case of a Swiss name or a trans-border name in terms of Article 8a para-
-
-graph 2, the FOAG shall consult the relevant cantonal and federal authorities in
-advance. It shall hear the parties pursuant to Article 30a of the Federal Act of 20
-December 196845 on Administrative Procedure.46
-3 Cancellation of the registration shall be published in the Swiss Official Gazette of
-
-Commerce.
-
-40
-41
-42
-43
-44
-45
-46
-
-8
-
-Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
-Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
-Inserted by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
-Repealed by No I 10 of the O of 7 Dec. 1998 (AS 1999 303). Amended by No I of the O
-of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
-Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
-SR 172.021
-Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019
-(AS 2019 155).
-
-PDO/PGI Ordinance
-
-910.12
-
-Section 3
-
-Protection
-
-Art. 1647
-
-Unlawful use of the designations «AOC», «PDO» or «PGI» or
-similar designations
-
-1 The designations «Registered Designation of Origin», «Protected Designation of
-
-Origin» and «Protected Geographical Indication» and their corresponding abbreviations (AOC, PDO, PGI) may not be used for products whose name has not been
-registered in accordance with this Ordinance.48
-2 The use of designations which are similar to those under paragraph 1 or misleading
-
-is also prohibited.
-3 Paragraphs 1 and 2 also apply to products whose names, although registered, have
-
-not been certified in accordance with Article 18.49
-4 Foreign names which are registered in their country of origin are reserved.
-
-Art. 16a50
-
-Designations «AOC», «PDO» and «PGI»
-
-1 The designations «Registered Designation of Origin», «Protected Designation of
-
-Origin» and «Protected Geographical Indication» or their corresponding abbreviations (AOC, PDO, PGI) must be written in one of the official languages on the
-labelling of products whose name has been registered in accordance with this Ordinance.
-2 The designations and acronyms in paragraph 1 are optional for products whose
-
-names have been registered in accordance with Article 8a.
-Art. 17
-
-Scope of protection
-
-1 The direct or indirect commercial use of a protected name is prohibited:
-
-a.
-
-for similar products which do not meet the product specification;
-
-b.
-
-for dissimilar products where such use relies on the reputation of the protected name.
-
-2 Paragraph 1 applies in particular where:
-
-47
-48
-49
-50
-
-a.
-
-the protected name is imitated or alluded to;
-
-b.
-
-the protected name is translated;
-
-c.
-
-the protected name is accompanied by an expression such as «style», «type»,
-«method», «as produced in», «imitation», «using the recipe» or similar;
-
-Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Inserted by No I of the O of 14 Nov. 2007 (AS 2007 6109). Amended by No I of the O of
-16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-
-9
-
-910.12
-d.
-
-General Support for Agriculture
-
-the origin of the product is indicated;
-
-e.51 the product is used as an ingredient or component.
-3 The following are also prohibited:
-
-a.
-
-any false or misleading indication as to its true origin, provenance, manufacturing process, nature or essential characteristics on the inner or outer packaging, advertising material or accompanying documentation of the product;
-
-b.
-
-any use of a container or packaging which could give rise to a false impression as to the origin of the product;
-
-c.52 any use of the specific shape of the product referred to in Article 7 (2) (b).
-Art. 17a53
-
-Products which do not conform to the product specification
-
-1 Products which fail to meet the requirements for the use of a registered designation
-
-of origin or geographical indication, but which have been legally marketed under
-such indications for at least five years prior to publication of the application for
-registration, may continue to be produced, packaged and labelled under this indication in accordance with previous legislation for a period of up to two years following
-publication of the registration. They may continue to be marketed for a period of up
-to three years following the aforesaid publication.
-2 If the product specification referred to in Article 14 (1) is amended, the products in
-
-question may continue to be produced, packaged, labelled and marketed under
-previous legislation for a period of up to two years following publication of the
-amendment.
-
-Section 4
-
-Control Procedures and Enforcement54
-
-Art. 18
-
-Designation of certification body
-
-1 Any person who uses a designation of origin or geographical indication must
-
-entrust the certification bodies listed in the product specification with control of the
-production, processing or refining of the product in question.55
-2 The Federal Department of Economic Affairs, Education and Research56 shall lay
-
-down the minimum requirements for control procedures.57
-
-51
-52
-53
-54
-55
-56
-57
-
-10
-
-Inserted by No I of the O of 29 Oct. 2014 (AS 2014 3903). Amended by No I of the O of
-16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-Inserted by No I of the O of 12 Jan. 2000 (AS 2000 379). Amended by No I of the O of
-16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-The name of this administrative unit was amended in application of Art. 16 para. 3 of the
-Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013.
-Inserted by No I 10 of the O of 7 Dec. 1998 (AS 1999 303).
-
-PDO/PGI Ordinance
-
-Art. 1958
-
-910.12
-
-Requirements for certification bodies
-
-1 Certification bodies must be accredited for their activities in accordance with the
-
-Accreditation and Designation Ordinance of 17 June 199659 (AccDO). Their scope
-of accreditation in respect of each name for which the certification bodies carry out
-control procedures must be extended to include the product in question.
-2 Certification bodies must meet the following requirements:
-
-a.
-
-They must have an organisational structure and a certification and monitoring procedure (standard control procedure) that sets out in particular the criteria to which the businesses they control are subject and a suitable plan for
-the measures to be taken in the event that irregularities are identified.
-
-b.
-
-They must offer appropriate guarantees of objectivity and impartiality and
-have the qualified personnel and resources required to carry out their duties.
-
-Art. 19a60
-
-Foreign certification bodies
-
-1 Following consultation with the Swiss Accreditation Service (SAS), the FOAG
-
-shall recognise foreign certification bodies as practising in Switzerland if the latter
-are able to show that they hold qualifications equivalent to those required in Switzerland.
-2 The foreign certification bodies must in particular:
-
-a.
-
-meet the requirements of Article 19 paragraph 2;
-
-b.
-
-be familiar with the relevant Swiss legislation
-
-c.
-
-have their place of business in Switzerland.
-
-3 The request for recognition must demonstrate that the requirements set out in
-
-paragraphs 1 and 2 are met.
-4 Article 18 (3) of the Federal Act of 6 October 199561 on Technical Barriers to
-
-Trade is reserved.
-5 The FOAG may make recognition subject to a time limit and conditions. In partic-
-
-ular, the certification body may be required:
-
-58
-59
-60
-61
-
-a.
-
-to tolerate and support the FOAG’s monitoring of activities carried out in
-Switzerland;
-
-b.
-
-to report in detail to the FOAG on activities in Switzerland;
-
-c.
-
-to use data and information obtained through control activities exclusively
-for control purposes and to comply with the Swiss provisions on data protection;
-
-d.
-
-to agree any changes in circumstances relevant to recognition in advance
-with the FOAG;
-
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-SR 946.512
-Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-SR 946.51
-
-11
-
-910.12
-e.
-
-General Support for Agriculture
-
-to take out suitable liability insurance or establish adequate reserves.
-
-6 It may revoke recognition if the requirements, obligations and conditions are not
-
-met.
-Art. 2062
-
-Notification of irregularities
-
-The certification bodies shall notify the FOAG, the cantonal chemist and the groups
-of any irregularities they find when carrying out control procedures.
-Art. 2163
-
-Implementation by the FOAG
-
-1 The FOAG shall implement this Ordinance in accordance with the legislation on
-
-agriculture, unless foodstuffs are concerned.
-2 It is further required:
-
-a.
-
-to maintain a list of accredited or recognised certification bodies for matters
-of relevance to this Ordinance;
-
-b.
-
-to record established infringements and the penalties imposed;
-
-c.
-
-to supervise the certification bodies (Art. 19 and 19a).
-
-3 It may consult specialists.
-
-Art. 21a64
-
-Monitoring the certification bodies
-
-1 The FOAG’s monitoring activities include in particular:
-
-a.
-
-assessing the internal procedures of certification bodies for controlling,
-managing and auditing control dossiers with regard to compliance with the
-requirements of this Ordinance;
-
-b.
-
-reviewing the procedures in cases of non-conformity and for objections and
-appeals.
-
-2 The FOAG shall coordinate its monitoring activities with the activities of the SAS.
-3 The FOAG shall ensure as part of its monitoring activities that the requirements of
-
-Articles 19 and 19a paragraph 2 are met.
-4 It may request the SAS to suspend or revoke accreditation in terms of Article 21
-
-AccDO65 in respect of matters relevant to this Ordinance if a certification body fails
-to comply with the provisions or does not meet the requirements of this Ordinance.
-5 It may issue directives to the certification bodies. The directives shall also include
-
-a catalogue on the harmonisation of procedures of certification bodies in the event of
-irregularities.
-
-62
-63
-64
-65
-
-12
-
-Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
-Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-SR 946.512
-
-PDO/PGI Ordinance
-
-Art. 21b66
-
-910.12
-
-Annual inspection of the certification bodies
-
-1 The FOAG shall conduct an annual inspection of certification bodies accredited in
-
-Switzerland under Articles 19 and 19a unless this is guaranteed as part of accreditation.
-2 In doing so, the FOAG shall verify in particular whether the certification body has
-
-and applies written procedures and templates for the following duties:
-a.
-
-devising a risk-based strategy for the control of businesses;
-
-b.
-
-exchanging information with other certification bodies or their third party
-agents and with the authorities entrusted with enforcement;
-
-c.
-
-applying and following up the measures taken under Article 21a paragraph 5
-in the event of irregularities or infringements;
-
-d.
-
-complying with the provisions of the Federal Act of 19 June 199267 on Data
-Protection.
-
-Art. 21c68
-
-Enforcement by the cantons
-
-1 The cantonal food inspection agencies shall enforce Section 3 in accordance with
-
-the legislation on foodstuffs, subject to Article 21.
-2 They shall report any irregularities to the FOAG and the certification bodies.
-
-Section 5
-
-Final Provisions
-
-Art. 2269
-Art. 2370
-
-Transitional provisions relating to the amendment of 14 November
-2007.
-
-1 Applications
-
-for registration which were pending when the amendment of 14
-November 2007 comes into force shall be processed in accordance with the new
-legislation.
-
-2 Agricultural products and processed agricultural products which use a registered
-
-name may, in derogation from Article 16a, continue to be labelled under existing
-law until 1 June 2008, and be marketed until their expiry dates run out.
-3 The previous Article 17a applies to all registered names for which the transitional
-
-period has not yet expired.
-
-66
-67
-68
-69
-70
-
-Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-SR 235.1
-Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019
-(AS 2019 155).
-Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-
-13
-
-910.12
-Art. 24
-
-General Support for Agriculture
-
-Amendment of current legislation
-
-…71
-Art. 2572
-Art. 2673
-
-Commencement
+###### Art. 26[^76] Commencement
 
 This Ordinance comes into force on 1 July 1997.
 
-71
-72
-73
+Annex
 
-14
-
-The amendments may be consulted under AS 1997 1198.
-Repealed by No I of the O of 12 Jan. 2000, with effect from 1 Jan. 2000 (AS 2000 379).
-Amended by No III para. 2 No 2 of the O of 27 March 2002, in force since 1 May 2002
-(AS 2002 573).
-
-PDO/PGI Ordinance
-
-910.12
-Annex74
-
-74
-
-Repealed by No I 10 of the O of 7 Dec. 1998, with effect from 1 Jan. 1999
-(AS 1999 303).
-
-15
-
-910.12
-
-16
-
-General Support for Agriculture
+[^1]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^2]: SR 910.1
+[^3]: SR 921.0
+[^4]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^5]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^6]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^7]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^8]: SR 916.140
+[^9]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^10]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^11]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^12]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^13]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^14]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^15]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^16]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^17]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^18]: Inserted by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
+[^19]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^20]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008(AS 2007 6109).
+[^21]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^22]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^23]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^24]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^25]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^26]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^27]: Repealed by No I of the O of 14 Nov. 2007, with effect from 1 Jan. 2008 (AS 2007 6109).
+[^28]: Inserted by No I of the O of 26 Nov. 2003 (AS 2003 4867). Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^29]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
+[^30]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^31]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
+[^32]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
+[^33]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^34]: Amended by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
+[^35]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
+[^36]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^37]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^38]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^39]: Inserted by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
+[^40]: Repealed by No I 10 of the O of 7 Dec. 1998 (AS 1999 303). Amended by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 4867).
+[^41]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^42]: SR 172.021
+[^43]: Amended by Annex No 5 of the O of 14 Dec. 2018, in force since 1 Feb. 2019 (AS 2019 155).
+[^44]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^45]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^46]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^47]: Inserted by No I of the O of 14 Nov. 2007 (AS 2007 6109). Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^48]: Inserted by No I of the O of 29 Oct. 2014 (AS 2014 3903). Repealed by No I of the O of 11 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 5445).
+[^49]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^50]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^51]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^52]: Inserted by No I of the O of 12 Jan. 2000 (AS 2000 379). Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^53]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^54]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^55]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^56]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013.
+[^57]: Inserted by No I 10 of the O of 7 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 303).
+[^58]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^59]: SR 946.512
+[^60]: SR 235.1
+[^61]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^62]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^63]: SR 946.51
+[^64]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^65]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^66]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^67]: Repealed by No I of the O of 11 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 5445).
+[^68]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^69]: SR 235.1
+[^70]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^71]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
+[^72]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^73]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^74]: The amendment may be consulted under AS 1997 1198.
+[^75]: Repealed by No I of the O of 12 Jan. 2000, with effect from 1 Jan. 2000 (AS 2000 379).
+[^76]: Amended by No III para. 2 No 2 of the O of 27 March 2002, in force since 1 May 2002 (AS 2002 573).
