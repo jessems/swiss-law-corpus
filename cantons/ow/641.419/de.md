@@ -3,270 +3,125 @@ jurisdiction: "OW"
 number: "641.419"
 title: "Ausführungsbestimmungen über den Steuerbezug"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/67359/de"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.419/versions/1889/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13129"
-format: "pdf"
+format: "lexwork"
 ---
 
 641.419
-Ausführungsbestimmungen
-über den Steuerbezug
-vom 18. Dezember 2001 (Stand 1. Januar 2017)
+
+Ausführungsbestimmungen<br>über den Steuerbezug
+
+vom 18.12.2001 (Stand 01.01.2021)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 60, Artikel 64 Absatz 1 und Artikel 65 der Vollziehungsverordnung zum Steuergesetz (VV zum StG) vom 18. November 19941), *
+
+gestützt auf Artikel 60, Artikel 64 Absatz 1 und Artikel 65 der Vollziehungsverordnung zum Steuergesetz vom 18. November 1994[^1], \*
+
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
 
-Abrechnung der Steueranteile
+# 1. Allgemeine Bestimmungen
 
-1
+###### Art. 1 Abrechnung der Steueranteile
 
-Die Abrechnung über die in Rechnung gestellten Steuern und Zahlungen
-sowie die Gutschriften wird den Einwohnergemeinden monatlich zugestellt. Sie erhalten jährlich eine detaillierte Liste über die ausstehenden
-Steuerdebitoren sowie bewilligte Steuererlasse ihrer Gemeinde. *
-2
+<sup>1</sup> Die Abrechnung über die in Rechnung gestellten Steuern und Zahlungen sowie die Gutschriften wird den Einwohnergemeinden monatlich zugestellt. Sie erhalten jährlich eine detaillierte Liste über die ausstehenden Steuerdebitoren sowie bewilligte Steuererlasse ihrer Gemeinde. \*
 
-Die Finanzverwaltung leitet für die zum Bezug übernommenen Debitoren diejenigen Beträge an die Einwohnergemeinden weiter, die sie selber
-einziehen konnte. Es erfolgt keine Bevorschussung.
-3
+<sup>2</sup> Die Finanzverwaltung leitet für die zum Bezug übernommenen Debitoren diejenigen Beträge an die Einwohnergemeinden weiter, die sie selber einziehen konnte. Es erfolgt keine Bevorschussung.
 
-Die Aufteilung der Kirchensteuern der juristischen Personen erfolgt nach
-Anzahl der den Konfessionen angehörigen Steuerpflichtigen der einzelnen Gemeinden.
-Art. 2
+<sup>3</sup> Die Aufteilung der Kirchensteuern der juristischen Personen erfolgt nach Anzahl der den Konfessionen angehörigen Steuerpflichtigen der einzelnen Gemeinden.
 
-Abschreibungen
+###### Art. 2 Abschreibungen
 
-1
+<sup>1</sup> Steuerforderungen werden abgeschrieben, wenn deren Einbringung nicht mehr möglich ist. Liegen Verlustscheine vor, so werden periodische Kontrollen über allfällige Wiedergeltendmachung von abgeschriebenen Steuerforderungen vorgenommen.
 
-Steuerforderungen werden abgeschrieben, wenn deren Einbringung
-nicht mehr möglich ist. Liegen Verlustscheine vor, so werden periodische
-Kontrollen über allfällige Wiedergeltendmachung von abgeschriebenen
-Steuerforderungen vorgenommen.
+###### Art. 3 Zinsberechnung
 
-1)
+<sup>1</sup> Liegen provisorische Rechnungen vor, so sind diese innert 30 Tagen ab Fälligkeit auf den Verfalltag zu bezahlen. Ab dem Verfalltag gilt zu Lasten der Steuerpflichtigen der Ausgleichszinssatz auf der provisorischen Rechnung. Ein Ausgleichszins zu Lasten der Steuerpflichtigen von unter Fr. 50.– pro Steuerjahr oder Steuerfall wird nicht in Rechnung gestellt und abgeschrieben. \*
 
-GDB 641.41
+<sup>2</sup> Provisorische Rechnungen, die nicht innert 30 Tagen bezahlt werden, werden gemahnt. Werden die geschuldeten Beträge auch nach der Mahnung nicht bezahlt, so ist die Betreibung einzuleiten.
 
-OGS 2001, 80
+<sup>3</sup> Die Ausgleichs- und Verzugszinsen werden im gleichen Verhältnis wie die der Zinsforderung zu Grunde liegende Steuerforderung auf Kanton und Gemeinden verteilt.
 
-641.419
-Art. 3
+<sup>4</sup> Verzugszinsen zu Lasten der Steuerpflichtigen unter Fr. 20.– pro Steuerjahr oder Steuerfall (bei nicht periodischen Steuern) werden nicht in Rechnung gestellt und abgeschrieben.
 
-Zinsberechnung
+###### Art. 3a \* Inkassogebühr
 
-1
+<sup>1</sup> Für die Einleitung eines Betreibungsverfahrens ist eine Gebühr von Fr. 80.– zu bezahlen.
 
-Liegen provisorische Rechnungen vor, so sind diese innert 30 Tagen ab
-Fälligkeit auf den Verfalltag zu bezahlen. Ab dem Verfalltag gilt zu Lasten
-der Steuerpflichtigen der Ausgleichszinssatz auf der provisorischen Rechnung. Ausgleichszins zu Lasten der Steuerpflichtigen unter Fr. 20.– pro
-Steuerjahr oder Steuerfall (bei nicht periodischen Steuern) wird nicht in
-Rechnung gestellt und abgeschrieben. *
-2
+<sup>2</sup> Für besonders umfangreiche oder aufwändige Verfahren kann die Gebühr bis Fr. 150.– erhöht werden.
 
-Provisorische Rechnungen, die nicht innert 30 Tagen bezahlt werden,
-werden gemahnt. Werden die geschuldeten Beträge auch nach der Mahnung nicht bezahlt, so ist die Betreibung einzuleiten.
-3
+###### Art. 4 Verlustscheine
 
-Die Ausgleichs- und Verzugszinsen werden im gleichen Verhältnis wie
-die der Zinsforderung zu Grunde liegende Steuerforderung auf Kanton
-und Gemeinden verteilt.
-4
+<sup>1</sup> Allfällige Erträge aus der Bewirtschaftung von Verlustscheinen werden im gleichen Verhältnis wie die dem Verlustschein zu Grunde liegende Steuerforderung aufgeteilt.
 
-Verzugszinsen zu Lasten der Steuerpflichtigen unter Fr. 20.– pro Steuerjahr oder Steuerfall (bei nicht periodischen Steuern) werden nicht in Rechnung gestellt und abgeschrieben.
-Art. 3a *
+# 2. Organisation
 
-Inkassogebühr
+###### Art. 5 Finanzdepartement
 
-1
+<sup>1</sup> Das Finanzdepartement:
 
-Für die Einleitung eines Betreibungsverfahrens ist eine Gebühr von Fr.
-80.– zu bezahlen.
-2
+- a. ist für den Steuerbezug und die Ablieferung an die Gemeinden zuständig;
+- b. \* …
+- c. \* entscheidet über das Abschreiben von Steuerforderungen (ausgenommen Zinskosten nach Art. 3 dieser Ausführungsbestimmungen), sofern kein Verlustschein vorliegt und sie Fr. 10 000.– übersteigen oder bei Vorliegen von Verlustscheinen, wenn die Steuerforderungen aber insgesamt Fr. 50 000.– übersteigen.
 
-Für besonders umfangreiche oder aufwändige Verfahren kann die Gebühr bis Fr. 150.– erhöht werden.
-Art. 4
+###### Art. 6 Finanzverwaltung
 
-Verlustscheine
+<sup>1</sup> Die Finanzverwaltung ist zuständig:
 
-1
+- a. \* für den Erlass von Steuerforderungen;
+- b. für das Abschreiben von Steuerforderungen, sofern nicht das Finanzdepartement zuständig erklärt ist;
+- c. in allen übrigen Fällen, sofern nicht eine andere kantonale Vollzugsbehörde damit beauftragt ist.
 
-Allfällige Erträge aus der Bewirtschaftung von Verlustscheinen werden
-im gleichen Verhältnis wie die dem Verlustschein zu Grunde liegende
-Steuerforderung aufgeteilt.
-2. Organisation
-Art. 5
-1
+# 3. Schlussbestimmungen
 
-Finanzdepartement
+###### Art. 7 Aufhebung bisherigen Rechts
 
-Das Finanzdepartement:
-a.
-ist für den Steuerbezug und die Ablieferung an die Gemeinden zuständig;
-b. * …
+<sup>1</sup> Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über den Steuerbezug und die Kosten der kantonalen Steuerverwaltung vom 30. Januar 2001[^2] aufgehoben.
 
-2
+###### Art. 8 Inkrafttreten
 
-641.419
-c. * entscheidet über das Abschreiben von Steuerforderungen (ausgenommen Zinskosten nach Art. 3 dieser Ausführungsbestimmungen),
-sofern kein Verlustschein vorliegt und sie Fr. 10 000.– übersteigen
-oder bei Vorliegen von Verlustscheinen, wenn die Steuerforderungen aber insgesamt Fr. 50 000.– übersteigen.
-Art. 6
+<sup>1</sup> Diese Ausführungsbestimmungen treten auf den 1. Januar 2002 in Kraft.
 
-Finanzverwaltung
+**Informationen zum Erlass**
 
-1
-
-Die Finanzverwaltung ist zuständig:
-a. * für den Erlass von Steuerforderungen;
-b.
-für das Abschreiben von Steuerforderungen, sofern nicht das Finanzdepartement zuständig erklärt ist;
-c.
-in allen übrigen Fällen, sofern nicht eine andere kantonale Vollzugsbehörde damit beauftragt ist.
-3. Schlussbestimmungen
-Art. 7
-
-Aufhebung bisherigen Rechts
-
-1
-
-Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über den Steuerbezug und die Kosten der kantonalen Steuerverwaltung vom 30. Januar 20012) aufgehoben.
-Art. 8
-1
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten auf den 1. Januar 2002 in Kraft.
-
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2001, 80
+
 geändert durch:
-- Nachtrag vom 15. Oktober 2013, in Kraft seit 1. Januar 2014 (OGS
-2013, 45),
-- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
 
-2)
-
-OGS 2001, 12
-3
-
-641.419
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-18.12.2001
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-08.11.2016
-08.11.2016
-
-01.01.2002
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2017
-01.01.2017
-
-Erlass
-Art. 1 Abs. 1
-Art. 3 Abs. 1
-Art. 5 Abs. 1, b.
-Art. 5 Abs. 1, c.
-Art. 6 Abs. 1, a.
-Ingress
-Art. 3a
-
-Erstfassung
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
+- Nachtrag vom 15. Oktober 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 45),
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
+- Nachtrag vom 3. November 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 48)
 
 OGS 2001, 80
-OGS 2013, 45
-OGS 2013, 45
-OGS 2013, 45
-OGS 2013, 45
-OGS 2013, 45
-OGS 2016, 64
-OGS 2016, 64
 
-4
+# Änderungstabelle - Nach Beschluss
 
-641.419
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 18.12.2001 | 01.01.2002 | Erlass | Erstfassung | OGS 2001, 80 |
+| 15.10.2013 | 01.01.2014 | Art. 1 Abs. 1 | geändert | OGS 2013, 45 |
+| 15.10.2013 | 01.01.2014 | Art. 3 Abs. 1 | geändert | OGS 2013, 45 |
+| 15.10.2013 | 01.01.2014 | Art. 5 Abs. 1, b. | aufgehoben | OGS 2013, 45 |
+| 15.10.2013 | 01.01.2014 | Art. 5 Abs. 1, c. | geändert | OGS 2013, 45 |
+| 15.10.2013 | 01.01.2014 | Art. 6 Abs. 1, a. | geändert | OGS 2013, 45 |
+| 08.11.2016 | 01.01.2017 | Ingress | geändert | OGS 2016, 64 |
+| 08.11.2016 | 01.01.2017 | Art. 3a | eingefügt | OGS 2016, 64 |
+| 03.11.2020 | 01.01.2021 | Art. 3 Abs. 1 | geändert | OGS 2020, 48 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.12.2001 | 01.01.2002 | Erstfassung | OGS 2001, 80 |
+| Ingress | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
+| Art. 1 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
+| Art. 3 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
+| Art. 3 Abs. 1 | 03.11.2020 | 01.01.2021 | geändert | OGS 2020, 48 |
+| Art. 3a | 08.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 64 |
+| Art. 5 Abs. 1, b. | 15.10.2013 | 01.01.2014 | aufgehoben | OGS 2013, 45 |
+| Art. 5 Abs. 1, c. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
+| Art. 6 Abs. 1, a. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Ingress
-Art. 1 Abs. 1
-Art. 3 Abs. 1
-Art. 3a
-Art. 5 Abs. 1, b.
-Art. 5 Abs. 1, c.
-Art. 6 Abs. 1, a.
-
-18.12.2001
-08.11.2016
-15.10.2013
-15.10.2013
-08.11.2016
-15.10.2013
-15.10.2013
-15.10.2013
-
-01.01.2002
-01.01.2017
-01.01.2014
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2014
-01.01.2014
-
-Erstfassung
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-
-OGS 2001, 80
-OGS 2016, 64
-OGS 2013, 45
-OGS 2013, 45
-OGS 2016, 64
-OGS 2013, 45
-OGS 2013, 45
-OGS 2013, 45
-
-5
+[^1]: GDB 641.41
+[^2]: OGS 2001, 12
