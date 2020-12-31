@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AI"
 number: "832.501"
-title: "Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung"
+title: "Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/5310/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192509/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "pdf"
 ---
@@ -14,9 +14,10 @@ Kanton Appenzell Innerrhoden
 832.501
 
 Standeskommissionsbeschluss über die
-Prämienverbilligung in der
-Krankenversicherung
-vom 2. April 1996 (Stand 1. Januar 2020)
+individuelle Prämienverbilligung in der
+Krankenversicherung *
+(StKB IPV)
+vom 2. April 1996 (Stand 1. Januar 2021)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf das Bundesgesetz über die Krankenversicherung vom 18. März
 1994 (KVG) und die Verordnung zum Bundesgesetz über die Krankenversicherung vom 30. Oktober 1995 (VKVG) sowie den Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung
@@ -221,10 +222,22 @@ mit einem ergänzend ordentlichen oder nachträglich ordentlichen Steuerverfahre
 1
 
 Bezüger von Ergänzungsleistungen zu einer AHV- oder IV-Rente erhalten
-die volle Durchschnittsprämie erstattet, Bezüger von Sozialhilfe die volle
-Richtprämie. Die Ausgleichskasse meldet der zuständigen Amtsstelle monatlich die Bezüger von Ergänzungsleistungen, das Sozialamt jährlich die
-Bezüger von Sozialhilfeleistungen.
+den tiefsten der folgenden Beträge: *
 2
+
+a*
+b*
+c*
+
+Betrag der jährlichen Ergänzungsleistungen;
+Betrag der regionalen Durchschnittsprämie;
+Betrag der tatsächlichen Prämie für die obligatorische Krankenversicherung.
+
+Die Ausgleichskasse meldet der zuständigen Amtsstelle monatlich die Bezüger von Ergänzungsleistungen und die Höhe der Prämienverbilligung
+Bezüger von Sozialhilfe erhalten die volle Richtprämie, jedoch maximal
+die tatsächliche Prämie. Das Sozialamt meldet der zuständigen Amtsstelle
+jährlich die Bezüger von Sozialhilfeleistungen. *
+2bis
 
 Neuzuzüger aus dem Ausland, die nicht während des ganzen Kalenderjahres, für das die Prämienverbilligung bestimmt ist, der Versicherungspflicht
 für die Krankenpflegeversicherung unterliegen, haben Anrecht auf den ProRata-Anteil des Prämienverbilligungsbeitrages.
@@ -250,16 +263,18 @@ gemäss Art. 6 Abs. 2;
 Asylsuchende und vorläufig aufgenommene Personen ohne Flüchtlingsstatus, solange sie Sozialhilfe beziehen oder in einer kantonalen
 Unterkunft wohnen.
 
+5
+
+832.501
+
+Kanton Appenzell Innerrhoden
+
 Bei Personen mit einer Änderung des Zivilstandes im Vorjahr und bei Erwachsenen, deren massgebendes Gesamteinkommen im Vorvorjahr des
 Anspruchsjahres unter Fr. 12'000.-- lag, wird für die Ermittlung des massgebenden Gesamteinkommens auf die rechtskräftige definitive Steuerveranlagung für das Vorjahr gewartet und der Anspruch auf dieser Grundlage berechnet.
 5
 
-5
-
-832.501
 Art. 6a *
 
-Kanton Appenzell Innerrhoden
 Personen nach Art. 65a KVG *
 
 Für anspruchsberechtigte Personen mit Wohnsitz in einem Staat gemäss
@@ -295,6 +310,12 @@ Personen, die Anspruch auf Prämienverbilligung erheben, ihre gesetzlichen oder 
 Soweit erforderlich, haben sie Behörden und Institutionen zur Auskunftserteilung zu ermächtigen.
 1
 
+6
+
+Kanton Appenzell Innerrhoden
+
+832.501
+
 Die Verwaltungs- und Rechtspflegeorgane des Kantons und der Gemeinwesen, die Versicherer sowie Stellen oder Personen, die anspruchsberechtigte Personen unterstützen, haben den zuständigen Organen die erforderlichen Auskünfte kostenlos zu erteilen und die nötigen Unterlagen einzureichen.
 2
 
@@ -306,12 +327,7 @@ Die Vollzugsstelle kann mit den Versicherern sämtliche für die Aufgabenerfüll
 zusätzlicher Meldeprozesse erlaubt. *
 4
 
-6
-
-Kanton Appenzell Innerrhoden
 Art. 9 *
-
-832.501
 
 Schweigepflicht
 
@@ -345,6 +361,12 @@ den Versicherern gemäss Art. 65 KVG ausbezahlt und den Berechtigten von
 den Versicherern gutgeschrieben.
 1
 
+7
+
+832.501
+
+Kanton Appenzell Innerrhoden
+
 Art. 11a * Provisorische Verfügung
 Personen, welche nachweisen können, dass sie für die Zeit bis zur definitiven Verfügung auf die Prämienverbilligung angewiesen sind, können beim
 Gesundheitsamt unter Einreichung der erforderlichen Unterlagen ein Gesuch um eine provisorische Verfügung stellen.
@@ -359,11 +381,6 @@ Art. 12
 Steuerbefreiung
 
 Leistungen nach diesem Beschluss sind nicht steuerpflichtig.
-7
-
-832.501
-
-Kanton Appenzell Innerrhoden
 
 Art. 12a * …
 Art. 13
@@ -397,11 +414,22 @@ nach der Eröffnung beim Gesundheits- und Sozialdepartement schriftlich Einsprac
 Die Einsprache ist zu begründen, und allfällige Beweismittel sind beizulegen oder, sofern dies nicht möglich ist, zu nennen.
 2
 
+8
+
+Kanton Appenzell Innerrhoden
+
+832.501
+
 Gegen Einspracheentscheide kann bei der Standeskommission Rekurs geführt werden.
 3
 
 V. Schlussbestimmung
 Art. 15b * …
+Art. 15c * Übergangsregelung Ergänzungsleistungen
+Personen, deren Anspruch auf Ergänzungsleistungen sich gemäss Bundesrecht noch nach bisherigem Recht richtet, erhalten für diese Zeit die volle
+Durchschnittsprämie.
+1
+
 Art. 16 *
 
 Inkrafttreten
@@ -410,40 +438,34 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission in
 Kraft.
 1
 
-8
-
-Kanton Appenzell Innerrhoden
-
-832.501
-
 A1. Anhang
 Art. A1-1 *
 1
 
-Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2020 gilt: *
+Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2021 gilt: *
 
 1. *
 
 2.
 
-Die Richtprämien betragen für das Jahr 2020:
+Die Richtprämien betragen für das Jahr 2021:
 a) *
-für Kinder (Jahrgang 2002 und jünger) Fr. 815.--;
+für Kinder (Jahrgang 2003 und jünger) Fr. 839.--;
 b) *
-für junge Erwachsene (Jahrgang 1995 bis 2001) Fr. 2'673.--;
+für junge Erwachsene (Jahrgang 1996 bis 2002) Fr. 2'779.--;
 c) *
-für Erwachsene (Jahrgang 1994 und älter) Fr. 3'563.--.
+für Erwachsene (Jahrgang 1995 und älter) Fr. 3'487.--.
 Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie
 folgt festgelegt:
 a) *
-8% bei einem massgebenden Gesamteinkommen unter
+7% bei einem massgebenden Gesamteinkommen unter
 Fr. 40'000.--;
 b) *
-13% bei einem massgebenden Gesamteinkommen von
+12% bei einem massgebenden Gesamteinkommen von
 Fr. 80'000.-- und darüber;
 c) *
 dazwischen steigt der Selbstbehalt schrittweise um 0.125%
-pro Fr. 1'000.-- von 8% auf 13%.
+pro Fr. 1'000.-- von 7% auf 12%.
 
 9
 
@@ -1563,6 +1585,160 @@ geändert
 
 2019-42
 
+17.11.2020
+
+01.01.2021
+
+Erlasstitel
+
+geändert
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. 6 Abs. 2
+
+geändert
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. 6 Abs. 2, a
+
+eingefügt
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. 6 Abs. 2, b
+
+eingefügt
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. 6 Abs. 2, c
+
+eingefügt
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. 6 Abs. 2bis
+
+eingefügt
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. 15c
+
+eingefügt
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. A1-1 Abs. 1
+
+geändert
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. A1-1 Abs. 1, 1. geändert
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. A1-1 Abs. 1,
+1., a)
+
+geändert
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. A1-1 Abs. 1,
+1., b)
+
+geändert
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. A1-1 Abs. 1,
+1., c)
+
+geändert
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. A1-1 Abs. 1,
+2., a)
+
+geändert
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. A1-1 Abs. 1,
+2., b)
+
+geändert
+
+2020-45
+
+17.11.2020
+
+01.01.2021
+
+Art. A1-1 Abs. 1,
+2., c)
+
+geändert
+
+2020-45
+
 13
 
 832.501
@@ -1589,6 +1765,16 @@ Erlass
 Erstfassung
 
 -
+
+Erlasstitel
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
 
 Ingress
 
@@ -1880,16 +2066,6 @@ aufgehoben
 
 2019-4
 
-Art. 5 Abs. 5, b)
-
-16.04.2019
-
-01.01.2019
-
-aufgehoben
-
-2019-4
-
 14
 
 832.501
@@ -1904,6 +2080,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 5 Abs. 5, b)
+
+16.04.2019
+
+01.01.2019
+
+aufgehoben
+
+2019-4
 
 Art. 5 Abs. 5, c)
 
@@ -2045,6 +2231,56 @@ geändert
 
 -
 
+Art. 6 Abs. 2
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
+
+Art. 6 Abs. 2, a
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-45
+
+Art. 6 Abs. 2, b
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-45
+
+Art. 6 Abs. 2, c
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-45
+
+Art. 6 Abs. 2bis
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-45
+
 Art. 6a
 
 28.05.2002
@@ -2185,6 +2421,22 @@ aufgehoben
 
 -
 
+15
+
+832.501
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 13 Abs. 2
 
 30.08.2005
@@ -2245,22 +2497,6 @@ eingefügt
 
 2019-4
 
-15
-
-832.501
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
 Art. 15b
 
 05.11.2019
@@ -2270,6 +2506,16 @@ Art. 15b
 aufgehoben
 
 2019-42
+
+Art. 15c
+
+17.11.2020
+
+01.01.2021
+
+eingefügt
+
+2020-45
 
 Art. 16
 
@@ -2531,6 +2777,21 @@ geändert
 
 -
 
+16
+
+832.501
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. A1-1 Abs. 1
 
 04.12.2018
@@ -2550,6 +2811,16 @@ Art. A1-1 Abs. 1
 geändert
 
 2019-42
+
+Art. A1-1 Abs. 1
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
 
 Art. A1-1 Abs. 1, 1. 04.12.2018
 
@@ -2567,31 +2838,24 @@ geändert
 
 2019-42
 
+Art. A1-1 Abs. 1, 1. 17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
+
 Art. A1-1 Abs. 1,
 1., a)
+
+04.12.2018
 
 01.01.2019
 
 geändert
 
 --
-
-16
-
-04.12.2018
-
-832.501
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. A1-1 Abs. 1,
 1., a)
@@ -2603,6 +2867,17 @@ Art. A1-1 Abs. 1,
 geändert
 
 2019-42
+
+Art. A1-1 Abs. 1,
+1., a)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
 
 Art. A1-1 Abs. 1,
 1., b)
@@ -2627,6 +2902,17 @@ geändert
 2019-42
 
 Art. A1-1 Abs. 1,
+1., b)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
+
+Art. A1-1 Abs. 1,
 1., c)
 
 04.12.2018
@@ -2647,6 +2933,17 @@ Art. A1-1 Abs. 1,
 geändert
 
 2019-42
+
+Art. A1-1 Abs. 1,
+1., c)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
 
 Art. A1-1 Abs. 1,
 2., a)
@@ -2660,7 +2957,40 @@ geändert
 --
 
 Art. A1-1 Abs. 1,
+2., a)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
+
+Art. A1-1 Abs. 1,
 2., b)
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+Art. A1-1 Abs. 1,
+2., b)
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+2020-45
+
+Art. A1-1 Abs. 1,
+2., c)
 
 04.12.2018
 
@@ -2673,12 +3003,12 @@ geändert
 Art. A1-1 Abs. 1,
 2., c)
 
-04.12.2018
+17.11.2020
 
-01.01.2019
+01.01.2021
 
 geändert
 
---
+2020-45
 
 17
