@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.300"
 title: "Reglement über die Ergänzungsleistungen zur AHV/IV"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/95218/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18843"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 über die Ergänzungsleistungen zur AHV/IV
 (ELR)
-vom 09.12.1998 (Stand 01.01.2015)
+vom 09.12.1998 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die Ergänzungsleistungen zur AHV/IV
@@ -176,7 +176,8 @@ der Liegenschaften des Gesuchstellers, seines Ehegatten und seiner an
 der AHV- oder IV-Rente beteiligten Kinder zu erstellen. Dasselbe gilt auch
 für jene Güter, auf die die obgenannten Personen verzichtet haben. Sie hat
 kostenlos den Verkehrswert von Liegenschaften, die in der EL-Berechnung
-angerechnet werden, festzusetzen.
+angerechnet werden, sowie solche, die bei der Ermittlung des Wertes des
+rückerstattungspflichtigen Nachlasses unter den Voraussetzungen des Artikels 16a ELG zu berücksichtigen sind,festzusetzen. *
 1
 
 Die Gemeindebehörde bestätigt mit ihrer Unterschrift die Richtigkeit sämtlicher Auskünfte und anerkennt somit den Wohnsitz des Gesuchstellers in
@@ -198,6 +199,9 @@ Liste betreffen, sind innert 30 Tagen an die Kasse zu richten. Erfolgt die Beans
 Tag des Monats zuständig, in dem sie den Wohnsitzwechsel des Berechtigten gemeldet hat.
 5
 
+4
+
+831.300
 Art. 13
 
 Haftung der Gemeinden
@@ -205,9 +209,6 @@ Haftung der Gemeinden
 Die Gemeinde kann für Schäden, die durch offensichtlich unrichtige Auskünfte, welche sie auf Grund von Artikel 12. Absatz 2 des vorliegenden Reglements bestätigt hat, haftbar gemacht werden.
 1
 
-4
-
-831.300
 Art. 14
 
 Erlass der Verfügungen
@@ -254,6 +255,9 @@ Für Personen mit Wohnsitz im Wallis begründet der Eintritt in ein Heim
 oder eine Anstalt, gelegen im Kanton Wallis aber ausserhalb der Wohngemeinde, im Prinzip keinen Wohnsitzwechsel. *
 3
 
+5
+
+831.300
 Art. 18
 
 Buchhaltung und Geschäftsbericht
@@ -266,9 +270,6 @@ Sie erstellt einen jährlichen Geschäftsbericht zuhanden des Staatsrates
 und der Bundesbehörden.
 2
 
-5
-
-831.300
 Art. 19
 
 Revision
@@ -310,19 +311,19 @@ Art. 22 *
 
 …
 
+6
+
+831.300
 Art. 23
+1
 
 Schlussbestimmungen
-
-1
 
 Das vorliegende Reglement hebt auf:
 
 a)
 b)
 c)
-
-6
 
 das Reglement betreffend die Ergänzungsleistungen zur AHV/IV vom
 26. November 1986;
@@ -331,7 +332,6 @@ das Reglement betreffend die zusätzlichen kantonalen Zulagen vom
 den Beschluss betreffend die Höchstgrenzen des Mietzinsabzuges
 vom 7. November 1990.
 
-831.300
 Das vorliegende Reglement wird dem Bundesrat zur Genehmigung unterbreitet. *
 2
 
@@ -378,6 +378,7 @@ Erstfassung
 27.02.2008
 27.02.2008
 17.09.2014
+28.04.2021
 
 01.01.2002
 01.01.2004
@@ -401,6 +402,7 @@ Erstfassung
 01.01.2008
 01.01.2008
 01.01.2015
+01.01.2021
 
 Art. 3 Abs. 1
 Art. 17 Abs. 3
@@ -424,6 +426,7 @@ Art. 21
 Art. 22
 Art. 23 Abs. 2
 Art. 9
+Art. 12 Abs. 1
 
 geändert
 eingefügt
@@ -447,6 +450,7 @@ aufgehoben
 aufgehoben
 geändert
 totalrevidiert
+geändert
 
 8
 
@@ -475,6 +479,7 @@ BO/Abl. 15/2008
 BO/Abl. 15/2008
 BO/Abl. 15/2008
 BO/Abl. 39/2014
+RO/AGS 2021-059
 
 831.300
 
@@ -503,6 +508,7 @@ Art. 7 Abs. 1
 Art. 8 Abs. 2
 Art. 9
 Art. 9 Abs. 1
+Art. 12 Abs. 1
 Art. 15 Abs. 1
 Art. 17 Abs. 1
 Art. 17 Abs. 3
@@ -526,6 +532,7 @@ Art. 23 Abs. 2
 27.02.2008
 17.09.2014
 27.02.2008
+28.04.2021
 27.02.2008
 27.02.2008
 17.12.2003
@@ -549,6 +556,7 @@ Art. 23 Abs. 2
 01.01.2008
 01.01.2015
 01.01.2008
+01.01.2021
 01.01.2008
 01.01.2008
 01.01.2004
@@ -571,6 +579,7 @@ geändert
 geändert
 geändert
 totalrevidiert
+geändert
 geändert
 geändert
 geändert
@@ -598,6 +607,7 @@ BO/Abl. 15/2008
 BO/Abl. 15/2008
 BO/Abl. 39/2014
 BO/Abl. 15/2008
+RO/AGS 2021-059
 BO/Abl. 15/2008
 BO/Abl. 15/2008
 BO/Abl. 52/2003

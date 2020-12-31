@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.300"
 title: "Reglement über die Ergänzungsleistungen zur AHV/IV"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/95218/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18843"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Règlement
 sur les prestations complémentaires à
 l'AVS/AI
 (RPC)
-du 09.12.1998 (état 01.01.2015)
+du 09.12.1998 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les prestations complémentaires à l'AVS/AI du 19
@@ -173,7 +173,9 @@ hoc délivrée par la Caisse la liste détaillée des immeubles appartenant au
 requérant, à son conjoint et à ses enfants co-bénéficiaires de rentes AVS
 ou AI ainsi que des biens dont ces personnes se seraient dessaisies. Elle
 détermine gratuitement la valeur vénale des immeubles compris dans le
-calcul de la prestation complémentaire.
+calcul de la prestation complémentaire ainsi que ceux à prendre en compte
+dans la détermination de la valeur de la succession soumise à restitution
+aux conditions de l’article 16a LPC. *
 1
 
 L'autorité communale, par sa signature, atteste l'exactitude de tous les
@@ -432,32 +434,6 @@ Art. 22
 Art. 23 al. 2
 Art. 9
 
-première
-version
-modifié
-introduit
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-révisé
-totalement
-
 RO/AGS 1998 f 292 | d
 320
 BO/Abl. 19/2002
@@ -483,7 +459,42 @@ BO/Abl. 15/2008
 BO/Abl. 15/2008
 BO/Abl. 39/2014
 
+28.04.2021
+
+01.01.2021
+
+Art. 12 al. 1
+
+première
+version
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+révisé
+totalement
+modifié
+
 8
+
+RO/AGS 2021-059
 
 831.300
 
@@ -537,6 +548,7 @@ Art. 9
 01.01.2015
 
 Art. 9 al. 1
+Art. 12 al. 1
 Art. 15 al. 1
 Art. 17 al. 1
 Art. 17 al. 3
@@ -549,6 +561,7 @@ Art. 22
 Art. 23 al. 2
 
 27.02.2008
+28.04.2021
 27.02.2008
 27.02.2008
 17.12.2003
@@ -561,6 +574,7 @@ Art. 23 al. 2
 27.02.2008
 
 01.01.2008
+01.01.2021
 01.01.2008
 01.01.2008
 01.01.2004
@@ -593,6 +607,7 @@ totalement
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 abrogé
@@ -616,6 +631,7 @@ BO/Abl. 15/2008
 BO/Abl. 15/2008
 BO/Abl. 39/2014
 BO/Abl. 15/2008
+RO/AGS 2021-059
 BO/Abl. 15/2008
 BO/Abl. 15/2008
 BO/Abl. 52/2003
