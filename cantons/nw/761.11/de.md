@@ -3,428 +3,279 @@ jurisdiction: "NW"
 number: "761.11"
 title: "Vollzugsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/180918/de"
+version: "2021-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/761.11/versions/761/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32108"
-format: "pdf"
+format: "lexwork"
 ---
 
 761.11
-Vollzugsverordnung
-zum Gesetz über die Sozialhilfe
+
+Vollzugsverordnung<br>zum Gesetz über die Sozialhilfe
+
 (Sozialhilfeverordnung, SHV)
-vom 16. Dezember 20141
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 57
-des Gesetzes vom 22. Oktober 2014 über die Sozialhilfe (Sozialhilfegesetz, SHG)2,
-bes c h l ies s t:
-I.
+vom 16.12.2014 (Stand 01.01.2021)
 
-ORGANISATION
+Der Regierungsrat von Nidwalden,
 
-§1
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 57 des Gesetzes vom 22. Oktober 2014 über die Sozialhilfe (Sozialhilfegesetz, SHG)[^1],
 
-Sozialbehörde der Gemeinde
+beschliesst:
 
-1 Die Sozialbehörde der Politischen Gemeinde ist für die kommunalen
-Aufgaben gemäss SHG2 zuständig.
+# 1 Organisation
 
-Sie hat insbesondere folgende Aufgaben:
-die Gewährung von Leistungen der fördernden Sozialhilfe gemäss
-Art. 10 Ziff. 1 SHG2;
-2. die Anordnung der wirtschaftlichen Sozialhilfe unter Vorbehalt von
-§ 3 Abs. 1 Ziff. 4;
-3. die Bevorschussung von Kinderalimenten;
-4. die Geltendmachung der familienrechtlichen Unterstützungspflicht;
-5. die Anordnung der Rückerstattung von wirtschaftlicher Sozialhilfe,
-die von der Politischen Gemeinde gewährt wurde; und
-6. die Förderung der Prävention und die Mitwirkung bei kantonalen
-Präventionsvorhaben.
-2
+###### § 1 Sozialbehörde der Gemeinde
 
-1.
+<sup>1</sup> Die Sozialbehörde der Politischen Gemeinde ist für die kommunalen Aufgaben gemäss SHG[^2] zuständig.
 
-§2
+<sup>2</sup> Sie hat insbesondere folgende Aufgaben:
 
-Regierungsrat
+- 1. die Gewährung von Leistungen der fördernden Sozialhilfe gemäss Art. 10 Ziff. 1 SHG[^3];
+- 2. die Anordnung der wirtschaftlichen Sozialhilfe unter Vorbehalt von § 3 Abs. 1 Ziff. 4;
+- 3. die Bevorschussung von Kinderalimenten;
+- 4. die Geltendmachung der familienrechtlichen Unterstützungspflicht;
+- 5. die Anordnung der Rückerstattung von wirtschaftlicher Sozialhilfe, die von der Politischen Gemeinde gewährt wurde; und
+- 6. die Förderung der Prävention und die Mitwirkung bei kantonalen Präventionsvorhaben.
 
-Der Regierungsrat gewährt im Rahmen der bewilligten Kredite Leistungen betreffend die fördernde Sozialhilfe gemäss Art. 10 Ziff. 2 SHG2.
+###### § 2 Regierungsrat
 
-Stand: 15. Januar 2020
+<sup>1</sup> Der Regierungsrat gewährt im Rahmen der bewilligten Kredite Leistungen betreffend die fördernde Sozialhilfe gemäss Art. 10 Ziff. 2 SHG[^4].
 
-1
+###### § 3 Direktion
 
-761.11
-§3
+<sup>1</sup> Die Direktion hat die Aufsicht über den Vollzug der eidgenössischen und kantonalen Sozialhilfegesetzgebung; sie kann zur Koordination der Sozialhilfe den kommunalen Sozialbehörden Weisungen erteilen.
 
-Sozialhilfeverordnung, SHV
+<sup>2</sup> Sie hat insbesondere folgende Aufgaben:
 
-Direktion
+- 1. die Vermittlung des Amtsverkehrs zwischen den Politischen Gemeinden und den zuständigen Behörden und Amtsstellen anderer Kantone sowie mit dem Bund beziehungsweise mit ausländischen Staaten;
+- 2. die Koordination der fördernden Sozialhilfe;
+- 3. die Sozialplanung;
+- 4. die Gewährung von wirtschaftlicher Sozialhilfe gegenüber Personen gemäss Art. 28 Abs. 1 SHG[^5]; vorbehalten bleibt § 5 Abs. 1 der Vollzugsverordnung zum Einführungsgesetz zum Ausländerrecht (Ausländerverordnung)[^6];
+- 5. die Anordnung von Rückerstattung von wirtschaftlicher Sozialhilfe, die vom Kanton gewährt wurde.
 
-1 Die Direktion hat die Aufsicht über den Vollzug der eidgenössischen
-und kantonalen Sozialhilfegesetzgebung; sie kann zur Koordination der
-Sozialhilfe den kommunalen Sozialbehörden Weisungen erteilen.
+###### § 4 Kantonales Sozialamt
 
-Sie hat insbesondere folgende Aufgaben:
-die Vermittlung des Amtsverkehrs zwischen den Politischen Gemeinden und den zuständigen Behörden und Amtsstellen anderer
-Kantone sowie mit dem Bund beziehungsweise mit ausländischen
-Staaten;
-2. die Koordination der fördernden Sozialhilfe;
-3. die Sozialplanung;
-4. die Gewährung von wirtschaftlicher Sozialhilfe gegenüber Personen
-gemäss Art. 28 Abs. 1 SHG2; vorbehalten bleibt § 5 Abs. 1 der Vollzugsverordnung zum Einführungsgesetz zum Ausländerrecht (Ausländerverordnung)3;
-5. die Anordnung von Rückerstattung von wirtschaftlicher Sozialhilfe,
-die vom Kanton gewährt wurde.
-2
+<sup>1</sup> Das kantonale Sozialamt ist für alle Massnahmen zum Vollzug der eidgenössischen und kantonalen Sozialhilfe zuständig, sofern die Anordnung von Massnahmen nicht andern kantonalen Instanzen übertragen ist.
 
-1.
+<sup>2</sup> Es hat insbesondere folgende Aufgaben:
 
-§4
+- 1. die Koordination sämtlicher Bestrebungen der privaten und öffentlichen Sozialhilfe gemäss Art. 8 Abs. 2 SHG[^7];
+- 2. die Durchführung von Präventionsveranstaltungen, die Förderung der Prävention sowie die Leistung organisatorischer Hilfe bei Präventionsvorhaben;
+- 3. die Abklärung und Antragstellung zu Gesuchen auf Gewährung von fördernder Sozialhilfe gemäss Art. 10 Ziff. 2 SHG[^8];
+- 4. die Leistung von persönlicher Sozialhilfe durch Beratung und Betreuung;
+- 5. die Vermittlung von hilfebedürftigen und hilfeempfangenden Personen an Institutionen der Sozialhilfe;
+- 6. die Budgetberatung, die freiwillige Einkommensverwaltung und die Beratung bezüglich einer Schuldensanierung;
+- 7. die Durchführung des Alimenteninkassos;
+- 8. die Abklärung und Antragstellung an die Sozialbehörde der Politischen Gemeinde betreffend die Gewährung von wirtschaftlicher Sozialhilfe und von Sonderhilfen;
+- 9. die Abklärung und Antragstellung an die Direktion betreffend Rückerstattung von Leistungen der wirtschaftlichen Sozialhilfe, die vom Kanton gewährt wurde;
+- 10. die Abklärungen im Zusammenhang mit der Anordnung von Kindes- und Erwachsenenschutzmassnahmen im Auftrag der Kindes- und Erwachsenenschutzbehörde oder der Justizbehörden; und
+- 11. die Abklärungen im Zusammenhang mit Adoptionsverfahren im Auftrag der Justizbehörden.
 
-Kantonales Sozialamt
+###### § 5 Kantonale Sozialkommission 1. Zusammensetzung
 
-1 Das kantonale Sozialamt ist für alle Massnahmen zum Vollzug der eidgenössischen und kantonalen Sozialhilfe zuständig, sofern die Anordnung von Massnahmen nicht andern kantonalen Instanzen übertragen
-ist.
+<sup>1</sup> Stimmberechtigte Mitglieder in der kantonalen Sozialkommission sind:
 
-Es hat insbesondere folgende Aufgaben:
-die Koordination sämtlicher Bestrebungen der privaten und öffentlichen Sozialhilfe gemäss Art. 8 Abs. 2 SHG2;
-2. die Durchführung von Präventionsveranstaltungen, die Förderung
-der Prävention sowie die Leistung organisatorischer Hilfe bei Präventionsvorhaben;
-3. die Abklärung und Antragstellung zu Gesuchen auf Gewährung von
-fördernder Sozialhilfe gemäss Art. 10 Ziff. 2 SHG2;
-4. die Leistung von persönlicher Sozialhilfe durch Beratung und Betreuung;
-5. die Vermittlung von hilfebedürftigen und hilfeempfangenden Personen an Institutionen der Sozialhilfe;
-6. die Budgetberatung, die freiwillige Einkommensverwaltung und die
-Beratung bezüglich einer Schuldensanierung;
-7. die Durchführung des Alimenteninkassos;
-2
+- 1. das Mitglied des Gemeinderats jeder Politischen Gemeinde, das für den Sozialbereich zuständig ist; und
+- 2. die Vorsteherin oder der Vorsteher der Direktion.
 
-1.
+<sup>2</sup> An den Sitzungen der kantonalen Sozialkommission dürfen mit beratender Stimme ausschliesslich folgende Personen mitwirken:
 
-2
+- 1. die Direktionssekretärin oder der Direktionssekretär;
+- 2. die Amtsvorsteherinnen und Amtsvorsteher der zuständigen Direktion;
+- 3. die Abteilungsleiterinnen und Abteilungsleiter der zuständigen Direktion; und
+- 4. weitere bei bestimmten Geschäften durch den Vorsitz beigezogene Fachpersonen.
 
-Sozialhilfeverordnung, SHV
+<sup>3</sup> Ist ein stimmberechtigtes Mitglied oder eine Person mit beratender Stimme an einer Sitzung verhindert, darf die offizielle Stellvertretung diese Funktion übernehmen.
 
-761.11
+<sup>4</sup> Die kantonale Sozialkommission steht unter dem Vorsitz der Vorsteherin oder des Vorstehers der Direktion.
 
-8.
+###### § 6 2. Sitzungen, Verfahren
 
-die Abklärung und Antragstellung an die Sozialbehörde der Politischen Gemeinde betreffend die Gewährung von wirtschaftlicher Sozialhilfe und von Sonderhilfen;
-9. die Abklärung und Antragstellung an die Direktion betreffend Rückerstattung von Leistungen der wirtschaftlichen Sozialhilfe, die vom
-Kanton gewährt wurde;
-10. die Abklärungen im Zusammenhang mit der Anordnung von Kindesund Erwachsenenschutzmassnahmen im Auftrag der Kindes- und
-Erwachsenenschutzbehörde oder der Justizbehörden; und
-11. die Abklärungen im Zusammenhang mit Adoptionsverfahren im Auftrag der Justizbehörden.
-§5
+<sup>1</sup> Die kantonale Sozialkommission ist jährlich zu mindestens zwei Sitzungen einzuberufen.
 
-Kantonale Sozialkommission
-1. Zusammensetzung
+<sup>2</sup> Das Verfahren richtet sich sinngemäss nach den Bestimmungen der Landratsgesetzgebung[^9].
 
-Stimmberechtigte Mitglieder in der kantonalen Sozialkommission sind:
-das Mitglied des Gemeinderats jeder Politischen Gemeinde, das für
-den Sozialbereich zuständig ist; und
-2. die Vorsteherin oder der Vorsteher der Direktion.
-1
+# 2 Individuelle Sozialhilfe
 
-1.
+## 2.1 Wirtschaftliche Sozialhilfe
 
-2 An den Sitzungen der kantonalen Sozialkommission dürfen mit beratender Stimme ausschliesslich folgende Personen mitwirken:
-1. die Direktionssekretärin oder der Direktionssekretär;
-2. die Amtsvorsteherinnen und Amtsvorsteher der zuständigen Direktion;
-3. die Abteilungsleiterinnen und Abteilungsleiter der zuständigen Direktion; und
-4. weitere bei bestimmten Geschäften durch den Vorsitz beigezogene
-Fachpersonen.
-3 Ist ein stimmberechtigtes Mitglied oder eine Person mit beratender
-Stimme an einer Sitzung verhindert, darf die offizielle Stellvertretung
-diese Funktion übernehmen.
-4 Die kantonale Sozialkommission steht unter dem Vorsitz der Vorsteherin oder des Vorstehers der Direktion.
+###### § 7 Bedarf
 
-§6
+<sup>1</sup> Der notwendige Lebensunterhalt im Sinne eines sozialen Existenzminimums umfasst insbesondere Ernährung, Unterkunft, Kleidung, Körperpflege, Hausrat, Hausrat- und Privathaftpflichtversicherungen sowie medizinische Grundversorgung.
 
-2. Sitzungen, Verfahren
+<sup>2</sup> Die wirtschaftliche Sozialhilfe für die schulische und berufliche Ausbildung, Umschulung und Weiterbildung wird in erster Linie nach Massgabe der Bildungs‑, Berufsbildungs- und Stipendiengesetzgebung sowie der Sozialversicherungsgesetzgebung geleistet. Soweit hierfür nicht oder nicht in ausreichendem Masse besondere Mittel zur Verfügung stehen, kann eine ergänzende wirtschaftliche Sozialhilfe ausgerichtet werden.
 
-1 Die kantonale Sozialkommission ist jährlich zu mindestens zwei Sitzungen einzuberufen.
-2 Das Verfahren richtet sich sinngemäss nach den Bestimmungen der
-Landratsgesetzgebung5.
+###### § 8 Bemessung
 
-Stand: 15. Januar 2020
+<sup>1</sup> Die Bemessung der wirtschaftlichen Sozialhilfe:
 
-3
+- 1. \* orientiert sich an den Empfehlungen der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien)[^10] in der Fassung per 1. Januar 2021;
+- 2. richtet sich nach den in Anhang 1 aufgeführten Abweichungen von den SKOS-Richtlinien und den in Anhang 2 verbindlich erklärten Richtlinien der kantonalen Sozialkommission.
 
-761.11
+<sup>2</sup> Der Anhang 1 geht den SKOS-Richtlinien vor.
 
-Sozialhilfeverordnung, SHV
+<sup>3</sup> Einkünfte und Vermögenswerte auf die verzichtet wird, sind vollumfänglich als eigene Mittel anrechenbar.
 
-II.
+###### § 9 Interkantonale Verhältnisse
 
-INDIVIDUELLE SOZIALHILFE
+<sup>1</sup> Ansprüche der Politischen Gemeinde gegenüber einem andern Kanton oder dem Ausland sind im Rahmen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG)[^11] über die Direktion beim zahlungspflichtigen Gemeinwesen geltend zu machen.
 
-A.
+###### § 10 Wirtschaftliche Sozialhilfe für bestimmte ausländische Personen
 
-Wirtschaftliche Sozialhilfe
+<sup>1</sup> Die Direktion hat die Sozialbehörde der Wohnsitzgemeinde über die Gewährung oder Aufhebung der Leistung von wirtschaftlicher Sozialhilfe für anerkannte Flüchtlinge zu informieren.
 
-§7
+## 2.2 Sonderhilfen
 
-Bedarf
+###### § 11 Geltendmachung
 
-1 Der notwendige Lebensunterhalt im Sinne eines sozialen Existenzminimums umfasst insbesondere Ernährung, Unterkunft, Kleidung, Körperpflege, Hausrat, Hausrat- und Privathaftpflichtversicherungen sowie medizinische Grundversorgung.
-2 Die wirtschaftliche Sozialhilfe für die schulische und berufliche Ausbildung, Umschulung und Weiterbildung wird in erster Linie nach Massgabe
-der Bildungs-, Berufsbildungs- und Stipendiengesetzgebung sowie der
-Sozialversicherungsgesetzgebung geleistet. Soweit hierfür nicht oder
-nicht in ausreichendem Masse besondere Mittel zur Verfügung stehen,
-kann eine ergänzende wirtschaftliche Sozialhilfe ausgerichtet werden.
+<sup>1</sup> Der Anspruch auf Alimenteninkasso und Alimentenbevorschussung ist von der unterhaltsberechtigten Person beziehungsweise von deren gesetzlichen Vertretung geltend zu machen.
 
-§8
+<sup>2</sup> Die Geltendmachung hat durch die Unterzeichnung einer Inkassovollmacht mit Abtretungserklärung zu erfolgen; die Abtretungserklärung ermächtigt das kantonale Sozialamt, die rückständigen und laufenden Unterhaltsbeiträge einzukassieren und die eingehenden Zahlungen für laufende Unterhaltsbeiträge mit den bevorschussten laufenden Unterhaltsbeiträgen zu verrechnen.
 
-Bemessung
+###### § 12 Alimenteninkasso 1. anerkannte Rechtstitel
 
-1 Die Bemessung der wirtschaftlichen Sozialhilfe:
-1.18 orientiert sich an den Empfehlungen der Schweizerischen Konferenz
-für Sozialhilfe (SKOS-Richtlinien)6 in der Fassung vom April 2005 (4.
-Auflage) mit den Ergänzungen 12/05, 12/07, 12/08, 12/10, 12/12,
-12/14, 12/15, 12/16 sowie 12/19;
-2. richtet sich nach den in Anhang 1 aufgeführten Abweichungen von
-den SKOS-Richtlinien und den in Anhang 2 verbindlich erklärten
-Richtlinien der kantonalen Sozialkommission.
-2
+<sup>1</sup> Als anerkannte Rechtstitel für das Alimenteninkasso gemäss Art. 31 Abs. 2 SHG[^12] gelten insbesondere:
 
-Der Anhang 1 geht den SKOS-Richtlinien vor.
+- 1. rechtskräftige Urteile sowie Entscheide schweizerischer Gerichte, soweit diese Unterhaltsbeiträge gemäss den Bestimmungen über die Ehe und die eingetragene Partnerschaft sowie die Unterhaltspflicht der Eltern festlegen;
+- 2. von der Kindes- und Erwachsenenschutzbehörde oder vom Gericht genehmigte Unterhaltsverträge (Art. 287 ZGB[^13]).
 
-3 Einkünfte und Vermögenswerte auf die verzichtet wird, sind vollumfänglich als eigene Mittel anrechenbar.
+<sup>2</sup> Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige kantonale Behörde gemäss der Schweizerischen Zivilprozessordnung (ZPO)[^14], dem EG Lugano-Übereinkommen (EG LugÜ)[^15] sowie dem Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG)[^16] anerkennt.
 
-§9
+###### § 13 2. Unentgeltlichkeit
 
-Interkantonale Verhältnisse
+<sup>1</sup> Die Beratungstätigkeit des kantonalen Sozialamtes im Zusammenhang mit der Inkassohilfe ist für Unterhaltsberechtigte unentgeltlich.
 
-Ansprüche der Politischen Gemeinde gegenüber einem andern Kanton
-oder dem Ausland sind im Rahmen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz,
-ZUG)7 über die Direktion beim zahlungspflichtigen Gemeinwesen geltend
-zu machen.
+<sup>2</sup> Bei der Hilfe zum Inkasso von Unterhaltsbeiträgen für Kinder trägt die Politische Gemeinde die nicht einbringbaren Betreibungs- und Gerichtskosten.
 
-4
+<sup>3</sup> Im Weiteren richtet sich die Leistung von Auslagen und Kostenvorschüssen nach den Bestimmungen zur wirtschaftlichen Sozialhilfe.
 
-Sozialhilfeverordnung, SHV
+###### § 14 Alimentenbevorschussung 1. anerkannte Rechtstitel
 
-§ 10
+<sup>1</sup> Als anerkannte Rechtstitel für die Alimentenbevorschussung gemäss Art. 32 SHG[^17] gelten:
 
-761.11
+- 1. rechtskräftige Urteile sowie Entscheide schweizerischer Gerichte, soweit diese Unterhaltsbeiträge zugunsten von Kindern gemäss den Bestimmungen über die Ehe und die eingetragene Partnerschaft sowie die Unterhaltspflicht der Eltern festlegen;
+- 2. von der Kindes- und Erwachsenenschutzbehörde oder vom Gericht genehmigte Unterhaltsverträge (Art. 287 ZGB[^18]).
 
-Wirtschaftliche Sozialhilfe für bestimmte ausländische
-Personen
+<sup>2</sup> Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige kantonale Behörde gemäss ZPO[^19], EG LugÜ[^20] oder EG SchKG[^21] anerkennt.
 
-Die Direktion hat die Sozialbehörde der Wohnsitzgemeinde über die Gewährung oder Aufhebung der Leistung von wirtschaftlicher Sozialhilfe für
-anerkannte Flüchtlinge zu informieren.
-B.
-§ 11
+###### § 15 2. Umfang
 
-Sonderhilfen
-Geltendmachung
+<sup>1</sup> Der bevorschusste Betrag entspricht dem im anerkannten Rechtstitel anerkannten und nicht geleisteten Betrag, höchstens jedoch der Differenz zwischen den anrechenbaren Ausgaben und den anrechenbaren Einnahmen.
 
-1 Der Anspruch auf Alimenteninkasso und Alimentenbevorschussung ist
-von der unterhaltsberechtigten Person beziehungsweise von deren gesetzlichen Vertretung geltend zu machen.
-2 Die Geltendmachung hat durch die Unterzeichnung einer Inkassovollmacht mit Abtretungserklärung zu erfolgen; die Abtretungserklärung ermächtigt das kantonale Sozialamt, die rückständigen und laufenden Unterhaltsbeiträge einzukassieren und die eingehenden Zahlungen für laufende Unterhaltsbeiträge mit den bevorschussten laufenden Unterhaltsbeiträgen zu verrechnen.
+<sup>2</sup> Der bevorschusste Betrag darf die einfache maximale Waisenrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG)[^22]2 nicht übersteigen.
 
-§ 12
+###### § 16 3. Berechnung a) allgemein
 
-Alimenteninkasso
-1. anerkannte Rechtstitel
+<sup>1</sup> Die Festlegung der anrechenbaren Ausgaben und Einnahmen richtet sich grundsätzlich nach Art. 10 und 11 des Bundesgesetzes über Ergänzungsleistungen zur Alters‑, Hinterlassenen- und Invalidenversicherung (ELG)[^23]; vorbehalten bleiben abweichende Regelungen in § 17 und § 18.
 
-1 Als anerkannte Rechtstitel für das Alimenteninkasso gemäss Art. 31
-Abs. 2 SHG2 gelten insbesondere:
-1. rechtskräftige Urteile sowie Entscheide schweizerischer Gerichte,
-soweit diese Unterhaltsbeiträge gemäss den Bestimmungen über
-die Ehe und die eingetragene Partnerschaft sowie die Unterhaltspflicht der Eltern festlegen;
-2. von der Kindes- und Erwachsenenschutzbehörde oder vom Gericht
-genehmigte Unterhaltsverträge (Art. 287 ZGB8).
-2 Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige kantonale Behörde gemäss
-der Schweizerischen Zivilprozessordnung (ZPO)9, dem EG LuganoÜbereinkommen (EG LugÜ)10 sowie dem Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG)11 anerkennt.
+<sup>2</sup> Bei der Berechnung sind auch die anrechenbaren Ausgaben und Einnahmen für die unterhaltsberechtigten Kinder, die im gleichen Haushalt wie die gesuchstellende Person leben, zu berücksichtigen.
 
-§ 13
+<sup>3</sup> Massgebend sind die jeweils aktuellen Verhältnisse, umgerechnet auf ein Jahr.
 
-2. Unentgeltlichkeit
+###### § 17 b) anrechenbare Ausgaben
 
-1 Die Beratungstätigkeit des kantonalen Sozialamtes im Zusammenhang mit der Inkassohilfe ist für Unterhaltsberechtigte unentgeltlich.
+<sup>1</sup> Bei den anrechenbaren Ausgaben gelten folgende Abweichungen zu Art. 10 ELG[^24]; als Ausgaben sind anrechenbar:
 
-Stand: 15. Januar 2020
+- 1. für Mieterinnen und Mieter in Abweichung von Art. 10 Abs. 1 lit. b ELG[^25] der Nettomietzins und die Mietnebenkosten gemäss Mietvertrag; höchstens jedoch bis zum Höchstbetrag gemäss den allgemeinen Grundsätzen zur wirtschaftlichen Sozialhilfe;
+- 2. für Inhaberinnen und Inhaber von Wohneigentum in Abweichung von Art. 10 Abs. 1 lit. b und Art. 10 Abs. 3 lit. b ELG[^26]:
+  -  der Eigenmietwert gemäss Art. 24 des Gesetzes über die Steuern des Kantons und der Gemeinden (Steuergesetz, StG)[^27] sowie die Pauschale für Nebenkosten gemäss der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)[^28]; höchstens jedoch bis zum Höchstbetrag gemäss den allgemeinen Grundsätzen zur wirtschaftlichen Sozialhilfe; und
+  -  die Hypothekarzinsen sowie die Gebäudeunterhaltskosten, höchstens jedoch bis zur Höhe des Bruttoertrags der Liegenschaft;
+- 3. die Kosten aufgrund des Selbstbehaltes und der Franchise bei Krankheit. Die Berechnung wird nach den allgemeinen Grundsätzen der wirtschaftlichen Sozialhilfe vorgenommen;
+- 4. die Prämien für Lebens , Haftpflicht- und Hausratversicherungen. Die Berechnung wird nach den allgemeinen Grundsätzen der wirtschaftlichen Sozialhilfe vorgenommen;
+- 5. in Abweichung von Art. 10 Abs. 3 lit. a ELG[^29] die tatsächlich durch die Erwerbstätigkeit anfallenden Unkosten, insbesondere die Fahrt zum Arbeitsort, die auswärtige Verpflegung und die Kinderbetreuung. Die Berechnung wird nach den allgemeinen Grundsätzen der wirtschaftlichen Sozialhilfe vorgenommen.
 
-5
+<sup>2</sup> Befindet sich das unterhaltsberechtigte Kind nicht bei der Inhaberin beziehungsweise beim Inhaber der elterlichen Sorge, ist das festgelegte Pflegegeld als allgemeiner Lebensbedarf des unterhaltsberechtigten Kindes als Ausgabe anzurechnen; im Übrigen erfolgt die Berechnung gestützt auf die Ausgaben und Einnahmen der Inhaberin beziehungsweise des Inhabers der elterlichen Sorge.
 
-761.11
+###### § 18 c) anrechenbare Einnahmen
 
-Sozialhilfeverordnung, SHV
+<sup>1</sup> Bei den anrechenbaren Einnahmen gelten folgende Abweichungen zu Art. 11 ELG[^30]; als Einnahmen sind anrechenbar:
 
-2 Bei der Hilfe zum Inkasso von Unterhaltsbeiträgen für Kinder trägt die
-Politische Gemeinde die nicht einbringbaren Betreibungs- und Gerichtskosten.
-3 Im Weiteren richtet sich die Leistung von Auslagen und Kostenvorschüssen nach den Bestimmungen zur wirtschaftlichen Sozialhilfe.
+- 1. die tatsächlich geleistete oder angerechnete Entschädigung für die Haushaltführung gemäss Abs. 2;
+- 2. die Verwandtenunterstützungen gemäss Art. 328 ff. ZGB[^31];
+- 3. die Hilflosenentschädigungen der Sozialversicherungen;
+- 4. die Stipendien und anderen Ausbildungsbeihilfen;
+- 5. die Prämienverbilligung für die Krankenversicherung;
+- 6. für Inhaberinnen und Inhaber von Wohneigentum der Eigenmietwert gemäss Art. 24 StG[^32].
 
-§ 14
+<sup>2</sup> Erwerbstätige Kinder oder andere erwerbstätige Personen, die im gleichen Haushalt wie die gesuchstellende Person leben, haben die von ihnen verursachten Kosten und beanspruchten Dienstleistungen, insbesondere für die Haushaltführung, abzugelten; die Abgeltung richtet sich nach den allgemeinen Grundsätzen der wirtschaftlichen Sozialhilfe.
 
-Alimentenbevorschussung
-1. anerkannte Rechtstitel
+###### § 19 4. mehrere Schuldnerinnen oder Schuldner
 
-1 Als anerkannte Rechtstitel für die Alimentenbevorschussung gemäss
-Art. 32 SHG2 gelten:
-1. rechtskräftige Urteile sowie Entscheide schweizerischer Gerichte,
-soweit diese Unterhaltsbeiträge zugunsten von Kindern gemäss den
-Bestimmungen über die Ehe und die eingetragene Partnerschaft sowie die Unterhaltspflicht der Eltern festlegen;
-2. von der Kindes- und Erwachsenenschutzbehörde oder vom Gericht
-genehmigte Unterhaltsverträge (Art. 287 ZGB8).
-2 Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige kantonale Behörde gemäss
-ZPO9, EG LugÜ10 oder EG SchKG11 anerkennt.
+<sup>1</sup> Müssen Kinderalimente für mehrere Schuldnerinnen oder Schuldner bevorschusst werden, wird der Rückforderungsanspruch der Politischen Gemeinde gegenüber den Schuldnerinnen oder Schuldnern in Prozenten zu den vollen Unterhaltsbeiträgen aufgeteilt, wenn aufgrund der Berechnung gemäss § 16 nicht die vollen Unterhaltsbeiträge bevorschusst werden.
 
-§ 15
+# 3 Schlussbestimmung
 
-2. Umfang
+###### § 20 Inkrafttreten
 
-1 Der bevorschusste Betrag entspricht dem im anerkannten Rechtstitel
-anerkannten und nicht geleisteten Betrag, höchstens jedoch der Differenz
-zwischen den anrechenbaren Ausgaben und den anrechenbaren Einnahmen.
-2 Der bevorschusste Betrag darf die einfache maximale Waisenrente
-gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG)12 nicht übersteigen.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 
-§ 16
+# A1 Anhang 1: Abweichungen von den Skos-Richtlinien (§ 8 SHV)
 
-3. Berechnung
-a) allgemein
+###### § A1-1
 
-1 Die Festlegung der anrechenbaren Ausgaben und Einnahmen richtet
-sich grundsätzlich nach Art. 10 und 11 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-(ELG)13; vorbehalten bleiben abweichende Regelungen in § 17 und § 18.
-2 Bei der Berechnung sind auch die anrechenbaren Ausgaben und Einnahmen für die unterhaltsberechtigten Kinder, die im gleichen Haushalt
-wie die gesuchstellende Person leben, zu berücksichtigen.
+<sup>1</sup> Leistungskürzungen sind gemäss Art. 22 Abs. 2 SHG[^33] bis auf das bundesverfassungsmässige Minimum der Nothilfe zulässig (Abweichung von Kapitel A.8.2 der SKOS-Richtlinien[^34]).
 
-6
+# A2 Anhang 2: Verbindliche Richtlinien der kantonalen Sozialkommission (§ 8 SHV)
 
-Sozialhilfeverordnung, SHV
+###### § A1-2
 
-761.11
-
-3 Massgebend sind die jeweils aktuellen Verhältnisse, umgerechnet auf
-ein Jahr.
-
-§ 17
-
-b) anrechenbare Ausgaben
-
-1 Bei den anrechenbaren Ausgaben gelten folgende Abweichungen zu
-Art. 10 ELG13; als Ausgaben sind anrechenbar:
-1. für Mieterinnen und Mieter in Abweichung von Art. 10 Abs. 1 lit. b
-ELG13 der Nettomietzins und die Mietnebenkosten gemäss Mietvertrag; höchstens jedoch bis zum Höchstbetrag gemäss den allgemeinen Grundsätzen zur wirtschaftlichen Sozialhilfe;
-2. für Inhaberinnen und Inhaber von Wohneigentum in Abweichung von
-Art. 10 Abs. 1 lit. b und Art. 10 Abs. 3 lit. b ELG13:
-a) der Eigenmietwert gemäss Art. 24 des Gesetzes über die Steuern des Kantons und der Gemeinden (Steuergesetz, StG)14 sowie die Pauschale für Nebenkosten gemäss der Verordnung
-über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung (ELV)15; höchstens jedoch bis zum
-Höchstbetrag gemäss den allgemeinen Grundsätzen zur wirtschaftlichen Sozialhilfe; und
-b) die Hypothekarzinsen sowie die Gebäudeunterhaltskosten,
-höchstens jedoch bis zur Höhe des Bruttoertrags der Liegenschaft;
-3. die Kosten aufgrund des Selbstbehaltes und der Franchise bei
-Krankheit. Die Berechnung wird nach den allgemeinen Grundsätzen
-der wirtschaftlichen Sozialhilfe vorgenommen;
-4. die Prämien für Lebens-, Haftpflicht- und Hausratversicherungen.
-Die Berechnung wird nach den allgemeinen Grundsätzen der wirtschaftlichen Sozialhilfe vorgenommen;
-5. in Abweichung von Art. 10 Abs. 3 lit. a ELG13 die tatsächlich durch
-die Erwerbstätigkeit anfallenden Unkosten, insbesondere die Fahrt
-zum Arbeitsort, die auswärtige Verpflegung und die Kinderbetreuung.
-Die Berechnung wird nach den allgemeinen Grundsätzen der wirtschaftlichen Sozialhilfe vorgenommen.
-2 Befindet sich das unterhaltsberechtigte Kind nicht bei der Inhaberin
-beziehungsweise beim Inhaber der elterlichen Sorge, ist das festgelegte
-Pflegegeld als allgemeiner Lebensbedarf des unterhaltsberechtigten Kindes als Ausgabe anzurechnen; im Übrigen erfolgt die Berechnung gestützt auf die Ausgaben und Einnahmen der Inhaberin beziehungsweise
-des Inhabers der elterlichen Sorge.
-
-Stand: 15. Januar 2020
-
-7
-
-761.11
-§ 18
-
-Sozialhilfeverordnung, SHV
-
-c) anrechenbare Einnahmen
-
-1 Bei den anrechenbaren Einnahmen gelten folgende Abweichungen zu
-Art. 11 ELG13; als Einnahmen sind anrechenbar:
-1. die tatsächlich geleistete oder angerechnete Entschädigung für die
-Haushaltführung gemäss Abs. 2;
-2. die Verwandtenunterstützungen gemäss Art. 328 ff. ZGB8;
-3. die Hilflosenentschädigungen der Sozialversicherungen;
-4. die Stipendien und anderen Ausbildungsbeihilfen;
-5. die Prämienverbilligung für die Krankenversicherung;
-6. für Inhaberinnen und Inhaber von Wohneigentum der Eigenmietwert
-gemäss Art. 24 StG14.
-2 Erwerbstätige Kinder oder andere erwerbstätige Personen, die im gleichen Haushalt wie die gesuchstellende Person leben, haben die von
-ihnen verursachten Kosten und beanspruchten Dienstleistungen, insbesondere für die Haushaltführung, abzugelten; die Abgeltung richtet sich
-nach den allgemeinen Grundsätzen der wirtschaftlichen Sozialhilfe.
-
-§ 19
-
-4. mehrere Schuldnerinnen oder Schuldner
-
-Müssen Kinderalimente für mehrere Schuldnerinnen oder Schuldner bevorschusst werden, wird der Rückforderungsanspruch der Politischen
-Gemeinde gegenüber den Schuldnerinnen oder Schuldnern in Prozenten
-zu den vollen Unterhaltsbeiträgen aufgeteilt, wenn aufgrund der Berechnung gemäss § 16 nicht die vollen Unterhaltsbeiträge bevorschusst werden.
-
-III.
-
-SCHLUSSBESTIMMUNG
-
-§ 20
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2015 in Kraft.
-_____________________
-1
+<sup>1</sup> Die Richtwerte zu den anrechenbaren Wohnkosten vom 29. Juni 2006[^35] im Handbuch Sozialhilfe (Kapitel B.3) sind verbindlich.
 
 A 2014, 2355
-NG 711.1
-NG 122.21
-4
-NG 761.2
-5
-NG 151.1
-6
-www.skos.ch
-7
-SR 851.1
-8
-SR 210
-2
-3
 
-8
+# Änderungstabelle - Nach Beschluss
 
-Sozialhilfeverordnung, SHV
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | A 2014, 2355 |
+| 09.12.2015 | 01.01.2016 | § 8 Abs. 1, 1. | geändert | A 2015, 2023 |
+| 20.12.2016 | 01.01.2017 | § 8 Abs. 1, 1. | geändert | A 2017, 8 |
+| 03.09.2019 | 01.01.2020 | § 8 Abs. 1, 1. | geändert | A 2019, 1485 |
+| 22.12.2020 | 01.01.2021 | § 8 Abs. 1, 1. | geändert | A 2021, 24 |
 
-761.11
+# Änderungstabelle - Nach Artikel
 
-9
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | A 2014, 2355 |
+| § 8 Abs. 1, 1. | 09.12.2015 | 01.01.2016 | geändert | A 2015, 2023 |
+| § 8 Abs. 1, 1. | 20.12.2016 | 01.01.2017 | geändert | A 2017, 8 |
+| § 8 Abs. 1, 1. | 03.09.2019 | 01.01.2020 | geändert | A 2019, 1485 |
+| § 8 Abs. 1, 1. | 22.12.2020 | 01.01.2021 | geändert | A 2021, 24 |
 
-SR 272
-NG 271.5
-NG 271.1
-12
-SR 831.10
-13
-SR 831.30
-14
-NG 521.1
-15
-SR 831.301
-16
-Fassung gemäss Regierungsratsbeschluss vom 9. Dezember 2015, A 2015, 2023; in
-Kraft seit 1. Januar 2016
-17
-Fassung gemäss Regierungsratsbeschluss vom 20. Dezember 2016, A 2017, 8; in Kraft
-seit 1. Januar 2017
-18
-Fassung gemäss Regierungsratsbeschluss vom 3. September 2019, A 2019, 1485; in
-Kraft seit 1. Januar 2020
-10
-11
-
-Stand: 15. Januar 2020
-
-9
+[^1]: NG 711.1
+[^2]: NG 761.1
+[^3]: NG 761.1
+[^4]: NG 761.1
+[^5]: NG 761.1
+[^6]: NG 122.21
+[^7]: NG 761.1
+[^8]: NG 761.1
+[^9]: NG 151.1
+[^10]: www.skos.ch
+[^11]: SR 851.1
+[^12]: NG 761.1
+[^13]: SR 210
+[^14]: SR 272
+[^15]: NG 271.5
+[^16]: NG 271.1
+[^17]: NG 761.1
+[^18]: SR 210
+[^19]: SR 272
+[^20]: NG 271.5
+[^21]: NG 271.1
+[^22]: SR 831.10
+[^23]: SR 831.30
+[^24]: SR 831.30
+[^25]: SR 831.30
+[^26]: SR 831.30
+[^27]: NG 521.1
+[^28]: SR 831.301
+[^29]: SR 831.30
+[^30]: SR 831.30
+[^31]: SR 210
+[^32]: NG 521.1
+[^33]: NG 761.1
+[^34]: www.skos.ch
+[^35]: Das Handbuch mit den Richtwerten ist bei der Gesundheits- und Sozialdirektion einsehbar.
