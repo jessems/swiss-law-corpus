@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.20"
 title: "Loi sur la taxe des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188104/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194350/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10562"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la taxe des véhicules automobiles, des remorques et
 des bateaux (LTVRB)1)
 
 Etat au
-1er janvier 2020
+1er janvier 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 19 août 1992,
@@ -30,9 +30,8 @@ décrète:
 a) Principe
 
 Article premier 1Les véhicules munis de plaques de contrôle au sens de la
-législation fédérale sur la circulation routière sont assujettis à une taxe
-prélevée conformément à la présente loi, s'ils sont stationnés sur le territoire
-neuchâtelois.
+législation fédérale sur la circulation routière sont assujettis à une taxe prélevée
+conformément à la présente loi, s'ils sont stationnés sur le territoire neuchâtelois.
 2
 
 La taxe est due par le détenteur du véhicule.
@@ -59,21 +58,21 @@ Sont exonérés à 95% du paiement de la taxe:
 
 1. les véhicules de la police, du service du feu, du service de lutte contre les
 accidents par hydrocarbures et du service de lutte contre les accidents dus
-aux produits chimiques, de la protection civile, ainsi que les ambulances,
-pour autant qu'ils soient exclusivement utilisés à ces fins;
-2. les véhicules des entreprises de transport qui effectuent des courses dans
-le cadre d’une concession selon l’ordonnance du 25 novembre 1998 sur les
+aux produits chimiques, de la protection civile, ainsi que les ambulances, pour
+autant qu'ils soient exclusivement utilisés à ces fins;
+2. les véhicules des entreprises de transport qui effectuent des courses dans le
+cadre d’une concession selon l’ordonnance du 25 novembre 1998 sur les
 concessions pour le transport des voyageurs, y compris les courses de
-remplacement ou de renfort ainsi que les courses à vide en relation avec
-ces services de transport, pour autant qu'ils soient exclusivement utilisés à
-ces fins.
+remplacement ou de renfort ainsi que les courses à vide en relation avec ces
+services de transport, pour autant qu'ils soient exclusivement utilisés à ces
+fins.
+
 1)
 
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 RLN XVI 588
-2) Teneur selon L du 26 juin 1995 (FO 1995 N° 51) avec effet au 1 er janvier 1996, L du 4
-novembre 2003 (FO 2003 N° 87) et L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1 er
-janvier 2014.
+2) Teneur selon L du 26 juin 1995 (FO 1995 N° 51) avec effet au 1 er janvier 1996, L du 4 novembre
+2003 (FO 2003 N° 87) et L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014.
 
 1
 
@@ -103,8 +102,8 @@ Abrogé.
 Le Département du développement territorial et de l'environnement3) (ci-après:
 le département) a la faculté d'exonérer de tout ou partie de la taxe, notamment
 les véhicules affectés uniquement à des service gratuits d'utilité publique et,
-dans des cas exceptionnels, de mettre des détenteurs de véhicules au
-bénéfice d'une réduction de taxe, notamment pour des motifs humanitaires.
+dans des cas exceptionnels, de mettre des détenteurs de véhicules au bénéfice
+d'une réduction de taxe, notamment pour des motifs humanitaires.
 6
 
 Les dispositions du droit international concernant les privilèges et immunités
@@ -157,15 +156,15 @@ modification de la loi sur l'organisation du Conseil d'Etat et de l'administrati
 25 juin 2013 (FO 2013 N° 27), avec effet au 1er août 2013.
 Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
 Teneur selon L du 4 novembre 2003 (FO 2003 N° 87)
-Teneur selon L du 4 novembre 2003 (FO 2003 N° 87), L du 1er octobre 2013 (FO 2013 N°
-42) avec effet au 1er janvier 2014 et L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er
+Teneur selon L du 4 novembre 2003 (FO 2003 N° 87), L du 1er octobre 2013 (FO 2013 N° 42)
+avec effet au 1er janvier 2014 et L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er
 janvier 2018
 
 761.20
 1bis
 
-Pour chaque genre de véhicule, on choisit un seul critère environnemental
-et d'usure des routes. Le tableau de taxation par genre de véhicule figure à
+Pour chaque genre de véhicule, on choisit un seul critère environnemental et
+d'usure des routes. Le tableau de taxation par genre de véhicule figure à
 l'annexe 1. Si le critère choisi n'est pas disponible pour le 100% du parc, le
 Conseil d'Etat peut déterminer des principes ou des formules pour estimer les
 valeurs manquantes.
@@ -184,14 +183,12 @@ s’effectue sur l’encaissement moyen de la taxe par véhicule immatriculé.
 1quinquies
 
 Le Conseil d'Etat peut décider d'octroyer un rabais de maximum 15%
-pour les camions, véhicules articulés lourds, tracteurs à sellette, autocars et
-bus à plate-forme pivotante s'ils sont dans des classes d’émission EURO
-récentes.
+pour les camions, véhicules articulés lourds, tracteurs à sellette, autocars et bus
+à plate-forme pivotante s'ils sont dans des classes d’émission EURO récentes.
 1sexies
 
-La taxe des véhicules avec un usage spécial "véhicule vétéran" est
-calculée selon le genre de véhicule mais elle est limitée à 674 francs au
-maximum.
+La taxe des véhicules avec un usage spécial "véhicule vétéran" est calculée
+selon le genre de véhicule mais elle est limitée à 674 francs au maximum.
 2
 
 Le Conseil d'Etat fixe, en s'inspirant des dispositions du présent article, la taxe
@@ -234,6 +231,7 @@ vétérans
 Art. 9a11) Pour les remorques et les véhicules vétérans, on peut immatriculer
 de 2 à 99 véhicules sous le même numéro de plaques.
 Art. 10 12)
+
 7)
 
 Abrogé par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
@@ -241,6 +239,7 @@ Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 20
 9) Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
 10) Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1 er janvier 2014
 11) Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
+12) Abrogé par L du 26 mars 1996 (FO 1996 N° 26)
 8)
 
 3
@@ -250,8 +249,8 @@ Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 20
 taxe
 
 Art. 11 Sous réserve des exceptions prévues par le Conseil d'Etat, la taxe est
-due par le détenteur du véhicule dès le premier jour de l'assujettissement ou
-de la modification des conditions de l'assujettissement.
+due par le détenteur du véhicule dès le premier jour de l'assujettissement ou de
+la modification des conditions de l'assujettissement.
 
 4. Péremption et
 prescription
@@ -260,9 +259,9 @@ Art. 12 1Le droit de taxer un véhicule automobile stationné sur territoire
 neuchâtelois s'éteint cinq ans après la fin de la période d'assujettissement.
 2
 
-La créance résultant de l'assujettissement d'un véhicule automobile à la taxe
-et le droit à la restitution d'une taxe se prescrivent par cinq ans à compter de la
-fin de l'année au cours de laquelle ils sont nés.
+La créance résultant de l'assujettissement d'un véhicule automobile à la taxe et
+le droit à la restitution d'une taxe se prescrivent par cinq ans à compter de la fin
+de l'année au cours de laquelle ils sont nés.
 5. Autorité
 compétente
 
@@ -280,8 +279,7 @@ obligatoire
 
 Art. 14 Le détenteur d'un véhicule automobile est tenu de déclarer au service
 chargé de délivrer les plaques de contrôle tout fait ayant pour conséquence
-d'entraîner l'assujettissement à la taxe ou à la perception d'une taxe plus
-élevée.
+d'entraîner l'assujettissement à la taxe ou à la perception d'une taxe plus élevée.
 
 7. Sanctions
 pénales et
@@ -312,19 +310,18 @@ c) abrogée;
 d) abrogée.
 2bis
 
-Une somme qui couvre les frais d'élimination des véhicules automobiles,
-des remorques et des bateaux est attribuée à l'entité qui gère ces tâches.
+Une somme qui couvre les frais d'élimination des véhicules automobiles, des
+remorques et des bateaux est attribuée à l'entité qui gère ces tâches.
 
-12)
-
-Abrogé par L du 26 mars 1996 (FO 1996 N° 26)
-Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
-14) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-45) avec effet au 1er janvier 2011
-15) Teneur selon L du 2 décembre 2009 (FO 2009 N° 49), L du 1er octobre 2013 (FO 2013 N°
-42) avec effet au 1er janvier 2014 et L du 21 janvier 2020 (RSN 735.10 ; FO 2020 N° 6) avec
-effet rétroactif au 1er janvier 2020
 13)
+
+Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+45) avec effet au 1er janvier 2011
+15) Teneur selon L du 2 décembre 2009 (FO 2009 N° 49), L du 1er octobre 2013 (FO 2013 N° 42)
+avec effet au 1er janvier 2014 et L du 21 janvier 2020 (RSN 735.10 ; FO 2020 N° 6) avec effet
+rétroactif au 1er janvier 2020
+14)
 
 4
 
@@ -335,8 +332,9 @@ Attribution des
 plaques de
 contrôle
 
-Art. 16a17) 1Chaque véhicule automobile est muni de plaques de contrôle
-dont le numéro est attribué par l'autorité désignée par le Conseil d'Etat (ciaprès: l’autorité).
+Art. 16a17) 1Chaque véhicule automobile est muni de plaques de contrôle dont
+le numéro est attribué par l'autorité désignée par le Conseil d'Etat (ci-après:
+l’autorité).
 2
 
 Nul ne peut prétendre se voir attribuer un numéro particulier, sous réserve des
@@ -350,8 +348,8 @@ titre gratuit, ni à titre onéreux.
 2
 
 Cette interdiction ne s'applique pas aux cessions intervenant entre époux ou
-partenaires enregistrés au sens des lois fédérale ou cantonale sur le
-partenariat enregistré.
+partenaires enregistrés au sens des lois fédérale ou cantonale sur le partenariat
+enregistré.
 Enchères ou
 ventes de plaques
 de contrôle
@@ -360,8 +358,8 @@ Art. 16c19) 1Les numéros des plaques de contrôle des véhicules automobiles
 peuvent tous être mis aux enchères ou vendus à un tarif défini par l’autorité.
 2
 
-Les numéros particuliers, notamment les petits numéros et les numéros
-faciles à retenir, doivent être mis aux enchères.
+Les numéros particuliers, notamment les petits numéros et les numéros faciles
+à retenir, doivent être mis aux enchères.
 3
 
 Les enchères se font par le biais d'Internet.
@@ -385,9 +383,9 @@ A l'échéance de ce droit, les plaques de contrôle doivent être mises aux
 enchères ou vendues à un tarif défini par l’autorité.
 3
 
-En cas de perte ou de vol des plaques de contrôle, le détenteur ne peut se
-voir attribuer le numéro de plaques de contrôle dont il avait acquis l'usage
-exclusif qu'après l’écoulement du délai légal d'attente.
+En cas de perte ou de vol des plaques de contrôle, le détenteur ne peut se voir
+attribuer le numéro de plaques de contrôle dont il avait acquis l'usage exclusif
+qu'après l’écoulement du délai légal d'attente.
 4
 
 Il n'a pas droit à un remplacement par équivalent.
@@ -400,17 +398,17 @@ leur port d'attache dans le canton sont assujettis à une taxe prélevée
 conformément à la présente loi.
 2
 
-La taxe est prélevée chaque année pour la période du 1er mars à fin février
-de l'année suivante, même si le bateau n'est utilisé qu'une partie de l'année.
-Elle est toutefois réduite de moitié pour les bateaux immatriculés après le 1er
+La taxe est prélevée chaque année pour la période du 1er mars à fin février de
+l'année suivante, même si le bateau n'est utilisé qu'une partie de l'année. Elle
+est toutefois réduite de moitié pour les bateaux immatriculés après le 1er
 septembre. La taxe n'est pas remboursable en cas d'annulation du permis de
 navigation.
 16)
 
-Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
 Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 er janvier 2008
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
 18) Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 er janvier 2008
-19) Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+19) Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 er janvier 2008
 20) Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 er janvier 2008
 21) Teneur selon L du 26 mars 1996 (FO 1996 N o 26) et L du 1er octobre 2013 (FO 2013 N°42)
 avec effet au 1er janvier 2014
@@ -421,9 +419,9 @@ avec effet au 1er janvier 2014
 761.20
 3
 
-Tout bateau qui, au cours de sa période d'utilisation, stationne pendant plus
-de 30 jours consécutifs sur territoire neuchâtelois est considéré comme y ayant
-son port d'attache.
+Tout bateau qui, au cours de sa période d'utilisation, stationne pendant plus de
+30 jours consécutifs sur territoire neuchâtelois est considéré comme y ayant son
+port d'attache.
 4
 
 La taxe payée pour un bateau peut, avec le consentement écrit du détenteur,
@@ -452,7 +450,7 @@ en plus ........................................................................
 – supplément par kW entier ou entamé, dès 101 kW, en plus ..
 4. Chalands, avec ou sans moteur
 – jusqu'à 10 tonnes de charge utile ..........................................
-– supplément par tonne entière ou entamée, en plus ...............
+– supplément par tonne entière ou entamée, en plus ..............
 5. Remorqueurs, pousseurs, dragues, machines de travail ...........
 6. Bateaux dont le détenteur est un pêcheur professionnel titulaire
 du permis de 1re classe qui sont destinés à l'exercice de la
@@ -481,8 +479,8 @@ Abrogé.
 
 2
 
-La taxe est perçue par le service cantonal des automobiles et de la
-navigation.
+La taxe est perçue par le service cantonal des automobiles et de la navigation.
+
 3
 
 Abrogé.
@@ -496,10 +494,11 @@ sauvetage et de police sur les lacs et les cours d'eau neuchâtelois est attribu
 aux entités qui gèrent ces tâches.
 2
 
-Une subvention fixée par le Conseil d'Etat est attribuée au service cantonal
-des automobiles et de la navigation dans le cadre de ses tâches en matière de
+Une subvention fixée par le Conseil d'Etat est attribuée au service cantonal des
+automobiles et de la navigation dans le cadre de ses tâches en matière de
 navigation intérieure. Ces tâches ne peuvent raisonnablement pas être
 facturées au prix coûtant.
+
 22)
 
 Teneur selon L du 2 décembre 2003 (FO 2003 N° 95)
@@ -526,8 +525,8 @@ sauvetage
 Art. 21 Lorsque le service cantonal des automobiles et de la navigation est
 appelé à participer à des opérations de sauvetage ou de renflouage ou à la
 recherche de personnes disparues ou présumées disparues dans les eaux,
-l'Etat peut recouvrer auprès de la personne secourue ou de ses ayants droit
-les frais qui ont été ainsi occasionnés.
+l'Etat peut recouvrer auprès de la personne secourue ou de ses ayants droit les
+frais qui ont été ainsi occasionnés.
 
 IIa. Procédure – voies de droit26)
 Procédure et
@@ -537,17 +536,17 @@ Art. 21a27) 1La procédure est régie par la loi sur la procédure et la juridic
 administratives (LPJA), du 27 juin 197928).
 2
 
-Les décisions du service cantonal des automobiles et de la navigation ainsi
-que celles du département peuvent faire l'objet d'un recours auprès du
-Tribunal cantonal.
+Les décisions du service cantonal des automobiles et de la navigation ainsi que
+celles du département peuvent faire l'objet d'un recours auprès du Tribunal
+cantonal.
 
 III. Dispositions transitoires et finales
 1. Dispositions
 abrogées
 
 Art. 2229) Sont abrogées:
-1. la loi sur la taxe des véhicules automobiles, des remorques, des cycles et
-des bateaux, du 28 juin 198230);
+1. la loi sur la taxe des véhicules automobiles, des remorques, des cycles et des
+bateaux, du 28 juin 198230);
 2. Abrogé
 Art. 22a31)
 
@@ -568,19 +567,19 @@ La date de son entrée en vigueur est fixée avec effet au 1er janvier 1993.
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
-Promulguée par le Conseil d'Etat le 25 novembre 1992, avec effet au 1er
-janvier 1993.
+Promulguée par le Conseil d'Etat le 25 novembre 1992, avec effet au 1er janvier
+1993.
 Disposition finale à la modification du 28 mars 199532)
 
 25)
 
 Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 27) Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 28) RSN 152.130
-29) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+29) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 30) RLN IX 30
-31) Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+31) Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 32) Abrogée par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 26)
 
@@ -603,7 +602,7 @@ CO2 (g/km)
 
 01. Voiture de tourisme
 
-235.00 Valeur négative = 0
+250.00 Valeur négative = 0
 
 Age du
 véhicule
@@ -620,6 +619,10 @@ Poids total
 
 CO2 * 4 – Age * 15 –
 312
+
+33)
+
+8
 
 10. Voiture automobile légère
 
@@ -728,13 +731,9 @@ Aucune
 
 Aucun
 
-33)
-
-8
-
-Teneur selon A du 22 décembre 2017 (FO 2017 N° 52) avec effet au 1 er janvier 2018, A du
-14 novembre 2018 (FO 2018 N° 46) avec effet au 1 er janvier 2019 et A du 23 octobre 2019
-(FO 2019 N° 43) avec effet au 1er janvier 2020
+Teneur selon A du 14 novembre 2018 (FO 2018 N° 46) avec effet au 1 er janvier 2019 et A du
+23 octobre 2019 (FO 2019 N° 43) avec effet au 1er janvier 2020 et A du 9 décembre 2020 (FO
+2020 N° 50) avec effet au 1er janvier 2021
 
 761.20
 50. Machine de travail
