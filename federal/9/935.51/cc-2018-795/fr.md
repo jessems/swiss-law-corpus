@@ -5,3120 +5,1487 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/795"
 title: "Loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr)"
 short: "LJAr"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-795-20190701-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-795-20210101-fr-xml-4.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur les jeux d’argent*
-
 935.51
+
+Loi fédérale<br>sur les jeux d’argent[^1]*
 
 (LJAr)
-du 29 septembre 2017 (Etat le 1er juillet 2019)
+
+du 29 septembre 2017 (Etat le 1<sup>er</sup> janvier 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 106 de la Constitution1,
-vu le message du Conseil fédéral du 21 octobre 20152,
+
+vu l’art. 106 de la Constitution[^2],<br>vu le message du Conseil fédéral du 21 octobre 2015[^3],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet
 
-Art. 1
+<sup>1</sup> La présente loi règle l’admissibilité des jeux d’argent, leur exploitation et l’affectation de leurs bénéfices.
 
-Objet
+<sup>2</sup>
 
-1 La présente loi règle l’admissibilité des jeux d’argent, leur exploitation et l’affec-
+Elle ne s’applique pas:
 
-tation de leurs bénéfices.
-2 Elle ne s’applique pas:
+- a. aux jeux d’argent pratiqués dans un cercle privé;
+- b. aux jeux d’adresse qui ne sont exploités ni de manière automatisée, ni au niveau intercantonal, ni en ligne;
+- c. aux compétitions sportives;
+- d. aux jeux d’adresse et aux loteries destinés à promouvoir les ventes qui sont proposés pour une courte durée, qui ne présentent pas de risque de jeu excessif et auxquels la participation est exclusivement subordonnée à l’achat de produits ou de prestations de services dont les prix n’excèdent pas les prix maximaux du marché;
+- e.[^4] aux jeux d’adresse et aux loteries destinés à promouvoir les ventes qui sont proposés pour une courte durée par des entreprises médiatiques, qui ne présentent pas de risque de jeu excessif et auxquels il est aussi possible d’accéder et de participer gratuitement dans d’aussi bonnes conditions que si une mise d’argent avait été engagée ou un acte juridique conclu;
+- f. aux activités soumises à la surveillance de l’Autorité fédérale de surveillance des marchés financiers (FINMA) en vertu de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^5].
 
-a.
+<sup>3</sup> Elle ne s’applique pas non plus aux systèmes de la boule de neige, de l’avalanche et de la pyramide. Ces systèmes sont régis par la loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^6].
 
-aux jeux d’argent pratiqués dans un cercle privé;
-
-b.
-
-aux jeux d’adresse qui ne sont exploités ni de manière automatisée, ni au
-niveau intercantonal, ni en ligne;
-
-c.
-
-aux compétitions sportives;
-
-d.
-
-aux jeux d’adresse et aux loteries destinés à promouvoir les ventes qui sont
-proposés pour une courte durée, qui ne présentent pas de risque de jeu
-excessif et auxquels la participation est exclusivement subordonnée à l’achat
-de produits ou de prestations de services dont les prix n’excèdent pas les prix
-maximaux du marché;
-
-e.3 aux jeux d’adresse et aux loteries destinés à promouvoir les ventes qui sont
-proposés pour une courte durée par des entreprises médiatiques, qui ne présentent pas de risque de jeu excessif et auxquels il est aussi possible
-d’accéder et de participer gratuitement dans d’aussi bonnes conditions que si
-une mise d’argent avait été engagée ou un acte juridique conclu;
-f.
-
-aux activités soumises à la surveillance de l’Autorité fédérale de surveillance
-des marchés financiers (FINMA) en vertu de la loi du 22 juin 2007 sur la
-surveillance des marchés financiers4.
-
-RO 2018 5103
-*
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-1
-RS 101
-2
-FF 2015 7627
-3
-Rectifiée par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-4
-RS 956.1
-
-1
-
-935.51
-
-Services
-
-3 Elle ne s’applique pas non plus aux systèmes de la boule de neige, de l’avalanche
-
-et de la pyramide. Ces systèmes sont régis par la loi fédérale du 19 décembre 1986
-contre la concurrence déloyale5.
-Art. 2
-
-But
+###### Art. 2 But
 
 La présente loi vise:
-a.
 
-à protéger de manière appropriée la population contre les dangers inhérents
-aux jeux d’argent;
+- a. à protéger de manière appropriée la population contre les dangers inhérents aux jeux d’argent;
+- b. à assurer une exploitation sûre et transparente des jeux d’argent;
+- c. à garantir que les bénéfices nets des jeux de grande envergure, à l’exception de ceux des jeux d’adresse, et de certains jeux de petite envergure soient affectés intégralement et de manière transparente à des buts d’utilité publique;
+- d. à garantir qu’une partie du produit brut des jeux de casino soit affectée à l’assurance-vieillesse, survivants et invalidité.
 
-b.
-
-à assurer une exploitation sûre et transparente des jeux d’argent;
-
-c.
-
-à garantir que les bénéfices nets des jeux de grande envergure, à l’exception
-de ceux des jeux d’adresse, et de certains jeux de petite envergure soient
-affectés intégralement et de manière transparente à des buts d’utilité
-publique;
-
-d.
-
-à garantir qu’une partie du produit brut des jeux de casino soit affectée à
-l’assurance-vieillesse, survivants et invalidité.
-
-Art. 3
-
-Définitions
+###### Art. 3 Définitions
 
 Au sens de la présente loi, on entend par:
 
-5
+- a. *jeux d’argent:* les jeux qui, moyennant une mise d’argent ou la conclusion d’un acte juridique, laissent espérer un gain pécuniaire ou un autre avantage appréciable en argent;
+- b. *loteries:* les jeux d’argent auxquels peuvent participer un nombre illimité ou au moins un grand nombre de personnes et dont le résultat est déterminé par un tirage au sort commun ou par un procédé analogue;
+- c. *paris sportifs:* les jeux d’argent dans lesquels le gain dépend de la justesse d’un pronostic concernant le déroulement ou l’issue d’un événement sportif;
+- d. *jeux d’adresse:* les jeux d’argent dans lesquels le gain dépend totalement ou principalement de l’adresse du joueur;
+- e. *jeux de grande envergure:*les loteries, paris sportifs et jeux d’adresse exploités de manière automatisée, au niveau intercantonal ou en ligne;
+- f. *jeux de petite envergure:* les loteries, paris sportifs et tournois de poker qui ne sont exploités ni de manière automatisée, ni au niveau intercantonal, ni en ligne (petites loteries, paris sportifs locaux, petits tournois de poker);
+- g. *jeux de casino:*les jeux d’argent auxquels peuvent participer un nombre restreint de personnes, à l’exception des paris sportifs, des jeux d’adresse et des jeux de petite envergure.
 
-2
+###### Art. 4 Autorisation ou concession
 
-a.
+Toute personne qui souhaite exploiter des jeux d’argent doit détenir une autorisation ou une concession. L’autorisation ou la concession ne sont valables qu’en Suisse.
 
-jeux d’argent: les jeux qui, moyennant une mise d’argent ou la conclusion
-d’un acte juridique, laissent espérer un gain pécuniaire ou un autre avantage
-appréciable en argent;
+# Chapitre 2 Maisons de jeu
 
-b.
+## Section 1 Concessions
 
-loteries: les jeux d’argent auxquels peuvent participer un nombre illimité ou
-au moins un grand nombre de personnes et dont le résultat est déterminé par
-un tirage au sort commun ou par un procédé analogue;
+###### Art. 5 Obligation de détenir une concession
 
-c.
+<sup>1</sup> Toute personne qui souhaite exploiter des jeux de casino doit détenir une concession.
 
-paris sportifs: les jeux d’argent dans lesquels le gain dépend de la justesse
-d’un pronostic concernant le déroulement ou l’issue d’un événement sportif;
+<sup>2</sup> La concession permet l’exploitation de jeux de casino dans la maison de jeu considérée. Elle peut au surplus donner le droit d’exploiter des jeux de casino en ligne.
 
-d.
+<sup>3</sup> Le Conseil fédéral fixe le nombre de concessions.
 
-jeux d’adresse: les jeux d’argent dans lesquels le gain dépend totalement ou
-principalement de l’adresse du joueur;
+###### Art. 6 Types de concessions
 
-e.
+<sup>1</sup>
 
-jeux de grande envergure: les loteries, paris sportifs et jeux d’adresse
-exploités de manière automatisée, au niveau intercantonal ou en ligne;
+Le Conseil fédéral peut attribuer aux maisons de jeu les types de concessions suivants:
 
-f.
+- a. concession A;
+- b. concession B.
 
-jeux de petite envergure: les loteries, paris sportifs et tournois de poker qui
-ne sont exploités ni de manière automatisée, ni au niveau intercantonal, ni en
-ligne (petites loteries, paris sportifs locaux, petits tournois de poker);
+<sup>2</sup> Il peut limiter le nombre et les types de jeux proposés dans les maisons de jeu bénéficiant d’une concession B, ainsi que le montant des mises et des gains, et fixer des conditions d’exploitation particulières pour les systèmes de jackpot.
 
-g.
+<sup>3</sup> Seuls les titulaires d’une concession A peuvent utiliser le terme «Grand Casino».
 
-jeux de casino: les jeux d’argent auxquels peuvent participer un nombre restreint de personnes, à l’exception des paris sportifs, des jeux d’adresse et des
-jeux de petite envergure.
+###### Art. 7 Lieux d’implantation
 
-RS 241
+Les maisons de jeu doivent être réparties de façon aussi équilibrée que possible entre les régions intéressées.
 
-935.51
+###### Art. 8 Conditions
 
-Jeux d’argent. LF
+<sup>1</sup>
 
-Art. 4
+Une concession peut être octroyée:
 
-Autorisation ou concession
+- a.
+  si le requérant:
+  - 1. est une société anonyme de droit suisse dont le capital-actions est divisé en actions nominatives,
+  - 2. présente un programme de mesures de sécurité et un programme de mesures sociales,
+  - 3. présente des calculs de rentabilité établissant de manière crédible que la maison de jeu est économiquement viable,
+  - 4. expose les mesures qu’il entend prendre pour permettre la taxation correcte de l’impôt sur les maisons de jeu, et
+  - 5. établit dans un rapport l’utilité économique de la maison de jeu pour la région d’implantation;
+- b.
+  si le requérant, ses principaux partenaires commerciaux, leurs ayants droit économiques, ainsi que les porteurs de parts et leurs ayants droit économiques:
+  - 1. jouissent d’une bonne réputation, et
+  - 2. offrent la garantie d’une activité commerciale irréprochable et d’une gestion indépendante;
+- c. si le requérant, les porteurs de parts, leurs ayants droit économiques et, sur demande de la Commission fédérale des maisons de jeu (CFMJ), leurs principaux partenaires commerciaux disposent de moyens financiers propres suffisants et établissent l’origine licite des fonds à disposition;
+- d. si les statuts, l’organisation structurelle et fonctionnelle ainsi que les relations contractuelles garantissent une gestion irréprochable et indépendante de la maison de jeu, et
+- e. si le canton et la commune d’implantation sont favorables à l’implantation d’une maison de jeu.
 
-Toute personne qui souhaite exploiter des jeux d’argent doit détenir une autorisation
-ou une concession. L’autorisation ou la concession ne sont valables qu’en Suisse.
+<sup>2</sup> La concession fixe les conditions et les charges.
 
-Chapitre 2
-Section 1
+###### Art. 9 Conditions applicables à l’exploitation de jeux de casino en ligne
 
-Maisons de jeu
-Concessions
+Le Conseil fédéral étend la concession au droit d’exploiter des jeux de casino en ligne si le requérant remplit également pour cette offre les conditions visées à l’art. 8, al. 1, let. a, ch. 1 à 4, et let. b à d. La demande d’extension de la concession peut être déposée pendant la durée de la concession.
 
-Art. 5
+###### Art. 10 Procédure
 
-Obligation de détenir une concession
+<sup>1</sup> Les demandes de concession doivent être adressées à la CFMJ, qui les transmet au Conseil fédéral.
 
-1 Toute personne qui souhaite exploiter des jeux de casino doit détenir une conces-
+<sup>2</sup> La CFMJ ordonne la publication des demandes de concession dans la Feuille fédérale et dans la feuille officielle du canton d’implantation de la maison de jeu.
 
-sion.
-2 La concession permet l’exploitation de jeux de casino dans la maison de jeu consi-
+<sup>3</sup> Elle instruit la procédure avec célérité et consulte les milieux intéressés.
 
-dérée. Elle peut au surplus donner le droit d’exploiter des jeux de casino en ligne.
-3 Le Conseil fédéral fixe le nombre de concessions.
+<sup>4</sup> Elle soumet une proposition au Département fédéral de justice et police (DFJP), qui la transmet au Conseil fédéral.
 
-Art. 6
+###### Art. 11 Décision
 
-Types de concessions
+<sup>1</sup> Le Conseil fédéral statue sur l’octroi de la concession; sa décision n’est pas sujette à recours.
 
-1 Le Conseil fédéral peut attribuer aux maisons de jeu les types de concessions
+<sup>2</sup> La concession est publiée dans la Feuille fédérale et dans la feuille officielle du canton d’implantation de la maison de jeu.
 
-suivants:
-a.
+###### Art. 12 Durée de validité, prolongation ou renouvellement
 
-concession A;
+<sup>1</sup> La durée de validité de la concession est de 20 ans. Si des circonstances particulières le justifient, le Conseil fédéral peut prévoir une durée supérieure ou inférieure. Il peut en particulier prévoir une durée inférieure pour l’extension de la concession au droit d’exploiter des jeux de casino en ligne.
 
-b.
+<sup>2</sup> La concession peut être prolongée ou renouvelée.
 
-concession B.
-
-2 Il peut limiter le nombre et les types de jeux proposés dans les maisons de jeu
-
-bénéficiant d’une concession B, ainsi que le montant des mises et des gains, et fixer
-des conditions d’exploitation particulières pour les systèmes de jackpot.
-3 Seuls les titulaires d’une concession A peuvent utiliser le terme «Grand Casino».
-
-Art. 7
-
-Lieux d’implantation
-
-Les maisons de jeu doivent être réparties de façon aussi équilibrée que possible entre
-les régions intéressées.
-Art. 8
-
-Conditions
-
-1 Une concession peut être octroyée:
-
-a.
-
-si le requérant:
-1. est une société anonyme de droit suisse dont le capital-actions est divisé
-en actions nominatives,
-2. présente un programme de mesures de sécurité et un programme de
-mesures sociales,
-3. présente des calculs de rentabilité établissant de manière crédible que la
-maison de jeu est économiquement viable,
-4. expose les mesures qu’il entend prendre pour permettre la taxation correcte de l’impôt sur les maisons de jeu, et
-3
-
-935.51
-
-Services
-
-5.
-
-établit dans un rapport l’utilité économique de la maison de jeu pour la
-région d’implantation;
-
-b.
-
-si le requérant, ses principaux partenaires commerciaux, leurs ayants droit
-économiques, ainsi que les porteurs de parts et leurs ayants droit économiques:
-1. jouissent d’une bonne réputation, et
-2. offrent la garantie d’une activité commerciale irréprochable et d’une
-gestion indépendante;
-
-c.
-
-si le requérant, les porteurs de parts, leurs ayants droit économiques et, sur
-demande de la Commission fédérale des maisons de jeu (CFMJ), leurs principaux partenaires commerciaux disposent de moyens financiers propres suffisants et établissent l’origine licite des fonds à disposition;
-
-d.
-
-si les statuts, l’organisation structurelle et fonctionnelle ainsi que les relations contractuelles garantissent une gestion irréprochable et indépendante
-de la maison de jeu, et
-
-e.
-
-si le canton et la commune d’implantation sont favorables à l’implantation
-d’une maison de jeu.
-
-2 La concession fixe les conditions et les charges.
-
-Art. 9
-
-Conditions applicables à l’exploitation de jeux de casino en ligne
-
-Le Conseil fédéral étend la concession au droit d’exploiter des jeux de casino en
-ligne si le requérant remplit également pour cette offre les conditions visées à
-l’art. 8, al. 1, let. a, ch. 1 à 4, et let. b à d. La demande d’extension de la concession
-peut être déposée pendant la durée de la concession.
-Art. 10
-
-Procédure
-
-1 Les demandes de concession doivent être adressées à la CFMJ, qui les transmet au
-
-Conseil fédéral.
-2 La CFMJ ordonne la publication des demandes de concession dans la Feuille
-
-fédérale et dans la feuille officielle du canton d’implantation de la maison de jeu.
-3 Elle instruit la procédure avec célérité et consulte les milieux intéressés.
-4 Elle soumet une proposition au Département fédéral de justice et police (DFJP),
-
-qui la transmet au Conseil fédéral.
-Art. 11
-
-Décision
-
-1 Le Conseil fédéral statue sur l’octroi de la concession; sa décision n’est pas sujette
-
-à recours.
-2 La concession est publiée dans la Feuille fédérale et dans la feuille officielle du
-
-canton d’implantation de la maison de jeu.
-
-4
-
-935.51
-
-Jeux d’argent. LF
-
-Art. 12
-
-Durée de validité, prolongation ou renouvellement
-
-1 La durée de validité de la concession est de 20 ans. Si des circonstances particu-
-
-lières le justifient, le Conseil fédéral peut prévoir une durée supérieure ou inférieure.
-Il peut en particulier prévoir une durée inférieure pour l’extension de la concession
-au droit d’exploiter des jeux de casino en ligne.
-2 La concession peut être prolongée ou renouvelée.
-
-Art. 13
-
-Obligation de communiquer
+###### Art. 13 Obligation de communiquer
 
 Le titulaire de la concession communique à la CFMJ:
-a.
 
-toute modification de faits pertinents relatifs aux conditions d’octroi de la
-concession;
+- a. toute modification de faits pertinents relatifs aux conditions d’octroi de la concession;
+- b. le nom ou la raison sociale ainsi que l’adresse des actionnaires qui détiennent plus de 5 % du capital-actions ou des voix;
+- c. tout changement de la participation au capital ou du pourcentage des voix, ou des informations concernant l’identité visées à la let. b.
 
-b.
+###### Art. 14 Transmissibilité
 
-le nom ou la raison sociale ainsi que l’adresse des actionnaires qui détiennent plus de 5 % du capital-actions ou des voix;
+La concession n’est pas transmissible. Tout acte juridique qui est contraire à cette interdiction ou vise à la contourner est nul.
 
-c.
+###### Art. 15 Retrait, restriction et suspension
 
-tout changement de la participation au capital ou du pourcentage des voix,
-ou des informations concernant l’identité visées à la let. b.
+<sup>1</sup>
 
-Art. 14
+La CFMJ retire la concession:
 
-Transmissibilité
+- a. si certaines des conditions essentielles qui étaient attachées à son attribution ne sont plus remplies, ou
+- b.
+  si le titulaire de la concession:
+  - 1. a obtenu la concession en donnant des indications incomplètes ou inexactes,
+  - 2. n’a pas commencé l’exploitation dans le délai fixé par la concession,
+  - 3. cesse l’exploitation pendant une durée relativement longue, à moins qu’il ne soit empêché de poursuivre l’exploitation pour des raisons indépendantes de sa volonté.
 
-La concession n’est pas transmissible. Tout acte juridique qui est contraire à cette
-interdiction ou vise à la contourner est nul.
-Art. 15
+<sup>2</sup>
 
-Retrait, restriction et suspension
+Elle retire également la concession si le titulaire de la concession ou une des personnes auxquelles il a confié la gestion de la maison de jeu:
 
-1 La CFMJ retire la concession:
+- a. contrevient de manière grave ou répétée à la présente loi, à ses dispositions d’exécution ou à la concession;
+- b. utilise la concession à des fins illicites.
 
-a.
+<sup>3</sup> Dans les cas de peu de gravité, la CFMJ peut suspendre la concession, la restreindre ou l’assortir de conditions et charges supplémentaires.
 
-si certaines des conditions essentielles qui étaient attachées à son attribution
-ne sont plus remplies, ou
+<sup>4</sup> Si la concession est retirée, la CFMJ peut ordonner la dissolution de la société anonyme; elle nomme le liquidateur et surveille son activité.
 
-b.
+## Section 2 Offre de jeux
 
-si le titulaire de la concession:
-1. a obtenu la concession en donnant des indications incomplètes ou
-inexactes,
-2. n’a pas commencé l’exploitation dans le délai fixé par la concession,
-3. cesse l’exploitation pendant une durée relativement longue, à moins
-qu’il ne soit empêché de poursuivre l’exploitation pour des raisons indépendantes de sa volonté.
+###### Art. 16 Obligation de détenir une autorisation
 
-2 Elle retire également la concession si le titulaire de la concession ou une des per-
+<sup>1</sup> Le titulaire de la concession doit obtenir une autorisation de la CFMJ pour chacun des jeux de casino qu’il entend exploiter.
 
-sonnes auxquelles il a confié la gestion de la maison de jeu:
-a.
+<sup>2</sup> Le Conseil fédéral peut prévoir une procédure d’autorisation simplifiée pour les modifications mineures apportées à un jeu.
 
-contrevient de manière grave ou répétée à la présente loi, à ses dispositions
-d’exécution ou à la concession;
+<sup>3</sup> La CFMJ peut autoriser également le titulaire de la concession à exploiter des petits tournois de poker.
 
-b.
+<sup>4</sup> Le Conseil fédéral détermine dans quelle mesure la CFMJ peut autoriser les maisons de jeu à collaborer avec d’autres exploitants de jeux de casino en Suisse et à l’étranger.
 
-utilise la concession à des fins illicites.
+<sup>5</sup> Si la maison de jeu titulaire d’une concession B est implantée dans une région dépendant d’une activité touristique fortement saisonnière, elle peut renoncer à exploiter le domaine des jeux de table en dehors de la saison touristique pendant 270 jours au maximum.
 
-3 Dans les cas de peu de gravité, la CFMJ peut suspendre la concession, la res-
+###### Art. 17 Exigences
 
-treindre ou l’assortir de conditions et charges supplémentaires.
-4 Si la concession est retirée, la CFMJ peut ordonner la dissolution de la société
+<sup>1</sup> Les jeux doivent être conçus de façon à pouvoir être exploités de manière sûre et transparente.
 
-anonyme; elle nomme le liquidateur et surveille son activité.
-5
+<sup>2</sup> Les jeux exploités en ligne doivent être conçus en outre de façon à pouvoir s’accompagner de mesures appropriées de protection contre le jeu excessif.
 
-935.51
+<sup>3</sup> Le Conseil fédéral édicte les prescriptions techniques nécessaires à la mise en œuvre des exigences fixées aux al. 1 et 2. Il tient compte des règles en usage au niveau international.
 
-Services
+###### Art. 18 Indications et documents
 
-Section 2
+<sup>1</sup> Dans la demande d’autorisation, la maison de jeu fournit des indications établissant que les exigences fixées à l’art. 17 sont respectées.
 
-Offre de jeux
+<sup>2</sup> La maison de jeu qui souhaite exploiter un jeu de casino automatisé ou en ligne fournit à la CFMJ un certificat d’un organisme d’évaluation de la conformité accrédité attestant la conformité du jeu aux prescriptions techniques.
 
-Art. 16
+<sup>3</sup> La maison de jeu n’est pas tenue de fournir les indications et les documents visés aux al. 1 et 2 si elle peut apporter la preuve qu’ils ont déjà été fournis auparavant dans le cadre d’une autre procédure.
 
-Obligation de détenir une autorisation
+###### Art. 19 Systèmes de jackpot
 
-1 Le titulaire de la concession doit obtenir une autorisation de la CFMJ pour chacun
+Les maisons de jeu peuvent établir une connexion entre les jeux de casino de l’établissement et avec ceux d’autres maisons de jeu afin de former des jackpots. Le Conseil fédéral fixe les conditions d’exploitation.
 
-des jeux de casino qu’il entend exploiter.
-2 Le Conseil fédéral peut prévoir une procédure d’autorisation simplifiée pour les
+###### Art. 20 Consultation
 
-modifications mineures apportées à un jeu.
-3 La CFMJ peut autoriser également le titulaire de la concession à exploiter des
+<sup>1</sup> Avant de rendre sa décision sur la qualification d’un jeu comme jeu de casino, la CFMJ consulte l’autorité intercantonale (art. 105). En cas de divergences, les deux autorités procèdent à un échange de vues. Si l’échange de vues n’aboutit pas, elles soumettent le cas à l’organe de coordination (art. 113).
 
-petits tournois de poker.
-4 Le Conseil fédéral détermine dans quelle mesure la CFMJ peut autoriser les mai-
+<sup>2</sup> La CFMJ peut renoncer à consulter l’autorité intercantonale avant de rendre une décision de routine.
 
-sons de jeu à collaborer avec d’autres exploitants de jeux de casino en Suisse et à
-l’étranger.
-5 Si la maison de jeu titulaire d’une concession B est implantée dans une région
-dépendant d’une activité touristique fortement saisonnière, elle peut renoncer à
-exploiter le domaine des jeux de table en dehors de la saison touristique pendant 270
-jours au maximum.
+# Chapitre 3 Jeux de grande envergure
 
-Art. 17
+## Section 1 Autorisation d’exploitant
 
-Exigences
+###### Art. 21 Obligation de détenir une autorisation
 
-1 Les jeux doivent être conçus de façon à pouvoir être exploités de manière sûre et
+Toute personne qui souhaite exploiter des jeux de grande envergure doit obtenir une autorisation d’exploitant de l’autorité intercantonale.
 
-transparente.
-2 Les
+###### Art. 22 Conditions
 
-jeux exploités en ligne doivent être conçus en outre de façon à pouvoir
-s’accompagner de mesures appropriées de protection contre le jeu excessif.
+<sup>1</sup>
 
-3 Le Conseil fédéral édicte les prescriptions techniques nécessaires à la mise en
+L’autorisation d’exploitant peut être délivrée si l’exploitant:
 
-œuvre des exigences fixées aux al. 1 et 2. Il tient compte des règles en usage au
-niveau international.
-Art. 18
+- a. est une personne morale de droit suisse;
+- b. jouit d’une bonne réputation;
+- c. expose sa situation économique;
+- d. déclare d’éventuelles participations, notamment financières, dans d’autres entreprises;
+- e. établit l’origine licite des fonds à disposition;
+- f. garantit une gestion irréprochable et indépendante vis-à-vis de tiers;
+- g. dispose de moyens financiers suffisants et garantit le paiement des gains aux joueurs;
+- h. se dote d’un programme de mesures de sécurité et d’un programme de mesures sociales;
+- i. s’assure que les frais d’exploitation, notamment les frais de publicité et les salaires, sont dans un rapport approprié avec les moyens affectés aux buts d’utilité publique.
 
-Indications et documents
+<sup>2</sup> L’al. 1, let. i, ne s’applique pas aux jeux d’adresse.
 
-1 Dans la demande d’autorisation, la maison de jeu fournit des indications établissant
+###### Art. 23 Nombre d’exploitants
 
-que les exigences fixées à l’art. 17 sont respectées.
-2 La maison de jeu qui souhaite exploiter un jeu de casino automatisé ou en ligne
+<sup>1</sup> Les cantons déterminent le nombre maximal d’exploitants de loteries et de paris sportifs.
 
-fournit à la CFMJ un certificat d’un organisme d’évaluation de la conformité accrédité attestant la conformité du jeu aux prescriptions techniques.
-3 La maison de jeu n’est pas tenue de fournir les indications et les documents visés
+<sup>2</sup> Ils peuvent en outre désigner en la forme légale les sociétés auxquelles l’autorité intercantonale peut délivrer une autorisation pour l’exploitation de loteries et de paris sportifs, pour autant que les conditions d’autorisation soient réunies.
 
-aux al. 1 et 2 si elle peut apporter la preuve qu’ils ont déjà été fournis auparavant
-dans le cadre d’une autre procédure.
-Art. 19
+## Section 2 Autorisation de jeu
 
-Systèmes de jackpot
+###### Art. 24 Obligation de détenir une autorisation
 
-Les maisons de jeu peuvent établir une connexion entre les jeux de casino de
-l’établissement et avec ceux d’autres maisons de jeu afin de former des jackpots. Le
-Conseil fédéral fixe les conditions d’exploitation.
+<sup>1</sup> Toute personne qui souhaite exploiter des jeux de grande envergure doit obtenir une autorisation de jeu de l’autorité intercantonale.
 
-6
+<sup>2</sup> Le Conseil fédéral peut prévoir une procédure d’autorisation simplifiée pour les modifications mineures apportées à un jeu.
 
-935.51
+###### Art. 25 Conditions
 
-Jeux d’argent. LF
+<sup>1</sup>
 
-Art. 20
+L’autorisation d’exploitation d’un jeu de grande envergure peut être délivrée si:
 
-Consultation
+- a. le jeu peut être exploité de manière sûre et transparente;
+- b. l’exploitant prévoit des mesures appropriées de protection contre le jeu excessif;
+- c. l’exploitant affecte les bénéfices nets à des buts d’utilité publique, sauf lorsque le jeu est un jeu d’adresse.
 
-1 Avant de rendre sa décision sur la qualification d’un jeu comme jeu de casino, la
+<sup>2</sup> Les paris sportifs ne peuvent pas porter sur des événements sportifs dont les participants sont en majorité des mineurs.
 
-CFMJ consulte l’autorité intercantonale (art. 105). En cas de divergences, les deux
-autorités procèdent à un échange de vues. Si l’échange de vues n’aboutit pas, elles
-soumettent le cas à l’organe de coordination (art. 113).
-2 La CFMJ peut renoncer à consulter l’autorité intercantonale avant de rendre une
+<sup>3</sup> Le Conseil fédéral détermine dans quelle mesure l’autorité intercantonale peut autoriser l’exploitant de jeux de grande envergure à collaborer avec d’autres exploitants de jeux de grande envergure en Suisse et à l’étranger.
 
-décision de routine.
-
-Chapitre 3
-Section 1
-
-Jeux de grande envergure
-Autorisation d’exploitant
-
-Art. 21
-
-Obligation de détenir une autorisation
-
-Toute personne qui souhaite exploiter des jeux de grande envergure doit obtenir une
-autorisation d’exploitant de l’autorité intercantonale.
-Art. 22
-
-Conditions
-
-1 L’autorisation d’exploitant peut être délivrée si l’exploitant:
-
-a.
-
-est une personne morale de droit suisse;
-
-b.
-
-jouit d’une bonne réputation;
-
-c.
-
-expose sa situation économique;
-
-d.
-
-déclare d’éventuelles participations, notamment financières, dans d’autres
-entreprises;
-
-e.
-
-établit l’origine licite des fonds à disposition;
-
-f.
-
-garantit une gestion irréprochable et indépendante vis-à-vis de tiers;
-
-g.
-
-dispose de moyens financiers suffisants et garantit le paiement des gains aux
-joueurs;
-
-h.
-
-se dote d’un programme de mesures de sécurité et d’un programme de mesures sociales;
-
-i.
-
-s’assure que les frais d’exploitation, notamment les frais de publicité et les
-salaires, sont dans un rapport approprié avec les moyens affectés aux buts
-d’utilité publique.
-
-2 L’al. 1, let. i, ne s’applique pas aux jeux d’adresse.
-
-Art. 23
-
-Nombre d’exploitants
-
-1 Les cantons déterminent le nombre maximal d’exploitants de loteries et de paris
-
-sportifs.
-
-7
-
-935.51
-
-Services
-
-2 Ils peuvent en outre désigner en la forme légale les sociétés auxquelles l’autorité
-
-intercantonale peut délivrer une autorisation pour l’exploitation de loteries et de
-paris sportifs, pour autant que les conditions d’autorisation soient réunies.
-
-Section 2
-
-Autorisation de jeu
-
-Art. 24
-
-Obligation de détenir une autorisation
-
-1 Toute personne qui souhaite exploiter des jeux de grande envergure doit obtenir
-
-une autorisation de jeu de l’autorité intercantonale.
-2 Le Conseil fédéral peut prévoir une procédure d’autorisation simplifiée pour les
-
-modifications mineures apportées à un jeu.
-Art. 25
-
-Conditions
-
-1 L’autorisation d’exploitation d’un jeu de grande envergure peut être délivrée si:
-
-a.
-
-le jeu peut être exploité de manière sûre et transparente;
-
-b.
-
-l’exploitant prévoit des mesures appropriées de protection contre le jeu
-excessif;
-
-c.
-
-l’exploitant affecte les bénéfices nets à des buts d’utilité publique, sauf lorsque le jeu est un jeu d’adresse.
-
-2 Les paris sportifs ne peuvent pas porter sur des événements sportifs dont les parti-
-
-cipants sont en majorité des mineurs.
-3 Le Conseil fédéral détermine dans quelle mesure l’autorité intercantonale peut
-
-autoriser l’exploitant de jeux de grande envergure à collaborer avec d’autres exploitants de jeux de grande envergure en Suisse et à l’étranger.
-Art. 26
-
-Demande
+###### Art. 26 Demande
 
 Dans la demande d’autorisation de jeu, l’exploitant fournit des indications sur:
 
-8
+- a. la conception et l’exploitation des jeux des points de vue technique, organisationnel et financier;
+- b. les mesures visant à assurer une protection contre le jeu excessif et une exploitation sûre et transparente des jeux.
 
-a.
+###### Art. 27 Consultation
 
-la conception et l’exploitation des jeux des points de vue technique, organisationnel et financier;
+<sup>1</sup> Avant de rendre sa décision sur la qualification d’un jeu comme jeu de grande envergure, l’autorité intercantonale consulte la CFMJ. En cas de divergences, les deux autorités procèdent à un échange de vues. Si l’échange de vues n’aboutit pas, elles soumettent le cas à l’organe de coordination.
 
-b.
+<sup>2</sup> L’autorité intercantonale peut renoncer à consulter la CFMJ avant de rendre une décision de routine.
 
-les mesures visant à assurer une protection contre le jeu excessif et une
-exploitation sûre et transparente des jeux.
-
-935.51
-
-Jeux d’argent. LF
-
-Art. 27
-
-Consultation
-
-1 Avant de rendre sa décision sur la qualification d’un jeu comme jeu de grande
-
-envergure, l’autorité intercantonale consulte la CFMJ. En cas de divergences, les
-deux autorités procèdent à un échange de vues. Si l’échange de vues n’aboutit pas,
-elles soumettent le cas à l’organe de coordination.
-2 L’autorité intercantonale peut renoncer à consulter la CFMJ avant de rendre une
-
-décision de routine.
-Art. 28
-
-Droit cantonal
+###### Art. 28 Droit cantonal
 
 Les cantons peuvent légiférer pour interdire l’exploitation des jeux de grande envergure suivants:
-a.
 
-toutes les loteries;
+- a. toutes les loteries;
+- b. tous les paris sportifs;
+- c. tous les jeux d’adresse.
 
-b.
+## Section 3 Dispositions communes
 
-tous les paris sportifs;
+###### Art. 29 Durée de validité, conditions et charges
 
-c.
+<sup>1</sup> L’autorisation d’exploitant et l’autorisation de jeu peuvent être délivrées pour une durée limitée et sont renouvelables.
 
-tous les jeux d’adresse.
+<sup>2</sup> Elles peuvent être assorties de conditions et charges.
 
-Section 3
-
-Dispositions communes
-
-Art. 29
-
-Durée de validité, conditions et charges
-
-1 L’autorisation d’exploitant et l’autorisation de jeu peuvent être délivrées pour une
-
-durée limitée et sont renouvelables.
-2 Elles peuvent être assorties de conditions et charges.
-
-Art. 30
-
-Transmissibilité
+###### Art. 30 Transmissibilité
 
 L’autorisation d’exploitant et l’autorisation de jeu ne sont pas transmissibles.
-Art. 31
 
-Retrait, restriction et suspension
+###### Art. 31 Retrait, restriction et suspension
 
-1 L’autorité intercantonale retire l’autorisation d’exploitant ou l’autorisation de jeu si
+<sup>1</sup> L’autorité intercantonale retire l’autorisation d’exploitant ou l’autorisation de jeu si elles ne répondent plus aux conditions d’octroi fixées par la loi.
 
-elles ne répondent plus aux conditions d’octroi fixées par la loi.
-2 Dans les cas de peu de gravité, elle peut suspendre l’autorisation, la restreindre ou
+<sup>2</sup> Dans les cas de peu de gravité, elle peut suspendre l’autorisation, la restreindre ou l’assortir de conditions et charges supplémentaires.
 
-l’assortir de conditions et charges supplémentaires.
+# Chapitre 4 Jeux de petite envergure
 
-Chapitre 4
+###### Art. 32 Obligation de détenir une autorisation
 
-Jeux de petite envergure
+<sup>1</sup> Toute personne qui souhaite exploiter des jeux de petite envergure doit obtenir une autorisation de l’autorité cantonale de surveillance et d’exécution.
 
-Art. 32
+<sup>2</sup> L’autorité cantonale de surveillance et d’exécution transmet ses décisions d’autorisation à l’autorité intercantonale.
 
-Obligation de détenir une autorisation
+###### Art. 33 Conditions générales
 
-1 Toute personne qui souhaite exploiter des jeux de petite envergure doit obtenir une
+<sup>1</sup>
 
-autorisation de l’autorité cantonale de surveillance et d’exécution.
-2 L’autorité cantonale de surveillance et d’exécution transmet ses décisions d’auto-
+L’autorisation d’exploitation d’un jeu de petite envergure peut être délivrée si:
 
-risation à l’autorité intercantonale.
-9
+- a.
+  l’exploitant:
+  - 1. est une personne morale de droit suisse,
+  - 2. jouit d’une bonne réputation,
+  - 3. garantit une gestion et une exploitation des jeux transparentes et irréprochables;
+- b. le jeu est conçu de façon à pouvoir être exploité de manière sûre et transparente et à présenter un risque faible de jeu excessif, de criminalité et de blanchiment d’argent.
 
-935.51
+<sup>2</sup> L’organisation ou l’exploitation de petites loteries ou de paris sportifs locaux ne peuvent être confiées à des tiers que si ces derniers poursuivent des buts d’utilité publique.
 
-Services
+###### Art. 34 Conditions supplémentaires pour les petites loteries
 
-Art. 33
+<sup>1</sup> Les petites loteries doivent reposer sur une répartition des gains définie à l’avance.
 
-Conditions générales
+<sup>2</sup> Les bénéfices nets doivent être affectés intégralement à des buts d’utilité publique. Une affectation au sens de l’art. 129 est réservée. Les frais d’exploitation doivent être dans un rapport approprié avec ces bénéfices.
 
-1 L’autorisation d’exploitation d’un jeu de petite envergure peut être délivrée si:
+<sup>3</sup>
 
-a.
+Le Conseil fédéral fixe les autres conditions d’octroi de l’autorisation. Il détermine notamment:
 
-l’exploitant:
-1. est une personne morale de droit suisse,
-2. jouit d’une bonne réputation,
-3. garantit une gestion et une exploitation des jeux transparentes et irréprochables;
+- a. le montant maximal de la mise unitaire;
+- b. la somme totale maximale des mises par petite loterie;
+- c. les chances minimales de gains;
+- d. le nombre annuel maximal de petites loteries qui peuvent être organisées par exploitant.
 
-b.
+<sup>4</sup> Pour les petites loteries destinées à financer certains événements d’importance suprarégionale, le Conseil fédéral peut fixer une somme totale maximale des mises supérieure. La participation à des petites loteries de ce genre peut exceptionnellement être proposée aussi dans d’autres cantons si ces derniers donnent leur accord.
 
-le jeu est conçu de façon à pouvoir être exploité de manière sûre et transparente et à présenter un risque faible de jeu excessif, de criminalité et de
-blanchiment d’argent.
+<sup>5</sup> Pour l’organisation des petites loteries visées à l’al. 4, une autorisation de l’autorité cantonale de surveillance et d’exécution est nécessaire. Cette autorité soumet sa décision d’autorisation à l’approbation de l’autorité intercantonale.
 
-2 L’organisation ou l’exploitation de petites loteries ou de paris sportifs locaux ne
+<sup>6</sup> L’autorité intercantonale approuve la décision d’autorisation si les conditions prévues à l’al. 4 et à l’art. 33, al. 1, let. b, ainsi que les éventuelles exigences intercantonales sont remplies.
 
-peuvent être confiées à des tiers que si ces derniers poursuivent des buts d’utilité
-publique.
-Art. 34
+<sup>7</sup> Les cantons peuvent limiter la somme maximale des mises de l’ensemble des petites loteries organisées dans un canton en un an.
 
-Conditions supplémentaires pour les petites loteries
+###### Art. 35 Conditions supplémentaires pour les paris sportifs locaux
 
-1 Les petites loteries doivent reposer sur une répartition des gains définie à l’avance.
-2 Les bénéfices nets doivent être affectés intégralement à des buts d’utilité publique.
+<sup>1</sup> Les paris sportifs locaux doivent être conçus selon le principe du totalisateur; ils ne peuvent être proposés et réalisés que sur le lieu de l’événement sportif auquel ils se rapportent.
 
-Une affectation au sens de l’art. 129 est réservée. Les frais d’exploitation doivent
-être dans un rapport approprié avec ces bénéfices.
-3 Le Conseil fédéral fixe les autres conditions d’octroi de l’autorisation. Il détermine
+<sup>2</sup> Les bénéfices nets doivent être affectés intégralement à des buts d’utilité publique. Une affectation au sens de l’art. 129 est réservée. Les frais d’exploitation doivent être dans un rapport approprié avec ces bénéfices.
 
-notamment:
-a.
+<sup>3</sup>
 
-le montant maximal de la mise unitaire;
+Le Conseil fédéral fixe les autres conditions d’octroi de l’autorisation. Il détermine notamment:
 
-b.
+- a. le montant maximal de la mise unitaire;
+- b. la somme totale maximale des mises par pari sportif local;
+- c. les chances minimales de gains;
+- d. le nombre annuel maximal de paris sportifs qui peuvent être organisés par exploitant et par lieu.
 
-la somme totale maximale des mises par petite loterie;
+###### Art. 36 Conditions supplémentaires pour les petits tournois de poker
 
-c.
+<sup>1</sup>
 
-les chances minimales de gains;
+L’octroi de l’autorisation d’exploitation d’un petit tournoi de poker est subordonné aux conditions supplémentaires suivantes:
 
-d.
+- a. le nombre de joueurs est limité et les joueurs jouent les uns contre les autres;
+- b. la mise de départ est modique et dans un rapport approprié avec la durée du tournoi;
+- c. la somme des gains est égale à la somme des mises de départ;
+- d. le tournoi se tient dans un lieu accessible au public;
+- e. les règles du jeu et les informations sur la protection des joueurs contre le jeu excessif sont mises à la disposition des joueurs.
 
-le nombre annuel maximal de petites loteries qui peuvent être organisées par
-exploitant.
+<sup>2</sup> Une taxe de participation peut être prélevée auprès des joueurs.
 
-4 Pour les petites loteries destinées à financer certains événements d’importance
+<sup>3</sup>
 
-suprarégionale, le Conseil fédéral peut fixer une somme totale maximale des mises
-supérieure. La participation à des petites loteries de ce genre peut exceptionnellement être proposée aussi dans d’autres cantons si ces derniers donnent leur
-accord.
-5 Pour l’organisation des petites loteries visées à l’al. 4, une autorisation de l’autorité
-cantonale de surveillance et d’exécution est nécessaire. Cette autorité soumet sa
-décision d’autorisation à l’approbation de l’autorité intercantonale.
-6 L’autorité
+Le Conseil fédéral fixe les autres conditions d’octroi de l’autorisation. Il détermine notamment:
 
-intercantonale approuve la décision d’autorisation si les conditions
-prévues à l’al. 4 et à l’art. 33, al. 1, let. b, ainsi que les éventuelles exigences intercantonales sont remplies.
+- a. le montant maximal de la mise de départ;
+- b. la somme maximale des mises de départ par tournoi;
+- c. le nombre maximal de tournois par jour et par lieu;
+- d. le nombre minimal de participants;
+- e. la durée minimale des tournois.
 
-7 Les cantons peuvent limiter la somme maximale des mises de l’ensemble des
+###### Art. 37 Demande
 
-petites loteries organisées dans un canton en un an.
+<sup>1</sup> Dans la demande d’autorisation, l’exploitant fournit à l’autorité cantonale de surveillance et d’exécution, pour chaque jeu de petite envergure, des informations sur la conception et l’exploitation du jeu des points de vue technique, organisationnel et financier.
 
-10
+<sup>2</sup> La demande peut porter sur plusieurs jeux de petite envergure du même type. Ces jeux doivent être organisés dans un même lieu sur une période de six mois au plus.
 
-935.51
+###### Art. 38 Rapport et présentation des comptes
 
-Jeux d’argent. LF
+<sup>1</sup>
 
-Art. 35
+Les exploitants de petites loteries et de paris sportifs locaux remettent un rapport à l’autorité cantonale de surveillance et d’exécution dans les trois mois qui suivent la fin du jeu. Ce rapport comprend:
 
-Conditions supplémentaires pour les paris sportifs locaux
+- a. le décompte du jeu;
+- b. des informations sur le déroulement du jeu;
+- c. des informations sur l’affectation des bénéfices.
 
-1 Les paris sportifs locaux doivent être conçus selon le principe du totalisateur; ils ne
+<sup>2</sup> Les règles de présentation des comptes et de révision fixées aux art. 48 et 49, al. 3 et 4, s’appliquent aux exploitants qui proposent 24 petits tournois de poker ou plus par an. L’al. 1, let. a et b, s’applique aux exploitants des autres petits tournois de poker.
 
-peuvent être proposés et réalisés que sur le lieu de l’événement sportif auquel ils se
-rapportent.
-2 Les bénéfices nets doivent être affectés intégralement à des buts d’utilité publique.
+###### Art. 39 Durée de validité, modification, transmissibilité et retrait
 
-Une affectation au sens de l’art. 129 est réservée. Les frais d’exploitation doivent
-être dans un rapport approprié avec ces bénéfices.
-3 Le Conseil fédéral fixe les autres conditions d’octroi de l’autorisation. Il détermine
+Les art. 29 à 31 s’appliquent par analogie à la durée de validité, à la modification, à la transmissibilité et au retrait de l’autorisation.
 
-notamment:
-a.
+###### Art. 40 Surveillance
 
-le montant maximal de la mise unitaire;
+<sup>1</sup> L’autorité cantonale qui autorise et surveille les jeux de petite envergure contrôle le respect des dispositions légales relatives à ces jeux.
 
-b.
+<sup>2</sup>
 
-la somme totale maximale des mises par pari sportif local;
+Elle peut notamment:
 
-c.
+- a. exiger de l’exploitant les renseignements et documents nécessaires et effectuer des contrôles;
+- b. prendre des mesures provisionnelles pendant la durée de l’enquête;
+- c. en cas de violation de la présente loi ou d’irrégularité, ordonner les mesures nécessaires au rétablissement de l’ordre légal ou à la suppression de l’irrégularité.
 
-les chances minimales de gains;
+###### Art. 41 Droit cantonal
 
-d.
+<sup>1</sup> Les cantons peuvent prévoir des dispositions relatives aux jeux de petite envergure allant plus loin que celles du présent chapitre ou interdire certains jeux de petite envergure.
 
-le nombre annuel maximal de paris sportifs qui peuvent être organisés par
-exploitant et par lieu.
+<sup>2</sup> Les art. 32, 33, 34, al. 3 à 7, et 37 à 40 ne s’appliquent pas aux petites loteries organisées à l’occasion d’une réunion récréative, avec des lots uniquement en nature, lorsque l’émission, le tirage des billets et la distribution des lots sont en corrélation directe avec la réunion récréative et que la somme totale maximale des mises est peu élevée.
 
-Art. 36
+<sup>3</sup> Le Conseil fédéral définit la somme maximale.
 
-Conditions supplémentaires pour les petits tournois de poker
+# Chapitre 5 Exploitation de jeux de casino et de jeux de grande envergure
 
-1 L’octroi de l’autorisation d’exploitation d’un petit tournoi de poker est subordonné
+## Section 1 Dispositions communes
 
-aux conditions supplémentaires suivantes:
-a.
+###### Art. 42 Programme de mesures de sécurité
 
-le nombre de joueurs est limité et les joueurs jouent les uns contre les autres;
+<sup>1</sup> Les maisons de jeu et les exploitants de jeux de grande envergure élaborent un programme de mesures de sécurité. Ils y définissent les mesures qu’ils entendent prendre pour assurer une exploitation sûre et transparente des jeux et pour lutter contre la criminalité et le blanchiment d’argent, compte tenu des dangers potentiels et des caractéristiques des canaux de distribution des différentes offres de jeux.
 
-b.
+<sup>2</sup>
 
-la mise de départ est modique et dans un rapport approprié avec la durée du
-tournoi;
+Le programme de mesures de sécurité garantit notamment que:
 
-c.
+- a. les structures organisationnelles et les processus d’exploitation ainsi que les responsabilités y afférentes sont documentés;
+- b. la maison de jeu ou l’exploitant de jeux de grande envergure utilise un système de contrôle permettant de surveiller et de documenter les transactions liées aux mises et à la délivrance des gains;
+- c. les procédures de détermination des gains fonctionnent de manière irréprochable;
+- d. l’accès aux jeux est interdit aux personnes non autorisées, et
+- e. l’exploitation des jeux est conçue de manière à empêcher des agissements prohibés.
 
-la somme des gains est égale à la somme des mises de départ;
+<sup>3</sup> Le Conseil fédéral précise les exigences auxquelles doit répondre le programme de mesures de sécurité.
 
-d.
+###### Art. 43 Obligation de communiquer
 
-le tournoi se tient dans un lieu accessible au public;
+Les maisons de jeu et les exploitants de jeux de grande envergure communiquent à l’autorité d’exécution compétente tout événement important susceptible de mettre en péril la sécurité et la transparence de l’exploitation des jeux.
 
-e.
-
-les règles du jeu et les informations sur la protection des joueurs contre le
-jeu excessif sont mises à la disposition des joueurs.
-
-2 Une taxe de participation peut être prélevée auprès des joueurs.
-3 Le Conseil fédéral fixe les autres conditions d’octroi de l’autorisation. Il détermine
-
-notamment:
-a.
-
-le montant maximal de la mise de départ;
-
-b.
-
-la somme maximale des mises de départ par tournoi;
-
-c.
-
-le nombre maximal de tournois par jour et par lieu;
-
-d.
-
-le nombre minimal de participants;
-
-e.
-
-la durée minimale des tournois.
-
-11
-
-935.51
-Art. 37
-
-Services
-
-Demande
-
-1 Dans
-
-la demande d’autorisation, l’exploitant fournit à l’autorité cantonale de
-surveillance et d’exécution, pour chaque jeu de petite envergure, des informations
-sur la conception et l’exploitation du jeu des points de vue technique, organisationnel et financier.
-
-2 La demande peut porter sur plusieurs jeux de petite envergure du même type. Ces
-
-jeux doivent être organisés dans un même lieu sur une période de six mois au plus.
-Art. 38
-
-Rapport et présentation des comptes
-
-1 Les exploitants de petites loteries et de paris sportifs locaux remettent un rapport à
-
-l’autorité cantonale de surveillance et d’exécution dans les trois mois qui suivent la
-fin du jeu. Ce rapport comprend:
-a.
-
-le décompte du jeu;
-
-b.
-
-des informations sur le déroulement du jeu;
-
-c.
-
-des informations sur l’affectation des bénéfices.
-
-2 Les règles de présentation des comptes et de révision fixées aux art. 48 et 49, al. 3
-
-et 4, s’appliquent aux exploitants qui proposent 24 petits tournois de poker ou plus
-par an. L’al. 1, let. a et b, s’applique aux exploitants des autres petits tournois de
-poker.
-Art. 39
-
-Durée de validité, modification, transmissibilité et retrait
-
-Les art. 29 à 31 s’appliquent par analogie à la durée de validité, à la modification, à
-la transmissibilité et au retrait de l’autorisation.
-Art. 40
-
-Surveillance
-
-1 L’autorité cantonale qui autorise et surveille les jeux de petite envergure contrôle
-
-le respect des dispositions légales relatives à ces jeux.
-2 Elle peut notamment:
-
-a.
-
-exiger de l’exploitant les renseignements et documents nécessaires et effectuer des contrôles;
-
-b.
-
-prendre des mesures provisionnelles pendant la durée de l’enquête;
-
-c.
-
-en cas de violation de la présente loi ou d’irrégularité, ordonner les mesures
-nécessaires au rétablissement de l’ordre légal ou à la suppression de l’irrégularité.
-
-Art. 41
-
-Droit cantonal
-
-1 Les cantons peuvent prévoir des dispositions relatives aux jeux de petite envergure
-
-allant plus loin que celles du présent chapitre ou interdire certains jeux de petite
-envergure.
-
-12
-
-935.51
-
-Jeux d’argent. LF
-
-2 Les art. 32, 33, 34, al. 3 à 7, et 37 à 40 ne s’appliquent pas aux petites loteries
-organisées à l’occasion d’une réunion récréative, avec des lots uniquement en nature, lorsque l’émission, le tirage des billets et la distribution des lots sont en corrélation directe avec la réunion récréative et que la somme totale maximale des mises est
-peu élevée.
-3 Le Conseil fédéral définit la somme maximale.
-
-Chapitre 5
-Exploitation de jeux de casino et de jeux de grande envergure
-Section 1
-Dispositions communes
-Art. 42
-
-Programme de mesures de sécurité
-
-1 Les maisons de jeu et les exploitants de jeux de grande envergure élaborent un
-
-programme de mesures de sécurité. Ils y définissent les mesures qu’ils entendent
-prendre pour assurer une exploitation sûre et transparente des jeux et pour lutter
-contre la criminalité et le blanchiment d’argent, compte tenu des dangers potentiels
-et des caractéristiques des canaux de distribution des différentes offres de jeux.
-2 Le programme de mesures de sécurité garantit notamment que:
-
-a.
-
-les structures organisationnelles et les processus d’exploitation ainsi que les
-responsabilités y afférentes sont documentés;
-
-b.
-
-la maison de jeu ou l’exploitant de jeux de grande envergure utilise un système de contrôle permettant de surveiller et de documenter les transactions
-liées aux mises et à la délivrance des gains;
-
-c.
-
-les procédures de détermination des gains fonctionnent de manière irréprochable;
-
-d.
-
-l’accès aux jeux est interdit aux personnes non autorisées, et
-
-e.
-
-l’exploitation des jeux est conçue de manière à empêcher des agissements
-prohibés.
-
-3 Le Conseil fédéral précise les exigences auxquelles doit répondre le programme de
-
-mesures de sécurité.
-Art. 43
-
-Obligation de communiquer
-
-Les maisons de jeu et les exploitants de jeux de grande envergure communiquent à
-l’autorité d’exécution compétente tout événement important susceptible de mettre en
-péril la sécurité et la transparence de l’exploitation des jeux.
-Art. 44
-
-Information des joueurs
+###### Art. 44 Information des joueurs
 
 Les maisons de jeu et les exploitants de jeux de grande envergure mettent à la disposition des joueurs les informations nécessaires à la participation au jeu.
 
-13
+###### Art. 45 Mises et gains des joueurs non autorisés
 
-935.51
+<sup>1</sup> Les joueurs qui n’ont pas l’âge minimum requis ou qui sont frappés d’une mesure d’exclusion ou d’une interdiction de jeu n’ont pas droit au remboursement des sommes engagées ni au versement de leurs gains.
 
-Services
+<sup>2</sup>
 
-Art. 45
+Les éventuels gains des joueurs visés à l’al. 1 sont affectés intégralement:
 
-Mises et gains des joueurs non autorisés
+- a. à l’assurance-vieillesse, survivants et invalidité s’ils ont été réalisés dans une maison de jeu;
+- b. à des buts d’utilité publique s’ils ont été réalisés lors de jeux de grande envergure.
 
-1 Les joueurs qui n’ont pas l’âge minimum requis ou qui sont frappés d’une mesure
+###### Art. 46 Contrats avec des tiers
 
-d’exclusion ou d’une interdiction de jeu n’ont pas droit au remboursement des
-sommes engagées ni au versement de leurs gains.
-2 Les éventuels gains des joueurs visés à l’al. 1 sont affectés intégralement:
+<sup>1</sup> Les contrats conclus entre des maisons de jeu et des tiers ou entre des exploitants de jeux de grande envergure et des tiers ne peuvent pas prévoir de prestations dépendant du chiffre d’affaires ou du produit de l’exploitation des jeux.
 
-a.
+<sup>2</sup> Des contrats liés au chiffre d’affaires ou au produit de l’exploitation des jeux peuvent être conclus avec des fournisseurs de jeux en ligne, pour autant que la rémunération soit raisonnable.
 
-à l’assurance-vieillesse, survivants et invalidité s’ils ont été réalisés dans une
-maison de jeu;
+<sup>3</sup> Des contrats liés au chiffre d’affaire ou au produit de l’exploitation des jeux peuvent être conclus avec des distributeurs de jeux de grande envergure, pour autant que la rémunération soit raisonnable.
 
-b.
+###### Art. 47 Rapports
 
-à des buts d’utilité publique s’ils ont été réalisés lors de jeux de grande envergure.
+<sup>1</sup> Les maisons de jeu et les exploitants de jeux de grande envergure remettent chaque année un rapport de gestion à l’autorité d’exécution compétente.
 
-Art. 46
+<sup>2</sup> Ils rendent compte à l’autorité d’exécution compétente de la manière dont ils mettent en œuvre le programme de mesures de sécurité.
 
-Contrats avec des tiers
+###### Art. 48 Présentation des comptes
 
-1 Les contrats conclus entre des maisons de jeu et des tiers ou entre des exploitants
+<sup>1</sup> Outre les dispositions de la présente loi, les dispositions du titre trente-deuxième du code des obligations (CO)[^7] s’appliquent à la présentation des comptes des maisons de jeu et des exploitants de jeux de grande envergure.
 
-de jeux de grande envergure et des tiers ne peuvent pas prévoir de prestations
-dépendant du chiffre d’affaires ou du produit de l’exploitation des jeux.
-2 Des contrats liés au chiffre d’affaires ou au produit de l’exploitation des jeux
+<sup>2</sup> Le Conseil fédéral peut prévoir l’application d’une norme comptable reconnue au sens de l’art. 962*a* CO et déroger aux dispositions du CO relative à la comptabilité et à la présentation des comptes si les particularités du domaine des jeux l’exigent.
 
-peuvent être conclus avec des fournisseurs de jeux en ligne, pour autant que la
-rémunération soit raisonnable.
-3 Des contrats liés au chiffre d’affaire ou au produit de l’exploitation des jeux peu-
+###### Art. 49 Organe de révision
 
-vent être conclus avec des distributeurs de jeux de grande envergure, pour autant que
-la rémunération soit raisonnable.
-Art. 47
+<sup>1</sup> Les maisons de jeu et les exploitants de jeux de grande envergure font contrôler leurs comptes annuels par un organe de révision indépendant.
 
-Rapports
+<sup>2</sup> Les prescriptions du droit de la société anonyme s’appliquent à l’organe de révision et à la révision des comptes annuels.
 
-1 Les maisons de jeu et les exploitants de jeux de grande envergure remettent chaque
+<sup>3</sup> Les maisons de jeu et les exploitants de jeux de grande envergure sont tenus de soumettre leurs comptes annuels à un contrôle ordinaire.
 
-année un rapport de gestion à l’autorité d’exécution compétente.
-2 Ils rendent compte à l’autorité d’exécution compétente de la manière dont ils
+<sup>4</sup> Les exploitants de jeux de grande envergure qui n’exploitent que des jeux d’adresse peuvent soumettre leurs comptes annuels à un contrôle restreint s’ils n’atteignent pas les seuils fixés à l’art. 727 CO[^8]. Ils ne peuvent renoncer au contrôle de leurs comptes annuels.
 
-mettent en œuvre le programme de mesures de sécurité.
-Art. 48
+<sup>5</sup> L’organe de révision remet son rapport à l’autorité d’exécution.
 
-Présentation des comptes
+###### Art. 50 Obligation de dénoncer
 
-1 Outre les dispositions de la présente loi, les dispositions du titre trente-deuxième
+Si l’organe de révision constate une violation des dispositions légales ou d’autres irrégularités lors de la vérification des comptes, il doit en informer immédiatement l’autorité d’exécution compétente.
 
-du code des obligations (CO)6 s’appliquent à la présentation des comptes des maisons de jeu et des exploitants de jeux de grande envergure.
-2 Le Conseil fédéral peut prévoir l’application d’une norme comptable reconnue au
+###### Art. 51 Traitement des données
 
-sens de l’art. 962a CO et déroger aux dispositions du CO relative à la comptabilité et
-à la présentation des comptes si les particularités du domaine des jeux l’exigent.
-Art. 49
+Afin de protéger les joueurs contre le jeu excessif et de lutter contre la criminalité et le blanchiment d’argent, les maisons de jeu et les exploitants de jeux de grande envergure peuvent traiter des données personnelles, y compris des données sensibles.
 
-Organe de révision
+## Section 2 Exploitation de jeux de casino
 
-1 Les maisons de jeu et les exploitants de jeux de grande envergure font contrôler
+###### Art. 52 Interdiction de jeu
 
-leurs comptes annuels par un organe de révision indépendant.
+<sup>1</sup>
 
-6
+Les personnes suivantes ont l’interdiction de jouer dans les maisons de jeu:
 
-14
+- a. les membres de la CFMJ et le personnel de son secrétariat;
+- b. les employés des maisons de jeu qui participent à l’exploitation des jeux;
+- c. les membres du conseil d’administration ou de la direction des entreprises qui fabriquent ou commercialisent des installations de jeu;
+- d. les membres du conseil d’administration des maisons de jeu;
+- e. les mineurs;
+- f. les personnes exclues des jeux.
 
-RS 220
+<sup>2</sup>
 
-935.51
+Les personnes suivantes ont l’interdiction de jouer dans la maison de jeu avec laquelle elles sont en relation:
 
-Jeux d’argent. LF
+- a. les employés de la maison de jeu et de ses établissements annexes qui ne participent pas à l’exploitation des jeux;
+- b. les actionnaires détenant plus de 5 % du capital-actions ou des voix de la maison de jeu;
+- c. les employés de l’organe de révision chargés de la révision des comptes de la maison de jeu.
 
-2 Les prescriptions du droit de la société anonyme s’appliquent à l’organe de révi-
+###### Art. 53 Restriction de la participation
 
-sion et à la révision des comptes annuels.
-3 Les maisons de jeu et les exploitants de jeux de grande envergure sont tenus de
+<sup>1</sup>
 
-soumettre leurs comptes annuels à un contrôle ordinaire.
-4 Les
+La maison de jeu peut:
 
-exploitants de jeux de grande envergure qui n’exploitent que des jeux
-d’adresse peuvent soumettre leurs comptes annuels à un contrôle restreint s’ils
-n’atteignent pas les seuils fixés à l’art. 727 CO7. Ils ne peuvent renoncer au contrôle
-de leurs comptes annuels.
-5 L’organe de révision remet son rapport à l’autorité d’exécution.
+- a. refuser l’accès et la participation de certaines personnes aux jeux sans fournir de motif;
+- b. exiger un prix d’entrée;
+- c. édicter des prescriptions quant au code vestimentaire.
 
-Art. 50
+<sup>2</sup> L’al. 1, let. b et c, n’est pas applicable aux jeux exploités en ligne.
 
-Obligation de dénoncer
-
-Si l’organe de révision constate une violation des dispositions légales ou d’autres
-irrégularités lors de la vérification des comptes, il doit en informer immédiatement
-l’autorité d’exécution compétente.
-Art. 51
-
-Traitement des données
-
-Afin de protéger les joueurs contre le jeu excessif et de lutter contre la criminalité et
-le blanchiment d’argent, les maisons de jeu et les exploitants de jeux de grande
-envergure peuvent traiter des données personnelles, y compris des données sensibles.
-
-Section 2
-
-Exploitation de jeux de casino
-
-Art. 52
-
-Interdiction de jeu
-
-1 Les personnes suivantes ont l’interdiction de jouer dans les maisons de jeu:
-
-a.
-
-les membres de la CFMJ et le personnel de son secrétariat;
-
-b.
-
-les employés des maisons de jeu qui participent à l’exploitation des jeux;
-
-c.
-
-les membres du conseil d’administration ou de la direction des entreprises
-qui fabriquent ou commercialisent des installations de jeu;
-
-d.
-
-les membres du conseil d’administration des maisons de jeu;
-
-e.
-
-les mineurs;
-
-f.
-
-les personnes exclues des jeux.
-
-2 Les personnes suivantes ont l’interdiction de jouer dans la maison de jeu avec
-
-laquelle elles sont en relation:
-a.
-
-7
-
-les employés de la maison de jeu et de ses établissements annexes qui ne
-participent pas à l’exploitation des jeux;
-
-RS 220
-
-15
-
-935.51
-
-Services
-
-b.
-
-les actionnaires détenant plus de 5 % du capital-actions ou des voix de la
-maison de jeu;
-
-c.
-
-les employés de l’organe de révision chargés de la révision des comptes de
-la maison de jeu.
-
-Art. 53
-
-Restriction de la participation
-
-1 La maison de jeu peut:
-
-a.
-
-refuser l’accès et la participation de certaines personnes aux jeux sans fournir de motif;
-
-b.
-
-exiger un prix d’entrée;
-
-c.
-
-édicter des prescriptions quant au code vestimentaire.
-
-2 L’al. 1, let. b et c, n’est pas applicable aux jeux exploités en ligne.
-
-Art. 54
-
-Identification des joueurs
+###### Art. 54 Identification des joueurs
 
 Les joueurs doivent être identifiés avant le début du jeu.
-Art. 55
 
-Mises et enjeux
+###### Art. 55 Mises et enjeux
 
-Seuls des jetons et des plaques de la maison de jeu considérée peuvent être engagés
-aux jeux de table.
-Art. 56
+Seuls des jetons et des plaques de la maison de jeu considérée peuvent être engagés aux jeux de table.
 
-Produit illicite des jeux
+###### Art. 56 Produit illicite des jeux
 
-Le produit des jeux obtenu de manière illicite est affecté à l’assurance vieillesse,
-survivants et invalidité.
-Art. 57
+Le produit des jeux obtenu de manière illicite est affecté à l’assurance vieillesse, survivants et invalidité.
 
-Pourboires et autres dons
+###### Art. 57 Pourboires et autres dons
 
-1 Les pourboires destinés aux employés participant à l’exploitation des jeux doivent
+<sup>1</sup> Les pourboires destinés aux employés participant à l’exploitation des jeux doivent être remis à la maison de jeu. Celle-ci les gère de manière séparée et informe de façon transparente aussi bien les employés que les joueurs de la clé de répartition.
 
-être remis à la maison de jeu. Celle-ci les gère de manière séparée et informe de
-façon transparente aussi bien les employés que les joueurs de la clé de répartition.
-2 Les autres dons versés à titre individuel aux employés participant à l’exploitation
+<sup>2</sup> Les autres dons versés à titre individuel aux employés participant à l’exploitation des jeux sont interdits.
 
-des jeux sont interdits.
-Art. 58
+###### Art. 58 Autorisations
 
-Autorisations
+<sup>1</sup>
 
-1 Le Conseil fédéral peut prévoir des autorisations spéciales, notamment en ce qui
+Le Conseil fédéral peut prévoir des autorisations spéciales, notamment en ce qui concerne:
 
-concerne:
-a.
+- a. les fournisseurs d’appareils de jeu;
+- b. les équipements techniques.
 
-les fournisseurs d’appareils de jeu;
+<sup>2</sup> Il règle les conditions et la procédure d’octroi des autorisations.
 
-b.
+###### Art. 59 Délégation de la vidéo-surveillance
 
-les équipements techniques.
+<sup>1</sup> La CFMJ peut autoriser les maisons de jeu titulaires d’une concession B implantées dans une région dépendant d’une activité touristique fortement saisonnière qui, malgré une saine gestion, n’obtiennent pas un rendement approprié, à déléguer l’exploitation du système de vidéo-surveillance à une autre maison de jeu suisse.
 
-2 Il règle les conditions et la procédure d’octroi des autorisations.
+<sup>2</sup> La maison de jeu qui délègue la vidéo-surveillance conserve l’entière responsabilité de l’exploitation sûre et transparente des jeux.
 
-16
+## Section 3 Exploitation de jeux de grande envergure
 
-935.51
+###### Art. 60 Tirages de loterie
 
-Jeux d’argent. LF
+<sup>1</sup> Les tirages de loterie automatisés doivent être documentés de manière adéquate par l’exploitant.
 
-Art. 59
+<sup>2</sup> Les tirages de loterie manuels doivent être surveillés par un officier public ou une personne habilitée à dresser des actes authentiques; un procès-verbal du tirage doit être établi.
 
-Délégation de la vidéo-surveillance
+###### Art. 61 Offre de jeux de grande envergure
 
-1 La CFMJ peut autoriser les maisons de jeu titulaires d’une concession B implan-
+<sup>1</sup> Seuls les détenteurs d’une autorisation d’exploitant ou les tiers qu’ils ont mandatés peuvent proposer la participation à des jeux de grande envergure à des fins commerciales. L’organisation à des fins commerciales, par des tiers, de sociétés de joueurs visant la participation à ces jeux est interdite.
 
-tées dans une région dépendant d’une activité touristique fortement saisonnière qui,
-malgré une saine gestion, n’obtiennent pas un rendement approprié, à déléguer
-l’exploitation du système de vidéo-surveillance à une autre maison de jeu suisse.
-2 La maison de jeu qui délègue la vidéo-surveillance conserve l’entière responsabili-
+<sup>2</sup>
 
-té de l’exploitation sûre et transparente des jeux.
+Les jeux de grande envergure sont proposés uniquement dans des lieux publics qui ne sont pas destinés principalement à l’exploitation de jeux d’argent. Font exception à cette règle:
 
-Section 3
+- a. les salles de jeu destinées à l’exploitation d’appareils automatiques de jeux d’adresse;
+- b. les maisons de jeu qui, dans leurs locaux, exploitent des jeux d’adresse ou proposent la participation à des paris sportifs et à des loteries exploités par un tiers.
 
-Exploitation de jeux de grande envergure
+###### Art. 62 Offre de jeux de grande envergure dans les maisons de jeu
 
-Art. 60
+<sup>1</sup> Les maisons de jeu peuvent, moyennant une autorisation de la CFMJ, exploiter elles-mêmes des jeux d’adresse et proposer la participation à des paris sportifs et à des loteries exploités par un tiers.
 
-Tirages de loterie
+<sup>2</sup>
 
-1 Les tirages de loterie automatisés doivent être documentés de manière adéquate par
+L’autorisation est délivrée si la maison de jeu apporte la preuve qu’elle est en possession des autorisations prévues au chapitre 3 et si elle garantit que:
 
-l’exploitant.
-2 Les tirages de loterie manuels doivent être surveillés par un officier public ou une
+- a. les jeux de grande envergure qu’elle exploite ou propose à l’intérieur du secteur des jeux ont lieu dans une zone séparée du secteur des jeux de casino;
+- b. les jeux de grande envergure sont identifiés comme tels;
+- c. les flux financiers sont comptabilisés de manière séparée;
+- d. l’offre de jeux de grande envergure est de moindre importance par rapport à l’offre de jeux de casino.
 
-personne habilitée à dresser des actes authentiques; un procès-verbal du tirage doit
-être établi.
-Art. 61
+<sup>3</sup> L’exploitant de jeux de grande envergure prend les mesures prévues par la loi pour assurer l’exploitation sûre et transparente du jeu, la lutte contre le blanchiment d’argent et la protection des joueurs contre le jeu excessif. Si les jeux sont exploités à l’intérieur du secteur des jeux, la maison de jeu met au surplus en œuvre les mesures prévues aux art. 78 et 80.
 
-Offre de jeux de grande envergure
+<sup>4</sup> L’exploitant de jeux de grande envergure fournit à la maison de jeu toutes les informations nécessaires à la mise en œuvre des mesures prévues aux art. 78 et 80.
 
-1 Seuls les détenteurs d’une autorisation d’exploitant ou les tiers qu’ils ont mandatés
+<sup>5</sup> Les al. 1 à 4 s’appliquent par analogie à l’offre en ligne de jeux de grande envergure proposée par les maisons de jeu.
 
-peuvent proposer la participation à des jeux de grande envergure à des fins commerciales. L’organisation à des fins commerciales, par des tiers, de sociétés de joueurs
-visant la participation à ces jeux est interdite.
-2 Les jeux de grande envergure sont proposés uniquement dans des lieux publics qui
+###### Art. 63 Contrats avec des organisations sportives ou avec des sportifs
 
-ne sont pas destinés principalement à l’exploitation de jeux d’argent. Font exception
-à cette règle:
-a.
+<sup>1</sup> L’exploitant de jeux de grande envergure ne peut pas détenir d’intérêts économiques dans des organisations sportives qui participent à des compétitions sportives s’il propose lui-même des paris sportifs sur ces compétitions.
 
-les salles de jeu destinées à l’exploitation d’appareils automatiques de jeux
-d’adresse;
+<sup>2</sup> Il ne peut pas conclure de contrats de parrainage ou de collaboration avec des sportifs ou des organisations sportives qui participent à des compétitions sportives s’il propose lui-même des paris sportifs sur ces compétitions.
 
-b.
+###### Art. 64 Information de l’autorité en cas de soupçon de manipulation de compétitions sportives
 
-les maisons de jeu qui, dans leurs locaux, exploitent des jeux d’adresse ou
-proposent la participation à des paris sportifs et à des loteries exploités par
-un tiers.
+<sup>1</sup> Les exploitants de paris sportifs informent sans délai l’autorité intercantonale de tout soupçon de manipulation d’une compétition sportive pour laquelle ils proposent des paris.
 
-Art. 62
+<sup>2</sup> En cas de soupçon de manipulation d’une compétition sportive qui a lieu en Suisse ou pour laquelle des paris sont proposés en Suisse, les organisations ayant leur siège en Suisse qui participent à cette compétition, l’organisent, en assurent le déroulement ou la surveillent en informent sans délai l’autorité intercantonale.
 
-Offre de jeux de grande envergure dans les maisons de jeu
+<sup>3</sup> Si la prévention ou la poursuite d’une manipulation de compétition sportive l’exige, les exploitants de paris sportifs et les organisations visées à l’al. 2 communiquent les informations requises, y compris des données sensibles, à l’autorité intercantonale et aux autorités fédérales, cantonales et communales compétentes.
 
-1 Les maisons de jeu peuvent, moyennant une autorisation de la CFMJ, exploiter
+###### Art. 65 Collaboration avec les autorités
 
-elles-mêmes des jeux d’adresse et proposer la participation à des paris sportifs et à
-des loteries exploités par un tiers.
-2 L’autorisation est délivrée si la maison de jeu apporte la preuve qu’elle est en
+<sup>1</sup> L’autorité intercantonale collabore avec les exploitants de paris sportifs, les organisations visées à l’art. 64, al. 2, et les organisations concernées ayant leur siège à l’étranger pour la lutte contre les manipulations de compétitions sportives et la poursuite de ces manipulations.
 
-possession des autorisations prévues au chapitre 3 et si elle garantit que:
-a.
+<sup>2</sup> Si elle a des motifs suffisants de soupçonner une manipulation de compétition sportive, elle peut notamment communiquer à ces exploitants et à ces organisations des données personnelles concernant les parieurs, y compris les données sensibles relatives à l’existence de procédures pénales ou administratives et des profils de la personnalité. Si le soupçon s’avère infondé, les données doivent être immédiatement effacées.
 
-les jeux de grande envergure qu’elle exploite ou propose à l’intérieur du secteur des jeux ont lieu dans une zone séparée du secteur des jeux de casino;
+<sup>3</sup> Le Conseil fédéral règle l’objet et les modalités de la transmission des données à ces organisations.
 
-b.
+###### Art. 66 Restriction de la participation
 
-les jeux de grande envergure sont identifiés comme tels;
-17
+Les exploitants de jeux de grande envergure peuvent refuser la participation de certaines personnes au jeu sans fournir de motif.
 
-935.51
+## Section 4 Lutte contre le blanchiment d’argent
 
-Services
+###### Art. 67 Application de la loi sur le blanchiment d’argent
 
-c.
+<sup>1</sup> Les maisons de jeu et les exploitants de jeux de grande envergure sont soumis à la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^9].
 
-les flux financiers sont comptabilisés de manière séparée;
+<sup>2</sup> L’étendue des obligations de diligence en matière de lutte contre le blanchiment d’argent dépend du risque et des caractéristiques du jeu et du canal de distribution.
 
-d.
+<sup>3</sup> Les exploitants de jeux de grande envergure non exploités en ligne ne doivent satisfaire aux obligations de diligence fixées aux art. 3 à 7 LBA que lorsqu’un gain atteignant une somme importante est versé à un joueur.
 
-l’offre de jeux de grande envergure est de moindre importance par rapport à
-l’offre de jeux de casino.
+<sup>4</sup> Le DFJP fixe les sommes considérées comme importantes dans le domaine des jeux de grande envergure et, au besoin, les adapte. Il tient compte à cet effet des dangers liés aux jeux concernés.
 
-3 L’exploitant de jeux de grande envergure prend les mesures prévues par la loi pour
+###### Art. 68 Obligations de diligence particulières pour les jeux exploités en ligne
 
-assurer l’exploitation sûre et transparente du jeu, la lutte contre le blanchiment
-d’argent et la protection des joueurs contre le jeu excessif. Si les jeux sont exploités
-à l’intérieur du secteur des jeux, la maison de jeu met au surplus en œuvre les mesures prévues aux art. 78 et 80.
-4 L’exploitant de jeux de grande envergure fournit à la maison de jeu toutes les
+<sup>1</sup> Lorsque des jeux sont exploités en ligne, l’identification du cocontractant, au moment de l’établissement de la relation d’affaires, peut avoir lieu sur la base d’une auto-déclaration.
 
-informations nécessaires à la mise en œuvre des mesures prévues aux art. 78 et 80.
-5 Les al. 1 à 4 s’appliquent par analogie à l’offre en ligne de jeux de grande enver-
+<sup>2</sup> L’identité du cocontractant doit être vérifiée conformément à l’art. 3, al. 1, LBA[^10] lorsque les mises mensuelles ou lorsque les gains, ponctuels ou cumulés sur un mois, atteignent une somme importante.
 
-gure proposée par les maisons de jeu.
-Art. 63
+<sup>3</sup> La CFMJ fixe les sommes considérées comme importantes dans le domaine des jeux de casino et, au besoin, les adapte.
 
-Contrats avec des organisations sportives ou avec des sportifs
+<sup>4</sup> Le DFJP fixe les sommes considérées comme importantes dans le domaine des jeux de grande envergure et, au besoin, les adapte.
 
-1 L’exploitant de jeux de grande envergure ne peut pas détenir d’intérêts écono-
+###### Art. 69 Chèques et dépôts
 
-miques dans des organisations sportives qui participent à des compétitions sportives
-s’il propose lui-même des paris sportifs sur ces compétitions.
-2 Il ne peut pas conclure de contrats de parrainage ou de collaboration avec des
+<sup>1</sup> Les maisons de jeu et les exploitants de jeux de grande envergure ne peuvent ni accepter ni émettre de chèques au porteur.
 
-sportifs ou des organisations sportives qui participent à des compétitions sportives
-s’il propose lui-même des paris sportifs sur ces compétitions.
-Art. 64
+<sup>2</sup> Ils peuvent accepter les chèques émis à leur nom. Ils doivent s’assurer de l’identité du tireur lorsque le chèque leur est remis et enregistrer la transaction.
 
-Information de l’autorité en cas de soupçon de manipulation
-de compétitions sportives
+<sup>3</sup> Ils peuvent conserver les gains de leurs clients sous forme de dépôts qu’ils tiennent à la disposition de ces derniers. Les avoirs en dépôt ne peuvent porter intérêt.
 
-1 Les exploitants de paris sportifs informent sans délai l’autorité intercantonale de
+<sup>4</sup> Pour les jeux exploités en ligne, la tenue d’un compte de joueur personnel est autorisée. Les valeurs en compte ne portent pas intérêt. Le Conseil fédéral peut fixer la somme maximale pouvant être détenue sur le compte.
 
-tout soupçon de manipulation d’une compétition sportive pour laquelle ils proposent
-des paris.
-2 En cas de soupçon de manipulation d’une compétition sportive qui a lieu en Suisse
-
-ou pour laquelle des paris sont proposés en Suisse, les organisations ayant leur siège
-en Suisse qui participent à cette compétition, l’organisent, en assurent le déroulement ou la surveillent en informent sans délai l’autorité intercantonale.
-3 Si
-
-la prévention ou la poursuite d’une manipulation de compétition sportive
-l’exige, les exploitants de paris sportifs et les organisations visées à l’al. 2 communiquent les informations requises, y compris des données sensibles, à l’autorité
-intercantonale et aux autorités fédérales, cantonales et communales compétentes.
-Art. 65
-
-Collaboration avec les autorités
-
-1 L’autorité intercantonale collabore avec les exploitants de paris sportifs, les organi-
-
-sations visées à l’art. 64, al. 2, et les organisations concernées ayant leur siège à
-l’étranger pour la lutte contre les manipulations de compétitions sportives et la
-poursuite de ces manipulations.
-2 Si elle a des motifs suffisants de soupçonner une manipulation de compétition
-
-sportive, elle peut notamment communiquer à ces exploitants et à ces organisations
-18
-
-935.51
-
-Jeux d’argent. LF
-
-des données personnelles concernant les parieurs, y compris les données sensibles
-relatives à l’existence de procédures pénales ou administratives et des profils de la
-personnalité. Si le soupçon s’avère infondé, les données doivent être immédiatement
-effacées.
-3 Le Conseil fédéral règle l’objet et les modalités de la transmission des données à
-
-ces organisations.
-Art. 66
-
-Restriction de la participation
-
-Les exploitants de jeux de grande envergure peuvent refuser la participation de
-certaines personnes au jeu sans fournir de motif.
-
-Section 4
-
-Lutte contre le blanchiment d’argent
-
-Art. 67
-
-Application de la loi sur le blanchiment d’argent
-
-1 Les maisons de jeu et les exploitants de jeux de grande envergure sont soumis à la
-
-loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)8.
-2 L’étendue des obligations de diligence en matière de lutte contre le blanchiment
-
-d’argent dépend du risque et des caractéristiques du jeu et du canal de distribution.
-3 Les exploitants de jeux de grande envergure non exploités en ligne ne doivent
-
-satisfaire aux obligations de diligence fixées aux art. 3 à 7 LBA que lorsqu’un gain
-atteignant une somme importante est versé à un joueur.
-4 Le DFJP fixe les sommes considérées comme importantes dans le domaine des
-
-jeux de grande envergure et, au besoin, les adapte. Il tient compte à cet effet des
-dangers liés aux jeux concernés.
-Art. 68
-
-Obligations de diligence particulières pour les jeux exploités en ligne
-
-1 Lorsque
-
-des jeux sont exploités en ligne, l’identification du cocontractant, au
-moment de l’établissement de la relation d’affaires, peut avoir lieu sur la base d’une
-auto-déclaration.
-
-2 L’identité du cocontractant doit être vérifiée conformément à l’art. 3, al. 1, LBA9
-
-lorsque les mises mensuelles ou lorsque les gains, ponctuels ou cumulés sur un
-mois, atteignent une somme importante.
-3 La CFMJ fixe les sommes considérées comme importantes dans le domaine des
-
-jeux de casino et, au besoin, les adapte.
-4 Le DFJP fixe les sommes considérées comme importantes dans le domaine des
-
-jeux de grande envergure et, au besoin, les adapte.
-
-8
-9
-
-RS 955.0
-RS 955.0
-
-19
-
-935.51
-Art. 69
-
-Services
-
-Chèques et dépôts
-
-1 Les maisons de jeu et les exploitants de jeux de grande envergure ne peuvent ni
-
-accepter ni émettre de chèques au porteur.
-2 Ils peuvent accepter les chèques émis à leur nom. Ils doivent s’assurer de l’identité
-
-du tireur lorsque le chèque leur est remis et enregistrer la transaction.
-3 Ils peuvent conserver les gains de leurs clients sous forme de dépôts qu’ils tiennent
-
-à la disposition de ces derniers. Les avoirs en dépôt ne peuvent porter intérêt.
-4 Pour les jeux exploités en ligne, la tenue d’un compte de joueur personnel est
-
-autorisée. Les valeurs en compte ne portent pas intérêt. Le Conseil fédéral peut fixer
-la somme maximale pouvant être détenue sur le compte.
-Art. 70
-
-Attestations de gains
+###### Art. 70 Attestations de gains
 
 La maison de jeu ne délivre pas d’attestations de gains aux joueurs.
 
-Chapitre 6
-Section 1
+# Chapitre 6 Protection des joueurs contre le jeu excessif
 
-Protection des joueurs contre le jeu excessif
-Mesures incombant à tous les exploitants de jeux d’argent
+## Section 1 Mesures incombant à tous les exploitants de jeux d’argent
 
-Art. 71
+###### Art. 71 Principe
 
-Principe
+Les exploitants de jeux d’argent sont tenus de prendre des mesures appropriées pour protéger les joueurs contre la dépendance au jeu et l’engagement de mises sans rapport avec leur revenu et leur fortune (jeu excessif).
 
-Les exploitants de jeux d’argent sont tenus de prendre des mesures appropriées pour
-protéger les joueurs contre la dépendance au jeu et l’engagement de mises sans
-rapport avec leur revenu et leur fortune (jeu excessif).
-Art. 72
+###### Art. 72 Protection des mineurs
 
-Protection des mineurs
+<sup>1</sup> Les mineurs doivent être particulièrement protégés. Ils n’ont pas accès aux jeux de casino ni aux jeux de grande envergure exploités en ligne.
 
-1 Les mineurs doivent être particulièrement protégés. Ils n’ont pas accès aux jeux de
+<sup>2</sup> L’autorité intercantonale fixe l’âge minimum requis pour pouvoir participer aux autres jeux de grande envergure en fonction du danger potentiel qu’ils présentent. Cet âge ne doit pas être inférieur à seize ans.
 
-casino ni aux jeux de grande envergure exploités en ligne.
-2 L’autorité intercantonale fixe l’âge minimum requis pour pouvoir participer aux
+<sup>3</sup> Les loteries exploitées de manière automatisée doivent être assorties d’un dispositif de contrôle d’accès garantissant que seuls les joueurs ayant atteint l’âge minimum requis puissent jouer.
 
-autres jeux de grande envergure en fonction du danger potentiel qu’ils présentent.
-Cet âge ne doit pas être inférieur à seize ans.
-3 Les loteries exploitées de manière automatisée doivent être assorties d’un dispositif
+###### Art. 73 Mesures de protection liées au jeu
 
-de contrôle d’accès garantissant que seuls les joueurs ayant atteint l’âge minimum
-requis puissent jouer.
-Art. 73
+<sup>1</sup> Les mesures que les exploitants de jeux d’argent prennent pour protéger le joueur contre le jeu excessif doivent être adaptées au danger potentiel que présente le jeu considéré.
 
-Mesures de protection liées au jeu
+<sup>2</sup> Ces mesures doivent répondre à des exigences d’autant plus élevées que le danger potentiel du jeu est grand. Lors de l’appréciation du danger potentiel et de la définition des mesures, l’exploitant doit tenir compte en particulier des caractéristiques du jeu et du canal de distribution.
 
-1 Les mesures que les exploitants de jeux d’argent prennent pour protéger le joueur
+<sup>3</sup> L’autorité compétente n’autorise un jeu que si les mesures de protection sont suffisantes.
 
-contre le jeu excessif doivent être adaptées au danger potentiel que présente le jeu
-considéré.
-2 Ces mesures doivent répondre à des exigences d’autant plus élevées que le danger
+###### Art. 74 Publicité
 
-potentiel du jeu est grand. Lors de l’appréciation du danger potentiel et de la définition des mesures, l’exploitant doit tenir compte en particulier des caractéristiques du
-jeu et du canal de distribution.
-20
+<sup>1</sup> La publicité des exploitants de jeux d’argent ne peut ni être outrancière, ni induire en erreur.
 
-935.51
+<sup>2</sup> Elle ne peut cibler ni des mineurs ni des personnes frappées d’une exclusion.
 
-Jeux d’argent. LF
+<sup>3</sup> Toute publicité portant sur des jeux d’argent non autorisés en Suisse est interdite.
 
-3 L’autorité compétente n’autorise un jeu que si les mesures de protection sont
+###### Art. 75 Prêts, avances et jeux gratuits
 
-suffisantes.
-Art. 74
+<sup>1</sup> Les exploitants de jeux d’argent ne peuvent consentir ni prêts ni avances aux joueurs.
 
-Publicité
+<sup>2</sup> L’attribution de jeux ou de crédits de jeu gratuits est soumise à l’autorisation préalable de l’autorité d’exécution compétente.
 
-1 La publicité des exploitants de jeux d’argent ne peut ni être outrancière, ni induire
+## Section 2 Mesures supplémentaires incombant aux maisons de jeu et aux exploitants de jeux de grande envergure
 
-en erreur.
-2 Elle ne peut cibler ni des mineurs ni des personnes frappées d’une exclusion.
-3 Toute publicité portant sur des jeux d’argent non autorisés en Suisse est interdite.
+###### Art. 76 Programme de mesures sociales
 
-Art. 75
+<sup>1</sup>
 
-Prêts, avances et jeux gratuits
+Les maisons de jeu et les exploitants de jeux de grande envergure élaborent un programme de mesures sociales. En tenant compte du danger potentiel et des caractéristiques du canal de distribution des diverses offres de jeux, ils y définissent les mesures qu’ils entendent prendre pour protéger les joueurs; ces mesures comprennent en particulier:
 
-1 Les exploitants de jeux d’argent ne peuvent consentir ni prêts ni avances aux
+- a. l’information des joueurs;
+- b. le repérage précoce des joueurs à risques;
+- c. l’autocontrôle des joueurs, les limitations de jeu et les modérateurs de jeu;
+- d. l’adoption et l’application des mesures d’exclusion;
+- e. la formation et la formation continue régulière des employés chargés de l’exécution du programme de mesures sociales;
+- f. la collecte des données nécessaires à l’évaluation de l’efficacité des mesures prises.
 
-joueurs.
-2 L’attribution de jeux ou de crédits de jeu gratuits est soumise à l’autorisation
+<sup>2</sup>
 
-préalable de l’autorité d’exécution compétente.
+Pour l’élaboration, la mise en œuvre et l’évaluation des mesures, ils peuvent collaborer notamment avec:
 
-Section 2
-Mesures supplémentaires incombant aux maisons de jeu et
-aux exploitants de jeux de grande envergure
-Art. 76
+- a. les autorités d’exécution compétentes;
+- b. d’autres maisons de jeu ou d’autres exploitants de jeux de grande envergure;
+- c. des chercheurs;
+- d. des institutions de prévention de la dépendance;
+- e. des institutions thérapeutiques;
+- f. des services sociaux.
 
-Programme de mesures sociales
+###### Art. 77 Information
 
-1 Les maisons de jeu et les exploitants de jeux de grande envergure élaborent un
+<sup>1</sup>
 
-programme de mesures sociales. En tenant compte du danger potentiel et des caractéristiques du canal de distribution des diverses offres de jeux, ils y définissent les
-mesures qu’ils entendent prendre pour protéger les joueurs; ces mesures comprennent en particulier:
-a.
+Les maisons de jeu et les exploitants de jeux de grande envergure fournissent, sous une forme aisément accessible et compréhensible:
 
-l’information des joueurs;
+- a. des informations sur les risques du jeu;
+- b. des questionnaires d’auto-évaluation sur le comportement en matière de jeu;
+- c. des informations sur les possibilités d’autocontrôle, les limitations de jeu et les exclusions;
+- d. des informations sur les offres d’aide et de traitement destinées aux personnes dépendantes, exposées à un risque de dépendance ou endettées, ainsi qu’à leur entourage, y compris les adresses de services de conseil et de groupes d’entraide.
 
-b.
+<sup>2</sup> Si cela est indiqué au vu du danger potentiel et des caractéristiques du canal de distribution d’un jeu particulier, les maisons de jeu et les exploitants de jeux de grande envergure attirent l’attention des joueurs sur leur comportement en matière de jeu.
 
-le repérage précoce des joueurs à risques;
+###### Art. 78 Repérage précoce
 
-c.
+<sup>1</sup> Si cela est indiqué au vu du danger potentiel et des caractéristiques du canal de distribution d’un jeu particulier, les maisons de jeu et les exploitants de jeux de grande envergure fixent des critères de repérage précoce des joueurs à risques et prennent les mesures adéquates.
 
-l’autocontrôle des joueurs, les limitations de jeu et les modérateurs de jeu;
+<sup>2</sup> Ils documentent leurs observations et les mesures qu’ils ont prises.
 
-d.
+###### Art. 79 Autocontrôle des joueurs et limitations de jeu
 
-l’adoption et l’application des mesures d’exclusion;
+Si cela est indiqué au vu du danger potentiel et des caractéristiques du canal de distribution d’un jeu particulier, les maisons de jeu et les exploitants de jeux de grande envergure mettent à la disposition des joueurs des moyens de contrôler leur comportement de jeu afin qu’ils puissent notamment contrôler et limiter la durée pendant laquelle ils jouent, la fréquence à laquelle ils jouent ou leurs pertes nettes.
 
-e.
+###### Art. 80 Exclusion
 
-la formation et la formation continue régulière des employés chargés de
-l’exécution du programme de mesures sociales;
+<sup>1</sup>
 
-f.
+Les maisons de jeu et les exploitants de jeux de grande envergure exploités en ligne excluent des jeux les personnes dont ils savent ou devraient présumer, sur la base de leurs observations ou des informations provenant de tiers:
 
-la collecte des données nécessaires à l’évaluation de l’efficacité des mesures
-prises.
+- a. qu’elles sont surendettées ou ne remplissent pas leurs obligations financières, ou
+- b. qu’elles engagent des mises sans rapport avec leur revenu et leur fortune.
 
-2 Pour l’élaboration, la mise en œuvre et l’évaluation des mesures, ils peuvent colla-
+<sup>2</sup> Ils excluent par ailleurs des jeux les personnes dont ils savent ou devraient présumer, sur la base de l’annonce d’un service spécialisé ou d’une autorité des œuvres sociales, qu’elles sont dépendantes au jeu.
 
-borer notamment avec:
-a.
+<sup>3</sup> Lorsque l’autorité intercantonale autorise un autre jeu de grande envergure, elle décide si l’exclusion s’étend à ce jeu. Elle peut garantir l’extension de l’exclusion à ce jeu en empêchant le versement de gains au-delà d’une valeur seuil.
 
-les autorités d’exécution compétentes;
+<sup>4</sup> L’exclusion s’étend aux jeux de casino, aux jeux de grande envergure exploités en ligne et aux jeux de grande envergure auxquels l’autorité intercantonale a étendu l’exclusion en vertu de l’al. 3.
 
-b.
+<sup>5</sup> Les joueurs peuvent demander eux-mêmes à la maison de jeu ou à l’exploitant de jeux de grande envergure à être exclus des jeux.
 
-d’autres maisons de jeu ou d’autres exploitants de jeux de grande envergure;
+<sup>6</sup> L’exclusion, accompagnée d’un exposé des motifs, est communiquée par écrit à la personne concernée.
 
-c.
+###### Art. 81 Levée de l’exclusion
 
-des chercheurs;
+<sup>1</sup> L’exclusion est levée à la demande de la personne concernée lorsque les motifs ayant conduit à la prononcer n’existent plus.
 
-21
+<sup>2</sup> La demande doit être adressée à la maison de jeu ou à l’exploitant de jeux de grande envergure qui a prononcé l’exclusion.
 
-935.51
+<sup>3</sup> Un spécialiste, ou un service spécialisé, reconnu par le canton est associé à la procédure de levée de l’exclusion.
 
-Services
+###### Art. 82 Registre
 
-d.
+<sup>1</sup> En vue de l’exécution des exclusions, les maisons de jeu et les exploitants de jeux de grande envergure qui prononcent des exclusions tiennent un registre des personnes exclues et se communiquent mutuellement les données.
 
-des institutions de prévention de la dépendance;
+<sup>2</sup> Les maisons de jeu et les exploitants de jeux de grande envergure peuvent tenir un registre commun. Ont accès à ce registre les maisons de jeu et les exploitants de jeux de grande envergure qui participent à sa tenue.
 
-e.
+<sup>3</sup> Le registre indique l’identité des personnes exclues ainsi que le type d’exclusion et le motif de l’exclusion.
 
-des institutions thérapeutiques;
+###### Art. 83 Formation et formation continue
 
-f.
+Les responsables du programme de mesures sociales et les employés de la maison de jeu ou de l’exploitant de jeux de grande envergure qui sont chargés de l’exploitation des jeux ou de sa surveillance doivent justifier d’une formation de base et suivre chaque année des cours de formation continue et d’approfondissement.
 
-des services sociaux.
+###### Art. 84 Rapport
 
-Art. 77
+Les maisons de jeu et les exploitants de jeux de grande envergure présentent chaque année à l’autorité d’exécution compétente un rapport sur l’efficacité des mesures de protection des joueurs contre le jeu excessif.
 
-Information
+## Section 3 Mesures incombant aux cantons
 
-1 Les maisons de jeu et les exploitants de jeux de grande envergure fournissent, sous
+###### Art. 85
 
-une forme aisément accessible et compréhensible:
-a.
+<sup>1</sup> Les cantons sont tenus de prendre des mesures de prévention contre le jeu excessif et d’offrir des possibilités de conseil et de traitement aux personnes dépendantes au jeu ou exposées à un risque de dépendance ainsi qu’à leur entourage.
 
-des informations sur les risques du jeu;
+<sup>2</sup> Ils peuvent coordonner les mesures qu’ils prennent pour protéger les joueurs contre le jeu excessif avec les maisons de jeu et les exploitants de jeux de grande envergure.
 
-b.
+# Chapitre 7 Restriction de l’accès aux offres de jeux d’argent en ligne non autorisées en Suisse
 
-des questionnaires d’auto-évaluation sur le comportement en matière de jeu;
+###### Art. 86 Blocage de l’accès aux offres de jeux non autorisées
 
-c.
+<sup>1</sup> L’accès à une offre de jeux d’argent en ligne doit être bloqué lorsque celle-ci n’est pas autorisée en Suisse.
 
-des informations sur les possibilités d’autocontrôle, les limitations de jeu et
-les exclusions;
+<sup>2</sup> Seul est bloqué l’accès aux offres de jeux accessibles en Suisse dont l’exploitant a son siège ou son domicile à l’étranger ou dont l’exploitant dissimule son siège ou son domicile.
 
-d.
+<sup>3</sup> La CFMJ et l’autorité intercantonale tiennent et actualisent chacune dans leur domaine de compétence, une liste des offres de jeux dont l’accès est bloqué.
 
-des informations sur les offres d’aide et de traitement destinées aux personnes dépendantes, exposées à un risque de dépendance ou endettées, ainsi
-qu’à leur entourage, y compris les adresses de services de conseil et de
-groupes d’entraide.
+<sup>4</sup> Les fournisseurs de services de télécommunication bloquent l’accès aux offres de jeux figurant dans l’une ou l’autre de ces listes.
 
-2 Si cela est indiqué au vu du danger potentiel et des caractéristiques du canal de
+<sup>5</sup> La CFMJ et l’autorité intercantonale peuvent autoriser un utilisateur à accéder aux offres de jeux bloquées à des fins de surveillance ou de recherche.
 
-distribution d’un jeu particulier, les maisons de jeu et les exploitants de jeux de
-grande envergure attirent l’attention des joueurs sur leur comportement en matière
-de jeu.
-Art. 78
+###### Art. 87 Notification et procédure d’opposition
 
-Repérage précoce
+<sup>1</sup> La CFMJ et l’autorité intercantonale publient simultanément leurs listes des offres de jeux bloquées, ainsi que leurs mises à jour, au moyen d’un renvoi dans la Feuille fédérale. Cette publication tient lieu de notification de la décision de blocage de l’offre.
 
-1 Si cela est indiqué au vu du danger potentiel et des caractéristiques du canal de
+<sup>2</sup> Les exploitants peuvent adresser à l’autorité de décision une opposition écrite contre la décision de blocage dans les 30 jours qui suivent sa publication. L’opposition peut être formée notamment au motif que l’exploitant a supprimé l’offre de jeux non autorisée ou l’a rendue inaccessible depuis la Suisse par des moyens techniques appropriés.
 
-distribution d’un jeu particulier, les maisons de jeu et les exploitants de jeux de
-grande envergure fixent des critères de repérage précoce des joueurs à risques et
-prennent les mesures adéquates.
-2 Ils documentent leurs observations et les mesures qu’ils ont prises.
+<sup>3</sup> Si l’opposition a été valablement formée, l’autorité compétente revoit sa décision. Elle n’est pas liée par les conclusions présentées.
 
-Art. 79
+###### Art. 88 Communication des listes des offres de jeux bloquées
 
-Autocontrôle des joueurs et limitations de jeu
+<sup>1</sup> La CFMJ et l’autorité intercantonale publient leur liste des offres de jeux bloquées sur leur site internet, en y intégrant un lien vers le site de l’autre autorité.
 
-Si cela est indiqué au vu du danger potentiel et des caractéristiques du canal de
-distribution d’un jeu particulier, les maisons de jeu et les exploitants de jeux de
-grande envergure mettent à la disposition des joueurs des moyens de contrôler leur
-comportement de jeu afin qu’ils puissent notamment contrôler et limiter la durée
-pendant laquelle ils jouent, la fréquence à laquelle ils jouent ou leurs pertes nettes.
-Art. 80
+<sup>2</sup> Elles communiquent ces listes par un moyen simple et sécurisé aux fournisseurs de services de télécommunication enregistrés au sens de l’art. 4 de la loi du 30 avril 1997 sur les télécommunications[^11].[^12]
 
-Exclusion
+<sup>3</sup> Les fournisseurs de services de télécommunication peuvent adresser à l’autorité de décision une opposition écrite contre la décision de blocage dans les 30 jours qui suivent la communication visée à l’al. 2 si la mesure nécessaire au blocage de l’accès à une offre ne répond pas au principe de proportionnalité sur les plans techniques ou de l’exploitation.
 
-1 Les maisons de jeu et les exploitants de jeux de grande envergure exploités en
+###### Art. 89 Information aux utilisateurs
 
-ligne excluent des jeux les personnes dont ils savent ou devraient présumer, sur la
-base de leurs observations ou des informations provenant de tiers:
+<sup>1</sup> La CFMJ et l’autorité intercantonale gèrent conjointement un dispositif informant les utilisateurs que l’offre en ligne à laquelle ils tentent d’accéder est bloquée.
 
-22
+<sup>2</sup> Les fournisseurs de services de télécommunication dirigent les utilisateurs cherchant à accéder aux offres bloquées vers le dispositif d’information, dans la mesure où cela est techniquement possible.
 
-935.51
-
-Jeux d’argent. LF
-
-a.
-
-qu’elles sont surendettées ou ne remplissent pas leurs obligations financières, ou
-
-b.
-
-qu’elles engagent des mises sans rapport avec leur revenu et leur fortune.
-
-2 Ils excluent par ailleurs des jeux les personnes dont ils savent ou devraient présu-
-
-mer, sur la base de l’annonce d’un service spécialisé ou d’une autorité des œuvres
-sociales, qu’elles sont dépendantes au jeu.
-3 Lorsque l’autorité intercantonale autorise un autre jeu de grande envergure, elle
-
-décide si l’exclusion s’étend à ce jeu. Elle peut garantir l’extension de l’exclusion à
-ce jeu en empêchant le versement de gains au-delà d’une valeur seuil.
-4 L’exclusion s’étend aux jeux de casino, aux jeux de grande envergure exploités en
-ligne et aux jeux de grande envergure auxquels l’autorité intercantonale a étendu
-l’exclusion en vertu de l’al. 3.
-5 Les joueurs peuvent demander eux-mêmes à la maison de jeu ou à l’exploitant de
-jeux de grande envergure à être exclus des jeux.
-6 L’exclusion, accompagnée d’un exposé des motifs, est communiquée par écrit à la
-personne concernée.
-
-Art. 81
-
-Levée de l’exclusion
-
-1 L’exclusion est levée à la demande de la personne concernée lorsque les motifs
-
-ayant conduit à la prononcer n’existent plus.
-2 La demande doit être adressée à la maison de jeu ou à l’exploitant de jeux de
-
-grande envergure qui a prononcé l’exclusion.
-3 Un spécialiste, ou un service spécialisé, reconnu par le canton est associé à la
-
-procédure de levée de l’exclusion.
-Art. 82
-
-Registre
-
-1 En vue de l’exécution des exclusions, les maisons de jeu et les exploitants de jeux
-
-de grande envergure qui prononcent des exclusions tiennent un registre des personnes exclues et se communiquent mutuellement les données.
-2 Les maisons de jeu et les exploitants de jeux de grande envergure peuvent tenir un
-
-registre commun. Ont accès à ce registre les maisons de jeu et les exploitants de jeux
-de grande envergure qui participent à sa tenue.
-3 Le registre indique l’identité des personnes exclues ainsi que le type d’exclusion et
-
-le motif de l’exclusion.
-Art. 83
-
-Formation et formation continue
-
-Les responsables du programme de mesures sociales et les employés de la maison de
-jeu ou de l’exploitant de jeux de grande envergure qui sont chargés de l’exploitation
-des jeux ou de sa surveillance doivent justifier d’une formation de base et suivre
-chaque année des cours de formation continue et d’approfondissement.
-
-23
-
-935.51
-Art. 84
-
-Services
-
-Rapport
-
-Les maisons de jeu et les exploitants de jeux de grande envergure présentent chaque
-année à l’autorité d’exécution compétente un rapport sur l’efficacité des mesures de
-protection des joueurs contre le jeu excessif.
-
-Section 3
-
-Mesures incombant aux cantons
-
-Art. 85
-1 Les cantons sont tenus de prendre des mesures de prévention contre le jeu excessif
-
-et d’offrir des possibilités de conseil et de traitement aux personnes dépendantes au
-jeu ou exposées à un risque de dépendance ainsi qu’à leur entourage.
-2 Ils peuvent coordonner les mesures qu’ils prennent pour protéger les joueurs contre
-
-le jeu excessif avec les maisons de jeu et les exploitants de jeux de grande envergure.
-
-Chapitre 7
-Restriction de l’accès aux offres de jeux d’argent en ligne
-non autorisées en Suisse
-Art. 86
-
-Blocage de l’accès aux offres de jeux non autorisées
-
-1 L’accès à une offre de jeux d’argent en ligne doit être bloqué lorsque celle-ci n’est
-
-pas autorisée en Suisse.
-2 Seul est bloqué l’accès aux offres de jeux accessibles en Suisse dont l’exploitant a
-
-son siège ou son domicile à l’étranger ou dont l’exploitant dissimule son siège ou
-son domicile.
-3 La CFMJ et l’autorité intercantonale tiennent et actualisent chacune dans leur
-domaine de compétence, une liste des offres de jeux dont l’accès est bloqué.
-4 Les fournisseurs de services de télécommunication bloquent l’accès aux offres de
-
-jeux figurant dans l’une ou l’autre de ces listes.
-5 La CFMJ et l’autorité intercantonale peuvent autoriser un utilisateur à accéder aux
-
-offres de jeux bloquées à des fins de surveillance ou de recherche.
-Art. 87
-
-Notification et procédure d’opposition
-
-1 La CFMJ et l’autorité intercantonale publient simultanément leurs listes des offres
-
-de jeux bloquées, ainsi que leurs mises à jour, au moyen d’un renvoi dans la Feuille
-fédérale. Cette publication tient lieu de notification de la décision de blocage de
-l’offre.
-2 Les exploitants peuvent adresser à l’autorité de décision une opposition écrite
-
-contre la décision de blocage dans les 30 jours qui suivent sa publication. L’opposition peut être formée notamment au motif que l’exploitant a supprimé l’offre de
-24
-
-935.51
-
-Jeux d’argent. LF
-
-jeux non autorisée ou l’a rendue inaccessible depuis la Suisse par des moyens techniques appropriés.
-3 Si l’opposition a été valablement formée, l’autorité compétente revoit sa décision.
-
-Elle n’est pas liée par les conclusions présentées.
-Art. 88
-
-Communication des listes des offres de jeux bloquées
-
-1 La CFMJ et l’autorité intercantonale publient leur liste des offres de jeux bloquées
-
-sur leur site internet, en y intégrant un lien vers le site de l’autre autorité.
-2 Elles communiquent ces listes par un moyen simple et sécurisé aux fournisseurs de
-
-services de télécommunication annoncés au sens de l’art. 4, al. 1, de la loi sur les
-télécommunications du 30 avril 199710.
-3 Les fournisseurs de services de télécommunication peuvent adresser à l’autorité de
-
-décision une opposition écrite contre la décision de blocage dans les 30 jours qui
-suivent la communication visée à l’al. 2 si la mesure nécessaire au blocage de
-l’accès à une offre ne répond pas au principe de proportionnalité sur les plans techniques ou de l’exploitation.
-Art. 89
-
-Information aux utilisateurs
-
-1 La CFMJ et l’autorité intercantonale gèrent conjointement un dispositif informant
-
-les utilisateurs que l’offre en ligne à laquelle ils tentent d’accéder est bloquée.
-2 Les fournisseurs de services de télécommunication dirigent les utilisateurs cher-
-
-chant à accéder aux offres bloquées vers le dispositif d’information, dans la mesure
-où cela est techniquement possible.
-Art. 90
-
-Retrait d’un jeu de la liste des offres de jeux bloquées
+###### Art. 90 Retrait d’un jeu de la liste des offres de jeux bloquées
 
 Lorsqu’une offre de jeux ne remplit plus les conditions du blocage, l’autorité compétente la retire, d’office ou sur demande, de la liste des offres de jeux bloquées.
-Art. 91
 
-Exclusion de responsabilité
+###### Art. 91 Exclusion de responsabilité
 
-1 Le fournisseur de services de télécommunication ne répond ni civilement ni péna-
+<sup>1</sup>
 
-lement de l’accès à une offre de jeux figurant sur la liste des offres bloquées:
-a.
+Le fournisseur de services de télécommunication ne répond ni civilement ni pénalement de l’accès à une offre de jeux figurant sur la liste des offres bloquées:
 
-s’il n’est pas à l’origine de la transmission de l’offre;
+- a. s’il n’est pas à l’origine de la transmission de l’offre;
+- b. s’il n’a pas choisi le destinataire de l’offre, et
+- c. s’il n’a pas modifié l’offre.
 
-b.
+<sup>2</sup>
 
-s’il n’a pas choisi le destinataire de l’offre, et
+Le fournisseur de services de télécommunication qui met en œuvre des mesures et des décisions relevant des dispositions du présent chapitre afin de remplir les obligations qui lui incombent en vertu des art. 86, al. 4, et 89, al. 2, ne peut être rendu responsable civilement ou pénalement:
 
-c.
+- a. du contournement des mesures de blocage par des tiers;
+- b. d’une violation du secret des télécommunications ou du secret d’affaires;
+- c. d’une violation de ses obligations contractuelles ou extracontractuelles.
 
-s’il n’a pas modifié l’offre.
+###### Art. 92 Coûts et suspension provisoire
 
-2 Le fournisseur de services de télécommunication qui met en œuvre des mesures et
+<sup>1</sup> Les fournisseurs de services de télécommunication sont entièrement indemnisés par l’autorité qui ordonne le blocage pour les installations nécessaires à la mise en œuvre du blocage ainsi que pour leur exploitation. Le Conseil fédéral règle les modalités.
 
-des décisions relevant des dispositions du présent chapitre afin de remplir les obligations qui lui incombent en vertu des art. 86, al. 4, et 89, al. 2, ne peut être rendu
-responsable civilement ou pénalement:
-a.
-10
+<sup>2</sup> Les fournisseurs de services de télécommunication peuvent, après avoir informé l’autorité d’exécution, provisoirement s’abstenir de mettre en œuvre le blocage si celui-ci a un effet négatif sur la qualité du réseau.
 
-du contournement des mesures de blocage par des tiers;
-RS 784.10
+###### Art. 93 Effet suspensif
 
-25
+Ni le recours ni l’opposition contre une mesure ordonnée en vertu du présent chapitre n’ont d’effet suspensif. Le recours ou l’opposition formés par le fournisseur de services de télécommunication en vertu de l’art. 88, al. 3, sont réservés.
 
-935.51
+# Chapitre 8 Autorités
 
-Services
+## Section 1 Commission fédérale des maisons de jeu
 
-b.
+###### Art. 94 Composition
 
-d’une violation du secret des télécommunications ou du secret d’affaires;
+<sup>1</sup> La CFMJ comprend cinq à sept membres.
 
-c.
+<sup>2</sup> Le Conseil fédéral nomme les membres de la CFMJ et désigne son président. Un membre de la CFMJ au moins est nommé sur proposition des cantons.
 
-d’une violation de ses obligations contractuelles ou extracontractuelles.
+<sup>3</sup> Les membres sont des experts indépendants. Ils ne peuvent être membres ni du conseil d’administration, ni du personnel d’une entreprise de jeux d’argent, d’une entreprise de fabrication ou de commerce spécialisée dans le secteur des jeux d’argent ou d’une entreprise proche.
 
-Art. 92
+<sup>4</sup> Un membre au moins dispose de connaissances particulières dans le domaine de la prévention des addictions.
 
-Coûts et suspension provisoire
+###### Art. 95 Organisation
 
-1 Les fournisseurs de services de télécommunication sont entièrement indemnisés
+<sup>1</sup> La CFMJ édicte un règlement. Elle y fixe notamment les modalités de son organisation et les compétences du président.
 
-par l’autorité qui ordonne le blocage pour les installations nécessaires à la mise en
-œuvre du blocage ainsi que pour leur exploitation. Le Conseil fédéral règle les
-modalités.
-2 Les fournisseurs de services de télécommunication peuvent, après avoir informé
+<sup>2</sup> Le règlement est soumis à l’approbation du Conseil fédéral.
 
-l’autorité d’exécution, provisoirement s’abstenir de mettre en œuvre le blocage si
-celui-ci a un effet négatif sur la qualité du réseau.
-Art. 93
+<sup>3</sup> La CFMJ dispose d’un secrétariat permanent.
 
-Effet suspensif
+###### Art. 96 Indépendance
 
-Ni le recours ni l’opposition contre une mesure ordonnée en vertu du présent chapitre n’ont d’effet suspensif. Le recours ou l’opposition formés par le fournisseur de
-services de télécommunication en vertu de l’art. 88, al. 3, sont réservés.
+<sup>1</sup> La CFMJ exerce ses activités en toute indépendance. Elle est rattachée administrativement au DFJP.
 
-Chapitre 8
-Section 1
+<sup>2</sup> Les membres de la CFMJ et du personnel de son secrétariat peuvent exercer une autre activité pour autant qu’elle ne porte pas atteinte à l’indépendance de la CFMJ.
 
-Autorités
-Commission fédérale des maisons de jeu
+###### Art. 97 Tâches
 
-Art. 94
+<sup>1</sup>
 
-Composition
+Outre les attributions que lui confère la présente loi, la CFMJ a pour tâches:
 
-1 La CFMJ comprend cinq à sept membres.
-2 Le Conseil fédéral nomme les membres de la CFMJ et désigne son président. Un
+- a.
+  de surveiller le respect des dispositions légales relatives aux maisons de jeu, notamment:
+  - 1. les organes de direction des maisons de jeu et l’exploitation de leurs jeux,
+  - 2. le respect des obligations en matière de blanchiment d’argent,
+  - 3. la mise en œuvre du programme de mesures de sécurité et du programme de mesures sociales;
+- b. de procéder à la taxation et à la perception de l’impôt sur les maisons de jeu;
+- c. de lutter contre les jeux d’argent illégaux;
+- d. de collaborer avec les autorités de surveillance suisses et étrangères;
+- e. de présenter chaque année au Conseil fédéral un rapport sur ses activités qui comprenne également des informations sur la clôture annuelle des comptes, les bilans et les rapports transmis par les maisons de jeu, et d’en assurer la publication.
 
-membre de la CFMJ au moins est nommé sur proposition des cantons.
-3 Les membres sont des experts indépendants. Ils ne peuvent être membres ni du
+<sup>2</sup> Dans l’accomplissement de ses tâches, elle tient dûment compte de l’exigence de protection des joueurs contre le jeu excessif.
 
-conseil d’administration, ni du personnel d’une entreprise de jeux d’argent, d’une
-entreprise de fabrication ou de commerce spécialisée dans le secteur des jeux
-d’argent ou d’une entreprise proche.
-4 Un membre au moins dispose de connaissances particulières dans le domaine de la
-
-prévention des addictions.
-Art. 95
-
-Organisation
-
-1 La CFMJ édicte un règlement. Elle y fixe notamment les modalités de son organi-
-
-sation et les compétences du président.
-2 Le règlement est soumis à l’approbation du Conseil fédéral.
-3 La CFMJ dispose d’un secrétariat permanent.
-
-26
-
-935.51
-
-Jeux d’argent. LF
-
-Art. 96
-
-Indépendance
-
-1 La CFMJ exerce ses activités en toute indépendance. Elle est rattachée administra-
-
-tivement au DFJP.
-2 Les membres de la CFMJ et du personnel de son secrétariat peuvent exercer une
-
-autre activité pour autant qu’elle ne porte pas atteinte à l’indépendance de la CFMJ.
-Art. 97
-
-Tâches
-
-1 Outre les attributions que lui confère la présente loi, la CFMJ a pour tâches:
-
-a.
-
-de surveiller le respect des dispositions légales relatives aux maisons de jeu,
-notamment:
-1. les organes de direction des maisons de jeu et l’exploitation de leurs
-jeux,
-2. le respect des obligations en matière de blanchiment d’argent,
-3. la mise en œuvre du programme de mesures de sécurité et du programme de mesures sociales;
-
-b.
-
-de procéder à la taxation et à la perception de l’impôt sur les maisons de jeu;
-
-c.
-
-de lutter contre les jeux d’argent illégaux;
-
-d.
-
-de collaborer avec les autorités de surveillance suisses et étrangères;
-
-e.
-
-de présenter chaque année au Conseil fédéral un rapport sur ses activités qui
-comprenne également des informations sur la clôture annuelle des comptes,
-les bilans et les rapports transmis par les maisons de jeu, et d’en assurer la
-publication.
-
-2 Dans l’accomplissement de ses tâches, elle tient dûment compte de l’exigence de
-
-protection des joueurs contre le jeu excessif.
-Art. 98
-
-Pouvoirs
+###### Art. 98 Pouvoirs
 
 Pour accomplir ses tâches, la CFMJ peut notamment:
-a.
 
-exiger des maisons de jeu et des entreprises de fabrication ou de commerce
-d’installations de jeu qui fournissent les maisons de jeu, les renseignements
-et documents nécessaires;
+- a. exiger des maisons de jeu et des entreprises de fabrication ou de commerce d’installations de jeu qui fournissent les maisons de jeu, les renseignements et documents nécessaires;
+- b. procéder à des contrôles dans les maisons de jeu;
+- c. exiger des organes de révision des maisons de jeu les renseignements et documents nécessaires;
+- d. mandater des experts;
+- e. confier des mandats spéciaux à l’organe de révision;
+- f. établir des liaisons en ligne permettant le contrôle et le suivi des installations informatiques des maisons de jeu;
+- g. ordonner des mesures provisionnelles pendant la durée d’une enquête, et en particulier suspendre la concession;
+- h. en cas de violation de la présente loi ou d’autre irrégularité, ordonner les mesures nécessaires au rétablissement de l’ordre légal ou à la suppression de l’irrégularité;
+- i. intervenir dans l’exploitation des maisons de jeu pour autant que les circonstances l’exigent;
+- j.
+  en cas de non-respect d’une décision exécutoire qu’elle a rendue et après mise en demeure:
+  - 1. exécuter d’office, aux frais de la maison de jeu, les mesures qu’elle avait prescrites,
+  - 2. publier le refus de la maison de jeu de se soumettre à la décision exécutoire;
+- k. recourir auprès des autorités judiciaires cantonales ou intercantonales, puis auprès du Tribunal fédéral, contre les décisions rendues par l’autorité intercantonale en vertu de l’art. 24;
+- l. recourir auprès du Tribunal fédéral contre les décisions rendues par le Tribunal administratif fédéral en application de la présente loi ou de ses dispositions d’exécution.
 
-b.
+###### Art. 99 Émoluments et taxe de surveillance
 
-procéder à des contrôles dans les maisons de jeu;
+<sup>1</sup> La CFMJ perçoit, pour ses décisions et prestations, des émoluments destinés à couvrir les frais encourus. Elle peut exiger des avances.
 
-c.
+<sup>2</sup> Les frais de surveillance de la CFMJ non couverts par les émoluments sont couverts par une taxe de surveillance perçue chaque année auprès des maisons de jeu. Le DFJP fixe le montant de la taxe de surveillance par décision.
 
-exiger des organes de révision des maisons de jeu les renseignements et
-documents nécessaires;
+<sup>3</sup> Le montant de la taxe de surveillance est déterminé en fonction des frais de la surveillance exercée sur les maisons de jeu; le montant de la taxe de surveillance due par chaque maison de jeu est calculé en fonction du produit brut des jeux réalisé l’année précédente dans le domaine considéré.
 
-d.
+<sup>4</sup>
 
-mandater des experts;
+Le Conseil fédéral fixe les modalités; il définit en particulier:
 
-e.
+- a. les frais de surveillance imputables;
+- b. la répartition de ces frais entre les maisons de jeu disposant d’une extension de concession et les maisons de jeu ne disposant pas d’une extension de concession;
+- c. la période de calcul de la taxe.
 
-confier des mandats spéciaux à l’organe de révision;
+###### Art. 100 Sanctions administratives
 
-f.
+<sup>1</sup> Le titulaire de la concession qui a contrevenu aux dispositions légales, à la concession ou à une décision ayant force de chose jugée est tenu au paiement d’un montant pouvant aller jusqu’à 15 % du produit brut des jeux réalisé au cours du dernier exercice.
 
-établir des liaisons en ligne permettant le contrôle et le suivi des installations
-informatiques des maisons de jeu;
+<sup>2</sup> Les infractions sont instruites par le secrétariat et jugées par la CFMJ.
 
-g.
+###### Art. 101 Traitement des données
 
-ordonner des mesures provisionnelles pendant la durée d’une enquête, et en
-particulier suspendre la concession;
-27
+<sup>1</sup> Pour l’accomplissement de ses tâches légales, la CFMJ peut traiter des données personnelles, y compris les données sensibles relatives à la santé, aux mesures d’aide sociale, aux poursuites ou sanctions pénales et administratives, ainsi que des profils de la personnalité.
 
-935.51
+<sup>2</sup>
 
-Services
+Le Conseil fédéral fixe les modalités du traitement des données, notamment:
 
-h.
+- a. les catégories de personnes dont les données sont collectées et, pour chaque catégorie de personnes, les catégories de données personnelles pouvant être traitées;
+- b. la liste des données sensibles;
+- c. les autorisations d’accès;
+- d. la durée de conservation et la destruction des données;
+- e. la sécurité des données.
 
-en cas de violation de la présente loi ou d’autre irrégularité, ordonner les
-mesures nécessaires au rétablissement de l’ordre légal ou à la suppression de
-l’irrégularité;
+###### Art. 102 Assistance administrative et entraide judiciaire en Suisse
 
-i.
+<sup>1</sup> La CFMJ et les autorités administratives de la Confédération, des cantons, et des communes se prêtent mutuellement assistance et se communiquent, sur demande, les informations nécessaires à l’accomplissement de leurs tâches légales respectives, y compris des données sensibles.
 
-intervenir dans l’exploitation des maisons de jeu pour autant que les circonstances l’exigent;
+<sup>2</sup> La CFMJ et les autorités de poursuite pénale de la Confédération, des cantons et des communes s’accordent mutuellement l’entraide judiciaire et l’assistance administrative. Elles coordonnent leurs enquêtes dans la mesure où cela est nécessaire et possible.
 
-j.
+<sup>3</sup> Lorsque la CFMJ a connaissance de crimes ou de délits réprimés par le code pénal (CP)[^13], elle en informe les autorités de poursuite pénale compétentes.
 
-en cas de non-respect d’une décision exécutoire qu’elle a rendue et après
-mise en demeure:
-1. exécuter d’office, aux frais de la maison de jeu, les mesures qu’elle
-avait prescrites,
-2. publier le refus de la maison de jeu de se soumettre à la décision exécutoire;
+<sup>4</sup> Lorsqu’elle a connaissance d’infractions à la présente loi dont la poursuite ne relève pas de sa compétence, elle en informe les autorités de poursuite pénale compétentes ainsi que l’autorité intercantonale.
 
-k.
+###### Art. 103 Assistance administrative à l’étranger
 
-recourir auprès des autorités judiciaires cantonales ou intercantonales, puis
-auprès du Tribunal fédéral, contre les décisions rendues par l’autorité intercantonale en vertu de l’art. 24;
+<sup>1</sup> La CFMJ peut demander aux autorités étrangères compétentes les informations nécessaires à l’exécution de ses tâches légales, y compris des données sensibles.
 
-l.
+<sup>2</sup>
 
-recourir auprès du Tribunal fédéral contre les décisions rendues par le Tribunal administratif fédéral en application de la présente loi ou de ses dispositions d’exécution.
+Elle peut transmettre des informations aux autorités étrangères compétentes en matière de jeux d’argent, y compris des données sensibles, si les conditions suivantes sont remplies:
 
-Art. 99
+- a. l’autorité étrangère n’utilise ces informations que dans le cadre d’une procédure administrative liée aux jeux d’argent;
+- b. elle est liée par le secret de fonction;
+- c. elle ne transmet pas ces informations à des tiers ou ne les transmet qu’avec le consentement de la CFMJ;
+- d. ces informations sont nécessaires à l’exécution de la législation sur les jeux d’argent et ne contiennent aucun secret de fabrication ou d’affaires.
 
-Emoluments et taxe de surveillance
+<sup>3</sup> La CFMJ peut s’abstenir de collaborer si la réciprocité n’est pas garantie.
 
-1 La CFMJ perçoit, pour ses décisions et prestations, des émoluments destinés à
+###### Art. 104 Tâches du secrétariat
 
-couvrir les frais encourus. Elle peut exiger des avances.
-2 Les frais de surveillance de la CFMJ non couverts par les émoluments sont cou-
+<sup>1</sup> Le secrétariat exerce la surveillance directe des maisons de jeu et procède à leur taxation.
 
-verts par une taxe de surveillance perçue chaque année auprès des maisons de jeu.
-Le DFJP fixe le montant de la taxe de surveillance par décision.
-3 Le montant de la taxe de surveillance est déterminé en fonction des frais de la
+<sup>2</sup> Il prépare les affaires de la CFMJ, lui soumet des propositions et exécute ses décisions.
 
-surveillance exercée sur les maisons de jeu; le montant de la taxe de surveillance due
-par chaque maison de jeu est calculé en fonction du produit brut des jeux réalisé
-l’année précédente dans le domaine considéré.
-4 Le Conseil fédéral fixe les modalités; il définit en particulier:
+<sup>3</sup> Il traite directement avec les maisons de jeu, les autorités et les tiers et rend des décisions de manière autonome dans les cas où le règlement lui délègue cette compétence.
 
-a.
+<sup>4</sup> Si la situation l’exige, le secrétariat peut intervenir dans l’exploitation d’une maison de jeu; il en informe sans délai la CFMJ.
 
-les frais de surveillance imputables;
+<sup>5</sup> Il représente la CFMJ devant les tribunaux fédéraux et cantonaux et poursuit pénalement les infractions visées aux art. 130 à 133.
 
-b.
+<sup>6</sup> La CFMJ peut déléguer d’autres compétences au secrétariat.
 
-la répartition de ces frais entre les maisons de jeu disposant d’une extension
-de concession et les maisons de jeu ne disposant pas d’une extension de concession;
+## Section 2 Autorité intercantonale de surveillance et d’exécution
 
-c.
+###### Art. 105 Institution
 
-la période de calcul de la taxe.
+Les cantons qui comptent autoriser des jeux de grande envergure sur leur territoire instituent par concordat une autorité intercantonale de surveillance et d’exécution (autorité intercantonale).
 
-Art. 100
+###### Art. 106 Indépendance et composition
 
-Sanctions administratives
+<sup>1</sup> L’autorité intercantonale exerce ses activités en toute indépendance.
 
-1 Le titulaire de la concession qui a contrevenu aux dispositions légales, à la conces-
+<sup>2</sup> Les membres de l’autorité intercantonale et du personnel de son secrétariat peuvent exercer une autre activité pour autant que cette dernière ne porte pas atteinte à l’indépendance de l’autorité intercantonale.
 
-sion ou à une décision ayant force de chose jugée est tenu au paiement d’un montant
-pouvant aller jusqu’à 15 % du produit brut des jeux réalisé au cours du dernier
-exercice.
-2 Les infractions sont instruites par le secrétariat et jugées par la CFMJ.
+<sup>3</sup> Les cantons s’assurent que l’autorité intercantonale dispose de connaissances particulières dans le domaine de la prévention des addictions.
 
-28
+###### Art. 107 Tâches
 
-935.51
+<sup>1</sup>
 
-Jeux d’argent. LF
+Outre les attributions que lui confère la présente loi, l’autorité intercantonale a pour tâches:
 
-Art. 101
+- a.
+  de surveiller le respect des dispositions légales relatives aux jeux de grande envergure, notamment:
+  - 1. les organes de direction des exploitants de jeux de grande envergure et l’exploitation de leurs jeux,
+  - 2. le respect des obligations en matière de blanchiment d’argent,
+  - 3. la mise en œuvre du programme de mesures de sécurité et du programme de mesures sociales;
+- b. de lutter contre les jeux d’argent illégaux;
+- c. de collaborer avec les autorités de surveillance suisses et étrangères;
+- d. d’établir et de publier chaque année un rapport sur ses activités qui comprenne également une statistique des jeux de grande envergure et des jeux de petite envergure soumis à la présente loi et un rapport sur l’affectation par les cantons des bénéfices nets des jeux de grande envergure à des fins d’utilité publique.
 
-Traitement des données
+<sup>2</sup> Les cantons peuvent confier d’autres tâches à l’autorité intercantonale.
 
-1 Pour l’accomplissement de ses tâches légales, la CFMJ peut traiter des données
+<sup>3</sup> Dans l’accomplissement de ses tâches, l’autorité intercantonale tient dûment compte de l’exigence de protection des joueurs contre le jeu excessif.
 
-personnelles, y compris les données sensibles relatives à la santé, aux mesures
-d’aide sociale, aux poursuites ou sanctions pénales et administratives, ainsi que des
-profils de la personnalité.
-2 Le Conseil fédéral fixe les modalités du traitement des données, notamment:
+###### Art. 108 Pouvoirs
 
-a.
+<sup>1</sup>
 
-les catégories de personnes dont les données sont collectées et, pour chaque
-catégorie de personnes, les catégories de données personnelles pouvant être
-traitées;
+Pour accomplir ses tâches, l’autorité intercantonale peut notamment:
 
-b.
+- a. exiger des exploitants de jeux de grande envergure et des entreprises de fabrication ou de commerce d’installations de jeu les renseignements et documents nécessaires;
+- b. exiger, dans les domaines visés à l’art. 1, al. 2 et 3, les renseignements et documents nécessaires pour déterminer si un jeu constitue un jeu de grande envergure;
+- c. procéder à des contrôles auprès des exploitants de jeux de grande envergure et de leurs distributeurs;
+- d. ordonner des mesures provisionnelles pendant la durée d’une enquête;
+- e. exiger des organes de révision des exploitants de jeux de grande envergure les renseignements et documents nécessaires;
+- f. mandater des experts;
+- g. en cas de violation de la présente loi ou d’autre irrégularité, ordonner les mesures nécessaires au rétablissement de l’ordre légal ou à la suppression de l’irrégularité;
+- h.
+  en cas de non-respect d’une décision exécutoire qu’elle a rendue et après mise en demeure:
+  - 1. exécuter d’office, aux frais de l’exploitant de jeux de grande envergure, les mesures qu’elle avait prescrites,
+  - 2. publier le refus de l’exploitant de jeux de grande envergure de se soumettre à la décision exécutoire;
+- i. recourir contre les décisions de la CFMJ au sens de l’art. 16 auprès du Tribunal administratif fédéral puis auprès du Tribunal fédéral;
+- j. recourir auprès du Tribunal fédéral contre les décisions de dernière instance rendues par les autorités judiciaires cantonales ou intercantonales en application de la présente loi et de sa législation d’exécution.
 
-la liste des données sensibles;
+<sup>2</sup> Les cantons peuvent conférer d’autres pouvoirs à l’autorité intercantonale.
 
-c.
+###### Art. 109 Sanctions administratives
 
-les autorisations d’accès;
+<sup>1</sup> L’exploitant de jeux de grande envergure qui a contrevenu aux dispositions légales ou à une décision ayant force de chose jugée est tenu au paiement d’un montant pouvant aller jusqu’à 15 % du produit brut des jeux réalisé au cours du dernier exercice. Le gain réalisé du fait de la contravention est dûment pris en compte dans la détermination de la sanction.
 
-d.
+<sup>2</sup> Les recettes générées par les sanctions administratives prononcées sont réparties entre les cantons au prorata de leur population selon le dernier recensement fédéral.
 
-la durée de conservation et la destruction des données;
+<sup>3</sup> Les infractions sont instruites et jugées par l’autorité intercantonale.
 
-e.
+<sup>4</sup> Si le concordat conclu entre les cantons ne règle pas la procédure, l’autorité intercantonale applique la procédure administrative du canton dans lequel l’infraction a été commise.
 
-la sécurité des données.
+###### Art. 110 Traitement des données
 
-Art. 102
+Pour l’accomplissement de ses tâches légales, l’autorité intercantonale peut traiter des données personnelles, y compris les données sensibles relatives à la santé, aux mesures d’aide sociale, aux poursuites ou sanctions pénales et administratives, ainsi que des profils de la personnalité.
 
-Assistance administrative et entraide judiciaire en Suisse
+###### Art. 111 Assistance administrative en Suisse
 
-1 La CFMJ et les autorités administratives de la Confédération, des cantons, et des
+<sup>1</sup> L’autorité intercantonale et les autorités administratives de la Confédération, des cantons et des communes se prêtent mutuellement assistance et se communiquent, sur demande, les informations nécessaires à l’accomplissement de leurs tâches légales respectives, y compris des données sensibles.
 
-communes se prêtent mutuellement assistance et se communiquent, sur demande, les
-informations nécessaires à l’accomplissement de leurs tâches légales respectives, y
-compris des données sensibles.
-2 La CFMJ et les autorités de poursuite pénale de la Confédération, des cantons et
+<sup>2</sup> L’autorité intercantonale et les autorités de poursuite pénale de la Confédération, des cantons et des communes s’accordent mutuellement l’assistance administrative.
 
-des communes s’accordent mutuellement l’entraide judiciaire et l’assistance administrative. Elles coordonnent leurs enquêtes dans la mesure où cela est nécessaire et
-possible.
-3 Lorsque la CFMJ a connaissance de crimes ou de délits réprimés par le code pénal
+<sup>3</sup> Lorsque l’autorité intercantonale a connaissance de crimes ou de délits réprimés par le CP[^14], ou d’infractions à la présente loi, elle en informe les autorités de poursuite pénale compétentes.
 
-(CP)11, elle en informe les autorités de poursuite pénale compétentes.
-4 Lorsqu’elle a connaissance d’infractions à la présente loi dont la poursuite ne
+###### Art. 112 Assistance administrative à l’étranger
 
-relève pas de sa compétence, elle en informe les autorités de poursuite pénale compétentes ainsi que l’autorité intercantonale.
-Art. 103
+<sup>1</sup> L’autorité intercantonale peut demander aux autorités étrangères compétentes les informations nécessaires à l’exécution de ses tâches légales, y compris des données sensibles.
 
-Assistance administrative à l’étranger
+<sup>2</sup>
 
-1 La CFMJ peut demander aux autorités étrangères compétentes les informations
+Elle peut transmettre des informations aux autorités étrangères compétentes en matière de jeux d’argent, y compris des données sensibles, si les conditions suivantes sont remplies:
 
-nécessaires à l’exécution de ses tâches légales, y compris des données sensibles.
-2 Elle peut transmettre des informations aux autorités étrangères compétentes en
+- a. l’autorité étrangère n’utilise ces informations que dans le cadre d’une procédure administrative liée aux jeux d’argent;
+- b. elle est liée par le secret de fonction;
+- c. elle ne transmet pas ces informations à des tiers ou ne les transmet qu’avec le consentement de l’autorité intercantonale;
+- d. ces informations sont nécessaires à l’exécution de la législation sur les jeux d’argent et ne contiennent aucun secret de fabrication ou d’affaires.
 
-matière de jeux d’argent, y compris des données sensibles, si les conditions suivantes sont remplies:
+<sup>3</sup> Elle peut s’abstenir de collaborer si la réciprocité n’est pas garantie.
 
-11
+## Section 3 Organe de coordination
 
-a.
+###### Art. 113 Composition
 
-l’autorité étrangère n’utilise ces informations que dans le cadre d’une procédure administrative liée aux jeux d’argent;
+<sup>1</sup>
 
-b.
+L’organe de coordination se compose:
 
-elle est liée par le secret de fonction;
+- a. de deux membres de la CFMJ;
+- b. d’un représentant de l’autorité de haute surveillance;
+- c. de deux membres de l’autorité intercantonale;
+- d. d’un représentant des autorités cantonales de surveillance et d’exécution.
 
-RS 311.0
+<sup>2</sup> La CFMJ désigne les deux membres qui la représentent. Le DFJP désigne le représentant de l’autorité de haute surveillance. Les trois représentants des autorités intercantonale et cantonales sont nommés par les cantons.
 
-29
+<sup>3</sup> L’organe de coordination est présidé à tour de rôle pendant un an soit par un représentant de la Confédération soit par un représentant des cantons.
 
-935.51
+###### Art. 114 Tâches
 
-Services
+Outre les attributions que lui confère la présente loi, l’organe de coordination a pour tâches:
 
-c.
+- a. de contribuer à une politique cohérente et efficace en matière de jeux d’argent;
+- b.
+  de garantir:
+  - 1. une mise en œuvre cohérente et efficace des mesures légales en matière de prévention du jeu excessif,
+  - 2. une bonne coordination entre les autorités chargées de l’exécution de la présente loi en matière de délivrance des autorisations de jeu et de lutte contre les jeux d’argent illégaux;
+- c. d’établir et de publier chaque année un rapport sur ses activités;
+- d. de collaborer si nécessaire avec les autorités de surveillance suisses et étrangères.
 
-elle ne transmet pas ces informations à des tiers ou ne les transmet qu’avec
-le consentement de la CFMJ;
+###### Art. 115 Pouvoirs
 
-d.
+<sup>1</sup>
 
-ces informations sont nécessaires à l’exécution de la législation sur les jeux
-d’argent et ne contiennent aucun secret de fabrication ou d’affaires.
+Pour l’accomplissement de ses tâches, l’organe de coordination peut:
 
-3 La CFMJ peut s’abstenir de collaborer si la réciprocité n’est pas garantie.
+- a. émettre des recommandations à l’intention des autorités chargées de l’exécution de la présente loi;
+- b. mandater des experts.
 
-Art. 104
+<sup>2</sup> Il ne peut pas prononcer de décisions sujettes à recours au sens des art. 5 et 44 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^15].
 
-Tâches du secrétariat
+###### Art. 116 Fonctionnement et décisions
 
-1 Le secrétariat exerce la surveillance directe des maisons de jeu et procède à leur
+<sup>1</sup> L’organe de coordination siège aussi souvent que l’accomplissement de ses tâches l’exige. Tout membre peut convoquer une réunion.
 
-taxation.
-2 Il prépare les affaires de la CFMJ, lui soumet des propositions et exécute ses déci-
+<sup>2</sup> Les décisions sont prises à la majorité simple. Tout membre dispose d’une voix. Le président n’a pas voix prépondérante.
 
-sions.
-3 Il traite directement avec les maisons de jeu, les autorités et les tiers et rend des
+<sup>3</sup> L’organe de coordination se dote d’un règlement.
 
-décisions de manière autonome dans les cas où le règlement lui délègue cette compétence.
-4 Si la situation l’exige, le secrétariat peut intervenir dans l’exploitation d’une maison de jeu; il en informe sans délai la CFMJ.
-5 Il représente la CFMJ devant les tribunaux fédéraux et cantonaux et poursuit
-
-pénalement les infractions visées aux art. 130 à 133.
-6 La CFMJ peut déléguer d’autres compétences au secrétariat.
-
-Section 2
-
-Autorité intercantonale de surveillance et d’exécution
-
-Art. 105
-
-Institution
-
-Les cantons qui comptent autoriser des jeux de grande envergure sur leur territoire
-instituent par concordat une autorité intercantonale de surveillance et d’exécution
-(autorité intercantonale).
-Art. 106
-
-Indépendance et composition
-
-1 L’autorité intercantonale exerce ses activités en toute indépendance.
-2 Les membres de l’autorité intercantonale et du personnel de son secrétariat peuvent
-
-exercer une autre activité pour autant que cette dernière ne porte pas atteinte à
-l’indépendance de l’autorité intercantonale.
-3 Les
-
-cantons s’assurent que l’autorité intercantonale dispose de connaissances
-particulières dans le domaine de la prévention des addictions.
-Art. 107
-
-Tâches
-
-1 Outre les attributions que lui confère la présente loi, l’autorité intercantonale a pour
-
-tâches:
-
-30
-
-935.51
-
-Jeux d’argent. LF
-
-a.
-
-de surveiller le respect des dispositions légales relatives aux jeux de grande
-envergure, notamment:
-1. les organes de direction des exploitants de jeux de grande envergure et
-l’exploitation de leurs jeux,
-2. le respect des obligations en matière de blanchiment d’argent,
-3. la mise en œuvre du programme de mesures de sécurité et du programme de mesures sociales;
-
-b.
-
-de lutter contre les jeux d’argent illégaux;
-
-c.
-
-de collaborer avec les autorités de surveillance suisses et étrangères;
-
-d.
-
-d’établir et de publier chaque année un rapport sur ses activités qui comprenne également une statistique des jeux de grande envergure et des jeux de
-petite envergure soumis à la présente loi et un rapport sur l’affectation par
-les cantons des bénéfices nets des jeux de grande envergure à des fins
-d’utilité publique.
-
-2 Les cantons peuvent confier d’autres tâches à l’autorité intercantonale.
-3 Dans
-
-l’accomplissement de ses tâches, l’autorité intercantonale tient dûment
-compte de l’exigence de protection des joueurs contre le jeu excessif.
-Art. 108
-
-Pouvoirs
-
-1 Pour accomplir ses tâches, l’autorité intercantonale peut notamment:
-
-a.
-
-exiger des exploitants de jeux de grande envergure et des entreprises de
-fabrication ou de commerce d’installations de jeu les renseignements et
-documents nécessaires;
-
-b.
-
-exiger, dans les domaines visés à l’art. 1, al. 2 et 3, les renseignements et
-documents nécessaires pour déterminer si un jeu constitue un jeu de grande
-envergure;
-
-c.
-
-procéder à des contrôles auprès des exploitants de jeux de grande envergure
-et de leurs distributeurs;
-
-d.
-
-ordonner des mesures provisionnelles pendant la durée d’une enquête;
-
-e.
-
-exiger des organes de révision des exploitants de jeux de grande envergure
-les renseignements et documents nécessaires;
-
-f.
-
-mandater des experts;
-
-g.
-
-en cas de violation de la présente loi ou d’autre irrégularité, ordonner les
-mesures nécessaires au rétablissement de l’ordre légal ou à la suppression de
-l’irrégularité;
-
-h.
-
-en cas de non-respect d’une décision exécutoire qu’elle a rendue et après
-mise en demeure:
-1. exécuter d’office, aux frais de l’exploitant de jeux de grande envergure,
-les mesures qu’elle avait prescrites,
-
-31
-
-935.51
-
-Services
-
-2.
-
-publier le refus de l’exploitant de jeux de grande envergure de se soumettre à la décision exécutoire;
-
-i.
-
-recourir contre les décisions de la CFMJ au sens de l’art. 16 auprès du Tribunal administratif fédéral puis auprès du Tribunal fédéral;
-
-j.
-
-recourir auprès du Tribunal fédéral contre les décisions de dernière instance
-rendues par les autorités judiciaires cantonales ou intercantonales en application de la présente loi et de sa législation d’exécution.
-
-2 Les cantons peuvent conférer d’autres pouvoirs à l’autorité intercantonale.
-
-Art. 109
-
-Sanctions administratives
-
-1 L’exploitant de jeux de grande envergure qui a contrevenu aux dispositions légales
-
-ou à une décision ayant force de chose jugée est tenu au paiement d’un montant
-pouvant aller jusqu’à 15 % du produit brut des jeux réalisé au cours du dernier
-exercice. Le gain réalisé du fait de la contravention est dûment pris en compte dans
-la détermination de la sanction.
-2 Les recettes générées par les sanctions administratives prononcées sont réparties
-
-entre les cantons au prorata de leur population selon le dernier recensement fédéral.
-3 Les infractions sont instruites et jugées par l’autorité intercantonale.
-4 Si le concordat conclu entre les cantons ne règle pas la procédure, l’autorité inter-
-
-cantonale applique la procédure administrative du canton dans lequel l’infraction a
-été commise.
-Art. 110
-
-Traitement des données
-
-Pour l’accomplissement de ses tâches légales, l’autorité intercantonale peut traiter
-des données personnelles, y compris les données sensibles relatives à la santé, aux
-mesures d’aide sociale, aux poursuites ou sanctions pénales et administratives, ainsi
-que des profils de la personnalité.
-Art. 111
-
-Assistance administrative en Suisse
-
-1 L’autorité intercantonale et les autorités administratives de la Confédération, des
-
-cantons et des communes se prêtent mutuellement assistance et se communiquent,
-sur demande, les informations nécessaires à l’accomplissement de leurs tâches
-légales respectives, y compris des données sensibles.
-2 L’autorité intercantonale et les autorités de poursuite pénale de la Confédération,
-
-des cantons et des communes s’accordent mutuellement l’assistance administrative.
-3 Lorsque l’autorité intercantonale a connaissance de crimes ou de délits réprimés
-
-par le CP12, ou d’infractions à la présente loi, elle en informe les autorités de poursuite pénale compétentes.
-
-12
-
-32
-
-RS 311.0
-
-935.51
-
-Jeux d’argent. LF
-
-Art. 112
-
-Assistance administrative à l’étranger
-
-1 L’autorité intercantonale peut demander aux autorités étrangères compétentes les
-
-informations nécessaires à l’exécution de ses tâches légales, y compris des données
-sensibles.
-2 Elle peut transmettre des informations aux autorités étrangères compétentes en
-
-matière de jeux d’argent, y compris des données sensibles, si les conditions suivantes sont remplies:
-a.
-
-l’autorité étrangère n’utilise ces informations que dans le cadre d’une procédure administrative liée aux jeux d’argent;
-
-b.
-
-elle est liée par le secret de fonction;
-
-c.
-
-elle ne transmet pas ces informations à des tiers ou ne les transmet qu’avec
-le consentement de l’autorité intercantonale;
-
-d.
-
-ces informations sont nécessaires à l’exécution de la législation sur les jeux
-d’argent et ne contiennent aucun secret de fabrication ou d’affaires.
-
-3 Elle peut s’abstenir de collaborer si la réciprocité n’est pas garantie.
-
-Section 3
-
-Organe de coordination
-
-Art. 113
-
-Composition
-
-1 L’organe de coordination se compose:
-
-a.
-
-de deux membres de la CFMJ;
-
-b.
-
-d’un représentant de l’autorité de haute surveillance;
-
-c.
-
-de deux membres de l’autorité intercantonale;
-
-d.
-
-d’un représentant des autorités cantonales de surveillance et d’exécution.
-
-2 La CFMJ désigne les deux membres qui la représentent. Le DFJP désigne le repré-
-
-sentant de l’autorité de haute surveillance. Les trois représentants des autorités
-intercantonale et cantonales sont nommés par les cantons.
-3 L’organe de coordination est présidé à tour de rôle pendant un an soit par un repré-
-
-sentant de la Confédération soit par un représentant des cantons.
-Art. 114
-
-Tâches
-
-Outre les attributions que lui confère la présente loi, l’organe de coordination a pour
-tâches:
-a.
-
-de contribuer à une politique cohérente et efficace en matière de jeux
-d’argent;
-
-b.
-
-de garantir:
-1. une mise en œuvre cohérente et efficace des mesures légales en matière
-de prévention du jeu excessif,
-33
-
-935.51
-
-Services
-
-2.
-
-une bonne coordination entre les autorités chargées de l’exécution de la
-présente loi en matière de délivrance des autorisations de jeu et de lutte
-contre les jeux d’argent illégaux;
-
-c.
-
-d’établir et de publier chaque année un rapport sur ses activités;
-
-d.
-
-de collaborer si nécessaire avec les autorités de surveillance suisses et étrangères.
-
-Art. 115
-
-Pouvoirs
-
-1 Pour l’accomplissement de ses tâches, l’organe de coordination peut:
-
-a.
-
-émettre des recommandations à l’intention des autorités chargées de l’exécution de la présente loi;
-
-b.
-
-mandater des experts.
-
-2 Il ne peut pas prononcer de décisions sujettes à recours au sens des art. 5 et 44 de la
-
-loi fédérale du 20 décembre 1968 sur la procédure administrative13.
-Art. 116
-
-Fonctionnement et décisions
-
-1 L’organe de coordination siège aussi souvent que l’accomplissement de ses tâches
-
-l’exige. Tout membre peut convoquer une réunion.
-2 Les décisions sont prises à la majorité simple. Tout membre dispose d’une voix. Le
-
-président n’a pas voix prépondérante.
-3 L’organe de coordination se dote d’un règlement.
-
-Art. 117
-
-Coûts
+###### Art. 117 Coûts
 
 Les coûts sont répartis pour moitié entre la Confédération et les cantons.
-Art. 118
 
-Droit applicable
+###### Art. 118 Droit applicable
 
-L’organe de coordination est soumis aux législations fédérales sur la protection des
-données, la transparence, les marchés publics, la responsabilité et la procédure.
+L’organe de coordination est soumis aux législations fédérales sur la protection des données, la transparence, les marchés publics, la responsabilité et la procédure.
 
-Chapitre 9
-Section 1
+# Chapitre 9 Imposition et affectation du produit des jeux
 
-Imposition et affectation du produit des jeux
-Impôt sur les maisons de jeu
+## Section 1 Impôt sur les maisons de jeu
 
-Art. 119
+###### Art. 119 Principe
 
-Principe
+<sup>1</sup> La Confédération perçoit un impôt sur le produit brut des jeux (impôt sur les maisons de jeu). Cet impôt est affecté à l’assurance-vieillesse, survivants et invalidité.
 
-1 La Confédération perçoit un impôt sur le produit brut des jeux (impôt sur les
+<sup>2</sup> Le produit brut des jeux est constitué par la différence entre les mises des joueurs et les gains réglementaires versés par la maison de jeu.
 
-maisons de jeu). Cet impôt est affecté à l’assurance-vieillesse, survivants et invalidité.
+<sup>3</sup> Les commissions perçues par les maisons de jeu pour les jeux de table et les produits des jeux analogues font partie du produit brut des jeux.
 
-13
+###### Art. 120 Taux de l’impôt
 
-34
+<sup>1</sup> Le Conseil fédéral fixe le taux de l’impôt de telle manière que les maisons de jeu gérées selon les principes d’une saine gestion obtiennent un rendement approprié sur le capital investi. Le taux de l’impôt peut être progressif.
 
-RS 172.021
+<sup>2</sup>
 
-935.51
+Le taux de l’impôt est de:
 
-Jeux d’argent. LF
+- a. 40 % au moins et 80 % au plus du produit brut des jeux réalisé dans la maison de jeu;
+- b. 20 % au moins et 80 % au plus du produit brut des jeux réalisé sur les jeux de casino exploités en ligne*.*
 
-2 Le produit brut des jeux est constitué par la différence entre les mises des joueurs
+<sup>3</sup> Le taux de l’impôt peut être réduit de moitié au plus lors des quatre premières années d’exploitation. Lorsqu’il fixe le taux, le Conseil fédéral tient compte de la situation économique de la maison de jeu. La réduction est redéfinie tous les ans, pour une ou plusieurs maisons de jeu, en fonction des éléments pertinents.
 
-et les gains réglementaires versés par la maison de jeu.
-3 Les commissions perçues par les maisons de jeu pour les jeux de table et les pro-
+###### Art. 121 Allégements fiscaux pour les maisons de jeu titulaires d’une concession B
 
-duits des jeux analogues font partie du produit brut des jeux.
-Art. 120
+<sup>1</sup> Le Conseil fédéral peut réduire d’un quart au plus le taux de l’impôt fixé pour les maisons de jeu titulaires d’une concession B si les bénéfices de la maison de jeu sont investis pour l’essentiel dans des projets d’intérêt général pour la région, en particulier dans le soutien d’activités culturelles, ou dans des projets d’utilité publique.
 
-Taux de l’impôt
+<sup>2</sup> Il peut réduire le taux de l’impôt d’un tiers au plus si la maison de jeu titulaire d’une concession B est implantée dans une région dépendant d’une activité touristique fortement saisonnière.
 
-1 Le Conseil fédéral fixe le taux de l’impôt de telle manière que les maisons de jeu
+<sup>3</sup> En cas de cumul des deux motifs de réduction, il peut réduire le taux de l’impôt de moitié au plus.
 
-gérées selon les principes d’une saine gestion obtiennent un rendement approprié sur
-le capital investi. Le taux de l’impôt peut être progressif.
-2 Le taux de l’impôt est de:
+<sup>4</sup> Les allégements fiscaux prévus aux al. 1 et 2 ne sont pas applicables aux jeux de casino exploités en ligne.
 
-a.
+###### Art. 122 Réduction de l’impôt pour les maisons de jeu titulaires d’une concession B en cas de prélèvement d’un impôt cantonal de même nature
 
-40 % au moins et 80 % au plus du produit brut des jeux réalisé dans la maison de jeu;
+<sup>1</sup> Le Conseil fédéral réduit l’impôt prélevé auprès des maisons de jeu titulaires d’une concession B si le canton d’implantation prélève un impôt de même nature.
 
-b.
+<sup>2</sup> La réduction correspond à l’impôt prélevé par le canton, mais ne doit pas représenter plus de 40 % du total de l’impôt sur les maisons de jeu qui revient à la Confédération.
 
-20 % au moins et 80 % au plus du produit brut des jeux réalisé sur les jeux
-de casino exploités en ligne.
+<sup>3</sup> La réduction de l’impôt n’est pas applicable aux jeux de casino exploités en ligne.
 
-3 Le taux de l’impôt peut être réduit de moitié au plus lors des quatre premières
-années d’exploitation. Lorsqu’il fixe le taux, le Conseil fédéral tient compte de la
-situation économique de la maison de jeu. La réduction est redéfinie tous les ans,
-pour une ou plusieurs maisons de jeu, en fonction des éléments pertinents.
+###### Art. 123 Taxation et perception
 
-Art. 121
+<sup>1</sup> La CFMJ procède à la taxation et à la perception de l’impôt. Le Conseil fédéral règle la procédure.
 
-Allégements fiscaux pour les maisons de jeu titulaires
-d’une concession B
+<sup>2</sup> À la demande du canton, la CFMJ peut procéder à la taxation et à la perception de l’impôt cantonal sur le produit brut des jeux.
 
-1 Le Conseil fédéral peut réduire d’un quart au plus le taux de l’impôt fixé pour les
+###### Art. 124 Rappel d’impôt et prescription
 
-maisons de jeu titulaires d’une concession B si les bénéfices de la maison de jeu sont
-investis pour l’essentiel dans des projets d’intérêt général pour la région, en particulier dans le soutien d’activités culturelles, ou dans des projets d’utilité publique.
-2 Il peut réduire le taux de l’impôt d’un tiers au plus si la maison de jeu titulaire
+<sup>1</sup> S’il s’avère, sur la base de faits ou de moyens de preuve que la CFMJ ignorait, qu’une taxation fait défaut ou qu’une taxation exécutoire a été effectuée de manière incomplète, les montants non perçus, majorés des intérêts, sont versés à titre de rappel d’impôt.
 
-d’une concession B est implantée dans une région dépendant d’une activité touristique fortement saisonnière.
-3 En cas de cumul des deux motifs de réduction, il peut réduire le taux de l’impôt de
+<sup>2</sup> Si la maison de jeu a indiqué correctement les montants imposables dans sa déclaration d’impôt et que la CFMJ a eu connaissance des bases nécessaires à l’évaluation des différents éléments, il ne peut y avoir de rappel d’impôt.
 
-moitié au plus.
-4 Les allégements fiscaux prévus aux al. 1 et 2 ne sont pas applicables aux jeux de
+<sup>3</sup> L’ouverture de la poursuite pénale visée à l’art. 132 marque le début de la procédure de rappel d’impôt.
 
-casino exploités en ligne.
-Art. 122
+<sup>4</sup> Le droit d’engager une procédure de rappel d’impôt s’éteint dix ans après la fin de la période fiscale pour laquelle une taxation fait défaut ou pour laquelle une taxation exécutoire a été effectuée de manière incomplète. Le droit de procéder à un rappel d’impôt s’éteint dans tous les cas quinze ans après la fin de la période fiscale pour laquelle l’impôt est dû.
 
-Réduction de l’impôt pour les maisons de jeu titulaires
-d’une concession B en cas de prélèvement d’un impôt cantonal
-de même nature
+## Section 2 Affectation des bénéfices nets des jeux de grande envergure
 
-1 Le Conseil fédéral réduit l’impôt prélevé auprès des maisons de jeu titulaires d’une
+###### Art. 125 Affectation des bénéfices nets à des buts d’utilité publique
 
-concession B si le canton d’implantation prélève un impôt de même nature.
-2 La réduction correspond à l’impôt prélevé par le canton, mais ne doit pas représen-
+<sup>1</sup> Les cantons affectent l’intégralité des bénéfices nets des loteries et des paris sportifs à des buts d’utilité publique, notamment dans les domaines culturel, social et sportif.
 
-ter plus de 40 % du total de l’impôt sur les maisons de jeu qui revient à la Confédération.
-35
+<sup>2</sup> Les bénéfices nets correspondent à la somme totale des mises et du résultat financier après déduction des gains versés, des frais découlant de l’activité commerciale, y compris des taxes perçues pour couvrir les coûts tels que ceux de la surveillance et des mesures de prévention en rapport avec les jeux d’argent et des dépenses nécessaires à la constitution des réserves et provisions appropriées.
 
-935.51
+<sup>3</sup> L’affectation de bénéfices nets à l’exécution d’obligations légales de droit public est exclue.
 
-Services
+<sup>4</sup> Les bénéfices nets des jeux d’adresse ne sont soumis à aucune obligation d’affectation.
 
-3 La réduction de l’impôt n’est pas applicable aux jeux de casino exploités en ligne.
+###### Art. 126 Comptabilisation séparée
 
-Art. 123
+<sup>1</sup> Les bénéfices nets des loteries et des paris sportifs n’entrent pas dans le compte d’État des cantons. Ils sont gérés séparément.
 
-Taxation et perception
+<sup>2</sup> Les exploitants remettent les bénéfices nets aux cantons dans lesquels les loteries et les paris sportifs se sont déroulés.
 
-1 La CFMJ procède à la taxation et à la perception de l’impôt. Le Conseil fédéral
+###### Art. 127 Octroi de contributions
 
-règle la procédure.
-2 A la demande du canton, la CFMJ peut procéder à la taxation et à la perception de
+<sup>1</sup>
 
-l’impôt cantonal sur le produit brut des jeux.
-Art. 124
+Les cantons légifèrent sur:
 
-Rappel d’impôt et prescription
+- a. la procédure et les organes chargés de la répartition des fonds;
+- b. les critères que ces organes sont tenus de respecter pour l’attribution des contributions.
 
-1 S’il s’avère, sur la base de faits ou de moyens de preuve que la CFMJ ignorait,
+<sup>2</sup> Une contribution ne peut être octroyée que si le requérant démontre de manière suffisante que ces critères sont respectés.
 
-qu’une taxation fait défaut ou qu’une taxation exécutoire a été effectuée de manière
-incomplète, les montants non perçus, majorés des intérêts, sont versés à titre de
-rappel d’impôt.
-2 Si la maison de jeu a indiqué correctement les montants imposables dans sa décla-
+<sup>3</sup> Les organes chargés d’octroyer les contributions veillent à assurer autant que possible une égalité de traitement entre les demandes.
 
-ration d’impôt et que la CFMJ a eu connaissance des bases nécessaires à l’évaluation
-des différents éléments, il ne peut y avoir de rappel d’impôt.
-3 L’ouverture de la poursuite pénale visée à l’art. 132 marque le début de la procé-
+<sup>4</sup> Le droit fédéral ne crée pas de droit à l’octroi d’une contribution.
 
-dure de rappel d’impôt.
-4 Le droit d’engager une procédure de rappel d’impôt s’éteint dix ans après la fin de
+<sup>5</sup> Les cantons peuvent affecter une part des bénéfices nets à des buts d’utilité publique intercantonaux, nationaux et internationaux.
 
-la période fiscale pour laquelle une taxation fait défaut ou pour laquelle une taxation
-exécutoire a été effectuée de manière incomplète. Le droit de procéder à un rappel
-d’impôt s’éteint dans tous les cas quinze ans après la fin de la période fiscale pour
-laquelle l’impôt est dû.
+###### Art. 128 Transparence dans la répartition des fonds
 
-Section 2
-Affectation des bénéfices nets des jeux de grande envergure
-Art. 125
+<sup>1</sup> Les organes visés à l’art. 127 publient sous une forme adéquate le montant des contributions versées en précisant les destinataires et les domaines concernés.
 
-Affectation des bénéfices nets à des buts d’utilité publique
+<sup>2</sup> Ils publient leurs comptes chaque année.
 
-1 Les cantons affectent l’intégralité des bénéfices nets des loteries et des paris spor-
+## Section 3 Affectation des bénéfices nets des jeux de petite envergure
 
-tifs à des buts d’utilité publique, notamment dans les domaines culturel, social et
-sportif.
-2 Les bénéfices nets correspondent à la somme totale des mises et du résultat finan-
+###### Art. 129
 
-cier après déduction des gains versés, des frais découlant de l’activité commerciale,
-y compris des taxes perçues pour couvrir les coûts tels que ceux de la surveillance et
-des mesures de prévention en rapport avec les jeux d’argent et des dépenses nécessaires à la constitution des réserves et provisions appropriées.
-3 L’affectation de bénéfices nets à l’exécution d’obligations légales de droit public
-est exclue.
-4 Les
+<sup>1</sup> Les exploitants de petites loteries et de paris sportifs locaux qui ne poursuivent pas de buts économiques peuvent utiliser les bénéfices nets de ces jeux pour leurs besoins propres.
 
-bénéfices nets des jeux d’adresse ne sont soumis à aucune obligation
-d’affectation.
+<sup>2</sup> Les bénéfices nets des tournois de poker réalisés en dehors des maisons de jeu ne sont soumis à aucune obligation d’affectation.
 
-36
+# Chapitre 10 Dispositions pénales
 
-935.51
+## Section 1 Infractions
 
-Jeux d’argent. LF
+###### Art. 130 Crimes et délits
 
-Art. 126
+<sup>1</sup>
 
-Comptabilisation séparée
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:
 
-1 Les bénéfices nets des loteries et des paris sportifs n’entrent pas dans le compte
+- a. exploite, organise ou met à disposition des jeux de casino ou des jeux de grande envergure sans être titulaire des concessions ou des autorisations nécessaires;
+- b. tout en sachant quelle est l’utilisation prévue, met à la disposition d’exploitants qui ne disposent pas des concessions ou autorisations nécessaires les moyens techniques permettant d’exploiter des jeux de casino ou des jeux de grande envergure.
 
-d’Etat des cantons. Ils sont gérés séparément.
-2 Les exploitants remettent les bénéfices nets aux cantons dans lesquels les loteries
+<sup>2</sup> Si l’auteur agit par métier ou en bande, il est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire de 180 jours-amende au moins.
 
-et les paris sportifs se sont déroulés.
-Art. 127
+<sup>3</sup> Est puni d’une peine pécuniaire de 180 jours-amende au plus quiconque, intentionnellement, obtient indûment une concession ou une autorisation en fournissant de fausses informations ou de toute autre manière.
 
-Octroi de contributions
+###### Art. 131 Contraventions
 
-1 Les cantons légifèrent sur:
+<sup>1</sup>
 
-a.
+Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
 
-la procédure et les organes chargés de la répartition des fonds;
+- a. exploite, organise ou met à disposition d’autres jeux d’argent que ceux mentionnés à l’art. 130, al. 1, let. a, sans être titulaire des autorisations nécessaires;
+- b. fait de la publicité pour des jeux d’argent non autorisés en Suisse;
+- c. fait de la publicité pour des jeux d’argent autorisés à destination des mineurs ou des personnes frappées d’une exclusion;
+- d. autorise à jouer une personne qui n’a pas atteint l’âge légal prévu à l’art. 72, al. 1 et 2, ou qui est frappée d’une exclusion en vertu de l’art. 80, ou lui verse des gains excédant la valeur seuil prévue à l’art. 80, al. 3;
+- e. fait en sorte que les bénéfices nets qui doivent être affectés à des buts d’utilité publique ne soient pas intégralement déclarés;
+- f. manque aux obligations de diligence en matière de lutte contre le blanchiment d’argent prévues par le chapitre 5, section 4, de la présente loi, par le chapitre 2 LBA[^16] et par ses dispositions d’exécution;
+- g. n’obtempère pas à une injonction de l’autorité compétente le sommant de rétablir l’ordre légal ou de supprimer des irrégularités;
+- h. revend des participations à des loteries ou à des paris sportifs à des fins commerciales sans le consentement de l’exploitant.
 
-b.
+<sup>2</sup> La tentative et la complicité sont punissables.
 
-les critères que ces organes sont tenus de respecter pour l’attribution des
-contributions.
+###### Art. 132 Soustraction de l’impôt sur les maisons de jeu
 
-2 Une contribution ne peut être octroyée que si le requérant démontre de manière
+Quiconque, intentionnellement, fait en sorte qu’une taxation ne soit pas effectuée ou qu’une taxation exécutoire soit incomplète, est puni d’une amende s’élevant au plus à cinq fois le montant de l’impôt soustrait, mais au maximum à 500 000 francs.
 
-suffisante que ces critères sont respectés.
-3 Les
+###### Art. 133 Infractions commises dans une entreprise
 
-organes chargés d’octroyer les contributions veillent à assurer autant que
-possible une égalité de traitement entre les demandes.
+<sup>1</sup> Si l’amende prévisible ne dépasse pas 100 000 francs et s’il apparaît que l’enquête portant sur des personnes punissables en vertu de l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^17] implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise au paiement de l’amende.
 
-4 Le droit fédéral ne crée pas de droit à l’octroi d’une contribution.
-5 Les
+<sup>2</sup> Les art. 6 et 7 DPA sont applicables également en cas de poursuite pénale par les autorités cantonales.
 
-cantons peuvent affecter une part des bénéfices nets à des buts d’utilité
-publique intercantonaux, nationaux et internationaux.
-Art. 128
+## Section 2 Droit applicable et procédure
 
-Transparence dans la répartition des fonds
+###### Art. 134 Infraction en rapport avec des jeux de casino et soustraction de l’impôt
 
-1 Les organes visés à l’art. 127 publient sous une forme adéquate le montant des
+<sup>1</sup> La DPA[^18] est applicable en cas d’infraction commise en rapport avec des jeux de casino et de soustraction de l’impôt.
 
-contributions versées en précisant les destinataires et les domaines concernés.
-2 Ils publient leurs comptes chaque année.
+<sup>2</sup> L’autorité de poursuite est le secrétariat de la CFMJ, l’autorité de jugement est la CFMJ.
 
-Section 3
+###### Art. 135 Infraction en rapport avec d’autres jeux d’argent
 
-Affectation des bénéfices nets des jeux de petite envergure
+<sup>1</sup> La poursuite et le jugement des infractions commises en rapport avec d’autres jeux d’argent relèvent des cantons. Les autorités cantonales de poursuite pénale peuvent associer l’autorité intercantonale à l’instruction.
 
-Art. 129
-1 Les exploitants de petites loteries et de paris sportifs locaux qui ne poursuivent pas
-de buts économiques peuvent utiliser les bénéfices nets de ces jeux pour leurs besoins propres.
-2 Les bénéfices nets des tournois de poker réalisés en dehors des maisons de jeu ne
+<sup>2</sup>
 
-sont soumis à aucune obligation d’affectation.
+L’autorité intercantonale dispose des droits de procédure suivants:
 
-37
+- a. faire recours contre les ordonnances de non-entrée en matière et de classement;
+- b. former opposition contre les ordonnances pénales;
+- c. interjeter appel ou appel joint contre des aspects pénaux du jugement.
 
-935.51
+###### Art. 136 Conflits de compétence
 
-Services
+Le Tribunal pénal fédéral règle les conflits de compétence entre la CFMJ et les autorités pénales des cantons.
 
-Chapitre 10 Dispositions pénales
-Section 1
-Infractions
-Art. 130
-
-Crimes et délits
-
-1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
-
-niaire quiconque, intentionnellement:
-a.
-
-exploite, organise ou met à disposition des jeux de casino ou des jeux de
-grande envergure sans être titulaire des concessions ou des autorisations
-nécessaires;
-
-b.
-
-tout en sachant quelle est l’utilisation prévue, met à la disposition d’exploitants qui ne disposent pas des concessions ou autorisations nécessaires les
-moyens techniques permettant d’exploiter des jeux de casino ou des jeux de
-grande envergure.
-
-2 Si l’auteur agit par métier ou en bande, il est puni d’une peine privative de liberté
-
-de cinq ans au plus ou d’une peine pécuniaire de 180 jours-amende au moins.
-3 Est puni d’une peine pécuniaire de 180 jours-amende au plus quiconque, intention-
-
-nellement, obtient indûment une concession ou une autorisation en fournissant de
-fausses informations ou de toute autre manière.
-Art. 131
-
-Contraventions
-
-1 Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
-
-14
-
-38
-
-a.
-
-exploite, organise ou met à disposition d’autres jeux d’argent que ceux mentionnés à l’art. 130, al. 1, let. a, sans être titulaire des autorisations nécessaires;
-
-b.
-
-fait de la publicité pour des jeux d’argent non autorisés en Suisse;
-
-c.
-
-fait de la publicité pour des jeux d’argent autorisés à destination des mineurs
-ou des personnes frappées d’une exclusion;
-
-d.
-
-autorise à jouer une personne qui n’a pas atteint l’âge légal prévu à l’art. 72,
-al. 1 et 2, ou qui est frappée d’une exclusion en vertu de l’art. 80, ou lui
-verse des gains excédant la valeur seuil prévue à l’art. 80, al. 3;
-
-e.
-
-fait en sorte que les bénéfices nets qui doivent être affectés à des buts
-d’utilité publique ne soient pas intégralement déclarés;
-
-f.
-
-manque aux obligations de diligence en matière de lutte contre le blanchiment d’argent prévues par le chapitre 5, section 4, de la présente loi, par le
-chapitre 2 LBA14 et par ses dispositions d’exécution;
-
-g.
-
-n’obtempère pas à une injonction de l’autorité compétente le sommant de
-rétablir l’ordre légal ou de supprimer des irrégularités;
-
-h.
-
-revend des participations à des loteries ou à des paris sportifs à des fins
-commerciales sans le consentement de l’exploitant.
-
-RS 955.0
-
-935.51
-
-Jeux d’argent. LF
-
-2 La tentative et la complicité sont punissables.
-
-Art. 132
-
-Soustraction de l’impôt sur les maisons de jeu
-
-Quiconque, intentionnellement, fait en sorte qu’une taxation ne soit pas effectuée ou
-qu’une taxation exécutoire soit incomplète, est puni d’une amende s’élevant au plus
-à cinq fois le montant de l’impôt soustrait, mais au maximum à 500 000 francs.
-Art. 133
-
-Infractions commises dans une entreprise
-
-1 Si l’amende prévisible ne dépasse pas 100 000 francs et s’il apparaît que l’enquête
-
-portant sur des personnes punissables en vertu de l’art. 6 de la loi fédérale du
-22 mars 1974 sur le droit pénal administratif (DPA)15 implique des mesures
-d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à
-poursuivre ces personnes et condamner l’entreprise au paiement de l’amende.
-2 Les art. 6 et 7 DPA sont applicables également en cas de poursuite pénale par les
-
-autorités cantonales.
-
-Section 2
-
-Droit applicable et procédure
-
-Art. 134
-
-Infraction en rapport avec des jeux de casino et soustraction
-de l’impôt
-
-1 La DPA16 est applicable en cas d’infraction commise en rapport avec des jeux de
-casino et de soustraction de l’impôt.
-2 L’autorité de poursuite est le secrétariat de la CFMJ, l’autorité de jugement est la
-
-CFMJ.
-Art. 135
-
-Infraction en rapport avec d’autres jeux d’argent
-
-1 La poursuite et le jugement des infractions commises en rapport avec d’autres jeux
-
-d’argent relèvent des cantons. Les autorités cantonales de poursuite pénale peuvent
-associer l’autorité intercantonale à l’instruction.
-2 L’autorité intercantonale dispose des droits de procédure suivants:
-
-15
-16
-
-a.
-
-faire recours contre les ordonnances de non-entrée en matière et de classement;
-
-b.
-
-former opposition contre les ordonnances pénales;
-
-c.
-
-interjeter appel ou appel joint contre des aspects pénaux du jugement.
-
-RS 313.0
-RS 313.0
-
-39
-
-935.51
-Art. 136
-
-Services
-
-Conflits de compétence
-
-Le Tribunal pénal fédéral règle les conflits de compétence entre la CFMJ et les
-autorités pénales des cantons.
-Art. 137
-
-Prescription de l’action pénale
+###### Art. 137 Prescription de l’action pénale
 
 L’action pénale se prescrit par cinq ans pour les contraventions.
 
-Chapitre 11 Dispositions finales
-Section 1
-Exécution et haute surveillance
-Art. 138
-1 Le Conseil fédéral édicte les dispositions d’exécution.
-2 La Confédération exerce la haute surveillance sur l’exécution de la présente loi.
+# Chapitre 11 Dispositions finales
 
-Section 2
+## Section 1 Exécution et haute surveillance
 
-Abrogation et modification d’autres actes
+###### Art. 138
 
-Art. 139
+<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution.
+
+<sup>2</sup> La Confédération exerce la haute surveillance sur l’exécution de la présente loi.
+
+## Section 2 Abrogation et modification d’autres actes
+
+###### Art. 139
+
 L’abrogation et la modification d’autres actes sont réglées en annexe.
 
-Section 3
+## Section 3 Dispositions transitoires
 
-Dispositions transitoires
+###### Art. 140 Maisons de jeu
 
-Art. 140
+<sup>1</sup> Les concessions attribuées sur la base de la loi du 18 décembre 1998 sur les maisons de jeu[^19] expirent six années civiles après l’entrée en vigueur de la présente loi.
 
-Maisons de jeu
+<sup>2</sup> L’exercice des droits et des devoirs attachés à la concession est régi par la présente loi.
 
-1 Les concessions attribuées sur la base de la loi du 18 décembre 1998 sur les mai-
+<sup>3</sup> Les maisons de jeu adaptent leurs programmes, leurs procédures et leurs processus au nouveau droit. Elles soumettent ces adaptations à la CFMJ au plus tard un an après l’entrée en vigueur de la présente loi.
 
-sons de jeu17 expirent six années civiles après l’entrée en vigueur de la présente loi.
-2 L’exercice des droits et des devoirs attachés à la concession est régi par la présente
+###### Art. 141 Autorisation d’exploitant pour les jeux de grande envergure
 
-loi.
-3 Les maisons de jeu adaptent leurs programmes, leurs procédures et leurs processus
+<sup>1</sup> Les exploitants de jeux qui sont considérés comme des jeux de grande envergure au sens de la présente loi doivent déposer une demande d’autorisation d’exploitant auprès de l’autorité intercantonale au plus tard deux ans après l’entrée en vigueur de cette loi.
 
-au nouveau droit. Elles soumettent ces adaptations à la CFMJ au plus tard un an
-après l’entrée en vigueur de la présente loi.
-Art. 141
+<sup>2</sup> Si la demande est rejetée ou qu’aucune demande d’autorisation d’exploitant n’a été déposée dans le délai fixé à l’al. 1, les autorisations de jeux délivrées en vertu de l’ancien droit s’éteignent deux ans après l’entrée en vigueur de la présente loi.
 
-Autorisation d’exploitant pour les jeux de grande envergure
+###### Art. 142 Autorisation de jeu pour les jeux de grande envergure
 
-1 Les exploitants de jeux qui sont considérés comme des jeux de grande envergure
+<sup>1</sup>
 
-au sens de la présente loi doivent déposer une demande d’autorisation d’exploitant
-auprès de l’autorité intercantonale au plus tard deux ans après l’entrée en vigueur de
-cette loi.
+Les détenteurs d’une autorisation délivrée en vertu de l’ancien droit pour des loteries ou paris exploités sur le plan intercantonal ou pour des appareils de jeux d’adresse ne peuvent continuer l’exploitation de ces jeux que:
 
-17
+- a. si la demande d’autorisation d’exploitant visée à l’art. 141 a été acceptée, et
+- b. qu’ils ont déposé une demande d’autorisation de jeu à l’autorité intercantonale dans un délai de deux ans à compter de l’entrée en vigueur de la présente loi.
 
-40
+<sup>2</sup> Les autorisations visées à l’al. 1 restent valables jusqu’à l’entrée en force de la décision relative à la demande d’autorisation, mais pendant au moins deux ans après l’entrée en vigueur de la présente loi.
 
-RO 2000 677, 2006 2197 5599
+<sup>3</sup> Si aucune demande d’autorisation de jeu n’a été déposée dans le délai fixé à l’al. 1, let. b, l’autorisation délivrée en vertu de l’ancien droit s’éteint deux ans après l’entrée en vigueur de la présente loi.
 
-935.51
+<sup>4</sup> L’autorité intercantonale exerce dès l’entrée en vigueur de la présente loi la surveillance des jeux d’adresse exploités de manière automatisée, en ligne ou au niveau intercantonal.
 
-Jeux d’argent. LF
+###### Art. 143 Autorisation de nouveaux jeux de grande envergure
 
-2 Si la demande est rejetée ou qu’aucune demande d’autorisation d’exploitant n’a été
+<sup>1</sup> Les détenteurs d’une autorisation délivrée en vertu de l’ancien droit pour des loteries ou paris exploités sur le plan intercantonal peuvent déposer une demande d’autorisation de nouveaux jeux de grande envergure dès l’entrée en vigueur de la présente loi, même s’ils ne disposent pas encore de l’autorisation d’exploitant.
 
-déposée dans le délai fixé à l’al. 1, les autorisations de jeux délivrées en vertu de
-l’ancien droit s’éteignent deux ans après l’entrée en vigueur de la présente loi.
-Art. 142
+<sup>2</sup> Si la demande d’autorisation d’exploitant visée à l’art. 141 est rejetée, l’autorisation délivrée pour les jeux visés à l’al. 1 s’éteint au moment de l’entrée en force de cette décision.
 
-Autorisation de jeu pour les jeux de grande envergure
+<sup>3</sup> Si aucune demande d’autorisation d’exploitant n’est déposée dans le délai fixé à l’art. 141, al. 1, l’autorisation délivrée pour les jeux visés à l’al. 1 s’éteint à la fin de ce délai.
 
-1 Les détenteurs d’une autorisation délivrée en vertu de l’ancien droit pour des
+###### Art. 144 Autorisation de jeux de petite envergure
 
-loteries ou paris exploités sur le plan intercantonal ou pour des appareils de jeux
-d’adresse ne peuvent continuer l’exploitation de ces jeux que:
-a.
+<sup>1</sup> Les autorisations délivrées par les cantons en vertu de l’ancien droit pour des jeux considérés comme des jeux de petite envergure au sens de la présente loi restent valables pendant deux ans au plus après l’entrée en vigueur de cette loi.
 
-si la demande d’autorisation d’exploitant visée à l’art. 141 a été acceptée, et
+<sup>2</sup> Les cantons adaptent leur législation de manière à ce qu’elle réponde aux exigences de la présente loi et de ses ordonnances d’exécution au plus tard deux ans après l’entrée en vigueur de la présente loi.
 
-b.
+<sup>3</sup> Les demandes d’autorisation de jeux considérés comme des jeux de petite envergure au sens de la présente loi qui sont déposées après l’entrée en vigueur de cette loi mais avant l’adaptation de la législation cantonale sont régies par l’ancien droit.
 
-qu’ils ont déposé une demande d’autorisation de jeu à l’autorité intercantonale dans un délai de deux ans à compter de l’entrée en vigueur de la présente loi.
+###### Art. 145 Affectation des bénéfices nets des jeux de grande envergure
 
-2 Les autorisations visées à l’al. 1 restent valables jusqu’à l’entrée en force de la
+Les cantons adaptent leur législation de manière à ce qu’elle réponde aux exigences relatives à l’organisation et à la procédure figurant dans la section 2 du chapitre 9 au plus tard deux ans après l’entrée en vigueur de la présente loi. L’ancien droit s’applique dans l’intervalle.
 
-décision relative à la demande d’autorisation, mais pendant au moins deux ans après
-l’entrée en vigueur de la présente loi.
-3 Si aucune demande d’autorisation de jeu n’a été déposée dans le délai fixé à l’al. 1,
+## Section 4 Référendum et entrée en vigueur
 
-let. b, l’autorisation délivrée en vertu de l’ancien droit s’éteint deux ans après
-l’entrée en vigueur de la présente loi.
-4 L’autorité intercantonale exerce dès l’entrée en vigueur de la présente loi la sur-
+###### Art. 146
 
-veillance des jeux d’adresse exploités de manière automatisée, en ligne ou au niveau
-intercantonal.
-Art. 143
+<sup>1</sup> La présente loi est sujette au référendum.
 
-Autorisation de nouveaux jeux de grande envergure
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-1 Les détenteurs d’une autorisation délivrée en vertu de l’ancien droit pour des
+Date de l’entrée en vigueur:[^20]
 
-loteries ou paris exploités sur le plan intercantonal peuvent déposer une demande
-d’autorisation de nouveaux jeux de grande envergure dès l’entrée en vigueur de la
-présente loi, même s’ils ne disposent pas encore de l’autorisation d’exploitant.
-2 Si la demande d’autorisation d’exploitant visée à l’art. 141 est rejetée, l’autorisa-
+Art. 1 à 85, 94 à 146: 1<sup>er</sup> janvier 2019
 
-tion délivrée pour les jeux visés à l’al. 1 s’éteint au moment de l’entrée en force de
-cette décision.
-3 Si aucune demande d’autorisation d’exploitant n’est déposée dans le délai fixé à
-
-l’art. 141, al. 1, l’autorisation délivrée pour les jeux visés à l’al. 1 s’éteint à la fin de
-ce délai.
-Art. 144
-
-Autorisation de jeux de petite envergure
-
-1 Les autorisations délivrées par les cantons en vertu de l’ancien droit pour des jeux
-
-considérés comme des jeux de petite envergure au sens de la présente loi restent
-valables pendant deux ans au plus après l’entrée en vigueur de cette loi.
-2 Les cantons adaptent leur législation de manière à ce qu’elle réponde aux exi-
-
-gences de la présente loi et de ses ordonnances d’exécution au plus tard deux ans
-après l’entrée en vigueur de la présente loi.
-
-41
-
-935.51
-
-Services
-
-3 Les demandes d’autorisation de jeux considérés comme des jeux de petite enver-
-
-gure au sens de la présente loi qui sont déposées après l’entrée en vigueur de cette
-loi mais avant l’adaptation de la législation cantonale sont régies par l’ancien droit.
-Art. 145
-
-Affectation des bénéfices nets des jeux de grande envergure
-
-Les cantons adaptent leur législation de manière à ce qu’elle réponde aux exigences
-relatives à l’organisation et à la procédure figurant dans la section 2 du chapitre 9 au
-plus tard deux ans après l’entrée en vigueur de la présente loi. L’ancien droit
-s’applique dans l’intervalle.
-
-Section 4
-
-Référendum et entrée en vigueur
-
-Art. 146
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur:18
-Art. 1 à 85, 94 à 146: 1er janvier 2019
-Art. 86 à 93 : 1er juillet 2019
-
-18
-
-42
-
-ACF du 7 nov. 2018
-
-935.51
-
-Jeux d’argent. LF
+Art. 86 à 93 : 1<sup>er</sup> juillet 2019
 
 Annexe
+
 (art. 139)
 
-Abrogation et modification d’autres actes
+# Abrogation et modification d’autres actes
+
 I
+
 Sont abrogées:
-1.
 
-la loi fédérale du 8 juin 1923 sur les loteries et paris professionnels19;
-
-2.
-
-la loi du 18 décembre 1998 sur les maisons de jeu20.
+- 1. la loi fédérale du 8 juin 1923 sur les loteries et paris professionnels[^21];
+- 2. la loi du 18 décembre 1998 sur les maisons de jeu[^22].
 
 II
+
 Les actes mentionnés ci-après sont modifiés comme suit:
-…21
 
-19
-20
-21
+…[^23]
 
-[RS 10 247; RO 2006 2197 annexe ch. 132, 2008 3437 ch. II 54, 2010 1881 annexe 1
-ch. II 31]
-[RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15]
-Les mod. peuvent être consultées au RO 2018 5103.
-
-43
-
-935.51
-
-44
-
-Services
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2015 7627
+[^4]: Rectifiée par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^5]: RS 956.1
+[^6]: RS 241
+[^7]: RS 220
+[^8]: RS 220
+[^9]: RS 955.0
+[^10]: RS 955.0
+[^11]: RS 784.10
+[^12]: Nouvelle teneur selon l’annexe ch. 7 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^13]: RS 311.0
+[^14]: RS 311.0
+[^15]: RS 172.021
+[^16]: RS 955.0
+[^17]: RS 313.0
+[^18]: RS 313.0
+[^19]: RO 2000 677, 2006 2197 5599
+[^20]: ACF du 7 nov. 2018
+[^21]: [RS 10 247; RO 2006 2197 annexe ch. 132, 2008 3437 ch. II 54, 2010 1881 annexe 1 ch. II 31]
+[^22]: [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15]
+[^23]: Les mod. peuvent être consultées au RO 2018 5103.
