@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.221.1"
 title: "Arrêté concernant le recouvrement et l'avance des contributions d'entretien"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/62515/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194330/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11815"
 format: "pdf"
 ---
@@ -19,22 +19,21 @@ concernant le recouvrement et l'avance des contributions
 d'entretien (ARACE)
 
 Etat au
-er
-1 janvier 2019
+1er janvier 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le recouvrement et l'avance des contributions d'entretien (LRACE),
 du 19 juin 19781);
-sur la proposition du conseiller d'Etat, chef du Département des finances et
-des affaires sociales,
+sur la proposition du conseiller d'Etat, chef du Département des finances et des
+affaires sociales,
 arrête:
 
 Principe
 
 Article premier L'office de recouvrement et d'avance des contributions
 d'entretien, ci-après dénommé "l'office", est à disposition des personnes
-domiciliées dans le canton qui ne peuvent obtenir régulièrement le paiement
-des contributions d'entretien auxquelles elles ont droit.
+domiciliées dans le canton qui ne peuvent obtenir régulièrement le paiement des
+contributions d'entretien auxquelles elles ont droit.
 
 Attribution
 
@@ -57,33 +56,26 @@ procuration.
 2
 
 Il accorde des avances aux conditions fixées par la loi et le présent arrêté et il
-entreprend toute démarche utile, civile, pénale ou administrative, pour
-recouvrer les créances de l'Etat qui en résultent.
+entreprend toute démarche utile, civile, pénale ou administrative, pour recouvrer
+les créances de l'Etat qui en résultent.
 Service chargé
 des contrôles
 
 Art. 2a2) Le service de l'emploi est le service chargé d'effectuer des contrôles
 portant sur les conditions d'octroi des avances, sur la conformité de l’utilisation
-de celles-ci ou sur les conditions d'un remboursement des avances fournies
-(art. 7a LRACE).
+de celles-ci ou sur les conditions d'un remboursement des avances fournies (art.
+7a LRACE).
 
 Demandes
 d'avances
 
 Art. 33) Dans l'examen des demandes d'avances, l'office se base sur l'unité
 économique de référence (UER), le revenu déterminant unifié (RDU) ainsi que
-o
-
-FO 1998 N 43
-1)
-RSN 213.221
-2)
-Introduit pas A du 20 septembre 2017 (FO 2017 N° 38) avec effet immédiat
-3)
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014 et A du
-er
-12 décembre 2018 (FO 2018 N° 50) avec effet au 1 janvier 2019
+FO 1998 No 43
+1) RSN 213.221
+2) Introduit pas A du 20 septembre 2017 (FO 2017 N° 38) avec effet immédiat
+3) Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014 et A du
+12 décembre 2018 (FO 2018 N° 50) avec effet au 1 er janvier 2019
 
 1
 
@@ -94,10 +86,10 @@ des prestations sociales (LHaCoPS), du 23 février 20054).
 
 Abrogé.
 
-3
-
 Les demandes d’avances sont examinées par l’office en vertu des principes
 généraux du droit, en particulier l’abus de droit.
+3
+
 Obligation de
 renseigner
 
@@ -161,8 +153,8 @@ ou reçues.
 4
 
 Le requérant dont la situation financière s'est durablement détériorée par
-rapport à sa taxation de référence peut demander la reconsidération de son
-droit aux avances sur la base de sa situation réelle.
+rapport à sa taxation de référence peut demander la reconsidération de son droit
+aux avances sur la base de sa situation réelle.
 5
 
 Dans le cadre des mesures provisionnelles, le montant de l'avance représente
@@ -185,24 +177,20 @@ Art. 78) Des avances ne sont accordées que lorsque:
 2
 
 RSN 831.4
-er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014
 Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
 Teneur selon A du 8 décembre 2008 (FO 2008 N° 56), A du 18 décembre 2013 (FO 2013 N°
-er
-51) avec effet au 1 janvier 2014 et A du 12 décembre 2018 (FO 2018 N° 50) avec effet au
-er
-1 janvier 2019
+51) avec effet au 1er janvier 2014 et A du 12 décembre 2018 (FO 2018 N° 50) avec effet au 1 er
+janvier 2019
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97), A du 8 décembre 2008 (FO 2008 N°
-er
-56) et A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+56) et A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 er janvier 2014
 
 213.221.1
-a) la fortune ne dépasse pas 55.000 francs, si l'UER du requérant n'inclut
-qu'un seul adulte (enfants majeurs non compris. Ce montant est doublé
-lorsque la fortune est représentée en tout ou partie par des biens
-immobiliers habités par le requérant ou des biens commerciaux exploités
-par lui et constituant une source de ses revenus;
+a) la fortune ne dépasse pas 55.000 francs, si l'UER du requérant n'inclut qu'un
+seul adulte (enfants majeurs non compris. Ce montant est doublé lorsque la
+fortune est représentée en tout ou partie par des biens immobiliers habités
+par le requérant ou des biens commerciaux exploités par lui et constituant
+une source de ses revenus;
 b) la fortune ne dépasse pas 88.000 francs, si l'UER du requérant inclut deux
 adultes (enfants majeurs non compris). Ce montant est doublé lorsque la
 fortune est représentée en tout ou partie par des biens immobiliers habités
@@ -217,22 +205,20 @@ Art. 89) 1Les avances sont en principe accordées une première fois pour une
 période de douze mois.
 2
 
-Elles sont ensuite renouvelables de 6 mois en 6 mois.
-
-3
+Elles sont ensuite renouvelables en principe de 12 mois en 12 mois.
 
 Les avances sont supprimées dès l’instant où l’une des conditions légales fait
 défaut.
+3
+
 4
 
-Le débiteur est considéré comme durablement insolvable et le recouvrement
-de la créance comme exclu, notamment, lorsque l’arriéré des contributions est
-égal à 24 mensualités.
+Les avances cessent lorsque le découvert relatif aux avances correspond à 36
+mensualités.
 5
 
-Pour une durée de huit mois à compter du 1er février 2014, le renouvellement
-des avances interviendra sans examen de l'UER, du RDU et de la fortune du
-requérant
+Abrogé.
+
 Limites
 
 Art. 9 L'office n'accorde des avances que dans la mesure où le requérant et
@@ -259,42 +245,44 @@ rembourser les avances accordées et, le cas échéant, les frais engagés.
 
 Réciprocité
 
-Art. 12 L'office peut également intervenir au sens de l'article 2, lettres a, b et
-c, à la demande d'une autorité compétente suisse ou étrangère qui accorde la
+Art. 12 L'office peut également intervenir au sens de l'article 2, lettres a, b et c,
+à la demande d'une autorité compétente suisse ou étrangère qui accorde la
 réciprocité, à l'encontre d'un débiteur domicilié dans le canton.
 
 Dispositions
 transitoires
 
-Art. 1311) 1Les avances en cours au moment de l’entrée en vigueur de l’article
-6 sont soumises au nouveau droit.
+Art. 1311)
+
+Les alinéas 2 et 4 de l’article 8 entrent en vigueur le 1er juillet 2021.
+
+1
+
+Jusqu’au 30 juin 2021, les avances sont renouvelables de 6 mois en 6 mois.
+
 2
 
-Les décisions d'avances rendues en application de l'ancien droit restent en
-vigueur jusqu'à leur échéance.
+Jusqu’au 30 juin 2021, les avances cessent lorsque le découvert relatif aux
+avances correspond à 24 mensualités.
 3
 
-L’octroi d’avances en application du nouveau droit n’est examiné que sur
-demande.
+Abrogation
+
 9)
 
-Teneur selon A du 8 mars 1999 (FO 1999 N° 20) et A temporaire du 17 février 2014 (FO
-2014 N° 8) avec effet immédiat.
-10)
-Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
-11)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 12 décembre 2018 (FO 2018
-er
-N° 50) avec effet au 1 janvier 2019
+Teneur selon A du 8 mars 1999 (FO 1999 N° 20), A temporaire du 17 février 2014 (FO 2014
+N° 8) avec effet immédiat et A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1 er janvier
+2021
+10) Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+11) Teneur selon A du 19 décembre 2007 (FO 2007 N° 97), A du 12 décembre 2018 (FO 2018 N°
+50) avec effet au 1er janvier 2019 et A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1er
+janvier 2021
 
 3
 
 213.221.1
-Abrogation
-
 Art. 14 L'arrêté concernant le recouvrement et l'avance des contributions
 d'entretien, du 11 décembre 199612), est abrogé.
-
 Exécution,
 publication, entrée
 en vigueur
@@ -308,10 +296,7 @@ dans la Feuille officielle et inséré au Recueil de la législation neuchâtelo
 
 4
 
-o
-
-FO 1996 N 95
+FO 1996 No 95
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
