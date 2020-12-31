@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.31.1"
 title: "RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2018-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0f7db11d-dfa0-466f-b0f1-67da097e101d/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f3ca4699-b739-46a4-93e9-99450256b8f1/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22180"
 format: "portal-html"
 ---
@@ -863,37 +863,43 @@ arrête
 
 <sup>1</sup> Il n'existe pas de droit au télétravail et le télétravail ne peut pas être imposé.
 
-<sup>2</sup> La délivrance et la révocation de l'autorisation de télétravail sont de la compétence de l'autorité d'engagement, dans le respect des directives du service en charge du personnel.
+<sup>2</sup> La délivrance et la révocation de l'autorisation de télétravail sont de la compétence de l'autorité d'engagement, dans le respect des directives du service en charge des ressources humaines.
 
-<sup>3</sup> L'autorisation d'effectuer du télétravail de façon régulière est formalisée dans une convention qui fixe les modalités pratiques du télétravail et rappelle les devoirs du collaborateur, notamment en matière de sécurité et de secret de fonction.
+<sup>3</sup> L'autorisation d'effectuer du télétravail de façon régulière est formalisée dans une convention qui fixe les modalités pratiques du télétravail et rappelle les devoirs du collaborateur, notamment en matière de sécurité et de protection des données.
 
-<sup>4</sup> Il peut être mis fin en tout temps au télétravail lorsque les conditions requises sur le plan personnel, professionnel ou organisationnel ne sont plus réunies ou se modifient. Sauf en cas de justes motifs ou d'accord contraire, un délai d'annonce d'un mois est respecté.
+<sup>4</sup> Chaque partie peut en tout temps mettre fin au télétravail lorsque les conditions requises sur les plans personnel, professionnel ou organisationnel ne sont plus réunies ou se modifient. Sauf en cas de justes motifs ou d'accord contraire, le préavis est d'un mois.
 
-###### Art. 118c Organisation du travail[^35]
+###### Art. 118c Organisation et temps de travail[^35]
 
-<sup>1</sup> Sauf accord contraire, le collaborateur est joignable pendant l'horaire ordinaire du service.
+<sup>1</sup> Le télétravail peut être accompli du lundi au vendredi, entre 6h00 et 20h00.
 
-<sup>2</sup> Une journée de télétravail est comptabilisée à hauteur de la journée de travail prévue à l'article 115. Le service en charge du personnel précise les modalités.
+<sup>2</sup> Le système d'aménagement du temps de travail en vigueur dans le service s'applique durant le télétravail.
 
-<sup>3</sup> Sauf accord exprès préalable de l'autorité d'engagement, l'accomplissement d'heures excédentaires n'est pas autorisé.
+<sup>3</sup> Sauf accord contraire, le collaborateur organise librement son temps de travail durant la plage horaire mentionnée à l'al. 1, dans le respect des dispositions légales en matière de santé au travail. Il enregistre le temps de travail effectif dans le système de saisie du temps.
 
-<sup>4</sup> Des heures supplémentaires ne peuvent pas être ordonnées au collaborateur lorsqu'il effectue du télétravail.
+<sup>4</sup> Des heures supplémentaires ne peuvent pas être ordonnées au collaborateur durant le télétravail.
 
-###### Art. 118d Place de télétravail[^36]
+<sup>5</sup> La durée maximale du temps de télétravail effectif journalier est de 11h00.
 
-<sup>1</sup> Le collaborateur met à disposition l'espace de travail et le matériel nécessaire au télétravail. Il veille à ce que son espace de travail soit conforme aux règles de sécurité et d'ergonomie.
+<sup>6</sup> Une directive du service en charge des ressources humaines définit les modalités de gestion du temps de travail.
+
+###### Art. 118d Place de télétravail et matériel[^36]
+
+<sup>1</sup> Le collaborateur met à disposition un espace de travail qui, par sa dimension et son aménagement, répond aux exigences de sécurité et d'ergonomie et lui permet de travailler de manière efficace.
 
 <sup>2</sup> Le télétravail ne donne droit à aucune indemnité et à aucun remboursement de frais.
 
-###### Art. 118e Confidentialité et protection des données[^37]
+<sup>3</sup> Une directive du service en charge des ressources humaines détermine les ressources techniques et le matériel mis à disposition par l'employeur.
 
-<sup>1</sup> Le collaborateur accorde une attention particulière au respect du secret de fonction, y compris à l'égard des membres de sa famille et de ses proches.
+###### Art. 118e Confidentialité, sécurité et protection des données[^37]
 
-<sup>2</sup> Le collaborateur est responsable de la sécurité des données au lieu de télétravail. Il s'assure en particulier que les documents et les données soient protégés contre les accès non autorisés.
+<sup>1</sup> Le collaborateur en télétravail accorde une attention particulière au respect du secret de fonction et à la confidentialité des données traitées.
 
-<sup>3</sup> Les documents confidentiels sont imprimés exclusivement au lieu de travail ordinaire.
+<sup>2</sup> Il est responsable de la sécurité des données au lieu de télétravail. Il s'assure en particulier que les fichiers informatiques et les documents sont protégés contre les accès non autorisés et les vols.
 
-<sup>4</sup> La destruction de documents confidentiels et de ceux contenant des données personnelles s'effectue au lieu de travail ordinaire.
+<sup>3</sup> La destruction de documents confidentiels et de ceux contenant des données personnelles s'effectue exclusivement au lieu de travail ordinaire.
+
+<sup>4</sup> Le télétravail depuis un lieu public est interdit.
 
 ## Section III Heures supplémentaires, heures de nuit et jours fériés
 
@@ -1083,7 +1089,7 @@ arrête
 
 ###### Art. 151 Décisions prises avant le 1er janvier 2003
 
-<sup>1</sup> Les décisions prises en application de loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales et de ses dispositions d'application, qui sont entrées en force avant le 31 décembre 2002, sont exécutées conformément aux normes de cette loi même si elles déploient leurs effets après le 1er janvier 2003.
+<sup>1</sup> Les décisions prises en application de loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales[^1] et de ses dispositions d'application, qui sont entrées en force avant le 31 décembre 2002, sont exécutées conformément aux normes de cette loi même si elles déploient leurs effets après le 1er janvier 2003.
 
 <sup>2</sup> Les décisions prises avant le 1er janvier 2003, qui prennent effet après le 1er janvier 2003, le sont valablement par les autorités compétentes en vertu de la législation en vigueur avant le 31 décembre 2002.
 
@@ -1113,7 +1119,7 @@ arrête
 
 ###### Art. 156 Abrogation
 
-<sup>1</sup> A l'exception des articles 34 à 36 l'arrêté du 22 décembre 1950 d'application de la loi de 9 juin 1947 sur le statut général des fonctions publiques cantonales est abrogé[^44] .
+<sup>1</sup> A l'exception des articles 34 à 36 l'arrêté du 22 décembre 1950 d'application de la loi de 9 juin 1947 sur le statut général des fonctions publiques cantonales est abrogé .
 
 <sup>2</sup> L'arrêté du 24 janvier 2000 relatif aux conflits collectifs et à leurs conséquences est abrogé.
 
@@ -1123,8 +1129,8 @@ arrête
 
 [^1]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 [^2]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^3]: BLV 413
-[^4]: RS section 412.1
+[^3]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
+[^4]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
 [^5]: Historique: Modif. 9 du 02.12.2015 (Introduction Art. 35a; entrée en vigueur au 01.09.2016) / Modif. 10 du 16.11.2016 (Introduction Art. 35a; entrée en vigueur au 01.01.2017)
 [^6]: Historique: Modif. 6 du 28.11.2008 (Abrogation Art. 40; entrée en vigueur au 01.12.2008)
 [^7]: Historique: Modif. 6 du 28.11.2008 (Abrogation Art. 41; entrée en vigueur au 01.12.2008)
@@ -1154,19 +1160,19 @@ arrête
 [^31]: Historique: Modif. 4 du 13.12.2006 (Modification Al. 1 tt 1-2; entrée en vigueur au 01.01.2007)
 [^32]: Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
 [^33]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118a; entrée en vigueur au 01.08.2018)
-[^34]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118b; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Modification Al. 2-4; entrée en vigueur au 01.01.2021; Introduction Art. 118c, Al. 5-6; entrée en vigueur au 01.01.2021; Introduction Art. 118d, Al. 3; entrée en vigueur au 01.01.2021)
-[^35]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118c; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Al. 5-6; entrée en vigueur au 01.01.2021; Introduction Art. 118d, Al. 3; entrée en vigueur au 01.01.2021)
-[^36]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118d; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Introduction Art. 118c, Al. 5-6; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 3; entrée en vigueur au 01.01.2021)
-[^37]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118e; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Introduction Art. 118c, Al. 5-6; entrée en vigueur au 01.01.2021; Introduction Art. 118d, Al. 3; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-4; entrée en vigueur au 01.01.2021)
+[^34]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118b; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Modification Al. 2-4; entrée en vigueur au 01.01.2021)
+[^35]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118c; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Al. 5-6; entrée en vigueur au 01.01.2021)
+[^36]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118d; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 3; entrée en vigueur au 01.01.2021)
+[^37]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118e; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-4; entrée en vigueur au 01.01.2021)
 [^38]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 147; entrée en vigueur au 01.10.2003)
 [^39]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 148; entrée en vigueur au 01.10.2003)
 [^40]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 149; entrée en vigueur au 01.10.2003)
 [^41]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 150; entrée en vigueur au 01.10.2003)
 [^42]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005)
 [^43]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
-[^44]: Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de Vaud (BLV 172.320.1)
+[^44]: RS section 412.1
 [^45]: Voir l'organigramme de l'Etat de Vaud
-[^46]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
-[^47]: Code des obligations du 30 mars 1911, RS 220
-[^48]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
+[^46]: BLV 413
+[^47]: Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de Vaud (BLV 172.320.1)
+[^48]: Code des obligations du 30 mars 1911, RS 220
 [^49]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
