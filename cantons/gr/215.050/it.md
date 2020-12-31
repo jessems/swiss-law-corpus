@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/49090/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192723/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'anticipo di contributi per il mantenimento
 di figli aventi diritto al mantenimento *
-del 31 maggio 1986 (stato 1 gennaio 2019)
+del 31 maggio 1986 (stato 1 gennaio 2021)
 
 emanata dal Gran Consiglio il 31 maggio 19861)
 ai sensi dell'art. 293 cpv. 2 del codice civile svizzero (CC) 2) e dell'art. 51b3) della legge cantonale d'introduzione al CC4)
@@ -40,7 +40,7 @@ Limite
 a) Prestazioni
 1
 I contributi al mantenimento vengono anticipati al massimo fino a un importo di
-736 franchi al mese per ogni figlio. *
+730 franchi al mese per ogni figlio. *
 
 1)
 2)
@@ -65,16 +65,16 @@ b) Diritto
 Il diritto all'anticipo di contributi al mantenimento sussiste soltanto nella misura in
 cui con i contributi anticipati non vengano superati i seguenti limiti di reddito: *
 a) * per il genitore solo e non soggetto all'obbligo di contributo un reddito annuo
-di 44 183 franchi più 7364 franchi per ogni altro figlio avente diritto al mantenimento;
+di 43 823 franchi più 7304 franchi per ogni altro figlio avente diritto al mantenimento;
 b) * per il genitore non soggetto all'obbligo di contributo, coniugato o vivente in
 un rapporto simile al matrimonio, un reddito annuo netto composto dal reddito
-proprio e da quello del partner di 58 910 franchi più 7364 franchi per ogni altro figlio avente diritto al mantenimento;
-c) * per l'orfano di un genitore un reddito annuo netto di 14 728 franchi.
+proprio e da quello del partner di 58 430 franchi più 7304 franchi per ogni altro figlio avente diritto al mantenimento;
+c) * per l'orfano di un genitore un reddito annuo netto di 14 608 franchi.
 2
 Se il genitore non soggetto all'obbligo di contributo o il suo partner deve provvedere al mantenimento di figli, di cui non ha la custodia, il limite di reddito viene aumentato dell'importo degli alimenti effettivi.
 3
 Un decimo di quella parte della sostanza netta complessiva che supera la franchigia
-di 73 638 franchi viene aggiunto al reddito. *
+di 73 038 franchi viene aggiunto al reddito. *
 Art. 5 *
 c) Basi di computo
 1
@@ -124,7 +124,7 @@ Art. 8
 Domanda
 a) Inoltro
 1
-Domande e anticipi di contributi per il mantenimento devono essere inoltrati dal figlio avente diritto al mantenimento o dal suo rappresentante legale all'autorità comu nale competente per l'anticipo. *
+Domande e anticipi di contributi per il mantenimento devono essere inoltrati dal figlio avente diritto al mantenimento o dal suo rappresentante legale all'autorità comunale competente per l'anticipo. *
 2
 Il richiedente è tenuto a fornire indicazioni veritiere sulla situazione determinante
 per la valutazione della sua domanda.
@@ -162,12 +162,14 @@ all'obbligo di contributo di rimborsare i contributi anticipati che non possono 
 riscossi dall'altro genitore.
 2
 Gli anticipi percepiti senza avervi diritto devono essere rimborsati in ogni caso.
-3
-Se il figlio diventa erede del genitore soggetto all'obbligo di contributo, egli deve
-restituire gli importi netti anticipati negli ultimi 20 anni prima della successione, nella misura in cui egli si sia arricchito in seguito a tale eredità.
+
 3
 
 215.050
+3
+
+Se il figlio diventa erede del genitore soggetto all'obbligo di contributo, egli deve
+restituire gli importi netti anticipati negli ultimi 20 anni prima della successione, nella misura in cui egli si sia arricchito in seguito a tale eredità.
 Art. 12 *
 Consulenza
 1
@@ -178,7 +180,7 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 1987.
 2
 A tal data viene abrogata l'ordinanza del 27 settembre 1977 sull'anticipazione di
-contributi per il mantenimento di figli minorenni 1).
+contributi per il mantenimento di figli minorenni1).
 
 1)
 
@@ -213,6 +215,11 @@ Decisione
 18.12.2018
 18.12.2018
 18.12.2018
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
 
 Entrata in vigore
 01.01.1987
@@ -238,6 +245,11 @@ Entrata in vigore
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elemento
 atto normativo
@@ -263,6 +275,11 @@ Art. 4 cpv. 1, a)
 Art. 4 cpv. 1, b)
 Art. 4 cpv. 1, c)
 Art. 4 cpv. 3
+Art. 3 cpv. 1
+Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, b)
+Art. 4 cpv. 1, c)
+Art. 4 cpv. 3
 
 Cambiamento
 prima versione
@@ -274,6 +291,11 @@ revisione totale
 modifica
 modifica
 revisione totale
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica
 modifica
 modifica
@@ -302,6 +324,11 @@ Rimando AGS
 2018-021
 2018-021
 2018-021
+2020-068
+2020-068
+2020-068
+2020-068
+2020-068
 
 5
 
@@ -315,16 +342,21 @@ Art. 1
 Art. 3
 Art. 3 cpv. 1
 Art. 3 cpv. 1
+Art. 3 cpv. 1
 Art. 4 cpv. 1
 Art. 4 cpv. 1, a)
 Art. 4 cpv. 1, a)
 Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, b)
 Art. 4 cpv. 1, b)
 Art. 4 cpv. 1, b)
 Art. 4 cpv. 1, b)
 Art. 4 cpv. 1, c)
 Art. 4 cpv. 1, c)
 Art. 4 cpv. 1, c)
+Art. 4 cpv. 1, c)
+Art. 4 cpv. 3
 Art. 4 cpv. 3
 Art. 4 cpv. 3
 Art. 4 cpv. 3
@@ -342,19 +374,24 @@ Decisione
 15.01.2013
 22.12.2016
 18.12.2018
+15.12.2020
 21.12.2010
 15.01.2013
 22.12.2016
 18.12.2018
+15.12.2020
 15.01.2013
 22.12.2016
 18.12.2018
+15.12.2020
 15.01.2013
 22.12.2016
 18.12.2018
+15.12.2020
 15.01.2013
 22.12.2016
 18.12.2018
+15.12.2020
 29.11.1995
 29.11.1995
 06.12.2006
@@ -367,19 +404,24 @@ Entrata in vigore
 01.01.2013
 01.01.2017
 01.01.2019
+01.01.2021
 01.01.2011
 01.01.2013
 01.01.2017
 01.01.2019
+01.01.2021
 01.01.2013
 01.01.2017
 01.01.2019
+01.01.2021
 01.01.2013
 01.01.2017
 01.01.2019
+01.01.2021
 01.01.2013
 01.01.2017
 01.01.2019
+01.01.2021
 01.01.1996
 01.01.1996
 01.04.2007
@@ -405,6 +447,11 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 revisione totale
 modifica
 modifica
@@ -413,13 +460,18 @@ revisione totale
 Rimando AGS
 2016-035
 2018-021
+2020-068
 2016-035
 2018-021
+2020-068
 2016-035
 2018-021
+2020-068
 2016-035
 2018-021
+2020-068
 2016-035
 2018-021
+2020-068
 2007, 1028
 2006, 4266
