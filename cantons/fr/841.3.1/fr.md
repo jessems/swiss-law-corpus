@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.1"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.1/versions/6351/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.1/versions/6719/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6057"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Loi sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité
 
-du 16.11.1965 (version entrée en vigueur le 01.01.2019)
+du 16.11.1965 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 
-Vu la loi fédérale du 19 mars 1965 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité et ses dispositions d'exécution;
+Vu la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS et à l'AI (ci-après: la loi fédérale) et ses dispositions d'exécution;
 
-Vu le message du Conseil d'Etat, du 5 octobre 1965;
+Vu la modification du 18 septembre 2020 de la présente loi cantonale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité et le message 2020-DSAS-29 du Conseil d'Etat du 28 avril 2020;
 
 Sur la proposition de cette autorité,
 
@@ -40,7 +40,11 @@ Décrète:
 - a) peut, selon l'article 10 al. 2 let. a de la loi fédérale, limiter les frais à prendre en considération en raison du séjour dans un home simple, un établissement médico-social (EMS), un hôpital ou tout autre établissement;
 - b) fixe, selon l'article 10 al. 2 let. b de la loi fédérale, le montant admis pour les dépenses personnelles;
 - c) fixe, selon l'article 11 al. 2 de la loi fédérale, le montant de la fortune prise en compte comme revenu pour les personnes qui ne vivent pas à domicile;
-- d) précise, selon l'article 14 al. 2 de la loi fédérale, quels frais sont remboursés et peut, selon l'alinéa 3 de cette disposition fédérale, fixer des montants maximaux pour le remboursement des frais de maladie et d'invalidité.
+- d) précise, selon l'article 14 al. 2 de la loi fédérale, quels frais sont remboursés et peut, selon l'alinéa 3 de cette disposition fédérale, fixer des montants maximaux pour le remboursement des frais de maladie et d'invalidité;
+- e) édicte la réglementation relative au remboursement des frais d'administration au sens de l'article 32 al. 2 de l'ordonnance fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité;
+- f) peut déléguer à la Direction en charge des assurances sociales[^1] la fixation des modalités d'exécution de minime importance.
+
+<sup>2</sup> Le Conseil d'Etat peut, en vertu de l'article 10 al. 1<sup>quinquies</sup> de la loi fédérale, demander une réduction ou une augmentation de 10 % au plus des montants maximaux reconnus au titre du loyer dans une commune.
 
 ###### Art. 2<sup>bis</sup> …
 
@@ -78,13 +82,21 @@ Décrète:
 
 <sup>2</sup> La Caisse AVS rend la décision et la notifie. Le Conseil d'Etat fixe par voie d'ordonnance qui est en droit de recevoir une copie de la décision et d'autres éléments du dossier.
 
+###### Art. 12a Restitution des prestations
+
+<sup>1</sup> Au décès de la personne assurée, la Caisse AVS examine si sa fortune est manifestement inférieure ou supérieure à 40'000 francs, au sens de l'article 16a de la loi fédérale.
+
+<sup>2</sup> La Caisse AVS informe l'un des héritiers de la communauté héréditaire de la clôture du dossier ou de l'ouverture de la procédure de restitution. Celui-là est tenu d'en aviser les autres héritiers.
+
+<sup>3</sup> En cas de contestation de la qualité d'héritier ou si aucun héritier n'est connu à la Caisse AVS, la Justice de paix compétente doit communiquer, sur demande, à la Caisse AVS les coordonnées d'un héritier connu.
+
 ###### Art. 13 Obligation de renseigner et de garder le secret
 
 <sup>1</sup> Celui qui, pour lui-même ou pour un tiers, demande une prestation complémentaire ou en reçoit une, doit fournir aux organes chargés de l'application de la présente loi tous renseignements et pièces justificatives nécessaires à l'examen de la requête. Le bénéficiaire est tenu de leur signaler immédiatement toute modification intervenue dans sa situation personnelle et économique. La même obligation incombe au représentant légal ou, le cas échéant, au tiers à qui la prestation est versée.
 
 <sup>2</sup> Les autorités administratives et judiciaires du canton et des communes, les employeurs et toutes les institutions publiques ou privées ont l'obligation de fournir gratuitement aux organes chargés de l'application de la présente loi tous les renseignements et les documents qui leur sont nécessaires.
 
-<sup>2<sup>bis</sup></sup> La Caisse AVS peut accéder, par une procédure d'appel, aux données du Service cantonal des contributions relatives aux conditions de revenu et de fortune nécessaires au calcul du revenu déterminant des requérants, dans le respect des règles découlant de la protection des données.
+<sup>2<sup>bis</sup></sup> La Caisse AVS peut accéder, par une procédure d'appel, aux données du Service cantonal des contributions relatives aux conditions de revenu et de fortune nécessaires au calcul du revenu déterminant des requérants, dans le respect des règles découlant de la protection des données. Elle peut également utiliser ces données pour réclamer la restitution des prestations au sens de l'article 16a de la loi fédérale.
 
 <sup>3</sup> Les organes chargés de l'application de la présente loi sont tenus de garder à l'égard des tiers le secret sur leurs constatations.
 
@@ -149,6 +161,8 @@ Les modifications suivantes ont été approuvées:
 
 2. loi du 29.11.1974: approuvée par le Département fédéral de l'intérieur le 17.01.1975.
 
+3. loi du 18.09.2020: approuvée par le Département fédéral de l'intérieur le 21.12.2020 (cf. ROF INFO 2021-02b).
+
 BL/AGS 1965 f 192 / d 195
 
 # Tableau des modifications – Par date d'adoption
@@ -202,12 +216,19 @@ BL/AGS 1965 f 192 / d 195
 | 17.11.2015 | Art. 13 | modifié | 01.01.2016 | 2015_113 |
 | 17.11.2015 | Art. 22 | modifié | 01.01.2016 | 2015_113 |
 | 13.12.2018 | Art. 22 al. 1 | modifié | 01.01.2019 | 2018_123 |
+| 18.09.2020 | Préambule | modifié | 01.01.2021 | 2020_122 |
+| 18.09.2020 | Art. 2 al. 1, e) | introduit | 01.01.2021 | 2020_122 |
+| 18.09.2020 | Art. 2 al. 1, f) | introduit | 01.01.2021 | 2020_122 |
+| 18.09.2020 | Art. 2 al. 2 | introduit | 01.01.2021 | 2020_122 |
+| 18.09.2020 | Art. 12a | introduit | 01.01.2021 | 2020_122 |
+| 18.09.2020 | Art. 13 al. 2<sup>bis</sup> | modifié | 01.01.2021 | 2020_122 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 16.11.1965 | 01.01.1966 | BL/AGS 1965 f 192 / d 195 |
+| Préambule | modifié | 18.09.2020 | 01.01.2021 | 2020_122 |
 | Art. 1 | modifié | 11.11.1970 | 01.01.1971 | BL/AGS 1970 f 97 / d 101 |
 | Art. 1 | modifié | 08.11.1972 | 01.01.1973 | BL/AGS 1972 f 275 / d 278 |
 | Art. 1 | modifié | 29.11.1974 | 01.01.1976 | BL/AGS 1974 f 259 / d 264 |
@@ -216,6 +237,9 @@ BL/AGS 1965 f 192 / d 195
 | Art. 1 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 2 | abrogé | 11.11.1970 | 01.01.1971 | BL/AGS 1970 f 97 / d 101 |
 | Art. 2 | modifié | 10.10.2007 | 01.01.2008 | 2007_097 |
+| Art. 2 al. 1, e) | introduit | 18.09.2020 | 01.01.2021 | 2020_122 |
+| Art. 2 al. 1, f) | introduit | 18.09.2020 | 01.01.2021 | 2020_122 |
+| Art. 2 al. 2 | introduit | 18.09.2020 | 01.01.2021 | 2020_122 |
 | Art. 2<sup>bis</sup> | introduit | 29.11.1974 | 01.01.1976 | BL/AGS 1974 f 259 / d 264 |
 | Art. 2<sup>bis</sup> | abrogé | 10.10.2007 | 01.01.2008 | 2007_097 |
 | Art. 3 | abrogé | 11.11.1970 | 01.01.1971 | BL/AGS 1970 f 97 / d 101 |
@@ -229,7 +253,9 @@ BL/AGS 1965 f 192 / d 195
 | Art. 12 | modifié | 14.01.1994 | 01.01.1995 | BL/AGS 1994 f 68 / d 70 |
 | Art. 12 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 12 | modifié | 17.11.2015 | 01.01.2016 | 2015_113 |
+| Art. 12a | introduit | 18.09.2020 | 01.01.2021 | 2020_122 |
 | Art. 13 | modifié | 17.11.2015 | 01.01.2016 | 2015_113 |
+| Art. 13 al. 2<sup>bis</sup> | modifié | 18.09.2020 | 01.01.2021 | 2020_122 |
 | Art. 14 | modifié | 22.11.1989 | 01.01.1991 | BL/AGS 1989 f 421 / d 427 |
 | Art. 14 | modifié | 14.01.1994 | 01.01.1995 | BL/AGS 1994 f 68 / d 70 |
 | Art. 14 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -254,3 +280,5 @@ BL/AGS 1965 f 192 / d 195
 | Art. 22 | modifié | 11.11.2010 | 01.01.2011 | 2010_123 |
 | Art. 22 | modifié | 17.11.2015 | 01.01.2016 | 2015_113 |
 | Art. 22 al. 1 | modifié | 13.12.2018 | 01.01.2019 | 2018_123 |
+
+[^1]: Actuellement: Direction de la santé et des affaires sociales.
