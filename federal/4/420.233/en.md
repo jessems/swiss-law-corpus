@@ -2,446 +2,222 @@
 jurisdiction: "CH"
 sr: "420.233"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/737"
-title: "Verordnung vom 20. September 2017 der Schweizerischen Agentur für Innovationsförderung über die Honorare und die weiteren Vertragsbedingungen der Mitglieder des Innovationsrats und über die Entschädigung der Expertinnen und Experten (Entschädigungsverordnung Innosuisse)"
+title: "Ordinance of the Swiss Innovation Agency of 20 September 2017 on the Fees and other Contractual Conditions for Members of the Innovation Council and on the Remuneration of Experts (Innosuisse Remuneration Ordinance)"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/737/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2017-737-20180101-en-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/737/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2017-737-20210101-en-xml-12.xml"
+format: "akn"
 ---
 
 420.233
-English is not an official language of the Swiss Confederation. This translation is
-provided for information purposes only and has no legal force.
 
-Ordinance
-of the Swiss Innovation Agency
-on the Fees and other Contractual Conditions
-for Members of the Innovation Council and on the
-Remuneration of Experts
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+
+Ordinance<br>of the Swiss Innovation Agency<br>on the Fees and other Contractual Conditions <br>for Members of the Innovation Council and on the Remuneration of Experts
+
 (Innosuisse Remuneration Ordinance)
-of 20 September 2017 (Status as of 1 January 2018)
+
+of 20 September 2017 (Status as of 1 January 2021)
+
 approved by the Federal Council on 15 November 2017
 
 The Board of Directors of the Swiss Innovation Agency (Innosuisse)
-based on Article 7 paragraph 1 letter k of the Innosuisse Act of 17 June 20161
-(SIAA),
+
+based on Article 7 paragraph 1 letter k of the Innosuisse Act of 17 June 2016[^1] (SIAA),
+
 ordains:
 
-Section 1
+# Section 1 Fees for Members of the Innovation Council
 
-Fees for Members of the Innovation Council
+###### Art. 1 Basic fee
 
-Art. 1
+<sup>1</sup> Members of the Innovation Council are entitled to a basic fee of CHF 20,000 per annum. The basic fee is equivalent to 10 per cent of a full-time annual salary of CHF 200,000.
 
-Basic fee
+<sup>2</sup>
 
-1 Members of the Innovation Council are entitled to a basic fee of CHF 20,000 per
+The basic fee is compensation for the following commitments, unless a flat-rate payment is intended for any of them:[^2]
 
-annum. The basic fee is equivalent to 10 per cent of a full-time annual salary of CHF
-200,000.
-2 The basic fee is compensation for the following commitments:
+- a. participating in Innosuisse’s ordinary and extraordinary meetings;
+- a<sup>bis</sup>.[^3] preparatory and follow-up work to meetings;
+- b.[^4] evaluating and supervising up to 30 innovation projects;
+- b<sup>bis</sup>.[^5] evaluating and supervising other funding proposals;
+- c.[^6] all measures relating to the appointment of experts, coaches and mentors;
+- d. developing proposals for the funding strategy and instruments for the Board of Directors and performing activities in relation to the development of multi-year programmes on behalf of the Board of Directors;
+- e. performing activities within the Innovation Council’s competencies that lead to the adoption of implementing provisions in accordance with Article 10 paragraph 1 letter b SIAA;
+- f.[^7] ...
 
-a.
+<sup>3</sup>
 
-participating in Innosuisse’s ordinary and extraordinary meetings
+The basic fee increases by CHF 5,000 per year whenever a member of the Innovation Council is elected to one of the following positions in addition to their regular tasks:
 
-b.
+- a. a managerial position in the Innovation Council;
+- b. a member of a committee that makes decisions regarding funding applications and measures; this excludes membership of regular theme-based bodies and of non-permanent bodies that are put together on an ad hoc basis.[^8]
 
-evaluating and supervising innovation projects and other funding plans, unless the latter expressly provides for an individual flat-rate payment;
+<sup>4</sup> ...[^9]
 
-c.
+<sup>5</sup> The basic fee is paid every six months for the previous half calendar year.
 
-all measures relating to the appointment of experts in accordance with Article 10 paragraph 2 SIAA and service providers within the meaning of Article
-21 of the Federal Act of 14 December 20122 on the Promotion of Research
-and Innovation (RIPA);
+###### Art. 2 Individual flat-rate payments
 
-AS 2017 6643
-1
-SR 420.2
-2
-SR 420.1
+<sup>1</sup>
 
-1
+In addition to the basic fee, members of the Innovation Council are entitled to the following individual flat-rate payments for performing the services listed below:
 
-420.233
+- a. CHF 2,000 per year for being a member of a body without autonomous decision-making powers set up by the Innovation Council on a temporary basis; if the member sits on this body for less than one year, the flat-rate will be paid *pro rata*;
+- b. CHF 500 for participating in a meeting of a jury with changing membership and without autonomous decision-making powers in order to prepare decisions; where more than five hours’ presence is required, the flat-rate payment rises to CHF 1,000;
+- c. CHF 500 for giving a talk or otherwise appearing on behalf of Innosuisse; where more than five hours’ presence is required, the flat-rate payment rises to CHF 1,000;
+- d. CHF 100 for evaluating and supervising an innovation project, from the 31st innovation project in any calendar year;
+- e. flat-rate payments under Article 4 paragraph 1 letters a–g for assessing a funding application or a funding measures;
+- f. CHF 500–1000, at the discretion of the Innosuisse director, for fulfilling individual special tasks not covered by the other flat-rate payments or by an increase in the basic fee*.*[^10]
 
-Supporting research and innovation
+<sup>1bis</sup> Preparatory and follow-up work for tasks for which a flat-rate payment is paid is covered by the flat-rate payment.[^11]
 
-d.
+<sup>2</sup> The individual flat-rate payments are paid every six months for the previous half calendar year. For this purpose, the members of the Innovation Council must provide Innosuisse with a detailed list of the services they have provided for the settlement.
 
-developing proposals for the funding strategy and instruments for the Board
-of Directors and performing activities in relation to the development of multi-year programmes on behalf of the Board of Directors;
+###### Art. 3 Maximum remuneration amount
 
-e.
+<sup>1</sup> The total remuneration from basic fees and individual flat-rate payments shall amount to no more than CHF 40,000 per annum for any member of the Innovation Council.
 
-performing activities within the Innovation Council’s competencies that lead
-to the adoption of implementing provisions in accordance with Article 10
-paragraph 1 letter b SIAA;
+<sup>2</sup> ...[^12]
 
-f.
+# Section 2 Remuneration for Experts
 
-making presentations or appearances on behalf of Innosuisse.
+###### Art. 4 Individual flat-rate payments
 
-3 The basic fee increases by CHF 5,000 per year for each occurrence of a member of
+<sup>1</sup>
 
-the Innovation Council being elected by the Board of Directors to one of the following positions in addition to their regular tasks:
-a.
+Experts within the meaning of Article 10 paragraph 2 SIAA only receive flat-rate payments in accordance with the following provisions:
 
-a managerial position in the Innovation Council;
+- a. CHF 1000 for the initial assessment of a large-scale specific funding measure spanning several years;
+- b. CHF 500 for the initial assessment of a grant application for an innovation project or theme-based specialist event;
+- c. CHF 100 for the initial assessment of an application for an innovation cheque and for assessing interim and final reports on innovation cheques
+- d. CHF 250 for initial assessments of funding applications and measures that do not fall under letters a–c;
+- e. CHF 250 for assessing the conditions for all types of funding measure, for assessing interim reports on coaching measures and for assessing interim and final reports on innovation projects;
+- f. CHF 500 for carrying out on-site assessments of an ongoing or concluded funding measure; where more than five hours’ presence is required, the flat-rate payment rises to CHF 1,000;
+- g. CHF 500 for interim and final assessments not covered by letters c, e or f; if the assessment is particularly complex or time-consuming, the Innosuisse Secretariat may double the fee;
+- h. CHF 50 for clarifications that need to be made before funding measures to be continued and which are not made as part of the assessments under letters a–g;
+- i. CHF 100 for clarifying assessments to applicants orally;
+- j. CHF 500 for giving a talk or otherwise appearing on behalf of Innosuisse and for taking part in meetings and events where participation is required in order for the expert to fulfil their tasks; where more than five hours’ presence is required, the flat-rate payment rises to CHF 1,000;
+- k. CHF 500–1000, at the discretion of the Innosuisse director, for assessing the qualifications of coaches and mentors and for conducting similar special tasks not covered by the usual flat-rate payments.[^13]
 
-b.
+<sup>1bis</sup> Initial assessments within the meaning of paragraph 1 letters a–d shall include a written report and where necessary an oral explanation of the report given to the decision-making body.[^14]
 
-a member of a steering or evaluation panel for Innosuisse’s topic-specific
-funding programmes as per Article 7 paragraph 3 RIPA, such as Bridge
-(joint programme with the Swiss National Science Foundation, SNSF) or the
-Energy funding programme;
+<sup>1ter</sup> Preparatory and follow-up work for tasks for which a flat-rate payment is paid is covered by the flat-rate payment.[^15]
 
-c.
+<sup>2</sup> Article 2 paragraph 2 applies to the payment procedure.
 
-an official representative for Switzerland's interests in international organisations and bodies in the area of innovation funding as per Article 28 paragraph 2 letter c of RIPA.
+###### Art. 5[^16] Maximum remuneration amount
 
-4 The basic fee as per paragraph 3 may not be increased more than twice a year per
-person.
-5 The basic fee is paid every six months for the previous half calendar year.
+<sup>1</sup>
 
-Art. 2
+The maximum remuneration amount per expert and year is:
 
-Individual flat-rate payments
+- a. CHF 30,000;
+- b. CHF 45,000 for experts with specific specialist knowledge that is unavailable from other experts.
 
-1 In addition to the basic fee, members of the Innovation Council are entitled to the
+<sup>2</sup> If it is not possible to recruit additional experts for the implementation of a temporary special programme for reasons of quality or time, the Board may increase the maximum remuneration amount to a maximum of CHF 45,000 per year for all experts for a limited period of one year.
 
-following individual flat-rate payments for performing the services listed below:
+# Section 3 Social Insurance
 
-3
+###### Art. 6[^17] Tax liability
 
-2
+The statutory contributions under the OASIA, InvIA, LECA and UIA on the fees for the members of the Innovation Council and the remuneration of experts are paid in equal shares and are settled by Innosuisse. Those under the AIA are paid in accordance with the rules applicable to Innosuisse employees and are settled by Innosuisse
 
-a.
+###### Art. 7[^18] Occupational pension funds
 
-CHF 1,000 for participating in an evaluations panel for a larger, specific
-funding measure spanning several years in the area of knowledge and technology transfer support as per Article 20 paragraph 3 RIPA3, such as a national thematic network (NTN);
+Members of the Innovation Council and experts are compulsorily insured against the economic consequences of old age, death and disability in accordance with the Pension Regulations of 6 December 2011[^19] of the Federal Pension Fund for Fee Recipients provided the statutory requirements are met.
 
-b.
+# Section 4 Reimbursement of Expenses
 
-CHF 1,000 for participating in an evaluation panel for a larger, specific funding measure spanning several years in the area of science-based entrepreneurship support and the development of science-based businesses in accordance with Article 20 paragraph 1 and 2 RIPA, such as an awarenessraising module or training module;
+###### Art. 8
 
-c.
+<sup>1</sup> Members of the Innovation Council and experts are reimbursed for necessary and documented expenses incurred while performing official duties for Innosuisse.
 
-CHF 1,000 per year for personally supervising a specific funding measure
-within the meaning of letters a and b;
+<sup>2</sup> The expenses are reimbursed in accordance with the provisions of the Federal Ordinance of 3 July 2001[^20] on the Personnel of the Swiss Confederation. The remuneration amount is calculated based on the FDF Ordinance of 6 December 2001[^21] to the Federal Personnel Ordinance.
 
-d.
+<sup>3</sup> Trips abroad and business-class flights must be approved by the Innosuisse management team in writing beforehand.
 
-CHF 500 for assessing (as a reviewer or co-reviewer) a funding application
-for an innovation project that does not involve issuing innovation cheques;
+<sup>4</sup> Expenses shall be reimbursed against claims in writing. All relevant expense receipts must be submitted before settlement can be made.[^22]
 
-SR 420.1
+# Section 5 Other Contractual Terms
 
-Innosuisse Remuneration Ordinance
+###### Art. 9 Personal fulfilment of the contract
 
-420.233
+The members of the Innovation Council and experts must personally fulfil the tasks they have been assigned to perform.
 
-e.
+###### Art. 10 Handling of gifts and invitations
 
-CHF 500 for carrying out on-site assessments of an ongoing or concluded
-innovation project;
+<sup>1</sup> As part of their contractual relationship with Innosuisse, members of the Innovation Council and experts may not claim, receive or accept promises for any gifts or other benefits such as invitations.
 
-f.
+<sup>2</sup> The acceptance of customary gifts and invitations not exceeding the market value of CHF 200 shall not be regarded as a benefit within the meaning of paragraph 1 unless the member of the Innovation Council or the expert is involved in a procurement or funding process and the benefit is offered by a third party who is affected by the outcome of the procurement or funding process.
 
-CHF 250 for assessing (as a reviewer or co-reviewer) an application for support for next-generation innovators in accordance with Article 22 RIPA;
+<sup>3</sup> In the event of any doubt, the chairperson of the Board of Directors shall decide on whether benefits may be accepted.
 
-g.
+###### Art. 11 Recusal
 
-CHF 500 – 1000 at the request of the Executive Committee for assessing topic-specific funding programmes or similar special tasks not covered by
-other individual flat-rate payments.
+<sup>1</sup> Members of the Innovation Council and experts shall recuse themselves if there is a conflict of interests. The suspicion of a conflict of interests shall suffice.
 
-2 The individual flat-rate payments are paid every six months for the previous half
+<sup>2</sup> Reasons for the conflict of interests specifically include special connections or personal friendship with or hostility towards the natural or legal person participating in or affected by a business or a decision process.
 
-calendar year. For this purpose, the members of the Innovation Council must provide Innosuisse with a detailed list of the services they have provided for the settlement.
-Art. 3
+<sup>3</sup> In the event of any doubt, the chairperson of the Board of Directors shall decide on the recusal.
 
-Maximum remuneration amount
+###### Art. 12 Dealings on one’s own account
 
-1 The total remuneration from basic fees and individual flat-rate payments shall
+<sup>1</sup> Members of the Innovation Council and experts may not use or claim any other advantage from information that is not publicly accessible and of which they become aware of as part of their work for Innosuisse.
 
-amount to no more than CHF 40,000 per annum for any member of the Innovation
-Council.
-2 There is a corresponding higher maximum amount for the cases set out in Article 1
+<sup>2</sup> If members of the Innovation Council and experts have information that is not publicly accessible and the disclosure of which may have a foreseeable effect on the value of securities and foreign currency, they may not invest in any of these securities and foreign currency on their own account. The purchase of foreign currencies to cover daily requirements is permitted at any time.
 
-paragraph 3.
+<sup>3</sup> Dealings on one’s own account refer to legal business conducted by members of the Innovation Council or experts on their own account or on the account of a third party or that they arrange for a close person or for which they engage a third party, particularly to cover their identity.
 
-Section 2
+###### Art. 13 Relations to foreign states
 
-Remuneration for Experts
+The members of the Innovation Council may not carry out any official duties for a foreign state and may not take any decorations or titles from foreign authorities.
 
-Art. 4
+###### Art. 14 Premature termination of the contractual relationship by members of the Innovation Council
 
-Individual flat-rate payments
+<sup>1</sup> The members of the Innovation Council may terminate the contract in writing at the end of a given calendar year by giving three months' notice.
 
-1 Experts within the meaning of Article 10 paragraph 2 and SIAA shall only receive
+<sup>2</sup> A termination of the contractual relationship is possible at any time by mutual consent.
 
-individual flat-rate payments in accordance with the following provisions:
+###### Art. 15 Term of the experts’ contractual relationship and premature termination
 
-4
+<sup>1</sup> Experts are elected for a fixed period of time and for a maximum of four years.
 
-a.
+<sup>2</sup> Re-election is possible up to a total of eight service years.
 
-CHF 2,000 a year for accompanying a service provider within the meaning
-of Article 21 RIPA4, including the assessment of their performance;
+<sup>3</sup> Experts who are elected for longer than one year may terminate their contractual relationship prematurely at the end of a given calendar year by giving three months’ notice.
 
-b.
+<sup>4</sup> A termination of the contractual relationship is possible at any time by mutual consent.
 
-CHF 1,000 for assessing (as a speaker or second speaker) a larger, specific
-funding measure spanning several years in the area of knowledge and technology transfer support as per Article 20 paragraph 3 RIPA; such as an
-NTN;
+###### Art. 16 Termination of the contract by the Board of Directors
 
-c.
+If, despite written warning, members of the Innovation Council and experts continue to violate their duties set out in Article 9 paragraphs 5-8 SIAA or in Articles 10–13 of this Ordinance, the Board of Directors may terminate the contractual relationship with them without providing compensation and without adhering to a notice period.
 
-CHF 1,000 for assessing (as a speaker of second speaker) a larger, specific
-funding measure spanning several years in the area of science-based entrepreneurship support and the development of science-based businesses in accordance with Article 20 paragraph 1 or 2 RIPA, such as an awarenessraising module or training module;
+# Section 6 Commencement
 
-d.
+###### Art. 17
 
-CHF 1,000 per year for personally accompanying a specific funding measure
-within the meaning of letters b and c;
-
-e.
-
-CHF 500 for assessing a funding application for an innovation project including a written report (as a speaker or second speaker) and verbally presenSR 420.1
-
-3
-
-420.233
-
-Supporting research and innovation
-
-ting the report to the decision-making body in the form of a telephone or video conference; assessing applications for issuance of an innovation cheque
-is excluded;
-f.
-
-CHF 500 for carrying out on-site assessments of an ongoing or concluded
-innovation project;
-
-g.
-
-CHF 100 for providing a written assessment of an application for the issuance of an innovation cheque;
-
-h.
-
-CHF 500 for providing a written or on-site assessment of a project as part of
-a topic-specific funding programme; if the assessment is particularly timeconsuming and takes more than one day, the Secretariat can double the
-amount;
-
-i.
-
-CHF 250 for providing a written assessment of an application for support for
-next-generation innovators in accordance with Article 22 RIPA;
-
-j.
-
-CHF 500 for making a presentation or an appearance at an event on behalf
-of Innosuisse;
-
-k.
-
-CHF 500 for taking part in Innovation Council meetings, expert committees
-for topic-specific funding programmes or other events organised by Innosuisse such as training or networking measures.
-
-2 Article 2 paragraph 2 applies to the payment procedure.
-
-Art. 5
-
-Maximum remuneration amount
-
-1 The maximum remuneration amounts per expert per year is as follows:
-
-a.
-
-for experts working within the meaning of Article 4 paragraph 1 letter a:
-CHF 45,000;
-
-b.
-
-for other experts: CHF 30,000;
-
-2 If it is not possible to recruit additional experts to implement a time-limited special
-
-programme for reasons relating to quality or time, the Board of Directors may increase the maximum amount set out in paragraph 1 letter b for individual experts to
-a maximum of CHF 45,000. This increase is limited to a maximum of one year.
-
-Section 3
-
-Social Insurance
-
-Art. 6
-
-Tax liability
-
-The statutory contributions for OASIA/InvIA/LECA, UIA and AIA on the fees for
-the members of the Innovation Council and the remuneration of experts are paid in
-equal shares and settled by Innosuisse.
-Art. 7
-
-Occupational pension funds
-
-Members of the Innovation Council and experts are compulsorily insured against the
-economic consequences of old age, death and disability in accordance with the
-4
-
-Innosuisse Remuneration Ordinance
-
-420.233
-
-Pension Regulations of 6 December 20115 of the Federal Pension Fund for Fee
-Recipients if their fee or remuneration reaches the amount applicable for the insurance.
-
-Section 4
-
-Reimbursement of Expenses
-
-Art. 8
-1 Members of the Innovation Council and experts are reimbursed for necessary and
-documented expenses incurred while performing official duties for Innosuisse.
-2 The expenses are reimbursed in accordance with the provisions of the Federal
-
-Ordinance of 3 July 20016 on the Personnel of the Swiss Confederation. The remuneration amount is calculated based on the FDF Ordinance of 6 December 20017 to
-the Federal Personnel Ordinance.
-3 Trips abroad and business-class flights must be approved by the Innosuisse ma-
-
-nagement team in writing beforehand.
-
-4 Reimbursements for expenses are paid against claims in writing. Original copies
-of all appropriate expense receipts must be submitted for the settlement.
-
-Section 5
-
-Other Contractual Terms
-
-Art. 9
-
-Personal fulfilment of the contract
-
-The members of the Innovation Council and experts must personally fulfil the tasks
-they have been assigned to perform.
-Art. 10
-
-Handling of gifts and invitations
-
-1 As part of their contractual relationship with Innosuisse, members of the Innovati-
-
-on Council and experts may not claim, receive or accept promises for any gifts or
-other benefits such as invitations.
-2 The acceptance of customary gifts and invitations not exceeding the market value
-
-of CHF 200 shall not be regarded as a benefit within the meaning of paragraph 1
-unless the member of the Innovation Council or the expert is involved in a procurement or funding process and the benefit is offered by a third party who is affected by
-the outcome of the procurement or funding process.
-3 In the event of any doubt, the chairperson of the Board of Directors shall decide on
-
-whether benefits may be accepted.
-
-5
-6
-7
-
-SR 172.220.141.2
-SR 172.220.111.3
-SR 172.220.111.31
-
-5
-
-420.233
-Art. 11
-
-Supporting research and innovation
-
-Recusal
-
-1 Members of the Innovation Council and experts shall recuse themselves if there is
-
-a conflict of interests. The suspicion of a conflict of interests shall suffice.
-
-2 Reasons for the conflict of interests specifically include special connections or
-
-personal friendship with or hostility towards the natural or legal person participating
-in or affected by a business or a decision process.
-
-3 In the event of any doubt, the chairperson of the Board of Directors shall decide on
-
-the recusal.
-Art. 12
-
-Dealings on one’s own account
-
-1 Members of the Innovation Council and experts may not use or claim any other
-
-advantage from information that is not publicly accessible and of which they become aware of as part of their work for Innosuisse.
-2 If members of the Innovation Council and experts have information that is not
-
-publicly accessible and the disclosure of which may have a foreseeable effect on the
-value of securities and foreign currency, they may not invest in any of these securities and foreign currency on their own account. The purchase of foreign currencies to
-cover daily requirements is permitted at any time.
-3 Dealings on one’s own account refer to legal business conducted by members of
-the Innovation Council or experts on their own account or on the account of a third
-party or that they arrange for a close person or for which they engage a third party,
-particularly to cover their identity.
-
-Art. 13
-
-Relations to foreign states
-
-The members of the Innovation Council may not carry out any official duties for a
-foreign state and may not take any decorations or titles from foreign authorities.
-Art. 14
-
-Premature termination of the contractual relationship by members of
-the Innovation Council
-
-1 The members of the Innovation Council may terminate the contract in writing at
-the end of a given calendar year by giving three months' notice.
-2 A termination of the contractual relationship is possible at any time by mutual
-consent.
-
-Art. 15
-
-Term of the experts’ contractual relationship and premature
-termination
-
-1 Experts are elected for a fixed period of time and for a maximum of four years.
-2 Re-election is possible up to a total of eight service years.
-
-6
-
-Innosuisse Remuneration Ordinance
-
-420.233
-
-3 Experts who are elected for longer than one year may terminate their contractual
-relationship prematurely at the end of a given calendar year by giving three months’
-notice.
-4 A termination of the contractual relationship is possible at any time by mutual
-consent.
-
-Art. 16
-
-Termination of the contract by the Board of Directors
-
-If, despite written warning, members of the Innovation Council and experts continue
-to violate their duties set out in Article 9 paragraphs 5-8 SIAA or in Articles 10–13
-of this Ordinance, the Board of Directors may terminate the contractual relationship
-with them without providing compensation and without adhering to a notice period.
-
-Section 6
-
-Commencement
-
-Art. 17
 This Ordinance comes into force on 1 January 2018.
 
-7
-
-420.233
-
-8
-
-Supporting research and innovation
+[^1]: SR 420.2
+[^2]: Amended by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^3]: Inserted by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^4]: Amended by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^5]: Inserted by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^6]: Amended by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^7]: Repealed by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and with effect from 1 Jan. 2021 (AS 2020 4991).
+[^8]: Amended by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^9]: Repealed by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and with effect from 1 Jan. 2021 (AS 2020 4991).
+[^10]: Amended by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^11]: Inserted by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^12]: Repealed by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and with effect from 1 Jan. 2021 (AS 2020 4991).
+[^13]: Amended by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^14]: Inserted by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^15]: Inserted by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^16]: Amended by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^17]: Amended by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^18]: Amended by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).
+[^19]: SR 172.220.141.2
+[^20]: SR 172.220.111.3
+[^21]: SR 172.220.111.31
+[^22]: Amended by No I of the O of the Board of Directors of Innosuisse of 16 Sept. 2020, approved by the FC on 4 Nov. 2020 and in force since 1 Jan. 2021 (AS 2020 4991).

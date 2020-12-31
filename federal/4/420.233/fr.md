@@ -4,466 +4,218 @@ sr: "420.233"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/737"
 title: "Ordonnance du 20 septembre 2017 de l'Agence suisse pour l'encouragement de l'innovation sur les honoraires et autres conditions contractuelles des membres du conseil de l'innovation et sur les indemnités des experts (Ordonnance sur les indemnités d'Innosuisse)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/737/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-737-20180101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/737/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-737-20210101-fr-xml-12.xml"
+format: "akn"
 ---
 
-Ordonnance
-
 420.233
 
-de l’Agence suisse pour l’encouragement de l’innovation
-sur les honoraires et autres conditions contractuelles des membres
-du conseil de l’innovation et sur les indemnités des experts
+Ordonnance<br>de l’Agence suisse pour l’encouragement de l’innovation sur les honoraires et autres conditions contractuelles des membres du conseil de l’innovation et sur les indemnités des experts
+
 (Ordonnance sur les indemnités d’Innosuisse)
-du 20 septembre 2017 (Etat le 1er janvier 2018)
+
+du 20 septembre 2017 (État le 1<sup>er</sup> janvier 2021)
+
 approuvée par le Conseil fédéral le 15 novembre 2017
 
-Le conseil d’administration de l’Agence suisse pour l’encouragement de
-l’innovation (Innosuisse),
-vu l’art. 7, al. 1, let. k, de la loi du 17 juin 2016 sur Innosuisse (LASEI)1,
+Le conseil d’administration de l’Agence suisse pour l’encouragement de l’innovation (Innosuisse),
+
+vu l’art. 7, al. 1, let. k, de la loi du 17 juin 2016 sur Innosuisse (LASEI)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Honoraires des membres du conseil de l’innovation
 
-Honoraires des membres du conseil de l’innovation
+###### Art. 1 Forfait de base
 
-Art. 1
+<sup>1</sup> Les membres du conseil de l’innovation ont droit à un forfait de base de 20 000 francs par an. Le forfait de base couvre un taux d’occupation de 10 % sur un temps complet rétribué à hauteur de 200 000 francs.
 
-Forfait de base
+<sup>2</sup>
 
-1 Les membres du conseil de l’innovation ont droit à un forfait de base de 20 000
+Le forfait de base compense les travaux suivants, pour autant que ces derniers ne donnent pas expressément lieu à un forfait par cas:[^2]
 
-francs par an. Le forfait de base couvre un taux d’occupation de 10 % sur un temps
-complet rétribué à hauteur de 200 000 francs.
-2 Le forfait de base compense les travaux suivants:
+- a. la participation aux séances ordinaires et extraordinaires d’Innosuisse;
+- a<sup>bis</sup>.[^3] le travail de préparation et de suivi des séances;
+- b.[^4] l’évaluation et le suivi de 30 projets d’innovation au plus;
+- b<sup>bis</sup>.[^5] l’évaluation et le suivi d’autres projets d’encouragement;
+- c.[^6] toutes les mesures prises en rapport avec la nomination d’experts, de *coachs* et de mentors;
+- d. le développement de propositions concernant la stratégie d’encouragement et des instruments d’encouragement à l’intention du conseil d’administration ainsi que les activités déployées dans le cadre de l’élaboration du programme pluriannuel à l’intention du conseil d’administration;
+- e. les activités déployées dans le cadre de la compétence du conseil de l’innovation d’édicter des dispositions d’exécution selon l’art. 10, al. 1, let. f, LASEI;
+- f.[^7] ...
 
-a.
+<sup>3</sup>
 
-la participation aux séances ordinaires et extraordinaires d’Innosuisse;
+Le forfait de base est augmenté de 5000 francs par an pour chacune des fonctions ci-après confiées à un membre du conseil de l’innovation en sus de ses tâches ordinaires:
 
-b.
+- a. fonction dirigeante au conseil de l’innovation;
+- b. membre d’un comité décidant de demandes de contribution et de mesures d’encouragement; est exclue la qualité de membre d’une unité thématique ordinaire ou d’une unité constituée ad hoc et de manière non permanente.[^8]
 
-l’évaluation et le suivi de projets d’innovation et d’autres projets d’encouragement, pour autant que ces derniers ne donnent pas expressément lieu à un
-forfait par cas;
+<sup>4</sup> ...[^9]
 
-c.
+<sup>5</sup> Le forfait de base est versé en deux tranches par an, chaque tranche se rapportant au semestre écoulé.
 
-toutes les mesures prises en rapport avec la nomination d’experts selon
-l’art. 10, al. 2, LASEI et de prestataires au sens de l’art. 21 de la loi fédérale
-du 14 décembre 2012 sur l’encouragement de la recherche et de l’innovation
-(LERI)2;
+###### Art. 2 Forfaits par cas
 
-d.
+<sup>1</sup>
 
-le développement de propositions concernant la stratégie d’encouragement
-et des instruments d’encouragement à l’intention du conseil d’administration
-ainsi que les activités déployées dans le cadre de l’élaboration du programme pluriannuel à l’intention du conseil d’administration;
+En sus du forfait de base, les membres du conseil de l’innovation ont droit à un forfait par cas pour les prestations ci-dessous effectivement fournies:
 
-e.
+- a. 2000 francs par an en qualité de membre d’un comité spécial sans compétences décisionnelles propres et constitué par le conseil de l’innovation pour une durée déterminée; le forfait est réduit en proportion si la prestation dure moins d’un an;
+- b. 500 francs pour la participation à une séance d’un jury sans compétences décisionnelles propres et avec une composition variable, en vue de préparer des décisions; le forfait est fixé à 1000 francs si la durée de présence est d’au moins cinq heures;
+- c. 500 francs pour donner une conférence ou pour une autre apparition publique sur mandat d’Innosuisse; le forfait est fixé à 1000 francs si la durée de présence nécessaire est d’au moins cinq heures;
+- d. 100 francs pour l’évaluation et le suivi d’un projet d’innovation à partir du 31<sup>e</sup> projet par année civile;
+- e. forfaits par cas en vertu de l’art. 4, al. 1, let. a à g, pour l’évaluation d’une demande ou d’une mesure d’encouragement;
+- f. 500 à 1000 francs, selon la décision du directeur d’Innosuisse, pour l’exécution par certains membres du conseil de l’innovation de tâches spéciales isolées, non couvertes par les autres forfaits par cas ni par une augmentation des forfaits de base*.*[^10]
 
-les activités déployées dans le cadre de la compétence du conseil de l’innovation d’édicter des dispositions d’exécution selon l’art. 10, al. 1, let. f,
-LASEI;
+<sup>1bis</sup> La préparation et le suivi de tâches pour lesquelles un forfait par cas est versé sont réputés indemnisés par le forfait par cas.[^11]
 
-RO 2017 6643
-1
-RS 420.2
-2
-RS 420.1
+<sup>2</sup> Les forfaits par cas sont versés en deux tranches par an, chaque tranche se rapportant au semestre écoulé. Les membres du conseil de l’innovation présentent à cet effet à Innosuisse une liste détaillée des prestations fournies, à des fins de contrôle.
 
-1
+###### Art. 3 Montant maximal de l’indemnité
 
-420.233
-f.
+<sup>1</sup> Le montant total de l’indemnité composée de l’indemnité de base et des indemnités par cas ne peut dépasser 40 000 francs par an pour un membre du conseil de l’innovation.
 
-Encouragement de la recherche et de l’innovation
+<sup>2</sup> ...[^12]
 
-les conférences données pour Innosuisse ou d’autres apparitions publiques à
-la demande d’Innosuisse.
+# Section 2 Indemnité des experts
 
-3 Le forfait de base est augmenté de 5000 francs par an pour chacune des fonctions
+###### Art. 4 Forfaits par cas
 
-ci-après que le conseil d’administration confie à un membre du conseil de l’innovation en sus de ses tâches ordinaires:
-a.
+<sup>1</sup>
 
-fonction dirigeante au conseil de l’innovation;
+Les experts visés à l’art. 10, al. 2, LASEI touchent uniquement des forfaits par cas selon les dispositions suivantes:
 
-b.
+- a. 1000 francs pour l’évaluation initiale d’une mesure d’encouragement spécifique majeure conçue sur plusieurs années;
+- b. 500 francs pour l’évaluation initiale d’une demande de contribution à un projet d’innovation ou à une manifestation professionnelle thématique;
+- c. 100 francs pour l’évaluation initiale d’une demande de chèque d’innovation et l’évaluation de rapports intermédiaires et finaux portant sur les chèques d’innovation;
+- d. 250 francs pour l’évaluation initiale d’une demande ou d’une mesure d’encouragement qui n’est pas visée aux let. a à c;
+- e. 250 francs pour l’examen de conditions concernant tous types de mesures d’encouragement, l’évaluation de rapports intermédiaires concernant le *coaching* et l’évaluation de rapports intermédiaires et finaux portant sur les projets d’innovation;
+- f. 500 francs pour l’évaluation sur site de mesures d’encouragement en cours ou terminées; le forfait est fixé à 1000 francs si la durée de présence nécessaire est d’au moins cinq heures;
+- g. 500 francs pour les évaluations intermédiaires et finales qui ne sont pas visées aux let. c, e ou f; le secrétariat d’Innosuisse peut doubler ce montant si l’évaluation s’avère particulièrement complexe;
+- h. 50 francs pour des éclaircissements nécessaires à la poursuite de mesures d’encouragement et qui ne sont pas menés selon les let. a à g;
+- i. 100 francs pour des explications orales données au demandeur sur les évaluations;
+- j. 500 francs pour donner une conférence ou pour une autre apparition publique sur mandat d’Innosuisse et pour la participation à des réunions et à des manifestations, pour autant que la présence soit nécessaire à l’accomplissement des tâches; le forfait est fixé à 1000 francs si la durée de présence nécessaire est d’au moins cinq heures;
+- k. 500 à 1000 francs, selon la décision du directeur d’Innosuisse, pour l’évaluation des qualifications de *coachs* et de mentors ou pour l’accomplissement de tâches spéciales similaires non couvertes par les autres forfaits par cas.[^13]
 
-membre d’un comité de pilotage ou d’évaluation de programmes d’encouragement thématiques d’Innosuisse selon l’art. 7, al. 3, LERI tels que Bridge
-(programme commun réalisé conjointement avec le Fonds national suisse,
-FNS) ou le programme d’encouragement Energie;
+<sup>1bis</sup> L’évaluation initiale au sens de l’al. 1, let. a à d, comprend un rapport d’expertise écrit et, éventuellement, une explication orale de cette évaluation devant l’organe de décision.[^14]
 
-c.
+<sup>1ter</sup> La préparation et le suivi des tâches visées à l’al. 1 sont réputés indemnisés par le forfait par cas.[^15]
 
-représentation officielle des intérêts suisses dans des organisations ou enceintes internationales dans le domaine de l’encouragement de l’innovation
-selon l’art. 28, al. 2, let. c.
+<sup>2</sup> Les modalités de versement sont régies par l’art. 2, al. 2.
 
-4 La majoration du forfait de base selon l’al. 3 peut être sollicitée au maximum deux
+###### Art. 5[^16] Montant maximal de l’indemnité
 
-fois par an et par personne.
-5 Le forfait de base est versé en deux tranches par an, chaque tranche se rapportant
+<sup>1</sup>
 
-au semestre écoulé.
-Art. 2
+Le montant maximal des indemnités touchées par un expert est de:
 
-Forfaits par cas
+- a. 30 000 francs par an;
+- b. 45 000 francs par an pour les experts qui disposent d’une expertise particulière impossible à obtenir en engageant d’autres experts.
 
-1 En sus du forfait de base, les membres du conseil de l’innovation ont droit à un
+<sup>2</sup> Lorsque le recrutement d’experts supplémentaires pour la réalisation d’un programme spécial temporaire n’est pas possible pour des raisons de qualité ou de temps, le conseil d’administration peut porter à 45 000 francs par an pour tous les experts le montant maximal de l’indemnité en limitant cette mesure à une année au plus.
 
-forfait par cas pour les prestations ci-dessous effectivement fournies:
+# Section 3 Assurances sociales
 
-3
+###### Art. 6[^17] Obligation de cotiser
 
-2
+Les cotisations légales sur les honoraires des membres du conseil de l’innovation et les indemnités des experts dues en vertu de la LAVS / LAI / LAPG et de la LACI sont prises en charge de manière paritaire, celles dues en vertu de la LAA sont prises en charge conformément aux règles applicables au personnel d’Innosuisse ; le décompte est établi par Innosuisse.
 
-a.
+###### Art. 7[^18] Prévoyance professionnelle
 
-1000 francs pour la participation à un comité d’évaluation d’une mesure
-d’encouragement spécifique majeure conçue sur plusieurs années dans le
-domaine du soutien au transfert de savoir et de technologie selon l’art. 20,
-al. 3, LERI3, par exemple un réseau thématique national (RTN);
+Les membres du conseil de l’innovation et les experts sont assurés obligatoirement contre les conséquences économiques de la vieillesse, du décès et de l’invalidité selon les dispositions du règlement de prévoyance du 6 décembre 2011 pour les bénéficiaires d’honoraires de la caisse de prévoyance de la Confédération[^19], pour autant que les conditions légales soient réunies.
 
-b.
+# Section 4 Remboursement des frais
 
-1000 francs pour la participation à un comité d’évaluation d’une mesure
-d’encouragement spécifique majeure conçue sur plusieurs années dans le
-domaine du soutien à l’entrepreneuriat basé sur la science et du soutien à la
-création et au développement d’entreprises dont les activités sont basées sur
-la science selon l’art. 20, al. 1 et 2, LERI, par exemple un module de sensibilisation et de formation;
+###### Art. 8
 
-c.
+<sup>1</sup> Les membres du conseil de l’innovation et les experts ont droit au remboursement des frais attestés et nécessaires à l’exécution des fonctions officielles pour Innosuisse.
 
-1000 francs par an pour le suivi personnel d’une mesure d’encouragement
-spécifique au sens des let. a et b;
+<sup>2</sup> Les frais sont remboursés selon les dispositions de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^20]. Le montant des indemnités est fixé selon l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération[^21].
 
-d.
+<sup>3</sup> Les voyages à l’étranger et les billets d’avion en classe affaires sont sujets à l’approbation préalable écrite de la direction d’Innosuisse.
 
-500 francs pour l’évaluation (rôle de rapporteur ou de co-rapporteur) d’une
-demande de contribution à un projet d’innovation, à l’exclusion d’une demande de chèque d’innovation;
+<sup>4</sup> Les frais sont remboursés sur la base d’une note de frais. Les pièces justificatives doivent être jointes à la note de frais.[^22]
 
-e.
+# Section 5 Autres conditions contractuelles
 
-500 francs pour l’inspection sur site d’un projet d’innovation en cours ou
-terminé;
+###### Art. 9 Exécution personnelle du mandat
 
-RS 420.1
+Les membres du conseil de l’innovation et les experts exécutent personnellement les tâches qui leur sont confiées en vertu de leur nomination.
 
-O sur les indemnités d’Innosuisse
+###### Art. 10 Acceptation de dons et d’invitations
 
-420.233
+<sup>1</sup> Les membres du conseil de l’innovation ainsi que les experts ne doivent, dans le cadre de leur fonction pour Innosuisse, ni accepter, ni solliciter ou se faire promettre des dons ou autres avantages tels que des invitations pour eux-mêmes ou pour d’autres personnes.
 
-f.
+<sup>2</sup> L’acceptation de dons en nature de faible importance conformes aux usages sociaux, dont la valeur marchande n’excède pas 200 francs, n’est pas considérée comme un avantage au sens de l’al. 1, sauf si les membres du conseil de l’innovation et les experts participent à un processus d’acquisition ou d’encouragement et que l’avantage est offert par une personne tierce concernée par ledit processus.
 
-250 francs pour l’évaluation (rôle de rapporteur ou de co-rapporteur) d’une
-demande de contribution dans le domaine de l’encouragement de la relève
-selon l’art. 22 LERI;
+<sup>3</sup> En cas de doute, le président du conseil d’administration décide si l’avantage peut être accepté ou non.
 
-g.
+###### Art. 11 Récusation
 
-500 à 1000 francs, sur proposition de la direction, pour l’évaluation de programmes d’encouragement thématiques ou l’accomplissement de tâches
-spéciales similaires non couvertes par les autres forfaits par cas.
+<sup>1</sup> Les membres du conseil de l’innovation et les experts se récusent lorsqu’ils risquent d’être partiaux dans une affaire. L’apparence de partialité suffit à motiver la récusation.
 
-2 Les forfaits par cas sont versés en deux tranches par an, chaque tranche se rappor-
+<sup>2</sup> Est réputée être un motif de partialité notamment toute relation de proximité particulière, d’amitié ou d’inimitié personnelle avec une personne physique ou morale impliquée dans un dossier ou participant à un processus de décision ou concernée par celui-ci.
 
-tant au semestre écoulé. Les membres du conseil de l’innovation présentent à cet
-effet à Innosuisse une liste détaillée des prestations fournies, à des fins de contrôle.
-Art. 3
+<sup>3</sup> En cas de doute, le président du conseil d’administration tranche.
 
-Montant maximal de l’indemnité
+###### Art. 12 Opérations pour compte propre
 
-1 Le montant total de l’indemnité composée de l’indemnité de base et des indemnités
+<sup>1</sup> Les membres du conseil de l’innovation et les experts ne doivent pas utiliser des informations non rendues publiques dont ils ont eu connaissance dans l’exercice de leur fonction pour Innosuisse en vue d’obtenir des avantages pour eux-mêmes ou pour un tiers.
 
-par cas ne peut dépasser 40 000 francs par an pour un membre du conseil de
-l’innovation.
-2 Le montant maximal est majoré dans les cas visés à l’art. 1, al. 3.
+<sup>2</sup> Les membres du conseil de l’innovation et les experts qui disposent d’informations non rendues publiques dont la divulgation peut influencer le cours de valeurs mobilières et de devises de manière prévisible n’ont pas le droit d’effectuer des opérations pour compte propre sur ces valeurs mobilières ou sur ces devises. Les achats de devises visant à couvrir les besoins journaliers sont autorisés en tout temps.
 
-Section 2
+<sup>3</sup> Par opération pour compte propre, on entend toute transaction juridique que les membres du conseil de l’innovation et les experts réalisent en leur nom propre, que ce soit pour leur propre compte ou pour celui d’un tiers, organisent pour des proches ou font réaliser par un tiers, notamment pour cacher leur propre identité.
 
-Indemnité des experts
+###### Art. 13 Relations avec des États étrangers
 
-Art. 4
+Il est interdit aux membres du conseil de l’innovation d’exercer des fonctions officielles pour un État étranger et d’accepter des titres et des décorations octroyés par des autorités étrangères.
 
-Forfaits par cas
+###### Art. 14 Résiliation avant terme des rapports contractuels des membres du conseil de l’innovation
 
-1 Les experts visés à l’art. 10, al. 2, LASEI touchent uniquement des forfaits par cas
+<sup>1</sup> Les membres du conseil de l’innovation peuvent résilier leur contrat par écrit pour la fin d’une année civile avec un préavis de trois mois.
 
-selon les dispositions suivantes:
+<sup>2</sup> Les rapports contractuels peuvent être résiliés en tout temps d’un commun accord.
 
-4
+###### Art. 15 Durée et résiliation avant terme des rapports contractuels des experts
 
-a.
+<sup>1</sup> Les experts sont nommés pour une durée déterminée, pour quatre ans au plus.
 
-2000 francs par an pour le suivi d’un prestataire au sens de l’art. 21 LERI4, y
-compris l’évaluation de la prestation;
+<sup>2</sup> Les rapports contractuels peuvent être reconduits jusqu’à une durée maximale totale de huit ans.
 
-b.
+<sup>3</sup> Les experts qui sont nommés pour plus d’un an peuvent résilier leur contrat pour la fin d’une année civile avec un préavis de trois mois.
 
-1000 francs pour l’évaluation (rôle de rapporteur ou de co-rapporteur) d’une
-mesure d’encouragement spécifique majeure conçue sur plusieurs années
-dans le domaine du soutien au transfert de savoir et de technologie selon
-l’art. 20, al. 3, LERI, par exemple un RTN;
+<sup>4</sup> Les rapports contractuels peuvent être résiliés en tout temps d’un commun accord.
 
-c.
+###### Art. 16 Résiliation du contrat par le conseil d’administration
 
-1000 francs pour l’évaluation (rôle de rapporteur ou de co-rapporteur) d’une
-mesure d’encouragement spécifique majeure conçue sur plusieurs années
-dans le domaine du soutien à l’entrepreneuriat basé sur la science et du soutien à la création et au développement d’entreprises dont les activités sont
-basées sur la science selon l’art. 20, al. 1 et 2, LERI, par exemple un module
-de sensibilisation et de formation;
+Lorsqu’un membre du conseil de l’innovation ou un expert, malgré un avertissement écrit, viole de manière répétée ses obligations selon l’art. 9, al. 5 à 8, LASEI ou les art. 10 à 13 de la présente ordonnance, le conseil d’administration peut mettre fin aux rapports contractuels sans délai de résiliation et sans indemnisation.
 
-d.
+# Section 6 Entrée en vigueur
 
-1000 francs par an pour le suivi personnel d’une mesure d’encouragement
-spécifique selon les let. b et c;
+###### Art. 17
 
-e.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 
-500 francs pour l’évaluation d’une demande de contribution à un projet
-d’innovation, y compris la rédaction d’une évaluation écrite (rôle de rapporteur ou de co-rapporteur) et sa défense orale devant l’organe de décision
-
-RS 420.1
-
-3
-
-420.233
-
-Encouragement de la recherche et de l’innovation
-
-dans le cadre d’une conférence téléphonique ou vidéoconférence, à l’exclusion d’une demande de chèque d’innovation;
-f.
-
-500 francs pour une inspection sur site d’un projet d’innovation en cours ou
-terminé;
-
-g.
-
-100 francs pour l’évaluation écrite d’une demande de chèque d’innovation;
-
-h.
-
-500 francs pour l’évaluation écrite ou sur site d’un projet dans le cadre d’un
-programme d’encouragement thématique; le secrétariat peut doubler le montant pour les évaluations particulièrement complexes prenant plus d’une
-journée;
-
-i.
-
-250 francs pour l’évaluation écrite d’une requête dans le domaine de
-l’encouragement de la relève selon l’art. 22 LERI;
-
-j.
-
-500 francs pour chaque conférence donnée ou chaque autre apparition publique sur demande d’Innosuisse;
-
-k.
-
-500 francs pour la participation à des séances du conseil de l’innovation, à
-des comités d’experts de programmes d’encouragement thématiques ou à
-d’autres réunions organisées par Innosuisse, telles que des séances de formation ou de réseautage.
-
-2 Les modalités de versement sont régies par l’art. 2, al. 2.
-
-Art. 5
-
-Montant maximal de l’indemnité
-
-1 Le montant total des indemnités touchées par un expert est de:
-
-a.
-
-45 000 francs par an pour les experts qui exercent les activités visées à
-l’art. 4, al. 1, let. a;
-
-b.
-
-30 000 francs par an pour les autres experts.
-
-2 Lorsque le recrutement d’experts supplémentaires pour la réalisation d’un pro-
-
-gramme spécial temporaire n’est pas possible pour des raisons de qualité ou de
-temps, le conseil d’administration peut porter à 45 000 francs le montant maximal au
-sens de l’al. 1, let. b, pour certains experts. La majoration est limitée à une année au
-maximum.
-
-Section 3
-
-Assurances sociales
-
-Art. 6
-
-Obligation de cotiser
-
-Les cotisations légales sur les honoraires des membres du conseil de l’innovation et
-les indemnités des experts dues en vertu de la LAVS/LAI/LAPG, de la LACI et de
-la LAA sont prises en charge de manière paritaire, le décompte étant établi par
-Innosuisse.
-
-4
-
-O sur les indemnités d’Innosuisse
-
-Art. 7
-
-420.233
-
-Prévoyance professionnelle
-
-Les membres du conseil de l’innovation ainsi que les experts sont assurés obligatoirement contre les conséquences économiques de la vieillesse, du décès et de l’invalidité selon les dispositions du règlement de prévoyance du 6 décembre 2011 pour
-les bénéficiaires d’honoraires de la caisse de prévoyance de la Confédération5, pour
-autant que leurs honoraires ou indemnités atteignent le montant déterminant pour
-l’assurance.
-
-Section 4
-
-Remboursement des frais
-
-Art. 8
-1 Les membres du conseil de l’innovation et les experts ont droit au remboursement
-
-des frais attestés et nécessaires à l’exécution des fonctions officielles pour Innosuisse.
-2 Les frais sont remboursés selon les dispositions de l’ordonnance du 3 juillet 2001
-
-sur le personnel de la Confédération6. Le montant des indemnités est fixé selon
-l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel
-de la Confédération7.
-3 Les voyages à l’étranger et les billets d’avion en classe affaires sont sujets à
-
-l’approbation préalable écrite de la direction d’Innosuisse.
-4 Les frais sont remboursés sur la base d’une note de frais. Les pièces justificatives
-
-originales doivent être jointes à la note de frais.
-
-Section 5
-
-Autres conditions contractuelles
-
-Art. 9
-
-Exécution personnelle du mandat
-
-Les membres du conseil de l’innovation et les experts exécutent personnellement les
-tâches qui leur sont confiées en vertu de leur nomination.
-Art. 10
-
-Acceptation de dons et d’invitations
-
-1 Les membres du conseil de l’innovation ainsi que les experts ne doivent, dans le
-
-cadre de leur fonction pour Innosuisse, ni accepter, ni solliciter ou se faire promettre
-des dons ou autres avantages tels que des invitations pour eux-mêmes ou pour
-d’autres personnes.
-2 L’acceptation de dons en nature de faible importance conformes aux usages so-
-
-ciaux, dont la valeur marchande n’excède pas 200 francs, n’est pas considérée
-comme un avantage au sens de l’al. 1, sauf si les membres du conseil de l’innovation
-5
-6
-7
-
-RS 172.220.141.2
-RS 172.220.111.3
-RS 172.220.111.31
-
-5
-
-420.233
-
-Encouragement de la recherche et de l’innovation
-
-et les experts participent à un processus d’acquisition ou d’encouragement et que
-l’avantage est offert par une personne tierce concernée par ledit processus.
-3 En cas de doute, le président du conseil d’administration décide si l’avantage peut
-
-être accepté ou non.
-Art. 11
-
-Récusation
-
-1 Les membres du conseil de l’innovation et les experts se récusent lorsqu’ils ris-
-
-quent d’être partiaux dans une affaire. L’apparence de partialité suffit à motiver la
-récusation.
-2 Est réputée être un motif de partialité notamment toute relation de proximité parti-
-
-culière, d’amitié ou d’inimitié personnelle avec une personne physique ou morale
-impliquée dans un dossier ou participant à un processus de décision ou concernée
-par celui-ci.
-3 En cas de doute, le président du conseil d’administration tranche.
-
-Art. 12
-
-Opérations pour compte propre
-
-1 Les membres du conseil de l’innovation et les experts ne doivent pas utiliser des
-
-informations non rendues publiques dont ils ont eu connaissance dans l’exercice de
-leur fonction pour Innosuisse en vue d’obtenir des avantages pour eux-mêmes ou
-pour un tiers.
-2 Les membres du conseil de l’innovation et les experts qui disposent d’informations
-
-non rendues publiques dont la divulgation peut influencer le cours de valeurs mobilières et de devises de manière prévisible n’ont pas le droit d’effectuer des opérations pour compte propre sur ces valeurs mobilières ou sur ces devises. Les achats de
-devises visant à couvrir les besoins journaliers sont autorisés en tout temps.
-3 Par opération pour compte propre, on entend toute transaction juridique que les
-
-membres du conseil de l’innovation et les experts réalisent en leur nom propre, que
-ce soit pour leur propre compte ou pour celui d’un tiers, organisent pour des proches
-ou font réaliser par un tiers, notamment pour cacher leur propre identité.
-Art. 13
-
-Relations avec des États étrangers
-
-Il est interdit aux membres du conseil de l’innovation d’exercer des fonctions officielles pour un État étranger et d’accepter des titres et des décorations octroyés par
-des autorités étrangères.
-Art. 14
-
-Résiliation avant terme des rapports contractuels des membres
-du conseil de l’innovation
-
-1 Les membres du conseil de l’innovation peuvent résilier leur contrat par écrit pour
-
-la fin d’une année civile avec un préavis de trois mois.
-2 Les rapports contractuels peuvent être résiliés en tout temps d’un commun accord.
-
-6
-
-O sur les indemnités d’Innosuisse
-
-Art. 15
-
-420.233
-
-Durée et résiliation avant terme des rapports contractuels des experts
-
-1 Les experts sont nommés pour une durée déterminée, pour quatre ans au plus.
-2 Les rapports contractuels peuvent être reconduits jusqu’à une durée maximale
-
-totale de huit ans.
-3 Les experts qui sont nommés pour plus d’un an peuvent résilier leur contrat pour la
-
-fin d’une année civile avec un préavis de trois mois.
-4 Les rapports contractuels peuvent être résiliés en tout temps d’un commun accord.
-
-Art. 16
-
-Résiliation du contrat par le conseil d’administration
-
-Lorsqu’un membre du conseil de l’innovation ou un expert, malgré un avertissement
-écrit, viole de manière répétée ses obligations selon l’art. 9, al. 5 à 8, LASEI ou les
-art. 10 à 13 de la présente ordonnance, le conseil d’administration peut mettre fin
-aux rapports contractuels sans délai de résiliation et sans indemnisation.
-
-Section 6
-
-Entrée en vigueur
-
-Art. 17
-La présente ordonnance entre en vigueur le 1er janvier 2018.
-
-7
-
-420.233
-
-8
-
-Encouragement de la recherche et de l’innovation
+[^1]: RS 420.2
+[^2]: Nouvelle teneur selon le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^3]: Introduite par le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^4]: Nouvelle teneur selon le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^5]: Introduite par le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^6]: Nouvelle teneur selon le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^7]: Abrogée par le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et avec effet au 1er janv. 2021 (RO 2020 4991).
+[^8]: Nouvelle teneur selon le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^9]: Abrogé par le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et avec effet au 1er janv. 2021 (RO 2020 4991).
+[^10]: Nouvelle teneur selon le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^11]: Introduit par le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^12]: Abrogé par le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et avec effet au 1er janv. 2021 (RO 2020 4991).
+[^13]: Nouvelle teneur selon le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^14]: Introduit par le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^15]: Introduit par le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^16]: Nouvelle teneur selon le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^17]: Nouvelle teneur selon le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^18]: Nouvelle teneur selon le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
+[^19]: RS 172.220.141.2
+[^20]: RS 172.220.111.3
+[^21]: RS 172.220.111.31
+[^22]: Nouvelle teneur selon le ch. I de l’O du conseil d’administration d’Innosuisse du 16 sept. 2020, approuvée par le CF le 4 nov. 2020 et en vigueur depuis le 1er janv. 2021 (RO 2020 4991).
