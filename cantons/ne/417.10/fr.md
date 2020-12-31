@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "417.10"
 title: "Loi sur le sport"
 lang: "fr"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/62543/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194339/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11824"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ octobre
 
 Loi
 sur le sport (LSport)
+
+État au
+1er janvier 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 5, alinéa 1 lettre p de la Constitution de la République et Canton de
@@ -37,8 +40,8 @@ véhiculent et de leur importance éducative, sociale et culturelle.
 
 Subsidiarité
 
-Art. 2 1La pratique du sport et de l'activité physique relève prioritairement de
-la responsabilité individuelle.
+Art. 2 1La pratique du sport et de l'activité physique relève prioritairement de la
+responsabilité individuelle.
 2
 
 Le canton et les communes n'interviennent qu'à titre subsidiaire et de manière
@@ -65,14 +68,9 @@ c) éducation physique et sportive (EPS), l’ensemble des pratiques corporelles
 et sportives enseignées dans le cadre scolaire et de la formation
 postobligatoire visant à l’entretien et l’amélioration des qualités physiques
 ainsi qu’à l’éducation à la santé et à la gestion de la vie physique et sociale;
-
-o
-
-FO 2013 N 42
-1)
-RSN 101
-2)
-RS 415.0
+FO 2013 No 42
+1) RSN 101
+2) RS 415.0
 
 1
 
@@ -81,25 +79,25 @@ d) disciplines sportives, les sports reconnus notamment par Swiss Olympic et
 l'Office fédéral du sport, y compris le sport handicap;
 e) entités sportives, les associations et sociétés sportives, les clubs sportifs,
 ainsi que les autres groupements sportifs;
-f) J+S, l'ensemble des activités reconnues par Jeunesse+Sport, pratiquées
-par les jeunes de cinq à vingt ans;
+f) J+S, l'ensemble des activités reconnues par Jeunesse+Sport, pratiquées par
+les jeunes de cinq à vingt ans;
 g) installations sportives, les infrastructures et surfaces aménagées situées
 dans une zone de sport (salle de sport, stade, place de jeux, piscine, terrain
 de sport, téléski, pistes sportives, etc.) rendant possible l’exercice d’un ou
 plusieurs sports;
-h) sport des adultes, l'ensemble des activités pratiquées par les adultes de
-vingt ans et plus, notamment dans le cadre du programme "Sport des
-adultes" (ESA) de la Confédération, et de Pro Senectute;
+h) sport des adultes, l'ensemble des activités pratiquées par les adultes de vingt
+ans et plus, notamment dans le cadre du programme "Sport des adultes"
+(ESA) de la Confédération, et de Pro Senectute;
 i) sport pour tous, le sport pratiqué en dehors de toute structure associative et
 qui comprend notamment le sport populaire et le sport de loisir;
 j) encourager, lorsqu'un appui est demandé au canton ou aux communes, ces
 derniers étant en principe prêts à répondre favorablement, dans la mesure
 de leurs pouvoirs et de leurs moyens;
 k) inciter, lorsque le canton ou les communes interviennent pour encourager
-des partenaires à lancer des projets, en vertu de leurs pouvoirs et/ou de
-leurs moyens;
-l) soutenir, lorsque le canton ou les communes peuvent, dans la limite de
-leurs pouvoirs et de leurs moyens, fournir des prestations et/ou des appuis
+des partenaires à lancer des projets, en vertu de leurs pouvoirs et/ou de leurs
+moyens;
+l) soutenir, lorsque le canton ou les communes peuvent, dans la limite de leurs
+pouvoirs et de leurs moyens, fournir des prestations et/ou des appuis
 financiers, selon les disponibilités budgétaires;
 m) promouvoir, lorsque le canton ou les communes cherchent activement à
 développer ou à mener au succès un projet relevant du domaine du sport.
@@ -110,21 +108,21 @@ Section 1: Généralités
 Conseil d'Etat
 
 Art. 5 1Le Conseil d'Etat exerce la haute surveillance sur les interventions du
-canton et des communes dans les domaines du sport et de l'éducation
-physique et sportive, dont il définit la politique générale, en collaboration avec
-les communes.
+canton et des communes dans les domaines du sport et de l'éducation physique
+et sportive, dont il définit la politique générale, en collaboration avec les
+communes.
 2
 
 Il est chargé notamment:
 
-a) de veiller à l'application de la législation fédérale en matière de sport et de
-la présente loi;
+a) de veiller à l'application de la législation fédérale en matière de sport et de la
+présente loi;
 b) d'appliquer les principes régissant la répartition des subventions fédérales;
 c) d'adopter le concept cantonal du sport;
 d) de nommer les membres de la commission cantonale des sports;
 e) de régler les compétences en matière d'enseignement de l'éducation
-physique et sportive pour toutes les écoles publiques et privées (ci-après:
-les écoles);
+physique et sportive pour toutes les écoles publiques et privées (ci-après: les
+écoles);
 f) d'édicter les dispositions d'application dans un règlement d'exécution.
 
 2
@@ -136,8 +134,8 @@ Il agit par l'intermédiaire du Département de la justice, de la sécurité et 
 culture (ci-après: le département).
 Département
 
-Art. 6 1Le département veille à l'application de la législation fédérale en
-matière de sport et de la présente loi.
+Art. 6 1Le département veille à l'application de la législation fédérale en matière
+de sport et de la présente loi.
 2
 
 Il coordonne les dispositions prises par les services de l'administration
@@ -166,11 +164,11 @@ Il exerce notamment les tâches suivantes:
 
 a) veiller à l'application de la présente loi et au respect du concept cantonal du
 sport;
-b) promouvoir le sport sous toutes ses formes et à tous les niveaux de
-pratique en tant que vecteur d'une meilleure santé de la population, de
-meilleures relations entre ses membres et d'intégration;
-c) assurer le lien entre les divers acteurs du sport que sont la Confédération,
-le canton, les communes, les écoles et les entités sportives;
+b) promouvoir le sport sous toutes ses formes et à tous les niveaux de pratique
+en tant que vecteur d'une meilleure santé de la population, de meilleures
+relations entre ses membres et d'intégration;
+c) assurer le lien entre les divers acteurs du sport que sont la Confédération, le
+canton, les communes, les écoles et les entités sportives;
 d) encourager la formation en matière de sport, notamment en assurant la
 formation des coordinateurs et coordinatrices de sport;
 e) orienter et informer le public en matière de sport;
@@ -181,8 +179,7 @@ cadre de la construction et du développement des installations sportives;
 h) participer à l'élaboration et à la promotion du concept "Sports-Arts-Etudes et
 Formation" en collaboration avec les services de l'enseignement obligatoire
 et postobligatoire;
-i) assumer la responsabilité et toutes les tâches du canton en relation avec
-J+S;
+i) assumer la responsabilité et toutes les tâches du canton en relation avec J+S;
 j) offrir la possibilité aux écoles d'organiser des camps de sports à des coûts
 accessibles;
 k) soutenir les organisateurs de manifestations sportives suprarégionales ou
@@ -191,12 +188,11 @@ dans la mesure des moyens à disposition, par un appui technique et
 logistique;
 l) administrer les fonds provenant de la Confédération, du canton ou de toute
 autre source;
-
+m) exercer toutes les compétences qui ne sont pas attribuées à une autre
+autorité ou unité administrative.
 3
 
 417.10
-m) exercer toutes les compétences qui ne sont pas attribuées à une autre
-autorité ou unité administrative.
 Communes
 
 Art. 8 1Les communes veillent, dans l'accomplissement de leurs tâches, à
@@ -207,8 +203,8 @@ Dans ce cadre, elles collaborent entre elles, notamment par le biais de leurs
 services des sports ou de leurs coordinateurs du sport, ainsi qu'avec le canton.
 3
 
-Dans leur sphère de compétence, elles exercent au demeurant notamment
-les tâches de proximité suivantes:
+Dans leur sphère de compétence, elles exercent au demeurant notamment les
+tâches de proximité suivantes:
 a) promouvoir et soutenir le sport sous toutes ses formes;
 b) collaborer à la tenue et à la mise à jour de l'inventaire des installations
 sportives;
@@ -225,8 +221,8 @@ conférées aux cantons par la législation fédérale sur le sport.
 2
 
 En particulier, le service organise, en collaboration avec les entités sportives
-intéressées, les cours et camps cantonaux de formation et de
-perfectionnement pour moniteurs, entraîneurs, experts et coachs sportifs.
+intéressées, les cours et camps cantonaux de formation et de perfectionnement
+pour moniteurs, entraîneurs, experts et coachs sportifs.
 
 Section 2: Commission cantonale des sports
 Commission
@@ -237,16 +233,16 @@ organisation
 
 Art. 10 1Le Conseil d'Etat, sur proposition du département, nomme au début
 de chaque période administrative une commission cantonale des sports (ciaprès: la commission), de caractère consultatif, formée de quinze personnes
-représentatives des différentes régions du canton, des communes et des
-divers milieux politiques, professionnels, scolaires et sportifs.
+représentatives des différentes régions du canton, des communes et des divers
+milieux politiques, professionnels, scolaires et sportifs.
 2
 
 Le chef ou la cheffe du service ou son adjoint assiste aux séances avec voix
 consultative.
 3
 
-Pour le reste, la commission se constitue elle-même, fixe ses propres règles
-de fonctionnement et organise librement ses travaux.
+Pour le reste, la commission se constitue elle-même, fixe ses propres règles de
+fonctionnement et organise librement ses travaux.
 2. compétences
 
 Art. 11 1La commission est consultée sur toute question importante touchant
@@ -259,16 +255,15 @@ Sont notamment des questions importantes:
 a) le concept cantonal du sport;
 b) les questions de politique sportive et de subventionnement;
 c) la politique d'information en matière de sport.
+3
+
+La commission est aussi une force de proposition qui adresse au Conseil d'Etat,
+par le service et le département, toute idée, projet ou concept visant à favoriser
+le sport et l'activité physique au sein du canton.
 
 4
 
 417.10
-3
-
-La commission est aussi une force de proposition qui adresse au Conseil
-d'Etat, par le service et le département, toute idée, projet ou concept visant à
-favoriser le sport et l'activité physique au sein du canton.
-
 CHAPITRE 3
 Encouragement de l'activité physique et sportive
 Education
@@ -303,8 +298,8 @@ adultes" (ESA) de la Confédération.
 3
 
 Dans la mesure de leurs moyens, les communes mettent leurs installations
-sportives et leur matériel à la disposition des entités sportives et des
-personnes qui le requièrent.
+sportives et leur matériel à la disposition des entités sportives et des personnes
+qui le requièrent.
 4
 
 Une participation financière peut être demandée pour les frais de personnel et
@@ -324,8 +319,7 @@ concernées.
 Le département met sur pied un programme tel que les concepts "Sports-ArtsEtudes et Formation" ou "sport-élite", afin de permettre aux élèves présentant
 un niveau d'aptitudes particulièrement élevé dans le domaine du sport de
 concilier l'accomplissement de leur formation obligatoire et postobligatoire avec
-la pratique de leur sport, dans la mesure des moyens et structures à
-disposition.
+la pratique de leur sport, dans la mesure des moyens et structures à disposition.
 Concept cantonal
 du sport
 
@@ -338,15 +332,14 @@ Le concept cantonal du sport contient notamment les éléments suivants:
 a) la stratégie cantonale en matière de sport;
 b) le concept des installations sportives d'importance cantonale (ci-après:
 CISIC);
-
-5
-
-417.10
 c) la répartition optimale, coordonnée et équilibrée des installations sportives
 dans le canton;
 d) les mesures de mise en œuvre de la politique du sport;
 e) la coordination avec les divers partenaires et entités sportives en matière de
 promotion des activités sportives.
+5
+
+417.10
 Manifestations
 sportives
 
@@ -359,8 +352,7 @@ Les organisateurs des manifestations sont tenus de solliciter auprès des
 autorités compétentes les demandes d'autorisation si nécessaires.
 3
 
-Ils sont en outre responsables de la sécurité et de la prévention des
-accidents.
+Ils sont en outre responsables de la sécurité et de la prévention des accidents.
 
 CHAPITRE 4
 Moyens et interventions
@@ -384,8 +376,8 @@ les écoles et les entités sportives la construction et le développement des
 d'aménagement installations sportives (ci-après: les installations).
 2
 
-Le Conseil d'Etat fixe les modalités de cette coordination après consultation
-de la commission.
+Le Conseil d'Etat fixe les modalités de cette coordination après consultation de
+la commission.
 2. inventaire des
 installations
 
@@ -409,13 +401,10 @@ Art. 21 1Le canton veille à l'application des dispositions fédérales et
 cantonales, notamment en matière de sécurité et d'accessibilité à tous les
 usagers, en particulier les personnes handicapées, ainsi qu'au respect des
 normes de compétition exigées par les fédérations sportives nationales.
+A cette fin, il conseille les maîtres d'œuvres lors de la construction de nouvelles
+installations.
 2
 
-A cette fin, il conseille les maîtres d'œuvres lors de la construction de
-nouvelles installations.
-6
-
-417.10
 4. installations
 régionales
 
@@ -426,8 +415,11 @@ ensemble de nouvelles installations.
 optimale
 
 Art. 23 1Les communes veillent à une utilisation optimale des installations et
-tiennent compte, dans la mesure du possible, des besoins des entités
-sportives.
+tiennent compte, dans la mesure du possible, des besoins des entités sportives.
+
+6
+
+417.10
 2
 
 A cette fin, les communes collaborent entre elles.
@@ -444,15 +436,14 @@ a) en matière
 scolaire
 
 Art. 25 Le canton subventionne la construction et l'aménagement des
-installations des communes en matière scolaire selon les règles de la
-législation scolaire.
+installations des communes en matière scolaire selon les règles de la législation
+scolaire.
 
 b)
 
-Art. 26 1Le canton peut subventionner les installations d'importance
-cantonale ou régionale, dont l'initiative relève du canton, des communes,
-d'entités sportives ou de tiers, à l'exception de celles qui poursuivent un but
-lucratif.
+Art. 26 1Le canton peut subventionner les installations d'importance cantonale
+ou régionale, dont l'initiative relève du canton, des communes, d'entités
+sportives ou de tiers, à l'exception de celles qui poursuivent un but lucratif.
 
 installations
 d'importance
@@ -473,27 +464,27 @@ compétences
 financières
 
 Art. 27 Lorsqu'elles excèdent les compétences du Conseil d'Etat, les
-subventions d'investissements octroyées par le canton en application de
-l'article précédent sont décidées par le Grand Conseil et soumises au
-référendum facultatif.
+subventions d'investissements octroyées par le canton en application de l'article
+précédent sont décidées par le Grand Conseil et soumises au référendum
+facultatif.
 
 d)
 
 mise à
 disposition
 
-Art. 28 Les installations communales subventionnées par le canton sont
-mises gratuitement à disposition du service pour les activités qu'il déploie dans
-la mesure des disponibilités.
+Art. 28 Les installations communales subventionnées par le canton sont mises
+gratuitement à disposition du service pour les activités qu'il déploie dans la
+mesure des disponibilités.
 
 Section 3: Prix du mérite sportif neuchâtelois
 Mérite sportif
 
 Art. 29 1Le canton instaure un prix du mérite sportif neuchâtelois (ci-après: le
-prix) destiné à récompenser, dans plusieurs catégories sportives, une
-personne ou une entité sportive qui s'est distinguée de façon méritoire par de
-grandes qualités sportives et par son engagement pour la promotion du sport
-dans le canton.
+prix) destiné à récompenser, dans plusieurs catégories sportives, une personne
+ou une entité sportive qui s'est distinguée de façon méritoire par de grandes
+qualités sportives et par son engagement pour la promotion du sport dans le
+canton.
 2
 
 Les candidats et candidates doivent avoir fait preuve d'une éthique sportive
@@ -502,33 +493,23 @@ exemplaire.
 
 Le département fixe les conditions et modalités d'octroi du prix.
 
+Section 4: Part des bénéfices de la Loterie romande en faveur du sport
+Renvoi
+
+Art. 303) La répartition de la part des bénéfices d'exploitation des grandes
+loteries attribuée au canton en matière de sport est régie par la loi d’introduction
+de la loi fédérale sur les jeux d’argent (LILJAr), du 26 mai 2020.
+2
+
+Abrogé.
+
+3)
+
+Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+
 7
 
 417.10
-Section 4: Part des bénéfices de la Loterie romande en faveur du sport
-Principe et droit
-applicable
-
-Art. 30 1La commission de répartition en matière de sport instituée par le
-Conseil d'Etat aux fins de répartir la part des bénéfices de la Loterie romande
-en faveur du sport alloue:
-a) les soutiens financiers annuels aux associations, clubs et sociétés sportives
-pour leurs activités;
-b) les soutiens financiers demandés par les associations, les clubs, les
-sociétés sportives et les communes pour la construction d'installations
-sportives et l'achat de matériel sportif;
-c) les soutiens financiers pour l'organisation de manifestations sportives;
-d) les garanties de déficit limitées pour l'organisation de compétitions sportives
-d'envergure qui se déroulent dans le canton;
-e) les soutiens financiers ponctuels en faveur d'un soutien individuel pour
-sportive ou sportif;
-f) les indemnités aux commissaires et les frais de gestion de la commission.
-2
-
-Pour le reste, elle est régie par la loi concernant l'exécution de la loi fédérale
-du 8 juin 1923 sur les loteries et les paris professionnels (LE-LFLot), du 19 mai
-19243).
-
 CHAPITRE 5
 Dispositions finales
 Abrogation
@@ -558,12 +539,10 @@ présente loi. Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 20 novembre 2013.
 L'entrée en vigueur est fixée avec effet au 1er décembre 2013.
 
-3)
 4)
 
 8
 
-RSN 933.51
 RLN V 332
 
 417.10
