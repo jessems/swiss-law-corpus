@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "132.15"
 title: "LOI sur le découpage territorial"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/192298/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23776"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2017 jusqu'au 31.12.2020 (Actuelle)
-Document généré le : 15.12.2020
+Entrée en vigueur dès le 01.01.2021 jusqu'au 30.06.2021 (Actuelle)
+Document généré le : 16.02.2021
 
 LOI
 sur le découpage territorial
@@ -129,28 +129,29 @@ Modifié par la loi du 09.06.2015 entrée en vigueur le 01.07.2016
 
 Art. 8
 
-District de Morges 2, 3
+District de Morges 2, 3, 11
 
 1 Le district de Morges comprend les communes de : Aclens, Allaman, Apples, Aubonne, Ballens,
 
-Berolle, Bière, Bougy-Villars, Bremblens, Buchillon, Bussy-Chardonney, La Chaux (Cossonay),
-Chavannes-le-Veyron, Chevilly, Chigny, Clarmont, Cossonay , Cottens, Cuarnens, Denens, Denges, Dizy,
+Berolle, Bière, Bougy-Villars, Bremblens, Buchillon, Bussy-Chardonney, La Chaux (Cossonay)
+Chavannes-le-Veyron, Chevilly, Chigny, Clarmont, Cossonay, Cottens, Cuarnens, Denens, Denges, Dizy,
 Echandens, Echichens, Eclépens, Etoy, Féchy, Ferreyres, Gimel, Gollion, Grancy, L'Isle, Lavigny, Lonay,
-Lully, Lussy-sur-Morges, Mauraz, Moiry, Mollens, Montherod, Mont-la-Ville, Montricher, Morges, Orny,
-Pampigny, Pompaples, Préverenges, Reverolle, Romanel-sur-Morges, Saint-Livres, Saint-Oyens, SaintPrex, La Sarraz, Saubraz, Senarclens, Sévery, Tolochenaz, Vaux-sur-Morges, Villars-sous-Yens, Vufflensle-Château, Vullierens et Yens.
+Lully, Lussy-sur-Morges, Mauraz, Moiry, Mollens, Mont-la-Ville, Montricher, Morges, Orny, Pampigny,
+Pompaples, Préverenges, Reverolle, Romanel-sur-Morges, Saint-Livres, Saint-Oyens, Saint-Prex, La
+Sarraz, Saubraz, Senarclens, Sévery, Tolochenaz, Vaux-sur-Morges, Villars-sous-Yens, Vufflens-leChâteau, Vullierens et Yens.
 2 Le chef-lieu du district est Morges.
 
 Art. 9
 
-District de Nyon 6
+District de Nyon 6, 10
 
 1 Le district de Nyon comprend les communes de : Arnex-sur-Nyon, Arzier-Le Muids, Bassins, Begnins,
 
 Bogis-Bossey, Borex, Bursinel, Bursins, Burtigny, Chavannes-de-Bogis, Chavannes-des-Bois, Chéserex,
-Coinsins, Commugny, Coppet, Crans-près-Céligny, Crassier, Duillier, Dully, Essertines-sur-Rolle, Eysins,
-Founex, Genolier, Gilly, Gingins, Givrins, Gland, Grens, Longirod, Luins, Marchissy, Mies, Mont-sur-Rolle,
-Nyon, Perroy, Prangins, La Rippe, Rolle, Saint-Cergue, Saint-George, Signy-Avenex, Tannay, Tartegnin,
-Trélex, Le Vaud, Vich et Vinzel.
+Coinsins, Commugny, Coppet, Crans, Crassier, Duillier, Dully, Essertines-sur-Rolle, Eysins, Founex,
+Genolier, Gilly, Gingins, Givrins, Gland, Grens, Longirod, Luins, Marchissy, Mies, Mont-sur-Rolle, Nyon,
+Perroy, Prangins, La Rippe, Rolle, Saint-Cergue, Saint-George, Signy-Avenex, Tannay, Tartegnin, Trélex,
+Le Vaud, Vich et Vinzel.
 2 Le chef-lieu du district est Nyon.
 
 Art. 10
@@ -182,13 +183,14 @@ Conditions
 
 une frontière commune avec les limites de ce district.
 
-2
-3
-6
-
 Modifié par la loi du 02.02.2010 entrée en vigueur le 01.07.2011
 Modifié par la loi du 07.06.2011 entrée en vigueur le 01.07.2011
+11 Modifié par la loi du 22.09.2020 entrée en vigueur le 01.01.2021
+6
 Modifié par la loi du 14.01.2014 entrée en vigueur le 01.05.2014
+10 Modifié par la loi du 22.09.2020 entrée en vigueur le 01.01.2021
+2
+3
 
 3
 
@@ -244,7 +246,7 @@ Arrondissements électoraux
 
 1 Les districts au sens de la présente loi constituent les arrondissements électoraux au sens de la loi
 
-sur l'exercice des droits politiques [B] pour les élections du Grand Conseil et du Conseil d'Etat de 2007.
+sur l'exercice des droits politiques[B] pour les élections du Grand Conseil et du Conseil d'Etat de 2007.
 La loi sur l'exercice des droits politiques définit les sous-arrondissements.
 [B] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
 
