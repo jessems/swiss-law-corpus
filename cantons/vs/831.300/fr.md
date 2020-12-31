@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.300"
 title: "Reglement über die Ergänzungsleistungen zur AHV/IV"
 lang: "fr"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/831.300/versions/1417/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/831.300/versions/2893/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18843"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>sur les prestations complémentaires à l'AVS/AI
 
 (RPC)
 
-du 09.12.1998 (état 01.01.2015)
+du 09.12.1998 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -93,7 +93,7 @@ arrête:
 
 ###### Art. 12 Obligations des communes
 
-<sup>1</sup> L'autorité communale du domicile dresse gratuitement sur la formule ad hoc délivrée par la Caisse la liste détaillée des immeubles appartenant au requérant, à son conjoint et à ses enfants co-bénéficiaires de rentes AVS ou AI ainsi que des biens dont ces personnes se seraient dessaisies. Elle détermine gratuitement la valeur vénale des immeubles compris dans le calcul de la prestation complémentaire.
+<sup>1</sup> L'autorité communale du domicile dresse gratuitement sur la formule ad hoc délivrée par la Caisse la liste détaillée des immeubles appartenant au requérant, à son conjoint et à ses enfants co-bénéficiaires de rentes AVS ou AI ainsi que des biens dont ces personnes se seraient dessaisies. Elle détermine gratuitement la valeur vénale des immeubles compris dans le calcul de la prestation complémentaire ainsi que ceux à prendre en compte dans la détermination de la valeur de la succession soumise à restitution aux conditions de l’article 16a LPC. \*
 
 <sup>2</sup> L'autorité communale, par sa signature, atteste l'exactitude de tous les éléments de la requête et reconnaît ainsi le domicile du requérant dans la commune.
 
@@ -196,6 +196,7 @@ RCV RO/AGS 1998 f 292 | d 320
 | 27.02.2008 | 01.01.2008 | Art. 22 | abrogé | BO/Abl. 15/2008 |
 | 27.02.2008 | 01.01.2008 | Art. 23 al. 2 | modifié | BO/Abl. 15/2008 |
 | 17.09.2014 | 01.01.2015 | Art. 9 | révisé totalement | BO/Abl. 39/2014 |
+| 28.04.2021 | 01.01.2021 | Art. 12 al. 1 | modifié | RO/AGS 2021-059 |
 
 # Tableau des modifications par disposition
 
@@ -214,6 +215,7 @@ RCV RO/AGS 1998 f 292 | d 320
 | Art. 8 al. 2 | 27.02.2008 | 01.01.2008 | modifié | BO/Abl. 15/2008 |
 | Art. 9 | 17.09.2014 | 01.01.2015 | révisé totalement | BO/Abl. 39/2014 |
 | Art. 9 al. 1 | 27.02.2008 | 01.01.2008 | modifié | BO/Abl. 15/2008 |
+| Art. 12 al. 1 | 28.04.2021 | 01.01.2021 | modifié | RO/AGS 2021-059 |
 | Art. 15 al. 1 | 27.02.2008 | 01.01.2008 | modifié | BO/Abl. 15/2008 |
 | Art. 17 al. 1 | 27.02.2008 | 01.01.2008 | modifié | BO/Abl. 15/2008 |
 | Art. 17 al. 3 | 17.12.2003 | 01.01.2004 | introduit | BO/Abl. 52/2003 |
