@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.478.42"
 title: "Verordnung über die Katasterschätzung"
 lang: "de"
-version: "1993-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.478.42/versions/3759/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.478.42/versions/5044/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15565"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Katasterschätzung
 
-Vom 01.09.1953 (Stand 01.01.1993)
+Vom 01.09.1953 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -255,11 +255,11 @@ beschliesst:
 
 <sup>1</sup> Landwirtschaftliche Gebäude werden mit Einschluss der für den Betrieb erforderlichen Wohnräume zum Ertragswert geschätzt. Der Ertragswert der Gebäude wird festgestellt, indem der Gebäudeanteil auf der Grundlage der Ertragswertschätzung des gesamten Betriebes ausgeschieden wird.
 
-<sup>2</sup> Für den Betrieb nicht erforderliche Wohnräume sind nach den Vorschriften über die Schätzung der Wohngebäude besonders zu schätzen und dem Ertragswert zuzuschlagen.
+<sup>2</sup> …\*
 
 <sup>3</sup> Bei Gebäuden, die hinsichtlich ihres Zustandes, ihrer Bauart oder ihrer Einrichtung den Durchschnitt über- oder unterschreiten, ist der Zustandswert durch angemessene Zuschläge oder Abzüge zu berücksichtigen.
 
-<sup>4</sup> Bei Kleinbetrieben, das heisst bei solchen Betrieben, die nicht wenigstens 3 ha Land bewirtschaften, erfolgt die Schätzung der Gebäude nach den Vorschriften über die Schätzung der Wohnhäuser.
+<sup>4</sup> Bei Betrieben, welche kein landwirtschaftliches Gewerbe im Sinne des bäuerlichen Bodenrechts sind, erfolgt die Schätzung der Wohngebäude nach den Vorschriften über die Schätzung der Wohnhäuser. Die in der Landwirtschaftszone liegenden Ökonomiegebäude werden nach dem landwirtschaftlichen Ertragswert bewertet.\*
 
 ###### § 29 III. Wohngebäude
 
@@ -354,6 +354,8 @@ GS 79, 125
 | 01.09.1953 | 11.09.1953 | Erlass | Erstfassung | GS 79, 125 |
 | 25.11.1955 | 23.11.1955 | § 23 Abs. 1 | geändert | - |
 | 22.09.1992 | 01.01.1993 | § 5 Abs. 5 | aufgehoben | - |
+| 27.10.2020 | 01.01.2021 | § 28 Abs. 2 | aufgehoben | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 28 Abs. 4 | geändert | GS 2020, 65 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -362,6 +364,8 @@ GS 79, 125
 | Erlass | 01.09.1953 | 11.09.1953 | Erstfassung | GS 79, 125 |
 | § 5 Abs. 5 | 22.09.1992 | 01.01.1993 | aufgehoben | - |
 | § 23 Abs. 1 | 25.11.1955 | 23.11.1955 | geändert | - |
+| § 28 Abs. 2 | 27.10.2020 | 01.01.2021 | aufgehoben | GS 2020, 65 |
+| § 28 Abs. 4 | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 
 [^1]: § 312 in der Fassung vom 10. Dezember 1911 (GS 65, 385) gab dem Regierungsrat die Kompetenz, die amtliche Schätzung der Grundstücke zu revidieren. Mit der Änderung des EG ZGB vom 4. April 1954 ging diese Kompetenz in § 303 (BGS 211.1) an den Kantonsrat über.
 [^2]: Aufgehoben. Es gilt § 62 StG vom 1. Dezember 1985 (BGS 614.11).
