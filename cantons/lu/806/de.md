@@ -1,19 +1,21 @@
 ---
 jurisdiction: "LU"
 number: "806"
-title: "Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten"
+title: "Gesundheitsberufeverordnung"
 lang: "de"
-version: "2020-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/806/versions/3557/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/806/versions/3706/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11176"
 format: "lexwork"
 ---
 
 806
 
-Verordnung<br>über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten
+Gesundheitsberufeverordnung \*
 
-vom 28.04.2009 (Stand 01.04.2020)
+(GbV)
+
+vom 28.04.2009 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -32,7 +34,7 @@ beschliesst:
 - a. \* bestimmt die nichtuniversitären, anderen Berufe im Gesundheitswesen gemäss § 36 des Gesundheitsgesetzes vom 13. September 2005[^2], die eine Berufsausübungsbewilligung gemäss § 16 Absatz 1 dieses Gesetzes benötigen, regelt die fachlichen Anforderungen für diese Berufsausübungsbewilligungen und legt für sie und die nach dem Bundesgesetz über die Gesundheitsberufe (Gesundheitsberufegesetz) vom 30. September 2016[^3] bewilligungspflichtigen Berufe die mit der Berufsausübung verbundenen besonderen Rechte und Pflichten fest,
 - b. regelt die Einzelheiten für die Betriebe im Gesundheitswesen gemäss § 37 Absatz 1d des Gesundheitsgesetzes.
 
-<sup>2</sup> Die fachlich eigenverantwortliche Ausübung der Akupunktur und nicht bewilligungspflichtiger Tätigkeiten durch Personen, die nicht Ärztinnen und Ärzte, Zahnärztinnen und -ärzte, Chiropraktorinnen und Chiropraktoren oder Tierärztinnen und -ärzte sind, richtet sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin vom 16. Dezember 2008[^4]. \*
+<sup>2</sup> Die fachlich eigenverantwortliche Ausübung von nicht bewilligungspflichtigen Tätigkeiten im Gesundheitswesen richtet sich nach der Verordnung über nicht bewilligungspflichtige Tätigkeiten im Gesundheitswesen vom 16. Dezember 2008[^4]. \*
 
 <sup>3</sup> Die fachlich eigenverantwortliche Ausübung der Psychotherapie durch Personen, die nicht Ärztinnen und Ärzte sind, richtet sich nach der Psychotherapeutenverordnung vom 9. Dezember 2008[^5]. \*
 
@@ -74,11 +76,11 @@ beschliesst:
 
 ###### § 8 Aufzeichnungspflicht
 
-<sup>1</sup> Über die berufliche Tätigkeit sind Aufzeichnungen zu machen. Diese müssen Angaben zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten. Die Aufzeichnungen sind in deutscher Sprache zu verfassen. \*
+<sup>1</sup> Über die berufliche Tätigkeit sind Aufzeichnungen zu machen. Diese müssen Angaben zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten. Die Aufzeichnungen sind in deutscher Sprache zu verfassen und mindestens zwanzig Jahre aufzubewahren. \*
 
 <sup>2</sup> Die Dokumentation kann in schriftlicher oder elektronischer Form geführt werden. Die Aufzeichnungen müssen nachvollziehbar, datiert und jederzeit einsehbar sein; Änderungen müssen rückverfolgbar sein. \*
 
-<sup>3</sup> Inhaberinnen und Inhaber einer Bewilligung sorgen dafür, dass die Dokumentationen auch im Fall der Aufgabe der Tätigkeit oder des Betriebes für die Patientinnen und Patienten und die Tierhalterinnen und -halter zugänglich bleiben. Dies gilt sinngemäss auch für den Fall ihres Todes. \*
+<sup>3</sup> … \*
 
 ###### § 9 Stellvertretung
 
@@ -123,9 +125,10 @@ beschliesst:
 - l. Physiotherapeut oder -therapeutin,
 - m. Podologe oder Podologin,
 - n. \* Rettungssanitäter oder -sanitäterin,
-- o. \* Zahntechniker oder -technikerin.
+- o. \* Zahntechniker oder -technikerin,
+- p. \* Naturheilpraktiker oder -praktikerin.
 
-<sup>1<sup>bis</sup></sup> Eine Berufsausübungsbewilligung des Veterinärdienstes benötigt, wer die Tierphysiotherapie fachlich selbständig und gewerbsmässig ausübt. \*
+<sup>1<sup>bis</sup></sup> Eine Berufsausübungsbewilligung des Veterinärdienstes benötigt, wer die Naturheilpraktik und die Physiotherapie bei Tieren fachlich eigenverantwortlich ausübt. \*
 
 <sup>1<sup>ter</sup></sup> Die Beschäftigung von Berufsleuten gemäss den Absätzen 1 und 1<sup>bis</sup> unter fachlicher Kontrolle bedarf keiner Bewilligung. Der Bewilligungsinhaber oder die Bewilligungsinhaberin sorgt für eine den Fähigkeiten des Assistenten oder der Assistentin angemessene fachliche Kontrolle. Er oder sie hat in der Regel anwesend zu sein. \*
 
@@ -144,7 +147,7 @@ beschliesst:
 
 - a. \* der Nachweis des für die Bewilligungserteilung erforderlichen Bildungsabschlusses,
 - b. \* ein Auszug aus dem Schweizerischen Strafregister oder ein gleichwertiges Dokument des Herkunftsstaates,
-- c. Unterlagen über eine genügende Berufshaftpflichtversicherung oder über andere, gleichwertige Sicherheiten,
+- c. \* …
 
 Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
@@ -268,7 +271,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 ###### § 24 \* …
 
-## 2.6 Ergotherapeut oder -therapeutin und Organisationen der Ergotherapie
+## 2.6 Ergotherapeut oder -therapeutin \*
 
 ###### § 25 Bewilligungsvoraussetzungen
 
@@ -278,7 +281,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 - b. \* ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländischer Bildungsabschluss.
 - c. \* …
 
-<sup>2</sup> Organisationen der Ergotherapie erhalten eine Betriebsbewilligung, wenn sie durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind.
+<sup>2</sup> … \*
 
 ###### § 26 Tätigkeitsbereich
 
@@ -288,7 +291,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>3</sup> Die Dienststelle Gesundheit und Sport kann Ergotherapeutinnen und -therapeuten mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen. \*
 
-## 2.7 Ernährungsberater oder -beraterin und Organisationen der Ernährungsberatung \*
+## 2.7 Ernährungsberater oder -beraterin \*
 
 ###### § 27 Bewilligungsvoraussetzungen
 
@@ -298,7 +301,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 - b. \* ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländischer Bildungsabschluss.
 - c. \* …
 
-<sup>2</sup> Organisationen der Ernährungsberatung erhalten eine Betriebsbewilligung, wenn sie durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind. \*
+<sup>2</sup> … \*
 
 ###### § 28 Tätigkeitsbereich
 
@@ -356,7 +359,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>1</sup> Die Bewilligung berechtigt dazu, osteopathische Diagnosen zu stellen sowie Patientinnen und Patienten im Fachgebiet selbständig oder auf ärztliche Überweisung hin zu behandeln.
 
-## 2.12 Pflegefachmann oder -fachfrau und Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex)
+## 2.12 Pflegefachmann oder -fachfrau \*
 
 ###### § 36 Bewilligungsvoraussetzungen
 
@@ -367,12 +370,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Organisationen der Krankenpflege und der Hilfe zu Hause kann von der Gemeinde, in der sie ihren Sitz haben, eine Betriebsbewilligung erteilt werden, wenn sie durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind. \*
-
-- a. \* …
-- b. \* …
-- c. \* …
-- d. \* …
+<sup>3</sup> … \*
 
 ###### § 37 Tätigkeitsbereich
 
@@ -380,7 +378,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>2</sup> Sie dürfen diagnostische und therapeutische Verrichtungen nur nach ärztlicher Anordnung ausführen.
 
-## 2.13 Physiotherapeut oder -therapeutin und Organisationen der Physiotherapie \*
+## 2.13 Physiotherapeut oder -therapeutin \*
 
 ###### § 38 Bewilligungsvoraussetzungen
 
@@ -390,7 +388,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 - b. \* ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländischer Bildungsabschluss.
 - c. \* …
 
-<sup>2</sup> Organisationen der Physiotherapie erhalten eine Betriebsbewilligung, wenn sie durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind. \*
+<sup>2</sup> … \*
 
 ###### § 39 Tätigkeitsbereich
 
@@ -431,7 +429,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>4</sup> Das selbständige Erbringen von Leistungen für Risikogruppen, das Erstellen von fachlich komplexen Behandlungsplänen und die Interpretation von fachlich komplexen ärztlichen Diagnosen und Verordnungen ist Bewilligungsinhaberinnen und -inhabern vorbehalten, welche über den eidgenössischen Fähigkeitsausweis als diplomierter Podologe HF oder als diplomierte Podologin HF oder einen vom Schweizerischen Roten Kreuz als gleichwertig anerkannten ausländischen Fähigkeitsausweis verfügen. Der Begriff «Risikogruppen» richtet sich nach der Definition der Risikogruppen des Schweizerischen Podologen-Verbands. \*
 
-## 2.15 Rettungssanitäter oder -sanitäterin und Transport- und Rettungsunternehmen \*
+## 2.15 Rettungssanitäter oder -sanitäterin \*
 
 ###### § 42 Bewilligungsvoraussetzungen
 
@@ -440,11 +438,11 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 - a. den eidgenössischen Fähigkeitsausweis als diplomierter Rettungssanitäter HF oder als diplomierte Rettungssanitäterin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
 - b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat.
 
-<sup>2</sup> Transport- und Rettungsorganisationen erhalten eine Betriebsbewilligung, wenn sie die Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen (IVR) zur Anerkennung von Rettungsdiensten erfüllen. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Dienststelle Gesundheit und Sport kann Transportorganisationen von der Bewilligungspflicht befreien, wenn sie generell keine vital gefährdeten Personen und keine Personen transportieren, bei denen während des Transports eine vitale Gefährdung wahrscheinlich ist. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Keine Bewilligung benötigen First-Responder-Gruppen, deren Tätigkeit sich auf die erste Hilfe bei einem Herz-Kreislauf-Stillstand mittels Herz-Lungen-Wiederbelebung (CPR) und automatisierten externen Defibrillatoren (AED) beschränkt. Die Dienststelle Gesundheit und Sport bewilligt den Anschluss der Gruppen an die Sanitätsnotrufzentrale, wenn die Betriebskonzepte den Anforderungen des IVR entsprechen. Sie holt dazu die Empfehlung eines durch den IVR zertifizierten Rettungsdienstes ein, der über eine Bewilligung nach dieser Verordnung verfügt. \*
+<sup>4</sup> … \*
 
 ###### § 43 Tätigkeitsbereich
 
@@ -474,17 +472,126 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 
 <sup>3</sup> Arbeiten am Patienten oder an der Patientin, insbesondere das Abdrucknehmen für ein künstliches Gebiss oder für eine Reparatur sowie Bissnahmen und Unterfütterungen sind verboten. Zahntechnikerinnen und ‑techniker können mit dem Einverständnis eines Zahnarztes oder einer Zahnärztin Einproben selbständig vornehmen.
 
+## 2.17 Naturheilpraktiker oder -praktikerin \*
+
+###### § 45a \* Bewilligungsvoraussetzungen
+
+<sup>1</sup> Die Bewilligung als Naturheilpraktiker oder -praktikerin setzt das eidgenössische Diplom als Naturheilpraktiker oder -praktikerin in einer der folgenden Fachrichtungen und allfälligen Fachrichtungsschwerpunkten voraus:
+
+- a. Ayurveda-Medizin,
+- b. Homöopathie,
+- c. Traditioneller Chinesischer Medizin (TCM)
+  -  Schwerpunkte in Akupunktur/Tuina, Akupunktur oder Tuina,
+  -  Schwerpunkt in Chinesischer Arzneitherapie,
+- d. Traditioneller Europäischer Naturheilkunde (TEN).
+
+Dem eidgenössischen Diplom gleichgestellt ist ein vom Schweizerischen Roten Kreuz als gleichwertig anerkannter ausländischer Bildungsabschluss.
+
+<sup>2</sup> Die Bewilligung wird für die Fachrichtung mit dem allfälligen Fachrichtungsschwerpunkt erteilt, in der das Diplom erworben oder die Anerkennung erteilt wurde.
+
+###### § 45b \* Tätigkeitsbereich
+
+<sup>1</sup> Die Bewilligung berechtigt zur Ausübung der naturheilpraktischen Methoden, die Teil der Fachrichtung und des allfälligen Fachrichtungsschwerpunkts sind.
+
+<sup>2</sup> Die Anwendung von nicht verschreibungspflichtigen komplementärmedizinischen Arzneimitteln und von Arzneimitteln der Abgabekategorie E ist im Rahmen der Berufsausübung ohne spezielle Bewilligung erlaubt.
+
+<sup>3</sup> Die Abgabe nicht verschreibungspflichtiger komplementärmedizinischer Arzneimittel setzt eine Bewilligung zur Führung einer Privatapotheke der Dienststelle Gesundheit und Sport voraus. Nicht unter die Bewilligungspflicht fällt die Abgabe in Notfällen, die nicht einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, und bei Hausbesuchen.
+
+###### § 45c \* Tätigkeit während der Ausbildung
+
+<sup>1</sup> Die Tätigkeit unter fachlicher Kontrolle eines Naturheilpraktikers oder einer Naturheilpraktikerin mit Berufsausübungsbewilligung im Rahmen der für die Erlangung des eidgenössischen Diploms notwendigen praktischen Ausbildung erfordert keine Bewilligung.
+
+<sup>2</sup> Personen, die im Hinblick auf die Erlangung des eidgenössischen Diploms die erforderliche Berufspraxis unter Mentorat absolvieren, benötigen eine Sonderbewilligung der Dienststelle Gesundheit und Sport. Die Sonderbewilligung wird erteilt, wenn
+
+- a. der Gesuchsteller oder die Gesuchstellerin über das Zertifikat der Organisation der Arbeitswelt Alternativmedizin Schweiz (OdA AM) verfügt und
+- b. das Mentorat bei einem von der Oda AM akkreditierten Mentor oder einer akkreditierten Mentorin durchgeführt wird.
+
+Die Sonderbewilligung ist auf fünf Jahre befristet. Eine Verlängerung ist in begründeten Fällen einmalig möglich.
+
+###### § 45d \* Akupunktur bei Tieren
+
+<sup>1</sup> Der Veterinärdienst legt Richtlinien für die fachlichen Mindestanforderungen zur Erteilung der Berufsausübungsbewilligung an Personen fest, die Akupunktur bei Tieren anwenden.
+
+# 2a Bewilligungspflichtige Betriebe \*
+
+## 2a.1 Allgemeines \*
+
+###### § 45e \* Bewilligungspflichtige Betriebe
+
+<sup>1</sup> Eine Bewilligung der Dienststelle Gesundheit und Sport benötigen:
+
+- a. Organisationen der Ergotherapie,
+- b. Organisationen der Ernährungsberatung,
+- c. Organisationen der Hebammen,
+- d. Organisationen der Logopädie,
+- e. Organisationen der Physiotherapie,
+- f. Transport und Rettungsunternehmen.
+
+<sup>2</sup> Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex) benötigen eine Betriebsbewilligung der Gemeinde, in der sie ihren Sitz haben. Spitex-Organisationen die ihren Sitz nicht im Kanton Luzern haben, müssen für eine Tätigkeit im Kanton Luzern nach dem Recht ihres Sitzkantons zum Betrieb zugelassen sein.
+
+<sup>3</sup> Die in einem bewilligungspflichtigen Betrieb fachlich eigenverantwortlich tätigen Gesundheitsfachpersonen benötigen eine Berufsausübungsbewilligung.
+
+###### § 45f \* Bewilligungsgesuch
+
+<sup>1</sup> Die Gesuchstellerinnen und Gesuchsteller haben in ihrem Gesuch eine verantwortliche Fachperson zu bezeichnen, die über die Bewilligung zur fachlich eigenverantwortlichen Ausübung desjenigen Gesundheitsberufes im Kanton Luzern verfügt, in dem der Betrieb Leistungen erbringt.
+
+<sup>2</sup> Dem Gesuch beizufügen sind:
+
+- a. ein Betriebskonzept, das Auskunft gibt über Angebot, Personal und Einrichtung sowie über Qualitätssicherungs- und Hygienemassnahmen,
+- b. ein Betreibungsregisterauszug des Gesuchstellers oder der Gesuchstellerin,
+- c. eine Erklärung des Gesuchstellers oder der Gesuchstellerin, dass die therapeutische Unabhängigkeit der für die Einrichtung fachlich eigenverantwortlich tätigen Gesundheitsfachpersonen gewährleistet ist.
+
+<sup>3</sup> Die für die Bewilligungserteilung zuständige Behörde kann zur Prüfung der betrieblichen Bewilligungsvoraussetzungen
+
+- a. weitere erforderliche Unterlagen einverlangen; diese sind auf Verlangen auf Deutsch zu übersetzen und amtlich zu beglaubigen,
+- b. eine Inspektion des Betriebs vornehmen.
+
+###### § 45g \* Tätigkeitsbereich
+
+<sup>1</sup> Der für den Betrieb zulässige Tätigkeitsbereich richtet sich nach dem Gesundheitsberuf, in dem er Leistungen erbringt.
+
+###### § 45h \* Rechtsverweis
+
+<sup>1</sup> Die §§ 2, 3 Absätze 1–3, 7, 8 und 10 gelten für bewilligungspflichtige Betriebe sinngemäss.
+
+## 2a.2 Besondere Bestimmungen \*
+
+###### § 45i \* Transport- und Rettungsunternehmen
+
+<sup>1</sup> Transport- und Rettungsorganisationen haben zusätzlich zu § 45f nachzuweisen, dass sie die Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen (IVR) zur Anerkennung von Rettungsdiensten erfüllen.
+
+<sup>2</sup> Die Dienststelle Gesundheit und Sport kann Transportorganisationen von der Bewilligungspflicht befreien, wenn sie generell keine vital gefährdeten Personen und keine Personen transportieren, bei denen während des Transports eine vitale Gefährdung wahrscheinlich ist.
+
+###### § 45j \* First-Responder-Gruppen
+
+<sup>1</sup> Keine Bewilligung benötigen First-Responder-Gruppen, deren Tätigkeit sich auf die erste Hilfe bei einem Herz-Kreislauf-Stillstand mittels Herz-Lungen-Wiederbelebung (CPR) und automatisierter externer Defibrillatoren (AED) beschränkt. Die Dienststelle Gesundheit und Sport bewilligt den Anschluss der Gruppen an die Sanitätsnotrufzentrale, wenn die Betriebskonzepte den Anforderungen des IVR entsprechen. Sie holt dazu die Empfehlung eines durch den IVR zertifizierten Rettungsdienstes ein, der über eine Bewilligung nach dieser Verordnung verfügt.
+
 # 3 Schlussbestimmungen
 
 ###### § 46 Strafbestimmungen
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absatz 1, 10 Absätze 1 und 2, 11, 14, 15, 17, 19, 20, 22, 26, 28, 29, 31, 33, 33b, 35, 37, 39, 39b, 41, 43 und 45 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. \*
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absatz 1, 10 Absätze 1 und 2, 11, 14, 15, 17, 19, 20, 22, 26, 28, 29, 31, 33, 33b, 35, 37, 39, 39b, 41, 43, 45, 45b, 45c, 45e, 45g und 45j übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. \*
 
 ###### § 47 Übergangsbestimmungen
 
 <sup>1</sup> Die vor dem Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben in Kraft, soweit die Gesetzgebung nichts anderes vorsieht.
 
 <sup>2</sup> Rettungsorganisationen, die bereits vor dem Inkrafttreten dieser Verordnung im Kanton Luzern tätig waren, haben die Voraussetzungen von § 42 Absatz 2 innert fünf Jahren seit Inkrafttreten dieser Verordnung zu erfüllen.
+
+###### § 47a \* Übergangsbestimmung zur Änderung vom 5. Januar 2021
+
+<sup>1</sup> Die vor dem Inkrafttreten der Änderung dieser Verordnung vom 5. Januar 2021 erteilten Bewilligungen zur fachlich eigenverantwortlichen Ausübung der Akupunktur bleiben in Kraft. Die Inhaberinnen und Inhaber
+
+- a. unbefristeter Bewilligungen erhalten auf Antrag eine Bewilligung als Naturheilpraktiker oder -praktikerin in Traditioneller Chinesischer Medizin (TCM) mit Schwerpunkt Akupunktur,
+- b. befristeter Bewilligungen können längstens bis sechs Monate nach Ablauf der Befristung eine Bewilligung als Naturheilpraktiker oder -praktikerin in Traditioneller Chinesischer Medizin (TCM) mit Schwerpunkt Akupunktur beantragen.
+
+<sup>2</sup> Personen, die vor dem Inkrafttreten der Änderung dieser Verordnung vom 5. Januar 2021 mit folgenden Methoden und Methodengruppen im Erfahrungsmedizinischen Register (EMR) verzeichnet und im Kanton Luzern tätig waren, können bis spätestens sechs Monate nach dem Inkrafttreten der Änderung wie folgt eine ihrer Registrierung entsprechende Bewilligung als Naturheilpraktiker oder -praktikerin beantragen:
+
+- a. Ayurveda (EMR Nr. 22): Naturheilpraktiker/-praktikerin in Ayurveda-Medizin,
+- b. klassische Homöopathie (EMR Nr. 91): Naturheilpraktiker/-praktikerin in Homöopathie,
+- c. Naturheilkundliche Praktiken (EMR Nr. 131): Naturheilpraktiker/-praktikerin in Traditioneller Europäischer Medizin (TEN),
+- d. TCM (EMR Nr. 185) Bereich Ammo/Tuina (EMR Nr. 9): Naturheilpraktiker/-praktikerin in Traditioneller Chinesischer Medizin (TCM) mit Schwerpunkt Tuina,
+- e. TCM (EMR Nr. 185) Bereich Phytotherapie (EMR Nr. 146): Naturheilpraktiker/-praktikerin in Traditioneller Chinesischer Medizin (TCM) mit Schwerpunkt Chinesische Arzneitherapie.
 
 ###### § 48 Aufhebung bisherigen Rechts
 
@@ -505,9 +612,11 @@ G 2009 97
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 28.04.2009 | 01.06.2009 | Erstfassung | G 2009 97 |
+| Erlasstitel | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 1 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 1 Abs. 2 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 1 Abs. 2 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 1 Abs. 2 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 1 Abs. 3 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 3 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 3 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
@@ -520,8 +629,10 @@ G 2009 97
 | § 6 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 7 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 8 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| § 8 Abs. 1 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 8 Abs. 2 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 8 Abs. 3 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
+| § 8 Abs. 3 | 05.01.2021 | 01.01.2021 | aufgehoben | G 2021-005 |
 | § 9 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 9 Abs. 2 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 10 | 17.11.2015 | 01.01.2016 | Titel geändert | G 2015 334 |
@@ -536,7 +647,10 @@ G 2009 97
 | § 11 Abs. 1, i<sup>bis</sup>. | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
 | § 11 Abs. 1, n. | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 11 Abs. 1, o. | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
+| § 11 Abs. 1, o. | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
+| § 11 Abs. 1, p. | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
 | § 11 Abs. 1<sup>bis</sup> | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
+| § 11 Abs. 1<sup>bis</sup> | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 11 Abs. 1<sup>ter</sup> | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 11 Abs. 2 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 11 Abs. 3 | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
@@ -544,6 +658,7 @@ G 2009 97
 | § 12 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 12 Abs. 2, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 12 Abs. 2, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 12 Abs. 2, c. | 05.01.2021 | 01.01.2021 | aufgehoben | G 2021-005 |
 | § 12 Abs. 3 | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 12 Abs. 3 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 12 Abs. 3<sup>bis</sup> | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
@@ -569,17 +684,21 @@ G 2009 97
 | § 22 Abs. 3 | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
 | § 23 | 17.11.2015 | 01.01.2016 | aufgehoben | G 2015 334 |
 | § 24 | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
+| Titel 2.6 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 25 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 25 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 25 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 25 Abs. 1, c. | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
+| § 25 Abs. 2 | 05.01.2021 | 01.01.2021 | aufgehoben | G 2021-005 |
 | § 26 Abs. 3 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | Titel 2.7 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| Titel 2.7 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 27 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 27 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 27 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 27 Abs. 1, c. | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
 | § 27 Abs. 2 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
+| § 27 Abs. 2 | 05.01.2021 | 01.01.2021 | aufgehoben | G 2021-005 |
 | § 32 | 13.03.2012 | 01.04.2012 | geändert | G 2012 81 |
 | Titel 2.10a | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
 | § 33a | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
@@ -587,21 +706,25 @@ G 2009 97
 | § 34 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 34 Abs. 1, a. | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
 | § 34 Abs. 1, b. | 03.03.2020 | 01.04.2020 | eingefügt | G 2020-015 |
+| Titel 2.12 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 36 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 36 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 36 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 36 Abs. 2 | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
 | § 36 Abs. 3 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| § 36 Abs. 3 | 05.01.2021 | 01.01.2021 | aufgehoben | G 2021-005 |
 | § 36 Abs. 3, a. | 17.11.2015 | 01.01.2016 | aufgehoben | G 2015 334 |
 | § 36 Abs. 3, b. | 17.11.2015 | 01.01.2016 | aufgehoben | G 2015 334 |
 | § 36 Abs. 3, c. | 17.11.2015 | 01.01.2016 | aufgehoben | G 2015 334 |
 | § 36 Abs. 3, d. | 17.11.2015 | 01.01.2016 | aufgehoben | G 2015 334 |
 | Titel 2.13 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| Titel 2.13 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 38 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 38 Abs. 1, a. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 38 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 38 Abs. 1, c. | 03.03.2020 | 01.04.2020 | aufgehoben | G 2020-015 |
 | § 38 Abs. 2 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
+| § 38 Abs. 2 | 05.01.2021 | 01.01.2021 | aufgehoben | G 2021-005 |
 | § 39 Abs. 2 | 09.12.2011 | 01.01.2012 | eingefügt | G 2011 398 |
 | Titel 2.13a | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | § 39a | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
@@ -613,11 +736,31 @@ G 2009 97
 | § 40 Abs. 1, b. | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
 | § 41 Abs. 4 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
 | Titel 2.15 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| Titel 2.15 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
 | § 42 Abs. 2 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
+| § 42 Abs. 2 | 05.01.2021 | 01.01.2021 | aufgehoben | G 2021-005 |
 | § 42 Abs. 3 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
+| § 42 Abs. 3 | 05.01.2021 | 01.01.2021 | aufgehoben | G 2021-005 |
 | § 42 Abs. 4 | 17.11.2015 | 01.01.2016 | eingefügt | G 2015 334 |
+| § 42 Abs. 4 | 05.01.2021 | 01.01.2021 | aufgehoben | G 2021-005 |
+| Titel 2.17 | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 45a | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 45b | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 45c | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 45d | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| Titel 2a | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| Titel 2a.1 | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 45e | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 45f | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 45g | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 45h | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| Titel 2a.2 | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 45i | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
+| § 45j | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
 | § 46 Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | G 2015 334 |
 | § 46 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
+| § 46 Abs. 1 | 05.01.2021 | 01.01.2021 | geändert | G 2021-005 |
+| § 47a | 05.01.2021 | 01.01.2021 | eingefügt | G 2021-005 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -737,6 +880,42 @@ G 2009 97
 | 03.03.2020 | 01.04.2020 | § 40 Abs. 1, a. | geändert | G 2020-015 |
 | 03.03.2020 | 01.04.2020 | § 40 Abs. 1, b. | geändert | G 2020-015 |
 | 03.03.2020 | 01.04.2020 | § 46 Abs. 1 | geändert | G 2020-015 |
+| 05.01.2021 | 01.01.2021 | Erlasstitel | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 1 Abs. 2 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 8 Abs. 1 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 8 Abs. 3 | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 11 Abs. 1, o. | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 11 Abs. 1, p. | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 11 Abs. 1<sup>bis</sup> | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 12 Abs. 2, c. | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 2.6 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 25 Abs. 2 | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 2.7 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 27 Abs. 2 | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 2.12 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 36 Abs. 3 | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 2.13 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 38 Abs. 2 | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 2.15 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 42 Abs. 2 | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 42 Abs. 3 | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 42 Abs. 4 | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 2.17 | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 45a | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 45b | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 45c | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 45d | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 2a | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 2a.1 | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 45e | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 45f | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 45g | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 45h | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 2a.2 | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 45i | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 45j | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 46 Abs. 1 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 47a | eingefügt | G 2021-005 |
 
 [^1]: SRL Nr. 800
 [^2]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
