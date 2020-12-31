@@ -5,2340 +5,1328 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723"
 title: "Bundesgesetz vom 20. Juni 1930 über die Enteignung (EntG)"
 short: "EntG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/689_701_723/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-47-689_701_723-20120101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/689_701_723/20210101/de/xml/fedlex-data-admin-ch-eli-cc-47-689_701_723-20210101-de-xml-6.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Enteignung
-
 711
 
-(EntG)1
-vom 20. Juni 1930 (Stand am 1. Januar 2012)
+Bundesgesetz <br>über die Enteignung
+
+(EntG)[^1]
+
+vom 20. Juni 1930 (Stand am 1. Januar 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft
-gestützt auf die Artikel 22ter und 23 der Bundesverfassung2,3
-nach Einsicht in eine Botschaft des Bundesrates vom 21. Juni 19264,
+
+gestützt auf die Artikel 60 Absatz 1, 74, 75, 76–78, 81–83, 87, 89 Absatz 2, 90–92, 102 und 108 der Bundesverfassung[^2],[^3]<br>nach Einsicht in eine Botschaft des Bundesrates vom 21. Juni 1926[^4],
+
 beschliesst:
 
-Abschnitt I: Das Enteignungsrecht
-Art. 1
-I. Voraussetzungen
+# Abschnitt I: Das Enteignungsrecht
 
-1 Das Enteignungsrecht kann geltend gemacht werden für Werke, die
+## I. Voraussetzungen
 
-im Interesse der Eidgenossenschaft oder eines grossen Teils des Landes liegen, sowie für andere im öffentlichen Interesse liegende Zwecke, sofern sie durch ein Bundesgesetz anerkannt sind.
-2 Das Enteignungsrecht kann nur geltend gemacht werden, wenn und
+###### Art. 1
 
-soweit es zur Erreichung des Zweckes notwendig ist.
-Art. 2
-II. Ausübung
-1. Grundsatz
+<sup>1</sup> Das Enteignungsrecht kann geltend gemacht werden für Werke, die im Interesse der Eidgenossenschaft oder eines grossen Teils des Landes liegen, sowie für andere im öffentlichen Interesse liegende Zwecke, sofern sie durch ein Bundesgesetz anerkannt sind.
 
-Der Bund kann das Enteignungsrecht selbst ausüben oder es an Dritte
-übertragen.
+<sup>2</sup> Das Enteignungsrecht kann nur geltend gemacht werden, wenn und soweit es zur Erreichung des Zweckes notwendig ist.
 
-2. Form
+## II. Ausübung
 
-1 Zur Ausübung des Enteignungsrechtes durch den Bund bedarf es
+### 1. Grundsatz
 
-Art. 3
-eines Beschlusses des Bundesrates, soweit nicht durch die Bundesgesetzgebung eine andere Amtsstelle dazu ermächtigt ist.
-2 Die Übertragung des Enteignungsrechtes an Dritte ist zulässig auf
+###### Art. 2
 
-Grund
-a.
+Der Bund kann das Enteignungsrecht selbst ausüben oder es an Dritte übertragen.
 
-eines Bundesbeschlusses für Werke, die im Interesse der Eidgenossenschaft oder eines grossen Teils des Landes liegen;
+### 2. Form
 
-AS 47 689 und BS 4 1133
-1
-Eingefügt durch Ziff. I 5 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
-BBl 1998 2591).
-2
-[BS 1 3; AS 1969 1249]. Den genannten Bestimmungen entsprechen heute die Art. 26, 36
-und 81 der BV vom 18. April 1999 (SR 101).
-3
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-4
-BBl 1926 II 1
+###### Art. 3
 
-1
+<sup>1</sup> Zur Ausübung des Enteignungsrechtes durch den Bund bedarf es eines Beschlusses des Bundesrates, soweit nicht durch die Bundesgesetzgebung eine andere Amtsstelle dazu ermächtigt ist.
 
-711
+<sup>2</sup>
 
-Enteignung
+Die Übertragung des Enteignungsrechtes an Dritte ist zulässig auf Grund:
 
-b.
+- a. eines Bundesbeschlusses für Werke, die im Interesse der Eidgenossenschaft oder eines grossen Teils des Landes liegen;
+- b. eines Bundesgesetzes für andere im öffentlichen Interesse liegende Zwecke.
 
-eines Bundesgesetzes für andere im öffentlichen Interesse liegende Zwecke.
+<sup>3</sup> Muss im Fall von Absatz 2 das Enteignungsrecht noch ausdrücklich erteilt werden, so entscheidet darüber das in der Sache zuständige Departement. Vorbehalten bleibt die Erteilung des Enteignungsrechts durch die Konzessionsbehörde in Konzessionen.[^5]
 
-3 Muss im Fall von Absatz 2 das Enteignungsrecht noch ausdrücklich
+## III. Umfang
 
-erteilt werden, so entscheidet darüber das in der Sache zuständige
-Departement. Vorbehalten bleibt die Erteilung des Enteignungsrechts
-durch die Konzessionsbehörde in Konzessionen.5
-Art. 4
-III. Umfang
+###### Art. 4
 
 Das Enteignungsrecht kann in Anspruch genommen werden:
-a.
 
-für die Erstellung, die Veränderung, den Unterhalt, den Betrieb sowie für die künftige Erweiterung eines Werkes;
+- a. für die Erstellung, die Veränderung, den Unterhalt, den Betrieb sowie für die künftige Erweiterung eines Werkes;
+- b. für die Herbeischaffung und die Ablagerung der erforderlichen Baustoffe;
+- c. für den Bezug der erforderlichen Baustoffe, wenn sie sonst nur zu sehr erschwerenden Bedingungen erhältlich sind;
+- d.[^6] im Zusammenhang mit einem Werk für die Schutz-, Wiederherstellungs- und Ersatzmassnahmen nach den bundesrechtlichen Vorschriften über den Schutz der Umwelt, der Natur und der Landschaft;
+- e.[^7] für die Vorkehren, die zum Ersatz enteigneter Rechte oder zur Wahrung der öffentlichen Interessen erforderlich sind.
 
-b.
+## IV. Gegenstand
 
-für die Herbeischaffung und die Ablagerung der erforderlichen
-Baustoffe;
+###### Art. 5
 
-c.
+<sup>1</sup> Gegenstand des Enteignungsrechtes können dingliche Rechte an Grundstücken sowie die aus dem Grundeigentum hervorgehenden Nachbarrechte, ferner die persönlichen Rechte von Mietern und Pächtern des von der Enteignung betroffenen Grundstückes sein.
 
-für den Bezug der erforderlichen Baustoffe, wenn sie sonst nur
-zu sehr erschwerenden Bedingungen erhältlich sind;
+<sup>2</sup> Diese Rechte können dauernd oder vorübergehend entzogen oder beschränkt werden.
 
-d.6 im Zusammenhang mit einem Werk für die Schutz-, Wiederherstellungs- und Ersatzmassnahmen nach den bundesrechtlichen Vorschriften über den Schutz der Umwelt, der Natur
-und der Landschaft;
-e.7 für die Vorkehren, die zum Ersatz enteigneter Rechte oder zur
-Wahrung der öffentlichen Interessen erforderlich sind.
-Art. 5
-IV. Gegenstand
+## V. Beschränkungen
 
-1 Gegenstand
+### 1. Zeitliche
 
-des Enteignungsrechtes können dingliche Rechte an
-Grundstücken sowie die aus dem Grundeigentum hervorgehenden
-Nachbarrechte, ferner die persönlichen Rechte von Mietern und Pächtern des von der Enteignung betroffenen Grundstückes sein.
+###### Art. 6
 
-2 Diese Rechte können dauernd oder vorübergehend entzogen oder
+<sup>1</sup> Eine vorübergehende Enteignung darf sich höchstens auf die Dauer von zehn Jahren erstrecken, wenn nicht durch Gesetz, Bundesratsbeschluss oder Abrede etwas anderes bestimmt ist.[^8] Die Frist beginnt mit der Einweisung in den Besitz und endigt auf alle Fälle drei Monate nach Vollendung des Werkes.
 
-beschränkt werden.
-Art. 6
-V. Beschränkungen
-1. Zeitliche
+<sup>2</sup> Verliert das Recht durch die vorübergehende Enteignung für den Enteigneten seinen Hauptwert, so kann er die dauernde Enteignung verlangen.
 
-5
-6
+### 2. Öffentlichrechtliche und nachbarrechtliche
 
-7
+###### Art. 7
 
-2
+<sup>1</sup> Soweit nicht durch Gesetz etwas anderes bestimmt ist, können auch Rechte an Grundstücken, die einem öffentlichen Zwecke dienen, enteignet werden.
 
-1 Eine vorübergehende Enteignung darf sich höchstens auf die Dauer
+<sup>2</sup> Werden bestehende öffentliche Einrichtungen (wie Wege, Brücken, Leitungen usw.) durch die Ausführung oder den Betrieb des Unternehmens des Enteigners in Mitleidenschaft gezogen, so hat er alle Vorkehren zu treffen, um deren Fortbenützung sicherzustellen, soweit dies durch das öffentliche Interesse gefordert wird.
 
-von fünf Jahren erstrecken, wenn nicht durch Gesetz, Bundesratsbeschluss oder Abrede etwas anderes bestimmt ist. Die Frist beginnt
-mit der Einweisung in den Besitz und endigt auf alle Fälle drei Monate nach Vollendung des Werkes.
+<sup>3</sup> Ebenso ist der Enteigner verpflichtet, die geeigneten Vorrichtungen zu erstellen, um die Öffentlichkeit und die benachbarten Grundstücke gegen Gefahren und Nachteile sicherzustellen, die mit der Erstellung und dem Betriebe seines Unternehmens notwendig verbunden und nicht nach Nachbarrecht zu dulden sind.
 
-Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Ziff. I 5 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
-BBl 1998 2591).
-Ursprünglich Bst. d.
+### 3. Erhaltung von Kulturland
 
-Enteignung. BG
+###### Art. 8
 
-711
+Gehen durch die Ausführung des Werkes grössere Flächen Kulturlandes verloren, so kann die Gewährung des Enteignungsrechtes an die Bedingung geknüpft werden, dass der Enteigner vollen oder teilweisen Ersatz durch Umwandlung von Ödland oder minderwertigem Land in Kulturland beschaffe. Zu diesem Zweck kann das Enteignungsrecht erteilt werden.
 
-2 Verliert das Recht durch die vorübergehende Enteignung für den
+### 4. Naturschönheiten
 
-Enteigneten seinen Hauptwert, so kann er die dauernde Enteignung
-verlangen.
-Art. 7
-2. Öffentlichrechtliche und
-nachbarrechtliche
+###### Art. 9
 
-1 Soweit nicht durch Gesetz etwas anderes bestimmt ist, können auch
+<sup>1</sup> Naturschönheiten sind soweit möglich zu erhalten.
 
-Rechte an Grundstücken, die einem öffentlichen Zwecke dienen, enteignet werden.
-2 Werden bestehende öffentliche Einrichtungen (wie Wege, Brücken,
+<sup>2</sup> Die Werke sind so auszuführen, dass sie das landschaftliche Bild möglichst wenig stören.
 
-Leitungen usw.) durch die Ausführung oder den Betrieb des Unternehmens des Enteigners in Mitleidenschaft gezogen, so hat er alle
-Vorkehren zu treffen, um deren Fortbenützung sicherzustellen, soweit
-dies durch das öffentliche Interesse gefordert wird.
-3 Ebenso ist der Enteigner verpflichtet, die geeigneten Vorrichtungen
+### 5. Brunnen und Quellen
 
-zu erstellen, um die Öffentlichkeit und die benachbarten Grundstücke
-gegen Gefahren und Nachteile sicherzustellen, die mit der Erstellung
-und dem Betriebe seines Unternehmens notwendig verbunden und
-nicht nach Nachbarrecht zu dulden sind.
-Art. 8
-3. Erhaltung
-von Kulturland
+###### Art. 10
 
-Gehen durch die Ausführung des Werkes grössere Flächen Kulturlandes verloren, so kann die Gewährung des Enteignungsrechtes an die
-Bedingung geknüpft werden, dass der Enteigner vollen oder teilweisen
-Ersatz durch Umwandlung von Ödland oder minderwertigem Land in
-Kulturland beschaffe. Zu diesem Zweck kann das Enteignungsrecht
-erteilt werden.
+Rechte an Brunnen, Quellen und andern Wasserläufen, die für ein Grundstück, eine Wasserversorgung oder eine andere dem allgemeinen Wohl dienende wasserbauliche Anlage unentbehrlich sind, können nur enteignet werden, wenn der Enteigner genügenden Ersatz an Wasser leistet.
 
-4. Naturschönheiten
+### 6. Bestandteile und Zugehör
 
-1 Naturschönheiten sind soweit möglich zu erhalten.
+###### Art. 11
 
-Art. 9
-2 Die Werke sind so auszuführen, dass sie das landschaftliche Bild
+<sup>1</sup> Bestandteile und Zugehör eines enteigneten Grundstückes, die ohne unverhältnismässige Kosten abgetrennt werden können, sind von der Enteignung auszunehmen: <br>auf Verlangen des Enteigneten, wenn sie für das Unternehmen des Enteigners nicht notwendig sind, <br>auf Verlangen des Enteigners, wenn sie vom Enteigneten auch ohne die Hauptsache nutzbringend verwendet werden können.
 
-möglichst wenig stören.
-Art. 10
-5. Brunnen
-und Quellen
+<sup>2</sup> Den Pfandgläubigern, deren Rechte durch die Trennung gefährdet werden, stehen die Sicherungsbefugnisse der Artikel 808 und 809 des Schweizerischen Zivilgesetzbuches[^9] zu, auch wenn keine verschuldete Wertverminderung vorliegt.
 
-Rechte an Brunnen, Quellen und andern Wasserläufen, die für ein
-Grundstück, eine Wasserversorgung oder eine andere dem allgemeinen Wohl dienende wasserbauliche Anlage unentbehrlich sind, können nur enteignet werden, wenn der Enteigner genügenden Ersatz an
-Wasser leistet.
+## VI. Ausdehnung
 
-6. Bestandteile
-und Zugehör
+### 1. Auf Begehren des Enteigneten
 
-1 Bestandteile und Zugehör eines enteigneten Grundstückes, die ohne
+###### Art. 12
 
-Art. 11
-unverhältnismässige Kosten abgetrennt werden können, sind von der
-3
+<sup>1</sup> Wird von einem Grundstück oder mehreren wirtschaftlich zusammengehörigen Grundstücken nur ein Teil in Anspruch genommen und dadurch die bestimmungsgemässe Verwendung des verbleibenden Teiles verunmöglicht oder unverhältnismässig erschwert, so kann der Enteignete die Enteignung des Ganzen verlangen.
 
-711
+<sup>2</sup> Wird dem Enteigneten durch die Einräumung eines beschränkten dinglichen Rechtes die bestimmungsgemässe Verwendung des Grundstückes verunmöglicht oder unverhältnismässig erschwert, so kann er die Enteignung des Grundstückes verlangen.
 
-Enteignung
+<sup>3</sup> Auf die Ausdehnung kann innert 20 Tagen nach rechtskräftiger Feststellung der Entschädigung verzichtet werden.
 
-Enteignung auszunehmen:
-auf Verlangen des Enteigneten, wenn sie für das Unternehmen des
-Enteigners nicht notwendig sind,
-auf Verlangen des Enteigners, wenn sie vom Enteigneten auch ohne
-die Hauptsache nutzbringend verwendet werden können.
-2 Den Pfandgläubigern, deren Rechte durch die Trennung gefährdet
+### 2. Auf Begehren des Enteigners
 
-werden, stehen die Sicherungsbefugnisse der Artikel 808 und 809 des
-Schweizerischen Zivilgesetzbuches8 zu, auch wenn keine verschuldete
-Wertverminderung vorliegt.
-Art. 12
-VI. Ausdehnung
-1. Auf Begehren
-des Enteigneten
+###### Art. 13
 
-1 Wird von einem Grundstück oder mehreren wirtschaftlich zusam-
+<sup>1</sup> Der Enteigner kann die Enteignung des Ganzen verlangen, wenn bei Teilenteignung die Entschädigung für die Wertverminderung des Restes mehr als einen Drittel seines Wertes beträgt.
 
-mengehörigen Grundstücken nur ein Teil in Anspruch genommen und
-dadurch die bestimmungsgemässe Verwendung des verbleibenden
-Teiles verunmöglicht oder unverhältnismässig erschwert, so kann der
-Enteignete die Enteignung des Ganzen verlangen.
-2 Wird dem Enteigneten durch die Einräumung eines beschränkten
+<sup>2</sup> Das Begehren ist bei der Schätzungsverhandlung durch Verlangen einer doppelten Schätzung (Art. 71) zu stellen; wird gegen den Entscheid der Schätzungskommission über die Teilenteignung Beschwerde an das Bundesverwaltungsgericht erhoben, so kann das Begehren auch noch mit der Beschwerde verbunden werden. Der Enteigner hat sich innert 20 Tagen nach rechtskräftiger Feststellung der Entschädigung darüber zu erklären, ob er die Teilenteignung oder die Enteignung des Ganzen wählt.[^10]
 
-dinglichen Rechtes die bestimmungsgemässe Verwendung des Grundstückes verunmöglicht oder unverhältnismässig erschwert, so kann er
-die Enteignung des Grundstückes verlangen.
-3 Auf die Ausdehnung kann innert 20 Tagen nach rechtskräftiger Fest-
+## VII. Verzicht
 
-stellung der Entschädigung verzichtet werden.
-Art. 13
-2. Auf Begehren
-des Enteigners
+###### Art. 14
 
-1 Der Enteigner kann die Enteignung des Ganzen verlangen, wenn bei
+<sup>1</sup> Innert 20 Tagen, nachdem der Entscheid über die Entschädigung in Rechtskraft erwachsen ist, kann der Enteigner, sofern er nicht schon vorläufige Besitzeinweisung verlangt hatte, durch schriftliche Erklärung gegenüber dem Enteigneten auf den Vollzug der Enteignung verzichten. Auf Begehren des Enteigners kann die Schätzungskommission die Frist unter Anzeige an den Enteigneten erstrecken.
 
-Teilenteignung die Entschädigung für die Wertverminderung des
-Restes mehr als einen Drittel seines Wertes beträgt.
-2 Das Begehren ist bei der Schätzungsverhandlung durch Verlangen
+<sup>2</sup> Der Enteigner hat dem Enteigneten den aus dem Verzicht entstandenen Schaden zu ersetzen. Die Entschädigungsklage ist bei der Schätzungskommission anzubringen und verjährt innert sechs Monaten nach der Verzichterklärung.
 
-einer doppelten Schätzung (Art. 71) zu stellen; wird gegen den Entscheid der Schätzungskommission über die Teilenteignung Beschwerde an das Bundesverwaltungsgericht erhoben, so kann das Begehren
-auch noch mit der Beschwerde verbunden werden. Der Enteigner hat
-sich innert 20 Tagen nach rechtskräftiger Feststellung der Entschädigung darüber zu erklären, ob er die Teilenteignung oder die Enteignung des Ganzen wählt.9
-Art. 14
-VII. Verzicht
+<sup>3</sup> Die im Grundbuch eingetragene Verfügungsbeschränkung kann der Enteignete gegen Vorweisung der Verzichterklärung löschen lassen.
 
-1 Innert 20 Tagen, nachdem der Entscheid über die Entschädigung in
+## VIII. Vorbereitende Handlungen
 
-Rechtskraft erwachsen ist, kann der Enteigner, sofern er nicht schon
-vorläufige Besitzeinweisung verlangt hatte, durch schriftliche Erklä8
-9
+###### Art. 15[^11]
 
-4
+<sup>1</sup> Soweit durch die Spezialgesetzgebung nicht etwas anderes bestimmt ist, müssen Begehungen, Planaufnahmen, Aussteckungen und Vermessungen, die zur Vorbereitung eines Vorhabens, für das die Enteignung beansprucht werden kann, unumgänglich sind, mindestens zehn Tage vor der Vornahme publiziert oder dem Eigentümer schriftlich angezeigt werden.
 
-SR 210
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+<sup>2</sup> Sind weitergehende vorbereitende Handlungen, wie Boden- und Gebäudeuntersuchungen unumgänglich, so sind sie dem Eigentümer mindestens 30 Tage vor der Vornahme schriftlich anzuzeigen. Sie bedürfen bei Widerspruch des Eigentümers der Bewilligung der nach Artikel 38 zuständigen Behörde. Die Widerspruchsfrist beträgt 10 Tage. Der Eigentümer ist auf diese Frist hinzuweisen.
 
-Enteignung. BG
+<sup>3</sup> Für den Schaden aus vorbereitenden Handlungen ist voller Ersatz zu leisten.
 
-711
+# Abschnitt II: Entschädigung
 
-rung gegenüber dem Enteigneten auf den Vollzug der Enteignung verzichten. Auf Begehren des Enteigners kann die Schätzungskommission die Frist unter Anzeige an den Enteigneten erstrecken.
-2 Der Enteigner hat dem Enteigneten den aus dem Verzicht entstande-
+## I. Im allgemeinen
 
-nen Schaden zu ersetzen. Die Entschädigungsklage ist bei der Schätzungskommission anzubringen und verjährt innert sechs Monaten
-nach der Verzichterklärung.
-3 Die im Grundbuch eingetragene Verfügungsbeschränkung kann der
-
-Enteignete gegen Vorweisung der Verzichterklärung löschen lassen.
-Art. 15
-VIII. Vorbereitende
-Handlungen
-
-1 Handlungen, die zur Vorbereitung eines Unternehmens, für das die
-
-Enteignung beansprucht werden kann, unumgänglich notwendig sind,
-wie Begehungen, Planaufnahmen, Aussteckungen und Vermessungen,
-müssen mindestens fünf Tage vor der Vornahme dem Eigentümer
-schriftlich angezeigt werden und dürfen wider den Willen des Eigentümers nur mit Bewilligung des in der Sache zuständigen Departements erfolgen. Für Begehungen, die zur Aufstellung des Planes des
-Unternehmens erforderlich sind, genügt jedoch eine in den betroffenen
-Gemeinden in ortsüblicher Weise zu erlassende Bekanntmachung.10
-2 Für den Schaden aus vorbereitenden Handlungen ist voller Ersatz zu
-
-leisten, der auf Kosten des Enteigners endgültig durch eine von der
-Kantonsregierung zu bezeichnende Behörde oder Amtsperson festzustellen ist. Der Bundesrat regelt das Verfahren.11
-
-Abschnitt II: Entschädigung
-Art. 16
-I. Im
-allgemeinen
+###### Art. 16
 
 Die Enteignung kann nur gegen volle Entschädigung erfolgen.
-Art. 17
 
-II. Art der
-Entschädigung
-1. Geldleistung
+## II. Art der Entschädigung
 
-10
-11
+### 1. Geldleistung
 
-Die Entschädigung ist, wenn Gesetz oder Abrede nichts anderes
-bestimmen, in Geld, als Kapitalzahlung oder als wiederkehrende Leistung, zu entrichten.
+###### Art. 17
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung des Satzes gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Die Entschädigung ist, wenn Gesetz oder Abrede nichts anderes bestimmen, in Geld, als Kapitalzahlung oder als wiederkehrende Leistung, zu entrichten.
 
-5
+### 2. Sachleistung
 
-711
+###### Art. 18
 
-Enteignung
+<sup>1</sup> An Stelle der Geldleistung kann ganz oder teilweise eine Sachleistung treten, so insbesondere, wenn infolge der Enteignung ein landwirtschaftliches Gewerbe nicht mehr fortgeführt werden kann, ferner bei der Enteignung von Wasser und Wasserkraft, bei Störung von Wegverbindungen und Leitungen.
 
-Art. 18
-2. Sachleistung
+<sup>2</sup> Ohne Zustimmung des Enteigneten dürfen Sachleistungen nur stattfinden, wenn seine Interessen ausreichend gewahrt werden.
 
-1 An Stelle der Geldleistung kann ganz oder teilweise eine Sachleis-
+<sup>3</sup> Ein Ersatzgrundstück darf nur zugewiesen werden, wenn der Enteignete zustimmt und die Pfandgläubiger des enteigneten Grundstückes, deren Rechte nicht abgelöst werden, das Ersatzgrundstück als Pfand annehmen.
 
-tung treten, so insbesondere, wenn infolge der Enteignung ein landwirtschaftliches Gewerbe nicht mehr fortgeführt werden kann, ferner
-bei der Enteignung von Wasser und Wasserkraft, bei Störung von
-Wegverbindungen und Leitungen.
-2 Ohne Zustimmung des Enteigneten dürfen Sachleistungen nur statt-
+## III. Bestandteile der Entschädigung
 
-finden, wenn seine Interessen ausreichend gewahrt werden.
-3 Ein Ersatzgrundstück darf nur zugewiesen werden, wenn der Enteig-
+###### Art. 19
 
-nete zustimmt und die Pfandgläubiger des enteigneten Grundstückes,
-deren Rechte nicht abgelöst werden, das Ersatzgrundstück als Pfand
-annehmen.
-Art. 19
-III. Bestandteile
-der Entschädigung
+Bei der Festsetzung der Entschädigung sind alle Nachteile zu berücksichtigen, die dem Enteigneten aus der Entziehung oder Beschränkung seiner Rechte erwachsen. Demnach sind zu vergüten:
 
-Bei der Festsetzung der Entschädigung sind alle Nachteile zu berücksichtigen, die dem Enteigneten aus der Entziehung oder Beschränkung
-seiner Rechte erwachsen. Demnach sind zu vergüten:
-a.
+- a. der volle Verkehrswert des enteigneten Rechtes;
+- [tab] a<sup>bis</sup>.[^12] für Kulturland im Geltungsbereich des Bundesgesetzes vom 4. Oktober 1991[^13] über das bäuerliche Bodenrecht (BGBB) das 3‑fache des ermittelten Höchstpreises gemäss Artikel 66 Absatz 1 BGBB;
+- b. wenn von einem Grundstück oder von mehreren wirtschaftlich zusammenhängenden Grundstücken nur ein Teil in Anspruch genommen wird, auch der Betrag, um den der Verkehrswert des verbleibenden Teils sich vermindert;
+- c. alle weitern dem Enteigneten verursachten Nachteile, die sich nach dem gewöhnlichen Lauf der Dinge als Folge der Enteignung voraussehen lassen.
 
-der volle Verkehrswert des enteigneten Rechtes;
+## IV. Verkehrswert
 
-b.
+### 1. Massgebender Zeitpunkt
 
-wenn von einem Grundstück oder von mehreren wirtschaftlich
-zusammenhängenden Grundstücken nur ein Teil in Anspruch
-genommen wird, auch der Betrag, um den der Verkehrswert
-des verbleibenden Teils sich vermindert;
+###### Art. 19<sup>bis</sup> [^14]
 
-c.
+Massgebend ist der Verkehrswert (Art. 19 Bst. a) im Zeitpunkt des Vorliegens eines vollstreckbaren Enteignungstitels.
 
-alle weitern dem Enteigneten verursachten Nachteile, die sich
-nach dem gewöhnlichen Lauf der Dinge als Folge der Enteignung voraussehen lassen.
+### 1<sup>bis</sup>.<sup>[^15]</sup> Berechnung im allgemeinen
 
-Art. 19bis 12
-IV. Verkehrswert
-1. Massgebender
-Zeitpunkt, Verfahren
+###### Art. 20
 
-12
+<sup>1</sup> Bei der Ermittlung des Verkehrswertes ist auch die Möglichkeit einer besseren Verwendung angemessen zu berücksichtigen.
 
-13
+<sup>2</sup> Soweit der Enteignete durch die Enteignung von besonderen Lasten befreit wird, ist deren Wert abzuziehen.
 
-6
+<sup>3</sup> Ausser Betracht fallen die durch das Unternehmen des Enteigners entstehenden Werterhöhungen oder Wertverminderungen. Die werterhöhenden Anlagen, für die keine Entschädigung entrichtet wird, kann der Enteignete bis zum Besitzesantritt des Enteigners wegnehmen, soweit es ohne Nachteil für das enteignete Recht möglich ist.
 
-1 Massgebend ist der Verkehrswert (Art. 19 Bst. a) im Zeitpunkt der
+### 2. Berücksichtigung der Belastungen
 
-Einigungsverhandlung.
-2 Können sich die Parteien nicht einigen und sind keine Einsprachen
+###### Art. 21
 
-oder Begehren nach den Artikeln 7–10 mehr hängig, so setzt die
-Schätzungskommission auf Ersuchen des Enteigneten sofort eine Zahlung in der voraussichtlichen Höhe der Verkehrswertentschädigung
-fest. Dieser Entscheid unterliegt nicht der Beschwerde an das Bundesverwaltungsgericht.13
+<sup>1</sup> Bei der Schätzung des Verkehrswertes von Grundstücken sind die zur Zeit der Auflegung des Enteignungsplanes bestehenden Dienstbarkeiten, mit Ausnahme der Nutzniessung, und die im Grundbuch vorgemerkten Miet- und Pachtrechte mit in Anschlag zu bringen.
 
-Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010). Siehe auch Ziff. II dieses Gesetzes (am Ende,
-SchlB Änd. vom 18. März 1971).
-Fassung des Satzes gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+<sup>2</sup> Sind andere persönliche Rechte, wie Vorkaufs‑, Rückkaufs- und Kaufsrechte, im Grundbuch vorgemerkt, so ist der Betrag der nach Artikel 23 den persönlich Berechtigten zu entrichtenden Entschädigung abzuziehen.
 
-Enteignung. BG
+<sup>3</sup> Sind solche Rechte ohne Zustimmung der im Range vorgehenden Grundpfand- und Grundlastberechtigten im Grundbuch eingetragen oder vorgemerkt worden, und werden diese Grundpfand- und Grundlastberechtigten bei Anwendung des in den Absätzen 1 und 2 geordneten Vorgehens geschädigt, so können sie verlangen, dass jene Rechte bei der Ermittlung des Verkehrswertes nicht berücksichtigt werden.
 
-711
+### 3. Bei Teilenteignung
 
-3 Für die Bezahlung des festgesetzten Betrags gelten sinngemäss die
+###### Art. 22
 
-Artikel 88–101. Der Verzicht auf die Enteignung (Art. 14) ist nach
-Ablauf der gesetzlichen Zahlungsfrist nicht mehr zulässig.
-4 Übersteigt die endgültige Entschädigung die bereits geleistete Zah-
+<sup>1</sup> Bei einer Teilenteignung ist für den Minderwert des verbleibenden Teiles insoweit kein Ersatz zu leisten, als er durch besondere Vorteile, die ihm aus dem Unternehmen des Enteigners entstehen, aufgewogen wird.
 
-lung, so ist der Differenzbetrag vom Tag des Eigentumsübergangs an
-bis zur Bezahlung zum üblichen Zinsfuss zu verzinsen. Ein zuviel ausbezahlter Betrag ist zurückzuerstatten.
-Art. 20
-1bis.14 Berechnung im allgemeinen
+<sup>2</sup> Dagegen ist auch derjenige Schaden zu berücksichtigen, der aus dem Entzug oder der Beeinträchtigung solcher den Verkehrswert beeinflussender Eigenschaften entsteht, die ohne die Enteignung aller Voraussicht nach dem verbleibenden Teile erhalten geblieben wären.
 
-1 Bei
+## V. Entschädigung für beschränkte dingliche Rechte
 
-der Ermittlung des Verkehrswertes ist auch die Möglichkeit
-einer besseren Verwendung angemessen zu berücksichtigen.
+### 1. Dienstbarkeiten und persönliche Rechte
 
-2 Soweit der Enteignete durch die Enteignung von besonderen Lasten
+###### Art. 23
 
-befreit wird, ist deren Wert abzuziehen.
-3 Ausser Betracht fallen die durch das Unternehmen des Enteigners
+<sup>1</sup> Für enteignete Dienstbarkeiten, mit Ausnahme der Nutzniessungen, und für die im Grundbuch vorgemerkten persönlichen Rechte ist dem Berechtigten der ganze aus ihrer Beschränkung oder ihrem Erlöschen (Art. 91) entstehende Schaden zu vergüten, soweit diese Rechte nach Artikel 21 Absatz 3 berücksichtigt werden können.
 
-entstehenden Werterhöhungen oder Wertverminderungen. Die werterhöhenden Anlagen, für die keine Entschädigung entrichtet wird, kann
-der Enteignete bis zum Besitzesantritt des Enteigners wegnehmen,
-soweit es ohne Nachteil für das enteignete Recht möglich ist.
-Art. 21
-2. Berücksichtigung der
-Belastungen
+<sup>2</sup> Mieter und Pächter können, auch wenn ihre Rechte im Grundbuch nicht vorgemerkt sind, Ersatz allen Schadens verlangen, der ihnen aus der vorzeitigen Aufhebung ihrer vor Einleitung des Enteignungsverfahrens abgeschlossenen Miet- und Pachtverträge entsteht.
 
-1 Bei der Schätzung des Verkehrswertes von Grundstücken sind die
+### 2. Grundpfandrechte, Grundlasten und Nutzniessungen
 
-zur Zeit der Auflegung des Enteignungsplanes bestehenden Dienstbarkeiten, mit Ausnahme der Nutzniessung, und die im Grundbuch
-vorgemerkten Miet- und Pachtrechte mit in Anschlag zu bringen.
-2 Sind
+###### Art. 24
 
-andere persönliche Rechte, wie Vorkaufs-, Rückkaufs- und
-Kaufsrechte, im Grundbuch vorgemerkt, so ist der Betrag der nach
-Artikel 23 den persönlich Berechtigten zu entrichtenden Entschädigung abzuziehen.
+<sup>1</sup> Den Grundpfand-, Grundlast- und Nutzniessungsberechtigten haftet an Stelle der enteigneten Sache die dafür geleistete Entschädigung nach Massgabe des Zivilrechtes. Sie haben das Recht zur selbständigen Antragstellung, soweit eine Benachteilung ihrer Rechte in Frage kommen kann.
 
-3 Sind solche Rechte ohne Zustimmung der im Range vorgehenden
+<sup>2</sup> Die Nutzniessungsberechtigten können ausserdem selbständig Ersatz für den Schaden verlangen, der ihnen aus dem Entzug des Nutzniessungsgegenstandes erwächst.
 
-Grundpfand- und Grundlastberechtigten im Grundbuch eingetragen
-oder vorgemerkt worden, und werden diese Grundpfand- und Grundlastberechtigten bei Anwendung des in den Absätzen 1 und 2 geordneten Vorgehens geschädigt, so können sie verlangen, dass jene Rechte
-bei der Ermittlung des Verkehrswertes nicht berücksichtigt werden.
-Art. 22
-3. Bei Teilenteignung
+## VI. Ausschluss einer Entschädigung
 
-14
+###### Art. 25
 
-1 Bei einer Teilenteignung ist für den Minderwert des verbleibenden
+Soweit Rechte und Ansprüche durch widerrechtliche oder missbräuchliche Handlungen oder nur zu dem Zwecke begründet wurden, eine Entschädigung zu erwirken, ist kein Ersatz zu leisten.
 
-Teiles insoweit kein Ersatz zu leisten, als er durch besondere Vorteile,
-die ihm aus dem Unternehmen des Enteigners entstehen, aufgewogen
-wird.
+## VII. Neue Eigentumsverhältnisse
 
-Nummerierung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
+###### Art. 26
 
-7
+<sup>1</sup> Soweit der Enteigner gemäss Artikel 7 Anlagen erstellt, die bestehende ersetzen oder ergänzen, gehen sie, wenn nichts anderes vereinbart wurde, in das Eigentum desjenigen über, dem die bestehenden gehörten. Der Enteigner hat für eine aus ihrem Unterhalte sich ergebende Mehrbelastung Schadenersatz zu leisten, soweit dieser Schaden nicht durch Vorteile aufgewogen wird, die aus der Neuanlage entstehen.
 
-711
+<sup>2</sup> Durch die Neuanlagen verfügbar gewordene, dem öffentlichen Gebrauche entzogene Anlagen und Grundstücke fallen dem Enteigner zu.
 
-Enteignung
+<sup>3</sup> Streitigkeiten über diese Verhältnisse entscheidet die Schätzungskommission.
 
-2 Dagegen ist auch derjenige Schaden zu berücksichtigen, der aus dem
+# Abschnitt III: Enteignungsverfahren[^16]
 
-Entzug oder der Beeinträchtigung solcher den Verkehrswert beeinflussender Eigenschaften entsteht, die ohne die Enteignung aller Voraussicht nach dem verbleibenden Teile erhalten geblieben wären.
-Art. 23
-V. Entschädigung für
-beschränkte
-dingliche Rechte
-1. Dienstbarkeiten und
-persönliche
-Rechte
+## I. Grundsatz
 
-1 Für enteignete Dienstbarkeiten, mit Ausnahme der Nutzniessungen,
+###### Art. 27[^17]
 
-und für die im Grundbuch vorgemerkten persönlichen Rechte ist dem
-Berechtigten der ganze aus ihrer Beschränkung oder ihrem Erlöschen
-(Art. 91) entstehende Schaden zu vergüten, soweit diese Rechte nach
-Artikel 21 Absatz 3 berücksichtigt werden können.
-2 Mieter und Pächter können, auch wenn ihre Rechte im Grundbuch
+Das Enteignungsverfahren ist kombiniert mit dem Plangenehmigungsverfahren für das jeweilige Werk, für das enteignet werden soll, durchzuführen. Wo das Gesetz kein Plangenehmigungsverfahren vorsieht, ist das Enteignungsverfahren als selbständiges Verfahren durchzuführen.
 
-nicht vorgemerkt sind, Ersatz allen Schadens verlangen, der ihnen aus
-der vorzeitigen Aufhebung ihrer vor Einleitung des Enteignungsverfahrens abgeschlossenen Miet- und Pachtverträge entsteht.
-Art. 24
-2. Grundpfandrechte, Grundlasten und Nutzniessungen
+## II. Kombiniertes Enteignungsverfahren
 
-1 Den Grundpfand-, Grundlast- und Nutzniessungsberechtigten haftet
+### 1. Plangenehmigungsgesuch
 
-an Stelle der enteigneten Sache die dafür geleistete Entschädigung
-nach Massgabe des Zivilrechtes. Sie haben das Recht zur selbständigen Antragstellung, soweit eine Benachteilung ihrer Rechte in Frage
-kommen kann.
-2 Die Nutzniessungsberechtigten können ausserdem selbständig Ersatz
+###### Art. 28[^18]
 
-für den Schaden verlangen, der ihnen aus dem Entzug des Nutzniessungsgegenstandes erwächst.
-Art. 25
-VI. Ausschluss
-einer Entschädigung
+<sup>1</sup> Sind für ein mit einer Plangenehmigung zu bewilligendes Werk Enteignungen notwendig, so hat sich das Plangenehmigungsgesuch zu Notwendigkeit und Umfang der Enteignungen zu äussern.
 
-Soweit Rechte und Ansprüche durch widerrechtliche oder missbräuchliche Handlungen oder nur zu dem Zwecke begründet wurden, eine
-Entschädigung zu erwirken, ist kein Ersatz zu leisten.
-Art. 26
+<sup>2</sup> Dem Plangenehmigungsgesuch sind ein Enteignungsplan und eine Grunderwerbstabelle beizulegen, in der die zu enteignenden Grundstücke verzeichnet sind mit Angabe ihrer Eigentümer, des Flächenmasses sowie der aus dem Grundbuch oder den sonstigen öffentlichen Büchern ersichtlichen und zu enteignenden beschränkten dinglichen sowie vorgemerkten persönlichen Rechte.
 
-VII. Neue Eigen- 1 Soweit der Enteigner gemäss Artikel 7 Anlagen erstellt, die bestetumsverhältnisse
+<sup>3</sup> Bei der Errichtung von Dienstbarkeiten sind die Grundzüge des Inhalts der Dienstbarkeit bekannt zu geben.
 
-hende ersetzen oder ergänzen, gehen sie, wenn nichts anderes vereinbart wurde, in das Eigentum desjenigen über, dem die bestehenden
-gehörten. Der Enteigner hat für eine aus ihrem Unterhalte sich ergebende Mehrbelastung Schadenersatz zu leisten, soweit dieser Schaden
-nicht durch Vorteile aufgewogen wird, die aus der Neuanlage entstehen.
+<sup>4</sup> Bei vorübergehenden Enteignungen ist anzugeben, für welche Dauer die Rechte beansprucht werden.
 
-2 Durch
+###### Art. 29[^19]
 
-die Neuanlagen verfügbar gewordene, dem öffentlichen
-Gebrauche entzogene Anlagen und Grundstücke fallen dem Enteigner
-zu.
+### 2. Publikation
 
-8
+###### Art. 30[^20]
 
-Enteignung. BG
+<sup>1</sup> In der Publikation des Plangenehmigungsgesuchs ist auf die innert der Einsprachefrist anzumeldenden Begehren nach Artikel 33 Absätze 1 und 2 hinzuweisen.
 
-711
+<sup>2</sup>
 
-3 Streitigkeiten über diese Verhältnisse entscheidet die Schätzungs-
+In der Publikation ist ausdrücklich aufmerksam zu machen auf:
 
-kommission.
+- a. Artikel 32 über die Information der Mieter und Pächter;
+- b. Artikel 42–44 über den Enteignungsbann.
 
-Abschnitt III: Planauflage
-Art. 27
-I. Pläne.
-Verzeichnis
-der enteigneten
-Rechte
+### 3. Persönliche Anzeige
 
-1 Der Enteigner hat für jede Gemeinde, deren Gebiet durch das Werk
+###### Art. 31[^21]
 
-berührt wird, einen Plan zu erstellen, aus dem Art, Umfang und Lage
-des Werkes, die notwendigen Sicherheitszonen sowie die zur Wahrung der öffentlichen Interessen vorgesehenen Vorkehren ersichtlich
-sind.
-2 Überdies
+<sup>1</sup> Der Enteigner hat jedem aus dem Grundbuch und den sonstigen öffentlichen Büchern ersichtlichen oder ihm sonst bekannten zu Enteignenden vor der Publikation des Gesuchs eine Kopie des Publikationstextes zuzustellen. Er hat anzugeben, was er von jedem einzelnen verlangt.
 
-sind für jede Gemeinde ein Enteignungsplan und eine
-Grunderwerbstabelle anzufertigen, in der die zu enteignenden Grundstücke mit Angabe ihrer Eigentümer, des Flächenmasses sowie der aus
-dem Grundbuch oder den sonstigen öffentlichen Büchern ersichtlichen
-und zu enteignenden beschränkten dinglichen Rechte verzeichnet sind.
+<sup>2</sup> Erhält der zu Enteignende die persönliche Anzeige nach der Publikation, so läuft für ihn die Einsprachefrist vom Empfang der persönlichen Anzeige an.
 
-3 Bei der Enteignung für künftige Erweiterungen schon bestehender
+<sup>3</sup>
 
-öffentlicher Werke genügen der Enteignungsplan und die Grunderwerbstabelle.
-4 Bei vorübergehenden Enteignungen ist anzugeben, für welche Zeit
+Die persönliche Anzeige hat zu enthalten:
 
-die Rechte beansprucht werden.
-Art. 28
-II. Aussteckung
+- a. die Angabe von Zweck und Umfang der Enteignung;
+- b. eine summarische Orientierung über Art und Lage des zu erstellenden Werkes;
+- c. die in Anspruch genommenen oder einzuräumenden Rechte;
+- d. die Angabe, wo die Gesuchsunterlagen während der Einsprachefrist eingesehen werden können;
+- e. die Aufforderung zur Anmeldung der Einsprachen und Forderungen gemäss Artikel 33 Absatz 1;
+- f. die Aufforderung zur Benachrichtigung der Mieter und Pächter gemäss Artikel 32;
+- g. den Hinweis auf den Enteignungsbann und dessen Folgen gemäss den Artikeln 42–44.
 
-Vor der öffentlichen Auflage der Pläne (Art. 30) sind die durch das zu
-erstellende Werk bedingten Veränderungen im Gelände durch Aussteckungen und, wenn die Einwirkungen auf die nicht enteigneten
-Teile und Nachbargrundstücke und auf die öffentlichen Wege und
-Einrichtungen anders nicht leicht beurteilt werden können, auch durch
-Aufstellung von Profilen offenkundig zu machen.
+### 4. Mitteilung an Mieter und Pächter
 
-III. Ergänzungen
+###### Art. 32[^22]
 
-1 Die Pläne und Verzeichnisse sind dem Präsidenten der Schätzungs-
+<sup>1</sup> Wird durch die Enteignung in Miet- und Pachtverträge eingegriffen, die nicht im Grundbuch vorgemerkt sind, so haben die Vermieter und Verpächter ihren Mietern und Pächtern sofort nach Empfang der persönlichen Anzeige davon Mitteilung zu machen und den Enteigner über solche Miet- und Pachtverhältnisse in Kenntnis zu setzen.
 
-Art. 29
-kommission einzureichen. Er prüft, ob sie den Vorschriften des Artikels 27 entsprechen, verfügt allfällige Ergänzungen und stellt sodann
-die Pläne und Verzeichnisse den einzelnen Gemeinderäten zur Auflage zu.
-2 Sind die Vorschriften des Artikels 28 nicht befolgt, so ordnet er
+<sup>2</sup> Erhalten die Vermieter oder Verpächter die persönliche Anzeige erst nach der Publikation, so gelten für die Mieter und Pächter die gleichen Fristen wie für die Vermieter oder Verpächter.
 
-ebenfalls das Erforderliche an.
-3 Wenn
+### 5. Einsprache
 
-Abänderungen die Interessen von Enteigneten wesentlich
-berühren, so sind die Pläne zu ergänzen oder zu ersetzen.
+###### Art. 33[^23]
 
-9
+<sup>1</sup>
 
-711
+Folgende Begehren sind innerhalb der Einsprachefrist von 30 Tagen geltend zu machen:
 
-Enteignung
+- a. Einsprachen gegen die Enteignung;
+- b. Begehren nach den Artikeln 7–10;
+- c. Begehren um Sachleistung (Art. 18);
+- d. Begehren um Ausdehnung der Enteignung (Art. 12);
+- e. die geforderte Enteignungsentschädigung.
 
-4 Eine Ausfertigung der Pläne bleibt bis zur Vollendung des Werkes in
+<sup>2</sup> Zur Anmeldung von Forderungen innerhalb der Einsprachefrist sind auch die Mieter und Pächter sowie die Dienstbarkeitsberechtigten und die Gläubiger aus vorgemerkten persönlichen Rechten (Art. 23 und 24 Abs. 2) verpflichtet. Pfandrechte und Grundlasten, die auf einem in Anspruch genommenen Grundstück haften, sind nicht anzumelden, Nutzniessungsrechte nur, soweit behauptet wird, aus dem Entzuge des Nutzniessungsgegenstandes entstehe Schaden (Art. 24).
 
-Verwahrung des Gemeinderates.
-5 Bei Starkstromanlagen gibt der Präsident der Schätzungskommission
+<sup>3</sup> Die geforderte Enteignungsentschädigung nach Absatz 1 Buchstabe e und Absatz 2 ist nach den Bestandteilen von Artikel 19 aufzugliedern und möglichst zu beziffern. Die Entschädigungsbegehren können im folgenden Einigungsverfahren noch konkretisiert werden.
 
-dem Eidgenössischen Starkstrominspektorat von den zur Auflage in
-den Gemeinden bestimmten Plänen Kenntnis.
-Art. 30
-IV. Anzeigen
-1. Öffentliche
+<sup>4</sup> Soweit sich die enteigneten Rechte aus der Grunderwerbstabelle ergeben oder offenkundig sind, werden sie von der Schätzungskommission auch ohne Anmeldung geschätzt.
 
-1 Der Gemeinderat macht unverzüglich öffentlich bekannt, dass die
+### 6. Plangenehmigung
 
-Pläne und Verzeichnisse während 30 Tagen zur Einsicht aufliegen und
-dass innert dieser Frist die Beteiligten bei ihm schriftlich anzumelden
-haben:
-a.
+###### Art. 34[^24]
 
-Einsprachen gegen die Enteignung,
+<sup>1</sup> Mit der Plangenehmigung entscheidet die Genehmigungsbehörde auch über die enteignungsrechtlichen Einsprachen gemäss Artikel 33 Absatz 1 Buchstaben a–c.
 
-b.
+<sup>2</sup> Soweit ein Einigungs- und gegebenenfalls ein Schätzungsverfahren in Bezug auf die Begehren nach Artikel 33 Absatz 1 Buchstaben d und e erforderlich ist, übermittelt die Genehmigungsbehörde nach Rechtskraft der Plangenehmigung dem Präsidenten der zuständigen Schätzungskommission namentlich den Entscheid, die genehmigten Pläne, den Enteignungsplan, die Grunderwerbstabelle und die angemeldeten Forderungen.
 
-Begehren, die eine Planänderung bezwecken, und
+### 7. Vereinfachtes Plangenehmigungsverfahren
 
-c.
+###### Art. 35[^25]
 
-die Forderungen für die zu enteignenden Rechte unter den in
-den Artikeln 38–41 bezeichneten Rechtsfolgen.
+<sup>1</sup> Findet ein vereinfachtes Plangenehmigungsverfahren ohne Publikation Anwendung und sollen damit Enteignungen bewilligt werden, so gelten die Artikel 28 und 31–34 sinngemäss.
 
-2 In der Bekanntmachung ist auf die Vorschriften der Artikel 32 und
+<sup>2</sup> Der Enteigner hat die persönlichen Anzeigen gemäss Artikel 31 der Genehmigungsbehörde einzureichen. Diese leitet die persönlichen Anzeigen zusammen mit dem Gesuch an die zu Enteignenden weiter.
 
-42 ausdrücklich aufmerksam zu machen.
-3 Erstreckt sich die Enteignung auf eine grössere Zahl von Gemein-
+## III. Selbständiges Enteignungsverfahren
 
-den, so kann der Präsident der Schätzungskommission die Eingabefrist
-bis auf 60 Tage verlängern, wenn es für die gemeinschaftliche Wahrung der Rechte und Interessen der Enteigneten angezeigt erscheint.
-4 Sind die Pläne unvollständig, so kann ihre Ergänzung innert der Ein-
+### 1. Voraussetzungen
 
-gabefrist beim Präsidenten der Schätzungskommission verlangt werden; die Pläne sind neu aufzulegen, wenn die Abänderungen die Interessen von Enteigneten wesentlich berühren.
-Art. 31
-2. Persönliche
+###### Art. 36[^26]
 
-1 Der Enteigner hat jedem aus dem Grundbuch oder den öffentlichen
+<sup>1</sup> Werden Rechte nach Artikel 5 enteignet, ohne dass darüber in einem kombinierten Verfahren nach den Artikeln 28–35 zu entscheiden ist, so ist ein selbständiges Enteignungsverfahren durchzuführen.
 
-Büchern ersichtlichen oder ihm sonst bekannten Entschädigungsberechtigten gleichzeitig mit der Bekanntmachung des Gemeinderates
-ein Doppel zuzustellen und anzugeben, was er von jedem einzelnen
-verlangt.
-2 Erhält der Entschädigungsberechtigte die persönliche Anzeige nach
+<sup>2</sup>
 
-der öffentlichen Bekanntmachung, so läuft für ihn die Eingabefrist
-vom Empfang der persönlichen Anzeige an.
-Art. 32
-3. An Mieter
-und Pächter
+Wurde für das Werk bereits ein Enteignungsverfahren durchgeführt, so ist ein selbständiges Enteignungsverfahren nur zulässig:
 
-10
+- a. wenn der Enteigner entgegen dem aufgelegten Enteignungsplan und der Grunderwerbstabelle oder der persönlichen Anzeige oder über diese hinaus ein Recht in Anspruch nimmt oder schmälert; oder
+- b. wenn sich eine im Zeitpunkt der Planauflage oder der persönlichen Anzeige nicht oder nicht nach ihrem Umfang vorherzusehende Schädigung des Enteigneten einstellt.
 
-Wird durch die Enteignung in Miet- und Pachtverträge eingegriffen,
-die nicht im Grundbuch vorgemerkt sind, so haben die Vermieter und
-Verpächter davon ihren Mietern und Pächtern sofort nach Empfang
-der Anzeige Mitteilung zu machen.
+### 2. Bereits in Anspruch genommene Rechte
 
-711
+###### Art. 37[^27]
 
-Enteignung. BG
+<sup>1</sup> Soweit das zu enteignende Recht faktisch bereits in Anspruch genommen wird, hat der Enteigner nach Kenntnisnahme der Inanspruchnahme des Rechts bei der zuständigen Behörde die Einleitung des selbständigen Enteignungsverfahrens zu beantragen.
 
-Art. 33
-V. Abgekürztes
-Verfahren
-1. Voraussetzungen
+<sup>2</sup> In diesen Fällen ist überdies auch der Enteignete befugt, bei der zuständigen Behörde die Einleitung des selbständigen Enteignungsverfahrens zu verlangen.
 
-Sofern die von der Enteignung Betroffenen genau bestimmt werden
-können, kann mit Bewilligung des Präsidenten der Schätzungskommission die öffentliche Planauflage durch eine persönliche Anzeige
-ersetzt werden:
-a.
+<sup>3</sup> Enteignungsrechtliche Begehren und Forderungen verjähren fünf Jahre, nachdem der Enteignete Kenntnis von der Inanspruchnahme des Rechts hatte.
 
-wenn die Enteignung nur vorübergehend ist oder verhältnismässig wenige Enteignete betrifft;
+### 3. Zuständigkeit
 
-b.
+###### Art. 38[^28]
 
-wenn sie durch unwesentliche Veränderungen oder Erweiterungen oder den Unterhalt oder Betrieb eines bestehenden öffentlichen Werkes veranlasst wird;
+<sup>1</sup> Für das selbständige Enteignungsverfahren ist das in der Sache zuständige Departement zuständig.
 
-c.
+<sup>2</sup> Anstelle des Departements entscheidet die Plangenehmigungsbehörde, wenn die Enteignung in Zusammenhang mit einem Werk erfolgt, für dessen Erstellung die Spezialgesetzgebung eine Plangenehmigung vorsieht.
 
-wenn sie durch nachträgliche Abänderungen des Planes ausgedehnt wird oder für einzelne davon Betroffene sich anders gestaltet;
+<sup>3</sup> Besondere Zuständigkeitsregelungen in anderen Bundesgesetzen bleiben vorbehalten.
 
-d.
+### 4. Eröffnung des Verfahrens
 
-wenn es sich um die Erneuerung befristeter Rechte handelt.
+###### Art. 39[^29]
 
-Art. 34
-2. Inhalt
-der Anzeige
+<sup>1</sup> Die zuständige Behörde prüft das Gesuch um Eröffnung eines selbständigen Enteignungsverfahrens und fordert vom Enteigner die erforderlichen Unterlagen an.
 
-1 Die persönliche Anzeige soll enthalten:
+<sup>2</sup> Sie kann insbesondere die Unterlagen gemäss Artikel 28 und persönliche Anzeigen gemäss Artikel 31 verlangen.
 
-a.
+### 5. Verfahren
 
-die Angabe von Zweck und Umfang der Enteignung;
+###### Art. 40[^30]
 
-b.
+<sup>1</sup> Die zuständige Behörde entscheidet, ob eine Publikation mit öffentlicher Auflage des Gesuchs notwendig ist; die Artikel 30–33 sind sinngemäss anwendbar.
 
-Art und Lage des zu erstellenden Werkes;
+<sup>2</sup> Braucht es keine Publikation, unterbreitet die zuständige Behörde das Enteignungsgesuch den Gesuchsgegnern und allfällig weiteren Betroffenen direkt; in diesem Fall sind die Artikel 31–33 und 35 Absatz 2 sinngemäss anwendbar.
 
-c.
+<sup>3</sup> Die zuständige Behörde kann zudem die Aussteckung und Profilierung des geplanten Werkes anordnen.
 
-das in Anspruch genommene oder einzuräumende Recht;
+### 6. Entscheid
 
-d.
+###### Art. 41[^31]
 
-die Angabe, wo ein Plan über das Werk während der Eingabefrist eingesehen werden kann, sofern ein solcher nicht beigelegt wird;
+<sup>1</sup> Die zuständige Behörde entscheidet über die enteignungsrechtlichen Einsprachen gemäss Artikel 33 Absatz 1 Buchstaben a–c.
 
-e.
+<sup>2</sup> Soweit ein Einigungs- und gegebenenfalls ein Schätzungsverfahren in Bezug auf Begehren nach Artikel 33 Absatz 1 Buchstaben d und e erforderlich ist, übermittelt die zuständige Behörde nach Rechtskraft des Entscheids nach Absatz 1 dem Präsidenten der zuständigen Schätzungskommission namentlich den Entscheid, die genehmigten Pläne, den Enteignungsplan, die Grunderwerbstabelle und die angemeldeten Forderungen.
 
-die Aufforderung zur Anmeldung der Einsprachen und Forderungen gemäss den Artikeln 35–37;
+## IV. Enteignungsbann
 
-f.
+### 1. Inhalt
 
-die Rechtsfolgen für den Unterlassungsfall gemäss den Artikeln 39–41;
+###### Art. 42[^32]
 
-g.
+Mit der Zustellung der persönlichen Anzeige oder des Enteignungsgesuchs an den zu Enteignenden dürfen ohne Zustimmung des Enteigners keine die Enteignung erschwerenden rechtlichen oder tatsächlichen Verfügungen mehr getroffen werden.
 
-die Aufforderung zur Benachrichtigung der Mieter und Pächter gemäss Artikel 32.
+### 2. Anmerkung der Beschränkung der Verfügungsbefugnis
 
-2 Dem Präsidenten der zuständigen Schätzungskommission und dem
+###### Art. 43[^33]
 
-Gemeinderat derjenigen Gemeinde, auf deren Gebiet in dieser Weise
-Rechte in Anspruch genommen werden, ist eine Abschrift der Anzeige
-zuzustellen. Artikel 28 ist anwendbar. Der Präsident der Schätzungskommission kann auch die Ergänzung mangelhafter Anzeigen oder
-Pläne anordnen.
-Art. 35
-VI. Einsprachen
-und Forderungen
-1. Einsprachen
+Der Enteigner kann gegen Vorweisung einer Bescheinigung der Genehmigungsbehörde oder der nach Artikel 38 zuständigen Behörde im Grundbuch eine Beschränkung der Verfügungsbefugnis anmerken lassen.
 
-Innert der Eingabefrist sind beim Gemeinderat schriftlich und mit
-Begründung einzureichen:
-a.
+### 3. Schadenersatzpflicht
 
-Einsprachen gegen die Enteignung;
-11
+###### Art. 44
 
-711
+<sup>1</sup> Für den aus dem Enteignungsbann entstehenden Schaden hat der Enteigner vollen Ersatz zu leisten.
 
-Enteignung
+<sup>2</sup> Bestand und Höhe des Schadens werden in Verbindung mit der Feststellung der Entschädigung aus der Enteignung festgesetzt.
 
-b.
+<sup>3</sup> Sind seit Einleitung des Enteignungsverfahrens mehr als zwei Jahre verflossen, ohne dass es zu einer Einigung der Parteien oder zu einer Schätzungsverhandlung gekommen ist, so kann der Enteignete die Feststellung des Schadens schon vorher in einem besonderen Verfahren verlangen.<br>
 
-Begehren nach den Artikeln 7–10.
+# Abschnitt IV: Einigungsverfahren
 
-Art. 36
-2. Forderungen
-a. Des Eigentümers
+## I. Einleitung des Verfahrens
 
-Innert der Eingabefrist sind ferner und in gleicher Weise anzumelden:
-a.
+###### Art. 45[^34]
 
-die Schadenersatzforderungen für die Enteignung oder Einräumung von Rechten, für Minderwert und für den aus der Enteignung sonst entstehenden Schaden, auch wenn das Recht zur
-Enteignung bestritten wird. Dabei ist anzugeben, ob Entschädigung in Geld und in welcher Höhe verlangt wird;
+Der Präsident der zuständigen Schätzungskommission eröffnet das Einigungsverfahren auf schriftliches Gesuch des Enteigners, eines Enteigneten oder einer Nebenpartei hin.
 
-b.
+## II. Vorladung
 
-die Begehren um Ausdehnung der Enteignung (Art. 12);
+### 1. Der Hauptparteien
 
-c.
+###### Art. 46[^35]
 
-die Begehren um Sachleistung (Art. 18).
+<sup>1</sup> Der Präsident lädt den Enteigner und die Enteigneten durch persönliche Mitteilung zur Einigungsverhandlung ein, die in der Regel an Ort und Stelle stattfinden soll.
 
-Art. 37
-b. Anderer
-Berechtigter
+<sup>2</sup> Leistet der Enteigner der Vorladung keine Folge, so setzt der Präsident eine neue Verhandlung an. Bleiben Enteignete aus, so fällt ihnen gegenüber das Einigungsverfahren dahin, sofern nicht der Präsident eine Verhandlung für notwendig erachtet.
 
-Zur Anmeldung von Forderungen sind die Mieter und Pächter sowie
-die Dienstbarkeitsberechtigten und die Gläubiger aus vorgemerkten
-persönlichen Rechten (Art. 23 und 24 Abs. 2) verpflichtet. Pfandrechte und Grundlasten, die auf einem in Anspruch genommenen
-Grundstücke haften, sind nicht anzumelden, Nutzniessungsrechte nur,
-soweit behauptet wird, aus dem Entzuge des Nutzniessungsgegenstandes entstehe Schaden (Art. 24).
-Art. 38
+### 2. Der Nebenparteien
 
-3. Offenkundige
-Rechte
+###### Art. 47[^36]
 
-Soweit die enteigneten Rechte sich aus der Grunderwerbstabelle ergeben oder offenkundig sind, werden sie von der Schätzungskommission
-auch ohne Anmeldung geschätzt.
-Art. 39
+<sup>1</sup> Mit persönlicher Mitteilung einzuladen sind auch die Grundpfand-, Grundlast- und Nutzniessungsberechtigten. Sind diese nicht namentlich bekannt, so hat der Präsident der Schätzungskommission die erforderlichen Nachforschungen anzustellen oder die Einladung zu publizieren.
 
-4. Säumnisfolgen
-a. Bei Einsprachen
+<sup>2</sup>
 
-1 Nach Ablauf der Eingabefrist können Einsprachen gegen die Enteig-
+In der Einladung zur Einigungsverhandlung sind die Grundpfand-, Grundlast- und Nutzniessungsberechtigten darauf hinzuweisen, dass bei ihrem Ausbleiben:
 
-nung nur noch geltend gemacht werden, wenn die Ausführung des
-Werkes noch nicht in Angriff genommen worden ist und die Einhaltung der Frist wegen unverschuldeter Hindernisse nicht möglich war.
-2 Die nachträgliche Einsprache kann innert 30 Tagen nach Wegfall des
+- a. der Eigentümer berechtigt ist, über die Entschädigung eine auch für sie verbindliche Vereinbarung abzuschliessen; und
+- b. sie zu keinen weiteren Verfahrensschritten eingeladen werden, ausser sie ersuchen darum.
 
-Hindernisses beim Präsidenten der Schätzungskommission angebracht
-werden.
-Art. 40
-b. Bei andern
-Begehren
+## III. Zweck der Verhandlung
 
-12
+###### Art. 48[^37]
 
-Konnten Begehren des Enteigneten um Wiederherstellung gestörter
-privater Wegverbindungen und Leitungen sowie Begehren zur Wahrung der öffentlichen Interessen wegen unverschuldeter Hindernisse
-innert der Eingabefrist nicht geltend gemacht werden, so können sie
-noch bis zum Schlusse der Einigungsverhandlung angebracht werden.
+In der Verhandlung sind die Entschädigungsforderungen und die damit zusammenhängenden Fragen zu besprechen und die zur Abklärung streitiger oder zweifelhafter Punkte dienlichen Erhebungen zu machen. Der Präsident soll versuchen, eine Verständigung herbeizuführen.
 
-711
+## IV. Protokoll[^38]
 
-Enteignung. BG
+###### Art. 49
 
-Art. 4115
-c. Bei
-Forderungen
+Über die Verhandlungen wird ein Protokoll geführt, das enthalten muss:
 
-1 Entschädigungsforderungen können auch nach Ablauf der Eingabe-
+- a. die Namen der erschienenen Beteiligten;
+- b. die Vereinbarungen sowie die Erklärungen der Parteien über Anerkennungen, Verzichte und Rechtsvorbehalte;
+- c. die Unterschrift des Präsidenten der Schätzungskommission; Vereinbarungen und Erklärungen nach Buchstabe *b* sind auch von den Parteien zu unterzeichnen.
 
-frist und nach Durchführung des Schätzungsverfahrens noch geltend
-gemacht werden,
-a.
+###### Art. 50–52[^39]
 
-wenn ein Berechtigter den Nachweis leistet, dass ihm oder
-seinem Vertreter die Geltendmachung seiner Ansprüche wegen unverschuldeter Hindernisse unmöglich war oder ihm der
-Bestand eines Rechts erst später zur Kenntnis gelangt ist;
+## V. Amtliche Verständigung[^40]
 
-b.
+###### Art. 53
 
-wenn vom Enteigner entgegen dem aufgelegten Plan und Verzeichnis oder der persönlichen Anzeige ein Recht in Anspruch
-genommen oder geschmälert wird, oder wenn eine im Zeitpunkt der Planauflage oder der persönlichen Anzeige nicht
-oder nicht nach ihrem Umfang vorherzusehende Schädigung
-des Enteigneten sich erst beim Bau oder nach Erstellung des
-Werks oder als Folge seines Gebrauchs einstellt.
+<sup>1</sup> Soweit das Verfahren zu einer Einigung der Parteien über die Entschädigungsansprüche führt, kommt dem Protokoll die Wirkung eines rechtskräftigen Urteils der Schätzungskommission zu.
 
-2 Die Entschädigungsforderungen gelten als verwirkt, wenn sie beim
+<sup>2</sup> Führt die festgestellte Entschädigung zu einem Verluste für einen Grundpfand-, Grundlast- oder Nutzniessungsberechtigten, so ist die Vereinbarung ihm gegenüber nur dann wirksam, wenn er sie unterzeichnet oder sich an der Einigungsverhandlung nicht beteiligt hat. Das Protokoll hat hierüber Aufschluss zu geben.
 
-Präsidenten der Schätzungskommission nicht geltend gemacht werden
-a.
+## VI. Ausseramtliche Verständigung[^41]
 
-im Fall von Absatz 1 Buchstabe a binnen 30 Tagen seit Wegfall des die Anmeldung hindernden Grundes oder seitdem der
-Forderungsberechtigte vom Bestand seines Rechts Kenntnis
-erhalten hat, und
+###### Art. 54
 
-b.
+<sup>1</sup> Die nach Einleitung des Enteignungsverfahrens, aber ausserhalb eines Verfahrens vor der Schätzungskommission zustande gekommene Verständigung über die Entschädigung bedarf zu ihrer Verbindlichkeit der schriftlichen Form; sie ist dem Präsidenten der Schätzungskommission mitzuteilen.[^42]
 
-im Fall von Absatz 1 Buchstabe b binnen sechs Monaten, seitdem der Forderungsberechtigte von der Inanspruchnahme,
-Schmälerung oder Schädigung Kenntnis erhalten hat.
+<sup>2</sup> Die Verständigung ist auch für die dadurch zu Verlust kommenden Grundpfand-, Grundlast- und Nutzniessungsberechtigten verbindlich, sofern sie ihnen persönlich durch Anzeige des Präsidenten der Schätzungskommission zur Kenntnis gebracht worden ist und die Berechtigten nicht bei ihm innert 30 Tagen die Durchführung des Schätzungsverfahrens verlangt haben.
 
-Art. 42
-VII. Enteignungsbann
-1. Inhalt
+# Abschnitt V:[^43] Vorsorgliche Beweiserhebung
 
-Vom Tage der öffentlichen Bekanntmachung der Planauflage und, im
-abgekürzten Verfahren, vom Tage der Zustellung der Anzeige an den
-Enteigneten an dürfen ohne Zustimmung des Enteigners keine die Enteignung erschwerenden rechtlichen oder tatsächlichen Verfügungen
-mehr getroffen werden.
+###### Art. 54<sup>bis</sup>
 
-2. Anmerkung
-der Beschränkung der
-Verfügungsbefugnis16
+Soweit erforderlich ordnet der Präsident der Schätzungskommission von Amtes wegen oder auf Gesuch einer Partei hin die im Hinblick auf ein allenfalls einzuleitendes Verfahren notwendigen Beweismassnahmen an. Er kann Mitglieder der Schätzungskommission beiziehen.
 
-1 Der
+###### Art. 55 und 56
 
-Art. 43
+Aufgehoben
 
-15
-16
-17
+# Abschnitt VI: Organisation der Schätzungskommissionen[^44]
 
-Enteigner kann gegen Vorweisung einer Bescheinigung des
-Gemeinderates über die Planauflage im Grundbuch eine Beschränkung der Verfügungsbefugnis anmerken lassen.17
+## I…
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Ziff. II 5 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere
-Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-Fassung gemäss Ziff. II 5 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere
-Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+###### Art. 57[^45]
 
-13
+## II. Schätzungskreise
 
-711
-
-Enteignung
-
-2 Im abgekürzten Verfahren genügt der Ausweis über die Benachrich-
-
-tigung des Enteigneten.
-Art. 44
-3. Schadenersatzpflicht
-
-1 Für den aus dem Enteignungsbann entstehenden Schaden hat der
-
-Enteigner vollen Ersatz zu leisten.
-2 Bestand und Höhe des Schadens werden in Verbindung mit der Fest-
-
-stellung der Entschädigung aus der Enteignung festgesetzt.
-3 Sind seit Einleitung des Enteignungsverfahrens mehr als zwei Jahre
-
-verflossen, ohne dass es zu einer Einigung der Parteien oder zu einer
-Schätzungsverhandlung gekommen ist, so kann der Enteignete die
-Feststellung des Schadens schon vorher in einem besonderen Verfahren verlangen.
-
-Abschnitt IV: Einigungsverfahren
-Art. 45
-I. Vorladung
-1. Der Hauptparteien
-
-1 Nach Ablauf der Eingabefrist übermittelt der Gemeinderat sofort die
-
-Pläne und Verzeichnisse mit den eingelangten Eingaben dem Präsidenten der Schätzungskommission.
-2 Dieser gibt dem Enteigner vom Eingang der Akten Kenntnis und lädt
-
-den Enteigner und die Enteigneten durch öffentliche Bekanntmachung
-und soweit möglich durch persönliche Anzeige zusammen oder in
-Gruppen zu einer Verhandlung ein, die in der Regel an Ort und Stelle
-stattfinden soll.
-3 Leistet der Enteigner der Vorladung keine Folge, so setzt der Präsi-
-
-dent eine neue Verhandlung an. Bleiben Enteignete aus, so fällt ihnen
-gegenüber das Einigungsverfahren dahin, sofern nicht der Präsident
-eine zweite Verhandlung für notwendig erachtet.18
-4 …19
-
-Art. 4620
-2. …
-
-18
-19
-20
-
-14
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1972 904; BBl 1970 I 1010).
-Aufgehoben durch Ziff. I 5 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
-
-711
-
-Enteignung. BG
-
-Art. 47
-3. Der Nebenparteien
-
-In der öffentlichen Bekanntmachung der Einigungsverhandlung ist
-darauf hinzuweisen, dass die Grundpfand-, Grundlast- und Nutzniessungsberechtigten an der Verhandlung über die Entschädigung
-teilnehmen können und dass, wenn sie ausbleiben, der Eigentümer
-berechtigt ist, über die Entschädigung eine auch für sie verbindliche
-Vereinbarung abzuschliessen.
-Art. 48
-
-II. Zweck der
-Verhandlung
-
-In der Verhandlung sind die Einsprachen gegen die Enteignung, die
-Begehren nach den Artikeln 7–10, die verlangten Planänderungen und
-die Entschädigungsforderungen zu besprechen und die zur Abklärung
-streitiger oder zweifelhafter Punkte dienlichen Erhebungen zu machen. Der Präsident soll versuchen, eine Verständigung herbeizuführen.
-Art. 49
-
-III. Protokoll
-
-Über die Verhandlungen wird ein Protokoll geführt, das enthalten
-muss:
-a.
-
-die Namen der erschienenen Beteiligten;
-
-b.
-
-die Vereinbarungen sowie die Erklärungen der Parteien über
-Anerkennungen, Verzichte und Rechtsvorbehalte;
-
-c.
-
-die Unterschrift des Präsidenten der Schätzungskommission;
-Vereinbarungen und Erklärungen nach Buchstabe b sind auch
-von den Parteien zu unterzeichnen.
-
-Art. 5021
-IV. Erledigung
-1. Einsprachen
-
-Die streitig gebliebenen Einsprachen gegen die Enteignung und Begehren nach den Artikeln 7–10 übermittelt der Präsident der Schätzungskommission, allfällig mit seinem Gutachten, dem in der Sache
-zuständigen Departement.
-Art. 51
-
-2. Planänderungen
-
-21
-
-Haben Einsprachen voraussichtlich namhafte Planänderungen auch für
-andere Enteignete zur Folge, so kann die Einigungsverhandlung bis
-zur Erledigung der Einsprachen ganz oder teilweise ausgesetzt werden.
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-
-15
-
-711
-
-Enteignung
-
-Art. 5222
-3. Forderungseingaben
-
-Führt das Einigungsverfahren nicht zu einer gütlichen Erledigung
-einer Einsprache oder eines Begehrens nach den Artikeln 7–10, so
-setzt die Schätzungskommission das Verfahren über die davon abhängigen Entschädigungsansprüche nach Möglichkeit fort.
-Art. 53
-
-4. Wirkungen
-
-1 Soweit das Verfahren zu einer Einigung der Parteien über die Ent-
-
-schädigungsansprüche führt, kommt dem Protokoll die Wirkung eines
-rechtskräftigen Urteils der Schätzungskommission zu.
-2 Führt die festgestellte Entschädigung zu einem Verluste für einen
-
-Grundpfand-, Grundlast- oder Nutzniessungsberechtigten, so ist die
-Vereinbarung ihm gegenüber nur dann wirksam, wenn er sie unterzeichnet oder sich an der Einigungsverhandlung nicht beteiligt hat.
-Das Protokoll hat hierüber Aufschluss zu geben.
-Art. 54
-V. Ausseramtliche Verständigung
-
-1 Die nach Einleitung des Enteignungsverfahrens, aber ausserhalb des
-
-Einigungsverfahrens zustande gekommene Verständigung über die
-Entschädigung bedarf zu ihrer Verbindlichkeit der schriftlichen Form
-und ist dem Präsidenten der Schätzungskommission mitzuteilen.
-2 Die Verständigung ist auch für die dadurch zu Verlust kommenden
-
-Grundpfand-, Grundlast- und Nutzniessungsberechtigten verbindlich,
-sofern sie ihnen persönlich durch Anzeige des Präsidenten der Schätzungskommission zur Kenntnis gebracht worden ist und die Berechtigten nicht bei ihm innert 30 Tagen die Durchführung des Schätzungsverfahrens verlangt haben.
-
-Abschnitt V:23 Einspracheentscheid
-Art. 55
-I. Entscheid
-
-1 Über die im Einigungsverfahren streitig gebliebenen Einsprachen
-
-gegen die Enteignung sowie über Begehren nach den Artikeln 7–10
-entscheidet das in der Sache zuständige Departement. Es kann die für
-den Entscheid notwendigen Aktenergänzungen anordnen.
-2 Bei Enteignungen zugunsten von Wasserwerken entscheidet die nach
-
-Artikel 46 Absatz 2 des Bundesgesetzes vom 22. Dezember 191624
-22
-23
-24
-
-16
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-SR 721.80
-
-711
-
-Enteignung. BG
-
-über die Nutzbarmachung der Wasserkräfte zuständige kantonale
-Behörde oder das in der Sache zuständige Departement des Bundes.
-Art. 56
-II. Neue Planvorlagen
-
-Hat die rechtskräftige Erledigung der Einsprachen eine Änderung der
-Pläne zur Folge, so hat der Enteigner die neuen Pläne unverzüglich
-entweder aufzulegen oder nach Artikel 34 den Beteiligten bekannt zu
-geben, sofern es sich nicht um Änderungen ohne neue Belastungen für
-die Enteigneten oder für Drittpersonen handelt.
-
-Abschnitt VI: Schätzung
-Art. 57
-I. Einleitung
-des Verfahrens
-
-Kommt eine Einigung über die Entschädigungen nicht zustande, so
-wird das Schätzungsverfahren eingeleitet. Mit Zustimmung der Parteien kann es jedoch bis nach Fertigstellung des Werkes verschoben
-werden.
-Art. 5825
-
-II. Schätzungskreise
+###### Art. 58[^46]
 
 Der Bundesrat teilt durch Verordnung das Gebiet der Eidgenossenschaft in Schätzungskreise ein.
-Art. 5926
 
-III. Schätzungs- 1 Für jeden Kreis wird eine Schätzungskommission bestellt. Sie bekommissionen
-steht:
-1. Mitgliederzahl
-und Wahlart
-27
+## III. Schätzungskommissionen
 
-25
-26
-27
-28
+### 1. Zusammensetzung, Wahl und Interessenbindungen
 
-a.
+###### Art. 59[^47]
 
-aus einem Präsidenten und zwei Stellvertretern, die vom Bundesverwaltungsgericht gewählt werden;
+<sup>1</sup>
 
-b.
+Für jeden Kreis wird eine Schätzungskommission bestellt. Sie besteht aus:
 
-aus fünf vom Bundesrat gewählten Mitgliedern;
+- a. einem Präsidenten und zwei Stellvertretern;
+- b. höchstens fünfzehn übrigen Mitgliedern.
 
-c.28
+<sup>2</sup> Das Bundesgericht wählt die Mitglieder der Schätzungskommissionen. Bei der Vorbereitung der Wahl der Mitglieder nach Absatz 1 Buchstabe b können die Kantone angehört werden.
 
-aus je drei bis fünf von den Regierungen jener Kantone, deren
-Gebiet zum Schätzungskreis gehört, gewählten Mitgliedern;
-der Bundesrat bestimmt auf Antrag des Bundesverwaltungsgerichts die Anzahl der kantonalen Mitglieder für die einzelnen Schätzungskreise.
+<sup>3</sup> Die Mitglieder der Schätzungskommissionen werden auf die gleiche sechsjährige Amtsdauer wie die Mitglieder des Bundesverwaltungsgerichts gewählt. Sie scheiden am Ende des Jahres aus ihrem Amt aus, in dem sie das 68 Altersjahr vollenden.
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+<sup>4</sup> Bei Bedarf kann das Bundesgericht Mitglieder der Schätzungskommission eines Kreises vorübergehend zur Aushilfe in einem anderen Kreis einsetzen.
 
-17
+<sup>5</sup>
 
-711
+Das Bundesgericht kann ein Mitglied der Schätzungskommission vor Ablauf der Amtsdauer des Amtes entheben, wenn es:
 
-Enteignung
+- a. vorsätzlich oder grob fahrlässig Amtspflichten schwer verletzt hat; oder
+- b. die Fähigkeit, das Amt auszuüben, auf Dauer verloren hat.
 
-2 Die vom Bundesrat und von den Kantonsregierungen gewählten Mit-
+<sup>6</sup> Die Mitglieder der Schätzungskommissionen sollen verschiedenen Berufsgruppen angehören und die für die Schätzung nötigen Fach-, Sprach- und Ortskenntnisse besitzen.
 
-glieder sollen verschiedenen Berufsgruppen angehören und die für die
-Schätzung nötigen Fachkenntnisse besitzen.
-Art. 6029
-2. Besetzung
+<sup>7</sup> Kandidierende für die Wahl in die Schätzungskommissionen müssen gegenüber dem Bundesgericht ihre Interessenbindungen offenlegen. Die Mitglieder der Schätzungskommissionen melden Veränderungen ihrer Interessenbindungen laufend dem Bundesgericht.
 
-1 Die Schätzungskommission verhandelt in der Besetzung von drei
+<sup>8</sup> Die Mitglieder der Schätzungskommissionen erfüllen ihre Amtspflichten gewissenhaft. Sie sind in ihrer rechtsprechenden Tätigkeit unabhängig und nur dem Recht verpflichtet.
 
-Mitgliedern. Dazu gehören der Präsident oder der von ihm bezeichnete Stellvertreter; er bezeichnet ein vom Bundesrat gewähltes Mitglied sowie ein Mitglied, das von der Regierung jenes Kantons ernannt wird, in dessen Gebiet der Gegenstand der Enteignung liegt.
-2 Bei grossem Geschäftsandrang oder längerer Verhinderung des Prä-
+<sup>9</sup> Die Mitglieder der Schätzungskommissionen sind während der Zugehörigkeit zur Kommission und nach deren Beendigung zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet.
 
-sidenten überträgt dieser einen Teil der Geschäfte den Stellvertretern
-zur Erledigung.
-3 In mehrsprachigen Kreisen soll der Präsident oder sein Stellvertreter
+### 1<sup>bis</sup>. Rechtsstellung der Mitglieder
 
-nach Möglichkeit gleicher Sprache sein wie der Enteignete.
-4 Im Einverständnis mit den Parteien entscheidet der Präsident oder
+###### Art. 59<sup>bis</sup> [^48]
 
-der von ihm bezeichnete Stellvertreter im Anschluss an das Einigungsverfahren ohne Beizug der übrigen Mitglieder. Die Beschwerde
-(Art. 77 ff.) bleibt vorbehalten.30
-Art. 6131
-3. Amtsdauer,
-Verantwortlichkeit
+<sup>1</sup> Die Mitglieder der Schätzungskommissionen sind im Nebenamt tätig.
 
-Die Präsidenten, ihre Stellvertreter und die Mitglieder der Schätzungskommissionen werden auf die gleiche sechsjährige Amtsdauer
-wie die Mitglieder des Bundesverwaltungsgerichts gewählt.32 Sie und
-ein beigezogener Sekretär sind der Bundesgesetzgebung über die
-zivilrechtliche und die strafrechtliche Verantwortlichkeit der eidgenössischen Behörden und Beamten unterstellt.
-Art. 6233
+<sup>2</sup> Wenn es die dauerhafte Geschäftslast einer Schätzungskommission erfordert, kann das Bundesgericht auf Antrag des Bundesverwaltungsgerichts einzelne oder alle Kommissionsmitglieder hauptamtlich wählen.
 
-4. Ausstand
+<sup>3</sup> Kommissionsmitglieder in hauptamtlicher Tätigkeit unterstehen dem Bundespersonalgesetz vom 24. März 2000[^49] (BPG). Das Bundesgericht kann für sie ergänzende oder abweichende Ausführungsbestimmungen nach Artikel 37 Absatz 2 BPG erlassen.
 
-29
-30
-31
-32
-33
-34
+### 1<sup>ter</sup>. Sekretariat
 
-18
+###### Art. 59<sup>ter</sup> [^50]
 
-Die Präsidenten, ihre Stellvertreter und die Mitglieder der Schätzungskommissionen unterstehen den für den Ausstand von Mitgliedern des Bundesgerichts aufgestellten Regeln.34 Über den Ausstand
+<sup>1</sup> Den Schätzungskommissionen stehen im Nebenamt ein Sekretär sowie bei Bedarf weitere Hilfspersonen zur Verfügung. Sie werden vom Präsidenten der Schätzungskommission beigezogen.
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung des Satzes gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+<sup>2</sup> Für das Sekretariat tätige Personen erfüllen ihre Aufgaben mit aller Sorgfalt. Sie sind in der Erfüllung ihrer Aufgaben gegenüber ihrer Kommission weisungsgebunden.
 
-711
+<sup>3</sup> Sie sind während ihrer Tätigkeit für die Schätzungskommissionen und nach deren Beendigung zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet.
 
-Enteignung. BG
+<sup>4</sup> Wenn es die dauerhafte Geschäftslast einer oder mehrerer Schätzungskommissionen erfordert, stellt das Bundesverwaltungsgericht ihnen je ein ständiges oder ein gemeinsames ständiges Sekretariat zur Verfügung.
 
-entscheidet im Streitfall die Schätzungskommission als erste Instanz
-unter Ausschluss der betroffenen Mitglieder.
-Art. 6335
-5. Aufsicht
+<sup>5</sup> Das Bundesverwaltungsgericht stellt dem Präsidenten der Schätzungskommission die Mittel für die Finanzierung des ständigen Sekretariats zur Verfügung. Der Präsident unterbreitet dem Bundesverwaltungsgericht jährlich einen Entwurf für den Voranschlag.
 
-1 Die Geschäftsführung der Schätzungskommission und ihres Präsi-
+<sup>6</sup> Das Personal des ständigen Sekretariats untersteht dem BPG[^51], der gestützt auf Artikel 113 Absatz 1 erlassenen Entschädigungsregelung des Bundesrats sowie dem für die Arbeitsverhältnisse des Personals des Bundesverwaltungsgerichts massgeblichen Ausführungsrecht.
 
-denten steht unter der Aufsicht des Bundesverwaltungsgerichts. Dieses kann dem Präsidenten und der Kommission allgemeine Weisungen
-erteilen und von ihnen einzelne oder wiederkehrende Berichte einfordern.
-2 Der
+### 1<sup>quater</sup>. Arbeitgeberstatus und Vorsorge
 
-Bundesrat erlässt die erforderlichen Ausführungsvorschriften
-zum Verfahren.
-Art. 64
+###### Art. 59<sup>quater</sup> [^52]
 
-6. Zuständigkeit
-a. Sachliche
+<sup>1</sup>
 
-1 Die Schätzungskommission entscheidet namentlich:36
+Sofern im Rahmen der Artikel 59<sup>bis</sup> und 59<sup>ter</sup> Arbeitsverhältnisse begründet werden, ist für deren Begründung, Änderung und Beendigung zuständig:
 
-a.
+- a. das Bundesgericht für die Mitglieder der Schätzungskommission;
+- b. das Bundesverwaltungsgericht, auf Antrag des Präsidenten der zuständigen Schätzungskommission, für das Personal eines ständigen Sekretariats.
 
-über die Art und Höhe der Entschädigung (Art. 16–18);
+<sup>2</sup> Die Mitglieder der Schätzungskommissionen und die Sekretariate sind administrativ dem Bundesverwaltungsgericht zugeordnet.
 
-b.
+<sup>3</sup> Sind die Voraussetzungen für die Versicherungspflicht nach dem Bundesgesetz vom 25. Juni 1982[^53] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge erfüllt, sind die Mitglieder der Schätzungskommissionen und das Personal ihrer Sekretariate bei PUBLICA zu versichern.
 
-über die Begehren um Trennung von Bestandteilen und Zugehör (Art. 11) und um Ausdehnung der Enteignung (Art. 12
-und 13);
+<sup>4</sup> Das Bundesverwaltungsgericht entrichtet periodisch die sozialversicherungsrechtlichen Arbeitnehmer- und Arbeitgeberbeiträge. Es kann für die Abwicklung der Zahlungen Dritte beiziehen.
 
-c.
+<sup>5</sup> Der Bundesrat erlässt die erforderlichen Ausführungsbestimmungen.
 
-über Entschädigungsbegehren, die sich aus der Pflicht zur
-Wahrung öffentlicher und nachbarrechtlicher Interessen ergeben (Art. 7);
+### 2. Besetzung
 
-d.
+###### Art. 60[^54]
 
-über neue Eigentumsverhältnisse und die daraus sich ergebende Mehrbelastung für Unterhalt (Art. 26);
+<sup>1</sup>
 
-e.
+Die Schätzungskommission verhandelt in der Besetzung von drei Mitgliedern; dazu gehören:
 
-über die Entschädigungsbegehren wegen Verzichtes auf die
-Enteignung (Art. 14);
+- a. der Präsident oder der Stellvertreter; und
+- b. zwei übrige Mitglieder.[^55]
 
-f.
+<sup>1bis</sup> Der Präsident bezeichnet den Stellvertreter und die übrigen Mitglieder.[^56]
 
-über die Entschädigungsbegehren aus dem Enteignungsbann
-(Art. 44);
+<sup>1ter</sup> Der Sekretär nimmt an den Sitzungen mit beratender Stimme teil.[^57]
 
-g.37 über Begehren um vorzeitige Besitzeinweisung und die damit
-verbundenen Leistungen, soweit zum Entscheid nicht gemäss
-Artikel 76 Absatz 2 der Präsident zuständig ist;
+<sup>2</sup> Bei grossem Geschäftsandrang oder längerer Verhinderung des Präsidenten überträgt dieser einen Teil der Geschäfte den Stellvertretern zur Erledigung.
 
-35
-36
-37
+<sup>3</sup> In mehrsprachigen Kreisen soll der Präsident oder sein Stellvertreter nach Möglichkeit gleicher Sprache sein wie der Enteignete.
 
-h.
+<sup>4</sup> Im Einverständnis mit den Parteien entscheidet der Präsident oder der Stellvertreter im Anschluss an das Einigungsverfahren ohne Beizug der übrigen Mitglieder.[^58] Die Beschwerde (Art. 77 ff.) bleibt vorbehalten.[^59]
 
-über die Folgen des Verzuges in der Leistung der Enteignungsentschädigung (Art. 88);
+### 3. Verantwortlichkeit
 
-i.
+###### Art. 61[^60]
 
-über das Rückforderungsrecht des Enteigneten und die damit
-zusammenhängenden Begehren (Art. 108);
+Die Verantwortlichkeit der Mitglieder der Schätzungskommissionen, der von den Kommissionen Beauftragten sowie des Personals der Sekretariate richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^61].
 
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
+### 4. Ausstand
 
-19
+###### Art. 62[^62]
 
-711
+Die Mitglieder der Schätzungskommissionen unterstehen den für den Ausstand von Mitgliedern des Bundesverwaltungsgerichts geltenden Regeln.[^63] Über den Ausstand entscheidet im Streitfall die Schätzungskommission als erste Instanz unter Ausschluss der betroffenen Mitglieder.
 
-Enteignung
+### 5. Aufgaben des Bundesverwaltungsgerichts
 
-k.
+###### Art. 63[^64]
 
-über die Entschädigung für die Erneuerung befristeter Durchleitungsrechte (Art. 121 Bst. e),
+Das Bundesverwaltungsgericht hat die folgenden Aufgaben und Befugnisse:
 
-2 Die Schätzungskommission entscheidet selbst über ihre Zuständig-
+- a. Es beaufsichtigt die administrative Geschäftsführung der Schätzungskommissionen und ihrer Präsidenten.
+- b. Es kann vom Präsidenten und den Kommissionen einzelne oder wiederkehrende Berichte einfordern.
+- c. Es erfüllt die Aufgaben nach den Artikeln 59<sup>ter</sup> und 59<sup>quater</sup>.
+- d. Es ist zuständig für die Ausrichtung der Entschädigungen beziehungsweise Entlöhnung an die Mitglieder der Schätzungskommissionen sowie an das Personal ihrer Sekretariate.
 
-keit.38
-Art. 65
-b. Örtliche
+# Abschnitt VIa: Schätzungsverfahren[^65]
 
-1 Zuständig ist in der Regel die Schätzungskommission des Kreises,
+## I. Zuständigkeit
 
-wo der Gegenstand der Enteignung liegt.
-2 Auf Antrag einer Partei oder des Präsidenten einer Schätzungskom-
+### a. Sachliche[^66]
 
-mission kann das Bundesverwaltungsgericht ausnahmsweise eine
-Schätzungskommission auch zur Beurteilung von Enteignungen ausserhalb ihres Kreises zuständig erklären, um eine einheitliche Schätzung oder eine Kostenersparnis zu erzielen.39
-Art. 66
-IV. Verfahren
-1. Einberufung
+###### Art. 64
 
-Die Schätzungskommission ist durch ihren Präsidenten einzuberufen:
-a.
+<sup>1</sup>
 
-von Amtes wegen nach Erledigung des Einigungsverfahrens
-zur Feststellung der Entschädigung und zur Behandlung aller
-damit im Zusammenhang stehenden Schätzungsfragen (Art. 64),
-oder wenn es der Präsident sonst als notwendig erachtet;
+Die Schätzungskommission entscheidet namentlich:[^67]
 
-b.
+- a.[^68] über die Höhe der Entschädigung (Art. 16 und 17);
+- b. über die Begehren um Trennung von Bestandteilen und Zugehör (Art. 11) und um Ausdehnung der Enteignung (Art. 12 und 13);
+- b<sup>bis</sup>.[^69] über Entschädigungsforderungen für den Schaden aus vorbereitenden Handlungen (Art. 15 Abs. 3);
+- c. über Entschädigungsbegehren, die sich aus der Pflicht zur Wahrung öffentlicher und nachbarrechtlicher Interessen ergeben (Art. 7);
+- d. über neue Eigentumsverhältnisse und die daraus sich ergebende Mehrbelastung für Unterhalt (Art. 26);
+- e. über die Entschädigungsbegehren wegen Verzichtes auf die Enteignung (Art. 14);
+- f. über die Entschädigungsbegehren aus dem Enteignungsbann (Art. 44);
+- g.[^70] über Begehren um vorzeitige Besitzeinweisung und die damit verbundenen Leistungen, soweit zum Entscheid nicht gemäss Artikel 76 Absatz 2 der Präsident zuständig ist;
+- h. über die Folgen des Verzuges in der Leistung der Enteignungsentschädigung (Art. 88);
+- i. über das Rückforderungsrecht des Enteigneten und die damit zusammenhängenden Begehren (Art. 108);
+- k.[^71] …
 
-auf Verlangen des Enteigners, eines Enteigneten oder eines
-Nebenberechtigten für Ansprüche und Begehren, die nicht im
-Hauptschätzungsverfahren (Bst. a) ihre Erledigung finden.
+<sup>2</sup> Die Schätzungskommission entscheidet selbst über ihre Zuständigkeit.[^72]
 
-Art. 67
-2. Vorladungen,
-Verhandlungen
+### b. Örtliche
 
-1 Die Schätzungskommission entscheidet auf Grund einer mündlichen
+###### Art. 65
 
-Parteiverhandlung und in der Regel eines Augenscheins. Die Parteien
-sind durch den Präsidenten mindestens zehn Tage vorher vorzuladen,
-mit der Androhung, dass der Augenschein und die Verhandlung auch
-in ihrer Abwesenheit stattfinden werden.
-2 Zu der Verhandlung über die Entschädigung sind auch diejenigen
+<sup>1</sup> Zuständig ist in der Regel die Schätzungskommission des Kreises, wo der Gegenstand der Enteignung liegt.
 
-von der Enteignung Betroffenen vorzuladen, die keine Eingabe gemacht haben, deren Rechte aber aus der Grunderwerbstabelle (Art. 27)
-ersichtlich oder sonst offenkundig sind.
-3 Die Grundpfand-, Grundlast- und Nutzniessungsberechtigten werden
+<sup>2</sup> Auf Antrag einer Partei oder des Präsidenten einer Schätzungskommission kann das Bundesverwaltungsgericht ausnahmsweise eine Schätzungskommission auch zur Beurteilung von Enteignungen ausserhalb ihres Kreises zuständig erklären, um eine einheitliche Schätzung oder eine Kostenersparnis zu erzielen.[^73]
 
-nur dann vorgeladen, wenn sie gegen eine ausseramtliche Verständigung die Durchführung des Schätzungsverfahrens verlangt haben
-(Art. 54 Abs. 2); sie können jedoch an der Verhandlung teilnehmen
-38
-39
+## II. Verfahren
 
-20
+### 1. Einberufung
 
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+###### Art. 66[^74]
 
-Enteignung. BG
+<sup>1</sup> Kommt im Einigungsverfahren keine Einigung zustande, so leitet der Präsident der Schätzungskommission von Amtes wegen das Schätzungsverfahren ein.
 
-711
+<sup>2</sup> Mit Zustimmung der Parteien kann das Schätzungsverfahren jedoch bis nach Fertigstellung des Werkes verschoben werden.
 
-und, sofern sie an der Festsetzung der Entschädigung ein nachweisliches Interesse haben, auch Anträge stellen (Art. 24).
-Art. 68
-3. Schriftenwechsel
+### 2. Vorladungen, Verhandlungen
 
-1 Der
+###### Art. 67
 
-Präsident kann vor oder nach der mündlichen Verhandlung
-einen einmaligen Schriftenwechsel anordnen, bei dem die Parteien die
-Beweismittel anzugeben haben.
+<sup>1</sup> Die Schätzungskommission entscheidet auf Grund einer mündlichen Parteiverhandlung und in der Regel eines Augenscheins. Die Parteien sind durch den Präsidenten mindestens 30 Tage vorher vorzuladen, mit der Androhung, dass der Augenschein und die Verhandlung auch in ihrer Abwesenheit stattfinden werden.[^75]
 
-2 Vor besonders schwierigen Entscheiden kann der Präsident einen
+<sup>2</sup> Zu der Verhandlung über die Entschädigung sind auch diejenigen von der Enteignung Betroffenen vorzuladen, die keine Eingabe gemacht haben, deren Rechte aber aus der Grunderwerbstabelle (Art. 27) ersichtlich oder sonst offenkundig sind.
 
-weiteren Schriftwechsel anordnen.40
-Art. 69
-4. Bestrittene
-Rechte
+<sup>3</sup> Die Grundpfand-, Grundlast- und Nutzniessungsberechtigten werden nur dann vorgeladen, wenn sie gegen eine ausseramtliche Verständigung die Durchführung des Schätzungsverfahrens verlangt haben (Art. 54 Abs. 2); sie können jedoch an der Verhandlung teilnehmen und, sofern sie an der Festsetzung der Entschädigung ein nachweisliches Interesse haben, auch Anträge stellen (Art. 24).
 
-1 Wird der Bestand des Rechtes, für das eine Entschädigung verlangt
+### 3. Schriftenwechsel
 
-wird, bestritten, so wird das Verfahren ausgesetzt und dem Enteigner
-eine Frist zur Klageerhebung beim ordentlichen Richter angesetzt, mit
-der Androhung, dass bei Nichtbeachtung der Frist das Recht als bestehend betrachtet wird. Auf Begehren einer Partei kann eine vorsorgliche Schätzung stattfinden.
-2 Die
+###### Art. 68
 
-Parteien können jedoch durch ausdrückliche Erklärung den
-Entscheid auch über den Bestand des Rechtes der Schätzungskommission anheim stellen; die Beschwerde (Art. 77 ff.) bleibt auch insofern
-vorbehalten.41
+<sup>1</sup> Der Präsident kann vor oder nach der mündlichen Verhandlung einen einmaligen Schriftenwechsel anordnen, bei dem die Parteien die Beweismittel anzugeben haben.
 
-Art. 70
-1 Grundpfand- und Grundlastberechtigte, die nach Artikel 21 Absatz 3
-5. Doppelte
-Schätzung
-die Schätzung der Grundstücke ohne Berücksichtigung der nacha. Auf Verlangen
-von Pfand- und
-gehenden beschränkten dinglichen und vorgemerkten persönlichen
-GrundlastRechte verlangen wollen, haben ein solches Begehren spätestens bei
-berechtigten
+<sup>2</sup> Vor besonders schwierigen Entscheiden kann der Präsident einen weiteren Schriftwechsel anordnen.[^76]
 
-der Schätzungsverhandlung zu stellen.
+### 4. Bestrittene Rechte
 
-2 Die Schätzungskommission hat in diesem Falle den Grundstücks-
+###### Art. 69
 
-wert sowohl mit Berücksichtigung dieser Rechte als ohne sie zu
-schätzen.
-3 Die im Range nachgehenden dinglichen und vorgemerkten persön-
+<sup>1</sup> Wird der Bestand des Rechtes, für das eine Entschädigung verlangt wird, bestritten, so wird das Verfahren ausgesetzt und dem Enteigner eine Frist zur Klageerhebung beim ordentlichen Richter angesetzt, mit der Androhung, dass bei Nichtbeachtung der Frist das Recht als bestehend betrachtet wird. Auf Begehren einer Partei kann eine vorsorgliche Schätzung stattfinden.
 
-lichen Rechte (Art. 23 Abs. 1) werden nur insoweit entschädigt, als
-die Schätzung ohne Berücksichtigung der Last die vorgehenden
-Grundpfand- und Grundlastforderungen übersteigt oder wenn diese
-auch bei der Schätzung mit Berücksichtigung der Last gedeckt werden.
+<sup>2</sup> Die Parteien können jedoch durch ausdrückliche Erklärung den Entscheid auch über den Bestand des Rechtes der Schätzungskommission anheim stellen; die Beschwerde (Art. 77 ff.) bleibt auch insofern vorbehalten.[^77]
 
-40
-41
+### 5. Doppelte Schätzung
 
-Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+#### a. Auf Verlangen von Pfand- und Grundlastberechtigten
 
-21
+###### Art. 70
 
-711
+<sup>1</sup> Grundpfand- und Grundlastberechtigte, die nach Artikel 21 Absatz 3 die Schätzung der Grundstücke ohne Berücksichtigung der nachgehenden beschränkten dinglichen und vorgemerkten persönlichen Rechte verlangen wollen, haben ein solches Begehren spätestens bei der Schätzungsverhandlung zu stellen.
 
-Enteignung
+<sup>2</sup> Die Schätzungskommission hat in diesem Falle den Grundstückswert sowohl mit Berücksichtigung dieser Rechte als ohne sie zu schätzen.
 
-Art. 71
-b. Wegen
-Ausdehnungsbegehren
+<sup>3</sup> Die im Range nachgehenden dinglichen und vorgemerkten persönlichen Rechte (Art. 23 Abs. 1) werden nur insoweit entschädigt, als die Schätzung ohne Berücksichtigung der Last die vorgehenden Grundpfand- und Grundlastforderungen übersteigt oder wenn diese auch bei der Schätzung mit Berücksichtigung der Last gedeckt werden.
 
-Liegt ein Begehren um Ausdehnung der Enteignung vor, so hat die
-Schätzungskommission sowohl die bei Teilenteignung als auch die bei
-Enteignung des Ganzen zu bezahlende Entschädigung festzusetzen.
-Art. 72
+#### b. Wegen Ausdehnungsbegehren
 
-6. Beweisverfahren.
-Entscheid
+###### Art. 71
 
-1 Die Schätzungskommission kann von Amtes wegen alle zur Feststel-
+Liegt ein Begehren um Ausdehnung der Enteignung vor, so hat die Schätzungskommission sowohl die bei Teilenteignung als auch die bei Enteignung des Ganzen zu bezahlende Entschädigung festzusetzen.
 
-lung der Tatsachen und der Höhe der Entschädigung erforderlichen
-Erhebungen machen und zu diesem Zwecke den Parteien Beweise
-auferlegen, Sachverständige beiziehen, in die öffentlichen Bücher Einsicht nehmen und Zeugen abhören.
-2 Bei Festsetzung der Höhe der Entschädigung ist die Schätzungs-
+### 6. Beweisverfahren. Entscheid
 
-kommission nicht an die Anträge der Parteien gebunden.
-Art. 73
-7. Protokoll
+###### Art. 72
 
-1 Die Verhandlungen und der Entscheid der Schätzungskommission
+<sup>1</sup> Die Schätzungskommission kann von Amtes wegen alle zur Feststellung der Tatsachen und der Höhe der Entschädigung erforderlichen Erhebungen machen und zu diesem Zwecke den Parteien Beweise auferlegen, Sachverständige beiziehen, in die öffentlichen Bücher Einsicht nehmen und Zeugen abhören.
 
-werden in einem Protokoll zusammengefasst, das enthalten muss:
-a.
+<sup>2</sup> Bei Festsetzung der Höhe der Entschädigung ist die Schätzungskommission nicht an die Anträge der Parteien gebunden.
 
-die Namen der erschienenen Beteiligten;
+### 7. Protokoll
 
-b.
+###### Art. 73
 
-die genaue Bezeichnung des Gegenstandes der Enteignung;
+<sup>1</sup>
 
-c.
+Die Verhandlungen und der Entscheid der Schätzungskommission werden in einem Protokoll zusammengefasst, das enthalten muss:
 
-die Anträge und Anerkennungen der Parteien;
+- a. die Namen der erschienenen Beteiligten;
+- b. die genaue Bezeichnung des Gegenstandes der Enteignung;
+- c. die Anträge und Anerkennungen der Parteien;
+- d. ein Verzeichnis der von den Parteien vorgelegten Akten;
+- e. eine gedrängte Wiedergabe der Parteianbringen;
+- f. das Ergebnis eines allfälligen Beweisverfahrens;
+- g. den Entscheid mit Begründung, wobei die in Artikel 19 aufgezählten verschiedenen Bestandteile der Entschädigung ziffermässig genau auseinander zu halten sind;
+- h. die Unterschrift des Präsidenten der Schätzungskommission.
 
-d.
+<sup>2</sup> Führt eine Verhandlung nicht zum Entscheid oder werden Zeugen abgehört oder erscheint es sonst notwendig, so wird ein gesondertes Verhandlungsprotokoll geführt.
 
-ein Verzeichnis der von den Parteien vorgelegten Akten;
+### 8. Mitteilung des Entscheides
 
-e.
+###### Art. 74
 
-eine gedrängte Wiedergabe der Parteianbringen;
+<sup>1</sup> Vom Entscheide der Schätzungskommission ist jeder Partei und denjenigen Nebenbeteiligten, die im Verfahren Anträge gestellt haben (Art. 67 Abs. 3), durch eine Abschrift Kenntnis zu geben.
 
-f.
+<sup>2</sup> Die Entscheide über zusammenhängende Fälle sind soweit als möglich gleichzeitig zuzustellen.
 
-das Ergebnis eines allfälligen Beweisverfahrens;
+### 9. Rechtskraft
 
-g.
+###### Art. 75[^78]
 
-den Entscheid mit Begründung, wobei die in Artikel 19 aufgezählten verschiedenen Bestandteile der Entschädigung ziffermässig genau auseinander zu halten sind;
+Soweit der Entscheid der Schätzungskommission nicht mit Beschwerde angefochten wird, hat er die Wirkung eines rechtskräftigen Entscheids des Bundesverwaltungsgerichts; er unterliegt den gleichen Rechtsmitteln wie ein solcher Entscheid.
 
-h.
+# Abschnitt VI<sup>bis</sup>: Vorzeitige Besitzeinweisung[^79]
 
-die Unterschrift des Präsidenten der Schätzungskommission.
+## Voraussetzungen, Zuständigkeit, Verfahren
 
-2 Führt eine Verhandlung nicht zum Entscheid oder werden Zeugen
+###### Art. 76[^80]
 
-abgehört oder erscheint es sonst notwendig, so wird ein gesondertes
-Verhandlungsprotokoll geführt.
-Art. 74
-8. Mitteilung
-des Entscheides
+<sup>1</sup> Der Enteigner kann jederzeit verlangen, dass er zur Besitzergreifung oder zur Ausübung des Rechts schon vor der Bezahlung der Entschädigung ermächtigt werde, wenn er nachweist, dass dem Unternehmen sonst bedeutende Nachteile entstünden. Wird bei einem bestehenden Werk das zu enteignende Recht bereits faktisch in Anspruch genommen, ist die vorzeitige Besitzergreifung von Gesetzes wegen erlaubt.[^81]
 
-1 Vom Entscheide der Schätzungskommission ist jeder Partei und den-
+<sup>2</sup> Über das Gesuch entscheidet der Präsident der Schätzungskommission frühestens beim Vorliegen eines vollstreckbaren Enteignungstitels, in jedem Fall nach Anhören des Enteigneten, nötigenfalls nach einem besonderen Augenschein.[^82] Er zieht die Mitglieder der Schätzungskommission bei, wenn er dies für notwendig erachtet oder wenn eine Partei es verlangt.
 
-jenigen Nebenbeteiligten, die im Verfahren Anträge gestellt haben
-(Art. 67 Abs. 3), durch eine Abschrift Kenntnis zu geben.
-2 Die Entscheide über zusammenhängende Fälle sind soweit als mög-
+<sup>3</sup> Im Verfahren vor dem Bundesverwaltungsgericht und dem Bundesgericht entscheidet der Instruktionsrichter über solche Gesuche.[^83]
 
-lich gleichzeitig zuzustellen.
+<sup>4</sup> Dem Gesuch ist zu entsprechen, sofern die Prüfung der Entschädigungsforderung trotz Besitzergreifung noch möglich ist oder durch Mittel wie Fotografien, Skizzen u. dgl. gesichert werden kann. …[^84]
 
-22
+<sup>5</sup> Der Enteigner ist auf Verlangen des Enteigneten zur vorherigen Sicherstellung einer angemessenen Summe oder zu Abschlagszahlungen oder zu beidem zu verhalten. Über das Gesuch befindet der Präsident der Schätzungskommission, gegebenenfalls unter Beizug der Mitglieder der Schätzungskommission. Die Abschlagszahlungen sind gemäss Artikel 94 zu verteilen. Auf alle Fälle ist die endgültige Entschädigung vom Tage der Besitzergreifung an zum Zinsfuss, den das Bundesverwaltungsgericht festlegt, zu verzinsen und ist ein allfällig weitergehender Schaden zu ersetzen.[^85]
 
-Enteignung. BG
+<sup>6</sup> …[^86]
 
-711
+# Abschnitt VII: Beschwerde[^87]
 
-Art. 7542
-9. Rechtskraft
+## I. Grundsatz
 
-Soweit der Entscheid der Schätzungskommission nicht mit Beschwerde angefochten wird, hat er die Wirkung eines rechtskräftigen Entscheids des Bundesverwaltungsgerichts; er unterliegt den gleichen
-Rechtsmitteln wie ein solcher Entscheid.
+###### Art. 77[^88]
 
-Abschnitt VIbis: Vorzeitige Besitzeinweisung43
-Art. 7644
-Voraussetzungen,
-Zuständigkeit,
-Verfahren
+<sup>1</sup> Der Entscheid der Schätzungskommission unterliegt der Beschwerde an das Bundesverwaltungsgericht.
 
-1 Der Enteigner kann jederzeit verlangen, dass er zur Besitzergreifung
+<sup>2</sup> Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach dem Verwaltungsgerichtsgesetz vom 17. Juni 2005[^89].
 
-oder zur Ausübung des Rechts schon vor der Bezahlung der Entschädigung ermächtigt werde, wenn er nachweist, dass dem Unternehmen
-sonst bedeutende Nachteile entstünden.
-2 Über das Gesuch entscheidet der Präsident der Schätzungskommis-
+<sup>3</sup> Im Verfahren vor dem Bundesverwaltungsgericht gegen Entscheide über die Festsetzung der Entschädigung sind neue Begehren zulässig, soweit sie nachweisbar nicht schon vor der Schätzungskommission gestellt werden konnten.
 
-sion frühestens in der Einigungsverhandlung, in jedem Fall nach
-Anhören des Enteigneten, nötigenfalls nach einem besondern Augenschein. Er zieht die Mitglieder der Schätzungskommission bei, wenn
-er dies für notwendig erachtet oder wenn eine Partei es verlangt.
-3 Im Verfahren vor dem Bundesverwaltungsgericht und dem Bundes-
+## II. Berechtigte, Anschluss
 
-gericht entscheidet der Instruktionsrichter über solche Gesuche.45
-4 Dem Gesuch ist zu entsprechen, sofern die Prüfung der Entschädi-
+###### Art. 78[^90]
 
-gungsforderung trotz Besitzergreifung noch möglich ist oder durch
-Mittel wie Fotografien, Skizzen u. dgl. gesichert werden kann. Solange jedoch über Einsprachen gegen die Enteignung und über Begehren
-nach den Artikeln 7–10 nicht rechtskräftig entschieden ist, darf dem
-Gesuch nur insoweit entsprochen werden, als keine bei nachträglicher
-Gutheissung nicht wieder gutzumachende Schäden entstehen.
-5 Der
+<sup>1</sup> Zur Beschwerde sind neben den Hauptparteien auch die Grundpfandgläubiger, Grundlastberechtigten und Nutzniesser als Nebenparteien berechtigt, soweit sie infolge des Entscheides der Schätzungskommission zu Verlust gekommen sind.
 
-Enteigner ist auf Verlangen des Enteigneten zur vorherigen
-Sicherstellung einer angemessenen Summe oder zu Abschlagszahlungen oder zu beidem zu verhalten. Die Abschlagszahlungen sind
-gemäss Artikel 94 zu verteilen. Auf alle Fälle ist die endgültige Entschädigung vom Tage der Besitzergreifung an zum üblichen Zinsfuss
-zu verzinsen und ist ein allfällig weiter gehender Schaden zu ersetzen.
+<sup>2</sup> Die Gegenpartei kann innert zehn Tagen nach Empfang der Mitteilung von der Beschwerde beim Bundesverwaltungsgericht den Anschluss erklären und dabei selbständige Anträge stellen.[^91] Diese sind gleichzeitig zu begründen. Der Anschluss fällt dahin, wenn die Beschwerde zurückgezogen oder wenn auf sie nicht eingetreten wird.
 
-6 …46
-42
-43
-44
-45
-46
+## III. ...
 
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+###### Art. 79[^92]
 
-23
+## IV. ...
 
-711
+###### Art. 80–82[^93]
 
-Enteignung
+## V.–VII. ...
 
-Abschnitt VII: Beschwerde47
-Art. 7748
-I. Grundsatz
+###### Art. 83–85[^94]
 
-1 Der Entscheid der Schätzungskommission unterliegt der Beschwerde
+## VIII. Vorläufige Vollstreckung
 
-an das Bundesverwaltungsgericht.
-2 Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Ver-
+###### Art. 86
 
-fahren nach dem Verwaltungsgerichtsgesetz vom 17. Juni 200549.
-3 Im Verfahren vor dem Bundesverwaltungsgericht gegen Entscheide
+<sup>1</sup> Nach Durchführung des Schriftenwechsels kann der Instruktionsrichter den Enteigner auf Verlangen der Gegenpartei zur sofortigen Bezahlung der nach den Parteianträgen nicht mehr streitigen Entschädigung verhalten, sofern nicht der Enteigner sich ausdrücklich vorbehält, auf die Enteignung noch nach Durchführung des Verfahrens zu verzichten.
 
-über die Festsetzung der Entschädigung sind neue Begehren zulässig,
-soweit sie nachweisbar nicht schon vor der Schätzungskommission
-gestellt werden konnten.
-Art. 7850
-II. Berechtigte,
-Anschluss
+<sup>2</sup> Leistet der Enteigner für den noch streitigen Betrag ausreichende Sicherheit, so kann auf sein Begehren der Instruktionsrichter verfügen, dass schon mit der Bezahlung der Teilentschädigung die Wirkung der Enteignung eintritt.
 
-1 Zur
+## IX. Beschwerde an das Bundesgericht
 
-Beschwerde sind neben den Hauptparteien auch die Grundpfandgläubiger, Grundlastberechtigten und Nutzniesser als Nebenparteien berechtigt, soweit sie infolge des Entscheides der Schätzungskommission zu Verlust gekommen sind.
+###### Art. 87[^95]
 
-2 Die Gegenpartei kann innert zehn Tagen nach Empfang der Mittei-
+<sup>1</sup> Gegen Entscheide des Bundesverwaltungsgerichts kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^96] beim Bundesgericht Beschwerde geführt werden.
 
-lung von der Beschwerde beim Bundesverwaltungsgericht den Anschluss erklären und dabei selbständige Anträge stellen.51 Diese sind
-gleichzeitig zu begründen. Der Anschluss fällt dahin, wenn die Beschwerde zurückgezogen oder wenn auf sie nicht eingetreten wird.
-Art. 7952
-III. …
+<sup>2</sup> Für das Beschwerderecht gilt Artikel 78 Absatz 1. Im Übrigen richtet sich das Verfahren nach dem Bundesgerichtsgesetz vom 17. Juni 2005.
 
-Art. 80
-IV. Oberschätzungskommission
-1. Wahl und
-Stellung
+# Abschnitt VIII: Vollzug
 
-47
-48
-49
-50
-51
-52
-53
+## I. Fälligkeit der Entschädigung und Verzugsfolgen
 
-24
+###### Art. 88
 
-1 Für die Beurteilung von Fragen, die Fachkenntnisse erfordern, wird
+<sup>1</sup> Die Entschädigung für die Enteignung ist innert 30 Tagen nach ihrer rechtskräftigen Feststellung zu entrichten und, soweit sie in Geld besteht, nach Ablauf dieser Frist zum Zinsfuss, den das Bundesverwaltungsgericht festlegt, zu verzinsen. Ist eine endgültige Vermessung der vom Enteigner beanspruchten Grundfläche in diesem Zeitpunkt noch nicht möglich, so sind vorläufig 90 Prozent der Entschädigung auszubezahlen, berechnet nach den Massen im aufgelegten Plan; vorbehalten bleibt eine spätere Nach- oder Rückforderung.[^97]
 
-eine Oberschätzungskommission von 30 Mitgliedern bestellt, von
-denen der Bundesrat und das Bundesverwaltungsgericht je 15 wählen.53
+<sup>2</sup> Bei Säumnis mit andern als Geldleistungen setzt der Präsident der Schätzungskommission dem Enteigner auf Begehren des Berechtigten eine angemessene Frist zur Erfüllung an, mit der Androhung, dass sonst die Arbeiten vom Berechtigten selbst auf Rechnung des Pflichtigen erstellt werden können. In diesem Falle kann der Berechtigte vom Enteigner einen angemessenen Vorschuss verlangen, der im Streitfall durch den Präsidenten der Schätzungskommission festgesetzt wird.
 
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-SR 173.32
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+<sup>3</sup> Die Schätzungskommission setzt im Streitfall die Vergütung fest für Arbeiten, die der Berechtigte selbst ausgeführt hat, und für den Schaden aus dem Verzug.
 
-Enteignung. BG
+## II. Bezahlung der Entschädigung
 
-711
+### 1. Ort
 
-2 Auf die Mitglieder der Oberschätzungskommission finden die Arti-
+###### Art. 89
 
-kel 61 und 62 Anwendung. Über den Ausstand entscheidet im Streitfall das Bundesverwaltungsgericht, oder, im Beschwerdeverfahren vor
-dem Bundesgericht, das Bundesgericht.54
-Art. 8155
-2. Gesamtsitzungen
+<sup>1</sup> Die Entschädigungen für die Enteignung eines Grundstücks, eines beschränkten dinglichen Rechts sowie für den Minderwert des verbleibenden Teils des Grundstücks sind zuhanden des Berechtigten bei dem Grundbuchamt zu bezahlen, in dessen Kreis das Grundstück liegt. Gleichzeitig sind die Urkunden vorzulegen, die diese Entschädigungen rechtskräftig feststellen.
 
-Das Bundesverwaltungsgericht kann die Oberschätzungskommission
-zur Beratung von allgemeinen Grundsätzen für die Schätzungen zu
-Gesamtsitzungen unter dem Vorsitz eines seiner Richter einberufen.
-Art. 82
+<sup>2</sup> Der Ersatz für die weitern dem Enteigneten verursachten Nachteile sowie die Entschädigung an Mieter und Pächter ist unmittelbar an die Berechtigten zu leisten.
 
-3. Mitwirkung
-im Beschwerdeverfahren56
+### 2. Anstände
 
-1 Der lnstruktionsrichter bezeichnet im einzelnen Falle ein bis drei
+###### Art. 90
 
-Mitglieder der Oberschätzungskommission als Sachverständige und
-leitet ihre Verhandlungen.
-2 Ausnahmsweise kann der Instruktionsrichter noch andere Sachver-
+<sup>1</sup> Das Grundbuchamt benachrichtigt den Enteigneten von der Zahlung mit der Anzeige, dass, wenn nicht innert zehn Tagen gegen deren Richtigkeit Einsprache erhoben wird, das Verteilungsverfahren eingeleitet wird.
 
-ständige beiziehen, wenn Fachkenntnisse besonderer Art erforderlich
-sind.
-3 Für die Beurteilung von Beschwerden, die dasselbe Werk betreffen,
+<sup>2</sup> Die Einsprache wird dem Präsidenten der Schätzungskommission zum Entscheide überwiesen. Bis zu seinem Entscheid bleibt die Verteilung aufgeschoben.
 
-sind in der Regel die gleichen Mitglieder der Oberschätzungskommission und die gleichen Sachverständigen beizuziehen.57
-Art. 83-8558
-V.–VII. …
+### 3. Wirkung
 
-Art. 86
-VIII. Vorläufige
-Vollstreckung
+###### Art. 91
 
-1 Nach Durchführung des Schriftenwechsels kann der Instruktions-
+<sup>1</sup> Mit der Bezahlung der Entschädigung erwirbt der Enteigner das Eigentum an dem enteigneten Grundstück oder das auf dem Enteignungsweg eingeräumte Recht an einem Grundstück. Mangels anderer Vereinbarungen der Parteien oder Verzichts auf die Löschung durch den Enteigner erlöschen die auf dem enteigneten Eigentum lastenden beschränkten dinglichen und im Grundbuch vorgemerkten persönlichen sowie anderen obligatorischen Rechte, auch wenn sie trotz der ergangenen Aufforderung nicht angemeldet und von der Schätzungskommission nicht geschätzt worden sind.[^98]
 
-richter den Enteigner auf Verlangen der Gegenpartei zur sofortigen
-Bezahlung der nach den Parteianträgen nicht mehr streitigen Entschädigung verhalten, sofern nicht der Enteigner sich ausdrücklich vorbehält, auf die Enteignung noch nach Durchführung des Verfahrens zu
-verzichten.
-2 Leistet der Enteigner für den noch streitigen Betrag ausreichende
+<sup>2</sup> Die gleiche Wirkung hat die Bezahlung einer Entschädigung, die nach Einleitung des Enteignungsverfahrens durch Parteivereinbarung festgesetzt wurde.
 
-Sicherheit, so kann auf sein Begehren der Instruktionsrichter verfügen,
-dass schon mit der Bezahlung der Teilentschädigung die Wirkung der
-Enteignung eintritt.
-54
-55
-56
-57
-58
+## III. Steuern und Gebühren
 
-Fassung des Satzes gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1972 904; BBl 1970 I 1010).
+###### Art. 92
 
-25
+Für den Eigentumsübergang infolge Enteignung dürfen keine Handänderungssteuern, sondern nur Kanzleigebühren erhoben werden; sie sind vom Enteigner zu tragen.
 
-711
+## IV. Grundbucheinträge
 
-Enteignung
+###### Art. 93
 
-Art. 8759
-IX. Beschwerde
-an das Bundesgericht
+<sup>1</sup> Der Enteigner kann sofort nach der gültigen Entrichtung der Entschädigung und der allfällig nötigen Vermessung verlangen, dass der Rechtserwerb durch Enteignung im Grundbuch eingetragen werde.
 
-1 Gegen Entscheide des Bundesverwaltungsgerichts kann nach Mass-
+<sup>2</sup> Der Präsident der Schätzungskommission kann die Ermächtigung zur Eintragung auch schon vor der endgültigen Vermessung erteilen, wenn der Enteigner es verlangt und nachweist, dass dies für ihn von Interesse ist, und wenn er für die Entrichtung der Entschädigung hinreichende Sicherheit leistet.
 
-gabe des Bundesgerichtsgesetzes vom 17. Juni 200560 beim Bundesgericht Beschwerde geführt werden.
-2 Für das Beschwerderecht gilt Artikel 78 Absatz 1. Im Übrigen richtet
+<sup>3</sup> Die Schätzungskommission ordnet auf Begehren des Enteigners an, dass die Auszahlung einer Entschädigung für die Enteignung von Nachbarrechten im Grundbuch angemerkt wird.[^99]
 
-sich das Verfahren nach dem Bundesgerichtsgesetz vom 17. Juni
-2005.
+## V. Verteilung
 
-Abschnitt VIII: Vollzug
-Art. 88
-I. Fälligkeit der
-Entschädigung
-und Verzugsfolgen
+### 1. An den Enteigneten
 
-1 Die Entschädigung für die Enteignung ist innert 20 Tagen nach ihrer
+###### Art. 94
 
-rechtskräftigen Feststellung zu entrichten und, soweit sie in Geld besteht, nach Ablauf dieser Frist zum üblichen Zinsfusse zu verzinsen.
-Ist eine endgültige Vermessung der vom Enteigner beanspruchten
-Grundfläche in diesem Zeitpunkte noch nicht möglich, so sind vorläufig 90 vom Hundert der Entschädigung, berechnet nach den Massen im aufgelegten Plane, auszubezahlen. Vorbehalten bleibt eine
-spätere Nach- oder Rückforderung.
-2 Bei Säumnis mit andern als Geldleistungen setzt der Präsident der
+<sup>1</sup> Der Grundbuchverwalter kann die für das enteignete Grundstück und den Minderwert eines nicht enteigneten Grundstückteiles bezahlte Entschädigung dem Eigentümer nur mit Zustimmung allfälliger Berechtigter aus beschränkten dinglichen und vorgemerkten persönlichen Rechten auszahlen.
 
-Schätzungskommission dem Enteigner auf Begehren des Berechtigten
-eine angemessene Frist zur Erfüllung an, mit der Androhung, dass
-sonst die Arbeiten vom Berechtigten selbst auf Rechnung des Pflichtigen erstellt werden können. In diesem Falle kann der Berechtigte vom
-Enteigner einen angemessenen Vorschuss verlangen, der im Streitfall
-durch den Präsidenten der Schätzungskommission festgesetzt wird.
-3 Die Schätzungskommission setzt im Streitfall die Vergütung fest für
+<sup>2</sup> Zur Auszahlung der Entschädigung für die enteigneten Dienstbarkeiten an die Berechtigten ist die Zustimmung allfälliger Grundpfand- und Grundlastberechtigter des herrschenden Grundstückes erforderlich.
 
-Arbeiten, die der Berechtigte selbst ausgeführt hat, und für den Schaden aus dem Verzug.
-Art. 89
-II. Bezahlung der 1 Die Entschädigungen für die Enteignung eines Grundstücks, eines
-Entschädigung
-beschränkten dinglichen Rechts sowie für den Minderwert des verblei1. Ort
+### 2. An die übrigen dinglich Berechtigten
 
-benden Teils des Grundstücks sind zuhanden des Berechtigten bei
-dem Grundbuchamt zu bezahlen, in dessen Kreis das Grundstück liegt.
-Gleichzeitig sind die Urkunden vorzulegen, die diese Entschädigungen rechtskräftig feststellen.
+#### a. Zuständige Stellen
 
-59
+###### Art. 95
 
-60
+<sup>1</sup> Weist sich der enteignete Eigentümer oder Dienstbarkeitsberechtigte nicht innert einer ihm vom Grundbuchamt anzusetzenden angemessenen Frist von mindestens drei Monaten über die Zustimmung aller beschränkt dinglich Berechtigten zur Zahlung an ihn oder zur Verteilung gemäss Vereinbarung aus, so verteilt das Grundbuchamt die Entschädigung gemäss den Artikeln 96–100.
 
-26
+<sup>2</sup> Die Kantonsregierungen können unter Anzeige an den Bundesrat diese Verrichtungen für ihr Gebiet oder einzelne Teile davon andern Amtsstellen zuweisen.
 
-Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-SR 173.110
+<sup>3</sup> Die Verfügungen des Verteilungsamtes unterliegen der Beschwerde an die nach kantonalem Recht zuständige Aufsichtsbehörde und in letzter Instanz an das Bundesgericht.[^100]
 
-Enteignung. BG
+<sup>4</sup> Für den aus der Verletzung gesetzlicher Vorschriften entstehenden Schaden haften die Kantone den Geschädigten gemäss Artikel 955 des Zivilgesetzbuches[^101].
 
-711
+#### b. Aufforderung zur Forderungsanmeldung
 
-2 Der Ersatz für die weitern dem Enteigneten verursachten Nachteile
+###### Art. 96
 
-sowie die Entschädigung an Mieter und Pächter ist unmittelbar an die
-Berechtigten zu leisten.
-Art. 90
-2. Anstände
+<sup>1</sup> Vor Aufstellung des Verteilungsplanes werden alle Grundpfand-, Grundlast- und Nutzniessungsberechtigten durch öffentliche Bekanntmachung aufgefordert, innert 20 Tagen ihre Ansprüche, auch für Zinsen und Kosten, anzumelden und die dafür ausgestellten Urkunden einzusenden, mit der Androhung, dass die Nichtangemeldeten von der Verteilung insoweit ausgeschlossen werden, als ihre Rechte nicht durch die öffentlichen Bücher festgestellt sind, und dass bis zur Vorlegung der Urkunden ihre Betreffnisse hinterlegt werden.
 
-1 Das Grundbuchamt benachrichtigt den Enteigneten von der Zahlung
+<sup>2</sup> Den aus den öffentlichen Büchern ersichtlichen Beteiligten werden, wenn sie einen bekannten Wohnsitz oder in der Schweiz einen Vertreter haben, Abzüge der Bekanntmachung zugestellt.
 
-mit der Anzeige, dass, wenn nicht innert zehn Tagen gegen deren
-Richtigkeit Einsprache erhoben wird, das Verteilungsverfahren eingeleitet wird.
-2 Die Einsprache wird dem Präsidenten der Schätzungskommission
+#### c. Verteilungsplan
 
-zum Entscheide überwiesen. Bis zu seinem Entscheid bleibt die Verteilung aufgeschoben.
-Art. 91
-3. Wirkung
+###### Art. 97
 
-1 Durch die Bezahlung der Entschädigungen oder des nach Artikel
+<sup>1</sup> Nach Ablauf der Eingabefrist entwirft das Verteilungsamt den Verteilungsplan. Es verzeichnet darin, gestützt auf die Einträge im Grundbuch und in den öffentlichen Büchern und die sie ergänzenden oder berichtigenden Anmeldungen, den Rang und den Betrag der Forderungen sowie die auf sie entfallenden Betreffnisse. Für die Rangstellung gelten die Vorschriften des Zivilgesetzbuches[^102].
 
-19bis Absatz 2 festgesetzten Betrages erwirbt der Enteigner das Eigentum an dem enteigneten Grundstück oder das auf dem Enteignungsweg eingeräumte Recht an einem Grundstück. Mangels anderer
-Vereinbarungen der Parteien erlöschen die auf dem enteigneten Eigentum lastenden beschränkten dinglichen und im Grundbuch vorgemerkten persönlichen Rechte, auch wenn sie trotz der ergangenen
-Aufforderung nicht angemeldet und von der Schätzungskommission
-nicht geschätzt worden sind. Vorbehalten bleiben die Rechte auf
-nachträgliche Geltendmachung einer Entschädigungsforderung gemäss Artikel 41.61
-2 Die gleiche Wirkung hat die Bezahlung einer Entschädigung, die
+<sup>2</sup> Soweit durch Abzahlungen vorgehende Pfandrechte dahinfallen, rücken die nachfolgenden in die Lücke nach.
 
-nach Einleitung des Enteignungsverfahrens durch Parteivereinbarung
-festgesetzt wurde.
-Art. 92
-III. Steuern
-und Gebühren
+#### d. Entschädigung für Dienstbarkeiten
 
-Für den Eigentumsübergang infolge Enteignung dürfen keine Handänderungssteuern, sondern nur Kanzleigebühren erhoben werden; sie
-sind vom Enteigner zu tragen.
+###### Art. 98
 
-IV. Grundbucheinträge
+Die Entschädigungen für untergegangene Dienstbarkeiten fallen an die Grundpfand- und Grundlastberechtigten des herrschenden Grundstückes nach ihrem Rang.
 
-1 Der Enteigner kann sofort nach der gültigen Entrichtung der Ent-
+#### e. Auflegung und Anfechtung des Verteilungsplanes
 
-Art. 93
-schädigung und der allfällig nötigen Vermessung verlangen, dass der
-Rechtserwerb durch Enteignung im Grundbuch eingetragen werde.
-2 Der Präsident der Schätzungskommission kann die Ermächtigung
+###### Art. 99
 
-zur Eintragung auch schon vor der endgültigen Vermessung erteilen,
-61
+<sup>1</sup> Der Verteilungsplan wird unter Anzeige an die Beteiligten beim Verteilungsamt während 30 Tagen zur Einsicht aufgelegt. Während dieser Frist kann er von jedem Beteiligten durch Klage beim Richter des Ortes, wo das von der Enteignung betroffene Grundstück liegt, angefochten werden. Für das Verfahren gelten die Vorschriften der Gesetzgebung über Schuldbetreibung und Konkurs.
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
+<sup>2</sup> Die Klage auf Abänderung des Verteilungsplanes ist, wenn sie gegen die Zulassung und die Anweisung eines andern Beteiligten gerichtet ist, gegen diesen anzustellen. Hat sie die eigene Anweisung des Klägers zum Gegenstand, so sind Beklagte alle diejenigen Beteiligten, deren Anweisung im Falle der Gutheissung des Begehrens eine Veränderung erleidet und, wo eine solche nicht eintritt, der Enteignete.
 
-27
+<sup>3</sup> Das Gericht gibt dem Verteilungsamt Kenntnis von der Einreichung oder Erledigung jeder Klage.
 
-711
+#### f. Auszahlung
 
-Enteignung
+###### Art. 100
 
-wenn der Enteigner es verlangt und nachweist, dass dies für ihn von
-Interesse ist, und wenn er für die Entrichtung der Entschädigung hinreichende Sicherheit leistet.
-3 Die Schätzungskommission ordnet auf Begehren des Enteigners an,
+<sup>1</sup> Das Verteilungsamt weist die auf die Grundpfand‑, Grundlast- und Nutzniessungsberechtigten entfallenden Beträge diesen zu, sobald die Anweisung an sie rechtskräftig geworden ist und sie ihre Urkunden eingereicht haben.
 
-dass die Auszahlung einer Entschädigung für die Enteignung von
-Nachbarrechten im Grundbuch angemerkt wird.62
-Art. 94
-V. Verteilung
-1. An den Enteigneten
+<sup>2</sup> Kommt dabei ein Pfandgläubiger für eine Grundpfandverschreibung oder einen Schuldbrief zu Verlust, so wird ihm eine diese Tatsache beurkundende Bescheinigung zugestellt. Sie hat die Kraft einer gerichtlichen Schuldanerkennung.
 
-1 Der Grundbuchverwalter kann die für das enteignete Grundstück und
+<sup>3</sup> Die auf nicht eingereichte Pfandtitel entfallenden Beträge werden, unter Anzeige an die Berechtigten, bei der kantonalen Depositenanstalt hinterlegt. Ein Überschuss wird dem Enteigneten ausgehändigt.
 
-den Minderwert eines nicht enteigneten Grundstückteiles bezahlte
-Entschädigung dem Eigentümer nur mit Zustimmung allfälliger Berechtigter aus beschränkten dinglichen und vorgemerkten persönlichen
-Rechten auszahlen.
-2 Zur Auszahlung der Entschädigung für die enteigneten Dienstbarkei-
+## VI. Grundbuch- und Titelbereinigung
 
-ten an die Berechtigten ist die Zustimmung allfälliger Grundpfandund Grundlastberechtigter des herrschenden Grundstückes erforderlich.
-Art. 95
-2. An die
-übrigen dinglich
-Berechtigten
-a. Zuständige
-Stellen
+###### Art. 101
 
-1 Weist sich der enteignete Eigentümer oder Dienstbarkeitsberechtigte
+<sup>1</sup> Das Verteilungsamt veranlasst nach der Verteilung die notwendig gewordenen Änderungen und Löschungen im Grundbuch sowie die Berichtigung oder die Entkräftung der Pfandtitel.
 
-nicht innert einer ihm vom Grundbuchamt anzusetzenden angemessenen Frist von mindestens drei Monaten über die Zustimmung aller
-beschränkt dinglich Berechtigten zur Zahlung an ihn oder zur Verteilung gemäss Vereinbarung aus, so verteilt das Grundbuchamt die
-Entschädigung gemäss den Artikeln 96–100.
-2 Die Kantonsregierungen können unter Anzeige an den Bundesrat
+<sup>2</sup> Ist ein Pfandtitel nicht eingereicht worden, so werden die erforderlichen Änderungen und Löschungen im Grundbuch trotzdem vorgenommen und den Beteiligten durch öffentliche Bekanntmachung und, wenn deren Namen und Wohnort bekannt sind, auch durch eingeschriebenen Brief zur Kenntnis gebracht, mit der Anzeige, dass die Veräusserung oder Verpfändung des Titels ohne Berücksichtigung des Ausfalles strafbar ist.
 
-diese Verrichtungen für ihr Gebiet oder einzelne Teile davon andern
-Amtsstellen zuweisen.
-3 Die Verfügungen des Verteilungsamtes unterliegen der Beschwerde
+# Abschnitt IX: Rückforderungsrecht
 
-an die nach kantonalem Recht zuständige Aufsichtsbehörde und in
-letzter Instanz an das Bundesgericht.63
-4 Für den aus der Verletzung gesetzlicher Vorschriften entstehenden
+## I. Voraussetzungen
 
-Schaden haften die Kantone den Geschädigten gemäss Artikel 955 des
-Zivilgesetzbuches64.
-Art. 96
-b. Aufforderung
-zur Forderungsanmeldung
-62
-63
-64
+###### Art. 102
 
-28
+<sup>1</sup>
 
-1 Vor
+Der Enteignete, der nicht ausdrücklich durch schriftliche Erklärung darauf verzichtet hat, kann die Rückübertragung eines enteigneten Rechtes gegen Rückerstattung des Wertes und, wo die Umstände es rechtfertigen, des Minderwertes verlangen:
 
-Aufstellung des Verteilungsplanes werden alle Grundpfand-,
-Grundlast- und Nutzniessungsberechtigten durch öffentliche Bekannt-
+- a.[^103] wenn es innert 5 Jahren seit dem Erwerb des Rechts durch den Enteigner nicht zu dem Zwecke verwendet wurde, zu dem es enteignet worden ist. Im Falle unverschuldeter Unmöglichkeit der Vollendung des Werkes kann das in der Sache zuständige Departement die Frist erstrecken;
+- b. wenn bei Enteignung für die künftige Erweiterung eines bestehenden Werkes das enteignete Recht innert 25 Jahren nicht zu diesem Zwecke verwendet wurde;
+- c. wenn es, ohne eine Verwendung zu einem öffentlichen Zwecke erhalten zu haben, veräussert oder zu einem Zwecke verwendet werden soll, für den das Enteignungsrecht nicht bewilligt ist.
 
-Eingefügt durch Ziff. II 5 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere
-Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-SR 210
+<sup>2</sup> Im Falle der Ausdehnung der Enteignung nach den Artikeln 12 und 13 kann das Rückforderungsrecht nur ausgeübt werden, wenn seine Voraussetzungen für das Ganze zutreffen, und es kann sich auch nur auf das Ganze erstrecken.
 
-Enteignung. BG
+## II. Berechtigte
 
-711
+###### Art. 103
 
-machung aufgefordert, innert 20 Tagen ihre Ansprüche, auch für Zinsen und Kosten, anzumelden und die dafür ausgestellten Urkunden
-einzusenden, mit der Androhung, dass die Nichtangemeldeten von der
-Verteilung insoweit ausgeschlossen werden, als ihre Rechte nicht
-durch die öffentlichen Bücher festgestellt sind, und dass bis zur Vorlegung der Urkunden ihre Betreffnisse hinterlegt werden.
-2 Den aus den öffentlichen Büchern ersichtlichen Beteiligten werden,
+Das Rückforderungsrecht kann von dem früheren Eigentümer des enteigneten Rechts und von seinem Erben geltend gemacht werden. Wurde jedoch nur ein Teil eines Grundstückes oder eine Grunddienstbarkeit enteignet, so sind der Enteignete und seine Erben zur Rückforderung nur berechtigt, wenn sie noch Eigentümer des Restgrundstückes oder des früher herrschenden Grundstückes sind.
 
-wenn sie einen bekannten Wohnsitz oder in der Schweiz einen Vertreter haben, Abzüge der Bekanntmachung zugestellt.
-Art. 97
-c. Verteilungsplan
+## III. Anzeige an die Berechtigten
 
-1 Nach Ablauf der Eingabefrist entwirft das Verteilungsamt den Ver-
+###### Art. 104
 
-teilungsplan. Es verzeichnet darin, gestützt auf die Einträge im
-Grundbuch und in den öffentlichen Büchern und die sie ergänzenden
-oder berichtigenden Anmeldungen, den Rang und den Betrag der Forderungen sowie die auf sie entfallenden Betreffnisse. Für die Rangstellung gelten die Vorschriften des Zivilgesetzbuches65.
-2 Soweit
+<sup>1</sup> Der Enteigner muss es dem Rückforderungsberechtigten anzeigen, wenn er das enteignete Recht veräussern oder zu einem Zwecke verwenden will, für den das Enteignungsrecht nicht bewilligt ist.
 
-durch Abzahlungen vorgehende Pfandrechte dahinfallen,
-rücken die nachfolgenden in die Lücke nach.
-Art. 98
+<sup>2</sup> Kann infolge schuldhafter Unterlassung der Anzeige das Rückforderungsrecht nicht mehr ausgeübt werden, so wird der Enteigner dem Berechtigten schadenersatzpflichtig.
 
-d. Entschädigung
-für Dienstbarkeiten
+## IV. Verjährung
 
-Die Entschädigungen für untergegangene Dienstbarkeiten fallen an die
-Grundpfand- und Grundlastberechtigten des herrschenden Grundstückes nach ihrem Rang.
-Art. 99
+###### Art. 105
 
-e. Auflegung und 1 Der Verteilungsplan wird unter Anzeige an die Beteiligten beim VerAnfechtung des
-teilungsamt während 30 Tagen zur Einsicht aufgelegt. Während dieser
-Verteilungsplanes
-Frist kann er von jedem Beteiligten durch Klage beim Richter des
+<sup>1</sup> Das Rückforderungsrecht wegen Nichtverwendung des enteigneten Rechtes verjährt in einem Jahr nach Ablauf der in Artikel 102 Absatz 1 Buchstaben *a* und *b* genannten Fristen.
 
-Ortes, wo das von der Enteignung betroffene Grundstück liegt, angefochten werden. Für das Verfahren gelten die Vorschriften der Gesetzgebung über Schuldbetreibung und Konkurs.
-2 Die Klage auf Abänderung des Verteilungsplanes ist, wenn sie gegen
+<sup>2</sup> Im Falle des Artikels 102 Absatz 1 Buchstabe *c* verjährt das Rückforderungsrecht nach Ablauf eines Jahres, seitdem der Berechtigte die Anzeige erhalten hat, oder, wenn sie unterblieb, seitdem die Veräusserung oder andere Verwendung ihm bekannt geworden ist, jedenfalls aber mit Ablauf von fünf Jahren seit der Veräusserung oder anderweitigen Verwendung.
 
-die Zulassung und die Anweisung eines andern Beteiligten gerichtet
-ist, gegen diesen anzustellen. Hat sie die eigene Anweisung des Klägers zum Gegenstand, so sind Beklagte alle diejenigen Beteiligten,
-deren Anweisung im Falle der Gutheissung des Begehrens eine Veränderung erleidet und, wo eine solche nicht eintritt, der Enteignete.
-3 Das Gericht gibt dem Verteilungsamt Kenntnis von der Einreichung
+## V. Wertausgleich
 
-oder Erledigung jeder Klage.
+###### Art. 106
 
-65
+<sup>1</sup> Das enteignete Recht ist in dem Zustande zurückzugeben, in dem es sich bei der Rückforderung befindet.
 
-SR 210
+<sup>2</sup> Sind vom Enteigner Veränderungen vorgenommen worden und kann der frühere Zustand nicht mehr oder nur mit unverhältnismässigen Kosten wieder hergestellt werden, so ist der Rückfordernde pflichtig, einen Mehrwert angemessen zu vergüten; er hat Anspruch auf Abzug eines Minderwertes von seiner Leistung. Verwendungen auf die Sache kann der Enteigner wegnehmen, soweit es ohne Nachteil für das zurückzugebende Recht möglich ist.
 
-29
+## VI. Vollzug
 
-711
+###### Art. 107
 
-Enteignung
+Innert drei Monaten seit der Anerkennung oder der rechtskräftigen Feststellung der Pflicht zur Rückübertragung und der Höhe der Gegenleistung hat der Rückfordernde diese zu bezahlen. Die Nichtbeachtung der Frist hat den Verlust des Rückforderungsrechtes zur Folge.
 
-Art. 100
-f. Auszahlung
+## VII. Entscheid über die Rückforderung
 
-1 Das Verteilungsamt weist die auf die Grundpfand-, Grundlast- und
+###### Art. 108[^104]
 
-Nutzniessungsberechtigten entfallenden Beträge diesen zu, sobald die
-Anweisung an sie rechtskräftig geworden ist und sie ihre Urkunden
-eingereicht haben.
-2 Kommt dabei ein Pfandgläubiger für eine Grundpfandverschreibung
+Wird das Rückforderungsrecht bestritten oder können sich die Parteien über die Höhe der Gegenleistung nicht verständigen, so entscheidet die Schätzungskommission. …[^105]
 
-oder einen Schuldbrief zu Verlust, so wird ihm eine diese Tatsache
-beurkundende Bescheinigung zugestellt. Sie hat die Kraft einer gerichtlichen Schuldanerkennung.
-3 Die auf nicht eingereichte Pfandtitel entfallenden Beträge werden,
+# Abschnitt X: Verschiedene Bestimmungen
 
-unter Anzeige an die Berechtigten, bei der kantonalen Depositenanstalt hinterlegt. Ein Überschuss wird dem Enteigneten ausgehändigt.
-Art. 101
-VI. Grundbuchund Titelbereinigung
+## I. Bekanntmachungen
 
-1 Das Verteilungsamt veranlasst nach der Verteilung die notwendig
+###### Art. 109[^106]
 
-gewordenen Änderungen und Löschungen im Grundbuch sowie die
-Berichtigung oder die Entkräftung der Pfandtitel.
-2 Ist ein Pfandtitel nicht eingereicht worden, so werden die erforder-
+Die öffentlichen Bekanntmachungen erfolgen in den amtlichen Publikationsorganen der Kantone und der Gemeinden, deren Gebiet betroffen ist. Für die Berechnung der Fristen ist die Veröffentlichung im kantonalen Publikationsorgan massgebend.
 
-lichen Änderungen und Löschungen im Grundbuch trotzdem vorgenommen und den Beteiligten durch öffentliche Bekanntmachung
-und, wenn deren Namen und Wohnort bekannt sind, auch durch eingeschriebenen Brief zur Kenntnis gebracht, mit der Anzeige, dass die
-Veräusserung oder Verpfändung des Titels ohne Berücksichtigung des
-Ausfalles strafbar ist.
+## II. Verfahrensrecht
 
-Abschnitt IX: Rückforderungsrecht
-Art. 102
-I. Voraussetzungen
+###### Art. 110[^107]
 
-1 Der Enteignete, der nicht ausdrücklich durch schriftliche Erklärung
+Soweit dieses Gesetz keine eigenen Regelungen enthält, richtet sich das Verfahren nach den Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^108].
 
-darauf verzichtet hat, kann die Rückübertragung eines enteigneten
-Rechtes gegen Rückerstattung des Wertes und, wo die Umstände es
-rechtfertigen, des Minderwertes verlangen:
-a.66 wenn es innert 5 Jahren seit dem Erwerb des Rechts durch den
-Enteigner nicht zu dem Zwecke verwendet wurde, zu dem es
-enteignet worden ist. Im Falle unverschuldeter Unmöglichkeit
-der Vollendung des Werkes kann das in der Sache zuständige
-Departement die Frist erstrecken;
+## III. Parteieingaben
 
-66
-
-30
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-
-711
-
-Enteignung. BG
-
-b.
-
-wenn bei Enteignung für die künftige Erweiterung eines bestehenden Werkes das enteignete Recht innert 25 Jahren nicht
-zu diesem Zwecke verwendet wurde;
-
-c.
-
-wenn es, ohne eine Verwendung zu einem öffentlichen Zwecke erhalten zu haben, veräussert oder zu einem Zwecke verwendet werden soll, für den das Enteignungsrecht nicht bewilligt ist.
-
-2 Im Falle der Ausdehnung der Enteignung nach den Artikeln 12 und
-
-13 kann das Rückforderungsrecht nur ausgeübt werden, wenn seine
-Voraussetzungen für das Ganze zutreffen, und es kann sich auch nur
-auf das Ganze erstrecken.
-Art. 103
-II. Berechtigte
-
-Das Rückforderungsrecht kann von dem früheren Eigentümer des enteigneten Rechts und von seinem Erben geltend gemacht werden.
-Wurde jedoch nur ein Teil eines Grundstückes oder eine Grunddienstbarkeit enteignet, so sind der Enteignete und seine Erben zur Rückforderung nur berechtigt, wenn sie noch Eigentümer des Restgrundstückes oder des früher herrschenden Grundstückes sind.
-
-III. Anzeige
-an die
-Berechtigten
-
-1 Der Enteigner muss es dem Rückforderungsberechtigten anzeigen,
-
-Art. 104
-wenn er das enteignete Recht veräussern oder zu einem Zwecke verwenden will, für den das Enteignungsrecht nicht bewilligt ist.
-2 Kann infolge schuldhafter Unterlassung der Anzeige das Rückforde-
-
-rungsrecht nicht mehr ausgeübt werden, so wird der Enteigner dem
-Berechtigten schadenersatzpflichtig.
-Art. 105
-IV. Verjährung
-
-1 Das Rückforderungsrecht wegen Nichtverwendung des enteigneten
-
-Rechtes verjährt in einem Jahr nach Ablauf der in Artikel 102 Absatz
-1 Buchstaben a und b genannten Fristen.
-2 Im Falle des Artikels 102 Absatz 1 Buchstabe c verjährt das Rück-
-
-forderungsrecht nach Ablauf eines Jahres, seitdem der Berechtigte die
-Anzeige erhalten hat, oder, wenn sie unterblieb, seitdem die Veräusserung oder andere Verwendung ihm bekannt geworden ist, jedenfalls
-aber mit Ablauf von fünf Jahren seit der Veräusserung oder anderweitigen Verwendung.
-Art. 106
-V. Wertausgleich
-
-1 Das enteignete Recht ist in dem Zustande zurückzugeben, in dem es
-
-sich bei der Rückforderung befindet.
-
-31
-
-711
-
-Enteignung
-
-2 Sind vom Enteigner Veränderungen vorgenommen worden und kann
-
-der frühere Zustand nicht mehr oder nur mit unverhältnismässigen
-Kosten wieder hergestellt werden, so ist der Rückfordernde pflichtig,
-einen Mehrwert angemessen zu vergüten; er hat Anspruch auf Abzug
-eines Minderwertes von seiner Leistung. Verwendungen auf die Sache
-kann der Enteigner wegnehmen, soweit es ohne Nachteil für das
-zurückzugebende Recht möglich ist.
-Art. 107
-VI. Vollzug
-
-Innert drei Monaten seit der Anerkennung oder der rechtskräftigen
-Feststellung der Pflicht zur Rückübertragung und der Höhe der Gegenleistung hat der Rückfordernde diese zu bezahlen. Die Nichtbeachtung der Frist hat den Verlust des Rückforderungsrechtes zur
-Folge.
-Art. 10867
-
-VII. Entscheid
-über die Rückforderung
-
-Wird das Rückforderungsrecht bestritten oder können sich die Parteien über die Höhe der Gegenleistung nicht verständigen, so entscheidet die Schätzungskommission. …68
-
-Abschnitt X: Verschiedene Bestimmungen
-Art. 109
-I. Zustellungen
-und Bekanntmachungen
-
-1 Die durch dieses Gesetz vorgeschriebenen amtlichen Zustellungen
-
-und Mitteilungen erfolgen durch eingeschriebenen Brief oder durch
-die zuständige Amtsstelle. Wohnt der Empfänger nicht in der Schweiz
-und hat er daselbst trotz Aufforderung keinen Vertreter bestellt, oder
-ist sein Aufenthaltsort unbekannt, so wird die zuzustellende Urkunde
-beim Gemeinderate der Gemeinde, in deren Gebiet der Gegenstand
-der Enteignung liegt, hinterlegt und dies öffentlich bekannt gemacht.
-2 Die öffentlichen Bekanntmachungen erfolgen durch das kantonale
-
-Amtsblatt oder andere für die Gemeinde bestehende amtliche Anzeigeblätter sowie durch mindestens zwei verbreitete andere Blätter. Für
-die Berechnung der Fristen ist die erste Veröffentlichung in den amtlichen Blättern massgebend.
-3 Gegenüber
-
-Organisationen, die nach der Gesetzgebung über den
-Natur- und Heimatschutz, die Fuss- und Wanderwege oder den Um-
-
-67
-68
-
-32
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Satz aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-
-Enteignung. BG
-
-711
-
-weltschutz zur Beschwerde berechtigt sind, erfolgen öffentliche Bekanntmachungen im Bundesblatt oder im kantonalen Amtsblatt.69
-Art. 11070
-II. Fristen
-
-Die Fristen im Verfahren vor den Schätzungskommissionen bestimmen sich nach den Artikeln 20–24 des Verwaltungsverfahrensgesetzes
-vom 20. Dezember 196871.
-Art. 11172
-
-III. Parteieingaben
+###### Art. 111[^109]
 
 Die in diesem Gesetz vorgeschriebenen Eingaben an die Schätzungskommission sind mindestens mit den für die Zustellung an die Gegenparteien nötigen Doppeln einzureichen.
-Art. 112
 
-IV. Stempelfreiheit
+## IV. Stempelfreiheit
+
+###### Art. 112
 
 Die von den Parteien eingelegten und die von der Schätzungskommission und ihrem Präsidenten errichteten Schriftstücke sind stempelfrei.
-Art. 113
 
-V. Kosten
-1.73 Verordnung
-des Bundesrates
+## V. Kosten
 
-1 Über die Gebühren für Verrichtungen nach diesem Gesetz sowie
+### 1.<sup>[^110]</sup> Verordnung des Bundesrates
 
-über die Entschädigungen der Schätzungskommissionen und ihrer
-Präsidenten erlässt der Bundesrat eine Verordnung.
-2 …74
+###### Art. 113
 
-Art. 11475
-2. Verteilung,
-Zuständigkeit
+<sup>1</sup> Über die Gebühren für Verrichtungen nach diesem Gesetz sowie über die Entschädigungen der Schätzungskommissionen und ihrer Präsidenten erlässt der Bundesrat eine Verordnung.
 
-1 Die aus der Geltendmachung des Enteignungsrechts entstehenden
+<sup>2</sup> …[^111]
 
-Kosten trägt der Enteigner.
-2 Bei offensichtlich missbräuchlichen Begehren oder bei offensichtlich
+### 2. Verteilung, Zuständigkeit
 
-übersetzten Forderungen können die Kosten ganz oder teilweise dem
-Enteigneten auferlegt werden.
+###### Art. 114[^112]
 
-69
-70
+<sup>1</sup> Die aus der Geltendmachung des Enteignungsrechts entstehenden Kosten trägt der Enteigner.
 
-71
-72
-73
-74
-75
+<sup>2</sup> Bei offensichtlich missbräuchlichen Begehren oder bei offensichtlich übersetzten Forderungen können die Kosten ganz oder teilweise dem Enteigneten auferlegt werden.
 
-Eingefügt durch Ziff. II 3 des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 214 223; BBl 1991 III 1121).
-Aufgehoben durch Ziff. II Abs. 1 Ziff. 10 des BG vom 20. Dez 1968 über die Änderung
-des OG (SR 173.110 am Ende, SchlB Änd. vom 20. Dez. 1968). Fassung gemäss Ziff. I
-des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
-SR 172.021
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
+<sup>3</sup> Die allgemeinen Grundsätze des Bundesgesetzes vom 4. Dezember 1947[^113] über den Bundeszivilprozess über die Kosten sind anwendbar im Rückforderungsverfahren (Art. 102 und 103) sowie im selbständigen Enteignungsverfahren in Fällen von Artikel 36 Absatz 2, sofern die dort genannten Voraussetzungen fehlen.[^114]
 
-33
+<sup>4</sup> Jede Behörde legt die Verfahrenskosten für ihren Verfahrensabschnitt selbst fest; vorbehalten bleiben Entscheide der Beschwerdeinstanzen.[^115]
 
-711
+### 3. Parteientschädigung
 
-Enteignung
+###### Art. 115[^116]
 
-3 Die
+<sup>1</sup> Der Enteigner hat für die notwendigen aussergerichtlichen Kosten des Enteigneten im Enteignungs-, im Einigungs- und im Schätzungsverfahren eine angemessene Entschädigung zu bezahlen. Im kombinierten Verfahren besteht dieser Anspruch im Plangenehmigungsverfahren für jene Verfahrensbeteiligten, denen eine Enteignung droht.[^117]
 
-allgemeinen Grundsätze des Bundeszivilprozessgesetzes vom
-4. Dezember 194776 über die Kosten sind anwendbar im Rückforderungsverfahren (Art. 102 ff.) sowie bei nachträglichen Entschädigungsforderungen gemäss Artikel 41, sofern die Voraussetzungen zur nachträglichen Geltendmachung fehlen.
+<sup>2</sup> Werden die Begehren des Enteigneten ganz oder zum grösseren Teil abgewiesen, so kann von der Zusprechung einer Parteientschädigung ganz oder teilweise abgesehen werden.
 
-4 Im Einspracheverfahren (Art. 55) entscheidet über die Kosten das in
+<sup>3</sup> Bei offensichtlich missbräuchlichen Begehren oder bei offensichtlich übersetzten Forderungen kann der Enteignete zur Bezahlung einer Parteientschädigung an den Enteigner verhalten werden.
 
-der Sache zuständige Departement oder die nach Artikel 46 Absatz 2
-des Bundesgesetzes vom 22. Dezember 191677 über die Nutzbarmachung der Wasserkräfte zuständige kantonale Behörde. Wird das
-Verfahren mit der Einigungsverhandlung abgeschlossen oder urteilt
-der Präsident allein, so entscheidet er über die Kosten; in den andern
-Fällen steht der Entscheid der Schätzungskommission zu.
-Art. 11578
-3. Parteientschädigung
+<sup>4</sup> Artikel 114 Absätze 3 und 4 sind entsprechend anwendbar.
 
-1 Der Enteigner hat für die notwendigen aussergerichtlichen Kosten
+### 4.<sup>[^118]</sup> Im Verfahren vor dem Bundesverwaltungsgericht und dem Bundesgericht
 
-des Enteigneten im Einsprache-, im Einigungs- und im Schätzungsverfahren eine angemessene Entschädigung zu bezahlen.
-2 Werden die Begehren des Enteigneten ganz oder zum grösseren Teil
+###### Art. 116[^119]
 
-abgewiesen, so kann von der Zusprechung einer Parteientschädigung
-ganz oder teilweise abgesehen werden.
-3 Bei offensichtlich missbräuchlichen Begehren oder bei offensichtlich
+<sup>1</sup> Die Kosten des Verfahrens vor dem Bundesverwaltungsgericht, einschliesslich einer Parteientschädigung an den Enteigneten, trägt der Enteigner.[^120] Werden die Begehren des Enteigneten ganz oder zum grösseren Teil abgewiesen, so können die Kosten auch anders verteilt werden. Unnötige Kosten trägt in jedem Fall, wer sie verursacht hat.
 
-übersetzten Forderungen kann der Enteignete zur Bezahlung einer
-Parteientschädigung an den Enteigner verhalten werden.
-4 Artikel 114 Absätze 3 und 4 sind entsprechend anwendbar.
+<sup>2</sup> In den in Artikel 114 Absatz 3 genannten Fällen sind die Kosten gemäss den allgemeinen Grundsätzen des Bundeszivilprozessgesetzes vom 4. Dezember 1947[^121] zu verteilen.
 
-Art. 11679
-4.80 Im Verfahren vor dem
-Bundesverwaltungsgericht und
-dem Bundesgericht
+<sup>3</sup> Im Verfahren vor dem Bundesgericht richtet sich die Kostenpflicht nach dem Bundesgerichtsgesetz vom 17. Juni 2005[^122].[^123]
 
-1 Die
+## VI. Sicherstellung
 
-Kosten des Verfahrens vor dem Bundesverwaltungsgericht,
-einschliesslich einer Parteientschädigung an den Enteigneten, trägt der
-Enteigner.81 Werden die Begehren des Enteigneten ganz oder zum
-grösseren Teil abgewiesen, so können die Kosten auch anders verteilt
-werden. Unnötige Kosten trägt in jedem Fall, wer sie verursacht hat.
-
-2 In den in Artikel 114 Absatz 3 genannten Fällen sind die Kosten
-
-gemäss den allgemeinen Grundsätzen des Bundeszivilprozessgesetzes
-vom 4. Dezember 194782 zu verteilen.
-76
-77
-78
-79
-80
-81
-82
-
-34
-
-SR 273
-SR 721.80
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-SR 273
-
-711
-
-Enteignung. BG
-
-3 Im Verfahren vor dem Bundesgericht richtet sich die Kostenpflicht
-
-nach dem Bundesgerichtsgesetz vom 17. Juni 200583.84
-Art. 117
-VI. Sicherstellung
+###### Art. 117
 
 Der Bund, die Kantone und die Gemeinden sind, wenn sie das Enteignungsrecht ausüben, von der Verpflichtung zur Sicherstellung befreit.
-Art. 11885
 
-VII. Strafbestimmungen
+## VII. Strafbestimmungen
 
-Wer Signale, Pfähle oder andere Zeichen, die bei einer Vermessung,
-Aussteckung oder Profilierung zum Zwecke einer Enteignung auf
-Grund dieses Gesetzes angebracht wurden, beseitigt, beschädigt oder
-verändert, wird, sofern nicht nach dem Strafgesetzbuch86 eine schwerere Strafe angedroht ist, mit Busse bis zu 300 Franken bestraft.
+###### Art. 118[^124]
 
-Abschnitt XI: Übergangs- und Schlussbestimmungen
-Art. 119
-I. Zusammentreffen von eidgenössischem
-und kantonalem
-Recht
+Wer Signale, Pfähle oder andere Zeichen, die bei einer Vermessung, Aussteckung oder Profilierung zum Zwecke einer Enteignung auf Grund dieses Gesetzes angebracht wurden, beseitigt, beschädigt oder verändert, wird, sofern nicht nach dem Strafgesetzbuch[^125] eine schwerere Strafe angedroht ist, mit Busse bis zu 300 Franken bestraft.
 
-1 Wenn eine Enteignung sowohl nach eidgenössischem als nach kan-
+# Abschnitt XI: Übergangs- und Schlussbestimmungen
 
-tonalem Recht möglich ist, so kann der Enteigner bestimmen, nach
-welchem Rechte die Enteignung durchzuführen ist.
-2 Ist die Enteignung schon nach kantonalem Rechte bewilligt, so ist
+## I. Zusammentreffen von eidgenössischem und kantonalem Recht
 
-eine nachträgliche Anrufung des eidgenössischen Rechtes ausgeschlossen.
-Art. 120
-II. Aufgehobene
-Erlasse
+###### Art. 119
 
-83
-84
-85
-86
-87
-88
-89
+<sup>1</sup> Wenn eine Enteignung sowohl nach eidgenössischem als nach kantonalem Recht möglich ist, so kann der Enteigner bestimmen, nach welchem Rechte die Enteignung durchzuführen ist.
+
+<sup>2</sup> Ist die Enteignung schon nach kantonalem Rechte bewilligt, so ist eine nachträgliche Anrufung des eidgenössischen Rechtes ausgeschlossen.
+
+## II. Aufgehobene Erlasse
+
+###### Art. 120
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-1.
 
-das Bundesgesetz vom 1. Mai 185087 über die Verbindlichkeit
-zur Abtretung von Privatrechten;
+- 1. das Bundesgesetz vom 1. Mai 1850[^126] über die Verbindlichkeit zur Abtretung von Privatrechten;
+- 2. die Verordnung des Bundesrates vom 25. Oktober 1902[^127] betreffend die Organisation der eidgenössischen Schätzungskommissionen;
+- 3. das revidierte Reglement des Schweizerischen Bundesgerichtes vom 5. Dezember 1902[^128] für die gemäss dem Bundesgesetze vom 1. Mai 1850 betreffend die Verbindlichkeit zur Abtretung von Privatrechten aufgestellten eidgenössischen Schätzungskommissionen;
+- 4. alle sonstigen damit in Widerspruch stehenden Bestimmungen von Gesetzen und Verordnungen.
 
-2.
+## III. Abänderung des BG über elektrische Anlagen
 
-die Verordnung des Bundesrates vom 25. Oktober 190288 betreffend die Organisation der eidgenössischen Schätzungskommissionen;
+###### Art. 121
 
-3.
+…[^129]
 
-das revidierte Reglement des Schweizerischen Bundesgerichtes vom 5. Dezember 190289 für die gemäss dem Bundes-
+## IV. Inkrafttreten
 
-SR 173.110
-Eingefügt durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972
-(AS 1972 904; BBl 1970 I 1010).
-SR 311.0
-[AS I 319]
-[AS 19 334]
-[AS 19 370]
+###### Art. 122
 
-35
+<sup>1</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Es findet von diesem Zeitpunkt an Anwendung auf alle Enteignungen, für die das Schätzungsverfahren nach dem bisherigen Rechte noch nicht eingeleitet ist. Die bisherigen Schätzungskommissionen bleiben für die Erledigung der nach dem bisherigen Verfahren noch durchzuführenden Enteignungen im Amte.
 
-711
+<sup>2</sup> Die neuen Bestimmungen über die nachträglichen Forderungsanmeldungen und über den Vollzug sowie über das Rückforderungsrecht sind soweit möglich auch auf die nach dem früheren Rechte erledigten Enteignungen anzuwenden.
 
-Enteignung
+<sup>3</sup> Die Voraussetzungen und die Fristen für die Geltendmachung des Rückforderungsrechtes bestimmen sich auch für die beim Inkrafttreten dieses Gesetzes schon erledigten Enteignungen nach dem neuen Rechte.
 
-gesetze vom 1. Mai 1850 betreffend die Verbindlichkeit zur
-Abtretung von Privatrechten aufgestellten eidgenössischen
-Schätzungskommissionen;
-4.
+Datum des Inkrafttretens: 1. Januar 1932[^130]
 
-alle sonstigen damit in Widerspruch stehenden Bestimmungen
-von Gesetzen und Verordnungen.
+# Schlussbestimmungen der Änderung vom 18. März 1971[^131]
 
-Art. 121
-III. Abänderung
-des BG über
-elektrische
-Anlagen
-
-…90
-
-Art. 122
-IV. Inkrafttreten
-
-1 Der
-
-Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses
-Gesetzes. Es findet von diesem Zeitpunkt an Anwendung auf alle
-Enteignungen, für die das Schätzungsverfahren nach dem bisherigen
-Rechte noch nicht eingeleitet ist. Die bisherigen Schätzungskommissionen bleiben für die Erledigung der nach dem bisherigen Verfahren
-noch durchzuführenden Enteignungen im Amte.
-
-2 Die neuen Bestimmungen über die nachträglichen Forderungsanmel-
-
-dungen und über den Vollzug sowie über das Rückforderungsrecht
-sind soweit möglich auch auf die nach dem früheren Rechte erledigten
-Enteignungen anzuwenden.
-3 Die Voraussetzungen und die Fristen für die Geltendmachung des
-
-Rückforderungsrechtes bestimmen sich auch für die beim Inkrafttreten
-dieses Gesetzes schon erledigten Enteignungen nach dem neuen
-Rechte.
-Datum des Inkrafttretens: 1. Januar 193291
-
-Schlussbestimmungen der Änderung vom 18. März 197192
 II
-Artikel 19bis findet Anwendung auf alle Enteignungsverfahren, für
-welche im Zeitpunkt der Inkraftsetzung dieser Bestimmung die Einsprachefrist gemäss den Artikeln 30 und 31 noch nicht abgelaufen ist.
 
-90
-91
-92
-
-36
-
-Die Änderungen können unter AS 47 689 konsultiert werden.
-BRB vom 3. Nov. 1931
-AS 1972 904; BBl 1970 I 1010
-
-Enteignung. BG
-
-711
+Artikel 19<sup>bis</sup> findet Anwendung auf alle Enteignungsverfahren, für welche im Zeitpunkt der Inkraftsetzung dieser Bestimmung die Einsprachefrist gemäss den Artikeln 30 und 31 noch nicht abgelaufen ist.
 
 III
-Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.93
 
-Schlussbestimmungen zur Änderung vom 17. Juni 200594
-1 Die Ausführungsverordnungen des Bundesgerichts bleiben in Kraft,
+Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.[^132]
 
-soweit sie dem neuen Recht inhaltlich nicht widersprechen und solange der Bundesrat nichts anderes bestimmt.
-2 Nach dem Inkrafttreten dieser Änderung beenden die Mitglieder der
+# Schlussbestimmungen zur Änderung vom 17. Juni 2005[^133]
 
-Schätzungskommissionen ihre Amtsdauer von sechs Jahren. Die
-Amtsdauer der anschliessend vom Bundesverwaltungsgericht gewählten Mitglieder läuft zur gleichen Zeit aus wie diejenige der Mitglieder
-des Bundesverwaltungsgerichts.
+<sup>1</sup> Die Ausführungsverordnungen des Bundesgerichts bleiben in Kraft, soweit sie dem neuen Recht inhaltlich nicht widersprechen und solange der Bundesrat nichts anderes bestimmt.
 
-93
-94
+<sup>2</sup> Nach dem Inkrafttreten dieser Änderung beenden die Mitglieder der Schätzungskommissionen ihre Amtsdauer von sechs Jahren. Die Amtsdauer der anschliessend vom Bundesverwaltungsgericht gewählten Mitglieder läuft zur gleichen Zeit aus wie diejenige der Mitglieder des Bundesverwaltungsgerichts.
 
-Dieses Gesetz ist am 1. Aug. 1972 in Kraft getreten (AS 1972 914).
-AS 2006 2197 Anhang Ziff. 65; BBl 2001 4202
+# Übergangsbestimmungen zur Änderung vom 19. Juni 2020[^134]
 
-37
+<sup>1</sup> Enteignungsverfahren, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 eingeleitet worden sind, werden nach bisherigem Recht zu Ende geführt; vorbehalten bleiben allfällige Änderungen der Gebührenregelung für den Zeitraum ab Inkrafttreten dieser Änderung.
 
-711
+<sup>2</sup> Nachträgliche Einsprachen, Begehren und Forderungen im Sinn der bisherigen Fassung der Artikel 39–41, die ein unter bisherigem Recht abgeschlossenes Verfahren betreffen, sind weiterhin nach bisherigem Recht zu beurteilen.
 
-38
+<sup>3</sup> Das Bundesgericht führt für die Mitglieder der Schätzungskommissionen bis spätestens 2 Jahre nach Inkrafttreten dieser Änderung Gesamterneuerungswahlen durch.
 
-Enteignung
+<sup>4</sup> Läuft die Amtsdauer eines Mitglieds der Schätzungskommission nach Inkrafttreten dieser Änderung und vor Durchführung der Gesamterneuerungswahlen ab, so verlängert das Bundesgericht die Amtsdauer dieses Mitglieds bis zu den Gesamterneuerungswahlen; scheidet ein Mitglied aus anderen Gründen aus, wird mit dem Ersatz dieses Mitglieds bis zu den Gesamterneuerungswahlen zugewartet.
+
+[^1]: Eingefügt durch Ziff. I 5 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^2]: SR 101
+[^3]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^4]: BBl 1926 II 1
+[^5]: Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^6]: Fassung gemäss Ziff. I 5 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^7]: Ursprünglich Bst. d.
+[^8]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^9]: SR 210
+[^10]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^11]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^12]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^13]: SR 211.412.11
+[^14]: Eingefügt durch Ziff. I des BG vom 18. März 1971 (AS 1972 904; BBl 1970 I 1010). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^15]: Nummerierung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^16]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^17]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^18]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^19]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^20]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^21]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^22]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^23]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^24]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^25]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^26]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^27]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^28]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^29]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^30]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^31]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^32]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^33]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^34]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^35]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^36]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^37]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^38]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^39]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^40]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^41]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^42]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^43]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^44]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^45]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^46]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^47]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^48]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^49]: SR 172.220.1
+[^50]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^51]: SR 172.220.1
+[^52]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^53]: SR 831.40
+[^54]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^55]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^56]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^57]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^58]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^59]: Fassung des Satzes gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^60]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^61]: SR 170.32
+[^62]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^63]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^64]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^65]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^66]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^67]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^68]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^69]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^70]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^71]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^72]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^73]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^74]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^75]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^76]: Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^77]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^78]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^79]: Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^80]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^81]: Zweiter Satz eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^82]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^83]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^84]: Zweiter Satz aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^85]: Fassung des zweiten und dritten Satzes gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713). Vierter Satz eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^86]: Aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^87]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^88]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^89]: SR 173.32
+[^90]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^91]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^92]: Aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^93]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^94]: Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1972 904; BBl 1970 I 1010).
+[^95]: Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1972 904; BBl 1970 I 1010). Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^96]: SR 173.110
+[^97]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^98]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^99]: Eingefügt durch Ziff. II 5 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^100]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^101]: SR 210
+[^102]: SR 210
+[^103]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^104]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^105]: Satz aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^106]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^107]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^108]: SR 172.021
+[^109]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^110]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^111]: Aufgehoben durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^112]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^113]: SR 273
+[^114]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^115]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^116]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^117]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^118]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^119]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^120]: Fassung gemäss Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^121]: SR 273
+[^122]: SR 173.110
+[^123]: Eingefügt durch Anhang Ziff. 65 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^124]: Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Aug. 1972 (AS 1972 904; BBl 1970 I 1010).
+[^125]: SR 311.0
+[^126]: [AS I 319]
+[^127]: [AS 19 334]
+[^128]: [AS 19 370]
+[^129]: Die Änderungen können unter AS 47 689 konsultiert werden.
+[^130]: BRB vom 3. Nov. 1931
+[^131]: AS 1972 904; BBl 1970 I 1010
+[^132]: Dieses Gesetz ist am 1. Aug. 1972 in Kraft getreten (AS 1972 914).
+[^133]: AS 2006 2197 Anhang Ziff. 65; BBl 2001 4202
+[^134]: AS 2020 4085; BBl 2018 4713
