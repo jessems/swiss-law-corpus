@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.313"
 title: "Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/6399/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1701"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Vergütungs-, Ausgleichs- und Verzugszinsen
 (Zinsverordnung)
-Vom 6. November 2013 (Stand 1. Januar 2020)
+Vom 6. November 2013 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 223a Abs. 4 und 224a Abs. 4 des Steuergesetzes (StG) vom
@@ -45,7 +45,7 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 SAR 651.100
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2013/7-26
+2013/7-26
 
 1
 
@@ -70,6 +70,7 @@ Beschluss
 25.10.2017
 31.10.2018
 23.10.2019
+21.10.2020
 
 Inkrafttreten
 01.01.2015
@@ -78,8 +79,10 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 
 Element
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -94,14 +97,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
-AGS 2014/6-15
-AGS 2015/6-22
-AGS 2016/7-23
-AGS 2017/9-23
-AGS 2018/7-14
-AGS 2019/7-11
+2014/6-15
+2015/6-22
+2016/7-23
+2017/9-23
+2018/7-14
+2019/7-11
+2020/15-15
 
 3
 
@@ -109,6 +114,7 @@ AGS 2019/7-11
 
 Änderungstabelle - Nach Paragraph
 Element
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -125,6 +131,7 @@ Beschluss
 25.10.2017
 31.10.2018
 23.10.2019
+21.10.2020
 
 Inkrafttreten
 01.01.2015
@@ -133,6 +140,7 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 
 Änderung
 Inhalt geändert
@@ -141,18 +149,20 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
-AGS 2014/6-15
-AGS 2015/6-22
-AGS 2016/7-23
-AGS 2017/9-23
-AGS 2018/7-14
-AGS 2019/7-11
+2014/6-15
+2015/6-22
+2016/7-23
+2017/9-23
+2018/7-14
+2019/7-11
+2020/15-15
 
 651.313
 
-Anhang 1) (Stand 1. Januar 2020)
+Anhang 1) (Stand 1. Januar 2021)
 
 1)
 
@@ -213,6 +223,14 @@ Verzugszins
 5,1 %
 
 2020
+
+0,1 %
+
+0,1 %
+
+5,1 %
+
+2021
 
 0,1 %
 
