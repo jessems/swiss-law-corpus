@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "640.100"
 title: "Gesetz über den Zivilschutz des Kantons Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/52700/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/238022/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9901"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 
 Lescha davart la protecziun civila dal chantun Grischun
 (lescha da protecziun civila)
-dals 17-06-2015 (versiun dals 01-01-2016)
+dals 17-06-2015 (versiun dals 01-01-2021)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin la lescha federala davart la protecziun da la populaziun e la protecziun
 civila2) sco er sin l'art. 79 da la constituziun chantunala3),
-suenter avair gì invista da la missiva da la regenza dals 17 da favrer 2015 4),
+suenter avair gì invista da la missiva da la regenza dals 17 da favrer 20154),
 concluda:
 
 1. En general
@@ -434,6 +434,21 @@ Il departament cumpetent decida sco ultima instanza chantunala davart dispitas d
 dretg da facultad e davart dispitas betg da dretg da facultad che stattan en connex
 cun la protecziun civila.
 
+6. Disposiziun transitorica *
+Art. 21 *
+
+Prolungaziun limitada da l'obligaziun da far servetsch da protecziun
+civila
+1
+Per persunas ch'èn gia stadas obligadas da far servetsch da protecziun civila durant
+12 onns u che han gia prestà 245 dis servetsch da protecziun civila il mument che la
+Lescha federala davart la protecziun da la populaziun e la protecziun civila entra en
+vigur, vegn l'obligaziun da far servetsch da protecziun civila prolungada fin la fin da
+l'onn ch'ellas survegnan 40 onns.
+2
+La prolungaziun da l'obligaziun da far servetsch da protecziun civila vala fin ils
+31 da december 2025.
+
 8
 
 640.100
@@ -441,18 +456,28 @@ cun la protecziun civila.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 17-06-2015
+08-12-2020
+08-12-2020
 
 Entrada en vigur
 01-01-2016
+01-01-2021
+01-01-2021
 
 Element
 relasch
+Titel 6.
+Art. 21
 
 Modificaziun
 emprima versiun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-039
+2021-015
+2021-015
 
 9
 
@@ -461,17 +486,27 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Titel 6.
+Art. 21
 
 10
 
 Conclus
 17-06-2015
+08-12-2020
+08-12-2020
 
 Entrada en vigur
 01-01-2016
+01-01-2021
+01-01-2021
 
 Modificaziun
 emprima versiun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-039
+2021-015
+2021-015

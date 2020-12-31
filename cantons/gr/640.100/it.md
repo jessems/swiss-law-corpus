@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "640.100"
 title: "Gesetz über den Zivilschutz des Kantons Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/52700/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/238022/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9901"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Legge sulla protezione civile del Cantone dei Grigioni
 (Legge sulla protezione civile)
-del 17 giugno 2015 (stato 1 gennaio 2016)
+del 17 giugno 2015 (stato 1 gennaio 2021)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 vista la legge federale sulla protezione della popolazione e sulla protezione civile 2),
 nonché l'art. 79 della Costituzione cantonale3),
 visto il messaggio del Governo del 17 febbraio 20154),
@@ -38,7 +38,7 @@ Ripartizione dei compiti
 1
 Il Cantone è il responsabile principale della protezione civile.
 2
-I comuni sostengono il Cantone assumendo i compiti delegati loro dalla legislazio ne federale e dalla presente legge.
+I comuni sostengono il Cantone assumendo i compiti delegati loro dalla legislazione federale e dalla presente legge.
 
 1)
 2)
@@ -66,14 +66,14 @@ a)
 la determinazione dell'organizzazione, degli effettivi e dei mezzi materiali del
 servizio di protezione civile;
 b)
-la costruzione o l'acquisto, la manutenzione e l'esercizio di un centro d'istru zione della protezione civile;
+la costruzione o l'acquisto, la manutenzione e l'esercizio di un centro d'istruzione della protezione civile;
 c)
 l'acquisizione, lo stoccaggio, la gestione e la manutenzione di mezzi materiali
 del servizio di protezione civile;
 d)
 la tenuta e il controllo dei dati dei militi della protezione civile;
 e)
-l'attribuzione dei militi della protezione civile alle unità stabilite nell'organiz zazione e al personale di riserva, nonché la determinazione della funzione e
+l'attribuzione dei militi della protezione civile alle unità stabilite nell'organizzazione e al personale di riserva, nonché la determinazione della funzione e
 della promozione dei militi della protezione civile;
 f)
 l'istruzione dei militi della protezione civile;
@@ -117,11 +117,11 @@ b)
 militi della protezione civile senza funzione di quadro o di specialista con un
 anticipo di due giorni.
 4
-I militi della protezione civile che non sono stati dispensati o congedati dall'immi nente servizio devono dare seguito alla chiamata in servizio.
+I militi della protezione civile che non sono stati dispensati o congedati dall'imminente servizio devono dare seguito alla chiamata in servizio.
 Art. 6
 Prestazioni lavorative durante i corsi di ripetizione
 1
-Durante i corsi di ripetizione, i militi della protezione civile possono essere impie gati per servizi lavorativi di pubblica utilità a favore dei comuni, se l'intervento:
+Durante i corsi di ripetizione, i militi della protezione civile possono essere impiegati per servizi lavorativi di pubblica utilità a favore dei comuni, se l'intervento:
 a)
 è conforme allo scopo e ai compiti della protezione civile;
 b)
@@ -227,7 +227,7 @@ rifugi anche nelle case d'abitazione con meno di 38 locali.
 640.100
 2
 
-Nelle case d'abitazione in cui vanno realizzati meno di cinque posti protetti, il pro prietario può scegliere se realizzare il rifugio o versare il contributo sostitutivo.
+Nelle case d'abitazione in cui vanno realizzati meno di cinque posti protetti, il proprietario può scegliere se realizzare il rifugio o versare il contributo sostitutivo.
 Art. 12
 Progetto di costruzione di un rifugio
 1
@@ -363,41 +363,76 @@ civile.
 7
 
 640.100
+6. Disposizione transitoria *
+Art. 21 *
+
+Prolungamento limitato nel tempo dell'obbligo di prestare servizio
+nella protezione civile
+1
+L'obbligo di prestare servizio nella protezione civile per le persone le quali al momento dell'entrata in vigore della legge erano già state soggette all'obbligo di prestare servizio nella protezione civile per 12 anni oppure che hanno già prestato 245
+giorni di servizio, è prolungato fino alla fine dell'anno in cui compiono 40 anni.
+2
+La durata dell'obbligo di prestare servizio nella protezione civile è prolungata fino
+al 31 dicembre 2025.
+
+8
+
+640.100
 
 Tabella modifiche - Secondo decisione
 Decisione
 17.06.2015
-
-8
+08.12.2020
+08.12.2020
 
 Entrata in vigore
 01.01.2016
+01.01.2021
+01.01.2021
 
 Elemento
 atto normativo
+Titolo 6.
+Art. 21
 
 Cambiamento
 prima versione
+introduzione
+introduzione
 
 Rimando AGS
 2015-039
+2021-015
+2021-015
+
+9
 
 640.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Titolo 6.
+Art. 21
+
+10
 
 Decisione
 17.06.2015
+08.12.2020
+08.12.2020
 
 Entrata in vigore
 01.01.2016
+01.01.2021
+01.01.2021
 
 Cambiamento
 prima versione
+introduzione
+introduzione
 
 Rimando AGS
 2015-039
-
-9
+2021-015
+2021-015
