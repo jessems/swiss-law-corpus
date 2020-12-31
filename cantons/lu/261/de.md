@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "261"
 title: "Kantonsratsbeschluss über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/62465/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11804"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kantonsratsbeschluss
 über die Sitze der Gerichte und
 Schlichtungsbehörden und die Einteilung
 des Kantons in Gerichtsbezirke
-vom 10. Mai 2010 (Stand 1. Januar 2020)
+vom 10. Mai 2010 (Stand 1. Januar 2021)
 
 Der Kantonsrat des Kantons Luzern,
 gestützt auf die §§ 5 und 24 Absatz 2 des Gesetzes über die Organisation der Gerichte
@@ -73,8 +73,8 @@ Das Bezirksgericht Hochdorf hat seinen Sitz in Hochdorf.
 
 2
 
-Der Gerichtsbezirk Hochdorf umfasst die Gemeinden Aesch, Altwis, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Hitzkirch, Hochdorf,
-Hohenrain, Honau, Inwil, Rain, Römerswil, Rothenburg, Root und Schongau.
+Der Gerichtsbezirk Hochdorf umfasst die Gemeinden Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Hitzkirch, Hochdorf, Hohenrain,
+Honau, Inwil, Rain, Römerswil, Rothenburg, Root und Schongau. *
 
 § 5
 1
@@ -85,8 +85,8 @@ Das Bezirksgericht Willisau hat seinen Sitz in Willisau.
 2
 
 Der Gerichtsbezirk Willisau umfasst die Gemeinden Alberswil, Altbüron, Altishofen,
-Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee,
-Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell. *
+Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen,
+Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell. *
 
 3 Arbeitsgericht
 § 6
@@ -164,28 +164,38 @@ Nr. 261
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 4 Abs. 2
+§ 5 Abs. 2
 § 5 Abs. 2
 § 5 Abs. 2
 
 Beschlussdatum
 10.05.2010
+22.06.2020
 14.05.2012
 18.06.2019
+22.06.2020
 
 Inkrafttreten
 01.01.2011
+01.01.2021
 01.01.2013
 01.01.2020
+01.01.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
 
 Fundstelle G
 K 2010 1467 | G 2010 182
+G 2020-057
 G 2012 122|167|169|171
 G 2019-027
+G 2020-059
 
 6
 
@@ -196,19 +206,27 @@ Beschlussdatum
 10.05.2010
 14.05.2012
 18.06.2019
+22.06.2020
+22.06.2020
 
 Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2020
+01.01.2021
+01.01.2021
 
 Element
 Erlass
 § 5 Abs. 2
 § 5 Abs. 2
+§ 4 Abs. 2
+§ 5 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 
@@ -216,3 +234,5 @@ Fundstelle G
 K 2010 1467 | G 2010 182
 G 2012 122|167|169|171
 G 2019-027
+G 2020-057
+G 2020-059
