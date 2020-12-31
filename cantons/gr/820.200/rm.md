@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.200"
 title: "Energiegesetz des Kantons Graubünden"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/41428/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/245065/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7911"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 820.200
 
 Lescha d'energia dal chantun Grischun (LEG)
-dals 20-04-2010 (versiun dals 01-01-2011)
+dals 20-04-2010 (versiun dals 01-01-2021)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 9 da la lescha federala d'energia 2) sco er sin ils art. 31 al. 1 ed
 82 al. 2 da la constituziun chantunala3),
-suenter avair gì invista da la missiva da la regenza dals 12 da schaner 2010 4),
+suenter avair gì invista da la missiva da la regenza dals 12 da schaner 20104),
 concluda:
 
 1. Disposiziuns generalas
@@ -169,15 +169,52 @@ chantun.
 3. Mesiras chantunalas
 3.1. PRETENSIUNS ENERGETICAS
 Art. 9
-Quota maximala d'energia betg regenerabla
+Utilisaziun spargnusa ed effizienta da l'energia *
 1
-En edifizis novs u en cas d'engrondiments d'edifizis existents dastga mo ina part da
-tut il basegn da chalur ch'è admissibel vegnir cuvrì cun energias betg regenerablas.
-2
-La regenza fixescha la quota maximala d'energias betg regenerablas.
+Edifizis e stabiliments sco er equipaments (indrizs da la tecnica da chasa) ch'èn
+colliads cun quels ston vegnir planisads, construids e mantegnids uschia, che
+l'energia vegn duvrada en moda spargnusa, raziunala ed effizienta. *
 3
 
 820.200
+2
+
+…*
+
+Art. 9a *
+Cuvrida dal basegn da chalur d'edifizis novs e d'engrondiments
+1
+Edifizis novs ed engrondiments d'edifizis existents ston vegnir construids ed
+equipads uschia, che lur basegn d'energia per il stgaudament, per l'aua chauda, per la
+ventilaziun e per la climatisaziun correspunda al stadi da la tecnica.
+2
+La Regenza fixescha il gener e la dimensiun da las pretensiuns envers il diever
+d'energia. En quest connex resguarda ella en spezial l'intent d'utilisaziun, la
+rentabilitad sco er il clima dal lieu.
+Art. 9b *
+Obligaziun da producir atgna electricitad en edifizis novs
+1
+Ina part da l'electricitad che vegn duvrada en edifizis novs sto vegnir cuvrida cun
+indrizs per producir electricitad che vegnan installads en, sin u vi da l'edifizi.
+2
+La Regenza fixescha il gener e la dimensiun da la producziun d'atgna electricitad
+resguardond la surfatscha che retira energia sco basa da calculaziun.
+3
+Sch'igl exista in regruppament per l'agen consum tenor l'artitgel 17 da la Lescha
+federala d'energia7), po l'obligaziun da producir atgna electricitad en edifizis novs
+vegnir ademplida en il rom da quest regruppament. La Regenza regla ils detagls.
+4
+Deliberads da l'obligaziun da producir atgna electricitad èn edifizis novs en lieus
+cun ina radiaziun globala da main che 1250 kWh/m2 ed onn sco er edifizis novs che
+cuntanschan il standard da MINERGIE. La Regenza po fixar ulteriuras excepziuns.
+Art. 9c *
+Automatisaziun en edifizis novs
+1
+Edifizis novs che na vegnan betg duvrads per intents d'abitar e che han ina
+surfatscha che retira energia da passa 5000 meters quadrat ston vegnir equipads cun
+indrizs d'automatisaziun.
+2
+La Regenza fixescha ils detagls e las excepziuns.
 Art. 10
 Stgaudaments electrics da resistenza fixs
 1
@@ -194,6 +231,43 @@ d'installar in nov implant electric direct per stgaudar l'aua da diever en edifi
 d'abitar.
 2
 La regenza fixescha las excepziuns.
+
+7)
+
+4
+
+CS 730.0
+
+820.200
+Art. 10a *
+Remplazzament dal stgaudament en edifizis existents
+1
+Cun remplazzar il stgaudament en edifizis existents che vegnan duvrads per intents
+d'abitar stoi vegnir resguardà che almain 10 pertschient dal basegn d'energia decisiv
+vegnian spargnads u cuvrids cun energias regenerablas.
+2
+Resguardond la legislaziun federala po la Regenza augmentar la part dal basegn
+d'energia decisiv, che sto vegnir spargnada u cuvrida cun energias regenerablas en
+edifizis existents che vegnan duvrads per intents d'abitar, sin maximalmain 20
+pertschient.
+3
+Il remplazzament d'in stgaudament sto vegnir annunzià.
+4
+La Regenza fixescha la moda da calculaziun e la soluziun da standard. Cun la
+realisaziun professiunala d'ina soluziun da standard è ademplida la pretensiun tenor
+ils alineas 1 e 2.
+5
+Il consum da combustibels liquids u da gas regenerabels ed il consum da
+combustibels sintetics che vegnan producids cun energia regenerabla adempleschan
+las pretensiuns tenor l'alinea 1, sche lur part importa almain 20 pertschient. La
+Regenza regla ils detagls.
+6
+Deliberads da las pretensiuns tenor l'alinea 1 èn edifizis ch'èn vegnids construids
+sin basa d'ina permissiun da construcziun concedida a partir da l'onn 1992, ch'èn
+vegnids certifitgads tenor MINERGIE u che cuntanschan la classa d'effizienza
+generala D dal Certificat energetic chantunal dals edifizis (CECE).
+7
+La Regenza fixescha las excepziuns.
 Art. 11
 Stgaudaments al liber
 1
@@ -220,21 +294,18 @@ exclusivamain cun energias regenerablas u cun chalur persa che na vegn betg
 duvrada per auters intents.
 2
 La regenza fixescha las excepziuns.
-Art. 13
-
-Quint individual dals custs dal stgaudament e da l'aua chauda
-(QICS)
-1
-Edifizis novs e gruppas d'edifizis che han in provediment da chalur central per
-diesch u per dapli unitads utilisantas ston vegnir equipads cun apparats per registrar
-il consum individual da chalur e d'aua chauda. Il medem vala, sche edifizis existents
-vegnan renovads essenzialmain.
-2
-La regenza fixescha las excepziuns.
-
-4
+5
 
 820.200
+Art. 13
+Quint individual dals custs per producir chalur *
+1
+Edifizis novs e gruppas d'edifizis che han in provediment da chalur central per
+tschintg u dapli unitads utilisantas ston vegnir equipads cun apparats per registrar il
+consum individual da chalur. Il medem vala, sche edifizis existents e gruppas
+d'edifizis existentas vegnan renovads essenzialmain. *
+2
+La regenza fixescha las excepziuns.
 Art. 14
 Consumentas grondas e consuments gronds
 1
@@ -277,21 +348,17 @@ Ils edifizis dal chantun ston sa distinguer tras in'utilisaziun exemplarica ed
 effizienta da l'energia.
 2
 La regenza fixescha las pretensiuns energeticas.
+
+6
+
+820.200
 Art. 17
 Relasch ed adattaziun da las pretensiuns energeticas
 1
 Fixond las pretensiuns energeticas ston vegnir resguardadas en spezial las
-prescripziuns da model ch'èn vegnidas armonisadas tranter ils chantuns 1) sco er il
+prescripziuns da model ch'èn vegnidas armonisadas tranter ils chantuns 8) sco er il
 stadi da la tecnica.
 
-1)
-
-prescripziuns da model dals chantuns davart l'energia (MoPEC), stadi actual: 4 d'avrigl
-2008
-
-5
-
-820.200
 3.2. PROMOZIUN
 Art. 18
 Edifizis novs che han in caracter exemplaric
@@ -329,11 +396,27 @@ Indrizs da pilot e da demonstraziun
 1
 Il chantun po conceder contribuziuns per indrizs che han l'intent da perscrutar, da
 duvrar e d'examinar energias regenerablas u sistems che spargnan energia.
+
+8)
+
+prescripziuns da model dals chantuns davart l'energia (MoPEC), stadi actual: 4 d'avrigl
+2008
+
+7
+
+820.200
+Art. 23a *
+Implants da fotovoltaica per producir electricitad l'enviern
+1
+Il chantun po conceder contribuziuns per l'installaziun d'implants da fotovoltaica vi
+d'edifizis e vi da stabiliments d'infrastructura, sche quels èn, pervia da lur
+concepziun e pervia da lur posiziun, spezialmain effizients per la producziun
+d'electricitad durant l'enviern.
 Art. 24
 Fixaziun
 1
-Las contribuziuns tenor ils artitgels 18 fin 23 vegnan calculadas sin basa dal project
-tenor ils suandants criteris:
+Las contribuziuns tenor ils artitgels 18 fin 23a vegnan calculadas sin basa dal
+project tenor ils suandants criteris: *
 a)
 il total da l'effizienza energetica;
 b)
@@ -345,9 +428,6 @@ la dimensiun da l'utilisaziun da purtaders d'energia indigens e da purtaders
 d'energia regenerabla;
 e)
 il grad da l'atgna cuvrida;
-6
-
-820.200
 f)
 il tip da l'edifizi e sia grondezza;
 g)
@@ -384,7 +464,12 @@ per survegnir las contribuziuns correspundentas.
 2
 Il dretg da survegnir contribuziuns or da programs da promoziun tenor l'alinea 1
 n'ha betg in effect liant per la promoziun chantunala.
+
+8
+
+820.200
 3
+
 Las contribuziuns da promoziun tenor questa lescha pon vegnir cumuladas. En
 total sco er ensemen cun autras contribuziuns dal maun public u cun contribuziuns
 da programs da promoziun naziunals na dastgan ellas betg surpassar 50 pertschient
@@ -400,10 +485,6 @@ anticipada na dat nagin dretg da survegnir contribuziuns.
 2
 La validitad da las contribuziuns da promoziun importa 2 onns a partir da la data da
 la garanzia; la validitad po vegnir prolungada per maximalmain 1 onn.
-
-7
-
-820.200
 Art. 29
 Divergenzas dal project
 1
@@ -436,6 +517,9 @@ dal provediment d'energia e cun persunas privatas promova il chantun l'infurmazi
 e la cussegliaziun da la publicitad sco er la scolaziun e la furmaziun supplementara
 da spezialistas e da spezialists.
 
+9
+
+820.200
 4. Execuziun
 Art. 33
 Cumpetenzas
@@ -451,18 +535,15 @@ a)
 controllar, sche las pretensiuns energeticas vegnan observadas;
 b)
 far las controllas da la construcziun e las collaudaziuns;
-
-8
-
-820.200
-c)
-d)
-
-retschertgar las datas energeticas ch'èn relevantas per eruir il basegn d'energia
-spetgà e sia midada;
-realisar las proceduras tenor il titel 5 da questa lescha en chaussas
-communalas.
-
+c) * retschertgar las datas energeticas ch'èn relevantas per eruir il basegn d'energia
+spetgà e sia midada.
+d) * …
+2
+En il rom d'ina obligaziun d'annunzia exequeschan las vischnancas las disposiziuns
+davart la chalur regenerabla en cas dal remplazzament d'in stgaudament. *
+3
+Las vischnancas èn cumpetentas per realisar proceduras tenor il 5. titel da questa
+lescha en fatschentas communalas. *
 Art. 35
 Delegaziun d'incumbensas d'execuziun a persunas privatas
 1
@@ -483,11 +564,19 @@ multa fin 10 000 francs.
 En cas levs poi vegnir desistì d'in chasti.
 3
 Relaziuns da substituziun sa giuditgeschan tenor l'artitgel 29 dal cudesch penal
-svizzer1). Per multas e per custs stat buna solidaricamain la persuna giuridica, la
+svizzer9). Per multas e per custs stat buna solidaricamain la persuna giuridica, la
 societad u la collectivitad da persunas.
 4
 La procedura sa drizza tenor las disposiziuns davart la procedura penala davant
 autoritads administrativas.
+
+9)
+
+10
+
+CS 311.0
+
+820.200
 Art. 37
 Execuziun
 1
@@ -506,79 +595,218 @@ Disposiziuns transitoricas
 1
 Proceduras ch'èn pendentas il mument che questa lescha entra en vigur vegnan
 manadas a fin tenor il dretg vertent.
-1)
-
-CS 311.0
-
-9
-
-820.200
 2
-
 Proceduras che n'èn anc betg vegnidas terminadas cun vigur legala 4 onns suenter
 che questa lescha è entrada en vigur ston vegnir giuditgadas tenor il dretg nov.
 3
 Cas da dispita davart las cundiziuns da colliaziun da las producentas e dals
-producents independents tenor l'artitgel 7 da la lescha federala d'energia 1) en la
-versiun dals 26 da zercladur 1998 2) vegnan decidids dal departament, cun resalva dal
-recurs tar la dretgira administrativa.
+producents independents tenor l'artitgel 7 da la lescha federala d'energia 10) en la
+versiun dals 26 da zercladur 199811) vegnan decidids dal departament, cun resalva
+dal recurs tar la dretgira administrativa.
 Art. 40
 Referendum, entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 3).
+Questa lescha è suttamessa al referendum facultativ12).
 2
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 4).
+La regenza fixescha il termin da l'entrada en vigur da questa lescha13).
 
-1)
-2)
-3)
-
-4)
-
-10
+10)
 
 CS 730.0
 CULF 1999, 197
+12)
 Il termin da referendum è scadì ils 28 da fanadur 2010. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
+13)
 messa en vigur cun CR dals 12 d'october 2010 per il 1. da schaner 2011
+11)
+
+11
 
 820.200
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 20-04-2010
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+
+12
 
 Entrada en vigur
 01-01-2011
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
 
 Element
 relasch
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9a
+Art. 9b
+Art. 9c
+Art. 10a
+Art. 13
+Art. 13 al. 1
+Art. 23a
+Art. 24 al. 1
+Art. 34 al. 1, c)
+Art. 34 al. 1, d)
+Art. 34 al. 2
+Art. 34 al. 3
 
 Modificaziun
 emprima versiun
+midada dal titel
+midada
+aboliziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada dal titel
+midada
+integraziun
+midada
+midada
+aboliziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
-
-11
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
 
 820.200
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-
-12
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9a
+Art. 9b
+Art. 9c
+Art. 10a
+Art. 13
+Art. 13 al. 1
+Art. 23a
+Art. 24 al. 1
+Art. 34 al. 1, c)
+Art. 34 al. 1, d)
+Art. 34 al. 2
+Art. 34 al. 3
 
 Conclus
 20-04-2010
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
+12-02-2020
 
 Entrada en vigur
 01-01-2011
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
 
 Modificaziun
 emprima versiun
+midada dal titel
+midada
+aboliziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada dal titel
+midada
+integraziun
+midada
+midada
+aboliziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+
+13
