@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/192197/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/211040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 jusqu'au 31.12.2020 (Actuelle)
-Document généré le : 04.12.2020
+Entrée en vigueur dès le 01.01.2021 jusqu'au 31.12.2021 (Actuelle)
+Document généré le : 30.11.2021
 
 RÈGLEMENT
 d'application de la loi du 5 juillet 2005 sur l'emploi
@@ -39,7 +39,8 @@ DEC; SDE (Art. 5 LEmp)
 
 1 Le Département et le Service en charge de l'emploi sont respectivement le Département de l'économie
 
-(ci-après : DEC) et le Service de l'emploi (ci-après : SDE).
+(ci-après : DEC)[B] et le Service de l'emploi (ci-après : SDE)[B].
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Chapitre II
 Art. 2
@@ -64,11 +65,11 @@ Secrétariat (Art. 6 LEmp)
 
 1 Le secrétariat de la Commission est assuré par le SDE. Il effectue notamment les tâches suivantes :
 
+1
+
 -
 
 organiser les séances;
-
-1
 
 -
 
@@ -400,18 +401,12 @@ complémentaires utiles à l'examen de la demande.
 2 Le SDE procède systématiquement à une consultation formelle et en temps opportun des autres
 
 services de l'Etat particulièrement concernés par la demande, notamment le service en charge du suivi
-financier des participations.
+financier des participations[B].
 3 Le résultat de l'examen par le SDE et de la consultation des autres services et départements est
 
 soumis au Conseil d'Etat.
 
-Art. 6e
-
-Suivi de la décision 11
-
-1 Le département en charge de l'économie contrôle l'affectation des aides ou prêts octroyés. Il peut
-
-déléguer cette compétence à l'un de ses services ou à un organisme externe à l'Etat.
+[B] Voir l'organigramme de l'Etat de Vaud
 
 11
 
@@ -419,9 +414,19 @@ Modifié par le règlement du 21.11.2018 entré en vigueur le 01.01.2019
 
 5
 
+Art. 6e
+
+Suivi de la décision 11
+
+1 Le département en charge de l'économie[B] contrôle l'affectation des aides ou prêts octroyés. Il peut
+
+déléguer cette compétence à l'un de ses services ou à un organisme externe à l'Etat.
+
 2 Les entreprises bénéficiaires doivent lui fournir toutes les informations et documents nécessaires à
 
 cet effet.
+
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Section II
 Art. 7
@@ -432,7 +437,7 @@ Tâches et compétences (Art. 17 LEmp)
 1 Une commission tripartite ORP est instituée. Elle exerce les tâches et les compétences prévues par
 
 l'article 85d de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité
-(ci-après : LACI) [B] .
+(ci-après : LACI)[C] .
 2 Elle peut s'exprimer à titre consultatif sur des cas particuliers qui lui sont signalés par ses
 
 représentants.
@@ -441,9 +446,9 @@ représentants.
 
 secret de fonction.
 
-[B] Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
+[C] Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
 
-d'insolvabilité (RS 837.0)
+d’insolvabilité (RS 837.0)
 
 Art. 8
 
@@ -471,6 +476,13 @@ Organisation (Art. 17 LEmp)
 à la demande de quatre de ses membres ou de son président.
 
 2 Le chef de chaque ORP, ou son remplaçant, assiste aux séances de la commission.
+
+11
+
+Modifié par le règlement du 21.11.2018 entré en vigueur le 01.01.2019
+
+6
+
 3 Les procès-verbaux des séances sont établis par un représentant du SDE. Les convocations, avec
 
 l'ordre du jour et le procès-verbal, sont adressées par le président de la commission au moins dix jours
@@ -488,13 +500,11 @@ que chaque délégation est représentée.
 
 autorités cantonales et communales). Chaque délégation dispose d'une voix.
 
-6
-
-3 Les décisions prises en application de l'article 16, alinéa 2, lettre i) LACI [B] sont prises à l'unanimité
+3 Les décisions prises en application de l'article 16, alinéa 2, lettre i) LACI [D] sont prises à l'unanimité
 
 des délégations.
 
-[B] Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
+[D] Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
 
 d'insolvabilité (RS 837.0)
 
@@ -535,7 +545,15 @@ Art. 10c
 
 Délai-cadre d'indemnisation (Art. 19d LEmp) 6
 
-1 Le délai-cadre d'indemnisation prévu par l'article 19d LEmp est défini par la LACI.
+1 Le délai-cadre d'indemnisation prévu par l'article 19d LEmp[A] est défini par la LACI.
+
+[A] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
+
+6
+
+Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
+
+7
 
 Section II
 Art. 10d
@@ -545,7 +563,11 @@ Obligations de contrôle (Art. 19e, al. 1, let. b LEmp) 6
 
 1 Satisfait aux obligations de contrôle l'assuré qui ne se trouve pas en incapacité de travail et qui
 
-respecte les devoirs et les prescriptions de contrôle prévus par l'article 17 LACI.
+respecte les devoirs et les prescriptions de contrôle prévus par l'article 17 LACI[C].
+
+[C] Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+
+d’insolvabilité (RS 837.0)
 
 Art. 10e
 
@@ -554,12 +576,6 @@ Exceptions au séjour dans le lieu de domicile (Art. 19 e, al. 1, let. c LEmp) 6
 1 Les assurés qui séjournent, sur prescription médicale, dans un établissement hospitalier ou de cure,
 
 situé hors de leur lieu de domicile, peuvent prétendre aux prestations de l'APGM.
-
-6
-
-Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
-
-7
 
 Art. 10f
 
@@ -590,7 +606,8 @@ suspension du droit aux indemnités de chômage (Art. 19i, al. 3 LEmp) 6
 1 Si, au terme de l'incapacité de travail, l'assuré doit encore subir une période de délai d'attente ou le
 
 solde d'une période de suspension du droit aux indemnités de chômage, il a droit, à l'issue de celles-ci,
-au versement des prestations qui avait été suspendu en application de l'article 19i, alinéa 3 LEmp.
+au versement des prestations qui avait été suspendu en application de l'article 19i, alinéa 3 LEmp[A].
+[A] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
 
 Section III
 Art. 10i
@@ -603,13 +620,19 @@ Rétrocession des cotisations prélevées par les caisses de chômage (Art. 19m,
 
 fin de chaque trimestre de l'année civile.
 
+6
+
+Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
+
+8
+
 Art. 10j
 
-Taux de cotisation (Art. 19m, al. 2 LEmp) 6, 7, 8, 10
+Taux de cotisation (Art. 19m, al. 2 LEmp) 6, 7, 8, 10, 12
 
 1 Le taux de cotisation prélevé sur les indemnités de chômage, ainsi que sur les prestations versées au
 
-titre de l'APGM, est fixé à 2.5%.
+titre de l'APGM, est fixé à 2%.
 
 Art. 10k
 
@@ -631,18 +654,6 @@ matière d'APGM ;
 c.
 
 l'indemnisation du médecin-conseil.
-
-6
-7
-8
-10
-
-Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
-Modifié par le règlement du 19.06.2013 entré en vigueur le 01.08.2013
-Modifié par le règlement du 28.10.2015 entré en vigueur le 01.01.2016
-Modifié par le règlement du 08.03.2017 entré en vigueur le 01.04.2017
-
-8
 
 2 Les frais pris en charge selon l'alinéa 1, lettre a sont déterminés sur la base des coûts effectifs
 
@@ -678,6 +689,17 @@ Remise (Art. 19r, al. 2 LEmp) 6
 
 restitution est exécutoire.
 
+Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
+Modifié par le règlement du 19.06.2013 entré en vigueur le 01.08.2013
+8
+Modifié par le règlement du 28.10.2015 entré en vigueur le 01.01.2016
+10 Modifié par le règlement du 08.03.2017 entré en vigueur le 01.04.2017
+12 Modifié par le règlement du 25.11.2020 entré en vigueur le 01.01.2021
+6
+7
+
+9
+
 2 La demande de remise doit être présentée par écrit et déposée au plus tard 30 jours à compter de
 
 l'entrée en force de la décision de restitution. Elle doit être motivée et accompagnée des pièces
@@ -696,23 +718,16 @@ Attribution du SDE (Art. 21 LEmp)
 
 1 Sont considérés comme aptes au placement les demandeurs d'emploi qui remplissent les conditions
 
-visées à l'article 15 LACI [B] .
+visées à l'article 15 LACI[C] .
 
-2 La loi sur l'action sociale vaudoise (LASV) [C] détermine les conditions auxquelles le revenu d'insertion
+2 La loi sur l'action sociale vaudoise (LASV) [E] détermine les conditions auxquelles le revenu d'insertion
 
 (ci-après : RI) peut être octroyé.
 
-[B] Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
+[C] Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
 
-d'insolvabilité (RS 837.0)
-[C] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-6
-4
-
-Modifié par le règlement du 22.02.2012 entré en vigueur le 01.04.2012
-Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
-
-9
+d’insolvabilité (RS 837.0)
+[E] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 
 Art. 12
 
@@ -747,13 +762,19 @@ Devoirs des bénéficiaires RI suivis par l'ORP et sanctions
 
 Emploi convenable (Art. 23a LEmp) 4
 
-1 La notion de travail convenable figurant à l'article 16 LACI [D] est applicable aux bénéficiaires du RI, à
+1 La notion de travail convenable figurant à l'article 16 LACI [C] est applicable aux bénéficiaires du RI, à
 
 l'exception de l'alinéa 2, lettre i.
 
-[D] Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
+[C] Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
 
 d’insolvabilité (RS 837.0)
+
+4
+
+Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
+
+10
 
 Art. 12b
 
@@ -793,12 +814,6 @@ ne touche pas la part affectée aux enfants à charge.
 
 caduque si elle n'a pas pu débuter dans les 24 mois suivant la date de la décision.
 
-4
-
-Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
-
-10
-
 Section II
 Art. 13
 
@@ -812,10 +827,10 @@ professionnelle.
 2 Les personnes ayant cessé d'exercer une activité indépendante qui ne remplissent pas les conditions
 
 d'octroi du RI et qui n'ont le droit ni aux indemnités de l'assurance-chômage, ni aux prestations selon
-l'article 59d LACI [B] , peuvent bénéficier des mesures cantonales d'insertion professionnelle.
-[B] Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
+l'article 59d LACI[C] , peuvent bénéficier des mesures cantonales d'insertion professionnelle.
+[C] Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
 
-d'insolvabilité (RS 837.0)
+d’insolvabilité (RS 837.0)
 
 Art. 14
 
@@ -833,6 +848,14 @@ marché du travail.
 3 Les mesures cantonales d'insertion professionnelle visées à l'article 26, lettres a) et b) de la loi font
 
 l'objet d'une demande déposée à l'ORP au plus tard 10 jours avant le début de la mesure.
+4
+5
+
+Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
+Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
+
+11
+
 [A] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
 
 Art. 15
@@ -860,24 +883,17 @@ Allocations cantonales d'initiation au travail (Art. 28 LEmp) 5
 cet effet, l'employeur soumet un plan de formation à l'ORP. L'employeur s'engage à former le
 bénéficiaire.
 
-5
-
-Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
-
-11
-
 2 L'octroi des allocations est soumis à la conclusion d'un contrat de travail de durée indéterminée ou
 
 de 12 mois au minimum. Le contrat de travail doit prévoir des conditions d'emploi et de salaire
 conformes aux usages professionnels et locaux. Après la fin de la période d'essai et pendant la période
 pour laquelle une allocation cantonale d'initiation au travail est versée, le contrat de travail ne peut être
 résilié que pour de justes motifs conformément à l'article 337 du Code des obligations
-du 20 mars 1911 (ci-après : CO) [E] .
+du 20 mars 1911 (ci-après : CO) [F] .
 3 La demande d'allocation cantonale d'initiation au travail est accompagnée des pièces nécessaires,
 
 notamment le contrat de travail et le plan de formation.
-
-[E] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[F] Code des obligations du 30 mars 1911, RS 220
 
 Art. 17
 
@@ -895,6 +911,14 @@ Prestations cantonales de formation (Art. 30 LEmp)
 1 Le SDE fixe les critères qualitatifs et financiers auxquels doivent répondre les prestations cantonales
 
 de formation.
+
+5
+3
+
+Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
+Modifié par le règlement du 06.02.2008 entré en vigueur le 01.02.2008
+
+12
 
 Art. 19
 
@@ -928,19 +952,6 @@ Art. 22
 Programmes d'insertion (Art. 34 LEmp) 5
 
 1 Seules des institutions reconnues par le SDE peuvent mettre en place des programmes d'insertion.
-
-3
-2
-4
-5
-
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.02.2008
-Modifié par le règlement du 14.02.2007 entré en vigueur le 01.01.2007
-Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
-Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
-
-12
-
 2 Le SDE fixe les conditions relatives à la durée, à la qualité, au nombre et au financement de ces
 
 programmes.
@@ -974,6 +985,16 @@ déployées et avec le projet professionnel du bénéficiaire. Elle a pour objec
 l'insertion professionnelle de ce dernier. La formation pratique est généralement dispensée sur le lieu
 de déroulement de l'activité.
 
+2
+4
+5
+
+Modifié par le règlement du 14.02.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
+Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
+
+13
+
 Art. 25
 
 …5
@@ -985,7 +1006,9 @@ Conditions de participation (Art. 34 LEmp) 5
 1 Le bénéficiaire se conforme aux exigences de l'organisateur.
 2 Il reste disponible au placement pendant la durée du programme d'insertion et soumis aux devoirs
 
-prévus par l'article 23a de la loi.
+prévus par l'article 23a de la loi[A].
+
+[A] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
 
 Section III
 Art. 27
@@ -1011,12 +1034,6 @@ Remise (Art. 37 LEmp)
 
 est exécutoire.
 
-5
-
-Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
-
-13
-
 2 La demande de remise doit être présentée par écrit. Elle doit être motivée, accompagnée des pièces
 
 nécessaires et déposée au plus tard 30 jours à compter de l'entrée en force de la décision de
@@ -1041,6 +1058,11 @@ prestations ainsi que la manière dont ce coût est établi.
 4 Le SDE peut émettre des directives destinées à préciser, compléter et adapter les modalités d'octroi
 
 des subventions.
+5
+
+Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
+
+14
 
 Art. 28b
 
@@ -1049,7 +1071,8 @@ Conditions d'octroi de la subvention (Art. 39a, al. 3 LEmp) 5
 1 L'organisateur, qui est inscrit de manière obligatoire ou volontaire au Registre du commerce, ne peut
 
 prétendre à l'octroi d'une subvention que s'il respecte les dispositions légales sur la comptabilité
-commerciale prévues par le Code des obligations (CO).
+commerciale prévues par le Code des obligations (CO)[F].
+[F] Code des obligations du 30 mars 1911, RS 220
 
 Titre III
 
@@ -1072,20 +1095,13 @@ mandat de prestations conclu entre le canton et la commune.
 compatibles avec ceux du canton et de fixer des émoluments selon les mêmes critères que le canton.
 3 La commune n'est pas compétente pour contrôler l'application de la loi fédérale sur le travail (ci-
 
-après : LTr) [F] , de la loi fédérale sur l'assurance-accidents [G] et de la loi fédérale sur la sécurité
-d'installations et d'appareils techniques [H] dans les structures de l'administration publique cantonale
-se trouvant sur son territoire.
-
-5
-
-Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
-
-14
-
+après : LTr) [G] , de la loi fédérale sur l'assurance-accidents [H] et de la loi fédérale sur la sécurité
+d'installations et d'appareils techniques [I] dans les structures de l'administration publique cantonale se
+trouvant sur son territoire.
 [A] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
-[F] Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
-[G] Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
-[H] Loi fédérale du 19.03.1976 sur la sécurité d'installations et d'appareils techniques (RS 819.1)
+[G] Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
+[H] Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+[I] Loi fédérale du 19.03.1976 sur la sécurité d'installations et d'appareils techniques (RS 819.1)
 
 Art. 30
 
@@ -1093,9 +1109,16 @@ Approbation des plans (Art. 49 LEmp)
 
 1 Toute construction, transformation ou agrandissement d'une entreprise présentant les
 
-caractéristiques d'une entreprise industrielle ou assimilée au sens de la LTr, ainsi que d'une entreprise
-susceptible de se développer et de devenir dans un avenir prévisible une entreprise industrielle ou
-assimilée au sens de la LTr, doit soumettre ses plans au SDE pour approbation.
+caractéristiques d'une entreprise industrielle ou assimilée au sens de la LTr[G], ainsi que d'une
+entreprise susceptible de se développer et de devenir dans un avenir prévisible une entreprise
+industrielle ou assimilée au sens de la LTr, doit soumettre ses plans au SDE pour approbation.
+[G] Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
+
+5
+
+Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
+
+15
 
 Chapitre II
 
@@ -1109,13 +1132,14 @@ Extension des conventions collectives de travail (Art. 62 LEmp)
 
 1 Le SDE désigne l'organe spécial de contrôle au sens de la loi fédérale permettant d'étendre le champ
 
-d'application de la convention collective de travail (ci-après : LECCT) [I] , après audition des parties, mais
-au plus tard dans les 30 jours suivant le dépôt de la demande.
+d'application de la convention collective de travail (ci-après : LECCT) [J] , après audition des parties,
+mais au plus tard dans les 30 jours suivant le dépôt de la demande.
+
 2 Le SDE fixe l'étendue et l'objet du contrôle. Celui-ci intervient en principe dans les 30 jours qui suivent
 
 la désignation de l'organe spécial de contrôle.
 
-[I] Loi fédérale du 28.09.1956 permettant d'étendre le champ d'application de la convention
+[J] Loi fédérale du 28.09.1956 permettant d'étendre le champ d'application de la convention
 
 collective de travail (RS 221.215.311)
 
@@ -1152,14 +1176,10 @@ c.
 elle favorise la mise à disposition d'outils permettant d'obtenir des informations sur les salaires en
 usage dans le canton, tel un calculateur des salaires en lignes ;
 
-Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
-
-15
-
 d.
 
 elle observe le marché du travail et constate les abus au sens des articles 360a, alinéa 1, ainsi
-que 360b, alinéa 3 CO [E] et de l'article 1a LECCT [I] ;
+que 360b, alinéa 3 CO [F] et de l'article 1a LECCT [J] ;
 
 e.
 
@@ -1172,12 +1192,16 @@ elle élabore des propositions aux autorités cantonales, respectivement fédér
 d'un contrat-type de travail ou l'extension d'une convention collective de travail ainsi que quant à la
 modification ou l'abrogation de tels actes ;
 
+Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
+
+16
+
 g.
 
 elle contrôle le respect des salaires minimaux fixés par contrats-types de travail, conformément à
 l'article 7, alinéa 1, lettre b) de la loi fédérale du 8 octobre 1999 sur les conditions minimales de
 travail et de salaires applicables aux travailleurs détachés en Suisse et sur les mesures
-d'accompagnement (loi sur les travailleurs détachés : ci-après : Ldét) [J] ;
+d'accompagnement (loi sur les travailleurs détachés : ci-après : Ldét) [K] ;
 
 h.
 
@@ -1205,11 +1229,11 @@ bureau.
 
 disponibles et utiles à la réalisation de ses tâches.
 
-[E] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[I] Loi fédérale du 28.09.1956 permettant d'étendre le champ d'application de la convention
+[F] Code des obligations du 30 mars 1911, RS 220
+[J] Loi fédérale du 28.09.1956 permettant d'étendre le champ d'application de la convention
 
 collective de travail (RS 221.215.311)
-[J] Loi fédérale du 08.10.1999 sur les conditions minimales de travail et de salaire applicables aux
+[K] Loi fédérale du 08.10.1999 sur les conditions minimales de travail et de salaire applicables aux
 
 travailleurs détachés en Suisse et sur les mesures d'accompagnement (RS 823.20)
 
@@ -1234,8 +1258,6 @@ Durée de fonction (Art. 68 LEmp)
 
 correspondant à une législature.
 
-16
-
 2 Ils peuvent être proposés et désignés successivement pour plusieurs périodes.
 
 Art. 35
@@ -1245,6 +1267,8 @@ Présidence (Art. 68 LEmp)
 1 Le président et les deux vice-présidents représentent les trois délégations respectives (Etat,
 
 employeurs, syndicats), chacune d'entre elles assumant la présidence à tour de rôle.
+
+17
 
 2 Ils sont désignés par la commission pour deux ans, sur proposition de leurs délégations respectives,
 
@@ -1304,8 +1328,6 @@ Secrétariat (Art. 68 LEmp)
 
 1 Le secrétariat de la commission est assuré par le SDE.
 
-17
-
 Art. 41
 
 Assistance et mandat à des tiers (Art. 68 LEmp)
@@ -1318,16 +1340,18 @@ l'administration cantonale ou communale et confier des mandats ou faire appel à
 
 particuliers.
 
+18
+
 Art. 42
 
 Secret de fonction (Art. 68 LEmp)
 
-1 Le secret de fonction des membres de la commission est régi par l'article 360c CO [E] .
+1 Le secret de fonction des membres de la commission est régi par l'article 360c CO [F] .
 2 Les membres du secrétariat, de même que les tiers mandatés par la commission, sont soumis au
 
 secret de fonction dans la même mesure.
 
-[E] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[F] Code des obligations du 30 mars 1911, RS 220
 
 Chapitre II
 Art. 43
@@ -1355,19 +1379,11 @@ Emoluments (Art. 79 LEmp) 4, 9
 1…
 2 Les personnes contrôlées qui n'ont pas respecté leurs obligations en matière d'annonce et
 
-d'autorisation visées à l'article 6 LTN[K] s'acquittent d'un émolument d'un montant de CHF 150.- par
+d'autorisation visées à l'article 6 LTN[L] s'acquittent d'un émolument d'un montant de CHF 150.- par
 heure.
-[K] Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
+[L] Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
 
 noir (RS 822.41)
-
-4
-9
-
-Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
-Modifié par le règlement du 02.11.2016 entré en vigueur le 01.01.2017
-
-18
 
 Titre VI
 Art. 45
@@ -1379,8 +1395,16 @@ Dispositions abrogées
 
 a.
 
+4
+9
+
 le règlement d'application de la loi du 25 septembre 1996 sur l'emploi et l'aide aux chômeurs
 (RLEACh);
+
+Modifié par le règlement du 01.10.2008 entré en vigueur le 01.11.2008
+Modifié par le règlement du 02.11.2016 entré en vigueur le 01.01.2017
+
+19
 
 b.
 
@@ -1409,4 +1433,4 @@ Entrée en vigueur
 
 1er janvier 2006.
 
-19
+20
