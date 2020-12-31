@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.000"
 title: "Steuergesetz"
 lang: "de"
-version: "2017-10-23"
-source: "https://www.lexfind.ch/tolv/184030/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/227125/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/697"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Steuergesetz *
 (StG)
-vom 25. April 1999 (Stand 23. Oktober 2017)
+vom 25. April 1999 (Stand 1. Januar 2021)
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 gestützt auf Art. 9 und Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, *
 beschliesst:
@@ -61,8 +61,9 @@ Personen.
 
 Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-1
 * vgl. Änderungstabelle am Schluss des Erlasses
+
+1
 
 640.000
 Art. 2
@@ -179,12 +180,14 @@ im Kanton Geschäftsbetriebe oder Betriebsstätten unterhalten;
 3
 
 640.000
-b)
+b) *
+c) *
 
 Kanton Appenzell Innerrhoden
 
 an Grundstücken im Kanton Eigentum, dingliche Rechte oder diesen
-wirtschaftlich gleichkommende persönliche Nutzungsrechte haben.
+wirtschaftlich gleichkommende persönliche Nutzungsrechte haben;
+mit im Kanton gelegenen Grundstücken handeln.
 
 Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in
 der Schweiz sind ausserdem aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie:
@@ -198,7 +201,7 @@ d)
 e)
 
 f)
-g)
+g) *
 
 im Kanton eine Erwerbstätigkeit ausüben;
 als Mitglieder der Verwaltung oder Geschäftsführung von juristischen
@@ -215,7 +218,8 @@ Selbstvorsorge mit Sitz oder Betriebsstätte im Kanton erhalten;
 für Arbeit im internationalen Verkehr an Bord eines Schiffes oder
 Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder
 andere Vergütungen von einem Arbeitgeber mit Sitz oder
-Betriebsstätte im Kanton erhalten.
+Betriebsstätte im Kanton erhalten; davon ausgenommen bleibt die
+Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffes.
 
 Als Betriebsstätte gilt eine feste Geschäftseinrichtung, in der die Geschäftstätigkeit eines Unternehmens oder ein freier Beruf ganz oder teilweise ausgeübt wird.
 3
@@ -671,9 +675,31 @@ diese Erben die bisherigen für die Einkommenssteuer massgebenden Werte
 übernehmen.
 3
 
+Art. 22ter * cd. Teilbesteuerung der Einkünfte aus Beteiligungen des Geschäftsvermögens
+Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen sowie Gewinne aus der Veräusserung solcher Beteiligungsrechte sind nach Abzug des zurechenbaren
+Aufwandes im Umfang von 50 Prozent steuerbar, wenn diese Beteiligungsrechte mindestens 10 Prozent des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen.
+1
+
+Die Teilbesteuerung auf Veräusserungsgewinnen wird nur gewährt, wenn
+die veräusserten Beteiligungsrechte mindestens ein Jahr im Eigentum des
+Steuerpflichtigen oder des Personenunternehmens waren.
+2
+
+Art. 22quater *
+
+ce. Erfolg aus Patenten und vergleichbaren Rechten
+
+Für das Einkommen aus Patenten und vergleichbaren Rechten bei selbständiger Erwerbstätigkeit sind die Art. 60bis und Art. 60ter dieses Gesetzes
+sinngemäss anwendbar.
+1
+
+13
+
+640.000
 Art. 23
 1
 
+Kanton Appenzell Innerrhoden
 d. Bewegliches Vermögen
 da. Grundsatz
 
@@ -682,6 +708,11 @@ Steuerbar sind die Erträge aus beweglichem Vermögen, insbesondere:
 a) *
 
 b)
+c) *
+
+d)
+e) *
+f)
 
 Zinsen aus Guthaben, einschliesslich ausbezahlter Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie im Erlebensfall
 oder bei Rückkauf, ausser wenn diese Kapitalversicherungen der
@@ -689,32 +720,81 @@ Vorsorge dienen. Als der Vorsorge dienend gilt die Auszahlung der
 Versicherungsleistung ab dem vollendeten 60. Altersjahr des Versicherten aufgrund eines wenigstens fünfjährigen Vertragsverhältnisses, das vor Ablauf des 66. Altersjahres eingegangen wurde. In diesem Falle ist die Leistung steuerfrei;
 Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen
 mit überwiegender Einmalverzinsung (globalverzinsliche Obligationen, Diskont-Obligationen), die dem Inhaber anfallen;
-
-13
-
-640.000
-c) *
-
-d)
-e) *
-f)
-
-Kanton Appenzell Innerrhoden
-
 Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte
-Vorteile aus Beteiligungen aller Art, soweit sie keine Rückzahlung
-von Grund- oder Stammkapital sowie von Einlagen, Aufgeldern und
-Zuschüssen, die von den Inhabern der Beteiligungsrechte nach dem
-31. Dezember 1996 geleistet worden sind, darstellen. Ein bei der
-Rückgabe von Beteiligungsrechten im Sinne von Art. 4a des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober 1965 (VStG)
-an die Kapitalgesellschaft oder Genossenschaft erzielter Vermögensertrag gilt in dem Jahr als realisiert, in welchem die Verrechnungssteuerforderung entsteht (Art. 12 Abs. 1 und 1bis VStG);
+Vorteile aus Beteiligungen aller Art (einschliesslich Gratisaktien, Gratisnennwerterhöhungen und dergleichen), soweit sie keine Rückzahlung von Grund- oder Stammkapital darstellen. Ein bei der Rückgabe
+von Beteiligungsrechten im Sinne von Art. 4a des Bundesgesetzes
+über die Verrechnungssteuer vom 13. Oktober 1965 (VStG) an die
+Kapitalgesellschaft oder Genossenschaft erzielter Vermögensertrag
+gilt in dem Jahr als realisiert, in welchem die Verrechnungssteuerforderung entsteht (Art. 12 Abs. 1 und 1bis VStG); Abs. 1bis dieses Artikels bleibt vorbehalten;
 Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder sonstiger Nutzung beweglicher Sachen oder nutzbarer Rechte;
 Einkünfte aus Anteilen an kollektiven Kapitalanlagen, soweit die Gesamterträge die Erträge aus direktem Grundbesitz übersteigen;
 Einkünfte aus immateriellen Gütern.
 
+Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen (einschliesslich Gratisaktien, Gratisnennwerterhöhungen und dergleichen) sind im Umfang von 50
+Prozent steuerbar, wenn diese Beteiligungsrechte mindestens 10 Prozent
+des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen. *
+1bis
+
 Der Erlös aus Bezugsrechten gilt nicht als Vermögensertrag, sofern sie
 zum Privatvermögen des Steuerpflichtigen gehören.
 2
+
+14
+
+Kanton Appenzell Innerrhoden
+
+640.000
+
+Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen (Reserven
+aus Kapitaleinlagen), die von den Inhabern der Beteiligungsrechte nach dem
+31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die
+Rückzahlung von Grund- oder Stammkapital. Abs. 4 dieses Artikels bleibt
+vorbehalten. *
+3
+
+Schüttet eine Kapitalgesellschaft oder Genossenschaft, die an einer
+schweizerischen Börse kotiert ist, bei der Rückzahlung von Reserven aus
+Kapitaleinlagen nach Abs. 3 dieses Artikels nicht wenigstens im gleichen
+Umfang übrige Reserven aus, so ist die Rückzahlung im Umfang der halben
+Differenz zwischen der Rückzahlung und der Ausschüttung der übrigen Reserven steuerbar, höchstens aber im Umfang der in der Gesellschaft vorhandenen, handelsrechtlich ausschüttungsfähigen übrigen Reserven. *
+4
+
+Abs. 4 dieses Artikels ist nicht anwendbar auf Reserven aus Kapitaleinlagen: *
+5
+
+a)
+
+b)
+
+c)
+
+die bei fusionsähnlichen Zusammenschlüssen durch Einbringen von
+Beteiligungs- und Mitgliedschaftsrechten an einer ausländischen Kapitalgesellschaft oder Genossenschaft nach Art. 63 Abs. 1 lit. c dieses Gesetzes oder durch eine grenzüberschreitende Übertragung auf
+eine inländische Tochtergesellschaft nach Art. 63 Abs. 1 lit. d dieses
+Gesetzes nach dem 24. Februar 2008 entstanden sind;
+die im Zeitpunkt einer grenzüberschreitenden Fusion oder einer Umstrukturierung nach Art. 63 Abs. 1 lit. b und Abs. 3 dieses Gesetzes
+oder der Verlegung des Sitzes oder der tatsächlichen Verwaltung
+nach dem 24. Februar 2008 bereits in einer ausländischen Kapitalgesellschaft oder Genossenschaft vorhanden waren;
+im Fall der Liquidation der Kapitalgesellschaft oder Genossenschaft.
+
+Die Abs. 4 und 5 dieses Artikels gelten sachgemäss auch für Reserven aus
+Kapitaleinlagen, die für die Ausgabe von Gratisaktien oder für Gratisnennwerterhöhungen verwendet werden. *
+6
+
+Entspricht bei der Rückgabe von Beteiligungsrechten an einer Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert
+ist, die Rückzahlung der Reserven aus Kapitaleinlagen nicht wenigstens der
+Hälfte des erhaltenen Liquidationsüberschusses, so vermindert sich der
+steuerbare Anteil dieses Liquidationsüberschusses um die halbe Differenz
+zwischen diesem Anteil und der Rückzahlung, höchstens aber im Umfang
+der in der Gesellschaft vorhandenen Reserven aus Kapitaleinlagen, die auf
+diese Beteiligungsrechte entfallen. *
+7
+
+15
+
+640.000
+
+Kanton Appenzell Innerrhoden
 
 Art. 23bis * db. Besondere Fälle
 1
@@ -723,7 +803,7 @@ Als Erträge aus beweglichem Vermögen gelten im Weiteren:
 
 a)
 
-14
+b) *
 
 der Erlös aus dem Verkauf einer Beteiligung von wenigstens 20 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder
 Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen
@@ -731,18 +811,12 @@ einer anderen natürlichen oder einer juristischen Person, soweit innert fünf J
 nicht betriebsnotwendige Substanz ausgeschüttet wird, die im Zeitpunkt des Verkaufs bereits vorhanden und handelsrechtlich ausschüttungsfähig war. Dies gilt sinngemäss auch, wenn innert fünf
 Jahren mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen oder Beteiligungen von insgesamt wenigstens 20 Prozent verkauft werden. Ausgeschüttete Substanz wird beim Verkäufer gegebenenfalls im Verfahren nach Art. 153 ff. dieses Gesetzes nachträglich
 besteuert;
-
-Kanton Appenzell Innerrhoden
-b)
-
-640.000
-
-der Erlös aus der Übertragung einer Beteiligung von wenigstens 5
-Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder
-Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen
-einer Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder Einbringer nach der Übertragung zu wenigstens 50 Prozent am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung den Nennwert der übertragenen Beteiligung
-übersteigt. Dies gilt sinngemäss auch, wenn mehrere Beteiligte die
-Übertragung gemeinsam vornehmen.
+der Erlös aus der Übertragung einer Beteiligung am Grund- oder
+Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus
+dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder Einbringer nach der Übertragung zu wenigstens 50 Prozent
+am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung die Summe aus dem Nennwert der übertragenen Beteiligung
+und den Reserven aus Kapitaleinlagen nach Art. 23 Abs. 3 - 7 dieses
+Gesetzes übersteigt. Dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
 
 Mitwirkung nach Abs. 1 lit. a dieses Artikels liegt vor, wenn der Verkäufer
 weiss oder wissen muss, dass der Gesellschaft zur Finanzierung des Kaufpreises Mittel entnommen und nicht wieder zugeführt werden.
@@ -751,14 +825,16 @@ weiss oder wissen muss, dass der Gesellschaft zur Finanzierung des Kaufpreises M
 Art. 24
 1
 
-e. Unbewegliches Vermögen
-
 Steuerbar sind die Erträge aus unbeweglichem Vermögen, insbesondere:
 
 a)
 b)
 c)
 d)
+
+16
+
+e. Unbewegliches Vermögen
 
 alle Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder
 sonstiger Nutzung;
@@ -767,6 +843,10 @@ aufgrund von Eigentum oder eines unentgeltlichen Nutzungsrechts
 für den Eigengebrauch zur Verfügung stehen;
 Einkünfte aus Baurechtsverträgen;
 Einkünfte aus der Ausbeutung von Kies, Sand und anderen Bestandteilen des Bodens.
+
+Kanton Appenzell Innerrhoden
+
+640.000
 
 Als Mietwert gemäss Abs. 1 lit. b dieses Artikels gilt der Betrag, den der
 Steuerpflichtige bei der Vermietung seiner Liegenschaft als Miete erzielen
@@ -785,12 +865,6 @@ f. Einkünfte aus Vorsorge
 Steuerbar sind alle Einkünfte aus der Alters-, Hinterlassenen- und Invalidenversicherung, aus Einrichtungen der beruflichen Vorsorge und aus anerkannten Formen der gebundenen Selbstvorsorge, mit Einschluss der Kapitalabfindungen und Rückzahlungen von Einlagen, Prämien und Beiträgen.
 1
 
-15
-
-640.000
-
-Kanton Appenzell Innerrhoden
-
 Als Einkünfte aus der beruflichen Vorsorge gelten insbesondere Leistungen aus Vorsorgekassen, aus Spar- und Gruppenversicherungen sowie aus
 Freizügigkeitspolicen und -konten.
 2
@@ -802,22 +876,27 @@ Einkünfte aus Leibrenten und Verpfründung sind zu 40 Prozent steuerbar. *
 Art. 26 *
 1
 
+g. Übrige Einkünfte
+
 Steuerbar sind auch:
 
 a)
 b)
 c)
 d)
-e)
+e) *
 f)
 
 alle anderen Einkünfte, die an die Stelle des Einkommens aus Erwerbstätigkeit treten;
 einmalige oder wiederkehrende Zahlungen bei Tod sowie für bleibende körperliche oder gesundheitliche Nachteile;
 Entschädigungen für die Aufgabe oder Nichtausübung einer Tätigkeit;
 Entschädigungen für die Nichtausübung eines Rechtes;
-Einkünfte aus Lotterien und lotterieähnlichen Veranstaltungen, ausgenommen die Gewinne gemäss Art. 27 lit. k und l dieses Gesetzes;
+…
 Unterhaltsbeiträge, die ein Steuerpflichtiger bei Scheidung, gerichtlicher oder tatsächlicher Trennung für sich erhält, sowie Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Sorge stehenden Kinder erhält.
 
+17
+
+640.000
 Art. 27
 1
 
@@ -831,10 +910,19 @@ c) *
 d) *
 
 e)
+f) *
+g) *
+h)
+i)
+k) *
+l) *
+m) *
 
-16
+n) *
 
-g. Übrige Einkünfte
+18
+
+Kanton Appenzell Innerrhoden
 
 der Vermögensanfall infolge Erbschaft, Vermächtnis, Schenkung
 oder güterrechtlicher Auseinandersetzung;
@@ -845,33 +933,35 @@ die Kapitalzahlungen, die bei Stellenwechsel vom Arbeitgeber oder
 von Einrichtungen der beruflichen Vorsorge ausgerichtet werden,
 wenn sie der Empfänger innert Jahresfrist zum Einkauf in eine Einrichtung der beruflichen Vorsorge verwendet;
 die Unterstützungen aus öffentlichen oder privaten Mitteln;
-
-Kanton Appenzell Innerrhoden
-f) *
-g) *
-h)
-i)
-k) *
-l) *
-m) *
-
-640.000
-
 die Leistungen in Erfüllung familienrechtlicher Verpflichtungen, ausgenommen die Unterhaltsbeiträge gemäss Art. 26 lit. f dieses Gesetzes;
 der Sold für Militär- und Zivilschutzdienst sowie das Taschengeld für
 Zivildienst;
 die Zahlung von Genugtuungssummen;
 die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
-die bei Glücksspielen in Spielbanken gemäss Bundesgesetz über
-Glücksspiele und Spielbanken erzielten Gewinne.
-die einzelnen Gewinne bis zu einem Betrag von Fr. 1'000.-- aus einer
-Lotterie oder einer lotterieähnlichen Veranstaltung;
+…
+…
 der Sold der Milizfeuerwehrleute bis zum Betrag von Fr. 5'000.-- für
 Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr, wie Übungen, Pikettdienste, Kurse, Inspektionen
 und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeine
 Schadenwehr, Elementarschadenbewältigung. Ausgenommen sind
 Pauschalzulagen für Kader sowie Funktionszulagen und Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche
 die Feuerwehr freiwillig erbringt.
+die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem eidgenössischen Geldspielgesetz vom 29. September 2017 zugelassen sind, sofern diese Gewinne nicht aus selbständiger Erwerbstätigkeit stammen;
+
+Kanton Appenzell Innerrhoden
+o) *
+
+p) *
+q) *
+
+640.000
+
+die einzelnen Gewinne bis zum Betrag von Fr. 1 Mio. aus der Teilnahme an Grossspielen, die nach dem eidgenössischen Geldspielgesetz vom 29. September 2017 zugelassen sind, und aus der OnlineTeilnahme an Spielbankenspielen, die nach dem eidgenössischen
+Geldspielgesetz vom 29. September 2017 zugelassen sind;
+die Gewinne aus Kleinspielen, die nach dem eidgenössischen Geldspielgesetz vom 29. September 2017 zugelassen sind;
+die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen
+zur Verkaufsförderung, die nach Art. 1 Abs. 2 lit. d und e des eidgenössischen Geldspielgesetzes vom 29. September 2017 diesem
+nicht unterstehen, sofern die Grenze von Fr. 1'000.-- nicht überschritten wird.
 
 Art. 28
 
@@ -896,25 +986,23 @@ Als Berufskosten werden abgezogen: *
 a)
 b)
 c)
+d)
 
 die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte;
 die notwendigen Mehrkosten für Verpflegung ausserhalb der Wohnstätte und bei Schichtarbeit;
 die übrigen für die Ausübung des Berufes erforderlichen Kosten; Art.
 35 Abs. 1 lit. n dieses Gesetzes bleibt vorbehalten;
-17
-
-640.000
-d)
-
-Kanton Appenzell Innerrhoden
-
 …
 
 Für die Berufskosten nach Abs. 1 lit. a–c dieses Artikels legt die Standeskommission Pauschalansätze fest; im Falle von Abs. 1 lit. a und c dieses Artikels steht dem Steuerpflichtigen der Nachweis höherer Kosten offen. *
 2
 
+19
+
+640.000
 Art. 30
 
+Kanton Appenzell Innerrhoden
 c. Selbständige Erwerbstätigkeit
 ca. Allgemeines
 
@@ -949,25 +1037,18 @@ schweizerischen Strafrechts an schweizerische oder fremde Amtsträger. *
 Art. 31
 1
 
+cb. Abschreibungen, Wertberichtigungen und Rückstellungen
+
 Geschäftsmässig begründet sind:
 
 a)
 b)
-
-18
-
-cb. Abschreibungen, Wertberichtigungen und Rückstellungen
+c)
 
 Abschreibungen, soweit sie einem angemessenen Ausgleich der in
 der Steuerperiode eingetretenen endgültigen Wertverminderung entsprechen;
 Wertberichtigungen, soweit sie einem angemessenen Ausgleich der
 in der Steuerperiode eingetretenen vorübergehenden Wertverminderung entsprechen;
-
-Kanton Appenzell Innerrhoden
-c)
-
-640.000
-
 Rückstellungen, soweit sie zum Ausgleich drohender Verluste notwendig sind oder einem Ausgleich von drohenden Verpflichtungen
 dienen, deren Rechtsbestand oder Höhe am Bilanzstichtag noch unbestimmt ist.
 
@@ -978,7 +1059,12 @@ Unter bestimmten Voraussetzungen können auch Sofortabschreibungen
 und zusätzliche Rückstellungen zugelassen werden.
 3
 
+20
+
+Kanton Appenzell Innerrhoden
 4
+
+640.000
 
 …*
 
@@ -998,6 +1084,11 @@ Rückstellung ist innert angemessener Frist zur Abschreibung auf dem Ersatzobjek
 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient; ausgeschlossen sind insbesondere Vermögensteile, die dem Unternehmen nur als Vermögensanlage oder durch ihren Ertrag dienen.
 3
 
+Art. 32bis * ccbis. Abzug von Forschungs- und Entwicklungsaufwand bei
+selbständiger Erwerbstätigkeit
+Für den Abzug von Forschungs- und Entwicklungsaufwand bei selbständiger Erwerbstätigkeit ist Art. 65bis dieses Gesetzes sachgemäss anwendbar.
+1
+
 Art. 33
 
 cd. Verluste
@@ -1012,12 +1103,8 @@ die in früheren Geschäftsjahren entstanden sind und noch nicht mit Einkommen v
 Die Abs. 1 und 2 dieses Artikels gelten auch bei Verlegung des steuerrechtlichen Wohnsitzes oder des Geschäftsortes innerhalb der Schweiz. *
 3
 
-19
-
-640.000
 Art. 34
 
-Kanton Appenzell Innerrhoden
 d. Privatvermögen
 
 Bei beweglichem Privatvermögen können die Kosten der Verwaltung durch
@@ -1025,11 +1112,24 @@ Dritte und die weder rückforderbaren noch anrechenbaren ausländischen
 Quellensteuern abgezogen werden.
 1
 
+21
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
 Bei Liegenschaften des Privatvermögens können die Unterhaltskosten, die
 Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden. Den Unterhaltskosten sind Investitionen gleichgestellt, die dem
 Energiesparen und dem Umweltschutz dienen, soweit sie bei der direkten
-Bundessteuer abziehbar sind.
+Bundessteuer abziehbar sind. Den Unterhaltskosten gleichgestellt sind auch
+die Rückbaukosten im Hinblick auf den Ersatzneubau. *
 2
+
+Investitionen nach Abs. 2 Satz 2 dieses Artikels und Rückbaukosten im
+Hinblick auf einen Ersatzneubau sind in den zwei nachfolgenden Steuerperioden abziehbar, soweit sie in der laufenden Steuerperiode, in welcher die
+Aufwendungen angefallen sind, steuerlich nicht vollständig berücksichtigt
+werden können. *
+2bis
 
 Abzugsfähig sind ferner die Kosten denkmalpflegerischer Arbeiten, welche
 der Steuerpflichtige aufgrund gesetzlicher Vorschriften, im Einvernehmen
@@ -1055,7 +1155,7 @@ c)
 
 d)
 
-20
+22
 
 e. Allgemeine Abzüge
 
@@ -1112,7 +1212,7 @@ Steuerjahr Fr. 100.-- übersteigen und insgesamt 20 Prozent der um
 die Aufwendungen (Art. 29–35 lit. g dieses Gesetzes) verminderten
 Nettoeinkünfte nicht übersteigen. Im gleichen Umfang abziehbar sind
 entsprechende freiwillige Leistungen an Bund, Kantone und Gemeinden sowie deren Anstalten.
-die Kosten der Betreuung von Kindern unter 14 Jahren durch Drittpersonen, höchstens Fr. 6'000.-- je Kind, für das der Steuerpflichtige
+die Kosten der Betreuung von Kindern unter 14 Jahren durch Drittpersonen, höchstens Fr. 18'000.-- je Kind, für das der Steuerpflichtige
 einen Kinderabzug nach Art. 37 Abs. 1 lit. a dieses Gesetzes beanspruchen kann, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit des Steuerpflichtigen stehen;
 die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von
 Fr. 10'000.-- an politische Parteien, die entweder
@@ -1120,21 +1220,19 @@ Fr. 10'000.-- an politische Parteien, die entweder
 im Parteienregister nach Art. 76a des Bundesgesetzes vom
 17. Dezember 1976 über die politischen Rechte eingetragen
 sind oder
-21
+23
 
 640.000
-
-Kanton Appenzell Innerrhoden
-
 2.
 3.
 m) *
 n) *
 
+Kanton Appenzell Innerrhoden
 in einem kantonalen Parlament vertreten sind oder
 in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben.
-5 Prozent der einzelnen Gewinne aus Lotterien oder lotterieähnlichen
-Veranstaltungen als Einsatzkosten, höchstens aber Fr. 5'000.--;
+
+…
 die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, bis zum Gesamtbetrag von
 Fr. 12'000.--, sofern:
 1.
@@ -1145,6 +1243,12 @@ das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis 
 Bei gemeinsam steuerpflichtigen Ehegatten werden vom Erwerbseinkommen, das der zweitverdienende Ehegatte unabhängig vom Beruf, Geschäft
 oder Gewerbe des andern Ehegatten erzielt, Fr. 500.-- abgezogen; ein gleicher Abzug wird bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten gewährt.
 2
+
+Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, die nicht
+nach Art. 27 lit. n bis q dieses Gesetzes steuerfrei sind, werden 5 Prozent,
+jedoch höchstens Fr. 5'000.--, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach
+Art. 27 lit. o dieses Gesetzes werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens Fr. 25'000.--, abgezogen. *
+3
 
 Art. 36 *
 
@@ -1159,7 +1263,7 @@ c)
 d)
 e)
 
-22
+24
 
 die Aufwendungen für den Unterhalt des Steuerpflichtigen und seiner
 Familie sowie der durch die berufliche Stellung der Steuerpflichtigen
@@ -1217,19 +1321,19 @@ Die einfache Steuer vom Einkommen beträgt:
 6.
 7.
 8.
-9.
-10.
+9. *
+10. *
 
-0 Prozent für die ersten Fr. 3'000.-1 Prozent für die weiteren Fr. 3'000.-2 Prozent für die weiteren Fr. 3'000.-3 Prozent für die weiteren Fr. 3'000.-4 Prozent für die weiteren Fr. 3'000.-5 Prozent für die weiteren Fr. 3'000.-6 Prozent für die weiteren Fr. 4'000.-7 Prozent für die weiteren Fr. 4'000.-7.5 Prozent für die weiteren Fr. 4'000.-8 Prozent für die weiteren Fr. 10'000.-23
+0 Prozent für die ersten Fr. 3'000.-1 Prozent für die weiteren Fr. 3'000.-2 Prozent für die weiteren Fr. 3'000.-3 Prozent für die weiteren Fr. 3'000.-4 Prozent für die weiteren Fr. 3'000.-5 Prozent für die weiteren Fr. 3'000.-6 Prozent für die weiteren Fr. 4'000.-7 Prozent für die weiteren Fr. 4'000.-7,5 Prozent für die weitere Fr. 4'000.-8 Prozent für die weitere Fr. 10'000.-25
 
 640.000
-11.
-12.
-13.
+11. *
+12. *
+13. *
 
 Kanton Appenzell Innerrhoden
 
-8.5 Prozent für die weiteren Fr. 34'000.-9 Prozent für die weiteren Fr. 66'000.-8.5 Prozent für die weiteren Fr. 60'000.--
+8.5 Prozent für die weitere Fr. 34'000.-9 Prozent für die weitere Fr. 66'000.-8.5 Prozent für die weitere Fr. 60'000.--
 
 Für steuerbare Einkommen über Fr. 200'000.-- beträgt die einfache Steuer
 für das ganze Einkommen acht Prozent. *
@@ -1240,11 +1344,9 @@ lebende, geschiedene und ledige Steuerpflichtige, die mit Kindern oder unterstü
 Hauptsache bestreiten, wird der Steuersatz des halben steuerbaren Einkommens angewendet. *
 3
 
-Für Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte
-Vorteile aus Kapitalgesellschaften wird die Steuer zu 30 bis 50 Prozent des
-Satzes des steuerbaren Gesamteinkommens berechnet, sofern der Steuerpflichtige eine Beteiligungsquote von mindestens zehn Prozent hält. Der
-Grosse Rat legt den Steuersatz jährlich fest. *
 4
+
+…*
 
 Das steuerbare Gesamteinkommen wird auf die nächsten hundert Franken
 abgerundet.
@@ -1271,17 +1373,16 @@ Einkaufs nachweist, nach Art. 40 Abs. 1 dieses Gesetzes. Für den Restbetrag der
 ebenfalls nach Art. 40 Abs. 1 dieses Gesetzes.
 2
 
-24
-
-Kanton Appenzell Innerrhoden
-
-640.000
-
 Abs. 1 und 2 dieser Bestimmung gelten auch für den überlebenden Ehegatten, die anderen Erben und die Vermächtnisnehmer, wenn sie das übernommene Unternehmen nicht fortführen. Die steuerliche Abrechnung erfolgt
 spätestens fünf Kalenderjahre nach Ablauf des Todesjahrs des Erblassers.
 3
 
+26
+
+Kanton Appenzell Innerrhoden
 Art. 40
+
+640.000
 
 hd. Kapitalleistungen aus Vorsorge *
 
@@ -1316,18 +1417,19 @@ anderes bestimmt ist. Massgebend ist der Wert am Ende der Steuerperiode
 oder Steuerpflicht.
 1
 
-Immaterielle Güter und bewegliches Vermögen, die zum Geschäftsvermögen gehören, werden zum Einkommenssteuerwert bewertet. *
+Immaterielle Güter und bewegliches Vermögen, die zum Geschäftsvermögen gehören, werden zum Einkommenssteuerwert bewertet. Immaterielle
+Güter nach Art. 22quater dieses Gesetzes werden mit 50 Prozent des Einkommenssteuerwertes in die Bemessung einbezogen. *
 2
-
-25
-
-640.000
-
-Kanton Appenzell Innerrhoden
 
 Wertpapiere werden nach dem Kurswert oder, wenn kein solcher besteht,
 nach dem inneren Wert bewertet. Bei der Bewertung bestrittener oder unsicherer Rechte und Forderungen wird die Verlustwahrscheinlichkeit berücksichtigt.
 3
+
+27
+
+640.000
+
+Kanton Appenzell Innerrhoden
 
 Bei echten Mitarbeiterbeteiligungen wird einer Sperrfrist mit einem angemessenen Einschlag vom Verkehrswert Rechnung getragen. Gesperrte oder
 nicht börsenkotierte Mitarbeiteroptionen sowie unechte Mitarbeiterbeteiligungen unterliegen nicht der Vermögenssteuer, sind aber bei Zuteilung im Wertschriftenverzeichnis aufzuführen. *
@@ -1367,7 +1469,7 @@ Die ergänzende Vermögenssteuer wird getrennt vom übrigen Vermögen
 erhoben. Sie wird für die Dauer berechnet, während der die landwirtschaftliche Liegenschaft zum Ertragswert bewertet wurde, längstens für 20 Jahre.
 4
 
-26
+28
 
 Kanton Appenzell Innerrhoden
 Art. 44
@@ -1403,8 +1505,8 @@ Die einfache Steuer vom steuerbaren Vermögen beträgt 1.5 Promille. Das
 steuerbare Gesamtvermögen wird auf die nächsten Tausend Franken abgerundet.
 3
 
-Die nach Art. 38 Abs. 4 dieses Gesetzes berechnete Einkommenssteuer
-auf Beteiligungserträgen wird an die für diese Beteiligungen berechnete Vermögenssteuer angerechnet. *
+Die nach den Art. 22ter Abs. 1 und Art. 23 Abs. 1bis dieses Gesetzes berechnete Einkommenssteuer auf Beteiligungserträgen wird an die für diese
+Beteiligungen berechnete Vermögenssteuer angerechnet. *
 4
 
 II.D. Zeitliche Bemessung
@@ -1428,7 +1530,7 @@ Einkünfte werden für die Satzbestimmung nicht umgerechnet. Art. 40 dieses
 Gesetzes bleibt vorbehalten. *
 3
 
-27
+29
 
 640.000
 4
@@ -1488,7 +1590,7 @@ wird jeder Ehegatte für die ganze laufende Steuerperiode getrennt besteuert.
 Bei Tod eines Ehegatten werden die Ehegatten bis zum Todestag gemeinsam besteuert. Der Tod gilt als Beendigung der Steuerpflicht beider Ehegatten und als Beginn der Steuerpflicht des überlebenden Ehegatten.
 3
 
-28
+30
 
 Kanton Appenzell Innerrhoden
 
@@ -1534,7 +1636,7 @@ den inländischen juristischen Personen gleichgestellt, denen sie rechtlich
 oder tatsächlich am ähnlichsten sind.
 3
 
-29
+31
 
 640.000
 Art. 52
@@ -1560,22 +1662,24 @@ sie:
 
 a)
 b)
-c)
+c) *
+d) *
 
 Teilhaber an Geschäftsbetrieben im Kanton sind;
 im Kanton Betriebsstätten unterhalten;
 an Grundstücken im Kanton Eigentum, dingliche Rechte oder diesen
-wirtschaftlich gleichkommende persönliche Nutzungsrechte haben.
+wirtschaftlich gleichkommende persönliche Nutzungsrechte haben;
+mit im Kanton gelegenen Grundstücken handeln.
 
 Juristische Personen mit Sitz und tatsächlicher Verwaltung ausserhalb der
 Schweiz sind ausserdem steuerpflichtig, wenn sie:
 2
 
 a)
-b)
+b) *
 
 Gläubiger oder Nutzniesser von Forderungen sind, die durch Grundoder Faustpfand auf Grundstücken im Kanton gesichert sind;
-im Kanton gelegene Grundstücke vermitteln oder damit handeln.
+im Kanton gelegene Grundstücke vermitteln.
 
 Als Betriebsstätte gilt eine feste Geschäftseinrichtung, in der die Geschäftstätigkeit eines Unternehmens ganz oder teilweise ausgeübt wird.
 Betriebsstätten sind insbesondere Zweigniederlassungen, Fabrikationsstätten, Werkstätten, Verkaufsstellen, ständige Vertretungen mit Abschlussvollmacht, Bergwerke und andere Stätten der Ausbeutung von Bodenschätzen
@@ -1586,24 +1690,20 @@ Art. 54
 
 Umfang der Steuerpflicht
 
-Bei persönlicher Zugehörigkeit ist die Steuerpflicht unbeschränkt; sie erstreckt sich aber nicht auf Geschäftsbetriebe, Betriebsstätten und Grundstücke ausserhalb des Kantons. Eine Betriebsstätte ausserhalb der Schweiz
-liegt auch vor, wenn mindestens 80 Prozent der Erträge aus ausländischer
-Quelle stammen und gleichzeitig mindestens 80 Prozent des eigenen oder
-durch Dritte geleisteten Beitrages zur Leistungserstellung im Ausland erbracht wird.
+Bei persönlicher Zugehörigkeit ist die Steuerpflicht unbeschränkt; sie erstreckt sich aber nicht auf Geschäftsbetriebe, Betriebsstätten und Grundstücke ausserhalb des Kantons. *
 1
-
-30
-
-Kanton Appenzell Innerrhoden
-
-640.000
 
 Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf die
 Teile des Gewinns und des Kapitals, für die gemäss Art. 51 dieses Gesetzes
 eine Steuerpflicht im Kanton besteht. *
 2
 
+32
+
+Kanton Appenzell Innerrhoden
 Art. 55
+
+640.000
 
 Steuerausscheidung
 
@@ -1640,12 +1740,8 @@ Kantons sind nach den Grundsätzen gemäss Abs. 1 dieses Artikels vorzunehmen. D
 Ausscheidungsquoten festlegen, bis zu denen keine interkommunale Steuerausscheidung vorzunehmen ist. *
 6
 
-31
-
-640.000
 Art. 56 *
 
-Kanton Appenzell Innerrhoden
 Beginn und Ende der Steuerpflicht
 
 Die Steuerpflicht beginnt mit der Gründung der juristischen Person, mit der
@@ -1653,6 +1749,12 @@ Verlegung ihres Sitzes oder ihrer tatsächlichen Verwaltung in den Kanton
 oder mit dem Erwerb von im Kanton steuerbaren Werten. Bei Verlegung des
 Sitzes aus einem andern Kanton besteht die Steuerpflicht während der ganzen Steuerperiode.
 1
+
+33
+
+640.000
+
+Kanton Appenzell Innerrhoden
 
 Die Steuerpflicht endet mit dem Abschluss der Liquidation, mit der Verlegung des Sitzes oder der tatsächlichen Verwaltung ausserhalb des Kantons
 oder mit der Aufgabe der im Kanton steuerbaren Werte. Verlegt eine juristische Person ihren Sitz oder die tatsächliche Verwaltung in einen anderen
@@ -1692,17 +1794,17 @@ Personen, die
 2
 
 a)
-32
-
-Geschäftsbetriebe oder Betriebsstätten im Kanton auflösen;
-
-Kanton Appenzell Innerrhoden
 b)
 
-640.000
+34
 
+Geschäftsbetriebe oder Betriebsstätten im Kanton auflösen;
 Grundstücke im Kanton oder durch solche Grundstücke gesicherte
 Forderungen veräussern oder verwerten.
+
+Kanton Appenzell Innerrhoden
+
+640.000
 
 Käufer und Verkäufer einer im Kanton gelegenen Liegenschaft haften für
 die aus der Vermittlungstätigkeit geschuldete Steuer solidarisch bis zu drei
@@ -1730,6 +1832,7 @@ e)
 f)
 
 g)
+h) *
 
 der Bund und seine Anstalten nach Massgabe des Bundesrechts;
 der Kanton und seine Anstalten;
@@ -1748,12 +1851,14 @@ gelten als gemeinnützig, wenn das Interesse an der Unternehmenserhaltung dem ge
 geschäftsleitenden Tätigkeiten ausgeübt werden;
 die juristischen Personen, die kantonal oder gesamtschweizerisch
 Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind;
-
-33
+die ausländischen Staaten für ihre inländischen, ausschliesslich dem
+unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht
+befreiten institutionellen Begünstigten nach Art. 2 Abs. 1 des Gaststaatgesetzes vom 22. Juni 2007 für die Liegenschaften, die
+Eigentum der institutionellen Begünstigten sind und von deren
+Dienststellen benützt werden;
+35
 
 640.000
-h) *
-
 i) *
 
 j) *
@@ -1762,11 +1867,6 @@ j) *
 
 Kanton Appenzell Innerrhoden
 
-die ausländischen Staaten für ihre inländischen, ausschliesslich dem
-unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht
-befreiten institutionellen Begünstigten nach Art. 2 Abs. 1 des Gaststaatgesetzes vom 22. Juni 2007 für die Liegenschaften, die
-Eigentum der institutionellen Begünstigten sind und von deren
-Dienststellen benützt werden;
 die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren
 Anleger ausschliesslich steuerbefreite Einrichtungen der beruflichen
 Vorsorge nach lit. d oder steuerbefreite inländische Sozialversicherungs- und Ausgleichskassen nach lit. e dieses Absatzes sind.
@@ -1795,7 +1895,7 @@ Der steuerbare Reingewinn setzt sich zusammen aus:
 a)
 b)
 
-34
+36
 
 1. Steuerobjekt
 
@@ -1806,28 +1906,23 @@ Kosten für die Anschaffung, Herstellung oder Wertvermehrung
 von Gegenständen des Anlagevermögens,
 2.
 geschäftsmässig nicht begründete Abschreibungen, Wertberichtigungen und Rückstellungen,
-
-Kanton Appenzell Innerrhoden
-
-640.000
-
 3.
-4.
-
-c)
-
-d)
-
 Einlagen in die Reserven,
+4.
 Einzahlungen auf das Eigenkapital aus Mitteln der juristischen
 Person,
 5.
 offene und verdeckte Gewinnausschüttungen sowie Gewinnvorwegnahmen,
 6.
 geschäftsmässig nicht begründete Zuwendungen an Dritte;
-den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Aufwertungs- und Liquidationsgewinne. Der Liquidation ist die Beendigung der Steuerpflicht zufolge Verlegung des
-Sitzes oder der tatsächlichen Verwaltung, eines Geschäftsbetriebes
-oder einer Betriebsstätte ins Ausland gleichgestellt;
+
+Kanton Appenzell Innerrhoden
+c) *
+d)
+
+640.000
+
+den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Aufwertungs- und Liquidationsgewinne.
 den Zinsen auf verdecktem Eigenkapital.
 
 Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erstellen, bestimmt sich sinngemäss nach Abs. 1 dieses Artikels. *
@@ -1836,10 +1931,72 @@ Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erste
 Bei kollektiven Kapitalanlagen mit direktem Grundbesitz gelten die Nettoerträge aus direktem Grundbesitz als steuerbare Gewinne. *
 3
 
-Art. 61 *
+Art. 60bis * abis. Patente und vergleichbare Rechte: Begriffe
 1
 
-b. Geschäftsmässig begründeter Aufwand
+Als Patente gelten:
+
+a)
+b)
+c)
+2
+
+Patente nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973 in seiner revidierten Fassung vom 29. November 2000 mit
+Benennung Schweiz;
+Patente nach dem eidgenössischen Patentgesetz vom 25. Juni 1954;
+ausländische Patente, die den Patenten nach den lit. a oder b dieses
+Absatzes entsprechen.
+
+Als vergleichbare Rechte gelten:
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+ergänzende Schutzzertifikate nach dem eidgenössischen Patentgesetz vom 25. Juni 1954 und deren Verlängerung;
+Topographien, die nach dem eidgenössischen Topographiengesetz
+vom 9. Oktober 1992 geschützt sind;
+Pflanzensorten, die nach dem eidgenössischen Sortenschutzgesetz
+vom 20. März 1975 geschützt sind;
+Unterlagen, die nach dem eidgenössischen Heilmittelgesetz vom 15.
+Dezember 2000 geschützt sind;
+Berichte, für die gestützt auf Ausführungsbestimmungen zum eidgenössischen Landwirtschaftsgesetz vom 29. April 1998 ein Berichtschutz besteht;
+ausländische Rechte, die den Rechten nach den lit. a–e dieses Absatzes entsprechen.
+
+37
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
+Art. 60ter * ater. Patente und vergleichbare Rechte: Besteuerung
+Der Reingewinn aus Patenten und vergleichbaren Rechten wird auf Antrag
+des Steuerpflichtigen im Verhältnis des qualifizierenden Forschungs- und
+Entwicklungsaufwands zum gesamten Forschungs- und Entwicklungsaufwand pro Patent oder vergleichbares Recht (Nexusquotient) mit einer Ermässigung von 50 Prozent in die Berechnung des steuerbaren Reingewinns
+einbezogen.
+1
+
+Der Reingewinn aus Patenten und vergleichbaren Rechten, die in Produkten enthalten sind, ermittelt sich, indem der Reingewinn aus diesen Produkten jeweils um 6 Prozent der diesen Produkten zugewiesenen Kosten sowie
+um das Markenentgelt vermindert wird.
+2
+
+Wird der Reingewinn aus Patenten und vergleichbaren Rechten erstmals
+ermässigt besteuert, so werden der in vergangenen Steuerperioden bereits
+berücksichtigte Forschungs- und Entwicklungsaufwand sowie ein allfälliger
+Abzug nach Art. 65bis dieses Gesetzes zum steuerbaren Reingewinn hinzugerechnet. Im Umfang des hinzugerechneten Betrags ist eine versteuerte
+stille Reserve zu bilden.
+3
+
+Die Ausführungsbestimmungen nach Art. 24b Abs. 4 des Bundesgesetzes
+vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der
+Kantone und Gemeinden sind anwendbar.
+4
+
+Art. 61 *
+1
 
 Zum geschäftsmässig begründeten Aufwand gehören auch:
 
@@ -1849,9 +2006,9 @@ c) *
 
 d)
 
-e) *
+38
 
-f) *
+b. Geschäftsmässig begründeter Aufwand
 
 die Steuern, nicht aber Strafsteuern und Steuerbussen;
 die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen
@@ -1864,15 +2021,18 @@ sind, sowie an Bund, Kantone, Gemeinden und deren Anstalten;
 die Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf
 dem Entgelt für Lieferungen und Leistungen sowie zur Verteilung an
 die Versicherten bestimmten Überschüsse von Versicherungsgesellschaften;
+
+Kanton Appenzell Innerrhoden
+e) *
+
+f) *
+
+640.000
+
 die Rücklagen für Forschungs- und Entwicklungsaufträge an Dritte,
 soweit die geschäftliche Notwendigkeit nachgewiesen ist, bis zehn
 Prozent des ausgewiesenen Reingewinns, insgesamt jedoch höchstens bis eine Million Franken;
 die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
-35
-
-640.000
-
-Kanton Appenzell Innerrhoden
 
 Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von
 Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
@@ -1916,22 +2076,20 @@ Gewinnsteuer massgeblichen Werte übernommen werden:
 a)
 b)
 
-c)
-
-36
-
 bei der Umwandlung in eine Personenunternehmung oder in eine
 andere juristische Person;
 bei der Auf- oder Abspaltung einer juristischen Person, sofern ein
 oder mehrere Betriebe oder Teilbetriebe übertragen werden und soweit die nach der Spaltung bestehenden juristischen Personen einen
 Betrieb oder Teilbetrieb weiterführen;
-beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von Umstrukturierungen oder von fusionsähnlichen Zusammenschlüssen;
-
-Kanton Appenzell Innerrhoden
-d)
+39
 
 640.000
+c)
+d)
 
+Kanton Appenzell Innerrhoden
+
+beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von Umstrukturierungen oder von fusionsähnlichen Zusammenschlüssen;
 bei der Übertragung von Betrieben oder Teilbetrieben sowie von Gegenständen des betrieblichen Anlagevermögens auf eine inländische
 Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder Genossenschaft, an der die übertragende Kapitalgesellschaft oder Genossenschaft zu mindestens 20 Prozent am Grundoder Stammkapital beteiligt ist.
 
@@ -1948,12 +2106,11 @@ Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens
 3
 
 a)
-b)
+b) *
 
 die Übertragung auf eine Tochtergesellschaft nach Abs. 1 lit. d dieses
 Artikels;
-die Übertragung von Gegenständen des betrieblichen Anlagevermögens auf eine Gesellschaft, die nach Art. 69 oder 70 dieses Gesetzes
-besteuert wird.
+…
 
 Werden im Fall einer Übertragung nach Abs. 3 dieses Artikels während der
 nachfolgenden fünf Jahre die übertragenen Vermögenswerte veräussert
@@ -1964,19 +2121,52 @@ geltend machen. Die im Zeitpunkt der Sperrfristverletzung unter einheitlicher
 Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für die Nachsteuer solidarisch.
 4
 
-37
-
-640.000
+40
 
 Kanton Appenzell Innerrhoden
+
+640.000
 
 Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft oder einer Genossenschaft, deren Beteiligungsrechte der übernehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust auf der Beteiligung, so kann dieser steuerlich nicht abgezogen werden;
 ein allfälliger Buchgewinn auf der Beteiligung wird besteuert.
 5
 
+Art. 63bis * dbis. Aufdeckung stiller Reserven bei Beginn der Steuerpflicht
+Deckt die steuerpflichtige Person bei Beginn der Steuerpflicht stille Reserven einschliesslich des selbst geschaffenen Mehrwerts auf, so unterliegen
+diese nicht der Gewinnsteuer. Nicht aufgedeckt werden dürfen stille Reserven einer Kapitalgesellschaft oder Genossenschaft aus Beteiligungen von
+mindestens 10 Prozent am Grund- oder Stammkapital oder am Gewinn und
+an den Reserven einer anderen Gesellschaft.
+1
+
+Als Beginn der Steuerpflicht gelten die Verlegung von Vermögenswerten,
+Betrieben, Teilbetrieben oder Funktionen aus dem Ausland in einen inländischen Geschäftsbetrieb oder in eine inländische Betriebsstätte, das Ende einer Steuerbefreiung nach Art. 58 Abs. 1 dieses Gesetzes sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung in die Schweiz.
+2
+
+Die aufgedeckten stillen Reserven sind jährlich zu dem Satz abzuschreiben, der für Abschreibungen auf den betreffenden Vermögenswerten steuerlich angewendet wird.
+3
+
+Der aufgedeckte selbst geschaffene Mehrwert ist innert zehn Jahren
+abzuschreiben.
+4
+
+Art. 63ter * dter. Besteuerung stiller Reserven bei Ende der Steuerpflicht
+Endet die Steuerpflicht, so werden die in diesem Zeitpunkt vorhandenen,
+nicht versteuerten stillen Reserven einschliesslich des selbst geschaffenen
+Mehrwerts besteuert.
+1
+
+Als Ende der Steuerpflicht gelten die Verlegung von Vermögenswerten,
+Betrieben, Teilbetrieben oder Funktionen aus dem Inland in einen ausländischen Geschäftsbetrieb oder in eine ausländische Betriebsstätte, der Übergang zu einer Steuerbefreiung nach Art. 58 Abs. 1 dieses Gesetzes sowie
+die Verlegung des Sitzes oder der tatsächlichen Verwaltung ins Ausland.
+2
+
+41
+
+640.000
 Art. 64
 1
 
+Kanton Appenzell Innerrhoden
 e. Abschreibungen, Wertberichtigungen und Rückstellungen
 
 Geschäftsmässig begründet sind:
@@ -2021,16 +2211,52 @@ Rückstellung ist innert angemessener Frist zur Abschreibung auf dem Ersatzobjek
 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient; ausgeschlossen sind insbesondere Vermögensteile, die dem Unternehmen nur als Vermögensanlage oder durch ihren Ertrag dienen.
 3
 
-38
+Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue
+Beteiligung übertragen werden, sofern die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder Stammkapitals oder mindestens 10 Prozent des Gewinns und der Reserven der anderen Gesellschaft ausmacht
+und diese Beteiligung während mindestens einem Jahr im Besitz der Kapitalgesellschaft oder Genossenschaft war. *
+4
+
+42
 
 Kanton Appenzell Innerrhoden
 
 640.000
 
-Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue
-Beteiligung übertragen werden, sofern die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder Stammkapitals oder mindestens 10 Prozent des Gewinns und der Reserven der anderen Gesellschaft ausmacht
-und diese Beteiligung während mindestens einem Jahr im Besitz der Kapitalgesellschaft oder Genossenschaft war. *
+Art. 65bis * fbis. Zusätzlicher Abzug von Forschungs- und Entwicklungsaufwand
+Der Forschungs- und Entwicklungsaufwand, welcher dem Steuerpflichtigen
+direkt oder durch Dritte im Inland indirekt entstanden ist, wird auf Antrag um
+50 Prozent über den geschäftsmässig begründeten Forschungs- und Entwicklungsaufwand hinaus zum Abzug zugelassen.
+1
+
+Als Forschung und Entwicklung gelten die wissenschaftliche Forschung
+und die wissenschaftsbasierte Innovation nach Art. 2 des Bundesgesetzes
+vom 14. Dezember 2012 über die Förderung der Forschung und Innovation.
+2
+
+3
+
+Ein erhöhter Abzug ist zulässig auf:
+
+a)
+
+b)
+
+dem direkt zurechenbaren Personalaufwand für Forschung und Entwicklung, zuzüglich eines Zuschlags von 35 Prozent dieses Personalaufwands, höchstens aber bis zum gesamten Aufwand des Steuerpflichtigen;
+80 Prozent des Aufwands für durch Dritte in Rechnung gestellte Forschung und Entwicklung.
+
+Ist der Auftraggeber der Forschung und Entwicklung abzugsberechtigt, so
+steht dem Auftragnehmer dafür kein Abzug zu.
 4
+
+Art. 65ter * fter. Entlastungsbegrenzung
+Die gesamte steuerliche Ermässigung nach Art. 60ter Abs. 1 und 2 sowie
+Art. 65bis dieses Gesetzes darf nicht höher sein als 50 Prozent des steuerbaren Gewinns vor Verlustverrechnung, wobei der Nettobeteiligungsertrag
+nach Art. 68 Abs. 1 und Abs. 4 dieses Gesetzes ausgeklammert wird, und
+vor Abzug der vorgenommenen Ermässigungen.
+1
+
+Es dürfen weder aus den einzelnen Ermässigungen noch aus der gesamten steuerlichen Ermässigung Verlustvorträge resultieren.
+2
 
 Art. 66 *
 
@@ -2039,6 +2265,12 @@ g. Verluste
 Verluste aus den sieben der Steuerperiode vorangegangenen Geschäftsjahren können vom Reingewinn abgezogen werden, soweit sie bei der Berechnung des steuerbaren Reingewinns dieser Jahre nicht berücksichtigt
 werden konnten. Verluste gelten auch als berücksichtigt, wenn für eine Steuerperiode die Minimalsteuer auf Grundeigentum entrichtet wurde. *
 1
+
+43
+
+640.000
+
+Kanton Appenzell Innerrhoden
 
 Mit Leistungen zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung, die nicht Kapitaleinlagen gemäss Art. 62 lit. a dieses Gesetzes sind,
 können auch Verluste verrechnet werden, die in früheren Geschäftsjahren
@@ -2057,8 +2289,11 @@ Die Gewinnsteuer beträgt 6.0 bis 11.5 Prozent vom steuerbaren Gewinn.
 Der Grosse Rat legt den Steuersatz jährlich fest.
 1
 
-Für Gewinnanteile, welche im folgenden Geschäftsjahr in Form einer Dividende ausgeschüttet werden, wird der Gewinnsteuersatz gemäss Abs. 1 auf
-Antrag halbiert.
+Für Gewinnanteile, die im folgenden Geschäftsjahr in Form einer Dividende
+ausgeschüttet werden, kann der Gewinnsteuersatz gemäss Abs. 1 dieses
+Artikels auf Antrag um bis zu 50 Prozent reduziert werden. Der Grosse Rat
+legt den Prozentsatz der Reduktion jährlich in einem generellen Beschluss
+fest. *
 2
 
 Art. 68 *
@@ -2070,12 +2305,6 @@ Prozent am Grund- und Stammkapital oder am Gewinn und an den Reserven anderer Ge
 Kapital einen Verkehrswert von mindestens Fr. 1 Mio. aufweist, ermässigt
 sich die Gewinnsteuer im Verhältnis des Nettoertrags aus diesen Beteiligungen zum gesamten Reingewinn.
 1
-
-39
-
-640.000
-
-Kanton Appenzell Innerrhoden
 
 Der Nettoertrag aus Beteiligungen entspricht dem Ertrag aus Beteiligungen, vermindert um die anteiligen Verwaltungskosten von fünf Prozent oder
 um die nachgewiesenen tatsächlichen Verwaltungskosten sowie um die anteiligen Finanzierungskosten. Als Finanzierungskosten gelten Schuldzinsen
@@ -2090,6 +2319,12 @@ nicht berücksichtigt, soweit auf der gleichen Beteiligung eine Abschreibung
 vorgenommen wird, die mit der Gewinnausschüttung im Zusammenhang
 steht.
 3
+
+44
+
+Kanton Appenzell Innerrhoden
+
+640.000
 
 Kapitalgewinne und Buchgewinne infolge Aufwertung nach Art. 670 OR
 werden bei der Berechnung der Ermässigung nur berücksichtigt, soweit der
@@ -2110,96 +2345,38 @@ einer erfolgsneutralen Umstrukturierung zu Buchwerten übertragen worden
 sind, wird auf die ursprünglichen Gestehungskosten abgestellt.
 6
 
-Art. 69
-
-c. Holdinggesellschaften
-
-Kapitalgesellschaften und Genossenschaften, deren statutarischer Zweck
-zur Hauptsache in der dauernden Verwaltung von Beteiligungen besteht und
-die in der Schweiz keine Geschäftstätigkeit ausüben, entrichten keine
-Gewinnsteuer, sofern die Beteiligungen oder die Erträge aus den Beteiligungen längerfristig mindestens zwei Drittel der gesamten Aktiven oder Erträge
-ausmachen.
-1
-
-40
-
-Kanton Appenzell Innerrhoden
-2
-
-640.000
-
-Vorbehalten bleibt die Besteuerung:
+Bei Konzernobergesellschaften von systemrelevanten Banken nach Art. 7
+Abs. 1 des Bankengesetzes vom 8. November 1934 (BankG) werden für die
+Berechnung des Nettoertrags der Finanzierungsaufwand und die Forderung
+in der Bilanz aus konzernintern weitergegebenen Mitteln folgender Anleihen
+nicht berücksichtigt: *
+7
 
 a)
 b)
-c)
 
-d) *
+Pflichtwandelanleihen und Anleihen mit Forderungsverzicht nach Art.
+11 Abs. 4 BankG; und
+Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen im
+Sinne der Art. 28–32 BankG.
 
-der Erträge aus schweizerischem Grundeigentum, unter Berücksichtigung der Abzüge, die einer üblichen hypothekarischen Belastung
-entsprechen;
-der Erträge, für die eine Entlastung von ausländischen Quellensteuern beansprucht wird und für die ein Staatsvertrag die ordentliche Besteuerung in der Schweiz voraussetzt;
-der Kapital- und Aufwertungsgewinne auf Beteiligungen, wenn diese:
-1.
-Von einer Kapitalgesellschaft oder Genossenschaft als Muttergesellschaft zum Buchwert übertragen worden sind, bis zur
-Höhe der stillen Reserven, die zum Zeitpunkt der Übertragung
-bestanden haben;
-2.
-Bei Anerkennung einer bestehenden Kapitalgesellschaft oder
-Genossenschaft als Holdinggesellschaft bereits zu deren Aktiven gehört haben, bis zur Höhe der stillen Reserven, die zum
-Zeitpunkt der Anerkennung bestanden haben;
-der Kapital- und Aufwertungsgewinne sowie der stillen Reserven bei
-Beendigung der Steuerpflicht im Kanton, deren Besteuerung gemäss
-Art. 22 Abs. 2 und Art. 63 Abs. 2 dieses Gesetzes unterblieb.
-
-Die Gewinnsteuer auf dem nach Abs. 2 dieses Artikels steuerbaren
-Gewinn berechnet sich nach dem Verhältnis des steuerbaren Gewinns zum
-gesamten Reingewinn. *
-3
-
-Art. 70
-
-d. Verwaltungsgesellschaften
-
-Kapitalgesellschaften, Genossenschaften und Stiftungen, die in der
-Schweiz eine Verwaltungstätigkeit, aber keine Geschäftstätigkeit ausüben,
-entrichten die Gewinnsteuer wie folgt:
+Art. 68bis * ba. Veräusserung einer Mehrheitsbeteiligung an einer Immobiliengesellschaft
+Veräussert eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung
+von mehr als 50 Prozent am Grund- oder Stammkapital einer Immobiliengesellschaft, unterliegt der erzielte Kapitalgewinn der ordentlichen Besteuerung. Eine Ermässigung gemäss Art. 68 dieses Gesetzes ist ausgeschlossen.
 1
 
-a) *
-b) *
+Art. 69 *
 
-c)
-
-Erträge aus Beteiligungen gemäss Art. 68 Abs. 1 dieses Gesetzes
-sowie Kapital- und Aufwertungsgewinnen auf solchen Beteiligungen
-sind steuerfrei;
-die übrigen Einkünfte aus der Schweiz, einschliesslich der Kapitalund Aufwertungsgewinne, werden zum ordentlichen Tarif besteuert;
-ebenso werden Kapital- und Aufwertungsgewinne sowie stille Reserven besteuert, wenn die Voraussetzungen gemäss Art. 69 Abs. 2 lit.
-c oder d dieses Gesetzes sinngemäss erfüllt sind;
-die übrigen Einkünfte aus dem Ausland werden nach der Bedeutung
-der Verwaltungstätigkeit in der Schweiz zum ordentlichen Tarif besteuert.
-
-41
+…
+45
 
 640.000
 
 Kanton Appenzell Innerrhoden
 
-Der geschäftsmässig begründete Aufwand, der mit bestimmten Erträgen in
-wirtschaftlichem Zusammenhang steht, wird von diesen vorher abgezogen.
-Verluste auf Beteiligungen gemäss Abs. 1 lit. a dieses Artikels können nur
-mit ebensolchen Erträgen verrechnet werden. *
-2
+Art. 70 *
 
-Von der Ermässigung gemäss Abs. 1 lit. b dieses Artikels ausgeschlossen
-sind Erträge, für die eine Entlastung von ausländischen Quellensteuern beansprucht wird und für die ein Staatsvertrag die ordentliche Besteuerung in
-der Schweiz voraussetzt. *
-3
-
-Die Gewinnsteuer berechnet sich nach dem Verhältnis des steuerbaren
-Gewinns zum gesamten Reingewinn.
-4
+…
 
 Art. 71 *
 
@@ -2222,10 +2399,12 @@ Art. 73
 a. Kapitalgesellschaften und Genossenschaften
 
 Das steuerbare Eigenkapital besteht bei Kapitalgesellschaften und Genossenschaften aus dem einbezahlten Aktien-, Grund- oder Stammkapital, dem
-Partizipationskapital, den offenen und den aus versteuertem Gewinn gebildeten Reserven. Bei Holding- und Verwaltungsgesellschaften kommt der
-Anteil an den stillen Reserven hinzu, der im Fall der Gewinnbesteuerung aus
-versteuertem Gewinn gebildet worden wäre.
+Partizipationskapital, den offenen und den aus versteuertem Gewinn gebildeten Reserven. *
 1
+
+Eigenkapital, das auf Beteiligungsrechte nach Art. 68 Abs. 1 dieses Gesetzes, auf Rechte nach Art. 60bis dieses Gesetzes sowie auf Darlehen an
+Konzerngesellschaften entfällt, wird mit 50 Prozent in die Bemessung einbezogen. *
+1bis
 
 Das steuerbare Eigenkapital wird um jenen Teil des Fremdkapitals erhöht,
 dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.
@@ -2234,13 +2413,8 @@ dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.
 Das steuerbare Eigenkapital wird auf die nächsten Tausend Franken abgerundet.
 3
 
-42
-
-Kanton Appenzell Innerrhoden
 Art. 74
 1
-
-640.000
 
 b. Übrige juristische Personen
 
@@ -2255,6 +2429,12 @@ den kollektiven Kapitalanlagen der auf den direkten Grundbesitz entfallende Ante
 Die Vermögenswerte werden nach den für die Vermögenssteuer natürlicher Personen geltenden Grundsätzen bewertet. Das steuerbare Eigenkapital wird auf die nächsten Tausend Franken abgerundet.
 2
 
+46
+
+Kanton Appenzell Innerrhoden
+
+640.000
+
 Bei Veräusserung oder Zweckentfremdung von zum Ertragswert bewerteten land- und forstwirtschaftlichen Liegenschaften wird eine ergänzende Kapitalsteuer zum Steuersatz von einem Promille erhoben; im Übrigen werden
 die Bestimmungen über die ergänzende Vermögenssteuer natürlicher Personen sinngemäss angewendet. *
 3
@@ -2264,13 +2444,13 @@ Art. 75 *
 
 2. Steuerberechnung
 
-Die Kapitalsteuer beträgt:
+Die Kapitalsteuer beträgt 0.1 bis 0.6 Promille. *
 
-a)
-b)
+a) *
+b) *
 
-0.01 bis 0.06 Promille für Holding- und Verwaltungsgesellschaften;
-0.1 bis 0.6 Promille für alle anderen juristischen Personen.
+…
+…
 
 Der Grosse Rat legt den Steuersatz jährlich fest.
 Die Gewinnsteuer wird an die Kapitalsteuer angerechnet. Die Kapitalsteuer
@@ -2288,12 +2468,6 @@ Steuerverwendung
 Vom Ertrag der Gewinn- und Kapitalsteuern fallen 43 Prozent der Staatskasse, 15 Prozent dem Bezirk, 34 Prozent der Schulgemeinde und 8 Prozent der Kirchgemeinde zu. Art. 55 Abs. 6 dieses Gesetzes bleibt vorbehalten.
 1
 
-43
-
-640.000
-
-Kanton Appenzell Innerrhoden
-
 III.E. Zeitliche Bemessung
 Art. 77
 
@@ -2306,6 +2480,12 @@ der Steuerperiode. Anwendbar sind die am Ende der Steuerperiode geltenden Steuer
 2
 
 Als Steuerperiode gilt das Geschäftsjahr.
+
+47
+
+640.000
+
+Kanton Appenzell Innerrhoden
 
 In jedem Kalenderjahr, ausgenommen im Gründungsjahr, muss ein Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellt werden, ebenso bei
 Beendigung der Steuerpflicht zufolge Verlegung des Sitzes, der tatsächlichen Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte ins
@@ -2331,12 +2511,6 @@ Bei unter- oder überjährigen Geschäftsabschlüssen bestimmt sich die
 Höhe der Kapitalsteuer nach der Dauer des Geschäftsjahres.
 2
 
-44
-
-Kanton Appenzell Innerrhoden
-
-640.000
-
 IV. Quellensteuern für natürliche und juristische Personen
 IV.A. Natürliche Personen mit steuerrechtlichem Wohnsitz oder
 Aufenthalt im Kanton
@@ -2344,38 +2518,40 @@ Art. 80
 
 Der Quellensteuer unterliegende Personen
 
-Ausländische Arbeitnehmer, welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für ihre Einkünfte aus unselbständiger Erwerbstätigkeit und die an dessen Stelle tretenden Ersatzeinkünfte einem Steuerabzug an der Quelle. Davon ausgenommen sind Einkünfte, die
-der Besteuerung nach Art. 90bis ff. dieses Gesetzes unterliegen. *
+Arbeitnehmer ohne Niederlassungsbewilligung, die im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für ihre Einkünfte
+aus unselbständiger Erwerbstätigkeit einer Quellensteuer. Davon ausgenommen sind Einkünfte, die der Besteuerung nach Art. 90bis ff. dieses Gesetzes unterliegen. *
 1
 
-Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden
-im ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
+Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, unterliegen nicht der Quellensteuer, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt. *
 2
 
 Art. 81
+1
+
+48
 
 Steuerbare Leistungen
 
-1
-
 Die Quellensteuer wird von den Bruttoeinkünften berechnet.
 
+Kanton Appenzell Innerrhoden
 2
+
+640.000
 
 Steuerbar sind:
 
 a) *
 
-b)
+b) *
+c) *
 
-alle Einkünfte aus Arbeitsverhältnis mit Einschluss der Nebeneinkünfte, wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen,
-Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder,
-Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und
-andere geldwerte Vorteile;
-alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte
-aus Arbeitsverhältnis sowie aus Kranken-, Unfall-, Haftpflicht-, Invaliden- und Arbeitslosenversicherung. Dazu gehören insbesondere
-Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende
-Kapitalleistungen.
+die Einkünfte aus unselbständiger Erwerbstätigkeit, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die vom Arbeitgeber getragenen Kosten
+der berufsorientierten Aus- und Weiterbildung nach Art. 20 Abs. 1bis
+dieses Gesetzes;
+die Ersatzeinkünfte;
+die Leistungen nach Art. 18 Abs. 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946
+(AHVG).
 
 Art. 82
 
@@ -2387,12 +2563,6 @@ und Steuerfüsse. Sie kann für geringfügige Nebenerwerbseinkünfte einen
 proportionalen Satz vorsehen. Im ganzen Kanton gelten die gleichen Tarife.
 1
 
-45
-
-640.000
-
-Kanton Appenzell Innerrhoden
-
 Der Steuerabzug umfasst die Staats-, Bezirks- und Gemeindesteuern sowie die direkte Bundessteuer. Der Anteil für die Bezirks- und Gemeindesteuern berechnet sich nach dem gewogenen Mittel der Bezirks- und Gemeindesteuern im Kanton.
 2
 
@@ -2402,8 +2572,11 @@ und Versicherungsprämien sowie Abzüge für Familienlasten berücksichtigt.
 
 Der Steuerabzug für die in rechtlich und tatsächlich ungetrennter Ehe
 lebenden Ehegatten, die beide erwerbstätig sind, richtet sich nach Tarifen,
-die ihrem Gesamteinkommen Rechnung tragen und die Pauschalen und Abzüge nach Abs. 1 dieses Artikels sowie den Abzug bei Erwerbstätigkeit beider Ehegatten berücksichtigen. *
+die ihrem Gesamteinkommen Rechnung tragen und die Pauschalen und Abzüge nach Abs. 3 dieses Artikels sowie den Abzug bei Erwerbstätigkeit beider Ehegatten berücksichtigen. *
 4
+
+Die Pauschalen und Abzüge nach Abs. 3 und 4 dieses Artikels werden veröffentlicht. *
+5
 
 Art. 83
 
@@ -2414,6 +2587,12 @@ und bei Beendigung des Arbeitsverhältnisses sowie auf Entschädigungen für
 die Aufgabe oder Unterlassung einer Tätigkeit wird nach dem massgebenden Tarif für Erwerbseinkünfte zum Satz einer entsprechenden Leistung berechnet, wenigstens zum Satz jährlicher Bruttoeinkünfte von Fr. 35'000.--.
 1
 
+49
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
 Taggelder und andere Ersatzeinkünfte, die der Arbeitgeber ausrichtet, unterliegen dem Steuerabzug nach dem massgebenden Tarif für Erwerbseinkünfte.
 2
 
@@ -2421,29 +2600,78 @@ Taggelder und andere Ersatzeinkünfte, welche die Versicherungseinrichtung direk
 dem massgebenden Tarif für Erwerbseinkünfte. Vorbehalten bleiben Leistungen, welche die Versicherungseinrichtung nicht nach Massgabe des versicherten Verdienstes ausrichtet oder die neben allfälligen Erwerbseinkünften ausgerichtet werden können. Für diese kann ein proportionaler Satz vorgesehen werden.
 3
 
-Art. 84
-
-Vorbehalt der ordentlichen Veranlagung
-
-Die der Quellensteuer unterliegenden Personen werden für ihr Einkommen, das dem Steuerabzug an der Quelle nicht unterworfen ist, sowie für ihr
-Vermögen im ordentlichen Verfahren veranlagt. Für den Steuersatz gilt Art.
-10 dieses Gesetzes sinngemäss. *
+Art. 83bis * Steuerabzug auf rückvergüteten AHV-Beiträgen
+Die Standeskommission bestimmt den Quellensteuertarif für Leistungen
+nach Art. 18 Abs. 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG).
 1
 
-46
+Art. 84 *
+
+…
+
+Art. 84bis * Obligatorische nachträgliche ordentliche Veranlagung
+Personen, die nach Art. 80 Abs. 1 dieses Gesetzes der Quellensteuer unterliegen, werden nachträglich im ordentlichen Verfahren veranlagt, wenn:
+1
+
+a)
+b)
+
+ihr Bruttoeinkommen in einem Steuerjahr einen bestimmten Betrag
+erreicht oder übersteigt; oder
+sie über Vermögen und Einkünfte verfügen, die nicht der Quellensteuer unterliegen.
+
+Das Eidgenössische Finanzdepartement legt den Betrag nach Abs. 1 lit. a
+dieses Artikels fest.
+2
+
+Der nachträglichen ordentlichen Veranlagung unterliegt auch, wer mit einer
+Person nach Abs. 1 dieses Artikels in rechtlich und tatsächlich ungetrennter
+Ehe lebt.
+3
+
+Personen mit Vermögen und Einkünften nach Abs. 1 lit. b dieses Artikels
+müssen das Formular für die Steuererklärung bis am 31. März des auf das
+Steuerjahr folgenden Jahres bei der Steuerbehörde verlangen.
+4
+
+Die nachträgliche ordentliche Veranlagung gilt bis zum Ende der Quellensteuerpflicht.
+5
+
+6
+
+50
+
+Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
 
 Kanton Appenzell Innerrhoden
 
 640.000
 
-Betragen die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte eines Steuerpflichtigen in einem Kalenderjahr mehr als den durch Bundesrecht festgelegten Betrag, wird eine nachträgliche Veranlagung durchgeführt. Die abgezogene Quellensteuer wird dabei angerechnet.
+Art. 84ter * Nachträgliche ordentliche Veranlagung auf Antrag
+Personen, die nach Art. 80 Abs. 1 dieses Gesetzes der Quellensteuer unterliegen und keine der Voraussetzungen nach Art. 84bis Abs. 1 dieses Gesetzes erfüllen, werden auf Antrag hin nachträglich im ordentlichen Verfahren veranlagt.
+1
+
+Der Antrag erstreckt sich auch auf den Ehegatten, der mit dem Antragsteller in rechtlich und tatsächlich ungetrennter Ehe lebt.
 2
 
-Auf die Erhebung der Quellensteuer kann nach Absprache mit der Steuerverwaltung verzichtet werden, wenn ohnehin eine nachträgliche Veranlagung durchzuführen ist und der Arbeitgeber hinreichende Sicherheit leistet.
+Er muss bis am 31. März des auf das Steuerjahr folgenden Jahres eingereicht werden. Für Personen, welche die Schweiz verlassen, endet die Frist
+für die Einreichung des Antrags im Zeitpunkt der Abmeldung.
 3
 
-IV.B. Natürliche und juristische Personen ohne steuerrechtlichen
-Wohnsitz oder Aufenthalt in der Schweiz
+Erfolgt keine nachträgliche ordentliche Veranlagung auf Antrag, tritt die
+Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden
+Steuern des Bundes, des Staates, der Bezirke und der Gemeinden auf dem
+Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge
+gewährt.
+4
+
+5
+
+Art. 84bis Abs. 5 und 6 dieses Gesetzes sind anwendbar.
+
+IV.B. Natürliche Personen ohne steuerrechtlichen Wohnsitz oder
+Aufenthalt in der Schweiz sowie juristische Personen ohne Sitz oder
+tatsächliche Verwaltung in der Schweiz *
 Art. 85
 
 Arbeitnehmer
@@ -2452,22 +2680,39 @@ Im Ausland wohnhafte Arbeitnehmer unterliegen für ihre Einkünfte aus unselbst�
 1
 
 a)
-b)
+b) *
 
 c) *
 
 für kurze Dauer, als Grenzgänger oder Wochenaufenthalter oder als
 leitende Angestellte für einen Arbeitgeber mit Wohnsitz, Sitz oder
 Betriebsstätte im Kanton erwerbstätig sind;
-für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder einem Transport auf der Strasse Lohn oder
-andere Vergütungen von einem Arbeitgeber mit Sitz oder
-Betriebsstätte im Kanton erhalten.
-geldwerte Vorteile aus gesperrten oder nicht börsenkotierten Mitarbeiteroptionen erhalten. Die anteilsmässige Besteuerung richtet sich
-nach Art. 20bis Abs. 4 dieses Gesetzes.
+für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn
+oder andere Vergütungen von einem Arbeitgeber mit Sitz oder
+Betriebsstätte im Kanton erhalten. Davon ausgenommen bleibt die
+Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffes;
+geldwerte Vorteile aus gesperrten oder nicht börsenkotierten Mitarbeiteroptionen erhalten.
 
-Der Steuerabzug wird nach den Tarifen gemäss Art. 82–83 dieses Gesetzes berechnet. Die nachträgliche Gewährung von Abzügen, die nicht in den
-Tarifen berücksichtigt sind, ist ausgeschlossen. *
+Davon ausgenommen sind Einkünfte, die der Besteuerung nach Art.
+90bis ff. dieses Gesetzes unterliegen. *
+1bis
+
+51
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
+Steuerbar sind auch Leistungen nach Art. 18 Abs. 3 des Bundesgesetzes
+über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946
+(AHVG). *
+1ter
+
+Der Steuerabzug wird nach den Tarifen gemäss Art. 82–83bis dieses Gesetzes berechnet. *
 2
+
+Bei Zweiverdienerehepaaren kann eine Korrektur des steuersatzbestimmenden Erwerbseinkommens für den Ehegatten vorgesehen werden. *
+3
 
 Art. 86
 
@@ -2476,25 +2721,25 @@ Künstler, Sportler und Referenten
 Im Ausland wohnhafte Künstler, wie Bühnen-, Film-, Rundfunk- oder Fernsehkünstler, Musiker und Artisten, sowie Sportler und Referenten sind für
 Einkünfte aus ihrer in der Schweiz ausgeübten persönlichen Tätigkeit und
 für weitere damit verbundene Entschädigungen steuerpflichtig. Dies gilt auch
-für Einkünfte und Entschädigungen, die nicht dem Künstler oder Referenten
-selbst, sondern einem Dritten zufliessen, der seine Tätigkeit organisiert hat.
+für Einkünfte und Entschädigungen, die nicht dem Künstler, Sportler oder
+Referenten selbst, sondern einem Dritten zufliessen, der seine Tätigkeit organisiert hat. *
 1
 
 2
 
 Die Steuer beträgt zehn Prozent der steuerbaren Leistung. *
-47
 
-640.000
-
-Kanton Appenzell Innerrhoden
-
-Als steuerbare Leistung gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten.
+Als steuerbare Leistung gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten. Diese betragen: *
 3
 
-Die Standeskommission kann für die abzugsfähigen Gewinnungskosten
-einen Pauschalabzug festlegen.
+a) *
+b) *
 4
+
+50 Prozent der Bruttoeinkünfte bei Künstlern;
+20 Prozent der Bruttoeinkünfte bei Sportlern sowie Referenten.
+
+…*
 
 Der mit der Organisation der Darbietung im Kanton beauftragte Veranstalter ist für die Steuer solidarisch haftbar.
 5
@@ -2514,7 +2759,12 @@ Zulagen und Nebenbezüge. Dazu gehören auch die Entschädigungen, die
 nicht dem Steuerpflichtigen selbst, sondern einem Dritten zufliessen.
 2
 
+52
+
+Kanton Appenzell Innerrhoden
 3
+
+640.000
 
 Die Steuer beträgt 18 Prozent der Bruttoeinkünfte.
 
@@ -2543,15 +2793,10 @@ die Zinsen, die nicht dem Steuerpflichtigen selbst, sondern einem Dritten zuflie
 
 3
 
-48
-
 Die Steuer beträgt 18 Prozent der Bruttoeinkünfte.
 
-Kanton Appenzell Innerrhoden
 Art. 89
 1
-
-640.000
 
 Empfänger von Vorsorgeleistungen
 
@@ -2572,6 +2817,42 @@ Renten, Pensionen, Ruhegehälter, Kapitalleistungen oder andere Vergütungen erh
 
 Die Steuer beträgt sechs Prozent der Bruttoeinkünfte. *
 
+53
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
+Art. 89bis * Nachträgliche ordentliche Veranlagung auf Antrag
+Personen, die nach Art. 85 Abs. 1 dieses Gesetzes der Quellensteuer unterliegen, können für jede Steuerperiode bis am 31. März des auf das Steuerjahr folgenden Jahres eine nachträgliche ordentliche Veranlagung beantragen, wenn:
+1
+
+a)
+b)
+c)
+2
+
+der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich der
+Einkünfte des Ehegatten, in der Schweiz steuerbar ist;
+ihre Situation mit derjenigen einer in der Schweiz wohnhaften steuerpflichtigen Person vergleichbar ist; oder
+eine solche Veranlagung erforderlich ist, um Abzüge geltend zu machen, die in einem Doppelbesteuerungsabkommen vorgesehen sind.
+
+Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+
+Das Eidgenössische Finanzdepartement präzisiert die Voraussetzungen
+nach Abs. 1 dieses Artikels und regelt das Verfahren.
+3
+
+Art. 89ter * Nachträgliche ordentliche Veranlagung von Amtes wegen
+Bei stossenden Verhältnissen, insbesondere betreffend die im Quellensteuersatz einberechneten Pauschalabzüge, kann die Steuerbehörde von
+Amtes wegen eine nachträgliche ordentliche Veranlagung zugunsten oder
+zuungunsten des Steuerpflichtigen verlangen.
+1
+
+2
+
+Das Eidgenössische Finanzdepartement legt die Voraussetzungen fest.
+
 Art. 90 *
 
 Steuerbeträge
@@ -2586,18 +2867,18 @@ Art. 90bis * Der Quellensteuerpflicht unterliegende Personen
 Arbeitnehmer unterliegen für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit einem Steuerabzug an der Quelle.
 1
 
+54
+
+Kanton Appenzell Innerrhoden
+
+640.000
+
 Voraussetzung ist, dass der Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach Art. 2 und 3 des Bundesgesetzes gegen die Schwarzarbeit vom 17. Juni 2005 entrichtet.
 2
 
 Art. 90ter * Steuerbare Leistungen
 Die Quellensteuer wird auf der Grundlage des vom Arbeitgeber der AHVAusgleichskasse gemeldeten Bruttolohnes ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge erhoben.
 1
-
-49
-
-640.000
-
-Kanton Appenzell Innerrhoden
 
 Art. 90quater *
 
@@ -2618,8 +2899,7 @@ Art. 91 *
 
 Abgegoltene Steuer
 
-Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern vom Erwerbseinkommen und den Ersatzeinkünften. Art.
-83 dieses Gesetzes bleibt vorbehalten.
+Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern vom Erwerbseinkommen und den Ersatzeinkünften. Nachträglich werden keine zusätzlichen Abzüge gewährt. *
 1
 
 Art. 92
@@ -2633,8 +2913,6 @@ Versicherer usw.). Er ist verpflichtet,
 a)
 
 b)
-c)
-d) *
 
 bei Fälligkeit von Geldleistungen die geschuldete Steuer ungeachtet
 allfälliger Einwände zurückzubehalten und bei anderen Leistungen
@@ -2642,46 +2920,65 @@ allfälliger Einwände zurückzubehalten und bei anderen Leistungen
 Steuer vom Arbeitnehmer einzufordern;
 dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung über
 den Steuerabzug auszustellen;
+
+55
+
+640.000
+c)
+d) *
+
+e) *
+
+Kanton Appenzell Innerrhoden
+
 die Steuern periodisch der kantonalen Steuerverwaltung abzuliefern,
 mit ihr darüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren;
 die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; der Arbeitgeber schuldet die anteilsmässige
-Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
+Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird;
+Steuerpflichtige, die der nachträglichen ordentlichen Veranlagung
+nach Art. 84bis Abs. 1 lit. a dieses Gesetzes unterliegen, der Steuerbehörde alljährlich unaufgefordert zu melden.
 
 Der Steuerabzug ist auch dann vorzunehmen, wenn der Arbeitnehmer in
 einem andern Kanton steuerpflichtig ist.
 2
 
-50
-
-Kanton Appenzell Innerrhoden
-
-640.000
-
 Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der
-Quellensteuer. Er erhält, ausgenommen bei Quellensteuern auf kleinen
-Arbeitsentgelten aus unselbständiger Tätigkeit, eine Bezugsprovision, deren
-Höhe von der Standeskommission festgelegt wird. Kommt er seinen Mitwirkungspflichten nicht oder ungenügend nach, kann die Steuerbehörde die
-Bezugsprovision herabsetzen oder ausschliessen. *
+Quellensteuer. *
 3
+
+Der Schuldner der steuerbaren Leistung erhält, ausgenommen bei Quellensteuern auf kleinen Arbeitsentgelten aus unselbständiger Tätigkeit, für
+seine Mitwirkung eine Bezugsprovision von 1 bis 2 Prozent des gesamten
+Quellensteuerbetrages; die Standeskommission legt den Ansatz fest. Für
+Kapitalleistungen beträgt die Bezugsprovision 1 Prozent des gesamten
+Quellensteuerbetrages, jedoch höchstens Fr. 50.-- je Kapitalleistung für die
+Quellensteuer von Bund, Kanton, Bezirk und Gemeinden. *
+3bis
+
+Kommt der Schuldner der steuerbaren Leistung seinen Mitwirkungspflichten nicht oder ungenügend nach, kann die Steuerbehörde die Bezugsprovision herabsetzen oder ausschliessen. *
+3ter
 
 Die zuständige AHV-Ausgleichskasse erhält für den Bezug der Quellensteuer auf kleinen Arbeitsentgelten aus unselbständiger Erwerbstätigkeit
 eine Bezugsprovision, deren Höhe das Bundesrecht festlegt. *
 4
 
-Art. 93
+Art. 93 *
 
-Interkantonale Verhältnisse
+…
 
-Ist der Steuerpflichtige, für den der Schuldner den Steuerabzug vorgenommen hat, nicht im Kanton steuerpflichtig, überweist die Steuerbehörde die
-abgelieferten Steuern der zuständigen Steuerbehörde des zur Besteuerung
-befugten Kantons.
+Art. 93bis * Interkantonale Verhältnisse
+Die örtliche Zuständigkeit und die Folgen bei Wechsel der Steuerpflicht innerhalb der Schweiz richten sich nach Art. 107 des Bundesgesetzes über
+die direkte Bundessteuer vom 14. Dezember 1990.
 1
 
-Steuerpflichtige mit ausserkantonalem Schuldner unterliegen der Quellensteuer nach diesem Gesetz. Die vom Schuldner abgelieferte Steuer wird an
-die nach diesem Gesetz geschuldete Steuer angerechnet. Zuviel bezogene
-Steuern werden zinslos zurückbezahlt oder mit neuen Steuern verrechnet,
-zuwenig bezogene Steuern zinslos nachgefordert.
-2
+56
+
+Kanton Appenzell Innerrhoden
+
+640.000
+
+Art. 93ter * Interkommunale Verhältnisse
+Die örtliche Zuständigkeit und die Folgen bei Wechsel der Steuerpflicht innerhalb des Kantons richten sich sachgemäss nach den in Art. 107 des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990 festgelegten Grundsätzen.
+1
 
 Art. 94
 
@@ -2704,12 +3001,6 @@ oder Vermächtnis, Schenkung auf den Todesfall, Errichtung einer Stiftung
 auf den Todesfall oder Nacherbeneinsetzung.
 1
 
-51
-
-640.000
-
-Kanton Appenzell Innerrhoden
-
 Der Schenkungssteuer unterliegen freiwillige Zuwendungen unter Lebenden, soweit der Empfänger aus dem Vermögen eines anderen ohne entsprechende Gegenleistung bereichert wird. Steuerbar sind insbesondere
 Schenkungen unter Lebenden, Vorempfänge in Anrechnung an die künftige
 Erbschaft sowie Zuwendungen zur Errichtung einer Stiftung und an eine bestehende Stiftung.
@@ -2727,10 +3018,16 @@ Steuerpflicht
 Die Steuerpflicht besteht, wenn:
 
 a)
+
+der Erblasser seinen letzten Wohnsitz im Kanton hatte oder der Erbgang im Kanton eröffnet wurde;
+57
+
+640.000
 b)
 c)
 
-der Erblasser seinen letzten Wohnsitz im Kanton hatte oder der Erbgang im Kanton eröffnet wurde;
+Kanton Appenzell Innerrhoden
+
 der Schenker im Zeitpunkt der Zuwendung seinen Wohnsitz im
 Kanton hat;
 im Kanton gelegene Grundstücke oder Rechte an solchen übergehen.
@@ -2754,19 +3051,14 @@ b)
 c)
 d)
 
-52
-
 bei Zuwendungen auf den Todesfall im Zeitpunkt, in dem der Erbgang eröffnet wird;
 bei Zuwendungen aus Nacherbschaft im Zeitpunkt, in dem die Vorerbschaft ausgeliefert wird;
 bei Schenkungen im Zeitpunkt des Vollzugs;
 bei Zuwendungen mit aufschiebender Bedingung im Zeitpunkt, in
 dem die Bedingung eintritt.
 
-Kanton Appenzell Innerrhoden
 Art. 97
 1
-
-640.000
 
 Steuerfreie Vermögensübergänge
 
@@ -2786,7 +3078,12 @@ und Ausstattung bis zum Betrag von Fr. 5'000.--.
 Steuerfrei sind auch Zuwendungen an juristische Personen des öffentlichen und privaten Rechts mit Sitz im Kanton, die gemäss Art. 58 Abs. 1 dieses Gesetzes steuerbefreit sind. Zuwendungen an ausserkantonale steuerbefreite juristische Personen sind steuerfrei, soweit das Bundesrecht es vorsieht oder deren Sitzkanton Gegenrecht hält. *
 2
 
+58
+
+Kanton Appenzell Innerrhoden
 Art. 98
+
+640.000
 
 Bewertung der Zuwendungen
 
@@ -2819,18 +3116,11 @@ Berechnung des Erbanfalls
 Für die Ermittlung des Erb- oder Vermächtnisanfalls werden abgezogen:
 
 a)
-
-die Schulden des Erblassers und die mit der Zuwendung übertragenen Schulden;
-
-53
-
-640.000
 b)
 c)
 d)
 
-Kanton Appenzell Innerrhoden
-
+die Schulden des Erblassers und die mit der Zuwendung übertragenen Schulden;
 die Todesfallkosten sowie die Kosten der Erbteilung, der Willensvollstreckung und der amtlichen Erbschaftsverwaltung, soweit sie die Zuwendung mindern;
 die Ansprüche der Hausgenossen gemäss Art. 606 ZGB;
 die Entschädigungen gemäss Art. 334 und 334bis ZGB.
@@ -2843,8 +3133,12 @@ Schenkgeber übernommen, erhöht sich die steuerpflichtige Zuwendung um
 die entsprechenden Steuerbeträge.
 3
 
+59
+
+640.000
 Art. 100
 
+Kanton Appenzell Innerrhoden
 Steuerberechnung
 a. Freibeträge
 
@@ -2873,6 +3167,8 @@ Freibetrag nur anteilmässig gewährt.
 Art. 101
 1
 
+b. Steuersätze
+
 Die Steuer beträgt:
 
 a) *
@@ -2882,20 +3178,12 @@ d)
 e)
 f)
 
-54
-
-b. Steuersätze
-
 1 Prozent für Nachkommen und Stiefkinder;
 4 Prozent für Eltern und Grosseltern;
 6 Prozent für Geschwister und Adoptivgeschwister
 9 Prozent für Nichten und Neffen
 12 Prozent für Tanten, Onkel, Pflegekinder und Stiefeltern
 20 Prozent für alle übrigen Empfänger
-
-Kanton Appenzell Innerrhoden
-
-640.000
 
 Für Nacherben ist das Verwandtschaftsverhältnis zum ersten Erblasser
 massgebend.
@@ -2912,7 +3200,13 @@ die hiefür geschuldeten Erbschaftssteuern entrichtet sind.
 
 2
 
+60
+
 Für die Schenkungssteuer haftet der Schenker solidarisch.
+
+Kanton Appenzell Innerrhoden
+
+640.000
 
 VI. Grundstückgewinnsteuer
 Art. 103 * 1. Steuerpflicht
@@ -2949,12 +3243,6 @@ Entgelt entrichtet wird;
 die Überführung eines Grundstückes sowie von Anteilen daran vom
 Privatvermögen in das Geschäftsvermögen des Steuerpflichtigen.
 
-55
-
-640.000
-
-Kanton Appenzell Innerrhoden
-
 Steuerpflichtig ist der Veräusserer. Mehrere Veräusserer sind gemeinsam
 steuerpflichtig und entrichten die Steuer nach Massgabe ihrer Anteile unter
 solidarischer Haftung.
@@ -2967,6 +3255,14 @@ Die Grundstückgewinnsteuer wird aufgeschoben bei:
 
 a)
 b)
+
+Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder
+Schenkung;
+Eigentumswechsel unter Ehegatten zur Abgeltung güter- und scheidungsrechtlicher Ansprüche sowie ausserordentliche Beiträge gemäss Art. 165 ZGB, auf Begehren beider Ehegatten;
+
+61
+
+640.000
 c)
 
 d) *
@@ -2975,9 +3271,8 @@ e)
 
 f)
 
-Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder
-Schenkung;
-Eigentumswechsel unter Ehegatten zur Abgeltung güter- und scheidungsrechtlicher Ansprüche sowie ausserordentliche Beiträge gemäss Art. 165 ZGB, auf Begehren beider Ehegatten;
+Kanton Appenzell Innerrhoden
+
 Landumlegungen zwecks Güterzusammenlegung, Quartierplanung,
 Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie
 bei Landumlegungen im Enteignungsverfahren oder bei drohender
@@ -3001,12 +3296,7 @@ Bei einer Ersatzbeschaffung in einem anderen Kanton wird der aufgeschobene Gewin
 Ersatzobjekt steuerbegründend veräussert wird und dieser Kanton im analogen Fall die Nachbesteuerung beansprucht.
 3
 
-56
-
-Kanton Appenzell Innerrhoden
 Art. 105
-
-640.000
 
 2. Steuerobjekt
 a. Grundstückgewinn
@@ -3019,7 +3309,12 @@ Massgebend für die Berechnung des Gewinns und der Besitzesdauer ist
 die letzte Handänderung. War der Erwerb mit einem Steueraufschub gemäss Art. 104 dieses Gesetzes verbunden, ist auf die frühere steuerbegründende Handänderung abzustellen. *
 2
 
+62
+
+Kanton Appenzell Innerrhoden
 Art. 106
+
+640.000
 
 b. Erlös
 
@@ -3056,28 +3351,31 @@ Liegt die massgebende Handänderung mehr als 20 Jahre zurück, darf der
 Steuerpflichtige den amtlichen Verkehrswert vor 20 Jahren oder den höheren Erwerbspreis einschliesslich die bis dahin aufgelaufenen wertvermehrenden Aufwendungen in Anrechnung bringen.
 5
 
-57
-
-640.000
 Art. 108
 1
 
-Kanton Appenzell Innerrhoden
 cb. Aufwendungen
 
 Als Aufwendungen sind anrechenbar:
 
 a) *
 
+Wertvermehrende Aufwendungen für Bauten, Umbauten, Erschliessung, Planungskosten für ausgeführte Projekte, Meliorationen, und
+andere dauernde Verbesserungen des Grundstücks, nach Abzug allfälliger Versicherungsleistungen und Beiträgen von Bund, Kanton
+oder Gemeinde;
+
+63
+
+640.000
 b)
 c)
 d)
 e)
-f)
+f) *
+g) *
 
-Wertvermehrende Aufwendungen für Bauten, Umbauten, Erschliessung, Planungskosten für ausgeführte Projekte, Meliorationen, und
-andere dauernde Verbesserungen des Grundstücks, nach Abzug allfälliger Versicherungsleistungen und Beiträgen von Bund, Kanton
-oder Gemeinde;
+Kanton Appenzell Innerrhoden
+
 Grundeigentümerbeiträge, wie Perimeterbeiträge für Strassen, Wege,
 Wasser, Bodenverbesserung;
 Durch eigene Arbeitsleistung geschaffene Mehrwerte, soweit diese
@@ -3085,7 +3383,8 @@ mit der Einkommenssteuer erfasst wurden oder werden;
 Schuldzinsen, soweit sie als Anlagekosten gelten;
 Insertionskosten sowie Vermittlungsprovisionen an Drittpersonen, soweit sie ortsüblich sind und für eine Tätigkeit entrichtet wurden, die
 zum Vertragsabschluss geführt hat;
-die mit der Handänderung verbundenen Abgaben.
+die mit der Handänderung verbundenen Abgaben;
+die nach dem Baugesetz bezahlten Mehrwertabgaben.
 
 Anrechenbar sind die in der massgebenden Besitzesdauer gemachten Aufwendungen, längstens während der letzten 20 Jahre. Bei Teilveräusserungen sind sie anrechenbar, soweit sie den veräusserten Anteil betreffen; unausscheidbare Aufwendungen sind quotenmässig anrechenbar. Aufwendungen, die bei der Einkommens- oder Ertragssteuer bereits berücksichtigt worden sind, werden nicht angerechnet.
 2
@@ -3097,6 +3396,8 @@ und Beiträge, für die der Veräusserer nicht ersatz- oder rückerstattungspfli
 Art. 109
 1
 
+3. Steuerberechnung
+
 Die Grundstückgewinnsteuer beträgt:
 
 1.
@@ -3107,10 +3408,6 @@ Die Grundstückgewinnsteuer beträgt:
 6.
 7.
 
-58
-
-3. Steuerberechnung
-
 10 Prozent auf den ersten Fr. 4'000
 15 Prozent auf den weiteren Fr. 6'000
 20 Prozent auf den weiteren Fr. 8'000
@@ -3118,10 +3415,6 @@ Die Grundstückgewinnsteuer beträgt:
 30 Prozent auf den weiteren Fr. 20'000
 35 Prozent auf den weiteren Fr. 50'000
 40 Prozent für Gewinnteile über Fr. 100'000
-
-Kanton Appenzell Innerrhoden
-
-640.000
 
 Die nach Abs. 1 dieses Artikels berechnete Grundstückgewinnsteuer ermässigt sich bei einer anrechenbaren Besitzesdauer von
 2
@@ -3132,6 +3425,16 @@ Die nach Abs. 1 dieses Artikels berechnete Grundstückgewinnsteuer ermässigt si
 4.
 5.
 6.
+64
+
+vollen 5 Jahren um 5 Prozent
+vollen 6 Jahren um 8 Prozent
+vollen 7 Jahren um 11 Prozent
+vollen 8 Jahren um 14 Prozent
+vollen 9 Jahren um 17 Prozent
+vollen 10 Jahren um 20 Prozent
+
+Kanton Appenzell Innerrhoden
 7.
 8.
 9.
@@ -3143,12 +3446,8 @@ Die nach Abs. 1 dieses Artikels berechnete Grundstückgewinnsteuer ermässigt si
 15.
 16.
 
-vollen 5 Jahren um 5 Prozent
-vollen 6 Jahren um 8 Prozent
-vollen 7 Jahren um 11 Prozent
-vollen 8 Jahren um 14 Prozent
-vollen 9 Jahren um 17 Prozent
-vollen 10 Jahren um 20 Prozent
+640.000
+
 vollen 11 Jahren um 23 Prozent
 vollen 12 Jahren um 26 Prozent
 vollen 13 Jahren um 29 Prozent
@@ -3183,18 +3482,7 @@ anteilmässig zugerechnet werden.
 7
 
 Art. 110 * …
-
-59
-
-640.000
-Art. 111
-
-Kanton Appenzell Innerrhoden
-5. Steuerverwendung
-
-Der Ertrag der Grundstückgewinnsteuer wird für Bodenverbesserungen
-und zur Deckung von Aufwendungen im Erziehungswesen sowie zur Äufnung des Stipendienfonds für berufliche Ausbildung verwendet.
-1
+Art. 111 * …
 
 VII. Liegenschaftssteuer
 Art. 112
@@ -3204,6 +3492,12 @@ Gegenstand und Steueranspruch
 Die Bezirke und Gemeinden können auf den in ihrem Gebiet gelegenen
 Grundstücken jährlich eine Liegenschaftssteuer erheben.
 1
+
+65
+
+640.000
+
+Kanton Appenzell Innerrhoden
 
 Der Steueranspruch entsteht mit Beginn des Kalenderjahres und wird mit
 der Rechnungsstellung fällig.
@@ -3237,12 +3531,6 @@ Steuersatz.
 Er beträgt für jede Körperschaft höchstens ein Promille, im Falle eines Bezirks, der eine Schulgemeinde aufgenommen hat, höchstens zwei Promille.
 2
 
-60
-
-Kanton Appenzell Innerrhoden
-
-640.000
-
 VIII. Handänderungssteuer
 Art. 116
 
@@ -3258,11 +3546,17 @@ Handänderungen an Grundstücken sind gleichgestellt:
 a)
 b)
 
+66
+
 Rechtsgeschäfte, die in Bezug auf die Verfügungsgewalt über ein
 Grundstück wirtschaftlich wie eine Handänderung wirken;
 die Belastung eines Grundstücks mit privatrechtlichen Dienstbarkeiten oder öffentlichrechtlichen Eigentumsbeschränkungen, wenn diese
 die unbeschränkte Bewirtschaftung oder den Veräusserungswert des
 Grundstücks dauernd und wesentlich beeinträchtigen und dafür Entgelt entrichtet wird.
+
+Kanton Appenzell Innerrhoden
+
+640.000
 
 Der Steueranspruch entsteht mit der Handänderung und wird mit der Rechnungsstellung fällig.
 3
@@ -3294,13 +3588,6 @@ Steuerbefreiung
 Von der Handänderungssteuer sind befreit:
 
 a)
-
-Handänderungen von Grundstücken, die unmittelbar öffentlichen
-oder gemeinnützigen Zwecken dienen;
-
-61
-
-640.000
 b)
 
 c)
@@ -3310,8 +3597,8 @@ d)
 e)
 f) *
 
-Kanton Appenzell Innerrhoden
-
+Handänderungen von Grundstücken, die unmittelbar öffentlichen
+oder gemeinnützigen Zwecken dienen;
 Handänderungen zufolge erbrechtlichen Erwerbs von Grundstücken
 durch eine Erbengemeinschaft, wenn dieser Erwerb innert zwei
 Jahren nach dem Tod des Erblassers im Grundbuch eingetragen
@@ -3323,6 +3610,12 @@ Handänderungen im Zwangsverwertungs- und gerichtlichen Nachlassverfahren, wenn 
 Pfandschuldner oder den Solidarschuldner zu einem Verlust führt;
 Handänderungen unter Ehegatten;
 Handänderungen bei Umstrukturierungen gemäss Art. 22 und 63 dieses Gesetzes.
+
+67
+
+640.000
+
+Kanton Appenzell Innerrhoden
 
 Art. 119 * Steuerberechnung und Steuerverwendung
 1
@@ -3352,12 +3645,6 @@ Die Organisation der kantonalen Steuerverwaltung wird durch die Standeskommissio
 aus und behandelt Beschwerden wegen Pflichtverletzung.
 3
 
-62
-
-Kanton Appenzell Innerrhoden
-
-640.000
-
 IX.B. Allgemeine Verfahrensgrundsätze
 Art. 121
 
@@ -3370,8 +3657,7 @@ Personen, die eine Verfügung treffen oder diese vorzubereiten haben, treten in 
 a)
 b)
 
-c)
-d)
+68
 
 in der Sache ein persönliches Interesse haben;
 selbst, Personen, die mit ihnen verheiratet sind, in eingetragener
@@ -3379,6 +3665,13 @@ Partnerschaft leben oder eine faktische Lebensgemeinschaft führen,
 ihre Verwandten und Verschwägerten in gerader Linie oder bis zum
 zweiten Grade in der Seitenlinie, Personen, sofern deren Ehegatten
 oder eingetragene Partner Geschwister sind, ihre Pflege- oder Stiefeltern oder ihre Pflege- und Stiefkinder an der Angelegenheit persönlich beteiligt sind;
+
+Kanton Appenzell Innerrhoden
+c)
+d)
+
+640.000
+
 Vertreter einer Partei sind oder für eine Partei in der gleichen Sache
 tätig waren;
 aus anderen Gründen in der Sache befangen erscheinen.
@@ -3410,12 +3703,8 @@ oder des Kantons gegeben ist. Fehlt eine solche Grundlage, ist eine Auskunft nur
 kann für bestimmte Auskünfte generelle Ermächtigungen erteilen.
 3
 
-63
-
-640.000
 Art. 123
 
-Kanton Appenzell Innerrhoden
 c. Amtshilfe
 
 Die Steuerbehörden erteilen den Steuerbehörden des Bundes und der
@@ -3426,6 +3715,12 @@ einem andern Kanton steuerpflichtig, so gibt die Veranlagungsbehörde der
 Steuerbehörde des andern Kantons Kenntnis von der Steuererklärung und
 von der Veranlagung. *
 1
+
+69
+
+640.000
+
+Kanton Appenzell Innerrhoden
 
 Die Verwaltungsbehörden, Strafuntersuchungsbehörden und Gerichte erteilen den Steuerbehörden ungeachtet einer allfälligen Geheimhaltungspflicht auf Verlangen aus ihren Akten Auskunft und geben ihnen die Daten
 weiter, die für die Durchführung dieses Gesetzes von Bedeutung sein können. *
@@ -3464,12 +3759,6 @@ Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, üben
 die nach diesem Gesetz dem Steuerpflichtigen zukommenden Verfahrensrechte und -pflichten gemeinsam aus.
 1
 
-64
-
-Kanton Appenzell Innerrhoden
-
-640.000
-
 Sie unterschreiben die Steuererklärung gemeinsam. Ist diese nur von einem der beiden Ehegatten unterzeichnet, wird dem nichtunterzeichnenden
 Ehegatten eine Frist eingeräumt. Nach deren unbenütztem Ablauf wird die
 vertragliche Vertretung unter Ehegatten angenommen.
@@ -3482,7 +3771,12 @@ ein Ehegatte innert Frist handelt.
 Sämtliche Verfügungen und Mitteilungen der Steuerbehörden an gemeinsam steuerpflichtige Ehegatten werden an diese gemeinsam gerichtet.
 4
 
+70
+
+Kanton Appenzell Innerrhoden
 Art. 125
+
+640.000
 
 3. Verfahrensrechte des Steuerpflichtigen
 a. Akteneinsicht
@@ -3518,12 +3812,8 @@ c. Eröffnung
 Verfügungen und Entscheide werden dem Steuerpflichtigen schriftlich eröffnet und müssen eine Rechtsmittelbelehrung enthalten, sofern sie anfechtbar sind.
 1
 
-65
-
-640.000
 Art. 128
 
-Kanton Appenzell Innerrhoden
 d. Vertretung
 
 Der Steuerpflichtige kann sich vor den mit dem Vollzug dieses Gesetzes
@@ -3539,8 +3829,12 @@ Die Steuerbehörden können von einem Steuerpflichtigen mit Wohnsitz
 oder Sitz im Ausland verlangen, dass er einen Vertreter in der Schweiz bezeichnet.
 3
 
+71
+
+640.000
 Art. 129
 
+Kanton Appenzell Innerrhoden
 4. Fristen
 
 Die gesetzlichen Fristen können nicht erstreckt werden. Für die Fristenberechnung gilt das kantonale Gesetz über den Fristenlauf.
@@ -3568,28 +3862,22 @@ b)
 c)
 3
 
+während eines Einsprache-, Beschwerde- oder Revisionsverfahrens;
+solange die Steuerforderung sichergestellt oder gestundet ist;
+solange weder der Steuerpflichtige noch der Mithaftende in der
+Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt haben.
+
 Die Verjährung beginnt neu mit:
 
 a)
 b)
 c)
+d)
 
-66
-
-während eines Einsprache-, Beschwerde- oder Revisionsverfahrens;
-solange die Steuerforderung sichergestellt oder gestundet ist;
-solange weder der Steuerpflichtige noch der Mithaftende in der
-Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt haben.
 jeder auf Feststellung oder Geltendmachung der Steuerforderung gerichteten Amtshandlung, die einem Steuerpflichtigen oder Mithaftenden zur Kenntnis gebracht wird;
 jeder ausdrücklichen Anerkennung der Steuerforderung durch den
 Steuerpflichtigen oder Mithaftenden;
 der Einreichung eines Erlassgesuches;
-
-Kanton Appenzell Innerrhoden
-d)
-
-640.000
-
 der Einleitung einer Strafverfolgung wegen vollendeter Steuerhinterziehung oder wegen Steuervergehens.
 
 Das Recht, eine Steuer zu veranlagen, ist 15 Jahre nach Ablauf der Steuerperiode auf jeden Fall verjährt.
@@ -3606,6 +3894,12 @@ rechtskräftig geworden ist.
 Stillstand und Unterbrechung der Verjährung richten sich nach Art. 130
 Abs. 2 und 3 dieses Gesetzes. *
 2
+
+72
+
+Kanton Appenzell Innerrhoden
+
+640.000
 
 Die Verjährung tritt in jedem Fall zehn Jahre nach Ablauf des Jahres ein, in
 dem die Steuern rechtskräftig festgesetzt worden sind.
@@ -3637,12 +3931,6 @@ Die Steuerpflichtigen werden durch öffentliche Bekanntgabe oder Zustellung des 
 zuständigen Behörde verlangen.
 1
 
-67
-
-640.000
-
-Kanton Appenzell Innerrhoden
-
 Der Steuerpflichtige muss das amtliche Formular für die Steuererklärung
 wahrheitsgetreu und vollständig ausfüllen, persönlich unterzeichnen und
 samt den vorgeschriebenen Beilagen fristgemäss der zuständigen Behörde
@@ -3661,12 +3949,19 @@ bb. Beilagen zur Steuererklärung
 Natürliche Personen müssen der Steuererklärung insbesondere beilegen:
 
 a)
+
+Lohnausweise über alle Einkünfte aus unselbständiger Erwerbs- oder
+Behördentätigkeit;
+
+73
+
+640.000
 b)
 c)
 d)
 
-Lohnausweise über alle Einkünfte aus unselbständiger Erwerbs- oder
-Behördentätigkeit;
+Kanton Appenzell Innerrhoden
+
 Ausweise über Bezüge als Mitglied der Verwaltung oder eines
 andern Organs einer juristischen Person;
 Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden;
@@ -3674,11 +3969,15 @@ Bescheinigungen über geleistete Beiträge an Einrichtungen der
 beruflichen Vorsorge und an ihr gleichgestellten anderen Vorsorgeformen, sofern diese nicht mit dem Lohnausweis bescheinigt sind.
 
 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit
-und juristische Personen müssen der Steuererklärung die unterzeichneten
-Jahresrechnungen der Steuerperiode oder, wenn sie nach Obligationenrecht
-nicht zur Führung von Geschäftsbüchern verpflichtet sind, Aufstellungen
-über Aktiven und Passiven, Einnahmen und Ausgaben sowie Privatentnahmen und Privateinlagen beilegen.
+und juristische Personen müssen der Steuererklärung beilegen: *
 2
+
+a) *
+b) *
+
+die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode; oder
+bei vereinfachter Buchführung nach Art. 957 Abs. 2 OR: Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie
+über Privatentnahmen und -einlagen der Steuerperiode.
 
 Art. 135
 
@@ -3693,14 +3992,11 @@ schriftlich Auskunft erteilen, Geschäftsbücher, Belege und weitere Bescheinigu
 
 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit
 und juristische Personen müssen Urkunden und sonstige Belege, die mit ihrer Tätigkeit in Zusammenhang stehen, während zehn Jahren aufbewahren.
+Die Art und Weise der Führung und der Aufbewahrung der Dokumente nach
+Art. 134 Abs. 2 dieses Gesetzes richtet sich nach den Art. 957−958f OR. *
 3
 
-68
-
-Kanton Appenzell Innerrhoden
 Art. 136
-
-640.000
 
 c. Bescheinigungspflicht Dritter
 
@@ -3710,14 +4006,21 @@ Gegenüber dem Steuerpflichtigen sind zur Ausstellung schriftlicher Bescheinigun
 a)
 b)
 c)
-d)
 
-e)
+74
 
 Arbeitgeber über ihre Leistungen an Arbeitnehmer;
 Gläubiger und Schuldner über Bestand, Höhe, Verzinsung und Sicherstellung von Forderungen;
 Versicherer über den Rückkaufswert von Versicherungen und über
 die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen;
+
+Kanton Appenzell Innerrhoden
+d)
+
+e)
+
+640.000
+
 Treuhänder, Vermögensverwalter, Pfandgläubiger, Beauftragte und
 andere Personen, die Vermögen des Steuerpflichtigen in Besitz oder
 in Verwaltung haben oder hatten, über diese Vermögen und seine Erträgnisse;
@@ -3746,22 +4049,15 @@ Den Veranlagungsbehörden müssen für jede Steuerperiode eine Bescheinigung ein
 a)
 
 b)
-
-juristische Personen über die den Mitgliedern der Verwaltung und
-anderer Organe ausgerichteten Leistungen; Stiftungen reichen zusätzlich eine Bescheinigung über die ihren Begünstigten erbrachten
-Leistungen ein;
-Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Vorsorgenehmern oder Begünstigten erbrachten Leistungen;
-
-69
-
-640.000
 c)
 
 d) *
 2
 
-Kanton Appenzell Innerrhoden
-
+juristische Personen über die den Mitgliedern der Verwaltung und
+anderer Organe ausgerichteten Leistungen; Stiftungen reichen zusätzlich eine Bescheinigung über die ihren Begünstigten erbrachten
+Leistungen ein;
+Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Vorsorgenehmern oder Begünstigten erbrachten Leistungen;
 einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Teilhaber von Bedeutung sind,
 insbesondere über ihren Anteil an Einkommen und Vermögen der
 Gesellschaft.
@@ -3775,8 +4071,12 @@ Verhältnisse einreichen, die für die Besteuerung des direkten Grundbesitzes
 und dessen Erträge massgeblich sind. *
 3
 
+75
+
+640.000
 Art. 139
 
+Kanton Appenzell Innerrhoden
 2. Veranlagung
 a. Im Allgemeinen
 aa. Durchführung
@@ -3806,12 +4106,7 @@ Das Veranlagungsverfahren ist kostenfrei. Art. 132 Abs. 2 dieses Gesetzes
 bleibt vorbehalten.
 3
 
-70
-
-Kanton Appenzell Innerrhoden
 Art. 141
-
-640.000
 
 b. Erbschafts- und Schenkungssteuern
 
@@ -3822,6 +4117,12 @@ das Erbeninventar als Steuererklärung im Sinne von Art. 133 dieses Gesetzes aus
 hin verlängert werden. Wird das Erbeninventar nicht von allen Erben oder
 nur von einem Vermächtnisnehmer, vom Willensvollstrecker, vom Erbschaftsverwalter oder vom Erbenvertreter unterzeichnet, wird die vertragliche Vertretung für die nicht unterzeichnenden Erben angenommen. *
 1
+
+76
+
+Kanton Appenzell Innerrhoden
+
+640.000
 
 Willensvollstrecker und Erbschaftsverwalter gelten als Inhaber einer Vertretungsvollmacht des Steuerpflichtigen, für den sie handeln. Sind mehrere Erben am gleichen Nachlass beteiligt, haben sie einen gemeinsamen Vertreter
 zu bestimmen.
@@ -3847,12 +4148,8 @@ eine Aufstellung mit Belegen über die geltend gemachten Aufwendungen
 einzureichen. Diese Frist ist erstreckbar. Bei Veräusserungen ohne Grundbucheintrag hat der Steuerpflichtige die Steuererklärung unaufgefordert einzureichen.
 1
 
-71
-
-640.000
 Art. 143
 
-Kanton Appenzell Innerrhoden
 3. Einsprache
 a. Voraussetzungen
 
@@ -3870,8 +4167,12 @@ Eine Veranlagung nach pflichtgemässem Ermessen kann der Steuerpflichtige nur we
 begründen und muss allfällige Beweismittel nennen.
 3
 
+77
+
+640.000
 Art. 144
 
+Kanton Appenzell Innerrhoden
 b. Verfahren
 
 Im Einspracheverfahren hat die Veranlagungsbehörde die gleichen Befugnisse wie im Veranlagungsverfahren.
@@ -3900,12 +4201,6 @@ Das Einspracheverfahren ist kostenfrei. Art. 132 Abs. 2 dieses Gesetzes
 bleibt vorbehalten. *
 3
 
-72
-
-Kanton Appenzell Innerrhoden
-
-640.000
-
 IX.D. Verfahren bei der Erhebung der Quellensteuer
 Art. 146 * 1. Verfahrenspflichten
 a. Des Schuldners der steuerbaren Leistung und des Steuerpflichtigen
@@ -3914,9 +4209,23 @@ der Quellensteuer unterliegende Leistungen ausrichtet.
 1
 
 Der Steuerpflichtige und der Schuldner der steuerbaren Leistung müssen
-der Veranlagungsbehörde auf Verlangen über die für die Erhebung der
-Quellensteuer massgebenden Verhältnisse mündlich oder schriftlich Auskunft erteilen. Die Art. 132–138 dieses Gesetzes gelten sinngemäss.
+der Steuerbehörde auf Verlangen über die für die Erhebung der Quellensteuer massgebenden Verhältnisse mündlich oder schriftlich Auskunft erteilen. Die Art. 132–138 dieses Gesetzes gelten sinngemäss. *
 2
+
+78
+
+Kanton Appenzell Innerrhoden
+
+640.000
+
+Die Steuerbehörde kann von einem Steuerpflichtigen mit Wohnsitz oder
+Sitz im Ausland verlangen, dass er einen Vertreter in der Schweiz bezeichnet. *
+3
+
+Personen, die nach Art. 90a dieses Gesetzes eine nachträgliche ordentliche Veranlagung beantragen, müssen die erforderlichen Unterlagen einreichen und eine Zustelladresse in der Schweiz bezeichnen. Wird keine Zustelladresse bezeichnet oder verliert die Zustelladresse während des Veranlagungsverfahrens ihre Gültigkeit, so gewährt die Steuerbehörde dem Steuerpflichtigen eine angemessene Frist für die Bezeichnung einer gültigen Zustelladresse. Läuft diese Frist unbenutzt ab, so tritt die Quellensteuer an die
+Stelle der im ordentlichen Verfahren zu veranlagenden Steuern des Bundes,
+des Kantons, des Bezirks und der Gemeinden. *
+4
 
 Art. 146bis *b. Der AHV-Ausgleichskasse
 Bei Quellensteuern auf kleinen Arbeitsentgelten aus unselbständiger Erwerbstätigkeit hat die AHV-Ausgleichskasse
@@ -3932,33 +4241,49 @@ Bezugsprovision der Steuerbehörde des Kantons zu überweisen, in
 dem der steuerpflichtige Arbeitnehmer wohnt.
 
 Art. 147
+1
 
 2. Verfügung und Rechtsmittel
 
-Ist der Steuerpflichtige oder der Schuldner der steuerbaren Leistung mit
-dem Steuerabzug oder der Steuerberechnung nicht einverstanden, so kann
-er bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres von der Veranlagungsbehörde eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.
-1
+…*
+
+Der Steuerpflichtige kann von der Steuerbehörde bis am 31. März des
+auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über
+Bestand und Umfang der Steuerpflicht verlangen, wenn er: *
+1bis
+
+a)
+b)
+
+mit dem Quellensteuerabzug gemäss Bescheinigung nach Art. 92
+Abs. 1 lit. b dieses Gesetzes nicht einverstanden ist; oder
+die Bescheinigung nach Art. 92 Abs. 1 lit. b dieses Gesetzes vom
+Arbeitgeber nicht erhalten hat.
+
+Der Schuldner der steuerbaren Leistung kann von der Steuerbehörde bis
+am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine
+Verfügung über Bestand und Umfang der Steuerpflicht verlangen. *
+1ter
 
 Gegen eine Verfügung über die Quellensteuer können der Steuerpflichtige
 und der Schuldner der steuerbaren Leistung Einsprache nach Art. 143 dieses Gesetzes erheben. *
 2
 
+79
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
 Der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
 3
 
-73
-
-640.000
 Art. 148
 
-Kanton Appenzell Innerrhoden
 3. Nachforderung und Rückerstattung
 
 Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder
-ungenügend vorgenommen, so verpflichtet ihn die Veranlagungsbehörde zur
-Nachzahlung. Der Rückgriff des Schuldners auf den Steuerpflichtigen bleibt
-vorbehalten.
+ungenügend vorgenommen, so verpflichtet ihn die Steuerbehörde zur Nachzahlung. Der Rückgriff des Schuldners auf den Steuerpflichtigen bleibt vorbehalten. *
 1
 
 Die Steuerbehörde kann den Steuerpflichtigen zur Nachzahlung der von
@@ -3969,6 +4294,10 @@ nicht oder nicht vollständig gekürzt ausbezahlt worden ist und ein Nachbezug b
 Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug
 vorgenommen, so muss er die Differenz dem Steuerpflichtigen zurückzahlen. *
 3
+
+Ergibt sich erst nach der Ablieferung, dass eine zu hohe Steuer abgezogen
+worden ist, so kann die Steuerbehörde den Differenzbetrag dem Steuerpflichtigen direkt zurückzahlen. *
+4
 
 IX.E. Beschwerdeverfahren
 Art. 149 * Verwaltungsgerichtsbeschwerde
@@ -3986,7 +4315,13 @@ an die Begehren der Parteien gebunden.
 
 4
 
+80
+
 Die Gerichtsferien gelten nicht.
+
+Kanton Appenzell Innerrhoden
+
+640.000
 
 IX.F. Änderung rechtskräftiger Verfügungen und Entscheide
 Art. 150
@@ -3998,12 +4333,6 @@ Eine rechtskräftige Verfügung kann auf Antrag oder von Amtes wegen zugunsten d
 1
 
 a)
-
-74
-
-wenn erhebliche Tatsachen oder entscheidende Beweismittel entdeckt werden;
-
-Kanton Appenzell Innerrhoden
 b)
 
 c)
@@ -4011,8 +4340,7 @@ d)
 
 e) *
 
-640.000
-
+wenn erhebliche Tatsachen oder entscheidende Beweismittel entdeckt werden;
 wenn die erkennende Behörde erhebliche Tatsachen oder entscheidende Beweismittel, die ihr bekannt waren oder bekannt sein mussten, ausser acht gelassen oder in anderer Weise wesentliche Verfahrensgrundsätze verletzt hat;
 wenn ein Verbrechen oder ein Vergehen die Verfügung beeinflusst
 hat;
@@ -4042,8 +4370,12 @@ und wie neu zu entscheiden sei.
 Die Beweismittel für die Revisionsgründe sowie für die Fristeinhaltung sollen dem Revisionsbegehren beigelegt oder, sofern dies nicht möglich ist, genau bezeichnet werden.
 4
 
+81
+
+640.000
 Art. 151
 
+Kanton Appenzell Innerrhoden
 b. Verfahren und Entscheid
 
 Für die Behandlung des Revisionsbegehrens ist die Behörde zuständig,
@@ -4053,12 +4385,6 @@ welche die frühere Verfügung erlassen hat. Erachtet die Behörde das Revisions
 Gegen die Abweisung des Revisionsbegehrens und gegen den neuen Entscheid können die gleichen Rechtsmittel wie gegen die frühere Verfügung
 ergriffen werden.
 2
-
-75
-
-640.000
-
-Kanton Appenzell Innerrhoden
 
 Im Übrigen sind die Vorschriften über das Verfahren anwendbar, in dem
 die frühere Verfügung ergangen ist.
@@ -4099,16 +4425,17 @@ Ablauf der Steuerperiode, für die eine Veranlagung zu Unrecht unterblieben
 oder eine rechtskräftige Veranlagung unvollständig ist.
 1
 
+82
+
+Kanton Appenzell Innerrhoden
+
+640.000
+
 Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach Ablauf der
 Steuerperiode, auf die sie sich bezieht.
 2
 
-76
-
-Kanton Appenzell Innerrhoden
 Art. 155
-
-640.000
 
 c. Verfahren
 
@@ -4150,7 +4477,7 @@ amtlich oder konkursamtlich liquidiert wird.
 Willensvollstrecker und Erbschaftsverwalter können um vereinfachte Nachbesteuerung ersuchen.
 4
 
-77
+83
 
 640.000
 
@@ -4200,7 +4527,7 @@ die Steuerperiode vom Kalenderjahr ab, wird sie im Kalenderjahr, in dem die
 Steuerperiode endet, zugestellt. Vorbehalten bleibt Art. 165 dieses Gesetzes. *
 1
 
-78
+84
 
 Kanton Appenzell Innerrhoden
 
@@ -4251,7 +4578,7 @@ ist vor dem Eintrag zu hinterlegen. Die Steuer für eine rückgängiggemachte
 Veräusserung wird ohne Zins zurückerstattet.
 4
 
-79
+85
 
 640.000
 
@@ -4301,7 +4628,7 @@ Zinsen und Kosten sowie Verfügungen über provisorische Rechnungen sind
 gemäss Art. 80 Abs. 2 SchKG vollstreckbaren gerichtlichen Urteilen gleichgestellt.
 2
 
-80
+86
 
 Kanton Appenzell Innerrhoden
 Art. 164
@@ -4349,7 +4676,7 @@ wie aussergewöhnliche Belastung durch den Unterhalt der Familie, andauernde Arb
 die deshalb in Not geraten sind, können geschuldete Steuern ganz oder teilweise erlassen werden. Erlassgesuche sind innert der Zahlungsfrist schriftlich begründet mit den nötigen Beweismitteln der Bezugsstelle einzureichen. *
 1
 
-81
+87
 
 640.000
 
@@ -4398,7 +4725,7 @@ Verschulden bis auf das Dreifache erhöht werden.
 
 3
 
-82
+88
 
 …*
 
@@ -4450,7 +4777,7 @@ an und sind die Voraussetzungen nach Art. 169bis Abs. 1 lit. a und b dieses
 Gesetzes erfüllt, wird von einer Strafverfolgung abgesehen. Die Solidarhaftung entfällt. *
 3
 
-83
+89
 
 640.000
 
@@ -4501,7 +4828,7 @@ Die Bestrafung der handelnden Organe oder Vertreter nach Art. 171 dieses
 Gesetzes bleibt vorbehalten. *
 3
 
-84
+90
 
 Kanton Appenzell Innerrhoden
 
@@ -4557,7 +4884,7 @@ Nach Beendigung der Steuerpflicht einer juristischen Person in der
 Schweiz kann keine Selbstanzeige mehr eingereicht werden.
 6
 
-85
+91
 
 640.000
 Art. 176
@@ -4609,7 +4936,7 @@ Im Untersuchungsverfahren vor der Steuerbehörde sind die im Veranlagungsverfahr
 Steuerpflichtigen und die Mitwirkungspflichten von Drittpersonen und Amtsstellen sinngemäss anwendbar.
 1
 
-86
+92
 
 Kanton Appenzell Innerrhoden
 
@@ -4662,7 +4989,7 @@ Hält die Kantonale Steuerverwaltung am Strafbefehl fest, überweist sie die
 Akten unverzüglich dem Verwaltungsgericht zur Durchführung des Hauptverfahrens.
 2
 
-87
+93
 
 640.000
 3
@@ -4707,7 +5034,7 @@ auch in den Fällen nach Art. 171 Abs. 3 und Art. 175bis Abs. 3 und 4 dieses
 Gesetzes angewendet. *
 3
 
-88
+94
 
 Kanton Appenzell Innerrhoden
 Art. 183
@@ -4758,7 +5085,7 @@ zu Ende gehende Steuerperiode. Veranlagungen bis und mit Steuerjahr
 2 dieses Artikels. *
 1
 
-89
+95
 
 640.000
 
@@ -4810,7 +5137,7 @@ Für die Berechnung der ergänzenden Vermögenssteuer gemäss Art. 43
 dieses Gesetzes gilt als frühester Zeitpunkt der 1. Januar 2001.
 1
 
-90
+96
 
 Kanton Appenzell Innerrhoden
 Art. 192
@@ -4852,7 +5179,7 @@ nach neuem Recht veranlagt.
 Im Jahr 2001 muss eine nach altem Recht ausgefüllte Steuererklärung eingereicht werden. Sie kann bei der Festlegung des Steuerbetrages der provisorischen Steuerrechnung berücksichtigt werden.
 2
 
-91
+97
 
 640.000
 Art. 194
@@ -4898,7 +5225,7 @@ Art. 195
 Das Verfahren und die Zuständigkeiten für den Steuerbezug der Steuerjahre bis und mit 2000 richten sich vollumfänglich nach bisherigem Recht.
 1
 
-92
+98
 
 Kanton Appenzell Innerrhoden
 
@@ -4929,13 +5256,46 @@ Art. 195quater * Besteuerung nach dem Aufwand
 Für Personen, die am 1. Januar 2015 nach dem Aufwand besteuert werden, gilt während fünf Jahren weiterhin Art. 17 dieses Gesetzes in der bisherigen Fassung.
 1
 
+99
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
+XII.Cter. Übergangsbestimmung der Revision vom 26. April
+2020 *
+Art. 195quinquies *
+
+Sondersatz
+
+Wurden juristische Personen vor dem Inkrafttreten dieser Revision nach
+Art. 69 oder Art. 70 dieses Gesetzes besteuert oder lag eine Betriebsstätte
+nach Art. 54 Abs. 1 Satz 2 dieses Gesetzes vor, so werden die am 1. Januar
+2020 bestehenden stillen Reserven einschliesslich des selbst geschaffenen
+Mehrwerts, soweit diese bisher nicht steuerbar gewesen wären, im Falle ihrer Realisation innert den nächsten fünf Jahren zu einem Satz von 2 Prozent
+gesondert besteuert.
+1
+
+Die Höhe der am 1. Januar 2020 von der juristischen Person geltend gemachten stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts
+ist von der Veranlagungsbehörde mittels Verfügung festzusetzen.
+2
+
+Abschreibungen auf stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts, die bei Ende der Besteuerung nach Art. 69 oder Art. 70 dieses Gesetzes aufgedeckt wurden, werden in die Berechnung nach Art. 65ter
+dieses Gesetzes einbezogen.
+3
+
+Art. 195sexies * Gratiskapitalerhöhungen
+Gratisaktien, Gratisnennwerterhöhungen und dergleichen, deren Ausgabe
+bis zum 31. Dezember 2020 stattgefunden hat, werden im Zeitpunkt der Kapitalrückzahlung besteuert.
+1
+
 XII.D. Inkrafttreten
 Art. 196
 Dieses Gesetz tritt nach Annahme durch die Landsgemeinde am 1. Januar
 2001 in Kraft.
 1
 
-93
+100
 
 640.000
 
@@ -5262,11 +5622,12 @@ geändert
 
 -
 
-94
+101
 
 640.000
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -5617,12 +5978,11 @@ geändert
 
 -
 
-95
+102
 
 640.000
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -5973,11 +6333,12 @@ geändert
 
 -
 
-96
+103
 
 640.000
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -6328,12 +6689,11 @@ geändert
 
 -
 
-97
+104
 
 640.000
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -6684,11 +7044,12 @@ aufgehoben
 
 -
 
-98
+105
 
 640.000
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -7039,12 +7400,11 @@ geändert
 
 -
 
-99
+106
 
 640.000
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -7395,11 +7755,12 @@ eingefügt
 
 -
 
-100
+107
 
 640.000
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -7750,12 +8111,11 @@ geändert
 
 -
 
-101
+108
 
 640.000
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -7806,7 +8166,1136 @@ geändert
 
 -
 
-102
+23.08.2020
+
+01.01.2021
+
+Art. 7 Abs. 1, b)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 7 Abs. 1, c)
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 7 Abs. 2, g)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 22ter
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 22quater
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 23 Abs. 1, c)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 23 Abs. 1bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 23 Abs. 3
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 23 Abs. 4
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 23 Abs. 5
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 23 Abs. 6
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 23 Abs. 7
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 23bis Abs. 1, b)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 26 Abs. 1, e)
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 27 Abs. 1, k)
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 27 Abs. 1, l)
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 27 Abs. 1, n)
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 27 Abs. 1, o)
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 27 Abs. 1, p)
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 27 Abs. 1, q)
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 32bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 34 Abs. 2
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 34 Abs. 2bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 35 Abs. 1, k)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 35 Abs. 1, m)
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 35 Abs. 3
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 38 Abs. 1, 9.
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 38 Abs. 1, 10.
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 38 Abs. 1, 11.
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 38 Abs. 1, 12.
+
+geändert
+
+2020-58
+
+109
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+23.08.2020
+
+01.01.2021
+
+Art. 38 Abs. 1, 13.
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 38 Abs. 4
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 42 Abs. 2
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 45 Abs. 4
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 53 Abs. 1, c)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 53 Abs. 1, d)
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 53 Abs. 2, b)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 54 Abs. 1
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 60 Abs. 1, c)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 60bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 60ter
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 63 Abs. 3, b)
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 63bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 63
+
+ter
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 65bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 65ter
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 67 Abs. 2
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 68 Abs. 7
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 68bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 69
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 70
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 73 Abs. 1
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 73 Abs. 1bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 75 Abs. 1
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 75 Abs. 1, a)
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 75 Abs. 1, b)
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 80 Abs. 1
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 80 Abs. 2
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 81 Abs. 2, a)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 81 Abs. 2, b)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 81 Abs. 2, c)
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 82 Abs. 4
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 82 Abs. 5
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 83bis
+
+eingefügt
+
+2020-58
+
+110
+
+640.000
+
+Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+23.08.2020
+
+01.01.2021
+
+Art. 84
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 84bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 84ter
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Titel IV.B.
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 85 Abs. 1, b)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 85 Abs. 1, c)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 85 Abs. 1bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 85 Abs. 1ter
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 85 Abs. 2
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 85 Abs. 3
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 86 Abs. 1
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 86 Abs. 3
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 86 Abs. 3, a)
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 86 Abs. 3, b)
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 86 Abs. 4
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 89bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 89ter
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 91 Abs. 1
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 92 Abs. 1, d)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 92 Abs. 1, e)
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 92 Abs. 3
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 92 Abs. 3bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 92 Abs. 3ter
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 93
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 93bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 93ter
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 108 Abs. 1, f)
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 108 Abs. 1, g)
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 111
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 134 Abs. 2
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 134 Abs. 2, a)
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 134 Abs. 2, b)
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 135 Abs. 3
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 146 Abs. 2
+
+geändert
+
+2020-58
+
+111
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+23.08.2020
+
+01.01.2021
+
+Art. 146 Abs. 3
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 146 Abs. 4
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 147 Abs. 1
+
+aufgehoben
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 147 Abs. 1bis
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 147 Abs. 1ter
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 148 Abs. 1
+
+geändert
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 148 Abs. 4
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Titel XII.Cter.
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 195quinquies
+
+eingefügt
+
+2020-58
+
+23.08.2020
+
+01.01.2021
+
+Art. 195sexies
+
+eingefügt
+
+2020-58
+
+112
 
 640.000
 
@@ -7903,6 +9392,26 @@ geändert
 
 -
 
+Art. 7 Abs. 1, b)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 7 Abs. 1, c)
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
 Art. 7 Abs. 2, b)
 
 29.04.2012
@@ -7912,6 +9421,16 @@ Art. 7 Abs. 2, b)
 geändert
 
 -
+
+Art. 7 Abs. 2, g)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
 
 Art. 8 Abs. 2
 
@@ -8103,6 +9622,22 @@ geändert
 
 -
 
+113
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 20
 
 29.04.2012
@@ -8132,22 +9667,6 @@ Art. 20bis
 eingefügt
 
 -
-
-103
-
-640.000
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 20ter
 
@@ -8239,6 +9758,28 @@ eingefügt
 
 -
 
+Art. 22ter
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 22
+
+quater
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
 Art. 23 Abs. 1, a)
 
 30.04.2006
@@ -8269,6 +9810,16 @@ geändert
 
 -
 
+Art. 23 Abs. 1, c)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
 Art. 23 Abs. 1, e)
 
 25.04.2010
@@ -8279,9 +9830,67 @@ geändert
 
 -
 
-Art. 23
+Art. 23 Abs. 1bis
 
-bis
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 23 Abs. 3
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 23 Abs. 4
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 23 Abs. 5
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 23 Abs. 6
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 23 Abs. 7
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 23bis
 
 25.04.2010
 
@@ -8290,6 +9899,16 @@ bis
 eingefügt
 
 -
+
+Art. 23bis Abs. 1, b)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
 
 Art. 24 Abs. 2
 
@@ -8331,6 +9950,16 @@ geändert
 
 -
 
+Art. 26 Abs. 1, e)
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
+
 Art. 27 Abs. 1, c)
 
 25.04.2004
@@ -8350,6 +9979,21 @@ Art. 27 Abs. 1, d)
 geändert
 
 -
+
+114
+
+640.000
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 27 Abs. 1, f)
 
@@ -8381,6 +10025,16 @@ geändert
 
 -
 
+Art. 27 Abs. 1, k)
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
+
 Art. 27 Abs. 1, l)
 
 27.04.2014
@@ -8391,6 +10045,16 @@ geändert
 
 -
 
+Art. 27 Abs. 1, l)
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
+
 Art. 27 Abs. 1, m)
 
 27.04.2014
@@ -8400,6 +10064,46 @@ Art. 27 Abs. 1, m)
 eingefügt
 
 -
+
+Art. 27 Abs. 1, n)
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 27 Abs. 1, o)
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 27 Abs. 1, p)
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 27 Abs. 1, q)
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
 
 Art. 28 Abs. 1
 
@@ -8491,20 +10195,15 @@ aufgehoben
 
 -
 
-104
+Art. 32bis
 
-640.000
+23.08.2020
 
-Kanton Appenzell Innerrhoden
-Element
+01.01.2021
 
-Beschluss
+eingefügt
 
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
+2020-58
 
 Art. 33 Abs. 3
 
@@ -8515,6 +10214,26 @@ Art. 33 Abs. 3
 eingefügt
 
 -
+
+Art. 34 Abs. 2
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 34 Abs. 2bis
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
 
 Art. 35 Abs. 1
 
@@ -8556,6 +10275,16 @@ eingefügt
 
 -
 
+Art. 35 Abs. 1, k)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
 Art. 35 Abs. 1, l)
 
 29.04.2012
@@ -8576,6 +10305,16 @@ eingefügt
 
 -
 
+Art. 35 Abs. 1, m)
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
+
 Art. 35 Abs. 1, n)
 
 24.04.2016
@@ -8585,6 +10324,32 @@ Art. 35 Abs. 1, n)
 eingefügt
 
 -
+
+Art. 35 Abs. 3
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+115
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 36
 
@@ -8655,6 +10420,56 @@ Art. 37 Abs. 1
 geändert
 
 -
+
+Art. 38 Abs. 1, 9.
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 38 Abs. 1, 10.
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 38 Abs. 1, 11.
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 38 Abs. 1, 12.
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 38 Abs. 1, 13.
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
 
 Art. 38 Abs. 2
 
@@ -8705,6 +10520,16 @@ Art. 38 Abs. 4
 geändert
 
 -
+
+Art. 38 Abs. 4
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
 
 Art. 39bis
 
@@ -8786,6 +10611,16 @@ geändert
 
 -
 
+Art. 42 Abs. 2
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
 Art. 42 Abs. 4
 
 29.04.2012
@@ -8846,12 +10681,21 @@ eingefügt
 
 -
 
-105
+Art. 45 Abs. 4
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+116
 
 640.000
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -8932,6 +10776,36 @@ geändert
 
 -
 
+Art. 53 Abs. 1, c)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 53 Abs. 1, d)
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 53 Abs. 2, b)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
 Art. 53 Abs. 3
 
 25.04.2004
@@ -8941,6 +10815,16 @@ Art. 53 Abs. 3
 geändert
 
 -
+
+Art. 54 Abs. 1
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
 
 Art. 54 Abs. 2
 
@@ -9052,6 +10936,16 @@ aufgehoben
 
 -
 
+Art. 60 Abs. 1, c)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
 Art. 60 Abs. 2
 
 25.04.2004
@@ -9071,6 +10965,26 @@ Art. 60 Abs. 3
 geändert
 
 -
+
+Art. 60bis
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 60ter
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
 
 Art. 61
 
@@ -9122,6 +11036,52 @@ geändert
 
 -
 
+Art. 63 Abs. 3, b)
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
+
+117
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. 63bis
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 63ter
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
 Art. 64 Abs. 2
 
 25.04.2004
@@ -9172,6 +11132,26 @@ geändert
 
 -
 
+Art. 65bis
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 65ter
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
 Art. 66
 
 25.04.2004
@@ -9202,21 +11182,6 @@ eingefügt
 
 -
 
-106
-
-640.000
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
 Art. 67
 
 30.04.2006
@@ -9236,6 +11201,16 @@ Art. 67
 geändert
 
 -
+
+Art. 67 Abs. 2
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
 
 Art. 68
 
@@ -9257,6 +11232,36 @@ geändert
 
 -
 
+Art. 68 Abs. 7
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 68bis
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 69
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
+
 Art. 69 Abs. 2, d)
 
 25.04.2004
@@ -9276,6 +11281,16 @@ Art. 69 Abs. 3
 geändert
 
 -
+
+Art. 70
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
 
 Art. 70 Abs. 1, a)
 
@@ -9347,6 +11362,26 @@ geändert
 
 -
 
+Art. 73 Abs. 1
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 73 Abs. 1bis
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
 Art. 74 Abs. 1, b)
 
 25.04.2010
@@ -9367,6 +11402,21 @@ geändert
 
 -
 
+118
+
+640.000
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 75
 
 30.04.2006
@@ -9376,6 +11426,36 @@ Art. 75
 geändert
 
 -
+
+Art. 75 Abs. 1
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 75 Abs. 1, a)
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
+
+Art. 75 Abs. 1, b)
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
 
 Art. 75 Abs. 3
 
@@ -9437,6 +11517,26 @@ geändert
 
 -
 
+Art. 80 Abs. 1
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 80 Abs. 2
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
 Art. 81 Abs. 2, a)
 
 29.04.2012
@@ -9446,6 +11546,36 @@ Art. 81 Abs. 2, a)
 geändert
 
 -
+
+Art. 81 Abs. 2, a)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 81 Abs. 2, b)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 81 Abs. 2, c)
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
 
 Art. 82 Abs. 4
 
@@ -9457,6 +11587,46 @@ geändert
 
 -
 
+Art. 82 Abs. 4
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 82 Abs. 5
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 83bis
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 84
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
+
 Art. 84 Abs. 1
 
 25.04.2004
@@ -9466,6 +11636,46 @@ Art. 84 Abs. 1
 geändert
 
 -
+
+Art. 84bis
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 84ter
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Titel IV.B.
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 85 Abs. 1, b)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
 
 Art. 85 Abs. 1, c)
 
@@ -9477,6 +11687,36 @@ eingefügt
 
 -
 
+Art. 85 Abs. 1, c)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 85 Abs. 1bis
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 85 Abs. 1ter
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
 Art. 85 Abs. 2
 
 25.04.2004
@@ -9487,6 +11727,52 @@ geändert
 
 -
 
+Art. 85 Abs. 2
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 85 Abs. 3
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 86 Abs. 1
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+119
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 86 Abs. 2
 
 25.04.2004
@@ -9496,6 +11782,46 @@ Art. 86 Abs. 2
 geändert
 
 -
+
+Art. 86 Abs. 3
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 86 Abs. 3, a)
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 86 Abs. 3, b)
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 86 Abs. 4
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
 
 Art. 87 Abs. 1
 
@@ -9527,6 +11853,26 @@ geändert
 
 -
 
+Art. 89bis
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 89ter
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
 Art. 90
 
 25.04.2004
@@ -9557,23 +11903,7 @@ eingefügt
 
 -
 
-107
-
-640.000
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Art. 90ter
+Art. 90
 
 25.04.2010
 
@@ -9603,6 +11933,16 @@ geändert
 
 -
 
+Art. 91 Abs. 1
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
 Art. 92 Abs. 1, d)
 
 29.04.2012
@@ -9612,6 +11952,26 @@ Art. 92 Abs. 1, d)
 eingefügt
 
 -
+
+Art. 92 Abs. 1, d)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 92 Abs. 1, e)
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
 
 Art. 92 Abs. 3
 
@@ -9623,6 +11983,36 @@ geändert
 
 -
 
+Art. 92 Abs. 3
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 92 Abs. 3bis
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 92 Abs. 3ter
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
 Art. 92 Abs. 4
 
 25.04.2010
@@ -9632,6 +12022,36 @@ Art. 92 Abs. 4
 geändert
 
 -
+
+Art. 93
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
+
+Art. 93bis
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 93ter
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
 
 Art. 97 Abs. 2
 
@@ -9692,6 +12112,23 @@ Art. 103
 geändert
 
 -
+
+120
+
+ter
+
+640.000
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 103 Abs. 1, b)
 
@@ -9763,6 +12200,26 @@ geändert
 
 -
 
+Art. 108 Abs. 1, f)
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 108 Abs. 1, g)
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
 Art. 109 Abs. 3
 
 25.04.2004
@@ -9812,6 +12269,16 @@ Art. 110 Abs. 2
 geändert
 
 -
+
+Art. 111
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
 
 Art. 113 Abs. 2
 
@@ -9913,21 +12380,6 @@ eingefügt
 
 -
 
-108
-
-640.000
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
 Art. 128 Abs. 2
 
 25.04.2004
@@ -9947,6 +12399,46 @@ Art. 131 Abs. 2
 geändert
 
 -
+
+Art. 134 Abs. 2
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 134 Abs. 2, a)
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 134 Abs. 2, b)
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 135 Abs. 3
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
 
 Art. 138 Abs. 1, d)
 
@@ -9977,6 +12469,22 @@ Art. 138 Abs. 3
 geändert
 
 -
+
+121
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 141 Abs. 1
 
@@ -10018,6 +12526,36 @@ geändert
 
 -
 
+Art. 146 Abs. 2
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
+Art. 146 Abs. 3
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 146 Abs. 4
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
 Art. 146bis
 
 25.04.2010
@@ -10027,6 +12565,36 @@ Art. 146bis
 eingefügt
 
 -
+
+Art. 147 Abs. 1
+
+23.08.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-58
+
+Art. 147 Abs. 1bis
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 147 Abs. 1ter
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
 
 Art. 147 Abs. 2
 
@@ -10038,6 +12606,16 @@ geändert
 
 -
 
+Art. 148 Abs. 1
+
+23.08.2020
+
+01.01.2021
+
+geändert
+
+2020-58
+
 Art. 148 Abs. 3
 
 25.04.2004
@@ -10047,6 +12625,16 @@ Art. 148 Abs. 3
 geändert
 
 -
+
+Art. 148 Abs. 4
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
 
 Art. 149
 
@@ -10238,6 +12826,21 @@ aufgehoben
 
 -
 
+122
+
+640.000
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 169bis
 
 25.04.2010
@@ -10267,22 +12870,6 @@ Art. 172
 geändert
 
 -
-
-109
-
-640.000
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 173
 
@@ -10594,6 +13181,22 @@ geändert
 
 -
 
+123
+
+640.000
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 191
 
 25.04.2004
@@ -10623,21 +13226,6 @@ Titel XII.C.
 eingefügt
 
 -
-
-110
-
-640.000
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 195bis
 
@@ -10679,4 +13267,34 @@ eingefügt
 
 -
 
-111
+Titel XII.Cter.
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 195quinquies
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+Art. 195sexies
+
+23.08.2020
+
+01.01.2021
+
+eingefügt
+
+2020-58
+
+124
