@@ -3,2298 +3,451 @@ jurisdiction: "SG"
 number: "871.1"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/185339/de"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/871.1/versions/3022/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14241"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 871.1
 
-Gesetz
-über den Feuerschutz
-vom 18. Juni 1968 (Stand 1. Januar 2017)
+Gesetz<br>über den Feuerschutz
 
-Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft der Regierung vom 31. Oktober 19671 Kenntnis genommen*
-und erlässt als Gesetz:2
+(FSG)
 
-I. Organisation
-1. Politische Gemeinden
-Art. 1
+vom 28.01.2020 (Stand 01.01.2021)
 
-(1.)
-(1.1.)
+Der Kantonsrat des Kantons St.Gallen
 
-Zuständigkeit
+hat von der Botschaft der Regierung vom 13. März 2018[^1] Kenntnis genommen und
 
-Der öffentliche Feuerschutz obliegt als Aufgabe des übertragenen Wirkungskreises den politischen Gemeinden, soweit er nach diesem Gesetz nicht Sache des
-Staates ist.
-1
+erlässt
 
-Art. 2
+als Gesetz:[^2]
 
-Zusammenarbeit von Gemeinden
+# (1.) I. Gegenstand und Organisation
 
-Die Gemeinderäte zweier oder mehrerer Gemeinden können vereinbaren, bestimmte Aufgaben des Feuerschutzes gemeinsam zu erfüllen.*
-1
+###### Art. 1 Gegenstand
 
-Die Regierung kann zwei oder mehrere Gemeinden verpflichten, bestimmte Aufgaben des Feuerschutzes gemeinsam zu erfüllen, wenn dadurch der Feuerschutz
-wesentlich verbessert wird.*
-2
+<sup>1</sup> Dieser Erlass regelt:
 
-Art. 3
+- a) den Schutz von Personen, Tieren, Sachen und der Umwelt vor den Gefahren und Auswirkungen von Feuer, Rauch und Explosionen;
+- b) Grundlagen, Ausbildung und Einsatz der Feuerwehr als allgemeine Schadenwehr.
 
-Organisation des Feuerschutzes
-a) Organe
+###### Art. 2 Gemeinden
 
-Feuerschutzorgane der Gemeinde sind:
-a) der Gemeinderat;
-b) die Feuerschutzkommission;
-1
+<sup>1</sup> Die politischen Gemeinden erfüllen die Aufgaben des Feuerschutzes nach diesem Erlass, soweit nicht der Kanton zuständig ist.
 
-1
-2
+###### Art. 3 Kanton a) Aufgaben
 
-ABl 1967, 1417 ff.
-Abgekürzt FSG. nGS 5, 511; nGS 13–63; nGS 26–148; nGS 33–30. Vom Grossen Rat erlassen
-am 8. Mai 1968; nach unbenützter Referendumsfrist rechtsgültig geworden am 18. Juni 1968;
-in Vollzug ab 1. Januar 1970.
+<sup>1</sup> Der Kanton erfüllt die Aufgaben, die ihm nach den Bestimmungen dieses Erlasses zugewiesen sind.
 
-nGS 5, 511
+<sup>2</sup> Er beaufsichtigt den Vollzug dieses Erlasses durch die politischen Gemeinden und kann insbesondere:
 
-871.1
-c)
-d)
-e)
-f)
+- a) Leistungsanforderungen festlegen, die von den politischen Gemeinden beim Vollzug zu beachten sind;
+- b) den politischen Gemeinden fachliche Unterstützung bieten;
+- c) koordinative Aufgaben übernehmen.
 
-der Feuerschutzbeamte;
-die Feuerschauer;
-die Kaminfeger;
-die Feuerwehr.
+###### Art. 4 b) Zuständige Stelle
 
-Art. 4
+<sup>1</sup> Die Gebäudeversicherung des Kantons St.Gallen[^3] erfüllt unter Aufsicht des zuständigen Departementes die Aufgaben des Kantons nach diesem Erlass.
 
-b) Gemeinderat
+# (2.) II. Brandschutz
 
-Der Gemeinderat überwacht den öffentlichen Feuerschutz der Gemeinde. Er
-kann von den Feuerschutzorganen Berichte einholen und ihnen allgemeine Weisungen erteilen.
-1
+## (2.1.) 1. Allgemeine Bestimmungen
 
-Dem Gemeinderat obliegen der Erlass der Vorschriften über die Organisation
-des Feuerschutzes in der Gemeinde, die Wahlen und der Abschluss von Vereinbarungen.
-2
+###### Art. 5 Grundlagen
 
-Der Gemeinderat kann sich durch Reglement weitere wichtige Aufgaben vorbehalten.
-3
+<sup>1</sup> Massgebliche Grundlage für den Brandschutz bilden die vom zuständigen interkantonalen Organ[^4] erlassenen schweizerischen Brandschutzvorschriften.
 
-Art. 5
+<sup>2</sup> Die zuständige Behörde beachtet bei der Anwendung der schweizerischen Brandschutzvorschriften den Grundsatz der Verhältnismässigkeit.
 
-c) Feuerschutzkommission
+###### Art. 6 Verhältnismässigkeit
 
-Der Gemeinderat bestellt eine Feuerschutzkommission von mindestens drei Mitgliedern. Dieser müssen der Feuerwehrkommandant und mindestens ein Mitglied
-des Gemeinderates angehören.
-1
+<sup>1</sup> Von der zuständigen Behörde im Rahmen ihres Ermessensspielraums verfügte Auflagen:
 
-Der Feuerschutzkommission steht zuhanden des Gemeinderates das Vorschlagsrecht für die Ernennung des Feuerwehrkommandanten, des Feuerschutzbeamten,
-der Feuerschauer und der Kaminfeger zu.
-2
+- a) sind zur Wahrung oder Herstellung des gesetzmässigen Zustands geeignet;
+- b) gehen nicht über das hinaus, was zur Erreichung des verfolgten Zwecks erforderlich ist;
+- c) führen nicht zu einem Nachteil, der in einem Missverhältnis zum verfolgten Zweck steht.
 
-Sie überwacht die Tätigkeit des Feuerschutzbeamten, der Feuerschauer, der Kaminfeger sowie der Feuerwehr und erteilt ihnen Weisungen.
-3
+###### Art. 7 Sorgfaltspflichten
 
-Art. 6
+<sup>1</sup> Wer mit Feuer und offenen Flammen, Wärme, Elektrizität und anderen Energiearten, feuer- oder explosionsgefährlichen Stoffen sowie mit Maschinen, Apparaten oder Geräten umgeht, ist dafür verantwortlich, dass keine Brände oder Explosionen verursacht werden oder entstehen können.
 
-d) Feuerschutzbeamter
+<sup>2</sup> Wer andere beaufsichtigt, sorgt dafür, dass diese über Gefahren und Vorschriften instruiert sind und die nötige Vorsicht walten lassen.
 
-Dem Feuerschutzbeamten obliegt unter der Aufsicht und nach den Weisungen
-der Feuerschutzkommission der Vollzug der Vorschriften, soweit nach Massgabe
-der Gesetzgebung nicht andere Organe zuständig sind.
-1
+<sup>3</sup> Wer einen Brand oder Anzeichen davon entdeckt, alarmiert unverzüglich gefährdete Personen und die Feuerwehr.
 
-Der Feuerschutzbeamte nimmt an den Sitzungen der Feuerschutzkommission
-mit beratender Stimme teil.
-2
+###### Art. 8 Anforderungen an Bauten und Anlagen
 
-Art. 7
+<sup>1</sup> Bauten und Anlagen werden so erstellt, betrieben und unterhalten, dass:
 
-Übertragung von Aufgaben
+- a) der Entstehung von Bränden und Explosionen vorgebeugt sowie die Ausbreitung von Flammen, Hitze und Rauch begrenzt wird;
+- b) im Ereignisfall die Sicherheit von Personen und Tieren gewährleistet ist;
+- c) eine wirksame Brandbekämpfung vorgenommen werden kann und die Sicherheit der Rettungskräfte gewährleistet ist.
 
-Die Aufgaben des Feuerschutzbeamten, der Feuerschauer, der Kaminfeger sowie
-des Feuerwehrkommandanten können der gleichen Person übertragen werden.
-1
+<sup>2</sup> Bestehende Bauten und Anlagen, die den schweizerischen Brandschutzvorschriften nicht entsprechen:
 
-Der Kaminfeger kann nicht gleichzeitig Feuerschauer und Feuerschutzbeamter
-sein.
-2
+- a) können unverändert bestehen bleiben, wenn sie nach den zur Zeit der Erstellung geltenden Vorschriften errichtet wurden;
+- b) werden unter Wahrung der Verhältnismässigkeit an die Brandschutzvorschriften angepasst, wenn wesentliche bauliche oder betriebliche Veränderungen, Erweiterungen oder Nutzungsänderungen vorgenommen werden.
 
-2
+###### Art. 9 Pflichten der Eigentümerinnen und Eigentümer sowie Nutzerinnen und Nutzer von Bauten und Anlagen
 
-871.1
-2. Staat
-Art. 8
+<sup>1</sup> Eigentümerinnen und Eigentümer sowie Nutzerinnen und Nutzer von Bauten und Anlagen halten die dem Brandschutz dienenden Einrichtungen und haustechnische Anlagen, soweit diese von den schweizerischen Brandschutzvorschriften erfasst sind, bestimmungsgemäss in Stand und jederzeit betriebsbereit.
 
-(1.2.)
+<sup>2</sup> Sie gewähren den mit der Kontrolle beauftragten Personen Zutritt und erteilen ihnen die verlangten Auskünfte.
 
-Amt für Feuerschutz
-a) Zuständigkeit
+<sup>3</sup> Sie treffen die organisatorischen und personellen Massnahmen, um eine ausreichende Brandsicherheit zu gewährleisten. Die Anforderungen, die an die Sorgfaltspflicht gestellt werden, müssen nach der Erfahrung notwendig, nach dem Stand der Technik möglich und den Verhältnissen angemessen sein.
 
-Die dem Staat obliegenden Aufgaben des öffentlichen Feuerschutzes besorgt unter der Aufsicht des zuständigen Departementes 3 das kantonale Amt für Feuerschutz, soweit die Gesetzgebung nichts anderes vorsieht.
-1
+## (2.2.) 2. Brandschutztechnische Bewilligungen
 
-Die Regierung kann durch Verordnung das kantonale Amt für Feuerschutz der
-Gebäudeversicherungsanstalt des Kantons St.Gallen angliedern.*
-2
+###### Art. 10 Bau- und Durchführungsbewilligung
 
-Art. 9
+<sup>1</sup> Eine Bau- oder Durchführungsbewilligung ist erforderlich, soweit die schweizerischen Brandschutzvorschriften brandschutztechnische Anforderungen enthalten für:
 
-b) Aufgaben
+- a) Erstellung, Erneuerung und Änderung von Bauten und Anlagen;
+- b) Einbau und Änderung haustechnischer Anlagen;
+- c) Nutzungsänderung von Bauten und Anlagen;
+- d) Veranstaltungen in Anlagen;
+- e) Verkauf von Feuerwerk.
 
-Das kantonale Amt für Feuerschutz:*
-a) überwacht den Vollzug der Feuerschutzvorschriften;
-b) erteilt den untergeordneten Organen Weisungen;
-c) sorgt für Aus- und Weiterbildung der untergeordneten Organe und der Chemiewehrfachleute, soweit diese Aufgabe nicht den politischen Gemeinden zugewiesen wird;
-d) kann Fachberater der regionalen Stützpunkte bestellen und weist sie zu.
-1
+###### Art. 11 Betriebsbewilligung
 
-Das Amt für Feuerschutz ist in den vom Gesetz genannten Fällen Bewilligungsund Kontrollorgan. Es macht Fachkreise und Öffentlichkeit auf Gefahrenquellen
-und Feuerschutzvorschriften aufmerksam.
-2
+<sup>1</sup> Eine Betriebsbewilligung ist bei Gebäuden erforderlich, für die Brandmelde- oder Löschanlagen vorgeschrieben sind, und bei Gebäuden mit Räumen, die für eine grosse Personenbelegung vorgesehen sind.
 
-Das Amt für Feuerschutz kann zur Erfüllung seiner Aufgaben die Feuerschutzorgane der Gemeinden zur Mithilfe heranziehen.
-3
+<sup>2</sup> Gebäude, die bei Vollzugsbeginn dieses Erlasses über keine Betriebsbewilligung nach Abs. 1 dieser Bestimmung verfügen, benötigen keine nachträgliche Betriebsbewilligung.
 
-Art. 10
+## (2.3.) 3. Brandschutztechnische Kontrollen
 
-Besondere Organe
+###### Art. 12 Baukontrollen
 
-Die Regierung kann durch Verordnung Aufgaben des kantonalen Amtes für
-Feuerschutz auf andere staatliche Verwaltungsstellen oder auf Fachorgane übertragen, wenn die Natur der Aufgabe oder wesentliche organisatorische oder verfahrensmässige Vorteile dies rechtfertigen.*
-1
+<sup>1</sup> Die zuständige Behörde kann während der Realisierung und nach Abschluss eines bewilligungspflichtigen Bauvorhabens die Einhaltung der in der Bewilligung verfügten Auflagen und die generelle Einhaltung der Brandschutzvorschriften kontrollieren.
 
-Die Regierung sorgt für die Zusammenarbeit mit dem kantonalen Amt für
-Feuerschutz.*
-2
+###### Art. 13 Periodische Kontrollen
 
-3
+<sup>1</sup> Die zuständige Behörde kontrolliert in von der Regierung festgelegten Zeiträumen periodisch:
 
-Finanzdepartement; Art. 24 lit. f GschR, sGS 141.3.
+- a) Gebäude mit vorgeschriebenen Brandmelde- oder Löschanlagen;
+- b) Gebäude mit Räumen, die für eine grosse Personenbelegung vorgesehen sind;
+- c) Brandmelde- und Sprinkleranlagen;
+- d) Blitzschutzsysteme.
 
-3
+###### Art. 14 Ausserordentliche Kontrollen
 
-871.1
+<sup>1</sup> Die zuständige Behörde kann auf Anzeige hin oder bei Anzeichen einer Gefährdung ausserordentliche Kontrollen durchführen.
 
-II. Brandverhütung
-1. Im Allgemeinen
-Art. 11
+###### Art. 15 Bild- und Tonaufnahmen
 
-(2.)
-(2.1.)
+<sup>1</sup> Die zuständige Behörde kann im Rahmen der Kontrollen Bild- und Tonaufnahmen erstellen. Die Aufzeichnungen können auch mit Luftfahrzeugen gemacht werden.
 
-Sorgfaltspflicht
-a) im Allgemeinen
+###### Art. 16 Mängelbehebung
 
-Jedermann hat mit Feuer, Licht, Wärme, feuer- und explosionsgefährlichen Stoffen sowie mit entsprechenden Geräten vorsichtig umzugehen, damit Brände und
-Explosionen nach Möglichkeit vermieden werden.
-1
+<sup>1</sup> Mängel, die bei der Baukontrolle festgestellt werden, werden durch die zuständige Behörde der Baugesuchstellerin oder dem Baugesuchsteller mit Aufforderung zur Behebung schriftlich mitgeteilt.
 
-Familienvorstände, Vorsteher von Heimen und Leiter von Betrieben haben über
-die Beachtung der Feuerschutzvorschriften durch die ihnen unterstellten Personen
-zu wachen.
-2
+<sup>2</sup> Mängel, die bei periodischen oder ausserordentlichen Kontrollen festgestellt werden, werden durch die zuständige Behörde der Eigentümerin oder dem Eigentümer bzw. der Nutzerin oder dem Nutzer des Gebäudes unter Ansetzung einer angemessenen Frist zur Behebung durch Verfügung mitgeteilt. Werden die Mängel nicht innert Frist behoben, orientiert die zuständige Behörde die Gebäudeversicherung des Kantons St.Gallen.
 
-Art. 12
+<sup>3</sup> Besteht eine unmittelbare Personengefährdung, kann die zuständige Behörde ein Nutzungsverbot anordnen.
 
-b) im Besonderen
+<sup>4</sup> Verfahren, Rechtsschutz und Vollstreckung richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^5].
 
-Bauten und Feuerungsanlagen sind so zu erstellen, Änderungen daran so auszuführen sowie feuer- und explosionsgefährliche Stoffe so herzustellen, zu lagern
-und zu behandeln, dass nach Möglichkeit keine Brände und Explosionen entstehen.
-1
+## (2.4.) 4. Zuständigkeiten
 
-4
+###### Art. 17 Brandschutztechnische Bewilligungen und Kontrollen
 
-Die Anforderungen, die an die Sorgfaltspflicht gestellt werden, müssen nach der
-Erfahrung notwendig, nach dem Stande der Technik möglich und den Verhältnissen angemessen sein.
-2
+<sup>1</sup> Der Kanton ist für Bewilligung und Kontrolle zuständig bei:
 
-Die Sorgfaltspflicht obliegt neben dem Eigentümer, dem Betriebsinhaber und
-dem Auftraggeber auch den Personen, die mit der Erstellung von Bauten und Anlagen sowie mit der Herstellung, Lagerung und Behandlung von feuer- und explosionsgefährlichen Stoffen beauftragt sind.
-3
+- a) Gebäuden ab der Hochhausgrenze nach Art. 104 des Planungs- und Baugesetzes vom 5. Juli 2016[^6];
+- b) Gebäuden und Anlagen, für die Brandmelde- oder Löschanlagen vorgeschrieben sind;
+- c) Gebäuden, Anlagen und Nutzungen, die besondere Brandrisiken aufweisen;
+- d) Gebäuden mit Räumen, die für eine grosse Personenbelegung vorgesehen sind;
+- e) Beherbergungsbetrieben;
+- f) Bauten mit Tragwerksanforderungen in brennbarer Bauweise;
+- g) Veranstaltungen in Anlagen mit mehr als 2000 Personen.
 
-Art. 13
+<sup>2</sup> Er ist zuständig für die periodischen Kontrollen von Blitzschutzsystemen.
 
-Verbote
+<sup>3</sup> In allen übrigen Fällen liegt die Zuständigkeit bei der politischen Gemeinde.
 
-Verboten sind alle Handlungen und Unterlassungen, welche die Gefahr von
-Feuer- und Explosionsschäden herbeiführen, namentlich:
-a) das Rauchen und die Verwendung offener Flammen oder anderer Zündquellen an Orten, wo leicht brennbare Stoffe hergestellt, gelagert, verarbeitet oder
-umgefüllt werden;
-b) die Verwendung und Lagerung brennbarer Stoffe in der Nähe von Wärmeerzeugungs- und -verteilanlagen, von Rauchgasableitungen sowie von wärmeerzeugenden und wärmeverbrauchenden Licht- und Kraftquellen;
-c) die Aufbewahrung leicht- oder selbstentzündlicher Stoffe sowie von Rauchzeugabfällen, Asche und dergleichen in nichtwärmefesten Gefässen.
-1
+## (2.5.) 5. Kontrolle und Reinigung von Feuerungsanlagen
 
-4
+###### Art. 18 Gemeinden
 
-4
+<sup>1</sup> Die politische Gemeinde erteilt für ihr Gemeindegebiet wenigstens einer Kaminfegerin oder einem Kaminfeger die Zulassung zur Kontrolle und Reinigung von Feuerungsanlagen.
 
-Zu den Brandmauern vgl. auch Art. 101 des EG zum Schweizerischen Zivilgesetzbuch,
-sGS 911.1.
+###### Art. 19 Kontroll- und Reinigungspflicht
 
-871.1
-Art. 14
+<sup>1</sup> Die Eigentümerin oder der Eigentümer lässt Feuerungsanlagen periodisch kontrollieren und bei Bedarf reinigen.
 
-Fälle
+<sup>2</sup> Kontrolle und Reinigung erfolgen durch eine zugelassene Kaminfegerin oder einen zugelassenen Kaminfeger. Die Eigentümerin oder der Eigentümer von Feuerungsanlagen kann Kontrolle und Reinigung einer zugelassenen Kaminfegerin oder einem zugelassenen Kaminfeger aus einer anderen politischen Gemeinde übertragen. Die Eigentümerin oder der Eigentümer zeigt dies der Standortgemeinde an und weist die Durchführung nach.
 
-Jedermann hat Übertretungen von Feuerschutzvorschriften, die offensichtlich die
-Gefahr von Feuer- oder Explosionsschäden herbeiführen, der Feuerwehr oder einem anderen Feuerschutzorgan anzuzeigen.
-1
+<sup>3</sup> Die politische Gemeinde stellt sicher, dass die erforderliche Kontrolle und Reinigung von Feuerungsanlagen durchgeführt wird.
 
-Vorbehalten bleiben Fälle, in denen die Anzeige wegen naher Beziehungen zum
-Fehlbaren nicht zumutbar ist.
-2
+###### Art. 20 Häufigkeit von Kontrolle und Reinigung
 
-2. Bewilligungspflicht
-Art. 15
+<sup>1</sup> Die Kontroll- und Reinigungsintervalle richten sich nach Art und Nutzung der Anlage. Die zuständige Stelle des Kantons erlässt Richtlinien.
 
-(2.2.)
+<sup>2</sup> Die Kaminfegerin oder der Kaminfeger vereinbart die Häufigkeit der Durchführung von Kontrolle und Reinigung mit der Eigentümerin oder dem Eigentümer der Feuerungsanlage.
 
-Bewilligungsfälle
+<sup>3</sup> Können sich die Eigentümerin oder der Eigentümer und die Kaminfegerin oder der Kaminfeger über das Kontroll- und Reinigungsintervall nicht einigen, entscheidet die politische Gemeinde.
 
-Einer Bewilligung bedürfen:
-a) die Errichtung und die Änderung von Gebäuden und Gebäudeteilen, soweit
-der Feuerschutz berührt wird, insbesondere die Erstellung, Einrichtung oder
-Änderung von Feuerungs- und Rauchabzugsanlagen und Abgasleitungen;
-b) der Bau, der Umbau und die Erweiterung von industriellen Betrieben im
-Sinne des eidgenössischen Arbeitsgesetzes 5 sowie von anderen Gebäuden, die
-ein erhöhtes Brandrisiko aufweisen oder der Aufnahme einer grösseren Anzahl von Personen dienen; eine Bewilligung ist auch für bestehende Bauten
-einzuholen, wenn durch die veränderte Benützung ein erhöhtes Risiko für
-Personen und Sachen entsteht;
-c) die Einrichtung von Ölfeuerungen;
-d) die Aufstellung und der Betrieb von ortsfesten Wärmekraftanlagen;
-e) die Herstellung, Lagerung und Verarbeitung feuer- und explosionsgefährlicher Stoffe.
-1
+###### Art. 21 Mitwirkungspflicht
 
-Die Bewilligung wird erteilt, wenn die Vorschriften über den Feuerschutz erfüllt
-werden.
-2
+<sup>1</sup> Eigentümerinnen und Eigentümer sowie Nutzerinnen und Nutzer von Feuerungsanlagen gewähren der Kaminfegerin oder dem Kaminfeger Zutritt.
 
-Art. 16
+###### Art. 22 Zusätzliche Aufgaben der Kaminfegerin oder des Kaminfegers
 
-Zuständigkeit
+<sup>1</sup> Die Kaminfegerin oder der Kaminfeger überprüft bei der Kontrolle von Feuerungsanlagen bei diesen und in deren unmittelbarer Umgebung auch die Einhaltung der Brandschutzvorschriften.
 
-Das kantonale Amt für Feuerschutz erteilt Bewilligungen nach:*
-a) Art. 15 Abs. 1 lit. b und d dieses Gesetzes;
-b) Art. 15 Abs. 1 lit. e dieses Gesetzes, soweit es sich um Stoffe handelt, die von
-der Sprengstoffgesetzgebung6 nicht erfasst sind.
-1
+###### Art. 23 Tarif
 
-In den übrigen Fällen obliegt die Bewilligung den Feuerschutzorganen der politischen Gemeinde. Der Gemeinderat ordnet die Zuständigkeit durch Reglement.
-2
+<sup>1</sup> Die politische Gemeinde regelt die Entschädigung der Kaminfegerarbeiten durch Tarif.
 
-5
-6
+<sup>2</sup> Die Regierung legt die Struktur des Tarifs und die Höchstansätze fest.
 
-BG über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 13. März 1964,
-SR 822.11.
-Sprengstoffe, SR 941.4; siehe auch VV zur eidgenössischen Sprengstoffgesetzgebung,
-sGS 452.4.
+# (3.) III. Schadenbekämpfung
 
-5
+## (3.1.) 1. Allgemeine Bestimmungen
 
-871.1
-Art. 17*
+###### Art. 24 Feuerwehr a) Hilfeleistung
 
-Verfahren
-a) Bewilligung
+<sup>1</sup> Die Feuerwehr ist Einsatzorganisation für Rettung und allgemeine Schadenwehr.
 
-Der Bauherr hat vor Baubeginn bei der zuständigen Stelle die Bewilligung einzuholen.
-1
+<sup>2</sup> Sie leistet unverzüglich Hilfe, insbesondere bei:
 
-Die Bauleitung, die Ersteller und die Lieferanten bewilligungspflichtiger Bauten
-und Anlagen dürfen ihre Aufträge erst ausführen, nachdem sie sich über die Erteilung der Bewilligung vergewissert haben.
-2
+- a) Bränden und Explosionen;
+- b) Naturereignissen;
+- c) Ereignissen, welche die Umwelt schädigen oder gefährden;
+- d) Einstürzen von Bauwerken;
+- e) Unfallereignissen;
+- f) ABC-Ereignissen.
 
-3
+###### Art. 25 b) Dienstleistungen
 
-…*
+<sup>1</sup> Die Feuerwehr kann zur Hilfe in der sanitätsdienstlichen Rettung beigezogen werden.
 
-Art. 17bis*
+<sup>2</sup> Lässt es sich mit der Erfüllung der Hilfeleistungspflicht nach Art. 24 Abs. 2 dieses Erlasses vereinbaren, kann die Feuerwehr zu weiteren, kostenpflichtigen Dienstleistungen beigezogen werden.
 
-b) Nachweis der brandschutztechnischen Beschaffenheit
+<sup>3</sup> Die Übernahme ständiger Dienstleistungsaufgaben durch die Feuerwehr bedarf der Zustimmung der politischen Gemeinde. Sind mehrere politische Gemeinden Träger der Feuerwehr, ist die Zustimmung aller Gemeinden erforderlich, soweit dazu nicht ein gemeinsames Organ ermächtigt ist.
 
-Die zuständige Stelle kann verlangen, dass die brandschutztechnische Beschaffenheit nachgewiesen wird für:
-a) Stoffe und technische Einrichtungen durch eine Prüfung oder ein Gutachten
-einer Fachstelle;
-b) Handfeuerlöscher und Feuerungsaggregate durch ein Zeichen, das auf die
-Prüfung oder die Begutachtung hinweist.
-1
+###### Art. 26 Bild- und Tonaufnahmen
 
-Art. 18
+<sup>1</sup> Die Feuerwehr sowie die nach Art. 4 dieses Erlasses zuständige Stelle können zur wirkungsvollen Einsatzbewältigung und Ausbildung Bild- und Tonaufnahmen erstellen. Die Aufzeichnungen können auch mit Luftfahrzeugen gemacht werden.
 
-Bezugs- und Betriebsbewilligung
+## (3.2.) 2. Erfüllung der Feuerwehraufgaben
 
-Bewilligungspflichtige Bauten dürfen erst bezogen und bewilligungspflichtige
-Anlagen erst in Betrieb genommen werden, wenn die zuständige Behörde durch
-Verfügung festgestellt hat, dass die mit der Bewilligung verbundenen Pflichten erfüllt worden sind.
-1
+###### Art. 27 Gemeindefeuerwehr
 
-3. Feuerschutz
-Art. 19
+<sup>1</sup> Die politische Gemeinde stellt die Erfüllung der Feuerwehraufgaben sicher.
 
-(2.3.)
+<sup>2</sup> Die Gemeindefeuerwehr kann im Ernstfall Liegenschaften, Gebäude, Fahrzeuge und andere Sachen Dritter benützen.
 
-Grundsatz
+###### Art. 28 Betriebsfeuerwehr
 
-Die Einhaltung der Feuerschutzvorschriften wird periodisch und von Fall zu Fall
-durch Feuerschauen überprüft.
-1
+<sup>1</sup> Grössere Betriebe können auf ihre Kosten eine Betriebsfeuerwehr einsetzen und mit den erforderlichen Einsatzmitteln sowie Einsatzgeräten ausstatten.
 
-Die Feuerschauer kontrollieren insbesondere die Feuerungs- und Rauchabzugsanlagen, die Lagerung und Verwendung feuergefährlicher Stoffe sowie Gebäude
-und Betriebe, die eine erhöhte Brandgefahr aufweisen.
-2
+<sup>2</sup> Betriebsfeuerwehren unterstehen dem Kommando der örtlich zuständigen Gemeindefeuerwehr.
 
-Vorbehalten bleiben besondere Kontrollen, die durch dieses Gesetz oder durch
-Regierungsverordnung vorgeschrieben werden.*
-3
+###### Art. 29 Nachbarschaftshilfe
 
-Art. 20*
-1
+<sup>1</sup> Gemeindefeuerwehren unterstützen im Bedarfsfall andere Feuerwehren.
 
-6
+<sup>2</sup> Die unterstützte Gemeinde entschädigt der beigezogenen Feuerwehr die Einsatzkosten. Die beigezogene Feuerwehr kann auf eine Entschädigung verzichten.
 
-Zuständigkeit
+<sup>3</sup> Die Regierung regelt die Entschädigung durch Verordnung.
 
-Der Gemeinderat ernennt mindestens einen Feuerschauer und einen Ersatz.
+###### Art. 30 Feuerwehrstützpunkte
 
-871.1
-Das kantonale Amt für Feuerschutz kann auf Verlangen oder von sich aus eben falls Feuerschauen durchführen.
-2
+<sup>1</sup> Die Regierung kann nach Anhörung der betroffenen politischen Gemeinden und Regionen besondere Feuerwehrstützpunkte bestimmen:
 
-Art. 21*
+- a) zur Erfüllung besonderer Aufgaben der Feuerwehr;
+- b) für die Bereitstellung besonderer Einsatzmittel der Feuerwehr.
 
-Durchführung
-a) Zeitpunkt
+<sup>2</sup> Der Kanton trägt die Kosten für die Beschaffung der besonderen Einsatzmittel und der speziellen Ausrüstung zur Erfüllung der Stützpunktaufgaben sowie für die Aus- und Weiterbildung des Fachpersonals. Die politischen Gemeinden tragen gemeinsam die Betriebskosten aller Feuerwehrstützpunkte im Kanton nach der Anzahl Einwohnerinnen und Einwohner. Die Einsatzkosten trägt die politische Gemeinde, auf deren Gebiet der Einsatz stattgefunden hat.
 
-Die Feuerschau wird nach Massgabe der Personenschutzanforderungen und der
-Brandgefährdung durchgeführt.
-1
+<sup>3</sup> Die Regierung regelt durch Verordnung insbesondere die Aufgaben sowie Einzelheiten der Entschädigung der Einsatz- und Betriebskosten der Stützpunkte.
 
-2
+<sup>4</sup> Die zuständige kantonale Stelle koordiniert Betrieb, Unterhalt, Ausbildung und Weiterentwicklung der Stützpunkte unter Einbezug von Vertreterinnen und Vertretern der stützpunktbetreibenden Feuerwehren.
 
-Die Regierung regelt die Einzelheiten durch Verordnung.
+## (3.3.) 3. Feuerwehrpflicht
 
-Art. 22
+###### Art. 31 Grundsatz
 
-b) Mitwirkung des Besitzers
+<sup>1</sup> Männer und Frauen sind in der politischen Gemeinde feuerwehrpflichtig, in der sie ihren zivilrechtlichen Wohnsitz haben.
 
-Die Feuerschau ist wenn möglich im Beisein des Besitzers oder seines Vertreters
-vorzunehmen. Dem Eigentümer ist auf Verlangen Gelegenheit zu geben, der
-Feuerschau beizuwohnen.
-1
+<sup>2</sup> Sie erfüllen die Feuerwehrpflicht, indem sie:
 
-Der Besitzer oder sein Vertreter ist verpflichtet, Zutritt zu den Grundstücken,
-Gebäuden und Räumen zu gewähren und auf Verlangen Auskunft zu geben. Auskunftspflichtig sind auch andere mit den Gebäuden oder Einrichtungen vertraute
-Personen.
-2
+- a) Feuerwehrdienst in der Wohnsitzgemeinde leisten. Bei Vorliegen sachlicher Gründe kann der Feuerwehrdienst an einem anderen Ort geleistet werden, wenn die Wohnsitzgemeinde oder ein von ihr ermächtigtes Organ zustimmt;
+- b) eine Feuerwehrersatzabgabe entrichten.
 
-Die Wahrnehmungen an der Feuerschau dürfen nur für den Feuerschutz verwertet werden.
-3
+###### Art. 32 Dauer
 
-Art. 23
+<sup>1</sup> Die Feuerwehrpflicht besteht vom vollendeten 20. bis zum vollendeten 50. Altersjahr.
 
-Mängelbehebung
+###### Art. 33 Befreiung
 
-Die Feuerschauer haben Mängel dem Eigentümer unter Ansetzung einer Frist
-zur Behebung sowie dem Feuerschutzbeamten sofort mitzuteilen. Mündliche Mitteilungen sind ohne Verzug schriftlich zu bestätigen.
-1
+<sup>1</sup> Die politische Gemeinde kann durch Reglement bestimmte Personengruppen von der Feuerwehrpflicht befreien.
 
-Besteht eine unmittelbare Gefahr, so haben die Feuerschauer die nötigen Massnahmen anzuordnen oder sofort durchzuführen.
-2
+###### Art. 34 Feuerwehrdienst
 
-Die Feuerschauer haben die Mängelbehebung zu kontrollieren. Nach ungenützt
-abgelaufener Frist hat der Gemeinderat die Mängel auf Kosten des Eigentümers
-beheben zu lassen.
-3
+<sup>1</sup> Die Wohnsitzgemeinde oder das dafür ermächtigte Organ bestimmt, wer Feuerwehrdienst leistet. Sie berücksichtigt die Bedürfnisse der Feuerwehr sowie die persönlichen Verhältnisse und die beruflichen Möglichkeiten und Fähigkeiten der Pflichtigen.
 
-4. Kaminfegerdienst
-Art. 24*
+<sup>2</sup> Wer Feuerwehrdienst leistet, nimmt an den vorgesehenen Übungen und Kursen zur Aus- und Weiterbildung teil.
 
-(2.4.)
+<sup>3</sup> Die politische Gemeinde regelt die Entschädigung und sorgt für den Versicherungsschutz.
 
-Grundsatz
+###### Art. 35 Feuerwehrersatzabgabe
 
-Wärmetechnische Anlagen werden auf Kosten des Besitzers vom amtlich bestellten Kaminfeger oder durch dessen Angestellte periodisch kontrolliert und, soweit
-nötig, gereinigt.
-1
+<sup>1</sup> Feuerwehrpflichtige entrichten in der Wohnsitzgemeinde eine jährliche Feuerwehrersatzabgabe, wenn sie weder Feuerwehrdienst leisten noch:
 
-7
+- a) mit einer Ehegattin oder einem Ehegatten, die oder der Feuerwehrdienst leistet, in ungetrennter Ehe leben;
+- b) mit einer Partnerin oder einem Partner, die oder der Feuerwehrdienst leistet, in ungetrennter eingetragener Partnerschaft leben.
 
-871.1
-Der Besitzer wärmetechnischer Anlagen kann Kontrolle und Reinigung einem
-Kaminfeger aus einer anderen Gemeinde oder einem anderen Kreis übertragen. Er
-zeigt dies der politischen Gemeinde an und weist die Durchführung nach.
-2
+<sup>2</sup> Die Feuerwehrersatzabgabe wird vom steuerpflichtigen Einkommen, bei in ungetrennter Ehe lebenden Ehegatten vom steuerpflichtigen Familieneinkommen, bei in ungetrennter eingetragener Partnerschaft lebenden Partnern vom gesamten steuerpflichtigen Einkommen erhoben. Sie beträgt wenigstens Fr. 50.– und höchstens Fr. 700.– je Jahr. Die politische Gemeinde legt den Tarif fest.
 
-Die Reinigung durch eigenes Personal oder durch besondere Reinigungsdienste
-in besonderen Fällen bleibt vorbehalten.
-3
+<sup>3</sup> Feuerwehrpflichtige, deren Staats- und Gemeindesteuern an der Quelle bezogen werden, entrichten die Feuerwehrersatzabgabe nach einem einheitlichen, von der Regierung durch Verordnung festgesetzten Tarif.
 
-Art. 24bis*
+<sup>4</sup> Im Übrigen werden die Vorschriften über die Staats- und Gemeindesteuern sachgemäss angewendet.
 
-Tarif
+###### Art. 36 Verwendung der Feuerwehrersatzabgabe
 
-Die Regierung erlässt über die Entschädigungen der Kaminfeger Vorschriften
-und einen Höchsttarif.7
-1
+<sup>1</sup> Die politische Gemeinde verwendet die Feuerwehrersatzabgabe für Aufgaben nach diesem Gesetz.
 
-Art. 25*
+## (3.4.) 4. Feuerwehrausbildung
 
-Wahl des Kaminfegers
-a) Zuständigkeit
+###### Art. 37 Zuständigkeit
 
-Die politische Gemeinde wählt für ihr Gemeindegebiet einen oder mehrere Kaminfeger. Wählt sie mehrere Kaminfeger, weist sie ihnen feste Kreise zu.
-1
+<sup>1</sup> Kanton und politische Gemeinden sorgen gemeinsam für die Aus- und Weiterbildung der Angehörigen der Feuerwehr.
 
-Die politischen Gemeinden können sich zur gemeinsamen Wahl eines Kaminfegers zusammenschliessen.
-2
+<sup>2</sup> Die zuständige kantonale Stelle bezieht Vertreterinnen und Vertreter der Ortsfeuerwehren in die Konzeption und Weiterentwicklung kantonaler Ausbildungsangebote mit ein.
 
-Art. 26
+<sup>3</sup> Der Kanton ist zuständig für:
 
-b) Wählbarkeit*
+- a) die Grundausbildung aller neu eintretenden Feuerwehrleute, der Fachspezialistinnen und Fachspezialisten, der Instruktorinnen und Instruktoren sowie des Kaders;
+- b) die Weiterbildung der Feuerwehrkommandantinnen und Feuerwehrkommandanten, der Fachspezialistinnen und Fachspezialisten sowie der Instruktorinnen und Instruktoren;
+- c) die periodische Weiterbildung der übrigen Offizierinnen und Offiziere sowie der Unteroffizierinnen und Unteroffiziere, die ergänzend zur regelmässigen Weiterbildung durch die politischen Gemeinden erfolgt.
 
-Als Kaminfeger ist nur wählbar, wer das eidgenössische Diplom oder den Fachausweis gemäss dem Bundesgesetz über die Berufsbildung 8 oder einen gleichwertigen ausländischen Ausweis besitzt.
-1
+<sup>4</sup> Die politischen Gemeinden stellen die Durchführung regelmässiger Übungen sowie die Weiterbildung der Angehörigen der Feuerwehr sicher, soweit dafür nach Abs. 2 dieser Bestimmung nicht der Kanton zuständig ist.
 
-2
+## (3.5.) 5. Alarmierung der Feuerwehr
 
-…*
+###### Art. 38 Anschlusspflicht
 
-Art. 27
+<sup>1</sup> Gemeindefeuerwehren schliessen sich zur Sicherstellung der Alarmierung der kantonalen Notrufzentrale an.
 
-Mängelbehebung
+###### Art. 39 Alarmierungssystem
 
-Stellt der Kaminfeger beim Reinigen fest, dass Feuerschutzvorschriften nicht eingehalten sind, so hat er die Mängel dem Feuerschutzbeamten zuhanden der Feuerschutzkommission zu melden. Mündliche Meldungen sind unverzüglich schriftlich zu bestätigen.
-1
+<sup>1</sup> Der Kanton:
 
-Der Eigentümer ist durch die Feuerschutzkommission, in dringlichen Fällen
-durch den Feuerschutzbeamten, unter Ansetzung einer Frist zur Behebung der
-Mängel aufzufordern. Die Mängelbehebung ist zu kontrollieren.
-2
+- a) legt das für die Alarmierung erforderliche System fest;
+- b) trägt die Kosten für Errichtung und Betrieb des Alarmierungssystems sowie für die Übermittlung der Alarme.
 
-Nach ungenützt abgelaufener Frist hat der Gemeinderat die Mängel auf Kosten
-des Eigentümers beheben zu lassen.
-3
+## (3.6.) 6. Einsatzkosten der Feuerwehr
 
-7
-8
+###### Art. 40 Kostentragung
 
-8
+<sup>1</sup> Hilfeleistungen nach Art. 24 Abs. 2 Bst. a und b dieses Erlasses sind unentgeltlich. Vorbehalten bleibt der Rückgriff nach Art. 41 dieses Erlasses.
 
-V über die Entschädigungen der Kaminfeger, sGS 871.12.
-BG über die Berufsbildung vom 19. April 1978, SR 412.10.
+<sup>2</sup> Wer andere Einsätze verursacht oder Dienstleistungen der Feuerwehr in Anspruch nimmt, trägt die Einsatzkosten.
 
-871.1
-5. Blitzschutz
-Art. 28
+<sup>3</sup> Bei Unfällen im Strassen-, Schienen-, Schiffs- und Luftverkehr sowie bei Bränden von Fahrzeugen aller Art trägt die Halterin oder der Halter des Fahrzeugs die Kosten der Feuerwehr für Einsatz und Rettung.
 
-(2.5.)
+<sup>4</sup> Die politische Gemeinde haftet für Schäden, die Angehörige der Feuerwehr in Ausübung ihrer Dienstpflicht und hilfeleistende Zivilpersonen erleiden, sowie für Schäden, welche die Feuerwehr verursacht, sofern nicht von anderer Seite Ersatz geleistet wird oder der Geschädigte den Schaden vorsätzlich oder grobfahrlässig herbeigeführt hat.
 
-Geltungsbereich
+###### Art. 41 Rückgriff
 
-Die Regierung bestimmt durch Verordnung, welche Bauwerke und Einrichtungen mit Blitzschutzanlagen zu versehen sind.*
-1
+<sup>1</sup> Wer durch Fehlalarm oder auf andere Weise einen Einsatz der Feuerwehr vorsätzlich oder grobfahrlässig verursacht oder die Feuerwehr bei ihrem Einsatz vorsätzlich oder grobfahrlässig behindert, trägt die hieraus resultierenden Kosten. Wer durch wiederholten Fehlalarm Einsätze der Feuerwehr verursacht, trägt die daraus resultierenden Kosten bereits im Fall von leichter Fahrlässigkeit.
 
-Art. 29
+<sup>2</sup> Art. 41 ff. des Obligationenrechts vom 30. März 1911[^7] werden sachgemäss angewendet.
 
-Kontrolle
+<sup>3</sup> Die politische Gemeinde oder das zuständige Organ der Feuerwehr erhält zur Geltendmachung des Anspruchs das Recht zur Akteneinsicht bei der Strafuntersuchungsbehörde.
 
-Neue Blitzschutzanlagen sowie die Änderung oder Erweiterung bestehender Anlagen sind durch Fachkundige zu kontrollieren.
-1
+## (3.7.) 7. Löschwasserversorgung
 
-Die Blitzschutzanlagen unterliegen einer periodischen Kontrolle durch Fachkundige.
-2
+###### Art. 42 Aufgaben der politischen Gemeinden
 
-3
+<sup>1</sup> Die politische Gemeinde stellt sicher, dass jederzeit genügend Löschwasser zur Verfügung steht.
 
-Das zuständige Departement9 ernennt die Blitzschutzkontrolleure.
+<sup>2</sup> Sie kann Dritte mit der Sicherstellung der Löschwasserversorgung betrauen und ihnen die Erstellung sowie den Unterhalt der erforderlichen Anlagen übertragen.
 
-Art. 30
+<sup>3</sup> Die politische Gemeinde beteiligt sich an den Kosten zur Sicherstellung von Löschwasser.
 
-Meldepflicht
+# (4.) IV. Finanzielles
 
-Der Eigentümer oder der von ihm Beauftragte hat dem kantonalen Amt für
-Feuerschutz jeden Blitzschlag zu melden, der das Bauwerk oder die Einrichtung
-getroffen hat.
-1
+###### Art. 43 Beiträge des Kantons
 
-Die Meldepflicht besteht auch dann, wenn der Blitzschlag keinen Schaden angerichtet hat.
-2
+<sup>1</sup> Der Kanton leistet Beiträge an die Kosten der Löschwasserversorgung, der Gemeindefeuerwehren und baulich-technischer Brandschutzmassnahmen.
 
-III. Schadenbekämpfung*
-1. Feuerwehr
-a) Gemeinde- und Betriebsfeuerwehr*
-Art. 31
+<sup>2</sup> Ist die politische Gemeinde nicht selbst Trägerin der Löschwasserversorgung, hört der Kanton sie vor der Ausrichtung von Beiträgen an.
 
-(3.)
-(3.1.)
-(3.1.1.)
+<sup>3</sup> Beitragsberechtigt ist die kostengünstigste Lösung, die den Zweck erfüllt.
 
-Gemeindefeuerwehr
-a) im Allgemeinen
+<sup>4</sup> Die Regierung regelt die weiteren Voraussetzungen und die Höhe der Beiträge durch Verordnung.
 
-Jede politische Gemeinde hat eine den örtlichen Verhältnissen und Bedürfnissen
-entsprechende Gemeindefeuerwehr zu unterhalten.
-1
+###### Art. 44 Feuerschutzabgabe
 
-2
+<sup>1</sup> Die Gebäudeeigentümerinnen und -eigentümer entrichten eine zweckgebundene jährliche Abgabe zur Finanzierung der Aufwendungen, die dem Kanton aus der Erfüllung der ihm nach diesem Erlass zukommenden Aufgaben entstehen.
 
-Die Gemeindefeuerwehr wird von einem Kommandanten geleitet.
+<sup>2</sup> Die Abgabe beträgt höchstens 15 Rappen je Fr. 1'000.– des nach der Gesetzgebung über die Gebäudeversicherung[^8] massgeblichen Gebäudeversicherungswerts.
 
-Art. 32*
+<sup>3</sup> Die Regierung bestimmt die Höhe der Abgabe durch Verordnung. Veranlagung und Bezug erfolgen durch die Gebäudeversicherung des Kantons St.Gallen.
 
-b) Ausrüstung
+# (5.) V. Strafen und Disziplinarmassnahmen
 
-Die erforderlichen Ausrüstungen, Geräte, Fahrzeuge, Maschinen und Gebäulichkeiten sind der Gemeindefeuerwehr zur Verfügung zu stellen.
-1
+###### Art. 45 Übertretungen
 
-9
+<sup>1</sup> Wer Bestimmungen dieses Erlasses vorsätzlich oder fahrlässig verletzt, wird mit Busse bestraft, sofern keine Strafbestimmung eines anderen Gesetzes angewendet wird.
 
-Finanzdepartement; Art. 24 lit. f GeschR, sGS 141.3.
+<sup>2</sup> In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
-9
+###### Art. 46 Disziplinarfehler
 
-871.1
-Soweit nötig, sind durch Vereinbarung oder Verfügung Motorfahrzeuge zu bezeichnen, die zu Übungszwecken und im Ernstfall eingesetzt werden können.
-2
+<sup>1</sup> Disziplinarfehler von Angehörigen der Feuerwehr können durch die zuständige Gemeindebehörde mit einem Verweis, einer Busse bis Fr. 500.– oder mit dem Ausschluss aus der Feuerwehr geahndet werden.
 
-Art. 33*
+# (6.) VI. Schlussbestimmungen
 
-Betriebsfeuerwehren
+###### Art. 47 Zeitlich befristete Vorschriften
 
-Grössere Betriebe können vom kantonalen Amt für Feuerschutz verpflichtet werden, auf ihre Kosten Betriebsfeuerwehren aufzustellen, zu unterhalten und mit den
-erforderlichen Einsatzmitteln und Einsatzgeräten auszustatten. Die Betriebsfeuerwehren unterstehen dem Kommandanten der Gemeindefeuerwehr.
-1
+<sup>1</sup> Unter besonderen, die Feuergefahr erhöhenden Umständen, wie ausserordentliche Trockenheit oder Wasserknappheit, können das zuständige Departement oder der Rat der politischen Gemeinde zeitlich befristete besondere Feuerschutzvorschriften erlassen.
 
-Betriebsfeuerwehren, die auch ausserhalb des Betriebes Hilfe leisten, werden vom
-kantonalen Amt für Feuerschutz als Teil der Gemeindefeuerwehr anerkannt.
-2
+<sup>2</sup> Die Vorschriften des Rates unterstehen nicht dem fakultativen Referendum.
 
-Für jede anerkannte Betriebsfeuerwehr ist ein Reglement zu erlassen, das zu seiner Gültigkeit der Genehmigung des kantonalen Amtes für Feuerschutz bedarf.
-Dieses hat den Gemeinderat anzuhören.
-3
+###### Art. 48 Übergangsbestimmungen a) Aus- und Weiterbildung der Angehörigen der Feuerwehr
 
-b) Stützpunkte*
-Art. 33bis*
+<sup>1</sup> Die Aus- und Weiterbildung der Angehörigen der Feuerwehr wird innert eines Jahres nach Vollzugsbeginn dieses Erlasses den neuen Vorschriften von Art. 37 dieses Erlasses angepasst.
 
-(3.1.2.)
+###### Art. 49 b) Beiträge aus dem Feuerschutzfonds 1. hängige Beitragsgesuche
 
-Regionale Stützpunkte
+<sup>1</sup> Beiträge an die Aufwendungen Dritter zur Verhütung von Brandschäden und zur Schadenbekämpfung nach Art. 53 Abs. 2 Bst. c des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^9] und der Verordnung über Beiträge aus dem Feuerschutzfonds vom 21. November 2006[^10] werden nach Vollzugsbeginn dieses Erlasses weiterhin nach bisherigem Recht ausgerichtet, wenn das für die Beschlussfassung über Projekt und Kredit zuständige Organ bei Vollzugsbeginn dieses Erlasses das Projekt beschlossen und das Beitragsgesuch eingereicht hat.
 
-Die Regierung kann zur Erfüllung besonderer Aufgaben der Feuerwehr regionale
-Stützpunkte bilden, insbesondere:*
-a) Gemeindefeuerwehren als Stützpunkte ausgestalten;
-b) Gemeindefeuerwehren zu Stützpunkten zusammenlegen.
-1
+###### Art. 50 2. nach Vollzugsbeginn eingereichte Beitragsgesuche für neue Depotbauten
 
-Sie regelt durch Verordnung10 insbesondere Einsatz, Organisation, Aufgaben,
-Ausrüstung und Erwerbsausfallentschädigungen. Sie setzt nach Anhören der politischen Gemeinden die Kostenanteile fest.*
-2
+<sup>1</sup> Beiträge für den baulichen Aufwand von neuen Feuerwehrdepots nach Art. 49 dieses Erlasses werden nach Vollzugsbeginn dieses Erlasses weiterhin nach den Bestimmungen der Verordnung über Beiträge aus dem Feuerschutzfonds vom 21. November 2006[^11] ausgerichtet, wenn:
 
-c) Feuerwehrpflicht*
-Art. 34*
-1
+- a) das Neubauprojekt aufgrund einer Zusammenlegung von zwei oder mehr Ortsfeuerwehren notwendig wird und ein wesentlicher wirtschaftlicher Vorteil daraus resultiert und
+- b) das für die Beschlussfassung über Projekt und Kredit zuständige Organ das Projekt innert fünf Jahren seit Vollzugsbeginn dieses Erlasses beschlossen und das Beitragsgesuch eingereicht hat.
 
-(3.1.3.)
+nGS 2019-104
 
-Grundsatz
+# \* Änderungstabelle - Nach Bestimmung
 
-Männer und Frauen sind in der Wohnsitzgemeinde feuerwehrpflichtig.
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2019-104 | 28.01.2020 | 01.01.2021 |
 
-Sie erfüllen die Feuerwehrpflicht, indem sie:
-a) Feuerwehrdienst in der Gemeinde, in einer Betriebsfeuerwehr oder in einem
-Stützpunkt leisten;
-b) eine Feuerwehrabgabe entrichten.
-2
+# \* Änderungstabelle - Nach Erlassdatum
 
-Die Feuerschutzkommission bestimmt, wer dienst- und wer abgabepflichtig ist.
-Sie berücksichtigt berufliche und persönliche Verhältnisse.
-3
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 28.01.2020 | 01.01.2021 | Erlass | Grunderlass | 2019-104 |
 
-10
-
-10
-
-VV zum FSG, sGS 871.11; V über die Entschädigungen für Feuerwehrdienst im regionalen
-Stützpunkt, sGS 871.15.
-
-871.1
-Art. 35*
-
-Umfang
-
-Die Feuerwehrpflicht besteht vom vollendeten 20. bis zum vollendeten 50. Altersjahr.
-1
-
-Der Gemeinderat kann Personen ab dem vollendeten 18. und bis zum vollendeten 55. Altersjahr zum Feuerwehrdienst verpflichten. Die Regierung legt durch
-Verordnung die Voraussetzungen fest.*
-2
-
-Art. 35bis*
-
-Entschädigung
-
-Die politische Gemeinde regelt:
-a) Besoldung der Dienstpflichtigen;
-b) Entschädigung für den Einsatz von Fahrzeugen.
-1
-
-Art. 36*
-
-Befreiung von der Dienstpflicht
-
-Von der Pflicht zum Feuerwehrdienst in der Gemeindefeuerwehr sind befreit:
-a) die Mitglieder der Regierung und der Staatssekretär sowie die vollamtlichen
-Mitglieder des Kantons- und des Verwaltungsgerichtes;
-b) die Staatsanwälte, Kreisgerichtspräsidenten, Untersuchungsrichter und
-Gemeindepräsidenten;
-c) die Geistlichen und Ordensleute;
-d) die praktizierenden Ärzte;
-e) das Pflegepersonal der Krankenanstalten und der Psychiatrischen Kliniken;
-f) das Kader und die Mannschaft der Kantons- und der Gemeindepolizei;
-g) ...
-h) die Dienstpflichtigen, die in einer anderen Gemeinde einer anerkannten
-Betriebsfeuerwehr angehören;
-i) werdende Mütter und Personen, die vorschul- oder primarschulpflichtige
-Kinder betreuen.
-1
-
-Die politische Gemeinde kann durch Reglement weitere Personengruppen im Interesse der Öffentlichkeit von der Dienstpflicht befreien.
-2
-
-Art. 37*
-
-Feuerwehrabgabe
-
-Feuerwehrpflichtige, die weder Feuerwehrdienst leisten noch mit einem Ehepartner oder einem Partner, der Feuerwehrdienst leistet, in ungetrennter Ehe oder in
-ungetrennter eingetragener Partnerschaft11 leben, haben in der Wohnsitzgemeinde
-eine jährliche Feuerwehrabgabe zu entrichten.
-1
-
-11
-
-Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni
-2004, SR 211.231.
-
-11
-
-871.1
-Die Feuerwehrabgabe wird vom steuerpflichtigen Einkommen, bei in ungetrennter Ehe lebenden Ehegatten vom steuerpflichtigen Familieneinkommen, bei in ungetrennter eingetragener Partnerschaft lebenden Partnern vom gesamten steuerpflichtigen Einkommen erhoben. Die Regierung regelt durch Verordnung Höchstund Mindestansätze. Die politische Gemeinde legt den Tarif fest.
-2
-
-Feuerwehrpflichtige, deren Staats- und Gemeindesteuern an der Quelle bezogen
-werden, haben die Feuerwehrabgabe nach einheitlichen, von der Regierung auf
-dem Verordnungsweg festgesetzten Tarifen zu entrichten.
-3
-
-Im Übrigen werden die Vorschriften über die Staats- und Gemeindesteuern 12
-sachgemäss angewendet.
-4
-
-Art. 38*
-
-Befreiung von der Feuerwehrpflicht
-
-Die politische Gemeinde kann durch Reglement von der Feuerwehrpflicht ganz
-oder teilweise befreien:
-a) Feuerwehrpflichtige, die während wenigstens 15 Jahren Feuerwehrdienst geleistet haben;
-b) Personen, die in einer dem Bevölkerungsschutz dienenden Milizorganisation
-Dienst leisten, wenn die Belastung derjenigen einer aktiv Feuerwehrdienst
-leistenden Person entspricht.
-1
-
-Die Befreiung gilt auch für den in ungetrennter Ehe lebenden Ehepartner, bei
-eingetragener Partnerschaft13 für den ungetrennt lebenden Partner.
-2
-
-3
-
-Der in anderen Gemeinden geleistete Dienst ist anzurechnen.
-
-Art. 39
-
-Verwendung der Feuerwehrabgabe*
-
-Die politische Gemeinde hat den Ertrag der Feuerwehrabgabe für Aufgaben nach
-diesem Gesetz zu verwenden.*
-1
-
-Soweit der Ertrag nicht für laufende Bedürfnisse gebraucht wird, ist er zur Schuldentilgung oder zur Reservebildung zu verwenden.
-2
-
-d) Aufgaben, Einsatzgebiet und Heranziehung Privater*
-Art. 40*
-1
-
-(3.1.4.)
-
-Aufgaben
-a) Hilfeleistung
-
-Die Feuerwehr ist Einsatzorganisation für Rettung und allgemeine Schadenwehr.
-
-12
-13
-
-12
-
-sGS 811.
-Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni
-2004, SR 211.231.
-
-871.1
-Sie leistet unverzüglich Hilfe, insbesondere bei:
-a) Bränden und Explosionen;
-b) Elementarereignissen;
-c) Ereignissen, welche die Umwelt schädigen oder gefährden.
-2
-
-3
-
-Die Hilfeleistung besonderer Organe bleibt vorbehalten.
-
-Art. 40bis*
-
-b) Dienstleistungen
-
-Die Feuerwehr kann zur Hilfe in der sanitätsdienstlichen Rettung herangezogen
-werden.
-1
-
-Lässt es sich mit der Erfüllung der Hilfeleistungspflicht nach Art. 40 dieses Erlasses vereinbaren, kann die Feuerwehr zu Dienstleistungen herangezogen werden,
-insbesondere zu:
-a) Verkehrs- und Ordnungsdienst, namentlich bei Festanlässen und anderen öffentlichen Veranstaltungen;
-b) technischen Einsätzen.
-2
-
-Art. 41
-
-c) Feuerwachen*
-
-In politischen Gemeinden, deren Gebiet dem Föhn oder anderen heftigen Winden ausgesetzt ist, hat die Feuerwehr bei stürmischem Wetter Feuerwachen aufzustellen.
-1
-
-Wo es die Verhältnisse erfordern, können durch Reglement auch Einwohner, die
-nicht feuerwehrdienstpflichtig sind, zum Feuerwachdienst verpflichtet werden.*
-2
-
-Feuerwachen sind auch bei Märkten, Ausstellungen, grösseren Theatervorführungen und anderen grösseren Veranstaltungen sowie unter aussergewöhnlichen
-Umständen aufzustellen.
-3
-
-Die Feuerwachen haben dafür zu sorgen, dass Brandgefahren begegnet wird. Sie
-leiten die erste Brandbekämpfung ein.
-4
-
-Art. 41bis*
-
-d) Schadenverhütung und Schadenbegrenzung
-
-Die Feuerwehr überwacht private Brandmelde- und Löschanlagen. Sie kann
-Kontrollen durchführen und die Funktionstüchtigkeit insbesondere beim Anschluss der Anlage sowie bei Übungen überprüfen.
-1
-
-Sie instruiert das mit Schutzaufgaben betraute Betriebspersonal über das Verhalten bei einem Ereignis.
-2
-
-3
-
-Der Inhaber bleibt für die Anlage verantwortlich.
-
-13
-
-871.1
-Art. 42*
-1
-
-Einsatzgebiet
-
-Einsatzgebiet der Feuerwehr ist die politische Gemeinde.
-
-Der Feuerwehr können für bestimmte Aufgaben weitere Gebiete zugeordnet werden.
-2
-
-3
-
-Die Feuerwehr leistet nach Möglichkeit ausserhalb ihres Einsatzgebietes Hilfe.
-
-Art. 43
-
-Heranziehung Privater
-a) Alarmpflicht
-
-Wer annehmen muss, dass ohne sein Eingreifen grösserer Schaden entstehen
-könnte, hat Brände und andere schadenstiftende Elementarereignisse sowie Erscheinungen, die auf solche Ereignisse deuten, sofort der Feuerwehr zu melden
-und Betroffene und Bedrohte zu alarmieren.
-1
-
-Art. 44
-
-b) Hilfeleistungspflicht
-
-Wer sich auf dem Schadenplatz oder in dessen unmittelbarer Nähe befindet,
-kann im Ernstfall von der Feuerwehr zur Mithilfe bei Lösch-, Sicherungs- und
-Rettungsarbeiten herangezogen werden.
-1
-
-Art. 45
-
-c) Beanspruchung von Sachen
-
-Die Feuerwehr kann sowohl im Ernstfall als auch zu Übungszwecken Liegenschaften, Gebäude, Fahrzeuge und andere Sachen Dritter benützen.
-1
-
-Die Eigentümer der beanspruchten Sachen sind im Übungsfalle vorgängig und
-im Ernstfall so rasch als möglich vom Feuerwehrkommandanten zu orientieren.
-2
-
-3
-
-Auf schutzwürdige Interessen der Betroffenen ist Rücksicht zu nehmen.
-
-e) Finanzielles*
-Art. 46*
-
-(3.1.5.)
-
-Kosten für Hilfeleistung
-a) allgemein
-
-Hilfeleistungen im Rahmen der allgemeinen Schadenwehr ausserhalb des Einsatzgebietes sind in der Regel unentgeltlich. Besondere Materialkosten werden in
-Rechnung gestellt.
-1
-
-Hilfeleistungen in dem für bestimmte Aufgaben zugeordneten Gebiet werden
-entschädigt. Die Entschädigung deckt:
-a) Kosten für das eingesetzte Personal;
-b) durch den Einsatz verursachte Kosten für Ausrüstung und Einsatzmittel;
-2
-
-14
-
-871.1
-c)
-3
-
-einen angemessenen Anteil der Gemeinkosten, wie Miete, Auslagen für Energie oder Gehälter.
-
-Die Regierung regelt die Entschädigung durch Verordnung.*
-
-Art. 46bis*
-
-b) für Private
-
-Hilfeleistungen für versicherte Ereignisse nach dem Gesetz über die Gebäudeversicherung14 sind unentgeltlich.
-1
-
-Einsätze infolge eines vorsätzlich oder grobfahrlässig verursachten Fehlalarms sowie Sicherungs- und Behebungsmassnahmen aufgrund gesetzlicher Vorschriften 15
-sind kostenpflichtig. In Rechnung gestellt werden:
-a) Zeitaufwand;
-b) ein angemessener Anteil zur Abschreibung der bereitgestellten Einsatzgeräte;
-c) Material- und Gemeinkosten.
-2
-
-3
-
-Die Regierung regelt die Ansätze durch Verordnung. 16*
-
-Art. 46ter*
-
-c) Kostentragung
-
-Der Verursacher trägt die Kosten. Bei mehreren Verursachern werden die Kosten
-belastet:
-a) in erster Linie demjenigen, der die kostenpflichtigen Leistungen durch eigenes
-Verhalten schuldhaft bewirkte;
-b) in zweiter Linie demjenigen, der für eigenes oder fremdes Verhalten einzustehen hat;
-c) in letzter Linie demjenigen, der ohne eigenes Verschulden die Verantwortung
-für eine gefährliche Sache trägt.
-1
-
-2
-
-Die Kosten werden nach dem Anteil an der Verursachung belastet.
-
-Nicht gedeckte Kosten werden der politischen Gemeinde belastet, auf deren Gebiet der Einsatz erfolgte.
-3
-
-Art. 46quater* Kosten für Dienstleistungen und Feuerwachen
-Wer Dienstleistungen und Feuerwachen beansprucht, hat eine Entschädigung
-nach Aufwand zu leisten.
-1
-
-2
-
-Der Gemeinderat regelt die Ansätze.
-
-14
-15
-16
-
-Art. 31 GVG, sGS 873.1.
-Art. 59 des BG über den Umweltschutz vom 7. Oktober 1983, SR 814.01; Art. 8 des BG über
-den Schutz der Gewässer vom 24. Januar 1991, SR 814.20.
-T für die Schadenbekämpfung, sGS 871.16.
-
-15
-
-871.1
-Art. 46quinquies* Kosten für Schadenverhütung und Schadenbegrenzung
-Für Aufgaben der Schadenverhütung und der Schadenbegrenzung kann vom
-Anlage- oder Betriebsinhaber eine angemessene Entschädigung verlangt werden.
-1
-
-Sie setzt sich zusammen aus:
-a) einer einmaligen Gebühr für die Kosten der Bereitstellung des Anschlusses
-von Brandmelde- und Löschanlagen an die Empfangszentrale. Für die Festlegung der Ansätze wird die Erleichterung der Schadenbekämpfung berücksichtigt;
-b) jährlich wiederkehrenden Gebühren für den Unterhalt des Anschlusses, die
-Weiterleitung von Störungen am Übertragungssystem und Kontrollaufgaben;
-c) Gebühren für ausserordentlich umfangreiche Personalinstruktionen.
-2
-
-3
-
-Die Regierung regelt die Entschädigung durch Verordnung. 17*
-
-Art. 46sexies* Verjährung
-Forderungen aus Hilfeleistungen verjähren fünf Jahre, nachdem Schadenereignis
-und Verursacher bekannt geworden sind.
-1
-
-Forderungen aus Dienstleistungen und Feuerwachen verjähren fünf Jahre nach
-der erbrachten Leistung.
-2
-
-Die Verjährung steht während eines Rechtsmittelverfahrens still. Sie wird durch
-den Erlass einer Verfügung unterbrochen.
-3
-
-4
-
-Forderungen verjähren in jedem Fall nach zehn Jahren.
-
-Art. 46septies* Vollzug
-Die politische Gemeinde, deren Feuerwehr Hilfe leistete, erhebt die Kosten beim
-Pflichtigen durch Rechnungstellung.
-1
-
-2
-
-Sie verfügt Gebühren.
-
-3
-
-Sie zieht die von Dritten in Rechnung gestellten Kosten ein.
-
-Art. 46octies* Kosten der regionalen Stützpunkte
-Der Staat trägt die Kosten der regionalen Kosten der Stützpunkte für:
-a) Beschaffung und Erneuerung der Ausrüstung;
-b) bauliche Massnahmen;
-c) Aus- und Weiterbildung der Fachleute.
-1
-
-17
-
-16
-
-T für die Schadenbekämpfung, sGS 871.16.
-
-871.1
-Die politischen Gemeinden tragen die verbleibenden Kosten nach der Anzahl
-Einwohner.
-2
-
-Art. 47*
-
-Haftung
-
-Die politischen Gemeinden haften für Schäden, die Feuerwehrpflichtige in Ausübung ihrer Dienstpflicht und hilfeleistende Zivilpersonen erleiden, sowie für
-Schäden, welche die Feuerwehr verursacht.
-1
-
-Die Haftung entfällt, wenn von anderer Seite Ersatz geleistet wird oder wenn der
-Geschädigte den Schaden vorsätzlich verursacht hat.
-2
-
-Hat der Geschädigte den Schaden grobfahrlässig herbeigeführt, so entfällt die
-Haftung in einem dem Grade des Verschuldens entsprechenden Ausmass.
-3
-
-Die politischen Gemeinden haben eine Versicherung abzuschliessen, die das Risiko aus der Haftung gemäss diesem Artikel deckt.
-4
-
-Art. 48*
-
-Rückgriff
-
-Auf Personen, die den Einsatz der Feuerwehr durch eine vorsätzliche oder grobfahrlässige rechtswidrige Handlung oder Unterlassung nötig gemacht oder veranlasst haben, kann für alle Auslagen aus dem Einsatz Rückgriff genommen werden.
-1
-
-2. Einsatzmittel und Einsatzgeräte*
-Art. 49*
-
-(3.2.)
-
-Grundsatz
-
-Die politische Gemeinde sorgt dafür, dass jederzeit genügend Löschwasser und
-andere Einsatzmittel sowie Einsatzgeräte zur Verfügung stehen.
-1
-
-Art. 50*
-
-Sicherstellung von Löschwasser
-
-Ist die politische Gemeinde nicht Träger der Löschwasserversorgung, so hat sie
-sich an den Kosten der Sicherstellung von Löschwasser angemessen zu beteiligen.
-1
-
-Die politische Gemeinde kann unter entsprechender Kostenbeteiligung den Träger der Löschwasserversorgung verpflichten, das nötige Löschwasser sicherzustellen und die erforderlichen Anlagen zu errichten oder zu erweitern.
-2
-
-Art. 50bis*
-
-Andere Einsatzmittel und Einsatzgeräte
-
-Stellt die politische Gemeinde nicht genügend andere Einsatzmittel und Einsatzgeräte zur Verfügung, so hat sie sich an deren Bereitstellung angemessen zu beteiligen.
-1
-
-17
-
-871.1
-Art. 51*
-
-Gebühren
-a) Grundsatz
-
-Wer eine Gefährdung schafft, wird gebührenpflichtig, soweit diese vermindert
-wird durch Bereitstellung und Gewährleistung der Einsatzbereitschaft von:
-a) besonders kostspieligen Wasserzuleitungen oder Wasserversorgungsanlagen;
-b) Löschmitteln sowie anderen Einsatzmitteln und Einsatzgeräten in besonderem Umfang;
-c) besonders geschulten Einsatzkräften;
-d) umfangreichen Alarmplänen und ständig besetzten Alarmempfangsstellen.
-1
-
-Art. 51bis*
-
-b) einmalige Gebühr
-
-Wird eine Gefährdung durch besondere Massnahmen nach Art. 51 dieses Gesetzes vermindert, so ist dafür eine einmalige Gebühr zu entrichten.
-1
-
-Die Gebühr bemisst sich nach:
-a) Gefahrenpotential;
-b) Kosten für die erforderlichen besonderen Massnahmen.
-2
-
-3
-
-Der Anspruch entsteht mit der Verminderung der Gefährdung.
-
-Die Regierung legt durch Verordnung 18 Gefährdungsklassen und die für die Zuordnung massgebenden Bewertungskriterien fest. Die politische Gemeinde bestimmt die Gebührenansätze für die besonderen Massnahmen. Sie berücksichtigt
-das Einsatzgebiet.*
-4
-
-Art. 51ter*
-
-c) wiederkehrende Gebühren
-
-Für die Gewährleistung der Einsatzbereitschaft sind jährlich wiederkehrende Gebühren zu entrichten.
-1
-
-Die Gebühren decken:
-a) Abschreibungskosten;
-b) Nachrüstungs- und Unterhaltskosten;
-c) Kosten für die Weiterbildung.
-2
-
-Die politische Gemeinde bestimmt die Gebührenansätze. Sie berücksichtigt den
-Erneuerungs-, den Modernisierungs- und den Weiterbildungsbedarf sowie das
-Gefahrenpotential und das Einsatzgebiet.*
-3
-
-Art. 51quater* d) Gebührenerhebung
-Die politische Gemeinde, von deren Gebiet eine Gefährdung ausgeht, verfügt die
-Gebühren.
-1
-
-18
-
-18
-
-VV zum FSG, sGS 871.11.
-
-871.1
-Art. 51quinquies* e) Verjährung
-Die Gebühren verjähren fünf Jahre nach der Entstehung des Anspruchs, in jedem
-Fall nach zehn Jahren.
-1
-
-Die Verjährung steht während eines Rechtsmittelverfahrens still. Sie wird durch
-den Erlass einer Verfügung unterbrochen.
-2
-
-IIIbis. Beiträge*
-
-(3bis.)
-
-Art. 51sexies* Feuerschutzabgabe
-Die Gebäudeeigentümer entrichten eine zweckgebundene Abgabe zur Finanzierung der staatlichen Feuerschutzaufgaben.
-1
-
-Die Abgabe beträgt höchstens 20 Rappen je tausend Franken des versicherten
-Gebäudewertes.
-2
-
-Die Regierung legt durch Verordnung die Höhe der Abgabe fest. Sie kann Veranlagung und Bezug der Gebäudeversicherungsanstalt übertragen.
-3
-
-IV. Straf- und Disziplinarbestimmungen*
-Art. 52*
-
-(4.)
-
-Übertretungen
-
-Wer Vorschriften dieses Gesetzes und gestützt darauf erlassene Vorschriften über
-den Feuerschutz verletzt, wird mit Busse bestraft.
-1
-
-2
-
-…
-
-3
-
-In leichten Fällen kann eine Verwarnung ausgesprochen werden.
-
-Art. 53*
-
-Disziplinarfehler
-
-Disziplinarfehler von Feuerwehrdienstpflichtigen, ausgenommen solche des Feuerwehrkommandanten, seiner Stellvertreter und von Angehörigen der Berufsfeuerwehr, können mit einem Verweis oder mit einer Geldleistung bis Fr. 200.– geahndet werden.
-1
-
-Zur Untersuchung und zum Erlass der Disziplinarmassnahmen ist die Feuerschutzkommission zuständig. Im Übrigen wird das Disziplinargesetz 19 sachgemäss
-angewendet.
-2
-
-19
-
-sGS 161.3.
-
-19
-
-871.1
-
-V. Schlussbestimmungen
-Art. 54
-
-(5.)
-
-Vorschriften der Regierung
-a) Verordnungen*
-
-Die Regierung erlässt die näheren Vorschriften über den Feuerschutz, namentlich über:*
-a) die Erstellung, die Änderung und den Unterhalt von Gebäuden und Anlagen;
-b) die Lagerung und die Verarbeitung von feuergefährlichen und explosiven
-Stoffen;
-c) die Organisation des öffentlichen Feuerschutzes.
-1
-
-Die Regierung erlässt auch die zum Vollzug der eidgenössischen Feuerschutzvorschriften erforderlichen kantonalen Vorschriften, soweit dieses Gesetz und andere
-kantonale Gesetze keine Regelung treffen.*
-2
-
-Die Regierung erlässt die näheren Feuerschutzvorschriften durch Verordnung 20
-oder durch Allgemeinverbindlicherklärung von Richtlinien anerkannter Fachinstanzen.21*
-3
-
-Art. 55
-
-b) Vereinbarungen
-
-Die Regierung kann mit anderen Kantonen und Staaten Vereinbarungen über
-die Zusammenarbeit im öffentlichen Feuerschutz abschliessen, namentlich über
-die nachbarliche Hilfe der Feuerwehren.*
-1
-
-Art. 56
-
-Vorschriften des Gemeinderates
-
-Der Gemeinderat hat im Rahmen des staatlichen Rechtes Vorschriften über die
-Organisation und das Verfahren des öffentlichen Feuerschutzes in den Gemeinden, namentlich über die Organisation der Gemeindefeuerwehr, zu erlassen.
-1
-
-Art. 57
-
-Vorübergehende Vorschriften
-
-Unter besonderen, die Feuergefahr erhöhenden Umständen, wie ausserordentliche Trockenheit, Wasserknappheit und Grossanlässe, können das zuständige Departement22 oder der Gemeinderat vorübergehende besondere Feuerschutzvorschriften erlassen.
-1
-
-Diese Vorschriften des Gemeinderates unterstehen dem Auflageverfahren nicht.
-Sie sind dem zuständigen Departement23 mitzuteilen. Das Departement kann abweichende Anordnungen treffen.
-2
-
-20
-21
-22
-23
-
-20
-
-VV zum FSG, sGS 871.11.
-RRB über die Allgemeinverbindlicherklärung von Feuerschutzbestimmungen, sGS 871.14.
-Finanzdepartement; Art. 24 lit. f GeschR, sGS 141.3.
-Finanzdepartement; Art. 24 lit. f GeschR, sGS 141.3.
-
-871.1
-Art. 58
-
-Aufhebung bisherigen Rechtes
-
-Es werden aufgehoben:
-a) das Gesetz über die Feuerpolizei vom 30. Dezember 1935; 24
-b) 25
-1
-
-Art. 59*
-
-…
-
-Art. 60
-
-26
-
-Art. 61
-
-c) Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
-
-Art. 167 Abs. 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
-vom 3. Juli 1911/22. Juli 194227 wird durch folgende Ziff. 4 ergänzt: «Ein gesetzliches Grundpfandrecht, das allen eingetragenen Pfandrechten vorgeht, besteht besonders für:
-4. die Forderung auf Deckung der Kosten, die nach dem Gesetz über den Feuerschutz28 aus der Mängelbehebung durch den Gemeinderat zulasten des Eigentümers entstehen.»
-1
-
-Art. 63
-
-Übergangsbestimmungen
-a) bestehende Bauten und Anlagen
-
-Bei Vollzugsbeginn dieses Gesetzes bestehende Bauten, Anlagen und Einrichtungen, die den neuen Vorschriften nicht genügen, sind zulässig, wenn sie den bishe rigen Vorschriften entsprechen und keine besondere Gefahr bilden.
-1
-
-Werden bestehende Bauten, Anlagen und Einrichtungen geändert oder einem
-anderen Zweck zugeführt, so sind sie den neuen Vorschriften anzupassen, soweit
-dies zumutbar ist.
-2
-
-Art. 64
-
-b) Organisation des Feuerschutzes
-
-Die Organisation des öffentlichen Feuerschutzes ist innert zwei Jahren nach
-Vollzugsbeginn dieses Gesetzes den neuen Vorschriften anzupassen.
-1
-
-24
-25
-26
-27
-28
-
-bGS 4, 457.
-Überholt durch Art. 19 UeStG, sGS 921.1.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-sGS 911.1.
-sGS 871.1.
-
-21
-
-871.1
-Art. 65
-
-c) Wählbarkeit als Kaminfeger
-
-Wer schon vor Vollzugsbeginn dieses Gesetzes als Kaminfeger gewählt war, kann
-weiterhin als Kaminfeger gewählt werden, auch wenn er keinen Ausweis im Sinne
-von Art. 26 Abs. 1 dieses Gesetzes besitzt.
-1
-
-Art. 66
-
-Aufhebung des Gemeindefeuerwehrhilfsfondes
-
-Hebt der Gemeinderat den Gemeindefeuerwehrhilfsfond auf, so sind die Mittel
-für den Feuerschutz zu verwenden.
-1
-
-Art. 67
-1
-
-Vollzugsbeginn
-
-Die Regierung bestimmt, wann dieses Gesetz in Vollzug tritt.*
-
-22
-
-871.1
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Ingress
-Art. 2, Abs. 1
-Art. 2, Abs. 2
-Art. 8, Abs. 2
-Art. 9, Abs. 1
-Art. 10, Abs. 1
-Art. 10, Abs. 2
-Art. 16, Abs. 1
-Art. 17
-Art. 17, Abs. 3
-Art. 17bis
-Art. 19, Abs. 3
-Art. 20
-Art. 21
-Art. 24
-Art. 24bis
-Art. 25
-Art. 26
-Art. 26, Abs. 2
-Art. 26, Abs. 3
-Art. 28, Abs. 1
-Gliederungstitel 3.
-Gliederungstitel 3.1.1.
-Art. 32
-Art. 33
-Gliederungstitel 3.1.2.
-Art. 33bis
-Art. 33bis, Abs. 1
-Art. 33bis, Abs. 2
-Gliederungstitel 3.1.3.
-Art. 34
-Art. 35
-Art. 35, Abs. 2
-Art. 35bis
-Art. 36
-Art. 37
-Art. 38
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Artikeltitel geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-5, 511
-32–109
-2016-098
-32–109
-32–109
-26–147
-32–109
-32–109
-26–147
-26–147
-42–55
-26–147
-32–109
-26–147
-32–109
-32–109
-32–109
-32–109
-32–109
-
-Erlassdatum
-18.06.1968
-09.01.1997
-28.06.2016
-09.01.1997
-09.01.1997
-08.11.1990
-09.01.1997
-09.01.1997
-08.11.1990
-08.11.1990
-23.01.2007
-08.11.1990
-09.01.1997
-08.11.1990
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-
-Vollzugsbeginn
-01.01.1970
-keine Angabe
-01.01.2017
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-32–109
-32–109
-32–109
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-32–109
-32–109
-26–147
-26–147
-26–147
-32–109
-26–147
-38–54
-42–55
-31–27
-
-09.01.1997
-09.01.1997
-09.01.1997
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-09.01.1997
-09.01.1997
-08.11.1990
-08.11.1990
-08.11.1990
-09.01.1997
-08.11.1990
-07.11.2002
-23.01.2007
-09.11.1995
-
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-23
-
-871.1
-Bestimmung
-Art. 39
-Art. 39, Abs. 1
-Gliederungstitel 3.1.4.
-Art. 40
-Art. 40bis
-Art. 41
-Art. 41, Abs. 2
-Art. 41bis
-Art. 42
-Gliederungstitel 3.1.5.
-Art. 46
-Art. 46, Abs. 3
-Art. 46bis
-Art. 46bis, Abs. 3
-Art. 46ter
-Art. 46quater
-Art. 46quinquies
-Art. 46quinquies, Abs. 3
-Art. 46sexies
-Art. 46septies
-Art. 46octies
-Art. 47
-Art. 48
-Gliederungstitel 3.2.
-Art. 49
-Art. 50
-Art. 50bis
-Art. 51
-Art. 51bis
-Art. 51bis, Abs. 4
-Art. 51bis, Abs. 4
-Art. 51ter
-Art. 51ter, Abs. 3
-Art. 51quater
-Art. 51quinquies
-Gliederungstitel 3bis.
-Art. 51sexies
-Gliederungstitel 4.
-Art. 52
-Art. 53
-Art. 54
-
-24
-
-Änderungstyp
-Artikeltitel geändert
-geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-Artikeltitel geändert
-
-nGS-Fundstelle
-26–147
-
-Erlassdatum Vollzugsbeginn
-08.11.1990
-keine Angabe
-
-26–147
-26–147
-39–117
-39–117
-26–147
-
-08.11.1990
-08.11.1990
-29.06.2004
-29.06.2004
-08.11.1990
-
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-26–147
-26–147
-26–147
-26–147
-26–147
-32–109
-26–147
-32–109
-26–147
-26–147
-26–147
-32–109
-26–147
-26–147
-31–46
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-32–109
-2016-098
-26–147
-2016-098
-26–147
-26–147
-31–133
-31–133
-26–147
-42–30
-9, 569
-32–109
-
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-09.01.1997
-08.11.1990
-09.01.1997
-08.11.1990
-08.11.1990
-08.11.1990
-09.01.1997
-08.11.1990
-08.11.1990
-11.01.1996
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-09.01.1997
-28.06.2016
-08.11.1990
-28.06.2016
-08.11.1990
-08.11.1990
-11.01.1996
-11.01.1996
-08.11.1990
-21.11.2006
-28.03.1974
-09.01.1997
-
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2017
-keine Angabe
-01.01.2017
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-871.1
-Bestimmung
-Art. 54, Abs. 1
-Art. 54, Abs. 2
-Art. 54, Abs. 3
-Art. 55, Abs. 1
-Art. 59
-Art. 67, Abs. 1
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-
-nGS-Fundstelle
-32–109
-32–109
-32–109
-32–109
-7, 685
-32–109
-
-Erlassdatum
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-01.12.1970
-09.01.1997
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Änderungstyp
-Grunderlass
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-nGS-Fundstelle
-5, 511
-7, 685
-9, 569
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-18.06.1968
-01.12.1970
-28.03.1974
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-
-Vollzugsbeginn
-01.01.1970
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
-Erlass
-Art. 59
-Art. 53
-Art. 9, Abs. 1
-Art. 16, Abs. 1
-Art. 17
-Art. 17bis
-Art. 20
-Gliederungstitel 3.
-Gliederungstitel 3.1.1.
-Art. 32
-Art. 33
-Gliederungstitel 3.1.2.
-Art. 33bis
-Gliederungstitel 3.1.3.
-Art. 34
-Art. 35
-Art. 35bis
-Art. 39
-
-08.11.1990
-08.11.1990
-08.11.1990
-
-keine Angabe
-keine Angabe
-keine Angabe
-
-Art. 39, Abs. 1
-Gliederungstitel 3.1.4.
-Art. 41
-
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Art. 41, Abs. 2
-Art. 41bis
-Art. 42
-Gliederungstitel 3.1.5.
-Art. 46
-Art. 46bis
-Art. 46ter
-Art. 46quater
-Art. 46quinquies
-
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-
-25
-
-871.1
-Erlassdatum
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-08.11.1990
-09.11.1995
-11.01.1996
-11.01.1996
-11.01.1996
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
-Art. 46sexies
-Art. 46septies
-Art. 47
-Art. 48
-Gliederungstitel 3.2.
-Art. 49
-Art. 50
-Art. 50bis
-Art. 51
-Art. 51bis
-Art. 51ter
-Art. 51quater
-Art. 51quinquies
-Gliederungstitel 4.
-Art. 38
-Art. 46octies
-Gliederungstitel 3bis.
-Art. 51sexies
-Ingress
-Art. 2, Abs. 2
-Art. 8, Abs. 2
-Art. 10, Abs. 1
-Art. 10, Abs. 2
-Art. 19, Abs. 3
-Art. 21
-Art. 24
-Art. 24bis
-Art. 25
-Art. 26
-
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-09.01.1997
-
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Art. 26, Abs. 2
-Art. 26, Abs. 3
-Art. 28, Abs. 1
-Art. 33bis, Abs. 1
-Art. 33bis, Abs. 2
-Art. 35, Abs. 2
-Art. 46, Abs. 3
-Art. 46bis, Abs. 3
-Art. 46quinquies, Abs. 3
-Art. 51bis, Abs. 4
-Art. 54
-
-09.01.1997
-09.01.1997
-
-keine Angabe
-keine Angabe
-
-Art. 54, Abs. 1
-Art. 54, Abs. 2
-
-26
-
-Änderungstyp
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Artikeltitel geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-
-nGS-Fundstelle
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-26–147
-31–27
-31–46
-31–133
-31–133
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-32–109
-
-871.1
-Erlassdatum
-09.01.1997
-09.01.1997
-09.01.1997
-07.11.2002
-29.06.2004
-29.06.2004
-21.11.2006
-23.01.2007
-23.01.2007
-28.06.2016
-28.06.2016
-28.06.2016
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2017
-01.01.2017
-01.01.2017
-
-Bestimmung
-Art. 54, Abs. 3
-Art. 55, Abs. 1
-Art. 67, Abs. 1
-Art. 36
-Art. 40
-Art. 40bis
-Art. 52
-Art. 17, Abs. 3
-Art. 37
-Art. 2, Abs. 1
-Art. 51bis, Abs. 4
-Art. 51ter, Abs. 3
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-32–109
-32–109
-32–109
-38–54
-39–117
-39–117
-42–30
-42–55
-42–55
-2016-098
-2016-098
-2016-098
-
-27
+[^1]: ABl 2018, 1433 ff.
+[^2]: Abgekürzt FSG. Vom Kantonsrat erlassen am 27. November 2019; nach unbenützter Referendumsfrist rechtsgültig geworden am 28. Januar 2020; in Vollzug ab 1. Januar 2021.
+[^3]: Vgl. Gesetz über die Gebäudeversicherung vom 26. Dezember 1960, sGS 873.1.
+[^4]: Interkantonales Organ Technische Handelshemmnisse (IOTH), vgl. Art. 6 der Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse vom 23. Oktober 1998, sGS 552.531.
+[^5]: sGS 951.1.
+[^6]: sGS 731.1.
+[^7]: SR 220.
+[^8]: sGS 873.
+[^9]: sGS 873.1.
+[^10]: sGS 872.3.
+[^11]: sGS 872.3.
