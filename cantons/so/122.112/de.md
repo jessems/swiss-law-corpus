@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191699/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-Vom 11. April 2000 (Stand 1. November 2020)
+Vom 11. April 2000 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -347,6 +347,12 @@ Anhang 1
 
 Anhang 1
 
+15.12.2020
+
+01.01.2021
+
+Anhang 1
+
 Änderung
 geändert
 aufgehoben
@@ -377,6 +383,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2011,12
@@ -389,6 +396,7 @@ GS 2017, 30
 GS 2017, 58
 GS 2020, 32
 GS 2020, 44
+GS 2020, 82
 
 5
 
@@ -505,6 +513,12 @@ Anhang 1
 
 01.11.2020
 
+Anhang 1
+
+15.12.2020
+
+01.01.2021
+
 6
 
 Änderung
@@ -537,6 +551,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2015, 31
@@ -549,6 +564,7 @@ GS 2017, 30
 GS 2017, 58
 GS 2020, 32
 GS 2020, 44
+GS 2020, 82
 
 122.112
 Anhang zur RVOV
@@ -605,7 +621,7 @@ STK Lemma 12 eingefügt am 28. September 2010.
 STK Lemma 13 eingefügt am 28. September 2010.
 STK Lemma 14 eingefügt am 28. September 2010.
 STK Lemma 18 eingefügt am 10. November 2015.
-STK Lemma 19 eingefügt am 24. August 2020
+STK Lemma 19 eingefügt am 24. August 2020.
 
 1
 
@@ -755,6 +771,30 @@ Dienste, Sozialhilfe, Sozialprojekte und soziale Dienstleistungen)
 - ...4)
 - Kontrollen im Bereich Lebensmittel und Gebrauchsgegenstände
 inkl. Führung eines Laboratoriums5)
+- Behandlung von Beitragsgesuchen an den Swisslos-Fonds und
+an den Swisslos-Sportfonds6)
+
+1)
+2)
+3)
+4)
+5)
+
+6)
+
+4
+
+DDI Lemma 4 aufgehoben am 12. Juli 2005.
+DDI Lemma 6 aufgehoben am 12. Juli 2005.
+DDI Lemma 9 aufgehoben am 24. März 2014.
+DDI Lemma 13 aufgehoben am 12. Juli 2005.
+DDI Lemma 15 angefügt am 6. Juni 2017.
+DDI Lemma 16 angefügt am 15. Dezember 2020.
+
+122.112
+DEPARTEMENT
+
+Aufgaben
 
 VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
 
@@ -771,29 +811,22 @@ VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
 - Bäuerliches Bildungszentrum Wallierhof
 - Schutz und Nutzung Wald und Staatsforstbetriebe
 - Verteidigung
-- Bevölkerungsschutz6)
+- Bevölkerungsschutz1)
 - Sozialversicherungen (AHV/IV/EL/EO/FAK/IPV)
 - Gebäudeversicherung, Feuerwehr, Brandschutz
-- Aufsicht über berufliche Vorsorge und Stiftungen7)
+- Aufsicht über berufliche Vorsorge und Stiftungen2)
 - Gemeinden (inkl. Zivilstand und Bürgerrecht, Finanzausgleich)
-- Kontrollen im Bereich Primärproduktion und Schlachtung8)
+- Kontrollen im Bereich Primärproduktion und Schlachtung3)
+- Schiesswesen4)
 
 1)
 2)
 3)
 4)
-5)
-6)
-7)
-8)
 
-4
-
-DDI Lemma 4 aufgehoben am 12. Juli 2005.
-DDI Lemma 6 aufgehoben am 12. Juli 2005.
-DDI Lemma 9 aufgehoben am 24. März 2014.
-DDI Lemma 13 aufgehoben am 12. Juli 2005.
-DDI Lemma 15 angefügt am 6. Juni 2017.
 VWD Lemma 13 Fassung vom 28. September 2010.
 VWD Lemma 16 angefügt am 21. Oktober 2003.
 VWD Lemma 18 angefügt am 6. Juni 2017.
+VWD Lemma 19 angefügt am 9. Juni 2020.
+
+5
