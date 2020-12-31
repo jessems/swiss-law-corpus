@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "731"
 title: "Gesetz über den Bevölkerungsschutz und den Zivilschutz im Kanton Basel-Landschaft"
 lang: "de"
-version: "2004-09-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/731/versions/2607/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/731/versions/2795/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3611"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den Bevölkerungsschutz und den Zivilschutz im Kanton Basel-Landschaft
 
-Vom 05.02.2004 (Stand 01.09.2004)
+Vom 05.02.2004 (Stand 01.01.2021)
 
 Der Landrat,
 
@@ -250,6 +250,10 @@ beschliesst:
 
 <sup>1</sup> Schutzdienstpflichtige können der Personalreserve zugewiesen werden, wenn der Sollbestand aller Zivilschutzkompanien um 10 % überschritten wird.
 
+###### § 27a \* Übergangsbestimmung Schutzdienstpflicht
+
+<sup>1</sup> Schutzdienstpflichtige, die ihre Schutzdienstpflicht in der Zeit vom 1. Januar 2021 bis zum 31. Dezember 2025 erfüllen, bleiben schutzdienstpflichtig bis zum Ende des Jahres, in dem sie 40 Jahre alt werden.
+
 ## 3.3 Zuständigkeiten im Zivilschutz
 
 ###### § 28 Zuständigkeit des Kantons
@@ -378,19 +382,23 @@ GS 35.0203
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/6849)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8156)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 05.02.2004 | 01.09.2004 | Erlass | Erstfassung | GS 35.0203 |
+| 10.09.2020 | 01.01.2021 | § 27a | eingefügt | GS 2020.093 |
+| 10.09.2020 | 01.01.2021 | Anhang 1 | Name und Inhalt geändert | GS 2020.093 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 05.02.2004 | 01.09.2004 | Erstfassung | GS 35.0203 |
+| § 27a | 10.09.2020 | 01.01.2021 | eingefügt | GS 2020.093 |
+| Anhang 1 | 10.09.2020 | 01.01.2021 | Name und Inhalt geändert | GS 2020.093 |
 
 [^1]: SGS 100
 [^2]: Heute: Sicherheitsdirektion.
