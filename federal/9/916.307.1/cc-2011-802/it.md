@@ -5,14693 +5,2510 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/802"
 title: "Ordinanza del DEFR del 26 ottobre 2011 concernente la produzione e l'immissione sul mercato degli alimenti per animali, additivi per alimenti per animali e alimenti dietetici per animali (Ordinanza sul libro dei prodotti destinati all'alimentazione animale, OLAlA)"
 short: "OLAlA"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/802/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-802-20200101-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/802/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2011-802-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
 916.307.1
-Ordinanza del DEFR
-concernente la produzione e l’immissione sul mercato degli
-alimenti per animali, additivi per alimenti per animali e
-alimenti dietetici per animali
-(Ordinanza sul libro dei prodotti destinati all’alimentazione animale,
-OLAlA)1
-del 26 ottobre 2011 (Stato 1° gennaio 2020)
 
-Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)2,
-visti gli articoli 7 capoverso 2, 8, 9 capoverso 1, 11, 15 capoverso 2, 16,
-19 capoverso 3, 20, 21 capoverso 2, 25 capoversi 2 e 3, 27 capoverso 2,
-30 capoverso 6, 31 capoverso 1, 32 capoverso 6, 36 capoversi 1 e 2,
-42 capoversi 5 e 6, 43 capoverso 2, 58 capoversi 1 e 2 e 69 dell’ordinanza
-del 26 ottobre 20113 sugli alimenti per animali (OsAlA),4
+Ordinanza del DEFR<br>concernente la produzione e l’immissione sul mercato degli alimenti per animali, additivi per alimenti per animali e alimenti dietetici per animali
+
+(Ordinanza sul libro dei prodotti destinati all’alimentazione animale, OLAlA)**[^1]**
+
+del 26 ottobre 2011 (Stato 1° gennaio 2021)
+
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)*[^2]*,
+
+visti gli articoli 7 capoverso 2, 8, 9 capoverso 1, 11, 15 capoverso 2, 16, <br>19 capoverso 3, 20, 21 capoverso 2, 25 capoversi 2 e 3, 27 capoverso 2, <br>30 capoverso 6, 31 capoverso 1, 32 capoverso 6, 36 capoversi 1 e 2, <br>42 capoversi 5 e 6, 43 capoverso 2, 58 capoversi 1 e 2 e 69 dell’ordinanza <br>del 26 ottobre 2011[^3] sugli alimenti per animali (OsAlA),[^4]
+
 ordina:
 
-Sezione 1:
-Materie prime, alimenti composti e alimenti dietetici per animali
-Art. 1
+# Sezione 1: Materie prime, alimenti composti e alimenti dietetici per animali
 
-Requisiti tecnici relativi agli alimenti per animali
+###### Art. 1 Requisiti tecnici relativi agli alimenti per animali
 
-Gli alimenti per animali devono essere conformi alle disposizioni tecniche relative
-alle impurità e ad altre proprietà chimiche riportate nell’allegato 1.1.
-Art. 1a5
+Gli alimenti per animali devono essere conformi alle disposizioni tecniche relative alle impurità e ad altre proprietà chimiche riportate nell’allegato 1.1.
 
-Materie prime che non devono essere notificate
+###### Art. 1a[^5] Materie prime che non devono essere notificate
 
 L’elenco delle materie prime che non devono essere notificate figura nell’allegato 1.4.
-Art. 2
 
-Sostanze vietate o autorizzate con restrizioni nell’alimentazione
-animale
+###### Art. 2 Sostanze vietate o autorizzate con restrizioni nell’alimentazione animale
 
-Sono vietati o autorizzati con restrizioni l’immissione sul mercato e l’uso come
-alimenti per animali delle sostanze riportate nell’allegato 4.1.
-RU 2011 5699
-1
-Nuovo testo giusta il n. I dell’O del DEFR del 31 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6401).
-2
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-3
-RS 916.307
-4
-Nuovo testo giusta il n. I dell’O del DEFR del 15 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1739).
-5
-Introdotto dal n. I dell’O del DEFR del 15 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1739).
+Sono vietati o autorizzati con restrizioni l’immissione sul mercato e l’uso come alimenti per animali delle sostanze riportate nell’allegato 4.1.
 
-1
+###### Art. 3 Maggiori controlli
 
-916.307.1
-Art. 3
+<sup>1</sup> L’allegato 4.2 parte 1 contiene l’elenco degli alimenti per animali la cui importazione sottostà a maggiori controlli secondo l’articolo 58 OsAlA. Nello stesso sono indicati anche i controlli specifici con le relative frequenze per prodotto e Paese d’origine.
 
-Produzione agricola
+<sup>2</sup> Qualora provengano da Paesi esterni all’UE, gli alimenti per animali elencati nell’allegato 4.2 parte 1 possono essere importati in Svizzera soltanto su preavviso, attraverso gli aeroporti di Ginevra e Zurigo.
 
-Maggiori controlli
+<sup>3</sup> All’atto della liberazione della merce controllata l’organismo di controllo compila un documento d’accompagnamento secondo l’allegato 4.2 parte 2, che deve accompagnare la merce fino al consumatore finale.
 
-1 L’allegato 4.2 parte 1 contiene l’elenco degli alimenti per animali la cui importa-
+###### Art. 4 Tenore di additivi per alimenti per animali
 
-zione sottostà a maggiori controlli secondo l’articolo 58 OsAlA. Nello stesso sono
-indicati anche i controlli specifici con le relative frequenze per prodotto e Paese
-d’origine.
-2 Qualora
+<sup>1</sup> Fatte salve le condizioni d’uso stabilite nell’autorizzazione, le materie prime e gli alimenti complementari per animali non devono contenere additivi per alimenti per animali in quantità di oltre il centuplo della concentrazione massima consentita negli alimenti completi per animali o di oltre il quintuplo nel caso dei coccidiostatici e degli istomonostatici.
 
-provengano da Paesi esterni all’UE, gli alimenti per animali elencati
-nell’allegato 4.2 parte 1 possono essere importati in Svizzera soltanto su preavviso,
-attraverso gli aeroporti di Ginevra e Zurigo.
+<sup>2</sup> Il centuplo della concentrazione massima di additivi per alimenti per animali consentito negli alimenti completi per animali può essere superato solo se la composizione dei prodotti in questione soddisfa il particolare fine nutrizionale secondo l’articolo 11 OsAlA. Le condizioni d’uso di tali alimenti per animali sono specificate nell’elenco degli scopi d’utilizzo per alimenti dietetici per animali secondo l’allegato 3.1[^6].
 
-3 All’atto della liberazione della merce controllata l’organismo di controllo compila
+###### Art. 5[^7] Alimenti dietetici per animali
 
-un documento d’accompagnamento secondo l’allegato 4.2 parte 2, che deve accompagnare la merce fino al consumatore finale.
-Art. 4
+<sup>1</sup> L’elenco degli scopi d’utilizzo autorizzati degli alimenti per animali destinati a particolari fini nutrizionali (alimenti dietetici per animali) e delle rispettive caratteristiche nutrizionali particolari è riportato nell’allegato 3.1.
 
-Tenore di additivi per alimenti per animali
+<sup>2</sup> Le esigenze per gli alimenti per animali immessi sul mercato sotto forma di bolo sono stabilite nell’allegato 3.2.
 
-1 Fatte salve le condizioni d’uso stabilite nell’autorizzazione, le materie prime e gli
+# Sezione 2: Etichettatura e presentazione di materie prime, alimenti composti e alimenti dietetici per animali
 
-alimenti complementari per animali non devono contenere additivi per alimenti per
-animali in quantità di oltre il centuplo della concentrazione massima consentita negli
-alimenti completi per animali o di oltre il quintuplo nel caso dei coccidiostatici e
-degli istomonostatici.
-2 Il centuplo della concentrazione massima di additivi per alimenti per animali
-consentito negli alimenti completi per animali può essere superato solo se la composizione dei prodotti in questione soddisfa il particolare fine nutrizionale secondo
-l’articolo 11 OsAlA. Le condizioni d’uso di tali alimenti per animali sono specificate
-nell’elenco degli scopi d’utilizzo per alimenti dietetici per animali secondo l’allegato
-3.16.
+###### Art. 6 Indicazioni
 
-Art. 57
+<sup>1</sup>
 
-Alimenti dietetici per animali
+L’etichettatura delle materie prime, degli alimenti composti o degli alimenti dietetici per animali e la presentazione dell’etichettatura possono richiamare l’attenzione, in particolare, sulla presenza o assenza di una sostanza nell’alimento per animali, su una specifica caratteristica nutrizionale o processo o su una funzione specifica a ciò correlata, purché siano adempiute le seguenti condizioni:
 
-1 L’elenco degli scopi d’utilizzo autorizzati degli alimenti per animali destinati a
+- a. l’indicazione è oggettiva, verificabile dall’Ufficio federale dell’agricoltura (UFAG) e comprensibile per l’utilizzatore dell’alimento per animali;
+- b. lo stabilimento responsabile dell’etichettatura fornisce, su richiesta dell’UFAG, una prova scientifica della veridicità dell’indicazione, mediante riferimento a documenti scientifici pubblicamente accessibili o a ricerche documentate effettuate dall’impresa. La prova scientifica deve essere disponibile al momento dell’immissione sul mercato dell’alimento per animali. Gli acquirenti possono esprimere all’UFAG i loro dubbi in merito alla veridicità di un’indicazione. Se l’UFAG giunge alla conclusione che la prova scientifica relativa a un’indicazione è ingannevole, esige che venga eliminata l’indicazione in questione.
 
-particolari fini nutrizionali (alimenti dietetici per animali) e delle rispettive caratteristiche nutrizionali particolari è riportato nell’allegato 3.1.
-2 Le esigenze per gli alimenti per animali immessi sul mercato sotto forma di bolo
+<sup>2</sup> Sono consentite indicazioni riguardanti l’ottimizzazione dell’alimentazione e l’integrazione o il soddisfacimento delle esigenze fisiologiche, a condizione che non contengano una delle indicazioni secondo il capoverso 3 lettera a.
 
-sono stabilite nell’allegato 3.2.
+<sup>3</sup>
 
-6
-7
+L’etichettatura delle materie prime o degli alimenti composti per animali e la presentazione dell’etichettatura non devono comportare allegazioni secondo le quali la materia prima o l’alimento composto per animali:
 
-2
+- a. previene, tratta o cura una malattia, fatta eccezione per i coccidiostatici e gli istomonostatici; la presente lettera non si applica tuttavia alle indicazioni riguardanti la prevenzione degli squilibri nutrizionali, a condizione che a ciò non si associ alcun sintomo patologico;
+- b. ha un particolare fine nutrizionale menzionato nell’elenco degli scopi d’utilizzo riportato nell’allegato 3.1, tranne nei casi in cui adempie le condizioni in esso stabilite.
 
-Nuova espr. giusta il n. I dell’O del DEFR del 21 mag. 2014, in vigore dal 1° lug. 2014
-(RU 2014 1621). Di detta mod. é tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del DEFR del 21 mag. 2014, in vigore dal 1° lug. 2014
-(RU 2014 1621).
+###### Art. 7 Requisiti minimi relativi all’etichettatura di alimenti per animali
 
-O sul libro dei prodotti destinati all’alimentazione animale
+<sup>1</sup> L’indicazione dell’elenco degli additivi per alimenti per animali deve essere conforme ai requisiti del capitolo I dell’allegato 8.2 o del capitolo I dell’allegato 8.3, tranne nei casi in cui le prescrizioni relative all’etichettatura per l’autorizzazione dell’additivo per alimenti per animali in questione prevedono altrimenti.
 
-916.307.1
+<sup>2</sup> Il tenore d’acqua deve essere indicato conformemente all’allegato 1.1 numero 6.
 
-Sezione 2:
-Etichettatura e presentazione di materie prime, alimenti composti e
-alimenti dietetici per animali
-Art. 6
+<sup>3</sup> Ulteriori disposizioni in materia di etichettatura sono riportate nell’allegato 8.1.
 
-Indicazioni
+###### Art. 8 Requisiti particolari relativi all’etichettatura di materie prime
 
-1 L’etichettatura delle materie prime, degli alimenti composti o degli alimenti diete-
+<sup>1</sup>
 
-tici per animali e la presentazione dell’etichettatura possono richiamare l’attenzione,
-in particolare, sulla presenza o assenza di una sostanza nell’alimento per animali, su
-una specifica caratteristica nutrizionale o processo o su una funzione specifica a ciò
-correlata, purché siano adempiute le seguenti condizioni:
-a.
+Oltre ai requisiti secondo l’articolo 15 OsAlA, l’etichettatura delle materie prime deve comprendere le indicazioni seguenti:
 
-l’indicazione è oggettiva, verificabile dall’Ufficio federale dell’agricoltura
-(UFAG) e comprensibile per l’utilizzatore dell’alimento per animali;
+- a. l’indicazione obbligatoria corrispondente alla rispettiva categoria secondo l’elenco riportato nell’allegato 1.2; o
+- b. le indicazioni previste dal catalogo secondo l’articolo 9 OsAlA per la materia prima in questione.
 
-b.
+<sup>2</sup>
 
-lo stabilimento responsabile dell’etichettatura fornisce, su richiesta
-dell’UFAG, una prova scientifica della veridicità dell’indicazione, mediante
-riferimento a documenti scientifici pubblicamente accessibili o a ricerche
-documentate effettuate dall’impresa. La prova scientifica deve essere disponibile al momento dell’immissione sul mercato dell’alimento per animali.
-Gli acquirenti possono esprimere all’UFAG i loro dubbi in merito alla veridicità di un’indicazione. Se l’UFAG giunge alla conclusione che la prova
-scientifica relativa a un’indicazione è ingannevole, esige che venga eliminata l’indicazione in questione.
+L’etichettatura delle materie prime contenenti additivi per alimenti per animali deve comprendere le indicazioni supplementari seguenti:
 
-2 Sono
+- a. le specie animali o le categorie di animali cui è destinata la materia prima, se gli additivi per alimenti per animali in questione non sono autorizzati per tutte le specie animali o lo sono in concentrazioni massime per determinate specie;
+- b. le istruzioni per l’uso corretto secondo l’allegato 8.1 numero 4, se per l’additivo per alimenti per animali in questione è stata stabilita una concentrazione massima;
+- c. la durata minima di conservazione per gli additivi per alimenti per animali che non sono additivi tecnologici.
 
-consentite indicazioni riguardanti l’ottimizzazione dell’alimentazione e
-l’integrazione o il soddisfacimento delle esigenze fisiologiche, a condizione che non
-contengano una delle indicazioni secondo il capoverso 3 lettera a.
+###### Art. 9 Requisiti obbligatori particolari relativi all’etichettatura di alimenti composti per animali
 
-3 L’etichettatura delle materie prime o degli alimenti composti per animali e la
+<sup>1</sup>
 
-presentazione dell’etichettatura non devono comportare allegazioni secondo le quali
-la materia prima o l’alimento composto per animali:
-a.
+Oltre ai requisiti secondo l’articolo 15 OsAlA, l’etichettatura degli alimenti composti per animali deve comprendere le indicazioni seguenti:
 
-previene, tratta o cura una malattia, fatta eccezione per i coccidiostatici e gli
-istomonostatici; la presente lettera non si applica tuttavia alle indicazioni riguardanti la prevenzione degli squilibri nutrizionali, a condizione che a ciò
-non si associ alcun sintomo patologico;
+- a. le specie animali o le categorie di animali cui è destinato l’alimento composto per animali;
+- b.[^8] le istruzioni per l’uso corretto con l’indicazione dello scopo dell’alimento per animali e le indicazioni redatte secondo l’allegato 8.1 numero 4 se l’alimento contiene additivi in quantità superiore ai tenori massimi fissati per gli alimenti completi per animali;
+- c.
+  qualora il produttore non sia lo stabilimento responsabile dell’etichettatura:
+  - 1. il nome o la ditta e l’indirizzo del produttore, o
+  - 2. il numero d’omologazione o di registrazione del produttore;
+- d.
+  la durata minima di conservazione, secondo le disposizioni seguenti:
+  - 1. la dicitura «da consumarsi entro …», seguita dall’indicazione della data (giorno, mese, anno), per gli alimenti per animali facilmente deperibili a causa del processo di deterioramento,
+  - 2. la dicitura «da consumarsi preferibilmente entro …», seguita dall’indicazione della data (mese e anno), per gli altri alimenti per animali, o
+  - 3. la dicitura «… (giorni o mesi) dopo la data di fabbricazione», se nell’ambito dell’etichettatura è inserita la data di fabbricazione;
+- e. l’elenco delle materie prime che compongono l’alimento per animali, sotto il titolo «Composizione», indicando il nome di ogni materia prima, secondo l’articolo 8 capoverso 1 lettera a o b, in ordine decrescente di importanza ponderale, calcolata in base al tenore d’acqua dell’alimento composto; può essere indicata anche la percentuale in peso;
+- f. le indicazioni obbligatorie secondo il capitolo II dell’allegato 8.2 o il capitolo II dell’allegato 8.3.
 
-b.
+<sup>2</sup>
 
-ha un particolare fine nutrizionale menzionato nell’elenco degli scopi
-d’utilizzo riportato nell’allegato 3.1, tranne nei casi in cui adempie le condizioni in esso stabilite.
+L’elenco menzionato nel capoverso 1 lettera e deve adempiere i seguenti requisiti:
 
-Art. 7
+- a. la denominazione e la percentuale ponderale di una materia prima se la presenza della materia prima è evidenziata nell’etichettatura in parole, immagini o grafici;
+- b. se le percentuali ponderali delle materie prime contenute negli alimenti composti per animali da reddito non sono indicate sull’etichettatura, lo stabilimento responsabile dell’etichettatura, ferme restando le disposizioni sulla proprietà intellettuale, mette a disposizione dell’acquirente, su richiesta, informazioni sui dati quantitativi relativi alla composizione del prodotto, in un intervallo del ± 15 per cento del valore, secondo la formulazione dell’alimento per animali;
+- c. nel caso di alimenti composti per animali da compagnia, ad eccezione degli animali da pelliccia, l’indicazione della denominazione specifica della materia prima può essere sostituita da quella della categoria secondo l’allegato 1.3 cui appartiene la materia prima.
 
-Requisiti minimi relativi all’etichettatura di alimenti per animali
+<sup>3</sup> Per gli alimenti composti per animali secondo il capoverso 2 lettera c, l’allegato 1.3 contiene un elenco delle categorie di materie prime che possono essere indicate al posto delle singole materie prime nell’etichettatura degli alimenti per animali da compagnia, ad eccezione degli animali da pelliccia.
 
-1 L’indicazione dell’elenco degli additivi per alimenti per animali deve essere con-
+###### Art. 10 Requisiti supplementari relativi all’etichettatura di alimenti per animali destinati a particolari fini nutrizionali
 
-forme ai requisiti del capitolo I dell’allegato 8.2 o del capitolo I dell’allegato 8.3,
-tranne nei casi in cui le prescrizioni relative all’etichettatura per l’autorizzazione
-dell’additivo per alimenti per animali in questione prevedono altrimenti.
-2 Il tenore d’acqua deve essere indicato conformemente all’allegato 1.1 numero 6.
-3 Ulteriori disposizioni in materia di etichettatura sono riportate nell’allegato 8.1.
+Oltre ai requisiti secondo l’articolo 15 capoverso 1 lettera a OsAlA e gli articoli 8 e 9 della presente ordinanza, l’etichettatura degli alimenti per animali destinati a particolari fini nutrizionali deve contenere le seguenti indicazioni:
 
-3
+- a. la qualifica «dietetici», riservata esclusivamente ad alimenti per animali destinati a particolari fini nutrizionali, congiuntamente alla denominazione dell’alimento per animali secondo l’articolo 15 capoverso 1 lettera a OsAlA;
+- b. le indicazioni prescritte per il rispettivo scopo d’utilizzo nelle colonne da 1 a 6 dell’elenco degli scopi d’utilizzo previsti secondo l’allegato 3.1;
+- c. l’indicazione di consultare un esperto in nutrizione o un veterinario prima dell’uso dell’alimento per animali o prima di prolungare la durata d’utilizzo.
 
-916.307.1
-Art. 8
+###### Art. 11 Requisiti supplementari relativi all’etichettatura di alimenti per animali da compagnia
 
-Produzione agricola
+Oltre ai requisiti secondo l’articolo 15 OsAlA e l’articolo 9 della presente ordinanza, sull’etichetta degli alimenti per animali da compagnia deve comparire un numero di telefono gratuito o un altro mezzo di comunicazione idoneo a consentire all’acquirente di richiedere informazioni supplementari riguardo:
 
-Requisiti particolari relativi all’etichettatura di materie prime
+- a. agli additivi per alimenti per animali contenuti nell’alimento per animali da compagnia; e
+- b. alle materie prime in essi incorporate, se la categoria è indicata secondo l’articolo 9 capoverso 2 lettera c.
 
-1 Oltre ai requisiti secondo l’articolo 15 OsAlA, l’etichettatura delle materie prime
+###### Art. 12 Requisiti supplementari relativi all’etichettatura di alimenti non conformi per animali
 
-deve comprendere le indicazioni seguenti:
-a.
+Oltre ai requisiti secondo l’articolo 15 OsAlA e gli articoli 8 e 9 della presente ordinanza, un alimento per animali che non soddisfa i requisiti legali, come ad esempio un alimento contaminato per animali, deve riportare nell’etichettatura le indicazioni particolari secondo l’allegato 8.4.
 
-l’indicazione obbligatoria corrispondente alla rispettiva categoria secondo
-l’elenco riportato nell’allegato 1.2; o
+###### Art. 13 Deroghe relative all’etichettatura
 
-b.
+<sup>1</sup> Per quanto riguarda gli alimenti per animali confezionati, le indicazioni secondo l’articolo 15 capoverso 1 lettere c, d ed e OsAlA e l’articolo 8 capoverso 2 lettera c o l’articolo 9 capoverso 1 lettere c, d ed e della presente ordinanza possono essere fornite su una parte dell’imballaggio diversa da quella riservata all’etichetta secondo l’articolo 14 capoverso 1 OsAlA. In tal caso occorre specificare dove compaiono tali indicazioni.
 
-le indicazioni previste dal catalogo secondo l’articolo 9 OsAlA per la materia prima in questione.
+<sup>2</sup> Le indicazioni obbligatorie secondo l’articolo 9 capoverso 1 lettera f non sono necessarie per miscele di grani interi, semi e frutti.
 
-2 L’etichettatura delle materie prime contenenti additivi per alimenti per animali
+<sup>3</sup> Nel caso degli alimenti composti per animali costituiti da non più di tre materie prime non sono obbligatorie le indicazioni di cui all’articolo 9 capoverso 1 lettere a e b, se dalla descrizione risulta chiaramente quali materie prime sono state utilizzate.
 
-deve comprendere le indicazioni supplementari seguenti:
-a.
+<sup>4</sup> Per quantitativi di materie prime o di alimenti composti per animali che non superano i 20 chilogrammi, destinati all’utilizzatore finale e venduti sfusi, le indicazioni secondo l’articolo 15 OsAlA e gli articoli 8 e 9 della presente ordinanza possono essere fornite all’acquirente mediante adeguata affissione nel punto vendita. In tal caso le indicazioni secondo l’articolo 15 capoverso 1 lettera a OsAlA e l’articolo 8 capoverso 1 o l’articolo 9 capoverso 1 lettere a e b della presente ordinanza sono trasmesse all’acquirente quantomeno sulla fattura o congiuntamente alla stessa.
 
-le specie animali o le categorie di animali cui è destinata la materia prima, se
-gli additivi per alimenti per animali in questione non sono autorizzati per tutte le specie animali o lo sono in concentrazioni massime per determinate
-specie;
+<sup>5</sup> Nel caso degli alimenti per animali da compagnia venduti in imballaggi contenenti più confezioni, le indicazioni secondo l’articolo 15 capoverso 1 lettere b, c, f e g OsAlA e l’articolo 9 capoverso 1 lettere b, c, e, nonché f della presente ordinanza possono comparire solo sull’imballaggio esterno invece che su ciascuna confezione, a condizione che il peso totale combinato dell’imballaggio non superi i 10 kg.
 
-b.
+<sup>6</sup> Le materie prime fornite da stabilimenti della produzione primaria a imprese del settore dell’alimentazione animale non sottostanno alle prescrizioni relative all’etichettatura secondo l’articolo 15 OsAlA e l’articolo 8 della presente ordinanza.
 
-le istruzioni per l’uso corretto secondo l’allegato 8.1 numero 4, se per
-l’additivo per alimenti per animali in questione è stata stabilita una concentrazione massima;
+<sup>7</sup> L’UFAG può applicare deroghe per gli alimenti per animali allevati a scopi scientifici o sperimentali, a condizione che l’etichetta indichi tale scopo.
 
-c.
+<sup>8</sup> Le indicazioni secondo l’articolo 15 capoverso 1 lettere c, d, e, nonché g OsAlA e l’articolo 9 capoverso 1 lettere b e c della presente ordinanza non sono necessarie, se l’acquirente attesta per scritto, prima di ogni transazione commerciale, di rinunciarvi. Una transazione commerciale può comprendere diversi invii.
 
-la durata minima di conservazione per gli additivi per alimenti per animali
-che non sono additivi tecnologici.
+<sup>9</sup> Le indicazioni di etichettatura possono essere scritte in altre lingue, oltre che in quelle ufficiali.
 
-Art. 9
+###### Art. 14 Etichettatura facoltativa
 
-Requisiti obbligatori particolari relativi all’etichettatura di alimenti
-composti per animali
+<sup>1</sup>
 
-1 Oltre ai requisiti secondo l’articolo 15 OsAlA, l’etichettatura degli alimenti com-
+Oltre ai requisiti obbligatori relativi all’etichettatura, nell’etichettatura delle materie prime e degli alimenti composti per animali possono essere fornite le indicazioni facoltative seguenti, a condizione che siano rispettati i principi generali di cui alla presente sezione:
 
-posti per animali deve comprendere le indicazioni seguenti:
-a.
+- a. il valore nutrizionale degli alimenti composti per animali da reddito;
+- b. il valore nutrizionale degli alimenti composti per animali da compagnia.
 
-le specie animali o le categorie di animali cui è destinato l’alimento composto per animali;
+<sup>2</sup> Il valore nutrizionale degli alimenti composti per animali da reddito è calcolato applicando i metodi secondo l’allegato 8.6.
 
-b.8 le istruzioni per l’uso corretto con l’indicazione dello scopo dell’alimento
-per animali e le indicazioni redatte secondo l’allegato 8.1 numero 4 se
-l’alimento contiene additivi in quantità superiore ai tenori massimi fissati per
-gli alimenti completi per animali;
+<sup>3</sup> Il valore nutrizionale degli alimenti composti per animali da compagnia può essere calcolato applicando i metodi secondo l’allegato 8.6 o altri metodi ufficialmente validi, utilizzati nell’UE. Il metodo applicato deve essere riportato nell’etichettatura.
 
-8
+# Sezione 3: Additivi per alimenti per animali e premiscele
 
-4
+###### Art. 15 Condizioni d’utilizzo di additivi per alimenti per animali e premiscele
 
-c.
+Gli additivi per alimenti per animali e le premiscele devono soddisfare le condizioni secondo l’allegato 6.2 e le condizioni d’utilizzo stabilite nell’autorizzazione per additivi per alimenti per animali, tranne nei casi in cui l’autorizzazione prevede altrimenti.
 
-qualora il produttore non sia lo stabilimento responsabile dell’etichettatura:
-1. il nome o la ditta e l’indirizzo del produttore, o
-2. il numero d’omologazione o di registrazione del produttore;
+###### Art. 16 Richieste e domande
 
-d.
+<sup>1</sup> Le richieste di omologazione di additivi per alimenti per animali e le domande di autorizzazione devono essere preparate secondo le indicazioni dell’allegato 5.
 
-la durata minima di conservazione, secondo le disposizioni seguenti:
-1. la dicitura «da consumarsi entro …», seguita dall’indicazione della data
-(giorno, mese, anno), per gli alimenti per animali facilmente deperibili
-a causa del processo di deterioramento,
-2. la dicitura «da consumarsi preferibilmente entro …», seguita dall’indicazione della data (mese e anno), per gli altri alimenti per animali, o
+<sup>2</sup> Le domande per esperimenti con additivi per alimenti per animali secondo l’articolo 21 OsAlA devono soddisfare i requisiti secondo l’allegato 5 capoverso 2.
 
-Nuovo testo giusta il n. I dell’O del DEFR del 31 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6401).
+###### Art. 17 Elenco degli additivi autorizzati per alimenti per animali
 
-O sul libro dei prodotti destinati all’alimentazione animale
+<sup>1</sup> L’elenco degli additivi autorizzati per alimenti per animali secondo l’articolo 20 capoverso 1 OsAlA è riportato nell’allegato 2.
 
-3.
+<sup>2</sup> La nomenclatura dei gruppi funzionali di additivi per alimenti per animali è riportata nell’allegato 6.1.
 
-916.307.1
+###### Art. 18 Requisiti particolari relativi all’etichettatura di additivi per alimenti per animali e premiscele
 
-la dicitura «… (giorni o mesi) dopo la data di fabbricazione», se
-nell’ambito dell’etichettatura è inserita la data di fabbricazione;
+Oltre alle informazioni secondo l’articolo 32 capoverso 1 OsAlA, l’imballaggio o il contenitore di un additivo per alimenti per animali appartenente a uno dei gruppi funzionali secondo l’allegato 8.5 o di una premiscela contenente una simile sostanza deve recare, in maniera visibile, chiaramente leggibile e indelebile, le informazioni secondo l’allegato 8.5.
 
-e.
+# Sezione 4: Sostanze indesiderabili negli alimenti per animali
 
-l’elenco delle materie prime che compongono l’alimento per animali, sotto il
-titolo «Composizione», indicando il nome di ogni materia prima, secondo
-l’articolo 8 capoverso 1 lettera a o b, in ordine decrescente di importanza
-ponderale, calcolata in base al tenore d’acqua dell’alimento composto; può
-essere indicata anche la percentuale in peso;
+###### Art. 19
 
-f.
+<sup>1</sup> Le concentrazioni massime di sostanze indesiderabili negli alimenti per animali sono riportate nell’allegato 10 parte 1.
 
-le indicazioni obbligatorie secondo il capitolo II dell’allegato 8.2 o il capitolo II dell’allegato 8.3.
+<sup>2</sup> Le soglie d’intervento per le sostanze indesiderabili e le misure specifiche da prendere in caso di loro superamento negli alimenti per animali sono riportate nell’allegato 10 parte 2.
 
-2 L’elenco menzionato nel capoverso 1 lettera e deve adempiere i seguenti requisiti:
+<sup>3</sup> Le concentrazioni massime di residui di prodotti fitosanitari negli alimenti per animali sono riportate nell’allegato 10 parte 3.
 
-a.
+# Sezione 5: Prescrizioni relative all’igiene degli alimenti per animali
 
-la denominazione e la percentuale ponderale di una materia prima se la presenza della materia prima è evidenziata nell’etichettatura in parole, immagini o grafici;
+###### Art. 20
 
-b.
+<sup>1</sup> Le imprese del settore dell’alimentazione animale devono adempiere le disposizioni dell’allegato 11 riguardanti le operazioni di cui sopra.
 
-se le percentuali ponderali delle materie prime contenute negli alimenti
-composti per animali da reddito non sono indicate sull’etichettatura, lo stabilimento responsabile dell’etichettatura, ferme restando le disposizioni sulla
-proprietà intellettuale, mette a disposizione dell’acquirente, su richiesta, informazioni sui dati quantitativi relativi alla composizione del prodotto, in un
-intervallo del ± 15 per cento del valore, secondo la formulazione dell’alimento per animali;
+<sup>2</sup> Le imprese del settore dell’alimentazione animale della produzione primaria che necessitano di un’omologazione secondo l’articolo 48 OsAlA, devono adempiere le disposizioni dell’allegato 11 riguardanti le operazioni di cui sopra.
 
-c.
+<sup>3</sup>
 
-nel caso di alimenti composti per animali da compagnia, ad eccezione degli
-animali da pelliccia, l’indicazione della denominazione specifica della materia prima può essere sostituita da quella della categoria secondo l’allegato 1.3 cui appartiene la materia prima.
+Le imprese del settore dell’alimentazione animale devono, se previsti:
 
-3 Per gli alimenti composti per animali secondo il capoverso 2 lettera c, l’alle-
+- a. soddisfare criteri microbiologici specifici; e
+- b. prendere le misure o attuare i processi necessari a raggiungere obiettivi specifici.
 
-gato 1.3 contiene un elenco delle categorie di materie prime che possono essere
-indicate al posto delle singole materie prime nell’etichettatura degli alimenti per
-animali da compagnia, ad eccezione degli animali da pelliccia.
-Art. 10
+<sup>4</sup> L’UFAG, d’intesa con il settore degli alimenti per animali, può stabilire i criteri e gli obiettivi specifici secondo il capoverso 3 lettere a e b.
 
-Requisiti supplementari relativi all’etichettatura di alimenti per
-animali destinati a particolari fini nutrizionali
+# Sezione 6: Tolleranze, campionature, metodi d’analisi e trasporti
 
-Oltre ai requisiti secondo l’articolo 15 capoverso 1 lettera a OsAlA e gli articoli 8
-e 9 della presente ordinanza, l’etichettatura degli alimenti per animali destinati a
-particolari fini nutrizionali deve contenere le seguenti indicazioni:
-a.
+###### Art. 21
 
-la qualifica «dietetici», riservata esclusivamente ad alimenti per animali destinati a particolari fini nutrizionali, congiuntamente alla denominazione
-dell’alimento per animali secondo l’articolo 15 capoverso 1 lettera a OsAlA;
+<sup>1</sup> Le tolleranze consentite per gli scarti tra le indicazioni relative alla composizione di una materia prima o di un alimento composto per animali nell’etichettatura e i valori riscontrati nell’ambito di controlli ufficiali sono riportate nell’allegato 7.
 
-b.
+<sup>2</sup> La procedura di campionatura e i metodi d’analisi applicati durante i controlli ufficiali di alimenti per animali sono retti dalle prescrizioni riportate nell’allegato 9.
 
-le indicazioni prescritte per il rispettivo scopo d’utilizzo nelle colonne da 1 a
-6 dell’elenco degli scopi d’utilizzo previsti secondo l’allegato 3.1;
+<sup>3</sup> Gli alimenti sfusi per animali da reddito non possono essere trasportati in veicoli e contenitori utilizzati per il trasporto di sottoprodotti di origine animale secondo l’articolo 3 lettera b dell’ordinanza del 25 maggio 2011[^9] concernente l’eliminazione dei sottoprodotti di origine animale (OESA).
 
-c.
+# Sezione 7: Disposizioni finali
 
-l’indicazione di consultare un esperto in nutrizione o un veterinario prima
-dell’uso dell’alimento per animali o prima di prolungare la durata d’utilizzo.
+###### Art. 22 Diritto previgente: abrogazione
 
-5
+L’ordinanza del 10 giugno 1999[^10] sul libro dei prodotti destinati all’alimentazione animale è abrogata.
 
-916.307.1
-Art. 11
+###### Art. 23[^11]
 
-Produzione agricola
+###### Art. 23a[^12]
 
-Requisiti supplementari relativi all’etichettatura di alimenti per
-animali da compagnia
+###### Art. 23b[^13]
 
-Oltre ai requisiti secondo l’articolo 15 OsAlA e l’articolo 9 della presente ordinanza,
-sull’etichetta degli alimenti per animali da compagnia deve comparire un numero di
-telefono gratuito o un altro mezzo di comunicazione idoneo a consentire all’acquirente di richiedere informazioni supplementari riguardo:
-a.
+###### Art. 23c[^14]
 
-agli additivi per alimenti per animali contenuti nell’alimento per animali da
-compagnia; e
+###### Art. 23d[^15]
 
-b.
+###### Art. 23e[^16]
 
-alle materie prime in essi incorporate, se la categoria è indicata secondo
-l’articolo 9 capoverso 2 lettera c.
+###### Art. 23f[^17] Disposizioni transitorie della modifica del 31 ottobre 2018
 
-Art. 12
+<sup>1</sup> Gli additivi per alimenti per animali e le premiscele che ne contengono stralciati mediante la modifica del 31 ottobre 2018 dall’elenco degli additivi autorizzati per alimenti per animali di cui all’allegato 2 possono continuare a essere immessi sul mercato per sei mesi dall’entrata in vigore della modifica del 31 ottobre 2018.
 
-Requisiti supplementari relativi all’etichettatura di alimenti non
-conformi per animali
+<sup>2</sup> Gli alimenti composti per animali da reddito caratterizzati in virtù del diritto anteriore possono continuare a essere immessi sul mercato per un anno dall’entrata in vigore della modifica del 31 ottobre 2018.
 
-Oltre ai requisiti secondo l’articolo 15 OsAlA e gli articoli 8 e 9 della presente
-ordinanza, un alimento per animali che non soddisfa i requisiti legali, come ad
-esempio un alimento contaminato per animali, deve riportare nell’etichettatura le
-indicazioni particolari secondo l’allegato 8.4.
-Art. 13
+<sup>3</sup> Gli alimenti composti per animali da compagnia caratterizzati in virtù del diritto anteriore possono continuare a essere immessi sul mercato per due anni dall’entrata in vigore della modifica del 31 ottobre 2018.
 
-Deroghe relative all’etichettatura
+###### Art. 23g[^18] Disposizione transitoria della modifica del 23 ottobre 2019
 
-1 Per quanto riguarda gli alimenti per animali confezionati, le indicazioni secondo
+<sup>1</sup> Gli additivi per alimenti per animali e le premiscele che ne contengono stralciati mediante la modifica del 23 ottobre 2019 dall’elenco degli additivi autorizzati per alimenti per animali di cui all’allegato 2 possono continuare a essere immessi sul mercato per sei mesi dall’entrata in vigore della modifica del 23 ottobre 2019.
 
-l’articolo 15 capoverso 1 lettere c, d ed e OsAlA e l’articolo 8 capoverso 2 lettera c o
-l’articolo 9 capoverso 1 lettere c, d ed e della presente ordinanza possono essere
-fornite su una parte dell’imballaggio diversa da quella riservata all’etichetta secondo
-l’articolo 14 capoverso 1 OsAlA. In tal caso occorre specificare dove compaiono tali
-indicazioni.
-2 Le indicazioni obbligatorie secondo l’articolo 9 capoverso 1 lettera f non sono
+<sup>2</sup> Gli alimenti composti per animali da reddito caratterizzati in virtù del diritto anteriore possono continuare a essere immessi sul mercato per un anno dall’entrata in vigore della modifica del 23 ottobre 2019.
 
-necessarie per miscele di grani interi, semi e frutti.
-3 Nel caso degli alimenti composti per animali costituiti da non più di tre materie
+<sup>3</sup> Gli alimenti composti per animali da compagnia caratterizzati in virtù del diritto anteriore possono continuare a essere immessi sul mercato per due anni dall’entrata in vigore della modifica del 23 ottobre 2019.
 
-prime non sono obbligatorie le indicazioni di cui all’articolo 9 capoverso 1 lettere a
-e b, se dalla descrizione risulta chiaramente quali materie prime sono state utilizzate.
-4 Per quantitativi di materie prime o di alimenti composti per animali che non supe-
+###### Art. 23h[^19] Disposizione transitoria della modifica dell’11 novembre 2020
 
-rano i 20 chilogrammi, destinati all’utilizzatore finale e venduti sfusi, le indicazioni
-secondo l’articolo 15 OsAlA e gli articoli 8 e 9 della presente ordinanza possono
-essere fornite all’acquirente mediante adeguata affissione nel punto vendita. In tal
-caso le indicazioni secondo l’articolo 15 capoverso 1 lettera a OsAlA e l’articolo 8
-capoverso 1 o l’articolo 9 capoverso 1 lettere a e b della presente ordinanza sono
-trasmesse all’acquirente quantomeno sulla fattura o congiuntamente alla stessa.
-5 Nel caso degli alimenti per animali da compagnia venduti in imballaggi contenenti
+<sup>1</sup> Gli additivi per alimenti per animali e le premiscele che ne contengono stralciati mediante la modifica dell’11 novembre 2020 dall’elenco degli additivi di cui all’allegato 2 possono continuare a essere immessi sul mercato per sei mesi dall’entrata in vigore della modifica dell’11 novembre 2020.
 
-più confezioni, le indicazioni secondo l’articolo 15 capoverso 1 lettere b, c, f e g
-OsAlA e l’articolo 9 capoverso 1 lettere b, c, e, nonché f della presente ordinanza
-possono comparire solo sull’imballaggio esterno invece che su ciascuna confezione,
-a condizione che il peso totale combinato dell’imballaggio non superi i 10 kg.
+<sup>2</sup> Gli alimenti composti per animali da reddito caratterizzati in virtù del diritto anteriore possono continuare a essere immessi sul mercato per un anno dall’entrata in vigore della modifica dell’11 novembre 2020.
 
-6
+<sup>3</sup> Gli alimenti composti per animali da compagnia caratterizzati in virtù del diritto anteriore possono continuare a essere immessi sul mercato per due anni dall’entrata in vigore della modifica dell’11 novembre 2020.
 
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-
-6 Le materie prime fornite da stabilimenti della produzione primaria a imprese del
-
-settore dell’alimentazione animale non sottostanno alle prescrizioni relative
-all’etichettatura secondo l’articolo 15 OsAlA e l’articolo 8 della presente ordinanza.
-7 L’UFAG può applicare deroghe per gli alimenti per animali allevati a scopi scientifici o sperimentali, a condizione che l’etichetta indichi tale scopo.
-8 Le indicazioni secondo l’articolo 15 capoverso 1 lettere c, d, e, nonché g OsAlA e
-
-l’articolo 9 capoverso 1 lettere b e c della presente ordinanza non sono necessarie, se
-l’acquirente attesta per scritto, prima di ogni transazione commerciale, di rinunciarvi. Una transazione commerciale può comprendere diversi invii.
-9 Le indicazioni di etichettatura possono essere scritte in altre lingue, oltre che in
-
-quelle ufficiali.
-Art. 14
-
-Etichettatura facoltativa
-
-1 Oltre ai requisiti obbligatori relativi all’etichettatura, nell’etichettatura delle mate-
-
-rie prime e degli alimenti composti per animali possono essere fornite le indicazioni
-facoltative seguenti, a condizione che siano rispettati i principi generali di cui alla
-presente sezione:
-a.
-
-il valore nutrizionale degli alimenti composti per animali da reddito;
-
-b.
-
-il valore nutrizionale degli alimenti composti per animali da compagnia.
-
-2 Il valore nutrizionale degli alimenti composti per animali da reddito è calcolato
-
-applicando i metodi secondo l’allegato 8.6.
-3 Il valore nutrizionale degli alimenti composti per animali da compagnia può essere
-
-calcolato applicando i metodi secondo l’allegato 8.6 o altri metodi ufficialmente
-validi, utilizzati nell’UE. Il metodo applicato deve essere riportato nell’etichettatura.
-
-Sezione 3: Additivi per alimenti per animali e premiscele
-Art. 15
-
-Condizioni d’utilizzo di additivi per alimenti per animali e
-premiscele
-
-Gli additivi per alimenti per animali e le premiscele devono soddisfare le condizioni
-secondo l’allegato 6.2 e le condizioni d’utilizzo stabilite nell’autorizzazione per
-additivi per alimenti per animali, tranne nei casi in cui l’autorizzazione prevede
-altrimenti.
-Art. 16
-
-Richieste e domande
-
-1 Le richieste di omologazione di additivi per alimenti per animali e le domande di
-
-autorizzazione devono essere preparate secondo le indicazioni dell’allegato 5.
-2 Le
-
-domande per esperimenti con additivi per alimenti per animali secondo
-l’articolo 21 OsAlA devono soddisfare i requisiti secondo l’allegato 5 capoverso 2.
-
-7
-
-916.307.1
-Art. 17
-
-Produzione agricola
-
-Elenco degli additivi autorizzati per alimenti per animali
-
-1 L’elenco degli additivi autorizzati per alimenti per animali secondo l’articolo 20
-
-capoverso 1 OsAlA è riportato nell’allegato 2.
-2 La nomenclatura dei gruppi funzionali di additivi per alimenti per animali è ripor-
-
-tata nell’allegato 6.1.
-Art. 18
-
-Requisiti particolari relativi all’etichettatura di additivi per alimenti
-per animali e premiscele
-
-Oltre alle informazioni secondo l’articolo 32 capoverso 1 OsAlA, l’imballaggio o il
-contenitore di un additivo per alimenti per animali appartenente a uno dei gruppi
-funzionali secondo l’allegato 8.5 o di una premiscela contenente una simile sostanza
-deve recare, in maniera visibile, chiaramente leggibile e indelebile, le informazioni
-secondo l’allegato 8.5.
-
-Sezione 4: Sostanze indesiderabili negli alimenti per animali
-Art. 19
-1 Le concentrazioni massime di sostanze indesiderabili negli alimenti per animali
-
-sono riportate nell’allegato 10 parte 1.
-2 Le soglie d’intervento per le sostanze indesiderabili e le misure specifiche da
-
-prendere in caso di loro superamento negli alimenti per animali sono riportate
-nell’allegato 10 parte 2.
-3 Le concentrazioni massime di residui di prodotti fitosanitari negli alimenti per
-animali sono riportate nell’allegato 10 parte 3.
-
-Sezione 5: Prescrizioni relative all’igiene degli alimenti per animali
-Art. 20
-1 Le imprese del settore dell’alimentazione animale devono adempiere le disposi-
-
-zioni dell’allegato 11 riguardanti le operazioni di cui sopra.
-2 Le imprese del settore dell’alimentazione animale della produzione primaria che
-
-necessitano di un’omologazione secondo l’articolo 48 OsAlA, devono adempiere le
-disposizioni dell’allegato 11 riguardanti le operazioni di cui sopra.
-3 Le imprese del settore dell’alimentazione animale devono, se previsti:
-
-a.
-
-soddisfare criteri microbiologici specifici; e
-
-b.
-
-prendere le misure o attuare i processi necessari a raggiungere obiettivi specifici.
-
-4 L’UFAG, d’intesa con il settore degli alimenti per animali, può stabilire i criteri e
-gli obiettivi specifici secondo il capoverso 3 lettere a e b.
-
-8
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-
-Sezione 6: Tolleranze, campionature, metodi d’analisi e trasporti
-Art. 21
-1 Le tolleranze consentite per gli scarti tra le indicazioni relative alla composizione
-
-di una materia prima o di un alimento composto per animali nell’etichettatura e i
-valori riscontrati nell’ambito di controlli ufficiali sono riportate nell’allegato 7.
-2 La procedura di campionatura e i metodi d’analisi applicati durante i controlli
-
-ufficiali di alimenti per animali sono retti dalle prescrizioni riportate nell’allegato 9.
-3 Gli alimenti sfusi per animali da reddito non possono essere trasportati in veicoli e
-
-contenitori utilizzati per il trasporto di sottoprodotti di origine animale secondo
-l’articolo 3 lettera b dell’ordinanza del 25 maggio 20119 concernente l’eliminazione
-dei sottoprodotti di origine animale (OESA).
-
-Sezione 7: Disposizioni finali
-Art. 22
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 10 giugno 199910 sul libro dei prodotti destinati all’alimentazione
-animale è abrogata.
-Art. 2311
-Art. 23a12
-Art. 23b13
-Art. 23c14
-
-9
-10
-11
-12
-13
-14
-
-RS 916.441.22
-[RU 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 5217 all. n. 7,
-2007 4477 V n. 21, 2008 3663, 2009 2853, 2010 381 2511]
-Abrogato dal n. I dell’O del DEFR del 16 set. 2016, con effetto dal 1° nov. 2016
-(RU 2016 3351).
-Introdotto dal n. I dell’O del DEFR del 31 ott. 2012 (RU 2012 6401). Abrogato dal n. I
-dell’O del DEFR del 16 set. 2016, con effetto dal 1° nov. 2016 (RU 2016 3351).
-Introdotto dal n. I dell’O del DEFR del 21 mag. 2014 (RU 2014 1621). Abrogato dal n. I
-dell’O del DEFR del 16 set. 2016, con effetto dal 1° nov. 2016 (RU 2016 3351).
-Introdotto dal n. I dell’O del DEFR del 20 mag. 2015 (RU 2015 1793). Abrogato dal n. I
-dell’O del DEFR del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4453).
-
-9
-
-916.307.1
-
-Produzione agricola
-
-Art. 23d15
-Art. 23e16
-
-Disposizione transitoria della modifica del 18 ottobre 2017
-
-1 Gli additivi per alimenti per animali stralciati dall’elenco degli additivi autorizzati
-
-per alimenti per animali di cui all’allegato 2 con la modifica del 18 ottobre 2017
-possono continuare a essere immessi sul mercato nei termini seguenti:
-a.
-
-additivi puri: per 12 mesi;
-
-b.
-
-additivi in premiscele: per 18 mesi;
-
-c.
-
-additivi in alimenti composti per animali: per 24 mesi.
-
-2 In relazione alla revoca dell’autorizzazione dell’additivo E 324, i prodotti seguenti
-
-possono continuare a essere immessi sul mercato nei termini seguenti:
-a.
-
-fino al 31 marzo 2018: l’additivo etossichina destinato a essere incorporato
-nei seguenti preparati di additivi, autorizzati secondo il diritto anteriore, purché sull’etichetta dell’additivo etossichina sia menzionata la prevista incorporazione in tali preparati di additivi:
-1. preparati di vitamina A,
-2. preparati di vitamina D,
-3. preparati di vitamina E,
-4. preparati di vitamina K,
-5. preparati di luteina,
-6. preparati di zeaxantina,
-7. preparati di estere etilico dell’acido beta-apo-8′-carotenoico,
-8. preparati di citranaxantina,
-9. preparati di capsantina,
-10. preparati di astaxantina,
-11. preparati di astaxantina dimetildisuccinato,
-12. preparati di cantaxantina,
-13. preparati di beta-carotene;
-
-b.
-
-fino al 30 giugno 2018: i preparati di additivi di cui alla lettera a che contengono l’additivo etossichina, e le premiscele che contengono tali preparati di
-additivi;
-
-c.
-
-fino al 30 settembre 2018: le materie prime per alimenti per animali e gli
-alimenti composti per animali che contengono i prodotti di cui alla lettera b.
-
-3 I prodotti di cui al capoverso 2 lettere a, b e c possono essere utilizzati secondo il
-
-diritto anteriore fino a 3 mesi dopo le date di cui alle rispettive lettere.
-
-15
-16
-
-10
-
-Introdotto dal n. I dell’O del DEFR del 16 set. 2016 (RU 2016 3351). Abrogato dal n. I
-dell’O del DEFR del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3623).
-Introdotto dal n. I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6421).
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Art. 23f17
-
-916.307.1
-
-Disposizioni transitorie della modifica del 31 ottobre 2018
-
-1 Gli additivi per alimenti per animali e le premiscele che ne contengono stralciati
-
-mediante la modifica del 31 ottobre 2018 dall’elenco degli additivi autorizzati per
-alimenti per animali di cui all’allegato 2 possono continuare a essere immessi sul
-mercato per sei mesi dall’entrata in vigore della modifica del 31 ottobre 2018.
-2 Gli alimenti composti per animali da reddito caratterizzati in virtù del diritto ante-
-
-riore possono continuare a essere immessi sul mercato per un anno dall’entrata in
-vigore della modifica del 31 ottobre 2018.
-3 Gli alimenti composti per animali da compagnia caratterizzati in virtù del diritto
-
-anteriore possono continuare a essere immessi sul mercato per due anni dall’entrata
-in vigore della modifica del 31 ottobre 2018.
-Art. 23g18
-
-Disposizione transitoria della modifica del 23 ottobre 2019
-
-1 Gli additivi per alimenti per animali e le premiscele che ne contengono stralciati
-
-mediante la modifica del 23 ottobre 2019 dall’elenco degli additivi autorizzati per
-alimenti per animali di cui all’allegato 2 possono continuare a essere immessi sul
-mercato per sei mesi dall’entrata in vigore della modifica del 23 ottobre 2019.
-2 Gli alimenti composti per animali da reddito caratterizzati in virtù del diritto ante-
-
-riore possono continuare a essere immessi sul mercato per un anno dall’entrata in
-vigore della modifica del 23 ottobre 2019.
-3 Gli alimenti composti per animali da compagnia caratterizzati in virtù del diritto
-
-anteriore possono continuare a essere immessi sul mercato per due anni dall’entrata
-in vigore della modifica del 23 ottobre 2019.
-Art. 24
-
-Entrata in vigore
+###### Art. 24 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-17
-18
-
-Introdotto dal n. I dell’O del DEFR del 31 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4453).
-Introdotto dal n. I dell’O del DEFR del 23 ott. 2019, in vigore dal 1° gen. 2020
-(RU 2019 3623).
-
-11
-
-916.307.1
-
-Produzione agricola
-
 Allegato 1.1
+
 (art. 1 e 7)
 
-Disposizioni tecniche relative a impurità, alimenti d’allattamento
-per animali, materie prime utilizzate come denaturanti o leganti,
-tenori di ceneri e d’acqua
-1.
+# Disposizioni tecniche relative a impurità, alimenti d’allattamento per animali, materie prime utilizzate come denaturanti o leganti, tenori di ceneri e d’acqua
 
-Conformemente ai criteri della buona pratica secondo l’articolo 41 OsAlA,
-le materie prime devono essere esenti da impurità chimiche derivanti dal
-processo di fabbricazione e da coadiuvanti tecnologici, a meno che nel catalogo secondo l’articolo 9 OsAlA sia fissato un tenore massimo specifico.
-
-2.
-
-Qualora non siano stati fissati altri valori nel catalogo secondo l’articolo 9
-OsAlA, la purezza botanica delle materie prime deve ammontare almeno al
-95 per cento. Si considerano impurità botaniche le impurità di materiali vegetali non nocive per gli animali, ad esempio, paglia e semi di altre specie
-coltivate o di erbe infestanti. La percentuale di impurità botaniche, quali residui di altri semi o frutti oleosi derivanti da un processo di fabbricazione anteriore, può ammontare al massimo allo 0,5 per cento per ciascun tipo di seme o frutto.
-
-3.
-
-Il tenore di ferro degli alimenti d’allattamento per animali per vitelli di peso
-vivo di al massimo 70 kg deve essere almeno di 30 mg per kg di alimento
-completo per animali avente un tenore d’acqua del 12 per cento.
-
-4.
-
-Laddove le materie prime siano utilizzate come leganti o denaturanti per altre materie prime, i prodotti possono essere ancora considerati materie prime. Vanno indicati il nome, la natura e la quantità della materia prima utilizzata come legante o denaturante. Se come legante di una materia prima è
-usata un’altra materia prima, la percentuale di quest’ultima può ammontare
-al massimo al 3 per cento del peso totale.
-
-5.
-
-Il tenore di ceneri insolubili nell’acido cloridrico può ammontare al 2,2 per
-cento al massimo della sostanza secca. Tuttavia, tale tenore può essere superato per:
-– le materie prime,
-– gli alimenti composti per animali contenenti leganti minerali autorizzati,
-– gli alimenti minerali per animali,
-– gli alimenti composti per animali contenenti oltre il 50 per cento di sottoprodotti del riso o della barbabietola da zucchero,
-– gli alimenti composti per animali destinati ai pesci di allevamento contenenti oltre il 15 per cento di farina di pesce,
-purché tale tenore sia dichiarato sull’etichetta.
-
-6.
-
-12
-
-Se nell’allegato 1.2 o nel catalogo delle materie prime non sono state fissate
-altre percentuali, il tenore d’acqua dell’alimento per animali deve essere dichiarato nei casi in cui superi:
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-–
-–
-–
-–
-
-916.307.1
-
-il 5 per cento negli alimenti minerali per animali non contenenti sostanze organiche,
-il 7 per cento negli alimenti d’allattamento per animali e negli altri alimenti composti per animali contenenti una percentuale di prodotti lattieri superiore al 40 per cento,
-il 10 per cento negli alimenti minerali per animali contenenti sostanze
-organiche,
-il 14 per cento negli altri alimenti per animali.
-
-13
-
-916.307.1
-
-Produzione agricola
+- 1. Conformemente ai criteri della buona pratica secondo l’articolo 41 OsAlA, le materie prime devono essere esenti da impurità chimiche derivanti dal processo di fabbricazione e da coadiuvanti tecnologici, a meno che nel catalogo secondo l’articolo 9 OsAlA sia fissato un tenore massimo specifico.
+- 2. Qualora non siano stati fissati altri valori nel catalogo secondo l’articolo 9 OsAlA, la purezza botanica delle materie prime deve ammontare almeno al 95 per cento. Si considerano impurità botaniche le impurità di materiali vegetali non nocive per gli animali, ad esempio, paglia e semi di altre specie coltivate o di erbe infestanti. La percentuale di impurità botaniche, quali residui di altri semi o frutti oleosi derivanti da un processo di fabbricazione anteriore, può ammontare al massimo allo 0,5 per cento per ciascun tipo di seme o frutto.
+- 3. Il tenore di ferro degli alimenti d’allattamento per animali per vitelli di peso vivo di al massimo 70 kg deve essere almeno di 30 mg per kg di alimento completo per animali avente un tenore d’acqua del 12 per cento.
+- 4. Laddove le materie prime siano utilizzate come leganti o denaturanti per altre materie prime, i prodotti possono essere ancora considerati materie prime. Vanno indicati il nome, la natura e la quantità della materia prima utilizzata come legante o denaturante. Se come legante di una materia prima è usata un’altra materia prima, la percentuale di quest’ultima può ammontare al massimo al 3 per cento del peso totale.
+- 5.
+  Il tenore di ceneri insolubili nell’acido cloridrico può ammontare al 2,2 per cento al massimo della sostanza secca. Tuttavia, tale tenore può essere superato per:
+  - – le materie prime,
+  - – gli alimenti composti per animali contenenti leganti minerali autorizzati,
+  - – gli alimenti minerali per animali,
+  - – gli alimenti composti per animali contenenti oltre il 50 per cento di sottoprodotti del riso o della barbabietola da zucchero,
+  - – gli alimenti composti per animali destinati ai pesci di allevamento contenenti oltre il 15 per cento di farina di pesce,
+- purché tale tenore sia dichiarato sull’etichetta.
+- 6.
+  Se nell’allegato 1.2 o nel catalogo delle materie prime non sono state fissate altre percentuali, il tenore d’acqua dell’alimento per animali deve essere dichiarato nei casi in cui superi:
+  - – il 5 per cento negli alimenti minerali per animali non contenenti sostanze organiche,
+  - – il 7 per cento negli alimenti d’allattamento per animali e negli altri alimenti composti per animali contenenti una percentuale di prodotti lattieri superiore al 40 per cento,
+  - – il 10 per cento negli alimenti minerali per animali contenenti sostanze organiche,
+  - – il 14 per cento negli altri alimenti per animali.
 
 Allegato 1.2
+
 (art. 8)
 
-Indicazioni obbligatorie per le materie prime
-Categoria di materie prime
+# Indicazioni obbligatorie per le materie prime
 
-Indicazioni obbligatorie
-
-1. Foraggi verdi e grezzi
-
-Proteina grezza, se > 10 %
-Fibra grezza
-
-2. Cereali in grani
-3. Prodotti e sottoprodotti di cereali in grani
-
-Amido, se > 20 %
-Proteina grezza, se > 10 %
-Oli e grassi grezzi, se > 5 %
-Fibra grezza
-
-4. Semi, frutti oleosi
-5. Prodotti e sottoprodotti di semi, frutti oleosi
-
-Proteina grezza, se > 10 %
-Oli e grassi grezzi, se > 5 %
-Fibra grezza
-
-6. Leguminose a granelli
-7. Prodotti e sottoprodotti di leguminose a
-granelli
-
-Proteina grezza, se > 10 %
-Fibra grezza
-
-8. Tuberi, radici
-9. Prodotti e sottoprodotti di tuberi e radici
-
-Amido
-Fibra grezza
-Ceneri insolubili in HCl, se > 3,5 % della
-sostanza secca
-
-10. Prodotti e sottoprodotti dell’industria di
-Fibra grezza, se > 15 %
-trasformazione della barbabietola da zucchero Zuccheri totali espressi in saccarosio
-Ceneri insolubili in HCl, se > 3,5 % della
-sostanza secca
-11. Prodotti e sottoprodotti dell’industria di
-trasformazione della canna da zucchero
-
-Fibra grezza, se > 15 %
-Zuccheri totali espressi in saccarosio
-
-12.
-
-Proteina grezza
-Fibra grezza
-Oli e grassi grezzi, se > 10 %
-
-Altri semi e frutti, loro prodotti e sottoprodotti,
-salvo quelli menzionati ai punti 2-7
-13. Altri vegetali, loro prodotti e sottoprodotti,
-salvo quelli menzionati ai punti 8-11
-14. Prodotti e sottoprodotti lattiero-caseari
-15. Prodotti e sottoprodotti di animali terrestri
-
-14
-
-Proteina grezza, se > 10 %
-Fibra grezza
-Proteina grezza
-Acqua, se > 5 %
-Lattosio, se > 10 %
-Proteina grezza, se > 10 %
-Oli e grassi grezzi, se > 5 %
-Acqua, se > 8 %
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-
-Categoria di materie prime
-
-Indicazioni obbligatorie
-
-16. Pesci, altri animali marini, loro prodotti e
-sottoprodotti
-
-Proteina grezza, se > 10 %
-Oli e grassi grezzi, se > 5 %
-Acqua, se > 8 %
-
-17. Minerali
-
-Calcio
-Sodio
-Fosforo
-Altri minerali pertinenti
-
-18. Vari
-
-Proteina grezza, se > 10 %
-Fibra grezza
-Oli e grassi grezzi, se > 10 %
-Amido, se > 30 %
-Zuccheri totali espressi in saccarosio, se >
-10 %
-Ceneri insolubili in HCl, se > 3,5 % della
-sostanza secca
-
-15
-
-916.307.1
-
-Produzione agricola
+| Categoria di materie prime | Indicazioni obbligatorie |
+|---|---|
+| 1. Foraggi verdi e grezzi | Proteina grezza, se > 10 % Fibra grezza |
+| 2. Cereali in grani |  |
+| 3. Prodotti e sottoprodotti di cereali in grani | Amido, se > 20 % Proteina grezza, se > 10 % Grassi grezzi, se > 5 % Fibra grezza |
+| 4. Semi e frutti oleosi |  |
+| 5. Prodotti, sottoprodotti di semi nonché frutti oleosi | Proteina grezza, se > 10 % Grassi grezzi, se > 5 % Fibra grezza |
+| 6. Leguminose a granelli |  |
+| 7. Prodotti e sottoprodotti di leguminose a granelli | Proteina grezza, se > 10 % Fibra grezza |
+| 8. Tuberi, radici |  |
+| 9. Prodotti e sottoprodotti di tuberi e radici | Amido Fibra grezza Ceneri insolubili in HCl, se > 3,5 % della sostanza secca |
+| 10. Prodotti e sottoprodotti dell’industria di trasformazione della barbabietola da zucchero | Fibra grezza, se > 15 % Zuccheri totali espressi in saccarosio Ceneri insolubili in HCl, se > 3,5 % della sostanza secca |
+| 11. Prodotti e sottoprodotti dell’industria di trasformazione della canna da zucchero | Fibra grezza, se > 15 % Zuccheri totali espressi in saccarosio |
+| 12. Altri semi e frutti nonché loro prodotti e sottoprodotti, salvo i prodotti e sottoprodotti di cui ai punti 2-7 | Proteina grezza Fibra grezza Grassi grezzi, se > 10 % |
+| 13. Altri vegetali nonché loro prodotti e sottoprodotti, salvo i prodotti e sottoprodotti di cui ai punti 8-11 | Proteina grezza, se > 10 % Fibra grezza |
+| 14. Prodotti e sottoprodotti lattiero-caseari | Proteina grezza Acqua, se > 5 % Lattosio, se > 10 % |
+| 15. Prodotti e sottoprodotti di animali terrestri | Proteina grezza, se > 10 % Grassi grezzi, se > 5 % Acqua, se > 8 % |
+| 16. Pesci e altri animali marini nonché loro prodotti e sottoprodotti | Proteina grezza, se > 10 % Grassi grezzi, se > 5 % Acqua, se > 8 % |
+| 17. Minerali | Calcio Sodio Fosforo Altri minerali pertinenti |
+| 18. Vari | Proteina grezza, se > 10 % Fibra grezza Grassi grezzi, se > 10 % Amido, se > 30 % Zuccheri totali espressi in saccarosio, se > 10 % Ceneri insolubili in HCl, se > 3,5 % della sostanza secca |
 
 Allegato 1.3
+
 (art. 9)
 
-Categorie di materie prime utilizzabili nell’etichettatura degli
-alimenti composti per animali da compagnia
-Categorie di materie prime la cui indicazione nell’etichetta di alimenti composti per
-animali da compagnia sostituisce quella del nome specifico di una o più materie
-prime.
-Categoria
+# Categorie di materie prime utilizzabili nell’etichettatura degli alimenti composti per animali da compagnia
 
-Definizione
+Categorie di materie prime la cui indicazione nell’etichetta di alimenti composti per animali da compagnia sostituisce quella del nome specifico di una o più materie prime.
 
-1. Carni e sottoprodotti di
-origine animale
+| Categoria | Definizione |
+|---|---|
+| 1. Carni e sottoprodotti di origine animale | Tutte le parti carnose di animali terrestri a sangue caldo macellati, fresche o conservate mediante un opportuno trattamento e tutti i prodotti e i sottoprodotti provenienti dalla trasformazione del corpo o di parti del corpo di animali terrestri a sangue caldo |
+| 2. Latte e derivati del latte | Tutti i prodotti lattiero-caseari, freschi o conservati mediante un opportuno trattamento, nonché i sottoprodotti della loro lavorazione |
+| 3. Uova e prodotti a base di uova | Tutti i prodotti a base di uova, freschi o conservati mediante un opportuno trattamento, nonché i sottoprodotti della loro lavorazione |
+| 4. Oli e grassi | Tutti gli oli e i grassi animali o vegetali |
+| 5. Lieviti | Tutti i lieviti le cui cellule siano state uccise ed essiccate |
+| 6. Pesci e sottoprodotti dei pesci | I pesci o le parti di pesci, freschi o conservati mediante un opportuno trattamento, nonché i sottoprodotti della loro lavorazione |
+| 7. Cereali | Tutte le specie di cereali indipendentemente dalla loro presentazione e i prodotti ottenuti dalla trasformazione del corpo farinoso dei cereali |
+| 8. Ortaggi | Tutte le specie di ortaggi e legumi, freschi o conservati mediante un opportuno trattamento |
+| 9. Sottoprodotti di origine vegetale | I sottoprodotti provenienti dal trattamento dei prodotti vegetali, in particolare dei cereali, degli ortaggi, dei legumi e dei semi oleosi |
+| 10. Estratti di proteine vegetali | Tutti i prodotti di origine vegetale le cui proteine sono state concentrate mediante un trattamento appropriato, che contengono almeno il 50 % di proteine grezze rispetto alla sostanza secca, eventualmente ristrutturate (testurizzate) |
+| 11. Sostanze minerali | Tutte le sostanze inorganiche adatte all’alimentazione animale |
+| 12. Zuccheri | Tutti i tipi di zucchero |
+| 13. Frutta | Tutte le varietà di frutta, fresche o conservate mediante un opportuno trattamento |
+| 14. Noci | Tutte le polpe dei frutti in guscio |
+| 15. Semi | Tutti i semi interi o grossolanamente macinati |
+| 16. Alghe | Tutte le specie di alghe, fresche o conservate mediante un opportuno trattamento |
+| 17. Molluschi e crostacei | Tutti i crostacei e i molluschi anche con conchiglia, freschi o conservati mediante un opportuno trattamento, nonché i sottoprodotti della loro lavorazione |
+| 18. Insetti | Tutte le specie di insetti in tutte le fasi del loro sviluppo |
+| 19. Prodotti del panificio | Tutti i prodotti del panificio, in particolare pane, torte, biscotti, nonché la pasta |
+| 20. Erbe aromatiche | Tutti i tipi di erbe aromatiche, fresche o conservate mediante un opportuno trattamento |
 
-Tutte le parti carnose di animali terrestri a sangue caldo
-macellati, fresche o conservate mediante un opportuno
-trattamento e tutti i prodotti e i sottoprodotti provenienti dalla
-trasformazione del corpo o di parti del corpo di animali terrestri
-a sangue caldo
+Allegato 1.4
 
-2. Latte e derivati del latte
+(art. 1*a*)
 
-Tutti i prodotti lattiero-caseari, freschi o conservati mediante
-un opportuno trattamento, nonché i sottoprodotti della loro
-lavorazione
+# Elenco delle materie prime per alimenti per animali che non devono essere notificate (catalogo delle materie prime)
 
-3. Uova e prodotti a base di
-uova
+L’elenco delle materie prime per alimenti per animali che non devono essere notificate corrisponde all’allegato del regolamento (UE) n. 68/2013[^20].
 
-Tutti i prodotti a base di uova, freschi o conservati mediante un
-opportuno trattamento, nonché i sottoprodotti della loro
-lavorazione
+Allegato 2
 
-4. Oli e grassi
-
-Tutti gli oli e i grassi animali o vegetali
-
-5. Lieviti
-
-Tutti i lieviti le cui cellule siano state uccise ed essiccate
-
-6. Pesci e sottoprodotti dei
-pesci
-
-I pesci o le parti di pesci, freschi o conservati mediante un
-opportuno trattamento, nonché i sottoprodotti della loro
-lavorazione
-
-7. Cereali
-
-Tutte le specie di cereali indipendentemente dalla loro
-presentazione e i prodotti ottenuti dalla trasformazione del
-corpo farinoso dei cereali
-
-8. Ortaggi
-
-Tutte le specie di ortaggi e legumi, freschi o conservati
-mediante un opportuno trattamento
-
-9. Sottoprodotti di origine
-vegetale
-
-I sottoprodotti provenienti dal trattamento dei prodotti vegetali,
-in particolare dei cereali, degli ortaggi, dei legumi e dei semi
-oleosi
-
-10. Estratti di proteine vegetali Tutti i prodotti di origine vegetale le cui proteine sono state
-concentrate mediante un trattamento appropriato, che
-contengono almeno il 50 % di proteine grezze rispetto alla
-sostanza secca, eventualmente ristrutturate (testurizzate)
-11. Sostanze minerali
-
-Tutte le sostanze inorganiche adatte all’alimentazione animale
-
-12. Zuccheri
-
-Tutti i tipi di zucchero
-
-13. Frutta
-
-Tutte le varietà di frutta, fresche o conservate mediante un
-opportuno trattamento
-
-14. Noci
-
-Tutte le polpe dei frutti in guscio
-
-16
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Categoria
-
-916.307.1
-
-Definizione
-
-15. Semi
-
-Tutti i semi interi o grossolanamente macinati
-
-16. Alghe
-
-Tutte le specie di alghe, fresche o conservate mediante un
-opportuno trattamento
-
-17. Molluschi e crostacei
-
-Tutti i crostacei e i molluschi anche con conchiglia, freschi o
-conservati mediante un opportuno trattamento, nonché i
-sottoprodotti della loro lavorazione
-
-18. Insetti
-
-Tutte le specie di insetti in tutte le fasi del loro sviluppo
-
-19. Prodotti del panificio
-
-Tutti i prodotti del panificio, in particolare pane, torte, biscotti,
-nonché la pasta
-
-20. Erbe aromatiche
-
-Tutti i tipi di erbe aromatiche, fresche o conservate mediante
-un opportuno trattamento
-
-17
-
-916.307.1
-
-Produzione agricola
-
-Allegato 1.419
-(art. 1a)
-
-Elenco delle materie prime per alimenti per animali che
-non devono essere notificate (catalogo delle materie prime)
-L’elenco delle materie prime per alimenti per animali che non devono essere notificate corrisponde all’allegato del regolamento (UE) n. 68/201320.
-
-19
-
-20
-
-18
-
-Introdotto dal n. II cpv. 1 dell’O del DEFR del 15 mag. 2013 (RU 2013 1739). Nuovo
-testo giusta il n. II cpv. 1 dell’O del DEFR del 31 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4453).
-Regolamento (UE) n. 68/2013 della Commissione del 16 gennaio 2013 concernente il
-catalogo delle materie prime per mangimi, GU L 29 del 30.1.2013, pag. 3; modificato da
-ultimo dal regolamento (UE) 2017/1017, GU L 159 del 21.6.2017, pag. 48.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Allegato 221
 (art. 17 cpv. 1)
 
-Elenco degli additivi autorizzati per alimenti per animali (elenco degli additivi)
-1
-1.1
+# Elenco degli additivi autorizzati per alimenti per animali (elenco degli additivi)
+
+## 1 Categoria 1: additivi tecnologici
+
+### 1.1 Gruppo funzionale a: conservanti
+
+| N. d’identificazione | Categoria | Gruppo funzionale | Additivo | Denominazione chimica, descrizione | Specie animale o categoria di animali | Età massima | Tenore minimo | Tenore massimo | Altre disposizioni |
+|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  | mg/kg di alimento completo |  |  |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| 1a0001 | 1 | a | *Lactobacillus fermentum* (NCIMB 41636), *Lactobacillus plantarum* (NCIMB 41638) e *Lactobacillus rhamnosus* (NCIMB 41640) | Preparato di *Lactobacillus fermentum* (NCIMB 41636), *Lactobacillus plantarum* (NCIMB 41638) e *Lactobacillus rhamnosus* (NCIMB 41640) contenente un minimo di *Lactobacilli* totali di 1,0 × 10<sup>8</sup> CFU/g di additivo (con un minimo di ciascun *Lactobacillus* di 1,0 × 10<sup>7</sup> CFU/g di additivo) Caratterizzazione della sostanza attiva: Cellule vitali di *Lactobacillus fermentum* (NCIMB 41636), *Lactobacillus plantarum* (NCIMB 41638) e *Lactobacillus rhamnosus* (NCIMB 41640). | Cani | – | – | – | Nelle istruzioni per l’uso dell’additivo e della premiscela indicare le condizioni di conservazione. Questo additivo deve essere usato soltanto nei prodotti derivati dall’avena e nel latte pastorizzato. 3. Livelli raccomandati di uso dell’additivo: – 6 × 10<sup>8</sup> CFU/kg di prodotti derivati dall’avena (tasso di umidità del 90 %);– 2,7 × 10<sup>10</sup> CFU/kg di latte pastorizzato. Al fine di evitare i potenziali rischi di inalazione e di contatto cutaneo od oculare cui sono esposti gli utilizzatori dell’additivo e delle premiscele, gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative appropriate. Laddove i rischi non possano essere ridotti a livelli accettabili mediante tali procedure e misure, l’additivo e le premiscele vanno impiegati indossando gli opportuni dispositivi di protezione individuale, compresi quelli per la protezione della pelle. |
+| E 200 | 1 | a | Acido sorbico | C<sub>6</sub>H<sub>8</sub>O<sub>2</sub> | Tutte | – | – | – | Tutti gli alimenti |
+| E 202 | 1 | a | Sorbato di potassio | C<sub>6</sub>H<sub>7</sub>O<sub>2</sub>K | Tutte | – | – | – | Tutti gli alimenti |
+| E 236 | 1 | a | Acido formico | CH<sub>2</sub>O<sub>2</sub> | Tutte | – | – | – | Tutti gli alimenti |
+| E 237 | 1 | a | Formiato di sodio | CHO<sub>2</sub>Na | Tutte | – | – | – | Tutti gli alimenti |
+| 1a237a | 1 | a | Potassio diformiato | Potassio diformiato: 50 ± 5 % Acqua: 50 ± 5 % N. CAS 20642-05-1 C<sub>2</sub>H<sub>3</sub>O<sub>4</sub>K Prodotto mediante sintesi chimica | Tutte le specie animali | – | – | – | – Autorizzato solo nel pesce crudo e nei sottoprodotti ittici destinati all’alimentazione degli animali con un tenore massimo di 9000 mg di potassio diformiato come sostanza attiva per kg di pesce crudo. – Per l’impiego negli alimenti per suini, la miscela delle varie fonti di potassio diformiato non deve superare i livelli massimi consentiti negli alimenti completi di 18 000 mg per kg di alimento completo per i suinetti svezzati e 12 000 mg per kg di alimento completo per le scrofe e i suini da ingrasso.– Indicare nelle istruzioni per l’uso: «La somministrazione simultanea di altri acidi organici alle dosi massime consentite è controindicata». – «Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione ». |
+| E 238 | 1 | a | Formiato di calcio | C<sub>2</sub>H<sub>2</sub>O<sub>4</sub>Ca | Tutte | – | – | – | Tutti gli alimenti |
+| E 250 | 1 | a | Nitrito di sodio | NaNO<sub>2</sub> | Cani e gatti | – | – | 100 | Solamente alimenti con tenore d’acqua superiore al 20 % |
+| E 260 | 1 | a | Acido acetico | C<sub>2</sub>H<sub>4</sub>O<sub>2</sub> | Tutte | – | – | – | Tutti gli alimenti |
+| E 262 | 1 | a | Diacetato di sodio | C<sub>4</sub>H<sub>7</sub>O<sub>4</sub>Na | Tutte | – | – | – | Tutti gli alimenti |
+| E 263 | 1 | a | Acetato di calcio | C<sub>4</sub>H<sub>6</sub>O<sub>4</sub>Ca | Tutte | – | – | – | Tutti gli alimenti |
+| E 270 | 1 | a | Acido lattico | C<sub>3</sub>H<sub>6</sub>O<sub>3</sub> | Tutte | – | – | – | Tutti gli alimenti |
+| E 280 | 1 | a | Acido propionico | C<sub>3</sub>H<sub>6</sub>O<sub>2</sub> | Tutte | – | – | – | Tutti gli alimenti |
+| E 281 | 1 | a | Propionato di sodio | C<sub>3</sub>H<sub>5</sub>O<sub>2</sub>Na | Tutte | – | – | – | Tutti gli alimenti |
+| E 282 | 1 | a | Propionato di calcio | C<sub>6</sub>H<sub>10</sub>O<sub>4</sub>Ca | Tutte | – | – | – | Tutti gli alimenti |
+| E 284 | 1 | a | Propionato di ammonio | C<sub>3</sub>H<sub>9</sub>O<sub>2</sub>N | Tutte | – | – | – | Tutti gli alimenti |
+| E 295 | 1 | a | Formiato di ammonio | CH<sub>5</sub>O<sub>2</sub>N | Tutte | – | – | – | Tutti gli alimenti |
+| E 296 | 1 | a | Acido DL-malico | C<sub>4</sub>H<sub>6</sub>O<sub>5</sub> | Tutte | – | – | – | Tutti gli alimenti |
+| 1a297 | 1 | a | Acido fumarico 99,5 % per le forme solide N. CAS 110-17-8 | C<sub>4</sub>H<sub>4</sub>O<sub>4</sub> | Pollame e suini Animali giovani nutriti con alimenti d’allattamento Altre specie animali | –<br> –<br><br><br> – | –<br> –<br><br><br> – | 20 000<br> 10 000[^21]<br><br><br> – | Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione. |
+| E 327 | 1 | a | Lattato di calcio | C<sub>6</sub>H<sub>10</sub>O<sub>6</sub>Ca | Tutte | – | – | – | Tutti gli alimenti |
+| E 330 | 1 | a | Acido citrico | C<sub>6</sub>H<sub>8</sub>O<sub>7</sub> | Tutte | – | – | – | Tutti gli alimenti |
+| 1a338 | 1 | a | Acido ortofosforico | Preparato di acido ortofosforico (67 %–85,7 %) p/p (soluzione acquosa) Sostanza attiva: acido ortofosforico H<sub>3</sub>PO<sub>4</sub> N. CAS 7664‑38-2 Acidi volatili: ≤ 10 mg/kg (espressi come acido acetico) Cloruri: ≤ 200 mg/kg (espressi come cloro) Solfati: ≤ 1500 mg/kg (espressi come CaSO<sub>4</sub>) | Tutte | – | – | – | Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali, guanti e abbigliamento protettivo durante la manipolazione. Il tenore di fosforo deve comparire sull’etichetta della premiscela. |
+| 1j514ii | 1 | a | Bisolfato di sodio | Bisolfato di sodio: ≥ 95,2 % N. CAS 7681-38-1 NaHSO4 Na 19,15 % SO<sub>4</sub> 80,01 % Prodotto mediante sintesi chimica | Tutte le specie animali diverse da gatti e visoni Gatti Visoni | – |  | 4 000<br><br><br> 20 000 10 000 | Nelle istruzioni per l’uso dell’additivo e della premiscela, indicare la temperatura di conservazione, il periodo di conservazione e la stabilità quando incorporati in pellet. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione. Il tenore totale di bisolfato di sodio non deve superare i livelli massimi consentiti negli alimenti completi stabiliti per ciascuna specie. |
+
+### 1.2 Gruppo funzionale b: antiossidanti
+
+| N. d’identificazione | Categoria | Gruppo funzionale | Additivo | Denominazione chimica, descrizione | Specie animale o categoria di animali | Età massima | Tenore minimo | Tenore massimo | Altre disposizioni |
+|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  | mg/kg di alimento completo |  |  |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| E 300 | 1 | b | Acido L-ascorbico | C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> | Tutte | – | – | – | Tutti gli alimenti |
+| 1b301 | 1 | b | Ascorbato di sodio | C<sub>6</sub>H<sub>7</sub>O<sub>6</sub>Na | Tutte | – | – | – | Tutti gli alimenti |
+| 1b302 | 1 | b | Ascorbato di calcio | C<sub>12</sub>H<sub>14</sub>O<sub>12</sub>Ca – 2H<sub>2</sub>O | Tutte | – | – | – | Tutti gli alimenti |
+| 1b304 | 1 | b | Palmitato di ascorbile (Vit. C) | C<sub>22</sub>H<sub>38</sub>O<sub>7</sub> | Tutte |  |  |  | Tutti gli alimenti |
+| 1b306 (i) / (ii) | 1 | b | Estratti di origine naturale (i) ricchi in tocoferolo(ii) ricchi in (delta-) tocoferolo | Alfa-, beta-, gamma- e delta-tocoferolo. Formula chimica: C<sub>29</sub>H<sub>50</sub>O<sub>2</sub> N. CAS: 59-02-9 C<sub>28</sub>H<sub>48</sub>O<sub>2</sub> N. CAS: 490-23-3 C<sub>28</sub>H<sub>48</sub>O<sub>2</sub> N. CAS: 54-28-4 C<sub>27</sub>H<sub>46</sub>O<sub>2</sub> N. CAS: 119-13-1 (i) Estratti di tocoferolo di origine naturale, in forma liquida oleosa, ottenuti per estrazione da oli vegetali. (i) Criteri di purezza: tocoferoli totali min. 30 %.(ii) Estratti ricchi in delta-tocoferolo di origine naturale, in forma liquida oleosa, ottenuti per estrazione da oli vegetali. (ii) Criteri di purezza: tocoferoli totali min. 80 % con delta-tocoferolo min. 70 %. | Tutte |  |  |  | Gli estratti di tocoferolo da oli vegetali possono essere immessi sul mercato e utilizzati come additivo sotto forma di preparato. Nelle istruzioni per l’uso dell’additivo indicare le condizioni di conservazione e di stabilità e, per le premiscele, le condizioni di conservazione. |
+| 1b307 | 1 | b | Alfa-tocoferolo | Alfa-tocoferolo *Caratterizzazione della sostanza attiva*: dl-α-tocoferolo. C<sub>29</sub>H<sub>50</sub>O<sub>2</sub> N. CAS: 10191-41-0 Alfa-tocoferolo, in forma liquida oleosa, prodotto mediante sintesi chimica: Criteri di purezza: min. 96 % | Tutte | – | – | – | L’alfa-tocoferolo può essere immesso sul mercato e utilizzato come additivo sotto forma di preparato. Nelle istruzioni per l’uso dell’additivo indicare le condizioni di conservazione e di stabilità e, per le premiscele, le condizioni di conservazione. |
+| E 310 | 1 | b | Gallato di propile | C<sub>10</sub>H<sub>12</sub>O<sub>5</sub> | Tutte | – | – | 100<sup>[^22]</sup> | Tutti gli alimenti |
+| E 320 | 1 | b | Butilidrossianisolo (BHA) | C<sub>11</sub>H<sub>16</sub>O<sub>2</sub> | Tutte | – | – | 150<sup>[^23]</sup> | Tutti gli alimenti |
+| E 321 | 1 | b | Butilidrossitoluene (BHT) | C<sub>15</sub>H<sub>24</sub>O | Tutte | – | – | 150[^24] | Tutti gli alimenti |
+| E 324 | 1 | b | Etossichina | C<sub>14</sub>H<sub>19</sub>ON | Tutte | – | – | 150[^25] | Autorizzazione sospesa per gli alimenti composti per animali: questo additivo non può essere aggiunto in fase di fabbricazione dell’alimento, ma può esservi presente come residuo del trattamento di farine di pesce. |
+
+### 1.3 Gruppi funzionali c: emulsionanti, d: stabilizzanti, e: addensanti, f: gelificanti
+
+| N. d’identificazione | Categoria | Gruppo funzionale | Additivo | Denominazione chimica, descrizione | Specie animale o categoria di animali | Età massima | Tenore minimo | Tenore massimo | Altre disposizioni |
+|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  | mg/kg di alimento completo |  |  |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| 1c322 | 1 | c; d; e; f | Lecitine | Preparazione di lecitine aventi un minimo di:– fosfolipidi ≥ 18 %;– lisofosfolipidi ≥ 11 %.– Umidità ≤ 1 % Lecitine (numero CAS 8002-43-5) estratte da semi di soia | Tutte | – | – | – |  |
+| 1c322(i) | 1 | c; d; e; f | Lecitine liquide | Preparazione di lecitine: fosfolipidi ≥ 48 % Umidità ≤ 1 % Forma liquida Lecitine liquide (numero CAS 8002-43-5) estratte da semi di colza, girasole e/o semi di soia | Tutte | – | – | – |  |
+| 1c322(ii) | 1 | c; d; e; f | Lecitine idrolizzate | Preparazione di lecitine idrolizzate: fosfolipidi ≥ 44 % Umidità ≤ 1 % Forma liquida Lecitine liquide idrolizzate (numero CAS 8002-43-5) estratte da girasole e/o semi di soia | Tutte | – | – | – |  |
+| 1c322(iii) | 1 | c; d; e; f | Lecitine disoleate | Preparazione di lecitine disoleate aventi un minimo di: fosfolipidi ≥ 75 % Umidità ≤ 2 % Forma solida Lecitine solide disoleate (numero CAS 8002-43-5) estratte da girasole e/o semi di soia e sgrassate mediante estrazione con solvente | Tutte | – | – | – |  |
+| E 401 | 1 | c; d; e; f | Alginato di sodio | – | Pesci, animali da compagnia e altri animali non destinati alla produzione di derrate alimentari | – | – | – | Tutti gli alimenti |
+| E 406 | 1 | c; d; e; f | Agar-Agar | – | Animali da compagnia e altri animali non destinati alla produzione di derrate alimentari | – | – | – | Tutti gli alimenti |
+| E 407 | 1 | c; d; e; f | Carragenina | – | Animali da compagnia e altri animali non destinati alla produzione di derrate alimentari | – | – | – | Tutti gli alimenti |
+| E 410 | 1 | c; d; e; f | Farina di semi di carrube | – | Tutte | – | – | – | Tutti gli alimenti |
+| E 412 | 1 | c; d; e; f | Farina di semi di guar o gomma di guar | – | Tutte | – | – | – | Tutti gli alimenti |
+| E 413 | 1 | c; d; e; f | Gomma adragante | – | Tutte | – | – | – | Tutti gli alimenti |
+| E 414 | 1 | c; d; e; f | Gomma arabica | – | Tutte | – | – | – | Tutti gli alimenti |
+| E 415 | 1 | c; d; e; f | Gomma di xantano | – | Tutte | – | – | – | Tutti gli alimenti |
+| E 461 | 1 | c; d; e; f | Metilcellulosa | – | Tutte | – | – | – | Tutti gli alimenti |
+| E 462 | 1 | c; d; e; f | Etilcellulosa | – | Tutte | – | – | – | Tutti gli alimenti |
+| E 463 | 1 | c; d; e; f | Idrossi-propil-cellulosa | – | Tutte | – | – | – | Tutti gli alimenti |
+| E 464 | 1 | c; d; e; f | Idrossi-propil-metil-cellulosa | – | Tutte | – | – | – | Tutti gli alimenti |
+| E 466 | 1 | c; d; e; f | Carbossimetilcellulosa (sale sodico dell’etere carbossimetilico della cellulosa) | – | Tutte | – | – | – | Tutti gli alimenti |
+| E 484 | 1 | c; d; e; f | Ricinoleato di glicerina polietilenglicole | – | Tutte | – | – | – | Tutti gli alimenti |
+| E 487 | 1 | c; d; e; f | Esteri polietilenglicoli di acidi grassi dell’olio di soia | – | Vitelli | – | – | 6 000 | Soltanto negli alimenti d’allattamento |
+| E 493 | 1 | c; d; e; f | Monolaurato di sorbitano | – | Tutte | – | – | – | Tutti gli alimenti |
+| 1f499 | 1 | f | Gomma cassia | Preparazione di endosperma purificato di *Cassia tora, Cassia obtusifolia* (Leguminosae) contenente meno dello 0,05 % di *Cassia occidentalis.Antrachinoni*(totale) < 0,5 mg/kg In polvere. *Caratterizzazione della sostanza attiva:* Principalmente unità di 1,4-β-D-mannopiranosio cui si collegano unità di α- D-galattopiranosio con legami 1,6. La proporzione tra mannosio e galattosio è di circa 5:1.<br>Galattomannani > 75 % | Cani e gatti | – | – | 13 200 | L’additivo deve essere utilizzato solo nei mangimi completi aventi un tasso di umidità superiore al 20 % in combinazione con la carragenina (che rappresenta almeno il 25 % della quantità di gomma cassia utilizzata). Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione dell’apparato respiratorio, degli occhi e della pelle. |
+
+### 1.4 Gruppi funzionali g: leganti, h: sostanze per il controllo della contaminazione dei radionuclidi e i: antiagglomeranti
+
+| N. d’identificazione | Cate-goria | Gruppo funzionale | Additivo | Denominazione chimica, descrizione | Specie animale o categoria di animali | Tenore minimo | Tenore massimo | Altre disposizioni |
+|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  | mg/kg di alimento completo |  |  |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| 1i534 | 1 | i | Tartrati di sodio e ferro | Preparazione di prodotti di complessazione di tartrati di sodio con cloruro di ferro (III) in soluzione acquosa ≤ 35 % (in peso) *Caratterizzazione della sostanza attiva:* Prodotto di complessazione di ferro (III) con acido D(+)-, L(-)- e meso-2,3-diidrossibutandioico Rapporto: ferro e meso-tartrato 1:1 Rapporto: ferro e totale di isomeri di tartrato 1:1,5 N. CAS: 1280193-05-9 Fe(OH)<sub>2</sub>C<sub>4</sub>H<sub>4</sub>O<sub>6</sub>Na Cloruro: ≤ 25 % Ossalati: ≤ 1,5 % espressi in acido ossalico Ferro: ≥ 8 % ferro (III) | Tutte | – | – | L’additivo va utilizzato solo in NaCl (cloruro di sodio). Dose minima raccomandata: 26 mg di tartrati di sodio e ferro/kg di NaCl (equivalente a 3 mg di ferro/kg di NaCl). Dose massima raccomandata: 106 mg di tartrati di sodio e ferro/kg di NaCl. |
+| E 535 | 1 | g; i | Ferrocianuro di sodio | Na<sub>4</sub>[Fe(CN)<sub>6</sub>] ∙ 10H<sub>2</sub>O | Tutte |  |  | Tenore massimo: 80 mg/kg NaCl (calcolato come anione di ferrocianuro) |
+| E 536 | 1 | g; i | Ferrocianuro di potassio | K<sub>4</sub>[Fe(CN)<sub>6</sub>] ∙ 3H<sub>2</sub>O | Tutte |  |  | Tenore massimo: 80 mg/kg NaCl (calcolato come anione di ferrocianuro) |
+| E 551a | 1 | g; i | Acido silicico precipitato ed essiccato | –* | Tutte | – | – | Tutti gli alimenti |
+| E 551b | 1 | g; i | Silice colloidale | –* | Tutte | – | – | Tutti gli alimenti |
+| E 551c | 1 | g; i | Kieselguhr (terra di diatomee purificata) | –* | Tutte | – | – | Tutti gli alimenti |
+| E 552 | 1 | g; i | Silicato di calcio sintetico | –* | Tutte | – | – | Tutti gli alimenti |
+| E 554 | 1 | g; i | Silicato di sodio e allu-minio, sintetico | –* | Tutte | – | – | Tutti gli alimenti |
+| E 558 | 1 | g; i | Bentonite-montmorillonite | –* | Tutte |  | 20 000 | Tutti gli alimenti. La miscela con additivi del gruppo dei «coccidiostatici e istomonostatici» è vietata tranne per quanto riguarda i seguenti casi: monensin sodico, narasin, lasalocidsodio, salinomicina sodica e robenidina. Indicazione sull’etichetta del nome specifico dell’additivo. |
+| – | 1 | g; i | Olio di paraffina | Olio bianco medicamentoso | Tutte | – | 50 000 | Autorizzato solo nelle premiscele di additivi e negli alimenti minerali. Tenore massimo per le premiscele e gli alimenti minerali. Alimenti composti per animali: tenore massimo conformemente al tasso di premiscela. |
+| 1m558i | 1 | g,h,i | Bentonite | Bentonite: ≥ 50 % smectite | Tutte | – | 20 000 | Indicare nelle istruzioni per l’uso:– «Va evitata la somministrazione simultanea per via orale di macrolidi.»; per il pollame:– «Va evitata la somministrazione simultanea di robenidina.» La somministrazione simultanea di coccidiostatici diversi dalla robenidina è controindicata quando il livello della bentonite supera i 5000 mg per kg di alimento completo per animali con un tasso di umidità del 12 %. La quantità totale di bentonite non deve superare il livello massimo consentito nell’alimento completo per animali: 20 000 mg per kg di alimento completo per animali con un tasso di umidità del 12 %. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione. Impiego per il controllo della contaminazione dei radionuclidi: La miscela delle varie fonti di bentonite non deve superare il livello massimo consentito nell’alimento completo per animali: 20 000 mg per kg di alimento completo per animali con un tasso di umidità del 12 %. L’additivo può essere utilizzato quando gli alimenti per animali sono contaminati da cesio radioattivo per controllare tale contaminazione negli animali e nei prodotti di origine animale. |
+| E 559 | 1 | g; i | Argilla caolinitica, esente da amianto | Miscele naturali di minerali contenenti almeno il 65 % di silicati complessi di alluminio idratati con preponderante presenza di caolinite* | Tutte | – | – | Tutti gli alimenti |
+| E 560 | 1 | g; i | Miscela naturale di steatite e clorite | Miscele naturali di steatite e clorite esenti da amianto, con una purezza minima delle miscele dell’85 % | Tutte | – | – | Tutti gli alimenti |
+| E 561 | 1 | g; i | Vermiculite | Silicato naturale di magnesio, alluminio e ferro, espanso mediante riscaldamento, esente da amianto. Tenore massimo di fluoro: 0,3 %* | Tutte | – |  | Tutti gli alimenti |
+| E 562 | 1 | g; i | Sepiolite | Silicato di magnesio idratato di origine sedimentaria contenente almeno 60 % di sepiolite e al massimo 30 % di montmorillonite, esente da amianto | Tutte | – | 20 000 | Tutti gli alimenti |
+| E 563 | 1 | g; i | Argilla sepiolitica | Silicato di magnesio idratato di origine sedimentaria contenente almeno il 40 % di sepiolite e il 25 % di illite, esente da amianto. | Tutte | – | 20 000 | Tutti gli alimenti |
+| E 565 | 1 | g; i | Lignosolfati | –* | Tutte | – |  | Tutti gli alimenti |
+| E 566 | 1 | g; i | Natrolite-fonolite | Miscela naturale di silicati di alluminio (alcalini e alcalino-terrosi) e di idrosilicati di alluminio, natrolite (43–46,5 %) e feldspato* | Tutte | – | 25 000 | Tutti gli alimenti |
+| E 567 | 1 | g; i | Clinoptilolite di origine vulcanica | Alluminosilicato d’idrato di calcio di origine vulcanica contenente almeno 85 % di clinoptilolite e al massimo 15 % di feldspati, miche e argille esenti da fibre e da quarzo. Tenore massimo di piombo: 80 mg/kg. | Suini, pollame | – | 20 000 | Tutti gli alimenti |
+| 1g568 | 1 | g; i | Clinoptilolite di origine sedimentaria | Clinoptilolite (aluminosilicato idrato di calcio e sodio) di origine sedimentaria ≥ 80 % e minerali argillosi ≤ 20 % (esenti da fibre e quarzo). Numero CAS: 12173-10-3 | Tutte |  | 10 000 | Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione. La quantità totale di clinoptilolite di origine sedimentaria da tutte le fonti non deve superare il tenore massimo di 10 000 mg |
+| E 599 | 1 | g; i | Perlite | Silicato naturale di sodio e alluminio, espanso mediante riscaldamento, esente da amianto* | Tutte | – | – | Tutti gli alimenti |
+| * Tenore massimo di diossine: 500 pg WHO-PCDD/F-TEQ/kg. Il tenore di diossine equivale alla somma di policlorodibenzo-para-diossine (PCDD) e di policlorodibenzofurano (PCDF), espresso in equivalenti tossici dell’Organizzazione mondiale della sanità (OMS), applicando i TEF-OMS (fattori d’equivalenza tossica). Il tenore deve essere espresso come tenore massimo, ovvero i tenori sono calcolati supponendo che tutti i valori congeneri differenti sotto il limite di rilevazione siano uguali al limite di rilevazione. |  |  |  |  |  |  |  |  |
+
+### 1.5 Gruppo funzionale j: regolatori dell’acidità
+
+| N. d’identificazione | Categoria | Gruppo funzionale | Additivo | Denominazione chimica, descrizione | Specie animale o categoria di animali | Tenore minimo | Tenore massimo | Altre disposizioni |
+|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  | mg/kg di alimento completo |  |  |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| E 296 | 1 | j | Acido malico DL e L |  | Cani e gatti | – | – | – |
+| 1j524 | 1 | j | Idrossido di sodio |  | Cani, gatti, pesci ornamentali | – | – | – |
+| 1j514ii | 1 | j | Bisolfato di sodio | Bisolfato di sodio: ≥ 95,2 % N. CAS 7681‑38-1 NaHSO<sub>4</sub> Na 19,15 % SO<sub>4</sub> 80,01 % Prodotto mediante sintesi chimica | Tutte le specie animali diverse da gatti e visoni Gatti Visoni | – | 4 000<br><br><br><br> 20 000 10 000 | Nelle istruzioni per l’uso dell’additivo e della premiscela, indicare la temperatura di conservazione, il periodo di conservazione e la stabilità quando incorporati in pellet. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione. Il tenore totale di bisolfato di sodio non deve superare i livelli massimi consentiti negli alimenti completi stabiliti per ciascuna specie. |
+
+### 1.6 Gruppo funzionale k: additivi per l’insilamento
+
+| Codice | Cate-goria | Gruppo funzionale | Additivo | Sottogruppo | Uso | Altre disposizioni |
+|---|---|---|---|---|---|---|
+| 1k101 | 1 | k | Alfa-amilasi prodotta da *Bacillus amyloliquefaciens* DSM 9553, | Enzimi | Conservante per insilati | R UE 454/2019 |
+| 1k102 | 1 | k | Alfa-amilasi prodotta da *Bacillus amyloliquefaciens* NCIMB 30251 | Enzimi | Conservante per insilati | R UE 454/2019 |
+| 1k103 | 1 | k | Alfa-amilasi prodotta da Aspergillus oryzae ATCC SD- 5374 | Enzimi | Conservante per insilati | R UE 454/2019 |
+| 1k104 | 1 | k | Endo-1,4-beta-glucanasi prodotta da *Trichoderma reesei* ATCC PTA -10001 | Enzimi | Conservante per insilati | R UE 454/2019 |
+|  | 1 | k | Alfa-amilasi EC 3.2.1.1 a partire da *Aspergillus orizae* DS 114 o CBS 585.94 | Enzimi | Conservante per insilati |  |
+|  | 1 | k | Alfa-amilasi EC 3.2.1.1 a partire da *Bacillus subtilis*DS 098 | Enzimi | Conservante per insilati |  |
+|  | 1 | k | Beta-glucanasi EC 3.2.1.6 a partire da *Aspergillus niger* MUCL 39199 | Enzimi | Conservante per insilati |  |
+|  | 1 | k | Cellulase EC 3.2.1.4 a partire da *Aspergillus niger* CBS 120604 294 | Enzimi | Conservante per insilati |  |
+| 1k2103 | 1 | k | *Pediococcus pentosaceus* DSM 12834 | Microrganismi | Conservante per insilati | R UE 1263/2011 |
+| 1k2101 | 1 | k | *Pediococcus pentosaceus* DSM 16244 | Microrganismi | Conservante per insilati | R UE 514/2010 |
+|  | 1 | k | Cellulasi EC 3.2.1.4 a partire da *Trichoderma longibrachiatum* ATCC PTA-10001, ATCC 74252, CBS 120604 294 | Enzimi | Conservante per insilati |  |
+|  | 1 | k | Xilanasi EC 3.2.1.8 a partire da *Trichoderma longibrachiatum*MUCL 39203, CBS 614.94 | Enzimi | Conservante per insilati |  |
+|  | 1 | k | *Enterococcus faecium* CCM 6226 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Enterococcus faecium* CNCM I-3236 / ATCC 19434 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Enterococcus faecium* NCIMB 30122 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Enterococcus faecium* SF202 DSM 4788 ATCC 53519 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Enterococcus faecium* SF301 DSM 4789 ATCC 55593 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Lactobacillus buchneri*CCM 1819 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Lactobacillus buchneri* KKP. 907 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Lactobacillus casei* ATCC 7469 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Lactobacillus plantarum* DSM 12836 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Lactobacillus plantarum* DSM 12837 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Lactobacillus plantarum* K KKP/593/p | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Lactobacillus plantarum* LP287 DSM 5257 ATCC 55058 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Lactobacillus plantarum* LP329 DSM 5258 ATCC 55942 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Lactobacillus plantarum*NCIMB 30094 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Lactococcus lactis* SR 3.54 NCIMB 30117 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Pediococcus acidilactici* DSM 16243 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Pediococcus pentosaceus* DSM 12834 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Pediococcus pentosaceus* DSM 16244 | Microrganismi | Conservante per insilati |  |
+|  | 1 | k | *Saccharomyces cerevisiae* IFO 0203 | Microrganismi | Conservante per insilati |  |
+| 1k1009 | 1 | k | *Pediococcus pentosaceus* DSM 14021 | Microrganismi | Conservante per insilati | R UE 84/2014 |
+| 1k1010 | 1 | k | *Pediococcus acidilactici* DSM 23688 (33-11 NCIMB 30085) | Microrganismi | Conservante per insilati | R UE 84/2014 |
+| 1k1011 | 1 | k | *Pediococcus acidilactici* DSM 23689 (33-06 NCIMB 30086) | Microrganismi | Conservante per insilati | R UE 84/2014 |
+| 1k20601 | 1 | k | *Enterococcus faecium* NCIMB 10415 | Microrganismi | Conservante per insilati | R UE 304/214 |
+| 1k20602 | 1 | k | *Enterococcus faecium*DSM 22502 ,NCIMB 11181, CCM 6226 | Microrganismi | Conservante per insilati | R UE 304/2014 |
+| 1k20710 | 1 | k | *Lactobacillus brevis*DSM 12835 | Microrganismi | Conservante per insilati | R UE 863/2011 |
+| 1k20711 | 1 | k | *Lactobacillus rhamnosus* NCIMB 30121 | Microrganismi | Conservante per insilati | R UE 1263/2011 |
+| 1k20713 | 1 | k | *Lactobacillus plantarum* NCIMB 41028 | Microrganismi | Conservante per insilati | R UE 841/2012 |
+| 1k20714 | 1 | k | *Lactobacillus plantarum* L54 NCIMB 30148 | Microrganismi | Conservante per insilati | R UE 841/2012 |
+| 1k20715 | 1 | k | *Lactobacillus brevis* DSM 21982 | Microrganismi | Conservante per insilati | R UE 838/2012 |
+| 1k20716 | 1 | k | *Lactobacillus plantarum*DSM 23377 (AK 5106 DSM 20174) | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20717 | 1 | k | *Lactobacillus plantarum*CNCM I-3235 / ATCC 8014 | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20718 | 1 | k | *Lactobacillus plantarum* IFA 96 (DSM 19457) | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20719 | 1 | k | *Lactobacillus plantarum* DSM 16565 | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20720 | 1 | k | *Lactobacillus plantarum* DSM 16568 | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20721 | 1 | k | *Lactobacillus plantarum* LMG-21295 (MiLAB 393) | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20722 | 1 | k | *Lactobacillus plantarum*DSM 11672 = *Lactobacillus* *plantarum* CNCM MA 18/5U | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20724 | 1 | k | *Lactobacillus plantarum* VTT E-78076 | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20725 | 1 | k | *Lactobacillus plantarum*ATCC PTSA-6139 (24011) | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20726 | 1 | k | *Lactobacillus plantarum* LP286 DSM 4784 ATCC 53187 | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20727 | 1 | k | *Lactobacillus plantarum* LP318 DSM 4785 (DSM 18113) | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20728 | 1 | k | *Lactobacillus plantarum* LP319 DSM 4786 (DSM 18114) | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20729 | 1 | k | *Lactobacillus plantarum* LP346 DSM 4787 ATCC 55943 | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20730 | 1 | k | *Lactobacillus plantarum* LP347 DSM 5284 ATCC 55944 | Microrganismi | Conservante per insilati | R UE 1065/2012 |
+| 1k20731 | 1 | k | *Lactobacillus plantarum* DSM 3676 | Microrganismi | Conservante per insilati | R UE 1119/2012 |
+| 1k20732 | 1 | k | *Lactobacillus plantarum* DSM 3677 | Microrganismi | Conservante per insilati | R UE 1119/2012 |
+| 1k20733 | 1 | k | *Lactobacillus buchneri* DSM 13573 | Microrganismi | Conservante per insilati | R UE 1119/2012 |
+| 1k20734 | 1 | k | *Lactobacillus buchneri* NCIMB 30139 | Microrganismi | Conservante per insilati | R UE 96/2013 |
+| 1k20735 | 1 | k | *Lactobacillus casei*ATCC PTA 6135 (LC 32909) | Microrganismi | Conservante per insilati | R UE 96/2013 |
+| 1k20736 | 1 | k | *Lactobacillus plantarum* NCIMB 30083 (LSI) | Microrganismi | Conservante per insilati | R UE 308/2013 |
+| 1k20737 | 1 | k | *Lactobacillus plantarum* NCIMB 30084 (L-256) | Microrganismi | Conservante per insilati | R UE 308/2013 |
+| 1k20738 | 1 | k | *Lactobacillus buchneri*DSM 22501 | Microrganismi | Conservante per insilati | R UE 1113/2013 |
+| 1k20739 | 1 | k | *Lactobacillus buchneri* NCIMB 40788/CNCM I-4323 | Microrganismi | Conservante per insilati | R UE 1113/2013 |
+| 1k2074 | 1 | k | *Lactobacillus buchneri* DSM 16774 | Microrganismi | Conservante per insilati | R UE 1263/2011 |
+| 1k20740 | 1 | k | *Lactobacillus buchneri* 40177/ATCC PTA-6138 | Microrganismi | Conservante per insilati | R UE 1113/2013 |
+| 1k20741 | 1 | k | *Lactobacillus buchneri* LN4637 ATCC PTA-2494 | Microrganismi | Conservante per insilati | R UE 1113/2013 |
+| 1k20742 | 1 | k | *Lactobacillus kefiri*DSM 19455 | Microrganismi | Conservante per insilati | R UE 774/2013 |
+| 1k20743 | 1 | k | *Lactobacillus plantarum* NCIMB 40027 | Microrganismi | Conservante per insilati | R UE 1113/2013 |
+| 1k20744 | 1 | k | *Lactobacillus brevis* IFA 92 DSM 23231 | Microrganismi | Conservante per insilati | R UE 399/2014 |
+| 1k20745 | 1 | k | *Lactobacillus collinoides* DSMZ 16680 | Microrganismi | Conservante per insilati | R UE 399/2014 |
+| 1k20746 | 1 | k | *Lactobacillus plantarum* PL14D/CSL CECT 4528 | Microrganismi | Conservante per insilati | R UE 399/2014 |
+| 1k20747 | 1 | k | *Lactobacillus cellobiosus* Q1 NCIMB 30169 | Microrganismi | Conservante per insilati | R UE 399/2014 |
+| 1k20748 | 1 | k | *Lactobacillus paracasei*NCIMB 30151 | Microrganismi | Conservante per insilati | R UE 849/2014 |
+| 1k20749 | 1 | k | *Lactobacillus plantarum*16627 | Microrganismi | Conservante per insilati | R UE 849/2014 |
+| 1k2075 | 1 | k | *Lactobacillus buchneri* DSM 12856 | Microrganismi | Conservante per insilati | R UE 1263/2011 |
+| 1k20752 | 1 | k | *Lactobacillus diolivorans DSM 32074* | Microrganismi | Conservante per insilati | R UE 2017/194 |
+| 1k20753 | 1 | k | *Lactobacillus plantarum DSM 29024* | Microrganismi | Conservante per insilati | R UE 2017/912 |
+| 1k20754 | 1 | k | *Lactobacillus plantarum*C KKP/788/p | Microrganismi | Conservante per insilati | R UE 2017/1907 |
+| 1k20755 | 1 | k | *Lactobacillus casei DSM 28872* | Microrganismi | Conservante per insilati | R UE 2017/1903 |
+| 1k20756 | 1 | k | *Lactobacillus rhamnosus*DSM 29226 | Microrganismi | Conservante per insilati | R UE 2017/1903 |
+| 1k2077 | 1 | k | *Lactobacillus paracasei* DSM 16773 | Microrganismi | Conservante per insilati | R UE 1263/2011 |
+| 1k2081 | 1 | k | *Lactococcus lactis* DSM 11037 | Microrganismi | Conservante per insilati | R UE 1263/2011 |
+| 1k2082 | 1 | k | *Lactococcus lactis* NCIMB 30160 | Microrganismi | Conservante per insilati | R UE 1263/2011 |
+| 1k2083 | 1 | k | *Lactococcus lactis* NCIMB 30117 (CCM 4754) | Microrganismi | Conservante per insilati | R UE 227/2012 |
+| 1k21008 | 1 | k | *Lactobacillus plantarum NCIMB 30238*e*Pediococcus pentosaceus NCIMB 30237* | Microrganismi | Conservante per insilati | R UE 1489/2015 |
+| 1k21009 | 1 | k | *Pediococcus acidilactici* CNCM I-3237/ATCC 8042 | Microrganismi | Conservante per insilati | R UE 304/2014 |
+| 1k21013 | 1 | k | *Pediococcus acidilactici* 30005 | Microrganismi | Conservante per insilati | R UE 849/2014 |
+| 1k21014 | 1 | k | *Pediococcus parvulus*DSM 28875 | Microrganismi | Conservante per insilati | R UE 2017/1903 |
+| 1k2104 | 1 | k | *Pediococcus acidilactici* CNCM MA 18/5M (DSM 11673) | Microrganismi | Conservante per insilati | R UE 1119/2012 |
+| 1k2105 | 1 | k | *Pediococcus pentosaceus* NCIMB 30171 | Microrganismi | Conservante per insilati | R UE 1119/2012 |
+| 1k2106 | 1 | k | *Pediococcus pentosaceus* NCIMB 12455 | Microrganismi | Conservante per insilati | R UE 1119/2012 |
+| 1k2107 | 1 | k | *Pediococcus pentosaceus* NCIMB 30168 | Microrganismi | Conservante per insilati | R UE 1119/2012 |
+| 1k2111 | 1 | k | *Propionibacterium acidipropionici* CNCM MA 26/4U | Microrganismi | Conservante per insilati | R UE 990/2012 |
+| 1k2706 | 1 | k | *Lactobacillus paracasei* DSM 16245 | Microrganismi | Conservante per insilati | R UE 1263/2011 |
+| E 250 | 1 | k | Nitrito di sodio | Sostanze chimiche | Conservante per insilati |  |
+
+| N. d’iden-tificazione | Cate-goria | Gruppo funzionale | Additivo | Denominazione chimica, descrizione | Specie animale o categoria di animali | Tenore minimo | Tenore massimo | Altre disposizioni |
+|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  | mg/kg di alimento completo |  |  |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| 1k202 | 1 | k | Sorbato di potassio | C<sub>6</sub>H<sub>7</sub>KO<sub>2</sub> ≥ 99 % Numero CAS: 24634-61-5 | Tutte | – | 300 | Al fine di evitare i potenziali rischi per gli utilizzatori derivanti dall’uso dell’additivo e delle premiscele, gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative. Se tali rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele sono utilizzati con dispositivi di protezione individuale, tra cui dispositivi di protezione dell’apparato respiratorio, occhiali e guanti. L’additivo deve essere utilizzato in foraggi facili e moderatamente difficili da insilare. |
+| 1k236 | 1 | k | Acido formico | CH<sub>2</sub>O<sub>2</sub> ≥ 84,5 % In forma liquida Numero CAS: 64-18-6 | Tutte |  | 10 000 | Al fine di evitare i potenziali rischi per gli utilizzatori derivanti dall’uso dell’additivo e delle premiscele, gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative. Se tali rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele sono utilizzati con dispositivi di protezione individuale, tra cui dispositivi di protezione dell’apparato respiratorio, occhiali e guanti. La miscela di varie fonti di acido formico non deve superare i tenori massimi consentiti negli alimenti per animali completi. |
+| 1k237 | 1 | k | Formiato di sodio | In forma solida: Formiato di sodio ≥ 98 % In forma liquida: Formiato di sodio ≥ 15 % Acido formico (≤ 75 %) Acqua ≤ 25 % Caratterizzazione della sostanza attiva: In forma solida: Formiato di sodio ≥ 98 % Formula chimica: NaHCO<sub>2</sub> Numero CAS: 141-53-7 In forma liquida: Formaldeide ≤ 6,2 mg/kg Acetaldeide ≤ 5 mg/kg Butilaldeide ≤ 25 mg/kg Formiato di sodio ≥ 15 % Acido formico (≤ 75 %) Prodotto mediante sintesi chimica | Tutte | – | 10 000 (equivalente acido formico) | Al fine di evitare i potenziali rischi per gli utilizzatori derivanti dall’uso dell’additivo e delle premiscele, gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative. Se tali rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele sono utilizzati con dispositivi di protezione individuale, tra cui dispositivi di protezione dell’apparato respiratorio, occhiali e guanti. La miscela di varie fonti di acido formico non deve superare i tenori massimi consentiti negli alimenti per animali completi. |
+| 1k280 | 1 | k | Acido propionico | Acido propionico ≥ 99,5 % C<sub>3</sub>H<sub>6</sub>O<sub>2</sub> N. CAS: 79-09-4 Residuo non volatile ≤ 0,01 % dopo essiccazione a 140 °C fino a peso costante Aldeidi ≤ 0,1 % espresse come formaldeide Prodotto mediante sintesi chimica | Ruminanti Suini Pollame | – – – | – 30 000 10 000 | L’impiego simultaneo di altri acidi organici alle dosi massime consentite è controindicato. L’additivo deve essere utilizzato in foraggi facili da insilare[^26]. L’impiego simultaneo di altre fonti della sostanza attiva non deve causare un superamento del tenore massimo consentito. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali, guanti e indumenti di protezione durante la manipolazione. |
+|  |  |  |  |  | Tutte le specie animali diverse da ruminanti, suini e pollame | – | – |  |
+| 1k281 | 1 | k | Propionato di sodio | Propionato di sodio ≥ 98,5 % C<sub>3</sub>H<sub>5</sub>O<sub>2</sub>Na N. CAS: 137-40-6 Perdita all’essiccazione ≤ 4 % determinata dall’essiccazione per 2 ore a 105 °C Sostanze insolubili in acqua ≤ 0,1 % | Ruminanti Suini Pollame | – – – | – 30 000 10 000 | L’impiego simultaneo di altri acidi organici alle dosi massime consentite è controindicato. L’additivo deve essere utilizzanto in foraggi facili da insilare[^27]. L’impiego simultaneo di altre fonti della sostanza attiva non deve causare un superamento del tenore massimo consentito. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali, guanti e indumenti di protezione durante la manipolazione. |
+|  |  |  |  |  | Tutte le specie animali diverse da ruminanti, suini e pollame |  |  |  |
+| 1k284 | 1 | k | Propionato di ammonio | Preparazione di propionato di ammonio ≥ 19,0 %, acido propionico ≤ 80 % e acqua ≤ 30 % Propionato di ammonio: C<sub>3</sub>H<sub>9</sub>O<sub>2</sub>N N. CAS: 17496-08-1 Prodotto mediante sintesi chimica | Ruminanti Suini Pollame | – – – | – 30 000 10 000 | L’impiego simultaneo di altri acidi organici alle dosi massime consentite è controindicato. L’additivo deve essere utilizzato in foraggi facili da insilare[^28]. L’impiego simultaneo di altre fonti della sostanza attiva non deve causare un superamento del tenore massimo consentito. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali, guanti e indumenti di protezione durante la manipolazione. |
+|  |  |  |  |  | Tutte le specie animali diverse da ruminanti, suini e pollame | – | – |  |
+| 1k20757 | 1 | k | *Lactobacillus hilgardii* CNCM I-4785 e *Lactobacillus buchneri* CNCM I-4323/NCIMB 40788 | Preparato di *Lactobacillus hilgardii* CNCM I-4785 e *Lactobacillus buchneri* CNCM I-4323/NCIMB 40788 con un tenore minimo di <br>1,5 × 10<sup>11</sup> UFC/g di additivo (rapporto di 1:1). *Caratterizzazione della sostanza attiva:* Cellule vitali di *Lactobacillus hilgardii* CNCM I-4785 e *Lactobacillus buchneri* CNCM I-4323/NCIMB 40788 | Tutte | – | – | Nelle istruzioni per l’uso dell’additivo e delle premiscele indicare le condizioni di conservazione. Tenore minimo dell’additivo in caso d’impiego non combinato con altri microrganismi usati come additivi per l’insilamento: 3 × 10<sup>8</sup> UFC/kg (*L. hilgardii* CNCM <br>I-4785 e *L. buchneri* CNCM <br>I-4323/NCIMB 40788 in un rapporto di 1:1) di foraggi freschi facili e moderatamente difficili da insilare[^29]. Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative al fine di evitare i rischi cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Laddove i rischi non possano essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione dell’apparato respiratorio. |
+| 1k301 | 1 | k | *Benzoato di sodio* | Benzoato di sodio: ≥ 99,5 % C7H5NaO2 Numero CAS: 532-32-1 Prodotto mediante sintesi chimica | Tutte |  | 2 400 | Al fine di evitare i potenziali rischi per gli utilizzatori derivanti dall’uso dell’additivo e delle premiscele, gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative. Se tali rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele sono utilizzati con dispositivi di protezione individuale, tra cui dispositivi di protezione dell’apparato respiratorio, occhiali e guanti. La miscela di varie fonti di benzoato di sodio non deve superare i tenori massimi consentiti. |
+
+### 1.7 Gruppi funzionali m: sostanze per la riduzione della contaminazione degli alimenti per animali dalle micotossine e n: potenziatori delle condizioni d’igiene
+
+| N. d’identificazione | Cate-goria | Gruppo funzio-nale | Additivo | Denominazione chimica, descrizione | Specie animale o categoria di animali | Tenore minimo | Tenore massimo | Altre disposizioni |
+|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  | mg/kg di alimento completo |  |  |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| 1m01 | 1 | m | Ceppo di microrganismi DSM 11798 della famiglia delle *Coriobacteriaceae* BBSH 797 | Preparato di cellule vitali del ceppo di microrganismi DSM 11798 della famiglia delle *Coriobacteriaceae*, contenente almeno 5 × 10<sup>9</sup> UFC/g di additivo. Forma solida | Suini Tutte le specie avicole | 1,7×10<sup>8</sup>UFC |  | Sostanze che riducono la contaminazione da micotossine degli alimenti per animali: tricoteceni. Nelle istruzioni per l’uso dell’additivo e delle premiscele indicare la temperatura di conservazione, il periodo di conservazione e la stabilità quando incorporato in pellet. L’impiego dell’additivo è consentito negli alimenti per animali conformi alla normativa dell’UE relativa alle sostanze indesiderabili negli alimenti per animali. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio e guanti durante la manipolazione. Per le specie avicole:<br>L’impiego è consentito negli alimenti per animali contenenti i seguenti coccidiostatici autorizzati: narasina/nicarbazina, salinomicina sodica, monensin sodico, cloridrato di robenidina, diclazuril, narasina o nicarbazina. |
+| 1m03 | 1 | m | Fumonisina esterasi EC 3.1.1.87 Fumzyme | Preparato di fumonisina esterasi prodotta da *Komagataella pastoris*DSM 26643 contenente un minimo di 3000 U/g[^30] | Suini Tutte le specie avicole | 15 U 15 U | – | L’enzima fumonisina esterasi riduce la contaminazione degli alimenti per animali dalle fumonisine. Nelle istruzioni per l’uso dell’additivo e delle premiscele indicare le condizioni di conservazione e la stabilità quando incorporato in pellet. Dose massima raccomandata: 300 U/kg di alimento completo per animali. L’impiego dell’additivo è consentito negli alimenti per animali conformi alla normativa dell’UE relativa alle sostanze indesiderabili negli alimenti per animali. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione. |
+| 1m03i | 1 | m | Fumonisina esterasi CE 3.1.1.87 | Preparato di fumonisina esterasi prodotto da *Komagataella phaffii* (DSM 32159) contenente un minimo di 3000 U/g[^31] *Caratterizzazione della sostanza attiva:* Preparato di fumonisina esterasi prodotto da *Komagataella phaffii* (DSM 32159) | Suini Tutte le specie avicole | 10 U | – | L’enzima fumonisina esterasi riduce la contaminazione degli alimenti per animali dalle fumonisine. Nelle istruzioni per l’uso dell’additivo e delle premiscele indicare le condizioni di conservazione e la stabilità quando incorporato in pellet. Dose massima raccomandata: 300 U/kg di alimento completo per animali. L’impiego dell’additivo è consentito negli alimenti per animali conformi alla normativa dell’UE relativa alle sostanze indesiderabili negli alimenti per animali. Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative al fine di evitare i rischi cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Laddove i rischi non possano essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e la premiscela devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione dell’apparato respiratorio. |
+| 1m558 | 1 | m | Bentonite | Bentonite: ≥ 70 % smectite < 10 % opale e feldspato < 4 % quarzo e calcite Capacità legante dell’AfB 1 (BC AfB1) superiore al 90 % | Ruminanti Pollame Suini |  | 20 000 | Sostanze per la riduzione della contaminazione degli alimenti per animali dalla micotossina: aflatossina B<sub>1</sub> Indicare nelle istruzioni per l’uso: – «Va evitata la somministrazione simultanea per via orale di macrolidi.»;– per il pollame: «Va evitata la somministrazione simultanea di robenidina.» La somministrazione simultanea di coccidiostatici diversi dalla robenidina è controindicata quando il livello della bentonite supera i 5000 mg per kg di alimento completo per animali con un tasso di umidità del 12 %. La quantità totale di bentonite non deve superare il livello massimo consentito nell’alimento completo per animali: 20 000 mg per kg di alimento completo per animali con un tasso di umidità del 12 %. L’impiego dell’additivo è consentito negli alimenti per animali conformi alla normativa dell’UE relativa alle sostanze indesiderabili negli alimenti per animali. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione. |
+| 1k236 | 1 | k | Acido formico | CH<sub>2</sub>O<sub>2</sub> ≥ 84,5 % In forma liquida Numero CAS: 64-18-6 | Tutte |  | 10 000 | Nelle istruzioni per l’uso dell’additivo e della premiscela indicare le condizioni di conservazione Al fine di evitare i potenziali rischi per gli utilizzatori derivanti dall’uso dell’additivo e delle premiscele, gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative. Se tali rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele sono utilizzati con dispositivi di protezione individuale, tra cui dispositivi di protezione dell’apparato respiratorio, occhiali e guanti. La miscela di varie fonti di acido formico non deve superare i tenori massimi consentiti negli alimenti per animali completi. |
+| 1k237 | 1 | n | Formiato di sodio | Composizione dell’additivo: Forma liquida ≥ 15 % formiato di sodio ≤ 75 %<br>acido formico ≤ 25 % acqua Caratterizzazione della sostanza attiva: Formiato di sodio ≥ 15 % (forma liquida) Acido formico ≤ 75 % <br>Prodotto mediante sintesi chimica | Tutte le specie animali eccetto i suini |  | 10 000 (equivalente acido formico) | Nelle istruzioni per l’uso dell’additivo e delle premiscele sono indicate le condizioni di conservazione. La miscela di diverse fonti di acido formico non deve superare il tenore massimo consentito negli alimenti per animali completi. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione dell’apparato respiratorio, guanti e occhiali di sicurezza. |
+|  |  |  |  |  | Suini |  | 12 000 (equivalente acido formico) |  |
+
+### 1.8 Gruppo funzionale o: altri additivi tecnologici
+
+| N. d’identifica-zione | Cate-goria | Gruppo funzionale | Additivo | Composizione, formula chimica, descrizione | Specie animale o categoria di animali | Tenore minimo | Tenore massimo | Altre disposizioni |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| 1o01 | 1 | o[^32] | *Bacillus subtilis* KCCM 10673P *Aspergillus oryzae* KCTC 10258BP | *Composizione dell’additivo:*<br>Preparato di *Bacillus subtilis* KCCM 10673P e *Aspergillus oryzae* KCTC 10258BP con un tenore minimo rispettivamente pari a 1,2 × 10<sup>8</sup> CFU/g di additivo e 2,0 × 10<sup>8</sup> CFU/g di additivo. *Caratterizzazione della sostanza attiva: <br>*Cellule vitali di *Bacillus subtilis* KCCM 10673P e *Aspergillus oryzae* KCTC 10258BP. | Tutte le specie animali | *Bacillus subtilis* 1,2 × 10<sup>6</sup> CFU/kg di soia *Aspergillus oryzae* 2,0 × 10<sup>6</sup> CFU/kg di soia |  | Nelle istruzioni per l’uso dell’additivo e della premiscela sono indicate le condizioni di conservazione. L’additivo deve essere utilizzato soltanto nella soia. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative appropriate al fine di evitare i rischi cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione della pelle, degli occhi e dell’apparato respiratorio. |
+
+## 2 Categoria 2: additivi organolettici
+
+### 2.1 Gruppo funzionale a: coloranti
+
+| N. d’identificazione | Cate-goria | Gruppo funzionale | Additivo | Denominazione chimica, descrizione | Specie animale o categoria di animali | Tenore minimo | Tenore massimo | Altre disposizioni |
+|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  | mg/kg di alimento completo |  |  |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| 2a102 | 2 | a (i)[^33] | Tartrazina | La tartrazina è descritta come sale sodico (componente principale). Forma solida. La tartrazina è composta essenzialmente da trisodio 5-idrossi-1-(4- solfonatofenil)-4-(4-solfonatofenilazo)-H-pirazol-3-carbossilato e da sostanze coloranti accessorie associate a cloruro di sodio e/o solfato di sodio quali principali componenti non colorati. Sono ammessi anche i sali di calcio e di potassio. <br>Formula chimica: C<sub>16</sub>H<sub>9</sub>N<sub>4</sub>Na<sub>3</sub>O<sub>9</sub>S<sub>2</sub> <br>Forma solida prodotta mediante sintesi chimica <br>Numero CAS: 1934-21-0<br> | Gatti | – | 433 | Nelle istruzioni per l’uso dell’additivo e delle premiscele sono indicate le condizioni di conservazione e la stabilità al trattamento termico. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione degli occhi, della cute e dell’apparato respiratorio. |
+|  |  |  |  |  | Cani | – | 250 |  |
+|  |  |  |  |  | Piccoli roditori | – | 2000 |  |
+|  |  |  |  |  | Uccelli ornamentali granivori | – | 63 |  |
+| 2a102 | 2 | a (iii) | Tartrazina |  | Pesci ornamentali | – | 1924 |  |
+| E 110 | 2 | a (iii) | Giallo arancio S (Sunset Yellow FCF) | C<sub>16</sub>H<sub>10</sub>N<sub>2</sub>O<sub>7</sub>S<sub>2</sub>Na<sub>2</sub> | Pesci ornamentali | – | – | – |
+|  |  |  |  |  | Uccelli granivori ornamentali | – | 150 | – |
+|  |  |  |  |  | Piccoli roditori | – | 150 | – |
+| 2a124 | 2 | a (i) | Ponceau 4R | Ponceau 4R descritto come sale di sodio quale componente principale. Forma solida (polvere o granuli). Il ponceau 4R è costituito essenzialmente da trisodio 2-idrossi-1-(4-solfonato-1-naftilazo) naftalen-6,8- disolfonato e da sostanze coloranti accessorie, accompagnati da cloruro di sodio e/o da solfato di sodio quali principali componenti incolori. Sono ammessi anche i sali di calcio e di potassio. <br>Formula chimica: C<sub>20</sub>H<sub>11</sub>N<sub>2</sub>O<sub>10</sub>S<sub>3</sub>Na<sub>3</sub>. <br>Forma solida (polvere o granuli) prodotta mediante sintesi chimica. <br>N. CAS: 2611-82-7. | Gatti | – | 31 | Nelle istruzioni per l’uso dell’additivo e delle premiscele sono indicate le condizioni di conservazione e di stabilità al trattamento termico. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione degli occhi, della cute, della bocca e dell’apparato respiratorio. |
+|  |  |  |  |  | Cani | – | 37 |  |
+| 2a124 | 2 | a (iii) | Ponceau 4R |  | Pesci ornamentali | – | 137 |  |
+| E 127 | 2 | a (iii) | Eritrosina | C<sub>20</sub>H<sub>6</sub>I<sub>4</sub>O<sub>5</sub>Na<sub>2</sub>H<sub>2</sub>O | Pesci ornamentali, rettili | – | – | – |
+| 2a127 | 2 | a (i) | Eritrosina | Eritrosina descritta come sale sodico quale componente principale. Forma solida L’eritrosina è costituita essenzialmente da disodio 2-(2,4,5,7-tetraiodo-3-ossido-6-ossoxanten-9-il) benzoato monoidrato e da coloranti accessori accompagnati da acqua, cloruro sodico e/o solfato sodico quali principali componenti incolori. Sono ammessi anche i sali di calcio e di potassio. <br>Formula chimica: C<sub>20</sub>H<sub>6</sub>I<sub>4</sub>Na<sub>2</sub>O<sub>5</sub>·H<sub>2</sub>O <br>Numero CAS: 16423-68-0 <br>Forma solida prodotta mediante sintesi chimica. | Cani Gatti | – – | 16 13 | Nelle istruzioni per l’uso dell’additivo e delle premiscele sono indicate le condizioni di conservazione e la stabilità al trattamento termico. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione dell’apparato respiratorio. |
+| 2a129 | 2 | a (i) | Rosso allura AC | Rosso allura AC descritto come sale sodico quale componente principale. Forma solida (polvere o granuli) *Caratterizzazione della sostanza attiva quale sale sodico:<br>*Il rosso allura AC è costituito essenzialmente da disodio 2- idrossi-1-(2-metossi-5-metil-4-solfonato-fenilazo) naftalen-6-solfonato e da coloranti accessori accompagnati da cloruro di sodio e/o da solfato di sodio quali principali componenti incolori. Sono ammessi anche i sali di calcio e di potassio. <br>Forma solida (polvere o granuli) prodotta mediante sintesi chimica Formula chimica: C<sub>18</sub>H<sub>14</sub>N<sub>2</sub>Na<sub>2</sub>O<sub>8</sub>S<sub>2</sub> <br>Numero CAS: 25956-17-6 | Gatti Cani | – – | 308 370 | Nelle istruzioni per l’uso dell’additivo e delle premiscele sono indicate le condizioni di conservazione e la stabilità al trattamento termico. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione dell’apparato respiratorio, guanti e occhiali di sicurezza. |
+| 2a131 | 2 | a (iii) | Blu patentato V | Sale interno del composto di calcio o di sodio del [4-(α-(4-dietilammi-nofenil)-5-idrossi-2,4- disolfofenil-metilidene) 2,5-cicloesadien-1-ilidene] dietil-ammonio idrossido e coloranti accessori accompagnati da cloruro sodico e/o da solfato sodico e/o da solfato di calcio come principali componenti incolori. <br> È ammesso anche il sale di potassio. Criteri di purezza: minimo 90 % del totale dei coloranti, calcolati come sali di potassio, sodio o calcio. Leucobase: non più dell’1,0 %. | Tutti gli animali non destinati alla produzione alimentare | – | 250 | Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione. |
+| E 132 | 2 | a (iii) | Indigotina | C<sub>16</sub>H<sub>8</sub>N<sub>2</sub>O<sub>8</sub>S<sub>2</sub>Na<sub>2</sub><sub>2</sub> | Pesci ornamentali | – | – | – |
+| 2a133 | 2 | a (i) | Blu brillante FCF | Blu brillante FCF descritto come sale sodico quale componente principale. Forma solida (polvere) *Caratterizzazione della sostanza attiva quale sale sodico:<br>*Disodio α-{[4-(N-etil-3-solfonatobenzilamino)fenil]-α- (4-N-etil-3-solfonatobenzilamino)cicloesa-2,5dieniliden} toluen-2- solfonato Sono ammessi anche i sali di calcio e di potassio. Formula chimica: C<sub>37</sub>H<sub>34</sub>N<sub>2</sub>Na<sub>2</sub>O<sub>9</sub>S<sub>3</sub> <br>Forma solida (polvere) prodotta mediante sintesi chimica <br>Numero CAS: 3844-45-9 | Gatti Cani | – – | 278 334 | Nelle istruzioni per l’uso dell’additivo e delle premiscele sono indicate le condizioni di conservazione e la stabilità al trattamento termico. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione degli occhi, della cute e dell’apparato respiratorio. |
+| E 141 | 2 | a (iii) | Complesso rame-clorofilla | – | Pesci ornamentali | – | – | – |
+|  |  |  |  |  | Uccelli granivori ornamentali | – | 150 | – |
+|  |  |  |  |  | Piccoli roditori |  | 150 |  |
+| E 160b | 2 | a (iii) | Bixina | C<sub>25</sub>H<sub>30</sub>O<sub>4</sub> | Cani e gatti | – | – | – |
+| 2a160b | 2 | a (i) | Norbissina (annatto F) | Preparazione liquida di annatto F con un tenore di sale di potassio di norbissina del 2,3-2,7 % La norbissina alcalinizzata, ottenuta da precipitazione acida (annatto F) è descritta come sale di potassio di norbissina (dipotassio 6,6’-diapo-psi,psi-carotenedioato) È un derivato carotenoide preparato tramite la rimozione dell’involucro esterno dei semi di annatto (Bixa orellana L) e un ulteriore trattamento chimico. Forma solida <br>Formula chimica: C<sub>24</sub>H<sub>26</sub>K<sub>2</sub>O<sub>4</sub> <br>Numero CAS: 33261-80-2 | Gatti Cani | – – | 13 16 | Nelle istruzioni per l’uso dell’additivo e delle premiscele sono indicate le condizioni di conservazione e la stabilità al trattamento termico. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione degli occhi e della pelle. |
+| E 160c | 2 | a | Capsantina | C<sub>40</sub>H<sub>56</sub>O<sub>3</sub> | Pollame diverso da tacchini | – | 80[^34] | – |
+| E 160f | 2 | a | Estere etilico dell’acido beta-apo-8’-carotenoico | C<sub>32</sub>H<sub>44</sub>O<sub>2</sub> | Pollame | – | 80[^35] | – |
+| E 161b | 2 | a(iii) | Luteina | C<sub>40</sub>H<sub>56</sub>O<sub>2</sub> | Pollame | – | 80[^36] | – |
+| 2a161g | 2 | a | Cantaxantina | C<sub>40</sub>H<sub>52</sub>O<sub>2</sub> Ossido di trifenilfosfina (TPPO) ≤ 100 mg/kg Diclorometano ≤ 600 mg/kg Numero CAS: 514-78-3 Forma solida, prodotta mediante sintesi chimica. Purezza: tenore: min. 96 %. Carotenoidi diversi dalla cantaxantina: non più del 5 % del totale delle sostanze coloranti. | Polli da ingrasso e specie avicole minori da ingrasso | – | 25 | La cantaxantina può essere immessa sul mercato e utilizzata come additivo sotto forma di un preparato. La miscela di cantaxantina con altri carotenoidi e xantofille non deve superare gli 80 mg/kg di alimento per animali completo con un tasso di umidità del 12 %. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione.<br> |
+|  |  |  |  |  | Pollame da uova e pollame allevato per la produzione di uova | – | 8 |  |
+|  |  |  |  |  | Pesci ornamentali e uccelli ornamentali diversi da galline da riproduzione ornamentali | – | 100 | La cantaxantina può essere immessa sul mercato e utilizzata come additivo sotto forma di un preparato. La miscela di cantaxantina con altri carotenoidi e xantofille non deve superare i 100 mg/kg di alimento per animali completo con un tasso di umidità del 12 %. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione. |
+|  |  |  |  |  | Galline da riproduzione ornamentali | – | 8 |  |
+| E 161i | 2 | a | Citranaxantina | C<sub>33</sub>H<sub>44</sub>O | Galline ovaiole | – | 80[^37] | – |
+| 2a161j | 2 | a(ii)(iii) | Astaxantina | C<sub>40</sub>H<sub>52</sub>O<sub>4</sub> Ossido di trifenilfosfina (TPPO) ≤ 100 mg/kg Diclorometano ≤ 600 mg/kg Numero CAS: 7542-45-2 In forma solida prodotta mediante sintesi chimica. Criteri di purezza:– Tenore (espresso come astaxantina): min. 96 % delle sostanze coloranti totali. – Carotenoidi diversi dall’astaxantina: max. 5 % delle sostanze coloranti totali | Pesci Crostacei Pesci ornamentali | – | 100 100 100 | Pesci e crostacei: a(ii), pesci ornamentali: a (iii). L’astaxantina può essere immessa sul mercato e impiegata come additivo sotto forma di un preparato. Nelle istruzioni per l’uso dell’additivo e delle premiscele indicare le condizioni di stabilità e di conservazione. La miscela di astaxantina con altri carotenoidi e xantofille non deve superare 100 mg/kg di alimento completo per animali con un tasso di umidità del 12 %. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione. |
+| E 161h | 2 | a | Zeaxantina | C<sub>40</sub>H<sub>56</sub>O<sub>2</sub> | Pollame | – | 80[^38] | – |
+| E 161y | 2 | a | *Phaffia rhodozyma* ricca di astaxantina (ATCC SD-5340) | Biomassa concentrata del lievito *Phaffia rhodozyma* (ATCC SD-5340), ucciso, e contenente almeno 10,0 g di astaxantina per kg di additivo | Salmoni e trote | – | 100 | Il tenore massimo è espresso come astaxantina. Somministrazione autorizzata soltanto a partire dall’età di 6 mesi. La miscela dell’additivo con la cantaxantina è ammessa a condizione che la concentrazione totale di astaxantina e cantaxantina non superi i 100 mg/kg nell’alimento completo. |
+| 2a(ii)165 | 2 | a(ii) | Astaxantina dimetildisuccinato | Astaxantina dimetildisuccinato (C<sub>50</sub>H<sub>64</sub>O<sub>10</sub>, n. CAS:578006-46-9) Astaxantina dimetildisuccinato > 96% Altri carotenoidi < 4% *Composizione dell’additivo:* Formulato in una matrice organica Criteri di purezza: Ossido di trifenilfosfina (TPPO) ≤ 100mg/kg di additivo Diclorometano: ≤ 600mg/kg di additivo | Salmoni e trote |  | 138 | Somministrazione autorizzata soltanto a partire dall’età di 6 mesi o da un peso di 50 g. Per l’impiego negli alimenti per animali destinati all’alimentazione dei pesci, l’additivo deve essere una formulazione, adeguatamente stabilizzata con antiossidanti autorizzati. Se nella formulazione è stata utilizzata etossichina, il relativo tenore deve essere riportato sull’etichetta. Se l’astaxantina dimetildisuccinato è mescolata con cantaxantina e altre fonti di astaxantina, la concentrazione totale della miscela non deve superare 100 mg di equivalenti di astaxantina[^39]/kg nell’alimento completo per pesci. |
+| 2a(ii)167 | 2 | a(ii) | Panaferd *Paracoccus carotinifaciens* ricco di carotenoide rosso | *Sostanze attive*: astaxantina (C<sub>40</sub>H<sub>52</sub>O<sub>4</sub>, Numero CAS: 472-61-7) adonirubina (C<sub>40</sub>H<sub>52</sub>O<sub>3</sub>, 3‑idrossibeta-beta, beta-carotene-4,4’-dione, Numero CAS: 511-23801) cantaxantina (C<sub>40</sub>H<sub>52</sub>O<sub>2</sub>, Numero CAS: 514-78-3) *Composizione dell’additivo:* Preparato di cellule disidratate sterilizzate del batterio *Paracoccus carotinifaciens* (NITE SD 00017) contenente: 20–23 g/kg astaxantina, 7–15 g/kg adonirubina, 1–5 g/kg cantaxantina. *Metodo di analisi*: cromatografia liquida ad alta prestazione (HPLC) in fase normale associata a rivelazione dello spettro UV-visibile per la determinazione di astaxantina, adonirubina e cantaxantina negli alimenti per animali e nel tessuto dei pesci. | Salmoni e trote |  | 100 | Il tenore massimo è espresso come somma di astaxantina, adonirubina e cantaxantina Somministrazione autorizzata a partire dall’età di 6 mesi o da un peso di 50 g<br> La miscela dell’additivo con l’astaxantina o la cantaxantina è ammessa purché la concentrazione totale della somma di astaxantina, adonirubina e cantaxantina da altre fonti non superi i 100 mg per kg di alimento completo con un tasso di umidità del 12 %. |
+| E 172 | 2 | a (iii) | Ossido ferrico rosso | Fe<sub>2</sub>O<sub>3</sub> | Pesci ornamentali | – | – | – |
+|  |  |  |  |  | Cani e gatti | – | – | – |
+|  | *Tutte le sostanze coloranti autorizzate per colorare le derrate alimentari, diverse dal Blu patentato V e dal Verde acido brillante e Cantaxantina* |  | Cani e gatti | – | – | – |  |  |
+
+### 2.2 Gruppo funzionale b: aromatizzanti
+
+#### 2.2.1 Sostanze aromatizzanti autorizzate
+
+| N. d’identifica-zione | Categoria | Gruppo funzionale | Additivo | Denominazione chimica, descrizione | Specie animale o categoria di animali | Età massima | Tenore minimo | Tenore massimo | Autorizzazione disciplinata nei seguenti atti dell’ UE |
+|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  | mg/kg di alimento completo con un tasso d’umidità del 12 % |  |  |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| E 954 (iii) | 2 | b | Saccarinato di sodio | Saccarinato di sodio | Suinetti | 4 mesi | – | 150 | Direttiva della Commissione (UE) 70/524/CEE del 12 aprile 1991, versione della GU L 124 del 18.05.1991, pag. 1 |
+| 2b920 | 2 | b | L -cisteina cloridrato monoidrato | Cfr. regolamento UE nell’ultima colonna (10) | Cani e gatti | – | – | – | Regolamento di esecuzione (UE) 2015/2306 della Commissione, del 10 dicembre 2015, versione della GU L 326 del 11.12.2015, pag. 46 |
+| 2b959 | 2 | b | Neoesperidina diidrocalcone | Cfr. regolamento UE nell’ultima colonna (10) | Suinetti e suini da ingrasso | – | – | 35 | Regolamento di esecuzione (UE) 2015/264 della Commissione, del 18 febbraio 2015, del 10 dicembre 2015, versione della GU L 45 del 19.02.2015, pag. 10 |
+|  |  |  |  |  | Vitelli | – | – | 35 |  |
+|  |  |  |  |  | Ovini | – | – | 35 |  |
+|  |  |  |  |  | Pesci | – | – | 35 |  |
+|  |  |  |  |  | Cani | – | – | 35 |  |
+| 1j514ii | 2 | b | Bisolfato di sodio | Cfr. regolamento UE nell’ultima colonna (10) | Animali da compagnia e altri animali non destinati alla produzione di alimenti diversi da gatti e visoni | – | – | 4 000 | Regolamento di esecuzione (UE) 136/2012 della Commissione, del 16 febbraio 2012, allegato II, GU L 46 del 17.02.2012, pag. 33, modificato da ultimo dal regolamento di esecuzione (UE) 2015/414, GU L 220 del 21.08.2015, pag. 3 |
+|  |  |  |  |  | Gatti | – | – | 20 000 |  |
+|  |  |  |  |  | Visoni | – | – | 10 000 |  |
+| 1k280 | 2 | b | Acido propionico | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/53 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 1 |
+| 2b02004 | 2 | b | Butan-1-olo |  |  |  |  |  |  |
+| 2b02005 | 2 | b | Esan-1-olo |  |  |  |  |  |  |
+| 2b02006 | 2 | b | Ottan-1-olo |  |  |  |  |  |  |
+| 2b02007 | 2 | b | Nonan-1-olo |  |  |  |  |  |  |
+| 2b02008 | 2 | b | Dodecan-1- olo |  |  |  |  |  |  |
+| 2b02021 | 2 | b | Eptan-1-olo |  |  |  |  |  |  |
+| 2b02024 | 2 | b | Decan-1-olo |  |  |  |  |  |  |
+| 2b02040 | 2 | b | Pentan-1-olo |  |  |  |  |  |  |
+| 2b02078 | 2 | b | Etanolo |  |  |  |  |  |  |
+| 2b05001 | 2 | b | Acetaldeid |  |  |  |  |  |  |
+| 2b05002 | 2 | b | Propanale |  |  |  |  |  |  |
+| 2b05003 | 2 | b | Butanale |  |  |  |  |  |  |
+| 2b05005 | 2 | b | Pentanale |  |  |  |  |  |  |
+| 2b05008 | 2 | b | Esanale |  |  |  |  |  |  |
+| 2b05009 | 2 | b | Ottanale |  |  |  |  |  |  |
+| 2b05010 | 2 | b | Decanale |  |  |  |  |  |  |
+| 2b05011 | 2 | b | Dodecanale |  |  |  |  |  |  |
+| 2b05025 | 2 | b | Nonanale |  |  |  |  |  |  |
+| 2b05031 | 2 | b | Eptanale |  |  |  |  |  |  |
+| 2b05034 | 2 | b | Undecanale |  |  |  |  |  |  |
+| 2b06001 | 2 | b | 1,1-dietossietano |  |  |  |  |  |  |
+| 2b08001 | 2 | b | Acido formico |  |  |  |  |  |  |
+| 2b08002 | 2 | b | Acido acetico |  |  |  |  |  |  |
+| 2b08007 | 2 | b | Acido valerico |  |  |  |  |  |  |
+| 2b08009 | 2 | b | Acido esanoico |  |  |  |  |  |  |
+| 2b08010 | 2 | b | Acido ottanoico |  |  |  |  |  |  |
+| 2b08011 | 2 | b | Acido decanoico |  |  |  |  |  |  |
+| 2b08012 | 2 | b | Acido dodecanoico |  |  |  |  |  |  |
+| 2b08013 | 2 | b | Acido oleico |  |  |  |  |  |  |
+| 2b08014 | 2 | b | Acido esadecanoico |  |  |  |  |  |  |
+| 2b08016 | 2 | b | Acido tetradecanoico |  |  |  |  |  |  |
+| 2b08028 | 2 | b | Acido eptanoico |  |  |  |  |  |  |
+| 2b08029 | 2 | b | Acido nonanoico |  |  |  |  |  |  |
+| 2b09001 | 2 | b | Acetato di etile |  |  |  |  |  |  |
+| 2b09002 | 2 | b | Propilacetato |  |  |  |  |  |  |
+| 2b09004 | 2 | b | Acetato di butile |  |  |  |  |  |  |
+| 2b09006 | 2 | b | Acetato di esile |  |  |  |  |  |  |
+| 2b09007 | 2 | b | Acetato di ottile |  |  |  |  |  |  |
+| 2b09008 | 2 | b | Acetato di nonile |  |  |  |  |  |  |
+| 2b09009 | 2 | b | Acetato di decile |  |  |  |  |  |  |
+| 2b09010 | 2 | b | Acetato di dodecile |  |  |  |  |  |  |
+| 2b09022 | 2 | b | Acetato di eptile |  |  |  |  |  |  |
+| 2b09023 | 2 | b | Acetato di metile |  |  |  |  |  |  |
+| 2b09038 | 2 | b | Butirrato di metile |  |  |  |  |  |  |
+| 2b09042 | 2 | b | Butirrato di butile |  |  |  |  |  |  |
+| 2b09044 | 2 | b | Butirrato di pentile |  |  |  |  |  |  |
+| 2b09045 | 2 | b | Butirrato di esile |  |  |  |  |  |  |
+| 2b09046 | 2 | b | Butirrato di ottile |  |  |  |  |  |  |
+| 2b09059 | 2 | b | Decanoato di etile |  |  |  |  |  |  |
+| 2b09060 | 2 | b | Esanoato di etile |  |  |  |  |  |  |
+| 2b09061 | 2 | b | Esanoato di propile |  |  |  |  |  |  |
+| 2b09065 | 2 | b | Esanoato di pentile |  |  |  |  |  |  |
+| 2b09066 | 2 | b | Esanoato di esile |  |  |  |  |  |  |
+| 2b09069 | 2 | b | Esanoato di metile |  |  |  |  |  |  |
+| 2b09072 | 2 | b | Formiato di etile |  |  |  |  |  |  |
+| 2b09099 | 2 | b | Laurato di etile |  |  |  |  |  |  |
+| 2b09104 | 2 | b | Tetradecanoato di etile |  |  |  |  |  |  |
+| 2b09107 | 2 | b | Nonanoato di etile |  |  |  |  |  |  |
+| 2b09111 | 2 | b | Ottanoato di etile |  |  |  |  |  |  |
+| 2b09121 | 2 | b | Propionato di etile |  |  |  |  |  |  |
+| 2b09134 | 2 | b | Propionato di metile |  |  |  |  |  |  |
+| 2b09147 | 2 | b | Valerato di etile |  |  |  |  |  |  |
+| 2b09148 | 2 | b | Valerato di butile |  |  |  |  |  |  |
+| 2b09191 | 2 | b | Es-3-enoato di etile |  |  |  |  |  |  |
+| 2b09193 | 2 | b | Esadecanoato di etile |  |  |  |  |  |  |
+| 2b09248 | 2 | b | Trans-2-butenoato di etile |  |  |  |  |  |  |
+| 2b09274 | 2 | b | Undecanoato di etile |  |  |  |  |  |  |
+| 2b09449 | 2 | b | Isovalerato di butile |  |  |  |  |  |  |
+| 2b09478 | 2 | b | Isobutirrato di esile |  |  |  |  |  |  |
+| 2b09483 | 2 | b | 2-metilbutirrato di metile |  |  |  |  |  |  |
+| 2b09507 | 2 | b | 2-metilbutirrato di esile |  |  |  |  |  |  |
+| 2b09512 | 2 | b | Citrato di trietile |  |  |  |  |  |  |
+| 2b09529 | 2 | b | Isovalerato di esile |  |  |  |  |  |  |
+| 2b09549 | 2 | b | 2-metilvalerato di metile |  |  |  |  |  |  |
+| 2b02001 | 2 | b | 2-metilpropan-1-olo | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/54 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 80 |
+| 2b02003 | 2 | b | Isopentanolo |  |  |  |  |  |  |
+| 2b02026 | 2 | b | 3,7-dimetilottan-1-olo |  |  |  |  |  |  |
+| 2b02082 | 2 | b | 2-etilesan-1- olo |  |  |  |  |  |  |
+| 2b05004 | 2 | b | 2-metilpropanale |  |  |  |  |  |  |
+| 2b05006 | 2 | b | 3-metilbutanale |  |  |  |  |  |  |
+| 2b05049 | 2 | b | 2-metilbutirraldeide |  |  |  |  |  |  |
+| 2b08008 | 2 | b | Acido 3-metilbutirrico |  |  |  |  |  |  |
+| 2b08031 | 2 | b | Acido 2-metilvalerico |  |  |  |  |  |  |
+| 2b08045 | 2 | b | Acido 2-etilbutirrico |  |  |  |  |  |  |
+| 2b08046 | 2 | b | Acido 2-metilbutirrico |  |  |  |  |  |  |
+| 2b08047 | 2 | b | Acido 2-metileptanoico |  |  |  |  |  |  |
+| 2b08062 | 2 | b | Acido 4-metilnonanoico |  |  |  |  |  |  |
+| 2b08063 | 2 | b | Acido 4-metilottanoico |  |  |  |  |  |  |
+| 2b09005 | 2 | b | Acetato di isobutile |  |  |  |  |  |  |
+| 2b09043 | 2 | b | Butirrato di isobutile |  |  |  |  |  |  |
+| 2b09070 | 2 | b | Esanoato di 3-metilbutile |  |  |  |  |  |  |
+| 2b09103 | 2 | b | Dodecanoato di 3- metilbutile |  |  |  |  |  |  |
+| 2b09120 | 2 | b | Ottanoato di 3-metilbutile |  |  |  |  |  |  |
+| 2b09136 | 2 | b | Propionato di 3-metilbutile |  |  |  |  |  |  |
+| 2b09162 | 2 | b | Formiato di 3-metilbutile |  |  |  |  |  |  |
+| 2b09211 | 2 | b | Tributirrato di glicerile |  |  |  |  |  |  |
+| 2b09417 | 2 | b | Isobutirrato di isobutile |  |  |  |  |  |  |
+| 2b09419 | 2 | b | Isobutirrato di isopentile |  |  |  |  |  |  |
+| 2b09472 | 2 | b | Isovalerato di isobutile |  |  |  |  |  |  |
+| 2b09530 | 2 | b | 2-metilbutirrato di isopentile |  |  |  |  |  |  |
+| 2b09531 | 2 | b | Isovalerato di 2-metilbutile |  |  |  |  |  |  |
+| 2b09659 | 2 | b | Butirrato di 2-metilbutile |  |  |  |  |  |  |
+| 2b02022 | 2 | b | Ottan-2- olo | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/55 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 112 |
+| 2b02079 | 2 | b | Isopropanolo |  |  |  |  |  |  |
+| 2b02088 | 2 | b | Pentan-2- olo |  |  |  |  |  |  |
+| 2b02098 | 2 | b | Ottan-3- olo |  |  |  |  |  |  |
+| 2b07002 | 2 | b | Eptan-2- one |  |  |  |  |  |  |
+| 2b07054 | 2 | b | Pentan-2- one |  |  |  |  |  |  |
+| 2b07099 | 2 | b | 6-metil- epta-3,5- dien-2-one |  |  |  |  |  |  |
+| 2b07113 | 2 | b | Nonan- 3- one |  |  |  |  |  |  |
+| 2b07150 | 2 | b | Decan-2- one |  |  |  |  |  |  |
+| 2b09105 | 2 | b | Tetradecanoato di isopropile |  |  |  |  |  |  |
+| 2b08004 | 2 | b | Acido lattico | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/56 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 129 |
+| 2b08023 | 2 | b | Acido 4-ossovalerico |  |  |  |  |  |  |
+| 2b08024 | 2 | b | Acido succinico |  |  |  |  |  |  |
+| 2b08025 | 2 | b | Acido fumarico |  |  |  |  |  |  |
+| 2b09402 | 2 | b | Acetoacetato di etile |  |  |  |  |  |  |
+| 2b09433 | 2 | b | Lattato di etile |  |  |  |  |  |  |
+| 2b09434 | 2 | b | Lattato di butile |  |  |  |  |  |  |
+| 2b09435 | 2 | b | 4-Ossovalerato di etile |  |  |  |  |  |  |
+| 2b09444 | 2 | b | Succinato di dietile |  |  |  |  |  |  |
+| 2b09490 | 2 | b | Malonato di dieti |  |  |  |  |  |  |
+| 2b09491 | 2 | b | Butile-o-butirrillattato |  |  |  |  |  |  |
+| 2b09545 | 2 | b | Lattato di es-3-enile |  |  |  |  |  |  |
+| 2b09580 | 2 | b | Lattato di esile |  |  |  |  |  |  |
+| 2b10006 | 2 | b | Butirro-1,4- lattone |  |  |  |  |  |  |
+| 2b10007 | 2 | b | Decano-1,5- lattone |  |  |  |  |  |  |
+| 2b10011 | 2 | b | Undecano- 1,5-lattone |  |  |  |  |  |  |
+| 2b10013 | 2 | b | Pentano-1,4- lattone |  |  |  |  |  |  |
+| 2b10014 | 2 | b | Nonano-1,5- lattone |  |  |  |  |  |  |
+| 2b10015 | 2 | b | Ottano-1,5- lattone |  |  |  |  |  |  |
+| 2b10020 | 2 | b | Eptano-1,4- lattone |  |  |  |  |  |  |
+| 2b10021 | 2 | b | Esano-1,4- lattone |  |  |  |  |  |  |
+| 2b03001 | 2 | b | 1,8-cineolo | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/57 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 153 |
+| 2b13009 | 2 | b | 3,4-diidrocumarina |  |  |  |  |  |  |
+| 2b13037 | 2 | b | 2-(2-metilprop-1-enil)- 4-metiltetraidropirano |  |  |  |  |  |  |
+| 2b02014 | 2 | b | Alfaterpineolo | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/58 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 159 |
+| 2b02018 | 2 | b | Nerolidolo |  |  |  |  |  |  |
+| 2b02042 | 2 | b | 2-(4-metilfenil)propan- 2-olo |  |  |  |  |  |  |
+| 2b02230 | 2 | b | terpineolo |  |  |  |  |  |  |
+| 2b09013 | 2 | b | acetato di linalile |  |  |  |  |  |  |
+| 2b06006 | 2 | b | 1,1-dimetossi-2-feniletano | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/59 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 167 |
+| 2b09083 | 2 | b | Formiato di fenetile |  |  |  |  |  |  |
+| 2b09262 | 2 | b | Ottanoato di fenetile |  |  |  |  |  |  |
+| 2b09427 | 2 | b | Isobutirrato di fenetile |  |  |  |  |  |  |
+| 2b09538 | 2 | b | Etilbutirrato di fenetile |  |  |  |  |  |  |
+| 2b09774 | 2 | b | Benzoato di fenetile |  |  |  |  |  |  |
+| 2b04004 | 2 | b | Isoeugenolo | Cfr. regolamento UE nell’ultima colonna (10) | Suini Ruminanti e cavalli, ad eccezione di quelli che producono latte destinato al consumo umano Animali da compagnia | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/60 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 177 |
+| 2b04051 | 2 | b | 4-allil-2,6- dimetossifenolo | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali ad eccezione dei pesci e del pollame |  |  | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/61 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 181 |
+| 2b09020 | 2 | b | Acetato di eugenile |  |  |  |  |  |  |
+| 2b12173 | 2 | b | 2-Metilpropan-1-tiolo | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali |  |  | 0.04 | Regolamento di esecuzione (UE) 2017/62 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 186 |
+| 2b12025 | 2 | b | Isotiocianato di allile | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali |  |  | 0.05 | Regolamento di esecuzione (UE) 2017/62 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 186 |
+| 2b12001 | 2 | b | 3-(Metiltio) propionaldeide | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali |  |  | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/62 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 186 |
+| 2b12002 | 2 | b | 3-(Metiltio) propionato di metile |  |  |  |  |  |  |
+| 2b12004 | 2 | b | Alliltiolo |  |  |  |  |  |  |
+| 2b12006 | 2 | b | Solfuro di dimetile |  |  |  |  |  |  |
+| 2b12007 | 2 | b | Solfuro di dibutile |  |  |  |  |  |  |
+| 2b12008 | 2 | b | Disolfuro di diallile |  |  |  |  |  |  |
+| 2b12009 | 2 | b | Trisolfuro di diallile |  |  |  |  |  |  |
+| 2b12013 | 2 | b | Trisolfuro di dimetile |  |  |  |  |  |  |
+| 2b12014 | 2 | b | Disolfuro di dipropile |  |  |  |  |  |  |
+| 2b12026 | 2 | b | Disolfuro di dimetile |  |  |  |  |  |  |
+| 2b12027 | 2 | b | 2-Metilbenzen-1-tiolo |  |  |  |  |  |  |
+| 2b12032 | 2 | b | Butantioato di S-metile |  |  |  |  |  |  |
+| 2b12037 | 2 | b | Disolfuro di allile metile |  |  |  |  |  |  |
+| 2b12062 | 2 | b | 3-(Metiltio) propan-1-olo |  |  |  |  |  |  |
+| 2b12063 | 2 | b | 3-(Metiltio) esan-1-olo |  |  |  |  |  |  |
+| 2b12071 | 2 | b | 1-Propan-1- tiolo |  |  |  |  |  |  |
+| 2b12088 | 2 | b | Solfuro di diallile |  |  |  |  |  |  |
+| 2b12118 | 2 | b | 2,4-Ditiapentano |  |  |  |  |  |  |
+| 2b12168 | 2 | b | 2-Metil-2-(metilditio) propanale |  |  |  |  |  |  |
+| 2b12175 | 2 | b | Metilsolfinilmetano |  |  |  |  |  |  |
+| 2b12197 | 2 | b | Propan-2- tiolo |  |  |  |  |  |  |
+| 2b15025 | 2 | b | 3,5-Dimetil- 1,2,4-tritiolano |  |  |  |  |  |  |
+| 2b16030 | 2 | b | 2-Metil-4-propil-1,3-ossatiano |  |  |  |  |  |  |
+| 2b02010 | 2 | b | Alcole benzilico | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/63 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 214 |
+| 2b02039 | 2 | b | Alcole 4-isopropilbenzilico |  |  |  |  |  |  |
+| 2b05013 | 2 | b | Benzaldeide |  |  |  |  |  |  |
+| 2b05022 | 2 | b | 4-Isopropilbenzaldeide |  |  |  |  |  |  |
+| 2b05029 | 2 | b | p-Tolualdeide |  |  |  |  |  |  |
+| 2b05055 | 2 | b | Salicilaldeide |  |  |  |  |  |  |
+| 2b05129 | 2 | b | 2-Metossibenzaldeide |  |  |  |  |  |  |
+| 2b09014 | 2 | b | Acetato di benzile |  |  |  |  |  |  |
+| 2b09051 | 2 | b | Butirrato di benzile |  |  |  |  |  |  |
+| 2b09077 | 2 | b | Formiato di benzile |  |  |  |  |  |  |
+| 2b09132 | 2 | b | Propionato di benzile |  |  |  |  |  |  |
+| 2b09316 | 2 | b | Esanoato di benzile |  |  |  |  |  |  |
+| 2b09426 | 2 | b | Isobutirrato di benzile |  |  |  |  |  |  |
+| 2b09458 | 2 | b | Isovalerato di benzile |  |  |  |  |  |  |
+| 2b09581 | 2 | b | Salicilato di esile |  |  |  |  |  |  |
+| 2b09705 | 2 | b | Fenilacetato di benzile |  |  |  |  |  |  |
+| 2b09725 | 2 | b | Benzoato di metile |  |  |  |  |  |  |
+| 2b09726 | 2 | b | Benzoato di etile |  |  |  |  |  |  |
+| 2b09755 | 2 | b | Benzoato di isopentile |  |  |  |  |  |  |
+| 2b09757 | 2 | b | Benzoato di isobutile |  |  |  |  |  |  |
+| 2b09762 | 2 | b | Salicilato di pentile |  |  |  |  |  |  |
+| 2b08080 | 2 | b | Acido gallico | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali esclusi i pesci | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/63 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 214 |
+| 2b05017 | 2 | b | Veratraldeide | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali esclusi pollame e pesci | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/63 del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 214 |
+| 2b08021 | 2 | b | Acido benzoico | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | 125 | Regolamento di esecuzione (UE) 2017/63 del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 214 |
+| 2b16060 | 2 | b | Acido glicirrizico, ammoniato | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/64 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 242 |
+| 2b01045 | 2 | b | D-limonene | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali, tranne i ratti maschi | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/65 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 246 |
+| 2b01002 | 2 | b | 1-isopropil- 4-metibenzene | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/65 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 246 |
+| 2b01003 | 2 | b | Pin-2(10)- ene |  |  |  |  |  |  |
+| 2b01004 | 2 | b | Pin-2(3)-ene |  |  |  |  |  |  |
+| 2b01007 | 2 | b | Beta-cariofillene |  |  |  |  |  |  |
+| 2b01009 | 2 | b | Canfene |  |  |  |  |  |  |
+| 2b01010 | 2 | b | 1-isopropenil-4-metilbenzene |  |  |  |  |  |  |
+| 2b01029 | 2 | b | Delta-3-carene |  |  |  |  |  |  |
+| 2b16080 | 2 | b | Acido tannico | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/66 della Commissione, del 14 dicembre 2016, versione della GU L 13 del 17.01.2017, pag. 259 |
+| 2b485 | 2 | b | Estratto secco di uva | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali ad eccezione dei cani | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2017/307 della Commissione, del 21 febbraio 2017, versione della GU L 44 del 22.02.2017, pag. 1 |
+| 2b161 | 2 | b | Tintura di cumino | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/1559 della Commissione, del 17 ottobre 2018, versione della GU L 261 del 18.10.2018, pag. 16 |
+| 2b627 | 2 | b | Disodio 5′- guanilato | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/238 della Commissione, del 15 febbraio 2018, versione della GU L 53 del 23.02.2018, pag. 1 |
+| 2b631 | 2 | b | Disodio 5′- inosinato |  |  |  |  |  |  |
+| 2b635 | 2 | b | Disodio 5′-ribonucleotidi |  |  |  |  |  |  |
+| 2b09715 | 2 | b | Metilantranilato | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie eccetto le specie avicole | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/239 della Commissione, del 15 febbraio 2018, versione della GU L 53 del 23.02.2018, pag. 9 |
+| 2b09781 | 2 | b | N-metilantranilato di metile |  |  |  |  |  |  |
+| 2b11009 | 2 | b | Trimetilammina | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali, escluse le galline ovaiole | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/240 della Commissione, del 15 febbraio 2018, versione della GU L 53 del 23.02.2018, pag. 14 |
+| 2b11024 | 2 | b | Cloridrato di trimetilammina |  |  |  |  |  |  |
+| 2b11001 | 2 | b | 3-metilbutilammina |  |  |  |  |  |  |
+| 2b03006 | 2 | b | 2-metossietil benzene | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/240 della Commissione, del 15 febbraio 2018, versione della GU L 53 del 23.02.2018, pag. 14 |
+| 2b04016 | 2 | b | 1,3-dimetossibenzene |  |  |  |  |  |  |
+| 2b04034 | 2 | b | 1,4-dimetossibenzene |  |  |  |  |  |  |
+| 2b04043 | 2 | b | 1-isopropil-2- metossi-4-metilbenzene |  |  |  |  |  |  |
+| 2b14003 | 2 | b | Piperina | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/241 della Commissione, del 15 febbraio 2018, versione della GU L 53 del 23.02.2018, pag. 27 |
+| 2b14004 | 2 | b | 3-metilindolo |  |  |  |  |  |  |
+| 2b14007 | 2 | b | Indolo |  |  |  |  |  |  |
+| 2b14047 | 2 | b | 2-acetilpirrolo |  |  |  |  |  |  |
+| 2b14064 | 2 | b | Pirrolidina |  |  |  |  |  |  |
+| 2b02011 | 2 | b | Citronellolo | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/242 della Commissione, del 15 febbraio 2018, versione della GU L 53 del 23.02.2018, pag. 36 |
+| 2b02056 | 2 | b | Es-3(cis)-en-1- olo |  |  |  |  |  |  |
+| 2b02093 | 2 | b | Non-6-en-1- olo |  |  |  |  |  |  |
+| 2b02094 | 2 | b | Ott-3-en-1- olo |  |  |  |  |  |  |
+| 2b02229 | 2 | b | (-)-3,7-dimetil-6-otten-1- olo |  |  |  |  |  |  |
+| 2b05021 | 2 | b | Citronellale |  |  |  |  |  |  |
+| 2b05059 | 2 | b | Non-6(cis)- enale |  |  |  |  |  |  |
+| 2b05074 | 2 | b | 2,6-Dimetilept-5-enale |  |  |  |  |  |  |
+| 2b05075 | 2 | b | Es-3(cis)-enale |  |  |  |  |  |  |
+| 2b05085 | 2 | b | Ept-4-enale |  |  |  |  |  |  |
+| 2b06081 | 2 | b | 1-Etossi-1-(3- esenilossi) <br>etano |  |  |  |  |  |  |
+| 2b08036 | 2 | b | Acido citronellico |  |  |  |  |  |  |
+| 2b09012 | 2 | b | Acetato di citronellile |  |  |  |  |  |  |
+| 2b09049 | 2 | b | Butirrato di citronellile |  |  |  |  |  |  |
+| 2b09078 | 2 | b | Formiato di citronellile |  |  |  |  |  |  |
+| 2b09129 | 2 | b | Propionato di citronellile |  |  |  |  |  |  |
+| 2b09197 | 2 | b | Acetato di es- 3(cis)-enile |  |  |  |  |  |  |
+| 2b09240 | 2 | b | Formiato di es-3(cis)-enile |  |  |  |  |  |  |
+| 2b09270 | 2 | b | Butirrato di es-3-en |  |  |  |  |  |  |
+| 2b09271 | 2 | b | Esanoato di es-3-enile |  |  |  |  |  |  |
+| 2b09505 | 2 | b | Isovalerato di es-3-enile |  |  |  |  |  |  |
+| 2b09563 | 2 | b | Isobutirrato di es-3(cis)-enile |  |  |  |  |  |  |
+| 2b07051 | 2 | b | 3-idrossibutan-2-one | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/243 della Commissione, del 15 febbraio 2018, versione della GU L 53 del 23.02.2018, pag. 69 |
+| 2b07060 | 2 | b | Pentan-2,3- dione |  |  |  |  |  |  |
+| 2b07076 | 2 | b | 3,5-dimetil ciclopentan- 1,2-dione |  |  |  |  |  |  |
+| 2b07077 | 2 | b | Esan-3,4- dione |  |  |  |  |  |  |
+| 2b07109 | 2 | b | 2,6,6-trimetilcicloes-2- en-1,4-dione |  |  |  |  |  |  |
+| 2b07184 | 2 | b | 3-metilnona-2-,4- dione |  |  |  |  |  |  |
+| 2b09186 | 2 | b | Acetato di sec-butan-3- onile |  |  |  |  |  |  |
+| 2b07005 | 2 | b | Vanillile acetone | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/244 della Commissione, del 15 febbraio 2018, versione della GU L 53 del 23.02.2018, pag.81 |
+| 2b07029 | 2 | b | 4-(4-metossifenil)butan-2- one |  |  |  |  |  |  |
+| 2b02015 | 2 | b | Mentolo | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/245 della Commissione, del 15 febbraio 2018, versione della GU L 53 del 23.02.2018, pag. 87 |
+| 2b02038 | 2 | b | Alcole fenchilico |  |  |  |  |  |  |
+| 2b07078 | 2 | b | d,l-Isomentone |  |  |  |  |  |  |
+| 2b07094 | 2 | b | 3-Metil- 2-(pent-2(cis)- enil)ciclopent- 2-en-1-one |  |  |  |  |  |  |
+| 2b07126 | 2 | b | 3,5,5-Trimetilcicloes-2-en- 1-one |  |  |  |  |  |  |
+| 2b07146 | 2 | b | d-Carvone |  |  |  |  |  |  |
+| 2b07159 | 2 | b | d-Fencone |  |  |  |  |  |  |
+| 2b09016 | 2 | b | Acetato di mentile |  |  |  |  |  |  |
+| 2b09215 | 2 | b | Acetato di carvile |  |  |  |  |  |  |
+| 2b09216 | 2 | b | Acetato di diidrocarvile |  |  |  |  |  |  |
+| 2b09269 | 2 | b | Acetato di fenchile |  |  |  |  |  |  |
+| 2b13140 | 2 | b | Ossido di linalool | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali eccetto i pesci | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/246 della Commissione, del 15 febbraio 2018, versione della GU L 53 del 23.02.2018, <br>pag. 105 |
+| 2b15013 | 2 | b | 2-Isobutiltiazolo | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/247 della Commissione, del 15 febbraio 2018, versione della GU L 53 del 23.02.2018, pag. 109 |
+| 2b15014 | 2 | b | 5-(2-Idrossietil)-4- metiltiazolo |  |  |  |  |  |  |
+| 2b15019 | 2 | b | 2,4,5-Trimetiltiazolo |  |  |  |  |  |  |
+| 2b15020 | 2 | b | 2-Acetiltiazolo |  |  |  |  |  |  |
+| 2b15033 | 2 | b | 2-Etil-4- metiltiazolo |  |  |  |  |  |  |
+| 2b15113 | 2 | b | 5,6-Diidro-2,4,6, tris(2-metilpropil) 4H-1,3,5- ditiazina |  |  |  |  |  |  |
+| 2b16027 | 2 | b | Tiamina cloridrato |  |  |  |  |  |  |
+| 2b14005 | 2 | b | 2,3-Dietilpirazina | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/248 della Commissione, del 15 febbraio 2018, versione della GU L 53 del 23.02.2018, pag. 120 |
+| 2b14015 | 2 | b | 5,6,7,8-Tetraidrochinossalina |  |  |  |  |  |  |
+| 2b14022 | 2 | b | 2-Etilpirazina |  |  |  |  |  |  |
+| 2b14025 | 2 | b | 2,5 o 6- Metossi-3- metilpirazina |  |  |  |  |  |  |
+| 2b14028 | 2 | b | 5-Metilchinossalina |  |  |  |  |  |  |
+| 2b14049 | 2 | b | 2-Acetil-3- etilpirazina |  |  |  |  |  |  |
+| 2b14056 | 2 | b | 2,3-Dietil- 5-metilpirazina |  |  |  |  |  |  |
+| 2b14062 | 2 | b | 2-(sec-Butil)-3-metossipirazina |  |  |  |  |  |  |
+| 2b14112 | 2 | b | 2-Etil-3- metossipirazina |  |  |  |  |  |  |
+| 2b920 | 2 | b | L-cisteina cloridrato monoidrato | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali ad eccezione di gatti e cani | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/249 della Commissione, del 15 febbraio 2018, GU L 53 del 23.02.2018, pag. 134, modificato da ultimo dal regolamento delegato (UE) 2018/1567, GU L 262 del 19.10.2018, pag. 31 |
+| 2b16056 | 2 | b | Taurina | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/249 della Commissione, del 15 febbraio 2018, GU L 53 del 23.02.2018, pag. 134, modificato da ultimo dal regolamento delegato (UE) 2018/1567, GU L 262 del 19.10.2018, pag. 31 |
+| 2b17001 | 2 | b | Beta-alanina |  |  |  |  |  |  |
+| 2b17002 | 2 | b | L-Alanina |  |  |  |  |  |  |
+| 2b17003 | 2 | b | L-Arginina |  |  |  |  |  |  |
+| 2b17005 | 2 | b | Acido L-aspartico |  |  |  |  |  |  |
+| 2b17008 | 2 | b | L-Istidina |  |  |  |  |  |  |
+| 2b17010 | 2 | b | D,L-Isoleucina |  |  |  |  |  |  |
+| 2b17012 | 2 | b | L-Leucina |  |  |  |  |  |  |
+| 2b17018 | 2 | b | L-Fenilalanina |  |  |  |  |  |  |
+| 2b17019 | 2 | b | L-Prolina |  |  |  |  |  |  |
+| 2b17020 | 2 | b | D,L-Serina |  |  |  |  |  |  |
+| 2b17022 | 2 | b | L-Tirosina |  |  |  |  |  |  |
+| 2b17027 | 2 | b | L-Metionina |  |  |  |  |  |  |
+| 2b17028 | 2 | b | L-Valina |  |  |  |  |  |  |
+| 2b17033 | 2 | b | L-Cisteina |  |  |  |  |  |  |
+| 2b17034 | 2 | b | Glicina |  |  |  |  |  |  |
+| 2b620 | 2 | b | Acido L-glutamico |  |  |  |  |  |  |
+| 2b621 | 2 | b | Glutammato monosodico |  |  |  |  |  |  |
+| 2b13002 | 2 | b | 2-Furoato di metile | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2018/250 della Commissione, del 15 febbraio 2018, versione della GU L 53 del 23.02.2018, pag. 166 |
+| 2b13016 | 2 | b | Disolfuro di bis-(2-metil-3- furile) |  |  |  |  |  |  |
+| 2b13018 | 2 | b | Furfurale |  |  |  |  |  |  |
+| 2b13019 | 2 | b | Alcole furfurilico |  |  |  |  |  |  |
+| 2b13026 | 2 | b | 2-Furanmetantiolo |  |  |  |  |  |  |
+| 2b13033 | 2 | b | Acetotioato di S-furfurile |  |  |  |  |  |  |
+| 2b13050 | 2 | b | Disolfuro di difurfurile |  |  |  |  |  |  |
+| 2b13053 | 2 | b | Solfuro di metile furfurile |  |  |  |  |  |  |
+| 2b13055 | 2 | b | 2-Metilfuran- 3-tiolo |  |  |  |  |  |  |
+| 2b13064 | 2 | b | Disolfuro di metile furfurile |  |  |  |  |  |  |
+| 2b13079 | 2 | b | Disolfuro di metile 2-metil-3-furile |  |  |  |  |  |  |
+| 2b13128 | 2 | b | Acetato di furfurile |  |  |  |  |  |  |
+| 3c363 | 2 | b | L-arginina | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali |  |  | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2019/12 della Commissione, del 3 gennaio 2019, versione della GU L 2 del 4.01.2019, pag. 21 |
+| 2b233 | 2 | b | Estratto di luppolo (strobili) ricco di acidi beta | Cfr. regolamento UE nell’ultima colonna (10) | Suinetti svezzati e suini da ingrasso Animali svezzati e da ingrasso di specie suine minori | – | – | – | Regolamento di esecuzione (UE) 2019/111 della Commissione, del 24 gennaio 2019, versione della GU L 23 del 25.01.2019, pag. 14 |
+| 2b12038 | 2 | b | 8-mercapto-p- mentan-3-one | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2019/900 della Commissione, del 29 maggio 2019, versione della GU L 144 del 3.06.2019, pag. 36 |
+| 2b12085 | 2 | b | p-ment-1-en- 8-tiolo |  |  |  |  |  |  |
+| 2b12005 | 2 | b | Fenilmetantiolo | Cfr. regolamento UE nell’ultima colonna (10) | Gatti e cani | – | – | Tenore massimo raccomandato (cfr. reg. UE) | Regolamento di esecuzione (UE) 2019/1977 della Commissione, del 26 novembre 2019, versione della GU L 308 del 29.11.2019, pag. 45 |
+| 2b12077 | 2 | b | Benzil metil solfuro |  |  |  |  |  |  |
+| 2b13084 | 2 | b | 2-etil-4-idrossi-5-metil-3 (2H)-furanone |  |  |  |  |  |  |
+| 2b15096 | 2 | b | Sec-pentiltiofene |  |  |  |  |  |  |
+| 2b4019 | 2 | b | 2,5-dimetilfenolo |  |  |  |  |  |  |
+| 2b5057 | 2 | b | Esa-2 (trans),4 (trans)-dienale |  |  |  |  |  |  |
+| 2b5078 | 2 | b | Tridec-2-enale |  |  |  |  |  |  |
+| 2b5169 | 2 | b | 12-metiltridecanale |  |  |  |  |  |  |
+| 2b0001 | 2 | b | Aromatizzante di affumicatura | Cfr. regolamento UE nell’ultima colonna (10) | Cani e gatti | – | – | 40 | Regolamento di esecuzione (UE) 1076/2014 della Commissione, del 13 ottobre 2014, versione della GU L 296 del 14.10.2014, pag. 19 |
+| 2b957 | 2 | b | Taumatina | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | – | Regolamento di esecuzione (UE) 869/2012 della Commissione, del 24 settembre 2012, versione della GU L 257 del 25.09.2012, pag. 7 |
+| 2b16058 | 2 | b | Naringina | Cfr. regolamento UE nell’ultima colonna (10) | Tutte le specie animali | – | – | – | Regolamento di esecuzione (UE) 870/2012 della Commissione, del 24 settembre 2012, versione della GU L 257 del 25.09.2012, pag. 10 |
+
+#### 2.2.2 Sostanze aromatizzanti provvisoriamente autorizzate
+
+##### a. Sostanze aromatizzanti autorizzate per tutte le specie o categorie animali
+
+| Numero di ordine | Categoria | Gruppo funzionale | Denominazione chimica |
+|---|---|---|---|
+| 1 | 2 | 3 | 4 |
+| 1 | 2 | b | 3-Methylcyclopentan-1,2-dione / Flavis No. 07.056 |
+| 2 | 2 | b | N. CAS 100-06-1 / 4-Methoxyacetophenone / Flavis No. 07.038 |
+| 3 | 2 | b | N. CAS 1003-04-9 / 4,5-Dihydrothiophen-3(2H)-one / Flavis No. 15.012 |
+| 4 | 2 | b | N. CAS 100-86-7 / 2-Methyl-1-phenylpropan-2-ol / Flavis No. 02.035 |
+| 5 | 2 | b | N. CAS 101-39-3 / alpha-Methylcinnamaldehyde / Flavis No. 05.050 |
+| 6 | 2 | b | N. CAS 101-41-7 / Methyl phenylacetate / Flavis No. 09.783 |
+| 7 | 2 | b | N. CAS 101-84-8 / Diphenyl ether / Flavis No. 04.035 |
+| 8 | 2 | b | N. CAS 101-86-0 / alpha-Hexylcinnamaldehyde / Flavis No. 05.041 |
+| 9 | 2 | b | N. CAS 101-97-3 / Ethyl phenylacetate / Flavis No. 09.784 |
+| 10 | 2 | b | N. CAS 102-13-6 / Isobutyl phenylacetate / Flavis No. 09.788 |
+| 11 | 2 | b | N. CAS 102-19-2 / 3-Methylbutyl phenylacetate / Flavis No. 09.789 |
+| 12 | 2 | b | N. CAS 102-20-5 / Phenethyl phenylacetate / Flavis No. 09.707 |
+| 13 | 2 | b | N. CAS 103-26-4 / Methyl cinnamate / Flavis No. 09.740 |
+| 14 | 2 | b | N. CAS 103-36-6 / Ethyl cinnamate / Flavis No. 09.730 |
+| 15 | 2 | b | N. CAS 103-41-3 / Benzyl cinnamate / Flavis No. 09.738 |
+| 16 | 2 | b | N. CAS 103-45-7 / Phenethyl acetate / Flavis No. 09.031 |
+| 17 | 2 | b | N. CAS 103-52-6 / Phenethyl butyrate / Flavis No. 09.168 |
+| 18 | 2 | b | N. CAS 103-54-8 / Cinnamyl acetate / Flavis No. 09.018 |
+| 19 | 2 | b | N. CAS 103-58-2 / 3-Phenylpropyl isobutyrate / Flavis No. 09.428 |
+| 20 | 2 | b | N. CAS 103-59-3 / Cinnamyl isobutyrate / Flavis No. 09.470 |
+| 21 | 2 | b | N. CAS 103-61-7 / Cinnamyl butyrate / Flavis No. 09.053 |
+| 22 | 2 | b | N. CAS 103-82-2 / Phenylacetic acid / Flavis No. 08.038 |
+| 23 | 2 | b | N. CAS 103-95-7 / 3-(p-Cumenyl)-2-methylpropionaldehyde / Flavis No. 05.045 |
+| 24 | 2 | b | N. CAS 104-21-2 / p-Anisyl acetate / Flavis No. 09.019 |
+| 25 | 2 | b | N. CAS 104-50-7 / Octano-1,4-lactone / Flavis No. 10.022 |
+| 26 | 2 | b | N. CAS 104-53-0 / 3-Phenylpropanal / Flavis No. 05.080 |
+| 27 | 2 | b | N. CAS 104-54-1 / Cinnamyl alcohol / Flavis No. 02.017 |
+| 28 | 2 | b | N. CAS 104-55-2 / Cinnamaldehyde / Flavis No. 05.014 |
+| 29 | 2 | b | N. CAS 104-61-0 / Nonano-1,4-lactone / Flavis No. 10.001 |
+| 30 | 2 | b | N. CAS 104-67-6 / Undecano-1,4-lactone / Flavis No. 10.002 |
+| 31 | 2 | b | N. CAS 105-13-5 / p-Anisyl alcohol / Flavis No. 02.128 |
+| 32 | 2 | b | N. CAS 105-54-4 / Ethyl butyrate / Flavis No. 09.039 |
+| 33 | 2 | b | N. CAS 105-86-2 / Geranyl formate / Flavis No. 09.076 |
+| 34 | 2 | b | N. CAS 105-87-3 / Geranyl acetate / Flavis No. 09.011 |
+| 35 | 2 | b | N. CAS 105-90-8 / Geranyl propionate / Flavis No. 09.128 |
+| 36 | 2 | b | N. CAS 105-91-9 / Neryl propionate / Flavis No. 09.169 |
+| 37 | 2 | b | N. CAS 106-02-5 / Pentadecano-1,15-lactone / Flavis No. 10.004 |
+| 38 | 2 | b | N. CAS 106-24-1 / Geraniol / Flavis No. 02.012 |
+| 39 | 2 | b | N. CAS 106-25-2 / Nerol / Flavis No. 02.058 |
+| 40 | 2 | b | N. CAS 106-27-4 / 3-Methylbutyl butyrate / Flavis No. 09.055 |
+| 41 | 2 | b | N. CAS 106-29-6 / Geranyl butyrate / Flavis No. 09.048 |
+| 42 | 2 | b | N. CAS 106-30-9 / Ethyl heptanoate / Flavis No. 09.093 |
+| 43 | 2 | b | N. CAS 106-44-5 / 4-Methylphenol / Flavis No. 04.028 |
+| 44 | 2 | b | N. CAS 106-68-3 / Octan-3-one / Flavis No. 07.062 |
+| 45 | 2 | b | N. CAS 107-92-6 / Butyric acid / Flavis No. 08.005 |
+| 46 | 2 | b | N. CAS 108-39-4 / 3-Methylphenol / Flavis No. 04.026 |
+| 47 | 2 | b | N. CAS 108-46-3 / Benzene-1,3-diol / Flavis No. 04.047 |
+| 48 | 2 | b | N. CAS 108-48-5 / 2,6-Dimethylpyridine / Flavis No. 14.065 |
+| 49 | 2 | b | N. CAS 108-50-9 / 2,6-Dimethylpyrazine / Flavis No. 14.021 |
+| 50 | 2 | b | N. CAS 108-64-5 / Ethyl isovalerate / Flavis No. 09.447 |
+| 51 | 2 | b | N. CAS 108-95-2 / Phenol / Flavis No. 04.041 |
+| 52 | 2 | b | N. CAS 109-08-0 / 2-Methylpyrazine / Flavis No. 14.027 |
+| 53 | 2 | b | N. CAS 110-41-8 / 2-Methylundecanal / Flavis No. 05.077 |
+| 54 | 2 | b | N. CAS 110-93-0 / 6-Methylhept-5-en-2-one / Flavis No. 07.015 |
+| 55 | 2 | b | N. CAS 111-13-7 / Octan-2-one / Flavis No. 07.019 |
+| 56 | 2 | b | N. CAS 111-62-6 / Ethyl oleate / Flavis No. 09.192 |
+| 57 | 2 | b | N. CAS 112-12-9 / Undecan-2-one / Flavis No. 07.016 |
+| 58 | 2 | b | N. CAS 1122-62-9 / 2-Acetylpyridine / Flavis No. 14.038 |
+| 59 | 2 | b | N. CAS 1124-11-4 / 2,3,5,6-Tetramethylpyrazine / Flavis No. 14.018 |
+| 60 | 2 | b | N. CAS 112-45-8 / Undec-10-enal / Flavis No. 05.035 |
+| 61 | 2 | b | N. CAS 115-99-1 / Linalyl formate / Flavis No. 09.080 |
+| 62 | 2 | b | N. CAS 118-58-1 / Benzyl salicylate / Flavis No. 09.752 |
+| 63 | 2 | b | N. CAS 118-61-6 / Ethyl salicylate / Flavis No. 09.748 |
+| 64 | 2 | b | N. CAS 118-71-8 / Maltol / Flavis No. 07.014 |
+| 65 | 2 | b | N. CAS 1191-16-9 / Prenyl acetate / Flavis No. 09.692 |
+| 66 | 2 | b | N. CAS 1192-62-7 / 2-Acetylfuran / Flavis No. 13.054 |
+| 67 | 2 | b | N. CAS 119-36-8 / Methyl salicylate / Flavis No. 09.749 |
+| 68 | 2 | b | N. CAS 119-61-9 / Benzophenone / Flavis No. 07.032 |
+| 69 | 2 | b | N. CAS 120-51-4 / Benzyl benzoate / Flavis No. 09.727 |
+| 70 | 2 | b | N. CAS 120-57-0 / Piperonal / Flavis No. 05.016 |
+| 71 | 2 | b | N. CAS 121-33-5 / Vanillin / Flavis No. 05.018 |
+| 72 | 2 | b | N. CAS 122-00-9 / 4-Methylacetophenone / Flavis No. 07.022 |
+| 73 | 2 | b | N. CAS 122-40-7 / alpha-Pentylcinnamaldehyde / Flavis No. 05.040 |
+| 74 | 2 | b | N. CAS 122-57-6 / 4-Phenylbut-3-en-2-one / Flavis No. 07.024 |
+| 75 | 2 | b | N. CAS 122-78-1 / Phenylacetaldehyde / Flavis No. 05.030 |
+| 76 | 2 | b | N. CAS 122-97-4 / 3-Phenylpropan-1-ol / Flavis No. 02.031 |
+| 77 | 2 | b | N. CAS 123-07-9 / 4-Ethylphenol / Flavis No. 04.022 |
+| 78 | 2 | b | N. CAS 123-11-5 / 4-Methoxybenzaldehyde / Flavis No. 05.015 |
+| 79 | 2 | b | N. CAS 123-32-0 / 2,5-Dimethylpyrazine / Flavis No. 14.020 |
+| 80 | 2 | b | N. CAS 123-35-3 / Myrcene / Flavis No. 01.008 |
+| 81 | 2 | b | N. CAS 123-68-2 / Allyl hexanoate / Flavis No. 09.244 |
+| 82 | 2 | b | N. CAS 123-92-2 / Isopentyl acetate / Flavis No. 09.024 |
+| 83 | 2 | b | N. CAS 124-76-5 / Isoborneol / Flavis No. 02.059 |
+| 84 | 2 | b | N. CAS 125-12-2 / Isobornyl acetate / Flavis No. 09.218 |
+| 85 | 2 | b | N. CAS 127-41-3 / alpha-Ionone / Flavis No. 07.007 |
+| 86 | 2 | b | N. CAS 13494-06-9 / 3,4-Dimethylcyclopentan-1,2-dione / Flavis No. 07.075 |
+| 87 | 2 | b | N. CAS 13678-67-6 / Difurfuryl Sulfide / Flavis No. 13.056 |
+| 88 | 2 | b | N. CAS 13877-91-3 / beta-Ocimene / Flavis No. 01.018 |
+| 89 | 2 | b | N. CAS 13925-07-0 / 2-Ethyl-3,5-dimethylpyrazine / Flavis No. 14.024 |
+| 90 | 2 | b | N. CAS 140-26-1 / Phenethyl isovalerate / Flavis No. 09.466 |
+| 91 | 2 | b | N. CAS 140-27-2 / Cinnamyl isovalerate / Flavis No. 09.459 |
+| 92 | 2 | b | N. CAS 140-88-5 / Ethyl acrylate / Flavis No. 09.037 |
+| 93 | 2 | b | N. CAS 141-12-8 / Neryl acetate / Flavis No. 09.213 |
+| 94 | 2 | b | N. CAS 142-19-8 / Allyl heptanoate / Flavis No. 09.097 |
+| 95 | 2 | b | N. CAS 144-39-8 / Linalyl propionate / Flavis No. 09.130 |
+| 96 | 2 | b | N. CAS 14667-55-1 / 2,3,5-Trimethylpyrazine / Flavis No. 14.019 |
+| 97 | 2 | b | N. CAS 14901-07-6 / beta-Ionone / Flavis No. 07.008 |
+| 98 | 2 | b | N. CAS 15679-13-7 / 2-Isopropyl-4-methylthiazole / Flavis No. 15.026 |
+| 99 | 2 | b | N. CAS 15706-73-7 / Butyl 2-methylbutyrate / Flavis No. 09.519 |
+| 100 | 2 | b | N. CAS 15707-23-0 / 2-Ethyl-3-methylpyrazine / Flavis No. 14.006 |
+| 101 | 2 | b | N. CAS 1576-95-0 / Pent-2-en-1-ol / Flavis No. 02.050 |
+| 102 | 2 | b | N. CAS 17369-59-4 / 3-Propylidenephthalide / Flavis No. 10.005 |
+| 103 | 2 | b | N. CAS 17587-33-6 / Nona-2(trans),6(trans)-dienal / Flavis No. 05.172 |
+| 104 | 2 | b | N. CAS 1759-28-0 / 4-Methyl-5-vinylthiazole / Flavis No. 15.018 |
+| 105 | 2 | b | N. CAS 18829-55-5 / Hept-2(trans)-enal / Flavis No. 05.150 |
+| 106 | 2 | b | N. CAS 18829-56-6 / trans-2-Nonenal / Flavis No. 05.072 |
+| 107 | 2 | b | N. CAS 20407-84-5 / Dodec-2(trans)-enal / Flavis No. 05.144 |
+| 108 | 2 | b | N. CAS 20662-84-4 / Trimethyloxazole / Flavis No. 13.169 |
+| 109 | 2 | b | N. CAS 2142-94-1 / Neryl formate / Flavis No. 09.212 |
+| 110 | 2 | b | N. CAS 21834-92-4 / 5-Methyl-2-phenylhex-2-enal / Flavis No. 05.099 |
+| 111 | 2 | b | N. CAS 21835-01-8 / 3-Ethylcyclopentan-1,2-dione / Flavis No. 07.057 |
+| 112 | 2 | b | N. CAS 22047-25-2 / Acetylpyrazine / Flavis No. 14.032 |
+| 113 | 2 | b | N. CAS 2216-51-5 / L-Menthol / Flavis No. 02.015 |
+| 114 | 2 | b | N. CAS 2305-05-7 / Dodecano-1,4-lactone / Flavis No. 10.019 |
+| 115 | 2 | b | N. CAS 2305-21-7 / Hex-2-en-1-ol / Flavis No. 02.020 |
+| 116 | 2 | b | N. CAS 2345-24-6 / Neryl isobutyrate / Flavis No. 09.424 |
+| 117 | 2 | b | N. CAS 2345-26-8 / Geranyl isobutyrate / Flavis No. 09.431 |
+| 118 | 2 | b | N. CAS 2363-88-4 / 2,4-Decadienal / Flavis No. 05.081 |
+| 119 | 2 | b | N. CAS 23696-85-7 / beta-Damascenone / Flavis No. 07.108 |
+| 120 | 2 | b | N. CAS 23726-91-2 / tr-1-(2,6,6-Trimethyl-1-cyclohexen-1-yl)but-2-en-1-one / Flavis No. 07.224 |
+| 121 | 2 | b | N. CAS 23726-92-3 / beta-Damascone / Flavis No. 07.083 |
+| 122 | 2 | b | N. CAS 23747-48-0 / 5H-5-methyl-6,7-dihydrocyclopenta (b)pyrazine / Flavis No. 14.037 |
+| 123 | 2 | b | N. CAS 2442-10-6 / Oct-1-en-3-yl acetate / Flavis No. 09.281 |
+| 124 | 2 | b | N. CAS 2463-53-8 / Non-2-enal / Flavis No. 05.171 |
+| 125 | 2 | b | N. CAS 2463-77-6 / Undec-2(trans)-enal / Flavis No. 05.184 |
+| 126 | 2 | b | N. CAS 24683-00-9 / 2-Isobutyl-3-methoxypyrazine / Flavis No. 14.043 |
+| 127 | 2 | b | N. CAS 24851-98-7 / Methyl 3-oxo-2-pentyl-1-cyclopentylacetate / Flavis No. 09.520 |
+| 128 | 2 | b | N. CAS 2497-18-9 / Hex-2(trans)-enyl acetate / Flavis No. 09.394 |
+| 129 | 2 | b | N. CAS 25152-84-5 / Deca-2(trans),4(trans)-dienal / Flavis No. 05.140 |
+| 130 | 2 | b | N. CAS 25415-62-7 / Pentyl isovalerate / Flavis No. 09.499 |
+| 131 | 2 | b | N. CAS 2548-87-0 / trans-2-Octenal / Flavis No. 05.190 |
+| 132 | 2 | b | N. CAS 2679-87-0 / tr-2, cis-6-Nonadien-1-ol / Flavis No. 02.231 |
+| 133 | 2 | b | N. CAS 2721-22-4 / Tetradecano-1,5-lactone / Flavis No. 10.016 |
+| 134 | 2 | b | N. CAS 2758-18-1 / 3-Methyl-2-cyclopenten-1-one / Flavis No. 07.112 |
+| 135 | 2 | b | N. CAS 2785-89-9 / 4-Ethylguaiacol / Flavis No. 04.008 |
+| 136 | 2 | b | N. CAS 2785-89-9 / p-methylanisole, 1-Methoxy-4-methylbenzene / Flavis No. 04.015 |
+| 137 | 2 | b | N. CAS 2847-30-5 / 2-Methoxy-3-methylpyrazine / Flavis No. 14.126 |
+| 138 | 2 | b | N. CAS 28664-35-9 / 3-Hydroxy-4,5-dimethylfuran-2(5H)-one / Flavis No. 10.030 |
+| 139 | 2 | b | N. CAS 29606-79-9 / Isopulegone / Flavis No. 07.067 |
+| 140 | 2 | b | N. CAS 3025-30-7 / Ethyldeca-2(cis),4(trans)-dienoate / Flavis No. 09.260 |
+| 141 | 2 | b | N. CAS 30361-29-6 / tr-2, tr-4-Undecadienal / Flavis No. 05.196 |
+| 142 | 2 | b | N. CAS 3142-72-1 / 2-Methyl-2-pentenoic acid / Flavis No. 08.055 |
+| 143 | 2 | b | N. CAS 3188-00-9 / 4,5-Dihydro-2-methylfuran-3(2H)-one / Flavis No. 13.042 |
+| 144 | 2 | b | N. CAS 3391-86-4 / Oct-1-en-3-ol / Flavis No. 02.023 |
+| 145 | 2 | b | N. CAS 4691-65-0 / Disodium Inosine-5-Mono-phosphate (IMP) |
+| 146 | 2 | b | N. CAS 3658-77-3 / 4-Hydroxy-2,5-dimethylfuran-3(2H)-one / Flavis No. 13.010 |
+| 147 | 2 | b | N. CAS 3777-69-3 / 2-Pentylfuran / Flavis No. 13.059 |
+| 148 | 2 | b | N. CAS 3913-81-3 / trans-2-Decenal / Flavis No. 05.191 |
+| 149 | 2 | b | N. CAS 41453-56-9 / Non-2(cis)-en-1-ol / Flavis No. 02.112 |
+| 150 | 2 | b | N. CAS 4166-20-5 / 4-Acetoxy-2,5-dimethylfuran-3(2H)-one / Flavis No. 13.099 |
+| 151 | 2 | b | N. CAS 4180-23-8 / 1-Methoxy-4-(prop-1(trans)-enyl)benzene / Flavis No. 04.010 |
+| 152 | 2 | b | N. CAS 43039-98-1 / 2-Propionylthiazole / Flavis No. 15.027 |
+| 153 | 2 | b | N. CAS 43052-87-5 / alpha-Damascone / Flavis No. 07.134 |
+| 154 | 2 | b | N. CAS 431-03-8 / Diacetyl / Flavis No. 07.052 |
+| 155 | 2 | b | N. CAS 4312-99-6 / Oct-1-en-3-one / Flavis No. 07.081 |
+| 156 | 2 | b | N. CAS 4313-03-5 / 2,4-heptadienal, Hepta-2,4-dienal / Flavis No. 05.084 |
+| 157 | 2 | b | N. CAS 4437-22-3 / Difurfuryl ether / Flavis No. 13.061 |
+| 158 | 2 | b | N. CAS 4602-84-0 / 3,7,11-Trimethyldodeca-2,6,10-trien-1-ol / Flavis No. 02.029 |
+| 159 | 2 | b | N. CAS 4630-07-3 / Valencene / Flavis No. 01.017 |
+| 160 | 2 | b | N. CAS 464-49-3 / (1R)-1,7,7-Trimethylbicyclo[2.2.1]heptan-2-one / Flavis No. 07.215 |
+| 161 | 2 | b | N. CAS 4674-50-4 / Nootkatone / Flavis No. 07.089 |
+| 162 | 2 | b | N. CAS 4826-62-4 / 2-Dodecenal / Flavis No. 05.037 |
+| 163 | 2 | b | N. CAS 499-75-2 / Carvacrol / Flavis No. 04.031 |
+| 164 | 2 | b | N. CAS 507-70-0 / Borneol / Flavis No. 02.016 |
+| 165 | 2 | b | N. CAS 53398-83-7 / Hex-2-enyl butyrate / Flavis No. 09.396 |
+| 166 | 2 | b | N. CAS 536-78-7 / 3-Ethylpyridine / Flavis No. 14.061 |
+| 167 | 2 | b | N. CAS 5392-40-5 / Citral / Flavis No. 05.020 |
+| 168 | 2 | b | N. CAS 5421-17-0 / Hexyl phenylacetate / Flavis No. 09.804 |
+| 169 | 2 | b | N. CAS 5471-51-2 / 4-(p-Hydroxyphenyl)butan-2-one / Flavis No. 07.055 |
+| 170 | 2 | b | N. CAS 55031-15-7 / 2-ethyl-3,(5or6)di methylpyrazine / Flavis No. 14.100 |
+| 171 | 2 | b | N. CAS 551-08-6 / 3-Butylidenephthalide / Flavis No. 10.024 |
+| 172 | 2 | b | N. CAS 5550-12-9 / Disodium guanosine 5’-monophosphate (GMP) |
+| 173 | 2 | b | N. CAS 556-24-1 / Methyl isovalerate / Flavis No. 09.462 |
+| 174 | 2 | b | N. CAS 557-48-2 / Nona-2(trans),6(cis)-dienal / Flavis No. 05.058 |
+| 175 | 2 | b | N. CAS 562-74-3 / 4-Terpinenol / Flavis No. 02.072 |
+| 176 | 2 | b | N. CAS 576-26-1 / 2,6-Dimethylphenol / Flavis No. 04.042 |
+| 177 | 2 | b | N. CAS 578-58-5 / 2,5-Dimethylphenol / Flavis No. 04.0192 |
+| 178 | 2 | b | N. CAS 586-62-9 / Terpinolene / Flavis No. 01.005 |
+| 179 | 2 | b | N. CAS 5910-87-2 / tr-2, tr-4-Nonadienal / Flavis No. 05.194 |
+| 180 | 2 | b | N. CAS 5910-89-4 / 2,3-Dimethylpyrazine / Flavis No. 14.050 |
+| 181 | 2 | b | N. CAS 593-08-8 / Tridecan-2-one / Flavis No. 07.103 |
+| 182 | 2 | b | N. CAS 5989-54-8 / l-Limonene / Flavis No. 01.046 |
+| 183 | 2 | b | N. CAS 60-12-8 / 2-Phenylethan-1-ol / Flavis No. 02.019 |
+| 184 | 2 | b | N. CAS 616-25-1 / Pent-1-en-3-ol / Flavis No. 02.099 |
+| 185 | 2 | b | N. CAS 620-02-0 / 5-Methylfurfural / Flavis No. 13.001 |
+| 186 | 2 | b | N. CAS 621-82-9 / Cinnamic acid / Flavis No. 08.022 |
+| 187 | 2 | b | N. CAS 622-45-7 / Cyclohexyl acetate / Flavis No. 09.027 |
+| 188 | 2 | b | N. CAS 623-15-4 / 4-(2-Furyl)but-3-en-2-one / Flavis No. 13.044 |
+| 189 | 2 | b | N. CAS 624-41-9 / 2-Methylbutyl acetate / Flavis No. 09.286 |
+| 190 | 2 | b | N. CAS 6485-40-1 / L-Carvone / Flavis No. 07.147 |
+| 191 | 2 | b | N. CAS 659-70-1 / 3-Methylbutyl 3-methylbutyrate / Flavis No. 09.463 |
+| 192 | 2 | b | N. CAS 6728-26-3 / Hex-2(trans)-enal / Flavis No. 05.073 |
+| 193 | 2 | b | N. CAS 6750-03-4 / Nona-2,4-dienal / Flavis No. 05.071 |
+| 194 | 2 | b | N. CAS 698-10-2 / 5-Ethyl-3-hydroxy-4-methylfuran-2(5H)-one / Flavis No. 10.023 |
+| 195 | 2 | b | N. CAS 706-14-9 / Decano-1,4-lactone / Flavis No. 10.017 |
+| 196 | 2 | b | N. CAS 713-95-1 / Dodecano-1,5-lactone / Flavis No. 10.008 |
+| 197 | 2 | b | N. CAS 7452-79-1 / Ethyl 2-methylbutyrate / Flavis No. 09.409 |
+| 198 | 2 | b | N. CAS 74-93-1 / Methanethiol / Flavis No. 12.003 |
+| 199 | 2 | b | N. CAS 76-49-3 / Bornyl acetate / Flavis No. 09.017 |
+| 200 | 2 | b | N. CAS 7779-65-9 / Isopentyl cinnamate / Flavis No. 09.742 |
+| 201 | 2 | b | N. CAS 7786-44-9 / Nona-2,6-dien-1-ol / Flavis No. 02.049 |
+| 202 | 2 | b | N. CAS 7786-61-0 / 2-Methoxy-4-vinylphenol / Flavis No. 04.009 |
+| 203 | 2 | b | N. CAS 78-35-3 / Linalyl isobutyrate / Flavis No. 09.423 |
+| 204 | 2 | b | N. CAS 78-36-4 / Linalyl butyrate / Flavis No. 09.050 |
+| 205 | 2 | b | N. CAS 78-70-6 / Linalool / Flavis No. 02.013 |
+| 206 | 2 | b | N. CAS 78-93-3 / Butan-2-one / Flavis No. 07.053 |
+| 207 | 2 | b | N. CAS 79-31-2 / 2-Methylpropionic acid / Flavis No. 08.006 |
+| 208 | 2 | b | N. CAS 79-69-6 / 4-(2,5,6,6-Tetramethyl-2-cyclohexenyl)-3-buten-2-one / Flavis No. 07.011 |
+| 209 | 2 | b | N. CAS 8007-35-0 / Terpineol acetate / Flavis No. 09.830 |
+| 210 | 2 | b | N. CAS 80-59-1 / 2-Methylcrotonic acid / Flavis No. 08.064 |
+| 211 | 2 | b | N. CAS 81925-81-7 / 5-Methylhept-2-en-4-one / Flavis No. 07.139 |
+| 212 | 2 | b | N. CAS 821-55-6 / Nonan-2-one / Flavis No. 07.020 |
+| 213 | 2 | b | N. CAS 87-19-4 / Isobutyl salicylate / Flavis No. 09.750 |
+| 214 | 2 | b | N. CAS 87-20-7 / Isopentyl salicylate / Flavis No. 09.751 |
+| 215 | 2 | b | N. CAS 88-69-7 / 2-Isopropylphenol / Flavis No. 04.044 |
+| 216 | 2 | b | N. CAS 89-78-1 / DL-Menthol (racemic) / Flavis No.02.015 |
+| 217 | 2 | b | N. CAS 89-79-2 / Isopulegol / Flavis No. 02.067 |
+| 218 | 2 | b | N. CAS 89-80-5 / trans-Menthone / Flavis No. 07.176 |
+| 219 | 2 | b | N. CAS 89-83-8 / Thymol / Flavis No. 04.006 |
+| 220 | 2 | b | N. CAS 90-05-1 / 2-Methoxyphenol / Flavis No. 04.005 |
+| 221 | 2 | b | N. CAS 91-10-1 / 2,6-Dimethoxyphenol / Flavis No. 04.036 |
+| 222 | 2 | b | N. CAS 93-04-9 / 2-Methoxynaphthalene / Flavis No. 04.074 |
+| 223 | 2 | b | N. CAS 93-16-3 / 1,2-Dimethoxy-4-(prop-1-enyl)benzene / Flavis No. 04.013 |
+| 224 | 2 | b | N. CAS 93-51-6 / 2-Methoxy-4-methylphenol / Flavis No. 04.007 |
+| 225 | 2 | b | N. CAS 93-53-8 / 2-Phenylpropanal / Flavis No. 05.038 |
+| 226 | 2 | b | N. CAS 93-92-5 / 1-Phenethyl acetate / Flavis No. 09.178 |
+| 227 | 2 | b | N. CAS 95-16-9 / Benzothiazole / Flavis No. 15.016 |
+| 228 | 2 | b | N. CAS 95-48-7 / 2-Methylphenol / Flavis No. 04.027 |
+| 229 | 2 | b | N. CAS 95-65-8 / 3,4-Dimethylphenol / Flavis No. 04.048 |
+| 230 | 2 | b | N. CAS 97-62-1 / Ethyl isobutyrate / Flavis No. 09.413 |
+| 231 | 2 | b | N. CAS 98-85-1 / 1-Phenylethan-1-ol / Flavis No. 02.064 |
+| 232 | 2 | b | N. CAS 98-86-2 / Acetophenone / Flavis No. 07.004 |
+| 233 | 2 | b | N. CAS 99-83-2 / alpha-Phellandrene / Flavis No. 01.006 |
+| 234 | 2 | b | N. CAS 99-85-4 / gamma-Terpinene / Flavis No. 01.020 |
+| 235 | 2 | b | N. CAS 99-86-5 / alpha-Terpinene / Flavis No. 01.019 |
+| 236 | 2 | b | *Abies alba* Mill., *A. sibirica* Ledeb.: Pine needle oil CAS 8021-29-2 FEMA 2905 CoE 5 EINECS 294-351-9 |
+| 237 | 2 | b | *Agathosma betulina*, synonyme *Barosma betulina* Bartl. et Wendl.: Buchu leaves oil CAS 68650-46-4 FEMA 2169 CoE 85 EINECS 283-474-3 |
+| 238 | 2 | b | *Allium cepa* L.: Onion absolute CoE 24 / Onion oleoresin CoE 24 / Onion extract CoE 24 / Onion oil CAS 8002-72-0 FEMA 2817 CoE 24 EINECS 232-498-2 / Onion tincture CoE 24 |
+| 239 | 2 | b | *Allium sativum* L.: Garlic oleoresin CAS 8000-78-0 CoE 26 EINECS 232-371-1 / Garlic oil CAS 8000-78-0 FEMA 2503 CoE 26 EINECS 232-371-1 / Garlic tincture CoE 26 / Garlic extract (sb) |
+| 240 | 2 | b | *Althaea officinalis* L.: Althaea tincture CoE 31 |
+| 241 | 2 | b | *Andrographis paniculata* Nees: King of bitter extract CoE 37 |
+| 242 | 2 | b | *Anethum graveolens* L.: Dill herb oil CAS 8006-75-5 FEMA 2383 CoE 42 EINECS 289-790-8 / Dill tincture CoE 42 |
+| 243 | 2 | b | *Angelica sinensis* (Oliv.) Diels: Dong quai tincture |
+| 244 | 2 | b | *Anthemis nobilis* L.: Chamomile flower tincture CoE 48 |
+| 245 | 2 | b | *Apium graveolens* L.: Celery seed oil CAS 8015-90-5 FEMA 2271 CoE 52 EINECS 289-668-4 / Celery tincture CoE 52 |
+| 246 | 2 | b | *Armoracia lapathifolia* Gilib. = *A. rusticana* (Gaertner) B. Meyer et Scherbius: Horseradish tincture CoE 145 |
+| 247 | 2 | b | *Artemisia absinthium* L.: Wormwood tincture CoE 61 |
+| 248 | 2 | b | *Artemisia cina* Berg.: Artemisia wormseeds tincture CoE 63 |
+| 249 | 2 | b | *Artemisia dracunculus* L.: Tarragon oil CAS 8016-88-4 FEMA 3043 CoE 64 EINECS 290-356-5 |
+| 251 | 2 | b | *Astragalus membranaceus* L. = *A. pycnocladus* Boiss.et Haussk. ex Boiss.: Astragalus tincture |
+| 252 | 2 | b | *Bambusa* sp.: tincture |
+| 253 | 2 | b | *Berberis vulgaris* L.: Barberry concentrate CoE 86 / Barberry tincture CoE 86 |
+| 254 | 2 | b | *Boswellia serrata* Roxb. ex Colebr.: Olibanum extract [All animal species] |
+| 255 | 2 | b | *Bupleurum rotundifolium* L.: Hare’s ear tincture |
+| 256 | 2 | b | *Cananga odorata* (Lam.) Hook. et Thoms.: Ylang-ylang oil CAS 8006-81-3 FEMA 3119 CoE 103 EINECS 297-681-1 |
+| 257 | 2 | b | *Capsicum annuum* L., *C. frutescens* L.: Capsicum oleoresin CAS 8023-77-6 FEMA 2234 CoE 108 EINECS 283-256-8 / Paprika oleoresin CAS 84625-29-6 FEMA 2834 CoE 107 EINECS 283-403-6 / Capsicum extract CAS 8023-77-6 FEMA 2233 CoE 108 EINECS 283-256-8 / Capsicum / Paprika tincture CoE 107/108 |
+| 258 | 2 | b | *Carlina acaulis* L.: Carline thistle tincture |
+| 259 | 2 | b | *Carum carvi* L. = *Apium carv*i L.: Caraway seed oil CAS 8000-42-8 FEMA 2238 CoE 112 EINECS 288-921-6 |
+| 260 | 2 | b | *Castanea sativa* Mill.: Chestnut extract |
+| 261 | 2 | b | *Chamomilla recutita* (L.) Rauschert.: Chamomile flower oil CAS 8022-66-2 FEMA 2273 CoE 273 EINECS 282-006-5 |
+| 262 | 2 | b | *Cimicifuga simplex* (Wormsk. ex DC.) Ledeb. = *C. racemosa* (L.) Nutt.: Sarashina shoma tincture |
+| 263 | 2 | b | *Cinnamomum aromaticum* Nees, *C. cassia* Nees ex Blume: Cassia oil CAS 8007-80-5 FEMA 2258 CoE 131 EINECS 284-635-0 |
+| 264 | 2 | b | *Cinnamomum camphora* L.: Camphor oil white CAS 8008-51-3 FEMA 2231 CoE 130 EINECS 294-760-2 / Camphor oil brown CAS 8008-51-3 CoE 130 EINECS 294-760-2 / Camphor oil yellow CAS 8008-51-3 CoE 130 EINECS 294-760-2 |
+| 265 | 2 | b | *Cinnamomum zeylanicum* Bl., *C. verum* J.S. Presl: Cinnamon bark oil CAS 8015-91-6 FEMA 2291 CoE 133 EINECS 283-479-0 / Cinnamon leaf oil CAS 8015-91-6 FEMA 2292 CoE 133 EINECS 284-635-0 / Cinnamon tincture CoE 133 |
+| 266 | 2 | b | *Citrus aurantiifolia* (Christm.) Swingle: Lime oil expressed CAS 8008-26-2 FEMA 2631 CoE 141 EINECS 290-010-3 / Lime oil expressed terpeneless CAS 68916-84-7 FEMA 2632 CoE 141 / Lime oil distilled CAS 8008- 26-2 CoE 141 EINECS 290-010-3 / Lime essence oil CoE 141 |
+| 267 | 2 | b | *Citrus aurantium* L. *var myrtifolia* Ker-Gawl. = *C. aurantium* L. spp. Amara var. pumilia: Bitter orange extract of whole fruit CoE 138 |
+| 268 | 2 | b | *Citrus aurantium* L.: Petitgrain bigarade oil CAS 8014- 17-3 FEMA 2855 CoE 136 EINECS 283-881-6 |
+| 269 | 2 | b | *Citrus limon* (L.) Burm.: Lemon extract CAS 84929-31-7 FEMA 2623 CoE 139 / Lemon oil distilled CAS 8008-56-8 CoE 139 EINECS 284-515-8 / Lemon oil expressed CAS 84929-31-7 FEMA 2625 CoE 139 EINECS 284-515-8 |
+| 270 | 2 | b | *Citrus reticulata* Blanco: Mandarin oil CAS 8008-31-9 FEMA 2657 CoE 142 |
+| 271 | 2 | b | *Citrus sinensis* (L.) Pers. = *C. aurantium* L. var. dulcis: Orange terpenes CAS 8028-48-6 CoE 143 EINECS 232- 433-8 / Orange oil cold pressed CAS 8028-48-6 FEMA 2825 CoE 143 EINECS 232-433-8 / Orange oil distilled CAS 68606-94- 0 FEMA 2821 CoE 143 EINECS 304-454-3 / Orange oil terpeneless CAS 8008-57-9 FEMA 2822/2826 CoE 143 EINECS 232-433-8 |
+| 272 | 2 | b | *Coriandrum sativum* *L.*: Coriander oil CAS 8008-52-4 FEMA 2334 CoE 154 EINECS 283-880-0 / extract CAS 8008-52-4 FEMA 2334 CoE 154 EINECS 283-880-0 / Coriander leaf oil CoE 154 |
+| 273 | 2 | b | *Crataegus oxyacantha* L.p.p. et auct.: Hawthorne tincture CoE 156 |
+| 274 | 2 | b | *Cuminum cyminum* L.: Cumin oil CAS 8014-13-9 FEMA 2340, 2343 CoE 161 EINECS 283-881-6 |
+| 275 | 2 | b | *Curcuma longa* L.: Turmeric extract CAS 8024-37-1 FEMA 3086 CoE 163 EINECS 283-882-1 / Turmeric oleoresin CAS 84775-52-0 FEMA 3087 CoE 163 EINECS 283-882-1 / Turmeric oil CAS 8024-37-1 FEMA 3085 CoE 163 EINECS 283-882-1 / Turmeric tincture CoE 163 |
+| 276 | 2 | b | *Cymbopogon citratus* (DC.) Staph = *C. flexuosus* L.: Lemongrass oil CAS 8007-02-1 FEMA 2624 CoE 38 EINECS 289-752-0 |
+| 277 | 2 | b | *Cymbopogon nardus* (L.) W. Wats.: Citronella oil CAS 8000-29-1 FEMA 2308 CoE 39 EINECS 289-753-6 |
+| 278 | 2 | b | *Cynara scolymus* L.: Artichoke extract CoE 565 / Artichoke tincture CoE 565 |
+| 279 | 2 | b | *Cytisus scoparius* (L.) Link: Common broom tincture CoE 170 |
+| 280 | 2 | b | *Echinacea angustifolia* DC.: Blacksamson echinacea tincture |
+| 281 | 2 | b | *Echinacea purpurea* (L.) Moench.: Echinacea tincture |
+| 282 | 2 | b | *Elettaria cardamomum* (L.) Maton: Cardamom oil CAS 85940-32-5 FEMA 2240 CoE 180 EINECS 288-922-1 |
+| 283 | 2 | b | *Eleutherococcus senticosus* Rupr. et Maxim. = *Acanthopanax s*. Harms: Taiga root extract / Taiga root tincture |
+| 284 | 2 | b | *Equisetum arvense* L.: Horsetail tincture |
+| 285 | 2 | b | *Eschscholzia californica* Cham.: California poppy tincture |
+| 286 | 2 | b | *Eucalyptus globulus* Labill.: Eucalyptus oil CAS 8000-48-4 FEMA 2466 CoE 185 EINECS 283-406-2 / Eucalyptus tincture CoE 185 |
+| 287 | 2 | b | *Eugenia caryophyllus* (C. Sprengn.) Bull. = *Caryophyllus aromaticum* L. = *Syzygium aromaticum* L.: Clove leaf oil CAS 8000-34-8 FEMA 2325 CoE 188 EINECS 284-638-7 / Clove stem oil CAS 8000-34-8 FEMA 2328 CoE 188 / Clove tincture CoE 188 / Clove bud oil CAS 8000-34-8 FEMA 2323 CoE 188 EINECS 284-638-7 |
+| 288 | 2 | b | *Ferula assa-foetida* L.: Asafoetida extract / Asafoetida oil CAS 9000-04-8 FEMA 2108 CoE 196 |
+| 289 | 2 | b | *Filipendula ulmaria* (L.) Maxim.: Dropwort tincture CoE 199 |
+| 290 | 2 | b | *Foeniculum vulgare* Mill.: Fennel oil bitter CAS 8006-84-6 CoE 201 EINECS 283-414-6 / Fennel oil sweet CAS 8006-84-6 FEMA 2483 CoE 200 EINECS 282-892-3 / Fennel tincture CoE 200/201 |
+| 291 | 2 | b | *Fucus vesiculosus* L.: Algues absolute CAS 68917-51-1 CoE 206 EINECS 283-633-7 |
+| 292 | 2 | b | *Gaultheria procumbens* L.: Wintergreen oil CAS 90045-28-6 FEMA 3113 CoE 211 EINECS 289-888-0 |
+| 293 | 2 | b | *Gentiana lutea* L. = *G. purpurea* L.: Gentian tincture CoE 214 |
+| 294 | 2 | b | *Ginkgo biloba* L.: Ginkgo extract / Ginkgo tincture [All species] |
+| 295 | 2 | b | *Glycyrrhiza glabra* L.: Licorice tincture CoE 218 / Licorice extract powder CAS 68916-91-6 FEMA 2629 CoE 218 EINECS 272-837-1 / Licorice extract (wb) CAS 97676-23-8 FEMA 2628 CoE 218 EINECS 272-837-1 |
+| 296 | 2 | b | *Gymnostemma pentaphyllum* Makino: Immortality herb tincture |
+| 297 | 2 | b | *Harpagophytum procumbens* DC.: Devil’s claw / grapple extract / Devil’s claw / grapple tincture |
+| 298 | 2 | b | *Hedera helix* L.: Common ivy extract |
+| 299 | 2 | b | *Helianthus annuus* L.: Sunflower absolute / Sunflower oil / Sunflower tincture |
+| 300 | 2 | b | *Humulus lupulus* L.: Hop. Tincture CoE 233 |
+| 301 | 2 | b | *Hypericum perforatum* L.: St. John’s wort tincture CoE 234 |
+| 302 | 2 | b | *Illicium verum*Hook*, Anisum stellatum*: Anise star oil terpenless CAS 8007-70-3 CoE 238 EINECS 283-518-1 / Anise star tincture CoE 238 / Anise star terpenes CoE 238 |
+| 303 | 2 | b | *Inula helenium* L.: Elecampane root tincture CoE 240 |
+| 304 | 2 | b | *Juniperus communis* L.: Juniper tincture CoE 249 / Juniper berry oil CAS 8002-68-4 FEMA 2604 CoE 249 EINECS 283-268-3 / Juniper branches oil CAS 8012-91-7 CoE 249 EINECS 283-268-3 |
+| 305 | 2 | b | *Juniperus mexicana* Schiede: Cedarwood Texas oil |
+| 306 | 2 | b | *Laurus nobilis* L.: Laurel leaves oil CAS 8002-41-3 CoE 255 EINECS 283-272-5 / Laurel tincture CoE 255 |
+| 307 | 2 | b | *Lavandula angustifolia* Mill., *L. angustifolia* x *L. latifolia*: Lavender oil CAS 8000-28-0 FEMA 2622 CoE 257 EINECS 289-995-2 / Lavender tincture CoE 257 |
+| 308 | 2 | b | *Linum usitatissimum* L.: Linseed tincture CoE 263 |
+| 309 | 2 | b | *Litsea cubeba* Pers.: Litsea cubeba berry oil CAS 68855-99-2 FEMA 3846 CoE 491 EINECS 290-018-7 |
+| 310 | 2 | b | *Lythrum salicaria* L.: Purple loosestrife tincture |
+| 311 | 2 | b | *Matricaria recutita.:* extract |
+| 312 | 2 | b | *Melaleuca alternifolia* Cheel.: Tea tree oil CAS 68647-73-4 FEMA 3902 CoE 275 EINECS 285-377-1 |
+| 313 | 2 | b | *Melaleuca cajuputi* Powell = *M. leucadendron* L.: Melaleuca cajuputi oil CoE 276 |
+| 314 | 2 | b | *Melaleuca viridiflora* Soland ex Gaertn.: Niaouli oil |
+| 315 | 2 | b | *Melissa officinalis* L.: Balm leaves oil CAS 8014-71-9 FEMA 2113 CoE 280 EINECS 282-007-0 / Melissa balm tincture CoE 280 |
+| 316 | 2 | b | *Melissa officinalis* L.: Balm leaves extract CAS 84082-61-1 FEMA 2112 CoE 280 EINECS 282-007-0 |
+| 317 | 2 | b | *Mentha arvensis* L.: Mentha arvensis oil CAS 68917-18-0 CoE 492 EINECS 290-058-5 |
+| 318 | 2 | b | *Mentha spicata* L.: Spearmint oil native CAS 8008- 79-5 FEMA 3032 CoE 286 (=CoE CoE 284b, 285a, 285c) EINECS 283-656-2 / Spearmint oil terpeneless CAS 8008-79-5 CoE 285 EINECS 283-656-2 |
+| 319 | 2 | b | *Mentha x piperita* L. = *M. aquatica* x *M. spicata* L.: Peppermint oil CAS 8006-90-4 FEMA 2848 CoE 282 EINECS 308-770-2 / Peppermint tincture CoE 282 |
+| 320 | 2 | b | *Momordica charantia* L.: Bitter melon tincture |
+| 321 | 2 | b | *Myristica fragrans* Houtt.: Nutmeg oil CAS 8008-45-5 FEMA 2793 CoE 296 EINECS 282-013-3 / Nutmeg oleoresin CAS 84082-68-8 CoE 296 EINECS 282-013-3 |
+| 322 | 2 | b | *Myroxylon balsamum* (L.) Harms *var. pereirae*: / Balsam Peru oil CAS 8007-00-9 FEMA 2117 CoE 298 EINECS 232-352-8 |
+| 323 | 2 | b | *Ocimum basilicum* L.: Basil tincture CoE 308 |
+| 324 | 2 | b | *Olea europaea* L.: Olive extract |
+| 325 | 2 | b | *Origanum majorana* L. = *Majorana hortensis* Moench.: Marjoram oil sweet CAS 8015-01-8 FEMA 2663 CoE 316 EINECS 282-004-4 |
+| 327 | 2 | b | *Origanum vulgare*L., *Lippia* ssp.: Oregano oil CoE 317 / Oregano tincture CoE 317 |
+| 328 | 2 | b | *Paeonia lactiflora* Pall. = *P. albiflora* Pall.: Chinese peony tincture |
+| 329 | 2 | b | *Panax ginseng* C. A. Mey.: Ginseng tincture CoE 318 |
+| 330 | 2 | b | *Passiflora edulis Sims. = P. incarnata L.: Passionfruit tincture CoE 321; Passionfruit extract (sb)3F[1] CoE 321* |
+| 331 | 2 | b | *Pelargonium graveolens* L’Herit. ex Ait.: Geranium rose oil CAS 8000-46-2 FEMA 2508 CoE 324 EINECS 290-140-0 |
+| 332 | 2 | b | *Petroselinum sativum* Hoffm. = *P. crispum* Mill. = *P. hortense* L.: Parsley leaf oil CAS 8000-68-8 FEMA 2836 CoE 326 EINECS 281-677-1 / Parsley seed oil CAS 8000-68-8 CoE 326 EINECS 281-677-1 / Parsley tincture CoE 326 |
+| 333 | 2 | b | *Peumus boldus* Mol.: Boldo absolute CoE 328 / Boldo oil CoE 328 |
+| 334 | 2 | b | *Pimenta dioica* L. Merr. = *P. officinalis* Lind L.: Allspice oil CAS 8006-77-7 FEMA 2018 CoE 335 EINECS 284-540-4 |
+| 335 | 2 | b | *Pimpinella anisum* L.: Anise oil CAS 84775- 42-8 FEMA 2094 CoE 336 EINECS 283-872-7 / Anise tincture CoE 336 |
+| 336 | 2 | b | *Pinus pinaster* Soland.: Pine tincture |
+| 337 | 2 | b | *Pinus spp.*, e.g. *P. sylvestris* L.: Pine oil white CAS 8002-09-3 CoE 340 |
+| 338 | 2 | b | *Pinus spp.*, e.g. *P. sylvestris* L.: Pine tincture CoE 340 |
+| 339 | 2 | b | *Piper nigrum* L.: Pepper absolute black CAS 8006-82-4 CoE 347 EINECS 284-524-7 / Pepper oil black CAS 8006-82-4 FEMA 2845 CoE 347 EINECS 284-524-7 / Pepper oil white CAS 8006-82-4 FEMA 2851 CoE 347 EINECS 284-524-7 / Pepper oleoresin / extract black CAS 84929-41-9 FEMA 2846 CoE 347 EINECS 284-524-7 / Pepper oleoresin white CAS 84929-41-9 FEMA 2852 CoE 347 EINECS 284-524-7 |
+| 340 | 2 | b | *Pogostemon cablin* (Blanco) Benth.: Patchouli oil CAS 8014-09- 3 FEMA 2838 CoE 353 EINECS 282-493-4 |
+| 341 | 2 | b | *Potentilla erecta* L.; synonyme Potentilla tormentilla Stokes: Tormentill tincture CoE 493 |
+| 342 | 2 | b | *Punica granatum* L.: Pomegranate bark extract CAS 84961-57-9 FEMA 2918 CoE 381 |
+| 343 | 2 | b | *Quercus robur* L., Q. *pedunculata* Ehrh.: Oak wood english cresote / extract CAS 71011-28-4 CoE 390 EINECS 275-129-0 |
+| 344 | 2 | b | *Quillaja saponaria* Molina: Quillaia extract (wb) CoE 391 |
+| 345 | 2 | b | *Rosa canina* L.: Rose tincture CoE 403 |
+| 346 | 2 | b | *Rosmarinus officinalis* L.: Rosemary oil CAS 8000-25-7 FEMA 2992 CoE 406 EINECS 283-291-9 / Rosemary oleoresin / Rosemary extract CAS 84604-14- 8 CoE 406 EINECS 283-291-9 / Rosemary tincture CoE 406 |
+| 347 | 2 | b | *Rubus spp.*, (e.g. *Rubus fructicosus* L.): Blackberry tincture CoE 408 |
+| 348 | 2 | b | *Salix alba* L.: White willow extract / White willow tincture |
+| 349 | 2 | b | *Salvia lavandulifolia* Vahl: Spanish sage oil CAS 8016- 65-7 FEMA 3003 CoE 413 |
+| 350 | 2 | b | *Salvia officinalis* L.: Sage oil CAS 8022-56-8 FEMA 3001 CoE 414 EINECS 283-291-0 / Sage tincture CoE 414 |
+| 351 | 2 | b | *Salvia sclarea* L.: Clary sage oil CAS 8016-63-5 FEMA 2321 CoE 415 EINECS 283-911-8 |
+| 352 | 2 | b | *Sambucus canadensis*L., *S. nigra* L.: Elder flowers / Elderberry tincture CoE 417 |
+| 353 | 2 | b | *Satureja hortensis* L.: Savory summer oil CAS 8016-68-0 FEMA 3013 CoE 425 EINECS 283-922-8 / Savory summer tincture CoE 425 |
+| 354 | 2 | b | *Schinopsis Balansae:*quebracho colorado condensed tannins extract CAS 1401-55-04 |
+| 355 | 2 | b | *Schisandra chinensis* (Turcz.) Baill.: Omicha tincture |
+| 356 | 2 | b | *Silybum marianum* (L.) Gaertn. = *Carduus marianus* L.: Milk thistle extract CoE 551 / Milk thistle tincture CoE 551 |
+| 357 | 2 | b | *Solidago virgaurea* L.: Goldenrot tincture |
+| 358 | 2 | b | *Stevia rebaudiana* (Bertoni) Hemsl.: Stevia extract CoE 552 |
+| 359 | 2 | b | *Tabebuia impetiginosa* (Mart. ex DC.) Toledo: Pau d’arco tincture |
+| 360 | 2 | b | *Tanacetum vulgare* L.: Tansy tincture CoE 446 / Tansy extract (wb) |
+| 361 | 2 | b | *Taraxacum officinale* Wiggers: Dandelion root solid extract CAS 68990-74-9 FEMA 2358 CoE 447 EINECS 273-624-6 / Dandelion leaves solid extract CoE 447 / Dandelion fluid extract CAS 68990-74-9 FEMA 2357 CoE 447 EINECS 273-624-6 / Dandelion tincture CAS 68990-74-9 FEMA 2357 EINECS 273-624-6 |
+| 362 | 2 | b | *Thea sinensis* L. = *Camellia thea* Link. = *Camellia sinensis* (L.) O. Kuntze: Tea extract CAS 84650-60-2 CoE 451 EINECS 283-519-7 |
+| 363 | 2 | b | *Theobroma cacao* L.: Cocoa absolute CoE 452 / Cocoa extract CAS 84649-99-0 CoE 452 EINECS 283-460-6 |
+| 364 | 2 | b | *Thymus capitatus* Hoffm. & Link. = *Coridothymus capitatus* L.: Thymus, Origanum oil CAS 8007-11-2 FEMA 2828 CoE 454 EINECS 290-371-1 |
+| 365 | 2 | b | *Thymus mastichina* L.: Spanish marjoram oil CAS 8016-33-9 EINECS 284-294-8 |
+| 366 | 2 | b | *Thymus serpyllum* L.: Wild thyme tincture CoE 455 |
+| 367 | 2 | b | *Thymus vulgaris* L., *T.* *zygis* L.: Thyme oil CAS 8007- 46-3 FEMA 3064 CoE 456/457 EINECS 284-535-7 / oleoresin CAS 8007-46-3 CoE 456/457 EINECS 284-535-7 / Thyme oleoresin red CAS 8007- 46-3 CoE 456/457 EINECS 284- 535-7 / Thyme oleoresin grey CoE / Thyme oil red CAS 8007-46- 3 CoE 456 EINECS 284-535-7 / Thyme oil white CAS 8007-46-3 FEMA 3065 CoE 457 EINECS 284-535-7 / Thyme extract / Thyme tincture CoE 456/457 |
+| 368 | 2 | b | *Trachyspermum ammi* (L.) Sprag. et Turr.: Ajowan oil |
+| 369 | 2 | b | *Trigonella foenum-graecum* L.: Fenugreek absolute CAS 84625-40-1 FEMA 2486 CoE 460 EINECS 283-415-1 / Fenugreek extract CAS 84625-40-1 FEMA 2485 CoE 460 EINECS 283-415-1 / Fenugreek oleoresin CAS 84625-40-1 FEMA 2486 CoE 460 EINECS 283-415-1 / Fenugreek tincture CoE 460 |
+| 370 | 2 | b | *Urtica dioica* L.: Common nettle extract CoE 468 |
+| 371 | 2 | b | *Urtica urens* L.: Dwarf nettle tincture |
+| 372 | 2 | b | *Vaccinium myrtillus* L.: Blueberry tincture CoE 469 |
+| 373 | 2 | b | *Valeriana officinalis* L.: Valerian root extract CAS 92927-02-1 FEMA 3099 CoE 473 |
+| 374 | 2 | b | *Vanilla planifolia* G. Jacks. = *V. fragrans* Salisb.: Vanilla extract CAS 8024-06-4 FEMA 3105 CoE 474 EINECS 283-521-8 / Vanilla tincture CoE 474 |
+| 375 | 2 | b | *Viburnum prunifolium* L.: Black snow ball tincture CoE 480 |
+| 376 | 2 | b | *Vitex agnus-castus* L.: Lilac chastetree tincture / Lilac chastetree extract |
+| 377 | 2 | b | *Vitis vinifera* L.: Grape skin extract CoE 485 |
+| 378 | 2 | b | *Withania somnifera* (L.) Dunal. = *Physalis somnifera* Link: Ashwagandha tincture |
+| 379 | 2 | b | *Yucca mohavensis* Sarg. = *Y. schidigera* Roezl ex Ortgies |
+| 380 | 2 | b | *Zingiber officinale* Rosc.: Ginger oleoresin CAS 84696-15-1 FEMA 2523 CoE 489 EINECS 283-634-2 / Ginger oil CAS 8007-08-7 FEMA 2522 CoE 489 EINECS 283-634-2 / Ginger tincture CoE 489 |
+
+##### b. Sostanze aromatizzanti autorizzate per cani e gatti
+
+| Numero di ordine | Categoria | Gruppo funzionale | Denominazione chimica |
+|---|---|---|---|
+| 1 | 2 | 3 | 4 |
+| 382 | 2 | b | N. CAS 108-99-6 / picoline beta (3-methylpyridine) / Flavis No. 14.135 |
+| 383 | 2 | b | N. CAS 109-73-9 / Butylamine / Flavis No. 11.003 |
+| 384 | 2 | b | N. CAS 110-42-9 / Methyl decanoate / Flavis No. 09.251 |
+| 385 | 2 | b | N. CAS 1193-79-9 / 2-Acetyl-5-methylfuran / Flavis No. 13.083 |
+| 386 | 2 | b | N. CAS 122-70-3 / Phenethyl propionate / Flavis No. 09.137 |
+| 388 | 2 | b | N. CAS 2363-89-5 / Oct-2-enal / Flavis No. 05.060 |
+| 389 | 2 | b | N. CAS 23787-80-6 / 2-Acetyl-3-methylpyrazine / Flavis No. 14.082 |
+| 391 | 2 | b | N. CAS 30086-02-3 / 3,5-Octadiene-2-one / Flavis No. 07.247 |
+| 392 | 2 | b | N. CAS 3913-71-1 / Dec-2-enal / Flavis No. 05.076 |
+| 393 | 2 | b | N. CAS 3913-85-7 / Dec-2-enoic acid / Flavis No. 08.073 |
+| 395 | 2 | b | N. CAS 505-57-7 / 2-Hexenal; hex-2-enal / Flavis No. 05.189 |
+| 396 | 2 | b | N. CAS 534-22-5 / 2-Methylfuran / Flavis No. 13.030 |
+| 397 | 2 | b | N. CAS 541-31-1 / 3-Methylbutane-1-thiol / Flavis No. 12.171 |
+| 398 | 2 | b | N. CAS 7367-88-6 / Ethyl dec-2-enoate / Flavis No. 09.283 |
+| 400 | 2 | b | N. CAS 76649-16-6 / Ethyl dec-4-enoate / Flavis No. 09.284 |
+| 404 | 2 | b | *Arctium majus* Bernh. = *A. lappa* L.: Great burdock extract CoE 57 |
+| 405 | 2 | b | *Echinacea angustifolia* DC.: Blacksamson echinacea extract |
+| 406 | 2 | b | *Echinacea purpurea* (L.) Moench.: Echinacea absolute / Echinacea extract |
+| 407 | 2 | b | *Garcinia cambogia* Desrouss.: Garcinia extract |
+| 408 | 2 | b | *Helianthus annuus* L.: Sunflower extract |
+| 409 | 2 | b | *Levisticum officinale* Koch: Lovage root oil CAS 8016-31-7 FEMA 2651 CoE 261 EINECS 284-292-7 |
+| 410 | 2 | b | *Panax ginseng* C. A. Mey.: Ginseng extract CoE 318 |
+| 411 | 2 | b | *Plantago ovata* L.: Fleawort absolute |
+
+##### c. Sostanze aromatizzanti autorizzate per tutte le specie animali ad eccezione dei pesci
+
+| Numero di ordine | Categoria | Gruppo funzionale | Denominazione chimica |
+|---|---|---|---|
+| 1 | 2 | 3 | 4 |
+| 412 | 2 | b | N. CAS 97-53-0 / Eugenol / Flavis No. 04.003 |
+
+## 3 Categoria 3: additivi nutrizionali
+
+### 3.1 Gruppo funzionale a: vitamine, provitamine e sostanze chimicamente definite ad effetto analogo
+
+| N. d’identificazione | Cate-goria | Gruppo funzio-nale | Additivo | Denominazione chimica, descrizione | Specie animale o categoria di animali | Età massima gg. = giorni mm. = mesi | Tenore massimo per kg di alimento completo con un’umidità del 12 % | Altre disposizioni |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| 3a672a | 3 | a | Acetato di retinile o Vitamina A | Ossido di trifenilfosfina (TPPO): ≤ 100 mg/ kg Caratterizzazione della sostanza attiva: acetato di retinile C<sub>22</sub>H<sub>32</sub>O<sub>2</sub> Numero CAS: 127-47-9 In forma solida, prodotta mediante sintesi chimica. Criteri di purezza: min. 95 % (min. 2,76 MUI/g). Metodi di analisi: Per la determinazione della vitamina A nell’additivo per alimenti per animali: cromatografia su strato sottile e rivelatore UV (TLC-UV) (Farmacopea europea 6<sup>a</sup> edizione, monografia 0217)[^40]. Per la determinazione della vitamina A nelle premiscele e negli alimenti per animali: cromatografia liquida ad alta prestazione a fase inversa (RP‑HPLC) con rivelatore UV o a fluorescenza | Suinetti (lattanti e svezzati) |  | 16 000 | L’additivo è incorporato negli alimenti per animali mediante premiscela. L’acetato di retinile può essere immesso sul mercato e impiegato come additivo sotto forma di un preparato. Per quanto riguarda il contenuto, come indicato sull’etichetta, deve essere usata la seguente equivalenza: 1UI = 0,344 μg di acetato di retinile. La miscela di acetato di retinile, palmitato di retinile o propionato di retinile non deve superare il tenore massimo per specie e categoria. Nelle istruzioni per l’uso dell’additivo e della premiscela indicare le condizioni di conservazione e di stabilità. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione. |
+|  |  |  |  |  | Suini da ingrasso |  | 6 500 |  |
+|  |  |  |  |  | Scrofe |  | 12 000 |  |
+|  |  |  |  |  | Altri suini |  | – |  |
+|  |  |  |  |  | Polli e specie avicole minori | ≤ 14 gg. | 20 000 |  |
+|  |  |  |  |  |  | > 14 gg. | 10 000 |  |
+|  |  |  |  |  | Tacchini | ≤ 28 gg. | 20 000 |  |
+|  |  |  |  |  |  | > 28 gg. | 10 000 |  |
+|  |  |  |  |  | Altro pollame |  | 10 000 |  |
+|  |  |  |  |  | Vacche da latte e vacche da riproduzione |  | 9 000 |  |
+|  |  |  |  |  | Vitelli da allevamento | 4 mm. | 16 000 |  |
+|  |  |  |  |  | Altri vitelli e vacche |  | 25 000 |  |
+|  |  |  |  |  | Agnelli e capretti da allevamento | ≤ 2 mm. | 16 000 |  |
+|  |  |  |  |  |  | > 2 mm. | 25 000 |  |
+|  |  |  |  |  | Bovini, ovini e caprini da ingrasso |  | 10 000 |  |
+|  |  |  |  |  | Altri bovini, ovini e caprini |  | – |  |
+|  |  |  |  |  | Mammiferi |  | Solo negli alimenti d’allattamento: 25 000 |  |
+|  |  |  |  |  | Altre specie animali |  | – |  |
+| 3a672b | 3 | a | Palmitato di retinile o Vitamina A | Ossido di trifenilfosfina (TPPO): ≤ 100 mg/ kg di additivo Caratterizzazione della sostanza attiva: palmitato di retinile C<sub>36</sub>H<sub>60</sub>O<sub>2</sub> Numero CAS: 79-81-2 In forma solida e liquida, prodotta mediante sintesi chimica: min. 90 % o 1,64 MUI/g. Metodi di analisi: Per la determinazione della vitamina A nell’additivo per alimenti per animali: cromatografia su strato sottile e rivelatore UV (TLC-UV) (Farmacopea europea 6<sup>a</sup> edizione, monografia 0217)[^41]. Per la determinazione della vitamina A nelle premiscele e negli alimenti per animali: cromatografia liquida ad alta prestazione a fase inversa <br>(RP- HPLC) con rivelatore UV o a fluorescenza. Allegato 9 della presente ordinanza. | Suinetti (lattanti e svezzati) |  | 16 000 | L’additivo è incorporato negli alimenti per animali mediante premiscela. Il palmitato di retinile può essere immesso sul mercato e impiegato come additivo sotto forma di un preparato. Per quanto riguarda il contenuto, come indicato sull’etichetta, deve essere usata la seguente equivalenza: 1UI = 0,5458 μg di palmitato di retinile. La miscela di acetato di retinile, palmitato di retinile o propionato di retinile non deve superare il tenore massimo per specie e categoria. Nelle istruzioni per l’uso dell’additivo e della premiscela indicare le condizioni di conservazione e di stabilità. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione. |
+|  |  |  |  |  | Suini da ingrasso |  | 6 500 |  |
+|  |  |  |  |  | Scrofe |  | 12 000 |  |
+|  |  |  |  |  | Altri suini |  | – |  |
+|  |  |  |  |  | Polli e specie avicole minori | ≤ 14 gg. | 20 000 |  |
+|  |  |  |  |  |  | > 14 gg. | 10 000 |  |
+|  |  |  |  |  | Tacchini | ≤ 28 gg | 20 000 |  |
+|  |  |  |  |  |  | > 28 gg. | 10 000 |  |
+|  |  |  |  |  | Altro pollame |  | 10 000 |  |
+|  |  |  |  |  | Vacche da latte e vacche da riproduzione |  | 9 000 |  |
+|  |  |  |  |  | Vitelli da allevamento | 4 mm. | 16 000 |  |
+|  |  |  |  |  | Altri vitelli e vacche |  | 25 000 |  |
+|  |  |  |  |  | Agnelli e capretti da allevamento | ≤ 2 mm. | 16 000 |  |
+|  |  |  |  |  |  | > 2 mm. | – |  |
+|  |  |  |  |  | Bovini, ovini e caprini da ingrasso |  | 10 000 |  |
+|  |  |  |  |  | Altri bovini, ovini e caprini |  | – |  |
+|  |  |  |  |  | Mammiferi | – | Solo negli alimenti d’allattamento: 25 000 |  |
+|  |  |  |  |  | Altre specie animali |  | – |  |
+| 3a672c | 3 | a | Propionato di retinile o Vitamina A | Ossido di trifenilfosfina (TPPO): ≤ 100 mg/ kg di additivo Caratterizzazione della sostanza attiva: propionato di retinile C<sub>23</sub>H<sub>34</sub>O<sub>2</sub> Numero CAS: 7069-42-3 In forma liquida, prodotta mediante sintesi chimica: min. 95 % o 2,64 MIU/g. Metodi di analisi: Per la determinazione della vitamina A nell’additivo per alimenti per animali: cromatografia su strato sottile e rivelatore UV (TLC-UV) (Farmacopea europea 6<sup>a</sup> edizione, monografia 0217)[^42]. Per la determinazione della vitamina A nelle premiscele e negli alimenti per animali: cromatografia liquida ad alta prestazione a fase inversa <br>(RP- HPLC) con rivelatore UV o a fluorescenza. Allegato 9 della presente ordinanza. | Suinetti (lattanti e svezzati) |  | 16 000 | L’additivo è incorporato negli alimenti per animali mediante premiscela. Il propionato di retinile può essere immesso sul mercato e impiegato come additivo sotto forma di un preparato. Per quanto riguarda il contenuto, come indicato sull’etichetta deve essere usata la seguente equivalenza: 1UI = 0,3585 μg di propionato di retinile. La miscela di acetato di retinile, palmitato di retinile o propionato di retinile non deve superare il tenore massimo per specie e categoria. <br><br> Nelle istruzioni per l’uso dell’additivo e della premiscela indicare le condizioni di conservazione e di stabilità. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione. |
+|  |  |  |  |  | Suini da ingrasso |  | 6 500 |  |
+|  |  |  |  |  | Scrofe |  | 12 000 |  |
+|  |  |  |  |  | Altri suini |  | – |  |
+|  |  |  |  |  | Polli e specie avicole minori | ≤ 14 gg. | 20 000 |  |
+|  |  |  |  |  |  | >14 gg. | 10 000 |  |
+|  |  |  |  |  | Tacchini | ≤ 28 gg. | 20 000 |  |
+|  |  |  |  |  |  | > 28 gg. | 10 000 |  |
+|  |  |  |  |  | Altro pollame |  | 10 000 |  |
+|  |  |  |  |  | Vacche da latte e vacche da riproduzione |  | 9 000 |  |
+|  |  |  |  |  | Vitelli da allevamento | 4 mm. | 16 000 |  |
+|  |  |  |  |  | Altri vitelli e vacche |  | 25 000 |  |
+|  |  |  |  |  | Agnelli e capretti da allevamento | ≤ 2 mm. | 16 000 |  |
+|  |  |  |  |  |  | > 2 mm. | – |  |
+|  |  |  |  |  | Bovini, ovini e caprini da ingrasso |  | 10 000 |  |
+|  |  |  |  |  | Altri bovini, ovini e caprini |  | – |  |
+|  |  |  |  |  | Mammiferi |  | Solo negli alimenti d’allatta-mento: 25 000 |  |
+|  |  |  |  |  | Altre specie animali |  | – |  |
+| 3a160(a) | 3 | a | Beta-carotene | Ossido di trifenilfosfina (TPPO): ≤ 100 mg/ kg di additivo C<sub>40</sub>H<sub>56<br></sub> Numero CAS: 7235-40-7, in forma solida, prodotta mediante fermentazione o sintesi chimica. Ceppi usati per la fermentazione: *Blakeslea trispora* Thaxter slant XCPA 07-05-1 (CGMCC(1) 7.44) e XCPA 07‑05-2 (CGMCC 7.45). Criteri di purezza: – (Tenore) min. 96 % del totale dei coloranti (sostanza secca) espressi come beta-carotene.– Carotenoidi diversi dal beta-carotene ≤ 3 % del totale dei coloranti. Metodo di analisi: Per la determinazione di beta-carotene nell’additivo per alimenti per animali: metodo spettrofotometrico (Farmacopea europea 1069[^43]). Per la determinazione di beta-carotene nelle premiscele e negli alimenti per animali: cromatografia liquida ad alta prestazione a fase inversa <br>(RP-HPLC) con rivelatore UV. | Tutte |  | – | Il beta-carotene può essere immesso sul mercato e utilizzato come additivo sotto forma di un preparato. <br><br><br> Negli alimenti d’allattamento per vitelli si raccomanda un tenore massimo di 50 mg di beta-carotene/kg di alimenti d’allattamento. Nelle istruzioni per l’uso dell’additivo e della premiscela indicare le condizioni di conservazione e di stabilità. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio durante la manipolazione. |
+| 3a671 | 3 | a | Colecalciferolo o Vitamina D<sub>3</sub> | Colecalciferolo C<sub>27</sub>H<sub>44</sub>O Numero CAS: 67-97-0 Colecalciferolo in forma solida e di resina, prodotto per sintesi chimica. <br><br> Criteri di purezza: min. 80 % (colecalciferolo e precolecalciferolo) e max. 7 % (tachisterolo) | Suini |  | 2000 UI 0,05 mg | La vitamina D<sub>3</sub> può essere immessa sul mercato e utilizzata come additivo costituito da un preparato. L’additivo va incorporato negli alimenti per animali sotto forma di premiscela. Nelle istruzioni per l’uso dell’additivo e delle premiscele indicare le condizioni di conservazione e stabilità. Tenore massimo della combinazione di 25-idrossicolecalciferolo e colecalciferolo per kg di alimento completo per animali: – ≤ 0,125 mg (1) (equivalenti a 5000 UI di vitamina D<sub>3</sub>) per i polli da ingrasso e i tacchini da ingrasso; – ≤ 0,080 mg per altro pollame; – ≤ 0,050 mg per i suini. Non è consentito l’uso simultaneo di vitamina D<sub>2</sub>. Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative atte ad affrontare gli effetti molto pericolosi derivanti dall’inalazione di vitamina D<sub>3</sub> per gli utilizzatori dell’additivo e delle premiscele. Laddove i rischi associati a tali effetti molto pericolosi non possano essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, comprendenti mezzi di protezione dell’apparato respiratorio. |
+|  |  |  |  |  | Sostituti del latte per suinetti |  | 10000 UI 0,25 mg |  |
+|  |  |  |  |  | Bovini |  | 4000 UI 0,1 mg |  |
+|  |  |  |  |  | Sostituti del latte per vitelli |  | 10000 UI 0,25 mg |  |
+|  |  |  |  |  | Ovini |  | 4000 UI 0,1 mg |  |
+|  |  |  |  |  | Polli da ingrasso |  | 5000 UI 0,125 mg |  |
+|  |  |  |  |  | Tacchini |  | 5000 UI 0,125 mg |  |
+|  |  |  |  |  | Altro pollame |  | 3200 UI 0,080 mg |  |
+|  |  |  |  |  | Equini |  | 4000 UI 0,1 mg |  |
+|  |  |  |  |  | Salmonidi |  | 60000 UI 1.5 mg |  |
+|  |  |  |  |  | Altre specie ittiche |  | 3000 UI 0,075 mg |  |
+|  |  |  |  |  | Altre specie |  | 2000 UI 0,05 mg |  |
+| 3a670a | 3 | a | 25-idrossicolecalciferolo | Composizione dell’additivo: forma stabilizzata di 25‑idrossicolecalciferolo Caratterizzazione della sostanza attiva: 25‑idrossicolecalciferolo, C<sub>27</sub>H<sub>44</sub>O<sub>2</sub>.H<sub>2</sub>O Numero CAS: 63283-36-3 Criteri di purezza: 25-idrossicolecalciferolo > 94 %, Altri steroli correlati < 1 % ciascuno, eritrosina < 5 mg/kg Metodo di analisi: Determinazione del 25‑idrossicolecalciferolo: cromatografia liquida ad alte prestazioni insieme a uno spettrometro di massa <br>(HPLC-MS) Determinazione della vitamina D<sub>3</sub> nell’alimento completo: metodo HPLC a fase inversa con rivelazione UV a 265 nm [EN 12821:2000] | Polli da ingrasso |  | 0,100 mg | 1. L’additivo va incorporato negli alimenti per animali sotto forma di premiscela.2. Tenore massimo della combinazione di 25-idrossicolecalciferolo con vitamina D<sub>3</sub> (colecalciferolo) per kg di alimento completo (40 UI vit. D<sub>3</sub> = 0,001 mg):– ≤ 0,125 mg (equivalente a 5000 UI di vitamina D<sub>3</sub>) per i polli da ingrasso e i tacchini da ingrasso,– ≤ 0,080 mg per l’altro pollame,– ≤ 0,050 mg per i suini3. La somministrazione simultanea di vitamina D<sub>2</sub>è vietata.4. Il tenore di etossichina deve essere riportato sull’etichetta.5. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio. |
+|  |  |  |  |  | Altro pollame |  | 0,080 mg |  |
+|  |  |  |  |  | Tacchini da ingrasso |  | 0,100 mg |  |
+|  |  |  |  |  | Suini |  | 0,050 mg |  |
+
+| N. d’identifica-zione | Categoria | Gruppo funzionale | Additivo | Descrizione | Specie animale o categoria di animali | Tenore massimo per kg di alimento completo con un’umiditàdel 12 % | Autorizzazione disciplinata nei seguenti atti dell’ UE |
+|---|---|---|---|---|---|---|---|
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| 3a820 | 3 | a | «Cloridrato di tiamina» o «Vitamina B1» | Cloridrato di tiamina, in forma solida, prodotto mediante sintesi chimica. Criteri di purezza: min. 98,5 % su base anidra. N. CAS: 67-03-8 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2015/897 della Commissione, dell’11 giugno 2015, versione della GU L 147 del 12.06.2015, pag. 8 |
+| 3a821 | 3 | a | «Mononitrato di tiamina» o «Vitamina B1» | Mononitrato di tiamina, in forma solida, prodotto mediante sintesi chimica. Criteri di purezza: min. 98 % su base anidra. N. CAS: 532-43-4 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2015/897 della Commissione, dell’11 giugno 2015, versione della GU L 147 del 12.06.2015, pag. 8 |
+|  | 3 | a | Vitamina B2 / Riboflavina | Riboflavin-5’-phosphate ester monosodium salt | Tutte le specie animali | – | Direttiva della Commissione 85/429/CEE, dell’8 luglio 1985, versione della GU L 245 del 12.09.1985, pag. 1 (autorizzazione per default di vitamine diverse da A e D) |
+| 3a825i | 3 | a | «Riboflavina» o «vitamina B2» | Riboflavina in forma solida prodotta da Ashbya gossypii DSM 23096 N. CAS: 83-88-5 Criteri di purezza: min. 80 % di riboflavina | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2019/901 della Commissione, del 29 maggio 2019, versione della GU L 144 del 3.06.2019, pag. 41 |
+| 3a825ii | 3 | a | «Riboflavina» o «vitamina B2» | Riboflavina in forma solida prodotta da Bacillus subtilis DSM 17339 e/o DSM 23984 N. CAS: 83-88-5 Criteri di purezza: min. 96 % | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2019/901 della Commissione, del 29 maggio 2019, versione della GU L 144 del 3.06.2019, pag. 41 |
+| 3a826 | 3 | a | «Sale monosodico di riboflavina 5′- fosfato» o «vitamina B2» | Sale monosodico di riboflavina 5′-fosfato (estere) in forma solida prodotto a seguito di fosforilazione di riboflavina 98 % prodotta da Bacillus subtilis DSM 17339 e/o DSM 23984. N. CAS: 130-40-5 Criteri di purezza: min. 65 % | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2019/901 della Commissione, del 29 maggio 2019, versione della GU L 144 del 3.06.2019, pag. 41 |
+| 3a831 | 3 | a | Vitamina B 6 / cloridrato di piridossina | Cloridrato di piridossina Criteri di purezza: non inferiore al 98,5 % | Tutte le specie animali | – | Regolamento di esecuzione (UE) 515/2011 della Commissione, del 25 maggio 2011, versione della GU L 138 del 26.05.2011, pag. 40 |
+| – | 3 | a | Vitamina B12 | Cyanocobalamin | Tutte le specie animali | – | Elenco degli additivi autorizzati nell’alimentazione degli animali, versione della GU C 50 del 25.02.2004, pag. 1. (autorizzazione per default di vitamine diverse da A e D) |
+| 3a300 | 3 | a | «Acido ascorbico» o «Vitamina C» | Acido L-ascorbico, in forma solida, prodotto tramite sintesi chimica Criteri di purezza: min. 99 % N. CAS: 50-81-7 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2015/1061 della Commissione, del 2 luglio 2015, versione della GU L 174 del 3.07.2015, pag. 8 |
+| 3a311 | 3 | a | «Sodio ascorbil fosfato» o «Vitamina C» | Sodio ascorbil fosfato, in forma solida, prodotto tramite sintesi chimica Criteri di purezza: min. 95 % con un tenore minimo di acido ascorbico del 45 % N. CAS: 66170-10-3 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2015/1061 della Commissione, del 2 luglio 2015, versione della GU L 174 del 3.07.2015, pag. 8 |
+| 3a312 | 3 | a | «Sodio calcio ascorbil fosfato» o «Vitamina C» | Sodio calcio L-ascorbil fosfato, in forma solida, prodotto tramite sintesi chimica Criteri di purezza: min. 95 % con un tenore minimo di acido ascorbico del 35 % | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2015/1061 della Commissione, del 2 luglio 2015, versione della GU L 174 del 3.07.2015, pag. 8 |
+| 3a841 | 3 | a | Calcio D- pantotenato | Calcio D-pantotenato, in forma solida, prodotto mediante sintesi chimica. Criteri di purezza: 1. Min. 98 % (su base anidra) 2. Max. 0,5 % acido 3-amminopropionico | Tutte le specie animali | – | Regolamento di esecuzione (UE) 669/2014 della Commissione, del 18 giugno 2014, versione della GU L 179 del 19.06.2014, pag. 62 |
+| 3a842 | 3 | a | D-pantenolo | D-pantenolo, in forma liquida, prodotto mediante sintesi chimica Criteri di purezza: 1. Min. 98 % su base anidra (acqua < 1 %) 2. Max. 0.5 % 3-amminopropanolo. | Tutte le specie animali | – | Regolamento di esecuzione (UE) 669/2014 della Commissione, del 18 giugno 2014, versione della GU L 179 del 19.06.2014, pag. 62 |
+| 3a700 | 3 | a | «Vitamina E» o «tutto-rac-alfa-tocoferile acetato» | tutto-rac-alfa-tocoferile acetato N. CAS: 7695-91-2 Criteri di purezza: tutto-rac-alfa-tocoferile acetato > 93 % | Tutte le specie animali | – | Regolamento di esecuzione (UE) 26/2011 della Commissione, del 14 gennaio 2011, GU L 11 del 15.01.2011, pag. 18, modificato da ultimo dal regolamento di esecuzione (UE) 2015/1747, GU L 256 del 1.10.2015, pag. 7 |
+|  |  |  | «Vitamina E» o «RRR-alfa-tocoferile acetato» | RRR-alfa-tocoferile acetato N. CAS: 58-95-7 Criteri di purezza: RRR-alfa-tocoferile acetato > 40 % | Tutte le specie animali | – | Regolamento di esecuzione (UE) 26/2011 della Commissione, del 14 gennaio 2011, GU L 11 del 15.01.2011, pag. 18, modificato da ultimo dal regolamento di esecuzione (UE) 2015/1747, GU L 256 del 1.10.2015, pag. 7 |
+|  |  |  | «Vitamina E» o «RRR-alfa-tocoferolo» | RRR-alfa-tocoferolo N. CAS: 59-02-9 Criteri di purezza: RRR-alfa-tocoferolo > 67 % | Tutte le specie animali | – | Regolamento di esecuzione (UE) 26/2011 della Commissione, del 14 gennaio 2011, GU L 11 del 15.01.2011, pag. 18, modificato da ultimo dal regolamento di esecuzione (UE) 2015/1747, GU L 256 del 1.10.2015, pag. 7 |
+| 3a710 | 3 | a | «Menadione bisolfito di sodio» o «vitamina K3» | Menadione bisolfito di sodio N. CAS: 6147-37-1 Prodotto mediante sintesi chimica Purezza: min. 96 % di menadione bisolfito di sodio complesso che corrisponde a min. 50 % di menadione. | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2015/2307 della Commissione, del 10 dicembre 2015, versione della GU L 326 del 11.12.2015, pag. 49 |
+| 3a711 | 3 | a | «Menadione nicotinamide bisolfito» o «vitamina K3» | Menadione nicotinamide bisolfito Cromo ≤ 142 mg/kg N. CAS: 73581-79-0 Prodotto mediante sintesi chimica Purezza: min. 96 % di menadione nicotinamide bisolfito complesso che corrisponde a min. 43,9 % di menadione e min. 31,2 % di nicotinamide | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2015/2307 della Commissione, del 10 dicembre 2015, versione della GU L 326 del 11.12.2015, pag. 49 |
+| 3a920 | 3 | a | Betaina anidra | Betaina anidra, prodotta mediante sintesi chimica o mediante estrazione dalla melassa di barbabietole da zucchero o vinacce sottoprodotti della produzione di zucchero. Criteri di purezza: betaina anidra (forma solida) min. 97 % (su base anidra). Betaina anidra forma liquida, min. 47 %. N. CAS: 107-43-7 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2015/1060 della Commissione, del 2 luglio 2015, versione della GU L 174 del 3.07.2015, pag. 3 |
+| 3a921 | 3 | a | Betaina anidra prodotta a partire da barbabietola da zucchero geneticamente modificata | Betaina anidra, in forma solida, prodotta mediante estrazione dalla barbabietola da zucchero geneticamente modificata KM- ØØØH71-4. Criteri di purezza: min. 97 % (su base anidra). N. CAS: 107-43-7 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2015/1060 della Commissione, del 2 luglio 2015, versione della GU L 174 del 3.07.2015, pag. 3 |
+| 3a921i | 3 | a | Betaina anidra prodotta da barbabietola da zucchero geneticamente modificata | Betaina anidra, in forma solida cristallina, prodotta mediante estrazione da barbabietola da zucchero KM-ØØØH71-4 geneticamente modificata Criteri di purezza: min. 97 % (su base anidra) N. CAS: 107-43-7 | Animali produzione di alimenti, ad eccezione dei conigli | – | Regolamento di esecuzione (UE) 2019/9 della Commissione, del 3 gennaio 2019, versione della GU L 2 del 4.01.2019, pag. 10 |
+| 3a925 | 3 | a | Cloridrato di betaina | Cloridrato di betaina, in forma solida, prodotto mediante sintesi chimica. Criteri di purezza: min. 98 % (su base anidra). N. CAS: 590-46-5 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2015/1060 della Commissione, del 2 luglio 2015, versione della GU L 174 del 3.07.2015, pag. 3 |
+| 3a880 | 3 | a | Biotina | D-(+)-biotina Biotina, in forma solida, prodotta mediante sintesi chimica. Criteri di purezza: min. 97 % N. CAS: 58-85-5 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2015/723 della Commissione, del 5 maggio 2015, versione della GU L 115 del 6.05.2015, pag. 22 |
+| 3a910 | 3 | a | L-carnitina | L-carnitina, in forma solida, prodotta mediante sintesi chimica: min. 97 % N. CAS: 541-15-1 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2015/662 della Commissione, del 28 aprile 2015, versione della GU L 110 del 29.04.2015, pag. 5 |
+| 3a911 | 3 | a | L-carnitina-L-tartrato | L-carnitina-L-tartrato, in forma solida, prodotta mediante sintesi chimica: min. 97 % N. CAS: 36687-82-8 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 2015/662 della Commissione, del 28 aprile 2015, versione della GU L 110 del 29.04.2015, pag. 5 |
+| 3a890 | 3 | a | Cloruro di colina | Preparato di cloruro di colina, solido e liquido Nome: Cloruro di colina Prodotto mediante sintesi chimica Criteri di purezza: min. 99 %, base anidra N. CAS: 67-48-1 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 795/2013 della Commissione, del 21 agosto 2013, versione della GU L 224 del 22.08.2013, pag. 1 |
+| 3a316 | 3 | a | Acido folico | Preparato di acido folico in forma solida Nome: acido folico Prodotto mediante sintesi chimica Purezza: non meno del 96 % di acido folico, base anidra N. CAS: 59-30-3 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 803/2013 della Commissione, del 22 agosto 2013, versione della GU L 225 del 23.08.2013, pag. 17 |
+| 3a314 | 3 | a | Niacina | Niacina, non meno del 99 % Nome chimico: niacina, acido nicotinico N. CAS: 59-67-6 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 642/2013 della Commissione, del 4 luglio 2013, versione della GU L 186 del 5.07.2013, pag. 4 |
+| 3a315 | 3 | a | Niacinamide | Niacinamide, non meno del 99 % Nome chimico: niacinamide, nicotinamide N. CAS: 98-92-0 | Tutte le specie animali | – | Regolamento di esecuzione (UE) 642/2013 della Commissione, del 4 luglio 2013, versione della GU L 186 del 5.07.2013, pag. 4 |
+| 3a370 | 3 | a | Taurina | Taurina, in forma solida, prodotta mediante sintesi chimica: min. 98 % Denominazione IUPAC: Acido 2-ammino-etanosulfonico N. CAS: 107-35-7 | Canidae, Felidae, Mustelidae e pesci carnivori | – | Regolamento di esecuzione (UE) 2015/722 della Commissione, del 5 maggio 2015, versione della GU L 115 del 6.05.2015, pag. 18 |
+|  | 3 | a | Omega-6, Acidi grassi insaturi essenziali (come Acido octadecadienoico) |  | Suini da ingrasso; Scrofe da riproduzione; Scrofe, al fine di beneficiare i suinetti; Vacche da riproduzione; Vacche da latte per la produzione di latte | – | Elenco degli additivi autorizzati nell’alimentazione degli animali, versione della GU C 50 del 25.02.2004, pag. 1. (autorizzazione per default di vitamine diverse da A e D) |
+| 3a900 | 3 | a | Inositolo | Inositolo, in forma solida, prodotto mediante sintesi chimica. Criteri di purezza: min. 97 % N. CAS: 87-89-8 | Pesci e crostacei | – | Regolamento di esecuzione (UE) 1249/2014 della Commissione, del 21 novembre 2014, versione della GU L 335 del 22.11.2014, pag. 7 |
+
+### 3.2 Gruppo funzionale b: composti di oligoelementi
+
+| N. d’identificazione | Cate-goria | Gruppo funzio-nale | Elemento | Additivo | Denominazione chimica | Tenore massimo per kg d’alimento completo con un’umidità del 12 % | Altre disposizioni |
+|---|---|---|---|---|---|---|---|
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| 3b101 | 3 | b | E 1 Ferro – Fe | Carbonato di ferro (II) (siderite) | Polvere ottenuta da minerali estratti, contenente siderite, con un tenore minimo di FeCO<sub>3</sub> del 70 % e un tenore totale di ferro del 39 %. *Caratterizzazione della sostanza attiva*: Formula chimica: FeCO<sub>3</sub> N. CAS: 563-71-3 | Ovini: 500 [totale] Bovini e pollame: 450 [totale] Animali da compagnia: <br>600 [totale] Altre specie: 750 [totale] | Autorizzato per tutte le specie animali eccetto suinetti, vitelli, polli fino a 14 giorni e tacchini fino a 28 giorni. La quantità di ferro inerte non va presa in considerazione per il calcolo del tenore totale di ferro degli alimenti per animali. L’additivo va incorporato negli alimenti per animali sotto forma di premiscela. Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative appropriate al fine di evitare i potenziali rischi di inalazione e contatto cutaneo od oculare cui sono esposti gli utilizzatori dell’additivo e delle premiscele. Laddove i rischi non possano essere ridotti a un livello accettabile mediante tali procedure e misure, l’additivo e le premiscele vanno utilizzati indossando dispositivi di protezione individuale adeguati. Indicazioni che devono figurare sull’etichetta dell’additivo e delle premiscele che lo contengono: «Il carbonato di ferro (II) non dovrebbe essere usato come fonte di ferro per animali giovani a causa della sua limitata biodisponibilità.» |
+| 3b102 |  |  |  | Cloruro di ferro (III) esaidrato | Cloruro di ferro (III) esaidrato, in polvere, con un tenore minimo di ferro del 19 %. Formula chimica: FeCl<sub>3</sub> · 6H<sub>2</sub>O N. CAS: 10025-77-1 | Ovini 500 [totale] Bovini e pollame: 450 [totale] Suinetti fino a una settimana prima dello svezzamento: 250 mg/giorno [totale] Animali da compagnia: 600 [totale] Altre specie: 750 [totale] | La quantità di ferro inerte non va presa in considerazione per il calcolo del tenore totale di ferro degli alimenti per animali. Misure di protezione durante l’utilizzo: cfr. 3b101. 3b102: additivo da incorporare negli alimenti per animali sotto forma di premiscela liquida. 3b103, 3b104, 3b105, 3b106, 3b107 e 3b108: – l’additivo può essere immesso sul mercato e usato come additivo sotto forma di preparato;– l’additivo va incorporato negli alimenti per animali sotto forma di premiscela. |
+| 3b103 |  |  |  | Solfato di ferro (II) monoidrato | Solfato di ferro (II) monoidrato, in polvere, con un tenore minimo di ferro del 29 %. Formula chimica: FeSO<sub>4</sub> · H<sub>2</sub>O N. CAS: 17375-41-6 |  |  |
+| 3b104 |  |  |  | Solfato di ferro (II) eptaidrato | Solfato di ferro (II) eptaidrato, in polvere, con un tenore minimo di ferro del 18 %. Formula chimica: <br>FeSO<sub>4</sub> · 7H<sub>2</sub>O N. CAS: 7782-63-0 |  |  |
+| 3b105 |  |  |  | Fumarato di ferro (II) | Fumarato di ferro (II), in polvere, con un tenore minimo di ferro del 30 %. Formula chimica: C<sub>4</sub>H<sub>2</sub>FeO<sub>4</sub> N. CAS: 141-01-5 |  |  |
+| 3b106 |  |  |  | Chelato di ferro (II) di amminoacidi idrato | Complesso di ferro (II) e di amminoacidi in cui il ferro e gli amminoacidi derivati da proteine di soia sono chelati attraverso legami covalenti coordinati, in polvere, con un tenore minimo di ferro del 9 %. Formula chimica: <br>Fe(x)1-3 · nH<sub>2</sub>O [x = l’anione <br>di qualsiasi amminoacido derivato dall’idrolizzato proteico di soia]. Al massimo il 10 % delle molecole supera 1500 Da. |  |  |
+| 3b107 |  |  |  | Chelato di ferro (II) di idrolizzati proteici | Chelato di ferro (II) e di <br>idrolizzati proteici, in polvere, con un tenore minimo di ferro del 10%. Tenore minimo di chelato di ferro del 50 % |  |  |
+| 3b108 |  |  |  | Chelato di ferro (II) di idrato di glicina | Chelato di ferro (II) e di <br>idrato di glicina, in polvere, con un tenore minimo di ferro del 15 %. Umidità: max. 10 %. *Caratterizzazione della sostanza attiva:* Formula chimica:<br>Fe(x)<sub>1-3</sub> · nH<sub>2</sub>O [x = anione di glicina]. |  |  |
+| 3b110 |  |  |  | Ferro destrano 10 % | Soluzione acquosa colloidale di ferro destrano con un tenore di ferro destrano del 25 % (tenore totale di ferro 10 % e destrano 15 %), di cloruro di sodio dell’1,5 %, di fenolo dello 0,4 % e di acqua del 73,1 %. *Caratteristiche dell’additivo:* Formula chimica:<br>(C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)n · [Fe(OH)<sub>3</sub>]m Denominazione IUPAC: <br>ferric hydroxide dextran <br>(α,3-α1,6 glucan) complex N. CAS: 9004-66-4 | Suinetti lattanti: 200 mg/giorno una volta nella prima settimana di vita e 300 mg/giorno una volta nella seconda settimana di vita | Soltanto per suinetti lattanti Le istruzioni per l’uso recano le seguenti indicazioni:– «L’additivo va somministrato solo singolarmente e direttamente mediante un alimento complementare per animali»;– «L’additivo non va somministrato a suinetti con carenza di vitamina E e/o selenio»;– «L’impiego simultaneo di altri composti di ferro va evitato durante il periodo di somministrazione (le prime 2 settimane di vita) del ferro destrano 10 %». Misure di protezione durante l’utilizzo: cfr. 3b101. |
+| 3b201 | 3 | b | E 2 Iodio – I | Ioduro di potassio e stearato di calcio, in polvere, con un tenore minimo di 69 % di iodio N. CAS: 7681-11-0 | Kl | Equidi: 4 (in totale) Ruminanti per la produzione di latte e galline ovaiole: 5 (in totale) Pesci: 20 (in totale) Altre specie o categorie di animali: 10 (in totale) | 3b201 e 3b202:– L’additivo va incorporato negli alimenti composti per animali sotto forma di premiscela.– Lo ioduro di potassio e lo iodato di calcio anidro possono essere immessi sul mercato e utilizzati come additivo sotto forma di preparato. 3b201, 3b202 e 3b203:– Devono essere adottate misure di protezione in base alle prescrizioni d’esecuzione della legislazione nazionale in materia di salute e sicurezza sul posto di lavoro.– Il tenore massimo raccomandato di iodio totale nell’alimento completo per:– animali della specie equina è di 3 mg/kg,– cani è di 4 mg/kg,– gatti è di 5 mg/kg,– ruminanti per la produzione di latte è di 2 mg/kg,– galline ovaiole è di 3 mg/kg. |
+| 3b202 |  |  |  | Iodato di calcio anidro, in polvere, con un tenore minimo di 63,5 % <br>di iodio N. CAS: 7789-80-2 | Ca(IO<sub>3</sub>)<sub>2</sub> |  |  |
+| 3b203 |  |  |  | Preparato di iodato di calcio anidro in granuli rivestiti con un tenore di iodio dall’1 % al 10 % Agenti di rivestimento e disperdenti [scelta del poliossietilene (20) monolaurato di sorbitano (E432), ricinoleato di glicerina polietilenglicole (E484) polietilenglicole 300, sorbitolo (E420ii), e maltodestrina]: < 5 %. Materie prime per alimenti per animali (carbonato di calcio e magnesio, carbonato di calcio, tutoli di mais) come agenti di granulazione. Particelle < 50 μm: < 1,5 % N. CAS: 7789-80-2 | Ca(IO<sub>3</sub>)<sub>2</sub> |  |  |
+| 3b301 | 3 | b | Cobalto – Co | Acetato di cobalto (II) tetraidrato, sotto forma di cristalli o granuli, aventi un tenore minimo di cobalto del 23 % Particelle < 50 μm: inferiore all’1 % | Co(CH<sub>3</sub>COO)<sub>2</sub> ∙ 4H<sub>2</sub>O N. CAS: 6147-53-1 | Per tutte le autorizzazioni relative al cobalto (3b301, 3b302, 3b303, 3b304, 3b305): 1 (in totale) | Soltanto per ruminanti con un rumine funzionante, animali della specie equina, lagomorfi, rettili erbivori e mammiferi da zoo. L’additivo va incorporato negli alimenti per animali sotto forma di premiscela. Durante la manipolazione utilizzare dispositivi adeguati di protezione dell’apparato respiratorio, occhiali e guanti. Indicazione che deve figurare sull’etichetta dell’additivo e della premiscela:– «Si raccomanda di limitare l’integrazione con cobalto a 0,3 mg/kg di alimenti completi per animali. In questo contesto, vanno presi in considerazione i rischi di carenza di cobalto a causa di condizioni locali e della composizione specifica della dieta.» Indicazione che deve figurare sull’etichetta degli additivi e delle premiscele con 3b302, 3b303, 3b305:– «Somministrare gli alimenti per animali con questo additivo soltanto in forma esente da polvere.» |
+| 3b302 |  |  |  | Carbonato di cobalto (II), in polvere, con un tenore minimo di cobalto del 46 % Carbonato di cobalto: almeno 75 % Idrossido di cobalto: <br>3 %-15 % Acqua: massimo 6 % Particelle < 11 μm: inferiore al 90 % | CoCO<sub>3</sub> N. CAS: 513-79-1 Co(OH)<sub>2</sub> N. CAS: 21041-93-0 |  |  |
+| 3b303 |  |  |  | Carbonato di idrossido (2:3) di cobalto (II) monoidrato, in polvere, con un tenore minimo di cobalto del 50 % Particelle < 50 μm: inferiore al 98 % | 2CoCO<sub>3</sub> ∙ 3Co(OH)<sub>2</sub> ∙ H<sub>2</sub>O N. CAS: 51839-24-8 |  |  |
+| 3b304 |  |  |  | Carbonato di cobalto (II) in granuli rivestiti *Composizione dell’additivo*: Preparato di carbonato di cobalto (II) in granuli rivestiti con un tenore di cobalto dall’1 % al 5 % Agenti di rivestimento (2,3 % – 3,0 %) e disperdenti (scelta del poliossietilene, monolaurato di sorbitano, ricinoleato di glicerina polietilenglicole, polietilenglicole 300, sorbitolo e maltodestrina) Particelle < 50 μm: meno dell’1 % | CoCO<sub>3</sub> N. CAS: 513-79-1 |  |  |
+| 3b305 |  |  |  | Solfato di cobalto (II) eptaidrato, in polvere, con un tenore minimo di cobalto del 20 % Particelle < 50 μm: inferiore al 95 % | CoSO<sub>4</sub> ∙ 7H<sub>2</sub>O N. CAS: 10026-24-1 |  |  |
+| 3b401 | 3 | b | E 4 Rame – Cu | Rame(II) diacetato monoidrato | Rame(II) diacetato monoidrato, in polvere, con un tenore minimo di rame del 31 % *Caratterizzazione della sostanza attiva* Formula chimica: Cu(CH<sub>3</sub>COO)<sub>2</sub> · H<sub>2</sub>O N. CAS: 6046-93-1 | Bovini – Bovini prima dell’inizio della ruminazione: <br>15 (in totale)– Altri bovini: 30 (in totale) Ovini: 15 (in totale) Caprini: 35 (in totale) Suinetti:– Lattanti e svezzati fino a 4 settimane dopo lo svezzamento: 150 (in totale)– Dalla quinta settimana dopo lo svezzamento fino a 8 settimane dopo lo svezzamento: 100 (in totale) Crostacei: <br>50 (in totale) Altri animali: 25 (in totale) | L’additivo è incorporato negli alimenti per animali sotto forma di premiscela. Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative appropriate al fine di evitare i rischi di inalazione e di contatto cutaneo od oculare cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele, in particolare a causa del tenore di metalli pesanti, compreso il nichel. Laddove i rischi non possano essere ridotti a un livello accettabile mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con adeguati dispositivi di protezione individuale.<br> Indicazione che deve figurare sull’etichetta: – per gli alimenti per animali destinati all’alimentazione degli ovini se il tenore di rame nell’alimento per animali è superiore a 10 mg/kg: «Il tenore di rame in questo alimento per animali può causare l’avvelenamento di alcune razze ovine»– per gli alimenti per animali destinati all’alimentazione dei bovini dopo l’inizio della ruminazione se il tenore di rame nell’alimento per animali è inferiore a 20 mg/kg: «Il tenore di rame in questo alimento per animali può causare carenze di rame in bovini al pascolo in luoghi ad alto tenore di molibdeno o di zolfo» Gli additivi 3b405, 3b406 e 3b414 possono essere immessi sul mercato e utilizzati come additivo sotto forma di preparato. |
+| 3b402 |  |  |  | Rame(II) carbonato diidrossi- monoidrato | Rame(II) carbonato diidrossi-monoidrato, in polvere, con un tenore minimo di rame del 52 % *Caratterizzazione della sostanza attiva:* Formula chimica: <br>CuCO<sub>3</sub> · Cu(OH)<sub>2</sub> · H<sub>2</sub>O N. CAS: 100742-53-8 |  | [tab] |
+| 3b403 |  |  |  | Cloruro di rame(II) diidrato | Cloruro di rame(II) diidrato, in polvere, con un tenore minimo di rame del 36 % *Caratterizzazione della sostanza attiva:* Formula chimica: CuCl<sub>2</sub> · 2H<sub>2</sub>O N. CAS: 10125-13-0 |  | [tab] |
+| 3b404 |  |  |  | Ossido di rame(II) | Ossido di rame(II), in polvere, con un tenore minimo di rame del 77 % *Caratterizzazione della sostanza attiva:* Formula chimica: CuO N. CAS: 1317-38-0 |  | [tab] |
+| 3b405 |  |  |  | Solfato di rame(II) pentaidrato | Solfato di rame(II) pentaidrato, in polvere, con un tenore minimo di rame del 24 % *Caratterizzazione della sostanza attiva:* Formula chimica: <br>CuSO<sub>4</sub> · 5H<sub>2</sub>O N. CAS: 7758-99-8 |  | [tab] |
+| 3b406 |  |  |  | Chelato di rame(II) di amminoacidi idrato | Complesso di rame(II) e di amminoacidi in cui il rame e gli amminoacidi derivati da proteine di soia sono chelati attraverso legami covalenti coordinati, in polvere, con un tenore minimo di rame del 10 %. *Caratterizzazione della sostanza attiva*: Formula chimica: <br>Cu(x)1-3 · nH<sub>2</sub>O [x = l’anione di qualsiasi amminoacido derivato dall’idrolizzato proteico di soia] Al massimo il 10 % delle molecole supera 1 500 Da |  | [tab] |
+| 3b407 |  |  |  | Chelato di rame(II) di idrolizzati proteici | Chelato di rame(II) di idrolizzati proteici, in polvere, con un tenore minimo di rame del 10 % e un tenore minimo di rame in forma chelata del 50 % *Caratterizzazione della sostanza attiva:* Formula chimica: <br>Cu(x)<sub>1-3</sub> · nH<sub>2</sub>O [x = l’anione di qualsiasi amminoacido derivato dall’idrolizzato proteico di soia] |  |  |
+| 3b413 |  |  |  | Chelato di rame(II) di idrato di glicina (solido) | Chelato di rame(II) di idrato di glicina, in polvere, con un tenore minimo di rame<br>del 15 % e un’umidità massima del 13 % *Caratterizzazione della sostanza attiva*: Formula chimica: <br>Cu(x)<sub>1-3</sub> · nH<sub>2</sub>O [x = anione di glicina] |  |  |
+| 3b414 |  |  |  | Chelato di rame(II) di idrato di glicina (liquido) | Chelato di rame(II) di idrato <br>di glicina, liquido, con <br>un tenore minimo di rame <br>del 6 % *Caratterizzazione della sostanza attiva:* Formula chimica: <br>Cu(x)<sub>1-3</sub> · nH<sub>2</sub>O [x = anione di glicina] |  |  |
+| 3b409 |  |  |  | Dicloruro di rame triidrossido | Formula chimica: <br>Cu<sub>2</sub>(OH)<sub>3</sub>Cl N. CAS: 1332-65-6 Atacamite/paratacamite in cristalli in un rapporto compreso tra 1:1 e 1:1,5 Purezza: min. 90 % Cristalli alfa: min. 95 % nel prodotto cristallino Tenore di rame: min. 53 % Particelle < 50 μm: inferiori all’1 % |  |  |
+| 3b4.10 |  |  |  | Chelato di rame dell’analogo idrossilato della metionina | Chelato di rame dell’analogo idrossilato della metionina contenente il 18 % di rame e tra il 79,5 e l’81 % di acido 2‑idrossi-4-metiltio-butirrico Olio minerale: ≤ 1 % N. CAS: 292140-30-8 |  |  |
+| 3b411 |  |  |  | Bilisinato di rame | Polvere o granulato con un tenore di rame ≥ 14,5 % e lisina ≥ 84,0 %. *Caratterizzazione della sostanza attiva:* Chelato di rame di <br>l‑lisinato-HCl Formula chimica: Cu(C<sub>6</sub>H<sub>13</sub>N<sub>2</sub>O<sub>2</sub>)<sub>2</sub> × 2HCl N. CAS: 53383-24-7 |  |  |
+| 3b412 |  |  |  | Ossido di rame(I) | Preparazione di ossido di rame(I) con – un tenore minimo di rame del 73 % – ligninsolfonati di sodio tra il 12 % e il 17 % – 1 % di bentonite. Granulato con particelle < 50 μm: inferiore al 10 %. <br> *Caratterizzazione della sostanza attiva:* Ossido di rame(I) Formula chimica: Cu<sub>2</sub>O N. CAS: 1317-39-1 |  |  |
+| 3b501 | 3 | b | E 5 Mangane-se – Mn | Cloruro manganoso, tetraidrato | Cloruro manganoso tetraidrato, in polvere, con un tenore minimo di manganese del 27 %. Formula chimica:<br>MnCl<sub>2</sub> ∙ 4H<sub>2</sub>O N. CAS: 13446-34-9 | Pesci: 100 (in totale) Altre specie: 150 (in totale) | L’additivo va incorporato negli alimenti per animali sotto forma di premiscela. Il cloruro manganoso tetraidrato può essere immesso sul mercato e utilizzato come additivo sotto forma di preparato. Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e adeguate misure organizzative al fine di evitare i rischi da inalazione e da contatto cutaneo od oculare cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele, in particolare a causa del tenore di metalli pesanti compreso il nichel. Laddove i rischi non possano essere ridotti a livelli accettabili attraverso tali procedure e misure, l’additivo e le premiscele sono utilizzati indossando gli opportuni dispositivi di protezione individuale. |
+| 3b502 |  |  |  | Ossido di manganese (II) | Ossido manganoso, in polvere, con un tenore minimo di manganese del 60 %. Tenore minimo di MnO del 77,5 % e tenore massimo di MnO<sub>2</sub> del 2 %. Formula chimica: MnO N. CAS: 1344-43-0 |  |  |
+| 3b503 |  |  |  | Solfato manganoso, monoidrato | Solfato manganoso monoidrato, in polvere, con un tenore minimo di solfato manganoso monoidrato del 95 % e di manganese del 31 %. Formula chimica:<br>MnSO<sub>4</sub> ∙ H<sub>2</sub>O N. CAS: 10034-96-5 |  |  |
+| 3b504 |  |  |  | Chelato di manganese di amminoacidi, idrato | Complesso di manganese e amminoacidi in cui il manganese e gli amminoacidi derivati da proteine di soia sono chelati attraverso legami covalenti coordinati, in polvere, con un tenore minimo di manganese dell’8 %. Formula chimica:<br>Mn(x)<sub>1-3</sub> ∙ nH<sub>2</sub>O [x = anione di qualsiasi amminoacido derivato da proteine di soia idrolizzate acide] Al massimo 10 % di molecole con peso superiore a 1 500 Da. |  |  |
+| 3b505 |  |  |  | Chelato di manganese di idrolizzati proteici | Chelato di manganese di idrolizzati proteici, in polvere, con un tenore minimo di manganese del 10 %. <br> Tenore minimo di manganese chelato del 50 %. Formula chimica:<br>Mn(x)<sub>1-3</sub> ∙ nH<sub>2</sub>O [x = anione di proteine idrolizzate contenenti qualsiasi amminoacido derivato da proteine di soia idrolizzate] |  |  |
+| 3b506 |  |  |  | Chelato di manganese di idrato di glicina | Chelato di manganese di idrato di glicina, in polvere, con un tenore minimo di manganese del 15 %. Umidità: max. 10 %. *Caratterizazione della sostanza attiva:* Formula chimica:<br>Mn(x)<sub>1-3</sub> ∙ nH2O [x = anione di glicina] |  |  |
+| 3b507 |  |  |  | Dicloruro di manganese triidrossido | Polvere granulare con un tenore minimo di manganese del 44 % e un tenore massimo di ossido di manganese del 7 %. *Caratterizzazione della sostanza attiva:* Formula chimica: Mn<sub>2</sub>(OH)<sub>3</sub>Cl N. CAS: 39438-40-9 |  |  |
+| 3b5.10 |  |  |  | Chelato di manganese dell’analogo idrossilato della metionina | Chelato di manganese dell’analogo idrossilato della metionina contenente il <br>15,5 %-17 % di manganese <br>e il 77 %-78 % di acido <br>2-idrossi-4-metiltio-butanoico Olio minerale: ≤ 1 % |  | L’additivo va incorporato negli alimenti per animali sotto forma di premiscela. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, guanti e occhiali di sicurezza durante la manipolazione. |
+| 3b601 | 3 | b | E 6 Zinco – Zn | Acetato di zinco diidrato | Acetato di zinco diidrato, in polvere, con un tenore minimo di zinco del 29,6 % Formula chimica: <br>Zn(CH<sub>3</sub>COO)<sub>2</sub> · 2H<sub>2</sub>O N. CAS: 5970-45-6 | Cani e gatti: 200 (in totale) Salmonidi e succedanei del latte per vitelli: 180 (in totale) Suinetti, scrofe, conigli e tutti i tipi di pesci eccetto i salmonidi: 150 (in totale) Altre specie e categorie: 120 (in totale) | L’additivo va incorporato negli alimenti per animali sotto forma di premiscela. Fa eccezione 3b602 che va incorporato sotto forma di premiscela liquida. Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative appropriate al fine di evitare i potenziali rischi di inalazione e di contatto cutaneo od oculare cui sono esposti gli utilizzatori dell’additivo e delle premiscele. Laddove i rischi non possano essere ridotti ad un livello accettabile da tali procedure e misure, l’additivo e le premiscele sono utilizzati con dispositivi di protezione individuale adeguati. 3b606, 3b608, 3b613: possono essere immessi sul mercato e utilizzati come additivi sotto forma di preparato. |
+| 3b602 |  |  |  | Cloruro di zinco anidro | Cloruro di zinco anidro, in polvere, con un tenore minimo di zinco del 46,1 % Formula chimica: ZnCl<sub>2</sub> N. CAS: 7646-85-7 |  |  |
+| 3b603 |  |  |  | Ossido di zinco | Ossido di zinco, in polvere, con un tenore minimo di zinco del 72 % Formula chimica: ZnO N. CAS: 1314-13-2 |  |  |
+| 3b604 |  |  |  | Solfato di zinco eptaidrato | Solfato di zinco eptaidrato, in polvere, con un tenore minimo di zinco del 22 % Formula chimica: <br>ZnSO<sub>4</sub> · 7H<sub>2</sub>O N. CAS: 7446-20-0 |  |  |
+| 3b605 |  |  |  | Solfato di zinco, monoidrato | Solfato di zinco monoidrato, in polvere, con un tenore minimo di zinco del 34 % Formula chimica: ZnSO<sub>4</sub> · H<sub>2</sub>O N. CAS: 7446-19-7 |  |  |
+| 3b606 |  |  |  | Chelato di zinco di amminoacidi idrato | Complesso di zinco di amminoacidi in cui lo zinco e gli amminoacidi derivati da proteine di soia sono chelati attraverso legami covalenti coordinati, in polvere, con un tenore minimo di zinco del 10 % Formula chimica: <br>Zn(x)<sub>1-3</sub> · nH<sub>2</sub>O [x = anione di qualsiasi amminoacido derivato da proteine di soia idrolizzate] Massimo 10 % delle molecole superiori a 1500 Da |  |  |
+| 3b607 |  |  |  | Chelato di zinco di idrato di glicina (solido) | Chelato di zinco di idrato di glicina, in polvere, con un tenore minimo di zinco del 15 % Umidità: max. 10 %<br>Formula chimica:<br>Zn(x)<sub>1-3</sub> · nH<sub>2</sub>O, x = anione di glicina |  |  |
+| 3b608 |  |  |  | Chelato di zinco di idrato di glicina | Chelato di zinco di idrato di glicina, in polvere, con un tenore minimo di zinco del 7 % Formula chimica: <br>Zn(x)<sub>1-3</sub> · nH<sub>2</sub>O [x = anione di glicina sintetico] |  |  |
+| 3b609 |  |  |  | Idrossicloruro di zinco monoidrato | Formula chimica:<br>Zn<sub>5</sub>(OH)<sub>8</sub> Cl<sub>2</sub> · (H<sub>2</sub>O) N. CAS: 12167-79-2 Purezza: min. 84 % Ossido di zinco: max. 9 % Tenore di zinco: min. 54 % Particelle < 50 µm: meno dell’1 % |  |  |
+| 3b6.10 |  |  |  | Chelato di zinco dell’analogo idrossilato della metionina | Chelato di zinco dell’analogo idrossilato della metionina contenente il 17,5 %-18 % di zinco e l’81 % di acido 2‑idrossi-4-metiltio-butirrico Olio minerale: ≤ 1 % |  |  |
+| 3b611 |  |  |  | Chelato di zinco della metionina (1:2) | Polvere con un tenore minimo del 78 % di metionina DL e un tenore di zinco tra il 17,5 % e il 18,5 % <br>Chelato di zinco della metionina: zinco-Metionina 1:2 (Zn(Met)<sub>2</sub>) Formula chimica:<br>C<sub>10</sub>H<sub>20</sub>N<sub>2</sub>O<sub>4</sub>S<sub>2</sub>Zn N. CAS: 151214-86-7 |  |  |
+| 3b612 |  |  |  | Chelato di zinco di proteine idrolizzate | Chelato di zinco di proteine idrolizzate, in polvere, con un tenore minimo di zinco del 10 % Tenore minimo di chelato di zinco dell’85 % |  |  |
+| 3b613 |  |  |  | Bislisinato di zinco | Polvere o granulato con un tenore minimo di zinco del 13,5 % e un tenore minimo di lisina dell’85,0 % Zinco in forma di chelato di zinco di bislisinato HCl: minimo 85 % Chelato di zinco di bislisinato HCl Formula chimica: <br>Zn(C<sub>6</sub>H<sub>13</sub>N<sub>2</sub>O<sub>2</sub>) 2 × 2HCl × 2H<sub>2</sub>O N. CAS: 23333-98-4; |  |  |
+| 3b614 |  |  |  | Chelato di zinco di metionina solfato | Chelato di zinco di metionina solfato, in polvere, con un tenore di zinco compreso tra il 2 % e il 15 %. Zinco, acido 2-ammino-4 metilsulfanilbutanoico, solfato; zinco chelato con metionina in un rapporto molare di 1:1. Formula chimica: C<sub>5</sub>H<sub>11</sub>NO<sub>6</sub>S<sub>2</sub>Zn<br>Numero CAS: 56329-42-1 |  |  |
+| 3b701 | 3 | b | E 7 Molibde-no – Mo | Molibdato di sodio diidrato | Molibdato di sodio diidrato, in polvere, con un tenore minimo di molibdeno del 37 % Formula chimica: Na<sub>2</sub>MoO<sub>4</sub>. 2 H<sub>2</sub>O <br>Numero CAS: 10102-40-6 | Ovini: 2,5 (in totale) | L’additivo è incorporato negli alimenti per animali sotto forma di premiscela. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative appropriate al fine di evitare i rischi di contatto cutaneo od oculare cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se i rischi non possono essere ridotti a un livello accettabile mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con adeguati dispositivi di protezione individuale. L’etichettatura dell’additivo e delle premiscele reca la seguente indicazione: «La supplementazione di molibdeno nell’alimentazione degli ovini porterà a un rapporto Cu/Mo nella dieta compreso tra 3 e 10 al fine di garantire un adeguato equilibrio con il rame.» |
+| 3b803 | 3 | b | E 8 Selenio – Se | Selenato di sodio | Selenato di sodio, in polvere, con un tenore minimo di selenio del 41 % Formula chimica: Na<sub>2</sub>SeO<sub>4</sub> <br>Numero CAS: 13410-01-0 | Ruminanti: 0.50 (totale) | Il selenato di sodio può essere immesso sul mercato e usato come additivo costituito da un preparato. L’additivo è incorporato negli alimenti per animali sotto forma di premiscela. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi di inalazione e di contatto cutaneo od oculare cui possono essere esposti gli utilizzatori dell’additivo e della premiscela. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e la premiscela devono essere utilizzati con dispositivi di protezione individuale. |
+| 3b801 |  |  |  | Selenito di sodio | Selenito di sodio, in polvere, con un tenore minimo di selenio del 45 % Formula chimica: Na<sub>2</sub>SeO<sub>3</sub> N. CAS: 10102-18-8 N. EINECS: 233-267-9 | Tutte le specie 0,5 (in totale) | Il selenito di sodio può essere immesso sul mercato e utilizzato come additivo sotto forma di preparato. L’additivo è incorporato negli alimenti per animali sotto forma di premiscela. Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative al fine di evitare i rischi di inalazione e di contatto cutaneo od oculare cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Laddove i rischi non possano essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e la premiscela devono essere utilizzati con dispositivi di protezione individuale. |
+| 3b802 |  |  |  | Selenito di sodio in granuli rivestiti | Preparato di selenito di sodio in granuli rivestiti con – un tenore di selenio compreso tra l’1 % e il 4,5 %– agenti di rivestimento e disperdenti [poliossietilene (20) monolaurato di sorbitano (E 432), ricinoleato di glicerina polietilenglicole (E 484), polietilenglicole 300, sorbitolo (E 420ii) o maltodestrina] fino al 5 % e – agenti di granulazione (carbonato di calcio e magnesio, carbonato di calcio, tutoli di mais) fino al 100 % p/p. Particelle < 50 μm: meno del 5 %. Formula chimica: Na<sub>2</sub>SeO<sub>3</sub> N. CAS: 10102-18-8 N. EINECS: 233-267-9 |  | [tab]L’additivo è incorporato negli alimenti per animali sotto forma di premiscela. [tab]Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative al fine di evitare i rischi di inalazione e di contatto cutaneo od oculare cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Laddove i rischi non possano essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale. |
+| 3b810 |  |  |  | Lievito al selenio *Saccharomyces cerevisiae* CNCM I-3060, inattivato | Preparazione di selenio organico: Tenore di selenio: da 2000 a 2400 mg Se/kg Selenio organico da > 97–99 % del totale di selenio Selenometionina > 63 % del totale di selenio *Caratterizzazione della sostanza attiva:* Seleniometionina prodotta da *Saccharomyces cerevisiae* CNCM I-3060 Formula chimica: C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>Se |  | [tab]L’additivo è incorporato negli alimenti per animali sotto forma di premiscela. [tab]Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative appropriate al fine di evitare i rischi di inalazione cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Laddove i rischi non possano essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione dell’apparato respiratorio. [tab]Nelle istruzioni per l’uso dell’additivo e delle premiscele indicare le condizioni di conservazione e di stabilità. [tab]Supplementazione massima con selenio organico: [tab]0,20 mg Se/kg di alimento completo per animali con un tasso di umidità del 12 %. |
+| 3b811 |  |  |  | Lievito al selenio *Saccharomyces cerevisiae*NCYC R397, inattivato | Preparazione di selenio organico: Tenore di selenio: da 2000 a 3500 mg Se/kg Selenio organico > 98 % del totale di selenio Selenometionina > 63 % del totale di selenio *Caratterizzazione della sostanza attiva*: Seleniometionina prodotta da *Saccharomyces cerevisiae* NCYC R397 Formula chimica: C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>Se |  | L’additivo è incorporato negli alimenti per animali sotto forma di premiscela. Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative al fine di evitare i rischi di inalazione e di contatto con la cute, le mucose o gli occhi possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Laddove i rischi non possano essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione dell’apparato respiratorio, guanti e occhiali di sicurezza. Nelle istruzioni per l’uso dell’additivo e delle premiscele indicare le condizioni di conservazione e di stabilità. Supplementazione massima con selenio organico: 0,20 mg Se/kg di alimento completo per animali con un tasso di umidità del 12 %. |
+| 3b8.12 |  |  |  | Selenometionina Selenometionina prodotta da *Saccharomyces cerevisiae* CNCM I-3399 <br>(Lievito al selenio inattivato) | Selenio in forma organica, principalmente selenometionina (63 %) con un tenore di 2000-3500 mg di Se/kg <br>(97-99 % di selenio organico). *Caratterizzazione della sostanza attiva:* selenometionina prodotta da *Saccharomyces cerevisiae* CNCM I-3399 (lievito al selenio inattivato). |  | L’additivo è incorporato negli alimenti per animali sotto forma di premiscela. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, guanti e occhiali di sicurezza durante la manipolazione. Supplementazione massima con selenio organico: 0,20 mg Se/kg di alimento completo per animali con un tasso di umidità del 12 %. |
+| 3b813 |  |  |  | Selenometionina prodotta da *Saccharomyces cerevisiae* NCYC R646 <br>(Lievito al selenio inattivato) | Preparazione del selenio organico: Contenuto di selenio: da 1000 a 2650 mg Se/kg Selenio organico > 98 % del totale di selenio Selenometionina > 70 % del totale di selenio <br> *Caratterizzazione della sostanza attiva:* selenometionina prodotta da *Saccharomyces cerevisiae* NCYC R646 |  | L’additivo è incorporato negli alimenti per animali sotto forma di premiscela. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, guanti e occhiali di sicurezza durante la manipolazione. Supplementazione massima con selenio organico: 0,20 mg Se/kg di alimento completo per animali con un tasso di umidità del 12 %. |
+| 3b814 |  |  |  | Analogo idrossilato di seleniometionina | Preparato solido e liquido dell’analogo idrossilato di seleniometionina. Tenore di selenio: <br>18 000-24 000 mg Se/kg Selenio organico > 99 % del Se totale Analogo idrossilato di seleniometionina > 98 % del Se totale Preparato solido: 5 % analogo idrossilato di seleniometionina e 95 % vettore Preparato liquido: 5 % analogo idrossilato di seleniometionina e 95 % di acqua distillata *Caratterizzazione della sostanza attiva:* selenio organico di analogo idrossilato di seleniometionina (R,S-2-idrossi-4-acido metilselenobutanoico) <br> Formula chimica: C<sub>5</sub>H<sub>10</sub>O<sub>3</sub>Se N. CAS: 873660-49-2 |  | L’additivo va incorporato negli alimenti per animali sotto forma di premiscela. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, guanti e occhiali di sicurezza durante la manipolazione. Supplementazione massima con selenio organico: 0,20 mg Se/kg di alimento completo per animali con un tasso di umidità del 12 % |
+| 3b815 |  |  |  | L-selenometionina | Preparato solido di L‑seleniometionina contenente selenio nella dose < 40 g/kg *Caratterizzazione della sostanza attiva:* selenio organico in forma di <br>L-selenometionina (acido <br>2-ammino-4-metilseleno-butanoico) da sintesi chimica Formula chimica: C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>Se N. CAS: 3211-76-5 Polvere cristallina contenente L-seleniometionina > 97 % e selenio > 39 % |  | L’additivo è incorporato negli alimenti per animali sotto forma di premiscela. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparto respiratorio, occhiali e guanti di sicurezza durante la manipolazione. Gli additivi tecnologici o le materie prime per alimenti per animali incluse nella preparazione dell’additivo garantiscono un potenziale di polverizzazione < 0,2 mg di selenio/m<sup>3</sup> di aria. Nelle istruzioni per l’uso dell’additivo e della premiscela indicare le condizioni di conservazione e di stabilità. Nel caso in cui il preparato contenga un additivo tecnologico o materie prime per alimenti per animali per i quali è fissato un tenore massimo o che siano soggetti ad altre restrizioni, il fabbricante dell’additivo per alimenti per animali è tenuto a informarne i clienti. Supplementazione massima con selenio organico: 0,20 mg Se/kg di alimento completo per animali con un tasso di umidità del 12 %. |
+| 3b816 |  |  |  | DL-seleniometionina | Preparato solido di DL-seleniometionina con un contenuto di selenio compreso tra 1800 mg/kg e 2200 mg/kg Selenio organico in forma di DL-seleniometionina [acido (RS2)-2-ammino-4-metilselenil-butanoico] da sintesi chimica Formula chimica: C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>Se N. CAS: 2578-28-1 Polvere con un tenore minimo del 97 % di <br>DL-seleniometionina |  | L’additivo va incorporato negli alimenti per animali sotto forma di premiscela. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti di sicurezza durante la manipolazione. Gli additivi tecnologici o le materie prime per alimenti per animali incluse nella preparazione dell’additivo garantiscono un potenziale di polverizzazione < 0,2 mg di selenio/m<sup>3</sup> di aria. Nelle istruzioni per l’uso dell’additivo e della premiscela indicare le condizioni di conservazione e di stabilità. Se il preparato contiene un additivo tecnologico o materie prime per alimenti per animali per i quali è fissato un tenore massimo o che sono soggetti ad altre restrizioni, il fabbricante dell’additivo per alimenti per animali è tenuto a informarne gli acquirenti. Supplementazione massima con selenio organico: 0,20 mg Se/kg di alimento completo per animali, con un tasso di umidità del 12 %. |
+| 3b817 |  |  |  | Seleniometionina prodotta da *Saccharomyces cerevisiae* NCYC R645 (Lievito al selenio inattivato) | Preparazione del selenio organico: Contenuto di selenio: da 2000 a 2400 mg Se/kg Selenio organico > 98 % del totale di selenio Seleniometionina > 70 % del totale di selenio Seleniometionina prodotta da *Saccharomyces cerevisiae* NCYC R645 Formula chimica: C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>Se |  | L’additivo è incorporato negli alimenti per animali sotto forma di premiscela. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti di sicurezza durante la manipolazione. Gli additivi tecnologici o le materie prime per alimenti per animali incluse nella preparazione dell’additivo garantiscono un potenziale di polverizzazione < 0,2 mg di selenio/m<sup>3</sup> di aria. Nelle istruzioni per l’uso dell’additivo e delle premiscele indicare le condizioni di conservazione e di stabilità Supplementazione massima con selenio organico: 0,20 mg Se/kg di alimento completo per animali con un tasso di umidità del 12 %. |
+| 3b818 |  |  |  | Zinco-L-selenometionina | Preparato solido di zinco-L-selenometionina con un tenore di selenio di 1-2 g/kg Selenio organico sotto forma di zinco- L-selenometionina Formula chimica: C<sub>5</sub>H<sub>10</sub>ClNO<sub>2</sub>SeZn Polvere cristallina con: L-selenometionina > 62 % selenio > 24,5 % zinco > 19 % e cloruro > 20 % |  | L’additivo è incorporato negli alimenti per animali sotto forma di premiscela. Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative al fine di evitare i rischi di inalazione e di contatto cutaneo od oculare cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Laddove i rischi non possano essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale. Nelle istruzioni per l’uso dell’additivo e delle premiscele indicare le condizioni di conservazione e la stabilità al trattamento termico. Supplementazione massima con selenio organico: 0,20 mg Se/kg di alimento completo per animali con un tasso di umidità del 12 %. |
+
+### 3.3 Gruppo funzionale c: amminoacidi, loro sali e analoghi
+
+| Numero d’identi-ficazio-ne | Catego-ria | Gruppo funziona-le | Additivo | Descrizione | Specie animali autorizzate | Tenore minimo | Tenore massimo | Altre disposizioni |
+|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  | mg/kg di alimento completo con un’umidità del 12 % |  |  |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| 3c301 | 3 | c | DL-metionina tecnicamente pura | Metionina: minimo 99 % Denominazione IUPAC: acido 2‑ammino-4-(metiltio)butanoico Numero CAS: 59-51-8 C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>S | Tutte | – | – | La DL-metionina tecnicamente pura può essere utilizzata anche con acqua potabile. Indicazioni che devono figurare sull’etichetta dell’additivo e delle premiscele: «Se l’additivo è somministrato con acqua potabile, occorre evitare l’eccesso di proteine.» |
+| 3c302 (3.1.4) | 3 | c | Sodio di DL- metionina, liquido | Tenore di DL-metionina: minimo 40 % <br>Sodio: minimo 6,2 % <br>Acqua: massimo 53,8 % Denominazione IUPAC: sale sodico dell’acido 2- ammino-4-(metiltio)butanoico N. CAS.: 41863-30-3 Formula chimica: (C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>S)Na | Tutte | – | – | Il sodio di DL-metionina liquido può essere utilizzato anche con acqua potabile. Indicazioni che devono figurare sull’etichetta dell’additivo e delle premiscele: – tenore di DL-metionina, – «Se l’additivo è somministrato con acqua potabile, occorre <br>evitare l’eccesso di proteine.» |
+| 3c303 (3.1.5) | 3 | c | DL-metionina protetta con il copolimero vinilpiridina/ stirene | Preparato con DL-metionina: minimo 74 % Acido stearico: massimo 19 % Copolimero poli(2-vinilpiridina)/stirene: massimo 3 % Etilcellulosa e stearato di sodio: massimo 0,5 % Caratterizzazione della sostanza attiva Denominazione IUPAC: acido 2-ammino-4-(metiltio)butanoico Numero CAS.: 59-51-8 Formula chimica: C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>S | Ruminanti | – | – |  |
+| 3c304 | 3 | c | DL-metionina protetta con etilcellulosa | Preparato di DL-metionina: minimo 85 % etilcellulosa: massimo 4 % Amido massimo 8 % Silicato di sodio e alluminio: massimo 1,5 % Stearato di sodio: massimo 1 % Acqua: massimo 2 % Caratterizzazione della sostanza attiva Denominazione IUPAC: acido 2-ammino-4- (metiltio)butanoico Numero CAS.: 59-51-8 Formula chimica: C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>S | Ruminanti | – | – |  |
+| 3c305 | 3 | c | L-Metionina | L-metionina con una purezza di almeno il 98,5 % [acido (2S)-2-ammino-4-(metiltio) butanoico] prodotta mediante fermentazione di *Escherichia coli* (KCCM 11252P e KCCM 11340P) Formula chimica: C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>S Numero CAS: 63-68-3 | Tutte | – | – | La L-metionina può essere utilizzata anche con acqua potabile. Indicazioni che devono figurare sull’etichetta dell’additivo e delle premiscele: «Se l’additivo è somministrato con acqua potabile, occorre evitare l’eccesso di proteine.» In caso di dichiarazione su base volontaria dell’additivo sull’etichetta delle materie prime per alimenti per animali e degli alimenti composti per animali, la caratterizzazione deve comprendere:– il nome e il numero d’identificazione dell’additivo e– la quantità di additivo aggiunta. |
+| 3c306 | 3 | c | DL-metionile- DL-metionina | Polvere cristallina derivata da sintesi chimica contenente almeno il 93 % di DL-metionile-DL-metionina, al massimo il 3 % di DL-metionina e al massimo il 3 % di solfato di sodio (calcolati sulla materia secca) Caratterizzazione della sostanza attiva: DL-metionile-DL-metionina (acido 2-[(2-ammino-4-metilsulfanilbutanoil)ammino]-4-metilsulfanilbutanoico) Formula chimica: C<sub>10</sub>H<sub>20</sub>N<sub>2</sub>O<sub>3</sub>S<sub>2</sub> Numero CAS: 52715-93-2 | Pesci e crostacei | – | – | Indicare sull’etichetta il tasso di umidità. |
+| 3c307 (3.1.6) | 3 | c | Analogo idrossilato di metionina | Analogo idrossilato di metionina: minimo 88 % acqua: massimo 12 % Caratterizzazione della sostanza attiva Denominazione IUPAC: acido 2-idrossi-4-(metiltio)butanoico Numero CAS: 583-91-5 Formula chimica: C<sub>5</sub>H<sub>10</sub>O<sub>3</sub>S | Tutte | – | – | Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, guanti e occhiali di sicurezza durante la manipolazione. L’analogo idrossilato della DL-metionina liquido può essere utilizzato anche con acqua potabile. Indicazioni che devono figurare sull’etichetta dell’additivo e delle premiscele:– «Se l’additivo è somministrato con acqua potabile, occorre evitare l’eccesso di proteine.» Indicazioni che devono figurare sull’etichetta delle materie prime per alimenti per animali e degli alimenti composti per animali, se del caso nell’elenco degli additivi:– nome dell’additivo;– quantità aggiunta di analogo idrossilato della metionina. |
+| 3c308 (3.1.7) | 3 | c | Sale di calcio dell’analogo idrossilato della metionina | Analogo idrossilato di metionina: minimo 84 % Calcio: minimo 11,7 % Acqua: massimo 1 % Caratterizzazione della sostanza attiva Denominazione IUPAC: acido 2-idrossi-4-(metiltio)butanoico, sale di calcio Numero CAS: 4857-44-7 Formula chimica: (C<sub>5</sub>H<sub>9</sub>O<sub>3</sub>S)<sub>2</sub>Ca Numero CAS: 4857-44-7 | Tutte | – | – | Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, guanti e occhiali di sicurezza durante la manipolazione. Indicazioni che devono figurare sull’etichetta dell’additivo e delle premiscele: – tenore di analogo idrossilato della metionina. Indicazioni che devono figurare sull’etichetta delle materie prime per alimenti per animali e degli alimenti composti per animali, se del caso nell’elenco degli additivi:– nome dell’additivo;– quantità aggiunta di analogo idrossilato della metionina. |
+| 3c309 (3.1.8) | 3 | c | Estere isopropilico dell’analogo idrossilato della metionina | Preparato di estere isopropilico dell’analogo idrossilato della metionina minimo 95 % Acqua: massimo 0,5 % Denominazione IUPAC: estere isopropilico di acido 2-idrossi-4-(metiltio)butanoico Numero CAS 57296-04-5 Formula chimica: C<sub>8</sub>H<sub>16</sub>O<sub>3</sub>S | Tutte | – | – | Indicazioni che devono figurare sull’etichetta dell’additivo e delle premiscele: – tenore di analogo idrossilato della metionina Indicazioni che devono figurare sull’etichetta delle materie prime per alimenti per animali e degli alimenti composti per animali, se del caso nell’elenco degli additivi:<br>– nome dell’additivo; – quantità aggiunta di analogo idrossilato della metionina. |
+| 3c310 | 3 | c | Analogo idrossilato di metionina e suo sale di calcio | Preparato di analogo idrossilato di metionina e sale di calcio dell’analogo idrossilato di metionina con un tenore minimo di analogo idrossilato di metionina dell’88 % e un tenore minimo di calcio dell’8 %. *Caratterizzazione delle sostanze attive*: Analogo idrossilato di metionina Denominazione IUPAC: acido 2-idrossi-4-(metiltio)butanoico N. CAS: 583-91-5 Formula chimica: C<sub>5</sub>H<sub>10</sub>O<sub>3</sub>S Sale di calcio dell’analogo idrossilato di metionina Denominazione IUPAC: acido 2-idrossi-4-(metiltio)butanoico, sale di calcio N. CAS: 4857-44-7 Formula chimica: (C<sub>5</sub>H<sub>9</sub>O<sub>3</sub>S)<sub>2</sub>Ca | Tutte | – | – | Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative al fine di evitare i rischi cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele, in particolare a causa dell’effetto corrosivo per la pelle e gli occhi. Laddove i rischi non possano essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui guanti e occhiali di sicurezza. Nelle istruzioni per l’uso dell’additivo e delle premiscele indicare le condizioni di conservazione e la stabilità al trattamento termico. Indicazione che deve figurare sull’etichetta dell’additivo e delle premiscele: «Tenore di analogo idrossilato di metionina». |
+| 3c320 | 3 | c | L-lisina base, liquida | Soluzione acquosa di L-lisina con un tenore minimo di L-lisina del 50 %<br>*Caratterizzazione della sostanza attiva:* L-lisina prodotta mediante fermentazione con *Escherichia coli* FERM BP- 10941 <br>o *Escherichia coli* FERM BP-11355 <br>o *Corynebacterium glutamicum* KCCM 11117P <br>o *Corynebacterium glutamicum* NRRL B- 50547 <br>o *Corynebacterium glutamicum* NRRL B- 50775 <br>o *Corynebacterium glutamicum* KCCM 10227. <br>Formula chimica: NH<sub>2</sub>-(CH<sub>2</sub>)<sub>4</sub>-CH (NH<sub>2</sub>)-COOH <br>Numero CAS: 56-87-1 | Tutte le specie | – | – | Il tenore di lisina è indicato sull’etichetta dell’additivo. La L-lisina base, liquida, può essere immessa sul mercato e utilizzata come additivo costituito da un preparato. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi di inalazione e di contatto cutaneo od oculare cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione dell’apparato respiratorio, della cute e degli occhi. L’additivo può essere usato anche nell’acqua di abbeveraggio. Indicazioni da riportare sull’etichettatura dell’additivo e delle premiscele: «In caso di supplementazione con L-lisina, in particolare nell’acqua di abbeveraggio, è opportuno tenere conto di tutti gli amminoacidi essenziali e di quelli essenziali in presenza di determinate condizioni al fine di evitare squilibri.» |
+| 3c321 | 3 | c | Monocloridrato di L-lisina, liquido | Soluzione acquosa di monocloridrato di L-lisina con un tenore minimo di L-lisina del 22 % e un tenore massimo di umidità del 66 % (tenore minimo di L-lisina del 58 % nella sostanza secca). *Caratterizzazione della sostanza attiva:<br>*Monocloridrato di L-lisina prodotto mediante fermentazione con *Escherichia coli* FERM BP-10941 <br>o *Escherichia coli* FERM BP-11355.<br>Formula chimica: NH<sub>2</sub>-(CH<sub>2</sub>)<sub>4</sub>-CH (NH<sub>2</sub>)-COOH <br>Numero CAS: 657-27-2 | Tutte le specie | – | – | Il tenore di lisina è indicato sull’etichetta dell’additivo. Il monocloridrato di L-lisina, liquido, può essere immesso sul mercato e utilizzato come additivo costituito da un preparato. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi di inalazione e di contatto oculare cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, comprendenti una protezione dell’apparato respiratorio e degli occhi. Indicazioni da riportare sull’etichettatura dell’additivo e delle premiscele: «In caso di supplementazione con L-lisina è opportuno tenere conto di tutti gli amminoacidi essenziali e di quelli essenziali in presenza di determinate condizioni al fine di evitare squilibri.» |
+| 3c322 | 3 | c | Monocloridrato di L-lisina, tecnicamente puro | Polvere di monocloridrato di L-lisina con un tenore minimo di L-lisina del 78 % e un tenore massimo di umidità dell’1,5 % *Caratterizzazione della sostanza attiva:*Monocloridrato di L-lisina prodotto mediante fermentazione con *Escherichia coli*FERM BP-10941 <br>o *Escherichia coli* FERM BP-11355 <br>o *Escherichia coli* CGMCC 3705 <br>o *Escherichia coli* CGMCC 7.57 <br>o *Corynebacterium glutamicum* NRRL B- 50547 <br>o *Corynebacterium glutamicum* NRRL B- 50775<br>o *Corynebacterium glutamicum* KCCM 11117P <br>o *Corynebacterium glutamicum* KCCM 10227. Formula chimica: NH<sub>2</sub>-(CH<sub>2</sub>)<sub>4</sub>-CH (NH<sub>2</sub>)-COOH <br>Numero CAS: 657-27-2 | Tutte le specie | – | – | Il tenore di lisina è indicato sull’etichetta dell’additivo. Il monocloridrato di L-lisina, tecnicamente puro, può essere immesso sul mercato e utilizzato come additivo costituito da un preparato. Il tenore di endotossina dell’additivo e il suo potenziale di polverizzazione devono garantire un’esposizione massima all’endotossina di 1600 UI endotossine/m<sup>3</sup> di aria. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi di inalazione cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione dell’apparato respiratorio. L’additivo può essere usato anche nell’acqua di abbeveraggio. Indicazioni da riportare sull’etichettatura dell’additivo e delle premiscele: «In caso di supplementazione con L-lisina, in particolare nell’acqua di abbeveraggio, è opportuno tenere conto di tutti gli amminoacidi essenziali e di quelli essenziali in presenza di determinate condizioni al fine di evitare squilibri.» |
+| 3c323 | 3 | c | Solfato di L-lisina | Granulato con un tenore minimo di L-lisina del 55 % e un tenore massimo di – 4 % di umidità e – 22 % di solfato. Solfato di L-lisina ottenuto per fermentazione da *Escherichia coli* CGMCC 3705 Formula chimica: C<sub>12</sub>H<sub>28</sub>N<sub>4</sub>O<sub>4</sub> · H<sub>2</sub>SO<sub>4</sub>/[NH<sub>2</sub>-(CH<sub>2</sub>)<sub>4</sub>-CH(NH<sub>2</sub>)- COOH]<sub>2</sub>SO<sub>4</sub> Numero CAS: 60343-69-3 | Tutte | – | 10 000 | Il tenore di L-lisina è indicato sull’etichetta dell’additivo. Il solfato di L-lisina può essere immesso sul mercato e utilizzato come additivo costituito da un preparato. Al fine di evitare i potenziali rischi da inalazione cui sono esposti gli utilizzatori dell’additivo e delle premiscele, gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative. Laddove i rischi non possano essere eliminati o ridotti a un livello minimo mediante tali procedure e misure, l’additivo e le premiscele vanno utilizzati indossando dispositivi di protezione individuale, compresi quelli di protezione dell’apparato respiratorio. |
+| 3c324 | 3 | c | Solfato di L- lisina | Granulato con un tenore minimo di L-lisina del 52 % e un tenore massimo di solfato del 24 % *Caratterizzazione della sostanza attiva:<br>*Solfato di L-lisina prodotto mediante fermentazione con *Corynebacterium glutamicum*KCCM 10227 <br>o *Corynebacterium glutamicum* DSM 24990. Formula chimica: C<sub>12</sub>H<sub>28</sub>N<sub>4</sub>O<sub>4</sub>•H<sub>2</sub>SO<sub>4</sub>/[NH<sub>2</sub>-(CH<sub>2</sub>)<sub>4</sub>-CH(NH<sub>2</sub>)- COOH]<sub>2</sub>SO<sub>4</sub> <br>Numero CAS: 60343-69-3 | Tutte le specie | – | 10 000 | Il tenore di L-lisina è indicato sull’etichetta dell’additivo. Il solfato di L-lisina può essere immesso sul mercato e utilizzato come additivo costituito da un preparato. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi di inalazione cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Laddove i rischi non possano essere eliminati o ridotti a un livello minimo mediante tali procedure e misure, l’additivo e le premiscele vanno utilizzati indossando dispositivi di tezione individuale, compresi quelli di protezione dell’apparato respiratorio. [tab]Indicazioni da riportare sull’etichettatura dell’additivo e delle premiscele: «In caso di supplementazione con L-lisina è opportuno tenere conto di tutti gli amminoacidi essenziali e di quelli essenziali in presenza di determinate condizioni al fine di evitare squilibri.» |
+| 3c391 | 3 | c | L-cistina | Polvere cristallina proveniente dall’idrolisi di cheratina naturale derivante da piume di pollame con un tenore minimo di L-cistina pari al 98,5 % Denominazione IUPAC: (2R)-2- ammino-3-[(2R)-2-ammino-3-idrossi- 3-ossopropil] disolfanil-acido propanoico Numero CAS: 56-89-3 Formula chimica: C<sub>6</sub>H<sub>12</sub>N<sub>2</sub>O<sub>4</sub>S<sub>2</sub> | Tutte | – | – | Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti di sicurezza durante la manipolazione. Nelle istruzioni per l’uso dell’additivo e delle premiscele, indicare: – la stabilità nel trattamento e le condizioni di conservazione;<br>– la supplementazione con la L-cistina dipende dall’esigenza di amminoacidi contenenti zolfo degli animali interessati e dal tenore di altri amminoacidi contenenti zolfo presenti nella razione. |
+| 3c401 | 3 | c | L-tirosina | Polvere cristallina proveniente dall’idrolisi di cheratina naturale derivante da piume di pollame con un tenore minimo di L-tirosina pari al 95 % Denominazione IUPAC: Acido (2S) 2-ammino-3-(4-idrossifenil)-propanoico Numero CAS: 60-18-4 Formula chimica: C<sub>9</sub>H<sub>11</sub>NO<sub>3</sub> | Tutte | – | – | Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti di sicurezza durante la manipolazione. Le istruzioni per l’uso devono contenere una raccomandazione circa il tenore massimo di L-tirosina per gli animali destinati alla produzione alimentare (5 g/kg di alimento completo per animali con un tasso di umidità del 12 %) e per gli animali non destinati alla produzione alimentare (15 g/kg di alimento completo per animali da compagnia con un tasso di umidità del 12 %). |
+| 3c410 | 3 | c | L-treonina | Polvere con un tenore minimo del 98 % di L-treonina (sulla sostanza secca). *Caratterizzazione della sostanza attiva:<br>*L-treonina prodotta mediante fermentazione di *Escherichia coli* DSM086 <br>o FERM BP-11383 <br>o FERM BP-10942 <br>o NRRL B-30843 <br>o KCCM 11133P <br>o DSM 25085 <br>o CGMCC 3703 <br>o CGMCC 7.58<br>o CGMCC 7.232<br>o *Corynebacterium glutamicum* KCCM 80117 <br>o *Corynebacterium glutamicum* KCCM 8011 Formula chimica: C<sub>4</sub>H<sub>9</sub>NO<sub>3</sub> Numero CAS: 72-19-5 | Tutte le specie | – | – | L’L-treonina può essere immessa sul mercato e usata come additivo costituito da un preparato. L’L-treonina può essere somministrata nell’acqua di abbeveraggio. Nell’etichettatura dell’additivo è indicato il tasso di umidità. L’etichettatura dell’additivo e delle premiscele reca la seguente indicazione: «In caso di supplementazione con L- treonina, in particolare nell’acqua di abbeveraggio, è opportuno tenere conto di tutti gli aminoacidi essenziali e di quelli essenziali in presenza di determinate condizioni al fine di evitare squilibri.» |
+| 3c370 | 3 | c | L-valina | L-valina, minimo 98 % (sulla sostanza secca) *Caratterizzazione della sostanza attiva:<br>*L-valina (acido (2S) 2-ammino- 3-metilbutanoico) ottenuta tramite fermentazione con *Escherichia col*i NITE SD 00066<br>o *Escherichia coli* NITE BP- 01755 <br>o Corynebacterium glutamicum (KCCM 80058) <br>o Corynebacterium glutamicum (DSM 25202) Formula chimica: C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub><br>Numero CAS: 72-18-4 | Tutte le specie | – | – | Il tasso di umidità è indicato sull’etichetta. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, guanti e occhiali di sicurezza durante la manipolazione. |
+| 3c371 | 3 | c | L-valina | Polvere con un tenore minimo di L-valina del 98 % (sulla sostanza secca) e un tenore massimo di acqua dell’1,5 % *Caratterizzazione della sostanza attiva*:<br>L-valina (acido (2S)-2-ammino-3- metilbutanoico) prodotta da *Corynebacterium glutamicum* KCCM 11201P Formula chimica: C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub> Numero CAS: 72-18-4 | Tutte le specie | – | – | La L-valina può essere immessa sul mercato e utilizzata come additivo costituito da un preparato. L’additivo può essere somministrato nell’acqua di abbeveraggio. Nelle istruzioni per l’uso dell’additivo e della premiscela sono indicate le condizioni di conservazione, la stabilità al trattamento termico e la stabilità nell’acqua di abbeveraggio. L’etichetta dell’additivo e della premiscela reca la seguente indicazione: «In caso di supplementazione con L-valina, in particolare nell’acqua di abbeveraggio, è opportuno tenere conto di tutti agli amminoacidi essenziali e di quelli essenziali in presenza di determinate condizioni al fine di evitare squilibri.» |
+| 3c440 | 3 | c | L-triptofano | Polvere con un tenore minimo del 98 % di L-triptofano (sulla sostanza secca); Tenore massimo di 10 mg/kg di <br>1,1′- ethylidene-bis-L-tryptophan <br>(1,1′-etilidene-bis-L-triptofano) (EBT) L-triptofano prodotto mediante fermentazione con *Escherichia coli* KCCM 11132P o DSM 25084 o FERM BP-11200 o FERM BP-11354 o CGMCC 7.59 o CGMCC 3667. Formula chimica: C<sub>11</sub>H<sub>12</sub>N<sub>2</sub>O<sub>2</sub> Numero CAS: 73-22-3 | Tutte | – | – | L’L-triptofano può essere immesso sul mercato e impiegato come additivo costituito da un preparato. Gli operatori del settore dell’alimentazione animale stabiliscono procedure operative e misure organizzative al fine di evitare i rischi di inalazione e di contatto cutaneo od oculare cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se tali rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, comprendenti mezzi di protezione dell’apparato respiratorio, guanti e occhiali di sicurezza. Il tenore di endotossina presente nell’additivo e il suo potenziale di polverizzazione devono garantire un’esposizione massima all’endotossina di 1600 UI endotossine/m<sup>3</sup> di aria. Per i ruminanti, l’L-triptofano deve essere protetto dalla degradazione ruminale. Indicazioni che devono figurare sull’etichetta dell’additivo: – tasso di umidità. |
+| 3c441 | 3 | c | L-triptofano | Polvere con un tenore minimo di L-triptofano del 98 % (sulla sostanza secca). Tenore massimo di 10 mg/kg di 1,1’-ethylidene-bis-L-tryptophan (EBT). Caratterizzazione della sostanza attiva: <br>L-triptofano prodotto mediante fermentazione con Escherichia coli KCCM 80135 <br>o Escherichia coli KCCM 80152 <br>o Escherichia coli CGMCC 7.248 <br>o Corynebacterium glutamicum KCCM 80176. Formula chimica: C<sub>11</sub>H<sub>12</sub>N<sub>2</sub>O<sub>2</sub><br>Numero CAS: 73-22-3 | Tutte le specie | – | – | .L’L-triptofano può essere immesso sul mercato e usato come additivo costituito da un preparato. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi di inalazione e di contatto cutaneo od oculare cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione dell’apparato respiratorio, guanti e occhiali di sicurezza. Il tenore di endotossine dell’additivo e il suo potenziale di polverizzazione devono garantire un’esposizione massima alle endotossine di 1600 UI endotossine/m<sup>3</sup> di aria. L’L-triptofano può essere somministrato nell’acqua di abbeveraggio. Per i ruminanti, l’L-triptofano deve essere protetto dalla degradazione ruminale. Nell’etichettatura dell’additivo è indicato il tasso di umidità. L’etichettatura dell’additivo e delle premiscele reca la seguente indicazione: «In caso di supplementazione con L-triptofano, in particolare nell’acqua di abbeveraggio, è opportuno tenere conto di tutti gli aminoacidi essenziali e di quelli essenziali in presenza di determinate condizioni al fine di evitare squilibri.» |
+| 3c361 | 3 | c | L-arginina | Polvere con un tenore minimo di L-arginina del 98 % (sulla sostanza secca) e un tenore massimo di umidità del 10 % L-arginina (acido 2(S)-ammino-5-guanidilpentanoico) ottenuta tramite fermentazione con *Corynebacterium glutamicum* KCTC 10423BP C<sub>6</sub>H<sub>14</sub>N<sub>4</sub>O<sub>2</sub> Numero CAS: 74-79-3 | Tutte | – | – | Il tasso di umidità indicato sull’etichetta dell’additivo. La L-arginina può essere immessa sul mercato e utilizza come additivo costituito da un preparato |
+| 3c362 | 3 | c | L-arginina | Polvere con un tenore minimo di L-arginina del 98 % (sulla sostanza secca) e un tenore massimo di acqua dell’0,5 % *Caratterizzazione della sostanza attiva:* L-arginina [acido (S)-2-ammino-5-guanidinopentanoico] prodotta mediante fermentazione con Corynebacterium glutamicum KCCM 10741P. Formula chimica: C<sub>6</sub>H<sub>14</sub>N<sub>4</sub>O<sub>2</sub> N. CAS: 74-79-3 | Tutte | – | – | L’L-arginina può essere immessa sul mercato e usata come additivo sotto forma di preparato. L’additivo può essere usato anche nell’acqua di abbeveraggio. Nelle istruzioni per l’uso dell’additivo e della premiscela indicare le condizioni di conservazione, la stabilità al trattamento termico e la stabilità nell’acqua di abbeveraggio. Indicazioni che devono figurare sull’etichetta dell’additivo e delle premiscele: «In caso di supplementazione con L-arginina, in particolare nell’acqua di abbeveraggio, è opportuno tenere conto di tutti agli amminoacidi essenziali e di quelli condizionatamente essenziali al fine di evitare squilibri.» Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative al fine di evitare i rischi di inalazione cui possono essere esposti gli utilizzatori dell’additivo e delle premiscele. |
+| 3c363 | 3 | c | L-arginina | Polvere con un tenore minimo di L-arginina del 98 % (sulla sostanza secca) e un tenore massimo di acqua dell’1,5 % *Caratterizzazione della sostanza attiva:* L-arginina [acido (S)-2-ammino-5-guanidinopentanoico] prodotta mediante fermentazione con *Escherichia coli* NITE BP-02186. Formula chimica: C<sub>6</sub>H<sub>14</sub>N<sub>4</sub>O<sub>2</sub> N. CAS: 74-79-3 | Tutte | – | – | L’L-arginina può essere immessa sul mercato e utilizzata come additivo sotto forma di preparato. L’additivo può essere usato anche nell’acqua di abbeveraggio. Nelle istruzioni per l’uso dell’additivo e delle premiscele indicare le condizioni di conservazione, la stabilità al trattamento termico e la stabilità nell’acqua di abbeveraggio. Il tasso di umidità è indicato sull’etichetta dell’additivo. Indicazioni che devono figurare sull’etichetta dell’additivo e della premiscela: «In caso di supplementazione con L-arginina, in particolare nell’acqua di abbeveraggio, occorre tenere conto di tutti gli amminoacidi essenziali e di quelli essenziali in presenza di determinate condizioni al fine di evitare squilibri.» |
+| 3c372 | 3 | c | Acido guanidoacetico (rectius guanidinoacetico) | Polvere con un tenore minimo del 98 % di acido guanidinoacetico (sulla sostanza secca). Caratterizzazione della sostanza attiva: acido guanidinoacetico prodotto mediante sintesi chimica. Formula chimica: C<sub>3</sub>H<sub>7</sub>N<sub>3</sub>O<sub>2</sub> Numero CAS: 352-97-6 Impurità: – tenore massimo di cianammide 0,03 %;– tenore massimo di diciandiammide 0,5 %. | Polli da ingrasso, suinetti svezzati e suini da ingrasso | 600 | 1200 | Il tasso di umidità è indicato sull’etichetta dell’additivo. L’acido guanidinoacetico può essere immesso sul mercato e impiegato come additivo costituito da un preparato. Nell’impiego dell’additivo occorre prestare attenzione all’integrazione di agenti metilanti diversi dalla metionina nell’alimentazione degli animali. Al fine di evitare i potenziali rischi da inalazione cui sono esposti gli utilizzatori dell’additivo e delle premiscele, gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure organizzative. Se tali rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e le premiscele sono impiegati con dispositivi di protezione individuale, tra cui mezzi di protezione dell’apparato respiratorio, guanti e occhiali di sicurezza. |
+| 3c3.5.1 | 3 | c | L-istidina monocloridrato monoidrato | L-istidina monocloridrato monoidrato 98 % prodotta da *Escherichia coli* (ATCC-9637) Formula chimica: C<sub>3</sub>H<sub>3</sub>N<sub>2</sub>-CH<sub>2</sub>-CH(NH<sub>2</sub>)-COOH· HCl· H<sub>2</sub>O | Salmonidi | – | – |  |
+| 3c3.6.1 | 3 | c | L-arginina | L-arginina 98% prodotta da *Corynebacterium glutamicum*(ATCC13870) Formula chimica: C<sub>6</sub>H<sub>14</sub>N<sub>4</sub>O<sub>2</sub> Numero CAS: 74-79-3 | Tutte | – | – |  |
+| 3c3.8.1 | 3 | c | L-isoleucina | L-isoleucina, di purezza minima del 93,4 % (sulla materia secca) prodotta da *Escherichia coli* (FERM ABP-10641) ≤ 1 % impurità non identificate (come materia secca) Caratterizzazione della sostanza attiva: L-isoleucina (C<sub>6</sub>H<sub>13</sub>NO<sub>2</sub>) | Tutte | – | – | Va indicato il tasso di umidità. Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio durante la manipolazione. |
+| 3c382 | 3 | c | L-leucina | Polvere con un tenore minimo di L-leucina del 98 % (sulla sostanza secca) e un tenore massimo di acqua dell’1,5 % *Caratterizzazione della sostanza attiva:<br>*L-leucina prodotta mediante fermentazione con *Escherichia coli* NITE BP-02351 Formula chimica: C<sub>6</sub>H<sub>13</sub>NO<sub>2</sub> Numero CAS: 61-90-5 | Tutte le specie animali | – | – | La L-leucina può essere immessa sul mercato e utilizzata come additivo costituito da un preparato. L’additivo può essere utilizzato anche nell’acqua di abbeveraggio. Nelle istruzioni per l’uso dell’additivo e della premiscela sono indicate le condizioni di conservazione, la stabilità al trattamento termico e la stabilità nell’acqua di abbeveraggio. Gli operatori del settore dell’alimentazione animale adottano procedure operative e misure organizzative al fine di evitare i rischi di inalazione cui possono essere esposti gli utilizzatori dell’additivo e della premiscela. Se questi rischi non possono essere eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e la premiscela devono essere utilizzati con dispositivi di protezione individuale, tra cui mezzi di protezione dell’apparato respiratorio. Il tenore di endotossine dell’additivo e il suo potenziale di polverizzazione garantiscono un’esposizione massima alle endotossine di 1 600 UI endotossine/m<sup>3</sup> di aria. |
+
+### 3.4 Gruppo funzionale d: urea e suoi derivati
+
+| N. d’iden-tificazione | Categoria | Gruppo funzionale | Additivo | Descrizione | Specie o categoria di animali | Tenore massimo in mg/kg di alimento completo per animali con un tasso di umidità del 12 %. | Osservazioni |
+|---|---|---|---|---|---|---|---|
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| 3d1 | 3 | d | Urea | Tenore di urea: minimo 97 % Tenore di azoto: 46 % Diaminometanone N. CAS: 58069-82-2, formula chimica: CO(NH2)2 | Ruminanti con un rumine funzionante | 8800 | Indicare nelle istruzioni per l’uso: «Somministrare urea solo ad animali con rumine funzionante. Somministrare la dose massima di urea in modo graduale. Il tenore massimo di urea deve essere somministrato solo come parte di una dieta ricca di carboidrati facilmente digeribili e con basso tenore di azoto solubile. Al massimo il 30 % del totale di azoto nella razione giornaliera deve derivare da urea-N.» |
+
+Allegato 3.1
 
-Categoria 1: additivi tecnologici
-Gruppo funzionale: a) conservanti
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-1
-
-2
-
-3
-
-4
-
-5
-
-1a0001
-
-1
-
-a
-
-Lactobacillus fermentum (NCIMB
-41636), Lactobacillus plantarum
-(NCIMB 41638) e
-Lactobacillus rhamnosus (NCIMB
-41640)
-
-Preparato di Lactoba- Cani
-cillus fermentum
-(NCIMB 41636),
-Lactobacillus plantarum (NCIMB 41638)
-e Lactobacillus
-rhamnosus (NCIMB
-41640) contenente un
-minimo di Lactobacilli totali di 1,0 × 108
-CFU/g di additivo
-(con un minimo di
-ciascun Lactobacillus
-di 1,0 × 107 CFU/g di
-additivo)
-Caratterizzazione
-
-21
-
-19
-
-6
-
-Età
-massima
-
-Tenore
-minimo
-
-Tenore massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-7
-
-8
-
-9
-
-10
-
-–
-
-–
-
-–
-
-Nelle istruzioni per l’uso
-dell’additivo e della premiscela indicare le condizioni
-di conservazione.
-Questo additivo deve essere
-usato soltanto nei prodotti
-derivati dall’avena e nel latte
-pastorizzato.
-3. Livelli raccomandati di
-uso dell’additivo:
-– 6 × 108 CFU/kg di
-prodotti derivati
-dall’avena (tasso di umidità del 90 %);
-– 2,7 × 1010 CFU/kg di
-latte pastorizzato.
-
-Nuovo testo giusta il n. II cpv. 1 dell’O del DEFR del 18 ott. 2017 (RU 2017 6421). Aggiornato dal n. II cpv. 2 dell’O del DEFR del 31 ott. 2018 (RU 2018
-4453) e dal n. II dell’O del DEFR del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3623).
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-1
-
-E 200
-E 202
-E 236
-E 237
-
-20
-
-Categoria
-
-2
-
-1
-1
-1
-1
-
-Gruppo
-funzionale
-
-3
-
-a
-a
-a
-a
-
-Additivo
-
-4
-
-Acido sorbico
-Sorbato di potassio
-Acido formico
-Formiato di sodio
-
-Denominazione chimica,
-descrizione
-
-5
-
-della sostanza attiva:
-Cellule vitali di
-Lactobacillus fermentum (NCIMB 41636),
-Lactobacillus plantarum (NCIMB 41638)
-e Lactobacillus
-rhamnosus (NCIMB
-41640).
-
-C6H8O2
-C6H7O2K
-CH2O2
-CHO2Na
-
-Specie animale o
-categoria di
-animali
-
-Età
-massima
-
-6
-
-7
-
-Tutte
-Tutte
-Tutte
-Tutte
-
-Tenore
-minimo
-
-Tenore massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-
-–
-–
-–
-–
-
-8
-
-–
-–
-–
-–
-
-9
-
-10
-
-–
-–
-–
-–
-
-Al fine di evitare i potenziali
-rischi di inalazione e di
-contatto cutaneo od oculare
-cui sono esposti gli utilizzatori dell’additivo e delle
-premiscele, gli operatori del
-settore dell’alimentazione
-animale devono adottare
-procedure operative e misure
-organizzative appropriate.
-Laddove i rischi non possano
-essere ridotti a livelli accettabili mediante tali procedure
-e misure, l’additivo e le
-premiscele vanno impiegati
-indossando gli opportuni
-dispositivi di protezione
-individuale, compresi quelli
-per la protezione della pelle.
-Tutti gli alimenti
-Tutti gli alimenti
-Tutti gli alimenti
-Tutti gli alimenti
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-Età
-massima
-
-Tenore
-minimo
-
-Tenore massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-1a237a
-
-1
-
-a
-
-Potassio diformiato
-
-Potassio diformiato:
-50 ± 5 %
-Acqua: 50 ± 5 %
-N. CAS 20642-05-1
-C2H3O4K
-Prodotto mediante
-sintesi chimica
-
-Tutte le specie –
-animali
-
-–
-
-–
-
-– Autorizzato solo nel
-pesce crudo e nei sottoprodotti ittici destinati
-all’alimentazione degli
-animali con un tenore
-massimo di 9000 mg di
-potassio diformiato come
-sostanza attiva per kg di
-pesce crudo.
-– Per l’impiego negli
-alimenti per suini, la miscela delle varie fonti di
-potassio diformiato non
-deve superare i livelli
-massimi consentiti negli
-alimenti completi di
-18 000 mg per kg di alimento completo per i
-suinetti svezzati e 12 000
-mg per kg di alimento
-completo per le scrofe e i
-suini da ingrasso.
-– Indicare nelle istruzioni
-per l’uso: «La somministrazione simultanea di
-altri acidi organici alle
-dosi massime consentite è
-controindicata».
-– «Per motivi di sicurezza
-utilizzare dispositivi di
-protezione dell’apparato
-respiratorio, occhiali e
-guanti durante la manipolazione ».
-
-21
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-Età
-massima
-
-Tenore
-minimo
-
-Tenore massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-E 238
-E 250
-
-1
-1
-
-a
-a
-
-Formiato di calcio
-Nitrito di sodio
-
-C2H2O4Ca
-NaNO2
-
-Tutte
-Cani e gatti
-
-–
-–
-
-–
-–
-
-–
-100
-
-E 260
-E 262
-E 263
-E 270
-E 280
-E 281
-E 282
-E 284
-
-1
-1
-1
-1
-1
-1
-1
-1
-
-a
-a
-a
-a
-a
-a
-a
-a
-
-C2H4O2
-C4H7O4Na
-C4H6O4Ca
-C3H6O3
-C3H6O2
-C3H5O2Na
-C6H10O4Ca
-C3H9O2N
-
-Tutte
-Tutte
-Tutte
-Tutte
-Tutte
-Tutte
-Tutte
-Tutte
-
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-
-E 295
-
-1
-
-a
-
-Acido acetico
-Diacetato di sodio
-Acetato di calcio
-Acido lattico
-Acido propionico
-Propionato di sodio
-Propionato di calcio
-Propionato di ammonio
-Formiato di ammonio
-
-Tutti gli alimenti
-Solamente alimenti con
-tenore d’acqua superiore al
-20 %
-Tutti gli alimenti
-Tutti gli alimenti
-Tutti gli alimenti
-Tutti gli alimenti
-Tutti gli alimenti
-Tutti gli alimenti
-Tutti gli alimenti
-Tutti gli alimenti
-
-CH5O2N
-
-Tutte
-
-–
-
-–
-
-–
-
-Tutti gli alimenti
-
-22
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-Età
-massima
-
-Tenore
-minimo
-
-Tenore massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-E 296
-1a297
-
-1
-1
-
-a
-a
-
-Acido DL-malico
-Acido fumarico
-99,5 % per le forme
-solide
-N. CAS 110-17-8
-
-C4H6O5
-C4H4O4
-
-Tutte
-Pollame e
-suini
-Animali
-giovani nutriti
-con alimenti
-d’allattamento
-Altre specie
-animali
-Tutte
-Tutte
-
-–
-–
-
-–
-–
-
-–
-20 000
-
-–
-
-–
-
-10 00022
-
-Tutti gli alimenti
-Per motivi di sicurezza
-utilizzare dispositivi di
-protezione dell’apparato
-respiratorio, occhiali e guanti
-durante la manipolazione.
-
-–
-
-–
-
-–
-
-–
-–
-
-–
-–
-
-–
-–
-
-E 327
-E 330
-
-22
-
-23
-
-1
-1
-
-a
-a
-
-Lattato di calcio
-Acido citrico
-
-Per kg di alimenti d’allattamento.
-
-C6H10O6Ca
-C6H8O7
-
-Tutti gli alimenti
-Tutti gli alimenti
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-Età
-massima
-
-Tenore
-minimo
-
-Tenore massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-1a338
-
-1
-
-a
-
-Acido ortofosforico
-
-Preparato di acido
-ortofosforico
-(67 %–85,7 %) p/p
-(soluzione acquosa)
-Sostanza attiva: acido
-ortofosforico H3PO4
-N. CAS 7664-38-2
-Acidi volatili:
-≤ 10 mg/kg (espressi
-come acido acetico)
-Cloruri: ≤ 200 mg/kg
-(espressi come cloro)
-Solfati: ≤ 1500 mg/kg
-(espressi come
-CaSO4)
-
-Tutte
-
-–
-
-–
-
-–
-
-Per motivi di sicurezza
-utilizzare dispositivi di
-protezione dell’apparato
-respiratorio, occhiali, guanti
-e abbigliamento protettivo
-durante la manipolazione.
-Il tenore di fosforo deve
-comparire sull’etichetta della
-premiscela.
-
-24
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-Età
-massima
-
-7
-
-Tenore massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-1j514ii
-
-1
-
-a
-
-Bisolfato di sodio
-
-Bisolfato di sodio:
-≥ 95,2 %
-N. CAS 7681-38-1
-NaHSO4 Na 19,15 %
-SO4 80,01 %
-Prodotto mediante
-sintesi chimica
-
-Tutte le specie –
-animali
-diverse da
-gatti e visoni
-Gatti
-Visoni
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di animali
-
-1.2
-
-Tenore
-minimo
-
-8
-
-9
-
-10
-
-4000
-
-Nelle istruzioni per l’uso
-dell’additivo e della premiscela, indicare la temperatura
-di conservazione, il periodo
-di conservazione e la stabilità
-quando incorporati in pellet.
-Per motivi di sicurezza
-utilizzare dispositivi di
-protezione dell’apparato
-respiratorio, occhiali e guanti
-durante la manipolazione.
-Il tenore totale di bisolfato di
-sodio non deve superare i
-livelli massimi consentiti
-negli alimenti completi
-stabiliti per ciascuna specie.
-
-20 000
-10 000
-
-Gruppo funzionale: b) antiossidanti
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Età
-massima
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-E 300
-1b301
-
-1
-1
-
-b
-b
-
-Acido L-ascorbico
-Ascorbato di sodio
-
-C6H8O6
-C6H7O6Na
-
-Tutte
-Tutte
-
-–
-–
-
-–
-–
-
-–
-–
-
-Tutti gli alimenti
-Tutti gli alimenti
-
-25
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di animali
-
-Età
-massima
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-1b302
-1b304
-
-1
-1
-
-b
-b
-
-C12H14O12Ca – 2H2O Tutte
-C22H38O7
-Tutte
-
-1b306
-(i) / (ii)
-
-1
-
-b
-
-Ascorbato di calcio
-Palmitato di ascorbile
-(Vit. C)
-Estratti di origine
-naturale
-(i) ricchi in tocoferolo
-(ii) ricchi in (delta-)
-tocoferolo
-
-26
-
-6
-
-Alfa-, beta-, gamma- e Tutte
-delta-tocoferolo.
-Formula chimica:
-C29H50O2
-N. CAS: 59-02-9
-C28H48O2
-N. CAS: 490-23-3
-C28H48O2
-N. CAS: 54-28-4
-C27H46O2
-N. CAS: 119-13-1
-(i) Estratti di tocoferolo di origine naturale, in forma
-liquida oleosa, ottenuti per estrazione da oli vegetali.
-(i) Criteri di purezza:
-tocoferoli totali
-min. 30 %.
-(ii) Estratti ricchi in
-delta-tocoferolo di
-origine naturale, in
-
-7
-
-8
-
-9
-
-10
-
-–
-
-–
-
-–
-
-Tutti gli alimenti
-Tutti gli alimenti
-Gli estratti di tocoferolo da
-oli vegetali possono essere
-immessi sul mercato e
-utilizzati come additivo
-sotto forma di preparato.
-Nelle istruzioni per l’uso
-dell’additivo indicare le
-condizioni di conservazione e di stabilità e, per le
-premiscele, le condizioni di
-conservazione.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di animali
-
-Età
-massima
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-1b307
-
-1
-
-b
-
-Alfa-tocoferolo
-
-E 310
-
-1
-
-b
-
-Gallato di propile
-
-23
-
-27
-
-5
-
-6
-
-forma liquida
-oleosa, ottenuti per
-estrazione da oli
-vegetali.
-(ii) Criteri di purezza:
-tocoferoli totali
-min. 80 % con delta-tocoferolo min.
-70 %.
-Tutte
-Alfa-tocoferolo
-Caratterizzazione
-della sostanza attiva:
-dl-α-tocoferolo.
-C29H50O2
-N. CAS: 10191-41-0
-Alfa-tocoferolo, in
-forma liquida oleosa,
-prodotto mediante
-sintesi chimica: Criteri
-di purezza: min. 96 %
-C10H12O5
-Tutte
-
-Al massimo 100 mg/kg da soli o in combinazione con E 310, E 311 e E 312.
-
-7
-
-8
-
-9
-
-10
-
--
-
--
-
--
-
-L’alfa-tocoferolo può
-essere immesso sul mercato
-e utilizzato come additivo
-sotto forma di preparato.
-Nelle istruzioni per l’uso
-dell’additivo indicare le
-condizioni di conservazione e di stabilità e, per le
-premiscele, le condizioni di
-conservazione.
-
-–
-
-–
-
-10023
-
-Tutti gli alimenti
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di animali
-
-Età
-massima
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-E 320
-
-1
-
-b
-
-C11H16O2
-
-Tutte
-
-–
-
-–
-
-15024
-
-Tutti gli alimenti
-
-E 321
-
-1
-
-b
-
-C15H24O
-
-Tutte
-
-–
-
-–
-
-15025
-
-Tutti gli alimenti
-
-E 324
-
-1
-
-b
-
-Butilidrossianisolo
-(BHA)
-Butilidrossitoluene
-(BHT)
-Etossichina
-
-C14H19ON
-
-Tutte
-
--
-
--
-
-15026
-
-Autorizzazione sospesa per
-gli alimenti composti per
-animali: questo additivo
-non può essere aggiunto in
-fase di fabbricazione
-dell’alimento, ma può
-esservi presente come
-residuo del trattamento di
-farine di pesce.
-
-24
-25
-26
-
-28
-
-Al massimo 150 mg/kg da soli o in combinazione con E 320, E 321 e E 324.
-Al massimo 150 mg/kg da soli o in combinazione con E 320, E 321 e E 324.
-Al massimo 150 mg/kg, da soli o in miscela con E 320, E 321 e E 324.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-1.3
-
-Gruppi funzionali: c) emulsionanti; d) stabilizzanti; e) addensanti; f) gelificanti
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-1
-
-2
-
-3
-
-4
-
-5
-
-1c322
-
-1
-
-c; d; e; f
-
-Lecitine
-
-1c322(i)
-
-1
-
-c; d; e; f
-
-Lecitine liquide
-
-1c322(ii)
-
-1
-
-c; d; e; f
-
-Lecitine idrolizzate
-
-Preparazione di lecitine
-Tutte
-aventi un minimo di:
-– fosfolipidi ≥ 18 %;
-– lisofosfolipidi ≥ 11 %.
-– Umidità ≤ 1 %
-Lecitine (numero CAS 800243-5) estratte da semi di soia
-Preparazione di lecitine:
-Tutte
-fosfolipidi ≥ 48 %
-Umidità ≤ 1 %
-Forma liquida
-Lecitine liquide (numero
-CAS 8002-43-5) estratte da
-semi di colza, girasole e/o
-semi di soia
-Preparazione di lecitine
-Tutte
-idrolizzate:
-fosfolipidi ≥ 44 %
-Umidità ≤ 1 %
-Forma liquida
-Lecitine liquide idrolizzate
-(numero CAS 8002-43-5)
-estratte da girasole e/o semi
-di soia
-
-29
-
-6
-
-Età
-massima
-
-Tenore
-minimo
-
-Tenore massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-7
-
-8
-
-9
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-10
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-1
-
-Categoria
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-Età
-massima
-
-Tenore
-minimo
-
-Tenore massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-1c322(iii) 1
-
-c; d; e; f
-
-Lecitine disoleate
-
-Tutte
-
-–
-
-–
-
-–
-
-E 401
-
-1
-
-c; d; e; f
-
-Alginato di sodio
-
-Preparazione di lecitine
-disoleate aventi un minimo
-di: fosfolipidi ≥ 75 %
-Umidità ≤ 2 %
-Forma solida
-Lecitine solide disoleate
-(numero CAS 8002-43-5)
-estratte da girasole e/o semi
-di soia e sgrassate mediante
-estrazione con solvente
-–
-
-–
-
-–
-
-–
-
-Tutti gli alimenti
-
-E 406
-
-1
-
-c; d; e; f
-
-Agar-Agar
-
-–
-
-Pesci, animali
-da compagnia
-e altri animali
-non destinati
-alla produzione di derrate
-alimentari
-Animali da
-compagnia e
-altri animali
-non destinati
-alla produzione di derrate
-alimentari
-
-–
-
-–
-
-–
-
-Tutti gli alimenti
-
-30
-
-2
-
-Gruppo
-funzionale
-
-10
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-Età
-massima
-
-Tenore
-minimo
-
-Tenore massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-E 407
-
-1
-
-c; d; e; f
-
-Carragenina
-
-–
-
-–
-
-–
-
-–
-
-Tutti gli alimenti
-
-E 410
-
-1
-
-c; d; e; f
-
-–
-
-–
-
-–
-
-–
-
-Tutti gli alimenti
-
-E 412
-
-1
-
-c; d; e; f
-
-–
-
-Tutte
-
-–
-
-–
-
-–
-
-Tutti gli alimenti
-
-E 413
-E 414
-E 415
-E 433
-
-1
-1
-1
-1
-
-c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
-
-–
-–
-–
-–
-
-Tutte
-Tutte
-Tutte
-Tutte
-
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-–
-–
-–
-500027
-
-Tutti gli alimenti
-Tutti gli alimenti
-Tutti gli alimenti
-Soltanto negli alimenti d’allattamento
-
-E 460
-
-1
-
-c; d; e; f
-
-–
-
-Tutte
-
-–
-
-–
-
-–
-
-Tutti gli alimenti
-
-E 461
-E 462
-
-1
-1
-
-c; d; e; f
-c; d; e; f
-
-Farina di semi di
-carrube
-Farina di semi di
-guar o gomma di
-guar
-Gomma adragante
-Gomma arabica
-Gomma di xantano
-Monooleato di
-poliossietilene(20)sorbitano
-Cellulosa microcristallina
-Metilcellulosa
-Etilcellulosa
-
-Animali da
-compagnia e
-altri animali
-non destinati
-alla produzione di derrate
-alimentari
-Tutte
-
-–
-–
-
-Tutte
-Tutte
-
-–
-–
-
-–
-–
-
-–
-–
-
-Tutti gli alimenti
-Tutti gli alimenti
-
-27
-
-31
-
-Separatamente o in miscela con altri polisorbati (E 432, E 433, E 434, E 435, E 436).
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-Età
-massima
-
-Tenore
-minimo
-
-Tenore massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-E 463
-
-1
-
-c; d; e; f
-
-–
-
-Tutte
-
-–
-
-–
-
-–
-
-Tutti gli alimenti
-
-E 464
-
-1
-
-c; d; e; f
-
-–
-
-Tutte
-
-–
-
-–
-
-–
-
-Tutti gli alimenti
-
-E 466
-
-1
-
-c; d; e; f
-
-–
-
-Tutte
-
-–
-
-–
-
-–
-
-Tutti gli alimenti
-
-E 484
-
-1
-
-c; d; e; f
-
-–
-
-Tutte
-
-–
-
-–
-
-–
-
-Tutti gli alimenti
-
-E 487
-
-1
-
-c; d; e; f
-
-–
-
-Vitelli
-
-–
-
-–
-
-6000
-
-Soltanto negli alimenti d’allattamento
-
-E 493
-
-1
-
-c; d; e; f
-
-–
-
-Tutte
-
-–
-
-–
-
-–
-
-Tutti gli alimenti
-
-E 499
-
-1
-
-c; d; e; f
-
-Idrossi-propilcellulosa
-Idrossi-propil-metilcellulosa
-Carbossimetilcellulosa (sale sodico
-dell’etere carbossimetilico della
-cellulosa)
-Ricinoleato di
-glicerina polietilenglicole
-Esteri polietilenglicoli di acidi grassi
-dell’olio di soia
-Monolaurato di
-sorbitano
-Gomma di cassia
-
-–
-
-Cani e gatti
-
-–
-
-–
-
-17 600
-
-Solamente alimenti
-con tenore d’acqua
-superiore al 20 %
-
-32
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-1.4
-
-Gruppi funzionali: g) leganti; h) sostanze per il controllo della contaminazione dei radionuclidi e i) antiagglomeranti
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-1i534
-
-1
-
-i
-
-Tartrati di sodio e
-ferro
-
-Tutte
-
--
-
--
-
-L’additivo va utilizzato solo in NaCl
-(cloruro di sodio).
-Dose minima raccomandata: 26 mg di
-tartrati di sodio e ferro/kg di NaCl (equivalente a 3 mg di ferro/kg di NaCl).
-Dose massima raccomandata: 106 mg di
-tartrati di sodio e ferro/kg di NaCl.
-
-E 535
-
-1
-
-g; i
-
-Ferrocianuro di sodio
-
-Preparazione di prodotti di
-complessazione di tartrati
-di sodio con cloruro di
-ferro (III) in soluzione
-acquosa ≤ 35 % (in peso)
-Caratterizzazione della
-sostanza attiva:
-Prodotto di complessazione di ferro (III) con acido
-D(+)-, L(-)- e meso-2,3diidrossibutandioico
-Rapporto: ferro e mesotartrato 1:1
-Rapporto: ferro e totale di
-isomeri di tartrato 1:1,5
-N. CAS: 1280193-05-9
-Fe(OH)2C4H4O6Na
-Cloruro: ≤ 25 %
-Ossalati: ≤ 1,5 % espressi
-in acido ossalico
-Ferro: ≥ 8 % ferro (III)
-Na4[Fe(CN)6] · 10H2O
-
-33
-
-Tutte
-
-Tenore massimo: 80 mg/kg NaCl (calcolato come anione di ferrocianuro)
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-Tenore
-minimo
-
-7
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-E 536
-
-1
-
-g; i
-
-K4[Fe(CN)6] · 3H2O
-
-Tutte
-
-E 551a
-
-1
-
-g; i
-
-–*
-
-Tutte
-
-E 551b
-E 551c
-
-1
-1
-
-g; i
-g; i
-
-–*
-–*
-
-E 552
-
-1
-
-g; i
-
-E 554
-
-1
-
-g; i
-
-E 558
-
-1
-
-g; i
-
-Ferrocianuro di
-potassio
-Acido silicico precipitato ed essiccato
-Silice colloidale
-Kieselguhr (terra di
-diatomee purificata)
-Silicato di calcio
-sintetico
-Silicato di sodio e
-allu-minio, sintetico
-Bentonitemontmorillonite
-
-34
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-8
-
-9
-
-–
-
-–
-
-Tenore massimo: 80 mg/kg NaCl (calcolato come anione di ferrocianuro)
-Tutti gli alimenti
-
-Tutte
-Tutte
-
-–
-–
-
-–
-–
-
-Tutti gli alimenti
-Tutti gli alimenti
-
-–*
-
-Tutte
-
-–
-
-–
-
-Tutti gli alimenti
-
-–*
-
-Tutte
-
-–
-
-–
-
-Tutti gli alimenti
-
-–*
-
-Tutte
-
-20 000
-
-Tutti gli alimenti.
-La miscela con additivi del gruppo dei
-«coccidiostatici e istomonostatici» è
-vietata tranne per quanto riguarda i
-seguenti casi: monensin sodico, narasin,
-lasalocidsodio, salinomicina sodica e
-robenidina.
-Indicazione sull’etichetta del nome
-specifico dell’additivo.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-–
-
-1
-
-g; i
-
-Olio di paraffina
-
-Olio bianco medicamentoso
-
-Tutte
-
-–
-
-50 000
-
-1m558i
-
-1
-
-g,h,i
-
-Bentonite
-
-Bentonite: ≥ 50 % smectite
-
-Tutte
-
-Autorizzato solo nelle premiscele di
-additivi e negli alimenti minerali.
-Tenore massimo per le premiscele e gli
-alimenti minerali.
-Alimenti composti per animali: tenore
-massimo conformemente al tasso di
-premiscela.
-Indicare nelle istruzioni per l’uso:
-– «Va evitata la somministrazione
-simultanea per via orale di macrolidi.»;
-per il pollame:
-– «Va evitata la somministrazione
-simultanea di robenidina.»
-La somministrazione simultanea di
-coccidiostatici diversi dalla robenidina è
-controindicata quando il livello della
-bentonite supera i 5000 mg per kg di
-alimento completo per animali con un
-tasso di umidità del 12 %.
-La quantità totale di bentonite non deve
-superare il livello massimo consentito nell’alimento completo per animali: 20 000
-mg per kg di alimento completo per
-animali con un tasso di umidità del 12 %.
-Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione.
-
-35
-
-20 000
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-1
-
-Categoria
-
-2
-
-Gruppo
-funzionale
-
-3
-
-Additivo
-
-4
-
-E 559
-
-1
-
-g; i
-
-Argilla caolinitica,
-esente da amianto
-
-E 560
-
-1
-
-g; i
-
-Miscela naturale di
-steatite e clorite
-
-36
-
-Denominazione chimica,
-descrizione
-
-5
-
-Miscele naturali di minerali contenenti almeno il
-65 % di silicati complessi
-di alluminio idratati con
-preponderante presenza di
-caolinite*
-Miscele naturali di steatite
-e clorite esenti da amianto,
-con una purezza minima
-delle miscele dell’85 %
-
-Specie animale o
-categoria di
-animali
-
-Tenore
-minimo
-
-6
-
-7
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-8
-
-9
-
-Tutte
-
-–
-
-–
-
-Impiego per il controllo della contaminazione dei radionuclidi:
-La miscela delle varie fonti di bentonite
-non deve superare il livello massimo
-consentito nell’alimento completo per
-animali: 20 000 mg per kg di alimento
-completo per animali con un tasso di
-umidità del 12 %.
-L’additivo può essere utilizzato quando gli
-alimenti per animali sono contaminati da
-cesio radioattivo per controllare tale
-contaminazione negli animali e nei prodotti di origine animale.
-Tutti gli alimenti
-
-Tutte
-
-–
-
-–
-
-Tutti gli alimenti
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-E 561
-
-1
-
-g; i
-
-Vermiculite
-
-Tutte
-
-–
-
-E 562
-
-1
-
-g; i
-
-Sepiolite
-
-Tutte
-
-–
-
-20 000
-
-Tutti gli alimenti
-
-E 563
-
-1
-
-g; i
-
-Argilla sepiolitica
-
-Tutte
-
-–
-
-20 000
-
-Tutti gli alimenti
-
-E 565
-E 566
-
-1
-1
-
-g; i
-g; i
-
-Lignosolfati
-Natrolite-fonolite
-
-Silicato naturale di magnesio, alluminio e ferro,
-espanso mediante riscaldamento, esente da amianto.
-Tenore massimo di fluoro:
-0,3 %*
-Silicato di magnesio
-idratato di origine sedimentaria contenente
-almeno 60 % di sepiolite e
-al massimo 30 % di montmorillonite, esente da
-amianto
-Silicato di magnesio
-idratato di origine sedimentaria contenente
-almeno il 40 % di sepiolite
-e il 25 % di illite, esente
-da amianto.
-–*
-Miscela naturale di silicati
-di alluminio (alcalini e
-alcalino-terrosi) e di
-idrosilicati di alluminio,
-natrolite (43–46,5 %) e
-feldspato*
-
-Tutte
-Tutte
-
-–
-–
-
-25 000
-
-Tutti gli alimenti
-Tutti gli alimenti
-
-37
-
-8
-
-9
-
-Tutti gli alimenti
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di
-animali
-
-1
-
-2
-
-3
-
-4
-
-5
-
-E 567
-
-1
-
-g; i
-
-Clinoptilolite di
-origine vulcanica
-
-1g568
-
-1
-
-g; i
-
-Clinoptilolite di
-origine sedimentaria
-
-Suini, pollame
-Alluminosilicato d’idrato
-di calcio di origine vulcanica contenente almeno
-85 % di clinoptilolite e al
-massimo 15 % di feldspati,
-miche e argille esenti da
-fibre e da quarzo.
-Tenore massimo di piombo: 80 mg/kg.
-Clinoptilolite (aluminosili- Tutte
-cato idrato di calcio e
-sodio) di origine sedimentaria ≥ 80 % e minerali
-argillosi ≤ 20 % (esenti da
-fibre e quarzo).
-Numero CAS: 12173-10-3
-
-6
-
-E 599
-
-1
-
-g; i
-
-Perlite
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-7
-
-8
-
-9
-
-–
-
-20 000
-
-Tutti gli alimenti
-
-10 000
-
-Per motivi di sicurezza utilizzare dispositivi di protezione dell’apparato respiratorio, occhiali e guanti durante la manipolazione.
-La quantità totale di clinoptilolite di
-origine sedimentaria da tutte le fonti non
-deve superare il tenore massimo di 10 000
-mg
-Tutti gli alimenti
-
-Silicato naturale di sodio e Tutte
-–
-–
-alluminio, espanso mediante riscaldamento, esente da
-amianto*
-* Tenore massimo di diossine: 500 pg WHO-PCDD/F-TEQ/kg. Il tenore di diossine equivale alla somma di policlorodibenzo-para-diossine (PCDD) e di policlorodibenzofurano (PCDF), espresso in equivalenti tossici dell’Organizzazione mondiale della sanità (OMS), applicando i TEF-OMS (fattori d’equivalenza tossica). Il tenore deve essere espresso come tenore massimo, ovvero i tenori sono calcolati supponendo che tutti i valori congeneri differenti sotto il limite di rilevazione siano uguali al limite di rilevazione.
-
-38
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-1.5
-
-Gruppo funzionale: j) regolatori dell’acidità
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-E 296
-1j524
-
-1
-1
-
-j
-j
-
-Acido malico DL e L
-Idrossido di sodio
-
-1j514ii
-
-1
-
-j
-
-Bisolfato di sodio
-
-39
-
-Denominazione
-chimica,
-descrizione
-
-Specie animale
-o categoria di
-animali
-
-5
-
-6
-
-7
-
-8
-
-9
-
-Cani e gatti
-Cani, gatti,
-pesci ornamentali
-Tutte le
-specie
-animali
-diverse da
-gatti e visoni
-Gatti
-Visoni
-
-–
-–
-
-–
-–
-
-–
-–
-
-–
-
-4000
-
-Nelle istruzioni per l’uso
-dell’additivo e della premiscela, indicare la temperatura di
-conservazione, il periodo di
-conservazione e la stabilità
-quando incorporati in pellet.
-Per motivi di sicurezza utilizzare dispositivi di protezione
-dell’apparato respiratorio,
-occhiali e guanti durante la
-manipolazione.
-Il tenore totale di bisolfato di
-sodio non deve superare i
-livelli massimi consentiti negli
-alimenti completi stabiliti per
-ciascuna specie.
-
-Bisolfato di
-sodio:
-≥ 95,2 %
-N. CAS
-7681-38-1
-NaHSO4
-Na 19,15 %
-SO4 80,01 %
-Prodotto
-mediante
-sintesi
-chimica
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-
-20 000
-10 000
-
-916.307.1
-
-Produzione agricola
-
-1.6
-Codice
-
-1k2103
-1k2101
-
-40
-
-Gruppo funzionale k) additivi per l’insilamento
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Sottogruppo
-
-Uso
-
-1
-
-k
-
-Enzimi
-
-Conservante per insilati
-
-1
-
-k
-
-Enzimi
-
-Conservante per insilati
-
-1
-1
-
-k
-k
-
-Enzimi
-Enzimi
-
-Conservante per insilati
-Conservante per insilati
-
-1
-
-k
-
-Enzimi
-
-Conservante per insilati
-
-1
-1
-1
-
-k
-k
-k
-
-Microrganismi
-Microrganismi
-Enzimi
-
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-
-1
-
-k
-
-Enzimi
-
-Conservante per insilati
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-
-Alfa-amilasi EC 3.2.1.1 a partire da Bacillus amyloliquefaciens DSM 9553, SD80
-Alfa-amilasi EC 3.2.1.1 a partire da Aspergillus orizae DS
-114 o CBS 585.94
-Alfa-amilasi EC 3.2.1.1 a partire da Bacillus subtilis DS 098
-Beta-glucanasi EC 3.2.1.6 a partire da Aspergillus niger
-MUCL 39199
-Cellulase EC 3.2.1.4 a partire da Aspergillus niger CBS
-120604 294
-Pediococcus pentosaceus DSM 12834
-Pediococcus pentosaceus DSM 16244
-Cellulasi EC 3.2.1.4 a partire da Trichoderma longibrachiatum ATCC PTA-10001, ATCC 74252, CBS 120604 294
-Xilanasi EC 3.2.1.8 a partire da Trichoderma longibrachiatum MUCL 39203, CBS 614.94
-Enterococcus faecium CCM 6226
-Enterococcus faecium CNCM I-3236 / ATCC 19434
-
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-
-Enterococcus faecium NCIMB 30122
-Enterococcus faecium SF202 DSM 4788 ATCC 53519
-Enterococcus faecium SF301 DSM 4789 ATCC 55593
-Lactobacillus buchneri CCM 1819
-Lactobacillus buchneri KKP. 907
-Lactobacillus casei ATCC 7469
-Lactobacillus plantarum DSM 12836
-Lactobacillus plantarum DSM 12837
-
-Altre disposizioni
-
-R UE 1263/2011
-R UE 514/2010
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Codice
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Sottogruppo
-
-Uso
-
-Altre disposizioni
-
-1k1009
-1k1010
-1k1011
-1k20601
-1k20602
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-
-R UE 84/2014
-R UE 84/2014
-R UE 84/2014
-R UE 304/214
-R UE 304/2014
-
-1k20710
-1k20711
-1k20713
-1k20714
-1k20715
-1k20716
-
-1
-1
-1
-1
-1
-1
-
-k
-k
-k
-k
-k
-k
-
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-
-R UE 863/2011
-R UE 1263/2011
-R UE 841/2012
-R UE 841/2012
-R UE 838/2012
-R UE 1065/2012
-
-1k20717
-1k20718
-1k20719
-
-1
-1
-1
-
-k
-k
-k
-
-Lactobacillus plantarum K KKP/593/p
-Lactobacillus plantarum LP287 DSM 5257 ATCC 55058
-Lactobacillus plantarum LP329 DSM 5258 ATCC 55942
-Lactobacillus plantarum NCIMB 30094
-Lactococcus lactis SR 3.54 NCIMB 30117
-Pediococcus acidilactici DSM 16243
-Pediococcus pentosaceus DSM 12834
-Pediococcus pentosaceus DSM 16244
-Saccharomyces cerevisiae IFO 0203
-Pediococcus pentosaceus DSM 14021
-Pediococcus acidilactici DSM 23688 (33-11 NCIMB 30085)
-Pediococcus acidilactici DSM 23689 (33-06 NCIMB 30086)
-Enterococcus faecium NCIMB 10415
-Enterococcus faecium DSM 22502 ,NCIMB 11181, CCM
-6226
-Lactobacillus brevis DSM 12835
-Lactobacillus rhamnosus NCIMB 30121
-Lactobacillus plantarum NCIMB 41028
-Lactobacillus plantarum L54 NCIMB 30148
-Lactobacillus brevis DSM 21982
-Lactobacillus plantarum DSM 23377 (AK 5106 DSM
-20174)
-Lactobacillus plantarum CNCM I-3235 / ATCC 8014
-Lactobacillus plantarum IFA 96 (DSM 19457)
-Lactobacillus plantarum DSM 16565
-
-Microrganismi
-Microrganismi
-Microrganismi
-
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-
-R UE 1065/2012
-R UE 1065/2012
-R UE 1065/2012
-
-41
-
-916.307.1
-
-Produzione agricola
-
-Codice
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Sottogruppo
-
-Uso
-
-Altre disposizioni
-
-1k20720
-1k20721
-1k20722
-
-1
-1
-1
-
-k
-k
-k
-
-Microrganismi
-Microrganismi
-Microrganismi
-
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-
-R UE 1065/2012
-R UE 1065/2012
-R UE 1065/2012
-
-1k20724
-1k20725
-1k20726
-1k20727
-1k20728
-1k20729
-1k20730
-1k20731
-1k20732
-1k20733
-1k20734
-1k20735
-1k20736
-1k20737
-1k20738
-1k20739
-1k2074
-1k20740
-1k20741
-1k20742
-1k20743
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-
-Lactobacillus plantarum DSM 16568
-Lactobacillus plantarum LMG-21295 (MiLAB 393)
-Lactobacillus plantarum DSM 11672 = Lactobacillus
-plantarum CNCM MA 18/5U
-Lactobacillus plantarum VTT E-78076
-Lactobacillus plantarum ATCC PTSA-6139 (24011)
-Lactobacillus plantarum LP286 DSM 4784 ATCC 53187
-Lactobacillus plantarum LP318 DSM 4785 (DSM 18113)
-Lactobacillus plantarum LP319 DSM 4786 (DSM 18114)
-Lactobacillus plantarum LP346 DSM 4787 ATCC 55943
-Lactobacillus plantarum LP347 DSM 5284 ATCC 55944
-Lactobacillus plantarum DSM 3676
-Lactobacillus plantarum DSM 3677
-Lactobacillus buchneri DSM 13573
-Lactobacillus buchneri NCIMB 30139
-Lactobacillus casei ATCC PTA 6135 (LC 32909)
-Lactobacillus plantarum NCIMB 30083 (LSI)
-Lactobacillus plantarum NCIMB 30084 (L-256)
-Lactobacillus buchneri DSM 22501
-Lactobacillus buchneri NCIMB 40788/CNCM I-4323
-Lactobacillus buchneri DSM 16774
-Lactobacillus buchneri 40177/ATCC PTA-6138
-Lactobacillus buchneri LN4637 ATCC PTA-2494
-Lactobacillus kefiri DSM 19455
-Lactobacillus plantarum NCIMB 40027
-
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-
-R UE 1065/2012
-R UE 1065/2012
-R UE 1065/2012
-R UE 1065/2012
-R UE 1065/2012
-R UE 1065/2012
-R UE 1065/2012
-R UE 1119/2012
-R UE 1119/2012
-R UE 1119/2012
-R UE 96/2013
-R UE 96/2013
-R UE 308/2013
-R UE 308/2013
-R UE 1113/2013
-R UE 1113/2013
-R UE 1263/2011
-R UE 1113/2013
-R UE 1113/2013
-R UE 774/2013
-R UE 1113/2013
-
-42
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Codice
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Sottogruppo
-
-Uso
-
-Altre disposizioni
-
-1k20744
-1k20745
-1k20746
-1k20747
-1k20748
-1k20749
-1k2075
-1k20752
-1k20753
-1k20754
-1k20755
-1k20756
-1k2077
-1k2081
-1k2082
-1k2083
-1k21008
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-k
-
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-
-R UE 399/2014
-R UE 399/2014
-R UE 399/2014
-R UE 399/2014
-R UE 849/2014
-R UE 849/2014
-R UE 1263/2011
-R UE 2017/194
-R UE 2017/912
-R UE 2017/1907
-R UE 2017/1903
-R UE 2017/1903
-R UE 1263/2011
-R UE 1263/2011
-R UE 1263/2011
-R UE 227/2012
-R UE 1489/2015
-
-1k21009
-1k21013
-1k21014
-1k2104
-1k2105
-1k2106
-1k2107
-
-1
-1
-1
-1
-1
-1
-1
-
-k
-k
-k
-k
-k
-k
-k
-
-Lactobacillus brevis IFA 92 DSM 23231
-Lactobacillus collinoides DSMZ 16680
-Lactobacillus plantarum PL14D/CSL CECT 4528
-Lactobacillus cellobiosus Q1 NCIMB 30169
-Lactobacillus paracasei NCIMB 30151
-Lactobacillus plantarum 16627
-Lactobacillus buchneri DSM 12856
-Lactobacillus diolivorans DSM 32074
-Lactobacillus plantarum DSM 29024
-Lactobacillus plantarum C KKP/788/p
-Lactobacillus casei DSM 28872
-Lactobacillus rhamnosus DSM 29226
-Lactobacillus paracasei DSM 16773
-Lactococcus lactis DSM 11037
-Lactococcus lactis NCIMB 30160
-Lactococcus lactis NCIMB 30117 (CCM 4754)
-Lactobacillus plantarum NCIMB 30238 e Pediococcus
-pentosaceus NCIMB 30237
-Pediococcus acidilactici CNCM I-3237/ATCC 8042
-Pediococcus acidilactici 30005
-Pediococcus parvulus DSM 28875
-Pediococcus acidilactici CNCM MA 18/5M (DSM 11673)
-Pediococcus pentosaceus NCIMB 30171
-Pediococcus pentosaceus NCIMB 12455
-Pediococcus pentosaceus NCIMB 30168
-
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-Microrganismi
-
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-Conservante per insilati
-
-R UE 304/2014
-R UE 849/2014
-R UE 2017/1903
-R UE 1119/2012
-R UE 1119/2012
-R UE 1119/2012
-R UE 1119/2012
-
-43
-
-916.307.1
-
-Produzione agricola
-
-Codice
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Sottogruppo
-
-Uso
-
-Altre disposizioni
-
-1k2111
-1k2706
-E 250
-
-1
-1
-1
-
-k
-k
-k
-
-Propionibacterium acidipropionici CNCM MA 26/4U
-Lactobacillus paracasei DSM 16245
-Nitrito di sodio
-
-Microrganismi
-Conservante per insilati
-Microrganismi
-Conservante per insilati
-Sostanze chimiche Conservante per insilati
-
-R UE 990/2012
-R UE 1263/2011
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o
-categoria di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-1k202
-
-1
-
-k
-
-Sorbato di potassio
-
-C6H7KO2 ≥ 99 %
-Numero CAS: 24634-61-5
-
-Tutte
-
-–
-
-300
-
-Al fine di evitare i potenziali rischi
-per gli utilizzatori derivanti dall’uso
-dell’additivo e delle premiscele, gli
-operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e
-misure organizzative. Se tali rischi
-non possono essere eliminati o
-ridotti al minimo mediante tali
-procedure e misure, l’additivo e le
-premiscele sono utilizzati con
-dispositivi di protezione individuale, tra cui dispositivi di protezione
-dell’apparato respiratorio, occhiali
-e guanti.
-L’additivo deve essere utilizzato in
-foraggi facili e moderatamente
-difficili da insilare.
-
-44
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o
-categoria di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-1k236
-
-1
-
-k
-
-Acido formico
-
-CH2O2 ≥ 84,5 %
-In forma liquida
-Numero CAS: 64-18-6
-
-Tutte
-
-45
-
-7
-
-8
-
-9
-
-10 000
-
-Al fine di evitare i potenziali rischi
-per gli utilizzatori derivanti dall’uso
-dell’additivo e delle premiscele, gli
-operatori del settore dell’alimentazione animale devono adottare
-procedure operative e misure
-organizzative. Se tali rischi non
-possono essere eliminati o ridotti al
-minimo mediante tali procedure e
-misure, l’additivo e le premiscele
-sono utilizzati con dispositivi di
-protezione individuale, tra cui
-dispositivi di protezione
-dell’apparato respiratorio, occhiali
-e guanti.
-La miscela di varie fonti di acido
-formico non deve superare i tenori
-massimi consentiti negli alimenti
-per animali completi.
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o
-categoria di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-1k237
-
-1
-
-k
-
-Formiato di sodio
-
-In forma solida:
-Formiato di sodio ≥ 98 %
-In forma liquida:
-Formiato di sodio ≥ 15 %
-Acido formico (≤ 75 %)
-Acqua ≤ 25 %
-Caratterizzazione della sostanza attiva:
-In forma solida:
-Formiato di sodio ≥ 98 %
-Formula chimica: NaHCO2
-Numero CAS: 141-53-7
-In forma liquida:
-Formaldeide ≤ 6,2 mg/kg
-Acetaldeide ≤ 5 mg/kg
-Butilaldeide ≤ 25 mg/kg
-Formiato di sodio ≥ 15 %
-Acido formico (≤ 75 %)
-Prodotto mediante sintesi
-chimica
-
-Tutte
-
-–
-
-10 000
-(equivalente
-acido
-formico)
-
-Al fine di evitare i potenziali rischi
-per gli utilizzatori derivanti dall’uso
-dell’additivo e delle premiscele, gli
-operatori del settore dell’alimentazione animale devono adottare
-procedure operative e misure
-organizzative. Se tali rischi non
-possono essere eliminati o ridotti al
-minimo mediante tali procedure e
-misure, l’additivo e le premiscele
-sono utilizzati con dispositivi di
-protezione individuale, tra cui
-dispositivi di protezione
-dell’apparato respiratorio, occhiali
-e guanti.
-La miscela di varie fonti di acido
-formico non deve superare i tenori
-massimi consentiti negli alimenti
-per animali completi.
-
-46
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o
-categoria di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-1k280
-
-1
-
-k
-
-Acido propionico
-
-Acido propionico ≥ 99,5 %
-C3H6O2
-N. CAS: 79-09-4
-Residuo non volatile ≤ 0,01 %
-dopo essiccazione a 140 °C
-fino a peso costante
-Aldeidi ≤ 0,1 % espresse
-come formaldeide
-Prodotto mediante sintesi
-chimica
-
-Ruminanti
-Suini
-Pollame
-Tutte le specie
-animali diverse da
-ruminanti, suini e
-pollame
-
-–
-–
-–
-–
-
-–
-30 000
-10 000
-–
-
-L’impiego simultaneo di altri acidi
-organici alle dosi massime consentite è controindicato.
-L’additivo deve essere utilizzato in
-foraggi facili da insilare28.
-L’impiego simultaneo di altre fonti
-della sostanza attiva non deve
-causare un superamento del tenore
-massimo consentito.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio, occhiali,
-guanti e indumenti di protezione
-durante la manipolazione.
-
-28
-
-47
-
-Foraggi facili da insilare: > 3 % di carboidrati solubili nella sostanza fresca (p.es. pianta intera di mais, loglio, bromo o polpa di barbabietola da zucchero).
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o
-categoria di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-1k281
-
-1
-
-k
-
-Propionato di sodio
-
-Propionato di sodio ≥ 98,5 %
-C3H5O2Na
-N. CAS: 137-40-6
-Perdita all’essiccazione ≤ 4 %
-determinata dall’essiccazione
-per 2 ore a 105 °C
-Sostanze insolubili in acqua
-≤ 0,1 %
-
-Ruminanti
-Suini
-Pollame
-Tutte le specie
-animali diverse da
-ruminanti, suini e
-pollame
-
-–
-–
-–
-
-–
-30 000
-10 000
-
-L’impiego simultaneo di altri acidi
-organici alle dosi massime consentite è controindicato.
-L’additivo deve essere utilizzanto
-in foraggi facili da insilare29.
-L’impiego simultaneo di altre fonti
-della sostanza attiva non deve
-causare un superamento del tenore
-massimo consentito.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio, occhiali,
-guanti e indumenti di protezione
-durante la manipolazione.
-
-29
-
-48
-
-Foraggi facili da insilare: > 3 % di carboidrati solubili nella sostanza fresca (p.es. pianta intera di mais, loglio, bromo o polpa di barbabietola da zucchero).
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o
-categoria di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-1k284
-
-1
-
-k
-
-Propionato di ammonio
-
-Preparazione di propionato di
-ammonio ≥ 19,0 %, acido
-propionico ≤ 80 % e acqua
-≤ 30 %
-Propionato di ammonio:
-C3H9O2N
-N. CAS: 17496-08-1
-Prodotto mediante sintesi
-chimica
-
-Ruminanti
-Suini
-Pollame
-Tutte le specie
-animali diverse da
-ruminanti, suini e
-pollame
-
-–
-–
-–
-–
-
-–
-30 000
-10 000
-–
-
-–
-
-–
-
-1k20757
-
-30
-
-49
-
-1
-
-k
-
-Lactobacillus hilgardii CNCM I-4785 e
-Lactobacillus buchneri CNCM I4323/NCIMB 40788
-
-Tutte
-Preparato di Lactobacillus
-hilgardii CNCM I-4785 e
-Lactobacillus buchneri
-CNCM I-4323/NCIMB 40788
-con un tenore minimo di
-1,5 × 1011 UFC/g di additivo
-(rapporto di 1:1).
-
-9
-
-L’impiego simultaneo di altri acidi
-organici alle dosi massime consentite è controindicato.
-L’additivo deve essere utilizzato in
-foraggi facili da insilare30.
-L’impiego simultaneo di altre fonti
-della sostanza attiva non deve
-causare un superamento del tenore
-massimo consentito.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio, occhiali,
-guanti e indumenti di protezione
-durante la manipolazione.
-Nelle istruzioni per l’uso
-dell’additivo e delle premiscele
-indicare le condizioni di conservazione.
-Tenore minimo dell’additivo in
-caso d’impiego non combinato con
-altri microrganismi usati come
-
-Foraggi facili da insilare: > 3 % di carboidrati solubili nella sostanza fresca (p.es. pianta intera di mais, loglio, bromo o polpa di barbabietola da zucchero).
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o
-categoria di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-Caratterizzazione della
-sostanza attiva:
-Cellule vitali di Lactobacillus
-hilgardii CNCM I-4785 e
-Lactobacillus buchneri
-CNCM I-4323/NCIMB 40788
-
-31
-
-50
-
-6
-
-7
-
-8
-
-9
-
-additivi per l’insilamento: 3 × 108
-UFC/kg (L. hilgardii CNCM
-I-4785 e L. buchneri CNCM
-I-4323/NCIMB 40788 in un rapporto di 1:1) di foraggi freschi facili e
-moderatamente difficili da insilare31.
-Gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e
-misure organizzative al fine di
-evitare i rischi cui possono essere
-esposti gli utilizzatori dell’additivo
-e delle premiscele. Laddove i rischi
-non possano essere eliminati o
-ridotti al minimo mediante tali
-procedure e misure, l’additivo e le
-premiscele devono essere utilizzati
-con dispositivi di protezione
-individuale, tra cui mezzi di protezione dell’apparato respiratorio.
-
-Foraggio facile da insilare: > 3 % di carboidrati solubili in materiale fresco. Foraggio moderatamente difficile da insilare: 1,5–3,0 % di carboidrati solubili in
-materiale fresco.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-1k301
-
-51
-
-1
-
-k
-
-Benzoato di sodio
-
-Benzoato di sodio: ≥ 99,5 %
-C7H5NaO2
-Numero CAS: 532-32-1
-Prodotto mediante sintesi
-chimica
-
-Tutte
-
-2400
-
-Al fine di evitare i potenziali rischi
-per gli utilizzatori derivanti dall’uso
-dell’additivo e delle premiscele, gli
-operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e
-misure organizzative. Se tali rischi
-non possono essere eliminati o
-ridotti al minimo mediante tali
-procedure e misure, l’additivo e le
-premiscele sono utilizzati con
-dispositivi di protezione individuale, tra cui dispositivi di protezione
-dell’apparato respiratorio, occhiali
-e guanti.
-La miscela di varie fonti di benzoato di sodio non deve superare i
-tenori massimi consentiti.
-
-916.307.1
-
-Produzione agricola
-
-1.7
-
-Gruppi funzionali: m) sostanze per la riduzione della contaminazione degli alimenti per animali dalle micotossine; n)
-potenziatori delle condizioni d’igiene
-
-N.
-d’identific
-azione
-
-Categoria
-
-1
-
-1m01
-
-52
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie
-animale o
-categoria di
-animali
-
-Tenore
-minimo
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-1
-
-m
-
-Ceppo di microrganismi DSM 11798 della
-famiglia delle Coriobacteriaceae
-BBSH 797
-
-Preparato di cellule
-vitali del ceppo di
-microrganismi DSM
-11798 della famiglia
-delle Coriobacteriaceae, contenente
-almeno 5 × 109 UFC/g
-di additivo.
-Forma solida
-
-Suini
-Tutte le
-specie
-avicole
-
-1,7×108
-UFC
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-8
-
-9
-
-Sostanze che riducono la contaminazione da
-micotossine degli alimenti per animali: tricoteceni.
-Nelle istruzioni per l’uso dell’additivo e delle
-premiscele indicare la temperatura di conservazione, il periodo di conservazione e la stabilità
-quando incorporato in pellet.
-L’impiego dell’additivo è consentito negli alimenti
-per animali conformi alla normativa dell’UE
-relativa alle sostanze indesiderabili negli alimenti
-per animali.
-Per motivi di sicurezza utilizzare dispositivi di
-protezione dell’apparato respiratorio e guanti
-durante la manipolazione.
-Per le specie avicole:
-L’impiego è consentito negli alimenti per animali
-contenenti i seguenti coccidiostatici autorizzati:
-narasina/nicarbazina, salinomicina sodica, monensin sodico, cloridrato di robenidina, diclazuril,
-narasina o nicarbazina.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N.
-d’identific
-azione
-
-Categoria
-
-1
-
-1m03
-
-32
-
-53
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie
-animale o
-categoria di
-animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-1
-
-m
-
-Fumonisina esterasi
-EC 3.1.1.87
-Fumzyme
-
-Preparato di fumonisina esterasi prodotta da
-Komagataella pastoris
-DSM 26643 contenente
-un minimo di 3000
-U/g32
-
-Suini
-Tutte le
-specie
-avicole
-
-15 U
-15 U
-
-–
-
-L’enzima fumonisina esterasi riduce la contaminazione degli alimenti per animali dalle fumonisine.
-Nelle istruzioni per l’uso dell’additivo e delle
-premiscele indicare le condizioni di conservazione
-e la stabilità quando incorporato in pellet.
-Dose massima raccomandata: 300 U/kg di alimento completo per animali.
-L’impiego dell’additivo è consentito negli alimenti
-per animali conformi alla normativa dell’UE
-relativa alle sostanze indesiderabili negli alimenti
-per animali.
-Per motivi di sicurezza utilizzare dispositivi di
-protezione dell’apparato respiratorio, occhiali e
-guanti durante la manipolazione.
-
-mg/kg di alimento
-completo
-
-1 U è l’attività enzimatica che libera 1 μmol di acido tricarballilico al minuto da 100 μΜ di fumonisina B1 in un tampone di 20 mM Tris-Cl a pH 8,0 con
-0,1 mg/ml di seroalbumina bovina a 30 °C.
-
-916.307.1
-
-Produzione agricola
-
-N.
-d’identific
-azione
-
-Categoria
-
-1
-
-1m03i
-
-33
-
-54
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie
-animale o
-categoria di
-animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-1
-
-m
-
-Fumonisina esterasi
-CE 3.1.1.87
-
-Preparato di fumonisina esterasi prodotto da
-Komagataella phaffii
-(DSM 32159) contenente un minimo di
-3000 U/g33
-Caratterizzazione della
-sostanza attiva:
-Preparato di fumonisina esterasi prodotto da
-Komagataella phaffii
-(DSM 32159)
-
-Suini
-Tutte le
-specie
-avicole
-
-10 U
-
--
-
-L’enzima fumonisina esterasi riduce la contaminazione degli alimenti per animali dalle fumonisine.
-Nelle istruzioni per l’uso dell’additivo e delle
-premiscele indicare le condizioni di conservazione
-e la stabilità quando incorporato in pellet.
-Dose massima raccomandata: 300 U/kg di alimento completo per animali.
-L’impiego dell’additivo è consentito negli alimenti
-per animali conformi alla normativa dell’UE
-relativa alle sostanze indesiderabili negli alimenti
-per animali.
-Gli operatori del settore dell’alimentazione animale devono adottare procedure operative e misure
-organizzative al fine di evitare i rischi cui possono
-essere esposti gli utilizzatori dell’additivo e delle
-premiscele. Laddove i rischi non possano essere
-eliminati o ridotti al minimo mediante tali procedure e misure, l’additivo e la premiscela devono
-essere utilizzati con dispositivi di protezione
-individuale, tra cui mezzi di protezione
-dell’apparato respiratorio.
-
-mg/kg di alimento
-completo
-
-1 U è l’attività enzimatica che libera 1 μmol di acido tricarballilico al minuto da 100 μΜ di fumonisina B1 in un tampone di 20 mM Tris-Cl a pH 8,0 con
-0,1 mg/ml di seroalbumina bovina a 30 °C.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N.
-d’identific
-azione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie
-animale o
-categoria di
-animali
-
-1
-
-2
-
-3
-
-4
-
-5
-
-1m558
-
-1
-
-m
-
-Bentonite
-
-Bentonite: ≥ 70 %
-Ruminanti
-smectite
-Pollame
-< 10 % opale e feldspa- Suini
-to
-< 4 % quarzo e calcite
-Capacità legante
-dell’AfB 1 (BC AfB1)
-superiore al 90 %
-
-55
-
-6
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-7
-
-8
-
-9
-
-20 000
-
-Sostanze per la riduzione della contaminazione
-degli alimenti per animali dalla micotossina:
-aflatossina B1
-Indicare nelle istruzioni per l’uso:
-– «Va evitata la somministrazione simultanea per
-via orale di macrolidi.»;
-– per il pollame: «Va evitata la somministrazione
-simultanea di robenidina.»
-La somministrazione simultanea di coccidiostatici
-diversi dalla robenidina è controindicata quando il
-livello della bentonite supera i 5000 mg per kg di
-alimento completo per animali con un tasso di
-umidità del 12 %.
-La quantità totale di bentonite non deve superare il
-livello massimo consentito nell’alimento completo
-per animali: 20 000 mg per kg di alimento completo per animali con un tasso di umidità del 12 %.
-L’impiego dell’additivo è consentito negli alimenti
-per animali conformi alla normativa dell’UE
-relativa alle sostanze indesiderabili negli alimenti
-per animali.
-Per motivi di sicurezza utilizzare dispositivi di
-protezione dell’apparato respiratorio, occhiali e
-guanti durante la manipolazione.
-
-916.307.1
-
-Produzione agricola
-
-N.
-d’identific
-azione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie
-animale o
-categoria di
-animali
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-1k236
-
-1
-
-k
-
-Acido formico
-
-CH2O2 ≥ 84,5 %
-In forma liquida
-Numero CAS: 64-18-6
-
-Tutte
-
-56
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-7
-
-8
-
-9
-
-10 000
-
-Nelle istruzioni per l’uso dell’additivo e della
-premiscela indicare le condizioni di conservazione
-Al fine di evitare i potenziali rischi per gli utilizzatori derivanti dall’uso dell’additivo e delle premiscele, gli operatori del settore dell’alimentazione
-animale devono adottare procedure operative e
-misure organizzative. Se tali rischi non possono
-essere eliminati o ridotti al minimo mediante tali
-procedure e misure, l’additivo e le premiscele sono
-utilizzati con dispositivi di protezione individuale,
-tra cui dispositivi di protezione dell’apparato
-respiratorio, occhiali e guanti.
-La miscela di varie fonti di acido formico non
-deve superare i tenori massimi consentiti negli
-alimenti per animali completi.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-2
-2.1
-
-Categoria 2: additivi organolettici
-Gruppo funzionale: a) coloranti
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o categoria
-di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-E 102
-
-2
-
-a (iii)34
-
-Tartrazina
-
-C16H9N4O9S2Na3
-
-–
-–
-
-–
-150
-
-–
-–
-
-E 110
-
-2
-
-a (iii)
-
-Giallo arancio
-S (Sunset
-Yellow FCF)
-
-C16H10N2O7S2Na2
-
-–
-–
-–
-
-150
-–
-150
-
-–
-–
-–
-
-E 124
-E 127
-
-2
-2
-
-a (iii)
-a (iii)
-
-Ponceau 4 R
-Eritrosina
-
-C20H11N2O10S3Na3
-C20H6I4O5Na2H2O
-
-Pesci ornamentali
-Uccelli granivori
-ornamentali
-Piccoli roditori
-Pesci ornamentali
-Uccelli granivori
-ornamentali
-Piccoli roditori
-Pesci ornamentali
-Pesci ornamentali,
-rettili
-
-–
-–
-–
-
-150
-–
-–
-
-–
-–
-–
-
-34
-
-57
-
-i) sostanze che conferiscono o restituiscono colore agli alimenti per animali;
-ii) sostanze che, se somministrate agli animali, conferiscono colore agli alimenti di origine animale;
-iii) sostanze che influiscono favorevolmente sul colore di pesci o uccelli ornamentali.
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o categoria
-di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-2a131
-
-2
-
-a (iii)
-
-E 132
-E 141
-
-2
-
-a (iii)
-a (iii)
-
-Blu patentato V Sale interno del composto di
-calcio o di sodio del [4-(α(4-dietilammi-nofenil)-5idrossi-2,4- disolfofenilmetilidene) 2,5-cicloesadien1-ilidene] dietil-ammonio
-idrossido e coloranti accessori accompagnati da cloruro
-sodico e/o da solfato sodico
-e/o da solfato di calcio come
-principali componenti
-incolori.
-È ammesso anche il sale di
-potassio.
-Criteri di purezza: minimo
-90 % del totale dei coloranti,
-calcolati come sali di potassio, sodio o calcio.
-Leucobase:
-non più dell’1,0 %.
-Indigotina
-C16H8N2O8S2Na2
-Complesso
-–
-rame-clorofilla
-
-E 160a
-
-2
-
-a (iii)
-
-58
-
-Beta-carotene
-
-5
-
-C40H56
-
-6
-
-7
-
-8
-
-9
-
-Tutti gli animali non
-destinati alla produzione alimentare
-
-–
-
-250
-
-Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio, occhiali
-e guanti durante la manipolazione.
-
-Pesci ornamentali
-Pesci ornamentali
-Uccelli granivori
-ornamentali
-Piccoli roditori
-Canarini
-
-–
-–
-–
-
-–
-–
-150
-
-–
-–
-–
-
-–
-
-150
-–
-
-–
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o categoria
-di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-E 160b
-E 160c
-
-2
-2
-
-a (iii)
-a
-
-Bixina
-Capsantina
-
-C25H30O4
-C40H56O3
-
-–
-–
-
-–
-8035
-
-–
-–
-
-E 160f
-
-2
-
-a
-
-C32H44O2
-
-–
-
-8036
-
-–
-
-E 161b
-2a161g
-
-2
-2
-
-a(iii)
-a
-
-Estere etilico
-dell’acido betaapo-8’carotenoico
-Luteina
-Cantaxantina
-
-Cani e gatti
-Pollame diverso da
-tacchini
-Pollame
-
-Pollame
-Polli da ingrasso e
-specie avicole minori
-da ingrasso
-Pollame da uova e
-pollame allevato per
-la produzione di uova
-
-–
-–
-
-8037
-25
-
-–
-
-8
-
-–
-La cantaxantina può essere immessa sul mercato e utilizzata come
-additivo sotto forma di un preparato.
-La miscela di cantaxantina con altri
-carotenoidi e xantofille non deve
-superare gli 80 mg/kg di alimento
-per animali completo con un tasso
-di umidità del 12 %.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio, occhiali
-e guanti durante la manipolazione.
-
-35
-36
-37
-
-59
-
-C40H56O2
-C40H52O2
-Ossido di trifenilfosfina
-(TPPO) ≤ 100 mg/kg
-Diclorometano ≤ 600 mg/kg
-Numero CAS: 514-78-3
-Forma solida, prodotta
-mediante sintesi chimica.
-Purezza: tenore: min. 96 %.
-Carotenoidi diversi dalla
-cantaxantina: non più del
-5 % del totale delle sostanze
-coloranti.
-
-Separatamente o con altri carotenoidi e xantofille (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
-Separatamente o con altri carotenoidi e xantofille (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
-Separatamente o con altri carotenoidi e xantofille (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o categoria
-di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-E 161i
-2a161j
-
-38
-
-60
-
-2
-2
-
-3
-
-a
-a(ii)(iii)
-
-4
-
-Citranaxantina
-Astaxantina
-
-5
-
-C33H44O
-C40H52O4
-Ossido di trifenilfosfina
-(TPPO) ≤ 100 mg/kg
-Diclorometano ≤ 600 mg/kg
-Numero CAS: 7542-45-2
-In forma solida prodotta
-mediante sintesi chimica.
-Criteri di purezza:
-– Tenore (espresso come
-astaxantina): min. 96 %
-
-6
-
-7
-
-8
-
-9
-
-Pesci ornamentali e
-uccelli ornamentali
-diversi da galline da
-riproduzione ornamentali
-Galline da riproduzione ornamentali
-
-–
-
-100
-
-–
-
-8
-
-Galline ovaiole
-Pesci
-Crostacei
-Pesci ornamentali
-
-–
-–
-
-8038
-100
-100
-100
-
-La cantaxantina può essere immessa sul mercato e utilizzata come
-additivo sotto forma di un preparato.
-La miscela di cantaxantina con altri
-carotenoidi e xantofille non deve
-superare i 100 mg/kg di alimento
-per animali completo con un tasso
-di umidità del 12 %.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio, occhiali
-e guanti durante la manipolazione.
-–
-Pesci e crostacei: a(ii), pesci
-ornamentali: a (iii).
-L’astaxantina può essere immessa
-sul mercato e impiegata come additivo sotto forma di un preparato.
-Nelle istruzioni per l’uso dell’additivo e delle premiscele indicare le
-condizioni di stabilità e di conservazione.
-La miscela di astaxantina con altri
-carotenoidi e xantofille non deve
-
-Separatamente o con altri carotenoidi e xantofille (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o categoria
-di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-E 161h
-E 161y
-
-2
-2
-
-a
-a
-
-Zeaxantina
-Phaffia rhodozyma ricca di
-astaxantina
-(ATCC SD5340)
-
-C40H56O2
-Biomassa concentrata del
-lievito Phaffia rhodozyma
-(ATCC SD-5340), ucciso, e
-contenente almeno 10,0 g di
-astaxantina per kg di additivo
-
-Pollame
-Salmoni e trote
-
-–
-–
-
-8039
-100
-
-39
-
-61
-
-delle sostanze coloranti
-totali.
-– Carotenoidi diversi
-dall’astaxantina: max.
-5 % delle sostanze coloranti totali
-
-Separatamente o con altri carotenoidi e xantofille (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
-
-9
-
-superare 100 mg/kg di alimento
-completo per animali con un tasso
-di umidità del 12 %.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio, occhiali
-e guanti durante la manipolazione.
-–
-Il tenore massimo è espresso come
-astaxantina.
-Somministrazione autorizzata
-soltanto a partire dall’età di 6 mesi.
-La miscela dell’additivo con la
-cantaxantina è ammessa a condizione che la concentrazione totale
-di astaxantina e cantaxantina non
-superi i 100 mg/kg nell’alimento
-completo.
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o categoria
-di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-8
-
-9
-
-2a(ii)165
-
-2
-
-a(ii)
-
-Astaxantina
-dimetildisuccinato
-
-Astaxantina dimetildisuccinato (C50H64O10, n.
-CAS:578006-46-9)
-Astaxantina dimetildisuccinato > 96%
-Altri carotenoidi < 4%
-Composizione dell’additivo:
-Formulato in una matrice
-organica
-Criteri di purezza:
-Ossido di trifenilfosfina
-(TPPO) ≤ 100mg/kg di
-additivo
-Diclorometano: ≤ 600mg/kg
-di additivo
-
-Salmoni e trote
-
-138
-
-2a(ii)167
-
-2
-
-a(ii)
-
-Panaferd
-Paracoccus
-carotinifaciens
-ricco di carotenoide rosso
-
-Salmoni e trote
-Sostanze attive:
-astaxantina (C40H52O4,
-Numero CAS: 472-61-7)
-adonirubina (C40H52O3,
-3-idrossibeta-beta, betacarotene-4,4’-dione, Numero
-CAS: 511-23801)
-
-100
-
-Somministrazione autorizzata
-soltanto a partire dall’età di 6 mesi
-o da un peso di 50 g.
-Per l’impiego negli alimenti per
-animali destinati all’alimentazione
-dei pesci, l’additivo deve essere una
-formulazione, adeguatamente
-stabilizzata con antiossidanti
-autorizzati. Se nella formulazione è
-stata utilizzata etossichina, il
-relativo tenore deve essere riportato
-sull’etichetta.
-Se l’astaxantina dimetildisuccinato
-è mescolata con cantaxantina e altre
-fonti di astaxantina, la concentrazione totale della miscela non deve
-superare 100 mg di equivalenti di
-astaxantina40/kg nell’alimento
-completo per pesci.
-Il tenore massimo è espresso come
-somma di astaxantina, adonirubina
-e cantaxantina
-Somministrazione autorizzata a
-partire dall’età di 6 mesi o da un
-peso di 50 g
-
-40
-
-62
-
-1,38 mg di astaxantina dimetildisuccinato equivale a 1mg di astaxantina.
-
-7
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o categoria
-di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-cantaxantina (C40H52O2,
-Numero CAS: 514-78-3)
-Composizione dell’additivo:
-Preparato di cellule disidratate sterilizzate del batterio
-Paracoccus carotinifaciens
-(NITE SD 00017) contenente:
-20–23 g/kg astaxantina,
-7–15 g/kg adonirubina,
-1–5 g/kg cantaxantina.
-Metodo di analisi: cromatografia liquida ad alta prestazione (HPLC) in fase normale associata a rivelazione
-dello spettro UV-visibile per
-la determinazione di astaxantina, adonirubina e
-cantaxantina negli alimenti
-per animali e nel tessuto dei
-pesci.
-
-63
-
-6
-
-7
-
-8
-
-9
-
-La miscela dell’additivo con
-l’astaxantina o la cantaxantina è
-ammessa purché la concentrazione
-totale della somma di astaxantina,
-adonirubina e cantaxantina da altre
-fonti non superi i 100 mg per kg di
-alimento completo con un tasso di
-umidità del 12 %.
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o categoria
-di animali
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-E 172
-
-2
-
-a (iii)
-
-Ossido ferrico
-rosso
-
-Fe2O3
-
-Pesci ornamentali
-Cani e gatti
-Cani e gatti
-
-–
-–
-–
-
-–
-–
-–
-
-–
-–
-–
-
-Età massima
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Tutte le sostanze coloranti autorizzate per colorare le derrate
-alimentari, diverse dal Blu patentato V e dal Verde acido brillante
-e Cantaxantina
-
-2.2
-
-Gruppo funzionale: b) aromatizzanti
-
-N. d’identificazione
-
-1
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di animali
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-E 954 (iii) 2
-2b959
-2
-
-b
-b
-
-Saccarinato di sodio
-Neoesperidina
-diidrocalcone
-
-C7H4NNaO3S
-Composizione dell’additivo:
-Neoesperidina diidrocalcone C28H36O15
-Etanolo ≤ 5 000 mg/kg
-Caratterizzazione della
-sostanza attiva: Neoesperidina diidrocalcone
-C28H36O15
-
-Suinetti
-Suinetti e suini da
-ingrasso
-Vitelli
-Ovini
-Pesci
-Cani
-
-4 mesi
-–
-
-–
-–
-
-150
-35
-
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-35
-35
-30
-35
-
-–
-Nelle istruzioni per l’uso
-dell’additivo e della premiscela indicare le condizioni
-di conservazione.
-Per motivi di sicurezza
-utilizzare dispositivi di
-protezione dell’apparato
-respiratorio, occhiali e
-guanti durante la manipola-
-
-64
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-1
-
-–
-
-41
-42
-
-65
-
-Categoria
-
-2
-
-Gruppo
-funzionale
-
-Additivo
-
-3
-
-4
-
-Denominazione chimica,
-descrizione
-
-Specie animale o
-categoria di animali
-
-Età massima
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-5
-
-N. CAS: 20702-77-6
-Neoesperidina diidrocalcone, in forma
-solida, prodotta mediante sintesi chimica
-Purezza: min. 96 %
-(sostanza secca)
-Tutti i prodotti naturali e i prodotti sintetici
-corrispondenti ad eccezione di quelli elencati
-nei regolamenti UE n. 230/201341 e
-796/201342
-
-6
-
-7
-
-8
-
-9
-
-Tutte
-
-–
-
-–
-
-–
-
-10
-
-zione.
-
-–
-
-Regolamento di esecuzione (UE) n. 230/2013 della Commissione, del 14 marzo 2013, relativo al ritiro dal mercato di alcuni additivi per mangimi appartenenti
-al gruppo delle sostanze aromatizzanti e stimolanti dell’appetito, versione della GU L 80 del 21.3.2013, pag. 1.
-Regolamento di esecuzione (UE) n. 796/2013 della Commissione, del 21 agosto 2013, relativo al diniego di autorizzazione della sostanza 3-acetyl-2,5dimethylthiophene come additivo per mangimi, versione della GU L 224 del 22.8.2013, pag. 4.
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Specie animale o
-categoria di animali
-
-Età massima
-
-Tenore
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento
-completo
-
-1
-
-2
-
-3
-
-4
-
-1j514ii
-
-2
-
-b
-
-Bisolfato di sodio
-
-66
-
-Denominazione chimica,
-descrizione
-
-5
-
-6
-
-7
-
-9
-
-10
-
-Animali da compagnia e altri
-animali non
-destinati alla
-produzione di
-alimenti diversi da
-gatti e visoni
-Gatti
-Visoni
-
-–
-
-8
-
-4000
-
-–
-–
-
-20 000
-10 000
-
-Nelle istruzioni per l’uso
-dell’additivo e della premiscela, indicare la temperatura di conservazione, il
-periodo di conservazione e
-la stabilità quando incorporati in pellet.
-Per motivi di sicurezza
-utilizzare dispositivi di
-protezione dell’apparato
-respiratorio, occhiali e
-guanti durante la manipolazione.
-Il tenore totale di bisolfato di
-sodio non deve superare i
-livelli massimi consentiti
-negli alimenti completi
-stabiliti per ciascuna specie
-pertinente.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-3
-3.1
-
-Categoria 3: additivi nutrizionali
-Gruppo funzionale: a) vitamine, provitamine e sostanze chimicamente definite ad effetto analogo
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-1
-
-2
-
-3
-
-4
-
-3a672a
-
-3
-
-a
-
-Acetato di
-retinile o
-Vitamina A
-
-43
-
-67
-
-Specie animale o
-categoria di animali
-
-Età massima
-gg. = giorni
-mm. = mesi
-
-5
-
-6
-
-7
-
-Ossido di trifenilfosfina
-(TPPO): ≤ 100 mg/ kg
-Caratterizzazione della sostanza attiva: acetato di retinile
-C22H32O2
-Numero CAS: 127-47-9
-In forma solida, prodotta
-mediante sintesi chimica.
-Criteri di purezza: min. 95 %
-(min. 2,76 MUI/g).
-Metodi di analisi:
-Per la determinazione della
-vitamina A nell’additivo per
-alimenti per animali: cromatografia su strato sottile e rivelatore UV (TLC-UV) (Farmacopea europea 6a edizione,
-monografia 0217)43.
-
-Suinetti (lattanti e
-svezzati)
-Suini da ingrasso
-Scrofe
-Altri suini
-Polli e specie avicole minori
-Tacchini
-
-≤ 14 gg.
-> 14 gg.
-≤ 28 gg.
-> 28 gg.
-
-Altro pollame
-Vacche da latte e
-vacche da riproduzione
-Vitelli da alleva4 mm.
-mento
-Altri vitelli e vacche
-
-Tenore
-massimo per
-kg di alimento completo con
-un’umidità
-del 12 %
-
-Altre disposizioni
-
-8
-
-9
-
-16 000
-
-L’additivo è incorporato negli alimenti
-per animali mediante premiscela.
-L’acetato di retinile può essere immesso sul mercato e impiegato come
-additivo sotto forma di un preparato.
-Per quanto riguarda il contenuto, come
-indicato sull’etichetta, deve essere
-usata la seguente equivalenza: 1UI =
-0,344 μg di acetato di retinile.
-La miscela di acetato di retinile,
-palmitato di retinile o propionato di
-retinile non deve superare il tenore
-massimo per specie e categoria.
-Nelle istruzioni per l’uso dell’additivo
-e della premiscela indicare le condizioni di conservazione e di stabilità.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione dell’apparato
-respiratorio, occhiali e guanti durante
-
-6 500
-12 000
-–
-20 000
-10 000
-20 000
-10 000
-10 000
-9 000
-16 000
-25 000
-
-La Farmacopea europea è disponibile in tedesco e francese sul sito delle pubblicazioni federali www.bundespublikationen.admin.ch o presso l’Ufficio federale
-delle costruzioni e della logistica, Ordinazione di pubblicazioni, 3003 Berna.
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-3a672b
-
-Palmitato di
-retinile o
-Vitamina A
-
-Denominazione chimica, descrizione
-
-5
-
-Per la determinazione della
-vitamina A nelle premiscele e
-negli alimenti per animali:
-cromatografia liquida ad alta
-prestazione a fase inversa
-(RP-HPLC) con rivelatore UV
-o a fluorescenza
-
-Ossido di trifenilfosfina
-(TPPO): ≤ 100 mg/ kg di
-additivo
-Caratterizzazione della sostanza attiva: palmitato di retinile
-C36H60O2
-Numero CAS: 79-81-2
-In forma solida e liquida,
-prodotta mediante sintesi
-chimica: min. 90 % o 1,64
-MUI/g.
-
-Specie animale o
-categoria di animali
-
-Tenore
-massimo per
-kg di alimento completo con
-un’umidità
-del 12 %
-
-Altre disposizioni
-
-9
-
-6
-
-7
-
-8
-
-Agnelli e capretti
-da allevamento
-
-≤ 2 mm.
-> 2 mm.
-
-16 000
-25 000
-10 000
-
-Bovini, ovini e
-caprini da ingrasso
-Altri bovini, ovini e
-caprini
-Mammiferi
-
-Altre specie animali
-Suinetti (lattanti e
-svezzati)
-Suini da ingrasso
-Scrofe
-Altri suini
-Polli e specie avicole minori
-Tacchini
-Altro pollame
-
-68
-
-Età massima
-gg. = giorni
-mm. = mesi
-
-la manipolazione.
-
-–
-Solo negli
-alimenti
-d’allattamento:
-25 000
-–
-16 000
-
-≤ 14 gg.
-> 14 gg.
-≤ 28 gg
-> 28 gg.
-
-6 500
-12 000
-–
-20 000
-10 000
-20 000
-10 000
-10 000
-
-L’additivo è incorporato negli alimenti
-per animali mediante premiscela.
-Il palmitato di retinile può essere
-immesso sul mercato e impiegato come
-additivo sotto forma di un preparato.
-Per quanto riguarda il contenuto, come
-indicato sull’etichetta, deve essere
-usata la seguente equivalenza: 1UI =
-0,5458 μg di palmitato di retinile.
-La miscela di acetato di retinile,
-palmitato di retinile o propionato di
-retinile non deve superare il tenore
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-Denominazione chimica, descrizione
-
-Specie animale o
-categoria di animali
-
-Età massima
-gg. = giorni
-mm. = mesi
-
-Tenore
-massimo per
-kg di alimento completo con
-un’umidità
-del 12 %
-
-5
-
-6
-
-7
-
-8
-
-Metodi di analisi:
-Per la determinazione della
-vitamina A nell’additivo per
-alimenti per animali: cromatografia su strato sottile e rivelatore UV (TLC-UV) (Farmacopea europea 6a edizione,
-monografia 0217)44.
-Per la determinazione della
-vitamina A nelle premiscele e
-negli alimenti per animali:
-cromatografia liquida ad alta
-prestazione a fase inversa
-(RP- HPLC) con rivelatore UV
-o a fluorescenza.
-Allegato 9 della presente
-ordinanza.
-
-Vacche da latte e
-vacche da riproduzione
-Vitelli da allevamen- 4 mm.
-to
-Altri vitelli e vacche
-Agnelli e capretti da ≤ 2 mm.
-allevamento
-> 2 mm.
-Bovini, ovini e
-caprini da ingrasso
-Altri bovini, ovini e
-caprini
-Mammiferi
-–
-
-Altre specie animali
-
-44
-
-69
-
-Altre disposizioni
-
-9
-
-9 000
-16 000
-25 000
-16 000
-–
-10 000
-
-massimo per specie e categoria.
-Nelle istruzioni per l’uso dell’additivo
-e della premiscela indicare le condizioni di conservazione e di stabilità.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione dell’apparato
-respiratorio, occhiali e guanti durante
-la manipolazione.
-
-–
-Solo negli
-alimenti
-d’allattamento:
-25 000
-–
-
-La Farmacopea europea è disponibile in tedesco e francese sul sito delle pubblicazioni federali www.bundespublikationen.admin.ch o presso l’Ufficio federale
-delle costruzioni e della logistica, Ordinazione di pubblicazioni, 3003 Berna.
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-1
-
-2
-
-3
-
-4
-
-Propionato
-di retinile o
-Vitamina A
-
-3a672c
-
-45
-
-70
-
-Specie animale o
-categoria di animali
-
-Età massima
-gg. = giorni
-mm. = mesi
-
-5
-
-6
-
-7
-
-Ossido di trifenilfosfina
-(TPPO): ≤ 100 mg/ kg di
-additivo
-Caratterizzazione della sostanza attiva: propionato di retinile
-C23H34O2
-Numero CAS: 7069-42-3
-In forma liquida, prodotta
-mediante sintesi chimica: min.
-95 % o 2,64 MIU/g.
-Metodi di analisi:
-Per la determinazione della
-vitamina A nell’additivo per
-alimenti per animali: cromatografia su strato sottile e rivelatore UV (TLC-UV) (Farmacopea europea 6a edizione,
-monografia 0217)45.
-Per la determinazione della
-vitamina A nelle premiscele e
-negli alimenti per animali:
-
-Suinetti (lattanti e
-svezzati)
-Suini da ingrasso
-Scrofe
-Altri suini
-Polli e specie avicole minori
-Tacchini
-
-≤ 14 gg.
->14 gg.
-≤ 28 gg.
-> 28 gg.
-
-Altro pollame
-Vacche da latte e
-vacche da riproduzione
-Vitelli da allevamen- 4 mm.
-to
-Altri vitelli e vacche
-Agnelli e capretti da ≤ 2 mm.
-allevamento
-> 2 mm.
-
-Tenore
-massimo per
-kg di alimento completo con
-un’umidità
-del 12 %
-
-Altre disposizioni
-
-8
-
-9
-
-16 000
-
-L’additivo è incorporato negli alimenti
-per animali mediante premiscela.
-Il propionato di retinile può essere
-immesso sul mercato e impiegato come
-additivo sotto forma di un preparato.
-Per quanto riguarda il contenuto, come
-indicato sull’etichetta deve essere usata
-la seguente equivalenza: 1UI = 0,3585
-μg di propionato di retinile.
-La miscela di acetato di retinile,
-palmitato di retinile o propionato di
-retinile non deve superare il tenore
-massimo per specie e categoria.
-
-6 500
-12 000
-–
-20 000
-10 000
-
-10 000
-9 000
-16 000
-25 000
-16 000
-–
-
-Nelle istruzioni per l’uso dell’additivo
-e della premiscela indicare le condizioni di conservazione e di stabilità.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione dell’apparato
-respiratorio, occhiali e guanti durante
-la manipolazione.
-
-La Farmacopea europea è disponibile in tedesco e francese sul sito delle pubblicazioni federali www.bundespublikationen.admin.ch o presso l’Ufficio federale
-delle costruzioni e della logistica, Ordinazione di pubblicazioni, 3003 Berna.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-3a160(a) 3
-
-a
-
-Betacarotene
-
-Denominazione chimica, descrizione
-
-5
-
-cromatografia liquida ad alta
-prestazione a fase inversa
-(RP- HPLC) con rivelatore UV
-o a fluorescenza.
-Allegato 9 della presente
-ordinanza.
-
-Ossido di trifenilfosfina
-(TPPO): ≤ 100 mg/ kg di
-additivo
-C40H56
-Numero CAS: 7235-40-7, in
-forma solida, prodotta mediante fermentazione o sintesi
-chimica.
-Ceppi usati per la fermentazione: Blakeslea trispora Thaxter
-slant XCPA 07-05-1
-(CGMCC(1) 7.44) e XCPA
-07-05-2 (CGMCC 7.45).
-Criteri di purezza:
-
-71
-
-Specie animale o
-categoria di animali
-
-Età massima
-gg. = giorni
-mm. = mesi
-
-6
-
-7
-
-Bovini, ovini e
-caprini da ingrasso
-Altri bovini, ovini e
-caprini
-Mammiferi
-
-Altre specie animali
-Tutte
-
-Tenore
-massimo per
-kg di alimento completo con
-un’umidità
-del 12 %
-
-Altre disposizioni
-
-8
-
-9
-
-10 000
-–
-Solo negli
-alimenti
-d’allattamento:
-25 000
-–
-–
-
-Il beta-carotene può essere immesso sul
-mercato e utilizzato come additivo
-sotto forma di un preparato.
-
-Negli alimenti d’allattamento per vitelli
-si raccomanda un tenore massimo di
-50 mg di beta-carotene/kg di alimenti
-d’allattamento.
-Nelle istruzioni per l’uso dell’additivo
-e della premiscela indicare le condizioni di conservazione e di stabilità.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione dell’apparato
-respiratorio durante la manipolazione.
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-Specie animale o
-categoria di animali
-
-Età massima
-gg. = giorni
-mm. = mesi
-
-Tenore
-massimo per
-kg di alimento completo con
-un’umidità
-del 12 %
-
-Altre disposizioni
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-E 670
-
-3
-
-a
-
-10000 UI
-
-Soltanto negli alimenti d’allattamento
-La somministrazione simultanea di
-vitamina D3 è vietata
-La somministrazione simultanea di
-vitamina D3 è vietata
-
-– (Tenore) min. 96 % del
-totale dei coloranti (sostanza secca) espressi come beta-carotene.
-– Carotenoidi diversi dal
-beta-carotene ≤ 3 % del totale dei coloranti.
-Metodo di analisi:
-Per la determinazione di betacarotene nell’additivo per
-alimenti per animali: metodo
-spettrofotometrico (Farmacopea europea 106946). Per la
-determinazione di betacarotene nelle premiscele e
-negli alimenti per animali:
-cromatografia liquida ad alta
-prestazione a fase inversa
-(RP-HPLC) con rivelatore UV.
-Vitamina D2 –
-Suinetti
-Vitelli
-Bovini
-
-46
-
-72
-
-4000 UI
-
-La Farmacopea europea è disponibile in tedesco e francese sul sito delle pubblicazioni federali www.bundespublikationen.admin.ch o presso l’Ufficio federale
-delle costruzioni e della logistica, Ordinazione di pubblicazioni, 3003 Berna.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3a671
-
-3
-
-a
-
-Specie animale o
-categoria di animali
-
-Età massima
-gg. = giorni
-mm. = mesi
-
-Tenore
-massimo per
-kg di alimento completo con
-un’umidità
-del 12 %
-
-Altre disposizioni
-
-6
-
-7
-
-8
-
-9
-
-2000 UI
-
-La somministrazione simultanea di
-vitamina D3 è vietata
-
-2000 UI
-0,05 mg
-10000 UI
-0,25 mg
-4000 UI
-0,1 mg
-10000 UI
-0,25 mg
-4000 UI
-0,1 mg
-5000 UI
-0,125 mg
-5000 UI
-0,125 mg
-3200 UI
-0,080 mg
-4000 UI
-0,1 mg
-
-La vitamina D3 può essere immessa sul
-mercato e utilizzata come additivo
-costituito da un preparato.
-L’additivo va incorporato negli alimenti
-per animali sotto forma di premiscela.
-Nelle istruzioni per l’uso dell’additivo
-e delle premiscele indicare le condizioni di conservazione e stabilità.
-Tenore massimo della combinazione di
-25-idrossicolecalciferolo e colecalciferolo per kg di alimento completo per
-animali:
-– ≤ 0,125 mg (1) (equivalenti a 5000
-UI di vitamina D3) per i polli da
-ingrasso e i tacchini da ingrasso;
-– ≤ 0,080 mg per altro pollame;
-– ≤ 0,050 mg per i suini.
-Non è consentito l’uso simultaneo di
-vitamina D2.
-
-Ovini
-Equidi
-Altre specie o
-categorie di animali,
-ad eccezione
-di pollame e pesci
-Suini
-
-Colecalcife- Colecalciferolo
-rolo o
-C27H44O
-Vitamina D3
-Sostituti del latte per
-Numero CAS: 67-97-0
-suinetti
-Colecalciferolo in forma solida
-e di resina, prodotto per sintesi Bovini
-chimica.
-Sostituti del latte per
-vitelli
-Criteri di purezza:
-Ovini
-min. 80 % (colecalciferolo e
-precolecalciferolo) e max. 7 %
-Polli da ingrasso
-(tachisterolo)
-Tacchini
-Altro pollame
-Equini
-
-73
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-Denominazione chimica, descrizione
-
-1
-
-2
-
-3
-
-4
-
-5
-
-Specie animale o
-categoria di animali
-
-Età massima
-gg. = giorni
-mm. = mesi
-
-Tenore
-massimo per
-kg di alimento completo con
-un’umidità
-del 12 %
-
-6
-
-7
-
-8
-
-9
-
-3000 UI
-0,075 mg
-2000 UI
-0,05 mg
-
-Gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e misure
-organizzative atte ad affrontare gli
-effetti molto pericolosi derivanti
-dall’inalazione di vitamina D3 per gli
-utilizzatori dell’additivo e delle premiscele. Laddove i rischi associati a tali
-effetti molto pericolosi non possano
-essere eliminati o ridotti al minimo
-mediante tali procedure e misure,
-l’additivo e le premiscele devono
-essere utilizzati con dispositivi di
-protezione individuale, comprendenti
-mezzi di protezione dell’apparato
-respiratorio.
-1. L’additivo va incorporato negli
-alimenti per animali sotto forma di
-premiscela.
-2. Tenore massimo della combinazione di 25-idrossicolecalciferolo con
-vitamina D3 (colecalciferolo) per
-kg di alimento completo (40 UI vit.
-D3 = 0,001 mg):
-– ≤ 0,125 mg
-(equivalente a 5000 UI di vitamina D3) per i polli da ingrasso
-e i tacchini da ingrasso,
-
-Specie ittiche
-Altre specie
-
-3a670a
-
-74
-
-3
-
-a
-
-25-idrossicolecalciferolo
-
-Composizione dell’additivo:
-forma stabilizzata di
-25-idrossicolecalciferolo
-Caratterizzazione della sostanza
-attiva:
-25-idrossicolecalciferolo,
-C27H44O2.H2O
-Numero CAS: 63283-36-3
-Criteri di purezza:
-25-idrossicolecalciferolo
-> 94 %,
-
-Polli da ingrasso
-Altro pollame
-Tacchini da ingrasso
-Suini
-
-0,100 mg
-0,080 mg
-0,100 mg
-0,050 mg
-
-Altre disposizioni
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-Denominazione chimica, descrizione
-
-Specie animale o
-categoria di animali
-
-Età massima
-gg. = giorni
-mm. = mesi
-
-Tenore
-massimo per
-kg di alimento completo con
-un’umidità
-del 12 %
-
-Altre disposizioni
-
-5
-
-6
-
-7
-
-8
-
-9
-
-Altri steroli correlati < 1 %
-ciascuno, eritrosina < 5 mg/kg
-Metodo di analisi:
-Determinazione del
-25-idrossicolecalciferolo:
-cromatografia liquida ad alte
-prestazioni insieme a uno
-spettrometro di massa
-(HPLC-MS)
-Determinazione della vitamina
-D3 nell’alimento completo:
-metodo HPLC a fase inversa
-con rivelazione UV a 265 nm
-[EN 12821:2000]
-–
-
-75
-
-Tutte le sostanze del
-gruppo, ad eccezione
-delle vitamine A e D
-
-Tutte
-
-–
-
-– ≤ 0,080 mg per l’altro pollame,
-– ≤ 0,050 mg per i suini
-3. La somministrazione simultanea di
-vitamina D2 è vietata.
-4. Il tenore di etossichina deve essere
-riportato sull’etichetta.
-5. Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio.
-
-Tutti gli alimenti
-
-916.307.1
-
-Produzione agricola
-
-3.2
-
-Gruppo funzionale: b) composti di oligoelementi
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3b101
-
-3
-
-b
-
-E1
-Carbonato di ferro (II)
-Ferro – Fe (siderite)
-
-76
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-6
-
-7
-
-8
-
-Polvere ottenuta da minerali
-estratti, contenente siderite, con
-un tenore minimo di FeCO3 del
-70 % e un tenore totale di ferro
-del 39 %.
-Caratterizzazione della sostanza attiva:
-Formula chimica: FeCO3
-N. CAS: 563-71-3
-
-Ovini: 500
-[totale]
-Bovini e pollame: 450 [totale]
-Animali da
-compagnia:
-600 [totale]
-Altre specie:
-750 [totale]
-
-Autorizzato per tutte le specie animali
-eccetto suinetti, vitelli, polli fino a
-14 giorni e tacchini fino a 28 giorni.
-La quantità di ferro inerte non va presa
-in considerazione per il calcolo del
-tenore totale di ferro degli alimenti per
-animali.
-L’additivo va incorporato negli alimenti per animali sotto forma di premiscela.
-Gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e misure
-organizzative appropriate al fine di
-evitare i potenziali rischi di inalazione e
-contatto cutaneo od oculare cui sono
-esposti gli utilizzatori dell’additivo e
-delle premiscele. Laddove i rischi non
-possano essere ridotti a un livello
-accettabile mediante tali procedure e
-misure, l’additivo e le premiscele
-vanno utilizzati indossando dispositivi
-di protezione individuale adeguati.
-Indicazioni che devono figurare
-sull’etichetta dell’additivo e delle
-premiscele che lo contengono: «Il
-carbonato di ferro (II) non dovrebbe
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-3b102
-
-3b103
-
-3b104
-
-3b105
-
-3b106
-
-77
-
-Cloruro di ferro (III) esaidra- Cloruro di ferro (III) esaidrato,
-to
-in polvere, con un tenore
-minimo di ferro del 19 %.
-Formula chimica: FeCl3 · 6H2O
-N. CAS: 10025-77-1
-Solfato di ferro (II) monoiSolfato di ferro (II) monoidrato,
-drato
-in polvere, con un tenore
-minimo di ferro del 29 %.
-Formula chimica: FeSO4 · H2O
-N. CAS: 17375-41-6
-Solfato di ferro (II) eptaidra- Solfato di ferro (II) eptaidrato,
-to
-in polvere, con un tenore
-minimo di ferro del 18 %.
-Formula chimica:
-FeSO4 · 7H2O
-N. CAS: 7782-63-0
-Fumarato di ferro (II)
-Fumarato di ferro (II), in
-polvere, con un tenore minimo
-di ferro del 30 %.
-Formula chimica: C4H2FeO4
-N. CAS: 141-01-5
-Chelato di ferro (II) di
-Complesso di ferro (II) e di
-amminoacidi idrato
-amminoacidi in cui il ferro e gli
-
-Ovini 500
-[totale]
-Bovini e pollame: 450 [totale]
-Suinetti fino a
-una settimana
-prima dello
-svezzamento:
-250 mg/giorno
-[totale]
-Animali da
-compagnia: 600
-[totale]
-Altre specie:
-750 [totale]
-
-Altre disposizioni
-
-8
-
-essere usato come fonte di ferro per
-animali giovani a causa della sua
-limitata biodisponibilità.»
-La quantità di ferro inerte non va presa
-in considerazione per il calcolo del
-tenore totale di ferro degli alimenti per
-animali.
-Misure di protezione durante l’utilizzo:
-cfr. 3b101.
-3b102: additivo da incorporare negli
-alimenti per animali sotto forma di
-premiscela liquida.
-3b103, 3b104, 3b105, 3b106, 3b107 e
-3b108:
-– l’additivo può essere immesso sul
-mercato e usato come additivo sotto
-forma di preparato;
-– l’additivo va incorporato negli
-alimenti per animali sotto forma di
-premiscela.
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-3b107
-
-3b108
-
-78
-
-amminoacidi derivati da proteine di soia sono chelati attraverso legami covalenti coordinati,
-in polvere, con un tenore
-minimo di ferro del 9 %.
-Formula chimica:
-Fe(x)1-3 · nH2O [x = l’anione
-di qualsiasi amminoacido
-derivato dall’idrolizzato proteico di soia].
-Al massimo il 10 % delle
-molecole supera 1500 Da.
-Chelato di ferro (II) di
-Chelato di ferro (II) e di
-idrolizzati proteici
-idrolizzati proteici, in polvere,
-con un tenore minimo di ferro
-del 10%.
-Tenore minimo di chelato di
-ferro del 50 %
-Chelato di ferro (II) di idrato Chelato di ferro (II) e di
-di glicina
-idrato di glicina, in polvere, con
-un tenore minimo di ferro del
-15 %.
-Umidità: max. 10 %.
-Caratterizzazione della sostanza attiva:
-Formula chimica:
-Fe(x)1-3 · nH2O [x = anione di
-glicina].
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-1
-
-2
-
-3
-
-4
-
-3b110
-
-3b201
-
-3b202
-
-3b203
-
-79
-
-3
-
-b
-
-E2
-Iodio – I
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-5
-
-6
-
-7
-
-8
-
-Ferro destrano 10 %
-
-Soluzione acquosa colloidale di
-ferro destrano con un tenore di
-ferro destrano del 25 % (tenore
-totale di ferro 10 % e destrano
-15 %), di cloruro di sodio
-dell’1,5 %, di fenolo dello
-0,4 % e di acqua del 73,1 %.
-Caratteristiche dell’additivo:
-Formula chimica:
-(C6H10O5)n · [Fe(OH)3]m
-Denominazione IUPAC:
-ferric hydroxide dextran
-(α,3-α1,6 glucan) complex
-N. CAS: 9004-66-4
-
-Suinetti lattanti:
-200 mg/giorno
-una volta nella
-prima settimana
-di vita e
-300 mg/giorno
-una volta nella
-seconda settimana di vita
-
-Ioduro di potassio e stearato
-di calcio, in polvere, con un
-tenore minimo di 69 % di
-iodio
-N. CAS: 7681-11-0
-Iodato di calcio anidro,
-in polvere, con un tenore
-minimo di 63,5 %
-di iodio
-N. CAS: 7789-80-2
-Preparato di iodato di calcio
-
-Kl
-
-Equidi: 4
-(in totale)
-Ruminanti per
-la produzione di
-latte e galline
-ovaiole:
-5 (in totale)
-Pesci: 20
-(in totale)
-Altre specie o
-categorie di
-animali: 10 (in
-
-Soltanto per suinetti lattanti
-Le istruzioni per l’uso recano le seguenti indicazioni:
-– «L’additivo va somministrato solo
-singolarmente e direttamente mediante un alimento complementare
-per animali»;
-– «L’additivo non va somministrato a
-suinetti con carenza di vitamina E
-e/o selenio»;
-– «L’impiego simultaneo di altri
-composti di ferro va evitato durante
-il periodo di somministrazione (le
-prime 2 settimane di vita) del ferro
-destrano 10 %».
-Misure di protezione durante l’utilizzo:
-cfr. 3b101.
-3b201 e 3b202:
-- L’additivo va incorporato negli
-alimenti composti per animali sotto
-forma di premiscela.
-- Lo ioduro di potassio e lo iodato di
-calcio anidro possono essere immessi sul mercato e utilizzati come
-additivo sotto forma di preparato.
-3b201, 3b202 e 3b203:
-– Devono essere adottate misure di
-protezione in base alle prescrizioni
-d’esecuzione della legislazione na-
-
-Ca(IO3)2
-
-Ca(IO3)2
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-1
-
-2
-
-3
-
-4
-
-3b301
-
-3
-
-b
-
-Cobalto –
-Co
-
-80
-
-Additivo
-
-Denominazione chimica
-
-5
-
-6
-
-anidro in granuli rivestiti con
-un tenore di iodio dall’1 %
-al 10 %
-Agenti di rivestimento e
-disperdenti [scelta del
-poliossietilene (20) monolaurato di sorbitano (E432),
-ricinoleato di glicerina
-polietilenglicole (E484)
-polietilenglicole 300, sorbitolo (E420ii), e maltodestrina]: < 5 %.
-Materie prime per alimenti
-per animali (carbonato di
-calcio e magnesio, carbonato
-di calcio, tutoli di mais)
-come agenti di granulazione.
-Particelle < 50 μm: < 1,5 %
-N. CAS: 7789-80-2
-Acetato di cobalto (II)
-Co(CH3COO)2 · 4H2O
-tetraidrato, sotto forma di
-N. CAS: 6147-53-1
-cristalli o granuli, aventi un
-tenore minimo di cobalto del
-23 %
-Particelle < 50 μm: inferiore
-all’1 %
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-7
-
-8
-
-totale)
-
-zionale in materia di salute e sicurezza sul posto di lavoro.
-– Il tenore massimo raccomandato di
-iodio totale nell’alimento completo
-per:
-– animali della specie equina è di
-3 mg/kg,
-– cani è di 4 mg/kg,
-– gatti è di 5 mg/kg,
-– ruminanti per la produzione di
-latte è di 2 mg/kg,
-– galline ovaiole è di 3 mg/kg.
-
-Per tutte le
-autorizzazioni
-relative al
-cobalto (3b301,
-3b302, 3b303,
-3b304, 3b305):
-1 (in totale)
-
-Soltanto per ruminanti con un rumine
-funzionante, animali della specie
-equina, lagomorfi, rettili erbivori e
-mammiferi da zoo.
-L’additivo va incorporato negli alimenti per animali sotto forma di
-premiscela.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-1
-
-2
-
-3
-
-4
-
-3b302
-
-3b303
-
-3b304
-
-81
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-5
-
-6
-
-7
-
-Carbonato di cobalto (II),
-in polvere, con un tenore
-minimo di cobalto del 46 %
-Carbonato di cobalto:
-almeno 75 %
-Idrossido di cobalto:
-3 %-15 %
-Acqua: massimo 6 %
-Particelle < 11 μm: inferiore
-al 90 %
-Carbonato di idrossido (2:3)
-di cobalto (II) monoidrato,
-in polvere, con un tenore
-minimo di cobalto del 50 %
-Particelle < 50 μm: inferiore
-al 98 %
-Carbonato di cobalto (II) in
-granuli rivestiti
-Composizione dell’additivo:
-Preparato di carbonato di
-cobalto (II) in granuli rivestiti
-con un tenore di cobalto
-dall’1 % al 5 %
-Agenti di rivestimento (2,3 %
-– 3,0 %) e disperdenti (scelta
-del poliossietilene, monolaurato di sorbitano, ricinoleato
-
-CoCO3
-N. CAS: 513-79-1
-Co(OH)2
-N. CAS: 21041-93-0
-
-2CoCO3 · 3Co(OH)2 · H2O
-N. CAS: 51839-24-8
-
-CoCO3
-N. CAS: 513-79-1
-
-Altre disposizioni
-
-8
-
-Durante la manipolazione utilizzare
-dispositivi adeguati di protezione
-dell’apparato respiratorio, occhiali e
-guanti.
-Indicazione che deve figurare
-sull’etichetta dell’additivo e della
-premiscela:
-– «Si raccomanda di limitare
-l’integrazione con cobalto a 0,3
-mg/kg di alimenti completi per
-animali. In questo contesto, vanno
-presi in considerazione i rischi di
-carenza di cobalto a causa di condizioni locali e della composizione
-specifica della dieta.»
-Indicazione che deve figurare
-sull’etichetta degli additivi e delle
-premiscele con 3b302, 3b303, 3b305:
-– «Somministrare gli alimenti per
-animali con questo additivo soltanto
-in forma esente da polvere.»
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-1
-
-2
-
-3
-
-4
-
-3b305
-
-3b401
-
-3b402
-
-82
-
-3
-
-b
-
-E4
-Rame –
-Cu
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-5
-
-6
-
-7
-
-8
-
-Bovini
-– Bovini prima
-dell’inizio
-della ruminazione:
-15 (in totale)
-– Altri bovini:
-30 (in totale)
-Ovini: 15
-(in totale)
-Caprini: 35
-(in totale)
-Suinetti:
-– Lattanti e
-svezzati fino
-a 4 settimane
-dopo lo
-
-L’additivo è incorporato negli alimenti
-per animali sotto forma di premiscela.
-Gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e misure
-organizzative appropriate al fine di
-evitare i rischi di inalazione e di contatto cutaneo od oculare cui possono
-essere esposti gli utilizzatori
-dell’additivo e delle premiscele, in
-particolare a causa del tenore di metalli
-pesanti, compreso il nichel. Laddove i
-rischi non possano essere ridotti a un
-livello accettabile mediante tali procedure e misure, l’additivo e le premiscele devono essere utilizzati con adeguati
-dispositivi di protezione individuale.
-
-di glicerina polietilenglicole,
-polietilenglicole 300, sorbitolo e maltodestrina)
-Particelle < 50 μm: meno
-dell’1 %
-Solfato di cobalto (II)
-eptaidrato, in polvere, con
-un tenore minimo di cobalto
-del 20 %
-Particelle < 50 μm: inferiore
-al 95 %
-Rame(II) diacetato monoidrato
-
-Rame(II) carbonato diidrossi- monoidrato
-
-CoSO4 · 7H2O
-N. CAS: 10026-24-1
-
-Rame(II) diacetato monoidrato,
-in polvere, con un tenore
-minimo di rame del 31 %
-Caratterizzazione della sostanza attiva
-Formula chimica:
-Cu(CH3COO)2 · H2O
-N. CAS: 6046-93-1
-Rame(II) carbonato diidrossimonoidrato, in polvere, con un
-tenore minimo di rame del 52 %
-Caratterizzazione della sostanza attiva:
-Formula chimica:
-CuCO3 · Cu(OH)2 · H2O
-N. CAS: 100742-53-8
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-1
-
-2
-
-3
-
-4
-
-7
-
-5
-
-6
-
-3b403
-
-Cloruro di rame(II) diidrato
-
-3b404
-
-Ossido di rame(II)
-
-3b405
-
-Solfato di rame(II) pentaidrato
-
-3b406
-
-Chelato di rame(II) di
-amminoacidi idrato
-
-Cloruro di rame(II) diidrato, in
-polvere, con un tenore minimo
-di rame del 36 %
-Caratterizzazione della sostanza attiva:
-Formula chimica: CuCl2 · 2H2O
-N. CAS: 10125-13-0
-Ossido di rame(II), in polvere,
-con un tenore minimo di rame
-del 77 %
-Caratterizzazione della sostanza attiva:
-Formula chimica: CuO
-N. CAS: 1317-38-0
-Solfato di rame(II) pentaidrato,
-in polvere, con un tenore
-minimo di rame del 24 %
-Caratterizzazione della sostanza attiva:
-Formula chimica:
-CuSO4 · 5H2O
-N. CAS: 7758-99-8
-Complesso di rame(II) e di
-amminoacidi in cui il rame e gli
-amminoacidi derivati da proteine di soia sono chelati attraver-
-
-83
-
-svezzamento: 150 (in
-totale)
-– Dalla quinta
-settimana
-dopo lo
-svezzamento
-fino a 8 settimane dopo
-lo svezzamento: 100
-(in totale)
-Crostacei:
-50 (in totale)
-Altri animali: 25
-(in totale)
-
-Altre disposizioni
-
-8
-
-Indicazione che deve figurare
-sull’etichetta:
-– per gli alimenti per animali destinati
-all’alimentazione degli ovini se il
-tenore di rame nell’alimento per
-animali è superiore a 10 mg/kg: «Il
-tenore di rame in questo alimento
-per animali può causare
-l’avvelenamento di alcune razze
-ovine»
-– per gli alimenti per animali destinati
-all’alimentazione dei bovini dopo
-l’inizio della ruminazione se il tenore di rame nell’alimento per animali
-è inferiore a 20 mg/kg: «Il tenore di
-rame in questo alimento per animali
-può causare carenze di rame in bovini al pascolo in luoghi ad alto tenore di molibdeno o di zolfo»
-Gli additivi 3b405, 3b406 e 3b414
-possono essere immessi sul mercato e
-utilizzati come additivo sotto forma di
-preparato.
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3b407
-
-Chelato di rame(II) di
-idrolizzati proteici
-
-3b413
-
-Chelato di rame(II) di idrato
-di glicina (solido)
-
-84
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-6
-
-7
-
-8
-
-so legami covalenti coordinati,
-in polvere, con un tenore
-minimo di rame del 10 %.
-Caratterizzazione della sostanza attiva:
-Formula chimica:
-Cu(x)1-3 · nH2O [x = l’anione
-di qualsiasi amminoacido
-derivato dall’idrolizzato proteico di soia]
-Al massimo il 10 % delle
-molecole supera 1 500 Da
-Chelato di rame(II) di idrolizzati proteici, in polvere, con un
-tenore minimo di rame del 10 %
-e un tenore minimo di rame in
-forma chelata del 50 %
-Caratterizzazione della sostanza attiva:
-Formula chimica:
-Cu(x)1-3 · nH2O [x = l’anione
-di qualsiasi amminoacido
-derivato dall’idrolizzato proteico di soia]
-Chelato di rame(II) di idrato di
-glicina, in polvere, con un
-tenore minimo di rame del 15 %
-e un’umidità massima del 13 %
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3b414
-
-Chelato di rame(II) di idrato
-di glicina (liquido)
-
-3b409
-
-Dicloruro di rame triidrossido
-
-85
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-6
-
-7
-
-8
-
-Caratterizzazione della sostanza attiva:
-Formula chimica:
-Cu(x)1-3 · nH2O [x = anione di
-glicina]
-Chelato di rame(II) di idrato
-di glicina, liquido, con
-un tenore minimo di rame
-del 6 %
-Caratterizzazione della sostanza attiva:
-Formula chimica:
-Cu(x)1-3 · nH2O [x = anione di
-glicina]
-Formula chimica:
-Cu2(OH)3Cl
-N. CAS: 1332-65-6
-Atacamite/paratacamite in
-cristalli in un rapporto compreso tra 1:1 e 1:1,5
-Purezza: min. 90 %
-Cristalli alfa: min. 95 % nel
-prodotto cristallino
-Tenore di rame: min. 53 %
-Particelle < 50 μm: inferiori
-all’1 %
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-1
-
-2
-
-3
-
-4
-
-3b410
-
-3b411
-
-3b412
-
-86
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-5
-
-6
-
-7
-
-8
-
-Chelato di rame dell’analogo Chelato di rame dell’analogo
-idrossilato della metionina
-idrossilato della metionina
-contenente il 18 % di rame e tra
-il 79,5 e l’81 % di acido
-2-idrossi-4-metiltio-butirrico
-Olio minerale: ≤ 1 %
-N. CAS: 292140-30-8
-Bilisinato di rame
-Polvere o granulato con un
-tenore di rame ≥ 14,5 % e lisina
-≥ 84,0 %.
-Caratterizzazione della sostanza attiva:
-Chelato di rame di
-l-lisinato-HCl
-Formula chimica:
-Cu(C6H13N2O2)2 × 2HCl
-N. CAS: 53383-24-7
-Ossido di rame(I)
-Preparazione di ossido di
-rame(I) con
-– un tenore minimo di rame
-del 73 %
-– ligninsolfonati di sodio tra il
-12 % e il 17 %
-– 1 % di bentonite.
-Granulato con particelle
-< 50 μm: inferiore al 10 %.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3b501
-
-3b502
-
-87
-
-3
-
-b
-
-E5
-Manganese – Mn
-
-Cloruro manganoso, tetraidrato
-
-Ossido di manganese (II)
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-6
-
-7
-
-8
-
-Pesci: 100 (in
-totale)
-Altre specie:
-150 (in totale)
-
-L’additivo va incorporato negli alimenti per animali sotto forma di premiscela.
-Il cloruro manganoso tetraidrato può
-essere immesso sul mercato e utilizzato
-come additivo sotto forma di preparato.
-Gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e adeguate
-misure organizzative al fine di evitare i
-rischi da inalazione e da contatto
-cutaneo od oculare cui possono essere
-esposti gli utilizzatori dell’additivo e
-delle premiscele, in particolare a causa
-del tenore di metalli pesanti compreso
-il nichel. Laddove i rischi non possano
-
-Caratterizzazione della sostanza attiva:
-Ossido di rame(I)
-Formula chimica: Cu2O
-N. CAS: 1317-39-1
-Cloruro manganoso tetraidrato,
-in polvere, con un tenore
-minimo di manganese del 27 %.
-Formula chimica:
-MnCl2 · 4H2O
-N. CAS: 13446-34-9
-Ossido manganoso, in polvere,
-con un tenore minimo di manganese del 60 %.
-Tenore minimo di MnO del
-77,5 % e tenore massimo di
-MnO2 del 2 %.
-Formula chimica: MnO
-N. CAS: 1344-43-0
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-1
-
-2
-
-3
-
-4
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-7
-
-5
-
-6
-
-3b503
-
-Solfato manganoso, monoidrato
-
-3b504
-
-Chelato di manganese di
-amminoacidi, idrato
-
-3b505
-
-Chelato di manganese di
-idrolizzati proteici
-
-Solfato manganoso monoidrato,
-in polvere, con un tenore
-minimo di solfato manganoso
-monoidrato del 95 % e di
-manganese del 31 %.
-Formula chimica:
-MnSO4 · H2O
-N. CAS: 10034-96-5
-Complesso di manganese e
-amminoacidi in cui il manganese e gli amminoacidi derivati da
-proteine di soia sono chelati
-attraverso legami covalenti
-coordinati, in polvere, con un
-tenore minimo di manganese
-dell’8 %.
-Formula chimica:
-Mn(x)1-3 · nH2O [x = anione di
-qualsiasi amminoacido derivato
-da proteine di soia idrolizzate
-acide]
-Al massimo 10 % di molecole
-con peso superiore a 1 500 Da.
-Chelato di manganese di idrolizzati proteici, in polvere, con
-un tenore minimo di manganese
-del 10 %.
-
-88
-
-Altre disposizioni
-
-8
-
-essere ridotti a livelli accettabili attraverso tali procedure e misure, l’additivo
-e le premiscele sono utilizzati indossando gli opportuni dispositivi di
-protezione individuale.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3b506
-
-Chelato di manganese di
-idrato di glicina
-
-3b507
-
-Dicloruro di manganese
-triidrossido
-
-89
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-6
-
-7
-
-8
-
-Tenore minimo di manganese
-chelato del 50 %.
-Formula chimica:
-Mn(x)1-3 · nH2O [x = anione di
-proteine idrolizzate contenenti
-qualsiasi amminoacido derivato
-da proteine di soia idrolizzate]
-Chelato di manganese di idrato
-di glicina, in polvere, con un
-tenore minimo di manganese
-del 15 %.
-Umidità: max. 10 %.
-Caratterizazione della sostanza
-attiva:
-Formula chimica:
-Mn(x)1-3 · nH2O [x = anione di
-glicina]
-Polvere granulare con un tenore
-minimo di manganese del 44 %
-e un tenore massimo di ossido
-di manganese del 7 %.
-Caratterizzazione della sostanza attiva:
-Formula chimica: Mn2(OH)3Cl
-N. CAS: 39438-40-9
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-3b5.10
-
-3b601
-
-3b602
-
-3b603
-
-3b604
-
-90
-
-3
-
-b
-
-E6
-Zinco –
-Zn
-
-Chelato di manganese
-Chelato di manganese
-dell’analogo idrossilato della dell’analogo idrossilato della
-metionina
-metionina contenente il
-15,5 %-17 % di manganese
-e il 77 %-78 % di acido
-2-idrossi-4-metiltio-butanoico
-Olio minerale: ≤ 1 %
-Acetato di zinco diidrato
-Acetato di zinco diidrato, in
-polvere, con un tenore minimo
-di zinco del 29,6 %
-Formula chimica:
-Zn(CH3COO)2 · 2H2O
-N. CAS: 5970-45-6
-Cloruro di zinco anidro
-Cloruro di zinco anidro, in
-polvere, con un tenore minimo
-di zinco del 46,1 %
-Formula chimica: ZnCl2
-N. CAS: 7646-85-7
-Ossido di zinco
-Ossido di zinco, in polvere, con
-un tenore minimo di zinco del
-72 %
-Formula chimica: ZnO
-N. CAS: 1314-13-2
-Solfato di zinco eptaidrato
-Solfato di zinco eptaidrato, in
-polvere, con un tenore minimo
-di zinco del 22 %
-
-L’additivo va incorporato negli alimenti per animali sotto forma di premiscela.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione dell’apparato
-respiratorio, guanti e occhiali di sicurezza durante la manipolazione.
-Cani e gatti: 200 L’additivo va incorporato negli alimen(in totale)
-ti per animali sotto forma di premiscela. Fa eccezione 3b602 che va incorpoSalmonidi e
-rato sotto forma di premiscela liquida.
-succedanei del
-latte per vitelli: Gli operatori del settore
-180 (in totale)
-dell’alimentazione animale devono
-Suinetti, scrofe, adottare procedure operative e misure
-organizzative appropriate al fine di
-conigli e tutti i
-evitare i potenziali rischi di inalazione e
-tipi di pesci
-eccetto i salmo- di contatto cutaneo od oculare cui sono
-esposti gli utilizzatori dell’additivo e
-nidi: 150 (in
-delle premiscele. Laddove i rischi non
-totale)
-possano essere ridotti ad un livello
-Altre specie e
-accettabile da tali procedure e misure,
-categorie: 120
-l’additivo e le premiscele sono utilizza(in totale)
-ti con dispositivi di protezione individuale adeguati.
-3b606, 3b608, 3b613: possono essere
-immessi sul mercato e utilizzati come
-additivi sotto forma di preparato.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-3b605
-
-3b606
-
-3b607
-
-91
-
-Formula chimica:
-ZnSO4 · 7H2O
-N. CAS: 7446-20-0
-Solfato di zinco, monoidrato Solfato di zinco monoidrato, in
-polvere, con un tenore minimo
-di zinco del 34 %
-Formula chimica: ZnSO4 · H2O
-N. CAS: 7446-19-7
-Chelato di zinco di ammiComplesso di zinco di amminoacidi idrato
-noacidi in cui lo zinco e gli
-amminoacidi derivati da proteine di soia sono chelati attraverso legami covalenti coordinati,
-in polvere, con un tenore
-minimo di zinco del 10 %
-Formula chimica:
-Zn(x)1-3 · nH2O [x = anione di
-qualsiasi amminoacido derivato
-da proteine di soia idrolizzate]
-Massimo 10 % delle molecole
-superiori a 1500 Da
-Chelato di zinco di idrato di Chelato di zinco di idrato di
-glicina (solido)
-glicina, in polvere, con un
-tenore minimo di zinco del
-15 %
-Umidità: max. 10 %
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3b608
-
-Chelato di zinco di idrato di
-glicina
-
-3b609
-
-Idrossicloruro di zinco
-monoidrato
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-6
-
-7
-
-8
-
-Formula chimica:
-Zn(x)1-3 · nH2O, x = anione di
-glicina
-Chelato di zinco di idrato di
-glicina, in polvere, con un
-tenore minimo di zinco del 7 %
-Formula chimica:
-Zn(x)1-3 · nH2O [x = anione di
-glicina sintetico]
-
-Formula chimica:
-Zn5(OH)8 Cl2 · (H2O)
-N. CAS: 12167-79-2
-Purezza: min. 84 %
-Ossido di zinco: max. 9 %
-
-Tenore di zinco: min. 54 %
-Particelle < 50 µm: meno
-dell’1 %
-3b6.10
-
-3b611
-
-92
-
-Chelato di zinco
-Chelato di zinco dell’analogo
-dell’analogo idrossilato della idrossilato della metionina
-metionina
-contenente il 17,5 %-18 % di
-zinco e l’81 % di acido
-2-idrossi-4-metiltio-butirrico
-Olio minerale: ≤ 1 %
-Chelato di zinco della
-Polvere con un tenore minimo
-metionina (1:2)
-del 78 % di metionina DL e un
-tenore di zinco tra il 17,5 % e il
-18,5 %
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3b612
-
-Chelato di zinco di proteine
-idrolizzate
-
-3b613
-
-Bislisinato di zinco
-
-93
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-6
-
-7
-
-8
-
-Chelato di zinco della metionina: zinco-Metionina 1:2
-(Zn(Met)2)
-Formula chimica:
-C10H20N2O4S2Zn
-N. CAS: 151214-86-7
-Chelato di zinco di proteine
-idrolizzate, in polvere, con un
-tenore minimo di zinco del
-10 %
-Tenore minimo di chelato di
-zinco dell’85 %
-Polvere o granulato con un
-tenore minimo di zinco del
-13,5 % e un tenore minimo di
-lisina dell’85,0 %
-Zinco in forma di chelato di
-zinco di bislisinato HCl: minimo 85 %
-Chelato di zinco di bislisinato
-HCl
-Formula chimica:
-Zn(C6H13N2O2) 2 × 2HCl ×
-2H2O
-N. CAS: 23333-98-4;
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-1
-
-2
-
-3
-
-4
-
-5
-
-E7
-
-3
-
-b
-
-Molibdato di sodio
-
-3b801
-
-3
-
-b
-
-E7
-Molibdeno – Mo
-E8
-Selenio –
-Se
-
-Selenito di sodio
-
-Tutte le specie
-Selenito di sodio, in polvere,
-con un tenore minimo di selenio 0,5 (in totale)
-del 45 %
-Formula chimica: Na2SeO3
-N. CAS: 10102-18-8
-N. EINECS: 233-267-9
-
-Selenito di sodio in granuli
-rivestiti
-
-Preparato di selenito di sodio in
-granuli rivestiti con
-– un tenore di selenio compreso tra l’1 % e il 4,5 %
-– agenti di rivestimento e
-disperdenti [poliossietilene
-(20) monolaurato di sorbitano (E 432), ricinoleato di
-
-3b802
-
-94
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-6
-
-7
-
-8
-
-Formula chimica:
-Na2MoO4 · 2H2O
-
-Tutte le specie
-2,5 (in totale)
-Il selenito di sodio può essere immesso
-sul mercato e utilizzato come additivo
-sotto forma di preparato.
-L’additivo è incorporato negli alimenti
-per animali sotto forma di premiscela.
-Gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e misure
-organizzative al fine di evitare i rischi
-di inalazione e di contatto cutaneo od
-oculare cui possono essere esposti gli
-utilizzatori dell’additivo e delle premiscele. Laddove i rischi non possano
-essere eliminati o ridotti al minimo
-mediante tali procedure e misure,
-l’additivo e la premiscela devono
-essere utilizzati con dispositivi di
-protezione individuale.
-L’additivo è incorporato negli alimenti
-per animali sotto forma di premiscela.
-Gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e misure
-organizzative al fine di evitare i rischi
-di inalazione e di contatto cutaneo od
-oculare cui possono essere esposti gli
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-3b810
-
-95
-
-Sel-Plex
-Lievito al selenio Saccharomyces cerevisiae CNCM I3060, inattivato
-
-glicerina polietilenglicole (E
-484), polietilenglicole 300,
-sorbitolo (E 420ii) o maltodestrina] fino al 5 %
-
-e
-– agenti di granulazione
-(carbonato di calcio e magnesio, carbonato di calcio,
-tutoli di mais) fino al 100 %
-p/p.
-Particelle < 50 μm: meno del
-5 %.
-Formula chimica: Na2SeO3
-N. CAS: 10102-18-8
-N. EINECS: 233-267-9
-Preparazione di selenio organico:
-Tenore di selenio: da 2000 a
-2400 mg Se/kg
-Selenio organico da > 97–99 %
-del totale di selenio
-Selenometionina > 63 % del
-totale di selenio
-Caratterizzazione della sostanza attiva:
-Seleniometionina prodotta da
-Saccharomyces cerevisiae
-CNCM I-3060
-
-Altre disposizioni
-
-8
-
-utilizzatori dell’additivo e delle premiscele. Laddove i rischi non possano
-essere eliminati o ridotti al minimo
-mediante tali procedure e misure,
-l’additivo e le premiscele devono
-essere utilizzati con dispositivi di
-protezione individuale.
-
-L’additivo è incorporato negli alimenti
-per animali sotto forma di premiscela.
-Gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e misure
-organizzative appropriate al fine di
-evitare i rischi di inalazione cui possono essere esposti gli utilizzatori
-dell’additivo e delle premiscele. Laddove i rischi non possano essere eliminati o ridotti al minimo mediante tali
-procedure e misure, l’additivo e le
-premiscele devono essere utilizzati con
-dispositivi di protezione individuale, tra
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3b811
-
-96
-
-Alkosel
-Lievito al selenio Saccharomyces cerevisiae NCYC
-R397, inattivato
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-6
-
-7
-
-Altre disposizioni
-
-8
-
-Formula chimica: C5H11NO2Se
-
-cui mezzi di protezione dell’apparato
-respiratorio.
-Nelle istruzioni per l’uso dell’additivo
-e delle premiscele indicare le condizioni di conservazione e di stabilità.
-Supplementazione massima con selenio
-organico:
-0,20 mg Se/kg di alimento completo
-per animali con un tasso di umidità del
-12 %.
-
-Preparazione di selenio organico:
-Tenore di selenio: da 2000 a
-3500 mg Se/kg
-Selenio organico > 98 % del
-totale di selenio
-Selenometionina > 63 % del
-totale di selenio
-Caratterizzazione della sostanza attiva:
-Seleniometionina prodotta da
-Saccharomyces cerevisiae
-NCYC R397
-Formula chimica: C5H11NO2Se
-
-L’additivo è incorporato negli alimenti
-per animali sotto forma di premiscela.
-Gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e misure
-organizzative al fine di evitare i rischi
-di inalazione e di contatto con la cute,
-le mucose o gli occhi possono essere
-esposti gli utilizzatori dell’additivo e
-delle premiscele. Laddove i rischi non
-possano essere eliminati o ridotti al
-minimo mediante tali procedure e
-misure, l’additivo e le premiscele
-devono essere utilizzati con dispositivi
-di protezione individuale, tra cui mezzi
-di protezione dell’apparato respiratorio,
-guanti e occhiali di sicurezza.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-3b8.12
-
-Selsaf
-Selenometionina prodotta da
-Saccharomyces cerevisiae
-CNCM I-3399 (lievito al
-selenio inattivato)
-
-Selenio in forma organica,
-principalmente selenometionina
-(63 %) con un tenore di 20003500 mg di Se/kg
-(97-99 % di selenio organico).
-Caratterizzazione della sostanza attiva:
-selenometionina prodotta da
-Saccharomyces cerevisiae
-CNCM I-3399 (lievito al
-selenio inattivato).
-
-3b813
-
-Selemax 1000/2000
-Plexomin Se 2300
-Selenometionina
-
-Preparazione del selenio organico:
-Contenuto di selenio: da 1000 a
-2650 mg Se/kg
-Selenio organico > 98 % del
-totale di selenio
-Selenometionina > 70 % del
-totale di selenio
-
-97
-
-Altre disposizioni
-
-8
-
-Nelle istruzioni per l’uso dell’additivo
-e delle premiscele indicare le condizioni di conservazione e di stabilità.
-Supplementazione massima con selenio
-organico: 0,20 mg Se/kg di alimento
-completo per animali con un tasso di
-umidità del 12 %.
-L’additivo è incorporato negli alimenti
-per animali sotto forma di premiscela.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione dell’apparato
-respiratorio, guanti e occhiali di sicurezza durante la manipolazione.
-Supplementazione massima con selenio
-organico:
-0,20 mg Se/kg di alimento completo
-per animali con un tasso di umidità del
-12 %.
-L’additivo è incorporato negli alimenti
-per animali sotto forma di premiscela.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione dell’apparato
-respiratorio, guanti e occhiali di sicurezza durante la manipolazione.
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3b814
-
-98
-
-Selisseo
-Analogo idrossilato di
-seleniometionina
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-6
-
-7
-
-Caratterizzazione della sostanza attiva:
-selenometionina prodotta da
-Saccharomyces cerevisiae
-NCYC R646
-Preparato solido e liquido
-dell’analogo idrossilato di
-seleniometionina.
-Tenore di selenio:
-18 000-24 000 mg Se/kg
-Selenio organico > 99 % del Se
-totale
-Analogo idrossilato di seleniometionina > 98 % del Se totale
-Preparato solido: 5 % analogo
-idrossilato di seleniometionina e
-95 % vettore
-Preparato liquido: 5 % analogo
-idrossilato di seleniometionina e
-95 % di acqua distillata
-Caratterizzazione della sostanza attiva:
-selenio organico di analogo
-idrossilato di seleniometionina
-(R,S-2-idrossi-4-acido metilselenobutanoico)
-
-Altre disposizioni
-
-8
-
-Supplementazione massima con selenio
-organico:
-0,20 mg Se/kg di alimento completo
-per animali con un tasso di umidità del
-12 %.
-L’additivo va incorporato negli alimenti per animali sotto forma di premiscela.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione dell’apparato
-respiratorio, guanti e occhiali di sicurezza durante la manipolazione.
-Supplementazione massima con selenio
-organico:
-0,20 mg Se/kg di alimento completo
-per animali con un tasso di umidità del
-12 %
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3b815
-
-99
-
-L-selenometionina
-Excential
-Selmet
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-Altre disposizioni
-
-6
-
-7
-
-8
-
-Formula chimica:
-C5H10O3Se
-N. CAS: 873660-49-2
-Preparato solido di
-L-seleniometionina contenente
-selenio nella dose < 40 g/kg
-Caratterizzazione della sostanza attiva:
-selenio organico in forma di
-L-selenometionina (acido
-2-ammino-4-metilselenobutanoico) da sintesi chimica
-Formula chimica: C5H11NO2Se
-N. CAS: 3211-76-5
-Polvere cristallina contenente
-L-seleniometionina > 97 % e
-selenio > 39 %
-
-L’additivo è incorporato negli alimenti
-per animali sotto forma di premiscela.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione dell’apparto
-respiratorio, occhiali e guanti di sicurezza durante la manipolazione.
-Gli additivi tecnologici o le materie
-prime per alimenti per animali incluse
-nella preparazione dell’additivo garantiscono un potenziale di polverizzazione < 0,2 mg di selenio/m3 di aria.
-Nelle istruzioni per l’uso dell’additivo
-e della premiscela indicare le condizioni di conservazione e di stabilità.
-Nel caso in cui il preparato contenga un
-additivo tecnologico o materie prime
-per alimenti per animali per i quali è
-fissato un tenore massimo o che siano
-soggetti ad altre restrizioni, il fabbricante dell’additivo per alimenti per
-animali è tenuto a informarne i clienti.
-Supplementazione massima con selenio
-organico: 0,20 mg Se/kg di alimento
-completo per animali con un tasso di
-umidità del 12 %.
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-DL-seleniometionina
-
-Preparato solido di DLseleniometionina con un contenuto di selenio compreso tra
-1800 mg/kg e 2200 mg/kg
-Selenio organico in forma di
-DL-seleniometionina [acido
-(RS2)-2-ammino-4-metilselenilbutanoico] da sintesi chimica
-Formula chimica: C5H11NO2Se
-N. CAS: 2578-28-1
-Polvere con un tenore minimo
-del 97 % di
-DL-seleniometionina
-
-3b816
-
-100
-
-Altre disposizioni
-
-8
-
-L’additivo va incorporato negli alimenti per animali sotto forma di premiscela.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione dell’apparato
-respiratorio, occhiali e guanti di sicurezza durante la manipolazione.
-Gli additivi tecnologici o le materie
-prime per alimenti per animali incluse
-nella preparazione dell’additivo garantiscono un potenziale di polverizzazione < 0,2 mg di selenio/m3 di aria.
-Nelle istruzioni per l’uso dell’additivo
-e della premiscela indicare le condizioni di conservazione e di stabilità.
-Se il preparato contiene un additivo
-tecnologico o materie prime per alimenti per animali per i quali è fissato
-un tenore massimo o che sono soggetti
-ad altre restrizioni, il fabbricante
-dell’additivo per alimenti per animali è
-tenuto a informarne gli acquirenti.
-Supplementazione massima con selenio
-organico: 0,20 mg Se/kg di alimento
-completo per animali, con un tasso di
-umidità del 12 %.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-7
-
-5
-
-6
-
-3b817
-
-Seleniometionina prodotta
-da Saccharomyces cerevisiae NCYC R645
-(Lievito al selenio inattivato)
-
-Preparazione del selenio organico:
-Contenuto di selenio: da 2000 a
-2400 mg Se/kg
-Selenio organico > 98 % del
-totale di selenio
-Seleniometionina > 70 % del
-totale di selenio
-Seleniometionina prodotta da
-Saccharomyces cerevisiae
-NCYC R645
-Formula chimica: C5H11NO2Se
-
-3b818
-
-Zinco-L-selenometionina
-
-Preparato solido di zinco-Lselenometionina con un tenore
-di selenio di 1-2 g/kg
-Selenio organico sotto forma di
-zinco- L-selenometionina
-Formula chimica:
-C5H10ClNO2SeZn
-Polvere cristallina con:
-L-selenometionina > 62 %
-selenio > 24,5 %
-
-101
-
-Altre disposizioni
-
-8
-
-L’additivo è incorporato negli alimenti
-per animali sotto forma di premiscela.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione dell’apparato
-respiratorio, occhiali e guanti di sicurezza durante la manipolazione.
-Gli additivi tecnologici o le materie
-prime per alimenti per animali incluse
-nella preparazione dell’additivo garantiscono un potenziale di polverizzazione < 0,2 mg di selenio/m3 di aria.
-Nelle istruzioni per l’uso dell’additivo
-e delle premiscele indicare le condizioni di conservazione e di stabilità
-Supplementazione massima con selenio
-organico: 0,20 mg Se/kg di alimento
-completo per animali con un tasso di
-umidità del 12 %.
-L’additivo è incorporato negli alimenti
-per animali sotto forma di premiscela.
-Gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e misure
-organizzative al fine di evitare i rischi di
-inalazione e di contatto cutaneo od
-oculare cui possono essere esposti gli
-utilizzatori dell’additivo e delle premiscele. Laddove i rischi non possano
-essere eliminati o ridotti al minimo
-
-916.307.1
-
-Produzione agricola
-
-N. d’identificazione
-
-Categoria
-
-Gruppo
-funzionale
-
-Elemento
-
-Additivo
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3.3
-
-Denominazione chimica
-
-Tenore massimo per
-kg d’alimento
-completo con
-un’umidità del 12 %
-
-6
-
-7
-
-zinco > 19 % e
-cloruro > 20 %
-
-8
-
-mediante tali procedure e misure,
-l’additivo e le premiscele devono essere
-utilizzati con dispositivi di protezione
-individuale.
-Nelle istruzioni per l’uso dell’additivo e
-delle premiscele indicare le condizioni di
-conservazione e la stabilità al trattamento termico.
-Supplementazione massima con selenio
-organico: 0,20 mg Se/kg di alimento
-completo per animali con un tasso di
-umidità del 12 %.
-
-Gruppo funzionale: c) amminoacidi, loro sali e analoghi
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3c301
-
-3
-
-c
-
-DL-metionina Metionina: minimo 99 %
-Tutte
-tecnicamente Denominazione IUPAC: acido 2-amminopura
-4-(metiltio)butanoico
-Numero CAS: 59-51-8
-C5H11NO2S
-
-102
-
-Altre disposizioni
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-6
-
-7
-
-8
-
-9
-
-La DL-metionina tecnicamente pura
-può essere utilizzata anche con
-acqua potabile.
-Indicazioni che devono figurare
-sull’etichetta dell’additivo e delle
-premiscele: «Se l’additivo è somministrato con acqua potabile, occorre
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3c302
-(3.1.4)
-
-3
-
-c
-
-Sodio di DLmetionina,
-liquido
-
-Tenore di DL-metionina: minimo 40 %
-Tutte
-Sodio: minimo 6,2 %
-Acqua: massimo 53,8 %
-Denominazione IUPAC: sale sodico
-dell’acido 2- ammino-4-(metiltio)butanoico
-N. CAS.: 41863-30-3
-Formula chimica: (C5H11NO2S)Na
-
-3c303
-(3.1.5)
-
-3
-
-c
-
-DL-metionina
-protetta con il
-copolimero
-vinilpiridina/
-stirene
-
-Preparato con DL-metionina: minimo 74 % Ruminanti
-Acido stearico: massimo 19 %
-Copolimero poli(2-vinilpiridina)/stirene:
-massimo 3 %
-Etilcellulosa e stearato di sodio: massimo
-0,5 %
-Caratterizzazione della sostanza attiva
-Denominazione IUPAC: acido 2-ammino4-(metiltio)butanoico
-Numero CAS.: 59-51-8
-Formula chimica: C5H11NO2S
-
-103
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-6
-
-7
-
-8
-
-9
-
-evitare l’eccesso di proteine.»
-Il sodio di DL-metionina liquido
-può essere utilizzato anche con
-acqua potabile.
-Indicazioni che devono figurare
-sull’etichetta dell’additivo e delle
-premiscele:
-– tenore di DL-metionina,
-– «Se l’additivo è somministrato
-con acqua potabile, occorre
-evitare l’eccesso di proteine.»
-
-916.307.1
-
-Produzione agricola
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-5
-
-2
-
-3
-
-3c304
-
-3c305
-
-104
-
-3
-
-c
-
-4
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-6
-
-DL-metionina Preparato di DL-metionina: minimo 85 % Ruminanti
-protetta con
-etilcellulosa: massimo 4 %
-etilcellulosa
-Amido massimo 8 %
-Silicato di sodio e alluminio: massimo
-1,5 %
-Stearato di sodio: massimo 1 % Acqua:
-massimo 2 %
-Caratterizzazione della sostanza attiva
-Denominazione IUPAC: acido 2-ammino4- (metiltio)butanoico
-Numero CAS.: 59-51-8
-Formula chimica: C5H11NO2S
-L-Metionina L-metionina con una purezza di almeno il Tutte
-98,5 % [acido (2S)-2-ammino-4-(metiltio)
-butanoico] prodotta mediante fermentazione di Escherichia coli (KCCM 11252P e
-KCCM 11340P)
-Formula chimica: C5H11NO2S
-Numero CAS: 63-68-3
-
-7
-
-8
-
-9
-
-La L-metionina può essere utilizzata
-anche con acqua potabile.
-Indicazioni che devono figurare
-sull’etichetta dell’additivo e delle
-premiscele: «Se l’additivo è somministrato con acqua potabile, occorre
-evitare l’eccesso di proteine.»
-In caso di dichiarazione su base
-volontaria dell’additivo
-sull’etichetta delle materie prime
-per alimenti per animali e degli
-alimenti composti per animali, la
-caratterizzazione deve comprendere:
-– il nome e il numero
-d’identificazione dell’additivo e
-– la quantità di additivo aggiunta.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3c306
-
-3
-
-c
-
-3c307
-(3.1.6)
-
-3
-
-c
-
-Pesci e
-DL-metionile- Polvere cristallina derivata da sintesi
-DL-metionina chimica contenente almeno il 93 % di DL- crostacei
-metionile-DL-metionina, al massimo il 3 %
-di DL-metionina e al massimo il 3 % di
-solfato di sodio (calcolati sulla materia
-secca)
-Caratterizzazione della sostanza attiva: DLmetionile-DL-metionina (acido 2-[(2ammino-4-metilsulfanilbutanoil)ammino]4-metilsulfanilbutanoico)
-Formula chimica: C10H20N2O3S2
-Numero CAS: 52715-93-2
-Analogo
-Analogo idrossilato di metionina:
-Tutte
-idrossilato di minimo 88 % acqua:
-metionina
-massimo 12 %
-Caratterizzazione della sostanza attiva
-Denominazione IUPAC: acido 2-idrossi-4(metiltio)butanoico
-Numero CAS: 583-91-5
-Formula chimica: C5H10O3S
-
-105
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-6
-
-7
-
-8
-
-9
-
-–
-
-–
-
-Indicare sull’etichetta il tasso di
-umidità.
-
-–
-
-–
-
-Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio, guanti e
-occhiali di sicurezza durante la
-manipolazione.
-L’analogo idrossilato della DLmetionina liquido può essere utilizzato anche con acqua potabile.
-Indicazioni che devono figurare
-sull’etichetta dell’additivo e delle
-premiscele:
-– «Se l’additivo è somministrato
-con acqua potabile, occorre evitare l’eccesso di proteine.»
-Indicazioni che devono figurare
-
-916.307.1
-
-Produzione agricola
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3c308
-(3.1.7)
-
-3
-
-c
-
-Sale di calcio
-dell’analogo
-idrossilato
-della metionina
-
-Analogo idrossilato di metionina:
-Tutte
-minimo 84 %
-Calcio: minimo 11,7 %
-Acqua: massimo 1 %
-Caratterizzazione della sostanza attiva
-Denominazione IUPAC: acido 2-idrossi-4(metiltio)butanoico, sale di calcio
-Numero CAS: 4857-44-7
-Formula chimica: (C5H9O3S)2Ca
-Numero CAS: 4857-44-7
-
-106
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-6
-
-7
-
-8
-
-–
-
-–
-
-9
-
-sull’etichetta delle materie prime
-per alimenti per animali e degli
-alimenti composti per animali, se
-del caso nell’elenco degli additivi:
-– nome dell’additivo;
-– quantità aggiunta di analogo
-idrossilato della metionina.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio, guanti e
-occhiali di sicurezza durante la
-manipolazione.
-Indicazioni che devono figurare
-sull’etichetta dell’additivo e delle
-premiscele:
-– tenore di analogo idrossilato
-della metionina.
-Indicazioni che devono figurare
-sull’etichetta delle materie prime
-per alimenti per animali e degli
-alimenti composti per animali, se
-del caso nell’elenco degli additivi:
-– nome dell’additivo;
-– quantità aggiunta di analogo
-idrossilato della metionina.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3c309
-(3.1.8)
-
-3
-
-c
-
-Estere isopropilico
-dell’analogo
-idrossilato
-della metionina
-
-Preparato di estere isopropilico
-Tutte
-dell’analogo idrossilato della metionina
-minimo 95 % Acqua: massimo 0,5 %
-Denominazione IUPAC: estere isopropilico
-di acido 2-idrossi-4-(metiltio)butanoico
-Numero CAS 57296-04-5
-Formula chimica: C8H16O3S
-
-3c310
-
-107
-
-3
-
-c
-
-Analogo
-idrossilato di
-metionina e
-suo sale di
-calcio
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-6
-
-Preparato di analogo idrossilato di metio- Tutte
-nina e sale di calcio dell’analogo idrossilato di metionina con un tenore minimo di
-analogo idrossilato di metionina dell’88 %
-e un tenore minimo di calcio dell’8 %.
-Caratterizzazione delle sostanze attive:
-Analogo idrossilato di metionina
-Denominazione IUPAC: acido 2-idrossi-4(metiltio)butanoico
-N. CAS: 583-91-5
-Formula chimica: C5H10O3S
-Sale di calcio dell’analogo idrossilato di
-metionina
-
-7
-
-8
-
-9
-
-–
-
-–
-
-Indicazioni che devono figurare
-sull’etichetta dell’additivo e delle
-premiscele:
-– tenore di analogo idrossilato
-della metionina
-Indicazioni che devono figurare
-sull’etichetta delle materie prime
-per alimenti per animali e degli
-alimenti composti per animali, se
-del caso nell’elenco degli additivi:
-– nome dell’additivo;
-– quantità aggiunta di analogo
-idrossilato della metionina.
-Gli operatori del settore dell’alimentazione animale devono adottare
-procedure operative e misure
-organizzative al fine di evitare i
-rischi cui possono essere esposti gli
-utilizzatori dell’additivo e delle
-premiscele, in particolare a causa
-dell’effetto corrosivo per la pelle e
-gli occhi. Laddove i rischi non
-possano essere eliminati o ridotti al
-minimo mediante tali procedure e
-misure, l’additivo e le premiscele
-devono essere utilizzati con dispositivi di protezione individuale, tra cui
-guanti e occhiali di sicurezza.
-
-916.307.1
-
-Produzione agricola
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-5
-
-2
-
-3
-
-4
-
-Specie animali Tenore
-autorizzate
-minimo
-
-3
-
-c
-
-3.2.3
-
-3
-
-c
-
-108
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-6
-
-Denominazione IUPAC: acido 2-idrossi-4(metiltio)butanoico, sale di calcio
-N. CAS: 4857-44-7
-Formula chimica: (C5H9O3S)2Ca
-
-3.2.2
-
-Tenore
-massimo
-
-Concentrato di Concentrato basico di L-lisina, liquido,
-Tutte
-L-lisina,
-risultante dalla fermentazione del saccaroliquido
-sio, della melassa, di prodotti amidacei e
-dei loro idrolisati
-NH2-(CH2)4-CH(NH2)-COOH
-Tutte
-L-lisina monoidrocloride, tecnicamente
-L-lisina
-monoidroclo- pura
-ride
-NH2-(CH2)4-CH(NH2)-COOH · HCl
-(L-lisina HCl)
-
-7
-
-8
-
-9
-
-Nelle istruzioni per l’uso
-dell’additivo e delle premiscele
-indicare le condizioni di conservazione e la stabilità al trattamento
-termico.
-Indicazione che deve figurare
-sull’etichetta dell’additivo e delle
-premiscele: «Tenore di analogo
-idrossilato di metionina».
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3c323
-
-3
-
-c
-
-Solfato di Llisina
-
-Granulato con un tenore minimo di L-lisina Tutte
-del 55 % e un tenore massimo di
-– 4 % di umidità e
-– 22 % di solfato.
-Solfato di L-lisina ottenuto per fermentazione da Escherichia coli CGMCC 3705
-Formula chimica:
-C12H28N4O4 · H2SO4/[NH2-(CH2)4CH(NH2)- COOH]2SO4
-Numero CAS: 60343-69-3
-
-3.2.4
-
-3
-
-c
-
-Concentrato di Concentrato di L-lisina monoidrocloride,
-liquido, risultante dalla fermentazione del
-L-lisina
-monoidroclo- saccarosio, della melassa, di prodotti
-amidacei e dei loro idrolisati
-ride, liquido
-(L-lisina HCl, NH2-(CH2)4-CH(NH2)-COOH · HCl
-liquido)
-
-109
-
-Tenore
-massimo
-
-6
-
-Tutte
-
-7
-
-–
-
-8
-
-9
-
-10 000
-
-Il tenore di L-lisina è indicato
-sull’etichetta dell’additivo.
-Il solfato di L-lisina può essere
-immesso sul mercato e utilizzato
-come additivo costituito da un
-preparato.
-Al fine di evitare i potenziali rischi
-da inalazione cui sono esposti gli
-utilizzatori dell’additivo e delle
-premiscele, gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e
-misure organizzative. Laddove i
-rischi non possano essere eliminati o
-ridotti a un livello minimo mediante
-tali procedure e misure, l’additivo e
-le premiscele vanno utilizzati
-indossando dispositivi di protezione
-individuale, compresi quelli di
-protezione dell’apparato respiratorio.
-Dichiarazione obbligatoria:
-– acqua
-– L-lisina
-
-–
-
-916.307.1
-
-Produzione agricola
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3.2.5
-
-3
-
-c
-
-3c391
-
-3
-
-c
-
-Solfato di L- Solfato di L-lisina e relativi sottoprodotti Tutte
-lisina e relativi risultanti dalla fermentazione di sciroppo di
-sottoprodotti zucchero, melassa, cereali, prodotti amidarisultanti dalla cei e relativi idrolisati con Corynebactefermentazione rium glutamicum
-[NH2-(CH2)4-CH(NH2)-COOH]2 · H2SO4
-L-cistina
-Polvere cristallina proveniente dall’idrolisi Tutte
-di cheratina naturale derivante da piume di
-pollame con un tenore minimo di L-cistina
-pari al 98,5 %
-Denominazione IUPAC: (2R)-2- ammino3-[(2R)-2-ammino-3-idrossi- 3-ossopropil]
-disolfanil-acido propanoico
-Numero CAS: 56-89-3
-Formula chimica: C6H12N2O4S2
-
-3c401
-
-110
-
-3
-
-c
-
-L-tirosina
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-6
-
-Polvere cristallina proveniente dall’idrolisi Tutte
-di cheratina naturale derivante da piume di
-pollame con un tenore minimo di L-tirosina
-pari al 95 %
-
-7
-
-8
-
-9
-
-–
-
-–
-
-Dichiarazione obbligatoria:
-– acqua
-– L-lisina
-
-Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio, occhiali e
-guanti di sicurezza durante la
-manipolazione.
-Nelle istruzioni per l’uso
-dell’additivo e delle premiscele,
-indicare:
-– la stabilità nel trattamento e le
-condizioni di conservazione;
-
-–
-
-–
-
-– la supplementazione con la Lcistina dipende dall’esigenza di
-amminoacidi contenenti zolfo
-degli animali interessati e dal
-tenore di altri amminoacidi contenenti zolfo presenti nella razione.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio, occhiali e
-guanti di sicurezza durante la
-manipolazione.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-5
-
-2
-
-3
-
-4
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-
-Denominazione IUPAC: Acido (2S) 2ammino-3-(4-idrossifenil)-propanoico
-Numero CAS: 60-18-4
-Formula chimica: C9H11NO3
-
-111
-
-Specie animali Tenore
-autorizzate
-minimo
-
-6
-
-7
-
-8
-
-9
-
-Le istruzioni per l’uso devono
-contenere una raccomandazione
-circa il tenore massimo di L-tirosina
-per gli animali destinati alla produzione alimentare (5 g/kg di alimento
-completo per animali con un tasso
-di umidità del 12 %) e per gli
-animali non destinati alla produzione alimentare (15 g/kg di alimento
-completo per animali da compagnia
-con un tasso di umidità del 12 %).
-
-916.307.1
-
-Produzione agricola
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3c410
-(3.3.1)
-
-3
-
-c
-
-L-treonina
-
-Polvere con un tenore minimo del 98 % di Tutte
-L-treonina (sulla sostanza secca). Caratterizzazione della sostanza attiva: L-treonina
-prodotta mediante fermentazione di Escherichia coli DSM 25086 o FERM BP-11383
-o NRRL B-30843 o KCCM 11133P o
-DSM 25085 o CGMCC 3703 o CGMCC
-7.58.
-Formula chimica: C4H9NO3
-Numero CAS: 72-19-5
-
-112
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-6
-
-7
-
-8
-
-9
-
-La L- treonina può essere immessa
-sul mercato e utilizzata come
-additivo costituito da un preparato.
-Al fine di evitare i potenziali rischi
-da inalazione cui sono esposti gli
-utilizzatori dell’additivo e delle
-premiscele, gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e
-misure organizzative appropriate.
-Laddove i rischi non possono essere
-eliminati o ridotti al minimo mediante tali procedure e misure,
-l’additivo e le premiscele devono
-essere utilizzati indossando dispositivi di protezione individuale,
-compresi quelli di protezione
-dell’apparato respiratorio.
-La L-treonina può essere utilizzata
-anche nell’acqua da bere.
-Indicazioni che devono figurare
-sull’etichetta dell’additivo: tasso di
-umidità.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3c370
-
-3
-
-c
-
-L-valina
-
-3c440
-
-3
-
-c
-
-L-triptofano
-
-Tutte
-L-valina, minimo 98 % (sulla sostanza
-secca)
-Caratterizzazione della sostanza attiva:
-L-valina (acido (2S) 2-ammino- 3metilbutanoico) ottenuta tramite fermentazione con Escherichia coli NITE SD 00066
-o Escherichia coli NITE BP- 01755 o
-NITE BP-01755 o Escherichia coli (K-12
-AG314) FERM ABP-10640 o Corynebacterium glutamicum (KCCM 80058) o
-Corynebacterium glutamicum (DSM
-25202)
-Formula chimica: C5H11NO2
-Numero CAS: 72-18-4
-Polvere con un tenore minimo del 98 % di Tutte
-L-triptofano (sulla sostanza secca);
-Tenore massimo di 10 mg/kg di
-1,1′- ethylidene-bis-L-tryptophan
-(1,1′-etilidene-bis-L-triptofano) (EBT)
-L-triptofano prodotto mediante fermentazione con Escherichia coli KCCM 11132P
-o DSM 25084 o FERM BP-11200 o
-FERM BP-11354 o CGMCC 7.59 o
-CGMCC 3667.
-Formula chimica: C11H12N2O2
-Numero CAS: 73-22-3
-
-113
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-6
-
-7
-
-8
-
-9
-
-Il tasso di umidità è indicato
-sull’etichetta.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio, guanti e
-occhiali di sicurezza durante la
-manipolazione.
-
-–
-
-–
-
-L’L-triptofano può essere immesso
-sul mercato e impiegato come
-additivo costituito da un preparato.
-Gli operatori del settore
-dell’alimentazione animale stabiliscono procedure operative e misure
-organizzative al fine di evitare i
-rischi di inalazione e di contatto
-cutaneo od oculare cui possono
-essere esposti gli utilizzatori
-dell’additivo e delle premiscele. Se
-tali rischi non possono essere
-eliminati o ridotti al minimo mediante tali procedure e misure,
-
-916.307.1
-
-Produzione agricola
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-3c361
-
-3
-
-c
-
-L-arginina
-
-Polvere con un tenore minimo di Larginina del 98 % (sulla sostanza secca) e
-un tenore massimo di umidità del 10 %
-L-arginina (acido 2(S)-ammino-5guanidilpentanoico) ottenuta tramite
-fermentazione con Corynebacterium
-glutamicum KCTC 10423BP
-C6H14N4O2
-Numero CAS: 74-79-3
-
-Tutte
-
-114
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-7
-
-8
-
-9
-
-l’additivo e le premiscele devono
-essere utilizzati con dispositivi di
-protezione individuale, comprendenti mezzi di protezione
-dell’apparato respiratorio, guanti e
-occhiali di sicurezza.
-Il tenore di endotossina presente
-nell’additivo e il suo potenziale di
-polverizzazione devono garantire
-un’esposizione massima
-all’endotossina di 1600 UI endotossine/m3 di aria.
-Per i ruminanti, l’L-triptofano deve
-essere protetto dalla degradazione
-ruminale.
-Indicazioni che devono figurare
-sull’etichetta dell’additivo:
-– tasso di umidità.
-Il tasso di umidità indicato
-sull’etichetta dell’additivo.
-La L-arginina può essere immessa
-sul mercato e utilizza come additivo
-costituito da un preparato
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-3c362
-
-3
-
-c
-
-L-arginina
-
-Polvere con un tenore minimo di Larginina del 98 % (sulla sostanza secca) e
-un tenore massimo di acqua dell’0,5 %
-Caratterizzazione della sostanza attiva:
-L-arginina [acido (S)-2-ammino-5guanidinopentanoico] prodotta mediante
-fermentazione con Corynebacterium
-glutamicum KCCM 10741P.
-Formula chimica: C6H14N4O2
-N. CAS: 74-79-3
-
-Tutte
-
-115
-
-Tenore
-massimo
-
-7
-
-8
-
-9
-
-L’L-arginina può essere immessa
-sul mercato e usata come additivo
-sotto forma di preparato.
-L’additivo può essere usato anche
-nell’acqua di abbeveraggio.
-Nelle istruzioni per l’uso dell’additivo e della premiscela indicare le
-condizioni di conservazione, la
-stabilità al trattamento termico e la
-stabilità nell’acqua di abbeveraggio.
-Indicazioni che devono figurare
-sull’etichetta dell’additivo e delle
-premiscele: «In caso di supplementazione con L-arginina, in particolare nell’acqua di abbeveraggio, è
-opportuno tenere conto di tutti agli
-amminoacidi essenziali e di quelli
-condizionatamente essenziali al fine
-di evitare squilibri.»
-Gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e
-misure organizzative al fine di
-evitare i rischi di inalazione cui
-possono essere esposti gli utilizzatori dell’additivo e delle premiscele.
-
-916.307.1
-
-Produzione agricola
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-3c363
-
-3
-
-c
-
-L-arginina
-
-Polvere con un tenore minimo di Larginina del 98 % (sulla sostanza secca) e
-un tenore massimo di acqua dell’1,5 %
-Caratterizzazione della sostanza attiva:
-L-arginina [acido (S)-2-ammino-5guanidinopentanoico] prodotta mediante
-fermentazione con Escherichia coli NITE
-BP-02186.
-Formula chimica: C6H14N4O2
-N. CAS: 74-79-3
-
-Tutte
-
-3c372
-
-3
-
-c
-
-Acido guani- Polvere con un tenore minimo del 98 % di
-doacetico
-acido guanidinoacetico (sulla sostanza
-(rectius guani- secca). Caratterizzazione della sostanza
-dinoacetico)
-attiva: acido guanidinoacetico prodotto
-mediante sintesi chimica.
-
-116
-
-Tenore
-massimo
-
-Polli da
-ingrasso,
-suinetti
-svezzati e
-suini da
-
-7
-
-600
-
-8
-
-1200
-
-9
-
-L’L-arginina può essere immessa
-sul mercato e utilizzata come
-additivo sotto forma di preparato.
-L’additivo può essere usato anche
-nell’acqua di abbeveraggio.
-Nelle istruzioni per l’uso
-dell’additivo e delle premiscele
-indicare le condizioni di conservazione, la stabilità al trattamento
-termico e la stabilità nell’acqua di
-abbeveraggio.
-Il tasso di umidità è indicato
-sull’etichetta dell’additivo.
-Indicazioni che devono figurare
-sull’etichetta dell’additivo e della
-premiscela: «In caso di
-supplementazione con L-arginina, in
-particolare nell’acqua di
-abbeveraggio, occorre tenere conto
-di tutti gli amminoacidi essenziali e
-di quelli essenziali in presenza di
-determinate condizioni al fine di
-evitare squilibri.»
-Il tasso di umidità è indicato
-sull’etichetta dell’additivo.
-L’acido guanidinoacetico può essere
-immesso sul mercato e impiegato
-come additivo costituito da un
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-5
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-
-2
-
-3
-
-4
-
-3c3.5.1 3
-
-c
-
-3c3.6.1 3
-
-c
-
-L-istidina
-L-istidina monocloridrato monoidrato 98 % Salmonidi
-monocloridra- prodotta da Escherichia coli (ATCC-9637)
-to monoidrato Formula chimica:
-C3H3N2-CH2-CH(NH2)-COOH· HCl· H2O
-L-arginina
-L-arginina 98% prodotta da Corynebacte- Tutte
-rium glutamicum (ATCC13870)
-Formula chimica: C6H14N4O2
-
-117
-
-Tenore
-massimo
-
-6
-
-ingrasso
-Formula chimica: C3H7N3O2
-Numero CAS: 352-97-6
-Impurità:
-– tenore massimo di cianammide 0,03 %;
-– tenore massimo di diciandiammide
-0,5 %.
-
-7
-
-8
-
-–
-
-–
-
-–
-
-–
-
-9
-
-preparato.
-Nell’impiego dell’additivo occorre
-prestare attenzione all’integrazione
-di agenti metilanti diversi dalla
-metionina nell’alimentazione degli
-animali.
-Al fine di evitare i potenziali rischi
-da inalazione cui sono esposti gli
-utilizzatori dell’additivo e delle
-premiscele, gli operatori del settore
-dell’alimentazione animale devono
-adottare procedure operative e
-misure organizzative. Se tali rischi
-non possono essere eliminati o
-ridotti al minimo mediante tali
-procedure e misure, l’additivo e le
-premiscele sono impiegati con
-dispositivi di protezione individuale,
-tra cui mezzi di protezione
-dell’apparato respiratorio, guanti e
-occhiali di sicurezza.
-
-916.307.1
-
-Produzione agricola
-
-Numero Catego- Gruppo
-Additivo
-d’identi- ria
-funziona-le
-ficazio-ne
-
-Descrizione
-
-1
-
-5
-
-2
-
-3
-
-3c3.8.1 3
-
-3.4
-
-c
-
-Tenore
-massimo
-
-Altre disposizioni
-
-mg/kg di alimento completo
-con un’umidità del 12 %
-
-4
-
-6
-
-7
-
-8
-
-Numero CAS: 74-79-3
-L-isoleucina, di purezza minima del 93,4 % Tutte
-(sulla materia secca) prodotta da Escherichia coli (FERM ABP-10641)
-≤ 1 % impurità non identificate (come
-materia secca)
-Caratterizzazione della sostanza attiva:
-L-isoleucina (C6H13NO2)
-
-L-isoleucina
-
-9
-
-Va indicato il tasso di umidità.
-Per motivi di sicurezza utilizzare
-dispositivi di protezione
-dell’apparato respiratorio durante la
-manipolazione.
-
-Gruppo funzionale: d) urea e suoi derivati
-
-N. d’iden- Catetificazione goria
-
-Gruppo
-funzionale
-
-Additivo
-
-Descrizione
-
-1
-
-2
-
-3
-
-4
-
-5
-
-3d1
-
-3
-
-d
-
-Urea
-
-Tenore di urea: minimo
-97 %
-Tenore di azoto: 46 %
-Diaminometanone
-N. CAS: 58069-82-2,
-formula chimica:
-CO(NH2)2
-
-118
-
-Specie animali Tenore
-autorizzate
-minimo
-
-Specie o categoria
-di animali
-
-Tenore massimo in
-mg/kg di alimento
-completo per animali
-con un tasso di umidità
-del 12 %.
-
-Osservazioni
-
-6
-
-7
-
-8
-
-Ruminanti con
-un rumine
-funzionante
-
-8800
-
-Indicare nelle istruzioni per l’uso: «Somministrare urea
-solo ad animali con rumine funzionante. Somministrare
-la dose massima di urea in modo graduale. Il tenore
-massimo di urea deve essere somministrato solo come
-parte di una dieta ricca di carboidrati facilmente digeribili e con basso tenore di azoto solubile. Al massimo il
-30 % del totale di azoto nella razione giornaliera deve
-derivare da urea-N.»
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-
-Allegato 3.147
 (art. 4 cpv. 2, 5 cpv. 1, 6 cpv. 3 lett. b e 10 lett. b)
 
-Elenco degli scopi d’utilizzo autorizzati degli alimenti
-per animali destinati a particolari fini nutrizionali
-(elenco degli alimenti dietetici)
-L’elenco degli scopi d’utilizzo autorizzati degli alimenti dietetici per animali e le
-rispettive caratteristiche nutrizionali sono conformi alle prescrizioni dell’allegato 1
-della direttiva 2008/38/CE48.
+# Elenco degli scopi d’utilizzo autorizzati degli alimenti per animali destinati a particolari fini nutrizionali (elenco degli alimenti dietetici)
 
-47
-48
+L’elenco degli scopi d’utilizzo autorizzati degli alimenti dietetici per animali e le rispettive caratteristiche nutrizionali sono conformi alle prescrizioni dell’allegato 1 della direttiva 2008/38/CE[^44].
 
-Originario all. 3. Nuovo testo giusta il n. II cpv. 2 dell’O del DEFR del 16 set. 2016, in
-vigore dal 1° nov. 2016 (RU 2016 3351).
-Direttiva 2008/38/CE della Commissione, del 5 marzo 2008, che stabilisce un elenco
-degli usi previsti per gli alimenti per animali destinati a particolari fini nutrizionali, GU L
-62 del 6.3.2008, pag. 9; modificata da ultimo dal regolamento (UE) 1123/2014, GU L 304
-del 22.10.2014, pag. 81.
+Allegato 3.2
 
-119
-
-916.307.1
-
-Produzione agricola
-
-Allegato 3.249
 (art. 5 cpv. 2)
 
-49
+Allegato 4.1
 
-120
-
-Introdotto dal n. II cpv. 3 dell’O del DEFR del 21 mag. 2014 (RU 2014 1621).
-Abrogato dal n. II cpv. 3 dell’O del DEFR del 31 ott. 2018, con effetto dal 1° gen. 2019
-(RU 2018 4453).
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-Allegato 4.150
 (art. 2)
 
-Elenco delle sostanze la cui immissione sul mercato o il cui uso ai
-fini dell’alimentazione animale sono vietati o autorizzati con
-restrizioni
-Parte 1
-Le seguenti sostanze non possono essere somministrate ad animali né immesse sul
-mercato come alimenti per animali:
+# Elenco delle sostanze la cui immissione sul mercato o il cui uso ai fini dell’alimentazione animale sono vietati o autorizzati con restrizioni
 
-50
-51
+## Parte 1
 
-a.
+Le seguenti sostanze non possono essere somministrate ad animali né immesse sul mercato come alimenti per animali:
 
-sterco, urina, nonché il contenuto dell’apparato digerente separato tramite
-svuotamento o asportazione, indipendentemente dal tipo di lavorazione o di
-aggiunta;
+- a. sterco, urina, nonché il contenuto dell’apparato digerente separato tramite svuotamento o asportazione, indipendentemente dal tipo di lavorazione o di aggiunta;
+- b. pelli trattate, compreso il cuoio, e loro scarti;
+- c. sementi nonché materiale vegetale e di moltiplicazione, che dopo la raccolta sono stati sottoposti, in previsione della loro destinazione, a un trattamento particolare con prodotti fitosanitari, nonché qualsiasi sottoprodotto ricavato da essi;
+- d. legno e segatura trattati con prodotti protettivi nonché sottoprodotti ricavati da essi;
+- e. tutti i rifiuti ottenuti durante le diverse fasi di trattamento delle acque di scarico comunali, domestiche o industriali, indipendentemente dal fatto che tali rifiuti siano stati ulteriormente trattati e indipendentemente dall’origine delle acque di scarico[^45];
+- f. rifiuti comunali solidi, come rifiuti domestici;
+- g. ...
+- h. imballaggi e parti di essi risultanti dall’uso di prodotti dell’industria agroalimentare;
+- i. lieviti del genere «Candida» coltivati su n-alcani.
 
-b.
+## Parte 2
 
-pelli trattate, compreso il cuoio, e loro scarti;
+Per quanto riguarda gli animali da reddito, i prodotti seguenti non possono essere utilizzati per la produzione di alimenti per animali o essere immessi sul mercato sotto forma di foraggio né essere somministrati agli animali
 
-c.
+- a.–k. ...
+- l. canapa o suoi sottoprodotti, qualunque sia la forma o il tipo per animali in lattazione il cui latte è destinato al consumo umano. I semi di canapa e i suoi sottoprodotti possono essere usati come alimento per altri animali da reddito.
 
-sementi nonché materiale vegetale e di moltiplicazione, che dopo la raccolta
-sono stati sottoposti, in previsione della loro destinazione, a un trattamento
-particolare con prodotti fitosanitari, nonché qualsiasi sottoprodotto ricavato
-da essi;
+## Parte 3
 
-d.
+I sottoprodotti di origine animale possono essere utilizzati o immessi sul mercato per l’alimentazione animale solo se sono conformi agli articoli 27–34 dell’ordinanza del 25 maggio 2011[^46] concernente l’eliminazione dei sottoprodotti di origine animale (OESA).
 
-legno e segatura trattati con prodotti protettivi nonché sottoprodotti ricavati
-da essi;
-
-e.
-
-tutti i rifiuti ottenuti durante le diverse fasi di trattamento delle acque di scarico comunali, domestiche o industriali, indipendentemente dal fatto che tali
-rifiuti siano stati ulteriormente trattati e indipendentemente dall’origine delle
-acque di scarico51;
-
-f.
-
-rifiuti comunali solidi, come rifiuti domestici;
-
-g.
-
-...
-
-h.
-
-imballaggi e parti di essi risultanti dall’uso di prodotti dell’industria agroalimentare;
-
-i.
-
-lieviti del genere «Candida» coltivati su n-alcani.
-
-Aggiornato dal n. II dell’O del DEFR del 31 ott. 2012 (RU 2012 6401) e dal n. II cpv. 2
-dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6421).
-Il termine «acque di scarico» non si riferisce alle «acque di lavorazione», ossia alle acque
-provenienti da condutture indipendenti nell’industria di produzione di derrate alimentari e
-alimenti per animali; se queste condutture sono alimentate con acqua, essa non può essere
-utilizzata negli alimenti per animali, a meno che si tratti di acque salubri e pulite.
-
-121
-
-916.307.1
-
-Produzione agricola
-
-Parte 2
-Per quanto riguarda gli animali da reddito, i prodotti seguenti non possono essere
-utilizzati per la produzione di alimenti per animali o essere immessi sul mercato
-sotto forma di foraggio né essere somministrati agli animali
-a.–k. ...
-l.
-
-canapa o suoi sottoprodotti, qualunque sia la forma o il tipo per animali in
-lattazione il cui latte è destinato al consumo umano. I semi di canapa e i suoi
-sottoprodotti possono essere usati come alimento per altri animali da reddito
-se sono adempiuti i requisiti di cui all’articolo 20 lettera a dell’ordinanza del
-DEFR del 7 dicembre 199852 sulle sementi e i tuberi-seme.
-
-Parte 3
-I sottoprodotti di origine animale possono essere utilizzati o immessi sul mercato per
-l’alimentazione animale solo se sono conformi agli articoli 27–34 dell’ordinanza del
-25 maggio 201153 concernente l’eliminazione dei sottoprodotti di origine animale
-(OESA).
-
-52
-53
-
-122
-
-RS 916.151.1
-RS 916.441.22
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
 Allegato 4.2
+
 (art. 3)
 
-Parte 1
-Alimenti per animali di origine non animale che sottostanno a maggiori
-controlli ufficiali
-Scopo d’utilizzo previsto: Codice NC54
-alimento per animali
+# Parte 1 Alimenti per animali di origine non animale che sottostanno a maggiori controlli ufficiali
 
-Paese d’origine
+| Scopo d’utilizzo previsto: alimento per animali | Codice NC[^47] | Paese d’origine | Pericolo | Frequenza degli esami della merce e dei controlli d’identità (%) |
+|---|---|---|---|---|
+| … |  |  |  |  |
 
-Pericolo
+# Parte 2 Documento di accompagnamento per la liberazione di maggiori controlli
 
-Frequenza degli esami
-della merce e dei controlli
-d’identità (%)
+<sup>1</sup> Il documento di accompagnamento per la liberazione di maggiori controlli deve essere redatto secondo le indicazioni dell’allegato II parte 2 sezione D del regolamento di esecuzione (UE) 2019/1715[^48].
 
-…
+<sup>2</sup> In tale regolamento i termini secondo il paragrafo 1 devono essere intesi come segue:
 
-Parte 2
-Documento di accompagnamento per la liberazione di maggiori
-controlli
-1 Il documento di accompagnamento per la liberazione di maggiori controlli deve
-
-essere redatto secondo le indicazioni dell’allegato II del Regolamento (CE) n.
-669/200955.
-2 In tale regolamento i termini secondo il paragrafo 1 devono essere intesi come
-
-segue:
-
-54
-
-55
-
-a.
-
-«Comunità europea» come «Svizzera»;
-
-b.
-
-DCE come «documento svizzero di entrata».
-
-Se devono essere sottoposti a controlli solo determinati prodotti con lo stesso codice NC e
-quest’ultimo non è ulteriormente suddiviso nella nomenclatura delle merci, allo stesso si
-aggiunge la dicitura «ex» (per esempio «ex10 06 30»: dovrebbe essere valido solo per il
-riso basmati destinato esclusivamente al consumo umano).
-Regolamento (CE) n. 669/2009 della Commissione del 24 lug. 2009 recante modalità di
-applicazione del regolamento (CE) n. 882/2004 del Parlamento europeo e del Consiglio
-relativo al livello accresciuto di controlli ufficiali sulle importazioni di alcuni mangimi e
-alimenti di origine non animale e che modifica la decisione 2006/504/CE della Commissione, GU L 194 del 25.7.2009, pag. 11; modificato da ultimo dal regolamento di esecuzione (UE) n.799/2011 del 9.8.2011, GU L 205 del 10.8.2011, pagg. 15–21.
-
-123
-
-916.307.1
-
-Produzione agricola
+- a. «Unione europea» come «Svizzera»;
+- b. DSCE come «documento svizzero di entrata».
 
 Allegato 5
+
 (art. 16)
 
-Disposizioni d’esecuzione concernenti l’allestimento e la
-presentazione di proposte nonché la valutazione e l’omologazione
-di additivi per alimenti per animali
-1 Una domanda di omologazione di un additivo per alimenti per animali deve conte-
+# Disposizioni d’esecuzione concernenti l’allestimento e la presentazione di proposte nonché la valutazione e l’omologazione di additivi per alimenti per animali
 
-nere le indicazioni e gli allegati seguenti:
-a.
+<sup>1</sup> Una domanda di omologazione di un additivo per alimenti per animali deve contenere le indicazioni e gli allegati seguenti:
 
-data;
+- a. data;
+- b. oggetto: domanda di omologazione di un additivo per alimenti per animali;
+- c. tipo di omologazione (nuova, nuovo utilizzo, rinnovo, modifica, proroga, caso urgente);
+- d. indirizzo completo del richiedente o di un suo rappresentante;
+- e.
+  identificazione e caratteristiche dell’additivo:
+  - 1. descrizione (caratteristiche del principio/organismo attivo o dei principi/organismi attivi),
+  - 2. denominazione commerciale (se del caso),
+  - 3. categoria e gruppo funzionale,
+  - 4. specie bersaglio,
+  - 5. se del caso: nome del titolare dell’omologazione esistente, numero già attribuito, categoria,
+  - 6. indicazioni relative all’omologazione della derrata alimentare (se del caso),
+  - 7. se il prodotto contiene, è costituito o è stato ottenuto da organismi geneticamente modificati (OGM): codice di identificazione specifico, particolari,
+  - 8. condizioni di utilizzo negli alimenti completi per animali o nell’acqua: specie o categorie di animali, età massima o peso massimo, se del caso le dosi minima e massima,
+  - 9. particolari condizioni di utilizzo (se del caso),
+  - 10. particolari condizioni o restrizioni per la manipolazione (se del caso),
+  - 11. limite massimo di residui (se del caso); residuo marcatore, specie o categorie di animali, tessuti o prodotti campione, limite massimo di residui nei tessuti o nei prodotti (in μg/kg), tempi di attesa;
+- f.
+  un campione dell’additivo per alimenti per animali con indicazione di:
+  - 1. numero di lotto o della partita,
+  - 2. data di fabbricazione,
+  - 3. durata di conservazione,
+  - 4. tenore di principio attivo,
+  - 5. peso,
+  - 6. descrizione delle proprietà,
+  - 7. descrizione dell’imballaggio,
+  - 8. condizioni di stoccaggio;
+- g. modifica richiesta (se del caso);
+- h. fascicolo completo secondo il capoverso 2.
 
-b.
+<sup>2</sup> Il fascicolo per una domanda di omologazione di un additivo per alimenti per animali deve adempiere i requisiti degli allegati II, III e IV del regolamento (CE) n. 429/2008[^49].
 
-oggetto: domanda di omologazione di un additivo per alimenti per animali;
+Allegato 6.1
 
-c.
-
-tipo di omologazione (nuova, nuovo utilizzo, rinnovo, modifica, proroga,
-caso urgente);
-
-d.
-
-indirizzo completo del richiedente o di un suo rappresentante;
-
-e.
-
-identificazione e caratteristiche dell’additivo:
-1. descrizione (caratteristiche del principio/organismo attivo o dei principi/organismi attivi),
-2. denominazione commerciale (se del caso),
-3. categoria e gruppo funzionale,
-4. specie bersaglio,
-5. se del caso: nome del titolare dell’omologazione esistente, numero già
-attribuito, categoria,
-6. indicazioni relative all’omologazione della derrata alimentare (se del
-caso),
-7. se il prodotto contiene, è costituito o è stato ottenuto da organismi geneticamente modificati (OGM): codice di identificazione specifico, particolari,
-8. condizioni di utilizzo negli alimenti completi per animali o nell’acqua:
-specie o categorie di animali, età massima o peso massimo, se del caso
-le dosi minima e massima,
-9. particolari condizioni di utilizzo (se del caso),
-10. particolari condizioni o restrizioni per la manipolazione (se del caso),
-11. limite massimo di residui (se del caso); residuo marcatore, specie o categorie di animali, tessuti o prodotti campione, limite massimo di residui nei tessuti o nei prodotti (in μg/kg), tempi di attesa;
-
-f.
-
-un campione dell’additivo per alimenti per animali con indicazione di:
-1. numero di lotto o della partita,
-2. data di fabbricazione,
-3. durata di conservazione,
-4. tenore di principio attivo,
-5. peso,
-
-124
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-6.
-7.
-8.
-
-916.307.1
-
-descrizione delle proprietà,
-descrizione dell’imballaggio,
-condizioni di stoccaggio;
-
-g.
-
-modifica richiesta (se del caso);
-
-h.
-
-fascicolo completo secondo il capoverso 2.
-
-2 Il fascicolo per una domanda di omologazione di un additivo per alimenti per
-
-animali deve adempiere i requisiti degli allegati II, III e IV del regolamento (CE)
-n. 429/200856.
-
-56
-
-Regolamento (CE) n. 429/2008 della Commissione del 25 apr. 2008 sulle modalità di
-applicazione del regolamento (CE) n. 1831/2003 del Parlamento europeo e del Consiglio
-per quanto riguarda la preparazione e la presentazione delle domande e la valutazione e
-l’autorizzazione di additivi per mangimi, GU. L 133 del 22.5.2008, pag. 1.
-
-125
-
-916.307.1
-
-Produzione agricola
-
-Allegato 6.157
 (art. 17)
 
-Nomenclatura dei gruppi funzionali di additivi per alimenti
-per animali
-1 Della categoria «1. Additivi tecnologici» fanno parte i seguenti gruppi funzionali:
+# Nomenclatura dei gruppi funzionali di additivi per alimenti per animali
 
-a.
+<sup>1</sup> Della categoria «1. Additivi tecnologici» fanno parte i seguenti gruppi funzionali:
 
-conservanti: sostanze o, se del caso, microrganismi che proteggono gli alimenti per animali dal deterioramento provocato da microrganismi o loro metaboliti;
+- a. conservanti: sostanze o, se del caso, microrganismi che proteggono gli alimenti per animali dal deterioramento provocato da microrganismi o loro metaboliti;
+- b. antiossidanti: sostanze che prolungano la durata di conservazione degli alimenti per animali e delle loro materie prime proteggendoli dal deterioramento provocato dall’ossidazione;
+- c. emulsionanti: sostanze che rendono possibile la formazione o il mantenimento della dispersione omogenea di due o più fasi immiscibili negli alimenti per animali;
+- d. stabilizzanti: sostanze che rendono possibile il mantenimento dello stato fisico-chimico degli alimenti per animali;
+- e. addensanti: sostanze che aumentano la viscosità degli alimenti per animali;
+- f. gelificanti: sostanze che danno consistenza a un alimento per animali tramite la formazione di un gel;
+- g. leganti: sostanze che aumentano la tendenza alla fissazione delle particelle degli alimenti per animali;
+- h. sostanze per il controllo della contaminazione dei radionuclidi: sostanze che inibiscono l’assorbimento di radionuclidi o ne favoriscono l’escrezione;
+- i. antiagglomeranti: sostanze che riducono la tendenza alla fissazione delle singole particelle degli alimenti per animali;
+- j. regolatori dell’acidità: sostanze che regolano il pH degli alimenti per animali;
+- k. additivi per l’insilamento: sostanze, compresi enzimi o microrganismi, da incorporare negli alimenti per animali per migliorare la produzione di insilati;
+- l. denaturanti: sostanze che, se utilizzate per la fabbricazione di alimenti per animali trasformati, consentono di individuare l’origine degli alimenti o delle materie prime;
+- m. sostanze per la riduzione della contaminazione degli alimenti per animali dalle micotossine: sostanze che inibiscono o riducono l’assorbimento delle micotossine, ne facilitano l’escrezione o ne modificano il modo di agire;
+- n. potenziatori delle condizioni d’igiene: sostanze o, se del caso, microrganismi che influenzano favorevolmente le caratteristiche igieniche di un alimento per animali riducendo una determinata contaminazione microbiologica;
+- o. altri additivi tecnologici: sostanze o, se del caso, microrganismi aggiunti agli alimenti per animali per scopi tecnologici, che influenzano favorevolmente le caratteristiche degli alimenti per animali.
 
-b.
+<sup>2</sup> Della categoria «2. Additivi organolettici» fanno parte i seguenti gruppi funzionali:
 
-antiossidanti: sostanze che prolungano la durata di conservazione degli alimenti per animali e delle loro materie prime proteggendoli dal deterioramento provocato dall’ossidazione;
+- a.
+  coloranti:
+  - i. sostanze che conferiscono o restituiscono colore agli alimenti per animali,
+  - ii. sostanze che, se somministrate agli animali, conferiscono colore alle derrate alimentari da essi ricavate,
+  - iii. sostanze che influiscono favorevolmente sul colore di pesci o uccelli ornamentali;
+- b. aromatizzanti: sostanze la cui aggiunta agli alimenti per animali ne aumenta l’aroma o l’appetibilità.
 
-c.
+<sup>3</sup> Della categoria «3. Additivi nutrizionali» fanno parte i seguenti gruppi funzionali:
 
-emulsionanti: sostanze che rendono possibile la formazione o il mantenimento della dispersione omogenea di due o più fasi immiscibili negli alimenti per animali;
+- a. vitamine, pro-vitamine e sostanze chimicamente definite a effetto analogo;
+- b. composti di oligoelementi;
+- c. aminoacidi, loro sali e analoghi;
+- d. urea e suoi derivati.
 
-d.
+<sup>4</sup> Della categoria «4. Additivi zootecnici» fanno parte i seguenti gruppi funzionali:
 
-stabilizzanti: sostanze che rendono possibile il mantenimento dello stato fisico-chimico degli alimenti per animali;
+- a. promotori della digestione: sostanze che, se somministrate agli animali, aumentano la digeribilità della loro dieta agendo su determinate materie prime;
+- b. stabilizzatori della flora intestinale: microrganismi o altre sostanze chimicamente definite che, se somministrati agli animali, esercitano un effetto positivo sulla flora intestinale;
+- c. sostanze che influiscono favorevolmente sull’ambiente;
+- d. altri additivi zootecnici;
+- e. stabilizzatori della condizione fisiologica: sostanze o, se del caso, microrganismi che, se somministrati ad animali in buona salute, influenzano favorevolmente la loro condizione fisiologica, compresa la loro resistenza a fattori di stress.
 
-e.
+<sup>5</sup> Della categoria «5. Coccidiostatici e istomonostatici» fanno parte i seguenti gruppi funzionali:
 
-addensanti: sostanze che aumentano la viscosità degli alimenti per animali;
+- a. determinate sostanze a effetto coccidiostatico e istomonostatico.
 
-f.
+Allegato 6.2
 
-gelificanti: sostanze che danno consistenza a un alimento per animali tramite
-la formazione di un gel;
-
-g.
-
-leganti: sostanze che aumentano la tendenza alla fissazione delle particelle
-degli alimenti per animali;
-
-h.
-
-sostanze per il controllo della contaminazione dei radionuclidi: sostanze che
-inibiscono l’assorbimento di radionuclidi o ne favoriscono l’escrezione;
-
-i.
-
-antiagglomeranti: sostanze che riducono la tendenza alla fissazione delle
-singole particelle degli alimenti per animali;
-
-j.
-
-regolatori dell’acidità: sostanze che regolano il pH degli alimenti per animali;
-
-k.
-
-additivi per l’insilamento: sostanze, compresi enzimi o microrganismi, da
-incorporare negli alimenti per animali per migliorare la produzione di insilati;
-
-l.
-
-denaturanti: sostanze che, se utilizzate per la fabbricazione di alimenti per
-animali trasformati, consentono di individuare l’origine degli alimenti o delle materie prime;
-
-m. sostanze per la riduzione della contaminazione degli alimenti per animali
-dalle micotossine: sostanze che inibiscono o riducono l’assorbimento delle
-micotossine, ne facilitano l’escrezione o ne modificano il modo di agire;
-
-57
-
-126
-
-Aggiornato dal n. II cpv. 1 dell’O del DEFR del 16 set. 2016, in vigore dal 1° nov. 2016
-(RU 2016 3351).
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-n.
-
-916.307.1
-
-potenziatori delle condizioni d’igiene: sostanze o, se del caso, microrganismi
-che influenzano favorevolmente le caratteristiche igieniche di un alimento
-per animali riducendo una determinata contaminazione microbiologica.
-
-2 Della categoria «2. Additivi organolettici» fanno parte i seguenti gruppi funzionali:
-
-a.
-
-coloranti:
-i. sostanze che conferiscono o restituiscono colore agli alimenti per animali,
-ii. sostanze che, se somministrate agli animali, conferiscono colore alle
-derrate alimentari da essi ricavate,
-iii. sostanze che influiscono favorevolmente sul colore di pesci o uccelli
-ornamentali;
-
-b.
-
-aromatizzanti: sostanze la cui aggiunta agli alimenti per animali ne aumenta
-l’aroma o l’appetibilità.
-
-3 Della categoria «3. Additivi nutrizionali» fanno parte i seguenti gruppi funzionali:
-
-a.
-
-vitamine, pro-vitamine e sostanze chimicamente definite a effetto analogo;
-
-b.
-
-composti di oligoelementi;
-
-c.
-
-aminoacidi, loro sali e analoghi;
-
-d.
-
-urea e suoi derivati.
-
-4 Della categoria «4. Additivi zootecnici» fanno parte i seguenti gruppi funzionali:
-
-a.
-
-promotori della digestione: sostanze che, se somministrate agli animali, aumentano la digeribilità della loro dieta agendo su determinate materie prime;
-
-b.
-
-stabilizzatori della flora intestinale: microrganismi o altre sostanze chimicamente definite che, se somministrati agli animali, esercitano un effetto positivo sulla flora intestinale;
-
-c.
-
-sostanze che influiscono favorevolmente sull’ambiente;
-
-d.
-
-altri additivi zootecnici.
-
-5 Della categoria «5. Coccidiostatici e istomonostatici» fanno parte i seguenti gruppi
-
-funzionali:
-a.
-
-determinate sostanze a effetto coccidiostatico e istomonostatico.
-
-127
-
-916.307.1
-
-Produzione agricola
-
-Allegato 6.258
 (art. 15)
 
-Condizioni generali per l’uso di additivi per alimenti per animali
-1.
+# Condizioni generali per l’uso di additivi per alimenti per animali
 
-Il quantitativo di additivi che esiste in taluni alimenti per animali allo stato
-naturale è calcolato in modo che la somma degli elementi aggiunti a quelli
-presenti naturalmente non superi il tenore massimo previsto nel relativo atto
-di autorizzazione.
+- 1. Il quantitativo di additivi che esiste in taluni alimenti per animali allo stato naturale è calcolato in modo che la somma degli elementi aggiunti a quelli presenti naturalmente non superi il tenore massimo previsto nel relativo atto di autorizzazione.
+- 2. La miscelatura di additivi nelle premiscele e negli alimenti per animali è consentita solo nella misura in cui vi sia compatibilità fisico-chimica e biologica tra i componenti della miscela, in funzione degli effetti desiderati.
+- 3. Gli alimenti complementari per animali, diluiti come indicato, non possono contenere additivi in percentuali superiori a quanto stabilito per gli alimenti completi per animali.
+- 4. Nel caso di premiscele contenenti additivi per l’insilamento, sull’etichetta devono essere aggiunte chiaramente dopo «PREMISCELA» le parole «con additivi per l’insilamento».
+- 5. Gli additivi tecnologici o altre sostanze o prodotti contenuti negli additivi, costituiti da preparati, possono modificare esclusivamente le caratteristiche fisico-chimiche del principio attivo contenuto nel preparato e sono utilizzati in conformità delle rispettive condizioni di autorizzazione, qualora siano previste disposizioni in tal senso.
+- È assicurata la compatibilità fisico-chimica e biologica tra i componenti del preparato, in funzione degli effetti desiderati.
 
-2.
+Allegato 7
 
-La miscelatura di additivi nelle premiscele e negli alimenti per animali è
-consentita solo nella misura in cui vi sia compatibilità fisico-chimica e biologica tra i componenti della miscela, in funzione degli effetti desiderati.
-
-3.
-
-Gli alimenti complementari per animali, diluiti come indicato, non possono
-contenere additivi in percentuali superiori a quanto stabilito per gli alimenti
-completi per animali.
-
-4.
-
-Nel caso di premiscele contenenti additivi per l’insilamento, sull’etichetta
-devono essere aggiunte chiaramente dopo «PREMISCELA» le parole «con
-additivi per l’insilamento».
-
-5.
-
-Gli additivi tecnologici o altre sostanze o prodotti contenuti negli additivi,
-costituiti da preparati, possono modificare esclusivamente le caratteristiche
-fisico-chimiche del principio attivo contenuto nel preparato e sono utilizzati
-in conformità delle rispettive condizioni di autorizzazione, qualora siano
-previste disposizioni in tal senso.
-È assicurata la compatibilità fisico-chimica e biologica tra i componenti del
-preparato, in funzione degli effetti desiderati.
-
-58
-
-128
-
-Aggiornato dal n. II cpv. 1 dell’O del DEFR del 16 set. 2016, in vigore dal 1° nov. 2016
-(RU 2016 3351).
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Allegato 759
 (art. 21)
 
-Tolleranze consentite per l’indicazione della composizione di
-materie prime o alimenti composti per animali
-Parte A:
-Tolleranze per i valori analitici di materie prime e alimenti composti
-per animali
-1 Le tolleranze stabilite nella presente parte contemplano scarti tecnici e analitici.
-Una volta fissate tolleranze analitiche riguardanti il margine di errore di misurazione
-e le variazioni procedurali, i valori riportati al capoverso 2 devono essere adattati di
-conseguenza, in modo da interessare unicamente i margini di tolleranza tecnica.
-2 Ove si riscontri che la composizione di una materia prima o di un alimento composto per animali deroghi al valore di etichettatura dei componenti analitici stabilito
-negli allegati 1.1, 1.2, 8.2 e 8.3, si applicano le tolleranze seguenti:
-Componente
+# Tolleranze consentite per l’indicazione della composizione di materie prime o alimenti composti per animali
+
+## Parte A: Tolleranze per i valori analitici di materie prime e alimenti composti per animali
+
+<sup>1</sup> Le tolleranze stabilite nella presente parte contemplano scarti tecnici e analitici. Una volta fissate tolleranze analitiche riguardanti il margine di errore di misurazione e le variazioni procedurali, i valori riportati al capoverso 2 devono essere adattati di conseguenza, in modo da interessare unicamente i margini di tolleranza tecnica.
+
+<sup>2</sup> Ove si riscontri che la composizione di una materia prima o di un alimento composto per animali deroghi al valore di etichettatura dei componenti analitici stabilito negli allegati 1.1, 1.2, 8.2 e 8.3, si applicano le tolleranze seguenti:
+
+| Componente | Tenore dichiarato | Tolleranza<sup>[^50]</sup> |  |
+|---|---|---|---|
+|  | [%] | al di sotto del valore dichiarato sull’etichetta | al di sopra del valore dichiarato sull’etichetta |
+| Grassi grezzi | <8 | 1 | 2 |
+|  | 8–24 | 12,5 % | 25 % |
+|  | >24 | 3 | 6 |
+| Grassi grezzi, alimenti per animali non destinati alla produzione alimentare | <16 | 2 | 4 |
+|  | 16–24 | 12,5 % | 25 % |
+|  | >24 | 3 | 6 |
+| Proteina grezza | <8 | 1 | 1 |
+|  | 8–24 | 12,5 % | 12,5 % |
+|  | >24 | 3 | 3 |
+| Proteina grezza, alimenti per animali non destinati alla produzione alimentare | <16 | 2 | 2 |
+|  | 16–24 | 12,5 % | 12,5 % |
+|  | >24 | 3 | 3 |
+| Ceneri grezze | <8 | 2 | 1 |
+|  | 8–32 | 25 % | 12,5 % |
+|  | >32 | 8 | 4 |
+
+| Componente | Tenore dichiarato | Tolleranza |  |
+|---|---|---|---|
+|  | [%] | al di sotto del valore dichiarato sull’etichetta | al di sopra del valore dichiarato sull’etichetta |
+| Fibra grezza | <10 | 1,75 | 1,75 |
+|  | 10–20 | 17,5 % | 17,5 % |
+|  | >20 | 3,5 | 3,5 |
+| Zucchero | <10 | 1,75 | 3,5 |
+|  | 10–20 | 17,5 % | 35 % |
+|  | >20 | 3,5 | 7 |
+| Amido | <10 | 3,5 | 3,5 |
+|  | 10–20 | 35 % | 35 % |
+|  | >20 | 7 | 7 |
+| Calcio | <1 | 0,3 | 0,6 |
+|  | 1–5 | 30 % | 60 % |
+|  | >5 | 1,5 | 3 |
+| Magnesio | <1 | 0,3 | 0,6 |
+|  | 1–5 | 30 % | 60 % |
+|  | >5 | 1,5 | 3 |
+| Sodio | <1 | 0,3 | 0,6 |
+|  | 1–5 | 30 % | 60 % |
+|  | >5 | 1,5 | 3 |
+| Fosforo totale | <1 | 0,3 | 0,3 |
+|  | 1–5 | 30 % | 30 % |
+|  | >5 | 1,5 | 1,5 |
+| Ceneri insolubili in acido cloridrico | <1 | non sono fissati limiti ... | 0,3 |
+|  | 1–5 |  | 30 % |
+|  | ... |  | ... |
+| Potassio | <1 | 0,2 | 0,4 |
+|  | 1–5 | 20 % | 40 % |
+|  | >5 | 1 | 2 |
+| Umidità | <2 | non sono fissati limiti | 0,4 |
+|  | 2–<5 |  | 20 % |
+|  | 5–12,5 |  | 1 |
+|  | >12,5 |  | 8 % |
+| Tenore energetico[^51] |  | 5 % | 10 % |
+| Tenore proteico[^52] |  | 10 % | 20 % |
+
+## Parte B: Tolleranze per additivi per alimenti per animali indicati secondo gli allegati 1.1, 1.2, 8.2 e 8.3
+
+<sup>1</sup> Le tolleranze stabilite in questa parte contemplano soltanto scarti tecnici. Esse si applicano agli additivi per alimenti per animali nell’elenco degli additivi per alimenti per animali e nell’elenco dei componenti analitici.
+
+<sup>1b</sup> Quanto agli additivi per alimenti per animali elencati come componenti analitici, le tolleranze si applicano alla quantità totale indicata come quantità garantita alla fine della durata minima di conservazione dell’alimento per animali.
+
+<sup>1c</sup> Ove si rilevi che il tenore di un additivo per alimenti per animali in una materia prima o in un alimento composto per animali sia inferiore al tenore dichiarato, si applicano le tolleranze seguenti[^53]:
+
+- a. 10 % del tenore dichiarato se lo stesso è pari o superiore a 1000 unità;
+- b. 100 unità se il tenore dichiarato è inferiore a 1000 unità, ma pari o superiore a 500 unità;
+- c. 20 % del tenore dichiarato se lo stesso è inferiore a 500 unità, ma pari o superiore ad 1 unità;
+- d. 0,2 unità se il tenore dichiarato è inferiore a 1 unità, ma pari o superiore a 0,5 unità;
+- e. 40 % del tenore dichiarato se lo stesso è inferiore a 0,5 unità.
+
+<sup>2</sup> Ove un tenore minimo e/o massimo di un additivo in un alimento per animali sia fissato nel relativo atto di autorizzazione per tale additivo per alimenti per animali, le tolleranze tecniche secondo il capoverso 1 si applicano soltanto al di sopra di un tenore minimo o al di sotto di un tenore massimo, a seconda dei casi.
+
+<sup>3</sup> Fintantoché il tenore massimo di un additivo secondo il capoverso 2 non è superato, lo scarto dal tenore dichiarato può essere fino al triplo della tolleranza fissata al capoverso 1. Tuttavia, se per additivi per alimenti per animali rientranti nel gruppo dei microrganismi è fissato un tenore massimo nel rispettivo atto di autorizzazione per tale additivo per alimenti per animali, questo costituisce il valore massimo ammesso.
+
+Allegato 8.1
 
-Tenore dichiarato
-
-Tolleranza60
-
-[%]
-
-al di sotto del valore
-dichiarato sull’etichetta
-
-al di sopra del valore
-dichiarato sull’etichetta
-
-Grassi grezzi
-
-<8
-8–24
->24
-
-1
-12,5 %
-3
-
-2
-25 %
-6
-
-Grassi grezzi, alimenti per animali
-non destinati alla produzione alimentare
-
-<16
-16–24
->24
-
-2
-12,5 %
-3
-
-4
-25 %
-6
-
-Proteina grezza
-
-<8
-8–24
->24
-
-1
-12,5 %
-3
-
-1
-12,5 %
-3
-
-Proteina grezza, alimenti
-per animali non destinati alla produzione alimentare
-
-<16
-16–24
->24
-
-2
-12,5 %
-3
-
-2
-12,5 %
-3
-
-Ceneri grezze
-
-<8
-8–32
->32
-
-2
-25 %
-8
-
-1
-12,5 %
-4
-
-59
-60
-
-Aggiornato dal n. II cpv. 2 dell’O del DEFR del 31 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4453).
-Le tolleranze sono espresse in valore assoluto (valore che deve essere sottratto
-dal/aggiunto al tenore dichiarato) o relativo, seguito dal simbolo «%» (percentuale che
-deve essere applicata al tenore dichiarato per calcolare la deviazione accettabile).
-
-129
-
-916.307.1
-
-Componente
-
-Produzione agricola
-
-Tenore dichiarato
-
-Tolleranza
-
-[%]
-
-al di sotto del valore al di sopra del valore
-dichiarato sull’etichetta dichiarato sull’etichetta
-
-Fibra grezza
-
-<10
-10–20
->20
-
-1,75
-17,5 %
-3,5
-
-1,75
-17,5 %
-3,5
-
-Zucchero
-
-<10
-10–20
->20
-
-1,75
-17,5 %
-3,5
-
-3,5
-35 %
-7
-
-Amido
-
-<10
-10–20
->20
-
-3,5
-35 %
-7
-
-3,5
-35 %
-7
-
-Calcio
-
-<1
-1–5
->5
-
-0,3
-30 %
-1,5
-
-0,6
-60 %
-3
-
-Magnesio
-
-<1
-1–5
->5
-
-0,3
-30 %
-1,5
-
-0,6
-60 %
-3
-
-Sodio
-
-<1
-1–5
->5
-
-0,3
-30 %
-1,5
-
-0,6
-60 %
-3
-
-Fosforo totale
-
-<1
-1–5
->5
-
-0,3
-30 %
-1,5
-
-0,3
-30 %
-1,5
-
-Ceneri insolubili in acido cloridrico <1
-1–<5
->5
-
-non sono fissati
-limiti
-
-0,3
-30 %
-1,5
-
-Potassio
-
-<1
-1–5
->5
-
-0,2
-20 %
-1
-
-0,4
-40 %
-2
-
-Umidità
-
-<2
-2–<5
-5–12,5
->12,5
-
-non sono fissati
-limiti
-
-0,4
-20 %
-1
-8%
-
-Tenore energetico61
-
-5%
-
-10 %
-
-Tenore proteico62
-
-10 %
-
-20 %
-
-61
-62
-
-130
-
-Questi valori si applicano se non diversamente prescritto da un metodo ufficiale.
-Questi valori si applicano se non diversamente prescritto da un metodo ufficiale.
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-
-Parte B: Tolleranze per additivi per alimenti per animali indicati
-secondo gli allegati 1.1, 1.2, 8.2 e 8.3
-1 Le tolleranze stabilite in questa parte contemplano soltanto scarti tecnici. Esse si
-
-applicano agli additivi per alimenti per animali nell’elenco degli additivi per alimenti per animali e nell’elenco dei componenti analitici.
-1b Quanto agli additivi per alimenti per animali elencati come componenti analitici,
-le tolleranze si applicano alla quantità totale indicata come quantità garantita alla
-fine della durata minima di conservazione dell’alimento per animali.
-1c Ove si rilevi che il tenore di un additivo per alimenti per animali in una materia
-
-prima o in un alimento composto per animali sia inferiore al tenore dichiarato, si
-applicano le tolleranze seguenti63:
-a.
-
-10 % del tenore dichiarato se lo stesso è pari o superiore a 1000 unità;
-
-b.
-
-100 unità se il tenore dichiarato è inferiore a 1000 unità, ma pari o superiore
-a 500 unità;
-
-c.
-
-20 % del tenore dichiarato se lo stesso è inferiore a 500 unità, ma pari o superiore ad 1 unità;
-
-d.
-
-0,2 unità se il tenore dichiarato è inferiore a 1 unità, ma pari o superiore a
-0,5 unità;
-
-e.
-
-40 % del tenore dichiarato se lo stesso è inferiore a 0,5 unità.
-
-2 Ove un tenore minimo e/o massimo di un additivo in un alimento per animali sia
-
-fissato nel relativo atto di autorizzazione per tale additivo per alimenti per animali,
-le tolleranze tecniche secondo il capoverso 1 si applicano soltanto al di sopra di un
-tenore minimo o al di sotto di un tenore massimo, a seconda dei casi.
-3 Fintantoché il tenore massimo di un additivo secondo il capoverso 2 non è supera-
-
-to, lo scarto dal tenore dichiarato può essere fino al triplo della tolleranza fissata al
-capoverso 1. Tuttavia, se per additivi per alimenti per animali rientranti nel gruppo
-dei microrganismi è fissato un tenore massimo nel rispettivo atto di autorizzazione
-per tale additivo per alimenti per animali, questo costituisce il valore massimo
-ammesso.
-
-63
-
-Nel presente punto, 1 unità corrisponde a 1 mg, 1000 UI (unità internazionali), 1 × 109
-UFC (unità formanti colonie) o 100 unità di attività dell’enzima dell’additivo per alimento per animale corrispondente per kg di alimento per animale, a seconda dei casi.
-
-131
-
-916.307.1
-
-Produzione agricola
-
-Allegato 8.164
 (art. 7, 8 e 9)
 
-Disposizioni generali in materia di etichettatura delle materie
-prime e degli alimenti composti per animali
-1.
+# Disposizioni generali in materia di etichettatura delle materie prime e degli alimenti composti per animali
 
-I tenori o i livelli indicati o da dichiarare si riferiscono al peso degli alimenti
-per animali, salvo diversamente specificato.
+- 1. I tenori o i livelli indicati o da dichiarare si riferiscono al peso degli alimenti per animali, salvo diversamente specificato.
+- 2. Le date indicano, nell’ordine, il giorno, il mese e l’anno e la struttura sull’etichetta deve essere la seguente: «GG/MM/AA».
+- 3.
+  Espressioni sinonimiche in certe lingue:
+  - a. in tedesco la denominazione «Einzelfuttermittel» può essere sostituita da «Futtermittel-Ausgangserzeugnis» e in italiano «materia prima per alimenti per animali» può essere sostituita da «alimento semplice per animali»;
+  - b. per designare gli alimenti per animali da compagnia in italiano è consentito l’uso dell’espressione «alimento».
+- 4.
+  Le istruzioni per un uso corretto degli alimenti complementari per animali e delle materie prime contenenti additivi in quantità superiore ai tenori massimi fissati per gli alimenti completi per animali indicano la quantità massima:
+  - – giornaliera in grammi o chilogrammi o unità di volume di alimento complementare per animali e materie prime, o
+  - – in percentuale della razione giornaliera, o
+  - – per chilogrammo o in percentuale di alimento per animali completo per animali,
+- in modo da garantire l’osservanza dei rispettivi tenori massimi di additivi per alimenti per animali nella razione giornaliera.
+- 5. Fermi restando i metodi analitici, nel caso di alimenti per animali da compagnia è possibile sostituire l’espressione «proteina grezza» con «proteina», l’espressione «grassi grezzi» con «tenore in materia grassa» e l’espressione «ceneri grezze» con «residuo incenerito» o «materia inorganica».
 
-2.
+Allegato 8.2
 
-Le date indicano, nell’ordine, il giorno, il mese e l’anno e la struttura
-sull’etichetta deve essere la seguente: «GG/MM/AA».
-
-3.
-
-Espressioni sinonimiche in certe lingue:
-a. in tedesco la denominazione «Einzelfuttermittel» può essere sostituita
-da «Futtermittel-Ausgangserzeugnis» e in italiano «materia prima per
-alimenti per animali» può essere sostituita da «alimento semplice per
-animali»;
-b. per designare gli alimenti per animali da compagnia in italiano è consentito l’uso dell’espressione «alimento».
-
-4.
-
-Le istruzioni per un uso corretto degli alimenti complementari per animali e
-delle materie prime contenenti additivi in quantità superiore ai tenori massimi fissati per gli alimenti completi per animali indicano la quantità massima:
-– giornaliera in grammi o chilogrammi o unità di volume di alimento
-complementare per animali e materie prime, o
-– in percentuale della razione giornaliera, o
-– per chilogrammo o in percentuale di alimento per animali completo per
-animali,
-in modo da garantire l’osservanza dei rispettivi tenori massimi di additivi per
-alimenti per animali nella razione giornaliera.
-
-5.
-
-64
-
-132
-
-Fermi restando i metodi analitici, nel caso di alimenti per animali da compagnia è possibile sostituire l’espressione «proteina grezza» con «proteina»,
-«oli e grassi grezzi» con «tenore in materia grassa» e «ceneri grezze» con
-«residuo incenerito» o «materia inorganica».
-
-Aggiornato dal n. II cpv. 2 dell’O del DEFR del 31 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4453).
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-Allegato 8.265
 (art. 7 e 9)
 
-Indicazioni di etichettatura per materie prime e alimenti
-composti per animali da reddito
-Capitolo I: Etichettatura di additivi per alimenti per animali
-1.
+# Indicazioni di etichettatura per materie prime e alimenti composti per animali da reddito
 
-Il nome specifico dell’additivo, il numero di identificazione, la quantità
-aggiunta e il nome del gruppo funzionale al quale esso appartiene secondo l’allegato 6.1 o della categoria secondo l’articolo 25 OsAlA, devono essere indicati per i seguenti additivi:
-a. additivi per i quali è fissato un tenore massimo per almeno un animale
-destinato alla produzione alimentare;
-b. additivi appartenenti alle categorie «additivi zootecnici» e «coccidiostatici e istomonostatici»;
-c. additivi per i quali sono superati i tenori massimi raccomandati
-nell’omologazione.
-Le indicazioni di etichettatura sono presentate
-dell’omologazione dell’additivo in questione.
+## Capitolo I: Etichettatura di additivi per alimenti per animali
 
-in
+- 1.
+  Il nome specifico dell’additivo, il numero di identificazione, la quantità aggiunta e il nome del gruppo funzionale al quale esso appartiene secondo l’allegato 6.1 o della categoria secondo l’articolo 25 OsAlA, devono essere indicati per i seguenti additivi:
+  - a. additivi per i quali è fissato un tenore massimo per almeno un animale destinato alla produzione alimentare;
+  - b. additivi appartenenti alle categorie «additivi zootecnici» e «coccidiostatici e istomonostatici»;
+  - c. additivi per i quali sono superati i tenori massimi raccomandati nell’omologazione.
+- Le indicazioni di etichettatura sono presentate in conformità dell’omologazione dell’additivo in questione.
+- La quantità aggiunta di cui al numero 1 è espressa in quantità dell’additivo in questione, eccetto nei casi in cui l’omologazione di quest’ultimo indichi una sostanza nella colonna «Tenore minimo/massimo». In quest’ultimo caso, la quantità aggiunta corrisponde alla quantità di tale sostanza.
+- 2. Per quanto riguarda gli additivi del gruppo funzionale «vitamine, provitamine e sostanze chimicamente definite ad effetto analogo» che devono essere elencati conformemente al numero 1, l’etichetta può indicare la quantità totale garantita per tutta la durata di conservazione alla dicitura «Componenti analitici» invece della quantità aggiunta alla dicitura «Additivi».
+- 3. Il nome del gruppo funzionale di cui ai numeri 1, 4 e 6 può essere sostituito dalla seguente abbreviazione, qualora detta abbreviazione non sia stabilita all’allegato I del regolamento (CE) n. 1831/2003[^54]:
 
-conformità
+| Gruppo funzionale | Nome e descrizione | Nome abbreviato |
+|---|---|---|
+| 1h | Sostanze per il controllo della contaminazione da radionuclidi: sostanze che inibiscono l’assorbimento di radionuclidi o ne favoriscono l’escrezione | Controllori di radionuclidi |
+| 1m | Sostanze per la riduzione della contaminazione dell’alimento per animali da micotossine: sostanze che possono inibire o ridurre l’assorbimento di micotossine, promuoverne l’escrezione o modificarne la modalità di azione | Riduttori di micotossine |
+| 1n | Potenziatori delle condizioni d’igiene: sostanze o, se del caso, microrganismi che hanno un effetto positivo sulle caratteristiche igieniche dell’alimento per animali, riducendo una specifica contaminazione microbiologica | Miglioratori dell’igiene |
+| 2b | Sostanze aromatizzanti: sostanze la cui aggiunta agli alimenti per animali ne aumenta l’aroma o l’appetibilità | Aromi |
+| 3a | Vitamine, provitamine e sostanze chimicamente definite ad effetto analogo | Vitamine |
+| 3b | Composti di oligoelementi | Oligoelementi |
+| 3c | Amminoacidi, loro sali e analoghi | Amminoacidi |
+| 3d | Urea e suoi derivati | Urea |
+| 4c | Sostanze con effetto positivo sull’ambiente | Miglioratori dell’ambiente |
 
-La quantità aggiunta di cui al numero 1 è espressa in quantità dell’additivo
-in questione, eccetto nei casi in cui l’omologazione di quest’ultimo indichi
-una sostanza nella colonna «Tenore minimo/massimo». In quest’ultimo caso, la quantità aggiunta corrisponde alla quantità di tale sostanza.
-2.
+- 4. Gli additivi per alimenti per animali messi in rilievo sull’etichettatura con parole, immagini o grafici sono indicati conformemente al numero 1 o 2, a seconda dei casi.
+- 5. La persona responsabile dell’etichettatura comunica all’acquirente, su richiesta di quest’ultimo, i nomi, il numero di identificazione e il gruppo funzionale degli additivi per alimenti per animali non menzionati ai numeri 1, 2 e 4. La presente disposizione non si applica ai composti aromatizzanti.
+- 6. Gli additivi per alimenti per animali non menzionati ai numeri 1, 2 e 4 possono essere indicati su base volontaria almeno con il loro nome oppure, in caso di sostanze aromatizzanti, almeno con il loro gruppo funzionale.
+- 7. Ferme restando le disposizioni di cui al punto 6, se un additivo per alimenti per animali organolettico o nutrizionale è etichettato su base volontaria, la quantità aggiunta è indicata conformemente al punto 1 o, nel caso degli additivi per alimenti per animali del gruppo funzionale vitamine, pro-vitamine e sostanze chimicamente ben definite con effetto simile, la quantità totale garantita per tutta la durata di conservazione è indicata conformemente al punto 2.
+- 8. Se un additivo fa parte di più gruppi funzionali, l’etichetta indica il gruppo funzionale o la categoria corrispondente alla sua funzione principale nel caso dell’alimento per animali in questione.
+- 9. Le indicazioni concernenti l’impiego corretto delle materie prime e degli alimenti composti per animali stabilite nell’omologazione dell’additivo per alimenti per animali in questione vanno riportate sull’etichetta.
 
-65
+## Capitolo II: Etichettatura di componenti analitici
 
-Per quanto riguarda gli additivi del gruppo funzionale «vitamine, provitamine e sostanze chimicamente definite ad effetto analogo» che devono essere
-elencati conformemente al numero 1, l’etichetta può indicare la quantità totale garantita per tutta la durata di conservazione alla dicitura «Componenti
-analitici» invece della quantità aggiunta alla dicitura «Additivi».
+- 1. I componenti analitici di alimenti composti per animali destinati alla produzione alimentare sono indicati sull’etichetta, preceduti dalla dicitura «Componenti analitici»[^55], come segue:
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DEFR del 31 ott. 2018, in vigore dal 1° gen.
-2019 (RU 2018 4453).
+| Alimenti composti | Specie animali destinatarie | Componenti analitici e relativi tenori |
+|---|---|---|
+| Alimenti completi | Tutte Tutte Tutte Tutte Tutte Tutte Tutte Suini e pollame Suini e pollame | – Proteina grezza– Fibra grezza– Grassi grezzi– Ceneri grezze– Calcio– Sodio– Fosforo– Lisina– Metionina |
+| Alimenti complementari <br>– Minerali | Tutte Tutte Tutte Suini e pollame Suini e pollame Ruminanti | – Calcio– Sodio– Fosforo– Lisina– Metionina– Magnesio |
+| Alimenti complementari <br>– diversi dai minerali | Tutte Tutte Tutte Tutte Tutte Tutte Tutte Suini e pollame Suini e pollame Ruminanti | – Proteina grezza– Fibra grezza– Grassi grezzi– Ceneri grezze– Calcio ≥ 5 %– Sodio – Fosforo ≥ 2 %– Lisina– Metionina– Magnesio ≥ 0,5 % |
 
-133
+- 2. Le sostanze indicate sotto questa dicitura che sono anche additivi organolettici o nutrizionali sono dichiarate unitamente alla loro quantità totale.
+- 3. Se è indicato il valore energetico o proteico, tale indicazione è presentata conformemente all’allegato 8.6.
 
-916.307.1
-3.
+Allegato 8.3
 
-Produzione agricola
-
-Il nome del gruppo funzionale di cui ai numeri 1, 4 e 6 può essere sostituito
-dalla seguente abbreviazione, qualora detta abbreviazione non sia stabilita
-all’allegato I del regolamento (CE) n. 1831/200366:
-Gruppo funziona- Nome e descrizione
-le
-
-1h
-1m
-
-1n
-
-2b
-3a
-3b
-3c
-3d
-4c
-
-Nome abbreviato
-
-Sostanze per il controllo della contaminazione da
-Controllori di
-radionuclidi: sostanze che inibiscono l’assorbimento radionuclidi
-di radionuclidi o ne favoriscono l’escrezione
-Sostanze per la riduzione della contaminazione
-Riduttori di
-dell’alimento per animali da micotossine: sostanze micotossine
-che possono inibire o ridurre l’assorbimento di
-micotossine, promuoverne l’escrezione o modificarne la modalità di azione
-Potenziatori delle condizioni d’igiene: sostanze o, se Miglioratori
-del caso, microrganismi che hanno un effetto positi- dell’igiene
-vo sulle caratteristiche igieniche dell’alimento per
-animali, riducendo una specifica contaminazione
-microbiologica
-Aromi
-Sostanze aromatizzanti: sostanze la cui aggiunta
-agli alimenti per animali ne aumenta l’aroma o
-l’appetibilità
-Vitamine, provitamine e sostanze chimicamente
-Vitamine
-definite ad effetto analogo
-Oligoelementi
-Composti di oligoelementi
-Amminoacidi, loro sali e analoghi
-Amminoacidi
-Urea e suoi derivati
-Urea
-Sostanze con effetto positivo sull’ambiente
-Miglioratori
-dell’ambiente
-
-4.
-
-Gli additivi per alimenti per animali messi in rilievo sull’etichettatura con
-parole, immagini o grafici sono indicati conformemente al numero 1 o 2, a
-seconda dei casi.
-
-5.
-
-La persona responsabile dell’etichettatura comunica all’acquirente, su richiesta di quest’ultimo, i nomi, il numero di identificazione e il gruppo funzionale degli additivi per alimenti per animali non menzionati ai numeri 1, 2
-e 4. La presente disposizione non si applica ai composti aromatizzanti.
-
-6.
-
-Gli additivi per alimenti per animali non menzionati ai numeri 1, 2 e 4 possono essere indicati su base volontaria almeno con il loro nome oppure, in
-caso di sostanze aromatizzanti, almeno con il loro gruppo funzionale.
-
-7.
-
-Se un additivo per alimenti per animali organolettico o nutrizionale è etichettato su base volontaria, la sua quantità aggiunta è indicata conformemente al
-numero 1 o 2, a seconda dei casi.
-
-66
-
-134
-
-Regolamento (CE) n. 1831/2003 del Parlamento europeo e del Consiglio, del 22 settembre 2003, sugli additivi destinati all’alimentazione animale, GU L 268 del 18.10.2003,
-pag. 29; modificato da ultimo dal regolamento (UE) 2015/2294 della Commissione del
-9 dicembre 2015, GU L 324 del 10.12.2015, pag. 3.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-8.
-
-Se un additivo fa parte di più gruppi funzionali, l’etichetta indica il gruppo
-funzionale o la categoria corrispondente alla sua funzione principale nel caso
-dell’alimento per animali in questione.
-
-9.
-
-Le indicazioni concernenti l’impiego corretto delle materie prime e degli
-alimenti composti per animali stabilite nell’omologazione dell’additivo per
-alimenti per animali in questione vanno riportate sull’etichetta.
-
-Capitolo II: Etichettatura di componenti analitici
-1.
-
-67
-
-I componenti analitici di alimenti composti per animali destinati alla produzione alimentare sono indicati sull’etichetta, preceduti dalla dicitura «Componenti analitici»67, come segue:
-Alimenti composti
-
-Specie animali destinatarie
-
-Componenti analitici e relativi
-tenori
-
-Alimenti completi
-
-Tutte
-Tutte
-Tutte
-Tutte
-Tutte
-Tutte
-Tutte
-Suini e pollame
-Suini e pollame
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-Proteina grezza
-Fibra grezza
-Grassi grezzi
-Ceneri grezze
-Calcio
-Sodio
-Fosforo
-Lisina
-Metionina
-
-Alimenti complementari Tutte
-– Minerali
-Tutte
-Tutte
-Suini e pollame
-Suini e pollame
-Ruminanti
-
-–
-–
-–
-–
-–
-–
-
-Calcio
-Sodio
-Fosforo
-Lisina
-Metionina
-Magnesio
-
-Alimenti complementari Tutte
-– diversi dai minerali
-Tutte
-Tutte
-Tutte
-Tutte
-Tutte
-Tutte
-Suini e pollame
-Suini e pollame
-Ruminanti
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-Proteina grezza
-Fibra grezza
-Grassi grezzi
-Ceneri grezze
-Calcio ≥ 5 %
-Sodio
-Fosforo ≥ 2 %
-Lisina
-Metionina
-Magnesio ≥ 0,5 %
-
-2.
-
-Le sostanze indicate sotto questa dicitura che sono anche additivi organolettici o nutrizionali sono dichiarate unitamente alla loro quantità totale.
-
-3.
-
-Se è indicato il valore energetico o proteico, tale indicazione è presentata
-conformemente all’allegato 8.6.
-
-In tedesco «analytische Bestandteile» può essere sostituito da «Inhaltsstoffe».
-
-135
-
-916.307.1
-
-Produzione agricola
-
-Allegato 8.368
 (art. 7 cpv. 1 e 9 cpv. 1 lett. f
 
-Indicazioni di etichettatura per materie prime e alimenti
-composti per animali non destinati alla produzione alimentare
-Capitolo I: Etichettatura di additivi per alimenti per animali
-1.
+# Indicazioni di etichettatura per materie prime e alimenti composti per animali non destinati alla produzione alimentare
 
-Il nome specifico dell’additivo e/o il numero di identificazione, la quantità
-aggiunta e il nome del gruppo funzionale al quale esso appartiene secondo
-l’allegato 6.1 devono essere indicati per i seguenti additivi:
-a. additivi per i quali è fissato un tenore massimo per almeno un animale
-non destinato alla produzione alimentare;
-b. additivi appartenenti alle categorie «additivi zootecnici» e «coccidiostatici e istomonostatici»;
-c. additivi per i quali sono superati i tenori massimi raccomandati
-nell’omologazione.
-Le indicazioni di etichettatura sono presentate in conformità dell’omologazione in questione.
-La quantità aggiunta di cui al numero 1 è espressa in quantità dell’additivo
-in questione, eccetto nei casi in cui l’omologazione di quest’ultimo indichi
-una sostanza nella colonna «Tenore minimo/massimo». In quest’ultimo caso, la quantità aggiunta corrisponde alla quantità di detta sostanza.
+## Capitolo I: Etichettatura di additivi per alimenti per animali
 
-2.
+- 1.
+  Il nome specifico dell’additivo e/o il numero di identificazione, la quantità aggiunta e il nome del gruppo funzionale al quale esso appartiene secondo l’allegato 6.1 devono essere indicati per i seguenti additivi:
+  - a. additivi per i quali è fissato un tenore massimo per almeno un animale non destinato alla produzione alimentare;
+  - b. additivi appartenenti alle categorie «additivi zootecnici» e «coccidiostatici e istomonostatici»;
+  - c. additivi per i quali sono superati i tenori massimi raccomandati nell’omologazione.
+- Le indicazioni di etichettatura sono presentate in conformità dell’omologazione in questione.
+- La quantità aggiunta di cui al numero 1 è espressa in quantità dell’additivo in questione, eccetto nei casi in cui l’omologazione di quest’ultimo indichi una sostanza nella colonna «Tenore minimo/massimo». In quest’ultimo caso, la quantità aggiunta corrisponde alla quantità di detta sostanza.
+- 2. Per quanto riguarda gli additivi del gruppo funzionale «vitamine, provitamine e sostanze chimicamente definite ad effetto analogo» che devono essere elencati conformemente al numero 1, l’etichettatura può indicare la quantità totale garantita per tutta la durata di conservazione alla dicitura «Componenti analitici» invece della quantità aggiunta alla dicitura «Additivi».
+- 3. Il nome del gruppo funzionale di cui ai numeri 1, 5 e 7 può essere sostituito dall’abbreviazione indicata nella tabella dell’allegato 8.2 capitolo 3, qualora detta abbreviazione non sia stabilita all’allegato 6.1.
+- 4. Gli additivi per alimenti per animali messi in rilievo sull’etichettatura con parole, immagini o grafici sono indicati conformemente al numero 1 o 2, a seconda dei casi.
+- 5. In deroga al numero 1, per gli additivi dei gruppi funzionali «conservanti», «antiossidanti», «coloranti» e «sostanze aromatizzanti» definiti all’allegato 6.1 è necessario indicare solo il gruppo funzionale in questione. In tal caso le informazioni di cui ai punti 1 e 2 sono comunicate dalla persona responsabile dell’etichettatura all’acquirente, su richiesta di quest’ultimo.
+- 6. La persona responsabile dell’etichettatura comunica all’acquirente, su richiesta di quest’ultimo, i nomi, il numero di identificazione e il gruppo funzionale degli additivi per alimenti per animali non menzionati ai numeri 1, 2 e 4. La presente disposizione non si applica ai composti aromatizzanti.
+- 7. Gli additivi per alimenti per animali non menzionati ai numeri 1, 2 e 4 possono essere indicati su base volontaria almeno con il loro nome o, in caso di sostanze aromatizzanti, almeno con il loro gruppo funzionale.
+- 8. Ferme restando le disposizioni di cui al punto 7, se un additivo per alimenti per animali organolettico o nutrizionale è etichettato su base volontaria, la quantità aggiunta è indicata conformemente al punto 1 o, nel caso degli additivi per alimenti per animali del gruppo funzionale vitamine, pro-vitamine e sostanze chimicamente ben definite con effetto simile, la quantità totale garantita per tutta la durata di conservazione è indicata conformemente al punto 2.
+- 9. Se un additivo fa parte di più gruppi funzionali, si indica il gruppo funzionale o la categoria corrispondente alla sua funzione principale nel caso dell’alimento per animali in questione.
+- 10. Le indicazioni concernenti l’impiego corretto delle materie prime per alimenti per animali e degli alimenti composti per animali stabilite nell’omologazione dell’additivo per alimenti per animali in questione vanno riportate sull’etichetta.
 
-Per quanto riguarda gli additivi del gruppo funzionale «vitamine, provitamine e sostanze chimicamente definite ad effetto analogo» che devono essere
-elencati conformemente al numero 1, l’etichettatura può indicare la quantità
-totale garantita per tutta la durata di conservazione alla dicitura «Componenti analitici» invece della quantità aggiunta alla dicitura «Additivi».
+## Capitolo II: Etichettatura di componenti analitici
 
-3.
+- 1. I componenti analitici di alimenti composti per animali non destinati alla produzione alimentare sono indicati sull’etichetta, preceduti dalla dicitura «Componenti analitici», come segue:
 
-Il nome del gruppo funzionale di cui ai numeri 1, 5 e 7 può essere sostituito
-dall’abbreviazione indicata nella tabella dell’allegato 8.2 capitolo 3, qualora
-detta abbreviazione non sia stabilita all’allegato 6.1.
+| Alimenti composti | Specie animali destinatarie | Componenti analitici |
+|---|---|---|
+| Alimenti completi | Gatti, cani e animali da pelliccia Gatti, cani e animali da pelliccia Gatti, cani e animali da pelliccia Gatti, cani e animali da pelliccia | – Proteina grezza– Fibre grezze– Grassi grezzi– Ceneri grezze |
+| Alimenti complementari – Minerali | Tutte Tutte Tutte | – Calcio– Sodio– Fosforo |
+| Alimenti complementari – Altri | Gatti, cani e animali da pelliccia Gatti, cani e animali da pelliccia Gatti, cani e animali da pelliccia Gatti, cani e animali da pelliccia | – Proteina grezza– Fibre grezze– Grassi grezzi– Ceneri grezze |
 
-4.
+- 2. Le sostanze indicate sotto questa dicitura che sono anche additivi organolettici o nutrizionali sono dichiarate unitamente alla loro quantità totale.
+- 3. Se è indicato il valore energetico e/o proteico, tale indicazione è conforme allegato 8.6.
 
-Gli additivi per alimenti per animali messi in rilievo sull’etichettatura con
-parole, immagini o grafici sono indicati conformemente al numero 1 o 2, a
-seconda dei casi.
+Allegato 8.4
 
-5.
-
-In deroga al numero 1, per gli additivi dei gruppi funzionali «conservanti»,
-«antiossidanti», «coloranti» e «sostanze aromatizzanti» definiti all’allegato
-6.1 è necessario indicare solo il gruppo funzionale in questione. In tal caso le
-informazioni di cui ai punti 1 e 2 sono comunicate dalla persona responsabile dell’etichettatura all’acquirente, su richiesta di quest’ultimo.
-
-6.
-
-La persona responsabile dell’etichettatura comunica all’acquirente, su richiesta di quest’ultimo, i nomi, il numero di identificazione e il gruppo fun-
-
-68
-
-136
-
-Nuovo testo giusta il n. II cpv. 1 dell’O del DEFR del 31 ott. 2018, in vigore dal 1° gen.
-2019 (RU 2018 4453).
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-zionale degli additivi per alimenti per animali non menzionati ai numeri 1, 2
-e 4. La presente disposizione non si applica ai composti aromatizzanti.
-7.
-
-Gli additivi per alimenti per animali non menzionati ai numeri 1, 2 e 4 possono essere indicati su base volontaria almeno con il loro nome o, in caso di
-sostanze aromatizzanti, almeno con il loro gruppo funzionale.
-
-8.
-
-La quantità aggiunta di un additivo per alimenti per animali organolettico o
-nutrizionale è indicata conformemente al numero 1 o 2, a seconda dei casi,
-se è indicata sull’etichetta su base volontaria.
-
-9.
-
-Se un additivo fa parte di più gruppi funzionali, si indica il gruppo funzionale o la categoria corrispondente alla sua funzione principale nel caso
-dell’alimento per animali in questione.
-
-10. Le indicazioni concernenti l’impiego corretto delle materie prime per alimenti per animali e degli alimenti composti per animali stabilite nell’omologazione dell’additivo per alimenti per animali in questione vanno riportate
-sull’etichetta.
-
-Capitolo II: Etichettatura di componenti analitici
-1.
-
-I componenti analitici di alimenti composti per animali non destinati alla
-produzione alimentare sono indicati sull’etichetta, preceduti dalla dicitura
-«Componenti analitici», come segue:
-Alimenti composti
-
-Specie animali destinatarie
-
-Componenti analitici
-
-Alimenti completi
-
-Gatti, cani e animali da pelliccia
-Gatti, cani e animali da pelliccia
-Gatti, cani e animali da pelliccia
-Gatti, cani e animali da pelliccia
-
-–
-–
-–
-–
-
-Proteina grezza
-Fibre grezze
-Grassi grezzi
-Ceneri grezze
-
-Alimenti complementari – Tutte
-Minerali
-Tutte
-Tutte
-
-– Calcio
-– Sodio
-– Fosforo
-
-Alimenti complementari – Gatti, cani e animali da pelliccia
-Altri
-Gatti, cani e animali da pelliccia
-Gatti, cani e animali da pelliccia
-Gatti, cani e animali da pelliccia
-
-–
-–
-–
-–
-
-Proteina grezza
-Fibre grezze
-Grassi grezzi
-Ceneri grezze
-
-2.
-
-Le sostanze indicate sotto questa dicitura che sono anche additivi organolettici o nutrizionali sono dichiarate unitamente alla loro quantità totale.
-
-3.
-
-Se è indicato il valore energetico e/o proteico, tale indicazione è conforme
-allegato 8.6.
-
-137
-
-916.307.1
-
-Produzione agricola
-
-Allegato 8.469
 (art. 12)
 
-Disposizioni specifiche relative all’etichettatura di alimenti non
-conformi per animali
-1.
+# Disposizioni specifiche relative all’etichettatura di alimenti non conformi per animali
 
-I materiali contaminati devono riportare in etichetta la dicitura «Alimenti per
-animali con livelli eccessivi di … (denominazione della sostanza o delle sostanze indesiderabili secondo l’allegato 10); da usarsi a fini di alimentazione
-animale unicamente previa detossificazione in stabilimenti omologati».
-L’omologazione di tali stabilimenti avviene secondo l’articolo 37 OsAlA.
+- 1. I materiali contaminati devono riportare in etichetta la dicitura «Alimenti per animali con livelli eccessivi di … (denominazione della sostanza o delle sostanze indesiderabili secondo l’allegato 10); da usarsi a fini di alimentazione animale unicamente previa detossificazione in stabilimenti omologati». L’omologazione di tali stabilimenti avviene secondo l’articolo 37 OsAlA.
+- 2. Qualora la contaminazione debba essere ridotta o eliminata tramite operazioni di purificazione, i materiali contaminati devono riportare in etichetta la seguente indicazione aggiuntiva «alimenti per animali contenenti livelli eccessivi di … (denominazione della sostanza o delle sostanze indesiderabili secondo l’allegato 10); da usarsi a fini di alimentazione animale unicamente previa adeguata purificazione».
+- 3. Fatti salvi i numeri 1 e 2, gli ex prodotti alimentari che devono essere trasformati prima di poter essere usati come alimenti per animali, sull’etichetta devono recare la dicitura «Ex prodotti alimentari, da usarsi come materie prime per alimenti per animali unicamente dopo... [indicazione del processo adeguato secondo l’allegato 1.4, parte B].»
 
-2.
+Allegato 8.5
 
-Qualora la contaminazione debba essere ridotta o eliminata tramite operazioni di purificazione, i materiali contaminati devono riportare in etichetta la
-seguente indicazione aggiuntiva «alimenti per animali contenenti livelli eccessivi di … (denominazione della sostanza o delle sostanze indesiderabili
-secondo l’allegato 10); da usarsi a fini di alimentazione animale unicamente
-previa adeguata purificazione».
-
-3.
-
-Fatti salvi i numeri 1 e 2, gli ex prodotti alimentari che devono essere trasformati prima di poter essere usati come alimenti per animali, sull’etichetta
-devono recare la dicitura «Ex prodotti alimentari, da usarsi come materie
-prime per alimenti per animali unicamente dopo... [indicazione del processo
-adeguato secondo l’allegato 1.4, parte B].»
-
-69
-
-138
-
-Aggiornato dal n. II cpv. 2 dell’O del DEFR del 31 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4453).
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-Allegato 8.570
 (art. 18)
 
-Prescrizioni specifiche relative all’etichettatura di premiscele
-e di determinati additivi per alimenti per animali
-1. Per gli additivi per alimenti per animali menzionati e per le premiscele che li
-contengono devono essere fornite le seguenti indicazioni supplementari:
-a.
+# Prescrizioni specifiche relative all’etichettatura di premiscele e di determinati additivi per alimenti per animali
 
-additivi zootecnici e additivi coccidiostatici e istomonostatici:
-– data di scadenza della garanzia o durata della conservazione a decorrere
-dalla data di frabbricazione,
-– istruzioni per l’uso, e
-– tenore di principio attivo;
+1. Per gli additivi per alimenti per animali menzionati e per le premiscele che li contengono devono essere fornite le seguenti indicazioni supplementari:
 
-b.
+- a.
+  additivi zootecnici e additivi coccidiostatici e istomonostatici:
+  - – data di scadenza della garanzia o durata della conservazione a decorrere dalla data di frabbricazione,
+  - – istruzioni per l’uso, e
+  - – tenore di principio attivo;
+- b.
+  enzimi, oltre alle indicazioni su elencate:
+  - – nome specifico del o dei principi attivi secondo le loro attività enzimatiche, in base all’autorizzazione concessa,
+  - – numero d’identificazione secondo l’International Union of Biochemistry, e
+  - – al posto del tenore di principio attivo, l’unità di attività (unità di attività per grammo o unità di attività per millimetro);
+- c.
+  microrganismi:
+  - – data di scadenza della garanzia o durata della conservazione a decorrere dalla data di frabbricazione,
+  - – istruzioni per l’uso, e
+  - – numero d’identificazione del ceppo, e
+  - – numero delle unità che formano colonie per grammo;
+- d.
+  additivi nutrizionali:
+  - – tenore di principio attivo, e
+  - – data di scadenza della garanzia o durata della conservazione a decorrere dalla data di frabbricazione;
+- e.
+  additivi tecnologici e organolettici ad eccezione delle sostanze aromatiche :
+  - – tenore del principio attivo;
+- f.
+  sostanze aromatiche:
+  - – quantità aggiunta nelle premiscele.
 
-enzimi, oltre alle indicazioni su elencate:
-– nome specifico del o dei principi attivi secondo le loro attività enzimatiche, in base all’autorizzazione concessa,
-– numero d’identificazione secondo l’International Union of Biochemistry, e
-– al posto del tenore di principio attivo, l’unità di attività (unità di attività
-per grammo o unità di attività per millimetro);
+2. Ulteriori prescrizioni relative all’etichettatura e alle informationi per determinati additivi costituiti da preparati e per le premiscele contenenti tali preparati:
 
-c.
-
-microrganismi:
-– data di scadenza della garanzia o durata della conservazione a decorrere
-dalla data di frabbricazione,
-– istruzioni per l’uso, e
-– numero d’identificazione del ceppo, e
-– numero delle unità che formano colonie per grammo;
-
-d.
-
-additivi nutrizionali:
-– tenore di principio attivo, e
-– data di scadenza della garanzia o durata della conservazione a decorrere
-dalla data di frabbricazione;
-
-e.
-
-additivi tecnologici e organolettici ad eccezione delle sostanze aromatiche :
-– tenore del principio attivo;
-
-f.
-
-sostanze aromatiche:
-– quantità aggiunta nelle premiscele.
-
-2. Ulteriori prescrizioni relative all’etichettatura e alle informationi per determinati
-additivi costituiti da preparati e per le premiscele contenenti tali preparati:
-a)
-
-70
-
-additivi delle categorie di cui all’articolo 25 capoverso 1 lettera a, b o c
-OsAlA, costituiti da preparati:
-
-Nuovo testo giusta il n. II cpv. 2 dell’O del DEFR del 16 set. 2016, in vigore dal
-1° nov. 2016 (RU 2016 3351).
-
-139
-
-916.307.1
-
-Produzione agricola
-
-1.
-
-indicazione, sull’imballaggio o sul contenitore, del nome specifico, del
-numero di identificazione e del tenore di ciascun additivo tecnologico
-contenuto nel preparato per il quale sono fissati tenori massimi
-nell’autorizzazione corrispondente,
-le seguenti informazioni, in forma scritta o annesse al preparato:
-– nome specifico e numero di identificazione di ciascun additivo
-tecnologico contenuto nel preparato, e
-– nome di tutte le altre sostanze o prodotti contenuti nel preparato, in
-ordine decrescente secondo la percentuale di peso;
-
-2.
-
-b)
-
-140
-
-premiscele contenenti additivi che rientrano nelle categorie di cui all’articolo
-25 capoverso 1 lettera a, b o c OsAlA e costituiti da preparati:
-1. ove opportuno, indicazione, sull’imballaggio o sul contenitore, che la
-premiscela contiene additivi tecnologici inclusi nei preparati di additivi,
-per i quali sono fissati tenori massimi nell’autorizzazione corrispondente,
-2. su richiesta dell’acquirente o dell’utilizzatore, le informazioni sul nome
-specifico, sul numero di identificazione e un’indicazione del tenore di
-additivi tecnologici di cui al numero 1 del presente paragrafo inclusi nei
-preparati di additivi.
-
-916.307.1
-
-O sul libro dei prodotti destinati all’alimentazione animale
+- a)
+  additivi delle categorie di cui all’articolo 25 capoverso 1 lettera a, b o c OsAlA, costituiti da preparati:
+  - 1. indicazione, sull’imballaggio o sul contenitore, del nome specifico, del numero di identificazione e del tenore di ciascun additivo tecnologico contenuto nel preparato per il quale sono fissati tenori massimi nell’autorizzazione corrispondente,
+  - 2.
+    le seguenti informazioni, in forma scritta o annesse al preparato:
+    - – nome specifico e numero di identificazione di ciascun additivo tecnologico contenuto nel preparato, e
+    - – nome di tutte le altre sostanze o prodotti contenuti nel preparato, in ordine decrescente secondo la percentuale di peso;
+- b)
+  premiscele contenenti additivi che rientrano nelle categorie di cui all’articolo 25 capoverso 1 lettera a, b o c OsAlA e costituiti da preparati:
+  - 1. ove opportuno, indicazione, sull’imballaggio o sul contenitore, che la premiscela contiene additivi tecnologici inclusi nei preparati di additivi, per i quali sono fissati tenori massimi nell’autorizzazione corrispondente,
+  - 2. su richiesta dell’acquirente o dell’utilizzatore, le informazioni sul nome specifico, sul numero di identificazione e un’indicazione del tenore di additivi tecnologici di cui al numero 1 del presente paragrafo inclusi nei preparati di additivi.
 
 Allegato 8.6
+
 (art. 14)
 
-Valore nutrizionale degli alimenti composti per animali
-Il valore nutrizionale di alimenti composti per animali viene calcolato in base alla
-seguente equazione:
+# Valore nutrizionale degli alimenti composti per animali
 
-1. Ruminanti
+Il valore nutrizionale di alimenti composti per animali viene calcolato in base alla seguente equazione:
+
+## 1. Ruminanti
+
 1.1 Energia
-Netto energia latte (NEL)
-NELSO (MJ/kg) = – 13,67 + 0,0226xPGSO + 0,0358xLGSO + 0,0074FGSO +
-0,0222xELASO
-Netto energia carne (NEC)
-NECSO (MJ/kg) = – 279,427 + 0,2888xPGSO + 0,3058xLGSO + 0,2689xFGSO +
-0,2891xELASO
-Ambito di validità delle regressioni:
 
-FG max. 180 g/kg SO
+Netto energia latte (NEL)
+
+NEL<sub>SO</sub> (MJ/kg) = – 13,67 + 0,0226xPG<sub>SO</sub> + 0,0358xLG<sub>SO</sub> + 0,0074FG<sub>SO</sub> + 0,0222xELA<sub>SO</sub>
+
+Netto energia carne (NEC)
+
+NEC<sub>SO</sub> (MJ/kg) = – 279,427 + 0,2888xPG<sub>SO</sub> + 0,3058xLG<sub>SO</sub> + 0,2689xFG<sub>SO</sub> + 0,2891xELA<sub>SO</sub>
+
+Ambito di validità delle regressioni: FG max. 180 g/kg SO
+
 LG max. 100 g/kg SO
 
 Indicazione dei tenori in sostanza nutritiva in g/kg SO
+
 1.2 Proteina
+
 Proteina assorbibile nell’intestino (PAI)
+
 (correzione della formula PAI al 29 agosto 2008)
 
-a.
+- a. Per alimenti composti per animali con un tenore di proteina grezza da 100 a 200 g/kg SS:
 
-Per alimenti composti per animali con un tenore di proteina grezza da 100 a
-200 g/kg SS:
+PAI<sub>SO</sub> (g/kg) = 151 + 0,00229xPG<sup>2</sup><sub>SO</sub> – 0,00656xrPG<sup>2</sup> + 0,2766xLG<sub>SO</sub> – 0,00066xLG<sup>2</sup><sub>SO</sub> – 0,5054xELA<sub>SO</sub> + 0,00054xELA<sup>2</sup><sub>SO</sub>
 
-PAISO (g/kg) = 151 + 0,00229xPG2SO – 0,00656xrPG2 + 0,2766xLGSO –
-0,00066xLG2SO – 0,5054xELASO + 0,00054xELA2SO
-b.
+- b. Per alimenti composti per animali con un tenore di proteina grezza superiore a 200 g/kg SS fino a un massimo di 500 g/kg SS:
 
-Per alimenti composti per animali con un tenore di proteina grezza superiore
-a 200 g/kg SS fino a un massimo di 500 g/kg SS:
+PAI<sub>SO</sub> (g/kg) = 560 + 0,00033xPG<sup>2</sup><sub>SO</sub> – 5,8230xrPG – 0,00384xLG<sup>2</sup><sub>SO</sub> – 0,4886xFG<sub>SO</sub>
 
-PAISO (g/kg) = 560 + 0,00033xPG2SO – 5,8230xrPG – 0,00384xLG2SO –
-0,4886xFGSO
 Indicazione dei tenori di sostanza nutritiva in g/kg SO, dati di rPG in %.
 
-141
+## 2. Suini
 
-916.307.1
-
-Produzione agricola
-
-2. Suini
 Energia digeribile suini (EDS)
-a.
 
-Tenore di proteina grezza inferiore a 240 g/kg SS
+- a. Tenore di proteina grezza inferiore a 240 g/kg SS
 
-EDS (MJ/kg) = – 16.691xMA + 26.992xMG – 25.291xCB + 16.085xENA –
-433.463xCB2 + 73.372xMAxMG + 301.491xMAxCB + 46.321xMAxENA
-Ambito di validità delle regressioni:
+EDS (MJ/kg) = – 16.691xMA + 26.992xMG – 25.291xCB + 16.085xENA – 433.463xCB<sup>2</sup> + 73.372xMAxMG + 301.491xMAxCB + 46.321xMAxENA
 
-b.
+Ambito di validità delle regressioni: MA 100 a 240 g/kg SS
 
-MA 100 a 240 g/kg SS
 CB 10 a 80 g/kg SS
+
 MG 10 a 130 g/kg SS
 
-Tenore di proteina grezza superiore a 240 g/kg SS
+- b. Tenore di proteina grezza superiore a 240 g/kg SS
 
 EDS (MJ/kg) = 19.3896xMA + 35.5892xMG – 14.5029xCB + 16.0572xENA
-Ambito di validità delle regressioni:
 
-MA 241 a 500 g/kg SS
+Ambito di validità delle regressioni: MA 241 a 500 g/kg SS
+
 CB 20 a 100 g/kg SS
+
 MG 20 a 110 g/kg SS
 
 Indicazione dei tenori di sostanza nutritiva in kg per kg di sostanza secca
 
-3. Pollame
+## 3. Pollame
+
 Energia metabolizzabile pollame (EMP)
+
 EMP (MJ/kg) = 0,01551xPG + 0,03431xLG + 0,01669 A + 0,01301xZuc
+
 Indicazione delle sostanze nutritive grezze in g/kg di alimento
 
-4. Cavalli
+## 4. Cavalli
+
 Energia digeribile cavalli (EDC)
-EDCSO (MJ/kg) = 13,24 + 0,0097xPGSO – 0,0126xFGSO + 0,0216xLGSO
+
+EDC<sub>SO</sub> (MJ/kg) = 13,24 + 0,0097xPG<sub>SO</sub> – 0,0126xFG<sub>SO</sub> + 0,0216xLG<sub>SO</sub>
+
 Indicazione delle sostanze nutritive grezze in g/kg SO
 
-142
+## 5. Vitelli da ingrasso
 
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-
-5. Vitelli da ingrasso
 Energia metabolizzabile vitelli (EMV)
-EMV (MJ/kg) = (0,0242xPG + 0,0366xLG + 0,0209xFG + 0,0170xELA –
-0,00063xMDS*) * dE * 0,98
-* MDS = 0,98 ELA; da considerare solo per latticini nel caso MDS  80 g/kg SS
+
+EMV (MJ/kg) = (0,0242xPG + 0,0366xLG + 0,0209xFG + 0,0170xELA – 0,00063xMDS*) * dE * 0,98
+
+- * MDS = 0,98 ELA; da considerare solo per latticini nel caso MDS ≥ 80 g/kg SS
+
 Negli alimenti d’allattamento per animali:
-dE = 0,00095 PGSO + 0,00092 LGSO + 0,00099 ELASO – 0,01
-PG = N*6,25
+
+- [tab] dE = 0,00095 PG<sub>SO</sub> + 0,00092 LG<sub>SO</sub> + 0,00099 ELA<sub>SO</sub> – 0,01
+- [tab] PG = N*6,25
+
 Nelle materie prime
-PG = N*6,38
-Latte intero fresco: dE = 0,97
-Latte scremato e siero, fresco o in polvere: dE = 0,96
-Latticello fresco o in polvere, latte intero in polvere: dE = 0,95
-Indicazione delle sostanze nutritive grezze in g/kg di sostanza fresca oppure in g/kg
-SO
 
-6. Cani e gatti
-a.
+- [tab] PG = N*6,38
+- [tab] Latte intero fresco: dE = 0,97
+- [tab] Latte scremato e siero, fresco o in polvere: dE = 0,96
+- [tab] Latticello fresco o in polvere, latte intero in polvere: dE = 0,95
 
-Energia metabolizzabile (EMC) degli alimenti composti per cani e gatti,
-tranne gli alimenti per gatti contenenti più del 14 % d’acqua
+Indicazione delle sostanze nutritive grezze in g/kg di sostanza fresca oppure in g/kg SO
+
+## 6. Cani e gatti
+
+- a. Energia metabolizzabile (EMC) degli alimenti composti per cani e gatti, tranne gli alimenti per gatti contenenti più del 14 % d’acqua
 
 EMC (MJ/kg) = 0,01464xPG + 0,03556xLG + 0,01464xELA
-b.
 
-Energia metabolizzabile (EMC) degli alimenti composti per gatti aventi un
-tenore in acqua superiore al 14 %
+- b. Energia metabolizzabile (EMC) degli alimenti composti per gatti aventi un tenore in acqua superiore al 14 %
 
 EMC (MJ/kg) = (0,01632xPG + 0,03222xLG + 0,01255xELA) – 0,2092
+
 Indicazione delle sostanze nutritive grezze in g/kg di alimento.
-Il valore del tenore energetico in alimenti composti per animali viene espresso
-con un decimale.
 
-143
+Il valore del tenore energetico in alimenti composti per animali viene espresso con un decimale.
 
-916.307.1
 Abbreviazioni
-A
 
-= Amido
+- A = Amido
+- CG = Ceneri grezze
+- dE = Digeribilità dell’energia
+- ELA = Estratti liberi di azoto
+- FG = Fibra grezza (cellulosa grezza)
+- LG = Lipidi grezzi (grassi grezzi)
+- MDS = Mono e disaccaridi
+- N = Azoto
+- PG = Proteina grezza
+- rPG = Riducibilità della proteina grezza
+- SO = Sostanza organica (SS meno CG)
+- SS = Sostanza secca
+- Zuc = Zuccheri totali, calcolati come saccarosio
 
-CG
+Allegato 9
 
-= Ceneri grezze
-
-dE
-
-= Digeribilità dell’energia
-
-ELA
-
-= Estratti liberi di azoto
-
-FG
-
-= Fibra grezza (cellulosa grezza)
-
-LG
-
-= Lipidi grezzi (grassi grezzi)
-
-MDS = Mono e disaccaridi
-N
-
-= Azoto
-
-PG
-
-= Proteina grezza
-
-rPG
-
-= Riducibilità della proteina grezza
-
-SO
-
-= Sostanza organica (SS meno CG)
-
-SS
-
-= Sostanza secca
-
-Zuc
-
-= Zuccheri totali, calcolati come saccarosio
-
-144
-
-Produzione agricola
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-Allegato 971
 (art. 21 cpv. 2)
 
-Procedura di campionatura e metodi di analisi per il controllo
-degli alimenti per animali
-La procedura di campionatura e i metodi di analisi per il controllo degli alimenti per
-animali sono conformi agli allegati I–VIII del regolamento (CE) n. 152/200972.
+# Procedura di campionatura e metodi di analisi per il controllo degli alimenti per animali
 
-71
-72
+La procedura di campionatura e i metodi di analisi per il controllo degli alimenti per animali sono conformi agli allegati I–VIII del regolamento (CE) n. 152/2009[^56].
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen.
-2018 (RU 2017 6421).
-Regolamento (CE) n. 152/2009 della Commissione, del 27 gennaio 2009, che fissa i
-metodi di campionamento e d’analisi per i controlli ufficiali degli alimenti per animali,
-GU L 54 del 26.2.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2017/771,
-GU L 115 del 04.05.2017, pag. 22.
+Allegato 10
 
-145
-
-916.307.1
-
-Produzione agricola
-
-Allegato 1073
 (art. 19 cpv. 1, 2 e 3)
 
-Sostanze indesiderabili negli alimenti per animali
-Parte 1
-Tenori massimi di sostanze indesiderabili negli alimenti per animali
-Le concentrazioni massime di sostanze indesiderabili negli alimenti per animali sono
-conformi alle prescrizioni dell’allegato I della direttiva 2002/32/CE74.
+# Sostanze indesiderabili negli alimenti per animali
 
-Parte 2
-Soglie d’intervento per le sostanze indesiderabili negli alimenti
-per animali
-Le soglie d’intervento applicabili a un alimento per animali sono conformi alle
-prescrizioni dell’allegato II della direttiva 2002/32/CE. Le misure da adottare in caso
-di superamento di tali soglie sono definite nella colonna 4 di tale allegato.
+## Parte 1 Tenori massimi di sostanze indesiderabili negli alimenti per animali
 
-Parte 3
-Tenori massimi di residui di prodotti fitosanitari
-I tenori massimi di residui di prodotti fitosanitari fissati nell’ordinanza del DFI del
-16 dicembre 201675 concernente i livelli massimi per i residui di antiparassitari nei o
-sui prodotti di origine vegetale e animale (OAOVA) si applicano anche se gli stessi
-prodotti sono utilizzati nell’alimentazione animale; sono salve le deroghe previste
-dalle disposizioni UE, riportate nell’OAOVA. Nella tabella sono riportati i tenori
-massimi per ogni prodotto utilizzato esclusivamente come alimento per animali:
-…
+Le concentrazioni massime di sostanze indesiderabili negli alimenti per animali sono conformi alle prescrizioni dell’allegato I della direttiva 2002/32/CE[^57].
 
-…
+## Parte 2 Soglie d’intervento per le sostanze indesiderabili negli alimenti per animali
 
-…
+Le soglie d’intervento applicabili a un alimento per animali sono conformi alle prescrizioni dell’allegato II della direttiva 2002/32/CE. Le misure da adottare in caso di superamento di tali soglie sono definite nella colonna 4 di tale allegato.
 
-…
+## Parte 3 Tenori massimi di residui di prodotti fitosanitari
 
-73
+I tenori massimi di residui di prodotti fitosanitari fissati nell’ordinanza del DFI del 16 dicembre 2016[^58] concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA) si applicano anche se gli stessi prodotti sono utilizzati nell’alimentazione animale; sono salve le deroghe previste dalle disposizioni UE, riportate nell’OAOVA. Nella tabella sono riportati i tenori massimi per ogni prodotto utilizzato esclusivamente come alimento per animali:
 
-74
+| … | … | … |
+|---|---|---|
+| … |  |  |
 
-75
+Allegato 11
 
-146
-
-Aggiornato dal n. II cpv. 2 dell’O del DEFR del 15 mag. 2013 (RU 2013 1739), dal n. II
-cpv. 5 dell’O del DEFR del 21 mag. 2014 (RU 2014 1621), dal n. II dell’O del DEFR del
-20 mag. 2015 (RU 2015 1793), dal n. II cpv. 2 delle O del DEFR del 18 ott. 2017 (RU
-2017 6421) e del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4453).
-Direttiva 2002/32/CE del Parlamento europeo e del Consiglio del 7 maggio 2002 relativa
-alle sostanze indesiderabili nell’alimentazione degli animali, GU L 140 del 30.5.2002,
-pag. 10; modificata da ultimo dal regolamento (UE) 2017/2229, GU L 319 del 4.12.2017,
-pag. 6.
-RS 817.021.23
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-Allegato 1176
 (art. 20 cpv. 1 e 2)
 
-Requisiti relativi alle imprese del settore dell’alimentazione
-animale diverse da quelle al livello della produzione primaria di
-alimenti per animali che devono essere registrate od omologate
-secondo gli articoli 47 e 48 OsAlA
-Definizioni
-a.
-
-L’espressione prodotti derivati da oli e grassi designa qualsivoglia prodotto
-derivato direttamente o indirettamente da oli e grassi greggi o recuperati mediante trattamento oleochimico, trattamento per il biodiesel, distillazione o
-raffinazione chimica o fisica, diverso
-– dall’olio raffinato,
-– dai prodotti derivati dall’olio raffinato, e
-– dagli additivi per alimenti per animali;
-
-b.
-
-L’espressione olio o grasso raffinato designa un olio o un grasso che ha
-subito un processo di raffinazione come descritto alla voce n. 53 dell’allegato 1.4.
-
-Impianti e attrezzature
-
-76
-
-1.
-
-Gli impianti per la trasformazione e lo stoccaggio degli alimenti per animali,
-le attrezzature, i contenitori, le casse, i veicoli e le loro immediate vicinanze
-devono essere tenuti puliti e si devono attuare efficaci programmi di lotta
-contro i parassiti.
-
-2.
-
-La concezione, la progettazione, la costruzione e le dimensioni degli impianti e delle attrezzature devono consentire:
-a. di effettuare adeguate operazioni di pulizia e/o disinfezione;
-b. di ridurre al minimo il rischio di errore nonché di evitare contaminazioni, contaminazioni incrociate e, in generale, tutti gli effetti che possono pregiudicare la sicurezza e la qualità dei prodotti. Le macchine che
-vengono in contatto con gli alimenti per animali devono essere asciugate ogni volta che siano state sottoposte a una pulitura a umido.
-
-3.
-
-Gli impianti e le attrezzature destinati a operazioni di miscelazione e/o produzione devono essere oggetto di adeguata e periodica verifica, da condurre
-conformemente alle procedure scritte prestabilite dal fabbricante per i prodotti:
-a. tutte le bilance e gli strumenti di misurazione usati nella produzione di
-alimenti per animali devono essere appropriati per la gamma di pesi o
-
-Aggiornato dal n. II cpv. 2 dell’O del DEFR del 15 mag. 2013 (RU 2013 1739), dal n. II
-cpv. 5 dell’O del DEFR del 21 mag. 2014 (RU 2014 1621) e dal n. II cpv. 1 dell’O del
-DEFR del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3351).
-
-147
-
-916.307.1
-
-b.
-
-Produzione agricola
-
-volumi da misurarsi e devono essere regolarmente sottoposti a verifiche
-della loro precisione;
-tutti i miscelatori usati nella produzione di alimenti per animali devono
-essere appropriati per la gamma di pesi e volumi da miscelarsi e in grado di produrre opportune miscele e diluizioni omogenee. Gli operatori
-devono dimostrare l’efficacia dei miscelatori per quanto concerne
-l’omogeneità.
-
-4.
-
-I locali devono essere dotati di un’adeguata illuminazione naturale e/o artificiale.
-
-5.
-
-Gli impianti di scarico devono essere adatti allo scopo; devono essere concepiti e costruiti per evitare qualsiasi rischio di contaminazione degli alimenti per animali.
-
-6.
-
-L’acqua usata nella produzione degli alimenti per animali deve essere di
-qualità adatta per gli animali; le condutture dell’acqua devono essere in materiale inerte.
-
-7.
-
-Le acque di scarto, i rifiuti e l’acqua piovana devono essere smaltiti evitando
-di pregiudicare le attrezzature e la sicurezza e qualità degli alimenti per animali. Si deve assicurare il controllo delle impurità e delle polveri per prevenire invasioni di parassiti.
-
-8.
-
-Le finestre e le altre aperture devono essere predisposte, ove necessario, contro i parassiti. Le porte devono essere a tenuta stagna e, una volta chiuse, garantire la protezione dai parassiti.
-
-9.
-
-Se necessario, i soffitti e le strutture sospese devono essere concepiti, costruiti e rifiniti in modo da prevenire l’accumulo di sporco e da ridurre la
-condensazione, la formazione di muffe e la dispersione di particelle che possono pregiudicare la sicurezza e la qualità degli alimenti per animali.
-
-Personale
-Le imprese del settore dell’alimentazione animale devono disporre di personale
-numericamente sufficiente in possesso delle competenze e delle qualifiche prescritte
-per la fabbricazione dei prodotti. Esse devono predisporre e mettere a disposizione
-delle competenti autorità incaricate del controllo, un organigramma in cui sono
-definite le qualifiche (ad esempio, diplomi, esperienze professionali) e le responsabilità dei quadri. Tutto il personale deve essere informato chiaramente per scritto sui
-suoi compiti, responsabilità e competenze, specialmente in caso di modifica, in
-modo da ottenere la qualità dei prodotti desiderata.
-
-148
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-
-Produzione
-1.
-
-Deve essere designata una persona qualificata quale responsabile della produzione.
-
-2.
-
-Gli operatori del settore dell’alimentazione animale devono assicurare che le
-diverse fasi della produzione si svolgono secondo procedure e istruzioni
-scritte prestabilite allo scopo di definire, verificare e gestire i punti critici del
-processo di fabbricazione.
-
-3.
-
-Devono essere prese misure tecniche od organizzative per evitare o, eventualmente, ridurre al minimo le contaminazioni incrociate e gli errori. Devono essere disponibili mezzi sufficienti e idonei per poter effettuare i controlli
-durante la fabbricazione.
-
-4.
-
-La presenza di alimenti per animali vietati ai fini della protezione della salute dell’uomo o degli animali, di sostanze indesiderabili e di altri contaminanti deve essere sorvegliata e devono essere poste in atto appropriate strategie
-di controllo per ridurre al minimo il rischio.
-
-5.
-
-I residui e i materiali non adatti come alimenti per animali devono essere
-isolati e identificati. I materiali di tal genere contenenti livelli pericolosi di
-medicamenti veterinari, contaminanti o altri elementi pericolosi devono essere smaltiti in modo appropriato e non devono essere usati quale alimento
-per animali.
-
-6.
-
-Gli imprenditori del settore dell’alimentazione animale devono adottare le
-misure adeguate per garantire l’efficace tracciabilità dei prodotti.
-
-7.
-
-I produttori di oli o grassi miscelati che immettono sul mercato determinati
-prodotti destinati all’alimentazione animale, devono tenere detti prodotti
-fisicamente separati dai prodotti destinati a scopi diversi, a meno che questi
-ultimi adempiano i requisiti di cui all’allegato 10.
-
-8.
-
-L’etichettatura dei prodotti deve indicare chiaramente se sono destinati
-all’alimentazione degli animali o ad altri scopi. Se una determinata partita di
-un prodotto è dichiarata non destinata all’alimentazione degli animali, questa
-dichiarazione non può essere in seguito modificata da un operatore in una
-fase successiva della filiera.
-
-9.
-
-Per l’etichettatura delle materie prime per alimenti per animali devono essere utilizzate, laddove disponibili, le denominazioni menzionate nell’allegato 1.4.
-
-Controllo della qualità
-1.
-
-Se del caso, deve essere designata una persona qualificata quale responsabile
-del controllo della qualità.
-
-2.
-
-Le imprese nel settore dell’alimentazione animale devono, quale parte del
-loro sistema di controllo della qualità, avere accesso a un laboratorio dotato
-di personale e attrezzature adeguati.
-
-149
-
-916.307.1
-
-Produzione agricola
-
-3.
-
-Deve essere predisposto per scritto e attuato un piano del controllo della
-qualità che preveda, in particolare, il controllo dei punti critici del processo
-di fabbricazione, le procedure e le frequenze di campionatura, i metodi di
-analisi e la loro frequenza, il rispetto delle specifiche – e la destinazione in
-caso di non conformità – dalle materie prime ai prodotti finali.
-
-4.
-
-Per garantire la rintracciabilità, il produttore deve provvedere a una documentazione sulle materie prime utilizzate nel prodotto finale. Tale documentazione deve essere tenuta a disposizione dell’autorità competente, almeno
-per un periodo commisurato all’uso per il quale i prodotti sono immessi sul
-mercato. Inoltre, devono essere prelevati campioni degli ingredienti e di ciascuna partita di prodotto fabbricato e immesso sul mercato o di ciascuna
-porzione specifica di produzione (in caso di produzione continua) in quantità
-sufficiente secondo una procedura prestabilita dal fabbricante e conservati
-per assicurare la rintracciabilità (su base regolare in caso di fabbricazione
-per il fabbisogno esclusivo del produttore). I campioni sono sigillati ed etichettati in modo da essere facilmente identificabili; essi devono essere conservati in condizioni tali da escludere un cambiamento anomalo della loro
-composizione o un’adulterazione. I campioni devono essere tenuti a disposizione delle autorità competenti almeno per un periodo commisurato all’uso
-per il quale gli alimenti per animali sono immessi sul mercato. Nel caso di
-alimenti per animali da compagnia, il fabbricante deve conservare soltanto
-campioni del prodotto finito.
-
-Monitoraggio della diossina per oli, grassi e prodotti derivati
-1.
-
-Gli operatori del settore dell’alimentazione animale che immettono sul
-mercato grassi, oli o prodotti da essi derivati destinati all’alimentazione animale devono fare analizzare tali prodotti presso laboratori accreditati per il
-tenore di diossine e PCB diossina-simili, in conformità dei procedimenti e
-dei metodi di cui all’allegato 9.
-
-2.
-
-A integrazione del sistema di «analisi dei rischi e controllo dei punti critici»
-(HACCP) dell’operatore del settore dell’alimentazione animale, le analisi di
-cui al numero 1 devono essere effettuate almeno con le seguenti frequenze
-(se non meglio precisato, una partita di prodotti da analizzare non deve superare le 1000 tonnellate):
-
-2.1
-
-Operatori del settore dell’alimentazione animale che trasformano grassi e oli
-vegetali greggi
-
-2.1.1
-
-Deve essere analizzato il 100 per cento delle partite dei prodotti derivati da
-oli e grassi vegetali, ad eccezione di glicerina, lecitina, gomme e prodotti di
-cui al numero 2.1.2.
-
-2.1.2
-
-Devono essere analizzati e documentati nell’ambito del sistema HACCP gli
-oli acidi di raffinazione chimica, le paste di saponificazione (soapstocks), i
-coadiuvanti di filtrazione utilizzati, la terra decolorante esausta e le partite in
-entrata di olio di cocco greggio.
-
-150
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-
-2.2
-
-Operatori del settore dell’alimentazione animale che producono grassi
-animali, compresi i trasformatori di grassi animali
-
-2.2.1
-
-Deve essere effettuata un’analisi rappresentativa ogni 5000 tonnellate e
-almeno un’analisi rappresentativa all’anno del grasso animale e dei prodotti
-da esso derivati della categoria 3 di cui all’articolo 7 dell’ordinanza del
-25 maggio 201177 concernente l’eliminazione dei sottoprodotti di origine
-animale (OESA), o provenienti da uno stabilimento riconosciuto del settore
-alimentare.
-
-2.3
-
-Operatori del settore dell’alimentazione animale che producono olio di pesce
-
-2.3.1
-
-Deve essere analizzato il 100 per cento delle partite di olio di pesce se ottenuto da:
-– prodotti derivati da olio di pesce diverso dall’olio di pesce raffinato;
-– prodotti della pesca per i quali non si dispone di dati storici di monitoraggio, di origine non specificata o provenienti dal mar Baltico;
-– sottoprodotti di origine ittica provenienti da stabilimenti di produzione
-di pesce destinato al consumo umano non riconosciuti in virtù della
-legislazione sulle derrate alimentari;
-– melù o menade.
-
-2.3.2
-
-Deve essere analizzato il 100 per cento delle partite in uscita di prodotti
-derivati da olio di pesce diverso dall’olio di pesce raffinato.
-
-2.3.3
-
-Deve essere effettuata un’analisi rappresentativa ogni 2000 tonnellate
-dell’olio di pesce non menzionato al numero 2.3.1.
-
-2.3.4
-
-Deve essere analizzato e documentato secondo i principi generali HAACCP
-conformemente all’articolo 44 OsAlA l’olio di pesce decontaminato per
-mezzo di un trattamento ufficialmente riconosciuto.
-
-2.4
-
-Industria oleochimica e del biodiesel
-
-2.4.1
-
-Imprese dell’industria oleochimica che immettono alimenti per animali sul
-mercato
-
-2.4.1.1 Deve essere analizzato il 100 per cento delle partite in entrata di grassi
-animali non menzionati al numero 2.2 o 2.7, di olio di pesce non menzionato
-al numero 2.3 o 2.7, di oli e grassi recuperati dagli operatori del settore alimentare e di grassi e oli miscelati.
-2.4.1.2 Deve essere analizzato il 100 per cento delle partite di prodotti derivati da oli
-e grassi immessi sul mercato come alimenti per animali, ad eccezione di:
-– glicerina,
-– acidi grassi puri distillati da frazionamento,
-– prodotti di cui al numero 2.4.1.3.
-2.4.1.3 Devono essere analizzati e documentati nell’ambito del sistema HACCP gli
-acidi grassi greggi da frazionamento, gli acidi grassi esterificati con glicero77
-
-RS 916.441.22
-
-151
-
-916.307.1
-
-Produzione agricola
-
-lo, i mono- e digliceridi di acidi grassi, i sali di acidi grassi e le partite in entrata di olio di cocco greggio.
-2.4.2
-
-Imprese dell’industria del biodiesel che immettono alimenti per animali sul
-mercato
-
-2.4.2.1 Deve essere analizzato il 100 per cento delle partite in entrata di grassi
-animali non menzionati al numero 2.2 o 2.7, di olio di pesce non menzionato
-al numero 2.3 o 2.7, di oli e grassi recuperati dagli operatori del settore alimentare, e di grassi e oli miscelati.
-2.4.2.2 Deve essere analizzato il 100 per cento delle partite dei prodotti derivati da
-oli e grassi immessi sul mercato come alimenti per animali, ad eccezione di:
-– glicerina,
-– acidi grassi puri distillati da frazionamento,
-– prodotti di cui al numero 2.4.2.3.
-2.4.2.3 Devono essere analizzati e documentati nell’ambito del sistema HACCP gli
-acidi grassi greggi da frazionamento, gli acidi grassi esterificati con glicerolo, i mono- e digliceridi di acidi grassi, i sali di acidi grassi e le partite in entrata di olio di cocco greggio.
-2.5
-
-Stabilimenti di miscelazione dei grassi
-
-2.5.1
-
-Deve essere analizzato il 100 per cento delle partite in entrata di olio di
-cocco greggio, di grassi animali non menzionati al numero 2.2 o 2.7, di olio
-di pesce non menzionato al numero 2.3 o 2.7, di oli e grassi recuperati dagli
-operatori del settore alimentare, di grassi e oli miscelati nonché di prodotti
-derivati da oli e grassi, ad eccezione di:
-– glicerina,
-– lecitina,
-– gomme,
-– prodotti menzionati al numero 2.5.2.
-
-2.5.2
-
-Devono essere analizzati e documentati nell’ambito del sistema HACCP gli
-oli acidi di raffinazione chimica, gli acidi grassi greggi da frazionamento, gli
-acidi grassi puri distillati da frazionamento, i coadiuvanti di filtrazione, la
-terra decolorante e le paste di saponificazione (soapstocks), oppure
-
-2.5.3
-
-deve essere analizzato il 100 per cento delle partite di grassi e oli miscelati
-destinati agli alimenti per animali.
-L’operatore del settore dell’alimentazione animale dichiara all’autorità
-competente l’opzione da lui scelta.
-
-2.6
-
-Produttori di alimenti composti per animali allevati, ad eccezione degli
-stabilimenti menzionati al numero 2.5
-
-2.6.1
-
-Deve essere analizzato il 100 per cento delle partite in entrata di olio di
-cocco greggio, di grassi animali non menzionati al numero 2.2 o 2.7, di olio
-di pesce non menzionato al numero 2.3 o 2.7, di oli e grassi recuperati dagli
-operatori del settore alimentare, di grassi e oli miscelati e di prodotti derivati
-da oli e grassi, ad eccezione di:
-
-152
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-–
-–
-–
-–
-
-916.307.1
-
-glicerina,
-lecitina,
-gomme,
-prodotti menzionati al numero 2.6.2.
-
-2.6.2
-
-Devono essere analizzati e documentati nell’ambito del sistema HACCP gli
-acidi grassi di raffinazione chimica, gli acidi grassi greggi da frazionamento,
-gli acidi grassi puri distillati da frazionamento, i coadiuvanti di filtrazione, la
-terra decolorante e le paste di saponificazione (soapstocks).
-
-2.6.3
-
-Deve essere analizzato l’1 per cento delle partite di alimenti composti per
-animali contenenti prodotti menzionati ai numeri 2.6.1 e 2.6.2.
-
-2.7
-
-Importatori che immettono sul mercato alimenti per animali
-
-2.7.1
-
-Deve essere analizzato il 100 per cento delle partite importate di olio di
-cocco greggio, di grassi animali, di olio di pesce, di oli e grassi recuperati
-dagli operatori del settore alimentare, di grassi e oli miscelati, di tocoferoli
-estratti dall’olio vegetale e di acetato di tocoferile da esso derivato nonché di
-prodotti derivati da oli e grassi, ad eccezione di:
-– glicerina,
-– lecitina,
-– gomme,
-– i prodotti di cui al numero 2.7.2.
-
-2.7.2
-
-Devono essere analizzati e documentati nell’ambito del sistema HACCP gli
-acidi grassi di raffinazione chimica, gli acidi grassi greggi da frazionamento,
-gli acidi grassi puri distillati da frazionamento e le paste di saponificazione
-(soapstocks).
-
-3.
-
-I grassi e gli oli che sono stati raffinati attraverso un processo riconosciuto
-sufficiente per rispettare i valori massimi fissati nell’allegato 10 parte 1
-(sezione V della direttiva 2002/32/CE78) devono essere analizzati secondo i
-principi generali HACCP conformemente all’articolo 44 OsAlA.
-
-4.
-
-Se un operatore del settore dell’alimentazione animale dimostra che un invio
-omogeneo è più grande della dimensione massima della partita secondo il
-numero 2 e che è stato campionato in modo rappresentativo, i risultati
-dell’analisi del campione opportunamente estratto e sigillato saranno considerati accettabili.
-
-5.
-
-Ogni partita di prodotti analizzati conformemente al numero 2 deve essere
-accompagnata dalla prova documentale che tali prodotti o tutti i relativi
-componenti sono stati analizzati o inviati per l’analisi a un laboratorio accreditato secondo il numero 1, ad eccezione delle partite di prodotti di cui ai
-numeri 2.1.2, 2.2.1, 2.3.3, 2.3.4, 2.4.1.3, 2.4.2.3, 2.5.2, 2.6.2 e 2.7.2.
-La prova dell’analisi deve collegare senza ambiguità la consegna e la partita
-o le partite analizzate. Tale collegamento va descritto nel sistema di rintrac-
-
-78
-
-Cfr. nota a piè di pagina relativa all’all. 10 parte 1.
-
-153
-
-916.307.1
-
-Produzione agricola
-
-ciabilità documentata in uso presso il fornitore. In particolare, quando la
-consegna è costituita da più di una partita o componente, la prova documentale da fornire deve riferirsi a ciascuno dei componenti della consegna. Nel
-caso in cui le analisi siano effettuate sul prodotto in uscita, la prova che il
-prodotto è stato analizzato è rappresentata dalla relazione analitica.
-Ogni consegna di prodotti di cui al numero 2.2.1 o 2.3.2 deve essere accompagnata dalla prova che tali prodotti sono conformi ai requisiti di cui al numero 2.2.1 o 2.3.2. Se necessario, la prova dell’analisi della partita o delle
-partite consegnate deve essere inoltrata al destinatario quando l’operatore riceve i risultati dell’analisi dal laboratorio autorizzato.
-6.
-
-L’operatore del settore dell’alimentazione animale in possesso di una prova
-documentale che una partita di un prodotto o che tutti i componenti di una
-partita di un prodotto di cui al numero 2.6.2 che entrano nel suo stabilimento
-sono stati analizzati durante la fase di produzione, di trasformazione o di distribuzione è esentato dall’obbligo di analizzare la partita.
-
-7.
-
-Se tutte le partite in entrata di prodotti di cui al numero 2.6.1 che entrano in
-un processo di produzione sono state analizzate conformemente ai requisiti
-della presente ordinanza e se può essere assicurato che il processo di produzione, la manipolazione e lo stoccaggio non aumentano la contaminazione di
-diossina, l’operatore del settore dell’alimentazione animale è esentato
-dall’obbligo di far analizzare il prodotto in uscita e lo analizza invece in base
-al sistema HACCP.
-
-8.
-
-Se un operatore del settore dell’alimentazione animale affida a un laboratorio il compito di eseguire un’analisi conformemente al numero 1, egli deve
-chiedere al laboratorio di comunicare i risultati di tale analisi all’autorità
-competente del Paese in cui ha sede il laboratorio, nel caso in cui vengano
-superati i limiti per la diossina secondo l’allegato 10 parte 1 (sezione V n. 1
-e 2 della direttiva 2002/32/CE79).
-Se un operatore del settore dell’alimentazione animale affida a un laboratorio che si trova in un Paese terzo il compito di eseguire l’analisi di cui al
-numero 1 deve informarne l’UFAG.
-
-Stoccaggio e trasporto
-1.
-
-Gli alimenti per animali trasformati devono essere tenuti separati dai componenti delle materie prime e dagli additivi non trasformati per evitare una
-contaminazione incrociata degli alimenti per animali trasformati; si devono
-usare adeguati materiali di imballaggio.
-
-2.
-
-Gli alimenti per animali devono essere conservati e trasportati in appositi
-contenitori. Devono essere immagazzinati in posti all’uopo designati, adattati e mantenuti in ordine per assicurare buone condizioni di stoccaggio e ac-
-
-79
-
-154
-
-Cfr. nota a piè di pagina relativa all’all. 10 parte 1.
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-
-cessibili solo alle persone autorizzate dagli imprenditori del settore
-dell’alimentazione animale.
-3.
-
-Gli alimenti per animali sono immagazzinati e trasportati in modo da essere
-facilmente identificabili per evitare confusioni o contaminazioni incrociate e
-prevenirne il deterioramento.
-
-4.
-
-I contenitori e le attrezzature usate per il trasporto, lo stoccaggio, la movimentazione, la manipolazione e la pesatura degli alimenti per animali devono essere tenuti puliti. Si devono introdurre programmi di pulitura e ridurre
-al minimo le tracce di detergenti e disinfettanti.
-
-5.
-
-Si devono ridurre al minimo e tenere sotto controllo le impurità per contenere l’invasione di parassiti.
-
-6.
-
-Se del caso, le temperature devono essere mantenute quanto più basse possibile per evitare la condensa e il deterioramento.
-
-7.
-
-Contenitori
-7.1 I contenitori che devono servire per lo stoccaggio o il trasporto di grassi
-miscelati, oli di origine vegetale o prodotti da essi derivati destinati
-all’alimentazione animale non devono essere utilizzati per il trasporto o
-lo stoccaggio di prodotti diversi da questi, a meno che questi ultimi
-prodotti soddisfino i requisiti della presente ordinanza.
-7.2 Essi devono essere tenuti separati da qualsiasi altro carico, laddove esista un rischio di contaminazione.
-7.3 Nei casi in cui questo uso separato non sia possibile, è necessario pulire
-in modo efficiente, così da eliminare ogni traccia di prodotto, quei contenitori precedentemente utilizzati per prodotti non conformi ai requisiti
-dell’allegato 10.
-7.4 In virtù delle disposizioni dell’allegato 4 numeri 21–24 OESA80 i grassi
-animali appartenenti alla categoria 3 destinati all’alimentazione animale
-devono essere immagazzinati e trasportati conformemente ai requisiti
-dell’OESA.
-
-Documentazione
-
-80
-
-1.
-
-Tutti gli operatori del settore dell’alimentazione animale, compresi coloro
-che fungono esclusivamente da intermediari commerciali senza mai detenere
-il prodotto nei loro locali, devono riportare in un registro i dati pertinenti
-compresi quelli relativi all’acquisto, alla produzione e alla vendita, per
-un’effettiva rintracciabilità dalla ricezione alla consegna, compresa l’esportazione fino alla destinazione finale.
-
-2.
-
-Gli operatori del settore dell’alimentazione animale, a eccezione di quelli
-che fungono esclusivamente da intermediari commerciali senza mai detenere
-il prodotto nei loro locali, devono tenere in un registro:
-
-RS 916.441.22
-
-155
-
-916.307.1
-
-Produzione agricola
-
-a.
-
-Documenti relativi al processo di fabbricazione e ai controlli
-Le imprese del settore dell’alimentazione animale devono disporre di
-un sistema di documentazione volto a definire e gestire il controllo dei
-punti critici nel processo di fabbricazione e a stabilire e attuare piani di
-controllo della qualità. Esse devono conservare i risultati dei relativi
-controlli. Tale documentazione deve essere conservata per consentire di
-rintracciare la storia della fabbricazione di ciascuna partita di prodotto,
-immessa sul mercato e di stabilire le responsabilità in caso di reclamo.
-Documenti relativi alla rintracciabilità, in particolare
-i. per additivi di alimenti per animali:
-– natura e quantità degli additivi prodotti, rispettive date di fabbricazione e, se del caso, numero della partita o della porzione specifica di produzione, in caso di fabbricazione continua,
-– nome e indirizzo dello stabilimento cui gli additivi sono stati
-consegnati, natura e quantità degli additivi consegnati e,
-eventualmente, numero della partita o della porzione specifica
-di produzione, in caso di fabbricazione continua;
-ii. per premiscele:
-– nome e indirizzo del produttore o dei fornitori di additivi, natura e quantità degli additivi utilizzati nonché, eventualmente,
-numero della partita o della porzione specifica di produzione,
-in caso di fabbricazione continua,
-– data di fabbricazione della premiscela e, eventualmente, numero della partita,
-– nome e indirizzo dello stabilimento cui le premiscele sono
-state consegnate, data della consegna e natura e quantità delle
-premiscele consegnate nonché, eventualmente, numero della
-partita;
-iii. per alimenti composti per animali/materie prime:
-– nome e indirizzo del produttore o dei fornitori dell’additivo/
-dell’alimento composto, natura e quantità della premiscela
-usata e, eventualmente, numero di partita,
-– nome e indirizzo dei fornitori delle materie prime e degli alimenti complementari per animali e data di consegna,
-– natura, quantità e composizione dell’alimento composto per
-animali,
-– natura e quantità delle materie prime o degli alimenti composti per animali fabbricati, unitamente alla data di fabbricazione e al nome e indirizzo dell’acquirente (ad esempio agricoltore, altri imprenditori del settore dell’alimentazione animale).
-
-b.
-
-156
-
-O sul libro dei prodotti destinati all’alimentazione animale
-
-916.307.1
-
-Reclami e ritiro dei prodotti
-1.
-
-Gli operatori del settore dell’alimentazione animale mettono in atto un sistema di registrazione e trattamento dei reclami.
-
-2.
-
-Essi introducono, ove necessario, un sistema per il rapido ritiro dei prodotti
-immessi nel circuito di distribuzione. Devono stabilire per scritto la destinazione dei prodotti ritirati che, prima di essere reimmessi sul mercato devono
-essere sottoposti a un nuovo controllo della qualità.
-
-157
-
-916.307.1
-
-158
-
-Produzione agricola
+# Requisiti relativi alle imprese del settore dell’alimentazione animale diverse da quelle al livello della produzione primaria di alimenti per animali che devono essere registrate od omologate secondo gli articoli 47 e 48 OsAlA
+
+## Definizioni
+
+- a. L’espressione *prodotti derivati da oli e grassi* designa qualsivoglia prodotto derivato direttamente o indirettamente da oli e grassi greggi o recuperati mediante trattamento oleochimico, trattamento per il biodiesel, distillazione o raffinazione chimica o fisica, diverso
+  - – dall’olio raffinato,
+  - – dai prodotti derivati dall’olio raffinato, e
+  - – dagli additivi per alimenti per animali;
+- b. L’espressione *olio o grasso raffinato* designa un olio o un grasso che ha subito un processo di raffinazione come descritto alla voce n. 53 dell’allegato 1.4.
+
+## Impianti e attrezzature
+
+- 1. Gli impianti per la trasformazione e lo stoccaggio degli alimenti per animali, le attrezzature, i contenitori, le casse, i veicoli e le loro immediate vicinanze devono essere tenuti puliti e si devono attuare efficaci programmi di lotta contro i parassiti.
+- 2.
+  La concezione, la progettazione, la costruzione e le dimensioni degli impianti e delle attrezzature devono consentire:
+  - a. di effettuare adeguate operazioni di pulizia e/o disinfezione;
+  - b. di ridurre al minimo il rischio di errore nonché di evitare contaminazioni, contaminazioni incrociate e, in generale, tutti gli effetti che possono pregiudicare la sicurezza e la qualità dei prodotti. Le macchine che vengono in contatto con gli alimenti per animali devono essere asciugate ogni volta che siano state sottoposte a una pulitura a umido.
+- 3.
+  Gli impianti e le attrezzature destinati a operazioni di miscelazione e/o produzione devono essere oggetto di adeguata e periodica verifica, da condurre conformemente alle procedure scritte prestabilite dal fabbricante per i prodotti:
+  - a. tutte le bilance e gli strumenti di misurazione usati nella produzione di alimenti per animali devono essere appropriati per la gamma di pesi o volumi da misurarsi e devono essere regolarmente sottoposti a verifiche della loro precisione;
+  - b. tutti i miscelatori usati nella produzione di alimenti per animali devono essere appropriati per la gamma di pesi e volumi da miscelarsi e in grado di produrre opportune miscele e diluizioni omogenee. Gli operatori devono dimostrare l’efficacia dei miscelatori per quanto concerne l’omogeneità.
+- 4. I locali devono essere dotati di un’adeguata illuminazione naturale e/o artificiale.
+- 5. Gli impianti di scarico devono essere adatti allo scopo; devono essere concepiti e costruiti per evitare qualsiasi rischio di contaminazione degli alimenti per animali.
+- 6. L’acqua usata nella produzione degli alimenti per animali deve essere di qualità adatta per gli animali; le condutture dell’acqua devono essere in materiale inerte.
+- 7. Le acque di scarto, i rifiuti e l’acqua piovana devono essere smaltiti evitando di pregiudicare le attrezzature e la sicurezza e qualità degli alimenti per animali. Si deve assicurare il controllo delle impurità e delle polveri per prevenire invasioni di parassiti.
+- 8. Le finestre e le altre aperture devono essere predisposte, ove necessario, contro i parassiti. Le porte devono essere a tenuta stagna e, una volta chiuse, garantire la protezione dai parassiti.
+- 9. Se necessario, i soffitti e le strutture sospese devono essere concepiti, costruiti e rifiniti in modo da prevenire l’accumulo di sporco e da ridurre la condensazione, la formazione di muffe e la dispersione di particelle che possono pregiudicare la sicurezza e la qualità degli alimenti per animali.
+
+## Personale
+
+Le imprese del settore dell’alimentazione animale devono disporre di personale numericamente sufficiente in possesso delle competenze e delle qualifiche prescritte per la fabbricazione dei prodotti. Esse devono predisporre e mettere a disposizione delle competenti autorità incaricate del controllo, un organigramma in cui sono definite le qualifiche (ad esempio, diplomi, esperienze professionali) e le responsabilità dei quadri. Tutto il personale deve essere informato chiaramente per scritto sui suoi compiti, responsabilità e competenze, specialmente in caso di modifica, in modo da ottenere la qualità dei prodotti desiderata.
+
+## Produzione
+
+- 1. Deve essere designata una persona qualificata quale responsabile della produzione.
+- 2. Gli operatori del settore dell’alimentazione animale devono assicurare che le diverse fasi della produzione si svolgono secondo procedure e istruzioni scritte prestabilite allo scopo di definire, verificare e gestire i punti critici del processo di fabbricazione.
+- 3. Devono essere prese misure tecniche od organizzative per evitare o, eventualmente, ridurre al minimo le contaminazioni incrociate e gli errori. Devono essere disponibili mezzi sufficienti e idonei per poter effettuare i controlli durante la fabbricazione.
+- 4. La presenza di alimenti per animali vietati ai fini della protezione della salute dell’uomo o degli animali, di sostanze indesiderabili e di altri contaminanti deve essere sorvegliata e devono essere poste in atto appropriate strategie di controllo per ridurre al minimo il rischio.
+- 5. I residui e i materiali non adatti come alimenti per animali devono essere isolati e identificati. I materiali di tal genere contenenti livelli pericolosi di medicamenti veterinari, contaminanti o altri elementi pericolosi devono essere smaltiti in modo appropriato e non devono essere usati quale alimento per animali.
+- 6. Gli imprenditori del settore dell’alimentazione animale devono adottare le misure adeguate per garantire l’efficace tracciabilità dei prodotti.
+- 7. I produttori di oli o grassi miscelati che immettono sul mercato determinati prodotti destinati all’alimentazione animale, devono tenere detti prodotti fisicamente separati dai prodotti destinati a scopi diversi, a meno che questi ultimi adempiano i requisiti di cui all’allegato 10.
+- 8. L’etichettatura dei prodotti deve indicare chiaramente se sono destinati all’alimentazione degli animali o ad altri scopi. Se una determinata partita di un prodotto è dichiarata non destinata all’alimentazione degli animali, questa dichiarazione non può essere in seguito modificata da un operatore in una fase successiva della filiera.
+- 9. Per l’etichettatura delle materie prime per alimenti per animali devono essere utilizzate, laddove disponibili, le denominazioni menzionate nell’allegato 1.4.
+
+## Controllo della qualità
+
+- 1. Se del caso, deve essere designata una persona qualificata quale responsabile del controllo della qualità.
+- 2. Le imprese nel settore dell’alimentazione animale devono, quale parte del loro sistema di controllo della qualità, avere accesso a un laboratorio dotato di personale e attrezzature adeguati.
+- 3. Deve essere predisposto per scritto e attuato un piano del controllo della qualità che preveda, in particolare, il controllo dei punti critici del processo di fabbricazione, le procedure e le frequenze di campionatura, i metodi di analisi e la loro frequenza, il rispetto delle specifiche – e la destinazione in caso di non conformità – dalle materie prime ai prodotti finali.
+- 4. Per garantire la rintracciabilità, il produttore deve provvedere a una documentazione sulle materie prime utilizzate nel prodotto finale. Tale documentazione deve essere tenuta a disposizione dell’autorità competente, almeno per un periodo commisurato all’uso per il quale i prodotti sono immessi sul mercato. Inoltre, devono essere prelevati campioni degli ingredienti e di ciascuna partita di prodotto fabbricato e immesso sul mercato o di ciascuna porzione specifica di produzione (in caso di produzione continua) in quantità sufficiente secondo una procedura prestabilita dal fabbricante e conservati per assicurare la rintracciabilità (su base regolare in caso di fabbricazione per il fabbisogno esclusivo del produttore). I campioni sono sigillati ed etichettati in modo da essere facilmente identificabili; essi devono essere conservati in condizioni tali da escludere un cambiamento anomalo della loro composizione o un’adulterazione. I campioni devono essere tenuti a disposizione delle autorità competenti almeno per un periodo commisurato all’uso per il quale gli alimenti per animali sono immessi sul mercato. Nel caso di alimenti per animali da compagnia, il fabbricante deve conservare soltanto campioni del prodotto finito.
+
+## Monitoraggio della diossina per oli, grassi e prodotti derivati
+
+- 1. Gli operatori del settore dell’alimentazione animale che immettono sul mercato grassi, oli o prodotti da essi derivati destinati all’alimentazione animale devono fare analizzare tali prodotti presso laboratori accreditati per il tenore di diossine e PCB diossina-simili, in conformità dei procedimenti e dei metodi di cui all’allegato 9.
+- 2. A integrazione del sistema di «analisi dei rischi e controllo dei punti critici» (HACCP) dell’operatore del settore dell’alimentazione animale, le analisi di cui al numero 1 devono essere effettuate almeno con le seguenti frequenze (se non meglio precisato, una partita di prodotti da analizzare non deve superare le 1000 tonnellate):
+- 2.1 Operatori del settore dell’alimentazione animale che trasformano grassi e oli vegetali greggi
+- 2.1.1 Deve essere analizzato il 100 per cento delle partite dei prodotti derivati da oli e grassi vegetali, ad eccezione di glicerina, lecitina, gomme e prodotti di cui al numero 2.1.2.
+- 2.1.2 Devono essere analizzati e documentati nell’ambito del sistema HACCP gli oli acidi di raffinazione chimica, le paste di saponificazione (soapstocks), i coadiuvanti di filtrazione utilizzati, la terra decolorante esausta e le partite in entrata di olio di cocco greggio.
+- 2.2 Operatori del settore dell’alimentazione animale che producono grassi animali, compresi i trasformatori di grassi animali
+- 2.2.1 Deve essere effettuata un’analisi rappresentativa ogni 5000 tonnellate e almeno un’analisi rappresentativa all’anno del grasso animale e dei prodotti da esso derivati della categoria 3 di cui all’articolo 7 dell’ordinanza del 25 maggio 2011[^59] concernente l’eliminazione dei sottoprodotti di origine animale (OESA), o provenienti da uno stabilimento riconosciuto del settore alimentare.
+- 2.3 Operatori del settore dell’alimentazione animale che producono olio di pesce
+- 2.3.1
+  Deve essere analizzato il 100 per cento delle partite di olio di pesce se ottenuto da:
+  - – prodotti derivati da olio di pesce diverso dall’olio di pesce raffinato;
+  - – prodotti della pesca per i quali non si dispone di dati storici di monitoraggio, di origine non specificata o provenienti dal mar Baltico;
+  - – sottoprodotti di origine ittica provenienti da stabilimenti di produzione di pesce destinato al consumo umano non riconosciuti in virtù della legislazione sulle derrate alimentari;
+  - – melù o menade.
+- 2.3.2 Deve essere analizzato il 100 per cento delle partite in uscita di prodotti derivati da olio di pesce diverso dall’olio di pesce raffinato.
+- 2.3.3 Deve essere effettuata un’analisi rappresentativa ogni 2000 tonnellate dell’olio di pesce non menzionato al numero 2.3.1.
+- 2.3.4 Deve essere analizzato e documentato secondo i principi generali HAACCP conformemente all’articolo 44 OsAlA l’olio di pesce decontaminato per mezzo di un trattamento ufficialmente riconosciuto.
+- 2.4 Industria oleochimica e del biodiesel
+- 2.4.1 Imprese dell’industria oleochimica che immettono alimenti per animali sul mercato
+- 2.4.1.1 Deve essere analizzato il 100 per cento delle partite in entrata di grassi animali non menzionati al numero 2.2 o 2.7, di olio di pesce non menzionato al numero 2.3 o 2.7, di oli e grassi recuperati dagli operatori del settore alimentare e di grassi e oli miscelati.
+- 2.4.1.2
+  Deve essere analizzato il 100 per cento delle partite di prodotti derivati da oli e grassi immessi sul mercato come alimenti per animali, ad eccezione di:
+  - – glicerina,
+  - – acidi grassi puri distillati da frazionamento,
+  - – prodotti di cui al numero 2.4.1.3.
+- 2.4.1.3 Devono essere analizzati e documentati nell’ambito del sistema HACCP gli acidi grassi greggi da frazionamento, gli acidi grassi esterificati con glicerolo, i mono- e digliceridi di acidi grassi, i sali di acidi grassi e le partite in entrata di olio di cocco greggio.
+- 2.4.2 Imprese dell’industria del biodiesel che immettono alimenti per animali sul mercato
+- 2.4.2.1 Deve essere analizzato il 100 per cento delle partite in entrata di grassi animali non menzionati al numero 2.2 o 2.7, di olio di pesce non menzionato al numero 2.3 o 2.7, di oli e grassi recuperati dagli operatori del settore alimentare, e di grassi e oli miscelati.
+- 2.4.2.2
+  Deve essere analizzato il 100 per cento delle partite dei prodotti derivati da oli e grassi immessi sul mercato come alimenti per animali, ad eccezione di:
+  - – glicerina,
+  - – acidi grassi puri distillati da frazionamento,
+  - – prodotti di cui al numero 2.4.2.3.
+- 2.4.2.3 Devono essere analizzati e documentati nell’ambito del sistema HACCP gli acidi grassi greggi da frazionamento, gli acidi grassi esterificati con glicerolo, i mono- e digliceridi di acidi grassi, i sali di acidi grassi e le partite in entrata di olio di cocco greggio.
+- 2.5 Stabilimenti di miscelazione dei grassi
+- 2.5.1
+  Deve essere analizzato il 100 per cento delle partite in entrata di olio di cocco greggio, di grassi animali non menzionati al numero 2.2 o 2.7, di olio di pesce non menzionato al numero 2.3 o 2.7, di oli e grassi recuperati dagli operatori del settore alimentare, di grassi e oli miscelati nonché di prodotti derivati da oli e grassi, ad eccezione di:
+  - – glicerina,
+  - – lecitina,
+  - – gomme,
+  - – prodotti menzionati al numero 2.5.2.
+- 2.5.2 Devono essere analizzati e documentati nell’ambito del sistema HACCP gli oli acidi di raffinazione chimica, gli acidi grassi greggi da frazionamento, gli acidi grassi puri distillati da frazionamento, i coadiuvanti di filtrazione, la terra decolorante e le paste di saponificazione (soapstocks), oppure
+- 2.5.3 deve essere analizzato il 100 per cento delle partite di grassi e oli miscelati destinati agli alimenti per animali.
+- L’operatore del settore dell’alimentazione animale dichiara all’autorità competente l’opzione da lui scelta.
+- 2.6 Produttori di alimenti composti per animali allevati, ad eccezione degli stabilimenti menzionati al numero 2.5
+- 2.6.1
+  Deve essere analizzato il 100 per cento delle partite in entrata di olio di cocco greggio, di grassi animali non menzionati al numero 2.2 o 2.7, di olio di pesce non menzionato al numero 2.3 o 2.7, di oli e grassi recuperati dagli operatori del settore alimentare, di grassi e oli miscelati e di prodotti derivati da oli e grassi, ad eccezione di:
+  - – glicerina,
+  - – lecitina,
+  - – gomme,
+  - – prodotti menzionati al numero 2.6.2.
+- 2.6.2 Devono essere analizzati e documentati nell’ambito del sistema HACCP gli acidi grassi di raffinazione chimica, gli acidi grassi greggi da frazionamento, gli acidi grassi puri distillati da frazionamento, i coadiuvanti di filtrazione, la terra decolorante e le paste di saponificazione (soapstocks).
+- 2.6.3 Deve essere analizzato l’1 per cento delle partite di alimenti composti per animali contenenti prodotti menzionati ai numeri 2.6.1 e 2.6.2.
+- 2.7 Importatori che immettono sul mercato alimenti per animali
+- 2.7.1
+  Deve essere analizzato il 100 per cento delle partite importate di olio di cocco greggio, di grassi animali, di olio di pesce, di oli e grassi recuperati dagli operatori del settore alimentare, di grassi e oli miscelati, di tocoferoli estratti dall’olio vegetale e di acetato di tocoferile da esso derivato nonché di prodotti derivati da oli e grassi, ad eccezione di:
+  - – glicerina,
+  - – lecitina,
+  - – gomme,
+  - – i prodotti di cui al numero 2.7.2.
+- 2.7.2 Devono essere analizzati e documentati nell’ambito del sistema HACCP gli acidi grassi di raffinazione chimica, gli acidi grassi greggi da frazionamento, gli acidi grassi puri distillati da frazionamento e le paste di saponificazione (soapstocks).
+- 3. I grassi e gli oli che sono stati raffinati attraverso un processo riconosciuto sufficiente per rispettare i valori massimi fissati nell’allegato 10 parte 1 (sezione V della direttiva 2002/32/CE[^60]) devono essere analizzati secondo i principi generali HACCP conformemente all’articolo 44 OsAlA.
+- 4. Se un operatore del settore dell’alimentazione animale dimostra che un invio omogeneo è più grande della dimensione massima della partita secondo il numero 2 e che è stato campionato in modo rappresentativo, i risultati dell’analisi del campione opportunamente estratto e sigillato saranno considerati accettabili.
+- 5. Ogni partita di prodotti analizzati conformemente al numero 2 deve essere accompagnata dalla prova documentale che tali prodotti o tutti i relativi componenti sono stati analizzati o inviati per l’analisi a un laboratorio accreditato secondo il numero 1, ad eccezione delle partite di prodotti di cui ai numeri 2.1.2, 2.2.1, 2.3.3, 2.3.4, 2.4.1.3, 2.4.2.3, 2.5.2, 2.6.2 e 2.7.2.
+- La prova dell’analisi deve collegare senza ambiguità la consegna e la partita o le partite analizzate. Tale collegamento va descritto nel sistema di rintracciabilità documentata in uso presso il fornitore. In particolare, quando la consegna è costituita da più di una partita o componente, la prova documentale da fornire deve riferirsi a ciascuno dei componenti della consegna. Nel caso in cui le analisi siano effettuate sul prodotto in uscita, la prova che il prodotto è stato analizzato è rappresentata dalla relazione analitica.
+- Ogni consegna di prodotti di cui al numero 2.2.1 o 2.3.2 deve essere accompagnata dalla prova che tali prodotti sono conformi ai requisiti di cui al numero 2.2.1 o 2.3.2. Se necessario, la prova dell’analisi della partita o delle partite consegnate deve essere inoltrata al destinatario quando l’operatore riceve i risultati dell’analisi dal laboratorio autorizzato.
+- 6. L’operatore del settore dell’alimentazione animale in possesso di una prova documentale che una partita di un prodotto o che tutti i componenti di una partita di un prodotto di cui al numero 2.6.2 che entrano nel suo stabilimento sono stati analizzati durante la fase di produzione, di trasformazione o di distribuzione è esentato dall’obbligo di analizzare la partita.
+- 7. Se tutte le partite in entrata di prodotti di cui al numero 2.6.1 che entrano in un processo di produzione sono state analizzate conformemente ai requisiti della presente ordinanza e se può essere assicurato che il processo di produzione, la manipolazione e lo stoccaggio non aumentano la contaminazione di diossina, l’operatore del settore dell’alimentazione animale è esentato dall’obbligo di far analizzare il prodotto in uscita e lo analizza invece in base al sistema HACCP.
+- 8. Se un operatore del settore dell’alimentazione animale affida a un laboratorio il compito di eseguire un’analisi conformemente al numero 1, egli deve chiedere al laboratorio di comunicare i risultati di tale analisi all’autorità competente del Paese in cui ha sede il laboratorio, nel caso in cui vengano superati i limiti per la diossina secondo l’allegato 10 parte 1 (sezione V n. 1 e 2 della direttiva 2002/32/CE[^61]).
+- Se un operatore del settore dell’alimentazione animale affida a un laboratorio che si trova in un Paese terzo il compito di eseguire l’analisi di cui al numero 1 deve informarne l’UFAG.
+
+## Stoccaggio e trasporto
+
+- 1. Gli alimenti per animali trasformati devono essere tenuti separati dai componenti delle materie prime e dagli additivi non trasformati per evitare una contaminazione incrociata degli alimenti per animali trasformati; si devono usare adeguati materiali di imballaggio.
+- 2. Gli alimenti per animali devono essere conservati e trasportati in appositi contenitori. Devono essere immagazzinati in posti all’uopo designati, adattati e mantenuti in ordine per assicurare buone condizioni di stoccaggio e accessibili solo alle persone autorizzate dagli imprenditori del settore dell’alimentazione animale.
+- 3. Gli alimenti per animali sono immagazzinati e trasportati in modo da essere facilmente identificabili per evitare confusioni o contaminazioni incrociate e prevenirne il deterioramento.
+- 4. I contenitori e le attrezzature usate per il trasporto, lo stoccaggio, la movimentazione, la manipolazione e la pesatura degli alimenti per animali devono essere tenuti puliti. Si devono introdurre programmi di pulitura e ridurre al minimo le tracce di detergenti e disinfettanti.
+- 5. Si devono ridurre al minimo e tenere sotto controllo le impurità per contenere l’invasione di parassiti.
+- 6. Se del caso, le temperature devono essere mantenute quanto più basse possibile per evitare la condensa e il deterioramento.
+- 7. Contenitori
+  - 7.1 I contenitori che devono servire per lo stoccaggio o il trasporto di grassi miscelati, oli di origine vegetale o prodotti da essi derivati destinati all’alimentazione animale non devono essere utilizzati per il trasporto o lo stoccaggio di prodotti diversi da questi, a meno che questi ultimi prodotti soddisfino i requisiti della presente ordinanza.
+  - 7.2 Essi devono essere tenuti separati da qualsiasi altro carico, laddove esista un rischio di contaminazione.
+  - 7.3 Nei casi in cui questo uso separato non sia possibile, è necessario pulire in modo efficiente, così da eliminare ogni traccia di prodotto, quei contenitori precedentemente utilizzati per prodotti non conformi ai requisiti dell’allegato 10.
+  - 7.4 In virtù delle disposizioni dell’allegato 4 numeri 21–24 OESA[^62] i grassi animali appartenenti alla categoria 3 destinati all’alimentazione animale devono essere immagazzinati e trasportati conformemente ai requisiti dell’OESA.
+
+## Documentazione
+
+- 1. Tutti gli operatori del settore dell’alimentazione animale, compresi coloro che fungono esclusivamente da intermediari commerciali senza mai detenere il prodotto nei loro locali, devono riportare in un registro i dati pertinenti compresi quelli relativi all’acquisto, alla produzione e alla vendita, per un’effettiva rintracciabilità dalla ricezione alla consegna, compresa l’esportazione fino alla destinazione finale.
+- 2.
+  Gli operatori del settore dell’alimentazione animale, a eccezione di quelli che fungono esclusivamente da intermediari commerciali senza mai detenere il prodotto nei loro locali, devono tenere in un registro:
+  - a. Documenti relativi al processo di fabbricazione e ai controlli
+  - Le imprese del settore dell’alimentazione animale devono disporre di un sistema di documentazione volto a definire e gestire il controllo dei punti critici nel processo di fabbricazione e a stabilire e attuare piani di controllo della qualità. Esse devono conservare i risultati dei relativi controlli. Tale documentazione deve essere conservata per consentire di rintracciare la storia della fabbricazione di ciascuna partita di prodotto, immessa sul mercato e di stabilire le responsabilità in caso di reclamo.
+  - b. Documenti relativi alla rintracciabilità, in particolare
+    - i.
+      per additivi di alimenti per animali:
+      - – natura e quantità degli additivi prodotti, rispettive date di fabbricazione e, se del caso, numero della partita o della porzione specifica di produzione, in caso di fabbricazione continua,
+      - – nome e indirizzo dello stabilimento cui gli additivi sono stati consegnati, natura e quantità degli additivi consegnati e, eventualmente, numero della partita o della porzione specifica di produzione, in caso di fabbricazione continua;
+    - ii.
+      per premiscele:
+      - – nome e indirizzo del produttore o dei fornitori di additivi, natura e quantità degli additivi utilizzati nonché, eventualmente, numero della partita o della porzione specifica di produzione, in caso di fabbricazione continua,
+      - – data di fabbricazione della premiscela e, eventualmente, numero della partita,
+      - – nome e indirizzo dello stabilimento cui le premiscele sono state consegnate, data della consegna e natura e quantità delle premiscele consegnate nonché, eventualmente, numero della partita;
+    - iii.
+      per alimenti composti per animali/materie prime:
+      - – nome e indirizzo del produttore o dei fornitori dell’additivo/ dell’alimento composto, natura e quantità della premiscela usata e, eventualmente, numero di partita,
+      - – nome e indirizzo dei fornitori delle materie prime e degli alimenti complementari per animali e data di consegna,
+      - – natura, quantità e composizione dell’alimento composto per animali,
+      - – natura e quantità delle materie prime o degli alimenti composti per animali fabbricati, unitamente alla data di fabbricazione e al nome e indirizzo dell’acquirente (ad esempio agricoltore, altri imprenditori del settore dell’alimentazione animale).
+
+## Reclami e ritiro dei prodotti
+
+- 1. Gli operatori del settore dell’alimentazione animale mettono in atto un sistema di registrazione e trattamento dei reclami.
+- 2. Essi introducono, ove necessario, un sistema per il rapido ritiro dei prodotti immessi nel circuito di distribuzione. Devono stabilire per scritto la destinazione dei prodotti ritirati che, prima di essere reimmessi sul mercato devono essere sottoposti a un nuovo controllo della qualità.
+
+[^1]: Nuovo testo giusta il n. I dell’O del DEFR del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6401).
+[^2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^3]: RS 916.307
+[^4]: Nuovo testo giusta il n. I dell’O del DEFR del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1739).
+[^5]: Introdotto dal n. I dell’O del DEFR del 15 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1739).
+[^6]: Nuova espr. giusta il n. I dell’O del DEFR del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1621). Di detta mod. é tenuto conto in tutto il presente testo.
+[^7]: Nuovo testo giusta il n. I dell’O del DEFR del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1621).
+[^8]: Nuovo testo giusta il n. I dell’O del DEFR del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6401).
+[^9]: RS 916.441.22
+[^10]: [RU 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 5217 all. n. 7, 2007 4477 V n. 21, 2008 3663, 2009 2853, 2010 381 2511]
+[^11]: Abrogato dal n. I dell’O del DEFR del 16 set. 2016, con effetto dal 1° nov. 2016 (RU 2016 3351).
+[^12]: Introdotto dal n. I dell’O del DEFR del 31 ott. 2012 (RU 2012 6401). Abrogato dal n. I dell’O del DEFR del 16 set. 2016, con effetto dal 1° nov. 2016 (RU 2016 3351).
+[^13]: Introdotto dal n. I dell’O del DEFR del 21 mag. 2014 (RU 2014 1621). Abrogato dal n. I dell’O del DEFR del 16 set. 2016, con effetto dal 1° nov. 2016 (RU 2016 3351).
+[^14]: Introdotto dal n. I dell’O del DEFR del 20 mag. 2015 (RU 2015 1793). Abrogato dal n. I dell’O del DEFR del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4453).
+[^15]: Introdotto dal n. I dell’O del DEFR del 16 set. 2016 (RU 2016 3351). Abrogato dal n. I dell’O del DEFR del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3623).
+[^16]: Introdotto dal n. I dell’O del DEFR del 18 ott. 2017 (RU 2017 6421). Abrogato dal n. I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5571).
+[^17]: Introdotto dal n. I dell’O del DEFR del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4453).
+[^18]: Introdotto dal n. I dell’O del DEFR del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3623).
+[^19]: Introdotto dal n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5571).
+[^20]: Regolamento (UE) n. 68/2013 della Commissione del 16 gennaio 2013 concernente il catalogo delle materie prime per mangimi, GU L 29 del 30.1.2013, pag. 3; modificato da ultimo dal regolamento (UE) 2017/1017, GU L 159 del 21.6.2017, pag. 48.
+[^21]: Per kg di alimenti d’allattamento.
+[^22]: Al massimo 100 mg/kg da soli o in combinazione con E 310, E 311 e E 312.
+[^23]: Al massimo 150 mg/kg da soli o in combinazione con E 320, E 321 e E 324.
+[^24]: Al massimo 150 mg/kg da soli o in combinazione con E 320, E 321 e E 324.
+[^25]: Al massimo 150 mg/kg, da soli o in miscela con E 320, E 321 e E 324.
+[^26]: Foraggi facili da insilare: > 3 % di carboidrati solubili nella sostanza fresca (p.es. pianta intera di mais, loglio, bromo o polpa di barbabietola da zucchero).
+[^27]: Foraggi facili da insilare: > 3 % di carboidrati solubili nella sostanza fresca (p.es. pianta intera di mais, loglio, bromo o polpa di barbabietola da zucchero).
+[^28]: Foraggi facili da insilare: > 3 % di carboidrati solubili nella sostanza fresca (p.es. pianta intera di mais, loglio, bromo o polpa di barbabietola da zucchero).
+[^29]: Foraggio facile da insilare: > 3 % di carboidrati solubili in materiale fresco. Foraggio moderatamente difficile da insilare: 1,5–3,0 % di carboidrati solubili in materiale fresco.
+[^30]: 1 U è l’attività enzimatica che libera 1 μmol di acido tricarballilico al minuto da 100 μΜ di fumonisina B1 in un tampone di 20 mM Tris-Cl a pH 8,0 con 0,1 mg/ml di seroalbumina bovina a 30 °C.
+[^31]: 1 U è l’attività enzimatica che libera 1 μmol di acido tricarballilico al minuto da 100 μΜ di fumonisina B1 in un tampone di 20 mM Tris-Cl a pH 8,0 con 0,1 mg/ml di seroalbumina bovina a 30 °C.
+[^32]: Altri additivi tecnologici: Riduzione dei fattori antinutrizionali nella soia.
+[^33]: i) sostanze che conferiscono o restituiscono colore agli alimenti per animali; ii) sostanze che, se somministrate agli animali, conferiscono colore agli alimenti di origine animale; iii) sostanze che influiscono favorevolmente sul colore di pesci o uccelli ornamentali.
+[^34]: Separatamente o con altri carotenoidi e xantofille (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
+[^35]: Separatamente o con altri carotenoidi e xantofille (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
+[^36]: Separatamente o con altri carotenoidi e xantofille (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
+[^37]: Separatamente o con altri carotenoidi e xantofille (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
+[^38]: Separatamente o con altri carotenoidi e xantofille (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
+[^39]: 1,38 mg di astaxantina dimetildisuccinato equivale a 1mg di astaxantina.
+[^40]: La Farmacopea europea è disponibile in tedesco e francese sul sito delle pubblicazioni federali www.bundespublikationen.admin.ch o presso l’Ufficio federale delle costruzioni e della logistica, Ordinazione di pubblicazioni, 3003 Berna.
+[^41]: La Farmacopea europea è disponibile in tedesco e francese sul sito delle pubblicazioni federali www.bundespublikationen.admin.ch o presso l’Ufficio federale delle costruzioni e della logistica, Ordinazione di pubblicazioni, 3003 Berna.
+[^42]: La Farmacopea europea è disponibile in tedesco e francese sul sito delle pubblicazioni federali www.bundespublikationen.admin.ch o presso l’Ufficio federale delle costruzioni e della logistica, Ordinazione di pubblicazioni, 3003 Berna.
+[^43]: La Farmacopea europea è disponibile in tedesco e francese sul sito delle pubblicazioni federali www.bundespublikationen.admin.ch o presso l’Ufficio federale delle costruzioni e della logistica, Ordinazione di pubblicazioni, 3003 Berna.
+[^44]: Direttiva 2008/38/CE della Commissione, del 5 marzo 2008, che stabilisce un elenco degli usi previsti per gli alimenti per animali destinati a particolari fini nutrizionali, GU L 62 del 6.3.2008, pag. 9; modificata da ultimo dal regolamento (UE) 1123/2014, GU L 304 del 22.10.2014, pag. 81.
+[^45]: Il termine «acque di scarico» non si riferisce alle «acque di lavorazione», ossia alle acque provenienti da condutture indipendenti nell’industria di produzione di derrate alimentari e alimenti per animali; se queste condutture sono alimentate con acqua, essa non può essere utilizzata negli alimenti per animali, a meno che si tratti di acque salubri e pulite.
+[^46]: RS 916.441.22
+[^47]: Se devono essere sottoposti a controlli solo determinati prodotti con lo stesso codice NC e quest’ultimo non è ulteriormente suddiviso nella nomenclatura delle merci, allo stesso si aggiunge la dicitura «ex» (per esempio «ex10 06 30»: dovrebbe essere valido solo per il riso basmati destinato esclusivamente al consumo umano).
+[^48]: Regolamento di esecuzione (UE) 2019/1715 della Commissione del 30 settembre 2019 che stabilisce norme per il funzionamento del sistema per il trattamento delle informazioni per i controlli ufficiali e dei suoi elementi di sistema, versione della GU L 261 del 14.10.2019, pag. 37.
+[^49]: Regolamento (CE) n. 429/2008 della Commissione del 25 apr. 2008 sulle modalità di applicazione del regolamento (CE) n. 1831/2003 del Parlamento europeo e del Consiglio per quanto riguarda la preparazione e la presentazione delle domande e la valutazione e l’autorizzazione di additivi per mangimi, GU. L 133 del 22.5.2008, pag. 1.
+[^50]: Le tolleranze sono espresse in valore assoluto (valore che deve essere sottratto dal/aggiunto al tenore dichiarato) o relativo, seguito dal simbolo «%» (percentuale che deve essere applicata al tenore dichiarato per calcolare la deviazione accettabile).
+[^51]: Questi valori si applicano se non diversamente prescritto da un metodo ufficiale.
+[^52]: Questi valori si applicano se non diversamente prescritto da un metodo ufficiale.
+[^53]: Nel presente punto, 1 unità corrisponde a 1 mg, 1000 UI (unità internazionali), 1 × 109 UFC (unità formanti colonie) o 100 unità di attività dell’enzima dell’additivo per alimento per animale corrispondente per kg di alimento per animale, a seconda dei casi.
+[^54]: Regolamento (CE) n. 1831/2003 del Parlamento europeo e del Consiglio, del 22 settembre 2003, sugli additivi destinati all’alimentazione animale, GU L 268 del 18.10.2003, pag. 29; modificato da ultimo dal regolamento (UE) 2015/2294 della Commissione del 9 dicembre 2015, GU L 324 del 10.12.2015, pag. 3.
+[^55]: In tedesco «analytische Bestandteile» può essere sostituito da «Inhaltsstoffe».
+[^56]: Regolamento (CE) n. 152/2009 della Commissione, del 27 gennaio 2009, che fissa i metodi di campionamento e d’analisi per i controlli ufficiali degli alimenti per animali, GU L 54 del 26.2.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2017/771, GU L 115 del 04.05.2017, pag. 22.
+[^57]: Direttiva 2002/32/CE del Parlamento europeo e del Consiglio del 7 maggio 2002 relativa alle sostanze indesiderabili nell’alimentazione degli animali, GU L 140 del 30.5.2002, pag. 10; modificata da ultimo dal regolamento (UE) 2019/1869, GU L 289 del 8.11.2019, pag. 32.
+[^58]: RS 817.021.23
+[^59]: RS 916.441.22
+[^60]: Cfr. nota a piè di pagina relativa all’all. 10 parte 1.
+[^61]: Cfr. nota a piè di pagina relativa all’all. 10 parte 1.
+[^62]: RS 916.441.22
