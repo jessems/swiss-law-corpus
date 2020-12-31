@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "121.1"
 title: "Grossratsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.1/versions/6712/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/121.1/versions/6752/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4520"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Grossratsgesetz
 
 (GRG)
 
-vom 06.09.2006 (Fassung in Kraft getreten am 01.01.2020)
+vom 06.09.2006 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -542,7 +542,8 @@ beschliesst:
 - a) die Kantonsverfassung;
 - b) die Gesetzgebung über den Grossen Rat;
 - c) die Gesetzgebung über die Ausübung der politischen Rechte;
-- d) der Parlamentsleitfaden.
+- d) der Parlamentsleitfaden;
+- e) die Gesetzgebung über die Politikfinanzierung.
 
 <sup>2</sup> Die Mitglieder des Grossen Rates erhalten von Amtes wegen die gedruckte Fassung des Amtlichen Tagblatts der Sitzungen des Grossen Rates. Wenn sie darauf verzichten wollen, teilen sie dies dem Sekretariat mit.
 
@@ -2036,6 +2037,7 @@ beschliesst:
 | 15.11.2017 | Art. A1-2 | geändert | 01.01.2018 | 2017_095 |
 | 15.11.2017 | Art. A1-3 | geändert | 01.01.2018 | 2017_095 |
 | 18.11.2020 | Art. A1-2 Abs. 1, b), 1. | geändert | 01.01.2020 | 2020_155 |
+| 16.12.2020 | Art. 51 Abs. 1, e) | eingefügt | 01.01.2021 | 2020_193 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2051,6 +2053,7 @@ beschliesst:
 | Art. 23 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 31 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 34 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 51 Abs. 1, e) | eingefügt | 16.12.2020 | 01.01.2021 | 2020_193 |
 | Art. 55 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 56 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 59 | geändert | 11.09.2009 | 01.01.2010 | 2009_099 |
