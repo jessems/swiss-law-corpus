@@ -5,952 +5,424 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/123"
 title: "Ordonnance du 2 février 2000 sur la procédure d'approbation des plans d'installations électriques (OPIE)"
 short: "OPIE"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-123-20190601-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-123-20210101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur la procédure d’approbation des plans
-des installations électriques
-
 734.25
+
+Ordonnance<br>sur la procédure d’approbation des plans des installations électriques
 
 (OPIE)
-du 2 février 2000 (Etat le 1er juin 2019)
+
+du 2 février 2000 (Etat le 1<sup>er</sup> janvier 2021)
 
 Le Conseil fédéral suisse,
-vu les art. 3, 4, al. 3, 15e, al. 2, 15f, al. 3, 15g, al. 3, 15h, al. 3, 15k, 16, al. 7, et
-16abis, al. 2, de la loi du 24 juin 1902 sur les installations électriques1,2
+
+vu les art. 3, 4, al. 3, 15*e*, al. 2, 15*f*, al. 3, 15*g*, al. 3, 15*h*, al. 3, 15*k*, 16, al. 7, et 16*a*<sup>bis</sup>, al. 2, de la loi du 24 juin 1902 sur les installations électriques[^1],[^2]
+
 arrête:
 
-Section 1
+# Section 1 Objet et champ d’application
 
-Objet et champ d’application
+###### Art. 1
 
-Art. 1
-1 La présente ordonnance régit:
+<sup>1</sup>
 
-a.
+La présente ordonnance régit:
 
-la réalisation de la procédure de plan sectoriel pour les lignes d’une tension
-nominale égale ou supérieure à 220 kV qui ont un effet considérable sur
-l’aménagement du territoire et sur l’environnement;
+- a. la réalisation de la procédure de plan sectoriel pour les lignes d’une tension nominale égale ou supérieure à 220 kV qui ont un effet considérable sur l’aménagement du territoire et sur l’environnement;
+- b. la détermination des zones réservées et des alignements;
+- c.
+  la procédure d’approbation des plans relative à l’établissement ou à la modification:
+  - 1. des installations à haute tension,
+  - 2. des installations de production d’énergie d’une puissance supérieure à 30 kVA reliées à un réseau de distribution,
+  - 3. des installations électriques à courant faible, pour autant qu’elles soient soumises à l’approbation obligatoire en vertu de l’art. 8*a*, al. 1, de l’ordonnance du 30 mars 1994 sur les installations électriques à courant faible[^3].[^4]
 
-b.
+<sup>2</sup> Elle est applicable dans son intégralité à l’établissement et à la modification des réseaux de distribution à basse tension situés dans des aires de protection au sens du droit fédéral ou cantonal. Les autres installations à basse tension sont approuvées par l’Inspection fédérale des installations à courant fort (inspection) lors des contrôles réguliers. À cet effet, les propriétaires mettent à jour continuellement les plans et les dossiers.
 
-la détermination des zones réservées et des alignements;
+<sup>3</sup>
 
-c.
+Elle n’est pas applicable à l’établissement ou à la modification:
 
-la procédure d’approbation des plans relative à l’établissement ou à la modification:
-1. des installations à haute tension,
-2. des installations de production d’énergie d’une puissance supérieure à
-30 kVA reliées à un réseau de distribution,
-3. des installations électriques à courant faible, pour autant qu’elles soient
-soumises à l’approbation obligatoire en vertu de l’art. 8a, al. 1, de
-l’ordonnance du 30 mars 1994 sur les installations électriques à courant
-faible3.4
+- a. des installations définies à l’art. 2 de l’ordonnance du 6 septembre 1989 sur les installations électriques à basse tension[^5], pour autant qu’il ne s’agisse pas d’installations relevant de l’al. 1, let. b;
+- b. des matériels définis à l’art. 1, al. 1, de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension[^6];
+- c. des matériels définis à l’art. 1, al. 1, de l’ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles[^7].
 
-2 Elle est applicable dans son intégralité à l’établissement et à la modification des
-réseaux de distribution à basse tension situés dans des aires de protection au sens du
-droit fédéral ou cantonal. Les autres installations à basse tension sont approuvées par
-l’Inspection fédérale des installations à courant fort (inspection) lors des contrôles
-réguliers. A cet effet, les propriétaires mettent à jour continuellement les plans et les
-dossiers.
+<sup>4</sup> Les installations électriques destinées exclusivement ou principalement à l’exploitation de lignes de chemins de fer ou de trolleybus sont régies par l’ordonnance du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires[^8].
 
-RO 2000 734
-1
-RS 734.0
-2
-Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1367).
-3
-RS 734.1
-4
-Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1367).
+# Section 1a[^9] Procédure de plan sectoriel
 
-1
+###### Art. 1a[^10] Examen de l’obligation de fixer un projet dans un plan sectoriel
 
-734.25
+<sup>1</sup> L’Office fédéral de l’énergie (OFEN) vérifie si un projet concernant une ligne d’une tension nominale égale ou supérieure à 220 kV doit être fixé dans un plan sectoriel (obligation de fixer un projet dans un plan sectoriel). Cet examen est réalisé d’office ou sur demande de l’inspection ou du requérant. L’OFEN peut demander à ce dernier les documents appropriés.
 
-Installations électriques
+<sup>2</sup> Il compare la situation actuelle et celle qui est prévue pour évaluer l’impact du projet sur l’aménagement du territoire et sur l’environnement.
 
-3 Elle n’est pas applicable à l’établissement ou à la modification:
+<sup>3</sup> S’il constate que le projet n’a pas d’effet considérable sur l’aménagement du territoire et sur l’environnement, il indique au requérant que le projet n’est pas soumis à l’obligation d’être fixé dans un plan sectoriel. Dans le cas contraire, il examine s’il existe des motifs de déroger à cette obligation et si la procédure de plan sectoriel doit être engagée.
 
-a.
+###### Art. 1b[^11] Exceptions à l’obligation de fixer un projet dans un plan sectoriel et procédure
 
-des installations définies à l’art. 2 de l’ordonnance du 6 septembre 1989 sur
-les installations électriques à basse tension5, pour autant qu’il ne s’agisse pas
-d’installations relevant de l’al. 1, let. b;
+<sup>1</sup>
 
-b.
+Les projets suivants concernant des lignes d’une tension nominale égale ou supérieure à 220 kV peuvent être approuvés sans être fixés dans un plan sectoriel si les dispositions de l’ordonnance du 23 décembre 1999 sur la protection contre le rayonnement non ionisant (ORNI)[^12] peuvent vraisemblablement être respectées et si les possibilités d’adjonction à d’autres lignes ou à d’autres infrastructures ont été exploitées:
 
-des matériels définis à l’art. 1, al. 1, de l’ordonnance du 9 avril 1997 sur les
-matériels électriques à basse tension6;
+- a. création de nouvelles lignes ne dépassant pas cinq kilomètres, dans la mesure où elles ne portent pas atteinte aux objectifs des aires protégées au sens du droit fédéral ou du droit cantonal;
+- b. remplacement, modification ou développement de lignes, dans la mesure où leur tracé n’est pas déplacé ou l’est sur une longueur ne dépassant pas cinq kilomètres et les conflits relatifs aux objectifs des aires protégées au sens du droit fédéral ou du droit cantonal peuvent être aplanis par des mesures de substitution;
+- c. projets dont les lignes sont réalisées sur au moins 80 % de leur longueur à l’aide de câbles dans des installations existantes ou prescrites par les autorités, telles que des routes, des tunnels ou des galeries souterraines;
+- d. projets pour lesquels le requérant démontre, à l’aide d’explications techniques, économiques et relatives à l’aménagement du territoire ainsi qu’au droit de l’environnement, qu’aucune autre variante ne saurait être privilégiée.
 
-c.
+<sup>2</sup> L’OFEN consulte les services compétents de la Confédération et des cantons concernés au sujet des documents remis par le requérant. Il peut également consulter des organisations nationales de protection de l’environnement. Après examen des prises de position reçues, l’OFEN décide si une procédure de plan sectoriel doit être menée.
 
-des matériels définis à l’art. 1, al. 1, de l’ordonnance du 2 mars 1998 sur les
-appareils et les systèmes de protection destinés à être utilisés en atmosphères
-explosibles7.
+###### Art. 1c[^13] Information préalable
 
-4 Les installations électriques destinées exclusivement ou principalement à l’exploi-
+Un projet qui est vraisemblablement assujetti à l’obligation d’être fixé dans un plan sectoriel et dont la nécessité a été confirmée par la Commission fédérale de l’électricité (art. 22, al. 2<sup>bis</sup>, de la loi du 23 mars 2007 sur l’approvisionnement en électricité[^14]) ou qui est démontrée d’une autre manière peut être inscrit dans le plan sectoriel comme information préalable.
 
-tation de lignes de chemins de fer ou de trolleybus sont régies par l’ordonnance du
-2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires8.
+###### Art. 1d[^15] Préparation de la procédure de plan sectoriel
 
-Section 1a9 Procédure de plan sectoriel
-Art. 1a10
+<sup>1</sup>
 
-Examen de l’obligation de fixer un projet dans un plan sectoriel
+Avant de demander à l’OFEN de mener une procédure de plan sectoriel pour un projet soumis à une obligation correspondante, le requérant conclut avec les cantons concernés un accord de coordination qui règle notamment les points suivants:
 
-1 L’Office fédéral de l’énergie (OFEN) vérifie si un projet concernant une ligne
+- a. les objectifs de projet;
+- b. les compétences pour l’organisation des différentes étapes;
+- c. la participation et l’information des communes;
+- d. le calendrier des étapes prévues;
+- e. la procédure d’adaptation de la planification cantonale.
 
-d’une tension nominale égale ou supérieure à 220 kV doit être fixé dans un plan
-sectoriel (obligation de fixer un projet dans un plan sectoriel). Cet examen est réalisé
-d’office ou sur demande de l’inspection ou du requérant. L’OFEN peut demander à
-ce dernier les documents appropriés.
-2 Il compare la situation actuelle et celle qui est prévue pour évaluer l’impact du
+<sup>2</sup> Le requérant établit les documents permettant d’évaluer les zones de planification possibles. Il doit en ressortir que le potentiel d’optimisation et de conflit concernant l’aménagement du territoire a été établi par le requérant.
 
-projet sur l’aménagement du territoire et sur l’environnement.
-3 S’il constate que le projet n’a pas d’effet considérable sur l’aménagement du
+<sup>3</sup> Avec l’approbation des cantons concernés, le requérant peut également proposer une seule zone de planification dans les cas où la marge de manœuvre pour plusieurs zones de planification n’est pas considérée comme suffisante. Une telle proposition doit être motivée de manière détaillée.
 
-territoire et sur l’environnement, il indique au requérant que le projet n’est pas
-soumis à l’obligation d’être fixé dans un plan sectoriel. Dans le cas contraire, il
-examine s’il existe des motifs de déroger à cette obligation et si la procédure de plan
-sectoriel doit être engagée.
+###### Art. 1e[^16] Initialisation de la procédure de plan sectoriel
 
-5
+<sup>1</sup> Le requérant demande à l’OFEN de mener la procédure de plan sectoriel.
 
-6
+<sup>2</sup>
 
-7
-8
-9
-10
+Les documents suivants doivent être joints à la demande:
 
-2
+- a. une justification du projet et des informations sur sa nécessité;
+- b. l’accord de coordination et les documents énoncés à l’art. 1*d*.
 
-[RO 1989 1834, 1992 2499 art. 15 ch. 1, 1997 1008 annexe ch. 3, 1998 54 annexe ch. 4,
-1999 704 ch. II 20, 2000 762 ch. I 4. RO 2002 128 art. 43]. Voir actuellement l’O du
-7 nov. 2001 (RS 734.27).
-[RO 1997 1016, 2000 734 art. 19 ch. 2 762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243
-annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 1 2749 ch. I 1, 2013 3509 annexe ch. 2.
-RO 2016 105 art. 29]. Voir actuellement l’O du 25 nov. 2015 (RS 734.26).
-[RO 1998 963, 2007 4477 ch. IV 26, 2010 2583 annexe 4 ch. II 2 2749 ch. I 2, 2013 3509
-annexe ch. 4. RO 2016 143 art. 23]. Voir actuellement l’O du 25 nov. 2015 (RS 734.6).
-RS 742.142.1
-Introduite par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009
-(RO 2009 3507).
-Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1367).
+<sup>3</sup> L’OFEN transmet les documents aux offices représentés au sein de la Conférence de la Confédération pour l’organisation du territoire et leur demande d’émettre une première prise de position. Le délai pour ce faire est de deux mois.
 
-Procédure d’approbation des plans des installations électriques. O
+<sup>4</sup>
 
-Art. 1b11
+Après réception des prises de position, l’OFEN forme dans les deux mois un groupe d’accompagnement spécifique au projet, qui est composé de représentants des services et organisations suivants, chaque service ou organisation y disposant d’une voix:
 
-734.25
+- a. Office fédéral du développement territorial;
+- b. Office fédéral de l’environnement;
+- c. autres offices fédéraux concernés;
+- d. Commission fédérale de l’électricité;
+- e. inspection;
+- f. cantons concernés;
+- g. organisations nationales de protection de l’environnement;
+- h. requérant.
 
-Exceptions à l’obligation de fixer un projet dans un plan sectoriel et
-procédure
+###### Art. 1f[^17] Détermination de la zone de planification
 
-1 Les projets suivants concernant des lignes d’une tension nominale égale ou supé-
+<sup>1</sup> L’OFEN transmet au groupe d’accompagnement les documents sur la zone de planification en vue d’une prise de position. Il peut organiser une visite des zones de planification potentielles avec ledit groupe.
 
-rieure à 220 kV peuvent être approuvés sans être fixés dans un plan sectoriel si les
-dispositions de l’ordonnance du 23 décembre 1999 sur la protection contre le rayonnement non ionisant (ORNI)12 peuvent vraisemblablement être respectées et si les
-possibilités d’adjonction à d’autres lignes ou à d’autres infrastructures ont été exploitées:
-a.
+<sup>2</sup> Sur la base d’un examen d’ensemble, le groupe d’accompagnement recommande une zone de planification à l’OFEN dans les deux mois suivant la réception de tous les documents nécessaires. La zone de planification doit être suffisamment grande pour permettre l’élaboration de plusieurs corridors de planification.
 
-création de nouvelles lignes ne dépassant pas cinq kilomètres, dans la mesure où elles ne portent pas atteinte aux objectifs des aires protégées au sens
-du droit fédéral ou du droit cantonal;
+<sup>3</sup> L’OFEN établit le projet de la fiche d’objet et son rapport sur la zone de planification en s’appuyant sur la recommandation du groupe d’accompagnement et ouvre la procédure de consultation et de participation en vertu de l’art. 19 de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire (OAT)[^18].
 
-b.
+<sup>4</sup> Après avoir remanié le projet de la fiche d’objet et son rapport, l’OFEN mène une procédure de consultation des offices. Dans les deux mois suivant la clôture de cette procédure, il demande au Conseil fédéral de déterminer la zone de planification.
 
-remplacement, modification ou développement de lignes, dans la mesure où
-leur tracé n’est pas déplacé ou l’est sur une longueur ne dépassant pas
-cinq kilomètres et les conflits relatifs aux objectifs des aires protégées au
-sens du droit fédéral ou du droit cantonal peuvent être aplanis par des mesures de substitution;
+<sup>5</sup> Dans les cas visés à l’art. 1*d*, al. 3, et en cas de réponse unanime des membres du groupe d’accompagnement, l’OFEN peut renoncer à la détermination formelle de la zone de planification et communiquer cette dernière directement au requérant.
 
-c.
+###### Art. 1g[^19] Détermination du corridor de planification
 
-projets dont les lignes sont réalisées sur au moins 80 % de leur longueur à
-l’aide de câbles dans des installations existantes ou prescrites par les autorités, telles que des routes, des tunnels ou des galeries souterraines;
+<sup>1</sup> En règle générale, le requérant élabore au moins deux corridors de planification avec la participation des cantons concernés et fournit les documents nécessaires à l’OFEN.
 
-d.
+<sup>2</sup> L’OFEN transmet les documents complets au groupe d’accompagnement dans les 30 jours suivant leur réception. Il peut organiser une visite des corridors de planification potentiels avec ledit groupe.
 
-projets pour lesquels le requérant démontre, à l’aide d’explications techniques, économiques et relatives à l’aménagement du territoire ainsi qu’au
-droit de l’environnement, qu’aucune autre variante ne saurait être privilégiée.
+<sup>3</sup> Dans un délai de deux mois à compter de la réception de tous les documents nécessaires, le groupe d’accompagnement recommande à l’OFEN, sur la base d’un examen d’ensemble, un corridor de planification et la technologie de transport à utiliser, telle qu’une ligne aérienne ou une ligne souterraine.
 
-2 L’OFEN
+<sup>4</sup> L’OFEN établit le projet de la fiche d’objet et son rapport sur le corridor de planification et la technologie de transport à utiliser en s’appuyant sur la recommandation du groupe d’accompagnement et ouvre la procédure de consultation et de participation en vertu de l’art. 19 OAT[^20].
 
-consulte les services compétents de la Confédération et des cantons
-concernés au sujet des documents remis par le requérant. Il peut également consulter
-des organisations nationales de protection de l’environnement. Après examen des
-prises de position reçues, l’OFEN décide si une procédure de plan sectoriel doit être
-menée.
-Art. 1c13
+<sup>5</sup>
 
-Information préalable
+Après avoir remanié le projet de la fiche d’objet et son rapport, l’OFEN mène une procédure de consultation des offices. Dans les deux mois suivant la clôture de cette procédure, il demande la détermination du corridor de planification et de la technologie de transport à utiliser:
 
-Un projet qui est vraisemblablement assujetti à l’obligation d’être fixé dans un plan
-sectoriel et dont la nécessité a été confirmée par la Commission fédérale de
-l’électricité (art. 22, al. 2bis, de la loi du 23 mars 2007 sur l’approvisionnement en
-électricité14) ou qui est démontrée d’une autre manière peut être inscrit dans le plan
-sectoriel comme information préalable.
+- a. au Conseil fédéral dans les cas ressortant de l’art. 21, al. 1, OAT;
+- b. au DETEC dans les cas ressortant de l’art. 21, al. 4, OAT.
 
-11
-12
-13
-14
+# Section 2 Procédure d’approbation des plans
 
-Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I
-de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-RS 814.710
-Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I
-de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-RS 734.7
+###### Art. 2 Dossiers à l’appui de la demande
 
-3
+<sup>1</sup>
 
-734.25
+Les dossiers de demande soumis à l’approbation de l’inspection doivent contenir toutes les indications nécessaires à l’appréciation du projet, en particulier celles qui concernent:[^21]
 
-Installations électriques
+- a.[^22] l’exploitant, l’emplacement, le genre et la conception de l’installation projetée, ainsi que sa situation par rapport aux installations existantes;
+- b. les raisons du projet;
+- c. tous les aspects liés à la sécurité;
+- d. les interactions éventuelles avec d’autres installations ou objets;
+- e. l’incidence sur l’environnement et le paysage;
+- f. le respect des exigences de l’aménagement du territoire, en particulier des plans directeurs et des plans d’affectation cantonaux;
+- g.[^23] le résultat des investigations sur la nécessité de mener une procédure de plan sectoriel et, le cas échéant, le résultat de cette procédure.
 
-Art. 1d15
+<sup>1bis</sup> Si les projets concernent un premier raccordement ou un raccordement plus performant au réseau électrique des biens-fonds ou des groupes d’habitations situés en dehors de la zone à bâtir, une décision du canton entrée en force qui autorise le raccordement doit être jointe aux documents.[^24]
 
-Préparation de la procédure de plan sectoriel
+<sup>1ter</sup> Si des expropriations sont nécessaires, il faut compléter la demande par les documents visés à l’art. 28 de la loi fédérale du 20 juin 1930 sur l’expropriation[^25].[^26]
 
-1 Avant de demander à l’OFEN de mener une procédure de plan sectoriel pour un
+<sup>2</sup> L’inspection édicte des directives précisant la nature, la présentation, la teneur et le nombre des documents qui doivent lui être soumis.
 
-projet soumis à une obligation correspondante, le requérant conclut avec les cantons
-concernés un accord de coordination qui règle notamment les points suivants:
-a.
+<sup>3</sup> Au besoin, elle peut exiger des documents supplémentaires, notamment la preuve que les matériels utilisés dans la construction de l’installation sont conformes aux règles techniques reconnues.
 
-les objectifs de projet;
+<sup>4</sup> À la demande des autorités chargées de l’approbation, le requérant soumet les documents qui ont servi à établir le dossier présenté.
 
-b.
+<sup>5</sup> Si une installation doit être réalisée ou modifiée d’après des plans acceptés antérieurement, l’auteur de la demande peut renvoyer aux anciens plans pour tous les aspects techniques.
 
-les compétences pour l’organisation des différentes étapes;
+###### Art. 3 Installations électriques à courant faible situées dans une zone d’interactions avec des installations à courant fort
 
-c.
+<sup>1</sup> Les installations électriques à courant faible situées dans une zone d’interactions avec une installation à courant fort en projet doivent figurer dans les documents accompagnant le projet d’installation à courant fort.
 
-la participation et l’information des communes;
+<sup>2</sup> Si, à la suite de l’établissement d’une installation électrique à courant fort, l’approbation visée à l’art. 8*a*, al. 1, de l’ordonnance du 30 mars 1994 sur les installations électriques à courant faible[^27] doit être requise pour une installation à courant faible existante, les documents accompagnant le plan de l’installation électrique à courant fort doivent indiquer également quelles mesures sont prévues pour la protection de l’installation à courant faible.
 
-d.
+<sup>3</sup> Les exploitants d’installations à courant faible sont tenus de fournir gratuitement toutes les informations nécessaires à l’élaboration des documents accompagnant le plan.
 
-le calendrier des étapes prévues;
-
-e.
-
-la procédure d’adaptation de la planification cantonale.
-
-2 Le requérant établit les documents permettant d’évaluer les zones de planification
-
-possibles. Il doit en ressortir que le potentiel d’optimisation et de conflit concernant
-l’aménagement du territoire a été établi par le requérant.
-3 Avec l’approbation des cantons concernés, le requérant peut également proposer
-
-une seule zone de planification dans les cas où la marge de manœuvre pour plusieurs
-zones de planification n’est pas considérée comme suffisante. Une telle proposition
-doit être motivée de manière détaillée.
-Art. 1e16
-
-Initialisation de la procédure de plan sectoriel
-
-1 Le requérant demande à l’OFEN de mener la procédure de plan sectoriel.
-2 Les documents suivants doivent être joints à la demande:
-
-a.
-
-une justification du projet et des informations sur sa nécessité;
-
-b.
-
-l’accord de coordination et les documents énoncés à l’art. 1d.
-
-3 L’OFEN transmet les documents aux offices représentés au sein de la Conférence
-
-de la Confédération pour l’organisation du territoire et leur demande d’émettre une
-première prise de position. Le délai pour ce faire est de deux mois.
-4 Après réception des prises de position, l’OFEN forme dans les deux mois un
-
-groupe d’accompagnement spécifique au projet, qui est composé de représentants
-des services et organisations suivants, chaque service ou organisation y disposant
-d’une voix:
-
-15
-16
-
-4
-
-a.
-
-Office fédéral du développement territorial;
-
-b.
-
-Office fédéral de l’environnement;
-
-c.
-
-autres offices fédéraux concernés;
-
-d.
-
-Commission fédérale de l’électricité;
-
-e.
-
-inspection;
-
-f.
-
-cantons concernés;
-Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I
-de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1367).
-
-Procédure d’approbation des plans des installations électriques. O
-
-g.
-
-organisations nationales de protection de l’environnement;
-
-h.
-
-requérant.
-
-Art. 1f17
-
-734.25
-
-Détermination de la zone de planification
-
-1 L’OFEN transmet au groupe d’accompagnement les documents sur la zone de
-
-planification en vue d’une prise de position. Il peut organiser une visite des zones de
-planification potentielles avec ledit groupe.
-2 Sur la base d’un examen d’ensemble, le groupe d’accompagnement recommande
-
-une zone de planification à l’OFEN dans les deux mois suivant la réception de tous
-les documents nécessaires. La zone de planification doit être suffisamment grande
-pour permettre l’élaboration de plusieurs corridors de planification.
-3 L’OFEN établit le projet de la fiche d’objet et son rapport sur la zone de planification en s’appuyant sur la recommandation du groupe d’accompagnement et ouvre la
-procédure de consultation et de participation en vertu de l’art. 19 de l’ordonnance du
-28 juin 2000 sur l’aménagement du territoire (OAT)18.
-4 Après avoir remanié le projet de la fiche d’objet et son rapport, l’OFEN mène une
-
-procédure de consultation des offices. Dans les deux mois suivant la clôture de cette
-procédure, il demande au Conseil fédéral de déterminer la zone de planification.
-5 Dans les cas visés à l’art. 1d, al. 3, et en cas de réponse unanime des membres du
-groupe d’accompagnement, l’OFEN peut renoncer à la détermination formelle de la
-zone de planification et communiquer cette dernière directement au requérant.
-
-Art. 1g19
-
-Détermination du corridor de planification
-
-1 En règle générale, le requérant élabore au moins deux corridors de planification
-
-avec la participation des cantons concernés et fournit les documents nécessaires à
-l’OFEN.
-2 L’OFEN transmet les documents complets au groupe d’accompagnement dans les
-
-30 jours suivant leur réception. Il peut organiser une visite des corridors de planification potentiels avec ledit groupe.
-3 Dans un délai de deux mois à compter de la réception de tous les documents néces-
-
-saires, le groupe d’accompagnement recommande à l’OFEN, sur la base d’un examen d’ensemble, un corridor de planification et la technologie de transport à utiliser,
-telle qu’une ligne aérienne ou une ligne souterraine.
-4 L’OFEN établit le projet de la fiche d’objet et son rapport sur le corridor de plani-
-
-fication et la technologie de transport à utiliser en s’appuyant sur la recommandation
-du groupe d’accompagnement et ouvre la procédure de consultation et de participation en vertu de l’art. 19 OAT20.
-17
-18
-19
-20
-
-Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1367).
-RS 700.1
-Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1367).
-RS 700.1
-
-5
-
-734.25
-
-Installations électriques
-
-5 Après avoir remanié le projet de la fiche d’objet et son rapport, l’OFEN mène une
-
-procédure de consultation des offices. Dans les deux mois suivant la clôture de cette
-procédure, il demande la détermination du corridor de planification et de la technologie de transport à utiliser:
-a.
-
-au Conseil fédéral dans les cas ressortant de l’art. 21, al. 1, OAT;
-
-b.
-
-au DETEC dans les cas ressortant de l’art. 21, al. 4, OAT.
-
-Section 2
-
-Procédure d’approbation des plans
-
-Art. 2
-
-Dossiers à l’appui de la demande
-
-1 Les dossiers de demande soumis à l’approbation de l’inspection doivent contenir
-
-toutes les indications nécessaires à l’appréciation du projet, en particulier celles qui
-concernent:21
-a.22 l’exploitant, l’emplacement, le genre et la conception de l’installation projetée, ainsi que sa situation par rapport aux installations existantes;
-b.
-
-les raisons du projet;
-
-c.
-
-tous les aspects liés à la sécurité;
-
-d.
-
-les interactions éventuelles avec d’autres installations ou objets;
-
-e.
-
-l’incidence sur l’environnement et le paysage;
-
-f.
-
-le respect des exigences de l’aménagement du territoire, en particulier des
-plans directeurs et des plans d’affectation cantonaux;
-
-g.23 le résultat des investigations sur la nécessité de mener une procédure de plan
-sectoriel et, le cas échéant, le résultat de cette procédure.
-1bis Si les projets concernent un premier raccordement ou un raccordement plus
-performant au réseau électrique des biens-fonds ou des groupes d’habitations situés
-en dehors de la zone à bâtir, une décision du canton entrée en force qui autorise le
-raccordement doit être jointe aux documents.24
-2 L’inspection édicte des directives précisant la nature, la présentation, la teneur et le
-
-nombre des documents qui doivent lui être soumis.
-3 Au besoin, elle peut exiger des documents supplémentaires, notamment la preuve
-
-que les matériels utilisés dans la construction de l’installation sont conformes aux
-règles techniques reconnues.
-
-21
-22
-23
-24
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3509).
-Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3509).
-Introduite par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009
-(RO 2009 3507).
-Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1367).
-
-Procédure d’approbation des plans des installations électriques. O
-
-734.25
-
-4 A la demande des autorités chargées de l’approbation, le requérant soumet les
-
-documents qui ont servi à établir le dossier présenté.
-5 Si une installation doit être réalisée ou modifiée d’après des plans acceptés anté-
-
-rieurement, l’auteur de la demande peut renvoyer aux anciens plans pour tous les
-aspects techniques.
-Art. 3
-
-Installations électriques à courant faible situées dans une zone
-d’interactions avec des installations à courant fort
-
-1 Les installations électriques à courant faible situées dans une zone d’interactions
-
-avec une installation à courant fort en projet doivent figurer dans les documents
-accompagnant le projet d’installation à courant fort.
-2 Si,
-
-à la suite de l’établissement d’une installation électrique à courant fort,
-l’approbation visée à l’art. 8a, al. 1, de l’ordonnance du 30 mars 1994 sur les installations électriques à courant faible25 doit être requise pour une installation à courant faible existante, les documents accompagnant le plan de l’installation électrique
-à courant fort doivent indiquer également quelles mesures sont prévues pour la protection de l’installation à courant faible.
-3 Les exploitants d’installations à courant faible sont tenus de fournir gratuitement
-
-toutes les informations nécessaires à l’élaboration des documents accompagnant le
-plan.
-Art. 4
-
-Piquetage
+###### Art. 4 Piquetage
 
 L’inspection adopte des directives en matière de piquetage.
-Art. 5
 
-Procédure suivie par l’inspection
+###### Art. 5 Procédure suivie par l’inspection
 
-1 L’inspection
+<sup>1</sup> L’inspection ordonne la publication de la demande, organise la procédure d’opposition et recueille les avis des cantons et des autorités fédérales concernées.
 
-ordonne la publication de la demande, organise la procédure
-d’opposition et recueille les avis des cantons et des autorités fédérales concernées.
+<sup>2</sup> Elle évalue les avis reçus, recueille les preuves nécessaires et, le cas échéant, ordonne des visites des lieux. Elle oeuvre à concilier les vues des parties.
 
-2 Elle évalue les avis reçus, recueille les preuves nécessaires et, le cas échéant,
+<sup>3</sup> Elle peut renoncer à mener des négociations sur les oppositions si une conciliation entre les parties paraît vouée à l’échec.[^28]
 
-ordonne des visites des lieux. Elle oeuvre à concilier les vues des parties.
-3 Elle peut renoncer à mener des négociations sur les oppositions si une conciliation
+###### Art. 6[^29] Procédure menée par l’OFEN[^30]
 
-entre les parties paraît vouée à l’échec.26
-Art. 627
+<sup>1</sup> Si, dans un délai de six mois après réception des oppositions et des avis des cantons et des autorités fédérales concernées, aucun accord ne peut être trouvé entre les opposants et les autorités, l’inspection transmet le dossier, accompagné d’un rapport sur l’état de la procédure, à l’OFEN[^31] pour décision.
 
-Procédure menée par l’OFEN28
+<sup>2</sup> L’OFEN peut prolonger raisonnablement le délai dans des cas exceptionnels.
 
-1 Si, dans un délai de six mois après réception des oppositions et des avis des can-
+<sup>3</sup> Il remet pour avis le rapport de l’inspection aux opposants et aux services fédéraux avec lesquels aucun accord n’a pu être trouvé.
 
-tons et des autorités fédérales concernées, aucun accord ne peut être trouvé entre les
-25
-26
-27
-28
+<sup>4</sup> Il peut réunir des preuves complémentaires, ordonner la visite des lieux et mener des négociations sur les oppositions.
 
-RS 734.1
-Introduit par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009
-(RO 2009 3507).
-Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009
-(RO 2009 3507).
-Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3509).
+###### Art. 6a[^32]
 
-7
+###### Art. 7 Modifications du plan pendant la procédure
 
-734.25
+Si des modifications importantes sont apportées au projet initial par suite de la procédure d’approbation des plans, le plan modifié doit être une nouvelle fois soumis aux organes concernés pour avis et, au besoin, mis à l’enquête publique.
 
-Installations électriques
+###### Art. 8 Délais de traitement pour l’inspection[^33]
 
-opposants et les autorités, l’inspection transmet le dossier, accompagné d’un rapport
-sur l’état de la procédure, à l’OFEN29 pour décision.
-2 L’OFEN peut prolonger raisonnablement le délai dans des cas exceptionnels.
-3 Il remet pour avis le rapport de l’inspection aux opposants et aux services fédéraux
+<sup>1</sup>
 
-avec lesquels aucun accord n’a pu être trouvé.
-4 Il peut réunir des preuves complémentaires, ordonner la visite des lieux et mener
+En règle générale, l’inspection traite la demande d’approbation des plans dans les délais suivants:
 
-des négociations sur les oppositions.
-Art. 6a30
-Art. 7
+- a. dix jours ouvrables entre la réception de la requête complète et la transmission aux cantons et aux services fédéraux concernés;
+- b. 30 jours ouvrables pour l’établissement de la décision après la conclusion des négociations concernant les oppositions et la réception des avis des autorités.
 
-Modifications du plan pendant la procédure
+<sup>2</sup>
 
-Si des modifications importantes sont apportées au projet initial par suite de la procédure d’approbation des plans, le plan modifié doit être une nouvelle fois soumis
-aux organes concernés pour avis et, au besoin, mis à l’enquête publique.
-Art. 8
+Les délais de traitement ne courent pas pendant le temps nécessaire:
 
-Délais de traitement pour l’inspection31
+- a. à l’adaptation ou à la modification des documents par le requérant;
+- b. à la réalisation d’expertises ou de rapports complémentaires.[^34]
 
-1 En règle générale, l’inspection traite la demande d’approbation des plans dans les
+<sup>3</sup> Dans le cas d’une procédure d’approbation des plans simplifiée, le délai applicable à l’ensemble de la procédure ne doit pas en règle générale dépasser 20 jours ouvrables.
 
-délais suivants:
-a.
+###### Art. 8a[^35] Délais de traitement pour l’OFEN
 
-dix jours ouvrables entre la réception de la requête complète et la transmission aux cantons et aux services fédéraux concernés;
+<sup>1</sup>
 
-b.
+En règle générale, l’OFEN traite la demande d’approbation des plans dans les délais suivants:
 
-30 jours ouvrables pour l’établissement de la décision après la conclusion
-des négociations concernant les oppositions et la réception des avis des autorités.
+- a. un mois pour l’envoi du rapport sur l’état de la procédure conformément à l’art. 6, al. 1;
+- b. trois mois à compter de la réception du rapport sur l’état de la procédure jusqu’à la conduite de négociations sur les oppositions;
+- c. huit mois pour l’établissement de la décision après la conclusion des négociations concernant les oppositions et la réception des avis des autorités.
 
-2 Les délais de traitement ne courent pas pendant le temps nécessaire:
+<sup>2</sup>
 
-a.
+Les délais de traitement ne courent pas pendant le temps nécessaire:
 
-à l’adaptation ou à la modification des documents par le requérant;
+- a. à l’adaptation ou à la modification des documents par le requérant;
+- b. à la réalisation d’expertises ou de rapports complémentaires.
 
-b.
+###### Art. 8b[^36] Suspension
 
-à la réalisation d’expertises ou de rapports complémentaires.32
+Si le requérant a besoin de plus de trois mois pour adapter les documents de demande, élaborer des variantes de projet ou mener des négociations avec les autorités et les opposants, la procédure est suspendue jusqu’à ce que sa réouverture soit demandée.
 
-3 Dans le cas d’une procédure d’approbation des plans simplifiée, le délai applicable
+###### Art. 9 Autorisation partielle[^37]
 
-à l’ensemble de la procédure ne doit pas en règle générale dépasser 20 jours ouvrables.
+<sup>1</sup> …[^38]
 
-29
-30
-31
-32
+<sup>2</sup> Une autorisation partielle peut être octroyée pour les tronçons non contestés, pour autant qu’il ne soit pas préjugé des ouvrages contestés.
 
-8
+###### Art. 9a[^39] Exceptions à l’obligation d’approbation des plans
 
-Nouvelle expression selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le
-1er déc. 2013 (RO 2013 3509). Il a été tenu compte de cette mod. dans tout le texte.
-Introduit par le ch. I de l’O du 24 juin 2009 (RO 2009 3507). Abrogé par le ch. I de l’O
-du 9 oct. 2013, avec effet au 1er déc. 2013 (RO 2013 3509).
-Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3509).
-Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3509).
+<sup>1</sup> Aucune approbation des plans n’est nécessaire pour des travaux d’entretien et des petites modifications techniques des installations lorsqu’aucune conséquence particulière pour l’environnement n’est à escompter.
 
-Procédure d’approbation des plans des installations électriques. O
+<sup>2</sup>
 
-Art. 8a33
+On entend par travaux d’entretien tous les travaux destinés à assurer l’exploitation d’une installation conformément à ce qui a été approuvé, notamment:
 
-734.25
+- a. le remplacement équivalent de parties de l’installation;
+- b. les réparations, les mesures de protection contre la corrosion et la décomposition ainsi que les mesures d’assainissement, et
+- c. le renouvellement de la peinture extérieure des parties de l’installation dans la même couleur.
 
-Délais de traitement pour l’OFEN
+<sup>3</sup>
 
-1 En règle générale, l’OFEN traite la demande d’approbation des plans dans les
+On entend par petites modifications techniques, les modifications qui n’altèrent pas sensiblement l’aspect extérieur de l’installation:
 
-délais suivants:
-a.
+- a. le remplacement des fils de terre par des fils de terre avec conducteurs à fibres optiques intégrés ainsi que leur utilisation pour acheminer les données de l’exploitant ou de tiers;
+- b. les mesures visant à optimiser les phases, les pertes et le bruit des lignes, pour autant que le courant déterminant visé à l’annexe 1, ch. 13, al. 2, ORNI[^40] ne soit pas augmenté durablement;
+- c. le remplacement des isolants par des isolants d’un autre type de construction;
+- d. le remplacement des câbles dans les canalisations existantes par des câbles d’un autre type de construction, pour autant que la configuration dans les tubes ne change pas et que le courant déterminant visé à l’annexe 1, ch. 13, al. 2, ORNI ne soit pas augmenté durablement, et
+- e. le remplacement de transformateurs sur des stations existantes par des transformateurs de même type dotés d’une puissance supérieure.
 
-un mois pour l’envoi du rapport sur l’état de la procédure conformément à
-l’art. 6, al. 1;
+<sup>4</sup> En cas de doute concernant des travaux d’entretien, l’inspection décide de l’obligation d’approbation des plans.
 
-b.
+<sup>5</sup> L’exploitant présente par écrit les petites modifications techniques à l’inspection avant l’exécution envisagée. L’inspection indique dans les 20 jours suivant la réception de cette annonce si une procédure d’approbation des plans est nécessaire.
 
-trois mois à compter de la réception du rapport sur l’état de la procédure
-jusqu’à la conduite de négociations sur les oppositions;
+<sup>6</sup> L’exploitant documente à l’intention de l’inspection les modifications et les travaux d’entretien effectués.
 
-c.
+###### Art. 9b[^41] Zones réservées et alignements
 
-huit mois pour l’établissement de la décision après la conclusion des négociations concernant les oppositions et la réception des avis des autorités.
+<sup>1</sup> La présente section s’applique par analogie à la détermination des zones réservées et des alignements.
 
-2 Les délais de traitement ne courent pas pendant le temps nécessaire:
+<sup>2</sup> L’OFEN est compétent pour déterminer les zones réservées.
 
-a.
+###### Art. 9c[^42] Assouplissements de la procédure
 
-à l’adaptation ou à la modification des documents par le requérant;
+Lorsqu’un projet concerne une installation d’une tension nominale égale ou inférieure à 36 kV qui n’est pas située dans une aire protégée au sens du droit fédéral ou d’un traité international et qui, de plus, ne requiert pas de dérogation sur le plan de la protection de l’environnement, l’autorité chargée de l’approbation renonce à consulter les autorités spécialisées de la Confédération, dans la mesure où elle peut évaluer le projet grâce à la prise de position du canton.
 
-b.
+###### Art. 9d[^43] Acquisition et renouvellement de servitudes et d’autres droits
 
-à la réalisation d’expertises ou de rapports complémentaires.
+Si des droits doivent être renouvelés ou acquis en plus pour une installation existante au bénéfice d’une décision entrée en force sans que celle-ci ne soit modifiée sur le plan architectural, la procédure relève exclusivement de la loi fédérale du 20 juin 1930 sur l’expropriation[^44] et aucune approbation des plans n’est requise.
 
-Art. 8b34
+# Section 3 Début des travaux et mise en service
 
-Suspension
+###### Art. 10 Début des travaux
 
-Si le requérant a besoin de plus de trois mois pour adapter les documents de demande, élaborer des variantes de projet ou mener des négociations avec les autorités
-et les opposants, la procédure est suspendue jusqu’à ce que sa réouverture soit
-demandée.
-Art. 9
+<sup>1</sup> La construction d’une installation électrique ne peut commencer que lorsque l’approbation des plans est entrée en force.
 
-Autorisation partielle35
+<sup>1bis</sup>
 
-1 …36
-2 Une autorisation partielle peut être octroyée pour les tronçons non contestés, pour
+L’autorité compétente peut permettre, par le biais de l’approbation des plans, le début immédiat des travaux de construction de l’installation ou de parties de l’installation dans la mesure où:
 
-autant qu’il ne soit pas préjugé des ouvrages contestés.
-Art. 9a37
+- a. il n’y a pas d’opposition non traitée;
+- b. il n’a été émis aucune objection par les cantons concernés et les services spécialisés de la Confédération, et
+- c. le début des travaux n’entraîne aucune modification irréversible.[^45]
 
-Exceptions à l’obligation d’approbation des plans
+<sup>2</sup> Si pendant l’exécution des travaux des raisons impératives de s’écarter du plan approuvé se font jour, l’inspection en est informée sans délai. Dans le cas de modifications qui pourraient être approuvées selon la procédure simplifiée, l’inspection prend une décision sans que les plans modifiés fassent l’objet d’une nouvelle procédure d’approbation.
 
-1 Aucune approbation des plans n’est nécessaire pour des travaux d’entretien et des
+<sup>3</sup> Dans tous les autres cas, le plan modifié fait l’objet d’une nouvelle procédure d’approbation des plans; les travaux peuvent néanmoins être poursuivis sur les tronçons de l’installation qui ne sont pas concernées.
 
-petites modifications techniques des installations lorsqu’aucune conséquence particulière pour l’environnement n’est à escompter.
-2 On entend par travaux d’entretien tous les travaux destinés à assurer l’exploitation
+###### Art. 11 Prorogation de la validité de l’approbation des plans
 
-d’une installation conformément à ce qui a été approuvé, notamment:
-a.
+Si l’exécution d’un plan entreprise à temps est interrompue durant plus d’une année et que plus de trois ans se sont écoulés depuis l’entrée en force de la décision, la prorogation de l’approbation des plans doit être demandée à l’inspection.
 
-33
-34
-35
-36
-37
+###### Art. 12 Mise en service
 
-le remplacement équivalent de parties de l’installation;
+L’entreprise doit notifier par écrit à l’inspection l’achèvement de l’installation et joindre une confirmation du constructeur mentionnant que l’installation correspond aux prescriptions de la législation et aux règles reconnues de la technique.
 
-Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3509).
-Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3509).
-Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1367).
-Abrogé par le ch. I de l’O du 3 avr. 2019, avec effet au 1er juin 2019 (RO 2019 1367).
-Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I
-de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+###### Art. 13 Contrôle
 
-9
+L’inspection contrôle, en général au cours de l’année suivant l’achèvement des travaux, que l’exécution de l’installation répond aux prescriptions et respecte les plans approuvés, y compris les mesures exigées pour la protection de l’environnement.
 
-734.25
+# Section 4 Plans d’ensemble et garantie de la sécurité
 
-Installations électriques
+###### Art. 14 Plans d’ensemble
 
-b.
+<sup>1</sup> Les propriétaires de réseaux électriques dressent un plan d’ensemble de leur réseau. Ce plan doit être actualisé en permanence et mis, sur demande, à la disposition des services cantonaux compétents.
 
-les réparations, les mesures de protection contre la corrosion et la décomposition ainsi que les mesures d’assainissement, et
+<sup>2</sup> Le plan d’ensemble doit permettre une appréciation générale du projet par rapport aux installations existantes.
 
-c.
+###### Art. 15 Garantie de la sécurité à la suite de modifications des conditions
 
-le renouvellement de la peinture extérieure des parties de l’installation dans
-la même couleur.
+<sup>1</sup> Si les conditions se modifient au détriment de la sécurité, le propriétaire de l’installation prend immédiatement les mesures nécessaires pour la rétablir.
 
-3 On entend par petites modifications techniques, les modifications qui n’altèrent pas
+<sup>2</sup> Les modifications qui portent atteinte à la sécurité, celles qui touchent les bases d’appréciation ou le régime de propriété d’une installation, ainsi que le démantèlement de l’installation, doivent être annoncés à l’inspection.
 
-sensiblement l’aspect extérieur de l’installation:
-a.
+<sup>3</sup> Les mesures prises ou prévues par suite de modifications des conditions sont soumises à l’approbation de l’inspection, avec les documents y relatifs.
 
-le remplacement des fils de terre par des fils de terre avec conducteurs à
-fibres optiques intégrés ainsi que leur utilisation pour acheminer les données
-de l’exploitant ou de tiers;
+# Section 5 Frais de publication[^46]
 
-b.
+###### Art. 16[^47]
 
-les mesures visant à optimiser les phases, les pertes et le bruit des lignes,
-pour autant que le courant déterminant visé à l’annexe 1, ch. 13, al. 2,
-ORNI38 ne soit pas augmenté durablement;
-
-c.
-
-le remplacement des isolants par des isolants d’un autre type de construction;
-
-d.
-
-le remplacement des câbles dans les canalisations existantes par des câbles
-d’un autre type de construction, pour autant que la configuration dans les
-tubes ne change pas et que le courant déterminant visé à l’annexe 1, ch. 13,
-al. 2, ORNI ne soit pas augmenté durablement, et
-
-e.
-
-le remplacement de transformateurs sur des stations existantes par des transformateurs de même type dotés d’une puissance supérieure.
-
-4 En
-
-cas de doute concernant des travaux d’entretien, l’inspection décide de
-l’obligation d’approbation des plans.
-
-5 L’exploitant présente par écrit les petites modifications techniques à l’inspection
-
-avant l’exécution envisagée. L’inspection indique dans les 20 jours suivant la réception de cette annonce si une procédure d’approbation des plans est nécessaire.
-6 L’exploitant documente à l’intention de l’inspection les modifications et les travaux d’entretien effectués.
-
-Art. 9b39
-
-Zones réservées et alignements
-
-1 La présente section s’applique par analogie à la détermination des zones réservées
-
-et des alignements.
-2 L’OFEN est compétent pour déterminer les zones réservées.
-
-Art. 9c40
-
-Assouplissements de la procédure
-
-Lorsqu’un projet concerne une installation d’une tension nominale égale ou inférieure à 36 kV qui n’est pas située dans une aire protégée au sens du droit fédéral ou
-38
-39
-40
-
-10
-
-RS 814.710
-Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1367).
-Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1367).
-
-Procédure d’approbation des plans des installations électriques. O
-
-734.25
-
-d’un traité international et qui, de plus, ne requiert pas de dérogation sur le plan de la
-protection de l’environnement, l’autorité chargée de l’approbation renonce à consulter les autorités spécialisées de la Confédération, dans la mesure où elle peut évaluer
-le projet grâce à la prise de position du canton.
-Art. 9d41
-
-Acquisition et renouvellement de servitudes et d’autres droits
-
-Si des droits doivent être renouvelés ou acquis en plus pour une installation existante
-au bénéfice d’une décision entrée en force sans que celle-ci ne soit modifiée sur le
-plan architectural, la procédure relève exclusivement de la loi fédérale du
-20 juin 1930 sur l’expropriation42 et aucune approbation des plans n’est requise.
-
-Section 3
-
-Début des travaux et mise en service
-
-Art. 10
-
-Début des travaux
-
-1 La
-
-construction d’une installation électrique ne peut commencer que lorsque
-l’approbation des plans est entrée en force.
-
-1bis L’autorité compétente peut permettre, par le biais de l’approbation des plans, le
-début immédiat des travaux de construction de l’installation ou de parties de l’installation dans la mesure où:
-
-a.
-
-il n’y a pas d’opposition non traitée;
-
-b.
-
-il n’a été émis aucune objection par les cantons concernés et les services
-spécialisés de la Confédération; et
-
-c.
-
-le début des travaux n’entraîne aucune modification irréversible.43
-
-2 Si pendant l’exécution des travaux des raisons impératives de s’écarter du plan
-
-approuvé se font jour, l’inspection en est informée sans délai. Dans le cas de modifications qui pourraient être approuvées selon la procédure simplifiée, l’inspection
-prend une décision sans que les plans modifiés fassent l’objet d’une nouvelle procédure d’approbation.
-3 Dans tous les autres cas, le plan modifié fait l’objet d’une nouvelle procédure
-
-d’approbation des plans; les travaux peuvent néanmoins être poursuivis sur les tronçons de l’installation qui ne sont pas concernées.
-Art. 11
-
-Prorogation de la validité de l’approbation des plans
-
-Si l’exécution d’un plan entreprise à temps est interrompue durant plus d’une année
-et que plus de trois ans se sont écoulés depuis l’entrée en force de la décision, la
-prorogation de l’approbation des plans doit être demandée à l’inspection.
-41
-42
-43
-
-Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
-(RO 2019 1367).
-RS 711
-Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3509).
-
-11
-
-734.25
-Art. 12
-
-Installations électriques
-
-Mise en service
-
-L’entreprise doit notifier par écrit à l’inspection l’achèvement de l’installation et
-joindre une confirmation du constructeur mentionnant que l’installation correspond
-aux prescriptions de la législation et aux règles reconnues de la technique.
-Art. 13
-
-Contrôle
-
-L’inspection contrôle, en général au cours de l’année suivant l’achèvement des travaux, que l’exécution de l’installation répond aux prescriptions et respecte les plans
-approuvés, y compris les mesures exigées pour la protection de l’environnement.
-
-Section 4
-
-Plans d’ensemble et garantie de la sécurité
-
-Art. 14
-
-Plans d’ensemble
-
-1 Les propriétaires de réseaux électriques dressent un plan d’ensemble de leur ré-
-
-seau. Ce plan doit être actualisé en permanence et mis, sur demande, à la disposition
-des services cantonaux compétents.
-2 Le plan d’ensemble doit permettre une appréciation générale du projet par rapport
-
-aux installations existantes.
-Art. 15
-
-Garantie de la sécurité à la suite de modifications des conditions
-
-1 Si
-
-les conditions se modifient au détriment de la sécurité, le propriétaire de
-l’installation prend immédiatement les mesures nécessaires pour la rétablir.
-
-2 Les modifications qui portent atteinte à la sécurité, celles qui touchent les bases
-d’appréciation ou le régime de propriété d’une installation, ainsi que le démantèlement de l’installation, doivent être annoncés à l’inspection.
-3 Les mesures prises ou prévues par suite de modifications des conditions sont sou-
-
-mises à l’approbation de l’inspection, avec les documents y relatifs.
-
-12
-
-Procédure d’approbation des plans des installations électriques. O
-
-Section 5
-
-734.25
-
-Frais de publication44
-
-Art. 1645
-Art. 17
-
-…46
+###### Art. 17 …[^48]
 
 Les frais de publication de la demande sont à la charge du requérant. Ils sont encaissés directement par l’organe de publication auprès de ce dernier.
 
-Section 6
+# Section 6 Dispositions finales
 
-Dispositions finales
+###### Art. 17a[^49] Dispositions transitoires relatives à la modification du 9 octobre 2013
 
-Art. 17a47
+<sup>1</sup> Les art. 1*b* à 1*d* s’appliquent uniquement pour les procédures de plan sectoriel pour lesquelles les documents visés à l’art. 1*b*, al. 3, de la présente ordonnance sont déposés après l’entrée en vigueur de la présente modification. Toutes les autres procédures de plan sectoriel continuent d’être menées en vertu du droit précédemment en vigueur.
 
-Dispositions transitoires relatives à la modification du
-9 octobre 2013
+<sup>2</sup> Sur demande du requérant, l’OFEN peut appliquer les art. 1*b* à 1*d* aux demandes déposées après le 1<sup>er</sup> juillet 2013, dans la mesure où aucun des services et organisations visés à l’art. 1*c*, al. 1, ne s’y oppose.
 
-1 Les art. 1b à 1d s’appliquent uniquement pour les procédures de plan sectoriel pour
+###### Art. 18 Abrogation du droit en vigueur
 
-lesquelles les documents visés à l’art. 1b, al. 3, de la présente ordonnance sont
-déposés après l’entrée en vigueur de la présente modification. Toutes les autres
-procédures de plan sectoriel continuent d’être menées en vertu du droit précédemment en vigueur.
-2 Sur demande du requérant, l’OFEN peut appliquer les art. 1b à 1d aux demandes
+L’ordonnance du 26 juin 1991 sur la procédure d’approbation des projets d’installations à courant fort[^50] est abrogée.
 
-déposées après le 1er juillet 2013, dans la mesure où aucun des services et organisations visés à l’art. 1c, al. 1, ne s’y oppose.
-Art. 18
+###### Art. 19 Modification du droit en vigueur
 
-Abrogation du droit en vigueur
+…[^51]
 
-L’ordonnance du 26 juin 1991 sur la procédure d’approbation des projets d’installations à courant fort48 est abrogée.
-Art. 19
+###### Art. 20 Entrée en vigueur
 
-Modification du droit en vigueur
+La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2000.
 
-…49
-Art. 20
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er mars 2000.
-
-44
-45
-46
-47
-48
-49
-
-Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de
-l’OFEN, en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
-Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec
-effet au 1er janv. 2007 (RO 2006 4889).
-Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec
-effet au 1er janv. 2007 (RO 2006 4889).
-Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013
-(RO 2013 3509).
-[RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe
-ch. 3, 1999 704 ch. II 19 754 annexe ch. 2]
-Les mod. peuvent être consultées au RO 2000 734.
-
-13
-
-734.25
-
-14
-
-Installations électriques
+[^1]: RS 734.0
+[^2]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^3]: RS 734.1
+[^4]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^5]: [RO 1989 1834, 1992 2499 art. 15 ch. 1, 1997 1008 annexe ch. 3, 1998 54 annexe ch. 4, 1999 704 ch. II 20, 2000 762 ch. I 4. RO 2002 128 art. 43]. Voir actuellement l’O du 7 nov. 2001 (RS 734.27).
+[^6]: [RO 1997 1016, 2000 734 art. 19 ch. 2 762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243 annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 1 2749 ch. I 1, 2013 3509 annexe ch. 2. RO 2016 105 art. 29]. Voir actuellement l’O du 25 nov. 2015 (RS 734.26).
+[^7]: [RO 1998 963, 2007 4477 ch. IV 26, 2010 2583 annexe 4 ch. II 2 2749 ch. I 2, 2013 3509 annexe ch. 4. RO 2016 143 art. 23]. Voir actuellement l’O du 25 nov. 2015 (RS 734.6).
+[^8]: RS 742.142.1
+[^9]: Introduite par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3507).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^11]: Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^12]: RS 814.710
+[^13]: Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^14]: RS 734.7
+[^15]: Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^16]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^17]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^18]: RS 700.1
+[^19]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^20]: RS 700.1
+[^21]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^23]: Introduite par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3507).
+[^24]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^25]: RS 711
+[^26]: Introduit par le ch. I 5 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^27]: RS 734.1
+[^28]: Introduit par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3507).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3507).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^31]: Nouvelle expression selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509). Il a été tenu compte de cette mod. dans tout le texte.
+[^32]: Introduit par le ch. I de l’O du 24 juin 2009 (RO 2009 3507). Abrogé par le ch. I de l’O du 9 oct. 2013, avec effet au 1er déc. 2013 (RO 2013 3509).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^35]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^36]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^38]: Abrogé par le ch. I de l’O du 3 avr. 2019, avec effet au 1er juin 2019 (RO 2019 1367).
+[^39]: Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^40]: RS 814.710
+[^41]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^42]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^43]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^44]: RS 711
+[^45]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^46]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
+[^47]: Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec effet au 1er janv. 2007 (RO 2006 4889).
+[^48]: Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec effet au 1er janv. 2007 (RO 2006 4889).
+[^49]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^50]: [RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe ch. 3, 1999 704 ch. II 19 754 annexe ch. 2]
+[^51]: Les mod. peuvent être consultées au RO 2000 734.
