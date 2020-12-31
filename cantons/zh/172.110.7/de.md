@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.7"
 title: "Organisationsverordnung der Baudirektion"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/133826/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193125/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23888"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ A. Direktionsvorsteherin oder Direktionsvorsteher
 die oberste Verantwortung für die Führung, Steuerung und Aufgabenerfüllung der Direktion. Dazu stellt sie oder er insbesondere die Umsetzung der Legislaturziele des Regierungsrates in der Direktion sicher,
 legt die Legislaturziele und die ordentliche Aufgaben- und Finanzplanung der Direktion fest, genehmigt Planungen sowie Anträge der Verwaltungseinheiten und beaufsichtigt diese.
 
-1. 4. 16 - 92
+1. 1. 21 - 111
 
 1
 
@@ -56,17 +56,18 @@ B. Generalsekretariat
 Gliederung und
 Aufgaben
 
-§ 3.7 1 Das Generalsekretariat ist die allgemeine Stabsstelle der
+§ 3. 1 Das Generalsekretariat ist die allgemeine Stabsstelle der
 Direktion und gliedert sich in die Abteilungen Stab, Finanzen und
-Controlling (F+C), Koordination Bau und Umwelt (KOBU), Kommunikation (BDkom) sowie Organisation und Informatik (O+I).
+Controlling (F+C), Koordination Bau und Umwelt (KOBU), Kommunikation (BDkom) sowie Projekte und Informatik (P+I).9
 2 Das Generalsekretariat erbringt für die Direktion zentrale Dienstleistungen und unterstützt und begleitet die Ämter sowie das HR in
 deren Aufgabenerfüllung.
 3 Es koordiniert insbesondere die direktionsinternen Gremien in
 den Querschnittbereichen, behandelt Rekurse gegen Verfügungen der
-Ämter sowie Aufsichtsbeschwerden gegen Ämter und Gemeinden, leitet und wirkt mit bei Rechtsetzungsvorhaben, nimmt die Finanzplanung und das Controlling auf Stufe der Direktion wahr, koordiniert
+Ämter sowie Aufsichtsbeschwerden gegen Ämter und Gemeinden, leitet und wirkt mit bei Rechtsetzungsvorhaben, koordiniert die finanzielle Planung und Rechnungslegung auf Stufe Direktion, koordiniert
 Baubewilligungen und führt Umweltverträglichkeitsprüfungen durch,
-gewährleistet die Information und Kommunikation, betreibt die ITInfrastruktur soweit nicht für einzelne Verwaltungseinheiten Ausnahmen gelten, entwickelt und betreibt strategische Instrumente für das
-Projekt-, Prozess- und Qualitätsmanagement.
+gewährleistet die Information und Kommunikation, verantwortet und
+organisiert die Informatik in Zusammenarbeit mit Outsourcing-Partnern, trägt die IT-Gesamtverantwortung für BD-Fachapplikationen,
+soweit nicht für einzelne Verwaltungseinheiten Ausnahmen gelten, entwickelt und betreibt strategische Instrumente für das Projekt-, Prozessund Qualitätsmanagement.9
 4 Es führt zudem eine Liste der Ausschlüsse im Sinne von § 4 b der
 Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen5.
 
@@ -90,11 +91,10 @@ BDOV
 172.110.7
 
 C. Ämter
-§ 5. Die Ämter der Direktion erfüllen insbesondere die ihnen Aufgaben
+§ 5.9 Die Ämter der Direktion erfüllen insbesondere die ihnen Aufgaben
 durch die Rechtsordnung zugewiesenen Aufgaben, erledigen Aufträge
 der Direktionsvorsteherin oder des Direktionsvorstehers, erarbeiten
-sie betreffende Regierungs- und Direktionsgeschäfte, führen ihre Finanzplanung (Budget, KEF, Zwischenberichte) und Rechnung im Rahmen
-der Vorgaben der Finanzdirektion und der Direktion.
+sie betreffende Regierungs- und Direktionsgeschäfte, führen ihre finanzielle Planung, Rechnungslegung und Steuerung im Rahmen der übergeordneten Vorgaben.
 
 D. Human Resources (HR)
 § 6. Das HR ist zuständig für die gesamte Personaladministration, Aufgaben
@@ -119,7 +119,7 @@ und Leiter der
 erfüllung ihrer Verwaltungseinheit.
 Verwaltungseinheiten
 
-1. 4. 16 - 92
+1. 1. 21 - 111
 
 3
 
@@ -148,30 +148,34 @@ e.
 
 Organisationsregelungen
 
-§ 9.7 1 Die Leiterinnen und Leiter der Verwaltungseinheiten regeln
+§ 9.9 1 Die Leiterinnen und Leiter der Verwaltungseinheiten regeln
 schriftlich
-a. die Ausgabenkompetenzen, die Delegation von Aufgaben und Entscheidkompetenzen und bringen diese Regelungen der Direktionsvorsteherin oder dem Direktionsvorsteher zur Kenntnis,
-b. ihre Stellvertretung in Absprache mit der Direktionsvorsteherin
+a. ihre Stellvertretung in Absprache mit der Direktionsvorsteherin
 oder dem Direktionsvorsteher,
-c. die Anweisungsberechtigungen und Rechnungsführung mit ihren
-Stellvertretungen in einer Liste mit aktuellen Unterschriften.
-2 Die Regelungen über die Ausgabenkompetenzen und die Liste mit
-den Unterschriften der Anweisungsberechtigungen und Rechnungsführung sind dem F+C des Generalsekretariats mitzuteilen. Dieses leitet sie an die Finanzdirektion und die Finanzkontrolle weiter.
+b. die Ausgabenkompetenzen, die Delegation von Aufgaben und Entscheidkompetenzen und bringen diese Regelungen der Direktionsvorsteherin oder dem Direktionsvorsteher zur Kenntnis,
+c. die Anweisungsberechtigungen und Rechnungsführung.
+2 Die Verwaltungseinheiten führen eine aktuelle Liste der Anweisungsberechtigungen und Rechnungsführenden mit Unterschriftenmustern und Angabe der detaillierten Berechtigungen. Sie übermitteln diese
+Liste dem F+C zur Genehmigung durch die Generalsekretärin oder
+den Generalsekretär und zur Weiterleitung an die zentrale Kasse der
+Baudirektion und an die Finanzverwaltung.
 
 3. Abschnitt: Führung und Zusammenarbeit
 Geschäftsleitung
 
 § 10. 1 Die Geschäftsleitung der Direktion setzt sich aus der Direktionsvorsteherin oder dem Direktionsvorsteher, der Generalsekretärin oder dem Generalsekretär sowie den Leiterinnen oder Leitern der
 Ämter, des HR, des F+C und der BDkom zusammen.
-2 Die Geschäftsleitung
-a. unterstützt und berät die Direktionsvorsteherin oder den Direktionsvorsteher in Fragen der Führung und Aufgabenerfüllung der
-Direktion,
+
 4
 
 BDOV
 
 172.110.7
 
+2
+
+Die Geschäftsleitung
+a. unterstützt und berät die Direktionsvorsteherin oder den Direktionsvorsteher in Fragen der Führung und Aufgabenerfüllung der
+Direktion,
 b. erarbeitet die normativen und strategischen Vorgaben in den Querschnittaufgaben,
 c.7 sorgt für den Informationsaustausch innerhalb der Direktion und
 koordiniert ämterübergreifende Schlüsselprojekte.
@@ -190,16 +194,7 @@ periodisch ein Kadertreffen zur Orientierung über aktuelle Ereignisse,
 Führungs- und Fachthemen und zur Koordination und Vernetzung
 durch.
 
-4. Abschnitt: Ausgaben und deren Umsetzung
-§ 13. 1 Die Verwaltungseinheiten beschliessen über neue und Kompetenzen
-gebundene Ausgaben sowie über Vergaben an Dritte bis zu den im
-Anhang genannten Beträgen.
-2 Die Weiterdelegation an Personen ausserhalb der Verwaltung ist
-nicht gestattet. Ausnahme bildet die Weiterdelegation an Beauftragte
-im Rahmen eines Planervertrages bis Fr. 5000. Weitere Ausnahmen
-müssen von der Direktionsvorsteherin oder dem Direktionsvorsteher
-bewilligt werden.7
-1. 4. 16 - 92
+1. 1. 21 - 111
 
 5
 
@@ -207,7 +202,19 @@ bewilligt werden.7
 
 BDOV
 
-3 Die Weiterdelegation der Kompetenzen innerhalb des Natur- und
+4. Abschnitt: Ausgaben und deren Umsetzung
+Kompetenzen
+
+§ 13. 1 Die Verwaltungseinheiten beschliessen über neue und
+gebundene Ausgaben sowie über Vergaben an Dritte bis zu den im
+Anhang genannten Beträgen.
+2 Die Kompetenzen gelten auch für Verträge, die zu Einnahmen führen.8
+3 Die Weiterdelegation an Personen ausserhalb der Verwaltung ist
+nicht gestattet. Ausnahme bildet die Weiterdelegation an Beauftragte
+im Rahmen eines Planervertrages bis Fr. 5000. Weitere Ausnahmen
+müssen von der Direktionsvorsteherin oder dem Direktionsvorsteher
+bewilligt werden.7
+4 Die Weiterdelegation der Kompetenzen innerhalb des Natur- und
 Heimatschutzfonds und des Denkmalpflegefonds erfolgt durch das
 Generalsekretariat.
 
@@ -222,46 +229,22 @@ Ausgabenbewilligung
 § 15. Ausgaben werden ab Fr. 50 000 mittels begründeter Verfügung bewilligt. Bis Fr. 50 000 genügt die Freigabe des Rechnungsbelegs
 durch die anweisungsberechtigte Person.
 
-Entscheide im
-Vergabeverfahren
+Entscheide
+im Vergabeverfahren
 
-§ 16. Die für das Geschäft verantwortlichen Verwaltungseinheiten können in laufenden Vergabeverfahren unabhängig von der Vergabekompetenz über die Auswahl der Teilnehmerinnen und Teilnehmer
-im selektiven Verfahren, den Ausschluss von Anbietenden sowie den
+§ 16.9 Die für das Geschäft verantwortlichen Verwaltungseinheiten können in laufenden Vergabeverfahren unabhängig von der Vergabekompetenz über die Auswahl der Teilnehmerinnen und Teilnehmer
+im selektiven Verfahren, den Ausschluss von Anbietenden und den
 Abbruch des Verfahrens entscheiden. Sie erlassen die entsprechenden
-Verfügungen.
+Verfügungen. Die Verwaltungseinheiten erlassen nach dem Vergabeentscheid die Zuschlagsverfügung.
 
 Verträge zur
-Umsetzung von
-Vergabeentscheiden
+Umsetzung
+von Vergabeentscheiden
 
 § 17. 1 Die für das Geschäft zuständigen Verwaltungseinheiten
-schliessen die Verträge zur Umsetzung der Vergabeentscheide ab.
+schliessen die Verträge zur Umsetzung der Vergabeentscheide ab. Ab
+Fr. 50 000 muss ein schriftlicher Vertrag abgeschlossen werden.9
 2 Verträge sind mit Doppelunterschrift zu unterzeichnen. Ausgenommen davon sind öffentlich zu beurkundende Verträge.
-
-5. Abschnitt: Kommunikation und Medien
-Information der
-Mitarbeitenden
-
-§ 18. Die Direktion stellt den Mitarbeitenden Informationen von
-allgemeinem Interesse insbesondere über das Intranet und via E-Mail
-zur Verfügung. Über wesentliche Beschlüsse der Geschäftsleitung der
-Baudirektion werden die Mitarbeitenden informiert.
-
-Zuständigkeiten
-in Medienangelegenheiten
-
-§ 19. 1 Zu Sachverhalten von grundsätzlicher Bedeutung oder grosser politischer Tragweite äussert sich gegenüber Medien die Direktionsvorsteherin oder der Direktionsvorsteher. Sie oder er wird dabei von
-der BDkom unterstützt.
-2 Die Verwaltungseinheiten und deren Mitarbeitende äussern sich
-gegenüber Medien zu Geschäften und Vorkommnissen aus ihrem Aufgabenbereich nur nach Einbezug der BDkom. Antworten an Medienschaffende werden durch die BDkom koordiniert.
-
-Medienmitteilungen
-und
--konferenzen
-
-§ 20. 1 Medienmitteilungen werden durch die BDkom verfasst.
-Sie werden über die Kommunikationsabteilung des Regierungsrates
-verbreitet.
 
 6
 
@@ -269,12 +252,25 @@ BDOV
 
 172.110.7
 
+5. Abschnitt: Kommunikation und Medien
+§ 18. Die Direktion stellt den Mitarbeitenden Informationen von Information der
+allgemeinem Interesse insbesondere über das Intranet und via E-Mail Mitarbeitenden
+zur Verfügung. Über wesentliche Beschlüsse der Geschäftsleitung der
+Baudirektion werden die Mitarbeitenden informiert.
+§ 19. 1 Zu Sachverhalten von grundsätzlicher Bedeutung oder gros- Zuständigkeiten
+ser politischer Tragweite äussert sich gegenüber Medien die Direktions- in Medienvorsteherin oder der Direktionsvorsteher. Sie oder er wird dabei von angelegenheiten
+der BDkom unterstützt.
+2 Die Verwaltungseinheiten und deren Mitarbeitende äussern sich
+gegenüber Medien zu Geschäften und Vorkommnissen aus ihrem Aufgabenbereich nur nach Einbezug der BDkom. Antworten an Medienschaffende werden durch die BDkom koordiniert.
+§ 20. 1 Medienmitteilungen werden durch die BDkom verfasst. MedienSie werden über die Kommunikationsabteilung des Regierungsrates mitteilungen
+und
+verbreitet.
+-konferenzen
 2 Medienkonferenzen zu Themen der Direktion werden durch die
 BDkom organisiert. Über Inhalte und Teilnehmende entscheidet die
 Direktionsvorsteherin oder der Direktionsvorsteher oder die Leiterin
 oder der Leiter der Verwaltungseinheit in Absprache mit der BDkom.
 Die Einladung erfolgt durch die Staatskanzlei.7
-
 § 21. 1 Logo, Bezeichnung der Verwaltungseinheit, Briefkopf und Äusseres
 Schriftbild sind für die ganze Direktion einheitlich und entsprechen Erscheinungsbild
 dem Corporate Design des Kantons Zürich.7
@@ -285,6 +281,17 @@ die Vorgaben des Datenschutzes sowie des Öffentlichkeitsprinzips in und Öffent
 ihrem Zuständigkeitsbereich erfüllt sind.
 2 Betrifft ein Gesuch um Informationszugang die ganze Direktion
 oder den Aufgabenbereich mehrere Verwaltungseinheiten der Direktion, ist es dem Generalsekretariat zu überweisen.
+3 Das Generalsekretariat entscheidet über Gesuche betreffend die
+Herausgabe von Regierungsratsbeschlüssen, die vor dem 1. Oktober
+2008 gefasst wurden.8
+
+1. 1. 21 - 111
+
+7
+
+172.110.7
+
+BDOV
 
 6. Abschnitt: Schlussbestimmungen
 § 23. Diese Verordnung tritt am 1. Oktober 2012 Kraft.
@@ -297,33 +304,34 @@ OS 67, 307; Begründung siehe ABl 2012-08-03.
 LS 172.11.
 3 LS 177.10 ff.
 4 LS 611.2.
-5 LS 720.1.
+5 Obsolet.
 6 Eingefügt durch Vfg. vom 8. Dezember 2015 (OS 71, 63; ABl 2015-12-18). In
 Kraft seit 1. März 2016.
 7 Fassung gemäss Vfg. vom 8. Dezember 2015 (OS 71, 63; ABl 2015-12-18). In
 Kraft seit 1. März 2016.
+8 Eingefügt durch Vfg. vom 29. Oktober 2020 (OS 75, 558; ABl 2020-11-06). In
+Kraft seit 1. Januar 2021.
+9 Fassung gemäss Vfg. vom 29. Oktober 2020 (OS 75, 558; ABl 2020-11-06). In
+Kraft seit 1. Januar 2021.
 2
 
-1. 4. 16 - 92
-
-7
+8
 
 172.110.7
 
 BDOV
 
-Anhang7
+Anhang9
 Übersicht Ausgabenkompetenzen
-
-Bereich
-
 Leitungen der Ämter
 und des Generalsekretariats
 Ausgabenkompetenzen bis Fr.
 
 Direktionsvorsteherin
 oder Direktionsvorsteher
-Ausgabenkompetenzen bis Fr.
+bis Fr.
+
+Bereich
 
 einmalig
 
@@ -332,27 +340,7 @@ jährlich
 
 einmalig
 
-wiederkehrend
-jährlich
-
-울50 000
-
-울1 Mio.
-
-울200 000
-
 Neue oder gebundene Ausgaben
-
-울250 000
-
-Beitragszusicherungen
-von Investitionsbeiträgen
-
-울500 000
-
-Neue oder gebundene Ausgaben
-im Zusammenhang mit Bauten
-des Kantons
 
 울500 000
 
@@ -368,53 +356,67 @@ aufgeführten Konten
 
 –
 
-울200 000
+울500 000
 
 –
 
->200 000
+>500 000
 
 Gebundene Ausgaben, sofern sie
 aufgrund einer der im Anhang 2
 FCV4 aufgeführten Bestimmungen
 bewilligt werden
 
-울250 000
+울500 000
 
-Ausgaben für Miet-, Baurechtsund Pachtverträge
-
-–
-
-울150 000
-울50 000
-
-울1 Mio.
-
-(nach oben
-unbegrenzt)
-울200 000
-
->1 Mio.
-
->200 000
-
-(nach oben
-unbegrenzt)
-
-(nach oben
-unbegrenzt)
+Miet-, Baurechts- und Pachtverträge
+(nur IMA)
 
 –
 
+Beitragszusicherungen von
+Investitionsbeiträgen
+
+wiederkehrend
+jährlich
+
+(nach oben
+unbegrenzt)
+울500 000
+
+>500 000
+
+>500 000
+
+(nach oben
+unbegrenzt)
+
+(nach oben
+unbegrenzt)
+
 울200 000
+
+–
+
+울200 000
+
+울500 000
+
+–
 
 울1 Mio.
 
-울200 000
+–
 
 Vergabe von Aufträgen an Dritte
 
-울250 000
+울500 000
+
+울100 000
+
+울1 Mio.
+
+울200 000
 
 Vergabe von Aufträgen
 im Zusammenhang mit
@@ -428,27 +430,34 @@ Prozesse führen und Vergleiche
 abschliessen bis zu einem
 Streitwert von
 
-울200 000
+울500 000
 
-울400 000
+울1 Mio.
 
-Übertragung nicht mehr benötigter
-Vermögenswerte des
-Verwaltungsvermögens in das
-Finanzvermögen sowie deren
-Veräusserung
+Übertragung nicht mehr
+benötigter Vermögenswerte
+des Verwaltungsvermögens
+in das Finanzvermögen sowie
+deren Veräusserung
 
-울250 000
+울500 000
 
 울1 Mio.
 
 Übertragung nicht mehr benötigter
 Immobilien des Verwaltungsvermögens in das Finanzvermögen
-sowie deren Veräusserung
-
-울500 000
 (nur IMA)
 
 울1 Mio.
 
-8
+울1 Mio.
+
+Abschluss und Vollzug von dinglichen Rechtsgeschäften (nur IMA)
+
+울1 Mio.
+
+울1 Mio.
+
+1. 1. 21 - 111
+
+9
