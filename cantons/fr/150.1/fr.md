@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/6401/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/6853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Code de procédure et de juridiction administrative
 
 (CPJA)
 
-du 23.05.1991 (version entrée en vigueur le 01.01.2017)
+du 23.05.1991 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -595,7 +595,7 @@ Le refus doit être motivé.
 
 <sup>1</sup> L'autorité notifie sa décision aux parties par écrit, selon un des modes prévus par les articles 34 et 35.
 
-<sup>2</sup> Lorsque l'autorité procède par voie de publication en raison du nombre de parties (art. 35 let. b), la décision est aussi notifiée personnellement aux parties qui ont pris part à la procédure.
+<sup>2</sup> Lorsque l'autorité procède par voie de publication en raison du nombre de parties (art. 35 al. 1 let. b), la décision est aussi notifiée personnellement aux parties qui ont pris part à la procédure.
 
 <sup>3</sup> La décision est en outre notifiée aux autorités fédérales lorsque la législation fédérale le prescrit.
 
@@ -926,6 +926,16 @@ Le refus doit être motivé.
 
 <sup>3</sup> Aucun désavantage ne peut résulter pour la partie du fait qu'elle a agi en se fondant de bonne foi sur une décision de constatation.
 
+###### Art. 110a Décisions portant sur des actes matériels
+
+<sup>1</sup> Toute personne qui a un intérêt digne de protection peut exiger que l'autorité compétente pour des actes fondés sur le droit public fédéral, cantonal ou communal et touchant à des droits ou des obligations:
+
+- a) s'abstienne d'actes illicites, cesse de les accomplir ou les révoque;
+- b) élimine les conséquences d'actes illicites;
+- c) constate l'illicéité de tels actes.
+
+<sup>2</sup> L'autorité statue par décision.
+
 ###### Art. 111 Défaut de décision
 
 <sup>1</sup> Une partie peut recourir en tout temps auprès de l'autorité hiérarchique ou de surveillance lorsqu'une autorité inférieure refuse de statuer ou tarde à se prononcer.
@@ -1108,7 +1118,7 @@ Le refus doit être motivé.
 
 <sup>2</sup> En cas de reconsidération, de révision et d'interprétation, les frais sont fixés conformément aux articles 131 à 133, applicables par analogie.
 
-<sup>3</sup> Les frais relatifs à une décision rendue à la suite d'une procédure de constatation sont fixés conformément à l'article 130.
+<sup>3</sup> Les frais relatifs à une décision rendue à la suite d'une procédure de constatation et les frais relatifs à une décision portant sur des actes matériels sont fixés conformément à l'article 130.
 
 ###### Art. 134a Procédures en matière de personnel
 
@@ -1212,11 +1222,11 @@ Le refus doit être motivé.
 
 <sup>1<sup>bis</sup></sup> Les indemnités allouées au défenseur désigné sont fixées conformément aux dispositions applicables à l'assistance judiciaire en matière civile. Le tarif horaire est identique à celui qui est appliqué pour l'assistance judiciaire civile et pénale.
 
-<sup>2</sup> Les indemnités fixées par les autorités de l'article 2 let. a et les autorités de la juridiction administrative sont versées par le service chargé des relations avec le Pouvoir judiciaire[^1].
+<sup>2</sup> Les indemnités fixées par les autorités de l'article 2 al. 1 let. a et les autorités de la juridiction administrative sont versées par le service chargé des relations avec le Pouvoir judiciaire[^1].
 
 <sup>3</sup> Si le bénéficiaire revient à meilleure fortune ou s'il est démontré que son état d'indigence n'existait pas, la collectivité publique peut exiger de lui le remboursement de ses prestations. La prétention doit être invoquée dans les dix ans dès la clôture de la procédure.
 
-<sup>4</sup> Le service chargé des relations avec le Pouvoir judiciaire est compétent pour demander le remboursement des indemnités fixées par les autorités de l'article 2 let. a et les autorités de la juridiction administrative. Il reçoit à cet effet une copie du dispositif de toutes les décisions d'octroi de l'assistance judiciaire et de fixation des listes de frais des défenseurs désignés.
+<sup>4</sup> Le service chargé des relations avec le Pouvoir judiciaire est compétent pour demander le remboursement des indemnités fixées par les autorités de l'article 2 al. 1 let. a et les autorités de la juridiction administrative. Il reçoit à cet effet une copie du dispositif de toutes les décisions d'octroi de l'assistance judiciaire et de fixation des listes de frais des défenseurs désignés.
 
 <sup>5</sup> Afin de pouvoir contrôler périodiquement si les conditions d'un tel remboursement sont remplies, le service chargé des relations avec le Pouvoir judiciaire peut accéder, par voie d'appel, aux données du service cantonal chargé des impôts directs[^2] et aux données des offices de poursuite, sous réserve de l'observation des règles découlant de la protection des données. Le Conseil d'Etat en fixe les modalités par voie de règlement.
 
@@ -1393,6 +1403,8 @@ BL/AGS 1991 f 242 / d 244
 | 02.11.2016 | Art. A1-4 | introduit | 01.01.2017 | 2016_138 |
 | 02.11.2016 | Art. A1-5 | introduit | 01.01.2017 | 2016_138 |
 | 02.11.2016 | Art. A1-6 | introduit | 01.01.2017 | 2016_138 |
+| 15.10.2020 | Art. 110a | introduit | 01.01.2021 | 2020_139 |
+| 15.10.2020 | Art. 134 al. 3 | modifié | 01.01.2021 | 2020_139 |
 
 # Tableau des modifications – Par article
 
@@ -1439,6 +1451,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. 96a | introduit | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 101 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 102 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 110a | introduit | 15.10.2020 | 01.01.2021 | 2020_139 |
 | Art. 111 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 111 | modifié | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 114 | modifié | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
@@ -1454,6 +1467,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. 128 | modifié | 04.10.2006 | 01.01.2007 | 2006_112 |
 | Art. 128 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 128 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 134 al. 3 | modifié | 15.10.2020 | 01.01.2021 | 2020_139 |
 | Art. 134a | introduit | 10.09.2015 | 01.07.2016 | 2015_090 |
 | Art. 137 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 142 | modifié | 04.10.1999 | 01.07.2000 | BL/AGS 1999 f 373 / d 379 |
