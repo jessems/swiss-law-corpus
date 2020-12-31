@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "853.111"
 title: "Ausführungsbestimmungen zum Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/853.111/versions/1452/show_as_json"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/853.111/versions/1474/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13832"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zum Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung
 
-vom 09.11.2010 (Stand 01.01.2016)
+vom 09.11.2010 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -33,35 +33,39 @@ beschliesst:
 
 | Lohnsummen (Beträge in Fr.) | %-Anteile der Versicherungsbeiträge |
 |---|---|
-| bis 100 000.– | 4.0 |
-| ab 100 001.– bis 500 000.– | 3.5 |
-| ab 500 001.– bis 1 000 000.– | 2.5 \* |
-| ab 1 000 001.– bis 5 000 000.– \* | 1.5 \* |
-| ab 5 000 001.– bis 10 000 000 \* | 1.3 \* |
-| ab 10 000 001.– bis 75 000 000.– \* | 1.15 |
-| ab 75 000 001.– \* | 1.0 |
+| bis 100 000.– | 3.5 \* |
+| ab 100 001.– bis 500 000.– | 3.0 \* |
+| ab 500 001.– bis 1 000 000.– | 2.0 \* |
+| ab 1 000 001.– bis 5 000 000.– \* | 1.3 \* |
+| ab 5 000 001.– bis 10 000 000.– \* | 1.1 \* |
+| ab 10 000 001.– bis 75 000 000.– \* | 1.0 \* |
+| ab 75 000 001.– \* | 0.8 \* |
 
-<sup>2</sup> Bei elektronischem Geschäftsverkehr mit der Ausgleichskasse gelten für Arbeitgebende mit einer Lohnsumme ab Fr. 100 001.– um 0.2 Prozent reduzierte Verwaltungskostenbeiträge gemäss Absatz 1.
+<sup>2</sup> … \*
 
 ###### Art. 3 Beiträge der Nichterwerbstätigen
 
-<sup>1</sup> Nichterwerbstätige schulden einen Verwaltungskostenbeitrag von fünf Prozent der massgebenden Versicherungsbeiträge.
+<sup>1</sup> Nichterwerbstätige schulden einen Verwaltungskostenbeitrag von vier Prozent der massgebenden Versicherungsbeiträge. \*
 
 ###### Art. 4 Beiträge der Selbstständigerwerbenden
 
-<sup>1</sup> Selbstständigerwerbende schulden einen Verwaltungskostenbeitrag, der nach der Höhe des AHV/IV/EO-Beitrages abgestuft ist. Versicherte, die lediglich den Mindestbeitrag entrichten, leisten einen Verwaltungskostenbeitrag von fünf Prozent der massgebenden Versicherungsbeiträge.
+<sup>1</sup> Selbstständigerwerbende schulden einen Verwaltungskostenbeitrag, der nach dem beitragspflichtigen selbstständigen Erwerbseinkommen wie folgt abgestuft ist: \*
 
-<sup>2</sup> Selbstständigerwerbende, die mehr als den Mindestbeitrag entrichten, leisten folgende Verwaltungskostenbeiträge:
-
-| AHV/IV/EO-Beitragssummen (Beträge in Fr.) | %-Anteile der Versicherungsbeiträge |
+| AHV/IV/EO-beitragspflichtiges Einkommen in Fr. | %-Anteile der Versicherungsbeiträge |
 |---|---|
-| bis 5 000.– | 3.0 |
-| ab 5 001.– bis 10 000.– | 2.5 |
-| ab 10 001.– | 2.0 |
+| bis 50 000.– \* | 3.0 |
+| ab 50 001.– bis 100 000.– \* | 2.5 |
+| ab 100 001.– \* | 2.0 |
+
+<sup>2</sup> … \*
+
+###### Art. 4a \* Erleichterungen beim elektronischen Geschäftsverkehr
+
+<sup>1</sup> Bei Nutzung des elektronischen Geschäftsverkehrs über das Kundenportal der Ausgleichskasse Obwalden kann den Beitragspflichtigen ein Rabatt gewährt werden. Auf Antrag der Ausgleichskasse Obwalden legt der Regierungsrat die Rahmenbedingungen und die Höhe des Rabatts fest [^2]
 
 ###### Art. 5 Übergangsbestimmung
 
-<sup>1</sup> Für die Beitragsjahre 2010 und früher gelten die bisherigen Verwaltungskostensätze.
+<sup>1</sup> Für die Beitragsjahre 2020 und früher gelten die bisherigen Verwaltungskostensätze. \*
 
 ###### Art. 6 Inkrafttreten
 
@@ -76,6 +80,7 @@ Ursprüngliches Inkrafttreten: 1. Januar 2011
 geändert durch:
 
 - Nachtrag vom 3. November 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 59)
+- Nachtrag vom 1. September 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 36)
 
 OGS 2010, 68
 
@@ -87,22 +92,57 @@ OGS 2010, 68
 | 03.11.2015 | 01.01.2016 | Art. 2 Abs. 1, Tabelle, "ab 500 001.– bis 1 000 000.–" / "%-Anteile der Versicherungsbeiträge" | geändert | OGS 2015, 59 |
 | 03.11.2015 | 01.01.2016 | Art. 2 Abs. 1, Tabelle, "ab 1 000 001.– bis 5 000 000.–" | umbenannt | OGS 2015, 59 |
 | 03.11.2015 | 01.01.2016 | Art. 2 Abs. 1, Tabelle, "ab 1 000 001.– bis 5 000 000.–" / "%-Anteile der Versicherungsbeiträge" | geändert | OGS 2015, 59 |
-| 03.11.2015 | 01.01.2016 | Art. 2 Abs. 1, Tabelle, "ab 5 000 001.– bis 10 000 000" | umbenannt | OGS 2015, 59 |
-| 03.11.2015 | 01.01.2016 | Art. 2 Abs. 1, Tabelle, "ab 5 000 001.– bis 10 000 000" / "%-Anteile der Versicherungsbeiträge" | geändert | OGS 2015, 59 |
+| 03.11.2015 | 01.01.2016 | Art. 2 Abs. 1, Tabelle, "ab 5 000 001.– bis 10 000 000.–" | umbenannt | OGS 2015, 59 |
+| 03.11.2015 | 01.01.2016 | Art. 2 Abs. 1, Tabelle, "ab 5 000 001.– bis 10 000 000.–" / "%-Anteile der Versicherungsbeiträge" | geändert | OGS 2015, 59 |
 | 03.11.2015 | 01.01.2016 | Art. 2 Abs. 1, Tabelle, "ab 10 000 001.– bis 75 000 000.–" | eingefügt | OGS 2015, 59 |
 | 03.11.2015 | 01.01.2016 | Art. 2 Abs. 1, Tabelle, "ab 75 000 001.–" | eingefügt | OGS 2015, 59 |
+| 01.09.2020 | 01.01.2021 | Art. 2 Abs. 1, Tabelle, "bis 100 000.–" / "%-Anteile der Versicherungsbeiträge" | geändert | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 2 Abs. 1, Tabelle, "ab 100 001.– bis 500 000.–" / "%-Anteile der Versicherungsbeiträge" | geändert | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 2 Abs. 1, Tabelle, "ab 500 001.– bis 1 000 000.–" / "%-Anteile der Versicherungsbeiträge" | geändert | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 2 Abs. 1, Tabelle, "ab 1 000 001.– bis 5 000 000.–" / "%-Anteile der Versicherungsbeiträge" | geändert | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 2 Abs. 1, Tabelle, "ab 5 000 001.– bis 10 000 000.–" | umbenannt | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 2 Abs. 1, Tabelle, "ab 5 000 001.– bis 10 000 000.–" / "%-Anteile der Versicherungsbeiträge" | geändert | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 2 Abs. 1, Tabelle, "ab 10 000 001.– bis 75 000 000.–" / "%-Anteile der Versicherungsbeiträge" | geändert | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 2 Abs. 1, Tabelle, "ab 75 000 001.–" / "%-Anteile der Versicherungsbeiträge" | geändert | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 2 Abs. 2 | aufgehoben | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 3 Abs. 1 | geändert | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 4 Abs. 1 | geändert | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 4 Abs. 1, Tabelle, "bis 50 000.–" | eingefügt | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 4 Abs. 1, Tabelle, "ab 50 001.– bis 100 000.–" | eingefügt | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 4 Abs. 1, Tabelle, "ab 100 001.–" | eingefügt | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 4 Abs. 2 | aufgehoben | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 4a | eingefügt | OGS 2020, 36 |
+| 01.09.2020 | 01.01.2021 | Art. 5 Abs. 1 | geändert | OGS 2020, 36 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.11.2010 | 01.01.2011 | Erstfassung | OGS 2010, 68 |
+| Art. 2 Abs. 1, Tabelle, "bis 100 000.–" / "%-Anteile der Versicherungsbeiträge" | 01.09.2020 | 01.01.2021 | geändert | OGS 2020, 36 |
+| Art. 2 Abs. 1, Tabelle, "ab 100 001.– bis 500 000.–" / "%-Anteile der Versicherungsbeiträge" | 01.09.2020 | 01.01.2021 | geändert | OGS 2020, 36 |
 | Art. 2 Abs. 1, Tabelle, "ab 500 001.– bis 1 000 000.–" / "%-Anteile der Versicherungsbeiträge" | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 59 |
+| Art. 2 Abs. 1, Tabelle, "ab 500 001.– bis 1 000 000.–" / "%-Anteile der Versicherungsbeiträge" | 01.09.2020 | 01.01.2021 | geändert | OGS 2020, 36 |
 | Art. 2 Abs. 1, Tabelle, "ab 1 000 001.– bis 5 000 000.–" | 03.11.2015 | 01.01.2016 | umbenannt | OGS 2015, 59 |
 | Art. 2 Abs. 1, Tabelle, "ab 1 000 001.– bis 5 000 000.–" / "%-Anteile der Versicherungsbeiträge" | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 59 |
-| Art. 2 Abs. 1, Tabelle, "ab 5 000 001.– bis 10 000 000" | 03.11.2015 | 01.01.2016 | umbenannt | OGS 2015, 59 |
-| Art. 2 Abs. 1, Tabelle, "ab 5 000 001.– bis 10 000 000" / "%-Anteile der Versicherungsbeiträge" | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 59 |
+| Art. 2 Abs. 1, Tabelle, "ab 1 000 001.– bis 5 000 000.–" / "%-Anteile der Versicherungsbeiträge" | 01.09.2020 | 01.01.2021 | geändert | OGS 2020, 36 |
+| Art. 2 Abs. 1, Tabelle, "ab 5 000 001.– bis 10 000 000.–" | 03.11.2015 | 01.01.2016 | umbenannt | OGS 2015, 59 |
+| Art. 2 Abs. 1, Tabelle, "ab 5 000 001.– bis 10 000 000.–" | 01.09.2020 | 01.01.2021 | umbenannt | OGS 2020, 36 |
+| Art. 2 Abs. 1, Tabelle, "ab 5 000 001.– bis 10 000 000.–" / "%-Anteile der Versicherungsbeiträge" | 03.11.2015 | 01.01.2016 | geändert | OGS 2015, 59 |
+| Art. 2 Abs. 1, Tabelle, "ab 5 000 001.– bis 10 000 000.–" / "%-Anteile der Versicherungsbeiträge" | 01.09.2020 | 01.01.2021 | geändert | OGS 2020, 36 |
 | Art. 2 Abs. 1, Tabelle, "ab 10 000 001.– bis 75 000 000.–" | 03.11.2015 | 01.01.2016 | eingefügt | OGS 2015, 59 |
+| Art. 2 Abs. 1, Tabelle, "ab 10 000 001.– bis 75 000 000.–" / "%-Anteile der Versicherungsbeiträge" | 01.09.2020 | 01.01.2021 | geändert | OGS 2020, 36 |
 | Art. 2 Abs. 1, Tabelle, "ab 75 000 001.–" | 03.11.2015 | 01.01.2016 | eingefügt | OGS 2015, 59 |
+| Art. 2 Abs. 1, Tabelle, "ab 75 000 001.–" / "%-Anteile der Versicherungsbeiträge" | 01.09.2020 | 01.01.2021 | geändert | OGS 2020, 36 |
+| Art. 2 Abs. 2 | 01.09.2020 | 01.01.2021 | aufgehoben | OGS 2020, 36 |
+| Art. 3 Abs. 1 | 01.09.2020 | 01.01.2021 | geändert | OGS 2020, 36 |
+| Art. 4 Abs. 1 | 01.09.2020 | 01.01.2021 | geändert | OGS 2020, 36 |
+| Art. 4 Abs. 1, Tabelle, "bis 50 000.–" | 01.09.2020 | 01.01.2021 | eingefügt | OGS 2020, 36 |
+| Art. 4 Abs. 1, Tabelle, "ab 50 001.– bis 100 000.–" | 01.09.2020 | 01.01.2021 | eingefügt | OGS 2020, 36 |
+| Art. 4 Abs. 1, Tabelle, "ab 100 001.–" | 01.09.2020 | 01.01.2021 | eingefügt | OGS 2020, 36 |
+| Art. 4 Abs. 2 | 01.09.2020 | 01.01.2021 | aufgehoben | OGS 2020, 36 |
+| Art. 4a | 01.09.2020 | 01.01.2021 | eingefügt | OGS 2020, 36 |
+| Art. 5 Abs. 1 | 01.09.2020 | 01.01.2021 | geändert | OGS 2020, 36 |
 
 [^1]: GDB 853.1
+[^2]: Der Regierungsratsbeschluss über die Ermässigung des Verwaltungskostenbeitrags bei Nutzung des elektronischen Geschäftsverkehrs über das Kundenportal der Ausgleichskasse vom 1. Dezember 2020 ist auf der Webseite der Ausgleichskasse Obwalden (http://www.akow.ch) publiziert (OGS 2020, 53).
