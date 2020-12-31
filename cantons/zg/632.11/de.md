@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/106562/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20254"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 zum Steuergesetz
-Vom 30. Januar 2001 (Stand 1. Januar 2016)
+Vom 30. Januar 2001 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf §§ 7 Abs. 4, 14 Abs. 3, 20 Abs. 2, 54 Abs. 4, 156, 158 Abs. 1
@@ -58,7 +58,8 @@ GS 27, 1
 Steuererleichterungen können bei besonderen Voraussetzungen gewährt
 werden wie insbesondere
 a) Schaffung einer massgeblichen Zahl von Arbeitsplätzen oder Lehrstellen;
-b) Förderung einer nachhaltigen Entwicklung des Lebens- und Wirtschaftsraumes Kanton Zug;
+b) Förderung einer nachhaltigen Entwicklung des Lebens- und
+Wirtschaftsraumes Kanton Zug;
 c) Förderung von innovativer Wirtschaftstätigkeit.
 4
 Die Ermässigung wird als prozentuale Reduktion der Einkommens- und
@@ -322,7 +323,8 @@ gewährt wurden. Vorbehalten bleiben Ausnahmefälle.
 Steuererleichterungen können bei besonderen Voraussetzungen gewährt
 werden wie insbesondere
 a) Schaffung einer massgeblichen Zahl von Arbeitsplätzen oder Lehrstellen;
-b) Förderung einer nachhaltigen Entwicklung des Lebens- und Wirtschaftsraumes Kanton Zug;
+b) Förderung einer nachhaltigen Entwicklung des Lebens- und
+Wirtschaftsraumes Kanton Zug;
 c) Förderung von innovativer Wirtschaftstätigkeit.
 4
 Die Ermässigung wird als prozentuale Reduktion der Gewinn- und Kapitalsteuern gewährt.
@@ -376,19 +378,31 @@ Für Gesellschaften und Genossenschaften, die vorwiegend sozialen Wohnungsbau mi
 
 3. Quellensteuer
 § 29
-Nebenerwerb
+Ordentliche Veranlagung bei Vergütungen aus dem Ausland *
 1
-Als Nebenerwerb gilt eine Tätigkeit, bei der
-a) die wöchentliche Arbeitszeit in der Regel weniger als 15 Stunden beträgt oder monatlich 60 Stunden nicht übersteigt und
-b) das Bruttoeinkommen weniger als Fr. 2000.– monatlich beträgt.
-§ 30
-Besondere Berufsauslagen
-1
-Die kantonale Steuerverwaltung trägt bei Personen, welche im Kanton einer zeitlich befristeten Erwerbstätigkeit nachgehen, den besonderen Berufsauslagen durch entsprechende Abzüge Rechnung.
-
+Erhält eine steuerpflichtige Person die Vergütungen von einer nicht in der
+Schweiz ansässigen Schuldnerin oder einem nicht in der Schweiz ansässigen Schuldner der steuerbaren Leistung, so wird sie im ordentlichen Verfahren veranlagt. *
+a) * …
+b) * …
+2
+Sie wird jedoch im Kanton an der Quelle besteuert, wenn: *
+a) die Vergütung der Leistung von einer in der Schweiz gelegenen
+Betriebsstätte oder festen Einrichtung der Arbeitgeberin oder des
+Arbeitgebers getragen wird;
+b) eine Arbeitnehmerentsendung unter verbundenen Gesellschaften vorliegt und die Gesellschaft mit Sitz in der Schweiz als faktische Arbeitgeberin zu qualifizieren ist; oder
 9
 
 632.11
+c)
+
+eine ausländische Personalverleiherin oder ein ausländischer Personalverleiher im Widerspruch zu Art. 12 Abs. 2 des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989 (AVG) 1) Personal an einen Einsatzbetrieb
+in der Schweiz verleiht und die Vergütung der Leistung von diesem
+Einsatzbetrieb getragen wird.
+
+§ 30 *
+
+…
+
 § 31
 Wechsel der Veranlagungsart
 1
@@ -407,8 +421,7 @@ Die an der Quelle erhobene Steuer ist im Zeitpunkt der Fälligkeit oder Verrechn
 Der Steuerbetrag ist in der Regel innert 30 Tagen nach Fälligkeit von der
 Schuldnerin oder dem Schuldner der steuerbaren Leistung der Steuerverwaltung zu überweisen.
 3
-Für verspätet entrichtete Steuern werden Verzugszinsen belastet bzw. bei
-zuviel bezahlten Steuern Vergütungszinsen geleistet.
+Für verspätet entrichtete Steuern werden Verzugszinsen belastet. *
 4
 Im Übrigen gelten die allgemeinen Regeln des Steuerbezugs.
 
@@ -419,6 +432,13 @@ Aufsicht über die Inventaraufnahme
 Die kantonale Steuerverwaltung beaufsichtigt die Durchführung der Inventaraufnahme durch die zuständige Gemeinde. Sie kann zu diesem Zweck
 Weisungen erlassen.
 
+1)
+
+10
+
+SR 823.11
+
+632.11
 5. Steuerbezug
 § 34
 Allgemeine Fälligkeiten und Zahlungsfrist
@@ -430,12 +450,7 @@ Die Jahressteuern der juristischen Personen werden für Gesellschaften
 a) mit Geschäftsjahresende ab Juli bis Dezember am 1. März und
 b) mit Geschäftsjahresende ab Januar bis Juni am 1. September des auf
 das Bemessungs- und Steuerjahr folgenden Jahres fällig.
-
-10
-
-632.11
 3
-
 Die übrigen Steuern wie insbesondere Erbschafts- und Schenkungssteuern,
 Nachsteuern, Sondersteuern auf Liquidationsgewinnen, Kapitalabfindungen
 usw. sowie Bussen, Gebühren und Verfahrenskosten werden mit der Rechnungsstellung fällig.
@@ -464,6 +479,10 @@ ganze provisorische Jahressteuer bezahlen, erhalten einen Skonto von 0 Prozent. 
 Die Finanzdirektion kann den Skonto bei wesentlich geänderten Verhältnissen auf maximal 3 Prozent erhöhen.
 3
 Juristische Personen haben keinen Anspruch auf einen Skonto.
+
+11
+
+632.11
 § 37
 Vergütungszins
 1
@@ -472,12 +491,7 @@ bezahlten Betrages vom Tage der Einzahlung an verzinst.
 2
 Sofern kein Anspruch auf den Skonto (§ 36) oder ein Anspruch auf Verzinsung gemäss Abs. 1 besteht, werden im Steuerjahr geleistete Zahlungen
 oder zur Verrechnung stehende Guthaben der steuerpflichtigen Person verzinst. *
-
-11
-
-632.11
 3
-
 Unterbleibt gemäss Abs. 2 auf Begehren der steuerpflichtigen Person die
 Rückerstattung eines Steuerguthabens und ist an die Steuer des Folgejahres
 anzurechnen, wird dieses Steuerguthaben höchstens im Ausmass des Betrages der Jahressteuer verzinst.
@@ -504,15 +518,16 @@ Fristerstreckungen zur Einreichung einer Steuererklärung sind im Jahr der
 Pflicht zur Einreichung gebührenfrei. Für weitergehende Fristverlängerungen wird eine Bearbeitungsgebühr bis zu 50 Franken verlangt.
 2
 Für Auskünfte wird eine Gebühr bis zu 100 Franken erhoben.
+
+12
+
+632.11
 § 41
 Nichteinhalten der Zahlungsfristen
 1
 Für eingeschriebene Mahnungen wegen Nichteinhaltens der Zahlungsfristen, für die Einleitung einer Betreibung, die Sicherstellung sowie das Begehren um Rechtsöffnung wird eine Bearbeitungsgebühr bis zu 100 Franken
 verlangt.
 
-12
-
-632.11
 7. Grundstückgewinnsteuer
 § 42
 Überführung vom Privatvermögen ins Geschäftsvermögen
@@ -532,6 +547,9 @@ Zustellung ohne Unterschrift
 Aufforderungen und Mahnungen zur Einreichung einer Steuererklärung
 sowie Veranlagungen, Steuerrechnungen und Zahlungsaufforderungen können durch Formular erfolgen und bedürfen keiner Unterschrift.
 
+13
+
+632.11
 9. Vollzug von Bundesgesetzgebung
 9.1. Direkte Bundessteuer
 § 45
@@ -539,18 +557,11 @@ Zuständigkeit
 1
 Die kantonale Steuerverwaltung vollzieht als Kantonale Verwaltung für
 die direkte Bundessteuer das Bundesgesetz über die direkte Bundessteuer
-(DBG) vom 14. Dezember 19901), soweit diese Verordnung nicht etwas anderes bestimmt.
+(DBG) vom 14. Dezember 19901), soweit diese Verordnung nicht etwas
+anderes bestimmt.
 2
 Soweit das Verfahren nicht bundesrechtlich geregelt ist, gelten sinngemäss
 die Bestimmungen des Steuergesetzes.
-
-1)
-
-SR 642.11
-
-13
-
-632.11
 § 46
 Zeitliche Bemessung, Steuerbezug
 1
@@ -578,7 +589,15 @@ hat keine aufschiebende Wirkung.
 Inventaraufnahme und Aufsicht
 1
 Die Inventaraufnahme sowie eine allenfalls notwendige Siegelung erfolgen durch die zuständige Gemeinde.
+1)
+
+14
+
+SR 642.11
+
+632.11
 2
+
 Die Kantonale Verwaltung für die direkte Bundessteuer übt die unmittelbare Aufsicht über die Inventarisation aus und sorgt für eine gleichmässige
 Durchführung in allen Gemeinden.
 
@@ -588,14 +607,6 @@ Zuständigkeit
 1
 Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton obliegenden Aufgaben das Bundesgesetz über die Verrechnungssteuer vom
 13. Oktober 19651) und trifft die entsprechenden Entscheide.
-
-1)
-
-14
-
-SR 642.21
-
-632.11
 § 50
 Verfahren
 1
@@ -614,12 +625,21 @@ Die Verrechnungssteuer wird in der Regel mit den vom Kanton und den
 Gemeinden zu erhebenden Einkommens- und Vermögenssteuern verrechnet.
 In Ausnahmefällen kann eine Rückerstattung in bar erfolgen.
 
+1)
+2)
+
+SR 642.21
+SR 642.21
+
+15
+
+632.11
 9.3. Pauschale Steueranrechnung
 § 52
 Zuständigkeit
 1
 Die kantonale Steuerverwaltung vollzieht im Rahmen der dem Kanton obliegenden Aufgaben die Verordnung über die pauschale Steueranrechnung
-vom 22. August 19673) und trifft die entsprechenden Entscheide.
+vom 22. August 19671) und trifft die entsprechenden Entscheide.
 § 53
 Verfahren
 1
@@ -633,16 +653,6 @@ Der Antrag auf Anrechnung ist zusammen mit der Steuererklärung einzureichen.
 Der Betrag der pauschalen Steueranrechnung wird mit den Steuern des
 Bundes, des Kantons und der Gemeinden verrechnet oder den Begünstigten
 ausbezahlt.
-
-2)
-3)
-
-SR 642.21
-SR 672.201
-
-15
-
-632.11
 § 55
 Belastung von Kanton und Gemeinden
 1
@@ -662,6 +672,14 @@ Bundessteuer
 1
 Der Abzug der ausserordentlichen Aufwendungen erfolgt für die direkte
 Bundessteuer nach dem für die Kantons- und Gemeindesteuern massgebenden Revisionsverfahren (Art. 218 Abs. 4 Bst. a DBG).
+
+1)
+
+16
+
+SR 672.201
+
+632.11
 § 58
 Inkrafttreten und Aufhebung bisherigen Rechts
 1
@@ -682,43 +700,35 @@ Reglement für die Beamten der kantonalen Steuerverwaltung vom
 5.
 Regierungsratsbeschluss über die Erhebung der Kirchensteuer von
 Personen in gemischter Ehe vom 10. Dezember 19555);
+6.
+Regierungsratsbeschluss betreffend Entschädigung der Gemeinden bei
+Nachlass-Inventaraufnahmen für die direkte Bundessteuer vom
+13. Juni 19956);
+7.
+Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 4. Januar 19957);
+8.
+Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer vom 30. Dezember 19668);
+9.
+Vollziehungsverordnung zum Bundesratsbeschluss über die pauschale
+Steueranrechnung vom 11. Dezember 19679).
+
+§§ 49–51 vom Bund genehmigt am 9. März 2001.
 
 1)
 2)
 3)
 4)
 5)
-
-16
+6)
+7)
+8)
+9)
 
 GS 21, 257
 GS 25, 15
 GS 21, 575
 GS 15, 285
 GS 17, 293
-
-632.11
-6.
-
-7.
-8.
-9.
-
-Regierungsratsbeschluss betreffend Entschädigung der Gemeinden bei
-Nachlass-Inventaraufnahmen für die direkte Bundessteuer vom
-13. Juni 19956);
-Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 4. Januar 19957);
-Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer vom 30. Dezember 19668);
-Vollziehungsverordnung zum Bundesratsbeschluss über die pauschale
-Steueranrechnung vom 11. Dezember 19679).
-
-§§ 49–51 vom Bund genehmigt am 9. März 2001.
-
-6)
-7)
-8)
-9)
-
 GS 25, 115
 GS 25, 1
 GS 19, 271
@@ -931,6 +941,13 @@ Beschluss
 15.12.2015
 15.12.2015
 15.12.2015
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
 
 Inkrafttreten
 01.01.2016
@@ -941,6 +958,13 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 § 4 Abs. 3
@@ -951,6 +975,13 @@ Element
 § 31bis
 § 36 Abs. 1
 § 37 Abs. 2
+§ 29
+§ 29 Abs. 1
+§ 29 Abs. 1, a)
+§ 29 Abs. 1, b)
+§ 29 Abs. 2
+§ 30
+§ 32 Abs. 3
 
 Änderung
 aufgehoben
@@ -960,6 +991,13 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
 geändert
 
 GS Fundstelle
@@ -971,6 +1009,13 @@ GS 2015/070
 GS 2015/070
 GS 2015/069
 GS 2015/069
+GS 2020/061
+GS 2020/061
+GS 2020/061
+GS 2020/061
+GS 2020/061
+GS 2020/061
+GS 2020/061
 
 19
 
@@ -1013,7 +1058,7 @@ Ingress
 § 19bis
 § 22
 § 26
-§ 31bis
+§ 29
 
 20
 
@@ -1053,7 +1098,7 @@ Beschluss
 15.12.2015
 15.12.2015
 28.11.2006
-02.10.2012
+20.10.2020
 
 Inkrafttreten
 01.01.2001
@@ -1091,7 +1136,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2007
-01.01.2013
+01.01.2021
 
 Änderung
 Erstfassung
@@ -1129,7 +1174,7 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
-eingefügt
+Titel geändert
 
 GS Fundstelle
 GS 27, 1
@@ -1167,11 +1212,18 @@ GS 31, 631
 GS 2015/070
 GS 2015/070
 GS 28, 869
-GS 31, 631
+GS 2020/061
 
 632.11
 Element
+§ 29 Abs. 1
+§ 29 Abs. 1, a)
+§ 29 Abs. 1, b)
+§ 29 Abs. 2
+§ 30
 § 31bis
+§ 31bis
+§ 32 Abs. 3
 § 36 Abs. 1
 § 36 Abs. 1
 § 37 Abs. 2
@@ -1181,7 +1233,14 @@ Element
 § 56
 
 Beschluss
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+02.10.2012
 15.12.2015
+20.10.2020
 25.11.2014
 15.12.2015
 15.12.2015
@@ -1191,7 +1250,14 @@ Beschluss
 02.10.2012
 
 Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2013
 01.01.2016
+01.01.2021
 01.01.2015
 01.01.2016
 01.01.2016
@@ -1201,7 +1267,14 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+geändert
 aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1211,7 +1284,14 @@ wieder in Kraft
 aufgehoben
 
 GS Fundstelle
+GS 2020/061
+GS 2020/061
+GS 2020/061
+GS 2020/061
+GS 2020/061
+GS 31, 631
 GS 2015/070
+GS 2020/061
 GS 2014/061
 GS 2015/069
 GS 2015/069
