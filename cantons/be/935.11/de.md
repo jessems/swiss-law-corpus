@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/99904/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/202032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 935.11
 
 Gastgewerbegesetz (GGG)
-vom 11.11.1993 (Stand 01.05.2019)
+vom 11.11.1993 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf die Artikel 31 und 32quater der Bundesverfassung,
@@ -231,24 +231,18 @@ trägt dem Umfang und der Bedeutung der verschiedenen Betriebsarten
 Rechnung.
 
 Art. 10
-1
+1–2
 …*
-
-Verkauf alkoholischer Getränke *
-
-2
-
-…*
-
 3
-
-Betriebsbewilligungen R und S werden nur erteilt für
 
 a
 b
 c
 d
 
+Verkauf alkoholischer Getränke *
+
+Betriebsbewilligungen R und S werden nur erteilt für
 Lebensmittelgeschäfte,
 Getränkefachgeschäfte oder -produktionsbetriebe,
 Hausliefer- und Partydienste sowie
@@ -361,17 +355,13 @@ in den Betrieben der Rebbäuerinnen und Rebbauern.
 Werden mehr als blosse Kostproben abgegeben, ist eine Bewilligung für eine
 Festwirtschaft erforderlich.
 Art. 17
-Spiele
+Geldspiele *
 1
-Spiele um Geld oder Geldeswert, bei denen der Gewinn bloss vom Zufall abhängt (Glücksspiele), sind in Gastgewerbebetrieben verboten.
-2
+Geldspiele in Gastgewerbebetrieben richten sich nach der Geldspielgesetzgebung des Bundes und des Kantons. *
+2–3
 
-Die Lotteriegesetzgebung bleibt vorbehalten.
+…*
 
-3
-
-Kursäle bedürfen zusätzlich zur Betriebsbewilligung einer Spielkonzession
-gemäss Artikel 35 der Bundesverfassung.
 Art. 18
 Nachtlokale
 1
@@ -392,14 +382,6 @@ Für das Zurverfügungstellen von Räumlichkeiten, die für die Ausübung der
 Prostitution bestimmt sind, ist eine Bewilligung gemäss dem Gesetz vom 7.
 Juni 2012 über das Prostitutionsgewerbe (PGG)1) erforderlich.
 
-1)
-
-BSG 935.90
-
-7
-
-935.11
-
 5 Die verantwortliche Person und ihre Aufgaben
 Art. 19
 Anforderungen
@@ -408,12 +390,20 @@ Jeder Betrieb ist durch eine verantwortliche natürliche Person zu führen, die
 a
 b
 c
-d
-e
+1)
 
 für die einwandfreie Betriebsführung Gewähr bietet;
 nachweist, dass sie zivilrechtlich berechtigt ist, den Betrieb zu leiten;
 den ganzen Betrieb persönlich und in eigener Verantwortung leitet;
+BSG 935.90
+
+7
+
+935.11
+
+d
+e
+
 handlungsfähig ist und einen guten Leumund geniesst sowie
 über einen gastgewerblichen Fähigkeitsausweis oder eine andere anerkannte Ausbildung gemäss Artikel 20 verfügt, sofern diese in der Betriebsbewilligung vorgeschrieben ist.
 2
@@ -453,13 +443,7 @@ b
 sorgt für Ruhe und Ordnung in ihrem Betrieb;
 führt den Betrieb so, dass für die Nachbarschaft keine übermässigen
 Einwirkungen entstehen;
-
-935.11
-
-8
-
 c
-
 hält ihre Gäste dazu an, in der Umgebung des Betriebs keinen unnötigen
 Lärm zu verursachen;
 d
@@ -468,6 +452,11 @@ fordert sie zum Verlassen des Betriebs auf.
 2
 Sie kann Personen wegweisen, die ihren Anordnungen nicht Folge leisten
 oder durch ihr Benehmen öffentliches Ärgernis erregen.
+
+935.11
+
+8
+
 Art. 21a * Anforderungen an das Sicherheitspersonal
 1
 Die verantwortliche Person sorgt dafür, dass die Mitarbeiterinnen und Mitarbeiter im Sicherheitsbereich, namentlich die Türsteherinnen und Türsteher, folgende Voraussetzungen erfüllen:
@@ -500,11 +489,6 @@ Die zuständigen Aufsichts- und Kontrollorgane sind bei der Erfüllung ihrer Auf
 2
 
 Es ist ihnen jederzeit Zugang zu allen Betriebsräumen zu gestatten und Einsicht in die Geschäftsbücher zu gewähren, soweit dies zur Erfüllung ihrer Aufgaben notwendig ist.
-
-9
-
-935.11
-
 Art. 24
 Gästekontrolle
 1
@@ -517,6 +501,11 @@ Kontrollorganen jederzeit zur Einsichtnahme zur Verfügung zu stellen.
 
 Die eidgenössischen Vorschriften über die Anmeldung von Ausländerinnen
 und Ausländern bleiben vorbehalten.
+
+9
+
+935.11
+
 Art. 25
 Konsumentenschutz
 1
@@ -564,13 +553,7 @@ die Innenräume rauchfrei einrichten,
 über das Rauchverbot informieren, beispielsweise mit Verbotstafeln,
 die Gäste anhalten, das Rauchen zu unterlassen,
 nötigenfalls Personen wegweisen, die das Verbot missachten.
-
-935.11
-
-10
-
 4
-
 Der Schutz der Arbeitnehmerinnen und Arbeitnehmer richtet sich nach der
 eidgenössischen Arbeitsgesetzgebung.
 Art. 28
@@ -578,6 +561,11 @@ Alkoholfreie Getränke
 1
 Gastgewerbebetriebe mit Alkoholausschank haben mindestens drei alkoholfreie Getränke billiger anzubieten als das billigste alkoholhaltige Getränk in der
 gleichen Menge.
+
+935.11
+
+10
+
 Art. 29
 Alkoholabgabeverbote
 1
@@ -617,16 +605,6 @@ Klagbarkeit
 Werden alkoholische Getränke aufgedrängt oder an Betrunkene abgegeben,
 sind daraus entstandene Getränkeforderungen nicht klagbar.
 
-1)
-2)
-
-Entspricht dem bisherigen Absatz 3
-BSG 930.1
-
-11
-
-935.11
-
 6 Zuständigkeiten und Verfahren
 Art. 31
 Gastgewerbliche Verfahren *
@@ -638,7 +616,16 @@ Gesuche sind bei der Standortgemeinde einzureichen; diese prüft und leitet
 sie mit ihrer Stellungnahme an die Bewilligungsbehörde weiter. *
 3
 
+1)
+2)
+
 …*
+Entspricht dem bisherigen Absatz 3
+BSG 930.1
+
+11
+
+935.11
 
 Art. 32
 Übertragung *
@@ -655,19 +642,7 @@ eine Frist von höchstens einem Jahr an. *
 Die Bewilligungsbehörde kann die Einräumung einer Frist gemäss Absatz 2
 verweigern, wenn für den gleichen Betrieb innert der letzten fünf Jahre bereits
 einmal eine solche Frist eingeräumt worden war. *
-Art. 33 *
-
-…
-
-Art. 34 *
-
-…
-
-Art. 35 *
-
-…
-
-Art. 36 *
+Art. 33–36 *
 
 …
 
@@ -683,10 +658,6 @@ Die Kantonspolizei kann für bestimmte Aufgaben beigezogen werden.
 3
 
 …*
-
-935.11
-
-12
 
 Art. 38
 Schliessung
@@ -715,6 +686,11 @@ verfügen, wenn die verantwortliche Person ihre Aufgaben nur ungenügend erfüll
 
 In der Verfügung ist festzuhalten, ob die Schliessung gestützt auf Absatz 1
 oder Absatz 2 erfolgt. *
+
+935.11
+
+12
+
 4
 
 Beschwerden gegen Schliessungsverfügungen gemäss Absatz 1 kommt keine aufschiebende Wirkung zu, sofern in der Verfügung nichts anderes angeordnet wird. *
@@ -739,29 +715,22 @@ a
 b
 c
 d
+e
+f
+g
+h
+i
 
 Auflagen wie das Schliessen von Fenstern oder das Beschränken der
 Verstärkerleistung,
 Verbieten oder Einschränken des Ausschanks alkoholischer Getränke,
 Verbot von Unterhaltungsveranstaltungen,
 Einschränken oder Aufheben der Möglichkeit frei wählbarer Verlängerungen,
-
-13
-
-935.11
-
-e
-f
-g
-h
-
 Vorverlegen der Schliessungsstunde,
 Beschränken des Angebots,
 Bereitstellen zusätzlicher Parkplätze oder eines Parkdienstes,
 Erlangen einer Ausbildung gemäss Artikel 20 oder Besuch von Fachkursen,
 Bereitstellen eines Ordnungsdienstes.
-
-i
 
 8 Abgaben
 Art. 41
@@ -774,6 +743,11 @@ in den Fonds für Suchtprobleme der kantonalen Gesundheits- und Fürsorgedirekti
 
 Die Abgaben werden für Betriebsbewilligungen bei der Abnahme festgelegt
 und jährlich bezogen; für Einzelbewilligungen werden sie bei der Erteilung festgelegt und bezogen.
+
+13
+
+935.11
+
 3
 
 Den Bezugsstellen wird eine Entschädigung von höchstens fünf Prozent der
@@ -806,12 +780,12 @@ Bemessung
 Die Volkswirtschaftsdirektion erlässt Richtlinien für die Bemessung der Alkoholabgabe und bestimmt die Bezugsentschädigung.
 2
 
+Die Richtlinien berücksichtigen
+
 a
 b
 c
 d
-
-Die Richtlinien berücksichtigen
 
 Ausschankfläche bzw. Verkaufsfläche für alkoholische Getränke,
 Lage,
@@ -819,11 +793,6 @@ Betriebsart und
 jährliche Betriebszeit.
 3
 Die Berufsverbände sind anzuhören.
-
-935.11
-
-14
-
 Art. 44
 Bezug
 1
@@ -847,7 +816,11 @@ Werden diesem Gesetz unterstellte Tätigkeiten ohne die erforderlichen Bewilligu
 2
 
 Zusätzlich zur Abgabe kann eine Strafabgabe bis zum fünffachen des ordentlichen Betrags erhoben werden.
+
+935.11
 3
+
+14
 
 In schweren Fällen tritt die Strafanzeige an die Stelle einer Strafabgabe.
 
@@ -879,11 +852,6 @@ Rechtspflege
 1
 Beschwerden gegen Verfügungen, die gestützt auf dieses Gesetz erlassen
 werden, beurteilt die Volkswirtschaftsdirektion. *
-
-15
-
-935.11
-
 2
 
 Entscheide der bernischen gastgewerblichen Berufsverbände über die Zulassung zu Kurs und Prüfung sowie die Verweigerung eines Fähigkeitsausweises
@@ -898,16 +866,26 @@ Strafbestimmungen *
 1
 Mit Busse von 200 Franken bis 20'000 Franken wird bestraft, wer *
 a
+b
+c
+d
+1)
+2)
 
 eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im
 Besitz der entsprechenden Bewilligung zu sein,
-b
 die Aufgaben gemäss diesem Gesetz nicht erfüllt,
-c
 die in einer Bewilligung eingeräumten Rechte überschreitet,
-d
 die gestützt auf die Artikel 38 bis 40 getroffenen Anordnungen missachtet,
+BSG 724.1
+BSG 155.21
+
+15
+
+935.11
+
 e
+
 den Betrieb zur Schliessungsstunde nicht schliesst, ohne im Besitz einer
 gültigen Überzeitbewilligung zu sein.
 f* …
@@ -931,25 +909,15 @@ a
 b
 c
 d
-e
-1)
-2)
 
 andere mit dem Vollzug des Gastgewerbegesetzes befasste Behörden,
 die Lebensmittel- und Feuerpolizei,
 die eidgenössische Alkoholverwaltung,
 mit dem Vollzug des Arbeits- und des Ausländerrechts befasste kantonale
 Stellen,
+e
 mit der Berufsbildung befasste kantonale Stellen,
-BSG 724.1
-BSG 155.21
-
-935.11
-
-16
-
 f
-
 die Kontrollstelle für den Landesgesamtarbeitsvertrag des Gastgewerbes
 sowie
 g
@@ -969,6 +937,10 @@ Gesetzes gültig.
 2
 
 Die Befristung auf die Patentperiode fällt weg.
+
+935.11
+
+16
 
 Art. 53
 Anwendbares Recht
@@ -997,6 +969,7 @@ Bisherige, nicht mehr vorgesehene Betriebsarten sind in der Regel dem neuen Rech
 
 Ist eine Anpassung aus besonderen Gründen ausgeschlossen, bleiben sie im
 bisherigen Umfang gestattet.
+
 1)
 
 Aufgehoben durch Tourismusentwicklungsgesetz vom 20. 6. 2005, BSG 935.211
@@ -1012,7 +985,7 @@ Folgende Erlasse werden geändert:
 1.
 2.
 
-Gesetz vom 12. Februar 1990 über die Förderung des Tourismus 2)
+Gesetz vom 12. Februar 1990 über die Förderung des Tourismus 1)
 Gesetz vom 3. Dezember 1961 über das Fürsorgewesen (BSG 860.1)
 
 Art. 57
@@ -1046,7 +1019,7 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 1205 vom 13. April 1994:
 Inkraftsetzung auf den 1. Juli 1994
 
-2)
+1)
 
 Aufgehoben durch Tourismusentwicklungsgesetz vom 20. 6. 2005, BSG 935.211
 
@@ -1284,6 +1257,10 @@ Beschluss
 13.06.2018
 13.06.2018
 13.06.2018
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
 935.11
 Inkrafttreten
@@ -1294,6 +1271,10 @@ Inkrafttreten
 01.05.2019
 01.05.2019
 01.05.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Art. 27
@@ -1303,6 +1284,10 @@ Art. 18a
 Art. 21a
 Titel T1
 Art. T1-1
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
 
 Änderung
 geändert
@@ -1312,6 +1297,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 09-26
@@ -1321,6 +1310,10 @@ BAG-Fundstelle
 19-013
 19-013
 19-013
+20-115
+20-115
+20-115
+20-115
 
 935.11
 
@@ -1339,6 +1332,10 @@ Art. 14
 Art. 15 Abs. 3
 Art. 16 Abs. 1
 Art. 16 Abs. 2, a
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
 Art. 18a
 Art. 20 Abs. 1
 Art. 21a
@@ -1366,10 +1363,6 @@ Art. 39
 Art. 40
 Art. 48 Abs. 1
 Art. 48 Abs. 1
-Art. 48 Abs. 3
-Art. 49
-Art. 49 Abs. 1
-Art. 49 Abs. 1, f
 
 Beschluss
 11.11.1993
@@ -1383,6 +1376,10 @@ Beschluss
 21.11.2007
 10.04.2000
 10.04.2000
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 07.06.2012
 29.10.1997
 13.06.2018
@@ -1410,10 +1407,6 @@ Beschluss
 21.11.2007
 10.04.2000
 29.10.2008
-10.04.2000
-10.04.2000
-21.11.2007
-21.11.2007
 
 Inkrafttreten
 01.07.1994
@@ -1427,6 +1420,10 @@ Inkrafttreten
 01.07.2008
 01.12.2000
 01.12.2000
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.04.2013
 01.01.1998
 01.05.2019
@@ -1454,10 +1451,6 @@ Inkrafttreten
 01.07.2008
 01.12.2000
 01.01.2009
-01.12.2000
-01.12.2000
-01.07.2008
-01.07.2008
 
 Änderung
 Erstfassung
@@ -1471,6 +1464,10 @@ geändert
 aufgehoben
 geändert
 geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -1498,10 +1495,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
 
 BAG-Fundstelle
 94-37
@@ -1515,6 +1508,10 @@ BAG-Fundstelle
 08-51
 00-74
 00-74
+20-115
+20-115
+20-115
+20-115
 13-1
 97-94
 19-013
@@ -1542,13 +1539,13 @@ BAG-Fundstelle
 08-51
 00-74
 08-123
-00-74
-00-74
-08-51
-08-51
 
 21
 Element
+Art. 48 Abs. 3
+Art. 49
+Art. 49 Abs. 1
+Art. 49 Abs. 1, f
 Art. 49 Abs. 2
 Art. 49 Abs. 2
 Art. 49 Abs. 3
@@ -1559,6 +1556,10 @@ Art. T1-1
 
 935.11
 Beschluss
+10.04.2000
+10.04.2000
+21.11.2007
+21.11.2007
 14.12.2004
 10.09.2008
 21.11.2007
@@ -1568,6 +1569,10 @@ Beschluss
 13.06.2018
 
 Inkrafttreten
+01.12.2000
+01.12.2000
+01.07.2008
+01.07.2008
 01.01.2007
 01.07.2009
 01.07.2008
@@ -1578,6 +1583,10 @@ Inkrafttreten
 
 Änderung
 geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1586,6 +1595,10 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+00-74
+00-74
+08-51
+08-51
 06-129
 09-26
 08-51
