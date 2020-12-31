@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2020-04-08"
-source: "https://www.lexfind.ch/tolv/192254/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/211155/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 08.04.2020 jusqu'au 31.12.2020 (Actuelle)
-Document généré le : 11.12.2020
+Entrée en vigueur dès le 01.01.2021 jusqu'au 31.12.2021 (Actuelle)
+Document généré le : 17.12.2021
 
 RÈGLEMENT
 concernant la perception des contributions
@@ -24,7 +24,7 @@ vu l'article 240 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (
 vu les articles 58, 58a, 58b et 81 de la loi du 27 février 1963 concernant le droit de mutation et
 l'impôt sur les successions et donations (LMSD)[B]
 vu les articles 38 et 38a de la loi du 5 décembre 1956 sur les impôts communaux (LIC[C] )
-vu la loi annuelle d'impôt[D]
+vu la loi annuelle d'impôt
 vu le préavis du Département des finances
 arrête
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
@@ -32,7 +32,6 @@ arrête
 
 les successions et donations ( BLV 648.11)
 [C] Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
-[D] Publié au receuil annuel
 
 Art. 1
 1 Les dettes fiscales définitives et exécutoires d'un montant inférieur à 20 francs ne sont pas perçues.
@@ -47,6 +46,9 @@ Art. 2
 
 Conseil d'Etat relatifs à la perception échelonnée des impôts des personnes physiques et des
 personnes morales (art. 223, al. 2 LI[A] ) est calculé au taux de :
+-
+
+1,5 % l'an dès le 1er janvier 2001 ;
 
 Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
 Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
@@ -62,10 +64,6 @@ Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
 5
 
 1
-
--
-
-1,5 % l'an dès le 1er janvier 2001 ;
 
 -
 
@@ -365,7 +363,7 @@ rémunératoire versé sur les avances remboursées. Il est au minimum de 20 fra
 
 Art. 10
 
-1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17
 
 1 Pour la période fiscale 2003, le montant des tranches fixé sur la base de l'impôt 2002 est indexé de 8
 
@@ -435,6 +433,7 @@ Modifié par le règlement du 04.12.2013 entré en vigueur le 01.01.2014
 13 Modifié par le règlement du 06.12.2017 entré en vigueur le 01.01.2018
 14 Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
 15 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+17 Modifié par le règlement du 02.12.2020 entré en vigueur le 01.01.2021
 1
 2
 
@@ -464,6 +463,9 @@ l'impôt sur le revenu et de 1 % pour l'impôt sur la fortune des personnes phys
 
 sur la fortune des personnes physiques.
 
+19 Pour le calcul des tranches 2021, l'indexation se rapportant à la période fiscale 2021 est de 1% pour
+
+l'impôt sur le revenu et de 1% pour l'impôt sur la fortune des personnes physiques.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 11
@@ -484,6 +486,8 @@ d'écritures de 50 à 1'000 francs peut être mis à la charge du requérant.
 Art. 14
 1 La consignation des parties en cas d'aliénation d'un immeuble (art. 237, al. 1 LI [A] ) doit être opérée :
 
+1
+
 a.
 
 par versement auprès d'un notaire vaudois qui détiendra la somme pour le compte du canton de
@@ -494,23 +498,20 @@ b.
 soit par versement à l'Administration cantonale des impôts ou à un office d'impôt de district qui la
 portera au crédit du contribuable.
 
-2 L'obligation de consigner des parties peut également être remplie par la remise à l'autorité fiscale
-
-d'une garantie irrévocable établie par un établissement soumis à la loi fédérale du 8 novembre 1934 sur
-les banques et les caisses d'épargne [E] , ayant son siège ou l'une de ses agences dans le canton.
-
-1
-
 Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
 
 7
 
+2 L'obligation de consigner des parties peut également être remplie par la remise à l'autorité fiscale
+
+d'une garantie irrévocable établie par un établissement soumis à la loi fédérale du 8 novembre 1934 sur
+les banques et les caisses d'épargne [D] , ayant son siège ou l'une de ses agences dans le canton.
 3 Lorsque l'impôt définitif et exécutoire relatif à la transaction immobilière est inférieur à la
 
 consignation opérée, la différence est restituée à l'ayant droit; le cas échéant, l'autorité de perception
 avise le notaire.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-[E] Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
+[D] Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
 
 Art. 15
 1 L'octroi du privilège aux hypothèques légales au sens des articles 236 de la loi du 4 juillet 2000 sur les
