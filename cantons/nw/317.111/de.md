@@ -3,184 +3,123 @@ jurisdiction: "NW"
 number: "317.111"
 title: "Zentralschweizer Fachhochschul-Verordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/69341/de"
+version: "2021-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/317.111/versions/566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13565"
-format: "pdf"
+format: "lexwork"
 ---
 
 317.111
+
 Zentralschweizer Fachhochschul-Verordnung
-vom 14. Dezember 20121
 
-De r Konko rdat srat d er Fa chho chschul e Zentralsch we iz,
-gestützt auf Artikel 19 Absatz 1b der Zentralschweizer FachhochschulVereinbarung vom 15. September 20112,
-b e sch li e s st:
+vom 14.12.2012 (Stand 01.01.2021)
 
-A.
+Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
-ALLGEMEINES
+gestützt auf Artikel 19 Absatz 1b der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^1],
 
-Art. 1
+beschliesst:
 
-Zweck
+# 1 Allgemeines
 
-Diese Verordnung regelt den Vollzug der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 20112.
-Art. 2
-1
+###### Art. 1 Zweck
 
-Name
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^2].
 
-Die Fachhochschule trägt den Namen „Hochschule Luzern“.
+###### Art. 2 Name
 
-Das Erscheinungsbild enthält die Bezeichnung „FH Zentralschweiz“.
-Im Übrigen liegt das Erscheinungsbild in der Zuständigkeit der Fachhochschulleitung.
-2
+<sup>1</sup> Die Fachhochschule trägt den Namen «Hochschule Luzern».
 
-B.
-Art. 3
+<sup>2</sup> Das Erscheinungsbild enthält die Bezeichnung «FH Zentralschweiz». Im Übrigen liegt das Erscheinungsbild in der Zuständigkeit der Fachhochschulleitung.
 
-FINANZIERUNG
-Entwicklungs- und Finanzplan, Leistungsauftrag
+# 2 Finanzierung
 
-Der Entwicklungs- und Finanzplan basiert auf dem Leitbild und der
-Strategie der Fachhochschule sowie auf den Zielvorgaben des Bundesrates, des Konkordatsrates und des Fachhochschulrates und folgt dem
-Grundsatz der rollenden Planung.
-1
+###### Art. 3 Entwicklungs- und Finanzplan, Leistungsauftrag
 
-Die Dauer des mehrjährigen Leistungsauftrages richtet sich nach
-dem Entwicklungs- und Finanzplan. Er tritt jeweils ein Jahr vor dem
-Entwicklungs- und Finanzplan in Kraft.
-2
+<sup>1</sup> Der Entwicklungs- und Finanzplan basiert auf dem Leitbild und der Strategie der Fachhochschule sowie auf den Zielvorgaben des Bundesrates, des Konkordatsrates und des Fachhochschulrates und folgt dem Grundsatz der rollenden Planung.
 
-Stand: 1. Februar 2013
+<sup>2</sup> Die Dauer des mehrjährigen Leistungsauftrages richtet sich nach dem Entwicklungs- und Finanzplan. Er tritt jeweils ein Jahr vor dem Entwicklungs- und Finanzplan in Kraft.
 
-1
+<sup>3</sup> Der Fachhochschulrat legt dem Konkordatsrat die rollende 4-jährige Finanzplanung jährlich zur Kenntnisnahme vor.
 
-317.111
-Der Fachhochschulrat legt dem Konkordatsrat die rollende 4-jährige
-Finanzplanung jährlich zur Kenntnisnahme vor.
-3
+###### Art. 4 \* Standards der Rechnungslegung
 
-Art. 4
+<sup>1</sup> Für die Rechnungslegung der Fachhochschule sind die Standards von Swiss GAAP FER mit Ausnahme von Standard Nr. 13 anzuwenden.
 
-Standards der Rechnungslegung
+<sup>2</sup> Die langfristigen Mietverträge werden im Anhang zur Jahresrechnung offengelegt.
 
-Für die Rechnungslegung der Fachhochschule sind die Standards von
-Swiss GAAP FER anzuwenden.
-Art. 5
+###### Art. 5 Anpassungen jährliche Finanzierung
 
-Anpassungen jährliche Finanzierung
+<sup>1</sup> Die jährlichen Finanzierungsbeiträge sind so zu bemessen, dass die im Leistungsauftrag definierten Leistungsziele mit den bereitgestellten Mitteln erreicht werden können.
 
-Die jährlichen Finanzierungsbeiträge sind so zu bemessen, dass die
-im Leistungsauftrag definierten Leistungsziele mit den bereitgestellten
-Mitteln erreicht werden können.
-1
+<sup>2</sup> Gründe für eine allfällige Anpassung der jährlichen Finanzierungsbeiträge sind:
 
-Gründe für eine allfällige Anpassung der jährlichen Finanzierungsbeiträge sind:
-a. unerwartet hohe Aufwand- oder Ertragsüberschüsse;
-b. gravierende Veränderungen in den volkswirtschaftlichen Rahmenbedingungen (Teuerung, Steuererträge u.Ä.):
-c. Veränderungen in den Beitragstarifen des Bundes oder der Kantone (FHV-Beiträge);
-d. im Leistungsauftrag nicht vorgesehene Änderungen des Umfangs
-der zu erbringenden Leistungen (z.B. Eröffnung oder Schliessung
-von Studiengängen).
-2
+- a. unerwartet hohe Aufwand- oder Ertragsüberschüsse;
+- b. gravierende Veränderungen in den volkswirtschaftlichen Rahmenbedingungen (Teuerung, Steuererträge u.Ä.):
+- c. Veränderungen in den Beitragstarifen des Bundes oder der Kantone (FHV-Beiträge);
+- d. im Leistungsauftrag nicht vorgesehene Änderungen des Umfangs der zu erbringenden Leistungen (z.B. Eröffnung oder Schliessung von Studiengängen).
 
-Veränderungen in den Studierendenzahlen haben direkten Einfluss
-auf die von den Kantonen zu leistenden FHV-Beiträge. Sie fliessen in
-die rollende Finanzplanung ein, sind jedoch nicht Gegenstand des jährlichen Finanzierungsbeschlusses.
-3
+<sup>3</sup> Veränderungen in den Studierendenzahlen haben direkten Einfluss auf die von den Kantonen zu leistenden FHV-Beiträge. Sie fliessen in die rollende Finanzplanung ein, sind jedoch nicht Gegenstand des jährlichen Finanzierungsbeschlusses.
 
-Art. 6
+###### Art. 6 Finanzierungsbeiträge der Trägerkantone
 
-Finanzierungsbeiträge der Trägerkantone
+<sup>1</sup> Die Pauschale für die Finanzierung der Aufwendungen des Konkordatsrates und der Interparlamentarischen Fachhochschulkommission beträgt 20'000 Franken pro Kanton und Jahr.
 
-Die Pauschale für die Finanzierung der Aufwendungen des Konkordatsrates und der Interparlamentarischen Fachhochschulkommission
-beträgt 20'000 Franken pro Kanton und Jahr.
-1
+<sup>2</sup> Den Trägerkantonen wird für die Beiträge pro studierende Person nach den Vorgaben der Interkantonalen Fachhochschulvereinbarung (FHV) vom 12. Juni 2003 Rechnung gestellt. Für die übrigen Beiträge werden zwei Teilrechnungen – zahlbar per 31. März und per 31. Oktober – erstellt. Das Rechnungsjahr ist das Kalenderjahr.
 
-Den Trägerkantonen wird für die Beiträge pro studierende Person
-nach den Vorgaben der Interkantonalen Fachhochschulvereinbarung
-(FHV) vom 12. Juni 2003 Rechnung gestellt. Für die übrigen Beiträge
-werden zwei Teilrechnungen – zahlbar per 31. März und per 31. Oktober – erstellt. Das Rechnungsjahr ist das Kalenderjahr.
-2
+###### Art. 7 Eigenkapital 1. Pflichtreserve
 
-2
+<sup>1</sup> Die Pflichtreserve beträgt höchstens 5 Prozent des Jahresumsatzes gemäss der letzten genehmigten Jahresrechnung.
 
-317.111
-Art. 7
+###### Art. 8 2. Freie Reserve
 
-Eigenkapital
-1. Pflichtreserve
+<sup>1</sup> Die freie Reserve beträgt höchstens 5 Prozent des Jahresumsatzes gemäss der letzten genehmigten Jahresrechnung.
 
-Die Pflichtreserve beträgt höchstens 5 Prozent des Jahresumsatzes
-gemäss der letzten genehmigten Jahresrechnung.
-Art. 8
+<sup>2</sup> Die Fachhochschulleitung kann zulasten der freien Reserve pro Rechnungsjahr in eigener Kompetenz über maximal 250'000 Franken verfügen. Über darüber hinausgehende Entnahmen aus der freien Reserve entscheidet der Fachhochschulrat.
 
-2. Freie Reserve
+###### Art. 9 3. Rückerstattung an die Trägerkantone
 
-Die freie Reserve beträgt höchstens 5 Prozent des Jahresumsatzes
-gemäss der letzten genehmigten Jahresrechnung.
-1
+<sup>1</sup> Übersteigt das Eigenkapital (Pflichtreserve und freie Reserve) den zulässigen Höchstbetrag, wird der überschüssige Kapitalanteil den Trägerkantonen innert 30 Tagen nach Genehmigung des Rechnungsabschlusses zurückerstattet.
 
-Die Fachhochschulleitung kann zulasten der freien Reserve pro
-Rechnungsjahr in eigener Kompetenz über maximal 250‘000 Franken
-verfügen. Über darüber hinausgehende Entnahmen aus der freien Reserve entscheidet der Fachhochschulrat.
-2
+<sup>2</sup> Der Verteilschlüssel richtet sich nach den durchschnittlichen Finanzierungsbeiträgen der Trägerkantone der letzten drei abgeschlossenen Rechnungsjahre. Bei der Berechnung werden alle Finanzierungsbeiträge gemäss Artikel 29 Absatz 1 der Zentralschweizer Fachhochschul-Vereinbarung[^3] berücksichtigt.
 
-3. Rückerstattung an die Trägerkantone
-1 Übersteigt das Eigenkapital (Pflichtreserve und freie Reserve) den
-zulässigen Höchstbetrag, wird der überschüssige Kapitalanteil den Trägerkantonen innert 30 Tagen nach Genehmigung des Rechnungsabschlusses zurückerstattet.
-2 Der Verteilschlüssel richtet sich nach den durchschnittlichen Finanzierungsbeiträgen der Trägerkantone der letzten drei abgeschlossenen
-Rechnungsjahre. Bei der Berechnung werden alle Finanzierungsbeiträge gemäss Artikel 29 Absatz 1 der Zentralschweizer FachhochschulVereinbarung2 berücksichtigt.
-Art. 9
+# 3 Bauliche Infrastruktur
 
-C.
+###### Art. 10 Kompetenzen für den Abschluss von Mietverträgen
 
-BAULICHE INFRASTRUKTUR
+<sup>1</sup> Mietverträge mit einer Mietzinssumme von über 200'000 Franken pro Jahr bedürfen der einstimmigen Genehmigung durch den Konkordatsrat.
 
-Art. 10
+###### Art. 11 Infrastrukturplanung und Liegenschaftenbewirtschaftung durch die Standortkantone
 
-Kompetenzen für den Abschluss von Mietverträgen
+<sup>1</sup> Die Leistungen der Standortkantone im Bereich der Infrastrukturplanung und der Liegenschaftsbewirtschaftung und deren Entschädigung werden zwischen Konkordatsrat und Standortkantonen durch Leistungsvereinbarung geregelt.
 
-Mietverträge mit einer Mietzinssumme von über 200‘000 Franken pro
-Jahr bedürfen der einstimmigen Genehmigung durch den
-Konkordatsrat.
-Art. 11
+###### Art. 12 Raumkosten
 
-Infrastrukturplanung und Liegenschaftenbewirtschaftung durch die Standortkantone
+<sup>1</sup> Nutzt die Fachhochschule Gebäude, die einem Vereinbarungskanton gehören, ist ein Mietzins festzulegen, der auf dem Anschaffungs- oder dem Erstellungswert basiert. Dabei sind die durch den Bund und die übrigen Vereinbarungskantone an den Bau des Gebäudes geleisteten Beiträge abzuziehen.
 
-Die Leistungen der Standortkantone im Bereich der Infrastrukturplanung
-und der Liegenschaftsbewirtschaftung und deren Entschädigung werden zwischen Konkordatsrat und Standortkantonen durch Leistungsvereinbarung geregelt.
-Stand: 1. Februar 2013
+# 4 Schlussbestimmungen
 
-3
+###### Art. 13 Inkrafttreten
 
-317.111
-Art. 12
-
-Raumkosten
-
-Nutzt die Fachhochschule Gebäude, die einem Vereinbarungskanton
-gehören, ist ein Mietzins festzulegen, der auf dem Anschaffungs- oder
-dem Erstellungswert basiert. Dabei sind die durch den Bund und die
-übrigen Vereinbarungskantone an den Bau des Gebäudes geleisteten
-Beiträge abzuziehen.
-
-D.
-
-SCHLUSSBESTIMMUNGEN
-
-Art. 13
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. Januar 2013 in Kraft. Sie ist zu veröffentlichen.
-____________________
-1
-2
-
-4
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2013 in Kraft. Sie ist zu veröffentlichen.
 
 A 2013, 37
-NG 317.11
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 14.12.2012 | 01.01.2013 | Erlass | Erstfassung | A 2013, 37 |
+| 19.03.2021 | 01.01.2021 | Art. 4 | totalrevidiert | A 2021, 723 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.12.2012 | 01.01.2013 | Erstfassung | A 2013, 37 |
+| Art. 4 | 19.03.2021 | 01.01.2021 | totalrevidiert | A 2021, 723 |
+
+[^1]: NG 317.11
+[^2]: NG 317.11
+[^3]: NG 317.11
