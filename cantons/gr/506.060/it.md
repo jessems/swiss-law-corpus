@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/45381/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192727/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordinanza della legge sulla promozione della cura degli
 ammalati e dell'assistenza alle persone anziane e bisognose
 di cure (Ordinanza della legge sulla cura degli ammalati,
 OLCA)
-del 19 dicembre 2017 (stato 1 gennaio 2020)
+del 19 dicembre 2017 (stato 1 gennaio 2021)
 
 emanata dal Governo il 19 dicembre 2017
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -259,7 +259,101 @@ nell'accordo di prestazioni.
 3
 Gli importi in misura dei quali vengono ridotti i sussidi in applicazione dell'articolo 25 capoverso 1 lettere d ed e della legge vengono ripartiti tra i rimanenti fornitori
 di prestazioni in rapporto alle prestazioni formative a beneficio delle professioni sanitarie da essi fornite in misura superiore alle direttive del Governo.
+Art. 12a *
+Presupposti per il sussidio
+1
+I sussidi conformemente all'articolo 9a capoverso 2 della legge3) vengono concessi
+a favore di progetti se questi ultimi:
+a)
+contribuiscono in modo duraturo a garantire l'assistenza sanitaria decentralizzata;
+b)
+contribuiscono a incrementare la qualità dell'assistenza nella regione di assistenza sanitaria o nella sottoregione; oppure
+c)
+contribuiscono ad aumentare il grado di autonomia in relazione all'assistenza
+nella regione di assistenza sanitaria o nella sottoregione.
+2
+I progetti non devono impedire od ostacolare l'attuazione di altri progetti conformemente all'articolo 9a capoverso 2 della legge previsti nella regione di assistenza sanitaria o nella sottoregione.
+3
+I richiedenti devono impegnarsi a informare regolarmente l'Ufficio in merito allo
+stato dell'attuazione del progetto.
+Art. 12b *
+Documentazione da inoltrare
+1
+I richiedenti devono inoltrare all'Ufficio tutta la documentazione necessaria per la
+valutazione dei progetti, in particolare:
+a)
+stima dei costi complessivi del progetto in conformità alle direttive dell'Ufficio;
+b)
+garanzie di contributi di terzi;
+1)
+2)
+3)
 
+6
+
+CSC 506.000
+CSC 500.010
+CSC 506.000
+
+506.060
+c)
+d)
+
+dichiarazioni di partecipazione dei fornitori di prestazioni coinvolti nel progetto;
+documentazione relativa all'adempimento dei presupposti per il sussidio.
+
+Art. 12c *
+Garanzia di sussidio
+1
+L'Ufficio decide in merito al diritto del progetto di ricevere il sussidio e fissa
+l'importo massimo del sussidio nonché l'ammontare dell'aliquota di sussidio.
+2
+La garanzia di sussidio deve essere richiesta prima dell'inizio del progetto.
+3
+In caso di progetti già in corso al momento dell'entrata in vigore della revisione
+parziale del 26 agosto 2020 della legge sulla cura degli ammalati si prescinde dalla
+garanzia di sussidio prima dell'inizio del progetto conformemente al capoverso 2.
+Art. 12d *
+Costi computabili
+1
+Per la garanzia di sussidio e la determinazione del sussidio sono computabili i costi:
+a)
+che sono in sintonia con gli obiettivi della politica ospedaliera del Cantone; e
+b)
+che sono opportuni e necessari in caso di azione conforme al principio di economicità.
+2
+In caso di progetti di cui all'articolo 12c capoverso 3 sono inoltre computabili solo i
+costi insorti dopo l'entrata in vigore della revisione parziale.
+Art. 12e *
+Ammontare dei sussidi
+1
+L'aliquota di sussidio per sussidi a favore di progetti conformemente all'articolo 9a capoverso 2 della legge1) ammonta:
+a)
+per progetti conformemente alla lettera a: al 50 per cento;
+b)
+per progetti conformemente alla lettera b: tra il 25 e il 50 per cento; in modo
+graduato secondo il numero di fornitori di prestazioni che si aggregano;
+c)
+per progetti conformemente alla lettera c: fino al 25 per cento in modo graduato secondo il contributo dato all'ottimizzazione dell'assistenza sanitaria nella
+regione di assistenza sanitaria o nella sottoregione;
+d)
+per progetti conformemente alla lettera d: fino al 50 per cento in modo graduato secondo il contributo dato all'ottimizzazione dell'assistenza sanitaria
+nella regione di assistenza sanitaria o nella sottoregione.
+Art. 12f *
+Consuntivo del progetto
+1
+Il consuntivo del progetto deve essere allestito secondo le direttive dell'Ufficio.
+Art. 12g *
+Determinazione dei sussidi
+1
+L'Ufficio determina il sussidio dopo aver esaminato il consuntivo del progetto.
+1)
+
+CSC 506.000
+
+7
+
+506.060
 5. Regioni di pianificazione per la cura e l'assistenza
 Art. 13
 Regioni di casa per anziani e di cura
@@ -283,17 +377,7 @@ Dopo aver valutato le basi relative alla destinazione d'uso, alla necessità, al
 dell'ubicazione, al piano di gestione, al programma degli spazi, alla stima dei costi,
 allo scadenzario e al finanziamento, il Dipartimento di giustizia, sicurezza e sanità
 (Dipartimento) impartisce le istruzioni necessarie all'ulteriore elaborazione del progetto.
-1)
-2)
-
-6
-
-CSC 506.000
-CSC 500.010
-
-506.060
 2
-
 Sulla base del progetto rielaborato secondo le istruzioni del Dipartimento, il Governo decide in merito al diritto a sussidi e all'ammontare del sussidio cantonale.
 3
 Sussidi agli investimenti vengono accordati soltanto se la necessità è comprovata e
@@ -312,7 +396,15 @@ dispongono di un'autorizzazione d'esercizio senza condizioni con effetti sui
 costi; e che
 b)
 nell'anno precedente la decisione hanno fornito almeno l'80 per cento dei giorni di cura dichiarati dalle istituzioni secondo la lettera a.
+1)
+
+8
+
+CSC 506.000
+
+506.060
 4
+
 Un bisogno di cure e/o assistenza straordinario può essere dato nei casi seguenti:
 a)
 in caso di necessità di misure di cura tecnicamente complesse come ad esempio la ventilazione artificiale di lunga durata;
@@ -335,16 +427,7 @@ Il requisito conformemente al capoverso 5 lettera b viene meno in caso di necess
 6
 I costi supplementari riconosciuti dall'Ufficio vengono rimborsati retroattivamente
 a partire dal momento in cui si è presentato il bisogno di cura e/o assistenza straordinario.
-
-1)
-
-CSC 506.000
-
 7
-
-506.060
-7
-
 I costi riconosciuti e la partecipazione ai costi degli ospiti nonché i costi supplementari riconosciuti a seguito di un bisogno di cure e/o assistenza straordinario vengono stabiliti nell'allegato 1 all'ordinanza.
 Art. 17
 
@@ -359,6 +442,10 @@ La determinazione definitiva dei sussidi alle prestazioni da parte dell'Ufficio 
 3
 Se i giorni di cura notificati superano il massimo possibile di giorni di cura conformemente al numero di posti letto attribuiti secondo l'elenco delle case di cura, i giorni di cura che superano il numero massimo vengono dedotti iniziando dal livello di
 cura più basso.
+
+9
+
+506.060
 Art. 18
 2. Riduzione dei sussidi
 1
@@ -381,15 +468,7 @@ Sussidi d'esercizio dei comuni
 I comuni della regione di pianificazione interessata devono accordarsi tra loro per
 quanto riguarda il finanziamento della quota comunale alle spese di cura di persone
 che entrano in una casa per anziani o di cura o in un'unità di cura provenienti direttamente dall'estero.
-1)
-2)
 
-8
-
-CSC 506.000
-CSC 500.010
-
-506.060
 7. Sussidi ai servizi di cura e assistenza a domicilio e agli
 infermieri diplomati ammessi
 Art. 20
@@ -398,14 +477,26 @@ Costi riconosciuti
 1. Servizi con mandato di prestazioni comunale
 1
 Per la determinazione dei costi riconosciuti e della partecipazione ai costi massima
-degli utenti conformemente all'articolo 40 capoversi 1 e 2 della legge1) è determinante il valore medio delle medie aritmetiche ponderate dei costi medi dei servizi economici con mandato di prestazioni comunale dei tre anni precedenti la decisione.
+degli utenti conformemente all'articolo 40 capoversi 1 e 2 della legge3) è determinante il valore medio delle medie aritmetiche ponderate dei costi medi dei servizi economici con mandato di prestazioni comunale dei tre anni precedenti la decisione.
 2
 Sono considerati economici i servizi con i più bassi costi medi per ora fatturata
 che:
 a)
 dispongono di un'autorizzazione d'esercizio senza condizioni con effetti sui
 costi; e che
+1)
+2)
+3)
+
+10
+
+CSC 506.000
+CSC 500.010
+CSC 506.000
+
+506.060
 b)
+
 nell'anno precedente la decisione hanno fornito almeno l'80 per cento delle ore
 fatturate dichiarate dai servizi conformemente alla lettera a.
 3
@@ -424,7 +515,7 @@ costi riconosciuti per prestazioni di cura nonché per prestazioni di cure acute
 Art. 23
 Diritto a prestazioni
 1
-Hanno diritto a prestazioni da parte del servizio competente con mandato di prestazioni comunale conformemente all'articolo 41 capoverso 1 della legge 2):
+Hanno diritto a prestazioni da parte del servizio competente con mandato di prestazioni comunale conformemente all'articolo 41 capoverso 1 della legge 1):
 a)
 persone malate, infortunate, convalescenti, invalide, anziane e in fin di vita;
 b)
@@ -437,22 +528,11 @@ di prestazioni comunale dall'obbligo di fornire prestazioni:
 a)
 in caso di terapie onerose che richiedono l'impiego di attrezzature mediche
 che devono essere costantemente sorvegliate;
-1)
-2)
-
-CSC 506.000
-CSC 506.000
-
-9
-
-506.060
 b)
-c)
-
 in caso di comprovata minaccia fisica e psichica dei collaboratori o se per altri
 motivi la fornitura di prestazioni non può essere pretesa;
+c)
 in caso di ripetuto mancato pagamento delle fatture.
-
 Art. 24
 Prestazioni aventi diritto a sussidi
 1
@@ -466,7 +546,15 @@ indipendente dell'economia domestica;
 b)
 l'aiuto nell'assistenza ai bambini, se il genitore che se ne occupa è assente per
 malattia, infortunio, puerperio o convalescenza;
+1)
+
+CSC 506.000
+
+11
+
+506.060
 c)
+
 l'attivazione, l'istruzione e l'accompagnamento nell'organizzazione della vita
 quotidiana;
 d)
@@ -504,12 +592,7 @@ Verifica del bisogno
 1
 La verifica del bisogno deve essere effettuata a casa degli utenti al più tardi
 14 giorni dopo il primo intervento. *
-
-10
-
-506.060
 2
-
 In caso di cambiamenti rilevanti, le prestazioni da fornire vanno adeguate al biso gno. La verifica del bisogno va riesaminata sul posto almeno una volta all'anno.
 Art. 27
 
@@ -519,6 +602,10 @@ Sussidi d'esercizio del Cantone
 Sulla base delle unità di prestazione notificate, l'Ufficio versa sussidi alle prestazioni provvisori entro la fine del mese seguente la chiusura del trimestre. *
 2
 La determinazione definitiva dei sussidi alle prestazioni da parte dell'Ufficio avviene dopo l'esame dei dati determinanti.
+
+12
+
+506.060
 Art. 28
 2. Riduzione dei sussidi
 1
@@ -548,26 +635,29 @@ b)
 l'intervento fa fronte a una situazione di lunga durata e se l'assunzione dura almeno due mesi;
 c)
 non hanno ancora raggiunto l'età AVS.
-1)
-2)
-3)
 
-CSC 506.000
-CSC 500.010
-CSC 500.010
-
-11
-
-506.060
 8. Posti di formazione per scuole del settore sanitario
 Art. 30
 Rimunerazione della prestazione lavorativa
 1
 Gli esercizi sovvenzionati dal Cantone devono rimunerare la prestazione lavorativa
-dei praticanti in misura del numero di posti di pratica fissato conformemente all'articolo 45 capoverso 2 della legge1).
+dei praticanti in misura del numero di posti di pratica fissato conformemente all'articolo 45 capoverso 2 della legge4).
 2
 L'ammontare della rimunerazione viene stabilito nell'allegato 3 all'ordinanza.
 
+1)
+2)
+3)
+4)
+
+CSC 506.000
+CSC 500.010
+CSC 500.010
+CSC 506.000
+
+13
+
+506.060
 9. Strutture con appartamenti protetti
 Art. 31
 
@@ -582,7 +672,7 @@ b)
 soddisfano quanto previsto dal promemoria dell'Ufficio "Requisiti edilizi posti
 a strutture con appartamenti protetti".
 2
-L'assistenza di base conformemente all'articolo 48 capoverso 2 lettera c della legge2) comprende almeno le seguenti prestazioni:
+L'assistenza di base conformemente all'articolo 48 capoverso 2 lettera c della legge1) comprende almeno le seguenti prestazioni:
 a) * la persona incaricata dell'assistenza deve essere presente nella struttura per almeno un'ora in almeno tre giorni feriali;
 b) * nei giorni feriali la persona incaricata dell'assistenza deve essere reperibile telefonicamente per almeno cinque ore;
 c) * la persona incaricata dell'assistenza coordina e organizza all'occorrenza i servizi ausiliari nonché un servizio di chiamata d'emergenza attivo 24 ore su 24.
@@ -596,23 +686,19 @@ norma SIA 500 "Costruzioni senza ostacoli" nonché dal promemoria "Requisiti edi
 b)
 un piano d'esercizio che si esprima in generale in merito all'offerta e in particolare in merito all'organizzazione e alle prestazioni dell'assistenza di base
 nonché all'ulteriore offerta di servizi.
-
-1)
-2)
-
-12
-
-CSC 506.000
-CSC 506.000
-
-506.060
 2
-
 Invece della conferma di cui al capoverso 1 lettera a, le strutture già esistenti prima
 del 1° gennaio 2017 devono presentare insieme alla domanda di riconoscimento un
 rapporto del servizio specializzato "Costruzioni senza ostacoli" di Pro Infirmis Gri gioni relativo al rispetto della norma SIA 500 "Costruzioni senza ostacoli" e delle direttive stabilite dal promemoria dell'Ufficio "Requisiti edilizi posti a strutture con
 appartamenti protetti".
 
+1)
+
+14
+
+CSC 506.000
+
+506.060
 10. Servizio di salvataggio
 10.1. POSTO CENTRALE DI COORDINAMENTO
 Art. 33
@@ -643,10 +729,6 @@ anno.
 2
 Una volta decorsa la durata di conservazione deve cancellare la registrazione delle
 chiamate d'allarme.
-
-13
-
-506.060
 Art. 36
 Incidente maggiore
 1
@@ -655,6 +737,9 @@ coordinamento per il soccorso pre-ospedaliero. Esso allarma un capo medico
 d'urgenza, nonché un capo intervento di pronto soccorso e, allo scopo di rafforzare
 dal punto di vista del personale e del materiale i servizi di salvataggio regionali, mobilita le sezioni sanitarie di pronto intervento e gli specialisti del Care Team Grischun.
 
+15
+
+506.060
 10.2. ORGANIZZAZIONE DEL SERVIZIO DI SALVATAGGIO
 Art. 37
 Concetto di salvataggio
@@ -692,10 +777,6 @@ Volontari
 1
 Il Cantone può coinvolgere soccorritori volontari nell'organizzazione del servizio
 di salvataggio.
-
-14
-
-506.060
 Art. 43
 Manifestazioni
 1
@@ -703,6 +784,13 @@ In caso di manifestazioni ai sensi dell'articolo 6 capoverso 3 della legge sanit
 i costi per l'allestimento del piano per il servizio sanitario nonché i costi fissi nel settore sanitario, in particolare quelli del posto centrale di coordinamento e dei servizi
 ambulanza devono essere sostenuti dall'organizzatore.
 
+1)
+
+16
+
+CSC 500.000
+
+506.060
 10.3. SUSSIDI
 Art. 44
 Accordo di prestazioni
@@ -750,16 +838,7 @@ In caso di interventi primari e di trasporti secondari senza indicazione medica,
 l'ospedale competente per il servizio ambulanza o per la base delle ambulanze deve
 fatturare la forfetaria per chiamata alle persone trasportate. Ciò vale anche nel caso
 in cui il trasporto non è stato effettuato dai servizi dell'ospedale. *
-
-1)
-
-CSC 500.000
-
-15
-
-506.060
 3
-
 In caso di interventi secondari con indicazione medica, la forfetaria per chiamata
 deve essere fatturata alle persone trasportate dall'ospedale tenuto ad assumersi i costi
 del trasporto.
@@ -770,6 +849,10 @@ gennaio dell'anno seguente, la somma complessiva delle forfetarie per chiamata f
 Nella regione ospedaliera Mesolcina Calanca, affiliata al posto di coordinamento
 del Cantone Ticino, in caso di interventi primari e secondari il servizio ambulanza
 competente deve fatturare la forfetaria per chiamata alle persone trasportate.
+
+17
+
+506.060
 Art. 47
 Costi irrecuperabili
 1
@@ -779,7 +862,7 @@ l'incarico dell'intervento di ricerca, di soccorso o di salvataggio è stato con
 b) * nel corso di questo intervento è stata cercata e non trovata una persona non
 identificabile.
 
-16
+18
 
 506.060
 
@@ -817,6 +900,15 @@ Decisione
 17.12.2019
 17.12.2019
 17.12.2019
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
 
 Entrata in vigore
 01.01.2018
@@ -851,6 +943,15 @@ Entrata in vigore
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elemento
 atto normativo
@@ -885,6 +986,15 @@ Art. 31 cpv. 2, b)
 Art. 31 cpv. 2, c)
 Allegato 1
 Allegato 2
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 12e
+Art. 12f
+Art. 12g
+Allegato 1
+Allegato 2
 
 Cambiamento
 prima versione
@@ -916,6 +1026,15 @@ modifica
 modifica
 modifica
 modifica
+introduzione
+contenuto modificato
+contenuto modificato
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 introduzione
 contenuto modificato
 contenuto modificato
@@ -953,8 +1072,17 @@ Rimando AGS
 2019-034
 2019-034
 2019-034
+2020-061
+2020-061
+2020-061
+2020-061
+2020-061
+2020-061
+2020-061
+2020-061
+2020-061
 
-17
+19
 
 506.060
 
@@ -970,6 +1098,13 @@ Art. 7 cpv. 1
 Art. 7 cpv. 1, a)
 Art. 7 cpv. 1, b)
 Art. 7 cpv. 2
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 12e
+Art. 12f
+Art. 12g
 Art. 16 cpv. 4, d)
 Art. 16 cpv. 4, e)
 Art. 16 cpv. 5bis
@@ -989,11 +1124,13 @@ Art. 46 cpv. 4
 Art. 47 cpv. 1, b)
 Allegato 1
 Allegato 1
+Allegato 1
+Allegato 2
 Allegato 2
 Allegato 2
 Allegato 3
 
-18
+20
 
 Decisione
 19.12.2017
@@ -1006,6 +1143,13 @@ Decisione
 17.12.2019
 17.12.2019
 17.12.2019
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
 11.12.2018
 11.12.2018
 11.12.2018
@@ -1025,8 +1169,10 @@ Decisione
 11.12.2018
 11.12.2018
 17.12.2019
+15.12.2020
 11.12.2018
 17.12.2019
+15.12.2020
 11.12.2018
 
 Entrata in vigore
@@ -1040,6 +1186,13 @@ Entrata in vigore
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1059,8 +1212,10 @@ Entrata in vigore
 01.01.2019
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2019
 
 Cambiamento
@@ -1074,6 +1229,13 @@ modifica
 modifica
 modifica
 introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 modifica
 introduzione
 introduzione
@@ -1091,6 +1253,8 @@ modifica
 modifica
 modifica
 modifica
+contenuto modificato
+contenuto modificato
 contenuto modificato
 contenuto modificato
 contenuto modificato
@@ -1108,6 +1272,13 @@ Rimando AGS
 2019-034
 2019-034
 2019-034
+2020-061
+2020-061
+2020-061
+2020-061
+2020-061
+2020-061
+2020-061
 2018-020
 2018-020
 2018-020
@@ -1127,39 +1298,55 @@ Rimando AGS
 2018-020
 2018-020
 2019-034
+2020-061
 2018-020
 2019-034
+2020-061
 2018-020
 
 506.060-A1
 
 Allegato 1: Case per anziani e di cura e unità di cura
 (art. 16 cpv. 7)
-(Stato 1° gennaio 2020)
-
-Assistenza
+(Stato 1° gennaio 2021)
 
 Cure
 
 Costi complessivi riconosciuti
 
+Pensione
+
 min./giorno di
+fr./giorno
 cura
 nessuno
+131.–
 0 - 20
+131.–
 21 - 40
+131.–
 41 - 60
+131.–
 61 - 80
+131.–
 81 - 100
+131.–
 101 - 120
+131.–
 121 - 140
+131.–
+131.–
 141 - 160
+131.–
 161 - 180
+131.–
 181 - 200
+131.–
 201 - 220
+131.–
 > 220
 
-Pensione
+Assistenza
 
 0
 1
@@ -1188,69 +1375,53 @@ fr./giorno
 
 fr./giorno
 
-fr./giorno
-
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
 
 0.–
-12.–
-36.–
-60.–
-84.–
-108.–
-132.–
-156.–
-180.–
-204.–
-228.–
-252.–
-276.–
+12.40
+37.20
+62.–
+86.80
+111.60
+136.40
+161.20
+186.–
+210.80
+235.60
+260.40
+285.20
 
-168.–
-180.–
-204.–
-228.–
-252.–
-276.–
-300.–
-324.–
-348.–
-372.–
-396.–
-420.–
-444.–
+171.–
+183.40
+208.20
+233.–
+257.80
+282.60
+307.40
+332.20
+357.–
+381.80
+406.60
+431.40
+456.20
 
 1
 
 506.060-A1
 
-Per la cura e l'assistenza a ospiti straordinariamente bisognosi di cure e assistenza possono essere riconosciuti in aggiunta 72 franchi all'ora.
+Per la cura e l'assistenza a ospiti straordinariamente bisognosi di cure e assistenza possono essere riconosciuti in aggiunta 74.40 franchi all'ora.
 Costi supplementari possono essere riconosciuti fino a un onere di 7,5 ore al
 giorno, al netto dell'onere conformemente al livello di cura stabilito.
 
@@ -1309,37 +1480,37 @@ fr./giorno
 
 fr./giorno
 
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
-130.–
+131.–
+131.–
+131.–
+131.–
+131.–
+131.–
+131.–
+131.–
+131.–
+131.–
+131.–
+131.–
+131.–
 
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
+40.–
 
 0.–
-2.40
-16.80
+2.80
+18.–
 23.–
 23.–
 23.–
@@ -1351,19 +1522,19 @@ fr./giorno
 23.–
 23.–
 
-168.–
-170.40
-184.80
-191.–
-191.–
-191.–
-191.–
-191.–
-191.–
-191.–
-191.–
-191.–
-191.–
+171.–
+173.80
+189.–
+194.–
+194.–
+194.–
+194.–
+194.–
+194.–
+194.–
+194.–
+194.–
+194.–
 
 506.060-A1
 3. Supplementi e riduzioni sui costi riconosciuti
@@ -1390,7 +1561,7 @@ Sui costi riconosciuti devono essere applicate almeno le seguenti riduzioni:
 a) per camere doppie e triple: 10 franchi per giorno di cura;
 b) senza bagno privato: 10 franchi per giorno di cura;
 c) in caso di assenza possono essere fatturati a partire dal primo giorno soltanto i
-costi di pensione dedotti 15 franchi (al massimo fr. 115.– al giorno).
+costi di pensione dedotti 15 franchi (al massimo fr. 116.– al giorno).
 
 4. Strutture diurne e notturne delle case per anziani e di cura e
 delle unità di cura
@@ -1414,78 +1585,75 @@ b) costi per l'assistenza 100%.
 506.060-A2
 
 Allegato 2: Servizi di cura e assistenza a domicilio (art. 20 cpv. 3)
-(Stato 1° gennaio 2020)
+(Stato 1° gennaio 2021)
 
 1. Costi riconosciuti dei servizi di cura e assistenza a domicilio
 
-Media delle
-prestazioni di cura
-(fr. all'ora)
-
-110.30
-
-87.80
-
-(96.50)
-
-Servizi di cura e
-assistenza a domicilio senza mandato di
-prestazioni comunale
-
-107.50
-
-93.80
-
-74.60
-
-Infermieri diplomati
-riconosciuti
-
-Servizio pasti
-(fr. per pasto)
-
-Prestazioni OPre c3
-(fr. all'ora)
-
-126.50
-
-Prestazioni di economia
-domestica e di assistenza
+Prestazioni OPre a1
 (fr. all'ora)
 
 Prestazioni OPre b2
 (fr. all'ora)
 
+Prestazioni OPre c3
+(fr. all'ora)
+
+Media delle prestazioni di cura (fr.
+all'ora)
+
+Prestazioni di cure acute e
+transitorie (fr. all'ora)
+
+Prestazioni di economia
+domestica e di assistenza
+(fr. all'ora)
+
+Servizio pasti (fr. per pasto)
+
+Prestazioni di cura
+
 Servizi di cura e
 assistenza a domicilio con mandato di
 prestazioni comunale
 
-Prestazioni di cure
-acute e transitorie
-(fr. all'ora)
+124.80
 
-Prestazioni OPre a1
-(fr. all'ora)
+109.50
 
-Prestazioni di cura
+88.40
+
+(96.80)
 
 100.–
 
-76.20
+77.–
 
-21.40
+21.30
+
+Servizi di cura e
+assistenza a domicilio senza mandato di
+prestazioni comunale
+
+106.10
+
+93.10
+
+75.10
+
+Infermieri diplomati
+riconosciuti
 
 85.–
 
-86.90
+87.10
 
 90.–
 
 1
 
 Valutazione, consigli e coordinamento (art. 7 cpv. 2 lett. a dell'ordinanza del DFI sulle prestazioni
-dell'assicurazione obbligatoria delle cure medico-sanitarie [RS 832.112.31, ordinanza sulle prestazioni,
-OPre])
+dell'assicurazione obbligatoria delle cure medico-sanitarie [ordinanza sulle prestazioni, OPre,
+RS 832.112.31])
 2
 Esami e cure (art. 7 cpv. 2 lett. b OPre)
 3
@@ -1495,19 +1663,13 @@ Cure di base (art. 7 cpv. 2 lett. c OPre)
 
 506.060-A2
 
-Prestazioni di cura
-(fr. all'ora)
+Prestazioni di cura (fr. all'ora)
 
-Prestazioni di cure acute
-e transitorie
-(fr. all'ora)
+Prestazioni di cure acute e transitorie (fr. all'ora)
 
-Prestazioni di economia
-domestica e di assistenza
-(fr. all'ora)
+Prestazioni di economia domestica e di assistenza (fr. all'ora)
 
-Servizio pasti
-(fr. per pasto)
+Servizio pasti (fr. per pasto)
 
 2. Partecipazione ai costi massima degli utenti dei servizi di cura e
 assistenza a domicilio
