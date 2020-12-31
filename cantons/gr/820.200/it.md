@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.200"
 title: "Energiegesetz des Kantons Graubünden"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/41428/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/245065/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7911"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 820.200
 
 Legge sull'energia del Cantone dei Grigioni (LGE)
-del 20 aprile 2010 (stato 1 gennaio 2011)
+del 20 aprile 2010 (stato 1 gennaio 2021)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visti l'art. 9 della legge federale sull'energia 2), nonché l'art. 31 cpv. 1 e l'art. 82 cpv. 2
 della Costituzione cantonale3), visto il messaggio del Governo del 12 gennaio 20104),
 decide:
@@ -124,13 +124,13 @@ Esso comprende una valutazione del fabbisogno futuro e dell'offerta di energia n
 Cantone e fissa lo sviluppo dell'approvvigionamento energetico e dell'impiego
 dell'energia a cui si deve mirare.
 2
-Se sulla base del controllo dei risultati emerge che l'obiettivo viene mancato, il Governo può adeguare i requisiti energetici e la promozione nei settori che gli sono sta ti delegati.
+Se sulla base del controllo dei risultati emerge che l'obiettivo viene mancato, il Go verno può adeguare i requisiti energetici e la promozione nei settori che gli sono stati delegati.
 3
 Il Governo sottopone il piano energetico al Gran Consiglio sotto forma di rapporto.
 Art. 7
 Dati di base
 1
-Le autorità e i privati mettono a disposizione del Cantone i dati necessari all'elabo razione del piano energetico, in particolare quelli relativi al consumo energetico e al
+Le autorità e i privati mettono a disposizione del Cantone i dati necessari all'elaborazione del piano energetico, in particolare quelli relativi al consumo energetico e al
 parco immobiliare.
 Art. 8
 Piano energetico comunale
@@ -155,17 +155,49 @@ possono emanare delle disposizioni che vanno oltre le misure cantonali.
 3. Misure cantonali
 3.1. REQUISITI ENERGETICI
 Art. 9
-Quota massima di energie non rinnovabili
+Impiego parsimonioso ed efficiente dell'energia *
 1
-Nei nuovi edifici o in caso di ampliamento di edifici esistenti, solo una parte
-dell'approvvigionamento termico complessivo ammesso può essere coperto con
-energie non rinnovabili.
+Edifici, impianti e attrezzature ed equipaggiamenti a ciò correlati (installazioni tecniche) devono essere pianificati, realizzati e mantenuti in modo tale che l'energia
+venga impiegata in maniera parsimoniosa, razionale ed efficiente. *
 2
-Il Governo fissa la quota massima di energie non rinnovabili.
+…*
 
 3
 
 820.200
+Art. 9a *
+Copertura del fabbisogno termico di nuovi edifici e ampliamenti
+1
+Nuovi edifici e ampliamenti di edifici esistenti devono essere costruiti ed equipaggiati in modo tale che il loro fabbisogno energetico per riscaldamento, acqua calda,
+ventilazione e climatizzazione sia conforme allo stato della tecnica.
+2
+Il Governo stabilisce la tipologia e l'entità dei requisiti posti all'impiego di energia.
+Facendo questo tiene conto in particolare dello scopo di utilizzazione, della redditività nonché del clima nel luogo in cui è situato l'impianto.
+Art. 9b *
+Obbligo di produzione propria di energia elettrica per nuovi edifici
+1
+Per nuovi edifici, una parte del fabbisogno di elettricità deve essere coperta con impianti di produzione di energia elettrica installati all'interno, sul tetto o sulle facciate
+dell'edificio.
+2
+Il Governo determina la tipologia e l'entità della produzione autonoma di elettricità
+tenendo conto della superficie di riferimento energetico quale base di calcolo.
+3
+In presenza di un raggruppamento ai fini del consumo proprio conformemente
+all'articolo 17 della legge federale sull'energia7), l'obbligo di produzione propria di
+energia elettrica per nuovi edifici può essere adempiuto nel quadro di tale raggrup pamento. Il Governo disciplina i dettagli.
+4
+Sono esentati dall'obbligo di produzione propria di energia elettrica i nuovi edifici
+situati in ubicazioni con una radiazione solare globale inferiore a 1250 kWh per m2
+e anno nonché i nuovi edifici che soddisfano lo standard Minergie. Il Governo può
+stabilire altre eccezioni.
+Art. 9c *
+Domotica in nuovi edifici
+1
+Nuovi edifici senza utilizzazione a scopi abitativi con una superficie di riferimento
+energetico superiore a 5000 metri quadrati devono essere dotati di impianti per la
+domotica.
+2
+Il Governo stabilisce i dettagli e le eccezioni.
 Art. 10
 Riscaldamenti fissi a resistenza elettrica
 1
@@ -179,15 +211,47 @@ l'installazione di un nuovo sistema elettrico diretto per il riscaldamento
 dell'acqua calda sanitaria in edifici abitativi.
 2
 Il Governo fissa le eccezioni.
+
+7)
+
+4
+
+RS 730.0
+
+820.200
+Art. 10a *
+Sostituzione di generatori di calore in edifici esistenti
+1
+In sede di sostituzione del generatore di calore in edifici esistenti con utilizzazione
+a scopi abitativi, questi devono essere equipaggiati in maniera tale che almeno il
+10 per cento del fabbisogno energetico determinante venga risparmiato oppure coperto con energie rinnovabili.
+2
+Tenendo conto della legislazione federale, il Governo può aumentare fino a un
+massimo del 20 per cento la quota del fabbisogno energetico determinante che deve
+essere risparmiata in edifici esistenti con utilizzazione a scopi abitativi o che deve
+essere coperta con energie rinnovabili.
+3
+La sostituzione di un generatore di calore è soggetta all'obbligo di notifica.
+4
+Il Governo stabilisce il metodo di calcolo e le soluzioni standard. Con l'esecuzione
+a regola d'arte di una soluzione standard il requisito di cui ai capoversi 1 e 2 è considerato soddisfatto.
+5
+L'acquisto di combustibili rinnovabili gassosi o liquidi nonché l'acquisto di combustibili sintetici prodotti con energia rinnovabile soddisfano i requisiti di cui al capoverso 1 se la loro quota ammonta almeno al 20 per cento. Il Governo disciplina i dettagli.
+6
+Sono esentati dal rispetto del requisito di cui al capoverso 1 gli edifici che sono stati realizzati in base a una licenza edilizia rilasciata a partire dal 1992, che presentano
+una certificazione Minergie o che nel Certificato energetico cantonale degli edifici
+(CECE) raggiungono la classe di efficienza complessiva D.
+7
+Il Governo stabilisce le eccezioni.
 Art. 11
 Riscaldamenti all'aperto
 1
 L'installazione di nuovi riscaldamenti fissi all'aperto, in particolare per terrazze,
-rampe, canali e panchine e la sostituzione di impianti esistenti sono ammesse unica mente se sono alimentati da energie rinnovabili o da calore residuo non altrimenti
+rampe, canali e panchine e la sostituzione di impianti esistenti sono ammesse unicamente se sono alimentati da energie rinnovabili o da calore residuo non altrimenti
 utilizzabile.
 2
 L'utilizzo di riscaldamenti mobili all'aperto per scopi commerciali, in particolare di
-diffusori di calore, è ammesso se le emissioni di CO2 provocate in tal modo vengono compensate. La relativa prova è considerata data se l'utilizzatore può dimostrare
+diffusori di calore, è ammesso se le emissioni di CO2 provocate in tal modo vengo no compensate. La relativa prova è considerata data se l'utilizzatore può dimostrare
 l'impiego di energie rinnovabili o presenta l'acquisizione di un certificato per la compensazione delle emissioni di CO2.
 3
 Il Governo fissa le eccezioni.
@@ -199,20 +263,18 @@ esistenti, nonché la sostituzione e la modifica sostanziale degli impianti tecn
 energie rinnovabili o da calore residuo non altrimenti utilizzabile.
 2
 Il Governo fissa le eccezioni.
-Art. 13
 
-Conteggio individuale delle spese di riscaldamento e dell'acqua calda (CISR)
-1
-I nuovi edifici e gruppi d'edifici dotati di una centrale termica per dieci o più unità
-d'uso, devono essere equipaggiati con i necessari apparecchi per la determinazione
-del consumo individuale di energia termica per il riscaldamento e per l'acqua calda.
-Lo stesso vale in caso di importanti rinnovi di edifici esistenti.
-2
-Il Governo fissa le eccezioni.
-
-4
+5
 
 820.200
+Art. 13
+Conteggio individuale del consumo di calore *
+1
+Nuovi edifici e gruppi d'edifici dotati di una centrale termica per cinque o più unità
+d'uso, devono essere equipaggiati con i necessari apparecchi per la determinazione
+del consumo individuale di energia termica. Lo stesso vale in caso di importanti rinnovi di edifici e gruppi d'edifici esistenti. *
+2
+Il Governo fissa le eccezioni.
 Art. 14
 Grandi consumatori
 1
@@ -221,8 +283,7 @@ il proprio consumo energetico e a prendere delle ragionevoli misure per ottimizz
 loro fabbisogni energetici.
 2
 In sostituzione degli obblighi conformemente al capoverso 1, con i grandi consumatori è possibile convenire obiettivi di consumo. Tali consumatori possono essere
-esonerati dal rispetto delle disposizioni energetiche se procedono a un'ottimizzazione
-globale.
+esonerati dal rispetto delle disposizioni energetiche se procedono a un'ottimizzazione globale.
 3
 Il Governo può fissare eccezioni e obiettivi.
 Art. 15
@@ -248,18 +309,15 @@ Gli edifici di proprietà del Cantone devono contraddistinguersi per un impiego
 esemplare ed efficiente dell'energia.
 2
 Il Governo stabilisce i requisiti energetici.
+
+6
+
+820.200
 Art. 17
 Emanazione e adeguamento dei requisiti energetici
 1
-Nella determinazione dei requisiti energetici vanno considerati in particolare il modello di prescrizioni energetiche 1) armonizzato tra i Cantoni e lo stato della tecnica.
+Nella determinazione dei requisiti energetici vanno considerati in particolare il modello di prescrizioni energetiche8) armonizzato tra i Cantoni e lo stato della tecnica.
 
-1)
-
-Modello di prescrizioni energetiche dei Cantoni (MoPEC), stato: 4 aprile 2008
-
-5
-
-820.200
 3.2. PROMOZIONE
 Art. 18
 Nuovi edifici con carattere esemplare
@@ -271,13 +329,12 @@ sotto dei rispettivi requisiti energetici.
 Art. 19
 Superficie di tamponamento
 1
-Il Cantone può accordare sussidi per provvedimenti a edifici esistenti, se in tal
-modo si ottiene un fabbisogno energetico inferiore rispetto ai requisiti energetici.
+Il Cantone può accordare sussidi per provvedimenti a edifici esistenti, se in tal modo si ottiene un fabbisogno energetico inferiore rispetto ai requisiti energetici.
 Art. 20
 Installazioni tecniche in edifici esistenti
 1
 Se in edifici esistenti vengono installati impianti per la produzione di energia da
-vettori energetici rinnovabili o se vengono adottate misure volte ad aumentare l'effi cienza energetica, il Cantone può partecipare alle spese.
+vettori energetici rinnovabili o se vengono adottate misure volte ad aumentare l'efficienza energetica, il Cantone può partecipare alle spese.
 Art. 21
 Miglioramenti dell'indice di utilizzazione
 1
@@ -292,10 +349,25 @@ Art. 23
 Impianti pilota e dimostrativi
 1
 Il Cantone può accordare sussidi a impianti per la ricerca, lo sfruttamento e la spe rimentazione di energie rinnovabili o di sistemi che risparmiano energia.
+
+8)
+
+Modello di prescrizioni energetiche dei Cantoni (MoPEC), stato: 4 aprile 2008
+
+7
+
+820.200
+Art. 23a *
+Impianti fotovoltaici per elettricità invernale
+1
+Il Cantone può concedere sussidi per la realizzazione di impianti fotovoltaici su
+edifici e infrastrutture se a causa della loro configurazione e del loro posizionamento
+questi presentano un'efficienza particolare per la produzione di elettricità invernale.
 Art. 24
 Calcolo
 1
-I sussidi conformemente agli articoli 18 – 23 vengono calcolati in funzione del progetto e in base ai seguenti criteri:
+I sussidi conformemente agli articoli 18 – 23a vengono calcolati in funzione del
+progetto e in base ai seguenti criteri: *
 a)
 efficienza energetica complessiva
 b)
@@ -308,9 +380,6 @@ e)
 indice di copertura con mezzi propri;
 f)
 tipo e dimensioni dell'edificio;
-6
-
-820.200
 g)
 tipo e dimensioni dell'impianto;
 h)
@@ -322,7 +391,7 @@ Vengono versati sussidi da 1000 a 200 000 franchi. Il Governo stabilisce i detta
 Art. 25
 Grandi impianti
 1
-Nell'interesse dell'approvvigionamento energetico sostenibile e dell'impiego efficiente dell'energia, il Cantone può, nei limiti delle competenze finanziarie accordate gli dalla Costituzione cantonale, acquistare, realizzare o gestire grandi impianti di
+Nell'interesse dell'approvvigionamento energetico sostenibile e dell'impiego efficiente dell'energia, il Cantone può, nei limiti delle competenze finanziarie accordategli dalla Costituzione cantonale, acquistare, realizzare o gestire grandi impianti di
 importanza cantonale o regionale per la produzione, la trasformazione, l'accumulazione, il trasporto e la distribuzione di energia.
 2
 Esso può anche partecipare a tali impianti o stanziare sussidi per tali impianti.
@@ -341,6 +410,9 @@ Il diritto a sussidi da programmi di promozione secondo il capoverso 1 non è vi
 I sussidi promozionali secondo la presente legge possono essere cumulati. Essi non
 possono superare complessivamente, nonché sommati ad altri sussidi dell'ente pubblico o di programmi di promozione nazionali, il 50 percento dei costi del singolo
 progetto.
+8
+
+820.200
 Art. 28
 Prescrizione del diritto a sussidio
 1
@@ -355,9 +427,6 @@ Se l'edificio o l'impianto realizzato diverge dal progetto inoltrato, alla base 
 decisione di sussidio, il Governo può ridurre, revocare o pretendere il rimborso dei
 sussidi versati per il progetto.
 
-7
-
-820.200
 3.3. MISURE VOLONTARIE
 Art. 30
 Certificato energetico cantonale degli edifici (CECE)
@@ -377,7 +446,7 @@ PROFESSIONALE
 Art. 32
 Collaborazione
 1
-In collaborazione con la Confederazione e i comuni, nonché con le imprese di ap provvigionamento energetico e con privati, il Cantone promuove l'informazione e la
+In collaborazione con la Confederazione e i comuni, nonché con le imprese di approvvigionamento energetico e con privati, il Cantone promuove l'informazione e la
 consulenza dell'opinione pubblica, nonché la formazione e il perfezionamento professionale degli specialisti.
 
 4. Esecuzione
@@ -386,6 +455,9 @@ Competenze
 1
 Se non vengono dichiarati responsabili i comuni, l'esecuzione della presente legge
 spetta al Governo.
+9
+
+820.200
 Art. 34
 Esecuzione delle prescrizioni edilizie
 1
@@ -394,14 +466,14 @@ a)
 verificare il rispetto dei requisiti energetici;
 b)
 effettuare controlli dei lavori e collaudi finali;
-c)
-rilevare i dati energetici rilevanti per determinare il fabbisogno energetico atteso e la sua variazione;
-d)
-svolgere procedure secondo il titolo 5. della presente legge in questioni comu nali.
-
-8
-
-820.200
+c) * rilevare i dati energetici rilevanti per determinare il fabbisogno energetico atteso e la sua variazione.
+d) * …
+2
+Nel quadro di un obbligo di notifica i comuni danno esecuzione alle disposizioni
+relative al calore rinnovabile in sede di sostituzione del generatore di calore. *
+3
+I comuni sono competenti per lo svolgimento di procedure secondo il 5° titolo della
+presente legge in affari comunali. *
 Art. 35
 Delega di compiti esecutivi a privati
 1
@@ -421,15 +493,22 @@ franchi.
 2
 Nei casi di lieve entità si può prescindere da ogni pena.
 3
-I rapporti di rappresentanza vengono giudicati secondo l'articolo 29 del Codice penale svizzero1).
+I rapporti di rappresentanza vengono giudicati secondo l'articolo 29 del Codice penale svizzero9).
 4
 La procedura si conforma alle disposizioni concernenti la procedura penale dinanzi
 ad autorità amministrative.
 Art. 37
 Esecuzione
 1
-Per imporre gli obblighi derivanti dalla presente legge o da atti normativi e decisio ni basati su di essa è possibile disporre sanzioni di diritto amministrativo, in particolare la sistemazione da parte della persona responsabile stessa, l'esecuzione sostitutiva a carico della persona responsabile e il ripristino dello stato di legalità.
+Per imporre gli obblighi derivanti dalla presente legge o da atti normativi e decisioni basati su di essa è possibile disporre sanzioni di diritto amministrativo, in particolare la sistemazione da parte della persona responsabile stessa, l'esecuzione sostitutiva a carico della persona responsabile e il ripristino dello stato di legalità.
 
+9)
+
+10
+
+RS 311.0
+
+820.200
 6. Disposizioni finali
 Art. 38
 Abrogazione del diritto previgente
@@ -438,77 +517,216 @@ La legge sull'energia del Cantone dei Grigioni del 7 marzo 1993 è abrogata.
 Art. 39
 Disposizioni transitorie
 1
-Le procedure pendenti al momento dell'entrata in vigore della presente legge ven gono portate a termine secondo il diritto previgente.
+Le procedure pendenti al momento dell'entrata in vigore della presente legge vengono portate a termine secondo il diritto previgente.
 2
 Le procedure non ancora passate in giudicato quattro anni dopo l'entrata in vigore
 della presente legge vanno giudicate secondo il nuovo diritto.
-
-1)
-
-RS 311.0
-
-9
-
-820.200
 3
-
-Le controversie relative alle condizioni di raccordo per produttori indipendenti secondo l'articolo 7 della legge federale sull'energia 1) nella versione del 26 giugno
-19982) sono decise dal Dipartimento, fatta salva l'impugnazione al Tribunale amministrativo.
+Le controversie relative alle condizioni di raccordo per produttori indipendenti secondo l'articolo 7 della legge federale sull'energia 10) nella versione del 26 giugno
+199811) sono decise dal Dipartimento, fatta salva l'impugnazione al Tribunale amministrativo.
 Art. 40
 Referendum, entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 3).
+La presente legge è soggetta a referendum facoltativo12).
 2
-Il Governo stabilisce la data dell'entrata in vigore della presente legge 4).
+Il Governo stabilisce la data dell'entrata in vigore della presente legge13).
 
-1)
-2)
-3)
-4)
-
-10
+10)
 
 RS 730.0
 RU 1999 197
+12)
 Il termine di referendum è scaduto inutilizzato il 28 luglio 2010
+13)
 Posta in vigore il 1° gennaio 2011 con DG del 12 ottobre 2010
+11)
+
+11
 
 820.200
 
 Tabella modifiche - Secondo decisione
 Decisione
 20.04.2010
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+
+12
 
 Entrata in vigore
 01.01.2011
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elemento
 atto normativo
+Art. 9
+Art. 9 cpv. 1
+Art. 9 cpv. 2
+Art. 9a
+Art. 9b
+Art. 9c
+Art. 10a
+Art. 13
+Art. 13 cpv. 1
+Art. 23a
+Art. 24 cpv. 1
+Art. 34 cpv. 1, c)
+Art. 34 cpv. 1, d)
+Art. 34 cpv. 2
+Art. 34 cpv. 3
 
 Cambiamento
 prima versione
+modifica titolo
+modifica
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica titolo
+modifica
+introduzione
+modifica
+modifica
+abrogazione
+introduzione
+introduzione
 
 Rimando AGS
--
-
-11
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
 
 820.200
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-
-12
+Art. 9
+Art. 9 cpv. 1
+Art. 9 cpv. 2
+Art. 9a
+Art. 9b
+Art. 9c
+Art. 10a
+Art. 13
+Art. 13 cpv. 1
+Art. 23a
+Art. 24 cpv. 1
+Art. 34 cpv. 1, c)
+Art. 34 cpv. 1, d)
+Art. 34 cpv. 2
+Art. 34 cpv. 3
 
 Decisione
 20.04.2010
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
+12.02.2020
 
 Entrata in vigore
 01.01.2011
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Cambiamento
 prima versione
+modifica titolo
+modifica
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica titolo
+modifica
+introduzione
+modifica
+modifica
+abrogazione
+introduzione
+introduzione
 
 Rimando AGS
--
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+2020-043
+
+13
