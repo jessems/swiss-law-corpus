@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183097/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Aufgaben und Gliederung der
 Departemente
-vom 4. Juni 2002 (Stand 1. März 2020)
+vom 4. Juni 2002 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 30, 31 und 38 der Organisationsverordnung, Fassung
 vom 2. Dezember 20011),
@@ -321,8 +321,7 @@ Arbeitsvermittlung, Arbeitslosenversicherung, Zivildiensteinsätze,
 Zwangsmassnahmen im Ausländerrecht,
 4.
 Transnationale Ehe- und Partnerschaftsvermittlung,
-5.
-Markt- und Reisendengewerbe mit: Geschicklichkeitsspielautomaten, Spielbanken und Spiellokale,
+5. * Markt- und Reisendengewerbe,
 6. * Gastgewerbe, Handel mit alkoholischen Getränken, Campingplätze, Bergführerwesen und Anbieten weiterer Risikoaktivitäten,
 7. * Arbeitsinspektorat, Heimarbeit, Schutz vor Passivrauchen,
 8. * vorbeugender Brandschutz (ausgenommen Massnahmen bei
@@ -332,7 +331,7 @@ Sonntagsruhe, Ladenöffnung,
 10. Eich- und Messwesen,
 11. Preiskontrolle,
 12. * Konsumkredit,
-13. * Lotterien,
+13. * Geldspiele,
 14. * allgemeine Kantonsbeiträge und Vergabungen (eingeschlossen Entwicklungshilfe und humanitäre Hilfe);
 Amt für Landwirtschaft und Umwelt:
 1.
@@ -340,13 +339,14 @@ Agrarpolitik,
 2. * Beratung mit: Betriebswirtschaft/Marketing, Tierhaltung, Milchwirtschaft, Alpwirtschaft, Pflanzenbau, Weinbau, Ökologie, Tierund Gewässerschutz in der Landwirtschaft, Bodenschutz in der
 Landwirtschaft, Hauswirtschaft (Beratung im ländlichen Raum),
 3. * Strukturverbesserungen und Fördermassnahmen mit: Finanzhilfen (Beiträge, Investitionskredite, Betriebshilfedarlehen, Umschulungsbeiträge, Wohnungsbau im ländlichen Raum, landwirtschaftliche Betriebsleiterwohnungen im Berggebiet), Absatzförderung, Innovationsbeiträge, Förderung der Tierzucht,
+4. * …
 7
 
 133.111
-4. * …
 5.
-Bodenrecht und Pachtrecht,
 6.
+
+Bodenrecht und Pachtrecht,
 Allgemeine und ökologische Direktzahlungen mit: Agrardatenerhebung,
 7.
 Umweltschutz mit: Luftreinhaltung, Lärmschutz, Störfallvorsorge, nichtionisierende Strahlen, Abfallbewirtschaftung, Sonderabfälle, wassergefährdende Flüssigkeiten, qualitativer und
@@ -393,13 +393,12 @@ Logopädischer Dienst,
 Lehrerinnen- und Lehrerberatung,
 8.
 Kantonsschule, Mittelschulen;
-
-8
-
-133.111
 c. * Amt für Berufsbildung:
 1.
 Lehraufsicht,
+8
+
+133.111
 2.
 berufliche Grundausbildung, Berufsmaturität,
 3.
@@ -448,15 +447,15 @@ Strassenbeiträge (aus Treibstoffzollanteilen und Verkehrsabgaben);
 c. * Amt für Wald und Landschaft:
 1.
 Waldentwicklung,
+2.
+Waldnutzung und Waldpflege,
+3.
+Strukturverbesserungen,
 9
 
 133.111
-2.
-3.
 4.
 
-Waldnutzung und Waldpflege,
-Strukturverbesserungen,
 Aus- und Weiterbildung des Forstpersonals, Beratung der
 Waldeigentümer,
 5.
@@ -572,7 +571,9 @@ seit 1. Januar 2014 (OGS 2013, 28),
 2016, 56),
 - Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
 - Nachtrag vom 10. April 2018, in Kraft seit 1. Mai 2018 (OGS 2018, 7),
-- Ausführungsbestimmungen zur eidgenössischen Wappenschutzgesetzgebung vom 28. Januar 2020, in Kraft seit 1. März 2020 (OGS 2020, 2)
+- Ausführungsbestimmungen zur eidgenössischen Wappenschutzgesetzgebung vom 28. Januar 2020, in Kraft seit 1. März 2020 (OGS 2020, 2),
+- AB zum Einführungsgesetz zum Geldspielgesetz vom 22. Dezember
+2020, in Kraft seit 1.1.2021 (OGS 2021, 2)
 
 13
 
@@ -1611,6 +1612,22 @@ OGS 2020, 2
 
 01.03.2020
 
+eingefügt
+
+OGS 2020, 2
+
+22.12.2020
+
+01.01.2021
+
+geändert
+
+OGS 2021, 2
+
+22.12.2020
+
+01.01.2021
+
 Art. 3 Abs. 1,
 b., 8.
 Art. 2 Abs. 1,
@@ -1649,10 +1666,14 @@ Art. 1 Abs. 1, c.,
 3.
 Art. 1 Abs. 1, c.,
 4.
+Art. 4 Abs. 1, c.,
+5.
+Art. 4 Abs. 1, c.,
+13.
 
-eingefügt
+geändert
 
-OGS 2020, 2
+OGS 2021, 2
 
 18
 
@@ -2334,6 +2355,8 @@ b., 11.
 Art. 4 Abs. 1, c.,
 3.
 Art. 4 Abs. 1, c.,
+5.
+Art. 4 Abs. 1, c.,
 6.
 Art. 4 Abs. 1, c.,
 7.
@@ -2341,6 +2364,8 @@ Art. 4 Abs. 1, c.,
 8.
 Art. 4 Abs. 1, c.,
 12.
+Art. 4 Abs. 1, c.,
+13.
 Art. 4 Abs. 1, c.,
 13.
 Art. 4 Abs. 1, c.,
@@ -2357,10 +2382,6 @@ Art. 4 Abs. 1,
 d., 10.
 Art. 4 Abs. 2, b.
 Art. 4 Abs. 2, b.
-Art. 5 Abs. 1, b.
-Art. 5 Abs. 1,
-b., 1.
-Art. 5 Abs. 1, c.
 
 18.10.2005
 
@@ -2417,6 +2438,14 @@ OGS 2010, 96
 geändert
 
 OGS 2010, 96
+
+22.12.2020
+
+01.01.2021
+
+geändert
+
+OGS 2021, 2
 
 21.05.2013
 
@@ -2458,6 +2487,14 @@ eingefügt
 
 OGS 2010, 96
 
+22.12.2020
+
+01.01.2021
+
+geändert
+
+OGS 2021, 2
+
 14.12.2010
 
 01.01.2011
@@ -2508,31 +2545,15 @@ OGS 2018, 7
 
 18.10.2005
 10.06.2008
-09.02.2010
-10.06.2008
 
 01.01.2006
-01.07.2008
-01.07.2010
 01.07.2008
 
 geändert
 aufgehoben
-geändert
-geändert
 
 OGs 2005, 70
 OGS 2008, 49
-OGS 2010, 5
-OGS 2008, 49
-
-09.02.2010
-
-01.07.2010
-
-geändert
-
-OGS 2010, 5
 
 22
 
@@ -2548,6 +2569,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 5 Abs. 1, b.
+Art. 5 Abs. 1,
+b., 1.
+Art. 5 Abs. 1, c.
 Art. 5 Abs. 1, d.
 Art. 5 Abs. 1, e.
 Art. 6
@@ -2587,6 +2612,19 @@ Art. 6 Abs. 1,
 d., 7.
 
 09.02.2010
+10.06.2008
+
+01.07.2010
+01.07.2008
+
+geändert
+geändert
+
+OGS 2010, 5
+OGS 2008, 49
+
+09.02.2010
+09.02.2010
 09.02.2010
 21.09.2004
 18.10.2005
@@ -2595,11 +2633,13 @@ d., 7.
 
 01.07.2010
 01.07.2010
+01.07.2010
 01.01.2005
 01.01.2006
 01.07.2008
 01.01.2011
 
+geändert
 geändert
 aufgehoben
 totalrevidiert
@@ -2607,6 +2647,7 @@ geändert
 geändert
 aufgehoben
 
+OGS 2010, 5
 OGS 2010, 5
 OGS 2010, 5
 OGS 2004, 57
