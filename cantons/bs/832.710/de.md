@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/187283/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/223089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Alters-, Hinterlassenen- und Invalidenversicherung
 (VELG)
 1)
 
-Vom 12. Dezember 1989 (Stand 1. Januar 2019)
+Vom 12. Dezember 1989 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Einführung des Bundesgesetzes über die Ergänzungsleistungen zur
 Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987 2),
@@ -33,8 +33,14 @@ und 11 ELG und den Art. 11–18 ELV sowie den §§ 4 und 5 EG/ELG.
 
 (I.)II. Beträge für den allgemeinen Lebensbedarf 6)
 § 2 7)
+
+…
+
 (I.)III. Mietzins/Nebenkosten
 § 3 8)
+
+…
+
 (I.)IV. Spitaltaxen
 § 4
 Als Spitalkosten im Bereich der Langzeitpflege gemäss Art. 49 Abs. 4 des Bundesgesetzes über die
@@ -159,49 +165,78 @@ Für die Berücksichtigung der Taxen gemäss Abs. 1 ist ein Pflegebedürftigkeit
 
 § 9 21)
 
-Behindertenheime ohne Subventionsvertrag
+…
 
 (I.)VI. Persönliche Auslagen
 § 10
-Der Betrag für persönliche Auslagen in Heimen und Spitälern wird auf Fr. 385 pro Monat festgesetzt. 22)
+Der Betrag für persönliche Auslagen in Heimen und Spitälern wird auf Fr. 400 pro Monat festgesetzt. 22)
 1
 
 (I.)VII. Taxe für ambulante Pflege
 § 11 23)
+
+…
+
 (I.)VIII. Beträge für den allgemeinen Lebensbedarf für kantonale Beihilfe an zu Hause Wohnende 24)
 § 12
 Die Beträge für den allgemeinen Lebensbedarf für die kantonale Beihilfe an zu Hause Wohnende gemäss § 18 EG/ELG belaufen sich auf:
 a)
 Alleinstehende
-aa) 25) ohne Kinder
-Fr. 20'450
-ab) 26) 1. und 2. Kind je
-Fr. 10'170
+25)
+aa)
+ohne Kinder
+Fr. 20'610
+ab) 26)
+1. und 2. Kind nach dem 11. Altersjahr je
+Fr. 10'260
 27)
 ac)
-3. und 4. Kind je
-Fr. 6'780
-ad) 28) 5. und weitere Kinder je
-Fr. 3'390
-b) Ehepaare und eingetragene Partnerschaften
-ba) 29) ohne Kinder
-Fr. 30'675
-bb) 30) 1. und 2. Kind je
-Fr. 10'170
-31)
-bc)
-3. und 4. Kind je
-Fr. 6'780
-bd) 32) 5. und weitere Kinder je
-Fr. 3'390
-33)
-c)
-Waisen
-Fr. 10'670
+3. und 4. Kind nach dem 11. Altersjahr je
+Fr. 6'840
+ad) 28)
+5. und weitere Kinder nach dem 11. Altersjahr je
+Fr. 3'420
+29)
+ae)
+1. Kind vor dem 11. Altersjahr
+Fr. 7'200
+af) 30)
+2. Kind vor dem 11. Altersjahr
+Fr. 6'000
+ag) 31)
+3. Kind vor dem 11. Altersjahr
+Fr. 5'000
+32)
+ah)
+4. Kind vor dem 11. Altersjahr
+Fr. 4'165
+ai) 33)
+5. und weitere Kinder vor dem 11. Altersjahr je
+Fr. 3'470
+b)
+Ehepaare und eingetragene Partnerschaften
+ba) 34)
+ohne Kinder
+Fr. 30'915
+35)
+bb)
+1. und 2. Kind nach dem 11. Altersjahr je
+Fr. 10'260
+bc) 36)
+3. und 4. Kind nach dem 11. Altersjahr je
+Fr. 6'840
+37)
+bd)
+5. und weitere Kinder nach dem 11. Altersjahr je
+Fr. 3'420
+be) 38)
+1. Kind vor dem 11. Altersjahr
+Fr. 7'200
+39)
+bf)
+2. Kind vor dem 11. Altersjahr
+Fr. 6'000
 1
-
-(I.)IX. Pflegebeihilfe
-§ 13 34)
 
 20)
 21)
@@ -218,28 +253,63 @@ Fr. 10'670
 32)
 33)
 34)
+35)
+36)
+37)
+38)
+39)
 
 Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 07.11.2018)
 § 9 aufgehoben durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
-Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 07.11.2018)
+Fassung vom 18. August 2020, in Kraft seit 1. Januar 2021 (KB 22.08.2020)
 § 11 aufgehoben durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
 Titel VIII in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-Fassung vom 20. November 2018, in Kraft seit 1. Januar 2019 (KB 24.11.2018)
-Fassung vom 20. November 2018, in Kraft seit 1. Januar 2019 (KB 24.11.2018)
-Fassung vom 20. November 2018, in Kraft seit 1. Januar 2019 (KB 24.11.2018)
-Fassung vom 20. November 2018, in Kraft seit 1. Januar 2019 (KB 24.11.2018)
-Fassung vom 20. November 2018, in Kraft seit 1. Januar 2019 (KB 24.11.2018)
-Fassung vom 20. November 2018, in Kraft seit 1. Januar 2019 (KB 24.11.2018)
-Fassung vom 20. November 2018, in Kraft seit 1. Januar 2019 (KB 24.11.2018)
-Fassung vom 20. November 2018, in Kraft seit 1. Januar 2019 (KB 24.11.2018)
-Fassung vom 20. November 2018, in Kraft seit 1. Januar 2019 (KB 24.11.2018)
-§ 13 aufgehoben durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
 
 3
 
 Ergänzungsleistungen zur AHV/ IV: Verordnung
 
+bg) 40)
+bh) 41)
+bi) 42)
+
+3. Kind vor dem 11. Altersjahr
+4. Kind vor dem 11. Altersjahr
+5. und weitere Kinder vor dem 11. Altersjahr je
+43)
+c)
+Waisen
+ca) 44)
+nach dem 11. Altersjahr
+cb) 45)
+vor dem 11. Altersjahr
+
 832.710
+Fr. 5'000
+Fr. 4'165
+Fr. 3'470
+Fr. 10'760
+Fr. 7'700
+
+(I.)IX. Pflegebeihilfe
+§ 13 46)
+
+…
 
 (I.)X. Mietzinsbeihilfe
 § 14
@@ -249,10 +319,9 @@ eine Mietzinsbeihilfe ausgerichtet.
 Härtefälle können insbesondere sein:
 a)
 Der Eintritt in ein Pflegeheim oder in ein Wohnheim für Behinderte.
-35)
-b)
-c) 36) Der Eintritt des Todes einer im gemeinsamen Haushalt lebenden Ehegattin oder eingetragenen Partnerin oder eines im gemeinsamen Haushalt lebenden Ehegatten oder eingetragenen
-Partners.
+b) 47)
+c) 48)
+Der Eintritt des Todes einer im gemeinsamen Haushalt lebenden Ehegattin oder eingetragenen Partnerin oder eines im gemeinsamen Haushalt lebenden Ehegatten oder eingetragenen Partners.
 1
 
 Die Mietzinsbeihilfe wird während längstens insgesamt sechs Monaten ausgerichtet. Auf begründetes
@@ -260,16 +329,50 @@ Gesuch hin kann sie um höchstens weitere sechs Monate verlängert werden.
 4
 Solange ein Anspruch auf Mietzinsbeihilfe besteht, erhöht sich der maximal anerkannte Mietzins einschliesslich Nebenkosten um höchstens Fr. 1'800 pro Jahr bei Alleinstehenden und um höchstens
 Fr. 3'000 pro Jahr bei Ehepaaren, in eingetragener Partnerschaft lebenden Paaren und Personen mit
-rentenberechtigten oder an der Rente beteiligten Kindern. 37)
+rentenberechtigten oder an der Rente beteiligten Kindern. 49)
 3
 
-(I.)XI. Beiträge an die Kosten des Umweltschutzabonnementes 38)
-§ 14a 39)
+(I.)XI. Beiträge an die Kosten des Umweltschutzabonnementes 50)
+§ 14a 51)
 Die Beiträge an die Kosten des Umweltschutzabonnementes gemäss § 25a EG/ELG werden einmal
 jährlich in Form einer Teilrückerstattung ausgerichtet. Die Zahlung erfolgt aufgrund der von den Berechtigten im vergangenen Jahr gekauften Umweltschutzabonnemente.
 2
-Der Beitrag an das Monatsabonnement beträgt Fr. 6. 40)
+Der Beitrag an das Monatsabonnement beträgt Fr. 6. 52)
 1
+
+40)
+41)
+42)
+43)
+44)
+45)
+46)
+47)
+48)
+49)
+50)
+51)
+52)
+
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+§ 13 aufgehoben durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+§ 14 Abs. 2 lit. b aufgehoben durch RRB vom 4. 5. 1993 (wirksam seit 1. 1. 1993, publiziert am 8. 5. 1993).
+§ 14 Abs. 2 lit. c in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
+Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 07.11.2018)
+Titel XI eingefügt durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003, publiziert am 21. 6. 2003).
+§ 14a Abs. 1 eingefügt durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003, publiziert am 21. 6. 2003).
+Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 07.11.2018)
+
+4
+
+Ergänzungsleistungen zur AHV/ IV: Verordnung
+
+832.710
 
 II. Organisation und Verfahren
 (II.)I. Zuständiges Amt
@@ -279,7 +382,7 @@ dem Vollzug der Bestimmungen betreffend Ergänzungsleistungen und Beihilfe betra
 2
 Zuständig für den Abschluss der durch den Regierungsrat zu genehmigenden Subventionsverträge
 sind für den Bereich der Alters- und Pflegeheime das Gesundheitsdepartement, für den Bereich der
-Behindertenheime das Departement für Wirtschaft, Soziales und Umwelt. 41)
+Behindertenheime das Departement für Wirtschaft, Soziales und Umwelt. 53)
 1
 
 § 16
@@ -288,40 +391,15 @@ Aufsicht
 
 Das Gesundheitsdepartement überwacht die Leistungen für Pflege, Pension und Betreuung sowie die
 Einhaltung vertraglicher Abmachungen; es kontrolliert die Voraussetzungen für Leistungen gemäss
-den Bestimmungen des EG/ELG im Bereich der Alters- und Pflegeheime, der Spitäler sowie der ambulanten Leistungen für Betagte. Das Departement für Wirtschaft, Soziales und Umwelt erfüllt dieselben Funktionen im Bereich der Behindertenheime und der ambulanten Leistungen für Behinderte. 42)
+den Bestimmungen des EG/ELG im Bereich der Alters- und Pflegeheime, der Spitäler sowie der ambulanten Leistungen für Betagte. Das Departement für Wirtschaft, Soziales und Umwelt erfüllt dieselben Funktionen im Bereich der Behindertenheime und der ambulanten Leistungen für Behinderte. 54)
 1
 
-35)
-36)
-37)
-38)
-39)
-40)
-41)
-42)
+§ 17 55)
 
-§ 14 Abs. 2 lit. b aufgehoben durch RRB vom 4. 5. 1993 (wirksam seit 1. 1. 1993, publiziert am 8. 5. 1993).
-§ 14 Abs. 2 lit. c in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
-Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 07.11.2018)
-Titel XI eingefügt durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003, publiziert am 21. 6. 2003).
-§ 14a Abs. 1 eingefügt durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003, publiziert am 21. 6. 2003).
-Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 07.11.2018)
-§ 15 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008) und geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9.
-12. 2009 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 07.11.2018)
-
-4
-
-Ergänzungsleistungen zur AHV/ IV: Verordnung
-
-§ 17 43)
-
-832.710
-
-Pflegeberatung 44)
+Pflegeberatung 56)
 
 Die Pflegeberatung der Abteilung Langzeitpflege des Gesundheitsdepartements führt eine Bedarfsabklärung über die Pflegebedürftigkeit der Betagten durch und stellt einen Pflegebedürftigkeitsnachweis
-aus. Für Betagte mit Wohnsitz in den Gemeinden Riehen und Bettingen wird der Pflegebedürftigkeitsnachweis durch deren Pflegeberatungsstelle erbracht. 45)
+aus. Für Betagte mit Wohnsitz in den Gemeinden Riehen und Bettingen wird der Pflegebedürftigkeitsnachweis durch deren Pflegeberatungsstelle erbracht. 57)
 2
 Die Abteilung Langzeitpflege des Gesundheitsdepartements ist berechtigt, die Pflegebedürftigkeit der
 Betagten, die Sicherstellung der fachgerechten Betreuung und die Angemessenheit der Kosten zu
@@ -334,16 +412,18 @@ Betagten, die Sicherstellung der fachgerechten Betreuung und die Angemessenheit 
 Anmeldung
 
 Wer Anspruch auf Ergänzungsleistungen/Beihilfe erhebt, hat sich beim zuständigen Amt anzumelden
-und das Anmeldeformular zu unterzeichnen. Zur Anmeldung sind auch die in Art. 67 Abs. 1 AHVV 46)
+und das Anmeldeformular zu unterzeichnen. Zur Anmeldung sind auch die in Art. 67 Abs. 1 AHVV 58)
 genannten Personen und Stellen befugt.
 2
-Personen mit Wohnsitz in der Stadt Basel melden sich beim Amt für Sozialbeiträge an, Personen mit
-Wohnsitz in den Gemeinden Riehen oder Bettingen bei der Gemeindekanzlei Riehen. 47)
+… 59)
 3
-… 48)
+… 60)
 1
 
-§ 19 49)
+§ 19 61)
+
+…
+
 § 20
 
 Akten
@@ -352,7 +432,34 @@ Die Akten haben über die persönlichen und wirtschaftlichen Verhältnisse der B
 über die Berechnung der Ergänzungsleistungen/Beihilfe in übersichtlicher Weise Aufschluss zu geben.
 1
 
+53)
+54)
+55)
+56)
+57)
+58)
+59)
+60)
+61)
+
+§ 15 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008) und geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9.
+12. 2009 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 07.11.2018)
+§ 17 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+§ 17 Titel in der Fassung des RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
+Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 07.11.2018)
+§ 18 Abs. 1: VO über die Alters- und Hinterlassenenversicherung vom 31. 10. 1947 (SR 831.101).
+Aufgehoben am 15. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 06.01.2021)
+§ 18 Abs. 3 aufgehoben durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
+Aufgehoben am 24. April 2018, in Kraft seit 1. Mai 2018 (KB 07.11.2018)
+
+5
+
+Ergänzungsleistungen zur AHV/ IV: Verordnung
+
 § 21
+
+832.710
 
 Überprüfung der Anspruchsberechtigung
 
@@ -365,34 +472,10 @@ Anspruch auf Ergänzungsleistungen jährlich überprüft. Anträge auf Beihilfe 
 1
 
 (II.)III. Revision
-§ 22 50)
+§ 22 62)
 Es ist jährlich eine Revision durchzuführen. Diese hat sich auf die materielle Rechtsanwendung, die
 Buchhaltung und die allgemeine Geschäftsführung zu erstrecken. Die Durchführung der Revision obliegt der Finanzkontrolle Basel-Stadt. Die Revisionsberichte sind dem Bundesamt für Sozialversicherungen in doppelter Ausfertigung zuzustellen.
 1
-
-43)
-44)
-45)
-46)
-47)
-48)
-49)
-50)
-
-§ 17 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
-§ 17 Titel in der Fassung des RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
-Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 07.11.2018)
-§ 18 Abs. 1: VO über die Alters- und Hinterlassenenversicherung vom 31. 10. 1947 (SR 831.101).
-§ 18 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
-§ 18 Abs. 3 aufgehoben durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
-Aufgehoben am 24. April 2018, in Kraft seit 1. Mai 2018 (KB 07.11.2018)
-§ 22 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
-
-5
-
-Ergänzungsleistungen zur AHV/ IV: Verordnung
-
-832.710
 
 III. Schlussbestimmungen
 § 23
@@ -408,5 +491,9 @@ Diese Verordnung ersetzt die Verordnung betreffend Ergänzungsleistungen zur Alt
 Publikation und Wirksamkeit
 
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 1990 wirksam.
+
+62)
+
+§ 22 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
 
 6
