@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "141.20"
 title: "Verordnung für die Bewertungskommission"
 lang: "de"
-version: "2010-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/141.20/versions/2691/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/141.20/versions/2758/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3812"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Bewertungskommission
 
-Vom 19.05.2009 (Stand 01.10.2010)
+Vom 19.05.2009 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>2</sup> Sie gibt zuhanden des Regierungsrats fachliche Empfehlungen für Anpassungen der Modellumschreibungen ab. \*
 
-<sup>3</sup> Die Empfehlungen umfassen die Bewertung der Modellumschreibung, Zuordnung zu einer Lohnklasse und zu einer Richtposition.
+<sup>3</sup> Die Empfehlungen umfassen die Bewertung der Modellumschreibung, Zuordnung zu einem Lohnband und zu einer Richtposition. \*
 
 <sup>4</sup> Es werden nicht einzelne Stellen oder Funktionen bewertet.
 
@@ -75,7 +75,7 @@ beschliesst:
 
 ###### § 5 Vertraulichkeit und Informationsbeschaffung
 
-<sup>1</sup> Die Beratungen sind vertraulich; nicht vertraulich sind die Traktandenliste sowie die Lohnklassenempfehlung der Bewertungskommission nach Entscheid des Regierungsrates. \*
+<sup>1</sup> Die Beratungen sind vertraulich; nicht vertraulich sind die Traktandenliste sowie die Lohnbandempfehlung der Bewertungskommission nach Entscheid des Regierungsrats. \*
 
 <sup>2</sup> Die Bewertungskommission ist befugt, alle erforderlichen Informationen direkt zu beschaffen.
 
@@ -112,6 +112,8 @@ GS 36.1102
 | 20.10.2009 | 01.11.2009 | § 4 Abs. 2 | geändert | GS 36.1216 |
 | 20.10.2009 | 01.11.2009 | § 4 Abs. 5 | geändert | GS 36.1216 |
 | 17.08.2010 | 01.10.2010 | § 5 Abs. 1 | geändert | GS 37.186 |
+| 10.11.2020 | 01.01.2021 | § 1 Abs. 3 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 5 Abs. 1 | geändert | GS 2020.087 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -119,6 +121,7 @@ GS 36.1102
 |---|---|---|---|---|
 | Erlass | 19.05.2009 | 01.07.2009 | Erstfassung | GS 36.1102 |
 | § 1 Abs. 2 | 20.10.2009 | 01.11.2009 | geändert | GS 36.1216 |
+| § 1 Abs. 3 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 1 Abs. 6 | 20.10.2009 | 01.11.2009 | eingefügt | GS 36.1216 |
 | § 2 Abs. 1 | 20.10.2009 | 01.11.2009 | geändert | GS 36.1216 |
 | § 2 Abs. 2 | 20.10.2009 | 01.11.2009 | geändert | GS 36.1216 |
@@ -128,5 +131,6 @@ GS 36.1102
 | § 4 Abs. 2 | 20.10.2009 | 01.11.2009 | geändert | GS 36.1216 |
 | § 4 Abs. 5 | 20.10.2009 | 01.11.2009 | geändert | GS 36.1216 |
 | § 5 Abs. 1 | 17.08.2010 | 01.10.2010 | geändert | GS 37.186 |
+| § 5 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 
 [^1]: SGS 100
