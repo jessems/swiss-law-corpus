@@ -1,29 +1,35 @@
 ---
 jurisdiction: "FR"
 number: "958.1"
-title: "Lotteriegesetz"
+title: "Geldspielgesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.1/versions/5744/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.1/versions/7225/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5368"
 format: "lexwork"
 ---
 
 958.1
 
-Loi sur les loteries
+Loi sur les jeux d'argent
 
-du 14.12.2000 (version entrée en vigueur le 01.01.2011)
+(LAJAr)
+
+du 17.09.2020 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 
-Vu la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels;
+Vu la loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr);
 
-Vu l'ordonnance du 27 mai 1924 d'exécution de la loi fédérale sur les loteries et les paris professionnels;
+Vu l'ordonnance fédérale du 7 novembre 2018 sur les jeux d'argent (OJAr);
 
-Vu le message du Conseil d'Etat du 11 juillet 2000;
+Vu le concordat du 20 mai 2019 sur les jeux d'argent au niveau suisse (CJA);
 
-Sur la proposition de cette autorité,
+Vu la convention romande du 29 novembre 2019 sur les jeux d'argent (CORJA);
+
+Vu le message 2020-DSJ-21 du Conseil d'Etat du 9 juin 2020;
+
+Sur la proposition de cette autorité;
 
 Décrète:
 
@@ -31,151 +37,278 @@ Décrète:
 
 ###### Art. 1 Objet
 
-<sup>1</sup> La présente loi régit les loteries, tombolas et paris professionnels tels qu'ils sont définis et autorisés par le droit fédéral.
+<sup>1</sup> La présente loi réglemente:
+
+- a) la procédure d'accord préalable relative à l'implantation des maisons de jeu et l'imposition du produit brut des jeux;
+- b) l'exploitation et la taxation des jeux d'adresse de grande envergure;
+- c) l'exploitation et la surveillance des jeux de petite envergure.
 
 ###### Art. 2 Définitions
 
-<sup>1</sup> Sont réputées loteries toutes les opérations qui offrent, en échange d'un versement ou lors de la conclusion d'un contrat, la chance de réaliser un avantage matériel consistant en un lot, l'acquisition, l'importance ou la nature de ce lot étant subordonnées, d'après un plan, au hasard d'un tirage de titres ou de numéros ou de quelque procédé analogue.
+<sup>1</sup> Au sens de la présente loi, on entend par:
 
-<sup>2</sup> Sont réputées tombolas toutes les formes de loteries organisées dans le cadre interne d'une réunion récréative, dont les lots ne consistent pas en espèces et lorsque l'émission et le tirage des billets, ainsi que la délivrance des lots, sont en corrélation directe et exclusive avec la réunion récréative.
+- a) jeux d'adresse de grande envergure: les jeux d'argent exploités de manière automatisée, au niveau intercantonal ou en ligne, dans lesquels le gain dépend totalement ou principalement de l'adresse du joueur ou de la joueuse;
+- b) salles de jeu: les lieux publics destinés exclusivement à l'exploitation d'appareils automatiques de jeux d'adresse;
+- c) jeux de petite envergure: les petites loteries, paris sportifs locaux et petits tournois de poker qui ne sont exploités ni de manière automatisée, ni au niveau intercantonal, ni en ligne;
+- d) lotos: les petites loteries organisées à l'occasion d'une réunion récréative, avec des lots en nature ou en espèces, dont les bénéfices nets sont affectés intégralement à l'utilité publique ou utilisés pour les propres besoins de l'exploitant ou de l'exploitante;
+- e) tombolas: les petites loteries organisées à l'occasion d'une réunion récréative, lorsque la somme des mises ne dépasse pas 50'000 francs et que les lots sont uniquement en nature.
 
-<sup>3</sup> Les lotos sont assimilés aux loteries, sous réserve des règles particulières contenues dans la présente loi.
+# 2 Organes d'application
 
-<sup>4</sup> Sont réputées paris professionnels la négociation et la conclusion professionnelles de paris au totalisateur concernant les courses de chevaux, de lévriers et manifestations analogues.
+###### Art. 3 Conseil d'Etat
 
-###### Art. 3 Organes d'application – Conseil d'Etat
+<sup>1</sup> Le Conseil d'Etat est l'autorité cantonale compétente en matière de maisons de jeu et est notamment chargé de la délivrance de l'accord cantonal relatif à l'implantation des maisons de jeu et de la conclusion des conventions avec la Commission fédérale des maisons de jeu (ci-après: la CFMJ) concernant la surveillance et la poursuite des infractions.
 
-<sup>1</sup> Le Conseil d'Etat exerce la haute surveillance en matière de loteries, tombolas et paris professionnels.
+<sup>2</sup> Il désigne, au besoin, un organe de répartition chargé de redistribuer, dans des buts d'intérêt général ou d'utilité publique, les bénéfices tirés de l'exploitation des jeux de casino.
 
-<sup>2</sup> Il édicte les dispositions d'exécution de la présente loi.
+<sup>3</sup> Il fixe les heures d'ouverture et de fermeture des maisons de jeu.
 
-###### Art. 4 Organes d'application – Direction
+<sup>4</sup> Il édicte les dispositions d'exécution de la présente loi en les coordonnant et en les harmonisant avec celles des autres cantons romands.
 
-<sup>1</sup> La Direction en charge de la police du commerce[^1] veille à l'application de la présente loi. Elle dispose à cet effet du Service de la police du commerce, lequel peut avoir recours, au besoin, à la Police cantonale.
+###### Art. 4 Directions – Compétences générales
 
-<sup>2</sup> Elle est compétente pour octroyer et retirer les autorisations de loteries et de paris professionnels.
+<sup>1</sup> La Direction en charge de la police du commerce[^1] veille à l'exécution de la présente loi et de ses dispositions d'application.
 
-<sup>3</sup> Elle rend en outre les décisions que la présente loi ou son règlement d'exécution ne placent pas dans la compétence d'une autre autorité.
+<sup>2</sup> Elle est compétente pour:
 
-###### Art. 5 Organes d'application – Préfet
+- a) autoriser la mise en exploitation d'une salle de jeu destinée à abriter des jeux d'adresse de grande envergure;
+- b) facturer la taxe d'exploitation des jeux d'adresse de grande envergure;
+- c) octroyer et retirer l'autorisation d'exploiter les jeux de petite envergure, à l'exception des lotos.
 
-<sup>1</sup> Le préfet a la compétence d'octroyer ou de retirer les autorisations de lotos.
+<sup>3</sup> Elle rend, en outre, les décisions que la loi ou ses dispositions d'exécution ne placent pas dans la compétence d'une autre autorité.
 
-###### Art. 6 Voies de droit
+###### Art. 5 Directions – Compétence particulière
 
-<sup>1</sup> Les décisions prises en application de la présente loi sont sujettes à recours conformément au code de procédure et de juridiction administrative.
+<sup>1</sup> La Direction en charge de la prévention du jeu excessif[^2] est associée à la procédure de levée de l'exclusion engagée par une personne auprès d'une maison de jeu ou auprès d'un exploitant ou d'une exploitante de jeux de grande envergure, conformément à l'article 81 LJAr.
 
-# 2 Autorisations
+###### Art. 6 Préfet
 
-###### Art. 7 Principe
+<sup>1</sup> Le préfet a la compétence d'octroyer et de retirer les autorisations de lotos.
 
-<sup>1</sup> L'organisation de loteries, de lotos et de paris professionnels est soumise à autorisation. Celle-ci ne peut être accordée qu'aux corporations et institutions de droit public, ainsi qu'aux groupements de personnes et fondations de droit privé qui ont leur siège en Suisse et présentent toute garantie d'une exploitation correcte.
+<sup>2</sup> Il est compétent pour prononcer la fermeture provisoire d'une salle de jeu en cas de désordre. Il communique sa décision de fermeture à l'autorité compétente en matière de retrait de patente.
 
-<sup>2</sup> Les tombolas ne sont pas soumises à autorisation.
+###### Art. 7 Police cantonale
 
-###### Art. 8 Loteries et lotos – Conditions
+<sup>1</sup> La Police cantonale est chargée de contrôler:
 
-<sup>1</sup> L'autorisation d'organiser une loterie ou un loto est incessible.
+- a) la patente autorisant l'exploitation d'une salle de jeu;
+- b) l'observation des restrictions d'âge;
+- c) l'observation des heures d'ouverture et de fermeture des salles de jeu;
+- d) l'autorisation d'exploiter des jeux de petite envergure.
 
-<sup>2</sup> Elle est accordée pour un jeu servant à des fins d'utilité publique ou de bienfaisance.
+<sup>2</sup> Elle peut être chargée par le Service en charge de la police du commerce[^3] (ci-après: le Service) de procéder à d'autres contrôles.
 
-###### Art. 9 Loteries et lotos – Risques
+# 3 Maisons de jeu
 
-<sup>1</sup> Les bénéficiaires d'une autorisation doivent en assumer les risques.
+###### Art. 8 Accord préalable
 
-<sup>2</sup> Ils peuvent confier l'organisation du jeu à une personne physique âgée de 18 ans révolus. Dans ce cas, une rétribution équitable peut lui être allouée.
+<sup>1</sup> Le Conseil d'Etat transmet la demande de concession au conseil communal de la commune d'exploitation pour accord préalable au sens de l'article 8 al. 1 let. e LJAr.
 
-###### Art. 10 Loteries et lotos – Valeur des lots
+<sup>2</sup> Cet accord préalable ou son refus accompagne celui du canton destiné à la CFMJ.
 
-<sup>1</sup> La valeur des lots mis en jeu dans une loterie doit être au moins égale à 25 % du montant nominal des billets émis, et la valeur des billets à émettre ne peut être supérieure à 100'000 francs, sous réserve des grandes loteries mentionnées à l'article 12.
+###### Art. 9 Impôt
 
-<sup>2</sup> Pour un loto, la valeur totale des lots ne peut être supérieure à 50'000 francs.
+<sup>1</sup> Le canton perçoit un impôt sur le produit brut des jeux provenant de l'exploitation des maisons de jeu au bénéfice d'une concession B.
 
-###### Art. 11 Loteries et lotos – Taxe
+<sup>2</sup> Il s'élève à 40 % du total de l'impôt revenant à la Confédération.
 
-<sup>1</sup> L'autorisation est soumise à une taxe d'exploitation fixée à 2 % du montant total des billets à émettre ou, pour un loto, à 2 % de la valeur du pavillon des lots.
+<sup>3</sup> Le Conseil d'Etat peut confier à la CFMJ la tâche de prélever l'impôt cantonal.
 
-<sup>2</sup> Pour une loterie exploitée à un niveau intercantonal, la taxe est calculée sur les mises réalisées dans le canton.
+# 4 Jeux de grande envergure
 
-<sup>3</sup> La taxe ne peut être inférieure à 100 francs et doit être acquittée au moment de la délivrance de l'autorisation.
+## 4.1 Jeux d'adresse de grande envergure
 
-<sup>4</sup> Le produit des taxes est affecté exclusivement au subventionnement de projets culturels, sociaux ou sportifs.
+###### Art. 10 Principe d'autorisation
 
-###### Art. 12 Loteries et lotos – Coordination intercantonale
+<sup>1</sup> L'exploitation de jeux d'adresse de grande envergure est admise sur le territoire du canton.
 
-<sup>1</sup> Le Conseil d'Etat peut conclure avec les gouvernements d'autres cantons des conventions ayant notamment pour but:
+## 4.2 Salles de jeu
 
-- a) de coordonner la politique des cantons en matière d'autorisations de grandes loteries;
-- b) de définir la notion de grandes loteries;
-- c) d'organiser une péréquation des bénéfices d'exploitation des grandes loteries entre les cantons signataires et d'en surveiller l'exécution;
-- d) de subordonner les autorisations de grandes loteries à la participation financière à un programme intercantonal de prévention et de traitement du jeu pathologique;
-- e) de prévoir que les autorisations de grandes loteries ne seront accordées qu'à une ou plusieurs entités nationales ou régionales, à qui les cantons signataires auront confié la mission exclusive de les exploiter, ensemble ou individuellement;
-- f) de soumettre l'entité ou les entités organisatrices à l'obligation de remettre l'entier des bénéfices d'exploitation à des organes indépendants et dûment habilités à les répartir entre les institutions d'utilité publique ou de bienfaisance, tout en assurant, conformément aux conditions définies dans l'autorisation, le respect des prescriptions du droit fédéral quant à la transparence et à la publication des comptes.
+###### Art. 11 Régime de patente
 
-<sup>2</sup> Il est également habilité à modifier ou à dénoncer de telles conventions.
+<sup>1</sup> Toute personne exploitant une salle de jeu doit être au bénéfice d'une patente. Cette patente est personnelle et intransmissible.
 
-###### Art. 13 Paris – Conditions
+<sup>2</sup> La patente est octroyée pour une période de cinq ans et pour des locaux déterminés. Elle est renouvelée d'office, aux conditions fixées par les dispositions d'exécution.
 
-<sup>1</sup> L'organisateur ou l'organisatrice de paris professionnels doit disposer d'un règlement de participation ainsi que de terminaux homologués et programmés en fonction du genre d'activité.
+<sup>3</sup> Si la personne exploitant une salle de jeu n'est pas propriétaire de l'immeuble dans lequel l'activité sera exercée, la demande de patente doit être accompagnée du consentement du ou de la propriétaire.
 
-###### Art. 14 Paris – Valeur des gains
+<sup>4</sup> La patente de salle de jeu ne dispense pas de l'obligation d'obtenir de l'autorité intercantonale les autorisations nécessaires à l'exploitation des jeux d'adresse de grande envergure installés dans la salle de jeu.
 
-<sup>1</sup> La valeur des gains est tributaire des mises.
+###### Art. 12 Personne morale
 
-<sup>2</sup> Dans tous les cas, 70 % au moins des mises doivent être restitués aux gagnants ou gagnantes.
+<sup>1</sup> Si une personne morale entend exploiter une salle de jeu, la patente est accordée à la personne physique responsable de la gestion.
 
-###### Art. 15 Paris – Taxe
+###### Art. 13 Conditions personnelles
 
-<sup>1</sup> L'autorisation est soumise à une taxe de 6 % calculée sur le montant des mises.
+<sup>1</sup> La patente est accordée à la personne qui:
 
-###### Art. 16 Retrait
+- a) est soit de nationalité suisse, soit ressortissante d'un Etat membre de l'Union européenne ou de l'Association européenne de libre-échange, soit, pour les ressortissants et ressortissantes d'autres Etats étrangers, titulaire d'une autorisation de séjour;
+- b) a l'exercice des droits civils;
+- c) ne fait pas l'objet d'un acte de défaut de biens;
+- d) offre, par ses antécédents et son comportement, toute garantie que la salle de jeu sera exploitée conformément aux dispositions de la présente loi et aux prescriptions en matière de sécurité sociale, de droit du travail et de police des étrangers.
 
-<sup>1</sup> L'autorisation est retirée lorsque:
+###### Art. 14 Locaux
 
-- a) son ou sa titulaire ne respecte pas les obligations qui lui sont imposées par la présente loi ou par son règlement d'exécution;
-- b) une des conditions de son octroi n'est plus remplie;
-- c) son ou sa titulaire ne s'acquitte pas du montant de la taxe auquel il ou elle est tenu/e.
+<sup>1</sup> Toute salle de jeu doit répondre aux exigences de sécurité, de salubrité et d'hygiène prévues par la législation spéciale en matière de police des constructions, de police du feu et de santé. Les dispositions en matière de protection de l'environnement et d'accessibilité pour les personnes à mobilité réduite demeurent réservées.
 
-# 3 Dispositions pénales
+<sup>2</sup> L'implantation d'une salle de jeu est soumise à la restriction énoncée à l'article 71 al. 3 OJAr.
 
-###### Art. 17 Sanctions
+###### Art. 15 Retrait de patente
 
-<sup>1</sup> Dans la mesure où l'infraction n'est pas déjà réprimée par le droit fédéral, est punie d'une amende jusqu'à 5000 francs, ou jusqu'à 10'000 francs en cas de récidive dans les deux ans à compter du moment de l'infraction, la personne qui:
+<sup>1</sup> La patente peut être retirée lorsque la personne exploitant une salle de jeu ne respecte pas les obligations imposées par la présente loi ou par ses dispositions d'exécution.
 
-- a) exerce une activité régie par la présente loi sans être au bénéfice d'une autorisation;
-- b) contrevient aux obligations contenues dans les articles 8 à 10 ainsi que 13 et 14 de la présente loi.
+<sup>2</sup> Elle doit être retirée à la personne exploitante:
 
-###### Art. 18 Procédure
+- a) qui a été condamnée deux fois en cinq ans pour infraction grave à la présente loi;
+- b) dont la salle de jeu a dû être fermée provisoirement pour la deuxième fois en trois ans;
+- c) dont la salle de jeu engendre des désordres graves;
+- d) lorsqu'elle ne remplit plus l'une des conditions énumérées à l'article 13 de la présente loi.
 
-<sup>1</sup> Dans tous les cas, l'amende est prononcée par le préfet conformément à la loi sur la justice.
+<sup>3</sup> Les autorités pénales et la Police cantonale communiquent à l'autorité compétente en matière de retrait de patente les décisions prises ou les interventions effectuées en vertu de la présente loi ou du code pénal suisse.
 
-# 4 Dispositions finales
+###### Art. 16 Heures d'ouverture et de fermeture
 
-###### Art. 19 Abrogation
+<sup>1</sup> Les salles de jeu peuvent être exploitées chaque jour, de 10 heures à minuit.
 
-<sup>1</sup> La loi du 7 mai 1930 sur les loteries et les paris professionnels (RSF 958.1) est abrogée.
+###### Art. 17 Protection des personnes mineures
 
-###### Art. 20 Exécution et entrée en vigueur
+<sup>1</sup> Les personnes âgées de moins de 18 ans révolus n'ont pas accès aux salles de jeu.
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^2]
+<sup>2</sup> La personne exploitant une salle de jeu est responsable de l'observation de cette prescription.
 
-BL/AGS 2000 f 835 / d 817
+###### Art. 18 Ordre et tranquillité publics
+
+<sup>1</sup> La personne responsable de la salle de jeu est tenue de garantir l'ordre dans les locaux; en cas de nécessité, elle fait appel à la police.
+
+<sup>2</sup> Elle prend toutes les mesures nécessaires pour que l'exploitation de la salle de jeu n'incommode pas le voisinage.
+
+<sup>3</sup> Si les circonstances l'exigent, des charges tendant à sauvegarder l'ordre et la tranquillité publics peuvent lui être imposées.
+
+<sup>4</sup> En cas de désordre, la fermeture provisoire peut être ordonnée pour une durée n'excédant pas trente jours.
+
+## 4.3 Disposition commune
+
+###### Art. 19 Emoluments et taxes
+
+<sup>1</sup> Le canton prélève:
+
+- a) un émolument d'octroi et de renouvellement de la patente de salle de jeu, dont le tarif est fixé par le Conseil d'Etat;
+- b) une taxe d'exploitation des jeux d'adresse de grande envergure fixée à 100 francs par an et par appareil; cette taxe peut être réduite proportionnellement mais au plus de moitié en cas d'exploitation partielle au cours de l'année; le produit de cette taxe est affecté à raison de 25 % à des projets sociaux dans le cadre de la prévention et de la lutte contre le jeu excessif.
+
+<sup>2</sup> L'émolument est dû par la personne titulaire de la patente de salle de jeu.
+
+<sup>3</sup> La taxe d'exploitation est due par la personne bénéficiaire de l'autorisation de l'autorité intercantonale.
+
+<sup>4</sup> L'imposition des jeux d'adresse de grande envergure par les communes demeure réservée.
+
+# 5 Jeux de petite envergure
+
+## 5.1 Petits tournois de poker
+
+###### Art. 20 Protection des personnes mineures
+
+<sup>1</sup> La participation aux petits tournois de poker est interdite aux personnes âgées de moins de 18 ans révolus.
+
+###### Art. 21 Conditions générales
+
+<sup>1</sup> Les exigences ressortant des articles 32, 33, 36, 37, 39 et 40 LJAr et de l'article 39 OJAr s'appliquent à l'ensemble des tournois de poker organisés sur le territoire du canton.
+
+<sup>2</sup> L'exploitant ou l'exploitante met à la disposition des joueurs et joueuses, de manière clairement identifiable, les informations nécessaires à la participation au jeu ainsi que des informations relatives à la prévention du jeu excessif.
+
+<sup>3</sup> Chaque autorisation est valable pour une durée maximale de six mois.
+
+###### Art. 22 Conditions spécifiques des tournois réguliers
+
+<sup>1</sup> Est considéré comme un tournoi régulier tout petit tournoi de poker qui est organisé par un exploitant ou une exploitante gérant au moins douze tournois par an ou qui se tient dans un lieu hébergeant au moins douze tournois par an.
+
+<sup>2</sup> L'exploitant ou l'exploitante de tournois réguliers doit remplir les conditions supplémentaires suivantes:
+
+- a) s'interdire, ainsi qu'à son personnel, toute participation aux tournois qu'il ou elle organise;
+- b) garantir la formation régulière de son personnel, en collaboration avec la Direction en charge de la prévention du jeu excessif[^4];
+- c) présenter un plan de mesures concrètes pour lutter contre le jeu excessif et le jeu illégal dans les locaux;
+- d) s'assurer qu'il ou elle connaît l'identité, l'âge et l'adresse de domicile de chaque joueur ou joueuse;
+- e) fournir au Service, à la fin de chaque semestre, un rapport statistique sur les pratiques de jeu dans ses locaux.
+
+###### Art. 23 Emoluments
+
+<sup>1</sup> Chaque autorisation est soumise à un émolument dont le tarif est fixé par le Conseil d'Etat.
+
+###### Art. 24 Rapport et présentation des comptes
+
+<sup>1</sup> Les règles de présentation des comptes et de révision fixées aux articles 48 et 49 al. 3 et 4 LJAr s'appliquent aux exploitants et exploitantes de tournois réguliers.
+
+## 5.2 Autres jeux de petite envergure
+
+###### Art. 25 Paris sportifs locaux
+
+<sup>1</sup> Les paris sportifs locaux sont interdits sur le territoire du canton.
+
+<sup>2</sup> Le Conseil d'Etat peut octroyer des autorisations pour des événements sportifs exceptionnels présentant un intérêt culturel ou patrimonial particulier.
+
+###### Art. 26 Petites loteries et lotos – Conditions d'autorisation
+
+<sup>1</sup> Les exigences ressortant des articles 32 à 34 et 37 à 40 LJAr et de l'article 37 OJAr s'appliquent à l'ensemble des petites loteries et lotos organisés sur le territoire du canton.
+
+<sup>2</sup> La durée d'exploitation d'une petite loterie est limitée à six mois à compter de la mise en vente.
+
+<sup>3</sup> La documentation soumise à l'autorité compétente pour l'octroi de l'autorisation doit fournir les éléments suffisants pour déterminer si l'exploitant ou l'exploitante garantit une gestion et une exploitation des jeux transparentes, irréprochables et présentant un risque faible de jeu excessif.
+
+###### Art. 27 Petites loteries et lotos – Emoluments
+
+<sup>1</sup> Chaque autorisation est soumise à un émolument dont le tarif est fixé par le Conseil d'Etat.
+
+###### Art. 28 Tombolas
+
+<sup>1</sup> Les tombolas au sens de l'article 2 al. 1 let. e de la présente loi ne sont pas soumises à autorisation mais à simple annonce préalable à l'autorité compétente.
+
+# 6 Voies de droit et dispositions pénales
+
+###### Art. 29 Voies de droit
+
+<sup>1</sup> Les décisions prises en application de la présente loi sont sujettes à recours, conformément au code de procédure et de juridiction administrative.
+
+<sup>2</sup> Toutefois, les décisions fixant la taxe d'exploitation d'un jeu d'adresse peuvent, dans les trente jours, faire l'objet d'une réclamation écrite auprès du Service. Les décisions sur réclamation sont sujettes à recours au Tribunal cantonal.
+
+###### Art. 30 Dispositions pénales – Sanctions
+
+<sup>1</sup> Sont punis d'une amende jusqu'à 2000 francs, ou jusqu'à 10'000 francs en cas de récidive dans les cinq ans suivant la dernière condamnation pour infraction à la législation cantonale sur les jeux d'argent:
+
+- a) la personne qui exploite une salle de jeu sans être au bénéfice d'une patente;
+- b) l'exploitant ou l'exploitante qui contrevient aux obligations contenues aux articles 16, 17 al. 1 et 20 de la présente loi;
+- c) le client ou la cliente qui, refusant de se soumettre aux injonctions de la personne exploitant la salle de jeu, trouble l'ordre ou la tranquillité publics.
+
+<sup>2</sup> Sont passibles des sanctions prévues par le code pénal suisse:
+
+- a) le ou la mineur‑e qui contrevient aux dispositions des articles 17 al. 1 et 20 de la présente loi;
+- b) le ou la mineur‑e qui, refusant de se soumettre aux injonctions de la personne exploitant la salle de jeu, trouble l'ordre ou la tranquillité publics.
+
+###### Art. 31 Dispositions pénales – Procédure
+
+<sup>1</sup> La peine est prononcée par le préfet, conformément à la loi sur la justice.
+
+# 7 Dispositions transitoires
+
+###### Art. 32
+
+<sup>1</sup> Les autorisations de petites loteries et lotos octroyées sous le régime de l'ancien droit demeurent valables six mois au plus à partir de l'entrée en vigueur de la présente loi.
+
+<sup>2</sup> Les patentes de salon de jeu demeurent valables jusqu'à leur échéance. Elles sont néanmoins soumises aux conditions d'exploitation de la présente loi à partir de son entrée en vigueur.
+
+2020_120
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 14.12.2000 | Acte | acte de base | 01.07.2001 | BL/AGS 2000 f 835 / d 817 |
-| 14.11.2002 | Art. 4 | modifié | 01.01.2003 | 2002_120 |
-| 31.05.2010 | Art. 18 | modifié | 01.01.2011 | 2010_066 |
+| 17.09.2020 | Acte | acte de base | 01.01.2021 | 2020_120 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 14.12.2000 | 01.07.2001 | BL/AGS 2000 f 835 / d 817 |
-| Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 18 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Acte | acte de base | 17.09.2020 | 01.01.2021 | 2020_120 |
 
-[^1]: Actuellement: Direction de la sécurité et de la justice.
-[^2]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 2001 (ACE 27.03.2001).
+[^1]: Actuellement: Direction de la sécurité, de la justice et du sport.
+[^2]: Actuellement: Direction de la santé et des affaires sociales.
+[^3]: Actuellement: Service de la police du commerce.
+[^4]: Actuellement: Direction de la santé et des affaires sociales.
