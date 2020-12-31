@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.6"
 title: "Gesetz über die Archivierung und das Staatsarchiv"
 lang: "fr"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.6/versions/5106/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.6/versions/6683/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6632"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'archivage et les Archives de l'Etat
 
 (LArch)
 
-du 10.09.2015 (version entrée en vigueur le 01.01.2016)
+du 10.09.2015 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -100,13 +100,13 @@ Décrète:
 
 ###### Art. 10 Gestion des archives communales et intercommunales
 
-<sup>1</sup> Les communes, les associations de communes et les agglomérations gèrent leurs archives de façon autonome. Elles conservent leurs archives historiques ou peuvent les déposer aux Archives de l'Etat. Le dépôt fait l'objet d'une convention qui en précise les conditions.
+<sup>1</sup> Les communes et les associations de communes gèrent leurs archives de façon autonome. Elles conservent leurs archives historiques ou peuvent les déposer aux Archives de l'Etat. Le dépôt fait l'objet d'une convention qui en précise les conditions.
 
-<sup>2</sup> Le conseil communal ou l'organe exécutif de l'association ou de l'agglomération est responsable de la bonne gestion des archives de la collectivité ou de la corporation concernée.
+<sup>2</sup> Le conseil communal ou l'organe exécutif de l'association est responsable de la bonne gestion des archives de la collectivité ou de la corporation concernée.
 
-<sup>3</sup> Il exerce au niveau de la commune, de l'association de communes ou de l'agglomération les mêmes attributions que celles qui sont conférées aux Archives de l'Etat par la présente section. Il peut déléguer cette compétence.
+<sup>3</sup> Il exerce au niveau de la commune ou de l'association de communes les mêmes attributions que celles qui sont conférées aux Archives de l'Etat par la présente section. Il peut déléguer cette compétence.
 
-<sup>4</sup> Les établissements personnalisés et les organes d'institutions privées, dans la mesure où ces dernières effectuent des tâches publiques qui leur ont été confiées par une commune, une association de communes ou une agglomération, peuvent être autorisés par la collectivité ou la corporation dont ils relèvent à conserver leurs archives historiques. Une convention avec la collectivité ou la corporation concernée fixe les modalités de cette conservation.
+<sup>4</sup> Les établissements personnalisés et les organes d'institutions privées, dans la mesure où ces dernières effectuent des tâches publiques qui leur ont été confiées par une commune ou une association de communes, peuvent être autorisés par la collectivité ou la corporation dont ils relèvent à conserver leurs archives historiques. Une convention avec la collectivité ou la corporation concernée fixe les modalités de cette conservation.
 
 ###### Art. 11 Gestion des archives des Eglises et communautés religieuses reconnues
 
@@ -131,9 +131,9 @@ Décrète:
 
 <sup>2</sup> Les compétences conférées aux Archives de l'Etat par l'alinéa 1 let. a à c s'étendent aux organes responsables des archives des organismes cités à l'article 7 al. 5, lorsque ceux-ci sont autorisés à conserver leurs archives historiques.
 
-###### Art. 13 Missions à l'égard des communes, des associations de communes ou de l'agglomération et des tiers
+###### Art. 13 Missions à l'égard des communes ou des associations de communes et des tiers
 
-<sup>1</sup> En matière d'archives communales et intercommunales, les Archives de l'Etat ont pour mission de conseiller les autorités et de soutenir les personnes chargées de leur gestion. Elles peuvent, à la demande des autorités, inspecter les archives communales et intercommunales, faire rapport à la commune, à l'association de communes ou à l'agglomération et, si nécessaire, dénoncer au préfet les situations non conformes à la loi ou à la réglementation.
+<sup>1</sup> En matière d'archives communales et intercommunales, les Archives de l'Etat ont pour mission de conseiller les autorités et de soutenir les personnes chargées de leur gestion. Elles peuvent, à la demande des autorités, inspecter les archives communales et intercommunales, faire rapport à la commune ou à l'association de communes et, si nécessaire, dénoncer au préfet les situations non conformes à la loi ou à la réglementation.
 
 <sup>2</sup> Les Archives de l'Etat ont également pour mission de conseiller, à leur demande, les personnes privées en possession de documents d'archives présentant un intérêt évident pour l'histoire.
 
@@ -216,12 +216,24 @@ Décrète:
 |---|---|---|---|---|
 | 10.09.2015 | Acte | acte de base | 01.01.2016 | 2015_088 |
 | 14.10.2016 | Art. 16 | modifié | 01.01.2016 | 2015_088a |
+| 21.08.2020 | Art. 10 al. 1 | modifié | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 10 al. 2 | modifié | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 10 al. 3 | modifié | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 10 al. 4 | modifié | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 13 | titre modifié | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 13 al. 1 | modifié | 01.01.2021 | 2020_098 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 10.09.2015 | 01.01.2016 | 2015_088 |
+| Art. 10 al. 1 | modifié | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 10 al. 2 | modifié | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 10 al. 3 | modifié | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 10 al. 4 | modifié | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 13 | titre modifié | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 13 al. 1 | modifié | 21.08.2020 | 01.01.2021 | 2020_098 |
 | Art. 16 | modifié | 14.10.2016 | 01.01.2016 | 2015_088a |
 
 [^1]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2016 (ACE 03.11.2015).
