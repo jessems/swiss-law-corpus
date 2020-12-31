@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.110"
 title: "Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.110/versions/4954/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.110/versions/5062/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5241"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes
 
 (NöRV)
 
-Vom 14. Februar 2017 (Stand 1. Juli 2020)
+Vom 14. Februar 2017 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -175,6 +175,8 @@ beschliesst:
 <sup>2</sup> Das Tiefbauamt kann im Rahmen der Vorprüfung Grundsatzfragen oder wesentliche Teilfragen abklären und hierfür Fachinstanzen einbeziehen. Nach Abschluss der Vorprüfung wird das Prüfungsverfahren eingeleitet.
 
 <sup>3</sup> Werden bei der Vorprüfung oder im Prüfungsverfahren schwerwiegende Verstösse gegen öffentlich-rechtliche Vorschriften festgestellt, wird das Begehren ohne Publikation abgewiesen.
+
+<sup>4</sup> Als Beratungsstelle für die barrierefreie Nutzung von Veranstaltungen im öffentlichen Raum wird Pro Infirmis bezeichnet. \*
 
 ###### § 17 Stellungnahmen von Fachinstanzen
 
@@ -583,12 +585,14 @@ KB 25.02.2017
 | 11.02.2020 | 20.02.2020 | § 49 Abs. 2, lit. d) | geändert | KB 15.02.2020 |
 | 05.05.2020 | 01.07.2020 | § 61 Abs. 1, lit. b) | geändert | KB 09.05.2020 |
 | 05.05.2020 | 01.07.2020 | § 61 Abs. 1, lit. c) | geändert | KB 09.05.2020 |
+| 23.06.2020 | 01.01.2021 | § 16 Abs. 4 | eingefügt | KB 27.06.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.02.2017 | 26.02.2017 | Erstfassung | KB 25.02.2017 |
+| § 16 Abs. 4 | 23.06.2020 | 01.01.2021 | eingefügt | KB 27.06.2020 |
 | § 49 Abs. 2, lit. d) | 11.02.2020 | 20.02.2020 | geändert | KB 15.02.2020 |
 | § 61 Abs. 1, lit. b) | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 | § 61 Abs. 1, lit. c) | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
