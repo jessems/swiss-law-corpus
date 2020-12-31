@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "421"
 title: "Verordnung über das kantonale Bibliotheksangebot"
 lang: "de"
-version: "2015-12-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/421/versions/2572/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/421/versions/3668/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11651"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das kantonale Bibliotheksangebot
 
-vom 30.11.2007 (Stand 01.12.2015)
+vom 30.11.2007 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -31,15 +31,20 @@ beschliesst:
 
 ###### § 2 Stellung und Aufgaben
 
-<sup>1</sup> Die Zentral- und Hochschulbibliothek ist Kantons-, Fachhochschul- und Universitätsbibliothek.
+<sup>1</sup> Die Zentral- und Hochschulbibliothek ist Kantons-, Fachhochschul- und Universitätsbibliothek. Sie ist ein Ort der Bildung, Forschung und Begegnung. \*
 
-<sup>2</sup> Sie hat nach Massgabe der verfügbaren Mittel den Auftrag, Literatur und weiteres Informationsmaterial aus allen Wissensgebieten zu sammeln, zu erschliessen, bereitzustellen und zu archivieren. Publikationen und Informationen, die sie selber nicht besitzt, hat sie zu vermitteln.
+<sup>2</sup> Sie hat nach Massgabe der verfügbaren Mittel den Auftrag, \*
 
-<sup>3</sup> Luzerner Publikationen in den verschiedenen Medienformen sammelt sie möglichst vollständig.
+- a. \* Literatur und weiteres Informationsmaterial aus allen Wissensgebieten zu sammeln, zu erschliessen, bereitzustellen und zu archivieren,
+- b. \* Publikationen und Informationen, über die sie selber nicht verfügt, so weit möglich zugänglich zu machen,
+- c. \* lebenslanges Lernen und wissenschaftliches Arbeiten zu fördern, insbesondere durch regelmässige Informationen und Schulungen, sowie
+- d. \* Publikationen und Forschung durch Infrastruktur und Beratung zu unterstützen.
 
-<sup>4</sup> Sie stellt eine Anzahl Studienplätze sowie Nachschlagewerke und Datenbankanschlüsse zur Verfügung.
+<sup>3</sup> Sie unterstützt den Erhalt und die Überlieferung des kulturellen Erbes des Kantons Luzern. Luzerner Publikationen in den verschiedenen Medienformen sammelt sie möglichst vollständig. \*
 
-<sup>5</sup> Die Zentral- und Hochschulbibliothek ist Mitglied des Informationsverbundes Deutschschweiz (IDS) und bildet zusammen mit den Bibliotheken der Luzerner und der Zentralschweizer Institutionen, insbesondere solchen im tertiären Bildungsbereich, den IDS Luzern. \*
+<sup>4</sup> Sie stellt eine Anzahl Studienplätze sowie die Infrastruktur zur Nutzung von Informatikmitteln zur Verfügung. \*
+
+<sup>5</sup> … \*
 
 <sup>6</sup> Vorbehalten bleiben besondere Aufgaben und Pflichten gemäss dem Vertrag über das Depositum der Bürgerbibliothek in der Zentralbibliothek Luzern vom 3. Juli 1996. \*
 
@@ -53,9 +58,11 @@ beschliesst:
 
 <sup>1</sup> Die Zentral- und Hochschulbibliothek fördert die Zusammenarbeit unter den Bibliotheken von Bildungs- und Forschungsinstituten auf Fachhochschul- und Universitätsniveau.
 
-<sup>2</sup> Sie kooperiert in den Bereichen Anschaffung, Archivierung, Informatik und Kommunikation mit anderen Hochschulbibliotheken der Schweiz.
+<sup>2</sup> Sie kooperiert in den Bereichen Anschaffung, Archivierung, Informatik, Benutzerdatenverwaltung und Kommunikation mit anderen Hochschulbibliotheken der Schweiz. \*
 
-<sup>3</sup> Sie ist befugt, nach Massgabe der verfügbaren Mittel mit privaten oder öffentlich-rechtlichen Institutionen Vereinbarungen über die Übernahme oder die Verwaltung von Bibliotheksbeständen zu treffen.
+<sup>2<sup>bis</sup></sup> Sie kann darüber hinaus in zusätzlichen Bereichen wie der Wissensvermittlung oder der Publikations- und Forschungsunterstützung mit weiteren Dritten, insbesondere mit anderen wissenschaftlichen Institutionen, zusammenarbeiten. \*
+
+<sup>3</sup> Sie ist befugt, nach Massgabe der verfügbaren Mittel mit privaten oder öffentlich-rechtlichen Institutionen Vereinbarungen über die Übernahme oder die Verwaltung von Bibliotheksbeständen sowie über die Übernahme weiterer bibliothekarischer Aufgaben zu treffen. \*
 
 <sup>4</sup> Sie arbeitet in bibliothekarischen Fachgremien und Organisationen mit.
 
@@ -67,7 +74,7 @@ beschliesst:
 
 <sup>1</sup> Die Zentral- und Hochschulbibliothek ist fachlich und administrativ der Dienststelle Hochschulbildung und Kultur[^2] unterstellt und ist in ihrem Aufgabenbereich befugt, in deren Namen und Auftrag zu handeln. \*
 
-<sup>2</sup> Die Leitung der Bibliothek (Direktion) erlässt Weisungen, namentlich zur Benutzung der Zentral- und Hochschulbibliothek, der Studien- und der elektronischen Arbeitsplätze, zu den Öffnungszeiten und zur Hausordnung.
+<sup>2</sup> Die Leitung der Bibliothek (Direktion) erlässt Weisungen, namentlich zur Benutzung der Zentral- und Hochschulbibliothek und der Studienplätze, zur Nutzung von Informatikmitteln und elektronischen Ressourcen sowie zu den Öffnungszeiten und zur Hausordnung. \*
 
 <sup>3</sup> … \*
 
@@ -79,7 +86,7 @@ beschliesst:
 
 ###### § 7 Benutzerkreis
 
-<sup>1</sup> Personen ab dem 14. Altersjahr oder ab dem 7. Schuljahr können die Zentral- und Hochschulbibliothek benutzen.
+<sup>1</sup> Die Zentral- und Hochschulbibliothek steht grundsätzlich allen Personen offen. \*
 
 <sup>2</sup> Für die Ausleihe und bestimmte weitere Dienstleistungen ist eine Einschreibung erforderlich. Über die Annahme der Einschreibung entscheidet die Leitung der Bibliothek.
 
@@ -104,7 +111,7 @@ beschliesst:
 - a. die Ausleihe von Sammlungsgütern verweigern,
 - b. fehlbare Personen aus der Zentral- und Hochschulbibliothek wegweisen.
 
-<sup>2</sup> Bei wiederholten Verstössen gegen die Weisungen der Leitung oder bei böswilliger Schädigung der Zentral- und Hochschulbibliothek kann die Leitung ein Benutzungsverbot verfügen.
+<sup>2</sup> Bei schwerwiegenden oder wiederholten Verstössen gegen die Weisungen der Leitung oder bei böswilliger Schädigung der Zentral- und Hochschulbibliothek kann die Leitung ein Benutzungsverbot verfügen. \*
 
 # 2 Kantonale Schulbibliotheken
 
@@ -156,14 +163,29 @@ G 2007 406
 |---|---|---|---|---|
 | Erlass | 30.11.2007 | 01.01.2008 | Erstfassung | G 2007 406 |
 | § 1 Abs. 1 | 10.11.2015 | 01.12.2015 | geändert | G 2015 313 |
+| § 2 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | G 2020-084 |
+| § 2 Abs. 2 | 10.11.2020 | 01.01.2021 | geändert | G 2020-084 |
+| § 2 Abs. 2, a. | 10.11.2020 | 01.01.2021 | eingefügt | G 2020-084 |
+| § 2 Abs. 2, b. | 10.11.2020 | 01.01.2021 | eingefügt | G 2020-084 |
+| § 2 Abs. 2, c. | 10.11.2020 | 01.01.2021 | eingefügt | G 2020-084 |
+| § 2 Abs. 2, d. | 10.11.2020 | 01.01.2021 | eingefügt | G 2020-084 |
+| § 2 Abs. 3 | 10.11.2020 | 01.01.2021 | geändert | G 2020-084 |
+| § 2 Abs. 4 | 10.11.2020 | 01.01.2021 | geändert | G 2020-084 |
 | § 2 Abs. 5 | 10.11.2015 | 01.12.2015 | geändert | G 2015 313 |
+| § 2 Abs. 5 | 10.11.2020 | 01.01.2021 | aufgehoben | G 2020-084 |
 | § 2 Abs. 6 | 10.11.2015 | 01.12.2015 | geändert | G 2015 313 |
+| § 4 Abs. 2 | 10.11.2020 | 01.01.2021 | geändert | G 2020-084 |
+| § 4 Abs. 2<sup>bis</sup> | 10.11.2020 | 01.01.2021 | eingefügt | G 2020-084 |
+| § 4 Abs. 3 | 10.11.2020 | 01.01.2021 | geändert | G 2020-084 |
 | § 5 | 10.11.2015 | 01.12.2015 | aufgehoben | G 2015 313 |
 | § 5 Abs. 1 | 21.05.2013 | 01.08.2013 | geändert | G 2013 266 |
 | § 6 Abs. 1 | 10.11.2015 | 01.12.2015 | geändert | G 2015 313 |
+| § 6 Abs. 2 | 10.11.2020 | 01.01.2021 | geändert | G 2020-084 |
 | § 6 Abs. 3 | 10.11.2015 | 01.12.2015 | aufgehoben | G 2015 313 |
 | § 6 Abs. 4 | 10.11.2015 | 01.12.2015 | aufgehoben | G 2015 313 |
 | § 6 Abs. 5 | 10.11.2015 | 01.12.2015 | eingefügt | G 2015 313 |
+| § 7 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | G 2020-084 |
+| § 10 Abs. 2 | 10.11.2020 | 01.01.2021 | geändert | G 2020-084 |
 | § 11 Abs. 1 | 19.08.2014 | 01.08.2014 | geändert | G 2014 329 |
 | § 15 Abs. 1, a. | 10.11.2015 | 01.12.2015 | geändert | G 2015 313 |
 
@@ -183,6 +205,21 @@ G 2007 406
 | 10.11.2015 | 01.12.2015 | § 6 Abs. 4 | aufgehoben | G 2015 313 |
 | 10.11.2015 | 01.12.2015 | § 6 Abs. 5 | eingefügt | G 2015 313 |
 | 10.11.2015 | 01.12.2015 | § 15 Abs. 1, a. | geändert | G 2015 313 |
+| 10.11.2020 | 01.01.2021 | § 2 Abs. 1 | geändert | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 2 Abs. 2 | geändert | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 2 Abs. 2, a. | eingefügt | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 2 Abs. 2, b. | eingefügt | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 2 Abs. 2, c. | eingefügt | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 2 Abs. 2, d. | eingefügt | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 2 Abs. 3 | geändert | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 2 Abs. 4 | geändert | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 2 Abs. 5 | aufgehoben | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 4 Abs. 2 | geändert | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 4 Abs. 2<sup>bis</sup> | eingefügt | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 4 Abs. 3 | geändert | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 6 Abs. 2 | geändert | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 7 Abs. 1 | geändert | G 2020-084 |
+| 10.11.2020 | 01.01.2021 | § 10 Abs. 2 | geändert | G 2020-084 |
 
 [^1]: G 2007 370 (SRL Nr. 420)
 [^2]: Gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235), wurde die Bezeichnung «Dienststelle Hochschulbildung, Kultur und Sport» durch «Dienststelle Hochschulbildung und Kultur» ersetzt.
