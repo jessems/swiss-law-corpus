@@ -1,394 +1,242 @@
 ---
 jurisdiction: "NW"
 number: "932.1"
-title: "Einführungsgesetz zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten"
+title: "Einführungsgesetz zum Bundesgesetz über Geldspiele"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/62987/de"
+version: "2021-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/932.1/versions/882/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11975"
-format: "pdf"
+format: "lexwork"
 ---
 
 932.1
-Einführungsgesetz
-zum Bundesgesetz betreffend die Lotterien und die
-gewerbsmässigen Wetten
-(Kantonales Lotteriegesetz, kLG)11
-vom 7. Juni 20061
 
-D e r La ndrat v o n N i dwa ld en ,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten (LG)2, der Interkantonalen Vereinbarung vom 26. Mai
-1937 betreffend die gemeinsame Durchführung von Lotterien (IKV)3 und
-der Interkantonalen Vereinbarung vom 7. Januar 2005 über die Aufsicht
-sowie die Bewilligung und Ertragsverwendung von interkantonal oder
-gesamtschweizerisch durchgeführten Lotterien und Wetten (IKVLW)4,
-beschliess t:
-I.
+Einführungsgesetz<br>zum Bundesgesetz über Geldspiele
 
-ALLGEMEINE BESTIMMUNGEN
+(Kantonales Geldspielgesetz, kGSpG)
 
-Art. 1
+vom 27.05.2020 (Stand 01.01.2021)
 
-Geltungsbereich
+Der Landrat von Nidwalden,
 
-Dieses Gesetz regelt die Durchführung der nach der Bundesgesetzgebung erlaubten Lotterien und Wetten sowie die Verwendung der dem
-Kanton zufliessenden Erträge aus Lotterien.
-Art. 2
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 29. September 2017 über Geldspiele (Geldspielgesetz, BGS)[^1], des Gesamtschweizerischen Geldspielkonkordats (GSK) vom 20. Mai 2019[^2] und der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020) vom 20. Mai 2019[^3],
 
-Zuständigkeit, Bewilligungsbehörden
+beschliesst:
 
-1 Das Amt vollzieht alle dem Kanton zufallenden Aufgaben, soweit diese nicht einer anderen Instanz übertragen sind.
-2 Das Amt ist insbesondere zuständig für:
-1.11 die Bewilligung von Tombolas gemäss Art. 4-11;
-2. die Durchführungsbewilligungen gemäss Art. 15 IKVLW4;
-3. die Bewilligung von Lotterien gemäss Art. 5 LG2 im Rahmen von
-Art. 8 IKV3.
+# 1 Allgemeine Bestimmungen
 
-Die Direktion ist zuständig für Bewilligungen gemäss Art. 34 LG2 für
-das gewerbsmässige Vermitteln und Eingehen von Wetten.
-3
+###### Art. 1 Gegenstand
 
-Stand: 1. Januar 2017
+<sup>1</sup> Dieses Gesetz regelt:
 
-1
+- 1. die Zulässigkeit von Gross- und Kleinspielen;
+- 2. die Bewilligung und Aufsicht von Kleinspielen;
+- 3. die zu entrichtenden Abgaben für Gross- und Kleinspiele;
+- 4. die Verwendung der Reingewinne von Grossspielen;
+- 5. die Erhebung einer kantonalen Spielbankenabgabe.
 
-932.1
-Art. 3
+###### Art. 2 Zuständigkeiten
 
-Kantonales Lotteriegesetz, kLG
+<sup>1</sup> Der Regierungsrat regelt in einer Verordnung die Zuständigkeiten, insbesondere für:
 
-Aufsicht
+- 1. die Bewilligung und Aufsicht von Kleinspielen;
+- 2. die Veranlagung und den Bezug der kantonalen Spielbankenabgabe;
+- 3. die Erfüllung der Aufgaben der Spielsuchtprävention.
 
-1 Das Amt beaufsichtigt die Durchführung der bewilligten Lotterien,
-insbesondere das Ziehungsverfahren, die Ausrichtung der Gewinne und
-die Verwendung des den Veranstaltern zufliessenden Ertrages.
-2 Das Amt übt die unmittelbare Kontrolle über die Lotterien aus. Es
-kann den Veranstaltern Weisungen erteilen und bei schweren Unregelmässigkeiten den Unterbruch des Verkaufs von Losen und den Abbruch
-der Lotterie verfügen.
-3 Das Amt überwacht die Einhaltung des Lotterie- und Wettrechts und
-ergreift bei Verstössen die notwendigen Massnahmen.
+# 2 Zulässigkeit von Geldspielen
 
-II.
-Art. 4
+###### Art. 3 Grundsatz
 
-TOMBOLAS11
-Grundsatz11
+<sup>1</sup> Die im Geldspielgesetz[^4] vorgesehenen Gross- und Kleinspiele sind zugelassen.
 
-1 Bei Unterhaltungsanlässen können Verlosungen veranstaltet werden,
-deren Gewinne nicht in Geldbeträgen bestehen und bei denen die Ausgabe der Lose, die Losziehung und die Ausrichtung der Gewinne in
-unmittelbarem Zusammenhang mit dem Unterhaltungsanlass erfolgen
-(Tombola); Lottomatch, Glücksrad und dergleichen gelten unter diesen
-Voraussetzungen als Tombolas.
-2 Tombolas können als selbständige Unterhaltungsanlässe durchgeführt werden.
+###### Art. 4 Kleinlotterien an einem Unterhaltungsanlass 1. Bewilligungspflicht
 
-Art. 5
+<sup>1</sup> Kleinlotterien an einem Unterhaltungsanlass sind ab einer Summe aller Einsätze von Fr. 10'000.– bewilligungspflichtig.
 
-Zugelassene Veranstalterinnen und Veranstalter
+<sup>2</sup> Der Regierungsrat regelt das Verfahren und die Bewilligungsvoraussetzungen in einer Verordnung.
 
-Die Durchführung von Tombolas ist nur Vereinen, Genossenschaften, Stiftungen, öffentlich-rechtlichen Körperschaften oder Anstalten mit
-Sitz im Kanton gestattet.
-1
+<sup>3</sup> Gegen Veranstalterinnen oder Veranstalter, welche die Vorschriften bezüglich Kleinlotterien an einem Unterhaltungsanlass nicht einhalten, unwahre Angaben machen oder einverlangte Unterlagen nicht vorweisen, kann von der Bewilligungsbehörde eine Sperre von bis zu fünf Jahren verfügt werden.
 
-2 Einzelpersonen, Personenvereinigungen, die einen geschlossenen
-Charakter aufweisen oder im öffentlichen Leben nicht in Erscheinung
-treten, sowie Erwerbsunternehmungen sind von der Durchführung von
-Tombolas ausgeschlossen.
-3 Die Durchführung und die Bewilligung für Tombolas sind nicht übertragbar.
-4 Der gleichen Veranstalterin oder dem gleichen Veranstalter dürfen in
-einer Gemeinde je Jahr zwei Bewilligungen für die Durchführung einer
-Tombola erteilt werden.11
+###### Art. 5 2. Zugelassene Veranstalterinnen und Veranstalter
 
-2
+<sup>1</sup> Die Durchführung von Kleinlotterien an einem Unterhaltungsanlass ist nur Vereinen, Genossenschaften, Stiftungen, öffentlich-rechtlichen Körperschaften oder Anstalten mit Sitz im Kanton gestattet.
 
-Kantonales Lotteriegesetz, kLG
+<sup>2</sup> Einzelpersonen, Personenvereinigungen, die einen geschlossenen Charakter aufweisen oder im öffentlichen Leben nicht in Erscheinung treten, sowie Erwerbsunternehmungen sind von der Durchführung von Kleinlotterien an einem Unterhaltungsanlass ausgeschlossen.
 
-Art. 6
-1
+<sup>3</sup> Die Bewilligungen für Kleinlotterien an einem Unterhaltungsanlass sind nicht übertragbar.
 
-932.1
+<sup>4</sup> Der gleichen Veranstalterin oder dem gleichen Veranstalter dürfen in einer Gemeinde je Jahr höchstens zwei Bewilligungen für die Durchführung einer Kleinlotterie an einem Unterhaltungsanlass erteilt werden.
 
-Verkauf der Lose
+###### Art. 6 Geschicklichkeitsspielautomaten
 
-Der Preis des einzelnen Loses darf Fr. 5.- nicht übersteigen.
+<sup>1</sup> In Lokalen für automatisiert durchgeführte Geschicklichkeitsspiele sind höchstens 10 Geschicklichkeitsspielautomaten zulässig.
 
-2 Die Lose dürfen nur in unmittelbarem Zusammenhang mit dem Unterhaltungsanlass verkauft werden.11
+# 3 Finanzielle Bestimmungen
 
-Art. 7
+###### Art. 7 Fonds
 
-Gewinne
+<sup>1</sup> Die dem Kanton zufliessenden Reingewinne aus Grossspielen werden folgenden Fonds zugewiesen:
 
-Der Wert der bereitgestellten Gewinne muss mindestens 40 Prozent
-der Plansumme entsprechen.
-1
+- 1. Lotteriefonds gemäss Art. 8;
+- 2. Kulturfonds gemäss Art. 12 des Kulturförderungsgesetzes[^5];
+- 3. Denkmalpflegefonds gemäss Art. 41 des Denkmalschutzgesetzes[^6];
+- 4. Sportfonds gemäss Art. 10 des Sportgesetzes[^7].
 
-2 Als Gewinne sind ausschliesslich Waren sowie Gutscheine für nach
-Art und Wert genau bezeichnete Waren und Dienstleistungen zugelassen.
+<sup>2</sup> Die für die Verteilung der Mittel aus den Fonds zuständige Instanz sowie die Kriterien für die Unterstützung von Massnahmen und Projekten richten sich nach den betreffenden Gesetzen.
 
-Art. 8
+###### Art. 8 Lotteriefonds 1. Finanzierung, Zuständigkeit
 
-Bewilligungspflicht11
+<sup>1</sup> Der Kanton führt für gemeinnützige und wohltätige Zwecke einen Lotteriefonds.
 
-1 Tombolas ab einer Plansumme von Fr. 10'000.- sind bewilligungspflichtig.
-2 Bewilligungen können mit Auflagen und Bedingungen versehen werden.
+<sup>2</sup> Dem Fonds werden zugewiesen:
 
-Art. 9
+- 1. 10 Prozent der dem Kanton jährlich zufliessenden Reingewinne aus Grossspielen;
+- 2. Schenkungen, Vermächtnisse und andere Zuwendungen Dritter zu Gunsten gemeinnütziger und wohltätiger Zwecke, die nicht im engeren Sinn für kulturelle, denkmalpflegerische oder sportliche Zwecke gewidmet wurden;
+- 3. die Zinsen des Fondsvermögens.
 
-Gesuch11
+<sup>3</sup> Für die Verteilung ist im Rahmen der verfügbaren Mittel zuständig:
 
-1 Das Gesuch um Bewilligung ist mindestens 20 Tage vor der geplanten Tombola auf amtlichem Formular einzureichen.
+- 1. die Direktion für Beiträge bis Fr. 20'000.–;
+- 2. der Regierungsrat für Beiträge über Fr. 20'000.–.
 
-Es hat zu enthalten:
-die Angaben über die Veranstalterin oder den Veranstalter sowie
-der Personen, welche die Verantwortung für die richtige Durchführung der Tombola übernehmen;
-2. die Angabe des Zwecks, für den der Ertrag der Tombola verwendet
-werden soll;
-3. die Anzahl Lose, den Lospreis, den Gesamtwert der Gewinne sowie die Anzahl der Treffer;
-4. den Ort, den Zeitpunkt und die Bezeichnung des Anlasses, an dem
-die Tombola durchgeführt werden soll;
-5. die Art, den Ort und den Zeitpunkt der Durchführung der Ziehung;
-und
-6. den Ort und den Zeitpunkt der Ausgabe der Gewinne.
-2
+###### Art. 9 2. Verwendung
 
-1.
+<sup>1</sup> Die Fondsmittel werden ausschliesslich für wohltätige, gemeinnützige und kulturelle Projekte verwendet.
 
-3 Das Gesuch ist auf Verlangen der Bewilligungsbehörde mit weiteren
-Unterlagen zu ergänzen.
+<sup>2</sup> Sie werden in erster Linie für Vorhaben im Kanton eingesetzt. Bei der Unterstützung von Projekten mit regionaler oder nationaler Bedeutung wird eine namhafte Beteiligung des Standortkantons zwingend vorausgesetzt.
 
-Stand: 1. Januar 2017
+<sup>3</sup> Fondsmittel stehen auch für Projekte der Entwicklungszusammenarbeit, der Katastrophenhilfe und der humanitären Hilfe im In- und Ausland zur Verfügung.
 
-3
+<sup>4</sup> Es werden nur konkrete und kontrollierbare Projekte unterstützt.
 
-932.1
-Art. 10
+<sup>5</sup> Auf Beitragsleistungen besteht kein Rechtsanspruch.
 
-Kantonales Lotteriegesetz, kLG
+###### Art. 10 Bericht
 
-Abrechnung
+<sup>1</sup> Die für die Verteilung zuständigen Instanzen veröffentlichen jährlich gemeinsam einen Bericht gemäss Art. 128 des Geldspielgesetzes[^8].
 
-Der Bewilligungsbehörde ist binnen 30 Tagen nach durchgeführter
-Tombola eine detaillierte Abrechnung einzureichen.
-Art. 11
+# 4 Abgaben
 
-Tombolasperre
+###### Art. 11 Gebühren
 
-Gegen Veranstalterinnen oder Veranstalter, welche die Vorschriften
-nicht einhalten, unwahre Angaben machen oder einverlangte Unterlagen nicht vorweisen, kann von der Bewilligungsbehörde eine Tombolasperre von bis zu fünf Jahren verfügt werden. Die Verfolgung strafrechtlicher Tatbestände bleibt vorbehalten.
-III.
+<sup>1</sup> Die Erhebung amtlicher Kosten für das Bewilligungsverfahren und die Beaufsichtigung richtet sich nach der Gebührengesetzgebung[^9].
 
-LOTTERIEN ZU GEMEINNÜTZIGEN UND WOHLTÄTIGEN
-ZWECKEN
+<sup>2</sup> Für Kleinlotterien, deren Erträge gemeinnützigen oder wohltätigen Zwecken dienen, kann die Gebühr teilweise oder ganz erlassen werden.
 
-Art. 12
+###### Art. 12 Kantonale Spielbankenabgabe 1. Grundsatz
 
-Bewilligung
+<sup>1</sup> Der Kanton erhebt auf den Bruttospielerträgen der Spielbanken mit einer Konzession B eine kantonale Spielbankenabgabe.
 
-Lotterien zu gemeinnützigen und wohltätigen Zwecken gemäss Art. 5-16
-LG2 werden im Rahmen der IKV3 und der IKVLW4 bewilligt.
-Art. 13
+<sup>2</sup> Die Festlegung des Abgabesatzes, die Veranlagung und der Bezug sowie die Erhebung von Nach- und Strafsteuern durch den Kanton erfolgen nach den Bestimmungen des Bundesrechts[^10], soweit dieses Gesetz keine Bestimmungen enthält.
 
-Voraussetzungen, Bedingungen
+<sup>3</sup> Der Regierungsrat kann die Veranlagung und den Bezug in einer Verordnung der eidgenössischen Spielbankenkommission übertragen.
 
-Der Wert der bereitgestellten Gewinne muss mindestens 40 Prozent der
-Plansumme entsprechen.
-IV.
+###### Art. 13 2. Abgabesatz
 
-VERTEILUNG DER MITTEL
+<sup>1</sup> Der kantonale Abgabesatz beträgt 40 Prozent des Abgabesatzes gemäss den Bestimmungen des Bundesrechts[^11].
 
-Art. 14
+###### Art. 14 3. Verwendung der Spielbankenabgabe
 
-13
+<sup>1</sup> Der Ertrag der kantonalen Spielbankenabgabe fliesst an den Kanton.
 
-Fonds
+###### Art. 15 4. Beschwerde
 
-1 Die dem Kanton zufliessenden Lotteriemittel werden gemäss den gesetzlichen Bestimmungen folgenden Fonds zugewiesen:
-1. Kulturfonds (Art. 12 Kulturförderungsgesetz6);
-2. Denkmalpflegefonds (Art. 41 Denkmalschutzgesetz7);
-3. Sportfonds (Art. 10 Sportgesetz8).
-4.13 Lotteriefonds (Art. 15).
-2 Die für die Verteilung der Mittel aus den Fonds zuständige Instanz
-sowie die Kriterien für die Unterstützung von Massnahmen und Projekten richten sich nach den betreffenden Gesetzen.
+<sup>1</sup> Gegen Veranlagungsverfügungen kann binnen 20 Tagen nach erfolgter Zustellung Beschwerde beim Verwaltungsgericht erhoben werden.
 
-4
+###### Art. 16 Kantonale Abgabe für Geschicklichkeitsspielautomaten
 
-Kantonales Lotteriegesetz, kLG
+<sup>1</sup> Für den Betrieb bewilligungspflichtiger Geschicklichkeitsspielautomaten ist für jedes Gerät je Kalenderjahr eine kantonale Abgabe zu entrichten.
 
-Art. 15
+- 1. Betreiben eines Automaten mit Geldgewinn oder geldwerten Vorteilen:
+- 2. Betreiben eines Automaten mit geringen Einsatz und Sachgewinn:
 
-932.1
+<sup>2</sup> Für Bewilligungen, die nicht für das ganze Kalenderjahr gültig sind, wird die Abgabe anteilsmässig erhoben. Bei einem Bewilligungsentzug erfolgt keine Rückerstattung.
 
-Lotteriefonds
-1. Finanzierung, Zuständigkeit13
+<sup>3</sup> Der Regierungsrat legt die Abgabe innerhalb des gesetzlichen Rahmens in einer Verordnung fest.
 
-1 Der Kanton führt für weitere gemeinnützige und wohltätige Zwecke
-einen Lotteriefonds.
+# 5 Strafverfahrensbestimmungen
 
-Dem Fonds werden zugewiesen:
-10 Prozent der dem Kanton jährlich zufliessenden Lotteriemittel,
-insbesondere aus Landeslotterie und Zahlenlotto sowie der Gebühren aus Lotteriebewilligungen;
-2. die vom Landrat mit dem Budget oder durch besonderen Beschluss
-bereitgestellten Mittel;
-3. Schenkungen, Vermächtnisse und andere Zuwendungen Dritter zu
-Gunsten gemeinnütziger und wohltätiger Zwecke, die nicht im engeren Sinn für kulturelle, denkmalpflegerische oder sportliche Zwecke gewidmet wurden;
-4. die Zinsen des Fondsvermögens.
-2
+###### Art. 17 Anzeigepflicht
 
-1.
+<sup>1</sup> Vollzugsinstanzen die von Widerhandlungen gemäss dem BGS Kenntnis erhalten, sind zur Strafanzeige verpflichtet.
 
-3
+###### Art. 18 Mitteilungspflicht, Mitwirkungsrecht
 
-1.
-2.
+<sup>1</sup> Polizeirapporte sowie rechtskräftige Erledigungsverfügungen, Strafbefehle und Urteile der Strafinstanzen, die sich auf die Geldspielgesetzgebung[^12] stützen, sind der Direktion und der betreffenden Gemeinde mitzuteilen.
 
-Für die Verteilung ist im Rahmen der verfügbaren Mittel zuständig:
-die Finanzdirektion für Beiträge bis Fr. 20'000.-;
-der Regierungsrat für Beiträge über Fr. 20'000.-.
+<sup>2</sup> Die Vollzugsinstanzen können im Strafverfahren Parteirechte ausüben.
 
-Art. 16
+# 6 Vollzugs-, Übergangs- und Schlussbestimmungen
 
-2. Verteilkriterien
+###### Art. 19 Vollzug
 
-1 Die Lotteriemittel werden ausschliesslich für wohltätige, gemeinnützige und kulturelle Projekte verwendet.
-2 Sie werden in erster Linie für Vorhaben im Kanton eingesetzt. Bei der
-Unterstützung von Projekten mit regionaler oder nationaler Bedeutung
-wird eine namhafte Beteiligung des Standortkantons zwingend vorausgesetzt.
-3 Lotteriemittel stehen auch für Projekte der in- und ausländischen
-Entwicklungszusammenarbeit sowie der Katastrophenhilfe und der humanitären Hilfe im In- und Ausland zur Verfügung.
-4
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
 
-Es werden nur konkrete und kontrollierbare Projekte unterstützt.
+###### Art. 20 Übergangsbestimmung
 
-5
+<sup>1</sup> Gesuche, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, werden nach neuem Recht beurteilt.
 
-Auf Beitragsleistungen besteht kein Rechtsanspruch.
+###### Art. 21 Änderung bisherigen Rechts 1. Steuergesetz
 
-Art. 17
+<sup>1</sup> Das Gesetz über die Steuern des Kantons und der Gemeinden (Steuergesetz, StG)[^13] wird wie folgt geändert: …
 
-Bericht
+###### Art. 22 2. Kulturförderungsgesetz
 
-1 Die für die Verteilung zuständigen Instanzen veröffentlichen jährlich
-gemeinsam einen Bericht gemäss Art. 28 IKVLW4.
-2
+<sup>1</sup> Das Gesetz über die Förderung des kulturellen Lebens (Kulturförderungsgesetz, KFG)[^14] wird wie folgt geändert: …
 
-Die Finanzverwaltung erarbeitet den Bericht.
+###### Art. 23 3. Denkmalschutzgesetz
 
-Stand: 1. Januar 2017
+<sup>1</sup> Das Gesetz über den Schutz der Kulturdenkmäler (Denkmalschutzgesetz, DSchG)[^15] wird wie folgt geändert: …
 
-5
+###### Art. 24 4. Sportgesetz
 
-932.1
-Art. 18
+<sup>1</sup> Das Gesetz über die Förderung von Turnen und Sport (Sportgesetz, SportG)[^16] wird wie folgt geändert: …
 
-Kantonales Lotteriegesetz, kLG
+###### Art. 25 Aufhebung bisherigen Rechts
 
-Spielsuchtabgabe
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-Die Gesundheits- und Sozialdirektion entscheidet über die zweckgebundene Verwendung der dem Kanton zufliessenden Spielsuchtabgabe
-gemäss Art. 18 IKVLW4.
-V.
+- 1. Einführungsgesetz vom 7. Juni 2006 zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten (Kantonales Lotteriegesetz, kLG)[^17];
+- 2. Gesetz vom 2. Juli 1997 über das Geldspiel in öffentlichen Lokalen (Spielgesetz, SpG)[^18];
+- 3. Einführungsgesetz vom 6. Juni 2001 zum Bundesgesetz über das Glücksspiel und über die Spielbanken (Kantonales Spielbankengesetz)[^19].
 
-GEBÜHREN, RECHTSMITTEL, STRAFBESTIMMUNG
+###### Art. 26 Inkrafttreten
 
-Art. 19
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Gebühren
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^20].
 
-Die Erhebung amtlicher Kosten für das Bewilligungsverfahren und die
-Beaufsichtigung richtet sich nach der Gebührengesetzgebung9.
-1
+A 2020, 1119, 1846
 
-2 Für Tombolas und Lotterien, deren Erträge gemeinnützigen oder
-wohltätigen Zwecken dienen, kann die Gebühr teilweise oder ganz erlassen werden.
+# Änderungstabelle - Nach Beschluss
 
-Art. 20
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 27.05.2020 | 01.01.2021 | Erlass | Erstfassung | A 2020, 1119, 1846 |
 
-…12
+# Änderungstabelle - Nach Artikel
 
-Art. 21
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.05.2020 | 01.01.2021 | Erstfassung | A 2020, 1119, 1846 |
 
-Strafbestimmung
-
-Widerhandlungen gegen Bestimmungen dieses Gesetzes und der
-sich darauf stützenden Erlasse, Massnahmen und Verfügungen werden
-mit Busse bestraft.
-1
-
-2
-
-Vorbehalten bleiben die Strafbestimmungen des Bundesrechts2.
-
-VI.
-
-SCHLUSSBESTIMMUNGEN
-
-Art. 22
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 23
-
-Änderung bisherigen Rechts
-
-Das Gesetz vom 2. Juli 1997 über das Geldspiel in öffentlichen Lokalen
-(Spielgesetz)5 wird wie folgt geändert: ...
-Art. 24
-
-Aufhebung bisherigen Rechts
-
-Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind
-aufgehoben, insbesondere die Einführungsverordnung vom 5. Januar
-
-6
-
-Kantonales Lotteriegesetz, kLG
-
-932.1
-
-1929 zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten10.
-Art. 25
-
-Inkrafttreten
-
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum.
-
-2
-
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens1.
-
-1
-
-A 2006, 951, 1356; Datum des Inkrafttretens: 1. September 2006
-SR 935.51
-3
-NG 932.2
-4
-NG 932.3
-5
-NG 933.1
-6
-NG 321.1
-7
-NG 322.2
-8
-NG 319.1
-9
-NG 265.5
-10
-A 1929, 47
-11
-Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 960; 1489; in Kraft seit
-1. Januar 2015
-12
-Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
-1. Januar 2016
-13
-Fassung gemäss Landratsbeschluss vom 28. September 2016, A 2016,1649, 2078; in
-Kraft sei 1. Januar 2017
-2
-
-Stand: 1. Januar 2017
-
-7
+[^1]: SR 935.51
+[^2]: SR [Gesamtschweizerisches Geldspielkonkordat (GSK)]
+[^3]: SR [IKV 2020]
+[^4]: SR 935.51
+[^5]: NG 321.1
+[^6]: NG 322.2
+[^7]: NG 319.1
+[^8]: SR 935.51
+[^9]: NG 265.5; NG 265.51
+[^10]: SR 935.51; SR 935.511
+[^11]: SR 935.51; SR 935.511
+[^12]: SR 935.51; SR 935.511
+[^13]: NG 521.1
+[^14]: NG 321.1
+[^15]: NG 322.2
+[^16]: NG 319.1
+[^17]: A 2006, 951
+[^18]: A 1997, 1033
+[^19]: A 2001, 813
+[^20]: In Kraft getreten am 1. Januar 2021
