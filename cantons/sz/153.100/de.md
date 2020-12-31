@@ -3,584 +3,722 @@ jurisdiction: "SZ"
 number: "153.100"
 title: "Finanzhaushaltsgesetz für die Bezirke und Gemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85761/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17437"
 format: "pdf"
 ---
 
 153.100
-Finanzhaushaltsgesetz für die Bezirke und Gemeinden (FHG-BG)
+Finanzhaushaltsgesetz für die Bezirke und Gemeinden (FHG-BG) 1
 
-1
-
-(Vom 27. Januar 1994) 2
+(Vom 30. Mai 2018)
 
 Der Kantonsrat des Kantons Schwyz,
 nach Einsicht in Bericht und Vorlage des Regierungsrates,
-
 beschliesst:
+I. Allgemeine Bestimmungen
+§1
 
-I. Geltungsbereich und Grundsätze
-§13
+1. Gegenstand
 
-1. Geltungsbereich
-
-1
-
-Dieses Gesetz ordnet die Haushaltführung, insbesondere den Finanzplan, den
-Voranschlag, die Rechnung und die Ausgabenbewilligung.
-2
-Es gilt für die Bezirke und Gemeinden, ihre Zweckverbände und Anstalten.
-Vorbehalten bleiben höheres Recht und die Statuten der Zweckverbände.
+Dieses Gesetz regelt die Steuerung der Finanzen, die Ausgaben und deren Bewilligung sowie die Rechnungslegung.
 §2
 
-2. Grundsätze
-a) Überblick
+2. Geltungsbereich
 
-Der Finanzhaushalt ist nach den Grundsätzen der Rechtmässigkeit, des Haushaltgleichgewichts, der Sparsamkeit, der Wirtschaftlichkeit, der Verursacherfinanzierung und der Vorteilsabgeltung zu führen.
+1 Dieses Gesetz gilt für:
+
+a) die Gemeinden;
+b) die Anstalten der Gemeinden;
+c) die Zweckverbände.
+Vorbehalten bleiben abweichende Bestimmungen in den Rechtsgrundlagen der
+Anstalten oder in den Statuten der Zweckverbände.
+2 Die Bestimmungen über die Gemeinden gelten für die Bezirke und deren Anstalten sinngemäss.
+3 Auf juristische Personen des Privatrechts, an denen eine Gemeinde beteiligt ist
+oder die öffentliche Aufgaben erfüllen, ist das Gesetz nicht anwendbar.
 §3
 
-b) Rechtmässigkeit
+3. Grundsätze der Haushaltsführung
 
-Ausgaben und Einnahmen bedürfen einer Rechtsgrundlage.
+Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit,
+Sparsamkeit, Wirtschaftlichkeit, des Haushaltsgleichgewichts, der Verursacherfinanzierung, der Vorteilsabgeltung sowie der ordnungsgemässen Rechnungslegung.
 §4
 
-c) Haushaltgleichgewicht
+4. Darstellung
 
-Die Laufende Rechnung ist mittelfristig auszugleichen.
-§5
+1 Die Konten in Finanzplan und Jahresbericht gliedern sich nach Aufgaben (funk-
 
-d) Sparsamkeit
+tionale Gliederung) und innerhalb diesen nach dem Kontenrahmen des harmonisierten Rechnungslegungsmodells.
+2 Es werden folgende Detailstufen verwendet:
+a) In der ordentlichen Darstellung wird nach Hauptkonten zusammengefasst.
+b) In der detaillierten Darstellung werden die Detailkonten ausgewiesen.
+3 Der Regierungsrat erlässt Vorschriften zum Mindestinhalt und zur Darstellung.
 
-Ausgabenbedürfnisse sind auf ihre Notwendigkeit und Tragbarkeit zu prüfen.
-Die Ausgaben sind in der Reihenfolge der Dringlichkeit vorzunehmen.
-§6
-
-e) Wirtschaftlichkeit
+SRSZ 1.2.2021
 
 1
 
-Für jedes Vorhaben ist die wirtschaftlich günstigste Lösung vorzuziehen.
-Vermögenswerte sind sorgfältig zu bewirtschaften, um ihre Substanz und
-Gebrauchsfähigkeit zu erhalten.
-2
+153.100
+II. Steuerung
+§5
+
+1. Controlling und Internes Kontrollsystem
+
+1 Die
+
+Gemeinden steuern die staatlichen Tätigkeiten durch ein zweckmässiges
+Controlling. Dieses umfasst die Zielsetzung, die Massnahmenplanung, die Umsetzung der Massnahmen und die Überprüfung des staatlichen Handelns.
+2 Das Controlling erstreckt sich insbesondere auf:
+a) die Finanzen;
+b) die Beteiligungen an Institutionen des öffentlichen und privaten Rechts;
+c) den Umgang mit Risiken, die das Gemeinwesen betreffen;
+d) die Substanzerhaltung des Vermögens.
+3 Es ist ein internes Kontrollsystem (IKS) zu führen, das regulatorische, organisatorische und technische Massnahmen umfasst.
+§6
+
+2. Haushaltsgleichgewicht
+
+1 Das Gesamtergebnis der Erfolgsrechnungen soll mittelfristig ausgeglichen sein.
+2 Ein Bilanzfehlbetrag ist innert fünf Jahren auszugleichen.
 
 §7
 
-f) Verursacherfinanzierung
+3. Finanzplan
 
-Wer besondere Leistungen beansprucht, hat die zumutbaren Kosten zu tragen.
-SRSZ 1.1.2015
+1 Der jährlich zu erstellende Finanzplan dient der Planung und Steuerung der Fi-
 
-1
-
-153.100
+nanzen.
+2 Der Finanzplan umfasst das Voranschlagsjahr und die drei anschliessenden Folgejahre. Er enthält namentlich:
+a) die finanz- und wirtschaftspolitischen Eckdaten;
+b) die Entwicklung der Finanzkennzahlen;
+c) den Kommentar zur finanziellen Entwicklung;
+d) den Voranschlag;
+e) den geplanten Aufwand und Ertrag der Folgejahre.
+3 Die Gemeindeversammlung setzt den Voranschlag fest. Die übrigen Teile des
+Finanzplanes nimmt sie zur Kenntnis.
 §8
 
-g) Vorteilsabgeltung
-
-Wer besondere wirtschaftliche Vorteile aus öffentlichen Anordnungen und Einrichtungen gewinnt, hat dafür zumutbare Beiträge zu leisten, deren Höhe die
-Kosten nicht übersteigen dürfen.
-
-Il. Rechnungswesen
-§9
-
-1. Grundsätze
-
-1
-
-Die Rechnungsführung hat eine klare, vollständige und wahrheitsgetreue
-Übersicht über den Finanzhaushalt, das Vermögen und die Schulden zu vermitteln. Finanzplan, Voranschlag und Rechnung sind nach diesen Grundsätzen zu
-erstellen.
-2
-Ausserdem sind die Vorherigkeit, Jährlichkeit, die Brutto- und Sollverbuchung
-sowie die qualitative, quantitative und zeitliche Bindung der im Voranschlag
-eingestellten Beträge einzuhalten.
-§ 10
-
-2. Bilanz
-a) Inhalt
-
-Die Bilanz enthält die Vermögenswerte und die Verpflichtungen sowie das Eigenkapital oder den Bilanzfehlbetrag.
-§ 11
-
-b) Aktiven
-
-1
-
-Die Aktiven setzen sich aus dem Finanzvermögen, dem Verwaltungsvermögen,
-den Vorschüssen an Spezialfinanzierungen sowie dem allfälligen Bilanzfehlbetrag zusammen.
-2
-Das Finanzvermögen besteht aus jenen Vermögenswerten, die veräussert werden können, ohne dass die öffentliche Aufgabenerfüllung beeinträchtigt wird.
-3
-Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der
-öffentlichen Aufgabenerfüllung dienen.
-§ 12
-
-c) Passiven
-
-Die Passiven setzen sich aus dem Fremdkapital, den Verpflichtungen für Spezialfinanzierungen und dem allfälligen Eigenkapital zusammen.
-§ 13
-1
-
-d) Spezialfinanzierungen
-
-Spezialfinanzierungen sind durch Rechtssatz zweckgebundene Mittel zur
-Erfüllung bestimmter öffentlicher Aufgaben.
-2
-Die Einlagen in Spezialfinanzierungen dürfen die zweckgebundenen Einnahmen oder die veranschlagten Beträge nicht übersteigen.
-3
-Vorschüsse an Spezialfinanzierungen sind nur zulässig, wenn die zweckgebundenen Einnahmen die Ausgaben vorübergehend nicht decken.
-4
-Verpflichtungen und Vorschüsse der Spezialfinanzierungen sind zu verzinsen.
-2
-
-153.100
-§ 14
-
-e) Eventualverpflichtungen
-
-Bürgschaften und sonstige Garantien zugunsten Dritter sind in einem Zusatz zur
-Bilanz aufzuführen.
-§ 15
-
-f) Bewertungsgrundsätze
-
-1
-
-Die Aktiven werden zu ihrem Beschaffungs- oder Herstellungswert unter Abzug
-angemessener Abschreibungen bilanziert. Darlehen und Beteiligungen sind
-nach kaufmännischen Grundsätzen zu bewerten. Die Passiven werden zum
-Nominalwert bilanziert.
-2
-Bei der Übertragung vom Finanz- ins Verwaltungsvermögen wird diesem neben
-dem Beschaffungs- oder Herstellungswert eine marktübliche Verzinsung belastet. Der Übertragungswert darf jedoch den Verkehrswert nicht übersteigen.
-Die Veräusserung von Vermögenswerten an Dritte erfolgt grundsätzlich zum
-Verkehrswert.
-3
-Vermögenswerte, die für die öffentliche Aufgabenerfüllung nicht mehr benötigt
-werden, sind ins Finanzvermögen zu übertragen.
-§ 16
-
-3. Rechnung
-
-1
-
-Die Rechnung setzt sich aus der Laufenden Rechnung und der Investitionsrechnung zusammen. Sie enthält alle Ausgaben und Einnahmen, die der öffentlichen Aufgabenerfüllung dienen.
-2
-Als Ausgabe gilt die Verwendung von Finanzvermögen zur Erfüllung öffentlicher Aufgaben.
-3
-Einnahmen sind jene Finanzvorfälle, die das Eigenkapital vermehren oder den
-Bilanzfehlbetrag vermindern sowie die Verwertung von Verwaltungsvermögen
-und die Leistungen Dritter an die Schaffung von Verwaltungsvermögen.
-§ 17
-
-4. Laufende Rechnung
-a) Inhalt
-
-Die Laufende Rechnung enthält den Aufwand und Ertrag. Diese verändern das
-Eigenkapital oder den Bilanzfehlbetrag.
-§ 18
-
-b) Abschreibungen
-
-1
-
-Das Verwaltungsvermögen wird nach dem Grundsatz einer angemessenen
-Selbstfinanzierung der Investitionsausgaben auf dem jeweiligen Restbuchwert
-der Ausgaben abgeschrieben.
-2
-Wenn es die Finanz- und Konjunkturlage erlaubt, dürfen zusätzliche Abschreibungen in den Voranschlag eingestellt und vorgenommen werden.
-3
-Ein allfälliger Bilanzfehlbetrag ist unter Berücksichtigung der Konjunkturlage
-mittelfristig abzuschreiben.
-§ 19
-
-c) Interne Verrechnungen
-
-1
-
-Interne Verrechnungen sind Gutschriften und Belastungen zwischen einzelnen
-Rechnungsabschnitten.
-SRSZ 1.1.2015
-
-3
-
-153.100
-2
-
-Sie sind vorzunehmen, wenn sie für die genauere Rechnungstellung gegenüber
-Dritten und Spezialfinanzierungen, für die Sicherstellung der wirtschaftlichen
-Aufgabenerfüllung oder für die Vergleichbarkeit von Rechnungen erforderlich
-sind.
-§ 20
-
-5. Investitionsrechnung
-
-1
-
-Die Investitionsrechnung enthält jene Finanzvorfälle, die bedeutende eigene
-oder subventionierte Vermögenswerte Dritter mit mehrjähriger Nutzungsdauer
-schaffen.
-2
-Sie weist die Brutto- und Nettoinvestition, die Selbstfinanzierung sowie den
-Finanzierungsfehlbetrag oder -überschuss aus.
-§ 21
-
-6. Sonderrechnungen
-a) Zulässigkeit
-
-Für zweckgebundene Zuwendungen Dritter und kommerzielle Anstalten können
-eigene Rechnungen geführt werden.
-§ 22
-
-b) Zuwendungen Dritter
-
-Vermögenswerte, die von Dritten als Legate und Stiftungen zugewendet werden,
-sind zweckgebunden zu verwalten,
-§ 23
-
-c) Anstalten
-
-1
-
-Kommerzielle Anstalten sind selbsttragend zu führen.
-Beiträge an kommerzielle Anstalten sind ausnahmsweise zulässig, um übersetzte Leistungsentgelte zu vermeiden.
-3
-Gewinnausschüttungen sind gestattet, soweit dadurch nicht übersetzte Leistungsentgelte verursacht oder die Selbstfinanzierung nach kaufmännischen
-Grundsätzen eingeschränkt wird.
-2
-
-III. Finanzplan, Voranschlag, Rechnung
-§ 24
-
-1. Finanzplan
-
-1
-
-Jährlich ist ein Finanzplan zu erstellen, der den Voranschlag um drei anschlies-sende Kalenderjahre ergänzt.
-2
-Er enthält einen Überblick über Aufwand und Ertrag der Laufenden Rechnung,
-über die Investitionen, über den geschätzten Finanzbedarf und die Finanzierungsmöglichkeiten sowie über die Entwicklung des Vermögens und der Schulden.
-§ 25
-1
-
-4
-
-2. Voranschlag
+4. Voranschlag
 a) Grundsätze
 
-Für jedes Kalenderjahr ist ein Voranschlag zu erstellen.
+1 Für jedes Kalenderjahr ist ein Voranschlag zu erstellen, der die Erfolgsrechnung
 
-153.100
-2
+und die Investitionsrechnung umfasst.
+2 Es gelten die Grundsätze der Jährlichkeit, der Spezifikation, der Vollständigkeit,
 
-In der Laufenden Rechnung soll der Aufwand durch den Ertrag gedeckt werden. Ein Aufwandüberschuss darf budgetiert werden, soweit er das Eigenkapital
-nicht übersteigt.
-3
-Der Steuerfuss ist so anzusetzen, dass der budgetierte Deckungserfolg der
-Laufenden Rechnung erreicht werden kann.
-§ 26
+der Vergleichbarkeit und der Bruttodarstellung.
+3 Die Höhe des Steuerfusses richtet sich nach dem mittelfristigen Ausgleich im
+
+Sinne von § 6 Abs. 1.
+§9
 
 b) Aufbau
 
-1
+1 Der Voranschlag ist nach der ordentlichen und detaillierten Darstellung im Sinne
 
-Der Voranschlag ist nach den Aufgaben und dem einheitlichen Kontenrahmen
-zu gliedern. Er enthält die Zahlen für das neue und das vorangehende Kalenderjahr sowie der letzten abgeschlossenen Rechnung.
+von § 4 Abs. 2 zu gliedern.
 2
-Der Voranschlag für Anstalten mit Sonderrechnung ist beizufügen.
-3
-Der Voranschlag ist in einem Bericht zu erläutern. Wesentliche Abweichungen
-gegenüber dem Voranschlag des vorangehenden Kalenderjahres sind zu begründen.
-§ 27
-
-c) Frist
-
-1
-
-Der Voranschlag eines Kalenderjahres ist bis spätestens Mitte Dezember des
-vorangehenden Kalenderjahres zu beschliessen.
-2
-Liegt zu Beginn des Budgetjahres kein genehmigter Voranschlag vor, dürfen
-vorläufig nur die für die Verwaltungstätigkeit unerlässlichen Ausgaben vorgenommen werden.
-§ 28
-
-3. Rechnung
-
-1
-
-Die Rechnung ist gleich zu gliedern wie der Voranschlag. Sie enthält die Zahlen des Voranschlags und der beiden letzten Rechnungen.
-2
-Die Rechnung ist zu ergänzen durch die Bilanz, den Vermögens- und Schuldenausweis, den Finanzierungsausweis über den gesamten Finanzverkehr, die
-Eventualverpflichtungen, den Stand der Verpflichtungskredite, die den Abschreibungen zugrunde gelegten Buchwerte sowie die Sonderrechnungen der
-Anstalten und der Zuwendungen Dritter.
-3
-Die Rechnung ist in einem Bericht zu erläutern. Wesentliche Abweichungen
-gegenüber dem Voranschlag sind zu begründen. Die Rechnung ist bis spätestens am ersten Sonntag im Mai des nachfolgenden Kalenderjahres zur Genehmigung zu unterbreiten.
-§ 29
-
-4. Veröffentlichung und Zustellung
-
-1
-
-Finanzplan, Voranschlag, Rechnung, Prüfungsbericht und Antrag der Rechnungsprüfungskommission sind spätestens mit der Einladung zur Bezirksgemeinde oder zur Gemeindeversammlung zu veröffentlichen und mindestens in
-zusammengefasster Form an alle Haushaltungen zuzustellen.
-2
-Werden die Unterlagen in zusammengefasster Form versandt, kann jedermann
-die vollständigen Unterlagen kostenlos beziehen.
-SRSZ 1.1.2015
-
-5
 
 153.100
-IV. Ausgabenbewilligung
-§ 30
+2 Der Voranschlag für Anstalten mit Sonderrechnung ist beizufügen, sofern er von
 
-1. Grundlage
+den Stimmberechtigten beschlossen wird.
+§ 10
 
-Damit eine Ausgabe vorgenommen werden darf, ist dafür ein Verpflichtungsund ein Voranschlagskredit zu bewilligen.
-§ 31 4
+c) Voranschlagskredit
 
-2. Ausnahmen
-a) vom Verpflichtungskredit
+1 Ein einzelner Voranschlagskredit umfasst den gesamten Aufwand eines Haupt-
 
-Ein Verpflichtungskredit ist nicht erforderlich:
-a) für Ausgaben, die durch einen Rechtssatz des Bundes, des Kantons, des
-Bezirkes oder der Gemeinde gebunden sind und für die bezüglich der konkreten Verwendung kein erheblicher Entscheidungsspielraum besteht;
+kontos und entspricht der Summe der zugehörigen Detailkonten.
+2 Ein Voranschlagskredit ermächtigt, die Jahresrechnung im Voranschlagsjahr für
+den bezeichneten Zweck bis zum bewilligten Betrag zu belasten.
+3 Nicht beanspruchte Kredite verfallen.
+§ 11
+
+d) Frist
+
+1 Der Voranschlag eines Kalenderjahres ist bis Mitte Dezember des vorangehenden
+
+Kalenderjahres zu beschliessen.
+2 Liegt zu Beginn des Kalenderjahres kein genehmigter Voranschlag vor, dürfen
+
+nur die für die Verwaltungstätigkeit unerlässlichen Ausgaben vorgenommen werden. Es gilt der letzte rechtskräftig festgesetzte Steuerfuss.
+§ 12
+
+e) Nachtragskredite
+
+1 Fehlt für eine Ausgabe ein Voranschlagskredit oder reicht dieser nicht aus, ist
+
+ein Nachtragskredit einzuholen.
+2 Ein Nachtragskredit ist vor dem Eingehen neuer Verpflichtungen einzuholen. Hat
+
+der Aufschub einer Ausgabe gewichtige Nachteile zur Folge, darf der Gemeinderat
+anordnen, dass der Nachtragskredit vorzeitig beansprucht wird.
+3 Massgebend ist das Verfahren für den Voranschlag.
+§ 13
+
+f) Kreditüberschreitungen ohne Nachtragskredit
+
+1 Ein Nachtragskredit ist nicht erforderlich bei Kreditüberschreitungen für:
+
+a) zwingende Ausgaben, die durch einen Rechtssatz des Bundes, des Kantons,
+des Bezirkes oder der Gemeinde gebunden sind;
+b) die finanziellen Auswirkungen eines Gerichtsentscheides;
+c) Notausgaben zur Gefahrenabwehr oder zur unaufschiebbaren Schadensbehebung;
+d) Ausgaben, denen im selben Rechnungsjahr für denselben Zweck bestimmte
+Mehreinnahmen in mindestens gleicher Höhe gegenüberstehen;
+e) Ausgaben, für die eine Ausgabenbewilligung der Stimmberechtigten vorliegt.
+2 Die Kreditüberschreitung ist durch den Gemeinderat zu genehmigen.
+§ 14
+
+5. Jahresbericht
+
+1 Der Gemeinderat berichtet der Gemeindeversammlung über die Entwicklung der
+
+Finanzen des vergangenen Jahres. Der Bericht enthält insbesondere:
+a) die Analyse der Finanzkennzahlen;
+b) den Kommentar zur finanziellen Lage und zu den wesentlichen Risiken;
+c) die Jahresrechnung;
+d) den Status und die Abrechnungen der Ausgabenbewilligungen.
+SRSZ 1.2.2021
+
+3
+
+153.100
+2 Die Jahresrechnung und die Abrechnungen der Ausgabenbewilligungen werden
+
+der Gemeindeversammlung zur Genehmigung unterbreitet. Die übrigen Teile des
+Jahresberichtes nimmt sie zur Kenntnis.
+§ 15
+
+6. Anlage von Finanzvermögen
+
+1 Für den Zahlungsbedarf nicht benötigte Vermögenswerte des Finanzvermögens
+
+sind sicher anzulegen. Dabei ist auf eine angemessene Diversifikation zu achten
+und ein marktkonformer Ertrag anzustreben.
+2 Der Regierungsrat erlässt Anlagevorschriften.
+III. Ausgaben
+§ 16
+
+1. Begriff
+
+Als Ausgabe gilt die Verwendung von Finanzvermögen zur Erfüllung öffentlicher
+Aufgaben.
+§ 17
+
+2. Voraussetzungen
+
+Jede Ausgabe setzt eine Rechtsgrundlage, einen Voranschlagskredit und eine Ausgabenbewilligung voraus.
+§ 18
+
+3. Ausgabenbewilligung
+a) Inhalt
+
+1 Die Ausgabenbewilligung ermächtigt zum Eingehen von finanziellen Verpflich-
+
+tungen für bestimmte Vorhaben bis zu einem bestimmten Betrag.
+2 Sie ist vor dem Eingehen von Verpflichtungen einzuholen.
+3 Eine Ausgabenbewilligung ist mit dem Bruttobetrag als Sachgeschäft zum Beschluss vorzulegen und in einem Bericht unter Angabe der Beiträge Dritter, der
+Finanzierung und der Folgekosten zu begründen.
+§ 19
+
+b) Ausnahmen vom Erfordernis der Ausgabenbewilligung
+
+Eine Ausgabenbewilligung ist nicht erforderlich:
+a) für Ausgaben, die durch einen Rechtssatz des Bundes, des Kantons, des Bezirkes oder der Gemeinde gebunden sind und für die bezüglich der konkreten
+Verwendung kein erheblicher Entscheidungsspielraum besteht;
 b) für die Beschaffung der notwendigen personellen und sachlichen Mittel für
 die Verwaltungstätigkeit, vorbehältlich der Bauten und Anlagen;
-c) für einmalige neue Ausgaben, die 1,5 Prozent des Steuerertrages der einfachen Steuer nach letzter abgeschlossener Rechnung nicht übersteigen, mindestens bis 75 000 Franken;
-d) für wiederkehrende neue Ausgaben, die 0,5 Prozent des Steuerertrages der
-einfachen Steuer nach letzter abgeschlossener Rechnung nicht übersteigen,
-mindestens bis 25 000 Franken.
-§ 32
-
-b) vom Verpflichtungs- und Voranschlagskredit
-
-1
-
-Ein Verpflichtungs- und ein Voranschlagskredit sind nicht erforderlich:
-a) für zwingende Ausgaben, die durch einen Rechtssatz des Bundes, des Kantons, des Bezirkes oder der Gemeinde gebunden sind;
-b) für die finanziellen Auswirkungen eines Gerichtsentscheides;
-c) für Notausgaben zur Gefahrenabwehr oder zur unaufschiebbaren Schadensbehebung.
-2
-Soweit solche Ausgaben vorhersehbar sind, sind sie der Vollständigkeit halber
-in den Voranschlag einzustellen.
-§ 33
-1
-
-3. Verpflichtungskredit
-a) Grundform
-
-Ein Verpflichtungskredit ermächtigt den Bezirksrat oder den Gemeinderat, für
-ein bestimmtes Vorhaben bis zum bewilligten Betrag finanzielle Verpflichtungen
-einzugehen.
-2
-Ein Verpflichtungskredit ist brutto als Sachgeschäft zum Beschluss vorzulegen
-und in einem Bericht unter Angabe der Beiträge Dritter, der Finanzierung und
-der Folgekosten zu begründen.
-3
-Ein Verpflichtungskredit ist nach Abschluss des Vorhabens abzurechnen. Die
-Abrechnung des Verpflichtungskredites untersteht dem gleichen Prüfungs- und
-Genehmigungsverfahren wie die Rechnung.
-6
-
-153.100
-§ 34
-
-b) Zusatzkredit
-
-1
-
-Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte Verpflichtungskredit nicht ausreicht, ist ohne Verzug ein Zusatzkredit
-einzuholen.
-2
-Für teuerungsbedingte Mehrkosten ist kein Zusatzkredit anzufordern. Diese
-sind aber in der Abrechnung auszuweisen.
-§ 35
-
-4. Voranschlagskredit
-a) Grundform
-
-1
-
-Ein Voranschlagskredit ermächtigt den Bezirksrat oder den Gemeinderat, die
-Rechnung im Budgetjahr für den bezeichneten Zweck bis zum bewilligten Betrag zu belasten.
-2
-Auch die jährlichen Fälligkeiten eines Verpflichtungskredites sind brutto als
-Voranschlagskredit zu budgetieren.
-3
-Voranschlagskredite, für welche die Rechtsgrundlage (Rechtssatz, Verpflichtungskredit) noch nicht bewilligt ist, unterliegen einer Sperre.
-§ 36
-
-b) Nachkredit
-
-1
-
-Fehlt für eine im Lauf des Rechnungsjahres notwendige Ausgabe ein Voranschlagskredit oder reicht ein Voranschlagskredit für den vorgesehenen Zweck
-nicht aus, ist ein Nachkredit einzuholen, soweit keine zwingende Ausgabenbindung vorliegt.
-2
-Erträgt die Ausgabe keinen Aufschub ohne nachteilige Folgen, darf ein Nachkredit vorzeitig in Anspruch genommen werden. Die betroffenen Nachkredite
-sind mit einem Vermerk zu bezeichnen.
-3
-Massgebend ist das Verfahren für den Voranschlag.
-§ 37
-
-5. Ausgabenvollzug
-a) Ausgabenbeschluss
-
-1
-
-Mit dem Ausgabenbeschluss wird die konkrete Verwendung der Mittel geregelt, die im Rahmen der Verpflichtungs- und Voranschlagskredite beansprucht
-werden dürfen.
-2
-Gestützt auf den Ausgabenbeschluss dürfen Verpflichtungen gegenüber Dritten
-eingegangen werden.
-§ 38
-
-b) Zahlungsanweisung
-
-1
-
-Für die Vornahme der Zahlung oder Verrechnung ist eine Zahlungsanweisung
-erforderlich.
-2
-Jede Zahlung bedarf eines Belegs. Die Zahlungsanweisung ist auf dem Beleg
-zu vermerken.
-SRSZ 1.1.2015
-
-7
-
-153.100
-V. Organe und Kompetenzen
-§ 39
-
-1. Bezirksgemeinde, Gemeindeversammlung
-
-1
-
-Die Bezirksgemeinde oder die Gemeindeversammlung ist zuständig für:
-a) die Festsetzung des Voranschlages, der Nachkredite und des Steuerfusses;
-b) die Genehmigung der Rechnung;
-c) die Bewilligung von Verpflichtungs- und Zusatzkrediten;
-d) den Erwerb und die Veräusserung von Grundstücken mit Ausnahme geringfügiger Geschäfte;
-e) die Kenntnisnahme des Finanzplans.
-2
-Für die Sachgeschäfte nach Abs. 1 Buchstaben c und d bleibt nach Einführung des Urnensystems die Urnenabstimmung vorbehalten.
-§ 40
-
-2. Bezirksrat, Gemeinderat
-
-Der Bezirksrat oder der Gemeinderat übt die Aufsicht über den Finanzhaushalt
-aus und ist insbesondere zuständig für:
-a) die Vorlage des Voranschlages, der Verpflichtungs-, Zusatz- und Nachkredite
-sowie der Rechnung;
-b) den Antrag auf Festsetzung des Steuerfusses;
-c) die Vorlage des Finanzplans;
-d) die Verwaltung und Verfügung über die Zuwendungen Dritter im Rahmen der
-Auflagen;
-e) die Verwaltung des Vermögens und die Zweckänderung von Verwaltungsvermögen, sofern damit keine baulichen Massnahmen verbunden sind;
-f) die Aufnahme von Krediten zur Finanzierung bewilligter Ausgaben;
-g) die Anlage der Gelder;
-h) die Ausgabenbeschlüsse, sofern sie nicht Organen der Anstalten oder Kommissionen vorbehalten sind und soweit sie nicht delegiert werden;
-i) die Organisation des Rechnungswesens und die Regelung der Verpflichtungs- und Verfügungsberechtigung.
-§ 41
-
-3. Rechnungsprüfungskommission
-
-1
-
-Die Rechnungsprüfungskommission prüft den Finanzhaushalt.
-Sie erstattet der Bezirksgemeinde oder der Gemeindeversammlung über die
-Prüfung von Voranschlag, Rechnung und Krediten in formeller, rechtlicher und
-materieller Hinsicht schriftlich Bericht und Antrag.
-3
-Sie hat jederzeit Einsicht in die für die Prüfung erforderlichen Unterlagen und
-kann Sachverständige zur Prüfung beiziehen.
-2
-
-Vl. Schlussbestimmungen
-§ 42 5
-
-1. Übergangsbestimmungen
-a) Eingangsbilanz
-
-Auf den 1. Januar 1996 ist eine Eingangsbilanz nach den Vorschriften des
-neuen Rechts zu erstellen, wobei das gesamte Vermögen in das Finanz- und
-8
-
-153.100
-Verwaltungsvermögen aufzuteilen und die Zuwendungen Dritter auszuscheiden
-sind. Die frei werdenden Reserven aus bisherigem Fondsvermögen bilden Eigenkapital oder dürfen als Verpflichtungen für Spezialfinanzierungen eingestellt
-werden, sofern sie aus zweckgebundenen Einnahmen und nicht aus allgemeinen
-Steuermitteln gebildet worden sind.
-§ 43 6
-
-b) Abschreibungen
-
-Die jährlichen Abschreibungen auf dem Restbuchwert des Verwaltungsvermögens werden ab 1996 schrittweise angehoben, bis sie 2003 höchstens folgende
-Sätze erreichen:
-a) für Bauten und Anlagen samt Liegenschaften
-8 Prozent
-b) für Mobilien und Maschinen
-20 Prozent
-c) für Investitionsbeiträge
-25 Prozent
-§ 44 7
-
-2. Vollzug
-
-1
-
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-Er erlässt die erforderlichen Vollzugsvorschriften, namentlich über die Spezialfinanzierungen, die Bewertung des Vermögens, den Aufbau und den Kontenrahmen der Bilanz, der Laufenden Rechnung und der Investitionsrechnung, über
-die Abschreibungen sowie über die Kassa-, Buch- und Inventarführung.
-2
-
-§ 45 8
-
-3. Referendum, Publikation, Inkrafttreten
-
-1
-
-Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
-2
-Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-3
-Es tritt nach Annahme durch das Volk am 1. Januar 1996 in Kraft.9 Der Voranschlag 1996 ist nach neuem Recht zu erstellen, die Rechnung 1995 nach
-bisherigem Recht abzuschliessen. Der Regierungsrat wird mit dem Vollzug
-beauftragt.
-1
-
-GS 18-501 mit Änderungen vom 26. Juni 1997 (AbI 1997 980), vom 9. Februar 2000 (Abl
-2000 1120, Steuergesetz) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
-2
-Angenommen in der Volksabstimmung vom 12. Juni 1994 mit 16196 Ja gegen 15190 Nein
-(AbI 1994 920).
-3
-Abs. 3 aufgehoben am 26. Juni 1997, in Kraft getreten am 1. Januar 1999 (AbI 1998 1774).
+c) für einmalige neue Ausgaben, die 1.5% des Steuerertrages der einfachen
+Steuer nach letzter abgeschlossener Jahresrechnung nicht übersteigen, mindestens bis Fr. 75 000.--;
+d) für wiederkehrende neue Ausgaben, die 0.5% des Steuerertrages der einfachen Steuer nach letzter abgeschlossener Jahresrechnung nicht übersteigen,
+mindestens bis Fr. 25 000.--.
 4
 
-Bst. c und d in der Fassung vom 9. Februar 2000, in Kraft getreten am 1. Januar 2001 (Abl
-2000 1529).
+153.100
+§ 20
+
+c) Erhöhung der Ausgabenbewilligung
+
+1 Reicht der bewilligte Betrag für die Realisierung des Vorhabens nicht aus, ist vor
+
+dem Eingehen von weiteren Verpflichtungen um Erhöhung der Ausgabenbewilligung zu ersuchen.
+2 Eine Erhöhung der Ausgabenbewilligung ist nicht erforderlich für teuerungsbedingte Mehrausgaben. Diese sind in der Abrechnung auszuweisen.
+§ 21
+
+4. Ausgabenvollzug
+a) Verwendungsbeschluss
+
+Mit dem Verwendungsbeschluss wird die konkrete Verwendung der Mittel geregelt,
+die im Rahmen der Ausgabenbewilligungen und Voranschlagskredite beansprucht
+werden dürfen.
+§ 22
+
+b) Abrechnung der Ausgabenbewilligung
+
+1 Ausgabenbewilligungen sind nach Abschluss des Vorhabens abzurechnen.
+2 Die Abrechnung untersteht dem gleichen Prüfungs- und Genehmigungsverfah-
+
+ren wie die Jahresrechnung.
+§ 23
+
+c) Zahlungsanweisung
+
+1 Für die Vornahme der Zahlung oder Verrechnung ist eine Zahlungsanweisung
+
+erforderlich.
+2 Jede Zahlung bedarf eines Belegs. Die Zahlungsanweisung ist auf dem Beleg zu
+
+vermerken.
+IV. Rechnungslegung
+§ 24
+
+1. Allgemeines
+a) Zweck
+
+Die Rechnungslegung soll ein Bild des Finanzhaushalts geben, welches der tatsächlichen Vermögens-, Finanz- und Ertragslage entspricht.
+§ 25
+
+b) Grundsätze
+
+Die ordnungsgemässe Rechnungslegung folgt den Grundsätzen der Verständlichkeit, Wesentlichkeit, Zuverlässigkeit, Vergleichbarkeit, Fortführung, Bruttodarstellung und Periodengerechtigkeit.
+§ 26
+
+c) Anwendbare Normen
+
+1 Die Rechnungslegung richtet sich nach dem harmonisierten Rechnungslegungs-
+
+modell.
+2 Der Regierungsrat bezeichnet die anwendbaren Fachempfehlungen und die Abweichungen davon. Er kann weitere Vorschriften zur Rechnungslegung erlassen.
+SRSZ 1.2.2021
+
 5
-Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werden zu §§ 4245; Randtitel in der Fassung vom 26. Juni 1997.
+
+153.100
+§ 27
+
+2. Jahresrechnung
+a) Inhalt
+
+1 Rechnungsjahr ist das Kalenderjahr.
+2 Die Jahresrechnung besteht aus:
+
+a) der Bilanz;
+b) der Erfolgsrechnung;
+c) der Investitionsrechnung;
+d) der Geldflussrechnung;
+e) dem Anhang.
+3 Die Rechnung selbstständiger Anstalten ist beizufügen.
+§ 28
+
+b) Bilanz
+
+1 Die Bilanz enthält auf der Aktivseite die Vermögenswerte, auf der Passivseite die
+
+Verpflichtungen und das Eigenkapital.
+2 Die Vermögenswerte werden in das Finanz- und Verwaltungsvermögen geglie-
+
+dert. Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der
+öffentlichen Aufgabenerfüllung dienen.
+3 Spezialfinanzierungen und Spezialfonds werden nach ihrem Charakter dem
+Eigen- oder Fremdkapital zugeordnet.
+§ 29
+
+c) Erfolgsrechnung
+
+1 Die Erfolgsrechnung enthält den Aufwand und den Ertrag eines Rechnungsjah-
+
+res.
+2 Die Erfolgsrechnung gliedert sich in:
+a) das Ergebnis aus betrieblicher Tätigkeit;
+b) das Finanzergebnis;
+c) das ausserordentliche Ergebnis.
+3 Das Ergebnis aus betrieblicher Tätigkeit und das Finanzergebnis ergeben das
+ordentliche Ergebnis. Dieses wird zusammen mit dem ausserordentlichen Ergebnis dem Bilanzüberschuss oder Bilanzfehlbetrag gutgeschrieben beziehungsweise
+belastet.
+§ 30
+
+d) Investitionsrechnung
+
+1 Die Investitionsrechnung stellt die Investitionsausgaben den Investitionseinnah-
+
+men gegenüber.
+2 Investitionsausgaben schaffen Vermögenswerte, die mehrjährig genutzt werden
+können und Verwaltungszwecken dienen.
+§ 31
+
+e) Ausserordentlicher Ausweis
+
+1 Aufwand und Ertrag sowie Investitionsausgaben und Investitionseinnahmen gel-
+
+ten als ausserordentlich, wenn mit ihnen in keiner Art und Weise gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen.
+2 Als ausserordentlich gelten auch zusätzliche Abschreibungen gemäss § 37.
 6
-Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werden zu §§ 4245; Randtitel in der Fassung vom 26. Juni 1997.
+
+153.100
+§ 32
+
+f) Geldflussrechnung
+
+1 Die Geldflussrechnung informiert über die Herkunft und die Verwendung der fi-
+
+nanziellen Mittel.
+2 Sie ist nach betrieblicher Tätigkeit, Investitions- und Finanzierungstätigkeit
+unterteilt.
+§ 33
+
+g) Anhang
+
+Der Anhang der Jahresrechnung umfasst:
+a) die Nennung des für die Rechnungslegung angewandten Regelwerks mit den
+Abweichungen;
+b) die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze;
+c) den Eigenkapitalnachweis;
+d) den Beteiligungs- und Gewährleistungsspiegel;
+e) den Anlagespiegel;
+f) den Ausweis über die Spezialfonds;
+g) zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage der Gemeinde von Bedeutung sind.
+§ 34
+
+3. Bilanzierung und Bewertung
+a) Bilanzierungsgrundsätze
+
+1 Vermögensteile werden aktiviert, wenn:
+
+a) sie einen künftigen wirtschaftlichen Nutzen hervorbringen oder ihre Nutzung
+zur Erfüllung öffentlicher Aufgaben vorgesehen ist, und
+b) ihr Wert zuverlässig ermittelt werden kann.
+2 Verpflichtungen werden passiviert, wenn:
+a) ihr Ursprung in einem Ereignis der Vergangenheit liegt;
+b) ein Mittelabfluss zu ihrer Erfüllung sicher oder wahrscheinlich ist, und
+c) deren Höhe zuverlässig ermittelt werden kann.
+3 Der Regierungsrat beschränkt die Bildung von Rückstellungen.
+§ 35
+
+b) Bewertungsgrundsätze
+
+1 Das Finanzvermögen wird zum Verkehrswert bilanziert.
+2 Das Verwaltungsvermögen wird unter Abzug der Abschreibungen zum Anschaf-
+
+fungswert bewertet.
+3 Das Fremdkapital wird zum Nominalwert in die Bilanz eingestellt.
+§ 36
+
+c) Abschreibungen und Wertminderungen
+
+1 Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr un-
+
+terliegen, werden nach der angenommenen Nutzungsdauer linear abgeschrieben.
+2 Es ist eine Anlagebuchhaltung zu führen. Der Regierungsrat bestimmt die Anlagekategorien und die Abschreibungssätze.
+3 Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung
+absehbar, wird deren bilanzierter Wert berichtigt.
+SRSZ 1.2.2021
+
 7
-Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werden zu §§ 4245; Randtitel in der Fassung vom 26. Juni 1997.
-SRSZ 1.1.2015
+
+153.100
+§ 37
+
+d) Zusätzliche Abschreibungen
+
+1 Zusätzliche Abschreibungen dürfen vorgenommen werden, wenn
+
+a) es die Finanz- und Konjunkturlage erlaubt; und
+b) für diesen Zweck ein Voranschlagskredit besteht.
+2 Der Voranschlagskredit ist zum selben Zeitpunkt wie der Steuerfuss zu beschliessen als
+a) Nachtragskredit des laufenden Rechnungsjahres, oder
+b) Aufwand im Voranschlag des kommenden Jahres.
+§ 38
+
+4. Interne Verrechnung
+
+1 Interne Verrechnungen sind Gutschriften und Belastungen zwischen einzelnen
+
+Rechnungsabschnitten.
+2 Sie sind vorzunehmen, wenn sie für die genauere Rechnungstellung gegenüber
+
+Dritten und Spezialfinanzierungen, für die Sicherstellung der wirtschaftlichen
+Aufgabenerfüllung oder für die Vergleichbarkeit von Rechnungen erforderlich
+sind.
+V. Besondere Finanzierungsarten
+§ 39
+
+1. Besondere Finanzierungsarten
+a) Spezialfinanzierung
+
+1 Spezialfinanzierungen sind zweckgebundene Mittel zur Erfüllung einer bestimm-
+
+ten öffentlichen Aufgabe. Die Errichtung bedarf einer gesetzlichen Grundlage.
+2 Beiträge aus dem allgemeinen Haushalt der Gemeinde sind zulässig:
+a) um übersetzte Leistungsentgelte zu vermeiden, oder
+b) als rückzahlbare Vorschüsse, wenn die zweckgebundenen Einnahmen die Ausgaben vorübergehend nicht decken.
+3 Verpflichtungen und Vorschüsse der Spezialfinanzierungen sind zu verzinsen.
+§ 40
+
+b) Spezialfonds
+
+1 Spezialfonds sind Vermögenswerte, die von Dritten mit bestimmten Auflagen
+
+oder als Legate und unselbstständige Stiftungen zugewendet werden.
+2 Die Ausgaben und Einnahmen werden ausserhalb der Erfolgsrechnung und In-
+
+vestitionsrechnung verbucht.
+3 Es werden keine Zuschüsse oder Entnahmen zwischen den Spezialfonds und
+dem allgemeinen Haushalt der Gemeinde vorgenommen.
+§ 41
+
+c) Sonderrechnungen
+
+1 Für selbstständige Anstalten und Zweckverbände werden Sonderrechnungen ge-
+
+führt.
+2 Über Ausgaben, Voranschlag und Rechnung:
+a) der Anstalten befinden die Stimmberechtigten, sofern die Rechtsgrundlagen
+der Anstalten keine abweichenden Bestimmungen enthalten;
+8
+
+153.100
+b) der Zweckverbände befinden die Delegiertenversammlungen, sofern die Statuten keine abweichenden Bestimmungen enthalten.
+3 Gewinnausschüttungen an den Gemeindehaushalt sind gestattet, soweit dadurch nicht übersetzte Leistungsentgelte verursacht oder die Selbstfinanzierung
+nach kaufmännischen Grundsätzen eingeschränkt werden.
+VI. Wirkungsorientierte Verwaltungsführung
+§ 42
+
+1. Allgemeines
+
+1 Werden Verwaltung oder einzelne Teile davon den Grundsätzen der wirkungsori-
+
+entierten Verwaltungsführung (WOV) unterstellt, gehen die Bestimmungen dieses
+Titels den übrigen Finanzhaushaltsvorschriften vor.
+2 Der Regierungsrat kann weitere von den allgemeinen Vorschriften abweichende
+Regelungen aufstellen, namentlich in Bezug auf:
+a) das Verfahren zur Einführung von WOV;
+b) den Aufbau von Finanzplan und Jahresbericht;
+c) die Unterteilung der Verwaltung in Verwaltungseinheiten;
+d) die Genehmigung der Voranschlagskredite;
+e) die Erteilung der Leistungsaufträge;
+f) die Pflicht zur Einholung von Nachtragskrediten;
+g) die Delegation von Kompetenzen des Gemeinderates;
+h) die Rechnungslegung und Berichterstattung.
+3 Die Stimmberechtigten beschliessen über Einführung und Umsetzung der wirkungsorientierten Verwaltungsführung. Der Beschluss bedarf der Genehmigung
+durch den Regierungsrat.
+§ 43
+
+2. Voranschlag
+a) Allgemeines
+
+1 Der Voranschlag der Erfolgsrechnung wird nach Verwaltungseinheiten gegliedert
+
+und enthält für jede solche einen Voranschlagskredit sowie einen dazugehörigen
+Leistungsauftrag.
+2 Der Voranschlag der Investitionsrechnung kann nach Verwaltungseinheiten oder
+funktional gemäss HRM gegliedert werden.
+§ 44
+
+b) Voranschlagskredit
+
+1 Die Voranschlagskredite der Erfolgsrechnung werden als Saldo zwischen Auf-
+
+wand und Ertrag beschlossen (Globalbudget).
+2 Der Voranschlagskredit der Investitionsrechnung umfasst die Investitionsausgaben. Die Investitionseinnahmen werden separat ausgewiesen.
+§ 45
+
+c) Leistungsauftrag
+
+1 Mit dem Leistungsauftrag werden die Ziele und Leistungen einer Verwaltungs-
+
+einheit für eine Leistungsperiode festgelegt.
+SRSZ 1.2.2021
 
 9
 
 153.100
-8
+2 Er enthält mindestens folgende Elemente:
 
-Bisherige §§ 42 und 43 aufgehoben am 26. Juni 1997. Bisherige §§ 44-47 werden zu §§ 4245; Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-9
-GS 18-509; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft
-getreten.
+a)
+b)
+c)
+d)
 
+Wirkungsziele, welche über mehrere Jahre fortgeschrieben werden;
+Leistungsziele für die Periode des Leistungsauftrags;
+Indikatoren zur Messung der Wirkungs- und Leistungsziele;
+Standards, mit denen die angestrebte Ausprägung der Indikatoren festgelegt
+wird.
+3 Die Gemeindeversammlung genehmigt oder beschliesst den Leistungsauftrag.
+§ 46
+
+d) Nachtragskredit
+
+1 Reicht ein Globalbudget oder ein Voranschlagskredit der Investitionsrechnung
+
+nicht aus, ist ein Nachtragskredit einzuholen.
+2 Nachtragskredite zu Globalbudgets sind nur zulässig, wenn eine Kompensation
+
+unmöglich ist oder gewichtige Nachteile zur Folge hätte.
+3 Zusätzlich zu den in § 13 genannten Fällen benötigen Globalbudgetüberschrei-
+
+tungen, die sich aus Mindereinnahmen ergeben, keinen Nachtragskredit.
+§ 47
+
+3. Berichterstattung
+
+In der Berichterstattung gemäss § 14 ist die Erfüllung der Leistungsaufträge aufzuzeigen.
+VII. Zuständigkeiten
+§ 48
+
+1. Stimmberechtigte
+
+1 Die Stimmberechtigten beschliessen an der Urne über:
+
+a) die Erteilung von Ausgabenbewilligungen und deren Erhöhung;
+b) den Erwerb und die Veräusserung von Grundstücken mit Ausnahme geringfügiger Geschäfte;
+c) die Einführung der wirkungsorientierten Verwaltungsführung.
+2 Die Gemeindeversammlung entscheidet über:
+a) die Festsetzung des Voranschlages, der Nachtragskredite und des Steuerfusses und nimmt die übrigen Teile des Finanzplanes zur Kenntnis;
+b) die Genehmigung der Jahresrechnung;
+c) die Genehmigung von Abrechnungen der Ausgabenbewilligungen.
+3 Mit der Einladung zur Gemeindeversammlung sind der Finanzplan und Jahresbericht in der ordentlichen Darstellung im Sinne von § 4 Abs. 2 zu versenden und
+zu publizieren. Jedermann kann Einsicht in die detaillierte Darstellung nehmen.
+§ 49
+
+2. Gemeinderat
+
+1 Der Gemeinderat übt die Aufsicht über den Finanzhaushalt aus und ist insbe-
+
+sondere zuständig für:
+a) die Vorlage des Voranschlages, der Nachtragskredite, der Ausgabenbewilligungen und deren Erhöhung sowie der Jahresrechnung;
+b) die Bewilligung von Kreditüberschreitungen und der vorzeitigen Inanspruchnahme von Nachtragskrediten;
 10
+
+153.100
+c) den Antrag auf Festsetzung des Steuerfusses;
+d) die Vorlage des Finanzplans;
+e) die Verwaltung und Verfügung über die Zuwendungen Dritter im Rahmen der
+Auflagen;
+f) die Verwaltung des Vermögens und die Zweckänderung von Verwaltungsvermögen, sofern damit keine baulichen Massnahmen verbunden sind;
+g) die Aufnahme von Krediten zur Finanzierung bewilligter Ausgaben;
+h) die Anlage der Gelder;
+i) die Beschlüsse über die Verwendung von Voranschlagskrediten oder Ausgabenbewilligungen, sofern sie nicht Organen der Anstalten oder Kommissionen
+vorbehalten sind;
+j) die Organisation des Rechnungswesens und die Regelung der Verpflichtungsund Verfügungsberechtigung.
+2 Die Aufgaben nach Abs. 1 Buchstaben e bis i können an untergeordnete Stellen
+delegiert werden.
+§ 50
+
+3. Rechnungsprüfungskommission
+a) Aufgaben und Befugnisse
+
+1 Die
+
+Rechnungsprüfungskommission prüft den Finanzhaushalt der Gemeinde
+und deren Anstalten.
+2 Sie prüft die Haushalts- und Buchführung und die Rechnungslegung in formeller, rechtlicher und materieller Hinsicht und prüft die Existenz des IKS.
+3 Sie hat jederzeit Einsicht in die für die Prüfung erforderlichen Unterlagen und
+kann die notwendigen Auskünfte einholen. Sie kann Sachverständige zur Prüfung
+beiziehen.
+§ 51
+
+b) Berichterstattung
+
+1 Die Rechnungsprüfungskommission berichtet
+
+a) dem Gemeinderat detailliert über das Prüfergebnis;
+b) den Stimmberechtigten in zusammengefasster Form über das Prüfergebnis
+und stellt Antrag zum Voranschlag, zu den Nachtragskrediten, zu den Ausgabenbewilligungen und deren Erhöhungen sowie zur Jahresrechnung.
+2 Sie hat vorgängig den Säckelmeister zu den in Aussicht genommenen Berichten
+und Anträgen anzuhören.
+3 Berichte und Anträge an die Gemeindeversammlung sind mit der Einladung zu
+versenden und zu veröffentlichen.
+VIII. Übergangs- und Schlussbestimmungen
+§ 52
+
+1. Übergangsbestimmungen
+a) Geltungsdauer
+
+1 Das
+
+Finanzhaushaltsgesetz für die Bezirke und Gemeinden vom 27. Januar
+19942 bleibt anwendbar für:
+a) den Vollzug des Voranschlages des letzten Finanzjahres vor Inkrafttreten des
+
+SRSZ 1.2.2021
+
+11
+
+153.100
+vorliegenden Gesetzes;
+b) den Antrag und die Genehmigung der dazugehörenden Jahresrechnung;
+c) den Vollzug der nach bisherigem Recht beschlossenen Verpflichtungskredite.
+2 Der Voranschlag des ersten Rechnungsjahres nach Inkrafttreten dieses Gesetzes
+wird nach diesem Gesetz beschlossen.
+§ 53
+
+b) Eröffnungsbilanz
+
+1 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes ist eine Eröffnungsbilanz
+
+mit dem dazugehörigen Bericht zu erstellen.
+2 Die Eröffnungsbilanz ist vom Gemeinderat zu beschliessen und durch die Rech-
+
+nungsprüfungskommission zu prüfen.
+3 Prüfbericht und Beschluss unterliegen der Genehmigung durch den Regierungsrat.
+§ 54
+
+c) Bewertung
+
+1 Das Finanzvermögen wird auf den Zeitpunkt des Inkrafttretens dieses Gesetzes
+
+nach Massgabe von § 35 neu bewertet.
+2 Das Verwaltungsvermögen ist auf den Zeitpunkt des Inkrafttretens dieses Geset-
+
+zes nach dem Restbuchwert in die Anlagebilanz aufzunehmen und auf die Restnutzungsdauer abzuschreiben.
+3 Bewertungsdifferenzen des Finanzvermögens und des Verwaltungsvermögens
+werden als Neubewertungsreserve beziehungsweise als Aufwertungsreserve im
+Eigenkapital bilanziert.
+§ 55
+
+2. Aufhebung bisherigen Rechts
+
+Unter Vorbehalt von § 52 Abs. 1 wird mit Inkrafttreten dieses Gesetzes das Finanzhaushaltsgesetz für die Bezirke und Gemeinden vom 27. Januar 19943 aufgehoben.
+§ 56
+
+3. Änderung bisherigen Rechts
+
+Das Gesetz über den Finanzausgleich vom 7. Februar 20014 wird wie folgt geändert:
+§ 14 Abs. 1
+1 Der Kanton richtet jenen Gemeinden jährlich einen Beitrag zweckungebunden
+als Normaufwandausgleich aus, deren Normaufwand den Normertrag in der Erfolgsrechnung übersteigt und welcher der Differenz zwischen Normaufwand und
+Normertrag entspricht.
+§ 15 Abs. 1
+1 Der Normaufwand wird nach Normaufwandgruppen der Erfolgsrechnung und
+geeigneten Verursacherkriterien ermittelt und entspricht in der Regel den gewichteten Durchschnittswerten aller Gemeinden.
+12
+
+153.100
+§ 17 Abs. 1
+1 Der Normertrag der einzelnen Gemeinden umfasst die Kantonsbeiträge, Beiträge
+zu Gunsten oder aus dem Steuerkraftausgleich, den Anteil am Ertrag der Grundstückgewinnsteuer, ausserordentliche Erträge sowie den Normertrag der Steuern
+der Erfolgsrechnung.
+§ 57
+
+4. Volksabstimmung, Vollzug, Inkrafttreten
+
+1 Dieses Gesetz untersteht dem Referendum nach §§ 34 oder 35 der Kantons-
+
+verfassung.
+2 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens.5
+
+1 GS 25-42.
+2 GS 18-501.
+3 SRSZ 153.100.
+4 SRSZ 154.100.
+5 1. Januar 2021 (Abl 2021 164).
+
+SRSZ 1.2.2021
+
+13
