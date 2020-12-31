@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/92544/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung * (TG ELV)
-vom 11. Dezember 2007 (Stand 1. Januar 2020)
+vom 11. Dezember 2007 (Stand 1. Januar 2021)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -56,7 +56,7 @@ TG ELV
 
 Transportkosten
 
-Vergütet werden Kosten bis insgesamt höchstens 4 800 Franken pro Jahr:
+Vergütet werden Kosten bis insgesamt höchstens Fr. 4'800 pro Jahr:
 1.
 für einen Notfalltransport in der Schweiz;
 2.
@@ -80,9 +80,8 @@ Tod verlangen.
 Auszahlung der Vergütung
 1 Die Vergütung für ausgewiesene Krankheits- und Behinderungskosten ist an die
 anspruchsberechtigten Bezügerinnen und Bezüger einer jährlichen Ergänzungsleistung auszurichten.
-2 Von Zahnärztinnen und Zahnärzten, Hörzentren, Elektrobetten-Lieferanten, der Pro
-Senectute und anerkannten Spitexorganisationen in Rechnung gestellte Kosten, die
-ausgewiesen und noch nicht bezahlt sind, können diesen direkt vergütet werden. *
+2 Von Zahnärztinnen und Zahnärzten, Hörzentren, Elektrobetten-Lieferanten, Sterbehospizen, der Pro Senectute und anerkannten Spitexorganisationen in Rechnung gestellte Kosten, die ausgewiesen und noch nicht bezahlt sind, können diesen direkt
+vergütet werden. *
 
 2
 
@@ -113,8 +112,8 @@ Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung,
 Spitalschulung und spezielle Unterstützungsangebote6).
 § 6
 Maximal anrechenbare Tagestaxe *
-1a Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, anerkannten Altersoder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von Fr. 165.– angerechnet. Hat die versicherte Person einen Eigenanteil an
-die Pflege zu leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im
+1a Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, anerkannten Altersoder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von Fr. 165 angerechnet. Hat die versicherte Person einen Eigenanteil an die
+Pflege zu leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im
 Kanton Thurgau geltenden Ansatz des Eigenanteils, höchstens aber um die nach
 Abzug des Beitrages der obligatorischen Krankenpflegeversicherung verbleibenden
 Kosten. *
@@ -122,9 +121,9 @@ Kosten. *
 werden höchstens folgende Tagestaxen für Hotellerie und Betreuung angerechnet: *
 1. * Kinderheim oder heimähnliche Institution wie Pflegefamilie,
 die eine professionelle Betreuung von Kindern garantiert:
-Fr. 205.–
+Fr. 205
 2. * andere Pflegefamilie:
-Fr. 85.–
+Fr. 85
 3. * …
 
 1)
@@ -151,15 +150,15 @@ TG ELV
 
 von der Politischen Gemeinde bewilligtes Betreuungs- und
 Pflegeangebot:
-Fr. 120.–
+Fr. 120
 5. * Wohnheim für Invalide (Menschen mit Behinderung), exklusive Hilflosenentschädigung:
-Fr. 135.–
+Fr. 135
 6. * …
 7. * Frauen-/Männerhaus
 7.1. * volljährige Person:
-Fr. 135.–
+Fr. 135
 7.2. * zusätzlich pro minderjähriges Kind:
-Fr. 45.–
+Fr. 45
 2 Beiträge der Versicherer aus der obligatorischen Krankenpflegeversicherung an die
 Pflegeleistungen werden bei den Ergänzungsleistungen einnahmeseitig nicht angerechnet. *
 § 7
@@ -169,8 +168,7 @@ Kur in einem anerkannten Heim oder Spital durchgeführt wurde.
 2 Kosten für ärztlich angeordnete Badekuren in einem Heilbad werden nur vergütet,
 wenn die versicherte Person während des Kuraufenthaltes unter ärztlicher Kontrolle
 stand.
-3 Für Kuraufenthalte wird höchstens eine Tagestaxe von 120 Franken und insgesamt
-maximal 4 800 Franken pro Jahr vergütet. *
+3 Für Kuraufenthalte wird höchstens eine Tagestaxe von Fr. 120 und insgesamt maximal Fr. 4'800 pro Jahr vergütet. *
 § 8
 Verpflegungsbeitrag
 1 Bei vorübergehendem Aufenthalt in einem Heim, Spital oder Heilbad wird für die
@@ -227,7 +225,7 @@ nicht in der EL-Berechnung eingeschlossen sind und
 3. * das ordentliche Rentenalter noch nicht erreicht haben und keine vorbezogene
 AHV-Altersrente beziehen.
 2 Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens jedoch mit
-40 000 Franken pro Jahr (einschliesslich der Sozialversicherungsabgaben).
+Fr. 40'000 pro Jahr (einschliesslich der Sozialversicherungsabgaben).
 3 Kosten für hauswirtschaftliche Leistungen durch Familienangehörige, die Partnerin
 oder den Partner in faktischer Lebensgemeinschaft, anerkannte ambulante Organisationen oder Dritte werden nicht zusätzlich vergütet. *
 4 Eine Vergütung darf erst ausgerichtet werden, nachdem das Amt für Gesundheit
@@ -243,11 +241,11 @@ TG ELV
 Tagesstätten und andere anerkannte ambulante Organisationen *
 
 Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von
-Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) 1) oder in anderen anerkannten ambulanten Organisationen werden bei einem Aufenthalt von zwei bis fünf zu sammenhängenden Stunden mit höchstens Fr. 50.– und ab fünf zusammenhängenden Stunden mit höchstens Fr. 100.– pro Tag vergütet, sofern die Notwendigkeit der
-Beanspruchung im Einzelfall ärztlich bescheinigt ist. *
+Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) 1) oder in anderen anerkannten ambulanten Organisationen werden bei einem Aufenthalt von zwei bis fünf zu sammenhängenden Stunden mit höchstens Fr. 50 und ab fünf zusammenhängenden
+Stunden mit höchstens Fr. 100 pro Tag vergütet, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist. *
 2 Keine Kosten werden vergütet:
 1.
-bei Beschäftigung mit einer Entlöhnung von über 100 Franken pro Monat;
+bei Beschäftigung mit einer Entlöhnung von über Fr. 100 pro Monat;
 2.
 bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)2).
 1
@@ -259,15 +257,16 @@ höchstens Fr. 35 pro Stunde und Haushalt. *
 § 13
 Haushaltshilfe
 1 Kosten für Hilfe und Betreuung im Haushalt durch anerkannte ambulante Organisationen werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich
-bescheinigt ist, vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, höchstens jedoch Fr. 25.– pro Stunde und Haushalt. *
+bescheinigt ist, vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, höchstens jedoch Fr. 25 pro Stunde und Haushalt. *
 2 Kosten für Hilfe und Betreuung im Haushalt werden, sofern die Notwendigkeit der
-Beanspruchung im Einzelfall ärztlich bescheinigt ist, mit höchstens Fr. 25.– pro
-Stunde und Haushalt und Fr. 4 800.– pro Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von einer Person erbracht wird,
-welche: *
+Beanspruchung im Einzelfall ärztlich bescheinigt ist, mit höchstens Fr. 25 pro Stunde und Haushalt und Fr. 4'800 pro Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von einer Person erbracht wird, welche: *
 1.
 nicht im gleichen Haushalt lebt oder
 2. * nicht über eine anerkannte ambulante Organisation eingesetzt wird.
-
+§ 14
+Begleitetes Wohnen *
+1 Die Kosten für begleitetes Wohnen zu Hause werden mit höchstens Fr. 50 pro
+Stunde und Fr. 9'600 pro Jahr vergütet, wenn die Begleitung durch eine vom zuständigen Departement anerkannte ambulante gemeinnützige Organisation oder Einrichtung für Menschen mit Behinderung erfolgt. *
 1)
 2)
 
@@ -276,22 +275,17 @@ nicht im gleichen Haushalt lebt oder
 SR 831.26
 SR 831.30
 
-831.31
-
 TG ELV
 
-§ 14
+2
 
-Begleitetes Wohnen *
+831.31
 
-Die Kosten für begleitetes Wohnen zu Hause werden mit höchstens Fr. 50.– pro
-Stunde und Fr. 9 600.– pro Jahr vergütet, wenn die Begleitung durch eine vom zuständigen Departement anerkannte ambulante gemeinnützige Organisation oder Einrichtung für Menschen mit Behinderung erfolgt. *
-2 … *
-1
+…*
 
 § 14a * Betreutes Wohnen
 1 Die Kosten für die Bereitstellung von Grundleistungen für betreutes Wohnen zu
-Hause werden mit höchstens Fr. 8 400.– pro Jahr und Wohnung vergütet, wenn:
+Hause werden mit höchstens Fr. 8'400 pro Jahr und Wohnung vergütet, wenn:
 1.
 die Wohnung an ein kantonal anerkanntes Heim angegliedert ist,
 2.
@@ -303,7 +297,7 @@ die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist.
 Anrechnung der Hilflosenentschädigung
 1 Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG1), so
 wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den
-Pflege- und Betreuungskosten nach den §§ 9 bis 11 abgezogen. Der Mindestbeitrag
+Pflege- und Betreuungskosten nach den § 9 bis § 11 abgezogen. Der Mindestbeitrag
 nach Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden.
 2 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung
 angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht
@@ -322,6 +316,13 @@ Person ohne diese Zusätze allein nicht zur betreffenden Körperhygiene fähig
 ist;
 3.
 Nachtstühle bei zu Hause lebenden Personen.
+2 Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV
+besteht zudem bei Hilfsmitteln:
+1.
+die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die
+Altersversicherung aufgeführt sind und
+2.
+an welche die AHV einen Kostenbeitrag geleistet hat.
 1)
 
 SR 831.30
@@ -329,22 +330,16 @@ SR 831.30
 7
 
 831.31
+§ 17
 
 TG ELV
 
-Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV
-besteht zudem bei Hilfsmitteln:
-1.
-die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die
-Altersversicherung aufgeführt sind und
-2.
-an welche die AHV einen Kostenbeitrag geleistet hat.
-2
-
-§ 17
 Leihweise Abgabe
-1 Vergütet werden im Rahmen der Hauspflege die Kosten für die leihweise Abgabe
+
+Vergütet werden im Rahmen der Hauspflege die Kosten für die leihweise Abgabe
 von Elektrobetten, Krankenheber und Aufzugständer (Bettgalgen), sofern die Notwendigkeit dieser Hilfsmittel ärztlich bescheinigt ist.
+1
+
 § 18
 Reparaturen, Anpassungen und Erneuerungen
 1 Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten gelten
@@ -360,15 +355,16 @@ Zahnbehandlungen
 1 Für die Vergütung von Zahnbehandlungskosten ist der Unfall-, Militär- und Invalidenversicherungs-Tarif (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher
 Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
 2 Liegen die Kosten einer Zahnbehandlung (inklusive Labor) voraussichtlich höher
-als 1 000 Franken, ist der kantonalen Ausgleichskasse vor der Behandlung ein detaillierter Kostenvoranschlag einzureichen.
+als Fr. 1'000, ist der kantonalen Ausgleichskasse vor der Behandlung ein detaillierter
+Kostenvoranschlag einzureichen.
 3 Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen nach
 UV/MV/IV-Tarif einzureichen.
 4 Wird eine Zahnbehandlung ohne medizinisch indizierten Grund abgebrochen, werden die Kosten nicht vergütet.
 § 21
 Diäten
 1 Mehrkosten für vom Arzt angeordnete lebensnotwendige Diäten von Personen, die
-weder in einem Heim noch Spital leben, werden mit höchstens 2 400 Franken pro
-Jahr vergütet.
+weder in einem Heim noch Spital leben, werden mit höchstens Fr. 2'400 pro Jahr
+vergütet.
 
 8
 
@@ -406,6 +402,7 @@ Erlasstitel
 § 4 Abs. 3
 § 4 Abs. 4
 § 5a
+§ 5a Abs. 2
 § 5a Abs. 2
 § 5b
 §6
@@ -455,6 +452,7 @@ Beschluss
 28.10.2014
 14.12.2010
 03.12.2013
+01.09.2020
 28.10.2014
 28.10.2014
 10.11.2015
@@ -488,6 +486,7 @@ Inkrafttreten
 01.01.2015
 01.01.2011
 01.01.2014
+01.01.2021
 01.01.2015
 01.01.2015
 01.01.2016
@@ -519,6 +518,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -554,6 +554,7 @@ ABl. 50/2007
 44/2014
 50/2010
 49/2013
+36/2020
 44/2014
 44/2014
 46/2015
