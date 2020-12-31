@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175.13"
 title: "Verordnung über Abschluss und Vollzug privatrechtlicher Verträge"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/16300/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/227367/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3791"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Abschluss und Vollzug privatrechtlicher Verträge
-Vom 17. Juni 2008 (Stand 1. Januar 2018)
+Vom 17. Juni 2008 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Landschaft
 beschliesst:
 § 1
@@ -72,22 +72,22 @@ Verfahren betreffend Vertragsabschluss
 Die Auswahl der Vertragspartei richtet sich nach den Bestimmungen des Beschaffungsrechts. *
 2
 Es besteht Pflichtkonsum für: *
-a. * Raumbeschaffung, Raumbewirtschaftung und Büromobiliar sowie Standard-Klassenzimmer-Mobiliar
+a. * Raumbeschaffung, Raumbewirtschaftung und Büromobiliar
+sowie Standard-Klassenzimmer-Mobiliar
 beim Hochbauamt;
 b. * für Motorfahrzeugbeschaffung und Motorfahrzeugbewirtschaftung
-beim
-Tiefbauamt;
-c. * für Büromaterial
-bei der Schul- und Büromaterialverwaltung;
-*
-d.
-für IT Hard- und Software
+beim Tiefbauamt;
+c. * Büromaterial
+beim Stab Rechnungswesen, Einkauf und Logistik der
+BKSD;
+d. * für IT Hard- und Software
 bei der Zentralen Informatik;
-e. * für IT Hard- und Software der kantonalen Schulen
-beim Stab Informatik
+*
+e.
+für IT Hard- und Software der kantonalen Schulen beim Stab Informatik
 der BKSD.
 3
-Das Einholen von Offerten richtet sich nach den Bestimmungen des Beschaffungsrechts und der Verordnung vom 28. Juni 2016 1) über die Beschaffungsorganisation in der Verwaltung des Kantons Basel-Landschaft. *
+Das Einholen von Offerten richtet sich nach den Bestimmungen des Beschaf fungsrechts und der Verordnung vom 28. Juni 2016 1) über die Beschaffungsorganisation in der Verwaltung des Kantons Basel-Landschaft. *
 4
 Wird nur 1 Offerte eingeholt, ist dies zu begründen und der Verhandlungsspielraum ist zu nutzen. *
 5
@@ -217,7 +217,7 @@ und Berater oder der Beizug Dritter im Untervertragsverhältnis nur mit Zustimmu
 beträgt die Vertragsdauer höchstens 1 Jahr. *
 4
 Der Abschluss von Verträgen über Beratungsdienstleistungen ist für die Direktionen dem Direktionsvorsteher, der Direktionsvorsteherin beziehungsweise
-für die Gerichte der Geschäftsleitung des Kantonsgerichts zu melden. Bei Ver trägen mit Vertragssummen über CHF 100'000 ist die Meldung vor Vertragsabschluss vorzunehmen. *
+für die Gerichte der Geschäftsleitung des Kantonsgerichts zu melden. Bei Verträgen mit Vertragssummen über CHF 100'000 ist die Meldung vor Vertragsabschluss vorzunehmen. *
 § 10
 Integritätsklausel
 1
@@ -258,14 +258,14 @@ Abwicklung von Nachträgen und Änderungen betreffend Leistungen.
 § 12
 Aufhebung bisherigen Rechts
 1
-Untertitel E sowie §§ 24-28 der Verordnung vom 26. November 19961) zum
+Untertitel E sowie §§ 24-28 der Verordnung vom 26. November 19962) zum
 Finanzhaushaltsgesetz werden aufgehoben.
 § 13
 Inkrafttreten
 1
 Die Verordnung tritt am 1. Juli 2008 in Kraft.
 
-1) GS 32.669, SGS 310.11
+2) GS 32.669, SGS 310.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -566,6 +566,16 @@ eingefügt
 
 GS 2017.064
 
+17.11.2020
+
+01.01.2021
+
+§ 3 Abs. 2, lit. c.
+
+geändert
+
+GS 2020.092
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0704
@@ -704,6 +714,16 @@ GS 2016.027
 eingefügt
 
 GS 2016.027
+
+§ 3 Abs. 2, lit. c.
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.092
 
 § 3 Abs. 2, lit. d.
 
