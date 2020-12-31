@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "131.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/188737/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/214330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18063"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.1
 
 Gesetz über die Gemeinden (GemG)
-vom 5. Mai 1999 (Stand 1. Juni 2015)
+vom 5. Mai 1999 (Stand 1. Januar 2021)
 
 1. Geltungsbereich
 § 1
@@ -66,7 +66,7 @@ Wahl der Rechnungsprüfungskommission;
 Genehmigung des Voranschlages und Festsetzung des Steuerfusses;
 9.
 Genehmigung der Jahresrechnung.
-2 Die Gemeindeordnung kann Geschäfte gemäss Absatz 1 Ziffern 6 bis 9 auf das
+2 Die Gemeindeordnung kann Geschäfte gemäss Abs. 1 Ziff. 6 bis Ziff. 9 auf das
 Gemeindeparlament übertragen.
 § 4
 Weitere Zuständigkeiten
@@ -118,8 +118,7 @@ Traktanden
 § 10
 Anträge zu nicht traktandierten Geschäften
 1 Anträge zu nicht traktandierten Geschäften können mit einfachem Mehr der Stimmenden erheblich erklärt werden.
-2 Erheblich erklärte Anträge gehen zur Prüfung und Berichterstattung an die
-Gemeindebehörde.
+2 Erheblich erklärte Anträge gehen zur Prüfung und Berichterstattung an die Gemeindebehörde.
 3 Die Gemeindeordnung bestimmt die Frist, innert der ein Antrag der Abstimmung
 zu unterbreiten ist.
 § 11
@@ -321,15 +320,13 @@ Gemeindeparlamentes stehen den Stimmberechtigten zur Einsicht offen.
 § 36
 Archiv
 1 Die Gemeinde führt ein Archiv.
+2 … *
 
 7
 
 131.1
-2
 
 GemG
-
-Der Regierungsrat erlässt Vorschriften über das Archivwesen 1).
 
 3. Zusammenarbeit der Gemeinden
 3.1. Allgemeine Bestimmungen
@@ -355,33 +352,32 @@ Rechtsnatur
 § 40
 Statuten
 1 Nebst dem in § 39 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
-(EG ZGB)2) verlangten Mindestinhalt regeln die Statuten:
+(EG ZGB)1) verlangten Mindestinhalt regeln die Statuten:
 1.
 Zahl der Delegierten und deren Stimmen;
 2.
 Einberufung der Delegiertenversammlung;
 3.
 Zusammensetzung des Vorstandes;
+4.
+Betrag, ab dem eine neue Ausgabe der fakultativen Volksabstimmung untersteht;
+5.
+Geschäftsberichterstattung und Information der Öffentlichkeit;
+6.
+Austrittsbedingungen.
 1)
-2)
 
 8
 
-RB 131.4
 RB 210.1
 
 GemG
 
 131.1
 
-4.
+Die Statuten müssen von allen beteiligten Gemeinden und Körperschaften angenommen werden.
+2
 
-Betrag, ab dem eine neue Ausgabe der fakultativen Volksabstimmung untersteht;
-5.
-Geschäftsberichterstattung und Information der Öffentlichkeit;
-6.
-Austrittsbedingungen.
-2 Die Statuten müssen von allen beteiligten Gemeinden und Körperschaften angenommen werden.
 § 41
 Statutenänderungen
 1 Über Statutenänderungen beschliesst die Delegiertenversammlung. Sie bedürfen
@@ -417,26 +413,25 @@ die Behörden oder Vorstände eines Viertels der Verbandsmitglieder;
 ein Zwanzigstel der Stimmberechtigten des Verbandes.
 2 Die Vorlage ist angenommen, wenn die Mehrheit der Stimmenden und der Verbandsmitglieder zustimmt.
 3 Die Bestimmungen des StWG für Volksbegehren in den Gemeinden gelten sinngemäss.
+§ 45
+Haushalt
+1 Legen die Statuten keine anderen Grundsätze der Haushaltführung fest, richtet sich
+der Haushalt nach den Vorschriften über das Rechnungswesen der Gemeinden.
 
 9
 
 131.1
-§ 45
+§ 46
 
 GemG
 
-Haushalt
-
-Legen die Statuten keine anderen Grundsätze der Haushaltführung fest, richtet sich
-der Haushalt nach den Vorschriften über das Rechnungswesen der Gemeinden.
-1
-
-§ 46
 Interkantonale Zweckverbände
-1 Interkantonale Zweckverbände können durch die Statuten dem Recht eines anderen
+
+Interkantonale Zweckverbände können durch die Statuten dem Recht eines anderen
 Kantons unterstellt werden, sofern die thurgauischen Gemeinden in der Minderheit
 sind.
 2 Die Genehmigung der Statuten durch den Regierungsrat bleibt vorbehalten.
+1
 
 4. Besondere Bestimmungen für Bürgergemeinden
 § 47
@@ -453,7 +448,8 @@ Zusammenschluss von Bürgergemeinden
 1.
 seit dem Inkrafttreten dieses Gesetzes, wenn zu diesem Zeitpunkt bereits mehrere Bürgergemeinden bestehen;
 2.
-seit einer späteren Änderung im Bestand oder Gebiet der politischen Gemeinden.
+seit einer späteren Änderung im Bestand oder Gebiet der politischen
+Gemeinden.
 3 Kommt innert Frist kein Zusammenschluss zustande, trifft der Regierungsrat die
 notwendigen Anordnungen.
 § 49
@@ -463,26 +459,27 @@ notwendigen Anordnungen.
 Nutzung des Bürgergutes
 1 Die Verwaltung und Nutzung des Bürgergutes richtet sich nach der Ertragskraft
 unter Wahrung der Substanz.
+2 Die Gemeindeordnung legt die weiteren Grundsätze der Verwaltung und Nutzung
+fest.
 
 10
 
-GemG
-
 131.1
 
-Die Gemeindeordnung legt die weiteren Grundsätze der Verwaltung und Nutzung
-fest.
-2
+GemG
 
 § 51
+
 Erwerb des Anteilsrechtes
-1 Wer Bürger oder Bürgerin einer Politischen Gemeinde ist und in dieser wohnt,
+
+Wer Bürger oder Bürgerin einer Politischen Gemeinde ist und in dieser wohnt,
 kann bei der entsprechenden Bürgergemeinde das Anteilsrecht erwerben.
 2 Die Einkaufstaxe beträgt Fr. 1'000, sofern die Gemeindeversammlung nicht eine
 tiefere Taxe oder den Verzicht auf eine Taxe beschliesst.
 3 Der Erwerb des Anteilsrechtes durch Ehegatten und volljährig gewordene Kinder
 von Berechtigten richtet sich nach der Gemeindeordnung.
-4 Während der Übergangsfrist gemäss § 48 Absatz 2 kann nach freier Wahl das Anteilsrecht höchstens einer Bürgergemeinde innerhalb der Politischen Gemeinde erworben werden.
+4 Während der Übergangsfrist gemäss § 48 Abs. 2 kann nach freier Wahl das Anteilsrecht höchstens einer Bürgergemeinde innerhalb der Politischen Gemeinde erworben werden.
+1
 
 5. Rechtsschutz und Aufsicht
 § 52
@@ -506,6 +503,10 @@ Aufsichtsbeschwerde, einer Anzeige oder von Amtes wegen.
 1.
 der Gemeinde Weisungen erteilen, wenn ein rechtswidriger Zustand besteht
 oder wesentliche öffentliche Interessen verletzt sind;
+2.
+ersatzweise Anordnungen treffen.
+3 Der Gemeinde ist Gelegenheit zu geben, die Mängel von sich aus zu beheben.
+
 1)
 
 RB 170.1
@@ -513,17 +514,16 @@ RB 170.1
 11
 
 131.1
+§ 55
 
 GemG
 
-2.
-ersatzweise Anordnungen treffen.
-3 Der Gemeinde ist Gelegenheit zu geben, die Mängel von sich aus zu beheben.
-§ 55
 Genehmigungspflicht
-1 Reglemente der Gemeinden bedürfen der Genehmigung, soweit dies in der Verfassung oder einem Gesetz vorgesehen ist.
+
+Reglemente der Gemeinden bedürfen der Genehmigung, soweit dies in der Verfassung oder einem Gesetz vorgesehen ist.
 2 Genehmigungsbedürftige Reglemente können beim Departement zur Vorprüfung
 eingereicht werden.
+1
 
 6. Übergangs- und Schlussbestimmungen
 § 56
@@ -538,14 +538,23 @@ Sitzansprüche von Gemeindeteilen
 1 Die Gemeindeordnung kann vorsehen, dass einzelnen Gemeindeteilen ein Anspruch auf eine bestimmte Zahl von Sitzen in der Gemeindebehörde zusteht. *
 2 Diese Regelung ist auf die im Zeitpunkt des Zusammenschlusses laufende sowie
 auf die beiden folgenden Amtsdauern beschränkt. *
-§ 58a * Wahlverfahren bei Sitzansprüchen
-1 In Gemeinden mit Sitzansprüchen gelten die Bestimmungen über das Mehrheitswahlverfahren mit folgenden Einschränkungen:
+§ 58a *
+
+Wahlverfahren bei Sitzansprüchen
+
+In Gemeinden mit Sitzansprüchen gelten die Bestimmungen über das Mehrheitswahlverfahren mit folgenden Einschränkungen:
 1.
 Personen aus dem anspruchsberechtigten Gemeindeteil sind auch dann
 gewählt, wenn sie nach den Bestimmungen über das Mehrheitswahlverfahren
 trotz Erreichen des absoluten Mehrs als überzählig ausscheiden würden, soweit sonst der Anspruch nicht gewahrt wäre.
 2.
-Erreichen nicht genügend Personen aus dem anspruchsberechtigten Gemeindeteil das absolute Mehr, erfolgt ein zweiter Wahlgang. Soweit der Sitzanspruch erneut nicht erfüllt wird, gelten die Personen mit der höchsten Stimmenzahl aus dem anspruchsberechtigten Gemeindeteil als gewählt.
+Erreichen nicht genügend Personen aus dem anspruchsberechtigten
+Gemeindeteil das absolute Mehr, erfolgt ein zweiter Wahlgang. Soweit der
+Sitzanspruch erneut nicht erfüllt wird, gelten die Personen mit der höchsten
+Stimmenzahl aus dem anspruchsberechtigten Gemeindeteil als gewählt.
+3.
+Kann infolge Ablehnung der Wahl ein Sitzanspruch nicht erfüllt werden, entfällt er für den dritten Wahlgang.
+1
 
 1)
 
@@ -553,18 +562,17 @@ Erreichen nicht genügend Personen aus dem anspruchsberechtigten Gemeindeteil da
 
 Änderung bisherigen Rechtes, ABl. 1999, Seite 982 ff.
 
-GemG
-
-3.
-
 131.1
 
-Kann infolge Ablehnung der Wahl ein Sitzanspruch nicht erfüllt werden, entfällt er für den dritten Wahlgang.
+GemG
 
 § 59
+
 Inkrafttreten
-1 Dieses Gesetz tritt auf einen durch den Regierungsrat festzusetzenden Zeitpunkt in
+
+Dieses Gesetz tritt auf einen durch den Regierungsrat festzusetzenden Zeitpunkt in
 Kraft.
+1
 
 13
 
@@ -580,6 +588,7 @@ Erlass
 § 7 Abs. 1
 § 12 Abs. 2
 § 25
+§ 36 Abs. 2
 § 58 Abs. 1
 § 58 Abs. 2
 § 58a
@@ -593,6 +602,7 @@ Beschluss
 03.12.2014
 12.02.2014
 31.08.2005
+20.05.2020
 07.05.2003
 07.05.2003
 07.05.2003
@@ -604,6 +614,7 @@ Inkrafttreten
 01.06.2015
 01.08.2014
 01.01.2006
+01.01.2021
 01.01.2004
 01.01.2004
 01.01.2004
@@ -614,6 +625,7 @@ eingefügt
 aufgehoben
 geändert
 geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -626,6 +638,7 @@ ABl. 1/2001
 ABl. 50/2014
 ABl. 8/2014
 ABl. 36/2005
+ABl. 23/2020
 ABl. 19/2003
 ABl. 19/2003
 ABl. 19/2003
