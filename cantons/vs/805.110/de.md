@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.110"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime und die Wartebetten in den Spitälern"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/101083/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19717"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ betreffend die Festsetzung der fakturierbaren
 Kosten und der Restbeiträge der öffentlichen
 Hand für die Alters- und Pflegeheime und die
 Wartebetten in den Spitälern
-vom 18.12.2019 (Stand 01.01.2020)
+vom 02.12.2020 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
@@ -24,7 +24,8 @@ eingesehen das Bundesgesetz über die Krankenversicherung vom 18.
 März 1994 (KVG), insbesondere Artikel 25a;
 eingesehen der Verordnung des Eidgenössischen Departements des Innern über Leistungen in der obligatorischen Krankenpflegeversicherung
 vom 29. September 1995 (KLV);
-eingesehen das Gesetz über die Langzeitpflege vom 14. September 2011;
+eingesehen das Gesetz über die Langzeitpflege vom 14. September 2011
+(GLP);
 eingesehen die Verordnung über die Planung und die Finanzierung der
 Langzeitpflege vom 15. Oktober 2014;
 auf Antrag des für die Gesundheit zuständigen Departements,
@@ -43,10 +44,10 @@ b)
 
 die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21
 Absatz 2 der Verordnung über die Planung und die Finanzierung der
-Langzeitpflege vom 15. Oktober 2014, und
+Langzeitpflege, und
 die Restfinanzierung der öffentlichen Hand an den Pflegekosten der
 im Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4
-der Verordnung über die Planung und die Finanzierung der Langzeitpflege vom 15. Oktober 2014.
+der Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -55,7 +56,7 @@ der Verordnung über die Planung und die Finanzierung der Langzeitpflege vom 15.
 805.110
 Art. 2
 
-Fakturierbare Kosten 2020
+Fakturierbare Kosten 2021
 
 Für die Alters- und Pflegeheime und die Wartebetten der Spitäler betragen
 die fakturierbaren Kosten für die Pflegeleistungen pro Tag:
@@ -82,8 +83,8 @@ bei einem Pflegebedarf von 81 bis 100 Minuten:
 Fr. 16.00
 Fr. 30.00
 Fr. 49.00
-Fr. 67.00
-Fr. 87.00
+Fr. 67.50
+Fr. 87.50
 
 f)
 g)
@@ -103,15 +104,15 @@ bei einem Pflegebedarf von mehr als 220 Minuten:
 
 Art. 3
 
-Fr. 103.00
-Fr. 122.50
-Fr. 141.50
-Fr. 162.00
-Fr. 181.50
-Fr. 199.50
-Fr. 231.50
+Fr. 103.50
+Fr. 123.00
+Fr. 142.00
+Fr. 162.50
+Fr. 182.00
+Fr. 200.00
+Fr. 232.00
 
-Restbeitrag 2020
+Restbeitrag 2021
 
 Für die Alters- und Pflegeheime und die Wartebetten der Spitäler betragen
 die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Tag:
@@ -246,86 +247,86 @@ BESA 4
 
 < Fr. 100'000
 
-20.00
+20.35
 
-8.60
+8.75
 
 BESA 4
 
 von Fr. 100'000
 bis Fr. 199'999
 
-16.00
+16.35
 
-6.85
+7.00
 
 BESA 4
 
 von Fr. 200'000
 bis Fr. 499'999
 
-11.95
+12.30
 
-5.15
+5.30
 
 BESA 4
 
 ≥ Fr. 500'000
 
-3.90
+4.25
 
-1.70
+1.85
 
 BESA 5
 
 < Fr. 100'000
 
-27.30
+27.65
 
-11.70
+11.85
 
 BESA 5
 
 von Fr. 100'000
 bis Fr. 199'999
 
-23.30
+23.65
 
-9.95
+10.10
 
 BESA 5
 
 von Fr. 200'000
 bis Fr. 499'999
 
-19.25
+19.60
 
-8.25
+8.40
 
 BESA 5
 
 ≥ Fr. 500'000
 
-11.20
+11.55
 
-4.80
+4.95
 
 BESA 6
 
 < Fr. 100'000
 
-31.80
+32.15
 
-13.60
+13.75
 
 BESA 6
 
 von Fr. 100'000
 bis Fr. 199'999
 
-27.75
+28.10
 
-11.90
+12.05
 
 3
 
@@ -345,170 +346,170 @@ BESA 6
 von Fr. 200'000
 bis Fr. 499'999
 
-23.75
+24.10
 
-10.15
+10.30
 
 BESA 6
 
 ≥ Fr. 500'000
 
-15.70
+16.05
 
-6.70
+6.85
 
 BESA 7
 
 < Fr. 100'000
 
-38.70
+39.05
 
-16.60
+16.75
 
 BESA 7
 
 von Fr. 100'000
 bis Fr. 199'999
 
-34.70
+35.05
 
-14.85
+15.00
 
 BESA 7
 
 von Fr. 200'000
 bis Fr. 499'999
 
-30.65
+31.00
 
-13.15
+13.30
 
 BESA 7
 
 ≥ Fr. 500'000
 
-22.60
+22.95
 
-9.70
+9.85
 
 BESA 8
 
 < Fr. 100'000
 
-45.30
+45.65
+
+19.55
+
+BESA 8
+
+von Fr. 100'000
+bis Fr. 199'999
+
+41.60
+
+17.85
+
+BESA 8
+
+von Fr. 200'000
+bis Fr. 499'999
+
+37.60
+
+16.10
+
+BESA 8
+
+≥ Fr. 500'000
+
+29.55
+
+12.65
+
+BESA 9
+
+< Fr. 100'000
+
+53.25
+
+22.85
+
+BESA 9
+
+von Fr. 100'000
+bis Fr. 199'999
+
+49.25
+
+21.10
+
+BESA 9
+
+von Fr. 200'000
+bis Fr. 499'999
+
+45.20
 
 19.40
 
-BESA 8
+BESA 9
 
-von Fr. 100'000
-bis Fr. 199'999
+≥ Fr. 500'000
 
-41.25
-
-17.70
-
-BESA 8
-
-von Fr. 200'000
-bis Fr. 499'999
-
-37.25
+37.15
 
 15.95
 
-BESA 8
-
-≥ Fr. 500'000
-
-29.20
-
-12.50
-
-BESA 9
-
-< Fr. 100'000
-
-52.90
-
-22.70
-
-BESA 9
-
-von Fr. 100'000
-bis Fr. 199'999
-
-48.90
-
-20.95
-
-BESA 9
-
-von Fr. 200'000
-bis Fr. 499'999
-
-44.85
-
-19.25
-
-BESA 9
-
-≥ Fr. 500'000
-
-36.80
-
-15.80
-
 BESA 10
 
 < Fr. 100'000
 
-59.85
+60.20
 
-25.65
+25.80
 
 BESA 10
 
 von Fr. 100'000
 bis Fr. 199'999
 
-55.85
+56.20
 
-23.90
+24.05
 
 BESA 10
 
 von Fr. 200'000
 bis Fr. 499'999
 
-51.80
+52.15
 
-22.20
+22.35
 
 BESA 10
 
 ≥ Fr. 500'000
 
-43.75
+44.10
 
-18.75
+18.90
 
 BESA 11
 
 < Fr. 100'000
 
-65.75
+66.10
 
-28.15
+28.30
 
 BESA 11
 
 von Fr. 100'000
 bis Fr. 199'999
 
-61.70
+62.05
 
-26.45
+26.60
 
 4
 
@@ -528,53 +529,56 @@ BESA 11
 von Fr. 200'000
 bis Fr. 499'999
 
-57.70
+58.05
 
-24.70
+24.85
 
 BESA 11
 
 ≥ Fr. 500'000
 
-49.65
+50.00
 
-21.25
+21.40
 
 BESA 12
 
 < Fr. 100'000
 
-81.40
+81.75
 
-34.90
+35.05
 
 BESA 12
 
 von Fr. 100'000
 bis Fr. 199'999
 
-77.40
+77.75
 
-33.15
+33.30
 
 BESA 12
 
 von Fr. 200'000
 bis Fr. 499'999
 
-73.35
+73.70
 
-31.45
+31.60
 
 BESA 12
 
 ≥ Fr. 500'000
 
-65.30
+65.65
 
-28.00
+28.15
 
-Diese Tarife werden nicht für Personen mit Behinderung in Alters- und Pflegeheimen angewendet.
+Diese Tarife werden nicht für Personen mit Behinderung in Alters- und
+Pflegeheimen angewendet.
+2
+
 Art. 4
 
 Schlussbestimmungen
@@ -588,12 +592,12 @@ Das für die Gesundheit zuständigen Departements wird mit der Ausführung diese
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-18.12.2019
+02.12.2020
 
 6
 
 Inkrafttreten
-01.01.2020
+01.01.2021
 
 Element
 Erlass
@@ -602,7 +606,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2020-004
+RO/AGS 2020-125
 
 805.110
 
@@ -611,15 +615,15 @@ Element
 Erlass
 
 Beschluss
-18.12.2019
+02.12.2020
 
 Inkrafttreten
-01.01.2020
+01.01.2021
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2020-004
+RO/AGS 2020-125
 
 7
