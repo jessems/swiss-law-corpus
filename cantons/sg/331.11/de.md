@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.11"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.11/versions/2844/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.11/versions/3058/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14811"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über die Krankenversicherung
 
 (EG-KVG)
 
-vom 09.11.1995 (Stand 01.01.2020)
+vom 09.11.1995 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -163,10 +163,10 @@ als Gesetz:[^3]
 
 <sup>2</sup> Sie vereinnahmt Rückzahlungen des Versicherers aus der Bewirtschaftung der Verlustscheine.
 
-<sup>3</sup> Der Sozialversicherungsanstalt werden die nach Abs. 1 und 2 dieser Bestimmung ermittelten Nettokosten vergütet:
+<sup>3</sup> Der Sozialversicherungsanstalt werden die nach Abs. 1 und 2 dieser Bestimmung ermittelten Nettokosten durch die politischen Gemeinden vergütet.\*
 
-- a) durch den Kanton zu 77 Prozent;
-- b) durch die politischen Gemeinden zu 23 Prozent.
+- a)\* …
+- b)\* …
 
 <sup>4</sup> Der Anteil der politischen Gemeinden wird nach der Bevölkerung gemäss der letzten Erhebung der kantonalen Statistikstelle berechnet.\*
 
@@ -218,11 +218,14 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Regierung bestimmt die Höhe der Prämienverbilligung durch Verordnung.
 
-<sup>2</sup> Für Bezüger von Ergänzungsleistungen entspricht die Verbilligung den anrechenbaren Krankenversicherungsprämien.
+<sup>2</sup> Für Ergänzungsleistungen beziehende Personen entspricht die Verbilligung dem tieferen der folgenden Beträge:\*
+
+- a)\* der jährlichen Ergänzungsleistung[^15];
+- b)\* einem jährlichen Pauschalbetrag in der Höhe der kantonalen beziehungsweise regionalen Durchschnittsprämie für die obligatorische Krankenpflegeversicherung (einschliesslich Unfalldeckung), höchstens jedoch der tatsächlichen Prämie[^16].
 
 ###### Art. 13 Rückerstattung
 
-<sup>1</sup> Für die Rückerstattung und den Erlass der Rückerstattung einer unrechtmässig bezogenen Prämienverbilligung wird Art. 25 Abs. 1 und 2 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^15] sachgemäss angewendet.\*
+<sup>1</sup> Für die Rückerstattung und den Erlass der Rückerstattung einer unrechtmässig bezogenen Prämienverbilligung wird Art. 25 Abs. 1 und 2 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^17] sachgemäss angewendet.\*
 
 <sup>2</sup> …\*
 
@@ -255,13 +258,13 @@ als Gesetz:[^3]
 
 ###### Art. 16\* Einsprache
 
-<sup>1</sup> Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig Tagen seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen werden die Verfahrensbestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des Sozialversicherungsrechts[^16] sachgemäss angewendet.
+<sup>1</sup> Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig Tagen seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen werden die Verfahrensbestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des Sozialversicherungsrechts[^18] sachgemäss angewendet.
 
 # (2<sup>bis</sup>.) IIbis. Mammographie-Screening-Programm\*
 
 ###### Art. 16<sup>bis</sup>\* Mammographie-Screening-Programm
 
-<sup>1</sup> Der Kanton St.Gallen führt ein Mammographie- Screening-Programm nach der eidgenössischen Verordnung über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammographie vom 23. Juni 1999.[^17]
+<sup>1</sup> Der Kanton St.Gallen führt ein Mammographie- Screening-Programm nach der eidgenössischen Verordnung über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammographie vom 23. Juni 1999.[^19]
 
 <sup>2</sup> Die Regierung kann die Durchführung des Programms mit Leistungsvereinbarung einer privaten Organisation übertragen.
 
@@ -271,17 +274,17 @@ als Gesetz:[^3]
 
 # (3.) III. Schlussbestimmungen
 
-###### Art. 17 [^18]
+###### Art. 17 [^20]
 
-###### Art. 18 [^19]
+###### Art. 18 [^21]
 
 ###### Art. 19 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966;[^20]
-- b) Art. 36<sup>ter</sup> Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979;[^21]
-- c) Art. 25<sup>bis</sup> Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964.[^22]
+- a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966;[^22]
+- b) Art. 36<sup>ter</sup> Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979;[^23]
+- c) Art. 25<sup>bis</sup> Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964.[^24]
 
 ###### Art. 20\* Übergangsbestimmungen a) Kantonsbeiträge zur Ermässigung der Kinderprämien
 
@@ -295,15 +298,15 @@ als Gesetz:[^3]
 
 <sup>3</sup> Soweit Krankenkassen die bisherigen Leistungen ohne Verpflichtung durch die Bundesgesetzgebung erbringen, erhalten sie für weitere zwei Jahre Kantonsbeiträge nach bisherigem Recht.
 
-###### Art. 21a\* c) des VIII. Nachtrags vom 17. November 2019[^23]
+###### Art. 21a\* c) des VIII. Nachtrags vom 17. November 2019[^25]
 
-<sup>1</sup> Bei der Korrektur der Grenzwerte nach Art. 14 Abs. 3 und 4 dieses Erlasses werden Über- und Unterschreitungen der Grenzwerte nicht berücksichtigt, die vor Vollzugsbeginn des VIII. Nachtrags vom 17. November 2019[^24] nach Massgabe des bisherigen Rechts eingetreten sind.
+<sup>1</sup> Bei der Korrektur der Grenzwerte nach Art. 14 Abs. 3 und 4 dieses Erlasses werden Über- und Unterschreitungen der Grenzwerte nicht berücksichtigt, die vor Vollzugsbeginn des VIII. Nachtrags vom 17. November 2019[^26] nach Massgabe des bisherigen Rechts eingetreten sind.
 
 ###### Art. 22 Vollzugsbeginn
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-**Übergangsbestimmung des V. Nachtrags vom 26. Juni 2012**[^25]
+**Übergangsbestimmung des V. Nachtrags vom 26. Juni 2012**[^27]
 
 II.
 
@@ -329,6 +332,9 @@ nGS 43–131
 | Gliederungstitel 2.1<sup>ter</sup>. | eingefügt | 47–90 | 26.06.2012 | *keine Angabe* |
 | Art. 8g | eingefügt | 47–90 | 26.06.2012 | 01.01.2012 |
 | Art. 8h | eingefügt | 47–90 | 26.06.2012 | 01.01.2012 |
+| Art. 8h, Abs. 3 | geändert | 2020-073 | 21.07.2020 | 01.01.2021 |
+| Art. 8h, Abs. 3, a) | aufgehoben | 2020-073 | 21.07.2020 | 01.01.2021 |
+| Art. 8h, Abs. 3, b) | aufgehoben | 2020-073 | 21.07.2020 | 01.01.2021 |
 | Art. 8h, Abs. 4 | geändert | 2015-012 | 18.11.2014 | 01.01.2015 |
 | Art. 9 | geändert | 42–66 | 29.11.2006 | *keine Angabe* |
 | Art. 10, Abs. 1 | geändert | 2015-012 | 18.11.2014 | 01.01.2015 |
@@ -341,6 +347,9 @@ nGS 43–131
 | Art. 10, Abs. 3, c) | eingefügt | 2015-012 | 18.11.2014 | 01.01.2015 |
 | Art. 11, Abs. 2 | geändert | 2015-012 | 18.11.2014 | 01.01.2015 |
 | Art. 11<sup>bis</sup> | eingefügt | 2015-012 | 18.11.2014 | 01.01.2015 |
+| Art. 12, Abs. 2 | geändert | 2020-092 | 17.11.2020 | 01.01.2021 |
+| Art. 12, Abs. 2, a) | eingefügt | 2020-092 | 17.11.2020 | 01.01.2021 |
+| Art. 12, Abs. 2, b) | eingefügt | 2020-092 | 17.11.2020 | 01.01.2021 |
 | Art. 13, Abs. 1 | geändert | 2015-012 | 18.11.2014 | 01.01.2015 |
 | Art. 13, Abs. 2 | aufgehoben | 2015-012 | 18.11.2014 | 01.01.2015 |
 | Art. 14 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
@@ -406,6 +415,12 @@ nGS 43–131
 | 17.11.2019 | 01.01.2020 | Art. 14, Abs. 1, b) | geändert | 2019-092 |
 | 17.11.2019 | 01.01.2020 | Art. 14, Abs. 2 | geändert | 2019-092 |
 | 17.11.2019 | 01.01.2020 | Art. 21a | eingefügt | 2019-092 |
+| 21.07.2020 | 01.01.2021 | Art. 8h, Abs. 3 | geändert | 2020-073 |
+| 21.07.2020 | 01.01.2021 | Art. 8h, Abs. 3, a) | aufgehoben | 2020-073 |
+| 21.07.2020 | 01.01.2021 | Art. 8h, Abs. 3, b) | aufgehoben | 2020-073 |
+| 17.11.2020 | 01.01.2021 | Art. 12, Abs. 2 | geändert | 2020-092 |
+| 17.11.2020 | 01.01.2021 | Art. 12, Abs. 2, a) | eingefügt | 2020-092 |
+| 17.11.2020 | 01.01.2021 | Art. 12, Abs. 2, b) | eingefügt | 2020-092 |
 
 [^1]: ABl 1995, 1511.
 [^2]: eidgKVG und eidgenössische Vollzugserlasse dazu.
@@ -421,14 +436,16 @@ nGS 43–131
 [^12]: SR 836.2.
 [^13]: SR 836.1.
 [^14]: SR 830.1.
-[^15]: SR 830.1.
-[^16]: Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1; Art. 10 bis 12 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
-[^17]: SR 832.102.4.
-[^18]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^20]: nGS 26–130 (sGS 331.11).
-[^21]: sGS 311.1.
-[^22]: sGS 381.1.
-[^23]: nGS 2019-092.
-[^24]: nGS 2019-092.
-[^25]: nGS 47–90.
+[^15]: Art. 9 Abs. 1 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30.
+[^16]: Art. 10 Abs. 3 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30.
+[^17]: SR 830.1.
+[^18]: Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1; Art. 10 bis 12 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
+[^19]: SR 832.102.4.
+[^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^22]: nGS 26–130 (sGS 331.11).
+[^23]: sGS 311.1.
+[^24]: sGS 381.1.
+[^25]: nGS 2019-092.
+[^26]: nGS 2019-092.
+[^27]: nGS 47–90.
