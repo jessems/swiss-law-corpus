@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/99510/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192561/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Mass- und Gewichtswesen (MGV)
-vom 16.08.2000 (Stand 01.01.2020)
+vom 16.08.2000 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12, Artikel 16 Absatz 1, Artikel 17 und Artikel 24 Absatz 1
@@ -141,9 +141,8 @@ Art. A1-1 * Eichamt BE+2
 1
 Allmendingen, Arni (BE), Belp, Biglen, Bowil, Brenzikofen, Eggiwil, Freimettigen, Gerzensee, Grosshöchstetten, Guggisberg, Häutligen, Herbligen, Jaberg,
 Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Konolfingen, Landiswil, Langnau im
-Emmental, Lauperswil, Linden, Mirchel, Münsingen, Niederhünigen, Niedermuhlern, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rümligen, Rüschegg,
-Schangnau, Schwarzenburg, Signau, Thurnen, Toffen, Trub, Trubschachen,
-Wald (BE), Walkringen, Wichtrach, Worb, Zäziwil. *
+Emmental, Lauperswil, Linden, Mirchel, Münsingen, Niederhünigen, Niedermuhlern, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rüschegg, Schangnau,
+Schwarzenburg, Signau, Thurnen, Toffen, Trub, Trubschachen, Wald (BE), Walkringen, Wichtrach, Worb, Zäziwil. *
 
 1)
 
@@ -166,7 +165,8 @@ A3 Anhang 3: Eichamt BE+4 (zu Art. 3 Bst. d) *
 Art. A3-1 * Eichamt BE+4
 1
 Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. M´buchsee,
-Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank, Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach, Mattstetten, Moosseedorf, Mötschwil, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
+Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank, Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach, Mattstetten, Moosseedorf, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti
+b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
 
 Bern, 16. August 2000
 
@@ -223,6 +223,7 @@ Beschluss
 22.11.2017
 28.11.2018
 06.11.2019
+14.10.2020
 
 Inkrafttreten
 01.01.2001
@@ -266,6 +267,7 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 
 Element
 Erlass
@@ -309,6 +311,7 @@ Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
 Art. A2-1 Abs. 1
 Art. A1-1 Abs. 1
+Art. A3-1 Abs. 1
 
 Änderung
 Erstfassung
@@ -347,6 +350,7 @@ geändert
 Titel geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -395,10 +399,28 @@ BAG-Fundstelle
 17-063
 18-101
 19-068
+20-104
 
 941.11
+Beschluss
+16.12.2020
 
 6
+Inkrafttreten
+01.01.2021
+
+Element
+Art. A1-1 Abs. 1
+
+Änderung
+geändert
+
+BAG-Fundstelle
+20-141
+
+7
+
+941.11
 
 Änderungstabelle - nach Artikel
 Element
@@ -429,6 +451,7 @@ Art. 9 Abs. 1
 Titel A1
 Titel A1
 Art. A1-1
+Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
@@ -478,6 +501,7 @@ Beschluss
 16.11.2016
 22.11.2017
 06.11.2019
+16.12.2020
 16.09.2009
 16.09.2009
 28.11.2018
@@ -521,6 +545,7 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2020
+01.01.2021
 01.01.2010
 01.01.2010
 01.01.2019
@@ -558,6 +583,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -607,6 +633,7 @@ BAG-Fundstelle
 16-082
 17-063
 19-068
+20-141
 09-106
 09-106
 18-101
@@ -616,6 +643,19 @@ BAG-Fundstelle
 13-101
 15-89
 
-7
-
 941.11
+Element
+Art. A3-1 Abs. 1
+
+8
+Beschluss
+14.10.2020
+
+Inkrafttreten
+01.01.2021
+
+Änderung
+geändert
+
+BAG-Fundstelle
+20-104
