@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "511.311"
 title: "Vollzugsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/86254/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206683/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17543"
 format: "pdf-layout"
 ---
@@ -67,25 +67,26 @@ Das Sicherheitsdepartement übt die kantonale Aufsicht über die Erhebung der We
 
 <sup>3</sup> Die Kantonspolizei leistet den mit dem Vollzug der Wehrpflichtersatzabgabegesetzgebung befassten kantonalen und kommunalen Behörden im Sinne von § 1 Abs. 2 Bst. c des Polizeigesetzes vom 22. März 2000[^7] Vollzugshilfe.
 
-###### § 6 Strafverfolgung
+###### § 6[^8] Strafverfolgung
 
 <sup>1</sup> Das Kreiskommando ist die Verwaltungsstrafbehörde im Sinne von Art. 44 Abs. 2 WPEG.
 
 <sup>2</sup> Die gerichtliche Beurteilung einer Strafverfügung des Kreiskommandos im Sinne von Art. 44 Abs. 4 WPEG erfolgt durch das zuständige Bezirksgericht.
 
-<sup>3</sup> Ordentliche Strafverfolgungsbehörde gemäss Art. 44 Abs. 2 WPEG ist die zuständige Staatsanwaltschaft.
+<sup>3</sup> Ordentliche Strafverfolgungsbehörde gemäss Art. 44 Abs. 2 WPEG ist die Staatsanwaltschaft.
 
 ###### § 7 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 2015 in Kraft.[^8]
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2015 in Kraft.[^9]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 24-33.
+[^1]: GS 24-33 mit Änderungen vom 10. November 2020 (VOSta, GS 26-25g).
 [^2]: SR 661.
 [^3]: SR 611.1.
 [^4]: SRSZ 231.110.
 [^5]: SRSZ 234.110.
 [^6]: SRSZ 171.111.
 [^7]: SRSZ 520.110.
-[^8]: Abl 2015 1366.
+[^8]: Abs. 3 in der Fassung vom 10. November 2020.
+[^9]: Abl 2015 1366; Änderungen vom 10. November 2020 am 1. Januar 2021 (Abl 2020 2850) in Kraft getreten.
