@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "741.11.1"
 title: "RÈGLEMENT fixant la taxe des véhicules automobiles et des bateaux"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/189036/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19420"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2020 jusqu'au 31.12.2020 (Actuelle)
-Document généré le : 30.06.2020
+Entrée en vigueur dès le 01.01.2021 (Actuelle)
+Document généré le : 20.01.2021
 
 RÈGLEMENT
 741.11.1
@@ -20,7 +20,6 @@ du 21 décembre 2005
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu la loi du 1er novembre 2005 sur la taxe des véhicules automobiles et des bateaux [A]
 vu le préavis du Département de la sécurité et de l'environnement
-
 arrête
 [A] Loi du 01.11.2005 sur la taxe des véhicules automobiles et bateaux (BLV 741.11)
 
@@ -79,7 +78,7 @@ Art. 5
 
 Véhicules automobiles de transport ou de travail
 
-Barème pour les véhicules automobiles légers de transport 1, 2
+Barème pour les véhicules automobiles légers de transport 1, 2, 4
 
 1 Il est perçu une taxe de base de CHF 40.- puis
 
@@ -95,8 +94,10 @@ CHF 2.- par kW jusqu'à 100 kW et CHF 3.- pour chaque kW supplémentaire.
 
 a.
 
-émettent moins de 120 g de CO² au km ;
+immatriculés pour la première fois jusqu'au 31 décembre 2020, émettent moins de 120 gr de CO2 par
+km;
 
+abis. immatriculés pour la première fois dès le 1er janvier 2021, émettent moins de 149 gr de CO2 par km;
 b.
 
 ...
@@ -133,23 +134,25 @@ poids supplémentaire.
 redevance sur le trafic des poids lourds liée aux prestations peut être réduite de :
 a.
 
+1
+2
+4
+3
+
 20 % pour la catégorie EURO 5 et
+
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+Modifié par le règlement du 18.09.2013 entré en vigueur le 01.01.2014
+Modifié par le règlement du 24.06.2020 entré en vigueur le 01.01.2021
+Modifié par le règlement du 13.11.2019 entré en vigueur le 01.01.2020
+
+2
 
 b.
 
 35 % pour la catégorie EURO 6 et suivants.
 
 3 Les catégories EURO 0, 1, 2, 3 et 4 ne bénéficient d'aucune réduction.
-
-1
-2
-3
-
-Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
-Modifié par le règlement du 18.09.2013 entré en vigueur le 01.01.2014
-Modifié par le règlement du 13.11.2019 entré en vigueur le 01.01.2020
-
-2
 
 Art. 7
 
