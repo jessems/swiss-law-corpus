@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.61"
 title: "Gesetz über die Steuern und Gebühren für Motorfahrzeuge und Fahrräder"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/80691/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16334"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 614.61
 Gesetz über die Steuern und Gebühren
 für Motorfahrzeuge und Fahrräder
-Vom 23. Juli 1961 (Stand 1. Januar 1993)
+Vom 23. Juli 1961 (Stand 1. Januar 2021)
 
 Der Kantonsrat von Solothurn
 beschliesst:
@@ -23,7 +23,7 @@ Der Verkehr mit Motorfahrzeugen und ihren Anhängern auf öffentlichem Strasseng
 Motorfahrzeug im Sinne des Gesetzes ist jedes Fahrzeug mit eigenem Antrieb, durch den es auf dem Erdboden unabhängig von Schienen fortbewegt wird .
 § 2
 1
-Der Kantonsrat regelt die Höhe der Steuer, die Ausnahmen von der Steuerpflicht, den Steuerbezug, die Folgen der Nichterfüllung oder ungenügende Erfüllung der Steuerpflicht sowie des Steuererlasses durch Verordnung
+Der Kantonsrat regelt die Höhe der Steuer, die Ausnahmen von der Steu erpflicht, den Steuerbezug, die Folgen der Nichterfüllung oder ungenügende Erfüllung der Steuerpflicht sowie des Steuererlasses durch Verordnung
 2
 Als Bemessungsgrundlage können je nach Fahrzeugart gewählt werden:
 Motorstärke, Zylinderinhalt des Motors, Gewicht (Leer-, Lade- oder Gesamtgewicht), Sitzplatzzahl oder andere geeignete Merkmale. Wenn die
@@ -55,6 +55,9 @@ GS 82, 115
 1
 
 614.61
+Über die Zuordnung der Motorfahrzeugsteuererträge zu den Verwendungszwecken gemäss Absatz 1 und 2 entscheidet der Kantonsrat im Rahmen des Voranschlags.*
+3
+
 § 6
 1
 Dieses Gesetz tritt nach seiner Annahme durch das Volk auf den vom
@@ -62,7 +65,8 @@ Kantonsrat zu bestimmenden Zeitpunkt in Kraft.
 § 7
 1
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird das Gesetz
-über die Erhebung von Steuern und Gebühren für den Verkehr von Motorfahrzeugen und Fahrrädern vom 30. Januar 19211) aufgehoben.
+über die Erhebung von Steuern und Gebühren für den Verkehr von
+Motorfahrzeugen und Fahrrädern vom 30. Januar 1921 1) aufgehoben.
 Inkrafttreten am 1. Januar 1963.
 
 1)
@@ -72,39 +76,47 @@ Inkrafttreten am 1. Januar 1963.
 GS 68, 20.
 
 614.61
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 27.09.1992
+23.06.2020
 
 Inkrafttreten
 01.01.1993
+01.01.2021
 
 Element
 § 5 Abs. 2
+§ 5 Abs. 3
 
 Änderung
 geändert
+eingefügt
 
 GS Fundstelle
--
+GS 2020, 36
 
 3
 
 614.61
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 5 Abs. 2
+§ 5 Abs. 3
 
 4
 
 Beschluss
 27.09.1992
+23.06.2020
 
 Inkrafttreten
 01.01.1993
+01.01.2021
 
 Änderung
 geändert
+eingefügt
 
 GS Fundstelle
--
+GS 2020, 36
