@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "232.3"
 title: "Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2019-11-01"
-source: "https://zh.odat.ch/cc/232.3-107.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/232.3-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23896"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -627,13 +627,9 @@ Auf das Beschwerdeverfahren sind § 44 Abs. 2 und § 60 Abs. 1 sinngemäss anwen
 
 # 7. Abschnitt: Weitere Bestimmungen
 
-###### § 74 Zugriff auf Daten der Einwohnerkontrolle
+###### § 74[^21]
 
-<sup>1</sup> Die KESB kann in hängigen Verfahren durch direkten elektronischen Zugriff folgende Personendaten von den kommunalen Einwohnerregistern erheben: Name, Vorname, Geburtsdatum, Heimatort, Geschlecht, Zivilstand, Adresse, Beruf, Datum und Herkunftsort bei Zuzug sowie Datum und Zielort bei Wegzug.
-
-<sup>2</sup> Der Regierungsrat regelt die Beschränkung der Zahl der Zugriffsberechtigten, den Schutz des Zugriffs und sorgt für dessen Protokollierung.
-
-###### § 74a[^21] Amtliche Meldepflichten
+###### § 74a[^22] Amtliche Meldepflichten
 
 Die Kindes- und Erwachsenenschutzbehörden melden Regelungen betreffend die elterliche Sorge über minderjährige Personen unentgeltlich der Gemeinde, in der diese Personen als niedergelassen gemeldet sind. Die Meldung umfasst Namen und Adressen der sorgeberechtigten Personen.
 
@@ -683,22 +679,22 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 # Anhang[^2]
 
-- 1. Gemeindegesetz (GG) vom 6. Juni 1926 ( LS 131.1 ): . . .[^22]
-- 2. Gesetz über die politischen Rechte (GPR) vom 1. September 2003 ( LS 161 ): . . .[^22]
-- 3. Haftungsgesetz vom 14. September 1969 ( LS 170.1 ): . . .[^22]
-- 4. [^6] Verwaltungsrechtspflegegesetz (VRG) vom 24. Mai 1959 ( LS 175.2 ): . . .[^22]
-- 5. Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess (GOG) vom 10. Mai 2010 ( LS 211.1 ): . . .[^22]
-- 6. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911 ( LS 230 ): . . .[^22]
-- 7. Gewaltschutzgesetz (GSG) vom 19. Juni 2006 ( LS 351 ): . . .[^22]
-- 8. Polizeigesetz (PolG) vom 23. April 2007 ( LS 550.1 ): . . .[^22]
-- 9. Steuergesetz (StG) vom 8. Juni 1997 ( LS 631.1 ): . . .[^22]
-- 10. Patientinnen- und Patientengesetz vom 5. April 2004 ( LS 813.13 ): . . .[^22]
-- 11. Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung (Zusatzleistungs-gesetz; ZLG) vom 7. Februar 1971 ( LS 831.3 ): . . .[^22]
-- 12. Sozialhilfegesetz (SHG) vom 14. Juni 1981 ( LS 851.1 ): . . .[^22]
-- 13. Kinder- und Jugendhilfegesetz (KJHG) vom 14. März 2011 ( LS 852.1 ): . . .[^22]
-- 14. Jugendhilfegesetz vom 14. Juni 1981: . . .[^22]
-- 15. Gesetz über Jagd und Vogelschutz vom 12. Mai 1929 ( LS 922.1 ): . . .[^22]
-- 16. Gesetz über die Fischerei vom 5. Dezember 1976 ( LS 923.1 ): . . .[^22]
+- 1. Gemeindegesetz (GG) vom 6. Juni 1926 ( LS 131.1 ): . . .[^23]
+- 2. Gesetz über die politischen Rechte (GPR) vom 1. September 2003 ( LS 161 ): . . .[^23]
+- 3. Haftungsgesetz vom 14. September 1969 ( LS 170.1 ): . . .[^23]
+- 4. [^6] Verwaltungsrechtspflegegesetz (VRG) vom 24. Mai 1959 ( LS 175.2 ): . . .[^23]
+- 5. Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess (GOG) vom 10. Mai 2010 ( LS 211.1 ): . . .[^23]
+- 6. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911 ( LS 230 ): . . .[^23]
+- 7. Gewaltschutzgesetz (GSG) vom 19. Juni 2006 ( LS 351 ): . . .[^23]
+- 8. Polizeigesetz (PolG) vom 23. April 2007 ( LS 550.1 ): . . .[^23]
+- 9. Steuergesetz (StG) vom 8. Juni 1997 ( LS 631.1 ): . . .[^23]
+- 10. Patientinnen- und Patientengesetz vom 5. April 2004 ( LS 813.13 ): . . .[^23]
+- 11. Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung (Zusatzleistungs-gesetz; ZLG) vom 7. Februar 1971 ( LS 831.3 ): . . .[^23]
+- 12. Sozialhilfegesetz (SHG) vom 14. Juni 1981 ( LS 851.1 ): . . .[^23]
+- 13. Kinder- und Jugendhilfegesetz (KJHG) vom 14. März 2011 ( LS 852.1 ): . . .[^23]
+- 14. Jugendhilfegesetz vom 14. Juni 1981: . . .[^23]
+- 15. Gesetz über Jagd und Vogelschutz vom 12. Mai 1929 ( LS 922.1 ): . . .[^23]
+- 16. Gesetz über die Fischerei vom 5. Dezember 1976 ( LS 923.1 ): . . .[^23]
 
 [^1]: OS 67, 443.
 [^2]: Inkrafttreten: 1. Januar 2013.
@@ -720,5 +716,6 @@ Das bisherige Recht wird gemäss Anhang geändert.
 [^18]: SR 311.0.
 [^19]: SR 211.223.11.
 [^20]: Fassung gemäss G vom 26. Februar 2018 (OS 74, 513; ABl 2017-06-30). In Kraft seit 1. November 2019.
-[^21]: Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016. § 74 wird auf den 1. Januar 2021 aufgehoben.
-[^22]: Text siehe OS 67, 443.
+[^21]: Aufgehoben durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2021.
+[^22]: Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
+[^23]: Text siehe OS 67, 443.
