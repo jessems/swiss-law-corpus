@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "871.115"
-title: "Direttive riguardanti gli importi delle prestazioni assistenziali per il 2020"
+title: "Direttive riguardanti gli importi delle prestazioni assistenziali per il 2021"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/108353/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206818/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20422"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 871.115
 
 Direttive
-riguardanti gli importi delle prestazioni assistenziali per il 2020
-(del 27 dicembre 2019)
+riguardanti gli importi delle prestazioni assistenziali per il 2021
+(del 28 dicembre 2020)
 IL DIPARTIMENTO DELLA SANITÀ E DELLA SOCIALITÀ
 richiamata la legge sull’assistenza sociale dell’8 marzo 1971 (di seguito Las) e, in particolare, gli
 articoli seguenti:
@@ -37,13 +37,13 @@ ogni anno, tenuto conto delle direttive emanate dalla Conferenza svizzera delle 
 sociale.
 Art. 20
 
-1Le prestazioni speciali sono destinate a coprire dei bisogni particolari (…).
+Le prestazioni speciali sono destinate a coprire dei bisogni particolari (…).
 
 Art. 31a 1Beneficiari di prestazioni assistenziali hanno diritto alle misure di inserimento sociale e
-professionale decise dallo Stato (...).
+professionale decise dallo Stato (...)
 3Trascorsi tre mesi dalla concessione delle prestazioni assistenziali l’unità amministrativa designata
 dal Consiglio di Stato, se sono date le condizioni, può esigere che venga sottoscritto il contratto di
-inserimento (…).
+inserimento (…)
 1Il Dipartimento designato dal Consiglio di Stato (…) è l’Autorità cantonale competente
 Art. 48
 in materia di assistenza sociale.
@@ -62,8 +62,8 @@ richiamata la legge sull’asilo del 26 giugno 1998 (LAsi) e, in particolare, l�
 Art. 60
 nel Cantone in cui risiedono legalmente.
 
-richiamata l’ordinanza 2 sull’asilo relativa alle questioni finanziarie dell’11 agosto 1999 (Ordinanza
-2 sull’asilo, OAsi 2) e, in particolare, gli articoli seguenti:
+richiamata l’ordinanza 2 sull’asilo relativa alle questioni finanziarie dell’11 agosto 1999 (ordinanza 2
+sull’asilo, OAsi 2) e, in particolare, gli articoli seguenti:
 1Nel caso di rifugiati, di apolidi e di persone bisognose di protezione titolari di un
 Art. 3
 permesso di dimora, la determinazione, la concessione e la limitazione delle prestazioni assistenziali
@@ -76,98 +76,94 @@ le persone residenti in Svizzera.
 sentito il parere della Sezione del sostegno sociale (SdSS) e della Divisione dell’azione sociale e
 delle famiglie,
 decide:
-1. Forfait globale 2020
+1. Forfait globale 2021
 Il forfait globale è destinato a coprire il fabbisogno di mantenimento del beneficiario di assistenza
 sociale e comprende in particolare le seguenti spese:
-● alimentazione, bevande e tabacco;
-● abbigliamento e calzature;
-● consumi energetici (elettricità e gas) escluse le spese accessorie;
-● pulizia, cura dell’appartamento e dell’abbigliamento, compresa la tassa sui rifiuti;
-● acquisto di piccoli oggetti di uso domestico;
-● spese di trasporto compresi gli abbonamenti a metà prezzo (trasporti pubblici locali,
+•
+alimentazione, bevande e tabacco;
+•
+abbigliamento e calzature;
+•
+consumi energetici (elettricità e gas) escluse le spese accessorie;
+•
+pulizia, cura dell’appartamento e dell’abbigliamento, compresa la tassa sui rifiuti;
+•
+acquisto di piccoli oggetti di uso domestico;
+•
+spese di trasporto compresi gli abbonamenti a metà prezzo (trasporti pubblici locali,
 manutenzione della bicicletta e del ciclomotore);
-● telecomunicazioni (telefono, spese postali,…);
-● formazione e tempo libero (concessione radio/TV, computer, stampanti, sport, giochi, giornali,
+•
+telecomunicazioni (telefono, spese postali,…);
+•
+formazione e tempo libero (concessione radio/TV, computer, stampanti, sport, giochi, giornali,
 libri, costi di formazione, cinema, cura di animali domestici, ecc.);
-● cure del corpo (parrucchiere e articoli da toilette);
-● attrezzatura personale (materiale di cancelleria);
-● bevande consumate fuori casa;
-● altre (quote associative, piccoli regali,…).
-A decorrere, quindi, dal 1° gennaio 2020, il fabbisogno secondo gli art. 3 e 19 della Las è stabilito
+•
+cure del corpo (parrucchiere e articoli da toilette);
+•
+attrezzatura personale (materiale di cancelleria);
+•
+bevande consumate fuori casa;
+•
+altre (quote associative, piccoli regali,…).
+A decorrere, quindi, dal 1° gennaio 2021, il fabbisogno secondo gli art. 3 e 19 della Las è stabilito
 come segue:
 Persone dell’unità di riferimento
-
 Forfait globale per il
 mantenimento (raccomandato
 dalle COSAS) (fr./mese)
-
 1 persona
-
-997.–
-
+1006.–
 2 persone
-
-1’525.–
-
+1539.–
 3 persone
-
-1’854.–
-
+1871.–
 4 persone
-
-2’134.–
-
+2153.–
 5 persone
-
-2’413.–
-
-Per ogni persona supplementare
-
-+ 202.–
-
-1.1 Supplemento per unità di riferimento di 3 o più persone di 16 anni o più
-Per unità di riferimento con più di due persone di almeno 16 anni compiuti, gli importi di cui sopra
-sono integrati da un supplemento, assegnato all’unità di riferimento, corrispondente a 200 franchi
-mensili.
+2435.–
+Per ogni persona supplementare + 204.–
+1.1 Supplemento per unità di riferimento di 3 o più persone
+Per le unità di riferimento con 3 o più persone, viene riconosciuto un supplemento di 200 franchi se
+almeno 3 di queste hanno più di 16 anni.
 1.2 Forfait globale giovani adulti
-La specifica situazione di vita dei giovani adulti (18-25 anni) durante il periodo che intercorre fra la
-scuola, la formazione professionale e l’entrata nel mondo del lavoro, e il paragone con le persone
-non sostenute che vivono in una situazione analoga richiedono un’applicazione differenziata del
-forfait, affinché non si trovino in una situazione migliore dei giovani che non beneficiano di un
-sostegno ma hanno un reddito modesto.
-a) Giovani adulti che vivono con i genitori
+Condizioni abitative e di vita particolari possono giustificare un adeguamento del forfait per il
+mantenimento dei giovani adulti (18 - 25 anni compiuti).
+a. Giovani adulti che vivono con i genitori
 In questi casi è riconosciuto un forfait mensile di 600 franchi.
-L’USSI può chiedere, salvo in caso di conflitti insormontabili, di continuare a vivere con i genitori,
-fintanto che non sarà raggiunta l’indipendenza economica e non garantisce ulteriori prestazioni
-se il trasferimento non viene autorizzato.
-b) Giovani adulti che hanno un’economia domestica propria
-Il forfait mensile si riduce del 20% nei casi in cui, pur potendo, il/i giovane/i adulto/i:
+L’USSI può chiedere, salvo in caso di conflitti insormontabili, di continuare a vivere con i
+genitori, fintanto che non sarà raggiunta l’indipendenza economica e non garantisce ulteriori
+prestazioni se il trasferimento non viene autorizzato.
+b. Giovani adulti che hanno un’economia domestica propria
+Il forfait mensile si riduce del 20% nei casi in cui il/i giovane/i adulto/i:
 • non segue una formazione;
 • non partecipa a misure orientate all’inserimento verso il mercato del lavoro;
 • non svolge alcuna attività lucrativa adeguata;
-2
-
-871.115
-• non si occupa della cura di un proprio figlio.
-La riduzione del forfait entra in vigore con effetto al 1° aprile 2020.
+• non accudisce figli propri.
 2. Inserimento ed integrazione
 2.1 Misure di inserimento
 Tenuto conto che le prestazioni sociali hanno lo scopo di favorire l’inserimento sociale e
 professionale dei beneficiari, vengono proposte delle misure che hanno l’obiettivo di promuovere il
 raggiungimento di un’autonomia sociale (art. 31b lett. a, lett. d e lett. e Las, art. 8f RLas) e
 un’indipendenza professionale (art. 31b lett. b e lett. c Las, art. 8b-f RLas).
+2
+
+871.115
 Si differenziano 3 percorsi principali:
-● percorso professionale: attuazione pratica affidata agli Uffici Regionali di Collocamento (URC)
-della Sezione del Lavoro (SdL) – DFE, programma della durata di 12 mesi;
-● percorso di formazione: misure pluriennali di sostegno all’ottenimento di competenze
-professionali elaborate in collaborazione con la Divisione della Formazione Professionale (DFP)
-– DECS e destinate a persone senza formazione professionale o con diploma non spendibile sul
-mercato del lavoro;
-● percorso sociale: misure di inserimento transitorie atte allo sviluppo di relazioni sociali, alla
+•
+percorso professionale: misure di stage fino a 6 mesi e inserimento professionale tramite
+programma gestito dagli Uffici Regionali di Collocamento (URC) della Sezione del Lavoro (SdL)
+– DFE, 12 mesi di durata;
+•
+percorso di formazione: misure pluriennali di sostegno all’ottenimento di competenze
+professionali elaborate in collaborazione con la Divisione della Formazione Professionale
+(DFP) – DECS e destinate a persone senza formazione professionale o con diploma non
+spendibile sul mercato del lavoro;
+•
+percorso sociale: misure di inserimento transitorie atte allo sviluppo di relazioni sociali, alla
 strutturazione del tempo e all’allenamento ad un ritmo di attività che permetta un futuro
 inserimento professionale.
 Per bisogni particolari è possibile attivare un ulteriore sostegno individuale di prossimità tramite le
-misure di accompagnamento “accanto”.
+misure di accompagnamento «accanto».
 La scelta del percorso e delle relative misure è definita dagli uffici della SdSS tenendo conto della
 situazione, della motivazione e delle esperienze pregresse del beneficiario.
 Se durante lo svolgimento di un percorso di formazione il beneficiario dovesse raggiungere
@@ -178,23 +174,21 @@ termine della formazione.
 2.2 Supplemento di integrazione
 In aggiunta alle prestazioni ordinarie, è riconosciuto il diritto ad un supplemento di integrazione come
 segue:
-Percorso di inserimento professionale:
+Percorso di inserimento
+professionale:
+Percorso di inserimento in
+formazione e sociale:
+Periodo di inattività fra misure o
+durante la fase motivazionale
+all’avvio di una nuova misura:
+Misure di accompagnamento
+«accanto»:
 
 100 fr. / mese alla sottoscrizione del contratto
-300 fr. / mese durante il periodo di attivazione in
-misura da parte dell’URC (importi non cumulabili)
-
-Percorso di inserimento in formazione e sociale:
-
+300 fr. / mese durante il periodo di attivazione in misura da
+parte dell’URC (importi non cumulabili) e durante gli stages
 300 fr. / mese
-
-Periodo di inattività fra misure o durante la fase
-motivazionale all’avvio di una nuova misura:
-
 100 fr. / mese
-
-Misure di accompagnamento “accanto”:
-
 nessun supplemento di integrazione
 
 Prioritariamente rispetto alle misure di sanzione previste dal RLas, il supplemento di integrazione
@@ -210,9 +204,6 @@ Si ricorda che nel calcolo del reddito disponibile residuale, come indicato all�
 sull’armonizzazione e il coordinamento delle prestazioni sociali del 5 giugno 2000 (Laps), è
 riconosciuto il costo del premio ordinario per l’assicurazione obbligatoria, fino al massimo del premio
 medio di riferimento.
-3
-
-871.115
 Eccezionalmente, laddove il fabbisogno non corrisponde al forfait ordinario (punto 1), in casi
 giustificati può essere riconosciuto il premio di cassa malati effettivamente dovuto.
 L’USSI, in presenza di un diritto ad una prestazione assistenziale provvede al pagamento del premio
@@ -222,6 +213,10 @@ Nel caso in cui il premio effettivo a carico del beneficiario superasse il premi
 (massimale), l’USSI versa all’assicuratore il premio effettivo, deducendo la differenza dall’importo di
 fabbisogno mensile.
 4. Prestazioni speciali
+
+3
+
+871.115
 Le prestazioni speciali ai sensi dell’art. 20 Las sono destinate a coprire dei bisogni particolari e sono
 riconosciute di volta in volta secondo l’esigenza. Le principali prestazioni speciali sono riconosciute
 dall’USSI, secondo le seguenti modalità e rispettivi importi. Di principio non vengono riconosciute
@@ -230,12 +225,12 @@ Per giustificati motivi con l’accordo dell’assistito possono essere eccezion
 prestazioni speciali che superano al massimo di 200 franchi il valore limite previsto, deducendo la
 differenza dall’importo del fabbisogno mensile.
 4.1 Prestazioni speciali relative alla salute
-a) Franchigie e partecipazioni cassa malati
+a. Franchigie e partecipazioni cassa malati
 Sono riconosciute le franchigie minime e le partecipazioni previste dalla LAMal (art. 103 OAMal:
 700 franchi annui per gli assicurati adulti e 350 franchi annui per gli assicurati che non hanno
 ancora compiuto 18 anni). Il beneficiario deve richiederne il pagamento/rimborso all’USSI
 allegando i relativi conteggi/fatture al più tardi in occasione della richiesta di rinnovo.
-b) Cure dentarie
+b. Cure dentarie
 Le cure dentarie urgenti sono riconosciute fino ad un massimo di 300 franchi annui. Il
 beneficiario deve richiederne il riconoscimento all’USSI allegando la fattura originale.
 Per importi superiori, prima di iniziare il trattamento, il beneficiario deve chiedere al medico
@@ -246,115 +241,92 @@ concernente il sussidio delle cure dentarie per persone al beneficio delle prest
 sociale. I costi sono riconosciuti sulla base del tariffario SUVA.
 Il costo per il controllo dell’igiene è riconosciuto una volta l’anno (12 mesi). Il beneficiario deve
 richiederne il riconoscimento all’USSI allegando la fattura.
-c) Occhiali
+c. Occhiali
 Il costo per l’acquisto di occhiali è riconosciuto ogni 2 anni (24 mesi) e con i seguenti importi
 massimi:
-– per la montatura, fino ad un massimo di 150 franchi;
-– per la lente monofocale se SPH (= sfera) minore di 6 o CYL (= cilindro) minore di 2, fino ad
+• per la montatura, fino ad un massimo di 150 franchi;
+• per la lente monofocale se SPH (= sfera) minore di 6 o CYL (= cilindro) minore di 2, fino ad
 un massimo di 100 franchi a lente;
-– per la lente monofocale se SPH (= sfera) maggiore di 6 o CYL (= cilindro) maggiore di 2,
+• per la lente monofocale se SPH (= sfera) maggiore di 6 o CYL (= cilindro) maggiore di 2,
 fino ad un massimo di 200 franchi a lente;
-– per la lente progressiva se SPH (= sfera) minore di 6 o CYL (= cilindro) minore di 2, fino ad
+• per la lente progressiva se SPH (= sfera) minore di 6 o CYL (= cilindro) minore di 2, fino ad
 un massimo di 200 franchi a lente;
-– per la lente progressiva se SPH (= sfera) maggiore di 6 o CYL (= cilindro) maggiore di 2,
+• per la lente progressiva se SPH (= sfera) maggiore di 6 o CYL (= cilindro) maggiore di 2,
 fino ad un massimo di 400 franchi a lente.
 Il beneficiario deve chiedere il riconoscimento all’USSI allegando la fattura dettagliata ed il
 relativo certificato medico, così come il conteggio di un eventuale contributo della Cassa Malati.
 4.2 Prestazioni speciali relative all’alloggio
 In generale:
 Il trasferimento in un nuovo appartamento genera dei costi supplementari, legati ad esempio al
-trasloco, al mobilio e al deposito di garanzia. Per questo motivo, il beneficiario che intende trasferirsi
-in un nuovo appartamento deve previamente informare l’USSI, precisando i motivi del cambiamento,
-la pigione prevista nel nuovo appartamento e l’importo previsto quale deposito di garanzia. L’USSI
-può riconoscere questi costi, così come quelli relativi all’acquisto di mobilio, unicamente se sono
-stati oggetto di una richiesta formale preventiva. Tali richieste, che devono essere debitamente
-documentate e motivate, devono rientrare nelle seguenti casistiche:
-–
-una comprovata necessità, segnatamente per la nascita di un figlio, l’inizio di un’attività
+trasloco, al mobilio e al deposito di garanzia. Per questo motivo, il beneficiario che intende
+trasferirsi in un nuovo appartamento deve previamente informare l’USSI, precisando i motivi
+del cambiamento, la pigione prevista nel nuovo appartamento e l’importo previsto quale
+deposito di garanzia. L’USSI può riconoscere questi costi, così come quelli relativi all’acquisto
+di mobilio, unicamente se sono stati oggetto di una richiesta formale preventiva. Tali richieste,
+che devono essere debitamente documentate e motivate, devono rientrare nelle seguenti
+casistiche:
+• una comprovata necessità, segnatamente per la nascita di un figlio, l’inizio di un’attività
 lavorativa o formazione al fine di ridurre costi di trasferta e di doppia economia domestica
 oppure;
-4
-
-871.115
-–
-–
-
-una riduzione dei costi della pigione rispetto al precedente appartamento oppure;
-altri motivi comprovati, segnatamente uno sfratto già esecutivo se non sono possibili soluzioni
-alternative.
+• una riduzione dei costi della pigione rispetto al precedente appartamento oppure;
+• altri motivi comprovati, segnatamente uno sfratto già esecutivo se non sono possibili
+soluzioni alternative.
 Le richieste inerenti il mobilio che non dipendono dalla modifica del domicilio devono comunque
 essere richieste preventivamente e validate dall’USSI secondo i criteri ripresi sopra.
 Le prestazioni per l’alloggio sono inoltre riconosciute entro i seguenti limiti temporali e di spesa:
-a)
-
-b)
-
-c)
-
-d)
-
-Deposito di garanzia per appartamento
+a. Deposito di garanzia per appartamento
 Di principio il deposito di garanzia sarà riconosciuto dall’USSI unicamente nel caso in cui non
 vi sia già un precedente deposito di garanzia. Inoltre qualora il beneficiario di prestazioni
+4
+
+871.115
 assistenziali non avesse un deposito di garanzia o il capitale a sua disposizione non fosse
 sufficiente per coprire il nuovo importo richiesto, egli dovrà preventivamente attivarsi per la
 verifica di possibili soluzioni, segnatamente negoziando con il locatore delle riduzioni o facendo
 capo ad altre soluzioni alternative.
 La spesa per il deposito di garanzia è riconosciuta ogni 5 anni (60 mesi) e se previamente
 autorizzata dall’USSI (vedi disposizioni generali). Il relativo importo è concesso a titolo di
-prestito da rimborsare (art. 20 cpv 4 Las). Il costo del deposito di garanzia è riconosciuto con i
-seguenti importi massimi:
-– per unità di riferimento quale persona sola, fino ad un massimo di 3’300 franchi;
-– per unità di riferimento di due persone, fino ad un massimo di 3’750 franchi;
-– per unità di riferimento di tre o più persone, fino ad un massimo di 4’500 franchi.
-Trasloco
+prestito da rimborsare (art. 20 cpv 4 Las). L’ammontare del deposito di garanzia è riconosciuto
+fino ad un massimo di 3 mesi di affitto secondo i massimali previsti dalle normative vigenti.
+b. Trasloco
 Il forfait per il trasloco è riconosciuto ogni 5 anni (60 mesi) e se il cambio domicilio è previamente
 autorizzato dall’USSI (vedi disposizioni generali). Il forfait è riconosciuto nei seguenti modi:
-– per unità di riferimento quale persona sola: 1’000 franchi;
-– per unità di riferimento di due persone: 1’500 franchi;
-– per ogni persona supplementare: 300 franchi fino ad un massimo di 3’000 franchi.
-Mobilio
+• per unità di riferimento quale persona sola: 1’000 franchi;
+• per unità di riferimento di due persone: 1’500 franchi;
+• per ogni persona supplementare: 300 franchi fino ad un massimo di 3’000 franchi.
+c. Mobilio
 La spesa per l’acquisto di mobilio è riconosciuta ogni 5 anni (60 mesi) e se previamente
 autorizzata dall’USSI (vedi disposizioni generali).
 Il costo del mobilio è riconosciuto con i seguenti importi massimi:
-– per unità di riferimento quale persona sola, fino ad un massimo di 1’000 franchi, suppellettili
+• per unità di riferimento quale persona sola, fino ad un massimo di 1’000 franchi, suppellettili
 comprese;
-– per unità di riferimento di due persone, fino ad un massimo di 1’500 franchi, suppellettili
+• per unità di riferimento di due persone, fino ad un massimo di 1’500 franchi, suppellettili
 comprese;
-– per ogni persona supplementare, 300 franchi fino ad un massimo di 3’000 franchi.
-Assicurazione responsabilità civile ed economia domestica
+• per ogni persona supplementare, 300 franchi fino ad un massimo di 3’000 franchi.
+d. Assicurazione responsabilità civile ed economia domestica
 La spesa per l’assicurazione RC ed economia domestica è riconosciuta una volta l’anno,
 presentando la fattura, secondo i seguenti importi massimi:
-– per unità di riferimento quale persona sola, 250 franchi;
-– per unità di riferimento di due o più persone, 400 franchi.
-
+• per unità di riferimento quale persona sola, 250 franchi;
+• per unità di riferimento di due o più persone, 400 franchi.
 4.3 Altre prestazioni speciali
-a) Sistemazione provvisoria in pensione o altre strutture analoghe
+a. Sistemazione provvisoria in pensione o altre strutture analoghe
 Le persone che, a seguito di uno sfratto o che per altri motivi non dispongono di un alloggio (ad
 esempio in caso di rimpatri di cittadini svizzeri), possono essere alloggiati temporaneamente in
 una pensione il cui costo è preso a carico dall’USSI. Al beneficiario è accordato un importo
 mensile per i pasti e per lo spillatico.
 L’USSI riconosce questa prestazione speciale con i seguenti importi massimi:
-– per solo pernottamento (camera): 55 franchi al giorno (alla pensione) e 700 franchi al mese
+• per solo pernottamento (camera): 55 franchi al giorno (alla pensione) e 700 franchi al mese
 per pasti e spillatico (all’utente);
-– per camera e colazione: 60 franchi al giorno (alla pensione) e 600 franchi al mese per pasti
+• per camera e colazione: 60 franchi al giorno (alla pensione) e 600 franchi al mese per pasti
 e spillatico (all’utente);
-– per camera e mezza pensione: 70 franchi al giorno (alla pensione) e 300 franchi al mese
+• per camera e mezza pensione: 70 franchi al giorno (alla pensione) e 300 franchi al mese
 per pasti e spillatico (all’utente);
-– per camera e pensione completa: 80 franchi al giorno (alla pensione) e 150 franchi al mese
+• per camera e pensione completa: 80 franchi al giorno (alla pensione) e 150 franchi al mese
 per spillatico (all’utente).
-b) Sistemazione dei rifugiati presso i centri collettivi nella prima fase d’accoglienza
+b. Sistemazione dei rifugiati presso i centri collettivi nella prima fase d’accoglienza
 Le persone con statuto di rifugiato (riconosciuto o con ammissione provvisoria) che vengono
 attribuite dalla Confederazione al Cantone Ticino, nella prima fase di accoglienza sono
 alloggiate presso centri collettivi.
-5
-
-871.115
-
-c)
-
-d)
-
 Durante questo periodo il rifugiato è tenuto a partecipare a corsi di italiano ed a misure
 d’integrazione specifiche attraverso un piano di integrazione individuale. Per il sostentamento
 riceve una prestazione sotto forma di spillatico giornaliero oltre a prestazioni in natura quali
@@ -362,64 +334,47 @@ prodotti di pulizia e di igiene personale. L’importo e la forma di tali presta
 tenendo conto della tipologia familiare e delle situazioni specifiche individuali ma in ogni caso
 per il sostentamento (spillatico e prestazioni in natura) in tale fase vengono concessi al
 massimo i seguenti importi mensili:
-– persona sola 500 franchi;
-– coniugi 750 franchi;
-– supplemento per 1° figlio minorenne 317 franchi;
-– supplemento per ogni figlio minorenne, dal 2° in poi 268 franchi;
-– per i figli maggiorenni è concessa la prestazione di 500 franchi.
-Contributi minimi AVS
+• persona sola 500 franchi;
+• coniugi 750 franchi;
+• supplemento per 1° figlio minorenne 317 franchi;
+• supplemento per ogni figlio minorenne, dal 2° in poi 268 franchi;
+• per i figli maggiorenni è concessa la prestazione di 500 franchi.
+c. Contributi minimi AVS
+5
+
+871.115
 Il contributo minimo quale persona senza attività lucrativa è riconosciuto per l’anno in corso
 (ogni trimestre). Il beneficiario deve richiederne il riconoscimento all’USSI allegando la fattura
 originale.
 Per contributi arretrati (precedenti il diritto all’assistenza sociale), il beneficiario dovrà richiedere
 il condono al competente ufficio amministrativo.
-Spese per i diritti di visita
+d. Spese per i diritti di visita
 Al genitore che non ha il/i figlio/i minorenne/i nella propria unità di riferimento (UR) sono
 riconosciute le spese supplementari per i maggiori costi di vitto e alloggio che si riferiscono
 all’esercizio del diritto di visita.
 La richiesta deve essere fatta mensilmente ma al più tardi entro 3 mesi.
 L’importo massimo versato è stabilito come segue:
-per notte
-giorno singolo
-(senza pernottamento)
+Numero di figli
 1° figlio
-
-fr.
-
-17.00
-
-9.00
-
 2° figlio
-
-fr.
-
-11.00
-
-6.00
-
 3° figlio
-
-fr.
-
-9.00
-
-5.00
-
 4° figlio
-
-fr.
-
-9.00
-
-5.00
-
 5° e più figli
 
+per notte
 fr.
-
+17.00
+11.00
+9.00
+9.00
 7.00
 
+Giorno singolo (senza
+pernottamento) fr.
+9.00
+6.00
+5.00
+5.00
 4.00
 
 In caso di pernottamento si applica l’importo per notte per il numero di notti.
@@ -432,6 +387,20 @@ computati. Se l’importo degli alimenti è insufficiente per coprire le spese p
 stabilite come sopra, potrà essere riconosciuta la quota mancante.
 Le spese per i diritti di visita sono riconosciute anche quando entrambi i genitori sono al
 beneficio di prestazioni assistenziali.
+e. Spese funerarie
+Ai defunti che erano al beneficio di sostegno sociale sono riconosciute delle prestazioni
+funerarie con i seguenti importi massimali:
+– per una cerimonia «classica» con funzione religiosa in un luogo di culto, fino ad un massimo
+di 4’600 franchi;
+– per una cerimonia «semplice» con rito direttamente al crematorio o sale del commiato, fino
+ad un massimo di 3’300 franchi.
+Gli aspetti di dettaglio sono regolati nella relativa disposizione.
+f. Costi per colonie, campi di vacanza e attività di socializzazione
+Ai beneficiari di prestazioni sociali, se sono date le condizioni e preventivamente autorizzati
+dall’USSI (vedi disposizione specifica), sono riconosciuti i seguenti importi:
+– per le colonie estive, un importo annuo di 500 franchi per beneficiario;
+– per le attività di socializzazione, un importo annuo di 150 franchi per beneficiario.
+Gli aspetti di dettaglio sono regolati all’interno della relativa disposizione.
 5. Sanzioni
 In conformità alle norme COSAS la riduzione del forfait per il mantenimento determinata dalla
 sanzione può essere al massimo pari al 30% comprese altre eventuali trattenute e avere una durata
@@ -441,15 +410,15 @@ alla gravità e al genere di violazione.
 L’importo della sanzione è compreso fra un minimo di 100 franchi (60 franchi per i giovani adulti 1825 anni) e un massimo di 300 franchi al mese. La durata della sanzione è di 3 mesi rinnovabili.
 6. Altre raccomandazioni delle COSAS
 Ulteriori raccomandazioni delle COSAS possono essere assunte dall’Ufficio del sostegno sociale e
-dell’inserimento come guida alla sua prassi, nella misura in cui sono compatibili con la Las e il RLas
-vigenti e con la presente direttiva.
+dell’inserimento come linee guida alla sua prassi, nella misura in cui sono compatibili con la Las e il
+RLas vigenti e con la presente direttiva.
+7. Entrata in vigore e validità
 
 6
 
 871.115
-7. Entrata in vigore e validità
 Le presenti direttive sono pubblicate nel Bollettino ufficiale delle leggi ed entrano in vigore con effetto
-al 1° gennaio 2020.
-Pubblicate nel BU 2019, 454.
+al 1° gennaio 2021.
+Pubblicate nel BU 2021, 1, 11 e 189.
 
 7
