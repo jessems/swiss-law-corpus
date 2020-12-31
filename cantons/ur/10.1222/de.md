@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1222"
 title: "VERORDNUNG über Beiträge des Kantons an die Volksschulen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/88009/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17833"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 VERORDNUNG
 über Beiträge des Kantons an die Volksschulen
 (Schulische Beitragsverordnung; VBV)
-(vom 24. September 20071; Stand am 1. Januar 2019)
+(vom 24. September 20071; Stand am 1. Januar 2021)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 67 des Schulgesetzes vom 2. März 19972 und auf
@@ -72,26 +72,28 @@ Höhe
 
 1 Der Kanton leistet den Gemeinden folgende Pauschalbeiträge pro Schü-
 
-lerin und Schüler:
-a) Kindergartenstufe 2 700 Franken;
-b) Primarstufe 3 600 Franken;
-c) Oberstufe 4 800 Franken.
+lerin und Schüler5:
+a) Kindergartenstufe 3'300 Franken;
+b) Primarstufe 4'000 Franken;
+c) Oberstufe 5'300 Franken.
 
 2 Besucht eine Schülerin oder ein Schüler im Rahmen einer Kreisschullö-
 
-sung nach Artikel 3 der Schulverordnung5 den Unterricht ausserhalb der
+sung nach Artikel 3 der Schulverordnung den Unterricht ausserhalb der
 Gemeinde, in der sie oder er schulpflichtig ist, wird ein zusätzlicher Beitrag
-von 600 Franken pro Schülerin und Schüler geleistet. Der Beitrag wird zu
+von 650 Franken pro Schülerin und Schüler geleistet. Der Beitrag wird zu
 zwei Dritteln der abgebenden Gemeinde und zu einem Drittel der aufnehmenden Gemeinde ausgerichtet. Findet der Schulbesuch ausserhalb des
-Kantons statt, wird der abgebenden Gemeinde der volle Beitrag ausgerichtet.
+Kantons statt, wird der abgebenden Gemeinde der volle Beitrag ausgerichtet.6
 3 Massgebend für die Berechnungen nach Absatz 1 und 2 ist die Zahl der
 
 Schülerinnen und Schüler nach der Schulstatistik des Vorjahrs.
 
-4 Der Regierungsrat erstellt jährlich einen Index für die Kostenentwicklung
+4 Der Regierungsrat errechnet jährlich den Mischindex für die Kostenent-
 
-an den Volksschulen. Gestützt darauf passt er die Ansätze nach Absatz 1
-und 2 an.
+wicklung an den Volksschulen. Gestützt darauf passt er die Ansätze nach
+Absatz 1 und 2 an. Plankosten für Zusatzaufgaben der Schulen, welche auf
+die Pauschale einen substanziellen Einfluss haben, werden dabei
+aufgerechnet.7
 Artikel 4
 
 Beitragsberechtigte Schülerinnen und Schüler
@@ -100,7 +102,24 @@ Beitragsberechtigte Schülerinnen und Schüler
 
 Absatz 1 des Schulgesetzes die Schulpflicht zu erfüllen ist. Dies gilt auch für
 jene Schülerinnen und Schüler, die noch nicht oder nicht mehr schulpflichtig
-sind.6
+sind.8
+
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 5. Juni 2020).
+6
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 5. Juni 2020).
+7
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 5. Juni 2020).
+8
+Fassung gemäss LRB vom 4. April 2012, in Kraft gesetzt auf den 1. August 2012 (AB
+vom 19. Oktober 2007).
+5
+
+2
+
+10.1222
 2 Keine Beiträge werden ausgerichtet:
 
 a) für Schülerinnen und Schüler, die die ersten drei Klassen der Kantonalen
@@ -108,16 +127,7 @@ Mittelschule Uri besuchen;
 b) für Schülerinnen und Schüler, die eine ausserkantonale Mittel- oder
 Volksschule besuchen, bei der der Kanton die entsprechenden Kosten
 aufgrund von Schulgeldabkommen übernimmt und sich die entsprechende Gemeinde nicht an den Kosten nach Artikel 10 Absatz 1 der
-10.1115
-Fassung gemäss LRB vom 4. April 2012, in Kraft gesetzt auf den 1. August 2012 (AB
-vom 19. Oktober 2007).
-5
-6
-
-2
-
-10.1222
-Verordnung über das sonderpädagogische Angebot im Kanton Uri 7 zu
+Verordnung über das sonderpädagogische Angebot im Kanton Uri 9 zu
 beteiligen hat.
 Artikel 5
 
@@ -153,7 +163,13 @@ Entschädigung der Kursleitung und die Kosten für eine Stellvertretung.
 2 Der Erziehungsrat bestimmt, welche Angebote als beitragsberechtigt
 
 gelten.
+9
 
+10.1611
+
+3
+
+10.1222
 Artikel 8
 
 Höhe der Beiträge
@@ -162,13 +178,6 @@ Höhe der Beiträge
 
 beitragsberechtigten Kosten, die mit der Weiterbildung anfallen.
 
-7
-
-10.1611
-
-3
-
-10.1222
 2 Der Regierungsrat kann die Lehrpersonen zu einer Kostenbeteiligung
 
 verpflichten. Er regelt den Umfang des beitragsberechtigten bezahlten
@@ -215,7 +224,6 @@ Artikel 14
 Beitragsleistung
 
 Der Kanton trägt die Kosten der Erstberatung, sofern diese durch den schulpsychologischen Dienst des Kantons Uri durchgeführt wird.
-
 4
 
 10.1222
@@ -239,22 +247,19 @@ Beitragsleistung
 
 2 Der Regierungsrat regelt, für welche Bereiche Beiträge geleistet werden.
 
-6. Abschnitt:8
-
-Beiträge an den Unterricht in Deutsch als
+6. Abschnitt:10 Beiträge an den Unterricht in Deutsch als
 Zweitsprache
+Artikel 16a11 Höhe
+1 Der Kanton leistet den Gemeinden folgenden Pauschalbeitrag pro Schü-
 
-Artikel 16a
+lerin und Schüler aus dem Asyl- und Flüchtlingswesen mit Unterricht in
+Deutsch als Zweitsprache (DaZ):
+4'500 Franken
 
-Höhe
+2 Der Regierungsrat errechnet jährlich den Mischindex für die Kostenent-
 
-1 Der Kanton leistet den Gemeinden einen Pauschalbeitrag pro Schülerin
-
-und Schüler aus dem Asyl- und Flüchtlingswesen mit Unterricht in Deutsch
-als Zweitsprache (DaZ).
-2 Die Pauschale wird anhand der effektiven Kosten des DaZ-Unterrichts für
-
-Kinder aus dem Asyl- und Flüchtlingswesen jährlich berechnet.
+wicklung an den Volksschulen. Gestützt darauf passt er den Ansatz nach
+Absatz 1 an.
 Artikel 16b
 
 Beitragsberechtigte Schülerinnen und Schüler
@@ -263,27 +268,30 @@ Beitragsberechtigt sind Kinder von Asylsuchenden (Ausweis N), vorläufig
 Aufgenommenen (Ausweis F) sowie anerkannten Flüchtlingen (Ausweis B),
 die die Volksschule besuchen und Unterricht in Deutsch als Zweitsprache
 erhalten.
+
+Eingefügt durch LRB vom 5. September 2018, in Kraft gesetzt auf den 1. Januar 2019
+(AB vom 14. September 2018).
+11
+Fassung gemäss VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 5. Juni 2020).
+10
+
+5
+
+10.1222
 3 SCHLUSSBESTIMMUNGEN
 Artikel 17
 
 Vollzug
 
 Der Regierungsrat und, soweit diese Verordnung es bestimmt, der Erziehungsrat vollziehen diese Verordnung.
-
-Eingefügt durch LRB vom 5. September 2018, in Kraft gesetzt auf den 1. Januar 2019
-(AB vom 14. September 2018).
-8
-
-5
-
-10.1222
 Artikel 18
 
 Aufhebung bisherigen Rechts
 
 Folgende Rechtserlasse werden aufgehoben:
 1. Verordnung vom 31. März 2004 über allgemeine Beiträge des Kantons
-an die Volksschulen (Schulische Beitragsverordnung, VBV) 9,
+an die Volksschulen (Schulische Beitragsverordnung, VBV) 12,
 2. Verordnung vom 23. Februar 1983 über die Beitragsleistung des
 Kantons an Schulanlagen.
 Artikel 19
@@ -291,7 +299,7 @@ Artikel 19
 Inkrafttreten
 
 1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt10. Er kann sie schritt-
+2 Der Regierungsrat bestimmt, wann sie in Kraft tritt13. Er kann sie schritt-
 
 weise in Kraft setzen.
 
@@ -299,11 +307,10 @@ Im Namen des Landrats
 Der Präsident:Leo Arnold
 Der Kanzleidirektor: Dr. Peter Huber
 
-9
+12
+13
+
+6
 
 RB 10.1222
 Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2008 (AB vom 25. Januar 2008).
-
-10
-
-6
