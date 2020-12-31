@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.21"
 title: "Verordnung über die Errichtung eines kantonalen Sozialfonds"
 lang: "de"
-version: "2010-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.21/versions/5553/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.21/versions/6694/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6255"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Errichtung eines kantonalen Sozialfonds
 
-vom 05.12.2006 (Fassung in Kraft getreten am 01.05.2010)
+vom 05.12.2006 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -49,14 +49,14 @@ beschliesst:
 
 <sup>1</sup> Der Fonds wird gespeist durch:
 
-- a) den Anteil der Direktion für Gesundheit und Soziales (die Direktion) am Ertrag der Abgaben nach dem Lotteriegesetz, höchstens jedoch bis zu dem Betrag nach der Verordnung über den Fonds der Lotterieabgaben;
+- a) den Anteil an den Nettogewinnen der Gesellschaft der Loterie Romande gemäss der Verordnung über die Verteilung der Nettogewinne der Gesellschaft der Loterie Romande, das heisst jährlich 500 000 Franken;
 - b) Legate und Schenkungen;
 - c) den Ertrag aus dem Vermögen des Fonds;
 - d) weitere Mittel, die ihm zugeteilt werden können.
 
 ###### Art. 4 Verwendung des Fonds
 
-<sup>1</sup> Die Direktion entscheidet über die Erteilung und die Höhe des Beitrags nach Artikel 2 Bst. b.
+<sup>1</sup> Die Direktion entscheidet über die Erteilung und die Höhe des Beitrags nach Artikel 2 Abs. 1 Bst. b.
 
 <sup>2</sup> Entscheide über Beiträge in der Höhe von mehr als 50'000 Franken unterbreitet sie dem Staatsrat zur Genehmigung.
 
@@ -72,9 +72,9 @@ beschliesst:
 
 ###### Art. 6 Begünstigte
 
-<sup>1</sup> Nur private Sozialeinrichtungen, die ihren Sitz seit mindestens drei Jahren im Kanton Freiburg haben, können einen Beitrag nach Artikel 2 Bst. b erhalten.
+<sup>1</sup> Nur private Sozialeinrichtungen, die ihren Sitz in der Schweiz haben und einen sozialen Zweck im Kanton Freiburg verfolgen, können einen Beitrag nach Artikel 2 Bst. b erhalten.
 
-<sup>2</sup> Die Personen nach Artikel 2 Bst. b oder die von den subventionierten Sozialprojekten betroffenen Personen müssen im Kanton Freiburg wohnen.
+<sup>2</sup> Die Personen nach Artikel 2 Abs. 1 Bst. b oder die von den subventionierten Sozialprojekten betroffenen Personen müssen im Kanton Freiburg wohnhaft sein.
 
 <sup>3</sup> Der Beitrag bildet keinen Rechtsanspruch für die Einrichtung, die ihn beantragt.
 
@@ -118,10 +118,18 @@ beschliesst:
 |---|---|---|---|---|
 | 05.12.2006 | Erlass | Grunderlass | 01.01.2007 | 2006_158 |
 | 27.04.2010 | Art. 4 | geändert | 01.05.2010 | 2010_054 |
+| 09.12.2020 | Art. 3 Abs. 1, a) | geändert | 01.01.2021 | 2020_179 |
+| 09.12.2020 | Art. 4 Abs. 1 | geändert | 01.01.2021 | 2020_179 |
+| 09.12.2020 | Art. 6 Abs. 1 | geändert | 01.01.2021 | 2020_179 |
+| 09.12.2020 | Art. 6 Abs. 2 | geändert | 01.01.2021 | 2020_179 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 05.12.2006 | 01.01.2007 | 2006_158 |
+| Art. 3 Abs. 1, a) | geändert | 09.12.2020 | 01.01.2021 | 2020_179 |
 | Art. 4 | geändert | 27.04.2010 | 01.05.2010 | 2010_054 |
+| Art. 4 Abs. 1 | geändert | 09.12.2020 | 01.01.2021 | 2020_179 |
+| Art. 6 Abs. 1 | geändert | 09.12.2020 | 01.01.2021 | 2020_179 |
+| Art. 6 Abs. 2 | geändert | 09.12.2020 | 01.01.2021 | 2020_179 |
