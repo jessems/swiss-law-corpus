@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Übereinkommen vom 20. Mai 1987 über ein gemeinsames Versandverfahren (mit Anlagen und Zusatzprotokoll)"
 lang: "de"
-version: "2019-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20191204/de/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20191204-de-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Originaltext
 
 Abgeschlossen am 20. Mai 1987 <br>Von der Bundesversammlung genehmigt am 8. Oktober 1987[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1987 <br>In Kraft getreten am 1. Januar 1988
 
-(Stand am 4. Dezember 2019)
+(Stand am 1. Januar 2021)
 
 Die Republik Österreich, die Republik Finnland, die Republik Island, <br>das Königreich Norwegen, das Königreich Schweden und die Schweizerische <br>Eidgenossenschaft (nachstehend «EFTA-Länder» genannt) und die Europäische Wirtschaftsgemeinschaft (nachstehend «Gemeinschaft» genannt),
 
@@ -4327,7 +4327,7 @@ Vorbehaltlich etwaiger besonderer Vorschriften über den Einsatz von Datenverarb
 
 Siehe Anhang B6 Titel III
 
-Anhang B3 zu Anlage III
+Anhang B3 zu Anlage IIIa
 
 # In den Vordrucken zur Ausstellung des Papiers zum Nachweis des zollrechtlichen Status von Unionswaren zu verwendende Codes
 
@@ -5161,28 +5161,28 @@ Anhang C1 zu Anlage III
 
 1. Der/Die Unterzeichnete (1)
 
-mit Wohnsitz in (2)
+mit Wohnsitz (Sitz) in (2)
 
 leistet hiermit bei der Zollstelle der Sicherheitsleistung
 
 bis zu einem Höchstbetrag von
 
-selbstschuldnerische Bürgschaft gegenüber der Europäischen Union, bestehend aus dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen Republik, der Republik Kroatien, dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden, dem Vereinigten Königreich Grossbritannien und Nordirland sowie gegenüber der Republik Island, der Republik Nordmazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei (3), dem Fürstentum Andorra und der Republik San Marino (4) für alle Beträge, die der/die Sicherheitsleistende (5)
+selbstschuldnerische Bürgschaft gegenüber der Europäischen Union (bestehend aus dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen Republik, der Republik Kroatien, dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden), sowie gegenüber der Republik Island, der ehemaligen jugoslawischen Republik Mazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Vereinigten Königreich Grossbritannien und Nordirland (3), dem Fürstentum Andorra und der Republik San Marino (4) für alle Beträge, die der Bürge (5):
 
 den genannten Ländern an Zöllen und anderen Abgaben (6) für die nachstehend bezeichneten Waren schuldet oder schulden wird, die folgendem Zollvorgang (7) unterliegen:
 
-Warenbezeichnung:
+Warenbeschreibung:
 
-2. Der/Die Unterzeichnete verpflichtet sich, binnen einer Frist von dreissig Tagen nach der ersten schriftlichen Aufforderung durch die zuständigen Behörden der unter Nummer 1 genannten Staaten die geforderten Beträge ohne Aufschub zu zahlen, sofern er oder ein anderer Beteiligter vor Ablauf dieser Frist den Zollbehörden gegenüber nicht nachgewiesen hat, dass das besondere Verfahren (mit Ausnahme der Endverwendung) erledigt, die zollamtliche Überwachung der Waren in der Endverwendung oder die vorübergehende Verwahrung ordnungsgemäss beendet oder bei anderen Zollvorgängen als besonderen Verfahren oder vorübergehender Verwahrung der Situation der Waren geregelt wurde.
+2. Der/Die Unterzeichnete verpflichtet sich, binnen einer Frist von dreissig Tagen nach der ersten schriftlichen Aufforderung durch die zuständigen Behörden der unter Nummer 1 genannten Staaten die geforderten Beträge ohne Aufschub zu zahlen, sofern nicht er/sie oder ein anderer Beteiligter vor Ablauf dieser Frist den Zollbehörden gegenüber nachgewiesen hat, dass das besondere Verfahren (mit Ausnahme der Endverwendung) erledigt, die zollamtliche Überwachung der Waren in der Endverwendung oder die vorübergehende Verwahrung ordnungsgemäss beendet oder bei anderen Zollvorgängen als besonderen Verfahren oder vorübergehender Verwahrung der Status der Waren geregelt wurde.
 
 Die zuständigen Behörden können aus für stichhaltig erachteten Gründen auf Antrag des/der Unterzeichneten die Frist von dreissig Tagen nach der schriftlichen Aufforderung, innerhalb welcher der/die Unterzeichnete die geforderten Beträge zu zahlen hat, verlängern. Die sich aus der Gewährung dieser zusätzlichen Frist ergebenden Kosten, insbesondere die Zinsen, sind so zu berechnen, dass sie dem Betrag entsprechen, der hierfür auf dem jeweiligen nationalen Geld- und Kapitalmarkt gefordert wird.
 
-3. Diese Verpflichtungserklärung ist vom Tag ihrer Genehmigung durch die Zollstelle der Sicherheitsleistung an verbindlich. Der/die Unterzeichnete haftet weiter für die Erfüllung der Schuld, die im Verlauf des Zollvorgangs im Rahmen dieser Verpflichtung entstanden ist, wenn dieser Vorgang vor dem Zeitpunkt des Wirksamwerdens einer Kündigung der Sicherheit begonnen hat; dies gilt auch dann, wenn die Zahlung später gefordert wird.
+3. Diese Verpflichtungserklärung ist vom Tag ihrer Genehmigung durch die Zollstelle der Sicherheitsleistung an verbindlich. Der/Die Unterzeichnete haftet weiter für die Begleichung der Schuld, die im Verlauf des Zollvorgangs im Rahmen dieser Verpflichtung entstanden ist, wenn dieser Vorgang vor dem Zeitpunkt des Wirksamwerdens einer Kündigung der Sicherheit begonnen hat; dies gilt auch dann, wenn die Zahlung später gefordert wird.
 
 4. Für diese Verpflichtungserklärung begründet der/die Unterzeichnete ein Wahldomizil (8) in allen unter Nummer 1 genannten Ländern:
 
-| Land |  | Name und Vorname bzw. Firma und vollständige Anschrift |
-|---|---|---|
+| Land | Name und Vorname oder Firmenbezeichnung sowie vollständige Anschrift |
+|---|---|
 
 Der/Die Unterzeichnete erkennt an, dass alle Förmlichkeiten oder Verfahrensmassnahmen, die diese Verpflichtungserklärung betreffen und an einem der Wahldomizile schriftlich vorgenommen werden, insbesondere Postsendungen und Zustellungen, für ihn/sie verbindlich sind.
 
@@ -5198,16 +5198,16 @@ Der/Die Unterzeichnete verpflichtet sich, die Wahldomizile beizubehalten oder ei
 
 Zollstelle der Sicherheitsleistung
 
-Verpflichtungserklärung des Bürgen genehmigt am ............... für das Zollverfahren mit der Zollanmeldung/Anmeldung zur vorübergehenden Verwahrung Nr. ............... vom ...............(10).
+Verpflichtungserklärung des Bürgen genehmigt am ……………. für das Zollverfahren mit der Zollanmeldung/Anmeldung zur vorübergehenden Verwahrung Nr. …………… vom …………… (10)
 
 (Stempel und Unterschrift)
 
 - (1) Name und Vorname oder Firmenbezeichnung.
 - (2) Vollständige Anschrift.
 - (3) Die Namen der Staaten, in deren Gebiet die Sicherheit nicht verwendet werden darf, sind zu streichen.
-- (4) Bezugnahmen auf das Fürstentum Andorra oder die Republik San Marino gelten nur für Beförderungen im Unionsversandverfahren.
-- (5) Name und Vorname oder Firmenbezeichnung und vollständige Anschrift des Sicherheitsleistenden.
-- (6) Gilt für die anderen Abgaben im Zusammenhang mit der Einfuhr und Ausfuhr der Waren, wenn die Sicherheitsleistung für die Überführung von Waren in das Unionsversandverfahren bzw. das gemeinsame Versandverfahren verwendet wird oder in mehr als einem Mitgliedstaat verwendet werden kann.
+- (4) Bezugnahmen auf das Fürstentum Andorra oder die Republik San Marino gelten nur für Unionsversandverfahren.
+- (5) Name und Vorname oder Firmenbezeichnung und vollständige Anschrift des Bürgen.
+- (6) Gilt für die Abgaben im Zusammenhang mit Einfuhr und Ausfuhr der Waren, wenn die Sicherheitsleistung für die Überführung von Waren in das Unionsversandverfahren bzw. das gemeinsame Versandverfahren verwendet wird oder in mehr als einem Mitgliedstaat verwendet werden kann.
 - (7)
   Anzugeben ist einer der folgenden Zollvorgänge:
   - a) vorübergehende Verwahrung,
@@ -5217,39 +5217,39 @@ Verpflichtungserklärung des Bürgen genehmigt am ............... für das Zollv
   - e) aktive Veredelung,
   - f) Endverwendung,
   - g) Überlassung zum zollrechtlich freien Verkehr mit normaler Zollanmeldung ohne Zahlungsaufschub,
-  - h) Überlassung zum zollrechtlich freien Verkehr mit normaler Zollanmeldung mit Zahlungsaufschub
-  - i) Überlassung zum zollrechtlich freien Verkehr mit nach Artikel 166 der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates vom 9. Oktober 2013 zur Festlegung des Zollkodex der Union (ABl. L 269 vom 10.10.2013, S. 1),
-  - j) Überlassung zum zollrechtlich freien Verkehr mit nach Artikel 182 der Verordnung (EU) Nr. 952/2013,
+  - h) Überlassung zum zollrechtlich freien Verkehr mit normaler Zollanmeldung mit Zahlungsaufschub,
+  - i) Überlassung zum zollrechtlich freien Verkehr mit vereinfachter Zollanmeldung nach Artikel 166 der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates vom 9. Oktober 2013 zur Festlegung des Zollkodex der Union (ABl. L 269 vom 10.10.2013, S. 1),
+  - j) Überlassung zum zollrechtlich freien Verkehr mit Zollanmeldung nach Artikel 182 der Verordnung (EU) Nr. 952/2013,
   - k) vorübergehende Verwendung mit teilweiser Befreiung von den Einfuhrabgaben,
   - l) anderer Zollvorgang – bitte Art des Vorgangs angeben.
-- (8) Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der Bürge in diesem Land einen Zustellungsbevollmächtigten zu benennen; die unter Nummer 4 Unterabsätze 2 und 4 vorgesehenen Anerkenntnisse bzw. Verpflichtungen sind entsprechend zu vereinbaren. Für Rechtsstreitigkeiten aus dieser Sicherheit sind die Gerichte zuständig, in deren Bezirk sich das Wahldomizil oder der Wohnsitz (Sitz) des Bürgen bzw. der Zustellungsbevollmächtigten befindet.
-- (9) Vor seiner Unterschrift muss der/die Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheit in Höhe von ...», wobei er den Betrag in Worten anzugeben hat.
+- (8) Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der Bürge in dem betreffenden Land einen Zustellungsbevollmächtigten zu benennen; die unter Nummer 4 Absätze 2 und 4 vorgesehenen Anerkenntnisse bzw. Verpflichtungen sind entsprechend zu vereinbaren. Für Rechtsstreitigkeiten aus dieser Sicherheit sind die Gerichte zuständig, in deren Bezirk sich das Wahldomizil oder der Wohnsitz (Sitz) des Bürgen bzw. der Zustellungsbevollmächtigten befindet.
+- (9) Vor der Unterschrift muss der/die Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheit in Höhe von ...», wobei der Betrag in Worten anzugeben ist.
 - (10) Von der Zollstelle auszufüllen, bei der die Waren in das Verfahren oder die vorübergehende Verwahrung übergeführt wurden.
 
 Anhang C2 zu Anlage III
 
-# Verpflichtungserklärung des Bürgen – Einzelsicherheit mit Sicherheitstiteln
+# Verpflichtungserklärung des Bürgen — Einzelsicherheit <br>mit Sicherheitstiteln
 
-## I. Sicherheitserklärung des Bürgen
+## I. Verpflichtungserklärung des Bürgen
 
 1. Der/Die Unterzeichnete (1)
 
-mit Wohnsitz in (2)
+mit Wohnsitz (Sitz) in (2)
 
 leistet hiermit bei der Zollstelle der Sicherheitsleistung
 
-selbstschuldnerische Bürgschaft gegenüber der Europäischen Union, bestehend aus dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen Republik, der Republik Kroatien, dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden, dem Vereinigten Königreich Grossbritannien und Nordirland sowie gegenüber der Republik Island, der Republik Nordmazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Fürstentum Andorra und der Republik San Marino (3) für alle Beträge, die der Inhaber des Verfahrens den genannten Ländern an Zöllen und anderen Abgaben im Zusammenhang mit der Einfuhr oder der Ausfuhr der in das Unionsversandverfahren oder gemeinsame Versandverfahren übergeführten Waren schuldet oder schulden wird, wobei sich der/die Unterzeichnete zur Ausstellung von Einzelsicherheitstiteln bis zu einem Höchstbetrag von 10 000 EUR je Sicherheitstitel verpflichtet hat.
+selbstschuldnerische Bürgschaft gegenüber der Europäischen Union (bestehend aus dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen Republik, der Republik Kroatien, dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden), sowie gegenüber der Republik Island, der ehemaligen jugoslawischen Republik Mazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Vereinigten Königreich Grossbritannien und Nordirland, dem Fürstentum Andorra und der Republik San Marino (3) für alle Beträge, die der Inhaber des Verfahrens den genannten Ländern an Zöllen und anderen Abgaben im Zusammenhang mit der Einfuhr oder der Ausfuhr der in das Unionsversandverfahren oder gemeinsame Versandverfahren übergeführten Waren schuldet oder schulden wird, wobei sich der/die Unterzeichnete zur Ausstellung von Einzelsicherheitstiteln bis zu einem Höchstbetrag von 10 000 EUR je Sicherheitstitel verpflichtet hat.
 
-2. Der/Die Unterzeichnete verpflichtet sich, binnen einer Frist von dreissig Tagen nach der ersten schriftlichen Aufforderung durch die zuständigen Behörden der in Nummer 1 genannten Länder die geforderten Beträge bis zu dem angeführten Höchstbetrag von 10 000 EUR je Einzelsicherheitstitel ohne Aufschub zu zahlen, sofern er oder ein anderer Beteiligter vor Ablauf dieser Frist nicht den zuständigen Behörden gegenüber nachgewiesen hat, dass das betreffende Verfahren ordnungsgemäss erledigt wurde.
+2. Der/Die Unterzeichnete verpflichtet sich, binnen einer Frist von dreissig Tagen nach der ersten schriftlichen Aufforderung durch die zuständigen Behörden der in Nummer 1 genannten Länder die geforderten Beträge bis zu dem angeführten Höchstbetrag von 10 000 EUR je Einzelsicherheitstitel ohne Aufschub zu zahlen, sofern nicht er/sie oder ein anderer Beteiligter vor Ablauf dieser Frist den zuständigen Behörden gegenüber nachgewiesen hat, dass das betreffende Verfahren ordnungsgemäss erledigt wurde.
 
 Die zuständigen Behörden können aus für stichhaltig erachteten Gründen auf Antrag des/der Unterzeichneten die Frist von dreissig Tagen nach der schriftlichen Aufforderung, innerhalb welcher der/die Unterzeichnete die geforderten Beträge zu zahlen hat, verlängern. Die sich aus der Gewährung dieser zusätzlichen Frist ergebenden Kosten, insbesondere die Zinsen, sind so zu berechnen, dass sie dem Betrag entsprechen, der hierfür auf dem jeweiligen nationalen Geld- und Kapitalmarkt gefordert wird.
 
-3. Diese Verpflichtungserklärung ist vom Tag ihrer Genehmigung durch die Zollstelle der Sicherheitsleistung an verbindlich. Der/Die Unterzeichnete haftet weiter für die Erfüllung der Schuld, die im Verlauf des Unionsversandverfahrens oder des gemeinsamen Versandverfahrens im Rahmen dieser Verpflichtung entstanden ist, wenn dieses Verfahren vor dem Zeitpunkt des Wirksamwerdens einer Kündigung der Sicherheitsleistung begonnen hat; dies gilt auch dann, wenn die Zahlung später gefordert wird.
+3. Diese Verpflichtungserklärung ist vom Tag ihrer Genehmigung durch die Zollstelle der Sicherheitsleistung an verbindlich. Der/Die Unterzeichnete haftet weiter für die Begleichung der Schuld, die im Verlauf des Unionsversandverfahrens oder des gemeinsamen Versandverfahrens im Rahmen dieser Verpflichtung entstanden ist, wenn dieses Verfahren vor dem Zeitpunkt des Wirksamwerdens einer Kündigung der Sicherheitsleistung begonnen hat; dies gilt auch dann, wenn die Zahlung später gefordert wird.
 
 4. Für diese Verpflichtungserklärung begründet der/die Unterzeichnete ein Wahldomizil (4) in allen unter Nummer 1 genannten Ländern:
 
-| Land |  | Name und Vorname bzw. Firma und vollständige Anschrift |
-|---|---|---|
+| Land | Name und Vorname bzw. Firma und vollständige Anschrift |
+|---|---|
 
 Der/Die Unterzeichnete erkennt an, dass alle Förmlichkeiten oder Verfahrensmassnahmen, die diese Verpflichtungserklärung betreffen und an einem der Wahldomizile schriftlich vorgenommen werden, insbesondere Postsendungen und Zustellungen, für ihn/sie verbindlich sind.
 
@@ -5272,8 +5272,9 @@ Verpflichtungserklärung des Bürgen genehmigt am
 - (1) Name und Vorname oder Firmenbezeichnung.
 - (2) Vollständige Anschrift.
 - (3) Bezugnahmen auf das Fürstentum Andorra oder die Republik San Marino gelten nur für Unionsversandverfahren.
-- (4) Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der Bürge in diesem Land einen Zustellungsbevollmächtigten zu benennen; die unter Nummer 4 Absätze 2 und 4 vorgesehenen Anerkenntnisse bzw. Verpflichtungen sind entsprechend zu vereinbaren. Für Rechtsstreitigkeiten aus dieser Sicherheit sind die Gerichte zuständig, in deren Bezirk sich das Wahldomizil oder der Wohnsitz (Sitz) des Bürgen bzw. der Zustellungsbevollmächtigten befindet.
-- (5) Vor seiner Unterschrift muss der/die Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheitsleistung».
+- (4) Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der Bürge in dem betreffenden Land einen Zustellungsbevollmächtigten zu benennen; die unter Nummer 4 Absätze 2 und 4 vorgesehenen Anerkenntnisse bzw. Verpflichtungen sind entsprechend zu vereinbaren. Für Rechtsstreitigkeiten aus dieser Sicherheit sind die Gerichte zuständig, in deren Bezirk sich das Wahldomizil oder der Wohnsitz (Sitz) des Bürgen bzw. der Zustellungsbevollmächtigten befindet.
+- (5) Vor der Unterschrift muss der/die Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheit».
+- [tab]
 
 Anhang C3 zu Anlage III
 
@@ -5293,7 +5294,7 @@ Anhang C4 zu Anlage III
 
 # Verpflichtungserklärung des Bürgen – Gesamtsicherheit
 
-## I. Sicherheitserklärung des Bürgen
+## I. Verpflichtungserklärung des Bürgen
 
 1. Der/Die Unterzeichnete (1)
 
@@ -5303,46 +5304,48 @@ leistet hiermit bei der Zollstelle der Sicherheitsleistung
 
 bis zu einem Höchstbetrag von
 
-selbstschuldnerische Bürgschaft gegenüber der Europäischen Union (bestehend aus dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, Irland, der Hellenischen Republik, dem Königreich Spanien, der Französischen Republik, der Republik Kroatien, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden, dem Vereinigten Königreich Grossbritannien und Nordirland) sowie gegenüber der Republik Island, der Republik Nordmazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei (3), dem Fürstentum Andorra und der Republik San Marino (4) für alle Beträge, die der/die Sicherheitsleistende (5) .................. den genannten Ländern an Zöllen und anderen Abgaben (6) schuldet oder schulden wird, die für die Waren entstanden sind oder möglicherweise entstehen, die den unter Nummer 1a und/oder 1b aufgeführten Zollvorgängen unterliegen.
+selbstschuldnerische Bürgschaft gegenüber der Europäischen Union (bestehend aus dem Königreich Belgien, der Republik Bulgarien, der Tschechischen Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik Estland, der Hellenischen Republik, der Republik Kroatien, dem Königreich Spanien, der Französischen Republik, Irland, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der Republik Litauen, dem Grossherzogtum Luxemburg, Ungarn, der Republik Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden), sowie gegenüber der Republik Island, der ehemaligen jugoslawischen Republik Mazedonien, dem Königreich Norwegen, der Republik Serbien, der Schweizerischen Eidgenossenschaft, der Republik Türkei, dem Vereinigten Königreich Grossbritannien und Nordirland (3), dem Fürstentum Andorra und der Republik San Marino (4) für alle Beträge, die der Bürge (5)
+
+den genannten Ländern an Zöllen und anderen Abgaben (6) schuldet oder schulden wird, die für die Waren entstanden sind oder möglicherweise entstehen, die den unter Nummer 1a und/oder 1b aufgeführten Zollvorgängen unterliegen.
 
 Der Höchstbetrag der Sicherheitsleistung setzt sich zusammen aus einem Betrag in Höhe von
 
-- a) der 100/50/30 Prozent (7) des Teils des Referenzbetrages ausmacht, der sich aus einem Zollschuldbetrag und anderen möglicherweise entstehenden Abgaben zusammensetzt und der Summe der unter Nummer 1a aufgeführten Beträge entspricht,
+- a) der 100/50/30 % (7) des Teils des Referenzbetrages ausmacht, der sich aus einem Zollschuldbetrag und anderen möglicherweise entstehenden Abgaben zusammensetzt und der Summe der unter Nummer 1a aufgeführten Beträge entspricht,
 - und
-- b) der 100/30 Prozent (8) des Teils des Referenzbetrages ausmacht, der sich aus einem Zollschuldbetrag und anderen möglicherweise entstehenden Abgaben zusammensetzt und der Summe der unter Nummer 1b aufgeführten Beträge entspricht.
+- b) der 100/30 % (7) des Teils des Referenzbetrages ausmacht, der sich aus einem Zollschuldbetrag und anderen möglicherweise entstehenden Abgaben zusammensetzt und der Summe der unter Nummer 1b aufgeführten Beträge entspricht.
 
-(1a) Die nachstehend für die einzelnen Vorgänge aufgeführten Beträge bilden den Teil des Referenzbetrages, der einem Zollschuldbetrag und gegebenenfalls anderen möglicherweise entstehenden Abgaben entspricht (9):
+(1a) Die nachstehend für die einzelnen Vorgänge aufgeführten Beträge bilden den Teil des Referenzbetrages, der einem Zollschuldbetrag und gegebenenfalls anderen möglicherweise entstehenden Abgaben entspricht (8):
 
 - a) vorübergehende Verwahrung – ...,
 - b) Unionsversandverfahren/gemeinsames Versandverfahren – ...,
-- c) Zolllagerverfahren – ...,
+- c) Zolllagerverfahren – …,
 - d) vorübergehende Verwendung mit vollständiger Befreiung von den Einfuhrabgaben – ...,
 - e) aktive Veredelung – ...,
-- f) Endverwendung – ...,
+- f) Endverwendung – ... (9),
 - g) anderer Zollvorgang – bitte Art des Vorgangs angeben – ....
 
-(1b) Die nachstehend für die einzelnen Vorgänge aufgeführten Beträge bilden den Teil des Referenzbetrages, der einem Zollschuldbetrag und gegebenenfalls anderen entstandenen Abgaben entspricht (10):
+(1b) Die nachstehend für die einzelnen Vorgänge aufgeführten Beträge bilden den Teil des Referenzbetrages, der einem Zollschuldbetrag und gegebenenfalls anderen entstandenen Abgaben entspricht (8):
 
 - a) Überlassung zum zollrechtlich freien Verkehr mit normaler Zollanmeldung ohne Zahlungsaufschub – ...,
 - b) Überlassung zum zollrechtlich freien Verkehr mit normaler Zollanmeldung mit Zahlungsaufschub – ...,
-- c) Überlassung zum zollrechtlich freien Verkehr mit nach Artikel 166 der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates zur Festlegung des Zollkodex der Union- ...,
-- d) Überlassung zum zollrechtlich freien Verkehr mit nach Artikel 182 der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates zur Festlegung des Zollkodex der Union – ...,
+- c) Überlassung zum zollrechtlich freien Verkehr mit vereinfachter Zollanmeldung nach Artikel 166 der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates vom 9. Oktober 2013 zur Festlegung des Zollkodex der Union – ...,
+- d) Überlassung zum zollrechtlich freien Verkehr mit vereinfachter Zollanmeldung nach Artikel 182 der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates vom 9. Oktober 2013 zur Festlegung des Zollkodex der Union – ...,
 - e) vorübergehende Verwendung mit teilweiser Befreiung von den Einfuhrabgaben – ...,
-- f) Endverwendung – ... (11),
+- f) Endverwendung – ... (9),
 - g) anderer Zollvorgang – bitte Art des Vorgangs angeben – ....
 
-2. Der/Die Unterzeichnete verpflichtet sich, binnen einer Frist von dreissig Tagen nach der ersten schriftlichen Aufforderung durch die zuständigen Behörden der unter Nummer 1 genannten Staaten die geforderten Beträge bis zu dem angeführten Höchstbetrag ohne Aufschub zu zahlen, sofern er oder ein anderer Beteiligter vor Ablauf dieser Frist den Zollbehörden gegenüber nicht nachgewiesen hat, dass das besondere Verfahren (mit Ausnahme der Endverwendung) erledigt, die zollamtliche Überwachung der Waren in der Endverwendung oder die vorübergehende Verwahrung ordnungsgemäss beendet oder bei anderen Zollvorgängen als besonderen Verfahren der Status der Waren geregelt wurde.
+2. Der/Die Unterzeichnete verpflichtet sich, binnen einer Frist von dreissig Tagen nach der ersten schriftlichen Aufforderung durch die zuständigen Behörden der unter Nummer 1 genannten Staaten die geforderten Beträge bis zu dem angeführten Höchstbetrag ohne Aufschub zu zahlen, sofern nicht er/sie oder ein anderer Beteiligter vor Ablauf dieser Frist den Zollbehörden gegenüber nachgewiesen hat, dass das besondere Verfahren (mit Ausnahme der Endverwendung) erledigt, die zollamtliche Überwachung der Waren in der Endverwendung oder die vorübergehende Verwahrung ordnungsgemäss beendet oder bei anderen Zollvorgängen als besonderen Verfahren der Status der Waren geregelt wurde.
 
 Die zuständigen Behörden können aus für stichhaltig erachteten Gründen auf Antrag des/der Unterzeichneten die Frist von dreissig Tagen nach der schriftlichen Aufforderung, innerhalb welcher der/die Unterzeichnete die geforderten Beträge zu zahlen hat, verlängern. Die sich aus der Gewährung dieser zusätzlichen Frist ergebenden Kosten, insbesondere die Zinsen, sind so zu berechnen, dass sie dem Betrag entsprechen, der hierfür auf dem jeweiligen nationalen Geld- und Kapitalmarkt gefordert wird.
 
-Dieser Betrag kann nur dann um die Beträge, die aufgrund der Verpflichtungserklärung bereits bezahlt worden sind, vermindert werden, wenn der/die Unterzeichnete zur Erfüllung einer Schuld aufgefordert wird, die im Rahmen eines Zollvorgangs entstanden ist, der vor Eingang der vorhergehenden Zahlungsaufforderung oder innerhalb von dreissig Tagen danach begonnen hat.
+Dieser Betrag kann um die Beträge, die aufgrund der Verpflichtungserklärung bereits bezahlt worden sind, nur dann vermindert werden, wenn der/die Unterzeichnete zur Begleichung einer Schuld aufgefordert wird, die im Rahmen eines Zollvorgangs entstanden ist, der vor Eingang der vorhergehenden Zahlungsaufforderung oder innerhalb von dreissig Tagen danach begonnen hat.
 
-3. Diese Verpflichtungserklärung ist vom Tag ihrer Genehmigung durch die Zollstelle der Sicherheitsleistung an verbindlich. Der/Die Unterzeichnete haftet weiter für die Erfüllung der Schuld, die im Verlauf des Zollvorgangs im Rahmen dieser Verpflichtung entstanden ist, wenn dieser Vorgang vor dem Zeitpunkt des Wirksamwerdens einer Kündigung der Sicherheit begonnen hat; dies gilt auch dann, wenn die Zahlung später gefordert wird.
+3. Diese Verpflichtungserklärung ist vom Tag ihrer Genehmigung durch die Zollstelle der Sicherheitsleistung an verbindlich. Der/Die Unterzeichnete haftet weiter für die Begleichung der Schuld, die im Verlauf des Zollvorgangs im Rahmen dieser Verpflichtung entstanden ist, wenn dieser Vorgang vor dem Zeitpunkt des Wirksamwerdens einer Kündigung der Sicherheit begonnen hat; dies gilt auch dann, wenn die Zahlung später gefordert wird.
 
-4. Für diese Verpflichtungserklärung begründet der/die Unterzeichnete ein Wahldomizil (12) in allen unter Nummer 1 genannten Ländern:
+4. Für diese Verpflichtungserklärung begründet der/die Unterzeichnete ein Wahldomizil (10) in allen unter Nummer 1 genannten Ländern:
 
-| Land |  | Name und Vorname bzw. Firma und vollständige Anschrift |
-|---|---|---|
+| Land | Name und Vorname bzw. Firma und vollständige Anschrift |
+|---|---|
 
 Der/Die Unterzeichnete erkennt an, dass alle Förmlichkeiten oder Verfahrensmassnahmen, die diese Verpflichtungserklärung betreffen und an einem der Wahldomizile schriftlich vorgenommen werden, insbesondere Postsendungen und Zustellungen, für ihn/sie verbindlich sind.
 
@@ -5352,7 +5355,7 @@ Der/Die Unterzeichnete verpflichtet sich, die Wahldomizile beizubehalten oder ei
 
 (Ort) , den
 
-(Unterschrift) (13)
+(Unterschrift) (11)
 
 ## II. Genehmigung durch die Zollstelle der Sicherheitsleistung
 
@@ -5366,15 +5369,14 @@ Verpflichtungserklärung des Bürgen genehmigt am
 - (2) Vollständige Anschrift.
 - (3) Die Namen der Länder, in deren Gebiet die Sicherheit nicht verwendet werden darf, sind zu streichen.
 - (4) Bezugnahmen auf das Fürstentum Andorra oder die Republik San Marino gelten nur für Unionsversandverfahren.
-- (5) Name und Vorname oder Firmenbezeichnung und vollständige Anschrift des Sicherheitsleistenden.
+- (5) Name und Vorname oder Firmenbezeichnung und vollständige Anschrift des Bürgen.
 - (6) Gilt für die anderen Abgaben im Zusammenhang mit der Einfuhr und Ausfuhr der Waren, wenn die Sicherheitsleistung für die Überführung von Waren in das Unionsversandverfahren bzw. das gemeinsame Versandverfahren verwendet wird oder in mehr als einem Mitgliedstaat oder einer Vertragspartei verwendet werden kann.
 - (7) Nichtzutreffendes streichen.
-- (8) Nichtzutreffendes streichen.
-- (9) Andere Verfahren als das gemeinsame Versandverfahren gelten ausschliesslich in der Union.
-- (10) Andere Verfahren als das gemeinsame Versandverfahren gelten ausschliesslich in der Union.
-- (11) Für Beträge, die in einer Zollanmeldung für die zur Endverwendung angemeldeten Waren angegeben wurden.
-- (12) Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der Bürge in diesem Land einen Zustellungsbevollmächtigten zu benennen; die unter Nummer 4 Unterabsätze 2 und 4 vorgesehenen Anerkenntnisse bzw. Verpflichtungen sind entsprechend zu vereinbaren. Für Rechtsstreitigkeiten aus dieser Sicherheit sind die Gerichte zuständig, in deren Bezirk sich das Wahldomizil oder der Wohnsitz (Sitz) des Bürgen bzw. der Zustellungsbevollmächtigten befindet.
-- (13) Vor seiner Unterschrift muss der/die Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheit in Höhe von ...», wobei er den Betrag in Worten anzugeben hat.
+- (8) Andere Verfahren als das gemeinsame Versandverfahren gelten ausschliesslich in der Union.
+- (9) Für Beträge, die in einer Zollanmeldung für die zur Endverwendung angemeldeten Waren angegeben wurden.
+- (10) Sehen die Rechtsvorschriften eines dieser Länder ein Wahldomizil nicht vor, so hat der Bürge in dem betreffenden Land einen Zustellungsbevollmächtigten zu benennen; die unter Nummer 4 Absätze 2 und 4 vorgesehenen Anerkenntnisse bzw. Verpflichtungen sind entsprechend zu vereinbaren. Für Rechtsstreitigkeiten aus dieser Sicherheit sind die Gerichte zuständig, in deren Bezirk sich das Wahldomizil oder der Wohnsitz (Sitz) des Bürgen bzw. der Zustellungsbevollmächtigten befindet.
+- (11) Vor der Unterschrift muss der/die Unterzeichnete handschriftlich vermerken: «Für die Übernahme der Sicherheit in Höhe von ...», wobei der Betrag in Worten anzugeben ist.
+- [tab]
 
 Anhang C5 zu Anlage III
 
@@ -5388,7 +5390,7 @@ Anhang C5 zu Anlage III
 | 4. Bürge (Name und Vorname oder Firmenbezeichnung sowie vollständige Anschrift) |  |  |  |  |
 | 5. Zollstelle der Sicherheitsleistung (Kennnummer) |  |  |  |  |
 | 6. Referenzbetrag Währungscode | in Ziffern | in Worten |  |  |
-| 7. Die Zollstelle der Sicherheitsleistung bescheinigt, dass der oben genannte Inhaber des Verfahrens eine Gesamtsicherheit geleistet hat, die für Unionsversandverfahren/gemeinsame Versandverfahren in den nachstehenden Zollgebieten gültig ist, deren Namen nicht gestrichen sind: EUROPÄISCHE UNION, ISLAND – DIE REPUBLIK NORDMAZEDONIEN – NORWEGEN – SERBIEN – SCHWEIZ – TÜRKEI – ANDORRA<sup>(</sup>*<sup>)</sup> – <br>SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 7. Die Zollstelle der Sicherheitsleistung bescheinigt, dass der oben genannte Inhaber des Verfahrens eine Gesamtsicherheit geleistet hat, die für Unionsversandverfahren/gemeinsame Versandverfahren in den nachstehenden Zollgebieten gültig ist, deren Namen nicht gestrichen sind: EUROPÄISCHE UNION, ISLAND – DIE REPUBLIK NORDMAZEDONIEN – NORWEGEN – SERBIEN – SCHWEIZ – TÜRKEI – VEREINIGTES KÖNIGREICH – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 8. Besondere Vermerke |  |  |  |  |
 | 9. Gültigkeit verlängert bis einschliesslich TT/MM/JJ (Ort) , den (Unterschrift und Stempel der Zollstelle der Sicherheitsleistung) | (Ort) , den (Unterschrift und Stempel der Zollstelle der Sicherheitsleistung) |  |  |  |
 
@@ -5414,7 +5416,7 @@ Anhang C6 zu Anlage III
 | 3. Inhaber des Verfahrens (Name und Vorname oder Firmenbezeichnung sowie vollständige Anschrift) |  |  |  |  |
 | 4. Zollstelle der Sicherheitsleistung (Kennnummer) |  |  |  |  |
 | 5. Referenzbetrag Währungscode | in Ziffern | in Worten |  |  |
-| 6. Die Zollstelle der Sicherheitsleistung bescheinigt, dass dem oben genannten Inhaber des Verfahrens für die von ihm durchgeführten Unionsversandverfahren/gemeinsamen Versandverfahren in den nachstehenden Zollgebieten, deren Namen nicht gestrichen sind, eine Befreiung von der Sicherheitsleistung bewilligt wurde: EUROPÄISCHE UNION, ISLAND, DIE REPUBLIK NORDMAZEDONIEN, NORWEGEN, SERBIEN, SCHWEIZ, TÜRKEI, ANDORRA<sup>(</sup>*<sup>)</sup>, <br>SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 6. Die Zollstelle der Sicherheitsleistung bescheinigt, dass dem oben genannten Inhaber des Verfahrens für die von ihm durchgeführten Unionsversandverfahren/gemeinsamen Versandverfahren in den nachstehenden Zollgebieten, deren Namen nicht gestrichen sind, eine Befreiung von der Sicherheitsleistung bewilligt wurde: EUROPÄISCHE UNION, ISLAND, DIE REPUBLIK NORDMAZEDONIEN, NORWEGEN, SERBIEN, SCHWEIZ, TÜRKEI, VEREINIGTES KÖNIGREICH, ANDORRA<sup>(</sup>*<sup>)</sup>, SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 7. Besondere Vermerke |  |  |  |  |
 | 8. Gültigkeit verlängert bis einschliesslich TT/MM/JJ (Ort) , den (Unterschrift und Stempel der Zollstelle der Sicherheitsleistung) | (Ort) , den (Unterschrift und Stempel der Zollstelle der Sicherheitsleistung) |  |  |  |
 
@@ -6322,7 +6324,7 @@ Falls zutreffend ist bei Containern gemäss ISO-Norm Nr. 6346 die vom Bureau Int
 
 Bei Wechselbehältern und Sattelanhängern ist der durch die europäische Norm EN 13044 eingeführte ILU-Code (Code zur Identifizierung intermodaler Ladeeinheiten) zu verwenden.
 
-Anhang B3a zu Anlage IIIa
+Anhang B3a zu Anlage III
 
 # Formate und Codes der gemeinsamen Datenanforderungen für T2L/T2LF als Nachweise des zollrechtlichen Status von Unionswaren
 
