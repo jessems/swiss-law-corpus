@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "221.315"
 title: "LOI sur l'utilisation d'une formule officielle au changement de locataire"
 lang: "fr"
-version: "1993-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/81185157-1d22-4c6e-aa05-d20a6a2aebfc/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/221.315?id=5d4f9937-dd1b-497e-a4c4-780a0191859c"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20176"
 format: "portal-html"
 ---
@@ -37,13 +37,13 @@ du 7 mars 1993
 
 ###### Art. 4[^2]
 
-<sup>1</sup> Il y a pénurie au sens de la présente loi lorsque le taux de logements vacants offerts en location, établi pour l'ensemble du canton, est inférieur à 1,5 % du parc locatif.
+<sup>1</sup> La pénurie au sens de la présente loi est définie conformément à l'article 2 de la loi sur la préservation et la promotion du parc locatif (LPPPL)[^3].
 
 ###### Art. 5
 
 <sup>1</sup> Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-[^1]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^1]: Code des obligations du 30 mars 1911, RS 220
 [^2]: Historique: Modif. 1 du 22.09.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
 [^3]: Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
-[^4]: Code des obligations du 30 mars 1911, RS 220
+[^4]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
