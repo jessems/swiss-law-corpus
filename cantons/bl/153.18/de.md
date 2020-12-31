@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.18"
 title: "Verordnung über die Vergütung von Mandaten an unselbständig Erwerbende"
 lang: "de"
-version: "2020-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.18/versions/2695/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.18/versions/2763/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3890"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Vergütung von Mandaten an unselbständig Erwerbende
 
-Vom 12.03.2013 (Stand 01.01.2020)
+Vom 12.03.2013 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -127,7 +127,7 @@ beschliesst:
 
 ###### § 18 Weinlesekontrolle
 
-<sup>1</sup> Die Kontrolltätigkeit wird im Stundenlohn gemäss Lohnklasse 20, Erfahrungsstufe 9, entschädigt.
+<sup>1</sup> Die Kontrolltätigkeit wird im Stundenlohn im Lohnband 20, Erfahrungswert 9, entschädigt. \*
 
 ###### § 19 Wartungsbeauftragte Lokale Anlagen (ARA)
 
@@ -143,7 +143,7 @@ beschliesst:
 
 <sup>1</sup> Die Expertentätigkeit wird an der Sekundarstufe II nach effektivem Zeitaufwand im Stundenlohn vergütet.
 
-<sup>2</sup> Für nicht im Dienste des Kantons stehende Expertinnen und Experten bestimmt sich der Stundenlohn bei Maturitätsprüfungen, Diplomprüfungen sowie für Berufsmaturitätsprüfungen aufgrund der Lohnklasse der Hauptfunktion für wissenschaftliche Fächer und Erfahrungsstufe 7.
+<sup>2</sup> Für nicht im Dienste des Kantons stehende Expertinnen und Experten bestimmt sich der Stundenlohn bei Maturitätsprüfungen, Diplomprüfungen sowie für Berufsmaturitätsprüfungen aufgrund des Lohnbands der Hauptfunktion für wissenschaftliche Fächer und Erfahrungswert 7. \*
 
 <sup>3</sup> Für nicht im Dienste des Kantons stehende Expertinnen und Experten bestimmt sich die Vergütung für die Mitarbeit bei den Qualifikationsverfahren (Teil- und Lehrabschlussprüfungen) der beruflichen Grundbildung wie folgt: \*
 
@@ -154,7 +154,7 @@ beschliesst:
 
 ###### § 22 Spezielle Tätigkeiten Sekundarstufe II
 
-<sup>1</sup> Die organisatorische Leitung der Orientierungsarbeiten (11. Schuljahr) an den Gymnasien des Kantons Basel-Landschaft wird im Stundenlohn gemäss Lohnklasse 13, Erfahrungsstufe 8, vergütet.
+<sup>1</sup> Die organisatorische Leitung der Orientierungsarbeiten (11. Schuljahr) an den Gymnasien des Kantons Basel-Landschaft wird gemäss Lohnband 13, Erfahrungswert 8, vergütet. \*
 
 ###### § 23 Referate an Schulen
 
@@ -188,7 +188,7 @@ beschliesst:
 
 ###### § 25 Fachunterricht Bio-Intensivwoche
 
-<sup>1</sup> Die Vergütungen von externen Expertinnen und Experten erfolgt im Stundenlohn gemäss Lohnklasse 10, Erfahrungsstufe 10.
+<sup>1</sup> Die Vergütungen von externen Expertinnen und Experten erfolgt im Stundenlohn gemäss Lohnband 10, Erfahrungswert 10. \*
 
 ###### § 26 Betreuung von Lehrkräften an den Schulen
 
@@ -309,15 +309,23 @@ GS 38.0081
 | 10.03.2020 | 01.01.2020 | § 30 Abs. 1, Bst. j., 1. | geändert | GS 2020.021 |
 | 10.03.2020 | 01.01.2020 | § 30 Abs. 1, Bst. j., 2. | geändert | GS 2020.021 |
 | 10.03.2020 | 01.01.2020 | § 30 Abs. 1, Bst. k., 1. | geändert | GS 2020.021 |
+| 10.11.2020 | 01.01.2021 | § 18 Abs. 1 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 21 Abs. 2 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 22 Abs. 1 | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 25 Abs. 1 | geändert | GS 2020.087 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 12.03.2013 | 01.06.2013 | Erstfassung | GS 38.0081 |
+| § 18 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
+| § 21 Abs. 2 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 21 Abs. 3 | 14.05.2019 | 01.01.2019 | geändert | GS 2019.023 |
 | § 21 Abs. 3, Bst. a. | 14.05.2019 | 01.01.2019 | eingefügt | GS 2019.023 |
 | § 21 Abs. 3, Bst. b. | 14.05.2019 | 01.01.2019 | eingefügt | GS 2019.023 |
+| § 22 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
+| § 25 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 27 | 04.06.2013 | 01.06.2013 | aufgehoben | GS 38.133 |
 | § 30 Abs. 1, Bst. h., 1. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
 | § 30 Abs. 1, Bst. h., 3. | 10.03.2020 | 01.01.2020 | geändert | GS 2020.021 |
