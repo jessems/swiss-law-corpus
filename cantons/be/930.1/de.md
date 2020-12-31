@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "930.1"
 title: "Gesetz über Handel und Gewerbe"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/100066/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/202029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19534"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über Handel und Gewerbe (HGG)
-vom 04.11.1992 (Stand 01.01.2019)
+vom 04.11.1992 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Bern,
 In Ausführung von Artikel 37 der Kantonsverfassung 1), gestützt auf Artikel 907
@@ -27,11 +27,10 @@ beschliesst:
 1 Zweck und Geltungsbereich
 Art. 1
 1
-Dieses Gesetz regelt die Grundsätze für Handel und Gewerbe sowie für die
-Erhebung einer kantonalen Bruttospielertragsabgabe für Kursäle. *
+Dieses Gesetz regelt die Grundsätze für Handel und Gewerbe. *
 2
 
-Ihm unterstehen selbständige dauernde oder gelegentliche privatwirtschaftliche Erwerbstätigkeiten mit Einschluss der gewerblichen Betriebe von öffentlichrechtlichen Körperschaften.
+Ihm unterstehen selbständige dauernde oder gelegentliche privatwirtschaftliche Erwerbstätigkeiten mit Einschluss der gewerblichen Betriebe von öffentlich-rechtlichen Körperschaften. *
 3
 
 Das Bundesrecht sowie kantonale Erlasse über einzelne Gewerbe und Berufe
@@ -39,7 +38,7 @@ bleiben vorbehalten.
 
 2 Ausübung gewerblicher Tätigkeiten *
 Art. 2
-Grundsatz
+*
 1
 Gewerbliche Tätigkeiten können grundsätzlich ohne Einschränkungen ausgeübt werden. *
 
@@ -77,19 +76,11 @@ Art. 3
 Bewilligungspflicht *
 1
 Bewilligungspflichtig sind
-a*
+a* …
 b
-c*
-d*
-
-…
 das Halten und Führen von Taxis,
+c–h *
 …
-der Betrieb von Geschicklichkeitsspielautomaten gemäss der eidgenössischen Spielbankengesetzgebung und von Unterhaltungsautomaten,
-e* …
-f* …
-g* …
-h* …
 i * das Gewähren und Vermitteln von Konsumkrediten, soweit dies das KKG
 vorsieht,
 k * der Betrieb des Pfandleihgewerbes.
@@ -117,21 +108,19 @@ c
 Strafregisterauszug,
 Betreibungsregisterauszug,
 Versicherungsnachweis.
-3
+3–4
 …*
-
-3
-4
-
-930.1
-…*
-
 Art. 5
 Widerruf
 1
 Die Bewilligungsbehörde widerruft eine Bewilligung, wenn sich nachträglich
 erweist, dass die Voraussetzungen zur Erteilung nicht vorhanden gewesen
 sind.
+
+3
+
+930.1
+
 Art. 6
 Entzug
 1
@@ -174,10 +163,6 @@ die Verwertung des Pfandgegenstands regeln.
 Der Höchstzinssatz darf den Zinssatz des Bundes für Konsumkredite nicht
 übersteigen.
 
-930.1
-
-4
-
 3 Ladenöffnungszeiten *
 Art. 9 *
 Geltungsbereich
@@ -185,12 +170,16 @@ Geltungsbereich
 Die nachfolgenden Bestimmungen gelten für Detailverkaufsgeschäfte und
 Verkaufsstände.
 2
+3
 
 Sie gelten nicht für Apotheken, Ausstellungen, Galerien und Veranstaltungen.
 
-3
-
 Für Imbissstände und den Verkauf von Speisen und Getränken durch Hauslieferdienste gelten die Öffnungszeiten für Gastgewerbebetriebe.
+
+930.1
+
+4
+
 Art. 10 *
 Öffnungszeiten
 1
@@ -233,10 +222,6 @@ Art. 11a *
 
 …
 
-5
-
-930.1
-
 Art. 12
 Öffnungszeiten in Tourismusorten *
 1
@@ -251,6 +236,14 @@ Verhältnis zum Arbeitsgesetz
 1
 Die Bestimmungen der Bundesgesetzgebung über die Arbeit in Industrie,
 Gewerbe und Handel bleiben vorbehalten.
+1)
+
+Durch die Redaktionskommission am 7. Juli 2006 in Anwendung von Artikel 26 des Publikati onsgesetzes berichtigt.
+
+5
+
+930.1
+
 Art. 14 *
 Vollzug
 1
@@ -261,11 +254,7 @@ Die zuständige Stelle kann befristete Ausnahmen von den Öffnungszeiten bewilli
 3
 
 Sie kann ein Detailverkaufsgeschäft oder einen Verkaufsstand bis zu drei Monaten schliessen, wenn die Öffnungszeiten wiederholt missachtet worden sind.
-Art. 14a *
-
-…
-
-Art. 14b *
+Art. 14a–14b *
 
 …*
 
@@ -283,25 +272,15 @@ an und in öffentlichen Gebäuden.
 2
 An öffentlichen Anlässen ist die Werbung verboten
 a
-b
-
-1)
 
 für Tabak und für alkoholische Getränke mit mehr als 15 Volumenprozent
 Alkohol, wenn Kinder oder Jugendliche unter 18 Jahren teilnehmen können, und darüber hinaus
+b
 für alkoholische Getränke mit weniger als 15 Volumenprozent Alkohol,
 wenn hauptsächlich Kinder oder Jugendliche unter 18 Jahren am Anlass
 teilnehmen.
-
-Durch die Redaktionskommission am 7. Juli 2006 in Anwendung von Artikel 26 des Publikati onsgesetzes berichtigt.
-
-930.1
 3
-
-6
-
 Vom Verbot ausgenommen sind
-
 a
 b
 c
@@ -322,6 +301,11 @@ Jahren sind verboten.
 
 Das Verkaufspersonal überprüft das Alter der Kundinnen und Kunden. Es
 kann dazu einen Ausweis verlangen.
+
+930.1
+
+6
+
 Art. 17 *
 Automaten
 1
@@ -349,11 +333,6 @@ Art. 20 *
 Gemeinden
 1
 Die Gemeinden vollziehen die öffentlichrechtlichen Bestimmungen der Bundesgesetzgebung gegen den unlauteren Wettbewerb über die Preisbekanntgabe.
-
-7
-
-930.1
-
 Art. 21
 Zuständige Stelle *
 1
@@ -366,11 +345,7 @@ die Beratung von Gemeinden und Privaten,
 die Aufsicht über den Vollzug und
 der Verkehr mit dem Bund und andern Kantonen.
 
-Art. 22 *
-
-…
-
-Art. 23 *
+Art. 22–23 *
 
 …
 
@@ -382,37 +357,14 @@ Die Gemeinden können an bestimmten Tagen Jahr-, Monats- und Wochenmärkte zulas
 
 Sie können Vorschriften über den Marktverkehr erlassen.
 
-6a Anteil an der eidgenössischen Spielbankenabgabe *
-Art. 24a *
-1
-Der Kanton erhebt eine Abgabe auf dem Bruttospielertrag der Glücksspiele
-und Glückspielautomaten der Kursäle im Sinne der eidgenössischen Spielbankengesetzgebung.
-2
-
-Die Abgabe beträgt 40 Prozent des Gesamtbetrages der dem Bund gemäss
-Spielbankengesetz auf dem Bruttospielertrag zustehenden Spielbankenabgabe.
-3
-
-Abgabepflichtig ist die Betreiberin oder der Betreiber der Spielbank.
-
-4
-
-Der Regierungsrat regelt Veranlagung und Bezug der kantonalen Abgabe
-durch Verordnung, falls dies nicht der eidgenössischen Spielbankenkommisssion übertragen wird.
-5
-
-Von der Kantonsabgabe werden zugewiesen *
-
-a*
-b*
-
-der Standortgemeinde 10 bis 20 Prozent,
-dem Fonds für Suchtprobleme der Gesundheits- und Fürsorgedirektion
-höchstens 20 Prozent.
+7
 
 930.1
 
-8
+6a … *
+Art. 24a *
+
+…
 
 7 Vollzug und Rechtspflege
 Art. 25
@@ -429,7 +381,7 @@ Beschwerde
 Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes
 über die Verwaltungsrechtspflege.
 Art. 28 *
-Gebühren und Abgaben
+Gebühren *
 1
 Die kantonalen Amtsstellen erheben für Bewilligungen und besondere Dienstleistungen nach diesem Gesetz kostendeckende Gebühren.
 2
@@ -440,24 +392,8 @@ b
 
 es im kantonalen Recht ausdrücklich vorgesehen ist oder
 sie dies in einem Reglement vorgesehen haben.
-3
-Für jeden bewilligungspflichtigen Automaten erhebt die Bewilligungsbehörde
-bei der Bewilligungsinhaberin oder dem Bewilligungsinhaber eine jährliche Abgabe. *
-4
-
-a
-b
-c
-
-Die Abgabe beträgt für *
-Unterhaltungsautomaten:
-Geschicklichkeitsspielautomaten mit Jetongewinn:
-Geschicklichkeitsspielautomaten mit Geldgewinn:
-
-CHF 250 bis 1000
-CHF 250 bis 1000
-CHF 1000 bis 7000
-
+3–4
+…*
 Art. 29
 Strafbestimmungen
 1
@@ -470,24 +406,17 @@ c * das Verbot oder die Einschränkung einer Tätigkeit nach diesem Gesetz
 missachtet.
 2
 Bei Widerhandlung gegen die Bestimmungen über Beschränkungen des Handels mit Tabak sowie mit alkoholischen Getränken beträgt die Busse mindestens 200 Franken. *
-
-9
 3
 
-930.1
 …*
 
-Art. 30 *
+Art. 30–32 *
 
 …
 
-Art. 31 *
+930.1
 
-…
-
-Art. 32 *
-
-…
+8
 
 8 Übergangs- und Schlussbestimmungen
 Art. 33
@@ -525,13 +454,15 @@ Die Bestimmung von Artikel 11 Absatz 1 Buchstabe d bedarf hinsichtlich der
 Erfahrungen während vier Geltungsjahren seit Inkrafttreten einer Evaluation.
 Der Regierungsrat stellt dem Grossen Rat gemeinsam mit dem Evaluationsbericht Antrag auf eine unbefristete Weitergeltung oder Aufhebung.
 
-930.1
 Bern, 4. November 1992
 
-10
 Im Namen des Grossen Rates
 Die Präsidentin: Zbinden
 Der Staatsschreiber: Nuspliger
+
+9
+
+930.1
 
 RRB Nr. 1945 vom 19. Mai 1993:
 Inkraftsetzung auf den 1. Juli 1993.1)
@@ -540,9 +471,9 @@ Inkraftsetzung auf den 1. Juli 1993.1)
 
 Artikel 3 Absatz 1 Bst. i, Artikel 15–19 Inkraftsetzung 1.4.1995 (RRB 195 vom 25.1.1995).
 
-11
-
 930.1
+
+10
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -765,7 +696,7 @@ BAG-Fundstelle
 06-131
 06-131
 
-930.1
+11
 Beschluss
 12.06.2006
 12.06.2006
@@ -795,8 +726,17 @@ Beschluss
 13.06.2018
 13.06.2018
 13.06.2018
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
-12
+930.1
 Inkrafttreten
 01.01.2007
 01.01.2010
@@ -826,6 +766,15 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Art. 16
@@ -856,6 +805,15 @@ Art. T1-1
 Art. 24a Abs. 5
 Art. 24a Abs. 5, a
 Art. 24a Abs. 5, b
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2
+Art. 3 Abs. 1, d
+Titel 6a
+Art. 24a
+Art. 28
+Art. 28 Abs. 3
+Art. 28 Abs. 4
 
 Änderung
 geändert
@@ -886,6 +844,15 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 06-131
@@ -916,10 +883,19 @@ BAG-Fundstelle
 18-089
 18-089
 18-089
-
-13
+20-115
+20-115
+20-115
+20-115
+20-115
+20-115
+20-115
+20-115
+20-115
 
 930.1
+
+12
 
 Änderungstabelle - nach Artikel
 Element
@@ -927,12 +903,16 @@ Erlass
 Ingress
 Ingress
 Art. 1 Abs. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
 Titel 2
+Art. 2
 Art. 2 Abs. 1
 Titel 2a
 Art. 3
 Art. 3 Abs. 1, a
 Art. 3 Abs. 1, c
+Art. 3 Abs. 1, d
 Art. 3 Abs. 1, d
 Art. 3 Abs. 1, e
 Art. 3 Abs. 1, f
@@ -961,23 +941,23 @@ Art. 14b
 Titel 4
 Art. 15
 Art. 16
-Art. 17
-Art. 18
-Art. 18a
-Titel 4a
 
 Beschluss
 04.11.1992
 12.06.2006
 06.06.2018
 06.04.2000
+10.06.2020
+10.06.2020
+12.06.2006
+10.06.2020
 12.06.2006
 12.06.2006
 12.06.2006
 12.06.2006
 12.06.2006
 12.06.2006
-12.06.2006
+10.06.2020
 06.04.2000
 06.04.2000
 06.04.2000
@@ -1005,23 +985,23 @@ Beschluss
 12.06.2006
 12.06.2006
 12.06.2006
-12.06.2006
-12.06.2006
-12.06.2006
-23.11.2011
 
 Inkrafttreten
 01.07.1993
 01.01.2007
 01.01.2019
 01.04.2000
+01.01.2021
+01.01.2021
+01.01.2007
+01.01.2021
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2007
+01.01.2021
 01.12.2000
 01.12.2000
 01.12.2000
@@ -1049,10 +1029,6 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2014
 
 Änderung
 Erstfassung
@@ -1061,6 +1037,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
 eingefügt
 Titel geändert
 aufgehoben
@@ -1070,6 +1049,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -1093,23 +1073,23 @@ Titel geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-aufgehoben
 
 BAG-Fundstelle
 1993 d 56 | f 61
 06-131
 18-087
 00-73
+20-115
+20-115
+06-131
+20-115
 06-131
 06-131
 06-131
 06-131
 06-131
 06-131
-06-131
+20-115
 00-73
 00-73
 00-73
@@ -1137,13 +1117,13 @@ BAG-Fundstelle
 06-131
 06-131
 06-131
-06-131
-06-131
-06-131
-12-37
 
-930.1
+13
 Element
+Art. 17
+Art. 18
+Art. 18a
+Titel 4a
 Art. 19
 Art. 20
 Art. 21
@@ -1151,6 +1131,8 @@ Art. 21 Abs. 1
 Art. 22
 Art. 23
 Titel 6a
+Titel 6a
+Art. 24a
 Art. 24a
 Art. 24a Abs. 5
 Art. 24a Abs. 5, a
@@ -1159,7 +1141,10 @@ Art. 26
 Art. 26 Abs. 1
 Art. 26 Abs. 1
 Art. 28
+Art. 28
 Art. 28 Abs. 3
+Art. 28 Abs. 3
+Art. 28 Abs. 4
 Art. 28 Abs. 4
 Art. 29 Abs. 1, b
 Art. 29 Abs. 1, c
@@ -1173,8 +1158,12 @@ Art. 34a
 Titel T1
 Art. T1-1
 
-14
+930.1
 Beschluss
+12.06.2006
+12.06.2006
+12.06.2006
+23.11.2011
 23.11.2011
 01.12.1996
 29.10.1997
@@ -1182,7 +1171,9 @@ Beschluss
 01.12.1996
 01.12.1996
 06.04.2000
+10.06.2020
 06.04.2000
+10.06.2020
 13.06.2018
 13.06.2018
 13.06.2018
@@ -1190,8 +1181,11 @@ Beschluss
 31.03.1993
 30.06.1993
 06.04.2000
+10.06.2020
 12.06.2006
+10.06.2020
 12.06.2006
+10.06.2020
 12.06.2006
 12.06.2006
 12.12.2004
@@ -1205,6 +1199,10 @@ Beschluss
 06.06.2018
 
 Inkrafttreten
+01.01.2010
+01.01.2007
+01.01.2007
+01.01.2014
 01.01.2014
 01.05.1997
 01.01.1998
@@ -1212,7 +1210,9 @@ Inkrafttreten
 01.05.1997
 01.05.1997
 01.04.2000
+01.01.2021
 01.04.2000
+01.01.2021
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1220,8 +1220,11 @@ Inkrafttreten
 01.01.1993
 01.07.1993
 01.04.2000
+01.01.2021
 01.01.2007
+01.01.2021
 01.01.2007
+01.01.2021
 01.01.2007
 01.01.2007
 01.01.2007
@@ -1235,6 +1238,10 @@ Inkrafttreten
 01.01.2019
 
 Änderung
+geändert
+geändert
+eingefügt
+aufgehoben
 aufgehoben
 geändert
 Titel geändert
@@ -1242,7 +1249,9 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -1250,8 +1259,11 @@ aufgehoben
 geändert
 geändert
 geändert
+Titel geändert
 geändert
+aufgehoben
 eingefügt
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -1265,6 +1277,10 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+06-131
+06-131
+06-131
+12-37
 12-37
 97-33
 97-94
@@ -1272,7 +1288,9 @@ BAG-Fundstelle
 97-33
 97-33
 00-73
+20-115
 00-73
+20-115
 18-089
 18-089
 18-089
@@ -1280,8 +1298,11 @@ BAG-Fundstelle
 1993 d 263 | f 280
 1993 d 472 | f 494
 00-73
+20-115
 06-131
+20-115
 06-131
+20-115
 06-131
 06-131
 06-129

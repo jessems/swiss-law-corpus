@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "930.1"
 title: "Gesetz über Handel und Gewerbe"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/100066/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/202029/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19534"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le commerce et l'industrie (LCI)
-du 04.11.1992 (état au 01.01.2019)
+du 04.11.1992 (état au 01.01.2021)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 37 de la Constitution cantonale 1), vu les articles 907 et
@@ -27,20 +27,19 @@ arrête:
 1 But et domaine d'application
 Art. 1
 1
-La présente loi règle les principes applicables au commerce et à l'industrie
-ainsi qu'à la perception de la part cantonale de l'impôt fédéral sur les casinos. *
+La présente loi règle les principes applicables au commerce et à l'industrie. *
 2
 
 Lui sont assujetties les activités professionnelles indépendantes, durables ou
 occasionnelles, de l'économie privée, y compris les entreprises industrielles
-des collectivités de droit public.
+des collectivités de droit public. *
 3
 
 Le droit fédéral ainsi que les textes législatifs cantonaux concernant des industries et des professions déterminées sont réservés.
 
 2 Exercice d’activités professionnelles *
 Art. 2
-Principe
+*
 1
 Toute activité industrielle peut en principe être exercée sans restrictions. *
 2
@@ -48,9 +47,11 @@ Toute activité industrielle peut en principe être exercée sans restrictions. 
 Les restrictions apportées aux activités industrielles en vertu de la présente
 loi ne sont admissibles que
 a
+b
 1)
 
 lorsqu'elles servent à protéger l'ordre public et la santé, à assurer la sécurité ou à préserver le public contre des pratiques commerciales déloyales;
+lorsqu'elles respectent le principe de la proportionnalité et
 
 RSB 101.1
 RS 210
@@ -63,12 +64,10 @@ RS 241
 2)
 
 930.1
-b
 c
 
 2
 
-lorsqu'elles respectent le principe de la proportionnalité et
 lorsqu'elles respectent le principe de l'égalité de droit.
 
 2a Activités professionnelles soumises à autorisation *
@@ -76,21 +75,11 @@ Art. 3
 Régime de l'autorisation *
 1
 Une autorisation est obligatoire pour
-a*
+a* …
 b
-c*
-d*
-
-…
 la détention et la conduite de taxis,
+c–h *
 …
-l’exploitation d’appareils à sous servant aux jeux d’adresse au sens de la
-législation fédérale sur les maisons de jeu et d’automates à sous servant
-au divertissement,
-e* …
-f* …
-g* …
-h* …
 i * l’octroi de crédits à la consommation et le courtage en crédit, si la LCC le
 prévoit,
 k * l'exercice de la profession de prêteur sur gages.
@@ -116,16 +105,8 @@ c
 un extrait du casier judiciaire,
 un extrait du registre des poursuites,
 une police d'assurance.
-3
+3–4
 …*
-4
-
-…*
-
-3
-
-930.1
-
 Art. 5
 Révocation
 1
@@ -140,6 +121,10 @@ b
 
 lorsque le ou la titulaire a contrevenu gravement, ou en dépit d'un avertissement, aux prescriptions de la législation sur l'industrie ou
 lorsque les conditions d'octroi de l'autorisation ne sont plus remplies.
+
+3
+
+930.1
 
 Art. 7
 Extinction
@@ -181,11 +166,6 @@ de vente.
 2
 
 Elles ne s’appliquent pas aux pharmacies, expositions, galeries et manifestations.
-
-930.1
-
-4
-
 3
 
 Pour les points de vente servant des boissons et des en-cas et la vente en livraison à domicile de mets et de boissons, les heures d’ouverture des établissements d’hôtellerie et de restauration s’appliquent.
@@ -195,6 +175,11 @@ Heures d’ouverture
 Les magasins de détail et les stands de vente peuvent ouvrir de 06.00 à
 20.00 heures du lundi au vendredi, et de 6.00 à 17.00 heures les samedis et
 veilles de jours fériés officiels.
+
+930.1
+
+4
+
 2
 
 Les magasins de détail et les stands de vente peuvent ouvrir de 06.00 à
@@ -241,15 +226,8 @@ Heures d’ouverture dans les communes à vocation touristique *
 Dans les communes dépendant principalement du tourisme, les magasins
 peuvent ouvrir de 06.00 à 22.30 heures tous les jours. 1)
 2
-1)
 
 Le Conseil-exécutif désigne ces communes dans une ordonnance.
-Rectifié par la Commission de rédaction le 7 juillet 2006 en application de l’article 25 de la loi
-sur les publications officielles
-
-5
-
-930.1
 
 Art. 13
 Rapport à la loi sur le travail
@@ -259,6 +237,15 @@ Art. 14 *
 Exécution
 1
 Les communes veillent au respect des heures d’ouverture.
+1)
+
+Rectifié par la Commission de rédaction le 7 juillet 2006 en application de l’article 25 de la loi
+sur les publications officielles
+
+5
+
+930.1
+
 2
 
 Le service compétent peut autoriser des exceptions temporaires dans les
@@ -267,11 +254,7 @@ heures d’ouverture.
 
 Il peut fermer un magasin de détail ou un stand de vente jusqu’à trois mois en
 cas de non-respect répété des heures d’ouverture.
-Art. 14a *
-
-…
-
-Art. 14b *
+Art. 14a–14b *
 
 …*
 
@@ -310,11 +293,6 @@ d
 publiques.
 4
 Le Conseil-exécutif peut prévoir d’autres exceptions à l’interdiction.
-
-930.1
-
-6
-
 Art. 16 *
 Vente de tabac
 1
@@ -324,6 +302,11 @@ sont interdites.
 
 Le personnel de vente contrôle l’âge des clients et clientes. Il peut à cette fin
 exiger la présentation d’une pièce d’identité.
+
+930.1
+
+6
+
 Art. 17 *
 Distributeurs automatiques
 1
@@ -367,15 +350,7 @@ conseils aux communes et aux particuliers,
 surveillance de l'exécution et
 relations avec la Confédération et les autres cantons.
 
-7
-
-930.1
-
-Art. 22 *
-
-…
-
-Art. 23 *
+Art. 22–23 *
 
 …
 
@@ -384,37 +359,17 @@ Art. 24
 1
 Les communes peuvent autoriser à des dates et jours donnés des marchés
 hebdomadaires, mensuels ou annuels.
+
+7
 2
 
+930.1
 Elles peuvent édicter des prescriptions sur les marchés.
 
-6a Part cantonale de l'impôt fédéral sur les maisons de jeux *
+6a … *
 Art. 24a *
-1
-Le canton perçoit un impôt sur le produit brut des jeux de hasard et des appareils à sous servant aux jeux de hasard, au sens de la législation fédérale sur
-les maisons de jeu.
-2
 
-L'impôt se monte à 40 pour cent du total de l'impôt sur les maisons de jeux
-revenant à la Confédération sur le produit brut des jeux conformément à la loi
-sur les maisons de jeu.
-3
-
-L'impôt est dû par les personnes exploitant les maisons de jeu.
-
-4
-
-Le Conseil-exécutif fixe les modalités par voie d'ordonnance si la Commission
-fédérale des maisons de jeu n'est pas chargée de la taxation ni de la perception de l'impôt cantonal.
-5
-
-Une part de l'impôt cantonal est versée *
-
-a*
-b*
-
-à la commune d'implantation, à hauteur de 10 à 20 pour cent,
-au Fonds de lutte contre les toxicomanies de la Direction de la santé publique et de la prévoyance sociale, à hauteur de 20 pour cent au plus.
+…
 
 7 Exécution et voies de droit
 Art. 25
@@ -425,16 +380,12 @@ Art. 26 *
 
 …
 
-930.1
-
-8
-
 Art. 27
 Recours
 1
 La procédure de recours est régie par les dispositions de la loi sur la procédure et la juridiction administratives1).
 Art. 28 *
-Emoluments et impôt
+Emoluments *
 1
 Les services cantonaux prélèvent des émoluments destinés à couvrir les frais
 des autorisations et prestations de services spéciales accordées en vertu de la
@@ -447,24 +398,8 @@ b
 
 si le droit cantonal le prévoit expressément, ou
 si elles le prévoient elles-mêmes dans un règlement.
-3
-L’autorité qui a délivré l’autorisation perçoit pour chaque appareil à sous assujetti à autorisation une redevance annuelle auprès du détenteur ou de la détentrice de l’autorisation. *
-4
-
-a
-b
-c
-
-Le montant de cette redevance est compris, pour *
-les appareils à sous servant au divertissement,
-entre CHF 250 et 1000,
-les appareils à sous servant aux jeux d’adresse (gain en jetons),
-entre
-CHF 250 et 1000,
-les appareils à sous servant aux jeux d’adresse (gain en argent),
-entre
-CHF 1000 et 7000.
-
+3–4
+…*
 Art. 29
 Dispositions pénales
 1
@@ -481,24 +416,17 @@ En cas d’infraction aux dispositions sur les restrictions au commerce du tabac
 et des boissons alcoolisées, l’amende est de 200 francs au moins. *
 3
 
-…*
-
-Art. 30 *
-
-…
-
-Art. 31 *
-
-…
-
 1)
 
+…*
 RSB 155.21
 
-9
-Art. 32 *
-
 930.1
+
+8
+
+Art. 30–32 *
+
 …
 
 8 Dispositions transitoires et finales
@@ -549,9 +477,9 @@ Au nom du Grand Conseil,
 la présidente: Zbinden
 le chancelier: Nuspliger
 
-930.1
+9
 
-10
+930.1
 
 ACE n° 1945 du 19 mai 1993:
 entrée en vigueur le 1er juillet 19931)
@@ -561,9 +489,9 @@ entrée en vigueur le 1er juillet 19931)
 Article 3, alinéa 1, lettre i, articles 15 à 19, entrée en vigueur le 1.4.1995 (ACE n°195 du
 25.1.1995)
 
-11
-
 930.1
+
+10
 
 Tableau des modifications par date de décision
 Décision
@@ -784,7 +712,7 @@ modifié
 06-131
 06-131
 
-930.1
+11
 Décision
 12.06.2006
 12.06.2006
@@ -815,8 +743,17 @@ Décision
 13.06.2018
 13.06.2018
 13.06.2018
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
+10.06.2020
 
-12
+930.1
 Entrée en vigueur
 01.01.2007
 01.01.2007
@@ -847,6 +784,15 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -883,6 +829,15 @@ Art. T1-1
 Art. 24a al. 5
 Art. 24a al. 5, a
 Art. 24a al. 5, b
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 2
+Art. 3 al. 1, d
+Titre 6a
+Art. 24a
+Art. 28
+Art. 28 al. 3
+Art. 28 al. 4
 
 modifié
 modifié
@@ -913,6 +868,15 @@ introduit
 modifié
 introduit
 introduit
+modifié
+modifié
+titre modifié
+abrogé
+abrogé
+abrogé
+titre modifié
+abrogé
+abrogé
 
 06-131
 06-131
@@ -943,10 +907,19 @@ introduit
 18-089
 18-089
 18-089
-
-13
+20-115
+20-115
+20-115
+20-115
+20-115
+20-115
+20-115
+20-115
+20-115
 
 930.1
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -957,12 +930,16 @@ Texte législatif
 Préambule
 Préambule
 Art. 1 al. 1
+Art. 1 al. 1
+Art. 1 al. 2
 Titre 2
+Art. 2
 Art. 2 al. 1
 Titre 2a
 Art. 3
 Art. 3 al. 1, a
 Art. 3 al. 1, c
+Art. 3 al. 1, d
 Art. 3 al. 1, d
 Art. 3 al. 1, e
 Art. 3 al. 1, f
@@ -990,22 +967,22 @@ Art. 14b
 Art. 14b
 Titre 4
 Art. 15
-Art. 16
-Art. 17
-Art. 18
-Art. 18a
 
 04.11.1992
 12.06.2006
 06.06.2018
 06.04.2000
+10.06.2020
+10.06.2020
+12.06.2006
+10.06.2020
 12.06.2006
 12.06.2006
 12.06.2006
 12.06.2006
 12.06.2006
 12.06.2006
-12.06.2006
+10.06.2020
 06.04.2000
 06.04.2000
 06.04.2000
@@ -1032,23 +1009,23 @@ Art. 18a
 11.03.2007
 12.06.2006
 12.06.2006
-12.06.2006
-12.06.2006
-12.06.2006
-12.06.2006
 
 Entrée en vigueur
 01.07.1993
 01.01.2007
 01.01.2019
 01.04.2000
+01.01.2021
+01.01.2021
+01.01.2007
+01.01.2021
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2007
+01.01.2021
 01.12.2000
 01.12.2000
 01.12.2000
@@ -1075,10 +1052,6 @@ Entrée en vigueur
 01.01.2008
 01.01.2007
 01.01.2007
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2007
 
 Modification
 
@@ -1090,6 +1063,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+titre modifié
+modifié
 introduit
 titre modifié
 abrogé
@@ -1099,6 +1075,7 @@ abrogé
 abrogé
 abrogé
 abrogé
+abrogé
 modifié
 modifié
 introduit
@@ -1121,22 +1098,22 @@ abrogé
 titre modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-introduit
 
 1993 d 56 | f 61
 06-131
 18-087
 00-73
+20-115
+20-115
+06-131
+20-115
 06-131
 06-131
 06-131
 06-131
 06-131
 06-131
-06-131
+20-115
 00-73
 00-73
 00-73
@@ -1163,19 +1140,19 @@ introduit
 07-91
 06-131
 06-131
-06-131
-06-131
-06-131
-06-131
+
+13
 
 930.1
-
-14
 
 Elément
 
 Décision
 
+Art. 16
+Art. 17
+Art. 18
+Art. 18a
 Titre 4a
 Art. 19
 Art. 20
@@ -1184,6 +1161,8 @@ Art. 21 al. 1
 Art. 22
 Art. 23
 Titre 6a
+Titre 6a
+Art. 24a
 Art. 24a
 Art. 24a al. 5
 Art. 24a al. 5, a
@@ -1192,7 +1171,10 @@ Art. 26
 Art. 26 al. 1
 Art. 26 al. 1
 Art. 28
+Art. 28
 Art. 28 al. 3
+Art. 28 al. 3
+Art. 28 al. 4
 Art. 28 al. 4
 Art. 29 al. 1, b
 Art. 29 al. 1, c
@@ -1206,6 +1188,10 @@ Art. 34a
 Titre T1
 Art. T1-1
 
+12.06.2006
+12.06.2006
+12.06.2006
+12.06.2006
 23.11.2011
 23.11.2011
 01.12.1996
@@ -1214,7 +1200,9 @@ Art. T1-1
 01.12.1996
 01.12.1996
 06.04.2000
+10.06.2020
 06.04.2000
+10.06.2020
 13.06.2018
 13.06.2018
 13.06.2018
@@ -1222,8 +1210,11 @@ Art. T1-1
 31.03.1993
 30.06.1993
 06.04.2000
+10.06.2020
 12.06.2006
+10.06.2020
 12.06.2006
+10.06.2020
 12.06.2006
 12.06.2006
 12.12.2004
@@ -1237,6 +1228,10 @@ Art. T1-1
 06.06.2018
 
 Entrée en vigueur
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2007
 01.01.2014
 01.01.2014
 01.05.1997
@@ -1245,7 +1240,9 @@ Entrée en vigueur
 01.05.1997
 01.05.1997
 01.04.2000
+01.01.2021
 01.04.2000
+01.01.2021
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1253,8 +1250,11 @@ Entrée en vigueur
 01.01.1993
 01.07.1993
 01.04.2000
+01.01.2021
 01.01.2007
+01.01.2021
 01.01.2007
+01.01.2021
 01.01.2007
 01.01.2007
 01.01.2007
@@ -1271,6 +1271,10 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+introduit
 abrogé
 abrogé
 modifié
@@ -1279,7 +1283,9 @@ modifié
 abrogé
 abrogé
 introduit
+abrogé
 introduit
+abrogé
 modifié
 introduit
 introduit
@@ -1287,8 +1293,11 @@ abrogé
 modifié
 modifié
 modifié
+titre modifié
 modifié
+abrogé
 introduit
+abrogé
 modifié
 introduit
 modifié
@@ -1301,6 +1310,10 @@ abrogé
 introduit
 introduit
 
+06-131
+06-131
+06-131
+06-131
 12-37
 12-37
 97-33
@@ -1309,7 +1322,9 @@ introduit
 97-33
 97-33
 00-73
+20-115
 00-73
+20-115
 18-089
 18-089
 18-089
@@ -1317,8 +1332,11 @@ introduit
 1993 d 263 | f 280
 1993 d 472 | f 494
 00-73
+20-115
 06-131
+20-115
 06-131
+20-115
 06-131
 06-131
 06-129
