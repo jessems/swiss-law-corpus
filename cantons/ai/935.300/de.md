@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "935.300"
 title: "Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken"
 lang: "de"
-version: "2011-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/935.300/versions/1485/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/935.300/versions/2108/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1084"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken
 
 (Gastgewerbegesetz, GaG)
 
-vom 24.04.1994 (Stand 01.01.2011)
+vom 24.04.1994 (Stand 01.01.2021)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 
@@ -441,17 +441,13 @@ wer die ihm durch Patent oder Bewilligung erteilten Befugnisse überschreitet,
 
 wer als Patent- oder Bewilligungsinhaber in seinem Betrieb Verstösse gegen Ruhe und Ordnung sowie die guten Sitten duldet oder begünstigt,
 
-wer Spiele und Wetten mit übermässigem Einsatz in seinem Betrieb duldet,
-
-wird mit Busse bestraft.
+wird mit Busse bestraft. \*
 
 <sup>2</sup> Wer sich den Anordnungen des Patent- oder Bewilligungsinhabers oder dessen Personals zur Ruhe und Ordnung oder zum Verlassen der Lokalitäten widersetzt,
 
 wer sich der Beherbergungskontrolle widersetzt oder falsche Angaben macht,
 
-wer Spiele und Wetten mit übermässigem Einsatz betreibt,
-
-wird mit Busse bestraft.
+wird mit Busse bestraft. \*
 
 <sup>3</sup> Wer andere Vorschriften dieses Gesetzes, der dazugehörenden Vollziehungsverordnung und rechtskräftig erlassener Verfügungen und Beschlüsse übertritt, wird mit Busse bestraft.
 
@@ -544,6 +540,8 @@ cGS -
 | 26.04.2009 | 26.04.2009 | Art. 53 Abs. 2 | geändert | - |
 | 26.04.2009 | 26.04.2009 | Art. 55 | geändert | - |
 | 26.04.2009 | 01.01.2011 | Art. 56 | geändert | - |
+| 23.08.2020 | 01.01.2021 | Art. 54 Abs. 1 | geändert | 2020-52 |
+| 23.08.2020 | 01.01.2021 | Art. 54 Abs. 2 | geändert | 2020-52 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -602,6 +600,8 @@ cGS -
 | Art. 53 Abs. 2 | 24.04.2005 | 24.04.2005 | geändert | - |
 | Art. 53 Abs. 2 | 26.04.2009 | 26.04.2009 | geändert | - |
 | Art. 54 | 24.04.2005 | 01.01.2007 | geändert | - |
+| Art. 54 Abs. 1 | 23.08.2020 | 01.01.2021 | geändert | 2020-52 |
+| Art. 54 Abs. 2 | 23.08.2020 | 01.01.2021 | geändert | 2020-52 |
 | Art. 55 | 26.04.2009 | 26.04.2009 | geändert | - |
 | Art. 56 | 26.04.2009 | 01.01.2011 | geändert | - |
 | Art. 57 | 24.04.2005 | 24.04.2005 | geändert | - |
