@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "29a"
 title: "Geoinformationsverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/54930/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10328"
 format: "pdf"
 ---
 
 Nr. 29a
 Geoinformationsverordnung
-vom 13. Februar 2004 (Stand 1. Januar 2020)
+vom 13. Februar 2004 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 4, 7 Absatz 2, 9 Absatz 4, 10 Absatz 2, 12 Absatz 4, 16 Absatz 3, 17
@@ -1109,6 +1109,7 @@ Titel 4.4
 § 60 Abs. 3
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschlussdatum
 13.02.2004
@@ -1131,6 +1132,7 @@ Beschlussdatum
 28.09.2010
 04.12.2012
 20.08.2019
+09.12.2020
 
 Inkrafttreten
 01.04.2004
@@ -1153,6 +1155,7 @@ Inkrafttreten
 01.01.2012
 01.01.2013
 01.01.2020
+01.01.2021
 
 Änderung
 Erstfassung
@@ -1173,6 +1176,7 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -1197,6 +1201,7 @@ G 2010 232
 G 2010 232
 G 2012 349
 G 2019-036
+G 2020-099
 
 Nr. 29a
 
@@ -1224,6 +1229,7 @@ Beschlussdatum
 04.12.2012
 06.12.2016
 20.08.2019
+09.12.2020
 
 Inkrafttreten
 01.04.2004
@@ -1246,6 +1252,7 @@ Inkrafttreten
 01.01.2013
 01.01.2017
 01.01.2020
+01.01.2021
 
 Element
 Erlass
@@ -1267,6 +1274,7 @@ Titel 4.4
 § 60 Abs. 3
 Anhang 1
 § 43 Abs. 1
+Anhang 1
 Anhang 1
 
 Änderung
@@ -1290,6 +1298,7 @@ aufgehoben
 Inhalt geändert
 geändert
 Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2004 54
@@ -1312,27 +1321,27 @@ G 2010 232
 G 2012 349
 G 2016-60
 G 2019-036
+G 2020-099
 
 Nr. 29a-A1
 
 1
 Anhang 1
-(Stand 01.01.2020)
+(Stand 01.01.2021)
 
 I. Nachführungskreise
 Der Kanton ist in die folgenden Nachführungskreise eingeteilt:
 a. Nachführungskreis Mitte, bestehend aus den Gemeinden Adligenswil, Ebikon,
 Emmen, Horw, Kriens, Luzern,
-b. Nachführungskreis Ost, bestehend aus den Gemeinden Aesch, Altwis, Ballwil,
-Buchrain, Dierikon, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf,
-Hohenrain, Honau, Inwil, Meggen, Meierskappel, Root, Rothenburg, Rain,
-Römerswil, Schongau, Udligenswil, Vitznau, Weggis,
+b. Nachführungskreis Ost, bestehend aus den Gemeinden Aesch, Ballwil, Buchrain,
+Dierikon, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Meggen, Meierskappel, Root, Rothenburg, Rain, Römerswil,
+Schongau, Udligenswil, Vitznau, Weggis,
 c. Nachführungskreis Nord, bestehend aus den Gemeinden Beromünster, Büron,
 Buttisholz, Eich, Geuensee, Grosswangen, Hildisrieden, Knutwil, Mauensee, Neuenkirch, Nottwil, Oberkirch, Rickenbach, Schenkon, Schlierbach, Sempach, Sursee,
 Triengen,
 d. Nachführungskreis West, bestehend aus den Gemeinden Alberswil, Altbüron,
-Altishofen, Dagmersellen, Egolzwil, Ettiswil, Fischbach, Gettnau, Grossdietwil,
-Hergiswil, Luthern, Menznau, Nebikon, Pfaffnau, Reiden, Roggliswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Zell,
+Altishofen, Dagmersellen, Egolzwil, Ettiswil, Fischbach, Grossdietwil, Hergiswil,
+Luthern, Menznau, Nebikon, Pfaffnau, Reiden, Roggliswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Zell,
 e. Nachführungskreis Süd, bestehend aus den Gemeinden Doppleschwand, Entlebuch,
 Escholzmatt-Marbach, Flühli, Hasle, Malters, Romoos, Ruswil, Schüpfheim,
 Schwarzenberg, Werthenstein, Wolhusen.
