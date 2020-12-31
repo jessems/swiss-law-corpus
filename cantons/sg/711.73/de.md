@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "711.73"
 title: "Verordnung über den Erlass der Motorfahrzeugsteuer für emissionsarme Motorfahrzeuge"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/184935/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16858"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über den Erlass der Motorfahrzeugsteuer für emissionsarme
 Motorfahrzeuge
-vom 9. Dezember 2008 (Stand 1. Januar 2009)
+vom 9. Dezember 2008 (Stand 1. Januar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -36,10 +36,15 @@ Art. 2
 b) Ausnahmen
 
 Vom Steuererlass ausgenommen sind:
-a) Leichte Motorwagen, die mehr als 130 g CO² je km ausstossen;
+a)* leichte Motorwagen, die mehr als 95 g CO₂ je km, berechnet nach dem Europäischen Fahrzyklus (NEFZ), oder mehr als 118 g CO₂ je km, berechnet nach
+der Worldwide Harmonized Light Vehicles Test Procedure (WLTP), ausstossen;
 b) Dieselfahrzeuge, die über keinen serienmässig eingebauten Dieselpartikelfilter
 verfügen.
 1
+
+Für leichte Motorwagen, die vor dem 1. Januar 2021 in Verkehr gesetzt wurden,
+gilt ein Grenzwert von 130 g CO₂ je km, berechnet nach NEFZ.*
+2
 
 Art. 3
 
@@ -48,9 +53,6 @@ Massgebender Zeitpunkt
 Für die Zugehörigkeit eines leichten Motorwagens zur Energieeffizienzklasse A
 ist der Zeitpunkt der ersten Inverkehrsetzung massgebend.
 1
-
-Für leichte Motorwagen, die vor Vollzugsbeginn dieses Erlasses in Verkehr gesetzt wurden, gelten für die Zugehörigkeit zur Energieeffizienzklasse A die bundesrechtlichen Vorschriften im Zeitpunkt des Vollzugsbeginns dieses Erlasses.
-2
 
 1
 2
@@ -62,6 +64,10 @@ Im Amtsblatt veröffentlicht am 22. Dezember 2008, ABl 2008, 3973; in Vollzug ab
 nGS 44–25
 
 711.73
+2
+
+…*
+
 Art. 4
 1
 
@@ -76,27 +82,63 @@ Dieser Erlass wird ab 1. Januar 2009 angewendet.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 2, Abs. 1, a)
+Art. 2, Abs. 2
+Art. 3, Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
+aufgehoben
 
 nGS-Fundstelle
 44–25
+2020-098
+2020-098
+2020-098
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 09.12.2008
+10.11.2020
+10.11.2020
+10.11.2020
+
+Vollzugsbeginn
 01.01.2009
+01.01.2021
+01.01.2021
+01.01.2021
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+aufgehoben
+
+nGS-Fundstelle
+44–25
+2020-098
+2020-098
+2020-098
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 09.12.2008
+10.11.2020
+10.11.2020
+10.11.2020
+
+Vollzugsbeginn
 01.01.2009
+01.01.2021
+01.01.2021
+01.01.2021
+
+Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-44–25
+Art. 2, Abs. 1, a)
+Art. 2, Abs. 2
+Art. 3, Abs. 2
 
 3
