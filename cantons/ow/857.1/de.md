@@ -3,565 +3,256 @@ jurisdiction: "OW"
 number: "857.1"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/68254/de"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/857.1/versions/1689/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13313"
-format: "pdf"
+format: "lexwork"
 ---
 
 857.1
-Gesetz
-über die Familienzulagen
-vom 29. Mai 2008 (Stand 1. Januar 2013)
+
+Gesetz<br>über die Familienzulagen
+
+(kFamZG)
+
+vom 29.05.2008 (Stand 01.01.2021)
+
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung des Bundesgesetzes über die Familienzulagen (FamZG)
-vom 24. März 20061),
-gestützt auf Artikel 60 der Kantonsverfassung vom 19. Mai 1968 2),
+
+in Ausführung des Bundesgesetzes über die Familienzulagen (FamZG) vom 24. März 2006[^1],
+
+gestützt auf Artikel 60 der Kantonsverfassung vom 19. Mai 1968[^2],
+
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
 
-Inhalt
+# 1. Allgemeine Bestimmungen
 
-1
+###### Art. 1 Inhalt
 
-Das Gesetz regelt:
-a.
-den Geltungsbereich;
-b.
-die Arten und Höhe der Leistungen;
-c.
-die Zuständigkeiten und Organisation;
-d.
-die Finanzierung der Aufwendungen und den Lastenausgleich.
-2. Unterstellung
-Art. 2
-1
+<sup>1</sup> Das Gesetz regelt:
 
-Anwendbare Familienzulagenordnung
+- a. den Geltungsbereich;
+- b. die Arten und Höhe der Leistungen;
+- c. die Zuständigkeiten und Organisation;
+- d. die Finanzierung der Aufwendungen und den Lastenausgleich.
 
-Die Unterstellung unter dieses Gesetz richtet sich nach Bundesrecht.
+# 2. Unterstellung
 
-2
+###### Art. 2 Anwendbare Familienzulagenordnung
 
-Die Familienausgleichskasse Obwalden kann mit anderen Kantonen
-oder ausserkantonalen Familienausgleichskassen für die Unterstellung
-von Zweigniederlassungen abweichende Regelungen vereinbaren.
+<sup>1</sup> Die Unterstellung unter dieses Gesetz richtet sich nach Bundesrecht.
 
-1)
-2)
+<sup>2</sup> Die Familienausgleichskasse Obwalden kann mit anderen Kantonen oder ausserkantonalen Familienausgleichskassen für die Unterstellung von Zweigniederlassungen abweichende Regelungen vereinbaren.
 
-SR 836.2
-GDB 101.0
+###### Art. 3 \* Kassenzugehörigkeit
 
-OGS 2008, 43
+<sup>1</sup> Arbeitgeber oder Selbstständigerwerbende gehören derjenigen Familienausgleichskasse an, welche durch ihre AHV-Ausgleichskasse gemäss Art. 64 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG)[^3] geführt wird.
 
-857.1
-Art. 3 *
+<sup>2</sup> Der Familienausgleichskasse Obwalden werden alle Arbeitgeber und Selbstständigerwerbenden angeschlossen, die nicht einer anderen von einer AHV-Ausgleichskasse geführten Familienausgleichskasse angehören. Nichterwerbstätige werden bei der Familienausgleichskasse Obwalden angeschlossen.
 
-Kassenzugehörigkeit
+<sup>3</sup> Der Familienausgleichskasse Obwalden werden als Arbeitgeber auch die öffentlich-rechtlichen Körperschaften und Anstalten mit Sitz im Kanton angeschlossen.
 
-1
+<sup>4</sup> Die Familienausgleichskassen müssen gleichermassen Arbeitgebern und Selbstständigerwerbenden offen stehen und bilden zusammen eine einheitliche Solidargemeinschaft.
 
-Arbeitgeber oder Selbstständigerwerbende gehören derjenigen Familienausgleichskasse an, welche durch ihre AHV-Ausgleichskasse gemäss
-Art. 64 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG)3) geführt wird.
-2
+# 3. Arten und Höhe der Familienzulagen
 
-Der Familienausgleichskasse Obwalden werden alle Arbeitgeber und
-Selbstständigerwerbenden angeschlossen, die nicht einer anderen von einer AHV-Ausgleichskasse geführten Familienausgleichskasse angehören.
-Nichterwerbstätige werden bei der Familienausgleichskasse Obwalden
-angeschlossen.
-3
+###### Art. 4 Arten von Familienzulagen
 
-Der Familienausgleichskasse Obwalden werden als Arbeitgeber auch
-die öffentlich-rechtlichen Körperschaften und Anstalten mit Sitz im Kanton
-angeschlossen.
-4
+<sup>1</sup> Nach diesem Gesetz werden Kinderzulagen und Ausbildungszulagen gemäss Art. 3 Abs. 1 FamZG ausgerichtet.
 
-Die Familienausgleichskassen müssen gleichermassen Arbeitgebern
-und Selbstständigerwerbenden offen stehen und bilden zusammen eine
-einheitliche Solidargemeinschaft.
-3. Arten und Höhe der Familienzulagen
-Art. 4
+###### Art. 5 Höhe der Zulagen
 
-Arten von Familienzulagen
+<sup>1</sup> Die Kinderzulage beträgt Fr. 220.– und die Ausbildungszulage Fr. 270.– je Kind pro Monat. \*
 
-1
+# 4. Zuständigkeiten und Organisation der Familienausgleichskassen
 
-Nach diesem Gesetz werden Kinderzulagen und Ausbildungszulagen
-gemäss Art. 3 Abs. 1 FamZG ausgerichtet.
-Art. 5
+###### Art. 6 Familienausgleichskasse Obwalden
 
-Höhe der Zulagen
+<sup>1</sup> Unter dem Namen „Familienausgleichskasse Obwalden“ besteht eine kantonale Familienausgleichskasse als öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Sarnen. Ihre Führung ist der Ausgleichskasse Obwalden übertragen.
 
-1
+<sup>2</sup> Die Bestimmungen des Einführungsgesetzes zum Bundesgesetz über die Alters- und Hinterlassenenversicherung (EG zum AHVG)[^4] kommen, soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält, sinngemäss zur Anwendung.
 
-Die Kinder- und Ausbildungszulagen entsprechen den Ansätzen gemäss
-Art. 5 FamZG.
-4. Zuständigkeiten und Organisation der Familienausgleichskassen
-Art. 6
+<sup>3</sup> Der Familienausgleichskasse Obwalden obliegt die Kontrolle über die Unterstellung der Arbeitgeber und der Selbstständigerwerbenden. Sie ist Verbindungsstelle bei internationalen Verhältnissen. Sie kann Abrechnungsstellen anerkennen. \*
 
-Familienausgleichskasse Obwalden
+###### Art. 7 Aufgaben und Pflichten der Arbeitgeber
 
-1
+<sup>1</sup> Die diesem Gesetz unterstellten Arbeitgeber melden die AHV-pflichtigen Löhne, entrichten die Beiträge und zahlen die Leistungen nach den Weisungen der Familienausgleichskassen an die Berechtigten aus.
 
-Unter dem Namen „Familienausgleichskasse Obwalden“ besteht eine
-kantonale Familienausgleichskasse als öffentlich-rechtliche Anstalt mit
-eigener Rechtspersönlichkeit und Sitz in Sarnen. Ihre Führung ist der
-Ausgleichskasse Obwalden übertragen.
+<sup>2</sup> Sie eröffnen den Entscheid den Arbeitnehmenden.
 
-3)
+###### Art. 8 Kontrollen
 
-2
+<sup>1</sup> Die Familienausgleichskassen sind jährlich zu kontrollieren.
 
-SR [[SR|830.10
+<sup>2</sup> Die den Familienausgleichskassen angeschlossenen Arbeitgeber sind periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu kontrollieren.
 
-857.1
-2
+###### Art. 9 Aufsicht
 
-Die Bestimmungen des Einführungsgesetzes zum Bundesgesetz über
-die Alters- und Hinterlassenenversicherung (EG zum AHVG) 4) kommen,
-soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält,
-sinngemäss zur Anwendung.
-3
+<sup>1</sup> Das Volkswirtschaftsdepartement ist die kantonale Aufsichtsbehörde.
 
-Der Familienausgleichskasse Obwalden obliegt die Kontrolle über die
-Unterstellung der Arbeitgeber und der Selbstständigerwerbenden. Sie ist
-Verbindungsstelle bei internationalen Verhältnissen. Sie kann Abrechnungsstellen anerkennen. *
-Art. 7
+<sup>2</sup> Die Bestimmungen über die Revisionsstelle richten sich nach dem EG zum AHVG.
 
-Aufgaben und Pflichten der Arbeitgeber
+<sup>3</sup> Die Leitung der Familienausgleichskasse Obwalden erstattet dem Volkswirtschaftsdepartement jährlich Bericht und unterbreitet die Jahresrechnung zur Genehmigung.
 
-1
+###### Art. 10 Steuerbefreiung
 
-Die diesem Gesetz unterstellten Arbeitgeber melden die AHV-pflichtigen
-Löhne, entrichten die Beiträge und zahlen die Leistungen nach den Weisungen der Familienausgleichskassen an die Berechtigten aus.
-2
+<sup>1</sup> Die Familienausgleichskassen haben gemäss diesem Gesetz keine Staats- und Gemeindesteuern zu entrichten.
 
-Sie eröffnen den Entscheid den Arbeitnehmenden.
+# 5. Finanzierung
 
-Art. 8
-1
+###### Art. 11 \* Zulagen für Erwerbstätige
 
-Kontrollen
+<sup>1</sup> Die Zulagen für die Erwerbstätigen werden durch die diesem Gesetz unterstellten Arbeitgeber und Selbstständigerwerbenden gemeinsam finanziert. Der Beitragssatz beträgt höchstens 3,0 Prozent des AHV-pflichtigen Einkommens.
 
-Die Familienausgleichskassen sind jährlich zu kontrollieren.
+<sup>2</sup> Die Familienausgleichskassen legen die Höhe des Beitragssatzes fest. Er darf für Arbeitgeber und Selbstständigerwerbende nicht unterschiedlich sein. Die Familienausgleichskassen berücksichtigen dabei ihren Bedarf für die Familienzulagen, für die Äufnung der Schwankungsreserven, für die Deckung der Verwaltungskosten sowie für allfällige Zahlungen an den Lastenausgleich.
 
-2
+<sup>3</sup> Der Regierungsrat legt den Beitragssatz für die Familienausgleichskasse Obwalden fest.
 
-Die den Familienausgleichskassen angeschlossenen Arbeitgeber sind
-periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu
-kontrollieren.
-Art. 9
-1
+###### Art. 12 Zulagen für Arbeitnehmende nicht beitragspflichtiger Arbeitgeber
 
-Aufsicht
+<sup>1</sup> Arbeitnehmende nicht beitragspflichtiger Arbeitgeber gemäss Art. 12 Abs. 3 FamZG sind den Arbeitgebern gleichgestellt und entrichten die Beiträge gemäss Art. 11 Abs. 3 dieses Gesetzes.
 
-Das Volkswirtschaftsdepartement ist die kantonale Aufsichtsbehörde.
+###### Art. 13 Zulagen für Nichterwerbstätige
 
-2
+<sup>1</sup> Die ausgerichteten Zulagen für Nichterwerbstätige werden durch den Kanton finanziert.
 
-Die Bestimmungen über die Revisionsstelle richten sich nach dem EG
-zum AHVG.
-3
+<sup>2</sup> Die Durchführungskosten trägt der Kanton.
 
-Die Leitung der Familienausgleichskasse Obwalden erstattet dem Volkswirtschaftsdepartement jährlich Bericht und unterbreitet die Jahresrechnung zur Genehmigung.
-Art. 10
+###### Art. 14 Verwendung der Beiträge
 
-Steuerbefreiung
+<sup>1</sup> Die Beiträge der Arbeitgeber und der Selbstständigerwerbenden sowie die Erträge aus Anlagen dürfen nur zur Finanzierung der Familienzulagen, für die Äufnung der Schwankungsreserven, für die Deckung der Verwaltungskosten sowie für allfällige Zahlungen an den Lastenausgleich verwendet werden. \*
 
-1
+<sup>2</sup> Die Revisionsstelle der jeweiligen Familienausgleichskasse überprüft die Abrechnung der tatsächlichen Verwaltungskosten.
 
-Die Familienausgleichskassen haben gemäss diesem Gesetz keine
-Staats- und Gemeindesteuern zu entrichten.
+###### Art. 15 \* Lastenausgleich a. Grundsatz
 
-4)
+<sup>1</sup> Die im Kanton tätigen Familienausgleichskassen beteiligen sich am Lastenausgleich. Darin einbezogen werden die beitragspflichtige jährliche Einkommenssumme und die jährlich geleisteten Familienzulagen für Erwerbstätige.
 
-GDB 853.1
-3
+###### Art. 16 b. Berechnungsgrundlage
 
-857.1
-5. Finanzierung
-Art. 11 *
+<sup>1</sup> Aus dem Quotienten der jährlich geleisteten Familienzulagen und der beitragspflichtigen jährlichen Einkommenssumme wird der benötigte Beitragssatz auf drei Stellen bestimmt. \*
 
-Zulagen für Erwerbstätige
+<sup>2</sup> Dieser Beitragssatz wird mit der beitragspflichtigen Einkommenssumme jeder Familienausgleichskasse multipliziert. \*
 
-1
+<sup>3</sup> Die Differenz der daraus berechneten Familienzulagen zu den von der jeweiligen Ausgleichskasse ausgerichteten Zulagen ist in den Lastenausgleich einzubezahlen bzw. wird der Familienausgleichskasse über den Lastenausgleich ausgerichtet.
 
-Die Zulagen für die Erwerbstätigen werden durch die diesem Gesetz unterstellten Arbeitgeber und Selbstständigerwerbenden gemeinsam finanziert. Der Beitragssatz beträgt höchstens 3,0 Prozent des AHV-pflichtigen
-Einkommens.
-2
+###### Art. 17 c. Verfahren
 
-Die Familienausgleichskassen legen die Höhe des Beitragssatzes fest.
-Er darf für Arbeitgeber und Selbstständigerwerbende nicht unterschiedlich
-sein. Die Familienausgleichskassen berücksichtigen dabei ihren Bedarf
-für die Familienzulagen, für die Äufnung der Schwankungsreserven, für
-die Deckung der Verwaltungskosten sowie für allfällige Zahlungen an den
-Lastenausgleich.
-3
+<sup>1</sup> Die Familienausgleichskasse Obwalden rechnet mit den andern Familienausgleichskassen ab. Die Familienausgleichskassen haben ihr bis spätestens 31. März des folgenden Jahres die Angaben über die Einkommenssummen sowie die ausbezahlten Zulagen auszuweisen. \*
 
-Der Regierungsrat legt den Beitragssatz für die Familienausgleichskasse Obwalden fest.
-Art. 12
+<sup>2</sup> Die Zahlungen in den Lastenausgleich sind innert 30 Tagen nach der Rechnungstellung fällig. Nach Ablauf der Fälligkeit wird ein Verzugszins gemäss Art. 26 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^5] bzw. Art. 41bis ff. der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV)[^6] in Rechnung gestellt.
 
-Zulagen für Arbeitnehmende nicht beitragspflichtiger Arbeitgeber
+<sup>3</sup> Der Regierungsrat bestimmt das Verfahren im Einzelnen.
 
-1
+###### Art. 18 Schwankungsreserve und Auflösung
 
-Arbeitnehmende nicht beitragspflichtiger Arbeitgeber gemäss Art. 12
-Abs. 3 FamZG sind den Arbeitgebern gleichgestellt und entrichten die
-Beiträge gemäss Art. 11 Abs. 3 dieses Gesetzes.
-Art. 13
+<sup>1</sup> Übersteigen die Reserven der Familienausgleichskasse Obwalden 50 Prozent eines durchschnittlichen Jahresaufwandes, so schlägt diese dem Regierungsrat eine Reduktion des Beitragssatzes vor.
 
-Zulagen für Nichterwerbstätige
+<sup>2</sup> Bei Auflösung einer Familienausgleichskasse fällt das Vermögen nach Massgabe der Beitragsleistungen nach diesem Gesetz anteilmässig an die Familienausgleichskassen, welche die Mitglieder übernehmen.
 
-1
+###### Art. 19 Berichterstattung
 
-Die ausgerichteten Zulagen für Nichterwerbstätige werden durch den
-Kanton finanziert.
-2
+<sup>1</sup> Die Familienausgleichskassen stellen der Familienausgleichskasse Obwalden unentgeltlich die geprüfte Jahresrechnung und die notwendigen statistischen Angaben zu.
 
-Die Durchführungskosten trägt der Kanton.
+# 6. Verschiedene Bestimmungen
 
-Art. 14
+###### Art. 20 \* Mitwirkung und Amtshilfe
 
-Verwendung der Beiträge
+<sup>1</sup> Die diesem Gesetz unterstellten Personen, die Arbeitgeber, die Selbstständigerwerbenden, die Verwaltungs- und Rechtspflegeorgane, insbesondere die zuständigen Steuerbehörden und AHV-Zweigstellen, sind verpflichtet, den zuständigen Organen kostenlos die für den Vollzug dieses Gesetzes erforderlichen Auskünfte zu erteilen und die erforderlichen Unterlagen einzureichen. Daten können den zuständigen Organen elektronisch zur Verfügung gestellt werden.
 
-1
+<sup>2</sup> Das massgebende Einkommen aus selbstständiger Erwerbstätigkeit wird von den kantonalen Steuerbehörden analog der AHV-Gesetzgebung (Art. 9 AHVG) ermittelt und den Familienausgleichskassen gemeldet.
 
-Die Beiträge der Arbeitgeber und der Selbstständigerwerbenden sowie
-die Erträge aus Anlagen dürfen nur zur Finanzierung der Familienzulagen,
-für die Äufnung der Schwankungsreserven, für die Deckung der Verwal tungskosten sowie für allfällige Zahlungen an den Lastenausgleich verwendet werden. *
-2
+<sup>3</sup> Die Ausbildungs- und Lehrstätten sowie die Schulträger haben den Familienausgleichskassen auf Anfrage hin unentgeltlich Auskünfte über die Art und Dauer der Ausbildung von bezugsberechtigten Personen zu erteilen.
 
-Die Revisionsstelle der jeweiligen Familienausgleichskasse überprüft die
-Abrechnung der tatsächlichen Verwaltungskosten.
+###### Art. 21 Schweigepflicht
 
-4
+<sup>1</sup> Die im Rahmen dieses Gesetzes tätigen Personen sind zur Verschwiegenheit verpflichtet. Soweit Steuerdaten verarbeitet werden, unterliegen sie dem Steuergeheimnis.
 
-857.1
-Art. 15 *
+<sup>2</sup> Die Familienausgleichskassen sind befugt, den Steuerbehörden im Einzelfall Auskunft über Beiträge und Leistungen zu erteilen.
 
-Lastenausgleich
-a. Grundsatz
+###### Art. 22 Anwendbarkeit der AHV-Gesetzgebung
 
-1
+<sup>1</sup> Soweit dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, gelten sinngemäss die Bestimmungen des AHVG.
 
-Die im Kanton tätigen Familienausgleichskassen beteiligen sich am Lastenausgleich. Darin einbezogen werden die beitragspflichtige jährliche
-Einkommenssumme und die jährlich geleisteten Familienzulagen für Erwerbstätige.
-Art. 16
+# 7. Schluss- und Übergangsbestimmungen
 
-b. Berechnungsgrundlage
+###### Art. 23 Ausführungsbestimmungen
 
-1
+<sup>1</sup> Der Regierungsrat regelt in Ausführungsbestimmungen insbesondere den Beitragssatz für die Familienausgleichskasse Obwalden sowie das Verfahren nach Art. 17 dieses Gesetzes.
 
-Aus dem Quotienten der jährlich geleisteten Familienzulagen und der
-beitragspflichtigen jährlichen Einkommenssumme wird der benötigte Beitragssatz auf drei Stellen bestimmt. *
-2
+###### Art. 24 Aufhebung bisherigen Rechts
 
-Dieser Beitragssatz wird mit der beitragspflichtigen Einkommenssumme
-jeder Familienausgleichskasse multipliziert. *
-3
+<sup>1</sup> Es werden aufgehoben:
 
-Die Differenz der daraus berechneten Familienzulagen zu den von der
-jeweiligen Ausgleichskasse ausgerichteten Zulagen ist in den Lastenausgleich einzubezahlen bzw. wird der Familienausgleichskasse über den
-Lastenausgleich ausgerichtet.
-Art. 17
+- a. das Gesetz über Familienzulagen für Arbeitnehmer vom 9. Mai 1954[^7];
+- b. die Ausführungsbestimmungen zum Gesetz über Familienzulagen für Arbeitnehmer vom 4. Juli 1960[^8];
+- c. der Kantonsratsbeschluss über die Familienzulagen für Arbeitnehmer vom 29. Juni 2007[^9].
 
-c. Verfahren
+###### Art. 25 Übergangsbestimmungen
 
-1
+<sup>1</sup> Leistungen, welche die Zeit vor Inkrafttreten dieses Gesetzes betreffen, werden nach bisherigem Recht nachbezahlt oder zurückgefordert.
 
-Die Familienausgleichskasse Obwalden rechnet mit den andern Familienausgleichskassen ab. Die Familienausgleichskassen haben ihr bis
-spätestens 31. März des folgenden Jahres die Angaben über die Einkommenssummen sowie die ausbezahlten Zulagen auszuweisen. *
-2
+<sup>2</sup> Beiträge, welche für die Zeit vor Inkrafttreten dieses Gesetzes geschuldet sind, werden nach bisherigem Recht eingefordert.
 
-Die Zahlungen in den Lastenausgleich sind innert 30 Tagen nach der
-Rechnungstellung fällig. Nach Ablauf der Fälligkeit wird ein Verzugszins
-gemäss Art. 26 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)5) bzw. Art. 41bis ff. der Verordnung über die
-Alters- und Hinterlassenenversicherung (AHVV)6) in Rechnung gestellt.
-3
+###### Art. 26 Inkrafttreten
 
-Der Regierungsrat bestimmt das Verfahren im Einzelnen.
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 2009 in Kraft. Es unterliegt dem fakultativen Referendum.
 
-Art. 18
+<sup>2</sup> Dieses Gesetz ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.[^10]
 
-Schwankungsreserve und Auflösung
+**Informationen zum Erlass**
 
-1
-
-Übersteigen die Reserven der Familienausgleichskasse Obwalden
-50 Prozent eines durchschnittlichen Jahresaufwandes, so schlägt diese
-dem Regierungsrat eine Reduktion des Beitragssatzes vor.
-5)
-6)
-
-SR 830.1
-SR 831.101
-5
-
-857.1
-2
-
-Bei Auflösung einer Familienausgleichskasse fällt das Vermögen nach
-Massgabe der Beitragsleistungen nach diesem Gesetz anteilmässig an
-die Familienausgleichskassen, welche die Mitglieder übernehmen.
-Art. 19
-
-Berichterstattung
-
-1
-
-Die Familienausgleichskassen stellen der Familienausgleichskasse Obwalden unentgeltlich die geprüfte Jahresrechnung und die notwendigen
-statistischen Angaben zu.
-6. Verschiedene Bestimmungen
-Art. 20 *
-
-Mitwirkung und Amtshilfe
-
-1
-
-Die diesem Gesetz unterstellten Personen, die Arbeitgeber, die
-Selbstständigerwerbenden, die Verwaltungs- und Rechtspflegeorgane,
-insbesondere die zuständigen Steuerbehörden und AHV-Zweigstellen,
-sind verpflichtet, den zuständigen Organen kostenlos die für den Vollzug
-dieses Gesetzes erforderlichen Auskünfte zu erteilen und die erforderlichen Unterlagen einzureichen. Daten können den zuständigen Organen
-elektronisch zur Verfügung gestellt werden.
-2
-
-Das massgebende Einkommen aus selbstständiger Erwerbstätigkeit
-wird von den kantonalen Steuerbehörden analog der AHV-Gesetzgebung
-(Art. 9 AHVG) ermittelt und den Familienausgleichskassen gemeldet.
-3
-
-Die Ausbildungs- und Lehrstätten sowie die Schulträger haben den Familienausgleichskassen auf Anfrage hin unentgeltlich Auskünfte über die
-Art und Dauer der Ausbildung von bezugsberechtigten Personen zu erteilen.
-Art. 21
-
-Schweigepflicht
-
-1
-
-Die im Rahmen dieses Gesetzes tätigen Personen sind zur Verschwiegenheit verpflichtet. Soweit Steuerdaten verarbeitet werden, unterliegen
-sie dem Steuergeheimnis.
-2
-
-Die Familienausgleichskassen sind befugt, den Steuerbehörden im Einzelfall Auskunft über Beiträge und Leistungen zu erteilen.
-Art. 22
-1
-
-Anwendbarkeit der AHV-Gesetzgebung
-
-Soweit dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, gelten sinngemäss die Bestimmungen des AHVG.
-6
-
-857.1
-7. Schluss- und Übergangsbestimmungen
-Art. 23
-
-Ausführungsbestimmungen
-
-1
-
-Der Regierungsrat regelt in Ausführungsbestimmungen insbesondere
-den Beitragssatz für die Familienausgleichskasse Obwalden sowie das
-Verfahren nach Art. 17 dieses Gesetzes.
-Art. 24
-
-Aufhebung bisherigen Rechts
-
-1
-
-Es werden aufgehoben:
-a.
-das Gesetz über Familienzulagen für Arbeitnehmer vom 9. Mai
-19547);
-b.
-die Ausführungsbestimmungen zum Gesetz über Familienzulagen
-für Arbeitnehmer vom 4. Juli 19608);
-c.
-der Kantonsratsbeschluss über die Familienzulagen für Arbeitnehmer vom 29. Juni 20079).
-Art. 25
-
-Übergangsbestimmungen
-
-1
-
-Leistungen, welche die Zeit vor Inkrafttreten dieses Gesetzes betreffen,
-werden nach bisherigem Recht nachbezahlt oder zurückgefordert.
-2
-
-Beiträge, welche für die Zeit vor Inkrafttreten dieses Gesetzes geschuldet sind, werden nach bisherigem Recht eingefordert.
-Art. 26
-
-Inkrafttreten
-
-1
-
-Dieses Gesetz tritt am 1. Januar 2009 in Kraft. Es unterliegt dem fakultativen Referendum.
-2
-
-Dieses Gesetz ist dem Eidgenössischen Departement des Innern zur
-Kenntnis zu bringen.10)
-
-7)
-8)
-9)
-10)
-
-OGS 1958, 87, OGS 1962, 8, OGS 1983, 120, OGS 1997, 30
-OGS 1962, 55, OGS 1971, 40
-OGS 2007, 39
-Art. 26 Abs. 3 FamZG
-7
-
-857.1
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2008, 43 und 56
+
 geändert durch
-- Nachtrag vom 29. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 45
-und 53)
-Die Änderung des Gesetzes durch den Nachtrag zum Einführungsgesetz
-zum Krankenversicherungsgesetz vom 28. Januar 2016 (OGS 2016, 9
-und OGS 2016, 18 und 26) wurde an der Volksabstimmung vom 25. September 2016 (OGS 2016, 15, 52, 53 und 54) abgelehnt.
 
-8
+- Nachtrag vom 29. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 45 und 53)
 
-857.1
+Die Änderung des Gesetzes durch den Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Januar 2016 (OGS 2016, 9 und OGS 2016, 18 und 26) wurde an der Volksabstimmung vom 25. September 2016 (OGS 2016, 15, 52, 53 und 54) abgelehnt.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-29.05.2008
-29.06.2012
-29.06.2012
-29.06.2012
-29.06.2012
-29.06.2012
-29.06.2012
-29.06.2012
-29.06.2012
-29.06.2012
-
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Erlass
-Art. 3
-Art. 6 Abs. 3
-Art. 11
-Art. 14 Abs. 1
-Art. 15
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-Art. 17 Abs. 1
-Art. 20
-
-Erstfassung
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
+- Nachtrag vom 26. Juni 2020 (OGS 2020, 26), Vorlage und Botschaft des Regierungsrates vom 21. April 2020, Kantonsratssitzungen vom 28. Mai und 26. Juni 2020 (22.10.01), in Kraft seit 1. Januar 2021 (OGS 2020, 34)
 
 OGS 2008, 43
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
 
-9
+# Änderungstabelle - Nach Beschluss
 
-857.1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.05.2008 | 01.01.2009 | Erlass | Erstfassung | OGS 2008, 43 |
+| 29.06.2012 | 01.01.2013 | Art. 3 | totalrevidiert | OGS 2012, 45 |
+| 29.06.2012 | 01.01.2013 | Art. 6 Abs. 3 | geändert | OGS 2012, 45 |
+| 29.06.2012 | 01.01.2013 | Art. 11 | totalrevidiert | OGS 2012, 45 |
+| 29.06.2012 | 01.01.2013 | Art. 14 Abs. 1 | geändert | OGS 2012, 45 |
+| 29.06.2012 | 01.01.2013 | Art. 15 | totalrevidiert | OGS 2012, 45 |
+| 29.06.2012 | 01.01.2013 | Art. 16 Abs. 1 | geändert | OGS 2012, 45 |
+| 29.06.2012 | 01.01.2013 | Art. 16 Abs. 2 | geändert | OGS 2012, 45 |
+| 29.06.2012 | 01.01.2013 | Art. 17 Abs. 1 | geändert | OGS 2012, 45 |
+| 29.06.2012 | 01.01.2013 | Art. 20 | totalrevidiert | OGS 2012, 45 |
+| 26.06.2020 | 01.01.2021 | Art. 5 Abs. 1 | geändert | OGS 2020, 26 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.05.2008 | 01.01.2009 | Erstfassung | OGS 2008, 43 |
+| Art. 3 | 29.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 45 |
+| Art. 5 Abs. 1 | 26.06.2020 | 01.01.2021 | geändert | OGS 2020, 26 |
+| Art. 6 Abs. 3 | 29.06.2012 | 01.01.2013 | geändert | OGS 2012, 45 |
+| Art. 11 | 29.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 45 |
+| Art. 14 Abs. 1 | 29.06.2012 | 01.01.2013 | geändert | OGS 2012, 45 |
+| Art. 15 | 29.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 45 |
+| Art. 16 Abs. 1 | 29.06.2012 | 01.01.2013 | geändert | OGS 2012, 45 |
+| Art. 16 Abs. 2 | 29.06.2012 | 01.01.2013 | geändert | OGS 2012, 45 |
+| Art. 17 Abs. 1 | 29.06.2012 | 01.01.2013 | geändert | OGS 2012, 45 |
+| Art. 20 | 29.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 45 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 3
-Art. 6 Abs. 3
-Art. 11
-Art. 14 Abs. 1
-Art. 15
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-Art. 17 Abs. 1
-Art. 20
-
-29.05.2008
-29.06.2012
-29.06.2012
-29.06.2012
-29.06.2012
-29.06.2012
-29.06.2012
-29.06.2012
-29.06.2012
-29.06.2012
-
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Erstfassung
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-
-OGS 2008, 43
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
-OGS 2012, 45
-
-10
+[^1]: SR 836.2
+[^2]: GDB 101.0
+[^3]: SR [[SR|830.10
+[^4]: GDB 853.1
+[^5]: SR 830.1
+[^6]: SR 831.101
+[^7]: OGS 1958, 87, OGS 1962, 8, OGS 1983, 120, OGS 1997, 30
+[^8]: OGS 1962, 55, OGS 1971, 40
+[^9]: OGS 2007, 39
+[^10]: Art. 26 Abs. 3 FamZG
