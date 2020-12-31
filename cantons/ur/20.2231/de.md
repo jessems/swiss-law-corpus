@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "20.2231"
 title: "GESETZ über die Langzeitpflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/90665/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193472/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18254"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 20.2231
 GESETZ
 über die Langzeitpflege
-(vom 26. September 20101; Stand am 1. Januar 2011)
+(vom 26. September 20101; Stand am 1. Januar 2021)
 
 Das Volk des Kantons Uri,
 gestützt auf Artikel 25a Absatz 5 des Bundesgesetzes vom 18. März 1994
@@ -373,22 +373,6 @@ Meldepflicht und Publikation
 die Taxen, die für das folgende Jahr gelten.
 2 Der Kanton veröffentlicht die Taxen.
 
-4. Kapitel:
-
-BEITRÄGE DES KANTONS AN DIE GEMEINDEN
-
-1. Abschnitt:
-
-Beiträge an die Restfinanzierung
-
-Artikel 25
-
-Grundsatz
-
-1 Der Kanton leistet den für die Übernahme der ungedeckten Pflegekosten
-
-zuständigen Gemeinden pro pflegebedürftige Bewohnerin und Bewohner in
-einer Pflegeeinrichtung einen Pauschalbeitrag pro Pflegetag und Pflegebedarfsstufe.
 9
 
 SR 832.10)
@@ -396,56 +380,8 @@ SR 832.10)
 7
 
 20.2231
-2 Die Pauschalen decken 30 Prozent der durchschnittlich von den
-
-Gemeinden pro Pflegetag und Pflegebedarfsstufe zu übernehmenden ungedeckten Pflegekosten.
-3 Der Landrat regelt das Nähere durch eine Verordnung.
-
-2. Abschnitt:
-
-Investitionsbeiträge
-
-Artikel 26
-
-Höhe und Zuständigkeit
-
-1 Der Kanton gewährt an den Neu- und Ausbau von Pflegeeinrichtungen
-
-einen Beitrag von 150 000 Franken pauschal pro neu geschaffenen Pflegeheimplatz (Basis: Zürcher Baukostenindex vom 1. April 2010). Der
-Beitrag erhöht sich jährlich um die indexierte Teuerung.
-2 Für die Zusicherung der Investitionsbeiträge ist der Regierungsrat
-
-zuständig. Er kann die Beitragszusicherung mit Auflagen und Bedingungen
-verbinden.
-Artikel 27
-
-Beitragsvoraussetzungen
-
-Die Beitragszusicherung setzt voraus, dass der neue Pflegeheimplatz:
-a) die gesundheitspolizeilichen Anforderungen erfüllt;
-b) mit der kantonalen Versorgungsplanung in Einklang steht (Planungskonformität);
-c) zur Erfüllung der gemeindlichen Leistungsaufträge notwendig ist
-(Auftragskonformität), und
-d) aus strategischer, wirtschaftlicher und qualitativer Sicht zweckmässig
-und angemessen erscheint (betriebliche und wirtschaftliche Zweckmässigkeit und Angemessenheit).
-Artikel 28
-
-Auszahlung und Rückerstattung
-
-1 Die Auszahlung der zugesicherten Investitionsbeiträge erfolgt im Rahmen
-
-der vom Landrat bewilligten Kredite.
-
-2 Wird das subventionierte Objekt innert 25 Jahren seit der Schlusszahlung
-
-seinem Zweck entfremdet, ist der Kantonsbeitrag nach dem Verhältnis
-zwischen bestimmungsgemässer und tatsächlicher Verwendungsdauer
-zurückzuerstatten. In Härtefällen kann der Regierungsrat die Rückforderung
-ermässigen oder erlassen.
-
-8
-
-20.2231
+4. Kapitel:10
+Artikel 25-28
 5. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -467,7 +403,7 @@ Verwaltungsbeschwerde angefochten werden.
 
 4 Die Rechtspflege richtet sich nach den Bestimmungen der Verordnung
 
-über die Verwaltungsrechtspflege (VRPV)10.
+über die Verwaltungsrechtspflege (VRPV)11.
 Artikel 30
 
 Vollzug
@@ -476,40 +412,42 @@ Vollzug
 
 aus. Er erlässt die dazu erforderlichen Bestimmungen.
 
-2 Die zuständige Direktion11 nimmt für den Regierungsrat die Aufsicht wahr.
+2 Die zuständige Direktion12 nimmt für den Regierungsrat die Aufsicht wahr.
 3 Soweit dieses Gesetz oder dessen Ausführungsbestimmungen keine
 
-besonderen Zuständigkeiten festlegen, vollzieht das zuständige Amt 12 die
+besonderen Zuständigkeiten festlegen, vollzieht das zuständige Amt 13 die
 Vorschriften in der Langzeitpflege.
 Artikel 31
 
 Änderung bisherigen Rechts
 
-…13
+…
+
+14
+
+Aufgehoben durch VA vom 27. September 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 5. Juni 2020).
+11
+RB 2.2345
+12
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+13
+Amt für Gesundheit; siehe Organisationsreglement (RB 2.3322).
+14
+Die Änderungen wurden in den entsprechenden Erlass eingefügt.
+10
+
+8
+
+20.2231
 Artikel 32
 
 Übergangsbestimmung
 
 1 Bis 31. Dezember 2013 gewährt der Kanton Investitionsbeiträge an Pfle-
 
-geeinrichtungen nach bisherigem Recht14. Massgebend ist der Zeitpunkt, in
+geeinrichtungen nach bisherigem Recht15. Massgebend ist der Zeitpunkt, in
 dem das Beitragsgesuch vollständig eingereicht ist.
-
-RB 2.2345
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-12
-Amt für Gesundheit; siehe Organisationsreglement (RB 2.3322).
-13
-Die Änderungen wurden in den entsprechenden Erlass eingefügt.
-14
-Artikel 40 und 41 des Gesetzes vom 28. September 1997 über die öffentliche Sozialhilfe
-(Sozialhilfegesetz; RB 20.3421)
-10
-11
-
-9
-
-20.2231
 2 Erfüllt ein Vorhaben die Anspruchsvoraussetzungen nach bisherigem und
 
 neuem Recht, so richtet sich die Beitragsleistung nach dem für den
@@ -524,4 +462,8 @@ Im Namen des Volkes
 Der Landammann: Markus Züst
 Der Kanzleidirektor: Dr. Peter Huber
 
-10
+Artikel 40 und 41 des Gesetzes vom 28. September 1997 über die öffentliche Sozialhilfe
+(Sozialhilfegesetz; RB 20.3421)
+15
+
+9
