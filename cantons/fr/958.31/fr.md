@@ -1,33 +1,35 @@
 ---
 jurisdiction: "FR"
 number: "958.31"
-title: "Reglement über die Verteilung des Anteils des Kantons Freiburg am Nettogewinn der Gesellschaft der Loterie Romande"
+title: "Verordnung über die Verteilung der Nettogewinne der Gesellschaft der Loterie Romande"
 lang: "fr"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.31/versions/5747/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.31/versions/6691/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5699"
 format: "lexwork"
 ---
 
 958.31
 
-Règlement concernant la répartition des bénéfices nets de la Société de la loterie de la Suisse romande revenant au canton de Fribourg
+Ordonnance concernant la répartition des bénéfices nets de la Société de la Loterie de la Suisse romande
 
-du 27.11.1989 (version entrée en vigueur le 01.01.2016)
+du 09.12.2020 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels;
+Vu l'article 106 de la Constitution fédérale de la Confédération suisse du 18 avril 1999 (Cst. féd.);
 
-Vu ...
+Vu les articles 125 et suivants de la loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr);
 
-Vu la loi du 22 septembre 1982 réglant la durée des fonctions publiques accessoires;
+Vu le concordat du 20 mai 2019 sur les jeux d'argent au niveau suisse (CJA);
 
-Vu la 8e convention relative à la Loterie de la Suisse romande, du 4 avril 1979, et ses avenants des 30 novembre 1981, 4 novembre 1983, 6 février 1985 et 9 décembre 1987;
+Vu la convention romande du 29 novembre 2019 sur les jeux d'argent (CORJA);
 
-Vu les statuts de la Société de la loterie de la Suisse romande du 6 décembre 1986, modifiés le 2 juin 1987;
+Vu la loi du 17 septembre 2020 sur les jeux d'argent (LAJAr);
 
-Sur la proposition de la Direction des finances,
+Vu les statuts du 31 janvier 2020 de la Société de la Loterie de la Suisse romande;
+
+Sur la proposition de la Direction des finances et de la Direction de l'instruction publique, de la culture et du sport,
 
 Arrête:
 
@@ -35,145 +37,170 @@ Arrête:
 
 ###### Art. 1 Champ d'application
 
-<sup>1</sup> Le présent règlement régit la répartition de la partie des bénéfices nets de la Société de la loterie de la Suisse romande revenant au canton de Fribourg.
+<sup>1</sup> La présente ordonnance règle la répartition de la partie des bénéfices nets de la Société de la Loterie de la Suisse romande revenant au canton de Fribourg (ci-après: les bénéfices de la LORO).
 
-###### Art. 2 Affectation des bénéfices
+###### Art. 2 Compétences
 
-<sup>1</sup> Les bénéfices nets de la Société de la loterie de la Suisse romande sont attribués à des institutions d'utilité publique profitant au canton.
+<sup>1</sup> Les bénéfices de la LORO sont attribués par les organes de répartition institués par la présente ordonnance.
 
-<sup>2</sup> Ils ne doivent servir qu'à permettre ou faciliter des activités d'utilité publique.
+<sup>2</sup> Toutefois, une part de 7 % des bénéfices précités est attribuée par le Conseil d'Etat ainsi que par le biais du Fonds cantonal de la culture, du Fonds cantonal de l'action sociale et du Fonds cantonal du sport.
 
-<sup>3</sup> Ils ne peuvent en aucun cas être affectés à l'exécution d'obligations légales de droit public (art. 5 de la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels).
+<sup>3</sup> Le produit de cette part est réparti à raison de 500'000 francs par année en faveur de chacun des trois domaines précités (culture, social et sport); le solde est mis à la disposition du Conseil d'Etat.
 
-<sup>4</sup> …
+###### Art. 3 Comptabilisation
 
-###### Art. 3 Utilité publique
+<sup>1</sup> Conformément à l'article 126 al. 1 LJAr, les bénéfices de la LORO, y compris les montants à la disposition du Conseil d'Etat et ceux qui sont attribués par le biais des Fonds cantonaux de la culture, de l'action sociale et du sport, sont gérés séparément et n'entrent pas dans le compte de résultats de l'Etat.
 
-<sup>1</sup> Sont d'utilité publique, au sens de l'article 2 al. 1, les institutions sans but lucratif qui, à l'exclusion de tout préalable impératif d'opinion, d'idéologie ou de croyance, concourent au bien commun.
+<sup>2</sup> Le montant à la disposition du Conseil d'Etat est versé dans un fonds spécial régi par l'article 4 de la présente ordonnance.
 
-<sup>2</sup> Sont d'utilité publique les activités à finalité sociale propres à améliorer les conditions de vie de tout ou partie de la population ainsi que les activités tendant à promouvoir, au service du bien commun, la vie culturelle ou la recherche scientifique.
+<sup>3</sup> Les organes cantonaux de répartition peuvent également déposer les montants provenant des bénéfices de la LORO dans des fonds spéciaux ouverts auprès de l'Administration des finances, qui peut percevoir des frais pour l'administration desdits fonds.
 
-# 2 Organes d'application
+###### Art. 4 Fonds du Conseil d'Etat pour la promotion des projets culturels, sociaux et sportifs
 
-###### Art. 4 Conseil d'Etat
+<sup>1</sup> Le Fonds du Conseil d'Etat pour la promotion des projets culturels, sociaux et sportifs est constitué en remplacement du Fonds des taxes sur les loteries.
+
+<sup>2</sup> Le Conseil d'Etat décide de l'utilisation du Fonds conformément à la législation fédérale sur les jeux d'argent et au droit intercantonal qui en découle.
+
+<sup>3</sup> Le Fonds est géré par l'Administration des finances.
+
+###### Art. 5 Affectation des bénéfices
+
+<sup>1</sup> Les bénéfices de la LORO ne doivent servir qu'à permettre ou faciliter des activités d'utilité publique, telles qu'elles sont définies à l'article 17 CORJA, profitant prioritairement à la population du canton.
+
+# 2 Organisation
+
+## 2.1 Conseil d'Etat
+
+###### Art. 6 Attributions
 
 <sup>1</sup> Le Conseil d'Etat a les attributions suivantes:
 
-- a) il nomme, pour une période administrative, le président et les autres membres de la Commission cantonale de la loterie romande (ci-après: la Commission), en veillant à y assurer une équitable représentation des milieux concernés par les problèmes sociaux et la vie culturelle du canton;
-- b) en cas de nécessité, il nomme, pour tout ou partie d'une période administrative, le secrétaire de la Commission;
-- c) il veille au respect, par la Commission, de la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels et du présent règlement;
-- d) il examine les propositions de répartition des bénéfices nets de la Société de la loterie de la Suisse romande qui lui sont soumises par la Commission et formule ses remarques et propositions;
-- e) il approuve par arrêté les décisions de répartition prises par la Commission.
+- a) il nomme, pour une période administrative, le président ou la présidente et les autres membres des organes chargés de la répartition des bénéfices de la LORO, en veillant à assurer une équitable représentation des milieux concernés du canton;
+- b) il veille au respect, par les organes de répartition, de la législation fédérale et des concordats intercantonaux sur les jeux d'argent;
+- c) il examine les propositions de répartition des bénéfices de la LORO qui lui sont soumises par les organes de répartition et formule ses remarques et propositions;
+- d) il approuve, par arrêté, les décisions de répartition et de révocation prises par les organes de répartition;
+- e) dans le cadre du montant laissé à sa disposition, il instruit les demandes de contributions qui lui sont adressées et statue sur ces demandes.
 
-###### Art. 5 Commission cantonale de la loterie romande – Organisation
+## 2.2 Organes cantonaux de répartition
 
-<sup>1</sup> La Commission est composée d'un président et de six ou huit membres. Elle comprend en outre deux membres avec voix consultative représentant les services des affaires culturelles et des affaires sociales.
+###### Art. 7 Commissions cantonales LORO
 
-<sup>2</sup> Son secrétariat est assuré par l'un de ses membres ou, sur décision du Conseil d'Etat, par une personne choisie hors de son sein.
+<sup>1</sup> Sont institués, pour statuer sur les demandes de contributions, les deux organes de répartition suivants:
 
-###### Art. 6 Commission cantonale de la loterie romande – Attributions
+- a) la Commission cantonale de la Loterie romande pour les domaines de la culture et du social (ci-après: la Commission LORO culture et social);
+- b) la Commission cantonale de la Loterie romande pour le domaine du sport (ci-après: la Commission LORO sport).
 
-<sup>1</sup> Les attributions de la Commission sont les suivantes:
+<sup>2</sup> Conformément à l'article 8 al. 1 let. b CORJA, les contributions destinées au sport-handicap relèvent de la compétence de la Commission LORO culture et social.
 
-- a) elle instruit les demandes de contributions qui lui sont adressées;
-- b) elle présente au Conseil d'Etat des propositions de décisions concernant lesdites demandes;
-- c) elle étudie les suggestions et objections formulées, au sujet de ces propositions, par le Conseil d'Etat;
-- d) elle décide sur les demandes de contributions instruites;
-- e) elle vérifie l'emploi des contributions accordées;
-- f) elle prend les décisions concernant l'annulation et le remboursement des contributions qui ont perdu leur justification.
+###### Art. 8 Composition de la Commission LORO culture et social
 
-###### Art. 7 Administration des finances
+<sup>1</sup> Les membres de la Commission LORO culture et social sont nommés par le Conseil d'Etat.
 
-<sup>1</sup> Les fonds provenant du bénéfice de la Société de la loterie de la Suisse romande et qui sont attribués au canton sont, émoluments déduits, tenus à la disposition de la Commission sur un compte spécial géré par l'Administration des finances.
+<sup>2</sup> La Commission est composée d'un président ou d'une présidente et de six ou huit membres. Elle comprend en outre deux membres, avec voix consultative, représentant le Service de la culture et le Service de l'action sociale.
 
-# 3 Procédure
+###### Art. 9 Composition de la Commission LORO sport
 
-###### Art. 8 Demandes de contributions – Principes
+<sup>1</sup> Les membres de la Commission LORO sport sont nommés par le Conseil d'Etat.
 
-<sup>1</sup> Les demandes de contributions doivent être adressées par écrit à la Commission.
+<sup>2</sup> La Commission est composée d'un président ou d'une présidente et de quatre ou six membres. L'organisation faîtière cantonale des associations sportives est représentée par deux personnes et le Service du sport ainsi que le Service des bâtiments le sont chacun par une personne.
 
-<sup>2</sup> Elles doivent émaner de l'institution qui veut en bénéficier et être accompagnées des pièces justificatives utiles (notamment statuts, acte de fondation, liste des membres du comité, comptes approuvés avec le rapport des contrôleurs, budget adopté, devis, plan financier).
+###### Art. 10 Compétences
 
-<sup>3</sup> Nul ne peut prétendre un droit à la contribution qu'il sollicite.
+<sup>1</sup> Les compétences des organes cantonaux de répartition sont les suivantes:
 
-###### Art. 9 Demandes de contributions – Demandes irrecevables
+- a) ils instruisent les demandes de contributions qui leur sont adressées;
+- b) ils présentent au Conseil d'Etat des propositions de décisions concernant lesdites demandes;
+- c) ils étudient les suggestions et objections formulées par le Conseil d'Etat au sujet de ces propositions;
+- d) ils décident sur les demandes de contributions instruites;
+- e) ils vérifient l'emploi des contributions accordées;
+- f) ils prennent les décisions concernant l'annulation et le remboursement des contributions qui ont perdu leur justification.
 
-<sup>1</sup> Les demandes émanant d'un particulier ou d'un groupe de personnes dépourvu de la personnalité juridique ne sont pas recevables.
+###### Art. 11 Attribution aux Commissions des bénéfices de la LORO
 
-<sup>2</sup> Les demandes qui tendent à obtenir une garantie de couverture d'un déficit ne sont pas recevables.
+<sup>1</sup> La part des bénéfices de la LORO attribuée à chacune des deux Commissions cantonales LORO est déterminée conformément à l'article 41 al. 2 let. b des statuts du 31 janvier 2020 de la Société de la Loterie de la Suisse romande.
 
-###### Art. 10 Demandes de contributions – Délais
+## 2.3 Services de l'Etat
 
-<sup>1</sup> La Commission procède à des attributions chaque trimestre. Les délais pour le dépôt des demandes de contributions sont fixés à la fin des mois de janvier, avril, juillet et octobre.
+###### Art. 12 Culture, action sociale et sport
 
-<sup>2</sup> Les demandes qui ne sont pas présentées de façon complète avant les délais fixés sont traitées au cours du trimestre suivant.
+<sup>1</sup> Le Service de la culture, le Service de l'action sociale et le Service du sport administrent ou participent à l'administration des fonds ressortissant à leurs domaines de compétence respectifs dans lesquels est versée la part des bénéfices de la LORO prescrite à l'article 2 al. 2 de la présente ordonnance.
 
-###### Art. 11 Demandes de contributions – Renouvellement d'une demande
+# 3 Dispositions communes aux organes cantonaux de répartition
 
-<sup>1</sup> Le bénéficiaire d'une contribution n'est, sauf cas exceptionnel, pas admis à présenter une nouvelle demande au cours de la même année.
+###### Art. 13 Organisation et fonctionnement
 
-###### Art. 12 Examen des demandes – Informations complémentaires
+<sup>1</sup> L'organisation et le fonctionnement des organes cantonaux de répartition sont régis par les articles 8 à 13 CORJA. Chaque commission adopte en particulier un règlement interne.
 
-<sup>1</sup> La Commission peut en tout temps exiger de qui lui a adressé une demande de contribution qu'il complète son information.
+<sup>2</sup> A titre supplétif, les dispositions du règlement sur l'organisation et le fonctionnement des commissions de l'Etat sont applicables par analogie.
 
-###### Art. 13 Examen des demandes – Consultation des services
+<sup>3</sup> La durée des fonctions des membres des organes cantonaux de répartition est régie par la loi réglant la durée des fonctions publiques accessoires.
 
-<sup>1</sup> La Commission instruit les demandes de contributions qui lui sont présentées en donnant aux services de l'Etat qu'elles concernent la possibilité de faire connaître leurs points de vue.
+<sup>4</sup> Les frais de fonctionnement des organes cantonaux de répartition sont couverts par la part des bénéfices de la LORO revenant à leurs domaines respectifs.
 
-###### Art. 14 Examen des demandes – Transmission des propositions
+###### Art. 14 Révision des comptes
 
-<sup>1</sup> Lorsque la Commission a achevé l'instruction des demandes recevables, elle fait part à la Direction des finances, à l'intention du Conseil d'Etat, des décisions qu'elle se propose de prendre.
+<sup>1</sup> Les comptes des organes cantonaux de répartition sont vérifiés chaque année par l'Inspection des finances. Il en est de même pour les Fonds cantonaux alimentés par les bénéfices de la LORO.
 
-###### Art. 15 Décision
+###### Art. 15 Rapport annuel
 
-<sup>1</sup> Après avoir pris connaissance des éventuelles suggestions ou objections du Conseil d'Etat, la Commission décide de l'acceptation totale ou partielle ou du refus de la demande de contribution en question.
+<sup>1</sup> Les organes cantonaux de répartition publient annuellement leurs rapports d'activité, qui contiennent notamment les informations suivantes:
 
-<sup>2</sup> Les décisions de la Commission, approuvées par le Conseil d'Etat, sont définitives.
+- a) les noms des bénéficiaires et les montants alloués par domaine;
+- b) la nature des activités et des projets soutenus;
+- c) les états financiers synthétiques des comptes.
 
-# 4 Dispositions finales
+# 4 Critères d'attribution des contributions et procédure
 
-###### Art. 16 Entrée en vigueur
+###### Art. 16 Principe
 
-<sup>1</sup> Ce règlement entre en vigueur le 1<sup>er</sup> décembre 1989.
+<sup>1</sup> Les règles déterminant les critères d'attribution des contributions et celles qui régissent la procédure sont énoncées aux articles 17 et suivants CORJA ainsi qu'aux articles qui suivent.
 
-<sup>2</sup> Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+<sup>2</sup> Les organes cantonaux de répartition peuvent prévoir, dans leur règlement interne, des critères d'attribution des contributions plus détaillés.
 
-BL/AGS 1989 f 436 / d 442
+###### Art. 17 Demandes de contributions – Principes
+
+<sup>1</sup> Les demandes de contributions doivent être adressées par écrit à l'organe cantonal de répartition compétent.
+
+<sup>2</sup> Les requêtes adressées à la Commission LORO culture et social doivent, en principe, émaner du demandeur qui veut en bénéficier et être accompagnées des pièces justificatives utiles (notamment statuts, acte de fondation, liste des membres du comité, comptes approuvés avec le rapport de l'organe de contrôle, description du projet, budget adopté, devis, plan financier, bilan des activités précédentes).
+
+<sup>3</sup> Les requêtes adressées à la Commission LORO sport doivent émaner des associations, fédérations, clubs, sociétés sportifs ou d'autres institutions à but non lucratif ainsi que, pour le sport scolaire facultatif, des établissements scolaires. Elles doivent être accompagnées des pièces justificatives utiles (p. ex. statuts, acte de fondation, liste des membres du comité, liste des membres, comptes approuvés avec le rapport de révision, description du projet, budget adopté, devis, plan financier, bilan des activités précédentes).
+
+###### Art. 18 Demandes de contributions – Délais
+
+<sup>1</sup> Les organes cantonaux de répartition procèdent à des attributions chaque trimestre. Les termes pour le dépôt des demandes de contributions sont fixés à la fin des mois de janvier, avril, juillet et octobre.
+
+<sup>2</sup> Les demandes qui ne sont pas présentées de façon complète avant les échéances fixées sont traitées au cours du trimestre suivant.
+
+###### Art. 19 Demandes de contributions – Renouvellement d'une demande
+
+<sup>1</sup> Le ou la bénéficiaire d'une contribution n'est, sauf cas exceptionnel, pas admis‑e à présenter une nouvelle demande au cours de la même année.
+
+###### Art. 20 Examen des demandes – Informations complémentaires
+
+<sup>1</sup> Les organes cantonaux de répartition peuvent en tout temps exiger de qui leur a adressé une demande de contribution qu'il complète son information.
+
+###### Art. 21 Examen des demandes – Consultation des services
+
+<sup>1</sup> Les organes cantonaux de répartition instruisent les demandes de contributions qui leur sont présentées en donnant aux services de l'Etat qu'elles concernent la possibilité de faire connaître leurs points de vue.
+
+###### Art. 22 Examen des demandes – Transmission des propositions
+
+<sup>1</sup> Lorsque l'organe cantonal de répartition a achevé l'instruction des demandes recevables, il fait part à la Direction compétente, à l'intention du Conseil d'Etat, des décisions qu'il se propose de prendre.
+
+###### Art. 23 Décision
+
+<sup>1</sup> Après avoir pris connaissance des éventuelles suggestions ou objections du Conseil d'Etat, l'organe cantonal de répartition décide en toute indépendance de l'acceptation totale ou partielle ou du refus de la demande de contribution en question.
+
+2020_179
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 27.11.1989 | Acte | acte de base | 01.12.1989 | BL/AGS 1989 f 436 / d 442 |
-| 30.11.1999 | Préambule | modifié | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| 30.11.1999 | Art. 2 | modifié | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| 30.11.1999 | Art. 5 | modifié | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| 30.11.1999 | Art. 8 | modifié | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| 30.11.1999 | Art. 10 | modifié | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| 14.11.2002 | Art. 7 | modifié | 01.01.2003 | 2002_120 |
-| 07.12.2015 | Art. 6 | modifié | 01.01.2016 | 2015_131 |
-| 07.12.2015 | Art. 8 | modifié | 01.01.2016 | 2015_131 |
-| 07.12.2015 | Art. 10 | modifié | 01.01.2016 | 2015_131 |
-| 07.12.2015 | Art. 11 | modifié | 01.01.2016 | 2015_131 |
-| 07.12.2015 | Art. 12 | modifié | 01.01.2016 | 2015_131 |
-| 07.12.2015 | Art. 13 | modifié | 01.01.2016 | 2015_131 |
-| 07.12.2015 | Art. 15 | modifié | 01.01.2016 | 2015_131 |
+| 09.12.2020 | Acte | acte de base | 01.01.2021 | 2020_179 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 27.11.1989 | 01.12.1989 | BL/AGS 1989 f 436 / d 442 |
-| Préambule | modifié | 30.11.1999 | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| Art. 2 | modifié | 30.11.1999 | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| Art. 5 | modifié | 30.11.1999 | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| Art. 6 | modifié | 07.12.2015 | 01.01.2016 | 2015_131 |
-| Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 8 | modifié | 30.11.1999 | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| Art. 8 | modifié | 07.12.2015 | 01.01.2016 | 2015_131 |
-| Art. 10 | modifié | 30.11.1999 | 01.01.2000 | BL/AGS 1999 f 528 / d 540 |
-| Art. 10 | modifié | 07.12.2015 | 01.01.2016 | 2015_131 |
-| Art. 11 | modifié | 07.12.2015 | 01.01.2016 | 2015_131 |
-| Art. 12 | modifié | 07.12.2015 | 01.01.2016 | 2015_131 |
-| Art. 13 | modifié | 07.12.2015 | 01.01.2016 | 2015_131 |
-| Art. 15 | modifié | 07.12.2015 | 01.01.2016 | 2015_131 |
+| Acte | acte de base | 09.12.2020 | 01.01.2021 | 2020_179 |
