@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/97654/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 sur la gestion et le contrôle administratifs et
 financiers du canton
 (LGCAF)
-du 24.06.1980 (état 01.01.2020)
+du 24.06.1980 (état 01.01.2021)
 
 Le Grand Conseil du canton du Valais
 vu la nécessité d'une codification des principes relatifs à la gestion administrative et financière;
@@ -851,6 +851,46 @@ compte de l’Etat du Valais.
 
 Le postfinancement du fonds est autorisé.
 
+Art. 22d * Réserve de politique budgétaire
+Une réserve est instituée pour la gestion de la politique budgétaire cantonale. Elle contribue à assurer l’équilibre annuel du compte de résultats et
+du compte de financement lorsque des charges ou dépenses nouvelles,
+imprévues ou extraordinaires s’ajoutent aux crédits budgétaires habituels
+ou lorsqu’un événement particulier vient remettre en question le financement du développement ordinaire des prestations publiques. Elle favorise
+un financement pérenne des prestations publiques.
+1
+
+La dotation initiale de la réserve s’opère par l’affectation du capital propre
+de l’Etat pour un montant maximal de 100 millions de francs. Des dotations
+ultérieures par le capital propre de l’Etat peuvent être autorisées par le
+Grand Conseil.
+2
+
+La réserve peut être alimentée soit par voie budgétaire, soit par l’affectation de tout ou partie des excédents réalisés au compte, à condition qu’il ne
+s’ensuit ni excédent de charges, ni insuffisance de financement.
+3
+
+16
+
+611.1
+Les prélèvements sur la réserve sont autorisés au moment de l’établissement du compte, à hauteur maximale des découverts réalisés. Ils peuvent
+également être prévus au budget si la situation financière du canton ne permet pas d'assurer le financement intégral des prestations publiques. Dans
+tous les cas, le prélèvements s'effectuent dans le cadre des situations décrites à l'alinéa 1 du présent article.
+4
+
+La réserve intervient à titre subsidiaire si le budget ou d’autres fonds ne
+permettent pas de financer les prestations publiques et ne se substitue pas
+à des financements de tiers.
+5
+
+Les alimentations et prélèvements sont rapportés spécialement dans les
+messages du Conseil d’Etat accompagnant le projet de budget et le
+compte et dans le rapport accompagnant la planification intégrée pluriannuelle.
+6
+
+7
+
+La réserve ne peut pas être négative et sa fortune ne porte pas d’intérêts.
+
 1.4 Planification intégrée pluriannuelle - Budget - Compte - Rapport de
 gestion *
 Art. 23 *
@@ -870,11 +910,8 @@ budget. *
 
 3
 
-16
-
 …
 
-611.1
 Art. 24 *
 
 Contenu et structure
@@ -891,6 +928,9 @@ Elle donne une vue d'ensemble sur: *
 a)
 
 les objectifs politiques, les priorités et les critères de qualité et de performance à atteindre par l'Etat;
+17
+
+611.1
 b) * les charges et les revenus du compte de résultats nécessaires à la
 réalisation des objectifs, priorités et critères fixés;
 c)
@@ -930,9 +970,6 @@ déclinés par le Conseil d'Etat en termes de mandats de prestations stratégiqu
 Un projet de budget complémentaire est élaboré si la situation économique le requiert. Le Conseil d'Etat peut proposer son approbation sous réserve. *
 4
 
-17
-
-611.1
 Si le budget n'est pas approuvé par le Grand Conseil, le Conseil d'Etat est
 autorisé à engager les dépenses indispensables au fonctionnement de l'administration. *
 5
@@ -944,6 +981,9 @@ Compte et rapport de gestion - Compétence
 Le Conseil d'Etat soumet au Grand Conseil pour la session de juin de l'année suivante le compte de l'année précédente et le message qui l'accom pagne, ainsi que le rapport de gestion. *
 1
 
+18
+
+611.1
 Le Grand Conseil examine le compte de l'Etat et le rapport de gestion et
 délibère sur leur approbation.
 2
@@ -983,9 +1023,6 @@ réserve de dispositions légales spéciales, décidées par le Grand Conseil, e
 approuvées avec le budget. *
 1
 
-18
-
-611.1
 La compétence déléguée au Conseil d'Etat, sur la base de dispositions
 spéciales, de décider un crédit d'engagement concernant une dépense
 nouvelle est fixée de façon uniforme à un montant de quatre millions de
@@ -1000,6 +1037,9 @@ Sous réserve de dispositions légales spéciales, les dépenses liées sont
 décidées par le Conseil d'Etat et approuvées avec le budget. *
 1
 
+19
+
+611.1
 Art. 30a * Conventions-programmes avec la Confédération
 La compétence de conclure des conventions-programmes avec la Confédération appartient au Conseil d'Etat, sous réserve de l'approbation du
 Grand Conseil pour les conventions dont le montant des dépenses brutes à
@@ -1040,9 +1080,6 @@ b) * définit pour chaque service, les budgets globaux par objectif politique
 et groupe de produits sur la base des budgets annuels du compte de
 résultats et du compte des investissements;
 c) * établit et met à jour la planification intégrée pluriannuelle;
-19
-
-611.1
 d) * engage les dépenses prévues au budget sous réserve des compétences des départements;
 e) * décide de l'utilisation anticipée d'un crédit conformément à l'article 21
 alinéa 2 et à l'article 22;
@@ -1050,6 +1087,9 @@ f) * décide des crédits complémentaires et supplémentaires et des dépasseme
 22;
 g) * décide des transactions immobilières jusqu'à concurrence du montant
 délégué pour les crédits d'objet, sans autorisation du Grand Conseil;
+20
+
+611.1
 h) * décide des emprunts nécessaires à la couverture de l'insuffisance de
 financement approuvée par le Grand Conseil, ainsi qu'au refinancement des emprunts arrivant à échéance.
 Art. 31a * Critères de compétence déterminants
@@ -1084,18 +1124,14 @@ donner des ordres de paiement dans le cadre du budget. *
 Art. 33
 1
 
+Départements
+
 Les départements sont responsables:
 
 a)
 
-20
-
-Départements
-
 de la gestion économique et judicieuse des crédits et des éléments
 de patrimoine mis à leur disposition;
-
-611.1
 b)
 de la défense de leurs droits pécuniaires à l'égard de tiers;
 c) * du respect des règles relatives au contrôle des crédits et de la tenue
@@ -1109,6 +1145,9 @@ et opérationnels et de leurs rapports de controlling.
 
 Les départements définissent les budgets par produit. *
 
+21
+
+611.1
 Art. 34
 
 Département compétent
@@ -1149,9 +1188,6 @@ nécessité et l'opportunité des dépenses du compte de résultats et du
 compte des investissements. *
 4
 
-21
-
-611.1
 Sous réserve de dispositions légales contraires, il représente le canton
 devant les tribunaux pour le recouvrement de prétentions financières ou
 pour la défense d'intérêts patrimoniaux.
@@ -1161,6 +1197,9 @@ Art. 34a * Procédures d'encaissement et de recouvrement
 En cas de contestation de créances de droit public de l'Etat et sous réserve des dispositions légales spéciales, le département dont l'affaire relève du domaine d'activité statue par voie de décision susceptible de recours auprès du Conseil d'Etat.
 1
 
+22
+
+611.1
 Pour le recouvrement des créances cantonales de droit public, les organes chargés des tâches d'encaissement et de recouvrement peuvent
 consulter et utiliser les données fiscales, dans la mesure où celles-ci sont
 nécessaires à l'accomplissement des tâches précitées. Les données fiscales portées à la connaissance des organes chargés des tâches d’encaissement et de recouvrement sont protégées par le secret de fonction selon
@@ -1176,9 +1215,6 @@ et, d'autre part, de l'intérêt public à une gestion rationnelle des créances
 l'Etat.
 3
 
-22
-
-611.1
 2 Haute surveillance et surveillance de la gestion administrative
 et contrôle de la gestion financière
 2.1 Champ d'application, but et genre de haute surveillance et de
@@ -1206,6 +1242,9 @@ de l'administration cantonale, mais auxquels le canton confie des
 tâches publiques ou octroie des prestations financières (subventions,
 prêts, avances). Restent réservées les dispositions destinées à préserver l'autonomie communale.
 
+23
+
+611.1
 A défaut d'autres dispositions légales, le Conseil d'Etat fixe les modalités
 du contrôle des prestations financières de l'Etat.
 2
@@ -1231,9 +1270,6 @@ en matière de gestion du personnel, de locaux et de matériel; elles
 agissent de même pour les institutions dépendant de l'Etat ou subventionnées par lui;
 elles examinent la manière dont les biens de l'Etat ont été gérés.
 
-23
-
-611.1
 Art. 37
 
 But, contenu et genre de contrôle financier
@@ -1271,8 +1307,11 @@ surveille la gestion administrative dont il est responsable et assume la gestion
 
 2
 
+24
+
 Il exerce ces tâches par les départements compétents.
 
+611.1
 Art. 39
 
 Grand Conseil
@@ -1300,9 +1339,6 @@ Art. 43 *
 
 …
 
-24
-
-611.1
 2.3 Le contrôle exercé par l'inspection des finances
 Art. 44
 
@@ -1331,7 +1367,12 @@ a)
 
 de contrôler sur le plan fiduciaire l'ensemble de la gestion financière
 du canton à toutes les phases de l'exécution du budget et de l'établissement du compte de l'Etat;
+
+25
+
+611.1
 b)
+
 d'organiser sur le plan technique et de surveiller les contrôles que
 doivent tenir les services et les offices pour leurs crédits et leurs crédits d'engagement;
 c)
@@ -1353,9 +1394,6 @@ Elle donne son avis sur toutes les questions qui touchent au contrôle de la
 gestion financière.
 2
 
-25
-
-611.1
 Art. 47
 1
 
@@ -1370,8 +1408,8 @@ les départements et leurs services, ainsi que la chancellerie d'Etat;
 les institutions, exploitations, corporations, établissements et patrimoines, selon et dans les limites de l'article 35, soumis à la présente
 loi et bénéficiaires de prestations financières de l'Etat.
 
-La gestion financière des tribunaux est également soumise au contrôle de
-l'inspection des finances.
+La gestion financière des tribunaux, du ministère public et du Conseil de
+la magistrature est également soumise au contrôle de l'inspection des finances. *
 2
 
 Art. 48
@@ -1390,6 +1428,9 @@ toutes les indications nécessaires à l'accomplissement de sa mission.
 L'inspection des finances ordonne l'activité des organes de contrôle internes.
 3
 
+26
+
+611.1
 Art. 49
 
 Documentation et renseignements
@@ -1418,9 +1459,6 @@ L'Inspection des finances consigne par écrit le résultat de toutes ses investi
 présidents des commissions des finances et de gestion du Grand Conseil. *
 1
 
-26
-
-611.1
 Elle donne connaissance à l'instance contrôlée de ses observations.
 Celles-ci sont accompagnées d'une proposition.
 2
@@ -1450,6 +1488,9 @@ L'Inspection des finances traite directement avec les commissions des finances e
 à son contrôle. *
 1
 
+27
+
+611.1
 Elle établit chaque année à l'intention du Grand Conseil et du Conseil
 d'Etat un rapport d'activité.
 2
@@ -1472,14 +1513,10 @@ pour l'accomplissement des tâches qui lui étaient dévolues par les dispositio
 1
 
 a)
-
-des articles 197 et 219 alinéa 5 de la loi fiscale du 10 mars 1976;
-27
-
-611.1
 b)
 2
 
+des articles 197 et 219 alinéa 5 de la loi fiscale du 10 mars 1976;
 des articles 1 et 2 du règlement sur la péréquation financière intercommunale du 8 septembre 1976.
 
 …*
@@ -1500,6 +1537,9 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. Il ar r
 de départ élaboré conformément aux prescriptions de cette loi.
 1
 
+28
+
+611.1
 T1 Disposition transitoire de la modification du 15.12.2004 *
 Art. T1-1 *
 Les dispositions relatives à la gestion par mandats de prestations s’appliquent exclusivement aux unités organisationnelles dont le budget a été
@@ -1518,7 +1558,33 @@ Le compte 2017 est établi selon les dispositions en vigueur avant le 1 er
 septembre 2017.
 1
 
-28
+T3 Disposition transitoire de la modification du 13.11.2020 *
+Art. T3-1 * Mesures d’aides financières cantonales visant à surmonter les
+conséquences de la pandémie de Covid-19
+Les prélèvements sur la réserve de politique budgétaire de l'article 22d de
+la présente loi sont autorisés pour financer les mesures d'aides financières
+cantonales visant à surmonter les conséquences de la pandémie de Covid19.
+1
+
+Le canton peut soutenir financièrement les entreprises et les personnes
+privées particulièrement touchées par les conséquences de la pandémie de
+Covid-19 en raison de la nature même de leur activité.
+2
+
+Les aides financières cantonales incluent la part de financement de la
+Confédération prévue dans la loi fédérale du 25 septembre 2020 sur les
+bases légales des ordonnances du Conseil fédéral visant à surmonter la
+pandémie de Covid-19.
+3
+
+29
+
+611.1
+Le Conseil d'Etat est compétent pour fixer par décision les secteurs soutenus, les conditions d'octroi spécifiques au secteur et les bénéficiaires des
+aides financières cantonales.
+4
+
+30
 
 611.1
 
@@ -1784,7 +1850,7 @@ BO/Abl. 30/2004,
 BO/Abl. 30/2004,
 49/2004
 
-29
+31
 
 611.1
 Décision
@@ -2068,7 +2134,7 @@ BO/Abl. 2/2005,
 BO/Abl. 2/2005,
 17/2005
 
-30
+32
 
 611.1
 Décision
@@ -2352,7 +2418,7 @@ BO/Abl. 28/2010,
 BO/Abl. 28/2010,
 51/2010
 
-31
+33
 
 611.1
 Décision
@@ -2641,7 +2707,7 @@ BO/Abl. 49/2016,
 BO/Abl. 49/2016,
 26/2017
 
-32
+34
 
 611.1
 Décision
@@ -2925,7 +2991,7 @@ BO/Abl. 49/2016,
 BO/Abl. 49/2016,
 26/2017
 
-33
+35
 
 611.1
 Décision
@@ -3209,7 +3275,7 @@ BO/Abl. 49/2016,
 BO/Abl. 49/2016,
 26/2017
 
-34
+36
 
 611.1
 Décision
@@ -3493,7 +3559,7 @@ BO/Abl. 49/2016,
 BO/Abl. 49/2016,
 26/2017
 
-35
+37
 
 611.1
 Décision
@@ -3777,7 +3843,7 @@ BO/Abl. 49/2016,
 BO/Abl. 49/2016,
 26/2017
 
-36
+38
 
 611.1
 Décision
@@ -3950,6 +4016,34 @@ Art. 22c
 
 introduit
 
+13.11.2020
+13.11.2020
+
+01.01.2021
+31.12.2020
+
+Art. 47 al. 2
+Art. 22d
+
+modifié
+introduit
+
+13.11.2020
+
+31.12.2020
+
+Titre T3
+
+introduit
+
+13.11.2020
+
+31.12.2020
+
+Art. T3-1
+
+introduit
+
 BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
@@ -3990,8 +4084,15 @@ BO/Abl. 49/2016,
 26/2017
 RO/AGS 2019-105,
 2019-106
+RO/AGS 2020-054
+RO/AGS 2021-022,
+2021-023
+RO/AGS 2021-022,
+2021-023
+RO/AGS 2021-022,
+2021-023
 
-37
+39
 
 611.1
 
@@ -4257,7 +4358,7 @@ Titre 1.1
 
 Art. 1 al. 1
 
-38
+40
 
 611.1
 Elément
@@ -4540,7 +4641,7 @@ BO/Abl. 49/2016,
 BO/Abl. 49/2016,
 26/2017
 
-39
+41
 
 611.1
 Elément
@@ -4823,7 +4924,7 @@ BO/Abl. 2/2005,
 BO/Abl. 49/2016,
 26/2017
 
-40
+42
 
 611.1
 Elément
@@ -5106,7 +5207,7 @@ BO/Abl. 49/2016,
 BO/Abl. 49/2016,
 26/2017
 
-41
+43
 
 611.1
 Elément
@@ -5389,7 +5490,7 @@ BO/Abl. 2/2005,
 BO/Abl. 49/2016,
 26/2017
 
-42
+44
 
 611.1
 Elément
@@ -5533,6 +5634,14 @@ Art. 22c
 
 introduit
 
+Art. 22d
+
+13.11.2020
+
+31.12.2020
+
+introduit
+
 Titre 1.4
 
 15.12.2004
@@ -5613,14 +5722,6 @@ Art. 25 al. 1
 
 modifié
 
-Art. 26 al. 1
-
-15.12.2004
-
-01.05.2005
-
-modifié
-
 BO/Abl. 49/2016,
 26/2017
 BO/Abl. 24/2007,
@@ -5654,6 +5755,8 @@ BO/Abl. 49/2016,
 26/2017
 RO/AGS 2019-105,
 2019-106
+RO/AGS 2021-022,
+2021-023
 BO/Abl. 2/2005,
 17/2005
 BO/Abl. 49/2016,
@@ -5674,10 +5777,8 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
-BO/Abl. 2/2005,
-17/2005
 
-43
+45
 
 611.1
 Elément
@@ -5688,16 +5789,24 @@ Modification
 
 Source publication
 
-11.11.2016
+15.12.2004
 
 Entrée en
 vigueur
-01.09.2017
+01.05.2005
 
 Art. 26 al. 1
-Art. 26 al. 2
+Art. 26 al. 1
 
 modifié
+
+11.11.2016
+
+01.09.2017
+
+modifié
+
+Art. 26 al. 2
 
 15.12.2004
 
@@ -5897,14 +6006,8 @@ Art. 30 al. 1
 
 modifié
 
-Art. 30a
-
-13.09.2007
-
-01.01.2010
-
-introduit
-
+BO/Abl. 2/2005,
+17/2005
 BO/Abl. 49/2016,
 26/2017
 BO/Abl. 2/2005,
@@ -5957,10 +6060,8 @@ BO/Abl. 28/2010,
 51/2010
 BO/Abl. 49/2016,
 26/2017
-BO/Abl. 28/2010,
-51/2010
 
-44
+46
 
 611.1
 Elément
@@ -5971,16 +6072,24 @@ Modification
 
 Source publication
 
-13.05.2004
+13.09.2007
 
 Entrée en
 vigueur
+01.01.2010
+
+Art. 30a
+Art. 31 al. 1, a)
+
+introduit
+
+13.05.2004
+
 01.12.2004
 
-Art. 31 al. 1, a)
-Art. 31 al. 1, a)
-
 modifié
+
+Art. 31 al. 1, a)
 
 15.12.2004
 
@@ -6180,14 +6289,8 @@ Art. 34 al. 2, g)
 
 modifié
 
-Art. 34 al. 2, g)
-
-11.11.2016
-
-01.09.2017
-
-modifié
-
+BO/Abl. 28/2010,
+51/2010
 BO/Abl. 30/2004,
 49/2004
 BO/Abl. 2/2005,
@@ -6240,10 +6343,8 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 2/2005,
 17/2005
-BO/Abl. 49/2016,
-26/2017
 
-45
+47
 
 611.1
 Elément
@@ -6260,10 +6361,18 @@ Entrée en
 vigueur
 01.09.2017
 
+Art. 34 al. 2, g)
 Art. 34 al. 4
-Art. 34a
 
 modifié
+
+11.11.2016
+
+01.09.2017
+
+modifié
+
+Art. 34a
 
 13.05.2004
 
@@ -6351,12 +6460,16 @@ Art. 45 al. 1, e)
 
 introduit
 
+Art. 47 al. 2
 Art. 50 al. 1
 
+13.11.2020
 13.05.2004
 
+01.01.2021
 01.12.2004
 
+modifié
 modifié
 
 Art. 51 al. 1
@@ -6415,6 +6528,24 @@ Art. T2-1
 
 introduit
 
+Titre T3
+
+13.11.2020
+
+31.12.2020
+
+introduit
+
+Art. T3-1
+
+13.11.2020
+
+31.12.2020
+
+introduit
+
+BO/Abl. 49/2016,
+26/2017
 BO/Abl. 49/2016,
 26/2017
 BO/Abl. 30/2004,
@@ -6439,6 +6570,7 @@ BO/Abl. 30/2004,
 49/2004
 BO/Abl. 2/2005,
 17/2005
+RO/AGS 2020-054
 BO/Abl. 30/2004,
 49/2004
 BO/Abl. 30/2004,
@@ -6455,5 +6587,9 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
+RO/AGS 2021-022,
+2021-023
+RO/AGS 2021-022,
+2021-023
 
-46
+48

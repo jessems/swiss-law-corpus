@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/97654/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetz
 Finanzhaushalt des Kantons und deren
 Kontrolle
 (FHG)
-vom 24.06.1980 (Stand 01.01.2020)
+vom 24.06.1980 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
 erwägend, dass es notwendig ist, die Grundsätze der Geschäftsführung
@@ -824,6 +824,48 @@ Der Fonds wird ganz oder teilweise durch die Überschüsse der Erfolgsrechnung d
 
 Die Nachfinanzierung des Fonds ist zulässig.
 
+Art. 22d * Finanzpolitische Reserve
+Für die Verwaltung der kantonalen Finanzpolitik wird eine Reserve gebildet. Sie trägt zum Ausgleich der Erfolgsrechnung und der Finanzierung bei,
+wenn es zu neuen, unvorhergesehenen oder ausserordentlichen Aufwendungen oder Ausgaben kommt, die zu den üblichen Budgetkrediten hinzukommen oder wenn ein bestimmtes Ereignis die Finanzierung der Entwicklung der bisherigen öffentlichen Leistungen in Frage stellt. Sie unterstützt
+die nachhaltige Finanzierung der öffentlichen Leistungen.
+1
+
+Die anfängliche Dotierung der Reserve erfolgt mittels Einlage aus dem
+Eigenkapital des Staates für einen Betrag von höchstens 100 Millionen
+Franken. Nachträgliche Dotierungen aus dem Eigenkapital des Staates
+können vom Grossen Rat genehmigt werden.
+2
+
+Die Reserve kann entweder über das Budget oder durch Zuweisung des
+realisierten Überschusses der Rechnung gespiesen werden, insofern dies
+nicht zu einem Aufwandüberschuss oder einem Finanzierungsfehlbetrag
+führt.
+3
+
+Die Entnahmen aus der Reserve werden beim Rechnungsabschluss bis
+zur maximalen Höhe der realisierten Fehlbeträge bewilligt. Sie können
+ebenfalls im Budget vorgesehen werden, wenn die finanzielle Lage des
+Kantons es nicht ermöglicht, die vollständige Finanzierung der öffentlichen
+Leistungen sicherzustellen. In jedem Fall werden die Entnahmen im Rahmen der in Absatz 1 dieses Artikels beschriebenen Situationen vorgenommen.
+4
+
+17
+
+611.1
+Die Reserve greift subsidiär, wenn das Budget oder andere Fonds es
+nicht erlauben, die öffentlichen Leistungen zu finanzieren und ersetzt nicht
+Beiträge Dritter.
+5
+
+Die Einlagen oder Entnahmen werden spezifisch in den Botschaften des
+Staatsrates zum Budget und der Rechnung und im Bericht zur integrierten
+Mehrjahresplanung aufgelistet.
+6
+
+7
+
+Die Reserve kann nicht negativ sein und ihr Vermögen trägt keine Zinsen.
+
 1.4 Integrierte Mehrjahresplanung - Budget - Rechnung Verwaltungsbericht *
 Art. 23 *
 
@@ -852,9 +894,6 @@ eingestuften Investitionen und Investitionsbeteiligungen enthalten sowie die
 vom Staat und von der Verwaltung zu erzielenden Wirkungen und Resultate aufzeigen. Die Gliederung der integrierten Mehrjahresplanung ist identisch mit jener der politischen Leistungsaufträge, die in Artikel 15e dargestellt wird. *
 1
 
-17
-
-611.1
 2
 
 Sie gibt einen Überblick über: *
@@ -870,6 +909,10 @@ die Schätzung der Personalressourcen, des Finanzbedarfs und der
 Finanzierungsmöglichkeiten;
 d)
 die Entwicklung des Vermögens und der Verschuldung.
+
+18
+
+611.1
 Art. 25
 1
 
@@ -907,9 +950,6 @@ Bei einer Nichtgenehmigung des Budgets durch den Grossen Rat wird der
 Staatsrat ermächtigt, die für die Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen. *
 5
 
-18
-
-611.1
 Art. 27
 
 Staatsrechnung und Geschäftsbericht - Zuständigkeit
@@ -930,6 +970,9 @@ Die Staatsrechnung hat den gleichen Aufbau wie das Budget und ist nach
 den gleichen Grundsätzen zu führen. *
 1
 
+19
+
+611.1
 2
 
 Die Staatsrechnung besteht aus: *
@@ -962,9 +1005,6 @@ wird einheitlich auf einen Betrag von vier Millionen Franken festgelegt. Der
 Grosse Rat kann diesen Betrag durch Beschluss ändern. *
 2
 
-19
-
-611.1
 Art. 30
 
 Staatsrat
@@ -979,6 +1019,9 @@ Grossen Rat für jene Verträge, deren Bruttoausgaben zu Lasten des
 Kantons zehn Millionen Franken übersteigen.
 1
 
+20
+
+611.1
 Die vom Grossen Rat genehmigten Programmvereinbarungen können
 ohne dessen erneute Zustimmung nicht geändert werden, ausser wenn die
 mit den Änderungen verbundenen finanziellen Auswirkungen weder 10 Prozent der ursprünglichen finanziellen Auswirkungen noch den Grenzbetrag
@@ -1012,16 +1055,16 @@ der Investitionsrechnung für jede Dienststelle die Globalbudgets, geordnet nach
 c) * legt die integrierte Mehrjahresplanung fest und passt diese laufend
 an;
 d) * geht die im Budget vorgesehenen Ausgabenverbindlichkeiten ein, soweit hierfür nicht die einzelnen Departemente zuständig sind;
-
-20
-
-611.1
 e) * entscheidet über die vorzeitige Beanspruchung eines Kredites gemäss Artikel 21 Absatz 2 und Artikel 22;
 f) * entscheidet über die Zusatz- und Nachtragskredite und die Kreditüberschreitungen innerhalb der Grenzen gemäss den Artikeln 19, 21
 und 22;
 g) * entscheidet über Immobilientransaktionen bis zur delegierten Ausgabenkompetenz für Objektkredite ohne Bewilligung des Grossen Rates;
 h) * entscheidet über die notwendigen Anleihen zur Deckung des vom
 Grossen Rat genehmigten Finanzierungsfehlbetrags sowie zur Refinanzierung der fällig gewordenen Anleihen.
+
+21
+
+611.1
 Art. 31a * Massgebliche Zuständigkeitskriterien
 Die finanziellen Zuständigkeiten werden aufgrund der Gesamtausgabe für
 den gleichen Gegenstand bestimmt.
@@ -1056,15 +1099,11 @@ Departemente
 Die Departemente sind verantwortlich für:
 
 a)
-b)
 
 die sparsame und wirtschaftliche Verwendung ihrer Kredite und der
 ihnen anvertrauten Vermögenswerte;
+b)
 die Geltendmachung ihrer finanziellen Ansprüche gegenüber Dritten;
-
-21
-
-611.1
 c) * die vorschriftsgemässe Kontrolle der Kredite sowie die vorschriftsgemässe Führung der Bücher und Inventare;
 d)
 die Bereitstellung der Unterlagen und Abrechnungen für die Haushaltsführung;
@@ -1080,6 +1119,9 @@ Zuständiges Departement
 Das mit den Finanzen beauftragte Departement leitet die Kantonale Finanzverwaltung. *
 1
 
+22
+
+611.1
 2
 
 Es obliegen ihm namentlich folgende Pflichten:
@@ -1113,9 +1155,6 @@ vermögensrechtlicher Ansprüche vor Gericht; anderslautende gesetzliche
 Bestimmungen bleiben vorbehalten.
 5
 
-22
-
-611.1
 Art. 34a * Inkasso- und Eintreibungsverfahren
 Im Falle des Bestreitens einer öffentlichrechtlichen Forderung des Staates
 erlässt das Departement, in dessen Tätigkeitsbereich die Angelegenheit
@@ -1127,6 +1166,9 @@ Steuerdaten einsehen und verwenden, soweit diese zur Erfüllung der vorerwähnte
 das Personal des Staates Wallis. *
 2
 
+23
+
+611.1
 Im Weiteren erlässt der Staatsrat auf dem Verordnungswege Regeln über
 das Inkasso- und Eintreibungsverfahren von Forderungen (Rechnungsstellung, Mahnung, Zahlungsaufforderung, Betreibung, Verrechnung, Zahlungserleichterungen, Schuldenerlass, Verzugszins, Gebühren, Weiterverfolgung der Verlustscheine usw.). Diese Regeln sollen in gerechter Weise
 einerseits der Situation und dem Verhalten der Schuldner, und andererseits
@@ -1149,14 +1191,10 @@ Ausführungsreglemente sind anwendbar:
 
 a)
 
-auf die rechtlich oder rechnungsmässig selbständigen Betriebe, Körperschaften, Anstalten und Fonds des Kantons sowie seine privatrechtlichen Zweckvermögen und die von ihm verwalteten Vermögen
-von Stiftungen und Anstalten mit eigener Rechtspersönlichkeit;
-
-23
-
-611.1
 b)
 
+auf die rechtlich oder rechnungsmässig selbständigen Betriebe, Körperschaften, Anstalten und Fonds des Kantons sowie seine privatrechtlichen Zweckvermögen und die von ihm verwalteten Vermögen
+von Stiftungen und Anstalten mit eigener Rechtspersönlichkeit;
 auf Körperschaften, Anstalten und Organisationen, die nicht zur
 kantonalen Verwaltung gehören, denen aber der Staat eine öffentliche
 Aufgabe übertragen hat oder an denen er finanziell beteiligt ist (Subventionen, Darlehen, Vorschüsse). Vorbehalten bleiben die Bestimmungen betreffend die Gemeindeautonomie.
@@ -1172,6 +1210,9 @@ Die Oberaufsicht und Aufsicht über die Geschäftsführung besteht in der
 Überprüfung der richtigen Anwendung der Grundsätze der Geschäftsführung: der Gesetzmässigkeit, der Verhältnismässigkeit, der Leistungsfähigkeit und der Zweckmässigkeit.
 1
 
+24
+
+611.1
 2
 
 Sie umfassen insbesondere:
@@ -1201,15 +1242,12 @@ b)
 c)
 d)
 
-24
-
 die Prüfung einzugehender Ausgabenverpflichtungen;
 die Prüfung der finanziellen Auswirkungen von Entwürfen für Erlasse,
 Beschlüsse und Verträge;
 die Prüfung des Voranschlages, der Staatsrechnung, der Verpflichtungskredite und der Buchhaltung;
 die Prüfung bereffend die Verwendung der vom Grossen Rat beschlossenen Voranschlagskredite.
 
-611.1
 2.2 Kompetenz und Verfahren betreffend die Oberaufsicht und
 Aufsicht über die Geschäfts- führung und die Finanzkontrolle
 Art. 38
@@ -1238,7 +1276,9 @@ die Kontrolle des Finanzhaushalts.
 Art. 40 *
 
 …
+25
 
+611.1
 Art. 41 *
 
 …
@@ -1261,9 +1301,6 @@ Rat, der Finanzkommission und der Geschäftsprüfungskommission bei der
 Erfüllung ihrer Kontrollpflichten. *
 1
 
-25
-
-611.1
 Das Finanzinspektorat ist fachlich selbständig und unabhängig.
 Administrativ ist es dem Präsidium des Staatsrates unterstellt. Sein Vorsteher und die Revisoren werden nach Rücksprache mit der Finanzkommission vom Staatsrat ernannt. Das Finanzinspektorat hat alle Kontrollbefugnisse und kann jederzeit und ohne Voranzeige von sich aus oder im Auftrag
 des Staatsrates oder der Finanzkommission und der Geschäftsprüfungskommission Kontrollen durchführen. *
@@ -1288,6 +1325,10 @@ zweckbestimmten Verwendung der Kredite;
 d)
 die Überprüfung von Buchhaltung und Beständen;
 e) * die Kontrolle über die Verwirklichung der Leistungsaufträge.
+
+26
+
+611.1
 Art. 46
 
 Mitarbeit an Vorschriften, Begutachtung und Beratung
@@ -1314,12 +1355,9 @@ die Departemente mit allen Dienststellen sowie die Staatskanzlei;
 die diesem Gesetz unterstellten Amtsstellen, Betriebe, Körperschaften, Anstalten und Vermögen, sowie die finanziellen Leistungen des
 Staates an Dritte im Sinne des Artikels 35.
 
-Der Finanzhaushalt der Gerichte ist ebenfalls der Kontrolle des Finanzinspektorates unterstellt.
+Der Finanzhaushalt der Gerichte, der Staatsanwaltschaft und des Justizrates ist ebenfalls der Kontrolle des Finanzinspektorates unterstellt. *
 2
 
-26
-
-611.1
 Art. 48
 1
 
@@ -1352,6 +1390,9 @@ Sie leiten dem Finanzinspektorat jede Amtshilfe, die für die Erfüllung seiner 
 Erfordert ein Kontrollauftrag besondere Fachkenntnisse, kann das Finanzinspektorat Sachverständige beiziehen.
 4
 
+27
+
+611.1
 Art. 50
 
 Bericht
@@ -1374,9 +1415,6 @@ Bis zum endgültigen Entscheid dürfen weder Verpflichtungen eingegangen noch Za
 dem Antrag betroffen sind.
 5
 
-27
-
-611.1
 Stellt das Finanzinspektorat eine möglicherweise strafbare Handlung fest,
 die von Amtes wegen verfolgt wird, erstattet es sofort dem zuständigen
 Richter, dem Staatsrat und den Präsidenten der Geschäftsprüfungs- und
@@ -1404,6 +1442,9 @@ Der Staatsrat erlässt die Ausführungsbestimmungen dieses Gesetzes in
 Verordnungen und Reglementen. Das Reglement über das Finanzinspektorat bedarf der Genehmigung des Grossen Rates. *
 1
 
+28
+
+611.1
 Art. 53
 
 Abänderung bestehender Bestimmungen
@@ -1433,9 +1474,6 @@ anwendbar, soweit sie mit den Bestimmungen dieses Gesetzes nicht im
 Widerspruch stehen.
 1
 
-28
-
-611.1
 Art. 55
 
 Inkraftsetzung und Übergangsbestimmungen
@@ -1455,12 +1493,36 @@ Jahrüber Leistungsaufträge verwaltet werden. Er informiert darüber innert
 gleicher Frist den Grossen Rat. Die allgemeine Einführung der Verwaltungsführung über Leistungsaufträge wird grundsätzlich bis zum Voranschlag 2008 abgeschlossen sein.
 2
 
+29
+
+611.1
 T2 Übergangsbestimmung der Änderung vom 11.11.2016 *
 Art. T2-1 *
 Die Rechnung 2017 wird in Anwendung der bisherigen gesetzlichen Bestimmungen, die vor dem 1. September 2017 in Kraft waren, erstellt.
 1
 
-29
+T3 Übergangsbestimmung der Änderung vom 13.11.2020 *
+Art. T3-1 * Massnahmen für kantonale Finanzhilfen zur Bewältigung der
+Folgen der Covid-19-Pandemie
+Entnahmen aus der finanzpolitischen Reserve gemäss Artikel 22d dieses
+Gesetzes sind zur Finanzierung der kantonalen Finanzhilfen zur Bewältigung der Folgen der Covid-19-Pandemie zulässig.
+1
+
+Der Kanton kann Unternehmen und Privatpersonen, die aufgrund der Art
+ihrer Tätigkeit von den Folgen der Covid-19-Pandemie besonders betroffen
+sind, finanziell unterstützen.
+2
+
+Die kantonalen Finanzhilfen umfassen den Anteil der Bundesmittel, der im
+Bundesgesetz vom 25. September 2020 auf der gesetzlichen Grundlage
+der Verordnungen des Bundesrates zur Bewältigung der Covid-19-Pandemie vorgesehen ist.
+3
+
+Der Staatsrat ist befugt, per Beschluss die unterstützungsbedürftigen Bereiche, die branchenspezifischen Bedingungen für die Gewährung und die
+Begünstigten der kantonalen Finanzhilfen festzulegen.
+4
+
+30
 
 611.1
 
@@ -1677,8 +1739,6 @@ Art. 51 Abs. 1
 
 geändert
 
-30
-
 Quelle Publikation
 RO/AGS 1980 f 9, 22 | d
 11, 24
@@ -1732,6 +1792,8 @@ BO/Abl. 30/2004,
 49/2004
 BO/Abl. 30/2004,
 49/2004
+
+31
 
 611.1
 Beschluss
@@ -1962,6 +2024,8 @@ Art. 31 Abs. 1, b)
 
 geändert
 
+32
+
 Quelle Publikation
 BO/Abl. 30/2004,
 49/2004
@@ -2019,8 +2083,6 @@ BO/Abl. 2/2005,
 17/2005
 BO/Abl. 2/2005,
 17/2005
-
-31
 
 611.1
 Beschluss
@@ -2251,8 +2313,6 @@ Art. 30a
 
 eingefügt
 
-32
-
 Quelle Publikation
 BO/Abl. 2/2005,
 17/2005
@@ -2310,6 +2370,8 @@ BO/Abl. 28/2010,
 51/2010
 BO/Abl. 28/2010,
 51/2010
+
+33
 
 611.1
 Beschluss
@@ -2536,6 +2598,8 @@ Art. 5a
 
 eingefügt
 
+34
+
 Quelle Publikation
 BO/Abl. 28/2010,
 51/2010
@@ -2592,8 +2656,6 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
-
-33
 
 611.1
 Beschluss
@@ -2824,8 +2886,6 @@ Art. 13 Abs. 3
 
 eingefügt
 
-34
-
 Quelle Publikation
 BO/Abl. 49/2016,
 26/2017
@@ -2883,6 +2943,8 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
+
+35
 
 611.1
 Beschluss
@@ -3113,6 +3175,8 @@ Art. 15c Abs. 1, c)
 
 aufgehoben
 
+36
+
 Quelle Publikation
 BO/Abl. 49/2016,
 26/2017
@@ -3170,8 +3234,6 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
-
-35
 
 611.1
 Beschluss
@@ -3402,8 +3464,6 @@ Art. 22 Abs. 1
 
 geändert
 
-36
-
 Quelle Publikation
 BO/Abl. 49/2016,
 26/2017
@@ -3461,6 +3521,8 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
+
+37
 
 611.1
 Beschluss
@@ -3691,6 +3753,8 @@ Art. 28 Abs. 2, g)
 
 aufgehoben
 
+38
+
 Quelle Publikation
 BO/Abl. 49/2016,
 26/2017
@@ -3748,8 +3812,6 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
-
-37
 
 611.1
 Beschluss
@@ -3860,7 +3922,33 @@ Art. 22c
 
 eingefügt
 
-38
+13.11.2020
+13.11.2020
+
+01.01.2021
+31.12.2020
+
+Art. 47 Abs. 2
+Art. 22d
+
+geändert
+eingefügt
+
+13.11.2020
+
+31.12.2020
+
+Titel T3
+
+eingefügt
+
+13.11.2020
+
+31.12.2020
+
+Art. T3-1
+
+eingefügt
 
 Quelle Publikation
 BO/Abl. 49/2016,
@@ -3889,6 +3977,15 @@ BO/Abl. 49/2016,
 26/2017
 RO/AGS 2019-105,
 2019-106
+RO/AGS 2020-054
+RO/AGS 2021-022,
+2021-023
+RO/AGS 2021-022,
+2021-023
+RO/AGS 2021-022,
+2021-023
+
+39
 
 611.1
 
@@ -4105,6 +4202,8 @@ Art. 3a
 
 eingefügt
 
+40
+
 Quelle Publikation
 RO/AGS 1980 f 9, 22 | d
 11, 24
@@ -4158,8 +4257,6 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 2/2005,
 17/2005
-
-39
 
 611.1
 Element
@@ -4390,8 +4487,6 @@ Art. 11 Abs. 4
 
 geändert
 
-40
-
 Quelle Publikation
 BO/Abl. 49/2016,
 26/2017
@@ -4449,6 +4544,8 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
+
+41
 
 611.1
 Element
@@ -4679,6 +4776,8 @@ Art. 15b Abs. 1, b)
 
 geändert
 
+42
+
 Quelle Publikation
 BO/Abl. 49/2016,
 26/2017
@@ -4736,8 +4835,6 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
-
-41
 
 611.1
 Element
@@ -4968,8 +5065,6 @@ Art. 15d Abs. 3, a)
 
 eingefügt
 
-42
-
 Quelle Publikation
 BO/Abl. 49/2016,
 26/2017
@@ -5027,6 +5122,8 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
+
+43
 
 611.1
 Element
@@ -5257,6 +5354,8 @@ Art. 22 Abs. 3
 
 geändert
 
+44
+
 Quelle Publikation
 BO/Abl. 49/2016,
 26/2017
@@ -5314,8 +5413,6 @@ BO/Abl. 2/2005,
 17/2005
 BO/Abl. 49/2016,
 26/2017
-
-43
 
 611.1
 Element
@@ -5411,6 +5508,14 @@ Art. 22c
 14.12.2018
 
 01.01.2020
+
+eingefügt
+
+Art. 22d
+
+13.11.2020
+
+31.12.2020
 
 eingefügt
 
@@ -5534,16 +5639,6 @@ Art. 26 Abs. 3
 
 geändert
 
-Art. 26 Abs. 3
-
-11.11.2016
-
-01.09.2017
-
-geändert
-
-44
-
 Quelle Publikation
 BO/Abl. 2/2005,
 17/2005
@@ -5568,6 +5663,8 @@ BO/Abl. 49/2016,
 26/2017
 RO/AGS 2019-105,
 2019-106
+RO/AGS 2021-022,
+2021-023
 BO/Abl. 2/2005,
 17/2005
 BO/Abl. 49/2016,
@@ -5598,20 +5695,28 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 2/2005,
 17/2005
-BO/Abl. 49/2016,
-26/2017
+
+45
 
 611.1
 Element
-Art. 26 Abs. 4
+Art. 26 Abs. 3
 
 Beschluss
-15.12.2004
+11.11.2016
 
 Inkrafttreten
-01.05.2005
+01.09.2017
 
 Änderung
+geändert
+
+Art. 26 Abs. 4
+
+15.12.2004
+
+01.05.2005
+
 eingefügt
 
 Art. 26 Abs. 4
@@ -5822,15 +5927,11 @@ Art. 31 Abs. 1, b)
 
 geändert
 
-Art. 31 Abs. 1, c)
-
-15.12.2004
-
-01.05.2005
-
-geändert
+46
 
 Quelle Publikation
+BO/Abl. 49/2016,
+26/2017
 BO/Abl. 2/2005,
 17/2005
 BO/Abl. 49/2016,
@@ -5885,14 +5986,10 @@ BO/Abl. 2/2005,
 17/2005
 BO/Abl. 49/2016,
 26/2017
-BO/Abl. 2/2005,
-17/2005
-
-45
 
 611.1
 Element
-Art. 31 Abs. 1, d)
+Art. 31 Abs. 1, c)
 
 Beschluss
 15.12.2004
@@ -5901,6 +5998,14 @@ Inkrafttreten
 01.05.2005
 
 Änderung
+geändert
+
+Art. 31 Abs. 1, d)
+
+15.12.2004
+
+01.05.2005
+
 geändert
 
 Art. 31 Abs. 1, d)
@@ -6111,17 +6216,9 @@ Art. 41
 
 aufgehoben
 
-Art. 42
-
-28.03.1996
-
-01.03.1997
-
-aufgehoben
-
-46
-
 Quelle Publikation
+BO/Abl. 2/2005,
+17/2005
 BO/Abl. 2/2005,
 17/2005
 BO/Abl. 49/2016,
@@ -6176,12 +6273,12 @@ BO/Abl. 2/2005,
 17/2005
 RO/AGS 1997 f 7, 266 |
 d 8, 275
-RO/AGS 1997 f 7, 266 |
-d 8, 275
+
+47
 
 611.1
 Element
-Art. 43
+Art. 42
 
 Beschluss
 28.03.1996
@@ -6190,6 +6287,14 @@ Inkrafttreten
 01.03.1997
 
 Änderung
+aufgehoben
+
+Art. 43
+
+28.03.1996
+
+01.03.1997
+
 aufgehoben
 
 Art. 44 Abs. 1
@@ -6224,12 +6329,16 @@ Art. 45 Abs. 1, e)
 
 eingefügt
 
+Art. 47 Abs. 2
 Art. 50 Abs. 1
 
+13.11.2020
 13.05.2004
 
+01.01.2021
 01.12.2004
 
+geändert
 geändert
 
 Art. 51 Abs. 1
@@ -6288,7 +6397,27 @@ Art. T2-1
 
 eingefügt
 
+Titel T3
+
+13.11.2020
+
+31.12.2020
+
+eingefügt
+
+Art. T3-1
+
+13.11.2020
+
+31.12.2020
+
+eingefügt
+
+48
+
 Quelle Publikation
+RO/AGS 1997 f 7, 266 |
+d 8, 275
 RO/AGS 1997 f 7, 266 |
 d 8, 275
 BO/Abl. 30/2004,
@@ -6299,6 +6428,7 @@ BO/Abl. 30/2004,
 49/2004
 BO/Abl. 2/2005,
 17/2005
+RO/AGS 2020-054
 BO/Abl. 30/2004,
 49/2004
 BO/Abl. 30/2004,
@@ -6315,5 +6445,7 @@ BO/Abl. 49/2016,
 26/2017
 BO/Abl. 49/2016,
 26/2017
-
-47
+RO/AGS 2021-022,
+2021-023
+RO/AGS 2021-022,
+2021-023
