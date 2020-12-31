@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Lescha federala dals 17 da zercladur 2011 davart la promoziun dal sport e da l'activitad fisica (Lescha per promover il sport, LPSpo)"
 short: "LPSpo"
 lang: "rm"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20190101/rm/xml/fedlex-data-admin-ch-eli-cc-2012-460-20190101-rm-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-2012-460-20210101-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Lescha federala<br>davart la promoziun dal sport e da l’activitad fisica
 
 (Lescha per promover il sport, LPSpo)
 
-dals 17 da zercladur 2011 (versiun dal 1. da schaner 2019)
+dals 17 da zercladur 2011 (versiun dal 1. da schaner 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
-sa basond sin l’artitgel 68 da la Constituziun federala[^1],<br>suenter avair gì invista da la missiva dal Cussegl federal dals 11 da november 2009[^2],
+sa basond sin l’artitgel 68 da la Constituziun federala[^1],<br>suenter avair gì invista da la missiva dal Cussegl federal dals <br>11 da november 2009[^2],
 
 concluda:
 
@@ -183,7 +183,7 @@ Per quest intent prenda ella particularmain las suandantas mesiras:
 
 - a. furnescha servetschs per sviluppar la prestaziun dals sportists d’elita;
 - b. sustegna la scolaziun e la furmaziun supplementara dals trenaders;
-- c.[^3] creescha la pussaivladad – per ils sportists d’elita sco er per ils appartegnents da l’armada u da la protecziun civila che vegnan engaschads sco trenaders, sco assistents u sco funcziunaris a favur dals sportists d’elita – da profitar dal servetsch militar u dal servetsch da protecziun civila obligatoric e voluntari per sviluppar la prestaziun e las concurrenzas dals sportists d’elita.
+- c.[^3] porscha als sportists d’elita sco er als appartegnents da l’armada che vegnan engaschads sco trenaders, sco assistents u sco funcziunaris a favur dals sportists d’elita la pussaivladad da profitar dal servetsch militar obligatoric u voluntar per sviluppar la prestaziun e per sa participar ad concurrenzas da sportists d’elita.
 
 <sup>3</sup> Ella po promover purschidas che permettan da cumbinar sport e scolaziun.
 
@@ -450,7 +450,7 @@ Data da l’entrada en vigur: 1. d’october 2012[^15]
 
 [^1]: SR 101
 [^2]: BBl 2009 8189
-[^3]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 18 da mars 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^3]: Versiun tenor la cifra II 1 da l’agiunta da la LF dals 20 da dec. 2019 davart la protecziun da la populaziun e davart la protecziun civila, en vigur dapi il 1. da schan. 2021 (AS 2020 4995; BBl 2019 8687).
 [^4]: SR 312.0
 [^5]: Integrà tras la cifra II 3 da l’agiunta da la LF dals 29 da sett. 2017 davart gieus per daners, en vigur dapi il 1. da schan. 2019 (AS 2018 5103; BBl 2015 8387).
 [^6]: SR 935.51

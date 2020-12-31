@@ -5,889 +5,459 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Legge federale del 17 giugno 2011 sulla promozione dello sport e dell'attività fisica (Legge sulla promozione dello sport, LPSpo)"
 short: "LPSpo"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20190101-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2012-460-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-sulla promozione dello sport e dell’attività fisica
-
 415.0
+
+Legge federale<br>sulla promozione dello sport e dell’attività fisica
 
 (Legge sulla promozione dello sport, LPSpo)
-del 17 giugno 2011 (Stato 1° gennaio 2019)
+
+del 17 giugno 2011 (Stato 1° gennaio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 68 della Costituzione federale1;
-visto il messaggio del Consiglio federale dell’11 novembre 20092,
+
+visto l’articolo 68 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale dell’11 novembre 2009[^2],
+
 decreta:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Obiettivi
+###### Art. 1 Obiettivi
 
-1 Per promuovere le capacità fisiche e la salute della popolazione, nonché la forma-
+<sup>1</sup>
 
-zione globale e la coesione sociale, la presente legge persegue gli obiettivi seguenti:
-a.
+Per promuovere le capacità fisiche e la salute della popolazione, nonché la formazione globale e la coesione sociale, la presente legge persegue gli obiettivi seguenti:
 
-incrementare l’attività fisica e sportiva in tutte le fasce d’età;
+- a. incrementare l’attività fisica e sportiva in tutte le fasce d’età;
+- b. riqualificare il valore dello sport e dell’attività fisica nell’educazione e nell’istruzione;
+- c. creare condizioni quadro adeguate per promuovere lo sport giovanile di competizione e lo sport di punta;
+- d. incoraggiare comportamenti che contribuiscano a radicare nella società i valori positivi dello sport e a combattere gli effetti collaterali indesiderati;
+- e. prevenire gli infortuni derivanti dallo sport e dall’attività fisica.
 
-b.
+<sup>2</sup>
 
-riqualificare il valore dello sport e dell’attività fisica nell’educazione e
-nell’istruzione;
+Per raggiungere tali obiettivi la Confederazione:
 
-c.
+- a. sostiene e realizza programmi e progetti;
+- b. adotta misure, segnatamente nei campi della formazione, dello sport di competizione, della correttezza e della sicurezza nello sport, nonché della ricerca.
 
-creare condizioni quadro adeguate per promuovere lo sport giovanile di
-competizione e lo sport di punta;
+###### Art. 2 Collaborazione con i Cantoni, i Comuni e i privati
 
-d.
+<sup>1</sup> La Confederazione collabora con i Cantoni e i Comuni. Tiene conto delle loro misure di promozione dello sport e dell’attività fisica.
 
-incoraggiare comportamenti che contribuiscano a radicare nella società i
-valori positivi dello sport e a combattere gli effetti collaterali indesiderati;
+<sup>2</sup> La Confederazione promuove l’iniziativa privata e collabora in particolare con le federazioni sportive svizzere.
 
-e.
+# Capitolo 2: Sostegno a programmi e progetti
 
-prevenire gli infortuni derivanti dallo sport e dall’attività fisica.
+## Sezione 1: Promozione generale dello sport e dell’attività fisica
 
-2 Per raggiungere tali obiettivi la Confederazione:
+###### Art. 3 Programmi e progetti
 
-a.
+<sup>1</sup> La Confederazione coordina, sostiene e avvia programmi e progetti destinati a promuovere l’attività fisica e sportiva regolare in tutte le fasce d’età.
 
-sostiene e realizza programmi e progetti;
+<sup>2</sup> Può accordare contributi o fornire prestazioni in natura.
 
-b.
+###### Art. 4 Sostegno alle federazioni sportive
 
-adotta misure, segnatamente nei campi della formazione, dello sport di
-competizione, della correttezza e della sicurezza nello sport, nonché della
-ricerca.
+<sup>1</sup> La Confederazione sostiene l’associazione mantello delle federazioni sportive svizzere e può accordare contributi ad altre federazioni sportive nazionali.
 
-Art. 2
+<sup>2</sup> Può concludere con le federazioni sportive contratti di prestazioni per lo svolgimento di compiti di promozione dello sport.
 
-Collaborazione con i Cantoni, i Comuni e i privati
+<sup>3</sup> Nell’ambito delle proprie competenze provvede affinché le federazioni sportive internazionali possano beneficiare di buone condizioni quadro per le loro attività in Svizzera.
 
-1 La Confederazione collabora con i Cantoni e i Comuni. Tiene conto delle loro
+###### Art. 5 Impianti sportivi
 
-misure di promozione dello sport e dell’attività fisica.
-2 La Confederazione promuove l’iniziativa privata e collabora in particolare con le
+<sup>1</sup> La Confederazione elabora un Piano nazionale degli impianti sportivi, finalizzato alla pianificazione e al coordinamento degli impianti sportivi d’importanza nazionale. Questo documento viene aggiornato costantemente.
 
-federazioni sportive svizzere.
+<sup>2</sup> La Confederazione può concedere aiuti finanziari per la costruzione di impianti sportivi d’importanza nazionale.
 
-RU 2012 3953
-1
-RS 101
-2
-FF 2009 7113
+<sup>3</sup> Può offrire consulenza ai costruttori e ai gestori di impianti sportivi.
 
-1
+## Sezione 2: Gioventù e Sport
 
-415.0
+###### Art. 6 Programma
 
-Sport e attività fisica
+<sup>1</sup> La Confederazione gestisce il programma Gioventù e Sport, destinato a bambini e giovani.
 
-Capitolo 2: Sostegno a programmi e progetti
-Sezione 1: Promozione generale dello sport e dell’attività fisica
-Art. 3
+<sup>2</sup> Gioventù e Sport sostiene lo sviluppo e la maturazione di bambini e giovani e consente loro di vivere lo sport in tutte le sue dimensioni.
 
-Programmi e progetti
+<sup>3</sup> La partecipazione a Gioventù e Sport è possibile, per la prima volta, a partire dal 1° gennaio dell’anno in cui la persona compie 5 anni e, per l’ultima volta, il 31 dicembre dell’anno in cui ne compie 20.
 
-1 La Confederazione coordina, sostiene e avvia programmi e progetti destinati a
+###### Art. 7 Collaborazione
 
-promuovere l’attività fisica e sportiva regolare in tutte le fasce d’età.
-2 Può accordare contributi o fornire prestazioni in natura.
+<sup>1</sup> I Cantoni, i Comuni e le organizzazioni private partecipano alla realizzazione del programma Gioventù e Sport. Al riguardo, la Confederazione può concludere contratti di prestazioni.
 
-Art. 4
+<sup>2</sup> I Cantoni designano un’autorità competente per la realizzazione del programma Gioventù e Sport.
 
-Sostegno alle federazioni sportive
+###### Art. 8 Offerta
 
-1 La
+Con il programma Gioventù e Sport, nelle discipline ammesse vengono sostenuti corsi e campi per differenti gruppi di destinatari.
 
-Confederazione sostiene l’associazione mantello delle federazioni sportive
-svizzere e può accordare contributi ad altre federazioni sportive nazionali.
+###### Art. 9 Formazione dei quadri
 
-2 Può concludere con le federazioni sportive contratti di prestazioni per lo svolgimento di compiti di promozione dello sport.
-3 Nell’ambito delle proprie competenze provvede affinché le federazioni sportive
+<sup>1</sup> La formazione dei quadri compete alla Confederazione e ai Cantoni. Entrambi possono far capo a organizzazioni private.
 
-internazionali possano beneficiare di buone condizioni quadro per le loro attività in
-Svizzera.
-Art. 5
+<sup>2</sup> La Confederazione vigila sulla formazione dei quadri.
 
-Impianti sportivi
+<sup>3</sup> Il Consiglio federale definisce le offerte in materia di formazione dei quadri e stabilisce le condizioni per il rilascio, la sospensione, la revoca e la soppressione di riconoscimenti di quadro Gioventù e Sport.
 
-1 La Confederazione elabora un Piano nazionale degli impianti sportivi, finalizzato
+<sup>4</sup> L’Ufficio federale dello sport (UFSPO) decide in merito al rilascio, alla sospensione, alla revoca e alla soppressione di riconoscimenti di quadro Gioventù e Sport.
 
-alla pianificazione e al coordinamento degli impianti sportivi d’importanza nazionale. Questo documento viene aggiornato costantemente.
-2 La Confederazione può concedere aiuti finanziari per la costruzione di impianti
+###### Art. 10 Verifica straordinaria della reputazione
 
-sportivi d’importanza nazionale.
-3 Può offrire consulenza ai costruttori e ai gestori di impianti sportivi.
+<sup>1</sup> Se esiste un indizio concreto che una persona abbia commesso un reato incompatibile con il suo statuto di quadro Gioventù e Sport, l’UFSPO ne verifica la reputazione.
 
-Sezione 2: Gioventù e Sport
-Art. 6
+<sup>2</sup> Se nei confronti della persona interessata è pendente un procedimento penale per un reato incompatibile con il suo statuto di quadro Gioventù e Sport, l’UFSPO nega o sospende il riconoscimento.
 
-Programma
+<sup>3</sup> Se la persona interessata è stata condannata con sentenza passata in giudicato per un reato incompatibile con il suo statuto di quadro Gioventù e Sport, l’UFSPO nega o revoca il riconoscimento.
 
-1 La Confederazione gestisce il programma Gioventù e Sport, destinato a bambini e
+<sup>4</sup> Per verificare la reputazione, l’UFSPO consulta i dati del casellario giudiziale riguardanti le sentenze pronunciate e i procedimenti penali pendenti.
 
-giovani.
-2 Gioventù e Sport sostiene lo sviluppo e la maturazione di bambini e giovani e
+<sup>5</sup>
 
-consente loro di vivere lo sport in tutte le sue dimensioni.
-3 La partecipazione a Gioventù e Sport è possibile, per la prima volta, a partire dal
+Su richiesta scritta, le autorità di perseguimento penale e i tribunali sono tenuti a comunicare all’UFSPO informazioni complementari tratte dai pertinenti atti penali, a condizione che:
 
-1° gennaio dell’anno in cui la persona compie 5 anni e, per l’ultima volta, il
-31 dicembre dell’anno in cui ne compie 20.
+- a. ciò sia necessario per la decisione concernente il rilascio, la sospensione o la revoca di riconoscimenti di quadro Gioventù e Sport;
+- b. non vengano in tal modo pregiudicati i diritti della personalità di terzi; e
+- c. non sia in tal modo compromesso lo scopo dell’istruzione penale.
 
-2
+###### Art. 11 Prestazioni della Confederazione
 
-L sulla promozione dello sport
+<sup>1</sup> La Confederazione accorda contributi a corsi e campi, nonché alla formazione dei quadri proposti dai Cantoni e dalle organizzazioni private.
 
-Art. 7
+<sup>2</sup> Può mettere a disposizione materiale in prestito per la realizzazione del programma Gioventù e Sport.
 
-415.0
+# Capitolo 3: Formazione e ricerca
 
-Collaborazione
+## Sezione 1: Sport a scuola
 
-1 I Cantoni, i Comuni e le organizzazioni private partecipano alla realizzazione del
+###### Art. 12 Promozione delle opportunità di praticare sport e attività fisica
 
-programma Gioventù e Sport. Al riguardo, la Confederazione può concludere contratti di prestazioni.
-2 I Cantoni designano un’autorità competente per la realizzazione del programma
+<sup>1</sup> Nell’ambito dell’insegnamento scolastico, i Cantoni promuovono le opportunità di praticare quotidianamente sport e attività fisica. Provvedono affinché siano disponibili gli impianti e il materiale necessari.
 
-Gioventù e Sport.
-Art. 8
+<sup>2</sup> L’insegnamento dell’educazione fisica è obbligatorio nella scuola dell’obbligo e nel livello secondario II.
 
-Offerta
+<sup>3</sup> La Confederazione, dopo aver consultato i Cantoni, stabilisce il numero minimo di lezioni e i principi qualitativi per l’insegnamento dell’educazione fisica nella scuola dell’obbligo e nel livello secondario II, eccezion fatta per le scuole professionali di base. Al riguardo, considera le esigenze specifiche del livello di scuola.
 
-Con il programma Gioventù e Sport, nelle discipline ammesse vengono sostenuti
-corsi e campi per differenti gruppi di destinatari.
-Art. 9
+<sup>4</sup> Nella scuola dell’obbligo sono obbligatorie almeno tre lezioni di educazione fisica alla settimana.
 
-Formazione dei quadri
+<sup>5</sup> Il Consiglio federale stabilisce il numero minimo di lezioni e i principi qualitativi per l’insegnamento dell’educazione fisica nelle scuole professionali di base.
 
-1 La formazione dei quadri compete alla Confederazione e ai Cantoni. Entrambi
+###### Art. 13 Formazione e perfezionamento dei docenti
 
-possono far capo a organizzazioni private.
-2 La Confederazione vigila sulla formazione dei quadri.
-3 Il Consiglio federale definisce le offerte in materia di formazione dei quadri e
+<sup>1</sup> La Confederazione può sostenere, in collaborazione con i Cantoni, la formazione e il perfezionamento dei docenti che insegnano educazione fisica.
 
-stabilisce le condizioni per il rilascio, la sospensione, la revoca e la soppressione di
-riconoscimenti di quadro Gioventù e Sport.
-4 L’Ufficio federale dello sport (UFSPO) decide in merito al rilascio, alla sospen-
+<sup>2</sup> I Cantoni, dopo aver consultato la Confederazione, stabiliscono l’entità minima e i requisiti qualitativi della formazione dei docenti che insegnano educazione fisica.
 
-sione, alla revoca e alla soppressione di riconoscimenti di quadro Gioventù e Sport.
-Art. 10
+## Sezione 2: Scuola universitaria federale dello sport
 
-Verifica straordinaria della reputazione
+###### Art. 14
 
-1 Se esiste un indizio concreto che una persona abbia commesso un reato incompati-
+<sup>1</sup> La Confederazione gestisce una Scuola universitaria dello sport che dispensa un insegnamento, provvede alla ricerca e offre prestazioni nel campo delle scienze dello sport proponendo formazioni e perfezionamento a livello terziario.
 
-bile con il suo statuto di quadro Gioventù e Sport, l’UFSPO ne verifica la reputazione.
-2 Se nei confronti della persona interessata è pendente un procedimento penale per
+<sup>2</sup> L’accreditamento della Scuola universitaria federale dello sport è retto dalla legislazione concernente l’aiuto alle scuole universitarie e il coordinamento nel settore universitario svizzero.
 
-un reato incompatibile con il suo statuto di quadro Gioventù e Sport, l’UFSPO nega
-o sospende il riconoscimento.
-3 Se la persona interessata è stata condannata con sentenza passata in giudicato per
-un reato incompatibile con il suo statuto di quadro Gioventù e Sport, l’UFSPO nega
-o revoca il riconoscimento.
-4 Per verificare la reputazione, l’UFSPO consulta i dati del casellario giudiziale
-riguardanti le sentenze pronunciate e i procedimenti penali pendenti.
-5 Su richiesta scritta, le autorità di perseguimento penale e i tribunali sono tenuti a
-comunicare all’UFSPO informazioni complementari tratte dai pertinenti atti penali,
-a condizione che:
+<sup>3</sup> Il Consiglio federale disciplina le condizioni d’ammissione ai cicli di studio.
 
-a.
+## Sezione 3: Ricerca nel campo delle scienze dello sport
 
-ciò sia necessario per la decisione concernente il rilascio, la sospensione o la
-revoca di riconoscimenti di quadro Gioventù e Sport;
+###### Art. 15
 
-b.
-
-non vengano in tal modo pregiudicati i diritti della personalità di terzi; e
-
-c.
-
-non sia in tal modo compromesso lo scopo dell’istruzione penale.
-3
-
-415.0
-Art. 11
-
-Sport e attività fisica
-
-Prestazioni della Confederazione
-
-1 La Confederazione accorda contributi a corsi e campi, nonché alla formazione dei
-
-quadri proposti dai Cantoni e dalle organizzazioni private.
-2 Può mettere a disposizione materiale in prestito per la realizzazione del programma
-
-Gioventù e Sport.
-
-Capitolo 3: Formazione e ricerca
-Sezione 1: Sport a scuola
-Art. 12
-
-Promozione delle opportunità di praticare sport e attività fisica
-
-1 Nell’ambito dell’insegnamento scolastico, i Cantoni promuovono le opportunità di
-
-praticare quotidianamente sport e attività fisica. Provvedono affinché siano disponibili gli impianti e il materiale necessari.
-2 L’insegnamento dell’educazione fisica è obbligatorio nella scuola dell’obbligo e
-nel livello secondario II.
-3 La Confederazione, dopo aver consultato i Cantoni, stabilisce il numero minimo di
-
-lezioni e i principi qualitativi per l’insegnamento dell’educazione fisica nella scuola
-dell’obbligo e nel livello secondario II, eccezion fatta per le scuole professionali di
-base. Al riguardo, considera le esigenze specifiche del livello di scuola.
-4 Nella scuola dell’obbligo sono obbligatorie almeno tre lezioni di educazione fisica
-
-alla settimana.
-5 Il Consiglio federale stabilisce il numero minimo di lezioni e i principi qualitativi
-
-per l’insegnamento dell’educazione fisica nelle scuole professionali di base.
-Art. 13
-
-Formazione e perfezionamento dei docenti
-
-1 La Confederazione può sostenere, in collaborazione con i Cantoni, la formazione e
-
-il perfezionamento dei docenti che insegnano educazione fisica.
-2 I Cantoni, dopo aver consultato la Confederazione, stabiliscono l’entità minima e i
-
-requisiti qualitativi della formazione dei docenti che insegnano educazione fisica.
-
-Sezione 2: Scuola universitaria federale dello sport
-Art. 14
-1 La Confederazione gestisce una Scuola universitaria dello sport che dispensa un
-
-insegnamento, provvede alla ricerca e offre prestazioni nel campo delle scienze dello
-sport proponendo formazioni e perfezionamento a livello terziario.
-
-4
-
-L sulla promozione dello sport
-
-415.0
-
-2 L’accreditamento della Scuola universitaria federale dello sport è retto dalla legi-
-
-slazione concernente l’aiuto alle scuole universitarie e il coordinamento nel settore
-universitario svizzero.
-3 Il Consiglio federale disciplina le condizioni d’ammissione ai cicli di studio.
-
-Sezione 3: Ricerca nel campo delle scienze dello sport
-Art. 15
 La Confederazione può sostenere la ricerca nel campo delle scienze dello sport.
 
-Capitolo 4: Sport di competizione
-Art. 16
+# Capitolo 4: Sport di competizione
 
-Misure
+###### Art. 16 Misure
 
-1 La Confederazione sostiene la promozione dello sport giovanile di competizione e
+<sup>1</sup> La Confederazione sostiene la promozione dello sport giovanile di competizione e dello sport di punta.
 
-dello sport di punta.
-2 A tale scopo adotta in particolare le misure seguenti:
+<sup>2</sup>
 
-a.
+A tale scopo adotta in particolare le misure seguenti:
 
-offre prestazioni per sostenere gli sportivi di punta nello sviluppo del loro
-livello competitivo;
+- a. offre prestazioni per sostenere gli sportivi di punta nello sviluppo del loro livello competitivo;
+- b. sostiene la formazione e il perfezionamento degli allenatori;
+- c.[^3] offre agli sportivi di punta nonché a militari impiegati come allenatori, assistenti o funzionari a favore di sportivi di punta la possibilità di mettere a profitto il servizio militare obbligatorio o volontario per lo sviluppo del livello competitivo e per le gare degli sportivi di punta.
 
-b.
+<sup>3</sup> Può promuovere offerte che consentono di conciliare sport e formazione.
 
-sostiene la formazione e il perfezionamento degli allenatori;
+###### Art. 17 Manifestazioni sportive internazionali
 
-c.3 offre agli sportivi di punta nonché a militari o a membri della protezione
-civile impiegati come allenatori, assistenti o funzionari a favore di sportivi di
-punta la possibilità di mettere a profitto il servizio militare o di protezione
-civile obbligatorio o volontario per lo sviluppo del livello competitivo e per
-le gare degli sportivi di punta.
-3 Può promuovere offerte che consentono di conciliare sport e formazione.
+<sup>1</sup> La Confederazione può sostenere l’organizzazione in Svizzera di manifestazioni e congressi sportivi internazionali di importanza europea o mondiale sempre che i Cantoni contribuiscano in misura adeguata ai costi.
 
-Art. 17
+<sup>2</sup> Può promuovere e coordinare la preparazione e lo svolgimento di grandi manifestazioni sportive internazionali. Al riguardo, collabora con i Cantoni e i Comuni interessati, nonché con le federazioni sportive organizzatrici.
 
-Manifestazioni sportive internazionali
+# Capitolo 5: Correttezza e sicurezza
 
-1 La Confederazione può sostenere l’organizzazione in Svizzera di manifestazioni e
+## Sezione 1: Misure generali
 
-congressi sportivi internazionali di importanza europea o mondiale sempre che i
-Cantoni contribuiscano in misura adeguata ai costi.
-2 Può promuovere e coordinare la preparazione e lo svolgimento di grandi manife-
+###### Art. 18
 
-stazioni sportive internazionali. Al riguardo, collabora con i Cantoni e i Comuni
-interessati, nonché con le federazioni sportive organizzatrici.
+<sup>1</sup> La Confederazione si impegna per il rispetto della correttezza e della sicurezza nello sport. Combatte gli effetti collaterali indesiderati dello sport.
 
-3
+<sup>2</sup> Collabora con i Cantoni e le federazioni. Subordina la concessione di aiuti finanziari all’associazione mantello delle federazioni sportive svizzere, ad altre organizzazioni sportive o a organizzatori responsabili di manifestazioni sportive al loro impegno per uno sport corretto e sicuro.
 
-Nuovo testo giusta il n. 6 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018
-(RU 2016 4277, 2017 2297; FF 2014 5939).
+<sup>3</sup> Può attuare direttamente misure preventive nell’ambito di programmi e progetti.
 
-5
+## Sezione 2: Misure antidoping
 
-415.0
+###### Art. 19 Principio
 
-Sport e attività fisica
+<sup>1</sup> La Confederazione sostiene e adotta misure contro l’abuso di prodotti e metodi per incrementare le prestazioni fisiche nello sport (doping), segnatamente mediante la formazione, la consulenza, la documentazione, la ricerca, l’informazione e i controlli.
 
-Capitolo 5: Correttezza e sicurezza
-Sezione 1: Misure generali
-Art. 18
-1 La Confederazione si impegna per il rispetto della correttezza e della sicurezza
+<sup>2</sup> Il Consiglio federale può delegare completamente o in parte la competenza di adottare misure antidoping a un’agenzia nazionale antidoping. Quest’ultima emana le decisioni necessarie.
 
-nello sport. Combatte gli effetti collaterali indesiderati dello sport.
-2 Collabora con i Cantoni e le federazioni. Subordina la concessione di aiuti finan-
+<sup>3</sup> Il Consiglio federale stabilisce i prodotti e i metodi il cui uso o la cui applicazione è punibile. Al riguardo, tiene conto dell’evoluzione a livello internazionale.
 
-ziari all’associazione mantello delle federazioni sportive svizzere, ad altre organizzazioni sportive o a organizzatori responsabili di manifestazioni sportive al loro
-impegno per uno sport corretto e sicuro.
-3 Può attuare direttamente misure preventive nell’ambito di programmi e progetti.
+###### Art. 20 Limitazione della disponibilità di prodotti e metodi dopanti
 
-Sezione 2: Misure antidoping
-Art. 19
+<sup>1</sup> Le unità amministrative della Confederazione, l’Istituto svizzero per gli agenti terapeutici, i servizi cantonali competenti e l’organo competente per le misure antidoping di cui all’articolo 19 collaborano per limitare la disponibilità di prodotti e metodi dopanti.
 
-Principio
+<sup>2</sup> L’Amministrazione delle dogane comunica alle autorità cantonali di perseguimento penale gli accertamenti che la inducono a sospettare una violazione delle disposizioni della presente legge.
 
-1 La Confederazione sostiene e adotta misure contro l’abuso di prodotti e metodi per
+<sup>3</sup> Nei casi di sospetta violazione delle disposizioni della presente legge, l’Amministrazione delle dogane è autorizzata a trattenere alla frontiera o in depositi doganali i prodotti dopanti e a far capo all’organo competente per le misure antidoping di cui all’articolo 19. Quest’ultimo procede agli accertamenti del caso e adotta le misure necessarie.
 
-incrementare le prestazioni fisiche nello sport (doping), segnatamente mediante la
-formazione, la consulenza, la documentazione, la ricerca, l’informazione e i controlli.
-2 Il Consiglio federale può delegare completamente o in parte la competenza di
+<sup>4</sup> Indipendentemente da un eventuale procedimento penale, l’organo competente per le misure antidoping di cui all’articolo 19 può disporre la confisca e la distruzione di prodotti dopanti o di oggetti destinati direttamente allo sviluppo e all’applicazione di metodi dopanti.
 
-adottare misure antidoping a un’agenzia nazionale antidoping. Quest’ultima emana
-le decisioni necessarie.
-3 Il Consiglio federale stabilisce i prodotti e i metodi il cui uso o la cui applicazione
-è punibile. Al riguardo, tiene conto dell’evoluzione a livello internazionale.
+###### Art. 21 Controlli antidoping
 
-Art. 20
+<sup>1</sup> Chi partecipa a competizioni sportive può essere sottoposto a controlli antidoping.
 
-Limitazione della disponibilità di prodotti e metodi dopanti
+<sup>2</sup>
 
-1 Le unità amministrative della Confederazione, l’Istituto svizzero per gli agenti
+Possono eseguire controlli antidoping:
 
-terapeutici, i servizi cantonali competenti e l’organo competente per le misure antidoping di cui all’articolo 19 collaborano per limitare la disponibilità di prodotti e
-metodi dopanti.
-2 L’Amministrazione delle dogane comunica alle autorità cantonali di perseguimen-
+- a. le agenzie antidoping nazionali e internazionali;
+- b. la federazione sportiva nazionale e internazionale cui lo sportivo è affiliato, l’associazione mantello delle federazioni sportive svizzere e il Comitato internazionale olimpico;
+- c. gli organizzatori delle manifestazioni sportive cui lo sportivo partecipa.
 
-to penale gli accertamenti che la inducono a sospettare una violazione delle disposizioni della presente legge.
-3 Nei casi di sospetta violazione delle disposizioni della presente legge, l’Ammi-
+<sup>3</sup>
 
-nistrazione delle dogane è autorizzata a trattenere alla frontiera o in depositi doganali i prodotti dopanti e a far capo all’organo competente per le misure antidoping di
-cui all’articolo 19. Quest’ultimo procede agli accertamenti del caso e adotta le
-misure necessarie.
-4 Indipendentemente da un eventuale procedimento penale, l’organo competente per
+Gli organi di controllo antidoping di cui al capoverso 2 sono autorizzati a trattare i dati personali rilevati in relazione alla propria attività di controllo, compresi i dati personali degni di particolare protezione e i profili della personalità, e a trasmetterli all’organo competente per:
 
-le misure antidoping di cui all’articolo 19 può disporre la confisca e la distruzione di
+- a. valutare i controlli;
+- b. pronunciare una sanzione contro gli sportivi che praticano il doping.
 
-6
+<sup>4</sup> Gli organi di controllo antidoping di cui al capoverso 2 lettere b e c comunicano i risultati dei loro controlli all’organo competente per le misure antidoping di cui all’articolo 19.
 
-L sulla promozione dello sport
+###### Art. 22 Disposizioni penali
 
-415.0
+<sup>1</sup> Chiunque a scopo di doping fabbrica, acquista, importa, esporta, fa transitare, procura per mediazione, smercia, prescrive, mette in circolazione, consegna o possiede prodotti dopanti di cui all’articolo 19 capoverso 3 o applica a terzi metodi dopanti di cui all’articolo 19 capoverso 3, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-prodotti dopanti o di oggetti destinati direttamente allo sviluppo e all’applicazione di
-metodi dopanti.
-Art. 21
+<sup>2</sup> Nei casi gravi la pena è una pena detentiva sino a cinque anni; la pena detentiva è cumulata con una pena pecuniaria.
 
-Controlli antidoping
+<sup>3</sup>
 
-1 Chi partecipa a competizioni sportive può essere sottoposto a controlli antidoping.
-2 Possono eseguire controlli antidoping:
+Il caso è considerato grave segnatamente se l’autore:
 
-a.
+- a. agisce come associato di una banda intesa a commettere una delle attività menzionate nel capoverso 1;
+- b. con una delle attività menzionate al capoverso 1 espone a un pericolo particolarmente grave la salute o la vita di sportivi;
+- c. procura per mediazione, smercia, prescrive o distribuisce a bambini e giovani minori di 18 anni prodotti di cui all’articolo 19 capoverso 3 o applica su tali persone metodi di cui all’articolo 19 capoverso 3;
+- d. realizza una grossa cifra d’affari o un guadagno considerevole agendo per mestiere.
 
-le agenzie antidoping nazionali e internazionali;
+<sup>4</sup> Se la fabbricazione, l’acquisto, l’importazione, l’esportazione, il transito o il possesso sono finalizzati esclusivamente al consumo personale, il responsabile è esente da pena.
 
-b.
+###### Art. 23 Azione penale
 
-la federazione sportiva nazionale e internazionale cui lo sportivo è affiliato,
-l’associazione mantello delle federazioni sportive svizzere e il Comitato
-internazionale olimpico;
+<sup>1</sup> L’azione penale compete ai Cantoni. Nell’ambito dell’inchiesta, le autorità cantonali di perseguimento penale possono far capo all’organo competente per le misure antidoping di cui all’articolo 19 e all’Amministrazione delle dogane.
 
-c.
+<sup>2</sup> Se i controlli antidoping dimostrano il ricorso a prodotti o metodi di cui all’articolo 19 capoverso 3, l’organo che ha eseguito i controlli informa le competenti autorità di perseguimento penale e trasmette loro tutti gli atti.
 
-gli organizzatori delle manifestazioni sportive cui lo sportivo partecipa.
+<sup>3</sup>
 
-3 Gli organi di controllo antidoping di cui al capoverso 2 sono autorizzati a trattare i
+Conformemente all’articolo 104 capoverso 2 del Codice di procedura penale[^4], l’organo competente per le misure antidoping di cui all’articolo 19 dispone dei seguenti diritti di parte:
 
-dati personali rilevati in relazione alla propria attività di controllo, compresi i dati
-personali degni di particolare protezione e i profili della personalità, e a trasmetterli
-all’organo competente per:
-a.
+- a. il diritto di impugnare i decreti di non luogo a procedere e di abbandono;
+- b. il diritto di fare opposizione ai decreti d’accusa;
+- c. il diritto di interporre appello o appello incidentale contro i punti della sentenza relativi alla pena.
 
-valutare i controlli;
+###### Art. 24 Informazione
 
-b.
+Le competenti autorità di perseguimento penale e giudiziarie informano l’organo competente per le misure antidoping di cui all’articolo 19 in merito ai procedimenti penali avviati per violazioni dell’articolo 22, nonché alle loro decisioni. Il Consiglio federale stabilisce quali informazioni vengono comunicate.
 
-pronunciare una sanzione contro gli sportivi che praticano il doping.
+###### Art. 25 Scambio d’informazioni a livello internazionale
 
-4 Gli organi di controllo antidoping di cui al capoverso 2 lettere b e c comunicano i
+<sup>1</sup>
 
-risultati dei loro controlli all’organo competente per le misure antidoping di cui
-all’articolo 19.
-Art. 22
+L’organo competente per le misure antidoping di cui all’articolo 19 è autorizzato, ai fini della lotta contro il doping, a scambiare dati personali, compresi dati personali degni di particolare protezione e profili della personalità, con organi antidoping esteri o internazionali riconosciuti, se tale scambio di dati è necessario per:
 
-Disposizioni penali
+- a. trattare richieste mediche e rilasciare autorizzazioni mediche per uno sportivo;
+- b. pianificare, coordinare ed eseguire controlli antidoping su uno sportivo;
+- c. comunicare i risultati dei controlli antidoping ai competenti organi antidoping esteri o internazionali.
 
-1 Chiunque a scopo di doping fabbrica, acquista, importa, esporta, fa transitare,
+<sup>2</sup> Nei casi di cui al capoverso 1 lettera a possono essere comunicati soltanto i dati necessari per la valutazione delle richieste e delle autorizzazioni. La comunicazione dei dati richiede l’esplicito consenso dello sportivo interessato.
 
-procura per mediazione, smercia, prescrive, mette in circolazione, consegna o possiede prodotti dopanti di cui all’articolo 19 capoverso 3 o applica a terzi metodi
-dopanti di cui all’articolo 19 capoverso 3, è punito con una pena detentiva sino a tre
-anni o con una pena pecuniaria.
-2 Nei casi gravi la pena è una pena detentiva sino a cinque anni; la pena detentiva è
+<sup>3</sup>
 
-cumulata con una pena pecuniaria.
-3 Il caso è considerato grave segnatamente se l’autore:
+Nei casi di cui al capoverso 1 lettera b possono essere comunicati soltanto i dati seguenti:
 
-a.
+- a. le generalità;
+- b. le indicazioni mediche e geografiche necessarie affinché i controlli antidoping possano svolgersi conformemente alle norme internazionali.
 
-agisce come associato di una banda intesa a commettere una delle attività
-menzionate nel capoverso 1;
+<sup>4</sup> L’organo competente per le misure antidoping di cui all’articolo 19 provvede affinché i dati da esso trasmessi non vengano inoltrati a terzi non autorizzati. Rifiuta di comunicare i dati se teme una violazione dei diritti della personalità, in particolare se l’organo ricevente non può garantire una protezione adeguata di tali dati.
 
-b.
+## Sezione 3:[^5] Misure contro la manipolazione di competizioni
 
-con una delle attività menzionate al capoverso 1 espone a un pericolo particolarmente grave la salute o la vita di sportivi;
+###### Art. 25a Disposizioni penali
 
-c.
+<sup>1</sup> Chiunque offre, promette o procura un indebito vantaggio a una persona che esercita una funzione nel quadro di una competizione sportiva sulla quale sono proposte scommesse, allo scopo di alterare l’andamento della competizione a favore di questa persona o di terzi (manipolazione indiretta), è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
-procura per mediazione, smercia, prescrive o distribuisce a bambini e giovani minori di 18 anni prodotti di cui all’articolo 19 capoverso 3 o applica su
-tali persone metodi di cui all’articolo 19 capoverso 3;
+<sup>2</sup> Chiunque, in quanto persona che esercita una funzione nel quadro di una competizione sportiva sulla quale sono proposte scommesse, domanda, si fa promettere o accetta un indebito vantaggio, per sé o per terzi, allo scopo di alterare l’andamento della competizione (manipolazione diretta), è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
-d.
+<sup>3</sup>
 
-realizza una grossa cifra d’affari o un guadagno considerevole agendo per
-mestiere.
+In casi gravi la pena è una pena detentiva sino a cinque anni o una pena pecuniaria; con la pena detentiva è cumulata una pena pecuniaria. Vi è caso grave segnatamente se l’autore:
 
-7
+- a. agisce come membro di una banda costituitasi per esercitare sistematicamente la manipolazione diretta o indiretta delle competizioni;
+- b. realizza una grossa cifra d’affari o un guadagno considerevole agendo per mestiere.
 
-415.0
+###### Art. 25b Perseguimento penale
 
-Sport e attività fisica
+<sup>1</sup> Le competenti autorità di perseguimento penale possono far capo all’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 della legge federale del 29 settembre 2017[^6] sui giochi in denaro (LGD).
 
-4 Se la fabbricazione, l’acquisto, l’importazione, l’esportazione, il transito o il pos-
+<sup>2</sup> In caso di sospetto di manipolazione di una competizione sportiva sulla quale sono proposte scommesse, l’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD informa l'autorità di perseguimento penale competente e le trasmette tutti gli atti.
 
-sesso sono finalizzati esclusivamente al consumo personale, il responsabile è esente
-da pena.
-Art. 23
+<sup>3</sup>
 
-Azione penale
+L’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD dispone dei seguenti diritti di parte nelle procedure condotte per violazione dell’articolo 25*a*:
 
-1 L’azione penale compete ai Cantoni. Nell’ambito dell’inchiesta, le autorità canto-
+- a. il diritto di impugnare i decreti di non luogo a procedere e di abbandono;
+- b. il diritto di fare opposizione contro i decreti d’accusa;
+- c. il diritto di interporre appello o appello incidentale contro i punti della sentenza relativi alla pena.
 
-nali di perseguimento penale possono far capo all’organo competente per le misure
-antidoping di cui all’articolo 19 e all’Amministrazione delle dogane.
-2 Se i controlli antidoping dimostrano il ricorso a prodotti o metodi di cui all’arti-
+###### Art. 25c Informazione
 
-colo 19 capoverso 3, l’organo che ha eseguito i controlli informa le competenti
-autorità di perseguimento penale e trasmette loro tutti gli atti.
-3 Conformemente all’articolo 104 capoverso 2 del Codice di procedura penale4,
-l’organo competente per le misure antidoping di cui all’articolo 19 dispone dei
-seguenti diritti di parte:
+<sup>1</sup> Le competenti autorità di perseguimento penale e giudiziarie informano l’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD[^7] in merito ai procedimenti penali avviati per violazioni dell’articolo 25*a* e alle loro decisioni.
 
-a.
+<sup>2</sup> Il Consiglio federale stabilisce quali informazioni sono comunicate.
 
-il diritto di impugnare i decreti di non luogo a procedere e di abbandono;
+# Capitolo 6: Organizzazione e finanze
 
-b.
+## Sezione 1: Organizzazione
 
-il diritto di fare opposizione ai decreti d’accusa;
+###### Art. 26 UFSPO
 
-c.
+<sup>1</sup> L’UFSPO adempie i compiti che spettano alla Confederazione in virtù della presente legge sempre che non se ne occupino altri servizi della Confederazione.
 
-il diritto di interporre appello o appello incidentale contro i punti della sentenza relativi alla pena.
+<sup>2</sup> È responsabile dei sistemi d’informazione conformemente alla legge federale del 17 giugno 2011[^8] sui sistemi d’informazione della Confederazione nel campo dello sport.
 
-Art. 24
+<sup>3</sup> Gestisce la Scuola universitaria federale dello sport e due centri per i corsi e la formazione, uno a Macolin e l’altro a Tenero.
 
-Informazione
+<sup>4</sup> Nel definire l’organizzazione dell’UFSPO, il Consiglio federale considera i compiti della Scuola universitaria federale dello sport.
 
-Le competenti autorità di perseguimento penale e giudiziarie informano l’organo
-competente per le misure antidoping di cui all’articolo 19 in merito ai procedimenti
-penali avviati per violazioni dell’articolo 22, nonché alle loro decisioni. Il Consiglio
-federale stabilisce quali informazioni vengono comunicate.
-Art. 25
-
-Scambio d’informazioni a livello internazionale
-
-1 L’organo competente per le misure antidoping di cui all’articolo 19 è autorizzato,
-
-ai fini della lotta contro il doping, a scambiare dati personali, compresi dati personali
-degni di particolare protezione e profili della personalità, con organi antidoping
-esteri o internazionali riconosciuti, se tale scambio di dati è necessario per:
-a.
-
-trattare richieste mediche e rilasciare autorizzazioni mediche per uno sportivo;
-
-b.
-
-pianificare, coordinare ed eseguire controlli antidoping su uno sportivo;
-
-c.
-
-comunicare i risultati dei controlli antidoping ai competenti organi antidoping esteri o internazionali.
-
-2 Nei casi di cui al capoverso 1 lettera a possono essere comunicati soltanto i dati
-
-necessari per la valutazione delle richieste e delle autorizzazioni. La comunicazione
-dei dati richiede l’esplicito consenso dello sportivo interessato.
-
-4
-
-8
-
-RS 312.0
-
-L sulla promozione dello sport
-
-415.0
-
-3 Nei casi di cui al capoverso 1 lettera b possono essere comunicati soltanto i dati
-
-seguenti:
-a.
-
-le generalità;
-
-b.
-
-le indicazioni mediche e geografiche necessarie affinché i controlli antidoping possano svolgersi conformemente alle norme internazionali.
-
-4 L’organo competente per le misure antidoping di cui all’articolo 19 provvede
-
-affinché i dati da esso trasmessi non vengano inoltrati a terzi non autorizzati. Rifiuta
-di comunicare i dati se teme una violazione dei diritti della personalità, in particolare
-se l’organo ricevente non può garantire una protezione adeguata di tali dati.
-
-Sezione 3:5 Misure contro la manipolazione di competizioni
-Art. 25a
-
-Disposizioni penali
-
-1 Chiunque offre, promette o procura un indebito vantaggio a una persona che eser-
-
-cita una funzione nel quadro di una competizione sportiva sulla quale sono proposte
-scommesse, allo scopo di alterare l’andamento della competizione a favore di questa
-persona o di terzi (manipolazione indiretta), è punito con una pena detentiva fino a
-tre anni o con una pena pecuniaria.
-2 Chiunque, in quanto persona che esercita una funzione nel quadro di una competi-
-
-zione sportiva sulla quale sono proposte scommesse, domanda, si fa promettere o
-accetta un indebito vantaggio, per sé o per terzi, allo scopo di alterare l’andamento
-della competizione (manipolazione diretta), è punito con una pena detentiva fino a
-tre anni o con una pena pecuniaria.
-3 In casi gravi la pena è una pena detentiva sino a cinque anni o una pena pecuniaria;
-
-con la pena detentiva è cumulata una pena pecuniaria. Vi è caso grave segnatamente
-se l’autore:
-a.
-
-agisce come membro di una banda costituitasi per esercitare sistematicamente la manipolazione diretta o indiretta delle competizioni;
-
-b.
-
-realizza una grossa cifra d’affari o un guadagno considerevole agendo per
-mestiere.
-
-Art. 25b
-
-Perseguimento penale
-
-1 Le
-
-competenti autorità di perseguimento penale possono far capo all’autorità
-intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 della legge federale del 29 settembre 20176 sui giochi in denaro (LGD).
-
-2 In caso di sospetto di manipolazione di una competizione sportiva sulla quale sono
-
-proposte scommesse, l’autorità intercantonale di vigilanza e d’esecuzione secondo
-
-5
-6
-
-Introdotta dal n. II 3 dell’all. alla LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1°
-gen. 2019 (RU 2018 5103; FF 2015 6849).
-RS 935.51
-
-9
-
-415.0
-
-Sport e attività fisica
-
-l’articolo 105 LGD informa l'autorità di perseguimento penale competente e le
-trasmette tutti gli atti.
-3 L’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD
-
-dispone dei seguenti diritti di parte nelle procedure condotte per violazione dell’articolo 25a:
-a.
-
-il diritto di impugnare i decreti di non luogo a procedere e di abbandono;
-
-b.
-
-il diritto di fare opposizione contro i decreti d’accusa;
-
-c.
-
-il diritto di interporre appello o appello incidentale contro i punti della sentenza relativi alla pena.
-
-Art. 25c
-
-Informazione
-
-1 Le competenti autorità di perseguimento penale e giudiziarie informano l’autorità
-
-intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD7 in merito ai
-procedimenti penali avviati per violazioni dell’articolo 25a e alle loro decisioni.
-2 Il Consiglio federale stabilisce quali informazioni sono comunicate.
-
-Capitolo 6: Organizzazione e finanze
-Sezione 1: Organizzazione
-Art. 26
-
-UFSPO
-
-1 L’UFSPO adempie i compiti che spettano alla Confederazione in virtù della pre-
-
-sente legge sempre che non se ne occupino altri servizi della Confederazione.
-2 È responsabile dei sistemi d’informazione conformemente alla legge federale del
-
-17 giugno 20118 sui sistemi d’informazione della Confederazione nel campo dello
-sport.
-3 Gestisce la Scuola universitaria federale dello sport e due centri per i corsi e la
-
-formazione, uno a Macolin e l’altro a Tenero.
-4 Nel definire l’organizzazione dell’UFSPO, il Consiglio federale considera i com-
-
-piti della Scuola universitaria federale dello sport.
-Art. 27
-
-Organizzazioni: istituzione e partecipazione
+###### Art. 27 Organizzazioni: istituzione e partecipazione
 
 Per l’adempimento dei propri compiti, la Confederazione può partecipare a organizzazioni private o pubbliche oppure istituire organizzazioni particolari.
 
-7
-8
+## Sezione 2: Finanze
 
-10
+###### Art. 28 Finanziamento di programmi e progetti
 
-RS 935.51
-[RU 2012 4639. RU 2016 3541 art. 37]. Vedi ora l’O del 19 giu. 2015 (RS 415.1).
+<sup>1</sup> La Confederazione può commissionare e finanziare programmi e progetti nel quadro di programmi pluriennali gestiti con mandati di prestazioni.
 
-L sulla promozione dello sport
+<sup>2</sup> Ove la presente legge non preveda altrimenti, Cantoni e privati partecipano in misura adeguata al finanziamento. La Confederazione mira a soluzioni basate sul partenariato.
 
-415.0
+<sup>3</sup> L’Assemblea federale stabilisce mediante decreto federale semplice l’ammontare massimo pluriennale dei mezzi finanziari.
 
-Sezione 2: Finanze
-Art. 28
+<sup>4</sup> La Confederazione accorda aiuti finanziari nel quadro dei crediti stanziati.
 
-Finanziamento di programmi e progetti
+###### Art. 29 Prestazioni commerciali
 
-1 La
+<sup>1</sup>
 
-Confederazione può commissionare e finanziare programmi e progetti nel
-quadro di programmi pluriennali gestiti con mandati di prestazioni.
-2 Ove la presente legge non preveda altrimenti, Cantoni e privati partecipano in
+L’UFSPO può fornire prestazioni commerciali a persone o organizzazioni particolarmente interessate alle sue installazioni o ai suoi servizi se tali prestazioni:
 
-misura adeguata al finanziamento. La Confederazione mira a soluzioni basate sul
-partenariato.
-3 L’Assemblea federale stabilisce mediante decreto federale semplice l’ammontare
+- a. sono in stretta relazione con i suoi compiti principali;
+- b. non pregiudicano l’adempimento dei suoi compiti principali; e
+- c. non richiedono mezzi materiali o risorse di personale supplementari significativi.
 
-massimo pluriennale dei mezzi finanziari.
-4 La Confederazione accorda aiuti finanziari nel quadro dei crediti stanziati.
+<sup>2</sup> Per le sue attività commerciali, l’UFSPO deve fissare prezzi di mercato e impostare la contabilità aziendale in modo tale da poter documentare spese e ricavi delle singole attività. Il sovvenzionamento indiretto delle attività commerciali non è consentito.
 
-Art. 29
+# Capitolo 7: Esecuzione e misure amministrative
 
-Prestazioni commerciali
+###### Art. 30 Competenze del Consiglio federale
 
-1 L’UFSPO può fornire prestazioni commerciali a persone o organizzazioni partico-
+<sup>1</sup> Il Consiglio federale emana le disposizioni esecutive.
 
-larmente interessate alle sue installazioni o ai suoi servizi se tali prestazioni:
-a.
+<sup>2</sup>
 
-sono in stretta relazione con i suoi compiti principali;
+Può autorizzare l’UFSPO a emanare prescrizioni tecniche per:
 
-b.
+- a. Gioventù e Sport;
+- b. l’organizzazione e la gestione della Scuola universitaria federale dello sport;
+- c. i contenuti dei singoli cicli di studio della Scuola universitaria federale dello sport.
 
-non pregiudicano l’adempimento dei suoi compiti principali; e
+###### Art. 31 Competenze del DDPS
 
-c.
+Il Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS):
 
-non richiedono mezzi materiali o risorse di personale supplementari significativi.
+- a. definisce le discipline e i singoli gruppi di destinatari del programma Gioventù e Sport, nonché i criteri per sostenere detti gruppi;
+- b. definisce i criteri per il riconoscimento degli offerenti di corsi e campi del programma Gioventù e Sport;
+- c. stabilisce le condizioni per il prestito di materiale e disciplina la partecipazione ai costi;
+- d. stabilisce i cicli di studio e le tasse d’iscrizione e d’esame della Scuola universitaria federale dello sport;
+- e. emana prescrizioni sulla gestione dei fondi di terzi;
+- f. decide in merito alla concessione di contributi federali a progetti di ricerca nel campo delle scienze dello sport.
 
-2 Per le sue attività commerciali, l’UFSPO deve fissare prezzi di mercato e imposta-
+###### Art. 32 Rifiuto o restituzione di aiuti finanziari
 
-re la contabilità aziendale in modo tale da poter documentare spese e ricavi delle
-singole attività. Il sovvenzionamento indiretto delle attività commerciali non è
-consentito.
+<sup>1</sup>
 
-Capitolo 7: Esecuzione e misure amministrative
-Art. 30
+La Confederazione può negare aiuti finanziari oppure chiederne la restituzione, se:
 
-Competenze del Consiglio federale
+- a. sono stati ottenuti sulla base di indicazioni false o ingannevoli;
+- b. non sono adempiute le condizioni o non sono rispettati gli oneri;
+- c. sono destinati a Gioventù e Sport, ma non vengono utilizzati per attività in tale ambito;
+- d. l’associazione mantello delle federazioni sportive svizzere, altre organizzazioni sportive o organizzatori responsabili di manifestazioni sportive sostenuti secondo la presente legge non adempiono i loro obblighi nel campo della correttezza e sicurezza nello sport, in particolare nella lotta contro il doping.
 
-1 Il Consiglio federale emana le disposizioni esecutive.
-2 Può autorizzare l’UFSPO a emanare prescrizioni tecniche per:
+<sup>2</sup> Le organizzazioni inadempienti possono essere escluse da ogni altro sostegno.
 
-a.
+<sup>3</sup> Gli articoli 37–39 della legge del 5 ottobre 1990[^9] sui sussidi non sono applicabili nei casi di cui al capoverso 1 lettera c.
 
-Gioventù e Sport;
+# Capitolo 8: Disposizioni finali
 
-b.
+###### Art. 33 Diritto previgente: abrogazione
 
-l’organizzazione e la gestione della Scuola universitaria federale dello sport;
+La legge federale del 17 marzo 1972[^10] che promuove la ginnastica e lo sport è abrogata.
 
-c.
+###### Art. 34 Modifica del diritto vigente
 
-i contenuti dei singoli cicli di studio della Scuola universitaria federale dello
-sport.
+…[^11]
 
-Art. 31
+###### Art. 35 Disposizioni transitorie
 
-Competenze del DDPS
+Fino all’entrata in vigore della legislazione sull’aiuto alle scuole universitarie e sul coordinamento nel settore universitario svizzero, alla Scuola universitaria federale dello sport sono applicabili le disposizioni seguenti:
 
-Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
-(DDPS):
+- a. la Scuola universitaria federale dello sport collabora con le scuole universitarie professionali esistenti. Il DDPS è competente per la conclusione delle relative convenzioni;
+- b. il DDPS è competente per l’accreditamento dei cicli di studio; può emanare direttive.
 
-11
+###### Art. 36 Coordinamento dell’articolo 367 capoverso 2<sup>quinquies</sup> del Codice penale con la modifica del 19 marzo 2010 della legge militare
 
-415.0
+Indipendentemente dal fatto che entri prima in vigore la modifica del 19 marzo 2010[^12] della legge militare del 3 febbraio 1995[^13] o la presente modifica, alla seconda di queste entrate in vigore o all’entrata in vigore simultanea delle due leggi, l’articolo 367 capoverso 2<sup>quinquies</sup> del Codice penale[^14] diviene l’articolo 367 capoverso 2<sup>sexies</sup>.
 
-Sport e attività fisica
+###### Art. 37 Referendum ed entrata in vigore
 
-a.
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-definisce le discipline e i singoli gruppi di destinatari del programma Gioventù e Sport, nonché i criteri per sostenere detti gruppi;
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-b.
+Data dell’entrata in vigore: 1° ottobre 2012[^15]
 
-definisce i criteri per il riconoscimento degli offerenti di corsi e campi del
-programma Gioventù e Sport;
-
-c.
-
-stabilisce le condizioni per il prestito di materiale e disciplina la partecipazione ai costi;
-
-d.
-
-stabilisce i cicli di studio e le tasse d’iscrizione e d’esame della Scuola universitaria federale dello sport;
-
-e.
-
-emana prescrizioni sulla gestione dei fondi di terzi;
-
-f.
-
-decide in merito alla concessione di contributi federali a progetti di ricerca
-nel campo delle scienze dello sport.
-
-Art. 32
-
-Rifiuto o restituzione di aiuti finanziari
-
-1 La Confederazione può negare aiuti finanziari oppure chiederne la restituzione, se:
-
-a.
-
-sono stati ottenuti sulla base di indicazioni false o ingannevoli;
-
-b.
-
-non sono adempiute le condizioni o non sono rispettati gli oneri;
-
-c.
-
-sono destinati a Gioventù e Sport, ma non vengono utilizzati per attività in
-tale ambito;
-
-d.
-
-l’associazione mantello delle federazioni sportive svizzere, altre organizzazioni sportive o organizzatori responsabili di manifestazioni sportive sostenuti secondo la presente legge non adempiono i loro obblighi nel campo
-della correttezza e sicurezza nello sport, in particolare nella lotta contro il
-doping.
-
-2 Le organizzazioni inadempienti possono essere escluse da ogni altro sostegno.
-3 Gli articoli 37–39 della legge del 5 ottobre 19909 sui sussidi non sono applicabili
-
-nei casi di cui al capoverso 1 lettera c.
-
-Capitolo 8: Disposizioni finali
-Art. 33
-
-Diritto previgente: abrogazione
-
-La legge federale del 17 marzo 197210 che promuove la ginnastica e lo sport è
-abrogata.
-Art. 34
-
-Modifica del diritto vigente
-
-…11
-9
-10
-11
-
-12
-
-RS 616.1
-[RU 1972 1069, 1987 107, 1994 1390, 1995 1458, 2000 1891 n. V 2, 2001 2790 all. n. 1,
-2007 5779 n. II 6]
-Le mod. possono essere consultate alla RU 2012 3953.
-
-L sulla promozione dello sport
-
-Art. 35
-
-415.0
-
-Disposizioni transitorie
-
-Fino all’entrata in vigore della legislazione sull’aiuto alle scuole universitarie e sul
-coordinamento nel settore universitario svizzero, alla Scuola universitaria federale
-dello sport sono applicabili le disposizioni seguenti:
-a.
-
-la Scuola universitaria federale dello sport collabora con le scuole universitarie professionali esistenti. Il DDPS è competente per la conclusione delle
-relative convenzioni;
-
-b.
-
-il DDPS è competente per l’accreditamento dei cicli di studio; può emanare
-direttive.
-
-Art. 36
-
-Coordinamento dell’articolo 367 capoverso 2quinquies del Codice
-penale con la modifica del 19 marzo 2010 della legge militare
-
-Indipendentemente dal fatto che entri prima in vigore la modifica del 19 marzo
-201012 della legge militare del 3 febbraio 199513 o la presente modifica, alla seconda
-di queste entrate in vigore o all’entrata in vigore simultanea delle due leggi,
-l’articolo 367 capoverso 2quinquies del Codice penale14 diviene l’articolo 367 capoverso 2sexies.
-Art. 37
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° ottobre 201215
-
-12
-13
-14
-15
-
-RU 2010 6015 e 2011 487
-RS 510.10
-RS 311.0
-DCF del 23 mag. 2012.
-
-13
-
-415.0
-
-14
-
-Sport e attività fisica
+[^1]: RS 101
+[^2]: FF 2009 7113
+[^3]: Nuovo testo giusta l’all. n. II 1 della LF del 20 dic. 2019 sulla protezione della popolazione e sulla protezione civile, in vigore dal 1° gen. 2021 (RU 2020 4995; FF 2019 477).
+[^4]: RS 312.0
+[^5]: Introdotta dall’all. n. II 3 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^6]: RS 935.51
+[^7]: RS 935.51
+[^8]: [RU 2012 4639. RU 2016 3541 art. 37]. Vedi ora la LF del 19 giu. 2015 (RS 415.1).
+[^9]: RS 616.1
+[^10]: [RU 1972 1069,1987 107,1994 1390, 1995 1458,2000 1891 n. V 2,2001 2790 all. n. 1, 2007 5779 n. II 6]
+[^11]: Le mod. possono essere consultate alla RU 2012 3953.
+[^12]: RU 2010 6015 e 2011 487
+[^13]: RS 510.10
+[^14]: RS 311.0
+[^15]: DCF del 23 mag. 2012.
