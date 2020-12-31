@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.100"
 title: "Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft"
 lang: "de"
-version: "2019-12-23"
-source: "https://www.lexfind.ch/tolv/187192/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/235946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3257"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gerichtsorganisationsgesetz
 Gesetz betreffend die Organisation der Gerichte und der
 Staatsanwaltschaft
 (Gerichtsorganisationsgesetz, GOG)
-Vom 3. Juni 2015 (Stand 23. Dezember 2019)
+Vom 3. Juni 2015 (Stand 1. Januar 2021)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 14.0147.01 vom 27. Mai 2014 sowie
 in den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 14.0147.02 vom 21. Mai 2015 sowie
@@ -41,9 +41,11 @@ Der Kanton Basel-Stadt bildet einen einzigen Gerichtskreis.
 
 1.3. Amts- und Verfahrenssprache
 § 3
-1
-
 Amts- und Verfahrenssprache ist Deutsch.
+Die Gerichte verwenden eine für alle Parteien verständliche Sprache, insbesondere werden die besonderen Bedürfnisse von Personen mit einer Sinnesbeeinträchtigung sowie Personen mit kognitiven Beeinträchtigungen berücksichtigt. Soweit die schriftliche Eröffnung eines Urteils vorgesehen ist, können
+die Parteien mit Behinderungen bei Bedarf eine kurze mündliche Erklärung beantragen. 2)
+1
+2
 
 1.4. Publikationen
 § 4
@@ -53,8 +55,10 @@ Aus wichtigen Gründen kann zusätzlich eine andere geeignete Form der Publikati
 2
 
 1)
+2)
 
 SG 111.100.
+Eingefügt am 18. September 2019, in Kraft seit 1. Januar 2021 (KB 19.10.2019)
 
 1
 
@@ -69,27 +73,26 @@ Gerichtsorganisationsgesetz
 
 Für die Rechtsprechung im Kanton bestehen folgende Gerichte:
 1.
-Das Zivilgericht und das diesem zugeordnete Arbeitsgericht als erstinstanzliches Gericht in
-Zivilsachen;
+Das Zivilgericht und das diesem zugeordnete Arbeitsgericht als erstinstanzliches Gericht
+in Zivilsachen;
 2.
-das Strafgericht und das diesem zugeordnete Zwangsmassnahmengericht als erstinstanzliches
-Gericht in Strafsachen;
+das Strafgericht und das diesem zugeordnete Zwangsmassnahmengericht als erstinstanzliches Gericht in Strafsachen;
 3.
 das Jugendgericht als erstinstanzliches Gericht in Jugendstrafsachen;
 4.
 das Gericht für fürsorgerische Unterbringungen als oberes kantonales Gericht;
 5.
-das Sozialversicherungsgericht als einziges und oberes kantonales Gericht in sozialversicherungsrechtlichen Angelegenheiten sowie in Streitigkeiten aus Zusatzversicherungen zur
-sozialen Krankenversicherung nach dem Bundesgesetz über die Krankenversicherung (KVG)
-vom 18. März 1994;
+das Sozialversicherungsgericht als einziges und oberes kantonales Gericht in sozialversicherungsrechtlichen Angelegenheiten sowie in Streitigkeiten aus Zusatzversicherungen
+zur sozialen Krankenversicherung nach dem Bundesgesetz über die Krankenversicherung
+(KVG) vom 18. März 1994;
 6.
-das Appellationsgericht und die diesem zugeordnete kantonale richterliche Behörde nach dem
-Gesetz über den Vollzug der Zwangsmassnahmen im Ausländerrecht vom 17. März 2010 als
-einziges und oberes kantonales Gericht in verfassungsrechtlichen, verwaltungsrechtlichen
-und in gesetzlich vorgesehenen zivilrechtlichen Streitigkeiten sowie als Rechtsmittelinstanz
-in Zivil- und Strafsachen;
+das Appellationsgericht und die diesem zugeordnete kantonale richterliche Behörde nach
+dem Gesetz über den Vollzug der Zwangsmassnahmen im Ausländerrecht vom 17. März
+2010 als einziges und oberes kantonales Gericht in verfassungsrechtlichen, verwaltungsrechtlichen und in gesetzlich vorgesehenen zivilrechtlichen Streitigkeiten sowie als
+Rechtsmittelinstanz in Zivil- und Strafsachen;
 7.
-die Schlichtungsbehörden gemäss § 6 in Fällen, in denen sie gemäss Gesetz gerichtliche Aufgaben haben.
+die Schlichtungsbehörden gemäss § 6 in Fällen, in denen sie gemäss Gesetz gerichtliche
+Aufgaben haben.
 
 1.5.2. Schlichtungsbehörden
 § 6
@@ -101,7 +104,7 @@ GlG) vom 26. Juni 1996.
 2
 Als Schlichtungsbehörden des Zivilgerichts und des Appellationsgerichts amten die Gerichtspräsidentinnen und Gerichtspräsidenten sowie die dafür vom jeweiligen Gericht gewählten Gerichtsschreiberinnen und Gerichtsschreiber des entsprechenden Gerichts.
 3
-Das betreffende Gericht wählt die notwendige Zahl von Gerichtsschreiberinnen und Gerichtsschrei bern auf eine Amtsdauer von vier Jahren. Wählbar ist, wer das Schweizer Bürgerrecht besitzt und den
+Das betreffende Gericht wählt die notwendige Zahl von Gerichtsschreiberinnen und Gerichtsschreibern auf eine Amtsdauer von vier Jahren. Wählbar ist, wer das Schweizer Bürgerrecht besitzt und den
 Wohnsitz in der Schweiz wählt.
 4
 Jedes Gericht erlässt ein Reglement für seine Schlichtungsbehörde.
@@ -125,7 +128,8 @@ Gerichtsorganisationsgesetz
 
 Sie wird wahrgenommen durch:
 1.
-die Gesamtgerichte, die Präsidienkonferenzen, die Vorsitzende Präsidentin oder den Vorsitzenden Präsidenten des Appellationsgerichts, des Sozialversicherungsgerichts, des Zivilgerichts und des Strafgerichts sowie die Präsidentin oder den Präsidenten des Gerichts für für sorgerische Unterbringungen und des Jugendgerichts;
+die Gesamtgerichte, die Präsidienkonferenzen, die Vorsitzende Präsidentin oder den Vorsitzenden Präsidenten des Appellationsgerichts, des Sozialversicherungsgerichts, des Zivilgerichts und des Strafgerichts sowie die Präsidentin oder den Präsidenten des Gerichts
+für fürsorgerische Unterbringungen und des Jugendgerichts;
 2.
 den Gerichtsrat.
 
@@ -137,7 +141,7 @@ oder Vorsitzenden Präsidenten des Sozialversicherungsgerichts, des Zivilgericht
 3
 Den Vorsitz führt die Vorsitzende Präsidentin oder der Vorsitzende Präsident des Appellationsgerichts oder deren bzw. dessen Stellvertretung.
 4
-Die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber des Appellationsgerichts und die Verwaltungschefin oder der Verwaltungschef des Appellationsgerichts führen das Sekretariat des Gerichtsrats, unterstützen diesen bei der Erfüllung seiner Aufgaben und nehmen in der Regel an den Sitzungen des Gerichtsrats mit beratender Stimme teil. Der Gerichtsrat kann zu seinen Sitzungen weitere
+Die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber des Appellationsgerichts und die Verwaltungschefin oder der Verwaltungschef des Appellationsgerichts führen das Sekretariat des Gerichtsrats, unterstützen diesen bei der Erfüllung seiner Aufgaben und nehmen in der Regel an den Sit zungen des Gerichtsrats mit beratender Stimme teil. Der Gerichtsrat kann zu seinen Sitzungen weitere
 Gerichtspersonen mit beratender Stimme beiziehen.
 1
 2
@@ -149,16 +153,14 @@ und dem Regierungsrat.
 2
 Der Gerichtsrat hat folgende Aufgaben:
 1.
-Er erstellt das Budget und die Rechnung für die Ausgaben der Gerichte und leitet diese dem
-Regierungsrat weiter, der sie unverändert in das kantonale Budget bzw. in den kantonalen
-Jahresbericht übernimmt, und nimmt gegenüber dem Grossen Rat dazu Stellung.
+Er erstellt das Budget und die Rechnung für die Ausgaben der Gerichte und leitet diese
+dem Regierungsrat weiter, der sie unverändert in das kantonale Budget bzw. in den kantonalen Jahresbericht übernimmt, und nimmt gegenüber dem Grossen Rat dazu Stellung.
 2.
-Er stellt die ihm von den Gerichten eingereichten Jahresberichte zuhanden des Grossen Rates
-zusammen und berichtet gleichzeitig über seine eigene Tätigkeit.
+Er stellt die ihm von den Gerichten eingereichten Jahresberichte zuhanden des Grossen
+Rates zusammen und berichtet gleichzeitig über seine eigene Tätigkeit.
 3.
-Er ist im Rahmen der gesetzlichen Vorgaben verantwortlich für die strategischen Leitlinien in
-den Bereichen Finanz- und Rechnungswesen, Informatikmanagement und, soweit diesbezüglich eine einheitliche Regelung an den Gerichten erforderlich ist, Personalwesen. Er erlässt
-die dafür notwendigen Reglemente.
+Er ist im Rahmen der gesetzlichen Vorgaben verantwortlich für die strategischen Leitlinien in den Bereichen Finanz- und Rechnungswesen, Informatikmanagement und, soweit
+diesbezüglich eine einheitliche Regelung an den Gerichten erforderlich ist, Personalwesen. Er erlässt die dafür notwendigen Reglemente.
 4.
 Er entscheidet über die Einreihung der Stellen sowie ad personam-Einreihungen der Gerichte.
 5.
@@ -182,7 +184,7 @@ Gerichtsorganisationsgesetz
 1.5.3.4. Aufgaben der Gerichte
 § 10
 Die Gerichte regeln im Rahmen der gesetzlichen Vorschriften und der strategischen Leitlinien des
-Gerichtsrats ihre Organisation, die Geschäftsverteilung, den Geschäftsgang, die Aufgaben der Ge richtsschreiberinnen und Gerichtsschreiber und des weiteren Personals in Reglementen.
+Gerichtsrats ihre Organisation, die Geschäftsverteilung, den Geschäftsgang, die Aufgaben der Gerichtsschreiberinnen und Gerichtsschreiber und des weiteren Personals in Reglementen.
 1
 
 1.5.3.5. Infrastruktur
@@ -197,13 +199,13 @@ angemessen.
 1
 
 1.5.4. Wählbarkeitsvoraussetzungen für Gerichtspräsidien und Staatsanwaltschaft
-§ 12 2)
+§ 12 3)
 Als Gerichtspräsidentin oder Gerichtspräsident ist wählbar, wer in kantonalen Angelegenheiten
 stimmberechtigt ist und an einer schweizerischen Universität ein Lizenziat der Rechte oder einen Mas ter of Law einschliesslich eines Bachelor of Law erworben hat.
 2
 Als Mitglied der Geschäftsleitung der Staatsanwaltschaft ist wählbar, wer an einer schweizerischen
 Universität ein Lizenziat der Rechte oder einen Master of Law einschliesslich eines Bachelor of Law
-erworben hat, das Schweizer Bürgerrecht besitzt und den Wohnsitz in der Schweiz hat. Als Staatsan wältin oder Staatsanwalt und als Jugendanwältin oder Jugendanwalt kann angestellt werden, wer die
+erworben hat, das Schweizer Bürgerrecht besitzt und den Wohnsitz in der Schweiz hat. Als Staatsanwältin oder Staatsanwalt und als Jugendanwältin oder Jugendanwalt kann angestellt werden, wer die
 Wählbarkeitsvoraussetzungen für Mitglieder der Geschäftsleitung der Staatsanwaltschaft erfüllt.
 3
 Wer statt an einer schweizerischen Universität an einer ausländischen Universität einen Master of
@@ -212,15 +214,15 @@ Law erworben hat und zudem über ein kantonales Anwaltspatent verfügt, ist eben
 
 1.5.5. Wählbarkeitsvoraussetzungen für Richterinnen und Richter
 1.5.5.1. Im Allgemeinen
-§ 13 3)
+§ 13 4)
 Als Richterin oder Richter ist wählbar, wer in kantonalen Angelegenheiten stimmberechtigt ist.
 Inhaberinnen und Inhaber einer Professur an der Juristischen Fakultät der Universität Basel mit
 Wohnsitz im Kanton sind als Richterinnen oder Richter wählbar, auch wenn sie das Schweizer Bürgerrecht nicht besitzen.
 1
 2
 
-2)
 3)
+4)
 
 Wirksam seit 30. 12. 2015.
 Wirksam seit 30. 12. 2015.
@@ -232,7 +234,7 @@ Gerichtsorganisationsgesetz
 154.100
 
 1.5.5.2. Arbeitsgericht
-§ 14 4)
+§ 14 5)
 In das Arbeitsgericht als Arbeitgeberin oder Arbeitgeber wählbar sind die Geschäftsinhaberinnen und
 Geschäftsinhaber, die Prokuristinnen und Prokuristen, bei Gesellschaften die unbeschränkt haftenden
 Teilhaberinnen und Teilhaber sowie bei juristischen Personen die laut dem Handelsregister zu deren
@@ -246,20 +248,19 @@ Personen, die in einem Arbeitsverhältnis des öffentlichen Rechts stehen, sind 
 1
 
 1.5.5.3. Jugendgericht
-§ 15 5)
+§ 15 6)
 In das Jugendgericht als Richterin oder Richter wählbar ist, wer über eine abgeschlossene Hochschulausbildung in Jurisprudenz, Pädagogik, Sozialarbeit, Medizin, Psychologie oder eine andere für das
 Gericht geeignete Hochschulausbildung oder über eine gleichwertige Berufserfahrung verfügt.
 1
 
 1.5.5.4. Sozialversicherungsgericht
-§ 16 6)
+§ 16 7)
 In das Sozialversicherungsgericht als Richterin oder Richter wählbar ist, wer über eine abgeschlossene Hochschulausbildung in Jurisprudenz, Medizin, Pflegewissenschaften, Sozialarbeit oder eine andere für das Gericht geeignete Hochschulausbildung oder über eine gleichwertige Berufserfahrung verfügt.
 1
 
 1.5.5.5. Gericht für fürsorgerische Unterbringungen
-§ 17 7)
-In das Gericht für fürsorgerische Unterbringungen als Richterin oder Richter wählbar ist, wer über
-eine abgeschlossene fachärztliche Ausbildung für Psychiatrie oder Psychotherapie, über eine abgeschlossene Hochschulausbildung in Jurisprudenz, Psychologie, Sozialarbeit oder eine andere für das
+§ 17 8)
+In das Gericht für fürsorgerische Unterbringungen als Richterin oder Richter wählbar ist, wer über eine abgeschlossene fachärztliche Ausbildung für Psychiatrie oder Psychotherapie, über eine abgeschlossene Hochschulausbildung in Jurisprudenz, Psychologie, Sozialarbeit oder eine andere für das
 Gericht geeignete Hochschulausbildung oder über eine gleichwertige Berufserfahrung verfügt.
 2
 Personen mit abgeschlossener fachärztlicher Ausbildung für Psychiatrie oder Psychotherapie sind als
@@ -267,18 +268,18 @@ Richterinnen oder Richter auch ohne Stimmberechtigung in kantonalen Angelegenhei
 1
 
 1.5.5.6 Appellationsgericht
-§ 18 8)
-In das Appellationsgericht als Richterin oder Richter wählbar ist, wer die fachlichen Wählbarkeits voraussetzungen für Gerichtspräsidien erfüllt.
+§ 18 9)
+In das Appellationsgericht als Richterin oder Richter wählbar ist, wer die fachlichen Wählbarkeitsvoraussetzungen für Gerichtspräsidien erfüllt.
 2
 Vorbehalten bleiben die Bestimmungen des Gesetzes über den Vollzug der Zwangsmassnahmen im
 Ausländerrecht.
 1
 
-4)
 5)
 6)
 7)
 8)
+9)
 
 Wirksam seit 30. 12. 2015.
 Wirksam seit 30. 12. 2015.
@@ -307,7 +308,7 @@ Berufstätigkeit oder deren Aufgabe bleiben ohne Einfluss.
 
 1.5.7. Wahlen
 1.5.7.1. Wahlgremien, Amtsdauer
-§ 20 9)
+§ 20 10)
 Die Gerichtspräsidentinnen und Gerichtspräsidenten werden in einem Wahlkreis nach den Vorschriften des Gesetzes über Wahlen und Abstimmungen (Wahlgesetz) vom 21. April 1994 vom Volk
 gewählt.
 2
@@ -330,7 +331,7 @@ Die übrigen Stellen werden von der Geschäftsleitung der Staatsanwaltschaft bes
 der Geschäftsleitung über die Anstellung unterliegen der Genehmigung des zuständigen Departements.
 1
 
-§ 22 10)
+§ 22 11)
 1
 
 Bei der Wahl als Richterin oder Richter sind soweit möglich folgende Kriterien zu berücksichtigen:
@@ -341,8 +342,8 @@ die fachliche Eignung sowie die zeitliche Verfügbarkeit;
 3.
 eine angemessene Berücksichtigung der Geschlechter.
 
-9)
 10)
+11)
 
 Wirksam seit 30. 12. 2015.
 Wirksam seit 30. 12. 2015.
@@ -354,17 +355,16 @@ Gerichtsorganisationsgesetz
 154.100
 
 1.5.7.2. Arbeitsgericht
-§ 23 11)
+§ 23 12)
 
 Bildung von Berufsgruppen
 
 Der Regierungsrat bildet Berufsgruppen nach verwandten Berufen und bestimmt die Zahl der Richterinnen und Richter pro Gruppe.
 2
-Dabei werden jeweils gleich viele Arbeitgeber- wie Arbeitnehmervertreterinnen und -vertreter für
-eine Gruppe bestimmt.
+Dabei werden jeweils gleich viele Arbeitgeber- wie Arbeitnehmervertreterinnen und -vertreter für eine Gruppe bestimmt.
 1
 
-§ 24 12)
+§ 24 13)
 
 Einleitung der Gesamterneuerungswahlen
 
@@ -375,7 +375,7 @@ Gleichzeitig lässt er die Wählbarkeitsvoraussetzungen und die Zahl der Richter
 Gruppe publizieren.
 1
 
-§ 25 13)
+§ 25 14)
 
 Wahlvorschläge, Nachfrist
 
@@ -387,34 +387,34 @@ Sind weniger wählbare Personen vorgeschlagen worden als erforderlich, so setzt 
 eine Frist von vier Wochen zur Nachreichung von Vorschlägen und publiziert diese Nachfrist.
 1
 
-§ 26 14)
+§ 26 15)
 
 Wahl
 
 Der Regierungsrat wählt jeweils gleich viele Arbeitgeber- wie Arbeitnehmervertreterinnen und -ver treter in eine Gruppe.
 2
-Sind mehr Vorschläge eingegangen als Stellen zu besetzen sind, so wählt der Regierungsrat die Rich terinnen und Richter. Dabei berücksichtigt er namentlich die fachlichen Qualifikationen der vorge schlagenen Personen sowie die Mitgliederstärke der Berufsorganisationen, die die Vorschläge eingereicht haben.
+Sind mehr Vorschläge eingegangen als Stellen zu besetzen sind, so wählt der Regierungsrat die Richterinnen und Richter. Dabei berücksichtigt er namentlich die fachlichen Qualifikationen der vorge schlagenen Personen sowie die Mitgliederstärke der Berufsorganisationen, die die Vorschläge eingereicht haben.
 3
 Sind gleich viele Vorschläge eingegangen als Stellen zu besetzen sind, so erklärt der Regierungsrat
 die vorgeschlagenen Personen als gewählt.
 4
-Liegen zu wenig Vorschläge vor, so ergänzt der Regierungsrat unter Wahrung der paritätischen Zu sammensetzung die offenen Stellen nach eigener Erkenntnis und berücksichtigt bei seiner Wahl nach
+Liegen zu wenig Vorschläge vor, so ergänzt der Regierungsrat unter Wahrung der paritätischen Zusammensetzung die offenen Stellen nach eigener Erkenntnis und berücksichtigt bei seiner Wahl nach
 Möglichkeit die beruflichen Voraussetzungen.
 5
-Die Namen der gewählten Richterinnen und Richter werden nach Gruppen geordnet und unter Be zeichnung der Zugehörigkeit zu Arbeitnehmerin oder Arbeitnehmer bzw. Arbeitgeberin oder Arbeit geber publiziert.
+Die Namen der gewählten Richterinnen und Richter werden nach Gruppen geordnet und unter Bezeichnung der Zugehörigkeit zu Arbeitnehmerin oder Arbeitnehmer bzw. Arbeitgeberin oder Arbeitgeber publiziert.
 1
 
 1.5.7.3. Jugendgericht
-§ 27 15)
+§ 27 16)
 Bei der Wahl der Richterinnen und Richter des Jugendgerichts ist auf eine angemessene Berücksichtigung der fachlichen Ausrichtung der Richterinnen und Richter zu achten; zwei Mitglieder müssen
 die fachlichen Wählbarkeitsvoraussetzungen für Gerichtspräsidien erfüllen.
 1
 
-11)
 12)
 13)
 14)
 15)
+16)
 
 Wirksam seit 30. 12. 2015.
 Wirksam seit 30. 12. 2015.
@@ -434,7 +434,7 @@ Bei der Wahl der Richterinnen und Richter des Jugendgerichts steht der Präsiden
 1.5.7.4. Gericht für fürsorgerische Unterbringungen
 § 28
 
-16)
+17)
 
 Bei der Wahl der Richterinnen und Richter des Gerichts für fürsorgerische Unterbringungen ist auf
 eine angemessene Berücksichtigung der fachlichen Ausrichtung der Richterinnen und Richter zu achten; die Stellvertreterinnen oder Stellvertreter der Präsidentin oder des Präsidenten müssen die fachli chen Wählbarkeitsvoraussetzungen für Gerichtpräsidien erfüllen.
@@ -453,7 +453,7 @@ kann der Grosse Rat auf Antrag des Gerichtsrats für bestimmte Zeit eine Präsid
 Bei Bedarf kann die in diesem Gesetz vorgesehene Zahl von Richterinnen und Richtern auf Antrag
 des Gerichtsrats von der Wahlbehörde dauernd oder vorübergehend durch Zuwahl erhöht werden.
 3
-Der Regierungsrat kann für besondere Aufgaben ausserordentliche Staatsanwältinnen und Staatsanwälte oder ausserordentliche Jugendanwältinnen und Jugendanwälte ernennen. Sie müssen die Wähl barkeitsvoraussetzungen gemäss § 12 Abs. 2 erfüllen.
+Der Regierungsrat kann für besondere Aufgaben ausserordentliche Staatsanwältinnen und Staatsanwälte oder ausserordentliche Jugendanwältinnen und Jugendanwälte ernennen. Sie müssen die Wählbarkeitsvoraussetzungen gemäss § 12 Abs. 2 erfüllen.
 1
 
 1.5.7.6. Ersatzwahlen
@@ -481,7 +481,7 @@ nach Massgabe dieses Gesetzes.
 Eine Präsidentin oder ein Präsident hat den Vorsitz inne.
 1
 
-16)
+17)
 
 Wirksam seit 30. 12. 2015.
 
@@ -491,8 +491,7 @@ Gerichtsorganisationsgesetz
 
 154.100
 
-Ist eine Kammer zuständig, so wirken zwei Präsidien oder eine Präsidentin oder ein Präsident und
-eine Richterin oder ein Richter mit, die oder der die fachlichen Wählbarkeitsvoraussetzungen für Ge richtspräsidien erfüllt. Das gilt auch für das Dreiergericht des Zivilgerichts.
+Ist eine Kammer zuständig, so wirken zwei Präsidien oder eine Präsidentin oder ein Präsident und ei ne Richterin oder ein Richter mit, die oder der die fachlichen Wählbarkeitsvoraussetzungen für Ge richtspräsidien erfüllt. Das gilt auch für das Dreiergericht des Zivilgerichts.
 4
 Die Gerichte organisieren die Spruchkörper im Übrigen nach Bedarf; Einzelheiten regeln die Regle mente der Gerichte.
 5
@@ -580,7 +579,7 @@ Staatsanwaltschaft.
 
 1.5.11.2. Übernahme von Pensen
 § 38
-Wer ein Teilzeitpräsidium innehat, darf einen Teil des Pensums eines Vollzeit- oder Teilzeitpräsidiums mit Einverständnis der betreffenden Präsidentin oder des betreffenden Präsidenten und mit Zu stimmung der Präsidienkonferenz für die betreffende Amtsdauer übernehmen.
+Wer ein Teilzeitpräsidium innehat, darf einen Teil des Pensums eines Vollzeit- oder Teilzeitpräsidiums mit Einverständnis der betreffenden Präsidentin oder des betreffenden Präsidenten und mit Zustimmung der Präsidienkonferenz für die betreffende Amtsdauer übernehmen.
 2
 Diese Bestimmung gilt sinngemäss für die Mitglieder der Geschäftsleitung der Staatsanwaltschaft.
 Für die Erteilung des Einverständnisses ist die Geschäftsleitung der Staatsanwaltschaft und bei Betroffenheit der Ersten Staatsanwältin oder des Ersten Staatsanwaltes der Regierungsrat zuständig.
@@ -588,7 +587,7 @@ Für die Erteilung des Einverständnisses ist die Geschäftsleitung der Staatsan
 
 1.5.11.3. Übertragung von Präsidienfunktionen
 § 39
-Die Funktion der Präsidentin oder des Präsidenten kann bei Vorliegen wichtiger Gründe durch Beschluss der betreffenden Präsidienkonferenz für einzelne Fälle einer Richterin oder einem Richter des
+Die Funktion der Präsidentin oder des Präsidenten kann bei Vorliegen wichtiger Gründe durch Be schluss der betreffenden Präsidienkonferenz für einzelne Fälle einer Richterin oder einem Richter des
 betreffenden Gerichts, die oder der die fachlichen Wählbarkeitsvoraussetzungen für Gerichtspräsiden
 erfüllt, übertragen werden.
 1
@@ -673,7 +672,8 @@ Inhaberinnen und Inhaber eines Bachelor of Law einer schweizerischen Universitä
 
 Die Gerichtsschreiberinnen und Gerichtsschreiber haben insbesondere folgende Aufgaben:
 1.
-Teilnahme an den Verhandlungen mit beratender Stimme und Protokollführung sowie Abmehren in den Gerichtssitzungen;
+Teilnahme an den Verhandlungen mit beratender Stimme und Protokollführung sowie
+Abmehren in den Gerichtssitzungen;
 2.
 Vorbereiten und Abfassen von Entscheiden und Beschlüssen.
 
@@ -692,7 +692,7 @@ Verwaltungschefin oder Verwaltungschef, gerichtlich bewilligte Räumung von Wohn
 Die Gerichte verfügen über Gerichtskanzleien und Gerichtsweibelinnen und Gerichtsweibel, die die
 ihnen durch Reglement zugewiesenen Geschäfte besorgen.
 2
-Die Aufsicht hat die Vorsitzende Präsidentin oder der Vorsitzende Präsident des betreffenden Gerichts; diese Aufgabe kann an die Verwaltungschefin oder den Verwaltungschef des betreffenden Ge richts delegiert werden.
+Die Aufsicht hat die Vorsitzende Präsidentin oder der Vorsitzende Präsident des betreffenden Gerichts; diese Aufgabe kann an die Verwaltungschefin oder den Verwaltungschef des betreffenden Gerichts delegiert werden.
 1
 
 1.5.14.2. Betreibungs- und Konkursamt, Erbschaftsamt
@@ -809,7 +809,8 @@ gelten deren Vorschriften über den Ausstand (Art. 56 ff. StPO).
 4
 Über streitige Ausstandsbegehren entscheidet unter Vorbehalt bundesrechtlicher Vorschriften:
 1.
-Eine Einzelrichterin oder ein Einzelrichter des betreffenden Gerichts, wenn der Ausstand ei ner als Mitglied eines Einzelgerichts handelnden Gerichtsperson verlangt wird;
+Eine Einzelrichterin oder ein Einzelrichter des betreffenden Gerichts, wenn der Ausstand
+einer als Mitglied eines Einzelgerichts handelnden Gerichtsperson verlangt wird;
 2.
 das Dreiergericht des betreffenden Gerichts ohne die abgelehnte Gerichtsperson;
 3.
@@ -857,7 +858,7 @@ dem sie tätig sind, auftreten. Richterinnen und Richter des Appellationsgericht
 als Parteivertretung in Gerichtsverfahren auftreten, in denen das Appellationsgericht als Rechtsmittel instanz zuständig ist.
 5
 Vollzeitangestellte Staatsanwältinnen, Staatsanwälte, Jugendanwältinnen und Jugendanwälte können
-im Kanton Basel-Stadt ausser als gesetzliche Vertretung nicht als Parteivertretung vor Gericht auftreten; dies gilt auch für Mitglieder der Geschäftsleitung der Staatsanwaltschaft mit einem Teilzeitpen sum.
+im Kanton Basel-Stadt ausser als gesetzliche Vertretung nicht als Parteivertretung vor Gericht auftre ten; dies gilt auch für Mitglieder der Geschäftsleitung der Staatsanwaltschaft mit einem Teilzeitpen sum.
 6
 Die übrigen Mitarbeiterinnen und Mitarbeiter der Staatsanwaltschaft können ausser als gesetzliche
 Vertretung nicht als Parteivertretung vor dem Strafgericht, dem Jugendgericht sowie in Strafsachen
@@ -903,8 +904,8 @@ Bekannt zu geben sind:
 Berufliche Nebenbeschäftigungen oder die berufliche Haupttätigkeit unter Angabe von
 Arbeitgeberin oder Arbeitgeber und Branche;
 2.
-die Organstellung in in- und ausländischen Unternehmen, Körperschaften und Anstalten des
-privaten und öffentlichen Rechts;
+die Organstellung in in- und ausländischen Unternehmen, Körperschaften und Anstalten
+des privaten und öffentlichen Rechts;
 3.
 die Mitgliedschaft in Kommissionen und anderen Organen der Eidgenossenschaft, von
 Kantonen und Gemeinden.
@@ -938,7 +939,7 @@ Die Vorsitzende Präsidentin oder der Vorsitzende Präsident des Appellationsger
 Vorsitzende Präsidentin oder der Vorsitzende Präsident des Zivilgerichts, Strafgerichts und Sozialversicherungsgerichts erhalten eine Zulage im Betrag der halben Differenz zwischen den Höchstbeträgen
 der Lohnklassen 25 und 26.
 3
-Die Richterinnen und Richter aller Gerichte erhalten angemessene Entschädigungen, die vom Ge richtsrat durch Reglement festgesetzt werden.
+Die Richterinnen und Richter aller Gerichte erhalten angemessene Entschädigungen, die vom Gerichtsrat durch Reglement festgesetzt werden.
 4
 Werden Richterinnen oder Richter mit besonderen Funktionen beauftragt oder werden sie über das
 übliche Mass in Anspruch genommen, so kann das Gericht eine besondere Entschädigung festsetzen.
@@ -952,12 +953,12 @@ Die jeweilige Präsidienkonferenz ist im Rahmen des vom Grossen Rat genehmigten 
 Personalgeschäfte der Gerichtsschreiberinnen und Gerichtsschreiber, des weiteren Personals der Gerichte sowie für personalrechtliche Massnahmen gegenüber diesen Mitarbeiterinnen und Mitarbeitern
 zuständig. Das Rechtsmittelverfahren richtet sich nach den §§ 40 ff. Personalgesetz vom 17. November 1999.
 3
-Der Gerichtsrat entscheidet über die Einreihung der Gerichtsschreiberinnen und Gerichtsschreiber so wie des weiteren Personals der Gerichte nach Anhörung der zuständigen Stelle. Die Einreihung erfolgt
+Der Gerichtsrat entscheidet über die Einreihung der Gerichtsschreiberinnen und Gerichtsschreiber sowie des weiteren Personals der Gerichte nach Anhörung der zuständigen Stelle. Die Einreihung erfolgt
 nach den im Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des
 Kantons Basel-Stadt (Lohngesetz) vom 18. Januar 1995 vorgesehenen Grundsätzen der Arbeitsbewertung.
 4
 Verfügungen, die Einreihungen betreffen sowie die Ablehnung, ein Verfahren betreffend Einreihung
-durchzuführen, können innert 30 Tagen von der Stelleninhaberin oder dem Stelleninhaber mit Einsprache beim Gerichtsrat angefochten werden. Dieser entscheidet nach Anhörung der Begutachtungskom mission; gegen den Entscheid steht der Rekurs an das Verwaltungsgericht offen.
+durchzuführen, können innert 30 Tagen von der Stelleninhaberin oder dem Stelleninhaber mit Einsprache beim Gerichtsrat angefochten werden. Dieser entscheidet nach Anhörung der Begutachtungskommission; gegen den Entscheid steht der Rekurs an das Verwaltungsgericht offen.
 1
 
 § 63
@@ -989,7 +990,8 @@ Der Grosse Rat kann Gerichtspräsidentinnen, Gerichtspräsidenten, Richterinnen 
 die Mitglieder der Geschäftsleitung der Staatsanwaltschaft mit einer Mehrheit von zwei Dritteln der
 Mitglieder unter Einhaltung einer Frist von sechs Monaten des Amtes entheben, wenn:
 1.
-die betreffende Person aus medizinischen Gründen dauerhaft an der Aufgabenerfüllung ver hindert ist;
+die betreffende Person aus medizinischen Gründen dauerhaft an der Aufgabenerfüllung
+verhindert ist;
 2.
 die betreffende Person wegen eines Verbrechens oder wegen eines mit der Ausübung des
 Amtes nicht zu vereinbarenden Vergehens rechtskräftig verurteilt worden ist.
@@ -1027,8 +1029,7 @@ Der Gerichtsrat legt nach Anhörung der Advokatenkammer die Bemessungsgrundsätz
 1.12. Aufsichtsrechtliche Anzeige
 § 68
 Wegen Verletzung von Amtspflichten bei den Gerichten oder der Staatsanwaltschaft kann schriftlich
-mit Antrag und Begründung bei der betreffenden Aufsichtsbehörde bzw. der vorgesetzten Behörde
-eine aufsichtsrechtliche Anzeige eingereicht werden.
+mit Antrag und Begründung bei der betreffenden Aufsichtsbehörde bzw. der vorgesetzten Behörde eine aufsichtsrechtliche Anzeige eingereicht werden.
 1
 
 18
@@ -1205,8 +1206,10 @@ Es können verhängen:
 1.
 die Kammer des Strafgerichts: alle Strafen und Massnahmen;
 2.
-das Dreiergericht: Busse, Geldstrafen, gemeinnützige Arbeit oder Freiheitsstrafen bis zu fünf
-Jahren (Art. 34-55 Schweizerisches Strafgesetzbuch [StGB] vom 21. Dezember 1937), therapeutische Massnahmen (Art. 56-63b StGB) und andere Massnahmen (Art. 66-73 StGB);
+das Dreiergericht: Busse, Geldstrafen, gemeinnützige Arbeit oder Freiheitsstrafen bis zu
+fünf Jahren (Art. 34-55 Schweizerisches Strafgesetzbuch [StGB] vom 21. Dezember
+1937), therapeutische Massnahmen (Art. 56-63b StGB) und andere Massnahmen (Art.
+66-73 StGB);
 1
 
 21
@@ -1217,9 +1220,9 @@ Gerichtsorganisationsgesetz
 
 154.100
 
-als Einzelgericht die Präsidentinnen und die Präsidenten: Busse, Geldstrafen, gemeinnützige
-Arbeit oder Freiheitsstrafen bis zu 12 Monaten (Art. 34-55 StGB), therapeutische Massnah men (Art. 56-63b StGB mit Ausnahme von Art. 59 Abs. 3 StGB) und andere Massnahmen
-(Art. 66-73 StGB).
+als Einzelgericht die Präsidentinnen und die Präsidenten: Busse, Geldstrafen, gemeinnützige Arbeit oder Freiheitsstrafen bis zu 12 Monaten (Art. 34-55 StGB), therapeutische
+Massnahmen (Art. 56-63b StGB mit Ausnahme von Art. 59 Abs. 3 StGB) und andere
+Massnahmen (Art. 66-73 StGB).
 
 Ergibt sich in der Verhandlung der Kammer oder des Dreiergerichts, dass die Strafsache in die Zu ständigkeit eines Spruchkörpers mit beschränkterer Zuständigkeit fallen würde, so ist die Sache dennoch zu beurteilen.
 4
@@ -1249,7 +1252,7 @@ Das Sozialversicherungsgericht entscheidet als einzige kantonale Instanz Streiti
 Das Gericht entscheidet als Dreiergericht unter dem Vorsitz einer Präsidentin oder eines Präsidenten.
 Einfache Fälle entscheidet eine Präsidentin oder ein Präsident als Einzelgericht.
 3
-In schwierigen Fällen kann die Verfahrensleiterin oder der Verfahrensleiter anordnen, dass das Ge richt um zwei weitere Richterinnen oder Richter erweitert wird.
+In schwierigen Fällen kann die Verfahrensleiterin oder der Verfahrensleiter anordnen, dass das Gericht um zwei weitere Richterinnen oder Richter erweitert wird.
 1
 2
 
@@ -1280,14 +1283,14 @@ für Gerichtspräsidien erfüllt.
 5.2. Zuständigkeit
 § 85
 Das Gericht für fürsorgerische Unterbringungen beurteilt Beschwerden gegen Entscheide im Zusammenhang mit der fürsorgerischen Unterbringung von Erwachsenen einschliesslich der in Art. 439 ZGB
-genannten Fälle sowie der Entscheidungen gemäss §§ 14 und 15 Kindes- und Erwachsenenschutzge setz (KESG) vom 12. September 2012.
+genannten Fälle sowie der Entscheidungen gemäss §§ 14 und 15 Kindes- und Erwachsenenschutzgesetz (KESG) vom 12. September 2012.
 1
 
 5.3. Besetzung des Spruchkörpers
 § 86
 Das Gericht entscheidet als Dreiergericht. Die Präsidentin oder der Präsident oder eine Stellvertreterin oder ein Stellvertreter hat den Vorsitz inne. Weiter wirken je eine Richterin oder ein Richter aus
 dem Bereich der Medizin und aus einem der übrigen Fachbereiche nach § 17 mit. Ist der angefochtene
-Entscheid von der Kindes- und Erwachsenenschutzbehörde ergangen, ist eine abweichende Zusam mensetzung des Dreiergerichts möglich.
+Entscheid von der Kindes- und Erwachsenenschutzbehörde ergangen, ist eine abweichende Zusammensetzung des Dreiergerichts möglich.
 1
 
 6. Appellationsgericht
@@ -1295,7 +1298,7 @@ Entscheid von der Kindes- und Erwachsenenschutzbehörde ergangen, ist eine abwei
 § 87
 Das Appellationsgericht besteht aus fünf Präsidentinnen oder Präsidenten mit je einem Pensum von
 100 Stellenprozent, zwei Präsidentinnen oder Präsidenten mit je einem Pensum von 50 Stellenprozent,
-einer Präsidentin oder einem Präsidenten mit einem Pensum von 70 Stellenprozent und einer Präsidentin oder einem Präsidenten mit einem Pensum von 60 Stellenprozent sowie aus mindestens 14 Richterinnen und Richtern. 17)
+einer Präsidentin oder einem Präsidenten mit einem Pensum von 70 Stellenprozent und einer Präsidentin oder einem Präsidenten mit einem Pensum von 60 Stellenprozent sowie aus mindestens 14 Richterinnen und Richtern. 18)
 1
 
 6.2. Zuständigkeit
@@ -1314,7 +1317,7 @@ Das Appellationsgericht gliedert sich in folgende drei Abteilungen:
 1.
 Zivilrecht;
 
-17)
+18)
 
 Fassung vom 16. Oktober 2019, in Kraft seit 23. Dezember 2019 (KB 23.10.2019)
 
@@ -1347,11 +1350,11 @@ Es nimmt die ihm durch das Gesetz übertragenen Wahlen vor;
 2.
 es genehmigt die gesetzlich vorgesehenen Reglemente der unteren Gerichte;
 3.
-es beaufsichtigt die unteren Gerichte unter Wahrung der gerichtlichen Unabhängigkeit der
-beaufsichtigten Instanzen; die Aufsicht erfolgt durch Beschlüsse und Weisungen;
+es beaufsichtigt die unteren Gerichte unter Wahrung der gerichtlichen Unabhängigkeit
+der beaufsichtigten Instanzen; die Aufsicht erfolgt durch Beschlüsse und Weisungen;
 4.
-es nimmt periodische Visitationen der unteren Instanzen vor und nimmt deren Berichte über
-ihre Geschäftsführung entgegen.
+es nimmt periodische Visitationen der unteren Instanzen vor und nimmt deren Berichte
+über ihre Geschäftsführung entgegen.
 
 6.5. Besetzung des Spruchkörpers
 6.5.1. Kammern
@@ -1360,11 +1363,11 @@ ihre Geschäftsführung entgegen.
 
 Eine Kammer des Appellationsgerichts ist zuständig:
 1.
-Als Berufungsgericht über Urteile des Strafgerichts, gegen die die Berufung gemäss Art. 398
-Abs. 1 StPO zulässig ist; vorbehalten bleiben die durch ein Dreiergericht zu erledigenden Fälle;
+Als Berufungsgericht über Urteile des Strafgerichts, gegen die die Berufung gemäss Art.
+398 Abs. 1 StPO zulässig ist; vorbehalten bleiben die durch ein Dreiergericht zu erledigenden Fälle;
 2.
-als Berufungsgericht über Revisionsgesuche betreffend Urteile einer Kammer des Strafgerichts oder des Appellationsgerichts gemäss Art. 410 ff. StPO; vorbehalten bleibt die durch
-ein Dreiergericht vorzunehmende Vorprüfung gemäss Art. 412 StPO;
+als Berufungsgericht über Revisionsgesuche betreffend Urteile einer Kammer des Strafgerichts oder des Appellationsgerichts gemäss Art. 410 ff. StPO; vorbehalten bleibt die
+durch ein Dreiergericht vorzunehmende Vorprüfung gemäss Art. 412 StPO;
 3.
 für Berufungen gemäss Art. 308 ZPO, sofern in der ersten Instanz eine Kammer des Zivilgerichts geurteilt hat;
 4.
@@ -1375,7 +1378,8 @@ als Verfassungsgericht;
 als Verwaltungsgericht in den durch Gesetz zugewiesenen Verwaltungsrekursen und Verwaltungsbeschwerden, soweit die Präsidentin oder der Präsident der öffentlich-rechtlichen Abteilung dies im Interesse der Rechtsfortbildung oder der Einheit der Rechtsprechung anordnet;
 7.
 als einzige kantonale Instanz in den durch Gesetz übertragenen Fällen unter Vorbehalt der
-Zuständigkeiten des Dreiergerichts und des Einzelgerichts; für Fälle gemäss Art. 5 ZPO findet § 71 Abs. 1 Ziff. 3 sinngemäss Anwendung.
+Zuständigkeiten des Dreiergerichts und des Einzelgerichts; für Fälle gemäss Art. 5 ZPO
+findet § 71 Abs. 1 Ziff. 3 sinngemäss Anwendung.
 
 6.5.2. Dreiergericht
 § 92
@@ -1385,16 +1389,23 @@ Ein Dreiergericht des Appellationsgerichts ist zuständig für:
 1.
 Berufungen gegen Urteile der Dreiergerichte für Strafsachen und des Einzelgerichts in
 Strafsachen;
-2.
-Vorprüfungen der Revisionsgesuche betreffend Urteile einer Kammer des Strafgerichts oder
-des Appellationsgerichts gemäss Art. 412 StPO;
 24
 
 Gerichtsorganisationsgesetz
 
+2.
 3.
 4.
-
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
 5.
 6.
 7.
@@ -1408,47 +1419,37 @@ Gerichtsorganisationsgesetz
 
 154.100
 
-Revisionsgesuche betreffend Urteile eines Dreiergerichts oder eines Einzelgerichts des Strafgerichts oder des Appellationsgerichts;
-Beschwerden gegen selbstständige nachträgliche Entscheide des Strafgerichts gemäss Art.
-363 StPO betreffend:
-a)
+Vorprüfungen der Revisionsgesuche betreffend Urteile einer Kammer des Strafgerichts
+oder des Appellationsgerichts gemäss Art. 412 StPO;
+Revisionsgesuche betreffend Urteile eines Dreiergerichts oder eines Einzelgerichts des
+Strafgerichts oder des Appellationsgerichts;
+Beschwerden gegen selbstständige nachträgliche Entscheide des Strafgerichts gemäss
+Art. 363 StPO betreffend:
 Verlängerung der stationären therapeutischen Massnahme gemäss Art. 59 Abs. 4
 StGB;
-b)
 Verlängerung der stationären Suchtbehandlung gemäss Art. 60 Abs. 4 StGB;
-c)
 Rückversetzung in den stationären Massnahmevollzug gemäss Art. 62a Abs. 3 StGB;
-d)
 Aufhebung einer stationären therapeutischen Massnahme gemäss Art. 62c Abs. 1-3
 und Abs. 6 StGB;
-e)
 Verwahrung bei ernsthafter Rückfallgefahr im Moment des Aufhebungsentscheids gemäss Art. 62c Abs. 4 StGB;
-f)
 Anordnung des Vollzugs der aufgeschobenen Freiheitsstrafe oder einer stationären
 therapeutischen Massnahme gemäss Art. 63b Abs. 2, 3 und 5 StGB;
-g)
 bedingte Entlassung aus dem (vorausgehenden) Strafvollzug in Verwahrungsfällen gemäss Art. 64 Abs. 3 StGB;
-h)
 Verlängerung der Probezeit bei bedingter Entlassung aus der Verwahrung gemäss Art.
 64a Abs. 2 StGB;
-i)
 Rückversetzung in den Verwahrungsvollzug gemäss Art. 64a Abs. 3 StGB;
-j)
 nachträgliche Änderung der Verwahrung oder der Freiheitsstrafe in eine stationäre
 therapeutische Massnahme gemäss Art. 65 Abs. 1 StGB.
 Berufungen gegen Urteile des Jugendgerichts (Art. 7 Abs. 3, 39 und 40 JStPO);
-Berufungen gemäss Art. 308 ZPO, sofern in der ersten Instanz nicht eine Kammer des Zivilgerichts geurteilt hat sowie für Beschwerden gemäss Art. 319 ZPO;
+Berufungen gemäss Art. 308 ZPO, sofern in der ersten Instanz nicht eine Kammer des Zivilgerichts geurteilt hat, sowie für Beschwerden gemäss Art. 319 ZPO;
 Beschwerden und Revisionsgesuche gegen Schiedssprüche (Art. 390, 396 ZPO);
 Entgegennahme des Schiedsspruchs zur Hinterlegung und die Bescheinigung der Vollstreckbarkeit (Art. 356 Abs. 1 ZPO);
 Tarifierung von Anwaltsrechnungen;
-Beschwerden gegen Entscheide der Kindes- und Erwachsenenschutzbehörde unter Vorbehalt
-der Zuständigkeit des Gerichts für fürsorgerische Unterbringungen;
+Beschwerden gegen Entscheide der Kindes- und Erwachsenenschutzbehörde unter Vorbehalt der Zuständigkeit des Gerichts für fürsorgerische Unterbringungen;
 Verwaltungsrekurse, die dem Verwaltungsgericht durch die Gesetzgebung zugewiesenen
 werden, unter Vorbehalt von § 91 Ziff. 6;
-Aufsichtsrechtliche Anzeigen gegen die der Aufsicht des Appellationsgerichts unterstehenden
-Gerichte;
-Beschwerden gegen Entscheide der Aufsichtsbehörde über das Erbschaftsamt und der unteren
-Aufsichtsbehörde über das Betreibungs- und Konkursamt.
+Aufsichtsrechtliche Anzeigen gegen die der Aufsicht des Appellationsgerichts unterstehenden Gerichte;
+Beschwerden gegen Entscheide der Aufsichtsbehörde über das Erbschaftsamt und der unteren Aufsichtsbehörde über das Betreibungs- und Konkursamt.
 
 Für Fälle gemäss Art. 5 ZPO findet § 71 Abs. 1 Ziff. 2 sinngemäss Anwendung.
 
@@ -1458,18 +1459,17 @@ Für Fälle gemäss Art. 5 ZPO findet § 71 Abs. 1 Ziff. 2 sinngemäss Anwendung
 
 Das Einzelgericht des Appellationsgerichts ist zuständig für:
 1.
-Entscheide als Beschwerdeinstanz gemäss StPO, JStPO und JStVG mit Ausnahme der Beschwerden gegen selbstständige nachträgliche Entscheide (Art. 363 StPO) gemäss § 92 Abs.
-1 Ziff. 4. Die Verfahrensleitung kann in Fällen von besonderer Tragweite anordnen, dass das
-Dreiergericht entscheidet;
+Entscheide als Beschwerdeinstanz gemäss StPO, JStPO und JStVG mit Ausnahme der
+Beschwerden gegen selbstständige nachträgliche Entscheide (Art. 363 StPO) gemäss § 92
+Abs. 1 Ziff. 4. Die Verfahrensleitung kann in Fällen von besonderer Tragweite anordnen,
+dass das Dreiergericht entscheidet;
 2.
 Entscheide gemäss dem Gesetz über den Vollzug der Zwangsmassnahmen im Ausländerrecht;
-3.
-Entscheide nach Art. 356 Abs. 2 ZPO;
-
 25
 
 Gerichtsorganisationsgesetz
 
+3.
 4.
 
 5.
@@ -1478,19 +1478,19 @@ Gerichtsorganisationsgesetz
 
 154.100
 
-Entscheide nach Art. 179 Abs. 2 und 3, 180 Abs. 3, 183 Abs. 2 und 3, 184 Abs. 2, 185, 193
-Abs. 1 und 2 sowie Art. 194 Bundesgesetz über das Internationale Privatrecht (IPRG) vom
-18. Dezember 1987;
-Entscheide als Gericht nach dem Bundesgesetz über internationale Kindesentführung und die
-Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom 21. Dezember
-2007.
+Entscheide nach Art. 356 Abs. 2 ZPO;
+Entscheide nach Art. 179 Abs. 2 und 3, 180 Abs. 3, 183 Abs. 2 und 3, 184 Abs. 2, 185,
+193 Abs. 1 und 2 sowie Art. 194 Bundesgesetz über das Internationale Privatrecht (IPRG)
+vom 18. Dezember 1987;
+Entscheide als Gericht nach dem Bundesgesetz über internationale Kindesentführung und
+die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom 21. Dezember 2007.
 
 Für Fälle gemäss Art. 5 ZPO findet § 71 Abs. 1 Ziff. 1 sinngemäss Anwendung.
 
 7. Staatsanwaltschaft
 7.1. Aufgaben und Zuständigkeit
 § 94
-Die Staatsanwaltschaft und die Jugendanwaltschaft stellen nach den Vorschriften von StPO und JSt PO die Verfolgung von Straftaten im Kanton Basel-Stadt sicher und leisten Rechtshilfe.
+Die Staatsanwaltschaft und die Jugendanwaltschaft stellen nach den Vorschriften von StPO und JStPO die Verfolgung von Straftaten im Kanton Basel-Stadt sicher und leisten Rechtshilfe.
 2
 Die Jugendanwaltschaft leistet Präventionsarbeit zur Verhinderung von Jugendkriminalität und besorgt den Vollzug von in ihrem Bereich ausgesprochenen Sanktionen.
 1
@@ -1524,7 +1524,7 @@ den wirksamen und ökonomischen Einsatz von Personal sowie Finanz- und Sachmitte
 4.
 die Präventionsarbeit zur Verhinderung von Jugendkriminalität.
 
-Die Erste Staatsanwältin oder der Erste Staatsanwalt, die Leitenden Staatsanwältinnen und Staatsanwälte und die Leitende Jugendanwältin oder der Leitende Jugendanwalt bilden die Geschäftsleitung
+Die Erste Staatsanwältin oder der Erste Staatsanwalt, die Leitenden Staatsanwältinnen und Staatsan wälte und die Leitende Jugendanwältin oder der Leitende Jugendanwalt bilden die Geschäftsleitung
 der Staatsanwaltschaft.
 5
 Der Regierungsrat erlässt eine Verordnung über die Zusammensetzung, Organisation und Befugnisse
@@ -1533,25 +1533,26 @@ der Staatsanwaltschaft.
 
 7.3. Aufsicht
 § 96
+1
+
 Die Staatsanwaltschaft und die Jugendanwaltschaft stehen unter der Aufsicht des Regierungsrates.
+
+26
+
+Gerichtsorganisationsgesetz
+
+154.100
+
 Die Aufsicht des Regierungsrates über die Staatsanwaltschaft und die Jugendanwaltschaft umfasst
 folgende Aufgaben:
 1.
 Entgegennahme des Jahresberichts und des Berichts über die Jahresrechnung;
 2.
 Entgegennahme des Budgetentwurfs;
-1
-2
-
-26
-
-Gerichtsorganisationsgesetz
-
 3.
-
-154.100
-
-Behandeln von aufsichtsrechtlichen Anzeigen betreffend die Amtsführung der Ersten Staatsanwältin oder des Ersten Staatsanwalts.
+Behandeln von aufsichtsrechtlichen Anzeigen betreffend die Amtsführung der Ersten
+Staatsanwältin oder des Ersten Staatsanwalts.
+2
 
 Für die Behandlung von aufsichtsrechtlichen Anzeigen gegen die Erste Staatsanwältin oder den Ersten Staatsanwalt kann der Regierungsrat Einsicht in die Verfahrensakten nehmen.
 4
@@ -1580,20 +1581,30 @@ die Mitgliedschaft im Grossen Rat des Kantons Basel-Stadt;
 2.
 die Mitgliedschaft im Regierungsrat des Kantons Basel-Stadt;
 3.
-die Tätigkeit als Gerichtspräsidentin, Gerichtspräsident, Richterin, Richter, Gerichtsschreiberin und Gerichtsschreiber des Appellationsgerichts, Strafgerichts sowie Jugendgerichts des
-Kantons Basel-Stadt;
+die Tätigkeit als Gerichtspräsidentin, Gerichtspräsident, Richterin, Richter, Gerichtsschreiberin und Gerichtsschreiber des Appellationsgerichts, Strafgerichts sowie Jugendgerichts des Kantons Basel-Stadt;
 4.
-die Tätigkeit in einer Strafverfolgungsbehörde des Kantons Basel-Stadt gemäss Art. 12 StPO
-und Art. 6 JStPO;
+die Tätigkeit in einer Strafverfolgungsbehörde des Kantons Basel-Stadt gemäss Art. 12
+StPO und Art. 6 JStPO;
 5.
-sowie wer regelmässig im Kanton Basel-Stadt als Parteivertretung in Strafverfahren tätig ist.
+sowie wer regelmässig im Kanton Basel-Stadt als Parteivertretung in Strafverfahren tätig
+ist.
 1
 
-Die Mitglieder der Aufsichtskommission Staatsanwaltschaft unterliegen dem Amtsgeheimnis. Sie legen ihre Interessenbindungen in sinngemässer Anwendung von § 60 18) offen. Die Offenlegungspflichten bestehen gegenüber dem Regierungsrat, der für die Publikation der Interessenbindungen besorgt
+Die Mitglieder der Aufsichtskommission Staatsanwaltschaft unterliegen dem Amtsgeheimnis. Sie legen ihre Interessenbindungen in sinngemässer Anwendung von § 60 19) offen. Die Offenlegungspflichten bestehen gegenüber dem Regierungsrat, der für die Publikation der Interessenbindungen besorgt
 ist.
 5
 Sie werden vom Regierungsrat nach den entsprechenden Bestimmungen entschädigt.
 4
+
+19)
+
+§ 97 Abs. 4: Verweis redaktionell berichtigt.
+
+27
+
+Gerichtsorganisationsgesetz
+
+154.100
 
 7.4.2. Aufgaben und Befugnisse
 § 98
@@ -1603,27 +1614,14 @@ Die Aufsichtskommission Staatsanwaltschaft nimmt folgende Aufgaben wahr:
 1.
 Überwachung der Einhaltung des Beschleunigungsgebotes;
 2.
-Überwachung der Zeiträume, innerhalb deren Vorverfahren gegen bekannte Täterschaft zum
-Abschluss gebracht werden;
-
-18)
-
-§ 97 Abs. 4: Verweis redaktionell berichtigt.
-
-27
-
-Gerichtsorganisationsgesetz
-
+Überwachung der Zeiträume, innerhalb deren Vorverfahren gegen bekannte Täterschaft
+zum Abschluss gebracht werden;
 3.
-
+Prüfung des ihr von der Staatsanwaltschaft und Jugendanwaltschaft einmal jährlich erstatteten Rückständeberichts. Darin sind alle Verfahren aufzuführen, deren Einleitung mehr
+als sechs Monate zurückliegt;
 4.
-5.
-
-154.100
-
-Prüfung des ihr von der Staatsanwaltschaft und Jugendanwaltschaft einmal jährlich erstatte ten Rückständeberichts. Darin sind alle Verfahren aufzuführen, deren Einleitung mehr als
-sechs Monate zurückliegt;
 Überprüfung von Geschäftsprozessen und Organisationsfragen;
+5.
 Prüfungen im Auftrag des Regierungsrates.
 
 Die Aufsichtskommission Staatsanwaltschaft kann die Staatsanwaltschaft und die Jugendanwaltschaft hinsichtlich der Behebung festgestellter genereller Mängel beraten.
@@ -1632,14 +1630,12 @@ Die Aufsichtskommission Staatsanwaltschaft berichtet dem Regierungsrat jährlich
 4
 Die Aufsichtskommission Staatsanwaltschaft ist berechtigt:
 1.
-von den Mitgliedern der Geschäftsleitung der Staatsanwaltschaft mündlich oder schriftlich
-Auskunft zu verlangen;
+von den Mitgliedern der Geschäftsleitung der Staatsanwaltschaft mündlich oder schriftlich Auskunft zu verlangen;
 2.
-sich nach Rücksprache mit dem Regierungsrat durch Expertinnen und Experten beraten zu
-lassen;
+sich nach Rücksprache mit dem Regierungsrat durch Expertinnen und Experten beraten
+zu lassen;
 3.
-Einblick in sämtliche Akten der Staatsanwaltschaft und der Jugendanwaltschaft zu nehmen,
-soweit dies zur Wahrnehmung ihrer Aufgabe erforderlich ist.
+Einblick in sämtliche Akten der Staatsanwaltschaft und der Jugendanwaltschaft zu nehmen, soweit dies zur Wahrnehmung ihrer Aufgabe erforderlich ist.
 2
 
 Bei Differenzen über die Wahrnehmung der Aufsichtsbefugnisse stellt die Aufsichtskommission
@@ -1653,7 +1649,7 @@ Die Zusammensetzung der Spruchkörper in Verfahren, die im Zeitpunkt der Wirksam
 neuem Recht.
 1
 
-§ 100 19)
+§ 100 20)
 Die laufende Amtsdauer der nach bisherigem Recht gewählten Gerichtspräsidentinnen und Gerichtspräsidenten, der Statthalterinnen und Statthalter sowie Richterinnen und Richter wird bis zum Beginn
 der Amtsdauer der nach neuem Recht zu wählenden Gerichtspräsidentinnen und Gerichtspräsidenten
 sowie Richterinnen und Richter verlängert.
@@ -1665,16 +1661,9 @@ Die Amtsdauer der nach bisherigem Recht gewählten Ersatzrichterinnen und Ersatz
 4
 Die Amtsdauer der nach bisherigem Recht gewählten Richterinnen und Richter sowie Ersatzrichterinnen und Ersatzrichter des Jugendgerichts endet mit Beginn der Amtsdauer der nach neuem Recht zu
 wählenden Richterinnen und Richter.
-5
-Die erste Amtsdauer der nach neuem Recht gewählten Mitglieder der Gerichte gemäss Abs. 1 bis 4
-sowie die Amtsdauer der Richterinnen und Richter des Arbeitsgerichts endet am 31. Dezember 2021.
-6
-Die laufende Amtsdauer des Vorsitzenden der Rekurskommission für fürsorgerische Unterbringungen endet mit dem Beginn der Amtsdauer der oder des nach neuem Recht zu wählenden Präsidentin
-oder Präsidenten des Gerichts für fürsorgerische Unterbringungen. Die erste Amtsdauer endet am 31.
-Dezember 2021.
 1
 
-19)
+20)
 
 Wirksam seit 30. 12. 2015.
 
@@ -1684,10 +1673,17 @@ Gerichtsorganisationsgesetz
 
 154.100
 
+Die erste Amtsdauer der nach neuem Recht gewählten Mitglieder der Gerichte gemäss Abs. 1 bis 4
+sowie die Amtsdauer der Richterinnen und Richter des Arbeitsgerichts endet am 31. Dezember 2021.
+6
+Die laufende Amtsdauer des Vorsitzenden der Rekurskommission für fürsorgerische Unterbringungen endet mit dem Beginn der Amtsdauer der oder des nach neuem Recht zu wählenden Präsidentin
+oder Präsidenten des Gerichts für fürsorgerische Unterbringungen. Die erste Amtsdauer endet am 31.
+Dezember 2021.
+7
 Die erste Amtsdauer der nach neuem Recht zu wählenden Richterinnen und Richter des Gerichts für
 fürsorgerische Unterbringungen (ohne Präsidium) beginnt am 1. Juli 2017 und endet am 31. Dezember
 2021.
-7
+5
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Der Regierungsrat legt den Zeitpunkt
 der Wirksamkeit fest.
