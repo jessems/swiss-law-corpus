@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "832.115.1"
-title: "Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2020"
+title: "Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2021"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/185692/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193568/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8647"
 format: "pdf"
 ---
@@ -12,24 +12,23 @@ format: "pdf"
 832.115.1
 
 Arrêté
-concernant la réduction des primes dans l'assurancemaladie pour l'année 2020
-du 25 février 2020
+concernant la réduction des primes dans l'assurancemaladie pour l'année 2021
+du 20 octobre 2020
 
 Le Gouvernement de la République et Canton du Jura,
 vu les articles 7 à 9 de l'ordonnance du 25 octobre 2011 concernant la
 réduction des primes dans l'assurance-maladie1),
-vu la décision du Parlement du 18 décembre 2019 sur le budget 2020,
 arrête :
 
 .
 
 Article premier 1 Le revenu imposable taxé définitivement pour l'année
-fiscale 2018 sert de base de calcul.
-1bis Par revenu imposable au sens du présent article, on entend le revenu
+fiscale 2019 sert de base de calcul.
+2 Par revenu imposable au sens du présent article, on entend le revenu
 
 déterminant pour le taux, soit le revenu suisse et étranger (revenu
 mondial).
-2
+3
 
 Le revenu imposable selon avis de taxation (chiffre 690) subit les
 corrections suivantes :
@@ -53,7 +52,7 @@ passifs (chiffres 300, 320 et 320c, moins chiffres 530, 535, 310, 330,
 
 832.115.1
 
-3 Les déductions suivantes corrigent le revenu imposable :
+4 Les déductions suivantes corrigent le revenu imposable :
 
 a) par contribuable marié, veuf, divorcé ou séparé,
 sans enfant à charge
@@ -72,11 +71,11 @@ fr. 10 000.-
 
 fr. 4 000.fr. 6 000.-
 
-4
+5
 
 Le revenu imposable est majoré de 3 % de la fortune imposable
 déterminante pour le taux (fortune mondiale) taxée définitivement.
-5
+6
 
 Le revenu imposable est majoré de la déduction fiscale pour couple
 marié (chiffre 680) lors d’une attribution conformément à l’article 22,
@@ -100,11 +99,11 @@ pour les enfants entre 16 et 18 ans révolus qui ne sont pas en
 formation
  pour les enfants de moins de 18 ans révolus
 
-44 %
-44 %
-57 %
-47 %
-84 %
+45 %
+45 %
+54 %
+46 %
+82 %
 
 2 La réduction maximale s'élève mensuellement aux montants suivants :
 
@@ -115,7 +114,7 @@ d) pour les enfants entre 16 et 18 ans révolus qui ne sont pas
 en formation
 e) pour les enfants de moins de 18 ans révolus
 
-fr. 190.fr. 140.fr. 180.fr. 45.fr. 80.-
+fr. 200.fr. 150.fr. 180.fr. 45.fr. 80.-
 
 2
 
@@ -127,7 +126,7 @@ accordées en fonction des différents paliers du revenu déterminant, sont
 fixés dans le tableau joint en annexe2) au présent arrêté.
 1 Une réduction de prime supplémentaire est allouée
 Art. 4
-mensuellement aux parents ayant un ou des enfants à charge en 2020 et
+mensuellement aux parents ayant un ou des enfants à charge en 2021 et
 une activité professionnelle principale (correspondant aux revenus
 figurant aux chiffres 100, 100c, 140, 140c, 150 et 150c de l'avis de
 taxation), dont le revenu déterminant est inférieur à 15 000 francs.
@@ -135,13 +134,12 @@ taxation), dont le revenu déterminant est inférieur à 15 000 francs.
 
 différents paliers du revenu déterminant sont fixés pour les familles
 monoparentales et biparentales conformément au tableau joint en
-annexe3) au présent arrêté.
-Art. 5 L'arrêté du 23 octobre 2018 concernant la réduction des primes
-dans l'assurance-maladie pour l'année 2019 est abrogé.
-Art. 6 Le présent arrêté annule et remplace le précédent arrêté du
-22 octobre 2019.
-Art. 7 Le présent arrêté entre en vigueur le 1er janvier 2020.
-Delémont, le 25 février 2020
+annexe2) au présent arrêté.
+Art. 5 L'arrêté du 25 février 2020 concernant la réduction des primes
+dans l'assurance-maladie pour l'année 2020 est abrogé.
+Art. 6 Le présent arrêté entre en vigueur le 1er janvier 2021 et déploie
+ses effets jusqu'au 31 décembre 2021.
+Delémont, le 20 octobre 2020
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
@@ -153,15 +151,10 @@ La chancelière : Gladys Winkler Docourt
 
 RSJU 832.115
 Ce tableau n'est pas publié dans le Recueil systématique du droit jurassien, mais il
-se trouve dans le Journal officiel 2020, n° 11, p. 202-203
+se trouve dans le Journal officiel 2020, n° 40, p. 843-844.
 
 3
 
 832.115.1
-
-3)
-
-Ce tableau n'est pas publié dans le Recueil systématique du droit jurassien, mais il
-se trouve dans le Journal officiel 2020, n° 11, p. 204
 
 4
