@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "831.1"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/77335/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15512"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 831.1
 
 Finanzhaushaltsverordnung
-vom 17. Dezember 1996 (Stand 1. Juni 2019)
+vom 17. Dezember 1996 (Stand 1. Januar 2021)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -387,14 +387,13 @@ der Kredit nicht ausreicht. Grössere Kreditüberschreitungen bedürfen der Gene
 Art. 26
 1
 
-Ausnahmen
-a) geringfügige Kreditüberschreitungen*
+Geringfügige Kreditüberschreitungen*
 
 Bei geringfügigen Kreditüberschreitungen ist keine Zustimmung erforderlich.
 
 Art. 26a*
 
-b) Kreditüberschreitungen im Personalbereich
+Kreditüberschreitungen im Personalbereich*
 
 Bei Kreditüberschreitungen im Personalbereich ist keine Zustimmung erforderlich, wenn die Kreditüberschreitung:
 a) mit einer verbesserten Verwendung der personellen Ressourcen innerhalb des
@@ -408,6 +407,16 @@ Faktoren beeinflusst werden oder durch Beschlüsse des Kantonsrates ausdrücklic
 6
 
 831.1
+Art. 26b*
+
+Kreditüberschreitungen im Bereich Informatik
+
+Kreditüberschreitungen im Bereich Informatik sind möglich, wenn:
+a) die Kreditüberschreitung Informatikinvestitionen bis 3 Mio. Franken betrifft;
+b) die Kreditüberschreitung durch einen Minderaufwand bei den zentral budgetierten Projektkosten vollständig kompensiert wird;
+c) die Regierung der entsprechenden Kreditumlagerung zustimmt.
+1
+
 4. Kreditreservierung
 Art. 27
 
@@ -460,6 +469,9 @@ c) öffentlichen Verkehr;
 d) Informatik.
 2
 
+7
+
+831.1
 2. Voranschlag
 Art. 31*
 
@@ -472,9 +484,6 @@ sowie die mutmassliche Rechnung zum von der Regierung festgesetzten Termin
 dem Amt für Finanzdienstleistungen ein.
 1
 
-7
-
-831.1
 Die Begründung der Kreditanträge erfolgt nach den Richtlinien des Finanzdepartementes.
 2
 
@@ -512,6 +521,18 @@ b) Verzeichnis der Eventualverpflichtungen, insbesondere Bürgschaften und
 sonstige Garantien zugunsten Dritter.
 1
 
+9
+10
+11
+
+8
+
+Vgl. Art. 61 StvG, sGS 140.1.
+Vgl. StG I. Teil, sGS 811.1.
+Vgl. StG II. Teil, sGS 811.1.
+
+831.1
+
 V. Zuständigkeiten
 1. Allgemein
 Art. 35*
@@ -525,28 +546,15 @@ Die Regierung beschliesst über:
 a) den Kontenrahmen der Verwaltungsrechnung mit dem Voranschlag. Vorbehalten bleibt die Genehmigung der Rechnungsgliederung durch den Kantonsrat, soweit die Rechnung ihm vorgelegt wird;
 b) Kreditüberschreitungen nach Art. 54 des Staatsverwaltungsgesetzes, soweit
 nicht Departemente oder Staatskanzlei zuständig sind;
-1
-
-9
-10
-11
-
-8
-
-Vgl. Art. 61 StvG, sGS 140.1.
-Vgl. StG I. Teil, sGS 811.1.
-Vgl. StG II. Teil, sGS 811.1.
-
-831.1
-c)
-
-Kreditüberschreitungen von Positionen der internen Rechnungslegung, soweit nicht Departemente oder Staatskanzlei zuständig sind;
+c) Kreditüberschreitungen von Positionen der internen Rechnungslegung, soweit nicht Departemente oder Staatskanzlei zuständig sind;
 d) Kreditreservierungen;
 e) Stundung und Erlass von Forderungen im Betrag von über Fr. 100 000.–. Vorbehalten bleiben abweichende Vorschriften aufgrund anderer Erlasse; 12
 f) die Ausgabe öffentlicher Anleihen;
 g) Erwerb und Veräusserung von Grundstücken und Liegenschaften im Finanzvermögen, wenn der Preis die Betragsgrenze des allgemeinen fakultativen Finanzreferendums13 übersteigt;
 h) die Veräusserung von Sachgütern des Verwaltungsvermögens, ohne Grundstücke und Liegenschaften, wenn der Verkaufspreis den Betrag
 von Fr. 100 000.– übersteigt.
+1
+
 2
 
 Sie genehmigt die Abrechnung von Sonderkrediten.
@@ -568,10 +576,22 @@ nicht andere Dienststellen ermächtigt sind;
 b) beschafft im Rahmen der von der Regierung erlassenen Richtlinien und unter
 Vorbehalt von Art. 35 Abs. 1 lit. f dieser Verordnung die erforderlichen
 Fremdmittel;
-c) verwaltet im Rahmen der von der Regierung erlassenen Richtlinien und unter
+1
+
+12
+13
+
+Vgl. insbesondere StG, sGS 811.1.
+Art. 7 Abs. 1 RIG, sGS 125.1.
+
+9
+
+831.1
+c)
+
+verwaltet im Rahmen der von der Regierung erlassenen Richtlinien und unter
 Vorbehalt von Art. 35 Abs. 1 lit. g dieser Verordnung das Finanzvermögen
 des Staates.
-1
 
 Es bestimmt in Absprache mit Departementen und Staatskanzlei:
 1. die Dienststellen mit eigener Rechnungsführung;
@@ -586,19 +606,10 @@ Das Finanzdepartement nimmt Stellung zu den Anträgen der Departemente und
 der Staatskanzlei an die Regierung auf:
 a) Änderungen des Kontenplans der Verwaltungsrechnung;
 b) die Bewilligung von Nachtragskrediten und Kreditüberschreitungen;
-1
-
-12
-13
-
-Vgl. insbesondere StG, sGS 811.1.
-Art. 7 Abs. 1 RIG, sGS 125.1.
-
-9
-
-831.1
 c) die Reservierung von Krediten;
 d) Kreditumlagerungen.
+1
+
 Art. 38
 
 Departemente
@@ -618,17 +629,7 @@ Fr. 5000.–, höchstens aber 5 Prozent und nicht mehr als Fr. 50 000.– beträ
 d) die Bewilligung der Verlängerung reservierter Kredite; 14
 e) die Geltendmachung finanzieller Ansprüche des Staates gegenüber Dritten;
 f) Stundung und Erlass von Forderungen im Betrag bis Fr. 100 000.–. Vorbehalten bleiben abweichende Vorschriften aufgrund anderer Gesetze oder Verordnungen;
-g) die Veräusserung von Sachgütern des Verwaltungsvermögens, ohne Grundstücke und Liegenschaften, wenn der Verkaufspreis den Betrag von
-Fr. 100 000.– nicht übersteigt.
 1
-
-Departemente und Staatskanzlei können die Zuständigkeiten nach Abs. 1 lit. e
-bis g dieser Bestimmung Dienststellen übertragen.
-2
-
-Sie sorgen für eine sparsame und wirtschaftliche Verwendung der Kredite sowie
-der zugeteilten Sach- und Geldmittel.
-3
 
 14
 
@@ -637,6 +638,16 @@ der zugeteilten Sach- und Geldmittel.
 Vgl. Art. 53 Abs. 2 StVG, sGS 140.1.
 
 831.1
+g) die Veräusserung von Sachgütern des Verwaltungsvermögens, ohne Grundstücke und Liegenschaften, wenn der Verkaufspreis den Betrag von
+Fr. 100 000.– nicht übersteigt.
+Departemente und Staatskanzlei können die Zuständigkeiten nach Abs. 1 lit. e
+bis g dieser Bestimmung Dienststellen übertragen.
+2
+
+Sie sorgen für eine sparsame und wirtschaftliche Verwendung der Kredite sowie
+der zugeteilten Sach- und Geldmittel.
+3
+
 2. Verwendung bewilligter Kredite
 Art. 39*
 
@@ -685,6 +696,9 @@ Departemente und Staatskanzlei sowie Gerichte und andere Justizbehörden vergebe
 Submissionswesen bis zum Betrag von Fr. 500 000.– je Teilauftrag.
 1
 
+11
+
+831.1
 2
 
 Sie vollziehen die Vergabe von Bau-, Liefer- und Dienstleistungsaufträgen.
@@ -697,9 +711,6 @@ Das Baudepartement erwirbt oder veräussert Grundstücke für Strassenbauten bis
 zu einem Preis oder Tauschwert in Höhe von Fr. 500 000.–.
 1
 
-11
-
-831.1
 Art. 44
 
 Übrige Ausgaben
@@ -746,18 +757,10 @@ Die Abschreibungsdauer von Investitionen, die vor Anwendung des neuen
 Rechts beschlossen worden sind, richtet sich nach dem betreffenden Beschluss.
 1
 
-Art. 51
-
-b) Rechnungsjahr
-
-Das Rechnungsjahr 1996/97 der Rechnung der Staatswaldungen 19 dauert 15 Monate.
-1
-
 15
 16
 17
 18
-19
 
 12
 
@@ -765,9 +768,15 @@ Das Rechnungsjahr 1996/97 der Rechnung der Staatswaldungen 19 dauert 15 Monate.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 bGS 4, 242 (sGS 831.11).
-Vgl. R über die Bewirtschaftung der Staatswaldungen, sGS 651.7.
 
 831.1
+Art. 51
+
+b) Rechnungsjahr
+
+Das Rechnungsjahr 1996/97 der Rechnung der Staatswaldungen 19 dauert 15 Monate.
+1
+
 Art. 52
 
 c) Neubewertung der Eingangsbilanz
@@ -788,6 +797,10 @@ Vollzugsbeginn
 
 Diese Verordnung wird ab 1. Januar 1997 angewendet.
 
+19
+
+Vgl. R über die Bewirtschaftung der Staatswaldungen, sGS 651.7.
+
 13
 
 831.1
@@ -802,6 +815,9 @@ Art. 26
 Grunderlass
 geändert
 Artikeltitel geändert
+Artikeltitel geändert
+eingefügt
+Artikeltitel geändert
 eingefügt
 geändert
 geändert
@@ -809,7 +825,10 @@ geändert
 geändert
 geändert
 
+Art. 26
 Art. 26a
+Art. 26a
+Art. 26b
 Art. 31
 Art. 32
 Art. 34
@@ -831,21 +850,36 @@ Vollzugsbeginn
 01.06.2019
 01.01.2018
 
+2020-086
+
+13.10.2020
+
+01.01.2021
+
 2018-036
-42–101
-42–101
-42–101
-42–101
-42–101
+2020-086
 
 20.03.2018
+13.10.2020
+
+01.01.2018
+01.01.2021
+
+2020-086
+42–101
+42–101
+42–101
+42–101
+42–101
+
+13.10.2020
 30.10.2007
 30.10.2007
 30.10.2007
 30.10.2007
 30.10.2007
 
-01.01.2018
+01.01.2021
 keine Angabe
 keine Angabe
 keine Angabe
@@ -862,6 +896,9 @@ geändert
 Artikeltitel geändert
 eingefügt
 geändert
+Artikeltitel geändert
+Artikeltitel geändert
+eingefügt
 
 nGS-Fundstelle
 32–25
@@ -902,14 +939,32 @@ Art. 26
 
 20.03.2018
 19.03.2019
+13.10.2020
 
 01.01.2018
 01.06.2019
+01.01.2021
 
 Art. 26a
 Art. 15, Abs. 2
+Art. 26
+
+13.10.2020
+
+01.01.2021
+
+Art. 26a
+
+13.10.2020
+
+01.01.2021
+
+Art. 26b
 
 14
 
 2018-036
 2019-029
+2020-086
+2020-086
+2020-086
