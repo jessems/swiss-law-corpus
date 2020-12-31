@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188808/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192622/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Lohngesetz
 Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und
 Mitarbeiter des Kantons Basel-Stadt
 (Lohngesetz)
-Vom 18. Januar 1995 (Stand 1. Januar 2020)
+Vom 18. Januar 1995 (Stand 1. Januar 2021)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -450,21 +450,26 @@ Beiträgen für übrige Leistungen und Beiträgen an den Teuerungsfonds zusammen
 Die Höhe der ordentlichen Sparbeiträge nach Alter auf Basis des versicherten Lohnes beträgt:
 a)
 17–19 Jahre 0,0%
-b) 20–24 Jahre 16,5%
+b)
+20–24 Jahre 16,5%
 c)
 25–29 Jahre 18,0%
-d) 30–34 Jahre 19,5%
+d)
+30–34 Jahre 19,5%
 e)
 35–39 Jahre 21,0%
 f)
 40–44 Jahre 22,5%
-g) 45–49 Jahre 24,0%
-h) 50–54 Jahre 25,5%
+g)
+45–49 Jahre 24,0%
+h)
+50–54 Jahre 25,5%
 i)
 55–59 Jahre 27,0%
 j)
 60–65 Jahre 28,5%
-k) ab Rücktrittsalter 0,0%
+k)
+ab Rücktrittsalter 0,0%
 1
 2
 
@@ -525,11 +530,12 @@ Anspruch auf ein Ruhegehalt. 35)
 2
 Der Anspruch auf das Ruhegehalt beginnt ab dem Monat, der dem Ausscheiden aus dem Amt folgt
 und besteht 36)
-a) 37) bei Ausscheiden nach Vollendung des vierten und vor Vollendung des achten Amtsjahres
+a) 37)
+bei Ausscheiden nach Vollendung des vierten und vor Vollendung des achten Amtsjahres
 längstens für zwölf Monate;
 38)
-b) bei Ausscheiden nach Vollendung des achten und vor Vollendung des zwölften Amtsjahres
-längstens für 24 Monate und
+b)
+bei Ausscheiden nach Vollendung des achten und vor Vollendung des zwölften Amtsjahres längstens für 24 Monate und
 39)
 c)
 bei Ausscheiden nach Vollendung des zwölften Amtsjahres längstens für 36 Monate.
@@ -590,8 +596,9 @@ Nichtwiederwahl aus dem Amt, ist sie in der Pensionskasse Basel-Stadt während d
 Der versicherte Jahreslohn entspricht:
 a)
 für das Alterssparen dem gemäss § 24d Abs. 6 allfällig gekürzten Ruhegehalt;
-b) für das Risiko Tod und Invalidität dem gemäss § 24a zum Zeitpunkt des Ausscheidens aus
-dem Amt berechneten versicherten Lohn.
+b)
+für das Risiko Tod und Invalidität dem gemäss § 24a zum Zeitpunkt des Ausscheidens
+aus dem Amt berechneten versicherten Lohn.
 1
 
 Die Höhe der ordentlichen Sparbeiträge nach Alter auf Basis des versicherten Lohnes gemäss Abs. 3
@@ -717,11 +724,9 @@ Aufhebung bisherigen Rechts
 
 Durch dieses Gesetz werden folgende Gesetze aufgehoben:
 1.
-Gesetz betreffend die Einreihung und Entlöhnung der Mitarbeiter des Kantons Basel-Stadt
-(Lohngesetz) vom 12. November 1970.
+Gesetz betreffend die Einreihung und Entlöhnung der Mitarbeiter des Kantons BaselStadt (Lohngesetz) vom 12. November 1970.
 2.
-Gesetz betreffend die Gewährung eines 13. Monatslohnes an die Mitarbeiter der öffentlichen
-Verwaltung des Kantons Basel-Stadt vom 28. September 1972.
+Gesetz betreffend die Gewährung eines 13. Monatslohnes an die Mitarbeiter der öffentlichen Verwaltung des Kantons Basel-Stadt vom 28. September 1972.
 
 § 34
 
@@ -754,13 +759,10 @@ Anhang 1 164.100
 
 Lohngesetz
 
-Anhang 1 1)
-Lohntabelle gültig ab 1. Januar 2020
-Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. –.25.
-
+Anhang 11)
+Lohntabelle gültig ab 1. Januar 2021
+Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. -.25.
 Lohnklasse
-
-1)
 
 Jahreslohn
 Stufe A
@@ -998,7 +1000,9 @@ Fr.
 
 329'598.75
 
-Anhang in der Fassung des RRB vom 21. 12. 2019 (in Kraft seit 1. 1. 2020).
+1)
+
+Anhang in der Fassung des RRB vom 15. 12. 2020 (in Kraft seit 1. 1. 2021).
 
 1
 
