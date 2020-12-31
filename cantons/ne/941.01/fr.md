@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.01"
 title: "Loi sur la police du commerce"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182413/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194370/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11801"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la police du commerce (LPCom)
 
 Etat au
-1er janvier 2020
+1er janvier 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettres b, e, f et h, 26 et 33 de la Constitution de la
@@ -30,14 +30,13 @@ CHAPITRE PREMIER
 Dispositions générales
 But
 
-Article premier 1La présente loi a pour but de régler les activités
+Article premier2) 1La présente loi a pour but de régler les activités
 commerciales afin de garantir l'ordre, la sécurité et la santé publics.
 2
 
-Elle a également pour but d'assurer l'application dans le canton des
-législations fédérales et concordats intercantonaux soumettant l'exercice
-d'activités à autorisation, pour autant que les lois spéciales n'en disposent pas
-autrement.
+Elle a également pour but d'assurer l'application dans le canton des législations
+fédérales et concordats intercantonaux soumettant l'exercice d'activités à
+autorisation, pour autant que les lois spéciales n'en disposent pas autrement.
 3
 
 Elle a encore pour but d'assurer l'application dans le canton:
@@ -45,8 +44,8 @@ Elle a encore pour but d'assurer l'application dans le canton:
 a) de la législation fédérale sur la métrologie;
 b) de la législation fédérale sur le contrôle des métaux précieux;
 c) de la législation fédérale sur l'indication des prix;
-d) de la législation fédérale et de la convention intercantonale sur les loteries
-et les paris professionnels.
+d) de la législation fédérale et des conventions intercantonales sur les jeux
+d’argent.
 Champ
 d'application
 
@@ -62,19 +61,22 @@ disposent pas autrement.
 
 Définitions
 
-Art. 4 Dans la présente loi, on entend par:
+Art. 43) Dans la présente loi, on entend par:
 a) "entité": personne physique ou morale;
 b) "personne responsable": personne physique à laquelle une entité confère la
 responsabilité opérationnelle d'une activité soumise à autorisation;
-c) "établissement public": terrain ou construction consacrés à l'hôtellerie, à la
-parahôtellerie, à la restauration, aux danses publiques, aux jeux publics ou
-à l'organisation de manifestations;
+
 FO 2014 No 11
 1) RSN 101
+2) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+3) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
 
 1
 
 941.01
+c) "établissement public": terrain ou construction consacrés à l'hôtellerie, à la
+parahôtellerie, à la restauration, aux danses publiques, aux jeux publics ou à
+l'organisation de manifestations;
 d) "manifestation publique": événement ou prestation occasionnelle ouverts au
 public avec restauration, sonorisation, danse publique ou jeu public;
 e) "hôtellerie": logement d'hôtes dans un établissement dédié;
@@ -82,24 +84,25 @@ f) "parahôtellerie": autre type de logement d'hôtes (notamment: camping,
 chambres d'hôtes, agritourisme);
 g) "restauration": remise de denrées alimentaires à consommer sur place;
 h) "danse publique": danse organisée dans un lieu accessible au public;
-i) "jeu public": appareil de divertissement exploité dans un but lucratif, autorisé
-hors des maisons de jeu;
-j) "maison de jeu": entreprise telle que définie par la législation fédérale sur
-les maisons de jeu;
+j) "maison de jeu": entreprise telle que définie par la législation fédérale sur les
+jeux d’argent;
+j) "maison de jeu": entreprise telle que définie par la législation fédérale sur les
+maisons de jeu;
 k) "automates": appareils automatiques offrant au public des marchandises
 sans l'intervention d'un tiers;
 l) "produits du tabac": produits du tabac et produits contenant des succédanés
-de tabac destinés à être fumés, tels que définis par la législation fédérale
-sur le tabac;
+de tabac destinés à être fumés, tels que définis par la législation fédérale sur
+le tabac;
 m) "boissons alcooliques", "boisson spiritueuse", "commerce de détail de
 boissons alcooliques" et "débit de boissons alcooliques": boissons ainsi que
-commerce et débit de boissons tels que définis par la législation fédérale
-sur l'alcool;
-n) "tombolas" et "lotos": loteries sans gains en espèces, telles que définies par
-la législation fédérale sur les loteries;
+commerce et débit de boissons tels que définis par la législation fédérale sur
+l'alcool;
+n) "petites loteries" et "petits tournois de poker": jeux tels que définis par la
+législation fédérale sur les jeux d’argent; les définitions des sous-catégories
+de ces jeux figurent aux articles 26 et 29;
 o) "foires et marchés": rassemblements temporaires d'activités commerciales à
-l'occasion desquelles les articles exposés peuvent faire l'objet d'achats ou
-de prises de commandes au détail.
+l'occasion desquelles les articles exposés peuvent faire l'objet d'achats ou de
+prises de commandes au détail.
 
 CHAPITRE 2
 Autorités et organes
@@ -109,8 +112,8 @@ Art. 5 1Le Conseil d'Etat arrête les dispositions d'exécution de la présente 
 et fixe les émoluments.
 2
 
-Il désigne le service chargé de l'application de la législation en matière de
-police du commerce (ci-après: le service).
+Il désigne le service chargé de l'application de la législation en matière de police
+du commerce (ci-après: le service).
 Communes
 
 Art. 6
@@ -119,10 +122,9 @@ Art. 6
 
 Les communes collaborent à l'application de la présente loi.
 
-Elles peuvent prélever des émoluments pour les autorisations qu’elles
-délivrent.
-2
+Elles peuvent prélever des émoluments pour les autorisations qu’elles délivrent.
 
+2
 3
 
 Elles informent le service des infractions à la présente loi qu'elles constatent.
@@ -136,15 +138,15 @@ de l'application de la présente loi ont la qualité d'agents de la police judic
 
 Elles sont assermentées.
 
+2
+
+941.01
 3
 
 Sont organes de contrôle de la présente loi:
 
 a) le service;
 b) la police neuchâteloise;
-2
-
-941.01
 c) les communes;
 d) d'autres services en charge de tâches spéciales, désignés par le Conseil
 d'Etat.
@@ -154,20 +156,20 @@ Règles générales
 Identification
 
 Art. 8 L'entité qui offre des prestations commerciales doit être identifiable de
-manière visible sur les locaux commerciaux servant à recevoir la clientèle et
-les lieux de vente tels que véhicules, stands ou automates.
+manière visible sur les locaux commerciaux servant à recevoir la clientèle et les
+lieux de vente tels que véhicules, stands ou automates.
 
 Locaux
 
-Art. 9 Les locaux doivent être adaptés à l'activité qui s'y exerce, notamment
-en ce qui concerne la santé, l'hygiène, la sécurité et l'ordre public.
+Art. 9 Les locaux doivent être adaptés à l'activité qui s'y exerce, notamment en
+ce qui concerne la santé, l'hygiène, la sécurité et l'ordre public.
 
 CHAPITRE 4
 Régimes de l'autorisation et de l'annonce
 Activités soumises
 à autorisation
 
-Art. 10
+Art. 104)
 
 1
 
@@ -177,7 +179,9 @@ a) tenir un établissement public;
 b) tenir une manifestation publique;
 c) exploiter une piscine publique;
 d) exploiter un automate délivrant des produits du tabac;
-e) organiser une loterie, une tombola, un loto ou un jeu semblable;
+e) organiser une petite loterie, à l’exception des tombolas ou des lotos au sens
+de l’article 26 dont la somme totale des mises ne dépasse pas 10'000 francs,
+ou un petit tournoi de poker;
 f) exercer le commerce de détail ou le débit de boissons alcooliques;
 g) exercer une activité de détective ou d'agent d'investigation privé;
 h) exercer le tatouage, le maquillage permanent et le perçage;
@@ -191,20 +195,31 @@ Pour la vente de leur production de vin, les producteurs du canton sont
 dispensés d'autorisation.
 3
 
-Une autorisation de la commune est nécessaire pour exercer le service de
-taxi.
+Une autorisation de la commune est nécessaire pour exercer le service de taxi.
+
 Activités soumises
 à obligation
 d'annonce
 
-Art. 11 Quiconque exerce l'une des activités suivantes doit s'annoncer au
+Art. 115) Quiconque exerce l'une des activités suivantes doit s'annoncer au
 service:
 a) commerce professionnel d'occasions;
+
+4)
+5)
+
+Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+
+3
+
+941.01
 b) achat de métaux précieux aux particuliers;
 c) exploitation d'automates délivrant des denrées alimentaires;
 d) exploitation de solarium;
-e) activités esthétiques présentant un risque pour la santé.
-
+e) activités esthétiques présentant un risque pour la santé;
+f) organisation des tombolas ou des lotos au sens de l’article 26 dont la somme
+totale des mises ne dépasse pas 10'000 francs.
 Titulaire
 
 Art. 12
@@ -223,25 +238,23 @@ responsable
 
 Art. 13 La personne responsable doit:
 a) être présente régulièrement dans l'entreprise dont elle est responsable;
-
-3
-
-941.01
 b) être aisément atteignable par le service;
 c) désigner un suppléant si l'activité autorisée n'est pas interrompue en son
 absence;
 d) signaler au service une absence de plus d'un mois.
+
 Autorisation:
 1. procédure
 
-Art. 14 1Le service statue sur les demandes d'autorisation en tenant compte
+Art. 146) 1Le service statue sur les demandes d'autorisation en tenant compte
 des décisions rendues par d'autres autorités en vertu d'une autre loi.
 2
 
 Le service demande le préavis de la commune et des autres services
 concernés:
 a) avant d'autoriser une manifestation publique;
-b) avant de fixer de limites au sens de l'article 18.
+b) avant de fixer de limites au sens de l'article 18;
+c) les petits tournois de poker.
 3
 
 Le service rend sa décision au plus tard un mois après réception d'une
@@ -265,13 +278,19 @@ d) par des charges ou des conditions.
 4. conditions
 d'octroi
 
-Art. 17 1A moins qu'une autre loi n'en dispose différemment, l'autorisation
-pour une activité relevant de la compétence du canton n'est pas accordée à
-qui:
+Art. 17 1A moins qu'une autre loi n'en dispose différemment, l'autorisation pour
+une activité relevant de la compétence du canton n'est pas accordée à qui:
 a) n'a pas l'exercice des droits civils;
 b) fait l'objet d'une condamnation pénale pour des faits incompatibles avec
 l'activité, à moins que cette condamnation ne figure plus sur l'extrait privé du
 casier judiciaire, ou
+6)
+
+4
+
+Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+
+941.01
 c) est frappé d'une d'interdiction d'exercer cette activité.
 2
 
@@ -302,14 +321,11 @@ Art. 18
 Le service retire l'autorisation lorsque:
 
 a) la sécurité ou l'ordre publics l'exigent;
-4
-
-941.01
 b) les conditions d'octroi ne sont plus remplies;
 c) le titulaire a enfreint des prescriptions de droit public notamment en matière
-de législations fédérales sur le travail et la sécurité sociale ou des
-obligations fixées en vertu de la présente loi, de façon grave ou répétée
-dans l'exercice de l'activité autorisée.
+de législations fédérales sur le travail et la sécurité sociale ou des obligations
+fixées en vertu de la présente loi, de façon grave ou répétée dans l'exercice
+de l'activité autorisée.
 2
 
 En fonction de la nature et de la gravité des faits, le retrait peut être:
@@ -333,8 +349,8 @@ offerte au public avec un chauffeur pour le transport des personnes et qui
 n'observe ni itinéraire, ni horaire fixes.
 2
 
-La commune sur le territoire de laquelle stationne régulièrement un taxi en
-fixe les conditions d'exploitation.
+La commune sur le territoire de laquelle stationne régulièrement un taxi en fixe
+les conditions d'exploitation.
 3
 
 Elle détermine notamment:
@@ -348,6 +364,9 @@ c) la mesure dans laquelle un taxi est tenu de transporter un client.
 Elle peut fixer un tarif obligatoire et émettre d'autres prescriptions de police
 portant notamment sur le comportement des chauffeurs et l'équipement des
 véhicules.
+5
+
+941.01
 5
 
 Elle pourvoit à l'affichage des tarifs aux lieux de stationnement.
@@ -371,17 +390,13 @@ boissons alcooliques, il est interdit:
 a) de remettre des boissons alcooliques aux personnes en état d'ébriété;
 b) de vendre des boissons alcooliques dans un distributeur automatique;
 c) de vendre à l'emporter ou de livrer des boissons spiritueuses après 19h;
-5
-
-941.01
 d) hors des apéritifs de bienvenue et des dégustations, d'offrir des boissons
 alcooliques à forfait ou à des prix ne couvrant pas les coûts;
 e) d'offrir à déguster, à titre onéreux, dans des locaux de vente, des boissons
 alcooliques;
 f) de faciliter la consommation des boissons alcooliques dans ou à proximité
 des locaux de vente;
-g) d'augmenter la vente de boissons alcooliques par des jeux ou des
-concours;
+g) d'augmenter la vente de boissons alcooliques par des jeux ou des concours;
 h) de consommer dans les locaux de vente des boissons alcooliques vendues
 à l'emporter.
 2
@@ -391,13 +406,13 @@ dans les commerces est autorisée jusqu'à l'heure de fermeture.
 Redevance:
 1. principe
 
-Art. 222) 1Dans le but de couvrir une partie des frais liés à l'alcoolisme et aux
-autres dépendances, le commerce de détail de boissons alcooliques est
-soumis à une redevance annuelle correspondant:
+Art. 227) 1Dans le but de couvrir une partie des frais liés à l'alcoolisme et aux
+autres dépendances, le commerce de détail de boissons alcooliques est soumis
+à une redevance annuelle correspondant:
 a) à 3% du chiffre d'affaires réalisé par la vente de boissons spiritueuses, mais
 au minimum 500 francs;
-b) à 2% du chiffre d'affaires réalisé par la vente des autres boissons
-alcooliques, mais au minimum 200 francs.
+b) à 2% du chiffre d'affaires réalisé par la vente des autres boissons alcooliques,
+mais au minimum 200 francs.
 2
 
 Le débit de boissons alcooliques est soumis à une redevance annuelle de 600
@@ -408,8 +423,18 @@ Le Conseil d'Etat peut réduire les minima et la redevance fixe si le commerce
 n'est qu'occasionnel.
 2. exceptions
 
-Art. 233) 1Pour la vente de leur production de boissons fermentées, les
+Art. 238) 1Pour la vente de leur production de boissons fermentées, les
 producteurs du canton sont exemptés de redevance.
+
+7)
+8)
+
+6
+
+Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015
+Teneur selon L du 26 juin 2018 (FO 2018 N° 28) avec effet au 1 er janvier 2019
+
+941.01
 2
 
 Pour la vente de leur production de boissons spiritueuses, les producteurs du
@@ -417,8 +442,8 @@ canton paient une redevance au sens de l’article 22, alinéa 1, lettre a, au t
 réduit de 1%.
 3. taxation
 
-Art. 24 1L'assujetti est tenu de déclarer au service le chiffre d'affaires soumis
-à redevance.
+Art. 24 1L'assujetti est tenu de déclarer au service le chiffre d'affaires soumis à
+redevance.
 2
 
 Si le chiffre d'affaires soumis à redevance ne peut être déterminé de manière
@@ -429,82 +454,136 @@ vente de tabac
 Art. 25 La vente de produits du tabac aux mineurs est interdite.
 
 CHAPITRE 7
-Loteries, paris professionnels et jeux d'adresse
-Loteries:
-1. principe
+Petites loteries, petits tournois de poker et appareils de jeux
+d’adresse9)
+Section 1: petites loteries10)
+Définitions
 
-Art. 26 Sont autorisés les loteries et paris professionnels conformes au droit
-fédéral y compris les tombolas et lotos.
+Art. 2611) Les "tombolas" et les "lotos" constituent des petites loteries
+organisées à l’occasion d’une réunion récréative, avec des lots uniquement en
+nature, lorsque l’émission, le tirage des billets et la distribution des lots sont en
+corrélation directe avec la réunion récréative et que la somme totale maximale
+des mises est peu élevée.
 
-2)
-3)
+Requête
 
-6
+Art. 2712) 1La demande d’autorisation et les documents joints doivent fournir
+les éléments suffisants pour déterminer si l'exploitant garantit une gestion et une
+exploitation des jeux transparentes et irréprochables, et de nature à présenter
+un risque faible de jeu excessif.
+2
 
-Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
-Teneur selon L du 26 juin 2018 (FO 2018 N° 28) avec effet au 1 er janvier 2019
+Abrogé.
+
+3
+
+Abrogé.
+
+Conditions d’octroi
+
+Art. 2813) 1Les articles 32, 33, 34, alinéas 3 à 7, et 37 à 40 de la loi fédérale sur
+les jeux d’argent (LJAr), du 29 septembre 201714), ainsi que l'article 37 de
+l’ordonnance sur les jeux d’argent (OJAr), du 7 novembre 201815), s'appliquent
+par analogie aux tombolas et lotos au sens de l’article 26 dont la somme totale
+des mises se situe entre 10’000 et 50'000 francs.
+2
+
+L'exploitation dans le canton d'une loterie intercantonale au sens de l'article 34,
+alinéa 4, LJAr et autorisée dans un autre canton ne peut se faire sans
+l'autorisation de l'autorité compétente.
+3
+
+La durée maximale d'exploitation d'une petite loterie est de six mois à compter
+de la mise en vente.
+
+9)
+
+Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+11) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+12) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+13) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+14) RS 935.51
+15) RS 935.511
+10)
+
+7
 
 941.01
-2. conventions
-intercantonales
+Section 2 : petits tournois de poker16)
+Définitions
 
-Art. 27 1Le Conseil d'Etat est habilité à conclure avec d'autres cantons des
-conventions ayant notamment pour but:
-a) de coordonner la politique des cantons en matière d'autorisation de grandes
-loteries;
-b) de définir comme grandes loteries celles dont la valeur d'émission dépasse
-100.000 francs;
-c) d'organiser une péréquation des bénéfices d'exploitation des grandes
-loteries entre les cantons signataires;
-d) d'exiger des grandes loteries qu'elles participent au financement d'un
-programme intercantonal de prévention et de traitement du jeu
-pathologique;
-e) de prévoir que les autorisations de grandes loteries seront accordées à une
-seule entité, à qui les cantons signataires auront confié la mission exclusive
-de les exploiter, moyennant l'obligation de remettre l'entier des bénéfices
-d'exploitation à des organes, indépendants d'elle et dûment habilités par les
-cantons signataires à les répartir entre les institutions d'utilité publique et de
-bienfaisance actives dans les territoires d'autorisation.
+Art. 2917) On entend par:
+a) "tournois occasionnels": tout tournoi de poker organisé par un exploitant
+gérant moins de 12 tournois par an et se tenant dans un lieu hébergeant
+moins de 12 tournois par an;
+b) "tournois réguliers": tout tournoi de poker organisé par un exploitant gérant
+au moins 12 tournois par an ou se tenant dans un lieu hébergeant au moins
+12 tournois par an.
+
+Interdiction de
+participation des
+mineurs
+
+Art. 3018) 1La participation aux tournois de poker est interdite aux personnes
+âgées de moins de 18 ans révolus.
 2
 
-Il est également habilité à modifier et à dénoncer de telles conventions.
+Abrogé.
 
+Conditions d’octroi
+1. généralités
+
+Art. 30a19) 1Les exigences des articles 33 et 36 LJAr et de l'article 39 OJAr
+s'appliquent à l'ensemble des tournois organisés sur le territoire du canton.
+2
+
+L'exploitant met à la disposition des joueurs, de manière clairement identifiable,
+les informations nécessaires à la participation au jeu ainsi que des informations
+relatives à la prévention du jeu excessif.
 3
 
-L'approbation du Grand Conseil est réservée.
+Chaque autorisation est valable pour une durée maximale de six mois.
 
-3. répartition
+2. tournois
+réguliers
 
-Art. 28 1La répartition entre les institutions d'utilité publique et de
-bienfaisance de la part des bénéfices d'exploitation des grandes loteries
-attribuée au canton est assurée par une ou plusieurs commissions de
-répartition.
+Art. 30b20) Les exploitants de tournois réguliers doivent en outre remplir les
+conditions suivantes:
+a) s'interdire, ainsi que leur personnel, toute participation aux tournois qu'ils
+organisent;
+b) assurer le fonctionnement d'un système de vidéosurveillance permettant de
+garantir un déroulement du jeu conforme aux règles choisies;
+c) assurer la présence d'un croupier par table;
+d) garantir une formation régulière de son personnel en collaboration avec un
+organisme de prévention du jeu excessif;
+e) présenter un plan de mesures concrètes pour lutter contre le jeu excessif et
+le jeu illégal dans ses locaux;
+f) assurer qu'ils connaissent l'identité, l'âge, l'adresse de domicile de chaque
+joueur;
+g) fournir à l'autorité, à la fin de chaque semestre, un rapport statistique sur les
+pratiques de jeu dans ses locaux.
+
+16)
+
+Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+18) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+19) Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+20) Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+17)
+
+8
+
+941.01
+Section 3 : appareils de jeux d’adresse21)
+Art. 30c22) 1Les appareils servant aux jeux d’adresse au sens de l’article 3,
+lettre d, LJAr non qualifiés de jeux de grande envergure au sens de l’article 3,
+lettre e, LJAr sont interdits.
 2
 
-Les commissions sont composées de membres représentant les secteurs
-privé et public des domaines concernés et sont dotées de la personnalité
-juridique.
-3
-
-Le Conseil d'Etat, sur proposition du département compétent, nomme les
-membres des commissions et arrête, si nécessaire, leurs modalités de
-fonctionnement.
-4. représentation
-cantonale
-
-Art. 29 Le Conseil d'Etat désigne la représentation cantonale au sein des
-organes des grandes loteries.
-
-Jeux
-
-Art. 30 1Les appareils à sous servant aux jeux d’adresse, au sens de la Loi
-fédérale sur les jeux de hasard et les maisons de jeux, du 18 décembre 19984),
-et permettant des gains d’argent ou en nature, ne sont autorisés qu'à l'intérieur
-des maisons de jeu.
-2
-
-Les appareils dont le gain consiste uniquement en partie gratuite ne sont pas
-soumis à cette restriction.
+Les appareils dont le gain consiste uniquement en parties gratuites ne sont pas
+soumis à cette interdiction.
 
 CHAPITRE 8
 Autres activités
@@ -513,13 +592,6 @@ itinérant
 
 Art. 31 1Le commerce itinérant ne peut être exercé que durant les heures
 d'ouverture des magasins ou lors de manifestations sur le domaine public.
-4)
-
-RS 935.52
-
-7
-
-941.01
 2
 
 Le commerce itinérant est soumis aux dispositions concernant l'utilisation du
@@ -575,15 +647,23 @@ différer l'acquisition et informer immédiatement la police.
 Le Conseil d'Etat précise les informations qui doivent être recueillies lors de
 transactions importantes.
 
+21)
+22)
+
+Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+
+9
+
+941.01
 CHAPITRE 9
 Mise en œuvre de législations fédérales
 Activités soumises
 à autorisation
 
 Art. 38 A moins qu'une loi spéciale n'en attribue la compétence à une autre
-autorité, le service est organe d'exécution des tâches dévolues aux cantons
-par les législations fédérales soumettant des activités commerciales à
-autorisation.
+autorité, le service est organe d'exécution des tâches dévolues aux cantons par
+les législations fédérales soumettant des activités commerciales à autorisation.
 
 Métrologie
 
@@ -606,9 +686,6 @@ munitions
 Art. 41 La police neuchâteloise est l'autorité compétente pour autoriser le
 commerce d'armes et de munitions.
 
-8
-
-941.01
 Métaux précieux
 
 Art. 42 Le Conseil d'Etat peut créer des bureaux de contrôle des métaux
@@ -648,7 +725,7 @@ Inspection et
 prélèvement
 d’échantillons
 
-Art. 455) 1Dans l’accomplissement de leur tâche, les agents du service et
+Art. 4523) 1Dans l’accomplissement de leur tâche, les agents du service et
 de la police ont accès, pendant les heures d’exploitation usuelles, aux biensfonds, exploitations, locaux et véhicules.
 2
 
@@ -657,16 +734,24 @@ Ils peuvent:
 a) procéder au contrôle de l’identité des personnes qui y travaillent;
 b) requérir la production de pièces;
 c) prélever des échantillons.
+
+23)
+
+10
+
+Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1 er janvier 2017
+
+941.01
 3
 
-Les dispositions du Code de procédure pénale suisse6) sont réservées.
+Les dispositions du Code de procédure pénale suisse24) sont réservées.
 
 Mesures
 
-Art. 46 1En complément aux autres mesures prévues par la législation
-fédérale ou cantonale ou par la présente loi et ses dispositions d'exécution, les
-organes de contrôle prennent les mesures nécessaires à faire cesser un état
-de fait contraire au droit.
+Art. 46 1En complément aux autres mesures prévues par la législation fédérale
+ou cantonale ou par la présente loi et ses dispositions d'exécution, les organes
+de contrôle prennent les mesures nécessaires à faire cesser un état de fait
+contraire au droit.
 2
 
 Ils peuvent notamment exiger:
@@ -680,40 +765,31 @@ conformément au Code de procédure pénale suisse.
 Mesures
 d'urgence
 
-Art. 47 Lorsqu'elle constate l'exercice d'une activité sans l'autorisation
-requise ou une infraction grave à la présente loi, la police peut procéder
-d'office à la fermeture des locaux ou à l'enlèvement d'installations et apposer
-les scellés; le service notifie une décision écrite dans les cinq jours.
+Art. 47 Lorsqu'elle constate l'exercice d'une activité sans l'autorisation requise
+ou une infraction grave à la présente loi, la police peut procéder d'office à la
+fermeture des locaux ou à l'enlèvement d'installations et apposer les scellés; le
+service notifie une décision écrite dans les cinq jours.
 
-5)
-6)
-
-Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1er janvier 2017
-RS 312.0
-
-9
-
-941.01
 Responsabilité du
 titulaire
 d'autorisation
 
 Art. 48 1Le titulaire de l’autorisation et la personne responsable sont tenus de
-seconder gratuitement les organes de contrôle dans l’accomplissement de
-leurs tâches et de fournir les renseignements nécessaires.
+seconder gratuitement les organes de contrôle dans l’accomplissement de leurs
+tâches et de fournir les renseignements nécessaires.
 2
 
 Le titulaire répond administrativement des actes commis par les membres de
 son personnel ou par ses auxiliaires.
 Droits éludés
 
-Art. 49 1Les redevances, émoluments et autres droits éludés pour une
-activité soumise à la présente loi sont perçus après coup, sans préjudice de
-toute autre sanction administrative ou pénale.
+Art. 49 1Les redevances, émoluments et autres droits éludés pour une activité
+soumise à la présente loi sont perçus après coup, sans préjudice de toute autre
+sanction administrative ou pénale.
 2
 
-Il est perçu sur les montants dus un intérêt égal à celui fixé par le Conseil
-d'Etat pour les dettes fiscales.
+Il est perçu sur les montants dus un intérêt égal à celui fixé par le Conseil d'Etat
+pour les dettes fiscales.
 
 CHAPITRE 11
 Voie de droit
@@ -722,24 +798,33 @@ Recours
 Art. 50 Les décisions rendues par le service en application des législations
 fédérales et cantonales peuvent faire l'objet d'un recours au département puis
 au Tribunal cantonal, conformément à loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19797).
+administratives (LPJA), du 27 juin 197925).
 
 CHAPITRE 12
 Dispositions pénales
 Contraventions
 
-Art. 51 1A moins qu'elles ne soient réprimées par la législation fédérale ou
-par d'autres textes de droit cantonal, les infractions à la présente loi et à ses
+Art. 51 1A moins qu'elles ne soient réprimées par la législation fédérale ou par
+d'autres textes de droit cantonal, les infractions à la présente loi et à ses
 dispositions d'exécution sont punies de l'amende d'un montant maximum de
 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
 
+24)
+25)
+
+RS 312.0
+RSN 152.130
+
+11
+
+941.01
 Ordonnances
 pénales
 
-Art. 528) 1Le service poursuit et sanctionne les contraventions aux législations
+Art. 5226) 1Le service poursuit et sanctionne les contraventions aux législations
 cantonale et fédérale par voie d'ordonnance pénale, conformément au code de
 procédure pénale.
 2
@@ -748,8 +833,8 @@ L'opposition à l'ordonnance pénale doit être adressée au service, qui la tra
 conformément au code de procédure pénale.
 3
 
-Dans les cas de peu de gravité, le service peut renoncer à la poursuite
-pénale.
+Dans les cas de peu de gravité, le service peut renoncer à la poursuite pénale.
+
 Communication
 
 Art. 53 Toute décision prise par une autorité pénale du canton en vertu de la
@@ -758,23 +843,13 @@ a) au département, lorsqu'elle concerne l'application du droit cantonal;
 b) au Conseil communal intéressé, lorsqu'elle concerne l'application du droit
 communal.
 
-7)
-8)
-
-10
-
-RSN 152.130
-Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-
-941.01
 CHAPITRE 13
 Dispositions transitoires et finales
 Autorisations
 délivrées
 
-Art. 54 1Les autorisations délivrées avant l'entrée en vigueur de la présente
-loi restent valables pour autant qu'elles respectent les exigences de la
-présente loi.
+Art. 54 1Les autorisations délivrées avant l'entrée en vigueur de la présente loi
+restent valables pour autant qu'elles respectent les exigences de la présente loi.
 2
 
 Si tel n'est pas le cas, le service invite le titulaire à déposer une nouvelle
@@ -785,9 +860,9 @@ caduque.
 Les patentes d'établissements publics délivrées selon l'ancien droit sont
 converties d'office en autorisation de tenir un établissement public valables
 jusqu'au 31 décembre 2017; elles peuvent comprendre des dérogations à la
-présente loi et à la législation sur les établissements publics; l'entité qui
-exploite l'établissement est titulaire et le détenteur de la patente selon l'ancien
-droit est désigné comme personne responsable.
+présente loi et à la législation sur les établissements publics; l'entité qui exploite
+l'établissement est titulaire et le détenteur de la patente selon l'ancien droit est
+désigné comme personne responsable.
 Activités
 nouvellement
 soumises à
@@ -800,13 +875,26 @@ l’entrée en vigueur de la présente loi.
 Abrogation
 
 Art. 56 Sont abrogées:
-a) la loi sur la police du commerce, du 30 septembre 19919);
-b) la loi sur les collectes, du 30 septembre 199110),
+a) la loi sur la police du commerce, du 30 septembre 199127);
+b) la loi sur les collectes, du 30 septembre 199128),
 c) la loi concernant l'exécution de la loi fédérale, du 8 juin 1923, sur les loteries
-et les paris professionnels (LE-LFLot), du 19 mai 192411),
-d) la loi concernant la profession de maître coiffeur, du 18 novembre 194212),
-e) l'article 50, alinéa 5, de la loi de la loi de santé (LS), du 6 février 199513).
+et les paris professionnels (LE-LFLot), du 19 mai 192429),
+d) la loi concernant la profession de maître coiffeur, du 18 novembre 194230),
+e) l'article 50, alinéa 5, de la loi de la loi de santé (LS), du 6 février 199531).
 
+26)
+
+Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+RLN XVI 559
+28) RLN XVI 582
+29) RLN I 451
+30) RLN I 782
+31) FO 1995 N° 14
+27)
+
+12
+
+941.01
 Référendum,
 exécution,
 publication
@@ -825,13 +913,4 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 1er décembre 2014.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2015.
 
-9)
-
-RLN XVI 559
-RLN XVI 582
-11) RLN I 451
-12) RLN I 782
-13) FO 1995 N° 14
-10)
-
-11
+13
