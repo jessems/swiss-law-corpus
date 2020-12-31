@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Regolamento del 17 aprile 2008 del Tribunale amministrativo federale (RTAF)"
 short: "RTAF"
 lang: "it"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20200801/it/xml/fedlex-data-admin-ch-eli-cc-2008-320-20200801-it-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2008-320-20210101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento<br>del Tribunale amministrativo federale
 
 (RTAF)
 
-del 17 aprile 2008 (Stato 1° agosto 2020) (Stato 1° agosto 2020)
+del 17 aprile 2008 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
 
 Il Tribunale amministrativo federale,
 
@@ -88,13 +88,7 @@ Possono essere nominate soltanto persone la cui candidatura è stata resa nota a
 
 <sup>5</sup> Se la Commissione amministrativa propone un solo candidato per la nomina e se non vi sono altri candidati esaminati, il candidato è nominato soltanto se la maggioranza assoluta dei membri della Corte plenaria partecipanti alla seduta approva la proposta. In caso contrario, l’affare è rinviato alla Commissione amministrativa.
 
-###### Art. 7 Nomine in seno alle commissionisecondo la legge federale sull’espropriazione
-
-<sup>1</sup> Le candidature per la nomina quale presidente e vicepresidente di una commissione di stima secondo l’articolo 59 della legge federale del 20 giugno 1930[^3] sull’espropriazione (LEspr), nonché quale membro della commissione superiore di stima secondo l’articolo 80 LEspr, devono essere presentate alla prima corte.
-
-<sup>2</sup> La corte esamina le candidature presentate.
-
-<sup>3</sup> Le sue proposte di nomina devono essere comunicate ai membri della Corte plenaria al più tardi cinque giorni prima della nomina.
+###### Art. 7[^3]
 
 ###### Art. 8 Assunzione del segretario generale
 
@@ -224,12 +218,12 @@ Egli è competente segnatamente per:
 
 <sup>1</sup>
 
-Il segretario generale dirige l’amministrazione del Tribunale, ivi inclusi i servizi scientifici. È competente per la preparazione e l’esecuzione delle decisioni dalla Corte plenaria, della Commissione amministrativa e della Conferenza dei presidenti. Il segretario generale è segnatamente competente per:
+Il segretario generale dirige l’amministrazione del Tribunale, ivi inclusi i servizi scientifici, ed esercita la vigilanza sull’attività delle Commissioni di stima e dei loro presidenti. È competente per la preparazione e l’esecuzione delle decisioni dalla Corte plenaria, della Commissione amministrativa e della Conferenza dei presidenti. Il segretario generale è segnatamente competente per:[^5]
 
 - a. emanare direttive e regole uniformi, in particolare negli ambiti del personale, della registrazione, della gestione delle pratiche, della sicurezza e dell’archiviazione;
 - b. provvedere alla gestione degli edifici (manutenzione, utilizzazione, costruzione, locazione);
 - c. preparare il consuntivo, il preventivo e il piano finanziario nonché controllare la gestione finanziaria;
-- d. informare e provvedere alle relazioni pubbliche conformemente al regolamento del Tribunale amministrativo federale del 21 febbraio 2008[^5] concernente l’informazione;
+- d. informare e provvedere alle relazioni pubbliche conformemente al regolamento del Tribunale amministrativo federale del 21 febbraio 2008[^6] concernente l’informazione;
 - e. preparare ed eseguire le decisioni in materia di personale che riguardano i giudici e i cancellieri del Tribunale;
 - f. prendere tutte le decisioni in materia di personale che riguardano il resto del personale del Tribunale; le corti vanno debitamente coinvolte nel processo decisionale;
 - g. garantire la sicurezza;
@@ -240,11 +234,11 @@ Il segretario generale dirige l’amministrazione del Tribunale, ivi inclusi i s
 
 <sup>3</sup> Il sostituto coadiuva il segretario generale e svolge assieme a lui i compiti affidati al segretariato generale.
 
-## Sezione 6: Organi di conciliazione[^6]
+## Sezione 6: Organi di conciliazione[^7]
 
-###### Art. 16 Comitato di conciliazione[^7]
+###### Art. 16 Comitato di conciliazione[^8]
 
-<sup>1</sup> Per la risoluzione di conflitti tra i giudici è costituito un Comitato di conciliazione. Esso si compone del presidente del Tribunale amministrativo federale e di altri sei membri.[^8]
+<sup>1</sup> Per la risoluzione di conflitti tra i giudici è costituito un Comitato di conciliazione. Esso si compone del presidente del Tribunale amministrativo federale e di altri sei membri.[^9]
 
 <sup>2</sup> I membri sono eletti dalla Corte plenaria; la durata della carica è disciplinata dall’articolo 9 capoverso 1 LTAF. Essi non fanno parte della Commissione amministrativa e non presiedono una corte.
 
@@ -254,9 +248,9 @@ Il segretario generale dirige l’amministrazione del Tribunale, ivi inclusi i s
 
 <sup>5</sup> Il Comitato di conciliazione emana il regolamento riguardante la procedura e lo presenta per approvazione alla Corte plenaria.
 
-###### Art. 16a[^9] Commissione di conciliazione
+###### Art. 16a[^10] Commissione di conciliazione
 
-<sup>1</sup> La Commissione di conciliazione secondo la legge federale del 24 marzo 1995[^10] sulla parità dei sessi si compone di un presidente e un vicepresidente di sesso diverso nonché di quattro membri e quattro membri supplenti che rappresentano pariteticamente il datore di lavoro e i lavoratori. Essa conta un numero uguale di donne e di uomini.
+<sup>1</sup> La Commissione di conciliazione secondo la legge federale del 24 marzo 1995[^11] sulla parità dei sessi si compone di un presidente e un vicepresidente di sesso diverso nonché di quattro membri e quattro membri supplenti che rappresentano pariteticamente il datore di lavoro e i lavoratori. Essa conta un numero uguale di donne e di uomini.
 
 <sup>2</sup> Il datore di lavoro è rappresentato da almeno un giudice e un collaboratore in posizione dirigenziale di sesso diverso. Devono essere nominati anche due membri supplenti di sesso diverso. I rappresentanti del datore di lavoro sono nominati dalla Commissione amministrativa.
 
@@ -268,7 +262,7 @@ Il segretario generale dirige l’amministrazione del Tribunale, ivi inclusi i s
 
 <sup>6</sup> La durata del mandato dei membri, compreso quello del presidente e del vicepresidente è di quattro anni. La rielezione è ammessa una sola volta.
 
-<sup>7</sup> La procedura è retta per analogia dalle disposizioni dell’ordinanza del 10 dicembre 2004[^11] sulla commissione di conciliazione secondo la legge sulla parità dei sessi.
+<sup>7</sup> La procedura è retta per analogia dalle disposizioni dell’ordinanza del 10 dicembre 2004[^12] sulla commissione di conciliazione secondo la legge sulla parità dei sessi.
 
 ## Sezione 7: Firme
 
@@ -276,7 +270,7 @@ Il segretario generale dirige l’amministrazione del Tribunale, ivi inclusi i s
 
 <sup>1</sup> Il presidente del Tribunale amministrativo federale e il segretario generale firmano collettivamente negli affari di competenza della Corte plenaria o della Commissione amministrativa.
 
-<sup>2</sup> Il presidente della Conferenza dei presidenti e il segretario generale firmano collettivamente negli affari di competenza della Conferenza dei presidenti.[^12]
+<sup>2</sup> Il presidente della Conferenza dei presidenti e il segretario generale firmano collettivamente negli affari di competenza della Conferenza dei presidenti.[^13]
 
 <sup>3</sup> Il presidente del Tribunale amministrativo federale firma individualmente laddove l’affare è di sua esclusiva competenza.
 
@@ -288,7 +282,7 @@ Il segretario generale dirige l’amministrazione del Tribunale, ivi inclusi i s
 
 ###### Art. 18 Numero e composizione
 
-<sup>1</sup> Il Tribunale amministrativo federale consta di sei corti.[^13]
+<sup>1</sup> Il Tribunale amministrativo federale consta di sei corti.[^14]
 
 <sup>2</sup> Le corti sono composte dai giudici attribuiti loro dalla Corte plenaria.
 
@@ -310,7 +304,7 @@ Il Tribunale amministrativo federale decide, prima della messa a concorso da par
 
 Le corti si organizzano autonomamente nella misura in cui i compiti e l’organizzazione non siano definiti dalla LTAF o dal presente regolamento.
 
-###### Art. 22[^14] Corti riunite
+###### Art. 22[^15] Corti riunite
 
 <sup>1</sup> Il presidente della Conferenza dei presidenti presiede le sedute delle corti riunite.
 
@@ -322,21 +316,21 @@ Le corti si organizzano autonomamente nella misura in cui i compiti e l’organi
 
 <sup>5</sup> La Conferenza dei presidenti regola la procedura delle corti riunite in una direttiva.
 
-<sup>6</sup> Le corti IV, V e VI regolano la procedura delle corti IV, V e VI riunite. A questa procedura non si applica il capoverso 1.[^15]
+<sup>6</sup> Le corti IV, V e VI regolano la procedura delle corti IV, V e VI riunite. A questa procedura non si applica il capoverso 1.[^16]
 
 ###### Art. 23 Competenze
 
-<sup>1</sup> La prima corte giudica le cause che riguardano principalmente le infrastrutture, l’ambiente, i tributi e il personale, come pure i procedimenti secondo la legge federale del 25 settembre 2015[^16] sulle attività informative. Esercita la vigilanza sull’attività delle Commissioni di stima e dei loro presidenti.[^17]
+<sup>1</sup> La prima corte giudica le cause che riguardano principalmente le infrastrutture, l’ambiente, i tributi e il personale, come pure i procedimenti secondo la legge federale del 25 settembre 2015[^17] sulle attività informative.[^18]
 
-<sup>2</sup> La seconda corte giudica le cause che riguardano principalmente l’economia, la concorrenza e la formazione. Essa è competente a trattare i ricorsi contro le misure di acquisizione soggette ad autorizzazione ai sensi della legge federale sulle attività informative.[^18]
+<sup>2</sup> La seconda corte giudica le cause che riguardano principalmente l’economia, la concorrenza e la formazione. Essa è competente a trattare i ricorsi contro le misure di acquisizione soggette ad autorizzazione ai sensi della legge federale sulle attività informative.[^19]
 
-<sup>3</sup> La terza corte giudica le cause che riguardano principalmente le assicurazioni sociali e la sanità.[^19]
+<sup>3</sup> La terza corte giudica le cause che riguardano principalmente le assicurazioni sociali e la sanità.[^20]
 
-<sup>4</sup> La quarta e la quinta corte giudicano le cause che riguardano principalmente il diritto d’asilo.[^20]
+<sup>4</sup> La quarta e la quinta corte giudicano le cause che riguardano principalmente il diritto d’asilo.[^21]
 
-<sup>5</sup> La sesta corte giudica le cause che riguardano principalmente il diritto degli stranieri e la cittadinanza.[^21]
+<sup>5</sup> La sesta corte giudica le cause che riguardano principalmente il diritto degli stranieri e la cittadinanza.[^22]
 
-<sup>6</sup> La ripartizione delle cause è regolata dettagliatamente nell’allegato.[^22]
+<sup>6</sup> La ripartizione delle cause è regolata dettagliatamente nell’allegato.[^23]
 
 ###### Art. 24 Attribuzione ed equa ripartizione delle cause
 
@@ -441,7 +435,7 @@ Il collegio giudicante di cinque giudici consta:
 - b. del presidente di camera competente, se non fa già parte del collegio giudicante ordinario;
 - c. di uno o, se necessario, altri due membri della corte. Questi sono designati conformemente all’articolo 31 capoverso 3, sempre che il presidente della corte non partecipi come ulteriore membro in virtù del regolamento della corte.
 
-<sup>3bis</sup> Il collegio giudicante può comprendere membri di corti diverse, in particolare se si tratta di statuire su quesiti concernenti ambiti giuridici comuni.[^23]
+<sup>3bis</sup> Il collegio giudicante può comprendere membri di corti diverse, in particolare se si tratta di statuire su quesiti concernenti ambiti giuridici comuni.[^24]
 
 <sup>4</sup> Le corti stabiliscono se e in che forma la composizione del collegio giudicante è resa nota alle parti.
 
@@ -483,13 +477,13 @@ I giudici, i cancellieri e i rappresentanti delle parti assistono alle udienze p
 
 ###### Art. 38 Diritto previgente: abrogazione e modifica
 
-<sup>1</sup> Il regolamento del Tribunale amministrativo federale dell’11 dicembre 2006[^24] è abrogato.
+<sup>1</sup> Il regolamento del Tribunale amministrativo federale dell’11 dicembre 2006[^25] è abrogato.
 
-<sup>2</sup> …[^25]
+<sup>2</sup> …[^26]
 
 ###### Art. 39 Disposizione transitoria dell’articolo 19
 
-L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 2002[^26] sul Parlamento (disposizione transitoria dell’art. 40*a*) è vincolante fino al 31 dicembre 2008. Sono fatti salvi trasferimenti per motivi rilevanti secondo l’articolo 19 capoverso 3.
+L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 2002[^27] sul Parlamento (disposizione transitoria dell’art. 40*a*) è vincolante fino al 31 dicembre 2008. Sono fatti salvi trasferimenti per motivi rilevanti secondo l’articolo 19 capoverso 3.
 
 ###### Art. 40 Disposizione transitoria dell’articolo 31
 
@@ -499,7 +493,7 @@ L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria c
 
 <sup>1</sup> Ai procedimenti pendenti si applica il nuovo diritto.
 
-<sup>2</sup> I collegi giudicanti costituiti secondo l’articolo 25 capoversi 1–3 del regolamento dell’11 dicembre 2006[^27] del Tribunale amministrativo federale prima dell’entrata in vigore del presente regolamento rimangono intatti.
+<sup>2</sup> I collegi giudicanti costituiti secondo l’articolo 25 capoversi 1–3 del regolamento dell’11 dicembre 2006[^28] del Tribunale amministrativo federale prima dell’entrata in vigore del presente regolamento rimangono intatti.
 
 ###### Art. 42 Entrata in vigore
 
@@ -628,9 +622,9 @@ La terza corte giudica le cause in materia di:
 - – collocamento in vista d’adozione;
 - – prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure;
 - – aiuto finanziario ai cittadini svizzeri che soggiornano temporaneamente all’estero;
-- – aiuto sociale giusta la legge federale del 26 settembre 2014[^28] concernente persone e istituzioni svizzere all’estero;
+- – aiuto sociale giusta la legge federale del 26 settembre 2014[^29] concernente persone e istituzioni svizzere all’estero;
 - – rifiuto provvisorio dell’entrata in Svizzera e assegnazione di un luogo di soggiorno all’aeroporto (diritto degli stranieri);
-- – divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 1997[^29] sulle misure per la salvaguardia della sicurezza interna;
+- – divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 1997[^30] sulle misure per la salvaguardia della sicurezza interna;
 - – ripartizione dei valori patrimoniali confiscati;
 - – legislazione sulle armi;
 - – assistenza amministrativa o giudiziaria (in quanto di competenza della sesta corte).
@@ -639,30 +633,31 @@ La terza corte giudica le cause in materia di:
 
 [^1]: RS 173.32
 [^2]: Abrogato dal n. I della Dec. del TAF del 17 nov. 2015, con effetto dal 1° lug. 2016 (RU 2016 1373).
-[^3]: RS 711
+[^3]: Abrogato dal n. I della Dec. del TAF del 23 mar. 2021, con effetto dal 1° gen. 2021 (RU 2021 629).
 [^4]: Introdotta dal n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
-[^5]: RS 173.320.4
-[^6]: Nuovo testo giusta il n. I della D del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017 (RU 2017 3401).
-[^7]: Introdotto dal n. I della Dec. del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017 (RU 2017 3401).
-[^8]: Nuovo testo giusta il n. I della Dec. del TAF del 25 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2203).
-[^9]: Introdotto dal n. I della Dec. del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017 (RU 2017 3401).
-[^10]: RS 151.1
-[^11]: RS 172.327.1
-[^12]: Nuovo testo giusta il n. I della Dec. del TAF del 12 dic. 2017, in vigore dal 1° gen. 2018 (RU 2018 3).
-[^13]: Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
-[^14]: Nuovo testo giusta il n. I della Dec. del TAF del 18 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 695).
-[^15]: Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
-[^16]: RS 121
-[^17]: Nuovo testo giusta il n. I della Dec. del TAF del 21 mar. 2017, in vigore dal 1° set. 2017 (RU 2017 3805).
-[^18]: Nuovo testo giusta il n. I della Dec. del TAF del 6 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4305).
-[^19]: Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
+[^5]: Nuovo testo giusta il n. I della Dec. del TAF del 23 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 629).
+[^6]: RS 173.320.4
+[^7]: Nuovo testo giusta il n. I della D del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017 (RU 2017 3401).
+[^8]: Introdotto dal n. I della Dec. del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017 (RU 2017 3401).
+[^9]: Nuovo testo giusta il n. I della Dec. del TAF del 25 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2203).
+[^10]: Introdotto dal n. I della Dec. del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017 (RU 2017 3401).
+[^11]: RS 151.1
+[^12]: RS 172.327.1
+[^13]: Nuovo testo giusta il n. I della Dec. del TAF del 12 dic. 2017, in vigore dal 1° gen. 2018 (RU 2018 3).
+[^14]: Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
+[^15]: Nuovo testo giusta il n. I della Dec. del TAF del 18 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 695).
+[^16]: Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
+[^17]: RS 121
+[^18]: Nuovo testo giusta il n. I della Dec. del TAF del 23 mar. 2021, in vigore dal 1° gen. 2021 (RU 2021 629).
+[^19]: Nuovo testo giusta il n. I della Dec. del TAF del 6 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4305).
 [^20]: Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
 [^21]: Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
-[^22]: Introdotto dal n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
-[^23]: Introdotto dal n. I della Dec. del TAF del 19 set. 2017, in vigore dal 1° dic. 2017 (RU 2017 5767).
-[^24]: [RU 2006 5287]
-[^25]: La mod. può essere consultata alla RU 2008 2189.
-[^26]: RS 171.10
-[^27]: [RU 2006 5287]
-[^28]: RS 195.1
-[^29]: RS 120
+[^22]: Nuovo testo giusta il n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
+[^23]: Introdotto dal n. I della Dec. del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016 (RU 2016 1373).
+[^24]: Introdotto dal n. I della Dec. del TAF del 19 set. 2017, in vigore dal 1° dic. 2017 (RU 2017 5767).
+[^25]: [RU 2006 5287]
+[^26]: La mod. può essere consultata alla RU 2008 2189.
+[^27]: RS 171.10
+[^28]: [RU 2006 5287]
+[^29]: RS 195.1
+[^30]: RS 120
