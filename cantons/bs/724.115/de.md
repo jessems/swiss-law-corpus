@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.115"
 title: "Ausführungsbestimmungen zur Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes"
 lang: "de"
-version: "2018-12-20"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.115/versions/4561/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.115/versions/5063/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5263"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zur Verordnung zum Gesetz über die Nutzung des öffent
 
 (ANöRV)
 
-Vom 4. Dezember 2018 (Stand 20. Dezember 2018)
+Vom 4. Dezember 2018 (Stand 1. Januar 2021)
 
 Das Bau- und Verkehrsdepartement des Kantons Basel-Stadt,
 
@@ -519,7 +519,7 @@ beschliesst:
 
 ###### § 49 Veranstaltungen (§ 47 NöRV)
 
-<sup>1</sup> Die Bewilligungsbehörde kann die Einreichung von Konzepten, insbesondere Sicherheits-, Abfall- oder Verkehrskonzepte, verlangen.
+<sup>1</sup> Die Bewilligungsbehörde kann die Einreichung von Konzepten, insbesondere betreffend Sicherheit, Abfall, Verkehr und barrierefreie Nutzung, verlangen. \*
 
 ## (6) Informieren im öffentlichen Raum
 
@@ -712,12 +712,14 @@ KB 15.12.2018
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 04.12.2018 | 20.12.2018 | Erlass | Erstfassung | KB 15.12.2018 |
+| 23.06.2020 | 01.01.2021 | § 49 Abs. 1 | geändert | KB 27.06.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2018 | 20.12.2018 | Erstfassung | KB 15.12.2018 |
+| § 49 Abs. 1 | 23.06.2020 | 01.01.2021 | geändert | KB 27.06.2020 |
 
 [^1]: SG 724.110
 [^2]: SG 730.110
