@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.111"
 title: "Dienstreglement der Kantonspolizei"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85026/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206624/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17233"
 format: "pdf-layout"
 ---
@@ -107,7 +107,7 @@ Die Einsatzzentrale der Kantonspolizei stellt durchgehend die Erreichbarkeit, da
 
 ###### § 15[^17] Sicherheitspolizei
 
-<sup>1</sup> Die Sicherheitspolizei bearbeitet sämtliche polizeilichen Aufgaben gemäss § 1des Polizeigesetzes,[^18] soweit sie nicht einer anderen Abteilung zugewiesensind.
+<sup>1</sup> Die Sicherheitspolizei bearbeitet sämtliche polizeilichen Aufgaben gemäss § 1 des Polizeigesetzes,[^18] soweit sie nicht einer anderen Abteilung zugewiesen sind.
 
 <sup>2</sup> Die Sicherheitspolizei unterhält Polizeiposten. Der Polizeikommandant regelt die Postenöffnungszeiten.
 
@@ -119,7 +119,7 @@ Die Kriminalpolizei bearbeitet diejenigen Fälle, welche von besonderer strafrec
 
 ###### § 25[^21] Besondere Aufgaben
 
-Die Befugnis, im Auftrag der zuständigen Staatsanwaltschaft Zeugen einzuvernehmen, ist den Polizisten des Ermittlungsdienstes sowie des Dienstes Wirtschaftsdelikte der Kriminalpolizei vorbehalten.
+Die Befugnis, im Auftrag der Staatsanwaltschaft Zeugen einzuvernehmen, ist den Polizisten des Ermittlungsdienstes sowie des Dienstes Wirtschaftsdelikte der Kriminalpolizei vorbehalten.
 
 ## D. Sonderformationen[^22]
 
@@ -319,7 +319,7 @@ Die Kantonspolizei kann polizeiliche Handlungen in einem Drittkanton vornehmen, 
 
 <sup>1</sup> Erhebungen im Ausland bedürfen der Zustimmung des Polizeikommandanten sowie der zuständigen ausländischen Behörde.
 
-<sup>2</sup> Eine Bewilligung der Oberstaatsanwaltschaft ist notwendig, wenn eine ausländische Justizbehörde oder in deren Auftrag ausländische Polizisten auf Kantonsgebiet tätig werden.
+<sup>2</sup> Eine Bewilligung des Oberstaatsanwaltes ist notwendig, wenn eine ausländische Justizbehörde oder in deren Auftrag ausländische Polizisten auf Kantonsgebiet tätig werden.
 
 <sup>3</sup> Der Oberstaatsanwalt orientiert die Polizei, wenn eine ausländische Justizbehörde oder ausländische Polizisten in seinem Auftrag auf Kantonsgebiet tätig werden.
 
@@ -346,7 +346,7 @@ Die Polizeischule bezweckt die fachliche, geistige und körperliche Vorbereitung
 
 Die Angehörigen des Polizeikorps werden vom Departementsvorsteher mit folgender Formel in die Pflicht genommen:
 
-"Ich schwöre / Ich gelobe, die Verfassung und die Gesetze zu achten, der Regierung des Kantons Schwyz und den Vorgesetzten Gehorsam zu leisten, meine Pflichten ohne Ansehen der Person, unbestechlich, nach bestem Wissen und Gewissen zu erfüllen, mich streng an die Wahrheit zu halten, die Rechte des Bürgers zu achten und zu schützen, über dienstliche Verrichtungen und Wahrnehmungen verschwiegen zu sein und mit ganzer Kraft meine Aufgaben zu erfüllen."
+«Ich schwöre / Ich gelobe, die Verfassung und die Gesetze zu achten, der Regierung des Kantons Schwyz und den Vorgesetzten Gehorsam zu leisten, meine Pflichten ohne Ansehen der Person, unbestechlich, nach bestem Wissen und Gewissen zu erfüllen, mich streng an die Wahrheit zu halten, die Rechte des Bürgers zu achten und zu schützen, über dienstliche Verrichtungen und Wahrnehmungen verschwiegen zu sein und mit ganzer Kraft meine Aufgaben zu erfüllen.»
 
 ###### § 66[^51] Austritt
 
@@ -382,7 +382,7 @@ Uniformstücke und Ausrüstungsgegenstände werden bei Bedarf ersetzt. Veranlass
 
 <sup>1</sup> Beschwerden gegen Angehörige des Polizeikorps sind dem Polizeikommando schriftlich einzureichen.
 
-<sup>2</sup> Der Polizeikommandant oder ein von ihm bestimmter Polizeioffizer nimmt die Beschwerde entgegen und ordnet die notwendigen Massnahmen zu deren Behandlung an. Der Betroffene ist dazu anzuhören.
+<sup>2</sup> Der Polizeikommandant oder ein von ihm bestimmter Polizeioffizier nimmt die Beschwerde entgegen und ordnet die notwendigen Massnahmen zu deren Behandlung an. Der Betroffene ist dazu anzuhören.
 
 ###### § 73[^56] Erledigung
 
@@ -408,7 +408,7 @@ Mit dem Inkrafttreten dieses Erlasses wird das Dienstreglement für das Polizeik
 
 Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2001 in Kraft.[^59]
 
-[^1]: GS 20-22 mit Änderungen vom 14. Oktober 2003 (GS 20-426), vom 24. August 2004 (GS 20-581), vom 21. August 2007 (GS 21-140), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131t) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 20-22 mit Änderungen vom 14. Oktober 2003 (GS 20-426), vom 24. August 2004 (GS 20-581), vom 21. August 2007 (GS 21-140), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131t), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 10. November 2020 (VOSta, GS 26-25h).
 [^2]: SRSZ 520.110.
 [^3]: Bst. a in der Fassung vom 21. August 2007.
 [^4]: Fassung vom 21. August 2007.
@@ -428,7 +428,7 @@ Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2001 i
 [^18]: SRSZ 520.110.
 [^19]: Aufgehoben am 21. August 2007.
 [^20]: Fassung vom 21. August 2007; bisherige Abs. 2 und 3 aufgehoben.
-[^21]: Neu eingefügt am 7. Dezember 2010.
+[^21]: Fassung vom 10. November 2020.
 [^22]: Fassung vom 21. August 2007; bisherige Abschnittstitel D bis G aufgehoben.
 [^23]: Fassung vom 21. August 2007.
 [^24]: Aufgehoben am 21. August 2007.
@@ -455,7 +455,7 @@ Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2001 i
 [^45]: Neu eingefügt am 7. Dezember 2010.
 [^46]: Fassung vom 21. August 2007.
 [^47]: Fassung vom 21. August 2007.
-[^48]: Abs. 1 in der Fassung vom 21. August 2007 und Abs. 2 und 3 in der Fassung vom 7. Dezember 2010.
+[^48]: Abs. 1 in der Fassung vom 21. August 2007; Abs. 3 in der Fassung vom 7. Dezember 2010; Abs. 2 in der Fassung vom 10. November 2020.
 [^49]: Fassung vom 21. August 2007.
 [^50]: Abs. 1 Bst. d in der Fassung vom 24. August 2004.
 [^51]: Abs. 2 neu eingefügt am 14. Oktober 2003.
@@ -466,4 +466,4 @@ Dieses Reglement wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2001 i
 [^56]: Abs. 1 in der Fassung vom 21. August 2007.
 [^57]: Fassung vom 21. August 2007.
 [^58]: GS 4-731.
-[^59]: Am 1. Januar 2001 (Abl 2001 157) in Kraft getreten. Änderungen vom 14. Oktober 2003 sind am 1. April 2004 (Abl 2003 1666), vom 24. August 2004 am 1. September 2004 (Abl 2004 1499), vom 21. August 2007 am 1. September 2007 (Abl 2007 1568), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^59]: Am 1. Januar 2001 (Abl 2001 157) in Kraft getreten. Änderungen vom 14. Oktober 2003 am 1. April 2004 (Abl 2003 1666), vom 24. August 2004 am 1. September 2004 (Abl 2004 1499), vom 21. August 2007 am 1. September 2007 (Abl 2007 1568), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 10. November 2020 am 1. Januar 2021 (Abl 2020 2850) in Kraft getreten.
