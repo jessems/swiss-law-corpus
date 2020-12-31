@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.111"
 title: "Verordnung über die Stimmkreise"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/129074/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192524/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22985"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Stimmkreise (SKV)
-vom 04.09.2013 (Stand 01.01.2018)
+vom 04.09.2013 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 Absatz 2 des Gesetzes vom 5. Juni 2012 über die politischen Rechte (PRG)1),
@@ -33,23 +33,28 @@ je einen Stimmkreis:
 a*
 b
 c
-d
+d*
 e
 f*
 g
 h
 
-1)
-
 …
 die Gemeinden Wald (BE) und Niedermuhlern (Verwaltungskreis BernMittelland) mit Sitz in Wald,
 die Gemeinden Wiggiswil und Deisswil bei Münchenbuchsee (Verwaltungskreis Bern-Mittelland) mit Sitz in Wiggiswil,
-die Gemeinden Mötschwil und Rüti bei Lyssach (Verwaltungskreis Emmental) mit Sitz in Mötschwil,
+…
 die Gemeinden Höchstetten und Hellsau (Verwaltungskreis Emmental) mit
 Sitz in Höchstetten,
 …
 die Gemeinden Büren an der Aare und Meienried (Verwaltungskreis Seeland) mit Sitz in Büren,
 die Gemeinden Münchenwiler und Clavaleyres (Verwaltungskreis BernMittelland) mit Sitz in Münchenwiler.
+
+Art. 3
+Stimmkreis Eriz
+1
+Von der Gemeinde Horrenbach-Buchen gehört das Gemeindegebiet östlich
+des Zulggrabens, Inner-Horrenbach, zum Stimmkreis Eriz.
+1)
 
 BSG 141.1
 * Änderungstabellen am Schluss des Erlasses
@@ -59,16 +64,11 @@ BSG 141.1
 
 2
 
-Art. 3
-Stimmkreis Eriz
-1
-Von der Gemeinde Horrenbach-Buchen gehört das Gemeindegebiet östlich
-des Zulggrabens, Inner-Horrenbach, zum Stimmkreis Eriz.
 Art. 4
 Regionale Volksabstimmungen
 1
 Für die regionalen Volksabstimmungen nach Artikel 138 Absatz 4 und Artikel
-149 des Gemeindegesetzes vom 16. März 1998 (GG) 1) bildet jede Einwohnerund jede gemischte Gemeinde einen eigenen Stimmkreis.
+149 des Gemeindegesetzes vom 16. März 1998 (GG) 2) bildet jede Einwohnerund jede gemischte Gemeinde einen eigenen Stimmkreis.
 Art. 5
 Aufhebung eines Erlasses
 1
@@ -81,7 +81,7 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 Bern, 4. September 2013
 
-1)
+2)
 
 BSG 170.11
 
@@ -98,19 +98,23 @@ Beschluss
 04.09.2013
 28.10.2015
 22.11.2017
+14.10.2020
 
 Inkrafttreten
 01.01.2014
 01.01.2016
 01.01.2018
+01.01.2021
 
 Element
 Erlass
 Art. 2 Abs. 1, f
 Art. 2 Abs. 1, a
+Art. 2 Abs. 1, d
 
 Änderung
 Erstfassung
+aufgehoben
 aufgehoben
 aufgehoben
 
@@ -118,6 +122,7 @@ BAG-Fundstelle
 13-70
 15-89
 17-063
+20-104
 
 141.111
 
@@ -127,24 +132,29 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 2 Abs. 1, a
+Art. 2 Abs. 1, d
 Art. 2 Abs. 1, f
 
 Beschluss
 04.09.2013
 22.11.2017
+14.10.2020
 28.10.2015
 
 Inkrafttreten
 01.01.2014
 01.01.2018
+01.01.2021
 01.01.2016
 
 Änderung
 Erstfassung
 aufgehoben
 aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 13-70
 17-063
+20-104
 15-89
