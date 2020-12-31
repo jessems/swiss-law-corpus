@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "333.100"
 title: "Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83441/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16894"
 format: "pdf-layout"
 ---
@@ -15,9 +15,9 @@ format: "pdf-layout"
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf Art. 32<sup>quater</sup> der Bundesverfassung,[^3] in Ausführung des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz),[^4] nach Einsicht in Bericht und Vorlage des Regierungsrates,
+in Ausführung des Bundesgesetzes über die gebrannten Wasser vom 21. Juni 1932 (Alkoholgesetz, AlkG)[^3] sowie nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
-beschliesst:
+beschliesst:[^4]
 
 # I. Allgemeines
 
@@ -76,23 +76,17 @@ Der Bewilligungsinhaber oder die von ihm beauftragten Personen sind verpflichtet
 
 ## 2. Öffnungszeiten
 
-###### § 8 Grundsatz
+###### § 8[^5] Grundsatz
 
-Bewilligungspflichtige Betriebe und Anlässe dürfen von 05.00 Uhr bis 24.00 Uhr geöffnet sein.
+Bewilligungspflichtige Betriebe und Anlässe können ohne zeitliche Einschränkung geöffnet sein.
 
-###### § 9 Längere Öffnungszeiten
+###### § 9[^6] Ausnahmen
 
-<sup>1</sup> Die generelle Verlängerung der Öffnungszeit kann bewilligt werden, wenn sich aufgrund der Lage, der Art und des Umfanges des Betriebes sowie der Betriebsführung ergibt, dass die öffentliche Ruhe und Ordnung gewährleistet sind. Sie kann befristet werden.
+Die Öffnungszeiten eines bewilligungspflichtigen Betriebes oder Anlasses können gemäss § 5 Abs. 4 eingeschränkt werden.
 
-<sup>2</sup> Für einzelne Veranstaltungen in Betrieben und für Anlässe kann die Öffnungszeit verlängert werden.
+###### § 10[^7]
 
-###### § 10 Freinächte
-
-Für bestimmte Anlässe können einzelne Freinächte festgelegt werden, die für alle Betriebe der Gemeinde gelten.
-
-###### § 11 Kürzere Öffnungszeiten
-
-Für einen einzelnen Betrieb oder Anlass kann eine kürzere Öffnungszeit verfügt werden, wenn der Schutz der Jugend, die öffentliche Ruhe, Ordnung und Sicherheit dies erfordern.
+###### § 11[^8]
 
 # III. Handel mit alkoholischen Getränken
 
@@ -114,16 +108,17 @@ Für einen einzelnen Betrieb oder Anlass kann eine kürzere Öffnungszeit verfü
 
 <sup>2</sup> Die Höhe der Abgabe bemisst sich nach der Art und Bedeutung des Geschäftsbetriebes.
 
-###### § 14 Massnahmen
+###### § 14[^9] Massnahmen
 
 <sup>1</sup> Die Bewilligung kann entzogen werden wenn:
 
 - a) die Bewilligungsvoraussetzungen nicht mehr erfüllt sind;
 - b) der Betrieb unzumutbare Immissionen verursacht;
 - c) der Bewilligungsinhaber seinen Pflichten gemäss den §§ 3 und 7 nicht oder nicht mehr nachkommt;
-- d) im Betrieb nachweislich und wiederholt mit Drogen gehandelt und damit gegen das Betäubungsmittelgesetz verstossen wird.
+- d) im Betrieb nachweislich und wiederholt mit Drogen gehandelt und damit gegen das Betäubungsmittelgesetz verstossen wird;
+- e) nachweislich und wiederholt Auflagen und Bedingungen nicht eingehalten werden.
 
-<sup>2</sup> In leichten Fällen kann eine Verwarnung oder eine Auflage verfügt werden.
+<sup>2</sup> Vorgängig muss grundsätzlich eine Verwarnung, Auflage oder Bedingung verfügt werden.
 
 # V. Zuständigkeit
 
@@ -131,40 +126,46 @@ Für einen einzelnen Betrieb oder Anlass kann eine kürzere Öffnungszeit verfü
 
 Das zuständige Departement führt die Aufsicht über die Tätigkeit der Bewilligungsbehörden.
 
-###### § 16 Gemeinderat
+###### § 16[^10] Gemeinderat
 
 <sup>1</sup> Soweit weder Bundesrecht noch kantonales Recht ein anderes Organ zuständig erklären, vollzieht der Gemeinderat die Vorschriften über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern.
 
 <sup>2</sup> Er ist insbesondere zuständig für:
 
 - a) die Erteilung und den Entzug der Betriebsbewilligungen sowie der Bewilligung für den Kleinverkauf von gebrannten Wassern;
-- b) die Bewilligung der Freinächte sowie der generellen Verlängerungen der Öffnungszeiten für Betriebe;
+- b) Verwarnungen sowie die Anordnung von Auflagen und Bedingungen bei Betriebsbewilligungen;
 - c) die Festsetzung der jährlichen Abgaben.
 
 <sup>3</sup> Der Gemeindepräsident ist zuständig für:
 
 - a) die Erteilung und den Entzug der Anlassbewilligungen;
-- b) die Bewilligung der einzelnen Verlängerungen für Betriebe und Anlässe.
+- b) Verwarnungen sowie die Anordnung von Auflagen und Bedingungen bei Anlassbewilligungen.
 
 # Vl. Übergangs- und Schlussbestimmungen
 
-###### § 17 Strafandrohung
+###### § 17[^11] Strafbestimmung
 
-Wer ohne Bewilligung eine gastgewerbliche Tätigkeit oder den Kleinhandel mit gebrannten Wassern ausübt; wer ausserhalb der erlaubten Öffnungszeit Gäste bewirtet, deren Anwesenheit duldet oder den Kontrollorganen verheimlicht; wer das Verbot der Abgabe von alkoholischen Getränken gemäss § 3 missachtet; wird mit Busse bestraft.
+<sup>1</sup> Mit Busse wird bestraft, wer:
 
-###### § 18 Übertretung der Öffnungszeit
+- a) ohne Bewilligung eine gastgewerbliche Tätigkeit oder den Kleinhandel mit gebrannten Wassern ausübt;
+- b) gegen Auflagen und Bedingungen einer Bewilligung verstösst oder einer Verwarnung keine Folge leistet;
+- c) das Verbot der Abgabe von alkoholischen Getränken gemäss § 3 missachtet.
 
-<sup>1</sup> Wer sich nach der bewilligten Öffnungszeit als Gast widerrechtlich in einem Gastbetrieb aufhält, wird mit einer Busse von Fr. 20.- bestraft.
+<sup>2</sup> Rechtskräftige Entscheide sind der Bewilligungsbehörde zur Kenntnis zu bringen.
 
-<sup>2</sup> Der Polizeibeamte erhebt die Busse auf der Stelle, wenn der Fehlbare damit einverstanden ist.
+###### § 18[^12]
 
-###### § 19 Vollzug
+###### § 19[^13] Übergangsbestimmung
 
-Der Regierungsrat wird mit dem Vollzug beauftragt.
+Mit Inkrafttreten der Änderungen vom 27. Mai 2020:
+
+- a) behalten rechtskräftig erteilte Betriebs- und Anlassbewilligungen sowie altrechtlich angeordnete Auflagen und Bedingungen über kürzere Öffnungszeiten ihre Gültigkeit;
+- b) werden sämtliche Verlängerungsbewilligungen aufgehoben;
+- c) werden alle hängigen Verfahren, vorbehältlich § 17, nach dem neuen Recht beurteilt.
 
 ###### § 20 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom 14. Mai 1987[^5] wird wie folgt geändert:
+<sup>1</sup> Die Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom 14. Mai 1987[^14] wird wie folgt geändert:
 
 § 3 Abs. 2 wird aufgehoben.
 
@@ -175,29 +176,38 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 <sup>2</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden kantonalen Erlasse aufgehoben, insbesondere
 
-- a) das Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 1. März 1974;[^6]
-- b) das Gesetz über die Abschaffung der Bedürfnisklausel vom 16. März 1995;[^7]
-- c) der Beschluss des Kantonsrates über den Kleinverkauf gebrannter Wasser durch ausserkantonale Firmen vom 22. November 1900;[^8]
-- d) der Vollziehungsbeschluss betreffend Ausstellung von Patenten für den Kleinverkauf gebrannter Wasser an ausserkantonale Firmen vom 28. Dezember 1900;[^9]
-- e) die Verordnung über das Tanzen und Maskengehen vom 14. Dezember 1971.[^10]
+- a) das Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 1. März 1974;[^15]
+- b) das Gesetz über die Abschaffung der Bedürfnisklausel vom 16. März 1995;[^16]
+- c) der Beschluss des Kantonsrates über den Kleinverkauf gebrannter Wasser durch ausserkantonale Firmen vom 22. November 1900;[^17]
+- d) der Vollziehungsbeschluss betreffend Ausstellung von Patenten für den Kleinverkauf gebrannter Wasser an ausserkantonale Firmen vom 28. Dezember 1900;[^18]
+- e) die Verordnung über das Tanzen und Maskengehen vom 14. Dezember 1971.[^19]
 
-###### § 21[^11] Referendum, Publikation, Inkrafttreten
+###### § 21[^20] Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^12]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^21]
 
-[^1]: Abl 1997 1447 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Abl 1997 1447 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 27. Mai 2020 (GS 26-16).
 [^2]: Angenommen in der Volksabstimmung vom 7. Dezember 1997 mit 14 736 Ja gegen 10 487 Nein (Abl 1997 1829).
-[^3]: SR 101.
-[^4]: SR 680.
-[^5]: SRSZ 111.110.
-[^6]: GS 16-387.
-[^7]: GS 16-603, 16-787, 17-444.
-[^8]: GS 3-414.
-[^9]: GS 3-415, 4-373.
-[^10]: GS 16-97.
-[^11]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-[^12]: §§ 6 und 7 am 1. Januar 1998 (Abl 1998 8) und §§ 1 bis 5 und 8 bis 21 am 1. Januar 1999 (Abl 1998 1099); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^3]: SR 680.
+[^4]: Ingress in der Fassung vom 27. Mai 2020.
+[^5]: Fassung vom 27. Mai 2020.
+[^6]: Überschrift, Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 27. Mai 2020.
+[^7]: Aufgehoben am 27. Mai 2020.
+[^8]: Aufgehoben am 27. Mai 2020.
+[^9]: Abs. 1 Bst. e neu eingefügt am und Abs. 2 in der Fassung vom 27. Mai 2020.
+[^10]: Abs. 2 Bst. b und Abs. 3 Bst. b in der Fassung vom 27. Mai 2020.
+[^11]: Überschrift, Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 27. Mai 2020.
+[^12]: Aufgehoben am 27. Mai 2020.
+[^13]: Überschrift und Abs. 1 in der Fassung vom 27. Mai 2020.
+[^14]: SRSZ 111.110.
+[^15]: GS 16-387.
+[^16]: GS 16-603, 16-787, 17-444.
+[^17]: GS 3-414.
+[^18]: GS 3-415, 4-373.
+[^19]: GS 16-97.
+[^20]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^21]: §§ 6 und 7 am 1. Januar 1998 (Abl 1998 8) und §§ 1 bis 5 und 8 bis 21 am 1. Januar 1999 (Abl 1998 1099); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 27. Mai 2020 am 1. Januar 2021 (Abl 2020 2274) in Kraft getreten.
