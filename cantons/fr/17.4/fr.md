@@ -1,17 +1,17 @@
 ---
 jurisdiction: "FR"
 number: "17.4"
-title: "Gesetz über den E-Government-Schalter des Staates"
+title: "Gesetz über den E-Government-Schalter des Staates --> 184.1"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/191046/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6662"
 format: "pdf"
 ---
 
 17.4
 Loi sur le guichet de cyberadministration de l'Etat (LGCyb)
-du 02.11.2016 (version entrée en vigueur le 01.01.2017)
+du 02.11.2016 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 Vu le message 2016-CE-41 du Conseil d'Etat du 30 août 2016;
@@ -95,9 +95,8 @@ Guichet de cyberadministration de l'Etat – L
 Art. 5
 Communes
 1
-Les communes (y compris les établissements communaux, les associations
-de communes et les agglomérations) participent aux solutions informatiques
-de la cyberadministration conformément aux dispositions de l'article 20.
+Les communes (y compris les établissements communaux et les associations
+de communes) participent aux solutions informatiques de la cyberadministration, conformément aux dispositions de l'article 20.
 2
 Sur la base d'une convention de droit administratif passée avec l'Etat, elles
 peuvent également offrir leurs propres prestations par le biais du guichet virtuel. La convention définit en particulier la participation de la commune aux
@@ -298,7 +297,9 @@ l'archivage.
 Art. 20
 Communes
 1
-Dans toute la mesure du possible, les communes (y compris les établissements communaux, les associations de communes et les agglomérations) utilisent, pour fournir leurs propres prestations informatiques, les mêmes solutions techniques que l'Etat.
+Dans toute la mesure du possible, les communes (y compris les établissements communaux et les associations de communes) utilisent, pour fournir
+leurs propres prestations informatiques, les mêmes solutions techniques que
+l'Etat.
 2
 L'Etat et les communes règlent par des conventions de droit administratif les
 questions liées à la création et à l'exploitation des solutions mutualisées, dans
@@ -374,38 +375,58 @@ Adoption
 Elément touché
 
 02.11.2016
+21.08.2020
+21.08.2020
 
 Acte
+Art. 5 al. 1
+Art. 20 al. 1
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Entrée en
 vigueur
 01.01.2017
+01.01.2021
+01.01.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2017
+01.01.2021
+01.01.2021
 
 Source (ROF depuis 2002)
 
 2016_138
+2020_098
+2020_098
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 5 al. 1
+Art. 20 al. 1
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Adoption
 02.11.2016
+21.08.2020
+21.08.2020
 
 9
 
 2016_138
+2020_098
+2020_098
