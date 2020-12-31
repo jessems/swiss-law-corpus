@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "312.000"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2015-04-26"
-source: "https://ai.clex.ch/api/de/texts_of_law/312.000/versions/1500/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/312.000/versions/1846/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/719"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung
 
 (EG StPO)
 
-vom 26.04.2009 (Stand 26.04.2015)
+vom 26.04.2009 (Stand 01.01.2021)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>1</sup> Der Staatsanwalt[^1] leitet das Vorverfahren, führt die Untersuchung durch und erhebt Anklage und vertritt diese gegebenenfalls (Art. 12 lit. b StPO).
 
-<sup>2</sup> Er kann Untersuchungsbeamte mit Einvernahmen und Beweiserhebungen beauftragen (Art. 142 Abs. 1 und Art. 311 Abs. 1 StPO) sowie die Einvernahmen von Zeugen an Angehörige der Kantonspolizei delegieren (Art. 142 Abs. 2 StPO).
+<sup>2</sup> Er kann Untersuchungsbeamte mit Einvernahmen (Art. 142 Abs. 1 StPO), Beweiserhebungen (Art. 311 Abs. 1 StPO) und dem Erlass von Strafbefehlen beauftragen sowie die Einvernahmen von Zeugen an Angehörige der Kantonspolizei delegieren (Art. 142 Abs. 2 StPO). \*
 
 <sup>3</sup> Der Staatsanwalt ist ferner zuständig für die interkantonale und die internationale Rechtshilfe in Strafsachen.
 
@@ -55,7 +55,23 @@ beschliesst:
 
 <sup>1</sup> Die Standeskommission wählt den Staatsanwalt und dessen Stellvertreter in der erforderlichen Anzahl (Art. 14 Abs. 2 StPO).
 
-<sup>2</sup> Sie ist Aufsichtsinstanz über die Strafverfolgungsbehörden, enthält sich aber Einwirkungen auf die Gestaltung hängiger Verfahren.
+<sup>2</sup> Sie führt die Aufsicht über die Strafverfolgungsbehörden. Diese umfasst: \*
+
+- a) \* die organisatorischen, administrativen und personellen Belange;
+- b) \* die Abwicklung der Fälle (Geschäftsführung), ausgenommen die Rechtsanwendung im konkreten Einzelfall;
+- c) \* die Beurteilung von Aufsichtsbeschwerden, soweit die eidgenössischen Strafprozessvorschriften keine andere Zuständigkeit vorsehen.
+
+<sup>3</sup> Sie hat zur Wahrnehmung ihrer Aufgabe ein Einsichts- und Auskunftsrecht, und sie kann Weisungen erteilen. In Verfahrensakten kann sie nur Einsicht nehmen, wenn dies für die Beurteilung einer Aufsichtsbeschwerde erforderlich ist oder das Verfahren rechtskräftig abgeschlossen ist. \*
+
+###### Art. 7a \* Fachkommission
+
+<sup>1</sup> Der Grosse Rat wählt eine unabhängige Fachkommission, bestehend aus drei Mitgliedern mit Fachkenntnissen im Straf- und Strafprozessrecht.
+
+<sup>2</sup> Die Kommission führt im Auftrag der Standeskommission fachliche Abklärungen bei den Strafverfolgungsbehörden durch. Der Grosse Rat kann die Standeskommission zur Erteilung solcher Aufträge verpflichten; die Standeskommission berichtet in diesem Fall dem Grossen Rat über die Ergebnisse in geeigneter Form, beispielsweise mittels einer anonymisierten Fassung des Berichts der Fachkommission.
+
+<sup>3</sup> Für die Erfüllung dieser Aufträge steht der Kommission gegenüber den Strafverfolgungsbehörden ein Auskunftsrecht und ein Einsichtsrecht in die Akten zu.
+
+<sup>4</sup> Die Kommission erstattet der Standeskommission jährlich Bericht und kann Anträge stellen. Für aufsichtsrechtliche Massnahmen bleibt die Standeskommission zuständig.
 
 ###### Art. 8 Zwangsmassnahmengericht
 
@@ -133,12 +149,26 @@ cGS -
 |---|---|---|---|---|
 | 26.04.2009 | 01.01.2011 | Erlass | Erstfassung | - |
 | 26.04.2015 | 26.04.2015 | Art. 19 Abs. 2 | geändert | - |
+| 28.04.2019 | 01.01.2021 | Art. 6 Abs. 2 | geändert | 2020-28 |
+| 28.04.2019 | 01.01.2021 | Art. 7 Abs. 2 | geändert | 2020-28 |
+| 28.04.2019 | 01.01.2021 | Art. 7 Abs. 2, a) | eingefügt | 2020-28 |
+| 28.04.2019 | 01.01.2021 | Art. 7 Abs. 2, b) | eingefügt | 2020-28 |
+| 28.04.2019 | 01.01.2021 | Art. 7 Abs. 2, c) | eingefügt | 2020-28 |
+| 28.04.2019 | 01.01.2021 | Art. 7 Abs. 3 | eingefügt | 2020-28 |
+| 28.04.2019 | 01.01.2021 | Art. 7a | eingefügt | 2020-28 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 26.04.2009 | 01.01.2011 | Erstfassung | - |
+| Art. 6 Abs. 2 | 28.04.2019 | 01.01.2021 | geändert | 2020-28 |
+| Art. 7 Abs. 2 | 28.04.2019 | 01.01.2021 | geändert | 2020-28 |
+| Art. 7 Abs. 2, a) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
+| Art. 7 Abs. 2, b) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
+| Art. 7 Abs. 2, c) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
+| Art. 7 Abs. 3 | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
+| Art. 7a | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
 | Art. 19 Abs. 2 | 26.04.2015 | 26.04.2015 | geändert | - |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
