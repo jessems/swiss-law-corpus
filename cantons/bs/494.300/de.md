@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "494.300"
 title: "Kulturfördergesetz"
 lang: "de"
-version: "2014-01-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/494.300/versions/2839/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/494.300/versions/5121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4707"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kulturfördergesetz
 
-Vom 21. Oktober 2009 (Stand 26. Januar 2014)
+Vom 21. Oktober 2009 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### § 2 Leitlinien und Rahmenbedingungen
 
-<sup>1</sup> Der Kanton fördert ein vielfältiges und qualitativ hochwertiges Kulturschaffen und Kulturangebot.
+<sup>1</sup> Der Kanton fördert ein vielfältiges und qualitativ hochwertiges Kulturschaffen und Kulturangebot. Er fördert inklusive Angebote. \*
 
 <sup>2</sup> Er setzt sich für gute Rahmenbedingungen für das Kulturschaffen und Kulturangebot ein.
 
@@ -148,12 +148,14 @@ KB 24.10.2009
 | 10.04.2013 | 08.06.2013 | § 2 Abs. 7 | eingefügt | - |
 | 10.04.2013 | 08.06.2013 | § 6 Abs. 3 | eingefügt | - |
 | 11.12.2013 | 26.01.2014 | § 4 Abs. 1, lit. a) | geändert | - |
+| 18.09.2019 | 01.01.2021 | § 2 Abs. 1 | geändert | KB 19.10.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.10.2009 | 01.01.2010 | Erstfassung | KB 24.10.2009 |
+| § 2 Abs. 1 | 18.09.2019 | 01.01.2021 | geändert | KB 19.10.2019 |
 | § 2 Abs. 7 | 10.04.2013 | 08.06.2013 | eingefügt | - |
 | § 4 Abs. 1, lit. a) | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 6 Abs. 3 | 10.04.2013 | 08.06.2013 | eingefügt | - |
