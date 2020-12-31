@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/44310/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192730/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zum Gesetz über die
 Familienzulagen (ABzKFZG)
-Vom 28. Oktober 2008 (Stand 1. Januar 2020)
+Vom 28. Oktober 2008 (Stand 1. Januar 2021)
 
 Von der Regierung erlassen am 28. Oktober 2008
 
@@ -216,7 +216,8 @@ Verzugszinsen auf Beiträgen.
 2
 Die Bewertung der Aktiven und Passiven richtet sich nach den für die AHV-Ausgleichskassen geltenden Richtlinien.
 3
-Die Ausgleichsabgabe beträgt 0.1 Prozent der beitragspflichtigen Lohnsummen respektive der gemäss Artikel 16 Absatz 4 FamZG plafonierten AHV-beitragspflichtigen Einkommen. *
+Die Ausgleichsabgabe beträgt 0.12 Prozent der beitragspflichtigen Lohnsummen
+respektive der gemäss Artikel 16 Absatz 4 FamZG plafonierten AHV-beitragspflichtigen Einkommen. *
 
 4. Rechtspflege
 Art. 16
@@ -274,6 +275,7 @@ Beschluss
 22.04.2014
 24.10.2017
 12.11.2019
+27.10.2020
 
 Inkrafttreten
 01.01.2009
@@ -290,6 +292,7 @@ Inkrafttreten
 01.01.2015
 01.01.2018
 01.01.2020
+01.01.2021
 
 Element
 Erlass
@@ -304,6 +307,7 @@ Art. 15 Abs. 3
 Art. 18
 Art. 13 Abs. 1
 Art. 13 Abs. 2
+Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
 
@@ -322,10 +326,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2017-036
 2019-023
+2020-045
 
 7
 
@@ -343,6 +349,7 @@ Art. 11
 Art. 13 Abs. 1
 Art. 13 Abs. 2
 Art. 14
+Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 3
@@ -364,6 +371,7 @@ Beschluss
 18.12.2012
 24.10.2017
 12.11.2019
+27.10.2020
 18.12.2012
 
 Inkrafttreten
@@ -380,6 +388,7 @@ Inkrafttreten
 01.01.2013
 01.01.2018
 01.01.2020
+01.01.2021
 01.01.2013
 
 Änderung
@@ -396,9 +405,11 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 
 AGS Fundstelle
 2017-036
 2019-023
+2020-045
 -
