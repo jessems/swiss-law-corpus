@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.115"
 title: "Reglement über die Versicherungsprämien und die Präventions- und Interventionsbeiträge"
 lang: "de"
-version: "2020-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/350.115/versions/2505/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/350.115/versions/2830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2702"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Versicherungsprämien und die Präventions- und Interventionsbeiträge \*
 
-Vom 18.02.2015 (Stand 01.01.2020)
+Vom 18.02.2015 (Stand 01.01.2021)
 
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 
@@ -34,6 +34,8 @@ beschliesst:
 <sup>5</sup> Der lndex der Versicherungswerte für das Jahr 2019 beträgt 137 Punkte. \*
 
 <sup>6</sup> Der lndex der Versicherungswerte für das Jahr 2020 beträgt 137 Punkte. \*
+
+<sup>7</sup> Der lndex der Versicherungswerte für das Jahr 2021 beträgt 137 Punkte. \*
 
 # 1 Gebäude-Feuer- und Gebäude-Elementarschadenversicherung, Tarifsätze (Versicherungsprämie, Präventions- und Interventionsbeitrag) je CHF 1'000 Versicherungswert \*
 
@@ -93,7 +95,7 @@ beschliesst:
 
 ###### § 6 Grundstückversicherung
 
-<sup>1<sup>bis</sup></sup> Der Index der Prämien für das Jahr 2020 beträgt 137 Punkte. \*
+<sup>1<sup>bis</sup></sup> Der Index der Prämien für das Jahr 2021 beträgt 137 Punkte. \*
 
 <sup>1</sup> Die Prämien der Grundstückversicherung betragen:
 
@@ -156,6 +158,8 @@ GS 2015.020
 | 19.09.2018 | 01.01.2019 | § 6 Abs. 1, Bst. a. | geändert | GS 2018.086 |
 | 23.09.2019 | 01.01.2020 | § 1 Abs. 6 | eingefügt | GS 2019.064 |
 | 23.09.2019 | 01.01.2020 | § 6 Abs. 1<sup>bis</sup> | geändert | GS 2019.064 |
+| 16.09.2020 | 01.01.2021 | § 1 Abs. 7 | eingefügt | GS 2020.106 |
+| 16.09.2020 | 01.01.2021 | § 6 Abs. 1<sup>bis</sup> | geändert | GS 2020.106 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -169,6 +173,7 @@ GS 2015.020
 | § 1 Abs. 5 | 20.09.2017 | 01.01.2018 | eingefügt | GS 2017.090 |
 | § 1 Abs. 5 | 19.09.2018 | 01.01.2019 | geändert | GS 2018.086 |
 | § 1 Abs. 6 | 23.09.2019 | 01.01.2020 | eingefügt | GS 2019.064 |
+| § 1 Abs. 7 | 16.09.2020 | 01.01.2021 | eingefügt | GS 2020.106 |
 | Titel 1 | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
 | § 2 | 20.09.2017 | 01.01.2018 | Titel geändert | GS 2017.090 |
 | § 2 Abs. 2 | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
@@ -176,6 +181,7 @@ GS 2015.020
 | § 6 Abs. 1<sup>bis</sup> | 20.09.2017 | 01.01.2018 | eingefügt | GS 2017.090 |
 | § 6 Abs. 1<sup>bis</sup> | 19.09.2018 | 01.01.2019 | geändert | GS 2018.086 |
 | § 6 Abs. 1<sup>bis</sup> | 23.09.2019 | 01.01.2020 | geändert | GS 2019.064 |
+| § 6 Abs. 1<sup>bis</sup> | 16.09.2020 | 01.01.2021 | geändert | GS 2020.106 |
 | § 6 Abs. 1, Bst. a. | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
 | § 6 Abs. 1, Bst. a. | 19.09.2018 | 01.01.2019 | geändert | GS 2018.086 |
 | § 6 Abs. 1, Bst. b. | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
