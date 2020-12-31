@@ -3,454 +3,1292 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.3/versions/3005/show_as_json"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
-format: "lexwork"
+format: "pdf"
 ---
+
+Gesetzessammlung des Kantons St.Gallen
 
 141.3
 
-Geschäftsreglement der Regierung und der Staatskanzlei\*
-
-(GeschR)
-
-vom 07.12.1951 (Stand 01.11.2020)
+Geschäftsreglement der Regierung und der Staatskanzlei*
+vom 7. Dezember 1951 (Stand 1. Januar 2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
+verordnen:1
 
-\*
+I. Landammann
+Art. 1*
 
-verordnen:[^1]
+…
 
-# (1.) I. Landammann
+Art. 2*
 
-###### Art. 1\* …
+…
 
-###### Art. 2\* …
+Art. 3*
 
-###### Art. 3\* …
+…
 
-# (2.) II. Regierung\*
+II. Regierung*
+Art. 4*
 
-###### Art. 4\* …
+…
 
-###### Art. 5\* …
+Art. 5*
 
-###### Art. 6\* …
+…
 
-###### Art. 7\* …
+Art. 6*
 
-###### Art. 8\* …
+…
 
-###### Art. 9\* …
+Art. 7*
 
-###### Art. 10\* …
+…
 
-###### Art. 11\* …
+Art. 8*
 
-###### Art. 12\* …
+…
 
-###### Art. 13\* …
+Art. 9*
 
-###### Art. 14\* …
+…
 
-###### Art. 15\* …
+Art. 10*
 
-###### Art. 16\* …
+…
 
-###### Art. 17\* …
+Art. 11*
 
-###### Art. 18\* …
+…
 
-###### Art. 19\* …
+1
 
-# (3.) III. Departemente
+(1.)
 
-###### Art. 20\* Zahl und Bezeichnung der Departemente
+(2.)
 
-<sup>1</sup> Zur Vorbereitung der Geschäfte der Regierung und zur selbständigen Erledigung der ihnen durch die Gesetzgebung oder durch besondere Delegation der Regierung übertragenen Aufgaben bestehen die folgenden Departemente:
-
-- a) Volkswirtschaftsdepartement;
-- b) Departement des Innern;
-- c) Bildungsdepartement;
-- d) …
-- e) Finanzdepartement;
-- f) Baudepartement;
-- g) Sicherheits- und Justizdepartement;
-- h) Gesundheitsdepartement.
-
-###### Art. 21\* Volkswirtschaftsdepartement
-
-<sup>1</sup> In den Geschäftskreis des Volkswirtschaftsdepartementes fallen:
-
-- a) Förderung der Landwirtschaft (insbesondere landwirtschaftliche Bildung, Massnahmen zur Erhaltung des bäuerlichen Grundbesitzes, Pächterschutz, landwirtschaftliche Liegenschaftsvermittlung, Pflanzenbau, Tierzucht, Milchwirtschaft, Alpwirtschaft, Hagel- und Viehversicherung);
-- b) Forstwirtschaft;
-- b<sup>bis</sup>) Natur- und Landschaftsschutz;
-- b<sup>ter</sup>) Jagd- und Fischerei;
-- c) Meliorationen;
-- c<sup>bis</sup>) …
-- c<sup>ter</sup>) Gewerbepolizei (insbesondere Reisendengewerbe[^2], Preisbekanntgabe[^3], Aufsicht über das Kinogewerbe, Ruhetag und Ladenöffnung);
-- c<sup>quater</sup>) Arbeitnehmerschutz, Arbeitsrecht, Einigungsamt;
-- c<sup>quinquies</sup>) Arbeitslosenversicherung und -fürsorge, Arbeitsvermittlung;
-- d) Förderung von Handel, Gewerbe, Industrie und Verkehr, wirtschaftlicher Grenzverkehr, Luftverkehr;
-- e) …
-- f) Gastwirtschaften, Kleinhandel mit gebrannten Wassern;
-- g) Mass und Gewicht;
-- h) Marktordnung;
-- i) …
-- k) Konsulate;
-- l) Statistik;
-- m)\* Konsumkredit;[^4]
-- n)\* Geldspielgesetzgebung.
-
-###### Art. 22\* Departement des Innern
-
-<sup>1</sup> In den Geschäftsbereich des Departementes des Innern fallen:
-
-- a)\* Behandlung von Beschwerden im Zusammenhang mit der Ausübung von politischen Rechten;
-- b) Aufsicht über den gesetzmässigen Bestand der Behörden (mit Ausnahme der Behörden der Schulgemeinden sowie der Organe der Zivil- und Strafrechtspflege);
-- c) Aufsicht über die politischen Gemeinden und die Spezialgemeinden, soweit nicht andere Departemente zuständig sind;
-- c<sup>bis</sup>) Änderungen im Bestand der Gemeinden;
-- c<sup>ter</sup>) Vollzug der Gesetzgebung über den Finanzausgleich;
-- d) …
-- d<sup>bis</sup>) Amtsnotariat, Handelsregister, Grundbuchwesen, Vormundschafts- und Kindesrecht, kantonale Gesetzgebung und administrative Anwendung des Schuldbetreibungs- und Konkursrechts;
-- e) konfessionelle Angelegenheiten;
-- f) Begräbniswesen;
-- g) Bürgerrecht und Zivilstand;
-- g<sup>bis</sup>) Pflegekinderwesen;
-- g<sup>ter</sup>) Einrichtungen für Menschen mit Behinderung (ohne Sonderschulen);
-- g<sup>quater</sup>) Betagten- und Pflegeheime;
-- g<sup>quinquies</sup>) gemischte Einrichtungen nach dem Sozialhilfegesetz;
-- g<sup>sexies</sup>)\* Adoption und Herkunftssuche;
-- h) Sozialhilfe, soweit nicht andere Departemente zuständig sind;
-- i) Sozialversicherungen, soweit nicht andere Departemente zuständig sind;
-- i<sup>bis</sup>) Gleichstellung von Mann und Frau;
-- i<sup>ter</sup>) Integrationsförderung;
-- k) Staats- und Stiftsarchiv sowie Bibliotheken;
-- l)\* Kulturförderung und Kulturerbe einschliesslich Denkmalpflege und Archäologie;
-- l<sup>bis</sup>) Lotteriefonds-Beitragswesen;
-- m) Amtsbürgschaftsgenossenschaften;
-- n) …
-- n<sup>bis</sup>) …
-- o) …
-- p) …
-- q) …
-- r) …
-- s) …
-- t) …
-
-###### Art. 23\* Bildungsdepartement
-
-<sup>1</sup> In den Geschäftskreis des Bildungsdepartementes fallen:
-
-- a) die Schulen aller Stufen (mit Ausnahme der Verkehrsschule und der landwirtschaftlichen Schulen);
-- b) Aufsicht über den gesetzmässigen Bestand der Schulbehörden;
-- c) Fachaufsicht über die politischen Gemeinden und die Schulgemeinden beim Vollzug der Gesetzgebung über die Volksschule;
-- d) Lehrlingswesen und Berufsberatung;
-- e) …
-- f) …
-- g) …
-- h) Förderung von Turnen, Sport und Vorunterricht.
-
-###### Art. 23<sup>bis</sup>\* …
-
-###### Art. 24\* Finanzdepartement
-
-<sup>1</sup> In den Geschäftskreis des Finanzdepartementes fallen:
-
-- a) Leitung und Beaufsichtigung des Kassen- und Rechnungswesens der allgemeinen Staatsverwaltung und der Spezialverwaltungen;
-- b) Erhebung der Staatseinkünfte, soweit sie nicht andern Departementen übertragen ist;
-- c) Steuern;
-- d) Verwaltung der Staatsgüter (soweit sie nicht andern Departementen unterstellt sind), der Kapitalanlagen der allgemeinen Staatsverwaltung, der Staatsfonde und der Spezialverwaltungen sowie der Staatsschulden;
-- e) Salzverwaltung, Stempelverwaltung;
-- f)\* Durchführung der Grundstückschätzung;
-- g) Personalamt, Versicherungen für das Staatspersonal;
-- g<sup>bis</sup>) Aufsicht über berufliche Vorsorge und Stiftungen;
-- h) …
-- i) Kantonshilfskasse;
-- k) Aufsicht über die Kantonalbank;
-- l)\* …
-- m) …
-
-###### Art. 25\* Baudepartement
-
-<sup>1</sup> In den Geschäftskreis des Baudepartementes fallen:
-
-- a) öffentliche Strassen;
-- a<sup>bis</sup>) Orts-, Regional- und kantonale Planung;
-- a<sup>ter</sup>) …
-- a<sup>quater</sup>) Geoinformation und Vermessung;
-- b) Baupolizei;
-- c) Wasserpolizei, Flusskorrektionen und Wildbachverbauungen;
-- d) Wasserrecht;
-- d<sup>bis</sup>) Umweltschutz, einschliesslich Gewässerschutz;
-- e)\* Immobilienmanagement;
-- f) Eisenbahnen, Seilbahnen und Skilifte (Konzessionen, Bauvorlagen usw.);
-- g) Verwaltung des Strandbodens an den Seeufern;
-- h) Bau und Unterhalt von Schifffahrtsanlagen;
-- i) Badanstalten in Bad Ragaz und Pfäfers;
-- k) Bergbau;
-- l) Arbeitsbeschaffung;
-- m) Enteignungen zugunsten des Kantons, öffentliches Beschaffungswesen;
-- n) Energieversorung und -nutzung;
-- o)\* Bau und Unterhalt von Flugplätzen;
-- p)\* Abschluss und Vollzug der Grundbuchgeschäfte für die Regierung und die Departemente im Bereich des Finanz- und Verwaltungsvermögens.
-
-###### Art. 26\* Sicherheits- und Justizdepartement
-
-<sup>1</sup> In den Geschäftskreis des Sicherheits- und Justizdepartementes fallen:
-
-- a) Aufsicht über den gesetzmässigen Bestand der mit der Zivil- und Strafrechtspflege betrauten Behörden und Beamten;
-- a<sup>bis</sup>) …
-- b) kantonale Gesetzgebung und administrative Anwendung: des Zivilrechts, soweit nicht andere Departemente zuständig sind; des Strafrechts; des Zivil- und Strafprozessrechts; des Enteignungsrechts (mit Ausnahme der Enteignungen zugunsten des Staates);
-- b<sup>bis</sup>) kantonale Gesetzgebung der Verwaltungsrechtspflege;
-- c) kantonale Gesetzgebung des Verantwortlichkeitsrechts;
-- d)\* Polizeikorps, Ordnungs- und Sicherheitspolizei (insbesondere Aufsicht über die Handhabung der Polizei in den Gemeinden, Vollzug des eidgenössischen Waffenrechts);
-- d<sup>bis</sup>) Koordination des Bevölkerungsschutzes;
-- d<sup>ter</sup>) Militärverwaltung und Wehrpflichtersatzabgabe;
-- d<sup>quater</sup>) Zivilschutz und Kulturgüterschutz;
-- e) Niederlassung, Reise- und Identitätspapiere für Schweizer Bürger;
-- e<sup>bis</sup>) kantonale Aufgaben im Ausländer- und Asylrecht;
-- e<sup>ter</sup>) Sozialhilfe für Asylsuchende und vorläufig Aufgenommene, ausgenommen finanzielle Sozialhilfe nach kantonalem Recht für vorläufig Aufgenommene;
-- e<sup>quater</sup>) Nothilfe für illegal anwesende Personen;
-- f) Motorfahrzeug- und Fahrradverkehr;
-- g) Schifffahrt und Hafenverwaltung;
-- h) …
-- h<sup>bis</sup>) Entschädigungen und Genugtuung nach Opferhilfegesetz;
-- h<sup>ter</sup>) unentgeltliche Rechtspflege vor Verwaltungsbehörden;
-- i) Justizvollzug (Straf- und Massnahmenvollzug, Vollzugseinrichtungen und Gefängnisse, Bewährungshilfe);
-- k) …
-- l)\* kantonale Gebäudeversicherung, Feuerschutz und Feuerwehrwesen.
-
-###### Art. 26<sup>bis</sup>\* Gesundheitsdepartement
-
-<sup>1</sup> In den Geschäftskreis des Gesundheitsdepartementes fallen:
-
-- a) Spitäler, psychiatrische Kliniken und stationäre Einrichtungen der Suchthilfe;
-- b) Kantonsapotheke, Zentrum für Labormedizin;
-- c) medizinische Berufe und andere Berufe der Gesundheitspflege;
-- d) …
-- d<sup>bis</sup>) medizinische Laboratorien und medizinische Institute;
-- d<sup>ter</sup>) Rettungs- und Transportdienste;
-- e) Hilfe und Pflege zu Hause;
-- f) Gesundheitsvorsorge;
-- f<sup>bis</sup>) Verhütung und Bekämpfung des Alkoholmissbrauchs;
-- g) Schularzt- und Schulzahnarztdienst;
-- h) Massnahmen gegen übertragbare Krankheiten;
-- i) Vorkehren gegen Gesundheitsschädigungen;
-- i<sup>bis</sup>) Veterinärwesen;
-- i<sup>ter</sup>) Tierschutz;
-- i<sup>quater</sup>) Hundepolizei;
-- k) Forschung im Dienst der Gesundheit;
-- l) Heilmittel, Betäubungsmittel und Gifte;
-- m) Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
-- n) Gerichtsmedizin;
-- o) Krankenversicherung.
-
-###### Art. 27\* …
-
-###### Art. 28\* Ergänzende oder abweichende Geschäftsverteilung
-
-<sup>1</sup> Über die Zuweisung von Geschäften, die in Art. 21 bis 27 dieses Erlasses nicht aufgeführt sind, sowie über Zuständigkeitsstreitigkeiten zwischen Departementen entscheidet die Regierung.
-
-<sup>2</sup> Der Regierung steht es jederzeit frei, in Abweichung von vorstehender Geschäftsverteilung zur Vorberatung eines Gegenstandes Ausschüsse aus ihrer Mitte zu bestellen.
-
-###### Art. 29\* …
-
-###### Art. 30\* …
-
-###### Art. 31\* …
-
-###### Art. 32\* …
-
-###### Art. 33\* …
-
-# (4.) IV. Staatskanzlei
-
-###### Art. 34\* Aufgaben a) im Allgemeinen
-
-<sup>1</sup> Die Staatskanzlei unterstützt Regierung und Kantonsrat durch Erledigung der ihr durch Gesetz[^5] sowie ergänzende Anordnungen von Regierung und zuständigen Organen des Kantonsrates übertragenen Aufgaben.
-
-<sup>2</sup> Sie unterstützt den Regierungspräsidenten bei Erfüllung seiner Aufgaben.
-
-###### Art. 35\* b) im Besonderen
-
-<sup>1</sup> Der Staatskanzlei obliegt insbesondere:
-
-- a) die Redaktion der Beschlüsse, Botschaften und Vorlagen der Regierung aufgrund der Departementalanträge;
-- b) die Ausfertigung der Protokolle der Regierungssitzungen;
-- c) die Verbreitung von amtlichen Informationen durch Medienmitteilungen und Medienorientierungen sowie über den Internet-Auftritt des Kantons;
-- d) die Ausfertigung und der Versand der von der Regierung oder vom Regierungspräsidenten ausgehenden Schriftstücke;
-- e) die Herausgabe der Gesetzessammlung, des Amtsblattes, des Staatskalenders und allfälliger weiterer Veröffentlichungen;
-- e<sup>bis</sup>) die Leitung von und die Mitwirkung in Rechtsetzungsvorhaben im Auftrag der Regierung oder nach vereinbartem Leistungsauftrag mit dem zuständigen Departement;
-- e<sup>ter</sup>) die Vorprüfung von Erlassentwürfen der Departemente;
-- e<sup>quater</sup>) Beratung und Wissensvermittlung in Rechtsetzungsfragen;
-- f) die Drucksachen- und Büromaterialverwaltung;
-- f<sup>bis</sup>)\* die fachliche Verantwortung für Einführung, Wartung und Pflege für die elektronische Geschäftsverwaltung von Departementen, Regierung und Kantonsrat. Ausgenommen sind die Zuständigkeiten des Staatsarchivs in der Aktenführung und Archivierung;
-- g) die Beglaubigung von Unterschriften;
-- h) der Einzug der Gebühren der Regierung und der Staatskanzlei.
-
-###### Art. 36\* Materialzentrale
-
-<sup>1</sup> Die Dienststellen der kantonalen Verwaltung beziehen Büromaterial und -drucksachen sowie Bürogeräte bei der Materialzentrale der Staatskanzlei.
-
-###### Art. 36<sup>bis</sup>\* Politische Rechte
-
-<sup>1</sup> Die Staatskanzlei vollzieht die eidgenössische und kantonale Gesetzgebung über die politischen Rechte. Ihr obliegt insbesondere:
-
-- a) die Vorbereitung und Durchführung von Wahlen und Abstimmungen;
-- b) die Führung des kantonalen Stimmregisters für Auslandschweizerinnen und Auslandschweizer;
-- c) die Entgegennahme und Prüfung des Zustandekommens von kantonalen Referendums- und Initiativbegehren;
-- d) die Beratung und Wissensvermittlung im Bereich politischer Rechte.
-
-<sup>2</sup> Sie erfüllt die vom Gesetz dem Kanton oder dem zuständigen Departement zugewiesenen Aufgaben. Ausgenommen sind Beschwerdeverfahren.
-
-###### Art. 37\* …
-
-# (5.) V. Schlussbestimmung
-
-###### Art. 38 Vollzug; Aufhebung bisherigen Rechtes
-
-<sup>1</sup> Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das Geschäftsreglement des Regierungsrates und der Staatskanzlei vom 7. August 1942[^6] wird aufgehoben.
+Abgekürzt GeschR. GS 20, 74; bGS 1, 118; nGS 7, 421; nGS 19–75; nGS 39–100. In Vollzug
+ab 1. Januar 1952.
 
 nGS GS 20, 74
 
-# \* Änderungstabelle - Nach Bestimmung
+141.3
+Art. 12*
 
-| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
-|---|---|---|---|---|
-| Erlass | Grunderlass | GS 20, 74 | 07.12.1951 | 01.01.1952 |
-| Erlasstitel | geändert | 33–1 | 16.12.1997 | *keine Angabe* |
-| Ingress | geändert | 33–1 | 16.12.1997 | *keine Angabe* |
-| Art. 1 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 2 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 3 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Gliederungstitel 2. | geändert | 33–1 | 16.12.1997 | *keine Angabe* |
-| Art. 4 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 5 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 6 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 7 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 8 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 9 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 10 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 11 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 12 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 13 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 14 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 15 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 16 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 17 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 18 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 19 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 20 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 21 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 21, Abs. 1, m) | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
-| Art. 21, Abs. 1, n) | eingefügt | 2017-023 | 14.03.2017 | 01.04.2017 |
-| Art. 21, Abs. 1, n) | geändert | 2020-067 | 25.08.2020 | 01.11.2020 |
-| Art. 22 | geändert | 46–8 | 14.12.2010 | *keine Angabe* |
-| Art. 22 | geändert | 48–47 | 11.12.2012 | 01.01.2013 |
-| Art. 22 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
-| Art. 22, Abs. 1, a) | geändert | 2014-045 | 29.04.2014 | 01.10.2014 |
-| Art. 22, Abs. 1, g<sup>sexies</sup>) | eingefügt | 2018-017 | 05.12.2017 | 01.01.2018 |
-| Art. 22, Abs. 1, l) | geändert | 2019-048 | 18.06.2019 | 01.08.2019 |
-| Art. 23 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 23<sup>bis</sup> | eingefügt | 7, 57 | 01.04.1970 | *keine Angabe* |
-| Art. 23<sup>bis</sup> | aufgehoben | 33–1 | 16.12.1997 | *keine Angabe* |
-| Art. 24 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 24, Abs. 1, f) | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
-| Art. 24, Abs. 1, l) | aufgehoben | 2017-023 | 14.03.2017 | 01.04.2017 |
-| Art. 25 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 25, Abs. 1, e) | geändert | 2016-033 | 15.12.2015 | 01.02.2016 |
-| Art. 25, Abs. 1, o) | geändert | 2016-033 | 15.12.2015 | 01.02.2016 |
-| Art. 25, Abs. 1, p) | eingefügt | 2016-033 | 15.12.2015 | 01.02.2016 |
-| Art. 26 | geändert | 46–46 | 23.11.2010 | *keine Angabe* |
-| Art. 26, Abs. 1, d) | geändert | 2016-084 | 06.09.2016 | 01.10.2016 |
-| Art. 26, Abs. 1, l) | eingefügt | 2016-055 | 17.05.2016 | 01.06.2016 |
-| Art. 26<sup>bis</sup> | geändert | 46–95 | 21.06.2011 | *keine Angabe* |
-| Art. 27 | aufgehoben | 9, 881 | 17.12.1974 | *keine Angabe* |
-| Art. 28 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 29 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 30 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 31 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 32 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 33 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
-| Art. 34 | geändert | 44–100 | 25.08.2009 | 01.09.2009 |
-| Art. 35 | geändert | 44–100 | 25.08.2009 | 01.09.2009 |
-| Art. 35, Abs. 1, f<sup>bis</sup>) | eingefügt | 2017-054 | 04.04.2017 | 01.01.2018 |
-| Art. 36 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 36<sup>bis</sup> | eingefügt | 2014-045 | 29.04.2014 | 01.10.2014 |
-| Art. 37 | aufgehoben | 32-38 | 05.05.1997 | *keine Angabe* |
+…
 
-# \* Änderungstabelle - Nach Erlassdatum
+Art. 13*
 
-| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
-|---|---|---|---|---|
-| 07.12.1951 | 01.01.1952 | Erlass | Grunderlass | GS 20, 74 |
-| 01.04.1970 | *keine Angabe* | Art. 23<sup>bis</sup> | eingefügt | 7, 57 |
-| 17.12.1974 | *keine Angabe* | Art. 27 | aufgehoben | 9, 881 |
-| 05.05.1997 | *keine Angabe* | Art. 1 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 2 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 3 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 4 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 5 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 6 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 7 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 8 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 9 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 10 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 11 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 12 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 13 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 14 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 15 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 16 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 17 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 18 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 19 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 29 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 30 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 31 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 32 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 33 | aufgehoben | 32–38 |
-| 05.05.1997 | *keine Angabe* | Art. 37 | aufgehoben | 32-38 |
-| 16.12.1997 | *keine Angabe* | Erlasstitel | geändert | 33–1 |
-| 16.12.1997 | *keine Angabe* | Ingress | geändert | 33–1 |
-| 16.12.1997 | *keine Angabe* | Gliederungstitel 2. | geändert | 33–1 |
-| 16.12.1997 | *keine Angabe* | Art. 23<sup>bis</sup> | aufgehoben | 33–1 |
-| 30.10.2007 | *keine Angabe* | Art. 20 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 21 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 23 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 24 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 25 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 28 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 36 | geändert | 42–101 |
-| 25.08.2009 | 01.09.2009 | Art. 34 | geändert | 44–100 |
-| 25.08.2009 | 01.09.2009 | Art. 35 | geändert | 44–100 |
-| 23.11.2010 | *keine Angabe* | Art. 26 | geändert | 46–46 |
-| 14.12.2010 | *keine Angabe* | Art. 22 | geändert | 46–8 |
-| 21.06.2011 | *keine Angabe* | Art. 26<sup>bis</sup> | geändert | 46–95 |
-| 11.12.2012 | 01.01.2013 | Art. 22 | geändert | 48–47 |
-| 11.12.2012 | 01.01.2013 | Art. 22 | geändert | 48–38 |
-| 29.04.2014 | 01.10.2014 | Art. 22, Abs. 1, a) | geändert | 2014-045 |
-| 29.04.2014 | 01.10.2014 | Art. 36<sup>bis</sup> | eingefügt | 2014-045 |
-| 15.12.2015 | 01.02.2016 | Art. 25, Abs. 1, e) | geändert | 2016-033 |
-| 15.12.2015 | 01.02.2016 | Art. 25, Abs. 1, o) | geändert | 2016-033 |
-| 15.12.2015 | 01.02.2016 | Art. 25, Abs. 1, p) | eingefügt | 2016-033 |
-| 17.05.2016 | 01.06.2016 | Art. 24, Abs. 1, f) | geändert | 2016-055 |
-| 17.05.2016 | 01.06.2016 | Art. 26, Abs. 1, l) | eingefügt | 2016-055 |
-| 06.09.2016 | 01.10.2016 | Art. 26, Abs. 1, d) | geändert | 2016-084 |
-| 14.03.2017 | 01.04.2017 | Art. 21, Abs. 1, m) | geändert | 2017-023 |
-| 14.03.2017 | 01.04.2017 | Art. 21, Abs. 1, n) | eingefügt | 2017-023 |
-| 14.03.2017 | 01.04.2017 | Art. 24, Abs. 1, l) | aufgehoben | 2017-023 |
-| 04.04.2017 | 01.01.2018 | Art. 35, Abs. 1, f<sup>bis</sup>) | eingefügt | 2017-054 |
-| 05.12.2017 | 01.01.2018 | Art. 22, Abs. 1, g<sup>sexies</sup>) | eingefügt | 2018-017 |
-| 18.06.2019 | 01.08.2019 | Art. 22, Abs. 1, l) | geändert | 2019-048 |
-| 25.08.2020 | 01.11.2020 | Art. 21, Abs. 1, n) | geändert | 2020-067 |
+…
 
-[^1]: Abgekürzt GeschR. GS 20, 74; bGS 1, 118; nGS 7, 421; nGS 19–75; nGS 39–100. In Vollzug ab 1. Januar 1952.
-[^2]: SR 943.1.
-[^3]: SR 942.211.
-[^4]: SR 221.214.1; sGS 556.11.
-[^5]: Insbesondere Art. 7 Abs. 1 Bst. a sowie Art. 32 und 33 StVG, sGS 140.1.
-[^6]: GS 17, 367.
+Art. 14*
+
+…
+
+Art. 15*
+
+…
+
+Art. 16*
+
+…
+
+Art. 17*
+
+…
+
+Art. 18*
+
+…
+
+Art. 19*
+
+…
+
+III. Departemente
+Art. 20*
+
+(3.)
+
+Zahl und Bezeichnung der Departemente
+
+Zur Vorbereitung der Geschäfte der Regierung und zur selbständigen Erledigung
+der ihnen durch die Gesetzgebung oder durch besondere Delegation der Regierung übertragenen Aufgaben bestehen die folgenden Departemente:
+a) Volkswirtschaftsdepartement;
+b) Departement des Innern;
+c) Bildungsdepartement;
+d) …
+e) Finanzdepartement;
+f) Baudepartement;
+g) Sicherheits- und Justizdepartement;
+h) Gesundheitsdepartement.
+1
+
+Art. 21*
+
+Volkswirtschaftsdepartement
+
+In den Geschäftskreis des Volkswirtschaftsdepartementes fallen:
+a) Förderung der Landwirtschaft (insbesondere landwirtschaftliche Bildung,
+Massnahmen zur Erhaltung des bäuerlichen Grundbesitzes, Pächterschutz,
+landwirtschaftliche Liegenschaftsvermittlung, Pflanzenbau, Tierzucht, Milchwirtschaft, Alpwirtschaft, Hagel- und Viehversicherung);
+b) Forstwirtschaft;
+bbis) Natur- und Landschaftsschutz;
+bter) Jagd- und Fischerei;
+1
+
+2
+
+141.3
+c) Meliorationen;
+cbis) …
+cter) Gewerbepolizei (insbesondere Reisendengewerbe 2, Preisbekanntgabe3, Aufsicht über das Kinogewerbe, Ruhetag und Ladenöffnung);
+cquater) Arbeitnehmerschutz, Arbeitsrecht, Einigungsamt;
+cquinquies) Arbeitslosenversicherung und -fürsorge, Arbeitsvermittlung;
+d) Förderung von Handel, Gewerbe, Industrie und Verkehr, wirtschaftlicher
+Grenzverkehr, Luftverkehr;
+e) …
+f) Gastwirtschaften, Kleinhandel mit gebrannten Wassern;
+g) Mass und Gewicht;
+h) Marktordnung;
+i) …
+k) Konsulate;
+l) Statistik;
+m)* Konsumkredit;4
+n)* Geldspielgesetzgebung.
+Art. 22*
+
+Departement des Innern
+
+In den Geschäftsbereich des Departementes des Innern fallen:
+a)* Behandlung von Beschwerden im Zusammenhang mit der Ausübung von politischen Rechten;
+b) Aufsicht über den gesetzmässigen Bestand der Behörden (mit Ausnahme der
+Behörden der Schulgemeinden sowie der Organe der Zivil- und Strafrechtspflege);
+c) Aufsicht über die politischen Gemeinden und die Spezialgemeinden, soweit
+nicht andere Departemente zuständig sind;
+cbis) Änderungen im Bestand der Gemeinden;
+cter) Vollzug der Gesetzgebung über den Finanzausgleich;
+d) …
+dbis) Amtsnotariat, Handelsregister, Grundbuchwesen, Vormundschafts- und Kindesrecht, kantonale Gesetzgebung und administrative Anwendung des
+Schuldbetreibungs- und Konkursrechts;
+e) konfessionelle Angelegenheiten;
+f) Begräbniswesen;
+g) Bürgerrecht und Zivilstand;
+gbis) Pflegekinderwesen;
+gter) Einrichtungen für Menschen mit Behinderung (ohne Sonderschulen);
+gquater)Betagten- und Pflegeheime;
+1
+
+2
+3
+4
+
+SR 943.1.
+SR 942.211.
+SR 221.214.1; sGS 556.11.
+
+3
+
+141.3
+gquinquies) gemischte Einrichtungen nach dem Sozialhilfegesetz;
+gsexies)* Adoption und Herkunftssuche;
+h) Sozialhilfe, soweit nicht andere Departemente zuständig sind;
+i) Sozialversicherungen, soweit nicht andere Departemente zuständig sind;
+ibis) Gleichstellung von Mann und Frau;
+iter) Integrationsförderung;
+k) Staats- und Stiftsarchiv sowie Bibliotheken;
+l)* Kulturförderung und Kulturerbe einschliesslich Denkmalpflege und Archäologie;
+lbis) Lotteriefonds-Beitragswesen;
+m) Amtsbürgschaftsgenossenschaften;
+n) …
+nbis) …
+o) …
+p) …
+q) …
+r) …
+s) …
+t) …
+Art. 23*
+
+Bildungsdepartement
+
+In den Geschäftskreis des Bildungsdepartementes fallen:
+a) die Schulen aller Stufen (mit Ausnahme der Verkehrsschule und der landwirtschaftlichen Schulen);
+b) Aufsicht über den gesetzmässigen Bestand der Schulbehörden;
+c) Fachaufsicht über die politischen Gemeinden und die Schulgemeinden beim
+Vollzug der Gesetzgebung über die Volksschule;
+d) Lehrlingswesen und Berufsberatung;
+e) …
+f) …
+g) …
+h) Förderung von Turnen, Sport und Vorunterricht.
+1
+
+Art. 23bis*
+
+…
+
+Art. 24*
+
+Finanzdepartement
+
+In den Geschäftskreis des Finanzdepartementes fallen:
+a) Leitung und Beaufsichtigung des Kassen- und Rechnungswesens der allgemeinen Staatsverwaltung und der Spezialverwaltungen;
+b) Erhebung der Staatseinkünfte, soweit sie nicht andern Departementen übertragen ist;
+c) Steuern;
+1
+
+4
+
+141.3
+d) Verwaltung der Staatsgüter (soweit sie nicht andern Departementen unterstellt sind), der Kapitalanlagen der allgemeinen Staatsverwaltung, der Staatsfonde und der Spezialverwaltungen sowie der Staatsschulden;
+e) Salzverwaltung, Stempelverwaltung;
+f)* Durchführung der Grundstückschätzung;
+g) Personalamt, Versicherungen für das Staatspersonal;
+gbis) Aufsicht über berufliche Vorsorge und Stiftungen;
+h) …
+i) Kantonshilfskasse;
+k) Aufsicht über die Kantonalbank;
+l)* …
+m) …
+Art. 25*
+
+Baudepartement
+
+In den Geschäftskreis des Baudepartementes fallen:
+a) öffentliche Strassen;
+abis) Orts-, Regional- und kantonale Planung;
+ater) …
+aquater) Geoinformation und Vermessung;
+b) Baupolizei;
+c) Wasserpolizei, Flusskorrektionen und Wildbachverbauungen;
+d) Wasserrecht;
+dbis) Umweltschutz, einschliesslich Gewässerschutz;
+e)* Immobilienmanagement;
+f) Eisenbahnen, Seilbahnen und Skilifte (Konzessionen, Bauvorlagen usw.);
+g) Verwaltung des Strandbodens an den Seeufern;
+h) Bau und Unterhalt von Schifffahrtsanlagen;
+i) Badanstalten in Bad Ragaz und Pfäfers;
+k) Bergbau;
+l) Arbeitsbeschaffung;
+m) Enteignungen zugunsten des Kantons, öffentliches Beschaffungswesen;
+n) Energieversorung und -nutzung;
+o)* Bau und Unterhalt von Flugplätzen;
+p)* Abschluss und Vollzug der Grundbuchgeschäfte für die Regierung und die
+Departemente im Bereich des Finanz- und Verwaltungsvermögens.
+1
+
+Art. 26*
+
+Sicherheits- und Justizdepartement
+
+In den Geschäftskreis des Sicherheits- und Justizdepartementes fallen:
+a) Aufsicht über den gesetzmässigen Bestand der mit der Zivil- und Strafrechtspflege betrauten Behörden und Beamten;
+abis) …
+1
+
+5
+
+141.3
+b) kantonale Gesetzgebung und administrative Anwendung: des Zivilrechts, soweit nicht andere Departemente zuständig sind; des Strafrechts; des Zivil- und
+Strafprozessrechts; des Enteignungsrechts (mit Ausnahme der Enteignungen
+zugunsten des Staates);
+bbis) kantonale Gesetzgebung der Verwaltungsrechtspflege;
+c) kantonale Gesetzgebung des Verantwortlichkeitsrechts;
+d)* Polizeikorps, Ordnungs- und Sicherheitspolizei (insbesondere Aufsicht über
+die Handhabung der Polizei in den Gemeinden, Vollzug des eidgenössischen
+Waffenrechts);
+dbis) Koordination des Bevölkerungsschutzes;
+dter) Militärverwaltung und Wehrpflichtersatzabgabe;
+dquater)Zivilschutz und Kulturgüterschutz;
+e) Niederlassung, Reise- und Identitätspapiere für Schweizer Bürger;
+ebis) kantonale Aufgaben im Ausländer- und Asylrecht;
+eter) Sozialhilfe für Asylsuchende und vorläufig Aufgenommene, ausgenommen finanzielle Sozialhilfe nach kantonalem Recht für vorläufig Aufgenommene;
+equater) Nothilfe für illegal anwesende Personen;
+f) Motorfahrzeug- und Fahrradverkehr;
+g) Schifffahrt und Hafenverwaltung;
+h) …
+hbis) Entschädigungen und Genugtuung nach Opferhilfegesetz;
+hter) unentgeltliche Rechtspflege vor Verwaltungsbehörden;
+i) Justizvollzug (Straf- und Massnahmenvollzug, Vollzugseinrichtungen und
+Gefängnisse, Bewährungshilfe);
+k) …
+l)* kantonale Gebäudeversicherung, Feuerschutz und Feuerwehrwesen.
+Art. 26bis*
+
+Gesundheitsdepartement
+
+In den Geschäftskreis des Gesundheitsdepartementes fallen:
+a) Spitäler, psychiatrische Kliniken und stationäre Einrichtungen der Suchthilfe;
+b) Kantonsapotheke, Zentrum für Labormedizin;
+c) medizinische Berufe und andere Berufe der Gesundheitspflege;
+d) …
+dbis) medizinische Laboratorien und medizinische Institute;
+dter) Rettungs- und Transportdienste;
+e) Hilfe und Pflege zu Hause;
+f) Gesundheitsvorsorge;
+fbis) Verhütung und Bekämpfung des Alkoholmissbrauchs;
+g) Schularzt- und Schulzahnarztdienst;
+h) Massnahmen gegen übertragbare Krankheiten;
+i) Vorkehren gegen Gesundheitsschädigungen;
+ibis) Veterinärwesen;
+iter) Tierschutz;
+1
+
+6
+
+141.3
+iquater) Hundepolizei;
+k) Forschung im Dienst der Gesundheit;
+l) Heilmittel, Betäubungsmittel und Gifte;
+m) Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
+n) Gerichtsmedizin;
+o) Krankenversicherung.
+Art. 27*
+
+…
+
+Art. 28*
+
+Ergänzende oder abweichende Geschäftsverteilung
+
+Über die Zuweisung von Geschäften, die in Art. 21 bis 27 dieses Erlasses nicht
+aufgeführt sind, sowie über Zuständigkeitsstreitigkeiten zwischen Departementen
+entscheidet die Regierung.
+1
+
+Der Regierung steht es jederzeit frei, in Abweichung von vorstehender Geschäftsverteilung zur Vorberatung eines Gegenstandes Ausschüsse aus ihrer Mitte zu bestellen.
+2
+
+Art. 29*
+
+…
+
+Art. 30*
+
+…
+
+Art. 31*
+
+…
+
+Art. 32*
+
+…
+
+Art. 33*
+
+…
+
+IV. Staatskanzlei
+Art. 34*
+
+(4.)
+
+Aufgaben
+a) im Allgemeinen
+
+Die Staatskanzlei unterstützt Regierung und Kantonsrat durch Erledigung der ihr
+durch Gesetz5 sowie ergänzende Anordnungen von Regierung und zuständigen
+Organen des Kantonsrates übertragenen Aufgaben.*
+1
+
+2
+
+5
+
+Sie unterstützt den Regierungspräsidenten bei Erfüllung seiner Aufgaben.
+
+Insbesondere Art. 7d sowie Art. 32 ff. und 40 des Staatsverwaltungsgesetzes vom 16. Juni
+1994, sGS 140.1.
+
+7
+
+141.3
+Art. 35*
+
+b) im Besonderen
+
+Der Staatskanzlei obliegt insbesondere:
+a) die Redaktion der Beschlüsse, Botschaften und Vorlagen der Regierung aufgrund der Departementalanträge;
+b) die Ausfertigung der Protokolle der Regierungssitzungen;
+c) die Verbreitung von amtlichen Informationen durch Medienmitteilungen
+und Medienorientierungen sowie über den Internet-Auftritt des Kantons;
+d) die Ausfertigung und der Versand der von der Regierung oder vom Regierungspräsidenten ausgehenden Schriftstücke;
+e) die Herausgabe der Gesetzessammlung, des Amtsblattes, des Staatskalenders
+und allfälliger weiterer Veröffentlichungen;
+ebis)* die Leitung von und die Mitwirkung in Rechtsetzungsvorhaben im Auftrag
+der Regierung oder in Zusammenarbeit mit dem zuständigen Departement;
+eter) die Vorprüfung von Erlassentwürfen der Departemente;
+equater) Beratung und Wissensvermittlung in Rechtsetzungsfragen;
+equinquies)* die Wahrnehmung der Aufgaben im Bereich politische Planung und
+Controlling6;
+sexies
+e )* die Geschäftsführung der Generalsekretäre-Konferenz 7;
+esepties)* die Unterstützung der Regierung bei der Pflege der Aussenbeziehungen
+und die Koordination der nationalen, interkantonalen, grenzüberschreitenden
+und internationalen Zusammenarbeit des Kantons;
+f)* …
+fbis)*die fachliche Verantwortung für Einführung, Wartung und Pflege für die
+elektronische Geschäftsverwaltung von Departementen, Regierung und
+Kantonsrat. Ausgenommen sind die Zuständigkeiten des Staatsarchivs in der
+Aktenführung und Archivierung;
+fter)* der Postdienst für die Departemente, die Staatskanzlei und die Gerichte;
+g) die Beglaubigung von Unterschriften;
+h) der Einzug der Gebühren der Regierung und der Staatskanzlei.
+1
+
+Art. 36*
+
+Büromaterial und Drucksachen*
+
+Die Staatskanzlei ist zuständig für die Koordination des Bezugs von Büromaterial
+und Drucksachen.*
+1
+
+Die Dienststellen der kantonalen Verwaltung beziehen Büromaterial und Drucksachen bei der von der Staatskanzlei bezeichneten Stelle.*
+2
+
+Sie reichen der Staatskanzlei Aufträge für Drucksachen ein. Die Staatskanzlei
+sorgt für die Ausführung.*
+3
+
+6
+7
+
+8
+
+Art. 40 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
+Art. 35 Abs. 3 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
+
+141.3
+Art. 36bis*
+
+Politische Rechte
+
+Die Staatskanzlei vollzieht die eidgenössische und kantonale Gesetzgebung über
+die politischen Rechte. Ihr obliegt insbesondere:
+a) die Vorbereitung und Durchführung von Wahlen und Abstimmungen;
+b) die Führung des kantonalen Stimmregisters für Auslandschweizerinnen und
+Auslandschweizer;
+c) die Entgegennahme und Prüfung des Zustandekommens von kantonalen Referendums- und Initiativbegehren;
+d) die Beratung und Wissensvermittlung im Bereich politischer Rechte.
+1
+
+Sie erfüllt die vom Gesetz dem Kanton oder dem zuständigen Departement zugewiesenen Aufgaben. Ausgenommen sind Beschwerdeverfahren.
+2
+
+Art. 37*
+
+…
+
+V. Schlussbestimmung
+Art. 38
+
+(5.)
+
+Vollzug; Aufhebung bisherigen Rechtes
+
+Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das Geschäftsreglement des Regierungsrates und der Staatskanzlei vom 7. August 19428 wird aufgehoben.
+1
+
+8
+
+GS 17, 367.
+
+9
+
+141.3
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+Erlasstitel
+Ingress
+Art. 1
+Art. 2
+Art. 3
+Gliederungstitel 2.
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Art. 14
+Art. 15
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 21, Abs. 1, m)
+Art. 21, Abs. 1, n)
+Art. 21, Abs. 1, n)
+Art. 22
+Art. 22
+Art. 22
+Art. 22, Abs. 1, a)
+Art. 22, Abs. 1, gsexies)
+Art. 22, Abs. 1, l)
+Art. 23
+Art. 23bis
+Art. 23bis
+Art. 24
+Art. 24, Abs. 1, f)
+Art. 24, Abs. 1, l)
+
+10
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+GS 20, 74
+33–1
+33–1
+32–38
+32–38
+32–38
+33–1
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+42–101
+42–101
+2017-023
+2017-023
+2020-067
+46–8
+48–47
+48–38
+2014-045
+2018-017
+2019-048
+42–101
+7, 57
+33–1
+42–101
+2016-055
+2017-023
+
+Erlassdatum
+07.12.1951
+16.12.1997
+16.12.1997
+05.05.1997
+05.05.1997
+05.05.1997
+16.12.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+30.10.2007
+30.10.2007
+14.03.2017
+14.03.2017
+25.08.2020
+14.12.2010
+11.12.2012
+11.12.2012
+29.04.2014
+05.12.2017
+18.06.2019
+30.10.2007
+01.04.1970
+16.12.1997
+30.10.2007
+17.05.2016
+14.03.2017
+
+Vollzugsbeginn
+01.01.1952
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.04.2017
+01.04.2017
+01.11.2020
+keine Angabe
+01.01.2013
+01.01.2013
+01.10.2014
+01.01.2018
+01.08.2019
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2016
+01.04.2017
+
+141.3
+Bestimmung
+Art. 25
+Art. 25, Abs. 1, e)
+Art. 25, Abs. 1, o)
+Art. 25, Abs. 1, p)
+Art. 26
+Art. 26, Abs. 1, d)
+Art. 26, Abs. 1, l)
+Art. 26bis
+Art. 27
+Art. 28
+Art. 29
+Art. 30
+Art. 31
+Art. 32
+Art. 33
+Art. 34
+Art. 34, Abs. 1
+Art. 35
+Art. 35, Abs. 1, ebis)
+Art. 35, Abs. 1, equinquies)
+Art. 35, Abs. 1, esexies)
+Art. 35, Abs. 1, esepties)
+Art. 35, Abs. 1, f)
+Art. 35, Abs. 1, fbis)
+Art. 35, Abs. 1, fter)
+Art. 36
+Art. 36
+Art. 36, Abs. 1
+Art. 36, Abs. 2
+Art. 36, Abs. 3
+Art. 36bis
+Art. 37
+
+Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+nGS-Fundstelle
+42–101
+2016-033
+2016-033
+2016-033
+46–46
+2016-084
+2016-055
+46–95
+9, 881
+42–101
+32–38
+32–38
+32–38
+32–38
+32–38
+44–100
+2020-099
+44–100
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2017-054
+2020-099
+42–101
+2020-099
+
+Erlassdatum
+30.10.2007
+15.12.2015
+15.12.2015
+15.12.2015
+23.11.2010
+06.09.2016
+17.05.2016
+21.06.2011
+17.12.1974
+30.10.2007
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+25.08.2009
+08.12.2020
+25.08.2009
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+04.04.2017
+08.12.2020
+30.10.2007
+08.12.2020
+
+Vollzugsbeginn
+keine Angabe
+01.02.2016
+01.02.2016
+01.02.2016
+keine Angabe
+01.10.2016
+01.06.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.09.2009
+01.01.2021
+01.09.2009
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2018
+01.01.2021
+keine Angabe
+01.01.2021
+
+2020-099
+2020-099
+2020-099
+2014-045
+32-38
+
+08.12.2020
+08.12.2020
+08.12.2020
+29.04.2014
+05.05.1997
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.10.2014
+keine Angabe
+
+Änderungstyp
+Grunderlass
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+nGS-Fundstelle
+GS 20, 74
+7, 57
+9, 881
+32–38
+32–38
+32–38
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+07.12.1951
+01.04.1970
+17.12.1974
+05.05.1997
+05.05.1997
+05.05.1997
+
+Vollzugsbeginn
+01.01.1952
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
+Erlass
+Art. 23bis
+Art. 27
+Art. 1
+Art. 2
+Art. 3
+
+11
+
+141.3
+Erlassdatum
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+16.12.1997
+16.12.1997
+16.12.1997
+16.12.1997
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+25.08.2009
+25.08.2009
+23.11.2010
+14.12.2010
+21.06.2011
+11.12.2012
+11.12.2012
+29.04.2014
+29.04.2014
+15.12.2015
+
+12
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.09.2009
+01.09.2009
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+01.01.2013
+01.10.2014
+01.10.2014
+01.02.2016
+
+Bestimmung
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Art. 14
+Art. 15
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Art. 29
+Art. 30
+Art. 31
+Art. 32
+Art. 33
+Art. 37
+Erlasstitel
+Ingress
+Gliederungstitel 2.
+Art. 23bis
+Art. 20
+Art. 21
+Art. 23
+Art. 24
+Art. 25
+Art. 28
+Art. 36
+Art. 34
+Art. 35
+Art. 26
+Art. 22
+Art. 26bis
+Art. 22
+Art. 22
+Art. 22, Abs. 1, a)
+Art. 36bis
+Art. 25, Abs. 1, e)
+
+Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+nGS-Fundstelle
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32-38
+33–1
+33–1
+33–1
+33–1
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+44–100
+44–100
+46–46
+46–8
+46–95
+48–38
+48–47
+2014-045
+2014-045
+2016-033
+
+141.3
+Erlassdatum
+15.12.2015
+15.12.2015
+17.05.2016
+17.05.2016
+06.09.2016
+14.03.2017
+14.03.2017
+14.03.2017
+04.04.2017
+05.12.2017
+18.06.2019
+25.08.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+
+Vollzugsbeginn
+01.02.2016
+01.02.2016
+01.06.2016
+01.06.2016
+01.10.2016
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.2018
+01.01.2018
+01.08.2019
+01.11.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Bestimmung
+Art. 25, Abs. 1, o)
+Art. 25, Abs. 1, p)
+Art. 24, Abs. 1, f)
+Art. 26, Abs. 1, l)
+Art. 26, Abs. 1, d)
+Art. 21, Abs. 1, m)
+Art. 21, Abs. 1, n)
+Art. 24, Abs. 1, l)
+Art. 35, Abs. 1, fbis)
+Art. 22, Abs. 1, gsexies)
+Art. 22, Abs. 1, l)
+Art. 21, Abs. 1, n)
+Art. 34, Abs. 1
+Art. 35, Abs. 1, ebis)
+Art. 35, Abs. 1, equinquies)
+Art. 35, Abs. 1, esexies)
+Art. 35, Abs. 1, esepties)
+Art. 35, Abs. 1, f)
+Art. 35, Abs. 1, fter)
+Art. 36
+
+08.12.2020
+08.12.2020
+08.12.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+
+Art. 36, Abs. 1
+Art. 36, Abs. 2
+Art. 36, Abs. 3
+
+Änderungstyp
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2016-033
+2016-033
+2016-055
+2016-055
+2016-084
+2017-023
+2017-023
+2017-023
+2017-054
+2018-017
+2019-048
+2020-067
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+
+13
