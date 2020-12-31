@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "748.15"
 title: "Verordnung zum Zürcher Fluglärm-Index"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/133149/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23721"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ d. Nachtflugsperrordnung gemäss vorläufigem Betriebsreglement,
 e. Wohnbevölkerung nach der eidgenössischen Volkszählung 2000.
 3 Daraus ergibt sich ein Richtwert von 47 000 Personen.
 
-1. 4. 12 - 76
+1. 1. 21 - 111
 
 1
 
@@ -64,9 +64,9 @@ Bevölkerungszahl und durch die Entwicklung des Flugbetriebs verursacht worden s
 Expertengruppe
 
 § 5. 1 Die Volkswirtschaftsdirektion setzt als beratende Kommission die «Expertengruppe ZFI» ein.
-2 Die Expertengruppe wird durch das Amt für Verkehr geleitet. Sie
-setzt sich zusammen aus verwaltungsinternen und verwaltungsunabhängigen Fachpersonen, insbesondere aus den Bereichen Luftverkehr,
-Akustik, Lärmwirkungsforschung, Lärmschutz, Raumplanung und Statistik.
+2 Die Expertengruppe wird durch das Amt für Mobilität7 geleitet.
+Sie setzt sich zusammen aus verwaltungsinternen und verwaltungsunabhängigen Fachpersonen, insbesondere aus den Bereichen Luftverkehr, Akustik, Lärmwirkungsforschung, Lärmschutz, Raumplanung
+und Statistik.
 3 Die Expertengruppe nimmt zuhanden der Volkswirtschaftsdirektion Stellung zum Entwurf des Berichts des Regierungsrates nach § 3
 Abs. 6 des Flughafengesetzes5, insbesondere zu dessen wissenschaftlichen Grundlagen.
 4 Die Volkswirtschaftsdirektion regelt das Nähere über die Aufgaben und die Organisation der Expertengruppe.
@@ -120,7 +120,7 @@ zweckmässig sind.
 Beiträge
 berechtigten Aufwendungen ausgerichtet.
 
-1. 4. 12 - 76
+1. 1. 21 - 111
 
 3
 
@@ -142,7 +142,7 @@ Anforderungen nach der SIA-Norm 181 des Schweizerischen Ingenieurund Architekten
 mit Zu- und Abluft sowie Wärmerückgewinnung.
 2 Bei Objekten des Heimatschutzes können die Anforderungen an
 den Schallschutz herabgesetzt werden.
-3 Das Amt für Verkehr koordiniert die Massnahmen nach dieser
+3 Das Amt für Mobilität7 koordiniert die Massnahmen nach dieser
 Verordnung mit den Schallschutzprogrammen der Verkehrsträger und
 mit den Energiesparprogrammen.
 
@@ -153,7 +153,7 @@ Wohnbauten
 § 12. 1 Der Kanton unterstützt die Beratung von Eigentümerinnen und Eigentümern von Wohnbauten bei der Planung, Durchführung
 und Erfolgskontrolle von Bauvorhaben, die der Erreichung des Ziels
 gemäss § 10 dienen.
-2 Das Amt für Verkehr legt Art und Umfang der Beratungsdienstleistungen in Abstimmung mit der Information und Beratung in Energiefragen durch die Gemeinden gemäss § 15 des Energiegesetzes vom
+2 Das Amt für Mobilität7 legt Art und Umfang der Beratungsdienstleistungen in Abstimmung mit der Information und Beratung in Energiefragen durch die Gemeinden gemäss § 15 des Energiegesetzes vom
 19. Juni 19834 fest.
 3 Es kann Dritte mit der Beratung beauftragen.
 
@@ -196,10 +196,10 @@ betragen einen Drittel der Planungskosten, höchstens Fr. 10 000.
 
 F. Weitere Bestimmungen
 § 15. 1 Gesuche um Subventionen und Beratungsdienstleistungen Verfahren für
-im Sinne von §§ 8–14 müssen dem Amt für Verkehr oder der von die- Staatsbeiträge
-Beratungssem bezeichneten Stelle schriftlich eingereicht werden und die für ihre und
+im Sinne von §§ 8–14 müssen dem Amt für Mobilität7 oder der von Staatsbeiträge
+Beratungsdiesem bezeichneten Stelle schriftlich eingereicht werden und die für und
 dienstleistungen
-Beurteilung notwendigen Angaben enthalten.
+ihre Beurteilung notwendigen Angaben enthalten.
 2 Die zuständige Stelle holt beim Amt für Raumentwicklung einen
 Bericht über die Notwendigkeit und Zweckmässigkeit der raumplanerischen Massnahmen gemäss § 8 ein.
 § 16. Die Auszahlung zugesicherter Subventionen erfolgt in den Finanzplanung
@@ -214,9 +214,11 @@ Inkrafttreten: 1. März 2012.
 4 LS 730.1.
 5 LS 748.1.
 6 LS 748.3.
+7 Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 659; ABl 2020-12-11). In
+Kraft seit 1. Januar 2021.
 2
 
-1. 4. 12 - 76
+1. 1. 21 - 111
 
 5
 
@@ -311,7 +313,7 @@ mit:
 
 )
 
-für Leq*16,i  47 dB
+für Leq*16,i  47 dB
 für Leq*16,i < 47 dB
 
 %HAi = 0
@@ -326,7 +328,7 @@ mit:
 
 )
 
-für Leq8,i  37 dB
+für Leq8,i  37 dB
 für Leq8,i < 37 dB
 
 (
@@ -408,6 +410,6 @@ Die in der Formel genannten Lärm-Mittelungspegelwerte (Leq) sowie
 Maximalpegel (LAS,max) werden nach den anerkannten Regeln der
 Akustik berechnet.
 
-1. 4. 12 - 76
+1. 1. 21 - 111
 
 7
