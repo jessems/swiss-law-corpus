@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "434.02"
 title: "LOI sur la fondation de droit public PLATEFORME 10"
 lang: "fr"
-version: "2020-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/421710df-7579-41cf-b67b-0e9ac77be96e/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/434.02?id=b7d9b05f-5020-42b8-a0e1-7a8e8b086f41"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32565"
 format: "portal-html"
 ---
@@ -19,9 +19,9 @@ du 26 novembre 2019
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 53 de la Constitution du Canton de Vaud du 14 avril 2003 (Cst-VD)
+vu l'article 53 de la Constitution du Canton de Vaud du 14 avril 2003 (Cst-VD)[^1]
 
-vu la loi du 8 avril 2014 sur le patrimoine mobilier et immatériel (LPMI)[^1]
+vu la loi du 8 avril 2014 sur le patrimoine mobilier et immatériel (LPMI)[^2]
 
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -71,7 +71,7 @@ décrète
 
 ###### Art. 5 Missions patrimoniales
 
-<sup>1</sup> Dans le cadre de leurs domaines respectifs, les musées exercent, sous la responsabilité de la Fondation, les missions dévolues aux institutions patrimoniales cantonales par la loi sur le patrimoine mobilier et immatériel (LPMI)[^1].
+<sup>1</sup> Dans le cadre de leurs domaines respectifs, les musées exercent, sous la responsabilité de la Fondation, les missions dévolues aux institutions patrimoniales cantonales par la loi sur le patrimoine mobilier et immatériel (LPMI)[^2].
 
 ###### Art. 6 Prestations annexes
 
@@ -158,7 +158,7 @@ décrète
 
 ###### Art. 16 Révocation
 
-<sup>1</sup> La révocation des subventions intervient aux conditions des articles 29 et suivants de la loi du 22 février 2005 sur les subventions (LSubv)[^2], sous réserve de l'alinéa suivant.
+<sup>1</sup> La révocation des subventions intervient aux conditions des articles 29 et suivants de la loi du 22 février 2005 sur les subventions (LSubv)[^3], sous réserve de l'alinéa suivant.
 
 <sup>2</sup> Si un cas justifiant la révocation se présente, le Département adresse d'abord à la Fondation un avertissement et lui fixe un délai approprié pour remédier à la situation.
 
@@ -240,7 +240,7 @@ décrète
 
 ###### Art. 25 Organe de révision
 
-<sup>1</sup> Le Conseil de fondation désigne, avec l'approbation du Département, un organe de révision pour un mandat de trois ans au sens de la loi fédérale du 16 décembre 2005 sur l'agrément et la surveillance des réviseurs (LSR)[^3].
+<sup>1</sup> Le Conseil de fondation désigne, avec l'approbation du Département, un organe de révision pour un mandat de trois ans au sens de la loi fédérale du 16 décembre 2005 sur l'agrément et la surveillance des réviseurs (LSR)[^4].
 
 <sup>2</sup> Cet organe, externe et indépendant, est chargé de vérifier les comptes annuels et d'établir un rapport y relatif.
 
@@ -258,7 +258,7 @@ décrète
 
 ###### Art. 27 Statut du personnel
 
-<sup>1</sup> Les rapports de travail du personnel de la Fondation sont régis par la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (LPers)[^4].
+<sup>1</sup> Les rapports de travail du personnel de la Fondation sont régis par la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (LPers)[^5].
 
 <sup>2</sup> Le personnel de la Fondation est assuré auprès de la Caisse de pension de l'Etat de Vaud (CPEV), sous réserve des cas particuliers prévus à l'article 31, alinéa 4.
 
@@ -293,7 +293,7 @@ décrète
 
 ###### Art. 31 Reprise des rapports de travail
 
-<sup>1</sup> La Fondation reprend les rapports de travail des collaborateurs de la Fondation de droit public MCBA à la date fixée par le Conseil d'Etat. L'article 62 de la loi du 12 novembre 2001 sur le personnel de l'Etat[^4] n'est pas applicable.
+<sup>1</sup> La Fondation reprend les rapports de travail des collaborateurs de la Fondation de droit public MCBA à la date fixée par le Conseil d'Etat. L'article 62 de la loi du 12 novembre 2001 sur le personnel de l'Etat[^5] n'est pas applicable.
 
 <sup>2</sup> La Fondation reprend les rapports de travail des collaborateurs de l'Etat de Vaud affectés au Musée de l'Elysée à la date fixée par le Conseil d'Etat. L'article 62 de la loi du 12 novembre 2001 sur le personnel de l'Etat n'est pas applicable.
 
@@ -325,6 +325,10 @@ décrète
 
 <sup>2</sup> Le Conseil d'Etat est compétent pour conclure avec la Ville de Lausanne tout accord nécessaire en relation avec le subventionnement du mudac.
 
+###### Art. 35 Dissolution de la Fondation du Musée cantonal des Beaux-Arts
+
+<sup>1</sup> La loi du 18 mars 2014 pour la création d'une fondation de droit public pour le Musée cantonal des Beaux-Arts (LMCB-A) est abrogée à la date fixée par le Conseil d'Etat. La Fondation du Musée cantonal des Beaux-Arts sera en conséquence dissoute. Ses droits et obligations ainsi que son personnel seront repris par la Fondation aux conditions de la présente loi.
+
 ###### Art. 36 Abrogations
 
 <sup>1</sup> La loi du 9 mai 2017 pour la création d'une fondation de droit public pour le Musée cantonal de la photographie - Musée de l'Elysée est abrogée.
@@ -335,8 +339,8 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Loi du 08.04.2014 sur le patrimoine mobilier et immatériel (BLV 446.12)
-[^2]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^3]: Loi fédérale du 16.12.2005 sur l'agrément et la surveillance des réviseurs (RS 221.302)
-[^4]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^5]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^2]: Loi du 08.04.2014 sur le patrimoine mobilier et immatériel (BLV 446.12)
+[^3]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^4]: Loi fédérale du 16.12.2005 sur l'agrément et la surveillance des réviseurs (RS 221.302)
+[^5]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
