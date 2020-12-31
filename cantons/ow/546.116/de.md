@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "546.116"
 title: "Ausführungsbestimmungen über die Kosten der Feuerwehr-, Ölwehr-, Chemiewehr- und Strahlenschutzeinsätze"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/546.116/versions/1264/show_as_json"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/546.116/versions/1484/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13965"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Kosten der Feuerwehr-, Ölwehr-, Chemiewehr- und Strahlenschutzeinsätze
 
-vom 05.12.2017 (Stand 01.01.2018)
+vom 05.12.2017 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Die Ausführungsbestimmungen regeln die Kostenerhebung für die Einsätze und Dienstleistungen der Stützpunktfeuerwehren Sarnen und Engelberg, der regionalen Ölwehrstützpunkte Sarnen und Engelberg sowie des kantonalen Chemiewehrstützpunkts Sarnen.
+<sup>1</sup> Die Ausführungsbestimmungen regeln die Kostenerhebung für die Einsätze und Dienstleistungen der Stützpunktfeuerwehren Sarnen und Engelberg, der regionalen Ölwehrstützpunkte Sarnen und Engelberg sowie die Weiterverrechnung der Einsatzkosten der ausserkantonalen Chemie- und Strahlenwehrstützpunkte. \*
 
 ###### Art. 2 Einsatzzeit und Einsatzmittel
 
@@ -37,7 +37,7 @@ beschliesst:
 
 - a. Mannschaft pro Stunde
 - b. Funktionär des Kantons oder der Gemeinde pro Stunde
-- c. Chemiefachberater
+- c. \* …
 
 <sup>2</sup> Die Kosten für die Verpflegung und allenfalls der Unterbringung sowie weitere, von der Einsatzleitung angeordneter Auslagen der Einsatzkräfte, werden separat verrechnet.
 
@@ -68,8 +68,7 @@ beschliesst:
 - d. Ölwehranhänger gross
 - e. Ölwehranhänger klein
 - f. Mobile Ölsperreinheit (Anhänger)
-- g. Wechselabrollbehälter (Chemiewehr)
-- h. Wechselabrollbehälter (Chemiewehr, bei kurzfristigem Einsatz ohne Vollschutz, max. 2 Stunden)
+- g.–h. \* …
 - i. Motorspritze (Typ IV Löschpumpe)
 - k. Motorspritze (Typ II + III)
 
@@ -97,15 +96,21 @@ beschliesst:
 - b. gemeindeeigene Fahrzeuge und Gerätschaften gemäss den Ansätzen dieser Ausführungsbestimmungen;
 - c. übrige Kosten gemäss den Ansätzen dieser Ausführungsbestimmungen.
 
-###### Art. 9 Rechnungstellung
+###### Art. 9 Rechnungstellung a. Stützpunktpunkaufgaben und Ölwehr \*
 
 <sup>1</sup> Dem oder der Kostenpflichtigen werden die Kosten gemäss Art. 3 bis 7 dieser Ausführungsbestimmungen in Rechnung gestellt:
 
 - a. durch die Einwohnergemeinde bei alleinigem Einsatz der Gemeindefeuerwehr für Stützpunktaufgaben und der Gemeindeölwehr;
-- b. durch das Amt für Landwirtschaft und Umwelt beim Einsatz der Ölwehrstützpunkte Sarnen oder Engelberg sowie des Chemiewehrstützpunktes Sarnen;
+- b. \* durch das Amt für Landwirtschaft und Umwelt beim Einsatz der Ölwehrstützpunkte Sarnen oder Engelberg;
 - c. durch das Feuerwehrinspektorat in den übrigen Fällen.
 
 <sup>2</sup> Für die Rechnungsführung und das Inkasso wird eine Gebühr von Fr. 90.– pro Stunde verrechnet. Der Mindestansatz beträgt eine Stunde.
+
+###### Art. 9a \* b. Chemie- und Strahlenwehr
+
+<sup>1</sup> Dem oder der Kostenpflichtigen werden die Kosten für Einsätze der ausserkantonalen Chemie- und Strahlenwehrstützpunkte gemäss den jeweils anwendbaren Tarifen und Gebühren des unterstützenden Stützpunkt-Kantons durch das Amt für Landwirtschaft und Umwelt in Rechnung gestellt.
+
+<sup>2</sup> Für die Rechnungsführung und das Inkasso gilt Art. 9 Abs. 2 dieser Ausführungsbestimmungen.
 
 ###### Art. 10 Lohnausfall, Sold und Ausbildung
 
@@ -121,6 +126,10 @@ Ursprüngliches Inkrafttreten 1. Januar 2018
 
 Aufgehobener Erlass: Ausführungsbestimmungen über die Kosten für Ölwehr-, Chemiewehr- und Strahlenschutzeinsätze vom 03. Juli 2001 (OGS 2001, 55, OGS 2007, 26 und 35)
 
+Geändert durch:
+
+- Nachtrag vom 17. November 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 60)
+
 OGS 2017, 67
 
 # Änderungstabelle - Nach Beschluss
@@ -128,12 +137,26 @@ OGS 2017, 67
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 05.12.2017 | 01.01.2018 | Erlass | Erstfassung | OGS 2017, 67 |
+| 17.11.2020 | 01.01.2021 | Art. 1 Abs. 1 | geändert | OGS 2020, 60 |
+| 17.11.2020 | 01.01.2021 | Art. 3 Abs. 1, c. | aufgehoben | OGS 2020, 60 |
+| 17.11.2020 | 01.01.2021 | Art. 5 Abs. 2, g. | aufgehoben | OGS 2020, 60 |
+| 17.11.2020 | 01.01.2021 | Art. 5 Abs. 2, h. | aufgehoben | OGS 2020, 60 |
+| 17.11.2020 | 01.01.2021 | Art. 9 | Titel geändert | OGS 2020, 60 |
+| 17.11.2020 | 01.01.2021 | Art. 9 Abs. 1, b. | geändert | OGS 2020, 60 |
+| 17.11.2020 | 01.01.2021 | Art. 9a | eingefügt | OGS 2020, 60 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.12.2017 | 01.01.2018 | Erstfassung | OGS 2017, 67 |
+| Art. 1 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | OGS 2020, 60 |
+| Art. 3 Abs. 1, c. | 17.11.2020 | 01.01.2021 | aufgehoben | OGS 2020, 60 |
+| Art. 5 Abs. 2, g. | 17.11.2020 | 01.01.2021 | aufgehoben | OGS 2020, 60 |
+| Art. 5 Abs. 2, h. | 17.11.2020 | 01.01.2021 | aufgehoben | OGS 2020, 60 |
+| Art. 9 | 17.11.2020 | 01.01.2021 | Titel geändert | OGS 2020, 60 |
+| Art. 9 Abs. 1, b. | 17.11.2020 | 01.01.2021 | geändert | OGS 2020, 60 |
+| Art. 9a | 17.11.2020 | 01.01.2021 | eingefügt | OGS 2020, 60 |
 
 [^1]: GDB 546.1
 [^2]: GDB 780.31
