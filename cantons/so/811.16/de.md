@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.16"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung"
 lang: "de"
-version: "2020-10-19"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.16/versions/5010/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.16/versions/5040/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16507"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung
 
 (kantonale Epidemienverordnung, V EpG)
 
-Vom 30.04.2019 (Stand 19.10.2020)
+Vom 30.04.2019 (Stand 01.01.2021)
 
 Der Regierungsrat
 
@@ -64,9 +64,9 @@ beschliesst:
 
 <sup>1</sup> Der Kantonsapotheker oder die Kantonsapothekerin bezeichnet gemäss Artikel 63 Absätze 1 und 2 EpV[^17] die kantonalen Anlieferstellen für die Verteilung von Heilmitteln des Bundes, meldet diese dem Bund und sorgt für die rechtzeitige Weiterverteilung der angelieferten Heilmitteln.
 
-###### § 5 Amteiärzte und Amteiärztinnen
+###### § 5 Infektionsärzte und Infektionsärztinnen\*
 
-<sup>1</sup> Die Amteiärzte und Amteiärztinnen unterstützen den Kantonsarzt oder die Kantonsärztin bei der Aufgabenerfüllung. Ihnen können in besonderen und ausserordentlichen Lagen einzelne Aufgaben übertragen werden.
+<sup>1</sup> Die Infektionsärzte und Infektionsärztinnen unterstützen den Kantonsarzt oder die Kantonsärztin bei der Aufgabenerfüllung. Ihnen können in besonderen und ausserordentlichen Lagen einzelne Aufgaben übertragen werden. \*
 
 ###### § 6 Schulärztlicher Dienst
 
@@ -99,6 +99,8 @@ GS 2019, 12
 | 19.10.2020 | 19.10.2020 | § 2 Abs. 1, a) | geändert | GS 2020, 59 |
 | 19.10.2020 | 19.10.2020 | § 3 Abs. 2, g) | geändert | GS 2020, 59 |
 | 19.10.2020 | 19.10.2020 | § 3 Abs. 2, g<sup>bis</sup>) | eingefügt | GS 2020, 59 |
+| 27.10.2020 | 01.01.2021 | § 5 | Sachüberschrift geändert | GS 2010, 62 |
+| 27.10.2020 | 01.01.2021 | § 5 Abs. 1 | geändert | GS 2010, 62 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -109,6 +111,8 @@ GS 2019, 12
 | § 2 Abs. 1, a) | 19.10.2020 | 19.10.2020 | geändert | GS 2020, 59 |
 | § 3 Abs. 2, g) | 19.10.2020 | 19.10.2020 | geändert | GS 2020, 59 |
 | § 3 Abs. 2, g<sup>bis</sup>) | 19.10.2020 | 19.10.2020 | eingefügt | GS 2020, 59 |
+| § 5 | 27.10.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2010, 62 |
+| § 5 Abs. 1 | 27.10.2020 | 01.01.2021 | geändert | GS 2010, 62 |
 
 [^1]: BGS 811.11.
 [^2]: SR 818.101.
