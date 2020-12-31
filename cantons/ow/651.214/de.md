@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.214"
 title: "Schonvorschriften über die Fischerei"
 lang: "de"
-version: "2020-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.214/versions/1395/show_as_json"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.214/versions/1485/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13334"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schonvorschriften über die Fischerei
 
-vom 26.11.2012 (Stand 01.01.2020)
+vom 26.11.2012 (Stand 01.01.2021)
 
 Das Volkswirtschaftsdepartement des Kantons Obwalden,
 
@@ -53,7 +53,7 @@ beschliesst:
 - 4. Felchen (Coregonus spp.)
 - 5. Zander (Sander lucioperca)
 - 6. Egli (Perca fluviatilis)
-- 7. Aal (Anguilla anguilla)
+- 7. \* …
 
 <sup>2</sup> Im Alpnachersee gelten die Fangmindestmasse gemäss § 19 der Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee vom 4. Juni 2008[^3].
 
@@ -75,7 +75,8 @@ geändert durch:
 
 - Nachtrag vom 26. Mai 2014, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 18. Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 24),
 - Nachtrag vom 9. November 2018 (OGS 2018, 39), vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 21. Dezember 2018, in Kraft seit 1. Januar 2019 (OGS 2019, 1),
-- geändert durch Nachtrag vom 14. Oktober 2019, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 22. November 2019, in Kraft seit 1. Januar 2020 (OGS 2019, 54)
+- Nachtrag vom 14. Oktober 2019, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt am 22. November 2019, in Kraft seit 1. Januar 2020 (OGS 2019, 54),
+- Nachtrag vom 9. Dezember 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 61)
 
 OGS 2012, 64
 
@@ -92,6 +93,7 @@ OGS 2012, 64
 | 26.05.2014 | 01.07.2014 | Art. 2 Abs. 1, 1., f. | aufgehoben | OGS 2014, 24 |
 | 09.11.2018 | 01.01.2019 | Art. 2 Abs. 1, 2. | geändert | OGS 2018, 39 |
 | 14.10.2019 | 01.01.2020 | Art. 1 Abs. 1, 5. | geändert | OGS 2019, 54 |
+| 09.12.2020 | 01.01.2021 | Art. 2 Abs. 1, 7. | aufgehoben | OGS 2020, 61 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -106,6 +108,7 @@ OGS 2012, 64
 | Art. 2 Abs. 1, 1., e. | 26.05.2014 | 01.07.2014 | aufgehoben | OGS 2014, 24 |
 | Art. 2 Abs. 1, 1., f. | 26.05.2014 | 01.07.2014 | aufgehoben | OGS 2014, 24 |
 | Art. 2 Abs. 1, 2. | 09.11.2018 | 01.01.2019 | geändert | OGS 2018, 39 |
+| Art. 2 Abs. 1, 7. | 09.12.2020 | 01.01.2021 | aufgehoben | OGS 2020, 61 |
 
 [^1]: GDB 651.21
 [^2]: GDB 651.311; Absatznummer 4 formlos geändert in Absatznummer 3
