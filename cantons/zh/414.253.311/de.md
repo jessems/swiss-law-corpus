@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.311"
 title: "Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://zh.odat.ch/cc/414.253.311-108.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/414.253.311-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,17 +26,17 @@ beschliesst:
 
 Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] die Bachelorstudiengänge des Departements Life Sciences und Facility Management.
 
-###### § 2 Anhang
+###### § 2[^3] Anhang
 
-Einzelheiten zu den Studiengängen, insbesondere zu den zu belegenden Modulen, den Modulgruppen, den Modultypen und der Anzahl Credits pro Modul, werden in einem Anhang geregelt.
+Einzelheiten zu den Studiengängen, zu den zu belegenden Modulen, den Modulgruppen, den Modultypen und der Anzahl ECTS-Credits pro Modul, werden in einem Anhang geregelt.
 
 ###### § 3 Studiengänge und Studienform
 
-<sup>1</sup> Am Departement Life Sciences und Facility Management der ZHAW können in den Bachelorstudiengängen folgende Vertiefungen studiert werden:
+<sup>1</sup> Am Departement Life Sciences und Facility Management der ZHAW können in den aufgeführten Bachelorstudiengängen folgende Vertiefungen angeboten werden:
 
 - a. [^3] Biotechnologie
-  - Biotechnologie,
-  - Pharmazeutische Technologie,
+  - Bioprozessentwicklung und Bioengineering,
+  - Molekular-, Mikro- und Zellbiologie,
 - b. Chemie
   - Chemie,
   - Biologische Chemie,
@@ -58,9 +58,9 @@ Einzelheiten zu den Studiengängen, insbesondere zu den zu belegenden Modulen, d
 
 <sup>2</sup> Die Bachelorstudiengänge können als Vollzeit- und als Teilzeitstudium angeboten werden.
 
-###### § 4 Anrechnung von Credits
+###### § 4 Anrechnung von ECTS-Credits
 
-An der ZHAW oder andernorts erworbene Credits können höchstens zehn Jahre ab dem Semester ihres Erwerbs angerechnet werden. Über Ausnahmen entscheidet die Studienleitung.
+An der ZHAW oder andernorts erworbene ECTS-Credits[^3] können höchstens zehn Jahre ab dem Semester ihres Erwerbs angerechnet werden. Über Ausnahmen entscheidet die Studienleitung.
 
 # B. Zulassung zum Studium
 
@@ -74,7 +74,7 @@ Für nicht prüfungsfrei zugelassene Studienanwärterinnen und Studienanwärter 
 
 ###### § 7 Eintrittsbedingungen
 
-<sup>1</sup> Für einen Eintritt ins dritte Semester müssen mindestens 40 Credits in den für den Studiengang im Anhang vorgegebenen Modulen erworben sein.
+<sup>1</sup> Für einen Eintritt ins dritte Semester müssen mindestens 40 ECTS-Credits[^3] in den für den Studiengang im Anhang vorgegebenen Modulen erworben sein.
 
 <sup>2</sup> Für Teilzeitstudierende gelten grundsätzlich die gleichen Eintrittsbedingungen. Über Ausnahmen entscheidet die Studienleitung.
 
@@ -116,7 +116,7 @@ Ein Modul ist bestanden, wenn
 - b. keine Kursnote unter 2,5 liegt und
 - c. alle Kurse, die nicht benotet werden, bestanden sind.
 
-###### § 14[^5] Überzählige Credits aus Wahlpflichtmodulen
+###### § 14[^5] Überzählige ECTS-Credits aus Wahlpflichtmodulen
 
 <sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 
@@ -136,7 +136,7 @@ Der Termin für die Anmeldungen wird von der Studienleitung bekannt gegeben. Bei
 
 # F. Studienabschluss und Bachelordiplom
 
-###### § 16[^4] Titel
+###### § 16[^3] Titel
 
 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
@@ -148,11 +148,11 @@ Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
 ###### § 17 Bestehensvoraussetzungen
 
-Das Studium ist bestanden, wenn aus Pflicht- und Wahlpflichtmodulen des Studienganges gemäss Anhang 180 Credits erworben oder anerkannt wurden.
+Das Studium ist bestanden, wenn aus Pflicht- und Wahlpflichtmodulen des Studienganges gemäss Anhang 180 ECTS-Credits[^3] erworben oder anerkannt wurden.
 
 ###### § 18[^5] Abschlussnote
 
-Die Abschlussnote setzt sich aus den Noten aller promotionsrelevanten Module zusammen. Die Modulnoten werden nach Credits gewichtet.
+Die Abschlussnote setzt sich aus den Noten aller promotionsrelevanten Module zusammen. Die Modulnoten werden nach ECTS-Credits[^3] gewichtet.
 
 # G. Schluss- und Übergangsbestimmungen
 
@@ -196,9 +196,17 @@ Für Studierende, die ihr Studium vor dem Herbstsemester 2016/2017 aufgenommen h
 
 <sup>2</sup> Studierende im Teilzeitstudium, die ihr Studium per Herbstsemester 2018/2019 oder 2019/2020 aufgenommen haben, schliessen mit den Vertiefungstiteln gemäss der nach der Änderung vom 22. August 2019 geltenden Regelung ab.
 
-# Anhänge[^12] zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften
+# L. Übergangsbestimmungen zur Änderung vom 20. August 2020[^12]
 
-Die Anhänge zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften werden weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Sie können bei der
+###### § 25[^12] Studiengang Biotechnologie
+
+<sup>1</sup> Studierende im Vollzeitstudium, die ihr Studium vor dem Herbstsemester 2021/2022 aufgenommen haben, und Studierende im Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2019/2020 aufgenommen und dieses bis Ende Frühlingssemester 2023 nicht beendet haben, schliessen mit den Vertiefungstiteln gemäss der nach der Änderung vom 20. August 2020 geltenden Regelung ab. Ausgenommen sind jene Studierende, die im Herbstsemester 2023/2024 lediglich noch die Bachelorarbeit bestehen müssen. Diese Studierenden schliessen erst dann, wenn sie das Studium auf Ende Herbstsemester 2023/2024 nicht beendet haben, mit den Vertiefungstiteln gemäss der nach der Änderung vom 20. August 2020 geltenden Regelung ab.
+
+<sup>2</sup> Studierende im Teilzeitstudium, die ihr Studium auf Herbstsemester 2019/2020 oder 2020/2021 aufgenommen haben, schliessen mit den Vertiefungstiteln gemäss der nach der Änderung vom 20. August 2020 geltenden Regelung ab.
+
+# Anhang[^3] zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
@@ -210,11 +218,13 @@ Postfach
 
 8400 Winterthur
 
-bezogen oder unter www.zhaw.ch eingesehen werden.
+bezogen oder unter (
+
+www.zhaw.ch ) eingesehen werden.
 
 [^1]: OS 65, 31. Vom Fachhochschulrat genehmigt am 15. Dezember 2009.
 [^2]: LS 414.252.3.
-[^3]: Fassung gemäss B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
+[^3]: Fassung gemäss B vom 20. August 2020 (OS 75, 574; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
 [^4]: Fassung gemäss B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
 [^5]: Fassung gemäss B vom 22. August 2019 (OS 75, 32; ABl 2019-11-01). In Kraft seit 1. April 2020.
 [^6]: Fassung gemäss B vom 10. Mai 2016 (OS 71, 235; ABl 2016-06-10). In Kraft seit 1. August 2016.
@@ -223,5 +233,7 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^9]: Eingefügt durch B vom 10. Mai 2016 (OS 71, 235; ABl 2016-06-10). In Kraft seit 1. August 2016.
 [^10]: Eingefügt durch B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
 [^11]: Eingefügt durch B vom 22. August 2019 (OS 75, 32; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^12]: Eingefügt durch B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
-[^13]: Fassung gemäss B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft seit 1. August 2015.
+[^12]: Eingefügt durch B vom 20. August 2020 (OS 75, 574; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
+[^13]: Eingefügt durch B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
+[^14]: Fassung gemäss B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
+[^15]: Fassung gemäss B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft seit 1. August 2015.
