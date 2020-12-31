@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.14"
 title: "Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus"
 lang: "de"
-version: "2020-06-20"
-source: "https://www.lexfind.ch/tolv/188759/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193069/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32428"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 zur Äufnung des Lotteriefonds und des Sportfonds in Folge
 des Coronavirus
 (COVID-19-Lotterie- und Sportfondsverordnung)
-Vom 7. April 2020 (Stand 20. Juni 2020)
+Vom 7. April 2020 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf die §§ 9 Abs. 2 und 29 Abs. 1 des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltgesetz, FHG)
@@ -36,12 +36,10 @@ Auswirkungen des Coronavirus erleiden.
 Umfang
 1
 Vom Konto 2980.30 (Überschüsse Bewirtschaftung Fondsvermögen ab
-2009) werden im Rahmen des Rechnungsabschlusses 2020 maximal fünf
-Millionen Franken dem Lotteriefonds sowie maximal fünf Millionen Franken dem Sportfonds gutgeschrieben.
-§ 3
-Äufnung
-1
-Die Äufnung der beiden Fonds erfolgt per Ende 2020.
+2009) werden im Rahmen des Rechnungsabschlusses 2020 sowie des Rechnungsabschlusses 2021 gesamthaft maximal fünf Millionen Franken dem
+Lotteriefonds sowie gesamthaft maximal fünf Millionen Franken dem
+Sportfonds gutgeschrieben. *
+
 1)
 2)
 
@@ -53,9 +51,14 @@ GS 2020/015
 1
 
 612.14
+§ 3
+Äufnung
+1
+Die Äufnung der beiden Fonds erfolgt per Ende 2020 sowie per Ende
+2021. *
 2
-
-Die kantonale Finanzverwaltung nimmt per 31. Dezember 2020 die notwendigen Buchungen vor.
+Die kantonale Finanzverwaltung nimmt per 31. Dezember 2020 sowie per
+31. Dezember 2021 die notwendigen Buchungen vor. *
 § 4
 Lotteriefonds
 1
@@ -99,26 +102,41 @@ Beschluss
 07.04.2020
 09.06.2020
 09.06.2020
+15.12.2020
+15.12.2020
+15.12.2020
 
 Inkrafttreten
 10.04.2020
 20.06.2020
 20.06.2020
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
 § 4 Abs. 3
 § 4 Abs. 4
+§ 2 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 2
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2020/015
 GS 2020/028
 GS 2020/028
+GS 2020/091
+GS 2020/091
+GS 2020/091
 
 3
 
@@ -127,6 +145,9 @@ GS 2020/028
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 2 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 2
 § 4 Abs. 3
 § 4 Abs. 4
 
@@ -134,20 +155,32 @@ Erlass
 
 Beschluss
 07.04.2020
+15.12.2020
+15.12.2020
+15.12.2020
 09.06.2020
 09.06.2020
 
 Inkrafttreten
 10.04.2020
+01.01.2021
+01.01.2021
+01.01.2021
 20.06.2020
 20.06.2020
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
 eingefügt
 
 GS Fundstelle
 GS 2020/015
+GS 2020/091
+GS 2020/091
+GS 2020/091
 GS 2020/028
 GS 2020/028
