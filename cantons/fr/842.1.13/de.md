@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.13/versions/6869/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.13/versions/6870/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Verbilligung der Krankenkassenprämien
 
 (VKP)
 
-vom 08.11.2011 (Fassung in Kraft getreten am 01.01.2020)
+vom 08.11.2011 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -120,7 +120,7 @@ Für die Berechnung des anrechenbaren Einkommens ist die Spalte «Massgebend fü
 
 <sup>1</sup> Die Ansätze der Prämienverbilligung werden in der Tabelle im Anhang festgesetzt.
 
-<sup>2</sup> Für Kinder und junge Erwachsene in Ausbildung bis zum 25. Altersjahr beträgt der Ansatz der Verbilligung mindestens 50 % der regionalen Durchschnittsprämie.
+<sup>2</sup> Für Kinder beträgt der Ansatz der Verbilligung mindestens 80 % der regionalen Durchschnittsprämie, und für junge Erwachsene in Ausbildung bis zum 25. Altersjahr beträgt der Ansatz der Verbilligung mindestens 50 % der regionalen Durchschnittsprämie.
 
 <sup>3</sup> Der massgebende Betrag der Durchschnittsprämie entspricht 93 % des vom Eidgenössischen Departement des Innern für die Berechnung der Ergänzungsleistungen zur AHV und IV festgelegten Betrags, aufgerundet auf den nächsten Franken.
 
@@ -164,7 +164,7 @@ Für die Berechnung des anrechenbaren Einkommens ist die Spalte «Massgebend fü
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Höhe der Prämienverbilligung ( Art. 6 Abs. 1) (Art. 15 KVGG)](https://bdlf.fr.ch/api/annex_document_dictionaries/2450)
+- [Anhang 1: Höhe der Prämienverbilligung ( Art. 6 Abs. 1) (Art. 15 KVGG)](https://bdlf.fr.ch/api/annex_document_dictionaries/2480)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -191,6 +191,7 @@ Für die Berechnung des anrechenbaren Einkommens ist die Spalte «Massgebend fü
 | 11.10.2016 | Art. 6 | geändert | 01.01.2017 | 2016_129 |
 | 11.10.2016 | Anhang 1 | eingefügt | 01.01.2017 | 2016_129 |
 | 14.10.2019 | Art. 3 Abs. 1, c) | geändert | 01.01.2020 | 2019_081 |
+| 12.10.2020 | Art. 6 Abs. 2 | geändert | 01.01.2021 | 2020_133 |
 | 28.06.2021 | Art. 3 Abs. 4 | geändert | 01.01.2017 | 2021_077 |
 | 28.06.2021 | Art. 5 Abs. 5 | geändert | 01.01.2017 | 2021_077 |
 | 28.06.2021 | Art. 5 Abs. 6, a) | geändert | 01.01.2017 | 2021_077 |
@@ -221,6 +222,7 @@ Für die Berechnung des anrechenbaren Einkommens ist die Spalte «Massgebend fü
 | Art. 6 | geändert | 04.11.2014 | 01.01.2015 | 2014_083 |
 | Art. 6 | geändert | 06.10.2015 | 01.01.2016 | 2015_100 |
 | Art. 6 | geändert | 11.10.2016 | 01.01.2017 | 2016_129 |
+| Art. 6 Abs. 2 | geändert | 12.10.2020 | 01.01.2021 | 2020_133 |
 | Art. 7a | eingefügt | 20.11.2012 | 01.01.2013 | 2012_109 |
 | Art. 7a | geändert | 27.08.2013 | 01.01.2014 | 2013_067 |
 | Art. 7a | geändert | 04.11.2014 | 01.01.2015 | 2014_083 |
