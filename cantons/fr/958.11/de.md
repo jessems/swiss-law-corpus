@@ -1,120 +1,238 @@
 ---
 jurisdiction: "FR"
 number: "958.11"
-title: "Ausführungsreglement zum Lotteriegesetz"
+title: "Geldspielverordnung"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.11/versions/6339/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.11/versions/6782/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5910"
 format: "lexwork"
 ---
 
 958.11
 
-Ausführungsreglement zum Lotteriegesetz
+Geldspielverordnung
 
-vom 01.05.2001 (Fassung in Kraft getreten am 01.01.2003)
+(EVBGS)
+
+vom 14.12.2020 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf das Lotteriegesetz vom 14. Dezember 2000;
+gestützt auf das Geldspielgesetz vom 17. September 2020 (EGBGS);
 
-auf Antrag der Justiz-, Polizei- und Militärdirektion,
+auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 
-# 1 Lotterien
+# 1 Geschicklichkeitsgrossspiele
 
-###### Art. 1 Bewilligungsgesuch
+###### Art. 1 Betriebsabgabe
 
-<sup>1</sup> Das Gesuch um Erteilung einer Bewilligung für die Durchführung einer Lotterie muss schriftlich an das Amt für Gewerbepolizei (das Amt) gerichtet werden; es muss folgende Angaben enthalten:
+<sup>1</sup> Die Personen die Geschicklichkeitsgrossspiele durchführen, übermitteln dem Amt für Gewerbepolizei (das Amt) jedes Jahr eine Liste der durchgeführten Spiele sowie die Bewilligung der interkantonalen Behörde und den Betriebszeitraum jedes Apparates.
 
-- a) Name und Adresse der Gesuch stellenden Körperschaft, Anstalt, Personenvereinigung oder Stiftung;
-- b) die Zweckbestimmung des Erlöses der Lotterie;
-- c) die Art und der Gesamtwert der Gewinne;
-- d) die Anzahl der ausgegebenen Lose und deren Preis;
-- e) die Laufdauer der Lotterie;
-- f) das Datum der Ziehung.
+###### Art. 2 Rechtsmittel
 
-###### Art. 2 Frist
+<sup>1</sup> Gegen Verfügungen über die Betriebsabgabe für Geschicklichkeitsgrossspiele kann innert dreissig Tagen beim Amt Einsprache erhoben werden.
 
-<sup>1</sup> Das Bewilligungsgesuch muss spätestens 30 Tage vor dem Inverkehrbringen der Lose eingereicht werden.
+<sup>2</sup> Die Einspracheentscheide können mit Beschwerde beim Kantonsgericht angefochten werden.
 
-# 2 Gewerbsmässige Wetten
+# 2 Spiellokale
 
-###### Art. 3 Bewilligungsgesuch
+###### Art. 3 Gesuchverfahren für ein neues Spiellokal
 
-<sup>1</sup> Das Gesuch um Erteilung einer Bewilligung für die Durchführung von gewerbsmässigen Wetten muss zusammen mit den Auskünften nach Artikel 1 Bst. a schriftlich an das Amt gerichtet werden.
+<sup>1</sup> Das Patentgesuch für ein neues Spiellokal ist schriftlich an das Amt zu richten; folgende Unterlagen und Auskünfte müssen beigelegt werden:
 
-<sup>2</sup> Es muss ausserdem folgende Auskünfte und Unterlagen enthalten:
+- a) eine Kopie der Baubewilligung;
+- b) ein Auszug aus dem Grundbuch oder aus dem Kaufvertrag, der bescheinigt, dass die gesuchstellende Person Eigentümerin oder Eigentümer ist, oder die schriftliche Zustimmung der Eigentümerin oder des Eigentümers;
+- c) der Name des Spiellokals;
+- d) ein Auszug aus dem Strafregister der gesuchstellenden Person;
+- e) für gesuchstellende Personen aus Ländern, die weder der Europäischen Union noch der Europäischen Freihandelsassoziation angehören: eine Aufenthaltsbewilligung;
+- f) eine Bestätigung des Friedensgerichts, wonach die gesuchstellende Person handlungsfähig ist;
+- g) eine Wohnsitzbestätigung;
+- h) eine Bestätigung der Betreibungs- und Konkursämter der Wohngemeinden der letzten fünf Jahre, wonach gegen die gesuchstellende Person keine Verlustscheine bestehen;
+- i) ein Lebenslauf.
 
-- a) einen Gründungsakt oder die Statuten;
-- b) ein Rennreglement;
-- c) die Homologationsentscheide für die verwendeten Terminals;
-- d) eine Beschreibung des Standortes sowie eine Kopie der Bau- oder Errichtungsbewilligung.
+<sup>2</sup> Ausländische gesuchstellende Personen reichen anstelle der in Absatz 1 Bst. d, f und h aufgelisteten Unterlagen die von der zuständigen Behörde ihres Heimatstaates ausgestellten, als gleichwertig anerkannten Dokumente oder erforderlichen Bescheinigungen ein.
 
-###### Art. 4 Frist
+<sup>3</sup> Wird das Patent gemäss Artikel 12 EGBGS im Auftrag einer juristischen Person einer verantwortlichen Betriebsleiterin oder einem verantwortlichen Betriebsleiter erteilt, so müssen dem Patentgesuch folgende Unterlagen beigelegt werden:
 
-<sup>1</sup> Das Bewilligungsgesuch muss spätestens 90 Tage vor der Eröffnung der Wetten eingereicht werden.
+- a) ein Handelsregisterauszug;
+- b) ein Auszug aus dem Register des Betreibungsamtes am Sitz der juristischen Person für die letzten fünf Jahre;
+- c) anstelle der Nachweise gemäss Absatz 1 Bst. b ein Auszug aus dem Grundbuch oder aus dem Kaufvertrag, der bescheinigt, dass die juristische Person Eigentümerin ist, oder die schriftliche Zustimmung der Eigentümerin oder des Eigentümers.
 
-###### Art. 5 Berechnung der Abgabe
+<sup>4</sup> Die Unterlagen nach Absatz 1 Bst. d, f, g und h sowie jene nach Absatz 3 Bst. b dürfen bei ihrer Einreichung nicht mehr als drei Monate alt sein.
 
-<sup>1</sup> Um die Berechnung der Abgabe zu ermöglichen, muss die Organisatorin oder der Organisator allmonatlich beim Amt einen detaillierten Bericht über die erzielten finanziellen Ergebnisse einreichen.
+###### Art. 4 Gesuchverfahren für ein laufendes Spiellokal
 
-# 3 Lottos
+<sup>1</sup> Bei Übernahme eines laufenden Spiellokals ist das Patentgesuch zusammen mit den Unterlagen nach Artikel 3 Abs. 1 Bst. b–i schriftlich an das Amt zu richten.
 
-###### Art. 6 Bewilligungsgesuch
+###### Art. 5 Erstellung des Dossiers
 
-<sup>1</sup> Das Gesuch um Erteilung einer Bewilligung für die Durchführung eines Lottos muss zusammen mit den Auskünften nach Artikel 1 Bst. a–d schriftlich an den Oberamtmann gerichtet werden.
+<sup>1</sup> Das Amt kontrolliert die eingereichten Unterlagen und erstellt das für die Prüfung des Gesuchs erforderliche Dossier.
 
-<sup>2</sup> Es muss ausserdem bezeichnen:
+<sup>2</sup> Auf Verlangen der Entscheidbehörde kann es weitere Auskünfte einholen.
 
-- a) das Datum und den genauen Ort der Veranstaltung;
-- b) den Wert der Preise;
-- c) gegebenenfalls die Höhe der Entschädigung, die einer organisierenden Drittperson entrichtet wird, sowie genaue Angaben zu dieser Person.
+###### Art. 6 Fristen
 
-###### Art. 7 Frist
+<sup>1</sup> Bevor ein Patentgesuch für ein neues Spiellokal gestellt werden kann, ist ein Baugesuch einzureichen. Um die Koordination der Verfahren zu gewährleisten, wird die Einhaltung der Bedingungen, die von den für die Anwendung des Raumplanungs- und Baugesetzes zuständigen Behörden aufgestellt werden, im Entscheid über die Patenterteilung ausdrücklich vorbehalten.
 
-<sup>1</sup> Das Bewilligungsgesuch muss spätestens 30 Tage vor der Veranstaltung eingereicht werden.
+<sup>2</sup> Wird ein laufendes Spiellokal übernommen, so muss das Patentgesuch spätestens sechzig Tage vor der Betriebsaufnahme gestellt werden.
 
-###### Art. 8 Mitteilung
+###### Art. 7 Stellungnahmeverfahren
 
-<sup>1</sup> Der Oberamtmann teilt jede Bewilligung der Gemeinde mit, auf deren Gebiet das Lotto durchgeführt wird.
+<sup>1</sup> Für jedes Patentgesuch für ein neues Spiellokal oder für die Übernahme eines laufenden Spiellokals braucht es eine Stellungnahme der Gemeinde- und Oberamtsbehörden.
 
-# 4 Schlussbestimmungen
+###### Art. 8 Aktivitäten in einem Spiellokal
 
-###### Art. 9 Aufhebung bisherigen Rechts
+<sup>1</sup> Spiellokale dienen ausschliesslich der Durchführung von Geschicklichkeitsgrossspielen und von Unterhaltungsspielen im Sinne des Gesetzes über die Ausübung des Handels.
 
-<sup>1</sup> Der Beschluss vom 19. Dezember 1972 betreffend die Lotterien, Tombolas, Lottos und andere öffentliche Glücksspiele (SGF 958.11) wird aufgehoben.
+<sup>2</sup> Insbesondere der Verkauf und das Servieren von Speisen und Getränken ist in Spiellokalen verboten.
 
-###### Art. 10 Änderung bisherigen Rechts
+<sup>3</sup> Von diesem Verbot ausgenommen ist die Bereitstellung eines Automaten für alkoholfreie Getränke und Esswaren.
 
-<sup>1</sup> Der Tarif vom 9. Januar 1968 der Verwaltungsgebühren (SGF 126.21) wird wie folgt geändert:
+###### Art. 9 Patentablauf und Patenterneuerung
 
-...
+<sup>1</sup> Die Geltungsdauer eines Patents für ein Spiellokal endet jeweils am 31. Dezember.
 
-###### Art. 11 Inkrafttreten und Veröffentlichung
+<sup>2</sup> Bevor ein Patent erneuert wird, holt das Amt die Stellungnahme der Oberamtsperson und der Gemeinde ein.
 
-<sup>1</sup> Dieses Reglement tritt am 1. Juli 2001 in Kraft.
+###### Art. 10 Patententzug
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Amtliche Gesetzessammlung aufgenommen.
+<sup>1</sup> Im Falle eines Patententzugs nach Artikel 15 EGBGS gibt die Behörde der Betriebsführerin oder dem Betriebsführer in Übereinstimmung mit dem Gesetz über die Verwaltungsrechtspflege Gelegenheit zur Stellungnahme, bevor sie entscheidet.
 
-BL/AGS 2001 f 213 / d 216
+<sup>2</sup> In leichten Fällen wird anstelle des fakultativen Patententzugs eine Verwarnung ausgesprochen.
+
+<sup>3</sup> Wenn es die Umstände rechtfertigen, holt die zuständige Behörde die Stellungnahme der Oberamtsperson und der Kantonspolizei ein.
+
+###### Art. 11 Gebühren
+
+<sup>1</sup> Für die Erteilung eines Patents für ein Spiellokal wird eine Gebühr von 500 bis 800 Franken erhoben.
+
+<sup>2</sup> Bei Übernahme eines laufenden Spiellokals oder bei einer Patenterneuerung beträgt die Gebühr 300 Franken.
+
+<sup>3</sup> Für die Verweigerung oder den Entzug eines Patents erhebt die zuständige Behörde eine Gebühr von 100 bis 300 Franken.
+
+# 3 Kleine Pokerturniere
+
+###### Art. 12 Gesuchverfahren
+
+<sup>1</sup> Das Gesuch für die Durchführung eines kleinen Pokerturniers ist schriftlich an das Amt zu richten; folgende Unterlagen und Auskünfte müssen beigelegt werden:
+
+- a) der Name der gesuchstellenden juristischen Person;
+- b) ein Handelsregisterauszug;
+- c) eine Bestätigung des Betreibungsamtes am Sitz der gesuchstellenden Person für die letzten fünf Jahre, wonach gegen die gesuchstellende Person keine Verlustscheine bestehen;
+- d) die Identität und die vollständigen Kontaktdaten der Turnierveranstalterinnen und Turnierveranstalter;
+- e) ein Strafregisterauszug für jede Veranstalterin und jeden Veranstalter;
+- f) eine Bestätigung der Betreibungsämter der Wohngemeinden aller Veranstalterinnen und Veranstalter für die letzten fünf Jahre, wonach gegen die Veranstalterinnen und Veranstalter keine Verlustscheine bestehen;
+- g) Name und Adresse aller Orte, an denen das Turnier stattfinden soll, und die schriftliche Zustimmung der Eigentümerin oder des Eigentümers;
+- h) der Durchführungszeitraum sowie die Daten und Uhrzeiten des Turniers;
+- i) der Spielablauf und die Spielregeln;
+- j) die Informationen zum Schutz der Spielerinnen und Spieler vor exzessivem Geldspiel.
+
+<sup>2</sup> Ausländische Veranstalterinnen und Veranstalter reichen anstelle der Unterlagen nach Absatz 1 Bst. e und f die von der zuständigen Behörde ihres Heimatstaates ausgestellten, als gleichwertig anerkannten Dokumente oder erforderlichen Bescheinigungen ein.
+
+<sup>3</sup> Die Unterlagen nach Absatz 1 Bst. c, e und f dürfen bei ihrer Einreichung nicht mehr als drei Monate alt sein.
+
+<sup>4</sup> Bei regelmässigen Turnieren müssen dem Gesuch zudem folgende Unterlagen beigelegt werden:
+
+- a) ein Plan mit konkreten Massnahmen gegen das exzessive Geldspiel und illegale Spiele;
+- b) ein Konzept für die regelmässige Schulung des Personals;
+- c) ein System, mit dem den Veranstalterinnen und Veranstaltern und dem Personal die Teilnahme am Turnier verboten wird;
+- d) ein System zur Rückverfolgung der Spielerinnen und Spieler.
+
+###### Art. 13 Erstellung des Dossiers
+
+<sup>1</sup> Das Amt kontrolliert die eingereichten Unterlagen und erstellt das für die Prüfung des Gesuchs erforderliche Dossier.
+
+<sup>2</sup> Bei Bedarf kann es weitere Auskünfte einholen.
+
+###### Art. 14 Frist
+
+<sup>1</sup> Das Bewilligungsgesuch muss spätestens sechzig Tage vor Beginn der Turnierdurchführung gestellt werden.
+
+###### Art. 15 Stellungnahmeverfahren
+
+<sup>1</sup> Für jedes Gesuch für die Durchführung eines kleinen Pokerturniers braucht es eine Stellungnahme der Gemeinde- und Oberamtsbehörden, der Kantonspolizei und der für die Prävention von exzessivem Geldspiel zuständigen Direktion, d. h. der Direktion für Gesundheit und Soziales.
+
+###### Art. 16 Erneuerung einer Bewilligung
+
+<sup>1</sup> Bevor eine Bewilligung erneuert wird, überprüft das Amt das Dossier.
+
+<sup>2</sup> Es verlangt von der Veranstalterin oder vom Veranstalter neue Dokumente.
+
+<sup>3</sup> Bei Bedarf holt es die Stellungnahmen der Behörden nach Artikel 15 ein.
+
+###### Art. 17 Gebühren
+
+<sup>1</sup> Für die Erteilung einer Bewilligung für die Durchführung eines gelegentlichen kleinen Pokerturniers wird eine Gebühr von 150 Franken erhoben.
+
+<sup>2</sup> Für die Erteilung einer halbjährlichen Bewilligung für die Durchführung eines regelmässigen kleinen Pokerturniers wird eine Gebühr von 1000 Franken erhoben.
+
+# 4 Kleinlotterien und Lottos
+
+###### Art. 18 Gesuchverfahren für Kleinlotterien
+
+<sup>1</sup> Das Gesuch für die Durchführung einer Kleinlotterie ist mit den folgenden Auskünften schriftlich an das Amt zu richten:
+
+- a) Name der gesuchstellenden juristischen Person;
+- b) geplante Verwendung der erzielten Reingewinne;
+- c) wenn die Lotterie Dritten anvertraut wird: Name der Veranstalterin oder des Veranstalters und gemeinnützige Zwecke, die er oder sie verfolgt;
+- d) Konzept des Spiels, das dessen Transparenz und eine geringe Gefahr von exzessivem Geldspiel sicherstellt;
+- e) Betrag des Höchsteinsatzes;
+- f) Summe aller Einsätze;
+- g) Konzept für die Rückverteilung an die Spielerinnen und Spieler;
+- h) Anteil der Gewinnlose;
+- i) Dauer der Lotterie.
+
+###### Art. 19 Gesuchverfahren für Lottos
+
+<sup>1</sup> Das Gesuch für die Durchführung eines Lottos ist mit den Auskünften nach Artikel 18 Abs. 1 Bst. a–h schriftlich an die Oberamtsperson zu richten.
+
+<sup>2</sup> Ausserdem muss die Veranstalterin oder der Veranstalter das Datum und den Ort des Unterhaltungsanlasses angeben.
+
+###### Art. 20 Frist
+
+<sup>1</sup> Das Bewilligungsgesuch muss spätestens dreissig Tage vor Beginn der Veranstaltung gestellt werden.
+
+###### Art. 21 Gebühr
+
+<sup>1</sup> Für die Erteilung einer Bewilligung für eine Kleinlotterie oder ein Lotto wird eine Gebühr von 100 Franken erhoben.
+
+# 5 Tombolas
+
+###### Art. 22 Vorankündigung
+
+<sup>1</sup> Die Veranstalterinnen und Veranstalter von Tombolas, das heisst von Kleinlotterien und Lottos, die bei einem Unterhaltungsanlass angeboten werden, bei denen die Summe aller Einsätze 50'000 Franken nicht übersteigt und deren Gewinne ausschliesslich in Sachpreisen bestehen, teilen der Oberamtsperson vor der Durchführung folgende Informationen mit:
+
+- a) Ort und Datum der Veranstaltung;
+- b) Summe aller Einsätze;
+- c) Art der Preise.
+
+# 6 Gemeinsame Bestimmungen
+
+###### Art. 23 Zahlungspflichtige Person
+
+<sup>1</sup> Die Gebühren, an die Bewilligungen für die Durchführung von Kleinspielen geknüpft sind, werden von der Person geschuldet, der die Bewilligung erteilt wird.
+
+###### Art. 24 Verzugszinsen
+
+<sup>1</sup> Verzugszinsen sind ab dem auf der Rechnung erwähnten Fälligkeitstag geschuldet.
+
+<sup>2</sup> Ihr Satz entspricht demjenigen, der jährlich von der für die direkten Steuern zuständigen Direktion, d. h. die Finanzdirektion, für den Bezug der Steuerforderungen festgesetzt wird.
+
+2020_183
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 01.05.2001 | Erlass | Grunderlass | 01.07.2001 | BL/AGS 2001 f 213 / d 216 |
-| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 5 | geändert | 01.01.2003 | 2002_120 |
+| 14.12.2020 | Erlass | Grunderlass | 01.01.2021 | 2020_183 |
+| 24.02.2021 | Art. 19 Abs. 1 | geändert | 01.01.2021 | 2021_029 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 01.05.2001 | 01.07.2001 | BL/AGS 2001 f 213 / d 216 |
-| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Erlass | Grunderlass | 14.12.2020 | 01.01.2021 | 2020_183 |
+| Art. 19 Abs. 1 | geändert | 24.02.2021 | 01.01.2021 | 2021_029 |
