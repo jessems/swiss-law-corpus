@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "836.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/836.1-079.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/836.1-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22319"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -54,7 +54,7 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 
 <sup>1</sup> Die Familienzulagen für Erwerbstätige und die Verwaltungskosten werden durch Beiträge der Arbeitgebenden, der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender und der Selbstständigerwerbenden finanziert.
 
-<sup>2</sup> Jede Familienausgleichskasse legt die Höhe der Beitragssätze fest. Sie berücksichtigt dabei ihren Bedarf für die Familienzulagen, für die Deckung der Verwaltungskosten und für die Äufnung der Schwankungsreserve.
+<sup>2</sup> Jede Familienausgleichskasse legt die Höhe der Beitragssätze fest. Sie berücksichtigt dabei ihren Bedarf für die Familienzulagen, die Deckung der Verwaltungskosten, die Äufnung der Schwankungsreserve und den Lastenausgleich.[^10]
 
 ###### § 6[^9] Pflichten
 
@@ -72,6 +72,42 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 
 <sup>2</sup> Die Erwerbstätigen teilen der Familienausgleichskasse unverzüglich jede Veränderung mit, die ihren Anspruch beeinflussen könnte. Die Arbeitnehmenden können diese Mitteilung gegenüber den Arbeitgebenden vornehmen.
 
+###### § 7a[^11] Lastenausgleich – a. Grundsatz
+
+<sup>1</sup> Die unterschiedlichen Lasten der Familienausgleichskassen aus den Zulagenzahlungen für Arbeitnehmende werden durch die Zahlung von Ausgleichsabgaben und den Bezug von Ausgleichsbeiträgen teilweise ausgeglichen (teilweiser Lastenausgleich).
+
+<sup>2</sup> Der Lastenausgleich erfolgt für jedes Kalenderjahr. Die Summe der Ausgleichsabgaben entspricht der Summe der Ausgleichsbeiträge.
+
+###### § 7b[^11] b. Risikosatz
+
+<sup>1</sup> Der Risikosatz einer Familienausgleichskasse ergibt sich aus dem Verhältnis zwischen den von ihr jährlich im gesetzlichen Umfang an Arbeitnehmende ausgerichteten Familienzulagen und den AHV-pflichtigen Einkommen der Arbeitnehmenden.
+
+<sup>2</sup> Der durchschnittliche Risikosatz ergibt sich aus dem Verhältnis zwischen den von sämtlichen im Kanton tätigen Familienausgleichskassen jährlich im gesetzlichen Umfang an Arbeitnehmende ausgerichteten Familienzulagen und den AHV-pflichtigen Einkommen der Arbeitnehmenden.
+
+<sup>3</sup> Der um 5% erhöhte durchschnittliche Risikosatz bildet den oberen massgebenden Risikosatz. Der um 5% verringerte durchschnittliche Risikosatz bildet den unteren massgebenden Risikosatz.
+
+###### § 7c[^11] c. Ausgleichsabgabe
+
+<sup>1</sup> Unterschreitet der Risikosatz einer Familienausgleichskasse den unteren massgebenden Risikosatz, entrichtet sie eine Ausgleichsabgabe.
+
+<sup>2</sup> Die Ausgleichsabgabe entspricht der Differenz zwischen dem unteren massgebenden Risikosatz und dem Risikosatz der Familienausgleichskasse, bezogen auf die Summe des AHV-pflichtigen Einkommens der Arbeitnehmenden.
+
+<sup>3</sup> Die nach Abs. 2 berechnete Ausgleichsabgabe verringert sich, wenn die Summe aller Ausgleichsabgaben die Summe aller Ausgleichsbeiträge übersteigt. Die Ausgleichsabgabe wird im Verhältnis der Summe aller Ausgleichsbeiträge zur Summe aller Ausgleichsabgaben gekürzt.
+
+###### § 7d[^11] d. Ausgleichsbeitrag
+
+<sup>1</sup> Überschreitet der Risikosatz einer Familienausgleichskasse den oberen massgebenden Risikosatz, erhält sie einen Ausgleichsbeitrag.
+
+<sup>2</sup> Der Ausgleichsbeitrag entspricht der Differenz zwischen dem Risikosatz der Familienausgleichskasse und dem oberen massgebenden Risikosatz, bezogen auf die Summe des AHV-pflichtigen Einkommens der Arbeitnehmenden.
+
+<sup>3</sup> Der nach Abs. 2 berechnete Ausgleichsbeitrag verringert sich, wenn die Summe aller Ausgleichsbeiträge die Summe aller Ausgleichsabgaben übersteigt. Der Ausgleichsbeitrag wird im Verhältnis der Summe aller Ausgleichsabgaben zur Summe aller Ausgleichsbeiträge gekürzt.
+
+###### § 7e[^11] e. Verfahren
+
+<sup>1</sup> Die Direktion ist zuständig für den Lastenausgleich. Sie erhebt die Ausgleichsabgaben und richtet die Ausgleichsbeiträge gestützt auf die Zahlen des Vorjahres aus.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
+
 # C. Familienzulagen für Nichterwerbstätige
 
 ###### § 8 Geltendmachung
@@ -79,7 +115,7 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 <sup>1</sup> Nichterwerbstätige beantragen die Ausrichtung von Zulagen bei der nach § 20 zuständigen Familienausgleichskasse jeweils für längstens zwölf Monate. Sie legen die für die Prüfung der Berechtigung notwendigen Unterlagen bei, insbesondere:
 
 - a. die in den vorangehenden zwölf Monaten zuletzt eingereichte Steuererklärung,
-- b. eine Bescheinigung der zuständigen Gemeinde, dass keine Ergänzungsleistungen im Sinne des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006 (ELG)[^10] bezogen werden.
+- b. eine Bescheinigung der zuständigen Gemeinde, dass keine Ergänzungsleistungen im Sinne des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006 (ELG)[^12] bezogen werden.
 
 <sup>2</sup> Zuständige Gemeinde gemäss Abs. 1 lit. b ist jene Gemeinde, die für die Ausrichtung der Ergänzungsleistungen zuständig wäre.
 
@@ -93,7 +129,7 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 
 Der Kanton finanziert die Familienzulagen für Nichterwerbstätige.
 
-###### § 10[^11]
+###### § 10[^13]
 
 # D. Durchführungsorgane
 
@@ -123,7 +159,7 @@ Die kantonale Familienausgleichskasse nach Art. 14 Bst.[^9] b FamZG ist eine öf
 
 <sup>2</sup> Die zuständigen Organe der SVA Zürich handeln bei der Erfüllung der Aufgaben aus diesem Gesetz als Organe und unter dem Namen der kantonalen Familienausgleichskasse.
 
-<sup>3</sup> Die §§ 2–13 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung vom 20. Februar 1994 (EG AHVG/IVG)[^12] werden sinngemäss angewendet, soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält.
+<sup>3</sup> Die §§ 2–13 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung vom 20. Februar 1994 (EG AHVG/IVG)[^14] werden sinngemäss angewendet, soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält.
 
 ###### § 15[^9] c. Beitragssätze
 
@@ -230,9 +266,9 @@ Das Kinderzulagengesetz (KZG) vom 8. Juni 1958 wird aufgehoben.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 27. September 1998[^13]: . . .[^14]
-- b. Gesetz über das Sozialversicherungsgericht vom 7. März 1993[^15]: . . .[^14]
-- c. Landwirtschaftsgesetz (LG) vom 2. September 1979[^16]: . . .[^14]
+- a. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 27. September 1998[^15]: . . .[^16]
+- b. Gesetz über das Sozialversicherungsgericht vom 7. März 1993[^17]: . . .[^16]
+- c. Landwirtschaftsgesetz (LG) vom 2. September 1979[^18]: . . .[^16]
 
 ###### § 28 Übergangsbestimmung
 
@@ -249,10 +285,12 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^7]: SR 836.2.
 [^8]: SR 836.21.
 [^9]: Fassung gemäss G vom 3. September 2012 (OS 67, 636; ABl 2012, 154). In Kraft seit 1. Januar 2013.
-[^10]: SR 831.30.
-[^11]: Aufgehoben durch G vom 3. September 2012 (OS 67, 636; ABl 2012, 154). In Kraft seit 1. Januar 2013.
-[^12]: LS 831.1.
-[^13]: LS 177.10.
-[^14]: Text siehe OS 64, 142.
-[^15]: LS 212.81.
-[^16]: LS 910.1.
+[^10]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 334; ABl 2018-12-21). In Kraft seit 1. Januar 2021.
+[^11]: Eingefügt durch G vom 13. Januar 2020 (OS 75, 334; ABl 2018-12-21). In Kraft seit 1. Januar 2021.
+[^12]: SR 831.30.
+[^13]: Aufgehoben durch G vom 3. September 2012 (OS 67, 636; ABl 2012, 154). In Kraft seit 1. Januar 2013.
+[^14]: LS 831.1.
+[^15]: LS 177.10.
+[^16]: Text siehe OS 64, 142.
+[^17]: LS 212.81.
+[^18]: LS 910.1.
