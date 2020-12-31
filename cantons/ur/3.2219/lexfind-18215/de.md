@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.2219"
 title: "REGLEMENT über den allgemeinen Steuerbezug und das Abrechnungsverfahren"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182825/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18215"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über den allgemeinen Steuerbezug und das Abrechnungsverfahren
 (Steuerbezugsreglement; BezR)
-(vom 4. Dezember 20181; Stand am 1. Januar 2020)
+(vom 4. Dezember 20181; Stand am 1. Januar 2021)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 224 und Artikel 270 des Gesetzes vom
@@ -43,19 +43,20 @@ c) die Minimalsteuern auf Grundstücken;
 d) die Sondersteuern auf Liquidationsgewinnen;
 e) die Nachsteuern und die Steuerbussen der natürlichen Personen;
 f) die Steuern auf Kapitalleistungen aus Vorsorge;
-g) die Quellensteuern;
-h) die Zinsen, Bussen und Gebühren im Zusammenhang mit Forderungen
-nach diesem Absatz.
+g) ...3
 
+AB vom 27. Dezember 2018
+RB 3.2211
+Aufgehoben gemäss RRB vom 17. November 2020, in Kraft gesetzt auf den 1. Januar 2021 (AB vom 27. November 2020).
 1
 2
-
-AB vom 14. Dezember 2018
-RB 3.2211
+3
 
 1
 
 3.2219
+h) die Zinsen, Bussen und Gebühren im Zusammenhang mit Forderungen
+nach diesem Absatz.
 2 Das Amt für Finanzen bezieht für den Kanton, die Einwohnergemeinden
 
 und die Landeskirchen oder deren Kirchgemeinden:
@@ -64,7 +65,8 @@ b) die Grundstückgewinnsteuern;
 c) die Erbschafts- und Schenkungssteuern;
 d) die Nachsteuern und die Steuerbussen der juristischen Personen;
 e) die Zinsen, Bussen und Gebühren im Zusammenhang mit Forderungen
-nach diesem Absatz.
+nach diesem Absatz;
+f) die Quellensteuern.4
 2. Abschnitt:
 
 Rechnungsstellung und Bezugsverfahren
@@ -101,6 +103,14 @@ tigen Zahlungen und auf zu viel bezahlten Beträgen einen Vergütungszins.
 3 Der Regierungsrat setzt den Ausgleichs- und Vergütungszins für jedes
 
 Kalenderjahr fest und gibt ihn im Anhang zu diesem Reglement bekannt.
+
+Eingefügt durch RRB vom 17. November 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 27. November 2020).
+4
+
+2
+
+3.2219
 Artikel 5
 
 Verzugszinsen
@@ -109,9 +119,6 @@ Verzugszinsen
 
 wird vom 31. Tag ab Fälligkeit ein Verzugszins geschuldet.
 
-2
-
-3.2219
 2 Die Verzugszinspflicht wird durch das Ergreifen eines Rechtsmittels oder
 
 durch die Gewährung von Zahlungserleichterungen nicht berührt.
@@ -164,6 +171,10 @@ Teilweise einbringliche Beträge
 
 Nur teilweise eingebrachte Steuerbeträge sind im Verhältnis der definitiven
 Steuerbeträge auf die anspruchsberechtigten Steuerhoheiten aufzuteilen.
+
+3
+
+3.2219
 Artikel 10
 
 Geringfügigkeit
@@ -172,9 +183,6 @@ Die Bezugsbehörden fordern geringfügige Steuerbeträge einschliesslich
 Zinsen, Bussen und Gebühren nicht ein, wenn sie gesamthaft 20 Franken
 nicht übersteigen. Diese Beträge sind zugunsten der steuerpflichtigen
 Person auszubuchen.
-3
-
-3.2219
 3. Abschnitt:
 
 Abrechnungsverfahren
@@ -221,13 +229,14 @@ Anhang:
 
 3.2219
 Anhang
-Ausgleichs-, Vergütungs- und Verzugszinsen3
+Ausgleichs-, Vergütungs- und Verzugszinsen5
 Jahr
 
 Ausgleichs- und Vergütungszins
 
 Verzugszins
 
+2021
 2020
 2019
 2018
@@ -235,6 +244,7 @@ Verzugszins
 2016
 2015
 
+0,25 %
 0,25 %
 0,5 %
 0,5 %
@@ -247,10 +257,11 @@ Verzugszins
 4,0 %
 4,0 %
 4,0 %
+4,0 %
 4,5 %
 
-Fassung gemäss RRB vom 26. November 2019, in Kraft gesetzt auf den 1. Januar 2020
-(AB vom 13. Dezember 2019).
-3
+Fassung gemäss RRB vom 17. November 2020, in Kraft gesetzt auf den 1. Januar 2021
+(AB vom 27. November 2020).
+5
 
 5
