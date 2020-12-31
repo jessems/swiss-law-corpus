@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.400/versions/2694/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.400/versions/2857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Verordnung<br>betreffend verschiedene Einrichtungen für die Jugend
 
 (VJ)
 
-vom 09.05.2001 (Stand 01.01.2020)
+vom 09.05.2001 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen die Artikel 5, 11, 25, 31, 33, 34, 36, 41, 43, 45, 47 und 52 des Jugendgesetzes vom 11. Mai 2000 (JG);
 
-auf Antrag des Departements für Erziehung, Kultur und Sport,
+auf Antrag des für die Bildung zuständigen Departements, \*
 
 verordnet:
 
@@ -70,7 +70,7 @@ verordnet:
 - e) die Elternvereine und die soziokulturellen und sportlichen Vereine;
 - f) die Amtsstellen für Studien- und Berufsberatung;
 - g) die Sozialmedizinischen Regionalzentren;
-- h) die Vormundschaftsbehörden und die Amtsvormünder;
+- h) \* die Kindes- und Erwachsenenschutzbehörden und die Berufsbeistandschaften;
 - i) die Gerichtsbehörden;
 - j) die Gesundheitsfachleute, die Spitäler, die Institutionen für psychische Gesundheit;
 - k) die übrigen spezialisierten, privaten und öffentlichen Dienste.
@@ -84,7 +84,7 @@ verordnet:
 - a) einer Verwaltungssektion;
 - b) einem Jugenddelegierten;
 - c) einer Amtsstelle für den Kindesschutz;
-- d) einer Amtsstelle, die mit der Erziehungsberatung, der Schulpsychologie und der ambulanten Kinder- und Jugendpsychiatrie beauftragt ist;
+- d) \* einer Amtsstelle, die mit der Erziehungsberatung, der Schulpsychologie, der Kinder- und Jugendpsychologie, der Logopädie und der Psychomotorik beauftragt ist;
 - e) einer Amtsstelle für heilpädagogische Frühberatung.
 
 <sup>3</sup> Die obgenannten Personen, Sektionen und Amtsstellen sind mit besonderen Aufgaben betraut. Sie gewährleisten eine koordinierte Arbeit und kooperieren in ihrer Tätigkeit.
@@ -141,6 +141,63 @@ verordnet:
 
 <sup>3</sup> Die Ausführungen des Gesetzes über die Geschäftsführung und der Finanzhaushalt des Kantons und deren Kontrolle vom 24. Juni 1980 bleiben vorbehalten.
 
+# 2a Finanzielle Unterstützung für innovative ausserschulische Projekte im Interesse der Jugend (Art. 8 KJFG) \*
+
+###### Art. 11a \* Definition und Ziel
+
+<sup>1</sup> Als innovative ausserschulische Jugendprojekte werden alle Projekte im Zusammenhang mit Bildungs- und Betreuungsaktivitäten in offenem Umfeld verstanden, die Modellcharakter haben oder die Beteiligung von Kindern und Jugendlichen fördern und auf kommunaler oder regionaler Ebene zur Entwicklung einer nachhaltigen Politik oder Massnahme zugunsten von Kindern und Jugendlichen beitragen, wobei ein nachgewiesener Bedarf bestehen und der Wissenstransfer im Sinne des Bundesgesetzes über die Förderung der ausserschulischen Arbeit mit Kindern und Jugendlichen (KJFG) gewährleistet sein muss.
+
+<sup>2</sup> Diese Projekte richten sich an alle im Wallis wohnhaften Kinder und Jugendlichen ab dem Kindergartenalter bis zum vollendeten 25. Altersjahr.
+
+<sup>3</sup> Nicht berücksichtigt werden Projekte mit wirtschaftlichen Zielen oder solche, die von Organisationen angeboten werden, die ein derartiges Ziel verfolgen. Ebenfalls ausgeschlossen sind Projekte, die vor der Gesuchstellung begonnen wurden.
+
+###### Art. 11b \* Umfang und Verteilung der Hilfen
+
+<sup>1</sup> Innovative ausserschulische Projekte im Interesse der Jugend werden zu mindestens 50 Prozent von den öffentlich-rechtlichen Gebietskörperschaften, dem Verein oder der Stiftung und zu höchstens 50 Prozent vom Kanton finanziert.
+
+<sup>2</sup> Die Obergrenze für die kantonale Hilfe, die für die einzelnen innovativen ausserschulische Projekte im Interesse der Jugend gewährt wird, darf 50'000 Franken pro Jahr nicht überschreiten.
+
+<sup>3</sup> Der maximale Zeitraum der Subventionen beträgt drei Jahre.
+
+###### Art. 11c \* Kompetenzen
+
+<sup>1</sup> Die Gewährung von Finanzhilfen zugunsten von innovativen ausserschulischen Projekten im Interesse der Jugend liegt in der Kompetenz des Departementsvorstehers, welcher vorgängig die Vormeinung des Jugenddelegierten einholt und diese Kompetenz an den Vorsteher der Dienststelle delegieren kann.
+
+<sup>2</sup> Die innovativen ausserschulischen Projekte im Interesse der Jugend werden von der Dienststelle überwacht und evaluiert.
+
+<sup>3</sup> Der jährlich für innovative ausserschulische Projekte im Interesse der Jugend gewährte Betrag wird durch einen Entscheid des Departements festgelegt.
+
+###### Art. 11d \* Gesuch
+
+<sup>1</sup> Öffentlich-rechtliche Gebietskörperschaften, Vereine oder Stiftungen, die eine finanzielle Unterstützung für ihr Projekt anstreben, müssen bis spätestens Ende April ein Gesuch bei der Dienststelle einreichen.
+
+<sup>2</sup> Das Gesuch muss insbesondere die folgenden Angaben über das geplante Projekt enthalten:
+
+- a) Art und Bedeutung;
+- b) Ziel und Nutzen;
+- c) innovativer Charakter oder Eignung zur Förderung der Beteiligung;
+- d) teilnehmende Personen und Organisationen;
+- e) Beginn der geplanten Aktivitäten;
+- f) Finanzierung und Budget.
+
+<sup>3</sup> Die Modalitäten für die Einreichung des Gesuchs und seiner Anhänge sowie die Bedingungen und das Verfahren für die Gewährung der Hilfe werden in einer Weisung des Departements näher beschrieben.
+
+###### Art. 11e \* Prüfung und Entscheidung
+
+<sup>1</sup> Das Gesuch wird von der Dienststelle geprüft. Falls es unvollständig ist, sendet sie es zur Vervollständigung an die ersuchende Organisation zurück.
+
+<sup>2</sup> Die Projekte müssen spätestens drei Monate nach Erhalt des Finanzierungsentscheids beginnen.
+
+<sup>3</sup> Die Zusammenarbeit, die Projektüberwachung und die Finanzierungsmodalitäten werden in einem Vertrag zwischen der Dienststelle und der ersuchenden Organisation geregelt.
+
+###### Art. 11f \* Rückforderung
+
+<sup>1</sup> Die Dienststelle fordert die Hilfe zurück, wenn sie auf der Grundlage falscher oder irreführender Angaben gewährt wurde oder nicht zur Finanzierung ausserschulischer Aktivitäten verwendet wurde, oder wenn die Bestimmungen des Vertrags nicht eingehalten wurden.
+
+<sup>2</sup> Löst sich eine private Organisation im Jahresverlauf auf, so verlangt die Dienststelle die gewährte Finanzhilfe anteilsmässig für das laufende Jahr zurück.
+
+<sup>3</sup> Der Empfänger der Hilfe muss die Dienststelle umgehend schriftlich über jegliche Einstellung der Aktivitäten informieren.
+
 # 3 Ambulante sozialpädagogischen Leistungen, Erziehungshilfe (Art. 307 Abs. 3 ZGB) und Erziehungsbeistandschaft (Art. 308 Abs. 1 und 2 ZGB) (Art. 21 und 25 JG)
 
 ###### Art. 12
@@ -166,7 +223,7 @@ verordnet:
 <sup>1</sup> Folgende Personen, Instanzen oder Dienste können ambulante sozialpädagogische Leistungen beanspruchen:
 
 - a) die Eltern oder ihre Vertreter;
-- b) die Vormundschaftsbehörden und Amtsvormünder;
+- b) \* die Kindes- und Erwachsenenschutzbehörden und die Berufsbeistandschaften;
 - c) das Jugendgericht;
 - d) die kommunalen und regionalen Sozialdienste;
 - e) die spezialisierten Dienste;
@@ -230,7 +287,7 @@ verordnet:
 
 ###### Art. 22 Aufträge der Dienststelle
 
-<sup>1</sup> Die Aufträge der Dienststelle oder des Jugendgerichtes an eine anerkannte private Stelle werden im Maximum zu 65 Prozent durch die Dienststelle und der verbleibende Anteil durch das Kind oder seine Eltern, subsidiär durch die verantwortlichen Körperschaften gemäss Artikel 17 des Gesetzes über die Eingliederung und die Sozialhilfe vom 29. März 1996 übernommen.
+<sup>1</sup> Die Aufträge der Dienststelle oder des Jugendgerichtes an eine anerkannte private Stelle werden im Maximum zu 65 Prozent durch die Dienststelle und der verbleibende Anteil durch das Kind oder seine Eltern, subsidiär durch die verantwortlichen Körperschaften, gemäss dem Gesetz über die Eingliederung und die Sozialhilfe, übernommen. \*
 
 <sup>2</sup> Die Zusammenarbeit und die Finanzierungsmodalitäten werden in einem Vertrag zwischen dem Staatsrat und der anerkannten privaten Stelle geregelt.
 
@@ -284,7 +341,7 @@ verordnet:
 
 ###### Art. 27 Finanzierung
 
-<sup>1</sup> Bei einer richterlichen oder waisenamtlichen Entscheidung für die Durchführung des Besuchsrechts unter Aufsicht, kann die Dienststelle bis 65 Prozent der vom Departement anerkannten Kosten übernehmen. Der verbleibende Teil wird durch das Kind oder seine Eltern übernommen. Im gegenteiligen Falle wird dies durch die verantwortlichen Körperschaften gemäss Artikel 17 des Gesetzes über die Eingliederung und die Sozialhilfe übernommen.
+<sup>1</sup> Bei einer richterlichen oder waisenamtlichen Entscheidung für die Durchführung des Besuchsrechts unter Aufsicht kann die Dienststelle bis 65 Prozent der vom Departement anerkannten Kosten von Aufträgen an eine private Stelle übernehmen. Der verbleibende Teil wird durch das Kind oder seine Eltern übernommen. Im gegenteiligen Falle wird dies durch die verantwortlichen Körperschaften gemäss dem Gesetz über die Eingliederung und die Sozialhilfe übernommen. \*
 
 <sup>2</sup> Die Personen, Instanzen oder Dienste, die Leistungen dieser Stelle in Anspruch nehmen, übernehmen selbst die Kosten, welche in einer Vereinbarung mit den Partnern festgelegt sind.
 
@@ -354,7 +411,7 @@ verordnet:
 - h) die finanzielle Organisation: das Investitionsbudget, das voraussichtliche Betriebsbudget und die Tarife;
 - i) der Plan der Räumlichkeiten und deren Einrichtung, sowie die Baubewilligung;
 - j) die positive Vormeinung der kantonalen Dienststellen, welche auf dem Gesuchsformular für die Bewilligung aufgeführt sind;
-- k) \* ein Strafregisterauszug jeder Person, die eine Tätigkeit mit regelmässigen Kontakt zu Minderjährigen ausübt.
+- k) \* für jede Person, die eine Tätigkeit mit regelmässigem Kontakt zu Minderjährigen ausübt, ein Strafregisterauszug, der nicht mehr als sechs Monate vor der Gesuchstellung ausgestellt wurde.
 
 <sup>2</sup> Die Betreuungsstruktur muss namentlich die Vorschriften im Bereiche der Baupolizei, der Feuerpolizei, der Hygiene und der Lebensmittel einhalten.
 
@@ -367,7 +424,7 @@ verordnet:
 - c) die Anzahl und das Alter der Kinder;
 - d) der Name, die Ziele der Einrichtung und ihre Öffnungszeiten;
 - e) die positiven Vormeinungen der kantonalen Dienststellen, welche auf dem Gesuchsformular für die Bewilligung aufgeführt sind;
-- f) ein Strafregisterauszug und ein Leumundszeugnis des Betriebsführers.
+- f) \* für jede Person, die eine Tätigkeit mit regelmässigem Kontakt zu Minderjährigen ausübt, ein Strafregisterauszug, der nicht mehr als sechs Monate vor der Gesuchstellung ausgestellt wurde.
 
 <sup>2</sup> Die Einrichtung muss namentlich die Vorschriften im Bereiche der Baupolizei, der Feuerpolizei, der Hygiene und der Lebensmittel einhalten.
 
@@ -438,6 +495,18 @@ verordnet:
 
 <sup>3</sup> Ein Staatsratsentscheid, welcher im Amtsblatt veröffentlicht wird, legt die Ausbildungen, die Liste der öffentlichen, halböffentlichen und anerkannten privaten Schulen sowie die berücksichtigte Gehaltsliste für die Berechnung der Beteiligung des Kantons fest.
 
+###### Art. 43a \* Kantonale Lohnaufwertung für das vom Kanton subventionierte Erziehungspersonal
+
+<sup>1</sup> Der Kanton zahlt den Arbeitgebern im ersten Quartal des Kalenderjahres einen einmaligen Bruttobetrag, der der kantonalen Lohnaufwertung für das gesamte Erziehungspersonal, einschliesslich der verantwortlichen Person der Einrichtung, sofern sie ebenfalls Erziehungsaufgaben übernimmt, entspricht.
+
+<sup>2</sup> Dieser Pauschalbetrag wird für jede/n Mitarbeitende/n, sofern sie/er am 1. Januar des Folgejahres weiterhin in einer durch den Kanton subventionierten Betreuungseinrichtung tätig ist, entsprechend dem Beschäftigungsgrad des Vorjahres berechnet.
+
+<sup>3</sup> Der Betrag wird den Mitarbeitenden vom Arbeitgeber innerhalb von 30 Tagen nach Erhalt in Form einer Einmalzahlung ausbezahlt.
+
+<sup>4</sup> Der Bruttobetrag für einen Beschäftigungsgrad von 100 Prozent wird jährlich in Abhängigkeit von den verfügbaren Finanzmitteln durch einen im Amtsblatt veröffentlichten Staatsratsentscheid festgelegt.
+
+<sup>5</sup> Dieser Betrag fällt nicht unter den kantonalen Beitrag, der sich auf 30 Prozent der anerkannten Löhne beläuft.
+
 ###### Art. 44 Beteiligung am Erziehungsmaterial
 
 <sup>1</sup> Für den Kauf und die Erneuerung des anerkannten Erziehungsmaterials leistet der Kanton eine Pauschale von 30 Franken pro Betreuungsplatz. Dieser Pauschalbetrag wird an die Entwicklung der Lebenshaltungskosten angepasst. \*
@@ -466,7 +535,7 @@ verordnet:
 
 <sup>1</sup> Wenn die Entwicklung eines Kindes behindert ist oder die Gefahr dazu besteht und es nicht möglich ist, es zu schützen oder ihm durch andere Massnahmen Hilfe zukommen zu lassen, namentlich durch ambulante Massnahmen, kann es bei Pflegeeltern oder bei professionellen Pflegeeltern untergebracht werden.
 
-<sup>2</sup> Die Dienststelle kann diesen Familien eine Unterstützung, namentlich in Form einer Grundausbildung und Weiterbildung, leisten.
+<sup>2</sup> Die Dienststelle kann diesen Familien eine Unterstützung, namentlich in Form einer Grundausbildung und Weiterbildung, leisten. \*
 
 <sup>3</sup> Für Platzierungen, welche nicht von einer richterlichen oder einer vormundschaftlichen Behörde angeordnet worden sind, ist vorerst eine Kostengutsprache der Wohnortsgemeinde des Kindes einzuholen. Vorbehalten bleiben Notfälle.
 
@@ -511,8 +580,8 @@ verordnet:
 
 <sup>2</sup> Die Bewilligung ist drei Jahre gültig und wird erteilt nach Prüfung der Persönlichkeit, der erzieherischen Eignung, der wirtschaftlichen Situation, der Gesundheit sowie der Wohnverhältnisse der Pflegeeltern und deren Mitbewohner. Die Prüfung oben erwähnter Bedingungen muss eine gute Pflege, Erziehung und Ausbildung des Kindes sowie das Wohl anderer in der Pflegefamilie lebender Kinder gewährleisten. Zu diesem Zweck verlangt unter anderem die Dienststelle von den Pflegeeltern folgende Unterlagen: \*
 
-- a) ein Arztzeugnis;
-- b) ein Auszug aus dem Strafregister, inklusive der volljährigen Mitbewohner;
+- a) \* ein Arztzeugnis, aus dem hervorgeht, dass die Mitglieder der Pflegefamilie und jede in ihrem Haushalt lebende Person nicht an einer körperlichen oder geistigen Erkrankung leiden, aus der sich ungünstige Bedingungen für die Pflege des Kindes ergeben können;
+- b) \* ein Privatauszug aus dem Strafregister, inklusive der volljährigen Mitbewohner. Das Verlangen eines Sonderprivatauszugs aus dem Strafregister bleibt vorbehalten;
 - c) die letzte Steuerveranlagung;
 - d) eine schriftliche Einwilligung zur Einholung von Auskünften bei Personen, Behörden und Dienststellen, die Informationen liefern können, welche für die Prüfung der oben erwähnten Bedingungen nützlich sind.
 
@@ -545,8 +614,8 @@ verordnet:
 
 <sup>3</sup> Hierfür verlangt die Dienststelle von den Pflegeeltern folgende Unterlagen: \*
 
-- a) ein Arztzeugnis;
-- b) ein Auszug aus dem Strafregister, inklusive der volljährigen Mitbewohner;
+- a) \* ein Arztzeugnis, aus dem hervorgeht, dass die Mitglieder der Pflegefamilie und jede in ihrem Haushalt lebende Person nicht an einer körperlichen oder geistigen Erkrankung leiden, aus der sich ungünstige Bedingungen für die Pflege des Kindes ergeben können;
+- b) \* ein Privatauszug aus dem Strafregister, inklusive der volljährigen Mitbewohner. Das Verlangen eines Sonderprivatauszugs aus dem Strafregister bleibt vorbehalten;
 - c) die letzte Steuerveranlagung;
 - d) eine schriftliche Einwilligung zur Einholung von Auskünften bei Personen, Behörden und Dienststellen, die Informationen liefern können, welche für die Prüfung der oben erwähnten Bedingungen nützlich sind.
 
@@ -564,13 +633,13 @@ verordnet:
 
 <sup>1</sup> Der Monats- und Tagestarif für die Platzierung eines Kindes durch die Dienststelle bei Pflegeeltern, die im Besitze einer Bewilligung sind, wird durch einen Staatsratsentscheid, welcher im Amtsblatt veröffentlicht wird, festgelegt.
 
-<sup>2</sup> Die Platzierungskosten entsprechen den Beherbergungskosten sowie dem persönlichen Budget, welche primär durch das Kind oder seinen Eltern zu tragen sind. Im gegenteiligen Falle wird dies durch die verantwortlichen Körperschaften gemäss Artikel 17 des Gesetzes über die Eingliederung und die Sozialhilfe übernommen.
+<sup>2</sup> Die Platzierungskosten entsprechen den Beherbergungskosten sowie dem persönlichen Budget, welche primär durch das Kind oder seine Eltern zu tragen sind. Im gegenteiligen Falle wird dies durch die verantwortlichen Körperschaften gemäss dem Gesetz über die Eingliederung und die Sozialhilfe übernommen. \*
 
 ###### Art. 55 Professionelle Pflegeeltern
 
 <sup>1</sup> Der Monats- und Tagestarif für die Platzierung eines Kindes bei professionellen Pflegeeltern, die im Besitze einer Bewilligung durch die Dienststelle sind, wird durch einen Staatsratsentscheid, welcher im Amtsblatt veröffentlicht wird, festgelegt.
 
-<sup>2</sup> Die Platzierungskosten entsprechen den Beherbergungskosten sowie dem persönlichen Budget, welche primär durch das Kind oder seine Eltern zu tragen sind. Im gegenteiligen Falle wird dies durch die verantwortlichen Körperschaften gemäss Artikel 17 des Gesetzes über die Eingliederung und die Sozialhilfe übernommen.
+<sup>2</sup> Die Platzierungskosten entsprechen den Beherbergungskosten sowie dem persönlichen Budget, welche primär durch das Kind oder seine Eltern zu tragen sind. Im gegenteiligen Falle wird dies durch die verantwortlichen Körperschaften gemäss dem Gesetz über die Eingliederung und die Sozialhilfe übernommen. \*
 
 ###### Art. 55a \* Ausserkantonale Pflegeeltern
 
@@ -599,7 +668,7 @@ verordnet:
 <sup>1</sup> Das Bewilligungsgesuch muss Folgendes enthalten:
 
 - a) den Namen des Eigentümers der Wohnstruktur, wenn es sich um eine natürliche Person handelt, oder die Statuten und den Namen des Präsidenten des Direktionsorgans, wenn es sich um eine juristische Person handelt;
-- b) einen Strafregisterauszug und ein Leumundszeugnis des Betriebsführers;
+- b) \* für den Betriebsführer einen Privatauszug und Sonderprivatauszug aus dem Strafregister, die nicht mehr als sechs Monate vor der Gesuchstellung ausgestellt wurden;
 - c) die Anzahl der Kinder, welche in der Unterkunft aufgenommen werden können;
 - d) den Plan der Räumlichkeiten und Einrichtungen;
 - e) die positiven Vormeinungen der kantonalen Dienststellen, welche auf dem Gesuchsformular für die Bewilligung aufgeführt sind.
@@ -741,7 +810,7 @@ verordnet:
 
 <sup>2</sup> Diese Charta strebt an, die psychische und körperliche Sicherheit der Teilnehmer und die Berücksichtigung ihrer Bedürfnisse zu garantieren.
 
-<sup>3</sup> Die Stellen, welche den Kriterien der Charta entsprechen, können eine Zertifizierung erhalten, welche durch das Departement auf Vormeinung der Kommission zur Förderung und zum Schutz der Jugend erteilt wird.
+<sup>3</sup> Organisationen, die den Kriterien dieser Charta entsprechen, können eine Zertifizierung erhalten, welche durch das Departement auf Vormeinung des Jugenddelegierten erteilt wird. \*
 
 # 8 Heime und Internate, die keine sozialpädagogischen Leistungen anbieten (Art. 40ff JG)
 
@@ -759,7 +828,7 @@ verordnet:
 - b) die Anzahl der Kinder, welche in der Unterkunft aufgenommen werden können;
 - c) den Plan der Räumlichkeiten und Einrichtungen;
 - d) die positiven Vormeinungen der kantonalen Dienststellen, welche auf dem Gesuchsformular für die Bewilligung aufgeführt sind;
-- e) einen Auszug aus dem Strafregister und ein Leumundszeugnis des Betriebsführers.
+- e) \* für den Betriebsführer einen Privatauszug und Sonderprivatauszug aus dem Strafregister, die nicht mehr als sechs Monate vor der Gesuchstellung ausgestellt wurden.
 
 <sup>2</sup> Die Einrichtung muss namentlich die Vorschriften im Bereiche der Baupolizei, Feuerpolizei, Hygiene und Lebensmittel erfüllen.
 
@@ -855,11 +924,11 @@ verordnet:
 - c) \* Einrichtungen, die Kinder ab 7 Jahren aufnehmen, welche innerhalb der Institution die Schule besuchen;
 - d) \* Einrichtungen, welche Jugendliche zwecks beruflicher Orientierung, Berufsvorbereitung, Berufsausbildung oder einer Betätigung innerhalb der Institution aufnehmen;
 - e) \* spezialisierte Einrichtungen für Kinder, wie;
-  -  Therapieheime und Anstalten für Nacherziehung (gemäss JStG),
-  -  Arbeitserziehungsanstalten (gemäss Art. 61 ff. StGB),
-  -  Durchgangsheime und solche für Notaufnahmen,
-  -  Haftanstalten für Kinder,
-  -  Heime für Suchtabhängige.
+  -  …
+  -  …
+  -  Durchgangsheime und solche für Notaufnahmen.
+  -  …
+  -  …
 
 ## 9.2 Bewilligung, Aufsicht und Anerkennung (Art. 43 JG)
 
@@ -1321,13 +1390,56 @@ CSW BO/Abl. 20/2001
 | 02.11.2016 | 15.12.2016 | Art. 45 Abs. 6 | eingefügt | BO/Abl. 46/2016 |
 | 02.11.2016 | 15.12.2016 | Art. 45 Abs. 7 | eingefügt | BO/Abl. 46/2016 |
 | 21.08.2020 | 01.01.2020 | Art. 93a Abs. 1 | geändert | RO/AGS 2020-060 |
+| 03.03.2021 | 01.01.2021 | Ingress | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 5 Abs. 1, h) | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 6 Abs. 2, d) | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Titel 2a | eingefügt | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 11a | eingefügt | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 11b | eingefügt | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 11c | eingefügt | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 11d | eingefügt | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 11e | eingefügt | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 11f | eingefügt | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 14 Abs. 1, b) | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 22 Abs. 1 | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 27 Abs. 1 | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 34 Abs. 1, k) | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 35 Abs. 1, f) | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 43a | eingefügt | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 46 Abs. 2 | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 49 Abs. 2, a) | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 49 Abs. 2, b) | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 52 Abs. 3, a) | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 52 Abs. 3, b) | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 54 Abs. 2 | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 55 Abs. 2 | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 58 Abs. 1, b) | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 73 Abs. 3 | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 75 Abs. 1, e) | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 85 Abs. 1, e), 1. | aufgehoben | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 85 Abs. 1, e), 2. | aufgehoben | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 85 Abs. 1, e), 3. | geändert | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 85 Abs. 1, e), 4. | aufgehoben | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 85 Abs. 1, e), 5. | aufgehoben | RO/AGS 2021-024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 09.05.2001 | 01.06.2001 | Erstfassung | BO/Abl. 20/2001 |
+| Ingress | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
+| Art. 5 Abs. 1, h) | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
+| Art. 6 Abs. 2, d) | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
+| Titel 2a | 03.03.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-024 |
+| Art. 11a | 03.03.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-024 |
+| Art. 11b | 03.03.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-024 |
+| Art. 11c | 03.03.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-024 |
+| Art. 11d | 03.03.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-024 |
+| Art. 11e | 03.03.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-024 |
+| Art. 11f | 03.03.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-024 |
+| Art. 14 Abs. 1, b) | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
 | Art. 17 Abs. 3 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 26/2010 |
+| Art. 22 Abs. 1 | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
 | Titel 3.4 | 21.12.2011 | 01.01.2012 | eingefügt | BO/Abl. 52/2011 |
 | Art. 22a | 21.12.2011 | 01.01.2012 | eingefügt | BO/Abl. 52/2011 |
 | Art. 22a Abs. 1 | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
@@ -1335,16 +1447,21 @@ CSW BO/Abl. 20/2001
 | Art. 22a Abs. 3 | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 22a Abs. 4 | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 22a Abs. 5 | 14.01.2015 | 01.01.2015 | eingefügt | BO/Abl. 4/2015 |
+| Art. 27 Abs. 1 | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
 | Art. 34 Abs. 1, k) | 02.11.2016 | 15.12.2016 | geändert | BO/Abl. 46/2016 |
+| Art. 34 Abs. 1, k) | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
+| Art. 35 Abs. 1, f) | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
 | Art. 41 Abs. 1 | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 41 Abs. 2 | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 42 Abs. 1, e) | 04.06.2003 | 01.06.2003 | eingefügt | BO/Abl. 25/2003 |
 | Art. 42 Abs. 2 | 04.06.2003 | 01.06.2003 | eingefügt | BO/Abl. 25/2003 |
+| Art. 43a | 03.03.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-024 |
 | Art. 44 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 44 Abs. 1 | 16.04.2014 | 01.01.2014 | geändert | BO/Abl. 17/2014 |
 | Art. 44 Abs. 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 45 Abs. 6 | 02.11.2016 | 15.12.2016 | eingefügt | BO/Abl. 46/2016 |
 | Art. 45 Abs. 7 | 02.11.2016 | 15.12.2016 | eingefügt | BO/Abl. 46/2016 |
+| Art. 46 Abs. 2 | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
 | Art. 46a | 14.01.2015 | 01.01.2015 | eingefügt | BO/Abl. 4/2015 |
 | Art. 47 Abs. 1 | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 47 Abs. 3 | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
@@ -1352,9 +1469,16 @@ CSW BO/Abl. 20/2001
 | Art. 48 | 14.01.2015 | 01.01.2015 | Titel geändert | BO/Abl. 4/2015 |
 | Art. 49 Abs. 1 | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 49 Abs. 2 | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
+| Art. 49 Abs. 2, a) | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
+| Art. 49 Abs. 2, b) | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
 | Art. 52 Abs. 2 | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 52 Abs. 3 | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
+| Art. 52 Abs. 3, a) | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
+| Art. 52 Abs. 3, b) | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
+| Art. 54 Abs. 2 | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
+| Art. 55 Abs. 2 | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
 | Art. 55a | 14.01.2015 | 01.01.2015 | eingefügt | BO/Abl. 4/2015 |
+| Art. 58 Abs. 1, b) | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
 | Art. 59 Abs. 1 | 28.06.2006 | 01.07.2006 | geändert | BO/Abl. 28/2006 |
 | Art. 59 Abs. 2 | 28.06.2006 | 01.07.2006 | geändert | BO/Abl. 28/2006 |
 | Art. 59 Abs. 3 | 28.06.2006 | 01.07.2006 | geändert | BO/Abl. 28/2006 |
@@ -1379,11 +1503,18 @@ CSW BO/Abl. 20/2001
 | Art. 66 Abs. 4 | 28.06.2006 | 01.07.2006 | geändert | BO/Abl. 28/2006 |
 | Art. 66 Abs. 5 | 28.06.2006 | 01.07.2006 | geändert | BO/Abl. 28/2006 |
 | Art. 66 Abs. 6 | 28.06.2006 | 01.07.2006 | geändert | BO/Abl. 28/2006 |
+| Art. 73 Abs. 3 | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
+| Art. 75 Abs. 1, e) | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
 | Art. 85 Abs. 1, a) | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 85 Abs. 1, b) | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 85 Abs. 1, c) | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 85 Abs. 1, d) | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 85 Abs. 1, e) | 14.01.2015 | 01.01.2015 | eingefügt | BO/Abl. 4/2015 |
+| Art. 85 Abs. 1, e), 1. | 03.03.2021 | 01.01.2021 | aufgehoben | RO/AGS 2021-024 |
+| Art. 85 Abs. 1, e), 2. | 03.03.2021 | 01.01.2021 | aufgehoben | RO/AGS 2021-024 |
+| Art. 85 Abs. 1, e), 3. | 03.03.2021 | 01.01.2021 | geändert | RO/AGS 2021-024 |
+| Art. 85 Abs. 1, e), 4. | 03.03.2021 | 01.01.2021 | aufgehoben | RO/AGS 2021-024 |
+| Art. 85 Abs. 1, e), 5. | 03.03.2021 | 01.01.2021 | aufgehoben | RO/AGS 2021-024 |
 | Art. 90 Abs. 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 91 Abs. 1 | 14.01.2015 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 91 Abs. 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |

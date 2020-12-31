@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "fr"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.400/versions/2694/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.400/versions/2857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Ordonnance<br>sur les différentes structures en faveur de la jeunesse
 
 (OJe)
 
-du 09.05.2001 (état 01.01.2020)
+du 09.05.2001 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 
-vu les art. 5, 11, 25, 31, 33, 34, 36, 41, 43, 45, 47 et 52 de la loi en faveur de la jeunesse du 11 mai 2000 (LJe);
+vu les articles 5, 11, 25, 31, 33, 34, 36, 41, 43, 45, 47 et 52 de la loi en faveur de la jeunesse du 11 mai 2000 (LJe);
 
-sur proposition du département de l'éducation, de la culture et du sport,
+sur proposition du département en charge de la formation, \*
 
 ordonne:
 
@@ -70,7 +70,7 @@ ordonne:
 - e) les associations de parents, les associations socioculturelles et sportives;
 - f) les offices d'orientation scolaire et professionnelle;
 - g) les centres médico-sociaux régionaux;
-- h) les autorités tutélaires et les tuteurs généraux;
+- h) \* les autorités de protection de l'enfant et de l'adulte et les services de curatelle officielle;
 - i) les autorités judiciaires;
 - j) les professionnels de la santé, les hôpitaux, les institutions de santé mentale;
 - k) les autres services spécialisés, privés ou publics.
@@ -84,7 +84,7 @@ ordonne:
 - a) une section administrative;
 - b) un délégué à la jeunesse;
 - c) un office pour la protection de l'enfant;
-- d) un office chargé du conseil éducatif, de la psychologie scolaire et de la psychiatrie pour enfants et adolescents;
+- d) \* un office chargé du conseil éducatif, de la psychologie scolaire, de la psychologie de l'enfance et de l'adolescence, de la logopédie et de la psychomotricité;
 - e) un office éducatif itinérant.
 
 <sup>3</sup> Les personnes, les sections et les offices susmentionnés sont chargés de tâches spécifiques. Ils fonctionnent de manière coordonnée et coopèrent dans le cadre de leur action.
@@ -141,6 +141,63 @@ ordonne:
 
 <sup>3</sup> Les dispositions de la loi sur la gestion et le contrôle administratif et financier du canton du 24 juin 1980 demeurent réservées.
 
+# 2a Soutien financier aux projets extrascolaires à caractère novateur intéressant la jeunesse (art. 8 LEEJ) \*
+
+###### Art. 11a \* Définition et but
+
+<sup>1</sup> Par projet extrascolaire à caractère novateur intéressant la jeunesse, on entend tout projet lié à des activités éducatives et d’animation en milieu ouvert pouvant servir de modèle ou encourageant la participation des enfants et des jeunes et permettant le développement au niveau communal ou régional d’une politique ou action durable en faveur de l’enfance et de la jeunesse, pour lequel il existe un besoin avéré et pour lequel le transfert des connaissances est garanti au sens de la loi fédérale sur l’encouragement des activités extrascolaires des enfants et des jeunes (LEEJ).
+
+<sup>2</sup> Ces projets ont pour cible tous les enfants et les jeunes domiciliés en Valais, de l’âge d’entrée à l’école enfantine à l’âge de 25 ans.
+
+<sup>3</sup> Ne peuvent pas être pris en compte les projets ayant un but commercial ou proposés par des organismes poursuivant un tel but. Sont également exclus, les projets ayant démarré avant le dépôt de la demande.
+
+###### Art. 11b \* Montant de l'aide et répartition
+
+<sup>1</sup> Les projets extrascolaires à caractère novateur intéressant la jeunesse sont financés à raison d’une clé de répartition de 50 pour cent au minimum à la charge des collectivités locales de droit public, de l’association ou de la fondation et 50 pour cent au maximum à la charge du canton.
+
+<sup>2</sup> Le plafond de l’aide cantonale octroyée à chaque projet extrascolaire à caractère novateur intéressant la jeunesse ne peut dépasser 50'000 francs par an.
+
+<sup>3</sup> La durée maximale des subventions est de trois ans.
+
+###### Art. 11c \* Compétences
+
+<sup>1</sup> L’attribution des aides financières en faveur des projets extrascolaires à caractère novateur intéressant la jeunesse relève de la compétence du chef de département, sur préavis du délégué à la jeunesse, qui peut déléguer la compétence d’attribution au chef du service.
+
+<sup>2</sup> Le service assure le suivi des projets extrascolaires à caractère novateur intéressant la jeunesse et leur évaluation.
+
+<sup>3</sup> Une décision du département fixe le montant alloué chaque année aux projets extrascolaires à caractère novateur intéressant la jeunesse.
+
+###### Art. 11d \* Demande
+
+<sup>1</sup> Les collectivités locales de droit public, les associations ou les fondations qui sollicitent un soutien financier à leur projet doivent présenter une demande au service jusqu’à fin avril au plus tard.
+
+<sup>2</sup> La demande doit contenir notamment les indications suivantes sur le projet prévu:
+
+- a) nature et importance;
+- b) objectif et utilité;
+- c) caractère novateur ou capacité d’encouragement à la participation;
+- d) personnes et organisations participantes;
+- e) début des activités envisagées;
+- f) financement et budget.
+
+<sup>3</sup> Une directive du département précise les modalités de dépôt de la demande et ses annexes, ainsi que les conditions et le processus d’attribution de l’aide.
+
+###### Art. 11e \* Examen et décision
+
+<sup>1</sup> Le service examine la demande. Si elle est incomplète, il la retourne à l’organisation requérante afin qu’elle la complète.
+
+<sup>2</sup> Le démarrage des projets doit avoir lieu au plus tard trois mois après réception de la décision de financement.
+
+<sup>3</sup> La collaboration, le suivi du projet et les modalités de financement sont réglées par une convention entre le service et l’organisme requérant.
+
+###### Art. 11f \* Demande de restitution
+
+<sup>1</sup> Le service demande la restitution de l’aide si elle a été octroyée sur la base d’indications erronée ou trompeuses ou n’a pas été affectée au financement d’activités extrascolaires ou encore si les termes de la convention n’ont pas été respectés.
+
+<sup>2</sup> Lorsqu’un organisme privé est dissous au cours de l’année, le service exige la restitution pro rata temporis de l’aide financière qu’il lui a accordée.
+
+<sup>3</sup> Le destinataire de l’aide doit informer sans tarder et par écrit le service de tout arrêt d’activités.
+
 # 3 Prestations éducatives en milieu ouvert, assistance éducative (art. 307 al. 3 CC) et curatelle éducative (art. 308 al. 1 et 2 CC) (art. 21 et 25 LJe)
 
 ###### Art. 12
@@ -166,7 +223,7 @@ ordonne:
 <sup>1</sup> Les personnes, les instances ou les services qui demandent des prestations éducatives en milieu ouvert peuvent être:
 
 - a) les parents ou leurs substituts;
-- b) les chambres pupillaires et les tutelles officielles;
+- b) \* les autorités de protection de l'enfant et de l'adulte et les services de curatelle officielle;
 - c) le Tribunal des mineurs;
 - d) les services sociaux communaux et régionaux;
 - e) les services spécialisés;
@@ -230,7 +287,7 @@ ordonne:
 
 ###### Art. 22 Mandats du service
 
-<sup>1</sup> Les coûts des mandats confiés par le service ou le Tribunal des mineurs à l'organisme privé autorisé sont pris en charge jusqu'à hauteur de 65 pour cent par le service et le solde par l'enfant ou ses parents. A défaut, ces montants sont pris en charge par les corporations responsables selon l'art. 17 de la loi sur l'intégration et l'aide sociale du 23 mars 1996.
+<sup>1</sup> Les coûts des mandats confiés par le service ou le Tribunal des mineurs à l'organisme privé autorisé sont pris en charge jusqu'à hauteur de 65 pour cent par le service et le solde par l'enfant ou ses parents. A défaut, ces montants sont pris en charge par les corporations responsables selon la loi sur l'intégration et l'aide sociale. \*
 
 <sup>2</sup> La collaboration et les modalités de financement sont réglées par une convention entre le Conseil d'Etat et l'organisme privé autorisé.
 
@@ -284,7 +341,7 @@ ordonne:
 
 ###### Art. 27 Financement
 
-<sup>1</sup> Lors d'une décision judiciaire ou tutélaire d'instaurer un droit de visite surveillé, les coûts reconnus par le département des mandats confiés à un organisme privé peuvent être pris en charge jusqu'à hauteur de 65 pour cent par le service. Le solde est pris en charge par l'enfant ou ses parents, à défaut ces montants sont pris en charge par les corporations responsables, selon l'art. 17 de la loi sur l'intégration et l'aide sociale.
+<sup>1</sup> Lors d'une décision judiciaire ou tutélaire d'instaurer un droit de visite surveillé, les coûts reconnus par le département des mandats confiés à un organisme privé peuvent être pris en charge jusqu'à hauteur de 65 pour cent par le service. Le solde est pris en charge par l'enfant ou ses parents, à défaut ces montants sont pris en charge par les corporations responsables, selon la loi sur l'intégration et l'aide sociale. \*
 
 <sup>2</sup> Les personnes, les instances et les services qui recourent aux prestations de cet organisme en assument eux-mêmes les coûts, lesquels sont fixés selon entente avec les partenaires.
 
@@ -354,7 +411,7 @@ ordonne:
 - h) l'organisation financière: le budget d'investissement, le budget prévisionnel de fonctionnement, les tarifs;
 - i) le plan des locaux et leur aménagement ainsi que l'autorisation de construction;
 - j) le préavis positif de la part des services cantonaux tel que prévu dans le formulaire de demande d'autorisation;
-- k) \* un extrait du casier judiciaire de toute personne exerçant une activité impliquant un contact régulier avec des mineurs.
+- k) \* un extrait du casier judiciaire de toute personne exerçant une activité impliquant un contact régulier avec des mineurs établi six mois au plus avant le dépôt de la demande.
 
 <sup>2</sup> La structure doit notamment respecter les prescriptions en matière de police des constructions, du feu, d'hygiène, des denrées alimentaires.
 
@@ -367,7 +424,7 @@ ordonne:
 - c) le nombre et l'âge des enfants;
 - d) le nom, les buts de l'institution et ses heures d'ouverture;
 - e) le préavis positif de la part des services cantonaux tel que prévu dans le formulaire de demande d'autorisation;
-- f) un extrait du casier judiciaire et une attestation de bonnes moeurs de l'exploitant.
+- f) \* un extrait du casier judiciaire de toute personne exerçant une activité impliquant un contact régulier avec des mineurs établi six mois au plus avant le dépôt de la demande.
 
 <sup>2</sup> La structure doit notamment respecter les prescriptions en matière de police des constructions, du feu, d'hygiène et des denrées alimentaires.
 
@@ -438,6 +495,18 @@ ordonne:
 
 <sup>3</sup> Une décision du Conseil d'Etat publiée dans le Bulletin officiel précise les formations, la liste des écoles publiques, semi-publiques et privées reconnues ainsi que l'échelle salariale prise en compte pour le calcul de la participation du canton.
 
+###### Art. 43a \* Valorisation cantonale en faveur du personnel éducatif subventionné par le canton
+
+<sup>1</sup> Le canton versera aux employeurs, dans le premier trimestre de l’année civile, un montant unique brut correspondant à la valorisation salariale cantonale pour l’ensemble du personnel éducatif, y compris la personne responsable de la structure, pour autant que celle-ci assume également des tâches éducatives.
+
+<sup>2</sup> Ce montant forfaitaire est calculé au prorata du taux d’activité de l’année précédente pour chaque collaborateur pour autant que celui-ci soit toujours en activité au premier janvier de l’année suivante dans une structure d’accueil subventionnée par le canton.
+
+<sup>3</sup> Ce montant sera reversé par l’employeur aux collaborateurs, dans les 30 jours dès sa réception, sous la forme d’un versement unique.
+
+<sup>4</sup> Le montant brut pour un taux d’activité de 100 pour cent est fixé annuellement, en fonction des disponibilités financières, par une décision du Conseil d’Etat publiée dans le Bulletin officiel.
+
+<sup>5</sup> Ce montant est exclu de la subvention cantonale qui s’élève à 30 pour cent des salaires reconnus.
+
 ###### Art. 44 Participation au matériel éducatif
 
 <sup>1</sup> Le canton prend en charge un forfait de 30 francs par place d’accueil pour l’achat et renouvellement du matériel éducatif reconnu. Ce montant forfaitaire sera adapté à l’évolution du coût de la vie. \*
@@ -466,7 +535,7 @@ ordonne:
 
 <sup>1</sup> Lorsque le développement d'un enfant est entravé ou en danger de l'être et qu'il n'est pas possible de le protéger et de lui venir en aide par d'autres mesures, notamment par des mesures ambulatoires, il peut être placé dans une famille d'accueil ou dans une famille d'accueil professionnelle.
 
-<sup>2</sup> Le service peut procurer à ces familles un soutien notamment sous la forme d'une formation de vase et d'un perfectionnement.
+<sup>2</sup> Le service peut procurer à ces familles un soutien notamment sous la forme d'une formation de base et d'un perfectionnement. \*
 
 <sup>3</sup> Pour les placements non décidés par une autorité judiciaire ou tutélaire, une garantie financière préalable commune de domicile de l'enfant doit être requise. Demeurent réservés les cas d'urgence.
 
@@ -511,8 +580,8 @@ ordonne:
 
 <sup>2</sup> L'autorisation est valable trois ans et délivrée après examen des qualités personnelles, des aptitudes éducatives, de la situation économique, de l'état de santé et des conditions de logement de toutes les personnes constituant la famille d'accueil et/ou faisant ménage commun avec ces dernières. L'examen des conditions ci-avant doit offrir toutes les garanties que l'enfant placé bénéficiera de soins, d'une éducation et d'une formation adéquats et que le bien-être des autres enfants vivant dans la famille est sauvegardé. Dans ce but le service exige notamment les documents suivants des familles d'accueil: \*
 
-- a) un certificat médical;
-- b) un extrait du casier judiciaire, y compris les autres personnes majeures vivant dans leur ménage;
+- a) \* un certificat médical attestant que les personnes constituant la famille d’accueil et chaque personne vivant dans leur ménage ne souffrent d’aucune affection physique et psychique pouvant constituer des conditions défavorables à l’accueil de l’enfant;
+- b) \* un extrait ordinaire du casier judiciaire, y compris les autres personnes majeures vivant dans leur ménage. La demande d'un extrait spécial du casier judiciaire demeure réservée;
 - c) la dernière taxation d'impôt;
 - d) une autorisation écrite de prise de renseignements auprès de personnes, autorités et services susceptibles de fournir des informations utiles à l'examen des conditions précités.
 
@@ -545,8 +614,8 @@ ordonne:
 
 <sup>3</sup> Dans ce but le service exige notamment les documents suivants des familles d'accueil: \*
 
-- a) un certificat médical;
-- b) un extrait du casier judiciaire, y compris les autres personnes majeures vivant dans leur ménage;
+- a) \* un certificat médical attestant que les personnes constituant la famille d’accueil et chaque personne vivant dans leur ménage ne souffrent d’aucune affection physique et psychique pouvant constituer des conditions défavorables à l’accueil de l’enfant;
+- b) \* un extrait ordinaire du casier judiciaire, y compris les autres personnes majeures vivant dans leur ménage. La demande d'un extrait spécial du casier judiciaire demeure réservée;
 - c) la dernière taxation d'impôt;
 - d) une autorisation écrite de prise de renseignements auprès de personnes, autorités et services susceptibles de fournir des informations utiles à l'examen des conditions précités.
 
@@ -564,13 +633,13 @@ ordonne:
 
 <sup>1</sup> Le tarif mensuel et journalier du placement d'un enfant dans une famille d'accueil autorisée par le service est fixé par une décision du Conseil d'Etat publiée au Bulletin officiel.
 
-<sup>2</sup> Les frais de placement correspondant aux frais d'hébergement ainsi qu'au budget personnel sont supportés en premier lieu par l'enfant ou par ses parents, à défaut ces montants sont pris en charge par les corporations responsables selon l'article 17 de la loi sur l'intégration et l'aide sociale.
+<sup>2</sup> Les frais de placement correspondant aux frais d'hébergement ainsi qu'au budget personnel sont supportés en premier lieu par l'enfant ou par ses parents, à défaut ces montants sont pris en charge par les corporations responsables selon la loi sur l'intégration et l'aide sociale. \*
 
 ###### Art. 55 Familles d'accueil professionnelles
 
 <sup>1</sup> Le tarif mensuel et journalier du placement d'un enfant dans une famille d'accueil professionnelle autorisée par le service est fixé par une décision du Conseil d'Etat publiée au Bulletin officiel.
 
-<sup>2</sup> Les frais de placement correspondant aux frais d'hébergement ainsi qu'au budget personnel sont supportés en premier lieu par l'enfant ou par ses parents, à défaut ces montants sont pris en charge par les corporations responsables selon l'article 17 de la loi sur l'intégration et l'aide sociale.
+<sup>2</sup> Les frais de placement correspondant aux frais d'hébergement ainsi qu'au budget personnel sont supportés en premier lieu par l'enfant ou par ses parents, à défaut ces montants sont pris en charge par les corporations responsables selon la loi sur l'intégration et l'aide sociale. \*
 
 ###### Art. 55a \* Familles d'accueil hors-canton
 
@@ -599,7 +668,7 @@ ordonne:
 <sup>1</sup> La demande d'autorisation doit contenir:
 
 - a) le nom du propriétaire de la structure s'il s'agit d'une personne physique, ou les statuts et le nom du président de l'organe de direction s'il s'agit d'une personne morale;
-- b) un extrait du casier judiciaire et une attestation de bonnes moeurs de l'exploitant;
+- b) \* un extrait ordinaire et spécial du casier judiciaire de l'exploitant établis six mois au plus avant le dépôt de la demande;
 - c) le nombre des enfants pouvant être accueillis dans l'établissement;
 - d) le plan des locaux et des équipements;
 - e) le préavis positif de la part des services cantonaux tel que prévu dans le formulaire de demande d'autorisation.
@@ -741,7 +810,7 @@ ordonne:
 
 <sup>2</sup> Cette charte vise à garantir la sécurité physique et psychologique des participants et la prise en compte de leurs besoins.
 
-<sup>3</sup> Les organisations répondant aux critères de cette charte peuvent obtenir une certification délivrée par le département sur préavis de la commission pour la promotion et la protection de la jeunesse.
+<sup>3</sup> Les organisations répondant aux critères de cette charte peuvent obtenir une certification délivrée par le département sur préavis du délégué à la jeunesse. \*
 
 # 8 Homes et internats ne dispensant pas de prestations d'éducation spécialisée (art. 40 ss LJe)
 
@@ -759,7 +828,7 @@ ordonne:
 - b) le nombre des enfants pouvant être accueillis dans l'établissement;
 - c) le plan des locaux et des équipements;
 - d) le préavis positif de la part des services cantonaux tel que prévu dans le formulaire de demande d'autorisation;
-- e) un extrait du casier judiciaire et une attestation de bonnes moeurs de l'exploitant.
+- e) \* un extrait ordinaire et spécial du casier judiciaire de l'exploitant établis six mois au plus avant le dépôt de la demande.
 
 <sup>2</sup> La structure doit notamment respecter les prescriptions en matière de police des constructions, du feu, d'hygiène et des denrées alimentaires.
 
@@ -855,11 +924,11 @@ ordonne:
 - c) \* les établissements accueillant des enfants dès 7 ans qui effectuent leur scolarité à l'intérieur de l'institution;
 - d) \* les établissements accueillant des adolescents qui effectuent une orientation professionnelle, une préformation, une formation professionnelle ou qui proposent une période de mise au travail à l'intérieur de l'institution;
 - e) \* les établissements spéciaux pour enfants, tels que:
-  -  les maisons de thérapie et les maisons de rééducation (au sens du DPmin),
-  -  les maisons d'éducation au travail (art. 61 ss CP),
-  -  les centres de transition ou d'accueil d'urgence,
-  -  les centres de détention pour enfants,
-  -  les centres pour toxicomanes.
+  -  …
+  -  …
+  -  les centres de transition ou d'accueil d'urgence.
+  -  …
+  -  …
 
 ## 9.2 Autorisation, surveillance et reconnaissance (art. 43 LJe)
 
@@ -1321,13 +1390,56 @@ RCV BO/Abl. 20/2001
 | 02.11.2016 | 15.12.2016 | Art. 45 al. 6 | introduit | BO/Abl. 46/2016 |
 | 02.11.2016 | 15.12.2016 | Art. 45 al. 7 | introduit | BO/Abl. 46/2016 |
 | 21.08.2020 | 01.01.2020 | Art. 93a al. 1 | modifié | RO/AGS 2020-060 |
+| 03.03.2021 | 01.01.2021 | Préambule | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 5 al. 1, h) | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 6 al. 2, d) | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Titre 2a | introduit | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 11a | introduit | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 11b | introduit | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 11c | introduit | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 11d | introduit | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 11e | introduit | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 11f | introduit | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 14 al. 1, b) | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 22 al. 1 | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 27 al. 1 | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 34 al. 1, k) | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 35 al. 1, f) | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 43a | introduit | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 46 al. 2 | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 49 al. 2, a) | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 49 al. 2, b) | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 52 al. 3, a) | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 52 al. 3, b) | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 54 al. 2 | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 55 al. 2 | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 58 al. 1, b) | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 73 al. 3 | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 75 al. 1, e) | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 85 al. 1, e), 1. | abrogé | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 85 al. 1, e), 2. | abrogé | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 85 al. 1, e), 3. | modifié | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 85 al. 1, e), 4. | abrogé | RO/AGS 2021-024 |
+| 03.03.2021 | 01.01.2021 | Art. 85 al. 1, e), 5. | abrogé | RO/AGS 2021-024 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 09.05.2001 | 01.06.2001 | première version | BO/Abl. 20/2001 |
+| Préambule | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
+| Art. 5 al. 1, h) | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
+| Art. 6 al. 2, d) | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
+| Titre 2a | 03.03.2021 | 01.01.2021 | introduit | RO/AGS 2021-024 |
+| Art. 11a | 03.03.2021 | 01.01.2021 | introduit | RO/AGS 2021-024 |
+| Art. 11b | 03.03.2021 | 01.01.2021 | introduit | RO/AGS 2021-024 |
+| Art. 11c | 03.03.2021 | 01.01.2021 | introduit | RO/AGS 2021-024 |
+| Art. 11d | 03.03.2021 | 01.01.2021 | introduit | RO/AGS 2021-024 |
+| Art. 11e | 03.03.2021 | 01.01.2021 | introduit | RO/AGS 2021-024 |
+| Art. 11f | 03.03.2021 | 01.01.2021 | introduit | RO/AGS 2021-024 |
+| Art. 14 al. 1, b) | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
 | Art. 17 al. 3 | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 26/2010 |
+| Art. 22 al. 1 | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
 | Titre 3.4 | 21.12.2011 | 01.01.2012 | introduit | BO/Abl. 52/2011 |
 | Art. 22a | 21.12.2011 | 01.01.2012 | introduit | BO/Abl. 52/2011 |
 | Art. 22a al. 1 | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
@@ -1335,16 +1447,21 @@ RCV BO/Abl. 20/2001
 | Art. 22a al. 3 | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 22a al. 4 | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 22a al. 5 | 14.01.2015 | 01.01.2015 | introduit | BO/Abl. 4/2015 |
+| Art. 27 al. 1 | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
 | Art. 34 al. 1, k) | 02.11.2016 | 15.12.2016 | modifié | BO/Abl. 46/2016 |
+| Art. 34 al. 1, k) | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
+| Art. 35 al. 1, f) | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
 | Art. 41 al. 1 | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 41 al. 2 | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 42 al. 1, e) | 04.06.2003 | 01.06.2003 | introduit | BO/Abl. 25/2003 |
 | Art. 42 al. 2 | 04.06.2003 | 01.06.2003 | introduit | BO/Abl. 25/2003 |
+| Art. 43a | 03.03.2021 | 01.01.2021 | introduit | RO/AGS 2021-024 |
 | Art. 44 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 44 al. 1 | 16.04.2014 | 01.01.2014 | modifié | BO/Abl. 17/2014 |
 | Art. 44 al. 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 45 al. 6 | 02.11.2016 | 15.12.2016 | introduit | BO/Abl. 46/2016 |
 | Art. 45 al. 7 | 02.11.2016 | 15.12.2016 | introduit | BO/Abl. 46/2016 |
+| Art. 46 al. 2 | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
 | Art. 46a | 14.01.2015 | 01.01.2015 | introduit | BO/Abl. 4/2015 |
 | Art. 47 al. 1 | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 47 al. 3 | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
@@ -1352,9 +1469,16 @@ RCV BO/Abl. 20/2001
 | Art. 48 | 14.01.2015 | 01.01.2015 | titre modifié | BO/Abl. 4/2015 |
 | Art. 49 al. 1 | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 49 al. 2 | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
+| Art. 49 al. 2, a) | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
+| Art. 49 al. 2, b) | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
 | Art. 52 al. 2 | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 52 al. 3 | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
+| Art. 52 al. 3, a) | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
+| Art. 52 al. 3, b) | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
+| Art. 54 al. 2 | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
+| Art. 55 al. 2 | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
 | Art. 55a | 14.01.2015 | 01.01.2015 | introduit | BO/Abl. 4/2015 |
+| Art. 58 al. 1, b) | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
 | Art. 59 al. 1 | 28.06.2006 | 01.07.2006 | modifié | BO/Abl. 28/2006 |
 | Art. 59 al. 2 | 28.06.2006 | 01.07.2006 | modifié | BO/Abl. 28/2006 |
 | Art. 59 al. 3 | 28.06.2006 | 01.07.2006 | modifié | BO/Abl. 28/2006 |
@@ -1379,11 +1503,18 @@ RCV BO/Abl. 20/2001
 | Art. 66 al. 4 | 28.06.2006 | 01.07.2006 | modifié | BO/Abl. 28/2006 |
 | Art. 66 al. 5 | 28.06.2006 | 01.07.2006 | modifié | BO/Abl. 28/2006 |
 | Art. 66 al. 6 | 28.06.2006 | 01.07.2006 | modifié | BO/Abl. 28/2006 |
+| Art. 73 al. 3 | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
+| Art. 75 al. 1, e) | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
 | Art. 85 al. 1, a) | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 85 al. 1, b) | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 85 al. 1, c) | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 85 al. 1, d) | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 85 al. 1, e) | 14.01.2015 | 01.01.2015 | introduit | BO/Abl. 4/2015 |
+| Art. 85 al. 1, e), 1. | 03.03.2021 | 01.01.2021 | abrogé | RO/AGS 2021-024 |
+| Art. 85 al. 1, e), 2. | 03.03.2021 | 01.01.2021 | abrogé | RO/AGS 2021-024 |
+| Art. 85 al. 1, e), 3. | 03.03.2021 | 01.01.2021 | modifié | RO/AGS 2021-024 |
+| Art. 85 al. 1, e), 4. | 03.03.2021 | 01.01.2021 | abrogé | RO/AGS 2021-024 |
+| Art. 85 al. 1, e), 5. | 03.03.2021 | 01.01.2021 | abrogé | RO/AGS 2021-024 |
 | Art. 90 al. 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 91 al. 1 | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 91 al. 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
