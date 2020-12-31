@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.411"
 title: "Verordnung über die Denkmalpflege"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/117163/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21323"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Denkmalpflege (Denkmalpflegeverordnung, DPV)
-vom 25.10.2000 (Stand 01.04.2017)
+vom 25.10.2000 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 37 des Gesetzes vom 8. September 1999 über die Denkmalpflege1) (Denkmalpflegegesetz, DPG),
@@ -357,7 +357,8 @@ Art. 26
 Finanzhilfen können aus ordentlichen Mitteln und aus Mitteln des Lotteriefonds ausgerichtet werden.
 2
 
-Für Beiträge aus dem Lotteriefonds gelten die Bestimmungen des Lotteriegesetzes und der Lotterieverordnung. Die nachstehenden Bestimmungen gelangen ergänzend zur Anwendung.
+Für Beiträge aus dem Lotteriefonds gelten die Bestimmungen der Geldspielgesetzgebung. Die nachstehenden Bestimmungen gelangen ergänzend zur
+Anwendung. *
 3
 
 Abgeltungen (Art. 28 DPG1)) sind in jedem Fall aus ordentlichen Mitteln zu finanzieren.
@@ -633,7 +634,7 @@ Folgende Erlasse werden geändert:
 1.
 2.
 
-Gemeindeverordnung (GV) vom 16. Dezember 1998 2):
+Gemeindeverordnung (GV) vom 16. Dezember 19982):
 Bauverordnung (BauV) vom 6. März 19853):
 
 Art. 44
@@ -692,6 +693,7 @@ Beschluss
 21.12.2016
 21.12.2016
 08.02.2017
+02.12.2020
 
 Inkrafttreten
 01.01.2001
@@ -702,6 +704,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.04.2017
+01.01.2021
 
 Element
 Erlass
@@ -712,6 +715,7 @@ Titel 6a
 Art. 40a
 Art. 40b
 Art. 2 Abs. 2, a
+Art. 26 Abs. 2
 
 Änderung
 Erstfassung
@@ -721,6 +725,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 
 BAG-Fundstelle
@@ -732,6 +737,7 @@ BAG-Fundstelle
 17-002
 17-002
 17-006
+20-133
 
 426.411
 
@@ -744,6 +750,7 @@ Art. 2 Abs. 2, a
 Art. 5 Abs. 3
 Art. 8 Abs. 3
 Art. 9 Abs. 3
+Art. 26 Abs. 2
 Titel 6a
 Art. 40a
 Art. 40b
@@ -754,6 +761,7 @@ Beschluss
 21.12.2016
 29.10.2008
 29.10.2008
+02.12.2020
 21.12.2016
 21.12.2016
 21.12.2016
@@ -764,12 +772,14 @@ Inkrafttreten
 01.01.2017
 01.01.2009
 01.01.2009
+01.01.2021
 01.01.2017
 01.01.2017
 01.01.2017
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -784,6 +794,7 @@ BAG-Fundstelle
 17-002
 08-122
 08-122
+20-133
 17-002
 17-002
 17-002
