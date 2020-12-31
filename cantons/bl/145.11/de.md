@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188862/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Sicherheitsdirektion *
-Vom 23. Oktober 1984 (Stand 1. Juli 2020)
+Vom 23. Oktober 1984 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 20171)
@@ -88,7 +88,9 @@ Identitätskarten),
 12. Bewilligungen, Vollzug und Aufsicht im Bereich des Reisendengewerbes,
 13. Bewilligungen, Vollzug und Aufsicht im Bereich des Gastgewerbes
 und des Alkoholverkaufs,
-14. * Bewilligungen, Vollzug und Aufsicht im Bereich des Sammlungswesens, der Spielautomaten, der Geschicklichkeitsspiele und der Unterhaltungsspiele (Tombola, Lottospiele, andere Unterhaltungsspiele, Totalisatorwetten);
+14. * Bewilligungen, Vollzug und Aufsicht im Bereich des Sammlungswesens, der Kleinspiele (Kleinlotterien, lokale Sportwetten, kleine Pokerturniere, kleine Geschicklichkeitsspiele), Vollzug und Aufsicht der
+Kleinspiele an Unterhaltungsanlässen (Tombola, Lottospiele), sowie
+Erhebung von Abgaben auf Geschicklichkeitsspielautomaten;
 15. Aufsicht über das Filmwesen,
 16. * Verwaltung des Swisslos-Fonds,
 17. * Vollzug zivil- und verwaltungsrechtlicher Entscheide,
@@ -103,9 +105,13 @@ Vollzug der Vorschriften über den Wehrpflichtersatz,
 4.
 Aufsicht über das Schiesswesen ausser Dienst und Ernennung der
 kantonalen Schiesskommission,
-5. * Vollzug der Militärgesetzgebung,
+*
+5.
+Vollzug der Militärgesetzgebung,
 6. * Vollzug der Gesetzgebung über den Bevölkerungsschutz, den Zivilschutz, den Kulturgüterschutz und der wirtschaftlichen Landesversorgung,
-7. * …
+*
+7.
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -311,9 +317,11 @@ Verfügungen des Fundbüros und des Verwertungsdienstes;
 2.
 Verfügungen betreffend Staatshaftung;
 3. * Verfügungen betreffend Ausweisschriften für Schweizer Bürgerinnen und Bürger;
-4. * Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Spielautomaten, Geschicklichkeits- und Unterhaltungsspiele, Totalisatorwetten,
-Reisendengewerbe, Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland,
-Konsumkreditvermittlungen und -vergaben, freiwillige Fahrnisversteigerung;
+4. * Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Kleinspiele
+(Kleinlotterien, lokale Sportwetten, kleine Pokerturniere), Kleinspiele
+an Unterhaltungsanlässen (Tombolas, Lottospiele), Geschicklichkeitskleinspiele, Reisendengewerbe, Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins
+Ausland, Konsumkreditvermittlungen und -vergaben, freiwillige
+Fahrnisversteigerung;
 c. * Administrative Aufsicht Kindes- und Erwachsenenschutzbehörden
 (KESB):
 1.
@@ -338,7 +346,6 @@ c.
 Gefängnisse;
 d. * Opferhilfe:
 1. * …
-2. * …
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -346,10 +353,15 @@ GS 28.710
 145.11
 
 7
-dbis. * Interventionsstelle gegen häusliche Gewalt;
+2. * …
+d . Interventionsstelle gegen häusliche Gewalt;
 e.
 Vollzugsbehörde Zivil- und Verwaltungsrecht;
-f. * …
+*
+f.
+…
+g. * Massnahmenzentrum für junge Erwachsene Arxhof.
+bis *
 
 § 6d *
 Amt für Justizvollzug, selbständige Aufgabenerledigung
@@ -399,9 +411,7 @@ den Wehrpflichtersatz;
 e
 die Bewirtschaftung der kantonalen Ausbildungsinfrastrukturen für Armee
 und Bevölkerungsschutz;
-f.
-das Schiesswesen, insbesondere die Kontrolle der Schiesspflicht , die
-Anerkennung der Schiessvereine, die Betriebsbewilligung für Schiessanlagen, die Ernennung der kantonalen Schiesskommissionen und die Ausrichtung von Beiträgen an regionale Schiessanlagen;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -410,8 +420,10 @@ GS 28.710
 
 145.11
 
-g.
+f.
 
+das Schiesswesen, insbesondere die Kontrolle der Schiesspflicht , die
+Anerkennung der Schiessvereine, die Betriebsbewilligung für Schiessanlagen, die Ernennung der kantonalen Schiesskommissionen und die Ausrichtung von Beiträgen an regionale Schiessanlagen;
 die Leitung der Planung, Umsetzung, Koordination und Steuerung der
 Belange des Bevölkerungsschutzes;
 die Leitung und Sicherstellung der Einsatzbereitschaft des Kantonalen
@@ -430,6 +442,7 @@ dem benachbarten Ausland und Privaten;
 die Sicherstellung des kantonalen Delegierten der Wirtschaftlichen
 Landesversorgung.
 
+g.
 h.
 i.
 
@@ -462,12 +475,8 @@ den Kantonalen Krisenstab (KKS).
 Der Kreiskommandant oder die Kreiskommandantin muss einen Offiziersgrad
 der Armee bekleiden.
 § 11 *
-Massnahmenzentrum für junge Erwachsene Arxhof
-1
-Das Massnahmenzentrum für junge Erwachsene Arxhof ist zuständig für den
-Vollzug von Massnahmen gemäss § 2 der Verordnung vom 21. Januar 20141)
-über das Massnahmenzentrum für junge Erwachsene Arxhof. *
-1) SGS 266.11
+
+…
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -476,11 +485,6 @@ GS 28.710
 145.11
 
 9
-2
-
-Für die Organisation des Massnahmenzentrums für junge Erwachsene Arxhof
-gilt die Verordnung vom 21. Januar 20142) über das Massnahmenzentrum für
-junge Erwachsene Arxhof. *
 § 12
 Zivilrechtsverwaltung, Aufgaben *
 1
@@ -504,6 +508,7 @@ m. * Aufbewahrung von Vorsorgeaufträgen.
 …*
 4
 …*
+
 § 12a * Zivilrechtsverwaltung, Organisation *
 1
 Die Zivilrechtsverwaltung gliedert sich wie folgt: *
@@ -520,9 +525,12 @@ a. * Leitung;
 *
 b.
 …
-
-2) SGS 266.11
-
+c. * Abteilung Finanz und Administration, umfassend die Ressorts Finanzen,
+Namensänderungen, Adoptionen, Support- und Infrastrukturdienste;
+d. * Grundbuchamt;
+e. * Handelsregisteramt;
+f. * Zivilstandsamt;
+g. * Erbschaftsamt;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -531,25 +539,14 @@ GS 28.710
 
 145.11
 
-c. *
+h. *
+i. *
 
-Abteilung Finanz und Administration, umfassend die Ressorts Finanzen,
-Namensänderungen, Adoptionen, Support- und Infrastrukturdienste;
-Grundbuchamt;
-Handelsregisteramt;
-Zivilstandsamt;
-Erbschaftsamt;
 …
 Abteilung Recht und Aufsicht, umfassend den Rechtsdienst der Dienststelle und die kantonale Aufsicht im Zivilstandswesen;
 Hauptabteilung Betreibungs- und Konkursamt, umfassend die Abteilung
 Betreibungen und die Abteilung Konkurse.
 
-d. *
-e. *
-f. *
-g. *
-h. *
-i. *
 j. *
 
 § 12b * Zivilrechtsverwaltung, selbständige Aufgabenerledigung *
@@ -559,7 +556,9 @@ zur selbständigen Erledigung übertragen: *
 1. * Prüfung von Bewilligungen betreffend das bäuerliche Bodenrecht und
 Verfügung über den allfälligen Beschwerdeverzicht;
 2. * Prüfung von Bewilligungen betreffend Grundstückserwerb durch Personen im Ausland und Verfügung über den allfälligen Beschwerdeverzicht;
-3. * Verfügungen im Bereich des Adoptionswesens;
+*
+3.
+Verfügungen im Bereich des Adoptionswesens;
 4. * Auskunftsersuchen von adoptierten Personen;
 5. * Verfügungen im Bereich von Namensänderungsverfahren;
 6. * …
@@ -571,33 +570,38 @@ Art. 576 sowie 587 Abs. 2 ZGB1);
 10. Verfügungen betreffend die Führung des Handelsregisters;
 11. * von Amtes wegen zu erhebende Klagen auf Ungültigkeit der Ehe und der
 eingetragenen Partnerschaft.
-
-1) SR 210
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-11
-
-145.11
-
 § 13 *
 Amt für Migration und Bürgerrecht *
 1
 Das Amt für Migration und Bürgerrecht hat folgende Aufgaben: *
 a. * Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen;
 b. * Vollzug der strafrechtlichen Landesverweisung gemäss den Art. 66a–66d
-des Schweizerischen Strafgesetzbuchs1);
-c. * Vollzug der Bürgerrechtsgesetzgebung.
+des Schweizerischen Strafgesetzbuchs2);
+*
+c.
+Vollzug der Bürgerrechtsgesetzgebung.
 2
 Es umfasst folgende Abteilungen:
 a. * Asyl und Rückkehr;
 b. * Einreise/Aufenthalt EU/EFTA-Staatsangehörige;
 c. * Einreise/Aufenthalt Drittstaatsangehörige;
 d. * Bürgerrecht;
-e. * Massnahmen und Recht;
-f. * Geschäftsführung/Ressourcen.
+1) SR 210
+2) SR 311.0
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+11
+e. *
+f. *
+
+Massnahmen und Recht;
+Geschäftsführung/Ressourcen.
+
 § 13a *
 
 Amt für Migration und Bürgerrecht, selbständige Aufgabenerledigung
@@ -626,16 +630,6 @@ Leitung (Polizeikommandantin oder Polizeikommandant),
 b. * Vizekommandantin oder Vizekommandant,
 c. * Sicherheitspolizei,
 d. * Kriminalpolizei,
-1) SR 311.0
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-12
-
 e. * Verkehrspolizei,
 f. * Planung und Einsatz,
 g. * Support.
@@ -650,7 +644,15 @@ Motorfahrzeugkontrolle
 1
 Die Motorfahrzeugkontrolle hat die Befugnisse, die ihr die Gesetzgebung
 beim Vollzug der Bundesvorschriften über den Strassenverkehr und der Vorschriften über die Verkehrsabgaben überträgt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+12
 2
+
 Sie umfasst folgende Bereiche: *
 a.
 Dienste,
@@ -686,16 +688,7 @@ Kantonsgericht in solchen Verfahren, soweit diese Aufgaben nicht von
 der sachlich zuständigen Dienststelle oder Direktion wahrgenommen werden.
 2
 Der Landrat, der Regierungsrat und die Direktionsvorsteherin oder der Direktionsvorsteher können dem Rechtsdienst von Regierungsrat und Landrat weitere Aufgaben rechtlicher Natur übertragen. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-13
 3
-
 Die Sekretariatsarbeiten für den Rechtsdienst von Regierungsrat und Landrat
 besorgt das Sekretariat des Generalsekretariats der Sicherheitsdirektion. *
 § 19 *
@@ -707,6 +700,18 @@ besorgt das Sekretariat des Generalsekretariats der Sicherheitsdirektion. *
 Die Aufgaben der Staatsanwaltschaft richten sich nach der Schweizerischen
 Strafprozessordnung1) sowie dem Einführungsgesetz zur Schweizerischen
 Strafprozessordnung2).
+
+1) SR 312.0
+2) SGS 250
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+13
+
 § 19b * Administrative Zuordnung sowie Leitung
 1
 Die Staatsanwaltschaft ist administrativ und organisatorisch der Sicherheitsdirektion zugeordnet.
@@ -738,21 +743,8 @@ Hauptabteilung Strafbefehle.
 § 19e * Geschäftsleitung
 1
 Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich
-nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung 3).
-
-1) SR 312.0
-2) SGS 250
-3) SGS 250
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-14
+nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung 1).
 2
-
 Die Geschäftsleitung wird von der Ersten Staatsanwältin oder dem Ersten
 Staatsanwalt geleitet.
 § 19f
@@ -762,9 +754,22 @@ Staatsanwalt geleitet.
 § 19g * Sachliche Zuständigkeit
 1
 Die Allgemeinen Hauptabteilungen sind für alle Delikte des Schweizerischen
-Strafgesetzbuchs1), des Nebenstrafrechts des Bundes sowie gemäss den
+Strafgesetzbuchs2), des Nebenstrafrechts des Bundes sowie gemäss den
 kantonalen Gesetzen zuständig.
+
+1) SGS 250
+2) SR 311.0
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+14
+
+145.11
+
 2
+
 Die Hauptabteilung Betäubungsmitteldelikte und Organisierte Kriminalität ist,
 unter Vorbehalt der Zuständigkeit der Bundesorgane, zuständig für:
 a.
@@ -800,7 +805,13 @@ Vergehen, sofern:
 sie mit wenig Untersuchungshandlungen verbunden sind und
 2.
 voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Art. 201–205 der Schweizerischen Strafprozessordnung3)) erforderlich sind und
-1) SR 311.0
+3.
+voraussichtlich mittels Strafbefehl, Nichtanhandnahmeverfügung
+oder Einstellungsverfügung erledigt werden können.
+§ 19h * Abweichende sachliche Zuständigkeiten
+1
+Die Erste Staatsanwältin oder der Erste Staatsanwalt kann jederzeit Strafverfahren abweichend von der in dieser Verordnung festgelegten Zuständigkeit einer Hauptabteilung oder einer bestimmten Staatsanwältin oder einem bestimmten Staatsanwalt zuweisen oder zur eigenen Bearbeitung an sich ziehen.
+
 2) SR 812.121
 3) SR 312.0
 
@@ -811,14 +822,6 @@ GS 28.710
 145.11
 
 15
-3.
-
-voraussichtlich mittels Strafbefehl, Nichtanhandnahmeverfügung
-oder Einstellungsverfügung erledigt werden können.
-
-§ 19h * Abweichende sachliche Zuständigkeiten
-1
-Die Erste Staatsanwältin oder der Erste Staatsanwalt kann jederzeit Strafverfahren abweichend von der in dieser Verordnung festgelegten Zuständigkeit einer Hauptabteilung oder einer bestimmten Staatsanwältin oder einem bestimmten Staatsanwalt zuweisen oder zur eigenen Bearbeitung an sich ziehen.
 § 19i *
 
 …
@@ -3295,6 +3298,26 @@ eingefügt
 
 GS 2018.079
 
+04.02.2020
+
+01.01.2021
+
+§ 6c Abs. 1, lit. g.
+
+eingefügt
+
+GS 2020.014
+
+04.02.2020
+
+01.01.2021
+
+§ 11
+
+aufgehoben
+
+GS 2020.014
+
 09.06.2020
 
 01.07.2020
@@ -3365,6 +3388,23 @@ aufgehoben
 
 GS 2020.052
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+22
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 09.06.2020
 
 01.07.2020
@@ -3385,13 +3425,33 @@ eingefügt
 
 GS 2020.052
 
+15.12.2020
+
+01.01.2021
+
+§ 1 Abs. 1, lit. b., 14.
+
+geändert
+
+GS 2020.119
+
+15.12.2020
+
+01.01.2021
+
+§ 6b Abs. 1, lit. b., 4.
+
+geändert
+
+GS 2020.119
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
 
 145.11
 
-22
+23
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3684,6 +3744,16 @@ geändert
 
 GS 37.165
 
+§ 1 Abs. 1, lit. b., 14.
+
+15.12.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.119
+
 § 1 Abs. 1, lit. b., 16.
 
 12.12.2017
@@ -3774,23 +3844,13 @@ geändert
 
 GS 34.760
 
-§ 2 Abs. 1
-
-19.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.086
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
 
 145.11
 
-23
+24
 Element
 
 Beschluss
@@ -3800,6 +3860,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 2 Abs. 1
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017.086
 
 § 2 Abs. 1, lit. a.
 
@@ -4201,23 +4271,13 @@ geändert
 
 GS 2014.107
 
-§ 5a
-
-17.12.2002
-
-01.01.2003
-
-totalrevidiert
-
-GS 34.760
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
 
 145.11
 
-24
+25
 Element
 
 Beschluss
@@ -4227,6 +4287,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 5a
+
+17.12.2002
+
+01.01.2003
+
+totalrevidiert
+
+GS 34.760
 
 § 5a Abs. 2
 
@@ -4508,6 +4578,16 @@ eingefügt
 
 GS 2018.024
 
+§ 6b Abs. 1, lit. b., 4.
+
+15.12.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.119
+
 § 6b Abs. 1, lit. c.
 
 09.06.2020
@@ -4578,6 +4658,16 @@ aufgehoben
 
 GS 2020.052
 
+§ 6c Abs. 1, lit. g.
+
+04.02.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.014
+
 § 6d
 
 20.03.2018
@@ -4608,6 +4698,23 @@ aufgehoben
 
 GS 29.188
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+26
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 §9
 
 07.01.1986
@@ -4637,23 +4744,6 @@ GS 34.760
 aufgehoben
 
 GS 2017.079
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-25
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 10a
 
@@ -4734,6 +4824,16 @@ GS 2017.079
 totalrevidiert
 
 GS 36.329
+
+§ 11
+
+04.02.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.014
 
 § 11 Abs. 1
 
@@ -5025,6 +5125,23 @@ eingefügt
 
 GS 36.329
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+27
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 12a
 
 12.12.2017
@@ -5064,23 +5181,6 @@ GS 36.663
 geändert
 
 GS 2017.079
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-26
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 12a Abs. 1, lit. a.
 
@@ -5452,6 +5552,23 @@ eingefügt
 
 GS 2017.079
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+28
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 12b Abs. 1, lit. 10.
 
 12.12.2017
@@ -5491,23 +5608,6 @@ GS 34.760
 Titel geändert
 
 GS 2018.040
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-27
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 13 Abs. 1
 
@@ -5879,6 +5979,23 @@ eingefügt
 
 GS 2020.052
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+29
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 19h
 
 25.06.2013
@@ -5920,13 +6037,5 @@ aufgehoben
 GS 34.760
 
 * Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-28
-
-* Änderungstabellen am Schluss des Erlasses
-
-145.11
 
 GS 28.710
