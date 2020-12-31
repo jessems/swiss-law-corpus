@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/192083/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192590/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz
-Vom 13. Dezember 2005 (Stand 1. Januar 2020)
+Vom 13. Dezember 2005 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 197 des Gesetzes vom 7. Februar 19741) über die Staats- und
@@ -887,14 +887,21 @@ b. * für das Kalenderjahr 2019
 0,2 %.
 c. * für das Kalenderjahr 2020
 0,2 %.
+d. * für das Kalenderjahr 2021
+0,2 %.
 2
-Der Verzugszins beträgt: *
+*
+Der Verzugszins beträgt:
 a. * für das Kalenderjahr 2018
 6,0 %.
 b. * für das Kalenderjahr 2019
 6,0 %.
 c. * für das Kalenderjahr 2020
 6,0 %.
+*
+d.
+für das Kalenderjahr 2021
+5,0 %.
 3
 Die Berechnung der Zinsen gemäss den Abs. 1 und 2 wird auf der Basis eines Kalenderjahres mit 365 bzw. 366 Tagen vorgenommen. *
 § 20 *
@@ -913,7 +920,6 @@ Vergütung für Bezug (§ 138 Abs. 2 StG)
 Die Vergütung gemäss § 138 Abs. 2 des Steuergesetzes für den Bezug der
 Gemeindesteuer durch die kantonale Steuerverwaltung beträgt CHF 20.– pro
 veranlagtem Steuerpflichtigen und Steuerjahr.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -1403,6 +1409,26 @@ geändert
 
 GS 2019.076
 
+24.11.2020
+
+01.01.2021
+
+§ 19 Abs. 1, lit. d.
+
+eingefügt
+
+GS 2020.095
+
+24.11.2020
+
+01.01.2021
+
+§ 19 Abs. 2, lit. d.
+
+eingefügt
+
+GS 2020.095
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -1752,6 +1778,16 @@ eingefügt
 
 GS 2019.070
 
+§ 19 Abs. 1, lit. d.
+
+24.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.095
+
 § 19 Abs. 2
 
 18.11.2014
@@ -1792,16 +1828,6 @@ geändert
 
 GS 2017.070
 
-§ 19 Abs. 2
-
-11.12.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.081
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -1818,6 +1844,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 19 Abs. 2
+
+11.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.081
 
 § 19 Abs. 2, lit. a.
 
@@ -1848,6 +1884,16 @@ GS 2018.081
 eingefügt
 
 GS 2019.070
+
+§ 19 Abs. 2, lit. d.
+
+24.11.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.095
 
 § 19 Abs. 3
 
