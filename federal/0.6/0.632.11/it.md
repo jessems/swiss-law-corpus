@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Convenzione internazionale del 14 giugno 1983 sul Sistema armonizzato di designazione e di codificazione delle merci (con all.)"
 lang: "it"
-version: "2020-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20200121/it/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20200121-it-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20210101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumenti di ratificazione depositati dalla Svizzera il 22 settembre 1987
 
 Entrata in vigore per la Svizzera il 1° gennaio 1988
 
-(Stato 21 gennaio 2020)
+(Stato 1° gennaio 2021)
 
 *Preambolo*
 
@@ -148,13 +148,19 @@ Il comitato del sistema armonizzato esercita, tenuto conto delle disposizioni de
 
 <sup>2.</sup> Le decisioni amministrative del comitato del sistema armonizzato aventi un’incidenza sul bilancio sono sottoposte all’approvazione del consiglio.
 
-###### Art. 8 Ruolo del consiglio
+###### Art. 8[^4] Ruolo del consiglio e procedura di riesame
 
 <sup>1.</sup> Il consiglio esamina le proposte di emendamento alla presente convenzione elaborate dal comitato del sistema armonizzato e le raccomanda alle Parti contraenti conformemente alla procedura dell’articolo 16, a meno che uno Stato membro del consiglio che sia Parte contraente della presente convenzione non chieda che tutte le proposte in questione o parte di esse vengano rinviate al comitato per riesame.
 
-<sup>2.</sup> Le note esplicative, i pareri di classificazione, gli altri pareri relativi all’interpretazione del sistema armonizzato, nonché le raccomandazioni intese ad assicurare un’interpretazione e un’applicazione uniforme del sistema armonizzato che sono stati redatti nel corso di una sessione del comitato del sistema armonizzato, conformemente alle disposizioni del paragrafo 1 dell’articolo 7, sono considerati approvati dal consiglio se, prima della fine del secondo mese successivo a quello nel corso del quale è stata chiusa tale sessione, nessuna Parte contraente della presente convenzione abbia notificato al segretario generale la sua richiesta di sottoporre la questione al consiglio.
+<sup>2.</sup> Fatti salvi i paragrafi 3–6 del presente articolo, ogni Parte contraente della presente convenzione può, per quanto concerne le note esplicative, i pareri di classificazione, gli altri pareri relativi all’interpretazione del sistema armonizzato nonché le raccomandazioni intese ad assicurare un’interpretazione e un’applicazione uniformi del sistema armonizzato redatti dal comitato del sistema armonizzato, formulare una domanda 1°) di riesame della questione da parte del comitato del sistema armonizzato o 2°) di sottomissione della questione al consiglio. Nessuna delle Parti contraenti può richiedere il riesame da parte del comitato del sistema armonizzato né la sottomissione al consiglio di una questione ai sensi del presente paragrafo, se la questione è già stata esaminata a due riprese dal comitato del sistema armonizzato.
 
-<sup>3.</sup> Quando al consiglio viene sottoposta una questione conformemente alle disposizioni del paragrafo 2 del presente articolo, detto consiglio approva le suddette note esplicative, i pareri di classificazione, altri pareri o raccomandazioni, a meno che uno Stato membro del consiglio è Parte contraente della presente convenzione non chieda di rinviarli in tutto o in parte davanti al comitato per riesame.
+<sup>3.</sup> Le note esplicative, i pareri di classificazione, gli altri pareri relativi all’interpretazione del sistema armonizzato, nonché le raccomandazioni intese ad assicurare un’interpretazione e un’applicazione uniforme del sistema armonizzato che sono stati redatti nel corso di una sessione del comitato del sistema armonizzato, conformemente alle disposizioni del paragrafo 1 dell’articolo 7, sono considerati approvati dal consiglio se, alla fine del secondo mese successivo a quello nel corso del quale è stata chiusa tale sessione, nessuna Parte contraente della presente convenzione ha notificato al segretario generale l’intenzione di voler formulare una domanda di riesame da parte del comitato del sistema armonizzato o di sottomissione al consiglio, conformemente alle disposizioni del paragrafo 2 del presente articolo.
+
+<sup>4.</sup> Quando al consiglio viene sottoposta una questione conformemente alle disposizioni del paragrafo 2 del presente articolo, detto consiglio approva le suddette note esplicative, i pareri di classificazione, altri pareri o raccomandazioni, a meno che uno Stato membro del consiglio che è Parte contraente della presente convenzione non chieda di rinviarli in tutto o in parte davanti al comitato ai fini di un riesame.
+
+<sup>5.</sup> Il comitato del sistema armonizzato esamina la questione oggetto di una domanda di riesame in occasione della prima sessione successiva al suo rinvio, conformemente ai paragrafi 2–4 del presente articolo, e prende una decisione nel corso della stessa sessione, a condizione che non vi siano circostanze particolari che vi si oppongano.
+
+<sup>6.</sup> Conformemente alle disposizioni del paragrafo 2 del presente articolo, il comitato del sistema armonizzato può riesaminare le note esplicative, i pareri di classificazione, altri pareri relativi all’interpretazione del sistema armonizzato o le raccomandazioni concernenti il sistema armonizzato al massimo due volte dopo la loro prima redazione da parte del comitato del sistema armonizzato.
 
 ###### Art. 9 Aliquota dei diritti doganali
 
@@ -194,7 +200,7 @@ Ogni Stato o unione doganale o economica che risponda alle condizioni richieste 
 
 ###### Art. 13 Entrata in vigore
 
-<sup>1.</sup> La presente Convenzione entra in vigore il 1° gennaio successivo al termine di 3 mesi, al minimo, rispetto alla data in cui almeno diciassette Stati o Unioni doganali o economiche, di cui al precedente articolo 11, l’hanno firmata senza riserva di ratifica, o hanno depositato i loro strumenti di ratifica o di adesione, ma non prima del 1° gennaio 1988.[^4]
+<sup>1.</sup> La presente Convenzione entra in vigore il 1° gennaio successivo al termine di 3 mesi, al minimo, rispetto alla data in cui almeno diciassette Stati o Unioni doganali o economiche, di cui al precedente articolo 11, l’hanno firmata senza riserva di ratifica, o hanno depositato i loro strumenti di ratifica o di adesione, ma non prima del 1° gennaio 1988.[^5]
 
 <sup>2.</sup> Per ogni Stato o unione doganale o economica che firmi la presente convenzione senza riserva di ratifica, che la ratifichi o che vi aderisca, dopo che sia stato raggiunto il numero minimo richiesto al paragrafo 1 del presente articolo, la presente convenzione entra in vigore il 1° gennaio successivo al termine di dodici mesi, come minimo, e di ventiquattro mesi, come massimo, rispetto alla data in cui, senza precisare una data più ravvicinata, tale Stato o unione doganale o economica ha firmato la convenzione senza riserva di ratifica o ha depositato il suo strumento di ratifica o di adesione. Tuttavia, la data d’entrata in vigore risultante dalle disposizioni del presente paragrafo non può essere anteriore a quella di cui al paragrafo 1 del presente articolo.
 
@@ -254,7 +260,7 @@ Il segretario generale notifica alle Parti contraenti, agli altri Stati firmatar
 
 ###### Art. 20 Registrazione presso le Nazioni Unite
 
-Conformemente all’articolo 102 della Carta delle Nazioni Unite[^5], la presente convenzione è registrata presso il segretario delle Nazioni Unite su richiesta del segretario generale del Consiglio.
+Conformemente all’articolo 102 della Carta delle Nazioni Unite[^6], la presente convenzione è registrata presso il segretario delle Nazioni Unite su richiesta del segretario generale del Consiglio.
 
 *In fede di che,* i sottoscritti debitamente a ciò autorizzati hanno firmato la presente convenzione.
 
@@ -266,7 +272,7 @@ Allegato
 
 (art. 2)
 
-# Nomenclatura del Sistema armonizzato[^6]
+# Nomenclatura del Sistema armonizzato[^7]
 
 Gli emendamenti dell’allegato sono stati notificati dal Segretario generale dell’Organizzazione mondiale delle dogane (OMD) a Bruxelles come segue:
 
@@ -444,11 +450,10 @@ Campo d’applicazione il 21 gennaio 2020
 | Zambia | 22 dicembre | 1986 F | 1° gennaio | 1988 |
 | Zimbabwe | 5 novembre | 1986 F | 1° gennaio | 1988 |
 
-- [tab]
-
 [^1]: RU 1987 2685
 [^2]: RU 1960 307. La Svizzera ha denunciato questa Conv. con effetto dal 31 dic. 1988 (RU 1988 1299).
 [^3]: RS 0.631.121.2
-[^4]: Nuovo testo giusta l’art. 1 del Prot. d’emendamento del 24 giu. 1986, in vigore per la Svizzera dal 1° gen. 1988 (RU 1987 2699).
-[^5]: RS 0.120
-[^6]: L’all. non è pubblicato nella RU (RU 2016 3861). Esso è ripreso nell’all. alla L sulla tariffa delle dogane del 9 ott. 1986 (RS 632.10), Tariffa generale, pubblicata in Internet all’indirizzo www.dogana.admin.ch, e parimenti nella tariffa doganale pubblicata in virtù dell’art. 15 cpv. 2 della L del 9 ott. 1986 sulla tariffa delle dogane, consultabile in Internet all’indirizzo www.tares.ch.
+[^4]: Nuovo testo giusta l’emendamento adottato dal segretario generale dell’Organizzazione mondiale delle dogane l’11 lug. 2018, in vigore dal 1° gen. 2021 (RU 2021 225).
+[^5]: Nuovo testo giusta l’art. 1 del Prot. d’emendamento del 24 giu. 1986, in vigore per la Svizzera dal 1° gen. 1988 (RU 1987 2699).
+[^6]: RS 0.120
+[^7]: L’all. non è pubblicato nella RU (RU 2016 3861). Esso è ripreso nell’all. alla L sulla tariffa delle dogane del 9 ott. 1986 (RS 632.10), Tariffa generale, pubblicata in Internet all’indirizzo www.dogana.admin.ch, e parimenti nella tariffa doganale pubblicata in virtù dell’art. 15 cpv. 2 della L del 9 ott. 1986 sulla tariffa delle dogane, consultabile in Internet all’indirizzo www.tares.ch.
