@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175.13"
 title: "Verordnung über Abschluss und Vollzug privatrechtlicher Verträge"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/175.13/versions/2024/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/175.13/versions/2787/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3791"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Abschluss und Vollzug privatrechtlicher Verträge
 
-Vom 17.06.2008 (Stand 01.01.2018)
+Vom 17.06.2008 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft
 
@@ -58,7 +58,7 @@ beschliesst:
 
 - a. \* Raumbeschaffung, Raumbewirtschaftung und Büromobiliar sowie Standard-Klassenzimmer-Mobiliar
 - b. \* für Motorfahrzeugbeschaffung und Motorfahrzeugbewirtschaftung
-- c. \* für Büromaterial
+- c. \* Büromaterial
 - d. \* für IT Hard- und Software
 - e. \* für IT Hard- und Software der kantonalen Schulen
 
@@ -202,6 +202,7 @@ GS 36.0704
 | 14.11.2017 | 01.01.2018 | § 4 | Titel geändert | GS 2017.064 |
 | 14.11.2017 | 01.01.2018 | § 4 Abs. 1 | geändert | GS 2017.064 |
 | 14.11.2017 | 01.01.2018 | § 4 Abs. 2 | eingefügt | GS 2017.064 |
+| 17.11.2020 | 01.01.2021 | § 3 Abs. 2, Bst. c. | geändert | GS 2020.092 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -219,6 +220,7 @@ GS 36.0704
 | § 3 Abs. 2, Bst. a. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
 | § 3 Abs. 2, Bst. b. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
 | § 3 Abs. 2, Bst. c. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
+| § 3 Abs. 2, Bst. c. | 17.11.2020 | 01.01.2021 | geändert | GS 2020.092 |
 | § 3 Abs. 2, Bst. d. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
 | § 3 Abs. 2, Bst. e. | 28.06.2016 | 01.07.2016 | eingefügt | GS 2016.027 |
 | § 3 Abs. 3 | 28.06.2016 | 01.07.2016 | geändert | GS 2016.027 |
