@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/6393/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/6750/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Ausübung der politischen Rechte
 
 (PRG)
 
-vom 06.04.2001 (Fassung in Kraft getreten am 01.01.2019)
+vom 06.04.2001 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -40,7 +40,9 @@ beschliesst:
 - b<sup>bis</sup>) die Ausübung des Volksmotionsrechts;
 - c) die Organisation der eidgenössischen Abstimmungen und Wahlen, sofern sie nicht unter das Bundesrecht fällt.
 
-<sup>2</sup> Dieses Gesetz gilt gemäss der Spezialgesetzgebung sinngemäss für die Gemeindeverbände und die Agglomerationen.
+<sup>2</sup> Dieses Gesetz gilt gemäss der Spezialgesetzgebung sinngemäss für die Gemeindeverbände.
+
+<sup>3</sup> Die Politikfinanzierung, die Beteiligung des Staates an den Wahlkampfkosten und das Petitionsrecht werden durch die Spezialgesetzgebung geregelt.
 
 ###### Art. 2 Ausübung der politischen Rechte (Stimm- und Wahlrecht) – In kantonalen Angelegenheiten
 
@@ -164,7 +166,7 @@ beschliesst:
 - a) die Gemeindeabstimmungen;
 - b) die Ergänzungswahlen der Gemeinde.
 
-<sup>3</sup> Ist dieses Gesetz auf Abstimmungen der Gemeindeverbände oder der Agglomerationen sinngemäss anwendbar, so hat der Vorstand des Gemeindeverbandes oder der Agglomerationsvorstand dieselben Befugnisse wie der Gemeinderat bei Gemeindeabstimmungen.
+<sup>3</sup> Ist dieses Gesetz auf Abstimmungen der Gemeindeverbände sinngemäss anwendbar, so hat der Vorstand des Gemeindeverbandes dieselben Befugnisse wie der Gemeinderat bei Gemeindeabstimmungen.
 
 ###### Art. 11 Aufsicht
 
@@ -1994,6 +1996,9 @@ BL/AGS 2001 f 138 / d 141
 | 15.12.2015 | Art. 18 | geändert | 01.04.2016 | 2015_144 |
 | 13.05.2016 | Art. 46a | eingefügt | 01.07.2016 | 2016_076 |
 | 03.11.2016 | Art. 136h Abs. 1 | geändert | 01.01.2019 | 2016_142 |
+| 21.08.2020 | Art. 1 Abs. 2 | geändert | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 10 Abs. 3 | geändert | 01.01.2021 | 2020_098 |
+| 16.12.2020 | Art. 1 Abs. 3 | eingefügt | 01.01.2021 | 2020_193 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2002,6 +2007,8 @@ BL/AGS 2001 f 138 / d 141
 | Erlass | Grunderlass | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Ingress | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 1 | geändert | 07.09.2006 | 01.01.2007 | 2006_085 |
+| Art. 1 Abs. 2 | geändert | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 1 Abs. 3 | eingefügt | 16.12.2020 | 01.01.2021 | 2020_193 |
 | Art. 2 | geändert | 16.03.2005 | 01.01.2006 | 2005_026 |
 | Art. 2a | eingefügt | 16.03.2005 | 01.01.2006 | 2005_026 |
 | Art. 2a | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
@@ -2020,6 +2027,7 @@ BL/AGS 2001 f 138 / d 141
 | Art. 8 | geändert | 16.03.2015 | 01.04.2015 | 2015_025 |
 | Art. 9 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 9 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 10 Abs. 3 | geändert | 21.08.2020 | 01.01.2021 | 2020_098 |
 | Art. 11 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 18 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 18 | geändert | 15.12.2015 | 01.04.2016 | 2015_144 |

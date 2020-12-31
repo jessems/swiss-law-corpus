@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/6393/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/6750/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'exercice des droits politiques
 
 (LEDP)
 
-du 06.04.2001 (version entrée en vigueur le 01.01.2019)
+du 06.04.2001 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -40,7 +40,9 @@ Décrète:
 - b<sup>bis</sup>) l'exercice de la motion populaire;
 - c) l'organisation des votations et élections fédérales, dans la mesure où celle-là n'est pas régie par le droit fédéral.
 
-<sup>2</sup> La présente loi est applicable par analogie aux associations de communes et aux agglomérations, conformément à la législation spéciale.
+<sup>2</sup> La présente loi est applicable par analogie aux associations de communes, conformément à la législation spéciale.
+
+<sup>3</sup> Le financement de la politique, la participation de l'Etat aux frais de campagne électorale et le droit de pétition sont réglés par la législation spéciale.
 
 ###### Art. 2 Exercice des droits politiques (citoyenneté active) – En matière cantonale
 
@@ -164,7 +166,7 @@ Décrète:
 - a) les votations communales;
 - b) les élections communales complémentaires.
 
-<sup>3</sup> En cas d'application, par analogie, de la présente loi aux votations organisées par les associations de communes ou les agglomérations, le comité de direction de l'association ou le comité d'agglomération exerce les attributions dévolues au conseil communal lors des votations communales.
+<sup>3</sup> En cas d'application, par analogie, de la présente loi aux votations organisées par les associations de communes, le comité de direction de l'association exerce les attributions dévolues au conseil communal lors des votations communales.
 
 ###### Art. 11 Surveillance
 
@@ -1994,6 +1996,9 @@ BL/AGS 2001 f 138 / d 141
 | 15.12.2015 | Art. 18 | modifié | 01.04.2016 | 2015_144 |
 | 13.05.2016 | Art. 46a | introduit | 01.07.2016 | 2016_076 |
 | 03.11.2016 | Art. 136h al. 1 | modifié | 01.01.2019 | 2016_142 |
+| 21.08.2020 | Art. 1 al. 2 | modifié | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 10 al. 3 | modifié | 01.01.2021 | 2020_098 |
+| 16.12.2020 | Art. 1 al. 3 | introduit | 01.01.2021 | 2020_193 |
 
 # Tableau des modifications – Par article
 
@@ -2002,6 +2007,8 @@ BL/AGS 2001 f 138 / d 141
 | Acte | acte de base | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Préambule | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 1 | modifié | 07.09.2006 | 01.01.2007 | 2006_085 |
+| Art. 1 al. 2 | modifié | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 1 al. 3 | introduit | 16.12.2020 | 01.01.2021 | 2020_193 |
 | Art. 2 | modifié | 16.03.2005 | 01.01.2006 | 2005_026 |
 | Art. 2a | introduit | 16.03.2005 | 01.01.2006 | 2005_026 |
 | Art. 2a | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
@@ -2020,6 +2027,7 @@ BL/AGS 2001 f 138 / d 141
 | Art. 8 | modifié | 16.03.2015 | 01.04.2015 | 2015_025 |
 | Art. 9 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 9 | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 10 al. 3 | modifié | 21.08.2020 | 01.01.2021 | 2020_098 |
 | Art. 11 | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 18 | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 18 | modifié | 15.12.2015 | 01.04.2016 | 2015_144 |
