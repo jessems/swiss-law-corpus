@@ -5,809 +5,326 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordonnance du 7 décembre 1998 sur l'importation et l'exportation de légumes, de fruits et de plantes horticoles (OIELFP)"
 short: "OIELFP"
 lang: "fr"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20170201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20170201-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20210101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur l’importation et l’exportation de légumes,
-de fruits et de plantes horticoles
-
 916.121.10
+
+Ordonnance<br>sur l’importation et l’exportation de légumes, de fruits et de plantes horticoles
 
 (OIELFP)
-du 7 décembre 1998 (Etat le 1er février 2017)
+
+du 7 décembre 1998 (Etat le 1<sup>er</sup> janvier 2021)
 
 Le Conseil fédéral suisse,
-vu les art. 10, 21, al. 2 et 4, 177, 180, al. 3, 181, al. 3, et 185, al. 3, de la loi du
-29 avril 1998 sur l’agriculture1,
-vu l’art. 15, al. 2, de la loi du 18 mars 2005 sur les douanes2,
-vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
-extérieures3,4
+
+vu les art. 10, 21, al. 2 et 4, 177, 180, al. 3, 181, al. 3, et 185, al. 3, de la loi du 29 avril 1998 sur l’agriculture[^1],<br>vu l’art. 15, al. 2, de la loi du 18 mars 2005 sur les douanes[^2], <br>vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures[^3],[^4]
+
 arrête:
 
-Chapitre 1
-
-Dispositions générales
-
-Art. 15
-
-Champ d’application
-
-La présente ordonnance règle l’importation des légumes frais, des fruits frais, des
-légumes congelés, des fleurs coupées, des fruits à cidre, des produits de fruits et des
-plants d’arbres fruitiers énumérés dans l’annexe 1, ch. 7, 8 et 10 à 13, de l’ordonnance du 26 octobre 2011 sur les importations agricoles6 et l’exportation de légumes
-frais et de fruits frais énumérés dans l’annexe 1.
-Art. 27
-
-Permis général d’importation
+# Chapitre 1 Dispositions générales
 
-Le permis général d’importation (PGI) est réglementé à l’art. 1 de l’ordonnance du
-26 octobre 2011 sur les importations agricoles8.
+###### Art. 1[^5] Champ d’application
 
-RO 1998 3244
-1
-RS 910.1
-2
-RS 631.0
-3
-RS 946.201
-4
-Nouvelle teneur selon le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RO 2007 1469).
-5
-Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-6
-RS 916.01
-7
-Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-8
-RS 916.01
+La présente ordonnance règle l’importation des légumes frais, des fruits frais, des légumes congelés, des fleurs coupées, des fruits à cidre, des produits de fruits et des plants d’arbres fruitiers énumérés dans l’annexe 1, ch. 7, 8 et 10 à 13, de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^6] et l’exportation de légumes frais et de fruits frais énumérés dans l’annexe 1.
 
-1
+###### Art. 2[^7] Permis général d’importation
 
-916.121.10
-Art. 39
+Le permis général d’importation (PGI) est réglementé à l’art. 1 de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^8].
 
-Production agricole
+###### Art. 3[^9] Condition particulière requise pour l’attribution d’une part de contingent tarifaire
 
-Condition particulière requise pour l’attribution d’une part de
-contingent tarifaire
+Une part de contingent tarifaire n’est attribuée qu’aux personnes qui importent à titre professionnel dans la branche considérée. Font exception les importations dans le cadre du contingent tarifaire n<sup>o</sup> 104 figurant à l’annexe 2 de l’ordonnance du 8 mars 2002 sur le libre-échange[^10].
 
-Une part de contingent tarifaire n’est attribuée qu’aux personnes qui importent à titre
-professionnel dans la branche considérée. Font exception les importations dans le
-cadre du contingent tarifaire no 104 figurant à l’annexe 2 de l’ordonnance du 8 mars
-2002 sur le libre-échange10.
-
-Chapitre 2
-Section 1
-
-Organisations de marché
-Fruits frais et légumes frais
-
-Art. 4
-
-Echelonnement dans le temps des contingents tarifaires
-
-1 Les fruits frais et les légumes frais peuvent être importés au taux du contingent
-
-(TC) sans que des parties de contingents tarifaires n’aient été autorisées à l’importation par l’Office fédéral de l’agriculture (OFAG):11
-a.
-
-durant la période non soumise au taux hors contingent (THC) conformément
-à l’annexe 1 du tarif douanier12;
-
-b.13 durant les périodes soumises au THC conformément à l’annexe 1 du tarif
-douanier (période administrée), à partir des dates et jusqu’aux dates fixées
-par l’OFAG14. Les dates limites sont fixées en fonction de l´offre présumée
-des marchandises suisses du même genre et de qualité marchande. Sont réputées de même genre les marchandises qui, quel que soit leur emballage, figurent dans le même numéro du tarif, le même groupe de numéros du tarif
-selon l’annexe 2 et, le cas échéant, dans la même clé statistique.15
-2 Lorsque l’OFAG autorise des parties de contingents tarifaires à l’importation hors
-
-des périodes prévues à l’al. 1, let. a et b, les légumes frais et les fruits frais peuvent
-être importés au TC.
-
-9
-10
-
-11
-12
-13
-14
-15
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004
-(RO 2004 3443).
-[RO 2002 1158, 2004 4599 4971, 2005 569, 2006 867 annexe ch. 3 2901 2995 annexe 4
-ch. II 8 4659, 2007 1469 annexe 4 ch. 22 2273 3417. RO 2008 3519 art. 7]. Voir actuellement l’O du 18 juin 2008 sur les droits de douane applicables aux marchandises dans le
-trafic avec les Etats membres de l’UE et de l’AELE (RS 632.421.0).
-Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3329).
-RS 632.10 annexe
-Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-Nouvelle expression selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 3329). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur de la phrase selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 2527).
-
-Importation et exportation de légumes, de fruits et de plantes horticoles. O
-
-Art. 5
+# Chapitre 2 Organisations de marché
 
-916.121.10
+## Section 1 Fruits frais et légumes frais
 
-Autorisations à l’importation des parties de contingents tarifaires
+###### Art. 4 Échelonnement dans le temps des contingents tarifaires
 
-1 L’OFAG
+<sup>1</sup>
 
-autorise à l’importation des parties de contingents tarifaires dans la
-mesure de la demande à satisfaire lorsque l’offre d’une marchandise suisse du même
-genre et de qualité marchande ne suffit à satisfaire les besoins hebdomadaires présumés. Lors de la libération, la clé statistique ne sert de critère indiquant qu’une
-marchandise est du même genre que pour les marchandises des numéros du tarif
-0705.1911 et 0709.9941.16
+Les fruits frais et les légumes frais peuvent être importés au taux du contingent (TC) sans que des parties de contingents tarifaires n’aient été autorisées à l’importation par l’Office fédéral de l’agriculture (OFAG):[^11]
 
-2 L’OFAG n’autorise pas à l’importation des parties de contingents tarifaires lorsque
+- a. durant la période non soumise au taux hors contingent (THC) conformément à l’annexe 1 du tarif douanier[^12];
+- b.[^13] durant les périodes soumises au THC conformément à l’annexe 1 du tarif douanier (période administrée), à partir des dates et jusqu’aux dates fixées par l’OFAG[^14]. Les dates limites sont fixées en fonction de l´offre présumée des marchandises suisses du même genre et de qualité marchande. Sont réputées de même genre les marchandises qui, quel que soit leur emballage, figurent dans le même numéro du tarif, le même groupe de numéros du tarif selon l’annexe 2 et, le cas échéant, dans la même clé statistique.[^15]
 
-l’offre d’une marchandise suisse du même genre et de qualité marchande suffit à
-couvrir les besoins hebdomadaires présumés. Le THC réduit fixé dans l’annexe 1 de
-l’ordonnance du 26 octobre 2011 sur les importations agricoles17 s’applique durant
-cette période. Il peut être modifié par le Département fédéral de l’économie, de la
-formation et de la recherche (DEFR)18.19
-3 L’OFAG peut, en dérogation à l’al. 2, autoriser à l’importation:
+<sup>2</sup> Lorsque l’OFAG autorise des parties de contingents tarifaires à l’importation hors des périodes prévues à l’al. 1, let. a et b, les légumes frais et les fruits frais peuvent être importés au TC.
 
-a.20 des parties de contingents tarifaires lorsque l’offre de fruits ou de légumes
-suisses n’est pas en mesure de couvrir les besoins de l’industrie de transformation pour la fabrication des produits des positions tarifaires 0710/0713,
-0811/0813, 2001/2009 et 2202 et des chap. 16, 19 et 21;
-b.
+###### Art. 5 Autorisations à l’importation des parties de contingents tarifaires
 
-Art. 6
+<sup>1</sup> L’OFAG autorise à l’importation des parties de contingents tarifaires dans la mesure de la demande à satisfaire lorsque l’offre d’une marchandise suisse du même genre et de qualité marchande ne suffit à satisfaire les besoins hebdomadaires présumés. Lors de la libération, la clé statistique ne sert de critère indiquant qu’une marchandise est du même genre que pour les marchandises des numéros du tarif 0705.1911 et 0709.9941.[^16]
 
-du 1er avril jusqu’au 14 juin, des parties de contingents tarifaires de pommes
-des positions tarifaires 0808.1022 et 0808.1032, dans la limite de 2500 t,
-lorsqu’il convient d’élargir l’assortiment.21
-Répartition des parties d’un contingent tarifaire
-
-1 L’OFAG répartit les parts d’un contingent tarifaire autorisées à l’importation selon
-
-l’art. 5, al. 1, pour:
-a.22 les tomates, les concombres pour la salade, les petits oignons à planter, les
-chicorées witloof et les pommes: en fonction des parts de marché des ayants
-droit; les parts de marché sont calculées sur la base de la somme totale des
-quantités importées au TC et au THC et des prestations en faveur de la production suisse de tous les ayants droit au cours de l’année précédente; la part
-d’un ayant droit correspond au quotient entre la somme des quantités qu’il a
-importées et de la prestation qu’il a fournie en faveur de la production suisse
-16
-17
-18
+<sup>2</sup> L’OFAG n’autorise pas à l’importation des parties de contingents tarifaires lorsque l’offre d’une marchandise suisse du même genre et de qualité marchande suffit à couvrir les besoins hebdomadaires présumés. Le THC réduit fixé dans l’annexe 1 de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^17] s’applique durant cette période. Il peut être modifié par le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^18].[^19]
 
-19
-20
-21
-22
+<sup>3</sup>
 
-Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-RS 916.01
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
-été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juil. 2009
-(RO 2009 2591).
-Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
-(RO 2000 392).
-Nouvelle teneur selon le ch. III de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4083).
+L’OFAG peut, en dérogation à l’al. 2, autoriser à l’importation:
 
-3
+- a.[^20] des parties de contingents tarifaires lorsque l’offre de fruits ou de légumes suisses n’est pas en mesure de couvrir les besoins de l’industrie de transformation pour la fabrication des produits des positions tarifaires 0710/0713, 0811/0813, 2001/2009, 2202 et 2208/2209 et des chap. 16, 19 et 21;
+- b. du 1<sup>er</sup> avril jusqu’au 14 juin, des parties de contingents tarifaires de pommes des positions tarifaires 0808.1022 et 0808.1032, dans la limite de 2500 t, lorsqu’il convient d’élargir l’assortiment.[^21]
 
-916.121.10
+###### Art. 6 Répartition des parties d’un contingent tarifaire
 
-Production agricole
+<sup>1</sup>
 
-et la somme totale; l’ayant droit peut annoncer la prestation en faveur de la
-production suisse dans les délais fixés par l’office;
-b.
+L’OFAG répartit les parties d’un contingent tarifaire autorisées à l’importation selon l’art. 5, al. 1, pour:[^22]
 
-les autres marchandises: en fonction des importations au TC et au THC
-effectuées l’année précédente par les ayants droit.23
+- a.[^23] les tomates, les concombres pour la salade, les petits oignons à planter, les chicorées witloof et les pommes: en fonction des parts de marché des ayants droit; la part de marché d’un ayant droit est sa part en pour-cent de la somme des quantités importées au TC et au THC et des prestations en faveur de la production suisse que tous les ayants droit ont fait valoir conformément au droit l’année précédente; les ayants droits peuvent annoncer leur prestation en faveur de la production suisse dans le délai fixé par l’OFAG;
+- b. les autres marchandises: en fonction des importations au TC et au THC effectuées l’année précédente par les ayants droit.[^24]
 
-2 Les parties d’un contingent tarifaire autorisées à l’importation selon l’art. 5, al. 3,
+<sup>2</sup> Les parties d’un contingent tarifaire autorisées à l’importation selon l’art. 5, al. 3, let. a, sont réparties au prorata des quantités demandées.[^25] L’OFAG peut lier l’attribution des parts à des charges visant à garantir que les marchandises importées soient affectées à une transformation industrielle. Les importations effectuées suivant la répartition au prorata des quantités demandées ne sont pas prises en compte pour la répartition en fonction des critères de l’al. 1.
 
-let. a, sont réparties au prorata des quantités demandées.24 L’OFAG peut lier
-l’attribution des parts à des charges visant à garantir que les marchandises importées
-soient affectées à une transformation industrielle. Les importations effectuées suivant la répartition au prorata des quantités demandées ne sont pas prises en compte
-pour la répartition en fonction des critères de l’al. 1.
-Art. 725
+###### Art. 7[^26] Produits agricoles encore dans le commerce au début de la période administrée
 
-Produits agricoles encore dans le commerce au début de la
-période administrée
+<sup>1</sup>
 
-1 Sont réputées encore dans le commerce au début de la période administrée au sens
+Sont réputées encore dans le commerce au début de la période administrée au sens de l’art. 15 de la loi du 18 mars 2005 sur les douanes, les quantités de fruits et légumes frais disponibles:
 
-de l’art. 15 de la loi du 18 mars 2005 sur les douanes, les quantités de fruits et légumes frais disponibles:
-a.
+- a. au début de la période administrée;
+- b. le jour qui suit la date fixée à l’art. 4, al. 1, let. b, ou
+- c. le jour suivant la fin de la période, de durée limitée, durant laquelle l’importation de la partie de contingent tarifaire est autorisée sans attribution (annexe 2 de l’O du 12 janv. 2000 sur l’autorisation des importations relative à l’OIELFP[^27]).
 
-au début de la période administrée;
+<sup>2</sup> Les quantités de marchandises qui se trouvent dans les locaux de vente pour la consommation finale des commerces de détail doivent être déduites des quantités visées à l’al. 1.
 
-b.
+<sup>3</sup> Les réserves encore disponibles dans le circuit de commercialisation, qui ne sont pas épuisées dans un délai de deux jours, doivent faire l’objet d’une nouvelle déclaration en douane conformément à l’art. 55 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^28].[^29]
 
-le jour qui suit la date fixée à l’art. 4, al. 1, let. b; ou
+###### Art. 7a[^30] Imputation sur les parts de contingent tarifaire des produits agricoles encore dans le commerce au début de la période administrée
 
-c.
+<sup>1</sup> La personne assujettie à l’obligation de déclarer au sens de l’art. 55 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^31] qui détient des parts de contingent tarifaire peut faire imputer des produits agricoles importés pendant la période non administrée et qui se trouvent encore dans le commerce, chez elle, au début de la période administrée, sur sa part de contingent tarifaire au début de la période correspondante définie à l’art. 7, al. 1.
 
-le jour suivant la fin de la période, de durée limitée, durant laquelle l’importation de la partie de contingent tarifaire est autorisée sans attribution
-(annexe 2 de l’O du 12 janv. 2000 sur l’autorisation des importations relative
-à l’OIELFP26).
+<sup>2</sup> Le détenteur des parts de contingent tarifaire doit déduire la quantité de marchandise à imputer de sa part de contingent tarifaire via l’accès Internet sécurisé avant la présentation de la déclaration en douane au sens de l’art. 59 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes.
 
-2 Les quantités de marchandises qui se trouvent dans les locaux de vente pour la
+###### Art. 8[^32]
 
-consommation finale des commerces de détail doivent être déduites des quantités
-visées à l’al. 1.
-3 Les réserves encore disponibles dans le circuit de commercialisation, qui ne sont
+###### Art. 9[^33] Contrôle de conformité à l’exportation
 
-pas épuisées dans un délai de deux jours, doivent faire l’objet d’une nouvelle déclaration en douane conformément à l’art. 55 de l’ordonnance du 1er novembre 2006
-sur les douanes27.28
+<sup>1</sup> Les exportations de marchandises énumérées à l’annexe 1 doivent être conformes aux normes fixées ou reconnues dans le règlement de la Communauté européenne cité dans ladite annexe. Elles sont soumises au contrôle de conformité.[^34]
 
-23
-24
-25
-26
-27
-28
+<sup>2</sup> L’exportateur est tenu de notifier à temps, à l’organisation mandatée selon l’art. 20, le lieu de contrôle, le numéro de tarif et la quantité du produit ainsi que la date d’expédition prévue.
 
-4
+<sup>3</sup> L’OFAG peut adapter l’annexe 1 au règlement en vigueur dans la Communauté européenne et désigner les marchandises concernées.[^35]
 
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004
-(RO 2004 3443).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 936).
-Nouvelle teneur selon le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RO 2007 1469).
-RS 916.121.100
-RS 631.01
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6265).
+## Section 2 Légumes congelés
 
-Importation et exportation de légumes, de fruits et de plantes horticoles. O
+###### Art. 10 Augmentation du contingent tarifaire
 
-Art. 7a29
+L’OFAG peut temporairement augmenter le contingent tarifaire n<sup>o</sup> 16:
 
-916.121.10
+- a.[^36] ...
+- b. s’il est prouvé que les récoltes de légumes suisses destinés à la congélation et à la conservation ont subi des pertes;
+- c. afin d’assurer l’attribution d’une quantité minimale aux nouveaux requérants.
 
-Imputation sur les parts de contingent tarifaire des produits agricoles
-encore dans le commerce au début de la période administrée
-
-1 La personne assujettie à l’obligation de déclarer au sens de l’art. 55 de l’ordon-
-
-nance du 1er novembre 2006 sur les douanes30 qui détient des parts de contingent
-tarifaire peut faire imputer des produits agricoles importés pendant la période non
-administrée et qui se trouvent encore dans le commerce, chez elle, au début de la
-période administrée, sur sa part de contingent tarifaire au début de la période correspondante définie à l’art. 7, al. 1.
-2 Le détenteur des parts de contingent tarifaire doit déduire la quantité de marchan-
-
-dise à imputer de sa part de contingent tarifaire via l’accès Internet sécurisé avant la
-présentation de la déclaration en douane au sens de l’art. 59 de l’ordonnance du
-1er novembre 2006 sur les douanes.
-Art. 831
-Art. 932
-
-Contrôle de conformité à l’exportation
-
-1 Les exportations de marchandises énumérées à l’annexe 1 doivent être conformes
-
-aux normes fixées ou reconnues dans le règlement de la Communauté européenne
-cité dans ladite annexe. Elles sont soumises au contrôle de conformité.33
-2 L’exportateur est tenu de notifier à temps, à l’organisation mandatée selon l’art. 20,
-
-le lieu de contrôle, le numéro de tarif et la quantité du produit ainsi que la date
-d’expédition prévue.
-3 L’OFAG peut adapter l’annexe 1 au règlement en vigueur dans la Communauté
-
-européenne et désigner les marchandises concernées.34
-
-Section 2
-
-Légumes congelés
-
-Art. 10
-
-Augmentation du contingent tarifaire
-
-L’OFAG peut temporairement augmenter le contingent tarifaire no 16:
-a.35 …
-b.
-
-29
-30
-31
-32
-33
-34
-35
-
-s’il est prouvé que les récoltes de légumes suisses destinés à la congélation
-et à la conservation ont subi des pertes;
-
-Introduit par le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur
-depuis le 1er mai 2007 (RO 2007 1469).
-RS 631.01
-Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6265).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 936).
-Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-Abrogée par le ch. I de l’O du 16 sept. 2016, avec effet au 1er janv. 2017 (RO 2016 3329).
-
-5
-
-916.121.10
-c.
-
-Production agricole
-
-afin d’assurer l’attribution d’une quantité minimale aux nouveaux requérants.
-
-Art. 1136
-
-Attribution des parts de contingent tarifaire
+###### Art. 11[^37] Attribution des parts de contingent tarifaire
 
 L’OFAG attribue les parts de contingent tarifaire en fonction des critères suivants:
-a.
 
-35 % selon les importations effectuées au TC et au THC pendant une
-période de trois ans qui échoit le 30 septembre de l’année précédant la
-période contingentaire;
+- a. 35 % selon les importations effectuées au TC et au THC pendant une période de trois ans qui échoit le 30 septembre de l’année précédant la période contingentaire;
+- b. 65 % selon les quantités de légumes frais suisses destinées à la transformation et prises en charge conformément à une pièce justificative ou à un mandat de transformation pendant une période de trois ans qui échoit le 30 septembre de l’année précédant la période contingentaire. L’OFAG fixe le délai dans lequel les quantités de produits suisses prises en charge doivent être annoncées.
 
-b.
+## Section 3 Fleurs coupées
 
-65 % selon les quantités de légumes frais suisses destinées à la transformation et prises en charge conformément à une pièce justificative ou à un mandat de transformation pendant une période de trois ans qui échoit le 30 septembre de l’année précédant la période contingentaire. L’OFAG fixe le délai
-dans lequel les quantités de produits suisses prises en charge doivent être
-annoncées.
+###### Art. 12[^38] Contingent tarifaire
 
-Section 3
+<sup>1</sup> La période contingentaire court du 1<sup>er</sup> mai au 25 octobre.
 
-Fleurs coupées
+<sup>2</sup> La répartition du contingent tarifaire n<sup>o</sup> 13 n’est pas réglementée.
 
-Art. 1237
+###### Art. 13 et 14[^39]
 
-Contingent tarifaire
+## Section 4 Fruits à cidre et produits de fruits
 
-1 La période contingentaire court du 1er mai au 25 octobre.
-2 La répartition du contingent tarifaire no 13 n’est pas réglementée.
+###### Art. 15 Augmentation des contingents tarifaires
 
-Art. 13 et 1438
+<sup>1</sup> Le DEFR peut augmenter provisoirement les contingents tarifaires n<sup>os</sup> 20 et 21 en cas d’insuffisance de l’approvisionnement du marché intérieur.
 
-Section 4
+<sup>2</sup> L’OFAG autorise à l’importation les quantités supplémentaires en tenant compte des besoins du marché.
 
-Fruits à cidre et produits de fruits
+<sup>3</sup> Les quantités supplémentaires sont réparties selon les critères appliqués pour la répartition des contingents tarifaires.
 
-Art. 15
+###### Art. 16[^40] Attribution des parts des contingents tarifaires n<sup>os</sup> 20 et 21
 
-Augmentation des contingents tarifaires
+Les parts des contingents tarifaires n<sup>os</sup> 20 et 21 sont attribuées dans l’ordre de réception des déclarations en douane.
 
-1 Le DEFR peut augmenter provisoirement les contingents tarifaires nos 20 et 21 en
+###### Art. 17[^41]
 
-cas d’insuffisance de l’approvisionnement du marché intérieur.
-2 L’OFAG autorise à l’importation les quantités supplémentaires en tenant compte
+## Section 5 Plants d’arbres fruitiers
 
-des besoins du marché.
-3 Les quantités supplémentaires sont réparties selon les critères appliqués pour la
+###### Art. 18[^42]
 
-répartition des contingents tarifaires.
+###### Art. 18a[^43] Libération du contingent de plants d’arbres fruitiers
 
-36
-37
-38
+<sup>1</sup> Le contingent tarifaire n<sup>o</sup> 104 (plants d’arbres fruitiers) figurant à l’annexe 3 de l’ordonnance du 18 juin 2008 sur le libre-échange 1[^44] est libéré en plusieurs tranches échelonnées dans le temps. L’OFAG peut modifier le début de la période afin qu’il ne tombe pas un jour férié officiel, un samedi ou un dimanche.
 
-6
+<sup>2</sup> Le contingent tarifaire est libéré à raison des parties de contingent tarifaire suivantes:
 
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er oct. 2006
-(RO 2006 2527).
-Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3329).
-Abrogés par le ch. I de l’O du 16 sept. 2016, avec effet au 1er janv. 2017 (RO 2016 3329).
+| Partie de contingent tarifaire | Période réservée à l’importation au TC |
+|---|---|
+| 20 000 plants | 2 février au 31 décembre |
+| 20 000 plants | 2 mars au 31 décembre |
+| 10 000 plants | 3 novembre au 31 décembre |
+| 10 000 plants | 30 novembre au 31 décembre [^45] |
 
-Importation et exportation de légumes, de fruits et de plantes horticoles. O
+# Chapitre 3 Dispositions d’exécution
 
-Art. 16
+## Section 1 Tâches et compétences
 
-916.121.10
+###### Art. 19[^46] OFAG
 
-Attribution des parts des contingents tarifaires nos 20 et 21
+L’OFAG fixe par voie d’ordonnance les dates prévues aux art. 4, al. 1, let. b, 6, al. 1, let. a, et 11, let. b, et les parties des contingents tarifaires prévues aux art. 5, al. 1 et 3, let. b. Il publie le contenu de la présente ordonnance et ses modifications sur sa page Internet. Le texte des modifications de l’ordonnance n’est pas publié dans le Recueil officiel du droit fédéral. Le texte complet des modifications peut être consulté ou obtenu auprès de l’OFAG.
 
-1 L’OFAG répartit les contingents tarifaires nos 20 et 21 selon la procédure de la
-mise aux enchères.
-2 Il attribue les parts du contingent tarifaire du contingent n° 20 au cours du deu-
+###### Art. 20 Service du contrôle de conformité
 
-xième semestre.39
-Art. 1740
+<sup>1</sup> L’OFAG charge une organisation privée de l’exécution du contrôle de conformité aux normes de la Communauté européenne.[^47]
 
-Attribution des parts du contingent tarifaire no 31
+<sup>2</sup> Le mandat de prestation est attribué par contrat, pour une période maximum de quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de contrôle de conformité.
 
-1 L’OFAG attribue les parts du contingent tarifaire no 31 selon la prestation fournie
+<sup>3</sup> Les frais du contrôle de conformité sont à la charge de l’OFAG et de l’organisation.
 
-en faveur des marchandises suisses dans le domaine de l’exportation.
-2 Les parts du contingent tarifaire no 31 ne sont attribuées qu’aux requérants qui ont
+<sup>4</sup> L’organisation est autorisée à percevoir un émolument pour couvrir les frais de contrôle de conformité qui sont à sa charge. Le montant de l’émolument est égal pour tous les assujettis.
 
-effectué au préalable et à compte propre les exportations compensatoires requises.
+<sup>5</sup> L’OFAG surveille l’organisation chargée de l’exécution du contrôle de conformité.
 
-Section 5
+## Section 2 Données nécessaires
 
-Plants d’arbres fruitiers
+###### Art. 21[^48] Relevé des données
 
-Art. 1841
-Art. 18a42
+Les cantons répondent du relevé des données prévues à l’art. 49 de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^49].
 
-Libération du contingent de plants d’arbres fruitiers
+###### Art. 22 Services de coordination
 
-1 Le contingent tarifaire no 104 (plants d’arbres fruitiers) figurant à l’annexe 3 de
+<sup>1</sup> L’OFAG peut charger des services de coordonner les activités des cantons visées à l’art. 21 et d’effectuer d’autres tâches.
 
-l’ordonnance du 18 juin 2008 sur le libre-échange 143 est libéré en plusieurs tranches
-échelonnées dans le temps. L’OFAG peut modifier le début de la période afin qu’il
-ne tombe pas un jour férié officiel, un samedi ou un dimanche.
-2 Le contingent tarifaire est libéré à raison des parties de contingent tarifaire sui-
+<sup>2</sup> Il peut charger les services de coordination de relever les données prévues à l’art. 49 de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^50].[^51]
 
-vantes:
-Partie de contingent tarifaire
+<sup>3</sup> Le mandat de prestation est attribué par contrat, pour une période maximum de quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de prestation.
 
-Période réservée à l’importation au taux du contingent
+<sup>4</sup> L’OFAG peut verser des indemnités à cet effet.
 
-20 000 plants
-20 000 plants
-10 000 plants
-10 000 plants
+<sup>5</sup> Il surveille les services mentionnés à l’al. 1.
 
-6 février au 31 décembre
-6 mars au 31 décembre
-6 novembre au 31 décembre
-4 décembre au 31 décembre
+## Section 3 Mesures administratives
 
-39
-40
+###### Art. 23[^52]
 
-41
-42
-43
-44
+Le titulaire d’un PGI qui ne respecte pas les charges prescrites à l’art. 6, al. 2, doit acquitter le THC sur la marchandise importée.
 
-.44
+## Section 4 Dispositions finales
 
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5551).
-Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 22 déc. 2004 sur la modification du
-tarif des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres actes législatifs
-en relation avec l’accord du 26 octobre 2004 entre la Suisse et la CE sur les produits agricoles transformés, en vigueur depuis le 1er fév. 2005 (RO 2005 503).
-Abrogé par le ch. I de l’O du 26 juin 2002, avec effet au 1er oct. 2002 (RO 2002 2509).
-Introduit par le ch. I de l’O du 8 mars 2002 (RO 2002 936). Nouvelle teneur selon le ch. I
-de l’O du 18 nov. 2009, en vigueur depuis le 1er fév. 2010 (RO 2009 6361).
-RS 632.421.0
-Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3329).
-
-7
-
-916.121.10
-
-Production agricole
-
-Chapitre 3
-Section 1
-
-Dispositions d’exécution
-Tâches et compétences
-
-Art. 1945
-
-OFAG
-
-L’OFAG fixe par voie d’ordonnance les dates prévues aux art. 4, al. 1, let. b, 6, al. 1,
-let. a, et 11, let. b, et les parties des contingents tarifaires prévues aux art. 5, al. 1 et
-3, let. b. Il publie le contenu de la présente ordonnance et ses modifications sur sa
-page Internet. Le texte des modifications de l’ordonnance n’est pas publié dans le
-Recueil officiel du droit fédéral. Le texte complet des modifications peut être consulté ou obtenu auprès de l’OFAG.
-Art. 20
-
-Service du contrôle de conformité
-
-1 L’OFAG charge une organisation privée de l’exécution du contrôle de conformité
-
-aux normes de la Communauté européenne.46
-2 Le mandat de prestation est attribué par contrat, pour une période maximum de
-
-quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de contrôle de
-conformité.
-3 Les
-
-frais du contrôle de conformité sont à la charge de l’OFAG et de
-l’organisation.
-
-4 L’organisation est autorisée à percevoir un émolument pour couvrir les frais de
-
-contrôle de conformité qui sont à sa charge. Le montant de l’émolument est égal
-pour tous les assujettis.
-5 L’OFAG surveille l’organisation chargée de l’exécution du contrôle de conformité.
-
-Section 2
-
-Données nécessaires
-
-Art. 2147
-
-Relevé des données
-
-Les cantons répondent du relevé des données prévues à l’art. 49 de l’ordonnance du
-26 octobre 2011 sur les importations agricoles48.
-Art. 22
-
-Services de coordination
-
-1 L’OFAG peut charger des services de coordonner les activités des cantons visées à
-
-l’art. 21 et d’effectuer d’autres tâches.
-
-45
-46
-47
-48
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3329).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 936).
-Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-RS 916.01
-
-Importation et exportation de légumes, de fruits et de plantes horticoles. O
-
-916.121.10
-
-2 Il
-
-peut charger les services de coordination de relever les données prévues à
-l’art. 49 de l’ordonnance du 26 octobre 2011 sur les importations agricoles49.50
-
-3 Le mandat de prestation est attribué par contrat, pour une période maximum de
-
-quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de prestation.
-4 L’OFAG peut verser des indemnités à cet effet.
-5 Il surveille les services mentionnés à l’al. 1.
-
-Section 3
-
-Mesures administratives
-
-Art. 2351
-Le titulaire d’un PGI qui ne respecte pas les charges prescrites à l’art. 6, al. 2, doit
-acquitter le THC sur la marchandise importée.
-
-Section 4
-
-Dispositions finales
-
-Art. 24
-
-Exécution
+###### Art. 24 Exécution
 
 L’OFAG est chargé de l’exécution de la présente ordonnance.
-Art. 2552
-Art. 26
 
-Entrée en vigueur
+###### Art. 24a[^53] Disposition transitoire relative à la modification du 11 novembre 2020
 
-La présente ordonnance entre en vigueur le 1er janvier 1999.
+En dérogation à l’art. 16, l’attribution des parts du contingent tarifaire n<sup>o</sup> 21 est effectuée sous forme de mise en adjudication pour la période contingentaire 2021.
 
-49
-50
-51
-52
+###### Art. 25[^54]
 
-RS 916.01
-Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-Nouvelle teneur selon le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RO 2007 1469).
-Abrogé par le ch. IV 65 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+###### Art. 26 Entrée en vigueur
 
-9
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1999.
 
-916.121.10
+Annexe 1
 
-Production agricole
-
-Annexe 153
 (art. 1 et 9)
 
-Légumes et fruits
-Les normes de commercialisation communautaires pour les marchandises énumérées
-ci-après sont fixées dans le règlement d’exécution (UE) no 543/201154.
-No du tarif
+# Légumes et fruits
 
-Désignation des marchandises
+Les normes de commercialisation communautaires pour les marchandises énumérées ci-après sont fixées dans le règlement d’exécution (UE) n<sup>o</sup> 543/2011[^55].
 
-0702
+| N<sup>o</sup> du tarif | Désignation des marchandises |
+|---|---|
+| 0702 | Tomates, à l’état frais ou réfrigéré |
+| 0703 | Oignons, échalotes, aulx, poireaux et autres légumes alliacés, <br>à l’état frais ou réfrigéré |
+| 0704 | Choux, choux-fleurs, choux frisés, choux-raves et produits comestibles similaires du genre *Brassica*, à l’état frais ou réfrigéré |
+| 0705 | Laitues (*Lactuca sativa*) et chicorées (*Chicorium spp.*), à l’état frais ou réfrigéré |
+| 0706 | Carottes, navets, betteraves à salade, salsifis, céleris-raves, radis et racines comestibles similaires, à l’état frais ou réfrigéré |
+| 0707 | Concombres et cornichons, à l’état frais ou réfrigéré |
+| 0708 | Légumes à cosse, écossés ou non, à l’état frais ou réfrigéré |
+| ex 0709 | Autres légumes, à l’état frais ou réfrigéré, à l’exclusion des champignons non cultivés de la position 0709.5900, des piments du genre *Capsicum* ou du genre *Pimenta* de la position 0709.6090, des olives de la position 0709.9200, du maïs doux et des câpres de la position 0709.9999 ainsi que des germes comestibles issus de la germination de semences de la position 0709 |
+| ex 0802 | Autres fruits à coques, frais ou secs, même sans leurs coques ou décortiqués, à l’exclusion des amandes amères de la position 0802.1100, des amandes sans coques de la position 0802.1200, des noisettes sans coques de la position 0802.22, des noix communes sans coques de la position 0802.32, des pistaches des positions 0802.51 et 0802.52, des noix macadamia des positions 0802.61 et 0802.62, des noix de cola (Cola spp.) de la position 0802.7000, des noix d’arec de la position 0802.8000 et des autres fruits à coques de la position 0802.90 |
+| ex 0803.1000 | Plantains, frais |
+| 0804.2010 | Figues, fraîches |
+| 0804.3000 | Ananas |
+| 0804.4000 | Avocats |
+| 0804.5000 | Goyaves, mangues et mangoustans |
+| 0805 | Agrumes, frais |
+| 0806.1011, <br>0806.1012 | Raisins de table, frais |
+| 0807 | Melons (y compris les pastèques) et papayes, frais |
+| 0808 | Pommes, poires et coings, frais |
+| 0809 | Abricots, cerises, pêches (y compris les brugnons et nectarines), prunes et prunelles, frais |
+| 0810 | Autres fruits, frais |
+| ex 0910.9900 | Thym, à l’état frais ou réfrigéré |
+| ex 1211.9000 | Basilic, mélisse, menthe, *origanum vulgare <br>*(origan/marjolaine vulgaire), romarin, sauge, à l’état frais ou réfrigéré |
+| ex 1212.9299 | Caroubes, frais |
 
-Tomates, à l’état frais ou réfrigéré
+Annexe 2
 
-0703
-
-Oignons, échalotes, aulx, poireaux et autres légumes alliacés,
-à l’état frais ou réfrigéré
-
-0704
-
-Choux, choux-fleurs, choux frisés, choux-raves et produits
-comestibles similaires du genre Brassica, à l’état frais ou
-réfrigéré
-
-0705
-
-Laitues (Lactuca sativa) et chicorées (Chicorium spp.), à
-l’état frais ou réfrigéré
-
-0706
-
-Carottes, navets, betteraves à salade, salsifis, céleris-raves,
-radis et racines comestibles similaires, à l’état frais
-ou réfrigéré
-
-0707
-
-Concombres et cornichons, à l’état frais ou réfrigéré
-
-0708
-
-Légumes à cosse, écossés ou non, à l’état frais ou réfrigéré
-
-ex 0709
-
-Autres légumes, à l’état frais ou réfrigéré, à l’exclusion des
-champignons non cultivés de la position 0709.5900, des
-piments du genre Capsicum ou du genre Pimenta de la position 0709.6090, des olives de la position 0709.9200, du maïs
-doux et des câpres de la position 0709.9999 ainsi que des
-germes comestibles issus de la germination de semences de la
-position 0709
-
-53
-54
-
-10
-
-Anciennement annexe 2. Nouvelle teneur selon le ch. I de l’O de l’OFAG du
-20 déc. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 103).
-Règlement d’exécution (UE) no 543/2011 de la Commission du 7 juin 2011 portant
-modalités d’application du règlement (CE) no 1234/2007 du Conseil en ce qui concerne
-les secteurs des fruits et légumes et des fruits et légumes transformés, version du JO L 157
-du 15.6.2011, p. 1.
-
-Importation et exportation de légumes, de fruits et de plantes horticoles. O
-
-916.121.10
-
-No du tarif
-
-Désignation des marchandises
-
-ex 0802
-
-Autres fruits à coques, frais ou secs, même sans leurs coques
-ou décortiqués, à l’exclusion des amandes amères de la position 0802.1100, des amandes sans coques de la position
-0802.1200, des noisettes sans coques de la position 0802.22,
-des noix communes sans coques de la position 0802.32, des
-pistaches des positions 0802.51 et 0802.52, des noix macadamia des positions 0802.61 et 0802.62, des noix de cola
-(Cola spp.) de la position 0802.7000, des noix d’arec de la
-position 0802.8000 et des autres fruits à coques de la
-position 0802.90
-
-ex 0803.1000
-
-Plantains, frais
-
-0804.2010
-
-Figues, fraîches
-
-0804.3000
-
-Ananas
-
-0804.4000
-
-Avocats
-
-0804.5000
-
-Goyaves, mangues et mangoustans
-
-0805
-
-Agrumes, frais
-
-0806.1011,
-0806.1012
-
-Raisins de table, frais
-
-0807
-
-Melons (y compris les pastèques) et papayes, frais
-
-0808
-
-Pommes, poires et coings, frais
-
-0809
-
-Abricots, cerises, pêches (y compris les brugnons et nectarines), prunes et prunelles, frais
-
-0810
-
-Autres fruits, frais
-
-ex 0910.9900
-
-Thym, à l’état frais ou réfrigéré
-
-ex 1211.9000
-
-Basilic, mélisse, menthe, origanum vulgare
-(origan/marjolaine vulgaire), romarin, sauge, à l’état frais ou
-réfrigéré
-
-ex 1212.9299
-
-Caroubes, frais
-
-11
-
-916.121.10
-
-Production agricole
-
-Annexe 255
 (art. 4)
-Organisation de marché
-Groupe de numéros du tarif (désignation)
 
-Numéro du tarif
+| Organisation de marché<br>Groupe de numéros du tarif (désignation) | Numéro du tarif |
+|---|---|
+| Légumes frais et fruits frais |  |
+| 1. Groupe «tomates» | 0702.0030/0039 0702.0090/0099 |
+| 2. Groupe «lollos» | 0705.1930/1939 0705.1940/1949 |
+| 3. Groupe «haricots» | 0708.2041/2049 0708.2091/2099 |
+| 4. Groupe «céleris en branches» | 0709.4010/4019 0709.4020/4029 |
 
-Légumes frais et fruits frais
-1. Groupe «tomates»
-
-0702.0030/0039
-0702.0090/0099
-
-2. Groupe «lollos»
-
-0705.1930/1939
-0705.1940/1949
-
-3. Groupe «haricots»
-
-0708.2041/2049
-0708.2091/2099
-
-4. Groupe «céleris en branches»
-
-0709.4010/4019
-0709.4020/4029
-
-55
-
-12
-
-Anciennement annexe 3. Introduite par le ch. II al. 2 de l’O du 9 juin 2006, en vigueur
-depuis le 1er janv. 2007 (RO 2006 2527).
+[^1]: RS 910.1
+[^2]: RS 631.0
+[^3]: RS 946.201
+[^4]: Nouvelle teneur selon le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^5]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^6]: RS 916.01
+[^7]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^8]: RS 916.01
+[^9]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004 (RO 2004 3443).
+[^10]: [RO 2002 1158, 2004 4599 4971, 2005 569, 2006 867 annexe ch. 3 2901 2995 annexe 4 ch. II 8 4659, 2007 1469 annexe 4 ch. 22 2273 3417. RO 2008 3519 art. 7]. Voir actuellement l’O du 18 juin 2008 sur les droits de douane applicables aux marchandises dans le trafic avec les Etats membres de l’UE et de l’AELE (RS 632.421.0).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3329).
+[^12]: RS 632.10 annexe
+[^13]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^14]: Nouvelle expression selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3329). Il a été tenu compte de cette mod. dans tout le texte.
+[^15]: Nouvelle teneur de la phrase selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 2527).
+[^16]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^17]: RS 916.01
+[^18]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^19]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000 (RO 2000 392).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er nov. 2004 (RO 2004 3443).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 936).
+[^26]: Nouvelle teneur selon le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^27]: RS 916.121.100
+[^28]: RS 631.01
+[^29]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6265).
+[^30]: Introduit par le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^31]: RS 631.01
+[^32]: Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6265).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 936).
+[^34]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^35]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^36]: Abrogée par le ch. I de l’O du 16 sept. 2016, avec effet au 1er janv. 2017 (RO 2016 3329).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er oct. 2006 (RO 2006 2527).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3329).
+[^39]: Abrogés par le ch. I de l’O du 16 sept. 2016, avec effet au 1er janv. 2017 (RO 2016 3329).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
+[^41]: Abrogé par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5529).
+[^42]: Abrogé par le ch. I de l’O du 26 juin 2002, avec effet au 1er oct. 2002 (RO 2002 2509).
+[^43]: Introduit par le ch. I de l’O du 8 mars 2002 (RO 2002 936). Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er fév. 2010 (RO 2009 6361).
+[^44]: RS 632.421.0
+[^45]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3329).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002 (RO 2002 936).
+[^48]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^49]: RS 916.01
+[^50]: RS 916.01
+[^51]: Nouvelle teneur selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^52]: Nouvelle teneur selon le ch. 51 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^53]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5529).
+[^54]: Abrogé par le ch. IV 65 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^55]: Règlement d’exécution (UE) no 543/2011 de la Commission du 7 juin 2011 portant modalités d’application du règlement (CE) no 1234/2007 du Conseil en ce qui concerne les secteurs des fruits et légumes et des fruits et légumes transformés, version du JO L 157 du 15.6.2011, p. 1.
