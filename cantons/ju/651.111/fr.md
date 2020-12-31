@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "651.111"
-title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2020"
+title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2021"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/50680/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9577"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 fixant les paramètres applicables en matière de péréquation
-financière pour l'année 2020
-du 22 octobre 2019
+financière pour l'année 2021
+du 8 décembre 2020
 Le Gouvernement de la République et Canton du Jura,
 vu la loi du 20 octobre 2004 concernant la péréquation financière 1),
 vu l'ordonnance du 23 mai 2006 concernant la péréquation financière2),
@@ -28,8 +28,8 @@ a) Revenu fiscal harmonisé
 
 :
 
-Selon liste par communes
-en annexe3)
+Selon liste par commune en
+annexe3)
 
 b) Revenu fiscal harmonisé par
 habitant
@@ -48,7 +48,7 @@ d) Indice des ressources
 
 :
 
-CHF 2'870.69/habitant
+CHF 2'960.15/habitant
 (arrondi)
 Selon liste par commune en
 annexe3)
@@ -100,11 +100,11 @@ Q générale moyenne
 :
 :
 
-1.31 (arrondi)
-2.31 (arrondi)
+1.32 (arrondi)
+2.32 (arrondi)
 1
 0.75
-2.31 (arrondi)
+2.32 (arrondi)
 1
 
 651.111
@@ -296,8 +296,8 @@ du district
 
 Courrendlin, Courroux, Courtételle,
 Develier, Rossemaison et Soyhières.
-Haute-Sorne, Val Terbi, Châtillon et
-Mettembert.
+Châtillon, Haute-Sorne, Mettembert,
+Val Terbi.
 Boécourt, Bourrignon, Courchapoix,
 Ederswiler, Mervelier, Movelier et
 Pleigne.
@@ -328,8 +328,8 @@ e) Répartition
 pour le district
 de Porrentruy
 
-CHF 924’706
-CHF 265’222
+CHF 897’695
+CHF 365’045
 
 District de Porrentruy
  Communes de la couronne
@@ -379,18 +379,18 @@ financier conditionnel sont fixés dans le tableau annexé3).
 
 Abrogation
 
-Art. 7 L'arrêté du Gouvernement du 16 octobre 2018 fixant les paramètres
-applicables en matière de péréquation financière pour l'année 2019 est abrogé.
+Art. 7 L'arrêté du Gouvernement du 22 octobre 2019 fixant les paramètres
+applicables en matière de péréquation financière pour l'année 2020 est abrogé.
 
 Entrée en
 vigueur
 
-Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2020.
-Delémont, le 22 octobre 2019
+Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2021.
+Delémont, le 8 décembre 2020
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Jacques Gerber
+Le président : Martial Courtet
 La chancelière : Gladys Winkler Docourt
 
 1)
@@ -400,6 +400,6 @@ La chancelière : Gladys Winkler Docourt
 RSJU 651
 RSJU 651.11
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle se
-trouve dans le Journal officiel 2019, n° 41, p. 833
+trouve dans le Journal officiel 2020, n° 47, p. 1042
 
 4
