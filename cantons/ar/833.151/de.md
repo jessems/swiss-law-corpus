@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "833.151"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2019-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/833.151/versions/1242/show_as_json"
+version: "2021-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/833.151/versions/1347/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2704"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Pflegefinanzierung
 
 (PFV)
 
-vom 20.12.2016 (Stand 01.01.2019)
+vom 20.12.2016 (Stand 01.01.2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -127,25 +127,25 @@ verordnet:
 
 | Massnahme | Franken je Stunde |
 |---|---|
-| Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV | 117.10 |
-| Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV | 108.00 |
-| Grundpflege nach Art. 7 Abs. 2 lit. c KLV | 93.30 |
+| Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV | 121.80 \* |
+| Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV | 112.30 \* |
+| Grundpflege nach Art. 7 Abs. 2 lit. c KLV | 97.00 \* |
 
 <sup>2</sup> Für die von Leistungserbringern mit kommunalem Versorgungsauftrag erbrachten Pflegeleistungen gelten folgende Höchstansätze:
 
 | Massnahme | Franken je Stunde |
 |---|---|
-| Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV | 139.90 |
-| Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV | 129.00 |
-| Grundpflege nach Art. 7 Abs. 2 lit. c KLV | 111.40 |
+| Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV | 145.50 \* |
+| Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV | 134.20 \* |
+| Grundpflege nach Art. 7 Abs. 2 lit. c KLV | 115.90 \* |
 
 <sup>3</sup> Für Leistungserbringer, die über keine standardisierte Kostenrechnung verfügen, gelten anstelle von Abs. 1 folgende Normansätze:
 
 | Massnahme | Franken je Stunde |
 |---|---|
-| Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV | 93.70 |
-| Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV | 86.40 |
-| Grundpflege nach Art. 7 Abs. 2 lit. c KLV | 74.60 |
+| Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV | 97.40 \* |
+| Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV | 89.90 \* |
+| Grundpflege nach Art. 7 Abs. 2 lit. c KLV | 77.60 \* |
 
 ###### Art. 12a \* Mittel und Gegenstände
 
@@ -293,6 +293,15 @@ Lf. Nr. / Abl. 1330 / 2016, S. 1710
 | 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
 | 18.09.2018 | 01.01.2019 | Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag" | geändert | 1365 / 2018, S. 1292 |
 | 27.11.2018 | 01.01.2019 | Art. 12a | eingefügt | 1370 / 2018, S. 1623 |
+| 22.09.2020 | 01.01.2021 | Art. 12 Abs. 1, Tabelle, "Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV" / "Franken je Stunde" | geändert | 1421 / 29.01.2021 |
+| 22.09.2020 | 01.01.2021 | Art. 12 Abs. 1, Tabelle, "Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV" / "Franken je Stunde" | geändert | 1421 / 29.01.2021 |
+| 22.09.2020 | 01.01.2021 | Art. 12 Abs. 1, Tabelle, "Grundpflege nach Art. 7 Abs. 2 lit. c KLV" / "Franken je Stunde" | geändert | 1421 / 29.01.2021 |
+| 22.09.2020 | 01.01.2021 | Art. 12 Abs. 2, Tabelle, "Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV" / "Franken je Stunde" | geändert | 1421 / 29.01.2021 |
+| 22.09.2020 | 01.01.2021 | Art. 12 Abs. 2, Tabelle, "Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV" / "Franken je Stunde" | geändert | 1421 / 29.01.2021 |
+| 22.09.2020 | 01.01.2021 | Art. 12 Abs. 2, Tabelle, "Grundpflege nach Art. 7 Abs. 2 lit. c KLV" / "Franken je Stunde" | geändert | 1421 / 29.01.2021 |
+| 22.09.2020 | 01.01.2021 | Art. 12 Abs. 3, Tabelle, "Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV" / "Franken je Stunde" | geändert | 1421 / 29.01.2021 |
+| 22.09.2020 | 01.01.2021 | Art. 12 Abs. 3, Tabelle, "Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV" / "Franken je Stunde" | geändert | 1421 / 29.01.2021 |
+| 22.09.2020 | 01.01.2021 | Art. 12 Abs. 3, Tabelle, "Grundpflege nach Art. 7 Abs. 2 lit. c KLV" / "Franken je Stunde" | geändert | 1421 / 29.01.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -346,6 +355,15 @@ Lf. Nr. / Abl. 1330 / 2016, S. 1710
 | Art. 4 Abs. 1, Tabelle, "11" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
 | Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag" | 09.01.2018 | 01.01.2018 | geändert | 1351 / 2018, S. 40 |
 | Art. 4 Abs. 1, Tabelle, "12" / "Franken je Tag" | 18.09.2018 | 01.01.2019 | geändert | 1365 / 2018, S. 1292 |
+| Art. 12 Abs. 1, Tabelle, "Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
+| Art. 12 Abs. 1, Tabelle, "Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
+| Art. 12 Abs. 1, Tabelle, "Grundpflege nach Art. 7 Abs. 2 lit. c KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
+| Art. 12 Abs. 2, Tabelle, "Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
+| Art. 12 Abs. 2, Tabelle, "Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
+| Art. 12 Abs. 2, Tabelle, "Grundpflege nach Art. 7 Abs. 2 lit. c KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
+| Art. 12 Abs. 3, Tabelle, "Abklärung, Beratung und Koordination nach Art. 7 Abs. 2 lit. a KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
+| Art. 12 Abs. 3, Tabelle, "Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
+| Art. 12 Abs. 3, Tabelle, "Grundpflege nach Art. 7 Abs. 2 lit. c KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
 | Art. 12a | 27.11.2018 | 01.01.2019 | eingefügt | 1370 / 2018, S. 1623 |
 
 [^1]: PFG (bGS 833.15)
