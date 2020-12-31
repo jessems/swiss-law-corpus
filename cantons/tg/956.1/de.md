@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "956.1"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/956.1/versions/1405/show_as_json"
+version: "2021-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/956.1/versions/2333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17627"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Gesetz über die Gebäudeversicherung
 
-(Gebäudeversicherungsgesetz)
+(Gebäudeversicherungsgesetz, GebG)
 
-vom 23.08.1976 (Stand 01.01.2003)
+vom 23.08.1976 (Stand 01.01.2021)
 
 # 1. Gebäudeversicherung des Kantons Thurgau
 
@@ -79,7 +79,7 @@ vom 23.08.1976 (Stand 01.01.2003)
 
 <sup>1</sup> Die Gebäudeversicherung beschafft sich die notwendigen Mittel durch die Prämien.
 
-<sup>2</sup> Die Prämien sind so anzusetzen, dass die Einnahmen ausreichen, um die Schäden zu vergüten, die Betriebsaufwendungen zu decken, einen genügenden Reservefonds zu unterhalten und durch Beiträge den Feuerschutz zu fördern.
+<sup>2</sup> Die Prämien sind so anzusetzen, dass die Einnahmen ausreichen, um die Schäden zu vergüten, die Betriebsaufwendungen zu decken, einen genügenden Reservefonds zu unterhalten und durch Beiträge die Schadenprävention zu fördern. \*
 
 <sup>3</sup> Die Mittel der Gebäudeversicherung dürfen ihrem Zweck nicht entfremdet werden.
 
@@ -103,7 +103,7 @@ vom 23.08.1976 (Stand 01.01.2003)
 
 ###### § 15 \* Gesetzliches Pfandrecht
 
-<sup>1</sup> Für die Prämien besteht ein gesetzliches Grundpfandrecht gemäss § 68 EG ZGB.
+<sup>1</sup> Für die Prämien besteht ein gesetzliches Grundpfandrecht gemäss § 68 EG ZGB[^4].
 
 ###### § 16 Haftung bei Handänderung
 
@@ -180,7 +180,7 @@ vom 23.08.1976 (Stand 01.01.2003)
 
 ###### § 27 Teilschäden
 
-<sup>1</sup> Bei Teilschäden gelten die §§ 22, 23, 24 und 26 sinngemäss.
+<sup>1</sup> Bei Teilschäden gelten § 22, § 23, § 24 und § 26 sinngemäss.
 
 <sup>2</sup> Für Schäden, deren Behebungskosten in einem offenbaren Missverhältnis zur Beschädigung stehen, kann eine angemessene Minderwertentschädigung vergütet werden.
 
@@ -200,7 +200,7 @@ vom 23.08.1976 (Stand 01.01.2003)
 
 ###### § 30 Verbesserung der Versicherung
 
-<sup>1</sup> Die Gebäudeversicherung kann mit Zustimmung des Grossen Rates geeignete Massnahmen ergreifen, um die Versicherungsdeckung nach den §§ 19 bis 21 oder die Leistungen nach den §§ 22 bis 28 zu verbessern.
+<sup>1</sup> Die Gebäudeversicherung kann mit Zustimmung des Grossen Rates geeignete Massnahmen ergreifen, um die Versicherungsdeckung nach § 19 bis § 21 oder die Leistungen nach § 22 bis § 28 zu verbessern.
 
 ###### § 31 Selbstbehalt
 
@@ -238,11 +238,11 @@ vom 23.08.1976 (Stand 01.01.2003)
 
 <sup>1</sup> Zur Ermittlung der Schadenursache und allfälliger Verantwortlichkeiten ist eine amtliche Untersuchung durchzuführen.
 
-<sup>2</sup> Die Gebäudeversicherung steht einem Geschädigten im Sinne des Gesetzes über die Strafrechtspflege[^4] gleich.
+<sup>2</sup> Die Gebäudeversicherung steht einem Geschädigten im Sinne des Gesetzes über die Strafrechtspflege[^5] gleich.
 
 ###### § 37 Schadenschätzung
 
-<sup>1</sup> Bei der Schadenschätzung gilt § 8 Absatz 3 sinngemäss. Mehrkosten wegen beschleunigter Wiederherstellung aus betrieblichen oder ähnlichen Gründen hat die Gebäudeversicherung nicht zu vergüten.
+<sup>1</sup> Bei der Schadenschätzung gilt § 8 Abs. 3 sinngemäss. Mehrkosten wegen beschleunigter Wiederherstellung aus betrieblichen oder ähnlichen Gründen hat die Gebäudeversicherung nicht zu vergüten.
 
 ###### § 38 Auszahlung der Entschädigung
 
@@ -250,7 +250,7 @@ vom 23.08.1976 (Stand 01.01.2003)
 
 <sup>2</sup> Die Gebäudeversicherung leistet im Rahmen des Baufortschrittes Teilzahlungen.
 
-<sup>3</sup> Die Rechte der Grundpfandgläubiger nach Artikel 822 ZGB bleiben vorbehalten.
+<sup>3</sup> Die Rechte der Grundpfandgläubiger nach Art. 822 ZGB bleiben vorbehalten.
 
 ###### § 39 Ablehnungsgründe
 
@@ -311,11 +311,11 @@ vom 23.08.1976 (Stand 01.01.2003)
 
 <sup>2</sup> Die auf Grund des bisherigen Gesetzes rechtskräftigen Versicherungswerte gelten bis zu einer Neuschätzung weiter. Sie sind auch massgebend für die Bestimmung des Neuwertes.
 
-###### § 46 ...[^5]
+###### § 46 ...[^6]
 
 ###### § 47 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Grossen Rat zu bestimmenden Zeitpunkt in Kraft[^6].
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Grossen Rat zu bestimmenden Zeitpunkt in Kraft[^7].
 
 ABl. 35/1976 ABl. 39/1977
 
@@ -324,13 +324,15 @@ ABl. 35/1976 ABl. 39/1977
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 23.08.1976 | 01.01.1978 | Erstfassung | ABl. 35/1976 ABl. 39/1977 |
+| § 10 Abs. 2 | 11.09.2019 | 01.01.2021 | geändert | 38/2019 |
 | § 15 | 03.07.1991 | 01.06.1992 | geändert | 7/1992 |
 | § 44 | 23.02.1981 | 01.06.1981 | geändert | 41/1981 |
 | § 44 Abs. 1 | 03.07.2002 | 01.01.2003 | geändert | 28/2002, 43/2002 |
 
-[^1]: 956.11
-[^2]: 956.12
+[^1]: RB 956.11
+[^2]: RB 956.12
 [^3]: Jetzt Politische Gemeinden.
-[^4]: aufgehoben; jetzt Schweizerische Strafprozessordnung vom 5. Oktober 2007, SR 312.0.
-[^5]: Aufhebung bisherigen Rechtes, ABl. 1997, Seite 859.
-[^6]: Vom GR in Kraft gesetzt auf den 1. Januar 1978.
+[^4]: RB 210.1
+[^5]: Heute: Schweizerische Strafprozessordnung (StPO; SR 312.0)
+[^6]: Aufhebung bisherigen Rechtes, ABl. 1997, Seite 859.
+[^7]: Vom GR in Kraft gesetzt auf den 1. Januar 1978.
