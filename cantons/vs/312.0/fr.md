@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183118/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193033/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 d'application du code de procédure pénale
 suisse
 (LACPP)
-du 11.02.2009 (état 01.03.2020)
+du 11.02.2009 (état 01.01.2021)
 
 Le Grand Conseil du canton du Valais
 vu l'article 445 du code de procédure pénale suisse (CPP);
@@ -167,15 +167,15 @@ a)
 b)
 c)
 
+2
+
 donner des instructions sur les dossiers de son office;
 saisir un procureur ou un substitut de son office d'une cause;
 dessaisir un procureur ou un substitut de son office d'une cause pour
 s'en charger lui-même, ou la confier à un procureur ou un substitut de
 son office.
 
-Il est responsable de la surveillance des procureurs, des substituts, des
-collaborateurs spécialisés et du personnel administratif de son office.
-2
+…*
 
 L'office régional connaît des affaires qui ne relèvent pas de la compétence
 de l'office central.
@@ -592,26 +592,24 @@ Art. 31
 
 c) Mesures de substitution
 
-Lorsque le tribunal ordonne une mesure de substitution à la détention impliquant:
+Le service est l’autorité d’exécution des mesures de substitution ordonnées par le tribunal. *
 1
 
-a)
-
-b)
-
-c)
+a) * …
+b) * …
+c) * …
+Sont réservées les mesures de substitution prévues à l’article 237 alinéa
+2 lettres a et b du Code de procédure pénale suisse dont la direction de la
+procédure assure l’exécution. *
+1bis
 
 2
 
-l'obligation de se présenter régulièrement à un service administratif, il
-désigne le poste de police de l'arrondissement du domicile ou du lieu
-de séjour de l'intéressé;
-l'obligation de se soumettre à un traitement médical, il désigne le médecin compétent pour y procéder après avoir requis son consentement;
-l'obligation de se soumettre à un contrôle, il désigne le service ou
-l'institution compétents pour y procéder moyennant une information
-préalable donnée cinq jours au moins avant le suivi.
+…*
 
-En cas d'insoumission, le tribunal doit être informé sans délai.
+Les dispositions régissant l’exécution des peines et mesures s’appliquent
+par analogie aux personnes soumises à des mesures de substitution exécutées par le service. *
+3
 
 Art. 32
 
@@ -1079,6 +1077,66 @@ Art. 23 al. 4
 
 modifié
 
+09.05.2019
+09.09.2020
+
+01.01.2021
+01.01.2021
+
+Art. 8 al. 2
+Art. 31 al. 1
+
+abrogé
+modifié
+
+09.09.2020
+
+01.01.2021
+
+Art. 31 al. 1, a)
+
+abrogé
+
+09.09.2020
+
+01.01.2021
+
+Art. 31 al. 1, b)
+
+abrogé
+
+09.09.2020
+
+01.01.2021
+
+Art. 31 al. 1, c)
+
+abrogé
+
+09.09.2020
+
+01.01.2021
+
+Art. 31 al. 1
+
+introduit
+
+09.09.2020
+
+01.01.2021
+
+Art. 31 al. 2
+
+abrogé
+
+09.09.2020
+
+01.01.2021
+
+Art. 31 al. 3
+
+introduit
+
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 39/2012,
@@ -1115,8 +1173,25 @@ RO/AGS 2019-077,
 2019-078
 RO/AGS 2019-077,
 2019-078
+RO/AGS 2020-054
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
 
 18
+
+bis
 
 312.0
 
@@ -1147,10 +1222,13 @@ modifié
 
 abrogé
 
+09.05.2019
 13.09.2012
 
+01.01.2021
 01.01.2013
 
+abrogé
 modifié
 
 Art. 11
@@ -1233,6 +1311,62 @@ Art. 30 al. 1
 
 modifié
 
+Art. 31 al. 1
+
+09.09.2020
+
+01.01.2021
+
+modifié
+
+Art. 31 al. 1, a)
+
+09.09.2020
+
+01.01.2021
+
+abrogé
+
+Art. 31 al. 1, b)
+
+09.09.2020
+
+01.01.2021
+
+abrogé
+
+Art. 31 al. 1, c)
+
+09.09.2020
+
+01.01.2021
+
+abrogé
+
+Art. 31 al. 1bis
+
+09.09.2020
+
+01.01.2021
+
+introduit
+
+Art. 31 al. 2
+
+09.09.2020
+
+01.01.2021
+
+abrogé
+
+Art. 31 al. 3
+
+09.09.2020
+
+01.01.2021
+
+introduit
+
 Art. 34a
 
 11.11.2016
@@ -1271,6 +1405,7 @@ BO/Abl. 39/2012,
 52/2012
 BO/Abl. 39/2012,
 52/2012
+RO/AGS 2020-054
 BO/Abl. 39/2012,
 52/2012
 BO/Abl. 39/2012,
@@ -1293,6 +1428,20 @@ BO/Abl. 24/2016,
 40/2017
 BO/Abl. 24/2016,
 40/2017
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
 BO/Abl. 49/2016,
 49/2017
 BO/Abl. 39/2012,
@@ -1310,6 +1459,11 @@ Art. 2 al. 2
 
 13.09.2012
 
+Art. 8 al. 2
 Titre 2.3
 
 19
+
+312.0
+
+20

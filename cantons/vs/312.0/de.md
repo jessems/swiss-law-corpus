@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183118/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung
 (EGStPO)
-vom 11.02.2009 (Stand 01.03.2020)
+vom 11.02.2009 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen Artikel 445 der Schweizerischen Strafprozessordnung (StPO);
@@ -167,8 +167,9 @@ Staatsanwalt oder Substitut seines Amtes zu übertragen.
 3
 
 312.0
-Er ist für die Aufsicht über die Staatsanwälte, die Substitute, die Sachbearbeiter und das administrative Personal seines Amtes verantwortlich.
 2
+
+…*
 
 Das regionale Amt befasst sich mit Angelegenheiten, die nicht der Zuständigkeit des zentralen Amtes unterliegen.
 3
@@ -576,25 +577,24 @@ Art. 31
 
 c) Ersatzmassnahmen
 
-Wenn das Gericht eine Ersatzmassnahme anstelle der Haft anordnet, bestimmt es:
+Die Dienststelle ist die Vollstreckungsbehörde für die vom Gericht angeordneten Ersatzmassnahmen. *
 1
 
-a)
-
-b)
-c)
+a) * …
+b) * …
+c) * …
+Vorbehalten bleiben die in Artikel 237 Absatz 2 Buchstaben a und b der
+Schweizerischen Strafprozessordnung vorgesehenen Ersatzmassnahmen,
+deren Vollstreckung durch die Verfahrensleitung gewährleistet wird. *
+1bis
 
 2
 
-den Polizeiposten des Kreises, in dem der Betroffene wohnt oder sich
-aufhält, wenn der Beschuldigte regelmässig bei einer Amtsstelle zu
-erscheinen hat;
-den zuständigen Arzt, nachdem dieser eingewilligt hat, wenn der Beschuldigte sich einer ärztlichen Behandlung zu unterziehen hat;
-den zuständigen Dienst oder die zuständige Institution mittels einer
-mindestens fünf Tage vor der Behandlung erteilten Vorinformation,
-wenn der Beschuldigte sich einer Kontrolle zu unterziehen hat.
+…*
 
-Im Widersetzungsfall ist das Gericht unverzüglich zu informieren.
+Die Bestimmungen über den Straf- und Massnahmenvollzug gelten sinngemäss für Personen, die Ersatzmassnahmen unterworfen sind, die von
+der Dienststelle vollstreckt werden. *
+3
 
 Art. 32
 
@@ -1057,7 +1057,69 @@ Art. 23 Abs. 4
 
 geändert
 
+09.05.2019
+09.09.2020
+
+01.01.2021
+01.01.2021
+
+Art. 8 Abs. 2
+Art. 31 Abs. 1
+
+aufgehoben
+geändert
+
+09.09.2020
+
+01.01.2021
+
+Art. 31 Abs. 1, a)
+
+aufgehoben
+
+09.09.2020
+
+01.01.2021
+
+Art. 31 Abs. 1, b)
+
+aufgehoben
+
+09.09.2020
+
+01.01.2021
+
+Art. 31 Abs. 1, c)
+
+aufgehoben
+
+09.09.2020
+
+01.01.2021
+
+Art. 31 Abs. 1
+
+eingefügt
+
+09.09.2020
+
+01.01.2021
+
+Art. 31 Abs. 2
+
+aufgehoben
+
+09.09.2020
+
+01.01.2021
+
+Art. 31 Abs. 3
+
+eingefügt
+
 18
+
+bis
 
 Quelle Publikation
 BO/Abl. 13/2009,
@@ -1096,6 +1158,21 @@ RO/AGS 2019-077,
 2019-078
 RO/AGS 2019-077,
 2019-078
+RO/AGS 2020-054
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
 
 312.0
 
@@ -1128,12 +1205,16 @@ Art. 2 Abs. 2
 
 aufgehoben
 
+Art. 8 Abs. 2
 Titel 2.3
 
+09.05.2019
 13.09.2012
 
+01.01.2021
 01.01.2013
 
+aufgehoben
 geändert
 
 Art. 11
@@ -1216,6 +1297,62 @@ Art. 30 Abs. 1
 
 geändert
 
+Art. 31 Abs. 1
+
+09.09.2020
+
+01.01.2021
+
+geändert
+
+Art. 31 Abs. 1, a)
+
+09.09.2020
+
+01.01.2021
+
+aufgehoben
+
+Art. 31 Abs. 1, b)
+
+09.09.2020
+
+01.01.2021
+
+aufgehoben
+
+Art. 31 Abs. 1, c)
+
+09.09.2020
+
+01.01.2021
+
+aufgehoben
+
+Art. 31 Abs. 1bis
+
+09.09.2020
+
+01.01.2021
+
+eingefügt
+
+Art. 31 Abs. 2
+
+09.09.2020
+
+01.01.2021
+
+aufgehoben
+
+Art. 31 Abs. 3
+
+09.09.2020
+
+01.01.2021
+
+eingefügt
+
 Art. 34a
 
 11.11.2016
@@ -1255,6 +1392,7 @@ BO/Abl. 39/2012,
 52/2012
 BO/Abl. 39/2012,
 52/2012
+RO/AGS 2020-054
 BO/Abl. 39/2012,
 52/2012
 BO/Abl. 39/2012,
@@ -1277,6 +1415,20 @@ BO/Abl. 24/2016,
 40/2017
 BO/Abl. 24/2016,
 40/2017
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
+RO/AGS 2020-082,
+2020-083
 BO/Abl. 49/2016,
 49/2017
 BO/Abl. 39/2012,
@@ -1287,3 +1439,7 @@ BO/Abl. 39/2012,
 52/2012
 
 19
+
+312.0
+
+20
