@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Accordo del 30 ottobre 2014 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein sul riconoscimento reciproco di attestati di capacità e certificati di formazione pratica della formazione professionale di base (con all.)"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2015-16-20200101-it-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-16-20210101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Concluso il 30 ottobre 2014
 
 Entrato in vigore mediante scambio di note il 1° gennaio 2015
 
-(Stato 1° gennaio 2020)
+(Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero
 
@@ -138,6 +138,7 @@ Allegato
 | 95505 | Addetto alla logistica CFP/<br>Addetto alla logistica CP | Addetta alla logistica CFP/<br>Addetta alla logistica CP |  |
 | 47705 | Addetto alla tecnica della costruzione CFP/Addetto alla tecnica della costruzione CP | Addetta alla tecnica della costruzione CFP/Addetta alla tecnica della costruzione CP |  |
 | 21604 | Addetto alla trasformazione lattiero-casearia CFP/Addetto <br>alla trasformazione lattiero-casearia CP | Addetta alla trasformazione <br>lattiero-casearia CFP/Addetta <br>alla trasformazione lattiero-casearia CP |  |
+| 21607 | Addetto alla trasformazione lattiero-casearia CFP / <br>Addetto alla trasformazione lattiero-casearia CP | Addetta alla trasformazione <br>lattiero-casearia CFP / <br>Addetta alla trasformazione <br>lattiero-casearia CP |  |
 | 15008 | Addetto alle attività agricole CFP/<br>Addetto alle attività agricole CP | Addetta alle attività agricole CFP/<br>Addetta alle attività agricole CP |  |
 | 15009 | Addetto alle attività agricole CFP/<br>Addetto alle attività agricole CP | Addetta alle attività agricole CFP/<br>Addetta alle attività agricole CP | Agricoltura |
 | 15010 | Addetto alle attività agricole CFP/<br>Addetto alle attività agricole CP | Addetta alle attività agricole CFP/<br>Addetta alle attività agricole CP | Colture speciali |
@@ -149,6 +150,7 @@ Allegato
 | 79614 | Addetto d’economia <br>domestica CFP/Addetto d’economia domestica CP | Addetta d’economia <br>domestica CFP/Addetta d’economia domestica CP |  |
 | 79616 | Addetto d’economia domestica CFP/ Addetto d’economia domestica CP | Addetta d’economia domestica CFP/ Addetta d’economia domestica CP |  |
 | 56503 | Addetto degli impianti di trasporto a fune CFP/ Addetto degli impianti di trasporto a fune CP | Addetta degli impianti di trasporto a fune CFP/ Addetta degli impianti di trasporto a fune CP |  |
+| 56505 | Addetto agli impianti di trasporto <br>a fune CFP / Addetto agli impianti di trasporto a fune CP | Addetta agli impianti di trasporto <br>a fune CFP / Addetta agli impianti di trasporto a fune CP |  |
 | 46320 | Addetto del pneumatico CFP/<br>Addetto del pneumatico CP | Addetta del pneumatico CFP/<br>Addetta del pneumatico CP |  |
 | 79022 | Addetto di cucina CFP/<br>Addetto di cucina CP | Addetta di cucina CFP/<br>Addetta di cucina CP |  |
 | 21807 | Addetto di macelleria CFP/<br>Addetto di macelleria CP | Addetta di macelleria CFP/<br>Addetta di macelleria CP |  |
@@ -197,6 +199,7 @@ Allegato
 | 71197 | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Rami: Chioschi |
 | 71198 | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Assistente del commercio al <br>dettaglio CFP/Assistente del <br>commercio al dettaglio CP | Rami: Posta |
 | 86912 | Assistente dentale AFC/<br>Assistente dentale AC | Assistente dentale AFC/<br>Assistente dentale AC |  |
+| 86916 | Assistente dentale AFC / <br>Assistente dentale AC | Assistente dentale AFC / <br>Assistente dentale AC |  |
 | 70610 | Assistente di farmacia AFC/<br>Assistente di farmacia AC | Assistente di farmacia AFC/<br>Assistente di farmacia AC |  |
 | 46317 | Assistente di manutenzione per automobili CFP/Assistente di manutenzione per automobili CP | Assistente di manutenzione per automobili CFP/Assistente di manutenzione per automobili CP |  |
 | 46318 | Assistente di manutenzione per automobili CFP/ Assistente di manutenzione per automobili CP | Assistente di manutenzione per automobili CFP/ Assistente di manutenzione per automobili CP |  |
@@ -401,7 +404,9 @@ Allegato
 | 88602 | Informatico AFC/Informatico AC | Informatica AFC/Informatica AC | Informatica aziendale |
 | 88603 | Informatico AFC/Informatico AC | Informatica AFC/Informatica AC | Tecnica dei sistemi |
 | 47704 | Installatore di impianti <br>sanitari AFC/Installatore <br>di impianti sanitari AC | Installatrice di impianti <br>sanitari AFC/Installatrice <br>di impianti sanitari AC |  |
+| 47706 | Installatore di impianti sanitari AFC / Installatore di impianti sanitari AC | Installatrice di impianti sanitari AFC / Installatrice di impianti sanitari AC |  |
 | 47604 | Installatore di riscaldamenti AFC/<br>Installatore di riscaldamenti AC | Installatrice di riscaldamenti AFC/<br>Installatrice di riscaldamenti AC |  |
+| 47605 | Installatore di riscaldamenti AFC / Installatore di riscaldamenti AC | Installatrice di riscaldamenti AFC / Installatrice di riscaldamenti AC |  |
 | 47418 | Installatore elettricista AFC/ Installatore elettricista AC | Installatrice elettricista AFC Installatrice elettricista AC |  |
 | 47413 | Installatore elettricista AFC/<br>Installatore elettricista AC | Installatrice elettricista AFC/<br>Installatrice elettricista AC |  |
 | 47117 | Interactive Media Designer AFC/ Interactive Media Designer AC | Interactive Media Designer AFC/ Interactive Media Designer AC |  |
@@ -411,6 +416,7 @@ Allegato
 | 65327 | Laboratorista AFC/<br>Laboratorista AC | Laboratorista AFC/<br>Laboratorista AC | Pittura e Vernice |
 | 65328 | Laboratorista in fisica AFC/ Laboratorista in fisica AC | Laboratorista in fisica AFC/ Laboratorista in fisica AC |  |
 | 45404 | Lattoniere AFC/Lattoniere AC | Lattoniera AFC/Lattoniera AC |  |
+| 45405 | Lattoniere AFC / Lattoniere AC | Lattoniera AFC / Lattoniera AC |  |
 | 70512 | Libraio AFC/Libraio AC | Libraia AFC/Libraia AC |  |
 | 21808 | Macellaio-salumiere AFC/ Macellaio-salumiere AC | Macellaia-salumiera AFC/ Macellaia-salumiera AC |  |
 | 21809 | Macellaio-salumiere AFC/ Macellaio-salumiere AC | Macellaia-salumiera AFC/ Macellaia-salumiera AC | Produzione |
@@ -438,6 +444,7 @@ Allegato
 | 46312 | Meccatronico d’automobili AFC/<br>Meccatronico d’automobili AC | Meccatronica d’automobili AFC/<br>Meccatronica d’automobili AC | Veicoli leggeri |
 | 46313 | Meccatronico d’automobili AFC/<br>Meccatronico d’automobili AC | Meccatronica d’automobili AFC/<br>Meccatronica d’automobili AC | Veicoli utilitari |
 | 56502 | Meccatronico degli impianti di trasporto a fune AFC/ Meccatronico degli impianti di trasporto a fune AC | Meccatronica degli impianti di trasporto a fune AFC/ Meccatronica degli impianti di trasporto a fune AC |  |
+| 56504 | Meccatronico degli impianti <br>di trasporto a fune AFC / Meccatronico degli impianti <br>di trasporto a fune AC | Meccatronica degli impianti <br>di trasporto a fune AFC / Meccatronica degli impianti <br>di trasporto a fune AC |  |
 | 47121 | Mediamatico AFC/ Mediamatico AC | Mediamatica AFC/ Mediamatica AC |  |
 | 88606 | Mediamatico AFC/ Mediamatico AC | Mediamatica AFC/ Mediamatica AC |  |
 | 44504 | Metalcostruttore AFC/<br>Metalcostruttore AC | Metalcostruttrice AFC/<br>Metalcostruttrice AC | Metalcostruzione |
@@ -525,11 +532,17 @@ Allegato
 | 95006 | Riciclatore AFC/ Riciclatore AC | Riciclatrice AFC/ Riciclatrice AC |  |
 | 36106 | Riparatore di calzature CFP/<br>Riparatore di calzature CP | Riparatrice di calzature CFP/<br>Riparatrice di calzature CP |  |
 | 39204 | Scalpellino AFC (Campo professionale operatore della pietra naturale)/Scalpellino AC <br>(Campo professionale operatore della pietra naturale) | Scalpellina AFC (Campo professionale operatore della pietra naturale)/Scalpellina AC <br>(Campo professionale operatore della pietra naturale) |  |
+| 39207 | Scalpellino AFC / Scalpellino AC | Scalpellina AFC / Scalpellina AC |  |
+| 39208 | Scalpellino AFC / Scalpellino AC | Scalpellina AFC / Scalpellina AC | Scultura |
+| 39209 | Scalpellino AFC / Scalpellino AC | Scalpellina AFC / Scalpellina AC | Industria |
+| 39210 | Scalpellino AFC / Scalpellino AC | Scalpellina AFC / Scalpellina AC | Edilizia e restauro |
+| 39211 | Scalpellino AFC / Scalpellino AC | Scalpellina AFC / Scalpellina AC | Progettazione <br>e lavorazione del marmo |
 | 39203 | Scultore su pietra AFC (Campo professionale operatore della <br>pietra naturale)/Scultore su pietra AC (Campo professionale operatore della pietra naturale) | Scultrice su pietra AFC (Campo professionale operatore della <br>pietra naturale)/Scultrice su pietra AC (Campo professionale operatore della pietra naturale) |  |
 | 30003 | Segantino di produzione per l’industria del legno AFC/ Segantino di produzione per l’industria del legno AC | Segantina di produzione per l’industria del legno AFC/ Segantina di produzione per l’industria del legno AC |  |
 | 51410 | Selciatore AFC (campo professionale Costruzione delle vie <br>di traffico)/Selciatore AC <br>(campo professionale <br>Costruzione delle vie di traffico) | Selciatrice AFC (campo professionale Costruzione delle vie <br>di traffico)/Selciatrice AC <br>(campo professionale <br>Costruzione delle vie di traffico) |  |
 | 51419 | Selciatore AFC (campo professionale Costruzione delle vie <br>di traffico)/Selciatore AC <br>(campo professionale <br>Costruzione delle vie di traffico) | Selciatrice AFC (campo professionale Costruzione delle vie <br>di traffico)/Selciatrice AC <br>(campo professionale <br>Costruzione delle vie di traffico) |  |
 | 19102 | Selvicoltore AFC/<br>Selvicoltore AC | Selvicoltrice AFC/<br>Selvicoltrice AC |  |
+| 19104 | Selvicoltore AFC / <br>Selvicoltore AC | Selvicoltrice AFC / <br>Selvicoltrice AC | 19104 |
 | 51408 | Sondatore AFC (campo professionale Costruzione delle vie di traffico)/Sondatore AC (campo professionale Costruzione <br>delle vie di traffico) | Sondatrice AFC (campo professionale Costruzione delle vie di traffico)/Sondatrice AC (campo professionale Costruzione <br>delle vie di traffico) |  |
 | 51417 | Sondatore AFC (campo professionale Costruzione delle vie di traffico)/Sondatore AC (campo professionale Costruzione <br>delle vie di traffico) | Sondatrice AFC (campo professionale Costruzione delle vie di traffico)/Sondatrice AC (campo professionale Costruzione <br>delle vie di traffico) |  |
 | 80003 | Spazzacamino AFC/<br>Spazzacamino AC | Spazzacamino AFC/<br>Spazzacamino AC |  |
@@ -537,11 +550,13 @@ Allegato
 | 35211 | Specialista in fotografia AFC/<br>Specialista in fotografia AC | Specialista in fotografia AFC/<br>Specialista in fotografia AC | Fotografia |
 | 35212 | Specialista in fotografia AFC/<br>Specialista in fotografia AC | Specialista in fotografia AFC/<br>Specialista in fotografia AC | Finishing |
 | 35213 | Specialista in fotografia AFC/<br>Specialista in fotografia AC | Specialista in fotografia AFC/<br>Specialista in fotografia AC | Consulenza e vendita |
+| 28420 | Tappezziere-decoratore AFC / Tappezziere-decoratore AC | Tappezziera-decoratrice AFC / Tappezziera-decoratrice AC |  |
 | 21416 | Tecnico alimentarista AFC/<br>Tecnico alimentarista AC | Tecnica alimentarista AFC/<br>Tecnica alimentarista AC |  |
 | 34201 | Tecnologo dei media AFC/ Tecnologo dei media AC | Tecnologa dei media AFC/ Tecnologa dei media AC | Print |
 | 34202 | Tecnologo dei media AFC/ Tecnologo dei media AC | Tecnologa dei media AFC/ Tecnologa dei media AC | Tecnica printmedia |
 | 34203 | Tecnologo dei media AFC/ Tecnologo dei media AC | Tecnologa dei media AFC/ Tecnologa dei media AC | Serigrafia |
 | 21605 | Tecnologo del latte AFC/<br>Tecnologo del latte AC | Tecnologa del latte AFC/<br>Tecnologa del latte AC |  |
+| 21606 | Tecnologo del latte AFC / Tecnologo del latte AC | Tecnologa del latte AFC / Tecnologa del latte AC |  |
 | 34126 | Tecnologo di stampa AFC/<br>Tecnologo di stampa AC | Tecnologa di stampa AFC/<br>Tecnologa di stampa AC | Serigrafia |
 | 34127 | Tecnologo di stampa AFC/<br>Tecnologo di stampa AC | Tecnologa di stampa AFC/<br>Tecnologa di stampa AC | Reprografia |
 | 34128 | Tecnologo di stampa AFC/<br>Tecnologo di stampa AC | Tecnologa di stampa AFC/<br>Tecnologa di stampa AC | Stampa a fogli |
@@ -552,4 +567,4 @@ Allegato
 | 53303 | Verniciatore industriale AFC/<br>Verniciatore industriale AC | Verniciatrice industriale AFC/<br>Verniciatrice industriale AC |  |
 | 16103 | Viticoltore AFC (campo<br>professionale agricoltura)/ Viticoltore AC (campo <br>professionale agricoltura) | Viticoltrice AFC (campo professionale agricoltura)/ Viticoltrice AC (campo professionale agricoltura) |  |
 
-[^1]: Tutti i titoli sono pubblicati nella Raccolta ufficiale delle leggi federali (RU) mediante rimando alla rispettiva O. Le O svizzere determinanti ai fini del riconoscimento reciproco dei diplomi non sono pubblicate né nella RU né nella Raccolta sistematica (RS). Possono essere ottenute presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch. Il testo è pubblicato su Internet e può essere scaricato all’indirizzo www.bvz.admin.ch. Per ogni titolo è inoltre pubblicata la rispettiva ordinanza nel Liechtensteinischen Landesgesetzblatt. Le ordinanze del Liechtenstein determinanti ai fini del riconoscimento reciproco dei diplomi sono pubblicate su Internet all’indirizzo www.gesetze.li.
+[^1]: Tutti i titoli sono pubblicati nella Raccolta ufficiale delle leggi federali (RU) mediante rimando alla rispettiva ordinanza. Le ordinanze svizzere determinanti ai fini del riconoscimento reciproco dei diplomi non sono pubblicate né nella RU né nella Raccolta sistematica (RS). Possono essere ottenute presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch. Il testo è pubblicato su Internet e può essere scaricato all’indirizzo www.bvz.admin.ch. Per ogni titolo è inoltre pubblicata la rispettiva ordinanza nel Liechtensteinischen Landesgesetzblatt. Le ordinanze del Liechtenstein determinanti ai fini del riconoscimento reciproco dei diplomi sono pubblicate su Internet all’indirizzo www.gesetze.li.
