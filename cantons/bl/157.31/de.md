@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "157.31"
 title: "Weisung zur Gleichstellung von Frau und Mann in der kantonalen Verwaltung"
 lang: "de"
-version: "1994-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/157.31/versions/389/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/157.31/versions/2766/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3014"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Weisung zur Gleichstellung von Frau und Mann in der kantonalen Verwaltung
 
-Vom 23.11.1993 (Stand 01.01.1994)
+Vom 23.11.1993 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 4 Absatz 2 der Schweizerischen Bundesverfassung und § 8 Absatz 1 der Verfassung des Kantons Basel-Landschaft, beschliesst:
 
@@ -61,7 +61,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 4 Absatz 2 der 
 
 <sup>1</sup> Vorgesetzte aller Stufen ermuntern ihre Mitarbeiterinnen systematisch zur Teilnahme an den Weiterbildungsveranstaltungen und unterstützen die entsprechenden Gesuche.
 
-<sup>2</sup> Um namentlich die Teilnahme von Frauen an Fortbildungsveranstaltungen im Führungsbereich zu fördern, sind Mitarbeiterinnen bei Eignung unabhängig vom Beschäftigungsgrad und von der Lohnklasse zu berücksichtigen.
+<sup>2</sup> Um namentlich die Teilnahme von Frauen an Fortbildungsveranstaltungen im Führungsbereich zu fördern, sind Mitarbeiterinnen bei Eignung unabhängig vom Beschäftigungsgrad und von der Einreihung in ein Lohnband zu berücksichtigen. \*
 
 ###### § 10 Ausbildung
 
@@ -102,9 +102,11 @@ GS 31.421
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 23.11.1993 | 01.01.1994 | Erlass | Erstfassung | GS 31.421 |
+| 10.11.2020 | 01.01.2021 | § 9 Abs. 2 | geändert | GS 2020.087 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 23.11.1993 | 01.01.1994 | Erstfassung | GS 31.421 |
+| § 9 Abs. 2 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
