@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.401"
 title: "Verordnung über die Arbeitsverhältnisse der Lehrpersonen an den öffentlichen Schulen"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/190014/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14000"
 format: "pdf"
 ---
@@ -474,6 +474,25 @@ nachbezogen werden.
 
 2
 
+§ 31a 6)
+Vaterschaftsurlaub
+
+Die Lehrperson, welche im Zeitpunkt der Geburt eines Kindes dessen rechtlicher Vater ist oder dies innerhalb der folgenden sechs Monate wird, hat Anspruch auf einen bezahlten Vaterschaftsurlaub.
+2 Der Vaterschaftsurlaub entspricht dem doppelten wöchentlichen
+Pensum der Lehrperson zum Zeitpunkt der Geburt.
+3
+Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden. Er kann wochen- oder tageweise
+bezogen werden. Ein nicht bezogener Vaterschaftsurlaub verfällt
+entschädigungslos.
+4
+Nach Möglichkeit ist der Vaterschaftsurlaub bis zum Austritt des
+Arbeitsverhältnisses zu beziehen. Es erfolgt keine Verlängerung des
+Arbeitsverhältnisses um nicht bezogene Vaterschaftsurlaubstage
+und es werden auch keine Urlaubstage ausbezahlt.
+5 Taggeldleistungen der EO fallen dem Arbeitgeber zu.
+6 Die Einzelheiten regelt das Erziehungsdepartement in einem Reglement.
+1
+
 5.
 
 Abschnitt:
@@ -491,38 +510,13 @@ Sitzungsgelder
 
 Lehrpersonen beziehen als Mitglied einer vom Erziehungsdepartement eingesetzten Kommission oder Arbeitsgruppe ein Sitzungsgeld, sofern ihre Funktion mit wesentlicher Mehrarbeit verbunden ist
 und die Sitzung ausserhalb der Unterrichtszeit angesetzt wird.
-2
-Die vorsitzende sowie die protokollführende Lehrperson erhalten in
+2 Die vorsitzende sowie die protokollführende Lehrperson erhalten in
 jedem Fall ein Sitzungsgeld.
 3 Der Regierungsrat setzt die Höhe der Sitzungsgelder fest.
 
-Stellvertretungen
-
-Für Stellvertretungen werden pro Unterrichtslektion Entschädigungen basierend auf dem Minimum des jeweiligen Lohnbandes ausgerichtet.
-2 Für im Schuldienst des Kantons Schaffhausen tätige Lehrpersonen
-werden die Stellvertretungsansätze basierend auf ihrem aktuellen
-Lohn ausgerichtet.
-3 § 17 dieser Verordnung gilt für die Ansätze gemäss Abs. 1 und Abs.
-2 entsprechend.
-4 Bei Stellvertretungen, die länger als vier Monate dauern, werden
-die Lehrpersonen ordnungsgemäss eingestuft.
-
 § 33
-1
-
-§ 34
-1
-
-§ 35
-Mitwirkung an
-Prüfungen,
-Prüfungsexperten
 
 10
-
-Expertinnen bzw. Experten an der Kantonsschule, die für Prüfungen von ausserhalb der Schule beigezogen werden, erhalten für ihre
-Tätigkeit bei den mündlichen und schriftlichen Abschlussprüfungen
-eine Entschädigung. 5)
 
 1
 
@@ -532,14 +526,30 @@ Lehrerverordnung
 
 410.401
 
+§ 34
+1 Für Stellvertretungen werden pro Unterrichtslektion Entschädigun- Stellgen basierend auf dem Minimum des jeweiligen Lohnbandes ausge- vertretungen
+richtet.
+2 Für im Schuldienst des Kantons Schaffhausen tätige Lehrpersonen
+werden die Stellvertretungsansätze basierend auf ihrem aktuellen
+Lohn ausgerichtet.
+3 § 17 dieser Verordnung gilt für die Ansätze gemäss Abs. 1 und Abs.
+2 entsprechend.
+4 Bei Stellvertretungen, die länger als vier Monate dauern, werden
+die Lehrpersonen ordnungsgemäss eingestuft.
+
+§ 35
+Expertinnen bzw. Experten an der Kantonsschule, die für Prüfun- Mitwirkung an
+gen von ausserhalb der Schule beigezogen werden, erhalten für ihre Prüfungen,
+PrüfungsTätigkeit bei den mündlichen und schriftlichen Abschlussprüfungen experten
+eine Entschädigung. 5)
 2 Die Lehrpersonen der Kantonsschule haben unentgeltlich als Prüfungsexaminatorinnen bzw. -examinatoren an den Aufnahme-, Zwischen- und Abschlussprüfungen mitzuwirken. Diese Pflicht hat in einem angemessenen Verhältnis zur erteilten Lektionenzahl zu stehen. 5)
 3 Geht die Mitwirkung als Prüfungsexaminatorin bzw. -examinator an
 den Aufnahme-, Zwischen- und Abschlussprüfungen über ein angemessenes Verhältnis zur erteilten Lektionenzahl hinaus, so erhalten
 die Lehrpersonen eine Entschädigung, die derjenigen der Prüfungsexpertinnen bzw. -experten entspricht.
-4
-Die Einzelheiten der Entschädigung werden von der Schulleitung
+4 Die Einzelheiten der Entschädigung werden von der Schulleitung
 in einem Reglement geregelt, welches vom Erziehungsdepartement
 genehmigt wird. 5)
+1
 
 § 36
 Lehrpersonen an der Kindergarten-, Primar- und Orientierungs- Praxisvon
@@ -550,21 +560,6 @@ Praktikumswoche eine Entschädigung. In der Entschädigung inbegriffen sind Vorb
 Berichterstattung.
 2 Lehrpersonen der Kindergarten-, Primar- und Orientierungsstufe,
 die eine Schülerin bzw. einen Schüler oder mehrere Schülerinnen
-bzw. Schüler der Kantonschule oder der Diplommittelschule betreuen, erhalten für Praktika von einer bis zwei Wochen eine Entschädigung. In der Entschädigung inbegriffen sind Vorbereitungsveranstaltungen sowie die schriftliche Berichterstattung.
-3
-Die Einzelheiten der Entschädigung werden von der Hochschulleitung der Pädagogischen Hochschule in einem Reglement geregelt,
-welches vom Erziehungsdepartement genehmigt wird. 5)
-1
-
-§ 37
-Lehrpersonen an der Kantonsschule erhalten für die Instruktion und Mentorate
-Betreuung von neu angestellten Lehrpersonen pro Schulsemester
-eine Entschädigung. 5) Diese ist aus dem der Schule zur Verfügung
-stehenden Lektionenpool zu leisten.
-2 Die Entschädigung von Mentorinnen und Mentoren an Kindergärten, Primar- und Orientierungsschulen wird von der Dienststelle Primar- und Sekundarstufe I 3) in einem Reglement geregelt, welches
-vom Erziehungsdepartement genehmigt wird. Die Entschädigung
-von Mentorinnen und Mentoren an den Schaffhauser Sonderschulen
-regelt der Sonderschulrat in einem Reglement.
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -577,6 +572,22 @@ Schaffhauser Rechtsbuch 1997
 
 Lehrerverordnung
 
+bzw. Schüler der Kantonschule oder der Diplommittelschule betreuen, erhalten für Praktika von einer bis zwei Wochen eine Entschädigung. In der Entschädigung inbegriffen sind Vorbereitungsveranstaltungen sowie die schriftliche Berichterstattung.
+3 Die Einzelheiten der Entschädigung werden von der Hochschulleitung der Pädagogischen Hochschule in einem Reglement geregelt,
+welches vom Erziehungsdepartement genehmigt wird. 5)
+§ 37
+Mentorate
+
+1 Lehrpersonen an der Kantonsschule erhalten für die Instruktion und
+Betreuung von neu angestellten Lehrpersonen pro Schulsemester
+eine Entschädigung. 5) Diese ist aus dem der Schule zur Verfügung
+stehenden Lektionenpool zu leisten.
+2 Die Entschädigung von Mentorinnen und Mentoren an Kindergärten, Primar- und Orientierungsschulen wird von der Dienststelle Primar- und Sekundarstufe I 3) in einem Reglement geregelt, welches
+vom Erziehungsdepartement genehmigt wird. Die Entschädigung
+von Mentorinnen und Mentoren an den Schaffhauser Sonderschulen
+regelt der Sonderschulrat in einem Reglement.
+
+§ 38
 Hauswirtschaftliche
 Weiterbildung
 
@@ -585,8 +596,6 @@ Weiterbildung leiten, erhalten pro erteilte Stunde eine Entschädigung, welche d
 festgelegt wird.
 2 Für Kursleiterinnen und Kursleiter ohne Handarbeits- oder Hauswirtschaftslehrerinnenpatent kann in den ersten beiden Jahren eine
 tiefere Stundenentschädigung festgelegt werden.
-
-§ 38
 1
 
 § 39
@@ -610,11 +619,6 @@ Weiterbildung
 Die Weiterbildung der Lehrpersonen gemäss Art. 65 des Schulgesetzes ist auf geeignete Weise zu fördern, insbesondere durch
 a) die Ermöglichung des Besuches von Veranstaltungen, Seminarien, Kursen und Konferenzen, die der Vertiefung der Berufs- und
 der allgemeinen Kenntnisse dienen;
-b) die Veranstaltung von kantonalen Kursen und Tagungen;
-c) die Unterstützung der Lehrervereine für die berufliche Fortbildung ihrer Mitglieder.
-2 Die Weiterbildung gemäss Art. 66 des Schulgesetzes ist den Lehrpersonen nach Möglichkeit zu gestatten.
-3 Die Weiterbildung kann durch Gewährung von Urlaub oder von Beiträgen an die Kosten unterstützt werden.
-4 Die Einzelheiten werden durch separate Verordnung geregelt.
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -622,6 +626,13 @@ Schaffhauser Rechtsbuch 1997
 410.401
 
 Lehrerverordnung
+
+b) die Veranstaltung von kantonalen Kursen und Tagungen;
+c) die Unterstützung der Lehrervereine für die berufliche Fortbildung ihrer Mitglieder.
+2 Die Weiterbildung gemäss Art. 66 des Schulgesetzes ist den Lehrpersonen nach Möglichkeit zu gestatten.
+3
+Die Weiterbildung kann durch Gewährung von Urlaub oder von Beiträgen an die Kosten unterstützt werden.
+4 Die Einzelheiten werden durch separate Verordnung geregelt.
 
 7.
 
@@ -648,21 +659,12 @@ bzw. die entsprechenden Unterrichtsfächer notwendige Lehr- bzw.
 Fachlehrdiplom verfügen, werden bis zur Auflösung des Arbeitsverhältnisses weiterhin unbefristet angestellt, wenn sie im Zeitpunkt des
 In-Kraft-Tretens dieser Verordnung bereits während mindestens
 zweier Jahre unbefristet angestellt waren.
-3
-Lehrpersonen an der Kantonsschule und an der Pädagogischen
+3 Lehrpersonen an der Kantonsschule und an der Pädagogischen
 Hochschule mit im Zeitpunkt des In-Kraft-Tretens dieser Verordnung
 a) bestehendem unbefristetem Arbeitsverhältnis und
 b) einer Entlöhnung von 100% des Ansatzes gemäss dem jeweiligen Lohnband
 werden bis zur Auflösung des Arbeitsverhältnisses weiterhin unbefristet angestellt und nach den vor dem In-Kraft-Treten dieser Verordnung geltenden Grundsätzen entlöhnt.
-4 Die Entlöhnung der Lehrpersonen mit Besoldungsansatz gemäss
-§ 17 Abs. 2 dieser Verordnung wird mit dem im Zeitpunkt des InKraft-Tretens dieser Bestimmung ausgerichteten Betrag in das jeweilige Lohnband überführt.
 1
-
-§ 43
-Mit dem In-Kraft-Treten dieser Verordnung wird die Verordnung über Aufhebung des
-die Arbeitsverhältnisse der Lehrpersonen an öffentlichen Schulen bisherigen
-Rechts
-(Lehrerverordnung) vom 21. Dezember 2004 aufgehoben.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -673,6 +675,20 @@ Schaffhauser Rechtsbuch 1997
 410.401
 
 Lehrerverordnung
+
+Die Entlöhnung der Lehrpersonen mit Besoldungsansatz gemäss
+§ 17 Abs. 2 dieser Verordnung wird mit dem im Zeitpunkt des InKraft-Tretens dieser Bestimmung ausgerichteten Betrag in das jeweilige Lohnband überführt.
+
+4
+
+§ 43
+Aufhebung des
+bisherigen
+Rechts
+
+Mit dem In-Kraft-Treten dieser Verordnung wird die Verordnung über
+die Arbeitsverhältnisse der Lehrpersonen an öffentlichen Schulen
+(Lehrerverordnung) vom 21. Dezember 2004 aufgehoben.
 
 In-Kraft-Treten
 
@@ -692,6 +708,9 @@ Fussnoten:
 4) Fassung gemäss RRB vom 20. Juni 2017, in Kraft getreten am 1. August 2017 (Amtsblatt 2017, S. 1015).
 5) Fassung gemäss RRB vom 18. August 2020, in Kraft getreten am
 1. August 2020 (Amtsblatt 2020, S. 1367).
+6) Eingefügt durch RRB vom 8. Dezember 2020, in Kraft getreten am
+1. Januar 2021 (Amtsblatt 2020, S. 2163); gilt für Kinder, welche nach
+dem 31. Dezember 2020 geboren werden.
 
 14
 
