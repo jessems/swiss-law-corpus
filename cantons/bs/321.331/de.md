@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-21"
-source: "https://www.lexfind.ch/tolv/192397/de"
+version: "2021-01-04"
+source: "https://www.lexfind.ch/tolv/193485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Covid-19 zusätzliche Massnahmen: Verordnung
 Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur
 Bekämpfung der Covid-19-Epidemie
 (Covid-19-Verordnung zusätzliche Massnahmen)
-Vom 3. November 2020 (Stand 21. Dezember 2020)
+Vom 3. November 2020 (Stand 4. Januar 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten
 des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1), Art. 2 und 8 der Verordnung über
@@ -140,8 +140,8 @@ Maskenpflicht in Bildungseinrichtungen
 Auf Arealen und in Innenräumen von Bildungseinrichtungen sowie von Einrichtungen der Tagesstrukturen gilt für alle Personen eine Maskentragpflicht.
 2
 Davon ausgenommen sind:
-a)
-Schülerinnen und Schüler der Primarstufe sowie, in Unterrichts-, Förder- und Betreuungssituationen, deren Lehr-, Fach- und Betreuungspersonen;
+a) 19)
+Schülerinnen und Schüler der Primarstufe;
 b)
 Personen, die aus besonderen Gründen, insbesondere aus medizinischen, keine Gesichtsmaske tragen können.
 1
@@ -151,12 +151,12 @@ Personen, die aus besonderen Gründen, insbesondere aus medizinischen, keine Ges
 Strafbestimmung
 
 Wer als Betreiberin bzw. Betreiber oder Organisatorin bzw. Organisator die §§ 2 – 3b verletzt, wird
-gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft. 19)
+gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft. 20)
 1
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 4. November 2020 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
-der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. Oktober 2020 aufgehoben. § 3 gilt befristet bis zum 31. Dezember 2020. 20) § 4 gilt befristet bis zum 17. Januar 2021.
+der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. Oktober 2020 aufgehoben. § 3 gilt befristet bis zum 31. Dezember 2020. 21) § 4 gilt befristet bis zum 17. Januar 2021.
 
 14)
 15)
@@ -165,12 +165,14 @@ der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. Okto
 18)
 19)
 20)
+21)
 
 Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 22. Januar 2021 (RRB vom 15.12.2020, KB 19.12.2020)
 Fassung vom 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 22. Januar 2021 (RRB vom 15.12.2020, KB 19.12.2020)
 Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 22. Januar 2021 (RRB vom 15.12.2020, KB 19.12.2020)
 Fassung vom 15. Dezember 2020, in Kraft seit 21. Dezember 2020 und befristet bis 22. Januar 2021 (RRB vom 15.12.2020, KB 19.12.2020)
 Aufgehoben am 15. Dezember 2020, in Kraft seit 21. Dezember 2020 (KB 19.12.2020)
+Fassung vom 30. Dezember 2020, in Kraft seit 4. Januar 2021 und befristet bis 22. Januar 2021 (RRB vom 30.12.2020, KB 02.01.2021)
 Fassung vom 15. Dezember 2020, in Kraft seit 21. Dezember 2020 (KB 19.12.2020)
 Die Befristung wird neu bis 22. Januar 2021 festgelegt (RRB vom 15.12.2020, KB 19.12.2020)
 
