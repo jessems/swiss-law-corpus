@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.94"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Bars, Discos und Restaurants»)"
 lang: "fr"
-version: "2020-12-22"
-source: "https://www.lexfind.ch/tolv/192415/fr"
+version: "2021-01-04"
+source: "https://www.lexfind.ch/tolv/193457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33058"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Ordonnance d'exécution du plan cantonal de relance en vue
 de contrer les effets de la crise sanitaire et économique due
 au coronavirus («Bars, discothèques et restaurants»)
 (OPCR-Gastro COVID-19)
-du 24.11.2020 (version entrée en vigueur le 22.12.2020)
+du 24.11.2020 (version entrée en vigueur le 04.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi
@@ -169,7 +169,7 @@ ordonnance.
 2
 L'aide prévue par la présente ordonnance est exclue pour les établissements
 publics au sens de l'alinéa 1 du présent article:
-a) dont les propriétaires ou locataires-exploitants sont des collectivités publiques;
+a) dont les exploitants sont des collectivités publiques;
 b) qui ont déjà bénéficié d'une aide de 100 % sur la base de l'ordonnance
 du 14 avril 2020 sur les mesures économiques destinées à lutter contre
 les effets du coronavirus dans le domaine du tourisme (MET COVID19);
@@ -351,19 +351,23 @@ Adoption
 Elément touché
 
 24.11.2020
+14.12.2020
 22.12.2020
 
 Acte
+Art. 3 al. 2, a)
 Art. 4a
 
 Type de
 modification
 acte de base
+modifié
 introduit
 
 Entrée en
 vigueur
 24.11.2020
+04.01.2021
 22.12.2020
 
 Source (ROF depuis 2002)
@@ -371,28 +375,34 @@ Source (ROF depuis 2002)
 Entrée en
 vigueur
 24.11.2020
+04.01.2021
 22.12.2020
 
 Source (ROF depuis 2002)
 
 2020_162
+2020_181
 2020_188
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 3 al. 2, a)
 Art. 4a
 
 Type de
 modification
 acte de base
+modifié
 introduit
 
 Adoption
 24.11.2020
+14.12.2020
 22.12.2020
 
 9
 
 2020_162
+2020_181
 2020_188

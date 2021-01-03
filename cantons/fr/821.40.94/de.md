@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.94"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Bars, Discos und Restaurants»)"
 lang: "de"
-version: "2020-12-22"
-source: "https://www.lexfind.ch/tolv/192415/de"
+version: "2021-01-04"
+source: "https://www.lexfind.ch/tolv/193457/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33058"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsverordnung zum kantonalen
 Wiederankurbelungsplan zur Bewältigung der Gesundheitsund Wirtschaftskrise infolge des Coronavirus («Bars, Discos
 und Restaurants») (KWPV-Gastro-COVID-19)
-vom 24.11.2020 (Fassung in Kraft getreten am 22.12.2020)
+vom 24.11.2020 (Fassung in Kraft getreten am 04.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 25. September 2020 über die gesetzlichen
@@ -159,8 +159,7 @@ des Unterstützungszeitraums hinaus bestehen, damit die nötigen
 Kontrollen im Sinne von Artikel 6 durchgeführt werden können.
 2
 Keinen Beitrag gestützt auf diese Verordnung erhalten öffentliche Gaststätten im Sinne von Absatz 1:
-a) deren Eigentümer oder Mieter-Betreiber öffentliche Körperschaften
-sind;
+a) deren Betreiber öffentliche Körperschaften sind;
 b) die gestützt auf die Verordnung vom 14. April 2020 über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich (WMT-COVID-19) bereits einen Beitrag zu
 100 % erhalten haben;
 
@@ -338,39 +337,53 @@ COVID-19, Wiederankurbelungsplan – Bars, Discos und Restaurants – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 24.11.2020
+14.12.2020
 22.12.2020
 
 Berührtes Element
 Erlass
+Art. 3 Abs. 2, a)
 Art. 4a
 
 Änderungstyp
 Grunderlass
+geändert
 eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 24.11.2020
-2020_162
+04.01.2021
 22.12.2020
+
+Quelle (ASF seit 2002)
+2020_162
+2020_181
+2020_188
+
+Inkrafttreten
+24.11.2020
+04.01.2021
+22.12.2020
+
+Quelle (ASF seit 2002)
+2020_162
+2020_181
 2020_188
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 3 Abs. 2, a)
 Art. 4a
 
 Änderungstyp
 Grunderlass
+geändert
 eingefügt
 
 Beschluss
 24.11.2020
+14.12.2020
 22.12.2020
 
 9
-
-Inkrafttreten Quelle (ASF seit 2002)
-24.11.2020
-2020_162
-22.12.2020
-2020_188
