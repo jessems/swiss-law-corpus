@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordonnance du 29 avril 2015 sur la lutte contre les maladies transmissibles de l'homme (Ordonnance sur les épidémies, OEp)"
 short: "OEp"
 lang: "fr"
-version: "2020-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20201119/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20201119-fr-xml-1.xml"
+version: "2021-01-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20210104/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20210104-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la lutte contre les maladies transmissibles de l’homme
 
 (Ordonnance sur les épidémies, OEp)
 
-du 29 avril 2015 (Etat le 19 novembre 2020)
+du 29 avril 2015 (Etat le 4 janvier 2021)
 
 Le Conseil fédéral suisse,
 
@@ -215,7 +215,7 @@ L’OFSP fournit aux cantons qui le demandent un soutien dans l’exécution des
 L’OFSP peut effectuer lui-même des enquêtes épidémiologiques, notamment:
 
 - a. dans une situation particulière, en vue d’ordonner des mesures visée aux art. 33 à 38 et 40 LEp;
-- b. lorsque la coordination supracantonale des mesures de prévention et de lutte est nécessaire; ou
+- b. lorsque la coordination supracantonale des mesures de prévention et de lutte est nécessaire, ou
 - c. lorsque des mesures visant le transport international de personnes l’exigent.
 
 <sup>2</sup> Il informe les médecins cantonaux de ses enquêtes épidémiologiques, en particulier des résultats obtenus et des mesures prises.
@@ -300,7 +300,7 @@ L’OFSP peut confier certaines tâches visées à l’art. 23 aux laboratoires 
 
 Afin de réduire le risque de transmission de toutes les formes de la maladie de Creutzfeldt-Jakob, les hôpitaux et les cliniques sont tenus, avant chaque utilisation de dispositifs médicaux invasifs réutilisables devant être utilisés à l’état stérile, en particulier les instruments chirurgicaux, de:
 
-- a. les décontaminer et les désinfecter selon l’état des connaissances scientifiques et conformément aux instructions du fabricant; et de
+- a. les décontaminer et les désinfecter selon l’état des connaissances scientifiques et conformément aux instructions du fabricant, et de
 - b. les stériliser à 134 ºC sous pression de vapeur saturée durant 18 minutes.
 
 <sup>2</sup> Les dispositifs médicaux qui, selon les données du fabricant, peuvent être endommagés par la procédure de stérilisation, ne pourront pas être réutilisés s’ils peuvent être remplacés par des dispositifs médicaux comparables qui résistent à cette procédure.
@@ -315,7 +315,7 @@ Toute transplantation hétérologue de dure-mère d’origine humaine est interd
 
 Quiconque exploite une entreprise qui propose des prestations sexuelles contre rémunération ou organise des manifestations au cours desquelles des contacts sexuels sont proposés ou rendus possibles est tenu de mettre à disposition gratuitement, pour prévenir la transmission du VIH/sida et d’autres maladies sexuellement transmissibles:
 
-- a. du matériel d’information approprié; et
+- a. du matériel d’information approprié, et
 - b. des préservatifs et des lubrifiants solubles à l’eau.
 
 ###### Art. 28 Mesures de prévention dans les écoles et les structures d’accueil pour enfants
@@ -469,7 +469,7 @@ Les médecins qui administrent le vaccin contre la fièvre jaune doivent posséd
 
 L’autorisation est accordée à tout médecin qui:
 
-- a. est titulaire d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la loi du 23 juin 2006 sur les professions médicales (LPMéd)[^6]; et
+- a. est titulaire d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la loi du 23 juin 2006 sur les professions médicales (LPMéd)[^6], et
 - b. possède un titre postgrade fédéral ou un titre postgrade étranger reconnu en médecine tropicale et médecine des voyages selon la LPMéd.
 
 ###### Art. 43 Exception
@@ -477,7 +477,7 @@ L’autorisation est accordée à tout médecin qui:
 Afin d’assurer une disponibilité régionale suffisante de la vaccination contre la fièvre jaune, l’OFSP peut également accorder une autorisation à des médecins qui:
 
 - a. ont suivi une formation en médecine tropicale de trois mois au moins et qui possèdent un diplôme correspondant;
-- b. peuvent se prévaloir d’une expérience professionnelle d’une année au moins dans un service reconnu par la Société Suisse de Médecine Tropicale et de Médecine des Voyages FMH, dont au moins six mois dans un centre de vaccinations pour voyageurs; et
+- b. peuvent se prévaloir d’une expérience professionnelle d’une année au moins dans un service reconnu par la Société Suisse de Médecine Tropicale et de Médecine des Voyages FMH, dont au moins six mois dans un centre de vaccinations pour voyageurs, et
 - c. peuvent attester d’une participation régulière à des formations continues en médecine tropicale et en médecine des voyages reconnues par la Société Suisse de Médecine Tropicale et de Médecine des Voyages FMH.
 
 ###### Art. 44 Demande d’autorisation ou de renouvellement de l’autorisation
@@ -669,6 +669,45 @@ En particulier, les personnes suivantes peuvent être considérées en priorité
 
 <sup>2</sup> Les cantons assument les coûts de redistribution à l’intérieur de leur territoire.
 
+###### Art. 64a et 64b[^11]
+
+###### Art. 64c[^12] Prise en charge des coûts des vaccinations contre le COVID-19 pour les personnes sans assurance-maladie selon la LAMal ou la LAM
+
+<sup>1</sup>
+
+La Confédération prend en charge les coûts des vaccinations contre le COVID-19 qui sont effectuées pour les personnes qui:
+
+- a. ont leur domicile ou leur résidence habituelle en Suisse;
+- b. exercent une activité lucrative en tant que frontaliers en Suisse et qui sont exposées à des microorganismes en raison de leur activité professionnelle.
+
+<sup>2</sup>
+
+Elle ne prend en charge les coûts visés à l’al. 1 que pour les personnes:
+
+- a. qui ne sont assurées contre les maladies ni conformément à l’art. 3 LAMal[^13], ni conformément à la LAM[^14], et
+- b. qui font partie d’un groupe cible au sens de la stratégie de vaccination adoptée le 16 décembre 2020[^15] par la CFV et l’OFSP.
+
+<sup>3</sup>
+
+Elle prend en charge les coûts uniquement si les fournisseurs de prestations:
+
+- a. sont mandatés par le canton pour effectuer les vaccinations contre le COVID-19, et
+- b. remplissent les exigences du canton concernant l’utilisation du logiciel indiqué pour la prise de rendez-vous, la saisie des données, la documentation et l’élaboration du rapport en vue du monitorage de la vaccination.
+
+<sup>4</sup> Elle prend en charge un forfait de 14 fr. 50 par vaccination effectuée au titre de l’al. 1.
+
+<sup>5</sup>
+
+Le montant visé à l’al. 4 couvre l’ensemble des prestations liées à la vaccination, à savoir:
+
+- a. l’administration du vaccin;
+- b. le contrôle du statut vaccinal et l’anamnèse vaccinale;
+- c. le contrôle des contre-indications;
+- d. la documentation;
+- e. la délivrance de l’attestation de vaccination.
+
+<sup>6</sup> Les fournisseurs de prestations ne peuvent facturer aux personnes vaccinées d’autres frais en lien avec la vaccination.
+
 ## Section 3 Transport de marchandises
 
 ###### Art. 65
@@ -729,7 +768,7 @@ En cas de risque particulier pour la santé publique, l’autorité cantonale co
 
 <sup>1</sup> Le transport de cadavres de l’étranger en Suisse ou via la Suisse a lieu conformément aux conventions internationales sur le transport des cadavres auxquelles la Suisse a adhéré.
 
-<sup>2</sup> Les art. 1 à 11 de l’Arrangement international du 10 février 1937 concernant le transport des corps[^11] sont applicables aux transports de cadavres en provenance de pays avec lesquels la Suisse n’a pas conclu de convention selon l’al. 1. Dans ces cas, le laissez-passer pour cadavre prescrit par l’art. 1 de cet arrangement et établi par l’autorité compétente du pays de départ doit être visé par la représentation diplomatique ou consulaire suisse dans ce pays; il peut également être établi par cette dernière.
+<sup>2</sup> Les art. 1 à 11 de l’Arrangement international du 10 février 1937 concernant le transport des corps[^16] sont applicables aux transports de cadavres en provenance de pays avec lesquels la Suisse n’a pas conclu de convention selon l’al. 1. Dans ces cas, le laissez-passer pour cadavre prescrit par l’art. 1 de cet arrangement et établi par l’autorité compétente du pays de départ doit être visé par la représentation diplomatique ou consulaire suisse dans ce pays; il peut également être établi par cette dernière.
 
 ###### Art. 72 Transport de cadavres vers l’étranger
 
@@ -778,7 +817,7 @@ La requête doit être accompagnée des pièces suivantes:
 
 Toute personne qui exerce la charge de médecin cantonal dans le cadre des tâches prévues par la loi sur les épidémies doit disposer:
 
-- a. d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la LPMéd[^12]; et
+- a. d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la LPMéd[^17], et
 - b. d’un titre postgrade fédéral, d’un titre postgrade étranger reconnu selon la LPMéd ou d’une formation postgrade équivalente.
 
 ###### Art. 78 Obligations
@@ -906,7 +945,7 @@ Le système d’information se compose:
 - a. du système «déclarations»;
 - b. du module «gestion des contacts».
 
-<sup>2</sup> Le module «gestion des contacts» est un module autonome intégré dans le système d’information et de conduite du Service sanitaire coordonné visé à l’art. 35 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^13].
+<sup>2</sup> Le module «gestion des contacts» est un module autonome intégré dans le système d’information et de conduite du Service sanitaire coordonné visé à l’art. 35 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^18].
 
 <sup>3</sup> Le système «déclarations» contient les données relatives aux observations soumises à déclaration.
 
@@ -956,7 +995,7 @@ La saisie des données selon l’al. 1 s’effectue uniquement si les conditions
 Les personnes suivantes ont accès au système «déclarations» lorsque cela est nécessaire à l’accomplissement de leurs tâches selon la LEp:
 
 - a. collaborateurs de la division Maladies transmissibles de l’OFSP;
-- a<sup>bis</sup>.[^14] accès en ligne, uniquement pour les déclarations concernant le coronavirus Sars-CoV-2 et uniquement en vue de générer le code d’autorisation: collaborateurs de la ligne d’information visée à l’art. 7, al. 1, let. c, de l’ordonnance du 24 juin 2020 sur le système de traçage de proximité pour le coronavirus Sars-CoV-2[^15];
+- a<sup>bis</sup>.[^19] accès en ligne, uniquement pour les déclarations concernant le coronavirus Sars-CoV-2 et uniquement en vue de générer le code d’autorisation: collaborateurs de la ligne d’information visée à l’art. 7, al. 1, let. c, de l’ordonnance du 24 juin 2020 sur le système de traçage de proximité pour le coronavirus Sars-CoV-2[^20];
 - b. accès en ligne: médecins cantonaux et collaborateurs des services des médecins cantonaux.
 
 <sup>2</sup> Les personnes bénéficiant d’une autorisation d’accès peuvent lire, saisir, muter et effacer des données dans le système «déclarations».
@@ -985,7 +1024,7 @@ Les personnes suivantes ont accès au module «gestion des contacts» lorsque ce
 
 ###### Art. 96 Sécurité des données
 
-La sauvegarde de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^16].
+La sauvegarde de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^21].
 
 ###### Art. 97 Journalisation
 
@@ -1057,7 +1096,7 @@ Les cantons veillent au respect des dispositions suivantes:
 
 <sup>1</sup> Les autorités d’exécution cantonales et fédérales collaborent dans la mesure de leurs compétences respectives, en particulier dans les domaines suivants: la préparation, l’information, le dépistage et la surveillance des maladies, les mesures visant le transport international de personnes et la coopération internationale.
 
-<sup>2</sup> La Confédération et les cantons prennent les dispositions organisationnelles nécessaires pour que la Suisse se conforme aux engagements internationaux découlant du RSI[^17].
+<sup>2</sup> La Confédération et les cantons prennent les dispositions organisationnelles nécessaires pour que la Suisse se conforme aux engagements internationaux découlant du RSI[^22].
 
 ###### Art. 104 Rapports
 
@@ -1096,15 +1135,15 @@ L’OFSP collabore avec les autorités fédérales et cantonales compétentes po
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)[^18];
-- 2. ordonnance du 27 avril 2005 sur la pandémie d’influenza[^19];
-- 3. ordonnance du 17 juin 1974 sur le Service sanitaire de frontière[^20];
-- 4. ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le Service sanitaire de frontière[^21];
-- 5. ordonnance du DFI du 15 décembre 2003 sur la prévention de l’introduction de nouvelles maladies infectieuses émergentes[^22];
-- 6. ordonnance du 22 décembre 1976 sur les vaccinations gratuites[^23];
-- 7. ordonnance du 13 janvier 1999 sur la déclaration[^24];
-- 8. ordonnance du 2 décembre 1985 sur l’octroi de subventions pour la lutte contre les maladies[^25];
-- 9. ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger[^26].
+- 1. ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)[^23];
+- 2. ordonnance du 27 avril 2005 sur la pandémie d’influenza[^24];
+- 3. ordonnance du 17 juin 1974 sur le Service sanitaire de frontière[^25];
+- 4. ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le Service sanitaire de frontière[^26];
+- 5. ordonnance du DFI du 15 décembre 2003 sur la prévention de l’introduction de nouvelles maladies infectieuses émergentes[^27];
+- 6. ordonnance du 22 décembre 1976 sur les vaccinations gratuites[^28];
+- 7. ordonnance du 13 janvier 1999 sur la déclaration[^29];
+- 8. ordonnance du 2 décembre 1985 sur l’octroi de subventions pour la lutte contre les maladies[^30];
+- 9. ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger[^31].
 
 ###### Art. 108 Dispositions transitoires
 
@@ -1126,19 +1165,24 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2016.
 [^8]: RS 0.818.103
 [^9]: RS 0.818.103
 [^10]: RS 0.818.103
-[^11]: RS 0.818.61
-[^12]: RS 811.11
-[^13]: RS 510.911
-[^14]: Introduite par le ch. III de l’O du 18 nov. 2020, en vigueur du 19 nov. 2020 au 30 juin 2022 (RO 2020 4733).
-[^15]: RS 818.101.25
-[^16]: RS 235.11
-[^17]: RS 0.818.103
-[^18]: [RO 2002 3902]
-[^19]: [RO 2005 2137, 2007 2941, 2011 5227 ch. I 2.9]
-[^20]: [RO 1974 1102, 2003 4837]
-[^21]: [RO 2005 6643]
-[^22]: [RO 2003 4839, 2009 2805]
-[^23]: [RO 1976 2820]
-[^24]: [RO 1999 1092, 2001 3294 ch. II 12, 2003 4841, 2013 3041 ch. I 10]
-[^25]: [RO 1985 1997, 2006 4705 ch. II 83]
-[^26]: [RO 1974 1106, 1991 370 annexe ch. 12, 2007 1469 annexe 4 ch. 48]
+[^11]: Entrent en vigueur le 1er fév. 2021 (RO 2021 53).
+[^12]: Introduit par le ch. I de l’O du 3 fév. 2021, en vigueur du 4 janv. 2021 au 31 déc. 2021 (RO 2021 66).
+[^13]: RS 832.10
+[^14]: RS 833.1
+[^15]: Consultable sous www.ofsp.admin.ch > Maladies> Maladies infectieuses : Flambées, épidémies, pandémies > Flambées et épidémies actuelles > Coronavirus > Informations pour les professionnels de la santé > Vaccination contre le COVID-19 > Stratégie de vaccination relative au COVID-19
+[^16]: RS 0.818.61
+[^17]: RS 811.11
+[^18]: RS 510.911
+[^19]: Introduite par le ch. III de l’O du 18 nov. 2020, en vigueur du 19 nov. 2020 au 30 juin 2022 (RO 2020 4733).
+[^20]: RS 818.101.25
+[^21]: RS 235.11
+[^22]: RS 0.818.103
+[^23]: [RO 2002 3902]
+[^24]: [RO 2005 2137, 2007 2941, 2011 5227 ch. I 2.9]
+[^25]: [RO 1974 1102, 2003 4837]
+[^26]: [RO 2005 6643]
+[^27]: [RO 2003 4839, 2009 2805]
+[^28]: [RO 1976 2820]
+[^29]: [RO 1999 1092, 2001 3294 ch. II 12, 2003 4841, 2013 3041 ch. I 10]
+[^30]: [RO 1985 1997, 2006 4705 ch. II 83]
+[^31]: [RO 1974 1106, 1991 370 annexe ch. 12, 2007 1469 annexe 4 ch. 48]
