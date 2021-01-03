@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-21"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5093/show_as_json"
+version: "2021-01-04"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5146/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 3. November 2020 (Stand 21. Dezember 2020)
+Vom 3. November 2020 (Stand 4. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -71,7 +71,7 @@ beschliesst:
 
 <sup>2</sup> Davon ausgenommen sind:
 
-- a) Schülerinnen und Schüler der Primarstufe sowie, in Unterrichts-, Förder- und Betreuungssituationen, deren Lehr-, Fach- und Betreuungspersonen;
+- a) \* Schülerinnen und Schüler der Primarstufe;
 - b) Personen, die aus besonderen Gründen, insbesondere aus medizinischen, keine Gesichtsmaske tragen können.
 
 ###### § 5 Strafbestimmung
@@ -104,6 +104,7 @@ KB 04.11.2020
 | 15.12.2020 | 21.12.2020 | § 3b Abs. 1, lit. c) | geändert | KB 19.12.2020 |
 | 15.12.2020 | 21.12.2020 | § 3c | aufgehoben | KB 19.12.2020 |
 | 15.12.2020 | 21.12.2020 | § 5 Abs. 1 | geändert | KB 19.12.2020 |
+| 30.12.2020 | 04.01.2021 | § 4 Abs. 2, lit. a) | geändert | KB 02.01.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -124,6 +125,7 @@ KB 04.11.2020
 | § 3b | 15.12.2020 | 23.11.2020 | eingefügt | KB 19.12.2020 |
 | § 3b Abs. 1, lit. c) | 15.12.2020 | 21.12.2020 | geändert | KB 19.12.2020 |
 | § 3c | 15.12.2020 | 21.12.2020 | aufgehoben | KB 19.12.2020 |
+| § 4 Abs. 2, lit. a) | 30.12.2020 | 04.01.2021 | geändert | KB 02.01.2021 |
 | § 5 Abs. 1 | 15.12.2020 | 21.12.2020 | geändert | KB 19.12.2020 |
 
 [^1]: SR 818.101
