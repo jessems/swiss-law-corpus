@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.94"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Bars, Discos und Restaurants»)"
 lang: "fr"
-version: "2020-12-22"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.94/versions/6709/show_as_json"
+version: "2021-01-04"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.94/versions/6710/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance d'exécution du plan cantonal de relance en vue de contrer les effets
 
 (OPCR-Gastro COVID-19)
 
-du 24.11.2020 (version entrée en vigueur le 22.12.2020)
+du 24.11.2020 (version entrée en vigueur le 04.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -83,7 +83,7 @@ Arrête:
 
 <sup>2</sup> L'aide prévue par la présente ordonnance est exclue pour les établissements publics au sens de l'alinéa 1 du présent article:
 
-- a) dont les propriétaires ou locataires-exploitants sont des collectivités publiques;
+- a) dont les exploitants sont des collectivités publiques;
 - b) qui ont déjà bénéficié d'une aide de 100 % sur la base de l'ordonnance du 14 avril 2020 sur les mesures économiques destinées à lutter contre les effets du coronavirus dans le domaine du tourisme (MET COVID-19);
 - c) qui ont bénéficié ou bénéficient d'une aide sur la base de l'ordonnance du 16 novembre 2020 sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien aux cas de rigueur (OMECR COVID-19).
 
@@ -177,6 +177,7 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 24.11.2020 | Acte | acte de base | 24.11.2020 | 2020_162 |
+| 14.12.2020 | Art. 3 al. 2, a) | modifié | 04.01.2021 | 2020_181 |
 | 22.12.2020 | Art. 4a | introduit | 22.12.2020 | 2020_188 |
 
 # Tableau des modifications – Par article
@@ -184,4 +185,5 @@ Arrête:
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 24.11.2020 | 24.11.2020 | 2020_162 |
+| Art. 3 al. 2, a) | modifié | 14.12.2020 | 04.01.2021 | 2020_181 |
 | Art. 4a | introduit | 22.12.2020 | 22.12.2020 | 2020_188 |

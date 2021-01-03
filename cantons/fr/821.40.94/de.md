@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.94"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Bars, Discos und Restaurants»)"
 lang: "de"
-version: "2020-12-22"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.94/versions/6709/show_as_json"
+version: "2021-01-04"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.94/versions/6710/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung de
 
 (KWPV-Gastro-COVID-19)
 
-vom 24.11.2020 (Fassung in Kraft getreten am 22.12.2020)
+vom 24.11.2020 (Fassung in Kraft getreten am 04.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -83,7 +83,7 @@ beschliesst:
 
 <sup>2</sup> Keinen Beitrag gestützt auf diese Verordnung erhalten öffentliche Gaststätten im Sinne von Absatz 1:
 
-- a) deren Eigentümer oder Mieter-Betreiber öffentliche Körperschaften sind;
+- a) deren Betreiber öffentliche Körperschaften sind;
 - b) die gestützt auf die Verordnung vom 14. April 2020 über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich (WMT-COVID-19) bereits einen Beitrag zu 100 % erhalten haben;
 - c) die gestützt auf die Verordnung vom 16. November 2020 über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle (WMHV-COVID-19) einen Beitrag erhalten oder erhalten haben.
 
@@ -177,6 +177,7 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 24.11.2020 | Erlass | Grunderlass | 24.11.2020 | 2020_162 |
+| 14.12.2020 | Art. 3 Abs. 2, a) | geändert | 04.01.2021 | 2020_181 |
 | 22.12.2020 | Art. 4a | eingefügt | 22.12.2020 | 2020_188 |
 
 # Änderungstabelle – Nach Artikel
@@ -184,4 +185,5 @@ beschliesst:
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 24.11.2020 | 24.11.2020 | 2020_162 |
+| Art. 3 Abs. 2, a) | geändert | 14.12.2020 | 04.01.2021 | 2020_181 |
 | Art. 4a | eingefügt | 22.12.2020 | 22.12.2020 | 2020_188 |
