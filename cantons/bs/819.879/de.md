@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "819.879"
 title: "Verordnung betreffend Unterstützungsprogramm insbesondere für Hotellerie und Gastronomie"
 lang: "de"
-version: "2020-12-09"
-source: "https://www.lexfind.ch/tolv/192432/de"
+version: "2021-01-06"
+source: "https://www.lexfind.ch/tolv/193581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33023"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Covid-19 Unterstützung Hotellerie Gastronomie: Verordnung
 Verordnung betreffend Unterstützungsprogramm insbesondere für
 Hotellerie und Gastronomie
 (COVID-19-Verordnung Unterstützung Hotellerie Gastronomie)
-Vom 27. Oktober 2020 (Stand 9. Dezember 2020)
+Vom 27. Oktober 2020 (Stand 6. Januar 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 4 Abs. 1 lit. d und § 5 des Gesetzes betreffend den Fonds zur Bekämpfung der
 Arbeitslosigkeit vom 6. Dezember 1995 1), unter Verweis auf seine Erläuterungen Nr. P201433,
@@ -97,6 +97,13 @@ mit dem Verkauf an Märkten erzielen und mehrwertsteuerpflichtig sind. 12)
 Beitragsberechtigt sind professionelle Kongressorganisationsunternehmen, welche regelmässig wissenschaftliche oder fachbezogene Veranstaltungen mit mindestens 50 Teilnehmerinnen und Teilnehmern planen oder durchführen und mehrwertsteuerpflichtig sind. 13)
 10
 Beitragsberechtigt sind Messeunternehmen, Messebau- und Standbauunternehmen sowie Mediaund Eventtechnikunternehmen, die mindestens 80 % ihres Umsatzes im Ausstellungs- und Veranstaltungsbereich erzielen und mehrwertsteuerpflichtig sind. 14)
+11
+Beitragsberechtigt sind Unternehmen, die einen überwiegenden Teil des Umsatzes aus dem Verkauf
+ihrer Produktion an Gastronomie- oder Hotelbetriebe in Basel-Stadt erzielen und mehrwertsteuerpflichtig sind. Ebenfalls beitragsberechtigt sind Unternehmen, welche Dienstleistungen anbieten, die
+nur unter Einsatz ortsfester Maschinen oder Anlagen erfolgen können (wie namentlich Wäschereibetriebe), sofern sie einen überwiegenden Teil ihres Umsatzes aus Leistungen an Gastronomie- oder Hotelbetriebe in Basel-Stadt erzielen und mehrwertsteuerpflichtig sind. 15)
+12
+Beitragsberechtigt sind Unternehmen, die Einrichtungen zur Durchführung von Freizeitaktivitäten
+(wie beispielsweise Fitnessstudios, Tanzstudios, Kletterhallen, Escaperooms etc.) betreiben und mehrwertsteuerpflichtig sind. 16)
 6
 
 § 3
@@ -121,17 +128,6 @@ schliessen die Kurzarbeitsentschädigungen, die Entschädigung des Erwerbsausfal
 auf die Verordnung zur Gewährung von Krediten und Solidarbürgschaften infolge des Coronavirus
 (COVID-19-Solidarbürgschaftsverordnung, Covid-19-SBüV) vom 25. März 2020 gewährten Kredite
 sowie die Beiträge an Vermieterinnen und Vermieter von Geschäftsräumlichkeiten (DreidrittelModell) nicht mit ein.
-3
-Der Anspruch auf Ausrichtung eines Beitrags ist an die Bedingung geknüpft, dass das Unternehmen
-per 15. März 2020 seinen Verpflichtungen gegenüber der öffentlichen Hand (insbesondere Mehrwert-,
-Gewinn- und Kapitalsteuern), den Sozialversicherungen sowie seinen Arbeitnehmerinnen und Arbeitnehmern nachgekommen ist, seine Zahlungsverpflichtungen auch gegenüber Privaten erfüllt hat und
-es sich zudem nicht in einem Konkurs- oder Nachlassverfahren oder in Liquidation befindet. 15)
-4
-Der Anspruch auf Ausrichtung eines Beitrags besteht unter dem Vorbehalt, dass das Unternehmen
-während den drei folgenden Monaten ab Datum der Gesuchstellung bezüglich Auszahlung der kantonalen Beiträge Arbeitnehmerinnen und Arbeitnehmern aus wirtschaftlichen Gründen weder kündigt
-noch zu schlechteren Konditionen weiterbeschäftigt.
-5
-Die Überprüfung der Voraussetzungen erfolgt auf der Grundlage eines Reglements, welches vom Regierungsrat genehmigt wird.
 1
 
 10)
@@ -140,51 +136,65 @@ Die Überprüfung der Voraussetzungen erfolgt auf der Grundlage eines Reglements
 13)
 14)
 15)
+16)
 
 Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Eingefügt am 8. Dezember 2020, in Kraft seit 9. Dezember 2020 (KB 12.12.2020)
 Eingefügt am 8. Dezember 2020, in Kraft seit 9. Dezember 2020 (KB 12.12.2020)
-Fassung vom 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
+Eingefügt am 5. Januar 2021, in Kraft seit 6. Januar 2021 (KB 06.01.2021)
+Eingefügt am 5. Januar 2021, in Kraft seit 6. Januar 2021 (KB 06.01.2021)
 
 2
 
 Covid-19 Unterstützung Hotellerie Gastronomie: Verordnung
 
-§ 5
-
 819.879
+
+Der Anspruch auf Ausrichtung eines Beitrags ist an die Bedingung geknüpft, dass das Unternehmen
+per 15. März 2020 seinen Verpflichtungen gegenüber der öffentlichen Hand (insbesondere Mehrwert-,
+Gewinn- und Kapitalsteuern), den Sozialversicherungen sowie seinen Arbeitnehmerinnen und Arbeitnehmern nachgekommen ist, seine Zahlungsverpflichtungen auch gegenüber Privaten erfüllt hat und
+es sich zudem nicht in einem Konkurs- oder Nachlassverfahren oder in Liquidation befindet. 17)
+4
+Der Anspruch auf Ausrichtung eines Beitrags besteht unter dem Vorbehalt, dass das Unternehmen
+während den drei folgenden Monaten ab Datum der Gesuchstellung bezüglich Auszahlung der kantonalen Beiträge Arbeitnehmerinnen und Arbeitnehmern aus wirtschaftlichen Gründen weder kündigt
+noch zu schlechteren Konditionen weiterbeschäftigt.
+5
+Die Überprüfung der Voraussetzungen erfolgt auf der Grundlage eines Reglements, welches vom Regierungsrat genehmigt wird.
+3
+
+§ 5
 
 Berechnung und Umfang des Anspruchs
 
 Der Unterstützungsbeitrag wird anhand der Lohnsumme des Jahres 2019 gemäss Bundesgesetz über
 die Unfallversicherung (UVG) vom 20. März 1981 berechnet. Bei Betrieben, die in verschiedenen
 Sparten tätig sind (z.B. Detailhandelsbetriebe mit Restauration, Busunternehmen) wird nur auf die
-UVG-Lohnsumme 2019 von Mitarbeiterinnen und Mitarbeitern abgestellt, die mehrheitlich in der beitragsberechtigten Sparte tätig sind. 16)
+UVG-Lohnsumme 2019 von Mitarbeiterinnen und Mitarbeitern abgestellt, die mehrheitlich in der beitragsberechtigten Sparte tätig sind. 18)
 2
-Pro beitragsberechtigtem Betrieb wird ein Basisbeitrag von 2.3 % der UVG-Lohnsumme 2019 ausbezahlt, mindestens jedoch Fr. 3’000. 17)
+Pro beitragsberechtigtem Betrieb wird ein Basisbeitrag von 2.3 % der UVG-Lohnsumme 2019 ausbezahlt, mindestens jedoch Fr. 3’000. 19)
 3
-Beherbergungsbetriebe erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.8 % der UVG-Lohnsumme 2019. 18)
+Beherbergungsbetriebe erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.8 % der UVG-Lohnsumme 2019. 20)
 4
 Saalbetriebe erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.6 % der UVG-Lohnsumme
 2019. Als Saalbetriebe gelten Restaurationsbetriebe, die über vom Restaurationsbetrieb getrennte Flächen von Mindestens 100 m² verfügen, welche regelmässig für Bankette oder Tagungen verwendet
-werden. 19)
+werden. 21)
 5
 Unterhaltungsbetriebe erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.2 % der UVG-Lohnsumme 2019. Als Unterhaltungsbetriebe gelten Restaurationsbetriebe, die gemeinhin als Bar, Dancing
 oder Club bezeichnet werden, typischerweise stark getränkegeprägt sind und den Schwerpunkt ihres
-Geschäfts am Abend und in der Nacht haben. 20)
+Geschäfts am Abend und in der Nacht haben. 22)
 6
 Veranstalterinnen und Veranstalter von Busreisen erhalten zusätzlich zum Basisbeitrag eine Zulage
-von 1.6 % der UVG-Lohnsumme 2019. 21)
+von 1.6 % der UVG-Lohnsumme 2019. 23)
 7
 Schaustellerinnen und Schausteller erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.6 % der
-UVG-Lohnsumme 2019. 22)
+UVG-Lohnsumme 2019. 24)
 8
-Messeunternehmen, Messebau- und Standbauunternehmen sowie Media- und Eventtechnikunternehmen erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.8 % der UVG-Lohnsumme 2019. 23)
+Messeunternehmen, Messebau- und Standbauunternehmen sowie Media- und Eventtechnikunternehmen erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.8 % der UVG-Lohnsumme 2019. 25)
 1
 
-§ 5a 24)
+§ 5a 26)
 
 Zweite Ausschüttung
 
@@ -194,27 +204,6 @@ Verhältnis der bereits ausbezahlten Beiträge an die berechtigten Betriebe ausg
 nicht zu einer Überkompensation kommen.
 1
 
-§ 6
-
-Ergänzung zu Unterstützungsleistungen des Bundes
-
-Sind die bundesrechtlichen Unterstützungsvoraussetzungen für einen Härtefall-Beitrag gemäss
-Art. 12 des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur
-Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September 2020 erfüllt, meldet das
-zuständige Departement dem Bund alle bewilligten Unterstützungsbeiträge.
-2
-Diejenigen Betriebe, welche die in Abs. 1 genannten Voraussetzungen erfüllen, erhalten einen Zuschlag von 50 % der ausgerichteten kantonalen Unterstützungsleistung, sofern der Bund eine Beteiligung an den kantonalen Leistungen zusichert. 25)
-1
-
-§ 7
-
-Einreichen des Gesuchs
-
-Die Gesuchstellerin oder der Gesuchsteller reicht mit dem Gesuch auch die weiteren notwendigen
-Unterlagen ein.
-1
-
-16)
 17)
 18)
 19)
@@ -224,7 +213,9 @@ Unterlagen ein.
 23)
 24)
 25)
+26)
 
+Fassung vom 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Fassung vom 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Fassung vom 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Fassung vom 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
@@ -234,20 +225,38 @@ Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Eingefügt am 8. Dezember 2020, in Kraft seit 9. Dezember 2020 (KB 12.12.2020)
 Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
-Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 
 3
 
 Covid-19 Unterstützung Hotellerie Gastronomie: Verordnung
 
+§ 6
+
 819.879
 
+Ergänzung zu Unterstützungsleistungen des Bundes
+
+Sind die bundesrechtlichen Unterstützungsvoraussetzungen für einen Härtefall-Beitrag gemäss
+Art. 12 des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur
+Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September 2020 erfüllt, meldet das
+zuständige Departement dem Bund alle bewilligten Unterstützungsbeiträge.
+2
+Diejenigen Betriebe, welche die in Abs. 1 genannten Voraussetzungen erfüllen, erhalten einen Zuschlag von 50 % der ausgerichteten kantonalen Unterstützungsleistung, sofern der Bund eine Beteiligung an den kantonalen Leistungen zusichert. 27)
+1
+
+§ 7
+
+Einreichen des Gesuchs
+
+Die Gesuchstellerin oder der Gesuchsteller reicht mit dem Gesuch auch die weiteren notwendigen
+Unterlagen ein.
+2
 Die notwendigen Unterlagen werden in einem Reglement aufgeführt, welches vom Regierungsrat genehmigt wird.
 3
 Mit dem Gesuchformular ermächtigen die Gesuchstellerinnen und Gesuchsteller das zuständige Departement, sämtliche im Gesuch enthaltenen Daten mit anderen Behörden (Bund, Kanton) auszutauschen. Zu diesem Zweck entbinden sie diese von ihrem Amts-, Bank- und Steuergeheimnis im Zusammenhang mit der Bearbeitung dieser Daten.
 4
-Das Gesuch ist beim zuständigen Departement bis spätestens 31. März 2021 einzureichen. 26)
-2
+Das Gesuch ist beim zuständigen Departement bis spätestens 31. März 2021 einzureichen. 28)
+1
 
 § 8
 
@@ -264,7 +273,7 @@ Die Mitglieder des Fachgremiums unterzeichnen eine Vertraulichkeitserklärung, w
 Gesuche, die Gesuchstellerinnen und Gesuchsteller sowie die Entscheide über die Unterstützungsleis tungen Stillschweigen wahren.
 1
 
-§ 9 27)
+§ 9 29)
 
 Akontozahlungen
 
@@ -287,10 +296,11 @@ oder nur zu schlechteren Konditionen weiterbeschäftigt.
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 1. November 2020 in Kraft.
-
-26)
 27)
+28)
+29)
 
+Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Fassung vom 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Aufgehoben am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 
