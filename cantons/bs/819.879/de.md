@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "819.879"
 title: "Verordnung betreffend Unterstützungsprogramm insbesondere für Hotellerie und Gastronomie"
 lang: "de"
-version: "2020-12-09"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/819.879/versions/5108/show_as_json"
+version: "2021-01-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/819.879/versions/5150/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33023"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Unterstützungsprogramm insbesondere für Hotellerie und G
 
 (COVID-19-Verordnung Unterstützung Hotellerie Gastronomie)
 
-Vom 27. Oktober 2020 (Stand 9. Dezember 2020)
+Vom 27. Oktober 2020 (Stand 6. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -52,6 +52,10 @@ beschliesst:
 <sup>9</sup> Beitragsberechtigt sind professionelle Kongressorganisationsunternehmen, welche regelmässig wissenschaftliche oder fachbezogene Veranstaltungen mit mindestens 50 Teilnehmerinnen und Teilnehmern planen oder durchführen und mehrwertsteuerpflichtig sind. \*
 
 <sup>10</sup> Beitragsberechtigt sind Messeunternehmen, Messebau- und Standbauunternehmen sowie Media- und Eventtechnikunternehmen, die mindestens 80 % ihres Umsatzes im Ausstellungs- und Veranstaltungsbereich erzielen und mehrwertsteuerpflichtig sind. \*
+
+<sup>11</sup> Beitragsberechtigt sind Unternehmen, die einen überwiegenden Teil des Umsatzes aus dem Verkauf ihrer Produktion an Gastronomie- oder Hotelbetriebe in Basel-Stadt erzielen und mehrwertsteuerpflichtig sind. Ebenfalls beitragsberechtigt sind Unternehmen, welche Dienstleistungen anbieten, die nur unter Einsatz ortsfester Maschinen oder Anlagen erfolgen können (wie namentlich Wäschereibetriebe), sofern sie einen überwiegenden Teil ihres Umsatzes aus Leistungen an Gastronomie- oder Hotelbetriebe in Basel-Stadt erzielen und mehrwertsteuerpflichtig sind. \*
+
+<sup>12</sup> Beitragsberechtigt sind Unternehmen, die Einrichtungen zur Durchführung von Freizeitaktivitäten (wie beispielsweise Fitnessstudios, Tanzstudios, Kletterhallen, Escaperooms etc.) betreiben und mehrwertsteuerpflichtig sind. \*
 
 ###### § 3 Finanzierung
 
@@ -166,6 +170,8 @@ KB 31.10.2020
 | 08.12.2020 | 09.12.2020 | § 2 Abs. 9 | eingefügt | KB 12.12.2020 |
 | 08.12.2020 | 09.12.2020 | § 2 Abs. 10 | eingefügt | KB 12.12.2020 |
 | 08.12.2020 | 09.12.2020 | § 5 Abs. 8 | eingefügt | KB 12.12.2020 |
+| 05.01.2021 | 06.01.2021 | § 2 Abs. 11 | eingefügt | KB 06.01.2021 |
+| 05.01.2021 | 06.01.2021 | § 2 Abs. 12 | eingefügt | KB 06.01.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -185,6 +191,8 @@ KB 31.10.2020
 | § 2 Abs. 8 | 17.11.2020 | 01.11.2020 | eingefügt | KB 21.11.2020 |
 | § 2 Abs. 9 | 08.12.2020 | 09.12.2020 | eingefügt | KB 12.12.2020 |
 | § 2 Abs. 10 | 08.12.2020 | 09.12.2020 | eingefügt | KB 12.12.2020 |
+| § 2 Abs. 11 | 05.01.2021 | 06.01.2021 | eingefügt | KB 06.01.2021 |
+| § 2 Abs. 12 | 05.01.2021 | 06.01.2021 | eingefügt | KB 06.01.2021 |
 | § 4 Abs. 3 | 17.11.2020 | 01.11.2020 | geändert | KB 21.11.2020 |
 | § 5 Abs. 1 | 17.11.2020 | 01.11.2020 | geändert | KB 21.11.2020 |
 | § 5 Abs. 2 | 17.11.2020 | 01.11.2020 | geändert | KB 21.11.2020 |
