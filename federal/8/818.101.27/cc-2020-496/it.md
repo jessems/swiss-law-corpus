@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordinanza del 2 luglio 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2020-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201228/it/xml/fedlex-data-admin-ch-eli-cc-2020-496-20201228-it-xml-1.xml"
+version: "2021-01-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210107/it/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210107-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere il coronavirus <br>(COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 2 luglio 202 (Stato 28 dicembre 2020) (Stato 28 dicembre 2020)
+del 2 luglio 2020 (Stato 7 gennaio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -98,13 +98,11 @@ Allegato
 
 (art. 3 cpv. 2)
 
-# Elenco degli Stati e delle regioni con rischio elevato di contagio
+# Elenco degli Stati e delle regioni con rischio elevato di contagio[^14]
 
-## 1. Stati e regioni[^14]
+## 1. Stati e regioni
 
 Andorra
-
-Belize
 
 Croazia
 
@@ -134,7 +132,6 @@ Regioni in Germania:
 
 Regioni in Italia:
 
-- – Regione Friuli Venezia Giulia
 - – Regione Veneto
 
 ## 3. Stati e regioni secondo l’articolo 3 capoverso 1 lettera d

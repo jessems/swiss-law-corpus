@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2020-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201228/de/xml/fedlex-data-admin-ch-eli-cc-2020-496-20201228-de-xml-1.xml"
+version: "2021-01-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210107/de/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210107-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) i
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 2. Juli 2020 (Stand am 28. Dezember 2020)
+vom 2. Juli 2020 (Stand am 7. Januar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -98,13 +98,11 @@ Anhang
 
 (Art. 3 Abs. 2)
 
-# Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko
+# Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko[^14]
 
-## 1. Staaten und Gebiete[^14]
+## 1. Staaten und Gebiete
 
 Andorra
-
-Belize
 
 Georgien
 
@@ -134,7 +132,6 @@ Gebiete in Deutschland:
 
 Gebiete in Italien:
 
-- – Region Friaul / Julisch Venetien
 - – Region Venetien
 
 ## 3. Staaten und Gebiete nach Artikel 3 Absatz 1 Buchstabe d
