@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.3"
 title: "Directive concernant l’admission au secondaire 2 des élèves des écoles privées suisses et des élèves scolarisés à domicile"
 lang: "fr"
-version: "2019-03-22"
-source: "https://www.lexfind.ch/tolv/64889/fr"
+version: "2021-01-07"
+source: "https://www.lexfind.ch/tolv/200572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12536"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l’admission au secondaire 2 des élèves des
 écoles privées suisses et des élèves scolarisés à domicile
 
 État au
-22 mars 2019
+7 janvier 2021
 
 La conseillère d'État, cheffe du Département de l'éducation et de la famille,
 vu le règlement des études des lycées cantonaux (admission, promotion et
@@ -54,8 +54,8 @@ s’ils ou elles réussissent les examens d’admission.
 
 Inscription
 
-Art. 2 Les élèves s’inscrivent aux examens selon les modalités communiquées
-au plus tard au mois de mars précédant la rentrée scolaire visée.
+Art. 29) 1Les élèves s’inscrivent, dans le délai fixé, dans les filières de formation
+du secondaire 2 de leur choix.
 
 FO 2018 No 14
 1) RSN 411.110
@@ -66,14 +66,23 @@ FO 2018 No 14
 6) RSN 414.110.21
 7) RSN 414.110.22
 8) RSN 414.110.23
+9) Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet immédiat
 
 1
 
 410.131.3
+Les élèves sont convoqué-e-s à la session d’examen par l’école désignée pour
+son organisation.
+2
+
+Une taxe d’examen de 150 francs est perçue.
+
+3
+
 Âge limite
 
-Art. 3 Pour s’inscrire, les élèves doivent avoir moins de 18 ans le jour de la
-rentrée scolaire officielle.
+Art. 310) Pour pouvoir se présenter aux examens d’admission, les élèves
+doivent avoir moins de 18 ans le jour de la rentrée scolaire.
 
 Absence à la
 session d’examen
@@ -92,12 +101,15 @@ années suivantes.
 
 Décision
 
-Art. 6 1Les résultats sont transmis aux candidat-e-s par l’école organisatrice
-désignée par le service.
-La décision se prononce sur la réussite ou l’échec dans les filières à plein temps
-dans lesquelles l’élève s’est inscrit-e.
+Art. 611) 1Les résultats ainsi que la décision concernant l’admission sont
+transmis par l’école dans laquelle les élèves se sont inscrit-e-s.
+L’examen est déclaré suffisant si :
+
 2
 
+a) la moyenne des notes obtenues, arrondie au 10ème, est égale ou supérieure
+à 4.0 ;
+b) et il n’y a pas plus de deux notes inférieures à 4.0.
 Admission à
 l’École d’arts
 appliqués
@@ -117,8 +129,8 @@ intégrée (MP1).
 
 Filières régulées
 
-Art. 8 1L’admission dans les filières régulées est conditionnée par d’autres
-exigences prévues dans le règlement de la filière.
+Art. 812) 1L’admission dans les filières régulées est conditionnée par des
+exigences supplémentaires prévues dans les règlements de filières.
 2
 
 Les élèves issus des écoles privées ou scolarisés à domicile sont également
@@ -127,19 +139,29 @@ soumis à ces exigences.
 
 Pour des raisons de calendrier, la procédure de régulation peut avoir lieu avant
 l’examen d’admission. L’élève doit s’y soumettre.
-Dispositions
-transitoires
+Disposition
+particulière et
+transitoire
 
-Art. 99) 1Pour les rentrées 2018-2019 et 2019-2020, les élèves des écoles
-privées ou scolarisés à domicile seront admis sur la base d’un dossier et
-considérés comme des élèves en situation provisoire. Ils doivent réunir les
-conditions de promotion à la fin du premier semestre. En cas de non-promotion,
-ils doivent quitter la filière.
-Pour les rentrées 2018-2019 et 2019-2020, les élèves de l’École Moderne sont
-admis sur la base de la liste fournie par la direction de l’École. Ils sont considérés
-comme élèves en situation provisoire pour 12 mois. En cas de non-promotion à
-la fin de la 1ère année, ils doivent quitter la filière.
+Art. 913) 1Le département peut convenir avec une école privée, par le biais
+d’une convention de collaboration, de modalités d’admission différentes pour
+
+10)
+
+Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet immédiat
+Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet immédiat
+12) Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet immédiat
+13) Teneur selon A du 22 mars 2019 (FO 2019 N° 13) avec effet immédiat et A du 7 janvier 2021
+(FO 2021 N° 2) avec effet immédiat
+11)
+
 2
+
+410.131.3
+tout ou partie des élèves fréquentant ladite école ; ces élèves sont alors soumises aux conditions fixées et admis-es avec un statut d’élève régulier-ère.
+2
+
+Abrogé.
 
 Entrée en vigueur
 
@@ -153,8 +175,5 @@ La présente directive entre en vigueur immédiatement.
 
 Elle sera publiée dans la Feuille officielle et insérée au Recueil de la législation
 neuchâteloise.
-9)
 
-2
-
-Teneur selon A du 22 mars 2019 (FO 2019 N° 13) avec effet immédiat
+3
