@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2020-12-22"
-source: "https://www.lexfind.ch/tolv/192438/fr"
+version: "2021-01-10"
+source: "https://www.lexfind.ch/tolv/213230/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -21,9 +21,9 @@ Le Gouvernement de la République et Canton du Jura,
 vu la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies
 transmissibles de l'homme (Loi sur les épidémies, LEp)1), en particulier les
 articles 6, alinéa 2, lettre b, et 40,
-vu l'ordonnance fédérale du 19 juin 2020 sur les mesures destinées à lutter
-contre l’épidémie de COVID-19 en situation particulière (Ordonnance COVID19 situation particulière)2),
-vu les articles 60 et 90, alinéa 2, de la Constitution cantonale3),
+vu l'ordonnance fédérale du 23 juin 2021 sur les mesures destinées à lutter
+contre l’épidémie de COVID-19 en situation particulière (Ordonnance COVID19 situation particulière)2),16)
+vu l’article 90, alinéa 2, de la Constitution cantonale3),16)
 vu l'article 5, alinéa 2, lettre e, de la loi du 13 décembre 2006 sur la protection
 de la population et la protection civile4),
 vu l'article 23 de la loi sanitaire du 14 décembre 19905),
@@ -39,11 +39,7 @@ Terminologie
 
 Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
 personnes s’appliquent indifféremment aux femmes et aux hommes.
-
-Etat de nécessité
-
-Art. 3 L’état de nécessité, au sens de l’article 60 de la Constitution cantonale 3),
-est décrété.
+Art. 317)
 
 Cellule de
 coordination et
@@ -55,6 +51,7 @@ responsabilité du Département de l'économie et de la santé.
 
 l'emploi, dont l'hygiéniste du travail, le Service de la santé publique, l'Office de
 la culture et l'Office des sports.
+
 1
 
 818.101.26
@@ -62,22 +59,21 @@ la culture et l'Office des sports.
 
 a)
 b)
-c)
-d)
-
-e)
 
 coordonner l'information donnée au public;
 renseigner les responsables de manifestations et d'établissements quant
 aux mesures de protection à mettre en œuvre;
-procéder à des contrôles;
-en cas de constat de non-respect des règles édictées par la Confédération
+c) procéder à des contrôles;
+d) en cas de constat de non-respect des règles édictées par la Confédération
 ou figurant dans la présente ordonnance, rédiger des rapports de
 dénonciation ou des rapports en vue de prendre des mesures appropriées,
 et prononcer des avertissements;
-fournir le soutien requis par les autorités cantonales mentionnées à
-l'article 5.
-
+e) fournir le soutien requis par les autorités cantonales mentionnées à
+l'article 5;
+12)
+f)
+instruire les demandes d'autorisation pour les grandes manifestations ainsi
+que pour les grandes foires spécialisées et tout public.
 4 Elle collabore étroitement avec la Police cantonale et les polices communales
 
 ainsi qu'avec les unités administratives concernées par les activités en
@@ -94,183 +90,185 @@ compétentes
 Art. 5 1 Les autorités cantonales compétentes au sens des dispositions
 suivantes de l'ordonnance fédérale sur les mesures destinées à lutter contre
 l’épidémie de COVID-19 en situation particulière2) sont définies comme il suit :
-a)
-b)
-c)
-
-article 5, alinéa 2 : Service de la santé publique;
-articles 7 et 8 : Gouvernement;
-article 9, alinéa 2 : Département de l'économie et de la santé.
-
+a) articles 22 et 23 : Gouvernement;
+b) articles 6, alinéa 5 (institutions médico-sociales dans le domaine de la
+santé), 16 à 18 (grandes manifestations dans des domaines autres que la
+culture et le sport ; grandes foires spécialisées et tout public), et 24,
+alinéa 3 : Département de l'économie et de la santé;
+c) article 6, alinéa 5 : (institutions médico-sociales dans le domaine de l’action
+sociale) : Département de l’intérieur;
+d) articles 16 et 17 : (grandes manifestations dans les domaines de la culture
+et du sport) : Département de la formation, de la culture et des sports;
+e) articles 7 à 9, et 11, alinéa 2 : Service de la santé publique.16)
 2 Pour le surplus, le Département de l’économie et de la santé est compétent
 
 pour prendre les autres décisions et délivrer les autorisations prévues par
 l’ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière2).
-Mesures
-cantonales
-supplémentaires
-a) Rassemblements dans
-l’espace public et
-manifestations
-privées
-
-Art. 6 1 Sous réserve des dispositions qui suivent, les rassemblements dans
-l’espace public (art. 3c, al. 1, de l’ordonnance COVID-19 situation particulière2))
-et les manifestations privées (art. 6, al. 2, de l’ordonnance COVID-19 situation
-particulière2)) réunissant plus de 5 personnes sont interdits. Cette interdiction
-ne concerne pas les ménages de plus de 5 personnes.
-2 La limite fixée à l’alinéa 1 est augmentée à 10 entre le 22 décembre 2020 et
-
-le 3 janvier 2021 inclus.
 
 2
 
 818.101.26
 
-b) Installations et
+Règles
+cantonales
+a) …
+
+Art. 620)21)23)26)
+
+b) Mesures
+concernant les
+écoles et les
 établissements
-accessibles au
-public
+de formation
 
-Art. 7 Les installations et les établissements accessibles au public au sens de
-l’article 5abis de l’ordonnance fédérale sur les mesures destinées à lutter contre
-l’épidémie de COVID-19 en situation particulière2) doivent demeurer fermés le
-2 janvier 2021.
+Art. 717)21) 1 Dans les espaces clos des écoles et des établissements de
+formation, y compris lors des leçons d’éducation physique et de chant, les
+élèves, les étudiants, le corps enseignant et les autres membres du personnel
+de ces écoles ou établissements de formation sont tenus de porter un masque
+facial lors d’activités présentielles.
+2 Les personnes suivantes sont exemptées de l’obligation prévue à l’alinéa 1 :
 
-c) Etablissements à
-caractère
-érotique
+a) les élèves des degrés 1H à 4H;30)
+b) les personnes pouvant attester qu’elles ne peuvent pas porter de masque
+facial pour des raisons particulières, principalement médicales; l’article 5,
+alinéa 1, lettre b, 2ème phrase, de l’ordonnance COVID-19 situation
+particulière2), s’applique à l’attestation médicale;
+c) les personnes exemptées de l’obligation de porter un masque facial en
+application de l’article 6, alinéa 2, lettre c, de l’ordonnance COVID-19
+situation particulière2).
+c) …
 
-Art. 8 Les établissements à caractère érotique sont fermés au public.
+Art. 817)21)26)
 
-d) Pratique du
-sport à titre privé
-par les enfants et
-les adolescents
-de moins de 16
-ans
+d) Grandes
+manifestations,
+grandes foires
+spécialisées et
+tout public
 
-Art. 9 En complément aux dispositions figurant dans l’ordonnance fédérale sur
-les mesures destinées à lutter contre l’épidémie de COVID-19 en situation
-particulière2) (6e, al. 1, lettre a), les règles suivantes s’appliquent à la pratique
-du sport à titre individuel, dans le cadre d'associations ou clubs sportifs ou de
-cours organisés, par les enfants et les adolescents :
-a) pour les enfants de moins de 12 ans, les groupes doivent être constitués
-d’au maximum 15 personnes, y compris les personnes chargées de
-l’encadrement;
-b) pour les adolescents dont l’âge est compris entre 12 et 15 ans :
-- les groupes doivent être constitués d’au maximum 15 personnes, y
-compris les personnes chargées de l’encadrement;
-- les sports de contact sont interdits;
-- une distance de 1,5 m est maintenue entre les participants; à défaut,
-ceux-ci portent un masque;
+Art. 99)12) Les demandes d’autorisation pour les grandes manifestations ainsi
+que pour les grandes foires spécialisées et tout public doivent être adressées
+à la cellule de coordination et de suivi dans un délai d’au moins 30 jours avant
+leur tenue.
 
-e) Utilisation des
-infrastructures
-sportives par les
-enfants et les
-adolescents de
-moins de 16 ans
+e) Mesures de
+Art. 109)18) 1 Sont soumis à des mesures particulières les établissements
+protection à
+hospitaliers publics et privés, les services publics ou privés d’aide ou de soins
+l’égard des
+personnes prises liés au maintien à domicile, les centres de jour, les appartements protégés, les
+en charge dans
+établissements médico-sociaux, les unités de vie de psychogériatrie, ainsi que
+des institutions
+les institutions sociales prenant en charge des personnes vulnérables.
+1. Institutions et
+personnes
+2 Sont soumis à des mesures particulières le personnel et les personnes
+concernées
 
-Art. 10 En complément aux dispositions figurant dans l’ordonnance fédérale
-sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation
-particulière2) (art. 5d, al. 2), les règles suivantes s’appliquent à l’utilisation
-d’infrastructures sportives par les enfants et les adolescents de moins de 16
-ans :
-a) un maximum de 15 personnes peut être accueilli simultanément dans le
-même espace ou local;
-b) les douches dans les vestiaires ne peuvent pas être utilisées;
-c) dans les vestiaires, le port du masque est obligatoire pour les personnes de
-plus de 12 ans (sous réserve des cas de dispense pour motifs médicaux) et
-la distance requise entre les personnes doit être respectée;
+externes intervenant dans les institutions visées à l’alinéa 1, qui sont en contact
+étroit avec les personnes prises en charge par lesdites institutions.
+Est considérée comme un contact étroit l’activité qui ne permet pas de
+conserver une distance de 1,50 m avec la personne prise en charge.
+3
 
 3
 
 818.101.26
 
-f) Activités
-d’enfants et
-d’adolescents de
-moins de 16 ans
-dans le domaine
-de la culture
+2. Mesures
+particulières
 
-Art. 11 En complément aux dispositions figurant dans l’ordonnance fédérale
-sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation
-particulière2) (art. 5d, al. 2, et 6f, al. 2, lettre a, chiffre 1), les règles suivantes
-s’appliquent aux activités dans le domaine de la culture :
+Art. 119)18) 1 Le personnel visé à l’article 10, alinéa 2, ne peut exercer son
+activité que s’il est titulaire d’un certificat COVID-19 valide au sens de
+l’ordonnance fédérale sur les certificats attestant la vaccination contre le
+COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du
+COVID-19 (ordonnance COVID-19 certificats)19) ou dispose d’un résultat
+négatif suite à un test de dépistage du COVID-19 de moins de 7 jours réalisé
+dans le cadre de tests à grande échelle dans les institutions ou en entreprise.
+2 L’institution doit s’assurer du respect de l’alinéa 1.
+3 L’institution peut tenir une liste du personnel qu’il convient de soumettre à un
 
-g) Dispositions
-particulières pour
-les écoles et
-établissements
-de formation
+test de dépistage du COVID-19.
+4 Si l’institution ne procède pas elle-même au test de dépistage, elle fait appel
 
-Art. 12 1 Dans le périmètre des écoles du secondaire I, les élèves, le corps
-enseignant et les autres membres du personnel de ces écoles sont tenus de
-porter un masque lors d’activités présentielles. Font exceptions :
+aux services d’un professionnel habilité à procéder aux dépistages et à émettre
+un certificat COVID-19.
+5 Si
 
-a) pour les enfants de moins de 12 ans, les groupes doivent être constitués d’au
-maximum 15 personnes, y compris les personnes chargées de l’encadrement;
-b) pour les adolescents dont l’âge est compris entre 12 et 15 ans :
-- les groupes doivent être constitués d’au maximum 15 personnes, y
-compris les personnes chargées de l’encadrement;
-- une distance de 1,5 m est maintenue entre les participants; à défaut,
-ceux-ci portent un masque.
+la procédure de test n’est pas réalisée sur site, l’institution libère les
+personnes concernées pour qu’elles effectuent leur test, pour autant qu’elles
+soient employées à plein temps et qu’elles n’aient pas pu obtenir de rendezvous en dehors des heures de travail.
+Tout manquement à l’obligation visée à l’alinéa 1 doit être signalé par
+l’institution au médecin cantonal.
+6
 
-a) les situations où le port du masque compliquerait considérablement
-l’enseignement;
-b) les personnes pouvant attester qu’elles ne peuvent pas porter de masque
-pour des raisons particulières, notamment médicales.
-2 Dans les écoles du secondaire I, les règles suivantes s’appliquent aux leçons
+7 Le département auquel est rattaché le Service de la santé publique précise,
 
-d’éducation physique :
-a) les leçons peuvent avoir lieu à l’intérieur;
-b) les sports de contact sont interdits;
-c) une distance de 1,5 m est maintenue entre les élèves; à défaut, ceux-ci
-portent un masque.
-3 Dans les écoles du secondaire II, les règles suivantes s’appliquent aux leçons
+par voie de directive, les modalités d’exécution nécessaires.
+3. Certificat
+COVID-19 pour
+les personnes
+externes
 
-d’éducation physique :
-a) les leçons peuvent avoir lieu à l’intérieur;
-b) les sports de contact sont interdits;
-c) une distance de 1,5 m est maintenue entre les étudiants;
-d) si les leçons ont lieu à l’intérieur, le port du masque est en outre obligatoire.
-h) Port
-obligatoire du
-masque
+Art. 128)18) 1 Les personnes externes visées par l’article 10, alinéa 2, doivent
+présenter à l’entrée d’une institution visée à l’article 10, alinéa 1, un certificat
+COVID-19 valide au sens de l’ordonnance COVID-19 certificats19), ainsi qu’une
+pièce d’identité.
+2 L’institution est responsable du contrôle de l’identité de la personne ainsi que
 
-Art. 13 1 Le port du masque est obligatoire en permanence sur les lieux de
-travail clos (y compris dans les véhicules), notamment dans les bureaux des
-administrations publiques et des entreprises privées.
+de la validité de son certificat au moyen des outils mis à disposition au sens de
+l’article 29 de l’ordonnance COVID-19 certificats19).
 
 4
 
 818.101.26
-Cette obligation ne s’applique pas pour les personnes pouvant attester
-qu’elles ne peuvent pas porter de masque pour des raisons particulières,
-notamment médicales, ainsi que pour les activités pour lesquelles le port d’un
-masque est impossible pour des raisons de sécurité ou à cause du type
-d’activité concernée, auquel cas la distanciation doit être respectée ou une
-paroi de séparation doit être installée.
-2
 
-3 Elle ne s’applique également pas aux personnes travaillant seules dans un
+4. Visiteurs
 
-local ou se déplaçant seules dans un véhicule.
-i) Engins
-pyrotechniques
-de divertissement
+Art. 137)18)22) 1 Les visiteurs dès 12 ans des institutions visées par l’article 10,
+alinéa 1, doivent disposer d’un certificat de vaccination ou de guérison et
+présenter une pièce d’identité. Dans les cas de rigueur (p. ex. situations de fin
+de vie), la direction de l’institution peut, sous sa propre responsabilité, autoriser
+l’accès à des visiteurs présentant uniquement un certificat COVID-19 valide au
+sens de l’ordonnance COVID-19 certificats19).28)
+Les institutions visées par l’article 10, alinéa 1, peuvent exiger que les
+visiteurs dès 12 ans disposent à la fois d’un certificat de vaccination ou de
+guérison ainsi que d’un certificat de test.29)
+1bis
 
-Art. 14 La vente d’engins pyrotechniques de divertissement est interdite.
+2 L’institution est responsable du contrôle de l’identité de la personne ainsi que
 
+de la validité de son certificat au moyen des outils mis à disposition au sens de
+l’article 29 de l’ordonnance COVID-19 certificats19).
+3 Le port du masque facial est obligatoire pour les visiteurs à partir de 6 ans.
+
+Les personnes pouvant attester qu’elles ne peuvent pas porter de masque
+facial pour des raisons particulières, notamment médicales, en sont exemptées.
+L’article 5, alinéa 1, lettre b, 2ème phrase, de l’ordonnance COVID-19 situation
+particulière2), s’applique à l’attestation médicale.
+f) Choix du
+certificat
+
+Art. 147)24) 1 Les établissements et les installations accessibles au public ainsi
+que les manifestations indiquent dans leur plan de protection s’ils entendent
+limiter l’accès aux personnes disposant d’un certificat de vaccination ou de
+guérison ou à celles disposant à la fois d’un certificat de vaccination ou de
+guérison et d’un certificat de test.27)
+2 Ils l’indiquent également de manière visible à l’entrée de leur établissement,
+
+installation ou manifestation.
 Abrogation
 
 Art. 15
 L’ordonnance du 25 novembre 2020 portant introduction de
 l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière est abrogée.
+
+5
+
+818.101.26
 
 Entrée en
 vigueur et durée
@@ -280,7 +278,10 @@ Art. 16 1 La présente ordonnance entre en vigueur le 22 décembre 2020.
 2 Sa durée de validité est liée à celle de l'ordonnance fédérale sur les mesures
 
 destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
-3 Les articles 6 à 13 déploient leurs effets jusqu’au 21 janvier 2021 à minuit.
+3 …25)
+4 Les articles 10 à 13 déploient leurs effets jusqu’au 31 mars 2022.18)
+5 Les articles 6, 7 et 13 déploient leurs effets jusqu’au 24 janvier 2022. 21)
+6 …26)
 
 Delémont, le 21 décembre 2020
 
@@ -289,20 +290,68 @@ REPUBLIQUE ET CANTON DU JURA
 La présidente : Nathalie Barthoulot
 La chancelière : Gladys Winkler Docourt
 
-5
-
-818.101.26
-
 1)
-2)
-3)
-4)
-5)
 
 RS 818.101
 RS 818.101.26
-RSJU 101
-RSJU 521.1
-RSJU 810.01
+3) RSJU 101
+4) RSJU 521.1
+5) RSJU 810.01
+6) Nouvelle teneur selon ch. I de l’ordonnance du 19 janvier 2021, en vigueur depuis le
+22 janvier 2021
+7) Abrogé par le ch. I de l’ordonnance du 19 janvier 2021, en vigueur depuis le 22 janvier 2021
+8) Cette disposition est caduque depuis le 3 juillet 2021
+9) Abrogé(e) par le ch. I de l’ordonnance du 25 février 2021, en vigueur depuis le 1er mars 2021
+10) Nouvelle teneur selon ch. I de l’ordonnance du 15 avril 2021, en vigueur depuis le 19 avril
+2021
+11) Introduit(e) par le ch. I de l’ordonnance du 15 avril 2021, en vigueur depuis le 19 avril 2021
+12) Introduit(e) par le ch. I de l’ordonnance du 28 mai 2021. Cette disposition entre en vigueur
+immédiatement.
+13) Nouvelle teneur selon ch. I de l’ordonnance du 28 mai 2021. Cette disposition entre en
+vigueur immédiatement.
+14) Nouvelle teneur selon ch. I de l’ordonnance du 28 mai 2021, en vigueur depuis le 31 mai
+2021
+15) Introduit par le ch. I de l’ordonnance du 28 mai 2021, en vigueur depuis le 31 mai 2021
+2)
 
 6
+
+818.101.26
+16) Nouvelle teneur selon ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin
+
+2021
+17) Abrogé par le ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin 2021
+18) Introduit par le ch. I de l’ordonnance du 17 août 2021, en vigueur depuis le 1 er septembre
+
+2021
+19) RS 818.102.2
+
+par le ch. I de l’ordonnance du 10 septembre 2021, en vigueur depuis le
+13 septembre 2021
+21) Introduit par le ch. I de l’ordonnance du 26 novembre 2021, en vigueur depuis le
+29 novembre 2021
+22) Nouvelle teneur selon ch. I de l’ordonnance du 26 novembre 2021, en vigueur depuis le
+29 novembre 2021
+23) Nouvelle teneur selon ch. I de l’ordonnance du 7 décembre 2021, en vigueur depuis le
+8 décembre 2021
+24) Introduit par le ch. I de l’ordonnance du 7 décembre 2021, en vigueur depuis le
+8 décembre 2021
+25) Abrogé par le ch. I de l’ordonnance du 7 décembre 2021, en vigueur depuis le
+8 décembre 2021
+26) Abrogé par le ch. I de l’ordonnance du 18 décembre 2021, en vigueur depuis le
+20 décembre 2021
+27) Nouvelle teneur selon ch. I de l’ordonnance du 18 décembre 2021, en vigueur depuis le
+20 décembre 2021
+28) Nouvelle teneur selon ch. I de l’ordonnance du 23 décembre 2021, en vigueur depuis le
+24 décembre 2021
+29) Introduit par le ch. I de l’ordonnance du 23 décembre 2021, en vigueur depuis le
+24 décembre 2021
+30) Nouvelle teneur selon ch. I de l’ordonnance du 6 janvier 2022, en vigueur depuis le
+10 janvier 2022
+20) Abrogé
+
+7
+
+818.101.26
+
+8
