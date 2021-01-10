@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2020-10-05"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/5019/show_as_json"
+version: "2021-01-11"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/5152/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zur Bau- und Planungsverordnung[^1]
 
 (ABPV)
 
-Vom 29. März 2018 (Stand 5. Oktober 2020)
+Vom 29. März 2018 (Stand 11. Januar 2021)
 
 Das Bau- und Gastgewerbeinspektorat des Kantons Basel-Stadt,
 
@@ -55,6 +55,8 @@ beschliesst:
 - i) es entscheidet unter Beizug der mitwirkenden Fachbehörden über eine Freigabe.
 
 <sup>3</sup> Das Bau- und Gastgewerbeinspektorat verfügt, soweit es nach der Bau- und Planungsverordnung oder anderer Vorschriften dazu ermächtigt ist.
+
+<sup>4</sup> Weicht das Bau- und Gastgewerbeinspektorat von der Stellungnahme der Stadtbildkommission ab, orientiert es vorgängig die Stadtbildkommission und die Departementsvorsteherin oder den Departementsvorsteher. \*
 
 ###### § 3 Bauaufsicht
 
@@ -108,7 +110,7 @@ beschliesst:
 - k) \* Solaranlagen in der Industrie- und Gewerbezone (Zone 7);
 - l) \* aussen aufgestellte Wärmepumpen im Vorgarten, sofern sie gut in die Umgebung eingebettet sind und eine Abmessung von 100x160x70 cm nicht überschreiten;
 - m) \* kompakte Solaranlagen an Fassaden in den Zonen 4, 5, 5a und 6, von einer minimalen Grösse von 100 m² und einer minimalen Leistung von 12 kW Peak, die sich gut in die Fassadengestaltung integrieren;
-- n) \* aussen aufgestellte Wärmepumpen hinter der Baulinie, sofern sie gut in die Umgebung eingebettet sind und eine Abmessung von 2 m³ nicht überschreiten.
+- n) aussen aufgestellte Wärmepumpen hinter der Baulinie, sofern sie gut in die Umgebung eingebettet sind und eine Abmessung von 2 m³ nicht überschreiten.
 
 <sup>2</sup> Bei Vorhaben, die der Meldepflicht unterstehen, prüft das Bau- und Gastgewerbeinspektorat, ob die Voraussetzungen für ein Meldeverfahren vorliegen. Das Meldeverfahren wird abgeschlossen insbesondere mit der schriftlichen Mitteilung:
 
@@ -119,7 +121,7 @@ beschliesst:
 
 <sup>4</sup> Die Meldeformulare sind dem Bau- und Gastgewerbeinspektorat einschliesslich der notwendigen Planunterlagen einzureichen. \*
 
-<sup>5</sup> Sind die Voraussetzungen des Meldeverfahrens erfüllt, werden Vorhaben in der Stadt- und Dorfbild-Schutzzone sowie an Objekten im Denkmalverzeichnis der Basler Denkmalpflege, solche in der Stadt- und Dorfbild-Schutzzone der zuständigen Stadt- oder Ortsbildkommission zur direkten Erledigung zugewiesen. Davon ausgenommen sind Meldungen für Solaranlagen in der Schonzone gemäss Abs. 1 lit. h hiervor. \*
+<sup>5</sup> Sind die Voraussetzungen des Meldeverfahrens erfüllt, werden Vorhaben in der Stadt- und Dorfbild-Schutzzone sowie an Objekten im Denkmalverzeichnis der Basler Denkmalpflege, solche in der Stadt- und Dorfbild-Schonzone der zuständigen Stadt- oder Ortsbildkommission zur direkten Erledigung zugewiesen. Davon ausgenommen sind Meldungen für Solaranlagen in der Schonzone gemäss Abs. 1 lit. h hiervor. \*
 
 <sup>6</sup> Handelt es sich um Meldungen von Wärmepumpen werden diese dem Amt für Umwelt und Energie zur direkten Erledigung zugewiesen. \*
 
@@ -433,9 +435,9 @@ beschliesst:
 
 ###### § 43 Akteneinsicht während der Einsprachefrist
 
-<sup>1</sup> Während der Einsprachefrist liegen die Akten beim Bau- und Gastgewerbeinspektorat für Interessierte zur Einsichtnahme auf.
+<sup>1</sup> Während der Einsprachefrist liegen die Akten beim Bau- und Verkehrsdepartement für Interessierte zur Einsichtnahme auf. \*
 
-<sup>2</sup> Während der Einsprachefrist können von allen aufliegenden Unterlagen und Plänen auf dem vom Bau- und Gastgewerbeinspektorat bezeichneten Gerät in Selbstbedienung unentgeltlich Kopie in den Formaten A4 oder A3 erstellt werden. Kopien in grösseren Formaten sind nicht möglich.
+<sup>2</sup> Während der Einsprachefrist können von allen aufliegenden Unterlagen und Plänen auf dem vom Bau- und Verkehrsdepartement bezeichneten Gerät in Selbstbedienung unentgeltlich Kopien in den Formaten A4 oder A3 erstellt werden. Kopien in grösseren Formaten sind nicht möglich. \*
 
 ###### § 44 Akteneinsicht nach Ablauf der Einsprachefrist
 
@@ -647,15 +649,12 @@ KB 25.04.2018
 |---|---|---|---|---|
 | 29.03.2018 | 01.05.2018 | Erlass | Erstfassung | KB 25.04.2018 |
 | 05.03.2019 | 01.04.2019 | § 23 Abs. 2 | aufgehoben | KB 23.03.2019 |
-| 05.03.2019 | 01.04.2019 | § 23 Abs. 3 | geändert | KB 23.03.2019 |
 | 05.03.2019 | 01.04.2019 | § 23 Abs. 4 | eingefügt | KB 23.03.2019 |
 | 05.03.2019 | 01.04.2019 | § 23 Abs. 5 | eingefügt | KB 23.03.2019 |
 | 16.12.2019 | 09.01.2020 | § 7 Abs. 1 | geändert | KB 04.01.2020 |
 | 16.12.2019 | 09.01.2020 | § 7 Abs. 1, lit. j) | geändert | KB 04.01.2020 |
 | 16.12.2019 | 09.01.2020 | § 7 Abs. 1, lit. k) | eingefügt | KB 04.01.2020 |
-| 16.12.2019 | 09.01.2020 | § 7 Abs. 1, lit. l) | eingefügt | KB 04.01.2020 |
 | 16.12.2019 | 09.01.2020 | § 7 Abs. 4 | geändert | KB 04.01.2020 |
-| 16.12.2019 | 09.01.2020 | § 7 Abs. 5 | eingefügt | KB 04.01.2020 |
 | 16.12.2019 | 09.01.2020 | § 7 Abs. 6 | eingefügt | KB 04.01.2020 |
 | 16.12.2019 | 09.01.2020 | § 14 Abs. 1, lit. r) | geändert | KB 04.01.2020 |
 | 16.12.2019 | 09.01.2020 | § 14 Abs. 1, lit. s) | eingefügt | KB 04.01.2020 |
@@ -665,41 +664,40 @@ KB 25.04.2018
 | 03.04.2020 | 05.05.2020 | § 24 | Titel geändert | KB 25.04.2020 |
 | 03.04.2020 | 05.05.2020 | § 24 Abs. 1 | geändert | KB 25.04.2020 |
 | 03.04.2020 | 05.05.2020 | § 24 Abs. 3 | geändert | KB 25.04.2020 |
-| 14.08.2020 | 31.08.2020 | § 7 Abs. 1, lit. l) | geändert | KB 26.08.2020 |
-| 14.08.2020 | 31.08.2020 | § 7 Abs. 1, lit. m) | eingefügt | KB 26.08.2020 |
 | 22.09.2020 | 05.10.2020 | § 7 Abs. 1, lit. l) | geändert | KB 30.09.2020 |
 | 22.09.2020 | 05.10.2020 | § 7 Abs. 1, lit. m) | geändert | KB 30.09.2020 |
-| 22.09.2020 | 05.10.2020 | § 7 Abs. 1, lit. n) | eingefügt | KB 30.09.2020 |
+| 04.01.2021 | 11.01.2021 | § 2 Abs. 4 | eingefügt | KB 06.01.2021 |
+| 04.01.2021 | 11.01.2021 | § 7 Abs. 5 | geändert | KB 06.01.2021 |
+| 04.01.2021 | 11.01.2021 | § 43 Abs. 1 | geändert | KB 06.01.2021 |
+| 04.01.2021 | 11.01.2021 | § 43 Abs. 2 | geändert | KB 06.01.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.03.2018 | 01.05.2018 | Erstfassung | KB 25.04.2018 |
+| § 2 Abs. 4 | 04.01.2021 | 11.01.2021 | eingefügt | KB 06.01.2021 |
 | § 7 Abs. 1 | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
 | § 7 Abs. 1, lit. j) | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
 | § 7 Abs. 1, lit. k) | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
-| § 7 Abs. 1, lit. l) | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
-| § 7 Abs. 1, lit. l) | 14.08.2020 | 31.08.2020 | geändert | KB 26.08.2020 |
 | § 7 Abs. 1, lit. l) | 22.09.2020 | 05.10.2020 | geändert | KB 30.09.2020 |
-| § 7 Abs. 1, lit. m) | 14.08.2020 | 31.08.2020 | eingefügt | KB 26.08.2020 |
 | § 7 Abs. 1, lit. m) | 22.09.2020 | 05.10.2020 | geändert | KB 30.09.2020 |
-| § 7 Abs. 1, lit. n) | 22.09.2020 | 05.10.2020 | eingefügt | KB 30.09.2020 |
 | § 7 Abs. 4 | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
-| § 7 Abs. 5 | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
+| § 7 Abs. 5 | 04.01.2021 | 11.01.2021 | geändert | KB 06.01.2021 |
 | § 7 Abs. 6 | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
 | § 14 Abs. 1, lit. r) | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
 | § 14 Abs. 1, lit. s) | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
 | § 21 Abs. 2 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
 | § 23 Abs. 1 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
 | § 23 Abs. 2 | 05.03.2019 | 01.04.2019 | aufgehoben | KB 23.03.2019 |
-| § 23 Abs. 3 | 05.03.2019 | 01.04.2019 | geändert | KB 23.03.2019 |
 | § 23 Abs. 3 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
 | § 23 Abs. 4 | 05.03.2019 | 01.04.2019 | eingefügt | KB 23.03.2019 |
 | § 23 Abs. 5 | 05.03.2019 | 01.04.2019 | eingefügt | KB 23.03.2019 |
 | § 24 | 03.04.2020 | 05.05.2020 | Titel geändert | KB 25.04.2020 |
 | § 24 Abs. 1 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
 | § 24 Abs. 3 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
+| § 43 Abs. 1 | 04.01.2021 | 11.01.2021 | geändert | KB 06.01.2021 |
+| § 43 Abs. 2 | 04.01.2021 | 11.01.2021 | geändert | KB 06.01.2021 |
 
 [^1]: Vom Bau- und Verkehrsdepartement genehmigt am 29. März 2018.
 [^2]: SG 730.110
