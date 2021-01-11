@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordonnance du 2 juillet 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-01-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210107/fr/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210107-fr-xml-1.xml"
+version: "2021-01-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210112/fr/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210112-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les mesures destinées à lutter contre le coronavirus (COVID
 
 (Ordonnance COVID-19 mesures dans le domaine <br>du transport international de voyageurs)
 
-du 2 juillet 2020 (Etat le 7 janvier 2021)
+du 2 juillet 2020 (Etat le 12 janvier 2021)
 
 Le Conseil fédéral suisse,
 
@@ -137,6 +137,8 @@ Zones en Italie:
 ## 3. États et zones au sens de l’art. 3, al. 1, let. d
 
 Afrique du Sud
+
+Irlande
 
 Royaume-Uni
 
