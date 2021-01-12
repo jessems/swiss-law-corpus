@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.94"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Bars, Discos und Restaurants»)"
 lang: "fr"
-version: "2021-01-04"
-source: "https://www.lexfind.ch/tolv/193457/fr"
+version: "2021-01-13"
+source: "https://www.lexfind.ch/tolv/194281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33058"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Ordonnance d'exécution du plan cantonal de relance en vue
 de contrer les effets de la crise sanitaire et économique due
 au coronavirus («Bars, discothèques et restaurants»)
 (OPCR-Gastro COVID-19)
-du 24.11.2020 (version entrée en vigueur le 04.01.2021)
+du 24.11.2020 (version entrée en vigueur le 13.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi
@@ -257,7 +257,7 @@ a) bénéficiaires de l'aide: peuvent déposer une demande les bénéficiaires
 au sens de l'article 3 al. 1 let. a dont l'établissement ou l'installation ac cessible au public a fait l'objet d'une fermeture sur décision des autorités au sens de l'article 1 de l'ordonnance du 16 novembre 2020 sur les
 mesures d'accompagnement pour les établissements contraints à la fermeture lors de la deuxième vague de coronavirus (OMAF COVID-19);
 b) durée de l'aide: la mesure de relance actionnée de manière anticipée à
-titre de «mesure urgente» est applicable dès le 1 er novembre 2020 et jusqu'au 22 janvier 2021 au plus tard;
+titre de «mesure urgente» est applicable dès le 1 er novembre 2020 et jusqu'au 31 janvier 2021 au plus tard;
 c) dépôt des demandes: à compter du 4 janvier 2021;
 d) levée d'exclusions: les exclusions prévues à l'article 3 al. 2 let. b et c ne
 sont pas applicables à la «mesure urgente» prévue par le présent article;
@@ -353,22 +353,26 @@ Elément touché
 24.11.2020
 14.12.2020
 22.12.2020
+13.01.2021
 
 Acte
 Art. 3 al. 2, a)
 Art. 4a
+Art. 4a al. 1, b)
 
 Type de
 modification
 acte de base
 modifié
 introduit
+modifié
 
 Entrée en
 vigueur
 24.11.2020
 04.01.2021
 22.12.2020
+13.01.2021
 
 Source (ROF depuis 2002)
 
@@ -377,32 +381,38 @@ vigueur
 24.11.2020
 04.01.2021
 22.12.2020
+13.01.2021
 
 Source (ROF depuis 2002)
 
 2020_162
 2020_181
 2020_188
+2021_005
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 3 al. 2, a)
 Art. 4a
+Art. 4a al. 1, b)
 
 Type de
 modification
 acte de base
 modifié
 introduit
+modifié
 
 Adoption
 24.11.2020
 14.12.2020
 22.12.2020
+13.01.2021
 
 9
 
 2020_162
 2020_181
 2020_188
+2021_005

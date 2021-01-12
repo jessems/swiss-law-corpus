@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.94"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Bars, Discos und Restaurants»)"
 lang: "de"
-version: "2021-01-04"
-source: "https://www.lexfind.ch/tolv/193457/de"
+version: "2021-01-13"
+source: "https://www.lexfind.ch/tolv/194281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33058"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsverordnung zum kantonalen
 Wiederankurbelungsplan zur Bewältigung der Gesundheitsund Wirtschaftskrise infolge des Coronavirus («Bars, Discos
 und Restaurants») (KWPV-Gastro-COVID-19)
-vom 24.11.2020 (Fassung in Kraft getreten am 04.01.2021)
+vom 24.11.2020 (Fassung in Kraft getreten am 13.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 25. September 2020 über die gesetzlichen
@@ -248,7 +248,7 @@ Betrieb im Sinne von Artikel 1 der Verordnung vom 16. November
 2020 über die Begleitmassnahmen für Einrichtungen, deren Schliessung
 infolge der zweiten Coronavirus-Welle angeordnet wurde (BMSVCOVID-19) auf behördliche Anordnung geschlossen wurde.
 b) Dauer des Beitrags: Die Impulsmassnahme, die in Form einer «Sofortmassnahme» vorgezogen aktiviert wird, gilt ab dem 1. November 2020
-bis längstens 22. Januar 2021.
+bis spätestens am 31. Januar 2021.
 c) Gesuchstellung: ab dem 4. Januar 2021.
 d) Aufhebung von Ausschlussbestimmungen: Artikel 3 Abs. 2 Bst. b und c
 sind nicht auf die «Sofortmassnahme» nach diesem Artikel anwendbar.
@@ -339,51 +339,61 @@ Beschluss
 24.11.2020
 14.12.2020
 22.12.2020
+13.01.2021
 
 Berührtes Element
 Erlass
 Art. 3 Abs. 2, a)
 Art. 4a
+Art. 4a Abs. 1, b)
 
 Änderungstyp
 Grunderlass
 geändert
 eingefügt
+geändert
 
 Inkrafttreten
 24.11.2020
 04.01.2021
 22.12.2020
+13.01.2021
 
 Quelle (ASF seit 2002)
 2020_162
 2020_181
 2020_188
+2021_005
 
 Inkrafttreten
 24.11.2020
 04.01.2021
 22.12.2020
+13.01.2021
 
 Quelle (ASF seit 2002)
 2020_162
 2020_181
 2020_188
+2021_005
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 3 Abs. 2, a)
 Art. 4a
+Art. 4a Abs. 1, b)
 
 Änderungstyp
 Grunderlass
 geändert
 eingefügt
+geändert
 
 Beschluss
 24.11.2020
 14.12.2020
 22.12.2020
+13.01.2021
 
 9
