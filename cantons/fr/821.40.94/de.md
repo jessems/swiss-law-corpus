@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.94"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Bars, Discos und Restaurants»)"
 lang: "de"
-version: "2021-01-04"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.94/versions/6710/show_as_json"
+version: "2021-01-13"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.94/versions/6723/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung de
 
 (KWPV-Gastro-COVID-19)
 
-vom 24.11.2020 (Fassung in Kraft getreten am 04.01.2021)
+vom 24.11.2020 (Fassung in Kraft getreten am 13.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -120,7 +120,7 @@ beschliesst:
 <sup>1</sup> In Ergänzung von Artikel 3 und 4 gelten die folgenden Bedingungen für die Bearbeitung der Gesuche infolge der vorgezogenen Aktivierung der Massnahme in Form einer «Sofortmassnahme»:
 
 - a) Empfängerkreis: Ein Gesuch stellen können die Personen im Sinne von Artikel 3 Abs. 1 Bst. a, deren öffentlich zugängliche Einrichtung oder Betrieb im Sinne von Artikel 1 der Verordnung vom 16. November 2020 über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde (BMSV-COVID-19) auf behördliche Anordnung geschlossen wurde.
-- b) Dauer des Beitrags: Die Impulsmassnahme, die in Form einer «Sofortmassnahme» vorgezogen aktiviert wird, gilt ab dem 1. November 2020 bis längstens 22. Januar 2021.
+- b) Dauer des Beitrags: Die Impulsmassnahme, die in Form einer «Sofortmassnahme» vorgezogen aktiviert wird, gilt ab dem 1. November 2020 bis spätestens am 31. Januar 2021.
 - c) Gesuchstellung: ab dem 4. Januar 2021.
 - d) Aufhebung von Ausschlussbestimmungen: Artikel 3 Abs. 2 Bst. b und c sind nicht auf die «Sofortmassnahme» nach diesem Artikel anwendbar.
 - e) Ergänzende Unterlagen, Erleichterungen: Die in Artikel 4 Abs. 1 Bst. c Ziff. 5 verlangte Abrechnung der Kurzarbeitsentschädigung muss nicht eingereicht werden.
@@ -179,6 +179,7 @@ beschliesst:
 | 24.11.2020 | Erlass | Grunderlass | 24.11.2020 | 2020_162 |
 | 14.12.2020 | Art. 3 Abs. 2, a) | geändert | 04.01.2021 | 2020_181 |
 | 22.12.2020 | Art. 4a | eingefügt | 22.12.2020 | 2020_188 |
+| 13.01.2021 | Art. 4a Abs. 1, b) | geändert | 13.01.2021 | 2021_005 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -187,3 +188,4 @@ beschliesst:
 | Erlass | Grunderlass | 24.11.2020 | 24.11.2020 | 2020_162 |
 | Art. 3 Abs. 2, a) | geändert | 14.12.2020 | 04.01.2021 | 2020_181 |
 | Art. 4a | eingefügt | 22.12.2020 | 22.12.2020 | 2020_188 |
+| Art. 4a Abs. 1, b) | geändert | 13.01.2021 | 13.01.2021 | 2021_005 |
