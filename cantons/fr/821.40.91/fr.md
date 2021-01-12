@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.91"
 title: "Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde"
 lang: "fr"
-version: "2020-12-22"
-source: "https://www.lexfind.ch/tolv/192414/fr"
+version: "2021-01-13"
+source: "https://www.lexfind.ch/tolv/194280/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33043"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur les mesures d'accompagnement pour les
 établissements contraints à la fermeture lors de la deuxième
 vague de coronavirus (OMAF COVID-19)
-du 16.11.2020 (version entrée en vigueur le 22.12.2020)
+du 16.11.2020 (version entrée en vigueur le 13.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -113,7 +113,7 @@ droit économique;
 e) étendue de la prise en charge: le loyer mensuel pris en considération ne
 peut excéder 40'000 francs;
 f)
-délai de dépôt des demandes: jusqu'au 31 janvier 2021;
+délai de dépôt des demandes: jusqu'au 31 mars 2021;
 g) absence de mise en demeure et de résiliation de bail: la personne qui a
 déposé la demande atteste qu'aucune mise en demeure pour des loyers
 ou fermages impayés et qu'aucune résiliation de bail ne lui a été notifiée;
@@ -236,6 +236,13 @@ Pour les bénéficiaires dont l'établissement ou l'installation n'était plus s
 à une obligation de fermeture à compter du 10 décembre 2020 et qui ont dû
 fermer de nouveau dans le courant de décembre sur décision de l'autorité,
 l'étendue de la prise en charge est calculée au prorata du nombre de jours touchés par la décision de fermeture.
+4
+La mesure urgente est prolongée jusqu'au 31 janvier 2021 pour tous les bénéficiaires au sens de la présente ordonnance, aux conditions ci-avant.
+5
+En complément des moyens définis à l'article 2 al. 1, les moyens additionnels nécessaires au financement de la demande seront imputés sur le montant
+alloué aux cas de rigueur au sens de l'article 6 al. 3 de la loi du 14 octobre
+2020 approuvant les mesures urgentes du Conseil d'Etat visant à surmonter
+l'épidémie de COVID-19.
 3
 
 Art. 5
@@ -267,15 +274,6 @@ leur(s) tâche(s) légale(s) respective(s), sous réserve de l'existence d'une d
 3
 Le Service est responsable du traitement des données. Il peut déléguer cette
 tâche à un tiers externe à l'administration.
-4
-Tout traitement de données effectué directement par le Service ou par un
-tiers mandaté est soumis à la législation sur la protection des données, notamment en matière d'utilisation, de conservation des données d'accès, de mesures techniques et organisationnelles, de transferts de données et d'hébergement.
-Art. 8
-Divers
-1
-Il n'existe pas de droit à l'obtention de ce soutien financier.
-2
-Le Service traite les demandes en conformité avec l'article 36 al. 1 LSub.
 
 6
 
@@ -283,11 +281,20 @@ COVID-19, mesures d'accompagnement pour les établissements – O
 
 821.40.91
 
+Tout traitement de données effectué directement par le Service ou par un
+tiers mandaté est soumis à la législation sur la protection des données, notamment en matière d'utilisation, de conservation des données d'accès, de mesures techniques et organisationnelles, de transferts de données et d'hébergement.
+4
+
+Art. 8
+Divers
+1
+Il n'existe pas de droit à l'obtention de ce soutien financier.
+2
+Le Service traite les demandes en conformité avec l'article 36 al. 1 LSub.
+3
 Les obligations de la personne qui a déposé la demande, la révocation de la
 décision et la restitution de la contribution sont réglées conformément aux
 dispositions de la LSub.
-3
-
 Art. 9
 Durée de validité
 1
@@ -308,15 +315,24 @@ Elément touché
 01.12.2020
 01.12.2020
 22.12.2020
+13.01.2021
+13.01.2021
+13.01.2021
 
 Acte
 Art. 2 al. 1
 Art. 4a
 Art. 4a al. 3
+Art. 3 al. 1, f)
+Art. 4a al. 4
+Art. 4a al. 5
 
 Type de
 modification
 acte de base
+modifié
+introduit
+introduit
 modifié
 introduit
 introduit
@@ -327,6 +343,9 @@ vigueur
 01.12.2020
 01.12.2020
 22.12.2020
+13.01.2021
+13.01.2021
+13.01.2021
 
 Source (ROF depuis 2002)
 
@@ -334,8 +353,11 @@ Entrée en
 vigueur
 16.11.2020
 01.12.2020
+13.01.2021
 01.12.2020
 22.12.2020
+13.01.2021
+13.01.2021
 
 Source (ROF depuis 2002)
 
@@ -343,30 +365,45 @@ Source (ROF depuis 2002)
 2020_171
 2020_171
 2020_187
+2021_004
+2021_004
+2021_004
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 2 al. 1
+Art. 3 al. 1, f)
 Art. 4a
 Art. 4a al. 3
+Art. 4a al. 4
+Art. 4a al. 5
 
 Type de
 modification
 acte de base
 modifié
+modifié
+introduit
+introduit
 introduit
 introduit
 
 Adoption
 16.11.2020
 01.12.2020
+13.01.2021
 01.12.2020
 22.12.2020
+13.01.2021
+13.01.2021
 
 8
 
 2020_149
 2020_171
+2021_004
 2020_171
 2020_187
+2021_004
+2021_004

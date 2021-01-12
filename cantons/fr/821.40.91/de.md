@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.91"
 title: "Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde"
 lang: "de"
-version: "2020-12-22"
-source: "https://www.lexfind.ch/tolv/192414/de"
+version: "2021-01-13"
+source: "https://www.lexfind.ch/tolv/194280/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33043"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Begleitmassnahmen für
 Einrichtungen, deren Schliessung infolge der zweiten
 Coronavirus-Welle angeordnet wurde (BMSV-COVID-19)
-vom 16.11.2020 (Fassung in Kraft getreten am 22.12.2020)
+vom 16.11.2020 (Fassung in Kraft getreten am 13.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -103,7 +103,7 @@ Pächter dieselbe Rechtsperson sind oder denselben wirtschaftlich Berechtigten v
 e) Höchstbetrag: der anrechenbare Miet- oder Pachtzins beträgt höchstens
 40'000 Franken.
 f)
-Frist für die Gesuchstellung: 31. Januar 2021.
+Frist für die Gesuchstellung: 31. März 2021;
 g) Kein Zahlungsverzug und keine Kündigung: Die gesuchstellende Person bestätigt, dass kein Miet- oder Pachtzinsverzug vorliegt und keine
 Kündigung des Miet- oder Pachtvertrags erfolgt ist.
 h) Sozialversicherungen: Die gesuchstellende Person bestätigt, dass sie die
@@ -220,6 +220,15 @@ COVID-19, Begleitmassnahmen für Einrichtungen – V
 
 821.40.91
 
+Die Sofortmassnahme wird nach den obenstehenden Bedingungen für den
+gesamten Empfängerkreis gemäss dieser Verordnung bis am 31. Januar 2021
+verlängert.
+5
+In Ergänzung der Mittel nach Artikel 2 Abs. 1 werden die zur Finanzierung
+der Massnahme benötigten zusätzlichen Mittel dem Betrag entnommen, der
+gestützt auf Artikel 6 Abs. 3 des Gesetzes vom 14. Oktober 2020 zur Genehmigung der Sofortmassnahmen des Staatsrats zur Bewältigung der COVID19-Epidemie für Härtefälle bereitgestellt wurde.
+4
+
 Art. 5
 Entscheid- und Finanzkompetenzen
 1
@@ -252,6 +261,13 @@ Das Amt ist für die Bearbeitung der Daten zuständig. Es kann diese Aufgabe ein
 4
 Die Datenbearbeitung durch die Wirtschaftsförderung oder durch einen beauftragten Dritten untersteht der Gesetzgebung über den Datenschutz, die namentlich die Verwendung und Aufbewahrung von Daten, die technischen
 und organisatorischen Massnahmen, die Weitergabe und das Hosting von Daten regelt.
+
+6
+
+COVID-19, Begleitmassnahmen für Einrichtungen – V
+
+821.40.91
+
 Art. 8
 Verschiedenes
 1
@@ -265,7 +281,8 @@ Art. 9
 Geltungsdauer
 1
 Diese Verordnung bleibt gültig bis am 31. Januar 2021. Je nach Entwicklung der Lage kann ihre Geltungsdauer verlängert werden.
-6
+
+7
 
 821.40.91
 
@@ -276,15 +293,24 @@ Beschluss
 01.12.2020
 01.12.2020
 22.12.2020
+13.01.2021
+13.01.2021
+13.01.2021
 
 Berührtes Element
 Erlass
 Art. 2 Abs. 1
 Art. 4a
 Art. 4a Abs. 3
+Art. 3 Abs. 1, f)
+Art. 4a Abs. 4
+Art. 4a Abs. 5
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -294,42 +320,63 @@ Inkrafttreten
 01.12.2020
 01.12.2020
 22.12.2020
+13.01.2021
+13.01.2021
+13.01.2021
 
 Quelle (ASF seit 2002)
 2020_149
 2020_171
 2020_171
 2020_187
+2021_004
+2021_004
+2021_004
 
 Inkrafttreten
 16.11.2020
 01.12.2020
+13.01.2021
 01.12.2020
 22.12.2020
+13.01.2021
+13.01.2021
 
 Quelle (ASF seit 2002)
 2020_149
 2020_171
+2021_004
 2020_171
 2020_187
+2021_004
+2021_004
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 2 Abs. 1
+Art. 3 Abs. 1, f)
 Art. 4a
 Art. 4a Abs. 3
+Art. 4a Abs. 4
+Art. 4a Abs. 5
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
 Beschluss
 16.11.2020
 01.12.2020
+13.01.2021
 01.12.2020
 22.12.2020
+13.01.2021
+13.01.2021
 
-7
+8
