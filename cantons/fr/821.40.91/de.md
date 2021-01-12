@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.91"
 title: "Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde"
 lang: "de"
-version: "2020-12-22"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.91/versions/6708/show_as_json"
+version: "2021-01-13"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.91/versions/6722/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung inf
 
 (BMSV-COVID-19)
 
-vom 16.11.2020 (Fassung in Kraft getreten am 22.12.2020)
+vom 16.11.2020 (Fassung in Kraft getreten am 13.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -68,7 +68,7 @@ beschliesst:
   -  Schliessung ab dem 4. Oktober 2020: 90 % des monatlichen Miet- oder Pachtzinses ohne Nebenkosten oder des monatlich geschuldeten Hypothekarzinses.
 - d) Begrenzung der Gesuche: Wenn der Eigentümer und der Mieter bzw. Pächter dieselbe Rechtsperson sind oder denselben wirtschaftlich Berechtigten vertreten, ist nur ein Gesuch pro Einrichtung oder Betrieb zulässig.
 - e) Höchstbetrag: der anrechenbare Miet- oder Pachtzins beträgt höchstens 40'000 Franken.
-- f) Frist für die Gesuchstellung: 31. Januar 2021.
+- f) Frist für die Gesuchstellung: 31. März 2021;
 - g) Kein Zahlungsverzug und keine Kündigung: Die gesuchstellende Person bestätigt, dass kein Miet- oder Pachtzinsverzug vorliegt und keine Kündigung des Miet- oder Pachtvertrags erfolgt ist.
 - h) Sozialversicherungen: Die gesuchstellende Person bestätigt, dass sie die von ihr und ihren Angestellten geschuldeten Sozialversicherungsbeiträge regelmässig gezahlt hat.
 - i) Auskunftspflicht: Das Generalsekretariat der Volkswirtschaftsdirektion (das Amt) ist befugt, von der gesuchstellenden Person zu verlangen, dass sie innert einer angemessenen Frist zusätzliche Informationen oder Auskünfte erteilt, die für die Bearbeitung des Gesuchs benötigt werden. Werden die verlangten Auskünfte nicht innerhalb der gesetzten Frist erteilt, wird dies als Rückzug des Gesuchs gewertet. Diese Auskunftspflicht bleibt über die Dauer des Unterstützungszeitraums hinaus bestehen, damit die nötigen Kontrollen im Sinne von Artikel 6 durchgeführt werden können.
@@ -118,6 +118,10 @@ beschliesst:
 
 <sup>3</sup> Personen, deren öffentlich zugängliche Einrichtung oder Anlage ab dem 10. Dezember 2020 wieder öffnen konnte, aber im Dezember auf Anordnung der Behörden erneut schliessen musste, erhalten einen Beitrag im Verhältnis zur Anzahl Tage angeordneter Schliessung.
 
+<sup>4</sup> Die Sofortmassnahme wird nach den obenstehenden Bedingungen für den gesamten Empfängerkreis gemäss dieser Verordnung bis am 31. Januar 2021 verlängert.
+
+<sup>5</sup> In Ergänzung der Mittel nach Artikel 2 Abs. 1 werden die zur Finanzierung der Massnahme benötigten zusätzlichen Mittel dem Betrag entnommen, der gestützt auf Artikel 6 Abs. 3 des Gesetzes vom 14. Oktober 2020 zur Genehmigung der Sofortmassnahmen des Staatsrats zur Bewältigung der COVID-19-Epidemie für Härtefälle bereitgestellt wurde.
+
 ###### Art. 5 Entscheid- und Finanzkompetenzen
 
 <sup>1</sup> Beiträge können nur im Rahmen der nach Artikel 2 zur Verfügung stehenden Mittel vergeben werden.
@@ -166,6 +170,9 @@ beschliesst:
 | 01.12.2020 | Art. 2 Abs. 1 | geändert | 01.12.2020 | 2020_171 |
 | 01.12.2020 | Art. 4a | eingefügt | 01.12.2020 | 2020_171 |
 | 22.12.2020 | Art. 4a Abs. 3 | eingefügt | 22.12.2020 | 2020_187 |
+| 13.01.2021 | Art. 3 Abs. 1, f) | geändert | 13.01.2021 | 2021_004 |
+| 13.01.2021 | Art. 4a Abs. 4 | eingefügt | 13.01.2021 | 2021_004 |
+| 13.01.2021 | Art. 4a Abs. 5 | eingefügt | 13.01.2021 | 2021_004 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -173,5 +180,8 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.11.2020 | 16.11.2020 | 2020_149 |
 | Art. 2 Abs. 1 | geändert | 01.12.2020 | 01.12.2020 | 2020_171 |
+| Art. 3 Abs. 1, f) | geändert | 13.01.2021 | 13.01.2021 | 2021_004 |
 | Art. 4a | eingefügt | 01.12.2020 | 01.12.2020 | 2020_171 |
 | Art. 4a Abs. 3 | eingefügt | 22.12.2020 | 22.12.2020 | 2020_187 |
+| Art. 4a Abs. 4 | eingefügt | 13.01.2021 | 13.01.2021 | 2021_004 |
+| Art. 4a Abs. 5 | eingefügt | 13.01.2021 | 13.01.2021 | 2021_004 |
