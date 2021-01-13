@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "901.811"
 title: "Ordonnance concernant les mesures de soutien aux entreprises jurassiennes en difficulté suite à l’épidémie de COVID-19"
 lang: "fr"
-version: "2020-12-09"
-source: "https://www.lexfind.ch/tolv/193571/fr"
+version: "2021-01-14"
+source: "https://www.lexfind.ch/tolv/201016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33226"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ suivantes :
 a) l’entreprise a son siège dans le canton et y exerce une activité commerciale;
 b) elle a été créée avant le 1er mars 2020;
 c) elle a réalisé en 2019 au moins 50 000 francs de chiffre d’affaires; si
-l’entreprise a commencé son activité commerciale entre le 1 er janvier 2019
+l’entreprise a commencé son activité commerciale entre le 1er janvier 2019
 et le 29 février 2020, il est tenu compte d’un chiffre d’affaires rapporté sur
 12 mois;
 
@@ -80,14 +80,19 @@ Viabilité
 
 Art. 4 Est réputée viable l’entreprise qui démontre satisfaire aux exigences
 suivantes :
-a) elle ne s’est pas trouvée en situation de surendettement entre le 1er janvier
-2019 et le 31 décembre 2019;
-b) elle ne fait pas l’objet d’une procédure de faillite ou d’une liquidation au
+…8)
+elle ne fait pas l’objet d’une procédure de faillite ou d’une liquidation au
 moment du dépôt de la demande;
-c) elle ne faisait pas, le 15 mars 2020, l’objet d’une procédure de poursuite
-relative à des cotisations sociales;
-d) elle ne faisait pas, le 15 mars 2020, l’objet d’une procédure de poursuite
-relative à des impôts fédéraux, cantonaux et communaux.
+c)9) elle ne faisait pas, le 15 mars 2020, l’objet d’une procédure de poursuite
+relative à des cotisations sociales, à moins qu'un plan de paiement ait été
+convenu ou que la procédure se soit conclue par un paiement au moment
+du dépôt de la demande;
+d)9) elle ne faisait pas, le 15 mars 2020, l’objet d’une procédure de poursuite
+relative à des impôts fédéraux, cantonaux et communaux, à moins qu'un
+plan de paiement ait été convenu ou que la procédure se soit conclue par
+un paiement au moment du dépôt de la demande.
+a)
+b)
 
 Types de
 mesures de
@@ -101,16 +106,17 @@ d) soutien aux entreprises pour redéfinir leur modèle économique;
 e) soutien aux projets innovants permettant de maintenir l’activité économique
 locale;
 f) pack « Mesures spécifiques » de la promotion économique;
-g) soutien aux entreprises pour les tâches administratives.
-
 2
 
 901.811
+g) soutien aux entreprises pour les tâches administratives.
+2 Le détail est réglé en annexe, notamment :
 
-2 Le détail est réglé en annexe, notamment la forme que peuvent prendre les
-
-aides, les objectifs visés par celles-ci, les exigences à remplir pour les obtenir
-ainsi que le plafond des aides.
+a) la forme que peuvent prendre les aides;
+b) les objectifs visés par celles-ci;
+c) les exigences à remplir pour les obtenir;
+d) le plafond des aides;
+e) le versement éventuel d'avances.9)
 Subsidiarité
 
 Art. 6 1 Il est attendu des requérants qu’ils recourent en priorité aux dispositifs
@@ -124,9 +130,13 @@ par la Confédération et le canton en lien avec l’épidémie de COVID-19.
 rapport à la mesure de soutien aux cas de rigueur « fédéral ».
 Procédure
 
-Art. 7 1 Les demandes sont à adresser jusqu’au 31 mars 2021 au Service de
-l’économie et de l’emploi, par voie électronique ou par courrier postal, au moyen
-du formulaire officiel.
+Art. 7 1 Les demandes sont à adresser au Service de l’économie et de l’emploi,
+par voie électronique ou par courrier postal, au moyen du formulaire officiel. 9)
+1bis
+
+Les demandes doivent être déposées jusqu'au 31 mars 2021 pour les
+préjudices subis jusqu'au 31 décembre 2020 et jusqu'au 30 septembre 2021
+pour les préjudices subis entre le 1er janvier et le 30 juin 2021.10)
 2 Seules les demandes complètes, valablement signées et accompagnées de
 
 tous les justificatifs requis sont traitées.
@@ -134,6 +144,11 @@ tous les justificatifs requis sont traitées.
 
 la présente ordonnance et, le cas échéant, à celles fixées dans l’ordonnance
 fédérale sur les cas de rigueur COVID-192).
+
+3
+
+901.811
+
 4
 
 Le requérant certifie que les informations fournies sont véridiques et
@@ -157,9 +172,6 @@ a) au Service de l’économie et de l’emploi jusqu'à concurrence de
 12 000 francs;
 b) au Département de l’économie et de la santé jusqu'à concurrence de
 150 000 francs;
-3
-
-901.811
 c) au Gouvernement au-delà de 150 000 francs.
 2 Quelle que soit l’autorité compétente pour statuer, le Service de l’économie et
 
@@ -183,17 +195,18 @@ abus
 Art. 10 1 Le Service de l’économie et de l’emploi effectue des contrôles dans
 les entreprises soutenues.
 
-a) ne distribuer aucun dividende ou tantième, ne pas rembourser d’apports de
-capital et ne pas octroyer de prêts à ses propriétaires :
-1. pendant toute la durée du prêt, du cautionnement ou de la garantie;
-2. pendant les 5 années suivant l’obtention d’une contribution non
-remboursable ou jusqu’à la restitution volontaire de cette contribution au
-canton;
-b) ne pas transférer les fonds accordés à une société du groupe qui lui est liée
-directement ou indirectement et n’a pas son siège dans le canton du Jura;
-il lui est toutefois permis en particulier de s’acquitter d’obligations
+a)9) ne distribuer aucun dividende ou tantième, ne pas rembourser d’apports
+de capital et ne pas octroyer de prêts à ses propriétaires pendant trois ans
+ou jusqu'au remboursement des aides obtenues;
+b) ne pas transférer les fonds accordés à une société du groupe qui lui est
+liée directement ou indirectement et n’a pas son siège dans le canton du
+Jura; il lui est toutefois permis en particulier de s’acquitter d’obligations
 préexistantes de paiement d’intérêts et d’amortissements à l’intérieur d’un
 groupe.
+
+4
+
+901.811
 
 2 Pour ce faire, il peut recourir aux services du Contrôle des finances ou de tiers.
 3 Les dispositions de la loi sur les subventions 5), notamment ses articles 39 à
@@ -213,11 +226,6 @@ Confédération
 
 Art. 12 1 Le Service de l’économie et de l’emploi établit les comptes rendus
 prescrits par l’article 18 de l’ordonnance fédérale sur les cas de rigueur COVID192).
-
-4
-
-901.811
-
 2 Il est chargé de remettre au SECO les factures destinées au remboursement
 
 des contributions dues par la Confédération conformément aux articles 14 et
@@ -261,7 +269,12 @@ Encourager le maintien des activités économiques et des postes de travail
 Entreprises bénéficiaires
 Les entreprises
  dont le chiffre d’affaires 2020 a baissé de plus de 40 % par rapport au chiffre
-d’affaire moyen 2018 et 2019 en raison de la crise du COVID-19
+d’affaire moyen 2018 et 2019 en raison de la crise du COVID-19; en cas de
+recul du chiffre d’affaires enregistré entre janvier 2021 et juin 2021 en raison
+des mesures ordonnées par les autorités aux fins de la lutte contre
+l’épidémie de COVID-19, l’entreprise peut calculer le recul de son chiffre
+d’affaires sur la base du chiffre d’affaires des 12 derniers mois au lieu du
+chiffre d’affaires de l’exercice 20209)
  et dont les revenus ne suffisent plus à couvrir les charges incompressibles
 en raison de la crise du COVID-19 après que l’entreprise a pris toutes les
 mesures possibles
@@ -276,28 +289,58 @@ du Parlement portant octroi d’un crédit supplémentaire destiné au soutien
 des entreprises jurassiennes (mesure COVID-19)4), par la présente
 ordonnance ainsi que par la loi fédérale COVID-191) et l’ordonnance
 fédérale sur les cas de rigueur COVID-192)
+Les entreprises qui, en raison des mesures prises par la Confédération ou le
+canton pour endiguer l’épidémie de COVID-19, doivent cesser leur activité pour
+au moins 40 jours entre le 1er novembre 2020 et le 30 juin 2021 ne sont pas
+tenues de remplir les conditions fixées aux trois premières puces ci-dessus.10)
 Formes d’aides
 Contributions non remboursables
- Max. 10 % du chiffre d’affaires moyen 2018 et 2019
- Max. 80 % des charges incompressibles non couvertes de l’année 2020
- Max. 150 000 francs par entreprise; un dépassement est possible sur
-décision du Gouvernement si l’entreprise présente un caractère stratégique
-pour l’économie jurassienne au regard des critères posés par l’article 2 de
-l’arrêté du Parlement portant octroi d’un crédit supplémentaire destiné au
-soutien des entreprises jurassiennes (mesures COVID-19)4), notamment
-en fonction :
-- du nombre de places de travail directement ou indirectement en
-jeu
-- de la particularité d’un savoir-faire
-- de la spécificité de services et d’activités
-
+ Max. 20 % du chiffre d’affaires moyen 2018 et 20199)
+ Max. 80 % des charges incompressibles non couvertes de l’année de
+référence9)
 6
 
 901.811
+
 
+Max. 150 000 francs par entreprise; un dépassement est possible sur
+décision du Gouvernement si l’entreprise présente un caractère stratégique
+pour l’économie jurassienne au regard des critères posés par l’article 2 de
+l’arrêté du Parlement portant octroi d’un crédit supplémentaire destiné au
+soutien des entreprises jurassiennes (mesures COVID-19)4), notamment en
+fonction :
+– du nombre de places de travail directement ou indirectement en jeu;
+– de la particularité d’un savoir-faire;
+– de la spécificité de services et d’activités.
 Ce dépassement n’entre en considération que si les besoins
 supplémentaires de l’entreprise ne peuvent pas être couverts au moyen des
 cautionnements ou des prêts prévus ci-après.
+
+
+
+Des avances peuvent être versées pour les entreprises qui ont dû cesser
+leurs activités ou ont été fortement touchées entre le 1 er novembre 2020 et
+le 28 février 2021, selon les modalités suivantes :
+– l’entreprise n’est pas en mesure, au moment du dépôt de la demande,
+de produire l’ensemble des justificatifs permettant de déterminer le
+montant des charges incompressibles non couvertes;
+– l’avance est versée sur la base d’un examen sommaire du dossier,
+dans l’attente de la production de l’ensemble des justificatifs requis;
+– elle correspond à 20 % du chiffre d’affaires, calculé sur la base du
+chiffre d’affaires moyen 2018 et 2019, se rapportant à la période
+pendant laquelle l’entreprise a dû cesser ses activités ou a été
+fortement touchée;
+– un délai est accordé par l’autorité compétente pour la production des
+documents comptables manquants;
+– à l’échéance de ce délai, l’autorité statue définitivement sur la
+demande;
+– à concurrence du montant à hauteur duquel cette demande peut être
+admise, l’avance est convertie en contribution non remboursable;
+– pour le surplus, elle est convertie en prêt, dont la durée est fixée
+compte tenu des capacités de remboursement de l’entreprise; la
+durée du prêt ne peut en aucun cas excéder 5 ans à compter du
+versement de l’avance.10)
+
 Prêts
  Max. 25 % du chiffre d’affaires moyen 2018 et 2019
  Max. 1 million de francs par entreprise
@@ -306,14 +349,19 @@ Cautionnements ou garanties
  Max. 25 % du chiffre d’affaires moyen 2018 et 2019
  Max. 1 million de francs par entreprise
  Durée max. : 10 ans
+
+7
+
+901.811
+
 En cas de cumul entre ces formes d’aides, celles-ci ne peuvent pas dépasser
 au total 25 % du chiffre d’affaires moyen des exercices 2018 et 2019 ni 1 million
 de francs par entreprise.
-Eléments financiers déterminants
-Chiffres d’affaires 2020, 2019 et 2018
-Bilans 2020, 2019 et 2018
-Charges incompressibles 2020
-Revenus totaux 2020
+Eléments financiers déterminants9)
+Chiffres d’affaires des années 2018 et suivantes
+Bilans des années 2018 et suivantes
+Charges incompressibles de l’année considérée
+Revenus totaux de l’année considérée
 Crédits COVID-19
 Liquidités
 Patrimoine de l’entreprise et de ses principaux ayants droit économiques
@@ -331,25 +379,25 @@ Sont compris dans les revenus totaux :
  chiffre d’affaires
  autres aides financières octroyées par la Confédération et le canton en lien
 avec l’épidémie de COVID-19
-
-7
-
-901.811
-
 Il incombe à l’entreprise de démontrer qu’après avoir pris toutes les mesures
 possibles (selon l’art. 3, al. 1, 1er tiret, de l’arrêté du Parlement portant octroi
 d’un crédit supplémentaire destiné au soutien des entreprises jurassiennes
 (mesures COVID-19)4)) l’équilibre financier de son entreprise pour l’exercice
-2020, sous l’angle du chiffre d’affaires et de la couverture des charges
+considéré, sous l’angle du chiffre d’affaires et de la couverture des charges
 incompressibles par les revenus totaux, ne peut pas être atteint suite aux
-conséquences de l’épidémie de COVID-19.
+conséquences de l’épidémie de COVID-19.9)
 Il incombe également à l’entreprise de démontrer de manière crédible que l’aide
 apportée contribuera à rétablir son équilibre financier à moyen terme.
+
+8
+
+901.811
+
 Justificatifs à fournir
 Il incombe à l’entreprise de fournir notamment les documents et moyens de
 preuve suivants :
-Budgets 2020 et 2021
-Bouclement comptable intermédiaire 2020
+…8)
+Bouclement comptable de la période considérée9)
 Comptes annuels 2018 et 2019
 Copies des deux dernières décisions de taxation fiscale en force de l’entreprise
 et des ayants droit économiques détenant plus du tiers de la société
@@ -366,7 +414,7 @@ Financement
 Les aides font l’objet d’un cofinancement de la Confédération et du canton
 selon la clé de répartition fixée par le droit fédéral.
 
-8
+9
 
 901.811
 
@@ -390,40 +438,66 @@ des entreprises jurassiennes (mesures COVID-19)4) ainsi que par la
 présente ordonnance
 Formes d’aides
 Contributions non remboursables
- Max. 80 % des charges incompressibles non couvertes de l’année 2020
+ Max. 20 % du chiffre d’affaires moyen 2018 et 201910)
+ Max. 80 % des charges incompressibles non couvertes de l’année
+considérée9)
  Max. 75 000 francs par entreprise; un dépassement est possible sur
 décision du Gouvernement si l’entreprise présente un caractère stratégique
 pour l’économie jurassienne au regard des critères posés par l’article 2 de
 l’arrêté du Parlement portant octroi d’un crédit supplémentaire destiné au
-soutien des entreprises jurassiennes (mesures COVID-19)4), notamment
-en fonction :
-- du nombre de places de travail directement ou indirectement en jeu
-- de la particularité d’un savoir-faire
-- de la spécificité de services et d’activités
+soutien des entreprises jurassiennes (mesures COVID-19)4), notamment en
+fonction :
+– du nombre de places de travail directement ou indirectement en
+jeu
+– de la particularité d’un savoir-faire
+– de la spécificité de services et d’activités
 Ce dépassement n’entre en considération que si les besoins
 supplémentaires de l’entreprise ne peuvent pas être couverts au moyen des
 cautionnements ou des prêts prévus ci-après.
+
+
+Des avances peuvent être versées pour les entreprises qui ont dû cesser
+leurs activités ou ont été fortement touchées entre le 1 er novembre 2020 et
+le 28 février 2021, selon les modalités suivantes :
+
+10
+
+901.811
+– l’entreprise n’est pas en mesure, au moment du dépôt de la demande,
+de produire l’ensemble des justificatifs permettant de déterminer le
+montant des charges incompressibles non couvertes;
+– l’avance est versée sur la base d’un examen sommaire du dossier,
+dans l’attente de la production de l’ensemble des justificatifs requis;
+– elle correspond à 20 % du chiffre d’affaires, calculé sur la base du
+chiffre d’affaires moyen 2018 et 2019, se rapportant à la période
+pendant laquelle l’entreprise a dû cesser ses activités ou a été
+fortement touchée;
+– un délai est accordé par l’autorité compétente pour la production des
+documents comptables manquants;
+– à l’échéance de ce délai, l’autorité statue définitivement sur la
+demande;
+– à concurrence du montant à hauteur duquel cette demande peut être
+admise, l’avance est convertie en contribution non remboursable;
+– pour le surplus, elle est convertie en prêt, dont la durée est fixée
+compte tenu des capacités de remboursement de l’entreprise; la
+durée du prêt ne peut en aucun cas excéder 5 ans à compter du
+versement de l’avance.10)
 Cautionnements ou garanties (uniquement en complément à des contributions
 non remboursables de 75 000 francs à des entreprises présentant un caractère
 stratégique)
  Max. 25 % du chiffre d’affaires moyen 2018 et 2019
  Max. 1 million de francs par entreprise
  Durée max. : 10 ans
-
-9
-
-901.811
-
 Prêts (uniquement en complément à des contributions non remboursables de
 75 000 francs à des entreprises présentant un caractère stratégique)
  Max. 25 % du chiffre d’affaires moyen 2018 et 2019
  Max. 1 million de francs par entreprise
  Durée max. : 10 ans
-Eléments financiers déterminants
-Chiffres d’affaires 2020, 2019 et 2018
-Bilans 2020, 2019 et 2018
-Charges incompressibles 2020
-Revenus totaux 2020
+Eléments financiers déterminants9)
+Chiffres d’affaires des années 2018 et suivantes
+Bilans des années 2018 et suivantes
+Charges incompressibles de l’année considérée
+Revenus totaux de l’année considérée
 Crédits COVID-19
 Liquidités
 Patrimoine de l’entreprise et de ses principaux ayants droit économiques
@@ -431,12 +505,23 @@ Sont en particulier comprises dans les charges incompressibles les rubriques
 de coûts suivantes en lien direct avec l’activité commerciale :
  loyers commerciaux, hors charges et hors TVA
  charges sociales patronales
- assurances
- licences et abonnements
- contrats de location, leasings
- frais sur des engagements ne pouvant être annulés
- intérêts courants sur emprunts
- frais d’entretien courants
+11
+
+901.811
+
+
+
+
+
+
+
+assurances
+licences et abonnements
+contrats de location, leasings
+frais sur des engagements ne pouvant être annulés
+intérêts courants sur emprunts
+frais d’entretien courants
+
 Sont compris dans les revenus totaux :
  chiffre d’affaires
  autres aides financières octroyées par la Confédération et le canton en lien
@@ -445,21 +530,16 @@ Il incombe à l’entreprise de démontrer qu’après avoir pris toutes les mes
 possibles (selon l’art. 3, al. 1, 1er tiret, de l’arrêté du Parlement portant octroi
 d’un crédit supplémentaire destiné au soutien des entreprises jurassiennes
 (mesures COVID-19)4)) l’équilibre financier de son entreprise pour l’exercice
-2020, sous l’angle de la couverture des charges incompressibles par les
-revenus totaux, ne peut pas être atteint suite aux conséquences de l’épidémie
-de COVID-19.
+considéré, sous l’angle du chiffre d'affaires et de la couverture des charges
+incompressibles par les revenus totaux, ne peut pas être atteint suite aux
+conséquences de l’épidémie de COVID-19.9)
 Il incombe également à l’entreprise de démontrer de manière crédible que l’aide
 apportée contribuera à rétablir son équilibre financier à moyen terme.
-
-10
-
-901.811
-
 Justificatifs à fournir
 Il incombe à l’entreprise de fournir notamment les documents et moyens de
 preuve suivants :
-Budgets 2020 et 2021
-Bouclement comptable intermédiaire 2020
+…8)
+Bouclement comptable de la période considérée9)
 Comptes annuels 2018 et 2019
 Copies des deux dernières décisions de taxation fiscale en force de l’entreprise
 et des ayants droit économiques détenant plus du tiers de la société
@@ -473,7 +553,7 @@ Copies des décisions d’octroi de crédits COVID-19 ainsi que d’autres aides
 fédérales et cantonales COVID-19
 Extrait de l’Office des poursuites et faillites
 
-11
+12
 
 901.811
 
@@ -508,7 +588,7 @@ APG
 Financement
 Le coût de la mesure est financé par le fonds cantonal pour l’emploi.
 
-12
+13
 
 901.811
 
@@ -539,7 +619,7 @@ Evolution du chiffre d’affaires entre 2018 et 2020
 Coûts d’investissement sur la base d’un projet démontrant la viabilité de la
 nouvelle activité prévue
 
-13
+14
 
 901.811
 
@@ -566,7 +646,7 @@ jurassiennes (mesures COVID-19)4)
 Eléments financiers déterminants
 Coûts de développement et mise en œuvre des projets
 
-14
+15
 
 901.811
 
@@ -602,7 +682,7 @@ Frais externes liés à des projets de digitalisation
 Frais externes d’homologation de nouveaux produits
 Taxe d’inscription pour salon ou convention d’affaires supplémentaires
 
-15
+16
 
 901.811
 
@@ -620,22 +700,27 @@ ordonnance
 Données financières déterminantes
 Facture de la fiduciaire ou de l’association faîtière
 Forme d’aide
-Forfait de 500 francs par entreprise
+Forfait de 500 francs par demande, mais au max. trois demandes par
+entreprise9)
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
 
 RS 818.102
 RS 951.262
-RSJU 101
-RSJU 901.81
-RSJU 621
-RS 951.261
-RSJU 901.1
+3) RSJU 101
+4) RSJU 901.81
+5) RSJU 621
+6) RS 951.261
+7) RSJU 901.1
+8) Abrogé(e) par le ch. I de l'ordonnance du 2 février 2021, en vigueur depuis le 14 janvier 2021
+9) Nouvelle teneur selon le ch. I de l'ordonnance du 2 février 2021, en vigueur depuis le
+14 janvier 2021
+10) Introduit(e) par le ch. I de l'ordonnance du 2 février 2021, en vigueur depuis le 14 janvier
+2021
+2)
 
-16
+17
+
+901.811
+
+18
