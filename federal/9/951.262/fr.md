@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/875"
 title: "Ordonnance du 25 novembre 2020 concernant les mesures pour les cas de rigueur destinées aux entreprises en lien avec l'épidémie de COVID-19 (Ordonnance COVID-19 cas de rigueur 2020, OMCR 20)"
 short: "OMCR 20"
 lang: "fr"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20201219/fr/xml/fedlex-data-admin-ch-eli-cc-2020-875-20201219-fr-xml-1.xml"
+version: "2021-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20210114/fr/xml/fedlex-data-admin-ch-eli-cc-2020-875-20210114-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant les mesures pour les cas de rigueur <br>destinées aux 
 
 (Ordonnance COVID-19 cas de rigueur)
 
-du 25 novembre 2020 (Etat le 19 décembre 2020)
+du 25 novembre 2020 (Etat le 14 janvier 2021)
 
 Le Conseil fédéral suisse,
 
@@ -81,29 +81,33 @@ L’entreprise a fourni au canton les preuves suivantes:
 
 Est réputée rentable ou viable une entreprise qui répond aux exigences suivantes:
 
-- a. elle n’était pas surendettée entre le 1<sup>er</sup> janvier 2019 et le 31 décembre 2019;
-- b. elle ne fait pas l’objet d’une procédure de faillite ou d’une liquidation au moment du dépôt de la demande;
-- c. elle ne faisait pas, le 15 mars 2020, l’objet d’une procédure de poursuite relative à des cotisations sociales;
-- d. elle peut présenter une preuve de sa viabilité montrant de manière crédible que son financement peut être assuré au moyen de la mesure pour les cas de rigueur.
+- a. elle ne fait pas l’objet d’une procédure de faillite ou d’une liquidation au moment du dépôt de la demande;
+- b. elle ne faisait pas, le 15 mars 2020, l’objet d’une procédure de poursuite relative à des cotisations sociales, à moins qu’un plan de paiement ait été convenu ou que la procédure se soit conclue par un paiement au moment du dépôt de la demande.[^4]
 
 ###### Art. 5 Recul du chiffre d’affaires
 
 <sup>1</sup> L’entreprise a prouvé au canton que son chiffre d’affaires 2020 est inférieur à 60 % du chiffre d’affaires moyen des exercices 2018 et 2019 en raison des mesures ordonnées par les autorités aux fins de la lutte contre l’épidémie de COVID-19.
 
+<sup>1bis</sup> En cas de recul du chiffre d’affaires enregistré entre janvier 2021 et juin 2021 en raison des mesures ordonnées par les autorités aux fins de la lutte contre l’épidémie de COVID-19, l’entreprise peut calculer le recul de son chiffre d’affaires sur la base du chiffre d’affaires des 12 derniers mois au lieu du chiffre d’affaires de l’exercice 2020.[^5]
+
 <sup>2</sup> Pour les entreprises créées après le 31 décembre 2017, le chiffre d’affaires calculé selon l’art. 3, al. 2, est réputé chiffre d’affaires moyen des exercices 2018 et 2019.
 
-###### Art. 5a[^4] Coûts fixes non couverts
+###### Art. 5a[^6] Coûts fixes non couverts
 
-L’entreprise a confirmé au canton que le recul du chiffre d’affaires entraîne à la fin de l’année une part de coûts fixes non couverts qui menace sa viabilité.
+L’entreprise a confirmé au canton que le recul du chiffre d’affaires entraîne d’importants coûts fixes non couverts.
+
+###### Art. 5b[^7] Dérogation en faveur des entreprises fermées par les autorités
+
+Les entreprises qui, en raison des mesures prises par la Confédération ou les cantons pour endiguer l’épidémie de COVID-19, doivent cesser leur activité pour au moins 40 jours entre le 1<sup>er</sup> novembre 2020 et le 30 juin 2021 ne sont pas tenues de remplir les conditions d’octroi d’un soutien financier visées aux art. 4, al. 1, let. b, 5, al. 1 et 1<sup>bis</sup>, et 5*a.*
 
 ###### Art. 6 Restriction de l’utilisation
 
 L’entreprise a fourni au canton les garanties suivantes:
 
-- a.
-  elle ne décide ni ne distribue aucun dividende ou tantième, ne rembourse pas d’apports de capital et n’octroie pas de prêts à ses propriétaires:[^5]
-  - 1. pendant toute la durée du prêt, du cautionnement ou de la garantie,
-  - 2. pendant les 5 années suivant l’obtention d’une contribution non remboursable ou jusqu’à la restitution volontaire de cette contribution au canton;
+- a.[^8]
+  pendant 3 ans ou jusqu’au remboursement des aides obtenues:
+  - 1. elle ne décide ni ne distribue aucun dividende ou tantième et ne rembourse pas d’apports de capital, et
+  - 2. elle n’octroie pas de prêts à ses propriétaires;
 - b. elle ne transfère pas les fonds accordés à une société du groupe qui lui est liée directement ou indirectement et n’a pas son siège en Suisse; il lui est toutefois permis en particulier de s’acquitter d’obligations préexistantes de paiement d’intérêts et d’amortissements à l’intérieur d’un groupe.
 
 # Section 3 Exigences relatives à la forme des mesures pour les cas de rigueur
@@ -126,7 +130,9 @@ Les mesures pour les cas de rigueur pour lesquelles le canton sollicite la parti
 
 <sup>1</sup> Les prêts, les cautionnements ou les garanties s’élèvent au maximum à 25 % du chiffre d’affaires moyen des exercices 2018 et 2019 et au maximum à 10 millions de francs par entreprise. Leur durée maximale est de 10 ans.
 
-<sup>2</sup> Les contributions non remboursables s’élèvent au maximum à 10 % du chiffre d’affaires moyen des exercices 2018 et 2019 et au maximum à 500 000 francs par entreprise. Elles peuvent être décidées et versées en plusieurs étapes.
+<sup>2</sup> Les contributions non remboursables s’élèvent au maximum à 20 % du chiffre d’affaires moyen des exercices 2018 et 2019 et au maximum à 750 000 francs par entreprise. Elles peuvent être décidées et versées en plusieurs étapes.[^9]
+
+<sup>2bis</sup> En dérogation à l’al. 2, le canton peut augmenter exceptionnellement la contribution par entreprise à 1,5 million de francs au maximum si les propriétaires apportent de nouveaux fonds propres ou si les bailleurs de fonds renoncent à leurs créances. Les fonds propres supplémentaires et les abandons de créances doivent, au total, correspondre au moins à la contribution supplémentaire accordée par le canton.[^10]
 
 <sup>3</sup> Si une entreprise reçoit des aides visées aussi bien à l’al. 1 qu’à l’al. 2, celles-ci ne peuvent pas dépasser au total 25 % du chiffre d’affaires moyen des exercices 2018 et 2019 ni 10 millions de francs par entreprise.
 
@@ -156,7 +162,7 @@ La Confédération participe uniquement aux coûts et aux pertes que les mesures
 
 <sup>2</sup> Les offices fédéraux responsables des aides financières au titre du COVID-19 destinées spécifiquement aux domaines de la culture, du sport, des transports publics ou des médias sont tenus de communiquer aux offices cantonaux compétents, au Secrétariat d’État à l’économie (SECO) et au Contrôle fédéral des finances, les données personnelles et les informations dont ceux-ci ont besoin pour exécuter leurs tâches.
 
-<sup>3</sup> La Confédération peut effectuer à tout moment des contrôles ponctuels auprès des cantons.[^6]
+<sup>3</sup> La Confédération peut effectuer à tout moment des contrôles ponctuels auprès des cantons.[^11]
 
 # Section 4 Procédure et compétences
 
@@ -164,7 +170,7 @@ La Confédération participe uniquement aux coûts et aux pertes que les mesures
 
 <sup>1</sup> La procédure d’octroi de mesures pour les cas de rigueur pour lesquelles le canton sollicite la participation de la Confédération est régie par le droit cantonal.
 
-<sup>2</sup> Le canton examine les demandes au cas par cas.
+<sup>2</sup> Le canton examine les demandes. Il peut utiliser des processus automatisés à cette fin.[^12]
 
 <sup>3</sup> Il peut faire appel à des tiers à cet effet.
 
@@ -176,13 +182,13 @@ La Confédération participe uniquement aux coûts et aux pertes que les mesures
 
 # Section 5 Contributions de la Confédération et comptes rendus des cantons
 
-###### Art. 14 Montant de la participation de la Confédération
+###### Art. 14[^13] Montant de la participation de la Confédération
 
-La Confédération participe, dans la limite du crédit d’engagement approuvé par l’Assemblée fédérale, aux coûts et aux pertes que les mesures pour les cas de rigueur destinées aux entreprises qu’il a prises occasionnent à un canton.
+La Confédération participe, dans la limite des contributions prévues à l’art. 12, al. 1 et 6, de la loi COVID-19 du 25 septembre 2020, aux coûts et aux pertes que les mesures pour les cas de rigueur destinées aux entreprises qu’il a prises occasionnent à un canton.
 
 ###### Art. 15 Répartition entre les cantons
 
-<sup>1</sup> La contribution de la Confédération visée à l’art. 12, al. 1, de la loi COVID-19 du 25 septembre 2020 est répartie entre les cantons à raison de deux tiers en fonction du PIB cantonal de 2016 et à raison d’un tiers en fonction de la population résidante en 2019. La part de chaque canton exprimée en pour-cent est arrondie à deux décimales. Elle est indiquée dans l’annexe.[^7]
+<sup>1</sup> La contribution de la Confédération visée à l’art. 12, al. 1, de la loi COVID-19 du 25 septembre 2020 est répartie entre les cantons à raison de deux tiers en fonction du PIB cantonal de 2016 et à raison d’un tiers en fonction de la population résidante en 2019. La part de chaque canton exprimée en pour-cent est arrondie à deux décimales. Elle est indiquée dans l’annexe.[^14]
 
 <sup>2</sup>
 
@@ -191,11 +197,11 @@ Les cantons annoncent au Département fédéral de l’économie, de la formatio
 - a. ils n’auront pas recours à la contribution de la Confédération qui leur est attribuée;
 - b. ils ont besoin de ressources supplémentaires.
 
-<sup>3</sup> Le DEFR attribue les ressources visées à l’al. 2, let. a, aux cantons qui ont communiqué leurs besoins conformément à l’al. 2, let. b, selon la clé de répartition visée à l’al. 1 et adapte au besoin le contrat visé à l’art. 16 en collaboration avec le canton concerné.[^8]
+<sup>3</sup> Le DEFR attribue les ressources visées à l’al. 2, let. a, aux cantons qui ont communiqué leurs besoins conformément à l’al. 2, let. b, selon la clé de répartition visée à l’al. 1 et adapte au besoin le contrat visé à l’art. 16 en collaboration avec le canton concerné.[^15]
 
 <sup>4</sup> Il peut déroger à la clé de répartition mentionnée à l’al. 3 si cela permet de mieux répondre aux besoins des cantons.
 
-###### Art. 16[^9] Contrat
+###### Art. 16[^16] Contrat
 
 <sup>1</sup> Le canton qui sollicite des contributions de la Confédération conclut un contrat avec le SECO au plus tard le 30 septembre 2021.
 
@@ -210,7 +216,7 @@ Le contrat précise notamment:
 
 ###### Art. 17 Moment du versement, recouvrement et remboursements
 
-<sup>1</sup> Les cantons versent aux entreprises la totalité du montant alloué et adressent ultérieurement une facture à la Confédération.[^10]
+<sup>1</sup> Les cantons versent aux entreprises la totalité du montant alloué et adressent ultérieurement une facture à la Confédération.[^17]
 
 <sup>2</sup>
 
@@ -236,7 +242,7 @@ Les comptes rendus des cantons sur les mesures de soutien versées ou allouées 
 - d. compte rendu de l’état des prêts remboursables, des cautionnements et des garanties en cours;
 - e. compte rendu des mesures prises aux fins de la lutte contre les abus.
 
-<sup>1bis</sup> Le canton met à la disposition du SECO, à la demande de celui-ci, tous les justificatifs nécessaires pour chaque aide accordée. Les justificatifs concernant la date de création et le chiffre d’affaires de l’entreprise et la confirmation que celle-ci ne fait pas l’objet d’une procédure de faillite ou de liquidation ne doivent pas reposer sur une simple autodéclaration.[^11]
+<sup>1bis</sup> Le canton met à la disposition du SECO, à la demande de celui-ci, tous les justificatifs nécessaires pour chaque aide accordée. Les justificatifs concernant la date de création et le chiffre d’affaires de l’entreprise et la confirmation que celle-ci ne fait pas l’objet d’une procédure de faillite ou de liquidation ne doivent pas reposer sur une simple autodéclaration.[^18]
 
 <sup>2</sup> Le compte rendu est établi au moyen d’une solution informatique mise à disposition par le SECO. Il est établi une fois par mois en 2021 et une fois par semestre à partir de 2022.
 
@@ -244,7 +250,7 @@ Les comptes rendus des cantons sur les mesures de soutien versées ou allouées 
 
 <sup>4</sup> Le DEFR peut fixer d’autres modalités.
 
-###### Art. 19[^12] Réduction ultérieure et demande de remboursement
+###### Art. 19[^19] Réduction ultérieure et demande de remboursement
 
 <sup>1</sup> Le cadre financier visé à l’art. 15 peut être réduit ultérieurement si le canton ne respecte pas les exigences de la présente ordonnance ou le contrat visé à l’art. 16.
 
@@ -256,7 +262,7 @@ Les comptes rendus des cantons sur les mesures de soutien versées ou allouées 
 
 <sup>1</sup>
 
-En dérogation aux art. 293, let. a, et 293*a* de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^13], le juge du concordat accorde à une entreprise, sur requête de cette dernière, un sursis concordataire provisoire si elle montre de manière crédible:
+En dérogation aux art. 293, let. a, et 293*a* de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^20], le juge du concordat accorde à une entreprise, sur requête de cette dernière, un sursis concordataire provisoire si elle montre de manière crédible:
 
 - a. qu’elle répond aux exigences posées par la section 2 aux entreprises, et
 - b. qu’elle a déjà demandé à bénéficier de mesures pour les cas de rigueur ou le fera aussitôt que possible.
@@ -270,7 +276,7 @@ Les règles suivantes s’appliquent dans les cas visés à l’al. 1:
 
 ###### Art. 21 Perte de capital et surendettement
 
-Ne sont pas pris en compte comme capitaux de tiers pour le calcul de la couverture du capital et des réserves selon l’art. 725, al. 1, du code des obligations (CO)[^14] et pour le calcul d’un surendettement selon l’art. 725, al. 2, CO:
+Ne sont pas pris en compte comme capitaux de tiers pour le calcul de la couverture du capital et des réserves selon l’art. 725, al. 1, du code des obligations (CO)[^21] et pour le calcul d’un surendettement selon l’art. 725, al. 2, CO:
 
 - a. les prêts que le canton octroie à titre de mesure pour les cas de rigueur en vertu de la présente ordonnance;
 - b. les crédits que le canton cautionne ou garantit à titre de mesure pour les cas de rigueur en vertu de la présente ordonnance.
@@ -332,14 +338,21 @@ Clé de répartition selon l’art. 15, al. 1
 [^1]: RS 818.102
 [^2]: Introduit par le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
 [^3]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^4]: Introduit par le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^6]: Introduit par le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021, en vigueur depuis le 14 janv. 2021 (RO 2021 8).
+[^5]: Introduit par le ch. I de l’O du 13 janv. 2021, en vigueur depuis le 14 janv. 2021 (RO 2021 8).
+[^6]: Introduit par le ch. I de l’O du 18 déc. 2020 (RO 2020 5849). Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021, en vigueur depuis le 14 janv. 2021 (RO 2021 8).
+[^7]: Introduit par le ch. I de l’O du 13 janv. 2021, en vigueur depuis le 14 janv. 2021 (RO 2021 8).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021, en vigueur depuis le 14 janv. 2021 (RO 2021 8).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021, en vigueur depuis le 14 janv. 2021 (RO 2021 8).
+[^10]: Introduit par le ch. I de l’O du 13 janv. 2021, en vigueur depuis le 14 janv. 2021 (RO 2021 8).
 [^11]: Introduit par le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^13]: RS 281.1
-[^14]: RS 220
+[^12]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021, en vigueur depuis le 14 janv. 2021 (RO 2021 8).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021, en vigueur depuis le 14 janv. 2021 (RO 2021 8).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
+[^18]: Introduit par le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
+[^20]: RS 281.1
+[^21]: RS 220
