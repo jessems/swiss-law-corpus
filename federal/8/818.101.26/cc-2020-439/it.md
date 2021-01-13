@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordinanza del 19 giugno 2020 sui provvedimenti per combattere l'epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2021-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210109/it/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210109-it-xml-1.xml"
+version: "2021-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210114/it/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210114-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui provvedimenti per combattere l’epidemia di COVID-19 nella sit
 
 (Ordinanza COVID-19 situazione particolare)
 
-del 19 giugno 2020 (Stato 9 gennaio 2021)
+del 19 giugno 2020 (Stato 14 gennaio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -534,31 +534,31 @@ Allegato
 [^14]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
 [^15]: Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
 [^16]: Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-[^17]: Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro) (RU 2020 4159). Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 22 gen. 2021 (RU 2020 5813).
-[^18]: Introdotto dal n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico) (RU 2020 5377). Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 22 gen. 2021 (RU 2020 5813).
+[^17]: Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro) (RU 2020 4159). Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 28 feb. 2021 (RU 2020 5813, 2021 6).
+[^18]: Introdotto dal n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico) (RU 2020 5377). Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 28 feb. 2021 (RU 2020 5813, 2021 6).
 [^19]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 [^20]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^21]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 22 gen. 2021 (RU 2020 5813).
-[^22]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 22 gen. 2021 (RU 2020 5813).
+[^21]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 28 feb. 2021 (RU 2020 5813, 2021 6).
+[^22]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 28 feb. 2021 (RU 2020 5813, 2021 6).
 [^23]: Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
 [^24]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^25]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico), in vigore dal 12 dic. 2020 al 22 gen. 2021 (RU 2020 5377).
+[^25]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico), in vigore dal 12 dic. 2020 al 28 feb. 2021 (RU 2020 5377, 2021 6).
 [^26]: Introdotti dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Abrogati dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
 [^27]: Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
 [^28]: RS 192.12
 [^29]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 2 nov. 2020 (RU 2020 4503).
 [^30]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 [^31]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^32]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 22 gen. 2021 (RU 2020 5813).
-[^33]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 22 gen. 2021 (RU 2020 5813).
+[^32]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 28 feb. 2021 (RU 2020 5813, 2021 6).
+[^33]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 28 feb. 2021 (RU 2020 5813, 2021 6).
 [^34]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-[^35]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 22 gen. 2021 (RU 2020 5813).
-[^36]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 22 gen. 2021 (RU 2020 5813).
-[^37]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 22 gen. 2021 (RU 2020 5813).
+[^35]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 28 feb. 2021 (RU 2020 5813, 2021 6).
+[^36]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 28 feb. 2021 (RU 2020 5813, 2021 6).
+[^37]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 28 feb. 2021 (RU 2020 5813, 2021 6).
 [^38]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-[^39]: Abrogato dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), con effetto dal 22 dic. 2020 al 22 gen. 2021 (RU 2020 5813).
-[^40]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico), in vigore dal 12 dic. 2020 al 22 gen. 2021 (RU 2020 5377).
-[^41]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico), in vigore dal 12 dic. 2020 al 22 gen. 2021 (RU 2020 5377).
+[^39]: Abrogato dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), con effetto dal 22 dic. 2020 al 28 feb. 2021 (RU 2020 5813, 2021 6).
+[^40]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico), in vigore dal 12 dic. 2020 al 28 feb. 2021 (RU 2020 5377, 2021 6).
+[^41]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico), in vigore dal 12 dic. 2020 al 28 feb. 2021 (RU 2020 5377, 2021 6).
 [^42]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 [^43]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 [^44]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
@@ -577,7 +577,7 @@ Allegato
 [^57]: RS 822.11
 [^58]: RS 832.20
 [^59]: Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-[^60]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 22 gen. 2021 (RU 2020 5813).
+[^60]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 28 feb. 2021 (RU 2020 5813, 2021 6).
 [^61]: Introdotta dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 [^62]: Introdotta dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 [^63]: Le mod. possono essere consultate alla RU 2020 2213.
