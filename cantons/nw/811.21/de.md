@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "811.21"
 title: "Vollzugsverordnung zum Landratsbeschluss über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193586/de"
+version: "2021-01-15"
+source: "https://www.lexfind.ch/tolv/195151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33152"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Härtefallmassnahmen werden nur Unternehmen gewährt, welche:
 1. die Anforderungen gemäss Bundesrecht; und
 2. die zusätzlichen kantonalen Voraussetzungen gemäss dieser Verordnung erfüllen.
 
-Stand: 1. Januar 2021
+Stand: 15. Januar 2021
 
 1
 
@@ -53,8 +53,8 @@ kantonale Covid-19-Härtefallverordnung
 2. kantonale Voraussetzungen
 
 Unternehmen sind nur unterstützungsberechtigt, wenn sie:
-1. im Jahr 2018 und 2019 einen durchschnittlichen Jahresumsatz von
-mindestens 100'000 Franken erzielt haben;
+1.6 im Jahr 2018 und 2019 einen durchschnittlichen Jahresumsatz von
+mindestens 50'000 Franken erzielt haben;
 2. im Kanton Nidwalden eine operative Geschäftstätigkeit ausüben;
 3. im Kanton Nidwalden Geschäftsräumlichkeiten nutzen oder eigenes
 Personal beschäftigen; und
@@ -73,10 +73,10 @@ je Unternehmen nicht überschreiten.
 
 §5
 
-2. nicht rückzahlbare Beiträge
+2. nicht rückzahlbare Beiträge6
 
 Die nicht rückzahlbaren Beiträge belaufen sich jeweils auf höchstens
-10 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und
+20 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und
 2019 des Unternehmens und auf höchstens 300'000 Franken.
 §6
 
@@ -137,7 +137,7 @@ dass:
 gegenüber Aktionären, Gesellschafter oder nahestehenden Personen, welche einem Drittvergleich nicht standhalten;
 3. alle Angaben im eingereichten Formular wahr und vollständig sind;
 
-Stand: 1. Januar 2021
+Stand: 15. Januar 2021
 
 3
 
@@ -219,7 +219,7 @@ oder ablehnen.
 speziell erwähnt sind, sind zu bevorzugen;
 2. Bürgschaften haben in der Regel einen Darlehensbetrag von mindestens 100'000.- Franken abzusichern;
 
-Stand: 1. Januar 2021
+Stand: 15. Januar 2021
 
 5
 
@@ -313,11 +313,14 @@ Inkrafttreten, Übergangsbestimmung
 1 Diese Verordnung tritt am 1. Januar 2021 in Kraft; sie wird am 23. Dezember 2020 zusätzlich ausserordentlich im Internet veröffentlicht.
 2 Die Entscheidungskommission darf erst nach Inkrafttreten des Landratsbeschlusses vom 16. Dezember 2020 über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen3 nicht rückzahlbare Beiträge gewähren beziehungsweise Bürgschaften zusichern.
 
-Stand: 1. Januar 2021
+Stand: 15. Januar 2021
 
 7
 
 811.21
+
+kantonale Covid-19-Härtefallverordnung
+
 ____________________
 1
 
@@ -329,8 +332,9 @@ NG 811.2
 SR 951.262
 5
 SR 220
+6
+Fassung gemäss Regierungsratsbeschluss vom 14. Januar 2021, A 2021, 125; in Kraft
+seit 15. Januar 2021
 2
 
 8
-
-kantonale Covid-19-Härtefallverordnung
