@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.42"
 title: "Reglement über die Nutzung der Informations- und Kommunikationstechnik"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/134458/de"
+version: "2021-01-18"
+source: "https://www.lexfind.ch/tolv/200701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24098"
 format: "pdf"
 ---
@@ -24,9 +24,11 @@ Gesetzes über die Information und den Datenschutz vom 12. Februar
 beschliesst:
 
 I. Gegenstand
-§ 1. 1 Dieses Reglement regelt für alle Mitarbeitenden der Rö- Zweck
-misch-katholischen Körperschaft des Kantons Zürich die Nutzung der
-elektronischen Infrastrukturen und die Nutzung von Internet mit Informatikmitteln der Organisation sowie die Nutzung von E-Mail und Sozialen Medien.
+§ 1. 1 Dieses Reglement regelt für alle Mitarbeitenden und die Zweck
+Mitglieder des Synodalrats der Römisch-katholischen Körperschaft des
+Kantons Zürich die Nutzung der elektronischen Infrastrukturen und die
+Nutzung von Internet mit Informatikmitteln der Organisation sowie die
+Nutzung von E-Mail und Sozialen Medien.5
 2 Das Interesse der Körperschaft liegt dabei in der Sicherstellung
 der Datensicherheit und im Datenschutz, in einer möglichst wenig belasteten betrieblichen Informatikinfrastruktur (Speicherplatz, Netzwerkbandbreite) sowie in finanziellen (der Arbeitnehmer schuldet dem
 Arbeitgeber seine Arbeitszeit) und ideellen Interessen (Schutz vor Reputationsschäden). Dem stehen das Informations- und Kommunikationsinteresse sowie der Persönlichkeitsschutz der Arbeitnehmenden
@@ -34,7 +36,7 @@ gegenüber.
 3 Für Dritte, welche die Informatikmittel der Körperschaft nutzen,
 wird dieses Reglement auf vertraglicher Basis für verbindlich erklärt.
 
-1. 10. 19 - 106
+1. 4. 21 - 112
 
 1
 
@@ -116,7 +118,7 @@ sollte grundsätzlich nur während Pausen erfolgen.
 Server (Foto-, Video- und Musikdateien).
 3 Der Zugang zum Internet mit privaten Geräten ist nur im Gästebereich des WLAN erlaubt.
 
-1. 10. 19 - 106
+1. 4. 21 - 112
 
 3
 
@@ -180,10 +182,10 @@ einem ICT-Konzept.
 § 13. 1 Als Betreiberstellen gelten die Informatikdienste, die für Betreiberstelle
 den Betrieb der elektronischen Infrastruktur und der Dienste der Körperschaft zuständig sind.
 2 Durch Vertrag oder Weisung wird sichergestellt, dass die Betreiberstellen die rechtskonforme und sichere Nutzung der elektronischen Infrastruktur und der Dienste der Körperschaft ermöglichen.
-§ 14. 1 Die ICT-Stabsstelle der Verwaltung ist zuständig für den Zuständigkeit
-Betrieb des körperschaftseigenen Servers in der Verwaltung und die an ICT-Stabsstelle
-Verwaltung
-ihn angeschlossenen Peripheriegeräte.
+§ 14. Der Bereich ICT der Verwaltung ist zuständig für den Be- Zuständigkeit
+trieb des körperschaftseigenen Servers, die körperschaftseigene Netz- Bereich ICT der
+werkinfrastruktur in den Fach- und Dienststellen und Missionen sowie Verwaltung
+alle Clients (Desktop-PCs und Laptops) der Körperschaft.5
 2 Sie ist mithilfe der Betreiberstelle insbesondere zuständig für:
 a. die Installation eines Spam-Filters und die Löschung als Spam erkannter Daten,
 b. das Speichern sämtlicher E-Mails im E-Mail-Journal,
@@ -196,7 +198,7 @@ f. bei Bedarf personenbezogene Auswertungen gemäss § 21.
 Netzwerküberlastung) kann die ICT-Stabsstelle den Datenverkehr vorübergehend einschränken. Eine solche Massnahme wird im Intranet
 mitgeteilt.
 
-1. 10. 19 - 106
+1. 4. 21 - 112
 
 5
 
@@ -285,7 +287,7 @@ nal und der bzw. dem Datenschutzverantwortlichen der Körperschaft
 aufgrund der personenbezogenen Berichte, ob dem Personalausschuss
 beantragt wird, gegen die betreffende Person eine Administrativuntersuchung durchzuführen, oder ob andere Massnahmen zu treffen sind.
 2 Die Generalsekretärin bzw. der Generalsekretär teilt der betreffenden Person den Entscheid mit.
-1. 10. 19 - 106
+1. 4. 21 - 112
 
 7
 
@@ -316,6 +318,8 @@ OS 74, 488; Begründung siehe ABl 2019-06-14.
 LS 170.4.
 3 LS 182.10.
 4 LS 182.41.
+5 Fassung gemäss B vom 18. Januar 2021 (OS 76, 65; ABl 2021-02-05). In Kraft
+seit 18. Januar 2021.
 2
 
 8
