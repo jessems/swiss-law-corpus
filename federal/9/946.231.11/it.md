@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2019-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20190306/it/xml/fedlex-data-admin-ch-eli-cc-2002-710-20190306-it-xml-1.xml"
+version: "2021-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20210118/it/xml/fedlex-data-admin-ch-eli-cc-2002-710-20210118-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul commercio internazionale di diamanti grezzi
 
 (Ordinanza sui diamanti)
 
-del 29 novembre 2002 (Stato 6 marzo 2019)
+del 29 novembre 2002 (Stato 18 gennaio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -135,28 +135,28 @@ Allegato
 | Bangladesh | Norvegia |
 | Belarus | Nuova Zelanda |
 | Botswana | Panama |
-| Brasile | Repubblica Centrafricana |
-| Cambogia | Repubblica del Congo |
-| Camerun | Repubblica democratica del Congo |
-| Canada | Repubblica di Corea |
-| Cina | Russia |
-| Costa d’Avorio | Sierra Leone |
-| Emirati arabi uniti | Singapore |
-| Gabon | Sri Lanka |
-| Ghana | Stati Uniti d’America |
-| Giappone | Sudafrica |
-| Guinea | Svizzera |
-| Guyana | Swaziland |
-| India | Tailandia |
-| Indonesia | Tanzania |
-| Israele | Togo |
-| Kazakistan | Turchia |
-| Laos | Ucraina |
-| Lesotho | Unione europea[^11] |
-| Libano | Venezuela |
-| Liberia | Vietnam |
-| Malaysia | Zimbabwe |
-| Mali |  |
+| Brasile | Regno Unito |
+| Cambogia | Repubblica Centrafricana |
+| Camerun | Repubblica del Congo |
+| Canada | Repubblica democratica del Congo |
+| Cina | Repubblica di Corea |
+| Costa d’Avorio | Russia |
+| Emirati arabi uniti | Sierra Leone |
+| Gabon | Singapore |
+| Ghana | Sri Lanka |
+| Giappone | Stati Uniti d’America |
+| Guinea | Sudafrica |
+| Guyana | Svizzera |
+| India | Swaziland |
+| Indonesia | Tailandia |
+| Israele | Tanzania |
+| Kazakistan | Togo |
+| Laos | Turchia |
+| Lesotho | Ucraina |
+| Libano | Unione europea |
+| Liberia | Venezuela |
+| Malaysia | Vietnam |
+| Mali | Zimbabwe |
 
 Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 
@@ -170,4 +170,3 @@ Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 [^8]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^9]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^10]: Le mod. possono essere consultate alla RU 2002 4357.
-[^11]: Durante un periodo transitorio dal 1° febbraio 2020 al 31 dicembre 2020 il Regno Unito sarà trattato come uno Stato membro dell’Unione europea nelle questioni relative al sistema di certificazione PK.

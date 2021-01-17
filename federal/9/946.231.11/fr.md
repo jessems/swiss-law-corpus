@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2019-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20190306/fr/xml/fedlex-data-admin-ch-eli-cc-2002-710-20190306-fr-xml-1.xml"
+version: "2021-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20210118/fr/xml/fedlex-data-admin-ch-eli-cc-2002-710-20210118-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le commerce international des diamants bruts
 
 (Ordonnance sur les diamants)
 
-du 29 novembre 2002 (Etat le 6 mars 2019)
+du 29 novembre 2002 (Etat le 18 janvier 2021)
 
 Le Conseil fédéral suisse,
 
@@ -141,22 +141,22 @@ Annexe
 | Cambodge | Panama |
 | Cameroun | République centrafricaine |
 | Chine | République démocratique du Congo |
-| Congo | Russie |
-| Corée du Sud | Sierra Leone |
-| Côte d<br>’Yvoire | Singapour |
-| Emirats arabes unis | Sri Lanka |
-| États-Unis d’Amérique | Suisse |
-| Gabon | Swaziland |
-| Ghana | Tanzanie |
-| Guinée | Thaïlande |
-| Guyana | Togo |
-| Inde | Turquie |
-| Indonésie | Ukraine |
-| Israël | Union européenne[^10] |
-| Japon | Venezuela |
-| Kazakhstan | Vietnam |
-| Laos | Zimbabwe |
-| Lesotho |  |
+| Congo | Royaume-Uni |
+| Corée du Sud | Russie |
+| Côte d<br>’Yvoire | Sierra Leone |
+| Emirats arabes unis | Singapour |
+| États-Unis d’Amérique | Sri Lanka |
+| Gabon | Suisse |
+| Ghana | Swaziland |
+| Guinée | Tanzanie |
+| Guyana | Thaïlande |
+| Inde | Togo |
+| Indonésie | Turquie |
+| Israël | Ukraine |
+| Japon | Union européenne |
+| Kazakhstan | Venezuela |
+| Laos | Vietnam |
+| Lesotho | Zimbabwe |
 
 Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 
@@ -169,4 +169,3 @@ Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 [^7]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^8]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^9]: Les mod. peuvent être consultées au RO 2002 4357.
-[^10]: Pendant une période transitoire allant du 1er février 2020 au 31 décembre 2020, le Royaume-Uni est traité comme un État membre de l’Union européenne dans les questions liées au système de certification PK.
