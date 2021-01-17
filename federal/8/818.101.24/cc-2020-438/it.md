@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210101-it-xml-1.xml"
+version: "2021-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210118/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210118-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 19 giugno 2020 (Stato 18 gennaio 2021)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 3 e 8 della legge COVID-19 del 25 settembre 2020[^1];<br>visto l’articolo 63 capoverso 3 della legge del 15 dicembre 2000[^2] <br>sugli agenti terapeutici;<br>visto l’articolo 41 capoverso 1 della legge del 28 settembre 2012<sup>[^3]</sup> <br>sulle epidemie (LEp),[^4]
+visti gli articoli 3, 4 e 8 della legge COVID-19 del 25 settembre 2020[^1];<br>visto l’articolo 63 capoverso 3 della legge del 15 dicembre 2000[^2] sugli <br>agenti terapeutici; <br>visto l’articolo 41 capoverso 1 della legge del 28 settembre 2012<sup>[^3]</sup> sulle epidemie (LEp),[^4]
 
 ordina:
 
@@ -368,13 +368,48 @@ In caso di assemblee di società, l’organizzatore può disporre, a prescindere
 
 <sup>2</sup> L’organizzatore decide durante il termine di cui all’articolo 29 capoverso 4. La disposizione deve essere comunicata per scritto o pubblicata in forma elettronica al più tardi quattro giorni prima della manifestazione.[^49]
 
+# Capitolo 4a:[^50] Provvedimenti per proteggere i lavoratori particolarmente a rischio
+
+###### Art. 27a
+
+<sup>1</sup> Il datore di lavoro permette ai lavoratori particolarmente a rischio di adempiere da casa i loro obblighi lavorativi. Adotta provvedimenti organizzativi e tecnici idonei a tal fine. Per l’adempimento da casa dei loro obblighi lavorativi disposto in virtù della presente disposizione, ai lavoratori non è dovuta alcuna indennità per spese.
+
+<sup>2</sup> Se non è possibile adempiere da casa gli obblighi lavorativi abituali, il datore di lavoro assegna al lavoratore interessato, in deroga al contratto di lavoro e senza modifica della retribuzione, un lavoro alternativo equivalente che può essere svolto da casa.
+
+<sup>3</sup>
+
+Se, per motivi aziendali, è indispensabile la totale o parziale presenza sul posto di lavoratori particolarmente a rischio, questi ultimi possono essere occupati nella loro attività abituale sul posto se sono adempiute le seguenti condizioni:
+
+- a. la postazione di lavoro è organizzata in modo da evitare qualsiasi contatto stretto con altre persone, in particolare mediante la messa a disposizione di uno spazio individuale o di uno spazio di lavoro chiaramente delimitato; oppure
+- b. nei casi in cui non è sempre possibile evitare un contatto stretto, sono adottati ulteriori provvedimenti di protezione secondo il principio STOP (sostituzione, misure tecniche, misure organizzative, misure di protezione individuale).
+
+<sup>4</sup> Se non è possibile occupare i lavoratori interessati secondo i capoversi 1–3, il datore di lavoro assegna loro, in deroga al contratto di lavoro e senza modifica della retribuzione, un lavoro alternativo equivalente sul posto per il quale sono adempiute le condizioni di cui al capoverso 3 lettere a e b.
+
+<sup>5</sup> Prima di adottare i provvedimenti previsti, il datore di lavoro sente i lavoratori interessati. Documenta per scritto i provvedimenti decisi e li comunica in modo adeguato ai lavoratori.
+
+<sup>6</sup> I lavoratori interessati possono rifiutare un lavoro assegnato loro se il datore di lavoro non adempie le condizioni di cui ai capoversi 1−4 o se, per motivi particolari, considerano troppo elevato il rischio di contagio da coronavirus per sé stessi malgrado i provvedimenti adottati dal datore di lavoro secondo i capoversi 3 e 4. Il datore di lavoro può esigere un certificato medico.
+
+<sup>7</sup> Se non è possibile occupare i lavoratori interessati secondo i capoversi 1−4 oppure se questi rifiutano il lavoro loro assegnato secondo il capoverso 6, il datore di lavoro li esenta dall’obbligo di lavorare con continuazione del pagamento dello stipendio.
+
+<sup>8</sup> I lavoratori attestano la loro condizione di persone particolarmente a rischio mediante un’autodichiarazione. Il datore di lavoro può esigere un certificato medico.
+
+<sup>9</sup> Al diritto all’indennità per perdita di guadagno per il coronavirus si applica l’articolo 2 capoverso 3<sup>quater</sup> dell’ordinanza COVID-19 perdita di guadagno del 20 marzo 2020[^51].
+
+<sup>10</sup> Sono considerate particolarmente a rischio le donne incinte e le persone non vaccinate contro il COVID-19 e che soffrono in particolare delle seguenti patologie: ipertensione arteriosa, diabete, malattie cardiovascolari, malattie croniche delle vie respiratorie, malattie o terapie che indeboliscono il sistema immunitario, cancro, obesità.
+
+<sup>11</sup> Le patologie di cui al capoverso 10 sono precisate nell’allegato 7 in base a criteri medici. L’elenco di questi criteri non è esaustivo. È fatta salva la valutazione clinica del rischio nel singolo caso.
+
+<sup>12</sup> L’UFSP aggiorna costantemente l’allegato 7.
+
+<sup>13</sup> Alla protezione generale dei lavoratori si applica l’articolo 10 dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^52].
+
 # Capitolo 5: Disposizioni finali
 
 ###### Art. 28 Abrogazione di un altro atto normativo
 
-L’ordinanza 2 COVID-19 del 13 marzo 2020[^50] è abrogata.
+L’ordinanza 2 COVID-19 del 13 marzo 2020[^53] è abrogata.
 
-###### Art. 28a[^51] Disposizione transitoria della modifica dell’11 settembre 2020
+###### Art. 28a[^54] Disposizione transitoria della modifica dell’11 settembre 2020
 
 I dispositivi di protezione individuale autorizzati in virtù dell’articolo 24 del diritto anteriore possono continuare a essere immessi in commercio fino al 30 giugno 2021.
 
@@ -382,11 +417,11 @@ I dispositivi di protezione individuale autorizzati in virtù dell’articolo 24
 
 <sup>1</sup> La presente ordinanza entra in vigore il 22 giugno 2020 alle ore 00.00.
 
-<sup>2</sup> Si applica fino al 13 settembre 2020.[^52]
+<sup>2</sup> Si applica fino al 13 settembre 2020.[^55]
 
-<sup>3</sup> ...[^53]
+<sup>3</sup> ...[^56]
 
-<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2021.[^54]
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2021.[^57]
 
 Allegato 1
 
@@ -480,7 +515,7 @@ Allegato 4
 - 44. Immunoterapia contro il COVID-19
 - 45. Gas medicinali
 
-## 2. Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 2001[^55] <br>relativa ai dispositivi medici
+## 2. Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 2001[^58] <br>relativa ai dispositivi medici
 
 - 1. Respiratori
 - 2. Apparecchi di monitoraggio per la medicina intensiva
@@ -493,7 +528,7 @@ Allegato 4
 
 ## 3. Dispositivi di protezione individuale e altri dispositivi
 
-### 3.1 Dispositivi di protezione individuale ai sensi dell’ordinanza <br>del 25 ottobre 2017[^56] sui DPI
+### 3.1 Dispositivi di protezione individuale ai sensi dell’ordinanza <br>del 25 ottobre 2017[^59] sui DPI
 
 - 1. Mascherine di protezione delle vie respiratorie (FFP 2 e FFP3)
 - 2. Camici protettivi
@@ -559,20 +594,20 @@ Allegato 6
 | Prestazione | Importo massimo |
 |---|---|
 | Colloquio con il paziente e prelievo del campione, compreso il materiale di protezione, da parte del fornitore di prestazioni secondo l’articolo 26 capoverso 2 | 25 fr. |
-| Invio del risultato del test da parte del fornitore di prestazioni secondo l’articolo 26 capoverso 2 alla persona testata e alle autorità competenti secondo l’articolo 12 capoverso 1 LEp[^57] e, in caso d’infezione accertata, richiesta del codice di attivazione generato dal sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 <br>(sistema TP) | 2,50 fr. |
+| Invio del risultato del test da parte del fornitore di prestazioni secondo l’articolo 26 capoverso 2 alla persona testata e alle autorità competenti secondo l’articolo 12 capoverso 1 LEp[^60] e, in caso d’infezione accertata, richiesta del codice di attivazione generato dal sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 <br>(sistema TP) | 2,50 fr. |
 | Colloquio medico-paziente dettagliato per stabilire l’indicazione da parte del medico, se del caso | 22,50 fr. |
 
 - b. per l’analisi di biologia molecolare:
 
 | Prestazione | Importo massimo |
 |---|---|
-| Se eseguita dai laboratori secondo l’articolo 54 capoverso 3 OAMal[^58] su incarico di un altro fornitore di prestazioni secondo l’articolo 26 capoverso 2, di cui: per l’analisi e la dichiarazione alle autorità secondo l’articolo 12 capoverso 2 LEp <br>per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo <br>del campione | 106 fr. <br><br><br><br> 82 fr.<br><br> 24 fr. |
+| Se eseguita dai laboratori secondo l’articolo 54 capoverso 3 OAMal[^61] su incarico di un altro fornitore di prestazioni secondo l’articolo 26 capoverso 2, di cui: per l’analisi e la dichiarazione alle autorità secondo l’articolo 12 capoverso 2 LEp <br>per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo <br>del campione | 106 fr. <br><br><br><br> 82 fr.<br><br> 24 fr. |
 | Se eseguita dai laboratori secondo l’articolo 54 capoverso 3 OAMal senza incarico di un fornitore di prestazioni secondo l’articolo 26 capoverso 2, di cui: per l’analisi e la dichiarazione alle autorità secondo l’articolo 12 capoverso 2 LEp <br>per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo <br>del campione | 87 fr.<br><br><br> 82 fr.<br><br> 5 fr. |
 | Se eseguita dai laboratori d’ospedale secondo l’articolo 54 capoverso 2 OAMal per i bisogni dell’ospedale, di cui: per l’analisi e la dichiarazione alle autorità secondo l’articolo 12 capoverso 2 LEp <br>per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo <br>del campione | 87 fr.<br><br><br> 82 fr. <br><br> 5 fr. |
 
-### 1.1-1.4[^59]...
+## 1.1 - 1.4[^62] ...
 
-### 1.5 Secondo PCR per il SARS-CoV-2 specifico per le mutazioni
+## 1.5 Secondo PCR per il SARS-CoV-2 specifico per le mutazioni
 
 - 1.5.1 Per il secondo PCR specifico per rilevare le mutazioni del virus SARS-CoV-2 la Confederazione assume al massimo 106 franchi.
 - 1.5.2 L’importo di cui al numero 1.5.1 comprende le prestazioni e i costi seguenti:
@@ -628,10 +663,104 @@ Allegato 6
 - 4.2 Se su una persona sono eseguite lo stesso giorno un’analisi di biologia molecolare per il SARS-CoV-2 secondo il numero 1 e un’analisi immunologica degli antigeni SARS-CoV-2 o un test rapido SARS-CoV-2 secondo il numero 3, la Confederazione assume *una tantum* l’importo per il prelievo del campione secondo i numeri 1.2 lettera a e 3.2 lettera a, nonché quello per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione o soltanto per il disbrigo dell’incarico secondo i numeri 1.2 lettera b e 3.2 lettera b.
 - 4.3 Se su una persona sono eseguite dallo stesso fornitore di prestazioni secondo l’articolo 26 capoverso 2 un’analisi di biologia molecolare per il SARS-CoV-2 secondo il numero 1.1 e un secondo PCR specifico per le mutazioni del virus SARS-CoV-2 secondo il numero 1.5 o un sequenziamento del SARS-CoV-2 secondo il numero 1.6, la Confederazione assume *una tantum* l’importo per il disbrigo dell’incarico e i costi generali secondo i numeri 1.1.2 lettera b, 1.5.2 lettera a o 1.6.2 lettera a.
 
+Allegato 7
+
+(art. 27*a* cpv. 11)
+
+# Precisazioni mediche sulle malattie che rendono le persone interessate particolarmente a rischio
+
+Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio particolare soltanto per determinate categorie di persone adulte. I criteri seguenti si riferiscono pertanto unicamente a persone adulte.
+
+## 1. Ipertensione arteriosa
+
+- – Ipertensione arteriosa con danno agli organi bersaglio
+- – Ipertensione arteriosa resistente alla terapia
+
+## 2. Malattie cardiovascolari
+
+### 2.1 Criteri generali
+
+- – Pazienti con dispnea della classe funzionale NYHA II–IV e NT-pro BNP > 125 pg/ml
+- – Pazienti con almeno due fattori di rischio cardiovascolare (di cui uno è il diabete o l’ipertensione arteriosa)
+- – Ictus cerebrale pregresso e/o vascolopatia sintomatica
+- – Insufficienza renale cronica (stadio 3, GFR < 60 ml/min)
+
+### 2.2 Altri criteri
+
+#### 2.2.1 Cardiopatie coronariche
+
+- – Infarto miocardico (STEMI e NSTEMI) negli ultimi dodici mesi
+- – Sindrome coronarica cronica sintomatica, nonostante la terapia farmacologica (indipendentemente da un’eventuale precedente rivascolarizzazione)
+
+#### 2.2.2 Malattie delle valvole cardiache
+
+- – Stenosi da moderata a severa o severa e/o rigurgito valvolare, in aggiunta ad almeno un criterio generale
+- – Tutte le sostituzioni valvolari chirurgiche o percutanee, in aggiunta ad almeno un criterio generale
+
+#### 2.2.3 Insufficienza cardiaca
+
+- – Pazienti con dispnea della classe funzionale NYHA II–IV o NT-pro BNP > 125 pg/ml, nonostante la terapia farmacologica per tutti i valori LVEF (HFpEF, HFmrEF, HFrEF)
+- – Cardiomiopatie di tutte le eziologie
+- – Ipertensione arteriosa polmonare
+
+#### 2.2.4 Aritmie cardiache
+
+- – Fibrillazione atriale con un punteggio CHA2DS2-VASc pari ad almeno 2
+- – Precedente impianto di un pacemaker cardiaco (incl. ICD e/o CRT), in aggiunta a un criterio generale
+
+#### 2.2.5 Cardiopatie congenite dell’adulto
+
+- – Cardiopatia congenita dopo valutazione individuale da parte del cardiologo curante
+
+## 3. Malattie croniche delle vie respiratorie
+
+- – Malattie polmonari ostruttive croniche allo stadio GOLD II–IV
+- – Enfisema polmonare
+- – Forme di asma bronchiale particolarmente severe e non controllate
+- – Malattie polmonari interstiziali
+- – Cancro attivo ai polmoni
+- – Ipertensione arteriosa polmonare
+- – Malattia vascolare polmonare
+- – Sarcoidosi attiva
+- – Fibrosi cistica
+- – Infezioni polmonari croniche (micobatteriosi atipiche, bronchiectasie ecc.)
+- – Pazienti sottoposti a respirazione artificiale
+
+## 4. Diabete
+
+- – Diabete mellito, con complicanze tardive o con un valore di HbA1c > 8 %
+
+## 5. Malattie o terapie che indeboliscono il sistema immunitario
+
+- – Immunodepressione severa (p. es. CD4+ < 200µl)
+- – Neutropenia (< 1000 neutrofili/µl) durante ≥ 1 settimana
+- – Linfocitopenia (< 200 linfociti/µl)
+- – Immunodeficienze ereditarie
+- – Assunzione di medicamenti che sopprimono la risposta immunitaria (p. es. assunzione prolungata di glucocorticoidi, anticorpi monoclonali, citostatici ecc.)
+- – Linfomi aggressivi (tutti i tipi)
+- – Leucemia linfatica acuta
+- – Leucemia mieloide acuta
+- – Leucemia promielocitica acuta
+- – Leucemia prolinfocitica a cellule T
+- – Linfomi primari del sistema nervoso centrale
+- – Trapianto di cellule staminali
+- – Amiloidosi (amiloidosi da catene leggere (AL))
+- – Leucemia linfatica cronica
+- – Mieloma multiplo
+- – Anemia falciforme
+
+## 6. Cancro
+
+- – Malattie tumorali in corso di trattamento medico
+
+## 7. Obesità
+
+- – Pazienti con un indice di massa corporea (IMC) pari o superiore a 40 kg/m<sup>2</sup>
+
 [^1]: RS 818.102
 [^2]: RS 812.21
 [^3]: RS 818.101
-[^4]: Nuovo testo giusta il n. I dell’O del 21 dic. 2020, in vigore dalle ore 13.00 del 21 dic. 2020 (RU 2020 6395).
+[^4]: Nuovo testo giusta il n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
 [^5]: Nuovo testo giusta il n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere, dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vigore dal 6 lug. 2020 (RU 2020 2611).
 [^6]: RS 142.20
 [^7]: RS 0.142.112.681
@@ -677,13 +806,16 @@ Allegato 6
 [^47]: Consultabili su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive > Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione obbligatoria > Formulari per la dichiarazione.
 [^48]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
 [^49]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 14 set. 2020 (RU 2020 3695).
-[^50]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
-[^51]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020 3695).
-[^52]: Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
-[^53]: Abrogato dal n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
-[^54]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 14 set. 2020 (RU 2020 3695).
-[^55]: RS 812.213
-[^56]: RS 930.115
-[^57]: RS 818.101
-[^58]: RS 832.102
-[^59]: Entrano in vigore il 28 gen. 2021 (RU 2021 54).
+[^50]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
+[^51]: RS 830.31
+[^52]: RS 818.101.26
+[^53]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
+[^54]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020 3695).
+[^55]: Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
+[^56]: Abrogato dal n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
+[^57]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 14 set. 2020 (RU 2020 3695).
+[^58]: RS 812.213
+[^59]: RS 930.115
+[^60]: RS 818.101
+[^61]: RS 832.102
+[^62]: Entrano in vigore il 28 gen. 2021 (RU 2021 54).
