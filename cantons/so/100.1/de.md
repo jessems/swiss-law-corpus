@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "100.1"
 title: "Verordnung über Massnahmen des Kantons Solothurn zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-27"
-source: "https://www.lexfind.ch/tolv/192442/de"
+version: "2021-01-18"
+source: "https://www.lexfind.ch/tolv/200057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33010"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über Massnahmen des
 Kantons Solothurn zur Bekämpfung der
 Covid-19-Epidemie (V Covid-19)
-Vom 21. Oktober 2020 (Stand 27. Dezember 2020)
+Vom 21. Oktober 2020 (Stand 18. Januar 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn
@@ -35,11 +35,10 @@ bei Personen, die nachweisen können, dass sie aus besonderen Gründen, insbeson
 Für geschlossene, private Personentransporte wird empfohlen, dass jede
 Person eine Gesichtsmaske trägt, sofern Personen transportiert werden, die
 nicht im gleichen Haushalt leben.
-§ 1ter* Verbot von Menschenansammlungen im öffentlichen Raum
-1
-Zusammenkünfte und Treffen von mehr als 5 Personen im öffentlichen
-Raum, wie insbesondere auf öffentlichen Plätzen, auf Spazierwegen und in
-Parkanlagen, sind verboten.
+§ 1ter*
+
+…
+
 § 2*
 
 …
@@ -56,6 +55,10 @@ a)*
 b)* Shishabars;
 bbis)* …
 bter)* …
+bquater)*
+…
+c)
+Erotik- und Sexbetriebe.
 1)
 
 BGS 111.1.
@@ -65,31 +68,10 @@ GS 2020, 60
 1
 
 100.1
-bquater)*
-c)
-Erotik- und Sexbetriebe.
+§ 2ter*
 
 …
 
-§ 2ter* Schliessung von Einkaufsläden und Märkten
-1
-Einkaufsläden und Märkte sind für das Publikum geschlossen, wobei die
-Abholung bestellter Waren vor Ort zulässig ist.
-2
-Absatz 1 gilt nicht für folgende Einrichtungen:
-a)
-Lebensmittelläden und sonstige Läden, wie insbesondere Kioske und
-Tankstellenshops, die Lebensmittel oder andere Güter des kurzfristigen und täglichen Bedarfs verkaufen;
-b)
-Apotheken, Drogerien und Läden für medizinische Hilfsmittel, wie
-insbesondere Brillen und Hörgeräte;
-c)
-Verkaufsstellen von Telekommunikationsanbietern;
-d)
-Reparatur- und Heimwerkergeschäfte, wie insbesondere Heimwerker- und Gartenläden, Eisenwarengeschäfte, Schuhmachereien, Wäschereien, Nähereien, Schlossereien, Garagen und Fahrradgeschäfte
-mit Reparaturwerkstätten;
-e)
-Blumenläden.
 § 3*
 
 …*
@@ -109,26 +91,16 @@ bter)* …
 c)*
 …
 1bis
-In öffentlich zugänglichen Einrichtungen und Betrieben stattfindende
-religiöse Veranstaltungen sind mit bis zu 30 Personen zulässig.*
+…*
 2
 …*
 3
 …*
 3bis
-Für nicht ausschliesslich an einem bestimmten, eingegrenzten Ort stattfindende Veranstaltungen und Aktivitäten, bei welchen sich die teilnehmenden Personen in regelmässiger Bewegung befinden, gelten in belebten Bereichen von urbanen Zentren und Dorfkernen sowie in weiteren Bereichen des öffentlichen Raums, in welchen aufgrund der dort vorhandenen Konzentration von Personen der Mindestabstand von 1.5 Metern nicht
-eingehalten werden kann, die folgenden Vorgaben:*
-a)
-Die Grösse der Gruppen darf höchstens 5 Personen betragen.
-b)
-Zwischen den verschiedenen Gruppen gilt ein Mindestabstand von
-3 Metern.
+…*
 4
 …*
-
-2
-
-100.1
+4bis
 Die Organisatorinnen und Organisatoren von Veranstaltungen haben
 pro Teilnehmergruppe von mindestens einer Person sowie von Einzelpersonen folgende, durch geeignete Vorkehrungen auf deren Korrektheit hin
 zu überprüfende Kontaktdaten zu erheben:*
@@ -153,16 +125,18 @@ Abrufverfahrens zugreifen kann.*
 Die Absätze 4bis und 4ter sind sinngemäss auf Personen, welche im Rahmen der beruflichen Tätigkeit mitwirken, und Personen, die bei der Durchführung der Veranstaltung mithelfen, anwendbar.*
 4quinquies
 Die Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten richten sich nach Artikel 5 Absatz 3 der Verordnung über Massnahmen
-in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19Verordnung besondere Lage) vom 19. Juni 20201).*
-4bis
+in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19Verordnung besondere Lage) vom 19. Juni 2020 1).*
+§ 4bis*
 
-§ 4bis* Homeoffice
-1
-Die Arbeitgeberinnen und Arbeitgeber sorgen dafür, dass die Arbeitnehmerinnen und Arbeitnehmer ihre Arbeitsverpflichtungen so weit als möglich von zu Hause aus erfüllen können.
+1)
+
 2
-Die Arbeitgeberinnen und Arbeitgeber ermöglichen Homeoffice durch
-organisatorische und technische Massnahmen, soweit diese wirtschaftlich
-zumutbar sind.
+
+…
+
+SR 818.101.26.
+
+100.1
 § 5
 Strafbestimmung
 1
@@ -171,14 +145,16 @@ Widerhandlungen gegen die Vorschriften dieser Verordnung werden gemäss Artikel 
 RRB Nr. 2020/1474 vom 21. Oktober 2020.
 Inkrafttreten am 22. Oktober 2020.
 Die Notverordnung gilt längstens bis zum 31. Januar 2021.
+Mit RRB Nr. 2021/34 wurde die Geltungsdauer der Verordnung bis zum
+28. Februar 2021 verlängert.
+Mit RRB Nr. 2021/234 wurde die Geltungsdauer der Verordnung bis zum
+30. April 2021 verlängert.
 Publiziert im Amtsblatt vom 23. Oktober 2020.
 Vom Kantonsrat genehmigt am 11. November 2020 (KRB Nr. RG 0192/2020,
 RG 0193/2020, RG 0196/2020).
 
-1)
 2)
 
-SR 818.101.26.
 SR 818.101.
 
 3
@@ -563,8 +539,18 @@ bquater)
 § 4 Abs. 4quin-
 
 22.12.2020
+14.01.2021
+14.01.2021
+14.01.2021
+14.01.2021
+14.01.2021
 
 23.12.2020
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
 
 Änderung
 geändert
@@ -644,8 +630,18 @@ GS 2020, 93
 GS 2020, 93
 
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 GS 2020, 93
+GS 2021, 1
+GS 2021, 1
+GS 2021, 1
+GS 2021, 1
+GS 2021, 1
 
 quies
 
@@ -655,6 +651,11 @@ GS 2020, 93
 quies
 
 § 4bis
+§ 1ter
+§ 2ter
+§ 4 Abs. 1bis
+§ 4 Abs. 3bis
+§ 4bis
 
 5
 
@@ -662,6 +663,7 @@ quies
 * Änderungstabelle - Nach Artikel
 Element
 § 1bis
+§ 1ter
 § 1ter
 §2
 § 2 Abs. 1
@@ -677,6 +679,7 @@ Element
 Beschluss
 26.10.2020
 26.10.2020
+14.01.2021
 08.12.2020
 30.10.2020
 30.10.2020
@@ -691,6 +694,7 @@ Beschluss
 Inkrafttreten
 27.10.2020
 27.10.2020
+18.01.2021
 11.12.2020
 30.10.2020
 30.10.2020
@@ -705,6 +709,7 @@ Inkrafttreten
 GS Fundstelle
 GS 2020, 61
 GS 2020, 61
+GS 2021, 1
 GS 2020, 80
 GS 2020, 68
 GS 2020, 68
@@ -724,6 +729,7 @@ GS 2020, 93
 Änderung
 eingefügt
 eingefügt
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -755,6 +761,7 @@ bter)
 bquater)
 § 2bis Abs. 1,
 bquater)
+§ 2ter
 § 2ter
 §3
 
@@ -803,12 +810,15 @@ aufgehoben
 GS 2020, 93
 
 22.12.2020
+14.01.2021
 30.10.2020
 
 27.12.2020
+18.01.2021
 30.10.2020
 
 GS 2020, 93
+GS 2021, 1
 GS 2020, 68
 
 §3
@@ -831,8 +841,6 @@ GS 2020, 68
 § 3 Abs. 3, a)
 § 3 Abs. 3, b)
 § 3 Abs. 3, c)
-§ 3 Abs. 3, d)
-§ 3 Abs. 3, e)
 
 22.12.2020
 26.10.2020
@@ -844,8 +852,6 @@ GS 2020, 68
 30.10.2020
 08.12.2020
 30.10.2020
-08.12.2020
-08.12.2020
 08.12.2020
 08.12.2020
 08.12.2020
@@ -865,10 +871,9 @@ GS 2020, 68
 11.12.2020
 11.12.2020
 11.12.2020
-11.12.2020
-11.12.2020
 
 eingefügt
+aufgehoben
 Sachüberschrift
 geändert
 Sachüberschrift
@@ -884,8 +889,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -912,11 +915,11 @@ GS 2020, 80
 GS 2020, 80
 GS 2020, 80
 GS 2020, 80
-GS 2020, 80
-GS 2020, 80
 
 100.1
 Element
+§ 3 Abs. 3, d)
+§ 3 Abs. 3, e)
 § 3 Abs. 3bis
 § 3 Abs. 3ter
 § 3 Abs. 3quater
@@ -927,8 +930,12 @@ Beschluss
 08.12.2020
 08.12.2020
 08.12.2020
+08.12.2020
+08.12.2020
 
 Inkrafttreten
+11.12.2020
+11.12.2020
 11.12.2020
 11.12.2020
 11.12.2020
@@ -939,8 +946,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
+GS 2020, 80
+GS 2020, 80
 GS 2020, 80
 GS 2020, 80
 GS 2020, 80
@@ -978,11 +989,13 @@ GS 2020, 61
 § 4 Abs. 1, c)
 § 4 Abs. 1bis
 § 4 Abs. 1bis
+§ 4 Abs. 1bis
 § 4 Abs. 2
 § 4 Abs. 3
 § 4 Abs. 3
 § 4 Abs. 3
 § 4 Abs. 3
+§ 4 Abs. 3bis
 § 4 Abs. 3bis
 § 4 Abs. 4
 § 4 Abs. 4
@@ -1008,12 +1021,14 @@ GS 2020, 61
 08.12.2020
 08.12.2020
 22.12.2020
+14.01.2021
 26.10.2020
 26.10.2020
 30.10.2020
 08.12.2020
 22.12.2020
 30.10.2020
+14.01.2021
 26.10.2020
 30.10.2020
 08.12.2020
@@ -1038,12 +1053,14 @@ GS 2020, 61
 11.12.2020
 11.12.2020
 23.12.2020
+18.01.2021
 27.10.2020
 27.10.2020
 30.10.2020
 11.12.2020
 23.12.2020
 30.10.2020
+18.01.2021
 27.10.2020
 30.10.2020
 11.12.2020
@@ -1073,11 +1090,13 @@ aufgehoben
 eingefügt
 geändert
 aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 eingefügt
 geändert
 aufgehoben
@@ -1087,47 +1106,54 @@ eingefügt
 eingefügt
 
 22.12.2020
+14.01.2021
 
 23.12.2020
+18.01.2021
 
 eingefügt
+aufgehoben
 
+GS 2020, 93
+GS 2021, 1
+
+quies
+
+GS 2020, 61
+GS 2020, 80
+GS 2020, 93
+GS 2020, 61
+GS 2020, 68
+GS 2020, 61
+GS 2020, 68
+GS 2020, 80
+GS 2020, 68
+GS 2020, 80
+GS 2020, 68
+GS 2020, 80
+GS 2020, 61
+GS 2020, 80
+GS 2020, 80
+GS 2020, 93
+GS 2021, 1
+GS 2020, 61
+GS 2020, 61
+GS 2020, 68
+GS 2020, 80
+GS 2020, 93
+GS 2020, 68
+GS 2021, 1
+GS 2020, 61
+GS 2020, 68
+GS 2020, 80
+GS 2020, 93
+GS 2020, 93
+GS 2020, 93
 GS 2020, 93
 
 quies
 
-GS 2020, 61
-GS 2020, 80
-GS 2020, 93
-GS 2020, 61
-GS 2020, 68
-GS 2020, 61
-GS 2020, 68
-GS 2020, 80
-GS 2020, 68
-GS 2020, 80
-GS 2020, 68
-GS 2020, 80
-GS 2020, 61
-GS 2020, 80
-GS 2020, 80
-GS 2020, 93
-GS 2020, 61
-GS 2020, 61
-GS 2020, 68
-GS 2020, 80
-GS 2020, 93
-GS 2020, 68
-GS 2020, 61
-GS 2020, 68
-GS 2020, 80
-GS 2020, 93
-GS 2020, 93
-GS 2020, 93
-GS 2020, 93
-
-quies
-
+§ 4bis
 § 4bis
 
 7
