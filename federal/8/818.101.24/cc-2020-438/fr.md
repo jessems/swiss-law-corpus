@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210101-fr-xml-1.xml"
+version: "2021-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210118/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210118-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 1<sup>er</sup> janvier 2021)
+du 19 juin 2020 (Etat le 18 janvier 2021)
 
 Le Conseil fédéral suisse,
 
-vu les art. 3 et 8 de la loi COVID-19 du 25 septembre 2020[^1],<br>vu l’art. 63, al. 3, de la loi du 15 décembre 2000 sur les produits thérapeutiques[^2],<br>vu l’art. 41, al. 1, de la loi du 28 septembre 2012 sur les épidémies (LEp)[^3],[^4]
+vu les art. 3, 4 et 8 de la loi COVID-19 du 25 septembre 2020[^1],<br>vu l’art. 63, al. 3, de la loi du 15 décembre 2000 sur les produits thérapeutiques[^2],<br>vu l’art. 41, al. 1, de la loi du 28 septembre 2012 sur les épidémies (LEp)<sup>[^3]</sup>,[^4]
 
 arrête:
 
@@ -368,13 +368,48 @@ L’organisateur d’une assemblée de société peut, quel que soit le nombre p
 
 <sup>2</sup> Il est habilité à prendre cette décision durant toute la période visée à l’art. 29, al. 4. Il doit la notifier par écrit ou la publier sous forme électronique au plus tard 4 jours avant l’assemblée.[^49]
 
+# Chapitre 4a[^50] Mesures de protection des employés vulnérables
+
+###### Art. 27a
+
+<sup>1</sup> L’employeur permet à ses employés vulnérables de remplir leurs obligations professionnelles depuis leur domicile. À cette fin, il prend les mesures organisationnelles et techniques qui sʼimposent. Les employés n’ont droit à aucun remboursement de frais pour remplir leurs obligations professionnelles depuis leur domicile en vertu de la présente disposition.
+
+<sup>2</sup> Si lʼemployé ne peut pas remplir ses obligations professionnelles habituelles depuis son domicile, son employeur lui attribue des tâches de substitution équivalentes quʼil peut effectuer depuis son domicile et les rétribue au même salaire, même si elles divergent du contrat de travail.
+
+<sup>3</sup>
+
+Si, pour des raisons dʼexploitation, la présence dʼemployés vulnérables sur place est indispensable en tout ou partie, ces derniers peuvent exercer leur activité habituelle sur place, pour autant que les conditions suivantes soient remplies:
+
+- a. la place de travail est aménagée de sorte que tout contact étroit avec dʼautres personnes soit exclu, notamment en mettant à disposition un bureau individuel ou une zone clairement délimitée;
+- b. dans les cas où un contact étroit sʼavère parfois inévitable, des mesures de protection supplémentaires sont prises, selon le principe STOP (substitution, technique, organisation, personnel).
+
+<sup>4</sup> Sʼil nʼest pas possible dʼoccuper les employés concernés conformément aux al. 1 à 3, lʼemployeur leur attribue sur place des tâches de substitution équivalentes respectant les prescriptions visées à lʼal. 3, let. a et b, et les rétribue au même salaire, même si elles divergent du contrat de travail.
+
+<sup>5</sup> Lʼemployeur consulte les employés concernés avant de prendre les mesures prévues. Il consigne par écrit les mesures décidées et les communique de manière appropriée aux employés.
+
+<sup>6</sup> Lʼemployé concerné peut refuser dʼaccomplir une tâche qui lui a été attribuée si lʼemployeur ne remplit pas les conditions visées aux al. 1 à 4 ou si, pour des raisons particulières, il estime que le risque dʼinfection au coronavirus est trop élevé malgré les mesures prises par lʼemployeur au sens des al. 3 et 4. Lʼemployeur peut exiger un certificat médical.
+
+<sup>7</sup> Sʼil nʼest pas possible dʼoccuper les employés concernés conformément aux al. 1 à 4, ou dans le cas dʼun refus visé à lʼal. 6, lʼemployeur les dispense de leurs obligations professionnelles avec maintien du paiement de leur salaire.
+
+<sup>8</sup> Les employés font valoir leur vulnérabilité moyennant une déclaration personnelle. Lʼemployeur peut exiger un certificat médical.
+
+<sup>9</sup> L’octroi des allocations pour perte de gain COVID-19 est régi par l’art. 2, al. 3<sup>quater</sup>, de l’ordonnance du 20 mars 2020 sur les pertes de gain COVID-19[^51].
+
+<sup>10</sup> Par personnes vulnérables, on entend les femmes enceintes et les personnes qui n’ont pas été vaccinées contre le COVID-19 et qui souffrent notamment des pathologies suivantes: hypertension artérielle, diabète, maladie cardio-vasculaire, affection chronique des voies respiratoires, faiblesse immunitaire due à une maladie ou à un traitement, cancer, obésité.
+
+<sup>11</sup> Les pathologies visées à lʼal. 10 sont précisées à lʼannexe 7 à lʼaide de critères médicaux. La liste de ces critères n’est pas exhaustive. Une évaluation clinique de la vulnérabilité dans le cas d’espèce est réservée.
+
+<sup>12</sup> LʼOFSP actualise en permanence lʼannexe 7.
+
+<sup>13</sup> L’art. 10 de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^52] s’applique à la protection générale des employés.
+
 # Chapitre 5 Dispositions finales
 
 ###### Art. 28 Abrogation d’un autre acte
 
-L’ordonnance 2 COVID-19 du 13 mars 2020[^50] est abrogée.
+L’ordonnance 2 COVID-19 du 13 mars 2020[^53] est abrogée.
 
-###### Art. 28a[^51] Disposition transitoire de la modification du 11 septembre 2020
+###### Art. 28a[^54] Disposition transitoire de la modification du 11 septembre 2020
 
 Les équipements de protection individuelle autorisés en vertu de l’art. 24 de l’ancien droit peuvent continuer à être mis sur le marché jusqu’au 30 juin 2021.
 
@@ -382,11 +417,11 @@ Les équipements de protection individuelle autorisés en vertu de l’art. 24 d
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 22 juin 2020 à 0 h 00.
 
-<sup>2</sup> Elle a effet jusqu’au 13 septembre 2020.[^52]
+<sup>2</sup> Elle a effet jusqu’au 13 septembre 2020.[^55]
 
-<sup>3</sup> ...[^53]
+<sup>3</sup> ...[^56]
 
-<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2021.[^54]
+<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2021.[^57]
 
 Annexe 1
 
@@ -524,7 +559,7 @@ Annexe 4
 
 45. Gaz médicaux
 
-## 2. Dispositifs médicaux au sens de l’ordonnance du 17 octobre 2001 <br>sur les dispositifs médicaux[^55]
+## 2. Dispositifs médicaux au sens de l’ordonnance du 17 octobre 2001 <br>sur les dispositifs médicaux[^58]
 
 1. Appareils de respiration
 
@@ -544,7 +579,7 @@ Annexe 4
 
 ## 3. Équipements de protection individuelle et autres équipements
 
-### 3.1 Équipements de protection individuelle au sens de l’ordonnance <br>du 25 octobre 2017 sur les EPI[^56]
+### 3.1 Équipements de protection individuelle au sens de l’ordonnance <br>du 25 octobre 2017 sur les EPI[^59]
 
 - 1. Masques de protection respiratoire (FFP2 et FFP3)
 - 2. Surblouses
@@ -610,20 +645,21 @@ Annexe 6
 | Prestation | Montant maximal |
 |---|---|
 | Pour la réalisation de l’entretien avec le patient, le prélèvement de l’échantillon, y compris le matériel de protection, par un fournisseur de prestations au sens de l’art. 26, al. 2 | 25 francs |
-| Pour la transmission des résultats de l’analyse par <br>un fournisseur de prestations au sens de l’art. 26, al. 2, à la personne testée et aux autorités compétentes selon l’art. 12, al. 1, LEp[^57], ainsi que pour la demande du code d’autorisation généré par l’application de traçage de proximité pour le coronavirus SARS-CoV-2 (système TP) en cas d’infection avérée | 2,50 francs |
+| Pour la transmission des résultats de l’analyse par <br>un fournisseur de prestations au sens de l’art. 26, al. 2, à la personne testée et aux autorités compétentes selon l’art. 12, al. 1, LEp[^60], ainsi que pour la demande du code d’autorisation généré par l’application de traçage de proximité pour le coronavirus SARS-CoV-2 (système TP) en cas d’infection avérée | 2,50 francs |
 | Pour un entretien détaillé médecin-patient avec pose de l’indication par le médecin, pour autant qu’un tel entretien soit effectué | 22,50 francs |
 
 - b. pour l’analyse de biologie moléculaire:
 
 | Prestation | Montant maximal |
 |---|---|
-| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal[^58] et mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2,<br>à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 106 francs <br><br><br><br> 82 francs<br><br> 24 francs |
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal[^61] et mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2,<br>à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 106 francs <br><br><br><br> 82 francs<br><br> 24 francs |
 | Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal qui n’ont pas été mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2, à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp <br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 87 francs <br><br><br><br> 82 francs <br><br> 5 francs |
 | Pour la réalisation par des laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal pour les besoins propres de l’hôpital, à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 87 francs <br><br><br> 82 francs <br><br> 5 francs |
 
-1.1 à 1.4[^59]
+### 1.1 à 1.4...[^62]
 
-- 1.5 Deuxième test PCR spécifique aux mutations du SARS-CoV-2
+### 1.5 Deuxième test PCR spécifique aux mutations du SARS-CoV-2
+
 - 1.5.1 La Confédération prend en charge au maximum 106 francs pour le deuxième test PCR spécifique aux mutations du SARS-CoV-2.
 - 1.5.2 Le montant du ch. 1.5.1 comprend les prestations et les coûts suivants:
 
@@ -678,10 +714,104 @@ Annexe 6
 - 4.2 Si une analyse de biologie moléculaire pour le SARS-CoV-2 selon le ch. 1 et une analyse des antigènes du SARS-CoV-2 ou un test rapide SARS-CoV-2 selon le ch. 3 sont réalisés le même jour sur une personne, la Confédération prend en charge une seule fois le montant pour le prélèvement de l’échantillon selon les ch. 1.2, let. a, et 3.2, let. a, et une seule fois le montant comprenant le traitement du mandat, les frais généraux et le matériel de prélèvement, respectivement une seule fois pour le traitement du mandat visé aux ch. 1.2, let. b, et 3.2, let. b.
 - 4.3 Si une analyse de biologie moléculaire pour le SARS-CoV-2 selon le ch. 1.1 et un deuxième test PCR spécifique aux mutations du SARS-CoV-2 selon le ch. 1.5 ou un séquençage selon le ch. 1.6 sont réalisés sur une personne par le même fournisseur de prestations visé à l’art. 26, al. 2, la Confédération prend en charge une seule fois le montant comprenant le traitement du mandat, les frais généraux et le matériel de prélèvement visé aux ch. 1.1.2, let. b, 1.5.2, let. a, et 1.6.2, let. a.
 
+Annexe 7
+
+(art. 27*a*, al. 11)
+
+# Précisions médicales sur les maladies rendant vulnérables les personnes concernées
+
+Selon l’état actuel de la science, seules certaines catégories d’adultes sont vulnérables. Partant, les critères ci-après concernent uniquement les adultes.
+
+## 1. Hypertension artérielle
+
+- – Hypertension artérielle avec atteinte d’organes cibles
+- – Hypertension artérielle résistante au traitement
+
+## 2. Maladies cardiovasculaires
+
+### 2.1 Critères généraux
+
+- – Patients ayant une dyspnée de classe fonctionnelle NYHA II–IV et NT-Pro BNP > 125 pg/ml
+- – Patients ayant au moins deux facteurs de risques cardiovasculaires (dont du diabète ou de l’hypertension artérielle)
+- – Antécédent d’attaque cérébrale et/ou vasculopathie symptomatique
+- – Insuffisance rénale chronique (stade 3, DFG < 60ml/min)
+
+### 2.2 Autres critères
+
+#### 2.2.1 Maladie coronarienne
+
+- – Infarctus du myocarde (STEMI et NSTEMI) au cours des douze derniers mois
+- – Syndrome coronarien chronique symptomatique malgré un traitement médical (indépendamment de toute revascularisation préalable)
+
+#### 2.2.2 Maladie des valves cardiaques
+
+- – Sténose modérée ou sévère et/ou régurgitation associée à au moins un critère général
+- – Tout remplacement valvulaire chirurgical ou percutané associé à au moins un critère général
+
+#### 2.2.3 Insuffisance cardiaque
+
+- – Patients ayant une dyspnée de classe fonctionnelle NYHA II–IV ou NT-Pro BNP > 125pg/ml malgré un traitement médical de toute FEVG (ICFEP, ICFEI, ICFER)
+- – Cardiomyopathie de toute origine
+- – Hypertension artérielle pulmonaire
+
+#### 2.2.4 Arythmie
+
+- – Fibrillation atriale avec un score CHA2DS2-VASc d’au moins 2 points
+- – Implantation préalable d’un stimulateur cardiaque (y c. implantation d’un appareil d’ICD et/ou de CRT) associée à un critère général
+
+#### 2.2.5 Adultes atteints d’une maladie cardiaque congénitale
+
+- – Maladie cardiaque congénitale selon l’évaluation individuelle par le cardiologue traitant
+
+## 3. Maladies respiratoires chroniques
+
+- – Maladies pulmonaires obstructives chroniques, stades II-IV de GOLD
+- – Emphysème pulmonaire
+- – Asthme bronchique non contrôlé, notamment sévère
+- – Maladies pulmonaires interstitielles
+- – Cancer actif des poumons
+- – Hypertension artérielle pulmonaire
+- – Maladie vasculaire pulmonaire
+- – Sarcoïdose active
+- – Fibrose kystique
+- – Infections pulmonaires chroniques (mycobactérioses atypiques, bronchectasies, etc.)
+- – Patients sous assistance respiratoire
+
+## 4. Diabète
+
+- – Diabète sucré, avec complications tardives ou une HbA1c > 8 %
+
+## 5. Maladies ou traitements affaiblissant le système immunitaire
+
+- – Immunosuppression sévère (p. ex. CD4+ < 200µl)
+- – Neutropénie (< 1000 neutrophiles/µl) ≥ 1 semaine
+- – Lymphocytopénie (< 200 lymphocytes/µl)
+- – Immunodéficiences héréditaires
+- – Prise de médicaments qui répriment les défenses immunitaires (p. ex. prise de glucocorticoïdes, d’anticorps monoclonaux, de cytostatiques, etc. durant une longue période)
+- – Lymphomes agressifs (tous les types)
+- – Leucémie lymphatique aiguë
+- – Leucémie myéloïde aiguë
+- – Leucémie aiguë promyélocytaire
+- – Leucémie prolymphocytaire T
+- – Lymphome primitif du système nerveux central
+- – Transplantation de cellules souches
+- – Amyloïdose (amyloïdose à chaînes légères [AL])
+- – Leucémie lymphatique chronique
+- – Myélome multiple
+- – Drépanocytose
+
+## 6. Cancer
+
+- – Cancer en traitement médical
+
+## 7. Obésité
+
+- – Patients ayant un indice de masse corporelle (IMC) d’au moins 40 kg/m<sup>2</sup>
+
 [^1]: RS 818.102
 [^2]: RS 812.21
 [^3]: RS 818.101
-[^4]: Nouvelle teneur selon le ch. I de l’O du 21 déc. 2020, en vigueur depuis le 21 déc. 2020 à 13 h 00 (RO 2020 6395).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2020 (Assouplissements en matière de frontière, d’entrée, de séjour et d’admission sur le marché du travail), en vigueur depuis le 6 juil. 2020 (RO 2020 2611).
 [^6]: RS 142.20
 [^7]: RS 0.142.112.681
@@ -727,13 +857,16 @@ Annexe 6
 [^47]: Consultables sous www.ofsp.admin.ch > Maladies > Lutter contre les maladies infectieuses > Systèmes de déclaration pour maladies infectieuses > Système de déclaration pour maladies infectieuses à déclaration obligatoire > Formulaires de déclaration
 [^48]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
 [^49]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 14 sept. 2020 (RO 2020 3695).
-[^50]: [RO 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 ch. 2]
-[^51]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 18 sept. 2020 (RO 2020 3695).
-[^52]: Nouvelle teneur selon le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
-[^53]: Abrogé par le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
-[^54]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 14 sept. 2020 (RO 2020 3695).
-[^55]: RS 812.213
-[^56]: RS 930.115
-[^57]: RS 818.101
-[^58]: RS 832.102
-[^59]: Entrent en vigueur le 28 janv. 2021 (RO 2021 54).
+[^50]: Introduit par le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
+[^51]: RS 830.31
+[^52]: RS 818.101.26
+[^53]: [RO 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 ch. 2]
+[^54]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 18 sept. 2020 (RO 2020 3695).
+[^55]: Nouvelle teneur selon le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
+[^56]: Abrogé par le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
+[^57]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 14 sept. 2020 (RO 2020 3695).
+[^58]: RS 812.213
+[^59]: RS 930.115
+[^60]: RS 818.101
+[^61]: RS 832.102
+[^62]: Entrent en vigueur le 28 janv. 2021 (RO 2021 54).

@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210101-de-xml-1.xml"
+version: "2021-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210118/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210118-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 1. Januar 2021)
+vom 19. Juni 2020 (Stand am 18. Januar 2021)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 3 und 8 des Covid-19-Gesetzes vom 25. September 2020[^1], auf Artikel 63 Absatz 3 des Heilmittelgesetzes vom 15. Dezember 2000[^2] <br>und auf Artikel 41 Absatz 1 des Epidemiengesetzes vom 28. September 2012<sup>[^3]</sup> (EpG),[^4]
+gestützt auf die Artikel 3, 4 und 8 des Covid-19-Gesetzes vom 25. September 2020[^1], auf Artikel 63 Absatz 3 des Heilmittelgesetzes vom 15. Dezember 2000[^2] <br>und auf Artikel 41 Absatz 1 des Epidemiengesetzes vom 28. September 2012<sup>[^3]</sup> (EpG),[^4]
 
 verordnet:
 
@@ -368,13 +368,48 @@ Bei Versammlungen von Gesellschaften kann der Veranstalter ungeachtet der voraus
 
 <sup>2</sup> Der Veranstalter entscheidet während der Frist gemäss Artikel 29 Absatz 4. Die Anordnung muss spätestens vier Tage vor der Veranstaltung schriftlich mitgeteilt oder elektronisch veröffentlicht werden.[^49]
 
+# 4a. Kapitel:[^50] Massnahmen zum Schutz von besonders gefährdeten Arbeitnehmerinnen und Arbeitnehmern
+
+###### Art. 27a
+
+<sup>1</sup> Der Arbeitgeber ermöglicht seinen besonders gefährdeten Arbeitnehmerinnen und Arbeitnehmern, ihre Arbeitsverpflichtungen von zu Hause aus zu erfüllen. Er trifft zu diesem Zweck die geeigneten organisatorischen und technischen Massnahmen. Für die gestützt auf diese Bestimmung angeordnete Erfüllung der Arbeitsverpflichtung von zu Hause aus sind den Arbeitnehmerinnen und Arbeitnehmern keine Auslagenentschädigungen geschuldet.
+
+<sup>2</sup> Ist es nicht möglich, die angestammte Arbeitsverpflichtung von zu Hause aus zu erfüllen, so weist der Arbeitgeber der betroffenen Arbeitnehmerin oder dem betroffenen Arbeitnehmer in Abweichung vom Arbeitsvertrag bei gleicher Entlöhnung eine gleichwertige Ersatzarbeit zu, die von zu Hause aus erledigt werden kann.
+
+<sup>3</sup>
+
+Ist aus betrieblichen Gründen die Präsenz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer vor Ort ganz oder teilweise unabdingbar, so dürfen diese in ihrer angestammten Tätigkeit vor Ort beschäftigt werden, wenn die folgenden <br>Voraussetzungen erfüllt sind:
+
+- a. Der Arbeitsplatz ist so ausgestaltet, dass jeder enge Kontakt mit anderen Personen ausgeschlossen ist, namentlich indem ein Einzelraum oder ein klar abgegrenzter Arbeitsbereich zur Verfügung gestellt wird.
+- b. In Fällen, in denen ein enger Kontakt nicht jederzeit vermieden werden kann, werden weitere Schutzmassnahmen nach dem STOP-Prinzip ergriffen (Substitution, technische Massnahmen, organisatorische Massnahmen, persönliche Schutzausrüstung).
+
+<sup>4</sup> Ist es nicht möglich, die betroffenen Arbeitnehmerinnen und Arbeitnehmer nach den Absätzen 1–3 zu beschäftigen, so weist ihnen der Arbeitgeber in Abweichung vom Arbeitsvertrag bei gleicher Entlöhnung eine gleichwertige Ersatzarbeit vor Ort zu, bei der die Vorgaben nach Absatz 3 Buchstaben a und b erfüllt sind.
+
+<sup>5</sup> Bevor der Arbeitgeber die vorgesehenen Massnahmen trifft, hört er die betroffenen Arbeitnehmerinnen und Arbeitnehmer an. Er dokumentiert die beschlossenen Massnahmen schriftlich und teilt sie in geeigneter Weise den Arbeitnehmerinnen und Arbeitnehmern mit.
+
+<sup>6</sup> Die betroffene Arbeitnehmerin oder der betroffene Arbeitnehmer kann die Übernahme einer ihr oder ihm zugewiesenen Arbeit ablehnen, wenn der Arbeitgeber die Voraussetzungen nach den Absätzen 1–4 nicht erfüllt oder wenn die Arbeitnehmerin oder der Arbeitnehmer die Gefahr einer Ansteckung mit dem Coronavirus trotz der vom Arbeitgeber getroffenen Massnahmen nach den Absätzen 3 und 4 aus besonderen Gründen als zu hoch für sich erachtet. Der Arbeitgeber kann ein ärztliches Attest verlangen.
+
+<sup>7</sup> Ist es nicht möglich, die betroffenen Arbeitnehmerinnen und Arbeitnehmer nach den Absätzen 1–4 zu beschäftigen, oder lehnen diese die zugewiesene Arbeit im Sinne von Absatz 6 ab, so befreit sie der Arbeitgeber unter Lohnfortzahlung von ihrer Arbeitspflicht.
+
+<sup>8</sup> Arbeitnehmerinnen und Arbeitnehmer machen ihre besondere Gefährdung durch eine persönliche Erklärung geltend. Der Arbeitgeber kann ein ärztliches Attest verlangen.
+
+<sup>9</sup> Für die Geltendmachung des Anspruchs auf Corona-Erwerbsersatz gilt Artikel 2 Absatz 3<sup>quater</sup> der Covid-19-Verordnung Erwerbsausfall vom 20. März 2020[^51].
+
+<sup>10</sup> Als besonders gefährdete Personen gelten schwangere Frauen sowie Personen, die nicht gegen Covid-19 geimpft sind und insbesondere folgende Erkrankungen aufweisen: Bluthochdruck, Diabetes, Herz-Kreislauf-Erkrankungen, chronische Atemwegserkrankungen, Erkrankungen und Therapien, die das Immunsystem schwächen, Krebs, Adipositas.
+
+<sup>11</sup> Die Erkrankungen nach Absatz 10 werden in Anhang 7 anhand medizinischer Kriterien präzisiert. Die Liste dieser Kriterien ist nicht abschliessend. Eine klinische Beurteilung der Gefährdung im Einzelfall bleibt vorbehalten.
+
+<sup>12</sup> Das BAG führt Anhang 7 laufend nach.
+
+<sup>13</sup> Für den generellen Schutz der Arbeitnehmerinnen und Arbeitnehmer gilt Artikel 10 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^52].
+
 # 5. Kapitel: Schlussbestimmungen
 
 ###### Art. 28 Aufhebung eines anderen Erlasses
 
-Die COVID-19-Verordnung 2 vom 13. März 2020[^50] wird aufgehoben.
+Die COVID-19-Verordnung 2 vom 13. März 2020[^53] wird aufgehoben.
 
-###### Art. 28a[^51] Übergangsbestimmung zur Änderung vom 11. September 2020
+###### Art. 28a[^54] Übergangsbestimmung zur Änderung vom 11. September 2020
 
 Persönliche Schutzausrüstungen, die gestützt auf Artikel 24 des bisherigen Rechts zugelassen wurden, dürfen noch bis zum 30. Juni 2021 in Verkehr gebracht werden.
 
@@ -382,11 +417,11 @@ Persönliche Schutzausrüstungen, die gestützt auf Artikel 24 des bisherigen Re
 
 <sup>1</sup> Diese Verordnung tritt am 22. Juni 2020 um 00.00 Uhr in Kraft.
 
-<sup>2</sup> Sie gilt bis zum 13. September 2020.[^52]
+<sup>2</sup> Sie gilt bis zum 13. September 2020.[^55]
 
-<sup>3</sup> ...[^53]
+<sup>3</sup> ...[^56]
 
-<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2021 verlängert.[^54]
+<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2021 verlängert.[^57]
 
 Anhang 1
 
@@ -412,7 +447,6 @@ Alle Staaten ausserhalb des Schengen-Raums, mit Ausnahme von:
 - – Singapur
 - – Thailand
 - – Zypern
-- [tab]
 
 Anhang 2
 
@@ -481,7 +515,7 @@ Anhang 4
 - 44. Covid-19-Immun-Therapeutika
 - 45. Medizinalgase
 
-## 2. Medizinprodukte im Sinne der Medizinprodukteverordnung <br>vom 17. Oktober 2001[^55]
+## 2. Medizinprodukte im Sinne der Medizinprodukteverordnung <br>vom 17. Oktober 2001[^58]
 
 - 1. Beatmungsgeräte
 - 2. Überwachungsgeräte in der Intensivmedizin
@@ -494,7 +528,7 @@ Anhang 4
 
 ## 3. Persönliche Schutzausrüstungen und weitere Ausrüstung
 
-### 3.1 Persönliche Schutzausrüstungen im Sinne <br>der PSA-Verordnung vom 25. Oktober 2017[^56]
+### 3.1 Persönliche Schutzausrüstungen im Sinne <br>der PSA-Verordnung vom 25. Oktober 2017[^59]
 
 - 1. Atemschutzmasken (FFP2 und FFP3)
 - 2. Überschürzen
@@ -561,18 +595,18 @@ Anhang 6
 | Leistung | Höchstbetrag |
 |---|---|
 | Für das Patienten-Gespräch, die Probenentnahme, einschliesslich des Schutzmaterials, durch den Leistungserbringer nach Artikel 26 Absatz 2 | 25 Fr. |
-| Für die Übermittlung des Testergebnisses durch <br>den Leistungserbringer nach Artikel 26 Absatz 2 <br>an die getestete Person und an die zuständigen Behörden nach Artikel 12 Absatz 1 EpG[^57] sowie <br>für die Anforderung des Freischaltcodes, der vom Proximity-Tracing-System für das Coronavirus <br>Sars-CoV-2 (PT-System) generiert wird, bei nachgewiesener Infektion | 2.50 Fr. |
+| Für die Übermittlung des Testergebnisses durch <br>den Leistungserbringer nach Artikel 26 Absatz 2 <br>an die getestete Person und an die zuständigen Behörden nach Artikel 12 Absatz 1 EpG[^60] sowie <br>für die Anforderung des Freischaltcodes, der vom Proximity-Tracing-System für das Coronavirus <br>Sars-CoV-2 (PT-System) generiert wird, bei nachgewiesener Infektion | 2.50 Fr. |
 | Für ein ausführliches Arzt-Patienten-Gespräch zur Indikationsstellung durch die Ärztin oder den Arzt, sofern ein solches durchgeführt wird | 22.50 Fr. |
 
 - b. für die molekularbiologische Analyse:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV[^58] im Auftrag eines anderen Leistungserbringers nach Artikel 26 Absatz 2, <br>davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Over headkosten und das Probenentnahme-<br> material | 106 Fr. 82 Fr.<br><br> 24 Fr. |
+| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV[^61] im Auftrag eines anderen Leistungserbringers nach Artikel 26 Absatz 2, <br>davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Over headkosten und das Probenentnahme-<br> material | 106 Fr. 82 Fr.<br><br> 24 Fr. |
 | Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV ohne Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2, davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Over headkosten und das Probenentnahme-<br> material | 87 Fr. <br><br><br> 82 Fr. <br><br> 5 Fr. |
 | Bei Durchführung durch Spitallaboratorien nach Artikel 54 Absatz 2 KVV für den Eigenbedarf des Spitals, davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Over headkosten und das Probenentnahme-<br> material | 87 Fr. <br><br><br> 82 Fr. <br><br> 5 Fr. |
 
-### 1.1–1.4...[^59]
+### 1.1–1.4...[^62]
 
 ### 1.5 Mutationsspezifische Zweit-PCR auf Sars-CoV-2
 
@@ -630,10 +664,104 @@ Anhang 6
 - 4.2 Werden bei einer Person am gleichen Tag sowohl eine molekularbiologische Analyse auf Sars-CoV-2 nach Ziffer 1 als auch eine immunologische Analyse auf Sars-CoV-2-Antigene nach Ziffer 3 oder ein Sars-Cov-2-Schnelltest nach Ziffer 3 durchgeführt, so übernimmt der Bund den Kostenanteil für die Probenentnahme nach den Ziffern 1.2 Buchstabe a und 3.2 Buchstabe a sowie denjenigen für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial beziehungsweise für die Auftragsabwicklung nach den Ziffern 1.2 Buchstabe b und 3.2 Buchstabe b nur einmal.
 - 4.3 Werden bei einer Person sowohl eine molekularbiologische Analyse auf Sars-CoV-2 nach Ziffer 1.1 als auch eine mutationsspezifische Zweit-PCR auf Sars-CoV-2 nach Ziffer 1.5 oder eine Sequenzierung auf Sars-CoV-2 nach Ziffer 1.6 vom selben Leistungserbringer nach Artikel 26 Absatz 2 durchgeführt, so übernimmt der Bund den Kostenanteil für die Auftragsabwicklung und die Overheadkosten nach den Ziffern 1.1.2 Buchstabe b und 1.5.2 Buchstabe a beziehungsweise 1.6.2 Buchstabe a nur einmal.
 
+Anhang 7
+
+(Art. 27*a* Abs. 11)
+
+# Medizinische Präzisierungen zu Erkrankungen, welche die Betroffenen zu besonders gefährdeten Personen machen
+
+Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwachsener Personen von einer besonderen Gefährdung auszugehen. Die nachfolgenden Kriterien beziehen sich deshalb nur auf erwachsene Personen.
+
+## 1. Bluthochdruck
+
+- – Arterielle Hypertonie mit Endorganschaden
+- – Therapie-resistente arterielle Hypertonie
+
+## 2. Herz-Kreislauf-Erkrankungen
+
+### 2.1 Generelle Kriterien
+
+- – Patient/innen mit Dyspnoe funktionelle Klasse NYHA II–IV und NT-Pro BNP > 125 pg/ml
+- – Patient/innen mit mindestens zwei kardiovaskulären Risikofaktoren (einer davon Diabetes oder arterielle Hypertonie)
+- – Vorgängiger Schlaganfall und/oder symptomatische Vaskulopathie
+- – Chronische Niereninsuffizienz (Stadium 3, GFR <60ml/min)
+
+### 2.2 Andere Kriterien
+
+#### 2.2.1 Koronare Herzkrankheit
+
+- – Myokardinfarkt (STEMI und NSTEMI) in den letzten zwölf Monaten
+- – Symptomatisches chronisches Koronarsyndrom trotz medizinischer Therapie (unabhängig von allfälliger vorheriger Revaskularisierung)
+
+#### 2.2.2 Erkrankung der Herzklappen
+
+- – Mittelschwere oder schwere Stenose und/oder Regurgitation zusätzlich zu mindestens einem generellen Kriterium
+- – Jeglicher chirurgischer oder perkutaner Klappenersatz zusätzlich zu mindestens einem generellen Kriterium
+
+#### 2.2.3 Herzinsuffizienz
+
+- – Patient/innen mit Dyspnoe funktionelle Klasse NYHA II–IV oder NT-Pro BNP > 125pg/ml trotz medizinischer Therapie jeglicher LVEF (HFpEF, HFmrEF, HFrEF)
+- – Kardiomyopathie jeglicher Ursache
+- – Pulmonalarterielle Hypertonie
+
+#### 2.2.4 Arrhythmie
+
+- – Vorhofflimmern mit einem CHA2DS2-VASc Score von mindestens 2 Punkten
+- – Vorgängige Schrittmachereinlage (inkl. ICD und/oder CRT Implantation) zusätzlich zu einem generellen Kriterium
+
+#### 2.2.5 Erwachsene mit kongenitaler Herzerkrankung
+
+- – Kongenitale Herzerkrankung nach individueller Beurteilung durch den behandelnden Kardiologen / die behandelnde Kardiologin
+
+## 3. Chronische Atemwegserkrankungen
+
+- – Chronisch Obstruktive Lungenerkrankungen GOLD Stadium II-IV
+- – Lungenemphysem
+- – Unkontrolliertes, insbesondere schweres Asthma bronchiale
+- – Interstitielle Lungenerkrankungen
+- – Aktiver Lungenkrebs
+- – Pulmonalarterielle Hypertonie
+- – Pulmonalvaskuläre Erkrankung
+- – Aktive Sarkoidose
+- – Zystische Fibrose
+- – Chronische Lungeninfektionen (atypische Mykobakteriosen, Bronchiektasen etc.)
+- – Beatmete Patient/innen
+
+## 4. Diabetes
+
+- – Diabetes mellitus, mit Spätkomplikationen oder einem HbA1c von > 8 %
+
+## 5. Erkrankungen/Therapien, die das Immunsystem schwächen
+
+- – Schwere Immunsuppression (z. B. CD4+ < 200/µl)
+- – Neutropenie (<1000 Neutrophile/µl) während ≥ 1 Woche
+- – Lymphozytopenie (<200 Lymphozyten/µl)
+- – Hereditäre Immundefekte
+- – Einnahme von Medikamenten, die die Immunabwehr unterdrücken (wie z. B. Langzeit-Einnahme von Glukokortikoide, monoklonale Antikörper, Zytostatika, etc.)
+- – Aggressive Lymphome (alle Entitäten)
+- – Akute Lymphatische Leukämie
+- – Akute Myeloische Leukämie
+- – Akute Promyelozytenleukämie
+- – T-Prolymphozytenleukämie
+- – Primäre Lymphome des zentralen Nervensystems
+- – Stammzelltransplantation
+- – Amyloidose (Leichtketten (AL)- Amyloidose)
+- – Chronische Lymphatische Leukämie
+- – Multiples Myelom
+- – Sichelzellkrankheit
+
+## 6. Krebs
+
+- – Krebs unter medizinischer Behandlung
+
+## 7. Adipositas
+
+- – Patient/innen mit einem Body-Mass-Index (BMI) von 40 kg/m<sup>2</sup> oder mehr
+
 [^1]: SR 818.102
 [^2]: SR 812.21
 [^3]: SR 818.101
-[^4]: Fassung gemäss Ziff. I der V vom 21. Dez. 2020, in Kraft seit 21. Dez. 2020 um 13.00 Uhr (AS 2020 6395).
+[^4]: Fassung gemäss Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 28. Febr. 2021 (AS 2021 5).
 [^5]: Fassung gemäss Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), in Kraft seit 6. Juli 2020 (AS 2020 2611).
 [^6]: SR 142.20
 [^7]: SR 0.142.112.681
@@ -679,13 +807,16 @@ Anhang 6
 [^47]: Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen > Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten > Meldeformulare.
 [^48]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
 [^49]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 14. Sept. 2020 (AS 2020 3695).
-[^50]: [AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 Art. 14 Ziff. 2]
-[^51]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 18. Sept. 2020 (AS 2020 3695).
-[^52]: Fassung gemäss Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), in Kraft seit 15. Aug. 2020 (AS 2020 3547).
-[^53]: Aufgehoben durch Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
-[^54]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 14. Sept. 2020 (AS 2020 3695).
-[^55]: SR 812.213
-[^56]: SR 930.115
-[^57]: SR 818.101
-[^58]: SR 832.102
-[^59]: Treten am 28. Jan. 2021 in Kraft (AS 2021 54).
+[^50]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 28. Febr. 2021 (AS 2021 5).
+[^51]: SR 830.31
+[^52]: SR 818.101.26
+[^53]: [AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 Art. 14 Ziff. 2]
+[^54]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 18. Sept. 2020 (AS 2020 3695).
+[^55]: Fassung gemäss Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), in Kraft seit 15. Aug. 2020 (AS 2020 3547).
+[^56]: Aufgehoben durch Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
+[^57]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 14. Sept. 2020 (AS 2020 3695).
+[^58]: SR 812.213
+[^59]: SR 930.115
+[^60]: SR 818.101
+[^61]: SR 832.102
+[^62]: Treten am 28. Jan. 2021 in Kraft (AS 2021 54).
