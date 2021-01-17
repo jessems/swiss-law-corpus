@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-13"
-source: "https://www.lexfind.ch/tolv/192252/de"
+version: "2021-01-18"
+source: "https://www.lexfind.ch/tolv/194296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Vollzugsverordnung
 zur eidgenössischen Verordnung über Massnahmen in der
 besonderen Lage zur Bekämpfung der Covid-19-Epidemie
-vom 12. Dezember 2020 (Stand 13. Dezember 2020)
+vom 12. Dezember 2020 (Stand 18. Januar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -214,34 +214,17 @@ Die Direktion oder die Betriebsleitung, in psychiatrischen Kliniken die Klinikle
 Besuche beschränken und die Anzahl Besuche je Tag begrenzen.
 4
 
-Art. 12
+Art. 12*
 
-Menschenansammlungen im öffentlichen Raum
+…
 
-Menschenansammlungen von mehr als zehn Personen im öffentlichen Raum,
-namentlich auf öffentlichen Plätzen, auf Spazierwegen und in Parkanlagen, sind
-verboten.
-1
+Art. 13*
 
-Darbietungen im öffentlichen Raum, die zu Menschenansammlungen führen
-können, sind verboten.
-2
+…
 
 4
 
 313.2
-Art. 13
-
-Homeoffice
-
-Die Arbeitgeberin oder der Arbeitgeber sorgt dafür, dass die Arbeitnehmerinnen
-und Arbeitnehmer ihre Arbeitsverpflichtung so weit als möglich von zu Hause aus
-(Homeoffice) erfüllen.
-1
-
-Die Arbeitgeberin oder der Arbeitgeber ermöglicht Homeoffice durch organisatorische und technische Massnahmen, soweit diese wirtschaftlich zumutbar sind.
-2
-
 Art. 14
 
 Quarantäne
@@ -277,27 +260,52 @@ SR 818.101.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 12
+Art. 13
 
 Änderungstyp
 Grunderlass
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
 2020-107
+2021-007
+---
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 12.12.2020
+19.01.2021
+12.12.2020
+
+Vollzugsbeginn
 13.12.2020
+18.01.2021
+18.01.2021
+
+Änderungstyp
+Grunderlass
+aufgehoben
+aufgehoben
+
+nGS-Fundstelle
+2020-107
+--2021-007
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 12.12.2020
-13.12.2020
-Erlass
+12.12.2020
+19.01.2021
 
 6
 
-Änderungstyp
-Grunderlass
+Vollzugsbeginn
+13.12.2020
+18.01.2021
+18.01.2021
 
-nGS-Fundstelle
-2020-107
+Bestimmung
+Erlass
+Art. 13
+Art. 12
