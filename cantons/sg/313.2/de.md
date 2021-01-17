@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-13"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3036/show_as_json"
+version: "2021-01-18"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3096/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie
 
-vom 12.12.2020 (Stand 13.12.2020)
+vom 12.12.2020 (Stand 18.01.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -120,17 +120,9 @@ als Verordnung:[^2]
 
 <sup>4</sup> Die Direktion oder die Betriebsleitung, in psychiatrischen Kliniken die Klinikleitung kann weitere Einschränkungen erlassen. Sie kann insbesondere die Dauer der Besuche beschränken und die Anzahl Besuche je Tag begrenzen.
 
-###### Art. 12 Menschenansammlungen im öffentlichen Raum
+###### Art. 12\* …
 
-<sup>1</sup> Menschenansammlungen von mehr als zehn Personen im öffentlichen Raum, namentlich auf öffentlichen Plätzen, auf Spazierwegen und in Parkanlagen, sind verboten.
-
-<sup>2</sup> Darbietungen im öffentlichen Raum, die zu Menschenansammlungen führen können, sind verboten.
-
-###### Art. 13 Homeoffice
-
-<sup>1</sup> Die Arbeitgeberin oder der Arbeitgeber sorgt dafür, dass die Arbeitnehmerinnen und Arbeitnehmer ihre Arbeitsverpflichtung so weit als möglich von zu Hause aus (Homeoffice) erfüllen.
-
-<sup>2</sup> Die Arbeitgeberin oder der Arbeitgeber ermöglicht Homeoffice durch organisatorische und technische Massnahmen, soweit diese wirtschaftlich zumutbar sind.
+###### Art. 13\* …
 
 ###### Art. 14 Quarantäne
 
@@ -149,12 +141,16 @@ nGS 2020-107
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2020-107 | 12.12.2020 | 13.12.2020 |
+| Art. 12 | aufgehoben | 2021-007 | 19.01.2021 | 18.01.2021 |
+| Art. 13 | aufgehoben | --- | 12.12.2020 | 18.01.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 12.12.2020 | 13.12.2020 | Erlass | Grunderlass | 2020-107 |
+| 12.12.2020 | 18.01.2021 | Art. 13 | aufgehoben | --- |
+| 19.01.2021 | 18.01.2021 | Art. 12 | aufgehoben | 2021-007 |
 
 [^1]: SR 818.101.26, nachfolgend Covid-19-Verordnung besondere Lage.
 [^2]: Art. 13 in Vollzug ab 13. Dezember 2020 bis 17. Januar 2021, übrige Bestimmungen in Vollzug ab 13. Dezember 2020.
