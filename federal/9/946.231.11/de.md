@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2019-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20190306/de/xml/fedlex-data-admin-ch-eli-cc-2002-710-20190306-de-xml-1.xml"
+version: "2021-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20210118/de/xml/fedlex-data-admin-ch-eli-cc-2002-710-20210118-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über den internationalen Handel <br>mit Rohdiamanten
 
 (Diamantenverordnung)
 
-vom 29. November 2002 (Stand am 6. März 2019)
+vom 29. November 2002 (Stand am 18. Januar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -139,7 +139,7 @@ Anhang
 | China | Republik Kongo |
 | Côte d’Ivoire | Republik Korea |
 | Demokratische Republik Kongo | Russland |
-| Europäische Union[^10] | Schweiz |
+| Europäische Union | Schweiz |
 | Gabun | Sierra Leone |
 | Ghana | Simbabwe |
 | Guinea | Singapur |
@@ -153,10 +153,10 @@ Anhang
 | Kanada | Ukraine |
 | Kasachstan | Venezuela |
 | Laos | Vereinigte Arabische Emirate |
-| Lesotho | Vereinigte Staaten von Amerika |
-| Libanon | Vietnam |
-| Liberia | Zentralafrikanische Republik |
-| Malaysia |  |
+| Lesotho | Vereinigtes Königreich |
+| Libanon | Vereinigte Staaten von Amerika |
+| Liberia | Vietnam |
+| Malaysia | Zentralafrikanische Republik |
 
 Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 
@@ -169,4 +169,3 @@ Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 [^7]: Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^8]: Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^9]: Die Änderungen können unter AS 2002 4357 konsultiert werden.
-[^10]: Während einer Übergangsperiode vom 1. Febr. 2020 bis zum 31. Dez. 2020 wird das Vereinigte Königreich in Belangen des KP-Zertifizierungssystems wie ein Mitgliedstaat der Europäischen Union behandelt.
