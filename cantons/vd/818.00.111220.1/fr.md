@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.111220.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière et sur certaines mesures cantonales complémentaires"
 lang: "fr"
-version: "2020-12-22"
-source: "https://www.lexfind.ch/tolv/192440/fr"
+version: "2021-01-18"
+source: "https://www.lexfind.ch/tolv/194273/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33088"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 22.12.2020 (Actuelle)
-Document généré le : 24.12.2020
+Entrée en vigueur dès le 18.01.2021 (Actuelle)
+Document généré le : 18.01.2021
 
 ARRÊTÉ
 818.00.111220.1
@@ -58,147 +58,116 @@ dispenses.
 
 Art. 3
 
-Établissements de restauration 1
+Établissements de restauration 1, 2
 
-1 Si les conditions posées par l'article 7, alinéa 2 de l'ordonnance COVID-19 Situation particulière sont
+1 ...
 
-remplies, les bars, restaurants, cafés, buvettes et autres établissements de restauration situés sur les
-pistes de ski peuvent être ouverts pour l'accueil des skieurs aux conditions suivantes :
 a.
 
-ils ne peuvent ouvrir avant, ni fermer après les remontées mécaniques;
+...
 
 b.
 
-le service au comptoir est interdit, sauf dans les établissements pratiquant exclusivement le selfservice;
+...
 
 c.
 
-l'utilisation de jeux est interdite. La diffusion de musique ne doit pas excéder 75 décibels;
+...
 
 d.
 
-la vente à l'emporter dans des emballages et récipients fermés est possible. Le gérant de
-l'établissement doit prévoir un endroit défini pour le retrait des commandes;
+...
 
 e.
 
-la consommation de mets et boissons à l'emporter aux abords immédiats de l'établissement est
-interdite;
+...
 
 f.
 
-un dispositif d'identification de la clientèle (applications numériques ou papier) doit être utilisé
-systématiquement. Ce dispositif doit être homologué par la faîtière de la branche, en concertation
-avec l'office du Médecin cantonal;
+...
 
 g.
 
-le gérant de l'établissement doit mettre à disposition de la solution hydro -alcoolique à l'entrée de
-l'établissement et s'assurer que les clients l'utilisent;
+...
 
 h.
 
-la consommation en terrasse est autorisée aux conditions prévues aux lettres a à h ci-dessus. En
-dérogation à l'article 51 du règlement d'application de la loi du 16 mai 2006 sur l'énergie, les
-chauffages électriques en plein air sont admis à titre exceptionnel sur les terrasses. Leur installation
-n'est pas soumise à autorisation communale mais à une annonce auprès de la municipalité au
-moyen d'un formulaire mis à disposition par le service en charge de l'énergie;
+...
 
 i.
 
-les dispositions de l'article 5a de l'Ordonnance COVID -19 Situation particulière, dans sa teneur au 11
-décembre 2020, sont au surplus applicables.
+...
 
-2 Tous les autres bars, restaurants, cafés, espaces de restauration d'autres établissements
-
-(notamment tea-rooms) et buvettes peuvent être ouverts aux conditions de l'alinéa 1, de 6 heures à 23
-heures, jusqu'au 26 décembre 2020. Ils sont tous fermés dès le 27 décembre 2020, sous réserve de
-l'alinéa 2bis.
-2bis Demeurent réservées les exceptions prévues par l'article 5a, alinéa 2 de l'ordonnance COVID-19
-
-Situation particulière. Les bénéficiaires d'une telle exception sont soumis aux conditions suivantes de
-l'alinéa 1 ci-dessus :
--
-
-lettres d, e et i, pour ceux qui sont seulement admis à pratiquer la vente à l'emporter ou à livrer des
-repas à domicile;
+2 ...
+2bis ...
 
 -
 
-lettre b à i, pour ceux qui sont autorisés à ouvrir.
+...
 
-3 L'EMCC, en coordination avec le Médecin cantonal, assure la communication des changements
+-
 
-d'horaires liés à la réalisation des conditions posées par l'article 7, alinéa 2 de l'ordonnance COVID-19
-Situation particulière.
+...
 
-1
-
-Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
-
-2
+3 ...
 
 Art. 4
 
-Autres établissements publics
+Autres établissements publics 2
 
-1 Sont fermés les établissements publics suivants :
+1 ...
 
 a.
 
-les discothèques et night clubs;
+...
 
 b.
 
-les casinos et salons de jeux;
+...
 
 c.
 
-les kartings et établissements de loisirs et de divertissement du même type;
+...
 
 d.
 
-les saunas, centres de bien-être et établissements similaires, hormis dans les hôtels pour les clients
-qui y séjournent effectivement;
+...
 
 e.
 
-les cinémas, sauf pour les représentations données conformément à l'article 9, alinéa 2 du présent
-arrêté;
+...
 
 f.
 
-les théâtres, salles de concerts et de spectacles, sauf pour les représentations données
-conformément à l'article 9, alinéa 2 du présent arrêté et pour les répétitions autorisées au sens de
-l'ordonnance COVID-19 Situation particulière;
+...
 
 g.
 
-les installations sportives et les piscines, hormis pour les activités autorisées au sens de l'article 8
-du présent arrêté;
+...
 
 h.
 
-les clubs érotiques et établissements similaires non soumis à la loi du 30 mars 2004 sur l'exercice de
-la prostitution.
+...
 
-2 Si les conditions posées à l'article 7, alinéa 2 de l'ordonnance COVID-19 Situation particulière sont
+2 ...
 
-remplies, les établissements soumis à des restrictions d'horaires au sens de l'article 5abis de
-l'ordonnance COVID-19 Situation particulière peuvent pratiquer leurs horaires d'ouverture ordinaires, y
-compris le dimanche et les jours spécialement mentionnés dans l'ordonnance fédérale.
-3 L'EMCC , en coordination avec le Médecin cantonal, assure la communication des changements
+1
+2
 
-d'horaires liés à la réalisation des conditions posées par l'article 7, alinéa 2 de l'ordonnance COVID-19
-Situation particulière.
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+
+2
+
+3 ...
 
 Art. 5
 
-Marchés
+Marchés 2
 
-1 Les marchés en milieu ouvert exclusivement peuvent être organisés aux conditions suivantes :
+1 Les marchés en milieu ouvert qui demeurent possibles selon l'ordonnance COVID-19 Situation
 
+particulière peuvent être organisés aux conditions suivantes.
 a.
 
 le port du masque par les clients et les tenanciers de stands est obligatoire;
@@ -227,8 +196,6 @@ la désinfection des surfaces des stands doit être garantie;
 g.
 
 les clients ne doivent pas toucher la marchandise présentée, s'il s'agit de produits alimentaires;
-
-3
 
 h.
 
@@ -273,97 +240,93 @@ le Médecin cantonal.
 1bis L'EMCC précise les exigences à respecter et les modalités à suivre par les établissements visés à
 
 l'article 3, alinéa 1 pour pouvoir ouvrir.
+2
+1
+
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+
+3
+
 2 ...
 
 Art. 7
 
-Manifestations
+Manifestations 2
 
 1 Les manifestations politiques ou de la société civile au sens de l'article 6c, alinéa 2 de l'ordonnance
 
 COVID-19 Situation particulière sont autorisées jusqu'à cinq personnes.
+2 ...
 
-2 Les manifestations dans le cercle familial et entre amis sont limitées à cinq personnes.
+3 Les manifestations visant à la libre formation de l'opinion politique organisées à l'extérieur (stands
+
+d'information et de campagne) sont limitées à 20 personnes.
 
 Art. 8
 
-Activités et installations sportives 1
+Activités et installations sportives 1, 2
 
 1 La pratique du sport, y compris la danse artistique et sportive, est autorisée dans la mesure prévue
 
 par l'ordonnance COVID-19 Situation particulière et aux conditions posées dans le présent article.
-
-1bis Si les conditions posées à l'article 7, alinéa 2 de l'ordonnance COVID-19 Situation particulière sont
-
-remplies, les infrastructures sportives peuvent être ouvertes aux horaires ordinaires pour les activités
-qui n'impliquent pas de contact physique et qui sont exercées à titre individuel ou en groupes d'au
-maximum 5 personnes à partir de 16 ans, moyennant port du masque ou respect des distances
-prévues au chiffre 3.1 de l'annexe à l'ordonnance COVID-19 Situation particulière.
-
-1
-
-Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
-
-4
-
+1bis ...
 2 Les enfants entre 12 et 16 ans doivent porter un masque pour la pratique du sport collectif. Ils
 
 peuvent y renoncer aux conditions posées par l'article 6e, alinéa 1er, lettre b de l'ordonnance COVID-19
 Situation particulière.
 3 Les vestiaires et douches des installations sportives sont fermés.
-4 Si les conditions posées à l'article 7, alinéa 2 de l'ordonnance COVID -19 Situation particulière sont
+4 ...
 
-remplies, la pratique de la natation et du plongeon et l'utilisation des infrastructures y relatives est
-autorisée pour l'entraînements de personnes pratiquant en club aux conditions suivantes :
 a.
 
-les vestiaires sont accessibles, mais les douches demeurent fermées;
+...
 
 b.
 
-chaque personne, entraîneur compris, doit disposer d'une surface minimale de 15 mètres carré pour
-son usage exclusif;
+...
 
 c.
 
-l'exploitation de la piscine est soumise à l'approbation préalable d'un plan de protection par l'EMCC,
-après consultation du Médecin cantonal.
+...
 
 Art. 9
 
-Activités et établissements culturels 1
+Activités et établissements culturels 1, 2
 
-Les visites de musées et autres institutions culturelles comparables peuvent se faire, dans le respect
-des plans de protection :
-1
+1 Les musées et autres institutions culturelles demeurent accessibles aux classes d'école visées par
 
+l'article 6d, alinéa 1, lettre a de l'ordonnance COVID-19 Situation particulière.
 a.
 
-individuellement,
+...
 
 b.
 
-par les classes d'école,
+...
 
 c.
 
-pour les personnes de 16 ans et plus, par groupes de 5 personnes au maximum.
+...
 
 2 Les cinémas et théâtres sont accessibles pour des représentations données aux classes d'école
 
 visées par l'article 6d, alinéa 1 lettre a dans le cadre de leurs cours.
+3 ...
 
-3 Si les conditions posées à l'article 7, alinéa 2 de l'ordonnance COVID-19 Situation particulière sont
+2
+1
 
-remplies, les musées, galeries d'exposition et bibliothèques peuvent ouvrir et pratiquer leurs horaires
-d'ouverture ordinaires, y compris le dimanche et les jours spécialement mentionnés dans l'ordonnance
-fédérale.
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+
+4
 
 Art. 10
 
-Rassemblements dans l'espace public
+Rassemblements dans l'espace public 2
 
-1 Les rassemblements de plus de cinq personnes dans l'espace public sont interdits.
+1 ...
 
 Art. 11
 
@@ -377,20 +340,11 @@ que les horaires auxquels cette obligation s'applique.
 
 signalées.
 
-1
-
-Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
-
-5
-
 Art. 12
 
-Mesures dans le cadre professionnel
+Mesures dans le cadre professionnel 2
 
-1 Dans les administrations cantonales et communales, ainsi que dans les entreprises privées, le
-
-télétravail est imposé partout où cela est possible.
-
+1 ...
 2 Les réunions professionnelles doivent dans toute la mesure du possible avoir lieu par
 
 visioconférence.
@@ -435,6 +389,12 @@ Allégements ponctuels
 
 au sens de l'article 7, alinéa 1er de l'Ordonnance COVID-19 situation particulière.
 
+2
+
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+
+5
+
 Art. 15
 
 Surveillance et sanctions
@@ -460,8 +420,6 @@ Autorités pénales compétentes
 
 de l'ordonnance COVID-19 situation particulière.
 
-6
-
 Art. 17
 
 Directives d'application
@@ -473,15 +431,10 @@ arrêté.
 
 Art. 18
 
-Dispositions transitoires
+Dispositions transitoires 2
 
-1 Le nombre de participants aux manifestations religieuses est limité à 30 personnes jusqu'au 18
-
-décembre 2020.
-
-2 Du 18 décembre 2020 au 3 janvier 2021, les manifestations dans le cercle familial et entre amis sont
-
-limitées à 10 personnes.
+1 ...
+2 ...
 
 Art. 19
 
@@ -494,9 +447,13 @@ complémentaires est abrogé.
 
 Art. 20
 
-Entrée en vigueur et validité
+Entrée en vigueur et validité 2
 
 1 Le présent arrêté entre en vigueur le 12 décembre 2020.
-2 Sa validité est limitée au 22 janvier 2021.
+2 ...
 
-7
+2
+
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+
+6
