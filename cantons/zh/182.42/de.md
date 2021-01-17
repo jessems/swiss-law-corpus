@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.42"
 title: "Reglement über die Nutzung der Informations- und Kommunikationstechnik"
 lang: "de"
-version: "2019-10-01"
-source: "https://zh.odat.ch/cc/182.42-106.html"
+version: "2021-01-18"
+source: "https://zh.odat.ch/cc/182.42-112.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24098"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,7 +26,7 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Dieses Reglement regelt für alle Mitarbeitenden der Römisch-katholischen Körperschaft des Kantons Zürich die Nutzung der elektronischen Infrastrukturen und die Nutzung von Internet mit Informatikmitteln der Organisation sowie die Nutzung von E-Mail und Sozialen Medien.
+<sup>1</sup> Dieses Reglement regelt für alle Mitarbeitenden und die Mitglieder des Synodalrats der Römisch-katholischen Körperschaft des Kantons Zürich die Nutzung der elektronischen Infrastrukturen und die Nutzung von Internet mit Informatikmitteln der Organisation sowie die Nutzung von E-Mail und Sozialen Medien.[^5]
 
 <sup>2</sup> Das Interesse der Körperschaft liegt dabei in der Sicherstellung der Datensicherheit und im Datenschutz, in einer möglichst wenig belasteten betrieblichen Informatikinfrastruktur (Speicherplatz, Netzwerkbandbreite) sowie in finanziellen (der Arbeitnehmer schuldet dem Arbeitgeber seine Arbeitszeit) und ideellen Interessen (Schutz vor Reputationsschäden). Dem stehen das Informations- und Kommunikationsinteresse sowie der Persönlichkeitsschutz der Arbeitnehmenden gegenüber.
 
@@ -130,9 +130,9 @@ Die Online-Präsenz der Mitarbeitenden beeinflusst auch das Image der Katholisch
 
 <sup>2</sup> Durch Vertrag oder Weisung wird sichergestellt, dass die Betreiberstellen die rechtskonforme und sichere Nutzung der elektronischen Infrastruktur und der Dienste der Körperschaft ermöglichen.
 
-###### § 14 Zuständigkeit ICT-Stabsstelle Verwaltung
+###### § 14 Zuständigkeit Bereich ICT der Verwaltung
 
-<sup>1</sup> Die ICT-Stabsstelle der Verwaltung ist zuständig für den Betrieb des körperschaftseigenen Servers in der Verwaltung und die an ihn angeschlossenen Peripheriegeräte.
+Der Bereich ICT der Verwaltung ist zuständig für den Betrieb des körperschaftseigenen Servers, die körperschaftseigene Netzwerkinfrastruktur in den Fach- und Dienststellen und Missionen sowie alle Clients (Desktop-PCs und Laptops) der Körperschaft.[^5]
 
 <sup>2</sup> Sie ist mithilfe der Betreiberstelle insbesondere zuständig für:
 
@@ -227,3 +227,4 @@ Dieses Reglement tritt am 1. Oktober 2019 in Kraft.
 [^2]: LS 182.10.
 [^3]: LS 170.4.
 [^4]: LS 182.41.
+[^5]: Fassung gemäss B vom 18. Januar 2021 (OS 76, 65; ABl 2021-02-05). In Kraft seit 18. Januar 2021.
