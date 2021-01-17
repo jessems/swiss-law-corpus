@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "901.112"
 title: "Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-18"
-source: "https://www.lexfind.ch/tolv/192395/de"
+version: "2021-01-18"
+source: "https://www.lexfind.ch/tolv/194269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33096"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im
 Zusammenhang mit der Covid-19-Epidemie (Kantonale
 Härtefallverordnung)
-vom 18.12.2020 (Stand 18.12.2020)
+vom 18.12.2020 (Stand 18.01.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12 des Bundesgesetzes vom 25. September 2020 über die
@@ -40,17 +40,12 @@ Grundsatz
 Die Unterstützungsmassnahmen werden im Rahmen der verfügbaren Finanzmittel gewährt.
 2
 
-Unternehmen, deren Überlebensfähigkeit nicht gefährdet ist, erhalten keine
-Unterstützung.
+…*
+
 3
 
 Es besteht kein Rechtsanspruch auf Unterstützung.
 
-2 Anforderungen an die Unternehmen
-Art. 3
-Massgebender Umsatz
-1
-Als massgebender Umsatz im Sinne dieser Verordnung gilt der durchschnittliche Umsatz der Jahre 2018 und 2019.
 1)
 
 SR 818.102
@@ -63,26 +58,60 @@ BSG 901.1
 
 2
 
+2 Anforderungen an die Unternehmen
+Art. 2a *
+Spartenrechnung
+1
+Unternehmen, deren Tätigkeitsbereiche durch Spartenrechnung klar abgegrenzt werden, können beantragen, dass die Anforderungen nach den Artikeln
+3, 4, 6 Absatz 1 Buchstaben a und b, 7 Absatz 1 Buchstabe a, 8 Absatz 1
+Buchstabe a, 9 Absatz 2 Buchstaben b und c, 10 Absatz 1 Buchstabe d, 12 Ab sätze 1 und 1a und 13 Absatz 1 für einzelne oder mehrere Sparten separat beurteilt werden, sofern die betroffenen Sparten zusammen mehr als 50 Prozent
+des gemäss Artikel 3 berechneten Unternehmensumsatzes ausmachen.
+Art. 3
+Massgebender Umsatz
+1
+Als massgebender Umsatz im Sinne dieser Verordnung gilt der durchschnittliche Umsatz der Jahre 2018 und 2019.
+1a
+
+Für Unternehmen, deren Geschäftsjahr sich nicht mit dem Kalenderjahr
+deckt, gilt als massgebender Umsatz der durchschnittliche Jahresumsatz der
+letzten zwei Geschäftsjahre, die vor dem 1. März 2020 geendet haben. *
 2
 
 Hat das Unternehmen die Geschäftstätigkeit nach dem 1. Januar 2018 aufgenommen, so gilt der Umsatz als massgebend, der, berechnet auf zwölf Monate,
 zwischen dem 1. Januar 2018 und dem 29. Februar 2020 erzielt worden ist.
 Art. 4
-Notwendige Kosten für die Fortsetzung der operativen Tätigkeit
+Fixkosten *
 1
-Als notwendige Kosten für die Fortsetzung der operativen Tätigkeit gelten insbesondere
+Als Fixkosten im Sinne dieser Verordnung gelten alle vom Umsatz unabhängigen Kosten exklusive Löhne und Beiträge für AHV, IV, EO und ALV, insbesondere *
+a * Arbeitgeberbeiträge der beruflichen Vorsorge und Familienzulagen,
+b * Miete, Pacht und Leasing,
+c * Gebühren,
+d * Wartungskosten,
+e * Versicherungskosten,
+f * Verwaltungskosten,
+g * Werbe- und Marketingkosten,
+h * Finanzkosten.
+2
+Von den Fixkosten gemäss Absatz 1 werden abgezogen *
 a
 b
-c
-d
-e
 
-Kosten für Waren- und Materialeinkäufe,
-effektiv anfallende Personalkosten,
-effektiv anfallende Miet- und Pachtzinsen,
-weitere Betriebskosten,
-Finanzaufwand.
+Miet- oder Pachterlasse,
+weitere Entschädigungen im Zusammenhang mit der Covid-19-Epidemie.
 
+3
+
+901.112
+
+Art. 4a *
+Besonders betroffene Unternehmen
+1
+Als besonders betroffen gelten Unternehmen, die aufgrund von Massnahmen
+des Bundes oder des Kantons zur Eindämmung der Covid-19-Epidemie ihren
+Betrieb zwischen dem 1. November 2020 und dem 30. Juni 2021 für mindestens 40 Tage schliessen mussten bzw. müssen.
+2
+
+Führt ein Unternehmen mehrere Betriebe, so müssen die von einer Schliessung betroffenen Betriebe mindestens 50 Prozent des gemäss Artikel 3 berechneten Unternehmensumsatzes erwirtschaften. Artikel 2a gilt sinngemäss.
 Art. 5
 Formelle Voraussetzungen
 1
@@ -123,23 +152,20 @@ b
 profitabel oder überlebensfähig im Sinne von Absatz 2 ist.
 2
 Als profitables oder überlebensfähiges Unternehmen gilt, wer
-a
+a*
+b
+c*
 
-zwischen dem 1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war,
-
-3
+…
+sich zum Zeitpunkt der Einreichung des Gesuchs nicht in einem Konkursverfahren oder in Liquidation befindet,
+sich am 15. März 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befunden hat,
 
 901.112
+d*
 
-b
+4
 
-sich zum Zeitpunkt der Einreichung des Gesuchs nicht in einem Konkursverfahren oder in Liquidation befindet,
-sich am 15. März 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befand,
-glaubhaft aufzeigt, dass mindestens die Hälfte der Kosten des Unternehmens gemäss Artikel 4 bis Ende Juni 2021 durch liquide Mittel oder erwartete Einnahmen ohne Unterstützung gemäss Artikel 12 gedeckt sind und
-somit ein Fortbestand des Unternehmens realistisch ist.
-
-c
-d
+vor dem 15. März 2020 in Betreibung gesetzte Sozialversicherungsbeiträge bezahlt oder hierfür eine Abzahlungsvereinbarung abgeschlossen hat.
 
 Art. 8
 Voraussetzungen für Bürgschaften
@@ -153,41 +179,36 @@ b
 profitabel oder überlebensfähig im Sinne von Absatz 2 ist.
 2
 Als profitables oder überlebensfähiges Unternehmen gilt, wer
-a
+a*
 b
-c
-d
+c*
+d*
 
-zwischen dem 1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war,
+…
 sich zum Zeitpunkt der Einreichung des Gesuchs nicht in einem Konkursverfahren oder in Liquidation befindet,
-sich am 15. März 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befand,
-glaubhaft aufzeigt, dass mindestens die Hälfte der Kosten des Unternehmens gemäss Artikel 4 bis Ende Juni 2021 durch liquide Mittel oder erwartete Einnahmen ohne Unterstützung gemäss Artikel 13 gedeckt sind und
-somit ein Fortbestand des Unternehmens realistisch ist.
+sich am 15. März 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befunden hat,
+vor dem 15. März 2020 in Betreibung gesetzte Sozialversicherungsbeiträge bezahlt oder hierfür eine Abzahlungsvereinbarung abgeschlossen hat.
 
 Art. 9
-Subsidiarität der Härtefallmassnahmen
 1
-Die Unterstützung ist subsidiär und wird nur gewährt, wenn das Unternehmen
-alle gebotenen Selbsthilfemassnahmen ergriffen hat.
+…*
 2
 
-a
-b
-c
+Subsidiarität der Härtefallmassnahmen
 
-Das Unternehmen hat nachzuweisen, dass
+Das Unternehmen hat nachzuweisen, dass *
+
+a*
+
 es die Massnahmen, die zum Schutz seiner Liquidität und seiner Kapitalbasis nötig sind, ergriffen hat,
-es keinen Anspruch auf bestehende und zukünftige branchenspezifische
+b * es keinen Anspruch auf bestehende oder zukünftige branchenspezifische
 Covid-19-Finanzhilfen des Bundes namentlich in den Bereichen Kultur,
 Sport, öffentlicher Verkehr oder Medien hat,
-sein Jahresumsatz 2020 in Zusammenhang mit behördlich angeordneten
-Massnahmen zur Bekämpfung der Covid-19-Epidemie unter 60 Prozent
-des Umsatzes gemäss Artikel 3 liegt.
-
-901.112
-
-4
-
+c * sein Umsatz in zwölf aufeinanderfolgenden Monaten im Zeitraum vom 1.
+Januar 2020 bis zur Gesuchseinreichung in Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie
+unter 60 Prozent des Umsatzes gemäss Artikel 3 liegt.
+2a
+Besonders betroffene Unternehmen gemäss Artikel 4a müssen den Nachweis gemäss Absatz 2 Buchstaben a und c nicht erbringen. *
 3
 
 Als Massnahmen im Sinne von Absatz 2 Buchstabe a gelten insbesondere
@@ -196,12 +217,16 @@ der Verzicht auf Beschluss der nachfolgenden Handlungen nach dem 1. Juli
 a
 b
 c
-d
-e
 
 Ausschüttung von Dividenden oder Tantiemen,
 freiwillige Rückzahlung von Gesellschafterdarlehen,
 Vergabe von Darlehen an Gesellschafter,
+
+5
+d
+e
+
+901.112
 Reduktion des Gesellschaftskapitals,
 Aktienrückkaufprogramme.
 
@@ -211,43 +236,60 @@ Bestätigung
 Das gesuchstellende Unternehmen hat zu bestätigen, dass
 a
 
-b
-c
-
-d
-
 es keine Dividenden oder Tantiemen beschliesst oder ausschüttet oder
 Kapitaleinlagen rückerstattet und keine Darlehen an seine Eigentümerinnen und Eigentümer vergibt
 1. während der gesamten Laufzeit der Bürgschaft,
-2. während fünf Jahren nach Erhalt eines nicht rückzahlbaren Beitrags
+2. * während drei Jahren nach Erhalt eines nicht rückzahlbaren Beitrags
 oder bis zu dessen freiwilliger Rückzahlung an den Kanton,
+b
 es keine liquiditätsvermindernden Handlungen im Sinne von Artikel 9 Absatz 3 vorgenommen hat,
+c
 es die ihm gewährten Mittel nicht an eine mit ihm direkt oder indirekt verbundene Gruppengesellschaft, die ihren Sitz nicht in der Schweiz hat,
 überträgt; zulässig ist jedoch insbesondere das Erfüllen vorbestehender
 ordentlicher Zins- und Amortisationszahlungspflichten innerhalb einer
 Gruppenstruktur,
-ihm aus dem Umsatzrückgang Ende 2020 ein Anteil an ungedeckten Fixkosten resultierte, der seine Überlebensfähigkeit gefährdet.
-
-5
-
-901.112
+d * ihm aus dem Umsatzrückgang erhebliche ungedeckte Fixkosten resultierten.
+2
+Besonders betroffene Unternehmen gemäss Artikel 4a müssen die Bestätigung gemäss Absatz 1 Buchstabe d nicht erbringen. *
 
 3 Umfang der Unterstützung
 Art. 11
 Wahl der Unterstützung und Beitragssicherung
 1
-Ein Unternehmen erhält entweder Sofortunterstützung gemäss Artikel 12 oder
-eine Bürgschaft gemäss Artikel 13. Eine kumulative Unterstützung ist ausgeschlossen.
+Ein Unternehmen kann zwischen der Sofortunterstützung gemäss Artikel 12
+oder der Bürgschaft gemäss Artikel 13 wählen. Sofortunterstützung und Bürgschaft kann nicht kumuliert werden. *
 2
 
 Im Übrigen gelten die Bestimmungen des Staatsbeitragsgesetzes vom 16.
 September 1992 (StBG)1).
+
+1)
+
+BSG 641.1
+
+901.112
+
+6
+
 Art. 12
 Sofortunterstützung
 1
-Die Sofortunterstützung bemisst sich nach den Kosten gemäss Artikel 4 und
-beträgt höchstens zehn Prozent des Umsatzes gemäss Artikel 3 und höchstens
-200'000 Franken pro Unternehmen.
+Die Sofortunterstützung für Unternehmen, die im Zeitraum der gewählten Periode mehr als 40 Prozent Umsatzeinbusse erlitten haben, bemisst sich nach
+den im Zeitraum der gewählten Periode gemäss Artikel 9 Absatz 2 Buchstabe c
+angefallenen Fixkosten gemäss Artikel 4 sowie dem Umfang des Umsatzeinbruchs in Prozent und beträgt höchstens 20 Prozent des Umsatzes gemäss Artikel 3 und höchstens 750'000 Franken pro Unternehmen. *
+1a
+
+Die Sofortunterstützung für besonders betroffene Unternehmen bemisst sich
+nach den in zwölf aufeinanderfolgenden Monaten im Zeitraum vom 1. Januar
+2020 bis zur Gesuchseinreichung angefallenen Fixkosten gemäss Artikel 4 sowie der Dauer der angeordneten Schliessung gemäss Artikel 4a und beträgt
+höchstens 20 Prozent des Umsatzes gemäss Artikel 3 und höchstens 750'000
+Franken pro Unternehmen. *
+1b
+
+Unternehmen, die kumulativ Sofortunterstützung gemäss Absatz 1 und 1a
+beantragen, müssen die Periode gemäss Artikel 9 Absatz 2 Buchstabe c sowie
+die Fixkosten gemäss Absatz 1a auf den Zeitraum von 1. Januar 2020 bis 31.
+Dezember 2020 festlegen. *
 2
 
 Sie kann in mehreren Tranchen ausgerichtet werden.
@@ -255,9 +297,9 @@ Sie kann in mehreren Tranchen ausgerichtet werden.
 Art. 13
 Bürgschaften
 1
-Die Höhe der Bürgschaft bemisst sich nach den Kosten gemäss Artikel 4 und
-beträgt höchstens 25 Prozent des Umsatzes gemäss Artikel 3 und höchstens
-fünf Millionen Franken pro Unternehmen.
+Die Höhe der Bürgschaft bemisst sich nach den im Zeitraum der gewählten
+Periode gemäss Artikel 9 Absatz 2 Buchstabe c angefallenen Fixkosten gemäss Artikel 4 sowie dem Umfang des Umsatzeinbruchs in Prozent und beträgt
+höchstens 25 Prozent des Umsatzes gemäss Artikel 3 und höchstens fünf Millionen Franken pro Unternehmen. *
 2
 
 Es wird für 90 Prozent eines Kredits oder Darlehens gebürgt.
@@ -280,19 +322,15 @@ Zuständigkeiten
 1
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion vollzieht
 diese Verordnung. Sie kann Dritte für den Vollzug beiziehen.
+
+7
+
+901.112
+
 2
 
 Sie hat geeignete Massnahmen für die Missbrauchsbekämpfung und für die
 Bewirtschaftung von Bürgschaften zu ergreifen.
-
-1)
-
-BSG 641.1
-
-901.112
-
-6
-
 Art. 15
 Gesuchseinreichung
 1
@@ -300,11 +338,11 @@ Das gesuchstellende Unternehmen hat sein Gesuch elektronisch auf dem von
 der zuständigen Stelle vorgegebenen Verfahrensweg einzureichen.
 2
 
-Gesuche für Sofortunterstützung sind bis zum 31. März 2021 einzureichen.
-Massgebend ist das Datum der elektronischen Empfangsbestätigung.
+Gesuche für Sofortunterstützung sind bis zum 31. Juli 2021 einzureichen.
+Massgebend ist das Datum der elektronischen Empfangsbestätigung. *
 3
 
-Gesuche für Bürgschaften sind bis zum 31. Mai 2021 einzureichen. Massgebend ist das Datum der elektronischen Empfangsbestätigung.
+Gesuche für Bürgschaften sind bis zum 31. Juli 2021 einzureichen. Massgebend ist das Datum der elektronischen Empfangsbestätigung. *
 4
 
 Auf verspätete Gesuche wird nicht eingetreten.
@@ -342,18 +380,23 @@ Diese Verordnung tritt am 18. Dezember 2020 in Kraft.
 1)
 
 Sie gilt längstens bis am 31. Dezember 2021.
-
 BSG 155.21
 
-7
-
 901.112
+
+8
 
 Art. 19
 Ausserordentliche Veröffentlichung
 1
 Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG) 2) amtlich zu veröffentlichen (ausserordentliche
 Veröffentlichung).
+
+T1 Übergangsbestimmung der Änderung vom 15.01.2021 *
+Art. T1-1 *
+1
+Bei Inkrafttreten dieser Änderung hängige Gesuche sind nach neuem Recht
+zu behandeln.
 
 Bern, 18. Dezember 2020
 
@@ -365,42 +408,446 @@ Im Namen des Regierungsrates
 Der Präsident: Schnegg
 Der Staatsschreiber: Auer
 
-901.112
-
-8
-
-Änderungstabelle - nach Beschluss
-Beschluss
-18.12.2020
-
-Inkrafttreten
-18.12.2020
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-20-139
-
 9
 
 901.112
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 18.12.2020
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
 
 Inkrafttreten
 18.12.2020
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+
+Element
+Erlass
+Art. 2 Abs. 2
+Art. 2a
+Art. 3 Abs. 1a
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a
+Art. 4 Abs. 1, b
+Art. 4 Abs. 1, c
+Art. 4 Abs. 1, d
+Art. 4 Abs. 1, e
+Art. 4 Abs. 1, f
+Art. 4 Abs. 1, g
+Art. 4 Abs. 1, h
+Art. 4 Abs. 2
+Art. 4a
+Art. 7 Abs. 2, a
+Art. 7 Abs. 2, c
+Art. 7 Abs. 2, d
+Art. 8 Abs. 2, a
+Art. 8 Abs. 2, c
+Art. 8 Abs. 2, d
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 2, a
+Art. 9 Abs. 2, b
+Art. 9 Abs. 2, c
+Art. 9 Abs. 2a
+Art. 10 Abs. 1, a,
+2.
+Art. 10 Abs. 1, d
+Art. 10 Abs. 2
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 1a
+Art. 12 Abs. 1b
+Art. 13 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 BAG-Fundstelle
 20-139
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+
+901.112
+
+10
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 2 Abs. 2
+Art. 2a
+Art. 3 Abs. 1a
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a
+Art. 4 Abs. 1, b
+Art. 4 Abs. 1, c
+Art. 4 Abs. 1, d
+Art. 4 Abs. 1, e
+Art. 4 Abs. 1, f
+Art. 4 Abs. 1, g
+Art. 4 Abs. 1, h
+Art. 4 Abs. 2
+Art. 4a
+Art. 7 Abs. 2, a
+Art. 7 Abs. 2, c
+Art. 7 Abs. 2, d
+Art. 8 Abs. 2, a
+Art. 8 Abs. 2, c
+Art. 8 Abs. 2, d
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 2, a
+Art. 9 Abs. 2, b
+Art. 9 Abs. 2, c
+Art. 9 Abs. 2a
+Art. 10 Abs. 1, a,
+2.
+Art. 10 Abs. 1, d
+Art. 10 Abs. 2
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 1a
+Art. 12 Abs. 1b
+Art. 13 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Titel T1
+Art. T1-1
+
+Beschluss
+18.12.2020
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+
+Inkrafttreten
+18.12.2020
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+
+Änderung
+Erstfassung
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+BAG-Fundstelle
+20-139
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+
+11
+
+901.112
