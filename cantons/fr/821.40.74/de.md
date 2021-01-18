@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.74"
 title: "Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus"
 lang: "de"
-version: "2020-12-22"
-source: "https://www.lexfind.ch/tolv/192413/de"
+version: "2021-01-19"
+source: "https://www.lexfind.ch/tolv/194444/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33014"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Massnahmen für die Wahrung der
 Kapazitäten im Gesundheitsbereich im Rahmen der
 Bekämpfung des Coronavirus (VMWKG)
-vom 28.10.2020 (Fassung in Kraft getreten am 22.12.2020)
+vom 28.10.2020 (Fassung in Kraft getreten am 19.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 3 Abs. 4 des Bundesgesetzes vom 25. September 2020
@@ -81,7 +81,7 @@ Massnahmen für eine Dauer von höchstens einem Monat treffen. Die Kompetenz zur
 Art. 6
 Geltungsdauer
 1
-Diese Verordnung bleibt bis 19. Januar 2021 um Mitternacht in Kraft; Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 bleibt vorbehalten.
+Diese Verordnung bleibt bis 28. Februar 2021 um Mitternacht in Kraft; Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 bleibt vorbehalten.
 2
 Sollte die gesundheitliche Lage dies erfordern, kann die Geltungsdauer verlängert werden.
 
@@ -97,42 +97,49 @@ Beschluss
 14.12.2020
 22.12.2020
 22.12.2020
+19.01.2021
 
 Berührtes Element
 Erlass
 Art. 6 Abs. 1
 Art. 5 Abs. 2
 Art. 5 Abs. 3
+Art. 6 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
 eingefügt
 eingefügt
+geändert
 
 Inkrafttreten
 29.10.2020
 14.12.2020
 22.12.2020
 22.12.2020
+19.01.2021
 
 Quelle (ASF seit 2002)
 2020_136
 2020_182
 2020_189
 2020_189
+2021_006
 
 Inkrafttreten
 29.10.2020
 22.12.2020
 22.12.2020
 14.12.2020
+19.01.2021
 
 Quelle (ASF seit 2002)
 2020_136
 2020_189
 2020_189
 2020_182
+2021_006
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -140,11 +147,13 @@ Erlass
 Art. 5 Abs. 2
 Art. 5 Abs. 3
 Art. 6 Abs. 1
+Art. 6 Abs. 1
 
 Änderungstyp
 Grunderlass
 eingefügt
 eingefügt
+geändert
 geändert
 
 Beschluss
@@ -152,5 +161,6 @@ Beschluss
 22.12.2020
 22.12.2020
 14.12.2020
+19.01.2021
 
 3
