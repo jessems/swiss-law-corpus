@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.22"
 title: "Verordnung über die Erklärung der ausserordentlichen Lage auf kantonaler Ebene"
 lang: "de"
-version: "2020-12-01"
-source: "https://www.lexfind.ch/tolv/192087/de"
+version: "2021-01-19"
+source: "https://www.lexfind.ch/tolv/194442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33016"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.22
 Verordnung über die Erklärung der ausserordentlichen
 Lage auf kantonaler Ebene
-vom 28.10.2020 (Fassung in Kraft getreten am 01.12.2020)
+vom 28.10.2020 (Fassung in Kraft getreten am 19.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -80,7 +80,7 @@ die bei der Bewältigung der Epidemie mitwirken, in einem Beschluss fest
 und hält darin soweit nötig ihre Arbeitsweise und ihre Kompetenzen fest.
 Art. 5
 1
-Diese Verordnung bleibt bis 19. Januar 2021 um Mitternacht in Kraft; Artikel 117 KV bleibt vorbehalten.
+Diese Verordnung bleibt bis 28. Februar 2021 um Mitternacht in Kraft; Artikel 117 KV bleibt vorbehalten.
 2
 Wenn es die gesundheitliche Lage erfordert, kann ihre Geltungsdauer verlängert werden.
 
@@ -94,38 +94,52 @@ COVID-19, ausserordentliche Lage auf kantonaler Ebene – V
 Beschluss
 28.10.2020
 24.11.2020
+19.01.2021
 
 Berührtes Element
 Erlass
+Art. 5 Abs. 1
 Art. 5 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 30.10.2020
-2020_135
 01.12.2020
+19.01.2021
+
+Quelle (ASF seit 2002)
+2020_135
 2020_160
+2021_006
+
+Inkrafttreten
+30.10.2020
+01.12.2020
+19.01.2021
+
+Quelle (ASF seit 2002)
+2020_135
+2020_160
+2021_006
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 5 Abs. 1
+Art. 5 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 
 Beschluss
 28.10.2020
 24.11.2020
+19.01.2021
 
 3
-
-Inkrafttreten Quelle (ASF seit 2002)
-30.10.2020
-2020_135
-01.12.2020
-2020_160
