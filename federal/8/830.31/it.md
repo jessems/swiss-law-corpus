@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Ordinanza del 20 marzo 2020 sui provvedimenti in caso di perdita di guadagno in relazione con il coronavirus (COVID-19) (Ordinanza COVID-19 perdita di guadagno)"
 lang: "it"
-version: "2021-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210118/it/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210118-it-xml-1.xml"
+version: "2021-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210120/it/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210120-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui provvedimenti in caso di perdita di guadagno in relazione con i
 
 (Ordinanza COVID-19 perdita di guadagno)
 
-del 20 marzo 2020 (Stato 18 gennaio 2021) (Stato 18 gennaio 2021)
+del 20 marzo 2020 (Stato 20 gennaio 2021) (Stato 20 gennaio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -78,15 +78,15 @@ I lavoratori indipendenti ai sensi dell’articolo 12 LPGA e le persone di cui a
 - b. subiscono una perdita di guadagno o salariale; e
 - c. nel 2019 hanno conseguito con questa attività un reddito soggetto all’AVS di almeno 10 000 franchi; questa condizione vale per analogia anche se hanno avviato l’attività dopo il 2019; se l'attività non è stata svolta per un anno intero, questa condizione va adempiuta in proporzione alla durata dell'attività.[^16]
 
-<sup>3ter</sup> L’attività lucrativa è ritenuta limitata in modo considerevole, se si è registrata una diminuzione della cifra d’affari mensile pari almeno al 40 per cento rispetto alla cifra d’affari mensile media degli anni 2015–2019.[^17] Se l’attività è stata avviata dopo il 2015 e prima del 2020, è determinante la media del periodo di attività effettivo. Le persone che hanno avviato la loro attività lucrativa dopo il 2019 devono dimostrare di aver subito una diminuzione della cifra d’affari mensile pari almeno al 55 per cento rispetto alla cifra d’affari mensile media di almeno tre mesi; fa stato la media dei tre mesi con le cifre d’affari più elevate.[^18]
+<sup>3ter</sup> L’attività lucrativa è ritenuta limitata in modo considerevole, se si è registrata una diminuzione della cifra d’affari mensile pari almeno al 40 per cento rispetto alla cifra d’affari mensile media degli anni 2015–2019.[^17] Se l’attività è stata avviata dopo il 2015 e prima del 2020, è determinante la media del periodo di attività effettivo. Le persone che hanno avviato la loro attività lucrativa dopo il 2019 devono dimostrare di aver subito una diminuzione della cifra d’affari mensile pari almeno al 40 per cento rispetto alla cifra d’affari mensile media di almeno tre mesi; fa stato la media dei tre mesi con le cifre d’affari più elevate.[^18] [^19]
 
-3<sup>quater</sup> I lavoratori particolarmente a rischio ai sensi dell’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020[^19] hanno diritto all’indennità se non possono essere occupati conformemente all’articolo 27*a* capoversi 1–4 dell’ordinanza 3 COVID-19 o se, in virtù dell’articolo 27*a* capoverso 6 dell’ordinanza 3 COVID-19, rifiutano il lavoro assegnato loro. La condizione di lavoratore particolarmente a rischio deve essere comprovata mediante un certificato medico.[^20]
+3<sup>quater</sup> I lavoratori particolarmente a rischio ai sensi dell’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020[^20] hanno diritto all’indennità se non possono essere occupati conformemente all’articolo 27*a* capoversi 1–4 dell’ordinanza 3 COVID-19 o se, in virtù dell’articolo 27*a* capoverso 6 dell’ordinanza 3 COVID-19, rifiutano il lavoro assegnato loro. La condizione di lavoratore particolarmente a rischio deve essere comprovata mediante un certificato medico.[^21]
 
-3<sup>quinquies</sup> I lavoratori indipendenti ai sensi dell’articolo 12 LPGA particolarmente a rischio hanno diritto all’indennità se non possono svolgere il loro lavoro da casa. Per la definizione delle persone particolarmente a rischio è applicabile per analogia l’articolo 27*a* capoversi 10 e 11 dell’ordinanza 3 COVID-19. La condizione di persona particolarmente a rischio deve essere comprovata mediante un certificato medico.[^21]
+3<sup>quinquies</sup> I lavoratori indipendenti ai sensi dell’articolo 12 LPGA particolarmente a rischio hanno diritto all’indennità se non possono svolgere il loro lavoro da casa. Per la definizione delle persone particolarmente a rischio è applicabile per analogia l’articolo 27*a* capoversi 10 e 11 dell’ordinanza 3 COVID-19. La condizione di persona particolarmente a rischio deve essere comprovata mediante un certificato medico.[^22]
 
-<sup>4</sup> L’indennità è sussidiaria rispetto a tutte le prestazioni di assicurazioni sociali e assicurazioni secondo la legge del 2 aprile 1908[^22] sul contratto d’assicurazione. Questo non vale per le prestazioni secondo l’articolo 12 della legge COVID-19 del 25 settembre 2020.[^23]
+<sup>4</sup> L’indennità è sussidiaria rispetto a tutte le prestazioni di assicurazioni sociali e assicurazioni secondo la legge del 2 aprile 1908[^23] sul contratto d’assicurazione. Questo non vale per le prestazioni secondo l’articolo 12 della legge COVID-19 del 25 settembre 2020.[^24]
 
-<sup>5</sup> ...[^24]
+<sup>5</sup> ...[^25]
 
 <sup>6</sup> Entrambi i genitori possono avere diritto all’indennità a causa della cessazione della custodia dei figli da parte di terzi. Il diritto può tuttavia essere fatto valere soltanto per un’indennità giornaliera per giorno di lavoro.
 
@@ -94,19 +94,19 @@ I lavoratori indipendenti ai sensi dell’articolo 12 LPGA e le persone di cui a
 
 <sup>8</sup> Se una persona ha diritto all’indennità in virtù di più provvedimenti della LEp, è versata soltanto un’indennità giornaliera.
 
-###### Art. 3[^25] Inizio e fine del diritto, numero massimo di indennità giornaliere
+###### Art. 3[^26] Inizio e fine del diritto, numero massimo di indennità giornaliere
 
 <sup>1</sup> Per gli aventi diritto di cui all’articolo 2 capoverso 1<sup>bis</sup> lettera a numero 1, il diritto nasce il quarto giorno successivo alla chiusura ordinata all’istituto o alla quarantena ordinata alla persona prevista per la custodia dei figli.
 
 <sup>2</sup> Per gli aventi diritto di cui all’articolo 2 capoverso 1<sup>bis</sup> lettera a numero 2, il diritto nasce con l’inizio della quarantena ordinata alla persona esercitante l’attività lucrativa o a suo figlio. Sono versate al massimo dieci indennità giornaliere per caso di quarantena.
 
-<sup>3</sup> Per gli aventi diritto di cui all’articolo 2 capoverso 3 o 3<sup>bis</sup>, il diritto nasce con l’inizio del provvedimento ordinato dalle autorità.[^26]
+<sup>3</sup> Per gli aventi diritto di cui all’articolo 2 capoverso 3 o 3<sup>bis</sup>, il diritto nasce con l’inizio del provvedimento ordinato dalle autorità.[^27]
 
-<sup>4</sup> Per gli aventi diritto di cui all’articolo 2 capoverso 1<sup>bis</sup> lettera a numero 1, capoverso 3 o 3<sup>bis</sup>, il diritto si estingue con la revoca del provvedimento ordinato.[^27]
+<sup>4</sup> Per gli aventi diritto di cui all’articolo 2 capoverso 1<sup>bis</sup> lettera a numero 1, capoverso 3 o 3<sup>bis</sup>, il diritto si estingue con la revoca del provvedimento ordinato.[^28]
 
-<sup>5</sup> Per gli aventi diritto di cui all’articolo 2 capoverso 3<sup>quater</sup>, il diritto nasce nel momento in cui una loro occupazione secondo l’articolo 27*a* capoversi 1–4 dell’ordinanza 3 COVID-19 del 19 giugno 2020[^28] risulta impossibile o se in virtù dell’articolo 27*a* capoverso 6 dell’ordinanza 3 COVID-19 rifiutano il lavoro assegnato loro. Il diritto cessa con la ripresa del lavoro o con l’abrogazione dell’articolo 27*a* dell’ordinanza 3 COVID-19.[^29]
+<sup>5</sup> Per gli aventi diritto di cui all’articolo 2 capoverso 3<sup>quater</sup>, il diritto nasce nel momento in cui una loro occupazione secondo l’articolo 27*a* capoversi 1–4 dell’ordinanza 3 COVID-19 del 19 giugno 2020[^29] risulta impossibile o se in virtù dell’articolo 27*a* capoverso 6 dell’ordinanza 3 COVID-19 rifiutano il lavoro assegnato loro. Il diritto cessa con la ripresa del lavoro o con l’abrogazione dell’articolo 27*a* dell’ordinanza 3 COVID-19.[^30]
 
-<sup>6</sup> Per gli aventi diritto di cui all’articolo 2 capoverso 3<sup>quinquies</sup> il diritto nasce con l’interruzione dell’attività lucrativa e cessa con la sua ripresa.[^30]
+<sup>6</sup> Per gli aventi diritto di cui all’articolo 2 capoverso 3<sup>quinquies</sup> il diritto nasce con l’interruzione dell’attività lucrativa e cessa con la sua ripresa.[^31]
 
 ###### Art. 4 Forma dell’indennità e numero delle indennità giornaliere
 
@@ -118,25 +118,25 @@ I lavoratori indipendenti ai sensi dell’articolo 12 LPGA e le persone di cui a
 
 <sup>1</sup> L’indennità giornaliera ammonta all’80 per cento del reddito medio dell’attività lucrativa conseguito prima dell’inizio del diritto all’indennità.
 
-<sup>2</sup> All’accertamento del reddito è applicabile per analogia l’articolo 11 capoverso 1 della legge del 25 settembre 1952[^31] sulle indennità di perdita di guadagno.[^32]
+<sup>2</sup> All’accertamento del reddito è applicabile per analogia l’articolo 11 capoverso 1 della legge del 25 settembre 1952[^32] sulle indennità di perdita di guadagno.[^33]
 
-<sup>2bis</sup> Ai lavoratori indipendenti aventi diritto di cui all’articolo 2 capoverso 1<sup>bis</sup> lettera b numero 2, capoverso 3 o 3<sup>bis</sup> che hanno già percepito un’indennità in virtù della presente ordinanza nella versione vigente fino al 16 settembre 2020 si applica la medesima base di calcolo.[^33]
+<sup>2bis</sup> Ai lavoratori indipendenti aventi diritto di cui all’articolo 2 capoverso 1<sup>bis</sup> lettera b numero 2, capoverso 3 o 3<sup>bis</sup> che hanno già percepito un’indennità in virtù della presente ordinanza nella versione vigente fino al 16 settembre 2020 si applica la medesima base di calcolo.[^34]
 
-<sup>2ter</sup> Per il calcolo dell’indennità dei lavoratori indipendenti aventi diritto di cui all’articolo 2 capoverso 1<sup>bis</sup> lettera b numero 2, capoversi 3, 3<sup>bis</sup> o 3<sup>quinquies</sup> è determinante il reddito soggetto all’AVS conseguito nel 2019. Dopo la fissazione dell’indennità non si può procedere a un nuovo calcolo della stessa fondandosi su una base di calcolo più recente.[^34]
+<sup>2ter</sup> Per il calcolo dell’indennità dei lavoratori indipendenti aventi diritto di cui all’articolo 2 capoverso 1<sup>bis</sup> lettera b numero 2, capoversi 3, 3<sup>bis</sup> o 3<sup>quinquies</sup> è determinante il reddito soggetto all’AVS conseguito nel 2019. Dopo la fissazione dell’indennità non si può procedere a un nuovo calcolo della stessa fondandosi su una base di calcolo più recente.[^35]
 
-<sup>2quater</sup> Per il calcolo dell’indennità dei salariati ai sensi dell’articolo 10 LPGA[^35], è determinante la perdita salariale derivante dai provvedimenti ordinati dalle autorità per combattere l’epidemia di COVID-19. L’indennità giornaliera ammonta all’80 per cento della perdita salariale.[^36]
+<sup>2quater</sup> Per il calcolo dell’indennità dei salariati ai sensi dell’articolo 10 LPGA[^36], è determinante la perdita salariale derivante dai provvedimenti ordinati dalle autorità per combattere l’epidemia di COVID-19. L’indennità giornaliera ammonta all’80 per cento della perdita salariale.[^37]
 
-2<sup>quinquies</sup> In deroga al capoverso 2<sup>quater</sup>, per il calcolo dell’indennità degli aventi diritto di cui all’articolo 2 capoverso 3<sup>quater</sup> è determinante il reddito dell’attività lucrativa soggetto all’AVS.[^37]
+2<sup>quinquies</sup> In deroga al capoverso 2<sup>quater</sup>, per il calcolo dell’indennità degli aventi diritto di cui all’articolo 2 capoverso 3<sup>quater</sup> è determinante il reddito dell’attività lucrativa soggetto all’AVS.[^38]
 
 <sup>3</sup> L’indennità ammonta al massimo a 196 franchi al giorno.
 
-<sup>4</sup> ...[^38]
+<sup>4</sup> ...[^39]
 
-###### Art. 6[^39] Estinzione del diritto all’indennità
+###### Art. 6[^40] Estinzione del diritto all’indennità
 
-In deroga all’articolo 24 capoverso 1 LPGA[^40], il diritto all’indennità si estingue il 30 giugno 2021.
+In deroga all’articolo 24 capoverso 1 LPGA[^41], il diritto all’indennità si estingue il 30 giugno 2021.
 
-###### Art. 7[^41] Esercizio del diritto
+###### Art. 7[^42] Esercizio del diritto
 
 <sup>1</sup> Il diritto all’indennità deve essere esercitato dall’avente diritto.
 
@@ -145,7 +145,7 @@ In deroga all’articolo 24 capoverso 1 LPGA[^40], il diritto all’indennità s
 Le persone di cui all’articolo 2 capoverso 3<sup>bis</sup> esercitano il diritto all’indennità come segue:
 
 - a. per ogni mese per cui richiedono l’indennità indicano la cifra d’affari nonché la cifra d’affari mensile media del periodo di riferimento secondo l’articolo 2 capoverso 3<sup>ter</sup>;
-- b. illustrano a causa di quale provvedimento ordinato dalle autorità per combattere l’epidemia di COVID-19 è dovuta la diminuzione della loro cifra d’affari.[^42]
+- b. illustrano a causa di quale provvedimento ordinato dalle autorità per combattere l’epidemia di COVID-19 è dovuta la diminuzione della loro cifra d’affari.[^43]
 
 <sup>2</sup> In caso di continuazione del pagamento del salario da parte del datore di lavoro, il diritto può essere esercitato da quest’ultimo.
 
@@ -159,13 +159,13 @@ Le persone di cui all’articolo 2 capoverso 3<sup>bis</sup> esercitano il dirit
 
 <sup>4</sup> Se entrambi i genitori ricevono un’indennità, è competente un’unica cassa di compensazione.
 
-<sup>5</sup> L’indennità è fissata mediante la procedura semplificata di cui all’articolo 51 LPGA[^43]. Questa disposizione è applicabile, in deroga all’articolo 49 capoverso 1 LPGA, anche alle indennità di notevole entità.
+<sup>5</sup> L’indennità è fissata mediante la procedura semplificata di cui all’articolo 51 LPGA[^44]. Questa disposizione è applicabile, in deroga all’articolo 49 capoverso 1 LPGA, anche alle indennità di notevole entità.
 
-###### Art. 8a[^44] Riesame periodico
+###### Art. 8a[^45] Riesame periodico
 
 <sup>1</sup> Le condizioni per il diritto all’indennità sono riesaminate a intervalli regolari.
 
-<sup>2</sup> A tal fine, le casse di compensazione AVS possono effettuare controlli a campione, direttamente o facendo ricorso a periti esterni.[^45]
+<sup>2</sup> A tal fine, le casse di compensazione AVS possono effettuare controlli a campione, direttamente o facendo ricorso a periti esterni.[^46]
 
 ###### Art. 9 Contributi alle assicurazioni sociali
 
@@ -184,23 +184,23 @@ Sull’indennità devono essere pagati i contributi:
 
 <sup>1</sup> L’esecuzione dell’indennità compete alle casse di compensazione AVS.
 
-<sup>2</sup> L’indennità, le spese di esecuzione sostenute dalle casse di compensazione e le spese per il riesame periodico e i controlli a campione sono finanziate dalla Confederazione.[^46]
+<sup>2</sup> L’indennità, le spese di esecuzione sostenute dalle casse di compensazione e le spese per il riesame periodico e i controlli a campione sono finanziate dalla Confederazione.[^47]
 
-###### Art. 10a[^47] Vigilanza e controllo
+###### Art. 10a[^48] Vigilanza e controllo
 
 <sup>1</sup> L’Ufficio federale delle assicurazioni sociali (UFAS) vigila sull’esecuzione della presente ordinanza. Le casse di compensazione AVS e i loro mandatari devono fornire all’UFAS e alle altre autorità di vigilanza le informazioni di cui essi necessitano per adempiere i loro compiti.
 
 <sup>2</sup> Il Controllo federale delle finanze collabora con l’UFAS per determinare i rischi ed evitare versamenti indebiti di prestazioni. Può procedere in modo mirato a controlli presso le casse di compensazione AVS e, a tal fine, ha accesso ai dati necessari concernenti l’indennità di perdita di guadagno per COVID-19.
 
-###### Art. 10b[^48] Rilevazioni statistiche
+###### Art. 10b[^49] Rilevazioni statistiche
 
 <sup>1</sup> A fini statistici le casse di compensazione AVS forniscono all’Ufficio centrale di compensazione (UCC) dati sull’indennità di perdita di guadagno per il COVID-19.
 
 <sup>2</sup> L’UCC trasmette a tal fine i dati all’UFAS.
 
-###### Art. 10c[^49] Disposizioni transitorie della modifica del 4 novembre 2020
+###### Art. 10c[^50] Disposizioni transitorie della modifica del 4 novembre 2020
 
-<sup>1</sup> In deroga all’articolo 24 capoverso 1 LPGA[^50], il diritto alle indennità dovute in virtù dell’articolo 2 capoverso 1<sup>bis</sup> lettera a numero 1 o 2 della presente ordinanza nella versione vigente fino al 16 settembre 2020 si estingue il 30 giugno 2021.
+<sup>1</sup> In deroga all’articolo 24 capoverso 1 LPGA[^51], il diritto alle indennità dovute in virtù dell’articolo 2 capoverso 1<sup>bis</sup> lettera a numero 1 o 2 della presente ordinanza nella versione vigente fino al 16 settembre 2020 si estingue il 30 giugno 2021.
 
 <sup>2</sup> In deroga all’articolo 24 capoverso 1 LPGA, il diritto ad altre indennità dovute in virtù della presente ordinanza nella versione vigente fino al 16 settembre 2020 è estinto. Le persone che all’entrata in vigore della modifica del 4 novembre 2020 avevano diritto a tali indennità e che intendono esercitare il diritto a indennità in virtù della presente ordinanza nella versione in vigore dal 17 settembre 2020 devono presentare una nuova richiesta.
 
@@ -208,13 +208,13 @@ Sull’indennità devono essere pagati i contributi:
 
 <sup>1</sup> La presente ordinanza entra retroattivamente in vigore il 17 marzo 2020.
 
-<sup>2</sup> ...[^51]
+<sup>2</sup> ...[^52]
 
-<sup>3</sup> ...[^52]
+<sup>3</sup> ...[^53]
 
-<sup>4</sup> ...[^53]
+<sup>4</sup> ...[^54]
 
-<sup>5</sup> Si applica fino al 30 giugno 2021.[^54]
+<sup>5</sup> Si applica fino al 30 giugno 2021.[^55]
 
 [^1]: RS 818.102
 [^2]: Nuovo testo giusta il n. I 7 dell’O del 7 ott. 2020 sul rimando delle ordinanze COVID-19 alla legge COVID-19, in vigore dall’8 ott. 2020 (RU 2020 3971).
@@ -233,40 +233,41 @@ Sull’indennità devono essere pagati i contributi:
 [^15]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 [^16]: Introdotto dal n. I dell’O del 16 apr. 2020 (RU 2020 1257). Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 [^17]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5829).
-[^18]: Introdotto dal n. I dell’O del 1° lug. 2020 (RU 2020 2729). Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^19]: RS 818.101.24
-[^20]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
+[^18]: Correzione del per. del 20 gen. 2021 (RU 2021 18).
+[^19]: Introdotto dal n. I dell’O del 1° lug. 2020 (RU 2020 2729). Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+[^20]: RS 818.101.24
 [^21]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
-[^22]: RS 221.229.1
-[^23]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^24]: Abrogato dal n. I dell’O dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
-[^25]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
-[^26]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+[^22]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
+[^23]: RS 221.229.1
+[^24]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+[^25]: Abrogato dal n. I dell’O dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
+[^26]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
 [^27]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^28]: RS 818.101.24
-[^29]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
+[^28]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+[^29]: RS 818.101.24
 [^30]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
-[^31]: RS 834.1
-[^32]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
-[^33]: Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^34]: Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Nuovo testo giusta l’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
-[^35]: RS 830.1
-[^36]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^37]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
-[^38]: Abrogato dal n. I dell’O dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
-[^39]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^40]: RS 830.1
-[^41]: Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 17 mar. 2020 (RU 2020 1257).
-[^42]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^43]: RS 830.1
-[^44]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
-[^45]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^46]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^47]: Introdotto dal n. I dell’O del 16 apr. 2020, in vigore dal 17 mar. 2020 (RU 2020 1257).
-[^48]: Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^49]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^50]: RS 830.1
-[^51]: Abrogato dal n. I dell’O del 4 nov. 2020, con effetto dal 17 set. 2020 (RU 2020 4571).
-[^52]: Introdotto dal n. I dell’O del 16 apr. 2020 (RU 2020 1257). Abrogato dal n. I dell’O del 22 apr. 2020, con effetto dal 23 apr. 2020 (RU 2020 1335).
-[^53]: Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Abrogato dal n. I dell’O del 4 nov. 2020, con effetto dal 17 set. 2020 (RU 2020 4571).
-[^54]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+[^31]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
+[^32]: RS 834.1
+[^33]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
+[^34]: Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+[^35]: Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Nuovo testo giusta l’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
+[^36]: RS 830.1
+[^37]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+[^38]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
+[^39]: Abrogato dal n. I dell’O dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
+[^40]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+[^41]: RS 830.1
+[^42]: Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 17 mar. 2020 (RU 2020 1257).
+[^43]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+[^44]: RS 830.1
+[^45]: Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
+[^46]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+[^47]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+[^48]: Introdotto dal n. I dell’O del 16 apr. 2020, in vigore dal 17 mar. 2020 (RU 2020 1257).
+[^49]: Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+[^50]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+[^51]: RS 830.1
+[^52]: Abrogato dal n. I dell’O del 4 nov. 2020, con effetto dal 17 set. 2020 (RU 2020 4571).
+[^53]: Introdotto dal n. I dell’O del 16 apr. 2020 (RU 2020 1257). Abrogato dal n. I dell’O del 22 apr. 2020, con effetto dal 23 apr. 2020 (RU 2020 1335).
+[^54]: Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Abrogato dal n. I dell’O del 4 nov. 2020, con effetto dal 17 set. 2020 (RU 2020 4571).
+[^55]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
