@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.11"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-19"
-source: "https://bl.clex.ch/api/de/texts_of_law/961.11/versions/2845/show_as_json"
+version: "2021-01-20"
+source: "https://bl.clex.ch/api/de/texts_of_law/961.11/versions/2884/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33009"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (Covid-19 Vo BL)
 
-Vom 10.11.2020 (Stand 19.12.2020)
+Vom 10.11.2020 (Stand 20.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>2</sup> Davon ausgenommen sind:
 
-- a. Schülerinnen und Schüler der Primarstufe;
+- a. \* Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser sie besuchen eine Mehrjahrgangsklasse mit Schülerinnen und Schülern der 5. bzw. 6. Primarschulklasse;
 - b. Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können.
 
 <sup>3</sup> Weitere Ausnahmen können in kantonalen Schutzkonzepten geregelt werden.
@@ -58,11 +58,11 @@ beschliesst:
 
 <sup>2</sup> Davon ausgenommen sind:
 
-- a. Kinder bis zum 12. Geburtstag;
+- a. \* Kinder bis zum 10. Geburtstag;
 - b. Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können;
 - c. die Wohnräume (private Zimmer und Gruppengemeinschaftsräume) in Kinder- und Jugendheimen;
 - d. gut dokumentierte Ausnahmen in Kindertagesstätten, in der schulergänzenden Kinderbetreuung und in Kinder- und Jugendheimen in der direkten Betreuung von Kindern;
-- e. Jugendliche ab dem 12. Geburtstag und Erwachsene bei Mahlzeiten, sobald sie am Sitzplatz sind.
+- e. \* Kinder und Jugendliche ab dem 10. Geburtstag und Erwachsene bei Mahlzeiten, sobald sie am Sitzplatz sind.
 
 <sup>3</sup> Die Massnahmen ergänzen die allgemein geltenden Hygiene- und Abstandsregeln.
 
@@ -93,12 +93,18 @@ GS 2020.085
 | 18.12.2020 | 19.12.2020 | § 5 | aufgehoben | GS 2020.121 |
 | 18.12.2020 | 19.12.2020 | § 6 | aufgehoben | GS 2020.121 |
 | 18.12.2020 | 19.12.2020 | § 6a | eingefügt | GS 2020.121 |
+| 18.01.2021 | 20.01.2021 | § 3 Abs. 2, Bst. a. | geändert | GS 2021.003 |
+| 18.01.2021 | 20.01.2021 | § 4 Abs. 2, Bst. a. | geändert | GS 2021.003 |
+| 18.01.2021 | 20.01.2021 | § 4 Abs. 2, Bst. e. | geändert | GS 2021.003 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.11.2020 | 11.11.2020 | Erstfassung | GS 2020.085 |
+| § 3 Abs. 2, Bst. a. | 18.01.2021 | 20.01.2021 | geändert | GS 2021.003 |
+| § 4 Abs. 2, Bst. a. | 18.01.2021 | 20.01.2021 | geändert | GS 2021.003 |
+| § 4 Abs. 2, Bst. e. | 18.01.2021 | 20.01.2021 | geändert | GS 2021.003 |
 | § 5 | 18.12.2020 | 19.12.2020 | aufgehoben | GS 2020.121 |
 | § 5 Abs. 1 | 17.11.2020 | 17.11.2020 | geändert | GS 2020.089 |
 | § 6 | 18.12.2020 | 19.12.2020 | aufgehoben | GS 2020.121 |
