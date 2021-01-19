@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 36.07"
 title: "Règlement d'application de la loi 12810 sur l’aide financière extraordinaire de l’Etat destinée aux entreprises visées par les lois 12802, 12803, 12807, 12808, 12809 et 12813"
 lang: "fr"
-version: "2020-12-09"
-source: "https://www.lexfind.ch/tolv/192247/fr"
+version: "2021-01-20"
+source: "https://www.lexfind.ch/tolv/194446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33084"
 format: "pdf"
 ---
@@ -66,16 +66,17 @@ Art. 2 Exigences issues de l'ordonnance fédérale sur les cas de rigueur COVID-
 Les exigences relatives aux entreprises définies dans la section 2 de l'ordonnance fédérale sur les cas de rigueur COVID-19 s'appliquent aux entreprises bénéficiaires de l'aide
 financière des lois cantonales COVID-19.
 Art. 3 Restrictions à l'octroi des aides
-1 Les entreprises doivent respecter pendant 5 ans les conditions précisées à l'article 6 de l'ordonnance fédérale sur les cas de rigueur COVID-19 relatives :
-a) à la non-distribution pendant 5 ans de dividendes et tantièmes;
+1 Les entreprises doivent respecter pendant 3 ans les conditions précisées à l'article 6 de l'ordonnance fédérale sur les cas de rigueur COVID-19 relatives :
+a) à la non-distribution pendant 3 ans de dividendes et tantièmes;
 b) au non-remboursement d'apports en capital;
 c) au non-octroi de prêt à ses propriétaires;
-d) à l'absence de transfert des fonds accordés à une société du groupe ayant un siège à l'étranger.
+d) à l'absence de transfert des fonds accordés à une société du groupe ayant un siège à l'étranger. (1)
 2 En cas de non-respect de l'alinéa 1, le remboursement de l'aide doit être effectué dans le trimestre qui suit la décision de l'entreprise contrevenant à ces restrictions.
 3 La restitution volontaire de l'aide est possible en tout temps.
 Art. 4 Critères liés à l'entreprise
 1 Les entreprises doivent répondre aux conditions suivantes :
-a) elles ont leur siège ou leur établissement principal dans le canton ouvert avant le 2 octobre 2020 et y exercent une des activités retenues par les lois cantonales COVID-19;
+a) elles ont leur siège ou leur établissement principal ou un établissement stable dans le canton ouvert avant le 1 er mars 2020 et y exercent une des activités retenues par les lois
+cantonales COVID-19, les dispositions relatives à l’ordonnance fédérale sur les cas de rigueur COVID-19 et son application étant réservées;(1)
 b) elles ont été créées avant le 1 er mars 2020;
 c) elles exercent dans le canton une partie prépondérante de leur activité;
 d) elles ne figurent pas sur la liste des entreprises en infractions sur les articles 45 de la loi sur l'inspection et les relations du travail, du 12 mars 2004, 9 de la loi fédérale sur les
@@ -86,7 +87,8 @@ e) elles respectent les principes du développement durable;
 f) leur capital n'est pas détenu à plus de 10% par des collectivités publiques;
 g) elles emploient du personnel dans le canton et la plupart de leurs charges salariales sont dépensées en Suisse;
 h) elles ne sont pas déjà au bénéfice des aides financières au titre du COVID-19 destinées spécifiquement aux domaines de la culture, du sport, des transports publics ou des
-médias.
+médias;
+i) elles ne connaissaient pas de difficultés financières chroniques et répétées avant la crise sanitaire. (1)
 2 Les acteurs culturels et du sport ne sont pas considérés comme des sociétés dans le domaine de l'événementiel au sens de l'article 4, alinéa 1, lettre c, de l'ordonnance fédérale sur
 les cas de rigueur COVID-19.
 Art. 5 Critères spécifiques liés à la viabilité de l'entreprise
@@ -95,9 +97,9 @@ a) l’entreprise connaît des difficultés chroniques et répétées avant le 1
 b) l’entreprise présente des déficiences structurelles menaçant sa viabilité avant le 1 er janvier 2020;
 c) la direction et la gestion de l'entreprise présentent des faiblesses évidentes et significatives avant le 1 er janvier 2020;
 d) l'entreprise a fourni de faux renseignements.
+
 2 Pour le surplus, c'est l'ordonnance fédérale sur les cas de rigueur COVID‑19 qui s'applique.
 Art. 6 Critères spécifiques concernant le secteur de l'événementiel
-
 1 L'aide financière est destinée aux entreprises qui sont actives dans le domaine de l'événementiel professionnel et de l'organisation d'événements professionnels. Il s’agit notamment
 des entités suivantes spécialisées dans le domaine : agences, prestataires techniques, décorateurs, gestionnaires de sites d’accueil et loueurs de matériel. La notion d'événement
 comprend notamment les salons, les conférences, les congrès ou les tournées de promotion, les événements d’entreprise et les événements commerciaux.
@@ -108,11 +110,7 @@ b) la part d’événementiel professionnel (type business to business ou B2B) d
 Art. 7 Critères spécifiques concernant le secteur des forain-e-s
 1 L'aide financière est destinée aux entreprises qui organisent des attractions dans les foires et les fêtes foraines (manèges et stands de foire).
 2 Les entreprises qui déploient leurs activités sur les marchés (marchands forains) ne sont pas considérés comme des sociétés dans le secteur des forain-e-s.
-3 L'octroi de l'aide financière extraordinaire est conditionné aux critères cumulatifs suivants :
-a) le chiffre d'affaires provient majoritairement de l'activité liée à l'organisation d'attractions;
-b) la société possède ou loue des installations de loisirs de type manège ou foraines pour la réalisation de son chiffre d'affaires;
-c) l'entreprise doit être titulaire d'une autorisation d'exercer l'activité de forain délivrée par l’autorité cantonale compétente au sens de l'article 2, alinéa 1, lettre c, de la loi fédérale
-sur le commerce itinérant, du 23 mars 2001.
+3 L'octroi de l'aide financière extraordinaire est conditionné à la provenance du chiffre d'affaires issu majoritairement de manifestations foraines. (1)
 Art. 8 Critères spécifiques concernant les magasins de souvenirs
 1 L'aide financière est destinée aux commerces vendant principalement des articles destinés aux besoins spécifiques des touristes, tels que des souvenirs, des guides et cartes
 touristiques, de la coutellerie souvenir, des articles de petite horlogerie, des produits du terroir, sans toutefois se spécialiser exclusivement dans la vente de l'un de ces produits. A noter
@@ -124,6 +122,8 @@ Art. 9 Critères spécifiques concernant le secteur des agences de voyages
 entreprise qui, de façon non occasionnelle, organise des voyages et les offre directement ou par l’intermédiaire d’un détaillant, tout en étant membre d'un fonds de garantie suisse de
 voyage depuis le mois de mars 2020 au moins. Par détaillant, on entend la personne qui vend le voyage mis sur pied par l’organisateur.
 2 L'octroi de l'aide financière extraordinaire est conditionné à la participation de l'entreprise à un fonds de garantie suisse pour les agences de voyages.
+3 Les sociétés qui organisent des séjours linguistiques à l’étranger sont considérées comme des agences de voyages. Elles ne sont pas soumises à l'obligation de participation à un
+fonds de garantie.(1)
 Art. 10 Critères spécifiques concernant le secteur de l'hôtellerie
 L'aide financière est destinée aux entreprises vouées à l'hébergement, au sens de l'article 5, alinéa 1, lettre f, de la loi sur la restauration, le débit de boissons, l’hébergement et le
 divertissement, du 19 mars 2015. Les établissements bénéficiaires doivent détenir une autorisation d'exploitation.
@@ -177,8 +177,8 @@ l'objet d'un contrôle a posteriori, pouvant déboucher sur un correctif.
 4 Seules les demandes contenant l’ensemble des informations et pièces sont prises en compte et examinées.
 Art. 18 Obligation générale de renseigner
 Le requérant ou le bénéficiaire de l’aide collabore à l’instruction du dossier et renseigne régulièrement le département afin de lui présenter une image fidèle et transparente de la
-marche de ses affaires, conformément aux exigences de la loi fédérale COVID-19 et des lois cantonales COVID-19.
 
+marche de ses affaires, conformément aux exigences de la loi fédérale COVID-19 et des lois cantonales COVID-19.
 Art. 19 Examen des dossiers
 1 Les demandes complètes font l'objet d'un examen au cas par cas selon les modalités définies au chapitre II.
 2 Si les demandes remplissent les conditions, elles donnent lieu à une décision d'aide financière exceptionnelle pour la période déposée. Une copie du formulaire de demande signé est
@@ -206,12 +206,19 @@ I 1 36.07
 R d'application de la loi 12810 sur l’aide financière extraordinaire de l’Etat destinée aux entreprises visées
 par les lois 12802, 12803, 12807, 12808, 12809 et 12813
 
-Modification : néant
-
 Date
 d'adoption
-09.12.2020
 
 Entrée en
 vigueur
+
 09.12.2020
+
+09.12.2020
+
+20.01.2021
+
+20.01.2021
+
+Modifications :
+1. n. : 4/1i, 9/3; n.t. : 3/1, 4/1a, 7/3
