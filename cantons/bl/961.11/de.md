@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.11"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-19"
-source: "https://www.lexfind.ch/tolv/192315/de"
+version: "2021-01-20"
+source: "https://www.lexfind.ch/tolv/194276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33009"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Massnahmen zur Bekämpfung der Covid-19Epidemie (Covid-19 Vo BL)
-Vom 10. November 2020 (Stand 19. Dezember 2020)
+Vom 10. November 2020 (Stand 20. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf Art. 40 und Art. 75 des Bundesgesetzes über die Bekämpfung
@@ -72,8 +72,8 @@ Auf Arealen und in Innenräumen aller öffentlichen und privaten Schulen,
 Hochschulen und anderer Bildungseinrichtungen sind alle Personen verpflichtet, eine Gesichtsmaske zu tragen.
 2
 Davon ausgenommen sind:
-a.
-Schülerinnen und Schüler der Primarstufe;
+a. * Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser sie besuchen eine Mehrjahrgangsklasse mit Schülerinnen und
+Schülern der 5. bzw. 6. Primarschulklasse;
 b.
 Personen, die nachweisen können, dass sie aus besonderen Gründen,
 insbesondere medizinischen, keine Gesichtsmasken tragen können.
@@ -85,8 +85,7 @@ Maskenpflicht in Einrichtungen der Kinderbetreuung
 In Innenräumen aller staatlichen und privaten Einrichtungen der Kinderbetreuung (Kindertagesstätten, schulergänzende Kinderbetreuung, Kinder- und Jugendheime) sind alle Personen verpflichtet, eine Gesichtsmaske zu tragen.
 2
 Davon ausgenommen sind:
-a.
-Kinder bis zum 12. Geburtstag;
+a. * Kinder bis zum 10. Geburtstag;
 b.
 Personen, die nachweisen können, dass sie aus besonderen Gründen,
 insbesondere medizinischen, keine Gesichtsmasken tragen können;
@@ -95,8 +94,8 @@ die Wohnräume (private Zimmer und Gruppengemeinschaftsräume) in
 Kinder- und Jugendheimen;
 d.
 gut dokumentierte Ausnahmen in Kindertagesstätten, in der schulergänzenden Kinderbetreuung und in Kinder- und Jugendheimen in der direkten Betreuung von Kindern;
-e.
-Jugendliche ab dem 12. Geburtstag und Erwachsene bei Mahlzeiten, sobald sie am Sitzplatz sind.
+e. * Kinder und Jugendliche ab dem 10. Geburtstag und Erwachsene bei
+Mahlzeiten, sobald sie am Sitzplatz sind.
 3
 Die Massnahmen ergänzen die allgemein geltenden Hygiene- und Abstandsregeln.
 4
@@ -116,7 +115,6 @@ Besondere Bestimmungen im Gesundheitsbereich
 In Spitälern gilt ein generelles Besuchsverbot.
 2
 Über Ausnahmen entscheidet das Spital.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.085
@@ -202,6 +200,36 @@ eingefügt
 
 GS 2020.121
 
+18.01.2021
+
+20.01.2021
+
+§ 3 Abs. 2, lit. a.
+
+geändert
+
+GS 2021.003
+
+18.01.2021
+
+20.01.2021
+
+§ 4 Abs. 2, lit. a.
+
+geändert
+
+GS 2021.003
+
+18.01.2021
+
+20.01.2021
+
+§ 4 Abs. 2, lit. e.
+
+geändert
+
+GS 2021.003
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.085
@@ -230,6 +258,36 @@ Erlass
 Erstfassung
 
 GS 2020.085
+
+§ 3 Abs. 2, lit. a.
+
+18.01.2021
+
+20.01.2021
+
+geändert
+
+GS 2021.003
+
+§ 4 Abs. 2, lit. a.
+
+18.01.2021
+
+20.01.2021
+
+geändert
+
+GS 2021.003
+
+§ 4 Abs. 2, lit. e.
+
+18.01.2021
+
+20.01.2021
+
+geändert
+
+GS 2021.003
 
 §5
 
