@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordonnance du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2021-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210120/fr/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210120-fr-xml-1.xml"
+version: "2021-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210121/fr/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210121-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre l’épidémie de COVI
 
 (Ordonnance COVID-19 situation particulière)
 
-du 19 juin 2020 (Etat le 20 janvier 2021)
+du 19 juin 2020 (Etat le 21 janvier 2021)
 
 Le Conseil fédéral suisse,
 
@@ -194,13 +194,13 @@ Les installations et les établissements accessibles au public des domaines de l
 - a. les établissements des domaines de la culture, du divertissement et des loisirs comme les cinémas, les musées et les salles d’exposition, les salles de lecture des bibliothèques et des archives, les casinos et les salles de jeu, les salles de concert, les théâtres ainsi que les espaces clos et les espaces extérieurs qui ne sont pas accessibles librement des jardins botaniques et des zoos;
 - b.
   les installations de sport et de bien-être, notamment les centres sportifs et de fitness, les patinoires artificielles et les piscines, à l’exception:
-  - 1. des domaines skiables et autres installations en plein air,
+  - 1.[^28] des domaines skiables et autres installations en terrain ouvert,
   - 2. des installations d’équitation,
   - 3. des installations réservées aux clients des hôtels.
 
 <sup>2</sup> Reste autorisée l’utilisation des installations et des établissements des domaines de la culture et du sport pour les activités des enfants et des adolescents de moins de 16 ans.
 
-###### Art. 5e[^28] Dispositions particulières pour les magasins et les marchés
+###### Art. 5e[^29] Dispositions particulières pour les magasins et les marchés
 
 <sup>1</sup> Les magasins et les marchés à l’extérieur sont fermés au public. Seul est autorisé le retrait sur place de la marchandise commandée.
 
@@ -218,7 +218,7 @@ L’al. 1 ne s’applique pas aux établissements suivants, marchés à l’ext�
 
 <sup>3</sup> L’al. 1 ne s’applique en outre pas aux marchés de bétail et aux marchés de bétail de boucherie à l’extérieur.
 
-###### Art. 5f[^29] Heures d’ouverture des établissements accessibles au public qui proposent des services
+###### Art. 5f[^30] Heures d’ouverture des établissements accessibles au public qui proposent des services
 
 Les commerces et les établissements accessibles au public qui proposent des services, comme les bureaux de poste, les banques, les agences de voyage et les coiffeurs, y compris les services correspondants proposés en libre-service, doivent demeurer fermés entre 19 h 00 et 6 h 00 et le dimanche; font exception:
 
@@ -229,7 +229,7 @@ Les commerces et les établissements accessibles au public qui proposent des ser
 - e. les services de location de voiture;
 - f. les distributeurs automatiques offrant des services, en particulier les distributeurs de billets.
 
-###### Art. 6[^30] Dispositions particulières pour les manifestations, les foires et les marchés[^31]
+###### Art. 6[^31] Dispositions particulières pour les manifestations, les foires et les marchés[^32]
 
 <sup>1</sup>
 
@@ -242,15 +242,15 @@ Les manifestations sont interdites. Sont exceptées:
 - e. les funérailles dans le cercle familial et dans le cercle amical restreint;
 - f. les manifestations autorisées en vertu de l’art 6*d*;
 - g. les manifestations sans public dans les domaines du sport et de la culture au sens des art. 6*e* et 6*f*, al. 2 et 3;
-- h. les manifestations dans le cercle familial et entre amis au sens de l’al. 2.[^32]
+- h. les manifestations dans le cercle familial et entre amis au sens de l’al. 2.[^33]
 
-<sup>2</sup> Les manifestations organisées dans le cercle familial et entre amis (manifestations privées) sont limitées à 5 personnes. L’obligation d’élaborer et de mettre en œuvre un plan de protection ne s’applique pas.[^33]
+<sup>2</sup> Les manifestations organisées dans le cercle familial et entre amis (manifestations privées) sont limitées à 5 personnes. L’obligation d’élaborer et de mettre en œuvre un plan de protection ne s’applique pas.[^34]
 
 <sup>3</sup> L’organisation de foires et de marchés dans des espaces clos est interdite.
 
-###### Art. 6a et 6b[^34]
+###### Art. 6a et 6b[^35]
 
-###### Art. 6c[^35] Dispositions particulières pour les assemblées de corporations politiques, les manifestations politiques ou de la société civile et les récoltes de signatures
+###### Art. 6c[^36] Dispositions particulières pour les assemblées de corporations politiques, les manifestations politiques ou de la société civile et les récoltes de signatures
 
 <sup>1</sup>
 
@@ -258,11 +258,11 @@ Le nombre de personnes n’est pas limité pour les manifestations suivantes:
 
 - a. les assemblées législatives aux niveaux fédéral, cantonal et communal;
 - b. les assemblées de corporation de droit public ne pouvant être reportées;
-- c. les assemblées nécessaires à l’accomplissement des fonctions officielles des bénéficiaires institutionnels visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^36].
+- c. les assemblées nécessaires à l’accomplissement des fonctions officielles des bénéficiaires institutionnels visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^37].
 
 <sup>2</sup> Les art. 4 à 6 ne s’appliquent ni aux manifestations politiques ou de la société civile ni aux récoltes de signatures. Les participants sont tenus de porter un masque facial; les exceptions prévues à l’art. 3*b*, al. 2, let. a et b, s’appliquent toutefois.
 
-###### Art. 6d[^37] Dispositions particulières pour les établissements de formation
+###### Art. 6d[^38] Dispositions particulières pour les établissements de formation
 
 <sup>1</sup>
 
@@ -273,9 +273,9 @@ Les activités présentielles sont interdites dans les établissements de format
 - c.
   les activités suivantes si la présence sur place est nécessaire:
   - 1. les activités didactiques qui sont indispensables pour la filière de formation,
-  - 2. les examens en lien avec les filières de formation, dans le domaine de la formation professionnelle supérieure ou pour l’obtention d’un certificat officiel.[^38]
+  - 2. les examens en lien avec les filières de formation, dans le domaine de la formation professionnelle supérieure ou pour l’obtention d’un certificat officiel.[^39]
 
-<sup>1bis</sup> Dans des cas dûment fondés, le nombre des participants aux examens visés l’al. 1 peut être supérieur à 50.[^39]
+<sup>1bis</sup> Dans des cas dûment fondés, le nombre des participants aux examens visés l’al. 1 peut être supérieur à 50.[^40]
 
 <sup>2</sup> Les enfants et les adolescents du degré secondaire II ainsi que le corps enseignant et les autres membres du personnel de ces écoles sont tenus de porter un masque facial lors d’activités présentielles. Font exception les situations où le port du masque compliquerait considérablement l’enseignement.
 
@@ -284,26 +284,26 @@ Les activités présentielles sont interdites dans les établissements de format
 Pour les activités sportives des adolescents du degré secondaire II, les règles applicables au domaine non professionnel de l’art. 6*e*s’appliquent, sous réserve des exceptions suivantes:
 
 - a. la taille du groupe n’est pas limitée;
-- b. les activités sportives dans les lieux clos sont autorisées si les personnes concernées portent un masque facial et respectent la distance requise; elles peuvent renoncer au masque dans de grands locaux, pour autant que des règles supplémentaires en matière de distance et la limitation des capacités soient appliquées.[^40]
+- b. les activités sportives dans les lieux clos sont autorisées si les personnes concernées portent un masque facial et respectent la distance requise; elles peuvent renoncer au masque dans de grands locaux, pour autant que des règles supplémentaires en matière de distance et la limitation des capacités soient appliquées.[^41]
 
-<sup>4</sup> Pour les activités culturelles des adolescents du degré secondaire II, s les règles applicables au domaine non professionnel de l’art. 6*f* s’appliquent, à l’exception de la limitation de la taille du groupe.[^41]
+<sup>4</sup> Pour les activités culturelles des adolescents du degré secondaire II, s les règles applicables au domaine non professionnel de l’art. 6*f* s’appliquent, à l’exception de la limitation de la taille du groupe.[^42]
 
-###### Art. 6e[^42] Dispositions particulières pour le domaine du sport
+###### Art. 6e[^43] Dispositions particulières pour le domaine du sport
 
 <sup>1</sup>
 
-Dans le domaine du sport, les activités sportives suivantes sont autorisées:[^43]
+Dans le domaine du sport, les activités sportives suivantes sont autorisées:[^44]
 
-- a.[^44] les activités sportives d’enfants et d’adolescents de moins de 16 ans; les compétitions sont interdites;
-- b.[^45] les activités sportives qui n’impliquent pas de contact physique et qui sont exercées en plein air à titre individuel ou en groupes d’au maximum 5 personnes à partir de 16 ans, si les personnes concernées portent un masque facial ou respectent la distance requise; les compétitions sont interdites;
+- a.[^45] les activités sportives d’enfants et d’adolescents de moins de 16 ans; les compétitions sont interdites;
+- b.[^46] les activités sportives qui n’impliquent pas de contact physique et qui sont exercées en plein air à titre individuel ou en groupes d’au maximum 5 personnes à partir de 16 ans, si les personnes concernées portent un masque facial ou respectent la distance requise; les compétitions sont interdites;
 - c. les activités d’entraînement et les compétitions de sportifs de haut niveau appartenant à l’un des cadres nationaux d’une fédération sportive nationale et s’entraînant à titre individuel, en groupes d’au maximum 15 personnes ou dans des équipes de compétition fixes;
 - d. les activités d’entraînement et matches d’équipes appartenant à une ligue majoritairement professionnelle.
 
 <sup>2</sup> Pour les activités sportives en groupes d’au maximum 5 personnes au sens de l’al. 1, let. a et b, l’élaboration d’un plan de protection au sens de l’art. 4 n’est pas obligatoire.
 
-###### Art. 6f[^46] Dispositions particulières pour le domaine de la culture
+###### Art. 6f[^47] Dispositions particulières pour le domaine de la culture
 
-<sup>1</sup> ...[^47]
+<sup>1</sup> ...[^48]
 
 <sup>2</sup>
 
@@ -312,15 +312,15 @@ Dans le domaine de la culture, les activités suivantes, y compris l’utilisati
 - a.
   dans le domaine non professionnel:
   - 1. les activités d’enfants et d’adolescents de moins de 16 ans,
-  - 2.[^48] les activités exercées à titre individuel à partir de 16 ans,
-  - 3.[^49] les activités exercées en groupes d’au maximum 5 personnes à partir de 16 ans si celles-ci portent un masque facial et respectent la distance requise; elles peuvent renoncer au masque dans de grands locaux, pour autant que des règles supplémentaires en matière de distance et la limitation des capacités soient appliquées;
+  - 2.[^49] les activités exercées à titre individuel à partir de 16 ans,
+  - 3.[^50] les activités exercées en groupes d’au maximum 5 personnes à partir de 16 ans si celles-ci portent un masque facial et respectent la distance requise; elles peuvent renoncer au masque dans de grands locaux, pour autant que des règles supplémentaires en matière de distance et la limitation des capacités soient appliquées;
 - b. dans le domaine professionnel: les répétitions et spectacles d’artistes ou d’ensembles.
 
 <sup>3</sup>
 
-Les activités de chant sont soumises aux règles suivantes:[^50]
+Les activités de chant sont soumises aux règles suivantes:[^51]
 
-- a.[^51]
+- a.[^52]
   dans le domaine non professionnel, il est interdit:
   - 1. de chanter en groupe en dehors du cercle familial,
   - 2. d’organiser des répétitions et des représentations de chœurs ou impliquant des chanteurs;
@@ -335,17 +335,17 @@ Les activités de chant sont soumises aux règles suivantes:[^50]
 
 <sup>1</sup>
 
-L’autorité cantonale compétente peut autoriser des allègements par rapport aux règles visées à l’art. 4, al. 2 à 4, et aux art. 6 à 6*f* si:[^52]
+L’autorité cantonale compétente peut autoriser des allègements par rapport aux règles visées à l’art. 4, al. 2 à 4, et aux art. 6 à 6*f* si:[^53]
 
 - a. des intérêts publics prépondérants l’exigent;
-- a<sup>bis</sup>.[^53] la situation épidémiologique dans le canton ou la région concernée le permet, en fonction des indicateurs visés à l’art. 8, al. 1, let. a, et que
-- b.[^54] l’organisateur ou l’exploitant présente un plan de protection au sens de l’art. 4 qui comprend des mesures spécifiques permettant d’empêcher la propagation du COVID-19 et de casser les chaînes de transmission.
+- a<sup>bis</sup>.[^54] la situation épidémiologique dans le canton ou la région concernée le permet, en fonction des indicateurs visés à l’art. 8, al. 1, let. a, et que
+- b.[^55] l’organisateur ou l’exploitant présente un plan de protection au sens de l’art. 4 qui comprend des mesures spécifiques permettant d’empêcher la propagation du COVID-19 et de casser les chaînes de transmission.
 
-<sup>2</sup> à <sup>5</sup> ...[^55]
+<sup>2</sup> à <sup>5</sup> ...[^56]
 
-<sup>6</sup> ...[^56]
+<sup>6</sup> ...[^57]
 
-###### Art. 8[^57] Mesures supplémentaires des cantons
+###### Art. 8[^58] Mesures supplémentaires des cantons
 
 <sup>1</sup>
 
@@ -374,11 +374,11 @@ Les exploitants et les organisateurs doivent:
 - a. présenter leur plan de protection aux autorités cantonales compétentes qui en font la demande;
 - b. garantir aux autorités cantonales compétentes l’accès aux installations, établissements et manifestations.
 
-<sup>1bis</sup> Les autorités cantonales compétentes vérifient régulièrement si les plans de protection sont respectés, notamment dans les stations de sports d’hiver et les domaines skiables.[^58]
+<sup>1bis</sup> Les autorités cantonales compétentes vérifient régulièrement si les plans de protection sont respectés, notamment dans les stations de sports d’hiver et les domaines skiables.[^59]
 
-<sup>2</sup> Si elles constatent qu’il n’y a pas de plan de protection suffisant ou que ce plan n’est pas ou pas complètement mis en œuvre, elles prennent immédiatement les mesures appropriées. Elles peuvent émettre un avertissement, fermer des installations ou des exploitations et interdire des manifestations ou y mettre fin.[^59]
+<sup>2</sup> Si elles constatent qu’il n’y a pas de plan de protection suffisant ou que ce plan n’est pas ou pas complètement mis en œuvre, elles prennent immédiatement les mesures appropriées. Elles peuvent émettre un avertissement, fermer des installations ou des exploitations et interdire des manifestations ou y mettre fin.[^60]
 
-<sup>3</sup> Les al. 1, let. a, et 2, 1<sup>re</sup> phrase, s’appliquenr aussi aux plans de protection des stations de sports d’hiver.[^60]
+<sup>3</sup> Les al. 1, let. a, et 2, 1<sup>re</sup> phrase, s’appliquenr aussi aux plans de protection des stations de sports d’hiver.[^61]
 
 # Section 4 Mesures de protection des employés
 
@@ -388,21 +388,21 @@ Les exploitants et les organisateurs doivent:
 
 <sup>1bis</sup>
 
-Dans les espaces clos, y compris les véhicules, où se tiennent plus d’une personne, toutes les personnes doivent porter un masque facial; cette obligation ne s’applique pas:[^61]
+Dans les espaces clos, y compris les véhicules, où se tiennent plus d’une personne, toutes les personnes doivent porter un masque facial; cette obligation ne s’applique pas:[^62]
 
-- a.[^62] ...
+- a.[^63] ...
 - b. aux activités pour lesquelles le port d’un masque est impossible pour des raisons de sécurité ou à cause du type d’activité concerné;
-- c.[^63] aux personnes exemptées du port du masque facial en vertu de l’art. 3*b*, al. 2.[^64]
+- c.[^64] aux personnes exemptées du port du masque facial en vertu de l’art. 3*b*, al. 2.[^65]
 
-<sup>2</sup> L’employeur prend d’autres mesures en vertu du principe STOP (substitution, technique, organisation, personnel), notamment la mise en place de séparations physiques, la séparation des équipes ou le port d’un masque facial dans les espaces extérieurs.[^65]
+<sup>2</sup> L’employeur prend d’autres mesures en vertu du principe STOP (substitution, technique, organisation, personnel), notamment la mise en place de séparations physiques, la séparation des équipes ou le port d’un masque facial dans les espaces extérieurs.[^66]
 
-<sup>3</sup> Lorsque la nature de l’activité le rend possible et réalisable sans efforts disproportionnésà un coût raisonnable, l’employeur veille à ce que les employés remplissent leurs obligations professionnelles depuis leur domicile. Il prend les mesures organisationnelles et techniques appropriées à cette fin. Les employés n’ont droit à aucun remboursement de frais pour remplir leurs obligations professionnelles depuis leur domicile en vertu de la présente disposition.[^66]
+<sup>3</sup> Lorsque la nature de l’activité le rend possible et réalisable sans efforts disproportionnésà un coût raisonnable, l’employeur veille à ce que les employés remplissent leurs obligations professionnelles depuis leur domicile. Il prend les mesures organisationnelles et techniques appropriées à cette fin. Les employés n’ont droit à aucun remboursement de frais pour remplir leurs obligations professionnelles depuis leur domicile en vertu de la présente disposition.[^67]
 
-<sup>4</sup> L’art. 27*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^67] s’applique en sus à la protection des employés vulnérables.[^68]
+<sup>4</sup> L’art. 27*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^68] s’applique en sus à la protection des employés vulnérables.[^69]
 
 ###### Art. 11 Exécution, contrôles et obligations de collaborer
 
-<sup>1</sup> En application des dispositions relatives à la protection de la santé fixées à l’art. 6 de la loi du 13 mars 1964 sur le travail[^69], l’exécution de l’art. 10 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^70].
+<sup>1</sup> En application des dispositions relatives à la protection de la santé fixées à l’art. 6 de la loi du 13 mars 1964 sur le travail[^70], l’exécution de l’art. 10 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^71].
 
 <sup>2</sup> Les autorités d’exécution peuvent en tout temps effectuer des contrôles sans préavis dans les établissements et dans des lieux.
 
@@ -425,14 +425,14 @@ Les cantons ont l’obligation de communiquer régulièrement au Service sanitai
 
 # Section 6 Dispositions pénales
 
-###### Art. 13[^71]
+###### Art. 13[^72]
 
 Est puni de l’amende quiconque:
 
-- a.[^72] en tant qu’exploitant ou organisateur enfreint intentionnellement les obligations qui lui incombent en vertu des art. 4, al. 1 et 2, 5*a*, 5*d*, al. 1, 5*e*, 5*f* et 6*d* à 6*f*;
-- a<sup>bis</sup>.[^73] exploite un domaine skiable sans l’autorisation requise ou en dérogeant au plan de protection approuvé;
+- a.[^73] en tant qu’exploitant ou organisateur enfreint intentionnellement les obligations qui lui incombent en vertu des art. 4, al. 1 et 2, 5*a*, 5*d*, al. 1, 5*e*, 5*f* et 6*d* à 6*f*;
+- a<sup>bis</sup>.[^74] exploite un domaine skiable sans l’autorisation requise ou en dérogeant au plan de protection approuvé;
 - b. organise une manifestation interdite en vertu de l’art. 6, al. 1;
-- c.[^74] organise une foire ou un marché interdits en vertu de l’art. 6, al. 3.
+- c.[^75] organise une foire ou un marché interdits en vertu de l’art. 6, al. 3.
 
 # Section 7 Dispositions finales
 
@@ -440,9 +440,9 @@ Est puni de l’amende quiconque:
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-...[^75]
+...[^76]
 
-###### Art. 14a[^76] Dispositions transitoires de la modification du 4 décembre 2020
+###### Art. 14a[^77] Dispositions transitoires de la modification du 4 décembre 2020
 
 <sup>1</sup> Les exploitants de domaines skiables qui ont commencé leur activité avant le 9 décembre 2020 et qui souhaitent la poursuivre ou qui souhaitent commencer leur activité avant le 22 décembre 2020 doivent déposer le plan de protection visé à l’art. 5*c*, al. 4, auprès de l’autorité cantonale compétente jusqu’au 11 décembre 2020.
 
@@ -458,11 +458,11 @@ Les ordonnances suivantes sont modifiées comme suit:
 
 <sup>2</sup> Les art. 6, al. 4, et 14, ch. 2, entrent en vigueur le 20 juin 2020 à 0 h 00.
 
-<sup>3</sup> ...[^77]
+<sup>3</sup> ...[^78]
 
-<sup>4</sup> ...[^78]
+<sup>4</sup> ...[^79]
 
-<sup>5</sup> ..*.*[^79]
+<sup>5</sup> ..*.*[^80]
 
 Annexe 1
 
@@ -552,7 +552,7 @@ Annexe 2
 
 ## 2. Produits non alimentaires
 
-- 2.1 les articles de droguerie, tels que savon, produits de douche, parfums, déodorants, papier hygiénique, crèmes corporelles, produits de rasage, produits de soins capillaires, produits de soins dentaires, articles pour bébés, couches, autres produits cosmétiques, produits de santé et médicaments en vente libre dont la remise est autorisée également en dehors des pharmacies;
+- 2.1 les articles de droguerie, tels que savon, produits de douche, parfums, déodorants, papier hygiénique, crèmes corporelles, produits de rasage, produits de soins capillaires, produits de soins dentaires, produits de soins pour bébés, couches, autres produits cosmétiques, produits de santé et médicaments en vente libre dont la remise est autorisée également en dehors des pharmacies;
 - 2.2 les articles de vaisselle et de table, y compris les couverts et les ustensiles de cuisine, les récipients de stockage et le matériel de cuisson et de conservation, dans la mesure où ils peuvent être considérés comme des biens de consommation courante de par leur nature et leur prix, ainsi que les bougies;
 - 2.3 les produits de nettoyage et d’entretien;
 - 2.4 les journaux et revues;
@@ -591,55 +591,56 @@ Annexe 2
 [^25]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre), en vigueur du 22 déc. 2020 au 28 fév. 2021 (RO 2020 5813, 2021 6).
 [^27]: Introduit par le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre), en vigueur du 22 déc. 2020 au 28 fév. 2021 (RO 2020 5813, 2021 6).
-[^28]: Introduit par le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
+[^28]: Erratum du 21 janv. 2021 (RO 2021 26).
 [^29]: Introduit par le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public), en vigueur du 12 déc. 2020 au 28 fév. 2021 (RO 2020 5377, 2021 6).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
-[^34]: Introduits par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679). Abrogés par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
-[^35]: Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679). Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-[^36]: RS 192.12
-[^37]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 2 nov. 2020 (RO 2020 4503).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^39]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre), en vigueur du 22 déc. 2020 au 28 fév. 2021 (RO 2020 5813, 2021 6).
-[^41]: Introduit par le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre), en vigueur du 22 déc. 2020 au 28 fév. 2021 (RO 2020 5813, 2021 6).
-[^42]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre), en vigueur du 22 déc. 2020 au 28 fév. 2021 (RO 2020 5813, 2021 6).
+[^30]: Introduit par le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public), en vigueur du 12 déc. 2020 au 28 fév. 2021 (RO 2020 5377, 2021 6).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
+[^35]: Introduits par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679). Abrogés par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
+[^36]: Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679). Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+[^37]: RS 192.12
+[^38]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 2 nov. 2020 (RO 2020 4503).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^40]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre), en vigueur du 22 déc. 2020 au 28 fév. 2021 (RO 2020 5813, 2021 6).
+[^42]: Introduit par le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre), en vigueur du 22 déc. 2020 au 28 fév. 2021 (RO 2020 5813, 2021 6).
+[^43]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
 [^44]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre), en vigueur du 22 déc. 2020 au 28 fév. 2021 (RO 2020 5813, 2021 6).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre), en vigueur du 22 déc. 2020 au 28 fév. 2021 (RO 2020 5813, 2021 6).
-[^46]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-[^47]: Abrogé par le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre), avec effet du 22 déc. 2020 au 28 fév. 2021 (RO 2020 5813, 2021 6).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public), en vigueur du 12 déc. 2020 au 28 fév. 2021 (RO 2020 5377, 2021 6).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre), en vigueur du 22 déc. 2020 au 28 fév. 2021 (RO 2020 5813, 2021 6).
+[^47]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+[^48]: Abrogé par le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre), avec effet du 22 déc. 2020 au 28 fév. 2021 (RO 2020 5813, 2021 6).
 [^49]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public), en vigueur du 12 déc. 2020 au 28 fév. 2021 (RO 2020 5377, 2021 6).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public), en vigueur du 12 déc. 2020 au 28 fév. 2021 (RO 2020 5377, 2021 6).
 [^51]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
 [^52]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^53]: Introduite par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^55]: Introduits par le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public) (RO 2020 5377). Abrogés par le ch. I de l’O du 6 janv. 2021 (Abrogation de certaines possibilités d’allégements cantonaux), avec effet au 9 janv. 2021 (RO 2021 2).
-[^56]: Introduit par le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre) (RO 2020 5813). Abrogé par le ch. I de l’O du 6 janv. 2021 (Abrogation de certaines possibilités d’allégements cantonaux), avec effet au 9 janv. 2021 (RO 2021 2).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^58]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^60]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
-[^62]: Abrogée par le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), avec effet du 18 janv. au 28 fév. 2021 (RO 2021 7).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
-[^64]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
-[^66]: Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile) (RO 2020 4159). Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
-[^67]: RS 818.101.24
-[^68]: Introduit par le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
-[^69]: RS 822.11
-[^70]: RS 832.20
-[^71]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-[^72]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
-[^73]: Introduite par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^74]: Introduite par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver) (RO 2020 5189).
-[^75]: Les mod. peuvent être consultées au RO 2020 2213.
-[^76]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^77]: Abrogé par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
-[^78]: Introduit par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations) (RO 2020 3547). Abrogé par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
-[^79]: Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679). Abrogé par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^54]: Introduite par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^56]: Introduits par le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public) (RO 2020 5377). Abrogés par le ch. I de l’O du 6 janv. 2021 (Abrogation de certaines possibilités d’allégements cantonaux), avec effet au 9 janv. 2021 (RO 2021 2).
+[^57]: Introduit par le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre) (RO 2020 5813). Abrogé par le ch. I de l’O du 6 janv. 2021 (Abrogation de certaines possibilités d’allégements cantonaux), avec effet au 9 janv. 2021 (RO 2021 2).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^59]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^61]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
+[^63]: Abrogée par le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), avec effet du 18 janv. au 28 fév. 2021 (RO 2021 7).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
+[^65]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
+[^67]: Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile) (RO 2020 4159). Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
+[^68]: RS 818.101.24
+[^69]: Introduit par le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
+[^70]: RS 822.11
+[^71]: RS 832.20
+[^72]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
+[^74]: Introduite par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^75]: Introduite par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver) (RO 2020 5189).
+[^76]: Les mod. peuvent être consultées au RO 2020 2213.
+[^77]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^78]: Abrogé par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
+[^79]: Introduit par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations) (RO 2020 3547). Abrogé par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
+[^80]: Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679). Abrogé par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
