@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2020-12-19"
-source: "https://www.lexfind.ch/tolv/192394/fr"
+version: "2021-01-21"
+source: "https://www.lexfind.ch/tolv/194912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 19.12.2020)
+du 04.11.2020 (état au 21.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1 et 40, alinéas 1 et 2 de la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l’homme (loi sur
@@ -114,7 +114,7 @@ Art. 6 *
 Art. 6a *
 Manifestations politiques ou de la société civile
 1
-En dérogation à l'article 6c, alinéa 2 de l’ordonnance COVID-19 situation particulière, les manifestations politiques ou de la société civile de plus de 15 personnes sont interdites.
+En dérogation à l'article 6c, alinéa 2 de l’ordonnance COVID-19 situation particulière, les manifestations politiques ou de la société civile de plus de 5 personnes sont interdites. *
 Art. 7 *
 
 …
@@ -236,27 +236,10 @@ Art. 15 *
 
 …
 
-2.5 Infrastructures d'accès public
-Art. 16
-1
-Les infrastructures d'accès public suivantes sont fermées au public: *
-a* …
-b* …
-c* …
-d* …
-e* …
-f* …
-g* …
-h* …
-i* …
-k * bars et boîtes de nuit.
-l* …
-2
-…*
+2.5 … *
+Art. 16 *
 
-815.123
-
-6
+…
 
 2.6 Syndicats d'améliorations foncières et forestières *
 Art. 16a * Assemblées statutaires et assemblées constitutives
@@ -271,6 +254,86 @@ loi du 16 mars 1998 sur les communes (LCo)2) restent réservées.
 
 En lieu et place d'une séance d'information au sens de l'article 19 OPAF, la
 commune informe par écrit les habitants et habitantes ainsi que les propriétaires connus des immeubles dans le périmètre.
+
+1)
+2)
+
+RSB 913.111
+RSB 170.11
+
+815.123
+
+6
+
+2.7 Exécution judiciaire *
+Art. 16b * Port du masque obligatoire
+1
+En complément de l'article 3b de l'ordonnance COVID-19 situation particulière, toute personne se trouvant dans les espaces clos des établissements
+d’exécution au sens des articles 6 à 10 et 13 de l’ordonnance du 22 août 2018
+sur l’exécution judiciaire (OEJ)3) doit porter un masque facial.
+2
+
+L'obligation au sens de l'alinéa 1 ne s'applique pas aux personnes détenues
+lorsque celles-ci se trouvent dans leur cellule et que la porte est fermée.
+Art. 16c * Quarantaine
+1
+Toute personne venue exécuter une peine ou une mesure privative de liberté
+quelle qu'elle soit peut être placée en quarantaine pour une période de dix à
+quinze jours à compter de son entrée dans l'établissement d'exécution.
+2
+
+Les personnes détenues qui observent une quarantaine sont autorisées à
+quitter leur cellule une heure par jour pour prendre l'air.
+Art. 16d * Visites
+1
+Les visites au sein des établissements d'exécution au sens des articles 6 à 10
+et 13 OEJ sont interdites à l'exception des visites d'avocats et d'avocates derrière une vitre de séparation.
+2
+
+Chaque direction d'établissement d'exécution peut autoriser à titre exceptionnel d'autres visites officielles.
+3
+
+Pour que les personnes détenues restent en contact avec l'extérieur, l'Office
+de l'exécution judiciaire peut prévoir des mesures de remplacement comme la
+visioconférence qui peuvent être comptabilisées dans le contingent de visites.
+Art. 16e * Sorties et congés
+1
+Dans les établissements d'exécution au sens des articles 6 à 10 et 13 OEJ,
+les sorties et congés sont interdits.
+2
+
+Font exception les sorties et congés motivés par des affaires ne pouvant être
+reportées au sens de l'article 75, alinéa 1, lettres b et e OEJ.
+3
+
+Les sorties et congés qui n'ont pas été effectués ne sont pas pris en compte
+dans le cadre de l'exécution progressive.
+
+3)
+
+RSB 341.11
+
+7
+
+815.123
+
+Art. 16f * Rémunération du travail
+1
+Les personnes détenues qui ne peuvent plus travailler en raison des mesures
+visant à lutter contre l'épidémie de COVID-19 ont droit au maintien de leur rémunération.
+Art. 16g * Interruption de l'exécution d'une peine ou d'une mesure
+1
+En raison de l’épidémie, seul un certificat médical attestant la mise en danger
+de la santé de la personne détenue concernée permet l'interruption de l’exécution d’une peine au sens de l’article 17 de la loi du 23 janvier 2018 sur l’exécu tion judiciaire (LEJ)1).
+Art. 16h * Mesures organisationnelles supplémentaires
+1
+L'Office de l'exécution judiciaire prend des mesures organisationnelles supplémentaires pour
+a
+b
+
+réduire autant que possible les contacts au sein des établissements
+d'exécution au sens des articles 6 à 10 et 13 OEJ ;
+empêcher les contaminations dues à l'extérieur.
 
 3 Compétences et exécution
 3.1 Généralités
@@ -290,6 +353,14 @@ Les compétences de la Direction de la santé, des affaires sociales et de l’i
 
 Les services cantonaux chargés de l'exécution peuvent en tout temps effectuer des contrôles sans préavis et, si nécessaire, exiger d'accéder aux locaux
 et aux lieux.
+1)
+
+RSB 341.1
+
+815.123
+
+8
+
 5
 
 Les préfets et les préfètes coordonnent le contrôle de la mise en œuvre des
@@ -297,16 +368,8 @@ mesures visant à lutter contre l'épidémie de COVID-19 en collaboration avec l
 Police cantonale, la Direction de l'économie, de l'énergie et de l'environnement,
 la Direction de la santé, des affaires sociales et de l'intégration ainsi que
 d’autres services et les communes.
-1)
-2)
-
-RSB 913.111
-RSB 170.11
-
-7
 6
 
-815.123
 …*
 
 Art. 17a * Mesures
@@ -336,9 +399,8 @@ Il incombe à la Direction de la santé, des affaires sociales et de l’intégr
 l'ordonnance COVID-19 situation particulière. *
 2
 
-Le Conseil-exécutif statue sur l'ouverture des installations et des établissements et l’extension des heures d’ouverture sur proposition de Direction de la
-santé, des affaires sociales et de l’intégration en vertu de l’article 7, alinéas 2 à
-6 de l'ordonnance COVID-19 situation particulière. *
+…*
+
 Art. 19
 Prescription de mesures supplémentaires
 1
@@ -351,9 +413,9 @@ l'Office du médecin cantonal si ces mesures doivent être ordonnées immédiate
 limitées dans le temps;
 le Conseil-exécutif dans tous les autres cas, sur proposition de la Direction de la santé, des affaires sociales et de l’intégration.
 
-815.123
+9
 
-8
+815.123
 
 Art. 20
 Capacités sanitaires dans les hôpitaux et les cliniques
@@ -400,9 +462,9 @@ capacités de tests (art. 5c, al. 3, lit. a à d ordonnance COVID-19 situation p
 Le Conseil-exécutif décide de la fermeture de domaines skiables en raison de
 la situation épidémiologique sur proposition de la Direction de la santé, des affaires sociales et de l’intégration (art. 5c, al. 5, lit. b ordonnance COVID-19 situation particulière).
 
-9
-
 815.123
+
+10
 
 Art. 20c * Plans de protection dans les domaines skiables
 1
@@ -449,9 +511,9 @@ Si les autorités communales constatent que des mesures de lutte contre l'épid�
 
 Si les mesures ne sont pas mises en œuvre correctement en temps utile malgré le rappel à l'ordre de la commune, celle-ci avertit la Police cantonale.
 
-815.123
+11
 
-10
+815.123
 
 Art. 24
 Déclaration
@@ -504,9 +566,9 @@ Art. 25
 Quiconque enfreint les prescriptions de la présente ordonnance s'expose à
 des poursuites pénales au sens de l’article 83, alinéa 1, lettre j et alinéa 2 LEp.
 
-11
-
 815.123
+
+12
 
 5 Dispositions finales
 Art. 26
@@ -537,16 +599,20 @@ La présente ordonnance entre en vigueur le 5 novembre 2020 à 0h00.
 
 2a
 
-Les articles 6a, 8, 8a à 8d et 16, alinéa 1, lettre k sont valables jusqu'au
-22 janvier 2021. *
+Les articles 8a à 8d sont valables jusqu'au 22 janvier 2021. *
+
+2b
+
+Les articles 6a, 8, 9 à 12 et 16a à 16h sont valables jusqu'au 28 février
+2021. *
 3
 
-Les articles 9 à 12 ainsi que 16a sont valables jusqu'au 31 janvier 2021. *
+…*
 
 3a
 
-Les articles 2 à 5 ne sont pas applicables du 22 décembre 2020 jusqu'au 22
-janvier 2021. *
+Les articles 2 et 3 à 5 ne sont pas applicables du 22 décembre 2020 jusqu'au
+28 février 2021. *
 Art. 29
 Publication extraordinaire
 1
@@ -567,9 +633,9 @@ Au nom du Conseil-exécutif,
 le président: Schnegg
 le chancelier: Auer
 
-815.123
+13
 
-12
+815.123
 
 Tableau des modifications par date de décision
 Décision
@@ -790,7 +856,7 @@ introduit
 20-136
 20-136
 
-13
+815.123
 Décision
 11.12.2020
 18.12.2020
@@ -806,8 +872,24 @@ Décision
 18.12.2020
 18.12.2020
 18.12.2020
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
 
-815.123
+14
 Entrée en vigueur
 12.12.2020
 19.12.2020
@@ -823,6 +905,22 @@ Entrée en vigueur
 19.12.2020
 19.12.2020
 19.12.2020
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
 
 Elément
 
@@ -844,6 +942,22 @@ Art. 18 al. 2
 Art. 28 al. 2a
 Art. 28 al. 3
 Art. 28 al. 3a
+Art. 6a al. 1
+Titre 2.5
+Art. 16
+Titre 2.7
+Art. 16b
+Art. 16c
+Art. 16d
+Art. 16e
+Art. 16f
+Art. 16g
+Art. 16h
+Art. 18 al. 2
+Art. 28 al. 2a
+Art. 28 al. 2b
+Art. 28 al. 3
+Art. 28 al. 3a
 
 modifié
 introduit
@@ -859,6 +973,22 @@ introduit
 modifié
 modifié
 introduit
+modifié
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+modifié
+introduit
+abrogé
+modifié
 
 20-136
 20-138
@@ -874,10 +1004,26 @@ introduit
 20-138
 20-138
 20-138
+21-004
+21-004
+21-004
+21-004
+21-004
+21-004
+21-004
+21-004
+21-004
+21-004
+21-004
+21-004
+21-004
+21-004
+21-004
+21-004
+
+15
 
 815.123
-
-14
 
 Tableau des modifications par disposition
 Elément
@@ -893,6 +1039,7 @@ Art. 6
 Art. 6 al. 2, b
 Art. 6 al. 2, c
 Art. 6a
+Art. 6a al. 1
 Art. 7
 Titre 2.2a
 Art. 8a
@@ -903,6 +1050,8 @@ Titre 2.4
 Art. 13
 Art. 14
 Art. 15
+Titre 2.5
+Art. 16
 Art. 16 al. 1
 Art. 16 al. 1, a
 Art. 16 al. 1, b
@@ -918,13 +1067,10 @@ Art. 16 al. 1, l
 Art. 16 al. 2
 Titre 2.6
 Art. 16a
-Art. 17 al. 1
-Art. 17 al. 6
-Art. 17 al. 6
-Art. 17 al. 6
-Art. 17a
-Art. 18 al. 1
-Art. 18 al. 2
+Titre 2.7
+Art. 16b
+Art. 16c
+Art. 16d
 
 04.11.2020
 27.11.2020
@@ -935,6 +1081,7 @@ Art. 18 al. 2
 06.11.2020
 06.11.2020
 18.12.2020
+20.01.2021
 11.12.2020
 18.12.2020
 18.12.2020
@@ -945,6 +1092,8 @@ Art. 18 al. 2
 11.12.2020
 11.12.2020
 11.12.2020
+20.01.2021
+20.01.2021
 11.12.2020
 11.12.2020
 11.12.2020
@@ -960,13 +1109,10 @@ Art. 18 al. 2
 11.12.2020
 25.11.2020
 25.11.2020
-10.12.2020
-25.11.2020
-10.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
 
 Entrée en vigueur
 05.11.2020
@@ -978,6 +1124,7 @@ Entrée en vigueur
 07.11.2020
 07.11.2020
 19.12.2020
+21.01.2021
 12.12.2020
 19.12.2020
 19.12.2020
@@ -988,6 +1135,8 @@ Entrée en vigueur
 12.12.2020
 12.12.2020
 12.12.2020
+21.01.2021
+21.01.2021
 12.12.2020
 12.12.2020
 12.12.2020
@@ -1003,13 +1152,10 @@ Entrée en vigueur
 12.12.2020
 25.11.2020
 25.11.2020
-11.12.2020
-25.11.2020
-11.12.2020
-19.12.2020
-19.12.2020
-19.12.2020
-19.12.2020
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
 
 Modification
 
@@ -1024,12 +1170,15 @@ abrogé
 modifié
 introduit
 introduit
+modifié
 abrogé
 introduit
 introduit
 introduit
 introduit
 introduit
+abrogé
+abrogé
 abrogé
 abrogé
 abrogé
@@ -1049,12 +1198,9 @@ abrogé
 abrogé
 introduit
 introduit
-modifié
 introduit
-modifié
-abrogé
 introduit
-modifié
+introduit
 introduit
 
 20-113
@@ -1066,6 +1212,7 @@ introduit
 20-116
 20-116
 20-138
+21-004
 20-136
 20-138
 20-138
@@ -1076,6 +1223,8 @@ introduit
 20-136
 20-136
 20-136
+21-004
+21-004
 20-136
 20-136
 20-136
@@ -1091,22 +1240,31 @@ introduit
 20-136
 20-123
 20-123
-20-134
-20-123
-20-134
-20-138
-20-138
-20-138
-20-138
-
-15
+21-004
+21-004
+21-004
+21-004
 
 815.123
+
+16
 
 Elément
 
 Décision
 
+Art. 16e
+Art. 16f
+Art. 16g
+Art. 16h
+Art. 17 al. 1
+Art. 17 al. 6
+Art. 17 al. 6
+Art. 17 al. 6
+Art. 17a
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 2
 Art. 20a
 Art. 20b
 Art. 20c
@@ -1117,11 +1275,27 @@ Art. 28 al. 2
 Art. 28 al. 2
 Art. 28 al. 2a
 Art. 28 al. 2a
+Art. 28 al. 2a
+Art. 28 al. 2b
+Art. 28 al. 3
 Art. 28 al. 3
 Art. 28 al. 3
 Art. 28 al. 3
 Art. 28 al. 3a
+Art. 28 al. 3a
 
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+10.12.2020
+25.11.2020
+10.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+20.01.2021
 10.12.2020
 10.12.2020
 10.12.2020
@@ -1132,12 +1306,28 @@ Art. 28 al. 3a
 11.12.2020
 11.12.2020
 18.12.2020
+20.01.2021
+20.01.2021
 25.11.2020
 11.12.2020
 18.12.2020
+20.01.2021
 18.12.2020
+20.01.2021
 
 Entrée en vigueur
+21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
+11.12.2020
+25.11.2020
+11.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+21.01.2021
 11.12.2020
 11.12.2020
 11.12.2020
@@ -1148,15 +1338,31 @@ Entrée en vigueur
 12.12.2020
 12.12.2020
 19.12.2020
+21.01.2021
+21.01.2021
 25.11.2020
 12.12.2020
 19.12.2020
+21.01.2021
 19.12.2020
+21.01.2021
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+abrogé
+introduit
+modifié
+introduit
+abrogé
 introduit
 introduit
 introduit
@@ -1168,10 +1374,26 @@ abrogé
 introduit
 modifié
 modifié
-modifié
-modifié
 introduit
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
 
+21-004
+21-004
+21-004
+21-004
+20-134
+20-123
+20-134
+20-138
+20-138
+20-138
+20-138
+21-004
 20-134
 20-134
 20-134
@@ -1182,7 +1404,11 @@ introduit
 20-136
 20-136
 20-138
+21-004
+21-004
 20-123
 20-136
 20-138
+21-004
 20-138
+21-004
