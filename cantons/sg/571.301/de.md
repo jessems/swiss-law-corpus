@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "571.301"
-title: "Verordnung des Kantons St.Gallen über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie"
+title: "Verordnung über die wirtschaftliche Unterstützung von Unternehmen in Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-11"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/571.301/versions/3082/show_as_json"
+version: "2021-01-21"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/571.301/versions/3098/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33216"
 format: "lexwork"
 ---
 
 571.301
 
-Verordnung<br>des Kantons St.Gallen über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie
+Verordnung<br>über die wirtschaftliche Unterstützung von Unternehmen in Zusammenhang mit der Covid-19-Epidemie\*
 
-vom 15.12.2020 (Stand 11.01.2021)
+vom 15.12.2020 (Stand 21.01.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -23,9 +23,16 @@ gestützt auf Art. 75 der Kantonsverfassung vom 10. Juni 2001[^1]
 
 als Verordnung:[^2]
 
+# (I.) I. Allgemeine Bestimmung\*
+
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Dieser Erlass regelt die Ausgestaltung der Härtefallmassnahmen des Kantons St.Gallen auf Grundlage der eidgenössischen Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 25. November 2020[^3] (nachfolgend Covid-19-Härtefallverordnung).
+<sup>1</sup> Dieser Erlass regelt:\*
+
+- a)\* die Ausgestaltung der Härtefallmassnahmen des Kantons St.Gallen auf Grundlage des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie vom 25. September 2020[^3] (nachfolgend Covid-19-Gesetz) und der eidgenössischen Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 25. November 2020[^4] (nachfolgend Covid-19-Härtefallverordnung);
+- b)\* die Unterstützung von Seilbahnunternehmen durch Darlehen, Solidarbürgschaften und nicht rückzahlbare Beiträge in Zusammenhang mit der Covid-19-Epidemie.
+
+# (II.) II. Härtefallmassnahmen\*
 
 ###### Art. 2 Gesamtvolumen der Härtefallmassnahmen
 
@@ -35,32 +42,46 @@ als Verordnung:[^2]
 - b)\* einem zweiten Teil in der Höhe von 33,9 Mio. Franken, der zu 80 Prozent vom Bund und zu 20 Prozent vom Kanton bereitgestellt wird;
 - c)\* einem dritten Teil in der Höhe von 42,4 Mio. Franken, der zu 67 Prozent vom Bund und zu 33 Prozent vom Kanton bereitgestellt wird.
 
-###### Art. 3 Anforderungen an die Unternehmen
+<sup>2</sup> Vorbehalten bleiben weitere Mittel des Bundes gestützt auf Art. 12 Abs. 6 des Covid-19-Gesetzes.\*
+
+###### Art. 3 Anforderungen an die Unternehmen a) Allgemeines\*
 
 <sup>1</sup> Unternehmen kann eine Härtefallmassnahme gewährt werden, wenn sie:
 
-- a) die Vorgaben nach Art. 2 bis 6 der Covid-19-Härtefallverordnung erfüllen;
+- a)\* die Vorgaben nach dem 2. Abschnitt der Covid-19-Härtefallverordnung erfüllen;
 - b) ihren Umsatz zu wenigstens 75 Prozent in einer Branche nach Art. 4 dieses Erlasses erzielen;
 - c)\* per 1. Oktober 2020 ihren Sitz im Kanton St.Gallen haben, eine operative Geschäftstätigkeit im Kanton ausüben und per 15. März 2020 Arbeitsplätze im Umfang von wenigstens 100 Stellenprozenten in der Schweiz aufweisen;
 - d) keinen Anspruch auf branchenspezifische Covid-19-Finanzhilfen des Bundes oder des Kantons St.Gallen in den Bereichen Kultur, Sport, öffentlicher Verkehr oder Medien haben;
-- e) sich am 15. März 2020 nicht in einem Betreibungsverfahren für steuerrechtliche Forderungen befinden.
+- d<sup>bis</sup>)\* zwischen dem 1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet waren;
+- d<sup>ter</sup>)\* über einen Nachweis der Überlebensfähigkeit verfügen, der glaubhaft aufzeigt, dass die Finanzierung des Unternehmens mit der Härtefallmassnahme gesichert werden kann;
+- e)\* sich am 15. März 2020 nicht in einem Betreibungsverfahren für steuerrechtliche Forderungen befunden haben, das nicht bereits durch eine Zahlung abgeschlossen oder für das noch keine Zahlungsplanung vereinbart werden konnte.
 
-###### Art. 4 Branchen
+<sup>2</sup> Keine Härtefallmassnahmen werden gewährt, wenn ein Unternehmen gegen behördliche Anordnungen zur Bekämpfung der Covid-19-Epidemie verstösst.\*
 
-<sup>1</sup> Mit den Härtefallmassnahmen können Unternehmen der folgenden Branchen unterstützt werden:
+###### Art. 4 b) behördliche Schliessung, Branchenzugehörigkeit oder Geschäftstätigkeiten mit Unternehmen aus berechtigten Branchen\*
 
-- a) Gastronomie;
-- b) Hotellerie;
-- c) Reisen und Tourismus;
-- d) Märkte und Messen;
-- e) Freizeit und Veranstaltungen;
-- f) Tierparks.
+<sup>1</sup> Mit den Härtefallmassnahmen können Unternehmen unterstützt werden, die:\*
 
-<sup>2</sup> Massgebend für die Zuordnung eines Unternehmens zu einer Branche ist der NOGA-Code der Allgemeinen Systematik der Wirtschaftszweige des Bundesamtes für Statistik. Die Regierung legt die NOGA-Codes fest, die zu einer Unterstützung berechtigen.
+- a)\* im Sinn von Art. 5b der Covid-19-Härtefallverordnung als behördlich geschlossen gelten;
+- b)\* von einem Umsatzrückgang nach Art. 5 der Covid-19-Härtefallverordnung betroffen sind und insbesondere den folgenden Branchen angehören:
+  -  Gastronomie;
+  -  Hotellerie;
+  -  Reisen und Tourismus;
+  -  Märkte und Messen;
+  -  Freizeit und Veranstaltungen;
+  -  Tierparks.
+- c)\* …
+- d)\* …
+- e)\* …
+- f)\* …
+
+<sup>2</sup> Massgebend für die Zuordnung eines Unternehmens nach Abs. 1 Bst. b dieser Bestimmung zu einer Branche ist der NOGA-Code der Allgemeinen Systematik der Wirtschaftszweige des Bundesamtes für Statistik. Die Regierung legt die NOGA-Codes fest, die zu einer Unterstützung berechtigen.\*
+
+<sup>3</sup> Anderen Unternehmen können Härtefallmassnahmen gewährt werden, wenn sie einen Umsatzrückgang nach Art. 5 der Covid-19-Härtefallverordnung erlitten haben und nachweisen, dass dieser zu mehr als 75 Prozent auf ausgebliebene Geschäftstätigkeiten mit Unternehmen nach Abs. 1 dieser Bestimmung zurückzuführen ist.\*
 
 ###### Art. 5 Formen der Härtefallmassnahmen
 
-<sup>1</sup> Die Härtefallmassnahmen können im Rahmen der Höchstgrenzen nach Art. 8 Abs. 1 bis 4 der Covid-19-Härtefallverordnung gewährt werden in Form von:
+<sup>1</sup> Die Härtefallmassnahmen können im Rahmen der Höchstgrenzen der Covid-19-Härtefallverordnung gewährt werden in Form von:\*
 
 - a) Solidarbürgschaften;
 - b) nicht rückzahlbaren Beiträgen;
@@ -133,16 +154,37 @@ als Verordnung:[^2]
 
 ###### Art. 15 Strafbestimmung
 
-<sup>1</sup> Sofern keine schwerere strafbare Handlung nach dem Schweizerischen Strafgesetzbuch vom 21. Dezember 1937[^4] vorliegt, wird mit Busse bis zu Fr. 10'000.– bestraft, wer vorsätzlich mit falschen Angaben eine Härtefallmassnahme nach diesem Erlass erwirkt oder die gewährten Mittel in Abweichung von Art. 6 der Covid-19-Härtefallverordnung verwendet.
+<sup>1</sup> Sofern keine schwerere strafbare Handlung nach dem Schweizerischen Strafgesetzbuch vom 21. Dezember 1937[^5] vorliegt, wird mit Busse bis zu Fr. 10'000.– bestraft, wer vorsätzlich mit falschen Angaben eine Härtefallmassnahme nach diesem Erlass erwirkt oder die gewährten Mittel in Abweichung von Art. 6 der Covid-19-Härtefallverordnung verwendet.
 
 ###### Art. 16 Ausführungsbestimmungen und Vollzug
 
 <sup>1</sup> Das Volkswirtschaftsdepartement:
 
 - a) kann Ausführungsbestimmungen erlassen, insbesondere betreffend:
-  -  Berichterstattung an den Bund[^5];
+  -  Berichterstattung an den Bund[^6];
   -  Arbeitsweise des Fachgremiums;
 - b) vollzieht diesen Erlass sowie die Covid-19-Härtefallverordnung, soweit der Kanton zuständig ist und dieser Erlass keine andere Regelung trifft.
+
+###### Art. 17\* Übergangsbestimmung des II. Nachtrags vom 19. Januar 2021
+
+<sup>1</sup> Auf Gesuche für Härtefallmassnahmen, die bei Vollzugsbeginn dieses Nachtrags hängig sind, werden die Bestimmungen der Verordnung über die wirtschaftliche Unterstützung von Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 15. Dezember 2020 in der Fassung gemäss diesem Nachtrag angewendet.
+
+# (III.) III. Unterstützung von Seilbahnunternehmen\*
+
+###### Art. 18\* Darlehen, Solidarbürgschaften und nicht rückzahlbare Beiträge
+
+<sup>1</sup> Die Regierung kann in Zusammenhang mit der Covid-19-Epidemie Seilbahnunternehmen Darlehen, Solidarbürgschaften oder nicht rückzahlbare Beiträge gewähren. Die Voraussetzungen nach Art. 3 dieses Erlasses werden sachgemäss angewendet, mit Ausnahme der Voraussetzung des Umsatzrückgangs.
+
+<sup>2</sup> Höhe und Modalitäten der Unterstützung richten sich sachgemäss nach Art. 5 bis 9 dieses Erlasses.
+
+<sup>3</sup> Die Standortgemeinden beteiligen sich mit einem Anteil von 40 Prozent an nicht rückzahlbaren Beiträgen nach Abs. 1 dieser Bestimmung. Bei mehreren Standortgemeinden richtet sich das Verhältnis nach der Anzahl Einwohnerinnen und Einwohner per 31. Dezember 2020.
+
+<sup>4</sup> Die Massnahmen nach dieser Bestimmung:
+
+- a) führen zulasten des Kantons zu Kosten von höchstens 6 Mio. Franken;
+- b) sind gegenüber jenen nach Abschnitt II dieses Erlasses und jenen des Bundes subsidiär.
+
+<sup>5</sup> Die Finanzierung erfolgt aus dem besonderen Eigenkapital.
 
 nGS 2020-122
 
@@ -151,13 +193,46 @@ nGS 2020-122
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2020-122 | 15.12.2020 | 01.01.2021 |
+| Erlasstitel | geändert | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Gliederungstitel I. | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 1, Abs. 1 | geändert | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 1, Abs. 1, a) | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 1, Abs. 1, b) | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Gliederungstitel II. | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
 | Art. 2, Abs. 1 | geändert | 2021-001 | 05.01.2021 | 11.01.2021 |
 | Art. 2, Abs. 1, a) | eingefügt | 2021-001 | 05.01.2021 | 11.01.2021 |
 | Art. 2, Abs. 1, b) | eingefügt | 2021-001 | 05.01.2021 | 11.01.2021 |
 | Art. 2, Abs. 1, c) | eingefügt | 2021-001 | 05.01.2021 | 11.01.2021 |
+| Art. 2, Abs. 2 | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 3 | Artikeltitel geändert | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 3, Abs. 1, a) | geändert | 2021-004 | 19.01.2021 | 21.01.2021 |
 | Art. 3, Abs. 1, c) | geändert | 2021-001 | 05.01.2021 | 11.01.2021 |
+| Art. 3, Abs. 1, d<sup>bis</sup>) | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 3, Abs. 1, d<sup>ter</sup>) | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 3, Abs. 1, e) | geändert | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 3, Abs. 2 | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4 | Artikeltitel geändert | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 1 | geändert | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 1, a) | geändert | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 1, b) | geändert | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 1, b), 1. | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 1, b), 2. | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 1, b), 3. | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 1, b), 4. | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 1, b), 5. | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 1, b), 6. | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 1, c) | aufgehoben | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 1, d) | aufgehoben | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 1, e) | aufgehoben | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 1, f) | aufgehoben | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 2 | geändert | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 4, Abs. 3 | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 5, Abs. 1 | geändert | 2021-004 | 19.01.2021 | 21.01.2021 |
 | Art. 13, Abs. 1 | geändert | 2021-001 | 05.01.2021 | 11.01.2021 |
 | Art. 13, Abs. 2 | geändert | 2021-001 | 05.01.2021 | 11.01.2021 |
+| Art. 17 | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Gliederungstitel III. | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
+| Art. 18 | eingefügt | 2021-004 | 19.01.2021 | 21.01.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -171,9 +246,43 @@ nGS 2020-122
 | 05.01.2021 | 11.01.2021 | Art. 3, Abs. 1, c) | geändert | 2021-001 |
 | 05.01.2021 | 11.01.2021 | Art. 13, Abs. 1 | geändert | 2021-001 |
 | 05.01.2021 | 11.01.2021 | Art. 13, Abs. 2 | geändert | 2021-001 |
+| 19.01.2021 | 21.01.2021 | Erlasstitel | geändert | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Gliederungstitel I. | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 1, Abs. 1 | geändert | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 1, Abs. 1, a) | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 1, Abs. 1, b) | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Gliederungstitel II. | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 2, Abs. 2 | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 3 | Artikeltitel geändert | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 3, Abs. 1, a) | geändert | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 3, Abs. 1, d<sup>bis</sup>) | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 3, Abs. 1, d<sup>ter</sup>) | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 3, Abs. 1, e) | geändert | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 3, Abs. 2 | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4 | Artikeltitel geändert | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 1 | geändert | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 1, a) | geändert | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 1, b) | geändert | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 1, b), 1. | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 1, b), 2. | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 1, b), 3. | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 1, b), 4. | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 1, b), 5. | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 1, b), 6. | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 1, c) | aufgehoben | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 1, d) | aufgehoben | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 1, e) | aufgehoben | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 1, f) | aufgehoben | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 2 | geändert | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 4, Abs. 3 | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 5, Abs. 1 | geändert | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 17 | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Gliederungstitel III. | eingefügt | 2021-004 |
+| 19.01.2021 | 21.01.2021 | Art. 18 | eingefügt | 2021-004 |
 
 [^1]: sGS 111.1.
 [^2]: In Vollzug ab 1. Januar 2021 bis 31. Dezember 2021.
-[^3]: SR 951.262.
-[^4]: SR 312.0.
-[^5]: Vgl. Art. 18 der Covid-19-Härtefallverordnung.
+[^3]: SR 818.102.
+[^4]: SR 951.262.
+[^5]: SR 312.0.
+[^6]: Vgl. Art. 18 der Covid-19-Härtefallverordnung.
