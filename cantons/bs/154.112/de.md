@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.112"
 title: "Personalreglement der Gerichte"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.112/versions/4762/show_as_json"
+version: "2021-01-21"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.112/versions/5164/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5255"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalreglement der Gerichte
 
-Vom 15. Mai 2017 (Stand 1. April 2019)
+Vom 15. Mai 2017 (Stand 21. Januar 2021)
 
 Der Gerichtsrat des Kantons Basel-Stadt,
 
@@ -99,6 +99,16 @@ beschliesst:
 
 <sup>1</sup> Verfügungen der jeweiligen Präsidienkonferenz (§ 16 Abs. 1 des Personalgesetzes), gegen welche nicht Rekurs bei der Personalrekurskommission (§ 62 Abs. 2 Satz 2 GOG) erhoben werden kann, können durch Rekurs an das Verwaltungsgericht angefochten werden (§ 10 Abs. 1 des Gesetzes über die Verfassungs- und Verwaltungsrechtspflege (VRPG) vom 14. Juni 1928).
 
+# 5. Einreihung neuer Stellen und Neueinreihung von Stellen an den Gerichten \*
+
+###### § 10 \* Verfahren
+
+<sup>1</sup> Neu geschaffene Stellen sowie Stellen, deren Schwierigkeitsgrad sich infolge einer Veränderung der bisherigen Struktur einer Organisationseinheit oder infolge einer Funktionsveränderung erheblich geändert hat, werden vom Gerichtsrat gemäss §§ 5 und 6 Abs. 1 und 2 des Gesetzes betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt (Lohngesetz) vom 18. Januar 1995 neu eingereiht.
+
+<sup>2</sup> Es gelten grundsätzlich die Bestimmungen der Verordnung über die Einreihung von Stellen sowie die Einstufung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt (Einreihungsverordnung, EVO) vom 31. Oktober 1995 unter Berücksichtigung der in § 4 dieses Reglements geregelten Zuständigkeitsvorschriften.
+
+<sup>3</sup> In Abweichung von § 4a Abs. 2 EVO wird bei Dissens zwischen der Anstellungsbehörde (einzelnes Gericht) und der zuständigen zentralen Personalabteilung betreffend die Einreihung einer Stelle auf den Beizug der Bewertungsgruppe verzichtet. Sowohl bei Konsens als auch bei Dissens wird der Antrag direkt an den Gerichtsrat zum Entscheid weitergeleitet.
+
 *Schlussbestimmung*
 
 Dieses Reglement ist zu publizieren. Es tritt am fünften Tag nach der Publikation in Kraft.
@@ -115,6 +125,8 @@ KB 07.10.2017
 | 16.04.2018 | 21.06.2018 | § 8a | eingefügt | KB 16.06.2018 |
 | 25.02.2019 | 01.04.2019 | § 8b | eingefügt | KB 27.03.2019 |
 | 25.02.2019 | 01.04.2019 | § 8c | eingefügt | KB 27.03.2019 |
+| 26.10.2020 | 21.01.2021 | Titel 5. | eingefügt | KB 16.01.2021 |
+| 26.10.2020 | 21.01.2021 | § 10 | eingefügt | KB 16.01.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -126,6 +138,8 @@ KB 07.10.2017
 | § 8a | 16.04.2018 | 21.06.2018 | eingefügt | KB 16.06.2018 |
 | § 8b | 25.02.2019 | 01.04.2019 | eingefügt | KB 27.03.2019 |
 | § 8c | 25.02.2019 | 01.04.2019 | eingefügt | KB 27.03.2019 |
+| Titel 5. | 26.10.2020 | 21.01.2021 | eingefügt | KB 16.01.2021 |
+| § 10 | 26.10.2020 | 21.01.2021 | eingefügt | KB 16.01.2021 |
 
 [^1]: SG 154.100.
 [^2]: SG 162.100.
