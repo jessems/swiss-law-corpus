@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordinanza del 2 luglio 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210115/it/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210115-it-xml-1.xml"
+version: "2021-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210121/it/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210121-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere il coronavirus <br>(COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 2 luglio 2020 (Stato 15 gennaio 2021) (Stato 15 gennaio 2021)
+del 2 luglio 2020 (Stato 21 gennaio 2021) (Stato 21 gennaio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -106,25 +106,15 @@ Andorra
 
 Cechia
 
-Croazia
-
-Danimarca
-
-Georgia
-
 Lituania
-
-Lussemburgo
 
 Montenegro
 
-Regno dei Paesi Bassi
-
 Panama
 
-San Marino
+Regno dei Paesi Bassi
 
-Serbia
+San Marino
 
 Slovenia
 
@@ -143,6 +133,8 @@ Regioni in Italia:
 - – Regione Veneto
 
 ## 3. Stati e regioni secondo l’articolo 3 capoverso 1 lettera d
+
+Brasile
 
 Irlanda
 

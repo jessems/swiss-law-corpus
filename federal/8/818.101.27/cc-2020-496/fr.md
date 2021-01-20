@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordonnance du 2 juillet 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210115/fr/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210115-fr-xml-1.xml"
+version: "2021-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210121/fr/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210121-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les mesures destinées à lutter contre le coronavirus (COVID
 
 (Ordonnance COVID-19 mesures dans le domaine <br>du transport international de voyageurs)
 
-du 2 juillet 2020 (Etat le 15 janvier 2021)
+du 2 juillet 2020 (Etat le 21 janvier 2021)
 
 Le Conseil fédéral suisse,
 
@@ -104,17 +104,9 @@ Annexe
 
 Andorre
 
-Croatie
-
-Danemark
-
 États-Unis
 
-Géorgie
-
 Lituanie
-
-Luxembourg
 
 Monténégro
 
@@ -123,8 +115,6 @@ Panama
 Royaume des Pays-Bas
 
 Saint-Marin
-
-Serbie
 
 Slovénie
 
@@ -145,6 +135,8 @@ Zones en Italie:
 ## 3. États et zones au sens de l’art. 3, al. 1, let. d
 
 Afrique du Sud
+
+Brésil
 
 Irlande
 
