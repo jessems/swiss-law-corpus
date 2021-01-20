@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "571.301.2"
-title: "Regierungsbeschluss über die Bestimmung der NOGA-Codes der unterstützten Branchen nach der Verordnung des Kantons St.Gallen über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie"
+title: "Regierungsbeschluss über die Bestimmung der NOGA-Codes der unterstützten Branchen nach der Verordnung über die wirtschaftliche Unterstützung von Unternehmen in Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193495/de"
+version: "2021-01-21"
+source: "https://www.lexfind.ch/tolv/194298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33215"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Bestimmung der NOGA-Codes der unterstützten
-Branchen nach der Verordnung des Kantons St.Gallen über
-Härtefallmassnahmen für Unternehmen in Zusammenhang mit
-der Covid-19-Epidemie
-vom 15. Dezember 2020 (Stand 1. Januar 2021)
+Branchen nach der Verordnung über die wirtschaftliche
+Unterstützung von Unternehmen in Zusammenhang mit der
+Covid-19-Epidemie*
+vom 15. Dezember 2020 (Stand 21. Januar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -46,32 +46,58 @@ nGS 2020-124
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Erlasstitel
+Anhang 1
 
 Änderungstyp
 Grunderlass
+geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2020-124
+2021-005
+2021-005
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 15.12.2020
+19.01.2021
+19.01.2021
+
+Vollzugsbeginn
 01.01.2021
+21.01.2021
+21.01.2021
+
+Änderungstyp
+Grunderlass
+geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2020-124
+2021-005
+2021-005
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 15.12.2020
-01.01.2021
-Erlass
+19.01.2021
+19.01.2021
 
 2
 
-Änderungstyp
-Grunderlass
+Vollzugsbeginn
+01.01.2021
+21.01.2021
+21.01.2021
 
-nGS-Fundstelle
-2020-124
+Bestimmung
+Erlass
+Erlasstitel
+Anhang 1
 
-571.301.2
+sGS 571.301.2
 Anhang
 
 Berechtigung für Härtefallmassnahmen: NOGA-Codes
@@ -87,6 +113,7 @@ NOGA
 493903
 503000
 511000
+5223001
 551001
 551002
 551003
@@ -104,10 +131,7 @@ NOGA
 772900
 791100
 791200
-799001
-799002
-823000
-931300
+1
 
 Beschreibung
 Detailhandel mit Nahrungs- und Genussmitteln, Getränken und Tabakwaren an Verkaufsständen und auf Märkten
@@ -121,6 +145,7 @@ regelmässige Personenbeförderung im Regional- und Fernverkehr
 Personenbeförderung mittels Zahnrad-, Seilbahnen und Skiliften
 Personenbeförderung in der Binnenschifffahrt
 Personenbeförderung in der Luftfahrt
+Erbringung von sonstigen Dienstleistungen für die Luftfahrt (inkl. Flugschulen)
 Hotels, Gasthöfe und Pensionen mit Restaurant
 Hotels, Gasthöfe und Pensionen ohne Restaurant
 Verwaltung von Hotels, Gasthöfen und Pensionen
@@ -138,15 +163,33 @@ Videotheken
 Vermietung von sonstigen Gebrauchsgütern
 Reisebüros
 Reiseveranstalter
+
+Eingefügt durch Nachtrag vom 19. Januar 2021, nGS 2021-005.
+
+sGS 571.301.2
+799001
+799002
+823000
+8551002
+8552002
+931300
+932100
+932900
+9601012
+9601022
+
+2
+
 Reservationsdienst zur Beherbergung von Touristen
 Erbringung sonstiger Reservierungsdienstleistungen
 Messe-, Ausstellungs- und Kongressveranstalter
+Sport- und Freizeitunterricht
+Kulturunterricht
 Gymnastik- und Fitnesszentren
-
-571.301.2
-932100
-932900
-
 Vergnügungs- und Themenparks
 Erbringung von Dienstleistungen der Unterhaltung und der Erholung
 a. n. g.
+Wäscherei
+Textilreinigung
+
+Eingefügt durch Nachtrag vom 19. Januar 2021, nGS 2021-005.
