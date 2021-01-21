@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2020-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20200306/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20200306-de-xml-1.xml"
+version: "2021-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20210122/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20210122-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1996** 2158
 
 Abgeschlossen in Genf am 20. März 1958 <br>Geändert am 10. November 1967 <br>Von der Bundesversammlung genehmigt um 15. März 1973[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. Juni 1973 <br>In Kraft getreten für die Schweiz am 28. August 1973 <br>Änderungen angenommen am 18. August 1994 <br>In Kraft getreten am 16. Oktober 1995 <br>Änderungen angenommen am 25. September 2015 <br>In Kraft getreten am 14. September 2017
 
-(Stand am 6. März 2020)
+(Stand am 22. Januar 2021)
 
 *Präambel*
 
@@ -732,7 +732,7 @@ Anhang 8
 - Zudem muss der Hersteller die Genehmigungsbehörde sowie den technischen Dienst in geeigneter Weise unterstützen.
 - Der technische Dienst ist, auch wenn er Zugang und Unterstützung erhält, weiterhin an seine Verpflichtungen hinsichtlich der Kompetenzen seines Personals, der Zahlung von Lizenzgebühren und der Wahrung der Vertraulichkeit gebunden.
 
-Geltungsbereich des Übereinkommens am 23. Januar 2020
+Geltungsbereich des Übereinkommens am 22. Januar 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -770,6 +770,7 @@ Geltungsbereich des Übereinkommens am 23. Januar 2020
 | Nordmazedonien | 1. April | 1998 N | 17. November | 1991 |
 | Norwegen | 3. Februar | 1975 B | 4. April | 1975 |
 | Österreich* | 12. März | 1971 B | 11. Mai | 1971 |
+| Pakistan | 24. Februar | 2020 B | 24. April | 2020 |
 | Polen* | 12. Januar | 1979 B | 13. März | 1979 |
 | Portugal | 29. Januar | 1980 B | 29. März | 1980 |
 | Rumänien* | 23. Dezember | 1976 B | 21. Februar | 1977 |
@@ -1496,6 +1497,36 @@ Angewendet durch die Schweiz seit dem 15. November 2019
 Einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klassen M<sub>1</sub> und N<sub>1</sub> hinsichtlich ihres Notbrems-Assistenzsystems (AEBS)
 
 Angewendet durch die Schweiz seit dem 22. Januar 2020
+
+# Reglement Nr. 153 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Fahrzeugen <br>hinsichtlich der Integrität des Kraftstoffversorgungssystems und der Sicherheit <br>des elektrischen Antriebsstrangs bei einem Heckaufprall
+
+Angewendet durch die Schweiz seit dem 22. Januar 2021
+
+# Reglement Nr. 154 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Personenwagen und <br>leichten Nutzfahrzeugen hinsichtlich der Emissionen gasförmiger Schadstoffe aus dem Motor, der Kohlendioxidemissionen und des Kraftstoffverbrauchs und/oder der Messung des elektrischen Energieverbrauchs und <br>der elektrischen Reichweite (WLTP)
+
+Angewendet durch die Schweiz seit dem 22. Januar 2021
+
+# Reglement Nr. 155 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Fahrzeugen <br>hinsichtlich der Cybersicherheit und des Cybersicherheits-Managementsystems
+
+Angewendet durch die Schweiz seit dem 22. Januar 2021
+
+# Reglement Nr. 156 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Fahrzeugen <br>hinsichtlich der Softwareaktualisierung und des Softwareaktualisierungs-<br>Managementsystems
+
+Angewendet durch die Schweiz seit dem 22. Januar 2021
+
+# Reglement Nr. 157 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Fahrzeugen <br>hinsichtlich des automatisierten Spurhaltesystems
+
+Angewendet durch die Schweiz seit dem 22. Januar 2021
 
 [^1]: AS 1973 1465
 [^2]: AS 1973 1468, 1978 518; BBl 1972 II 315
