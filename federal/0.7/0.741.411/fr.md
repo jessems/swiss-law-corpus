@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2020-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20200306/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20200306-fr-xml-1.xml"
+version: "2021-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20210122/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20210122-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -35,7 +35,7 @@ Amendements adoptés le 25 septembre 2015
 
 Entrés en vigueur le 14 septembre 2017
 
-(Etat le 6 mars 2020)
+(Etat le 22 janvier 2021)
 
 *Préambule*
 
@@ -782,7 +782,7 @@ Champ d’application de l’accord le 23 janvier 2020
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Nigéria | 18 octobre | 2018 A | 17 décembre | 2018 |
 | Norvège | 3 février | 1975 A | 4 avril | 1975 |
-| Nouvelle-Zélande* | 27 novembre | 2001 A | 26 janvier | 2002 |
+| Nouvelle-Zélande* Pakistan | 27 novembre 24 février | 2001 A 2020 A | 26 janvier 24 avril | 2002 2020 |
 | Pays-Bas | 30 juin | 1960 | 29 août | 1960 |
 | Pologne* | 12 janvier | 1979 A | 13 mars | 1979 |
 | Portugal | 29 janvier | 1980 A | 29 mars | 1980 |
@@ -1508,6 +1508,36 @@ Mis en application par la Suisse le 15 novembre 2019
 Prescriptions uniformes relatives à l’homologation des véhicules des catégories M<sub>1</sub> et N<sub>1</sub> en ce qui concerne leur système actif de freinage d’urgence
 
 Mis en application par la Suisse le 22 janvier 2020
+
+# Règlement n<sup>o</sup> 153 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des véhicules <br>en ce qui concerne l’intégrité du système d’alimentation en carburant <br>et la sécurité de la chaîne de traction électrique en cas de choc arrière
+
+Mis en application par la Suisse le 22 janvier 2021
+
+# Règlement n<sup>o</sup> 154 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des voitures particulières <br>et des véhicules utilitaires légers en ce qui concerne les émissions de référence, les émissions de dioxyde de carbone et la consommation de carburant <br>et/ou la mesure de la consommation d’énergie électrique et de l’autonomie <br>en mode électrique (WLTP)
+
+Mis en application par la Suisse le 22 janvier 2021
+
+# Règlement n<sup>o</sup> 155 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des véhicules <br>en ce qui concerne la cybersécurité et le système de gestion de la cybersécurité
+
+Mis en application par la Suisse le 22 janvier 2021
+
+# Règlement n<sup>o</sup> 156 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des véhicules <br>en ce qui concerne les processus de mise à jour logicielle et le système de gestion des mises à jour logicielles
+
+Mis en application par la Suisse le 22 janvier 2021
+
+# Règlement n<sup>o</sup> 157 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des véhicules <br>en ce qui concerne leur système automatisé de maintien dans la voie
+
+Mis en application par la Suisse le 22 janvier 2021
 
 [^1]: RO 1973 1468
 [^2]: RO 1973 1468, 1978 518; FF 1972 II 305
