@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Ordonnance du 11 novembre 2020 sur la protection civile (OPCi)"
 short: "OPCi"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210101-fr-xml-1.xml"
+version: "2021-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210122/fr/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210122-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la protection civile
 
 (OPCi)
 
-du 11 novembre 2020 (Etat le 1<sup>er</sup> janvier 2021)
+du 11 novembre 2020 (Etat le 22 janvier 2021)
 
 Le Conseil fédéral suisse,
 
@@ -521,7 +521,7 @@ Le canton dans lequel se déroule l’intervention doit prouver qu’il dispose 
 
 ###### Art. 52 Versement d’une part du bénéfice au Fonds de compensation du régime des allocations pour perte de gain
 
-<sup>1</sup> Si la manifestation permet au demandeur de réaliser un bénéfice, il doit en verser une part appropriée au Fonds de compensation du régime des allocations pour perte de gain. Il fournit sur demande à l’OFPP le décompte final de la manifestation.
+<sup>1</sup> Si la manifestation permet au demandeur de réaliser un bénéfice considérable, il doit en verser une part appropriée au Fonds de compensation du régime des allocations pour perte de gain. Il fournit sur demande à l’OFPP le décompte final de la manifestation.[^7]
 
 <sup>2</sup> Le montant à verser correspond au maximum à la somme versée au titre de l’allocation pour perte de gain aux personnes astreintes engagées.
 
@@ -865,7 +865,7 @@ L’OFPP approuve le projet si les conditions suivantes sont réunies:
 
 <sup>3</sup> Les éventuels dommages causés par des événements plus rares, qui se produisent tous les 1000 ans au plus, doivent être réduits au minimum par des mesures architecturales et organisationnelles.
 
-<sup>4</sup> Les abris pour biens culturels doivent correspondre à l’état actuel de la technique pour résister aux conséquences d’événements dommageables, notamment liés aux dangers naturels, et doivent être réalisés au minimum dans la classe d’ouvrage II selon la norme SIA 261[^7].
+<sup>4</sup> Les abris pour biens culturels doivent correspondre à l’état actuel de la technique pour résister aux conséquences d’événements dommageables, notamment liés aux dangers naturels, et doivent être réalisés au minimum dans la classe d’ouvrage II selon la norme SIA 261[^8].
 
 <sup>5</sup> L’enveloppe de protection doit être conçue pour une durée d’utilisation d’au moins 100 ans.
 
@@ -1359,16 +1359,16 @@ I
 
 Les actes suivants sont abrogés:
 
-- 1. ordonnance du 5 décembre 2003 sur la protection civile[^8];
-- 2. ordonnance du DDPS du 9 décembre 2003 sur les fonctions, les grades et la solde dans la protection civile[^9];
-- 3. ordonnance du 6 juin 2008 sur les interventions de la protection civile en faveur de la collectivité[^10];
-- 4. ordonnance du 5 décembre 2003 concernant l’appréciation médicale de l’aptitude au service de protection civile et de l’aptitude à faire du service de protection civile[^11].
+- 1. ordonnance du 5 décembre 2003 sur la protection civile[^9];
+- 2. ordonnance du DDPS du 9 décembre 2003 sur les fonctions, les grades et la solde dans la protection civile[^10];
+- 3. ordonnance du 6 juin 2008 sur les interventions de la protection civile en faveur de la collectivité[^11];
+- 4. ordonnance du 5 décembre 2003 concernant l’appréciation médicale de l’aptitude au service de protection civile et de l’aptitude à faire du service de protection civile[^12].
 
 II
 
 Les actes suivants sont modifiés comme suit:
 
-...[^12]
+...[^13]
 
 [^1]: RS 520.1
 [^2]: RS 511.12
@@ -1376,9 +1376,10 @@ Les actes suivants sont modifiés comme suit:
 [^4]: RS 510.91
 [^5]: RS 510.911
 [^6]: RS 834.1
-[^7]: La norme SIA 261 peut être obtenue contre paiement auprès de la Société suisse des ingénieurs et des architectes (www.sia.ch> sia.shop > Collection des normes > Architecte > 261).
-[^8]: [RO 2003 5147, 2006 4705 ch. II 41, 2008 2887 art. 15, 2009 6667 annexe 36 ch. 7, 2011 5903, 2012 6493 annexe 2 ch. 3, 2015 195, 2018 641 ch. III]
-[^9]: [RO 2003 5161, 2012 449, 2015 3933]
-[^10]: [RO 2008 2887, 2015 195 annexe ch.2]
-[^11]: [RO 2003 5179, 2005 2885 annexe ch. 6, 2012 6493 annexe 2 ch. 4]
-[^12]: Les mod. peuvent être consultées au RO 2020 5031.
+[^7]: Erratum du 22 janv. 2021 (RO 2021 27).
+[^8]: La norme SIA 261 peut être obtenue contre paiement auprès de la Société suisse des ingénieurs et des architectes (www.sia.ch> sia.shop > Collection des normes > Architecte > 261).
+[^9]: [RO 2003 5147, 2006 4705 ch. II 41, 2008 2887 art. 15, 2009 6667 annexe 36 ch. 7, 2011 5903, 2012 6493 annexe 2 ch. 3, 2015 195, 2018 641 ch. III]
+[^10]: [RO 2003 5161, 2012 449, 2015 3933]
+[^11]: [RO 2008 2887, 2015 195 annexe ch.2]
+[^12]: [RO 2003 5179, 2005 2885 annexe ch. 6, 2012 6493 annexe 2 ch. 4]
+[^13]: Les mod. peuvent être consultées au RO 2020 5031.

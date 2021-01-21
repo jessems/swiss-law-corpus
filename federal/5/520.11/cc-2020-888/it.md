@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Ordinanza sulla protezione civile (OPCi)"
 short: "OPCi"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210101-it-xml-1.xml"
+version: "2021-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210122/it/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210122-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla protezione civile
 
 (OPCi)
 
-dell’11 novembre 2020 (Stato 1° gennaio 2021)
+dell’11 novembre 2020 (Stato 22 gennaio 2021) (Stato 22 gennaio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -524,7 +524,7 @@ Gli interventi di pubblica utilità possono essere prestati quando:
 
 ###### Art. 52 Versamento di una parte dell’introito al fondo di compensazione dell’ordinamento delle indennità di perdita di guadagno
 
-<sup>1</sup> Se l’evento gli permette di conseguire un cospicuo introito, il richiedente è tenuto a versare una parte adeguata dello stesso al fondo di compensazione dell’ordinamento delle indennità di perdita di guadagno. Su relativa richiesta presenta il conteggio finale dell’evento all’UFPP.
+<sup>1</sup> Se l’evento gli permette di conseguire un cospicuo introito, il richiedente è tenuto a versare una parte adeguata dello stesso al fondo di compensazione dell’ordinamento delle indennità di perdita di guadagno. Su relativa richiesta presenta il conteggio finale dell’evento all’UFPP.[^7]
 
 <sup>2</sup> L’importo da versare corrisponde al massimo alla somma delle indennità di perdita di guadagno versate ai militi della protezione civile impiegati conformemente all’ordinamento delle indennità di perdita di guadagno.
 
@@ -865,7 +865,7 @@ L’UFPP approva il progetto se le seguenti condizioni sono soddisfatte:
 
 <sup>3</sup> Nel caso di eventi più rari con un periodo di ritorno fino a 1000 anni, i danni devono essere limitati al minimo grazie a misure architettoniche e organizzative.
 
-<sup>4</sup> Nell’eventualità di possibili danni causati da eventi dannosi, in particolare anche da pericoli naturali, i rifugi per beni culturali devono essere conformi allo stato attuale della tecnica e realizzati almeno nella classe di costruzione II secondo la norma SIA 261[^7].
+<sup>4</sup> Nell’eventualità di possibili danni causati da eventi dannosi, in particolare anche da pericoli naturali, i rifugi per beni culturali devono essere conformi allo stato attuale della tecnica e realizzati almeno nella classe di costruzione II secondo la norma SIA 261[^8].
 
 <sup>5</sup> L’involucro protettivo deve essere concepito per una durata d’utilizzo di almeno 100 anni.
 
@@ -1361,16 +1361,16 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 5 dicembre 2003[^8] sulla protezione civile;
-- 2. l’ordinanza del DDPS del 9 dicembre 2003[^9] sulle funzioni, i gradi e il soldo nella protezione civile;
-- 3. l’ordinanza del 6 giugno 2008[^10] sugli interventi di pubblica utilità della protezione civile;
-- 4. l’ordinanza del 5 dicembre 2003[^11] concernente l’apprezzamento medico dell’idoneità al servizio di protezione civile e all’idoneità a prestare servizio di protezione civile.
+- 1. l’ordinanza del 5 dicembre 2003[^9] sulla protezione civile;
+- 2. l’ordinanza del DDPS del 9 dicembre 2003[^10] sulle funzioni, i gradi e il soldo nella protezione civile;
+- 3. l’ordinanza del 6 giugno 2008[^11] sugli interventi di pubblica utilità della protezione civile;
+- 4. l’ordinanza del 5 dicembre 2003[^12] concernente l’apprezzamento medico dell’idoneità al servizio di protezione civile e all’idoneità a prestare servizio di protezione civile.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^12]
+...[^13]
 
 [^1]: RS 520.1
 [^2]: RS 511.12
@@ -1378,9 +1378,10 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^4]: RS 510.91
 [^5]: RS 510.911
 [^6]: RS 834.1
-[^7]: La Norma SIA 261 è disponibile a pagamento nel sito Internet della Società svizzera degli ingegneri e degli architetti (www.sia.ch> sia-shop > Normenwerk > Architekt > 261).
-[^8]: [RU 2003 5147, 2006 4705 n. II 41, 2008 2887 art. 15, 2009 6667 all. 36 n. 7, 2011 5903, 2012 6493 all. 2 n. 3, 2015 195, 2018 641 n. III]
-[^9]: [RU 2003 5161, 2012 449, 2015 3933]
-[^10]: [RU 2008 2887, 2015 195 all. n. 2]
-[^11]: [RU 2003 5179, 2005 2885 all. n. 6, 2012 6493 all. 2 n. 4]
-[^12]: Le mod. possono essere consultate alla RU 2020 5031.
+[^7]: La correzione del 22 gen. 2021 concerne soltanto il testo francese (RU 2021 27).
+[^8]: La Norma SIA 261 è disponibile a pagamento nel sito Internet della Società svizzera degli ingegneri e degli architetti (www.sia.ch> sia-shop > Normenwerk > Architekt > 261).
+[^9]: [RU 2003 5147, 2006 4705 n. II 41, 2008 2887 art. 15, 2009 6667 all. 36 n. 7, 2011 5903, 2012 6493 all. 2 n. 3, 2015 195, 2018 641 n. III]
+[^10]: [RU 2003 5161, 2012 449, 2015 3933]
+[^11]: [RU 2008 2887, 2015 195 all. n. 2]
+[^12]: [RU 2003 5179, 2005 2885 all. n. 6, 2012 6493 all. 2 n. 4]
+[^13]: Le mod. possono essere consultate alla RU 2020 5031.
