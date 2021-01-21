@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2020-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20200306/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20200306-it-xml-1.xml"
+version: "2021-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20210122/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20210122-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -33,7 +33,7 @@ Emendamenti adottati il 25 settembre 2015
 
 Entrata in vigore il 14 settembre 2017
 
-(Stato 6 marzo 2020)
+(Stato 22 gennaio 2021)
 
 *Preambolo*
 
@@ -743,7 +743,7 @@ Allegato 8
 - Il costruttore fornisce inoltre un’assistenza appropriata all’autorità di omologazione o al servizio tecnico.
 - L’accesso e l’assistenza offerti al servizio tecnico non esimono quest’ultimo dagli obblighi che gli incombono in materia di competenze del personale, pagamento dei diritti di licenza e rispetto della riservatezza.
 
-Campo d’applicazione dell’Accordo del 23 gennaio 2020
+Campo d’applicazione dell’Accordo del 22 gennaio 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -781,6 +781,7 @@ Campo d’applicazione dell’Accordo del 23 gennaio 2020
 | Norvegia | 3 febbraio | 1975 A | 4 aprile | 1975 |
 | Nuova Zelanda<sup>*</sup> | 27 novembre | 2001 A | 26 gennaio | 2002 |
 | Paesi Bassi | 30 giugno | 1960 | 29 agosto | 1960 |
+| Pakistan | 24 febbraio | 2020 A | 24 aprile | 2020 |
 | Polonia<sup>*</sup> | 12 gennaio | 1979 A | 13 marzo | 1979 |
 | Portogallo | 29 gennaio | 1980 A | 29 marzo | 1980 |
 | Regno Unito | 15 gennaio | 1963 A | 16 marzo | 1963 |
@@ -930,7 +931,7 @@ Prescrizioni uniformi relative:
 
 **I. all’omologazione dei motori ad accensione per compressione (motori Diesel) per quanto riguarda l’emissione di materie inquinanti l’aria visibili;**
 
-**II. all’omologazione dei veicoli a motore concernente l’installazione di un****mot****o****re****ad accensione per compressione (motore Diesel) di tipo omologato;**
+**II. all’omologazione dei veicoli a motore concernente l’installazione di un****motore****ad accensione per compressione (motore Diesel) di tipo omologato;**
 
 **III. all’omologazione dei veicoli a motore muniti di un motore ad accensione per compressione (motore Diesel) per quanto riguarda l’emissione di materie inquinanti dal motore (motori Diesel);**
 
@@ -1046,7 +1047,7 @@ Prescrizioni uniformi relative all’omologazione:
 
 **I. dei dispositivi per la protezione posteriore;**
 
-**II. dei veicoli concernente il montaggio di dispositivi per la protezione;****posteri****o****re****di tipo omologato;**
+**II. dei veicoli concernente il montaggio di dispositivi per la protezione;****posteriore****di tipo omologato;**
 
 **III. dei veicoli concernenti la loro protezione posteriore.**
 
@@ -1234,9 +1235,9 @@ Applicato dalla Svizzera dal 23 giugno 1998
 
 Condizioni unitarie per l’omologazione di:
 
-**I. parti di costruzione speciali per veicoli a motore nel cui sistema di****propulsi****o****ne viene impiegato gas naturale compresso (GNC);**
+**I. parti di costruzione speciali per veicoli a motore nel cui sistema di****propulsione viene impiegato gas naturale compresso (GNC);**
 
-**II. veicoli comprendenti l’installazione di parti di costruzione speciali di un****tipo omologato per l’impiego di gas naturale compresso (GNC) nel suo sistema di pr****o****pulsione.**
+**II. veicoli comprendenti l’installazione di parti di costruzione speciali di un****tipo omologato per l’impiego di gas naturale compresso (GNC) nel suo sistema di propulsione.**
 
 Applicato dalla Svizzera dal 28 dicembre 2000
 
@@ -1266,7 +1267,7 @@ Prescrizioni uniformi concernenti l’approvazione:
 
 **II. della sostituzione di volante equipaggiato con un airbag di tipo omologato;**
 
-**III. della sostituzione di un sistema airbag diverso da quello installato sul****vola****n****te****.**
+**III. della sostituzione di un sistema airbag diverso da quello installato sul****volante****.**
 
 Applicato dalla Svizzera dal 1° febbraio 2003
 
@@ -1274,9 +1275,9 @@ Applicato dalla Svizzera dal 1° febbraio 2003
 
 Prescrizioni uniformi relative all’omologazione di:
 
-**I. impianti specifici di trasformazione a GPL (gas di petrolio****liquefatti) destin****a****ti ad essere installati su veicoli a motore per consentire l’utilizzo di GPL nel sistema di propulsione;**
+**I. impianti specifici di trasformazione a GPL (gas di petrolio****liquefatti) destinati ad essere installati su veicoli a motore per consentire l’utilizzo di GPL nel sistema di propulsione;**
 
-**II. impianti specifici di trasformazione a GNC (gas naturale compresso) dest****i****nati ad essere installati su veicoli a motore per consentire l’utilizzo di GNC nel sistema di propulsione.**
+**II. impianti specifici di trasformazione a GNC (gas naturale compresso) destinati ad essere installati su veicoli a motore per consentire l’utilizzo di GNC nel sistema di propulsione.**
 
 Applicato dalla Svizzera dal 30 ottobre 2003
 
@@ -1501,6 +1502,36 @@ Applicato dalla Svizzera dal 15 novembre 2019
 Prescrizioni uniformi per l’omologazione dei veicoli delle categorie M<sub>1</sub> e N<sub>1</sub> per quanto concerne il dispositivo avanzato di frenata d’emergenza (AEBS)
 
 Applicato dalla Svizzera dal 22 gennaio 2020
+
+# Regolamento n. 153 allegato all’accordo
+
+Disposizioni uniformi relative all’omologazione dei veicoli per quanto riguarda l’integrità dell’impianto di alimentazione e la sicurezza del motopropulsore elettrico in caso di tamponamento
+
+Applicato dalla Svizzera dal 22 gennaio 2021
+
+# Regolamento n. 154 allegato all’accordo
+
+Disposizioni uniformi relative all’omologazione delle autovetture e dei veicoli commerciali leggeri per quanto riguarda le emissioni di riferimento, <br>le emissioni di diossido di carbonio e il consumo di carburante e/o la misurazione del consumo di energia elettrica e dell’autonomia elettrica (WLTP)
+
+Applicato dalla Svizzera dal 22 gennaio 2021
+
+# Regolamento n. 155 allegato all’accordo
+
+Disposizioni uniformi relative all’omologazione dei veicoli per quanto riguarda la cibersicurezza e i sistemi di gestione della cibersicurezza
+
+Applicato dalla Svizzera dal 22 gennaio 2021
+
+# Regolamento n. 156 allegato all’accordo
+
+Disposizioni uniformi relative all’omologazione dei veicoli per quanto riguarda gli aggiornamenti del software e il relativo sistema di gestione
+
+Applicato dalla Svizzera dal 22 gennaio 2021
+
+# Regolamento n. 157 allegato all’accordo
+
+Disposizioni uniformi relative all’omologazione dei veicoli per quanto riguarda il sistema automatizzato di mantenimento della corsia
+
+Applicato dalla Svizzera dal 22 gennaio 2021
 
 [^1]: RU 2017 5085 RU 1973 1465
 [^2]: RU 1973 1468, 1978 518; FF 1972 II 205
