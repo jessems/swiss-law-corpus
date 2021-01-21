@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Verordnung vom 11. November 2020 über den Zivilschutz (Zivilschutzverordnung, ZSV)"
 short: "ZSV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210101-de-xml-1.xml"
+version: "2021-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210122/de/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210122-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Zivilschutz
 
 (Zivilschutzverordnung, ZSV)
 
-vom 11. November 2020 (Stand am 1. Januar 2021)
+vom 11. November 2020 (Stand am 22. Januar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -525,7 +525,7 @@ Der Kanton, in dem der Einsatz erfolgen soll, hat den Nachweis zu erbringen, das
 
 ###### Art. 52 Überweisung eines Gewinnanteils an den Ausgleichsfonds der Erwerbsersatzordnung
 
-<sup>1</sup> Erwirtschaftet der Gesuchsteller oder die Gesuchstellerin mit dem Anlass einen namhaften Gewinn, so ist er oder sie verpflichtet, dem Ausgleichsfonds der Erwerbsersatzordnung einen angemessenen Teil zu überweisen. Dem BABS ist auf Verlangen die Schlussabrechnung des Anlasses vorzulegen.
+<sup>1</sup> Erwirtschaftet der Gesuchsteller oder die Gesuchstellerin mit dem Anlass einen namhaften Gewinn, so ist er oder sie verpflichtet, dem Ausgleichsfonds der Erwerbsersatzordnung einen angemessenen Teil zu überweisen. Dem BABS ist auf Verlangen die Schlussabrechnung des Anlasses vorzulegen.[^7]
 
 <sup>2</sup> Der zu überweisende Betrag entspricht höchstens der Summe des nach der Erwerbsersatzordnung an die eingesetzten Schutzdienstpflichtigen ausbezahlten Erwerbsersatzes.
 
@@ -869,7 +869,7 @@ Das BABS genehmigt das Projekt, sofern die folgenden Voraussetzungen erfüllt si
 
 <sup>3</sup> Bei sehr seltenen Ereignissen mit einer Wiederkehrperiode von bis zu 1000 Jahren sind allfällige Schäden durch bauliche und organisatorische Massnahmen auf ein Minimum zu begrenzen.
 
-<sup>4</sup> Kulturgüterschutzräume müssen im Hinblick auf mögliche Einwirkungen, insbesondere auch durch Naturgefahren, dem aktuellen Stand der Technik entsprechen und mindestens in der Bauwerksklasse II nach der SIA-Norm 261[^7] errichtet werden.
+<sup>4</sup> Kulturgüterschutzräume müssen im Hinblick auf mögliche Einwirkungen, insbesondere auch durch Naturgefahren, dem aktuellen Stand der Technik entsprechen und mindestens in der Bauwerksklasse II nach der SIA-Norm 261[^8] errichtet werden.
 
 <sup>5</sup> Die Schutzhülle muss auf eine Nutzungsdauer von mindestens 100 Jahren ausgerichtet sein.
 
@@ -1363,16 +1363,16 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 5. Dezember 2003[^8] über den Zivilschutz;
-- 2. Verordnung des VBS vom 9. Dezember 2003[^9] über die Funktionen, die Grade und den Sold im Zivilschutz;
-- 3. Verordnung vom 6. Juni 2008[^10] über Einsätze des Zivilschutzes zugunsten der Gemeinschaft;
-- 4. Verordnung vom 5. Dezember 2003[^11] über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit.
+- 1. Verordnung vom 5. Dezember 2003[^9] über den Zivilschutz;
+- 2. Verordnung des VBS vom 9. Dezember 2003[^10] über die Funktionen, die Grade und den Sold im Zivilschutz;
+- 3. Verordnung vom 6. Juni 2008[^11] über Einsätze des Zivilschutzes zugunsten der Gemeinschaft;
+- 4. Verordnung vom 5. Dezember 2003[^12] über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^12]
+...[^13]
 
 [^1]: SR 520.1
 [^2]: SR 511.12
@@ -1380,9 +1380,10 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^4]: SR 510.91
 [^5]: SR 510.911
 [^6]: SR 834.1
-[^7]: Die SIA-Norm 261 kann im Internet beim Schweizerischen Ingenieur- und Architektenverein kostenpflichtig abgerufen werden (www.sia.ch> sia.shop > Normenwerk > Architekt > 261).
-[^8]: [AS 2003 5147, 2006 4705 Ziff. II 41, 2008 2887 Art. 15, 2009 6667 Anhang 36 Ziff. 7, 2011 5903, 2012 6493 Anhang 2 Ziff. 3, 2015 195, 2018 641 Ziff. III]
-[^9]: [AS 2003 5161, 2012 449, 2015 3933]
-[^10]: [AS 2008 2887, 2015 195 Anhang Ziff. 2]
-[^11]: [AS 2003 5179, 2005 2885 Anhang Ziff. 6, 2012 6493 Anhang 2 Ziff. 4]
-[^12]: Die Änderungen können unter AS 2020 5031 konsultiert werden.
+[^7]: Die Berichtigung vom 22. Jan. 2021 betrifft nur den französischen Text (AS 2021 27).
+[^8]: Die SIA-Norm 261 kann im Internet beim Schweizerischen Ingenieur- und Architektenverein kostenpflichtig abgerufen werden (www.sia.ch> sia.shop > Normenwerk > Architekt > 261).
+[^9]: [AS 2003 5147, 2006 4705 Ziff. II 41, 2008 2887 Art. 15, 2009 6667 Anhang 36 Ziff. 7, 2011 5903, 2012 6493 Anhang 2 Ziff. 3, 2015 195, 2018 641 Ziff. III]
+[^10]: [AS 2003 5161, 2012 449, 2015 3933]
+[^11]: [AS 2008 2887, 2015 195 Anhang Ziff. 2]
+[^12]: [AS 2003 5179, 2005 2885 Anhang Ziff. 6, 2012 6493 Anhang 2 Ziff. 4]
+[^13]: Die Änderungen können unter AS 2020 5031 konsultiert werden.
