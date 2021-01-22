@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210101-it-xml-1.xml"
+version: "2021-01-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210123/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210123-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente l’importazione, il transito e l’esportazion
 
 (OITE-PT-DFI)
 
-del 18 novembre 2015 (Stato 1° gennaio 2021)
+del 18 novembre 2015 (Stato 23 gennaio 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -146,7 +146,7 @@ Allegato 1
 | 46. Decisione 2008/636/CE | Decisione 2008/636/CE della Commissione, del 22 luglio 2008, che stabilisce l’elenco dei paesi terzi dai quali gli Stati membri autorizzano l’importazione di ovuli ed embrioni della specie suina, versione della GU L 206 del 2.8.2008, pag. 32. |
 | 47. ... |  |
 | 48. Decisione 2008/698/CE | Decisione 2008/698/CE della Commissione, dell’8 agosto 2008, relativa all’ammissione temporanea e alle importazioni nella Comunità di cavalli registrati in provenienza dal Sudafrica, versione della GU L 235 del 2.9.2008, pag. 16. |
-| 49. Regolamento (CE) n. 798/2008 | Regolamento (CE) n. 798/2008 della Commissione, dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro territori, zone o compartimenti da cui sono consentiti le importazioni e il transito nella Comunità di pollame e prodotti a base di pollame e che definisce le condizioni di certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2020/2205, GU L 438 del 28.12.2020, pag. 11. |
+| 49. Regolamento (CE) n. 798/2008 | Regolamento (CE) n. 798/2008 della Commissione, dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro territori, zone o compartimenti da cui sono consentiti le importazioni e il transito nella Comunità di pollame e prodotti a base di pollame e che definisce le condizioni di certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2021/24, GU L 11 del 14.1.2021, pag. 1. |
 | 50. ... |  |
 | 51. Decisione 2008/946/CE | Decisione 2008/946/CE della Commissione, del 12 dicembre 2008, recante modalità di applicazione della direttiva 2006/88/CE del Consiglio per quanto riguarda le prescrizioni in materia di quarantena degli animali d’acquacoltura, versione della GU L 337 del 16.12.2008, pag. 94. |
 | 52. Regolamento (CE) n. 1251/2008 | Regolamento (CE) n. 1251/2008 della Commissione, del 12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le certificazioni necessarie per l’immissione sul mercato e l’importazione nella Comunità di animali d’acquacoltura e i relativi prodotti e che stabilisce un elenco di specie vettrici, GU L 337 del 16.12.2008, pag. 41; modificato da ultimo dal regolamento di esecuzione (UE) 2020/2202, GU L 438 del 28.12.2020, pag. 1. |
