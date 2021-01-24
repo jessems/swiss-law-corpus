@@ -1,690 +1,414 @@
 ---
 jurisdiction: "NE"
 number: "461.301"
-title: "Règlement d'application de la loi sur la protection des biens culturels"
+title: "Règlement d’application de la loi sur la sauvegarde du patrimoine culturel"
 lang: "fr"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/58896/fr"
+version: "2021-01-25"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/461.301.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11144"
-format: "pdf"
+format: "portal-html"
 ---
 
-461.301
-30
-août
-1995
-
-Règlement d'application
-de la loi sur la protection des biens culturels
-
-Etat au
-er
-1 décembre 2014
-
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la protection des biens culturels, du 29 mars 19951);
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
-arrête:
-
-CHAPITRE PREMIER
-Généralités
-But
-
-Article premier Le présent règlement fixe les conditions d'application de la loi
-sur la protection des biens culturels, du 27 mars 1995 (ci-après: la loi).
-
-Champ
-d'application
-
-Art. 22) Peuvent être considérés comme biens culturels, au sens des articles
-2 et 3 de la loi, des éléments tels que:
-Sites archéologiques
-– sites d'habitat terrestres et subaquatiques, d'artisanat, sites à caractère
-religieux et funéraire, faunes et flores fossiles du Quaternaire;
-– abris-sous-roche et grottes, y compris l'esplanade située devant l'entrée;
-– embarcations et trouvailles isolées.
-Sites construits et environnement naturel direct
-– villes, bourgs, villages, hameaux;
-– installations artisanales, industrielles, minières ou hydrauliques, carrières,
-constructions et installations à caractère militaire, cavernes aménagées;
-– ponts, tunnels, gués et voies de communication.
-Immeubles bâtis, parties intégrantes et abords
-– bâtiments publics, châteaux;
-– maisons de maître, manoirs, maisons bourgeoises, villas, immeubles de
-rapport, bâtiments de culte et établissements à caractère religieux,
-bâtiments ruraux et dépendances, bâtiments artisanaux ou industriels,
-ruines, fontaines, bassins;
-– boiseries, revêtements de sol, plafonds, toiles peintes, tapisseries, papiers
-peints, peintures murales, vitraux, cheminées, poêles, portes et fenêtres,
-cages d'escalier, devantures, huisseries, ferblanteries ornementales,
-
-o
-
-FO 1995 N 67
-1)
-RSN 461.30
-2)
-er
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-
-1
-
-461.301
-œuvres et décorations fixes ou mobiles, peintes, sculptées, gravées ou
-façonnées selon toutes techniques.
-Parcs, jardins, vignes et grèves aménagées
-– mur de clôture de parc, de jardin, de pâturage, de vigne et de grève
-aménagée, de terrasse, constructions, dépendances, décorations et
-aménagements de parc, de jardin ou de rivage.
-Objets mobiliers
-– objets de culte, meubles, tableaux, pièces d'orfèvrerie, enseignes, outils,
-documents, collections archéologiques.
-Divers
-– toute construction ou installation ainsi que tout objet ou aménagement
-d'intérêt esthétique, historique, artistique ou scientifique.
-
-CHAPITRE 2
-Organes d'intervention et compétences
-Commission
-cantonale des
-biens culturels
-
-Art. 33) En plus des membres nommés par le Conseil d'Etat, le Département
-de la justice, de la sécurité et de la culture (ci-après: le département) désigne
-les fonctionnaires appelés à collaborer aux travaux de la commission, avec
-voix consultative.
-
-Sous-commissions Art. 4
-
-1
-
-Le département peut instituer des sous-commissions temporaires ou
-permanentes, pour l'accomplissement de tâches particulières, notamment pour
-la préparation d'avis de mise sous protection.
-2
-
-En principe les membres des sous-commissions appartiennent à la
-commission plénière.
-Fonctionnement
-
-Art. 54) Le département désigne le service ou l'office chargé du secrétariat de
-la commission et des sous-commissions.
-
-Office du
-patrimoine et de
-l'archéologie
-
-Art. 5a5) 1L'office du patrimoine et de l'archéologie (ci-après: l'OPAN) dispose
-de trois sections:
-– section Conservation du patrimoine;
-– section Archéologie; et
-– section Musée d'archéologie.
-2
-
-Le chef de l'OPAN est désigné parmi l'un des chefs de section.
-
-Section
-Conservation du
-patrimoine
-
-Art. 66) La section Conservation du patrimoine (ci-après: CP), dirigée par le
-conservateur cantonal du patrimoine:
-a) établit, en collaboration avec la section Archéologie (ci-après: le SAR), le
-recensement des biens culturels énoncés à l'article 12, lettre a, de la loi et
-rédige une brève documentation sur chaque objet.
-3)
-
-4)
-5)
-6)
-
-2
-
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-er
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-er
-Introduit par A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-er
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-
-461.301
-Ce recensement est notamment fondé sur:
-– abrogé;
-– le recensement architectural du canton de Neuchâtel (RACN) et les
-plans de site communaux;
-– la carte archéologique du canton;
-– l'inventaire fédéral des paysages, sites et monuments naturels
-d'importance nationale (IFP);
-– l'inventaire fédéral des sites construits à protéger en Suisse (ISOS);
-– abrogé;
-– l'inventaire des voies de communication historiques de la Suisse (IVS);
-– les monuments d'art et d'histoire du canton de Neuchâtel (MAH);
-– les maisons rurales du canton de Neuchâtel;
-– l'inventaire suisse d'architecture, 1850-1920 (INSA).
-b) met à l'inventaire les biens culturels qui peuvent faire l'objet d'une décision
-de protection, ou qui, situés hors zone à bâtir, sont reconnus dignes de
-protection au sens de l'article 24d de la loi fédérale sur l'aménagement du
-territoire (LAT)7), du 22 juin 1979.
-Cet inventaire est consultable par toute personne qui en fait la demande à
-l'OPAN;
-c) prend l'initiative de la procédure de mise sous protection de biens culturels
-en application des articles 21 à 29 de la loi;
-d) veille au respect des devoirs incombant aux propriétaires de biens culturels
-protégés;
-e) conseille les communes et les services intéressés de l'Etat en matière de
-protection des biens culturels;
-f) effectue des recherches scientifiques sur le patrimoine cantonal;
-g) assure les études historiques, les études archéologiques des élévations et
-les fouilles à l'intérieur et à l'extérieur des bâtiments, les sondages picturaux
-ainsi que les autres études préalablement à l'ouverture du chantier de
-restauration et au cours de celui-ci lorsque la valeur du bâtiment ou la
-nature des travaux le justifie.
-Ces études sont effectuées par les moyens de l'OPAN/CP, par assignation
-de mandats externes ou, éventuellement, avec l'appui de tiers;
-h) entretient une documentation sur le patrimoine culturel protégé en précisant
-la valeur culturelle de l'objet selon les règles fixées aux articles 7 et 9 ciaprès;
-i) met en valeur la documentation recueillie et la porte à la connaissance du
-public, en collaborant notamment avec les communes, les services
-intéressés de l'Etat et les organismes privés;
-j) assure l'information du public concernant la protection des biens culturels
-sur les modes et les techniques de conservation ainsi que de restauration
-des biens culturels;
-
-7)
-
-RS 700
-
-3
-
-461.301
-k) veille à ce que les auteurs de publications utilisant des documents de
-l'OPAN/CP en indiquent la source et en déposent un exemplaire à l'office.
-Echelle de valeur
-
-Art. 78) La valeur culturelle des objets mis sous protection correspond à trois
-catégories:
-– objets
-d'intérêt
-national:
-– objets
-d'intérêt
-régional:
-– objets
-d'intérêt
-local:
-
-Section
-Archéologie
-
-selon la liste édictée par la Confédération;
-objets en 1ère catégorie du RACN ne figurant pas sur la
-liste ci-dessus;
-objets en 2ème catégorie du RACN.
-
-Art. 89) La section Archéologie (ci-après: SA), dirigée par l'archéologue
-cantonal(e), assure la sauvegarde du patrimoine archéologique – terrestre et
-lacustre – du canton:
-a) en établissant, en collaboration avec la section CP, le recensement des
-biens culturels énoncés à l'article 12, lettre a, de la loi et en rédigeant une
-brève documentation sur chaque objet (carte archéologique);
-b) en intervenant sur le terrain (fouilles, prospections, mesures de protection),
-en cas de menaces de destruction des vestiges archéologiques, dues aux
-activités humaines ou à des dangers naturels;
-c) en valorisant le patrimoine, par l'élaboration et la diffusion des résultats
-auprès du public et des chercheurs.
-
-Echelle de valeur
-
-Art. 9 1Sont en tous cas considérées comme sites archéologiques les zones
-portées sur les plans d'aménagement du territoire.
-2
-
-Les sites archéologiques sont classés en quatre catégories:
-
-Mesures de
-protection
-
-– catégorie 1:
-
-sites protégés, assimilés à l'article 12, lettre b, de la loi et
-mis sous protection au sens des articles 21 à 29 de ladite
-loi;
-
-– catégorie 2:
-
-sites importants et dûment identifiés, assimilés à l'article
-12, lettre b, de la loi;
-
-– catégorie 3:
-
-sites mineurs, sites potentiels ou dont la nature n'a pas
-encore pu être clairement établie;
-
-– catégorie 4:
-
-sites non connus, généralement enfouis dans le sous-sol.
-
-Art. 1010) Les mesures suivantes sont prévues:
-1
-
-Pour les sites de la catégorie 1, les couches situées sous les niveaux
-usuellement labourés ne doivent pas être touchées. Des travaux tels que
-labours profonds, drainages ou pose de canalisation doivent être évités dans
-toute la mesure du possible. Ils doivent faire l'objet d'une annonce préalable à
-l'OPAN/SA.
-8)
-
-er
-
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-er
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-10)
-er
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-9)
-
-4
-
-461.301
-Si, par suite de cause majeure, le site est touché, ce dernier devra
-préalablement faire l'objet d'une fouille de sauvetage.
-2
-
-Pour les sites de la catégorie 2, la destruction ne peut être acceptée sans la
-mise en œuvre d'une fouille de sauvetage. Toute atteinte au sous-sol doit être
-préalablement acceptée et faire, si nécessaire, l'objet de sondages, voire d'une
-fouille de sauvetage.
-3
-
-Pour les sites de la catégorie 3, des sondages archéologiques préalables
-seront effectués avant leur destruction, en fonction de l'atteinte portée.
-Si nécessaire, une fouille de sauvetage correspondant à l'intérêt scientifique
-sera opérée.
-4
-
-Pour les sites de la catégorie 4, l'OPAN/SA précisera, en cas de découverte
-fortuite, celle des catégories 1 à 3 à laquelle les sites appartiennent et prendra
-toutes mesures utiles.
-Prospection
-archéologique
-
-Art. 11 La prospection archéologique est assimilée à une recherche
-archéologique au sens de l'article 31, alinéa 3, de la loi.
-
-Devoir
-d'information
-
-Art. 1211) Les autorités et les propriétaires qui entreprennent une étude
-préliminaire dans la perspective de réaliser des travaux sur des terrains
-classés dans les catégories 1 à 3 doivent en informer l'OPAN/SA.
-
-Mise à disposition
-du terrain
-
-Art. 13 Le propriétaire d'un terrain sur lequel est localisé un site des
-catégories 1 à 3 met à disposition le terrain à titre gratuit si des fouilles de
-sauvetage, prises en charge par le canton ou par des tiers, s'avèrent
-nécessaires.
-
-Section Musée
-d'archéologie
-
-Art. 1412) La section Musée d'archéologie (ci-après: le Laténium), dirigée par
-le directeur du Laténium, assure la conservation du patrimoine archéologique
-mobilier du canton de Neuchâtel et l'entretien de ses diverses collections
-scientifiques, documentaires et archivistiques. A cet effet, le musée est doté de
-dépôts adéquats et d'un laboratoire de conservation-restauration également
-mis au service des autres sections de l'OPAN.
-
-1
-
-2
-
-Le Laténium assure la promotion de l'archéologie au plan cantonal et
-suprarégional, sous toutes ses formes, notamment par le biais d'expositions,
-d'événements, de manifestations publiques et de publications savantes ou
-populaires.
-3
-
-Dans son exposition permanente et son dépôt visitable, le Laténium présente
-l'histoire de l'occupation du territoire régional, ainsi que les relations des
-sociétés humaines avec leur environnement naturel.
-4
-
-Dans ses expositions temporaires et ses manifestations publiques, le
-Laténium traite de thèmes variés contribuant à la mise en valeur du patrimoine
-cantonal et au rayonnement des recherches archéologiques conduites dans
-notre région, ou par des acteurs de notre région.
-5
-
-Le Laténium recueille le mobilier archéologique issu de fouilles cantonales,
-dès lors que les sections responsables CP et SA en ont achevé l'étude. Il peut
-
-11)
-12)
-
-er
-
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-er
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-
-5
-
-461.301
-recevoir ou acquérir des objets, des documents ou des collections utiles à la
-mise en valeur de l'archéologie et de l'histoire régionales.
-
-CHAPITRE 3
-Subventions au titre de la protection des monuments historiques
-Champ
-d'application
-
-Art. 1513) Sont visés les objets cités à l'article 4 de la loi à l'exclusion des
-fouilles archéologiques menées par l'OPAN.
-
-Conservation et
-Art. 1614)
-restauration de
-monuments
-1. Première phase: annonce des intentions
-historiques, de
-Les autorités communales et les propriétaires qui entreprennent une étude
-sites construits et
-d'objets classés ou
-préliminaire dans la perspective de réaliser des travaux visant à la
-mis à l'inventaire
-conservation ou à la restauration de monuments historiques, de sites
-
-construits et d'objets classés ou mis à l'inventaire, doivent en informer
-immédiatement l'OPAN/CP, même s'il s'agit de simples travaux d'entretien.
-Après examen et entrevue, l'OPAN/CP se prononce sur le bien-fondé des
-travaux envisagés et sur le principe d'admissibilité du programme à la
-subvention.
-2. Deuxième phase: avant-projet
-Le dossier d'avant-projet est adressé à l'OPAN/CP. Il comprend
-généralement:
-– abrogé;
-– les plans au 1:100, 1:50 ou 1:20, les relevés et les photographies de
-l'état existant;
-– les résultats des investigations éventuelles effectuées à l'instigation du
-propriétaire dans le cadre de l'élaboration de l'avant-projet;
-– les plans, schémas et esquisses de l'avant-projet;
-– un rapport descriptif;
-– un devis estimatif;
-pour les meubles:
-– les photographies du meuble dans son état existant;
-– la documentation détaillée sur la nature des travaux envisagés;
-– un devis estimatif.
-Le dossier d'avant-projet peut être transmis, pour examen et préavis, à la
-commission.
-Sur la base des documents remis et du rapport éventuel de la commission,
-le département se prononce sur l'avant-projet et invite la commune ou le
-propriétaire à lui adresser, avant le début des travaux, le dossier du projet.
-Durant la phase de l'avant-projet, l'OPAN/CP peut procéder à des
-investigations archéologiques, à des sondages picturaux et à des
-
-13)
-14)
-
-6
-
-er
-
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-er
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012 et A
-er
-du 12 novembre 2014 (RSN 720.1; FO 2014 N° 46) avec effet au 1 décembre 2014
-
-461.301
-recherches historiques en vue d'améliorer la connaissance du bâtiment si la
-valeur de l'objet et la nature des travaux le justifient.
-Les requérants doivent présenter les demandes de permis de construire
-conformément à la loi sur les constructions (LConstr.), du 25 mars 1996.
-3. Troisième phase: projet
-Le dossier du projet déposé au SPMS contient:
-– les plans détaillés;
-– les devis détaillés et le tableau récapitulatif des devis classés selon les
-normes du code des frais de construction (CFC);
-– une fiche de renseignements précisant la date de mise en chantier et la
-durée prévisible des travaux.
-Si cela s'avère nécessaire, l'OPAN/CP peut demander un complément
-d'information pour l'appréciation du projet.
-Lors de travaux de peu d'importance, l'OPAN/CP peut autoriser le
-propriétaire à déposer un projet sans passer par la phase de l'avant-projet.
-Conditions
-particulières
-d'octroi d'une
-subvention
-
-Art. 1715) L'octroi d'une subvention est assorti des conditions suivantes:
-a) le requérant doit observer les directives de l'OPAN/CP relatives à
-l'exécution des travaux de conservation;
-b) le requérant peut être tenu de mandater un architecte pour la direction des
-travaux si la nature et l'ampleur de ceux-ci le justifient;
-c) durant les travaux et après leur achèvement, les personnes désignées au
-titre d'experts doivent pouvoir procéder aux contrôles et aux examens jugés
-nécessaires;
-d) le requérant doit remettre à l'OPAN/CP une documentation sur les travaux
-de restauration du bien culturel.
-
-Subvention
-provisoire
-
-Art. 1816) Sur la base du projet qui est soumis, le montant de la subvention
-provisoire est fixé conformément aux articles 21 et 25 du présent règlement.
-
-Subvention
-provisoire
-complémentaire
-
-Art. 19 Les frais supplémentaires découlant de découvertes importantes en
-cours de chantier peuvent faire l'objet d'une subvention provisoire
-complémentaire pour autant qu'un dossier de devis réactualisés soit déposé
-immédiatement au département.
-
-Subvention
-définitive
-
-Art. 2017) 1Après l'achèvement des travaux, le décompte final, avec pièces
-justificatives, doit être adressé à l'OPAN/CP qui détermine le montant de la
-subvention définitive. La décision est prise conformément à l'article 25 du
-présent règlement.
-2
-
-La subvention fixée d'après les devis reste inchangée si la dépense effective
-dépasse le montant des devis approuvés; elle est réduite et calculée d'après la
-dépense effective si celle-ci est inférieure aux devis.
-
-15)
-
-er
-
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-er
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-17)
-er
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-16)
-
-7
-
-461.301
-3
-
-Les augmentations liées à l'évolution de l'indice des prix à la construction pour
-l'Espace Mittelland sont prises en considération.
-Subvention
-cantonale
-
-Art. 2118) 1L'Etat verse des subventions aux communes et aux propriétaires
-pour la conservation et la restauration des monuments historiques, des sites
-construits et des objets mis sous protection.
-2
-
-Le taux de la subvention cantonale est fixé en fonction de la définition des
-valeurs attribuées aux bâtiments et aux objets, selon l'article 7 du présent
-règlement.
-Subvention
-cantonale
-
-Catégorie a:
-
-objets d'intérêt national ....................................
-
-20%
-
-Catégorie b:
-
-objets d'intérêt régional ....................................
-
-15%
-
-Catégorie c:
-
-objets d'intérêt local..........................................
-
-10%
-
-3
-
-Une subvention supplémentaire dont le montant additionné à celui alloué sur
-la base du deuxième alinéa ne dépasse pas le taux maximum de 25% peut
-être attribuée pour des travaux de conservation-restauration particulièrement
-délicats, concernant en particulier des décors et œuvres d'art mis sous
-protection.
-Sites UNESCO
-
-Art. 21a19) 1L'Etat, par l'OPAN, veille à la sauvegarde des sites inscrits par
-l'UNESCO sur la liste du patrimoine mondial.
-2
-
-Il peut accorder un appui financier, scientifique ou logistique à des actions
-répondant à ce but.
-Autres formes
-d'appuis
-
-Art. 22 1Le département peut accorder ponctuellement un appui, financier,
-scientifique ou logistique, à des personnes physiques ou à des personnes
-morales pour la réalisation d'études, de publication ou d'autres projets
-favorisant la connaissance et le respect des biens culturels.
-2
-
-Le projet en cause doit être jugé important et digne d'intérêt pour le patrimoine
-culturel du canton.
-Cas particuliers
-
-Art. 23 Cas échéant, le Conseil d'Etat se prononce sur les demandes d'aide
-financière non prévues par le présent règlement.
-
-Base de
-subventionnement
-
-Art. 24 1La base de subventionnement est déterminée par le département qui
-tient compte des travaux indispensables et appropriés à la conservation.
-2
-
-Le département arrête la liste des travaux entrant en considération pour la
-fixation de la base de subventionnement.
-Autorité
-compétente pour
-la décision
-
-Art. 25 1Les décisions en matière de subventions cantonales au titre de la
-conservation et de la restauration des monuments historiques, des sites
-construits et des objets classés relèvent de la compétence du Conseil d'Etat.
-2
-
-Les subventions ne dépassant pas 5.000 francs sont de la compétence du
-département.
-18)
-19)
-
-8
-
-er
-
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-er
-Introduit par A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-
-461.301
-Modalités de
-paiement
-
-Art. 2620) Les subventions accordées aux communes et aux propriétaires
-privés peuvent être versées en plusieurs annuités, dans le cadre des crédits
-budgétaires disponibles.
-
-Versement
-d'acomptes
-
-Art. 2721) 1Des acomptes peuvent être versés dans le cadre des crédits
-budgétaires disponibles.
-2
-
-Le montant de l'acompte est fixé en fonction de l'état d'avancement des
-travaux. La somme versée ne peut dépasser le 80% de la subvention
-provisoire.
-
-CHAPITRE 4
-Dispositions finales
-Sanctions
-
-Art. 28 Toute inobservation du présent règlement peut entraîner la
-suppression ou la réduction des subventions cantonales voire, le cas échéant,
-l'obligation de restituer tout ou partie de celles-ci.
-
-Abrogation
-
-Art. 29 Le présent règlement abroge le règlement d'exécution de la loi sur la
-protection des monuments et des sites, du 5 janvier 196522), et l'arrêté
-concernant les conditions d'octroi des subventions cantonales au titre de la
-protection des monuments historiques et des sites construits, du 22 décembre
-199323).
-
-Modification
-
-Art. 30 Sont modifiés les premier et deuxième paragraphes du préambule de
-l'arrêté du Conseil d'Etat, du 25 mai 199424), concernant les conditions d'octroi
-des subventions cantonales au titre de la conservation et de la restauration
-des objets figurant aux inventaires et pour l'établissement du recensement
-architectural du canton de Neuchâtel, qui deviennent:
-"vu la loi sur la protection des biens culturels, du 29 mars 1995;
-vu le règlement d'application de la loi sur la protection des biens
-culturels, du 30 août 1995".
-
-Entrée en vigueur,
-publication
-
-Art. 31 1Le département est chargé de l'application du présent règlement qui
-entre en vigueur le 1er septembre 1995.
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-20)
-
-er
-
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-er
-Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
-22)
-RLN III 515
-23)
-FO 1993 N° 101
-24)
-RSN 461.301.2
-21)
-
-9
+25 janvier 2021
+
+Règlement d’application de la loi sur la sauvegarde du patrimoine culturel (RLSPC)
+
+[^1]
+
+État au 25 janvier 2021
+
+Le Conseil d’État de la République et Canton de Neuchâtel,
+
+vu la loi sur la sauvegarde du patrimoine culturel, du 4 septembre 2018[^2];
+
+sur la proposition du conseiller d'État, chef du Département de la justice, de la sécurité et de la culture,
+
+arrête :
+
+# chapitre PREMIER Dispositions générales
+
+###### Article premier But et compétences
+
+<sup>1</sup> Le présent règlement fixe les conditions d'application de la loi sur la sauvegarde du patrimoine culturel (LSPC), du 4 septembre 2018 (ci-après : la loi).
+
+<sup>2</sup> Le département en charge de la culture (ci-après : le département) propose, coordonne et met en œuvre les mesures nécessaires pour assurer la sauvegarde du patrimoine culturel dans le canton.
+
+<sup>3</sup> Le service de la culture (ci-après : le service), en particulier par l’office du patrimoine et de l’archéologie et l’office des archives de l’État, est l’organe d’exécution de la loi sur la sauvegarde du patrimoine culturel.
+
+###### Art. 2 Champ d'application : – a) biens culturels
+
+Peuvent notamment être considérés comme biens culturels protégés au sens de l’article 4 de la loi :
+
+- a) les sites construits et leur environnement naturel direct
+  - 1. les villes, bourgs, villages, hameaux, ou parties de ceux-ci ;
+  - 2. les installations agricoles, artisanales, industrielles, minières ou hydrauliques, carrières, installations à caractère militaire, grottes aménagées ;
+  - 3. les voies de communication, ponts, tunnels, gués.
+- b) les immeubles bâtis, leurs parties intégrantes et leurs abords
+  - 1. les immeubles bâtis tels que : bâtiments publics, châteaux, maisons de maître, maisons bourgeoises ou ouvrières, villas, logements collectifs, lieux de culte, ateliers, bâtiments ruraux, artisanaux, industriels, militaires, de bureaux, à usage culturel, hospitalier, touristique ou sportif, ruines, édicules, fontaines, bornes ;
+  - 2. les parties intégrantes telles que : boiseries, revêtements de sol, plafonds, toiles peintes, tapisseries, papiers peints, peintures murales, vitraux, cheminées, poêles, portes et fenêtres, cages d'escalier, devantures, stucs, enseignes, huisseries, ferblanteries ornementales, œuvres et décors fixes ou mobiles façonnés selon toutes techniques ;
+- c) les parcs et jardins
+  - Les parcs et jardins, murs de clôture de parc, de jardin, de pierres sèches, de vigne, de terrasse, constructions, dépendances, pavillons, grilles et portails, aménagements et décorations de parc, de jardin ou de rivage ;
+- d) les sites archéologiques
+  - les sites en milieu terrestre ou humide, ainsi que leur environnement, tels que : sites d’habitat, artisanaux, agricoles, à caractère religieux, funéraire ou militaire, voies de communication, abris sous roche, grottes, épaves, lieux de trouvailles isolées, gisements de faune et flore fossiles du Quaternaire ;
+- e) les collections archéologiques et curiosités naturelles
+  - les artefacts, vestiges matériels de toutes natures, prélèvements, échantillons et documents scientifiques constituant une source de connaissances sur l’histoire du territoire neuchâtelois et de son occupation ;
+- f) les objets mobiliers
+  - les objets revêtant un intérêt patrimonial ou historique exceptionnel figurant dans un édifice historique, tels que : meubles, œuvres d’art, instruments, outils, machines, objets et mobilier de culte, pièces du patrimoine horloger, documents et autres artefacts ;
+- g) les collections muséales
+  - Les objets ou ensemble d’objets appartenant à une institution muséale et d’un intérêt exceptionnel en lien avec l’histoire neuchâteloise (Neocomensia), tels que : meubles, œuvres d’art, instruments, outils, machines, objets et mobilier de culte, pièces du patrimoine horloger, documents et autres artefacts ;
+- h) les biens sériels
+  - les biens d’une valeur pouvant être jugée individuellement secondaire mais formant un ensemble bâti ou paysager de grande valeur patrimoniale, tels que décors architecturaux intérieurs ou extérieurs de toutes natures, aménagements viticoles et murs de pierres sèches.
+
+###### Art. 3 b) fonds documentaires
+
+On entend ci-après par fonds documentaires, les fonds reconnus d’intérêt cantonal par arrêté du Conseil d’État.
+
+###### Art. 4 c) patrimoine immatériel
+
+Le patrimoine immatériel est constitué des traditions vivantes reconnues par la Confédération ou le Canton.
+
+# Chapitre 2 Organisation
+
+###### Art. 5 Office du patrimoine et de l'archéologie
+
+L'office du patrimoine et de l'archéologie (ci-après : OPAN) est composé de trois sections :
+
+- a) section Conservation du patrimoine (ci-après : OPAN/CP) ;
+- b) section Archéologie (ci-après : OPAN/SA) ;
+- c) section Laténium, Parc et Musée d'archéologie (ci-après : Laténium).
+
+###### Art. 6 a) section Conservation du patrimoine
+
+<sup>1</sup> L’OPAN/CP, dirigée par la conservatrice ou le conservateur cantonal-e du patrimoine, assure la sauvegarde du patrimoine mobilier ou immobilier, et du patrimoine immatériel, à l’exception des tâches assurées par l’OPAN/SA et le Laténium.
+
+<sup>2</sup> Elle gère et adapte le recensement architectural du Canton de Neuchâtel (RACN) énoncé aux articles 15 à 22 de la loi, en se fondant notamment sur :
+
+- a) l'Inventaire fédéral des paysages, sites et monuments naturels d'importance nationale (IFP) ;
+- b) l'Inventaire fédéral des sites construits à protéger en Suisse (ISOS) ;
+- c) l’Inventaire suisse des biens culturels d’importance nationale ;
+- d) l'Inventaire des voies de communication historiques de la Suisse (IVS) ;
+- e) l’Inventaire fédéral des constructions militaires en Suisse (HOBIM) ;
+- f) l’Inventaire des constructions fédérales (ICF) ;
+- g) les Monuments d'art et d'histoire du Canton de Neuchâtel (MAH) ;
+- h) l'Inventaire suisse d'architecture 1850-1920 (INSA) ;
+- i) l’Étude des maisons rurales du Canton de Neuchâtel.
+
+<sup>3</sup> Elle assure la procédure de mise sous protection de biens culturels au sens des articles 28 à 37 de la loi.
+
+<sup>4</sup> Elle veille au respect des devoirs incombant aux propriétaires de biens protégés.
+
+<sup>5</sup> Elle conseille les communes et les services concernés de l'État en matière de sauvegarde du patrimoine.
+
+<sup>6</sup> Elle assure ou coordonne des études historiques et d’archéologie du bâti, ainsi que d’autres études patrimoniales préalablement à l’ouverture du chantier de restauration et au cours de celui-ci lorsque la valeur du bien culturel ou la nature des travaux ou des découvertes le justifie.
+
+<sup>7</sup> Elle constitue et tient à jour une documentation sur le patrimoine culturel protégé et assure l'information du public concernant les biens culturels, en collaborant notamment avec les communes, les services concernés de l'État et les organismes privés.
+
+###### Art. 7 b) section Archéologie
+
+<sup>1</sup> L’OPAN/SA, dirigée par l'archéologue cantonal-e, assure la sauvegarde du patrimoine archéologique du Canton, soit les biens culturels au sens de l’article 4, alinéa 2, lettres *d* et *e* de la loi*.*
+
+<sup>2</sup> Elle gère le risque archéologique au moyen de la carte archéologique, soit le recensement et la documentation des biens culturels.
+
+<sup>3</sup> Elle met en œuvre les mesures nécessaires à la sauvegarde des biens culturels, menacés de destructions dues aux activités humaines, en particulier par des projets de construction ou d’aménagement du territoire, ou à des facteurs naturels tels que ceux induits par les changements climatiques.
+
+<sup>4</sup> Elle réalise un diagnostic des terrains concernés, notamment sous forme de prospections et de sondages et sur cette base, elle applique les mesures conservatoires nécessaires à la sauvegarde des biens culturels.
+
+<sup>5</sup> En outre, elle :
+
+- a) gère la procédure de mise sous protection de biens culturels en application des articles 28 à 37 de la loi ;
+- b) propose des mesures d’adaptation des projets de manière à préserver les biens culturels menacés ;
+- c) prend des mesures de conservation en cas de dégradations naturelles ;
+- d) entreprend une opération de fouille de sauvetage, si aucune des alternatives évoquées ci-dessus ne permet d’éviter de porter atteinte aux biens culturels concernés.
+
+<sup>6</sup> Elle assure la valorisation du patrimoine archéologique cantonal, notamment en effectuant des recherches scientifiques, et le porte à la connaissance de la collectivité et des milieux intéressés.
+
+###### Art. 8 c) section Laténium, Parc et Musée d'archéologie
+
+<sup>1</sup> Le Laténium, dirigé par sa directrice ou son directeur, assure la conservation et la restauration des collections archéologiques cantonales et l'entretien de ses diverses collections scientifiques, documentaires et archivistiques.
+
+<sup>2</sup> Le Laténium assure la promotion de l'archéologie au plan cantonal et suprarégional, sous toutes ses formes, notamment par le biais d'expositions, d'événements, de manifestations publiques et de publications savantes ou populaires.
+
+<sup>3</sup> Dans son exposition permanente et son dépôt visitable, le Laténium présente l'histoire de l'occupation du territoire régional, ainsi que les relations des sociétés humaines avec leur environnement naturel.
+
+<sup>4</sup> Dans ses expositions temporaires et ses manifestations publiques, le Laténium traite de thèmes variés contribuant à la mise en valeur du patrimoine cantonal et au rayonnement des recherches archéologiques conduites dans la région, ou par des acteurs de la région.
+
+<sup>5</sup> Le Laténium recueille le mobilier archéologique issu de fouilles cantonales, dès lors que l’OPAN/SA et l’OPAN/CP en ont achevé l'étude. Il peut recevoir ou acquérir des objets, des documents ou des collections utiles à la mise en valeur de l'archéologie et de l'histoire régionales.
+
+###### Art. 9 Sous-commission du Laténium
+
+<sup>1</sup> Le Conseil d'État nomme, au début de chaque période administrative, une sous-commission consultative du Laténium, chargée de se prononcer sur les questions relatives au bâtiment et à l’entretien du parc archéologique, ainsi qu’à la gestion courante du Laténium.
+
+<sup>2</sup> Présidée par le ou la chef-fe du service, elle comprend 5 à 8 membres, parmi lesquels la directrice ou le directeur du Laténium et le ou la chef-fe du service des bâtiments.
+
+###### Art. 10 Commission cantonale des fonds documentaires
+
+<sup>1</sup> La Commission cantonale des fonds documentaires se compose des représentant-e-s des centres de compétence et d'expert-e-s reconnu-e-s par arrêté du Conseil d'État au début de chaque législature. Elle se réunit en principe deux fois par année.
+
+<sup>2</sup> La Commission cantonale des fonds documentaires promeut le travail en réseau auprès des institutions en charge de fonds documentaires.
+
+<sup>3</sup> Quatre centres de compétence sont reconnus par le Conseil d’État :
+
+- a) Office des archives de l'État : archivage numérique ;
+- b) Bibliothèque publique et universitaire de Neuchâtel : sauvegarde des imprimés ;
+- c) Bibliothèque de la Ville de La Chaux-de-Fonds : archivage audiovisuel ;
+- d) Association des Archives de la Vie Ordinaire : sauvegarde des archives de témoins ordinaires de l’histoire neuchâteloise.
+
+<sup>4</sup> D'autres centres de compétence peuvent être désignés sur la base d'un préavis de la Commission des fonds documentaires.
+
+# CHAPITRE 3 Travaux sur des biens culturels mis sous protection
+
+###### Art. 11 Obligation d’annoncer les projets d’intervention
+
+<sup>1</sup> Conformément à l’article 33 de la loi, toute intervention visant à la conservation, à la restauration ou à la transformation de biens culturels mis sous protection est soumise à autorisation, même s'il s'agit de simples travaux d'entretien.
+
+<sup>2</sup> Les propriétaires ou les autorités communales, cantonales et fédérales qui envisagent une intervention sur un bien culturel protégé doivent prendre contact avec l'OPAN/CP pour obtenir son préavis avant de déposer toute autre demande d’autorisation.
+
+<sup>3</sup> Les autorités qui envisagent un plan d’affectation doivent prendre contact avec l’OPAN/CP préalablement à l’établissement de celui-ci.
+
+###### Art. 12 Dossier d’avant-projet
+
+<sup>1</sup> L’OPAN/CP peut demander le dépôt d’un dossier d'avant-projet qui comprend généralement :
+
+pour les biens culturels immobiliers :
+
+- a) les plans, les relevés et les photographies de l'état existant ;
+- b) les résultats des investigations éventuelles effectuées à l'initiative de la ou du propriétaire dans le cadre de l'élaboration de l'avant-projet ;
+  - c) les plans ou esquisses de l'avant-projet ;
+  - d) un rapport descriptif.
+
+pour les biens culturels mobiliers :
+
+- a) les photographies de l’objet dans son état existant ;
+- b) la documentation détaillée sur l’histoire et l’intérêt patrimonial de l’objet ainsi que la nature des interventions envisagées.
+
+<sup>2</sup> Le dossier d'avant-projet peut être transmis, pour préavis, à la commission des biens culturels.
+
+<sup>3</sup> Durant la phase de l'avant-projet, l'OPAN/CP peut procéder ou faire procéder à des investigations archéologiques, à des sondages picturaux et à des recherches historiques ou techniques en vue d'améliorer la connaissance du bien culturel immobilier ou mobilier si la valeur de celui-ci et la nature des travaux le justifient.
+
+###### Art. 13 Préavis et décision
+
+<sup>1</sup> L’OPAN/CP transmet son préavis à la ou au propriétaire ou à l’autorité concernée.
+
+<sup>2</sup> Si le préavis est négatif, l’OPAN/CP informe la ou le propriétaire qu’elle-il peut requérir une décision du département.
+
+<sup>3</sup> L’autorisation prévue à l’article 33 de la loi est délivrée par le département.
+
+###### Art. 14 Coordination des procédures
+
+<sup>1</sup> Si l’intervention doit faire l’objet d’un plan d’affectation, l’OPAN/CP rend son préavis au plus tard dans le cadre de la procédure d’adoption de ce plan.
+
+<sup>2</sup> Si l’intervention est soumise à permis de construire, l’OPAN/CP transmet l’avant-projet au service de l’aménagement du territoire (ci-après : SCAT), qui consulte si nécessaire les autres services concernés dans le cadre d’une préconsultation au sens de la législation sur les constructions. L’OPAN/CP et le SCAT se coordonnent pour transmettre un préavis à la ou au propriétaire ou à l’autorité envisageant l’intervention.
+
+<sup>3</sup> La décision du département intervient selon les procédures prévues par la législation sur l’aménagement du territoire et sur les constructions.
+
+# CHAPITRE 4 Mesures relatives à la sauvegarde du patrimoine archéologique
+
+###### Art. 15 Périmètre archéologique
+
+<sup>1</sup> Sont considérés comme périmètres archéologiques ceux recensés dans la carte archéologique.
+
+<sup>2</sup> Les périmètres archéologiques sont classés en trois catégories :
+
+| catégorie 1 : | sites sous protection au sens des articles 28 à 37 de la loi ; |
+|---|---|
+| catégorie 2 : | sites d’importance nationale et régionale ; |
+| catégorie 3 : | sites d’importance locale et sites dont la nature n'a pas encore pu être clairement identifiée. |
+
+<sup>3</sup> Les périmètres archéologiques figurent sur le Géoportail cantonal.
+
+###### Art. 16 Obligation d’annoncer les projets d’intervention
+
+<sup>1</sup> Conformément à l’article 23, alinéa 2 de la loi, tous les travaux dans le sol ou sous les eaux en périmètre archéologique doivent faire l'objet d'une autorisation.
+
+<sup>2</sup> Les propriétaires ou les autorités communales, cantonales et fédérales qui envisagent une telle intervention doivent prendre contact avec l’OPAN/SA pour obtenir son préavis avant de déposer toute autre demande d’autorisation.
+
+<sup>3</sup> Les autorités qui envisagent un plan d’affectation doivent prendre contact avec l’OPAN/SA préalablement à l’établissement de celui-ci.
+
+###### Art. 17 Diagnostic
+
+<sup>1</sup> Suite à l’annonce, l’OPAN/SA détermine si des opérations sur le terrain sont nécessaires à l’élaboration d’un diagnostic des biens-fonds concernés ; le cas échéant, elle les planifie avec les propriétaires ou les autorités concernées.
+
+<sup>2</sup> L’OPAN/SA établit un devis des frais d’établissement du diagnostic, qui est soumis à la ou au requérant-e et doit être accepté par celle-ci ou celui-ci préalablement à toute opération sur le terrain. Lorsque l’ampleur et la nature des découvertes l’exigent, le devis peut être révisé moyennant acceptation préalable du requérant.
+
+<sup>3</sup> L’OPAN/SA peut demander le dépôt d’un dossier d'avant-projet, qui indique au minimum l’implantation des constructions projetées.
+
+###### Art. 18 Préavis et décision
+
+<sup>1</sup> Sur la base du diagnostic, l’OPAN/SA établit son préavis dans lequel elle propose des mesures de conservation *in situ* de la substance archéologique ou la fouille préalable du terrain. Elle le transmet à la ou au propriétaire ou à l’autorité concernée avec son rapport de diagnostic.
+
+<sup>2</sup> Si le préavis est négatif, l’OPAN/SA informe les intéressé-e-s qu’ils ou elles peuvent requérir une décision du département.
+
+<sup>3</sup> L’autorisation prévue à l’article 23, alinéa 2 de la loi est délivrée par le département. Elle fixe si nécessaire les mesures conservatoires ainsi que les frais, leur répartition et les modalités des interventions archéologiques.
+
+<sup>4</sup> Si l’établissement du diagnostic a donné lieu à des frais, le département rend une décision fixant ces derniers et leur répartition, quelle que soit l’issue du projet.
+
+###### Art. 19 Coordination des procédures
+
+<sup>1</sup> Si le projet d’’intervention doit faire l’objet d’un plan d’affectation, l’OPAN/SA rend son préavis au plus tard dans le cadre de la procédure d’adoption de ce plan.
+
+<sup>2</sup> Si le projet d’intervention est soumis à permis de construire, l’OPAN/SA transmet le dossier d’avant-projet au SCAT, qui consulte si nécessaire les autres services concernés dans le cadre d’une préconsultation au sens de la législation sur les constructions. L’OPAN/SA et le SCAT se coordonnent pour transmettre un préavis à la ou au propriétaire ou à l’autorité envisageant l’intervention.
+
+<sup>3</sup> La décision du département intervient selon les procédures prévues par la législation sur l’aménagement du territoire et sur les constructions.
+
+###### Art. 20 Travaux et découvertes hors périmètre archéologique
+
+<sup>1</sup> Hors périmètre archéologique, l’OPAN/SA peut procéder à des prospections, sondages ou fouilles archéologiques, si des travaux sont susceptibles de livrer des biens culturels au sens de l’article, 2 lettres *d* et *e*.
+
+<sup>2</sup> En cas de découverte archéologique, l’OPAN/SA adapte la carte archéologique en attribuant une catégorie au périmètre concerné.
+
+<sup>3</sup> L’OPAN/SA communique les modifications aux communes et services cantonaux concernés et les données du Géoportail sont adaptées en conséquence.
+
+###### Art. 21 Mise à disposition du terrain
+
+<sup>1</sup> Le droit de visite prévu par la loi est exercé par le personnel de l’OPAN/SA et s’applique aux biens-fonds propriété de l’État, des communes ou des particuliers, y compris aux travaux susceptibles de livrer des biens culturels
+
+<sup>2</sup> Le propriétaire d'un terrain le met à disposition à titre gratuit si des prospections, des sondages de diagnostic ou des fouilles de sauvetage s'avèrent nécessaires.
+
+###### Art. 22 Fouilles et prospections archéologiques de tiers
+
+<sup>1</sup> L’OPAN/SA fixe par contrat les modalités des recherches et prospections archéologiques qu’elle autorise des tiers à entreprendre.
+
+<sup>2</sup> L’autorisation ne confère aucun droit sur la documentation et les objets découverts, qui doivent être impérativement remis à l’OPAN/SA.
+
+<sup>3</sup> Il n’existe aucun droit à recevoir une autorisation de prospection.
+
+###### Art. 23 Participation financière de tiers
+
+<sup>1</sup> Les prestations de l’OPAN à charge totale ou partielle de tiers selon l’article 47, alinéas 2 à 7 de la loi comprennent notamment le pilotage des opérations archéologiques, la surveillance des terrassements et excavations, le dégagement, la documentation et les analyses des vestiges archéologiques et des strates sédimentaires.
+
+<sup>2</sup> La tarification des prestations de l’OPAN est fixée par arrêté du Conseil d’État.
+
+<sup>3</sup> Sont également à la charge totale ou partielle de tiers les frais externes, tels que transport et usage d’engins de chantier, analyses et expertises externes nécessaires aux travaux archéologiques et à la remise en état du terrain.
+
+# CHAPITRE 5 Subventions
+
+###### Art. 24 Aides financières
+
+Les subventions au titre du patrimoine culturel sont des aides financières au sens de la loi sur les subventions du 1<sup>er</sup> février 1999[^3].
+
+###### Art. 25 Autorité compétente pour la décision
+
+<sup>1</sup> L’octroi de subventions dépassant 20'000 francs relève de la compétence du Conseil d'État.
+
+<sup>2</sup> Les subventions inférieures ou égales à 20’000 francs sont de la compétence du département.
+
+###### Art. 26 Liste des travaux subventionnables
+
+Le département fixe la liste des travaux qui peuvent faire l’objet d’une subvention.
+
+###### Art. 27 Patrimoine bâti – a) principes
+
+<sup>1</sup> Sur la base du projet et des devis soumis, le montant de la subvention provisoire est fixé conformément aux articles 24, 25, 27 et 28.
+
+<sup>2</sup> Les frais supplémentaires découlant de découvertes importantes en cours de chantier peuvent faire l'objet d'une subvention provisoire complémentaire pour autant que des devis réactualisés soient déposés au département avant l’exécution de ces travaux.
+
+<sup>3</sup> Après l'achèvement des travaux, le décompte final, avec pièces justificatives, doit être adressé à l'OPAN/CP. Le département détermine sur cette base le montant de la subvention définitive.
+
+<sup>4</sup> La subvention fixée d'après les devis reste inchangée si la dépense effective dépasse le montant des devis approuvés et qu’aucune demande complémentaire n’a été déposée dans les délais ; elle est réduite et calculée d'après la dépense effective si celle-ci est inférieure aux devis.
+
+<sup>5</sup> Les augmentations liées à l'évolution de l'indice des prix à la construction pour l'Espace Mittelland sont prises en considération depuis la date d’octroi.
+
+###### Art. 28 b) taux de la subvention
+
+<sup>1</sup> Le taux de la subvention cantonale est fixé, sur la base du devis des travaux, en fonction de la définition des valeurs attribuées aux biens culturels :
+
+| Catégorie a : | biens culturels d'intérêt national......................... | 20% ; |
+|---|---|---|
+| Catégorie b : | biens culturels d'intérêt régional......................... | 15% ; |
+| Catégorie c : | biens culturels d'intérêt local.............................. | 10%. |
+
+<sup>2</sup> La valeur des biens culturels mis sous protection est définie de la manière suivante :
+
+| Catégorie a : | selon la liste édictée par la Confédération ; |
+|---|---|
+| Catégorie b : | biens culturels en 1<sup>ère</sup> catégorie du RACN ne figurant pas sur la liste ci-dessus ; |
+| Catégorie c : | biens culturels en 2<sup>ème</sup> catégorie du RACN. |
+
+<sup>3</sup> Une subvention supplémentaire, dont le montant additionné à celui alloué sur la base de l’alinéa 1 ne dépasse pas le taux maximum de 25%, peut être attribuée pour des travaux de conservation-restauration particulièrement délicats, concernant en particulier des décors et œuvres d'art mis sous protection.
+
+###### Art. 29 c) conditions
+
+L'octroi d'une subvention est assorti des conditions suivantes :
+
+- a) le-la requérant-e doit déposer un dossier comprenant les plans détaillés, les devis détaillés, le tableau récapitulatif des devis classés selon les normes du code des frais de construction (CFC) et une fiche de renseignements précisant la date de mise en chantier et la durée prévisible des travaux ;
+- b) le-la requérant-e doit observer les directives de l'OPAN/CP relatives à l'exécution des travaux de conservation-restauration ;
+- c) le-la requérant-e peut être tenu de mandater un-e architecte pour la direction des travaux si la nature et l'ampleur de ceux-ci le justifient ;
+- d) durant les travaux et après leur achèvement, les personnes désignées au titre d'expert-e-s doivent pouvoir procéder aux contrôles et aux examens jugés nécessaires ;
+- e) le-la requérant-e doit remettre à l'OPAN/CP une documentation sur les travaux de restauration du bien culturel exécutés.
+
+###### Art. 30 Recensement architectural
+
+<sup>1</sup> La subvention cantonale pour la révision ou l’extension du RACN par une commune s’élève au maximum à 25% des frais engagés par celle-ci.
+
+<sup>2</sup> Il est tenu compte des prestations fournies par le personnel des services concernés de l’État.
+
+###### Art. 31 Sites UNESCO
+
+<sup>1</sup> L’État, peut accorder ponctuellement un appui financier, scientifique ou logistique à des actions de sauvegarde du patrimoine bâti inscrit sur la Liste du patrimoine mondial de l’Unesco.
+
+<sup>2</sup> Les taux des appuis financiers sont les mêmes que pour le patrimoine bâti mis sous protection.
+
+<sup>3</sup> La décision d’octroi de la subvention fixe les conditions de restriction de droit public à la propriété et comprend :
+
+- a) la désignation du bien culturel concerné ;
+- b) l'exigence qu'aucune modification ne soit effectuée au bien culturel concerné sans l'autorisation préalable du département.
+
+<sup>4</sup> La ou le propriétaire autorisera le département à faire inscrire une mention au registre foncier, au plus tard après l'achèvement des travaux.
+
+<sup>5</sup> Des appuis à des actions répétées ou de longue durée peuvent être fixés par la voie de contrats de prestations.
+
+###### Art. 32 Collections muséales (patrimoine horloger et Neocomensia)
+
+<sup>1</sup> Les subventions pour la sauvegarde de collections muséales sont destinées au soutien de travaux de conservation-restauration de pièces, outils et machines liés à l’histoire horlogère et d’objets et d’œuvres d’art étroitement liés à l’histoire neuchâteloise.
+
+<sup>2</sup> Les subventions occasionnelles font l’objet d’une décision ; les subventions à des actions s’étendant sur plusieurs années sont définies dans le cadre de contrats de prestations.
+
+###### Art. 33 Fonds documentaires
+
+Le Conseil d'État peut verser des subventions par contrat de prestation afin de soutenir dans leur mission de sauvegarde les bibliothèques urbaines ainsi que les autres centres de compétence et institutions dépositaires de documents reconnus d'importance cantonale.
+
+###### Art. 34 Patrimoine immatériel
+
+L’État peut accorder ponctuellement un appui financier, scientifique ou logistique à des personnes physiques, à des personnes morales, à des institutions ou à des collectivités publiques pour la réalisation d'études, de publications ou d'autres projets favorisant la connaissance et la sauvegarde du patrimoine immatériel.
+
+###### Art. 35 Autres formes d'appui
+
+<sup>1</sup> L’État peut accorder ponctuellement un appui financier à des personnes physiques ou à des personnes morales pour la réalisation d'études, de publications ou d'autres actions favorisant la connaissance et le respect des biens culturels.
+
+<sup>2</sup> Le projet doit être jugé particulièrement digne d'intérêt pour le patrimoine culturel du canton.
+
+###### Art. 36 Modalités de paiement
+
+Les subventions accordées aux communes, aux propriétaires privés et à des tiers peuvent être versées en plusieurs annuités après l’achèvement des travaux, dans le cadre des crédits budgétaires disponibles.
+
+###### Art. 37 Acomptes
+
+<sup>1</sup> Des acomptes peuvent être versés dans le cadre des crédits budgétaires disponibles.
+
+<sup>2</sup> Le montant de l'acompte est fixé en fonction de l'état d'avancement des travaux. La somme versée ne peut en principe dépasser le 80% de la subvention provisoire.
+
+# Chapitre 6 Dispositions pénales et finales
+
+###### Art. 38 Sanctions administratives
+
+Toute inobservation du présent règlement ainsi que des mesures prises en exécution de celui-ci peut entraîner la suppression ou la réduction des subventions cantonales, voire l'obligation de restituer tout ou partie de celles-ci.
+
+###### Art. 39 Dénonciation pénale
+
+En cas d'atteinte illicite à un bien-fonds ou à un bien culturel protégé ou à des vestiges archéologiques, un constat est dressé par le personnel de l’OPAN ou d’un autre service communal ou cantonal ; selon la gravité de l’atteinte, les personnes concernées sont dénoncées au ministère public.
+
+###### Art. 40 Abrogation
+
+Le règlement d’application de la loi sur la protection des biens culturels, du 30 août 1995[^4], et l'arrêté concernant les conditions d'octroi des subventions cantonales au titre de la conservation et de la restauration des objets figurant aux inventaires et pour l’établissement du recensement architectural du canton de Neuchâtel, du 25 mai 1994[^5], sont abrogés.
+
+###### Art. 41 Entrée en vigueur
+
+<sup>1</sup> Le département est chargé de l'application du présent règlement qui entre en vigueur avec effet immédiat.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2021 No 4
+[^2]: RSN 461.30
+[^3]: RSN 601.8
+[^4]: FO 1995 N° 67
+[^5]: FO 1994 N° 40
