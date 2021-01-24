@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuts du 27 septembre 1970 de l'Organisation mondiale du tourisme (OMT) (avec annexe)"
 short: "OMT"
 lang: "fr"
-version: "2020-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20200716/fr/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20200716-fr-xml-1.xml"
+version: "2021-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20210125/fr/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20210125-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Instrument d’adoption déposé par la Suisse le 12 janvier 1976
 
 Entrés en vigueur pour la Suisse le 12 janvier 1976
 
-(Etat le 16 juillet 2020)
+(Etat le 25 janvier 2021)
 
 # Constitution
 
@@ -324,7 +324,7 @@ Les présents Statuts entreront en vigueur cent vingt jours après que cinquante
 
 ###### Art. 38[^3]
 
-Les langues officielles de l’Organisation sont le français, l’anglais, l’arabe, l’espagnol et le russe.
+Les langues officielles de l’Organisation sont l’anglais, l’arabe, le chinois, l’espagnol, le français et le russe.
 
 ###### Art. 39
 
@@ -426,7 +426,7 @@ Champ d’application le 11 juillet 2017
 | Barbade | 17 septembre | 2015 | 17 septembre | 2015 |
 | Bélarus | 9 juin | 2005 | 14 juin | 2005 |
 | Belgique |  |  |  |  |
-| [tab] Communauté flamande<sup>a</sup> | 24 octobre | 1997 | 24 octobre | 1997 |
+| [tab] Communauté flamande <sup>a</sup> | 24 octobre | 1997 | 24 octobre | 1997 |
 | Bénin | 31 décembre | 1974 | 2 janvier | 1975 |
 | Bhoutan | 4 février | 2003 | 19 octobre | 2003 |
 | Bolivie | 21 mai | 1975 | 21 mai | 1975 |
@@ -460,7 +460,7 @@ Champ d’application le 11 juillet 2017
 | Équateur | 11 février | 1975 | 11 février | 1975 |
 | Érythrée | 14 mars | 1995 | 21 octobre | 1995 |
 | Espagne | 4 juillet | 1974 | 2 janvier | 1975 |
-| Eswatini |  |  | 1<sup>er</sup> octobre | 1999 |
+| Eswatini | 18 juin | 1999 | 1<sup>er</sup> octobre | 1999 |
 | États-Unis |  |  |  |  |
 | [tab] Porto Rico <sup>a</sup> | 20 mai | 2002 | 20 mai | 2002 |
 | Éthiopie | 22 mai | 1975 | 22 mai | 1975 |
@@ -574,11 +574,8 @@ Champ d’application le 11 juillet 2017
 | Yémen | 9 mars | 1971 | 2 janvier | 1975 |
 | Zambie | 31 août | 1973 | 2 janvier | 1975 |
 | Zimbabwe | 30 juin | 1981 | 17 septembre | 1981 |
-| <sup>a</sup>Membre associé en application de l’art. 6, par. 2. |  |  |  |  |
-| <sup>b</sup>À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. |  |  |  |  |
-| <sup>c</sup>À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. |  |  |  |  |
-| <sup>d</sup>Membre observateur permanent et non pas un État partie au Statuts de l’Organisation mondiale du tourisme |  |  |  |  |
+| <sup>a</sup>Membre associé en application de l’art. 6, par. 2.<sup>b</sup>À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine.<sup>c</sup>À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine.<sup>d</sup>Membre observateur permanent et non pas un État partie au Statuts de l’Organisation mondiale du tourisme |  |  |  |  |
 
 [^1]: RO 1976 94
 [^2]: Introduit par la D de l’Assemblée générale du 14 oct. 1983, appliquée provisoirement depuis le 24 oct. 1997 (RO 2017 3803) et entrée en vigueur le 16 juil. 2020 (RO 2020 4657). Erratum du 21 mai 2019 (RO 2019 1567).
-[^3]: Nouvelle teneur selon la mod. du 25 sept. 1979, en vigueur depuis le 18 juin 2008 (RO 2017 3395).
+[^3]: Nouvelle teneur selon la D de l’Assemblée générale du 29 nov. 2007, en vigueur depuis le 25 janv. 2021 (RO 2021 121).

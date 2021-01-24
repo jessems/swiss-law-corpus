@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuti del 27 settembre 1970 dell'Organizzazione mondiale del turismo (OMT) (con All.)"
 short: "OMT"
 lang: "it"
-version: "2020-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20200716/it/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20200716-it-xml-1.xml"
+version: "2021-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20210125/it/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20210125-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,15 +18,9 @@ Traduzione
 
 Statuti<br>dell’Organizzazione mondiale del turismo (OMT)
 
-Deliberati in Messico il 27 settembre 1970
+Deliberati in Messico il 27 settembre 1970<br>Approvati dall’Assemblea federale il 18 dicembre 1975[^1]<br>Adottati dalla Svizzera con strumento depositato il 12 gennaio 1976<br>Entrati in vigore per la Svizzera il 12 gennaio 1976
 
-Approvati dall’Assemblea federale il 18 dicembre 1975[^1]
-
-Adottati dalla Svizzera con strumento depositato il 12 gennaio 1976
-
-Entrati in vigore per la Svizzera il 12 gennaio 1976
-
-(Stato 16 luglio 2020)
+(Stato 25 gennaio 2021)
 
 # Costituzione
 
@@ -320,7 +314,7 @@ I presenti Statuti entreranno in vigore centoventi giorni dopo che cinquantuno S
 
 ###### Art. 38[^3]
 
-Le lingue ufficiali dell’Organizzazione sono il francese, l’inglese, l’arabo, lo spagnolo e il russo.
+Le lingue ufficiali dell’Organizzazione sono l’arabo, il cinese, il francese, l’inglese, il russo e lo spagnolo.
 
 ###### Art. 39
 
@@ -400,7 +394,7 @@ Fatto a Città del Messico il 27 settembre 1970.
 | Il Presidente<br>dell’Assemblea generale straordinaria,<br>Presidente dell’Unione internazionale<br>degli organismi ufficiali del turismo: Georges Faddoul | Il Segretario generale<br>dell’Unione internazionale<br>degli organismi ufficiali <br>del turismo: Robert C. Lonati |
 |---|---|
 
-Campo d’applicazione il 11 luglio 2017
+Campo d’applicazione l’11 luglio 2017
 
 | Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -577,4 +571,4 @@ Campo d’applicazione il 11 luglio 2017
 
 [^1]: RU 1976 94
 [^2]: Introdotto dalla mod. dell’Assembea generale del 14 ott. 1983, applicato provivisoriamente dal 24 ott. 1997 (RU 2017 3803) ed entrato in vigore il 16 lug. 2020 (RU 2020 4657). Correzione del 21 mag. 2019 (RU 2019 1567).
-[^3]: Nuovo testo giusta la mod. dell’OMT del 25 set. 1979, in vigore dal 18 giu. 2008 (RU 2017 3395).
+[^3]: Nuovo testo giusta la mod. dell’Assembea generale del 29 nov. 2007, in vigore dal 25 gen. 2021 (RU 2021 121).
