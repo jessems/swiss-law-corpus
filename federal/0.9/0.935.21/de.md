@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuten vom 27. September 1970 der Weltorganisation für Tourismus (WTO) (mit Anhang)"
 short: "WTO"
 lang: "de"
-version: "2020-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20200716/de/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20200716-de-xml-1.xml"
+version: "2021-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20210125/de/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20210125-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -26,7 +26,7 @@ Schweizerische Annahmeerklärung hinterlegt am 12. Januar 1976
 
 In Kraft getreten für die Schweiz am 12. Januar 1976
 
-(Stand am 16. Juli 2020)
+(Stand am 25. Januar 2021)
 
 # Gründung
 
@@ -320,7 +320,7 @@ Diese Statuten treten einhundertzwanzig Tage nach dem Zeitpunkt in Kraft, zu dem
 
 ###### Art. 38[^3]
 
-Die Amtssprachen der Organisation sind Französisch, Englisch, Arabisch, Spanisch und Russisch.
+Die Amtssprachen der Organisation sind Arabisch, Chinesisch, Englisch, Französisch, Russisch und Spanisch.
 
 ###### Art. 39
 
@@ -571,4 +571,4 @@ Geltungsbereich am 11. Juli 2017
 
 [^1]: AS 1976 94
 [^2]: Eingefügt durch Beschluss der Generalversammlung vom 14. Okt. 1983, provisorisch angewendet seit 24. Okt. 1997 (AS 2017 3803) und in Kraft seit 16. Juli 2020 (AS 2020 4657).
-[^3]: Fassung gemäss Beschluss vom 25. Sept. 1979, in Kraft seit 18. Juni 2008 (AS 2017 3395).
+[^3]: Fassung gemäss Beschluss der Generalversammlung vom 29. Nov. 2007, in Kraft seit 25. Jan. 2021 (AS 2021 121).
