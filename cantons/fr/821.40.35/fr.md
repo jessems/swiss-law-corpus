@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.35"
 title: "Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport"
 lang: "fr"
-version: "2020-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.35/versions/6657/show_as_json"
+version: "2021-01-26"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.35/versions/6755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33056"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures du plan de relance pour contrer les effets du coronavirus relevant de la Direction de l'instruction publique, de la culture et du sport
 
-du 24.11.2020 (version entrée en vigueur le 01.11.2020)
+du 24.11.2020 (version entrée en vigueur le 26.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -155,7 +155,7 @@ Arrête:
 
 ###### Art. 17 Buts et formes des mesures
 
-<sup>1</sup> Les mesures en faveur du domaine de la culture prennent la forme d'aides financières pour les pertes en lien avec le COVID-19 et pour les projets de transformation des entreprises culturelles au sens de l'article 3 let. a et b de l'ordonnance fédérale COVID-19 dans le domaine de la culture.
+<sup>1</sup> Les mesures en faveur du domaine de la culture prennent la forme d'aides financières pour les pertes en lien avec le COVID-19 des entreprises et des acteurs culturels ainsi que pour les projets de transformation des entreprises culturelles au sens de l'article 3 al. 1 let. a et b de l'ordonnance fédérale COVID-19 culture.
 
 ###### Art. 18 Elargissement de la notion du domaine de la culture
 
@@ -182,7 +182,7 @@ Arrête:
 
 ###### Art. 20 Procédure et délai
 
-<sup>1</sup> Les demandes doivent être adressées au Service de la culture par le biais de son portail électronique au plus tard jusqu'au 30 novembre 2021.
+<sup>1</sup> Les demandes doivent être adressées au Service de la culture, par le biais de son portail électronique, dans le respect des délais intermédiaires fixés à l'article 6 al. 1 de l'ordonnance fédérale COVID-19 culture.
 
 <sup>2</sup> Pour les aides financières en faveur de projets de transformation, le Service de la culture peut agir par des appels à projet.
 
@@ -190,11 +190,13 @@ Arrête:
 
 <sup>4</sup> Les demandes sont préavisées par une commission ad hoc, présidée par le chef du Service de la culture et composée d'au moins deux autres membres de la Commission des affaires culturelles (art. 15 de la loi du 24 mai 1991 sur les affaires culturelles). Le nombre total des membres doit être impair.
 
-###### Art. 21 Contenu des demandes des entreprises culturelles
+###### Art. 21 Contenu des demandes
 
 <sup>1</sup> Les requêtes doivent être accompagnées de la copie de toutes les autres demandes et décisions de soutien (le cas échéant en cours), d'un calcul et des justificatifs rendant vraisemblable l'impact des mesures prises par la Confédération ou l'Etat pour lutter contre le COVID-19, de la preuve du caractère lucratif ou non des activités du requérant et d'une déclaration sur l'honneur confirmant que les informations fournies sont complètes et véridiques.
 
 <sup>2</sup> En outre, les entreprises culturelles sont tenues de fournir leurs derniers comptes annuels révisés ou approuvés. Sur demande du Service de la culture, elles transmettent leurs comptes annuels des quatre dernières années.
+
+<sup>3</sup> A la demande du Service de la culture, les acteurs culturels sont tenus de transmettre leurs avis de taxation des deux, voire des quatre dernières années.
 
 ###### Art. 22 Autorités de décision
 
@@ -204,13 +206,30 @@ Arrête:
 - b) la Direction pour décider de l'octroi d'un montant se situant entre 50'001 et 100'000 francs;
 - c) le Conseil d'Etat pour décider de l'octroi d'un montant supérieur à 100'000 francs.
 
-<sup>2</sup> Une aide financière dépassant 100'000 francs peut n'être accordée que sous réserve de montants disponibles à l'issue du traitement de toutes les demandes.
+<sup>2</sup> …
+
+###### Art. 22a Montants plafonds
+
+<sup>1</sup> Dans des cas particuliers, une aide financière dépassant 100'000 francs peut n'être accordée que sous réserve de montants disponibles à l'issue du traitement de toutes les demandes.
+
+<sup>2</sup> Une aide financière sous forme d'indemnisation ne peut dépasser 750'000 francs pour les entreprises culturelles à but lucratif.
+
+###### Art. 22b Soutiens cantonaux supplémentaires
+
+<sup>1</sup> Une aide financière est octroyée, avec effet rétroactif, aux acteurs culturels pour les pertes en lien avec le COVID-19 subies entre le 1<sup>er</sup> novembre et le 18 décembre 2020.
+
+<sup>2</sup> Exceptionnellement, l'Etat peut, dans le respect des critères énoncés à l'article 19, soutenir des entreprises ou acteurs culturels ne remplissant pas les conditions de l'ordonnance fédérale COVID-19 culture et ne percevant pas de soutien financier au sens de l'article 10 al. 1 de l'ordonnance du 16 novembre 2020 sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien aux cas de rigueur.
+
+<sup>3</sup> Ces soutiens cantonaux supplémentaires sont financés par le fonds mentionné à l'article 23 al. 1 let. b.
 
 ###### Art. 23 Fonds
 
-<sup>1</sup> Un fonds est créé pour les aides financières, alimenté pour moitié par la Confédération (art. 11 al. 3 de la loi fédérale COVID-19) et pour moitié par l'Etat.
+<sup>1</sup> Deux fonds sont créés pour l'application de la présente ordonnance:
 
-<sup>2</sup> La part de l'Etat est financée par le fonds de relance, dans la limite du montant de 4'400'000 francs prévu pour le domaine de la culture par le décret.
+- a) un fonds de 8'750'000 francs pour les aides financières, alimenté pour moitié par la Confédération (art. 11 al. 3 de la loi fédérale COVID-19) et pour moitié par l'Etat;
+- b) un fonds pour des soutiens cantonaux supplémentaires (art. 22b), alimenté par l'Etat à raison de 25'000 francs ainsi que par la Commission cantonale de la Loterie romande à raison de 175'000 francs, étant précisé qu'un éventuel solde lui sera restitué.
+
+<sup>2</sup> La part de l'Etat à ces deux fonds est financée par le fonds de relance, dans la limite du montant de 4'400'000 francs prévu pour le domaine de la culture par le décret.
 
 # 5 Mesures dans le domaine du sport
 
@@ -358,9 +377,31 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 24.11.2020 | Acte | acte de base | 01.11.2020 | 2020_159 |
+| 26.01.2021 | Art. 17 al. 1 | modifié | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 20 al. 1 | modifié | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 21 | titre modifié | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 21 al. 3 | introduit | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 22 al. 2 | abrogé | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 22a | introduit | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 22b | introduit | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 23 al. 1 | modifié | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 23 al. 1, a) | introduit | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 23 al. 1, b) | introduit | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 23 al. 2 | modifié | 26.01.2021 | 2021_009 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 24.11.2020 | 01.11.2020 | 2020_159 |
+| Art. 17 al. 1 | modifié | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 20 al. 1 | modifié | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 21 | titre modifié | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 21 al. 3 | introduit | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 22 al. 2 | abrogé | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 22a | introduit | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 22b | introduit | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 23 al. 1 | modifié | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 23 al. 1, a) | introduit | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 23 al. 1, b) | introduit | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 23 al. 2 | modifié | 26.01.2021 | 26.01.2021 | 2021_009 |
