@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2020/21"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2021/22"
 lang: "fr"
-version: "2020-01-14"
-source: "https://www.lexfind.ch/tolv/182456/fr"
+version: "2021-01-26"
+source: "https://www.lexfind.ch/tolv/196823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 431.1.14
 Ordonnance concernant l'admission des candidats
 et candidates étrangers aux études de médecine
-à l'Université de Fribourg pour l'année académique 2020/21
-du 14.01.2020 (version entrée en vigueur le 14.01.2020)
+à l'Université de Fribourg pour l'année académique 2021/22
+du 26.01.2021 (version entrée en vigueur le 26.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l'Université (LUni);
@@ -24,65 +24,59 @@ en raison des exigences inhérentes à la formation clinique.
 Comme il s'agit d'une profession réglementée sur le plan fédéral et essentielle
 pour le fonctionnement du système national de santé, il est prioritaire que la
 formation couvre les besoins propres du pays. Pour cette raison, la Conférence universitaire suisse (CUS) avait émis en 1976, puis en 1998, une directive visant à restreindre l'accès des candidats et candidates étrangers aux
-études de médecine en Suisse. Celle-ci a été remplacée par la recommandation du Conseil des hautes écoles du 19 novembre 2015 relative à l'admission
-de candidats étrangers aux études de médecine en Suisse.
+études de médecine en Suisse. Celle-là a été remplacée par la recommandation du Conseil des hautes écoles du 19 novembre 2015 relative à l'admission
+de candidats étrangers aux études de médecine en Suisse. Dans sa séance du
+27 février 2020, le Conseil des hautes écoles a adopté une nouvelle recommandation relative à l'accès de candidats étrangers aux études de médecine en
+Suisse.
 En sa séance du 12 octobre 2006, la CUS a recommandé aux cantons universitaires concernés d'inscrire dans leur base légale la limitation de l'admission
 des candidats et candidates étrangers aux études de médecine. Ce procédé est
 maintenu.
 Demeurent réservées les conditions d'admission générales de l'Université de
 Fribourg.
 La présente ordonnance a été préavisée favorablement par le Rectorat de
-l'Université de Fribourg, en sa séance du 25 novembre 2019.
+l'Université de Fribourg, en sa séance du 23 novembre 2020.
 Sur la proposition de la Direction de l'instruction publique, de la culture et du
 sport,
 
-Arrête:
-Art. 1
-Champ d'application et but
-1
-La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2020/21.
 1
 
 Université, admission des étrangers aux études de médecine – O
 
 431.1.14
 
-Elle règle la limitation de l'admission aux études de médecine humaine des
-candidats et candidates étrangers.
-2
-
-Art. 2
-Admission aux études de médecine
+Arrête:
+Art. 1
+Champ d'application et but
 1
-Les candidats et candidates étrangers suivants sont admissibles aux études
-de médecine:
-a) les ressortissants et ressortissantes du Liechtenstein;
-b) les étrangers et étrangères établis en Suisse ou au Liechtenstein;
-c) les ressortissants et ressortissantes d'un Etat membre de l'Union européenne, de l'Islande et de la Norvège, qui disposent en Suisse d'un titre
-de séjour UE/AELE portant la mention «activité lucrative» et qui
-peuvent justifier d'une activité professionnelle en étroite relation avec
-les études de médecine (art. 9 al. 3 Annexe I ALCP) d'une année au
-moins; est considéré comme activité professionnelle en étroite relation
-avec les études de médecine l'exercice des professions médicales universitaires figurant à l'article 2 de la loi fédérale du 23 juin 2006 sur les
-professions médicales universitaires;
-d) les enfants, quelle que soit leur nationalité, de ressortissants et ressortissantes des Etats membres de l'Union européenne, de l'Islande, de la
-Norvège et du Liechtenstein, s'ils disposent en Suisse d'un titre de séjour en tant que membres de la famille d'un citoyen ou d'une citoyenne
-UE/AELE (art. 3 al. 6 Annexe I ALCP);
-e) les étrangers et étrangères domiciliés en Suisse dont les parents sont
-établis en Suisse;
-f)
-les étrangers et étrangères domiciliés en Suisse qui sont mariés avec un
-ressortissant ou une ressortissante suisse ou dont le conjoint ou la
-conjointe est soit établi-e en Suisse depuis au moins cinq ans, soit en
-possession d'un permis de travail suisse depuis au moins cinq ans;
-g) les étrangers et étrangères domiciliés en Suisse qui sont en possession
-d'un permis de travail suisse depuis au moins cinq ans ou dont les parents sont en possession d'un permis de travail suisse depuis au moins
-cinq ans;
-h) les étrangers et étrangères domiciliés en Suisse qui ont:
+La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2021/22.
+2
+Elle règle la limitation de l'accès des candidats et candidates étrangers aux
+études de médecine humaine.
+Art. 2
+Accès aux études de médecine
+1
+En ce qui concerne l'accès aux études de médecine, sont traités de la même
+manière que les candidats et candidates suisses:
+a) les ressortissants et ressortissantes de la Principauté de Liechtenstein;
+b) les étrangers et étrangères établis en Suisse ou dans la Principauté de
+Liechtenstein;
+c) les ressortissants et ressortissantes d'un Etat membre de l'Union européenne, de l'Islande et de la Norvège qui, en tant que ressortissants et
+ressortissantes de l'UE/AELE, bénéficient d'une autorisation de séjour
+en Suisse portant la mention «activité lucrative» et qui peuvent justifier
+d'une activité professionnelle en étroite relation avec les études de médecine conformément à l'article 9 ch. 3 de l'annexe I à l'accord du
+21 juin 1999 entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation
+des personnes (ALCP; RS 0.142.112.681); est considérée comme activité professionnelle en étroite relation avec les études de médecine une
+activité professionnelle d'une durée minimale de un an exercée en
+Suisse dans l'une des professions visées à l'article 2 de la loi fédérale du
+23 juin 2006 sur les professions médicales (LMPéd; RS 811.11);
+d) les enfants, quelle que soit leur nationalité, de ressortissants et ressortissantes d'un Etat membre de l'Union européenne, de l'Islande, de la Norvège et de la Principauté de Liechtenstein qui, en tant que membres de
+la famille d'un ressortissant ou d'une ressortissante de l'UE/AELE, bénéficient d'une autorisation de séjour en Suisse portant la mention «regroupement familial», conformément à l'article 3 ch. 6 de l'annexe I
+ALCP;
+e) les étrangers et étrangères domiciliés en Suisse au sens des articles 23 à
+26 du code civil suisse (CC; RS 210):
 1.
-un certificat de maturité suisse ou un certificat de maturité cantonal reconnu sur le plan suisse (selon l'ordonnance du 15 février
-1995 sur la reconnaissance des certificats de maturité gymnasiale
-et le règlement de la CDIP du 16 janvier 1995 sur la reconnaissance des certificats de maturité gymnasiale), ou
+qui bénéficient depuis au moins cinq ans sans interruption d'une
+autorisation de séjour en Suisse portant la mention «activité lucrative» comme motif principal du séjour;
 
 2
 
@@ -92,31 +86,63 @@ Université, admission des étrangers aux études de médecine – O
 
 431.1.14
 
-un certificat fédéral de maturité professionnelle ou un certificat de
-maturité spécialisée reconnu au niveau suisse, complété par un
-certificat d'examens complémentaires (selon l'ordonnance fédérale
-du 1er janvier 2017 relative à l'examen complémentaire permettant
-aux titulaires d'un certificat fédéral de maturité professionnelle ou
-d'un certificat de maturité spécialisée reconnu au niveau suisse
-d'être admis aux hautes écoles universitaires);
-i)
-les étrangers et étrangères dont les parents jouissent du statut de diplomates en Suisse;
-j)
-les réfugié-e-s reconnus par la Suisse.
+qui sont titulaires d'un certificat de maturité suisse ou d'un certificat de maturité cantonal reconnu au niveau suisse au sens de l'ordonnance fédérale du 15 février 1995 sur la reconnaissance des
+certificats de maturité gymnasiale (ORM; RS 413.11) et du règlement de la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) du 16 janvier 1995 sur la reconnaissance
+des certificats de maturité gymnasiale;
+3.
+qui sont titulaires d'un certificat fédéral de maturité professionnelle, d'un certificat de maturité professionnelle de la Principauté
+de Liechtenstein reconnu par le Secrétariat d'Etat à la formation, à
+la recherche et à l'innovation (SEFRI) ou d'un certificat de maturité spécialisée reconnu au niveau suisse; le certificat en question
+doit être complété par une attestation de réussite de l'examen complémentaire au sens de l'ordonnance fédérale du 2 février 2011 relative à l'examen complémentaire permettant aux titulaires d'un
+certificat fédéral de maturité professionnelle ou d'un certificat de
+maturité spécialisée reconnu au niveau suisse d'être admis aux
+hautes écoles universitaires (RS 413.14);
+4.
+qui sont mariés ou en partenariat enregistré avec un ressortissant
+ou une ressortissante suisse;
+5.
+dont le conjoint ou le ou la partenaire enregistré-e est établi-e en
+Suisse;
+6.
+dont le conjoint ou le ou la partenaire enregistré-e est domicilié-e
+en Suisse depuis au moins cinq ans et bénéficie depuis au moins
+cinq ans sans interruption d'une autorisation de séjour portant la
+mention «activité lucrative» comme motif principal du séjour;
+f)
+les étrangers et étrangères domiciliés en Suisse au sens des articles 23 à
+26 CC depuis au moins deux ans:
+1.
+dont les parents sont établis en Suisse;
+2.
+dont les parents sont domiciliés en Suisse depuis au moins cinq
+ans et bénéficient depuis au moins cinq ans sans interruption d'une
+autorisation de séjour portant la mention «activité lucrative»
+comme motif principal du séjour;
+g) les enfants dont les parents jouissent du statut diplomatique en Suisse
+(carte de légitimation du Département fédéral des affaires étrangères de
+type «B», «C» ou «D bleue»);
+h) les réfugié-e-s reconnus par la Suisse.
 2
-Les conditions ci-dessus doivent être remplies comme il suit:
-a) les étrangers et étrangères mentionnés à l'alinéa 1 let. a à i doivent disposer des documents établissant leur droit d'accès aux études de médecine au plus tard le jour de l'échéance du délai d'inscription aux études
-de médecine fixé par swissuniversities; le diplôme de fin d'études peut
-être déposé ultérieurement;
-b) les réfugié-e-s mentionnés à l'alinéa 1 let. j doivent avoir déposé une
-demande d'asile en Suisse au plus tard le jour de l'échéance du délai
-d'inscription aux études de médecine fixé par swissuniversities et avoir
-obtenu l'asile au plus tard le 30 septembre 2020.
+Les conditions suivantes s'appliquent:
+a) la date limite correspond dans chaque cas au dernier jour du délai d'inscription aux études de médecine fixé par swissuniversities.
+3
+
+Université, admission des étrangers aux études de médecine – O
+
+b)
+
+431.1.14
+
+les étrangers et étrangères visés à l'alinéa 1 let. a à h doivent fournir les
+documents établissant leur droit d'accès aux études de médecine au plus
+tard le dernier jour du délai d'inscription aux études de médecine fixé
+par swissuniversities; le certificat de fin d'études visé à l'alinéa 1 let. e
+ch. 2 et 3 peut être déposé ultérieurement.
 3
 Demeurent réservées les conditions d'admission générales de l'Université de
 Fribourg ainsi qu'une éventuelle limitation fondée sur un test d'aptitudes.
 
-3
+4
 
 431.1.14
 
@@ -126,7 +152,7 @@ Adoption
 
 Elément touché
 
-14.01.2020
+26.01.2021
 
 Acte
 
@@ -136,17 +162,17 @@ acte de base
 
 Entrée en
 vigueur
-14.01.2020
+26.01.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-14.01.2020
+26.01.2021
 
 Source (ROF depuis 2002)
 
-2020_007
+2021_008
 
 Tableau des modifications – Par article
 Elément touché
@@ -157,8 +183,8 @@ modification
 acte de base
 
 Adoption
-14.01.2020
+26.01.2021
 
-4
+5
 
-2020_007
+2021_008
