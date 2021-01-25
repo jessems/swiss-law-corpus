@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.35"
 title: "Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport"
 lang: "de"
-version: "2020-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.35/versions/6657/show_as_json"
+version: "2021-01-26"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.35/versions/6755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33056"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport
 
-vom 24.11.2020 (Fassung in Kraft getreten am 01.11.2020)
+vom 24.11.2020 (Fassung in Kraft getreten am 26.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -155,7 +155,7 @@ beschliesst:
 
 ###### Art. 17 Zielsetzung und Form der Massnahmen
 
-<sup>1</sup> Die Massnahmen zugunsten des Kultursektors haben die Form von Ausfallentschädigungen zur Entschädigung finanzieller Einbussen im Zusammenhang mit der COVID-19-Epidemie und für Transformationsprojekte von Kulturunternehmen im Sinne von Artikel 3 Bst. a und b der COVID-19-Kulturverordnung des Bundes.
+<sup>1</sup> Die Massnahmen zugunsten des Kultursektors haben die Form von Finanzhilfen für Kulturunternehmen und für Kulturschaffende zur Entschädigung finanzieller Einbussen im Zusammenhang mit der COVID-19-Epidemie (Ausfallentschädigungen) und von Beiträgen an Transformationsprojekte von Kulturunternehmen im Sinne von Artikel 3 Abs. 1 Bst. a und b der COVID-19-Kulturverordnung des Bundes.
 
 ###### Art. 18 Erweiterung des Kulturbegriffs
 
@@ -182,7 +182,7 @@ beschliesst:
 
 ###### Art. 20 Verfahren und Frist für das Einreichen der Gesuche
 
-<sup>1</sup> Die Gesuche müssen bis spätestens am 30. November 2021 über das Internetportal des Amts für Kultur spätestens eingereicht werden.
+<sup>1</sup> Die Gesuche müssen innerhalb der Zwischenfristen nach Artikel 6 Abs. 1 der COVID-19-Kulturverordnung des Bundes über das Internetportal des Amts für Kultur eingereicht werden.
 
 <sup>2</sup> Zur finanziellen Unterstützung von Transformationsprojekten kann das Amt für Kultur über Projektausschreibungen tätig werden.
 
@@ -190,11 +190,13 @@ beschliesst:
 
 <sup>4</sup> Die Gesuche werden von einer Ad-hoc-Kommission vorberaten, die sich aus dem Vorsteher des Amts für Kultur, der den Vorsitz innehat, und mindestens zwei anderen Mitgliedern der Kommission für kulturelle Angelegenheiten zusammensetzt (Art. 15 des Gesetzes vom 24. Mai 1991 über die kulturellen Angelegenheiten). Die Gesamtzahl der Mitglieder muss ungerade sein.
 
-###### Art. 21 Inhalt der Gesuche von Kulturunternehmen
+###### Art. 21 Inhalt der Gesuche
 
 <sup>1</sup> Den Gesuchen müssen folgende Unterlagen beigefügt werden: Kopien aller anderen Unterstützungsgesuche und -entscheide (falls solche hängig sind), eine Berechnung und Belege, mit denen die Verluste im Zusammenhang mit den Massnahmen des Bundes oder des Staates zur Bekämpfung der Coronavirus-Epidemie (COVID-19) plausibel erklärt werden, ein Nachweis darüber, ob die Tätigkeit der Gesuchstellerin oder des Gesuchstellers gewinnorientiert ist oder nicht, sowie eine eidesstattliche Erklärung, in der bestätigt wird, dass die vorgelegten Informationen vollständig und wahrheitsgetreu sind.
 
 <sup>2</sup> Ausserdem müssen die Kulturunternehmen ihre letzte geprüfte oder genehmigte Jahresrechnung beilegen. Auf Verlangen des Amts für Kultur sind darüber hinaus die Jahresrechnungen der letzten vier Jahre einzureichen.
+
+<sup>3</sup> Auf Verlangen des Amts für Kultur müssen die Kulturschaffenden ihre Steuerveranlagungen der letzten zwei oder vier Jahre vorlegen.
 
 ###### Art. 22 Entscheidbehörde
 
@@ -204,13 +206,30 @@ beschliesst:
 - b) die Direktion für die Gewährung eines Betrags zwischen 50'001 und 100'000 Franken;
 - c) der Staatsrat für die Gewährung eines Betrags von über 100'000 Franken.
 
-<sup>2</sup> Eine Finanzhilfe von über 100'000 Franken wird nur gewährt, wenn nach der Bearbeitung sämtlicher Gesuche genügend finanzielle Mittel verbleiben.
+<sup>2</sup> …
+
+###### Art. 22a Höchstbeträge
+
+<sup>1</sup> In besonderen Fällen kann eine Finanzhilfe von über 100'000 Franken nicht gewährt werden wegen des Vorbehalts, dass nach Bearbeitung sämtlicher Gesuche genügend finanzielle Mittel verbleiben.
+
+<sup>2</sup> Eine Finanzhilfe in Form einer Ausfallentschädigung darf bei gewinnorientierten Kulturunternehmen 750'000 Franken nicht übersteigen.
+
+###### Art. 22b Zusätzliche kantonale Unterstützung
+
+<sup>1</sup> Den Kulturschaffenden wird rückwirkend für die Zeit vom 1. November bis zum 18. Dezember 2020 eine Finanzhilfe für die finanziellen Einbussen im Zusammenhang mit COVID-19 gewährt.
+
+<sup>2</sup> Ausnahmsweise kann der Staat, gemäss den Kriterien in Artikel 19, Kulturunternehmen oder Kulturschaffende, welche die Anforderungen der Covid-19-Kulturverordnung des Bundes nicht erfüllen und keine Finanzhilfe nach Artikel 10 Abs. 1 der Verordnung vom 16. November 2020 über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle (WMHV-COVID-19) erhalten, unterstützen.
+
+<sup>3</sup> Diese zusätzlichen kantonalen Unterstützungsbeiträge werden aus dem Fonds nach Artikel 23 Abs. 1 Bst. b finanziert.
 
 ###### Art. 23 Fonds
 
-<sup>1</sup> Für diese Finanzhilfen wird ein Fonds geschaffen, der zur Hälfte vom Bund (Art. 11 Abs. 2 des COVID-19-Gesetzes des Bundes) und zur Hälfte vom Staat gespiesen wird.
+<sup>1</sup> Für den Vollzug dieser Verordnung werden zwei Fonds geschaffen:
 
-<sup>2</sup> Der Anteil des Staates wird aus dem Wiederankurbelungsfonds, in den Schranken der vom Dekret für den Kulturbereich vorgesehenen 4'400'000 Franken, finanziert.
+- a) ein Fonds von 8'750'000 Franken für die Finanzhilfen, der zur Hälfte vom Bund (Art. 11 Abs. 3 des COVID-19-Gesetzes des Bundes) und zur Hälfte vom Staat gespiesen wird;
+- b) ein Fonds für die zusätzlichen kantonalen Unterstützungsbeiträge (Art. 22b), zu dem der Staat 25'000 Franken und die kantonale Kommission der Loterie Romande 175'000 Franken beisteuert, wobei ein allfälliger Restbetrag an diese zurückfliesst.
+
+<sup>2</sup> Der Anteil des Staates an diesen beiden Fonds wird aus dem Wiederankurbelungsfonds, mit dem Betrag von 4'400'000 für den Kulturbereich gemäss Dekret, finanziert.
 
 # 5 Massnahmen im Bereich des Sports
 
@@ -358,9 +377,31 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 24.11.2020 | Erlass | Grunderlass | 01.11.2020 | 2020_159 |
+| 26.01.2021 | Art. 17 Abs. 1 | geändert | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 20 Abs. 1 | geändert | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 21 | Titel geändert | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 21 Abs. 3 | eingefügt | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 22 Abs. 2 | aufgehoben | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 22a | eingefügt | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 22b | eingefügt | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 23 Abs. 1 | geändert | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 23 Abs. 1, a) | eingefügt | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 23 Abs. 1, b) | eingefügt | 26.01.2021 | 2021_009 |
+| 26.01.2021 | Art. 23 Abs. 2 | geändert | 26.01.2021 | 2021_009 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 24.11.2020 | 01.11.2020 | 2020_159 |
+| Art. 17 Abs. 1 | geändert | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 20 Abs. 1 | geändert | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 21 | Titel geändert | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 21 Abs. 3 | eingefügt | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 22 Abs. 2 | aufgehoben | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 22a | eingefügt | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 22b | eingefügt | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 23 Abs. 1 | geändert | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 23 Abs. 1, a) | eingefügt | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 23 Abs. 1, b) | eingefügt | 26.01.2021 | 26.01.2021 | 2021_009 |
+| Art. 23 Abs. 2 | geändert | 26.01.2021 | 26.01.2021 | 2021_009 |
