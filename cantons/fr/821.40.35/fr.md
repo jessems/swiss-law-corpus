@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.35"
 title: "Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/192139/fr"
+version: "2021-01-26"
+source: "https://www.lexfind.ch/tolv/196824/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33056"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance relative aux mesures du plan de relance pour
 contrer les effets du coronavirus relevant de la Direction de
 l'instruction publique, de la culture et du sport
-du 24.11.2020 (version entrée en vigueur le 01.11.2020)
+du 24.11.2020 (version entrée en vigueur le 26.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi
@@ -252,9 +252,8 @@ Mesures dans le domaine de la culture
 Art. 17
 Buts et formes des mesures
 1
-Les mesures en faveur du domaine de la culture prennent la forme d'aides financières pour les pertes en lien avec le COVID-19 et pour les projets de
-transformation des entreprises culturelles au sens de l'article 3 let. a et b de
-l'ordonnance fédérale COVID-19 dans le domaine de la culture.
+Les mesures en faveur du domaine de la culture prennent la forme d'aides financières pour les pertes en lien avec le COVID-19 des entreprises et des acteurs culturels ainsi que pour les projets de transformation des entreprises
+culturelles au sens de l'article 3 al. 1 let. a et b de l'ordonnance fédérale CO VID-19 culture.
 Art. 18
 Elargissement de la notion du domaine de la culture
 1
@@ -275,16 +274,18 @@ b) de la mission de l'Etat conformément à l'article 79 al. 1 de la Constitutio
 c) du maintien de compétences culturelles et artistiques professionnelles
 essentielles et/ou spécifiques à la vie culturelle du canton;
 d) de la politique culturelle de l'Etat;
-e) des engagements pris par les entreprises culturelles dans leurs activités
-et leur programmation durant la période de pandémie;
+
 6
 
 COVID-19, plan de relance – Mesures DICS – O
 
 821.40.35
 
-f)
+e)
 
+des engagements pris par les entreprises culturelles dans leurs activités
+et leur programmation durant la période de pandémie;
+f)
 de la rétribution des acteurs culturels pour les prestations prévues; celleci doit s'orienter sur les honoraires minimaux recommandés par les faitières de branche.
 2
 Le Service de la culture favorise davantage la création et l'innovation que
@@ -296,8 +297,8 @@ culture (OFC), pour préciser ses critères qu'il publie sur son site Internet.
 Art. 20
 Procédure et délai
 1
-Les demandes doivent être adressées au Service de la culture par le biais de
-son portail électronique au plus tard jusqu'au 30 novembre 2021.
+Les demandes doivent être adressées au Service de la culture, par le biais de
+son portail électronique, dans le respect des délais intermédiaires fixés à l'article 6 al. 1 de l'ordonnance fédérale COVID-19 culture.
 2
 Pour les aides financières en faveur de projets de transformation, le Service
 de la culture peut agir par des appels à projet.
@@ -311,7 +312,7 @@ chef du Service de la culture et composée d'au moins deux autres membres de
 la Commission des affaires culturelles (art. 15 de la loi du 24 mai 1991 sur
 les affaires culturelles). Le nombre total des membres doit être impair.
 Art. 21
-Contenu des demandes des entreprises culturelles
+Contenu des demandes
 1
 Les requêtes doivent être accompagnées de la copie de toutes les autres demandes et décisions de soutien (le cas échéant en cours), d'un calcul et des
 justificatifs rendant vraisemblable l'impact des mesures prises par la Confédération ou l'Etat pour lutter contre le COVID-19, de la preuve du caractère
@@ -321,13 +322,9 @@ confirmant que les informations fournies sont complètes et véridiques.
 En outre, les entreprises culturelles sont tenues de fournir leurs derniers
 comptes annuels révisés ou approuvés. Sur demande du Service de la culture,
 elles transmettent leurs comptes annuels des quatre dernières années.
-Art. 22
-Autorités de décision
-1
-Sur la base du préavis de la commission ad hoc (art. 20 al. 4), l'autorité
-compétente est:
-a) le Service de la culture pour décider de l'octroi d'un montant jusqu'à
-50'000 francs;
+3
+A la demande du Service de la culture, les acteurs culturels sont tenus de
+transmettre leurs avis de taxation des deux, voire des quatre dernières années.
 
 7
 
@@ -335,23 +332,60 @@ COVID-19, plan de relance – Mesures DICS – O
 
 821.40.35
 
-b)
-
-la Direction pour décider de l'octroi d'un montant se situant entre 50'001
+Art. 22
+Autorités de décision
+1
+Sur la base du préavis de la commission ad hoc (art. 20 al. 4), l'autorité
+compétente est:
+a) le Service de la culture pour décider de l'octroi d'un montant jusqu'à
+50'000 francs;
+b) la Direction pour décider de l'octroi d'un montant se situant entre 50'001
 et 100'000 francs;
 c) le Conseil d'Etat pour décider de l'octroi d'un montant supérieur à
 100'000 francs.
 2
-Une aide financière dépassant 100'000 francs peut n'être accordée que sous
-réserve de montants disponibles à l'issue du traitement de toutes les demandes.
+…
+Art. 22a Montants plafonds
+1
+Dans des cas particuliers, une aide financière dépassant 100'000 francs peut
+n'être accordée que sous réserve de montants disponibles à l'issue du traitement de toutes les demandes.
+2
+Une aide financière sous forme d'indemnisation ne peut dépasser 750'000
+francs pour les entreprises culturelles à but lucratif.
+Art. 22b Soutiens cantonaux supplémentaires
+1
+Une aide financière est octroyée, avec effet rétroactif, aux acteurs culturels
+pour les pertes en lien avec le COVID-19 subies entre le 1 er novembre et le
+18 décembre 2020.
+2
+Exceptionnellement, l'Etat peut, dans le respect des critères énoncés à l'article 19, soutenir des entreprises ou acteurs culturels ne remplissant pas les
+conditions de l'ordonnance fédérale COVID-19 culture et ne percevant pas de
+soutien financier au sens de l'article 10 al. 1 de l'ordonnance du 16 novembre
+2020 sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien aux cas de rigueur.
+3
+Ces soutiens cantonaux supplémentaires sont financés par le fonds mentionné à l'article 23 al. 1 let. b.
 Art. 23
 Fonds
 1
-Un fonds est créé pour les aides financières, alimenté pour moitié par la
-Confédération (art. 11 al. 3 de la loi fédérale COVID-19) et pour moitié par
-l'Etat.
+Deux fonds sont créés pour l'application de la présente ordonnance:
+a) un fonds de 8'750'000 francs pour les aides financières, alimenté pour
+moitié par la Confédération (art. 11 al. 3 de la loi fédérale COVID-19)
+et pour moitié par l'Etat;
+
+8
+
+COVID-19, plan de relance – Mesures DICS – O
+
+821.40.35
+
+b)
+
+un fonds pour des soutiens cantonaux supplémentaires (art. 22b), alimenté par l'Etat à raison de 25'000 francs ainsi que par la Commission
+cantonale de la Loterie romande à raison de 175'000 francs, étant précisé qu'un éventuel solde lui sera restitué.
 2
-La part de l'Etat est financée par le fonds de relance, dans la limite du montant de 4'400'000 francs prévu pour le domaine de la culture par le décret.
+La part de l'Etat à ces deux fonds est financée par le fonds de relance, dans
+la limite du montant de 4'400'000 francs prévu pour le domaine de la culture
+par le décret.
 5
 
 Mesures dans le domaine du sport
@@ -375,16 +409,7 @@ Pour la fixation du montant de l'aide financière, les critères suivants sont
 pris en compte:
 a) le nombre de participants et participantes aux activités déclarées à Jeunesse et Sport et le nombre de membres cotisants annoncés à l'association faîtière;
 b) le montant des pertes en lien avec le COVID-19;
-
-8
-
-COVID-19, plan de relance – Mesures DICS – O
-
-821.40.35
-
-c)
-
-l'intérêt public de la discipline sportive pour le canton et sa reconnaissance;
+c) l'intérêt public de la discipline sportive pour le canton et sa reconnaissance;
 d) la politique sportive et le concept du sport de l'Etat.
 3
 Sont davantage favorisées les disciplines sportives dont les athlètes et les
@@ -392,9 +417,16 @@ entraîneurs et entraîneuses évoluent au plus haut niveau national.
 4
 L'aide financière couvre au maximum 80 % des pertes en lien avec l'épidémie de COVID-19 et se monte au maximum à 200'000 francs par saison et
 par association ou club sportifs.
-5
+9
+
+COVID-19, plan de relance – Mesures DICS – O
+
+821.40.35
+
 Aucune aide financière n'est octroyée si la perte de la saison respective se
 situe en dessous de 5000 francs.
+5
+
 Art. 26
 
 Contribution individuelle aux jeunes sportifs et sportives de talent
@@ -418,13 +450,6 @@ de formation (écolages, taxes d'inscription, moyens d'enseignement) destinée
 à une reconversion professionnelle ou sportive.
 2
 La contribution de formation s'élève au maximum à 20'000 francs par sportif ou sportive de talent et par année de formation.
-
-9
-
-COVID-19, plan de relance – Mesures DICS – O
-
-821.40.35
-
 Art. 28
 
 Aide financière en faveur des organisateurs de manifestations
@@ -439,12 +464,19 @@ Pour la fixation du montant de l'aide financière, les critères prévus à l'ar
 3
 Sont favorisées davantage les manifestations qui ont un programme pour la
 jeunesse et le sport populaire en plus de ceux pour les licencié-e-s.
-4
+10
+
+COVID-19, plan de relance – Mesures DICS – O
+
+821.40.35
+
 L'aide financière couvre au maximum 50 % des pertes en lien avec le COVID-19 et se monte au maximum à 100'000 francs par manifestation sportive.
 Un éventuel manque à gagner n'est pas pris en compte.
 5
 Aucune aide n'est octroyée si la perte de la manifestation se situe en dessous
 de 5000 francs.
+4
+
 Art. 29
 
 Aide financière aux propriétaires d'infrastructures sportives non
@@ -466,13 +498,6 @@ et par saison. Un éventuel manque à gagner n'est pas pris en compte.
 5
 Aucune aide financière n'est octroyée si la perte de la saison respective se
 situe en dessous de 5000 francs.
-
-10
-
-COVID-19, plan de relance – Mesures DICS – O
-
-821.40.35
-
 Art. 30
 Aide financière en faveur des projets de promotion sportive
 1
@@ -488,8 +513,17 @@ terme, voire à long terme est garantie.
 2
 Pour la fixation du montant de l'aide financière, les critères suivants notamment sont pris en compte:
 a) le nombre de participants et participantes bénéficiant du projet;
-b) la mise en valeur des activités bénévoles du projet;
-c) l'intérêt public de la discipline sportive pour le canton et sa reconnaissance;
+11
+
+COVID-19, plan de relance – Mesures DICS – O
+
+821.40.35
+
+b)
+c)
+
+la mise en valeur des activités bénévoles du projet;
+l'intérêt public de la discipline sportive pour le canton et sa reconnaissance;
 d) la politique sportive et le concept du sport de l'Etat.
 3
 Sont davantage favorisés les projets sportifs innovants et favorisant le sport
@@ -507,13 +541,6 @@ portail électronique jusqu'au 30 juin 2021 pour la saison 2020/21 et jusqu'au
 Elles sont préavisées par une commission ad hoc, présidée par le chef du
 Service du sport et composée d'au moins deux autres membres de la Commission cantonale du sport (art. 15 LSport), dont une personne représentant l'Association fribourgeoise des sports (AFS). Le nombre total des membres doit
 être impair.
-
-11
-
-COVID-19, plan de relance – Mesures DICS – O
-
-821.40.35
-
 Art. 32
 Contenu des demandes
 1
@@ -528,6 +555,13 @@ deux dernières années. Sur demande du Service du sport, les précités fournis
 3
 Pour la contribution de formation (art. 27), une description de la formation
 visée, les justificatifs de frais de formation et l'inscription auprès de l'établissement de formation doivent être joints à la demande.
+
+12
+
+COVID-19, plan de relance – Mesures DICS – O
+
+821.40.35
+
 Art. 33
 Autorités de décision
 1
@@ -549,14 +583,7 @@ Financement
 Les aides financières et contributions individuelles sont financées par le
 fonds de relance, dans les limites du montant de 4'400'000 francs prévu pour
 le domaine du sport par le décret.
-
-12
-
-COVID-19, plan de relance – Mesures DICS – O
-
 6
-
-821.40.35
 
 Dispositions finales
 
@@ -580,12 +607,20 @@ Voies de droit
 Les décisions rendues par le Service du sport et le Service de la culture en
 application de la présente ordonnance peuvent faire l'objet d'une réclamation,
 dans les trente jours, auprès de la Direction.
-2
+
+13
+
+COVID-19, plan de relance – Mesures DICS – O
+
+821.40.35
+
 Les décisions rendues dans le domaine des bourses sont sujettes à réclamation auprès de la Commission des subsides de formation.
 3
 Les décisions rendues sur réclamation ainsi que celles qui sont prises par la
 Direction ou le Conseil d'Etat sont sujettes à recours conformément au code
 de procédure et de juridiction administrative.
+2
+
 Art. 38
 Durée de validité
 1
@@ -595,7 +630,7 @@ d'exécution sont nécessaires à sa mise en œuvre.
 Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en
 œuvre est achevée.
 
-13
+14
 
 821.40.35
 
@@ -606,38 +641,148 @@ Adoption
 Elément touché
 
 24.11.2020
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
 
 Acte
+Art. 17 al. 1
+Art. 20 al. 1
+Art. 21
+Art. 21 al. 3
+Art. 22 al. 2
+Art. 22a
+Art. 22b
+Art. 23 al. 1
+Art. 23 al. 1, a)
+Art. 23 al. 1, b)
+Art. 23 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
+titre modifié
+introduit
+abrogé
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
 
 Entrée en
 vigueur
 01.11.2020
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.11.2020
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
 
 Source (ROF depuis 2002)
 
 2020_159
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 17 al. 1
+Art. 20 al. 1
+Art. 21
+Art. 21 al. 3
+Art. 22 al. 2
+Art. 22a
+Art. 22b
+Art. 23 al. 1
+Art. 23 al. 1, a)
+Art. 23 al. 1, b)
+Art. 23 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
+titre modifié
+introduit
+abrogé
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
 
 Adoption
 24.11.2020
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
 
-14
+15
 
 2020_159
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009

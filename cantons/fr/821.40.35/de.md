@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.35"
 title: "Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/192139/de"
+version: "2021-01-26"
+source: "https://www.lexfind.ch/tolv/196824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33056"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Wiederankurbelungsplans zur Bewältigung der
 Auswirkungen der COVID-19-Epidemie im
 Zuständigkeitsbereich der Direktion für Erziehung, Kultur
 und Sport
-vom 24.11.2020 (Fassung in Kraft getreten am 01.11.2020)
+vom 24.11.2020 (Fassung in Kraft getreten am 26.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 25. September 2020 über die gesetzlichen
@@ -166,8 +166,7 @@ Massnahme im Bereich der Ausbildungsbeiträge
 Art. 11
 Ziel und Form der Massnahme
 1
-Die Massnahme zugunsten des Bildungsbereichs erfolgt in Form eines
-Sonderstipendiums zur Unterstützung einer 2021 oder 2022 aufgenommenen
+Die Massnahme zugunsten des Bildungsbereichs erfolgt in Form eines Sonderstipendiums zur Unterstützung einer 2021 oder 2022 aufgenommenen
 Grundausbildung für Personen im Alter zwischen 25 und 55 Jahren:
 a) die keine Grundausbildung abgeschlossen haben oder
 b) deren Ausbildung aus strukturellen und/oder konjunkturellen Gründen
@@ -245,8 +244,8 @@ Massnahmen im Bereich der Kultur
 Art. 17
 Zielsetzung und Form der Massnahmen
 1
-Die Massnahmen zugunsten des Kultursektors haben die Form von Ausfallentschädigungen zur Entschädigung finanzieller Einbussen im Zusammenhang mit der COVID-19-Epidemie und für Transformationsprojekte von
-Kulturunternehmen im Sinne von Artikel 3 Bst. a und b der COVID-19-Kulturverordnung des Bundes.
+Die Massnahmen zugunsten des Kultursektors haben die Form von Finanzhilfen für Kulturunternehmen und für Kulturschaffende zur Entschädigung finanzieller Einbussen im Zusammenhang mit der COVID-19-Epidemie (Ausfallentschädigungen) und von Beiträgen an Transformationsprojekte von
+Kulturunternehmen im Sinne von Artikel 3 Abs. 1 Bst. a und b der COVID19-Kulturverordnung des Bundes.
 Art. 18
 Erweiterung des Kulturbegriffs
 1
@@ -285,7 +284,9 @@ Bei der Präzisierung seiner Kriterien, die es auf seiner Website veröffentlich
 Art. 20
 Verfahren und Frist für das Einreichen der Gesuche
 1
-Die Gesuche müssen bis spätestens am 30. November 2021 über das Internetportal des Amts für Kultur spätestens eingereicht werden.
+Die Gesuche müssen innerhalb der Zwischenfristen nach Artikel 6 Abs. 1
+der COVID-19-Kulturverordnung des Bundes über das Internetportal des
+Amts für Kultur eingereicht werden.
 2
 Zur finanziellen Unterstützung von Transformationsprojekten kann das Amt
 für Kultur über Projektausschreibungen tätig werden.
@@ -295,7 +296,6 @@ Expertinnen und Experten hinzuziehen. Die damit verbundenen Kosten werden in den
 4
 Die Gesuche werden von einer Ad-hoc-Kommission vorberaten, die sich
 aus dem Vorsteher des Amts für Kultur, der den Vorsitz innehat, und mindestens zwei anderen Mitgliedern der Kommission für kulturelle Angelegenheiten zusammensetzt (Art. 15 des Gesetzes vom 24. Mai 1991 über die kulturellen Angelegenheiten). Die Gesamtzahl der Mitglieder muss ungerade sein.
-
 7
 
 COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
@@ -303,7 +303,7 @@ COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
 821.40.35
 
 Art. 21
-Inhalt der Gesuche von Kulturunternehmen
+Inhalt der Gesuche
 1
 Den Gesuchen müssen folgende Unterlagen beigefügt werden: Kopien aller
 anderen Unterstützungsgesuche und -entscheide (falls solche hängig sind),
@@ -314,6 +314,9 @@ ist oder nicht, sowie eine eidesstattliche Erklärung, in der bestätigt wird, d
 die vorgelegten Informationen vollständig und wahrheitsgetreu sind.
 2
 Ausserdem müssen die Kulturunternehmen ihre letzte geprüfte oder genehmigte Jahresrechnung beilegen. Auf Verlangen des Amts für Kultur sind darüber hinaus die Jahresrechnungen der letzten vier Jahre einzureichen.
+3
+Auf Verlangen des Amts für Kultur müssen die Kulturschaffenden ihre
+Steuerveranlagungen der letzten zwei oder vier Jahre vorlegen.
 Art. 22
 Entscheidbehörde
 1
@@ -324,26 +327,48 @@ b) die Direktion für die Gewährung eines Betrags zwischen 50'001 und
 100'000 Franken;
 c) der Staatsrat für die Gewährung eines Betrags von über 100'000 Franken.
 2
-Eine Finanzhilfe von über 100'000 Franken wird nur gewährt, wenn nach
-der Bearbeitung sämtlicher Gesuche genügend finanzielle Mittel verbleiben.
-Art. 23
-Fonds
+…
+Art. 22a Höchstbeträge
 1
-Für diese Finanzhilfen wird ein Fonds geschaffen, der zur Hälfte vom Bund
-(Art. 11 Abs. 2 des COVID-19-Gesetzes des Bundes) und zur Hälfte vom
-Staat gespiesen wird.
+In besonderen Fällen kann eine Finanzhilfe von über 100'000 Franken nicht
+gewährt werden wegen des Vorbehalts, dass nach Bearbeitung sämtlicher Gesuche genügend finanzielle Mittel verbleiben.
 2
-Der Anteil des Staates wird aus dem Wiederankurbelungsfonds, in den
-Schranken der vom Dekret für den Kulturbereich vorgesehenen 4'400'000
-Franken, finanziert.
+Eine Finanzhilfe in Form einer Ausfallentschädigung darf bei gewinnorientierten Kulturunternehmen 750'000 Franken nicht übersteigen.
+Art. 22b Zusätzliche kantonale Unterstützung
+1
+Den Kulturschaffenden wird rückwirkend für die Zeit vom 1. November bis
+zum 18. Dezember 2020 eine Finanzhilfe für die finanziellen Einbussen im
+Zusammenhang mit COVID-19 gewährt.
 
 8
 
 COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
 
-5
-
 821.40.35
+
+Ausnahmsweise kann der Staat, gemäss den Kriterien in Artikel 19, Kulturunternehmen oder Kulturschaffende, welche die Anforderungen der Covid19-Kulturverordnung des Bundes nicht erfüllen und keine Finanzhilfe nach
+Artikel 10 Abs. 1 der Verordnung vom 16. November 2020 über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch
+Beiträge für Härtefälle (WMHV-COVID-19) erhalten, unterstützen.
+3
+Diese zusätzlichen kantonalen Unterstützungsbeiträge werden aus dem
+Fonds nach Artikel 23 Abs. 1 Bst. b finanziert.
+2
+
+Art. 23
+Fonds
+1
+Für den Vollzug dieser Verordnung werden zwei Fonds geschaffen:
+a) ein Fonds von 8'750'000 Franken für die Finanzhilfen, der zur Hälfte
+vom Bund (Art. 11 Abs. 3 des COVID-19-Gesetzes des Bundes) und
+zur Hälfte vom Staat gespiesen wird;
+b) ein Fonds für die zusätzlichen kantonalen Unterstützungsbeiträge (Art.
+22b), zu dem der Staat 25'000 Franken und die kantonale Kommission
+der Loterie Romande 175'000 Franken beisteuert, wobei ein allfälliger
+Restbetrag an diese zurückfliesst.
+2
+Der Anteil des Staates an diesen beiden Fonds wird aus dem Wiederankurbelungsfonds, mit dem Betrag von 4'400'000 für den Kulturbereich gemäss
+Dekret, finanziert.
+5
 
 Massnahmen im Bereich des Sports
 
@@ -361,7 +386,13 @@ eine Finanzhilfe zur Wiederankurbelung ihrer Aktivitäten beantragen:
 a) sie sind einem nationalen Sportdachverband angeschlossen;
 b) sie verfolgen keine gewinnorientierten Ziele;
 c) sie fördern den Nachwuchs im Bereich des Freizeit- und Leistungssports.
-2
+
+9
+
+COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
+
+821.40.35
+
 Zur Festlegung der Höhe der Finanzhilfe werden folgende Kriterien berücksichtigt:
 a) die Anzahl der Teilnehmenden der für das Sportförderprogramm Jugend+Sport gemeldeten Aktivitäten sowie die Anzahl der dem Dachverband gemeldeten Beitragszahlenden;
 b) der Betrag der Verluste im Zusammenhang mit der COVID-19-Epidemie;
@@ -377,12 +408,7 @@ und Sportverein oder -klub beschränkt.
 5
 Keine Finanzhilfe wird gewährt, wenn der Verlust der Saison weniger als
 5000 Franken beträgt.
-
-9
-
-COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
-
-821.40.35
+2
 
 Art. 26
 
@@ -399,6 +425,13 @@ und Nachwuchssportlerin oder Nachwuchssportler beschränkt.
 3
 Kein Individualbeitrag wird gewährt, wenn der Verlust der Saison weniger
 als 500 Franken beträgt.
+
+10
+
+COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
+
+821.40.35
+
 Art. 27
 
 Individueller Ausbildungsbeitrag für junge Nachwuchssportlerinnen und Nachwuchssportler
@@ -424,19 +457,18 @@ Zur Festlegung der Höhe der Finanzhilfe werden die Kriterien nach Artikel
 23 Abs. 2 SportR und der Betrag der mit der COVID-19-Epidemie verbundenen Verluste berücksichtigt.
 3
 Sportveranstaltungen, die zusätzlich zum Lizenzsport ein Jugend- oder Freizeitsportprogramm beinhalten, werden bevorzugt behandelt.
-
-10
-
-COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
-
-821.40.35
-
+4
 Die Finanzhilfe deckt maximal 50 % der Verluste im Zusammenhang mit
 der COVID-19-Epidemie und ist auf maximal 100'000 Franken pro Sportveranstaltung beschränkt. Ein allfällig entgangener Gewinn wird nicht berücksichtigt.
 5
 Keine Finanzhilfe wird gewährt, wenn der Verlust der Sportveranstaltung
 weniger als 5000 Franken beträgt.
-4
+
+11
+
+COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
+
+821.40.35
 
 Art. 29
 
@@ -470,23 +502,22 @@ b) sie verfolgen keine gewinnorientierten Ziele;
 c) sie fördern den Nachwuchs im Bereich des Freizeit- und Leistungssports;
 d) sie unterbreiten ein Projekt auf Freiburger Gebiet, dessen mittel- und
 langfristige Nachhaltigkeit garantiert ist.
-
-11
-
-COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
-
-821.40.35
-
+2
 Zur Festlegung der Höhe der Finanzhilfe werden namentlich folgende Kriterien berücksichtigt:
 a) die Anzahl der teilnehmenden Nutzniessenden des Projekts;
 b) die Valorisierung der Freiwilligentätigkeit im Rahmen des Projekts;
 c) das öffentliche Interesse des Kantons an der Sportart sowie deren Anerkennung;
 d) die Sportpolitik sowie das Sportkonzept des Kantons.
-3
+12
+
+COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
+
+821.40.35
+
 Innovative Projekte und solche, die den Jugendsport fördern, werden bevorzugt behandelt.
 4
 Die Finanzhilfe deckt maximal 50 % des Projektbudgets und ist auf maximal 100'000 Franken pro Sportverein oder -klub und Saison beschränkt.
-2
+3
 
 Art. 31
 Verfahren und Fristen
@@ -515,25 +546,25 @@ Organisatoren von Sportveranstaltungen sowie die Eigentümerinnen und
 Eigentümer von Sportanlagen ihre letzte geprüfte oder genehmigte Jahresrechnung und die jungen Nachwuchssportlerinnen und Nachwuchssportler
 die Abrechnung ihrer Aufwendungen und Unterstützungsbeiträge für die letzten beiden Jahre beilegen. Auf Verlangen des Amts für Sport müssen die
 Vorgenannten diese Belege für die letzten 4 Jahre vorlegen.
-
-12
-
-COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
-
-821.40.35
-
+3
 Für den individuellen Ausbildungsbeitrag (Art. 27) müssen dem Gesuch ein
 Beschrieb der angestrebten Ausbildung, die Belege der Ausbildungskosten
 und die Einschreibebestätigung der Ausbildungsstätte beigelegt werden.
-3
-
 Art. 33
 Entscheidbehörde
 1
 Folgende Behörde entscheidet, gestützt auf die Stellungnahme der Ad-hocKommission (Art. 31 Abs. 2), über das Gesuch:
 a) das Amt für Sport für die Gewährung eines Betrags bis höchstens
 50'000 Franken;
-b) die Direktion für die Gewährung eines Betrags zwischen 50'001 und
+13
+
+COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
+
+821.40.35
+
+b)
+
+die Direktion für die Gewährung eines Betrags zwischen 50'001 und
 100'000 Franken;
 c) der Staatsrat für die Gewährung eines Betrags von über 100'000 Franken.
 2
@@ -560,13 +591,6 @@ Stellt sich heraus, dass ein Betrag aufgrund falscher Angaben ausgezahlt
 wurde, so kann der Staat dessen Rückerstattung fordern.
 2
 Die strafrechtliche Verfolgung bleibt vorbehalten.
-
-13
-
-COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
-
-821.40.35
-
 Art. 37
 Rechtsmittel
 1
@@ -577,6 +601,13 @@ Gegen Entscheide im Bereich der Stipendien kann bei der Kommission für
 Ausbildungsbeiträge Beschwerde eingelegt werden.
 3
 Die Einspracheentscheide und die Entscheide der Direktion oder des Staatsrats können mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
+
+14
+
+COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
+
+821.40.35
+
 Art. 38
 1
 Diese Verordnung bleibt solange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind.
@@ -584,7 +615,7 @@ Diese Verordnung bleibt solange in Kraft, wie für ihre Umsetzung Durchführungs
 Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen
 ist.
 
-14
+15
 
 COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
 
@@ -593,29 +624,143 @@ COVID-19, Wiederankurbelungsplan – EKSD-Massnahmen – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 24.11.2020
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
 
 Berührtes Element
 Erlass
+Art. 17 Abs. 1
+Art. 20 Abs. 1
+Art. 21
+Art. 21 Abs. 3
+Art. 22 Abs. 2
+Art. 22a
+Art. 22b
+Art. 23 Abs. 1
+Art. 23 Abs. 1, a)
+Art. 23 Abs. 1, b)
+Art. 23 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+Titel geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.11.2020
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+
+Quelle (ASF seit 2002)
 2020_159
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+
+Inkrafttreten
+01.11.2020
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+
+Quelle (ASF seit 2002)
+2020_159
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
+2021_009
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 17 Abs. 1
+Art. 20 Abs. 1
+Art. 21
+Art. 21 Abs. 3
+Art. 22 Abs. 2
+Art. 22a
+Art. 22b
+Art. 23 Abs. 1
+Art. 23 Abs. 1, a)
+Art. 23 Abs. 1, b)
+Art. 23 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+Titel geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 
 Beschluss
 24.11.2020
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
+26.01.2021
 
-15
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.11.2020
-2020_159
+16
