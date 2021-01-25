@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "812.41"
 title: "Ordonnance sur les pharmacies, les produits thérapeutiques et les stupéfiants"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/45438/fr"
+version: "2021-01-26"
+source: "https://www.lexfind.ch/tolv/200188/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8469"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ médicaux (Loi sur les produits thérapeutiques, LPTh)1),
 vu la loi fédérale du 3 octobre 1951 sur les stupéfiants et substances
 psychotropes (Loi sur les stupéfiants, LStup)2),
 vu l'ordonnance fédérale du 29 mai 1996 sur les stupéfiants et les substances
-psychotropes (Ordonnance sur les stupéfiants, Ostup)3),
+psychotropes (Ordonnance sur les stupéfiants, OStup)3),
 vu les articles 45, lettre d, et 72, alinéa 2, lettre e, de la loi sanitaire du 14
 décembre 19904),
 vu la loi du 14 décembre 1990 sur la vente des médicaments5),
@@ -718,7 +718,7 @@ Art. 55 1 Les locaux destinés à la propharmacie doivent être propres, frais e
 bien aérés.
 2 Ils comprennent au minimum les éléments suivants :
 
-a) un local délimité d'au moins 12 m 2, séparé de la salle d'attente et réservé
+a) un local délimité d'au moins 12 m2, séparé de la salle d'attente et réservé
 uniquement au stockage des spécialités pharmaceutiques; les
 médicaments "Pro Medico" doivent être rangés dans une armoire séparée;
 b) un réfrigérateur pour les produits à tenir au froid (destiné uniquement au
@@ -1255,8 +1255,9 @@ conservation
 Art. 95 1 Les produits thérapeutiques et produits chimiques doivent être
 classés et conservés selon les normes de la Pharmacopée helvétique et de la
 loi fédérale du 15 décembre 2000 sur les produits chimiques8).
-2 Les substances médicamenteuses, les drogues et les produits chimiques
+2 Les substances médicamenteuses,
 
+les drogues et les produits chimiques
 doivent être conservés dans des locaux qui répondent à leurs propriétés en
 évitant toute altération du produit et des produits voisins.
 3
@@ -1477,7 +1478,53 @@ l'examen des échantillons qui ont fait l'objet de contestations.
 4 Les décisions rendues sur opposition sont sujettes à recours auprès de la
 
 Chambre administrative du Tribunal cantonal.
-SECTION 14 : Dispositions transitoires et finales
+SECTION 14 : Dispositions particulières, transitoires et finales12)
+Dispositions
+particulières
+concernant la
+vaccination
+contre la COVID19
+
+Art. 106a13) 1 Seuls les pharmaciens avec diplôme fédéral ou titre jugé
+équivalent, titulaires d'un certificat reconnu en vaccination, sont habilités à
+procéder à la vaccination selon les recommandations édictées par l'Office
+fédéral de la santé publique en contexte de pandémie. La validation de cette
+certification doit être obtenue tous les deux ans.
+2 Les pharmaciens souhaitant procéder à la vaccination doivent s'annoncer
+
+auprès du Service de la santé publique, en fournissant un dossier complet.
+3 Le Service de la santé publique opère un suivi détaillé et une surveillance de
+
+l'activité vaccinale en pharmacie.
+4 Le département auquel est rattaché le Service de la santé publique précise,
+
+par voie de directives, les modalités d'exécution nécessaires, en particulier
+celles concernant la procédure d'annonce et les types de vaccins pouvant être
+utilisés.
+
+28
+
+812.41
+
+5 Les conditions à la vaccination sont les suivantes :
+
+ la pharmacie doit être équipée d'un local approprié à l'activité de vaccination,
+disposant d'une isolation phonique et optique et dans lequel de strictes
+conditions d'hygiène sont observées;
+ un processus adéquat à suivre en cas de situation d'urgence est intégré
+dans le système d'assurance de qualité de la pharmacie;
+ l'assurance responsabilité civile de la pharmacie doit couvrir le risque lié aux
+activités de vaccination;
+ les pharmaciens doivent être en possession d'une formation en réanimation;
+le certificat valable BLS-AED Generic Provider est exigé.
+6
+
+La vaccination ne peut être réalisée que sur des personnes âgées d'au
+moins 16 ans et ne présentant pas de risque particulier.
+7 Dans un contexte de pandémie, les pharmaciens répondant aux conditions
+
+de vaccination peuvent être sollicités à reconstituer les vaccins et à vacciner
+dans les centres de vaccination.
 Dispositions
 transitoires
 
@@ -1499,7 +1546,7 @@ b) l'ordonnance d'exécution du 6 décembre 1978 relative à la loi fédérale d
 3 octobre 1951 sur les stupéfiants, ainsi qu'à l'ordonnance fédérale du 4
 mars 1952.
 
-28
+29
 
 812.41
 
@@ -1529,10 +1576,8 @@ RS 812.121
 10) RSJU 175.1
 11) Introduit par le ch. I de l'ordonnance du 12 novembre 2013, en vigueur depuis le 1 er janvier
 2014
+12) Nouvelle teneur selon le ch. I de l'ordonnance du 26 janvier 2021
+13) Introduit par le ch. I de l'ordonnance du 26 janvier 2021
 2)
-
-29
-
-812.41
 
 30
