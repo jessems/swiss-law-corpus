@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2020-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20201028/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20201028-de-xml-1.xml"
+version: "2021-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210127/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210127-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 28. Oktober 2020)
+(Stand am 27. Januar 2021)
 
 Übersetzung
 
@@ -318,12 +318,13 @@ Jede Vertragspartei kann jederzeit vor Inkrafttreten dieser Änderung für sie e
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 28. Oktober 2020
+Geltungsbereich am 27. Januar 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 18. Januar | 2019 | 18. April | 2019 |
 | Andorra | 23. Januar | 2019 | 23. April | 2019 |
+| Angola | 16. November | 2020 | 14. Februar | 2021 |
 | Argentinien | 22. November | 2019 | 20. Februar | 2020 |
 | Armenien | 2. Mai | 2019 | 31. Juli | 2019 |
 | Äthiopien | 5. Juli | 2019 | 3. Oktober | 2019 |
@@ -360,6 +361,7 @@ Geltungsbereich am 28. Oktober 2020
 | Japan | 18. Dezember | 2018 | 1. Januar | 2019 |
 | Jordanien | 16. Oktober | 2019 | 14. Januar | 2020 |
 | Kanada | 3. November | 2017 | 1. Januar | 2019 |
+| Kap Verde | 28. Oktober | 2020 | 26. Januar | 2021 |
 | Kirgisistan | 8. September | 2020 | 7. Dezember | 2020 |
 | Kiribati | 26. Oktober | 2018 | 1. Januar | 2019 |
 | Komoren | 16. November | 2017 | 1. Januar | 2019 |
@@ -375,6 +377,7 @@ Geltungsbereich am 28. Oktober 2020
 | Litauen | 24. Juli | 2018 | 1. Januar | 2019 |
 | Luxemburg | 16. November | 2017 | 1. Januar | 2019 |
 | Malawi | 21. November | 2017 | 1. Januar | 2019 |
+| Malaysia | 21. Oktober | 2020 | 19. Januar | 2021 |
 | Malediven | 13. November | 2017 | 1. Januar | 2019 |
 | Mali | 31. März | 2017 | 1. Januar | 2019 |
 | Marshallinseln | 15. Mai | 2017 | 1. Januar | 2019 |
@@ -403,6 +406,7 @@ Geltungsbereich am 28. Oktober 2020
 | Rumänien | 1. Juli | 2020 | 29. September | 2020 |
 | Russland | 3. Oktober | 2020 | 1. Januar | 2021 |
 | Samoa | 23. März | 2018 | 1. Januar | 2019 |
+| San Marino | 20. Oktober | 2020 | 18. Januar | 2021 |
 | São Tomé und Príncipe | 4. Oktober | 2019 | 2. Januar | 2020 |
 | Schweden | 17. November | 2017 | 1. Januar | 2019 |
 | Schweiz | 7. November | 2018 | 1. Januar | 2019 |
