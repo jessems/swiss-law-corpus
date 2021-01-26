@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2020-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20201028/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20201028-fr-xml-1.xml"
+version: "2021-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210127/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210127-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Instrument de ratification déposé par la Suisse le 7 novembre 2018
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2019
 
-(Etat le 28 octobre 2020)
+(Etat le 27 janvier 2021)
 
 Texte original
 
@@ -319,7 +319,7 @@ Toute Partie peut, à tout moment avant l’entrée en vigueur du présent Amend
 
 (Suivent les signatures)
 
-Champ d’application le 28 octobre 2020
+Champ d’application le 27 janvier 2021
 
 | états parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -327,6 +327,7 @@ Champ d’application le 28 octobre 2020
 | Albanie | 18 janvier | 2019 | 18 avril | 2019 |
 | Allemagne | 14 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Andorre | 23 janvier | 2019 | 23 avril | 2019 |
+| Angola | 16 novembre | 2020 | 14 février | 2021 |
 | Argentine | 22 novembre | 2019 | 20 février | 2020 |
 | Arménie | 2 mai | 2019 | 31 juillet | 2019 |
 | Australie | 27 octobre | 2017 | 1<sup>er</sup> janvier | 2019 |
@@ -341,6 +342,7 @@ Champ d’application le 28 octobre 2020
 | Bulgarie | 1<sup>er</sup> mai | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Burkina Faso | 26 juillet | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Canada | 3 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Cap-Vert | 28 octobre | 2020 | 26 janvier | 2021 |
 | Chili | 19 septembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Chypre | 22 juillet | 2019 | 20 octobre | 2019 |
 | Comores | 16 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
@@ -379,6 +381,7 @@ Champ d’application le 28 octobre 2020
 | Lituanie | 24 juillet | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Luxembourg | 16 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Macédoine du Nord | 12 mars | 2020 | 10 juin | 2020 |
+| Malaisie | 21 octobre | 2020 | 19 janvier | 2021 |
 | Malawi | 21 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Maldives | 13 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Mali | 31 mars | 2017 | 1<sup>er</sup> janvier | 2019 |
@@ -409,6 +412,7 @@ Champ d’application le 28 octobre 2020
 | Russie | 3 octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Rwanda | 23 mai | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Samoa | 23 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Saint-Marin | 20 octobre | 2020 | 18 janvier | 2021 |
 | Saint-Siège* | 17 juin | 2020 A | 15 septembre | 2020 |
 | Sao Tomé-et-Principe | 4 octobre | 2019 | 2 janvier | 2020 |
 | Sénégal | 31 août | 2018 | 1<sup>er</sup> janvier | 2019 |

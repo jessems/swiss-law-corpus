@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2020-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20201028/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20201028-it-xml-1.xml"
+version: "2021-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210127/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210127-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018
 
 Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 28 ottobre 2020)
+(Stato 27 gennaio 2021)
 
 Traduzione
 
@@ -321,12 +321,13 @@ Ogni Parte può, in qualsiasi momento prima che il presente emendamento entri in
 
 (Seguono le firme)
 
-Campo d’applicazione il 28 ottobre 2020
+Campo d’applicazione il 27 gennaio 2021
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 18 gennaio | 2019 | 18 aprile | 2019 |
 | Andorra | 23 gennaio | 2019 | 23 aprile | 2019 |
+| Angola | 16 novembre | 2020 | 14 febbraio | 2021 |
 | Argentina | 22 novembre | 2019 | 20 febbraio | 2020 |
 | Armenia | 2 maggio | 2019 | 31 luglio | 2019 |
 | Australia | 27 ottobre | 2017 | 1° gennaio | 2019 |
@@ -340,6 +341,7 @@ Campo d’applicazione il 28 ottobre 2020
 | Botswana | 19 settembre | 2020 | 18 dicembre | 2020 |
 | Bulgaria | 1° maggio | 2018 | 1° gennaio | 2019 |
 | Burkina Faso | 26 luglio | 2018 | 1° gennaio | 2019 |
+| Capo Verde | 28 ottobre | 2020 | 26 gennaio | 2021 |
 | Canada | 3 novembre | 2017 | 1° gennaio | 2019 |
 | Ceca, Repubblica | 27 settembre | 2018 | 1° gennaio | 2019 |
 | Ciad | 26 marzo | 2019 | 24 giugno | 2019 |
@@ -382,6 +384,7 @@ Campo d’applicazione il 28 ottobre 2020
 | Lussemburgo | 16 novembre | 2017 | 1° gennaio | 2019 |
 | Macedonia del Nord | 12 marzo | 2020 | 10 giugno | 2020 |
 | Malawi | 21 novembre | 2017 | 1° gennaio | 2019 |
+| Malaysia | 21 ottobre | 2020 | 19 gennaio | 2021 |
 | Maldive | 13 novembre | 2017 | 1° gennaio | 2019 |
 | Mali | 31 marzo | 2017 | 1° gennaio | 2019 |
 | Maurizio | 1° ottobre | 2019 | 30 dicembre | 2019 |
@@ -409,6 +412,7 @@ Campo d’applicazione il 28 ottobre 2020
 | Ruanda | 23 maggio | 2017 | 1° gennaio | 2019 |
 | Russia | 3 ottobre | 2020 | 1o gennaio | 2021 |
 | Samoa | 23 marzo | 2018 | 1° gennaio | 2019 |
+| San Marino | 20 ottobre | 2020 | 18 gennaio | 2021 |
 | Santa Sede* | 17 giugno | 2020 A | 15 settembre | 2020 |
 | São Tomé e Príncipe | 4 ottobre | 2019 | 2 gennaio | 2020 |
 | Seicelle | 20 agosto | 2019 | 18 novembre | 2019 |
