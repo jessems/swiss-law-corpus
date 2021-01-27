@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210118/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210118-fr-xml-2.xml"
+version: "2021-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210128/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210128-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 18 janvier 2021)
+du 19 juin 2020 (Etat le 28 janvier 2021)
 
 Le Conseil fédéral suisse,
 
@@ -228,14 +228,29 @@ Les masques faciaux pour lesquels aucune procédure d’évaluation de la confor
 
 <sup>6</sup> Les obligations concernant l’observation des produits au sens de l’ODim, en particulier l’obligation de collecter et de déclarer les incidents graves, continuent de s’appliquer.
 
-###### Art. 24[^24] Établissements autorisés à effectuer des tests rapides non automatisés à usage individuel pour la détection directe du SARS-CoV-2
+###### Art. 23a[^24] Exception pour les masques de protection respiratoire
+
+<sup>1</sup> Les masques de protection respiratoire qui ne répondent pas aux principes et procédures d’évaluation de la conformité selon l’art. 3, al. 2, de l’ordonnance du 25 octobre 2017 sur les EPI (OEPI)[^25] et dont la divergence par rapport à ces principes et procédures n’a pas été approuvée en vertu de l’art. 24, al. 3, figurant dans la version du 22 juin 2020[^26] ne doivent pas être mis à disposition sur le marché.
+
+<sup>2</sup>
+
+Les masques de protection respiratoire visés à l’al. 1 qui se trouvent dans les stocks de la Confédération et des cantons peuvent être remis à des hôpitaux, établissements médico-sociaux, organisations de soin aux malades et pour l’aide à domicile privés, ainsi qu’à des institutions de la Confédération et des cantons comme l’armée, la protection civile, les hôpitaux et les prisons si le service de la Confédération ou du canton qui est responsable de la remise garantit:
+
+- a. un niveau de sécurité équivalent en fonction des exigences légales en vigueur prévues par l’OEPI, au moyen d’un essai par un organisme d’évaluation de la conformité européen reconnu pour les masques de protection respiratoire, et
+- b. la traçabilité.
+
+<sup>3</sup> L’information sur le produit est disponible lors de la remise et est rédigé au moins dans une langue officielle ou en anglais. Il doit être garanti que les utilisateurs disposent des prérequis nécessaires pour utiliser le produit conformément à sa destination.
+
+###### Art. 24[^27] Établissements autorisés à effectuer des tests rapides non automatisés à usage individuel pour la détection directe du SARS-CoV-2
 
 <sup>1</sup>
 
 Les tests rapides non automatisés à usage individuel pour la détection directe du SARS-CoV-2 (tests rapides SARS-CoV-2) peuvent être effectués uniquement dans les établissements suivants:
 
-- a. les laboratoires autorisés au sens de l’art. 16 de la loi du 28 septembre 2012 sur les épidémies (LEp)[^25] et les points de prélèvement de l’échantillon exploités par ceux-ci;
-- b. les cabinets médicaux, les pharmacies et les hôpitaux, ainsi que les centres de tests exploités par le canton ou sur son mandat.
+- a. les laboratoires autorisés au sens de l’art. 16 de la loi du 28 septembre 2012 sur les épidémies (LEp)[^28] et les points de prélèvement de l’échantillon exploités par ceux-ci;
+- b.[^29] les cabinets médicaux, les pharmacies, les hôpitaux, les établissements médico-sociaux, les institutions médico-sociales et les centres de tests exploités par le canton ou sur son mandat.
+
+<sup>1bis</sup> Ils peuvent également être effectués au sein et par des organisations de soins et d’aide ou par celles-ci à domicile.[^30]
 
 <sup>2</sup> Les tests rapides SARS-CoV-2 peuvent aussi être effectués en dehors des établissements visés à l’al. 1, à condition qu’un responsable de laboratoire, un médecin ou un pharmacien assume la responsabilité du respect des exigences fixées aux art. 24 à 24*b*.
 
@@ -248,7 +263,7 @@ Les tests rapides SARS-CoV-2 basés sur des analyses de biologie moléculaire pe
 
 <sup>4</sup>
 
-Les établissements visés à l’al. 1, let. b, peuvent effectuer les tests rapides SARS-CoV-2 sans autorisation au sens de l’art. 16 LEp et hors milieu confiné s’ils remplissent les conditions suivantes:
+Les établissements visés aux al. 1, let. b, et 1<sup>bis</sup> peuvent effectuer des tests rapides SARS-CoV-2 sans autorisation au sens de l’art. 16 LEp et en dehors du milieu confiné si les conditions suivantes sont remplies:[^31]
 
 - a. des mesures de sécurité ainsi que des plans de protection appropriés pour la protection de l’être humain, des animaux, de l’environnement et de la diversité biologique sont prévus et respectés;
 - b. les tests sont effectués uniquement par du personnel spécifiquement instruit à cette fin et selon les instructions du fabricant du test;
@@ -258,9 +273,9 @@ Les établissements visés à l’al. 1, let. b, peuvent effectuer les tests rap
 
 <sup>5</sup> Par tests rapides SARS-CoV-2, on entend des méthodes qui détectent directement les antigènes ou l’acide ribonucléique du SARS-CoV-2. Les tests ne sont pas automatisés et sont effectués avec un minimum d’instruments; seule la lecture des résultats peut être automatisée.
 
-###### Art. 24a[^26] Tests rapides SARS-CoV-2 utilisés dans les établissements visés <br>à l’art. 24, al. 1, let. b
+###### Art. 24a[^32] Tests rapides SARS-CoV-2 utilisés par d’autres établissements <br>que les laboratoires autorisés au sens de l’art. 16 LEp[^33]
 
-<sup>1</sup> Dans les établissements visés à l’art. 24, al. 1, let. b, sont utilisés uniquement les systèmes de test pour lesquels la validation indépendante d’un laboratoire autorisé au sens de l’art. 16 LEp[^27] a démontré que la fiabilité et la performance satisfont aux critères minimaux visés par l’annexe 5*a*.
+<sup>1</sup> Pour les tests rapides SARS-CoV-2, seuls peuvent être utilisés les systèmes de test pour lesquels la validation indépendante d’un laboratoire autorisé au sens de l’art. 16 LEp a démontré que la fiabilité et la performance satisfont aux critères minimaux visés par l’annexe 5*a*.[^34]
 
 <sup>2</sup> En lieu et place des systèmes de test visé à l’al. 1, il est possible, dans des cas d’espèce, d’utiliser des systèmes validés par des établissements ou des laboratoires européens reconnus, pour autant que l’OFSP reconnaisse cette validation, en concertation avec la Société suisse de microbiologie (SSM) ou le Centre national de référence pour les infections virales émergentes (CRIVE).
 
@@ -268,13 +283,20 @@ Les établissements visés à l’al. 1, let. b, peuvent effectuer les tests rap
 
 <sup>4</sup> Le DFI peut adapter l’annexe 5*a* aux développements techniques et scientifiques.
 
-###### Art. 24b[^28] Personnes sur lesquelles les tests rapides SARS-CoV-2 <br>peuvent être effectués
+<sup>5</sup>
 
-<sup>1</sup> Les tests rapides SARS-CoV-2 peuvent être effectués uniquement sur des personnes qui remplissent les critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 18 décembre 2020[^29].
+Les al. 1 à 4 ne s’appliquent pas aux tests rapides SARS-CoV-2 effectués par:
+
+- a. les laboratoires autorisés au sens de l’art. 16 LEp et les points de prélèvement de l’échantillon exploités par ceux-ci;
+- b. les établissements qui ne sont pas des laboratoires, mais qui sont contractuellement sous la surveillance et la responsabilité directes et actives d’un laboratoire autorisé et dont l’activité est exploitée par celui-ci.[^35]
+
+###### Art. 24b[^36] Personnes sur lesquelles les tests rapides SARS-CoV-2 <br>peuvent être effectués
+
+<sup>1</sup> Les tests rapides SARS-CoV-2 peuvent être effectués uniquement sur des personnes qui remplissent les critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 27 janvier 2021[^37].[^38]
 
 <sup>2</sup>
 
-Ils peuvent également être effectués sur des personnes qui ne remplissent pas les critères prévus à l’al. 1 dans les établissements visés à l’art. 24, al. 1, ou en dehors de ces établissements, pour autant que l’art. 24, al. 2, soit respecté si:
+Ils peuvent également être effectués sur des personnes qui ne remplissent pas les critères visés à l’al. 1 si:[^39]
 
 - a. les exigences des art. 24, al. 4, et 24*a*sont remplies;
 - b.
@@ -284,17 +306,17 @@ Ils peuvent également être effectués sur des personnes qui ne remplissent pas
 
 <sup>3</sup> L’OFSP publie des informations relatives à l’utilisation des tests rapides SARS-CoV-sur des personnes qui ne remplissent pas les critères prévus à l’al. 1.
 
-###### Art. 24c[^30] Liste des tests rapides SARS-CoV-2
+###### Art. 24c[^40] Liste des tests rapides SARS-CoV-2
 
 <sup>1</sup> L’OFSP établit une liste des tests rapides SARS-CoV-2 qui peuvent être utilisés.
 
 <sup>2</sup> Il publie la liste sur son site Internet et l’actualise.
 
-###### Art. 24d[^31] Compétence des cantons dans la réalisation des tests rapides SARS-CoV-2
+###### Art. 24d[^41] Compétence des cantons dans la réalisation des tests rapides SARS-CoV-2
 
-Les cantons sont responsables du contrôle du respect des exigences fixées aux art. 24 à 24*b* et de leur mise en œuvre dans les établissements visés à l’art. 24, al. 1, let. b.
+Les cantons sont responsables du contrôle du respect des exigences fixées aux art. 24 à 24*b*et de leur mise en œuvre pour les tests rapides SARS-CoV-2 qui ne sont pas effectués dans les établissements visés à l’art. 24, al. 1, let. a.
 
-###### Art. 24e[^32] Communication de données
+###### Art. 24e[^42] Communication de données
 
 Swissmedic peut communiquer aux services fédéraux visés à l’art. 12, al. 1, les données relatives aux biens médicaux importants, dans la mesure où elles sont nécessaires à l’exécution de la présente ordonnance. Ces données ne doivent pas contenir de données personnelles sensibles.
 
@@ -313,47 +335,88 @@ Swissmedic peut communiquer aux services fédéraux visés à l’art. 12, al. 1
 
 <sup>3</sup> Les hôpitaux et cliniques doivent veiller à ce que l’approvisionnement en médicaments pour les patients atteints du COVID-19 ainsi que pour les examens et traitements urgents soit garanti dans les domaines stationnaire et ambulatoire.
 
-###### Art. 26[^33] Prise en charge des coûts des analyses pour le SARS-CoV-2
+###### Art. 26[^43] Prise en charge des coûts des analyses pour le SARS-CoV-2
 
-<sup>1</sup> La Confédération prend en charge les coûts des analyses de biologie moléculaire pour le SARS-CoV-2, des analyses des anticorps contre le SARS-CoV-2, des analyses des antigènes du SARS-CoV-2 par immunologie et des tests rapides SARS-CoV-2 (analyses pour le SARS-CoV-2) effectués en ambulatoire sur des personnes qui remplissent les critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 18 décembre 2020[^34]. Les prestations dont les coûts sont pris en charge et les montants maximaux par prestation sont fixés à l’annexe 6. Le DFI peut adapter les montants maximaux à l’évolution des coûts effectifs.[^35]
+<sup>1</sup> La Confédération prend en charge les coûts des analyses pour le SARS-CoV-2 effectués en ambulatoire, conformément à l’annexe 6, sur des personnes qui remplissent les critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 27 janvier 2021[^44]. Les prestations dont les coûts sont pris en charge et les montants maximaux par prestation sont fixés à l’annexe 6. Le DFI peut adapter les montants maximaux à l’évolution des coûts effectifs.[^45]
 
 <sup>2</sup>
 
 La Confédération prend en charge les coûts uniquement si les prestations visées à l’annexe 6 sont fournies par les fournisseurs de prestations suivants:
 
 - a.
-  les fournisseurs de prestations visés par la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^36]:
+  les fournisseurs de prestations visés par la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^46]:
   - 1. médecins,
   - 2. pharmaciens,
   - 3. hôpitaux,
-  - 4. laboratoires au sens de l’art. 54, al. 3, de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)[^37] et laboratoires d’hôpitaux au sens de l’art. 54, al. 2, OAMal, titulaires d’une autorisation conformément à l’art. 16, al. 1, LEp[^38];
-- b. les centres de tests exploités par le canton ou sur son mandat.
+  - 4. laboratoires visés à l’art. 54, al. 3, de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)[^47] et laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui disposent d’une autorisation conformément à l’art. 16, al. 1, LEp,
+  - 5. établissements médicaux-sociaux,
+  - 6. organisations de soins et d’aide à domicile;
+- b. les centres de tests exploités par le canton ou sur son mandat;
+- c. maisons pour personnes âgées;
+- d. institutions médico-sociales.[^48]
 
-<sup>3</sup> Les caisses-maladie visées à l’art. 2 de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^39] et l’assurance militaire sont les débiteurs de la rémunération des prestations envers les fournisseurs de prestations visés à l’al. 2 selon le système du tiers payant au sens de l’art. 42, al. 2, LAMal.
+<sup>3</sup> La demande d’analyse adressée au laboratoire doit contenir les indications nécessaires à la facturation électronique, notamment le numéro d’assuré ou de client de la personne testée auprès de l’assureur.[^49]
 
 <sup>4</sup> Aucune participation aux coûts au sens de l’art. 64 LAMal n’est prélevée pour les prestations énumérées à l’annexe 6.
 
 <sup>5</sup> Dans le cadre des prestations énumérées à l’annexe 6, les fournisseurs de prestations visés à l’al. 2 ne peuvent facturer aucun coût supplémentaire aux personnes testées. En outre, ils doivent répercuter sur le débiteur de la rémunération les avantages directs ou indirects sur la base des montants énumérés à l’annexe 6, ch. 1 à 3.
 
-<sup>6</sup> La Confédération ne prend pas en charge les coûts des analyses pour le SARS-CoV-2 effectuées sur des personnes qui ne remplissent pas les critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 18 décembre 2020.[^40]
+<sup>6</sup> La Confédération ne prend pas en charge les coûts des analyses pour le SARS-CoV-2 effectuées sur des personnes qui ne remplissent pas les critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 27 janvier 2021.[^50]
 
-###### Art. 26a[^41] Procédure pour la prise en charge des coûts d’analyses pour le SARS-CoV-2
+###### Art. 26a[^51] Débiteurs de la rémunération des prestations
 
-<sup>1</sup> Les fournisseurs de prestations visés à l’art. 26, al. 2, envoient les factures relatives aux prestations visées à l’annexe 6 à l’assureur au plus tard six mois après la fourniture des prestations. La facture ne peut contenir que les prestations visées à l’annexe 6. Dans l’idéal, la transmission se fait par voie électronique.[^42]
+<sup>1</sup>
 
-<sup>2</sup> Les fournisseurs de prestations visés à l’art. 26, al. 2, ne peuvent pas facturer les prestations visées à l’annexe 6, ch. 1, selon la position 3186.00 de l’annexe 3 de l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins[^43].
+Si l’analyse pour le SARS-CoV-2 est effectuée conformément aux ch. 1 à 4.3 des critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 27 janvier 2021[^52] par un fournisseur de prestations visé à l’art. 26, al. 2, qui dispose d’un numéro au registre des codes-créanciers (numéro RCC), la rémunération des prestations est due selon le système du tiers payant au sens de l’art. 42, al. 2, LAMal[^53] par les assureurs suivants:
 
-<sup>3</sup> L’assureur compétent est celui visé à l’art. 26, al. 3, auprès duquel la personne testée a contracté une assurance-maladie. L’institution commune au sens de l’art. 18, LAMal[^44] est responsable pour les personnes qui ne sont pas assurées en Suisse.
+- a. pour les personnes qui disposent d’une assurance obligatoire des soins au sens de la LAMal, par la caisse-maladie visée à l’art. 2 de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^54], auprès de laquelle la personne testée est assurée;
+- b. pour les personnes qui sont assurées en cas de maladie auprès de l’assurance militaire, par l’assurance militaire;
+- c. pour les personnes qui ne disposent pas d’une assurance obligatoire des soins au sens de la LAMal, par l’institution commune visée à l’art. 18 LAMal.
 
-<sup>4</sup> Les assureurs contrôlent les factures et vérifient si les prestations au sens de l’annexe 6 sont correctement facturées par un fournisseur de prestations selon l’art. 26, al. 2. Ils traitent les données conformément aux art. 84 à 84*b* LAMal.
+<sup>2</sup> Si l’analyse pour le SARS-CoV-2 est effectuée conformément aux ch. 1 à 4.3 des critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 27 janvier 2021 par un fournisseur de prestations visé à l’art. 26, al. 2, qui ne dispose pas d’un numéro RCC, le canton dans lequel est effectuée l’analyse pour le SARS-CoV-2 est le débiteur de la rémunération des prestations.
 
-<sup>5</sup> Ils communiquent à l’OFSP le nombre d’analyses qu’ils ont remboursées aux fournisseurs de prestations visés à l’art. 26, al. 2, ainsi que le montant remboursé au début des mois de janvier, d’avril, de juillet et d’octobre. Les services de révision externes des assureurs et de l’institution commune procèdent à un contrôle annuel des communications et de l’exécution de contrôles appropriés au sens de l’al. 4 et font rapport à l’OFSP. L’OFSP peut demander aux assureurs et à l’institution commune des informations supplémentaires relatives aux montants remboursés par fournisseur de prestations visé à l’art. 26, al. 2.[^45]
+<sup>3</sup>
+
+Si l’analyse pour le SARS-CoV-2 est effectuée aux fins de prévention du COVID-19 chez les personnes vulnérables (ch. 4.4 des critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 27 janvier 2021), les fournisseurs de prestations visés à l’art. 26, al. 2, peuvent choisir d’imputer la prestation:
+
+- a. soit à l’assureur visé à l’al. 1, qui est le débiteur de la rémunération des prestations selon le système du tiers payant au sens de l’art. 42, al. 2, LAMal;
+- b. soit au canton dans lequel l’analyse pour le SARS-CoV-2 est effectuée.
+
+<sup>4</sup> Si l’analyse pour le SARS-CoV-2 est effectuée dans des situations présentant un risque de transmission élevé (ch. 4.5 des critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 27 janvier 2021), le canton dans lequel l’analyse pour le SARS-CoV-2 est effectuée est le débiteur de la rémunération des prestations.
+
+###### Art. 26b[^55] Procédure à suivre lorsque l’assureur est le débiteur de la rémunération de la prestation
+
+<sup>1</sup> Si un assureur est le débiteur de la rémunération de la prestation au sens de l’art. 26*a,* al. 1 et 3, let. a, les fournisseurs de prestations visés à l’art. 26, al. 2, envoient à l’assureur compétent la facture relative aux prestations visées à l’annexe 6 par personne testée. La facture ne peut contenir que les prestations visées à l’annexe 6. Dans l’idéal, la transmission se fait par voie électronique.
+
+<sup>2</sup> Dans les cas visés à l’art. 26*a*, al. 1, la facture peut être envoyée de cas en cas ou de manière groupée sur une base trimestrielle. Dans les cas visés à l’art. 26*a*, al. 3, let. a, la facture doit être envoyée de manière groupée sur une base trimestrielle. Dans tous les cas, la facture doit être envoyée au plus tard neuf mois après la fourniture des prestations.
+
+<sup>3</sup> Les fournisseurs de prestations visés à l’art. 26, al. 2, ne peuvent pas facturer les prestations visées à l’annexe 6 selon la position 3186.00 de l’annexe 3 de l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins (OPAS)[^56].
+
+<sup>4</sup> Les assureurs contrôlent les factures et vérifient si les prestations au sens de l’annexe 6 sont correctement facturées par un fournisseur de prestations selon l’art. 26, al. 2. Ils traitent les données conformément aux art. 84 à 84*b* LAMal[^57].
+
+<sup>5</sup> Ils communiquent à l’OFSP le nombre d’analyses qu’ils ont remboursées aux fournisseurs de prestations visés à l’art. 26, al. 2, ainsi que le montant remboursé au début des mois de janvier, d’avril, de juillet et d’octobre. Les services de révision externes des assureurs procèdent à un contrôle annuel des communications et de l’existence de contrôles appropriés au sens de l’al. 4 et font rapport à l’OFSP. L’OFSP peut demander aux assureurs des informations supplémentaires relatives aux montants remboursés par fournisseur de prestations visé à l’art. 26, al. 2.
 
 <sup>6</sup> Tous les trois mois, la Confédération paie aux assureurs les prestations qu’ils ont remboursées.
 
-<sup>7</sup> Si le fournisseur de prestations ne remplit pas son obligation de déclarer conformément à l’art. 12 LEp[^46], la Confédération peut exiger de lui la restitution du montant remboursé.
+<sup>7</sup> Si le fournisseur de prestations ne remplit pas son obligation de déclarer conformément à l’art. 12 LEp pour les analyses pour le SARS-CoV-2 visées à l’annexe 6, ch. 1.1 et 1.3 à 1.6, la Confédération peut exiger de lui la restitution du montant remboursé.
 
-<sup>8</sup> Les factures des analyses pour le SARS-CoV-2 effectuées sur des personnes qui ne remplissent pas les critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 18 décembre 2020[^47] doivent porter la mention « analyse pour le SARS-CoV-2 hors critères de prélèvement ».[^48]
+<sup>8</sup> Tous les trois mois, l’institution commune facture à l’OFSP ses frais administratifs liés à son activité en tant qu’assureur au sens de l’art. 26*a*, al. 1, let. c, et 3, let. a, sur la base de ses coûts effectifs. Le tarif horaire est de 95 francs et comprend les coûts liés aux salaires, aux prestations sociales et aux infrastructures. S’agissant des dépenses qui ne sont pas incluses dans les frais administratifs concernant d’éventuels révisions, modifications du système et intérêts négatifs, les coûts effectifs sont remboursés.
+
+<sup>9</sup> Les factures des analyses pour le SARS-CoV-2 effectuées sur des personnes qui ne remplissent pas les critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 27 janvier 2021[^58] doivent porter la mention «analyse pour le SARS-CoV-2 hors critères de prélèvement».
+
+###### Art. 26c[^59] Procédure à suivre lorsque le canton est le débiteur de la rémunération de la prestation
+
+<sup>1</sup> Si le canton est le débiteur de la rémunération de la prestation au sens de l’art. 26*a*, al. 2, 3, let. b, et 4, les fournisseurs de prestations visés à l’art. 26, al. 2, envoient la facture au canton compétent, au plus tard neuf mois après la fourniture des prestations, de manière groupée et sur une base trimestrielle. La facture ne peut contenir que les prestations visées à l’annexe 6. Dans l’idéal, la transmission se fait par voie électronique.
+
+<sup>2</sup> Les fournisseurs de prestations visés à l’art. 26, al. 2, ne peuvent pas facturer les prestations visées à l’annexe 6, selon la position 3186.00 de l’annexe 3 de l’OPAS[^60].
+
+<sup>3</sup> Les cantons contrôlent les factures et vérifient si les prestations au sens de l’annexe 6 sont correctement facturées par les fournisseurs de prestations visés à l’art. 26, al. 2. Ils sont tenus de respecter les dispositions cantonales en matière de protection des données.
+
+<sup>4</sup> Ils communiquent à l’OFSP le nombre d’analyses qu’ils ont remboursées aux fournisseurs de prestations visés à l’art. 26, al. 2, ainsi que le montant remboursé au début des mois de janvier, d’avril, de juillet et d’octobre.
+
+<sup>5</sup> Tous les trois mois, la Confédération paie aux cantons les prestations qu’ils ont remboursées.
+
+<sup>6</sup> Si le fournisseur de prestations ne remplit pas son obligation de déclarer conformément à l’art. 12 LEp pour les analyses pour le SARS-CoV-2 visées à l’annexe 6, ch. 1.1 et 1.3 à 1.6, la Confédération peut exiger de lui la restitution du montant remboursé.
 
 # Chapitre 4 Assemblées de sociétés
 
@@ -366,9 +429,9 @@ L’organisateur d’une assemblée de société peut, quel que soit le nombre p
 - a. par écrit ou sous forme électronique, ou
 - b. par l’intermédiaire d’un représentant indépendant désigné par l’organisateur.
 
-<sup>2</sup> Il est habilité à prendre cette décision durant toute la période visée à l’art. 29, al. 4. Il doit la notifier par écrit ou la publier sous forme électronique au plus tard 4 jours avant l’assemblée.[^49]
+<sup>2</sup> Il est habilité à prendre cette décision durant toute la période visée à l’art. 29, al. 4. Il doit la notifier par écrit ou la publier sous forme électronique au plus tard 4 jours avant l’assemblée.[^61]
 
-# Chapitre 4a[^50] Mesures de protection des employés vulnérables
+# Chapitre 4a[^62] Mesures de protection des employés vulnérables
 
 ###### Art. 27a
 
@@ -393,7 +456,7 @@ Si, pour des raisons dʼexploitation, la présence dʼemployés vulnérables sur
 
 <sup>8</sup> Les employés font valoir leur vulnérabilité moyennant une déclaration personnelle. Lʼemployeur peut exiger un certificat médical.
 
-<sup>9</sup> L’octroi des allocations pour perte de gain COVID-19 est régi par l’art. 2, al. 3<sup>quater</sup>, de l’ordonnance du 20 mars 2020 sur les pertes de gain COVID-19[^51].
+<sup>9</sup> L’octroi des allocations pour perte de gain COVID-19 est régi par l’art. 2, al. 3<sup>quater</sup>, de l’ordonnance du 20 mars 2020 sur les pertes de gain COVID-19[^63].
 
 <sup>10</sup> Par personnes vulnérables, on entend les femmes enceintes et les personnes qui n’ont pas été vaccinées contre le COVID-19 et qui souffrent notamment des pathologies suivantes: hypertension artérielle, diabète, maladie cardio-vasculaire, affection chronique des voies respiratoires, faiblesse immunitaire due à une maladie ou à un traitement, cancer, obésité.
 
@@ -401,15 +464,15 @@ Si, pour des raisons dʼexploitation, la présence dʼemployés vulnérables sur
 
 <sup>12</sup> LʼOFSP actualise en permanence lʼannexe 7.
 
-<sup>13</sup> L’art. 10 de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^52] s’applique à la protection générale des employés.
+<sup>13</sup> L’art. 10 de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^64] s’applique à la protection générale des employés.
 
 # Chapitre 5 Dispositions finales
 
 ###### Art. 28 Abrogation d’un autre acte
 
-L’ordonnance 2 COVID-19 du 13 mars 2020[^53] est abrogée.
+L’ordonnance 2 COVID-19 du 13 mars 2020[^65] est abrogée.
 
-###### Art. 28a[^54] Disposition transitoire de la modification du 11 septembre 2020
+###### Art. 28a[^66] Disposition transitoire de la modification du 11 septembre 2020
 
 Les équipements de protection individuelle autorisés en vertu de l’art. 24 de l’ancien droit peuvent continuer à être mis sur le marché jusqu’au 30 juin 2021.
 
@@ -417,11 +480,11 @@ Les équipements de protection individuelle autorisés en vertu de l’art. 24 d
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 22 juin 2020 à 0 h 00.
 
-<sup>2</sup> Elle a effet jusqu’au 13 septembre 2020.[^55]
+<sup>2</sup> Elle a effet jusqu’au 13 septembre 2020.[^67]
 
-<sup>3</sup> ...[^56]
+<sup>3</sup> ...[^68]
 
-<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2021.[^57]
+<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2021.[^69]
 
 Annexe 1
 
@@ -559,7 +622,7 @@ Annexe 4
 
 45. Gaz médicaux
 
-## 2. Dispositifs médicaux au sens de l’ordonnance du 17 octobre 2001 <br>sur les dispositifs médicaux[^58]
+## 2. Dispositifs médicaux au sens de l’ordonnance du 17 octobre 2001 <br>sur les dispositifs médicaux[^70]
 
 1. Appareils de respiration
 
@@ -577,9 +640,11 @@ Annexe 4
 
 8. Set de prélèvements (tubes et écouvillons)
 
+9. Seringues non réutilisables et aiguilles non réutilisables
+
 ## 3. Équipements de protection individuelle et autres équipements
 
-### 3.1 Équipements de protection individuelle au sens de l’ordonnance <br>du 25 octobre 2017 sur les EPI[^59]
+### 3.1 Équipements de protection individuelle au sens de l’ordonnance <br>du 25 octobre 2017 sur les EPI[^71]
 
 - 1. Masques de protection respiratoire (FFP2 et FFP3)
 - 2. Surblouses
@@ -631,48 +696,55 @@ Annexe 5a
 
 Annexe 6
 
-(Art. 26 et 26*a*)
+(art. 26, 26*b* et 26*c*)
 
-# Prestations et montants maximaux pris en charge pour les analyses pour le SARS-CoV-2
+# Prestations et montants maximaux pris en charge<br>pour les analyses pour le SARS-CoV-2
 
-## 1. Analyses par biologie moléculaire pour le SARS-CoV-2
+## 1 Analyses pour le SARS-CoV-2 conformément aux ch. 1 à 4.3 <br>des critères de suspicion, de prélèvement d’échantillons <br>et de déclaration de l’OFSP du 27 janvier 2021[^72]
 
-- 1.1 La Confédération prend en charge au maximum 156 francs pour les analyses de biologie moléculaire pour le SARS-CoV-2.
-- 1.2.
-  Le montant du ch. 1.1 comprend les prestations et les coûts suivants:
+### 1.1 Analyses par biologie moléculaire pour le SARS-CoV-2
+
+- 1.1.1 La Confédération prend en charge au maximum 156 francs pour les analyses de biologie moléculaire pour le SARS-CoV-2.
+- 1.1.2.
+  Le montant du ch. 1.1.1 comprend les prestations et les coûts suivants:
   - a. pour le prélèvement de l’échantillon:
 
 | Prestation | Montant maximal |
 |---|---|
 | Pour la réalisation de l’entretien avec le patient, le prélèvement de l’échantillon, y compris le matériel de protection, par un fournisseur de prestations au sens de l’art. 26, al. 2 | 25 francs |
-| Pour la transmission des résultats de l’analyse par <br>un fournisseur de prestations au sens de l’art. 26, al. 2, à la personne testée et aux autorités compétentes selon l’art. 12, al. 1, LEp[^60], ainsi que pour la demande du code d’autorisation généré par l’application de traçage de proximité pour le coronavirus SARS-CoV-2 (système TP) en cas d’infection avérée | 2,50 francs |
+| Pour la transmission des résultats de l’analyse par <br>un fournisseur de prestations au sens de l’art. 26, al. 2, à la personne testée et aux autorités compétentes selon l’art. 12, al. 1, LEp, ainsi que pour la demande du code d’autorisation généré par l’application de traçage de proximité pour le coronavirus SARS-CoV-2 (système TP) en cas d’infection avérée | 2,50 francs |
 | Pour un entretien détaillé médecin-patient avec pose de l’indication par le médecin, pour autant qu’un tel entretien soit effectué | 22,50 francs |
 
 - b. pour l’analyse de biologie moléculaire:
 
 | Prestation | Montant maximal |
 |---|---|
-| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal[^61] et mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2,<br>à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 106 francs <br><br><br><br> 82 francs<br><br> 24 francs |
-| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal qui n’ont pas été mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2, à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp <br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 87 francs <br><br><br><br> 82 francs <br><br> 5 francs |
-| Pour la réalisation par des laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal pour les besoins propres de l’hôpital, à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 87 francs <br><br><br> 82 francs <br><br> 5 francs |
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal[^73], ou par des laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui ont été mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2, à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 106 francs <br><br><br><br> 82 francs<br><br> 24 francs |
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal, ou par des laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui n’ont pas été mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2, à savoir:<br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 87 francs <br><br><br><br> 82 francs<br><br> 5 francs |
 
-### 1.1 à 1.4...[^62]
+## 1.2 Analyses poolées par biologie moléculaire pour le SARS-CoV-2
 
-### 1.5 Deuxième test PCR spécifique aux mutations du SARS-CoV-2
-
-- 1.5.1 La Confédération prend en charge au maximum 106 francs pour le deuxième test PCR spécifique aux mutations du SARS-CoV-2.
-- 1.5.2 Le montant du ch. 1.5.1 comprend les prestations et les coûts suivants:
+- 1.2.1 La Confédération prend en charge au maximum 273,50 francs pour les analyses poolées par biologie moléculaire pour le SARS-CoV-2.
+- 1.2.2.
+  Le montant du ch. 1.2.1 comprend les prestations et les coûts suivants:
+  - a. pour le prélèvement de l’échantillon:
 
 | Prestation | Montant maximal |
 |---|---|
-| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal, ou par des laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui n’ont pas été mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2: pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp | 82 francs |
-| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal, ou par des laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui ont été <br><br>mandatés par un fournisseur de prestations au sens de l’art. 26, al. 2, à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 106 francs <br><br><br><br><br> 82 francs<br><br> 24 francs |
+| Pour l’entretien avec le patient, le prélèvement de l’échantillon, y compris le matériel de protection, par un fournisseur de prestations au sens de l’art. 26, al. 2 Pour un entretien détaillé médecin-patient avec pose de l’indication par le médecin, pour autant qu’un tel entretien soit effectué | 25 francs <br><br><br>22,50 francs |
 
-## 2. Analyses des anticorps contre le SARS-CoV-2
+- b. pour l’analyse poolée par biologie moléculaire:
 
-- 2.1 La Confédération prend en charge au maximum 99 francs pour les analyses des anticorps contre le SARS-CoV-2.
-- 2.2
-  Le montant du ch. 2.1 comprend les prestations et les coûts suivants:
+| Prestation | Montant maximal |
+|---|---|
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal, ou par des laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui ont été mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2, à savoir: pour l’analyse avec taille minimale<br> du pool = 4<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement<br> supplément selon la taille du pool: pool >4 pool >9 pool >14 pool >19 | 226 francs <br> 82 francs<br><br> 24 francs <br> 30 francs 60 francs 90 francs 120 francs |
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal ou par des laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui n’ont pas été mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2, <br>à savoir:<br> pour l’analyse avec taille minimale du pool = 4<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement supplément selon la taille du pool: pool >4 pool >9 pool >14 pool >19 | 207 francs <br><br><br><br> 82 francs <br> 5 francs <br> 30 francs 60 francs 90 francs 120 francs |
+
+### 1.3 Analyses des anticorps contre le SARS-CoV-2
+
+- 1.3.1 La Confédération prend en charge au maximum 99 francs pour les analyses des anticorps contre le SARS-CoV-2.
+- 1.3.2
+  Le montant du ch. 1.3.1 comprend les prestations et les coûts suivants:
   - a. pour le prélèvement de l’échantillon:
 
 | Prestation | Montant maximal |
@@ -685,13 +757,13 @@ Annexe 6
 
 | Prestation | Montant maximal |
 |---|---|
-| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal sur mandat du médecin cantonal, à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 49 francs <br><br><br> 25 francs<br><br> 24 francs |
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal sur mandat du médecin cantonal, à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 49 francs<br><br><br> 25 francs<br><br> 24 francs |
 
-## 3 Analyses des antigènes du SARS-CoV-2 par immunologie <br>et tests rapides antigéniques SARS-CoV-2
+## 1.4 Analyses des antigènes du SARS-CoV-2 par immunologie<br>et tests rapides SARS-CoV-2
 
-- 3.1 La Confédération prend en charge au maximum 99 francs pour l’analyse des antigènes du SARS-CoV-2 par immunologie ou pour un test rapide SARS-CoV-2.
-- 3.2
-  Le montant du ch. 3.1 comprend les prestations et les coûts suivants:
+- 1.4.1 La Confédération prend en charge au maximum 99 francs pour les analyses des antigènes du SARS-CoV-2 par immunologie ou pour un test rapide SARS-CoV-2.
+- 1.4.2
+  Le montant du ch. 1.4.1 comprend les prestations et les coûts suivants:
   - a. pour le prélèvement de l’échantillon:
 
 | Prestation | Montant maximal |
@@ -704,14 +776,81 @@ Annexe 6
 
 | Prestation | Montant maximal |
 |---|---|
-| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal qui n’ont pas été mandatés <br>par un autre fournisseur de prestations au sens de l’art. 26, al. 2, à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat | 30 francs <br><br><br><br> 25 francs<br><br> 5 francs |
-| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal et mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2, <br>à savoir:<br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp <br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 49 francs <br><br><br><br> 25 francs<br><br> 24 francs |
-| Pour la réalisation par un autre fournisseur de prestations au sens de l’art. 26, al. 2, à savoir:<br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp <br> pour le traitement du mandat | 30 francs <br><br> 25 francs<br><br> 5 francs |
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal qui n’ont pas été mandatés <br>par un autre fournisseur de prestations au sens de l’art. 26, al. 2, à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat | 30 francs<br><br><br><br> 25 francs<br> <br> 5 francs |
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal et mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2, <br>à savoir:<br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp <br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 49 francs<br><br><br><br> 25 francs <br><br> 24 francs |
+| Pour la réalisation par un autre fournisseur de prestations au sens de l’art. 26, al. 2, à savoir:<br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp <br> pour le traitement du mandat | <br>30 francs<br> 25 francs <br><br> 5 francs |
 
-## 4 Prise en charge de plusieurs analyses réalisées le même jour <br>sur une personne
+## 1.5 Deuxième test PCR spécifique aux mutations du SARS-CoV-2
 
-- 4.1 Si une analyse de biologie moléculaire pour le SARS-CoV-2 selon le ch. 1 et une analyse des anticorps contre le SARS-CoV-2 selon le ch. 2 sont réalisées le même jour sur une personne, la Confédération prend en charge une seule fois le montant pour le prélèvement de l’échantillon selon les ch. 1.2, let. a, et 2.2, let. a, et une seule fois le montant comprenant le traitement du mandat, les frais généraux et le matériel de prélèvement visé aux ch. 1.2, let. b, et 2.2, let. b.
-- 4.2 Si une analyse de biologie moléculaire pour le SARS-CoV-2 selon le ch. 1 et une analyse des antigènes du SARS-CoV-2 ou un test rapide SARS-CoV-2 selon le ch. 3 sont réalisés le même jour sur une personne, la Confédération prend en charge une seule fois le montant pour le prélèvement de l’échantillon selon les ch. 1.2, let. a, et 3.2, let. a, et une seule fois le montant comprenant le traitement du mandat, les frais généraux et le matériel de prélèvement, respectivement une seule fois pour le traitement du mandat visé aux ch. 1.2, let. b, et 3.2, let. b.
+- 1.5.1 La Confédération prend en charge au maximum 106 francs pour le deuxième test PCR spécifique aux mutations du SARS-CoV-2.
+- 1.5.2 Le montant du ch. 1.5.1 comprend les prestations et les coûts suivants:
+
+| Prestation | Montant maximal |
+|---|---|
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal, ou par des laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui n’ont pas été mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2: pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp | 82 francs |
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal, ou par des laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui ont été <br><br>mandatés par un fournisseur de prestations au sens de l’art. 26, al. 2, à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 106 francs <br><br><br><br><br> 82 francs<br><br> 24 francs |
+
+## 1.6 Séquençage du SARS-CoV-2
+
+- 1.6.1 La Confédération prend en charge au maximum 243,50 francs pour le séquençage du SARS-CoV-2.
+- 1.6.2. Le montant du ch. 1.6.1 comprend les prestations et les coûts suivants:
+
+| Prestation | Montant maximal |
+|---|---|
+| Pour la réalisation par des laboratoires de diagnostic microbiologique avec une accréditation auprès du Service d’accréditation suisse (SAS) dans le domaine du séquençage[^74]; ou par des laboratoires de référence qui satisfont aux conditions visées à l’art. 17 LEp, sur mandat spécifique du médecin cantonal, à savoir: <br> pour l’analyse et l’annonce aux autorités<br> compétentes selon l’art. 12, al. 2, LEp<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement | 243,50 francs <br><br><br><br><br><br><br> 219,50 francs <br> 24 francs |
+
+## 2. Analyses pour le SARS-CoV-2 dans des situations présentant <br>un risque élevé de transmission (ch. 4.5 des critères de suspicion, <br>de prélèvement dʼéchantillons et de déclaration de lʼOFSP <br>du 27 janvier 2021)
+
+- **2.1** **Tests rapides SARS-CoV-2**
+- 2.1.1 La Confédération prend en charge au maximum 34 francs pour les tests rapides SARS-CoV-2 dans des situations présentant un risque élevé de transmission.
+- 2.1.2. Le montant du ch. 2.1.1 comprend les prestations et les coûts suivants:
+
+| Prestation | Montant maximal |
+|---|---|
+| Pour le prélèvement de l’échantillon et la réalisation avec un test rapide SARS-CoV-2, y compris le matériel de test, le matériel de protection et le temps de travail, ainsi que pour l’analyse et le traitement du mandat par un fournisseur de prestations au sens de l’art. 26, al. 2 | 34 francs |
+
+- [tab] **2.2 Analyses poolées par biologie moléculaire pour le SARS-CoV-2**
+- 2.2.1 La Confédération prend en charge au maximum 244,50 francs pour les analyses poolées par biologie moléculaire pour le SARS-CoV-2 dans des situations présentant un risque élevé de transmission.
+- 2.2.2.
+  Le montant du ch. 2.2.1 comprend les prestations et les coûts suivants:
+  - a. pour le prélèvement de l’échantillon:
+
+| Prestation | Montant maximal |
+|---|---|
+| Pour le prélèvement de l’échantillon, y compris le matériel de protection et le temps de travail, ainsi que le traitement du mandat par un fournisseur de prestations au sens de l’art. 26, al. 2 | 18,50 francs |
+
+- b. pour l’analyse poolée par biologie moléculaire:
+
+| Prestation | Montant maximal |
+|---|---|
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal ou par des laboratoires <br>d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui ont <br>été mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2, à savoir:<br> pour l’analyse avec taille minimale <br> du pool = 4<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement supplément selon la taille du pool: pool >4 pool >9 pool >14 pool >19 | 226 francs <br><br> 82 francs<br><br> 24 francs 30 francs 60 francs 90 francs 120 francs |
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal ou par des laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui n’ont pas été mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2, à savoir: pour l’analyse avec taille minimale <br> du pool = 4<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement<br> supplément selon la taille du pool: pool >4 pool >9 pool >14 pool >19 | 207 francs <br><br><br><br> 82 francs<br><br> 5 francs <br><br> 30 francs 60 francs 90 francs 120 franc |
+
+### 3. Analyses pour le SARS-CoV-2 aux fins de prévention du COVID-19 chez les personnes vulnérables (ch. 4.4 des critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 27 janvier 2021)
+
+## 3.1 Tests rapides SARS-CoV-2
+
+- 3.1.1 La Confédération prend en charge au maximum 8 francs pour un test rapide SARS-CoV-2 aux fins de prévention du COVID-19 chez les personnes vulnérables.
+- 3.1.2 Le montant du ch. 3.1.1 comprend les prestations et les coûts suivants:
+
+| Prestation | Montant maximal |
+|---|---|
+| Pour la réalisation dʼun test rapide SARS-CoV-2 <br>par un fournisseur de prestations au sens de l’art. 26, al. 2; matériel de test uniquement | 8 francs |
+
+## 3.2 Analyses poolées par biologie moléculaire pour le SARS-CoV-2
+
+- 3.2.1 La Confédération prend en charge au maximum 226 francs pour les analyses poolées par biologie moléculaire pour le SARS-CoV-2 aux fins de prévention du COVID-19 chez les personnes vulnérables.
+- 3.2.2 Le montant du ch. 3.2.1 comprend les prestations et les coûts suivants:
+
+| Prestatio | Montant maximal |
+|---|---|
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal ou par des laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui ont été mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2, <br>à savoir:<br> pour l’analyse avec taille minimale <br> du pool = 4<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement supplément selon la taille du pool: pool >4 pool >9 pool >14 pool >19 | 226 francs <br><br><br><br> 82 francs<br> 24 francs <br><br> 30 francs 60 francs 90 francs 120 francs |
+| Pour la réalisation par des laboratoires visés à l’art. 54, al. 3, OAMal, ou par des laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui n’ont pas été mandatés par un autre fournisseur de prestations au sens de l’art. 26, al. 2, <br>à savoir:<br> pour l’analyse avec taille minimale du pool = 4<br> pour le traitement du mandat, les frais<br> généraux et le matériel de prélèvement supplément selon la taille du pool: pool >4 pool >9 pool >14 pool >19 | 207 francs<br><br><br><br><br> 82 francs <br> 5 francs <br><br> 30 francs 60 francs 90 francs 120 francs |
+
+## 4 Prise en charge de plusieurs analyses réalisées sur une personne
+
+- 4.1 Si une analyse de biologie moléculaire pour le SARS-CoV-2 selon le ch. 1.1 et une analyse des anticorps contre le SARS-CoV-2 selon le ch. 1.3 sont réalisées le même jour sur une personne, la Confédération prend en charge une seule fois le montant pour le prélèvement de l’échantillon selon les ch. 1.1.2, let. a, et 1.3.2, let. a, et une seule fois le montant comprenant le traitement du mandat, les frais généraux et le matériel de prélèvement visé aux ch. 1.1.2, let. b, et 1.3.2, let. b.
+- 4.2 Si une analyse de biologie moléculaire pour le SARS-CoV-2 selon le ch. 1.1 et une analyse des antigènes du SARS-CoV-2 par immunologie selon le ch. 1.4 ou un test rapide SARS-CoV-2 selon le ch. 1.4 sont réalisés le même jour sur une personne, la Confédération prend en charge une seule fois le montant pour le prélèvement de l’échantillon selon les ch. 1.1.2, let. a, et 1.4.2, let. a
 - 4.3 Si une analyse de biologie moléculaire pour le SARS-CoV-2 selon le ch. 1.1 et un deuxième test PCR spécifique aux mutations du SARS-CoV-2 selon le ch. 1.5 ou un séquençage selon le ch. 1.6 sont réalisés sur une personne par le même fournisseur de prestations visé à l’art. 26, al. 2, la Confédération prend en charge une seule fois le montant comprenant le traitement du mandat, les frais généraux et le matériel de prélèvement visé aux ch. 1.1.2, let. b, 1.5.2, let. a, et 1.6.2, let. a.
 
 Annexe 7
@@ -831,42 +970,54 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 [^21]: RS 812.212.1
 [^22]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
 [^23]: RS 812.213
-[^24]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^25]: RS 818.101
-[^26]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^27]: RS 818.101
-[^28]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^29]: Consultables sous www.ofsp.admin.ch > Maladies > Lutter contre les maladies infectieuses > Systèmes de déclaration pour maladies infectieuses > Système de déclaration pour maladies infectieuses à déclaration obligatoire > Formulaires de déclaration
-[^30]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^31]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
+[^24]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^25]: RS 930.115
+[^26]: RO 2020 2195
+[^27]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
+[^28]: RS 818.101
+[^29]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^30]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
 [^32]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Tests rapides de l’antigène SARS-CoV-2), en vigueur depuis le 2 nov. 2020 (RO 2020 4495).
-[^34]: Consultables sous www.ofsp.admin.ch > Maladies > Lutter contre les maladies infectieuses > Systèmes de déclaration pour maladies infectieuses > Système de déclaration pour maladies infectieuses à déclaration obligatoire > Formulaires de déclaration
-[^35]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^36]: RS 832.10
-[^37]: RS 832.102
-[^38]: RS 818.101
-[^39]: RS 832.12
+[^33]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^35]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^36]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
+[^37]: Les critères de suspicion, de prélèvement d’échantillons et de déclaration de l’OFSP du 27 janvier 2021 sont consultables sous www.ofsp.admin.ch > Maladies > Lutter contre les maladies infectieuses > Systèmes de déclaration pour maladies infectieuses > Système de déclaration pour maladies infectieuses à déclaration obligatoire > Formulaires de déclaration
+[^38]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
 [^40]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^41]: Introduit par le ch. I de l’O du 24 juin 2020 (RO 2020 2549). Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Tests rapides de l’antigène SARS-CoV-2), en vigueur depuis le 2 nov. 2020 (RO 2020 4495).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^43]: RS 832.112.31
-[^44]: RS 832.10
-[^45]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^46]: RS 818.101
-[^47]: Consultables sous www.ofsp.admin.ch > Maladies > Lutter contre les maladies infectieuses > Systèmes de déclaration pour maladies infectieuses > Système de déclaration pour maladies infectieuses à déclaration obligatoire > Formulaires de déclaration
-[^48]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 14 sept. 2020 (RO 2020 3695).
-[^50]: Introduit par le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
-[^51]: RS 830.31
-[^52]: RS 818.101.26
-[^53]: [RO 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 ch. 2]
-[^54]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 18 sept. 2020 (RO 2020 3695).
-[^55]: Nouvelle teneur selon le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
-[^56]: Abrogé par le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
-[^57]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 14 sept. 2020 (RO 2020 3695).
-[^58]: RS 812.213
-[^59]: RS 930.115
-[^60]: RS 818.101
-[^61]: RS 832.102
-[^62]: Entrent en vigueur le 28 janv. 2021 (RO 2021 54).
+[^41]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2) (RO 2020 5801). Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^42]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2), en vigueur depuis le 21 déc. 2020 (RO 2020 5801).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Tests rapides de l’antigène SARS-CoV-2), en vigueur depuis le 2 nov. 2020 (RO 2020 4495).
+[^44]: Cf. note de bas de page relative à l’art. 24b, al. 1.
+[^45]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^46]: RS 832.10
+[^47]: RS 832.102
+[^48]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^50]: Introduit par le ch. I de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2 (RO 2020 5801). Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^51]: Introduit par le ch. I de l’O du 24 juin 2020 (RO 2020 2549). Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^52]: Cf. note de bas de page relative à l’art. 24b, al. 1.
+[^53]: RS 832.10
+[^54]: RS 832.12
+[^55]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^56]: RS 832.112.31
+[^57]: RS 832.10
+[^58]: Cf. note de bas de page relative à l’art. 24b, al. 1.
+[^59]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
+[^60]: RS 832.112.31
+[^61]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 14 sept. 2020 (RO 2020 3695).
+[^62]: Introduit par le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
+[^63]: RS 830.31
+[^64]: RS 818.101.26
+[^65]: [RO 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 ch. 2]
+[^66]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 18 sept. 2020 (RO 2020 3695).
+[^67]: Nouvelle teneur selon le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
+[^68]: Abrogé par le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
+[^69]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 14 sept. 2020 (RO 2020 3695).
+[^70]: RS 812.213
+[^71]: RS 930.115
+[^72]: Cf. note de bas de page relative à l’art. 24b, al. 1
+[^73]: RS 832.102
+[^74]: La liste SAS des laboratoires de diagnostic qui sont accrédités en Suisse et qui ont de l’expérience dans le séquençage d’échantillons microbiologiques est disponible à l’adresse www.sas.admin.ch.
