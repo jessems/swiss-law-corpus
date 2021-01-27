@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "321.13"
 title: "Verordnung zu Massnahmen im Kulturbereich gemäss Covid-19-Gesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192798/de"
+version: "2021-01-28"
+source: "https://www.lexfind.ch/tolv/195148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33147"
 format: "pdf"
 ---
@@ -26,35 +26,40 @@ bes c h l ies s t:
 
 Zweck, Gegenstand
 
-1 Diese Verordnung bezweckt, die durch die Bekämpfung des Coronavirus im Kultursektor entstandenen wirtschaftlichen Auswirkungen abzufedern, indem Kulturunternehmen finanziell unterstützt werden.
+1 Diese Verordnung bezweckt, die durch die Bekämpfung des Coronavirus im Kultursektor entstandenen wirtschaftlichen Auswirkungen abzufedern, indem Kulturunternehmen und Kulturschaffende finanziell unterstützt werden.6
 
-Sie regelt den Vollzug von Art. 11 des Covid-19-Gesetzes2, insbesondere die kantonale Finanzierung der Ausfallentschädigungen und der
+2
+2 Sie regelt den Vollzug von Art. 11 des Covid-19-Gesetzes , insbesondere die kantonale Finanzierung der Ausfallentschädigungen und der
 Transformationsprojekte sowie die Zuständigkeiten und die Grundzüge
 des Verfahrens.
-2
 
 §2
 
 Grundsatz
 
-1 Der Kanton richtet Ausfallentschädigungen gemäss Art. 4 ff. und Beiträge für Transformationsprojekte gemäss Art. 7 ff. der Verordnung über
-die Massnahmen im Kulturbereich an Kulturunternehmen (Covid-19-Kulturverordnung)5 aus.
-2 Ein Rechtsanspruch auf Leistungen gemäss dieser Verordnung besteht nicht.
+Der Kanton richtet aus:6
+1. an Kulturunternehmen und Kulturschaffende Ausfallentschädigungen gemäss Art. 4 ff. der Verordnung über die Massnahmen im Kulturbereich (Covid-19-Kulturverordnung)5;
+2. an Kulturunternehmen Beiträge für Transformationsprojekte gemäss
+Art. 7 ff. Covid-19-Kulturverordnung.
+1
 
-Stand: 1. Januar 2021
+Stand: 28. Januar 2021
 
 1
 
 321.13
-§3
 
 kantonale Covid-19-Kulturverordnung
 
+2 Ein Rechtsanspruch auf Leistungen gemäss dieser Verordnung besteht nicht.
+
+§3
+
 Finanzierung
 
-1 Die Ausfallentschädigung und die Beiträge an Transformationsprojekte an Kulturunternehmen werden aus den Mitteln finanziert, die durch
-die Kulturkommission aus dem Kulturfonds gemäss Art. 12 KFG3 und den
-Regierungsrat aus dem Lotteriefonds gemäss Art. 8 kGSpG4 zur Verfügung gestellt werden.
+1 Die Ausfallentschädigungen und die Beiträge an Transformationsprojekte werden aus den Mitteln finanziert, die durch die Kulturkommission
+aus dem Kulturfonds gemäss Art. 12 KFG3 und den Regierungsrat aus
+dem Lotteriefonds gemäss Art. 8 kGSpG4 zur Verfügung gestellt werden.6
 2
 
 Die Zahlung der Beiträge wird über den Kulturfonds abgewickelt.
@@ -81,19 +86,16 @@ die Gesuche.
 
 §6
 
-Fristen, Priorisierung
+Fristen, Priorisierung6
 
-1 Die Bildungsdirektion entscheidet quartalsweise über die eingegangenen Gesuche.
-2 Damit die Gesuche im jeweiligen Quartal behandelt werden, sind sie
-einzureichen:
-1. bis am 26. Februar 2021;
-2. bis am 31. Mai 2021;
-3. bis am 31. August 2021;
-4. bis am 30. November 2021.
-3 Gesuche, die nach der jeweiligen Frist eingehen, werden erst im
-nächsten Quartal behandelt.
-4 Die Bildungsdirektion weist die zur Verfügung stehenden Mittel den
-einzelnen Quartalen zu.
+1 Für die Einreichung der Gesuche für Ausfallentschädigungen gelten
+folgende Zwischenfristen:
+1. für Schäden zwischen dem 1. November 2020 und dem 31. Dezember 2020: bis zum 31. Januar 2021;
+2. für Schäden zwischen dem 1. Januar 2021 und dem 30. April 2021:
+bis zum 31. Mai 2021;
+3. für Schäden zwischen dem 1. Mai 2021 und dem 31. August 2021:
+bis zum 30. September 2021;
+4. für Schäden zwischen dem 1. September 2021 und dem 31. Dezember 2021: bis zum 30. November 2021.
 
 2
 
@@ -101,10 +103,15 @@ kantonale Covid-19-Kulturverordnung
 
 321.13
 
-5 Innerhalb eines Quartals nimmt die Bildungsdirektion eine kulturpolitische Priorisierung der eingegangenen Gesuche vor. Massgebend ist der
-Beitrag des Kulturunternehmens zur Verbreitung sowie Förderung des
-regionalen Kulturschaffens und der Vielfalt des kulturellen Angebots in
-der Region.
+2 Die Bildungsdirektion weist die zur Verfügung stehenden Mittel den
+einzelnen Quartalen zu.
+3 Innerhalb eines Quartals nimmt die Bildungsdirektion eine kulturpolitische Priorisierung der eingegangenen Gesuche vor. Massgebend ist der
+Beitrag der Kulturunternehmen beziehungsweise der Kulturschaffenden
+zur Verbreitung sowie Förderung des regionalen Kulturschaffens und der
+Vielfalt des kulturellen Angebots in der Region.
+4 Gesuche für Beiträge an Transformationsprojekte sind bis am
+31. Mai 2021 einzureichen.
+5 Auf Gesuche, die nach der jeweiligen Frist eingehen, wird nicht eingetreten.
 
 §7
 
@@ -136,8 +143,11 @@ NG 321.1
 NG 932.1
 5
 SR 442.15
+6
+Fassung gemäss Regierungsratsbeschluss vom 19. Januar 2021, A 2021, 165; in Kraft
+seit 28. Januar 2021
 2
 
-Stand: 1. Januar 2021
+Stand: 28. Januar 2021
 
 3
