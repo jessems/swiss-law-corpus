@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV)"
 short: "MWSTV"
 lang: "de"
-version: "2021-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20210119/de/xml/fedlex-data-admin-ch-eli-cc-2009-828-20210119-de-xml-1.xml"
+version: "2021-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20210128/de/xml/fedlex-data-admin-ch-eli-cc-2009-828-20210128-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Mehrwertsteuerverordnung
 
 (MWSTV)
 
-vom 27. November 2009 (Stand am 19. Januar 2021)
+vom 27. November 2009 (Stand am 28. Januar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -393,7 +393,7 @@ Als Angehörige von Heil- und Pflegeberufen im Sinn von Artikel 21 Absatz 2 Ziff
 - l. Logopäden und Logopädinnen;
 - m. Ernährungsberater und Ernährungsberaterinnen;
 - n. Podologen und Podologinnen;
-- o.[^24] Apotheker und Apothekerinnen sowie Mitarbeitende von Testzentren nach Artikel 26 Absatz 2 Buchstabe b der Covid-19-Verordnung 3 vom 19. Juni 2020[^25] für die Durchführung von Analysen auf Sars-CoV-2 nach Artikel 26 Absatz 1 der Covid-19-Verordnung 3, unabhängig von der Kostenübernahme durch den Bund.
+- o.[^24] Personen, die nach der Covid-19-Verordnung 3 vom 19. Juni 2020[^25] zur Durchführung von Analysen auf Sars-CoV-2 berechtigt sind, für die Durchführung dieser Analysen.
 
 ###### Art. 36 Kulturelle Leistungen (Art. 21 Abs. 2 Ziff. 14 und 16 MWSTG)
 
@@ -1756,7 +1756,7 @@ Werden Gegenstände aus dem Ausland ins Inland geliefert, die aufgrund des gerin
 [^21]: SR 616.1
 [^22]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6307).
 [^23]: Eingefügt durch Ziff. I der V vom 30. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3839).
-[^24]: Eingefügt durch Ziff. II der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft vom 22. Juni 2020 bis zum 31. Dez. 2021 (AS 2020 5801). Die Berichtigung vom 19. Jan. 2021 betrifft nur den italienischen Text (AS 2021 11).
+[^24]: Eingefügt durch Ziff. II der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. II 1 der V vom 12. März 2021, in Kraft vom 28. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 145).
 [^25]: SR 818.101.24
 [^26]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
 [^27]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6307).
