@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/291"
 title: "Verordnung des EDI vom 21. April 2016 über die Filmförderung (FiFV)"
 short: "FiFV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-291-20210101-de-xml-2.xml"
+version: "2021-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20210129/de/xml/fedlex-data-admin-ch-eli-cc-2016-291-20210129-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über die Filmförderung
 
 (FiFV)
 
-vom 21. April 2016 (Stand am 1. Januar 2021)
+vom 21. April 2016 (Stand am 29. Januar 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/291"
 title: "Ordinanza del DFI del 21 aprile 2016 sulla promozione cinematografica (OPCin)"
 short: "OPCin"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2016-291-20210101-it-xml-2.xml"
+version: "2021-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20210129/it/xml/fedlex-data-admin-ch-eli-cc-2016-291-20210129-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>sulla promozione cinematografica
 
 (OPCin)
 
-del 21 aprile 2016 (Stato 1° gennaio 2021)
+del 21 aprile 2016 (Stato 29 gennaio 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -1579,7 +1579,7 @@ Allegato 2
 - 2.1.5.2
   Sono ammessi:
   - a. i lungometraggi svizzeri e i film riconosciuti come coproduzioni svizzere con l’estero con regia svizzera; e
-  - b. i programmi cinematografici che durano almeno 40 minuti e comprendono due o più film svizzeri o coproduzioni riconosciute con regia svizzera.
+  - b. i programmi cinematografici che durano almeno 40 minuti e comprendono principalmente film svizzeri o coproduzioni riconosciute con regia svizzera.
 - 2.1.5.3
   Nella promozione della distribuzione sono determinanti in particolare i seguenti criteri:
   - a. qualità e originalità della strategia di commercializzazione;
