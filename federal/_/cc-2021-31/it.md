@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/31"
 title: "Ordinanza dell’USAV del 22 gennaio 2021 che istituisce misure destinate a impedire l’introduzione dellʼinfluenza aviaria nella popolazione svizzera di pollame da cortile"
 lang: "it"
-version: "2021-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/31/20210125/it/xml/fedlex-data-admin-ch-eli-cc-2021-31-20210125-it-xml-1.xml"
+version: "2021-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/31/20210129/it/xml/fedlex-data-admin-ch-eli-cc-2021-31-20210129-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure destinate a impedire l’introduzione dellʼinfluenza aviaria nella popolazione svizzera di pollame da cortile
 
-del 22 gennaio 2021 (Stato 25 gennaio 2021)
+del 22 gennaio 2021 (Stato 29 gennaio 2021)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -63,7 +63,7 @@ Zone a valle del Reno dal Lago di Costanza fino alla confluenza del Mühlebach n
 
 ## 1.2 Altre zone da considerarsi zone di controllo
 
-Tutta la zona del Cantone di Sciaffusa a eccezione dei Comuni di Rüdlingen e Buchberg
+Tutta la zona del Cantone di Sciaffusa incluso Büsingen a eccezione dei Comuni di Rüdlingen e Buchberg
 
 ## 2 Zone di osservazione
 
