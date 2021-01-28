@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/291"
 title: "Ordonnance du DFI du 21 avril 2016 sur l'encouragement du cinéma (OECin)"
 short: "OECin"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-291-20210101-fr-xml-2.xml"
+version: "2021-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20210129/fr/xml/fedlex-data-admin-ch-eli-cc-2016-291-20210129-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur l’encouragement du cinéma
 
 (OECin)
 
-du 21 avril 2016 (Etat le 1<sup>er</sup> janvier 2021)
+du 21 avril 2016 (Etat le 29 janvier 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
