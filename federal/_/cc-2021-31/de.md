@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/31"
 title: "Verordnung des BLV vom 22. Januar 2021 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza in die schweizerische Hausgeflügelpopulation"
 lang: "de"
-version: "2021-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/31/20210125/de/xml/fedlex-data-admin-ch-eli-cc-2021-31-20210125-de-xml-1.xml"
+version: "2021-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/31/20210129/de/xml/fedlex-data-admin-ch-eli-cc-2021-31-20210129-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen zur Verhinderung <br>der Einschleppung der Aviären Influenza in <br>die schweizerische Hausgeflügelpopulation
 
-vom 22. Januar 2021 (Stand am 25. Januar 2021)
+vom 22. Januar 2021 (Stand am 29. Januar 2021)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 

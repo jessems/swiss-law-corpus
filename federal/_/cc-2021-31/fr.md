@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/31"
 title: "Ordonnance de l’OSAV du 22 janvier 2021 instituant des mesures afin de prévenir l’introduction de l’influenza aviaire dans la population de volaille domestique suisse"
 lang: "fr"
-version: "2021-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/31/20210125/fr/xml/fedlex-data-admin-ch-eli-cc-2021-31-20210125-fr-xml-1.xml"
+version: "2021-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/31/20210129/fr/xml/fedlex-data-admin-ch-eli-cc-2021-31-20210129-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures afin de prévenir l’introduction <br>de l’influenza aviaire dans la population de volaille domestique suisse
 
-du 22 janvier 2021 (Etat le 25 janvier 2021)
+du 22 janvier 2021 (Etat le 29 janvier 2021)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
