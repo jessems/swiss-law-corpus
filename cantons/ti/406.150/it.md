@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "406.150"
 title: "Regolamento sull'onere d'insegnamento dei docenti"
 lang: "it"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189656/it"
+version: "2021-01-29"
+source: "https://www.lexfind.ch/tolv/195110/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19753"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ sull'onere d'insegnamento dei docenti
 (del 23 maggio 2018)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-vista la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995;
+vista la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995,
 decreta:
 Oggetto
 Art. 1
@@ -24,9 +24,9 @@ Il presente regolamento definisce l’onere settimanale d’insegnamento (di seg
 dei docenti nominati, incaricati e supplenti a tempo pieno e gli oneri aggiuntivi. L’onere per i docenti
 a tempo parziale è adeguato di conseguenza.
 Docenti delle scuole comunali
-1L’onere dei docenti di scuola dell’infanzia è di 32 ore nelle sezioni con refezione e di 25
+1L’onere dei docenti di scuole dell’infanzia è di 32 ore nelle sezioni con refezione e di 25
 Art. 2
-ore e 15 minuti nelle sezioni senza refezione.
+ore e 10 minuti nelle sezioni senza refezione.1
 2L’onere dei docenti di scuola elementare è di 32 unità didattiche per 26 ore e 10 minuti, sia per i
 docenti titolari che per quelli di materie speciali.
 3Al di fuori di questo onere tutti i docenti comunali:
@@ -66,11 +66,14 @@ a) devono essere presenti nella sede almeno un quarto d’ora prima dell’inizi
 scolastica;
 b) sono tenuti a partecipare alle riunioni di istituto ed a quelle organizzate dalla direzione di istituto;
 c) sono tenuti a partecipare ai colloqui inerenti alla loro valutazione.
-3I docenti titolari inoltre, sempre al di fuori di questo onere:
+1
 
+Cpv. modificato dal R 27.1.2021; in vigore dal 29.1.2021 - BU 2021, 63.
 1
 
 406.150
+3I docenti titolari inoltre, sempre al di fuori di questo onere:
+
 a)
 b)
 
@@ -137,10 +140,11 @@ e) sono tenuti a partecipare ai colloqui con i genitori o con le persone in form
 organizzati dalla direzione di istituto e/o richiesti dagli interessati.
 3I docenti di classe inoltre, sempre al di fuori di questo onere, tengono tutti i contatti necessari allo
 svolgimento di questa funzione.
-Docenti delle scuole specializzate superiori
+
 2
 
 406.150
+Docenti delle scuole specializzate superiori
 1L’onere dei docenti delle scuole specializzate superiori è di 25 ore-lezione. Fanno
 Art. 7
 eccezione:
@@ -157,14 +161,13 @@ d) collaborano alla preparazione, allo svolgimento e alla correzione delle proce
 qualificazione delle persone in formazione di cui sono responsabili;
 e) sono tenuti a partecipare ai colloqui con le persone in formazione organizzati dalla direzione di
 istituto e/o richiesti dagli interessati.
-
 Docenti di istruzione religiosa
 Art. 8
 Per i docenti di istruzione religiosa fanno stato le disposizioni della convenzione
 sull’organizzazione dell’insegnamento religioso e sullo statuto dell’insegnante di religione del 20
 aprile 2017. Denominatori per le attività di non insegnamento o le attività particolari
 Denominatori per le attività di non insegnamento o le attività particolari
-Art. 91
+Art. 92
 Ai fini del saldo orario e del salario, nel contesto del rapporto di nomina o di incarico, le
 ore attribuite per attività di non insegnamento o per attività particolari hanno il seguente
 denominatore unico riferito all’onere a tempo pieno:
@@ -203,8 +206,7 @@ membro CDD eletto dai docenti
 monte ore*
 ora di classe
 preparazione corsi*
-responsabile audiovisivi
-1
+2
 
 Scuole
 comunali
@@ -356,12 +358,11 @@ RL
 25
 25
 
-25
-
 Art. modificato dal R 5.2.2020; in vigore dal 1.8.2020 - BU 2020, 28; precedente modifica: BU 2019, 93.
 3
 
 406.150
+responsabile audiovisivi
 responsabile di area/formazione/sezione
 responsabile informatica
 responsabile laboratorio materie
@@ -370,6 +371,7 @@ responsabile materiale sportivo
 tutore talenti sportivi
 vicedirettore/trice
 
+25
 25
 25
 
