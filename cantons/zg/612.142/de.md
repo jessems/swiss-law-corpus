@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.142"
 title: "Richtlinien zur Beurteilung von Gesuchen im Kultur-, Sozial- und Bildungsbereich sowie in weiteren Bereichen gemäss der Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung) vom 7. April 2020 (BGS 612.14)"
 lang: "de"
-version: "2020-07-25"
-source: "https://bgs.zg.ch/api/de/texts_of_law/612.142/versions/2124/show_as_json"
+version: "2021-01-30"
+source: "https://bgs.zg.ch/api/de/texts_of_law/612.142/versions/2212/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32751"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Richtlinien zur Beurteilung von Gesuchen im Kultur-, Sozial- und Bildungsbereich sowie in weiteren Bereichen gemäss der Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung) vom 7. April 2020 (BGS 612.14)
 
-Vom 20. Juli 2020 (Stand 25. Juli 2020)
+Vom 20. Juli 2020 (Stand 30. Januar 2021)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -44,7 +44,7 @@ beschliesst:
 
 ###### § 4 Gesuchseingabe
 
-<sup>1</sup> Gesuche können bis zum 20. September 2020 eingereicht werden. Sie sind elektronisch mittels der auf der Website der für die Bearbeitung der Gesuche zuständigen Direktion aufgeschalteten Formulare einzureichen.
+<sup>1</sup> Gesuche können bis zum 20. September 2021 eingereicht werden. Sie sind elektronisch mittels der auf der Website der für die Bearbeitung der Gesuche zuständigen Direktion aufgeschalteten Formulare einzureichen. \*
 
 ###### § 5 Inhalt des Gesuchs
 
@@ -77,12 +77,14 @@ GS 2020/045
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 20.07.2020 | 25.07.2020 | Erlass | Erstfassung | GS 2020/045 |
+| 21.01.2021 | 30.01.2021 | § 4 Abs. 1 | geändert | GS 2021/006 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.07.2020 | 25.07.2020 | Erstfassung | GS 2020/045 |
+| § 4 Abs. 1 | 21.01.2021 | 30.01.2021 | geändert | GS 2021/006 |
 
 [^1]: BGS 612.14
 [^2]: BGS 612.15
