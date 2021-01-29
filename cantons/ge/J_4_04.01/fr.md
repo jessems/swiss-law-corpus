@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2019-11-19"
-source: "https://www.lexfind.ch/tolv/190641/fr"
+version: "2021-01-30"
+source: "https://www.lexfind.ch/tolv/199813/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -191,8 +191,8 @@ Art. 9 Liste des autres prestations circonstancielles
 1 En application de l'article 25, alinéa 1, lettre b, de la loi, les autres prestations circonstancielles décrites ci-après sont accordées au bénéficiaire de prestations d'aide financière aux
 conditions cumulatives et dans les limites suivantes :
 a) les frais concernent des prestations de tiers reçues durant une période d’aide financière au sens de l’article 28 de la loi;
-
 b) la facture du prestataire ou le décompte de l’assureur relatif à ces frais sont présentés au remboursement dans le délai de 3 mois à compter de la date à laquelle ils sont
+
 établis. (7)
 Franchises et quotes-parts
 
@@ -296,7 +296,6 @@ Section 6 Aide financière provisoire
 Art. 12 Etendue
 1 L’aide financière provisoire prévue par l’article 28, alinéa 3, de la loi peut être accordée lorsque la demande de prestations est incomplète sans faute du demandeur. Elle est limitée à
 trois mois.
-
 2 L’aide provisoire comprend toutes les prestations, à l’exception des prestations à caractère incitatif.
 
 Chapitre II Aide financière exceptionnelle
@@ -333,6 +332,10 @@ Art. 16 Personnes exerçant une activité lucrative indépendante
 1 Peut être mise au bénéfice de prestations d’aide financière ordinaire, à l’exception des prestations à caractère incitatif, la personne qui exerce une activité lucrative indépendante.
 2 L’aide financière est accordée pour une durée de trois mois. En cas d’incapacité de travail du bénéficiaire, les prestations peuvent être accordées pendant une durée maximale de six
 mois.
+Dérogation relative à l'aide financière octroyée en 2021
+
+3 En dérogation à l'alinéa 2, l'aide financière peut être octroyée durant l'année 2021 au-delà de la durée maximale prescrite, lorsque le bénéficiaire se trouve dans le besoin en raison
+de la crise sanitaire du coronavirus (COVID-19).(27)
 Art. 17 Personnes étrangères sans autorisation de séjour
 1 Peut être mise au bénéfice d’une aide financière exceptionnelle, dont les modalités sont définies à l’article 19 du présent règlement, la personne étrangère non titulaire d’une
 autorisation de séjour qui remplit les conditions cumulatives suivantes :
@@ -461,8 +464,8 @@ Art. 23A(7) Composition et missions
 1 Le service de réinsertion professionnelle (ci-après : service) de l'Hospice général comprend des spécialistes formés à la réinsertion professionnelle. Il fonctionne comme un office
 régional de placement au sens de l’article 85b de la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982.
 2 Il gère de manière centralisée l'inscription au stage d'évaluation à l'emploi des personnes nouvellement inscrites à l'aide sociale ainsi que des personnes qui pourraient bénéficier des
-
 mesures d'insertion professionnelle prévues par la loi.
+
 3 A l'issue du stage d'évaluation à l'emploi, le service interprète les observations et recommandations émises par les prestataires. Sur cette base, le service peut soit :
 a) transférer la personne à un centre d'action sociale pour l'établissement d'un contrat d'aide sociale individuel selon l'article 15, lettres a, b et d, de la loi;
 b) mettre en place avec le bénéficiaire un contrat d'aide sociale individuel selon l'article 15, lettre c, de la loi.
@@ -544,8 +547,8 @@ conditions énumérées à l'article 32, alinéa 3, lettres a à d, de la loi en
 2 Si le service estime la mesure appropriée dans le cadre du plan de réinsertion, il dépose une demande d'allocation de retour en emploi auprès de l'office cantonal de l'emploi. Cette
 demande est accompagnée du contrat de travail de droit privé conclu avec l'entreprise, conforme aux usages professionnels et locaux de la branche.
 3 Déposée auprès de l'office cantonal de l'emploi qui est compétent pour la suite de la procédure, la demande est régie par les articles 23 (préavis de la commission tripartite du marché
-
 de l'emploi), 27 (montant et versement de l'allocation) et 30 (réserves) du règlement d'exécution de la loi en matière de chômage, du 23 janvier 2008.(12)
+
 Art. 23H(18) Emploi de solidarité
 1 Les bénéficiaires de prestations d'aide financière peuvent bénéficier d'un emploi de solidarité sans être inscrits auprès de l'office cantonal de l'emploi. Les modalités décrites à l'article
 45G de la loi en matière de chômage, du 11 novembre 1983, s'appliquent.
@@ -625,9 +628,9 @@ c) d'autres prestations de première nécessité que l'Hospice général peut d�
 déplacements indispensables;
 d) la mise à disposition par l'Hospice général d'une permanence qui assure un soutien social et ponctuel en vue du retour.
 2 En complément des prestations d'aide d'urgence visées à l'alinéa 1, les personnes concernées bénéficient de la couverture d'une assurance obligatoire des soins, en application de
-
 l’article 92d de l’ordonnance fédérale sur l’assurance-maladie, du 27 juin 1995, avec prise en charge de la prime, franchise et quote-part, moyennant affiliation auprès d’un assureur
 faisant partie du réseau de soins asile.
+
 Art. 29B(1) Prestations d'aide financière
 Un montant de 10 francs par jour est versé, destiné à couvrir les frais de nourriture. Ces prestations sont adaptées en fonction de la composition du groupe familial, en application de
 l'article 25, alinéa 2.
@@ -701,10 +704,10 @@ Art. 38 Autres bénéficiaires
 – 200 000 francs pour un couple marié ou lié par un partenariat enregistré.
 2 Ces montants sont majorés de 25 000 francs par enfant à charge, mineur ou en formation.
 3 Le revenu comprend le revenu imposable et une partie de la fortune déterminée selon le taux de conversion recommandé par la Conférence suisse des institutions d'action sociale
-
 (CSIAS).
 Art. 39 Montant de la contribution
 1 La contribution est déterminée en fonction d'une échelle fixée par directives, sur la base d'un accord négocié avec les parents, qui tient compte des éventuelles répercussions sur les
+
 bénéficiaires et le plan d'aide.
 2 En cas de refus ou de non-paiement par les parents et lorsque les conditions légales sont remplies, l'Hospice général intente l'action alimentaire devant le tribunal compétent.
 Art. 39A(3) Rentiers AVS ou AI en établissement : cas de dessaisissement
@@ -832,8 +835,10 @@ n.t. : 23B/1, section 2 du chap. V, 23D (note), 23E/1
 03.09.2019 03.09.2019
 
 26. n.t. : rectification selon 7C/1, B 2 05 (23H/2, 23H/3)
+27. n. : 16/3
 
 19.11.2019 19.11.2019
+27.01.2021 30.01.2021
 
 11.11.2008 11.11.2008
 17.06.2009 01.07.2009
