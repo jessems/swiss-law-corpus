@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.142"
 title: "Richtlinien zur Beurteilung von Gesuchen im Kultur-, Sozial- und Bildungsbereich sowie in weiteren Bereichen gemäss der Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung) vom 7. April 2020 (BGS 612.14)"
 lang: "de"
-version: "2020-07-25"
-source: "https://www.lexfind.ch/tolv/189387/de"
+version: "2021-01-30"
+source: "https://www.lexfind.ch/tolv/195086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32751"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Sozial- und Bildungsbereich sowie in weiteren Bereichen
 gemäss der Verordnung zur Äufnung des Lotteriefonds und
 des Sportfonds in Folge des Coronavirus (COVID-19Lotterie- und Sportfondsverordnung) vom 7. April 2020
 (BGS 612.14)
-Vom 20. Juli 2020 (Stand 25. Juli 2020)
+Vom 20. Juli 2020 (Stand 30. Januar 2021)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 gestützt auf § 4 Abs. 2 Bst. a der Verordnung zur Äufnung des Lotteriefonds
@@ -69,8 +69,8 @@ verschoben oder abgesagt werden.
 § 4
 Gesuchseingabe
 1
-Gesuche können bis zum 20. September 2020 eingereicht werden. Sie sind
-elektronisch mittels der auf der Website der für die Bearbeitung der Gesuche zuständigen Direktion aufgeschalteten Formulare einzureichen.
+Gesuche können bis zum 20. September 2021 eingereicht werden. Sie sind
+elektronisch mittels der auf der Website der für die Bearbeitung der Gesuche zuständigen Direktion aufgeschalteten Formulare einzureichen. *
 § 5
 Inhalt des Gesuchs
 1
@@ -117,37 +117,47 @@ Es besteht kein Rechtsanspruch auf Beiträge.
 Änderungstabelle - Nach Beschluss
 Beschluss
 20.07.2020
+21.01.2021
 
 4
 
 Inkrafttreten
 25.07.2020
+30.01.2021
 
 Element
 Erlass
+§ 4 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2020/045
+GS 2021/006
 
 612.142
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 4 Abs. 1
 
 Beschluss
 20.07.2020
+21.01.2021
 
 Inkrafttreten
 25.07.2020
+30.01.2021
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2020/045
+GS 2021/006
 
 5
