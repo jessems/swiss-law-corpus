@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 789.310"
 title: "Reglement zur Ordnung über den Natur- und Landschaftsschutz und die Förderung der Biodiversität und Landschaftsqualität"
 lang: "de"
-version: "2018-05-21"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20789.310/versions/4425/show_as_json"
+version: "2021-02-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20789.310/versions/5079/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5097"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement zur Ordnung über den Natur- und Landschaftsschutz und die Förderung 
 
 (Förderung der Biodiversität: Reglement)
 
-Vom 21. November 2006 (Stand 21. Mai 2018)
+Vom 21. November 2006 (Stand 1. Februar 2021)
 
 Der Gemeinderat Bettingen,
 
@@ -110,6 +110,12 @@ beschliesst:
 
 <sup>4</sup> Nach vorhergehender Absprache zwischen Gemeindeverwaltung und der Grundstückeigentümerin oder dem -eigentümer resp. der Pächterin oder dem Pächter kann auch der Kaufpreis geeigneter Jungbäume teilweise übernommen werden, welche bei externen Anbietenden bezogen werden. Der Beitrag der Gemeinde beträgt abzüglich des Selbstbehaltes von CHF 20 maximal CHF 60 gegen Vorlage der Kaufquittung. \*
 
+###### § 9a \* Beweidung von Dauergrünland
+
+<sup>1</sup> Für Weiden, die ohne Mähnutzung geweidet werden, können Abgeltungsbeiträge ausgerichtet werden. Alle zwei bis drei Jahre ist ein Säuberungsschnitt erlaubt. Für Standweiden und intensiv genutzte Koppelweiden werden keine Abgeltungsbeiträge ausgerichtet.
+
+<sup>2</sup> Pro Are Weide und Jahr werden CHF 2 ausgerichtet.
+
 ###### § 10 Finanzierung
 
 <sup>1</sup> Die Beiträge werden im Rahmen des bewilligten Jahresbudgets ausgerichtet. \*
@@ -172,6 +178,7 @@ KB 20.01.2007
 | 07.05.2018 | 21.05.2018 | § 11 | Titel geändert | KB 16.05.2018 |
 | 07.05.2018 | 21.05.2018 | § 11 Abs. 1 | geändert | KB 16.05.2018 |
 | 07.05.2018 | 21.05.2018 | § 12 Abs. 1 | geändert | KB 16.05.2018 |
+| 07.12.2020 | 01.02.2021 | § 9a | eingefügt | KB 12.12.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -206,6 +213,7 @@ KB 20.01.2007
 | § 9 Abs. 3 | 17.03.2014 | 01.07.2014 | geändert | - |
 | § 9 Abs. 4 | 17.03.2014 | 01.07.2014 | eingefügt | - |
 | § 9 Abs. 4 | 07.05.2018 | 21.05.2018 | geändert | KB 16.05.2018 |
+| § 9a | 07.12.2020 | 01.02.2021 | eingefügt | KB 12.12.2020 |
 | § 10 Abs. 1 | 07.05.2018 | 21.05.2018 | geändert | KB 16.05.2018 |
 | § 10 Abs. 2 | 07.05.2018 | 21.05.2018 | geändert | KB 16.05.2018 |
 | § 11 | 07.05.2018 | 21.05.2018 | Titel geändert | KB 16.05.2018 |
