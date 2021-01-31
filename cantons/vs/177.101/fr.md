@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "fr"
-version: "2020-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2629/show_as_json"
+version: "2021-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.101/versions/2800/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant la loi sur la profession d'avocat
 
 (RLPAv)
 
-du 20.02.2002 (état 01.03.2020)
+du 20.02.2002 (état 01.02.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -150,7 +150,7 @@ arrête:
 <sup>2</sup> La première partie comprend une interrogation portant sur:
 
 - a) les branches principales de l'examen écrit, soit le droit privé et la procédure civile, le droit pénal et la procédure pénale, le droit public et la procédure administrative;
-- b) la poursuite pour dettes et faillite, le droit international privé, ainsi que la législation sur le barreau et la déontologie.
+- b) \* la poursuite pour dettes et faillite ainsi que la législation sur le barreau et la déontologie.
 
 <sup>3</sup> La deuxième partie consiste en une plaidoirie basée sur le dossier d'une affaire pendante devant un tribunal ou sur un thème choisi par la commission.
 
@@ -189,7 +189,7 @@ arrête:
 <sup>3</sup> Le candidat reçoit cinq notes pour l'examen oral, soit:
 
 - a) une note pour chaque épreuve orale dans les trois branches principales;
-- b) une note représentant la moyenne de l'interrogation sur la poursuite pour dettes et faillite, le droit international privé, ainsi que la législation sur le barreau et la déontologie;
+- b) \* une note représentant la moyenne de l'interrogation sur la poursuite pour dettes et faillite ainsi que la législation sur le barreau et la déontologie;
 - c) une note pour la plaidoirie.
 
 ###### Art. 19 Résultat de l'examen a) Epreuves écrites
@@ -238,9 +238,9 @@ arrête:
 - a) \* à l’autorité de surveillance administrative des avocats;
 - b) \* au département compétent qui est chargé de l'encaissement des amendes et des frais;
 - c) \* …
-- d) au bâtonnier de l'Ordre des avocats.
+- d) \* …
 
-<sup>3</sup> La décision sur recours du Tribunal cantonal est communiquée à l’autorité de surveillance administrative des avocats et au bâtonnier de l’Ordre des avocats. \*
+<sup>3</sup> La décision sur recours du Tribunal cantonal est communiquée à l’autorité de surveillance administrative des avocats. \*
 
 <sup>4</sup> La Chambre de surveillance informe le dénonciateur de la suite qui a été donnée à sa dénonciation.
 
@@ -338,6 +338,10 @@ RCV BO/Abl. 19/2002
 | 18.12.2019 | 01.01.2020 | Art. T2-1 | introduit | RO/AGS 2020-005 |
 | 19.02.2020 | 01.03.2020 | Art. 23 al. 2, a) | modifié | 2020-024 |
 | 19.02.2020 | 01.03.2020 | Art. 23 al. 3 | modifié | 2020-024 |
+| 13.01.2021 | 01.02.2021 | Art. 14 al. 2, b) | modifié | RO/AGS 2021-003 |
+| 13.01.2021 | 01.02.2021 | Art. 18 al. 3, b) | modifié | RO/AGS 2021-003 |
+| 13.01.2021 | 01.02.2021 | Art. 23 al. 2, d) | abrogé | RO/AGS 2021-003 |
+| 13.01.2021 | 01.02.2021 | Art. 23 al. 3 | modifié | RO/AGS 2021-003 |
 
 # Tableau des modifications par disposition
 
@@ -368,14 +372,18 @@ RCV BO/Abl. 19/2002
 | Art. 12 al. 1, c) | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-005 |
 | Art. 12 al. 1, d) | 07.09.2005 | 01.01.2006 | modifié | BO/Abl. 46/2005 |
 | Art. 12 al. 2 | 07.09.2005 | 01.01.2006 | introduit | BO/Abl. 46/2005 |
+| Art. 14 al. 2, b) | 13.01.2021 | 01.02.2021 | modifié | RO/AGS 2021-003 |
 | Art. 16 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-089 |
 | Art. 16 al. 4 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
 | Art. 17 al. 3 | 04.12.2013 | 01.03.2014 | abrogé | BO/Abl. 9/2014 |
+| Art. 18 al. 3, b) | 13.01.2021 | 01.02.2021 | modifié | RO/AGS 2021-003 |
 | Art. 22 al. 1 | 04.12.2013 | 01.03.2014 | modifié | BO/Abl. 9/2014 |
 | Art. 23 al. 2, a) | 19.02.2020 | 01.03.2020 | modifié | 2020-024 |
 | Art. 23 al. 2, b) | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
 | Art. 23 al. 2, c) | 18.06.2014 | 01.01.2015 | abrogé | BO/Abl. 26/2014 |
+| Art. 23 al. 2, d) | 13.01.2021 | 01.02.2021 | abrogé | RO/AGS 2021-003 |
 | Art. 23 al. 3 | 19.02.2020 | 01.03.2020 | modifié | 2020-024 |
+| Art. 23 al. 3 | 13.01.2021 | 01.02.2021 | modifié | RO/AGS 2021-003 |
 | Art. 25 | 18.04.2012 | 01.01.2012 | révisé totalement | BO/Abl. 19/2012 |
 | Art. 25 al. 1, a) | 13.04.2016 | 01.01.2017 | modifié | BO/Abl. 17/2016 |
 | Titre T1 | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-089 |
