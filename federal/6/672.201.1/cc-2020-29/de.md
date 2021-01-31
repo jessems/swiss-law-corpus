@@ -4,8 +4,8 @@ sr: "672.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/29"
 title: "Verordnung 1 des EFD vom 4. Dezember 2019 über die Anrechnung ausländischer Quellensteuern"
 lang: "de"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/29/20200201/de/xml/fedlex-data-admin-ch-eli-cc-2020-29-20200201-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/29/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2020-29-20210201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung 1 des EFD<br>über die Anrechnung ausländischer Quellensteuern
 
-vom 4. Dezember 2019 (Stand am 1. Februar 2020)
+vom 4. Dezember 2019 (Stand am 1. Februar 2021)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -25,7 +25,7 @@ verordnet:
 
 <sup>1</sup> Die Liste der Staaten, mit denen die Schweiz Doppelbesteuerungsabkommen abgeschlossen hat, sowie die Höhe der nicht rückforderbaren Quellensteuern auf Dividenden, Zinsen, Lizenzgebühren und Vergütungen für Dienstleistungen wird im Anhang festgehalten.
 
-<sup>2</sup> Das Staatssekretariat für internationale Finanzfragen passt die Liste dem neuesten Stand der Entwicklung an.
+<sup>2</sup> Das Staatssekretariat für internationale Finanzfragen (SIF) passt die Liste dem neuesten Stand der Entwicklung an.
 
 ###### Art. 2
 
@@ -41,15 +41,14 @@ Anhang
 
 # Liste der Vertragsstaaten
 
-(Gilt für die im Jahr 2019 fällig gewordenen Erträge)[^3]
+(Gilt für die im Jahr 2020 fällig gewordenen Erträge)[^3]
 
 Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund der in der nachstehenden Liste[^4] genannten Doppelbesteuerungsabkommen (DBA) anzurechnen.
 
 | *Vertragsstaaten*Datum des Abkommens | Erträge [A1]<sup>[^5]</sup> | Nicht rückforderbare Quellensteuern der Vertragsstaaten in % [A2] |
 |---|---|---|
-| Ägypten | Dividenden |  |
-| 20.5.1987 | – von Tochtergesellschaften (ab 25 %) | 5 |
-|  | – übrige Dividenden | 10 [B1] |
+| Ägypten | Dividenden | 0 |
+| 20.5.1987 | [tab] |  |
 |  | Zinsen | 15 [C1] [C2] |
 |  | Lizenzgebühren | 12,5 [D22] |
 | Albanien | Dividenden |  |
@@ -61,19 +60,16 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 | 3.6.2006 | – von Tochtergesellschaften (ab 20 %) | 5 |
 |  | – übrige Dividenden | 15 |
 |  | Zinsen | 10 [C1] |
-|  | Lizenzgebühren | 10 [D23] |
+|  | Lizenzgebühren | 10 |
 | Argentinien | Dividenden | 7 [B4] |
 | 20.3.2014 | Zinsen | 12 [C1] |
 |  | Lizenzgebühren | 15 [D6] |
-|  | Vergütungen für technische Unterstützungsleistungen | 15 |
+|  | Vergütungen für technische Unterstützungsleistungen | 10 |
 | Armenien | Dividenden |  |
 | 12.6.2006 | – von Tochtergesellschaften (ab 25 %) | 5 [B5] |
 |  | – übrige Dividenden | 10 [B1] |
 |  | Zinsen | 10 [C1] [C29] |
 |  | Lizenzgebühren | 5 |
-
-| *Vertragsstaaten*Datum des Abkommens | Erträge [A1] | Nicht rückforderbare Quellensteuern der Vertragsstaaten in % [A2] |
-|---|---|---|
 | Aserbaidschan | Dividenden |  |
 | 23.2.2006 | – von Tochtergesellschaften (ab 20 %) | 5 [B6] |
 |  | – übrige Dividenden | 10 [B1] |
@@ -85,7 +81,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 | Bangladesch | Dividenden |  |
 | 10.12.2007 | – von Tochtergesellschaften (ab 20 %) | 10 |
 |  | – übrige Dividenden | 15 |
-|  | Zinsen | 10 [C1] [C23] |
+|  | Zinsen | 10 [C1] |
 |  | Lizenzgebühren | 10 |
 | Belarus | Dividenden |  |
 | 26.4.1999 | – von Tochtergesellschaften (ab 25 %) | 5 |
@@ -122,7 +118,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 |  | – von Tochtergesellschaften (ab 10 %) | 0 |
 |  | – Einkünfte aus Genussrechten, Gewinnobligationen, stillen Beteiligungen und partiarischen Darlehen | 26,375 [B9] |
 |  | – übrige Dividenden | 15 |
-| Ecuador | Dividenden | 0 [B10] |
+| Ecuador | Dividenden | 10 [B10] |
 | 28.11.1994 | Zinsen | 10 [C1] [C7] |
 |  | Lizenzgebühren | 10 |
 | Elfenbeinküste | Dividenden | 10 [B11] |
@@ -143,7 +139,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 | Ghana | Dividenden |  |
 | 23.7.2008 | – von Tochtergesellschaften (ab 10 %) | 5 |
 |  | – übrige Dividenden | 8 [B1] |
-|  | Zinsen | 8 [C1] [C4] |
+|  | Zinsen | 8 [C1] [C4] [C32] |
 |  | Lizenzgebühren | 8 |
 |  | Dienstleistungsvergütungen | 8 [E1] |
 | Griechenland | Dividenden |  |
@@ -153,7 +149,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 |  | Lizenzgebühren | 5 |
 | Hongkong | Lizenzgebühren | 3 |
 | 4.11.2011 |  |  |
-| Indien | Dividenden | 0 [B2] |
+| Indien | Dividenden | 10 |
 | 2.11.1994 | Zinsen | 10 [C1] |
 |  | Lizenzgebühren (inkl. Leasing) | 10 |
 |  | Gebühren für technische Dienstleistungen | 10 |
@@ -164,7 +160,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 |  | Lizenzgebühren | 10 |
 |  | Dienstleistungsvergütungen | 5 |
 | Iran | Dividenden | 0 [B14] |
-| 27.10.2002 | Zinsen | 3 [C1] [C4] [C31] |
+| 27.10.2002 | Zinsen | 0/5 [C1] [C4] [C31] |
 |  | Lizenzgebühren | 1,5 bis 5 [D25] |
 | Island | Dividenden |  |
 | 10.7.2014 | – von Tochtergesellschaften (ab 10 %) | 0 |
@@ -213,8 +209,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 |  | Lizenzgebühren | 5 |
 | Kolumbien | Dividenden |  |
 | 26.10.2007 | – von Tochtergesellschaften (ab 20 %) | 0 |
-|  | – an juristische Personen | 5/7,5 [B1][B38] |
-|  | – an natürliche Personen | 7,5 [B1] |
+|  | – übrige Dividenden | 10 [B1][B38] |
 |  | Zinsen | 10 [C1] [C26] |
 |  | Lizenzgebühren | 10 |
 |  | Vergütungen für Dienstleistungen | 10 |
@@ -267,6 +262,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 |  | – übrige Dividenden | 10 [B1] |
 |  | Zinsen | [C1] [C15] |
 |  | – an Börsen in Mexiko oder in einem Land, mit dem Mexiko ein DBA abgeschlossen hat, gehandelte Wertpapiere | 4,9 |
+|  | – an eine Bank oder Versicherung gezahlt | 5 |
 |  | – andere | 10 |
 |  | Lizenzgebühren | 10 [D24] |
 | Moldau | Dividenden |  |
@@ -295,16 +291,16 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 | 7.9.1987 | – von Tochtergesellschaften (ab 10 %) | 0 |
 |  | – übrige Dividenden | 15 |
 | Oman | Dividenden |  |
-| 22.5.2015 | – von Tochtergesellschaften (ab 10 %) | 0/5 [B42] |
-|  | – übrige Dividenden | 0/10 [B1] [B42] |
-|  | [tab]Zinsen | 5 [C1] |
+| 22.5.2015 | – von Tochtergesellschaften (ab 10 %) | 0 [B42] |
+|  | – übrige Dividenden | 0 [B1] [B42] |
+|  | [tab]Zinsen | 0 |
 |  | [tab]Lizenzgebühren | 8 |
 | Österreich | Dividenden |  |
 | 30.1.1974 | – von Tochtergesellschaften (ab 20 %) | 0 |
 |  | – übrige Dividenden | 15 |
 | Pakistan | Dividenden |  |
 | 21.03.2017 | – von Tochtergesellschaften (ab 20 %) | 7,5 bis 10 [B22] |
-|  | – übrige Dividenden | 7,5 bis 20 [B22] |
+|  | – übrige Dividenden | 7,5 bis 15 [B22] |
 |  | Zinsen | 10 |
 |  | Lizenzgebühren | 10 |
 |  | Vergütungen für technische Dienstleistungen | 7 |
@@ -334,6 +330,11 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 | Russland | Dividenden |  |
 | 15.11.1995 | – von Tochtergesellschaften (ab 20 %) | 5 [B5] |
 |  | – übrige Dividenden | 15 |
+| Sambia | Dividenden |  |
+| 29.8.2017 | – von Tochtergesellschaften (ab 10 %) | 5 |
+|  | – übrige Dividenden | 15 |
+|  | Zinsen | 10 [C1] |
+|  | Lizenzgebühren | 5 |
 | Schweden | Dividenden |  |
 | 7.5.1965 | – von Tochtergesellschaften (ab 10 %) | 0 |
 |  | – übrige Dividenden | 15 |
@@ -358,8 +359,8 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 |  | Lizenzgebühren | 5 [D16] |
 | Sri Lanka | Dividenden |  |
 | 11.1.1983 | – von Tochtergesellschaften (ab 25 %) | 10 |
-|  | – übrige Dividenden | 10 [B1] |
-|  | Zinsen | 10 [C3] |
+|  | – übrige Dividenden | 14 [B1] |
+|  | Zinsen | 5 |
 |  | Lizenzgebühren | 10 |
 |  | Dienstleistungsvergütungen | 5 |
 | Südafrika | Dividenden |  |
@@ -423,7 +424,7 @@ Die nicht rückforderbaren ausländischen Quellensteuern sind zurzeit aufgrund d
 | Venezuela | Dividenden | 0 [B30] |
 | 20.12.1996 | Zinsen | 5 [C1] [C5] |
 |  | Lizenzgebühren | 5 |
-| Vereinigte Arabische Emirate | Dividenden | 0 [B31] |
+| Vereinigte Arabische <br>Emirate | Dividenden | 0 [B31] |
 | 6.10.2011 |  |  |
 | Vereinigte Staaten | Dividenden |  |
 | 2.10.1996 | – von Tochtergesellschaften (ab 10 %) | 5 [B29] |
@@ -472,7 +473,7 @@ B. Dividenden
 
 [9] Gilt nur, wenn diese Beträge bei der Gewinnermittlung des Schuldners abzugsfähig sind (inkl. Solidaritätszuschlag). Deutschland wäre nach DBA berechtigt, eine Quellensteuer von 30 % zu erheben.
 
-[10] Seit 2019 erhebt Ecuador eine Quellensteuer auf Dividenden, deren Satz je nach Besteuerung der Gesellschaft, die die Dividende ausrichtet, variiert (z. B. eine Steuer von 7 % für einen Steuersatz von 28 % auf Gewinnen). Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % zu erheben.
+[10] Seit 2020 erhebt Ecuador eine Quellensteuer auf Dividenden, deren Satz in der Regel 10 % beträgt. Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % zu erheben.
 
 [11] 10 % auf ausgeschütteten Dividenden von kotierten Gesellschaften, 15 % auf ausgeschütteten Dividenden von nicht kotierten Gesellschaften, wenn die Gewinne der Gewinnsteuer unterliegen. Keine Anrechnung der Quellensteuer wird gewährt für die ivorische Quellensteuer von 15 % auf Dividenden, die aus nicht der Gesellschaftssteuer unterworfenen Gewinnen stammen.
 
@@ -496,7 +497,7 @@ B. Dividenden
 
 [21] Malta erhebt zurzeit keine Quellensteuern auf Dividenden.
 
-[22] Pakistan wäre nach DBA berechtigt, eine Quellensteuer von 20 % zu erheben. Verschiedene Dividenden werden zu Sätzen zwischen 7,5 und 25 % besteuert, weshalb im Einzelfall Anrechnungen von ausländischen Quellensteuern von bis zu 20 % gewährt werden müssen, bzw. von bis zu 10 % bei einer Beteiligung von mindestens 20 % am Kapital.
+[22] Pakistan wäre nach DBA berechtigt, eine Quellensteuer von 20 % zu erheben. Dividenden werden in Pakistan zu Sätzen zwischen 7,5 und 15 % besteuert, weshalb im Einzelfall Anrechnungen von ausländischen Quellensteuern von bis zu 15 % gewährt werden müssen, bzw. von bis zu 10 % bei einer Beteiligung von mindestens 20 % am Kapital.
 
 [23] Singapur erhebt auf Dividenden, mit Ausnahme von Dividenden von REIT («Real Estate Investment Trusts»), keine Quellensteuern. Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % bzw. 5 % bei einer Beteiligung von mindestens 10 % am Kapital zu erheben.
 
@@ -528,7 +529,7 @@ B. Dividenden
 
 [37] Auf Dividenden erhebt Peru eine Quellensteuer von 5 %. Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % zu erheben, ausser es besteht eine Beteiligung von 10 % am Kapital. In diesem Fall darf die Quellensteuer 10 % nicht übersteigen.
 
-[38] Kolumbien erhebt eine Quellensteuer von 5 % auf Dividenden, die an juristische Personen gezahlt werden, wenn sie aus Gewinnen ausbezahlt werden, die ab 2017 erwirtschaftet worden sind. Werden solche Dividenden nach dem 31. Dezember 2018 gezahlt, wird eine Quellensteuer von 7,5 % erhoben. Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % zu erheben, ausser es besteht eine Beteiligung von 20 % am Kapital.
+[38] Kolumbien erhebt in der Regel eine Quellensteuer von 10 % auf Dividenden. Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % zu erheben, ausser es besteht eine Beteiligung von 20 % am Kapital.
 
 [39] Nach kasachischem Recht wird keine Steuer erhoben, sofern die Beteiligung, für die die Dividenden bezahlt wird, vor der Bezahlung während dreier Jahren ununterbrochen gehalten wurde, die ausschüttende Gesellschaft keine Bodenschätze ausbeutet und auch nicht zu mehr als 50 % von einer Gesellschaft gehalten wird, die Bodenschätze ausbeutet.
 
@@ -548,25 +549,27 @@ C. Zinsen
 
 [4] Berechtigung des Quellenstaats nach DBA zur Erhebung einer Quellensteuer von 10 %.
 
-[5] 4,95 % für überwiesene Zinsen an internationale nicht ansässige Finanzinstitute.
+[5] 0 % auf Zinsen von einer öffentlich-rechtlichen Körperschaft emittierten Obligationen und auf Zinsen, die für ein auf Grund der schweizerischen Bestimmungen über die Exportrisikogarantie gewährtes, garantiertes oder versichertes Darlehen oder einen genehmigten, garantierten oder versicherten Kredit gezahlt werden; 4,95 % für überwiesene Zinsen an internationale nicht ansässige Finanzinstitute.
 
 [6] 0 % zwischen verbundenen Unternehmen.
 
 [7] Der ecuadorianische Quellensteuersatz beträgt 0 % auf Zinsen, die an private internationale oder multilaterale Finanzinstitute bezahlt werden.
 
-[8] 0 % auf Zinsen, die von einem Finanzinstitut in Chile an eine Bank, an ein ausländisches Finanzinstitut oder an ein internationales Finanzinstitut gezahlt werden; 4 % auf Kontokorrentkonten oder Termingeldanlagen bei autorisierten Finanzinstituten und für Zinsen auf Darlehen, die durch Banken, Versicherungen oder autorisierte internationale Finanzinstitute gewährt werden, sowie auf Zinsen bei Kreditverkäufen, die vom Käufer dem Verkäufer von Maschinen und Ausrüstungen gezahlt werden; 5 % auf Obligationen, die regelmässig gehandelt werden.
+[8] 0 % auf Zinsen, die von einem Finanzinstitut in Chile an eine Bank, an ein ausländisches Finanzinstitut oder an ein internationales Finanzinstitut gezahlt werden; 4 % auf Kontokorrentkonten oder Termingeldanlagen bei autorisierten Finanzinstituten und für Zinsen auf Darlehen, die durch Banken, Versicherungen oder autorisierte internationale Finanzinstitute gewährt werden, Zinsen auf Obligationen sowie auf Zinsen bei Kreditverkäufen, die vom Käufer dem Verkäufer von Maschinen und Ausrüstungen gezahlt werden.
 
 [9] Sofern es sich nicht um Zinsen für ein durch ein Finanzinstitut oder ein Versicherungsunternehmen gewährtes Darlehen handelt (vgl. [C19]), kann Thailand unter dem Abkommen eine Steuer von 15 % erheben. Die Anrechnung der ausländischen Quellensteuer beträgt 10 % der Bruttozinsen. Als weitere Entlastung müssen nur 95 % des Bruttobetrags der Zinsen versteuert werden.
 
 [10] 1 %, 5 %, oder 10 % für Zinsen auf Bankkonten; 2 % für Schuldtitel mit einer Laufzeit von mindestens 5 Jahren; 8.25 % für Zinsen auf Darlehen, die durch ausländische Finanzinstitutionen gewährt werden im Hinblick auf die Finanzierung des Erwerbs von Ausrüstungen und für Zinsen, die von einer Holdinggesellschaft bezahlt werden für von ausländischen Finanzinstitutionen gewährten Darlehen im Hinblick auf die Finanzierung des Erwerbs von Beteiligungen.
 
-[11] 7 % auf Zinsen, die von Finanzinstitutionen auf Einlagen in uruguayischer Währung bezahlt wurden, oder auf «indexed units», deren Verfalldatum über ein Jahr entfernt ist; 7 % auf Zinsen aus Obligationen, deren Verfalldatum mehr als 3 Jahre entfernt ist und die durch eine öffentliche Ausschreibung herausgegeben wurden und börsenkotiert sind; 7 % auf von Finanztrusts öffentlich herausgegebene Einkommenszertifikate («fideicomisos financieros»), die kotiert sind, wenn ihre Dauer 3 Jahre übersteigt; 7 % auf Zinsen von Einlagen von einer Dauer von einem Jahr oder weniger. [12] Bei Zinsen, die zum Zweck der Wirtschaftsförderung in Vietnam nicht oder zu einem niedrigeren als im Abkommen vorgesehenen Satz besteuert werden, wird die Anrechnung der ausländischen Quellensteuer entsprechend den im Abkommen vorgesehenen Sätzen gewährt.
+[11] 0 % auf Zinsen, die im Zusammenhang mit dem Verkauf auf Kredit von gewerblichen, kaufmännischen oder wissenschaftlichen Ausrüstungen oder im Zusammenhang mit dem Verkauf auf Kredit von Waren durch ein Unternehmen an ein anderes Unternehmen gezahlt werden, sowie für Zinsen auf Bankdarlehen zur Finanzierung von Investitionsprojekten mit einer Dauer von mindestens drei Jahren. 7 % auf Zinsen, die von Finanzinstitutionen auf Einlagen in uruguayischer Währung bezahlt wurden, oder auf «indexed units», deren Verfalldatum über ein Jahr entfernt ist; 7 % auf Zinsen aus Obligationen, deren Verfalldatum mehr als 3 Jahre entfernt ist und die durch eine öffentliche Ausschreibung herausgegeben wurden und börsenkotiert sind; 7 % auf von Finanztrusts öffentlich herausgegebene Einkommenszertifikate («fideicomisos financieros»), die kotiert sind, wenn ihre Dauer 3 Jahre übersteigt; 7 % auf Zinsen von Einlagen von einer Dauer von einem Jahr oder weniger.
+
+[12] Bei Zinsen, die zum Zweck der Wirtschaftsförderung in Vietnam nicht oder zu einem niedrigeren als im Abkommen vorgesehenen Satz besteuert werden, wird die Anrechnung der ausländischen Quellensteuer entsprechend den im Abkommen vorgesehenen Sätzen gewährt.
 
 [13] Volle Entlastung im Quellenstaat auf Zinsen im Zusammenhang mit Kreditverkäufen zwischen nicht verbundenen Unternehmen.
 
 [14] Für zwischen Banken bezahlte Zinsen ist keine Anrechnung der ausländischen Quellensteuer möglich.
 
-[15] Die mexikanische Quellensteuer auf Bankzinsen beträgt 4,9 %.
+[15] ...
 
 [16] Keine Anrechnung der ausländischen Quellensteuer, wenn anstelle der Quellensteuer eine «approved issuers levy» von 2 % erhoben wird.
 
@@ -582,7 +585,7 @@ C. Zinsen
 
 [22] Es bestehen verschiedene Befreiungen für Zinsen im nationalen türkischen Recht und unter dem Abkommen. Mit der Türkei wurden für die Quellenbesteuerung der Zinsen folgende Steuersätze vereinbart: 0 % für Zinsen, die einem Vertragsstaat oder seiner Zentralbank bezahlt werden; 5 % für Zinsen, die aufgrund eines von einer Export-Import-Bank oder einer ähnlichen Einrichtung, die die Exportförderung bezweckt, gewährten, garantierten oder versicherten Darlehens oder Kredits gezahlt werden; 15 % in allen anderen Fällen (Ziff. 3 des Protokolls).
 
-[23] 5 % für Zinsen auf Bankeinlagen.
+[23] ...
 
 [24] Gilt auch für unter dem Abkommen in Malaysia steuerbefreite Zinsen, die für von den malaysischen Behörden genehmigte Darlehen bezahlt werden.
 
@@ -596,11 +599,11 @@ C. Zinsen
 
 [29] 0 % gemäss internem Recht auf Zinsen von gewissen Staatsobligationen in ausländischer Währung. Nach dem Abkommen 0 % für Kreditverkäufe von industriellen, kaufmännischen oder wissenschaftlichen Ausrüstungen und ausserdem auf Darlehen, die von einer Bank gewährt werden.
 
-[30] Der Quellensteuersatz ist in gewissen Fällen, wie z. B. für Zinsen aus gewissen Obligationen, niedriger als 12,5 %.
+[30] Der italienische Quellensteuersatz ist in gewissen Fällen, wie z. B. für Zinsen aus gewissen Obligationen, niedriger als 12,5 %.
 
-[31] Es bestehen verschiedene Befreiungen von Zinsen im nationalen iranischen Recht und unter dem Abkommen, z. B. Zinsen für Staatsanleihen, Bankeinlagen, Bankdarlehen oder Kreditverkauf.
+[31] Zinsen von Banken und der Regierung unterliegen keiner Quellensteuer.
 
-[32] Berechtigung des Quellenstaats nach DBA zur Erhebung einer Quellensteuer von 5 %.
+[32] 1 % für natürliche Personen.
 
 [33] Es bestehen verschiedene Befreiungen von Zinsen im nationalen portugiesischen Recht und unter dem Abkommen, z. B. Zinsen für Staatsanleihen, Kreditverkäufe und Darlehen zwischen Finanzinstituten.
 
@@ -618,7 +621,7 @@ D. Lizenzgebühren
 
 [5] Es wird nur auf 60 % des Bruttobetrags der Einkünfte aus Leasing eine Quellensteuer erhoben.
 
-[6] 10 % für die Benützung oder das Recht zur Benützung von industriellen, kaufmännischen oder wissenschaftlichen Ausrüstungen oder von Patenten, Marken, Mustern oder Modellen, Plänen, geheimer Formeln oder Verfahren, oder von Informationen über industrielle oder wissenschaftliche Erfahrung; 5 % für die Benützung oder das Recht zur Benützung von Urheberrechten an literarischen, dramaturgischen, musikalischen oder anderen künstlerischen Werken, sofern die nutzungsberechtigte Person der Urheber oder dessen Erbe ist; 3 % für die Benützung oder das Recht zur Benützung von Nachrichten; keine Anrechnung der ausländischen Quellensteuer für Leasinggebühren im Zusammenhang mit Kaufoptionen.
+[6] 12,25 % für die Benützung oder das Recht zur Benützung von Urheberrechten an literarischen, dramaturgischen, musikalischen oder anderen künstlerischen Werken, wenn die nutzungsberechtigte Person eine Gesellschaft ist; 10 % für die Benützung oder das Recht zur Benützung von industriellen, kaufmännischen oder wissenschaftlichen Ausrüstungen oder von Patenten, Marken, Mustern oder Modellen, Plänen, geheimer Formeln oder Verfahren, oder von Informationen über industrielle oder wissenschaftliche Erfahrung; 5 % für die Benützung oder das Recht zur Benützung von Urheberrechten an literarischen, dramaturgischen, musikalischen oder anderen künstlerischen Werken, sofern die nutzungsberechtigte Person der Urheber oder dessen Erbe ist; 3 % für die Benützung oder das Recht zur Benützung von Nachrichten; keine Anrechnung der ausländischen Quellensteuer für Leasinggebühren im Zusammenhang mit Kaufoptionen.
 
 [7] Aufgrund einer Evolutivklausel.
 
@@ -636,7 +639,7 @@ D. Lizenzgebühren
 
 [14] Gilt seit dem 1. Juli 2013. Zuvor 0 % auf Lizenzgebühren.
 
-[15] […]
+[15] ...
 
 [16] 0 %, wenn die Bedingungen von Artikel 12 Absatz 7 DBA erfüllt sind (verbundene Unternehmen).
 
@@ -646,13 +649,13 @@ D. Lizenzgebühren
 
 [19] Bei Lizenzgebühren, die nach dem «Investment Promotion Act» (B.E. 2520) oder nach dem «Revenue Code» (B.E. 2481) oder nach einer anderen besonderen Gesetzgebung zur Förderung der Wirtschaft von der thailändischen Steuer befreit sind oder niedriger besteuert werden als zu dem im Abkommen vorgesehenen Satz, beträgt die anrechenbare ausländische Quellensteuer 10 %.
 
-[20] Bei einer Zahlung für die Benützung von gewerblichen Eigentumsrechten beträgt die Quellensteuer in der Elfenbeinküste 2,5 %.
+[20] ...
 
 [21] Volle Entlastung im Quellenstaat betreffend Lizenzgebühren für Urheberrechte an wissenschaftlichen Werken, für Patente, Marken, Muster oder Modelle, geheime Formeln oder Verfahren oder für die Mitteilung gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrungen.
 
 [22] Es sind nur 97,5 % des Bruttoertrags der Lizenzgebühren zu versteuern. Der Betrag der anrechenbaren ausländischen Quellensteuer entspricht 10 % des vollen Bruttoertrags.
 
-[23] Die algerische Quellensteuer für die Benützung von Software beträgt 4,8 %.
+[23] ...
 
 [24] 5 % für die Benützung oder das Recht zur Benützung von Eisenbahnwagen.
 
@@ -662,10 +665,10 @@ E. Dienstleistungsvergütungen
 
 [1] Dienstleistungsentschädigungen für Geschäftsleitungsaufgaben, technische Dienstleistungen oder Beratung für eine natürliche Person (mit Ausnahme von Angestellten der Person, die die Entschädigungen zahlt).
 
-[2] Ohne Rücksicht auf den Betrag der tatsächlich abgezogenen Steuer, weil das Abkommen eine fiktive Steueranrechnung vorsieht.
+[2] Ohne Rücksicht auf den Betrag der tatsächlich abgezogenen Steuer, weil das Abkommen eine fiktive Steueranrechnung vorsieht
 
 [^1]: SR 672.201
 [^2]: [AS 1967 1711, 1981 1999 Ziff. I, 1988 604, 2001 1065, 2012 5983, 2019 167]
-[^3]: Für die 2018 fällig gewordenen Erträge siehe AS 2019 167.
+[^3]: Für die 2019 fällig gewordenen Erträge siehe AS 2020 157.
 [^4]: Die vorliegende Übersicht hält die nicht rückforderbaren Quellensteuern aufgrund der von der Schweiz abgeschlossenen Doppelbesteuerungsabkommen fest. Art. 9 des Abkommens vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union über den automatischen Informationsaustausch über Finanzkonten zur Förderung der Steuerehrlichkeit bei internationalen Sachverhalten (SR 0.641.926.81) sieht unter bestimmten Voraussetzungen ein ausschliessliches Besteuerungsrecht im Ansässigkeitsstaat der empfangenden Person für zwischen verbundenen Gesellschaften gezahlte Dividenden, Zinsen und Lizenzgebühren vor. Eine schweizerische Gesellschaft, die aufgrund von Art. 9 dieses Abkommens von der ausländischen Quellensteuer befreite Dividenden, Zinsen, Lizenzgebühren vereinnahmt, kann für diese Einkünfte keine Anrechnung an die Schweizer Steuern geltend machen.
 [^5]: Die Anmerkungen finden sich am Schluss der Liste.
