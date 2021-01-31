@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "841.11"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/185209/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/195134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15584"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über das öffentliche Beschaffungswesen
-vom 21. April 1998 (Stand 23. März 2010)
+vom 21. April 1998 (Stand 1. Februar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -256,7 +256,7 @@ sich die Wahl des Verfahrens nach dem Anhang zu dieser Verordnung.
 1
 
 Bei Aufträgen, die internationalen Vereinbarungen 8 unterstehen, richtet sich die
-Wahl des Verfahrens nach den im kantonalen Amtsblatt 9 veröffentlichten Beträgen. Das Baudepartement veröffentlicht die Beträge jährlich.
+Wahl des Verfahrens nach den im kantonalen Amtsblatt 9 veröffentlichten Beträgen. Das Finanzdepartement veröffentlicht die Beträge jährlich.*
 2
 
 Art. 15*
@@ -901,7 +901,7 @@ Art. 44ter*
 
 Richtlinien
 
-Das Baudepartement und die Staatskanzlei erlassen gemeinsam Richtlinien über:
+Das Finanzdepartement erlässt Richtlinien über:*
 a) die Ausschreibung des Auftrags und die Veröffentlichung des Zuschlags im
 Internet;23
 abis) die Veröffentlichung der Nettopreise nach Art. 30 Abs. 4 dieses Erlasses;
@@ -972,6 +972,7 @@ Art. 6
 Art. 10
 Art. 12
 Art. 14
+Art. 14, Abs. 2
 Art. 15
 Art. 16
 Art. 17
@@ -996,10 +997,12 @@ Art. 43
 Art. 44
 Art. 44bis
 Art. 44ter
+Art. 44ter, Abs. 1
 
 Änderungstyp
 Grunderlass
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1028,6 +1031,7 @@ aufgehoben
 geändert
 eingefügt
 geändert
+geändert
 
 nGS-Fundstelle
 45–62
@@ -1036,6 +1040,7 @@ nGS-Fundstelle
 45–61
 43–23
 37–99
+2021-009
 37–99
 37–99
 37–99
@@ -1060,6 +1065,7 @@ nGS-Fundstelle
 37–99
 37–99
 45–61
+2021-009
 
 Erlassdatum
 21.04.1998
@@ -1068,6 +1074,7 @@ Erlassdatum
 23.03.2010
 04.12.2007
 08.10.2002
+26.01.2021
 08.10.2002
 08.10.2002
 08.10.2002
@@ -1092,6 +1099,7 @@ Erlassdatum
 08.10.2002
 08.10.2002
 23.03.2010
+26.01.2021
 
 Vollzugsbeginn
 01.07.1998
@@ -1100,6 +1108,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.02.2021
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1124,26 +1133,21 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.02.2021
 
 Änderungstyp
 Grunderlass
 eingefügt
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
 45–62
 37–99
 37–99
-37–99
-37–99
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 21.04.1998
-08.10.2002
-08.10.2002
 08.10.2002
 08.10.2002
 
@@ -1153,15 +1157,11 @@ Vollzugsbeginn
 01.07.1998
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
 
 Bestimmung
 Erlass
 Art. 5bis
 Art. 6
-Art. 14
-Art. 15
 
 841.11
 Erlassdatum
@@ -1184,12 +1184,16 @@ Erlassdatum
 08.10.2002
 08.10.2002
 08.10.2002
+08.10.2002
+08.10.2002
 03.04.2007
 03.04.2007
 04.12.2007
 23.03.2010
 23.03.2010
 23.03.2010
+26.01.2021
+26.01.2021
 
 Vollzugsbeginn
 keine Angabe
@@ -1217,8 +1221,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+01.02.2021
+01.02.2021
 
 Bestimmung
+Art. 14
+Art. 15
 Art. 16
 Art. 17
 Art. 19
@@ -1244,8 +1254,12 @@ Art. 12
 Art. 10
 Art. 30
 Art. 44ter
+Art. 14, Abs. 2
+Art. 44ter, Abs. 1
 
 Änderungstyp
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1265,6 +1279,8 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1292,12 +1308,16 @@ nGS-Fundstelle
 37–99
 37–99
 37–99
+37–99
+37–99
 42–78
 42–78
 43–23
 45–61
 45–61
 45–61
+2021-009
+2021-009
 
 19
 
