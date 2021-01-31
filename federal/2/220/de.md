@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20210101/de/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20210101-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20210201/de/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20210201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Bundesgesetz<br>betreffend die Ergänzung <br>des Schweizerischen Zivilgesetzbuches <br>(Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. Januar 2021)
+vom 30. März 1911 (Stand am 1. Februar 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -8034,9 +8034,9 @@ Das Aktienkapital muss mindestens 100 000 Franken betragen.
 
 ###### Art. 622
 
-<sup>1</sup> Die Aktien lauten auf den Namen oder auf den Inhaber. Als Bucheffekten im Sinne des Bucheffektengesetzes vom 3. Oktober 2008[^281] ausgegebene Aktien werden aktienrechtlich entweder als Namen- oder Inhaberaktien ausgestaltet.[^282]
+<sup>1</sup> Die Aktien lauten auf den Namen oder auf den Inhaber. Sie können als Wertpapiere ausgegeben werden. Die Statuten können bestimmen, dass sie als Wertrechte nach Artikel 973*c* oder 973*d* oder als Bucheffekten im Sinne des Bucheffektengesetzes vom 3. Oktober 2008[^281] (BEG) ausgegeben werden.[^282]
 
-<sup>1bis</sup> Inhaberaktien sind nur zulässig, wenn die Gesellschaft Beteiligungspapiere an einer Börse kotiert hat oder die Inhaberaktien als Bucheffekten im Sinne des Bucheffektengesetzes vom 3. Oktober 2008 ausgestaltet und bei einer von der Gesellschaft bezeichneten Verwahrungsstelle in der Schweiz hinterlegt oder im Hauptregister eingetragen sind.[^283]
+<sup>1bis</sup> Inhaberaktien sind nur zulässig, wenn die Gesellschaft Beteiligungspapiere an einer Börse kotiert hat oder die Inhaberaktien als Bucheffekten im Sinne des BEG ausgestaltet und bei einer von der Gesellschaft bezeichneten Verwahrungsstelle in der Schweiz hinterlegt oder im Hauptregister eingetragen sind.[^283]
 
 <sup>2</sup> Beide Arten von Aktien können in einem durch die Statuten bestimmten Verhältnis nebeneinander bestehen.
 
@@ -13265,11 +13265,11 @@ Mit der Indossierung und der Übergabe der indossierten Urkunde gehen bei allen 
 
 Die besondern Vorschriften über die Wertpapiere, wie namentlich über den Wechsel, den Check und die Pfandtitel, bleiben vorbehalten.
 
-#### G. Sammelverwahrung, Globalurkunde und <br>Wertrechte
+#### G. Sammelverwahrung, Globalurkunde <br>und einfache Wertrechte[^625]
 
 ##### I. Sammelverwahrung von Wertpapieren
 
-###### Art. 973a[^625]
+###### Art. 973a[^626]
 
 <sup>1</sup> Der Aufbewahrer ist befugt, vertretbare Wertpapiere mehrerer Hinterleger ungetrennt zu verwahren, es sei denn, ein Hinterleger verlangt ausdrücklich die gesonderte Verwahrung seiner Wertpapiere.
 
@@ -13279,23 +13279,122 @@ Die besondern Vorschriften über die Wertpapiere, wie namentlich über den Wechs
 
 ##### II. Globalurkunde
 
-###### Art. 973b[^626]
+###### Art. 973b[^627]
 
 <sup>1</sup> Der Schuldner kann Globalurkunden ausgeben oder mehrere vertretbare Wertpapiere, die einem einzigen Aufbewahrer anvertraut sind, durch eine Globalurkunde ersetzen, sofern die Ausgabebedingungen oder die Gesellschaftsstatuten dies vorsehen oder die Hinterleger dazu ihre Zustimmung erteilt haben.
 
 <sup>2</sup> Die Globalurkunde ist ein Wertpapier gleicher Art wie die durch sie verkörperten Einzelrechte. Sie steht im Miteigentum der daran beteiligten Hinterleger, und zwar im Verhältnis ihrer Beteiligung. Für die Stellung und die Rechte der Miteigentümer an der Globalurkunde gilt Artikel 973*a* Absatz 2 sinngemäss.
 
-##### III. Wertrechte
+##### III. Einfache Wertrechte[^628]
 
-###### Art. 973c[^627]
+###### Art. 973c[^629]
 
-<sup>1</sup> Der Schuldner kann Rechte mit gleicher Funktion wie Wertpapiere (Wertrechte) ausgeben oder vertretbare Wertpapiere oder Globalurkunden, die einem einzigen Aufbewahrer anvertraut sind, durch Wertrechte ersetzen, sofern die Ausgabebedingungen oder die Gesellschaftsstatuten dies vorsehen oder die Hinterleger dazu ihre Zustimmung erteilt haben.
+<sup>1</sup> Der Schuldner kann einfache Wertrechte ausgeben oder vertretbare Wertpapiere oder Globalurkunden, die einem einzigen Aufbewahrer anvertraut sind, durch einfache Wertrechte ersetzen, sofern die Ausgabebedingungen oder seine Statuten dies vorsehen oder die Hinterleger dazu ihre Zustimmung erteilt haben.[^630]
 
 <sup>2</sup> Der Schuldner führt über die von ihm ausgegebenen Wertrechte ein Buch, in das die Anzahl und Stückelung der ausgegebenen Wertrechte sowie die Gläubiger einzutragen sind. Das Buch ist nicht öffentlich.
 
 <sup>3</sup> Die Wertrechte entstehen mit Eintragung in das Buch und bestehen nur nach Massgabe dieser Eintragung.
 
 <sup>4</sup> Zur Übertragung von Wertrechten bedarf es einer schriftlichen Abtretungserklärung. Ihre Verpfändung richtet sich nach den Vorschriften über das Pfandrecht an Forderungen.
+
+#### H. Registerwertrechte
+
+##### I. Errichtung
+
+###### Art. 973d[^631]
+
+<sup>1</sup>
+
+Ein Registerwertrecht ist ein Recht, das gemäss einer Vereinbarung der Parteien:
+
+- 1. in einem Wertrechteregister gemäss Absatz 2 eingetragen ist; und
+- 2. nur über dieses Wertrechteregister geltend gemacht und auf andere übertragen werden kann.
+
+<sup>2</sup>
+
+Das Wertrechteregister muss die folgenden Anforderungen erfüllen:
+
+- 1. Es vermittelt den Gläubigern, nicht aber dem Schuldner, mittels technischer Verfahren die Verfügungsmacht über ihre Rechte.
+- 2. Seine Integrität ist geschützt, indem es durch angemessene technische und organisatorische Massnahmen, wie die gemeinsame Verwaltung durch mehrere voneinander unabhängige Beteiligte, gegen unbefugte Veränderungen geschützt ist.
+- 3. Der Inhalt der Rechte, die Funktionsweise des Registers und die Registrierungsvereinbarung sind im Register oder in damit verknüpften Begleitdaten festgehalten.
+- 4. Die Gläubiger können die sie betreffenden Informationen und Registereinträge einsehen sowie die Integrität des sie betreffenden Registerinhalts ohne Zutun Dritter überprüfen.
+
+<sup>3</sup> Der Schuldner hat sicherzustellen, dass das Wertrechteregister dessen Zweck entsprechend organisiert ist. Insbesondere ist sicherzustellen, dass das Register jederzeit gemäss Registrierungsvereinbarung funktioniert.
+
+##### II. Wirkungen
+
+###### Art. 973e[^632]
+
+<sup>1</sup> Der Schuldner aus einem Registerwertrecht ist nur an den durch das Wertrechteregister ausgewiesenen Gläubiger sowie gegen entsprechende Anpassung des Registers zu leisten berechtigt und verpflichtet.
+
+<sup>2</sup> Er wird durch eine bei Verfall erfolgte Leistung an den durch das Wertrechteregister ausgewiesenen Gläubiger befreit, auch wenn der ausgewiesene nicht der tatsächliche Gläubiger ist, wenn dem Schuldner nicht Arglist oder grobe Fahrlässigkeit zur Last fällt.
+
+<sup>3</sup> Wer in einem Wertrechteregister vom dort ausgewiesenen Gläubiger ein Registerwertrecht erworben hat, ist in seinem Erwerb zu schützen, auch wenn der Veräusserer zur Verfügung nicht befugt war, es sei denn, der Erwerber handelte beim Erwerb bösgläubig oder grobfahrlässig.
+
+<sup>4</sup>
+
+Der Schuldner kann der Forderung aus einem Registerwertrecht nur Einreden entgegensetzen, die:
+
+- 1. entweder gegen die Gültigkeit der Registrierung gerichtet sind oder aus dem Wertrechteregister oder dessen Begleitdaten selbst hervorgehen;
+- 2. ihm persönlich gegen den aktuellen Gläubiger des Registerwertrechts zustehen; oder
+- 3. sich auf die unmittelbare Beziehung des Schuldners zu einem früheren Gläubiger des Registerwertrechts gründen, wenn der aktuelle Gläubiger bei dem Erwerb des Registerwertrechts bewusst zum Nachteil des Schuldners gehandelt hat.
+
+##### III. Übertragung
+
+###### Art. 973f[^633]
+
+<sup>1</sup> Die Übertragung des Registerwertrechts untersteht den Regeln der Registrierungsvereinbarung.
+
+<sup>2</sup>
+
+Wird über den Gläubiger eines Registerwertrechts der Konkurs eröffnet, die Pfändung vollzogen oder die Nachlassstundung bewilligt, so sind seine Verfügungen über Registerwertrechte rechtlich verbindlich und Dritten gegenüber wirksam, wenn sie:
+
+- 1. vorgängig eingebracht wurden;
+- 2. nach den Regeln des Wertrechteregisters oder eines anderen Handelssystems unwiderruflich wurden; sowie
+- 3. innerhalb von 24 Stunden tatsächlich in das Wertrechteregister eingetragen wurden.
+
+<sup>3</sup> Steht in Bezug auf dasselbe Recht dem gutgläubigen Empfänger eines Wertpapiers ein gutgläubiger Empfänger des Registerwertrechts gegenüber, so geht der Erste dem Letzteren vor.
+
+##### IV. Sicherheiten
+
+###### Art. 973g[^634]
+
+<sup>1</sup>
+
+Eine Sicherheit kann auch ohne Übertragung des Registerwertrechts errichtet werden, wenn:
+
+- 1. die Sicherheit im Wertrechteregister ersichtlich ist; und
+- 2. gewährleistet ist, dass ausschliesslich der Sicherungsnehmer im Falle der Nichtbefriedigung über das Registerwertrecht verfügen kann.
+
+<sup>2</sup>
+
+Im Übrigen richtet sich:
+
+- 1. das Retentionsrecht an Registerwertrechten nach den für Wertpapiere geltenden Bestimmungen über das Retentionsrecht (Art. 895–898 ZGB[^635]);
+- 2. das Pfandrecht an Registerwertrechten nach den für Wertpapiere geltenden Bestimmungen über das Pfandrecht an Forderungen und anderen Rechten (Art. 899–906 ZGB).
+
+##### V. Kraftloserklärung
+
+###### Art. 973h[^636]
+
+<sup>1</sup> Der an einem Registerwertrecht Berechtigte kann verlangen, dass das Gericht das Registerwertrecht kraftlos erklärt, sofern er seine ursprüngliche Verfügungsmacht sowie deren Verlust glaubhaft macht. Nach der Kraftloserklärung kann er sein Recht auch ausserhalb des Registers geltend machen oder auf seine Kosten vom Schuldner die Zuteilung eines neuen Registerwertrechts verlangen. Im Übrigen sind für das Verfahren und die Wirkung der Kraftloserklärung die Artikel 982–986 sinngemäss anwendbar.
+
+<sup>2</sup> Die Parteien können eine vereinfachte Kraftloserklärung durch Herabsetzung der Zahl der öffentlichen Aufforderungen oder durch Verkürzung der Fristen vorsehen.
+
+##### VI. Information und Haftung
+
+###### Art. 973i[^637]
+
+<sup>1</sup>
+
+Der Schuldner aus einem Registerwertrecht oder einem Recht, das als solches angeboten wird, hat jedem Erwerber bekannt zu geben:
+
+- 1. den Inhalt des Wertrechts;
+- 2. die Funktionsweise des Wertrechteregisters sowie die Massnahmen zum Schutz des Funktionierens und der Integrität des Wertrechteregisters nach Artikel 973*d* Absätze 2 und 3.
+
+<sup>2</sup> Er haftet für den Schaden, der dem Erwerber durch unrichtige, irreführende oder den gesetzlichen Anforderungen nicht entsprechende Angaben entsteht, sofern er nicht nachweist, dass er die erforderliche Sorgfalt angewendet hat.
+
+<sup>3</sup> Vereinbarungen, welche diese Haftung beschränken oder wegbedingen, sind nichtig.
 
 ### Zweiter Abschnitt: Die Namenpapiere
 
@@ -13363,13 +13462,13 @@ Hat sich der Schuldner im Namenpapier das Recht vorbehalten, jedem Inhaber der U
 
 ##### I. Im <br>Allgemeinen
 
-##### 1. Begehren<sup>[^628]</sup>
+##### 1. Begehren<sup>[^638]</sup>
 
 ###### Art. 981
 
 <sup>1</sup> Inhaberpapiere, wie Aktien, Obligationen, Genussscheine, Couponsbogen, Bezugsscheine für Couponsbogen, jedoch mit Ausschluss einzelner Coupons, werden auf Begehren des Berechtigten durch den Richter kraftlos erklärt.
 
-<sup>2</sup> ...[^629]
+<sup>2</sup> ...[^639]
 
 <sup>3</sup> Der Gesuchsteller hat den Besitz und Verlust der Urkunde glaubhaft zu machen.
 
@@ -13433,7 +13532,7 @@ Bei Banknoten und andern in grösserer Anzahl ausgegebenen, auf Sicht zahlbaren 
 
 #### D. Schuldbrief
 
-###### Art. 989[^630]
+###### Art. 989[^640]
 
 Vorbehalten bleiben die besondern Bestimmungen über den Schuldbrief, der auf den Inhaber lautet.
 
@@ -13800,7 +13899,7 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 <sup>1</sup> Der Inhaber eines Wechsels, der an einem bestimmten Tag oder bestimmte Zeit nach der Ausstellung oder nach Sicht zahlbar ist, hat den Wechsel am Zahlungstag oder an einem der beiden folgenden Werktage zur Zahlung vorzulegen.
 
-<sup>2</sup> Die Einlieferung in eine von der Schweizerischen Nationalbank anerkannte Abrechnungsstelle steht der Vorlegung zur Zahlung gleich.[^631]
+<sup>2</sup> Die Einlieferung in eine von der Schweizerischen Nationalbank anerkannte Abrechnungsstelle steht der Vorlegung zur Zahlung gleich.[^641]
 
 ##### 2. Recht <br>auf Quittung. Teilzahlung
 
@@ -13844,7 +13943,7 @@ Wird der Wechsel nicht innerhalb der im Artikel 1028 bestimmten Frist zur Zahlun
 
 ##### 1. Rückgriff <br>des Inhabers
 
-###### Art. 1033[^632]
+###### Art. 1033[^642]
 
 <sup>1</sup> Der Inhaber kann gegen die Indossanten, den Aussteller und die anderen Wechselverpflichteten bei Verfall des Wechsels Rückgriff nehmen, wenn der Wechsel nicht bezahlt worden ist.
 
@@ -14271,7 +14370,7 @@ Die Verjährung wird durch Anhebung der Klage, durch Einreichung des Betreibungs
 
 ###### Art. 1072
 
-<sup>1</sup> Derjenige, dem ein Wechsel abhanden gekommen ist, kann beim Richter verlangen, dass dem Bezogenen die Bezahlung des Wechsels verboten werde.[^633]
+<sup>1</sup> Derjenige, dem ein Wechsel abhanden gekommen ist, kann beim Richter verlangen, dass dem Bezogenen die Bezahlung des Wechsels verboten werde.[^643]
 
 <sup>2</sup> Der Richter ermächtigt mit dem Zahlungsverbot den Bezogenen, am Verfalltage den Wechselbetrag zu hinterlegen, und bestimmt den Ort der Hinterlegung.
 
@@ -14353,7 +14452,7 @@ Erachtet der Richter die Darstellung des Gesuchstellers über den frühern Besit
 
 <sup>1</sup> Verfällt der Wechsel an einem Sonntag oder einem anderen staatlich anerkannten Feiertag, so kann die Zahlung erst am nächsten Werktage verlangt werden. Auch alle anderen auf den Wechsel bezüglichen Handlungen, insbesondere die Vorlegung zur Annahme und die Protesterhebung, können nur an einem Werktage stattfinden.
 
-<sup>2</sup> Fällt der letzte Tag einer Frist, innerhalb deren eine dieser Handlungen vorgenommen werden muss, auf einen Sonntag oder einen anderen staatlich anerkannten Feiertag[^634], so wird die Frist bis zum nächsten Werktage verlängert. Feiertage, die in den Lauf einer Frist fallen, werden bei der Berechnung der Frist mitgezählt.
+<sup>2</sup> Fällt der letzte Tag einer Frist, innerhalb deren eine dieser Handlungen vorgenommen werden muss, auf einen Sonntag oder einen anderen staatlich anerkannten Feiertag[^644], so wird die Frist bis zum nächsten Werktage verlängert. Feiertage, die in den Lauf einer Frist fallen, werden bei der Berechnung der Frist mitgezählt.
 
 ##### b. Fristberechnung
 
@@ -14674,7 +14773,7 @@ Ist ein Check auf einen Ort gezogen, dessen Kalender von dem des Ausstellungsort
 
 ###### Art. 1118
 
-Die Einlieferung in eine von der Schweizerischen Nationalbank anerkannte Abrechnungsstelle steht der Vorlegung zur Zahlung gleich.[^635]
+Die Einlieferung in eine von der Schweizerischen Nationalbank anerkannte Abrechnungsstelle steht der Vorlegung zur Zahlung gleich.[^645]
 
 ##### 5. Widerruf
 
@@ -14764,7 +14863,7 @@ Der Bezogene, der einen durch Indossament übertragbaren Check einlöst, ist ver
 
 <sup>1</sup> Der Inhaber eines Verrechnungschecks ist jedoch befugt, vom Bezogenen Barzahlung zu verlangen und bei Nichtzahlung Rückgriff zu nehmen, wenn über das Vermögen des Bezogenen der Konkurs eröffnet worden ist oder wenn er seine Zahlungen eingestellt hat oder wenn eine Zwangsvollstreckung in sein Vermögen fruchtlos verlaufen ist.
 
-<sup>2</sup> Dasselbe gilt, wenn der Inhaber infolge von Massnahmen, die auf Grund des Bankengesetzes vom 8. November 1934[^636] getroffen worden sind, über die Gutschrift beim Bezogenen nicht verfügen kann.
+<sup>2</sup> Dasselbe gilt, wenn der Inhaber infolge von Massnahmen, die auf Grund des Bankengesetzes vom 8. November 1934[^646] getroffen worden sind, über die Gutschrift beim Bezogenen nicht verfügen kann.
 
 ##### c. Rechte des <br>Inhabers bei Verweigerung der Gutschrift oder der Ausgleichung
 
@@ -14843,7 +14942,7 @@ Checks, die nicht auf den Inhaber gestellt sind und in einem anderen Lande als d
 
 ###### Art. 1135
 
-In diesem Abschnitt sind unter der Bezeichnung «Bankier» Firmen zu verstehen, die dem Bankengesetz vom 8. November 1934[^637] unterstehen.
+In diesem Abschnitt sind unter der Bezeichnung «Bankier» Firmen zu verstehen, die dem Bankengesetz vom 8. November 1934[^647] unterstehen.
 
 ##### 2. Fristbestimmungen
 
@@ -14853,7 +14952,7 @@ In diesem Abschnitt sind unter der Bezeichnung «Bankier» Firmen zu verstehen, 
 
 <sup>1</sup> Die Vorlegung und der Protest eines Checks können nur an einem Werktage stattfinden.
 
-<sup>2</sup> Fällt der letzte Tag einer Frist, innerhalb derer eine auf den Check bezügliche Handlung, insbesondere die Vorlegung, der Protest oder eine gleichbedeutende Feststellung vorgenommen werden muss, auf einen Sonntag oder einen anderen staatlich anerkannten Feiertag[^638], so wird die Frist bis zum nächsten Werktag verlängert.
+<sup>2</sup> Fällt der letzte Tag einer Frist, innerhalb derer eine auf den Check bezügliche Handlung, insbesondere die Vorlegung, der Protest oder eine gleichbedeutende Feststellung vorgenommen werden muss, auf einen Sonntag oder einen anderen staatlich anerkannten Feiertag[^648], so wird die Frist bis zum nächsten Werktag verlängert.
 
 Feiertage, die in den Lauf einer Frist fallen, werden bei der Berechnung der Frist mitgezählt.
 
@@ -15003,7 +15102,7 @@ Anweisungen, die im Texte der Urkunde nicht als Wechsel bezeichnet sind, aber au
 
 ###### Art. 1150
 
-Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^639] betreffend die Wechselbetreibung finden auf die Anweisung an Ordre keine Anwendung.
+Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^649] betreffend die Wechselbetreibung finden auf die Anweisung an Ordre keine Anwendung.
 
 ##### II. Zahlungsversprechen <br>an Ordre
 
@@ -15013,7 +15112,7 @@ Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^
 
 <sup>2</sup> Für das Zahlungsversprechen an Ordre gelten jedoch die Bestimmungen über die Ehrenzahlung nicht.
 
-<sup>3</sup> Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^640] betreffend die Wechselbetreibung finden auf das Zahlungsversprechen an Ordre keine Anwendung.
+<sup>3</sup> Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^650] betreffend die Wechselbetreibung finden auf das Zahlungsversprechen an Ordre keine Anwendung.
 
 #### C. Andere <br>indossierbare <br>Papiere
 
@@ -15029,6 +15128,8 @@ Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^
 
 #### A. Erfordernisse
 
+##### I. Im Allgemeinen[^651]
+
 ###### Art. 1153
 
 Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausgestellt werden, müssen enthalten:
@@ -15041,6 +15142,14 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 - 6. die besondern Vereinbarungen, die von den Beteiligten über die Behandlung der Ware getroffen worden sind;
 - 7. die Zahl der Ausfertigungen des Warenpapiers;
 - 8. die Angabe des Verfügungsberechtigten mit Namen oder an Ordre oder als Inhaber.
+
+##### II. Gleichwertige Titel in Wertrechteregistern
+
+###### Art. 1153a[^652]
+
+<sup>1</sup> Die Parteien können Warenpapiere in der Form von Registerwertrechten vorsehen. Die Artikel 1154 und 1155 sind sinngemäss anwendbar.
+
+<sup>2</sup> Die Unterschrift des Ausstellers kann entfallen, wenn der Titel ihm auf andere Weise eindeutig zugeordnet werden kann. Der weitere Inhalt des Titels samt dessen Lasten muss im Wertrechteregister selbst oder in damit verknüpften Begleitdaten festgehalten werden.
 
 #### B. Der Pfandschein
 
@@ -15062,9 +15171,9 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 ### Erster Abschnitt: ...
 
-###### Art. 1156[^641]
+###### Art. 1156[^653]
 
-### Zweiter Abschnitt:[^642] Gläubigergemeinschaft bei Anleihensobligationen
+### Zweiter Abschnitt:[^654] Gläubigergemeinschaft bei Anleihensobligationen
 
 #### A. Voraussetzungen
 
@@ -15162,9 +15271,9 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 <sup>2</sup> Der Schuldner ist verpflichtet, sie binnen 20 Tagen einzuberufen, wenn Anleihensgläubiger, denen zusammen der zwanzigste Teil des im Umlauf befindlichen Kapitals zusteht, oder der Anleihensvertreter die Einberufung schriftlich und unter Angabe des Zweckes und der Gründe verlangen.
 
-<sup>3</sup> Entspricht der Schuldner diesem Begehren nicht, so kann das <br>Gericht die Gesuchsteller ermächtigen, von sich aus eine Gläubigerversammlung einzuberufen. Zwingend zuständig ist das Gericht am gegenwärtigen oder letzten Sitz des Schuldners in der Schweiz.[^643]
+<sup>3</sup> Entspricht der Schuldner diesem Begehren nicht, so kann das <br>Gericht die Gesuchsteller ermächtigen, von sich aus eine Gläubigerversammlung einzuberufen. Zwingend zuständig ist das Gericht am gegenwärtigen oder letzten Sitz des Schuldners in der Schweiz.[^655]
 
-<sup>4</sup> Hat oder hatte der Schuldner nur eine Niederlassung in der Schweiz, so ist das Gericht am Ort dieser Niederlassung zwingend zuständig.[^644]
+<sup>4</sup> Hat oder hatte der Schuldner nur eine Niederlassung in der Schweiz, so ist das Gericht am Ort dieser Niederlassung zwingend zuständig.[^656]
 
 ##### 2. Stundung
 
@@ -15172,7 +15281,7 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 <sup>1</sup> Vom Zeitpunkte der ordnungsmässigen Veröffentlichung der Einladung zur Gläubigerversammlung an bis zur rechtskräftigen Beendigung des Verfahrens vor der Nachlassbehörde bleiben die fälligen Ansprüche der Anleihensgläubiger gestundet.
 
-<sup>2</sup> Diese Stundung gilt nicht als Zahlungseinstellung im Sinne des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^645]; eine Konkurseröffnung ohne vorgängige Betreibung kann nicht verlangt werden.
+<sup>2</sup> Diese Stundung gilt nicht als Zahlungseinstellung im Sinne des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^657]; eine Konkurseröffnung ohne vorgängige Betreibung kann nicht verlangt werden.
 
 <sup>3</sup> Während der Dauer der Stundung ist der Lauf der Verjährungs- und Verwirkungsfristen, welche durch Betreibung unterbrochen werden können, für die fälligen Ansprüche der Anleihensgläubiger gehemmt.
 
@@ -15268,7 +15377,7 @@ Eine Mehrheit von mindestens zwei Dritteln des im Umlauf befindlichen Kapitals i
 
 ##### c. Status <br>und Bilanz
 
-###### Art. 1175[^646]
+###### Art. 1175[^658]
 
 Ein Antrag auf Ergreifung der in Artikel 1170 genannten Massnahmen darf vom Schuldner nur eingebracht und von der Gläubigerversammlung nur in Beratung gezogen werden auf Grund eines auf den Tag der Gläubigerversammlung aufgestellten Status oder einer ordnungsgemäss errichteten und gegebenenfalls von der Revisionsstelle als richtig bescheinigten Bilanz, die auf einen höchstens sechs Monate zurückliegenden Zeitpunkt abgeschlossen ist.
 
@@ -15353,7 +15462,7 @@ Beschlüsse im Sinne der Artikel 1180 und 1181, die das Gesetz oder vertragliche
 
 ###### Art. 1184
 
-<sup>1</sup> Im Nachlassverfahren wird unter Vorbehalt der Vorschriften über die pfandversicherten Anleihen ein besonderer Beschluss der Anleihensgläubiger über die Stellungnahme zum Nachlassvertrag nicht gefasst, und es gelten für ihre Zustimmung ausschliesslich die Vorschriften des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^647].
+<sup>1</sup> Im Nachlassverfahren wird unter Vorbehalt der Vorschriften über die pfandversicherten Anleihen ein besonderer Beschluss der Anleihensgläubiger über die Stellungnahme zum Nachlassvertrag nicht gefasst, und es gelten für ihre Zustimmung ausschliesslich die Vorschriften des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889[^659].
 
 <sup>2</sup> Auf die pfandversicherten Anleihensgläubiger kommen, soweit eine über die Wirkungen des Nachlassverfahrens hinausgehende Einschränkung ihrer Gläubigerrechte stattfinden soll, die Bestimmungen über die Gläubigergemeinschaft zur Anwendung.
 
@@ -15379,33 +15488,33 @@ Beschlüsse im Sinne der Artikel 1180 und 1181, die das Gesetz oder vertragliche
 
 # Übergangsbestimmungen des Bundesgesetzes <br>vom 30. März 1911
 
-I. Der Schlusstitel des Zivilgesetzbuches[^648] wird abgeändert wie folgt:
+I. Der Schlusstitel des Zivilgesetzbuches[^660] wird abgeändert wie folgt:
 
-...[^649]
+...[^661]
 
 II. Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
 
-Der Bundesrat ist beauftragt, auf Grundlage der Bestimmungen des Bundesgesetzes vom 17. Juni 1874[^650] betreffend die Volksabstimmung über Bundesgesetze und Bundesbeschlüsse die Bekanntmachung dieses Gesetzes zu veranstalten.
+Der Bundesrat ist beauftragt, auf Grundlage der Bestimmungen des Bundesgesetzes vom 17. Juni 1874[^662] betreffend die Volksabstimmung über Bundesgesetze und Bundesbeschlüsse die Bekanntmachung dieses Gesetzes zu veranstalten.
 
-# Schlussbestimmungen der Änderung <br>vom 23. März 1962[^651]
+# Schlussbestimmungen der Änderung <br>vom 23. März 1962[^663]
 
 ## A. Konkursprivileg
 
 ###### Art. 1
 
-...[^652]
+...[^664]
 
 ## B. Unlauterer Wettbewerb
 
 ###### Art. 2
 
-...[^653]
+...[^665]
 
 ## C. Übergangsrecht
 
 ###### Art. 3
 
-<sup>1</sup> Die Artikel 226*f*, 226*g*, 226*h*, 226*i* und 226*k*[^654] finden auch auf Abzahlungsverträge Anwendung, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen worden sind.
+<sup>1</sup> Die Artikel 226*f*, 226*g*, 226*h*, 226*i* und 226*k*[^666] finden auch auf Abzahlungsverträge Anwendung, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen worden sind.
 
 <sup>2</sup> Auf Vorauszahlungsverträge, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen wurden, findet nur Artikel 226*k* Anwendung. Solche Verträge sind indessen innert Jahresfrist den Bestimmungen des Artikels 227*b* anzupassen, widrigenfalls sie dahinfallen und dem Käufer sein gesamtes Guthaben mit allen ihm gutgeschriebenen Zinsen und Vergünstigungen auszuzahlen ist.
 
@@ -15415,7 +15524,7 @@ Der Bundesrat ist beauftragt, auf Grundlage der Bestimmungen des Bundesgesetzes 
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-# Übergangsbestimmungen der Änderung <br>vom 16. Dezember 2005[^655]
+# Übergangsbestimmungen der Änderung <br>vom 16. Dezember 2005[^667]
 
 ## A. Allgemeine Regel
 
@@ -15443,7 +15552,7 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 <sup>1</sup> Wurden in Gesellschaften mit beschränkter Haftung, die im Zeitpunkt des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind, keine dem Ausgabebetrag aller Stammanteile entsprechenden Einlagen geleistet, so müssen diese innerhalb von zwei Jahren erbracht werden.
 
-<sup>2</sup> Bis zur vollständigen Leistung der Einlagen in der Höhe des Stammkapitals haften die Gesellschafter nach Artikel 802 des Obligationenrechts in der Fassung vom 18. Dezember 1936[^656].
+<sup>2</sup> Bis zur vollständigen Leistung der Einlagen in der Höhe des Stammkapitals haften die Gesellschafter nach Artikel 802 des Obligationenrechts in der Fassung vom 18. Dezember 1936[^668].
 
 ## D. Partizipationsscheine und Genussscheine
 
@@ -15499,19 +15608,19 @@ Wurde das Aktienkapital oder das Stammkapital vor dem Inkrafttreten dieses Geset
 
 ###### Art. 11
 
-Die Ausschliesslichkeit von Firmen, die vor dem Inkrafttreten dieses Gesetzes im Handelsregister eingetragen wurden, beurteilt sich nach Artikel 951 des Obligationenrechts in der Fassung vom 18. Dezember 1936[^657].
+Die Ausschliesslichkeit von Firmen, die vor dem Inkrafttreten dieses Gesetzes im Handelsregister eingetragen wurden, beurteilt sich nach Artikel 951 des Obligationenrechts in der Fassung vom 18. Dezember 1936[^669].
 
-# Übergangsbestimmung zur Änderung vom 17. Juni 2011[^658]
+# Übergangsbestimmung zur Änderung vom 17. Juni 2011[^670]
 
 Die Bestimmung dieser Änderung gilt vom ersten Geschäftsjahr an, das mit dem Inkrafttreten dieser Änderung oder danach beginnt.
 
-# Übergangsbestimmungen der Änderung <br>vom 23. Dezember 2011[^659]
+# Übergangsbestimmungen der Änderung <br>vom 23. Dezember 2011[^671]
 
 ## A. Allgemeine Regel
 
 ###### Art. 1
 
-<sup>1</sup> Die Bestimmungen des Schlusstitels des Zivilgesetzbuches[^660] gelten für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
+<sup>1</sup> Die Bestimmungen des Schlusstitels des Zivilgesetzbuches[^672] gelten für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
 
 <sup>2</sup> Die Bestimmungen der Gesetzesänderung vom 23. Dezember 2011 werden mit ihrem Inkrafttreten auf bestehende Unternehmen anwendbar.
 
@@ -15527,13 +15636,13 @@ Die Bestimmung dieser Änderung gilt vom ersten Geschäftsjahr an, das mit dem I
 
 <sup>4</sup> Bei erstmaliger Anwendung der Vorschriften zur Rechnungslegung kann auf die Nennung der Zahlen der Vorjahre verzichtet werden. Bei der zweiten Anwendung müssen nur die Zahlen des Vorjahres angegeben werden. Werden Zahlen der vorgängigen Geschäftsjahre genannt, so kann auf die Stetigkeit der Darstellung und die Gliederung verzichtet werden. Im Anhang ist auf diesen Umstand hinzuweisen.
 
-# Übergangsbestimmungen der Änderung <br>vom 12. Dezember 2014[^661]
+# Übergangsbestimmungen der Änderung <br>vom 12. Dezember 2014[^673]
 
 ## A. Allgemeine Regel
 
 ###### Art. 1
 
-<sup>1</sup> Die Artikel 1–4 des Schlusstitels des Zivilgesetzbuches[^662] gelten für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
+<sup>1</sup> Die Artikel 1–4 des Schlusstitels des Zivilgesetzbuches[^674] gelten für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
 
 <sup>2</sup> Die Bestimmungen der Änderung vom 12. Dezember 2014 werden mit ihrem Inkrafttreten auf bestehende Gesellschaften anwendbar.
 
@@ -15553,13 +15662,13 @@ Die Bestimmung dieser Änderung gilt vom ersten Geschäftsjahr an, das mit dem I
 
 <sup>2</sup> Die Frist für die Verwirkung der Vermögensrechte (Art. 697*m* Abs. 3) läuft in diesem Fall sechs Monate nach Inkrafttreten der Änderung vom 12. Dezember 2014 ab.
 
-# Übergangsbestimmungen der Änderung <br>vom 25. September 2015[^663]
+# Übergangsbestimmungen der Änderung <br>vom 25. September 2015[^675]
 
 ## A. Allgemeine Regel
 
 ###### Art. 1
 
-<sup>1</sup> Die Artikel 1–4 des Schlusstitels des Zivilgesetzbuches[^664] gelten für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
+<sup>1</sup> Die Artikel 1–4 des Schlusstitels des Zivilgesetzbuches[^676] gelten für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
 
 <sup>2</sup> Die Bestimmungen der Änderung vom 25. September 2015 werden mit ihrem Inkrafttreten auf bestehende Rechtseinheiten anwendbar.
 
@@ -15575,13 +15684,13 @@ Kollektiv-, Kommandit- und Kommanditaktiengesellschaften, die im Zeitpunkt des I
 
 Wurde die Firma einer Kollektiv-, Kommandit- oder Kommanditaktiengesellschaft vor dem Inkrafttreten der Änderung vom 25. September 2015 ins Handelsregister eingetragen, so beurteilt sich ihre Ausschliesslichkeit nach Artikel 946 des geltenden und nach Artikel 951 des bisherigen Rechts.
 
-# Übergangsbestimmungen zur Änderung vom <br>17. März 2017[^665]
+# Übergangsbestimmungen zur Änderung vom <br>17. März 2017[^677]
 
 ## A. Allgemeine Regeln
 
 ###### Art. 1
 
-<sup>1</sup> Die Artikel 1–4 des Schlusstitels des Zivilgesetzbuches[^666] gelten für die Änderung vom 17. März 2017, soweit die folgenden Bestimmungen nichts anderes vorsehen.
+<sup>1</sup> Die Artikel 1–4 des Schlusstitels des Zivilgesetzbuches[^678] gelten für die Änderung vom 17. März 2017, soweit die folgenden Bestimmungen nichts anderes vorsehen.
 
 <sup>2</sup> Das neue Recht wird mit seinem Inkrafttreten auf bestehende Rechtseinheiten anwendbar.
 
@@ -15591,13 +15700,13 @@ Wurde die Firma einer Kollektiv-, Kommandit- oder Kommanditaktiengesellschaft vo
 
 Institute des öffentlichen Rechts, die vor Inkrafttreten des neuen Rechts errichtet wurden und die eine überwiegend privatwirtschaftliche Erwerbstätigkeit ausüben, müssen sich innert zwei Jahren ins Handelsregister eintragen lassen.
 
-# Übergangsbestimmungen zur Änderung vom <br>21. Juni 2019[^667]
+# Übergangsbestimmungen zur Änderung vom <br>21. Juni 2019[^679]
 
 ## A. Allgemeine Bestimmungen
 
 ###### Art. 1
 
-<sup>1</sup> Die Artikel 1–4 des Schlusstitels des Zivilgesetzbuches[^668] gelten für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
+<sup>1</sup> Die Artikel 1–4 des Schlusstitels des Zivilgesetzbuches[^680] gelten für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
 
 <sup>2</sup> Die Bestimmungen der Änderung vom 21. Juni 2019 werden mit Inkrafttreten auf bestehende Gesellschaften anwendbar.
 
@@ -15668,11 +15777,11 @@ Die Artikel 4–8 gelten für Gesellschaften, die keine Beteiligungspapiere an e
 
 <sup>2</sup> Aktionäre, deren Aktien ohne eigenes Verschulden nichtig geworden sind, können unter Nachweis ihrer Aktionärseigenschaft zum Zeitpunkt des Nichtigwerdens der Aktien innerhalb von zehn Jahren nach diesem Zeitpunkt gegenüber der Gesellschaft einen Anspruch auf Entschädigung geltend machen. Die Entschädigung entspricht dem wirklichen Wert der Aktien zum Zeitpunkt ihrer Umwandlung nach Artikel 4. Ist der wirkliche Wert der Aktien zum Zeitpunkt der Geltendmachung des Anspruchs tiefer als zum Zeitpunkt ihrer Umwandlung, so schuldet die Gesellschaft diesen tieferen Wert. Eine Entschädigung ist ausgeschlossen, wenn die Gesellschaft nicht über das erforderliche frei verwendbare Eigenkapital verfügt.
 
-# Übergangsbestimmungen zur Änderung vom <br>19. Juni 2020[^669]
+# Übergangsbestimmungen zur Änderung vom <br>19. Juni 2020[^681]
 
 ## A.–C. ...
 
-###### Art. 1–3[^670]
+###### Art. 1–3[^682]
 
 ## D. Vertretung der Geschlechter
 
@@ -15684,7 +15793,7 @@ Die Artikel 4–8 gelten für Gesellschaften, die keine Beteiligungspapiere an e
 
 ## E. und F. ...
 
-###### Art. 5 und 6[^671]
+###### Art. 5 und 6[^683]
 
 ## G. Transparenz bei Rohstoffunternehmen
 
@@ -15692,15 +15801,15 @@ Die Artikel 4–8 gelten für Gesellschaften, die keine Beteiligungspapiere an e
 
 Die Artikel 964*a*–964*e* finden erstmals Anwendung auf das Geschäftsjahr, das ein Jahr nach Inkrafttreten des neuen Rechts beginnt.
 
-# Schlussbestimmungen zum VIII. Titel <br>und zum VIII<sup>bis</sup>. Titel[^672]
+# Schlussbestimmungen zum VIII. Titel <br>und zum VIII<sup>bis</sup>. Titel[^684]
 
 ###### Art. 1
 
-Der Bundesbeschluss vom 30. Juni 1972[^673] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
+Der Bundesbeschluss vom 30. Juni 1972[^685] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
 
 ###### Art. 2–4
 
-...[^674]
+...[^686]
 
 ###### Art. 5
 
@@ -15714,37 +15823,37 @@ Der Bundesbeschluss vom 30. Juni 1972[^673] über Massnahmen gegen Missbräuche 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-# Schluss- und Übergangsbestimmungen zum X. Titel[^675]
+# Schluss- und Übergangsbestimmungen zum X. Titel[^687]
 
 ## Änderung <br>des OR
 
 ###### Art. 1
 
-...*[^676]*
+...*[^688]*
 
 ## Änderung <br>des ZGB
 
 ###### Art. 2
 
-...*[^677]*
+...*[^689]*
 
 ## Änderung des Versicherungsvertragsgesetzes
 
 ###### Art. 3
 
-...*[^678]*
+...*[^690]*
 
 ## Änderung des Landwirtschaftsgesetzes
 
 ###### Art. 4
 
-...*[^679]*
+...*[^691]*
 
 ## Änderung des Arbeitsgesetzes
 
 ###### Art. 5
 
-...*[^680]*
+...*[^692]*
 
 ## Aufhebung <br>eidgenössischer Vorschriften
 
@@ -15753,17 +15862,17 @@ Der Bundesbeschluss vom 30. Juni 1972[^673] über Massnahmen gegen Missbräuche 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
 - 1. Artikel 159 und 463 des Obligationenrechts,
-- 2. Artikel 130 des Bundesgesetzes vom 13. Juni 1911[^681] über die Kranken- und Unfallversicherung,
-- 3. Artikel 20 bis 26, 28, 29 und 69 Absätze 2 und 5 des Bundesgesetzes vom 18. Juni 1914[^682] über die Arbeit in den Fabriken,
-- 4. Artikel 4, 8 Absätze 1, 2 und 5, 9 und 19 des Bundesgesetzes vom 12. Dezember 1940[^683] über die Heimarbeit,
-- 5. das Bundesgesetz vom 13. Juni 1941[^684] über das Anstellungsverhältnis der Handelsreisenden,
-- 6. das Bundesgesetz vom 1. April 1949[^685] über die Beschränkung der Kündigung von Anstellungsverhältnissen bei Militärdienst,
-- 7. Artikel 96 und 97 des Landwirtschaftsgesetzes vom 3. Oktober 1951[^686],
-- 8. Artikel 32 des Bundesgesetzes vom 25. September 1952[^687] über die Erwerbsausfallentschädigung an Wehrpflichtige (Erwerbsersatzordnung),
-- 9. Artikel 19 des Bundesgesetzes vom 28. September 1956[^688] über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen,
-- 10. Artikel 49 des Zivilschutzgesetzes[^689],
-- 11. Artikel 20 Absatz 2 und 59 des Bundesgesetzes vom 20. September 1963[^690] über die Berufsbildung,
-- 12. Artikel 64[^691] und 72 Absatz 2 Buchstabe *a* des Arbeitsgesetzes vom 13. März 1964[^692].
+- 2. Artikel 130 des Bundesgesetzes vom 13. Juni 1911[^693] über die Kranken- und Unfallversicherung,
+- 3. Artikel 20 bis 26, 28, 29 und 69 Absätze 2 und 5 des Bundesgesetzes vom 18. Juni 1914[^694] über die Arbeit in den Fabriken,
+- 4. Artikel 4, 8 Absätze 1, 2 und 5, 9 und 19 des Bundesgesetzes vom 12. Dezember 1940[^695] über die Heimarbeit,
+- 5. das Bundesgesetz vom 13. Juni 1941[^696] über das Anstellungsverhältnis der Handelsreisenden,
+- 6. das Bundesgesetz vom 1. April 1949[^697] über die Beschränkung der Kündigung von Anstellungsverhältnissen bei Militärdienst,
+- 7. Artikel 96 und 97 des Landwirtschaftsgesetzes vom 3. Oktober 1951[^698],
+- 8. Artikel 32 des Bundesgesetzes vom 25. September 1952[^699] über die Erwerbsausfallentschädigung an Wehrpflichtige (Erwerbsersatzordnung),
+- 9. Artikel 19 des Bundesgesetzes vom 28. September 1956[^700] über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen,
+- 10. Artikel 49 des Zivilschutzgesetzes[^701],
+- 11. Artikel 20 Absatz 2 und 59 des Bundesgesetzes vom 20. September 1963[^702] über die Berufsbildung,
+- 12. Artikel 64[^703] und 72 Absatz 2 Buchstabe *a* des Arbeitsgesetzes vom 13. März 1964[^704].
 
 ## Anpassung altrechtlicher Verhältnisse
 
@@ -15771,7 +15880,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
 <sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Arbeitsverträge (Einzelarbeitsverträge, Normalarbeitsverträge und Gesamtarbeitsverträge) sind innert der Frist von einem Jahr seinen Vorschriften anzupassen; nach Ablauf dieser Frist sind seine Vorschriften auf alle Arbeitsverträge anwendbar.
 
-<sup>2</sup> Die im Zeitpunkt des Inkrafttretens[^693] bestehenden Personalfürsorgeeinrichtungen haben bis spätestens zum 1. Januar 1977 ihre Statuten oder Reglemente unter Beachtung der für die Änderung geltenden Formvorschriften den Artikeln 331*a*, 331*b* und 331*c* anzupassen; ab 1. Januar 1977 sind diese Bestimmungen auf alle Personalfürsorgeeinrichtungen anwendbar.[^694]
+<sup>2</sup> Die im Zeitpunkt des Inkrafttretens[^705] bestehenden Personalfürsorgeeinrichtungen haben bis spätestens zum 1. Januar 1977 ihre Statuten oder Reglemente unter Beachtung der für die Änderung geltenden Formvorschriften den Artikeln 331*a*, 331*b* und 331*c* anzupassen; ab 1. Januar 1977 sind diese Bestimmungen auf alle Personalfürsorgeeinrichtungen anwendbar.[^706]
 
 ## Inkrafttreten <br>des Gesetzes
 
@@ -15779,7 +15888,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-# Schlussbestimmungen zum vierten Abschnitt <br>des XIII. Titels[^695]
+# Schlussbestimmungen zum vierten Abschnitt <br>des XIII. Titels[^707]
 
 ## A. Übergangsrecht
 
@@ -15795,7 +15904,7 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 ###### Art. 2
 
-*...*[^696]
+*...*[^708]
 
 ## C. Inkrafttreten
 
@@ -15803,7 +15912,7 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-# Übergangsbestimmungen zum XX. Titel[^697]
+# Übergangsbestimmungen zum XX. Titel[^709]
 
 <sup>1</sup> Die Bestimmungen des neuen Rechts finden Anwendung auf alle Bürgschaften, die nach dem Inkrafttreten dieses Gesetzes eingegangen worden sind.
 
@@ -15816,17 +15925,17 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 - 5. Die Bestimmung des Artikels 505 Absatz 2 findet nur Anwendung auf Konkurse, die mindestens drei Monate nach Inkrafttreten des Gesetzes eröffnet, sowie auf Nachlassstundungen, die mindestens drei Monate nach Inkrafttreten des Gesetzes bewilligt worden sind.
 - 6. Die in Artikel 509 Absatz 3 genannte Frist beginnt für altrechtliche Bürgschaften erst mit dem Inkrafttreten des Gesetzes zu laufen.
 
-<sup>3</sup> Die Vorschriften der Artikel 77–80 des Zollgesetzes vom 18. März 2005[^698] bleiben vorbehalten.[^699]
+<sup>3</sup> Die Vorschriften der Artikel 77–80 des Zollgesetzes vom 18. März 2005[^710] bleiben vorbehalten.[^711]
 
 <sup>4</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-# Schluss- und Übergangsbestimmungen <br>zu den Titeln XXIV–XXXIII[^700]
+# Schluss- und Übergangsbestimmungen <br>zu den Titeln XXIV–XXXIII[^712]
 
 ## A. Anwendbarkeit des Schlusstitels
 
 ###### Art. 1
 
-Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^701] finden auch Anwendung auf dieses Gesetz.
+Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^713] finden auch Anwendung auf dieses Gesetz.
 
 ## B. Anpassung <br>alter Gesellschaften an das neue Recht
 
@@ -15846,9 +15955,9 @@ Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^701] finden auch Anwen
 
 ###### Art. 3
 
-Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften vor dem Inkrafttreten dieses Gesetzes Vermögensteile zur Gründung und Unterstützung von Wohlfahrtseinrichtungen für Angestellte und Arbeiter sowie für Genossenschafter erkennbar gewidmet, so haben sie diese Fonds binnen fünf Jahren den Bestimmungen der Artikel 673[^702] und 862[^703] anzupassen.
+Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften vor dem Inkrafttreten dieses Gesetzes Vermögensteile zur Gründung und Unterstützung von Wohlfahrtseinrichtungen für Angestellte und Arbeiter sowie für Genossenschafter erkennbar gewidmet, so haben sie diese Fonds binnen fünf Jahren den Bestimmungen der Artikel 673[^714] und 862[^715] anzupassen.
 
-###### Art. 4[^704]
+###### Art. 4[^716]
 
 ## C. Bilanzvorschriften
 
@@ -15862,7 +15971,7 @@ Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften v
 
 ### II. ...
 
-###### Art. 6[^705]
+###### Art. 6[^717]
 
 ## D. Haftungsverhältnisse der <br>Genossenschafter
 
@@ -15870,7 +15979,7 @@ Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften v
 
 <sup>1</sup> Durch Veränderungen, die nach den Vorschriften dieses Gesetzes in den Haftungsverhältnissen der Genossenschafter eintreten, werden die Rechte der im Zeitpunkte des Inkrafttretens vorhandenen Gläubiger nicht beeinträchtigt.
 
-<sup>2</sup> Genossenschaften, deren Mitglieder lediglich kraft der Vorschrift des Artikels 689 des bisherigen Obligationenrechts[^706] persönlich für die Verbindlichkeiten der Genossenschaft haften, stehen während fünf Jahren unter den Bestimmungen des bisherigen Rechts.
+<sup>2</sup> Genossenschaften, deren Mitglieder lediglich kraft der Vorschrift des Artikels 689 des bisherigen Obligationenrechts[^718] persönlich für die Verbindlichkeiten der Genossenschaft haften, stehen während fünf Jahren unter den Bestimmungen des bisherigen Rechts.
 
 <sup>3</sup> Während dieser Frist können Beschlüsse über ganze oder teilweise Ausschliessung der persönlichen Haftung oder über ausdrückliche Feststellung der Haftung in der Generalversammlung mit absoluter Mehrheit der Stimmen gefasst werden. Die Vorschrift des Artikels 889 Absatz 2 über den Austritt findet keine Anwendung.
 
@@ -15919,17 +16028,17 @@ Vor dem Inkrafttreten dieses Gesetzes ausgestellte Wechsel und Checks unterstehe
 
 ###### Art. 13
 
-Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar 1918[^707] betreffend die Gläubigergemeinschaft bei Anleihensobligationen und der ergänzenden Bundesratsbeschlüsse[^708] angewendet worden sind, gelten diese Vorschriften auch fernerhin.
+Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar 1918[^719] betreffend die Gläubigergemeinschaft bei Anleihensobligationen und der ergänzenden Bundesratsbeschlüsse[^720] angewendet worden sind, gelten diese Vorschriften auch fernerhin.
 
 ## H. ...
 
-###### Art. 14[^709]
+###### Art. 14[^721]
 
 ## J. Abänderung des Schuldbetreibungs- und Konkursgesetzes
 
 ###### Art. 15
 
-*...*[^710]
+*...*[^722]
 
 ## K. Verhältnis zum Bankengesetz
 
@@ -15937,19 +16046,19 @@ Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar 1918[^707] 
 
 ###### Art. 16
 
-Die Vorschriften des Bankengesetzes vom 8. November 1934[^711] bleiben vorbehalten.
+Die Vorschriften des Bankengesetzes vom 8. November 1934[^723] bleiben vorbehalten.
 
 ### II. Abänderung einzelner <br>Vorschriften
 
 ###### Art. 17
 
-*...*[^712]
+*...*[^724]
 
 ## L. Aufhebung von Bundeszivilrecht
 
 ###### Art. 18
 
-Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zivilrechtlichen Bestimmungen des Bundes, insbesondere die dritte Abteilung des Obligationenrechts, betitelt: «Die Handelsgesellschaften, Wertpapiere und Geschäftsfirmen» (BG vom 14. Juni 1881[^713] über das Obligationenrecht, Art. 552–715 und 720–880), aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zivilrechtlichen Bestimmungen des Bundes, insbesondere die dritte Abteilung des Obligationenrechts, betitelt: «Die Handelsgesellschaften, Wertpapiere und Geschäftsfirmen» (BG vom 14. Juni 1881[^725] über das Obligationenrecht, Art. 552–715 und 720–880), aufgehoben.
 
 ## M. Inkrafttreten dieses Gesetzes
 
@@ -15957,17 +16066,17 @@ Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zi
 
 <sup>1</sup> Dieses Gesetz tritt mit dem 1. Juli 1937 in Kraft.
 
-<sup>2</sup> Ausgenommen ist der Abschnitt über die Gläubigergemeinschaft bei Anleihensobligationen (Art. 1157–1182), dessen Inkrafttreten der Bundesrat festsetzen wird.[^714]
+<sup>2</sup> Ausgenommen ist der Abschnitt über die Gläubigergemeinschaft bei Anleihensobligationen (Art. 1157–1182), dessen Inkrafttreten der Bundesrat festsetzen wird.[^726]
 
 <sup>3</sup> Der Bundesrat wird mit dem Vollzug dieses Gesetzes beauftragt.
 
-# Schlussbestimmungen zum XXVI. Titel[^715]
+# Schlussbestimmungen zum XXVI. Titel[^727]
 
 ## A. Schlusstitel des Zivilgesetzbuches
 
 ###### Art. 1
 
-Der Schlusstitel des Zivilgesetzbuches[^716] gilt für dieses Gesetz.
+Der Schlusstitel des Zivilgesetzbuches[^728] gilt für dieses Gesetz.
 
 ## B. Anpassung an das neue Recht
 
@@ -16003,7 +16112,7 @@ In Ergänzung zu Artikel 685*d* Absatz 1 kann die Gesellschaft, aufgrund statuta
 
 ###### Art. 5
 
-Gesellschaften, die in Anwendung von Artikel 10 der Schluss- und Übergangsbestimmungen des Bundesgesetzes vom 18. Dezember 1936 über die Revision der Titel 24–33 des Obligationenrechtes[^717] Stimmrechtsaktien mit einem Nennwert von unter zehn Franken beibehalten haben, sowie Gesellschaften, bei denen der Nennwert der grösseren Aktien mehr als das Zehnfache des Nennwertes der kleineren Aktien beträgt, müssen ihre Statuten dem Artikel 693 Absatz 2 zweiter Satz nicht anpassen. Sie dürfen jedoch keine neuen Aktien mehr ausgeben, deren Nennwert mehr als das Zehnfache des Nennwertes der kleineren Aktien oder weniger als zehn Prozent des Nennwertes der grösseren Aktien beträgt.
+Gesellschaften, die in Anwendung von Artikel 10 der Schluss- und Übergangsbestimmungen des Bundesgesetzes vom 18. Dezember 1936 über die Revision der Titel 24–33 des Obligationenrechtes[^729] Stimmrechtsaktien mit einem Nennwert von unter zehn Franken beibehalten haben, sowie Gesellschaften, bei denen der Nennwert der grösseren Aktien mehr als das Zehnfache des Nennwertes der kleineren Aktien beträgt, müssen ihre Statuten dem Artikel 693 Absatz 2 zweiter Satz nicht anpassen. Sie dürfen jedoch keine neuen Aktien mehr ausgeben, deren Nennwert mehr als das Zehnfache des Nennwertes der kleineren Aktien oder weniger als zehn Prozent des Nennwertes der grösseren Aktien beträgt.
 
 #### 4. Qualifizierte Mehrheiten
 
@@ -16015,7 +16124,7 @@ Hat eine Gesellschaft durch blosse Wiedergabe von Bestimmungen des bisherigen Re
 
 ###### Art. 7
 
-*...*[^718]
+*...*[^730]
 
 ## D. Referendum
 
@@ -16029,15 +16138,15 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 
 Der Bundesrat bestimmt das Inkrafttreten.
 
-# Schlussbestimmungen zum zweiten Abschnitt <br>des XXXIV. Titels[^719]
+# Schlussbestimmungen zum zweiten Abschnitt <br>des XXXIV. Titels[^731]
 
-- 1.[^720] *...*
-- 2.[^721] *...*
+- 1.[^732] *...*
+- 2.[^733] *...*
 - 3. Die unter dem bisherigen Recht gefassten Gemeinschaftsbeschlüsse behalten ihre Gültigkeit unter dem neuen Recht.
 - Für Beschlüsse, die nach Inkrafttreten dieses Gesetzes gefasst werden, sind die Vorschriften des neuen Rechts massgebend.
 - Sind indessen einem Schuldner schon unter dem bisherigen Recht durch Gläubigergemeinschaftsbeschlüsse Erleichterungen gewährt worden, die den in Artikel 1170 vorgesehenen gleich oder entsprechend sind, so müssen sie bei der Anwendung dieser Vorschrift angemessen berücksichtigt werden.
 - Im Übrigen sind die Schluss- und Übergangsbestimmungen des Bundesgesetzes vom 18. Dezember 1936 über die Revision der Titel XXIV–XXXIII des Obligationenrechts anwendbar.
-- 4. Mit dem Inkrafttreten dieses Gesetzes werden die widersprechenden Bestimmungen, insbesondere die Verordnung des Bundesrates vom 20. Februar 1918[^722] betreffend die Gläubigergemeinschaft bei Anleihensobligationen, aufgehoben.
+- 4. Mit dem Inkrafttreten dieses Gesetzes werden die widersprechenden Bestimmungen, insbesondere die Verordnung des Bundesrates vom 20. Februar 1918[^734] betreffend die Gläubigergemeinschaft bei Anleihensobligationen, aufgehoben.
 - 5. Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 [^1]: BBl 1905 II 1, 1909 III 725, 1911 I 845
@@ -16321,8 +16430,8 @@ Der Bundesrat bestimmt das Inkrafttreten.
 [^279]: Ausdruck gemäss Ziff. II 1 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
 [^280]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
 [^281]: SR 957.1
-[^282]: Fassung gemäss Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^283]: Eingefügt durch Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^282]: Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^283]: Eingefügt durch Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke (AS 2019 3161; BBl 2019 279). Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
 [^284]: Eingefügt durch Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
 [^285]: Eingefügt durch Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
 [^286]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Mai 2001 (AS 2001 1047; BBl 2000 4337 Ziff. 2.2.1 5501).
@@ -16664,101 +16773,113 @@ Der Bundesrat bestimmt das Inkrafttreten.
 [^622]: Aufgehoben durch Ziff. I des BG vom 22. Dez. 1999, mit Wirkung seit 1. Juni 2002 (AS 2002 949; BBl 1999 5149).
 [^623]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2021 (AS 2020 4005; BBl 2017 399). Siehe auch Art. 7 der UeB dieser Änd. am Schluss des Textes.
 [^624]: Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Siehe die Schl- und UeB zu den Tit. XXIV-XXXIII am Schluss des OR.
-[^625]: Eingefügt durch Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^625]: Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
 [^626]: Eingefügt durch Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
 [^627]: Eingefügt durch Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^628]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^629]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^630]: Fassung gemäss Ziff. II 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^631]: Fassung gemäss Anhang Ziff. II 2 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft seit 1. Mai 2004 (AS 2004 1985; BBl 2002 6097).
-[^632]: Im französischen und italienischen Text besteht dieser Artikel aus einem einzigen Absatz.
-[^633]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^634]: Hinsichtlich der gesetzlichen Fristen des eidgenössischen Rechts und der kraft eidgenössischen Rechts von Behörden angesetzten Fristen wird heute der Samstag einem anerkannten Feiertag gleichgestellt (Art. 1 des BG vom 21. Juni 1963 über den Fristenlauf an Samstagen – SR 173.110.3).
-[^635]: Fassung gemäss Anhang Ziff. II 2 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft seit 1. Mai 2004 (AS 2004 1985; BBl 2002 6097).
-[^636]: SR 952.0
-[^637]: SR 952.0
-[^638]: Hinsichtlich der gesetzlichen Fristen des eidgenössischen Rechts und der kraft eidgenössischen Rechts von Behörden angesetzten Fristen wird heute der Samstag einem anerkannten Feiertag gleichgestellt (Art. 1 des BG vom 21. Juni 1963 über den Fristenlauf an Samstagen – SR 173.110.3).
-[^639]: SR 281.1
-[^640]: SR 281.1
-[^641]: Aufgehoben durch Anhang Ziff. 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^642]: Fassung gemäss Ziff. I des BG vom 1. April 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 791; BBl 1947 III 869). Siehe die SchlB zu diesem Abschn. (zweiter Abschn. des XXXIV. Tit.) am Schluss des OR.
-[^643]: Fassung gemäss Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^644]: Fassung gemäss Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^645]: SR 281.1
-[^646]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^647]: SR 281.1
-[^648]: SR 210.
-[^649]: Die Änderungen können unter AS 27 317 konsultiert werden.
-[^650]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3, 1978 712 Art. 89 Bst. b]
-[^651]: Eingefügt durch Ziff. II des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
-[^652]: Die Änderungen können unter AS 1962 1047 konsultiert werden.
-[^653]: Die Änderungen können unter AS 1962 1047 konsultiert werden.
-[^654]: Diese Art. sind heute aufgehoben.
-[^655]: Eingefügt durch Ziff. III des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^656]: AS 53 185
-[^657]: AS 53 185
-[^658]: AS 2011 5863; BBl 2008 1589
-[^659]: AS 2012 6679; BBl 2008 1589
-[^660]: SR 210
-[^661]: AS 2015 1389; BBl 2014 605
-[^662]: SR 210
-[^663]: AS 2016 1507; BBl 2014 9305
-[^664]: SR 210
-[^665]: AS 2020 957; BBl 2015 3617
-[^666]: SR 210
-[^667]: AS 2019 3161; BBl 2019 279
-[^668]: SR 210
-[^669]: AS 2020 4005; BBl 2017 399
-[^670]: Treten zu einem späteren Zeitpunkt in Kraft (AS 2020 4005; BBl 2017 399).
-[^671]: Treten zu einem späteren Zeitpunkt in Kraft (AS 2020 4005; BBl 2017 399).
-[^672]: Eingefügt durch Ziff. II des BG vom 15. Dez. 1989, in Kraft seit 1. Juli 1990 (AS 1990 802; BBl 1985 I 1389).
-[^673]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
-[^674]: Die Änderungen können unter AS 1990 802 konsultiert werden.
-[^675]: Eingefügt durch Ziff. II des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^676]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
-[^677]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
-[^678]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
-[^679]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
-[^680]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
-[^681]: [BS 8 281; AS 1959 858, 1964 965 Ziff. I-III, 1968 64, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511. AS 1995 1328 Anhang Ziff. 1]
-[^682]: SR 821.41
-[^683]: [BS 8 229; AS 1951 1231 Art. 14 Abs. 2, 1966 57 Art. 68. AS 1983 108 Art. 21 Ziff. 3]
-[^684]: [BS 2 776; AS 1966 57 Art. 69]
-[^685]: [AS 1949 II 1293]
-[^686]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1410 Art. 92 Ziff. 4 1571 2080 Anhang Ziff. 11, 1994 28, 1995 1469 Art. 59 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2 2783, 1997 1187 1190, 1998 1822. AS 1998 3033 Anhang Bst. c]
-[^687]: SR 834.1. Heute: BG über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG).
-[^688]: SR 221.215.311
-[^689]: [AS 1962 1089, 1964 487 Art. 22 Abs. 2 Bst. b,1968 1025 Art. 35, 1969 310 Ziff. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 Anhang Ziff. 7, 1992 288 Anhang Ziff. 22, 1993 2043 Anhang Ziff. 3, 1994 2626 Art. 71]
-[^690]: [AS 1965 321 428, 1968 86, 1972 1681, 1975 1078 Ziff. III, 1977 2249 Ziff. I 331. AS 1979 1687 Art. 75]
-[^691]: Dieser Art. ist heute aufgehoben.
-[^692]: SR 822.11
-[^693]: 1. Jan. 1972
-[^694]: Fassung gemäss Ziff. I des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1977 (AS 1976 1972 1974; BBl 1976 I 1269).
-[^695]: Eingefügt durch Ziff. II des BG vom 4. Febr. 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 802; BBl 1947 III 661).
-[^696]: Die Änderungen können unter AS 1949 I 802 konsultiert werden.
-[^697]: Eingefügt durch Ziff. II des BG vom 10. Dez. 1941, in Kraft seit 1. Juli 1942 (AS 58 279 644; BBl 1939 II 841).
-[^698]: SR 631.0
-[^699]: Fassung gemäss Anhang Ziff. 2 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^700]: Eingefügt durch das BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217).
-[^701]: SR 210
-[^702]: Dieser Art. hat heute eine neue Fassung.
-[^703]: Dieser Art. hat heute eine neue Fassung.
-[^704]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
-[^705]: Gegenstandslos.
-[^706]: AS 27 317
-[^707]: [AS 34 231, 35 297, 36 623 893]
-[^708]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
-[^709]: Aufgehoben durch Ziff. I Bst. c des Anhangs zum IPRG vom 18. Dez. 1987, mit Wirkung seit 1. Jan. 1989 (AS 1988 1776; BBl 1983 I 263).
-[^710]: Die Änderungen können unter AS 53 185 konsultiert werden.
-[^711]: SR 952.0
-[^712]: Die Änderungen können unter AS 53 185 konsultiert werden.
-[^713]: [AS 5 635, 11 490; BS 2 784 Art. 103 Abs. 1. BS 2 3 SchlT Art. 60 Abs. 2]
-[^714]: Dieser Abschnitt ist in der Fassung des BG vom 1. April 1949 in Kraft gesetzt worden. Für den Text in der ursprünglichen Fassung siehe AS 53 185.
-[^715]: Eingefügt durch Ziff. III des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
-[^716]: SR 210
-[^717]: Siehe hiervor.
-[^718]: Die Änderungen können unter AS 1992 733 konsultiert werden.
-[^719]: Eingefügt durch Ziff. II des BG vom 1. April 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 791; BBl 1947 III 869).
-[^720]: Die Änderungen können unter AS 1949 I 791 konsultiert werden.
-[^721]: Die Änderungen können unter AS 1949 I 791 konsultiert werden.
-[^722]: [AS 34 231, 35 297, 36 623 893]
+[^628]: Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^629]: Eingefügt durch Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^630]: Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^631]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^632]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^633]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^634]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^635]: SR 210
+[^636]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^637]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^638]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^639]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^640]: Fassung gemäss Ziff. II 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^641]: Fassung gemäss Anhang Ziff. II 2 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft seit 1. Mai 2004 (AS 2004 1985; BBl 2002 6097).
+[^642]: Im französischen und italienischen Text besteht dieser Artikel aus einem einzigen Absatz.
+[^643]: Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^644]: Hinsichtlich der gesetzlichen Fristen des eidgenössischen Rechts und der kraft eidgenössischen Rechts von Behörden angesetzten Fristen wird heute der Samstag einem anerkannten Feiertag gleichgestellt (Art. 1 des BG vom 21. Juni 1963 über den Fristenlauf an Samstagen – SR 173.110.3).
+[^645]: Fassung gemäss Anhang Ziff. II 2 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft seit 1. Mai 2004 (AS 2004 1985; BBl 2002 6097).
+[^646]: SR 952.0
+[^647]: SR 952.0
+[^648]: Hinsichtlich der gesetzlichen Fristen des eidgenössischen Rechts und der kraft eidgenössischen Rechts von Behörden angesetzten Fristen wird heute der Samstag einem anerkannten Feiertag gleichgestellt (Art. 1 des BG vom 21. Juni 1963 über den Fristenlauf an Samstagen – SR 173.110.3).
+[^649]: SR 281.1
+[^650]: SR 281.1
+[^651]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^652]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^653]: Aufgehoben durch Anhang Ziff. 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^654]: Fassung gemäss Ziff. I des BG vom 1. April 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 791; BBl 1947 III 869). Siehe die SchlB zu diesem Abschn. (zweiter Abschn. des XXXIV. Tit.) am Schluss des OR.
+[^655]: Fassung gemäss Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^656]: Fassung gemäss Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^657]: SR 281.1
+[^658]: Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^659]: SR 281.1
+[^660]: SR 210.
+[^661]: Die Änderungen können unter AS 27 317 konsultiert werden.
+[^662]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3, 1978 712 Art. 89 Bst. b]
+[^663]: Eingefügt durch Ziff. II des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047; BBl 1960 I 523).
+[^664]: Die Änderungen können unter AS 1962 1047 konsultiert werden.
+[^665]: Die Änderungen können unter AS 1962 1047 konsultiert werden.
+[^666]: Diese Art. sind heute aufgehoben.
+[^667]: Eingefügt durch Ziff. III des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^668]: AS 53 185
+[^669]: AS 53 185
+[^670]: AS 2011 5863; BBl 2008 1589
+[^671]: AS 2012 6679; BBl 2008 1589
+[^672]: SR 210
+[^673]: AS 2015 1389; BBl 2014 605
+[^674]: SR 210
+[^675]: AS 2016 1507; BBl 2014 9305
+[^676]: SR 210
+[^677]: AS 2020 957; BBl 2015 3617
+[^678]: SR 210
+[^679]: AS 2019 3161; BBl 2019 279
+[^680]: SR 210
+[^681]: AS 2020 4005; BBl 2017 399
+[^682]: Treten zu einem späteren Zeitpunkt in Kraft (AS 2020 4005; BBl 2017 399).
+[^683]: Treten zu einem späteren Zeitpunkt in Kraft (AS 2020 4005; BBl 2017 399).
+[^684]: Eingefügt durch Ziff. II des BG vom 15. Dez. 1989, in Kraft seit 1. Juli 1990 (AS 1990 802; BBl 1985 I 1389).
+[^685]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
+[^686]: Die Änderungen können unter AS 1990 802 konsultiert werden.
+[^687]: Eingefügt durch Ziff. II des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^688]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
+[^689]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
+[^690]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
+[^691]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
+[^692]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
+[^693]: [BS 8 281; AS 1959 858, 1964 965 Ziff. I-III, 1968 64, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511. AS 1995 1328 Anhang Ziff. 1]
+[^694]: SR 821.41
+[^695]: [BS 8 229; AS 1951 1231 Art. 14 Abs. 2, 1966 57 Art. 68. AS 1983 108 Art. 21 Ziff. 3]
+[^696]: [BS 2 776; AS 1966 57 Art. 69]
+[^697]: [AS 1949 II 1293]
+[^698]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1410 Art. 92 Ziff. 4 1571 2080 Anhang Ziff. 11, 1994 28, 1995 1469 Art. 59 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2 2783, 1997 1187 1190, 1998 1822. AS 1998 3033 Anhang Bst. c]
+[^699]: SR 834.1. Heute: BG über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG).
+[^700]: SR 221.215.311
+[^701]: [AS 1962 1089, 1964 487 Art. 22 Abs. 2 Bst. b,1968 1025 Art. 35, 1969 310 Ziff. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 Anhang Ziff. 7, 1992 288 Anhang Ziff. 22, 1993 2043 Anhang Ziff. 3, 1994 2626 Art. 71]
+[^702]: [AS 1965 321 428, 1968 86, 1972 1681, 1975 1078 Ziff. III, 1977 2249 Ziff. I 331. AS 1979 1687 Art. 75]
+[^703]: Dieser Art. ist heute aufgehoben.
+[^704]: SR 822.11
+[^705]: 1. Jan. 1972
+[^706]: Fassung gemäss Ziff. I des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1977 (AS 1976 1972 1974; BBl 1976 I 1269).
+[^707]: Eingefügt durch Ziff. II des BG vom 4. Febr. 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 802; BBl 1947 III 661).
+[^708]: Die Änderungen können unter AS 1949 I 802 konsultiert werden.
+[^709]: Eingefügt durch Ziff. II des BG vom 10. Dez. 1941, in Kraft seit 1. Juli 1942 (AS 58 279 644; BBl 1939 II 841).
+[^710]: SR 631.0
+[^711]: Fassung gemäss Anhang Ziff. 2 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^712]: Eingefügt durch das BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217).
+[^713]: SR 210
+[^714]: Dieser Art. hat heute eine neue Fassung.
+[^715]: Dieser Art. hat heute eine neue Fassung.
+[^716]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+[^717]: Gegenstandslos.
+[^718]: AS 27 317
+[^719]: [AS 34 231, 35 297, 36 623 893]
+[^720]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
+[^721]: Aufgehoben durch Ziff. I Bst. c des Anhangs zum IPRG vom 18. Dez. 1987, mit Wirkung seit 1. Jan. 1989 (AS 1988 1776; BBl 1983 I 263).
+[^722]: Die Änderungen können unter AS 53 185 konsultiert werden.
+[^723]: SR 952.0
+[^724]: Die Änderungen können unter AS 53 185 konsultiert werden.
+[^725]: [AS 5 635, 11 490; BS 2 784 Art. 103 Abs. 1. BS 2 3 SchlT Art. 60 Abs. 2]
+[^726]: Dieser Abschnitt ist in der Fassung des BG vom 1. April 1949 in Kraft gesetzt worden. Für den Text in der ursprünglichen Fassung siehe AS 53 185.
+[^727]: Eingefügt durch Ziff. III des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745).
+[^728]: SR 210
+[^729]: Siehe hiervor.
+[^730]: Die Änderungen können unter AS 1992 733 konsultiert werden.
+[^731]: Eingefügt durch Ziff. II des BG vom 1. April 1949, in Kraft seit 1. Jan. 1950 (AS 1949 I 791; BBl 1947 III 869).
+[^732]: Die Änderungen können unter AS 1949 I 791 konsultiert werden.
+[^733]: Die Änderungen können unter AS 1949 I 791 konsultiert werden.
+[^734]: [AS 34 231, 35 297, 36 623 893]
