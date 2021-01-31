@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Ordonnance du DFJP du 15 novembre 2017 sur la mise en uvre de la surveillance de la correspondance par poste et télécommunication (OME-SCPT)"
 short: "OME-SCPT"
 lang: "fr"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20200301/fr/xml/fedlex-data-admin-ch-eli-cc-2018-35-20200301-fr-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2018-35-20210201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFJP<br>sur la mise en œuvre de la surveillance<br>de la correspo
 
 (OME-SCPT)
 
-du 15 novembre 2017 (Etat le 1<sup>er</sup> mars 2020)
+du 15 novembre 2017 (Etat le 1<sup>er</sup> février 2021)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -285,7 +285,7 @@ Annexe 1
 
 (art. 7, al. 3, let. a et 26)
 
-# Prescriptions techniques relatives aux interfaces pour la mise en œuvre de la surveillance de la correspondance par poste et télécommunications (version 2.0)[^5]
+# Prescriptions techniques relatives aux interfaces <br>pour la mise en œuvre de la surveillance de la correspondance par poste et télécommunications (version 2.1)[^5]
 
 Annexe 2
 
@@ -297,4 +297,4 @@ Annexe 2
 [^2]: RS 780.11
 [^3]: RS 311.0
 [^4]: La directive peut être téléchargée gratuitement à partir du site internet du Secrétariat d’État aux migrations: www.sem.admin.ch > Publications & services > Directives et circulaires > I. Domaine des étrangers > 3 Réglementation du séjour.
-[^5]: La présente annexe n’est pas publiée dans le RO. Elle peut être obtenue gratuitement sur le site www.li.admin.ch > Documentation > Téléchargements, ou auprès du Service SCPT, Fellerstrasse 15, 3003 Berne.
+[^5]: La présente annexe n’est pas publiée au RO. Elle peut être obtenue gratuitement sur le site www.li.admin.ch > Documentation > Téléchargements, ou auprès du Service SCPT, Fellerstrasse 15, 3003 Berne.
