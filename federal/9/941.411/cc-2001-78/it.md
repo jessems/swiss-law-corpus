@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Ordinanza del 27 novembre 2000 sugli esplosivi (OEspl)"
 short: "OEspl"
 lang: "it"
-version: "2021-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20210128/it/xml/fedlex-data-admin-ch-eli-cc-2001-78-20210128-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2001-78-20210201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli esplosivi
 
 (OEspl)
 
-del 27 novembre 2000 (Stato 28 gennaio 2021)
+del 27 novembre 2000 (Stato 1° febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1448,11 +1448,15 @@ Le autorizzazioni di fabbricazione o d’importazione possono essere rilasciate 
 
 <sup>2</sup> Le autorizzazioni di fabbricazione o d’importazione rilasciate prima del 3 luglio 2017 rimangono valide fino alla loro scadenza.
 
-<sup>3</sup> I pezzi pirotecnici la cui fabbricazione o importazione è stata autorizzata secondo i capoversi 1 e 2 possono essere messi a disposizione sul mercato al massimo fino al 31 gennaio 2021.
+<sup>3</sup> ...[^174]
+
+###### Art. 119e[^175] Disposizione transitoria della modifica del 18 novembre 2020
+
+I pezzi pirotecnici la cui fabbricazione o importazione è stata autorizzata secondo l’articolo 119*d* capoversi 1 e 2 possono essere messi a disposizione sul mercato al massimo fino al 31 gennaio 2023.
 
 ###### Art. 120 Abrogazione del diritto previgente
 
-L’ordinanza sugli esplosivi del 26 marzo 1980[^174] è abrogata.
+L’ordinanza sugli esplosivi del 26 marzo 1980[^176] è abrogata.
 
 ###### Art. 121 Entrata in vigore
 
@@ -1912,7 +1916,7 @@ Allegato 15
 
 # Equivalenze terminologiche
 
-Per interpretare correttamente le direttive 2014/28/UE[^175], 2013/29/UE[^176] e 2008/43/CE[^177] a cui rimanda la presente ordinanza, occorre tener conto delle equivalenze seguenti:
+Per interpretare correttamente le direttive 2014/28/UE[^177], 2013/29/UE[^178] e 2008/43/CE[^179] a cui rimanda la presente ordinanza, occorre tener conto delle equivalenze seguenti:
 
 ## 1. Espressioni in tedesco
 
@@ -2216,7 +2220,9 @@ vuoto = nessun accesso
 [^171]: Nuovo testo del per. giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5315).
 [^172]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
 [^173]: Introdotto dal n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2627).
-[^174]: [RU 1980 536, 1984 424, 1990 1982, 1998 993, 2000 187 art. 21 n. 9 291 n. II 8]
-[^175]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
-[^176]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^174]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° feb. 2021 (RU 2020 5763).
+[^175]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° feb. 2021 (RU 2020 5763).
+[^176]: [RU 1980 536, 1984 424, 1990 1982, 1998 993, 2000 187 art. 21 n. 9 291 n. II 8]
 [^177]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^178]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^179]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.

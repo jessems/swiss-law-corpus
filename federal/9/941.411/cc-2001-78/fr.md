@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Ordonnance sur les explosifs du 27 novembre 2000 (OExpl)"
 short: "OExpl"
 lang: "fr"
-version: "2021-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20210128/fr/xml/fedlex-data-admin-ch-eli-cc-2001-78-20210128-fr-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2001-78-20210201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les substances explosibles
 
 (Ordonnance sur les explosifs, OExpl)
 
-du 27 novembre 2000 (Etat le 28 janvier 2021)
+du 27 novembre 2000 (Etat le 1<sup>er</sup> février 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1443,11 +1443,15 @@ Une autorisation de fabrication ou d’importation peut être octroyée jusqu’
 
 <sup>2</sup> Les autorisations de fabrication ou d’importation octroyées avant le 3 juillet 2017 demeurent valables jusqu’à l’échéance de leur validité.
 
-<sup>3</sup> Les engins pyrotechniques dont la fabrication ou l’importation a été autorisée conformément aux al. 1 et 2 peuvent être mis à disposition sur le marché jusqu’au 31 janvier 2021 au plus tard.
+<sup>3</sup> ...[^177]
+
+###### Art. 119e[^178] Disposition transitoire relative à la modification du 18 novembre 2020
+
+Les engins pyrotechniques dont la fabrication ou l’importation a été autorisée conformément à l’art. 119*d*, al. 1 et 2, peuvent être mis à disposition sur le marché jusqu’au 31 janvier 2023 au plus tard.
 
 ###### Art. 120 Abrogation du droit en vigueur
 
-L’ordonnance du 26 mars 1980 sur les explosifs[^177] est abrogée.
+L’ordonnance du 26 mars 1980 sur les explosifs[^179] est abrogée.
 
 ###### Art. 121 Entrée en vigueur
 
@@ -1901,7 +1905,7 @@ Annexe 15
 
 # Équivalences terminologiques
 
-Pour interpréter correctement les directives 2014/28/UE[^178], 2013/29/UE[^179] et 2008/43/CE[^180], auxquelles renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
+Pour interpréter correctement les directives 2014/28/UE[^180], 2013/29/UE[^181] et 2008/43/CE[^182], auxquelles renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
 
 ## 1 Termes allemands
 
@@ -2208,7 +2212,9 @@ Services cantonaux compétents
 [^174]: Nouvelle teneur de la phrase selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5315).
 [^175]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
 [^176]: Introduit par le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2627).
-[^177]: [RO 1980 536, 1990 1982, 1998 993, 2000 187 art. 21 ch. 9 291 annexe ch. II 8]
-[^178]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^179]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^177]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er fév. 2021 (RO 2020 5763).
+[^178]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er fév. 2020 (RO 2020 5763).
+[^179]: [RO 1980 536, 1990 1982, 1998 993, 2000 187 art. 21 ch. 9 291 annexe ch. II 8]
 [^180]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^181]: Cf. note de bas de page relative à l’art. 1a, al. 2.
+[^182]: Cf. note de bas de page relative à l’art. 1a, al. 2.

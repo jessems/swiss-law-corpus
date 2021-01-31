@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Sprengstoffverordnung vom 27. November 2000 (SprstV)"
 short: "SprstV"
 lang: "de"
-version: "2021-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20210128/de/xml/fedlex-data-admin-ch-eli-cc-2001-78-20210128-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2001-78-20210201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über explosionsgefährliche Stoffe
 
 (Sprengstoffverordnung, SprstV)
 
-vom 27. November 2000 (Stand am 28. Januar 2021)
+vom 27. November 2000 (Stand am 1. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -339,7 +339,7 @@ Auf der kleinsten für den Verkauf bestimmten Verpackungseinheit (Einzel- oder S
 - e. das Bruttogewicht und die Nettomenge an aktivem Explosivstoff;
 - f. die entsprechenden Angaben nach Anhang 2;
 - g. bei pyrotechnischen Gegenständen zu gewerblichen Zwecken: der Verwendungszweck und das vom Hersteller festgelegte Verfalldatum;
-- h. bei Feuerwerkskörpern der Kategorien F1–F3: die von ZSP zugewiesene CH‑Identifikationsnummer.
+- h. bei Feuerwerkskörpern der Kategorien F1–F3: die von ZSP zugewiesene CH-Identifikationsnummer.
 
 <sup>3</sup> Die Angaben müssen in übersichtlicher Form in den drei Amtssprachen aufgeführt werden.
 
@@ -1443,11 +1443,15 @@ Bewilligungen für die Herstellung und die Einfuhr von pyrotechnischen Gegenstä
 
 <sup>2</sup> Vor dem 3. Juli 2017 erteilte Herstellungs- und Einfuhrbewilligungen bleiben bis zum Ablauf ihrer Gültigkeit gültig.
 
-<sup>3</sup> Pyrotechnische Gegenstände, für die eine Herstellungs- oder Einfuhrbewilligung nach den Absätzen 1 und 2 erteilt wurde, dürfen bis zum 31. Januar 2021 auf dem Markt bereitgestellt werden.
+<sup>3</sup> ...[^174]
+
+###### Art. 119e[^175] Übergangsbestimmung zur Änderung vom 18. November 2020
+
+Pyrotechnische Gegenstände, für die eine Herstellungs- oder Einfuhrbewilligung nach Artikel 119*d* Absätze 1 und 2 erteilt wurde, dürfen bis zum 31. Januar 2023 auf dem Markt bereitgestellt werden.
 
 ###### Art. 120 Aufhebung bisherigen Rechts
 
-Die Sprengstoffverordnung vom 26. März 1980[^174] wird aufgehoben.
+Die Sprengstoffverordnung vom 26. März 1980[^176] wird aufgehoben.
 
 ###### Art. 121 Inkrafttreten
 
@@ -1601,7 +1605,7 @@ Anhang 5
 | 10 000 | 150 | 390 | 755 |
 | 20 000 | 190 | 490 | 950 |
 | ... | ... | ... | ... |
-| [tab] Die Zahlen in der Tabelle sind auf die nächste Fünfereinheit gerundet. |  |  |  |
+| [tab]Die Zahlen in der Tabelle sind auf die nächste Fünfereinheit gerundet. |  |  |  |
 
 Legende:
 
@@ -1638,7 +1642,7 @@ Anhang 6
 | 15 000 | 365 | 245 | 55 |
 | 20 000 | 425 | 285 | 60 |
 | ... | ... | ... | ... |
-| [tab] Die Zahlen in der Tabelle sind auf die nächste Fünfereinheit gerundet. |  |  |  |
+| [tab]Die Zahlen in der Tabelle sind auf die nächste Fünfereinheit gerundet. |  |  |  |
 
 Anhang 7
 
@@ -1902,7 +1906,7 @@ Anhang 15
 
 # Entsprechungen von Ausdrücken
 
-Für die korrekte Auslegung der Ausdrücke, die in den Richtlinien 2014/28/EU[^175], 2013/29/EU[^176] und 2008/43/EG[^177], auf die in dieser Verordnung verwiesen wird, genannt werden, gelten die folgenden Entsprechungen von Ausdrücken:
+Für die korrekte Auslegung der Ausdrücke, die in den Richtlinien 2014/28/EU[^177], 2013/29/EU[^178] und 2008/43/EG[^179], auf die in dieser Verordnung verwiesen wird, genannt werden, gelten die folgenden Entsprechungen von Ausdrücken:
 
 ## 1. Deutsche Ausdrücke
 
@@ -1930,7 +1934,6 @@ Für die korrekte Auslegung der Ausdrücke, die in den Richtlinien 2014/28/EU[^1
 |---|---|
 | Union | Suisse |
 | marché de l’Union | marché suisse |
-| EU | Schweiz |
 | personne établie dans l’Union | personne établie en Suisse |
 | état membre | Suisse |
 | Journal officiel de l’Union européenne | Feuille fédérale |
@@ -2207,7 +2210,9 @@ Zuständigen Stellen der Kantone
 [^171]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 5315).
 [^172]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 20. April 2016 (AS 2016 247).
 [^173]: Eingefügt durch Ziff. I der V vom 12. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2627).
-[^174]: [AS 1980 536, 1990 1982, 1998 993, 2000 187 Art. 21 Ziff. 9 291 Anhang Ziff. II 8]
-[^175]: Siehe Fussnote zu Art. 1a Abs. 2.
-[^176]: Siehe Fussnote zu Art. 1a Abs. 2.
+[^174]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Febr. 2021 (AS 2020 5763).
+[^175]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Febr. 2021 (AS 2020 5763).
+[^176]: [AS 1980 536, 1990 1982, 1998 993, 2000 187 Art. 21 Ziff. 9 291 Anhang Ziff. II 8]
 [^177]: Siehe Fussnote zu Art. 1a Abs. 2.
+[^178]: Siehe Fussnote zu Art. 1a Abs. 2.
+[^179]: Siehe Fussnote zu Art. 1a Abs. 2.
