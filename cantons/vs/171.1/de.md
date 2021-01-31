@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2720/show_as_json"
+version: "2021-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2871/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Räte und die Beziehungen zwischen den Gewa
 
 (GORBG)
 
-vom 28.03.1996 (Stand 01.01.2021)
+vom 28.03.1996 (Stand 01.02.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -338,7 +338,7 @@ verordnet:
 
 <sup>4</sup> Er verabschiedet sein internes Reglement in eigener Kompetenz.
 
-###### Art. 36 Delegation
+###### Art. 36 Delegation und Kontrolle \*
 
 <sup>1</sup> Der Grosse Rat delegiert seine Gesetzgebungsbefugnis nur ausnahmsweise und in Beachtung der in der Verfassung festgelegten Regeln.
 
@@ -799,6 +799,10 @@ verordnet:
 <sup>1</sup> Es werden ebenfalls in Verordnungsform jene gesetzgeberischen Akte des Staatsrates erlassen, die gleichzeitig sowohl Vollzugsnormen als auch Rechtsnormen, gestützt auf eine Gesetzesdelegation, beinhalten. Lediglich diese letzteren sind gegebenenfalls der Genehmigung durch den Grossen Rat unterworfen.
 
 <sup>2</sup> Die Verordnung gibt ausdrücklich die Bestimmungen an, die der parlamentarischen Genehmigung unterstellt sind. Die Aufhebung und Abänderung dieser Bestimmungen unterliegen den gleichen Regeln.
+
+###### Art. 90a \* Konsultation der Verordnungen
+
+<sup>1</sup> Im Rahmen des Gesetzgebungsverfahrens informiert der Staatsrat den Grossen Rat über die Ausarbeitung oder Abänderung von Verordnungen. Die zuständige Kommission kann vom Staatsrat verlangen, dass ihr der Entwurf einer Verordnung oder Verordnungsänderung zur Konsultation unterbreitet wird.
 
 ###### Art. 91 Ausführung des Bundesrechts
 
@@ -1414,6 +1418,8 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | 13.09.2019 | 01.01.2021 | Art. 135 Abs. 3 | geändert | RO/AGS 2020-054 |
 | 13.09.2019 | 01.01.2021 | Art. 136 Abs. 1 | geändert | RO/AGS 2020-054 |
 | 13.09.2019 | 01.01.2021 | Art. 137 Abs. 2 | geändert | RO/AGS 2020-054 |
+| 09.09.2020 | 01.02.2021 | Art. 36 | Titel geändert | RO/AGS 2021-033, 2021-034 |
+| 09.09.2020 | 01.02.2021 | Art. 90a | eingefügt | RO/AGS 2021-033, 2021-034 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1449,6 +1455,7 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 27 Abs. 2 | 28.06.2001 | 01.05.2002 | geändert | BO/Abl. 33/2001 |
 | Art. 31 | 28.06.2001 | 01.05.2002 | totalrevidiert | BO/Abl. 33/2001 |
 | Art. 32 | 28.06.2001 | 01.05.2002 | totalrevidiert | BO/Abl. 33/2001 |
+| Art. 36 | 09.09.2020 | 01.02.2021 | Titel geändert | RO/AGS 2021-033, 2021-034 |
 | Art. 44 Abs. 2 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
 | Art. 44 Abs. 3 | 09.10.2008 | 01.03.2009 | eingefügt | BO/Abl. 45/2008, 8/2009 |
 | Art. 49 Abs. 1 | 28.06.2001 | 01.05.2002 | geändert | BO/Abl. 33/2001 |
@@ -1493,6 +1500,7 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 71a Abs. 3 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
 | Art. 77a | 09.10.2008 | 01.03.2009 | eingefügt | BO/Abl. 45/2008, 8/2009 |
 | Art. 87 | 15.02.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 9/2013, 52/2013 |
+| Art. 90a | 09.09.2020 | 01.02.2021 | eingefügt | RO/AGS 2021-033, 2021-034 |
 | Art. 96 Abs. 1, a) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
 | Art. 96 Abs. 1, b) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
 | Art. 96 Abs. 1, c) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
