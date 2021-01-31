@@ -4,8 +4,8 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Legge federale dell' 8 ottobre 2004 sul trapianto di organi, tessuti e cellule (Legge sui trapianti)"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2007-279-20200101-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2007-279-20210201-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sul trapianto di organi, tessuti e cellule
 
 (Legge sui trapianti)
 
-dell’8 ottobre 2004 (Stato 1° gennaio 2020)
+dell’8 ottobre 2004 (Stato 1° febbraio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -55,7 +55,7 @@ Ai sensi della presente legge si intendono per:
 - a. *organi*: tutte le parti del corpo le cui cellule e i cui tessuti formano un’unità con una funzione specifica; sono equiparate agli organi le parti di organi con funzione equivalente e le parti del corpo composte di tessuti diversi, che svolgono una funzione specifica;
 - b. *tessuti*: aggregati cellulari strutturati, composti di cellule uguali o di cellule diverse, che nel corpo svolgono una funzione in comune;
 - c. *cellule*: singole cellule, masse di cellule non strutturate e sospensioni di cellule composte unicamente di cellule uguali.
-- d.[^3] *...*
+- d.[^3] ...
 
 ###### Art. 4 Obbligo generale di diligenza
 
@@ -73,7 +73,7 @@ Chi impiega organi, tessuti, cellule o espianti standardizzati è tenuto a prend
 
 ###### Art. 6 Gratuità della donazione
 
-<sup>1</sup> È vietato concedere o accettare un profitto finanziario o un altro vantaggio per la donazione di organi, tessuti o cellule di origine umana.
+<sup>1</sup> È vietato offrire, concedere, richiedere o accettare un profitto finanziario o un altro vantaggio per la donazione di organi, tessuti o cellule di origine umana.[^4]
 
 <sup>2</sup>
 
@@ -90,8 +90,8 @@ Non è considerato profitto finanziario o altro vantaggio:
 
 È vietato:
 
-- a. il commercio all’interno della Svizzera o dalla Svizzera all’estero di organi, tessuti o cellule di origine umana;
-- b. il prelievo o il trapianto di organi, tessuti o cellule di origine umana acquistati verso compenso in denaro o mediante la concessione di vantaggi.
+- a. il commercio di organi, tessuti o cellule di origine umana;
+- b. il prelievo o il trapianto di organi, tessuti o cellule di una persona vivente o deceduta per i quali è stato offerto, concesso, richiesto o accettato un profitto finanziario o un altro vantaggio.[^5]
 
 <sup>2</sup>
 
@@ -115,7 +115,7 @@ Il divieto non si applica:
 
 <sup>3</sup> Se gli stretti congiunti non sono a conoscenza di una siffatta dichiarazione, il prelievo di organi, tessuti o cellule è subordinato al loro consenso. Nel prendere la decisione essi sono tenuti a rispettare la volontà presunta della persona deceduta.
 
-<sup>3bis</sup> La richiesta agli stretti congiunti e il loro consenso devono essere successivi alla decisione d’interruzione dei trattamenti di mantenimento in vita.[^4]
+<sup>3bis</sup> La richiesta agli stretti congiunti e il loro consenso devono essere successivi alla decisione d’interruzione dei trattamenti di mantenimento in vita.[^6]
 
 <sup>4</sup> Il prelievo non è consentito se non vi sono stretti congiunti o se questi non sono raggiungibili.
 
@@ -138,7 +138,7 @@ Il Consiglio federale emana prescrizioni sull’accertamento della morte. In par
 - a. quali segni clinici si devono riscontrare per poter concludere che le funzioni del cervello, incluso il tronco cerebrale, sono cessate irreversibilmente;
 - b. i requisiti dei medici che accertano la morte.
 
-###### Art. 10[^5] Provvedimenti medici preparatori
+###### Art. 10[^7] Provvedimenti medici preparatori
 
 <sup>1</sup> I provvedimenti medici aventi unicamente lo scopo di conservare organi, tessuti o cellule possono essere adottati prima della morte del donatore soltanto se questi ne è stato informato esaurientemente e ha dato il proprio consenso liberamente.
 
@@ -198,7 +198,7 @@ Ai medici che accertano la morte di una persona non è consentito:
 
 Sono ammesse eccezioni per i prelievi di tessuti o cellule rigenerabili se:
 
-- a.[^6] il trapianto per la persona incapace di discernimento o minorenne presenta soltanto rischi e costrizioni minimi;
+- a.[^8] il trapianto per la persona incapace di discernimento o minorenne presenta soltanto rischi e costrizioni minimi;
 - b. il ricevente non può essere curato con un altro metodo terapeutico di efficacia comparabile;
 - c. non è disponibile un donatore idoneo maggiorenne e capace di discernimento;
 - d. il ricevente è un genitore, un figlio, un fratello o una sorella del donatore;
@@ -218,12 +218,12 @@ Sono ammesse eccezioni per i prelievi di tessuti o cellule rigenerabili se:
 
 <sup>2</sup>
 
-L’assicuratore che, in mancanza di donazione da parte di una persona vivente, dovrebbe sopperire alle spese di cura per il danno alla salute del ricevente si assume:[^7]
+L’assicuratore che, in mancanza di donazione da parte di una persona vivente, dovrebbe sopperire alle spese di cura per il danno alla salute del ricevente si assume:[^9]
 
 - a. i costi di tale assicurazione;
-- b.[^8] il risarcimento della perdita di guadagno e delle altre spese che il prelievo comporta per il donatore.
+- b.[^10] il risarcimento della perdita di guadagno e delle altre spese che il prelievo comporta per il donatore.
 
-<sup>2bis</sup> Se il rapporto assicurativo termina per ragioni diverse dal cambiamento d’assicuratore, l’assicuratore competente prima della fine del rapporto assicurativo è tenuto ad assumersi le spese di cui al capoverso 2.[^9]
+<sup>2bis</sup> Se il rapporto assicurativo termina per ragioni diverse dal cambiamento d’assicuratore, l’assicuratore competente prima della fine del rapporto assicurativo è tenuto ad assumersi le spese di cui al capoverso 2.[^11]
 
 <sup>3</sup> Vi è obbligo di assunzione delle spese secondo il capoverso 2 anche se il prelievo o il trapianto non può essere effettuato. Se l’assicuratore del ricevente non è noto, le spese sono coperte dalla Confederazione.
 
@@ -241,7 +241,7 @@ Il Consiglio federale stabilisce in particolare:
 
 <sup>2</sup> Può determinare quali altri metodi terapeutici non hanno un’efficacia comparabile per i riceventi.
 
-## Sezione 3a:[^10] Controllo postoperatorio dello stato di salute dei donatori viventi
+## Sezione 3a:[^12] Controllo postoperatorio dello stato di salute dei donatori viventi
 
 ###### Art. 15a Assunzione delle spese per il controllo postoperatorio<br>dello stato di salute
 
@@ -272,7 +272,7 @@ Nello stabilire l’importo forfettario, il Consiglio federale tiene conto:
 
 ###### Art. 15b Fondo per i controlli postdonazione
 
-<sup>1</sup> L’istituzione comune di cui all’articolo 18 della legge federale del 18 marzo 1994[^11] sull’assicurazione malattie gestisce un fondo per i controlli postdonazione il cui scopo è di amministrare l’importo forfettario degli assicuratori di cui all’articolo 15*a*capoverso 2.
+<sup>1</sup> L’istituzione comune di cui all’articolo 18 della legge federale del 18 marzo 1994[^13] sull’assicurazione malattie gestisce un fondo per i controlli postdonazione il cui scopo è di amministrare l’importo forfettario degli assicuratori di cui all’articolo 15*a*capoverso 2.
 
 <sup>2</sup> Il fondo per i controlli postdonazione è alimentato mediante l’importo forfettario degli assicuratori di cui all’articolo 15*a* capoverso 2. Può essere inoltre alimentato con donazioni di terzi. L’istituzione comune esige il versamento dell’importo forfettario e riscuote un interesse di mora in caso di pagamento tardivo. L’importo dell’interesse di mora è calcolato secondo i regolamenti dell’istituzione comune.
 
@@ -309,14 +309,14 @@ Nell’attribuzione di organi devono essere trattati in modo uguale:
 
 - a. le persone domiciliate in Svizzera;
 - b.
-  le persone che risiedono in uno Stato membro dell’Unione europea, in Islanda o in Norvegia e che, in virtù dell’Accordo del 21 giugno 1999[^12] tra la Confederazione Svizzera, da una parte, e la Comunità europea e i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, o della Convenzione del 4 gennaio 1960[^13] istitutiva dell’Associazione europea di libero scambio:
+  le persone che risiedono in uno Stato membro dell’Unione europea, in Islanda o in Norvegia e che, in virtù dell’Accordo del 21 giugno 1999[^14] tra la Confederazione Svizzera, da una parte, e la Comunità europea e i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, o della Convenzione del 4 gennaio 1960[^15] istitutiva dell’Associazione europea di libero scambio:
   - 1. sottostanno in Svizzera all’assicurazione obbligatoria delle cure medico-sanitarie, o
   - 2. hanno diritto, durante il loro soggiorno di durata limitata in Svizzera, all’assistenza internazionale in materia di prestazioni;
-- c. i frontalieri di cui all’articolo 25 della legge federale del 16 dicembre 2005[^14] sugli stranieri e la loro integrazione[^15] che sottostanno in Svizzera all’assicurazione obbligatoria delle cure medico-sanitarie avendone fatta domanda essi stessi, nonché i loro familiari che sottostanno in Svizzera all’assicurazione obbligatoria delle cure medico-sanitarie.[^16]
+- c. i frontalieri di cui all’articolo 25 della legge federale del 16 dicembre 2005[^16] sugli stranieri e la loro integrazione[^17] che sottostanno in Svizzera all’assicurazione obbligatoria delle cure medico-sanitarie avendone fatta domanda essi stessi, nonché i loro familiari che sottostanno in Svizzera all’assicurazione obbligatoria delle cure medico-sanitarie.[^18]
 
 <sup>3</sup>
 
-Alle persone che non rientrano in nessuno dei gruppi di persone di cui al capoverso 2 ma che sono iscritte nella lista d’attesa secondo l’articolo 21 capoverso 1 è attribuito un organo disponibile se:[^17]
+Alle persone che non rientrano in nessuno dei gruppi di persone di cui al capoverso 2 ma che sono iscritte nella lista d’attesa secondo l’articolo 21 capoverso 1 è attribuito un organo disponibile se:[^19]
 
 - a. il trapianto è urgente dal punto di vista medico e nessuna persona domiciliata in Svizzera si trova nella stessa situazione; o
 - b. il trapianto non è urgente dal punto di vista medico e non può essere reperito nessun ricevente domiciliato in Svizzera.
@@ -360,7 +360,7 @@ Con il loro consenso scritto il medico curante deve notificare senza indugio a u
 
 ###### Art. 21 Lista d’attesa
 
-<sup>1</sup> Nella lista d’attesa sono iscritte le persone di cui all’articolo 17 capoverso 2. Il Consiglio federale determina quali persone che non adempiono i requisiti di cui all’articolo 17 capoverso 2 vi sono parimenti iscritte.[^18]
+<sup>1</sup> Nella lista d’attesa sono iscritte le persone di cui all’articolo 17 capoverso 2. Il Consiglio federale determina quali persone che non adempiono i requisiti di cui all’articolo 17 capoverso 2 vi sono parimenti iscritte.[^20]
 
 <sup>2</sup> I centri di trapianto decidono chi va iscritto nella lista d’attesa e chi deve esserne cancellato. A tale scopo devono prendere in considerazione unicamente ragioni di ordine medico. L’articolo 17 capoverso 1 si applica per analogia.
 
@@ -385,13 +385,13 @@ Il Consiglio federale definisce in dettaglio:
 
 <sup>2</sup> Le offerte di organi dall’estero possono essere accettate unicamente dal servizio nazionale di attribuzione.
 
-<sup>3</sup> Il servizio nazionale di attribuzione può concludere accordi di reciprocità sullo scambio di organi con servizi di attribuzione esteri. Tali accordi richiedono l’approvazione dell’UFSP.[^19]
+<sup>3</sup> Il servizio nazionale di attribuzione può concludere accordi di reciprocità sullo scambio di organi con servizi di attribuzione esteri. Tali accordi richiedono l’approvazione dell’UFSP.[^21]
 
 ## Sezione 5: Prelievo, conservazione, importazione ed esportazione, preparazione
 
 ###### Art. 24 Obbligo di notifica del prelievo
 
-<sup>1</sup> Chi effettua prelievi di organi, tessuti o cellule da esseri umani è tenuto a notificarlo all’UFSP[^20].
+<sup>1</sup> Chi effettua prelievi di organi, tessuti o cellule da esseri umani è tenuto a notificarlo all’UFSP[^22].
 
 <sup>2</sup> Il Consiglio federale stabilisce il contenuto della notifica e gli obblighi delle persone soggette all’obbligo di notifica.
 
@@ -430,7 +430,7 @@ Il Consiglio federale può emanare prescrizioni sulla preparazione di organi, te
 L’autorizzazione è rilasciata se:
 
 - a. sono soddisfatti i requisiti tecnici e gestionali;
-- b.[^21] vi è un adeguato sistema di garanzia della qualità;
+- b.[^23] vi è un adeguato sistema di garanzia della qualità;
 - c. è assicurata la qualità dei trapianti.
 
 <sup>3</sup> I centri di trapianto devono registrare, analizzare e pubblicare regolarmente i risultati dei trapianti, secondo criteri uniformi.
@@ -503,7 +503,7 @@ Chi tratta organi, tessuti o cellule è tenuto a:
 
 ## Sezione 8: Sperimentazioni cliniche
 
-###### Art. 36[^22]
+###### Art. 36[^24]
 
 <sup>1</sup> Le sperimentazioni cliniche di trapianti di organi, tessuti o cellule di origine umana devono essere previamente autorizzate dall’UFSP. Il Consiglio federale può esonerare dall’obbligo di autorizzazione determinate sperimentazioni o prevedere in luogo di questo un obbligo di notifica.
 
@@ -521,7 +521,7 @@ Può prevedere obblighi di notifica e di informazione, in particolare per il cas
 
 <sup>5</sup> Il Consiglio federale emana le disposizioni di cui ai capoversi 3 e 4 tenendo conto delle norme internazionali riconosciute.
 
-<sup>6</sup> Alle sperimentazioni cliniche si applica inoltre la legge del 30 settembre 2011[^23] sulla ricerca umana.
+<sup>6</sup> Alle sperimentazioni cliniche si applica inoltre la legge del 30 settembre 2011[^25] sulla ricerca umana.
 
 ## Sezione 9: Impiego di tessuti o cellule embrionali o fetali umani
 
@@ -667,15 +667,15 @@ Il Consiglio federale può:
 
 ###### Art. 49
 
-<sup>1</sup> All’impiego di espianti standardizzati sono applicabili per analogia, oltre alle disposizioni della presente legge, gli articoli 3, 5–32, 55–67 e 84–90 della legge del 15 dicembre 2000[^24] sugli agenti terapeutici (LATer).[^25]
+<sup>1</sup> All’impiego di espianti standardizzati sono applicabili per analogia, oltre alle disposizioni della presente legge, gli articoli 3, 5–32, 55–67 e 84–90 della legge del 15 dicembre 2000[^26] sugli agenti terapeutici (LATer).[^27]
 
 <sup>2</sup> L’Istituto svizzero per gli agenti terapeutici è pure competente per le ispezioni di cui all’articolo 60 capoverso 2 LATer nell’ambito degli espianti standardizzati.
 
-<sup>3</sup> All’impiego di espianti standardizzati fabbricati a partire da organi, tessuti o cellule di origine umana sono inoltre applicabili per analogia gli articoli 36–41 e 53–54 LATer.[^26]
+<sup>3</sup> All’impiego di espianti standardizzati fabbricati a partire da organi, tessuti o cellule di origine umana sono inoltre applicabili per analogia gli articoli 36–41 e 53–54 LATer.[^28]
 
 <sup>4</sup> Chi effettua prelievi di organi, tessuti o cellule per fabbricare espianti standardizzati deve verificare l’idoneità del donatore ai sensi dell’articolo 36 LATer.
 
-<sup>5</sup> L’articolo 86 capoverso 1 lettera c LATer è applicabile anche all’impiego di espianti standardizzati di origine umana.[^27]
+<sup>5</sup> L’articolo 86 capoverso 1 lettera c LATer è applicabile anche all’impiego di espianti standardizzati di origine umana.[^29]
 
 # Capitolo 5: Esecuzione
 
@@ -702,7 +702,7 @@ Essa coordina le misure esecutive dei Cantoni, in quanto sussista un interesse a
 
 La Confederazione prende provvedimenti per facilitare lo scambio di informazioni e lo scambio rapido e sicuro di organi, tessuti o cellule e per lottare efficacemente contro il commercio di organi.
 
-###### Art. 53[^28] Formazione continua del personale medico
+###### Art. 53[^30] Formazione continua del personale medico
 
 La Confederazione può realizzare o sostenere programmi di formazione continua che consentano al personale medico di assistere adeguatamente i donatori e i loro congiunti.
 
@@ -714,8 +714,8 @@ La Confederazione può realizzare o sostenere programmi di formazione continua c
 
 Può delegare in particolare:
 
-- a.[^29] il controllo postoperatorio dello stato di salute dei donatori di organi o di cellule staminali del sangue di cui all’articolo 15*c*;
-- a<sup>bis</sup>.[^30] l’attribuzione di organi di cui all’articolo 19;
+- a.[^31] il controllo postoperatorio dello stato di salute dei donatori di organi o di cellule staminali del sangue di cui all’articolo 15*c*;
+- a<sup>bis</sup>.[^32] l’attribuzione di organi di cui all’articolo 19;
 - b. la tenuta del registro delle cellule staminali di cui all’articolo 62;
 - c. il controllo di cui all’articolo 63.
 
@@ -750,7 +750,7 @@ I Cantoni organizzano e coordinano le attività attinenti ai trapianti:
 Prevedono segnatamente che in ognuno di questi ospedali e centri di trapianto:
 
 - a. vi sia una persona incaricata del coordinamento locale;
-- b.[^31] siano svolti i necessari programmi di formazione continua per il personale medico.
+- b.[^33] siano svolti i necessari programmi di formazione continua per il personale medico.
 
 <sup>3</sup>
 
@@ -814,15 +814,15 @@ Dati confidenziali possono essere comunicati ad autorità e istituzioni estere e
 
 ###### Art. 61
 
-<sup>1</sup> L’UFSP e i Cantoni provvedono a informare regolarmente il pubblico in materia di medicina dei trapianti. A tale scopo collaborano con organizzazioni e con persone di diritto pubblico o di diritto privato.[^32]
+<sup>1</sup> L’UFSP e i Cantoni provvedono a informare regolarmente il pubblico in materia di medicina dei trapianti. A tale scopo collaborano con organizzazioni e con persone di diritto pubblico o di diritto privato.[^34]
 
 <sup>2</sup>
 
 L’informazione comprende in particolare:
 
-- a.[^33] l’indicazione di possibilità per esprimere la propria volontà in merito alla donazione di organi, tessuti o cellule, ai provvedimenti medici preliminari e ai rischi e alle costrizioni ad essi connessi, nonché le conseguenze di tale manifestazione di volontà;
+- a.[^35] l’indicazione di possibilità per esprimere la propria volontà in merito alla donazione di organi, tessuti o cellule, ai provvedimenti medici preliminari e ai rischi e alle costrizioni ad essi connessi, nonché le conseguenze di tale manifestazione di volontà;
 - b. la regolamentazione legale e la prassi, segnatamente l’esposizione delle condizioni dei prelievi, delle attribuzioni e dei trapianti di organi, tessuti e cellule in Svizzera;
-- c.[^34] l’indicazione del fabbisogno di organi, tessuti o cellule nonché dell’utilità di una donazione per i pazienti.
+- c.[^36] l’indicazione del fabbisogno di organi, tessuti o cellule nonché dell’utilità di una donazione per i pazienti.
 
 <sup>3</sup> Il Consiglio federale può prevedere che la dichiarazione di disponibilità a donare i propri organi, tessuti o cellule sia annotata in un documento o supporto di dati appropriato.
 
@@ -902,7 +902,7 @@ Sono riscossi emolumenti per:
 
 ## Sezione 8: Protezione giuridica
 
-###### Art. 68[^35]
+###### Art. 68[^37]
 
 <sup>1</sup> Contro le decisioni pronunciate in virtù della presente legge o delle sue disposizioni d’esecuzione è ammissibile il ricorso al Tribunale amministrativo federale.
 
@@ -912,15 +912,16 @@ Sono riscossi emolumenti per:
 
 # Capitolo 6: Disposizioni penali
 
-###### Art. 69 Delitti
+###### Art. 69 Crimini e delitti[^38]
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a tre anni o con una pena pecuniaria, sempreché non si tratti di un reato più grave secondo il Codice penale[^36], chiunque intenzionalmente:[^37]
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria, sempreché non si tratti di un reato più grave secondo il Codice penale[^39], chiunque intenzionalmente:[^40]
 
-- a. concede o accetta un profitto finanziario o un altro vantaggio per la donazione di organi, tessuti o cellule di origine umana (art. 6 cpv. 1);
-- b. esercita il commercio di organi, tessuti o cellule all’interno della Svizzera o dalla Svizzera all’estero, oppure effettua trapianti o prelievi di organi, tessuti o cellule di origine umana acquistati verso compenso in denaro o mediante la concessione di vantaggi (art. 7 cpv. 1);
-- c. effettua prelievi di organi, tessuti o cellule da una persona deceduta senza che vi sia un consenso (art. 8);
+- a.[^41] offre, concede, richiede o accetta un profitto finanziario o un altro vantaggio per la donazione di organi, tessuti o cellule di origine umana (art. 6 cpv. 1);
+- b.[^42] esercita il commercio di organi, tessuti o cellule di origine umana (art. 7 cpv. 1 lett. a);
+- c.[^43] preleva o trapianta organi, tessuti o cellule di una persona vivente o deceduta per i quali è stato offerto, concesso, richiesto o accettato un profitto finanziario o un altro vantaggio (art. 7 cpv. 1 lett. b);
+- c<sup>bis</sup>.[^44] preleva o trapianta organi, tessuti o cellule senza che il consenso al prelievo sia stato dato;
 - d. viola le prescrizioni sui provvedimenti medici preparatori (art. 10);
 - e. effettua prelievi di organi, tessuti o cellule mettendo gravemente in pericolo la vita o la salute del donatore (art. 12 lett. c);
 - f. effettua prelievi di organi, tessuti o cellule da persone viventi incapaci di discernimento o minorenni, senza che siano soddisfatte le condizioni previste (art. 13 cpv. 2 e 3);
@@ -933,15 +934,17 @@ Sono riscossi emolumenti per:
 - m. utilizza a scopo di trapianto tessuti o cellule embrionali o fetali di donne incapaci di discernimento (art. 37 cpv. 2 lett. c);
 - n. viola le prescrizioni relative all’informazione e al consenso della donna donatrice o della coppia interessata (art. 39 e 40).
 
-<sup>2</sup> Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a cinque anni o una pena pecuniaria.[^38]
+<sup>2</sup> Se l’autore ha agito per mestiere o se il reato di cui al capoverso 1 lettere a–c<sup>bis</sup> concerne l’organo di un minorenne vivente, la pena è una pena detentiva sino a cinque anni o una pena pecuniaria.[^45]
 
-<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria sino a 180 aliquote giornaliere.[^39]
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria sino a 180 aliquote giornaliere.[^46]
+
+<sup>4</sup> L’autore è altresì punibile se il reato di cui al capoverso 1 lettere a–c<sup>bis</sup> o di cui al capoverso 2 è commesso all’estero. È applicabile l’articolo 7 del Codice penale.[^47]
 
 ###### Art. 70 Contravvenzioni
 
 <sup>1</sup>
 
-È punito con una multa fino a 50 000 franchi chiunque intenzionalmente e senza che vi sia delitto ai sensi dell’articolo 69:[^40]
+È punito con una multa fino a 50 000 franchi chiunque intenzionalmente e senza che vi sia delitto ai sensi dell’articolo 69:[^48]
 
 - a. viola le prescrizioni sul prelievo di organi, tessuti e cellule per scopi diversi dal trapianto (art. 5);
 - b. viola le prescrizioni sull’indipendenza del personale medico (art. 11 e 41);
@@ -949,38 +952,40 @@ Sono riscossi emolumenti per:
 - d. viola gli obblighi di notifica (art. 20, 21 cpv. 3, 22, 24, 29, 36 e 62 cpv. 4);
 - e. accetta senza autorizzazione organi provenienti dall’estero (art. 23 cpv. 2);
 - f. compie senza autorizzazione atti per i quali è necessaria un’autorizzazione o non soddisfa gli oneri connessi a un’autorizzazione (art. 25, 27, 38 e 43);
-- g. viola il segreto professionale, sempre che non siano applicabili gli articoli 320 o 321 del Codice penale[^41] (art. 57);
+- g. viola il segreto professionale, sempre che non siano applicabili gli articoli 320 o 321 del Codice penale[^49] (art. 57);
 - h. viola l’obbligo di collaborare (art. 64);
 - i. agisce come in una fattispecie di cui all’articolo 69 capoverso 1 lettere h ed i senza tuttavia mettere in pericolo la salute delle persone;
 - j. viola una prescrizione esecutiva la cui inosservanza è dichiarata punibile dal Consiglio federale o non si conforma a una decisione che gli è stata notificata sotto la comminatoria della pena prevista dal presente articolo.
 
-<sup>1bis</sup> Se l’autore ha agito per negligenza, la pena è una multa sino a 20 000 franchi.[^42]
+<sup>1bis</sup> Se l’autore ha agito per negligenza, la pena è una multa sino a 20 000 franchi.[^50]
 
 <sup>2</sup> Il tentativo e la complicità sono punibili.
 
-<sup>3</sup> Le contravvenzioni e le relative pene si prescrivono in sette anni.[^43]
+<sup>3</sup> Le contravvenzioni e le relative pene si prescrivono in sette anni.[^51]
 
-<sup>4</sup> *...*[^44]
+<sup>4</sup> ...[^52]
 
 ###### Art. 71 Competenza e diritto penale amministrativo
 
 <sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
 
-<sup>2</sup> Sono applicabili gli articoli 6 e 7 (infrazioni commesse nell’azienda) nonché 15 (falsità in documenti; conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^45] sul diritto penale amministrativo.
+<sup>2</sup> Sono applicabili gli articoli 6 e 7 (infrazioni commesse nell’azienda) nonché 15 (falsità in documenti; conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^53] sul diritto penale amministrativo.
+
+<sup>3</sup> Le autorità competenti comunicano all’UFSP tutte le sentenze pronunciate sulla base dell’articolo 69 capoverso 1 lettere a–c<sup>bis</sup>.[^54]
 
 # Capitolo 7: Disposizioni finali
 
 ###### Art. 72 Diritto previgente: abrogazione
 
-Il decreto federale del 22 marzo 1996[^46] concernente il controllo del sangue, dei suoi derivati e degli espianti è abrogato.
+Il decreto federale del 22 marzo 1996[^55] concernente il controllo del sangue, dei suoi derivati e degli espianti è abrogato.
 
 ###### Art. 73 Modifica del diritto vigente
 
 Le seguenti leggi federali sono modificate come segue:
 
-…[^47]
+...[^56]
 
-###### Art. 74[^48] Disposizioni transitorie della modifica del 19 giugno 2015
+###### Art. 74[^57] Disposizioni transitorie della modifica del 19 giugno 2015
 
 <sup>1</sup> L’obbligo dell’assicuratore di versare un importo forfettario secondo l’articolo 15*a* capoverso 2 si applica a tutte le donazioni da parte di persone viventi effettuate prima dell’entrata in vigore della modifica del 19 giugno 2015.
 
@@ -994,54 +999,63 @@ Le seguenti leggi federali sono modificate come segue:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 2007[^49]
+Data dell’entrata in vigore: 1° luglio 2007[^58]
 
-[^1]: RU 2007 1935 RS 101
+[^1]: RS 101
 [^2]: FF 2002 15
 [^3]: Abrogata dal n. I della LF del 19 giu. 2015, con effetto dal 1° mag. 2016 (RU 2016 1163; FF 2013 1969).
-[^4]: Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^5]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^6]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^7]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^8]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^9]: Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^10]: Introdotta dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^11]: RS 832.10
-[^12]: RS 0.142.112.681
-[^13]: RS 0.632.31
-[^14]: RS 142.20
-[^15]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019.
-[^16]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° mag. 2016 (RU 2016 1163; FF 2013 1969).
-[^17]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° mag. 2016 (RU 2016 1163; FF 2013 1969).
+[^4]: Nuovo testo giusta l’all. n. 1 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^5]: Nuovo testo giusta l’all. n. 1 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^6]: Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^7]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^8]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^9]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^10]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^11]: Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^12]: Introdotta dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^13]: RS 832.10
+[^14]: RS 0.142.112.681
+[^15]: RS 0.632.31
+[^16]: RS 142.20
+[^17]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019.
 [^18]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° mag. 2016 (RU 2016 1163; FF 2013 1969).
-[^19]: Per. introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^20]: Nuova espr. giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969). Di detta mod. é tenuto conto in tutto il presente testo.
-[^21]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^22]: Nuovo testo giusta il n. 4 dell’all. alla LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
-[^23]: RS 810.30
-[^24]: RS 812.21
-[^25]: Nuovo testo giusta il n. 3 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745, 2019 1393; FF 2013 1).
-[^26]: Nuovo testo giusta il n. 3 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745, 2019 1393; FF 2013 1).
-[^27]: Nuovo testo giusta il n. 3 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^28]: Nuovo testo giusta il n. 29 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^29]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^30]: Introdotta dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^31]: Nuovo testo giusta il n. 29 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^32]: Nuovo testo del per. giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^33]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^34]: Introdotta dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^35]: Nuovo testo giusta il n. I 11 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, in vigore dal 1° lug. 2007 (RU 2006 5599; FF 2006 7109).
-[^36]: RS 311.0
-[^37]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^38]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^39]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^40]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^41]: RS 311.0
-[^42]: Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^43]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^44]: Abrogato dal n. I della LF del 19 giu. 2015, con effetto dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^45]: RS 313.0
-[^46]: [RU 1996 2296, 2001 1505 2790 all. n. 7, 2002 3335 art. 1, 2005 4779]
-[^47]: Le mod. possono essere consultate alla RU 2007 1935.
-[^48]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163, 2017 5629; FF 2013 1969).
-[^49]: DCF del 16 mar. 2007.
+[^19]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° mag. 2016 (RU 2016 1163; FF 2013 1969).
+[^20]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° mag. 2016 (RU 2016 1163; FF 2013 1969).
+[^21]: Per. introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^22]: Nuova espr. giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969). Di detta mod. é tenuto conto in tutto il presente testo.
+[^23]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^24]: Nuovo testo giusta il n. 4 dell’all. alla LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
+[^25]: RS 810.30
+[^26]: RS 812.21
+[^27]: Nuovo testo giusta il n. 3 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745; 2019 1393; FF 2013 1).
+[^28]: Nuovo testo giusta il n. 3 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745; 2019 1393; FF 2013 1).
+[^29]: Nuovo testo giusta il n. 3 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745; 2018 3575; FF 2013 1).
+[^30]: Nuovo testo giusta il n. 29 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^31]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^32]: Introdotta dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^33]: Nuovo testo giusta il n. 29 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^34]: Nuovo testo del per. giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^35]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^36]: Introdotta dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^37]: Nuovo testo giusta il n. I 11 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, in vigore dal 1° lug. 2007 (RU 2006 5599; FF 2006 7109).
+[^38]: Nuovo testo giusta l’all. n. 1 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^39]: RS 311.0
+[^40]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^41]: Nuovo testo giusta l’all. n. 1 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^42]: Nuovo testo giusta l’all. n. 1 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^43]: Nuovo testo giusta l’all. n. 1 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^44]: Introdotta dall’all. n. 1 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^45]: Nuovo testo giusta l’all. n. 1 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^46]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^47]: Introdotto dall’all. n. 1 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^48]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^49]: RS 311.0
+[^50]: Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^51]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^52]: Abrogato dal n. I della LF del 19 giu. 2015, con effetto dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^53]: RS 313.0
+[^54]: Introdotto dall’all. n. 1 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^55]: [RU 1996 2296; 2001 1505, 2790 all. n. 7; 2002 3335 art. 1; 2005 4779]
+[^56]: Le mod. possono essere consultate alla RU 2007 1935.
+[^57]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163; 2017 5629; FF 2013 1969).
+[^58]: DCF del 16 mar. 2007.

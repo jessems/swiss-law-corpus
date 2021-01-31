@@ -4,18 +4,18 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Bundesgesetz vom 8. Oktober 2004 über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz)"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2007-279-20200101-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2007-279-20210201-de-xml-10.xml"
 format: "akn"
 ---
 
 810.21
 
-Bundesgesetz <br>über die Transplantation von Organen, <br>Geweben und Zellen
+Bundesgesetz <br>über die Transplantation von Organen, Geweben und Zellen
 
 (Transplantationsgesetz)
 
-vom 8. Oktober 2004 (Stand am 1. Januar 2020)
+vom 8. Oktober 2004 (Stand am 1. Februar 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -45,7 +45,8 @@ Es gilt nicht für den Umgang mit:
 - b. Blut, ausgenommen Blut-Stammzellen;
 - c. Blutprodukten;
 - d. Keimzellen, imprägnierten Eizellen und Embryonen im Rahmen der medizinisch unterstützten Fortpflanzung beim Menschen.
-- [tab] <sup>3</sup> Auf den Umgang mit Organen, Geweben oder Zellen zur autogenen Transplantation sind die Artikel 36 sowie 50–71 anwendbar. Der Bundesrat kann für Organe, Gewebe oder Zellen zur autogenen Transplantation, die vor der Übertragung aufbereitet werden, Vorschriften zur Qualität und Sicherheit erlassen. Auf Transplantatprodukte zur autogenen Transplantation sind die Artikel 4, 7 Absatz 2 Buchstabe b, 49 sowie 63–65 anwendbar.
+
+<sup>3</sup> Auf den Umgang mit Organen, Geweben oder Zellen zur autogenen Transplantation sind die Artikel 36 sowie 50–71 anwendbar. Der Bundesrat kann für Organe, Gewebe oder Zellen zur autogenen Transplantation, die vor der Übertragung aufbereitet werden, Vorschriften zur Qualität und Sicherheit erlassen. Auf Transplantatprodukte zur autogenen Transplantation sind die Artikel 4, 7 Absatz 2 Buchstabe b, 49 sowie 63–65 anwendbar.
 
 ###### Art. 3 Begriffe
 
@@ -54,7 +55,7 @@ Im Sinne dieses Gesetzes gelten als:
 - a. *Organe*: alle Teile des Körpers, deren Zellen und Gewebe zusammen eine Einheit mit bestimmter Funktion bilden; den Organen gleichgestellt sind Organteile, die in ihrer Funktion einem Organ gleichkommen, sowie aus verschiedenen Geweben zusammengesetzte Körperteile, die eine bestimmte Funktion haben;
 - b. *Gewebe*: strukturierte Zellverbände, zusammengesetzt aus gleichen oder verschiedenen Zellen, die im Körper eine gemeinsame Funktion haben;
 - c. *Zellen*: einzelne Zellen, unstrukturierte Zellmassen sowie Zellsuspensionen, die ausschliesslich aus gleichen Zellen bestehen;
-- d.[^3] …
+- d.[^3] ...
 
 ###### Art. 4 Allgemeine Sorgfaltspflicht
 
@@ -72,7 +73,7 @@ Wer mit Organen, Geweben oder Zellen oder mit Transplantatprodukten umgeht, muss
 
 ###### Art. 6 Unentgeltlichkeit der Spende
 
-<sup>1</sup> Es ist verboten, für die Spende von menschlichen Organen, Geweben oder Zellen einen finanziellen Gewinn oder einen anderen Vorteil zu gewähren oder entgegenzunehmen.
+<sup>1</sup> Es ist verboten, für die Spende von menschlichen Organen, Geweben oder Zellen einen finanziellen Gewinn oder einen anderen Vorteil anzubieten, zu gewähren, zu fordern oder anzunehmen.[^4]
 
 <sup>2</sup>
 
@@ -89,8 +90,8 @@ Nicht als finanzieller Gewinn oder anderer Vorteil gilt:
 
 Es ist verboten:
 
-- a. mit menschlichen Organen, Geweben oder Zellen in der Schweizoder von der Schweiz aus im Ausland zu handeln;
-- b. menschliche Organe, Gewebe oder Zellen, die gegen Entgelt oder durch Gewährung von Vorteilen erworben worden sind, zu entnehmen oder zu transplantieren.
+- a. mit menschlichen Organen, Geweben oder Zellen zu handeln;
+- b. einer lebenden oder verstorbenen Person Organe, Gewebe oder Zellen, für die ein finanzieller Gewinn oder ein anderer Vorteil angeboten, gewährt, gefordert oder angenommen wurde, zu entnehmen oder solche Organe, Gewebe oder Zellen zu transplantieren.[^5]
 
 <sup>2</sup>
 
@@ -114,7 +115,7 @@ Organe, Gewebe oder Zellen dürfen einer verstorbenen Person entnommen werden, w
 
 <sup>3</sup> Ist den nächsten Angehörigen keine solche Erklärung bekannt, so können Organe, Gewebe oder Zellen entnommen werden, wenn die nächsten Angehörigen einer Entnahme zustimmen. Sie haben bei ihrer Entscheidung den mutmasslichen Willen der verstorbenen Person zu beachten.
 
-<sup>3bis</sup> Die Anfrage an die nächsten Angehörigen und deren Zustimmung können erst erfolgen, nachdem entschieden worden ist, die lebenserhaltenden Massnahmen abzubrechen.[^4]
+<sup>3bis</sup> Die Anfrage an die nächsten Angehörigen und deren Zustimmung können erst erfolgen, nachdem entschieden worden ist, die lebenserhaltenden Massnahmen abzubrechen.[^6]
 
 <sup>4</sup> Sind keine nächsten Angehörigen vorhanden oder erreichbar, so ist die Entnahme unzulässig.
 
@@ -137,7 +138,7 @@ Der Bundesrat erlässt Vorschriften über die Feststellung des Todes. Er legt in
 - a. welche klinischen Zeichen vorliegen müssen, damit auf den irreversiblen Ausfall der Funktionen des Hirns einschliesslich des Hirnstamms geschlossen werden darf;
 - b. die Anforderungen an die Ärztinnen oder Ärzte, die den Tod feststellen.
 
-###### Art. 10[^5] Vorbereitende medizinische Massnahmen
+###### Art. 10[^7] Vorbereitende medizinische Massnahmen
 
 <sup>1</sup> Medizinische Massnahmen, die ausschliesslich der Erhaltung von Organen, Geweben oder Zellen dienen, dürfen vor dem Tod der spendenden Person nur vorgenommen werden, wenn diese umfassend informiert worden ist und frei zugestimmt hat.
 
@@ -184,12 +185,12 @@ Sie sind ebenfalls unzulässig, wenn sie:
 
 Organe, Gewebe oder Zellen dürfen einer lebenden Person entnommen werden, wenn:
 
-- a. sie urteilsfähig und volljährig[^6] ist;
+- a. sie urteilsfähig und volljährig[^8] ist;
 - b. sie umfassend informiert worden ist und frei und schriftlich zugestimmt hat;
 - c. für ihr Leben oder ihre Gesundheit kein ernsthaftes Risiko besteht;
 - d. die Empfängerin oder der Empfänger mit keiner anderen therapeutischen Methode von vergleichbarem Nutzen behandelt werden kann.
 
-###### Art. 13 Schutz urteilsunfähiger oder minderjähriger[^7] Personen
+###### Art. 13 Schutz urteilsunfähiger oder minderjähriger[^9] Personen
 
 <sup>1</sup> Urteilsunfähigen oder minderjährigen Personen dürfen keine Organe, Gewebe oder Zellen entnommen werden.
 
@@ -217,12 +218,12 @@ Ausnahmen sind zulässig für die Entnahme regenerierbarer Gewebe oder Zellen, w
 
 <sup>2</sup>
 
-Der Versicherer, der ohne Lebendspende die Kosten für die Behandlung der gesundheitlichen Beeinträchtigung der Empfängerin oder des Empfängers zu tragen hätte, übernimmt:[^8]
+Der Versicherer, der ohne Lebendspende die Kosten für die Behandlung der gesundheitlichen Beeinträchtigung der Empfängerin oder des Empfängers zu tragen hätte, übernimmt:[^10]
 
 - a. die Kosten dieser Versicherung;
-- b.[^9] die Entschädigung für den Erwerbsausfall und anderen Aufwand, welcher der spendenden Person im Zusammenhang mit der Entnahme entsteht.
+- b.[^11] die Entschädigung für den Erwerbsausfall und anderen Aufwand, welcher der spendenden Person im Zusammenhang mit der Entnahme entsteht.
 
-<sup>2bis</sup> Endet das Versicherungsverhältnis aus anderen Gründen als einem Wechsel des Versicherers, so bleibt der vor dem Ende des Versicherungsverhältnisses zuständige Versicherer kostentragungspflichtig.[^10]
+<sup>2bis</sup> Endet das Versicherungsverhältnis aus anderen Gründen als einem Wechsel des Versicherers, so bleibt der vor dem Ende des Versicherungsverhältnisses zuständige Versicherer kostentragungspflichtig.[^12]
 
 <sup>3</sup> Die Kostentragungspflicht nach Absatz 2 gilt auch dann, wenn die Entnahme oder Transplantation nicht vorgenommen werden kann. Ist der Versicherer der Empfängerin oder des Empfängers nicht bekannt, so trägt der Bund die Kosten.
 
@@ -240,7 +241,7 @@ Der Bundesrat legt insbesondere fest:
 
 <sup>2</sup> Er kann festlegen, welche anderen therapeutischen Methoden für die Empfängerinnen oder Empfänger keinen vergleichbaren Nutzen haben.
 
-## 3a. Abschnitt:[^11] Nachverfolgung des Gesundheitszustands von Lebendspenderinnen und Lebendspendern
+## 3a. Abschnitt:[^13] Nachverfolgung des Gesundheitszustands von Lebendspenderinnen und Lebendspendern
 
 ###### Art. 15a Kostenübernahme im Zusammenhang mit der Nachverfolgung des Gesundheitszustands
 
@@ -271,7 +272,7 @@ Er berücksichtigt bei der Festlegung der Pauschale:
 
 ###### Art. 15b Lebendspende-Nachsorgefonds
 
-<sup>1</sup> Die gemeinsame Einrichtung nach Artikel 18 des Bundesgesetzes vom 18. März 1994[^12] über die Krankenversicherung führt einen Lebendspende-Nachsorgefonds, dessen Zweck die Verwaltung der Pauschale der Versicherer nach Artikel 15*a* Absatz 2 ist.
+<sup>1</sup> Die gemeinsame Einrichtung nach Artikel 18 des Bundesgesetzes vom 18. März 1994[^14] über die Krankenversicherung führt einen Lebendspende-Nachsorgefonds, dessen Zweck die Verwaltung der Pauschale der Versicherer nach Artikel 15*a* Absatz 2 ist.
 
 <sup>2</sup> Der Lebendspende-Nachsorgefonds wird durch die Pauschale der Versicherer nach Artikel 15*a* Absatz 2 geäufnet. Er kann zusätzlich durch Zuwendungen Dritter gespiesen werden. Die gemeinsame Einrichtung fordert die Pauschale ein und erhebt bei verspäteter Zahlung einen Verzugszins. Die Höhe des Verzugszinses bemisst sich nach den Reglementen der gemeinsamen Einrichtung.
 
@@ -308,14 +309,14 @@ Folgende Personen sind bei der Zuteilung gleich zu behandeln:
 
 - a. Personen mit Wohnsitz in der Schweiz;
 - b.
-  Personen, die in einem Mitgliedstaat der Europäischen Union, in Island oder Norwegen wohnen und die nach dem Abkommen vom 21. Juni 1999[^13] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit oder nach dem Übereinkommen vom 4. Januar 1960[^14] zur Errichtung der Europäischen Freihandelsassoziation:
+  Personen, die in einem Mitgliedstaat der Europäischen Union, in Island oder Norwegen wohnen und die nach dem Abkommen vom 21. Juni 1999[^15] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit oder nach dem Übereinkommen vom 4. Januar 1960[^16] zur Errichtung der Europäischen Freihandelsassoziation:
   - 1. in der Schweiz der obligatorischen Krankenpflegeversicherung unterstellt sind, oder
   - 2. während ihres zeitlich begrenzten Aufenthalts in der Schweiz Anspruch auf internationale Leistungsaushilfe haben;
-- c. Grenzgängerinnen und Grenzgänger nach Artikel 25 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^15], die auf eigenes Gesuch hin in der Schweiz der obligatorischen Krankenpflegeversicherung unterstellt worden sind, sowie deren in der Schweiz der obligatorischen Krankenpflegeversicherung unterstellte Familienangehörige.[^16]
+- c. Grenzgängerinnen und Grenzgänger nach Artikel 25 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^17], die auf eigenes Gesuch hin in der Schweiz der obligatorischen Krankenpflegeversicherung unterstellt worden sind, sowie deren in der Schweiz der obligatorischen Krankenpflegeversicherung unterstellte Familienangehörige.[^18]
 
 <sup>3</sup>
 
-Personen, die keiner der Personengruppen nach Absatz 2 angehören, die aber nach Artikel 21 Absatz 1 in die Warteliste aufgenommen wurden, wird ein verfügbares Organ zugeteilt, wenn:[^17]
+Personen, die keiner der Personengruppen nach Absatz 2 angehören, die aber nach Artikel 21 Absatz 1 in die Warteliste aufgenommen wurden, wird ein verfügbares Organ zugeteilt, wenn:[^19]
 
 - a. die Transplantation medizinisch dringlich ist und keine Personen mit Wohnsitz in der Schweiz sich in der gleichen Situation befinden; oder
 - b. die Transplantation medizinisch nicht dringlich ist und keine Empfängerin oder kein Empfänger mit Wohnsitz in der Schweiz ermittelt werden kann.
@@ -359,7 +360,7 @@ Die behandelnde Ärztin oder der behandelnde Arzt muss Patientinnen und Patiente
 
 ###### Art. 21 Warteliste
 
-<sup>1</sup> In die Warteliste aufgenommen werden Personen nach Artikel 17 Absatz 2. Der Bundesrat legt fest, welche Personen, die die Anforderungen nach Artikel 17 Absatz 2 nicht erfüllen, ebenfalls in die Warteliste aufgenommen werden.[^18]
+<sup>1</sup> In die Warteliste aufgenommen werden Personen nach Artikel 17 Absatz 2. Der Bundesrat legt fest, welche Personen, die die Anforderungen nach Artikel 17 Absatz 2 nicht erfüllen, ebenfalls in die Warteliste aufgenommen werden.[^20]
 
 <sup>2</sup> Die Transplantationszentren entscheiden, wer in die Warteliste aufzunehmen oder daraus zu streichen ist. Sie dürfen dabei nur medizinische Gründe berücksichtigen. Artikel 17 Absatz 1 gilt sinngemäss.
 
@@ -384,13 +385,13 @@ Der Bundesrat umschreibt näher:
 
 <sup>2</sup> Organangebote aus dem Ausland dürfen nur von der Nationalen Zuteilungsstelle angenommen werden.
 
-<sup>3</sup> Die Nationale Zuteilungsstelle kann mit ausländischen Zuteilungsorganisationen Vereinbarungen über den gegenseitigen Organaustausch abschliessen. Diese bedürfen der Genehmigung durch das BAG.[^19]
+<sup>3</sup> Die Nationale Zuteilungsstelle kann mit ausländischen Zuteilungsorganisationen Vereinbarungen über den gegenseitigen Organaustausch abschliessen. Diese bedürfen der Genehmigung durch das BAG.[^21]
 
 ## 5. Abschnitt: Entnahme, Lagerung, Ein- und Ausfuhr, Aufbereitung
 
 ###### Art. 24 Meldepflicht für die Entnahme
 
-<sup>1</sup> Wer Menschen Organe, Gewebe oder Zellen entnimmt, muss dies dem BAG[^20] melden.
+<sup>1</sup> Wer Menschen Organe, Gewebe oder Zellen entnimmt, muss dies dem BAG[^22] melden.
 
 <sup>2</sup> Der Bundesrat legt den Inhalt der Meldung sowie die Pflichten der meldepflichtigen Personen fest.
 
@@ -429,12 +430,12 @@ Der Bundesrat kann Vorschriften für die Aufbereitung der Organe, Gewebe oder Ze
 Die Bewilligung wird erteilt, wenn:
 
 - a. die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind;
-- b.[^21] ein geeignetes Qualitätssicherungssystem vorhanden ist;
+- b.[^23] ein geeignetes Qualitätssicherungssystem vorhanden ist;
 - c. die Qualität der Transplantationen gesichert ist.
 
 <sup>3</sup> Die Transplantationszentren müssen die Ergebnisse der Transplantationen nach einheitlichen Kriterien aufzeichnen, auswerten und regelmässig veröffentlichen.
 
-- [tab] <sup>4</sup> Der Bundesrat kann die Transplantation von Geweben oder Zellen von einer Bewilligung des BAG abhängig machen.
+<sup>4</sup> Der Bundesrat kann die Transplantation von Geweben oder Zellen von einer Bewilligung des BAG abhängig machen.
 
 ###### Art. 28 Beschränkung der Anzahl Transplantationszentren
 
@@ -502,7 +503,7 @@ Wer mit Organen, Geweben oder Zellen umgeht, muss:
 
 ## 8. Abschnitt: Klinische Versuche
 
-###### Art. 36[^22]
+###### Art. 36[^24]
 
 <sup>1</sup> Klinische Versuche der Transplantation menschlicher Organe, Gewebe oder Zellen, bedürfen vor ihrer Durchführung einer Bewilligung des BAG. Der Bundesrat kann bestimmte Versuche von der Bewilligungspflicht ausnehmen oder dafür eine Meldepflicht vorsehen.
 
@@ -520,7 +521,7 @@ Er kann Melde- und Informationspflichten vorsehen, insbesondere bei:
 
 <sup>5</sup> Beim Erlass von Vorschriften nach den Absätzen 3 und 4 beachtet der Bundesrat anerkannte internationale Regelungen.
 
-<sup>6</sup> Auf klinische Versuche ist zudem das Humanforschungsgesetz vom 30. September 2011[^23] anwendbar.
+<sup>6</sup> Auf klinische Versuche ist zudem das Humanforschungsgesetz vom 30. September 2011[^25] anwendbar.
 
 ## 9. Abschnitt: Umgang mit embryonalen oder fötalen menschlichen Geweben oder Zellen
 
@@ -666,15 +667,15 @@ Der Bundesrat kann:
 
 ###### Art. 49
 
-<sup>1</sup> Auf den Umgang mit Transplantatprodukten sind zusätzlich zu den Vorschriften dieses Gesetzes die Artikel 3, 5*–*32, 55*–*67 sowie 84*–*90 des Heilmittelgesetzes vom 15. Dezember 2000[^24] (HMG) sinngemäss anwendbar.[^25]
+<sup>1</sup> Auf den Umgang mit Transplantatprodukten sind zusätzlich zu den Vorschriften dieses Gesetzes die Artikel 3, 5*–*32, 55*–*67 sowie 84*–*90 des Heilmittelgesetzes vom 15. Dezember 2000[^26] (HMG) sinngemäss anwendbar.[^27]
 
 <sup>2</sup> Das Schweizerische Heilmittelinstitut ist auch zuständig für Inspektionen nach Artikel 60 Absatz 2 HMG im Bereich Transplantatprodukte.
 
-<sup>3</sup> Auf den Umgang mit Transplantatprodukten, die aus menschlichen Organen, Geweben oder Zellen hergestellt wurden, sind zudem die Artikel 36*–*41 sowie 53*–*54 HMG sinngemäss anwendbar.[^26]
+<sup>3</sup> Auf den Umgang mit Transplantatprodukten, die aus menschlichen Organen, Geweben oder Zellen hergestellt wurden, sind zudem die Artikel 36*–*41 sowie 53*–*54 HMG sinngemäss anwendbar.[^28]
 
 <sup>4</sup> Die Tauglichkeit der spendenden Person nach Artikel 36 HMG muss überprüfen, wer Organe, Gewebe oder Zellen für die Herstellung von Transplantatprodukten entnimmt.
 
-<sup>5</sup> Artikel 86 Absatz 1 Buchstabe c HMG gilt auch für den Umgang mit menschlichen Transplantatprodukten.[^27]
+<sup>5</sup> Artikel 86 Absatz 1 Buchstabe c HMG gilt auch für den Umgang mit menschlichen Transplantatprodukten.[^29]
 
 # 5. Kapitel: Vollzug
 
@@ -701,7 +702,7 @@ Er koordiniert ihre Vollzugsmassnahmen, soweit ein Interesse an einem gesamtschw
 
 Der Bund trifft Massnahmen, um den Austausch von Informationen sowie den raschen und sicheren Austausch von Organen, Geweben oder Zellen zu erleichtern und den Organhandel aktiv zu bekämpfen.
 
-###### Art. 53[^28] Weiterbildung des medizinischen Personals
+###### Art. 53[^30] Weiterbildung des medizinischen Personals
 
 Der Bund kann Weiterbildungsprogramme durchführen oder unterstützen, die das medizinische Personal befähigen, Spenderinnen und Spender sowie deren Angehörige angemessen zu betreuen.
 
@@ -713,8 +714,8 @@ Der Bund kann Weiterbildungsprogramme durchführen oder unterstützen, die das m
 
 Dies gilt insbesondere für:
 
-- a.[^29] die Nachverfolgung des Gesundheitszustands der Spenderinnen und Spender von Organen oder Blut-Stammzellen nach Artikel 15*c*;
-- a<sup>bis</sup>.[^30] die Zuteilung von Organen nach Artikel 19;
+- a.[^31] die Nachverfolgung des Gesundheitszustands der Spenderinnen und Spender von Organen oder Blut-Stammzellen nach Artikel 15*c*;
+- a<sup>bis</sup>.[^32] die Zuteilung von Organen nach Artikel 19;
 - b. das Führen eines Stammzellenregisters nach Artikel 62;
 - c. die Kontrolle nach Artikel 63.
 
@@ -749,7 +750,7 @@ Die Kantone organisieren und koordinieren die mit einer Transplantation zusammen
 Sie sehen insbesondere vor, dass in jedem dieser Spitäler und in den Transplantationszentren:
 
 - a. eine Person für die lokale Koordination zuständig ist;
-- b.[^31] die erforderlichen Weiterbildungsprogramme für das medizinische Personal durchgeführt werden.
+- b.[^33] die erforderlichen Weiterbildungsprogramme für das medizinische Personal durchgeführt werden.
 
 <sup>3</sup>
 
@@ -797,7 +798,7 @@ In den übrigen Fällen dürfen Daten an Dritte wie folgt bekannt gegeben werden
 
 <sup>6</sup> Der Bundesrat regelt die Modalitäten der Bekanntgabe und die Information der betroffenen Personen.
 
-###### Art. 60 Datenaustausch mit ausländischen Behörden und mit internationalen <br>Organisationen
+###### Art. 60 Datenaustausch mit ausländischen Behörden und mit internationalen Organisationen
 
 <sup>1</sup> Der Bundesrat regelt Zuständigkeiten und Verfahren für den Austausch von Daten mit ausländischen Behörden und Institutionen sowie mit internationalen Organisationen.
 
@@ -813,15 +814,15 @@ Vertrauliche Daten dürfen an ausländische Behörden und Institutionen sowie an
 
 ###### Art. 61
 
-<sup>1</sup> Das BAG und die Kantone informieren die Öffentlichkeit regelmässig über Belange der Transplantationsmedizin. Sie arbeiten zu diesem Zweck mit Organisationen und Personen des öffentlichen oder des privaten Rechts zusammen.[^32]
+<sup>1</sup> Das BAG und die Kantone informieren die Öffentlichkeit regelmässig über Belange der Transplantationsmedizin. Sie arbeiten zu diesem Zweck mit Organisationen und Personen des öffentlichen oder des privaten Rechts zusammen.[^34]
 
 <sup>2</sup>
 
 Die Information umfasst namentlich:
 
-- a. [^33] das Aufzeigen der Möglichkeiten, den eigenen Willen bezüglich der Spende von Organen, Geweben oder Zellen sowie bezüglich der vorbereitenden medizinischen Massnahmen und der mit diesen verbundenen Risiken und Belastungen zu äussern und der mit der Willensäusserung verbundenen Konsequenzen;
+- a. [^35] das Aufzeigen der Möglichkeiten, den eigenen Willen bezüglich der Spende von Organen, Geweben oder Zellen sowie bezüglich der vorbereitenden medizinischen Massnahmen und der mit diesen verbundenen Risiken und Belastungen zu äussern und der mit der Willensäusserung verbundenen Konsequenzen;
 - b. die gesetzliche Regelung und die Praxis, namentlich die Darstellung der Voraussetzungen der Entnahme, Zuteilung und Transplantation von Organen, Geweben und Zellen in der Schweiz;
-- c.[^34] den Bedarf an Organen, Geweben und Zellen sowie den Nutzen einer Spende für die Patientinnen und Patienten.
+- c.[^36] den Bedarf an Organen, Geweben und Zellen sowie den Nutzen einer Spende für die Patientinnen und Patienten.
 
 <sup>3</sup> Der Bundesrat kann festlegen, dass eine Erklärung zur Spende von Organen, Geweben oder Zellen auf einem geeigneten Dokument oder Datenträger vermerkt werden kann.
 
@@ -901,7 +902,7 @@ Gebühren werden erhoben für:
 
 ## 8. Abschnitt: Rechtsschutz
 
-###### Art. 68[^35]
+###### Art. 68[^37]
 
 <sup>1</sup> Gegen Verfügungen, die sich auf dieses Gesetz und seine Ausführungserlasse stützen, kann Beschwerde beim Bundesverwaltungsgericht geführt werden.
 
@@ -911,15 +912,16 @@ Gebühren werden erhoben für:
 
 # 6. Kapitel: Strafbestimmungen
 
-###### Art. 69 Vergehen
+###### Art. 69 Verbrechen und Vergehen[^38]
 
 <sup>1</sup>
 
-Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch[^36] vorliegt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:[^37]
+Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch[^39] vorliegt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:[^40]
 
-- a. für die Spende von menschlichen Organen, Geweben oder Zellen einen finanziellen Gewinn oder einen anderen Vorteil gewährt oder entgegennimmt (Art. 6 Abs. 1);
-- b. mit menschlichen Organen, Geweben oder Zellen in der Schweiz oder von der Schweiz aus im Ausland handelt oder menschliche Organe, Gewebe oder Zellen, die gegen Entgelt oder durch Gewährung von Vorteilen erworben worden sind, entnimmt oder transplantiert (Art. 7 Abs. 1);
-- c. einer verstorbenen Person Organe, Gewebe oder Zellen entnimmt, ohne dass dafür eine Zustimmung vorliegt (Art. 8);
+- a.[^41] für die Spende von menschlichen Organen, Geweben oder Zellen einen finanziellen Gewinn oder einen anderen Vorteil anbietet, gewährt, fordert oder annimmt (Art. 6 Abs. 1);
+- b.[^42] mit menschlichen Organen, Geweben oder Zellen handelt (Art. 7 Abs. 1 Bst. a);
+- c.[^43] einer lebenden oder verstorbenen Person Organe, Gewebe oder Zellen, für die ein finanzieller Gewinn oder ein anderer Vorteil angeboten, gewährt, gefordert oder angenommen wurde, entnimmt oder solche Organe, Gewebe oder Zellen transplantiert (Art. 7 Abs. 1 Bst. b);
+- c<sup>bis</sup>.[^44] Organe, Gewebe oder Zellen entnimmt oder transplantiert, ohne dass für die Entnahme eine Zustimmung vorliegt;
 - d. die Vorschriften über die vorbereitenden medizinischen Massnahmen verletzt (Art. 10);
 - e. Organe, Gewebe oder Zellen entnimmt und dadurch für das Leben oder die Gesundheit der Spenderin oder des Spenders ein ernsthaftes Risiko schafft (Art. 12 Bst. c);
 - f. urteilsunfähigen oder minderjährigen lebenden Personen Organe, Gewebe oder Zellen entnimmt, ohne dass die Voraussetzungen dafür erfüllt sind (Art. 13 Abs. 2 und 3);
@@ -932,15 +934,17 @@ Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch[^36] vorliegt
 - m. embryonale oder fötale Gewebe oder Zellen von urteilsunfähigen Frauen zu Transplantationszwecken verwendet (Art. 37 Abs. 2 Bst. c);
 - n. die Vorschriften über die Information und Zustimmung der Spenderin oder des betroffenen Paares verletzt (Art. 39 und 40).
 
-<sup>2</sup> Wird die Tat gewerbsmässig begangen, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.[^38]
+<sup>2</sup> Wird die Tat gewerbsmässig begangen oder handelt es sich bei einer Tat nach Absatz 1 Buchstaben a–c<sup>bis</sup> um das Organ einer minderjährigen lebenden Person, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.[^45]
 
-<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.[^39]
+<sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.[^46]
+
+<sup>4</sup> Die Täterin oder der Täter ist auch strafbar, wenn sie oder er die Tat nach Absatz 1 Buchstaben a–c<sup>bis</sup> oder Absatz 2 im Ausland begangen hat. Artikel 7 des Strafgesetzbuchs ist anwendbar.[^47]
 
 ###### Art. 70 Übertretungen
 
 <sup>1</sup>
 
-Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich und ohne dass ein Vergehen nach Artikel 69 vorliegt:[^40]
+Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich und ohne dass ein Vergehen nach Artikel 69 vorliegt:[^48]
 
 - a. die Vorschriften über die Entnahme von Organen, Geweben oder Zellen zu anderen Zwecken als der Transplantation verletzt (Art. 5);
 - b. die Vorschriften über die Unabhängigkeit der beteiligten Personen verletzt (Art. 11 und 41);
@@ -948,38 +952,40 @@ Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich und ohne dass ei
 - d. Meldepflichten verletzt (Art. 20, 21 Abs. 3, 22, 24, 29, 36 und 62 Abs. 4);
 - e. Organe, die aus dem Ausland angeboten werden, unbefugt annimmt (Art. 23 Abs. 2);
 - f. bewilligungspflichtige Handlungen ohne Bewilligung vornimmt oder an eine Bewilligung geknüpfte Auflagen nicht erfüllt (Art. 25, 27, 38 und 43);
-- g. gegen die Schweigepflicht verstösst, soweit nicht die Artikel 320 oder 321 des Strafgesetzbuches[^41] verletzt sind (Art. 57);
+- g. gegen die Schweigepflicht verstösst, soweit nicht die Artikel 320 oder 321 des Strafgesetzbuches[^49] verletzt sind (Art. 57);
 - h. die Mitwirkungspflicht verletzt (Art. 64);
 - i. einen Tatbestand nach Artikel 69 Absatz 1 Buchstabe h oder i erfüllt, ohne dass dadurch die Gesundheit von Menschen gefährdet wird;
 - j. gegen eine Ausführungsvorschrift, deren Übertretung vom Bundesrat für strafbar erklärt wird, oder gegen eine unter Hinweis auf die Strafdrohung dieses Artikels an ihn gerichtete Verfügung verstösst.
 
-<sup>1bis</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken.[^42]
+<sup>1bis</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken.[^50]
 
 <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>3</sup> Eine Übertretung und die Strafe für eine Übertretung verjähren in sieben Jahren.[^43]
+<sup>3</sup> Eine Übertretung und die Strafe für eine Übertretung verjähren in sieben Jahren.[^51]
 
-<sup>4</sup> …[^44]
+<sup>4</sup> ...[^52]
 
 ###### Art. 71 Zuständigkeit und Verwaltungsstrafrecht
 
 <sup>1</sup> Die Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
 
-<sup>2</sup> Die Artikel 6 und 7 (Widerhandlung in Geschäftsbetrieben) sowie 15 (Urkundenfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom 22. März 1974[^45] über das Verwaltungsstrafrecht sind anwendbar.
+<sup>2</sup> Die Artikel 6 und 7 (Widerhandlung in Geschäftsbetrieben) sowie 15 (Urkundenfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom 22. März 1974[^53] über das Verwaltungsstrafrecht sind anwendbar.
+
+<sup>3</sup> Die zuständigen Behörden teilen dem BAG sämtliche Urteile mit, die nach Artikel 69 Absatz 1 Buchstaben a–c<sup>bis</sup> ergangen sind.[^54]
 
 # 7. Kapitel: Schlussbestimmungen
 
 ###### Art. 72 Aufhebung bisherigen Rechts
 
-Der Bundesbeschluss vom 22. März 1996[^46] über die Kontrolle von Transplantaten wird aufgehoben.
+Der Bundesbeschluss vom 22. März 1996[^55] über die Kontrolle von Transplantaten wird aufgehoben.
 
 ###### Art. 73 Änderung bisherigen Rechts
 
 Folgende Bundesgesetze werden wie folgt geändert:
 
-…[^47]
+...[^56]
 
-###### Art. 74[^48] Übergangsbestimmungen zur Änderung vom 19. Juni 2015
+###### Art. 74[^57] Übergangsbestimmungen zur Änderung vom 19. Juni 2015
 
 <sup>1</sup> Die Pflicht der Versicherer zur Entrichtung einer Pauschale nach Artikel 15*a* Absatz 2 gilt für alle Lebendspenden, die vor dem Inkrafttreten der Änderung vom 19. Juni 2015 erfolgt sind.
 
@@ -993,54 +999,63 @@ Folgende Bundesgesetze werden wie folgt geändert:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 2007[^49]
+Datum des Inkrafttretens: 1. Juli 2007[^58]
 
 [^1]: SR 101
 [^2]: BBl 2002 29
 [^3]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2015, mit Wirkung seit 1. Mai 2016 (AS 2016 1163; BBl 2013 2317).
-[^4]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^5]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^6]: Ausdruck gemäss Anhang Ziff. 21 Abs. 1 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^7]: Ausdruck gemäss Anhang Ziff. 21 Abs. 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^8]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^9]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^10]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^11]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^12]: SR 832.10
-[^13]: SR 0.142.112.681
-[^14]: SR 0.632.31
-[^15]: SR 142.20. Der Titel wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^16]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016 (AS 2016 1163; BBl 2013 2317).
-[^17]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016 (AS 2016 1163; BBl 2013 2317).
+[^4]: Fassung gemäss Anhang Ziff. 1 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^5]: Fassung gemäss Anhang Ziff. 1 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^6]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^7]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^8]: Ausdruck gemäss Anhang Ziff. 21 Abs. 1 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^9]: Ausdruck gemäss Anhang Ziff. 21 Abs. 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^10]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^11]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^12]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^13]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^14]: SR 832.10
+[^15]: SR 0.142.112.681
+[^16]: SR 0.632.31
+[^17]: SR 142.20. Der Titel wurde in Anwendung von Art. 12 Abs. 2 der Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
 [^18]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016 (AS 2016 1163; BBl 2013 2317).
-[^19]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^20]: Ausdruck gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^21]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^22]: Fassung gemäss Anhang Ziff. 4 des Humanforschungsgesetzes vom 30. Sept. 2011, in Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-[^23]: SR 810.30
-[^24]: SR 812.21
-[^25]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
-[^26]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
-[^27]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^28]: Fassung gemäss Anhang Ziff. 29 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^29]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^30]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^31]: Fassung gemäss Anhang Ziff. 29 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^32]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^33]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^34]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^35]: Fassung gemäss Ziff. I 11 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Juli 2007 (AS 2006 5599; BBl 2006 7759).
-[^36]: SR 311.0
-[^37]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^38]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^39]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^40]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^41]: SR 311.0
-[^42]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^43]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^44]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2015, mit Wirkung seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^45]: SR 313.0
-[^46]: [AS 1996 2296, 2001 1505 2790 Anhang Ziff. 7, 2002 3335 Art. 1, 2005 4779]
-[^47]: Die Änderungen können unter AS 2007 1935 konsultiert werden.
-[^48]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^49]: BRB vom 16. März 2007
+[^19]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016 (AS 2016 1163; BBl 2013 2317).
+[^20]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Mai 2016 (AS 2016 1163; BBl 2013 2317).
+[^21]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^22]: Ausdruck gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^23]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^24]: Fassung gemäss Anhang Ziff. 4 des Humanforschungsgesetzes vom 30. Sept. 2011, in Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+[^25]: SR 810.30
+[^26]: SR 812.21
+[^27]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745; 2019 1393; BBl 2013 1).
+[^28]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745; 2019 1393; BBl 2013 1).
+[^29]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745; 2018 3575; BBl 2013 1).
+[^30]: Fassung gemäss Anhang Ziff. 29 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^31]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^32]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^33]: Fassung gemäss Anhang Ziff. 29 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^34]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^35]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^36]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^37]: Fassung gemäss Ziff. I 11 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Juli 2007 (AS 2006 5599; BBl 2006 7759).
+[^38]: Fassung gemäss Anhang Ziff. 1 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^39]: SR 311.0
+[^40]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^41]: Fassung gemäss Anhang Ziff. 1 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^42]: Fassung gemäss Anhang Ziff. 1 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^43]: Fassung gemäss Anhang Ziff. 1 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^44]: Eingefügt durch Anhang Ziff. 1 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^45]: Fassung gemäss Anhang Ziff. 1 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^46]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^47]: Eingefügt durch Anhang Ziff. 1 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^48]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^49]: SR 311.0
+[^50]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^51]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^52]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2015, mit Wirkung seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^53]: SR 313.0
+[^54]: Eingefügt durch Anhang Ziff. 1 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^55]: [AS 1996 2296; 2001 1505, 2790 Anhang Ziff. 7; 2002 3335 Art. 1; 2005 4779]
+[^56]: Die Änderungen können unter AS 2007 1935 konsultiert werden.
+[^57]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 15. Nov. 2017 (AS 2016 1163; 2017 5629; BBl 2013 2317).
+[^58]: BRB vom 16. März 2007.

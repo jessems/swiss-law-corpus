@@ -4,8 +4,8 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Federal Act of 8 October 2004 on the Transplantation of Organs, Tissues and Cells (Transplantation Act)"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20200101/en/xml/fedlex-data-admin-ch-eli-cc-2007-279-20200101-en-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20210201/en/xml/fedlex-data-admin-ch-eli-cc-2007-279-20210201-en-xml-10.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Federal Act<br>on the Transplantation of Organs, Tissues and Cells
 
 (Transplantation Act)
 
-of 8 October 2004 (Status as of 1 January 2019)
+of 8 October 2004 (Status as of 1 February 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -75,11 +75,11 @@ Any person who handles organs, tissues, cells or transplant products must take a
 
 ###### Art. 6 Non-commercialism of donation
 
-<sup>1</sup> It is prohibited to grant or derive financial gain or any other advantage from a donation of human organs, tissues or cells.
+<sup>1</sup> It is prohibited to offer, grant, request or accept a financial gain or a comparable advantage for a donation of human organs, tissues or cells.[^4]
 
 <sup>2</sup>
 
-The following are not regarded as financial gain or other advantage:
+The following are not regarded as a financial gain or a comparable advantage:
 
 - a. reimbursement of loss of earnings and expenses incurred directly by the donor;
 - b. compensation for damage incurred by the donor as a result of organs, tissues or cells being removed;
@@ -92,8 +92,8 @@ The following are not regarded as financial gain or other advantage:
 
 It is prohibited:
 
-- a. to trade in human organs, tissues or cells in Switzerland or abroad (acting from Switzerland);
-- b. to remove or transplant human organs, tissues or cells which have been obtained in exchange for payment or by granting advantages.
+- a. to trade in human organs, tissues or cells;
+- b. to remove organs, tissues or cells from a living or deceased person or to transplant such human organs, tissues or cells if a financial gain or a comparable advantage has been offered, granted, requested or accepted for such organs, tissues or cells.[^5]
 
 <sup>2</sup>
 
@@ -110,14 +110,14 @@ This prohibition does not apply to:
 
 Organs, tissues or cells may be removed from a deceased person if:
 
-- a. the person has consented before his or her death to the removal;
+- a. the person has consented before their death to the removal;
 - b. death has been determined.
 
 <sup>2</sup> If no documented consent or refusal by the deceased person is available, the next of kin must be asked whether they are aware of the person having declared an intention to donate.
 
 <sup>3</sup> If the next of kin are not aware of any such declaration, organs, tissues or cells may be removed if the next of kin give consent. The decision of the next of kin shall be guided by what they believe the deceased person would have wanted.
 
-<sup>3bis</sup> The request to the next of kin may be made and their consent obtained only once it has been decided to discontinue life support measures.[^4]
+<sup>3bis</sup> The request to the next of kin may be made and their consent obtained only once it has been decided to discontinue life support measures.[^6]
 
 <sup>4</sup> If there are no next of kin, or they cannot be contacted, removal is not permitted.
 
@@ -131,7 +131,7 @@ Organs, tissues or cells may be removed from a deceased person if:
 
 ###### Art. 9 Criteria for death and determination of death
 
-<sup>1</sup> A person is dead if the functions of his or her brain, including the brain stem, have ceased irreversibly.
+<sup>1</sup> A person is dead if the functions of their brain, including the brain stem, have ceased irreversibly.
 
 <sup>2</sup>
 
@@ -140,11 +140,11 @@ The Federal Council shall issue regulations on the determination of death. In pa
 - a. which clinical signs must be present so that it can be concluded that the functions of the brain, including the brain stem, have ceased irreversibly;
 - b. the requirements which must be fulfilled by the doctors who determine death.
 
-###### Art. 10[^5] Preparatory medical measures
+###### Art. 10[^7] Preparatory medical measures
 
-<sup>1</sup> Medical measures intended solely to preserve organs, tissues or cells may only be undertaken prior to the death of the donor if the donor has been informed comprehensively and has freely given his or her consent.
+<sup>1</sup> Medical measures intended solely to preserve organs, tissues or cells may only be undertaken prior to the death of the donor if the donor has been informed comprehensively and has freely given their consent.
 
-<sup>2</sup> If the donor is incapable of judgement and has not given his or her consent, measures in terms of paragraph 1 may only be carried out if the next of kin consent, and the measures meet the requirements of paragraph 3 letters a and b. The decision of the next of kin shall be guided by what they believe the deceased person would have wanted.
+<sup>2</sup> If the donor is incapable of judgement and has not given their consent, measures in terms of paragraph 1 may only be carried out if the next of kin consent, and the measures meet the requirements of paragraph 3 letters a and b. The decision of the next of kin shall be guided by what they believe the deceased person would have wanted.
 
 <sup>3</sup>
 
@@ -166,7 +166,7 @@ Such measures are also prohibited if they:
 - a. hasten the death of the donor;
 - b. may lead to the donor entering a permanent vegetative state.
 
-<sup>8</sup> If a person has not declared his or her intention to donate, measures under paragraph 1 may be carried out after the death of the donor until the next of kin have reached a decision. The Federal Council shall specify the maximum length of time during which such measures may be carried out.
+<sup>8</sup> If a person has not declared their intention to donate, measures under paragraph 1 may be carried out after the death of the donor until the next of kin have reached a decision. The Federal Council shall specify the maximum length of time during which such measures may be carried out.
 
 <sup>9</sup> Article 8 paragraph 6 applies *mutatis mutandis*.
 
@@ -187,12 +187,12 @@ Doctors who determine the death of a person may not:
 
 Organs, tissues and cells may be removed from a living person if:
 
-- a. that person is capable of judgement and has reached the age of majority[^6];
-- b. that person has been informed comprehensively and has freely given his or her consent in writing;
-- c. there is no serious risk to his or her life or health;
+- a. that person is capable of judgement and has reached the age of majority[^8];
+- b. that person has been informed comprehensively and has freely given their consent in writing;
+- c. there is no serious risk to their life or health;
 - d. the recipient cannot be treated with any other therapeutic method with comparable benefit.
 
-###### Art. 13 Protection of persons incapable of judgement and minors[^7]
+###### Art. 13 Protection of persons incapable of judgement and minors[^9]
 
 <sup>1</sup> Organs, tissues and cells may not be removed from persons who are incapable of judgement or who are minors.
 
@@ -205,8 +205,8 @@ Exceptions may be permitted for the removal of tissues or cells capable of regen
 - c. no suitable adult donor who is capable of judgement is available;
 - d. the recipient is a parent, child or sibling of the donor;
 - e. the donation is likely to save the recipient's life;
-- f. the legal representative has been informed comprehensively and has freely given his or her consent in writing;
-- g. the donor who is a minor capable of judgement has been informed comprehensively and has freely given his or her consent in writing;
+- f. the legal representative has been informed comprehensively and has freely given their consent in writing;
+- g. the donor who is a minor capable of judgement has been informed comprehensively and has freely given their consent in writing;
 - h. there is no indication that the person incapable of judgement would object to removal;
 - i. an independent authority has given permission.
 
@@ -220,11 +220,12 @@ Exceptions may be permitted for the removal of tissues or cells capable of regen
 
 <sup>2</sup>
 
-The insurer that would be responsible for the costs of treating the recipient's health condition if no living donation were available shall be responsible for:[^8]
+The insurer that would be responsible for the costs of treating the recipient's health condition if no living donation were available shall be responsible for:[^10]
 
 - a. the cost of this insurance;
-- b.[^9] compensation for loss of earnings and other expenses incurred by the donor in connection with removal.
-- [tab] <sup>2bis</sup> If the insurance contract is terminated for reasons other than a change of insurer, the insurer responsible prior to termination of the insurance contract remains liable for the costs.[^10]
+- b.[^11] compensation for loss of earnings and other expenses incurred by the donor in connection with removal.
+
+<sup>2bis</sup> If the insurance contract is terminated for reasons other than a change of insurer, the insurer responsible prior to termination of the insurance contract remains liable for the costs.[^12]
 
 <sup>3</sup> The duty to bear costs stipulated in paragraph 2 shall also apply if the removal or transplantation cannot be carried out. If the recipient's insurer is not known, the Confederation shall bear the costs.
 
@@ -242,7 +243,7 @@ The Federal Council shall specify in particular:
 
 <sup>2</sup> It may specify which other therapeutic methods have no comparable benefit for the recipient.
 
-## Section 3a[^11] Monitoring the Health of Living Donors
+## Section 3a[^13] Monitoring the Health of Living Donors
 
 ###### Art. 15a Liability for costs in connection with monitoring health
 
@@ -273,7 +274,7 @@ When specifying the flat-rate payment, it shall take account of:
 
 ###### Art. 15b Living donor aftercare fund
 
-<sup>1</sup> The joint institution in terms of Article 18 of the Federal Act of 18 March 1994[^12] on Health Insurance shall maintain a living donor aftercare fund, the purpose of which is to administer the flat-rate payment made by insurers in terms of Article 15*a* paragraph 2.
+<sup>1</sup> The joint institution in terms of Article 18 of the Federal Act of 18 March 1994[^14] on Health Insurance shall maintain a living donor aftercare fund, the purpose of which is to administer the flat-rate payment made by insurers in terms of Article 15*a* paragraph 2.
 
 <sup>2</sup> The living donor aftercare fund will be financed by the flat-rate payments made by the insurers in terms of Article 15*a* paragraph 2. It may also be financed by donations from third parties. The joint institution shall collect the flat-rate payment and shall charge interest on late payments. The rate of interest is set in accordance with the regulations of the joint institution.
 
@@ -310,14 +311,14 @@ The following persons must be treated equally with respect to allocation:
 
 - a. persons resident in Switzerland;
 - b.
-  persons resident in a member state of the European Union, in Iceland or Norway and who in accordance with the Agreement of 21 June 1999[^13] between the European Community and its Member States, of the one part, and the Swiss Confederation, of the other, on the free movement of persons or the Convention of 4 January 1960[^14] establishing the European Free Trade Association:
+  persons resident in a member state of the European Union, in Iceland or Norway and who in accordance with the Agreement of 21 June 1999[^15] between the European Community and its Member States, of the one part, and the Swiss Confederation, of the other, on the free movement of persons or the Convention of 4 January 1960[^16] establishing the European Free Trade Association:
   - 1. are required to have mandatory health insurance in Switzerland, or
   - 2. are entitled to international benefits assistance during a stay of limited duration in Switzerland;
-- c. cross-border commuters under Article 25 of the Foreign Nationals and Integration Act of 16 December 2005[^15] who at their own request are subject to mandatory health insurance in Switzerland, as well as their family members who are required to have mandatory health insurance in Switzerland.[^16]
+- c. cross-border commuters under Article 25 of the Foreign Nationals and Integration Act of 16 December 2005[^17] who at their own request are subject to mandatory health insurance in Switzerland, as well as their family members who are required to have mandatory health insurance in Switzerland.[^18]
 
 <sup>3</sup>
 
-Persons who do not belong to any of the groups mentioned in paragraph 2 but who are included on the waiting list in accordance with Article 21 paragraph 1 will be allocated an available organ if:[^17]
+Persons who do not belong to any of the groups mentioned in paragraph 2 but who are included on the waiting list in accordance with Article 21 paragraph 1 will be allocated an available organ if:[^19]
 
 - a. the transplantation is medically urgent and there is no-one resident in Switzerland who is in a similar situation; or
 - b. the transplantation is not medically urgent and no recipient resident in Switzerland can be identified.
@@ -361,7 +362,7 @@ The attending doctor shall register patients for whom transplantation is medical
 
 ###### Art. 21 Waiting list
 
-<sup>1</sup> Persons are placed on the waiting list in accordance with Article 17 paragraph 2. The Federal Council shall determine which persons who do not meet the requirements of Article 17 paragraph 2 are also placed on the waiting list.[^18]
+<sup>1</sup> Persons are placed on the waiting list in accordance with Article 17 paragraph 2. The Federal Council shall determine which persons who do not meet the requirements of Article 17 paragraph 2 are also placed on the waiting list.[^20]
 
 <sup>2</sup> The transplant centres shall decide whom to place on or remove from the waiting list. They may take only medical reasons into account. Article 17 paragraph 1 applies *mutatis mutandis*.
 
@@ -378,7 +379,7 @@ The Federal Council shall specify in more detail:
 
 <sup>1</sup> Hospitals and transplant centres shall inform the national organ allocation office, sending the necessary data, of all deceased persons who meet the criteria for organ removal. The Federal Council shall specify in more detail the necessary data.
 
-<sup>2</sup> Doctors, hospitals and transplant centres to whom a person has declared while alive his or her willingness to donate an organ have a duty to register this person with the national organ allocation office.
+<sup>2</sup> Doctors, hospitals and transplant centres to whom a person has declared while alive their willingness to donate an organ have a duty to register this person with the national organ allocation office.
 
 ###### Art. 23 International exchange of organs
 
@@ -386,13 +387,13 @@ The Federal Council shall specify in more detail:
 
 <sup>2</sup> Offers or organs from other countries may only be accepted by the national organ allocation office.
 
-<sup>3</sup> The national organ allocation office may conclude agreements governing reciprocal organ exchange with foreign organ allocation offices. This shall require the approval of the FOPH.[^19]
+<sup>3</sup> The national organ allocation office may conclude agreements governing reciprocal organ exchange with foreign organ allocation offices. This shall require the approval of the FOPH.[^21]
 
 ## Section 5 Removal, Storage, Import and Export, and Preparation
 
 ###### Art. 24 Mandatory notification of removal
 
-<sup>1</sup> Any person who removes organs, tissues or cells must notify the FOPH[^20].
+<sup>1</sup> Any person who removes organs, tissues or cells must notify the FOPH[^22].
 
 <sup>2</sup> The Federal Council shall specify the content of the notification and the duties of the notifier.
 
@@ -431,7 +432,7 @@ The Federal Council may issue regulations governing the preparation of organs, t
 Authorisation shall be granted if:
 
 - a. the necessary technical and operative requirements have been fulfilled;
-- b.[^21] a suitable quality assurance system is in place;
+- b.[^23] a suitable quality assurance system is in place;
 - c. the quality of the transplantations is ensured.
 
 <sup>3</sup> Transplant centres must record, evaluate and regularly publish the outcome of transplantations using standardised criteria.
@@ -504,7 +505,7 @@ Any person who handles organs, tissues or cells must:
 
 ## Section 8 Clinical Trials
 
-###### Art. 36[^22]
+###### Art. 36[^24]
 
 <sup>1</sup> Clinical trials involving the transplantation of human organs, tissues or cells require authorisation from the FOPH in advance. For certain trials, the Federal Council may grant an exemption from mandatory authorisation or specify mandatory notification.
 
@@ -522,7 +523,7 @@ It may specify notification or information requirements, in particular with rega
 
 <sup>5</sup> In issuing regulations in accordance with paragraphs 3 and 4, the Federal Council shall have regard to recognised international regulations.
 
-<sup>6</sup> For clinical trials, the Human Research Act of 30 September 2011[^23] is also applicable.
+<sup>6</sup> For clinical trials, the Human Research Act of 30 September 2011[^25] is also applicable.
 
 ## Section 9 Handling Embryonic or Foetal Human Tissues or Cells
 
@@ -668,15 +669,15 @@ The Federal Council may:
 
 ###### Art. 49
 
-<sup>1</sup> In addition to the provisions of this Act, Articles 3, 5–33, 58–67 and 84–90 of the Federal Act of 15 December 2000[^24] on Medicinal Products and Medical Devices (TPA) apply *mutatis mutandis*to the handling of transplant products.
+<sup>1</sup> In addition to the provisions of this Act, Articles 3, 5–32, 55–67 and 84–90 of the Federal Act of 15 December 2000[^26] on Medicinal Products and Medical Devices (TPA) apply *mutatis mutandis*to the handling of transplant products.[^27]
 
 <sup>2</sup> The Swiss Agency for Therapeutic Products shall also be responsible for inspections according to Article 60 paragraph 2 TPA with respect to transplant products.
 
-<sup>3</sup> In addition, Articles 36-41 and 53-57 TPA also apply *mutatis muta**n**dis* to the handling of transplant products obtained from human organs, tissues and cells.
+<sup>3</sup> In addition, Articles 36-41 and 53-54 TPA also apply *mutatis mutandis* to the handling of transplant products obtained from human organs, tissues and cells.[^28]
 
 <sup>4</sup> Any person who removes organs, tissues or cells for the manufacture of transplant products must verify the suitability of the donor as stipulated in Article 36 TPA.
 
-<sup>5</sup> Article 86 paragraph 1 letter c TPA also applies to the handling of human transplant products.[^25]
+<sup>5</sup> Article 86 paragraph 1 letter c TPA also applies to the handling of human transplant products.[^29]
 
 # Chapter 5 Enforcement
 
@@ -703,7 +704,7 @@ It shall coordinate their enforcement activities if it has an interest in enforc
 
 The Confederation shall employ measures to facilitate the exchange of information and the rapid and safe exchange of organs, tissues or cells and to fight illegal trade in organs.
 
-###### Art. 53[^26] Continuing education and training of medical personnel
+###### Art. 53[^30] Continuing education and training of medical personnel
 
 The Confederation may carry out or support continuing education and training programmes that enable medical personnel to provide appropriate care for donors and their families.
 
@@ -715,8 +716,8 @@ The Confederation may carry out or support continuing education and training pro
 
 This applies in particular to:
 
-- a.[^27] monitoring the health of organ and blood stem cell donors in accordance with Article 15*c*;
-- a<sup>bis</sup>.[^28] the allocation of organs in accordance with Article 19;
+- a.[^31] monitoring the health of organ and blood stem cell donors in accordance with Article 15*c*;
+- a<sup>bis</sup>.[^32] the allocation of organs in accordance with Article 19;
 - b. the keeping of a stem cell register in accordance with Article 62;
 - c. monitoring in accordance with Article 63.
 
@@ -751,7 +752,7 @@ The cantons shall organise and coordinate activities relating to transplantation
 In particular, they shall ensure that at each of these hospitals and at the transplant centres:
 
 - a. one person is responsible for local coordination;
-- b.[^29] the necessary continuing education and training programmes for the medical staff are provided.
+- b.[^33] the necessary continuing education and training programmes for the medical staff are provided.
 
 <sup>3</sup>
 
@@ -815,15 +816,15 @@ Confidential data may only be provided to foreign authorities and institutions o
 
 ###### Art. 61
 
-<sup>1</sup> The FOPH and the cantons shall regularly inform the public about matters concerning transplantation medicine. To this end they shall collaborate with organisations and persons under public or private law.[^30]
+<sup>1</sup> The FOPH and the cantons shall regularly inform the public about matters concerning transplantation medicine. To this end they shall collaborate with organisations and persons under public or private law.[^34]
 
 <sup>2</sup>
 
 This information shall cover:
 
-- a.[^31] the ways in which an individual can express his or her wishes concerning the donation of organs, tissues or cells, the preparatory medical measures and the related risks and harm, and the consequences of expressing such wishes;
+- a.[^35] the ways in which an individual can express their wishes concerning the donation of organs, tissues or cells, the preparatory medical measures and the related risks and harm, and the consequences of expressing such wishes;
 - b. the legal situation and practical aspects, i.e. explanation of the preconditions for the removal, allocation and transplantation of organs, tissues and cells in Switzerland;
-- c.[^32] the demand for organs, tissue and cells and the benefits of donation for the patients.
+- c.[^36] the demand for organs, tissue and cells and the benefits of donation for the patients.
 
 <sup>3</sup> The Federal Council may determine that a declaration of volition to donate organs, tissues or cells may be recorded on a suitable document or information storage medium.
 
@@ -860,7 +861,7 @@ The data stored in the stem cell register are those necessary to determine the t
 
 ###### Art. 64 Duty of cooperation
 
-Any person who handles organs, tissues or cells or transplant products obtained therefrom must, without remuneration, assist the FOPH in the pursuit of its duties. In particular he or she must:
+Any person who handles organs, tissues or cells or transplant products obtained therefrom must, without remuneration, assist the FOPH in the pursuit of its duties. In particular they must:
 
 - a. permit samples to be taken or provide samples on request;
 - b. provide information;
@@ -903,7 +904,7 @@ Fees shall be levied in respect of:
 
 ## Section 8 Right of Appeal
 
-###### Art. 68[^33]
+###### Art. 68[^37]
 
 <sup>1</sup> Appeals may be filed with the Federal Administrative Court with respect to rulings derived from this Act and its implementing ordinances.
 
@@ -913,15 +914,16 @@ Fees shall be levied in respect of:
 
 # Chapter 6 Criminal Provisions
 
-###### Art. 69 Misdemeanours
+###### Art. 69 Felonies and misdemeanours[^38]
 
 <sup>1</sup>
 
-Provided that no more serious offence has been committed under the Criminal Code[^34], a custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who wilfully:[^35]
+Provided that no more serious offence has been committed under the Criminal Code[^39], a custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who wilfully:[^40]
 
-- a. grants or accepts a financial gain or other advantage for the donation of human organs, tissues or cells (Art. 6 para. 1);
-- b. places human organs, tissues or cells on the market in Switzerland or abroad (acting from Switzerland) in exchange for payment, or removes or transplants human organs, tissues or cells which have been obtained in exchange for payment or advantages (Art. 7 para. 1);
-- c. removes organs, tissues or cells from a deceased person without consent having been given (Art. 8);
+- a.[^41] offers, grants, requests or accepts a financial gain or comparable advantage for the donation of human organs, tissues or cells (Art. 6 para. 1);
+- b.[^42] places human organs, tissues or cells on the market (Art. 7 para. 1 let. a);
+- c.[^43] removes organs, tissues or cells from a living or deceased person or transplants such human organs, tissues or cells if a financial gain or a comparable advantage has been offered, granted, requested or accepted for such organs, tissues or cells (Art. 7 para. 1 let. b);
+- c<sup>bis</sup>.[^44] removes or transplants organs, tissues or cells without consent having been given;
 - d. infringes the regulations governing preparatory medical measures (Article 10);
 - e. removes organs, tissues or cells and in so doing creates a serious risk for the life or health of the donor (Art. 12 let. c);
 - f. removes organs, tissues or cells from living persons who are incapable of judgement or who are minors without the preconditions for this having been met (Art. 13 para. 2 and 3);
@@ -934,15 +936,17 @@ Provided that no more serious offence has been committed under the Criminal Code
 - m. uses embryonic or foetal tissues or cells from women who are incapable of judgement for the purpose of transplantation (Art. 37 para. 2 let. c);
 - n. infringes the regulations governing the information and consent of the donor or the couple concerned (Art. 39 and 40).
 
-<sup>2</sup> If the act is committed for commercial gain, the penalty shall be custodial sentence not exceeding five years or a monetary penalty.[^36]
+<sup>2</sup> If the act is committed for commercial gain or if an offence under paragraph 1 letters a–c<sup>bis</sup> concerns an organ of a living person who is a minor, the penalty shall be custodial sentence not exceeding five years or a monetary penalty.[^45]
 
-<sup>3</sup> If the act is committed through negligence, the penalty shall be a monetary penalty not exceeding 180 daily penalty units.[^37]
+<sup>3</sup> If the act is committed through negligence, the penalty shall be a monetary penalty not exceeding 180 daily penalty units.[^46]
+
+<sup>4</sup> An offender is also criminally liable in Switzerland if they have committed an offence under paragraph 1 letters a–c<sup>bis</sup> or paragraph 2 abroad. Article 7 of the Swiss Criminal Code applies.[^47]
 
 ###### Art. 70 Contraventions
 
 <sup>1</sup>
 
-A fine not exceeding CHF 50,000 shall be imposed on any person who, without having committed a misdemeanour under Article 69, wilfully:[^38]
+A fine not exceeding CHF 50,000 shall be imposed on any person who, without having committed a misdemeanour under Article 69, wilfully:[^48]
 
 - a. infringes the regulations governing the removal of organs, tissues or cells for purposes other than transplantation (Art. 5);
 - b. infringes the regulations concerning the independence of the persons concerned (Art. 11 and 41);
@@ -950,38 +954,40 @@ A fine not exceeding CHF 50,000 shall be imposed on any person who, without havi
 - d. infringes a duty of notification (Art. 20, 21 para. 3, 22, 24, 29, 36 and 62 para. 4);
 - e. accepts without authorisation organs offered from another country (Art. 23 para. 2);
 - f. performs without authorisation acts which require authorisation or fails to fulfil conditions attached to such authorisation (Art. 25, 27, 38 and 43);
-- g. breaches the duty of confidentiality, provided that neither Article 320 nor Article 321 of the Criminal Code[^39] has been infringed (Art. 57);
+- g. breaches the duty of confidentiality, provided that neither Article 320 nor Article 321 of the Criminal Code[^49] has been infringed (Art. 57);
 - h. breaches the duty of cooperation (Art. 64);
 - i. commits an offence according to Article 69 paragraph 1 letter h or i without endangering the health of any people;
-- j. contravenes an implementing regulation where such a contravention has been declared by the Federal Council to be an offence, or contravenes a ruling to which he or she is subject that makes specific reference to the penalties under this article.
+- j. contravenes an implementing regulation where such a contravention has been declared by the Federal Council to be an offence, or contravenes a ruling to which they are subject that makes specific reference to the penalties under this article.
 
-<sup>1bis</sup> If the offence is committed through negligence, the penalty is a fine not exceeding CHF 20,000.[^40]
+<sup>1bis</sup> If the offence is committed through negligence, the penalty is a fine not exceeding CHF 20,000.[^50]
 
 <sup>2</sup> Attempts and aiding and abetting are also offences.
 
-<sup>3</sup> The right to prosecute the foregoing contraventions and execute the penalties therefor is subject to a seven-year prescriptive period.[^41]
+<sup>3</sup> The right to prosecute the foregoing contraventions and execute the penalties therefor is subject to a seven-year prescriptive period.[^51]
 
-<sup>4</sup> …[^42]
+<sup>4</sup> …[^52]
 
 ###### Art. 71 Jurisdiction and administrative criminal law
 
 <sup>1</sup> The cantons have jurisdiction for the prosecution and judgement of offences.
 
-<sup>2</sup> Articles 6, 7 (offences committed within a business) and 15 (forgery of documents, obtaining a false certificate by fraud) of the Federal Act of 22 March 1974[^43] on Administrative Criminal Law apply.
+<sup>2</sup> Articles 6, 7 (offences committed within a business) and 15 (forgery of documents, obtaining a false certificate by fraud) of the Federal Act of 22 March 1974[^53] on Administrative Criminal Law apply.
+
+<sup>3</sup> The competent authorities shall notify the FOPH of any judgments issued under Article 69 paragraph 1 letters a–c<sup>bis</sup>.[^54]
 
 # Chapter 7 Final Provisions
 
 ###### Art. 72 Repeal of current legislation
 
-The Federal Decree of 22 March 1996[^44] on the Control of Transplants is repealed.
+The Federal Decree of 22 March 1996[^55] on the Control of Transplants is repealed.
 
 ###### Art. 73 Amendment of current legislation
 
 The federal acts below are amended as follows:
 
-…[^45]
+…[^56]
 
-###### Art. 74[^46] Transitional provisions to the Amendment of 19 June 2015
+###### Art. 74[^57] Transitional provisions to the Amendment of 19 June 2015
 
 <sup>1</sup> The obligation of insurers to make a flat-rate payment in accordance with Article 15*a* paragraph 2 applies in relation to all living donations made before the Amendment of 19 June 2015 comes into force.
 
@@ -995,52 +1001,63 @@ The federal acts below are amended as follows:
 
 <sup>2</sup> The Federal Council shall determine the date on which this Act comes into force.
 
-Commencement date: 1 July 2007[^47]
+Commencement date: 1 July 2007[^58]
 
 [^1]: SR 101
 [^2]: BBl 2002 29
-[^3]: Repealed by No I of the Federal Act of 19 June 2015, with effect from 1 May 2016 (AS 2016 1163; BBl 2013 2317).
-[^4]: Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^5]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^6]: Expression in accordance with Annex No 21 para. 1 of the Federal Act of 18 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). This amendment has been made throughout the text.
-[^7]: Expression in accordance with Annex No 21 para. 2 of the Federal Act of 18 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). This amendment has been made throughout the text.
-[^8]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^9]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^10]: Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^11]: Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^12]: SR 832.10
-[^13]: SR 0.142.112.681
-[^14]: SR 0.632.31
-[^15]: SR 142.20. The title was amended on 1 Jan. 2019 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
-[^16]: Amended by No I of the Federal Act of 19 June 2015, in force since 1 May 2016 (AS 2016 1163; BBl 2013 2317).
-[^17]: Amended by No I of the Federal Act of 19 June 2015, in force since 1 May 2016 (AS 2016 1163; BBl 2013 2317).
-[^18]: Amended by No I of the Federal Act of 19 June 2015, in force since 1 May 2016 (AS 2016 1163; BBl 2013 2317).
-[^19]: Second sentence amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^20]: Term in accordance with No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317). This amendment has been made throughout the text.
-[^21]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^22]: Amended by Annex No 4 of the Human Research Act of 30 Sept. 2011, in force since 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-[^23]: SR 810.30
-[^24]: SR 812.21
-[^25]: Amended by Annex No 3 of the Therapeutic Products Act of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^26]: Amended by Annex No 29 of the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^27]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^28]: Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^29]: Amended by Annex No 29 of the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^30]: Second sentence amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^3]: Repealed by No I of the FA of 19 June 2015, with effect from 1 May 2016 (AS 2016 1163; BBl 2013 2317).
+[^4]: Amended by Annex No 1 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
+[^5]: Amended by Annex No 1 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
+[^6]: Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^7]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^8]: Expression in accordance with Annex No 21 para. 1 of the FA of 18 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). This amendment has been made throughout the text.
+[^9]: Expression in accordance with Annex No 21 para. 2 of the FA of 18 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001). This amendment has been made throughout the text.
+[^10]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^11]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^12]: Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^13]: Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^14]: SR 832.10
+[^15]: SR 0.142.112.681
+[^16]: SR 0.632.31
+[^17]: SR 142.20. The title was amended on 1 Jan. 2019 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
+[^18]: Amended by No I of the FA of 19 June 2015, in force since 1 May 2016 (AS 2016 1163; BBl 2013 2317).
+[^19]: Amended by No I of the FA of 19 June 2015, in force since 1 May 2016 (AS 2016 1163; BBl 2013 2317).
+[^20]: Amended by No I of the FA of 19 June 2015, in force since 1 May 2016 (AS 2016 1163; BBl 2013 2317).
+[^21]: Second sentence amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^22]: Term in accordance with No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317). This amendment has been made throughout the text.
+[^23]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^24]: Amended by Annex No 4 of the Human Research Act of 30 Sept. 2011, in force since 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+[^25]: SR 810.30
+[^26]: SR 812.21
+[^27]: Amended by Annex No 3 of the FA of 18 March 2016, in force since 1 Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
+[^28]: Amended by Annex No 3 of the FA of 18 March 2016, in force since 1 Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
+[^29]: Amended by Annex No 3 of the Therapeutic Products Act of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^30]: Amended by Annex No 29 of the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
 [^31]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
 [^32]: Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^33]: Amended by No I 11 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the Amendment of Legislation in accordance with the Provisions of the Federal Supreme Court Act and the Administrative Court Act, in force since 1 July 2007 (AS 2006 5599; BBl 2006 7759).
-[^34]: SR 311.0
+[^33]: Amended by Annex No 29 of the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^34]: Second sentence amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
 [^35]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^36]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^37]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^38]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^36]: Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^37]: Amended by No I 11 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the Amendment of Legislation in accordance with the Provisions of the Federal Supreme Court Act and the Administrative Court Act, in force since 1 July 2007 (AS 2006 5599; BBl 2006 7759).
+[^38]: Amended by Annex No 1 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
 [^39]: SR 311.0
-[^40]: Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^41]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^42]: Repealed by No I of the FA of 19 June 2015, with effect from 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^43]: SR 313.0
-[^44]: [AS 1996 2296, 2001 1505 2790 Annex No 7, 2002 3335 Art. 1, 2005 4779]
-[^45]: The amendments may be consulted under AS 2007 1935.
+[^40]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^41]: Amended by Annex No 1 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
+[^42]: Amended by Annex No 1 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
+[^43]: Amended by Annex No 1 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
+[^44]: Inserted by Annex No 1 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
+[^45]: Amended by Annex No 1 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
 [^46]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-[^47]: FCD of 16 March 2007.
+[^47]: Inserted by Annex No 1 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
+[^48]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^49]: SR 311.0
+[^50]: Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^51]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^52]: Repealed by No I of the FA of 19 June 2015, with effect from 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^53]: SR 313.0
+[^54]: Inserted by Annex No 1 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
+[^55]: [AS 1996 2296; 2001 1505, 2790 Annex No 7; 2002 3335 Art. 1, 2005 4779]
+[^56]: The amendments may be consulted under AS 2007 1935.
+[^57]: Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
+[^58]: FCD of 16 March 2007.
