@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug"
 lang: "de"
-version: "2020-12-05"
-source: "https://www.lexfind.ch/tolv/192180/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/243055/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -17,12 +17,12 @@ Verordnung
 betreffend die Organisation und die Zuständigkeiten der
 Staatsverwaltung des Kantons Zug
 (Organisationsverordnung, OV)
-Vom 2. Oktober 2018 (Stand 5. Dezember 2020)
+Vom 2. Oktober 2018 (Stand 1. Februar 2021)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 1 und 5 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998 1), § 15 Abs. 2
 des Gesetzes über die Ombudsstelle (Ombudsgesetz) vom 27. Mai 2010 2),
-§ 18 Abs. 3 des Datenschutzgesetzes vom 28. September 20003) sowie § 1
+§ 18 Abs. 3 des Datenschutzgesetzes vom 28. September 2000 3) sowie § 1
 des Kantonsratsbeschlusses betreffend Änderung der namentlichen Nennung der Direktionen und der Ämter in den Gesetzessammlungen durch die
 neutralen Bezeichnungen «zuständige Direktion» und «zuständiges Amt»
 vom 22. Februar 20184),
@@ -219,8 +219,7 @@ Amt für Informatik und Organisation (AIO);
 5.
 Steuerverwaltung (STV).
 2
-Administrativ zugeordnet ist der Finanzdirektion die Finanzkontrolle
-(FIKO).
+Administrativ zugeordnet ist der Finanzdirektion die Finanzkontrolle (FIKO).
 § 10
 Staatskanzlei (SKA)
 1
@@ -235,8 +234,7 @@ Administrativ zugeordnet sind der Staatskanzlei:
 Datenschutzstelle (DATS);
 2.
 Ombudsstelle (OMB);
-3.
-Kommunikationsstelle des Regierungsrats (KOMM).
+3. * …
 
 4
 
@@ -247,26 +245,31 @@ Beschluss
 02.10.2018
 20.10.2020
 01.12.2020
+12.01.2021
 
 Inkrafttreten
 01.01.2019
 24.10.2020
 05.12.2020
+01.02.2021
 
 Element
 Erlass
 § 7 Abs. 2, 2.
 § 8 Abs. 1, 5.
+§ 10 Abs. 2, 3.
 
 Änderung
 Erstfassung
 geändert
 geändert
+aufgehoben
 
 GS Fundstelle
 GS 2018/060
 GS 2020/059
 GS 2020/081
+GS 2021/003
 
 5
 
@@ -277,6 +280,7 @@ Element
 Erlass
 § 7 Abs. 2, 2.
 § 8 Abs. 1, 5.
+§ 10 Abs. 2, 3.
 
 6
 
@@ -284,18 +288,22 @@ Beschluss
 02.10.2018
 20.10.2020
 01.12.2020
+12.01.2021
 
 Inkrafttreten
 01.01.2019
 24.10.2020
 05.12.2020
+01.02.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
+aufgehoben
 
 GS Fundstelle
 GS 2018/060
 GS 2020/059
 GS 2020/081
+GS 2021/003
