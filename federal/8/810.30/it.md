@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/617"
 title: "Legge federale del 30 settembre 2011 concernente la ricerca sull'essere umano (Legge sulla ricerca umana, LRUm)"
 short: "LRUm"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2013-617-20200101-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2013-617-20210201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente la ricerca sull’essere umano
 
 (Legge sulla ricerca umana, LRUm)
 
-del 30 settembre 2011 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 30 settembre 2011 (Stato 1° febbraio 2021) (Stato 1° febbraio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -110,9 +110,11 @@ La ricerca sull’essere umano può essere condotta soltanto se affronta una que
 
 <sup>2</sup> La persona interessata ha il diritto di consultare i dati personali che la concernono.
 
-###### Art. 9 Divieto di commercializzazione
+###### Art. 9[^4] Divieto di commercializzazione
 
-Il corpo umano o sue parti non possono essere alienati o acquistati in quanto tali a scopo di ricerca dietro compenso o altri vantaggi materiali.
+<sup>1</sup> È vietato offrire, concedere, richiedere o accettare un compenso o un altro vantaggio materiale per il corpo umano o sue parti in quanto tali.
+
+<sup>2</sup> È altresì vietato utilizzare il corpo umano o sue parti, se sono stati oggetto di un atto illecito secondo il capoverso 1.
 
 ###### Art. 10 Requisiti di carattere scientifico
 
@@ -205,9 +207,9 @@ A titolo eccezionale, la persona interessata può essere informata in modo parzi
 
 <sup>1</sup> Chi promuove un progetto di ricerca con persone è responsabile dei danni subiti dalle stesse in relazione con il progetto. Il Consiglio federale può prevedere deroghe alla responsabilità civile.
 
-<sup>2</sup> Le pretese di risarcimento si prescrivono secondo l’articolo 60 del Codice delle obbligazioni[^4]. Il Consiglio federale può prevedere un termine più lungo per singoli campi di ricerca.[^5]
+<sup>2</sup> Le pretese di risarcimento si prescrivono secondo l’articolo 60 del Codice delle obbligazioni[^5]. Il Consiglio federale può prevedere un termine più lungo per singoli campi di ricerca.[^6]
 
-<sup>3</sup> Per il rimanente si applicano le disposizioni del Codice delle obbligazioni[^6] sugli atti illeciti; per quanto riguarda l’esercizio di una funzione ufficiale, si applica la legge del 14 marzo 1958[^7] sulla responsabilità o il diritto cantonale sulla responsabilità.
+<sup>3</sup> Per il rimanente si applicano le disposizioni del Codice delle obbligazioni[^7] sugli atti illeciti; per quanto riguarda l’esercizio di una funzione ufficiale, si applica la legge del 14 marzo 1958[^8] sulla responsabilità o il diritto cantonale sulla responsabilità.
 
 ###### Art. 20 Garanzia
 
@@ -400,7 +402,7 @@ Il Consiglio federale disciplina i requisiti per una anonimizzazione e una codif
 
 <sup>2</sup> Se non vi è un consenso o un rifiuto documentato della persona deceduta, il suo corpo o parti del medesimo possono essere utilizzati a scopo di ricerca se gli stretti congiunti o una persona di fiducia che la persona deceduta aveva designato quando era ancora in vita vi acconsentono.
 
-<sup>3</sup> Il consenso degli stretti congiunti o della persona di fiducia è retto dall’articolo 8 della legge dell’8 ottobre 2004[^8] sui trapianti.
+<sup>3</sup> Il consenso degli stretti congiunti o della persona di fiducia è retto dall’articolo 8 della legge dell’8 ottobre 2004[^9] sui trapianti.
 
 <sup>4</sup> La ricerca su una persona deceduta da oltre 70 anni può essere condotta senza il consenso di cui al capoverso 2. Non può essere condotta se gli stretti congiunti vi si oppongono.
 
@@ -447,7 +449,7 @@ Il materiale biologico o i dati sanitari personali prelevati, raccolti o riutili
 
 <sup>1</sup> Il materiale biologico o i dati genetici possono essere esportati all’estero a scopo di ricerca se la persona interessata vi ha acconsentito dopo essere stata sufficientemente informata. Al consenso si applicano per analogia gli articoli 16, 22–24 e 32.
 
-<sup>2</sup> I dati sanitari personali non genetici possono essere comunicati all’estero a scopo di ricerca se sono adempiute le condizioni di cui all’articolo 6 della legge federale del 19 giugno 1992[^9] sulla protezione dei dati.
+<sup>2</sup> I dati sanitari personali non genetici possono essere comunicati all’estero a scopo di ricerca se sono adempiute le condizioni di cui all’articolo 6 della legge federale del 19 giugno 1992[^10] sulla protezione dei dati.
 
 ###### Art. 43 Conservazione
 
@@ -642,11 +644,12 @@ Dati confidenziali possono essere comunicati ad autorità e istituzioni estere e
 
 <sup>1</sup>
 
-Sempre che non si tratti di un reato più grave secondo il Codice penale[^10], è punito con una pena detentiva fino a tre anni o una pena pecuniaria chiunque intenzionalmente:
+Sempre che non si tratti di un reato più grave secondo il Codice penale[^11], è punito con una pena detentiva fino a tre anni o una pena pecuniaria chiunque intenzionalmente:
 
 - a. conduce un progetto di ricerca senza l’autorizzazione di una commissione d’etica o in violazione di un protocollo di ricerca autorizzato (art. 45) mettendo a rischio la salute delle persone che vi partecipano;
 - b. conduce un progetto di ricerca secondo i capitoli 2, 3, 5 o 6 senza il consenso prescritto dalla presente legge (art. 16, 17, 18 cpv. 3, 22 cpv. 1, 3 lett. a e 4, art. 23, 24, 26, 28, 30, 36 cpv. 1 e 2, 39 cpv. 1 e 40);
-- c. aliena o acquista un corpo umano o sue parti dietro compenso o un altro vantaggio materiale (art. 9);
+- c.[^12] offre, concede, richiede o accetta un compenso o un altro vantaggio materiale per il corpo umano o sue parti in quanto tali;
+- c<sup>bis</sup>.[^13] utilizza il corpo umano o sue parti, se sono stati oggetto di un reato secondo la lettera c;
 - d. conduce un progetto di ricerca che si prefigge di modificare le caratteristiche dell’embrione o del feto che non siano correlate a una malattia (art. 25);
 - e. utilizza embrioni o feti provenienti da interruzioni di gravidanza e aborti spontanei per un progetto di ricerca prima che ne sia stato accertato il decesso (art. 39 cpv. 3 e 40 cpv. 2).
 
@@ -671,7 +674,9 @@ Sempre che non si tratti di un reato più grave secondo il Codice penale[^10], �
 
 <sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
 
-<sup>2</sup> Gli articoli 6 e 7 (infrazioni commesse nell’azienda), nonché 15 (falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^11] sul diritto penale amministrativo sono applicabili.
+<sup>2</sup> Gli articoli 6 e 7 (infrazioni commesse nell’azienda), nonché 15 (falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^14] sul diritto penale amministrativo sono applicabili.
+
+<sup>3</sup> Le autorità competenti comunicano all’UFSP tutte le sentenze pronunciate sulla base degli articoli 62 capoverso 1 lettere b–c<sup>bis</sup> o 63 capoverso 1 lettera c a seguito di un reato di cui è stato oggetto il corpo umano o sue parti.[^15]
 
 # Capitolo 12: Disposizioni finali
 
@@ -708,7 +713,7 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2014[^12]
+Data dell’entrata in vigore: 1° gennaio 2014[^16]
 
 Allegato
 
@@ -716,18 +721,24 @@ Allegato
 
 # Modifica del diritto vigente
 
-…[^13]
+Le leggi federali qui appresso sono modificate come segue:
+
+...[^17]
 
 [^1]: RS 101
 [^2]: FF 2009 6979
 [^3]: RS 810.31
-[^4]: RS 220
-[^5]: Nuovo testo giusta il n. 17 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^6]: RS 220
-[^7]: RS 170.32
-[^8]: RS 810.21
-[^9]: RS 235.1
-[^10]: RS 311.0
-[^11]: RS 313.0
-[^12]: DCF del 20 set. 2013.
-[^13]: Le mod. possono essere consultate alla RU 2013 3215.
+[^4]: Nuovo testo giusta l’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^5]: RS 220
+[^6]: Nuovo testo giusta l’all. n. 17 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^7]: RS 220
+[^8]: RS 170.32
+[^9]: RS 810.21
+[^10]: RS 235.1
+[^11]: RS 311.0
+[^12]: Nuovo testo giusta l’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^13]: Introdotta dall’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^14]: RS 313.0
+[^15]: Introdotto dall’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^16]: DCF del 20 set. 2013.
+[^17]: Le mod. possono essere consultate alla RU 2013 3215.

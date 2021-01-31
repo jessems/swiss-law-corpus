@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/617"
 title: "Loi fédérale du 30 septembre 2011 relative à la recherche sur l'être humain (Loi relative à la recherche sur l'être humain, LRH)"
 short: "LRH"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-617-20200101-fr-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2013-617-20210201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*relative à la recherche sur l’être humain
 
 (Loi relative à la recherche sur l’être humain, LRH)
 
-du 30 septembre 2011 (Etat le 1<sup>er</sup> janvier 2020)
+du 30 septembre 2011 (Etat le 1<sup>er</sup> février 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -109,9 +109,11 @@ La recherche sur l’être humain peut être pratiquée uniquement si la problé
 
 <sup>2</sup> La personne concernée a le droit de consulter toutes les données collectées la concernant.
 
-###### Art. 9 Interdiction de commercialiser
+###### Art. 9[^4] Interdiction de commercialiser
 
-Le corps humain et les parties du corps humain ne peuvent être ni cédés ni acquis en tant que tels à des fins de recherche contre une rémunération ou d’autres avantages matériels.
+<sup>1</sup> Il est interdit de proposer, d’octroyer, d’exiger ou d’accepter une rémunération ou d’autres avantages matériels pour un corps humain ou des parties du corps humain en tant que tels.
+
+<sup>2</sup> Il est également interdit d’utiliser le corps humain ou des parties du corps humain si ces derniers ont fait l’objet d’un des actes illicites visés à l’al. 1.
 
 ###### Art. 10 Exigences scientifiques
 
@@ -204,9 +206,9 @@ Exceptionnellement, la personne concernée peut être informée de manière part
 
 <sup>1</sup> Quiconque initie un projet de recherche sur des personnes répond des dommages que celles-ci subissent en relation avec le projet. Le Conseil fédéral peut fixer des exceptions à la responsabilité civile.
 
-<sup>2</sup> Le droit à la réparation des dommages se prescrit selon l’art. 60 du code des obligations[^4]. Le Conseil fédéral peut fixer un délai supérieur pour certains domaines de la recherche.[^5]
+<sup>2</sup> Le droit à la réparation des dommages se prescrit selon l’art. 60 du code des obligations[^5]. Le Conseil fédéral peut fixer un délai supérieur pour certains domaines de la recherche.[^6]
 
-<sup>3</sup> Au surplus, les dispositions du code des obligations[^6] relatives aux actes illicites sont applicables; l’exercice d’une fonction officielle est régi par la loi du 14 mars 1958 sur la responsabilité[^7] ou par les dispositions du droit cantonal relatives à la responsabilité des collectivités publiques.
+<sup>3</sup> Au surplus, les dispositions du code des obligations[^7] relatives aux actes illicites sont applicables; l’exercice d’une fonction officielle est régi par la loi du 14 mars 1958 sur la responsabilité[^8] ou par les dispositions du droit cantonal relatives à la responsabilité des collectivités publiques.
 
 ###### Art. 20 Garantie
 
@@ -399,7 +401,7 @@ Le Conseil fédéral précise les exigences auxquelles doivent répondre l’ano
 
 <sup>2</sup> En l’absence de document attestant le consentement ou le refus de la personne décédée, le corps ou des parties de celui-ci peuvent être utilisés à des fins de recherche avec le consentement des proches ou d’une personne de confiance désignée, de son vivant, par la personne décédée.
 
-<sup>3</sup> Le consentement donné par les proches ou la personne de confiance est régi par l’art. 8 de la loi du 8 octobre 2004 sur la transplantation[^8].
+<sup>3</sup> Le consentement donné par les proches ou la personne de confiance est régi par l’art. 8 de la loi du 8 octobre 2004 sur la transplantation[^9].
 
 <sup>4</sup> La recherche sur le corps d’une personne décédée plus de 70 ans auparavant peut être pratiquée sans le consentement visé à l’al. 2. Cependant, elle ne peut pas être pratiquée si des proches manifestent leur désaccord.
 
@@ -446,7 +448,7 @@ Le matériel biologique prélevé ou réutilisé et les données personnelles li
 
 <sup>1</sup> Le matériel biologique et les données génétiques ne peuvent être exportés à des fins de recherche qu’avec le consentement éclairé de la personne concernée. Les art. 16, 22 à 24 et 32 s’appliquent par analogie au consentement.
 
-<sup>2</sup> Les données personnelles non génétiques liées à la santé ne peuvent être communiquées à l’étranger à des fins de recherche que si les conditions visées à l’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données[^9] sont remplies.
+<sup>2</sup> Les données personnelles non génétiques liées à la santé ne peuvent être communiquées à l’étranger à des fins de recherche que si les conditions visées à l’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données[^10] sont remplies.
 
 ###### Art. 43 Conservation
 
@@ -641,11 +643,12 @@ Les données confidentielles ne peuvent être transmises à des autorités et à
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, à moins qu’il n’ait commis une infraction plus grave au sens du code pénal[^10], quiconque, intentionnellement:
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, à moins qu’il n’ait commis une infraction plus grave au sens du code pénal[^11], quiconque, intentionnellement:
 
 - a. réalise un projet de recherche sans détenir l’autorisation d’une commission d’éthique ou en s’écartant du protocole autorisé (art. 45), mettant ainsi en danger la santé des personnes y participant;
 - b. réalise un projet de recherche conformément aux chap. 2, 3, 5 ou 6 sans disposer du consentement requis par la présente loi (art. 16, 17, 18, al. 3, 22, al. 1, 3, let. a, et 4, art. 23, 24, 26, 28, 30, 36, al. 1 et 2, 39, al. 1, et 40);
-- c. cède ou acquiert contre rémunération ou en échange d’autres avantages matériels un corps humain ou des parties de corps humain (art. 9);
+- c.[^12] propose, octroie, exige ou accepte une rémunération ou d’autres avantages matériels pour un corps humain ou des parties du corps humain en tant que tels;
+- c<sup>bis</sup>.[^13] utilise le corps humain ou des parties du corps humain si ces derniers ont fait l’objet d’une des infractions visées à la let. c;
 - d. réalise un projet de recherche qui a pour but de modifier les caractéristiques d’un embryon ou d’un fœtus sans rapport avec une maladie (art. 25);
 - e. utilise dans un projet de recherche un embryon ou un fœtus issu d’une interruption de grossesse ou d’un avortement spontané avant que le décès ne soit constaté (art. 39, al. 3, et 40, al. 2).
 
@@ -670,7 +673,9 @@ Est puni d’une amende quiconque, intentionnellement ou par négligence:
 
 <sup>1</sup> La poursuite et le jugement des infractions incombent aux cantons.
 
-<sup>2</sup> Les art. 6 et 7 (infraction commise dans une entreprise) et 15 (faux dans les titres, obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^11] sont applicables.
+<sup>2</sup> Les art. 6 et 7 (infraction commise dans une entreprise) et 15 (faux dans les titres, obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^14] sont applicables.
+
+<sup>3</sup> Les autorités compétentes signalent à l’OFSP tout jugement rendu en vertu des art. 62, al. 1, let. b à c<sup>bis</sup>, ou 63, al. 1, let. c, en raison d’un acte punissable dont le corps humain ou les parties du corps humain ont fait l’objet.[^15]
 
 # Chapitre 12 Dispositions finales
 
@@ -707,7 +712,7 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2014[^12]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2014[^16]
 
 Annexe
 
@@ -717,18 +722,22 @@ Annexe
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^13]
+…[^17]
 
 [^1]: RS 101
 [^2]: FF 2009 7259
 [^3]: RS 810.31
-[^4]: RS 220
-[^5]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^6]: RS 220
-[^7]: RS 170.32
-[^8]: RS 810.21
-[^9]: RS 235.1
-[^10]: RS 311.0
-[^11]: RS 313.0
-[^12]: ACF du 20 sept. 2013
-[^13]: Les mod. peuvent être consultées au RO 2013 3215.
+[^4]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^5]: RS 220
+[^6]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^7]: RS 220
+[^8]: RS 170.32
+[^9]: RS 810.21
+[^10]: RS 235.1
+[^11]: RS 311.0
+[^12]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^13]: Introduite par l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^14]: RS 313.0
+[^15]: Introduit par l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^16]: ACF du 20 sept. 2013
+[^17]: Les mod. peuvent être consultées au RO 2013 3215.
