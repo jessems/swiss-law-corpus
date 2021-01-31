@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Medizinalberufeverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/3704/show_as_json"
+version: "2021-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/3712/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Medizinalberufeverordnung \*
 
 (MbV)
 
-vom 28.04.2009 (Stand 01.01.2021)
+vom 28.04.2009 (Stand 01.02.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -162,7 +162,7 @@ Ausserdem ist die Praxis- oder Betriebsadresse anzugeben.
 - d. unter Einhaltung der Vorschriften der Chemikaliengesetzgebung mit Chemikalien umzugehen,
 - e. Blutentnahmen kapillar sowie klinisch-chemische und mikroskopische Untersuchungen durchzuführen, sofern ihre Fachkenntnisse sie dazu befähigen.
 
-<sup>1<sup>bis</sup></sup> Apothekerinnen und Apotheker, die über den Fähigkeitsausweis FPH «Impfen und Blutentnahme» verfügen und die damit verbundene Fortbildung nachweisen können, dürfen ohne ärztliche Verschreibung Personen über 16 Jahre, die kein besonderes Impfrisiko aufweisen, gemäss dem aktuellen schweizerischen Impfplan impfen. Folgeimpfungen dürfen mit Ausnahme der Impfungen gegen Grippe und gegen Frühsommer-Meningoenzephalitis (FSME) nur vorgenommen werden, wenn die erste Impfung durch einen Arzt oder eine Ärztin erfolgt ist. Die Impfungen sind in einer dafür geeigneten Räumlichkeit einer Apotheke durchzuführen, welche über eine Notfallausrüstung verfügt. \*
+<sup>1<sup>bis</sup></sup> Apothekerinnen und Apotheker, die über den Fähigkeitsausweis FPH «Impfen und Blutentnahme» verfügen und die damit verbundene Fortbildung nachweisen können, dürfen ohne ärztliche Verschreibung Personen über 16 Jahre, die kein besonderes Impfrisiko aufweisen, gemäss dem aktuellen schweizerischen Impfplan sowie gegen Covid-19 impfen. Folgeimpfungen dürfen mit Ausnahme der Impfungen gegen Grippe, Covid-19 und gegen Frühsommer-Meningoenzephalitis (FSME) nur vorgenommen werden, wenn die erste Impfung durch einen Arzt oder eine Ärztin erfolgt ist. Die Impfungen sind in einer dafür geeigneten Räumlichkeit durchzuführen, welche über eine Notfallausrüstung verfügt. \*
 
 <sup>2</sup> Apothekerinnen oder Apothekern, die eine Spitalapotheke leiten, ist der freie Publikumsverkauf untersagt. Im Übrigen haben sie die Befugnisse gemäss Absatz 1.
 
@@ -346,6 +346,7 @@ G 2009 89
 | § 13 Abs. 2, b. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 13 Abs. 3 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 14 Abs. 1<sup>bis</sup> | 11.04.2017 | 01.05.2017 | eingefügt | G 2017-054 |
+| § 14 Abs. 1<sup>bis</sup> | 19.01.2021 | 01.02.2021 | geändert | G 2021-010 |
 | § 16 | 23.02.2016 | 01.04.2016 | Titel geändert | G 2016 12 |
 | § 16 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 16 Abs. 1 | 03.03.2020 | 01.04.2020 | geändert | G 2020-015 |
@@ -464,6 +465,7 @@ G 2009 89
 | 05.01.2021 | 01.01.2021 | § 19 Abs. 1 | aufgehoben | G 2021-005 |
 | 05.01.2021 | 01.01.2021 | § 19 Abs. 2 | geändert | G 2021-005 |
 | 05.01.2021 | 01.01.2021 | § 20 Abs. 1 | geändert | G 2021-005 |
+| 19.01.2021 | 01.02.2021 | § 14 Abs. 1<sup>bis</sup> | geändert | G 2021-010 |
 
 [^1]: SRL Nr. 800
 [^2]: SRL Nr. 830 (G 2009 113)
