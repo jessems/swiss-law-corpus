@@ -4,45 +4,42 @@ sr: "817.026.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/605"
 title: "Ordinanza dell'USAV del 14 settembre 2015 sulla gomma di guar originaria o proveniente dall'India"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/605/20151001/it/xml/fedlex-data-admin-ch-eli-cc-2015-605-20151001-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/605/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2015-605-20210201-it-xml-5.xml"
 format: "akn"
 ---
 
 817.026.1
 
-Ordinanza dell’USAV <br>sulla gomma di guar originaria o <br>proveniente dall’India
+Ordinanza dell’USAV <br>sull’importazione di gomma di guar originaria o proveniente dall’India[^1]
 
-del 14 settembre 2015 (Stato 1° ottobre 2015)
+del 14 settembre 2015 (Stato 1° febbraio 2021)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
-visto l’articolo 68 capoverso 1 dell’ordinanza del 23 novembre 2005[^1] sulle <br>derrate alimentari e gli oggetti d’uso,
+visto l’articolo 86 capoverso 2 dell’ordinanza del 16 dicembre 2016[^2] sulle derrate alimentari e gli oggetti d’uso,[^3]
 
 ordina:
 
-###### Art. 1 Oggetto
+###### Art. 1[^4] Oggetto
 
-La presente ordinanza si applica all’importazione dei prodotti seguenti:
-
-- a. gomma di guar, cui è attribuito il numero di tariffa doganale[^2] 1302 32 90, originaria o proveniente dall’India e destinata al consumo umano;
-- b. derrate alimentari composte, in particolare preparati di additivi alimentari, contenenti almeno il 20 per cento di gomma di guar di cui alla lettera a.
+La presente ordinanza disciplina l’importazione di gomma di guar, cui è attribuito il numero di tariffa doganale[^5] 1302 32 90, originaria o proveniente dall’India e destinata al consumo umano.
 
 ###### Art. 2 Certificato (certificato sanitario) concernente il tenore massimo di pentaclorofenolo
 
-<sup>1</sup> Un prodotto di cui all’articolo 1 può essere importato in Svizzera soltanto se è corredato da un certificato secondo l’allegato al regolamento di esecuzione (UE) 2015/175[^3] che attesta che il prodotto non contiene più di 0,01 mg/kg di pentaclorofenolo (PCP).
+<sup>1</sup> La gomma di guar di cui all’articolo 1 può essere importata in Svizzera soltanto se è corredata da un certificato secondo l’allegato IV del regolamento di esecuzione (UE) 2019/1793[^6], che attesta che la gomma non contiene più di 0,01 mg/kg di pentaclorofenolo (PCP).[^7]
 
 <sup>2</sup> Il certificato deve essere redatto in tedesco, francese, italiano o inglese.
 
 <sup>3</sup> Il certificato deve essere firmato da un rappresentante autorizzato del ministero indiano del commercio e dell’industria o se il Paese d’origine è diverso dal Paese di spedizione da un rappresentante autorizzato del Paese di spedizione.
 
-<sup>4</sup> La validità del certificato è limitata a quattro mesi a decorrere dalla data di emissione.
+<sup>4</sup> La validità del certificato è limitata a quattro mesi a decorrere dalla data di emissione, tuttavia al massimo a sei mesi a decorrere dalla data dei risultati delle analisi di laboratorio.[^8]
 
 ###### Art. 3 Rapporto d’analisi concernente la prova del tenore di PCP
 
 <sup>1</sup> Il tenore di PCP deve essere comprovato da un rapporto d’analisi da allegare al certificato.
 
-<sup>2</sup> Il rapporto deve essere redatto da un laboratorio accreditato secondo la norma EN ISO/IEC 17025[^4] per l’analisi del PCP nelle derrate alimentari.
+<sup>2</sup> Il rapporto deve essere redatto da un laboratorio accreditato secondo la norma EN ISO/IEC 17025[^9] per l’analisi del PCP nelle derrate alimentari.
 
 <sup>3</sup>
 
@@ -54,25 +51,21 @@ Insieme al risultato dell’analisi devono essere indicati:
 
 ###### Art. 4 Metodi di campionamento e di analisi
 
-<sup>1</sup> Il campionamento è effettuato dalla competente autorità di controllo indiana conformemente alle disposizioni della direttiva 2002/63/CE[^5].
+<sup>1</sup> Il campionamento è effettuato dalla competente autorità di controllo indiana conformemente alle disposizioni della direttiva 2002/63/CE[^10].
 
 <sup>2</sup> L’estrazione ai fini dell’analisi è effettuata mediante un solvente acidificato.
 
-<sup>3</sup> L’analisi è eseguita conformemente alla versione modificata del metodo QuEChERS[^6]. Se è impiegato un altro metodo, va fornita la prova che questo è altrettanto affidabile.
+<sup>3</sup> L’analisi è eseguita conformemente alla versione modificata del metodo QuEChERS[^11]. Se è impiegato un altro metodo, va fornita la prova che questo è altrettanto affidabile.
 
 ###### Art. 5 Codificazione della partita
 
-<sup>1</sup> Ogni partita di un prodotto di cui all’articolo 1 deve essere identificata mediante un codice.
+<sup>1</sup> Ogni partita di gomma di guar di cui all’articolo 1 deve essere identificata mediante un codice.[^12]
 
 <sup>2</sup> Questo codice deve essere riportato anche sul certificato e sul rapporto d’analisi.
 
 <sup>3</sup> Ogni singola confezione o altra forma d’imballaggio della partita è identificata da questo codice.
 
-###### Art. 6 Notifica preventiva agli uffici doganali
-
-<sup>1</sup> Le partite contenenti prodotti di cui all’articolo 1 devono essere notificate preventivamente all’ufficio doganale interessato[^7].
-
-<sup>2</sup> Nella notifica sono indicate la data e l’ora previste dell’arrivo della partita.
+###### Art. 6[^13]
 
 ###### Art. 7 Attività di controllo nell’ambito dell’importazione
 
@@ -98,10 +91,22 @@ I controlli ufficiali eseguiti nell’ambito dell’importazione comprendono:
 
 La presente ordinanza entra in vigore il 1° ottobre 2015.
 
-[^1]: [RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041 n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all. n. 5. RU 2017 283 art. 94 cpv. 1]. Vedo l’O del 16 dic. 2016 (RS 817.02).
-[^2]: www.tares.ch
-[^3]: Regolamento di esecuzione (UE) 2015/175 della Commissione, del 5 febbraio 2015, che stabilisce condizioni particolari applicabili all’importazione di gomma di guar originaria o proveniente dall’India a causa del rischio di contaminazione da pentaclorofenolo e diossine, GU L 30 del 6.2.2015, pag. 10.
-[^4]: Il testo di tali norme può essere consultato gratuitamente presso l’Ufficio federale della sicurezza alimentare e di veterinaria, 3003 Berna od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^5]: Direttiva 2002/63/CE della Commissione, dell’11 luglio 2002, che stabilisce metodi comunitari di campionamento ai fini del controllo ufficiale dei residui di antiparassitari sui e nei prodotti alimentari di origine vegetale e animale e che abroga la direttiva 79/700/CEE, GU L 187 del 16.7.2002, pag. 30.
-[^6]: www.crl-pesticides.eu/library/docs/srm/QuechersForGuarGum.pdf
-[^7]: www.ezv.admin.ch/kontakt/01972/index.html?lang=it
+# Disposizione transitoria della modifica del 21 dicembre 2020[^14]
+
+I prodotti di cui all’articolo 1 dellʼordinanza dellʼUSAV sulla gomma di guar originaria o proveniente dall’India nella versione del 14 settembre 2015[^15] corredati da un certificato valido secondo il diritto anteriore possono essere importati fino al 31 gennaio 2022.
+
+[^1]: Nuovo testo giusta il n. I dell’O dell’USAV del 21 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 42). Vedi anche la disp trans. alla fine del testo.
+[^2]: RS 817.02
+[^3]: Nuovo testo giusta il n. I dell’O dell’USAV del 21 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 42).
+[^4]: Nuovo testo giusta il n. I dell’O dell’USAV del 21 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 42).
+[^5]: www.tares.ch
+[^6]: Regolamento di esecuzione (UE) 2019/1793 della Commissione, del 22 ottobre 2019, relativo all’incremento temporaneo dei controlli ufficiali e delle misure di emergenza che disciplinano l’ingresso nell’Unione di determinate merci provenienti da alcuni paesi terzi, e che attua i regolamenti (UE) 2017/625 e (CE) n. 178/2002 del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 669/2009, (UE) n. 884/2014, (UE) 2015/175, (UE) 2017/186 e (UE) 2018/1660 della Commissione, GU L 277 del 29.10.2019, pag. 89.
+[^7]: Nuovo testo giusta il n. I dell’O dell’USAV del 21 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 42).
+[^8]: Nuovo testo giusta il n. I dell’O dell’USAV del 21 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 42).
+[^9]: Il testo di tali norme può essere consultato gratuitamente presso l’Ufficio federale della sicurezza alimentare e di veterinaria, 3003 Berna od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^10]: Direttiva 2002/63/CE della Commissione, dell’11 luglio 2002, che stabilisce metodi comunitari di campionamento ai fini del controllo ufficiale dei residui di antiparassitari sui e nei prodotti alimentari di origine vegetale e animale e che abroga la direttiva 79/700/CEE, GU L 187 del 16.7.2002, pag. 30.
+[^11]: www.crl-pesticides.eu/library/docs/srm/QuechersForGuarGum.pdf
+[^12]: Nuovo testo giusta il n. I dell’O dell’USAV del 21 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 42).
+[^13]: Abrogato dal n. I dell’O dell’USAV del 21 dic. 2020, con effetto dal 1° feb. 2021 (RU 2021 42).
+[^14]: RU 2021 42
+[^15]: RU 2015 3621
