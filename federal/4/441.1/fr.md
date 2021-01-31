@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/821"
 title: "Loi fédérale du 5 octobre 2007 sur les langues nationales et la compréhension entre les communautés linguistiques (Loi sur les langues, LLC)"
 short: "LLC"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-821-20170101-fr-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2009-821-20210201-fr-xml-11.xml"
 format: "akn"
 ---
 
 441.1
 
-Loi fédérale<br>sur les langues nationales et la compréhension<br>entre les communautés linguistiques**<sup>[^1]∗</sup>**
+Loi fédérale<br>sur les langues nationales et la compréhension<br>entre les communautés linguistiques<sup>[^1]</sup>
 
 (Loi sur les langues, LLC)
 
-du 5 octobre 2007 (Etat le 1<sup>er</sup> janvier 2017)
+du 5 octobre 2007 (État le 1<sup>er</sup> février 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 4, 18 et 70 de la Constitution[^2],<br>vu le rapport de la Commission de la science, de l’éducation et de la culture <br>du Conseil national du 15 septembre 2006[^3],<br>vu l’avis du Conseil fédéral du 18 octobre 2006[^4],
+vu les art. 4, 18 et 70 de la Constitution[^2], <br>vu le rapport de la Commission de la science, de l’éducation et de la culture <br>du Conseil national du 15 septembre 2006[^3], <br>vu l’avis du Conseil fédéral du 18 octobre 2006[^4],
 
 arrête:
 
@@ -51,7 +51,7 @@ Par la présente loi, la Confédération vise:
 Dans l’accomplissement de ses tâches, la Confédération respecte en particulier les principes suivants:
 
 - a. elle veille à accorder un traitement identique aux quatre langues nationales;
-- b. elle garantit la liberté de la langue dans tous les domaines de l’activité de l’Etat et veille à sa mise en œuvre;
+- b. elle garantit la liberté de la langue dans tous les domaines de l’activité de l’État et veille à sa mise en œuvre;
 - c. elle tient compte de la répartition territoriale traditionnelle des langues;
 - d. elle encourage la compréhension entre les communautés linguistiques.
 
@@ -124,7 +124,7 @@ Dans la mesure où les objectifs fixés dans la présente loi l’exigent, le Co
 
 ###### Art. 11 Publications en romanche
 
-Les textes d’une importance particulière ainsi que la documentation sur les votations et les élections fédérales sont également publiés en romanche. La Chancellerie fédérale désigne ces textes, après avoir consulté la Chancellerie d’Etat du canton des Grisons et les services fédéraux concernés.
+Les textes d’une importance particulière ainsi que la documentation sur les votations et les élections fédérales sont également publiés en romanche. La Chancellerie fédérale désigne ces textes, après avoir consulté la Chancellerie d’État du canton des Grisons et les services fédéraux concernés.
 
 ###### Art. 12 Avis à la population, inscriptions officielles, pièces d’identité
 
@@ -152,7 +152,7 @@ Les autorités fédérales se présentent au public dans les quatre langues offi
 
 # Section 3 Promotion de la compréhension et des échanges entre les communautés linguistiques
 
-###### Art. 14 Echanges scolaires
+###### Art. 14 Échanges scolaires
 
 <sup>1</sup> La Confédération et les cantons encouragent les échanges d’élèves et d’enseignants à tous les niveaux scolaires.
 
@@ -241,11 +241,13 @@ La Confédération accorde, dans le cadre des crédits alloués, des aides finan
 
 Une mesure ne peut faire l’objet de plusieurs aides financières prévues par la présente loi.
 
-###### Art. 25 Rapport et évaluation
+###### Art. 25 Rapport, évaluation et statistique[^10]
 
 <sup>1</sup> Les cantons, les organisations et les institutions informent périodiquement la Confédération de l’affectation des aides financières.
 
 <sup>2</sup> La Confédération vérifie à intervalles réguliers l’opportunité et l’efficacité des aides financières et en évalue l’impact.
+
+<sup>3</sup> Elle établit, avec la participation des cantons, une statistique sur les échanges scolaires visés à l’art. 14. Les cantons mettent à la disposition de la Confédération les données standardisées nécessaires.[^11]
 
 # Section 7 Dispositions finales
 
@@ -259,7 +261,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur[^10]: 1<sup>er</sup> janvier 2010
+Date de l’entrée en vigueur[^12]: 1<sup>er</sup> janvier 2010
 
 Ch. I de l’annexe: en même temps que l'ordonnance sur les langues
 
@@ -271,13 +273,13 @@ Annexe
 
 I
 
-La loi fédérale du 6 octobre 1995 sur les aides financières pour la sauvegarde et la promotion des langues et des cultures romanche et italienne[^11] est abrogée.
+La loi fédérale du 6 octobre 1995 sur les aides financières pour la sauvegarde et la promotion des langues et des cultures romanche et italienne[^13] est abrogée.
 
 II
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-...[^12]
+...[^14]
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -288,6 +290,8 @@ Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 [^7]: RS 170.512
 [^8]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 [^9]: RS 170.512
-[^10]: ACF du 4 déc. 2009
-[^11]: [RO 1996 2280 2514]
-[^12]: Les mod. peuvent être consultées au RO 2009 6605.
+[^10]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 48; FF 2020 3037).
+[^11]: Introduit par le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 48; FF 2020 3037).
+[^12]: ACF du 4 déc. 2009
+[^13]: [RO 1996 2280 2514]
+[^14]: Les mod. peuvent être consultées au RO 2009 6605.

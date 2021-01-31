@@ -5,28 +5,28 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/821"
 title: "Federal Act of 5 October 2007 on the National Languages and Understanding between the Linguistic Communities (Languages Act, LangA)"
 short: "LangA"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20170101/en/xml/fedlex-data-admin-ch-eli-cc-2009-821-20170101-en-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20210201/en/xml/fedlex-data-admin-ch-eli-cc-2009-821-20210201-en-xml-11.xml"
 format: "akn"
 ---
 
 441.1
 
-English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only, has no legal force and may not be relied on in legal proceedings.
 
 Federal Act *<br>*on the National Languages and <br>Understanding between the Linguistic Communities
 
 (Languages Act, LangA)
 
-of 5 October 2007 (Status as 1 January 2017)
+of 5 October 2007 (Status as 1 February 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
-based on Articles 4, 18 and 70 of the Federal Constitution[^1], <br>having considered the report of the National Council Science, Education and <br>Culture Committee dated 15 September 2006[^2] <br>and the report of the Federal Council dated 18 October 2006[^3],
+based on Articles 4, 18 and 70 of the Federal Constitution[^1], <br>having considered the report of the National Council Science, Education and Culture Committee dated 15 September 2006[^2] <br>and the report of the Federal Council dated 18 October 2006[^3],
 
 decrees:
 
-# Section 1: General Provisions
+# Section 1 General Provisions
 
 ###### Art. 1 Subject matter
 
@@ -52,14 +52,14 @@ By means of this Act, the Confederation intends:
 
 In fulfilling its tasks, the Confederation shall observe the following principles in particular:
 
-- a. it shall ensure that it treats the four national Swiss languages equally.
-- b. it shall guarantee and apply linguistic freedom in all its areas of activity.
-- c. it shall take account of the traditional linguistic composition of Switzerland's regions.
+- a. it shall ensure that it treats the four national Swiss languages equally;
+- b. it shall guarantee and apply linguistic freedom in all its areas of activity;
+- c. it shall take account of the traditional linguistic composition of Switzerland's regions;
 - d. it shall promote understanding between the linguistic communities.
 
 <sup>2</sup> It shall work with the cantons to fulfil its tasks relating to the policy on languages and understanding between the linguistic communities.
 
-# Section 2: Official Languages of the Confederation
+# Section 2 Official Languages of the Confederation
 
 ###### Art. 4 Scope of application
 
@@ -152,9 +152,9 @@ The federal authorities shall communicate with the public in the four official l
 
 <sup>3</sup> Exceptions under Article 14 paragraph 2 of the Publications Act of 18 June 2004[^8] and special provisions of federal legislation are reserved.
 
-# Section 3: Promoting Understanding and Exchange between <br>the Linguistic Communities
+# Section 3 Promoting Understanding and Exchange between the Linguistic Communities
 
-###### Art. 14 Exchange student schemes
+###### Art. 14 Student exchange schemes
 
 <sup>1</sup> The Confederation and the cantons shall encourage the exchange of school students and teachers at all school levels.
 
@@ -200,7 +200,7 @@ The Confederation may grant financial assistance to non-profit-making organisati
 
 <sup>3</sup> The Confederation and the cantons shall make their terminology databases available to each other free of charge.
 
-# Section 4: Support for Plurilingual Cantons
+# Section 4 Support for Plurilingual Cantons
 
 ###### Art. 21
 
@@ -215,7 +215,7 @@ Specific tasks are in particular:
 - a. establishing suitable conditions and aids for the plurilingual work in political authorities, the law enforcement and justice system, and administrative authorities;
 - b. encouraging plurilingualism among learners and teachers in the official languages of the canton at all academic levels.
 
-# Section 5: Preserving and Promoting the Romansh and Italian Languages and Cultures
+# Section 5 Preserving and Promoting the Romansh and Italian Languages and Cultures
 
 ###### Art. 22
 
@@ -231,7 +231,7 @@ Within the limits of the authorised credits, the Confederation shall grant the c
 
 <sup>3</sup> Federal financial assistance shall amount to a maximum of 75 per cent of the overall costs.
 
-# Section 6: Implementation and Evaluation
+# Section 6 Implementation and Evaluation
 
 ###### Art. 23 Granting of financial assistance
 
@@ -243,13 +243,15 @@ Within the limits of the authorised credits, the Confederation shall grant the c
 
 Multiple grants of financial assistance under this Act are not permitted.
 
-###### Art. 25 Reporting and evaluation
+###### Art. 25 Reporting, evaluation and statistics[^9]
 
 <sup>1</sup> The cantons, organisations and institutions shall submit regular reports to the Confederation on the use of financial assistance grants.
 
 <sup>2</sup> The Confederation shall regularly review the utility and effectiveness of the measures.
 
-# Section 7: Final Provisions
+<sup>3</sup> It shall with the assistance of the cantons compile statistics on student exchange schemes under Article 14. The cantons shall provide the Confederation with the required data in a standardised form.[^10]
+
+# Section 7 Final Provisions
 
 ###### Art. 26 Repeal and amendment of existing legislation
 
@@ -261,7 +263,7 @@ The repeal and amendment of the existing legislation are regulated in the Annex.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date:[^9] 1 January 2010 <br>Number I of the Annex comes into force at the same time as the Languages Ordinance.
+Commencement date:[^11] 1 January 2010 <br>Number I of the Annex comes into force at the same time as the Languages Ordinance.
 
 Annex
 
@@ -271,22 +273,24 @@ Annex
 
 I
 
-The Federal Act of 6 October 1995[^10] on Financial Assistance for the Preservation and Promotion of the Romansh and Italian Languages and Cultures is repealed.
+The Federal Act of 6 October 1995[^12] on Financial Assistance for the Preservation and Promotion of the Romansh and Italian Languages and Cultures is repealed.
 
 II
 
 The following federal acts are amended as follows:
 
-## …[^11]
+…[^13]
 
 [^1]: SR 101
 [^2]: BBl 2006 8977
 [^3]: BBl 2006 9047
 [^4]: SR 172.010
-[^5]: The amendment in accordance with the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017, relates only to the French and Italian versions of this text (AS 2016 689; BBl 2013 3729).
+[^5]: The amendment in accordance with the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017, relates to the French and Italian versions only (AS 2016 689; BBl 2013 3729).
 [^6]: SR 170.512
 [^7]: Amended by Annex No 5 of the FA of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^8]: SR 170.512
-[^9]: Federal Council Decree of 4 Dec. 2009 (AS 2009 6612)
-[^10]: AS 1996 2280 2514
-[^11]: The amendments may be consulted under AS 2009 6605
+[^9]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 48; BBl 2020 3131).
+[^10]: Inserted by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 48; BBl 2020 3131).
+[^11]: FCD of 4 Dec. 2009.
+[^12]: [AS 1996 2280 2514]
+[^13]: The amendments may be consulted under AS 2009 6605
