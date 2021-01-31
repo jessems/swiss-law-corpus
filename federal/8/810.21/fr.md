@@ -4,22 +4,22 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Loi fédérale du 8 octobre 2004 sur la transplantation d'organes, de tissus et de cellules (Loi sur la transplantation)"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-279-20200101-fr-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-279-20210201-fr-xml-10.xml"
 format: "akn"
 ---
 
 810.21
 
-Loi fédérale<br>sur la transplantation d’organes, de tissus et de cellules
+Loi fédérale<br>sur la transplantation d’organes, de tissus et de cellules[^1]*
 
 (Loi sur la transplantation)
 
-du 8 octobre 2004 (Etat le 1<sup>er</sup> janvier 2020)
+du 8 octobre 2004 (État le 1<sup>er</sup> février 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 119*a*, al. 1 et 2, de la Constitution[^1],<br>vu le message du Conseil fédéral du 12 septembre 2001[^2],
+vu l’art. 119*a*, al. 1 et 2, de la Constitution[^2],<br>vu le message du Conseil fédéral du 12 septembre 2001[^3],
 
 arrête:
 
@@ -55,7 +55,7 @@ Au sens de la présente loi on entend par:
 - a. *organes*: toutes les parties du corps dont les cellules et les tissus forment un tout ayant une fonction particulière; sont assimilées aux organes les parties d’organes qui peuvent en assumer la fonction ainsi que les parties du corps composées de différents tissus qui remplissent une fonction particulière;
 - b. *tissus*: associations cellulaires structurées, composées soit de cellules semblables, soit de cellules différentes ayant une fonction commune dans l’organisme;
 - c. *cellules*: cellules individuelles, agglomérations de cellules non structurées et suspensions de cellules, composées uniquement de cellules semblables;
-- d.[^3] *…*
+- d.[^4] *…*
 
 ###### Art. 4 Devoir général de diligence
 
@@ -73,7 +73,7 @@ Quiconque utilise des organes, des tissus, des cellules ou des transplants stand
 
 ###### Art. 6 Gratuité du don
 
-<sup>1</sup> Il est interdit d’octroyer ou de percevoir un quelconque avantage pécuniaire ou un autre avantage pour le don d’organes, de tissus ou de cellules d’origine humaine.
+<sup>1</sup> Il est interdit de proposer, d’octroyer, d’exiger ou d’accepter un avantage pécuniaire ou un autre avantage pour le don d’organes, de tissus ou de cellules d’origine humaine.[^5]
 
 <sup>2</sup>
 
@@ -90,8 +90,8 @@ Ne sont pas considérés comme un avantage pécuniaire ou un autre avantage:
 
 Il est interdit:
 
-- a. de faire le commerce d’organes, de tissus ou de cellules d’origine humaine en Suisse ou à l’étranger, à partir de la Suisse;
-- b. de prélever ou de transplanter des organes, des tissus ou des cellules d’origine humaine obtenus contre un avantage pécuniaire ou un autre avantage.
+- a. de faire le commerce d’organes, de tissus ou de cellules d’origine humaine;
+- b. de prélever, sur une personne vivante ou sur une personne décédée, ou de transplanter des organes, des tissus ou des cellules pour lesquels un avantage pécuniaire ou un autre avantage a été proposé, octroyé, exigé ou accepté.[^6]
 
 <sup>2</sup>
 
@@ -115,7 +115,7 @@ Des organes, des tissus ou des cellules peuvent être prélevés sur une personn
 
 <sup>3</sup> Si les proches n’ont pas connaissance d’une telle déclaration, un prélèvement d’organes, de tissus ou de cellules ne peut être effectué que s’ils y consentent. En prenant leur décision, ils doivent respecter la volonté présumée de la personne décédée.
 
-<sup>3bis</sup> La demande adressée aux proches et leur consentement ne peuvent intervenir qu’une fois prise la décision d’interrompre les mesures de maintien en vie.[^4]
+<sup>3bis</sup> La demande adressée aux proches et leur consentement ne peuvent intervenir qu’une fois prise la décision d’interrompre les mesures de maintien en vie.[^7]
 
 <sup>4</sup> Si la personne décédée n’a pas de proches ou qu’il n’est pas possible de se mettre en rapport avec eux, il est interdit de procéder à un prélèvement.
 
@@ -138,7 +138,7 @@ Le Conseil fédéral édicte des dispositions sur la constatation du décès. Il
 - a. les signes cliniques qui doivent être observés pour que l’on puisse conclure à un arrêt irréversible des fonctions du cerveau, y compris du tronc cérébral;
 - b. les exigences auxquelles doivent satisfaire les médecins appelés à constater le décès.
 
-###### Art. 10[^5] Mesures médicales préliminaires
+###### Art. 10[^8] Mesures médicales préliminaires
 
 <sup>1</sup> Les mesures médicales qui ont pour but exclusif la conservation des organes, des tissus ou des cellules ne peuvent être prises, avant le décès du donneur, qu’avec le consentement libre et éclairé de ce dernier.
 
@@ -198,7 +198,7 @@ Des organes, des tissus ou des cellules peuvent être prélevés sur une personn
 
 À titre exceptionnel, des tissus ou des cellules qui se régénèrent peuvent être prélevés sur des personnes mineures ou incapables de discernement si:
 
-- a.[^6] ce prélèvement ne représente qu’un risque minimal et une contrainte minimale pour le donneur;
+- a.[^9] ce prélèvement ne représente qu’un risque minimal et une contrainte minimale pour le donneur;
 - b. le receveur ne peut pas être traité par une autre méthode thérapeutique ayant une efficacité comparable;
 - c. il n’y a aucun donneur majeur et capable de discernement à disposition;
 - d. le receveur est le père, la mère, un enfant, un frère ou une sœur du donneur;
@@ -218,12 +218,12 @@ Des organes, des tissus ou des cellules peuvent être prélevés sur une personn
 
 <sup>2</sup>
 
-L’assureur qui devrait, en cas d’absence de don par une personne vivante, assumer les coûts du traitement de l’atteinte à la santé du receveur, prend en charge:[^7]
+L’assureur qui devrait, en cas d’absence de don par une personne vivante, assumer les coûts du traitement de l’atteinte à la santé du receveur, prend en charge:[^10]
 
 - a. les coûts de cette assurance;
-- b.[^8] l’indemnité pour la perte de gain et les autres coûts que subit le donneur en lien avec le prélèvement.
+- b.[^11] l’indemnité pour la perte de gain et les autres coûts que subit le donneur en lien avec le prélèvement.
 
-<sup>2bis</sup> Si le rapport d’assurance prend fin pour des raisons autres que le changement d’assureur, l’assureur compétent avant la fin du rapport est tenu d’assumer les coûts mentionnés à l’al. 2.[^9]
+<sup>2bis</sup> Si le rapport d’assurance prend fin pour des raisons autres que le changement d’assureur, l’assureur compétent avant la fin du rapport est tenu d’assumer les coûts mentionnés à l’al. 2.[^12]
 
 <sup>3</sup> L’obligation de prendre en charge les coûts au sens de l’al. 2 existe même si le prélèvement ou la transplantation ne peut pas être effectué. Si l’assureur du receveur n’est pas connu, la Confédération prend en charge les coûts.
 
@@ -241,7 +241,7 @@ Le Conseil fédéral règle notamment:
 
 <sup>2</sup> Il peut déterminer les méthodes thérapeutiques qui n’ont pas une efficacité comparable pour le receveur.
 
-## Section 3a[^10] Suivi de l’état de santé des donneurs vivants
+## Section 3a[^13] Suivi de l’état de santé des donneurs vivants
 
 ###### Art. 15a Prise en charge des coûts du suivi de l’état de santé
 
@@ -272,7 +272,7 @@ Lorsqu’il fixe le montant de la somme forfaitaire, le Conseil fédéral tient 
 
 ###### Art. 15b Fonds chargé du suivi des donneurs vivants
 
-<sup>1</sup> L’institution commune visée à l’art. 18 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^11] gère un fonds chargé du suivi des donneurs vivants dont le but est d’administrer les sommes forfaitaires versées par les assureurs en vertu de l’art. 15*a*, al. 2.
+<sup>1</sup> L’institution commune visée à l’art. 18 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^14] gère un fonds chargé du suivi des donneurs vivants dont le but est d’administrer les sommes forfaitaires versées par les assureurs en vertu de l’art. 15*a*, al. 2.
 
 <sup>2</sup> Le fonds chargé du suivi des donneurs vivants est approvisionné par les sommes forfaitaires versées par les assureurs en vertu de l’art. 15*a*, al. 2. Il peut en outre être alimenté par des subsides versés par des tiers. L’institution commune réclame la somme forfaitaire et perçoit un intérêt moratoire en cas de retard dans le paiement. Le montant de l’intérêt moratoire est fixé par les règlements de l’institution commune.
 
@@ -309,14 +309,14 @@ Sont traitées de manière égale lors de l’attribution:
 
 - a. les personnes domiciliées en Suisse;
 - b.
-  les personnes qui résident dans un état membre de l’Union européenne, en Islande ou en Norvège et qui, en vertu de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses états membres, d’autre part, sur la libre circulation des personnes[^12] ou de la Convention du 4 janvier 1960 instituant l’Association européenne de Libre-Échange[^13] remplissent l’une des conditions suivantes:
+  les personnes qui résident dans un état membre de l’Union européenne, en Islande ou en Norvège et qui, en vertu de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses états membres, d’autre part, sur la libre circulation des personnes[^15] ou de la Convention du 4 janvier 1960 instituant l’Association européenne de Libre-Échange[^16] remplissent l’une des conditions suivantes:
   - 1. elles sont soumises en Suisse à l’assurance obligatoire des soins,
   - 2. elles ont droit, durant leur séjour de durée limitée en Suisse, à l’entraide internationale en matière de prestations;
-- c. les frontaliers visés à l’art. 25 de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^14] qui ont été affiliés à l’assurance obligatoire des soins en Suisse à leur demande et les membres de leur famille soumis en Suisse à l’assurance obligatoire des soins.[^15]
+- c. les frontaliers visés à l’art. 25 de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^17] qui ont été affiliés à l’assurance obligatoire des soins en Suisse à leur demande et les membres de leur famille soumis en Suisse à l’assurance obligatoire des soins.[^18]
 
 <sup>3</sup>
 
-Un organe disponible est attribué aux personnes qui n’appartiennent pas à l’un des groupes visés à l’al. 2 mais qui sont inscrites sur la liste d’attente conformément à l’art. 21, al. 1:[^16]
+Un organe disponible est attribué aux personnes qui n’appartiennent pas à l’un des groupes visés à l’al. 2 mais qui sont inscrites sur la liste d’attente conformément à l’art. 21, al. 1:[^19]
 
 - a. si la transplantation est urgente du point de vue médical et qu’aucune personne domiciliée en Suisse ne se trouve dans la même situation;
 - b. si la transplantation n’est pas urgente mais qu’il n’y a aucun receveur domicilié en Suisse.
@@ -354,13 +354,13 @@ Le service national des attributions:
 
 <sup>4</sup> Le Conseil fédéral règle la procédure applicable aux attributions.
 
-###### Art. 20 Communication des noms des patients nécessitant <br>une transplantation
+###### Art. 20 Communication des noms des patients nécessitant une transplantation
 
 Le médecin traitant doit communiquer dans les meilleurs délais à un centre de transplantation le nom du patient pour lequel une transplantation est médicalement indiquée, le consentement écrit de cette personne étant requis. La communication doit également avoir lieu si le patient subit une thérapie de remplacement.
 
 ###### Art. 21 Liste d’attente
 
-<sup>1</sup> La liste d’attente est ouverte aux personnes visées à l’art. 17, al. 2. Le Conseil fédéral détermine quelles personnes ne satisfaisant pas aux conditions visées à l’art. 17, al. 2, peuvent également y être inscrites.[^17]
+<sup>1</sup> La liste d’attente est ouverte aux personnes visées à l’art. 17, al. 2. Le Conseil fédéral détermine quelles personnes ne satisfaisant pas aux conditions visées à l’art. 17, al. 2, peuvent également y être inscrites.[^20]
 
 <sup>2</sup> Les centres de transplantation désignent les personnes qui sont inscrites sur la liste d’attente et celles qui en sont radiées. Leurs décisions se fondent uniquement sur des raisons médicales. L’art. 17, al. 1, est applicable par analogie.
 
@@ -385,13 +385,13 @@ Le Conseil fédéral décrit précisément:
 
 <sup>2</sup> Seul le service national des attributions est habilité à accepter une offre d’organe émanant de l’étranger.
 
-<sup>3</sup> Le service national des attributions peut conclure avec des organisations d’attribution étrangères des conventions sur la réciprocité des échanges d’organes. Ces conventions sont soumises à l’approbation de l’OFSP.[^18]
+<sup>3</sup> Le service national des attributions peut conclure avec des organisations d’attribution étrangères des conventions sur la réciprocité des échanges d’organes. Ces conventions sont soumises à l’approbation de l’OFSP.[^21]
 
 ## Section 5 Prélèvement, stockage, importation, exportation et préparation
 
 ###### Art. 24 Obligation d’annoncer les prélèvements
 
-<sup>1</sup> Quiconque prélève des organes, des tissus ou des cellules sur des êtres humains doit l’annoncer à l’OFSP[^19].
+<sup>1</sup> Quiconque prélève des organes, des tissus ou des cellules sur des êtres humains doit l’annoncer à l’OFSP[^22].
 
 <sup>2</sup> Le Conseil fédéral détermine les données qui doivent être annoncées et les devoirs des personnes soumises à l’obligation d’annoncer.
 
@@ -430,7 +430,7 @@ Le Conseil fédéral peut édicter des dispositions sur la préparation des orga
 L’autorisation est délivrée:
 
 - a. si les exigences relatives aux qualifications professionnelles et à l’exploitation sont remplies;
-- b.[^20] s’il existe un système d’assurance de la qualité approprié;
+- b.[^23] s’il existe un système d’assurance de la qualité approprié;
 - c. si la qualité des transplantations est assurée.
 
 <sup>3</sup> Les centres de transplantation doivent consigner, évaluer et publier régulièrement les résultats des transplantations, selon des critères uniformes.
@@ -503,7 +503,7 @@ Quiconque utilise des organes, des tissus ou des cellules doit:
 
 ## Section 8 Essais cliniques
 
-###### Art. 36[^21]
+###### Art. 36[^24]
 
 <sup>1</sup> Avant d’être effectués, les essais cliniques de transplantation d’organes, de tissus ou de cellules d’origine humaine requièrent l’autorisation de l’OFSP. Le Conseil fédéral peut soustraire au régime de l’autorisation des essais cliniques déterminés ou prévoir de les soumettre à une obligation d’annoncer.
 
@@ -521,7 +521,7 @@ Il peut prévoir une obligation d’annoncer et d’informer, en particulier dan
 
 <sup>5</sup> Le Conseil fédéral édicte les dispositions requises en vertu des al. 3 et 4 en tenant compte des réglementations internationales reconnues.
 
-<sup>6</sup> La loi du 30 septembre 2011 relative à la recherche sur l’être humain[^22] s’applique en outre aux essais cliniques.
+<sup>6</sup> La loi du 30 septembre 2011 relative à la recherche sur l’être humain[^25] s’applique en outre aux essais cliniques.
 
 ## Section 9 Utilisation de tissus ou de cellules issus d’embryons ou de fœtus d’origine humaine
 
@@ -667,15 +667,15 @@ Le Conseil fédéral peut:
 
 ###### Art. 49
 
-<sup>1</sup> En sus des dispositions de la présente loi, les art. 3, 5 à 32, 55 à 67 ainsi que les art. 84 à 90 de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh28) s’appliquent par analogie à l’utilisation de transplants standardisés.[^23]
+<sup>1</sup> En sus des dispositions de la présente loi, les art. 3, 5 à 32, 55 à 67 ainsi que les art. 84 à 90 de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh28) s’appliquent par analogie à l’utilisation de transplants standardisés.[^26]
 
 <sup>2</sup> L’Institut suisse des produits thérapeutiques est également compétent pour mener des inspections concernant les transplants standardisés conformément à l’art. 60, al. 2, LPTh.
 
-<sup>3</sup> Au surplus, les art. 36 à 41 et 53 à 54 LPTh s’appliquent par analogie à l’utilisation de transplants standardisés issus d’organes, de tissus ou de cellules d’origine hu-maine.[^24]
+<sup>3</sup> Au surplus, les art. 36 à 41 et 53 à 54 LPTh s’appliquent par analogie à l’utilisation de transplants standardisés issus d’organes, de tissus ou de cellules d’origine hu-maine.[^27]
 
 <sup>4</sup> Quiconque prélève des organes, des tissus ou des cellules en vue de la fabrication de transplants standardisés doit vérifier l’aptitude du donneur au sens de l’art. 36 LPTh.
 
-<sup>5</sup> L’art. 86, al. 1, let. c, LPTh s’applique également à l’utilisation de transplants standardisés d’origine humaine.[^25]
+<sup>5</sup> L’art. 86, al. 1, let. c, LPTh s’applique également à l’utilisation de transplants standardisés d’origine humaine.[^28]
 
 # Chapitre 5 Exécution
 
@@ -702,7 +702,7 @@ Elle coordonne les mesures d’exécution des cantons lorsqu’une exécution un
 
 À l’échelon international, la Confédération prend les mesures propres à faciliter l’échange d’informations, à favoriser un échange rapide et sûr d’organes, de tissus et de cellules, et à lutter activement contre le trafic d’organes.
 
-###### Art. 53[^26] Formation continue du personnel médical
+###### Art. 53[^29] Formation continue du personnel médical
 
 La Confédération peut organiser ou soutenir des programmes de formation continue préparant le personnel médical à prendre en charge de manière appropriée les donneurs ainsi que leurs proches.
 
@@ -714,8 +714,8 @@ La Confédération peut organiser ou soutenir des programmes de formation contin
 
 Cette compétence s’applique en particulier:
 
-- a.[^27] au suivi de l’état de santé des donneurs d’organes ou de cellules souches hématopoïétiques au sens de l’art. 15*c*;
-- a<sup>bis</sup>.[^28] à l’attribution d’organes au sens de l’art. 19;
+- a.[^30] au suivi de l’état de santé des donneurs d’organes ou de cellules souches hématopoïétiques au sens de l’art. 15*c*;
+- a<sup>bis</sup>.[^31] à l’attribution d’organes au sens de l’art. 19;
 - b. à la tenue du registre des cellules souches prévu à l’art. 62;
 - c. au contrôle au sens de l’art. 63.
 
@@ -750,7 +750,7 @@ Les cantons organisent et coordonnent les activités afférentes aux transplanta
 Ils prévoient notamment que chaque hôpital et centre de transplantation:
 
 - a. dispose d’un coordinateur local;
-- b.[^29] organise les programmes de formation continue du personnel médical.
+- b.[^32] organise les programmes de formation continue du personnel médical.
 
 <sup>3</sup>
 
@@ -814,15 +814,15 @@ La communication de données confidentielles à des autorités et des institutio
 
 ###### Art. 61
 
-<sup>1</sup> L’OFSP et les cantons informent le public régulièrement sur les questions liées à la médecine de transplantation. À cet effet, ils collaborent avec des organisations et des personnes de droit public ou de droit privé.[^30]
+<sup>1</sup> L’OFSP et les cantons informent le public régulièrement sur les questions liées à la médecine de transplantation. À cet effet, ils collaborent avec des organisations et des personnes de droit public ou de droit privé.[^33]
 
 <sup>2</sup>
 
 L’information vise notamment à:
 
-- a.[^31] donner à chacun la possibilité d’exprimer sa volonté concernant le don d’organes, de tissus ou de cellules y compris les mesures médicales préliminaires et les risques et contraintes qu’elles présentent, en toute connaissance de cause;
+- a.[^34] donner à chacun la possibilité d’exprimer sa volonté concernant le don d’organes, de tissus ou de cellules y compris les mesures médicales préliminaires et les risques et contraintes qu’elles présentent, en toute connaissance de cause;
 - b. faire connaître la réglementation et la pratique, notamment à présenter les conditions de prélèvement, d’attribution et de transplantation d’organes, de tissus et de cellules en Suisse;
-- c.[^32] mettre en évidence les besoins en organes, en tissus et en cellules ainsi que l’utilité d’un don pour les patients.
+- c.[^35] mettre en évidence les besoins en organes, en tissus et en cellules ainsi que l’utilité d’un don pour les patients.
 
 <sup>3</sup> Le Conseil fédéral peut prévoir la possibilité de faire figurer dans un document ou un support de données appropriés la volonté d’une personne concernant le don d’organes, de tissus ou de cellules.
 
@@ -902,7 +902,7 @@ Des émoluments sont perçus pour:
 
 ## Section 8 Voies de droit
 
-###### Art. 68[^33]
+###### Art. 68[^36]
 
 <sup>1</sup> Les décisions prises en application de la présente loi et de ses dispositions d’exécution peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.
 
@@ -912,15 +912,16 @@ Des émoluments sont perçus pour:
 
 # Chapitre 6 Dispositions pénales
 
-###### Art. 69 Délits
+###### Art. 69 Crimes et délits[^37]
 
 <sup>1</sup>
 
-Est passible d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, à moins qu’il n’ait commis une infraction plus grave au sens du code pénal[^34], quiconque, intentionnellement:[^35]
+Est passible d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, à moins qu’il n’ait commis une infraction plus grave au sens du code pénal[^38], quiconque, intentionnellement:[^39]
 
-- a. octroie ou perçoit un quelconque avantage pécuniaire ou un autre avantage pour le don d’organes, de tissus ou de cellules d’origine humaine (art. 6, al. 1);
-- b. fait le commerce d’organes, de tissus ou de cellules d’origine humaine en Suisse ou à l’étranger, à partir de la Suisse, ou prélève ou transplante des organes, des tissus ou des cellules obtenus contre un avantage pécuniaire ou un autre avantage (art. 7, al. 1);
-- c. prélève sur une personne décédée des organes, des tissus ou des cellules en l’absence de tout consentement (art. 8);
+- a.[^40] propose, octroie, exige ou accepte un avantage pécuniaire ou un autre avantage pour le don d’organes, de tissus ou de cellules d’origine humaine (art. 6, al. 1);
+- b.[^41] fait le commerce d’organes, de tissus ou de cellules d’origine humaine (art. 7, al. 1, let. a);
+- c.[^42] prélève, sur une personne vivante ou sur une personne décédée, ou transplante des organes, des tissus ou des cellules pour lesquels un avantage pécuniaire ou un autre avantage a été proposé, octroyé, exigé ou accepté (art. 7, al. 1, let. b);
+- c<sup>bis</sup>.[^43] prélève ou transplante des organes, des tissus ou des cellules sans que le consentement requis pour le prélèvement ait été donné;
 - d. contrevient aux dispositions relatives aux mesures médicales préliminaires (art. 10);
 - e. prélève des organes, des tissus ou des cellules et cause, ce faisant, un risque sérieux pour la vie ou la santé du donneur (art. 12, let. c);
 - f. prélève des organes, des tissus ou des cellules sur des personnes vivantes mineures ou incapables de discernement, sans que les conditions requises soient remplies (art. 13, al. 2 et 3);
@@ -933,15 +934,17 @@ Est passible d’une peine privative de liberté de trois ans au plus ou d’une
 - m. utilise à des fins de transplantation des tissus et des cellules issus d’embryons ou de fœtus provenant de femmes incapables de discernement (art. 37, al. 2, let. c);
 - n. contrevient aux dispositions relatives à l’information et au consentement de la donneuse ou du couple concerné (art. 39 et 40).
 
-<sup>2</sup> Si l’auteur agit par métier, il est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.[^36]
+<sup>2</sup> Si l’auteur agit par métier ou si l’infraction visée à l’al. 1, let. a à c<sup>bis</sup> concerne un organe d’une personne vivante mineure, l’auteur est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.[^44]
 
-<sup>3</sup> Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-amende au plus.[^37]
+<sup>3</sup> Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-amende au plus.[^45]
+
+<sup>4</sup> L’auteur est également punissable s’il a commis l’acte visé à l’al. 1, let. a à c<sup>bis</sup>, ou à l’al. 2 à l’étranger. L’art. 7 du code pénal s’applique.[^46]
 
 ###### Art. 70 Contraventions
 
 <sup>1</sup>
 
-Est passible d’une amende de 50 000 francs au plus quiconque, intentionnellement, et à condition qu’il n’ait pas commis de délit au sens de l’art. 69:[^38]
+Est passible d’une amende de 50 000 francs au plus quiconque, intentionnellement, et à condition qu’il n’ait pas commis de délit au sens de l’art. 69:[^47]
 
 - a. contrevient aux dispositions régissant le prélèvement d’organes, de tissus ou de cellules à des fins autres que la transplantation (art. 5);
 - b. contrevient aux dispositions relatives à l’indépendance du personnel soignant et du personnel médical (art. 11 et 41);
@@ -949,38 +952,40 @@ Est passible d’une amende de 50 000 francs au plus quiconque, intentionnelleme
 - d. contrevient aux obligations de communiquer et d’annoncer (art. 20, 21, al. 3, 22, 24, 29, 36 et 62, al. 4);
 - e. accepte, sans y être autorisé, des organes provenant de l’étranger (art. 23, al. 2);
 - f. effectue des actes soumis à autorisation sans être en possession d’une telle autorisation ou sans satisfaire aux charges liées à l’octroi de l’autorisation (art. 25, 27, 38 et 43);
-- g. contrevient à l’obligation de garder le secret sans avoir enfreint les art. 320 et 321 du code pénal[^39] (art. 57);
+- g. contrevient à l’obligation de garder le secret sans avoir enfreint les art. 320 et 321 du code pénal[^48] (art. 57);
 - h. contrevient à l’obligation de collaborer (art. 64);
 - i. commet les actes visés à l’art. 69, al. 1, let. h et i, sans toutefois mettre en péril la santé de personnes;
 - j. contrevient à une disposition d’exécution dont l’inobservation est déclarée punissable par le Conseil fédéral ou ne se conforme pas à une décision qui lui a été signifiée sous la menace de la peine prévue au présent article.
 
-<sup>1bis</sup> Si l’auteur agit par négligence, il est puni d’une amende de 20 000 francs au plus.[^40]
+<sup>1bis</sup> Si l’auteur agit par négligence, il est puni d’une amende de 20 000 francs au plus.[^49]
 
 <sup>2</sup> La tentative et la complicité sont punissables.
 
-<sup>3</sup> La contravention et la peine se prescrivent par sept ans.[^41]
+<sup>3</sup> La contravention et la peine se prescrivent par sept ans.[^50]
 
-<sup>4</sup> …[^42]
+<sup>4</sup> …[^51]
 
 ###### Art. 71 Compétence et droit pénal administratif
 
 <sup>1</sup> La poursuite et le jugement des infractions incombent aux cantons.
 
-<sup>2</sup> Les art. 6 et 7 (infractions commises dans une entreprise) et 15 (faux dans les titres, obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^43] sont applicables.
+<sup>2</sup> Les art. 6 et 7 (infractions commises dans une entreprise) et 15 (faux dans les titres, obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^52] sont applicables.
+
+<sup>3</sup> Les autorités compétentes communiquent à l’OFSP tout jugement rendu en vertu de l’art. 69, al. 1, let. a à c<sup>bis</sup>.[^53]
 
 # Chapitre 7 Dispositions finales
 
 ###### Art. 72 Abrogation du droit en vigueur
 
-L’arrêté fédéral du 22 mars 1996 sur le contrôle des transplants[^44] est abrogé.
+L’arrêté fédéral du 22 mars 1996 sur le contrôle des transplants[^54] est abrogé.
 
 ###### Art. 73 Modification du droit en vigueur
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^45]
+…[^55]
 
-###### Art. 74[^46] Dispositions transitoires de la modification du 19 juin 2015
+###### Art. 74[^56] Dispositions transitoires de la modification du 19 juin 2015
 
 <sup>1</sup> L’obligation de l’assureur de verser une somme forfaitaire en vertu de l’art. 15*a,*al. 2, s’applique à tous les dons effectués par des personnes vivantes avant l’entrée en vigueur de la modification du 19 juin 2015.
 
@@ -994,52 +999,62 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2007[^47]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2007[^57]
 
-[^1]: RS 101
-[^2]: FF 2002 19
-[^3]: Abrogée par le ch. I de la LF du 19 juin 2015, avec effet au 1er mai 2016 (RO 2016 1163; FF 2013 2057).
-[^4]: Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^5]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^6]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^7]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^8]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^9]: Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^10]: Introduite par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^11]: RS 832.10
-[^12]: RS 0.142.112.681
-[^13]: RS 0.632.31
-[^14]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^15]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er mai 2016 (RO 2016 1163; FF 2013 2057).
-[^16]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er mai 2016 (RO 2016 1163; FF 2013 2057).
-[^17]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er mai 2016 (RO 2016 1163; FF 2013 2057).
-[^18]: Nouvelle teneur de la phrase selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^19]: Nouvelle expression selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057). Il a été tenu compte de cette mod. dans tout le texte.
-[^20]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^21]: Nouvelle teneur selon l’annexe ch. 4 de à la LF du 30 sept. 2011 relative à la recherche sur l’être humain, en vigueur depuis le 1er janv. 2014 (RO 2013 3215; FF 2009 7259)
-[^22]: RS 810.30
-[^23]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2020 (RO 2017 2745, 2019 1393; FF 2013 1).
-[^24]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2020 (RO 2017 2745, 2019 1393; FF 2013 1).
-[^25]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^26]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
-[^27]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^28]: Introduite par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2002 19
+[^4]: Abrogée par le ch. I de la LF du 19 juin 2015, avec effet au 1er mai 2016 (RO 2016 1163; FF 2013 2057).
+[^5]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^6]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^7]: Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^9]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^10]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^11]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^12]: Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^13]: Introduite par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^14]: RS 832.10
+[^15]: RS 0.142.112.681
+[^16]: RS 0.632.31
+[^17]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^18]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er mai 2016 (RO 2016 1163; FF 2013 2057).
+[^19]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er mai 2016 (RO 2016 1163; FF 2013 2057).
+[^20]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er mai 2016 (RO 2016 1163; FF 2013 2057).
+[^21]: Nouvelle teneur de la phrase selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^22]: Nouvelle expression selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057). Il a été tenu compte de cette mod. dans tout le texte.
+[^23]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^24]: Nouvelle teneur selon l’annexe ch. 4 de à la LF du 30 sept. 2011 relative à la recherche sur l’être humain, en vigueur depuis le 1er janv. 2014 (RO 2013 3215; FF 2009 7259)
+[^25]: RS 810.30
+[^26]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2020 (RO 2017 2745; 2019 1393; FF 2013 1).
+[^27]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2020 (RO 2017 2745; 2019 1393; FF 2013 1).
+[^28]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745; 2018 3575; FF 2013 1).
 [^29]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
-[^30]: Nouvelle teneur de la phrase selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^31]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^32]: Introduite par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^33]: Nouvelle teneur selon le ch. I 11 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF, en vigueur depuis le 1er juil. 2007 (RO 2006 5599; FF 2006 7351).
-[^34]: RS 311.0
-[^35]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^36]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^37]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^38]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^39]: RS 311.0
-[^40]: Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^41]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^42]: Abrogé par le ch. I de la LF du 19 juin 2015, avec effet au 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^43]: RS 313.0
-[^44]: [RO 1996 2296, 2001 1505 2790 annexe ch. 7, 2002 3335 art. 1, 2005 4779]
-[^45]: Les mod. peuvent être consultées au RO 2007 1935.
-[^46]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
-[^47]: ACF du 16 mars 2007
+[^30]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^31]: Introduite par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^32]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^33]: Nouvelle teneur de la phrase selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^34]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^35]: Introduite par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^36]: Nouvelle teneur selon le ch. I 11 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF, en vigueur depuis le 1er juil. 2007 (RO 2006 5599; FF 2006 7351).
+[^37]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^38]: RS 311.0
+[^39]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^40]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 19 juin 2020 , en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^41]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^42]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^43]: Introduite par l’annexe ch. 1 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^44]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^45]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^46]: Introduit par l’annexe ch. 1 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^47]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^48]: RS 311.0
+[^49]: Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^50]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^51]: Abrogé par le ch. I de la LF du 19 juin 2015, avec effet au 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^52]: RS 313.0
+[^53]: Introduit par l’annexe ch. 1 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^54]: [RO 1996 2296; 2001 1505, 2790 annexe ch. 7; 2002 3335 art. 1; 2005 4779]
+[^55]: Les mod. peuvent être consultées au RO 2007 1935.
+[^56]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2017 (RO 2016 1163; 2017 5629; FF 2013 2057).
+[^57]: ACF du 16 mars 2007
