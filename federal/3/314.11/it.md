@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210101-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 1° gennaio 2021)
+del 16 gennaio 2019 (Stato 1° febbraio 2021) (Stato 1° febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -687,11 +687,14 @@ Allegato 2
 | 14001. Esercizio del commercio ambulante senza autorizzazione (art. 14 cpv. 1 lett. b e cpv. 2 della LF sul commercio ambulante) | [tab]200 |
 | 14002. Offerta di merci o servizi la cui vendita nell’ambito del commercio ambulante infrange limitazioni o divieti (art. 14 cpv. 1 lett. e e cpv. 2 della LF sul commercio ambulante) | [tab]200 |
 | 14003. Omissione di avere con sé l’autorizzazione mentre si esercita il commercio ambulante (art. 14 cpv. 1 lett. f e cpv. 2 della LF sul commercio ambulante) | [tab]20 |
-| XV. Ordinanza 2 COVID-19 del 13 marzo 2020**[^37]** |  |
-| 15001. ... | [tab] |
-| 15002. ... | [tab] |
-| 15003. Violazione delle restrizioni del traffico transfrontaliero delle persone e delle merci (art. 4 cpv. 4 e 10*f*cpv. 2 lett. c ordinanza 2 COVID-19) | 100 |
-| [tab]15004. Violazione del divieto del turismo degli acquisti (art. 3*a* e 10*f*cpv. 2 lett. d ordinanza 2 COVID-19) | 100 |
+| XV. ... |  |
+| XVI. Ordinanza COVID-19 situazione particolare del <br>19 giugno 2020**[^37]** | [tab] |
+| 16001. Svolgimento di una manifestazione privata non consentita (art. 13 lett. d in combinato disposto con l’art. 6 cpv. 1 e 2 ordinanza COVID-19 situazione particolare) | [tab]200 |
+| 16002. Partecipazione a una manifestazione non consentita (art. 13 lett. d in combinato disposto con l’art. 6 cpv. 1 e 2 ordinanza COVID-19 situazione particolare) | [tab]100 |
+| 16003. Omissione di portare una mascherina facciale sui veicoli del trasporto pubblico, in luoghi chiusi e aree esterne accessibili al pubblico di strutture, compresi i mercati, nonché in aree di attesa delle ferrovie, delle linee di autobus e tram e degli impianti a fune, in stazioni ferroviarie, aeroporti o in altri settori di accesso dei trasporti pubblici (art. 13 lett. f in combinato disposto con l’art. 3*a* cpv. 1 e 3*b* cpv. 1 e 2 ordinanza COVID-19 situazione particolare) | [tab]100 |
+| 16004. Partecipazione a un assembramento nello spazio pubblico con più di cinque persone o con un numero di persone superiore a quello massimo stabilito a livello cantonale (art. 13 lett. g in combinato disposto con l’art. 3*c* cpv. 1 e l’art. 8 cpv. 1 ordinanza COVID-19 situazione particolare) | [tab]50 |
+| 16005. Violazione dell’obbligo, in qualità di ospite, di stare seduti nelle strutture della ristorazione o nei bar riservati agli ospiti dell’albergo (art. 13 lett. h in combinato disposto con l’art. 5*a* cpv. 2 lett. d n. 2 ordinanza COVID-19 situazione particolare) | [tab]100 |
+| 16006. Omissione di portare una mascherina facciale a una manifestazione politica o a una raccolta di firme (art. 13 lett. i in combinato disposto con l’art. 6*c* cpv. 2 ordinanza COVID-19 situazione particolare) | [tab]100 |
 
 Allegato 3
 
@@ -739,5 +742,5 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^34]: RS 923.0
 [^35]: O del 24 nov. 1993 concernente la legge federale sulla pesca (RS 923.01).
 [^36]: RS 943.1
-[^37]: RS 818.101.24
+[^37]: RS 818.101.26
 [^38]: Le mod. possono essere consultate alla RU 2019 529.
