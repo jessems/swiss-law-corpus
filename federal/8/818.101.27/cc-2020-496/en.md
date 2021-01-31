@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordinance of 2 July 2020 on Measures to Combat the Coronavirus (COVID-19) in International Passenger Transport (COVID-19 Ordinance on International Passenger Transport Measures)"
 lang: "en"
-version: "2021-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210121/en/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210121-en-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210201/en/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210201-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>on Measures to Combat <br>the Coronavirus (COVID-19) in <br>Intern
 
 (COVID-19 Ordinance on International Passenger Transport Measures)
 
-of 2 July 2020 (Status as of 21 January 2021)
+of 2 July 2020 (Status as of 1 February 2021)
 
 The Swiss Federal Council,
 
@@ -100,15 +100,29 @@ Annex
 
 (Art. 3 para. 2)
 
-# List of the states and areas with an increased risk of infection[^14]
+# List of states and areas with an increased risk of infection[^14]
 
 ## 1. States and areas
 
 Andorra
 
+Cyprus
+
 Czech Republic
 
+Estonia
+
+Israel
+
+Latvia
+
+Lebanon
+
 Lithuania
+
+Malta
+
+Monaco
 
 Montenegro
 
@@ -116,9 +130,15 @@ The Netherlands
 
 Panama
 
+Portugal
+
 San Marino
 
+Slovakia
+
 Slovenia
+
+Spain
 
 Sweden
 
@@ -129,10 +149,21 @@ United States of America
 Areas in Germany:
 
 - – State of Saxony
+- – State of Thüringen
+
+Areas in France:
+
+- – Provence-Alpes-Côte d'Azur Region
 
 Areas in Italy:
 
+- – Region of Emilia Romagna
+- – Region of Friuli Venezia Giulia
 - – Region of Veneto
+
+Areas in Austria:
+
+– State of Salzburg
 
 ## 3. States and areas under Article 3 paragraph 1 letter d
 
