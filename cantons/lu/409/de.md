@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "409"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/409/versions/3542/show_as_json"
+version: "2021-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/409/versions/3699/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32107"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Sonderschulung
 
-vom 11.12.2007 (Stand 01.01.2020)
+vom 11.12.2007 (Stand 01.02.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -44,15 +44,15 @@ beschliesst:
 
 ###### § 3 Schulort
 
-<sup>1</sup> Die Lernenden der Sonderschulen haben die ihrer Behinderung am besten entsprechende Einrichtung zu besuchen, sofern sie nicht in ihrer Wohngemeinde integrativ geschult werden können. Werden für eine Behinderung mehrere Schulen geführt, haben sie die entsprechende Einrichtung ihres Kreises zu besuchen.
+<sup>1</sup> Die Lernenden der Sonderschulen haben die ihrer Behinderung am besten entsprechende Einrichtung zu besuchen, sofern sie nicht in ihrer Wohngemeinde integrativ geschult werden können. Werden für einen Behinderungsbereich mehrere Schulen geführt, haben sie die entsprechende Einrichtung ihres Kreises zu besuchen. \*
 
-<sup>2</sup> Bei mehrfacher Behinderung werden die Lernenden in jene Einrichtung aufgenommen, die der dominanten Behinderung am besten entspricht.
+<sup>2</sup> Bei mehrfacher Behinderung werden die Lernenden jener Einrichtung zugewiesen, die der dominanten Behinderung am besten entspricht. \*
 
-###### § 4 Ausserkantonale Platzierung
+###### § 4 Ausserkantonale Zuweisung \*
 
-<sup>1</sup> Steht behinderten Lernenden im Kanton Luzern keine geeignete Sonderschule zur Verfügung, wird eine ausserkantonale Platzierung vorgenommen.
+<sup>1</sup> Steht Lernenden mit Behinderung im Kanton Luzern keine geeignete Sonderschule zur Verfügung, werden sie einer Sonderschule in einem anderen Kanton zugewiesen. \*
 
-<sup>2</sup> Die Dienststelle Volksschulbildung entscheidet über die Platzierung.
+<sup>2</sup> Die Dienststelle Volksschulbildung entscheidet über die Zuweisung. \*
 
 ###### § 5 Aufsicht
 
@@ -72,27 +72,27 @@ beschliesst:
 
 <sup>1</sup> Jede Sonderschule verfügt über ein von der Dienststelle Volksschulbildung genehmigtes pädagogisches Konzept, welches sich an den Grundsätzen des Kantonalen Konzepts für die Sonderschulung orientiert.
 
-###### § 8 Sonderschulung bei geistiger (kognitiver) Behinderung \*
+###### § 8 Sonderschulung bei Behinderung im Bereich kognitive Entwicklung \*
 
-<sup>1</sup> Die Sonderschulung bei geistiger (kognitiver) Behinderung ist für Lernende bestimmt, die in ihrer geistig-emotionalen Gesamtentwicklung und in ihrer Lernfähigkeit so beeinträchtigt sind, dass sie den Anforderungen der Regelklassen nicht gewachsen sind. \*
+<sup>1</sup> Die Sonderschulung bei Behinderung im Bereich kognitive Entwicklung ist für Lernende bestimmt, die in ihrer geistig-emotionalen Gesamtentwicklung und in ihrer Lernfähigkeit so beeinträchtigt sind, dass sie den Anforderungen der Regelklassen nicht gewachsen sind. \*
 
-<sup>2</sup> Es werden schulbildungsfähige, praktisch bildungsfähige und schwer mehrfachbehinderte Lernende aufgenommen.
+<sup>2</sup> Es wird zwischen schulischem Schwerpunkt, praktischem Schwerpunkt und komplexem Bedarf unterschieden. \*
 
-###### § 9 Sonderschulung bei körperlicher Behinderung
+###### § 9 Sonderschulung bei Behinderung im Bereich Körper, Motorik und Gesundheit \*
 
-<sup>1</sup> Die Sonderschulung bei körperlicher Behinderung ist für Lernende bestimmt, die wegen ihrer körperlichen Behinderung den Unterricht in einer Regelklasse nicht besuchen können.
+<sup>1</sup> Die Sonderschulung bei Behinderung im Bereich Körper, Motorik und Gesundheit ist für Lernende bestimmt, die wegen ihrer körperlichen Behinderung, wegen schwerwiegender motorischer oder wegen gesundheitlicher Einschränkungen den Unterricht in einer Regelklasse nicht besuchen können. \*
 
-###### § 10 \* Sonderschulung bei Sinnesbehinderung
+###### § 10 \* Sonderschulung bei Behinderung in den Bereichen Hören und Sehen \*
 
-<sup>1</sup> Die Sonderschulung bei Sinnesbehinderung ist für Lernende bestimmt, die wegen ihrer Sinnesbehinderung den Unterricht in der Regelklasse nicht besuchen können.
+<sup>1</sup> Die Sonderschulung bei Behinderung in den Bereichen Hören und Sehen ist für Lernende bestimmt, die wegen Beeinträchtigungen des Hörens oder des Sehens den Unterricht in der Regelklasse nicht besuchen können. \*
 
-###### § 11 Sonderschulung bei Sprachbehinderung
+###### § 11 Sonderschulung bei Behinderung im Bereich Sprachentwicklung \*
 
-<sup>1</sup> Die Sonderschulung bei Sprachbehinderung ist für Lernende bestimmt, die vorübergehend oder dauernd in ihrer mündlichen oder schriftlichen Mitteilungs- und Ausdrucksfähigkeit oder in ihrem Sprachverständnis so beeinträchtigt sind, dass sie durch eine ambulante Therapie nicht genügend gefördert werden können.
+<sup>1</sup> Die Sonderschulung bei Behinderung im Bereich Sprachentwicklung ist für Lernende bestimmt, die vorübergehend oder dauernd in ihrer mündlichen oder schriftlichen Mitteilungs- und Ausdrucksfähigkeit oder in ihrem Sprachverständnis so beeinträchtigt sind, dass sie mit logopädischen Massnahmen im Rahmen der Regelschule nicht ausreichend gefördert werden können. \*
 
-###### § 12 \* Sonderschulung bei Verhaltensbehinderung
+###### § 12 \* Sonderschulung bei Behinderung im Bereich Verhalten und sozio-emotionale Entwicklung \*
 
-<sup>1</sup> Die Sonderschulung bei Verhaltensbehinderung ist für Lernende bestimmt, die in der Lern- und Sozialentwicklung und im Verhalten vorübergehend oder dauernd so beeinträchtigt sind, dass sie den Unterricht in der Regelklasse nicht besuchen können.
+<sup>1</sup> Die Sonderschulung bei Behinderung im Bereich Verhalten und sozio-emotionale Entwicklung ist für Lernende bestimmt, die in ihrem Verhalten oder in ihrer sozio-emotionalen Entwicklung vorübergehend oder dauernd so beeinträchtigt sind, dass sie den Unterricht in der Regelklasse nicht besuchen können. \*
 
 ###### § 13 Sonderpädagogischer Einzelunterricht
 
@@ -106,13 +106,15 @@ beschliesst:
 
 <sup>2</sup> … \*
 
+<sup>3</sup> Die Regelschulen werden durch die Fachstelle für Früherziehung und Integrative Sonderschulung oder durch Fachdienste privater Einrichtungen beraten und unterstützt. \*
+
 ###### § 14a \* Präventive Massnahmen
 
 <sup>1</sup> Zur Vermeidung oder Aufschiebung einer Sonderschulung kann die Dienststelle Volksschulbildung präventive Massnahmen, wie zusätzliche Lektionen oder Klassenassistenzen in Regelklassen, bewilligen. \*
 
 ###### § 15 Heilpädagogische Früherziehung
 
-<sup>1</sup> Heilpädagogische Früherziehung dient der Frühförderung von Kindern mit einer bestehenden oder drohenden Behinderung von Geburt bis zum Eintritt in den Kindergarten beziehungsweise die Basisstufe. Zur Förderung und Unterstützung sinnesbehinderter Kinder bestehen spezialisierte Angebote. \*
+<sup>1</sup> Heilpädagogische Früherziehung dient der Frühförderung von Kindern mit einer bestehenden oder drohenden Behinderung von Geburt bis zum Eintritt in den Kindergarten beziehungsweise in die Basisstufe. Die heilpädagogische Früherziehung sowie die Förderung und Unterstützung von Kindern mit Behinderung in den Bereichen Hören und Sehen werden von der Fachstelle für Früherziehung und Integrative Sonderschulung angeboten. \*
 
 <sup>2</sup> … \*
 
@@ -120,33 +122,35 @@ beschliesst:
 
 # 3 Die Luzerner Sonderschulen
 
-###### § 16 Sonderschulen für Lernende mit geistiger Behinderung
+###### § 16 Sonderschulen für Lernende mit Behinderung im Bereich kognitive Entwicklung \*
 
-<sup>1</sup> Zur Schulung von Lernenden mit einer geistigen Behinderung bestehen die heilpädagogischen Tagesschulen Luzern, Sursee und Willisau sowie die heilpädagogischen Zentren Hohenrain und Schüpfheim. \*
+<sup>1</sup> Zur Schulung von Lernenden mit Behinderung im Bereich kognitive Entwicklung bestehen die heilpädagogischen Tagesschulen Luzern, Sursee und Willisau sowie die heilpädagogischen Zentren Hohenrain und Schüpfheim. \*
 
 <sup>2</sup> Die Lernenden werden den Sonderschulen gemäss den vom Regierungsrat festgelegten Schulkreisen zugeteilt.
 
-###### § 17 Sonderschule für Lernende mit einer Verhaltensbehinderung
+###### § 17 Sonderschulen für Lernende mit Behinderung im Bereich Verhalten und sozio-emotionale Entwicklung \*
 
-<sup>1</sup> Für verhaltensbehinderte Lernende bestehen Sonderschulen in der Stiftung Schule und Wohnen Mariazell, Sursee, in der Stiftung Schul- und Wohnzentrum, Malters, und in der Stiftung Villa Erica, Nebikon. \*
+<sup>1</sup> Für Lernende mit Behinderung im Bereich Verhalten und sozio-emotionale Entwicklung bestehen Sonderschulen in der Stiftung Schule und Wohnen Mariazell, Sursee, in der Stiftung Schul- und Wohnzentrum, Malters, in der Stiftung Villa Erica, Nebikon, in der Stiftung Jugenddorf St. Georg, Knutwil, im Therapieheim Sonnenblick, Kastanienbaum, und in der Jugendhilfe-Netzwerk Integration AG in Escholzmatt. \*
 
-<sup>2</sup> Weitere Sonderschulen für psychisch- und verhaltensbehinderte Lernende können bei Bedarf anerkannt werden.
+<sup>2</sup> Weitere Sonderschulen für Lernende mit Behinderung im Bereich Verhalten und sozio-emotionale Entwicklung sowie mit psychischen Erkrankungen können bei Bedarf anerkannt werden. \*
 
-<sup>3</sup> Im Einzelfall können verhaltensbehinderte Lernende auch in Regelklassen von privaten Schulen geschult werden.
+<sup>3</sup> Im Einzelfall können Lernende mit Behinderung im Bereich Verhalten und sozio-emotionale Entwicklung auch in Regelklassen von privaten Schulen geschult werden. \*
 
 ###### § 18 Weitere Sonderschulen
 
 <sup>1</sup> ... \*
 
-<sup>2</sup> Lernende mit einer Sprachbehinderung werden durch die Sprachheilschule Mariazell oder das Heilpädagogische Zentrum Hohenrain geschult. \*
+<sup>2</sup> Lernende mit Behinderung im Bereich Sprachentwicklung werden durch die Sprachheilschule Mariazell oder das Heilpädagogische Zentrum Hohenrain geschult. \*
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Körperbehinderte Lernende werden in der Sonderschule der «Rodtegg Stiftung für Menschen mit körperlicher Behinderung», Luzern, geschult. \*
+<sup>4</sup> Lernende mit Behinderung im Bereich Körper, Motorik und Gesundheit werden in der Sonderschule der «Rodtegg Stiftung für Menschen mit körperlicher Behinderung», Luzern, geschult. \*
 
-###### § 18a \* Fachstelle für Früherziehung und Sinnesbehinderungen
+###### § 18a \* Fachstelle für Früherziehung und Integrative Sonderschulung \*
 
-<sup>1</sup> Die Fachstelle für Früherziehung und Sinnesbehinderungen bietet heilpädagogische Früherziehung und Beratung von Lernenden mit Sinnesbehinderungen an.
+<sup>1</sup> Die Fachstelle für Früherziehung und Integrative Sonderschulung bietet heilpädagogische Früherziehung und behinderungsspezifische Beratung in der integrativen Sonderschulung an. \*
+
+<sup>2</sup> Sie besteht aus dem Heilpädagogischen Früherziehungsdienst, dem Audiopädagogischen Dienst, dem Visiopädagogischen Dienst, dem Fachdienst Autismus und dem Fachdienst Integrative Sonderschulung (Bereich kognitive Entwicklung). \*
 
 # 4 Abklärung
 
@@ -176,15 +180,15 @@ beschliesst:
 
 ###### § 22 Klassenbestände
 
-<sup>1</sup> Die durchschnittliche Zahl der Lernenden pro Klasse beträgt bei Lernenden mit
+<sup>1</sup> Die durchschnittliche Zahl der Lernenden pro Klasse beträgt bei Lernenden mit Behinderung im Bereich \*
 
-- a. geistiger Behinderung, bei Schulbildungsfähigkeit
-- b. geistiger Behinderung, bei praktischer Bildungsfähigkeit
-- c. geistiger Behinderung, bei gemischten Klassen von Praktisch- bildungsfähigen und schwer Mehrfachbehinderten
-- d. Körperbehinderung
+- a. \* kognitive Entwicklung, schulischer Schwerpunkt
+- b. \* kognitive Entwicklung, praktischer Schwerpunkt
+- c. \* kognitive Entwicklung, komplexer Bedarf
+- d. \* Körper, Motorik und Gesundheit
 - e. \* …
-- f. Sprachbehinderung
-- g. Verhaltensbehinderung
+- f. \* Sprachentwicklung
+- g. \* Verhalten und sozio-emotionale Entwicklung
 
 <sup>2</sup> Die zuständige Schulleitung kann die Zahl der Lernenden für die einzelnen Klassen je nach Schweregrad der Behinderung, notwendigem Betreuungs- und Förderaufwand und Organisation der Lerngruppen unter der Bedingung reduzieren oder erhöhen, dass die durchschnittliche Klassengrösse innerhalb der Institution eingehalten wird.
 
@@ -192,28 +196,28 @@ beschliesst:
 
 ###### § 23 Verfügbare Lektionen
 
-<sup>1</sup> Für die Klassenbildung wird je Lernende oder Lernenden maximal folgende Lektionenzahl zur Verfügung gestellt: \*
+<sup>1</sup> Für die Klassenbildung wird je Lernenden oder Lernende mit Behinderung maximal folgende Lektionenzahl zur Verfügung gestellt: \*
 
-- a. bei geistiger Behinderung, bei Schulbildungsfähigkeit
+- a. \* im Bereich kognitive Entwicklung, schulischer Schwerpunkt
   -  Kindergarten
   -  Basisstufe / Primarschule
   -  Sekundarschule
-- b. bei geistiger Behinderung, bei praktischer Bildungsfähigkeit
+- b. \* im Bereich kognitive Entwicklung, praktischer Schwerpunkt
   -  Kindergarten
   -  Basisstufe / Primarschule
   -  Sekundarschule
-- c. bei geistiger Behinderung, bei schwerer mehrfacher Behinderung
+- c. \* im Bereich kognitive Entwicklung, komplexer Bedarf
   -  Kindergarten
   -  Basisstufe / Primarschule
   -  Sekundarschule
-- d. bei Körperbehinderung
+- d. \* im Bereich Körper, Motorik und Gesundheit
   -  Kindergarten
   -  Basisstufe / Primarschule
   -  Sekundarschule
-- e. bei Sprachbehinderung
+- e. \* im Bereich Sprachentwicklung
   -  Basisstufe / Primarschule
   -  Sekundarschule
-- f. bei Verhaltensbehinderung
+- f. \* im Bereich Verhalten und sozio-emotionale Entwicklung
   -  Basisstufe / Primarschule
   -  Sekundarschule
 
@@ -233,11 +237,11 @@ beschliesst:
 
 ###### § 24 \* Bestimmung der notwendigen Mittel
 
-<sup>1</sup> Die Dienststelle Volksschulbildung legt die für die integrative sonderpädagogische Förderung notwendigen Massnahmen fest und bestimmt im Rahmen von § 25 die notwendigen Mittel.
+<sup>1</sup> Die Dienststelle Volksschulbildung legt die für die integrative Sonderschulung notwendigen Massnahmen fest und bestimmt im Rahmen von § 25 die notwendigen Mittel. \*
 
 ###### § 25 \* Voraussetzungen bei Regelklassen
 
-<sup>1</sup> Regelklassen, in denen ein Kind mit einer geistigen Behinderung oder einer Verhaltensbehinderung integrativ geschult wird, dürfen nicht mehr als 18 Lernende, in den Basisstufenklassen nicht mehr als 20 Lernende, umfassen. Regelklassen in denen ein Kind mit einer Körper-, Sprach- oder Sinnesbehinderung integrativ geschult wird, dürfen nicht mehr als 20 Lernende, in den Basisstufenklassen nicht mehr als 22 Lernende, umfassen. \*
+<sup>1</sup> Regelklassen, in denen ein Kind mit Behinderung im Bereich kognitive Entwicklung oder im Bereich Verhalten und sozio-emotionale Entwicklung integrativ geschult wird, dürfen nicht mehr als 18 Lernende, in den Basisstufenklassen nicht mehr als 20 Lernende, umfassen. Regelklassen, in denen ein Kind mit Behinderung im Bereich Körper, Motorik und Gesundheit, in den Bereichen Hören und Sehen oder im Bereich Sprachentwicklung integrativ geschult wird, dürfen nicht mehr als 20 Lernende, in den Basisstufenklassen nicht mehr als 22 Lernende, umfassen. \*
 
 <sup>2</sup> Werden zwei behinderte Kinder in einer Regelklasse geschult, so wird die Klassengrösse gemäss Absatz 1 um zwei Lernende gesenkt. Für jedes weitere integrativ geschulte Kind wird die Klassengrösse erneut um zwei Lernende gesenkt.
 
@@ -287,7 +291,7 @@ beschliesst:
 
 ###### § 32 \* Beiträge an die psychotherapeutische Behandlung
 
-<sup>1</sup> Kanton und Gemeinden leisten an die durch die IV und die Krankenkassen nicht gedeckten Kosten der psychotherapeutischen Behandlung beim Institut für Heilpädagogik und Psychotherapie oder einer anderen vergleichbaren Institution je einen Beitrag von 15 Franken pro Lernenden und Lernende und Behandlungseinheit. Die Aufteilung des Gemeindebeitrags richtet sich nach § 29.
+<sup>1</sup> Kanton und Gemeinden können an die durch die IV und die Krankenkassen nicht gedeckten Kosten der psychotherapeutischen Behandlung einen Beitrag von 20 Franken pro Lernenden und Lernende und Behandlungseinheit leisten. Die Aufteilung des Gemeindebeitrags richtet sich nach § 29. \*
 
 ###### § 33 Asylsuchende oder vorläufig aufgenommene Kinder und Jugendliche
 
@@ -321,48 +325,91 @@ G 2007 506
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | G 2007 506 |
 | Ingress | 27.04.2010 | 01.08.2010 | geändert | G 2010 81 |
 | § 2 Abs. 1, b. | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
+| § 3 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 3 Abs. 2 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 4 | 15.12.2020 | 01.02.2021 | Titel geändert | G 2020-102 |
+| § 4 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 4 Abs. 2 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 5 Abs. 2, b. | 24.05.2011 | 01.08.2011 | aufgehoben | G 2011 166 |
 | § 6 | 02.09.2014 | 01.08.2015 | aufgehoben | G 2014 345 |
 | § 8 | 24.05.2011 | 01.08.2011 | Titel geändert | G 2011 166 |
+| § 8 | 15.12.2020 | 01.02.2021 | Titel geändert | G 2020-102 |
 | § 8 Abs. 1 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
+| § 8 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 8 Abs. 2 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 9 | 15.12.2020 | 01.02.2021 | Titel geändert | G 2020-102 |
+| § 9 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 10 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
+| § 10 | 15.12.2020 | 01.02.2021 | Titel geändert | G 2020-102 |
+| § 10 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 11 | 15.12.2020 | 01.02.2021 | Titel geändert | G 2020-102 |
+| § 11 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 12 | 12.04.2011 | 01.08.2011 | geändert | G 2011 135 |
+| § 12 | 15.12.2020 | 01.02.2021 | Titel geändert | G 2020-102 |
+| § 12 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 14 Abs. 2 | 02.09.2014 | 01.08.2015 | aufgehoben | G 2014 345 |
+| § 14 Abs. 3 | 15.12.2020 | 01.02.2021 | eingefügt | G 2020-102 |
 | § 14a | 01.02.2011 | 01.03.2011 | eingefügt | G 2011 72 |
 | § 14a Abs. 1 | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 15 Abs. 1 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
+| § 15 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 15 Abs. 2 | 07.09.2012 | 01.01.2013 | geändert | G 2012 231 |
 | § 15 Abs. 2 | 22.08.2017 | 01.09.2017 | aufgehoben | G 2017-091 |
 | § 15 Abs. 3 | 22.08.2017 | 01.09.2017 | aufgehoben | G 2017-091 |
+| § 16 | 15.12.2020 | 01.02.2021 | Titel geändert | G 2020-102 |
 | § 16 Abs. 1 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 16 Abs. 1 | 04.12.2012 | 01.08.2016 | geändert | G 2012 384 |
+| § 16 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 17 | 15.12.2020 | 01.02.2021 | Titel geändert | G 2020-102 |
 | § 17 Abs. 1 | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 17 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 17 Abs. 2 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 17 Abs. 3 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 18 Abs. 1 | 07.09.2012 | 01.11.2012 | aufgehoben | G 2012 231 |
 | § 18 Abs. 2 | 02.09.2014 | 01.08.2015 | geändert | G 2014 345 |
+| § 18 Abs. 2 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 18 Abs. 3 | 02.09.2014 | 01.08.2015 | aufgehoben | G 2014 345 |
 | § 18 Abs. 4 | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 18 Abs. 4 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 18a | 22.08.2017 | 01.09.2017 | eingefügt | G 2017-091 |
+| § 18a | 15.12.2020 | 01.02.2021 | Titel geändert | G 2020-102 |
+| § 18a Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 18a Abs. 2 | 15.12.2020 | 01.02.2021 | eingefügt | G 2020-102 |
 | § 19 Abs. 1 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 20 Abs. 1 | 01.02.2011 | 01.03.2011 | geändert | G 2011 72 |
 | § 20 Abs. 3 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 20 Abs. 4 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 21 Abs. 1 | 01.02.2011 | 01.03.2011 | geändert | G 2011 72 |
+| § 22 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 22 Abs. 1, a. | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 22 Abs. 1, b. | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 22 Abs. 1, c. | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 22 Abs. 1, d. | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 22 Abs. 1, e. | 02.09.2014 | 01.08.2015 | aufgehoben | G 2014 345 |
+| § 22 Abs. 1, f. | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 22 Abs. 1, g. | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 23 Abs. 1 | 02.09.2014 | 01.08.2015 | geändert | G 2014 345 |
+| § 23 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
+| § 23 Abs. 1, a. | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 23 Abs. 1, a., 1. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 23 Abs. 1, a., 2. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 23 Abs. 1, a., 3. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, b. | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 23 Abs. 1, b., 1. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 23 Abs. 1, b., 2. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 23 Abs. 1, b., 3. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, c. | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 23 Abs. 1, c., 1. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 23 Abs. 1, c., 2. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 23 Abs. 1, c., 3. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, d. | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 23 Abs. 1, d., 1. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 23 Abs. 1, d., 2. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 23 Abs. 1, d., 3. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, e. | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 23 Abs. 1, e., 1. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 23 Abs. 1, e., 2. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
+| § 23 Abs. 1, f. | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 23 Abs. 1, f., 1. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 23 Abs. 1, f., 2. | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
 | § 23 Abs. 2 | 22.08.2017 | 01.09.2017 | geändert | G 2017-091 |
@@ -372,8 +419,10 @@ G 2007 506
 | § 23 Abs. 5 | 01.02.2011 | 01.03.2011 | eingefügt | G 2011 72 |
 | Titel 6 | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
 | § 24 | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
+| § 24 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 25 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 25 Abs. 1 | 20.01.2015 | 01.08.2015 | geändert | G 2015 46 |
+| § 25 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 28 Abs. 1 | 07.01.2020 | 01.01.2020 | geändert | G 2020-002 |
 | § 29 | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
 | § 30 | 24.05.2011 | 01.08.2011 | Titel geändert | G 2011 166 |
@@ -384,6 +433,7 @@ G 2007 506
 | § 30a Abs. 3 | 07.09.2012 | 01.08.2013 | geändert | G 2012 231 |
 | § 31 | 27.04.2010 | 01.08.2010 | geändert | G 2010 81 |
 | § 32 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
+| § 32 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -455,6 +505,52 @@ G 2007 506
 | 22.08.2017 | 01.09.2017 | § 23 Abs. 3<sup>bis</sup> | eingefügt | G 2017-091 |
 | 22.08.2017 | 01.09.2017 | § 23 Abs. 4<sup>bis</sup> | eingefügt | G 2017-091 |
 | 07.01.2020 | 01.01.2020 | § 28 Abs. 1 | geändert | G 2020-002 |
+| 15.12.2020 | 01.02.2021 | § 3 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 3 Abs. 2 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 4 | Titel geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 4 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 4 Abs. 2 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 8 | Titel geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 8 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 8 Abs. 2 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 9 | Titel geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 9 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 10 | Titel geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 10 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 11 | Titel geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 11 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 12 | Titel geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 12 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 14 Abs. 3 | eingefügt | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 15 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 16 | Titel geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 16 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 17 | Titel geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 17 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 17 Abs. 2 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 17 Abs. 3 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 18 Abs. 2 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 18 Abs. 4 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 18a | Titel geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 18a Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 18a Abs. 2 | eingefügt | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 22 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 22 Abs. 1, a. | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 22 Abs. 1, b. | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 22 Abs. 1, c. | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 22 Abs. 1, d. | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 22 Abs. 1, f. | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 22 Abs. 1, g. | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 23 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 23 Abs. 1, a. | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 23 Abs. 1, b. | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 23 Abs. 1, c. | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 23 Abs. 1, d. | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 23 Abs. 1, e. | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 23 Abs. 1, f. | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 24 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 25 Abs. 1 | geändert | G 2020-102 |
+| 15.12.2020 | 01.02.2021 | § 32 Abs. 1 | geändert | G 2020-102 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 896
