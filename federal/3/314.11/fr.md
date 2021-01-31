@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210101-fr-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (Etat le 1<sup>er</sup> janvier 2021)
+du 16 janvier 2019 (Etat le 1<sup>er</sup> février 2021)
 
 Le Conseil fédéral suisse,
 
@@ -684,11 +684,14 @@ Annexe 2
 | 14001. Pratiquer le commerce itinérant sans autorisation (art. 14, al. 1, let. b, et al. 2 de la loi fédérale sur le commerce itinérant) | 200 |
 | 14002. Offrir des marchandises ou des services en violation des interdictions ou restrictions prévues (art. 14, al. 1, let. e, et al. 2 de la loi fédérale sur le commerce itinérant) | 200 |
 | 14003. Ne pas porter sur soi l’autorisation de pratiquer le commerce itinérant dans l’exercice de cette activité (art. 14, al. 1, let. f, et al. 2 de la loi fédérale sur le commerce itinérant) | 20 |
-| **XV.****Ordonnance 2 COVID-19 du 13 mars 2020**[^37] |  |
-| 15001. ... |  |
-| 15002. ... |  |
-| 15003. Infractions aux restrictions en matière de trafic transfrontalier des personnes et des marchandises aux postes frontières (art. 4, al. 4, et 10f, al. 2, let. c, de l’ordonnance 2 COVID-19). | 100 |
-| 15004. Infractions à l’interdiction du tourisme d’achat (art. 3a et 10f, al. 2, let. d, de l’ordonnance 2 COVID-19) | 100 |
+| **XV.****...** |  |
+| XVI. Ordonnance COVID-19 du 19 juin 2020 situation particulière**[^37]** | [tab] |
+| 16001. Organisation d’une manifestation privée interdite (art. 13, let. d, en relation avec l’art. 6, al. 1 et 2, de l’ordonnance COVID-19 situation particulière) | [tab]200 |
+| 16002. Participation à une manifestation interdite (art. 13, let. d, en relation avec l’art. 6, al. 1 et 2, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
+| 16003. Infractions à l’obligation de porter un masque facial dans les véhicules des transports publics, dans les espaces clos et extérieurs accessibles au public des installations et des établissements, y compris les marchés, ainsi que dans les zones d’attente des gares, des arrêts de bus et de tram et des remontées mécaniques, dans les gares, les aéroports ou d’autres zones d’accès aux transports publics (art. 13, let. f, en relation avec les art. 3*a*, al. 1, et 3*b*, al. 1 et 2, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
+| 16004. Participation à un rassemblement dans l’espace public de plus de 5 personnes ou dépassant le nombre maximal de personnes fixé par le canton (art. 13, let. g, en relation avec les art. 3*c*, al. 1, et 8, al. 1, de l’ordonnance COVID-19 situation particulière) | [tab]50 |
+| 16005. Infractions à l’obligation de consommer assis dans un établissement de restauration ou un bar réservé aux clients d’un hôtel (art. 13, let. h, en relation avec l’art. 5*a*, al. 2, let. d, ch. 2, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
+| 16006. Infractions à l’obligation de porter un masque facial lors de la participation à une manifestation politique ou de la société civile ou à une récolte de signatures (art. 13, let. i, en relation avec l’art. 6*c*, al. 2, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
 
 Annexe 3
 
@@ -736,5 +739,5 @@ Les actes suivants sont modifiés comme suit:
 [^34]: RS 923.0
 [^35]: O du 24 novembre 1993 relative à la loi fédérale sur la pêche (RS 923.01)
 [^36]: RS 943.1
-[^37]: RS 818.101.24
+[^37]: RS 818.101.26
 [^38]: Les mod. peuvent être consultées au RO 2019 529.
