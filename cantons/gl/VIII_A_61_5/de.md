@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/5"
 title: "Verordnung zum Spezialfonds Härtefallunterstützungen für Unternehmen im Zusammenhang mit der Covid-19-Pandemie"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194188/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/195145/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33135"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VIII A/61/5
 Verordnung zum Spezialfonds Härtefallunterstützungen
 für Unternehmen im Zusammenhang mit der Covid-19Pandemie
 (kantonale Härtefallverordnung, kHFV)
-Vom 22. Dezember 2020 (Stand 1. Januar 2021)
+Vom 22. Dezember 2020 (Stand 1. Februar 2021)
 
 Der Regierungsrat,
 gestützt auf die Covid-19-Härtefallverordnung1),
@@ -36,34 +36,33 @@ die Voraussetzungen gemäss dem zweiten Abschnitt der Covid19-Härtefallverordnu
 b.
 spätestens seit dem 1. Oktober 2020 ihren Sitz im Kanton Glarus
 haben;
-c.
-im Kanton Glarus eine operative Geschäftstätigkeit ausüben, sodass deren Lohnkosten überwiegend im Kanton Glarus anfallen;
-d.
-keine substantiellen Betreibungen aufweisen; und
-e.
-einer solchen Unterstützung zur Fortsetzung ihrer unternehmerischen oder betrieblichen Tätigkeit bedürfen.
+c. *
+im Kanton Glarus eine operative Geschäftstätigkeit ausüben, sodass ein signifikanter Lohnkostenanteil im Kanton Glarus anfällt;
+d. *
+keine substantiellen Betreibungen aufweisen;
+e. *
+einer solchen Unterstützung zur Fortsetzung ihrer unternehmerischen oder betrieblichen Tätigkeit bedürfen; und
+f. *
+entweder im Sinne von Artikel 5b Covid-19-Härtefallverordnung
+als geschlossen gelten oder aber von einem Umsatzrückgang
+nach Artikel 5 Covid-19-Härtefallverordnung betroffen sind und einer der folgenden Branchen angehören:
+1.
+Eventbereich;
+2.
+Gastronomie und Hotellerie;
+3.
+Kultur- und Freizeiteinrichtungen;
+4.
+Läden des nicht-täglichen Bedarfs;
+5.
+Reiseanbieter und -vermittler;
+6.
+Schausteller;
+7.
+Sportanlagen inkl. Fitnesscenter;
+8.
+touristische Betriebe.
 1
-
-Art. 3
-
-Beitragsart und -höhe
-
-Die Unterstützung wird in Form nicht rückzahlbarer Beiträge im Rahmen
-der verfügbaren Mittel gewährt.
-2
-Die Berechnung des individuellen Härtefallbeitrags (H) richtet sich nach folgender Formel (in Franken), wobei höchstens der jeweils tiefste Betrag zur
-Auszahlung gelangt:
-1
-
-H = 0.5 (A1 + A2) - B - C - D - E ≤ 0.05 (A1 + A2) ≤ 500 000
-Für die Formel in Absatz 2 gilt:
-A1:
-Jahresumsatz 2018;
-A2:
-Jahresumsatz 2019;
-B:
-Jahresumsatz 2020 ≤ 0.3 (A1 + A2);
-3
 
 1)
 
@@ -74,18 +73,69 @@ SBE 2020 51
 1
 
 VIII A/61/5
-Kurzarbeitsentschädigungen im 2020;
-Erwerbsersatz im 2020;
-Beiträge aus dem kantonalen Fonds zur vorübergehenden Unterstützung von Selbstständigerwerbenden.
-4
-Für Unternehmen, welche nach dem 1. Januar 2018 gegründet worden
-sind, wird der massgebende Umsatz nach Artikel 3 Absatz 2 Covid-19-Härtefallverordnung ermittelt.
-5
-Es besteht kein Anspruch auf vollständige Ausschöpfung des sich nach
-diesem Artikel ergebenden Beitrags.
+Anderen Unternehmen als nach Absatz 1 Buchstabe f Ziffern 1–8 können
+Härtefallmassnahmen gewährt werden, wenn sie einen Umsatzrückgang
+nach Artikel 5 Covid-19-Härtefallverordnung erlitten haben und nachweisen,
+dass dieser zu mehr als 75 Prozent auf ausgebliebene Geschäftstätigkeiten
+mit Unternehmen nach Absatz 1 Buchstabe f Ziffern 1–8 zurückzuführen
+ist. *
+2
+
+Art. 3
+
+Beitragsart und -höhe
+
+Die Unterstützung wird in Form nicht rückzahlbarer Beiträge im Rahmen
+der bei Eintritt der Rechtskraft der jeweiligen Entscheide verfügbaren Mittel
+gewährt. *
+2
+Die Berechnung des individuellen Härtefallbeitrags (H) richtet sich nach folgender Formel (in Franken), wobei höchstens der jeweils tiefste Betrag zur
+Auszahlung gelangt:
+1
+
+H = 0.5 (A1 + A2) - B - C - D - E ≤ 0.05 (A1 + A2) ≤ 500 000 ≤
+40 000 pro VZÄ
+*
+2a
+Für Unternehmen nach Artikel 5b Covid-19-Härtefallverordnung gilt folgende Formel (in Franken), wobei höchstens der jeweils tiefste Betrag zur
+Auszahlung gelangt:
+H = 0.5 (A1 + A2) ≤ 0.025 (A1 + A2) ≤ 250 000 ≤ 20 000 pro VZÄ
+*
+2b
+Unter den Voraussetzungen nach Artikel 8 Absatz 2 bis Covid-19-Härtefallverordnung gilt folgende Formel (in Franken), wobei höchstens der jeweils
+tiefste Betrag zur Auszahlung gelangt:
+H = 0.5 (A1 + A2) - B - C - D - E - F ≤ 0.1 (A1 + A2) ≤ 1 500 000 ≤
+40 000 pro VZÄ
+*
+3
+Für die Formeln in den Absätzen 2–2b gilt: *
+A1:
+Jahresumsatz 2018;
+A2:
+Jahresumsatz 2019;
+B: *
+Umsatz über 12 konsekutive Monate 2020/21 ≤ 0.3 (A1 + A2);
 C:
+Kurzarbeitsentschädigungen im 2020;
 D:
-E:
+Erwerbsersatz im 2020;
+E: *
+Beiträge aus dem kantonalen Fonds zur vorübergehenden Unterstützung von Selbstständigerwerbenden;
+F: *
+Umsatz über 12 konsekutive Monate 2020/21;
+VZÄ: * Vollzeitäquivalent.
+4
+…… *
+
+2
+
+VIII A/61/5
+Für Unternehmen, welche bereits vor dem 18. Januar 2021 von einer behördlichen Schliessung betroffen wurden und diese Massnahme besonders
+hart trifft, kann der Wert pro VZÄ bis höchstens 40 000 und der Beitragssatz
+bis zehn Prozent erhöht werden. *
+5
+Es besteht weder Anspruch auf Unterstützung noch auf vollständige Ausschöpfung des sich nach diesem Artikel ergebenden Beitrags. *
+4a
 
 Art. 4
 
@@ -103,10 +153,15 @@ b.
 Handelsregisterauszug sofern eingetragen (max. 3 Monate alt);
 c.
 Betreibungsregisterauszug (max. 3 Monate alt);
-d.
-Abrechnung zum mehrwertsteuerpflichtigen Umsatz oder revidierte Jahresrechnung (Geschäftsumsatz);
+d. *
+Jahresrechnungen 2018 und 2019 (falls vorhanden revidiert) sowie
+provisorische Jahresrechnung 2020 oder mindestens Abrechnung
+zum mehrwertsteuerpflichtigen Umsatz über 12 konsekutive Monate 2020/21;
 e.
 unterschriebene Kopie der Identitätskarte (hinten und vorne, farbig);
+e1. *
+Beleg über nötige Massnahmen, welche zum Schutz der Liquidität
+und Kapitalbasis ergriffen wurden;
 f.
 Verfügung über Erwerbsersatz (bei Einzelunternehmen und Kommanditgesellschaften);
 g.
@@ -128,9 +183,13 @@ gegebenenfalls weitere Dokumente, namentlich Bestätigungen
 über fehlende Angaben, soweit nicht sämtliche hier verlangten Unterlagen beigebracht werden können.
 1
 
-2
+3
 
 VIII A/61/5
+Unternehmen nach Artikel 5b Covid-19-Härtefallverordnung haben den
+Umsatz des Jahres 2020 nicht zu belegen (Bst. d) und brauchen die in Absatz 3 Buchstabe e1 und i bezeichneten Unterlagen nicht einzureichen. *
+4
+
 Art. 5
 
 Gesuchprüfung, Auszahlung
@@ -142,8 +201,7 @@ hierfür Dritte beiziehen.
 Sie macht Plausibilitätschecks und stellt namentlich sicher, dass keine
 Doppelauszahlungen erfolgen.
 3
-Die Beiträge werden gemäss Entscheid einmalig oder in Ausnahmefällen
-gestaffelt ausbezahlt.
+Die Beiträge werden gemäss Entscheid einmalig oder gestaffelt ausbezahlt. *
 4
 Die Staatskasse zeigt dem Bund die Auszahlung der Beiträge an und fordert den Bundesanteil ein.
 1
@@ -167,4 +225,454 @@ Verstösse gegen diese Verordnung können mit Busse bis zu 5000 Franken
 geahndet werden. In schweren Fällen erfolgt eine Verzeigung.
 1
 
-3
+4
+
+VIII A/61/5
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+01.02.2021
+
+01.02.2021
+
+Art. 2 Abs. 1, c.
+
+geändert
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 2 Abs. 1, d.
+
+geändert
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 2 Abs. 1, e.
+
+geändert
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 2 Abs. 1, f.
+
+eingefügt
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 2 Abs. 2
+
+eingefügt
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 3 Abs. 2
+
+geändert
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 3 Abs. 2a
+
+eingefügt
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 3 Abs. 2b
+
+eingefügt
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 3 Abs. 3
+
+geändert
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 3 Abs. 3, B:
+
+geändert
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 3 Abs. 3, E:
+
+geändert
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 3 Abs. 3, F:
+
+eingefügt
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 3 Abs. 3, VZÄ:
+
+eingefügt
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 3 Abs. 4
+
+aufgehoben
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 3 Abs. 4a
+
+eingefügt
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 3 Abs. 5
+
+geändert
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 4 Abs. 3, d.
+
+geändert
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 4 Abs. 3, e1.
+
+eingefügt
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 4 Abs. 4
+
+eingefügt
+
+SBE 2021 04
+
+01.02.2021
+
+01.02.2021
+
+Art. 5 Abs. 3
+
+geändert
+
+SBE 2021 04
+
+5
+
+VIII A/61/5
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 2 Abs. 1, c.
+
+01.02.2021
+
+01.02.2021
+
+geändert
+
+SBE 2021 04
+
+Art. 2 Abs. 1, d.
+
+01.02.2021
+
+01.02.2021
+
+geändert
+
+SBE 2021 04
+
+Art. 2 Abs. 1, e.
+
+01.02.2021
+
+01.02.2021
+
+geändert
+
+SBE 2021 04
+
+Art. 2 Abs. 1, f.
+
+01.02.2021
+
+01.02.2021
+
+eingefügt
+
+SBE 2021 04
+
+Art. 2 Abs. 2
+
+01.02.2021
+
+01.02.2021
+
+eingefügt
+
+SBE 2021 04
+
+Art. 3 Abs. 1
+
+01.02.2021
+
+01.02.2021
+
+geändert
+
+SBE 2021 04
+
+Art. 3 Abs. 2
+
+01.02.2021
+
+01.02.2021
+
+geändert
+
+SBE 2021 04
+
+Art. 3 Abs. 2a
+
+01.02.2021
+
+01.02.2021
+
+eingefügt
+
+SBE 2021 04
+
+Art. 3 Abs. 2b
+
+01.02.2021
+
+01.02.2021
+
+eingefügt
+
+SBE 2021 04
+
+Art. 3 Abs. 3
+
+01.02.2021
+
+01.02.2021
+
+geändert
+
+SBE 2021 04
+
+Art. 3 Abs. 3, B:
+
+01.02.2021
+
+01.02.2021
+
+geändert
+
+SBE 2021 04
+
+Art. 3 Abs. 3, E:
+
+01.02.2021
+
+01.02.2021
+
+geändert
+
+SBE 2021 04
+
+Art. 3 Abs. 3, F:
+
+01.02.2021
+
+01.02.2021
+
+eingefügt
+
+SBE 2021 04
+
+Art. 3 Abs. 3, VZÄ:
+
+01.02.2021
+
+01.02.2021
+
+eingefügt
+
+SBE 2021 04
+
+Art. 3 Abs. 4
+
+01.02.2021
+
+01.02.2021
+
+aufgehoben
+
+SBE 2021 04
+
+Art. 3 Abs. 4a
+
+01.02.2021
+
+01.02.2021
+
+eingefügt
+
+SBE 2021 04
+
+Art. 3 Abs. 5
+
+01.02.2021
+
+01.02.2021
+
+geändert
+
+SBE 2021 04
+
+Art. 4 Abs. 3, d.
+
+01.02.2021
+
+01.02.2021
+
+geändert
+
+SBE 2021 04
+
+Art. 4 Abs. 3, e1.
+
+01.02.2021
+
+01.02.2021
+
+eingefügt
+
+SBE 2021 04
+
+Art. 4 Abs. 4
+
+01.02.2021
+
+01.02.2021
+
+eingefügt
+
+SBE 2021 04
+
+Art. 5 Abs. 3
+
+01.02.2021
+
+01.02.2021
+
+geändert
+
+SBE 2021 04
+
+6
