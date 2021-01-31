@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/821"
 title: "Legge federale del 5 ottobre 2007 sulle lingue nazionali e la comprensione tra le comunità linguistiche (Legge sulle lingue, LLing)"
 short: "LLing"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2009-821-20170101-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2009-821-20210201-it-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sulle lingue nazionali e la comprensione<br>tra le comunità l
 
 (Legge sulle lingue, LLing)
 
-del 5 ottobre 2007 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
+del 5 ottobre 2007 (Stato 1° febbraio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 4, 18 e 70 della Costituzione federale[^1];<br>visto il rapporto della Commissione della scienza, dell’educazione e della cultura<br>del Consiglio nazionale del 15 settembre 2006[^2];
+visti gli articoli 4, 18 e 70 della Costituzione federale[^1]; <br>visto il rapporto della Commissione della scienza, dell’educazione e della cultura<br>del Consiglio nazionale del 15 settembre 2006[^2];
 
 visto il parere del Consiglio federale del 18 ottobre 2006[^3],
 
@@ -243,11 +243,13 @@ Entro i limiti dei crediti stanziati, la Confederazione concede ai Cantoni dei G
 
 La medesima misura non può beneficiare di più aiuti finanziari secondo la presente legge.
 
-###### Art. 25 Rapporto e valutazione
+###### Art. 25 Rapporto, valutazione e statistica[^9]
 
 <sup>1</sup> I Cantoni, le organizzazioni e le istituzioni riferiscono periodicamente alla Confederazione sull’impiego degli aiuti finanziari.
 
 <sup>2</sup> La Confederazione verifica regolarmente l’adeguatezza e l’efficacia delle misure.
+
+<sup>3</sup> Con la collaborazione dei Cantoni, allestisce una statistica sugli scambi in ambito scolastico di cui all’articolo 14. I Cantoni mettono a disposizione della Confederazione i dati necessari in forma standardizzata.[^10]
 
 # Sezione 7: Disposizioni finali
 
@@ -261,7 +263,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2010<br>Numero I dell’allegato: entra in vigore contemporaneamente all’ordinanza sulle lingue[^9]
+Data dell’entrata in vigore: 1° gennaio 2010<br>Numero I dell’allegato: entra in vigore contemporaneamente all’ordinanza sulle lingue[^11]
 
 Allegato
 
@@ -271,22 +273,24 @@ Allegato
 
 I
 
-La legge federale del 6 ottobre 1995[^10] sugli aiuti finanziari per la salvaguardia e la promozione della lingua e cultura romancia e italiana è abrogata.
+La legge federale del 6 ottobre 1995[^12] sugli aiuti finanziari per la salvaguardia e la promozione della lingua e cultura romancia e italiana è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^11]
+...[^13]
 
 [^1]: RS 101
 [^2]: FF 2006 8229
 [^3]: FF 2006 8295
 [^4]: RS 172.010
-[^5]: Nuovo testo giusta il n. 15 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^5]: Nuovo testo giusta l’all. n. 15 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 [^6]: RS 170.512
-[^7]: Nuovo giusta il n. 5 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^7]: Nuovo giusta l’all. n. 5 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^8]: RS 170.512
-[^9]: DCF del 4 dic. 2009.
-[^10]: [RU 1996 2280 2514]
-[^11]: Le mod. possono essere consultate alla RU 2009 6605.
+[^9]: Nuovo testo giusta il n. I della LF del 25 set. 2020 in vigore dal 1° feb. 2021 (RU 2021 48; FF 2020 2813).
+[^10]: Introdotto dal n. I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 48; FF 2020 2813).
+[^11]: DCF del 4 dic. 2009.
+[^12]: [RU 1996 2280 2514]
+[^13]: Le mod. possono essere consultate alla RU 2009 6605.

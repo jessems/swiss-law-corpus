@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/821"
 title: "Lescha federala dals 5 d'october 2007 davart las linguas naziunalas e la chapientscha tranter las cuminanzas linguisticas (Lescha da linguas, LLing)"
 short: "LLing"
 lang: "rm"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20170101/rm/xml/fedlex-data-admin-ch-eli-cc-2009-821-20170101-rm-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20210201/rm/xml/fedlex-data-admin-ch-eli-cc-2009-821-20210201-rm-xml-11.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart las linguas naziunalas e la chapientscha tranter las c
 
 (Lescha da linguas, LLing)
 
-dals 5 d’october 2007 (stadi dal 1. da schaner 2017)
+dals 5 d’october 2007 (stadi dal 1. da favrer 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -243,11 +243,13 @@ En il rom dals credits approvads conceda la Confederaziun agids finanzials als c
 
 Per la medema mesira na pon betg vegnir concedids plirs agids finanzials tenor questa lescha.
 
-###### Art. 25 Rapport ed evaluaziun
+###### Art. 25 Rapport, evaluaziun e statistica[^9]
 
 <sup>1</sup> Ils chantuns, las organisaziuns e las instituziuns rapportan periodicamain a la Confederaziun davart il diever dals agids finanzials.
 
 <sup>2</sup> La Confederaziun examinescha regularmain l’opportunitad e l’efficacitad da las mesiras.
+
+<sup>3</sup> En collavuraziun cun il chantuns fa ella ina statistica davart il barat scolastic tenor l’artitgel 14. Ils chantuns mettan a disposiziun a la Confederaziun las datas necessarias en ina furma standardisada.[^10]
 
 # 7. part Disposiziuns finalas
 
@@ -261,7 +263,7 @@ L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta.
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur:[^9] 1. da schaner 2010
+Data da l’entrada en vigur:[^11] 1. da schaner 2010
 
 La cifra I da l’agiunta vegn messa en vigur il medem mument sco l’Ordinaziun da linguas.
 
@@ -273,13 +275,13 @@ Agiunta
 
 I
 
-La Lescha federala dals 6 d’october 1995[^10] davart agids finanzials per mantegnair e promover la lingua e cultura rumantscha e taliana vegn abolida.
+La Lescha federala dals 6 d’october 1995[^12] davart agids finanzials per mantegnair e promover la lingua e cultura rumantscha e taliana vegn abolida.
 
 II
 
 Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
-…[^11]
+…[^13]
 
 [^1]: SR 101
 [^2]: BBl 2006 8977
@@ -289,6 +291,8 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 [^6]: SR 170.512
 [^7]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 26 da sett. 2014, en vigur dapi il 1. da schan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^8]: SR 170.512
-[^9]: COCF dals 4 da dec. 2009.
-[^10]: [AS 1996 2280 2514]
-[^11]: Las midadas pon vegnir consultadas en la AS 2009 6605.
+[^9]: Versiun tenor la cifra I da la LF dals 25 da sett. 2020, en vigur dapi il 1. da favr. 2021 (AS 2021 48; BBl 2020 3131).
+[^10]: Integrà tras la cifra I da la LF dals 25 da sett. 2020, en vigur dapi il 1. da favr. 2021 (AS 2021 48; BBl 2020 3131).
+[^11]: COCF dals 4 da dec. 2009.
+[^12]: [AS 1996 2280 2514]
+[^13]: Las midadas pon vegnir consultadas en la AS 2009 6605.
