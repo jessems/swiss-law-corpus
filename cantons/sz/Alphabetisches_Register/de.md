@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "Alphabetisches Register"
 title: "Alphabetisches Register"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/189666/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/206710/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32680"
 format: "pdf-layout"
 ---
@@ -154,7 +154,7 @@ Berufsmaturität, Reglement 622.211
 
 Berufsfachschulen
 
-- – Personal- und Besoldungsreglement für die Lehrpersonen an Mittel-und Berufsfachschulen 145.112
+- – Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen 145.112
 - – Reglement über die Brückenangebote an den Berufsfachschulen 622.112
 
 Beschaffungswesen, öffentliches
@@ -208,16 +208,14 @@ Bodenverbesserungen siehe Landwirtschaftsgesetz, Landwirtschaftsverordnung und F
 
 Brückenangebote an den Berufsfachschulen, Reglement 622.112
 
-Bundesgesetze und -beschlüsse
-
 Bundessteuer, direkte, KVVzBG 171.111
-
-# Alphabetisches Register
 
 Bürgerrecht
 
 - – Bürgerrechtsgesetz (KBüG) 110.100
 - – Bürgerrechtsverordnung (KBüV) 110.111
+
+# Alphabetisches Register
 
 Bürgschaftsfonds des Kantons Schwyz, G 322.110
 
@@ -228,6 +226,8 @@ BVG-Aufsicht siehe Zentralschweizer BVG- und Stiftungsaufsicht
 Campingplätze siehe Zeltplätze
 
 Collegium Germanicum in Rom, Freiplatz, Breve Papst Gregor XVI. 160.110.2
+
+Covid-19-Epidemie, VO 571.212
 
 # D
 
@@ -271,7 +271,7 @@ Einwohnermeldewesen
 - – G (EMG) 111.110
 - – V (EMV) 111.111
 
-Elektive Eingriffe, Kostenübernahme V 361.211
+Elektive Eingriffe, Kostenübernahme, VO 361.211
 
 Elektrizitätswerke siehe Wasserrechtskonzessionen
 
@@ -288,7 +288,10 @@ Enteignung
 
 Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder, G 140.520
 
-Epidemien, KVVzBG 571.211
+Epidemien
+
+- – Covid-19-Epidemie, VO 571.212
+- – KVVzBG 571.211
 
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
@@ -425,6 +428,15 @@ Gebühren
 - – Schiffsabgaben 784.100
 - – Verwaltung und Rechtspflege 173.111
 
+Geldspiele
+
+- – Beitritt zum gesamtschweizerischen Geldspielkonkordat, KRB 542.210
+- – Beitritt zur interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen, KRB 542.220
+- – EGzBG 542.100
+- – Gesamtschweizerisches Geldspielkonkordat (GSK) 542.210.1
+- – Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020) 542.220.1
+- – VOzEGzBG 542.111
+
 Geleitete Volksschulen, Weisungen 611.213
 
 Gemeindebehörden, Amtseinweis und Vereidigung, RRB 150.211
@@ -437,7 +449,7 @@ Gemeindeschreiber, Prüfung und Wahl, Reglement 152.113
 
 Geoinformation
 
-- – Gebühren und Nutzungsmodalitäten im Bereich der Geoinformation (Geb-Geoi), VO 214.112
+- – Gebühren und Nutzungsmodalitäten im Bereich der Geoinformation (GebGeoi), VO 214.112
 - – Kantonales Geoinformationsgesetz (KGeoiG) 214.110
 - – VOzKGeoiG (KGeoiV) 214.111
 
@@ -445,6 +457,8 @@ Geschäftsordnung
 
 - – für den Kantonsrat (GOKR) 142.110
 - – für den Regierungsrat 143.112
+
+# Alphabetisches Register
 
 Gesundheitspflege, Weisungen 614.111
 
@@ -457,9 +471,6 @@ Gewässer, Materialentnahmen, VO 454.110
 Gewässerschutz
 
 - – EGzGSchG 712.110
-- – VVzGschG 712.111
-
-# Alphabetisches Register
 
 Gewässerverbauungen siehe Wasserrecht
 
@@ -473,7 +484,10 @@ Grenzbereinigung und Landumlegung, G 400.210
 
 Grundbuch
 
-- – Anmerkung von Sondernutzungsrechten und von öffentlich-rechtlichen Eigentumsbeschränkungen im Grundbuch, VO 213.421
+- – Anmerkung von Sondernutzungsrechten und von öffentlich-rechtlichen
+
+Eigentumsbeschränkungen im Grundbuch, VO 213.421
+
 - – Aufnahme der Grundstücke des Kantons, der Bezirke und der Gemeinden sowie der Kirchengüter ins Grundbuch, G 213.420
 - – Bereinigung der dinglichen Rechte, Anlage und Führung des eidg. Grundbuchs, G 213.410
 - – Einführung des eidgenössischen Grundbuchs, G 213.400
@@ -495,13 +509,13 @@ Grundstücke
 
 Gymnasien siehe Mittelschulen
 
+# Alphabetisches Register
+
 # H
 
 Haft-, Straf- und Massnahmenvollzugsverordnung (HSMV) 250.311
 
 Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre (Staatshaftungsgesetz, StHG), G 140.100
-
-# Alphabetisches Register
 
 Handelshemmnisse
 
@@ -543,6 +557,8 @@ Hochschulkonkordat
 - – Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat), KRB 631.510
 - – Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) 631.510.1
 
+# Alphabetisches Register
+
 Hochwasserschutz
 
 - – Hüttenseeabfluss, Übereinkunft 453.311.1
@@ -550,8 +566,6 @@ Hochwasserschutz
 - – Riemenstaldnerbach 453.110, 453.110.1
 - – Vierwaldstättersee 453.210, 453.210.1
 - – Zürichsee, Regulierung, provisorisches Reglement 453.411.1
-
-# Alphabetisches Register
 
 Hopfräben, VO betreffend Schutz und Nutzung 722.315
 
@@ -594,14 +608,14 @@ Kantonalbank
 - – Erhöhung des Dotationskapitals, KRB 321.120
 - – G (SZKBG) 321.100
 
+# Alphabetisches Register
+
 Kantonalkirchen
 
 - – Evangelisch-reformierte Kantonalkirche, Verfassung 160.310, 160.310.1
 - – Römisch-katholische Kantonalkirche, Verfassung 160.210, 160.210.1
 
 Kantonspolizei siehe Polizei
-
-# Alphabetisches Register
 
 Kantonsrat
 
@@ -639,7 +653,7 @@ Krankenversicherung
 - – EGzBG über die Krankenversicherung, KRB 361.110
 - – Kostenübernahme bei ausserkantonaler stationärer Spitalbehandlung, VO 361.411
 - – Pflegefinanzierungsverordnung 361.511
-- – Kostenübernahme bei elektiven Eingriffen V 361.211
+- – Kostenübernahme bei elektiven Eingriffen, VO 361.211
 - – VVzEGzBG über die Krankenversicherung 361.111
 - – Zulassung von Leistungserbringern, Einschränkung, VVzVO 572.211
 
@@ -648,13 +662,9 @@ Kultureinrichtungen, überregionale
 - – Vereinbarung über interkantonale Zusammenarbeit, KRB 671.120
 - – Vereinbarung über interkantonale Zusammenarbeit 671.120.1
 
-Kulturpflege, Fonds zur Förderung der Kultur, VO 671.111
-
-Kunstdenkmäler siehe Denkmalschutz
-
-Kurtaxen, G (KTG) 314.100
-
 # Alphabetisches Register
+
+Kunstdenkmäler siehe Denkmalschutz Kurtaxen, G (KTG) 314.100
 
 # L
 
@@ -700,17 +710,21 @@ Lieferungsausschreibungen siehe Beschaffungswesen
 
 Linthkanal siehe Zürichsee
 
+# Alphabetisches Register
+
 Linthwerk
 
 - – Interkantonale Vereinbarung zwischen den Kantonen Glarus, Schwyz, St. Gallen und Zürich, KRB 453.120
 - – Interkantonale Vereinbarung zwischen den Kantonen Glarus, Schwyz, St. Gallen und Zürich 453.120.1
 
-# Alphabetisches Register
-
 Lotterien
 
-- – KGzBG 542.210
-- – Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal und gesamtschweizerisch durchgeführten Lotterien und Wetten 542.220, 542.220.1
+- – Beitritt zum gesamtschweizerischen Geldspielkonkordat, KRB 542.210
+- – Beitritt zur interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen, KRB 542.220
+- – Geldspiele, EGzBG 542.100
+- – Geldspiele, VOzEGzBG 542.111
+- – Gesamtschweizerisches Geldspielkonkordat (GSK) 542.210.1
+- – Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020) 542.220.1
 
 Luftfahrt, Zuständigkeitsordnung zum Luftfahrtgesetz, VO 785.111
 
@@ -742,6 +756,8 @@ Medizin, hochspezialisierte
 - – Interkantonale Vereinbarung (IVHSM), KRB 574.310
 - – Interkantonale Vereinbarung (IVHSM) 574.310.1
 
+# Alphabetisches Register
+
 Melioration der Linthebene in den Kantonen Schwyz und St. Gallen
 
 - – Interkantonale Vereinbarung, KRB 312.320
@@ -752,8 +768,6 @@ Messgesetz, KVV 330.211
 Miete und Pacht, EGzOR 217.110
 
 Migrationsgesetz siehe Ausländerinnen und Ausländer
-
-# Alphabetisches Register
 
 Mittelschulen
 
@@ -789,18 +803,19 @@ Natur- und Landschaftsschutz
   - – Bätzimatt 722.114
   - – Frauenwinkel 722.111
   - – Hopfräben 722.315
-  - – Ibergeregg 722.314
-    - – Moorlandschaft Rothenthurm 722.311
-    - – Nuoler Ried 722.113
-    - – Sägel und Schutt sowie Lauerzersee 722.211
-    - – Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig 722.313
+
+# Alphabetisches Register
+
+- – Ibergeregg 722.314
+- – Moorlandschaft Rothenthurm 722.311
+- – Nuoler Ried 722.113
+- – Sägel und Schutt sowie Lauerzersee 722.211
+- – Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig 722.313
 
 Normalarbeitsvertrag
 
 - – Arbeitnehmer in der Landwirtschaft 217.112
 - – hauswirtschaftliche Arbeitnehmer 217.111
-
-# Alphabetisches Register
 
 Notare
 
@@ -809,7 +824,11 @@ Notare
 
 Nuoler Ried, Schutzverordnung 722.113
 
+Nutzungsplan, Anschluss Steinerstrasse, Schwyz, VO 400.314
+
 Nutzungsplanung, Entwicklungsachse Urmiberg, Teil Brunnen Nord, VO 400.313
+
+Nutzungsplanung Entwicklungsachse Urmiberg, Teil Seewen Schwyz, VO 400.315
 
 # O
 
@@ -834,6 +853,8 @@ Ordnungsbussen
 
 Organisation des Regierungsrates und der kantonalen Verwaltung, Regierungs- und Verwaltungsorganisationsgesetz (RVOG) 143.110
 
+# Alphabetisches Register
+
 # P
 
 Pädagogische Hochschule Schwyz
@@ -845,8 +866,6 @@ Pädagogische Hochschule Schwyz
 - – Studien- und Prüfungsreglement 631.413
 - – Studien- und Prüfungsreglement des Masterstudiengangs in Fachdidaktik Medien und Informatik 631.414
 - – VO 631.411
-
-# Alphabetisches Register
 
 Pauschale Steueranrechnung (KVPStA), Kantonale VO 171.311
 
@@ -882,6 +901,8 @@ Polizei
 - – Interkantonale Polizeischule Hitzkirch, Konkordat 520.220.1
 - – Polizeigesetz (PolG) 520.110
 
+# Alphabetisches Register
+
 Polizeiliche Zusammenarbeit in der Zentralschweiz
 
 - – Polizeikonkordat, KRB 520.250
@@ -894,9 +915,7 @@ Private Volksschulen, Weisungen zur Führung 618.111
 Psychiatrische Klinik Oberwil-Zug
 
 - – Psychiatriekonkordat, KRB 574.210
-- – Psychiatriekonkordat 574.210.1
-
-# Alphabetisches Register
+- – Psychiatriekonkordat, 574.210.1
 
 # Q
 
@@ -931,6 +950,8 @@ Riemenstaldnerbach
 
 Rohrleitungsgesetz, EGzRLG 420.310
 
+# Alphabetisches Register
+
 Rothenthurm
 
 - – Moorlandschaft, Schutzverordnung 722.311
@@ -947,8 +968,6 @@ Salzverkauf
 
 - – Interkantonale Vereinbarung, KRB 315.110
 - – Interkantonale Vereinbarung 315.110.1
-
-# Alphabetisches Register
 
 Sauerstoff und Kalziumkarbid, VV zur bundesrätlichen VO 351.520
 
@@ -980,6 +999,8 @@ Schulkoordination
 
 Schulreglement über die Rechte und Pflichten der Lehrpersonen und Schülerinnen und Schüler an der Volksschule (Schulreglement) 611.212
 
+# Alphabetisches Register
+
 Schulsport siehe Turnen und Sport
 
 Schwantenau, Roblosen, Breitried usw., Schutzverordnung 722.313
@@ -997,8 +1018,6 @@ Seeregulierungen
 - – Zürichsee, provisorisches Reglement 453.411.1
 
 Seilbahnen siehe Luftseilbahnen und Skilifte
-
-# Alphabetisches Register
 
 Sicherheitsstützpunkt Biberbrugg, G 250.100
 
@@ -1028,13 +1047,15 @@ Spezialdienste der Volksschule, kantonale, VO 614.211
 
 Spielbankenabgabe, kantonale, VO 172.611
 
-Spiel- und Unterhaltungsautomaten, G über die gewerbsmässige Verwendung 542.110
-
 Spitalgesetz (SpitG) 574.110
 
 Sport siehe Turnen und Sport
 
-Staatspersonal siehe Personal und Besoldung, Dienstsverhältnis
+# Alphabetisches Register
+
+Staatsanwaltschaft, Organisation (VOSta), VO 231.111
+
+Staatspersonal siehe Personal und Besoldung, Dienstverhältnis
 
 Steuern
 
@@ -1048,9 +1069,6 @@ Steuern
 - – Pauschale Steueranrechnung (KVPStA), Kantonale VO 171.311
 - – Quellensteuerverordnung (KQStV) 172.311
 - – Rückerstattung des zusätzlichen Steuerrückbehalts der Vereinigten Staaten von Amerika (KRV-USA), VO 171.411
-
-# Alphabetisches Register
-
 - – Schiffsabgaben, G 784.100
 - – Steuerabkommen, Ausschluss, Konkordate 172.410, 172.410.1, 172.411
 - – Steuerbezugsverordnung 172.212
@@ -1083,6 +1101,8 @@ Strassen
 - – Strassenverordnung (StraV) 442.111
 - – Vereinbarung zwischen dem Regierungsrat des Kantons Zürich und dem Regierungsrat des Kantons Schwyz betreffend Strassen 442.412.1
 
+# Alphabetisches Register
+
 Strassenverkehr, EGzSVG 782.110
 
 - – siehe auch Motorfahrzeuge
@@ -1099,8 +1119,6 @@ Südostbahn
 - – Energielieferung, Vertrag 781.321
 - – Finanzielle Wiederaufrichtung (Privatbahnhilfe) 781.330, 781.330.1
 
-# Alphabetisches Register
-
 # T
 
 Technikum Rapperswil
@@ -1114,9 +1132,9 @@ Tuberkulose, KVVzBG 571.211
 
 Turnen und Sport
 
-- – Förderung des Sports, VO 681.211
 - – Organisation und die Finanzierung des freiwilligen Schulsports, Weisungen 681.312
 - – Bewegungs- und Sportunterricht in der Volks- und Mittelschule, Weisungen 681.311
+- – Sport, VO 681.211
 
 # U
 
@@ -1132,6 +1150,8 @@ Umweltschutz
 
 Unfallverhütung nach Unfallversicherungsgesetz, KVVzBG 351.111
 
+# Alphabetisches Register
+
 Unglücksfälle siehe Katastrophenhilfe
 
 Universitätsvereinbarung, interkantonale
@@ -1146,8 +1166,6 @@ Unterrichtsorganisation an der Volksschule, Weisungen 613.111
 # V
 
 Verantwortlichkeit der Funktionäre, Haftung des Gemeinwesens (Staatshaftungsgesetz, StHG), G 140.100
-
-# Alphabetisches Register
 
 Verfassung 100.100
 
@@ -1180,6 +1198,8 @@ ViCLAS-Konkordat
 - – Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten, KRB 520.240
 - – Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten 520.240.1
 
+# Alphabetisches Register
+
 Vierwaldstättersee
 
 - – Fischerei 772.111.1, 772.112
@@ -1197,9 +1217,6 @@ Volksschule
 - – Private Volksschulen, Weisungen zur Führung 618.111
 - – Rechte und Pflichten der Lehrpersonen und Schülerinnen und Schüler, Schulreglement 611.212
 - – Schülerinnen- und Schülerbeurteilung, Promotion und Übertritte an der Volksschule (Promotionsreglement), Reglement 613.211
-
-# Alphabetisches Register
-
 - – Spezialdienste der Volksschule, kantonale, VO 614.211
 - – Volksschulgesetz (VSG) 611.210
 - – Volksschulverordnung (VSV) 611.211
@@ -1224,7 +1241,9 @@ Wappen des Standes Schwyz, Festlegung der Grösse, RRB 100.111
 Wasserrecht
 
 - – Wasserrechtsgesetz (KWRG) 451.100
-- – VVzWRG (KWRV) 451.111
+- – Wasserverordnung 451.111
+
+# Alphabetisches Register
 
 Wasserrechtskonzessionen
 
@@ -1247,18 +1266,16 @@ Wehrpflichtersatz
 
 Weinbau (WBV), VO 312.711
 
-# Alphabetisches Register
-
 Wetten
 
-- – KGzBG 542.210
-- – Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal und gesamtschweizerisch durchgeführten Lotterien und Wetten 542.220, 542.220.1
+- – Beitritt zum gesamtschweizerischen Geldspielkonkordat, KRB 542.210
+- – Beitritt zur interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen, KRB 542.220
+- – Geldspiele, EGzBG 542.100
+- – Geldspiele, VOzEGzBG 542.111
+- – Gesamtschweizerisches Geldspielkonkordat (GSK) 542.210.1
+- – Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020) 542.220.1
 
 Wildwachsende Pflanzen siehe Natur- und Landschaftsschutz
-
-Wirkungsorientierte Verwaltungsführung (WOV)
-
-- – Versuchsweise Einführung in den Gemeinden und Bezirken, VO 152.112
 
 Wirtschaftsförderung, G 311.100
 
@@ -1271,6 +1288,8 @@ Wohnwagen siehe Planungs- und Baugesetz, Zeltplätze
 # Z
 
 Zeltplätze, Errichtung und Betrieb, G 543.110
+
+# Alphabetisches Register
 
 Zentralschweizer BVG- und Stiftungsaufsicht
 
@@ -1292,8 +1311,6 @@ Zugersee
 
 - – Fischerei 772.310, 772.310.1, 772.311
 - – Kitesurfen, VO 784.331
-
-# Alphabetisches Register
 
 Zürichsee, Linthkanal und Walensee
 
