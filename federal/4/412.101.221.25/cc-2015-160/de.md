@@ -4,8 +4,8 @@ sr: "412.101.221.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/160"
 title: "Verordnung des SBFI vom 10. Februar 2015 über die berufliche Grundbildung Uhrenarbeiterin/Uhrenarbeiter mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/160/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2015-160-20180101-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/160/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2015-160-20210201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Uhrenarbeiterin/Uhrenarbeiter <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 10. Februar 2015 (Stand am 1. Januar 2018)
+vom 10. Februar 2015 (Stand am 1. Februar 2021)
 
 | 49208 | Uhrenarbeiterin EBA/Uhrenarbeiter EBA Opératrice en horlogerie AFP/opérateur en horlogerie AFP Operatrice in orologeria CFP/operatore in orologeria CFP |
 |---|---|
@@ -32,7 +32,7 @@ verordnet:*[^4]*
 
 Uhrenarbeiterinnen und Uhrenarbeiter auf Stufe EBA beherrschen namentlich die folgenden Tätigkeiten und zeichnen sich durch folgende Kenntnisse, Fähigkeiten und Haltungen aus:
 
-- a. Sie arbeiten in Uhrenateliers in den Bereichen Zusammensetzen von mechanischen und elektronischen Uhrwerken, Einschalen, Aufsetzen der Zeiger und des Zifferblatts sowie Regulieren;
+- a.[^5] Sie arbeiten in Uhrenateliers in den Bereichen Zusammensetzen von mechanischen und elektronischen Uhrwerken, Einschalen, Aufsetzen der Zeiger und des Zifferblatts, Regulieren sowie Zusammensetzen von Bestandteilen der Ausstattung (Habillage).
 - b. Sie führen die Arbeitsgänge ihres Berufes zuverlässig aus und halten sich an die Weisungen der Werkstattleiterinnen und -leiter und an die betrieblichen Abläufe. Sie sind in der Lage, ihre Aufgaben selbstständig, im Team oder in Produktionszellen auszuführen.
 
 <sup>2</sup>
@@ -40,7 +40,8 @@ Uhrenarbeiterinnen und Uhrenarbeiter auf Stufe EBA beherrschen namentlich die fo
 Innerhalb des Berufs der Uhrenarbeiterin oder des Uhrenarbeiters auf Stufe EBA gibt es die folgenden Schwerpunkte:
 
 - a. Zusammensetzen;
-- b. Regulieren.
+- b. Regulieren;
+- c.[^6] Ausstattung (Habillage).
 
 <sup>3</sup> Der Schwerpunkt wird vor Beginn der beruflichen Grundbildung vom Lehrbetrieb bestimmt. Er wird im Lehrvertrag festgehalten.
 
@@ -52,7 +53,7 @@ Innerhalb des Berufs der Uhrenarbeiterin oder des Uhrenarbeiters auf Stufe EBA g
 
 ###### Art. 3 Modulare Ausbildung
 
-<sup>1</sup> Die berufliche Grundbildung Uhrenarbeiterin oder Uhrenarbeiter kann für Erwachsene auch in modularer Form berufsbegleitend angeboten werden.
+<sup>1</sup> Die berufliche Grundbildung Uhrenarbeiterin oder Uhrenarbeiter kann für Erwachsene auch in modularer Form angeboten werden.[^7]
 
 <sup>2</sup> Zur modularen Ausbildung zugelassen sind Personen, die bei Beginn der Ausbildung mindestens 20 Jahre alt sind.
 
@@ -81,10 +82,11 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
   Zusammensetzen von Bestandteilen:
   - 1. Bestandteile von einfachen mechanischen und automatischen Uhrwerken sowie einfachen Kalenderuhren zusammensetzen,
   - 2. Massprüfungen sowie funktionelle und ästhetische Kontrollen vornehmen,
-  - 3. elektronische Uhrwerke zusammensetzen,
+  - 3.[^8] Bestandteile von Uhrwerken zusammensetzen,
   - 4. aufsetzen und einschalen,
   - 5. herkömmliche Regulierungsarbeiten durchführen,
-  - 6. regulieren und industrielle Fertigstellung vornehmen;
+  - 6. regulieren und industrielle Fertigstellung vornehmen,
+  - 7.[^9] Bestandteile der Ausstattung (Habillage) zusammensetzen;
 - c.
   Einhalten von Produktionsstandards:
   - 1. Die eigene Arbeit im Produktionsverlauf prüfen,
@@ -103,11 +105,12 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 Je nach gewähltem Schwerpunkt müssen zudem folgende Handlungskompetenzen erlangt werden:
 
 - a. Schwerpunkt Zusammensetzen: Handlungskompetenzen Abs. 1 Bst. b Ziff. 3–4;
-- b. Schwerpunkt Regulieren: Handlungskompetenzen Abs. 1 Bst. b Ziff. 5–6.
+- b. Schwerpunkt Regulieren: Handlungskompetenzen Abs. 1 Bst. b Ziff. 5–6;
+- c.[^10] Schwerpunkt Ausstattung (Habillage): Handlungskompetenzen nach Absatz 1 Buchstabe b Ziffern 4 und 7.
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
-###### Art. 6[^5]
+###### Art. 6[^11]
 
 <sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensymbole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie ihnen.
 
@@ -131,20 +134,20 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 | Unterricht | 1. Lehrjahr | 2. Lehrjahr | Total |
 |---|---|---|---|
-| a. Berufskenntnisse |  |  |  |
-| – Fertigen von branchenspezifischen Werkzeugen und Ausrüstung | [tab]70 | [tab]60 | [tab]130 |
-| – Zusammensetzen von Einzelteilen, | [tab]110 | [tab]100 | [tab]210 |
+| a. Berufskenntnisse | [tab] | [tab] | [tab] |
+| – Fertigen von branchenspezifischen Werkzeugen und Ausrüstung | [tab]60 | [tab]60 | [tab]120 |
+| – Zusammensetzen von Einzelteilen, | [tab]120 | [tab]100 | [tab]220 |
 | *–**einschliesslich: schwerpunktbezogener Unterricht,* | [tab]*(20)* | [tab]*(20)* | [tab] |
-| *–**einschliesslich: anwenden der Richtlinien bezüglich Arbeitssicherheit, Gesundheits- und Umweltschutz* | [tab]*(20)* | [tab] | [tab] |
+| *–**einschliesslich: Anwenden der Richtlinien bezüglich Arbeitssicherheit, Gesundheits- und Umweltschutz* | [tab]*(20)* | [tab] | [tab] |
 | – Einhalten von Produktionsstandards | [tab]20 | [tab]40 | [tab]60 |
 | Total | 200 | 200 | 400 |
 | b. Allgemeinbildung | [tab]120 | [tab]120 | [tab]240 |
 | c. Sport | [tab]40 | [tab]40 | [tab]80 |
-| Total Lektionen | 360 | 360 | 720 |
+| Total Lektionen | 360 | 360 | 720.**[^12]** |
 
 <sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^13] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -162,12 +165,14 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>1</sup> Bei der modularen Ausbildung sind die Handlungskompetenzen nach Artikel 5 auf folgende Module mit der entsprechenden Lektionenzahl aufgeteilt:
 
-| Module | Bildung in beruflicher Praxis | Berufskenntnisse | Total <br>Lektionen |
+| Module | Bildung in <br>beruflicher Praxis | Berufskenntnisse | Total <br>Lektionen |
 |---|---|---|---|
 | 1. Grundmodul | 260 | 190 | 450 |
-| 2. Modul Zusammensetzen | 220 | 105 | 325 |
+| 2. Modul Zusammensetzen oder Modul <br>Ausstattung (Habillage) | 220 | 105 | 325 |
 | 3. Modul Aufsetzen und Einschalen | 205 | 75 | 280 |
-| Total Lektionen | 685 | 370 | **1055** |
+| Total Lektionen | 685 | 370 | **1055**.[^14] |
+
+<sup>1bis</sup> Die Lernenden wählen zwischen dem Modul Zusammensetzen und dem Modul Ausstattung (Habillage).[^15]
 
 <sup>2</sup> Die Aufteilung der Handlungskompetenzen auf die einzelnen Module ist im Reglement vom 19. Dezember 2014 über die Ausbildung von Erwachsenen nach modularem Baukastensystem der *Convention patronale de l’industrie horlogère suisse* festgelegt.
 
@@ -192,18 +197,18 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes;
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^7]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^16]
 
 # 6. Abschnitt: Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
-###### Art. 12 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
+###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^17]
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^18]
 
 - a. gelernte Uhrmacherin oder gelernter Uhrmacher in den Fachgebieten Rhabillage oder Industrie und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte Uhrmacher Praktikerin oder gelernter Uhrmacher Praktiker mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - c. Uhrmacherin EFZ oder Uhrmacher EFZ und Uhrmacherin Produktion EFZ oder Uhrmacher Produktion EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
-- d. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den not-wendigen Berufskenntnissen im Bereich der Uhrenarbeiterin EBA und des Uhrenarbeiters EBA und mit mindestens 5 Jahren beruflicher Praxis im Lehrgebiet;
+- d.[^19] Abschluss, der als gleichwertig zur Uhrmacherin und zum Uhrmacher EFZ oder zur Uhrmacherin Produktion und zum Uhrmacher Produktion EFZ gilt, mit den notwendigen Berufskenntnissen im Bereich der Uhrenarbeiterin und des Uhrenarbeiters EBA und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - e. einschlägiger Abschluss der höheren Berufsbildung mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet.
 
 ###### Art. 13 Höchstzahl der Lernenden
@@ -270,22 +275,20 @@ In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen n
 
 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
 
-- a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 8 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen des überbetrieblichen Kurses dürfen als Hilfsmittel verwendet werden. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
+- a.
+  praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 8 Stunden; dafür gilt Folgendes:
+  - 1. dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft,
+  - 2. die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen,
+  - 3. die Lerndokumentation und die Unterlagen des überbetrieblichen Kurses dürfen als Hilfsmittel verwendet werden,
+  - 4. der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche sowie das Fachgespräch im Umfang von 20–30 Minuten mit den nachstehenden Gewichtungen:
 
 | Position | Handlungskompetenzbereiche | Gewichtung |
 |---|---|---|
-| 1. | Zusammensetzen von Bestandteilen (Handlungskompetenzbereich b, Ziffern 1 und 2) Anwenden der Richtlinien bezüglich Arbeitssicherheit, Gesundheits- und Umweltschutz | 50 % |
-| 2. | Schwerpunkt | 50 % |
+| 1. | Zusammensetzen von Bestandteilen (Handlungskompetenzbereich b, <br>Ziff. 1 und 2) Einhalten der Produktionsstandards Anwenden der Richtlinien bezüglich Arbeitssicherheit, Gesundheits- und Umweltschutz | 40 % |
+| 2. | Handlungskompetenzen gemäss Schwerpunkt | 40 % |
+| 3. | Fachgespräch | 20 % |
 
-- b. Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Der Qualifikationsbereich Berufskenntnisse umfasst die folgenden Handlungskompetenzbereiche und Prüfungsformen mit den nachstehenden Gewichtungen:
-
-| Position | Handlungskompetenzbereiche | Prüfungsform/Dauer | Gewichtung |  |
-|---|---|---|---|---|
-|  |  | schriftlich | mündlich |  |
-| 1. | Fertigen von branchenspezifischen Werkzeugen und Ausrüstung | 60 Min. |  | 40 % |
-| 2. | Zusammensetzen von Bestandteilen Einhalten von Produktionsstandards Anwenden der Richtlinien bezüglich Arbeitssicherheit, Gesundheits- und Umweltschutz | 30 Min. | 30 Min. | 60 % |
-
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^20] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.[^21]
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -304,13 +307,13 @@ Die Modulabschlussprüfungen bestehen in jedem Modul aus:
 - a. einer praktischen Arbeit in Form einer vorgegebenen praktischen Arbeit (VPA);
 - b. einer schriftlichen Prüfung der Berufskenntnisse.
 
-<sup>5</sup> Die Modulabschlussprüfungen haben folgenden zeitlichen Umfang:
+<sup>5</sup> Sie haben folgenden zeitlichen Umfang:
 
-| Module | Dauer der Prüfung für die praktische Arbeit | Dauer der Prüfung der Berufskenntnisse |
+| Module | Praktische Arbeit | Berufskenntnisse |
 |---|---|---|
-| 1. Grundmodul | 5 Stunden | 3 Stunden |
-| 2. Modul Zusammensetzen | 6 Stunden | 2 Stunden |
-| 3. Modul Aufsetzen und Einschalen | 4 Stunden | 1 Stunde |
+| 1. Grundmodul | 5 Stunden | 1 Stunde |
+| 2. Modul Zusammensetzen oder Modul Ausstattung (Habillage) | 6 Stunden | 1 Stunde |
+| 3. Modul Aufsetzen und Einschalen | 4 Stunden | 1 Stunde.[^22] |
 
 ###### Art. 22 Bestehen, Notenberechnung, Notengewichtung <br>im Qualifikationsverfahren mit Abschlussprüfung
 
@@ -325,10 +328,10 @@ Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
 <sup>3</sup>
 
-Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der Noten für:
+Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der folgenden Noten mit nachstehender Gewichtung:
 
-- a. den Unterricht in den Berufskenntnissen;
-- b. den überbetrieblichen Kurs.
+- a. Note für den Unterricht in den Berufskenntnissen: 80 %;
+- b. Note für die überbetrieblichen Kurse: 20 %.[^23]
 
 <sup>4</sup> Die Note für den Unterricht in den Berufskenntnissen ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der 4 Semesterzeugnisnoten.
 
@@ -338,10 +341,9 @@ Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
 
 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-- a. praktische Arbeit: 40 %;
-- b. Berufskenntnisse: 20 %;
-- c. Allgemeinbildung: 20 %;
-- d. Erfahrungsnote: 20 %.
+- a. praktische Arbeit: 50 %;
+- b. Allgemeinbildung: 20 %;
+- c. Erfahrungsnote: 30 %.[^24]
 
 ###### Art. 23 Bestehen, Notenberechnung, Notengewichtung <br>im Qualifikationsverfahren für die modulare Ausbildung
 
@@ -368,11 +370,11 @@ Die Modulnote entspricht dem Endresultat jedes Moduls; sie ist das auf eine Dezi
 Die Gesamtnote ist das gerundete Mittel aus der Summe der Noten für:
 
 - a. das Grundmodul;
-- b. das Modul Zusammensetzen;
+- b.[^25] das Modul Zusammensetzen oder das Modul Ausstattung (Habillage);
 - c. das Modul Aufsetzen und Einschalen;
 - d. die Allgemeinbildung.
 
-<sup>5</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>5</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^26] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 ###### Art. 24 Wiederholungen im Qualifikationsverfahren mit Abschlussprüfung
 
@@ -402,9 +404,8 @@ Die Gesamtnote ist das gerundete Mittel aus der Summe der Noten für:
 
 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-- a. praktische Arbeit: 50 %;
-- b. Berufskenntnisse: 30 %;
-- c. Allgemeinbildung: 20 %.
+- a. praktische Arbeit: 80 %;
+- b. Allgemeinbildung: 20 %.[^27]
 
 # 9. Abschnitt: Ausweise und Titel
 
@@ -470,7 +471,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 30 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung des SBFI vom 18. Dezember 2009[^10] über die berufliche Grundbildung Uhrenarbeiter/Uhrenarbeiter mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
+<sup>1</sup> Die Verordnung des SBFI vom 18. Dezember 2009[^28] über die berufliche Grundbildung Uhrenarbeiter/Uhrenarbeiter mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
 
 <sup>2</sup> Die Genehmigung des Bildungsplans Uhrenarbeiterin/Uhrenarbeiter EBA vom 12. Dezember 2009 wird widerrufen.
 
@@ -482,6 +483,14 @@ Sie hat insbesondere folgende Aufgaben:
 
 <sup>3</sup> Wer das letzte Modul der modularen Ausbildung für Uhrenarbeiterin oder Uhrenarbeiter bis zum 31. Dezember 2020 wiederholt, kann verlangen, nach altem Recht beurteilt zu werden.
 
+###### Art. 31a[^29] Übergangsbestimmungen zur Änderung vom 22. Dezember 2020
+
+<sup>1</sup> Lernende, die ihre Bildung als Uhrenarbeiterin oder Uhrenarbeiter EBA vor dem Inkrafttreten der Änderung vom 22. Dezember 2020 begonnen haben, schliessen sie nach bisherigem Recht ab.
+
+<sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Uhrenarbeiterin und Uhrenarbeiter EBA bis zum 31. Dezember 2024 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
+
+<sup>3</sup> Kandidierende, die die Abschlussprüfung des letzten Moduls der modularen Ausbildung für Uhrenarbeiterin und Uhrenarbeiter EBA bis zum 31. Dezember 2027 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
+
 ###### Art. 32 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. April 2015 in Kraft.
@@ -492,9 +501,28 @@ Sie hat insbesondere folgende Aufgaben:
 [^2]: SR 412.101
 [^3]: SR 822.115
 [^4]: Fassung gemäss Ziff. I 93 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^5]: Fassung gemäss Ziff. II 93 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^6]: SR 412.101.241
-[^7]: Fassung gemäss Ziff. III 27 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^8]: SR 412.101.241
-[^9]: SR 412.101.241
-[^10]: [AS 2010 441]
+[^5]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^6]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^7]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^8]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^9]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^10]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^11]: Fassung gemäss Ziff. II 93 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^13]: SR 412.101.241
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^15]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^16]: Fassung gemäss Ziff. III 27 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^17]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^18]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^20]: SR 412.101.241
+[^21]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^22]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^23]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^24]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^25]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^26]: SR 412.101.241
+[^27]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
+[^28]: [AS 2010 441]
+[^29]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 34).
