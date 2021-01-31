@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.2"
 title: "Geschäftsordnung der Regierung"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/185088/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/195131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14185"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.2
 
 Geschäftsordnung der Regierung
-vom 5. Mai 1997 (Stand 1. Oktober 2014)
+vom 5. Mai 1997 (Stand 1. Februar 2021)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -459,11 +459,18 @@ Stellungnahme zu Abstimmungsvorlagen des Bundes
 
 Ein Mitglied kann zu einer Abstimmungsvorlage des Bundes öffentlich Stellung
 nehmen, wenn:
-a) die Stellungnahme der Abstimmungsempfehlung der Regierung entspricht;
-b) die Regierung keine Abstimmungsempfehlung beschlossen hat;
-c) die Regierung eine Abstimmungsempfehlung beschlossen hat und eine davon
-abweichende Stellungnahme genehmigt.
+a)* die Stellungnahme der Abstimmungsempfehlung oder der internen Haltung
+der Regierung entspricht;
+b)* die Regierung keine Abstimmungsempfehlung oder interne Haltung beschlossen hat;
+c)* die Regierung eine Abstimmungsempfehlung oder interne Haltung beschlossen hat und eine davon abweichende Stellungnahme genehmigt.
 1
+
+Die Regierung kann zu einer Abstimmungsvorlage des Bundes öffentlich Stellung
+nehmen oder eine interne Haltung festlegen, wenn:*
+a) der Kanton besonders betroffen ist oder
+b) die Regierung aufgrund der strategischen Bedeutung der Fragestellung für
+den Kanton eine geschlossene Haltung der Regierung nach aussen als vordringlich erachtet.
+2
 
 Art. 27b*
 
@@ -472,6 +479,9 @@ Einsitznahme in einem Initiativ- oder Abstimmungskomitee
 Ein Mitglied kann in einem Initiativ- oder Abstimmungskomitee zu Angelegenheiten des Bundes Einsitz nehmen, wenn es die Regierung vorgängig darüber orientiert und die Regierung die Einsitznahme nicht ablehnt.
 1
 
+7
+
+141.2
 Art. 28
 
 Weisungen
@@ -481,10 +491,6 @@ a) Einbezug und Mitwirkung der Departemente und der Staatskanzlei im Rahmen der 
 b) die Gestaltung von Unterlagen, die für eine Sitzung verteilt werden;
 c) die Beratung der Geschäfte.
 1
-
-7
-
-141.2
 
 IV. Schlussbestimmungen
 Art. 29
@@ -531,6 +537,10 @@ Art. 21, Abs. 1
 Art. 21, Abs. 2
 Art. 21, Abs. 3
 Art. 27a
+Art. 27a, Abs. 1, a)
+Art. 27a, Abs. 1, b)
+Art. 27a, Abs. 1, c)
+Art. 27a, Abs. 2
 Art. 27b
 
 Änderungstyp
@@ -553,6 +563,10 @@ eingefügt
 geändert
 geändert
 aufgehoben
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 
@@ -584,6 +598,10 @@ Erlassdatum Vollzugsbeginn
 2014-052
 2014-052
 2014-052
+2021-003
+2021-003
+2021-003
+2021-003
 2014-052
 
 01.07.2014
@@ -604,6 +622,10 @@ Erlassdatum Vollzugsbeginn
 01.07.2014
 01.07.2014
 01.07.2014
+12.01.2021
+12.01.2021
+12.01.2021
+12.01.2021
 01.07.2014
 
 01.10.2014
@@ -624,6 +646,10 @@ keine Angabe
 01.10.2014
 01.10.2014
 01.10.2014
+01.02.2021
+01.02.2021
+01.02.2021
+01.02.2021
 01.10.2014
 
 Änderungstyp
@@ -636,10 +662,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
 
 nGS-Fundstelle
 32–38
@@ -668,15 +690,7 @@ Art. 2
 01.07.2014
 01.07.2014
 01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
-01.07.2014
 
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
 01.10.2014
 01.10.2014
 01.10.2014
@@ -690,15 +704,7 @@ Art. 2, Abs. 1, b)
 Art. 2, Abs. 1, c)
 Art. 2, Abs. 1, d)
 Art. 2, Abs. 2
-Art. 5, Abs. 3
-Art. 5, Abs. 3, a)
-Art. 5, Abs. 3, b)
-Art. 9, Abs. 2
 
-2014-052
-2014-052
-2014-052
-2014-052
 2014-052
 2014-052
 2014-052
@@ -718,6 +724,14 @@ Erlassdatum
 01.07.2014
 01.07.2014
 01.07.2014
+01.07.2014
+01.07.2014
+01.07.2014
+01.07.2014
+12.01.2021
+12.01.2021
+12.01.2021
+12.01.2021
 
 10
 
@@ -730,8 +744,20 @@ Vollzugsbeginn
 01.10.2014
 01.10.2014
 01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.02.2021
+01.02.2021
+01.02.2021
+01.02.2021
 
 Bestimmung
+Art. 5, Abs. 3
+Art. 5, Abs. 3, a)
+Art. 5, Abs. 3, b)
+Art. 9, Abs. 2
 Art. 12, Abs. 1, a)
 Art. 12, Abs. 3
 Art. 20a
@@ -740,8 +766,16 @@ Art. 21, Abs. 2
 Art. 21, Abs. 3
 Art. 27a
 Art. 27b
+Art. 27a, Abs. 1, a)
+Art. 27a, Abs. 1, b)
+Art. 27a, Abs. 1, c)
+Art. 27a, Abs. 2
 
 Änderungstyp
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -749,6 +783,10 @@ geändert
 geändert
 aufgehoben
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 
 nGS-Fundstelle
@@ -760,3 +798,11 @@ nGS-Fundstelle
 2014-052
 2014-052
 2014-052
+2014-052
+2014-052
+2014-052
+2014-052
+2021-003
+2021-003
+2021-003
+2021-003
