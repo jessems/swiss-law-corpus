@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.1"
 title: "Loi sur les constructions et l'aménagement du territoire"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193823/fr"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/221550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9424"
 format: "pdf"
 ---
@@ -30,12 +30,18 @@ CHAPITRE PREMIER : Dispositions générales
 Article premier 1 Un permis de construire est requis pour toute
 construction, installation ou mesure qui tombe sous le coup de la
 législation sur les constructions, en particulier :
-a) la construction, la transformation importante et la démolition de
+a)
+
+la construction, la transformation importante et la démolition de
 bâtiments, de parties de bâtiments et de toute autre installation;
-b) la création et l’extension de terrains de camping, de lieux de
-décharge et de lieux d’extraction de matériaux à moins que toutes les
-conditions aient été définies précisément par le plan spécial;3)
-c) les modifications importantes apportées à un terrain.
+48)
+b)
+la création et l’extension de terrains de camping, de lieux de
+décharge, de lieux d’extraction de matériaux et de parcs éoliens à
+moins que toutes les conditions aient été définies précisément par
+le plan spécial;
+c)
+les modifications importantes apportées à un terrain.
 2 Aucune construction, installation ou mesure soumise à autorisation ne
 
 peut être entreprise avant que l’autorité compétente ait accordé un
@@ -48,12 +54,12 @@ d'octroi
 Art. 2 Le permis de construire est accordé :
 a) si le projet est conforme aux prescriptions de droit public;
 b) s’il n’est pas contraire à l’ordre public et
-c) pour autant qu’il n’existe pas d’obstacles quant à la planification au
-sens des articles 20 et 21.
+
 1
 
 701.1
-
+c) pour autant qu’il n’existe pas d’obstacles quant à la planification au
+sens des articles 20 et 21.
 CHAPITRE II : Prescriptions cantonales en matière de construction
 1. Zones
 dangereuses
@@ -98,15 +104,16 @@ Art. 5 1 Les constructions, installations et panneaux publicitaires doivent
 s’intégrer dans le paysage et les sites; le cas échéant, des conditions et
 charges peuvent être imposées, ou la modification du projet exigée, dans
 le cadre de la procédure d’octroi du permis5)
+
+2
+
+701.1
+
 2 Font l’objet d’une attention particulière :
 
 a) les paysages, l’aspect typique des lieux bâtis et des rues, les
 bâtiments, installations et points de vue d’une beauté ou d’un
 caractère particulier;
-
-2
-
-701.1
 b) les monuments historiques et leur environnement, ainsi que les sites
 archéologiques;
 c) les cours d’eau, les plans d’eau et les zones humides ainsi que les
@@ -153,6 +160,10 @@ Art. 8 Sont réservées les distances prescrites par des lois fédérales ou
 d’autres lois cantonales, en particulier les distances par rapport aux voies
 ferrées, aux routes nationales et aux forêts.
 
+3
+
+701.1
+
 d) limites
 politiques
 
@@ -161,11 +172,6 @@ nationales ou cantonales.
 2 Elles entraînent un ajustement des limites communales dans la mesure
 
 où elles les chevauchent.
-
-3
-
-701.1
-
 5. Ordre des
 constructions,
 forme
@@ -212,6 +218,10 @@ du site et du paysage.
 Les cases de stationnement pour les voitures de tourisme sont
 conçues, dans une proportion déterminée par le Gouvernement, de
 manière à permettre l'installation de bornes de recharge électrique.
+
+4
+
+701.1
 5 Dans
 
 leurs plans spéciaux, les communes, les régions et le Canton
@@ -219,10 +229,6 @@ prévoient, à proximité de la chaussée et en faveur du stationnement de
 courte durée, des cases de stationnement en nombre adéquat pour les
 voitures de tourisme ainsi que des places de stationnement en nombre
 suffisant pour les cycles, les cyclomoteurs et les motocycles.
-
-4
-
-701.1
 6
 
 Dans leur règlement sur les constructions ou dans un règlement
@@ -249,7 +255,7 @@ c) Surface de
 stationnement
 
 Art. 12b47) On entend par surface de stationnement une surface
-constituée de plusieurs cases de stationnement ainsi que d'une accès à
+constituée de plusieurs cases de stationnement ainsi que de l'accès à
 celles-ci.
 
 d) Ouvrage de
@@ -270,15 +276,15 @@ Art. 12d47) 1 On entend par aire de stationnement une surface de
 stationnement, constituée de plusieurs cases de stationnement et de
 leurs accès, qui n'est pas intégrée à un bâtiment à plusieurs niveaux.
 2 Une aire de stationnement ne peut dépasser en aucun cas 1 800 m2.
-3
-
-Tout excédent de surface de stationnement doit être intégré à un
-bâtiment à plusieurs niveaux.
 
 5
 
 701.1
 
+3
+
+Tout excédent de surface de stationnement doit être intégré à un
+bâtiment à plusieurs niveaux.
 f) Dérogations
 
 Art. 12e47) 1 Les dérogations à l'article 12, alinéas 1, 2 et 4, sont du
@@ -327,21 +333,19 @@ c)
 la conception architecturale des parties de bâtiments et
 d'installations destinées au public doit tenir compte des
 handicapés;
-46)
-d) des cases de stationnement pour véhicules à moteur des
+d)46) des cases de stationnement pour véhicules à moteur des
 handicapés doivent être réservées et signalées.
 a)
+
+6
+
+701.1
 
 3
 
 Le Département peut exiger des aménagements simples et peu
 onéreux dans les immeubles existants, à l’effet d’en faciliter l’accès aux
 handicapés.
-
-6
-
-701.1
-
 11. Immissions
 
 Art. 16 Constructions et installations ne doivent pas provoquer, pour le
@@ -360,9 +364,9 @@ présentation, le contenu et le nombre, aux dispositions du décret
 concernant le permis de construire.
 2
 
-3 Une exemplaire de la demande et des autres documents est transmis
+3 Un exemplaire de la demande et des autres documents est transmis au
 
-au conseil communal au moyen de l'application pour la gestion de la
+conseil communal au moyen de l'application pour la gestion de la
 procédure de permis de construire mise à disposition par l'Etat.45)
 2. Examen de la
 demande
@@ -385,6 +389,11 @@ dossier est complet, elle en transmet, dans les 10 jours, un exemplaire à
 l'autorité communale afin qu'elle procède à la publication de la demande
 (art. 19 LCAT). La publication a lieu sans délai, après que les profils
 éventuellement exigés auront été posés.
+
+7
+
+701.1
+
 4
 
 Lorsqu'elle n'est pas compétente pour délivrer le permis, l'autorité
@@ -395,11 +404,6 @@ rapport et ses propositions.
 
 Les autorités ont l'obligation de traiter les dossiers au moyen de
 l'application pour la gestion de la procédure de permis de construire.45)
-
-7
-
-701.1
-
 b) dans les
 zones d'activités
 d'intérêt cantonal
@@ -442,6 +446,11 @@ a) Règles
 Art. 20 1 La décision concernant les demandes de permis sera prise
 conformément au droit en vigueur au moment où elles ont été
 présentées.
+
+8
+
+701.1
+
 2 Sont réservées les dispositions ci-après :
 
 a) seront renvoyés les projets qui, au moment de la demande, sont
@@ -451,11 +460,6 @@ construction faisant l’objet d’un dépôt public; est applicable l’article
 b) conformément aux dispositions de la loi sur la construction et
 l’entretien des routes concernant les plans de routes, les plans
 spéciaux cantonaux prennent effet dès le dépôt public;
-
-8
-
-701.1
-
 c) si une demande a été présentée compte tenu de nouvelles
 prescriptions prévues, la décision sera prise en vertu de celles-ci, une
 fois qu’elles auront été approuvées.
@@ -489,6 +493,11 @@ demande de permis sera prise en vertu du droit en vigueur.
 Le Département peut former opposition en vue de sauvegarder les
 intérêts importants de l’aménagement cantonal; l’alinéa 2 est applicable
 par analogie.
+
+9
+
+701.1
+
 5.6) Coordination
 a) en général34)
 
@@ -501,11 +510,6 @@ autorités concernées par la procédure. Celles-ci se prononcent dans les
 
 Elle s'assure que les autorisations spéciales et les préavis sont
 coordonnés.
-
-9
-
-701.1
-
 3
 
 Si les autorités concernées émettent des avis contradictoires ou si
@@ -546,6 +550,11 @@ statuer sur des oppositions.26)
 
 dès la fin du dépôt public de la demande. Le délai est de deux mois
 lorsque l'autorité doit statuer sur des oppositions.35)
+
+10
+
+701.1
+
 2 Seule cette décision peut faire l’objet d’une opposition conformément
 
 aux articles 94 et suivants du Code de procédure administrative 8).
@@ -553,11 +562,6 @@ aux articles 94 et suivants du Code de procédure administrative 8).
 
 pas donné lieu à des oppositions au sens de l’article 19 ou lorsque
 celles-ci ont toutes été retirées au moment où l’autorité a statué.
-
-10
-
-701.1
-
 7. Recours
 
 Art. 23 1 Si l’opposition est rejetée selon l’article 22, alinéa 2, ou lorsque
@@ -596,6 +600,11 @@ a) Principe
 Art. 25 1 Pour des motifs importants, des dérogations à certaines
 prescriptions peuvent être autorisées, pour autant qu’elles ne portent pas
 atteinte à un intérêt public.
+
+11
+
+701.1
+
 2 Les dérogations ne doivent pas non plus léser des intérêts importants
 
 de voisins, à moins que cette atteinte ne puisse être pleinement
@@ -605,15 +614,11 @@ les art. 32 et 33).
 
 ne sera entré en matière sur les demandes de dérogation présentées
 après coup que si le retard est motivé.
-11
-
-701.1
-
 b) Compétence
 
 Art. 26 1 Les dérogations à la réglementation communale sur les
 constructions sont accordées par l’autorité communale compétente; elles
-sont soumises à la ratification de la Section des permis de construire.20)
+sont soumises à la ratification de la Section des permis de construire. 20)
 2
 
 Les dérogations aux prescriptions cantonales sont accordées par le
@@ -656,6 +661,10 @@ Art. 2925) Les exceptions hors de la zone à bâtir sont régies par la
 législation fédérale sur l'aménagement du territoire, ainsi que par les
 articles 29a et 29b ci-après.
 
+12
+
+701.1
+
 b) En vertu de
 l'article 24d,
 alinéa 1, LAT
@@ -664,10 +673,6 @@ Art. 29a26) L'utilisation à des fins d'habitation sans rapport avec
 l'agriculture de bâtiments d'habitation agricoles conservés dans leur
 substance est autorisée aux conditions fixées à l'article 24d, alinéa 3, de
 la loi fédérale sur l’aménagement du territoire1).
-
-12
-
-701.1
 
 c) En vertu de
 l'article 24d,
@@ -716,14 +721,14 @@ a) Principe
 Art. 30 1 Les constructions et installations qui s’écartent notablement
 des prescriptions communales ne peuvent être autorisées qu’en vertu
 d’un plan spécial (art. 60).
-2 Celui qui se propose de réaliser une telle construction ou installation
-
-peut exiger la procédure du plan spécial.
 
 13
 
 701.1
 
+2 Celui qui se propose de réaliser une telle construction ou installation
+
+peut exiger la procédure du plan spécial.
 b) Définition
 
 1 Sont notamment réputés constructions et installations
@@ -733,12 +738,14 @@ particulières :
 a)42) les maisons-tours comptant plus de huit niveaux au-dessus du
 niveau du terrain aménagé ou dont la hauteur totale est supérieure
 à 25 m;
-b)42) les bâtiments et installations qui ont une hauteur sensiblement plus
+42)
+b)
+les bâtiments et installations qui ont une hauteur sensiblement plus
 élevée que celle qui est autorisée pour la zone concernée;
 c)
 les terrains de camping;
 d)
-les centres d’achat dont la surface de vente dépasse 500 m2; dans
+les centres d’achat dont la surface de vente dépasse 500 m 2; dans
 les villes, cette mesure ne s’applique qu’en dehors des quartiers
 traditionnellement commerçants;
 e) les places de décharge pour voitures, machines et engins hors
@@ -771,16 +778,16 @@ dernier subit un préjudice notable.
 décision sur le permis de construire a été rendue en dernière instance,
 est le propriétaire du bien-fonds ou, si la construction a été érigée en
 droit de superficie, le titulaire de ce droit.
-3
-
-La prétention à la compensation des charges est garantie par une
-hypothèque légale, conformément à l'article 88 de la loi d'introduction du
-Code civil suisse13).36)
 
 14
 
 701.1
 
+3
+
+La prétention à la compensation des charges est garantie par une
+hypothèque légale, conformément à l'article 88 de la loi d'introduction du
+Code civil suisse13).36)
 b) Procédure
 
 Art. 33 1 L’avantage particulier au sens de l’article 32 sera signalé lors
@@ -828,13 +835,13 @@ Art. 34 1 La police des constructions est exercée par l’autorité
 communale compétente, sous la surveillance de la Section des permis
 de construire; sont réservées les attributions du Département, selon
 l’alinéa 2 ci-après.20)
+15
+
+701.1
 2 Sont du domaine du Département :
 
 a) la police des constructions routières, conformément à la loi sur la
 construction et l’entretien des routes;
-15
-
-701.1
 b) la police des constructions hydrauliques, dans les limites prévues à
 l’article 35.
 3
@@ -880,7 +887,6 @@ propriétaire ou au titulaire du droit de superficie un délai pour présenter
 une demande de permis ou de modification en cours de travaux en
 l’informant que, si cette demande n’est pas présentée dans ce délai, elle
 ordonnera le rétablissement de l’état conforme à la loi.
-
 16
 
 701.1
@@ -2014,10 +2020,14 @@ peut déterminer les éléments d'intérêt cantonal ou régional ci-après qui
 portent les effets juridiques des plans spéciaux communaux :
 a) les constructions et installations publiques;
 b) les voies et installations de communication;
-c) les zones d'activités;
+c)
+les zones d'activités;
 d) les lieux de décharge et d’extraction de matériaux;
 e) la protection du paysage, des sites et des rives;
-f) les zones réservées à la détente et aux loisirs.
+f)
+les zones réservées à la détente et aux loisirs;
+49)
+g) les parcs éoliens.
 2
 
 Les articles 70 à 74 sont applicables par analogie à la procédure
@@ -2170,9 +2180,7 @@ base d'un programme d'équipement.
 Les syndicats de communes et les entreprises concessionnaires
 chargés d'établir et de gérer les équipements décrits à l'article 84 ont les
 mêmes charges et compétences que les communes.
-3 Les installations d'équipement doivent être réalisées conformément
-
-à
+3 Les installations d'équipement doivent être réalisées conformément à
 
 un plan spécial.
 4
@@ -2223,7 +2231,7 @@ fonciers d'équiper eux-mêmes leur terrain selon les plans approuvés par
 elle ou les autoriser à lui avancer les frais des équipements.25)
 1bis Avant l'échéance des délais, la commune peut procéder de même à
 
-l'égard des propriétaires fonciers qui en font la demande. 26)
+l'égard des propriétaires fonciers qui en font la demande.26)
 2 La convention précise notamment :
 
 a) les relations avec d’autres propriétaires bordiers non signataires;
@@ -3023,10 +3031,6 @@ Les articles 28, alinéa 3, 29, alinéa 4, 88, alinéas 3 et 5, 104, alinéa 2, 
 conformément aux articles 962, alinéa 2, et 949, alinéa 2, du Code civil
 suisse.
 
-56
-
-701.1
-
 Annexe 143)
 Tableau de conversion entre l'indice d'utilisation du sol et
 l'indice brut d'utilisation du sol
@@ -3044,6 +3048,10 @@ d'utilisation du sol de :
 0.80
 0.70
 0.93
+
+56
+
+701.1
 
 1)
 
@@ -3078,17 +3086,10 @@ le ch. 1 de la loi du 11 décembre 1992, en vigueur depuis le 1er mars 1993
 21) Nouvelle teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur depuis le
 1er mars 2005
 22) RSJU 702.611
-2)
-
-57
-
-701.1
-
 23) RS 700.1
 24) Introduit dans le préambule par le ch. l de la loi du 20 avril 2005, en vigueur depuis le
-
 1er janvier 2006
-teneur selon le ch. l de la loi du 20 avril 2005, en vigueur depuis le
+25) Nouvelle teneur selon le ch. l de la loi du 20 avril 2005, en vigueur depuis le
 1er janvier 2006
 26) Introduit par le ch. l de la loi du 20 avril 2005, en vigueur depuis le 1 er janvier 2006
 27) Abrogé par le ch. l de la loi du 20 avril 2005, en vigueur depuis le 1er janvier 2006
@@ -3108,14 +3109,21 @@ administrative, en vigueur depuis le 1er septembre 2009
 1er janvier 2012
 35) Introduit par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 1 er janvier
 2012
+2)
+
+57
+
+701.1
+
 36) Nouvelle teneur selon le ch. IX de la loi du 29 février 2012 portant adaptation du droit
+
 cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur
 depuis le 1er juin 2012
 37) Nouvelle teneur selon le ch. XXX de la loi du 1 er octobre 2014 portant modification
 des actes législatifs liés au changement de statut des magistrats, fonctionnaires,
 employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 38) Introduit(e) par le ch. I de la loi du 9 septembre 2015 portant adaptation de la
-législation en matière de gestion de la zone à bâtir, en vigueur depuis le 1er janvier
+législation en matière de gestion de la zone à bâtir, en vigueur depuis le 1 er janvier
 2016
 39) Nouvelle teneur selon le ch. I de la loi du 9 septembre 2015 portant adaptation de la
 législation en matière de gestion de la zone à bâtir, en vigueur depuis le 1 er janvier
@@ -3139,6 +3147,9 @@ constructions, en vigueur depuis le 1er juillet 2019
 dispositions sur le stationnement, en vigueur depuis le 1er janvier 2021
 47) Introduit par le ch. l de la loi du 24 juin 2020 portant modification des dispositions sur
 le stationnement, en vigueur depuis le 1er janvier 2021
-25) Nouvelle
+48) Nouvelle teneur selon le ch. l de la loi du 18 novembre 2020, en vigueur depuis le
+1er février 2021
+49) Introduite par le ch. l de la loi du 18 novembre 2020, en vigueur depuis le 1er février
+2021
 
 58
