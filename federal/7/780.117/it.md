@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Ordinanza del DFGP del 15 novembre 2017 sull'esecuzione della sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OE-SCPT)"
 short: "OE-SCPT"
 lang: "it"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20200301/it/xml/fedlex-data-admin-ch-eli-cc-2018-35-20200301-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2018-35-20210201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFGP<br>sull’esecuzione della sorveglianza della corrispondenza 
 
 (OE-SCPT)
 
-del 15 novembre 2017 (Stato 1° marzo 2020)
+del 15 novembre 2017 (Stato 1° febbraio 2021) (Stato 1° febbraio 2021)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -285,7 +285,7 @@ Allegato 1
 
 (art. 7 cpv. 3 lett. a e 26)
 
-# Prescrizioni tecniche in materia di interfacce per l’esecuzione della sorveglianza delle telecomunicazioni (versione 2.0)[^5]
+# Prescrizioni tecniche in materia di interfacce per l’esecuzione della sorveglianza delle telecomunicazioni (versione 2.1)[^5]
 
 Allegato 2
 
@@ -297,4 +297,4 @@ Allegato 2
 [^2]: RS 780.11
 [^3]: RS 311.0
 [^4]: L’istruzione può essere consultata gratuitamente sul sito Internet della Segreteria di Stato della migrazione all’indirizzo: www.sem.admin.ch > Pubblicazioni & servizi > Istruzioni e circolari > I. Settore degli stranieri > 3 Regolamentazione del soggiorno.
-[^5]: Non pubblicato nella RU. È reperibile gratuitamente su Internet all’indirizzo www.li.admin.ch > Documentazione > Downloads o presso il Servizio SCPT, Fellerstrasse 15, 3003 Berna.
+[^5]: Non è pubblicato nella RU. È reperibile gratuitamente su Internet all’indirizzo www.li.admin.ch > Documentazione > Downloads o presso il Servizio SCPT, Fellerstrasse 15, 3003 Berna.
