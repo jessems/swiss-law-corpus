@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20210101-fr-xml-2.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20210201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les prestations dans l’assurance obligatoire des soin
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)[^1]
 
-du 29 septembre 1995 (Etat le 1<sup>er</sup> janvier 2021)
+du 29 septembre 1995 (Etat le 1<sup>er</sup> février 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -468,7 +468,7 @@ L’assurance prend en charge les coûts des vaccinations prophylactiques suivan
 | k. Vaccination contre les papillomavirus humain (HPV) | 1. Selon le Plan de vaccination 2020:a. vaccination de base des filles à partir de 11 ans jusqu’au jour où elles atteignent l’âge de 15 ans;b. vaccination des filles à partir de 15 ans et des jeunes femmes jusqu’au jour où elles atteignent l’âge de 27 ans; c. vaccination complémentaire pour les garçons à partir de 11 ans et les jeunes hommes jusqu’au jour où ils atteignent l’âge de 27 ans.2. Vaccination dans le cadre de programmes cantonaux de vaccination qui doivent satisfaire aux exigences minimales suivantes:a. l’information des groupes cibles et de leurs parents ou représentants légaux sur la disponibilité des vaccins et les recommandations de l’OFSP et de la CFV visées au ch. 1 est assurée;b. la vaccination complète est visée;c. les prestations et les obligations des responsables du programme, des médecins chargés de la vaccination et des assureurs-maladie sont définies;d. la collecte des données, le décompte, les flux d’information et les flux financiers sont réglés.3. Aucune franchise n’est prélevée pour cette prestation. Une somme forfaitaire est accordée pour la vaccination (vaccin compris).4. La prise en charge du vaccin nonavalent est en cours d’évaluation jusqu’au 31 décembre 2022. |
 | l. Vaccination contre l’hépatite A | Selon le Plan de vaccination 2020. Pour les personnes suivantes:– pour les patients atteints d’une affection chronique du foie;– pour les enfants en provenance de pays à forte ou moyenne endémie qui vivent en Suisse et retournent dans leur pays d’origine pour un séjour temporaire;– pour les consommateurs de drogue par injection;– pour les hommes ayant des relations sexuelles avec d’autres hommes en dehors d’une relation stable. Vaccination post-expositionnelle dans les sept jours suivant l’exposition. En cas d’indication professionnelle et de recommandation médicale aux voyageurs, la vaccination n’est pas prise en charge par l’assurance. |
 | m. Vaccination contre la rage | Vaccination post-expositionnelle, après une morsure par un animal enragé ou susceptible de l’être. En cas d’indication professionnelle la vaccination n’est pas prise en charge par l’assurance. |
-| n.[^96] Vaccination contre COVID-19 | En cas d’une épidémie COVID-19, <br>pour les personnes particulièrement menacées.<br>Aucune franchise n’est prélevée pour cette prestation. Une somme forfaitaire est accordée pour la vaccination (vaccin compris). |
+| n.[^96] Vaccination contre <br>COVID-19 | En cas d’une épidémie COVID-19, <br>pour les personnes particulièrement menacées.<br>Aucune franchise n’est prélevée pour cette prestation. Une somme forfaitaire est accordée pour la vaccination (vaccin compris). |
 
 ###### Art. 12b[^97] Mesures visant la prophylaxie de maladies
 
