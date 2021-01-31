@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 789.310"
 title: "Reglement zur Ordnung über den Natur- und Landschaftsschutz und die Förderung der Biodiversität und Landschaftsqualität"
 lang: "de"
-version: "2018-05-21"
-source: "https://www.lexfind.ch/tolv/187336/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/223249/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5097"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Förderung der Biodiversität und Landschaftsqualität
 (Förderung der Biodiversität: Reglement)
 1)
 
-Vom 21. November 2006 (Stand 21. Mai 2018)
+Vom 21. November 2006 (Stand 1. Februar 2021)
 Der Gemeinderat Bettingen,
 gestützt auf die kantonale Verordnung über die Förderung der Biodiversität und Landschaftsqualität im Landwirtschaftsgebiet vom 24. März 2015 2) und auf die Ordnung über den Natur- und Landschaftsschutz und die Förderung der Biodiversität und Landschaftsqualität vom 5. Dezember 2006 3), 4)
 beschliesst:
@@ -98,16 +98,20 @@ Beitragsberechtigte Objekte
 
 Beiträge können gewährt werden für:
 a)
-extensiv genutzte Wiesen, wenig intensiv genutzte Wiesen und extensiv genutzte Weiden mit
-artenreichem und/oder seltenem Pflanzen- oder Tierbestand sowie geeignete Renaturierungsflächen;
-b) artenreiche Ackerschonstreifen, Bunt- und Rotationsbrachen;
-c) 13) Spezialstandorte wie Feucht-, Nass- und Trockenbiotope, Kleinbiotope, Rebflora;
-d) Hecken aus einheimischen und standortgerechten Sträuchern und Bäumen;
+extensiv genutzte Wiesen, wenig intensiv genutzte Wiesen und extensiv genutzte Weiden
+mit artenreichem und/oder seltenem Pflanzen- oder Tierbestand sowie geeignete Renaturierungsflächen;
+b)
+artenreiche Ackerschonstreifen, Bunt- und Rotationsbrachen;
+c) 13)
+Spezialstandorte wie Feucht-, Nass- und Trockenbiotope, Kleinbiotope, Rebflora;
+d)
+Hecken aus einheimischen und standortgerechten Sträuchern und Bäumen;
 e)
 einheimische und standortgerechte Einzelbäume;
 f)
 Hochstammobstbäume;
-g) 14) abgestorbene Altbäume (Hochstammobst- und einheimische Einzelbäume).
+g) 14)
+abgestorbene Altbäume (Hochstammobst- und einheimische Einzelbäume).
 
 § 4
 
@@ -139,12 +143,14 @@ Die Maximalzuschläge pro Are und Jahr betragen:
 a)
 extensiv genutzte Wiesen
 bis CHF 10
-b) wenig intensiv genutzte Wiesen
+b)
+wenig intensiv genutzte Wiesen
 bis CHF 6
 c)
 extensiv genutzte Weiden
 bis CHF 3
-d) Ackerschonstreifen, Bunt- und Rotationsbrachen
+d)
+Ackerschonstreifen, Bunt- und Rotationsbrachen
 bis CHF 20
 e)
 Hecken auf Ackerland oder Wiesland (bestockte Fläche)
@@ -186,10 +192,11 @@ Beiträge an Neuanlagen oder Aufwertung von Biodiversitätsförderflächen 20)
 An die Neuanlage oder Aufwertung von Biodiversitätsförderflächen können folgende einmalige Beiträge ausgerichtet werden: 21)
 a)
 an die Neuanlage oder Aufwertung von zur Renaturierung geeigneten Wies- und Weidelandflächen einen einmaligen Beitrag in der Höhe der Saatgutkosten;
-b) an die Neuanlage von Ackerschonstreifen, Bunt- und Rotationsbrachen einen einmaligen Beitrag bis zur Höhe der Saatgutkosten;
+b)
+an die Neuanlage von Ackerschonstreifen, Bunt- und Rotationsbrachen einen einmaligen
+Beitrag bis zur Höhe der Saatgutkosten;
 c)
-an die Neuanlage von Hecken und Spezialstandorten einen einmaligen Beitrag nach Aufwand
-bis höchstens CHF 500 pro Are.
+an die Neuanlage von Hecken und Spezialstandorten einen einmaligen Beitrag nach Aufwand bis höchstens CHF 500 pro Are.
 1
 
 § 8
@@ -230,13 +237,6 @@ der Gemeinde beträgt abzüglich des Selbstbehaltes von CHF 20 maximal CHF 60 ge
 Kaufquittung. 26)
 1
 
-§ 10
-1
-
-Finanzierung
-
-Die Beiträge werden im Rahmen des bewilligten Jahresbudgets ausgerichtet. 27)
-
 20)
 21)
 22)
@@ -244,7 +244,6 @@ Die Beiträge werden im Rahmen des bewilligten Jahresbudgets ausgerichtet. 27)
 24)
 25)
 26)
-27)
 
 Fassung vom 7. Mai 2018, in Kraft seit 21. Mai 2018 (KB 16.05.2018)
 Fassung vom 7. Mai 2018, in Kraft seit 21. Mai 2018 (KB 16.05.2018)
@@ -253,26 +252,41 @@ Fassung vom 7. Mai 2018, in Kraft seit 21. Mai 2018 (KB 16.05.2018)
 Fassung vom 7. Mai 2018, in Kraft seit 21. Mai 2018 (KB 16.05.2018)
 § 9 Abs. 3 in der Fassung des GB vom 17. 3. 2014 (wirksam seit 1. 7. 2014).
 Fassung vom 7. Mai 2018, in Kraft seit 21. Mai 2018 (KB 16.05.2018)
-Fassung vom 7. Mai 2018, in Kraft seit 21. Mai 2018 (KB 16.05.2018)
 
 3
 
 Beiträge für ökologische Ausgleichsflächen: Reglement
 
+§ 9a 27)
+
 BeE 789.310
 
+Beweidung von Dauergrünland
+
+Für Weiden, die ohne Mähnutzung geweidet werden, können Abgeltungsbeiträge ausgerichtet werden. Alle zwei bis drei Jahre ist ein Säuberungsschnitt erlaubt. Für Standweiden und intensiv genutzte
+Koppelweiden werden keine Abgeltungsbeiträge ausgerichtet.
+2
+Pro Are Weide und Jahr werden CHF 2 ausgerichtet.
+1
+
+§ 10
+
+Finanzierung
+
+Die Beiträge werden im Rahmen des bewilligten Jahresbudgets ausgerichtet. 28)
+2
 Reichen die vorgesehenen Mittel nicht aus, um sämtliche Gesuche zu berücksichtigen, kann der
 Gemeinderat die Beiträge linear kürzen oder deren Höhe anhand eines Prioritätenkatalogs festlegen. In
 diesem Fall können, gestützt auf § 10 Abs. 4 der Ordnung über den Natur- und Landschaftsschutz und
 die Förderung der Biodiversität und Landschaftsqualität, die Realisierung bzw. Fertigstellung neuer
-beitragsberechtigter Objekte auf das Folgejahr verschoben werden. 28)
-2
+beitragsberechtigter Objekte auf das Folgejahr verschoben werden. 29)
+1
 
 § 11
 
-Rechtsmittel 29)
+Rechtsmittel 30)
 
-Es gelten die Bestimmungen gemäss Ordnung über den Natur- und Landschaftsschutz und die Förderung der Biodiversität und Landschaftsqualität. 30)
+Es gelten die Bestimmungen gemäss Ordnung über den Natur- und Landschaftsschutz und die Förderung der Biodiversität und Landschaftsqualität. 31)
 2
 Werden Beitragsbedingungen nicht erfüllt oder Beiträge zu Unrecht bezogen, so kann die Gemeinde
 diese ganz oder teilweise zurückfordern.
@@ -283,22 +297,26 @@ diese ganz oder teilweise zurückfordern.
 Schlussbestimmungen
 
 Die Bestimmungen dieses Reglement werden gestützt auf § 11 der Ordnung über den Natur- und
-Landschaftsschutz und die Förderung der Biodiversität und Landschaftsqualität vom Gemeinderat periodisch, spätestens nach sechs Jahren, überprüft und nötigenfalls neu festgelegt. 31)
+Landschaftsschutz und die Förderung der Biodiversität und Landschaftsqualität vom Gemeinderat periodisch, spätestens nach sechs Jahren, überprüft und nötigenfalls neu festgelegt. 32)
 1
 
 § 13
-Dieses Reglement ist zu publizieren; es wird per 1. Januar 2007 wirksam. 32) Auf den gleichen Zeitpunkt wird das Reglement zur Ordnung über Beiträge für ökologische Ausgleichsflächen vom 22.
+Dieses Reglement ist zu publizieren; es wird per 1. Januar 2007 wirksam. 33) Auf den gleichen Zeitpunkt wird das Reglement zur Ordnung über Beiträge für ökologische Ausgleichsflächen vom 22.
 September 1992 aufgehoben.
 1
 
 Diese Änderung wird publiziert. Sie wird per 1. Juli 2014 wirksam.
 
+27)
 28)
 29)
 30)
 31)
 32)
+33)
 
+Eingefügt am 7. Dezember 2020, in Kraft seit 1. Februar 2021 (KB 12.12.2020)
+Fassung vom 7. Mai 2018, in Kraft seit 21. Mai 2018 (KB 16.05.2018)
 Fassung vom 7. Mai 2018, in Kraft seit 21. Mai 2018 (KB 16.05.2018)
 Fassung vom 7. Mai 2018, in Kraft seit 21. Mai 2018 (KB 16.05.2018)
 Fassung vom 7. Mai 2018, in Kraft seit 21. Mai 2018 (KB 16.05.2018)
