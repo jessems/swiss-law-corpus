@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug"
 lang: "de"
-version: "2020-12-05"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/2172/show_as_json"
+version: "2021-02-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/2208/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend die Organisation und die Zuständigkeiten der Staatsver
 
 (Organisationsverordnung, OV)
 
-Vom 2. Oktober 2018 (Stand 5. Dezember 2020)
+Vom 2. Oktober 2018 (Stand 1. Februar 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -159,7 +159,7 @@ beschliesst:
 
 - 1. Datenschutzstelle (DATS);
 - 2. Ombudsstelle (OMB);
-- 3. Kommunikationsstelle des Regierungsrats (KOMM).
+- 3. \* …
 
 GS 2018/060
 
@@ -170,6 +170,7 @@ GS 2018/060
 | 02.10.2018 | 01.01.2019 | Erlass | Erstfassung | GS 2018/060 |
 | 20.10.2020 | 24.10.2020 | § 7 Abs. 2, 2. | geändert | GS 2020/059 |
 | 01.12.2020 | 05.12.2020 | § 8 Abs. 1, 5. | geändert | GS 2020/081 |
+| 12.01.2021 | 01.02.2021 | § 10 Abs. 2, 3. | aufgehoben | GS 2021/003 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -178,6 +179,7 @@ GS 2018/060
 | Erlass | 02.10.2018 | 01.01.2019 | Erstfassung | GS 2018/060 |
 | § 7 Abs. 2, 2. | 20.10.2020 | 24.10.2020 | geändert | GS 2020/059 |
 | § 8 Abs. 1, 5. | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
+| § 10 Abs. 2, 3. | 12.01.2021 | 01.02.2021 | aufgehoben | GS 2021/003 |
 
 [^1]: BGS 153.1
 [^2]: BGS 156.1
