@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2021-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210121/de/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210121-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) i
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 2. Juli 2020 (Stand am 21. Januar 2021)
+vom 2. Juli 2020 (Stand am 1. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -104,7 +104,19 @@ Anhang
 
 Andorra
 
+Estland
+
+Israel
+
+Lettland
+
+Libanon
+
 Litauen
+
+Malta
+
+Monaco
 
 Montenegro
 
@@ -112,25 +124,44 @@ Königreich der Niederlande
 
 Panama
 
+Portugal
+
 San Marino
 
 Schweden
 
+Slowakei
+
 Slowenien
+
+Spanien
 
 Tschechien
 
 Vereinigte Staaten von Amerika
+
+Zypern
 
 ## 2. Gebiete der Nachbarstaaten
 
 Gebiete in Deutschland:
 
 - – Land Sachsen
+- – Land Thüringen
+
+Gebiete in Frankreich:
+
+- – Region Provence-Alpes-Côte d'Azur
 
 Gebiete in Italien:
 
+- – Region Emilia Romagna
+- – Region Friaul / Julisch Venetien
 - – Region Venetien
+
+Gebiete in Österreich:
+
+- – Land Salzburg
 
 ## 3. Staaten und Gebiete nach Artikel 3 Absatz 1 Buchstabe d
 

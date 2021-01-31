@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordonnance du 2 juillet 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210121/fr/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210121-fr-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-496-20210201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les mesures destinées à lutter contre le coronavirus (COVID
 
 (Ordonnance COVID-19 mesures dans le domaine <br>du transport international de voyageurs)
 
-du 2 juillet 2020 (Etat le 21 janvier 2021)
+du 2 juillet 2020 (Etat le 1<sup>er</sup> février 2021)
 
 Le Conseil fédéral suisse,
 
@@ -104,17 +104,37 @@ Annexe
 
 Andorre
 
+Chypre
+
+Espagne
+
+Estonie
+
 États-Unis
 
+Israël
+
+Lettonie
+
+Liban
+
 Lituanie
+
+Malte
+
+Monaco
 
 Monténégro
 
 Panama
 
+Portugal
+
 Royaume des Pays-Bas
 
 Saint-Marin
+
+Slovaquie
 
 Slovénie
 
@@ -127,9 +147,20 @@ Tchéquie
 Zones en Allemagne:
 
 - – Land Sachsen
+- – Land Thüringen
+
+Zones en Autriche:
+
+- – Land Salzburg
+
+Zones en France:
+
+- – Région Provence-Alpes-Côte d’Azur
 
 Zones en Italie:
 
+- – Regione Emilia Romagna
+- – Regione Friuli Venezia Giulia
 - – Regione Veneto
 
 ## 3. États et zones au sens de l’art. 3, al. 1, let. d
