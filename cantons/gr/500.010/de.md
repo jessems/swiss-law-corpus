@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/182761/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/195130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Verordnung zum Gesundheitsgesetz (VOzGesG)
-Vom 20. Juni 2017 (Stand 1. Februar 2020)
+Vom 20. Juni 2017 (Stand 1. Februar 2021)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 20. Juni 2017
@@ -129,7 +129,8 @@ a)
 Impfung gegen Grippe;
 b)
 Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
-c) * alle Folgeimpfungen gemäss Schweizerischem Impfplan.
+c) * alle Folgeimpfungen gemäss Schweizerischem Impfplan;
+d) * Impfung gegen COVID-19.
 3
 Apothekerinnen und Apotheker, die impfen möchten, müssen sich vorgängig mit
 dem dafür vorgesehenen Formular bei der Kantonsapothekerin oder dem Kantonsapotheker melden.
@@ -148,7 +149,6 @@ Betreuung. Die Liste enthält die Berufe der Fach- und Assistenzpersonen.
 Für die Ausübung von pflegerischen Verrichtungen haben die Personen, welche
 über ein ausländisches Diplom verfügen, dieses durch das Schweizerische Rote
 Kreuz anerkennen zu lassen.
-
 3
 
 500.010
@@ -478,6 +478,8 @@ Beschluss
 10.02.2020
 10.02.2020
 10.02.2020
+26.01.2021
+26.01.2021
 
 Inkrafttreten
 01.01.2018
@@ -492,6 +494,8 @@ Inkrafttreten
 01.02.2020
 01.02.2020
 01.02.2020
+01.02.2021
+01.02.2021
 
 Element
 Erlass
@@ -506,6 +510,8 @@ Art. 20 Abs. 2
 Art. 21 Abs. 1, a)
 Art. 21 Abs. 1, b)
 Art. 22 Abs. 2
+Art. 9 Abs. 2, c)
+Art. 9 Abs. 2, d)
 
 Änderung
 Erstfassung
@@ -520,6 +526,8 @@ eingefügt
 geändert
 aufgehoben
 geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2017-024
@@ -534,6 +542,8 @@ AGS Fundstelle
 2020-002
 2020-002
 2020-002
+2021-003
+2021-003
 
 11
 
@@ -545,6 +555,8 @@ Erlass
 Art. 1 Abs. 1bis
 Art. 4 Abs. 1, abis)
 Art. 9 Abs. 2, c)
+Art. 9 Abs. 2, c)
+Art. 9 Abs. 2, d)
 Art. 17 Abs. 2
 Art. 18 Abs. 3
 Art. 20 Abs. 1, c)
@@ -561,6 +573,8 @@ Beschluss
 10.02.2020
 10.02.2020
 10.02.2020
+26.01.2021
+26.01.2021
 10.02.2020
 10.02.2020
 10.02.2020
@@ -575,6 +589,8 @@ Inkrafttreten
 01.02.2020
 01.02.2020
 01.02.2020
+01.02.2021
+01.02.2021
 01.02.2020
 01.02.2020
 01.02.2020
@@ -589,6 +605,8 @@ Erstfassung
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -603,6 +621,8 @@ AGS Fundstelle
 2020-002
 2020-002
 2020-002
+2021-003
+2021-003
 2020-002
 2020-002
 2020-002

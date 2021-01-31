@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "rm"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/182761/rm"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/195130/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Ordinaziun tar la lescha da sanadad (OtLSan)
-dals 20-06-2017 (versiun dals 01-02-2020)
+dals 20-06-2017 (versiun dals 01-02-2021)
 
 Sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 20 da zercladur 2017
@@ -154,7 +154,8 @@ a)
 vaccinaziun cunter la grippa;
 b)
 vaccinaziun cunter encefalitis da zeccas (FSME);
-c) * tut las vaccinaziuns consecutivas tenor il Plan da vaccinaziun svizzer.
+c) * tut las vaccinaziuns consecutivas tenor il Plan da vaccinaziun svizzer;
+d) * vaccinaziun cunter COVID-19.
 3
 Apotecras ed apotechers che vulessan vaccinar, ston s'annunziar ordavant tar
 l'apotecra chantunala u l'apotecher chantunal cun il formular previs per quest intent.
@@ -543,6 +544,8 @@ Conclus
 10-02-2020
 10-02-2020
 10-02-2020
+26-01-2021
+26-01-2021
 
 Entrada en vigur
 01-01-2018
@@ -557,6 +560,8 @@ Entrada en vigur
 01-02-2020
 01-02-2020
 01-02-2020
+01-02-2021
+01-02-2021
 
 Element
 relasch
@@ -571,6 +576,8 @@ Art. 20 al. 2
 Art. 21 al. 1, a)
 Art. 21 al. 1, b)
 Art. 22 al. 2
+Art. 9 al. 2, c)
+Art. 9 al. 2, d)
 
 Modificaziun
 emprima versiun
@@ -585,6 +592,8 @@ integraziun
 midada
 aboliziun
 midada
+midada
+integraziun
 
 Publicaziun en la CUL
 2017-024
@@ -599,6 +608,8 @@ Publicaziun en la CUL
 2020-002
 2020-002
 2020-002
+2021-003
+2021-003
 
 11
 
@@ -610,6 +621,8 @@ relasch
 Art. 1 al. 1bis
 Art. 4 al. 1, abis)
 Art. 9 al. 2, c)
+Art. 9 al. 2, c)
+Art. 9 al. 2, d)
 Art. 17 al. 2
 Art. 18 al. 3
 Art. 20 al. 1, c)
@@ -626,6 +639,8 @@ Conclus
 10-02-2020
 10-02-2020
 10-02-2020
+26-01-2021
+26-01-2021
 10-02-2020
 10-02-2020
 10-02-2020
@@ -640,6 +655,8 @@ Entrada en vigur
 01-02-2020
 01-02-2020
 01-02-2020
+01-02-2021
+01-02-2021
 01-02-2020
 01-02-2020
 01-02-2020
@@ -654,6 +671,8 @@ emprima versiun
 integraziun
 integraziun
 midada
+midada
+integraziun
 integraziun
 integraziun
 midada
@@ -668,6 +687,8 @@ Publicaziun en la CUL
 2020-002
 2020-002
 2020-002
+2021-003
+2021-003
 2020-002
 2020-002
 2020-002
