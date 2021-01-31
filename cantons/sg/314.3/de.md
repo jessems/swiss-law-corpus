@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "314.3"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/314.3/versions/2158/show_as_json"
+version: "2021-02-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/314.3/versions/3106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15679"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Heilmittelverordnung
 
-vom 21.06.2011 (Stand 01.11.2016)
+vom 21.06.2011 (Stand 01.02.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -203,10 +203,20 @@ als Verordnung:[^3]
 
 ###### Art. 18b\* c) Impfungen
 
-<sup>1</sup> Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende Impfungen an gesunden Personen, die das 16. Altersjahr vollendet haben, durchführen:
+<sup>1</sup> Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende Impfungen an Personen, die das 16. Altersjahr vollendet haben, durchführen:\*
 
 - a) Impfung gegen Grippe;
-- b) Impfung gegen Frühsommer-Meningoenzephalitis (FSME).
+- b)\* Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
+- c)\* Impfung gegen Hepatitis A und B;
+- d)\* Impfung gegen Diphtherie, Tetanus, Pertussis und Poliomyelitis;
+- e)\* Impfung gegen Sars-CoV-2.
+
+<sup>1<sup>bis</sup></sup> Impfungen durch Apothekerinnen und Apotheker sind ausgeschlossen bei Vorliegen einer:\*
+
+- a) Kontraindikation;
+- b) Schwangerschaft;
+- c) Immunschwäche;
+- d) Autoimmunkrankheit.
 
 <sup>2</sup> Apothekerinnen und Apotheker, die Impfungen durchführen:
 
@@ -413,6 +423,12 @@ nGS 46–93
 | Art. 18, Abs. 2 | aufgehoben | 2016-090 | 27.09.2016 | 01.11.2016 |
 | Art. 18a | eingefügt | 2016-090 | 27.09.2016 | 01.11.2016 |
 | Art. 18b | eingefügt | 2016-090 | 27.09.2016 | 01.11.2016 |
+| Art. 18b, Abs. 1 | geändert | 2021-008 | 19.01.2021 | 01.02.2021 |
+| Art. 18b, Abs. 1, b) | geändert | 2021-008 | 19.01.2021 | 01.02.2021 |
+| Art. 18b, Abs. 1, c) | eingefügt | 2021-008 | 19.01.2021 | 01.02.2021 |
+| Art. 18b, Abs. 1, d) | eingefügt | 2021-008 | 19.01.2021 | 01.02.2021 |
+| Art. 18b, Abs. 1, e) | eingefügt | 2021-008 | 19.01.2021 | 01.02.2021 |
+| Art. 18b, Abs. 1<sup>bis</sup> | eingefügt | 2021-008 | 19.01.2021 | 01.02.2021 |
 | Art. 33 | aufgehoben | 2016-046 | 30.06.2015 | 01.06.2016 |
 | Art. 33, Abs. 2 | geändert | 2014-013 | 01.01.2014 | 01.01.2014 |
 | Art. 34 | aufgehoben | 2016-046 | 30.06.2015 | 01.06.2016 |
@@ -453,6 +469,12 @@ nGS 46–93
 | 27.09.2016 | 01.11.2016 | Art. 18, Abs. 2 | aufgehoben | 2016-090 |
 | 27.09.2016 | 01.11.2016 | Art. 18a | eingefügt | 2016-090 |
 | 27.09.2016 | 01.11.2016 | Art. 18b | eingefügt | 2016-090 |
+| 19.01.2021 | 01.02.2021 | Art. 18b, Abs. 1 | geändert | 2021-008 |
+| 19.01.2021 | 01.02.2021 | Art. 18b, Abs. 1, b) | geändert | 2021-008 |
+| 19.01.2021 | 01.02.2021 | Art. 18b, Abs. 1, c) | eingefügt | 2021-008 |
+| 19.01.2021 | 01.02.2021 | Art. 18b, Abs. 1, d) | eingefügt | 2021-008 |
+| 19.01.2021 | 01.02.2021 | Art. 18b, Abs. 1, e) | eingefügt | 2021-008 |
+| 19.01.2021 | 01.02.2021 | Art. 18b, Abs. 1<sup>bis</sup> | eingefügt | 2021-008 |
 
 [^1]: SR 812.21.
 [^2]: sGS 311.1.
