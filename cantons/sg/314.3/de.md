@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "314.3"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/185281/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/238174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15679"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 314.3
 
 Heilmittelverordnung
-vom 21. Juni 2011 (Stand 1. November 2016)
+vom 21. Juni 2011 (Stand 1. Februar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -89,7 +89,7 @@ Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)
 vom 15. Dezember 20006, wenn diese nachweist, dass:
 a) ein Qualitätssicherungssystem vorhanden ist, das der Art und dem Umfang
 der Herstellertätigkeit entspricht;
-b) die Regeln der guten Herstellungspraxis 7 für Arzneimittel in kleinen Mengen
+b) die Regeln der guten Herstellungspraxis7 für Arzneimittel in kleinen Mengen
 nach der Pharmacopoea Helvetica eingehalten werden;
 c) die Risikoprüfung der hergestellten Arzneimittel eine kantonale Zuständigkeit
 ergibt.8
@@ -101,7 +101,7 @@ Bewilligung zur Lagerung von Blut und Blutprodukten
 
 Die Vollzugsbehörde erteilt Betrieben die Bewilligung zur Lagerung von Blut und
 labilen Blutprodukten, wenn diese nachweisen, dass:
-a) sie die geeigneten qualitätssichernden Massnahmen ergreifen, um den sachgemässen Umgang mit Blut und Blutprodukten sicherzustellen; 9
+a) sie die geeigneten qualitätssichernden Massnahmen ergreifen, um den sachgemässen Umgang mit Blut und Blutprodukten sicherzustellen;9
 b) die für die Lagerung verantwortliche Person über die notwendige Sachkenntnis und Erfahrung verfügt;
 c) geeignete Räumlichkeiten und Einrichtungen vorhanden sind;
 d) die Sicherheit der Produkte gewährleistet ist.
@@ -133,10 +133,10 @@ Art. 6
 
 b) Verschreibung
 
-Rezepte für Heilmittel sind gültig, wenn sie folgende Angaben enthalten: 10
+Rezepte für Heilmittel sind gültig, wenn sie folgende Angaben enthalten:10
 a) Name und Vorname der ausstellenden Person sowie deren Praxis- oder
 Betriebsadresse in Druckschrift;
-b) eigenhändige Unterschrift der ausstellenden Person. Die qualifizierte elektronische Signatur im Sinn von Art. 14 Abs. 2bis des Schweizerischen Obligationenrechts vom 30. Mai 1911 11 ist der eigenhändigen Unterschrift gleichgestellt;
+b) eigenhändige Unterschrift der ausstellenden Person. Die qualifizierte elektronische Signatur im Sinn von Art. 14 Abs. 2bis des Schweizerischen Obligationenrechts vom 30. Mai 191111 ist der eigenhändigen Unterschrift gleichgestellt;
 c) Name und Vorname sowie Jahrgang der Patientin oder des Patienten;
 d) bei Tieren:
 1. Name und Vorname sowie Adresse der Tierhalterin oder des Tierhalters;
@@ -210,7 +210,7 @@ der Art, der Bedeutung und dem Umfang der durchzuführenden Arbeiten und
 Dienstleistungen angemessen ist.
 1
 
-Das Qualitätssicherungssystem hat insbesondere den Leitfäden 14 zur Qualitätssicherung der Kantonsapothekerinnen und Kantonsapotheker der Region Ost- und
+Das Qualitätssicherungssystem hat insbesondere den Leitfäden14 zur Qualitätssicherung der Kantonsapothekerinnen und Kantonsapotheker der Region Ost- und
 Zentralschweiz zu entsprechen.
 2
 
@@ -240,7 +240,7 @@ Einrichtungen zur fachgerechten Beschaffung, Lagerung, Herstellung und Abgabe
 von Arzneimitteln.
 1
 
-Arzneimittel der Abgabekategorie 15 A bis D sind Dritten nicht zugänglich und
+Arzneimittel der Abgabekategorie15 A bis D sind Dritten nicht zugänglich und
 werden getrennt von anderen Waren aufbewahrt.
 2
 
@@ -334,7 +334,7 @@ Die Vollzugsbehörde erteilt die Betriebsbewilligung, wenn:
 a) die Leiterin oder der Leiter über die Bewilligung zur selbständigen Ausübung
 des Apothekerberufes17 verfügt;
 b) durch Inspektion festgestellt worden ist, dass die Vorschriften zur Führung eines Detailhandelsbetriebes erfüllt sind;
-c) die räumlichen und einrichtungsmässigen Voraussetzungen bestehen, ärztliche Rezepte nach Formula magistralis 18 auszuführen;
+c) die räumlichen und einrichtungsmässigen Voraussetzungen bestehen, ärztliche Rezepte nach Formula magistralis18 auszuführen;
 d) eine ausreichende Betriebshaftpflichtversicherung oder andere, gleichwertige
 Sicherheiten nachgewiesen wurden.
 1
@@ -390,13 +390,24 @@ Art. 18b*
 c) Impfungen
 
 Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende
-Impfungen an gesunden Personen, die das 16. Altersjahr vollendet haben, durchführen:
+Impfungen an Personen, die das 16. Altersjahr vollendet haben, durchführen:*
 a) Impfung gegen Grippe;
-b) Impfung gegen Frühsommer-Meningoenzephalitis (FSME).
+b)* Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
+c)* Impfung gegen Hepatitis A und B;
+d)* Impfung gegen Diphtherie, Tetanus, Pertussis und Poliomyelitis;
+e)* Impfung gegen Sars-CoV-2.
 1
 
+Impfungen durch Apothekerinnen und Apotheker sind ausgeschlossen bei
+Vorliegen einer:*
+a) Kontraindikation;
+b) Schwangerschaft;
+c) Immunschwäche;
+d) Autoimmunkrankheit.
+1bis
+
 Apothekerinnen und Apotheker, die Impfungen durchführen:
-a) verfügen über eine Berufsausübungsbewilligung 20;
+a) verfügen über eine Berufsausübungsbewilligung20;
 b) verfügen über den Fähigkeitsausweis FPH Impfen und Blutentnahme oder
 über einen anderen von der Kantonsapotheke anerkannten Fähigkeitsausweis;
 c) verfügen über eine Haftpflichtversicherung, die das spezifische Risiko der
@@ -414,6 +425,16 @@ Ausführung von Rezepten
 Die Ausführung von Rezepten für Arzneimittel ist auf öffentliche Apotheken beschränkt. Vorbehalten bleiben die Bestimmungen der eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004.21
 1
 
+20
+21
+
+Art. 34 MedBG, SR 811.11; Art. 5 ff. der Verordnung über die Ausübung der medizinischen
+Berufe, sGS 312.0.
+Art. 16 ff. TAMV, SR 812.212.27.
+
+7
+
+314.3
 Die Leiterin oder der Leiter:
 a) überprüft, ob das Rezept von einer berechtigten Fachperson ausgestellt wurde
 und den Anforderungen22 entspricht;
@@ -423,18 +444,6 @@ c) hält auffällige, missbräuchlich verwendete oder gefälschte Rezepte zurüc
 stellt diese der Vollzugsbehörde zu.
 2
 
-20
-21
-22
-
-Art. 34 MedBG, SR 811.11; Art. 5 ff. der Verordnung über die Ausübung der medizinischen
-Berufe, sGS 312.0.
-Art. 16 ff. TAMV, SR 812.212.27.
-Insbesondere Art. 6 dieses Erlasses und Art. 26 HMG, SR 812.21.
-
-7
-
-314.3
 Art. 20
 
 Fehlendes Rezept
@@ -449,7 +458,7 @@ Art. 21
 Versandhandel
 
 Die Vollzugsbehörde erteilt die Bewilligung für den Versandhandel, wenn die
-bundesrechtlichen Bedingungen 24 erfüllt sind.
+bundesrechtlichen Bedingungen24 erfüllt sind.
 1
 
 4. Privatapotheken
@@ -483,6 +492,17 @@ Die Abgabe an Dritte ist in Notfällen erlaubt.
 Die Abgabe hat durch den Arzt oder die Ärztin selbst oder unter seiner oder ihrer unmittelbaren Aufsicht und Verantwortung zu erfolgen.
 3
 
+22
+23
+24
+
+8
+
+Insbesondere Art. 6 dieses Erlasses und Art. 26 HMG, SR 812.21.
+SR 812.21.
+Art. 27 Abs. 2 HMG, SR 812.21; Art. 29 VAM, SR 812.212.21.
+
+314.3
 Art. 24
 
 Rezeptabgabe
@@ -492,15 +512,6 @@ a) der Patientin oder dem Patienten;
 b) der Tierhalterin oder dem Tierhalter.
 1
 
-23
-24
-
-8
-
-SR 812.21.
-Art. 27 Abs. 2 HMG, SR 812.21; Art. 29 VAM, SR 812.212.21.
-
-314.3
 5. Spital- und Heimapotheken
 Art. 25
 
@@ -546,6 +557,9 @@ oder Patienten des Spitals;
 b) aus einer Heimapotheke an Bewohnerinnen oder Bewohner des Heims.
 1
 
+9
+
+314.3
 6. Drogerien
 Art. 28
 
@@ -557,9 +571,6 @@ Drogerien sind Ladengeschäfte, die Arzneimittel der Abgabekategorien D und E,
 Medizinprodukte, Chemikalien und weitere Drogeriewaren verkaufen.
 1
 
-9
-
-314.3
 Die Vollzugsbehörde erteilt die Betriebsbewilligung, wenn:
 a) die Leiterin oder der Leiter über die Bewilligung zur selbständigen Ausübung
 des Drogistenberufs verfügt;
@@ -598,6 +609,15 @@ Die Kantonsapotheke untersagt die Abgabe und Anwendung von Arzneimitteln,
 wenn gegen die Bestimmungen dieses Erlasses verstossen wird.
 2
 
+25
+26
+
+10
+
+sGS 312.1.
+Art. 25a VAM, SR 812.212.21.
+
+314.3
 Art. 31
 
 Abgabe von Tierarzneimitteln
@@ -607,17 +627,6 @@ die Abgabe von Tierarzneimitteln, wenn diese die Voraussetzungen nach Art. 9
 der eidgenössischen Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 200427 erfüllen.
 1
 
-25
-26
-27
-
-10
-
-sGS 312.1.
-Art. 25a VAM, SR 812.212.21.
-SR 812.212.27.
-
-314.3
 Art. 32
 
 Anwendung verschreibungspflichtiger Arzneimittel
@@ -659,10 +668,18 @@ Art. 37*
 
 …
 
-VI. Verfahren und Vollzug
-Art. 38
+27
 
 (5.)
+
+SR 812.212.27.
+
+11
+
+314.3
+
+VI. Verfahren und Vollzug
+Art. 38
 
 (6.)
 
@@ -676,9 +693,6 @@ Die Vollzugsbehörde kann bei der gesuchstellenden Person zusätzliche Unterlage
 angesetzt.
 2
 
-11
-
-314.3
 Art. 39
 
 Mitteilungspflicht
@@ -785,6 +799,12 @@ Art. 18, Abs. 1
 Art. 18, Abs. 2
 Art. 18a
 Art. 18b
+Art. 18b, Abs. 1
+Art. 18b, Abs. 1, b)
+Art. 18b, Abs. 1, c)
+Art. 18b, Abs. 1, d)
+Art. 18b, Abs. 1, e)
+Art. 18b, Abs. 1bis
 Art. 33
 Art. 33, Abs. 2
 Art. 34
@@ -807,6 +827,12 @@ aufgehoben
 Artikeltitel geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -848,6 +874,12 @@ keine Angabe
 2016-090
 2016-090
 2016-090
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
 2016-046
 2014-013
 2016-046
@@ -866,6 +898,12 @@ keine Angabe
 27.09.2016
 27.09.2016
 27.09.2016
+19.01.2021
+19.01.2021
+19.01.2021
+19.01.2021
+19.01.2021
+19.01.2021
 30.06.2015
 01.01.2014
 30.06.2015
@@ -884,6 +922,12 @@ keine Angabe
 01.11.2016
 01.11.2016
 01.11.2016
+01.02.2021
+01.02.2021
+01.02.2021
+01.02.2021
+01.02.2021
+01.02.2021
 01.06.2016
 01.01.2014
 01.06.2016
@@ -906,12 +950,6 @@ Erlassdatum
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-30.06.2015
-30.06.2015
 
 14
 
@@ -922,12 +960,6 @@ keine Angabe
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.06.2016
-01.06.2016
 
 Bestimmung
 Erlass
@@ -936,12 +968,6 @@ Art. 33, Abs. 2
 Art. 34, Abs. 1, a)
 Art. 34, Abs. 1, b)
 Art. 34, Abs. 1, c)
-Art. 34, Abs. 1, d)
-Art. 36, Abs. 1
-Art. 36, Abs. 2
-Art. 37, Abs. 1
-Art. 33
-Art. 34
 
 Änderungstyp
 Grunderlass
@@ -949,12 +975,6 @@ eingefügt
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 aufgehoben
 
 nGS-Fundstelle
@@ -964,15 +984,15 @@ nGS-Fundstelle
 2014-013
 2014-013
 2014-013
-2014-013
-2014-013
-2014-013
-2014-013
-2016-046
-2016-046
 
 314.3
 Erlassdatum
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+30.06.2015
+30.06.2015
 30.06.2015
 30.06.2015
 30.06.2015
@@ -981,6 +1001,12 @@ Erlassdatum
 27.09.2016
 
 Vollzugsbeginn
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.06.2016
+01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
@@ -989,6 +1015,12 @@ Vollzugsbeginn
 01.11.2016
 
 Bestimmung
+Art. 34, Abs. 1, d)
+Art. 36, Abs. 1
+Art. 36, Abs. 2
+Art. 37, Abs. 1
+Art. 33
+Art. 34
 Art. 35
 Art. 36
 Art. 37
@@ -1000,18 +1032,42 @@ Art. 18
 27.09.2016
 27.09.2016
 27.09.2016
+19.01.2021
+19.01.2021
+19.01.2021
+19.01.2021
+19.01.2021
+19.01.2021
 
 01.11.2016
 01.11.2016
 01.11.2016
 01.11.2016
+01.02.2021
+01.02.2021
+01.02.2021
+01.02.2021
+01.02.2021
+01.02.2021
 
 Art. 18, Abs. 1
 Art. 18, Abs. 2
 Art. 18a
 Art. 18b
+Art. 18b, Abs. 1
+Art. 18b, Abs. 1, b)
+Art. 18b, Abs. 1, c)
+Art. 18b, Abs. 1, d)
+Art. 18b, Abs. 1, e)
+Art. 18b, Abs. 1bis
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1022,8 +1078,20 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
+2014-013
+2014-013
+2014-013
+2014-013
+2016-046
+2016-046
 2016-046
 2016-046
 2016-046
@@ -1034,5 +1102,11 @@ nGS-Fundstelle
 2016-090
 2016-090
 2016-090
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
+2021-008
 
 15
