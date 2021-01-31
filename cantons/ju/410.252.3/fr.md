@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.252.3"
 title: "Ordonnance concernant les allègements de programme accordés aux enseignants de la scolarité obligatoire"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189704/fr"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/200182/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32781"
 format: "pdf"
 ---
@@ -275,11 +275,34 @@ spécifiques
 déterminées par
 la direction
 
-Art. 2110)
+Art. 21 1 Le Service de l’enseignement octroie à chaque cercle scolaire un
+nombre de périodes pour accomplir les autres tâches spécifiques
+nécessaires au fonctionnement de l’école. Celles-ci sont déterminées par la
+direction.
 
 a) l’établissement des horaires à l’école secondaire;
 b) les tâches spécifiques déterminées par la direction.
 
+2
+
+La direction répartit les périodes au sein du corps enseignant et
+comptabilise sur l’année les fluctuations liées aux remplacements.
+3 Elle dresse un rapport annuel au Service de l’enseignement sur l’utilisation
+
+du nombre de périodes.
+
+5
+
+410.252.3
+4 Le nombre maximal de périodes octroyé au cercle scolaire correspond au
+
+nombre d’élèves du cercle scolaire multiplié par 0.25 et arrondi à l’unité
+supérieure. Le nombre déterminant d’élèves du cercle scolaire est déterminé
+conformément à l’article 14, alinéa 2, de la présente ordonnance.
+5 Une fois le nombre de périodes arrêté, il est valable pour les trois années
+
+scolaires à venir, quelles que soient les fluctuations du nombre d’élèves du
+cercle scolaire durant cette période.
 SECTION 3 : Tâches liées à l’organisation scolaire cantonale
 Attribution
 
@@ -288,11 +311,6 @@ cantonale se fait par le Service de l’enseignement.
 2 Est réservée la désignation des coordinateurs des disciplines qui relève de
 
 la compétence du Département.
-
-5
-
-410.252.3
-
 A. Tâches
 donnant droit à
 un allègement de
@@ -325,6 +343,11 @@ disciplines représente un volume global maximal de 74 leçons de décharge.
 4 Le Département est compétent pour l’attribution annuelle des leçons de
 
 décharge par discipline ou groupe de disciplines.
+
+6
+
+410.252.3
+
 b) Responsabilité
 du CEIJ
 
@@ -351,10 +374,6 @@ afin de rédiger les épreuves communes.
 2 Leurs activités sont définies par un cahier des charges validé par le Service
 
 de l’enseignement.
-
-6
-
-410.252.3
 L’allègement de programme accordé à l’ensemble des rédacteurs des
 épreuves communes représente un volume global maximal de 18 leçons de
 décharge.
@@ -386,6 +405,11 @@ décharge.
 4 Le Service de l’enseignement est compétent pour l’attribution annuelle des
 
 leçons de décharge entre les rédacteurs des épreuves de référence.
+
+7
+
+410.252.3
+
 B. Autres tâches
 spécifiques
 a) Principe
@@ -405,10 +429,6 @@ différents degrés de l’enseignement obligatoire et postobligatoire.
 Elles font l’objet d’un cahier des charges validé par le Service de
 l’enseignement.
 3
-
-7
-
-410.252.3
 
 b) Attribution
 
@@ -443,13 +463,23 @@ obligatoire
 
 Art. 31 L’ordonnance du 13 juin 2006 concernant le programme horaire des
 enseignants de la scolarité obligatoire3) est modifiée comme il suit :
+Article 9
+Abrogé
+
+8
+
+410.252.3
 
 c) Ordonnance
 sur la direction
 des écoles
 obligatoires
 
-Art. 3210)
+Art. 32 L’ordonnance du 24 juin 2015 sur la direction des écoles
+obligatoires6) est modifiée comme il suit :
+Section 4bis
+Articles 14a à 14c
+…8)
 
 d) Ordonnance
 concernant le
@@ -458,12 +488,9 @@ scolaire
 
 Art. 33 L’ordonnance du 5 décembre 2000 concernant le service de santé
 scolaire7) est modifiée comme il suit :
-
-Article 9
-Abrogé
-
 Articles 16 et 20, alinéa 2
 Abrogés
+
 e) Ordonnance
 concernant les
 bibliothèques et
@@ -473,28 +500,39 @@ publique
 
 Art. 34 L’ordonnance du 27 octobre 1987 concernant les bibliothèques et la
 promotion de la lecture publique4) est modifiée comme il suit :
-Article 26
-…8)
-
-8
-
-410.252.3
 
 Abrogation
 
-Art. 3510)
+Art. 35 L’ordonnance du 29 juin 1993 sur l'indemnisation et la diminution du
+temps d'enseignement des directeurs, médiateurs et titulaires d'autres
+fonctions dans les écoles enfantines, primaires et secondaires est abrogée.
 
 Règle de
 coordination
 
-Art. 3610)
+Art. 36 Au surplus et hors des domaines expressément réservés par la
+présente ordonnance, les dispositions, arrêtés et décisions du
+Gouvernement ou d’un organe inférieur existant au moment de l’entrée en
+vigueur de la présente ordonnance et prévoyant des modes de rémunération
+complémentaire ou des allègements horaires allouées à des enseignants de
+la scolarité obligatoire pour des tâches spécifiques ne sont plus applicables,
+à l’exclusion de ce qui figure à l’annexe II de l’arrêté du 5 avril 2016 fixant la
+classification des fonctions et des tâches particulières du personnel de
+l’Etat9).
 
 Entrée en
 vigueur
 
 Art. 37 1 A l’exception des articles 21, 32, 35 et 36, la présente ordonnance
 entre en vigueur le 1er août 2020.
-2 Les articles 21, 32, 35 et 36 entrent en vigueur le 1er février 2021.
+
+Article 26
+…8)
+
+9
+
+410.252.3
+2 Les articles 21, 32, 35 et 36 entrent en vigueur le 1 er février 2021.
 
 Delémont, le 22 juin 2020
 
@@ -504,29 +542,16 @@ Le président : Martial Courtet
 La chancelière : Gladys Winkler Docourt
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
 
 RSJU 173.11
 RSJU 410.11
-RSJU 410.252.1
-RSJU 441.221
-RSJU 410.111
-…
-RSJU 410.71
-Texte inséré dans ladite ordonnance.
-…
-Cet article entrera en vigueur le 1er février 2021.
-
-9
-
-410.252.3
+3) RSJU 410.252.1
+4) RSJU 441.221
+5) RSJU 410.111
+6) RSJU 410.252.2
+7) RSJU 410.71
+8) Texte inséré dans ladite ordonnance.
+9) RSJU 173.411.21
+2)
 
 10
