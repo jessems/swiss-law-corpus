@@ -1,78 +1,122 @@
 ---
 jurisdiction: "GL"
 number: "IV B/51/4"
-title: "Schulordnung der gewerblich-industriellen Berufsfachschule Ziegelbrücke"
+title: "Schulordnung der Gewerblich-industriellen Berufsfachschule in Ziegelbrücke"
 lang: "de"
-version: "2014-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/4/versions/1725/show_as_json"
+version: "2021-02-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/4/versions/2226/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7363"
 format: "lexwork"
 ---
 
 IV B/51/4
 
-Schulordnung der gewerblich-industriellen Berufsfachschule Ziegelbrücke
+Schulordnung der Gewerblich-industriellen Berufsfachschule in Ziegelbrücke
 
-Vom 09.09.2014 (Stand 01.08.2014)
+(Schulordnung GIBGL, SoGIBGL)
+
+Vom 17.02.2021 (Stand 01.02.2021)
 
 Die Aufsichtskommission,
 
-gestützt auf Artikel 17 Absatz 1 Buchtsabe c der Verordnung über die Berufsfachschulen und den Vollzug in der Berufsbildung (Vollzugsverordnung Berufsbildung)[^1],
+gestützt auf Artikel 8 der Schulorganisationsverordnung (SOV)[^1],
 
 erlässt:
 
-# 1. Lernende
+# 1. Allgemeines
 
-###### Art. 1 Unterricht
+###### Art. 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Lernende ohne Lehrverhältnis gemäss Artikel 4 Absatz 2 Vollzugsverordnung Berufsbildung bezahlen ein Schulgeld von 50 Franken pro Lektion und Semester.
+<sup>1</sup> Diese Schulordnung regelt in Ergänzung zur Bildungsangebotsverordnung (BAV)[^2] Organisation und Schulbetrieb sowie Rechte und Pflichten der Lernenden an der Gewerblich-industriellen Berufsfachschule.
 
-###### Art. 2 Verhaltensregeln
-
-<sup>1</sup> Die Verhaltensregeln werden von der Schulleitung erlassen. Darin werden die Disziplinarordnung, das Absenzenwesen und das in betrieblichen Belangen geforderte Verhalten geregelt.
-
-###### Art. 3 Erstattung der Kosten für Material und Lehrmittel
-
-<sup>1</sup> Für Fotokopien und weiteres zur Verfügung gestelltes Schulmaterial wird den Lernenden ein von der Schulleitung festgelegtes Materialgeld jährlich und pauschal in Rechnung gestellt.
-
-<sup>2</sup> Die Kosten für die Lehrmittel werden den Lernenden zusätzlich in Rechnung gestellt.
+<sup>2</sup> Es gilt für alle Angebote gemäss Artikel 23 Absatz 2 BAV.
 
 # 2. Organisation und Schulbetrieb
 
-###### Art. 4 Konvent
+###### Art. 2 Konvent der Lehrpersonen
 
-<sup>1</sup> Mindestens einmal im Jahr findet ein Konvent statt. Alle Lehrpersonen und die Verwaltung nehmen daran teil.
+<sup>1</sup> Mindestens einmal im Jahr findet ein Konvent aller Lehrpersonen statt.
 
-###### Art. 5 Zusammensetzung der Schulleitung
+<sup>2</sup> Die Schulleitung kann die weiteren Mitarbeitenden oder eine Vertretung der Lernenden zum Konvent einladen. Ihnen kommt beratende Stimme zu.
 
-<sup>1</sup> Die Schulleitung besteht aus einer Rektorin oder einem Rektor und einer Prorektorin oder einem Prorektor.
+###### Art. 3 Ferienplan
 
-###### Art. 6 Stundenplan
+<sup>1</sup> Es gilt der Ferienplan der Glarner Volksschule.
 
-<sup>1</sup> Der Stundenplan wird von der Schulleitung festgelegt.
+<sup>2</sup> Der Montag nach der Landsgemeinde ist in Abweichung zur Volksschule ein Schultag.
 
-###### Art. 7 Schulinterne Weiterbildung
+###### Art. 4 Disziplinarrecht
 
-<sup>1</sup> Bei Bedarf kann die Schulleitung interne Weiterbildungen festlegen.
+<sup>1</sup> Die Schulleitung erlässt Verhaltensregeln für die Lernenden bezüglich Absenzen, Disziplin und dem in betrieblichen Belangen geforderten Verhalten.
 
-<sup>2</sup> Alle Lehrpersonen sind verpflichtet, daran teilzunehmen.
+<sup>2</sup> Für Lernende in Bildungsgängen der dualen Berufsbildung kann die Schulleitung für disziplinarische Verstösse, namentlich für unentschuldigte Absenzen, Bussen vorsehen. Die Bussen betragen maximal 100 Franken pro Fall.
 
-###### Art. 8 Ferientermine und Brückentage
+<sup>3</sup> Die Verhaltensregeln unterstehen der Genehmigung durch die Aufsichtskommission.
 
-<sup>1</sup> In Abweichung zum Ferienplan des Kantons Glarus ist der Landsgemeindemontag ein Schultag.
+###### Art. 5 Schulgeld, Kursgeld
 
-SBE 2014 64
+<sup>1</sup> Gast- und Fachhörer und -hörerinnen in Lehrgängen der beruflichen Grundbildung sowie ausserkantonale Teilnehmende von Brücken- und Integrationsangeboten haben ein Schulgeld zu entrichten, welches sich nach den interkantonalen Ansätzen der Schulgeldabkommen richtet.
+
+<sup>2</sup> Berufliche und allgemeine Weiterbildung wird zu Preisen angeboten, welche eine angemessene Kostendeckung ermöglichen und gleichzeitig attraktiv sind.
+
+<sup>3</sup> Die Schulleitung kann diese Ansätze in Härtefällen reduzieren.
+
+###### Art. 6 Erstattung der Kosten für Material und Lehrmittel
+
+<sup>1</sup> Für Fotokopien und Schulmaterial wird den Lernenden jährlich eine von der Schulleitung festgelegte kostendeckende Pauschale in Rechnung gestellt.
+
+<sup>2</sup> Die Kosten für die Lehrmittel werden den Lernenden nach Aufwand in Rechnung gestellt. In Brückenangeboten kann die Abgeltung über eine kostendeckende Pauschale erfolgen.
+
+<sup>3</sup> Die Schulleitung entscheidet über Härtefälle gemäss Artikel 11 Absatz 4 des Bildungsgesetzes[^3].
+
+# 3. Zugang zu Brücken- und Integrationsangeboten für Jugendliche
+
+###### Art. 7 Zielgruppe
+
+<sup>1</sup> Jugendliche, welche die obligatorische Schulzeit absolviert haben, sind zur Bewerbung zugelassen, falls sie aufgrund Verzögerungen in ihrer Persönlichkeitsentwicklung und Lücken im Schulstoff nicht in der Lage sind, einen Ausbildungsplatz zu finden.
+
+###### Art. 8 Triageverfahren
+
+<sup>1</sup> Über die Aufnahme, Zu- und Umteilung in ein Angebot wird in einem Triageverfahren befunden.
+
+<sup>2</sup> Bei der Aufnahme wird das Case Management Berufsbildung oder die Fachstelle Integration in das Verfahren eingebunden.
+
+<sup>3</sup> Die Erziehungsberechtigten werden, soweit möglich, in das Verfahren mit eingebunden.
+
+<sup>4</sup> Die Einschätzungen der Berufsberatung und der abgebenden Lehrpersonen sind beim Übertritt aus der Volksschule mit zu berücksichtigen.
+
+###### Art. 9 Zuteilung zu Bildungsgang
+
+<sup>1</sup> Vordringliche Priorität hat der direkte Eintritt in einen Bildungsgang auf Sekundarstufe II, Brückenangebote fallen erst nachrangig in Betracht.
+
+<sup>2</sup> Aufnahme und Zuteilung in ein Brücken- und Integrationsangebot werden von der Schulleitung mit den Erziehungsberechtigten in einem schriftlichen Ausbildungsvertrag geregelt.
+
+<sup>3</sup> Ist ein Praktikumsbetrieb im Rahmen einer dualen Vorlehre mitbeteiligt, so wird dieser ebenfalls Vertragspartei.
+
+###### Art. 10 Ausschluss
+
+<sup>1</sup> Ein Ausbildungsvertrag kann vonseiten der Schule insbesondere dann aufgelöst werden, wenn durch das Verhalten des oder der Lernenden der Lernerfolg der anderen Lernenden erheblich behindert wird.
+
+###### Art. 11 Ausführungsbestimmungen
+
+<sup>1</sup> Die Schulleitung regelt das Aufnahme- und Ausschlussverfahren.
+
+<sup>2</sup> Die Ausführungsbestimmungen unterstehen der Genehmigung durch die Aufsichtskommission.
+
+SBE 2021 06
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| 09.09.2014 | 01.08.2014 | Erlass | Erstfassung | SBE 2014 64 |
+| 17.02.2021 | 01.02.2021 | Erlass | Erstfassung | SBE 2021 06 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| Erlass | 09.09.2014 | 01.08.2014 | Erstfassung | SBE 2014 64 |
+| Erlass | 17.02.2021 | 01.02.2021 | Erstfassung | SBE 2021 06 |
 
-[^1]: GS IV B/51/3
+[^1]: GS IV B/1/4
+[^2]: GS IV B/1/5
+[^3]: GS IV B/1/3
