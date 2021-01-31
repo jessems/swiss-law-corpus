@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.4"
 title: "Règlement relatif aux obligations attachées à certaines fonctions de l'administration cantonale"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189141/fr"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/206465/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10177"
 format: "pdf"
 ---
@@ -19,14 +19,14 @@ relatif aux obligations attachées à certaines fonctions de
 l'administration cantonale
 
 Etat au
-1er juillet 2020
+1er février 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
-vu le règlement général d'application de la loi sur le statut de la fonction
-publique (RSt), du 15 janvier 19962);
-sur la proposition du conseiller d'Etat, chef du Département des finances et
-des affaires sociales,
+vu le règlement général d'application de la loi sur le statut de la fonction publique
+(RSt), du 15 janvier 19962);
+sur la proposition du conseiller d'Etat, chef du Département des finances et des
+affaires sociales,
 arrête:
 
 Objet
@@ -55,23 +55,16 @@ serment
 a) principe
 
 Art. 3 1Les fonctionnaires exerçant des tâches de police qui peuvent porter
-atteinte à la liberté individuelle et qui sont armés pour leur service sont tenus
-de prêter serment.
+atteinte à la liberté individuelle et qui sont armés pour leur service sont tenus de
+prêter serment.
 2
 
 Le Conseil d'Etat peut imposer de prêter serment à d'autres titulaires de
 fonctions publiques.
 b) modalités
 
-Art. 44) 1Le ou la chef-fe du département
-l'assermentation des fonctionnaires intéressé-e-s.
-
-concerné
-
-procède
-
-à
-
+Art. 44) 1Le ou la chef-fe du département concerné procède à l'assermentation
+des fonctionnaires intéressé-e-s.
 2
 
 La prestation de serment s'énonce par la formule: "Je jure (ou je promets) de
@@ -100,17 +93,17 @@ canton.
 
 Les fonctions mentionnées dans le tableau annexé requièrent dès la
 nomination de leur titulaire, une domiciliation dans le canton. Le Conseil d’Etat
-peut, à titre exceptionnel, octroyer des dérogations en fonction de
-circonstances particulières ou au vu du marché du travail.
+peut, à titre exceptionnel, octroyer des dérogations en fonction de circonstances
+particulières ou au vu du marché du travail.
 Obligation de
 domicile à
 proximité du lieu
 de travail
 
-Art. 6 Lorsque les besoins de la fonction peuvent exiger, en dehors des
-heures habituelles de travail, une intervention rapide à l'endroit du lieu de
-travail, les titulaires de fonctions publiques peuvent être tenus de se domicilier
-à proximité de celui-ci.
+Art. 6 Lorsque les besoins de la fonction peuvent exiger, en dehors des heures
+habituelles de travail, une intervention rapide à l'endroit du lieu de travail, les
+titulaires de fonctions publiques peuvent être tenus de se domicilier à proximité
+de celui-ci.
 
 Certificat médical
 a) exigence
@@ -129,13 +122,13 @@ Le service des ressources humaines règle la procédure à suivre par voie de
 directives.
 b) frais
 
-Art. 8 1Lorsque la présentation du certificat médical constitue une condition
-de l'engagement, les frais de l'examen sont à la charge de l'intéressé.
+Art. 8 1Lorsque la présentation du certificat médical constitue une condition de
+l'engagement, les frais de l'examen sont à la charge de l'intéressé.
 2
 
-Les examens médicaux exigés pendant les rapports de service sont à la
-charge de l'Etat dans la mesure où ils occasionnent des frais supplémentaires
-à l'intéressé.
+Les examens médicaux exigés pendant les rapports de service sont à la charge
+de l'Etat dans la mesure où ils occasionnent des frais supplémentaires à
+l'intéressé.
 Dispositions
 particulières pour
 des fonctions
@@ -143,16 +136,16 @@ des fonctions
 physiquement
 
 Art. 97) 1Sont considérées comme des fonctions éprouvantes physiquement,
-celles qui exigent de leurs titulaires des efforts physiques fréquents et
-importants ou qui opèrent dans un contexte sécuritaire présentant des risques
-particuliers.
+celles qui exigent de leurs titulaires des efforts physiques fréquents et importants
+ou qui opèrent dans un contexte sécuritaire présentant des risques particuliers.
 2
 
 Les fonctions publiques pour lesquelles les titulaires bénéficient des
 dispositions particulières des articles 94 et suivants du règlement d'assurance
-de la Caisse de pensions de la fonction publique du Canton de Neuchâtel
-(RAss) sont indiquées dans le tableau annexé.
+de la Caisse de pensions de la fonction publique du Canton de Neuchâtel (RAss)
+sont indiquées dans le tableau annexé.
 Art. 10 à 128)
+
 Uniforme
 
 Art. 13 1Les titulaires de fonctions publiques tenus de porter un uniforme de
@@ -169,7 +162,7 @@ Le port de l'uniforme est en principe obligatoire en service.
 2
 
 Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
-Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
 Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
 Abrogés par A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
 
@@ -190,9 +183,9 @@ Art. 14 Le présent règlement entre en vigueur le 1er janvier 1997.
 Exécution et
 publication
 
-Art. 159) Le Département de la justice, de la sécurité et de la culture est
-chargé de l'exécution du présent règlement, qui sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 159) Le Département de la justice, de la sécurité et de la culture est chargé
+de l'exécution du présent règlement, qui sera publié dans la Feuille officielle et
+inséré au Recueil de la législation neuchâteloise.
 
 9)
 
@@ -283,9 +276,9 @@ Aide-concierge
 
 4
 
-Teneur selon A du 27 novembre 2013 (FO 2013 N° 48) avec effet immédiat, A du 28 mai
-2018 (FO 2018 N° 22) avec effet au 1er juin 2018 et A du 22 juin 2020 (FO 2020 N° 26) avec
-effet au 1er juillet 2020
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018, A du 22 juin 2020
+(FO 2020 N° 26) avec effet au 1er juillet 2020 et A du 29 mars 2021 (FO 2021 N° 13) avec effet
+rétroactif au 1er février 2021
 
 Pour mémoire, les chef-fe-s de service et les secrétaires généraux-ales gèrent librement leur temps (art.
 10 RDF)
@@ -418,6 +411,8 @@ cantonal-e
 Directeur-trice du
 Laténium, parc et
 musée d’archéologie
+Chef-fe de l’office
+des archives
 Archéologue
 cantonal-e, chef-fe
 d’office adjoint-e
@@ -427,9 +422,6 @@ poursuites et des
 faillites
 Chef-fe de l’office
 des faillites, préposée
-Chef-fe de l’office
-des poursuites,
-préposé-e
 
 6
 
@@ -493,12 +485,18 @@ libre du
 temps de
 travail11
 
+Chef-fe de l’office
+des poursuites,
+préposé-e
+
 DÉPARTEMENT DE L'ÉDUCATION ET DE LA FAMILLE
 Secrétariat
 général
 Chef-fe de l’office de
 la politique familiale
 et de l’égalité
+Responsable
+CAPPES
 
 Service de
 l'enseignement
@@ -537,12 +535,6 @@ service adjoint-e
 Chef-fe de l’office
 des routes
 cantonales ORCA
-Chef-fe de l’office de
-l’entretien OENT
-Voyer-chef-fe RC
-Chef-fe d'équipe
-principal-e
-Chef-fe d'équipe
 
 7
 
@@ -553,6 +545,12 @@ de la
 nationalité
 suisse
 
+Chef-fe de l’office de
+l’entretien OENT
+Voyer-chef-fe RC
+Chef-fe d'équipe
+principal-e
+Chef-fe d'équipe
 Cantonnier-èrechauffeur-e
 Cantonnier-ère
 Mécanicien-ne
@@ -592,14 +590,6 @@ Chargé-e de
 sensibilisation et de
 surveillance de la
 nature
-Inspecteur-trice
-cantonal-e de la
-faune
-Garde-faune
-
-Service de
-l'agriculture
-Chef-fe de service
 
 8
 
@@ -663,6 +653,14 @@ libre du
 temps de
 travail11
 
+Inspecteur-trice
+cantonal-e de la
+faune
+Garde-faune
+
+Service de
+l'agriculture
+Chef-fe de service
 Chef-fe de l'office
 des améliorations
 structurelles
@@ -705,15 +703,6 @@ des relations et des
 conditions de travail
 Inspecteur-trice
 
-Service de
-l'économie
-Chef-fe de service
-Chef-fe de service
-adjoint-e
-Chef-fe de projets III
-
-Service des
-
 9
 
 152.511.4
@@ -723,6 +712,14 @@ de la
 nationalité
 suisse
 
+Service de
+l'économie
+Chef-fe de service
+Chef-fe de service
+adjoint-e
+Chef-fe de projets III
+
+Service des
 migrations
 Chef-fe de service
 
