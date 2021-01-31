@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "it"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/182761/it"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/195130/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Ordinanza relativa alla legge sanitaria (OLSan)
-del 20 giugno 2017 (stato 1 febbraio 2020)
+del 20 giugno 2017 (stato 1 febbraio 2021)
 
 emanata dal Governo il 20 giugno 2017
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -134,7 +134,8 @@ a)
 vaccinazione contro l'influenza;
 b)
 vaccinazione contro la meningoencefalite verno-estiva (MEVE);
-c) * tutti i richiami dei vaccini conformemente al calendario vaccinale svizzero.
+c) * tutti i richiami dei vaccini conformemente al calendario vaccinale svizzero;
+d) * vaccinazione contro la COVID-19.
 3
 I farmacisti che desiderano effettuare vaccinazioni devono previamente annunciarsi
 al farmacista cantonale utilizzando il modulo previsto a tale scopo.
@@ -146,7 +147,6 @@ Cure infermieristiche
 1
 Le cure infermieristiche possono essere prestate soltanto da infermieri diplomati e
 da ausiliari di cure del settore cura e assistenza.
-
 3
 
 500.010
@@ -484,6 +484,8 @@ Decisione
 10.02.2020
 10.02.2020
 10.02.2020
+26.01.2021
+26.01.2021
 
 Entrata in vigore
 01.01.2018
@@ -498,6 +500,8 @@ Entrata in vigore
 01.02.2020
 01.02.2020
 01.02.2020
+01.02.2021
+01.02.2021
 
 Elemento
 atto normativo
@@ -512,6 +516,8 @@ Art. 20 cpv. 2
 Art. 21 cpv. 1, a)
 Art. 21 cpv. 1, b)
 Art. 22 cpv. 2
+Art. 9 cpv. 2, c)
+Art. 9 cpv. 2, d)
 
 Cambiamento
 prima versione
@@ -526,6 +532,8 @@ introduzione
 modifica
 abrogazione
 modifica
+modifica
+introduzione
 
 Rimando AGS
 2017-024
@@ -540,6 +548,8 @@ Rimando AGS
 2020-002
 2020-002
 2020-002
+2021-003
+2021-003
 
 11
 
@@ -551,6 +561,8 @@ atto normativo
 Art. 1 cpv. 1bis
 Art. 4 cpv. 1, abis)
 Art. 9 cpv. 2, c)
+Art. 9 cpv. 2, c)
+Art. 9 cpv. 2, d)
 Art. 17 cpv. 2
 Art. 18 cpv. 3
 Art. 20 cpv. 1, c)
@@ -567,6 +579,8 @@ Decisione
 10.02.2020
 10.02.2020
 10.02.2020
+26.01.2021
+26.01.2021
 10.02.2020
 10.02.2020
 10.02.2020
@@ -581,6 +595,8 @@ Entrata in vigore
 01.02.2020
 01.02.2020
 01.02.2020
+01.02.2021
+01.02.2021
 01.02.2020
 01.02.2020
 01.02.2020
@@ -595,6 +611,8 @@ prima versione
 introduzione
 introduzione
 modifica
+modifica
+introduzione
 introduzione
 introduzione
 modifica
@@ -609,6 +627,8 @@ Rimando AGS
 2020-002
 2020-002
 2020-002
+2021-003
+2021-003
 2020-002
 2020-002
 2020-002
