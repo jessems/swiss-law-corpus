@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773"
 title: "Legge federale del 18 dicembre 1992 sulla Biblioteca nazionale svizzera (Legge sulla Biblioteca nazionale, LBNS)"
 short: "LBNS"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20120101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20120101-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20210201/it/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20210201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sulla Biblioteca nazionale svizzera
 
 (Legge sulla Biblioteca nazionale, LBNS)
 
-del 18 dicembre 1992 (Stato 1° gennaio 2012) (Stato 1° gennaio 2012)
+del 18 dicembre 1992 (Stato 1° febbraio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto il messaggio del Consiglio federale del 19 febbraio 1992[^1],
+visto l’articolo 69 capoverso 2 della Costituzione federale[^1],[^2]<br>visto il messaggio del Consiglio federale del 19 febbraio 1992[^3],
 
 decreta:
 
@@ -85,7 +85,7 @@ La Biblioteca nazionale elabora e aggiorna l’elenco delle banche dati accessib
 
 La Biblioteca nazionale fornisce prestazioni nell’ambito della diffusione dell’informazione. Può accettare mandati di documentazione o di ricerca in biblioteconomia.
 
-###### Art. 8a[^2] Prestazioni commerciali
+###### Art. 8a[^4] Prestazioni commerciali
 
 <sup>1</sup>
 
@@ -125,12 +125,12 @@ Il Consiglio federale può incaricare la Biblioteca nazionale di svolgere altre 
 
 La Confederazione può accordare aiuti finanziari a istituzioni pubbliche dei Cantoni e dei Comuni se collaborano con la Biblioteca nazionale e se:
 
-- a. ...[^3]
+- a.[^5] ...
 - b. possiedono e completano importanti fondi di stampati o di altri supporti d’informazione che rientrano nell’incarico di collezione.
 
 <sup>2</sup> Il versamento degli aiuti finanziari può avere come condizione che gli stampati o gli altri supporti d’informazione acquistati o prodotti con l’aiuto della Confederazione siano resi accessibili al pubblico.
 
-<sup>3</sup> Gli aiuti finanziari possono essere accordati anche mediante un contratto di prestazioni ai sensi dell’articolo 16 capoverso 2 della legge del 5 ottobre 1990[^4] sui sussidi.[^5]
+<sup>3</sup> Gli aiuti finanziari possono essere accordati anche mediante un contratto di prestazioni ai sensi dell’articolo 16 capoverso 2 della legge del 5 ottobre 1990[^6] sui sussidi.[^7]
 
 ###### Art. 13 Annessione di istituzioni
 
@@ -138,23 +138,9 @@ La Confederazione può accordare aiuti finanziari a istituzioni pubbliche dei Ca
 
 <sup>2</sup> Il Consiglio federale decide in merito alla rilevazione.
 
-# Sezione 5: Commissione
+# Sezione 5: ...
 
-###### Art. 14
-
-<sup>1</sup> Il Consiglio federale nomina una commissione della Biblioteca nazionale svizzera (commissione) composta di nove membri.
-
-<sup>2</sup>
-
-La commissione:
-
-- a. …[^6]
-- b. segue lo sviluppo della biblioteconomia;
-- c. può fare proposte al Dipartimento federale dell’interno in materia di biblioteconomia;
-- d. dà il suo parere su progetti di atti legislativi che riguardano o potrebbero influire sull’attività della Biblioteca nazionale;
-- e. promuove la collaborazione in materia di biblioteconomia.
-
-<sup>3</sup> La commissione deve essere consultata prima di prendere decisioni importanti in materia di biblioteconomia.
+###### Art. 14[^8]
 
 # Sezione 6: Disposizioni finali
 
@@ -166,7 +152,7 @@ La commissione:
 
 ###### Art. 16 Diritto vigente: abrogazione
 
-La legge federale del 29 settembre 1911[^7] sulla Biblioteca nazionale svizzera è abrogata.
+La legge federale del 29 settembre 1911[^9] sulla Biblioteca nazionale svizzera è abrogata.
 
 ###### Art. 17 Referendum ed entrata in vigore
 
@@ -174,13 +160,15 @@ La legge federale del 29 settembre 1911[^7] sulla Biblioteca nazionale svizzera 
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1°giugno 1993[^8]
+Data dell’entrata in vigore: 1°giugno 1993[^10]
 
-[^1]: FF 1992 II 1205
-[^2]: Introdotto dal n. 2 dell'all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
-[^3]: Abrogata dal n. II 1 dell’all. alla LF dell’11 dic. 2009 sulla promozione della cultura, con effetto dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
-[^4]: RS 616.1
-[^5]: Introdotto dal n. II 1 dell’all. alla LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
-[^6]: Abrogata dal n. II 21 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^7]: [CS 4 187 197 art. 3 cpv. 2]
-[^8]: DCF del 21 mag. 1993.
+[^1]: RS 101
+[^2]: Lemma introdotto dal n. I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 47; FF 2020 2813).
+[^3]: FF 1992 II 1205
+[^4]: Introdotto dall’all. n. 2 della LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
+[^5]: Abrogata dall’all. n. II 1 della LF dell’11 dic. 2009 sulla promozione della cultura, con effetto dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^6]: RS 616.1
+[^7]: Introdotto dall’all. n. II 1 della LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^8]: Abrogato dal n. I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 47; FF 2020 2813).
+[^9]: [CS 4 187 197 art. 3 cpv. 2]
+[^10]: DCF del 21 mag. 1993.

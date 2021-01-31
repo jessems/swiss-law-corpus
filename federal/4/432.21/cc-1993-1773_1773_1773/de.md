@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773"
 title: "Bundesgesetz vom 18. Dezember 1992 über die Schweizerische Nationalbibliothek (Nationalbibliotheksgesetz, NBibG)"
 short: "NBibG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20120101/de/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20120101-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20210201/de/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20210201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über die Schweizerische Nationalbibliothek**<sup>[^1]</sup>**
 
 (Nationalbibliotheksgesetz, NBibG)
 
-vom 18. Dezember 1992 (Stand am 1. Januar 2012)
+vom 18. Dezember 1992 (Stand am 1. Februar 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-nach Einsicht in die Botschaft des Bundesrates vom 19. Februar 1992[^2],
+gestützt auf Artikel 69 Absatz 2 der Bundesverfassung[^2],[^3] <br>nach Einsicht in die Botschaft des Bundesrates vom 19. Februar 1992[^4],
 
 beschliesst:
 
@@ -85,7 +85,7 @@ Die Nationalbibliothek verzeichnet die öffentlich zugänglichen Datensammlungen
 
 Die Nationalbibliothek erbringt Dienstleistungen im Bereich der Informationsvermittlung. Sie kann Dokumentationsaufträge sowie Forschungsaufträge im Bereich des Bibliothekswesens übernehmen.
 
-###### Art. 8a[^3] Gewerbliche Leistungen
+###### Art. 8a[^5] Gewerbliche Leistungen
 
 <sup>1</sup>
 
@@ -125,12 +125,12 @@ Der Bundesrat kann die Nationalbibliothek im Rahmen ihrer Aufgaben mit weiteren 
 
 Der Bund kann Finanzhilfen ausrichten an öffentliche Institutionen der Kantone und Gemeinden, die mit der Nationalbibliothek zusammenarbeiten und:
 
-- a. …[^4]
+- a.[^6] ...
 - b. bedeutende Bestände an Druckwerken oder anderen Informationsträgern, die unter den Sammelauftrag fallen, besitzen und weitersammeln.
 
 <sup>2</sup> Die Finanzhilfen können mit der Bedingung verbunden werden, dass die mit Hilfe des Bundes erworbenen oder hergestellten gedruckten oder auf anderen Informationsträgern gespeicherten Informationen öffentlich zugänglich gemacht werden.
 
-<sup>3</sup> Finanzhilfen können auch durch einen Leistungsvertrag im Sinne von Artikel 16 Absatz 2 des Subventionsgesetzes vom 5. Oktober 1990[^5] gewährt werden.[^6]
+<sup>3</sup> Finanzhilfen können auch durch einen Leistungsvertrag im Sinne von Artikel 16 Absatz 2 des Subventionsgesetzes vom 5. Oktober 1990[^7] gewährt werden.[^8]
 
 ###### Art. 13 Angliederung
 
@@ -138,23 +138,9 @@ Der Bund kann Finanzhilfen ausrichten an öffentliche Institutionen der Kantone 
 
 <sup>2</sup> Der Bundesrat entscheidet über die Übernahme.
 
-# 5. Abschnitt: Kommission
+# 5. Abschnitt: ...
 
-###### Art. 14
-
-<sup>1</sup> Der Bundesrat wählt eine Kommission der Schweizerischen Nationalbibliothek mit neun Mitgliedern.
-
-<sup>2</sup>
-
-Die Kommission:
-
-- a. …[^7]
-- b. verfolgt die Entwicklung des Bibliothekswesens;
-- c. kann dem Departement des Innern Anträge zu Fragen des Bibliothekswesens stellen;
-- d. nimmt Stellung zu Erlassentwürfen, welche die Tätigkeit der Nationalbibliothek betreffen oder beeinflussen;
-- e. fördert die Zusammenarbeit im Bibliothekswesen.
-
-<sup>3</sup> Sie muss vor wichtigen Entscheidungen in Fragen des Bibliothekswesens angehört werden.
+###### Art. 14[^9]
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -166,7 +152,7 @@ Die Kommission:
 
 ###### Art. 16 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 29. September 1911[^8] betreffend die Schweizerische Nationalbibliothek wird aufgehoben.
+Das Bundesgesetz vom 29. September 1911[^10] betreffend die Schweizerische Nationalbibliothek wird aufgehoben.
 
 ###### Art. 17 Referendum und Inkrafttreten
 
@@ -174,14 +160,16 @@ Das Bundesgesetz vom 29. September 1911[^8] betreffend die Schweizerische Nation
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1 Juni 1993[^9]
+Datum des Inkrafttretens: 1 Juni 1993[^11]
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^2]: BBl 1992 II 1441
-[^3]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5003; BBl 2009 7207).
-[^4]: Aufgehoben durch Anhang Ziff. II 1 des Kulturförderungsgesetzes vom 11. Dez. 2009, mit Wirkung seit 1. Jan 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^5]: SR 616.1
-[^6]: Eingefügt durch Anhang Ziff. II 1 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^7]: Aufgehoben durch Ziff. II 21 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^8]: [BS 4 185 195 Art. 3 Abs. 2]
-[^9]: BRB vom 21. Mai 1993
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^2]: SR 101
+[^3]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 47; BBl 2020 3131).
+[^4]: BBl 1992 II 1441
+[^5]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5003; BBl 2009 7207).
+[^6]: Aufgehoben durch Anhang Ziff. II 1 des Kulturförderungsgesetzes vom 11. Dez. 2009, mit Wirkung seit 1. Jan 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^7]: SR 616.1
+[^8]: Eingefügt durch Anhang Ziff. II 1 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^9]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2020, mit Wirkung seit 1. Febr. 2021 (AS 2001 47; BBl 2020 3131).
+[^10]: [BS 4 185 195 Art. 3 Abs. 2]
+[^11]: BRB vom 21. Mai 1993
