@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2720/show_as_json"
+version: "2021-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2871/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'organisation des Conseils et les rapports entre les pouvoirs
 
 (LOCRP)
 
-du 28.03.1996 (état 01.01.2021)
+du 28.03.1996 (état 01.02.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -338,7 +338,7 @@ ordonne:
 
 <sup>4</sup> Il adopte de sa propre initiative son règlement interne.
 
-###### Art. 36 Délégation
+###### Art. 36 Délégation \*
 
 <sup>1</sup> Le Grand Conseil ne délègue son pouvoir de légiférer qu'exceptionnellement et en respectant les règles fixées par la Constitution.
 
@@ -799,6 +799,10 @@ ordonne:
 <sup>1</sup> Sont édictés également sous la forme de l'ordonnance les actes législatifs du Conseil d'Etat qui renferment à la fois des normes d'exécution et des normes prises en vertu d'une délégation. Seules ces dernières sont, le cas échéant, soumises à l'approbation du Grand Conseil.
 
 <sup>2</sup> L'ordonnance précise expressément les dispositions qui sont soumises à l'approbation parlementaire. Les abrogations et modifications de ces dispositions sont soumises aux mêmes règles.
+
+###### Art. 90a \* Consultation des ordonnances
+
+<sup>1</sup> Dans le cadre du processus législatif, le Conseil d’Etat informe le Grand Conseil de l’élaboration ou de la modification d’ordonnances. La commission compétente peut exiger du Conseil d’Etat qu’un projet d’ordonnance ou de modification d’ordonnance lui soit soumis pour consultation.
 
 ###### Art. 91 Application du droit fédéral
 
@@ -1414,6 +1418,8 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | 13.09.2019 | 01.01.2021 | Art. 135 al. 3 | modifié | RO/AGS 2020-054 |
 | 13.09.2019 | 01.01.2021 | Art. 136 al. 1 | modifié | RO/AGS 2020-054 |
 | 13.09.2019 | 01.01.2021 | Art. 137 al. 2 | modifié | RO/AGS 2020-054 |
+| 09.09.2020 | 01.02.2021 | Art. 36 | titre modifié | RO/AGS 2021-033, 2021-034 |
+| 09.09.2020 | 01.02.2021 | Art. 90a | introduit | RO/AGS 2021-033, 2021-034 |
 
 # Tableau des modifications par disposition
 
@@ -1449,6 +1455,7 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 27 al. 2 | 28.06.2001 | 01.05.2002 | modifié | BO/Abl. 33/2001 |
 | Art. 31 | 28.06.2001 | 01.05.2002 | révisé totalement | BO/Abl. 33/2001 |
 | Art. 32 | 28.06.2001 | 01.05.2002 | révisé totalement | BO/Abl. 33/2001 |
+| Art. 36 | 09.09.2020 | 01.02.2021 | titre modifié | RO/AGS 2021-033, 2021-034 |
 | Art. 44 al. 2 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
 | Art. 44 al. 3 | 09.10.2008 | 01.03.2009 | introduit | BO/Abl. 45/2008, 8/2009 |
 | Art. 49 al. 1 | 28.06.2001 | 01.05.2002 | modifié | BO/Abl. 33/2001 |
@@ -1493,6 +1500,7 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 71a al. 3 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
 | Art. 77a | 09.10.2008 | 01.03.2009 | introduit | BO/Abl. 45/2008, 8/2009 |
 | Art. 87 | 15.02.2013 | 01.01.2014 | révisé totalement | BO/Abl. 9/2013, 52/2013 |
+| Art. 90a | 09.09.2020 | 01.02.2021 | introduit | RO/AGS 2021-033, 2021-034 |
 | Art. 96 al. 1, a) | 15.12.2004 | 01.05.2005 | modifié | BO/Abl. 2/2005, 17/2005 |
 | Art. 96 al. 1, b) | 15.12.2004 | 01.05.2005 | modifié | BO/Abl. 2/2005, 17/2005 |
 | Art. 96 al. 1, c) | 15.12.2004 | 01.05.2005 | modifié | BO/Abl. 2/2005, 17/2005 |
