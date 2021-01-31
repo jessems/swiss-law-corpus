@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192845/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/206596/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.3
 
 Geschäftsreglement der Regierung und der Staatskanzlei*
-vom 7. Dezember 1951 (Stand 1. Januar 2021)
+vom 7. Dezember 1951 (Stand 1. Februar 2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 verordnen:1
@@ -255,6 +255,7 @@ i) Kantonshilfskasse;
 k) Aufsicht über die Kantonalbank;
 l)* …
 m) …
+n)* öffentliches Beschaffungswesen.
 Art. 25*
 
 Baudepartement
@@ -275,8 +276,8 @@ h) Bau und Unterhalt von Schifffahrtsanlagen;
 i) Badanstalten in Bad Ragaz und Pfäfers;
 k) Bergbau;
 l) Arbeitsbeschaffung;
-m) Enteignungen zugunsten des Kantons, öffentliches Beschaffungswesen;
-n) Energieversorung und -nutzung;
+m)* Enteignungen zugunsten des Kantons;
+n)* Energieversorgung und -nutzung;
 o)* Bau und Unterhalt von Flugplätzen;
 p)* Abschluss und Vollzug der Grundbuchgeschäfte für die Regierung und die
 Departemente im Bereich des Finanz- und Verwaltungsvermögens.
@@ -317,7 +318,7 @@ hter) unentgeltliche Rechtspflege vor Verwaltungsbehörden;
 i) Justizvollzug (Straf- und Massnahmenvollzug, Vollzugseinrichtungen und
 Gefängnisse, Bewährungshilfe);
 k) …
-l)* kantonale Gebäudeversicherung, Feuerschutz und Feuerwehrwesen.
+l)* kantonale Gebäudeversicherung und Feuerschutz.
 Art. 26bis*
 
 Gesundheitsdepartement
@@ -719,12 +720,16 @@ keine Angabe
 
 141.3
 Bestimmung
+Art. 24, Abs. 1, n)
 Art. 25
 Art. 25, Abs. 1, e)
+Art. 25, Abs. 1, m)
+Art. 25, Abs. 1, n)
 Art. 25, Abs. 1, o)
 Art. 25, Abs. 1, p)
 Art. 26
 Art. 26, Abs. 1, d)
+Art. 26, Abs. 1, l)
 Art. 26, Abs. 1, l)
 Art. 26bis
 Art. 27
@@ -753,6 +758,9 @@ Art. 36bis
 Art. 37
 
 Änderungstyp
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -760,6 +768,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -787,13 +796,17 @@ eingefügt
 aufgehoben
 
 nGS-Fundstelle
+2021-009
 42–101
 2016-033
+2021-009
+2021-009
 2016-033
 2016-033
 46–46
 2016-084
 2016-055
+2021-037
 46–95
 9, 881
 42–101
@@ -816,13 +829,17 @@ nGS-Fundstelle
 2020-099
 
 Erlassdatum
+26.01.2021
 30.10.2007
 15.12.2015
+26.01.2021
+26.01.2021
 15.12.2015
 15.12.2015
 23.11.2010
 06.09.2016
 17.05.2016
+27.04.2021
 21.06.2011
 17.12.1974
 30.10.2007
@@ -845,13 +862,17 @@ Erlassdatum
 08.12.2020
 
 Vollzugsbeginn
+01.02.2021
 keine Angabe
 01.02.2016
+01.02.2021
+01.02.2021
 01.02.2016
 01.02.2016
 keine Angabe
 01.10.2016
 01.06.2016
+01.01.2021
 keine Angabe
 keine Angabe
 keine Angabe
@@ -894,48 +915,28 @@ keine Angabe
 Änderungstyp
 Grunderlass
 eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 GS 20, 74
 7, 57
-9, 881
-32–38
-32–38
-32–38
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 07.12.1951
-01.04.1970
-17.12.1974
-05.05.1997
-05.05.1997
-05.05.1997
-
-Vollzugsbeginn
 01.01.1952
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
 Erlass
+01.04.1970
+keine Angabe
 Art. 23bis
-Art. 27
-Art. 1
-Art. 2
-Art. 3
 
 11
 
 141.3
 Erlassdatum
+17.12.1974
+05.05.1997
+05.05.1997
+05.05.1997
 05.05.1997
 05.05.1997
 05.05.1997
@@ -975,10 +976,6 @@ Erlassdatum
 14.12.2010
 21.06.2011
 11.12.2012
-11.12.2012
-29.04.2014
-29.04.2014
-15.12.2015
 
 12
 
@@ -1016,18 +1013,22 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.09.2009
 01.09.2009
 keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
-01.01.2013
-01.10.2014
-01.10.2014
-01.02.2016
 
 Bestimmung
+Art. 27
+Art. 1
+Art. 2
+Art. 3
 Art. 4
 Art. 5
 Art. 6
@@ -1067,10 +1068,6 @@ Art. 26
 Art. 22
 Art. 26bis
 Art. 22
-Art. 22
-Art. 22, Abs. 1, a)
-Art. 36bis
-Art. 25, Abs. 1, e)
 
 Änderungstyp
 aufgehoben
@@ -1095,6 +1092,10 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1112,12 +1113,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-geändert
 
 nGS-Fundstelle
+9, 881
+32–38
+32–38
+32–38
 32–38
 32–38
 32–38
@@ -1156,14 +1157,14 @@ nGS-Fundstelle
 46–46
 46–8
 46–95
-48–38
 48–47
-2014-045
-2014-045
-2016-033
 
 141.3
 Erlassdatum
+11.12.2012
+29.04.2014
+29.04.2014
+15.12.2015
 15.12.2015
 15.12.2015
 17.05.2016
@@ -1186,6 +1187,10 @@ Erlassdatum
 08.12.2020
 
 Vollzugsbeginn
+01.01.2013
+01.10.2014
+01.10.2014
+01.02.2016
 01.02.2016
 01.02.2016
 01.06.2016
@@ -1208,6 +1213,10 @@ Vollzugsbeginn
 01.01.2021
 
 Bestimmung
+Art. 22
+Art. 22, Abs. 1, a)
+Art. 36bis
+Art. 25, Abs. 1, e)
 Art. 25, Abs. 1, o)
 Art. 25, Abs. 1, p)
 Art. 24, Abs. 1, f)
@@ -1232,16 +1241,32 @@ Art. 36
 08.12.2020
 08.12.2020
 08.12.2020
+26.01.2021
+26.01.2021
+26.01.2021
+27.04.2021
 
 01.01.2021
 01.01.2021
+01.01.2021
+01.02.2021
+01.02.2021
+01.02.2021
 01.01.2021
 
 Art. 36, Abs. 1
 Art. 36, Abs. 2
 Art. 36, Abs. 3
+Art. 24, Abs. 1, n)
+Art. 25, Abs. 1, m)
+Art. 25, Abs. 1, n)
+Art. 26, Abs. 1, l)
 
 Änderungstyp
+geändert
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -1265,8 +1290,16 @@ Artikeltitel geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
+48–38
+2014-045
+2014-045
+2016-033
 2016-033
 2016-033
 2016-055
@@ -1290,5 +1323,9 @@ nGS-Fundstelle
 2020-099
 2020-099
 2020-099
+2021-009
+2021-009
+2021-009
+2021-037
 
 13
