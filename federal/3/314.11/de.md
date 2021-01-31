@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210101-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 1. Januar 2021)
+vom 16. Januar 2019 (Stand am 1. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -689,11 +689,14 @@ Anhang 2
 | 14001. Ausübung des Reisendengewerbes ohne Bewilligung (Art. 14 Abs. 1 Bst. b und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14002. Anbieten von Waren oder Dienstleistungen, deren Vertrieb im Reisendengewerbe gegen Einschränkungen oder Verbote verstösst (Art. 14 Abs. 1 Bst. e und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14003. Nichtmitführen der Bewilligung bei der Ausübung des Reisendengewerbes (Art. 14 Abs. 1 Bst. f und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]20 |
-| XV. COVID-19-Verordnung 2 vom 13. März 2020**[^37]** |  |
-| 15001. ... | [tab] |
-| 15002. ... | [tab] |
-| 15003. Verstösse gegen Einschränkungen des grenzüberscheitenden Personen- und Warenverkehrs an den Grenzübergängen (Art. 4 Abs. 4 sowie 10*f* Abs. 2 Bst. c COVID-19-Verordnung 2) | 100 |
-| 15004. Verstösse gegen das Verbot von Einkaufstourismus (Art. 3*a* sowie 10*f*Abs. 2 Bst. d COVID-Verordnung 2) | 100 |
+| XV. ... |  |
+| XVI. Covid-19-Verordnung besondere Lage vom 19. Juni 2020**[^37]** |  |
+| 16001. Durchführung einer unzulässigen privaten Veranstaltung (Art. 13 Bst. d i.V.m. Art. 6 Abs. 1 und 2 Covid-19-Verordnung besondere Lage) | [tab]200 |
+| 16002. Teilnahme an einer unzulässigen Veranstaltung (Art. 13 Bst. d i.V.m. Art. 6 Abs. 1 und 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
+| 16003. Unbefugtes Nichttragen einer Gesichtsmaske in Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen und Aussenbereichen von Einrichtungen und Betrieben, einschliesslich Märkten, in Wartebereichen von Bahn, Bus, Tram und Seilbahnen oder in Bahnhöfen, Flughäfen oder anderen Zugangsbereichen des öffentlichen Verkehrs (Art. 13 Bst. f i.V.m. Art. 3*a* Abs. 1 und 3*b* Abs. 1 und 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
+| 16004. Sich-Aufhalten in einer Menschenansammlung im öffentlichen Raum, die mehr als 5 Personen oder mehr als die kantonal festgelegte Höchstzahl an Personen umfasst (Art. 13 Bst. g i.V.m. Art. 3*c* Abs. 1 sowie Art. 8 Abs. 1 Covid-Verordnung besondere Lage) | [tab]50 |
+| 16005. Verstoss als Gast gegen die Sitzpflicht in Restaurations- und Barbetrieben für Hotelgäste (Art. 13 Bst. h i.V.m. Art. 5*a* Abs. 2 Bst. d Ziff. 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
+| 16006. Unbefugtes Nichttragen einer Gesichtsmaske an einer politischen oder zivilgesellschaftlichen Kundgebung oder einer Unterschriftensammlung (Art. 13 Bst. i i.V.m. Art. 6*c* Abs. 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
 
 Anhang 3
 
@@ -741,5 +744,5 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^34]: SR 923.0
 [^35]: V vom 24. Nov. 1993 zum Bundesgesetz über die Fischerei (SR 923.01)
 [^36]: SR 943.1
-[^37]: SR 818.101.24
+[^37]: SR 818.101.26
 [^38]: Die Änderungen können unter AS 2019 529 konsultiert werden.
