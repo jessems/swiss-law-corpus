@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2020-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/3630/show_as_json"
+version: "2021-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/3713/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schul- und Studiengelder sowie die Gebühren an kantonal
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.09.2020)
+vom 03.03.2015 (Stand 01.02.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -79,6 +79,8 @@ beschliesst:
   -  Den übrigen Studierenden der Primar- oder der Sekundarstufe wird nebst der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 
 <sup>3<sup>bis</sup></sup> Bei Abbruch des Studiums oder des Vorbereitungskurses bis vier Wochen nach Semesterbeginn wird maximal die Hälfte der regulären Schul- und Studiengelder erhoben. \*
+
+<sup>3<sup>ter</sup></sup> Die Gebühren für Angebote zur Kompensation des obligatorischen Sprachaufenthaltes betragen maximal 450 Franken pro Woche und werden von der Prorektorin oder vom Prorektor Ausbildung festgelegt. \*
 
 <sup>4</sup> Von den Hörerinnen und Hörern wird pro Semesterwochenstunde eine Gebühr von 150 Franken erhoben.
 
@@ -332,6 +334,7 @@ G 2015 94
 | § 2 Abs. 3, a.<sup>bis</sup> | 12.05.2015 | 01.08.2015 | eingefügt | G 2015 204 |
 | § 2 Abs. 3, c.<sup>bis</sup> | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
 | § 2 Abs. 3<sup>bis</sup> | 13.03.2018 | 01.08.2018 | eingefügt | G 2018-021 |
+| § 2 Abs. 3<sup>ter</sup> | 22.01.2021 | 01.02.2021 | eingefügt | G 2021-011 |
 | § 3 Abs. 1, b., 3. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 3 Abs. 1, b., 3.1. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 3 Abs. 1, b., 3.1. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
@@ -475,6 +478,7 @@ G 2015 94
 | 10.03.2020 | 01.08.2020 | § 20 Abs. 1 | geändert | G 2020-017 |
 | 07.04.2020 | 01.08.2020 | § 10 Abs. 1, a., 3.<sup>bis</sup> | eingefügt | G 2020-030 |
 | 25.08.2020 | 01.09.2020 | § 8 Abs. 2 | eingefügt | G 2020-069 |
+| 22.01.2021 | 01.02.2021 | § 2 Abs. 3<sup>ter</sup> | eingefügt | G 2021-011 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 400a
