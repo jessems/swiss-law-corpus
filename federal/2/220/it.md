@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Legge federale del 30 marzo 1911 di complemento del Codice civile svizzero (Libro quinto: Diritto delle obbligazioni)"
 short: "CO"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20210101/it/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20210101-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20210201/it/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20210201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>di complemento del Codice civile svizzero
 
 (Libro quinto: Diritto delle obbligazioni)
 
-del 30 marzo 1911 (Stato 1° gennaio 2021)
+del 30 marzo 1911 (Stato 1° febbraio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -5359,7 +5359,7 @@ articolo 329*e*capoversi 1 e 3 (congedo giovanile);[^215]
 
 articolo 329*f* (congedo di maternità);[^216]
 
-articolo 329*g*(congedo di paternità); [^217]
+articolo 329*g*(congedo di paternità);[^217]
 
 articolo 329*h*(congedo di assistenza ai familiari);[^218]
 
@@ -5467,7 +5467,7 @@ L’appalto è un contratto per cui l’appaltatore si obbliga a compiere un’o
 
 ###### Art. 366
 
-<sup>1</sup> Ove l’appaltatore non cominci l’opera in tempo debito, o la differisca oltre il convenuto, o l’abbia senza del committente ritardata di tanto da far prevedere che non sarà compiuta in tempo debito, il committente può senza attendere il termine di consegna, recedere dal contratto.
+<sup>1</sup> Ove l’appaltatore non cominci l’opera in tempo debito, o la differisca oltre il convenuto, o l’abbia senza colpa del committente ritardata di tanto da far prevedere che non sarà compiuta in tempo debito, il committente può senza attendere il termine di consegna, recedere dal contratto.
 
 <sup>2</sup> Se durante l’esecuzione dell’opera sia prevedibile con certezza, che per colpa dell’appaltatore essa sarà per riuscire difettosa, o non conforme al contratto, il committente può fissargli o fargli fissare un congruo termine per rimediarvi, sotto comminatoria che diversamente sarà affidata ad un terzo la riparazione o la continuazione dell’opera a rischio e spese dell’appaltatore.
 
@@ -8122,9 +8122,9 @@ Il capitale azionario non può essere inferiore a 100 000 franchi.
 
 ###### Art. 622
 
-<sup>1</sup> Le azioni sono nominative o al portatore. Le azioni emesse quali titoli contabili ai sensi della legge del 3 ottobre 2008[^276] sui titoli contabili prendono la forma, dal punto di vista del diritto della società anonima, di azioni nominative o di azioni al portatore.[^277]
+<sup>1</sup> Le azioni sono nominative o al portatore. Possono essere emesse sotto forma di titoli di credito. Lo statuto può disporre che siano emesse sotto forma di diritti valori ai sensi dell’articolo 973*c* o 973*d* oppure di titoli contabili ai sensi della legge del 3 ottobre 2008[^276] sui titoli contabili (LTCo).[^277]
 
-<sup>1bis</sup> Le azioni al portatore sono ammesse soltanto se la società ha titoli di partecipazione quotati in borsa o se le stesse rivestono la forma di titoli contabili ai sensi della legge del 3 ottobre 2008 sui titoli contabili e sono depositate in Svizzera presso un ente di custodia designato dalla società o iscritte nel registro principale.[^278]
+<sup>1bis</sup> Le azioni al portatore sono ammesse soltanto se la società ha titoli di partecipazione quotati in borsa o se le stesse rivestono la forma di titoli contabili ai sensi della LTCo e sono depositate in Svizzera presso un ente di custodia designato dalla società o iscritte nel registro principale.[^278]
 
 <sup>2</sup> Possono coesistere azioni delle due specie nella proporzione determinata dallo statuto.
 
@@ -13353,11 +13353,11 @@ Con la girata e la consegna del titolo girato, se questo è trasferibile, tutti 
 
 Rimangono riservate le norme particolari riguardanti le singole specie di titoli di credito, in ispecial modo la cambiale, l’assegno bancario ed i titoli di pegno.
 
-#### G. Custodia collettiva, certificato globale e diritti valori
+#### G. Custodia collettiva, certificato globale e diritti valori semplici
 
-##### I. Custodia collettiva di titoli di credito
+##### I. Custodia collettiva di titoli di credito[^619]
 
-###### Art. 973a[^619]
+###### Art. 973a[^620]
 
 <sup>1</sup> Il depositario è autorizzato a custodire, senza separarli, titoli di credito fungibili di più deponenti, salvo che un deponente esiga esplicitamente che i suoi titoli siano custoditi separatamente.
 
@@ -13367,23 +13367,122 @@ Rimangono riservate le norme particolari riguardanti le singole specie di titoli
 
 ##### II. Certificato globale
 
-###### Art. 973b[^620]
+###### Art. 973b[^621]
 
 <sup>1</sup> Il debitore può emettere certificati globali o sostituire con un certificato globale più titoli di credito fungibili affidati a un solo depositario, sempre che le condizioni d’emissione o gli statuti societari lo prevedano o i deponenti abbiano dato il loro consenso.
 
 <sup>2</sup> Il certificato globale è un titolo di credito della stessa categoria dei singoli diritti che esso rappresenta. Esso è comproprietà dei deponenti partecipanti, proporzionalmente alla loro partecipazione. Alla posizione giuridica e ai diritti dei comproprietari del certificato globale si applica per analogia l’articolo 973*a* capoverso 2.
 
-##### III. Diritti valori
+##### III. Diritti valori <br>semplici[^622]
 
-###### Art. 973c[^621]
+###### Art. 973c[^623]
 
-<sup>1</sup> Il debitore può emettere diritti con la stessa funzione di titoli di credito (diritti valori) o sostituire con diritti valori titoli di credito o certificati globali fungibili affidati a un solo depositario, sempre che le condizioni d’emissione o gli statuti societari lo prevedano o i deponenti abbiano dato il loro consenso.
+<sup>1</sup> Il debitore può emettere diritti valori semplici o sostituire con diritti valori semplici titoli di credito o certificati globali fungibili affidati a un solo depositario, sempre che le condizioni di emissione o il suo statuto lo prevedano o i deponenti abbiano dato il loro consenso.[^624]
 
 <sup>2</sup> Il debitore tiene un registro dei diritti valori che ha emesso, nel quale iscrive il numero e il taglio dei diritti valori emessi, nonché i creditori. Il registro non è pubblico.
 
 <sup>3</sup> I diritti valori sono costituiti con l’iscrizione nel registro e sono effettivi soltanto in conformità di tale iscrizione.
 
 <sup>4</sup> Il trasferimento di diritti valori necessita di una dichiarazione scritta di cessione. La loro costituzione in pegno sottostà alle disposizioni concernenti il diritto di pegno sui crediti.
+
+#### H. Diritti valori <br>registrati
+
+##### I. Costituzione
+
+###### Art. 973d[^625]
+
+<sup>1</sup>
+
+Un diritto valore registrato è un diritto che per accordo delle parti:
+
+- 1. è iscritto in un registro di diritti valori ai sensi del capoverso 2; e
+- 2. può essere esercitato e trasferito soltanto per il tramite di detto registro.
+
+<sup>2</sup>
+
+Il registro di diritti valori soddisfa i seguenti requisiti:
+
+- 1. mediante procedure tecniche conferisce ai creditori, ma non al debitore, la facoltà di disporre dei loro diritti;
+- 2. la sua integrità è garantita mediante misure tecniche e organizzative adeguate, quali la gestione comune da parte di persone indipendenti tra loro, che lo proteggono da modifiche illecite;
+- 3. il contenuto dei diritti, le modalità operative del registro e l’accordo sulla registrazione figurano nel registro o nei dati aggiuntivi a esso correlati;
+- 4. i creditori possono consultare le informazioni e le iscrizioni che li riguardano nonché verificare l’integrità del contenuto del registro che li riguarda senza l’intervento di terzi.
+
+<sup>3</sup> Il debitore garantisce che il registro di diritti valori sia organizzato in conformità con lo scopo di quest’ultimo. Garantisce in particolare che il registro funzioni in ogni momento nel modo stabilito nell’accordo sulla registrazione.
+
+##### II. Effetti
+
+###### Art. 973e[^626]
+
+<sup>1</sup> Il debitore di un diritto valore registrato ha il diritto e l’obbligo di adempiere la prestazione unicamente nei confronti del creditore legittimato dal registro di diritti valori nonché dietro pertinente adeguamento del registro.
+
+<sup>2</sup> Il debitore, qualora non gli sia imputabile dolo o negligenza grave, si libera soddisfacendo alla scadenza il creditore legittimato dal registro di diritti valori, anche se il creditore legittimato non è quello effettivo.
+
+<sup>3</sup> Chi, qualora al momento dell’acquisto non gli sia imputabile mala fede o negligenza grave, acquista un diritto valore registrato da un creditore legittimato dal registro di diritti valori è tutelato nel suo acquisto anche se l’alienante non aveva la facoltà di disporre del diritto valore registrato.
+
+<sup>4</sup>
+
+Il debitore può opporre al credito fondato su un diritto valore registrato soltanto le eccezioni che:
+
+- 1. sono dirette contro la validità della registrazione oppure desunte dal registro di diritti valori o dai dati aggiuntivi a esso correlati;
+- 2. gli spettano personalmente contro l’attuale creditore del diritto valore registrato; o
+- 3. sono dedotte dai suoi rapporti personali con un creditore anteriore del diritto valore registrato, quando quello attuale, acquistando il diritto valore registrato, abbia agito scientemente a danno del debitore.
+
+##### III. Trasferimento
+
+###### Art. 973f[^627]
+
+<sup>1</sup> Al trasferimento del diritto valore registrato si applicano le regole stabilite nell’accordo sulla registrazione.
+
+<sup>2</sup>
+
+Se nei confronti del creditore di un diritto valore registrato è dichiarato il fallimento, è eseguito il pignoramento o è concessa la moratoria concordataria, sono giuridicamente vincolanti e hanno effetto nei confronti di terzi le disposizioni del creditore in merito al diritto valore registrato che:
+
+- 1. sono state prese prima della dichiarazione di fallimento, dell’esecuzione del pignoramento o della concessione della moratoria concordataria;
+- 2. sono diventate irrevocabili secondo le regole del registro di diritti valori o di un altro sistema di negoziazione; e
+- 3. sono state effettivamente iscritte entro 24 ore nel registro di diritti valori.
+
+<sup>3</sup> Chi ha ricevuto in buona fede un titolo di credito prevale su chi ha ricevuto in buona fede, per lo stesso diritto, un diritto valore registrato.
+
+##### IV. Garanzie
+
+###### Art. 973g[^628]
+
+<sup>1</sup>
+
+Una garanzia può essere costituita senza trasferimento del diritto valore registrato se:
+
+- 1. la garanzia è visibile nel registro di diritti valori; e
+- 2. è assicurato che il beneficiario della garanzia non altrimenti soddisfatto abbia il diritto esclusivo di disporre del diritto valore registrato.
+
+<sup>2</sup>
+
+Per il rimanente:
+
+- 1. il diritto di ritenzione su diritti valori registrati è retto dalle disposizioni applicabili al diritto di ritenzione sulle cartevalori (art. 895–898 CC[^629]);
+- 2. il diritto di pegno su diritti valori registrati è retto dalle disposizioni applicabili al diritto di pegno sui crediti e su altri diritti (art. 899–906 CC).
+
+##### V. Ammortamento
+
+###### Art. 973h[^630]
+
+<sup>1</sup> L’avente diritto a un diritto valore registrato può chiedere che il giudice ne pronunci l’ammortamento, sempre che renda verosimile di aver avuto la facoltà di disporre del diritto valore e di averla persa. Pronunciato l’ammortamento, l’avente diritto può esercitare il suo diritto anche al di fuori del registro o chiedere a sue spese al debitore l’attribuzione di un nuovo diritto valore registrato. Per il rimanente, alla procedura e agli effetti dell’ammortamento si applicano per analogia gli articoli 982–986.
+
+<sup>2</sup> Le parti possono prevedere una procedura d’ammortamento più semplice, riducendo il numero delle pubbliche diffide o abbreviando i termini.
+
+##### VI. Informazione <br>e responsabilità
+
+###### Art. 973i[^631]
+
+<sup>1</sup>
+
+Il debitore di un diritto valore registrato, o di un diritto offerto come tale, informa ciascun acquirente:
+
+- 1. sul contenuto del diritto valore;
+- 2. sulle modalità operative del registro di diritti valori e le misure a tutela della sua operatività e integrità secondo l’articolo 973*d* capoversi 2 e 3.
+
+<sup>2</sup> Egli è responsabile del danno cagionato all’acquirente da indicazioni inesatte, suscettibili d’indurre in errore o non conformi ai requisiti legali, sempre che non provi di aver usato la necessaria diligenza.
+
+<sup>3</sup> Qualsiasi convenzione che escluda o limiti questa responsabilità è nulla.
 
 ### Capo secondo: Dei titoli nominativi
 
@@ -13451,13 +13550,13 @@ Qualora il debitore si sia riservato nel titolo nominativo il diritto di pagare 
 
 ##### I. In generale
 
-##### 1. Domanda<sup>[^622]</sup>
+##### 1. Domanda<sup>[^632]</sup>
 
 ###### Art. 981
 
 <sup>1</sup> L’ammortamento dei titoli al portatore, come azioni, obbligazioni, buoni di godimento, fogli di cedole, scontrini per il rinnovo di tali fogli (talloni), è pronunciato dal giudice ad istanza di chi ha diritto al titolo; non possono essere ammortizzate singole cedole.
 
-<sup>2</sup> ...[^623]
+<sup>2</sup> ...[^633]
 
 <sup>3</sup> L’istante deve render verosimili il possesso e la perdita del titolo.
 
@@ -13521,7 +13620,7 @@ Quando si tratti di biglietti di banca ed altri titoli al portatore, emessi in g
 
 #### D. Cartella ipotecaria
 
-###### Art. 989[^624]
+###### Art. 989[^634]
 
 Sono fatte salve le norme speciali riguardanti la cartella ipotecaria al portatore.
 
@@ -13898,7 +13997,7 @@ a giorno fisso.
 
 <sup>1</sup> Il portatore di una cambiale pagabile a giorno fisso o a certo tempo data o vista deve presentarla al pagamento nel giorno in cui essa è pagabile o in uno dei due giorni feriali successivi.
 
-<sup>2</sup> La presentazione della cambiale ad una stanza di compensazione riconosciuta dalla Banca Nazionale Svizzera equivale a presentazione per il pagamento.[^625]
+<sup>2</sup> La presentazione della cambiale ad una stanza di compensazione riconosciuta dalla Banca Nazionale Svizzera equivale a presentazione per il pagamento.[^635]
 
 ##### 2. Diritto alla quietanza. Pagamento parziale
 
@@ -13942,7 +14041,7 @@ Se la cambiale non è presentata per il pagamento nel termine fissato dall’art
 
 ##### 1. Regresso del portatore
 
-###### Art. 1033[^626]
+###### Art. 1033[^636]
 
 Il portatore può esercitare il regresso contro i giranti, il traente e gli altri obbligati:
 
@@ -14369,7 +14468,7 @@ La prescrizione è interrotta mediante promovimento dell’azione, presentazione
 
 ###### Art. 1072
 
-<sup>1</sup> Chi ha smarrito una cambiale può chiedere al giudice che vieti al trattario di pagarla.[^627]
+<sup>1</sup> Chi ha smarrito una cambiale può chiedere al giudice che vieti al trattario di pagarla.[^637]
 
 <sup>2</sup> Pronunciando questo divieto, il giudice autorizza il trattario a depositare alla scadenza la somma della cambiale e designa il luogo del deposito.
 
@@ -14449,9 +14548,9 @@ Qualora siano resi verosimili il possesso e lo smarrimento della cambiale, il gi
 
 ###### Art. 1081
 
-<sup>1</sup> Il pagamento della cambiale che scade in domenica o altro giorno riconosciuto dallo Stato come festivo[^628] non si può chiedere che il primo giorno feriale successivo. Ugualmente tutti gli altri atti relativi alla cambiale, e in particolare la presentazione per l’accettazione e il protesto, non possono essere fatti che in giorno feriale.
+<sup>1</sup> Il pagamento della cambiale che scade in domenica o altro giorno riconosciuto dallo Stato come festivo[^638] non si può chiedere che il primo giorno feriale successivo. Ugualmente tutti gli altri atti relativi alla cambiale, e in particolare la presentazione per l’accettazione e il protesto, non possono essere fatti che in giorno feriale.
 
-<sup>2</sup> Se uno di questi atti deve essere fatto entro un termine il cui ultimo giorno è una domenica o un altro giorno riconosciuto dallo Stato come festivo[^629], il termine è prorogato fino al primo giorno feriale successivo. I giorni festivi intermedi sono compresi nel computo del termine.
+<sup>2</sup> Se uno di questi atti deve essere fatto entro un termine il cui ultimo giorno è una domenica o un altro giorno riconosciuto dallo Stato come festivo[^639], il termine è prorogato fino al primo giorno feriale successivo. I giorni festivi intermedi sono compresi nel computo del termine.
 
 ##### b. Computo dei termini
 
@@ -14782,7 +14881,7 @@ Se una persona ha perduto per qualsiasi ragione il possesso di un assegno bancar
 
 <sup>1</sup> L’assegno bancario emesso e pagabile nello stesso Paese deve essere presentato al pagamento nel termine di otto giorni.
 
-<sup>2</sup> L’assegno bancario emesso in un Paese diverso da quello nel quale è pagabile deve esser presentato entro il termine di 20 giorni o di 70 giorni[^630], a seconda che il luogo di emissione e quello di pagamento siano nello stesso o in diversi continenti.
+<sup>2</sup> L’assegno bancario emesso in un Paese diverso da quello nel quale è pagabile deve esser presentato entro il termine di 20 giorni o di 70 giorni[^640], a seconda che il luogo di emissione e quello di pagamento siano nello stesso o in diversi continenti.
 
 <sup>3</sup> A questo effetto gli assegni bancari emessi in un Paese di Europa e pagabili in un Paese litoraneo del Mediterraneo o viceversa sono considerati come assegni bancari emessi e pagabili nello stesso continente.
 
@@ -14796,7 +14895,7 @@ Se un assegno bancario è tratto fra due piazze che hanno calendari diversi, il 
 
 ##### 4. Presentazione a una stanza di compensazione
 
-###### Art. 1118[^631]
+###### Art. 1118[^641]
 
 La presentazione d’un assegno bancario ad una stanza di compensazione riconosciuta dalla Banca Nazionale Svizzera equivale a presentazione per il pagamento.
 
@@ -14888,7 +14987,7 @@ Il trattario che paga un assegno bancario trasferibile per girata è tenuto ad a
 
 <sup>1</sup> Il portatore di un assegno bancario da accreditare ha tuttavia il diritto di esigere dal trattario il pagamento in contanti e di esercitare, in mancanza di pagamento, il regresso, se il trattario è fallito, ha sospeso i pagamenti o è stato inutilmente escusso.
 
-<sup>2</sup> Lo stesso vale se il portatore non può disporre dei suoi fondi presso il trattario a seguito di misure ordinate in applicazione della legge federale dell’8 novembre 1934[^632] su le banche e le casse di risparmio.
+<sup>2</sup> Lo stesso vale se il portatore non può disporre dei suoi fondi presso il trattario a seguito di misure ordinate in applicazione della legge federale dell’8 novembre 1934[^642] su le banche e le casse di risparmio.
 
 ##### c. Diritti del portatore in caso di rifiuto dell’accreditamento, del giro o della compensazione
 
@@ -14967,7 +15066,7 @@ Ad eccezione degli assegni bancari al portatore, qualsiasi assegno bancario, eme
 
 ###### Art. 1135
 
-Nel presente capo sotto il nome di «banchiere» si comprendono le ditte che soggiacciono alla legge federale dell’8 novembre 1934[^633] su le banche e le casse di risparmio.
+Nel presente capo sotto il nome di «banchiere» si comprendono le ditte che soggiacciono alla legge federale dell’8 novembre 1934[^643] su le banche e le casse di risparmio.
 
 ##### 2. Termini
 
@@ -14977,7 +15076,7 @@ Nel presente capo sotto il nome di «banchiere» si comprendono le ditte che sog
 
 <sup>1</sup> La presentazione e il protesto dell’assegno bancario non possono farsi che in giorno feriale.
 
-<sup>2</sup> Se l’ultimo giorno del termine stabilito dalla legge per compiere atti relativi all’assegno bancario e in particolare per la presentazione, per levare il protesto o per ottenere un atto equivalente è una domenica o un altro giorno riconosciuto dallo Stato come festivo[^634], il termine è prorogato fino al primo giorno feriale successivo. I giorni festivi intermedi sono compresi nel computo del termine.
+<sup>2</sup> Se l’ultimo giorno del termine stabilito dalla legge per compiere atti relativi all’assegno bancario e in particolare per la presentazione, per levare il protesto o per ottenere un atto equivalente è una domenica o un altro giorno riconosciuto dallo Stato come festivo[^644], il termine è prorogato fino al primo giorno feriale successivo. I giorni festivi intermedi sono compresi nel computo del termine.
 
 ##### b. Computo dei termini
 
@@ -15073,7 +15172,7 @@ Le disposizioni seguenti del diritto cambiario si applicano all’assegno bancar
 
 ###### Art. 1144
 
-Restano riservate le disposizioni speciali che reggono l’assegno[^635] postale.
+Restano riservate le disposizioni speciali che reggono l’assegno[^645] postale.
 
 ### Capo sesto: Dei titoli affini alle cambiali e degli altri titoli all’ordine
 
@@ -15125,7 +15224,7 @@ Gli assegni, che nel loro contesto non sono denominati come cambiali, ma che son
 
 ###### Art. 1150
 
-Le disposizioni della legge federale dell’11 aprile 1889[^636] sulla esecuzione e sul fallimento riguardanti l’esecuzione cambiaria non sono applicabili all’assegno all’ordine.
+Le disposizioni della legge federale dell’11 aprile 1889[^646] sulla esecuzione e sul fallimento riguardanti l’esecuzione cambiaria non sono applicabili all’assegno all’ordine.
 
 ##### II. Promesse di pagamento all’ordine
 
@@ -15135,7 +15234,7 @@ Le disposizioni della legge federale dell’11 aprile 1889[^636] sulla esecuzion
 
 <sup>2</sup> Alle promesse di pagamento all’ordine non sono tuttavia applicabili le disposizioni sul pagamento per intervento.
 
-<sup>3</sup> Le disposizioni della legge federale dell’11 aprile 1889[^637] sulla esecuzione e sul fallimento riguardanti l’esecuzione cambiaria non sono applicabili alle promesse di pagamento all’ordine.
+<sup>3</sup> Le disposizioni della legge federale dell’11 aprile 1889[^647] sulla esecuzione e sul fallimento riguardanti l’esecuzione cambiaria non sono applicabili alle promesse di pagamento all’ordine.
 
 #### C. Altri titoli girabili
 
@@ -15151,6 +15250,8 @@ Le disposizioni della legge federale dell’11 aprile 1889[^636] sulla esecuzion
 
 #### A. Requisiti
 
+##### I. In generale[^648]
+
 ###### Art. 1153
 
 I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere o da un vetturale, devono contenere:
@@ -15163,6 +15264,14 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 - 6. i patti speciali riguardanti la conservazione o la manipolazione della merce, stipulati dagli interessati;
 - 7. il numero degli esemplari del titolo;
 - 8. il nome di chi ha il diritto di disporre della merce o la clausola all’ordine o al portatore.
+
+##### II. Titoli equivalenti in registri di diritti valori
+
+###### Art. 1153a[^649]
+
+<sup>1</sup> Le parti possono prevedere titoli rappresentanti merci sotto forma di diritti valori registrati. Gli articoli 1154 e 1155 si applicano per analogia.
+
+<sup>2</sup> La sottoscrizione dell’emittente non è necessaria se il titolo può essergli attribuito chiaramente in altro modo. L’ulteriore contenuto del titolo, compresi gli oneri che lo gravano, deve figurare nel registro di diritti valori o nei dati aggiuntivi a esso correlati.
 
 #### B. Nota di pegno (warrant)
 
@@ -15184,9 +15293,9 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 ### Capo primo: ...
 
-###### Art. 1156[^638]
+###### Art. 1156[^650]
 
-### Capo secondo: Della comunione degli obbligazionisti[^639]
+### Capo secondo: Della comunione degli obbligazionisti[^651]
 
 #### A. Requisiti
 
@@ -15284,9 +15393,9 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 <sup>2</sup> Il debitore deve convocarla entro un termine di 20 giorni, quando degli obbligazionisti, i quali posseggano insieme un ventesimo del capitale in circolazione o il rappresentante della comunione ne facciano istanza per iscritto, indicando lo scopo ed i motivi della convocazione.
 
-<sup>3</sup> Se il debitore non ottempera a siffatta istanza, il giudice può autorizzare gli istanti a provvedere essi stessi alla convocazione. È imperativo il foro del luogo di sede o dell’ultima sede in Svizzera del debitore.[^640]
+<sup>3</sup> Se il debitore non ottempera a siffatta istanza, il giudice può autorizzare gli istanti a provvedere essi stessi alla convocazione. È imperativo il foro del luogo di sede o dell’ultima sede in Svizzera del debitore.[^652]
 
-<sup>4</sup> Se il debitore ha o aveva in Svizzera soltanto una stabile organizzazione, è imperativo il foro del luogo di questa stabile organizzazione.[^641]
+<sup>4</sup> Se il debitore ha o aveva in Svizzera soltanto una stabile organizzazione, è imperativo il foro del luogo di questa stabile organizzazione.[^653]
 
 ##### 2. Moratoria
 
@@ -15294,7 +15403,7 @@ I titoli rappresentanti merci, emessi come titoli di credito da un magazziniere 
 
 <sup>1</sup> Dal momento in cui la convocazione dell’assemblea degli obbligazionisti fu regolarmente pubblicata e fino alla chiusura definitiva della procedura dinanzi all’autorità dei concordati, il debitore è al beneficio d’una moratoria per i crediti degli obbligazionisti che fossero scaduti.
 
-<sup>2</sup> Questa moratoria non equivale ad una sospensione dei pagamenti a’sensi della legge federale dell’11 aprile 1889[^642] sulla esecuzione e sul fallimento; non può essere chiesta una dichiarazione di fallimento senza preventiva esecuzione.
+<sup>2</sup> Questa moratoria non equivale ad una sospensione dei pagamenti a’sensi della legge federale dell’11 aprile 1889[^654] sulla esecuzione e sul fallimento; non può essere chiesta una dichiarazione di fallimento senza preventiva esecuzione.
 
 <sup>3</sup> Finché dura la moratoria, il corso delle prescrizioni o perenzioni che potessero essere interrotte mediante esecuzione rimane sospeso per i crediti degli obbligazionisti che fossero scaduti.
 
@@ -15390,7 +15499,7 @@ L’assenso dei rappresentanti di almeno due terzi del capitale in circolazione 
 
 ##### c. Conto di situazione e bilancio
 
-###### Art. 1175[^643]
+###### Art. 1175[^655]
 
 Una proposta relativa ai provvedimenti previsti nell’articolo1170 non può essere presentata dal debitore né formare argomento di deliberazione nell’assemblea degli obbligazionisti, se non sulla base d’un conto di situazione il giorno dell’assemblea o sulla base di un bilancio regolarmente allestito per una data non anteriore a sei mesi e, qualora esista un ufficio di revisione, accertato conforme dallo stesso.
 
@@ -15475,7 +15584,7 @@ Contro le deliberazioni previste negli articoli 1180 e 1181 ogni obbligazionista
 
 ###### Art. 1184
 
-<sup>1</sup> Nella procedura concordataria, con riserva delle disposizioni sui prestiti garantiti da pegno, gli obbligazionisti non prendono deliberazione alcuna sul concordato e per la loro adesione valgono unicamente le disposizioni della legge federale dell’11 aprile 1889[^644] sulla esecuzione e sul fallimento.
+<sup>1</sup> Nella procedura concordataria, con riserva delle disposizioni sui prestiti garantiti da pegno, gli obbligazionisti non prendono deliberazione alcuna sul concordato e per la loro adesione valgono unicamente le disposizioni della legge federale dell’11 aprile 1889[^656] sulla esecuzione e sul fallimento.
 
 <sup>2</sup> Le norme sulla comunione degli obbligazionisti si applicano agli obbligazionisti garantiti da pegno, in quanto i loro diritti fossero lesi in misura eccedente gli effetti del concordato.
 
@@ -15501,35 +15610,35 @@ Contro le deliberazioni previste negli articoli 1180 e 1181 ogni obbligazionista
 
 # Disposizioni transitorie della legge federale del <br>30 marzo 1911
 
-I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907[^645] è modificato come segue:
+I. Il titolo finale del Codice civile svizzero del 10 dicembre 1907[^657] è modificato come segue:
 
-...[^646]
+...[^658]
 
-II. La presente legge entrerà in vigore col 1° gennaio 1912. Conforme alla legge federale del 17 giugno 1874[^647] concernente le votazioni popolari su leggi e risoluzioni federali, il Consiglio federale è incaricato di pubblicare la presente legge.
+II. La presente legge entrerà in vigore col 1° gennaio 1912. Conforme alla legge federale del 17 giugno 1874[^659] concernente le votazioni popolari su leggi e risoluzioni federali, il Consiglio federale è incaricato di pubblicare la presente legge.
 
-# Disposizioni finali della modificazione del 23 marzo 1962[^648]
+# Disposizioni finali della modificazione del 23 marzo 1962[^660]
 
 ## A. Privilegio nel fallimento
 
 ###### Art. 1
 
-Nell’articolo 219 della legge federale dell’11 aprile 1889[^649] sulla esecuzione e sul fallimento è aggiunta la disposizione seguente:
+Nell’articolo 219 della legge federale dell’11 aprile 1889[^661] sulla esecuzione e sul fallimento è aggiunta la disposizione seguente:
 
-...[^650]
+...[^662]
 
 ## B. Concorrenza sleale
 
 ###### Art. 2
 
-Negli articoli 1 e 13 della legge federale del 30 settembre 1943[^651] sulla concorrenza sleale, sono aggiunte le disposizioni seguenti (art. 1 lett. i e k; art. 13 lett. h e i):
+Negli articoli 1 e 13 della legge federale del 30 settembre 1943[^663] sulla concorrenza sleale, sono aggiunte le disposizioni seguenti (art. 1 lett. i e k; art. 13 lett. h e i):
 
-...[^652]
+...[^664]
 
 ## C. Disposizioni transitorie
 
 ###### Art. 3
 
-<sup>1</sup> Gli articoli 226*f* a 226*k*[^653] sono applicabili alle vendite a pagamento rateale conchiuse prima dell’entrata in vigore della presente legge.
+<sup>1</sup> Gli articoli 226*f* a 226*k*[^665] sono applicabili alle vendite a pagamento rateale conchiuse prima dell’entrata in vigore della presente legge.
 
 <sup>2</sup> Per le vendite a rate anticipate conchiuse prima dell’entrata in vigore della presente legge è applicabile soltanto l’articolo 226*k*. Tuttavia, questi contratti vanno posti in consonanza con l’articolo 227*b* entro un anno dall’entrata in vigore della legge, altrimenti decadono e tutto l’avere del compratore, compresi gli interessi e i vantaggi, gli dev’essere rimesso.
 
@@ -15539,7 +15648,7 @@ Negli articoli 1 e 13 della legge federale del 30 settembre 1943[^651] sulla con
 
 Il Consiglio federale stabilisce il giorno in cui la presente legge entra in vigore.
 
-# Disposizioni transitorie della modifica del <br>16 dicembre 2005[^654]
+# Disposizioni transitorie della modifica del <br>16 dicembre 2005[^666]
 
 ## A. Regola generale
 
@@ -15567,7 +15676,7 @@ Il Consiglio federale stabilisce il giorno in cui la presente legge entra in vig
 
 <sup>1</sup> Nelle società a garanzia limitata iscritte nel registro di commercio al momento dell’entrata in vigore della presente legge, i conferimenti che non sono stati eseguiti sino a concorrenza del prezzo di emissione dell’insieme delle quote sociali devono essere effettuati entro due anni.
 
-<sup>2</sup> I soci rispondono conformemente all’articolo 802 del Codice delle obbligazioni nella versione del 18 dicembre 1936[^655] sino alla prestazione integrale dei conferimenti a concorrenza dell’importo del capitale sociale.
+<sup>2</sup> I soci rispondono conformemente all’articolo 802 del Codice delle obbligazioni nella versione del 18 dicembre 1936[^667] sino alla prestazione integrale dei conferimenti a concorrenza dell’importo del capitale sociale.
 
 ## D. Buoni di partecipazione e buoni di godimento
 
@@ -15623,19 +15732,19 @@ Se, prima dell’entrata in vigore della presente legge, il capitale azionario o
 
 ###### Art. 11
 
-Il diritto esclusivo di valersi delle ditte iscritte nel registro di commercio prima dell’entrata in vigore della presente legge è retto dall’articolo 951 del Codice delle obbligazioni nella versione del 18 dicembre 1936[^656].
+Il diritto esclusivo di valersi delle ditte iscritte nel registro di commercio prima dell’entrata in vigore della presente legge è retto dall’articolo 951 del Codice delle obbligazioni nella versione del 18 dicembre 1936[^668].
 
-# Disposizione transitoria della modifica del 17 giugno 2011[^657]
+# Disposizione transitoria della modifica del 17 giugno 2011[^669]
 
 Le disposizioni della presente modifica si applicano a partire dal primo esercizio che comincia con l’entrata in vigore della presente legge o successivamente.
 
-# Disposizione transitoria della modifica del <br>23 dicembre 2011[^658]
+# Disposizione transitoria della modifica del <br>23 dicembre 2011[^670]
 
 ## A. Regola generale
 
 ###### Art. 1
 
-<sup>1</sup> Le disposizioni del titolo finale del Codice civile[^659] si applicano alla presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
+<sup>1</sup> Le disposizioni del titolo finale del Codice civile[^671] si applicano alla presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
 
 <sup>2</sup> Dall’entrata in vigore della modifica del 23 dicembre 2011, le disposizioni della stessa si applicano anche alle imprese già esistenti.
 
@@ -15651,13 +15760,13 @@ Le disposizioni della presente modifica si applicano a partire dal primo eserciz
 
 <sup>4</sup> All’atto della prima applicazione delle disposizioni relative alla presentazione dei conti, l’impresa può rinunciare a indicare le cifre degli esercizi precedenti. All’atto della seconda applicazione vanno indicate soltanto le cifre dell’esercizio precedente. Qualora indichi le cifre degli esercizi anteriori, l’impresa può derogare al principio della continuità nella presentazione e nell’articolazione. Tale scelta va segnalata nell’allegato.
 
-# Disposizioni transitorie della modifica del <br>12 dicembre 2014[^660]
+# Disposizioni transitorie della modifica del <br>12 dicembre 2014[^672]
 
 ## A. Regola generale
 
 ###### Art. 1
 
-<sup>1</sup> Gli articoli 1–4 del titolo finale del Codice civile[^661] si applicano alla presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
+<sup>1</sup> Gli articoli 1–4 del titolo finale del Codice civile[^673] si applicano alla presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
 
 <sup>2</sup> Dall’entrata in vigore della modifica del 12 dicembre 2014, le disposizioni della stessa si applicano anche alle società già esistenti.
 
@@ -15677,13 +15786,13 @@ Le disposizioni della presente modifica si applicano a partire dal primo eserciz
 
 <sup>2</sup> Il termine di decadenza dei diritti patrimoniali (art. 697*m* cpv. 3) scade in questo caso sei mesi dopo l’entrata in vigore della modifica del 12 dicembre 2014.
 
-# Disposizioni transitorie della modifica del <br>25 settembre 2015[^662]
+# Disposizioni transitorie della modifica del <br>25 settembre 2015[^674]
 
 ## A. Regola generale
 
 ###### Art. 1
 
-<sup>1</sup> Gli articoli 1–4 del titolo finale del Codice civile[^663] si applicano alla presente legge, in quanto le disposizioni seguenti non prevedano altrimenti.
+<sup>1</sup> Gli articoli 1–4 del titolo finale del Codice civile[^675] si applicano alla presente legge, in quanto le disposizioni seguenti non prevedano altrimenti.
 
 <sup>2</sup> Dall’entrata in vigore della modifica del 25 settembre 2015, le disposizioni della stessa si applicano anche agli enti giuridici esistenti.
 
@@ -15699,13 +15808,13 @@ Le società in nome collettivo, in accomandita o in accomandita per azioni iscri
 
 Il diritto esclusivo di usare la ditta di una società in nome collettivo, in accomandita o in accomandita per azioni iscritta nel registro di commercio prima dell’entrata in vigore della modifica del 25 settembre 2015 è retto dagli articoli 946 del diritto vigente e 951 del diritto anteriore.
 
-# Disposizioni transitorie della modifica del 17 marzo 2017[^664]
+# Disposizioni transitorie della modifica del 17 marzo 2017[^676]
 
 ## A. Regole generali
 
 ###### Art. 1
 
-<sup>1</sup> Gli articoli 1−4 del titolo finale del Codice civile[^665] si applicano alla modifica del 17 marzo 2017, in quanto le disposizioni seguenti non prevedano altrimenti.
+<sup>1</sup> Gli articoli 1−4 del titolo finale del Codice civile[^677] si applicano alla modifica del 17 marzo 2017, in quanto le disposizioni seguenti non prevedano altrimenti.
 
 <sup>2</sup> Dalla sua entrata in vigore il nuovo diritto si applica agli enti giuridici esistenti.
 
@@ -15715,13 +15824,13 @@ Il diritto esclusivo di usare la ditta di una società in nome collettivo, in ac
 
 Gli istituti di diritto pubblico costituiti prima dell’entrata in vigore del nuovo diritto e che esercitano principalmente un’attività economica privata devono farsi iscrivere nel registro di commercio entro due anni.
 
-# Disposizioni transitorie della modifica del 21 giugno 2019[^666]
+# Disposizioni transitorie della modifica del 21 giugno 2019[^678]
 
 ## A. Disposizioni generali
 
 ###### Art. 1
 
-<sup>1</sup> Gli articoli 1–4 del titolo finale del Codice civile[^667] si applicano alla presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
+<sup>1</sup> Gli articoli 1–4 del titolo finale del Codice civile[^679] si applicano alla presente legge in quanto le disposizioni seguenti non prevedano altrimenti.
 
 <sup>2</sup> Dall’entrata in vigore della modifica del 21 giugno 2019, le disposizioni della stessa si applicano anche alle società già esistenti.
 
@@ -15792,11 +15901,11 @@ Gli articoli 4–8 si applicano a società che non hanno titoli di partecipazion
 
 <sup>2</sup> Gli azionisti le cui azioni sono state annullate per motivi a loro non imputabili possono, entro dieci anni dall’annullamento delle azioni, far valere nei confronti della società un diritto a un’indennità, purché siano in grado di dimostrare la loro qualità di azionisti al momento dell’annullamento delle azioni. L’indennità corrisponde al valore reale delle azioni al momento della loro conversione secondo l’articolo 4. Se al momento in cui è fatto valere il diritto all’indennità il valore reale delle azioni è inferiore rispetto al loro valore reale al momento della conversione, la società deve agli azionisti questo valore più basso. Il versamento di un’indennità è escluso se la società non dispone del capitale proprio disponibile necessario.
 
-# Disposizioni transitorie della modifica del 19 giugno 2020[^668]
+# Disposizioni transitorie della modifica del 19 giugno 2020[^680]
 
 ## A. a C. ...
 
-###### Art. 1 a 3[^669]
+###### Art. 1 a 3[^681]
 
 ## D. Rappresentanza dei sessi
 
@@ -15808,7 +15917,7 @@ Gli articoli 4–8 si applicano a società che non hanno titoli di partecipazion
 
 ## E. ed F. ...
 
-###### Art. 5 e 6[^670]
+###### Art. 5 e 6[^682]
 
 ## G. Trasparenza delle imprese del settore delle materie prime
 
@@ -15816,17 +15925,17 @@ Gli articoli 4–8 si applicano a società che non hanno titoli di partecipazion
 
 Gli articoli 964*a*–964*e* si applicano a decorrere dall’esercizio che ha inizio un anno dopo l’entrata in vigore della nuova legge.
 
-# Disposizioni finali dei titoli VIII e VIII<sup>bis</sup> [^671]
+# Disposizioni finali dei titoli VIII e VIII<sup>bis</sup> [^683]
 
 ###### Art. 1
 
-Il decreto federale del 30 giugno 1972[^672] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
+Il decreto federale del 30 giugno 1972[^684] concernente provvedimenti contro gli abusi in materia di locazione è abrogato.
 
 ###### Art. 2 a 4
 
-La legge federale del 4 ottobre 1985[^673] sull’affitto agricolo è modificata come segue:
+La legge federale del 4 ottobre 1985[^685] sull’affitto agricolo è modificata come segue:
 
-...[^674]
+...[^686]
 
 ###### Art. 5
 
@@ -15840,37 +15949,37 @@ La legge federale del 4 ottobre 1985[^673] sull’affitto agricolo è modificata
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-# Disposizioni finali e transitorie del titolo X[^675]
+# Disposizioni finali e transitorie del titolo X[^687]
 
 ## Modificazione del CO
 
 ###### Art. 1
 
-...[^676]
+...[^688]
 
 ## Modificazione del CC
 
 ###### Art. 2
 
-...[^677]
+...[^689]
 
 ## Modificazione della legge sul contratto di assicurazione
 
 ###### Art. 3
 
-...[^678]
+...[^690]
 
 ## Modificazione della legge sull’agricoltura
 
 ###### Art. 4
 
-...[^679]
+...[^691]
 
 ## Modificazione della legge sul lavoro
 
 ###### Art. 5
 
-...[^680]
+...[^692]
 
 ## Abrogazione di disposizioni di diritto federale
 
@@ -15879,17 +15988,17 @@ La legge federale del 4 ottobre 1985[^673] sull’affitto agricolo è modificata
 All’entrata in vigore della presente legge sono abrogati:
 
 - 1. gli articoli 159 e 463 del Codice delle obbligazioni;
-- 2. l’articolo 130 della legge federale del 13 giugno 1911[^681] sul l’assicurazione contro le malattie e gli infortuni;
-- 3. gli articoli 20 a 26, 28, 29 e 69 capoversi 2 e 5 della legge federale del 18 giugno 1914[^682] sul lavoro nelle fabbriche;
-- 4. gli articoli 4, 8 capoversi 1, 2 e 5, 9 e 19 della legge federale del 12 dicembre 1940[^683] sul lavoro a domicilio;
-- 5. la legge federale del 13 giugno 1941[^684] sulle condizioni d’impiego dei commessi viaggiatori;
-- 6. la legge federale del 1° aprile 1949[^685] che limita il diritto di disdire i rapporti d’impiego in caso di servizio militare;
-- 7. gli articoli 96 e 97 della legge federale del 3 ottobre 1951[^686] concernente il promovimento dell’agricoltura e la conservazione del ceto rurale (Legge sull’agricoltura);
-- 8. l’articolo 32 della legge federale del 25 settembre 1952[^687] sulla indennità di perdita di guadagno per gli obbligati al servizio militare e di protezione civile (Ordinamento delle indennità per perdita di guadagno);
-- 9. l’articolo 19 della legge federale del 28 settembre 1956[^688] concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro;
-- 10. l’articolo 49 della legge federale del 23 marzo 1962[^689] sulla protezione civile;
-- 11. gli articoli 20 capoverso 2 e 59 della legge federale del 20 settembre 1963[^690] sulla formazione professionale;
-- 12. gli articoli 64[^691] e 72 capoverso 2 lettera a della legge federale del 13 marzo 1964[^692] sul lavoro nell’industria, nell’artigianato e nel commercio (Legge sul lavoro).
+- 2. l’articolo 130 della legge federale del 13 giugno 1911[^693] sul l’assicurazione contro le malattie e gli infortuni;
+- 3. gli articoli 20 a 26, 28, 29 e 69 capoversi 2 e 5 della legge federale del 18 giugno 1914[^694] sul lavoro nelle fabbriche;
+- 4. gli articoli 4, 8 capoversi 1, 2 e 5, 9 e 19 della legge federale del 12 dicembre 1940[^695] sul lavoro a domicilio;
+- 5. la legge federale del 13 giugno 1941[^696] sulle condizioni d’impiego dei commessi viaggiatori;
+- 6. la legge federale del 1° aprile 1949[^697] che limita il diritto di disdire i rapporti d’impiego in caso di servizio militare;
+- 7. gli articoli 96 e 97 della legge federale del 3 ottobre 1951[^698] concernente il promovimento dell’agricoltura e la conservazione del ceto rurale (Legge sull’agricoltura);
+- 8. l’articolo 32 della legge federale del 25 settembre 1952[^699] sulla indennità di perdita di guadagno per gli obbligati al servizio militare e di protezione civile (Ordinamento delle indennità per perdita di guadagno);
+- 9. l’articolo 19 della legge federale del 28 settembre 1956[^700] concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro;
+- 10. l’articolo 49 della legge federale del 23 marzo 1962[^701] sulla protezione civile;
+- 11. gli articoli 20 capoverso 2 e 59 della legge federale del 20 settembre 1963[^702] sulla formazione professionale;
+- 12. gli articoli 64[^703] e 72 capoverso 2 lettera a della legge federale del 13 marzo 1964[^704] sul lavoro nell’industria, nell’artigianato e nel commercio (Legge sul lavoro).
 
 ## Adattamento di rapporti giuridici sorti sotto il diritto anteriore
 
@@ -15897,7 +16006,7 @@ All’entrata in vigore della presente legge sono abrogati:
 
 <sup>1</sup> I contratti di lavoro (contratti individuali, normali o collettivi di lavoro) già esistenti all’entrata in vigore della presente legge devono essere adattati alle sue disposizioni entro un anno; trascorso questo termine, la nuova legge si applica a tutti i contratti di lavoro.
 
-<sup>2</sup> Le istituzioni di previdenza a favore del personale già esistenti al momento dell’entrata in vigore[^693] devono, al più tardi entro il 1° gennaio 1977, adattare i loro statuti o regolamenti alle disposizioni degli articoli 331*a*, 331*b* e 331*c* osservando le prescrizioni formali vigenti per simili modificazioni; con il 1° gennaio 1977 queste disposizioni sono applicabili a tutte le istituzioni di previdenza del personale.[^694]
+<sup>2</sup> Le istituzioni di previdenza a favore del personale già esistenti al momento dell’entrata in vigore[^705] devono, al più tardi entro il 1° gennaio 1977, adattare i loro statuti o regolamenti alle disposizioni degli articoli 331*a*, 331*b* e 331*c* osservando le prescrizioni formali vigenti per simili modificazioni; con il 1° gennaio 1977 queste disposizioni sono applicabili a tutte le istituzioni di previdenza del personale.[^706]
 
 ## Entrata in vigore
 
@@ -15905,7 +16014,7 @@ All’entrata in vigore della presente legge sono abrogati:
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-# Disposizioni finali del capo quarto del titolo XIII[^695]
+# Disposizioni finali del capo quarto del titolo XIII[^707]
 
 ## A. Regime transitorio
 
@@ -15921,7 +16030,7 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 ###### Art. 2
 
-...[^696]
+...[^708]
 
 ## C. Attuazione
 
@@ -15929,7 +16038,7 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-# Disposizioni transitorie del titolo XX[^697]
+# Disposizioni transitorie del titolo XX[^709]
 
 <sup>1</sup> Le disposizioni del nuovo diritto sono applicabili a tutte le fideiussioni contratte dopo l’attuazione della presente legge.
 
@@ -15942,17 +16051,17 @@ Il Consiglio federale fissa la data dell’entrata in vigore della presente legg
 - 5. l’articolo 505 capoverso 2 non è applicabile che ai fallimenti dichiarati e alle moratorie concesse tre mesi almeno dopo l’attuazione della legge;
 - 6. il termine indicato nell’articolo 509 capoverso 3 decorre solo dall’attuazione della legge.
 
-<sup>3</sup> Sono riservati gli articoli 77–80 della legge del 18 marzo 2005[^698] sulle dogane.[^699]
+<sup>3</sup> Sono riservati gli articoli 77–80 della legge del 18 marzo 2005[^710] sulle dogane.[^711]
 
 <sup>4</sup> Il Consiglio federale fissa il giorno in cui la presente legge entra in vigore.
 
-# Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^700]
+# Disposizioni finali e transitorie dei titoli XXIV a XXXIII[^712]
 
 ## A. Riferimento al titolo finale
 
 ###### Art. 1
 
-Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^701] valgono anche per la presente legge.
+Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 1907[^713] valgono anche per la presente legge.
 
 ## B. Adattamento al nuovo diritto delle società anteriori
 
@@ -15968,13 +16077,13 @@ Le disposizioni del titolo finale del Codice civile svizzero del 10 dicembre 190
 
 <sup>4</sup> Per le società mutue d’assicurazione e le società cooperative di credito, il Consiglio federale può, in singoli casi, prorogare l’applicazione del diritto anteriore. La domanda dev’essergli presentata entro tre anni dall’attuazione della legge.
 
-### II. Fondi di beneficenza<sup>[^702]</sup>
+### II. Fondi di beneficenza<sup>[^714]</sup>
 
 ###### Art. 3
 
-Le società anonime, le società in accomandita per azioni e le società cooperative che abbiano, prima dell’attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza[^703] a favore d’impiegati, di operai o, nel caso della cooperativa, anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673[^704] e 862[^705].
+Le società anonime, le società in accomandita per azioni e le società cooperative che abbiano, prima dell’attuazione di questa legge, destinato in modo manifesto beni a creare e sostenere istituzioni di beneficenza[^715] a favore d’impiegati, di operai o, nel caso della cooperativa, anche di soci, devono, entro cinque anni, porre questi fondi in consonanza alle norme degli articoli 673[^716] e 862[^717].
 
-###### Art. 4[^706]
+###### Art. 4[^718]
 
 ## C. Norme riguardanti il bilancio
 
@@ -15988,7 +16097,7 @@ Le società anonime, le società in accomandita per azioni e le società coopera
 
 ### II. ...
 
-###### Art. 6[^707]
+###### Art. 6[^719]
 
 ## D. Responsabilità dei soci delle società cooperative
 
@@ -15996,7 +16105,7 @@ Le società anonime, le società in accomandita per azioni e le società coopera
 
 <sup>1</sup> Le modificazioni che la presente legge arreca alla responsabilità dei soci delle società cooperative non menomano i diritti dei creditori esistenti al momento della sua attuazione.
 
-<sup>2</sup> Le società cooperative, i cui soci rispondono personalmente degli obblighi sociali soltanto in applicazione dell’articolo 689 del Codice delle obbligazioni fin qui in vigore[^708], rimangono per cinque anni sottoposte ad esso codice.
+<sup>2</sup> Le società cooperative, i cui soci rispondono personalmente degli obblighi sociali soltanto in applicazione dell’articolo 689 del Codice delle obbligazioni fin qui in vigore[^720], rimangono per cinque anni sottoposte ad esso codice.
 
 <sup>3</sup> Durante questo periodo, l’assemblea generale può, a maggioranza assoluta dei suoi voti, escludere totalmente o parzialmente o constatare esplicitamente la responsabilità personale. La disposizione dell’articolo 889 capoverso 2 riguardante il recesso non è applicabile.
 
@@ -16045,17 +16154,17 @@ Le cambiali e gli assegni bancari emessi prima dell’attuazione della presente 
 
 ###### Art. 13
 
-Le disposizioni dell’ordinanza del 20 febbraio 1918[^709] concernente la comunione dei creditori nei prestiti in obbligazioni e dei decreti completivi del Consiglio federale[^710] rimangono in vigore per i casi ai quali esse furono applicate.
+Le disposizioni dell’ordinanza del 20 febbraio 1918[^721] concernente la comunione dei creditori nei prestiti in obbligazioni e dei decreti completivi del Consiglio federale[^722] rimangono in vigore per i casi ai quali esse furono applicate.
 
 ## H. ...
 
-###### Art. 14[^711]
+###### Art. 14[^723]
 
 ## J. Modificazioni della legge sulla esecuzione e sul fallimento
 
 ###### Art. 15
 
-...[^712]
+...[^724]
 
 ## K. Rapporto con la legge su le banche
 
@@ -16063,19 +16172,19 @@ Le disposizioni dell’ordinanza del 20 febbraio 1918[^709] concernente la comun
 
 ###### Art. 16
 
-Rimangono riservate le norme della legge federale dell’8 novembre 1934[^713] su le banche e le casse di risparmio.
+Rimangono riservate le norme della legge federale dell’8 novembre 1934[^725] su le banche e le casse di risparmio.
 
 ### II. Modificazione di alcune norme
 
 ###### Art. 17
 
-...[^714]
+...[^726]
 
 ## L. Abrogazione di diritto civile federale
 
 ###### Art. 18
 
-Con l’attuazione della presente legge rimangono abrogate le disposizioni del diritto civile federale incompatibili con essa, in ispecie la parte terza del Codice federale delle obbligazioni del 14 giugno 1881[^715], intitolata: «Delle società di commercio, delle cartevalori e delle ditte commerciali (art. 552 a 715 e 720 a 880).
+Con l’attuazione della presente legge rimangono abrogate le disposizioni del diritto civile federale incompatibili con essa, in ispecie la parte terza del Codice federale delle obbligazioni del 14 giugno 1881[^727], intitolata: «Delle società di commercio, delle cartevalori e delle ditte commerciali (art. 552 a 715 e 720 a 880).
 
 ## M. Attuazioni della presente legge
 
@@ -16083,17 +16192,17 @@ Con l’attuazione della presente legge rimangono abrogate le disposizioni del d
 
 <sup>1</sup> La presente legge sarà attuata il 1° luglio 1937.
 
-<sup>2</sup> È fatta eccezione per il capo sulla comunione degli obbligazionisti (art. 1157 a 1182); il Consiglio federale stabilirà il giorno della sua attuazione[^716].
+<sup>2</sup> È fatta eccezione per il capo sulla comunione degli obbligazionisti (art. 1157 a 1182); il Consiglio federale stabilirà il giorno della sua attuazione[^728].
 
 <sup>3</sup> Il Consiglio federale è incaricato d’eseguire la presente legge.
 
-# Disposizioni finali del titolo XXVI[^717]
+# Disposizioni finali del titolo XXVI[^729]
 
 ## A. Titolo finale del Codice civile
 
 ###### Art. 1
 
-Il titolo finale del Codice civile[^718] è applicabile parimenti alla presente legge.
+Il titolo finale del Codice civile[^730] è applicabile parimenti alla presente legge.
 
 ## B. Adeguamento alla nuova disciplina legale
 
@@ -16129,7 +16238,7 @@ In complemento all’articolo 685*d* capoverso 1, la società può, in virtù di
 
 ###### Art. 5
 
-Le società che, in applicazione dell’articolo 10 delle disposizioni finali e transitorie della legge federale del 18 dicembre 1936 sulla revisione dei titoli XXIV–XXXIII del Codice delle obbligazioni[^719], hanno mantenuto azioni con diritto di voto privilegiato aventi un valore nominale inferiore a 10 franchi, come pure le società in cui le azioni più grandi hanno un valore nominale superiore a dieci volte quello delle più piccole, non sono tenute ad adeguare il loro statuto a quanto stabilito dall’articolo 693 capoverso 2 secondo periodo. Tuttavia non è più consentito loro di emettere nuove azioni il cui valore nominale sia superiore a dieci volte il valore nominale delle più piccole o inferiore al 10 per cento del valore nominale delle più grandi.
+Le società che, in applicazione dell’articolo 10 delle disposizioni finali e transitorie della legge federale del 18 dicembre 1936 sulla revisione dei titoli XXIV–XXXIII del Codice delle obbligazioni[^731], hanno mantenuto azioni con diritto di voto privilegiato aventi un valore nominale inferiore a 10 franchi, come pure le società in cui le azioni più grandi hanno un valore nominale superiore a dieci volte quello delle più piccole, non sono tenute ad adeguare il loro statuto a quanto stabilito dall’articolo 693 capoverso 2 secondo periodo. Tuttavia non è più consentito loro di emettere nuove azioni il cui valore nominale sia superiore a dieci volte il valore nominale delle più piccole o inferiore al 10 per cento del valore nominale delle più grandi.
 
 #### 4. Maggioranze qualificate
 
@@ -16143,7 +16252,7 @@ Qualora una società abbia ripreso nello statuto, riproducendo semplicemente dis
 
 Sono modificate:
 
-...[^720]
+...[^732]
 
 ## D. Referendum
 
@@ -16157,9 +16266,9 @@ La presente legge sottostà al referendum facoltativo.
 
 Il Consiglio federale determina l’entrata in vigore.
 
-# Disposizioni finali del capo secondo del titolo XXXIV[^721]
+# Disposizioni finali del capo secondo del titolo XXXIV[^733]
 
-1. e 2. ...[^722]
+1. e 2. ...[^734]
 
 3. Le decisioni della comunione votata durante il periodo di validità del precedente diritto rimangono valide con la introduzione delle nuove disposizioni legislative.
 
@@ -16169,7 +16278,7 @@ Tuttavia, allorché un debitore avrà già fruito, in virtù di decisioni della 
 
 Inoltre, sono applicabili le disposizioni finali e transitorie della legge federale del 18 dicembre 1936 che riforma i titoli XXIV a XXXIII del Codice delle obbligazioni.
 
-4. La presente legge abroga tutte le disposizioni ad essa contrarie, in particolare l’ordinanza del Consiglio federale del 20 febbraio 1918[^723] sulla comunione dei creditori nei prestiti per obbligazioni.
+4. La presente legge abroga tutte le disposizioni ad essa contrarie, in particolare l’ordinanza del Consiglio federale del 20 febbraio 1918[^735] sulla comunione dei creditori nei prestiti per obbligazioni.
 
 5. Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
@@ -16449,8 +16558,8 @@ Inoltre, sono applicabili le disposizioni finali e transitorie della legge feder
 [^274]: Nuovo termine giusta il n. II 1 della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713). Di detta mod. è tenuto conto in tutto il presente testo.
 [^275]: Nuovo testo giusta il n. I della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
 [^276]: RS 957.1
-[^277]: Nuovo testo giusta l’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-[^278]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^277]: Nuovo testo giusta il n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^278]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali (RU 2019 3161; FF 2019 275). Nuovo testo giusta il n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
 [^279]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
 [^280]: Introdotto dal n. I 1 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
 [^281]: Nuovo testo giusta il n. I della LF del 15 dic. 2000, in vigore dal 1° mag. 2001 (RU 2001 1047; FF 2000 3765 n. 2.2.1 4798).
@@ -16791,108 +16900,120 @@ Inoltre, sono applicabili le disposizioni finali e transitorie della legge feder
 [^616]: Abrogato dal n. I delIa LF del 22 dic. 1999, con effetto dal 1° giu. 2002 (RU 2002 949; FF 1999 4457).
 [^617]: Introdotto dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2021 (RU 2020 4005; FF 2017 325). Vedi anche l’art. 7 delle disp. trans. di detta mod. alla fine del presente testo.
 [^618]: Nuovo testo giusta la LF del 18 dic. 1936, in vigore dal 1° lug. 1937 (RU 53 189; FF 1931 539, 1932 201). Vedi le disp. fin. e trans. tit. XXIV–XXXIII, alla fine del presente Codice.
-[^619]: Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^619]: Nuovo testo giusta il n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
 [^620]: Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
 [^621]: Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-[^622]: Nuovo testo giusta l’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^623]: Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^624]: Nuovo testo giusta il n. II 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^625]: Nuovo testo giusta l’all. n. II 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal 1° mag. 2004 (RU 2004 1985; FF 2002 5413).
-[^626]: Nel testo tedesco, questo art. ha due capoversi. Il contenuto del secondo abbraccia il disposto incominciante con la locuzione «anche prima della scadenza…».
-[^627]: Nuovo testo giusta dall’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^628]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
-[^629]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
-[^630]: RU 54 774
-[^631]: Nuovo testo giusta l’all. n. II 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal 1° mag. 2004 (RU 2004 1985; FF 2002 5413).
-[^632]: RS 952.0
-[^633]: RS 952.0
-[^634]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
-[^635]: Nuova denominazione giusta il n. II cpv. 2 della LF del 21 dic. 1966 che modifica quella sul servizio delle poste (RU 1967 1567, disp. fin. mod. 21 dic. 1966; FF 1966 I 811).
-[^636]: RS 281.1
-[^637]: RS 281.1
-[^638]: Abrogato dall’all. n. 1 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
-[^639]: Nuovo testo giusta il n. I della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 822 832). Vedi le disp. fin. di questo capo (cap. II tit. XXXIV), alla fine del presente Codice.
-[^640]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^641]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^642]: RS 281.1
-[^643]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^644]: RS 281.1
-[^645]: RS 210
-[^646]: Le mod. possono essere consultate alla RU 27 377.
-[^647]: [CS 1 168; RU 1962 848 art. 11 cpv. 3. RU 1978 688 art. 89 lett. b]
-[^648]: Introdotte dal n. II della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
-[^649]: RS 281.1
-[^650]: La mod. può essere consultata alla RU 1962 1085.
-[^651]: [CS 2 935; RU 1970 308, 1978 2057. RU 1988 233 art. 28]
-[^652]: La mod. può essere consultata alla RU 1962 1085.
-[^653]: Questi art. sono ora abrogati.
-[^654]: Introdotte dal n. III della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
-[^655]: RU 53 189
-[^656]: RU 53 189
-[^657]: RU 2011 5863; FF 2008 1321
-[^658]: RU 2012 6679; FF 2008 1321
-[^659]: RS 210
-[^660]: RU 2015 1389; FF 2014 563
-[^661]: RS 210
-[^662]: RU 2016 1507; FF 2014 8039
-[^663]: RS 210
-[^664]: RU 2020 957; FF 2015 2849.
-[^665]: RS 210
-[^666]: RU 2019 3161; FF 2019 275
-[^667]: RS 210
-[^668]: Introdotte dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2021 (RU 2020 4005; FF 2017 325).
-[^669]: Entrano in vigore in un secondo tempo (RU 2020 4005; FF 2017 325).
-[^670]: Entrano in vigore in un secondo tempo (RU 2020 4005; FF 2017 325).
-[^671]: Introdotte dal n. II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 (RU 1990 802; FF 1985 I 1202).
-[^672]: [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
-[^673]: RS 221.213.2
-[^674]: Le mod. possono essere consultate alla RU 1990 802.
-[^675]: Introdotte dal n. II della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
-[^676]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
-[^677]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
-[^678]: La mod. può essere consultata alla RU 1971 1461; FF 1968 II 177.
-[^679]: La mod. può essere consultata alla RU 1971 1461; FF 1968 II 177.
-[^680]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
-[^681]: [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1977 2249 n. I 611, 1978 1837 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091, 1991 362 n. II 412, 1992 288 all. n. 37, 1995 511. RU 1995 1328 all. n. 1]
-[^682]: RS 821.41
-[^683]: [CS 8 223; RU 1951 1273 art. 14 cpv. 2, 1966 57 art. 68. RU 1983 108 art. 21 n. 3]
-[^684]: [CS 2 763; RU 1966 57 art. 69]
-[^685]: [RU 1949 II 1117]
-[^686]: [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 2060, 1982 1676 all. n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 857 all. n. 25 2611, 1992 1986 art. 36 cpv. 1 1860 art. 75 n. 5, 1993 1410 art. 92 n. 4 1571 2080 all. n. 11, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2, 1996 2588 all. n. 2, 1997 1187 1190, 1998 1822 art. 15. RU 1988 3033 all. lett. c]
-[^687]: RS 843.1. Ora: LF sulle indennità di perdita di guadagno per chi presta servizio e in caso di maternità.
-[^688]: RS 221.215.311
-[^689]: [RU 1962 1131, 1964 486 art. 22 cpv. 2 lett. b, 1968 83 981 art. 35, 1969 319 n. III, 1971 751, 1978 50 266 484, 1985 1649, 1990 1882 app. n. 7, 1992 288 all. n. 22, 1993 3043 all. n. 3. RU 1994 2626 art. 71].
-[^690]: [RU 1965 321, 1968 89, 1972 1885, 1975 1078 n. III; RU 1977 2249 n. I 331. RU 1979 1687 art. 75]
-[^691]: Questo art. ha ora un nuovo testo.
-[^692]: RS 822.11
-[^693]: 1° gen. 1972.
-[^694]: Nuovo testo giusta il n. I della LF del 25 giu. 1976, in vigore dal 1° gen. 1977 (RU 1976 1972; FF 1976 I 1245).
-[^695]: Introdotte dal n. II della LF del 4 feb. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 815).
-[^696]: La mod. può essere consultata alla RU 1949 I 815.
-[^697]: Introdotte dal n. II della LF del 10 dic. 1941, in vigore dal 1° lug. 1942 (RU 58 303; FF 1940 149).
-[^698]: RS 631.0
-[^699]: Nuovo testo giusta l’all. n. 2 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^700]: Introdotte dalla LF del 18 dic. 1936, in vigore dal 1° lug. 1937 (RU 53 189; FF 1931 539, 1932 201).
-[^701]: RS 210
-[^702]: Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393; FF 1958 266).
-[^703]: Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393; FF 1958 266).
-[^704]: Questo art. ha ora un nuovo testo.
-[^705]: Questo art. ha ora un nuovo testo.
-[^706]: Abrogato dall’all. n. 2 della LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
-[^707]: Privo d’oggetto.
-[^708]: RU 27 377
-[^709]: [RU 34 249, 35 396, 36 599 933. CS 2 193 in fine, disp. fin. cap. II tit. XXXIV n. 4]
-[^710]: [RU 51 779, 53 459, 57 1595, 58 978, 62 1105, 63 1348]
-[^711]: Abrogato dall’all. n. I lett. c della LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
-[^712]: Le mod. possono essere consultate alla RU 53 189.
-[^713]: RS 952.0
-[^714]: Le mod. possono essere consultate alla RU 53 189.
-[^715]: [RU 5 577, 11 490; CS 2 770 art. 103 cpv. 1. CS 2 3 tit. fin. art. 60 cpv. 2]
-[^716]: Questo capo è stato messo in vigore nel testo del 1° apr. 1949. Per il testo originario vedi RU 53 189.
-[^717]: Introdotte dal n. III della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
-[^718]: RS 210
-[^719]: Vedi qui avanti.
-[^720]: Le mod. possono essere consultate alla RU 1992 733.
-[^721]: Introdotte dal n. II della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 822).
-[^722]: Le mod. possono essere consultate alla RU 1949 I 822.
-[^723]: [RU 34 249, 35 396, 36 599 933]
+[^622]: Nuovo testo giusta il n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^623]: Introdotto dall’all. n. 3 della L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^624]: Nuovo testo giusta il n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^625]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^626]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^627]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^628]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^629]: RS 210
+[^630]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^631]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^632]: Nuovo testo giusta l’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^633]: Abrogato dall’all. n. 5 della LF del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^634]: Nuovo testo giusta il n. II 2 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^635]: Nuovo testo giusta l’all. n. II 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal 1° mag. 2004 (RU 2004 1985; FF 2002 5413).
+[^636]: Nel testo tedesco, questo art. ha due capoversi. Il contenuto del secondo abbraccia il disposto incominciante con la locuzione «anche prima della scadenza…».
+[^637]: Nuovo testo giusta dall’all. n. 5 della LF del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^638]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
+[^639]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
+[^640]: RU 54 774
+[^641]: Nuovo testo giusta l’all. n. II 2 della L sulla Banca nazionale del 3 ott. 2003, in vigore dal 1° mag. 2004 (RU 2004 1985; FF 2002 5413).
+[^642]: RS 952.0
+[^643]: RS 952.0
+[^644]: Nei termini legali di diritto federale e in quelli stabiliti in virtù dello stesso, il sabato è ora parificato a un giorno festivo riconosciuto ufficialmente (art. 1 della LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sabato – RS 173.110.3).
+[^645]: Nuova denominazione giusta il n. II cpv. 2 della LF del 21 dic. 1966 che modifica quella sul servizio delle poste (RU 1967 1567, disp. fin. mod. 21 dic. 1966; FF 1966 I 811).
+[^646]: RS 281.1
+[^647]: RS 281.1
+[^648]: Nuovo testo giusta il n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^649]: Introdotto dal n. I 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^650]: Abrogato dall’all. n. 1 della L del 15 giu. 2018 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4417; FF 2015 7293).
+[^651]: Nuovo testo giusta il n. I della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 822 832). Vedi le disp. fin. di questo capo (cap. II tit. XXXIV), alla fine del presente Codice.
+[^652]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^653]: Nuovo testo giusta l’all. 1 n. II 5 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^654]: RS 281.1
+[^655]: Nuovo testo giusta il n. I 3 della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^656]: RS 281.1
+[^657]: RS 210
+[^658]: Le mod. possono essere consultate alla RU 27 377.
+[^659]: [CS 1 168; RU 1962 848 art. 11 cpv. 3. RU 1978 688 art. 89 lett. b]
+[^660]: Introdotte dal n. II della LF del 23 mar. 1962, in vigore dal 1° gen. 1963 (RU 1962 1085; FF 1962 593).
+[^661]: RS 281.1
+[^662]: La mod. può essere consultata alla RU 1962 1085.
+[^663]: [CS 2 935; RU 1970 308, 1978 2057. RU 1988 233 art. 28]
+[^664]: La mod. può essere consultata alla RU 1962 1085.
+[^665]: Questi art. sono ora abrogati.
+[^666]: Introdotte dal n. III della LF del 16 dic. 2005 (Diritto della società a garanzia limitata; adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008 (RU 2007 4791; FF 2002 2841, 2004 3545).
+[^667]: RU 53 189
+[^668]: RU 53 189
+[^669]: RU 2011 5863; FF 2008 1321
+[^670]: RU 2012 6679; FF 2008 1321
+[^671]: RS 210
+[^672]: RU 2015 1389; FF 2014 563
+[^673]: RS 210
+[^674]: RU 2016 1507; FF 2014 8039
+[^675]: RS 210
+[^676]: RU 2020 957; FF 2015 2849.
+[^677]: RS 210
+[^678]: RU 2019 3161; FF 2019 275
+[^679]: RS 210
+[^680]: Introdotte dal n. I della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2021 (RU 2020 4005; FF 2017 325).
+[^681]: Entrano in vigore in un secondo tempo (RU 2020 4005; FF 2017 325).
+[^682]: Entrano in vigore in un secondo tempo (RU 2020 4005; FF 2017 325).
+[^683]: Introdotte dal n. II della LF del 15 dic. 1989, in vigore dal 1° lug. 1990 (RU 1990 802; FF 1985 I 1202).
+[^684]: [RU 1972 1703, 1977 1269, 1982 1234, 1987 1189]
+[^685]: RS 221.213.2
+[^686]: Le mod. possono essere consultate alla RU 1990 802.
+[^687]: Introdotte dal n. II della LF del 25 giu. 1971, in vigore dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
+[^688]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
+[^689]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
+[^690]: La mod. può essere consultata alla RU 1971 1461; FF 1968 II 177.
+[^691]: La mod. può essere consultata alla RU 1971 1461; FF 1968 II 177.
+[^692]: Le mod. possono essere consultate alla RU 1971 1461; FF 1968 II 177.
+[^693]: [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1977 2249 n. I 611, 1978 1837 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114, 1990 1091, 1991 362 n. II 412, 1992 288 all. n. 37, 1995 511. RU 1995 1328 all. n. 1]
+[^694]: RS 821.41
+[^695]: [CS 8 223; RU 1951 1273 art. 14 cpv. 2, 1966 57 art. 68. RU 1983 108 art. 21 n. 3]
+[^696]: [CS 2 763; RU 1966 57 art. 69]
+[^697]: [RU 1949 II 1117]
+[^698]: [RU 1953 1133, 1962 1191 art. 14, 1967 760, 1968 95, 1974 763, 1975 1204, 1977 2249 I 921 942 931, 1979 2060, 1982 1676 all. n. 6, 1988 640, 1989 504 art. 33 lett. c, 1991 362 II 51 857 all. n. 25 2611, 1992 1986 art. 36 cpv. 1 1860 art. 75 n. 5, 1993 1410 art. 92 n. 4 1571 2080 all. n. 11, 1994 28, 1995 1469 art. 59 n. 3 1837 3517 I 2, 1996 2588 all. n. 2, 1997 1187 1190, 1998 1822 art. 15. RU 1988 3033 all. lett. c]
+[^699]: RS 843.1. Ora: LF sulle indennità di perdita di guadagno per chi presta servizio e in caso di maternità.
+[^700]: RS 221.215.311
+[^701]: [RU 1962 1131, 1964 486 art. 22 cpv. 2 lett. b, 1968 83 981 art. 35, 1969 319 n. III, 1971 751, 1978 50 266 484, 1985 1649, 1990 1882 app. n. 7, 1992 288 all. n. 22, 1993 3043 all. n. 3. RU 1994 2626 art. 71].
+[^702]: [RU 1965 321, 1968 89, 1972 1885, 1975 1078 n. III; RU 1977 2249 n. I 331. RU 1979 1687 art. 75]
+[^703]: Questo art. ha ora un nuovo testo.
+[^704]: RS 822.11
+[^705]: 1° gen. 1972.
+[^706]: Nuovo testo giusta il n. I della LF del 25 giu. 1976, in vigore dal 1° gen. 1977 (RU 1976 1972; FF 1976 I 1245).
+[^707]: Introdotte dal n. II della LF del 4 feb. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 815).
+[^708]: La mod. può essere consultata alla RU 1949 I 815.
+[^709]: Introdotte dal n. II della LF del 10 dic. 1941, in vigore dal 1° lug. 1942 (RU 58 303; FF 1940 149).
+[^710]: RS 631.0
+[^711]: Nuovo testo giusta l’all. n. 2 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^712]: Introdotte dalla LF del 18 dic. 1936, in vigore dal 1° lug. 1937 (RU 53 189; FF 1931 539, 1932 201).
+[^713]: RS 210
+[^714]: Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393; FF 1958 266).
+[^715]: Ora: di previdenza (LF del 21 mar. 1958 – RU 1958 393; FF 1958 266).
+[^716]: Questo art. ha ora un nuovo testo.
+[^717]: Questo art. ha ora un nuovo testo.
+[^718]: Abrogato dall’all. n. 2 della LF del 3 ott. 2003 sulla fusione, con effetto dal 1° lug. 2004 (RU 2004 2617; FF 2000 3765).
+[^719]: Privo d’oggetto.
+[^720]: RU 27 377
+[^721]: [RU 34 249, 35 396, 36 599 933. CS 2 193 in fine, disp. fin. cap. II tit. XXXIV n. 4]
+[^722]: [RU 51 779, 53 459, 57 1595, 58 978, 62 1105, 63 1348]
+[^723]: Abrogato dall’all. n. I lett. c della LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
+[^724]: Le mod. possono essere consultate alla RU 53 189.
+[^725]: RS 952.0
+[^726]: Le mod. possono essere consultate alla RU 53 189.
+[^727]: [RU 5 577, 11 490; CS 2 770 art. 103 cpv. 1. CS 2 3 tit. fin. art. 60 cpv. 2]
+[^728]: Questo capo è stato messo in vigore nel testo del 1° apr. 1949. Per il testo originario vedi RU 53 189.
+[^729]: Introdotte dal n. III della LF del 4 ott. 1991, in vigore dal 1° lug. 1992 (RU 1992 733; FF 1983 II 713).
+[^730]: RS 210
+[^731]: Vedi qui avanti.
+[^732]: Le mod. possono essere consultate alla RU 1992 733.
+[^733]: Introdotte dal n. II della LF del 1° apr. 1949, in vigore dal 1° gen. 1950 (RU 1949 I 822).
+[^734]: Le mod. possono essere consultate alla RU 1949 I 822.
+[^735]: [RU 34 249, 35 396, 36 599 933]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations)"
 short: "CO"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20210101/en/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20210101-en-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20210201/en/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20210201-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on the Amendment of the Swiss Civil Code
 
 (Part Five: The Code of Obligations)
 
-of 30 March 1911 (Status as of 1 January 2021)
+of 30 March 1911 (Status as of 1 February 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -4178,6 +4178,8 @@ After having given birth, a female employee is entitled to maternity leave of at
 
 ##### 5. Paternity leave
 
+##### 4. Paternity leave
+
 ###### Art. 329g[^133]
 
 <sup>1</sup> An employee who is legally the father at the time of the birth of a child or who becomes the legal father within the following six months is entitled to paternity leave of two weeks.
@@ -8038,9 +8040,9 @@ The share capital must amount to at least 100,000 francs.
 
 ###### Art. 622
 
-<sup>1</sup> The shares may be either registered or bearer shares. Shares issued as uncertificated securities in accordance with the Uncertificated Securities Act of 3 October 2008[^281] are either registered or bearer shares.[^282]
+<sup>1</sup> The shares may be either registered or bearer shares. They may be issued in the form of negotiable securities. The articles of association may stipulate that they may be issued as uncertificated or ledger-based securities in accordance with Article 973*c* or 973*d*, or as intermediated securities in accordance with the Intermediated Securities Act (FISA) of 3 October 2008[^281].[^282]
 
-<sup>1bis</sup> Bearer shares are only permitted if the company has equity securities listed on a stock exchange or the bearer shares are organised as intermediated securities in accordance with the Intermediated Securities Act of 3 October 2008 and deposited with a custodian in Switzerland designated by the company or entered in the main register.[^283]
+<sup>1bis</sup> Bearer shares are permitted only if the company has equity securities listed on a stock exchange or if the bearer shares are organised as intermediated securities in accordance with the FISA and are deposited with a custodian in Switzerland designated by the company or entered in the main register.[^283]
 
 <sup>2</sup> Shares of both types may exist at the same time in a ratio fixed by the articles of association.
 
@@ -13271,7 +13273,7 @@ The special provisions governing negotiable securities, such as bills of exchang
 
 ###### Art. 973a[^625]
 
-G. Collective custody, global certificate and uncertificated securities
+G. Collective custody, global certificate and uncertificated securities[^626]
 
 <sup>1</sup> A bailee has the power to hold fungible negotiable securities from two or more bailors together in safe custody unless a bailor expressly requests that his securities be held separately.
 
@@ -13281,23 +13283,122 @@ G. Collective custody, global certificate and uncertificated securities
 
 ##### II. Global certificate
 
-###### Art. 973b[^626]
+###### Art. 973b[^627]
 
 <sup>1</sup> The obligor may issue global certificates or to replace two or more fungible negotiable securities entrusted to a single bailee with a global certificate, provided the conditions for issue or the articles of association of the company provide therefor or the bailors have consented thereto.
 
 <sup>2</sup> The global certificate is a negotiable security in the same form as the individual rights that it represents. It is jointly owned by the participant bailors, in proportion to their shares. The status and rights of the joint owners in relation to the global certificate are governed by Article 973*a* paragraph 2 *mutatis mutandis*.
 
-##### III. Uncertificated securities
+##### III. Uncertificated securities[^628]
 
-###### Art. 973c[^627]
+###### Art. 973c[^629]
 
-<sup>1</sup> The obligor may issue rights with the same function as negotiable securities (uncertificated securities) or replace fungible negotiable securities or global certificates that have been entrusted to a single bailee with uncertificated securities provided the conditions for issue or the articles of association of the company provide therefor or the bailors have consented thereto.
+<sup>1</sup> The obligor may issue uncertificated securities or replace fungible negotiable securities or global certificates that have been entrusted to a single bailee with uncertificated securities provided the conditions for issue or the articles of association provide therefor or the bailors have consented thereto.[^630]
 
 <sup>2</sup> The obligor shall keep a book on the uncertificated securities that he has issued in which details of the number and denomination of the uncertificated securities issued and of the creditors are recorded. The book is not open for public inspection.
 
 <sup>3</sup> The uncertificated securities are created on entry in the book and continue to exist only in accordance with such entry.
 
 <sup>4</sup> The transfer of uncertificated securities requires a written declaration of assignment. Their pledging is governed by the provisions on the pledging of claims.
+
+##### I. Establishment
+
+###### Art. 973d[^631]
+
+H. Ledger-based securities
+
+<sup>1</sup>
+
+A ledger-based security is a right which, in accordance with an agreement between the parties:
+
+- 1. is registered in a securities ledger in accordance with paragraph 2; and
+- 2. may be exercised and transferred to others only via this securities ledger.
+
+<sup>2</sup>
+
+The securities ledger must meet the following requirements:
+
+- 1. It uses technological processes to give the creditors, but not the obligor, power of disposal over their rights.
+- 2. Its integrity is secured through adequate technical and organisational measures, such as joint management by several independent participants, to protect it from unauthorised modification.
+- 3. The content of the rights, the functioning of the ledger and the registration agreement are recorded in the ledger or in linked accompanying data.
+- 4. Creditors can view relevant information and ledger entries, and check the integrity of the ledger contents relating to themselves without intervention by a third party.
+
+<sup>3</sup> The obligor must ensure that the securities ledger is organised in accordance with its intended purpose. In particular, it must be ensured that the ledger operates in accordance with the registration agreement at all times.
+
+##### II. Effects
+
+###### Art. 973e[^632]
+
+<sup>1</sup> The obligor under a ledger-based security is entitled and obliged to render performance only to the creditor indicated in the securities ledger and subject to appropriate modification of the ledger.
+
+<sup>2</sup> By rendering the performance due at maturity to the creditor indicated in the securities ledger, the obligor is released from the obligation even if the indicated creditor is not the actual creditor, unless the obligor is guilty of malice or gross negligence.
+
+<sup>3</sup> When acquiring a ledger-based security in a securities ledger from the creditor indicated therein, the acquirer is protected even if the seller was not entitled to dispose of the ledger-based security, unless the acquirer acted in bad faith or with gross negligence.
+
+<sup>4</sup>
+
+The obligor may raise against a claim deriving from a ledger-based security only those objections which:
+
+- 1. are aimed at contesting the validity of the registration or derive from the securities ledger itself or its accompanying data;
+- 2. he or she is personally entitled to raise against the current creditor of the ledger-based security; or
+- 3. are based on the direct relations between the obligor and a former creditor of the ledger-based security, if the current creditor intentionally acted to the detriment of the obligor when acquiring the ledger-based security.
+
+##### III. Transfer
+
+###### Art. 973f[^633]
+
+<sup>1</sup> <sup>The transfer of the ledger-based security is subject to the provisions of the registration agreement.</sup>
+
+<sup>2</sup>
+
+If the creditor of a ledger-based security is declared bankrupt, if his or her property is distrained or if a debt restructuring moratorium is authorised, the creditor's decisions regarding ledger-based securities are legally binding and effective against third parties, provided that they:
+
+- 1. were made beforehand;
+- 2. have become irrevocable under the rules of the securities ledger or another trading facility; and
+- 3. were actually recorded in the securities ledger within 24 hours.
+
+<sup>3</sup> When a bona fide acquirer of a certificated security and a bona fide acquirer of the ledger-based security have a conflicting claim to the same right, the former takes precedence over the latter.
+
+##### IV. Collateral
+
+###### Art. 973g[^634]
+
+<sup>1</sup>
+
+Collateral may be posted even without the transfer of the ledger-based security, if:
+
+- 1. the collateral is visible in the securities ledger; and
+- 2. it is ensured that only the collateral recipient can dispose of the ledger-based security in the event of default.
+
+<sup>2</sup>
+
+In other respects:
+
+- 1. the special lien on ledger-based securities is governed by the provisions on special liens that apply to certificated securities (Arts. 895–898 of the CC[^635]);
+- 2. the pledging of ledger-based securities is governed by the provisions on liens on debts and other rights as applicable for certificated securities (Arts. 899–906 of the CC).
+
+##### V. Cancellation
+
+###### Art. 973h[^636]
+
+<sup>1</sup> The beneficiary of a ledger-based security may demand that the court cancel the security, provided that he or she furnishes credible evidence of his or her original power of disposal and of the loss thereof. Following cancellation of the instrument, the beneficiary may also exercise his or her right outside the ledger or, at his or her own expense, demand that the obligor allocate a new ledger-based security. In addition, Articles 982–86 apply mutatis mutandis to the procedure for and effect of cancellation.
+
+<sup>2</sup> The parties may make provision for a simplified form of cancellation consisting in a reduction of the number of public calls for presentation or a curtailment of the time limits.
+
+##### VI. Information and liability
+
+###### Art. 973i[^637]
+
+<sup>1</sup>
+
+The obligor under a ledger-based security or a right that is offered as such must inform each acquirer of:
+
+- 1. the content of the ledger-based security;
+- 2. the mode of operation of the securities ledger and the measures taken in accordance with Article 973*d* paragraphs 2 and 3 to protect the operation and integrity of the ledger.
+
+<sup>2</sup> The obligor is liable for damage to the acquirer arising out of information that is inaccurate, misleading or in breach of statutory requirements, unless the obligor can prove that he or she acted with due diligence.
+
+<sup>3</sup> Agreements which limit or exclude this liability are void.
 
 ### Section Two: Registered Securities
 
@@ -13365,13 +13466,13 @@ Where the obligor under the registered security has reserved the right to render
 
 ##### I. In general
 
-##### 1. Application<sup>[^628]</sup>
+##### 1. Application<sup>[^638]</sup>
 
 ###### Art. 981
 
 <sup>1</sup> Bearer securities, such as shares, bonds, dividend rights certificates, coupon sheets, subscription warrants for coupon sheets, but not individual coupons, are cancelled by the court at the request of the beneficiary.
 
-<sup>2</sup> ...[^629]
+<sup>2</sup> ...[^639]
 
 <sup>3</sup> The applicant must satisfy the court that he possessed and lost the instrument.
 
@@ -13435,7 +13536,7 @@ Banknotes and other bearer securities issued in large numbers and payable on sig
 
 #### D. Mortgage certificates
 
-###### Art. 989[^630]
+###### Art. 989[^640]
 
 The special provisions governing mortgage certificates made out to the bearer are reserved.
 
@@ -13810,7 +13911,7 @@ on a specified date.
 
 <sup>1</sup> The holder of a bill of exchange payable on a specific date or a specified time after it was drawn or after sight must present the bill for payment on the payment date or one of the two subsequent working days.
 
-<sup>2</sup> Delivery of the bill to a clearing house recognised by the Swiss National Bank is equivalent to presentation for payment.[^631]
+<sup>2</sup> Delivery of the bill to a clearing house recognised by the Swiss National Bank is equivalent to presentation for payment.[^641]
 
 ##### 2. Right to receipt, part payment
 
@@ -13854,7 +13955,7 @@ Where the bill of exchange is not presented for payment within the time limit la
 
 ##### 1. Recourse of the holder
 
-###### Art. 1033[^632]
+###### Art. 1033[^642]
 
 <sup>1</sup> In the event of non-payment of a bill at maturity, the holder has right of recourse against the endorser, the drawer and the other parties liable on the bill.
 
@@ -14281,7 +14382,7 @@ The prescriptive period is interrupted by commencement of action on the bill, su
 
 ###### Art. 1072
 
-<sup>1</sup> A person who has lost a bill of exchange may request the court to prohibit the drawee from paying the bill.[^633]
+<sup>1</sup> A person who has lost a bill of exchange may request the court to prohibit the drawee from paying the bill.[^643]
 
 <sup>2</sup> In serving the attachment order, the court authorises the drawee to deposit the bill amount on the maturity date and designates the place where it is to be deposited.
 
@@ -14363,7 +14464,7 @@ Where the court is satisfied that the applicant was in possession of the bill of
 
 <sup>1</sup> Where the maturity date of a bill of exchange falls on a Sunday or a public holiday, payment may not be demanded until the following working day. Likewise, all other actions relating to the bill of exchange, and in particular presentation for acceptance and protest, may take place only on a working day.
 
-<sup>2</sup> Where the last day of a time limit within which such an action must be taken falls on a Sunday or a public holiday[^634], the time limit is extended to include the next working day. Holidays falling within the time limit are included when computing it.
+<sup>2</sup> Where the last day of a time limit within which such an action must be taken falls on a Sunday or a public holiday[^644], the time limit is extended to include the next working day. Holidays falling within the time limit are included when computing it.
 
 ##### b. Computing time limits
 
@@ -14710,7 +14811,7 @@ Where a cheque is payable at a place where the calendar is different from that o
 
 ###### Art. 1118
 
-Delivery of the cheque to a clearing house recognised by the Swiss National Bank is equivalent to presentation for payment.[^635]
+Delivery of the cheque to a clearing house recognised by the Swiss National Bank is equivalent to presentation for payment.[^645]
 
 ##### 5. Revocation
 
@@ -14800,7 +14901,7 @@ A drawee honouring a cheque transferred by endorsement is obliged to check that 
 
 <sup>1</sup> However, where the drawee has been declared insolvent or has suspended its payments or debt enforcement proceedings have been brought against it without success, the bearer of an account-payee-only cheque has the right to demand cash payment of the cheque by the drawee and has a right of recourse.
 
-<sup>2</sup> The same applies in the event that the bearer cannot obtain the account credit from the drawee as a result of measures taken pursuant to the Federal Act of 8 November 1934 on Banks and Savings Banks[^636].
+<sup>2</sup> The same applies in the event that the bearer cannot obtain the account credit from the drawee as a result of measures taken pursuant to the Federal Act of 8 November 1934 on Banks and Savings Banks[^646].
 
 ##### c. Bearer’s rights in the event of refusal of account credit or settlement
 
@@ -14879,7 +14980,7 @@ Cheques may be issued in several identical duplicates if they are not made out t
 
 ###### Art. 1135
 
-For the purposes of this Section, the term ‘banker’ is understood to mean any institution subject to the Federal Act of 8 November 1934[^637] on Banks and Savings Banks.
+For the purposes of this Section, the term ‘banker’ is understood to mean any institution subject to the Federal Act of 8 November 1934[^647] on Banks and Savings Banks.
 
 ##### 2. Setting time limits
 
@@ -14889,7 +14990,7 @@ For the purposes of this Section, the term ‘banker’ is understood to mean an
 
 <sup>1</sup> The presentation and protest of a cheque must take place on a working day.
 
-<sup>2</sup> Where the last day of a time limit within which an action in connection with the cheque must be taken, in particular presentation, protest or an equivalent declaration, falls on a Sunday or a public holiday[^638], the time limit is extended to include the next working day.
+<sup>2</sup> Where the last day of a time limit within which an action in connection with the cheque must be taken, in particular presentation, protest or an equivalent declaration, falls on a Sunday or a public holiday[^648], the time limit is extended to include the next working day.
 
 Holidays falling within the time limit are included when computing it.
 
@@ -15039,7 +15140,7 @@ Where a payment instruction is not designated as a bill of exchange in the text 
 
 ###### Art. 1150
 
-The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^639] governing the enforcement of bills of exchange do not apply to payment instructions to order.
+The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^649] governing the enforcement of bills of exchange do not apply to payment instructions to order.
 
 ##### II. Promise to pay to order
 
@@ -15049,7 +15150,7 @@ The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^639] 
 
 <sup>2</sup> However, the provisions governing payment for honour do not apply to promises to pay to order.
 
-<sup>3</sup> The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^640] governing the enforcement of bills of exchange do not apply to promises to pay to order.
+<sup>3</sup> The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^650] governing the enforcement of bills of exchange do not apply to promises to pay to order.
 
 #### C. Other endorsable securities
 
@@ -15065,6 +15166,8 @@ The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^639] 
 
 #### A. Requirements
 
+#### I. In general[^651]
+
 ###### Art. 1153
 
 Documents of title to goods issued by a warehouse keeper or carrier as negotiable securities must bear:
@@ -15077,6 +15180,14 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 - 6. any special agreements between the parties concerning the handling of the goods;
 - 7. the number of duplicates of the document of title to goods;
 - 8. the persons with power of disposal, with indication of names or to order or as bearer.
+
+##### II. Equivalent instruments in security ledgers
+
+###### Art. 1153a[^652]
+
+<sup>1</sup> The parties may issue documents of title to goods in the form of ledger-based securities. Articles 1154 and 1155 apply mutatis mutandis.
+
+<sup>2</sup> The issuer's signature is not required if the instrument can be unambiguously attributed to him or her in another manner. The further content of the instrument, including any charges, must be recorded in the securities ledger itself or in the associated accompanying data.
 
 #### B. The warrant
 
@@ -15098,9 +15209,9 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 ### Section One: ...
 
-###### Art. 1156[^641]
+###### Art. 1156[^653]
 
-### Section Two:[^642] Community of Bond Creditors
+### Section Two:[^654] Community of Bond Creditors
 
 #### A. Requirements
 
@@ -15198,9 +15309,9 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 <sup>2</sup> The borrower is obliged to convene it within 20 days if so requested by bond creditors together holding at least one-twentieth of the bond capital in circulation or by the bond representative in writing with an indication of the purpose of and reasons for the meeting.
 
-<sup>3</sup> In the event that the borrower fails to comply with such request, the court may authorise the applicant to convene a creditors’ meeting of his own accord. The court at the current or last seat of the debtor in Switzerland has mandatory jurisdiction.[^643]
+<sup>3</sup> In the event that the borrower fails to comply with such request, the court may authorise the applicant to convene a creditors’ meeting of his own accord. The court at the current or last seat of the debtor in Switzerland has mandatory jurisdiction.[^655]
 
-<sup>4</sup> If the debtor has or had only a branch office in Switzerland, the court at the location of this branch office has mandatory jurisdiction.[^644]
+<sup>4</sup> If the debtor has or had only a branch office in Switzerland, the court at the location of this branch office has mandatory jurisdiction.[^656]
 
 ##### 2. Moratorium
 
@@ -15208,7 +15319,7 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 <sup>1</sup> From the date on which the invitation to the creditors’ meeting is duly published until the final outcome of the composition proceedings, all due claims of the bond creditors are subject to a stay of enforcement.
 
-<sup>2</sup> Such stay is not a suspension of payments within the meaning of the Debt Collection and Bankruptcy Act of 11 April 1889[^645]; the creditors may not apply for the commencement of insolvency proceedings without prior debt enforcement.
+<sup>2</sup> Such stay is not a suspension of payments within the meaning of the Debt Collection and Bankruptcy Act of 11 April 1889[^657]; the creditors may not apply for the commencement of insolvency proceedings without prior debt enforcement.
 
 <sup>3</sup> For the duration of the stay, such prescriptive and forfeiture periods as can be interrupted by debt enforcement are suspended for the due claims of the bond creditors.
 
@@ -15304,7 +15415,7 @@ A majority of at least two-thirds of the bond capital in circulation is required
 
 ##### c. Statement and balance sheet
 
-###### Art. 1175[^646]
+###### Art. 1175[^658]
 
 An application to take the measures described in Article 1170 may be made by the borrower and considered by the creditors’ meeting only on the basis of status report drawn up as at the date of the creditors’ meeting or a balance sheet drawn up as at a date no more than six months prior to the meeting in accordance with standard practice and, where applicable, certified by the auditor as true and fair.
 
@@ -15389,7 +15500,7 @@ Any resolution within the meaning of Articles 1180 and 1181 which contravenes th
 
 ###### Art. 1184
 
-<sup>1</sup> In composition proceedings, subject to the provisions governing bonds secured by a charge, no special resolution is made by the bond creditors on their position towards the composition agreement, and their consent is governed exclusively by the provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^647].
+<sup>1</sup> In composition proceedings, subject to the provisions governing bonds secured by a charge, no special resolution is made by the bond creditors on their position towards the composition agreement, and their consent is governed exclusively by the provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^659].
 
 <sup>2</sup> The provisions governing the community of creditors apply to creditors holding bonds secured by a charge, to the extent that any restriction of their creditors’ rights is to be imposed above and beyond the effects of the composition proceedings.
 
@@ -15415,33 +15526,33 @@ Any resolution within the meaning of Articles 1180 and 1181 which contravenes th
 
 # Transitional Provisions to the Federal Act of 30 March 1911
 
-I. The Final Title of the Civil Code[^648] is amended as follows:
+I. The Final Title of the Civil Code[^660] is amended as follows:
 
-...[^649]
+...[^661]
 
 II. This Act enters into force on 1 January 1912.
 
-The Federal Council is charged with making arrangements to publicise this Code on the basis of the provisions of the Federal Act of 17 June 1874[^650] on Referendums on Federal Acts and Federal Council Decrees.
+The Federal Council is charged with making arrangements to publicise this Code on the basis of the provisions of the Federal Act of 17 June 1874[^662] on Referendums on Federal Acts and Federal Council Decrees.
 
-# Final Provisions to the Amendment of 23 March 1962[^651]
+# Final Provisions to the Amendment of 23 March 1962[^663]
 
 ## A. Preferential payments on bankruptcy
 
 ###### Art. 1
 
-...[^652]
+...[^664]
 
 ## B. Unfair competition
 
 ###### Art. 2
 
-...[^653]
+...[^665]
 
 ## C. Transitional law
 
 ###### Art. 3
 
-<sup>1</sup> Articles 226*f*, 226*g*, 226*h*, 226*i* and 226*k*[^654] also apply to hire purchase agreements entered into prior to the commencement of this Act.
+<sup>1</sup> Articles 226*f*, 226*g*, 226*h*, 226*i* and 226*k*[^666] also apply to hire purchase agreements entered into prior to the commencement of this Act.
 
 <sup>2</sup> Only Article 226*k* applies to advance payment agreements entered into prior to the commencement of this Act. These agreements must however be adapted to the provisions of the Article 227*b* within one year, failing which they lapse and the purchaser must be paid his entire credit balance with all the interest and benefits credited to him.
 
@@ -15451,7 +15562,7 @@ The Federal Council is charged with making arrangements to publicise this Code o
 
 The Federal Council determines the date on which this Act enters into force.
 
-# Transitional Provisions to the Amendment of 16 December 2005[^655]
+# Transitional Provisions to the Amendment of 16 December 2005[^667]
 
 ## A. General rule
 
@@ -15479,7 +15590,7 @@ The Federal Council determines the date on which this Act enters into force.
 
 <sup>1</sup> Where in limited liability companies that are entered in the commercial register when this Act comes into force, allocations have not been made corresponding to the issue price of all capital contributions, these allocations must be made within two years.
 
-<sup>2</sup> Until the full payment of the allocation to the level of the capital contributions, the company members are liable in accordance with Article 802 of the Code of Obligations in its version of 18 December 1936[^656].
+<sup>2</sup> Until the full payment of the allocation to the level of the capital contributions, the company members are liable in accordance with Article 802 of the Code of Obligations in its version of 18 December 1936[^668].
 
 ## D. Participation certificates and dividend rights certificates
 
@@ -15535,19 +15646,19 @@ If, before this Act comes into force, the share capital or the nominal capital i
 
 ###### Art. 11
 
-The exclusivity of business names that were entered in the commercial register before this Act comes into force is assessed in accordance with Article 951 of the Code of Obligations in its version of 18 December 1936[^657].
+The exclusivity of business names that were entered in the commercial register before this Act comes into force is assessed in accordance with Article 951 of the Code of Obligations in its version of 18 December 1936[^669].
 
-# Transitional Provision to the Amendment of 17 June 2011[^658]
+# Transitional Provision to the Amendment of 17 June 2011[^670]
 
 The provision in this amendment applies from the first financial year beginning on or after the date on which this amendment comes into force.
 
-# Transitional Provision to the Amendment of 23 December 2011[^659]
+# Transitional Provision to the Amendment of 23 December 2011[^671]
 
 ## A. General rule
 
 ###### Art. 1
 
-<sup>1</sup> The provisions of the Final Title of the Civil Code[^660] apply to this Code unless the following provisions provide otherwise.
+<sup>1</sup> The provisions of the Final Title of the Civil Code[^672] apply to this Code unless the following provisions provide otherwise.
 
 <sup>2</sup> The provisions of the Amendment of 23 December 2011 apply to existing undertakings from the date on which it comes into force.
 
@@ -15563,13 +15674,13 @@ The provision in this amendment applies from the first financial year beginning 
 
 <sup>4</sup> When applying the regulations on financial reporting for the first time, it is not required to specify the figures from previous years. When applying the regulations for the second time, only the figures from the previous year need be specified. If figures from previous financial years are specified, consistency of presentation and structure are not required. Reference must be made to this in the notes to the accounts.
 
-# Transitional Provisions to the Amendment of 12 December 2014[^661]
+# Transitional Provisions to the Amendment of 12 December 2014[^673]
 
 ## A. General rule
 
 ###### Art. 1
 
-<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^662] apply to this Code unless the following provisions provide otherwise.
+<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^674] apply to this Code unless the following provisions provide otherwise.
 
 <sup>2</sup> The provisions of the Amendment of 12 December 2014 apply to existing companies on coming into force.
 
@@ -15589,13 +15700,13 @@ The provision in this amendment applies from the first financial year beginning 
 
 <sup>2</sup> The deadline for the lapse of property rights (Art. 697*m* para. 3) in this case is six months after the Amendment of 12 December 2014 comes into force.
 
-# Transitional Provisions to the Amendment of 25 September 2015[^663]
+# Transitional Provisions to the Amendment of 25 September 2015[^675]
 
 ## A. General rule
 
 ###### Art. 1
 
-<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^664] apply to this Code unless the following provisions provide otherwise.
+<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^676] apply to this Code unless the following provisions provide otherwise.
 
 <sup>2</sup> The provisions of the Amendment of 25. September 2015 apply to existing legal entities on coming into force.
 
@@ -15611,13 +15722,13 @@ General and limited partnerships and partnerships limited by shares that are ent
 
 If the business name of a general or limited partnership or partnership limited by shares was entered in the commercial register before the Amendment of 25 September 2015 comes into force, its exclusivity is assessed in accordance with Article 946 of the current law and Article 951 of the previous law.
 
-# Transitional Provisions to the Amendment of <br>17 March 2017[^665]
+# Transitional Provisions to the Amendment of <br>17 March 2017[^677]
 
 ## A. General rules
 
 ###### Art. 1
 
-<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^666] apply to the Amendment of 17 March 2017, unless the following provisions provide otherwise.
+<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^678] apply to the Amendment of 17 March 2017, unless the following provisions provide otherwise.
 
 <sup>2</sup> The new law shall apply to existing legal entities on its coming into force.
 
@@ -15627,13 +15738,13 @@ If the business name of a general or limited partnership or partnership limited 
 
 Public institutions established before the new law comes into force and which primarily carry on a private gainful economic activity must be recorded in the commercial register within two years.
 
-# Transitional provisions to the Amendment of <br>21 June 2019[^667]
+# Transitional provisions to the Amendment of <br>21 June 2019[^679]
 
 ## A. General provisions
 
 ###### Art. 1
 
-<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^668] apply to this Code unless the following provisions provide otherwise.
+<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^680] apply to this Code unless the following provisions provide otherwise.
 
 <sup>2</sup> The provisions of the Amendment of 21 June 2019 apply on its commencement to existing companies.
 
@@ -15704,11 +15815,11 @@ Articles 4–8 apply to companies that have no equity securities listed on a sto
 
 <sup>2</sup> Shareholders whose shares have become null and void through no fault of their own and who can prove that they were shareholders on the date that the shares became null and void, may within ten years of this date claim compensation from the company. The compensation corresponds to the true value of the shares at the time of their conversion in accordance with Article 4. If the true value of the shares on pursuing the claim is lower than that at the time of their conversion, the company need only pay the lower value. Compensation is excluded if the company does not have the required freely disposable shareholders’ equity.
 
-# Transitional Provision to the Amendment of 19 June 2020[^669]
+# Transitional Provision to the Amendment of 19 June 2020[^681]
 
 ## A.–C. ...
 
-###### Art. 1–3[^670]
+###### Art. 1–3[^682]
 
 ## D. Gender representation
 
@@ -15720,7 +15831,7 @@ Articles 4–8 apply to companies that have no equity securities listed on a sto
 
 ## E. und F. ...
 
-###### Art. 5 und 6[^671]
+###### Art. 5 und 6[^683]
 
 ## G. Transparency in raw material companies
 
@@ -15728,15 +15839,15 @@ Articles 4–8 apply to companies that have no equity securities listed on a sto
 
 Articles 964*a*–964*e* apply for the first time to the financial year that begins one year after the new law comes into force.
 
-# Final Provisions on Title Eight and Title Eight<sup>bis</sup>[^672]
+# Final Provisions on Title Eight and Title Eight<sup>bis</sup>[^684]
 
 ###### Art. 1
 
-The Federal Decree of 30 June 1972[^673] on Measures against Abuses in Tenancy Law is repealed.
+The Federal Decree of 30 June 1972[^685] on Measures against Abuses in Tenancy Law is repealed.
 
 ###### Art. 2–4
 
-...[^674]
+...[^686]
 
 ###### Art. 5
 
@@ -15750,37 +15861,37 @@ The Federal Decree of 30 June 1972[^673] on Measures against Abuses in Tenancy L
 
 <sup>2</sup> The Federal Council determines the commencement date.
 
-# Final and Transitional Provisions on Title X[^675]
+# Final and Transitional Provisions on Title X[^687]
 
 ## Amendment of the CO
 
 ###### Art. 1
 
-...[^676]
+...[^688]
 
 ## Amendment of the CC
 
 ###### Art. 2
 
-...[^677]
+...[^689]
 
 ## Amendment of the Insurance Contracts Act
 
 ###### Art. 3
 
-...[^678]
+...[^690]
 
 ## Amendment of the Agriculture Act
 
 ###### Art. 4
 
-...[^679]
+...[^691]
 
 ## Amendment of the Employment Act
 
 ###### Art. 5
 
-...[^680]
+...[^692]
 
 ## Repeal of federal law provisions
 
@@ -15789,17 +15900,17 @@ The Federal Decree of 30 June 1972[^673] on Measures against Abuses in Tenancy L
 The following provisions are repealed on the commencement of this Act:
 
 - 1. Article 159 and 463 of the Code of Obligations,
-- 2. Article 130 of the Federal Act of 13 June 1911[^681] on Health and Accident Insurance,
-- 3. Article 20 to 26, 28, 29 and 69 paragraphs 2 and 5 of the Federal Act of 18 June 1914[^682] on Factory Employment,
-- 4. Article 4, 8 paragraphs 1, 2 and 5, 9 and 19 of the Federal Act of 12 December 1940[^683] on Homeworking,
-- 5. the Federal Act of 13 June 1941[^684] on Employment Terms for Commercial Travellers,
-- 6. the Federal Act of 1 April 1949[^685] on Restrictions on the Termination of Employment Contracts while on Military Service,
-- 7. Articles 96 and 97 of the Agriculture Act of 3 October 1951[^686],
-- 8. Article 32 of the Federal Act of 25 September 1952[^687] on the System of Compensation for Loss of Earnings for Persons on Military Service or Civil Protection Duty,
-- 9. Article 19 of the Federal Act of 28. September 1956[^688] on the Declaration of the General Application of Collective Employment Agreements,
-- 10. Article 49 of the Civil Defence Act[^689],
-- 11. Art. 20 paragraph 2 and 59 of the Federal Act of 20 September 1963[^690] on Vocational Education and Training,
-- 12. Art. 64[^691] and 72 paragraph 2 letter *a* of the Employment Act of 13 March 1964[^692].
+- 2. Article 130 of the Federal Act of 13 June 1911[^693] on Health and Accident Insurance,
+- 3. Article 20 to 26, 28, 29 and 69 paragraphs 2 and 5 of the Federal Act of 18 June 1914[^694] on Factory Employment,
+- 4. Article 4, 8 paragraphs 1, 2 and 5, 9 and 19 of the Federal Act of 12 December 1940[^695] on Homeworking,
+- 5. the Federal Act of 13 June 1941[^696] on Employment Terms for Commercial Travellers,
+- 6. the Federal Act of 1 April 1949[^697] on Restrictions on the Termination of Employment Contracts while on Military Service,
+- 7. Articles 96 and 97 of the Agriculture Act of 3 October 1951[^698],
+- 8. Article 32 of the Federal Act of 25 September 1952[^699] on the System of Compensation for Loss of Earnings for Persons on Military Service or Civil Protection Duty,
+- 9. Article 19 of the Federal Act of 28. September 1956[^700] on the Declaration of the General Application of Collective Employment Agreements,
+- 10. Article 49 of the Civil Defence Act[^701],
+- 11. Art. 20 paragraph 2 and 59 of the Federal Act of 20 September 1963[^702] on Vocational Education and Training,
+- 12. Art. 64[^703] and 72 paragraph 2 letter *a* of the Employment Act of 13 March 1964[^704].
 
 ## Amendment of legal relations governed by the old law
 
@@ -15807,7 +15918,7 @@ The following provisions are repealed on the commencement of this Act:
 
 Contracts of employment in existence when this Act comes into force (individual contracts of employment, standard employment contracts and collective employment contracts) must be amended in accordance with the provisions hereof within one year; on expiry of this time limit, the provisions hereof apply to all contracts of employment.
 
-<sup>2</sup> Occupational benefits schemes in existence when this Act comes into force[^693] must amend their articles of association or regulations by 1 January 1977 at the latest taking account of the formal requirements of Articles 331 *a*, 331 *b* and 331*c* applicable to the amendment; from 1 January 1977, these provisions apply to all occupational benefits schemes.[^694]
+<sup>2</sup> Occupational benefits schemes in existence when this Act comes into force[^705] must amend their articles of association or regulations by 1 January 1977 at the latest taking account of the formal requirements of Articles 331 *a*, 331 *b* and 331*c* applicable to the amendment; from 1 January 1977, these provisions apply to all occupational benefits schemes.[^706]
 
 ## Commencement of the Act
 
@@ -15815,7 +15926,7 @@ Contracts of employment in existence when this Act comes into force (individual 
 
 The Federal Council shall determine the commencement date of this Act.
 
-# Final Provisions on the Fourth Section of Title XIII.[^695]
+# Final Provisions on the Fourth Section of Title XIII.[^707]
 
 ## A. Transitional law
 
@@ -15831,7 +15942,7 @@ The Federal Council shall determine the commencement date of this Act.
 
 ###### Art. 2
 
-...[^696]
+...[^708]
 
 ## C. Entry into force
 
@@ -15839,7 +15950,7 @@ The Federal Council shall determine the commencement date of this Act.
 
 The Federal Council determines the commencement date of this Act.
 
-# Transitional provisions on Title XX[^697]
+# Transitional provisions on Title XX[^709]
 
 <sup>1</sup> The provisions of the new law apply to all contracts of surety entered into after this Act comes into force.
 
@@ -15852,17 +15963,17 @@ The Federal Council determines the commencement date of this Act.
 - 5. Article 505 paragraph 2 applies only to bankruptcy proceedings commenced at least three months after this Act comes into force, and to debt restructuring moratoriums approved at least three months after this Act comes into force.
 - 6. The time limit mentioned in Article 509 paragraph 3 begins to run for contracts of surety under the old law when this Act comes into force.
 
-<sup>3</sup> Articles 77–80 of the Customs Act of 18 March 2005[^698] are reserved.[^699]
+<sup>3</sup> Articles 77–80 of the Customs Act of 18 March 2005[^710] are reserved.[^711]
 
 <sup>4</sup> The Federal Council determines the commencement date of this Act.
 
-# Final and Transitional Provisions on Titles XXIV‑XXXIII[^700]
+# Final and Transitional Provisions on Titles XXIV‑XXXIII[^712]
 
 ## A. Scope of application of the Final Title
 
 ###### Art. 1
 
-The provisions of the Final Title of the Civil Code[^701] also apply to this Act.
+The provisions of the Final Title of the Civil Code[^713] also apply to this Act.
 
 ## B. Adaptation of existing companies to the new law
 
@@ -15882,9 +15993,9 @@ The provisions of the Final Title of the Civil Code[^701] also apply to this Act
 
 ###### Art. 3
 
-Where companies limited by shares, partnerships limited by shares and cooperatives have prior to the entry into force of this Act clearly provided funds to establish and support welfare schemes for employees and for members, they must adapt these schemes within five years to the provisions of Articles 673[^702] and 862[^703].
+Where companies limited by shares, partnerships limited by shares and cooperatives have prior to the entry into force of this Act clearly provided funds to establish and support welfare schemes for employees and for members, they must adapt these schemes within five years to the provisions of Articles 673[^714] and 862[^715].
 
-###### Art. 4[^704]
+###### Art. 4[^716]
 
 ## C. Balance sheet provisions
 
@@ -15898,7 +16009,7 @@ Where companies limited by shares, partnerships limited by shares and cooperativ
 
 ### II. ...
 
-###### Art. 6[^705]
+###### Art. 6[^717]
 
 ## D. Conditions for liability of members
 
@@ -15906,7 +16017,7 @@ Where companies limited by shares, partnerships limited by shares and cooperativ
 
 <sup>1</sup> The rights of creditors existing when this Act comes into force are not adversely affected by changes to the provisions of this law relating to the conditions for liability of members.
 
-<sup>2</sup> Cooperatives, whose members are personally liable for the obligations of the cooperative only by virtue of Article 689 of the previous Code of Obligations[^706], remain subject to the provisions of the previous law for five years.
+<sup>2</sup> Cooperatives, whose members are personally liable for the obligations of the cooperative only by virtue of Article 689 of the previous Code of Obligations[^718], remain subject to the provisions of the previous law for five years.
 
 <sup>3</sup> During this period, resolutions on the full or partial exclusion of personal liability or an express finding of liability may be passed in the general meeting by an absolute majority of the votes cast. Article 889 paragraph 2 on departure does not apply.
 
@@ -15955,17 +16066,17 @@ Bills of exchange and cheques issued before this Act comes into force are govern
 
 ###### Art. 13
 
-The Ordinance of 20 February 1918[^707] relating to the community of bond creditors and the provisions of the supplementary Federal Council Decrees[^708] continue to apply to the cases to which they applied previously.
+The Ordinance of 20 February 1918[^719] relating to the community of bond creditors and the provisions of the supplementary Federal Council Decrees[^720] continue to apply to the cases to which they applied previously.
 
 ## H. ...
 
-###### Art. 14[^709]
+###### Art. 14[^721]
 
 ## J. Amendment of the Debt Collection and Bankruptcy Act
 
 ###### Art. 15
 
-...[^710]
+...[^722]
 
 ## K. Relationship to the Banking Act
 
@@ -15973,19 +16084,19 @@ The Ordinance of 20 February 1918[^707] relating to the community of bond credit
 
 ###### Art. 16
 
-The provisions of the Banking Act of 8 November 1934[^711] are reserved.
+The provisions of the Banking Act of 8 November 1934[^723] are reserved.
 
 ### II. Amendment of individual provisions
 
 ###### Art. 17
 
-...[^712]
+...[^724]
 
 ## L. Repeal of federal private law
 
 ###### Art. 18
 
-On the entry into force of this Act, the federal private law provisions that are inconsistent herewith, and in particular, the Third Division of the Code of Obligations entitled "Commercial Enterprises, Securities and Business Names" (Federal Act of 14 June 1881[^713] on the Code of Obligations, Art. 552–715 and 720–880) are repealed.
+On the entry into force of this Act, the federal private law provisions that are inconsistent herewith, and in particular, the Third Division of the Code of Obligations entitled "Commercial Enterprises, Securities and Business Names" (Federal Act of 14 June 1881[^725] on the Code of Obligations, Art. 552–715 and 720–880) are repealed.
 
 ## M. Commencement of this Act
 
@@ -15993,17 +16104,17 @@ On the entry into force of this Act, the federal private law provisions that are
 
 <sup>1</sup> This Act comes into force on 1 July 1937.
 
-<sup>2</sup> Excepted from the foregoing is the Section on the community of bond creditors (Art. 1157–1182), the commencement date for which will be determined by the Federal Council.[^714]
+<sup>2</sup> Excepted from the foregoing is the Section on the community of bond creditors (Art. 1157–1182), the commencement date for which will be determined by the Federal Council.[^726]
 
 <sup>3</sup> The Federal Council is responsible for the implementation of this Act.
 
-# Final Provisions to the XXVI Title[^715]
+# Final Provisions to the XXVI Title[^727]
 
 ## A. Final Title of the Civil Code
 
 ###### Art. 1
 
-The Final Title of the Civil Code[^716] applies to this Act.
+The Final Title of the Civil Code[^728] applies to this Act.
 
 ## B. Amendment in accordance with the new law
 
@@ -16039,7 +16150,7 @@ Further to Article 685*d* paragraph 1, the company may, on the basis of a provis
 
 ###### Art. 5
 
-Companies that retain shares with preferential voting rights with a nominal value of under ten francs, in application of Article 10 of the Final and Transitional provisions of the Federal Act of 18 December 1936[^717] on the Revision of Titles 24–33 of the Code of Obligations, as well as companies, where the nominal value the larger shares is more than ten times the nominal value of the smaller shares are not required to amend their articles of association in accordance with Article 693 paragraph 2 second sentence. However, they are not permitted to issue any new shares whose nominal value is more than ten times that of the smaller shares or less than ten per cent of the nominal value of the larger shares.
+Companies that retain shares with preferential voting rights with a nominal value of under ten francs, in application of Article 10 of the Final and Transitional provisions of the Federal Act of 18 December 1936[^729] on the Revision of Titles 24–33 of the Code of Obligations, as well as companies, where the nominal value the larger shares is more than ten times the nominal value of the smaller shares are not required to amend their articles of association in accordance with Article 693 paragraph 2 second sentence. However, they are not permitted to issue any new shares whose nominal value is more than ten times that of the smaller shares or less than ten per cent of the nominal value of the larger shares.
 
 #### 4. Qualified majorities
 
@@ -16051,7 +16162,7 @@ Where a company has adopted provisions in its articles of association governing 
 
 ###### Art. 7
 
-...[^718]
+...[^730]
 
 ## D. Referendum
 
@@ -16065,15 +16176,15 @@ This Act is subject to an optional referendum.
 
 The Federal Council determines the commencement date.
 
-# Final Provisions on the Second Section of Title XXXIV[^719]
+# Final Provisions on the Second Section of Title XXXIV[^731]
 
-- 1. ...[^720]
-- 2. ...[^721]
+- 1. ...[^732]
+- 2. ...[^733]
 - 3. The resolutions of the community of creditors passed under the previous law remain valid under the new law.
 - For resolutions passed after this Act comes into force, the provisions of the new law apply.
 - However, if a borrower has already been granted facilitations under the previous law by resolutions of the community of creditors that are equivalent or correspond to those provided for in Article 1170, appropriate account must be taken thereof in the application of this provision.
 - In all other respects, the Final and Transitional Provisions of the Federal Act of 18 December 1936 on the Revision of Titles XXIV–XXXIII of the Code of Obligations apply.
-- 4. On commencement of this Act, contradictory provisions, and in particular the Ordinance of the Federal Council of 20 February 1918[^722] on the Community of Bond Creditors, are repealed.
+- 4. On commencement of this Act, contradictory provisions, and in particular the Ordinance of the Federal Council of 20 February 1918[^734] on the Community of Bond Creditors, are repealed.
 - 5. The Federal Council determines the commencement date of this Act.
 
 [^1]: BBl 1905 II 1, 1909 III 747, 1911 I 695
@@ -16357,8 +16468,8 @@ The Federal Council determines the commencement date.
 [^279]: Term in accordance with No II 1 of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). This amendment has been taken into account throughout the Code.
 [^280]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745)
 [^281]: SR 957.1
-[^282]: Amended by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^283]: Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^282]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^283]: Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes (AS 2019 3161; BBl 2019 279). Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233)
 [^284]: Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
 [^285]: Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
 [^286]: Amended by No I of the FA of 15 Dec. 2000, in force since 1 May 2001 (AS 2001 1047; BBl 2000 4337 No 2.2.1 5501).
@@ -16701,100 +16812,112 @@ The Federal Council determines the commencement date.
 [^623]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2021 (AS 2020 4005; BBl 2017 399). See also Art. 7 of the Transitional Provision to this Amendment at the end of the text.
 [^624]: Amended by the Federal Act of 18 Dec. 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions to Title XXIV–XXXIII, at the end of this Code.
 [^625]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^626]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^626]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
 [^627]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^628]: Amended by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, in force since 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^629]: Repealed by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^630]: Amended by No II 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^631]: Amended by Annex No II 2 of the National Bank Act of 3 Oct. 2003, in force since 1 May 2004 (AS 2004 1985; BBl 2002 6097).
-[^632]: This Art. consists of a single paragraph in the French and Italian texts.
-[^633]: Amended by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, in force since 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^634]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; SR 173.110.3).
-[^635]: Amended by Annex No II 2 of the National Bank Act of 3 Oct. 2003, in force since 1 May 2004 (AS 2004 1985; BBl 2002 6097).
-[^636]: SR 952.0
-[^637]: SR 952.0
-[^638]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; SR 173.110.3).
-[^639]: SR 281.1
-[^640]: SR 281.1
-[^641]: Repealed by Annex No 1 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^642]: Amended by No I of the FA of 1. April 1949, in force since 1 Jan. 1950 (AS 1949 I 791 801; BBl 1947 III 869). See also the Final Provisions of the second Sec. of Title XXXIV, at the end of this Code.
-[^643]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^644]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^645]: SR 281.1
-[^646]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^647]: SR 281.1
-[^648]: SR 210. The amendment below is inserted in the said enactment.
-[^649]: The amendments may be consulted under AS 27 317.
-[^650]: [BS 1 173; AS 1962 789 Art. 11 para. 3, 1978 712 Art. 89 No b]
-[^651]: Inserted by No II of the FA of 23. March 1962, in force since 1 Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
-[^652]: The amendments may be consulted under AS 1962 1047.
-[^653]: The amendments may be consulted under AS 1962 1047.
-[^654]: These Art. have now been repealed.
-[^655]: Inserted by No III of the FA of 16. Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^656]: AS 53 185
-[^657]: AS 53 185
-[^658]: AS 2011 5863; BBl 2008 1589
-[^659]: AS 2012 6679; BBl 2008 1589
-[^660]: SR 210
-[^661]: AS 2015 1389; BBl 2014 605
-[^662]: SR 210
-[^663]: AS 2016 1507; BBl 2014 9305
-[^664]: SR 210
-[^665]: AS 2020 957; BBl 2015 3617
-[^666]: SR 210
-[^667]: AS 2019 3161; BBl 2019 279
-[^668]: SR 210
-[^669]: AS 2020 4005; BBl 2017 399
-[^670]: Come into force at a later date (AS 2020 4005; BBl 2017 399).
-[^671]: Come into force at a later date (AS 2020 4005; BBl 2017 399).
-[^672]: Inserted by No II of the FA of 15 Dec. 1989, in force since 1 July 1990 (AS 1990 802; BBl 1985 I 1389).
-[^673]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
-[^674]: The amendments may be consulted under AS 1990 802.
-[^675]: Inserted by No II of the FA of 25. June 1971, in force since 1 Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^676]: The amendments may be consulted under AS 1971 1465.
-[^677]: The amendments may be consulted under AS 1971 1465.
-[^678]: The amendments may be consulted under AS 1971 1465.
-[^679]: The amendments may be consulted under AS 1971 1465.
-[^680]: The amendments may be consulted under AS 1971 1465.
-[^681]: [BS 8 281; AS 1959 858, 1964 965 No I–III, 1968 64, 1977 2249 No I 611, 1978 1836 Annex No 4, 1982 196 1676 Annex No 1 2184 Art. 114, 1990 1091, 1991 362 No II 412, 1992 288 Annex No 37 2350, 1995 511. AS 1995 1328 Annex No 1]
-[^682]: SR 821.41
-[^683]: [BS 8 229; AS 1951 1231 Art. 14 para. 2, 1966 57 Art. 68. AS 1983 108 Art. 21 No 3]
-[^684]: [BS 2 776; AS 1966 57 Art. 69]
-[^685]: [AS 1949 II 1293]
-[^686]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 No I 921 942 931, 1979 2058, 1982 1676 Annex No 6, 1988 640, 1989 504 Art. 33 No c, 1991 362 No II 51 857 Annex No 25 2611, 1992 1860 Art. 75 No 5 1986 Art. 36 para. 1, 1993 1410 Art. 92 No 4 1571 2080 Annex No 11, 1994 28, 1995 1469 Art. 59 No 3 1837 3517 No I 2, 1996 2588 Annex No 2 2783, 1997 1187 1190, 1998 1822. AS 1998 3033 Annex No c]
-[^687]: SR 834.1. Now: Federal Act on Compensation for Loss of Earnings for Persons on Military Service or Maternity Leave (Loss of Earnings Compensation Act, LECA).
-[^688]: SR 221.215.311
-[^689]: [AS 1962 1089, 1964 487 Art. 22 para. 2 No b,1968 1025 Art. 35, 1969 310 No III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 Annex No 7, 1992 288 Annex No 22, 1993 2043 Annex No 3, 1994 2626 Art. 71]
-[^690]: [AS 1965 321 428, 1968 86, 1972 1681, 1975 1078 No III, 1977 2249 No I 331. AS 1979 1687 Art. 75]
-[^691]: This Art. has now been repealed.
-[^692]: SR 822.11
-[^693]: 1 Jan. 1972
-[^694]: Amended by No I of the FA of 25. June 1976, in force since 1 Jan. 1977 (AS 1976 1972 1974; BBl 1976 I 1269).
-[^695]: Inserted by No II of the FA of 4 Feb. 1949, in force since 1 Jan. 1950 (AS 1949 I 802; BBl 1947 III 661).
-[^696]: The amendments may be consulted under AS 1949 I 802.
-[^697]: Inserted by No II of the FA of 10 Dec. 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841).
-[^698]: SR 631.0
-[^699]: Amended by Annex No 2 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
-[^700]: Inserted by the Federal Act of 18 Dec. 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217).
-[^701]: SR 210
-[^702]: This Art. has now been reworded.
-[^703]: This Art. has now been reworded.
-[^704]: Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^705]: Art. no longer relevant.
-[^706]: AS 27 317
-[^707]: [AS 34 231, 35 297, 36 623 893]
-[^708]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
-[^709]: Repealed by No I No c of the Annex to the IPLA of 18 Dec. 1987, with effect from 1 Jan. 1989 (AS 1988 1776; BBl 1983 I 263).
-[^710]: The amendments may be consulted under AS 53 185.
-[^711]: SR 952.0
-[^712]: The amendments may be consulted under AS 53 185.
-[^713]: [AS 5 635, 11 490; BS 2 784 Art. 103 para. 1. BS 2 3 Final Title Art. 60 para. 2]
-[^714]: This section was brought into force in the version contained in the Federal Act of 1 April 1949. For the original version of the text, see AS 53 185.
-[^715]: Inserted by No III of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^716]: SR 210
-[^717]: See above.
-[^718]: The amendments may be consulted under AS 1992 733.
-[^719]: Inserted by No II of the FA of 1. April 1949, in force since 1 Jan. 1950 (AS 1949 I 791; BBl 1947 III 869).
-[^720]: The amendments may be consulted under AS 1949 I 791.
-[^721]: The amendments may be consulted under AS 1949 I 791.
-[^722]: [AS 34 231, 35 297, 36 623 893]
+[^628]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^629]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^630]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^631]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^632]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^633]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^634]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^635]: SR 210
+[^636]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^637]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^638]: Amended by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, in force since 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^639]: Repealed by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^640]: Amended by No II 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^641]: Amended by Annex No II 2 of the National Bank Act of 3 Oct. 2003, in force since 1 May 2004 (AS 2004 1985; BBl 2002 6097).
+[^642]: This Art. consists of a single paragraph in the French and Italian texts.
+[^643]: Amended by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, in force since 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^644]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; SR 173.110.3).
+[^645]: Amended by Annex No II 2 of the National Bank Act of 3 Oct. 2003, in force since 1 May 2004 (AS 2004 1985; BBl 2002 6097).
+[^646]: SR 952.0
+[^647]: SR 952.0
+[^648]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; SR 173.110.3).
+[^649]: SR 281.1
+[^650]: SR 281.1
+[^651]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^652]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^653]: Repealed by Annex No 1 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^654]: Amended by No I of the FA of 1. April 1949, in force since 1 Jan. 1950 (AS 1949 I 791 801; BBl 1947 III 869). See also the Final Provisions of the second Sec. of Title XXXIV, at the end of this Code.
+[^655]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^656]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^657]: SR 281.1
+[^658]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^659]: SR 281.1
+[^660]: SR 210. The amendment below is inserted in the said enactment.
+[^661]: The amendments may be consulted under AS 27 317.
+[^662]: [BS 1 173; AS 1962 789 Art. 11 para. 3, 1978 712 Art. 89 No b]
+[^663]: Inserted by No II of the FA of 23. March 1962, in force since 1 Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
+[^664]: The amendments may be consulted under AS 1962 1047.
+[^665]: The amendments may be consulted under AS 1962 1047.
+[^666]: These Art. have now been repealed.
+[^667]: Inserted by No III of the FA of 16. Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^668]: AS 53 185
+[^669]: AS 53 185
+[^670]: AS 2011 5863; BBl 2008 1589
+[^671]: AS 2012 6679; BBl 2008 1589
+[^672]: SR 210
+[^673]: AS 2015 1389; BBl 2014 605
+[^674]: SR 210
+[^675]: AS 2016 1507; BBl 2014 9305
+[^676]: SR 210
+[^677]: AS 2020 957; BBl 2015 3617
+[^678]: SR 210
+[^679]: AS 2019 3161; BBl 2019 279
+[^680]: SR 210
+[^681]: AS 2020 4005; BBl 2017 399
+[^682]: Come into force at a later date (AS 2020 4005; BBl 2017 399).
+[^683]: Come into force at a later date (AS 2020 4005; BBl 2017 399).
+[^684]: Inserted by No II of the FA of 15 Dec. 1989, in force since 1 July 1990 (AS 1990 802; BBl 1985 I 1389).
+[^685]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
+[^686]: The amendments may be consulted under AS 1990 802.
+[^687]: Inserted by No II of the FA of 25. June 1971, in force since 1 Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^688]: The amendments may be consulted under AS 1971 1465.
+[^689]: The amendments may be consulted under AS 1971 1465.
+[^690]: The amendments may be consulted under AS 1971 1465.
+[^691]: The amendments may be consulted under AS 1971 1465.
+[^692]: The amendments may be consulted under AS 1971 1465.
+[^693]: [BS 8 281; AS 1959 858, 1964 965 No I–III, 1968 64, 1977 2249 No I 611, 1978 1836 Annex No 4, 1982 196 1676 Annex No 1 2184 Art. 114, 1990 1091, 1991 362 No II 412, 1992 288 Annex No 37 2350, 1995 511. AS 1995 1328 Annex No 1]
+[^694]: SR 821.41
+[^695]: [BS 8 229; AS 1951 1231 Art. 14 para. 2, 1966 57 Art. 68. AS 1983 108 Art. 21 No 3]
+[^696]: [BS 2 776; AS 1966 57 Art. 69]
+[^697]: [AS 1949 II 1293]
+[^698]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 No I 921 942 931, 1979 2058, 1982 1676 Annex No 6, 1988 640, 1989 504 Art. 33 No c, 1991 362 No II 51 857 Annex No 25 2611, 1992 1860 Art. 75 No 5 1986 Art. 36 para. 1, 1993 1410 Art. 92 No 4 1571 2080 Annex No 11, 1994 28, 1995 1469 Art. 59 No 3 1837 3517 No I 2, 1996 2588 Annex No 2 2783, 1997 1187 1190, 1998 1822. AS 1998 3033 Annex No c]
+[^699]: SR 834.1. Now: Federal Act on Compensation for Loss of Earnings for Persons on Military Service or Maternity Leave (Loss of Earnings Compensation Act, LECA).
+[^700]: SR 221.215.311
+[^701]: [AS 1962 1089, 1964 487 Art. 22 para. 2 No b,1968 1025 Art. 35, 1969 310 No III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 Annex No 7, 1992 288 Annex No 22, 1993 2043 Annex No 3, 1994 2626 Art. 71]
+[^702]: [AS 1965 321 428, 1968 86, 1972 1681, 1975 1078 No III, 1977 2249 No I 331. AS 1979 1687 Art. 75]
+[^703]: This Art. has now been repealed.
+[^704]: SR 822.11
+[^705]: 1 Jan. 1972
+[^706]: Amended by No I of the FA of 25. June 1976, in force since 1 Jan. 1977 (AS 1976 1972 1974; BBl 1976 I 1269).
+[^707]: Inserted by No II of the FA of 4 Feb. 1949, in force since 1 Jan. 1950 (AS 1949 I 802; BBl 1947 III 661).
+[^708]: The amendments may be consulted under AS 1949 I 802.
+[^709]: Inserted by No II of the FA of 10 Dec. 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841).
+[^710]: SR 631.0
+[^711]: Amended by Annex No 2 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
+[^712]: Inserted by the Federal Act of 18 Dec. 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217).
+[^713]: SR 210
+[^714]: This Art. has now been reworded.
+[^715]: This Art. has now been reworded.
+[^716]: Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^717]: Art. no longer relevant.
+[^718]: AS 27 317
+[^719]: [AS 34 231, 35 297, 36 623 893]
+[^720]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
+[^721]: Repealed by No I No c of the Annex to the IPLA of 18 Dec. 1987, with effect from 1 Jan. 1989 (AS 1988 1776; BBl 1983 I 263).
+[^722]: The amendments may be consulted under AS 53 185.
+[^723]: SR 952.0
+[^724]: The amendments may be consulted under AS 53 185.
+[^725]: [AS 5 635, 11 490; BS 2 784 Art. 103 para. 1. BS 2 3 Final Title Art. 60 para. 2]
+[^726]: This section was brought into force in the version contained in the Federal Act of 1 April 1949. For the original version of the text, see AS 53 185.
+[^727]: Inserted by No III of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^728]: SR 210
+[^729]: See above.
+[^730]: The amendments may be consulted under AS 1992 733.
+[^731]: Inserted by No II of the FA of 1. April 1949, in force since 1 Jan. 1950 (AS 1949 I 791; BBl 1947 III 869).
+[^732]: The amendments may be consulted under AS 1949 I 791.
+[^733]: The amendments may be consulted under AS 1949 I 791.
+[^734]: [AS 34 231, 35 297, 36 623 893]
