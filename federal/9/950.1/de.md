@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/758"
 title: "Bundesgesetz vom 15. Juni 2018 über die Finanzdienstleistungen (Finanzdienstleistungsgesetz, FIDLEG)"
 short: "FIDLEG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2019-758-20200101-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2019-758-20210201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Finanzdienstleistungen
 
 (Finanzdienstleistungsgesetz, FIDLEG)
 
-vom 15. Juni 2018 (Stand am 1. Januar 2020)
+vom 15. Juni 2018 (Stand am 1. Februar 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -374,14 +374,14 @@ Kundenberaterinnen und ‑berater werden in das Beraterregister eingetragen, wen
 
 - a. die Anforderungen nach Artikel 6 erfüllen;
 - b. eine Berufshaftpflichtversicherung abgeschlossen haben oder dass gleichwertige finanzielle Sicherheiten bestehen; und
-- c. selbst als Finanzdienstleister oder der Finanzdienstleister, für den sie tätig sind, einer Ombudsstelle (Art. 74) angeschlossen sind.
+- c.[^15] selbst als Finanzdienstleister oder der Finanzdienstleister, für den sie tätig sind, einer Ombudsstelle (Art. 74) angeschlossen sind, sofern eine Anschlusspflicht (Art. 77) besteht.
 
 <sup>2</sup>
 
 Nicht ins Beraterregister eingetragen werden Kundenberaterinnen und ‑berater:
 
-- a. die nach den Artikeln 89–92 dieses Gesetzes oder nach Artikel 86 VAG[^15] strafrechtlich verurteilt oder wegen strafbarer Handlungen gegen das Vermögen nach den Artikeln 137–172<sup>ter</sup> des Strafgesetzbuches[^16] im Strafregister eingetragen sind; oder
-- b. gegen die für die einzutragende Tätigkeit ein Tätigkeitsverbot nach Artikel 33*a* FINMAG[^17] oder ein Berufsverbot nach Artikel 33 FINMAG vorliegt.
+- a. die nach den Artikeln 89–92 dieses Gesetzes oder nach Artikel 86 VAG[^16] strafrechtlich verurteilt oder wegen strafbarer Handlungen gegen das Vermögen nach den Artikeln 137–172<sup>ter</sup> des Strafgesetzbuches[^17] im Strafregister eingetragen sind; oder
+- b. gegen die für die einzutragende Tätigkeit ein Tätigkeitsverbot nach Artikel 33*a* FINMAG[^18] oder ein Berufsverbot nach Artikel 33 FINMAG vorliegt.
 
 <sup>3</sup> Sind die Kundenberaterinnen und ‑berater als Mitarbeiterinnen oder Mitarbeiter für einen Finanzdienstleister tätig, so kann die Voraussetzung nach Absatz 1 Buchstabe b durch diesen erfüllt werden.
 
@@ -432,11 +432,11 @@ Die zuständigen Aufsichtsbehörden melden der Registrierungsstelle, wenn sie:
 
 <sup>1</sup> Die Registrierungsstelle erhebt kostendeckende Gebühren für ihre Verfügungen und Dienstleistungen.
 
-<sup>2</sup> Der Bundesrat regelt die Gebühren. Die Regelung richtet sich nach Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^18].
+<sup>2</sup> Der Bundesrat regelt die Gebühren. Die Regelung richtet sich nach Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^19].
 
 ###### Art. 34 Verfahren
 
-Das Verfahren über den Registereintrag richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^19].
+Das Verfahren über den Registereintrag richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^20].
 
 # 3. Titel: Anbieten von Finanzinstrumenten
 
@@ -446,7 +446,7 @@ Das Verfahren über den Registereintrag richtet sich nach dem Verwaltungsverfahr
 
 ###### Art. 35 Pflicht zur Veröffentlichung eines Prospekts
 
-<sup>1</sup> Wer in der Schweiz ein öffentliches Angebot zum Erwerb von Effekten unterbreitet oder wer um Zulassung von Effekten zum Handel auf einem Handelsplatz nach Artikel 26 Buchstabe a des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^20] ersucht, hat vorgängig einen Prospekt zu veröffentlichen.
+<sup>1</sup> Wer in der Schweiz ein öffentliches Angebot zum Erwerb von Effekten unterbreitet oder wer um Zulassung von Effekten zum Handel auf einem Handelsplatz nach Artikel 26 Buchstabe a des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^21] ersucht, hat vorgängig einen Prospekt zu veröffentlichen.
 
 <sup>2</sup> Ist der Emittent der Effekten nicht am öffentlichen Angebot beteiligt, so treffen ihn keine Mitwirkungspflichten bei der Erstellung des Prospekts.
 
@@ -580,7 +580,7 @@ Besteht er aus mehreren Einzeldokumenten, so kann er aufgeteilt werden auf:
 
 ###### Art. 45 Basisprospekt
 
-<sup>1</sup> Der Prospekt kann namentlich bei Forderungspapieren, die in einem Angebotsprogramm oder dauernd oder wiederholt von Banken nach BankG[^21] oder Wertpapierhäusern nach dem FINIG[^22] ausgegeben werden, in Form eines Basisprospekts erstellt werden.
+<sup>1</sup> Der Prospekt kann namentlich bei Forderungspapieren, die in einem Angebotsprogramm oder dauernd oder wiederholt von Banken nach BankG[^22] oder Wertpapierhäusern nach dem FINIG[^23] ausgegeben werden, in Form eines Basisprospekts erstellt werden.
 
 <sup>2</sup> Der Basisprospekt enthält alle zum Zeitpunkt seiner Veröffentlichung vorliegenden Angaben zum Emittenten, zum Garantie- und Sicherheitengeber und zu den Effekten, nicht aber die endgültigen Bedingungen.
 
@@ -631,7 +631,7 @@ Er gestaltet die Erleichterungen einheitlich aus und richtet sich insbesondere n
 
 ###### Art. 48 Offene kollektive Kapitalanlagen
 
-<sup>1</sup> Für offene kollektive Kapitalanlagen nach dem 2. Titel des KAG[^23] erstellen die Fondsleitung (Art. 32 FINIG[^24]) und die Investmentgesellschaft mit variablem Kapital (SICAV) (Art. 13 Abs. 2 Bst. b KAG) einen Prospekt.
+<sup>1</sup> Für offene kollektive Kapitalanlagen nach dem 2. Titel des KAG[^24] erstellen die Fondsleitung (Art. 32 FINIG[^25]) und die Investmentgesellschaft mit variablem Kapital (SICAV) (Art. 13 Abs. 2 Bst. b KAG) einen Prospekt.
 
 <sup>2</sup> Der Prospekt enthält das Fondsreglement, sofern den interessierten Personen nicht mitgeteilt wird, wo dieses vor Vertragsabschluss oder vor der Zeichnung bezogen werden kann.
 
@@ -641,7 +641,7 @@ Er gestaltet die Erleichterungen einheitlich aus und richtet sich insbesondere n
 
 ###### Art. 49 Geschlossene kollektive Kapitalanlagen
 
-<sup>1</sup> Die Kommanditgesellschaft für kollektive Kapitalanlagen nach Artikel 98 KAG[^25] erstellt einen Prospekt.
+<sup>1</sup> Die Kommanditgesellschaft für kollektive Kapitalanlagen nach Artikel 98 KAG[^26] erstellt einen Prospekt.
 
 <sup>2</sup> Dieser enthält namentlich die im Gesellschaftsvertrag nach Artikel 102 Absatz 1 Buchstabe h KAG enthaltenen Angaben.
 
@@ -649,7 +649,7 @@ Er gestaltet die Erleichterungen einheitlich aus und richtet sich insbesondere n
 
 ###### Art. 50 Ausnahmen
 
-Die FINMA kann kollektive Kapitalanlagen nach dem KAG[^26] ganz oder teilweise von den Bestimmungen dieses Kapitels befreien, sofern sie ausschliesslich qualifizierten Anlegerinnen und Anlegern nach Artikel 10 Absätze 3 und 3<sup>ter</sup> KAG offenstehen und der Schutzzweck dieses Gesetzes dadurch nicht beeinträchtigt wird.
+Die FINMA kann kollektive Kapitalanlagen nach dem KAG[^27] ganz oder teilweise von den Bestimmungen dieses Kapitels befreien, sofern sie ausschliesslich qualifizierten Anlegerinnen und Anlegern nach Artikel 10 Absätze 3 und 3<sup>ter</sup> KAG offenstehen und der Schutzzweck dieses Gesetzes dadurch nicht beeinträchtigt wird.
 
 ### 5. Abschnitt: Prüfung des Prospekts
 
@@ -657,9 +657,9 @@ Die FINMA kann kollektive Kapitalanlagen nach dem KAG[^26] ganz oder teilweise v
 
 <sup>1</sup> Der Prospekt ist vor seiner Veröffentlichung der Prüfstelle zu unterbreiten. Diese prüft ihn auf Vollständigkeit, Kohärenz und Verständlichkeit hin.
 
-<sup>2</sup> Der Bundesrat kann Effekten bezeichnen, deren Prospekt erst nach der Veröffentlichung geprüft werden muss, wenn eine Bank nach dem BankG[^27] oder ein Wertpapierhaus nach dem FINIG[^28] bestätigt, dass zum Zeitpunkt der Veröffentlichung die wichtigsten Informationen über den Emittenten und die Effekte vorliegen.
+<sup>2</sup> Der Bundesrat kann Effekten bezeichnen, deren Prospekt erst nach der Veröffentlichung geprüft werden muss, wenn eine Bank nach dem BankG[^28] oder ein Wertpapierhaus nach dem FINIG[^29] bestätigt, dass zum Zeitpunkt der Veröffentlichung die wichtigsten Informationen über den Emittenten und die Effekte vorliegen.
 
-<sup>3</sup> Nicht geprüft werden müssen Prospekte kollektiver Kapitalanlagen. Vorbehalten bleibt die Genehmigungspflicht für Dokumentationen ausländischer kollektiver Kapitalanlagen nach den Artikeln 15 Absatz 1 Buchstabe e und 120 KAG[^29].
+<sup>3</sup> Nicht geprüft werden müssen Prospekte kollektiver Kapitalanlagen. Vorbehalten bleibt die Genehmigungspflicht für Dokumentationen ausländischer kollektiver Kapitalanlagen nach den Artikeln 15 Absatz 1 Buchstabe e und 120 KAG[^30].
 
 ###### Art. 52 Prüfstelle
 
@@ -675,7 +675,7 @@ Die FINMA kann kollektive Kapitalanlagen nach dem KAG[^26] ganz oder teilweise v
 
 ###### Art. 53 Verfahren und Fristen
 
-<sup>1</sup> Das Verfahren der Prüfstelle richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^30].
+<sup>1</sup> Das Verfahren der Prüfstelle richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^31].
 
 <sup>2</sup> Die Prüfstelle prüft die Prospekte unverzüglich bei deren Eingang.
 
@@ -704,7 +704,7 @@ Die Prüfstelle kann einen nach ausländischen Rechtsvorschriften erstellten Pro
 
 <sup>1</sup> Prospekte sind nach ihrer Genehmigung während zwölf Monaten für öffentliche Angebote oder Zulassungen zum Handel auf einem Handelsplatz von Effekten derselben Gattung und desselben Emittenten gültig.
 
-<sup>2</sup> Prospekte für Forderungspapiere, die von einer Bank nach dem BankG[^31] oder einem Wertpapierhaus nach dem FINIG[^32] in einem Angebotsprogramm ausgegeben werden, sind gültig, bis keines der betroffenen Forderungspapiere mehr dauernd oder wiederholt ausgegeben wird.
+<sup>2</sup> Prospekte für Forderungspapiere, die von einer Bank nach dem BankG[^32] oder einem Wertpapierhaus nach dem FINIG[^33] in einem Angebotsprogramm ausgegeben werden, sind gültig, bis keines der betroffenen Forderungspapiere mehr dauernd oder wiederholt ausgegeben wird.
 
 ###### Art. 56 Nachträge
 
@@ -722,7 +722,7 @@ Die Prüfstelle kann einen nach ausländischen Rechtsvorschriften erstellten Pro
 
 <sup>1</sup> Die Prüfstelle erhebt kostendeckende Gebühren für ihre Verfügungen und Dienstleistungen.
 
-<sup>2</sup> Der Bundesrat regelt die Gebühren. Die Regelung richtet sich nach Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^33].
+<sup>2</sup> Der Bundesrat regelt die Gebühren. Die Regelung richtet sich nach Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^34].
 
 ## 2. Kapitel: Basisinformationsblatt für Finanzinstrumente
 
@@ -856,9 +856,9 @@ Der Prospekt kann veröffentlicht werden:
 
 Strukturierte Produkte dürfen in der Schweiz oder von der Schweiz aus Privatkundinnen und -kunden ohne ein auf Dauer angelegtes Vermögensverwaltungs- oder Anlageberatungsverhältnis nur angeboten werden, wenn sie ausgegeben, garantiert oder gleichwertig gesichert werden von:
 
-- a. einer Bank nach dem BankG[^34];
-- b. einer Versicherung nach dem VAG[^35];
-- c. einem Wertpapierhaus nach dem FINIG[^36];
+- a. einer Bank nach dem BankG[^35];
+- b. einer Versicherung nach dem VAG[^36];
+- c. einem Wertpapierhaus nach dem FINIG[^37];
 - d. einem ausländischen Institut, das einer gleichwertigen prudenziellen Aufsicht untersteht.
 
 <sup>2</sup>
@@ -867,7 +867,7 @@ Die Ausgabe von strukturierten Produkten an Privatkundinnen und -kunden durch So
 
 - a.
   diese Produkte angeboten werden durch:
-  - 1. Finanzintermediäre nach dem BankG, dem FINIG und dem KAG[^37],
+  - 1. Finanzintermediäre nach dem BankG, dem FINIG und dem KAG[^38],
   - 2. Versicherungsunternehmen nach dem VAG,
   - 3. ein ausländisches Institut, das einer gleichwertigen Aufsicht untersteht; und
 - b. eine Sicherung gewährleistet ist, die den Anforderungen nach Absatz 1 entspricht.
@@ -878,7 +878,7 @@ Die Ausgabe von strukturierten Produkten an Privatkundinnen und -kunden durch So
 
 <sup>1</sup>
 
-Interne Sondervermögen vertraglicher Art zur kollektiven Verwaltung von Vermögen bestehender Kundinnen und Kunden dürfen von Banken nach dem BankG[^38] und Wertpapierhäusern nach dem FINIG[^39] nur gebildet werden, wenn diese folgende Voraussetzungen erfüllen:
+Interne Sondervermögen vertraglicher Art zur kollektiven Verwaltung von Vermögen bestehender Kundinnen und Kunden dürfen von Banken nach dem BankG[^39] und Wertpapierhäusern nach dem FINIG[^40] nur gebildet werden, wenn diese folgende Voraussetzungen erfüllen:
 
 - a. Sie beteiligen Kundinnen und Kunden ausschliesslich aufgrund eines auf Dauer angelegten Vermögensverwaltungs- oder Anlageberatungsverhältnisses am internen Sondervermögen.
 - b. Sie geben dafür keine Anteilscheine aus.
@@ -945,15 +945,15 @@ Ein Vermittlungsgesuch ist jederzeit zulässig, wenn:
 
 <sup>1</sup> Die Einreichung eines Vermittlungsgesuchs bei einer Ombudsstelle schliesst eine Zivilklage nicht aus und verhindert eine solche nicht.
 
-<sup>2</sup> Nach Durchführung eines Verfahrens vor einer Ombudsstelle kann die klagende Partei einseitig auf die Durchführung des Schlichtungsverfahrens nach der Zivilprozessordnung[^40] verzichten.
+<sup>2</sup> Nach Durchführung eines Verfahrens vor einer Ombudsstelle kann die klagende Partei einseitig auf die Durchführung des Schlichtungsverfahrens nach der Zivilprozessordnung[^41] verzichten.
 
 <sup>3</sup> Die Ombudsstelle beendet das Verfahren, sobald eine Schlichtungsbehörde, ein Gericht, ein Schiedsgericht oder eine Verwaltungsbehörde mit der Sache befasst ist.
 
 ## 2. Kapitel: Pflichten der Finanzdienstleister
 
-###### Art. 77 Anschlusspflicht
+###### Art. 77[^42] Anschlusspflicht
 
-Finanzdienstleister müssen sich spätestens mit Aufnahme ihrer Tätigkeit einer Ombudsstelle anschliessen.
+Finanzdienstleister, die nicht ausschliesslich gegenüber institutionellen oder professionellen Kunden nach Artikel 4 Absätze 3 und 4 Finanzdienstleistungen erbringen, müssen sich spätestens mit Aufnahme ihrer Tätigkeit einer Ombudsstelle anschliessen.
 
 ###### Art. 78 Teilnahmepflicht
 
@@ -1067,7 +1067,7 @@ Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
 ###### Art. 92 Ausnahmen
 
-Die Artikel 89–91 gelten nicht für nach Artikel 3 FINMAG[^41] Beaufsichtigte und für Personen, die für sie tätig sind.
+Die Artikel 89–91 gelten nicht für nach Artikel 3 FINMAG[^43] Beaufsichtigte und für Personen, die für sie tätig sind.
 
 # 8. Titel: Schlussbestimmungen
 
@@ -1102,9 +1102,9 @@ Die Vorschriften des 3. Titels dieses Gesetzes gelten nach Ablauf von zwei Jahre
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-<sup>3</sup> Dieses Gesetz tritt nur zusammen mit dem FINIG[^42] in Kraft.
+<sup>3</sup> Dieses Gesetz tritt nur zusammen mit dem FINIG[^44] in Kraft.
 
-Datum des Inkrafttretens: 1. Januar 2020[^43]
+Datum des Inkrafttretens: 1. Januar 2020[^45]
 
 Anhang
 
@@ -1114,7 +1114,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^44]
+...[^46]
 
 [^1]: SR 101
 [^2]: BBl 2015 8901
@@ -1130,33 +1130,35 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^12]: Weil es sich bei den institutionellen Kunden um juristische Personen handelt, wird statt der Paarform nur die männliche Form verwendet.
 [^13]: SR 956.1
 [^14]: SR 956.1
-[^15]: SR 961.01
-[^16]: SR 311.0
-[^17]: SR 956.1
-[^18]: SR 172.010
-[^19]: SR 172.021
-[^20]: SR 958.1
-[^21]: SR 952.0
-[^22]: SR 954.1
-[^23]: SR 951.31
-[^24]: SR 954.1
-[^25]: SR 951.31
+[^15]: Fassung gemäss Ziff. I 4 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^16]: SR 961.01
+[^17]: SR 311.0
+[^18]: SR 956.1
+[^19]: SR 172.010
+[^20]: SR 172.021
+[^21]: SR 958.1
+[^22]: SR 952.0
+[^23]: SR 954.1
+[^24]: SR 951.31
+[^25]: SR 954.1
 [^26]: SR 951.31
-[^27]: SR 952.0
-[^28]: SR 954.1
-[^29]: SR 951.31
-[^30]: SR 172.021
-[^31]: SR 952.0
-[^32]: SR 954.1
-[^33]: SR 172.010
-[^34]: SR 952.0
-[^35]: SR 961.01
-[^36]: SR 954.1
-[^37]: SR 951.31
-[^38]: SR 952.0
-[^39]: SR 954.1
-[^40]: SR 272
-[^41]: SR 956.1
-[^42]: SR 954.1
-[^43]: V vom 6. Nov. 2019 über die abschliessende Inkraftsetzung des Finanzinstitutsgesetzes (AS 2019 4631).
-[^44]: Die Änderungen können unter AS 2019 4417 konsultiert werden.
+[^27]: SR 951.31
+[^28]: SR 952.0
+[^29]: SR 954.1
+[^30]: SR 951.31
+[^31]: SR 172.021
+[^32]: SR 952.0
+[^33]: SR 954.1
+[^34]: SR 172.010
+[^35]: SR 952.0
+[^36]: SR 961.01
+[^37]: SR 954.1
+[^38]: SR 951.31
+[^39]: SR 952.0
+[^40]: SR 954.1
+[^41]: SR 272
+[^42]: Fassung gemäss Ziff. I 4 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^43]: SR 956.1
+[^44]: SR 954.1
+[^45]: V vom 6. Nov. 2019 über die abschliessende Inkraftsetzung des Finanzinstitutsgesetzes (AS 2019 4631).
+[^46]: Die Änderungen können unter AS 2019 4417 konsultiert werden.
