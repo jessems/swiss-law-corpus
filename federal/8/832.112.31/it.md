@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20210101-it-xml-2.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20210201/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20210201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle prestazioni dell’assicurazione obbligatoria<br>dell
 
 (Ordinanza sulle prestazioni, OPre)[^1]
 
-del 29 settembre 1995 (Stato 1° gennaio 2021)
+del 29 settembre 1995 (Stato 1° febbraio 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -627,10 +627,6 @@ L’assicurazione assume i costi delle cure dentarie attinenti alle malattie gra
   - 3. leucemie,
   - 4. sindromi mielodisplastiche (SMD),
   - 5. diatesi emorragiche.
-  - 6. sindrome pre-leucemica,
-  - 7. granulocitopenia cronica,
-  - 8. sindrome del «lazy-leucocyte»,
-  - 9. diatesi emorragiche;
 - b.
   malattie del metabolismo:
   - 1. acromegalia,
@@ -1321,7 +1317,7 @@ Allegato 4
 
 (art. 29)
 
-# Elenco dei medicamenti con tariffa
+# Elenco dei medicamenti con tariffa (EMT)
 
 [^1]: Nuovo testo giusta il n. I dellʼO del DFI del 7 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3670).
 [^2]: RS 832.102
