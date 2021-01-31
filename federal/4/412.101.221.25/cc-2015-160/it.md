@@ -4,8 +4,8 @@ sr: "412.101.221.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/160"
 title: "Ordinanza della SEFRI del 10 febbraio 2015 sulla formazione professionale di base Operatrice/Operatore in orologeria con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/160/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2015-160-20180101-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/160/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2015-160-20210201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Operatrice/Operatore in orologeria<br>con certificato federale di formazione pratica (CFP)
 
-del 10 febbraio 2015 (Stato 1° gennaio 2018)
+del 10 febbraio 2015 (Stato 1° febbraio 2021) (Stato 1° febbraio 2021)
 
 | 49208 | Operatrice/Operatore in orologeria CFP Uhrenarbeiterin EBA/Uhrenarbeiter EBA Opératrice en horlogerie AFP/opérateur en horlogerie AFP |
 |---|---|
@@ -22,7 +22,7 @@ La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
 visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:*[^4]*
+ordina:[^4]
 
 # Sezione 1: Oggetto, orientamenti, durata e forma
 
@@ -30,9 +30,9 @@ ordina:*[^4]*
 
 <sup>1</sup>
 
-Gli operatori in orologeria di livello CFP svolgono, in particolare, le seguenti attività e si contraddistinguono per le seguenti conoscenze, capacità e comportamenti:
+Gli operatori in orologeria di livello CFP svolgono in particolare le attività seguenti e si contraddistinguono per le conoscenze, capacità e attitudini sotto indicate:[^5]
 
-- a. nei laboratori di orologeria lavorano nei settori dell’assemblaggio di movimenti meccanici ed elettronici, dell’incassatura e della posa di quadranti e lancette e della regolazione;
+- a.[^6] nei laboratori di orologeria lavorano nei settori dell’assemblaggio di movimenti meccanici ed elettronici, dell’incassatura e della posa di quadranti e lancette, della regolazione e dell’assemblaggio di componenti dell’habillage;
 - b. eseguono le loro attività in maniera affidabile, rispettando le direttive dei responsabili d’officina e i processi aziendali. Gli operatori in orologeria sono in grado di lavorare in maniera autonoma, all’interno di gruppi di lavoro o isole di produzione.
 
 <sup>2</sup>
@@ -40,7 +40,8 @@ Gli operatori in orologeria di livello CFP svolgono, in particolare, le seguenti
 La formazione di operatore in orologeria di livello CFP prevede i seguenti orientamenti:
 
 - a. assemblaggio;
-- b. regolazione.
+- b. regolazione;
+- c.[^7] habillage.
 
 <sup>3</sup> L’orientamento viene definito dall’azienda di tirocinio prima dell’inizio della formazione professionale di base. Viene riportato nel contratto di tirocinio.
 
@@ -52,7 +53,7 @@ La formazione di operatore in orologeria di livello CFP prevede i seguenti orien
 
 ###### Art. 3 Formazione modulare
 
-<sup>1</sup> La formazione professionale di base di operatore in orologeria CFP può anche essere offerta sotto forma di moduli per adulti paralleli all’attività lavorativa.
+<sup>1</sup> La formazione professionale di base di operatore in orologeria CFP può anche essere offerta sotto forma di moduli per adulti.[^8]
 
 <sup>2</sup> Sono ammesse alla formazione modulare le persone che hanno almeno 20 anni compiuti all’inizio della formazione.
 
@@ -72,19 +73,20 @@ La formazione di operatore in orologeria di livello CFP prevede i seguenti orien
 
 <sup>1</sup>
 
-La formazione prevede, nei seguenti campi di competenze operative, le competenze operative qui elencate:
+La formazione prevede, nei campi di competenze operative sotto indicati, le competenze operative seguenti: [^9]
 
 - a.
   realizzazione di strumenti e attrezzi per lavori di orologeria:
-  - 1. eseguire lavorazioni manuali e meccaniche su strumenti e attrezzi personali,
+  - 1. eseguire lavorazioni manuali e meccaniche su strumenti e attrezzi personali;
 - b.
   assemblaggio di componenti:
   - 1. assemblare componenti di movimenti semplici meccanici, automatici e a calendario,
   - 2. eseguire misurazioni e controlli funzionali ed estetici,
-  - 3. assemblare i componenti dei movimenti elettronici,
+  - 3.[^10] assemblare componenti di movimenti,,
   - 4. realizzare operazioni di posa e incassatura,
   - 5. eseguire la regolazione tradizionale,
-  - 6. eseguire la regolazione e la rifinitura industriale;
+  - 6. eseguire la regolazione e la rifinitura industriale,
+  - 7.[^11] assemblare componenti dell’habillage;
 - c.
   rispetto degli standard di produzione:
   - 1. eseguire operazioni di autocontrollo durante il processo di produzione,
@@ -96,18 +98,19 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
   - 2. applicare le misure della sicurezza sul lavoro,
   - 3. applicare le misure per il rispetto dell’ambiente.
 
-<sup>2</sup> Le persone in formazione devono imperativamente acquisire le competenze operative elencate nei campi a, b punti 1–2 nonché c, d.
+<sup>2</sup> Le persone in formazione devono imperativamente acquisire le competenze operative di cui al capoverso 1 lettere a, b numeri 1–2 nonché d.[^12]
 
 <sup>3</sup>
 
-A seconda dell’orientamento scelto, le persone in formazione devono acquisire anche le seguenti competenze operative:
+In base all’orientamento scelto, le persone in formazione devono acquisire le seguenti competenze operative:
 
-- a. assemblaggio: competenze operative di cui al capoverso 1 lettera b numeri 3–4;
-- b. regolazione: competenze operative di cui al capoverso 1 lettera b numeri 5–6.
+- a. assemblaggio: competenze operative di cui al capoverso 1 lettera b numeri <br> 3–4;
+- b. regolazione: competenze operative di cui al capoverso 1 lettera b numeri 5–6;
+- c. habillage: competenze operative di cui al capoverso 1 lettera b numeri 4 e 7.[^13]
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
-###### Art. 6[^5]
+###### Art. 6[^14]
 
 <sup>1</sup> All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente, in particolare quelle relative alla comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi).
 
@@ -127,24 +130,24 @@ La formazione professionale pratica in azienda comprende in media 4 giorni alla 
 
 ###### Art. 8 Scuola professionale
 
-<sup>1</sup> L’insegnamento obbligatorio presso la scuola professionale comprende 720 lezioni. Dette lezioni sono suddivise secondo la tabella seguente:
+<sup>1</sup> <sup>1</sup> L’insegnamento obbligatorio presso la scuola professionale comprende 720 lezioni. Dette lezioni sono suddivise secondo la tabella seguente:
 
 | Insegnamento | 1° anno | 2° anno | Totale |
 |---|---|---|---|
-| a. Conoscenze professionali |  |  |  |
-| – realizzazione di strumenti e attrezzi per lavori di orologeria | [tab]70 | [tab]60 | [tab]130 |
-| – assemblaggio di componenti | [tab]110 | [tab]100 | [tab]210 |
-| *–**di cui: insegnamento dell’orientamento* | [tab]*(20)* | [tab]*(20)* | [tab] |
-| *–**di cui: applicazione delle norme relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente* | [tab]*(20)* | [tab] | [tab] |
-| – rispetto degli standard di produzione | [tab]20 | [tab]40 | [tab]60 |
-| Totale | 200 | 200 | 400 |
+| a. Conoscenze professionali | [tab] | [tab] | [tab] |
+| – Realizzazione di strumenti e attrezzi <br>per lavori di orologeria | [tab]60 | [tab]60 | [tab]120 |
+| – Assemblaggio di componenti | [tab]120 | [tab]100 | [tab]220 |
+| *–**compreso l’insegnamento specifico per l’orientamento* | [tab]*(20)* | [tab]*(20)* | [tab] |
+| *–*compresa l’applicazione delle norme relative alla <br>sicurezza sul lavoro e alla protezione della salute <br>*e dell’ambiente* | [tab]*(20)* | [tab] | [tab] |
+| – Rispetto degli standard di produzione | [tab]20 | [tab]40 | [tab]60 |
+| Totale conoscenze professionali | 200 | 200 | 400 |
 | b. Cultura generale | [tab]120 | [tab]120 | [tab]240 |
-| c. Sport | [tab]40 | [tab]40 | [tab]80 |
-| Totale delle lezioni | 360 | 360 | 720 |
+| c. Educazione fisica | [tab]40 | [tab]40 | [tab]80 |
+| Totale delle lezioni | 360 | 360 | 720. **[^15]** |
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^16] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
@@ -160,14 +163,16 @@ La formazione professionale pratica in azienda comprende in media 4 giorni alla 
 
 ###### Art. 10 Formazione modulare
 
-<sup>1</sup> Nell’ambito della formazione modulare le competenze operative di cui all’articolo 5 sono ripartite in base ai moduli e al numero di lezioni sottoelencati:
+<sup>1</sup> Nell’ambito della formazione modulare le competenze operative di cui all’articolo 5 sono ripartite in base ai moduli e ai periodi sottoelencati:
 
-| Moduli | Formazione <br>professionale pratica | Conoscenze professionali | Totale <br>lezioni |
+| Moduli | Formazione professionale pratica | Conoscenze professionali | Totale <br>periodi |
 |---|---|---|---|
-| 1. Modulo di base | 260 | 190 | 450 |
-| 2. Modulo assemblaggio | 220 | 105 | 325 |
-| 3. Modulo posa-incassatura | 205 | 75 | 280 |
-| Totale periodi di formazione | 685 | 370 | **1055** |
+| [tab]1. Modulo di base | [tab]260 | [tab]190 | [tab]450 |
+| [tab]2. Modulo assemblaggio o modulo habillage | [tab]220 | [tab]105 | [tab]325 |
+| [tab]3. Modulo posa-incassatura | [tab]205 | [tab]75 | [tab]280 |
+| [tab]**Totale periodi di formazione** | [tab]685 | [tab]370 | [tab]**1055**. [^17] |
+
+<sup>1bis</sup> Le persone in formazione devono scegliere tra il modulo assemblaggio e il modulo habillage.[^18]
 
 <sup>2</sup> La ripartizione delle competenze operative all’interno dei moduli è stabilita nel regolamento della formazione modulare del 19 dicembre 2014 emanato dalla *Convention patronale de l’industrie horlogère suisse*.
 
@@ -192,18 +197,18 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^7]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^19]
 
 # Sezione 6: Requisiti minimi per i formatori e numero massimo di persone in formazione in azienda
 
-###### Art. 12 Requisiti professionali minimi richiesti ai formatori
+###### Art. 12 Requisiti professionali richiesti ai formatori[^20]
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^21]
 
 - a. attestato federale di capacità di orologiaio qualificato con indirizzo professionale riparazione e attestato federale di capacità di orologiaio qualificato con indirizzo professionale industriale e almeno 3 anni di esperienza professionale nel campo d’insegnamento;
 - b. orologiaio pratico qualificato e almeno 3 anni di esperienza professionale nel campo d’insegnamento;
 - c. attestato federale di capacità di orologiaio AFC e di orologiaio di produzione AFC e almeno 3 anni di esperienza professionale nel campo d’insegnamento;
-- d. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo d’attività dell’operatore in orologeria CFP e almeno 5 anni di esperienza professionale nel campo d’insegnamento;
+- d.[^22] titolo equivalente all’orologiaio AFC o all’orologiaio di produzione AFC con le necessarie conoscenze professionali nel campo di attività dell’operatore in orologeria CFP e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - e. diploma di formazione professionale superiore in ambito pertinente e almeno 3 anni di esperienza professionale nel campo d’insegnamento.
 
 ###### Art. 13 Numero massimo di persone in formazione
@@ -267,24 +272,22 @@ Nelle procedure di qualificazione occorre dimostrare di aver acquisito le compet
 
 <sup>1</sup>
 
-Nella procedura di qualificazione con esame finale vengono esaminate, nel modo indicato, le competenze operative dei seguenti campi di qualificazione:
+Nella procedura di qualificazione con esame finale sono esaminate, nel modo sotto indicato, le competenze operative nei campi di qualificazione seguenti:
 
-- a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 8 ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali. Il campo di qualificazione comprende i campi di competenze operative sottoelencati:
+- a.
+  «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di otto ore; vale quanto segue:
+  - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base,
+  - 2. la persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione,
+  - 3. è ammessa la consultazione della documentazione dell’apprendimento e dei corsi interaziendali,
+  - 4. il campo di qualificazione comprende i campi di competenze operative e il colloquio professionale della durata di 20–30 minuti sottoelencati con le ponderazioni seguenti:
 
 | Voce | Campi di competenze operative | Ponderazione |
 |---|---|---|
-| 1. | Assemblaggio di componenti (campo b, punti 1 e 2) Applicazione delle norme relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente | 50 % |
-| 2. | Orientamento | 50 % |
+| 1. | Assemblaggio di componenti (campo b, punti 1 e 2) Rispetto degli standard di produzione Applicazione delle norme relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente | 40 % |
+| 2. | Competenze professionali in base all’orientamento | 40 % |
+| 3. | Colloquio professionale | 20 % |
 
-- b. «conoscenze professionali», della durata di 2 ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. Il campo di qualificazione «conoscenze professionali» comprende i campi di competenze operative e i tipi di esame sottoelencati con le seguenti ponderazioni:
-
-| Voce | Campi di competenze operative | Forma e durata dell’esame | Ponderazione |  |
-|---|---|---|---|---|
-|  |  | scritto | orale |  |
-| 1. | Realizzazione di strumenti e attrezzi per orologiai; | 60 min. |  | 40 % |
-| 2. | Assemblaggio di componenti; Rispetto degli standard di produzione Applicazione delle norme relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente | 30 min. | 30 min. | 60 % |
-
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^23] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.[^24]
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -303,13 +306,13 @@ Gli esami di fine modulo sono costituiti:
 - a. da un lavoro pratico sotto forma di lavoro pratico prestabilito;
 - b. da un esame scritto delle conoscenze professionali.
 
-<sup>5</sup> Gli esami di fine modulo sono organizzati nel modo seguente:
+<sup>5</sup> Sono organizzati come segue:
 
-| Modulo | Durata esame lavoro pratico | Durata esame conoscenze professionali |
+| Moduli | Durata esame lavoro <br>pratico | Durata esame conoscenze <br>professionali |
 |---|---|---|
-| 1. Modulo di base | 5 ore | 3 ore |
-| 2. Modulo assemblaggio | 6 ore | 2 ore |
-| 3. Modulo posa-incassatura | 4 ore | 1 ora |
+| 1. Modulo di base | 5 ore | 1 ora |
+| 2. Modulo assemblaggio o modulo habillage | 6 ore | 1 ora |
+| 3. Modulo posa-incassatura | 4 ore | 1 ora. [^25] |
 
 ###### Art. 22 Superamento, calcolo e ponderazione delle note della procedura di qualificazione con esame finale
 
@@ -324,10 +327,10 @@ La procedura di qualificazione con esame finale è superata se:
 
 <sup>3</sup>
 
-Per nota dei luoghi di formazione si intende la media arrotondata a un decimale delle note relative a:
+Per nota dei luoghi di formazione si intende la media arrotondata a un decimale delle note sottoelencate con la ponderazione seguente:
 
-- a. insegnamento professionale;
-- b. corsi interaziendali.
+- a. nota relativa all’insegnamento delle conoscenze professionali: 80 per cento;
+- b. nota relativa ai corsi interaziendali: 20 per cento.[^26]
 
 <sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle 4 note delle pagelle semestrali.
 
@@ -335,12 +338,11 @@ Per nota dei luoghi di formazione si intende la media arrotondata a un decimale 
 
 <sup>6</sup>
 
-Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente ponderazione:
+Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
 
-- a. lavoro pratico: 40 per cento;
-- b. conoscenze professionali 20 per cento;
-- c. cultura generale: 20 per cento;
-- d. nota dei luoghi di formazione: 20 per cento.
+- a. lavoro pratico: 50 per cento;
+- b. cultura generale: 20 per cento;
+- c. nota dei luoghi di formazione: 30 per cento.[^27]
 
 ###### Art. 23 Superamento, calcolo e ponderazione delle note della procedura di qualificazione della formazione modulare
 
@@ -364,14 +366,14 @@ La nota del modulo indica il risultato finale di ogni modulo; essa corrisponde a
 
 <sup>4</sup>
 
-La nota complessiva è data dalla media, arrotondata a un decimale, delle 4 note sottoelencate:
+La nota complessiva è data dalla media, arrotondata a un decimale, della somma delle note sottoelencate:[^28]
 
 - a. modulo di base;
-- b. modulo assemblaggio;
+- b.[^29] modulo assemblaggio o modulo habillage;
 - c. modulo posa-incassatura;
 - d. cultura generale.
 
-<sup>5</sup> Per il campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>5</sup> Per il campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 2006[^30] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 ###### Art. 24 Ripetizione della procedura di qualificazione con esame finale
 
@@ -401,9 +403,8 @@ La nota complessiva è data dalla media, arrotondata a un decimale, delle 4 note
 
 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente ponderazione:
 
-- a. lavoro pratico: 50 per cento;
-- b. conoscenze professionali: 30 per cento;
-- c. cultura generale: 20 per cento.
+- a. lavoro pratico: 80 per cento;
+- b. cultura generale: 20 per cento.[^31]
 
 # Sezione 9: Attestazioni e titolo
 
@@ -469,7 +470,7 @@ Essa svolge in particolare i seguenti compiti:
 
 ###### Art. 30 Abrogazione di altri atti normativi
 
-<sup>1</sup> È abrogata l’ordinanza della SEFRI del 18 dicembre 2009[^10] sulla formazione professionale di base Operatrice in orologeria/Operatore in orologeria con certificato federale di formazione pratica (CFP).
+<sup>1</sup> È abrogata l’ordinanza della SEFRI del 18 dicembre 2009[^32] sulla formazione professionale di base Operatrice in orologeria/Operatore in orologeria con certificato federale di formazione pratica (CFP).
 
 <sup>2</sup> È revocata l’approvazione del piano di formazione Operatrice in orologeria/ Operatore in orologeria del 12 dicembre 2009.
 
@@ -481,6 +482,14 @@ Essa svolge in particolare i seguenti compiti:
 
 <sup>3</sup> Chi ripete l’ultimo modulo di specializzazione della formazione modulare di operatore in orologeria entro il 31 dicembre 2020 viene valutato, su richiesta, in base al diritto anteriore.
 
+###### Art. 31a[^33] Disposizioni transitorie della modifica del 22 dicembre 2020
+
+<sup>1</sup> Le persone che hanno iniziato la formazione di operatore in orologeria AFC prima dell’entrata in vigore della modifica del 22 dicembre 2020 la portano a termine in base al diritto anteriore.
+
+<sup>2</sup> I candidati che ripetono la procedura di qualificazione con esame finale per operatore in orologeria AFC entro il 31 dicembre 2024 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
+
+<sup>3</sup> I candidati che ripetono l’esame di fine modulo dell’ultimo modulo della formazione modulare per operatore in orologeria CFP entro il 31 dicembre 2027 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
+
 ###### Art. 32 Entrata in vigore
 
 <sup>1</sup> Fatte salve le disposizioni del capoverso 2, la presente ordinanza entra in vigore il 1° aprile 2015.
@@ -491,9 +500,32 @@ Essa svolge in particolare i seguenti compiti:
 [^2]: RS 412.101
 [^3]: RS 822.115
 [^4]: Nuovo testo giusta il n. I 93 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^5]: Nuovo testo giusta il n. II 93 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: RS 412.101.241
-[^7]: Nuovo testo giusta il n. III 27 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^8]: RS 412.101.241
-[^9]: RS 412.101.241
-[^10]: RU 2010 441
+[^5]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^7]: Introdotta dal n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^8]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^11]: Introdotto dal n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^14]: Nuovo testo giusta il n. II 93 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^16]: RS 412.101.241
+[^17]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^18]: Introdotto dal n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^19]: Nuovo testo giusta il n. III 27 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^22]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^23]: RS 412.101.241
+[^24]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^25]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^26]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^27]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^28]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^29]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^30]: RS 412.101.241
+[^31]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^32]: RU 2010 441
+[^33]: Introdotto dal n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
