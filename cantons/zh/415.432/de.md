@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.432"
 title: "Verordnung über die Zulassungsbeschränkungen zu den medizinischen Studiengängen der Universität Zürich"
 lang: "de"
-version: "2020-05-15"
-source: "https://zh.odat.ch/cc/415.432-109.html"
+version: "2021-02-01"
+source: "https://zh.odat.ch/cc/415.432-112.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21971"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -283,30 +283,30 @@ Studienplätze, die nach einer Zuteilung gemäss § 27 noch verfügbar sind, wer
 
 # 4. Abschnitt: Zugang von ausländischen Studienanwärterinnen und -anwärtern
 
-###### § 31
+###### § 31[^4]
 
 <sup>1</sup> Ausländische Studienanwärterinnen und -anwärter haben Zugang zu einem Bachelor- oder Masterstudiengang der Medizinischen Fakultät oder der Vetsuisse-Fakultät, wenn sie einer der folgenden Personenkategorien angehören:
 
 - a. Staatsangehörige des Fürstentums Liechtenstein,
 - b. in der Schweiz oder im Fürstentum Liechtenstein niedergelassene Ausländerinnen und Ausländer,
-- c. Staatsangehörige eines Mitgliedstaates der Europäischen Union sowie von Island und Norwegen, mit einer Aufenthaltsbewilligung EU/EFTA zum Zweck der Erwerbstätigkeit in der Schweiz, die eine berufliche Tätigkeit mit engem Zusammenhang zum Medizinstudium nachweisen können gemäss Anhang I Art. 9 Abs. 3 zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (FZA)[^4],
-- d. Kinder, ungeachtet ihrer Staatsangehörigkeit, von Staatsangehörigen eines Mitgliedstaates der Europäischen Union, von Island, Norwegen und des Fürstentums Liechtenstein, mit Aufenthaltsbewilligung als Familienmitglied einer Bürgerin oder eines Bürgers der EU/EFTA in der Schweiz gemäss Anhang I Art. 3 Abs. 6 FZA[^4],
-- e. Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz,
-  - 1. deren Eltern in der Schweiz niedergelassen sind,
-  - 2. die mit einer Schweizerin oder einem Schweizer verheiratet sind,
-  - 3. deren Ehegatten seit mindestens fünf Jahren in der Schweiz niedergelassen sind oder über eine schweizerische Arbeitsbewilligung verfügen,
-  - 4. die seit mindestens fünf Jahren über eine schweizerische Arbeitsbewilligung verfügen,
-  - 5. deren Eltern seit mindestens fünf Jahren über eine schweizerische Arbeitsbewilligung verfügen,
-  - 6. die einen schweizerischen oder kantonalen, schweizerisch anerkannten Maturitätsausweis nach der Maturitäts-Anerkennungsverordnung vom 15. Februar 1995[^5] und dem Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar / 15. Februar 1995[^6] oder ein eidgenössisches Berufsmaturitätszeugnis oder ein gesamtschweizerisch anerkanntes Fachmaturitätszeugnis in Verbindung mit dem Ausweis über die bestandene Ergänzungsprüfung nach der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen[^7] haben,
-- f. Kinder, deren Eltern in der Schweiz Diplomatenstatus geniessen,
-- g. von der Schweiz anerkannte Flüchtlinge.
+- c. Staatsangehörige eines Mitgliedstaates der Europäischen Union sowie von Island und Norwegen, mit einer Aufenthaltsbewilligung EU/EFTA zum Zweck der Erwerbstätigkeit in der Schweiz gemäss Anhang I Art. 9 Abs. 3 zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (FZA)[^5], die eine mindestens einjährige Erwerbstätigkeit in der Schweiz in einem der Berufe gemäss Art. 2 des Medizinalberufegesetzes vom 23. Juni 2006[^6] nachweisen können,
+- d. Kinder, ungeachtet ihrer Staatsangehörigkeit, von Staatsangehörigen eines Mitgliedstaates der Europäischen Union, von Island, Norwegen und des Fürstentums Liechtenstein, mit Aufenthaltsbewilligung als Familienmitglied einer Bürgerin oder eines Bürgers der EU/EFTA in der Schweiz gemäss Anhang I Art. 3 Abs. 6 FZA[^5],
+- e. Ausländerinnen und Ausländer mit zivilrechtlichem Wohnsitz in der Schweiz,
+  - 1. die seit mindestens fünf Jahren ununterbrochen über eine Aufenthaltsbewilligung in der Schweiz mit dem Hauptaufenthaltszweck der Erwerbstätigkeit verfügen,
+  - 2. die einen schweizerischen oder einen kantonalen schweizerisch anerkannten Maturitätsausweis nach der Maturitäts-Anerkennungsverordnung vom 15. Februar 1995[^7] und dem Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar / 15. Februar 1995[^8] oder ein eidgenössisches Berufsmaturitätszeugnis haben,
+- 3. die ein eidgenössisches oder vom Staatssekretariat für Bildung, Forschung und Innovation anerkanntes liechtensteinisches Berufsmaturitätszeugnis oder ein gesamtschweizerisch anerkanntes Fachmaturitätszeugnis in Verbindung mit dem Ausweis über die bestandene Ergänzungsprüfung nach der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen[^9] haben,
+- 4. die mit einer Schweizerin oder einem Schweizer verheiratet oder eine eingetragene Partnerschaft eingegangen sind,
+- 5. deren Ehegattinnen oder Ehegatten bzw. deren eingetragene Partnerinnen oder Partner in der Schweiz niedergelassen sind,
+- 6. deren Ehegattinnen oder Ehegatten bzw. deren eingetragene Partnerinnen oder Partner seit mindestens fünf Jahren zivilrechtlichen Wohnsitz in der Schweiz haben und ununterbrochen über eine Aufenthaltsbewilligung mit dem Hauptaufenthaltszweck der Erwerbstätigkeit verfügen,
+  - f. Ausländerinnen und Ausländer, die seit mindestens zwei Jahren zivilrechtlichen Wohnsitz in der Schweiz haben und deren Eltern
+- 1. in der Schweiz niedergelassen sind,
+- 2. seit mindestens fünf Jahren zivilrechtlichen Wohnsitz in der Schweiz haben und ununterbrochen über eine Aufenthaltsbewilligung mit dem Hauptaufenthaltszweck der Erwerbstätigkeit verfügen,
+  - g. Kinder, deren Eltern in der Schweiz Diplomatenstatus geniessen und über eine Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten des Typs B, C oder D blau verfügen,
+  - h. von der Schweiz anerkannte Flüchtlinge.
 
-<sup>2</sup> Die Dokumente zum Nachweis der Erfüllung der Zugangsvoraussetzungen gemäss Abs. 1 lit. a–f müssen spätestens am letzten Tag der Anmeldefrist gemäss § 7 vorliegen. Der Vorbildungsausweis gemäss Abs. 1 lit. e Ziff. 6 kann nachgereicht werden.
+<sup>2</sup> Als Stichdatum für die Erfüllung der Zugangsvoraussetzungen gemäss Abs. 1 gilt für Bachelorstudiengänge der letzte Tag der Anmeldefrist gemäss § 7 und für Masterstudiengänge der letzte Tag der Bewerbungsfrist der UZH.
 
-<sup>3</sup> Personen nach Abs. 1 lit. g müssen
-
-- a. spätestens am letzten Tag der Anmeldefrist gemäss § 7 ein Asylgesuch gestellt haben,
-- b. innert der Immatrikulationsfrist der universitären Hochschule, an der ihnen ein Studienplatz zugeteilt wird, als Flüchtling anerkannt sein.
+<sup>3</sup> Die Dokumente zum Nachweis der Erfüllung der Zugangsvoraussetzungen sind bis spätestens am letzten Tag der Fristen gemäss Abs. 2 einzureichen. Der Vorbildungsausweis gemäss Abs. 1 lit. e Ziff. 2 und 3 kann nachgereicht werden.
 
 # 5. Abschnitt: Rechtsschutz
 
@@ -317,7 +317,9 @@ Anordnungen gemäss dieser Verordnung können mit Rekurs bei der Rekurskommissio
 [^1]: OS 75, 249; Begründung siehe ABl 2020-04-17.
 [^2]: Inkrafttreten: 15. Mai 2020.
 [^3]: LS 415.11.
-[^4]: SR 0.142.112.681.
-[^5]: SR 413.11.
-[^6]: LS 410.5.
-[^7]: SR 413.14.
+[^4]: Fassung gemäss RRB vom 18. November 2020 (OS 76, 24; ABl 2020-11-27). In Kraft seit 1. Februar 2021.
+[^5]: SR 0.142.112.681.
+[^6]: SR 811.11.
+[^7]: SR 413.11.
+[^8]: LS 410.5.
+[^9]: SR 413.14.
