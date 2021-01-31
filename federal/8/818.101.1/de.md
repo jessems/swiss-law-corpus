@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Verordnung vom 29. April 2015 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)"
 short: "EpV"
 lang: "de"
-version: "2021-01-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20210104/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20210104-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20210201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Bekämpfung übertragbarer Krankheiten<br>des Menschen
 
 (Epidemienverordnung, EpV)
 
-vom 29. April 2015 (Stand am 4. Januar 2021)
+vom 29. April 2015 (Stand am 1. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -665,9 +665,58 @@ Insbesondere folgende Personen können prioritär berücksichtigt werden:
 
 <sup>2</sup> Die Kantone tragen die Kosten für die Weiterverteilung innerhalb des Kantons.
 
-###### Art. 64a und 64b[^11]
+###### Art. 64a[^11] Übernahme der Kosten von Covid-19-Impfungen durch Apothekerinnen und Apotheker
 
-###### Art. 64c[^12] Übernahme der Kosten von Covid-19-Impfungen bei Personen ohne Krankenversicherung nach dem KVG oder nach dem MVG
+<sup>1</sup>
+
+Der Bund übernimmt die Kosten von Covid-19-Impfungen, die von Apothekerinnen und Apothekern bei Personen durchgeführt werden, die:
+
+- a. nach Artikel 3 des Bundesgesetzes vom 18. März 1994[^12] über die Krankenversicherung (KVG) versichert sind; und
+- b. einer Zielgruppe gemäss der Covid-19-Impfstrategie der Eidgenössischen Kommission für Impffragen (EKIF) und des BAG vom 16. Dezember 2020[^13] angehören.
+
+<sup>2</sup>
+
+Die Apothekerinnen und Apotheker müssen:
+
+- a. über einen Fähigkeitsausweis nach dem Fähigkeitsprogramm FPH Impfen und Blutentnahme vom 1. Dezember 2011[^14] verfügen;
+- b. vom Kanton mit der Durchführung von Covid-19-Impfungen beauftragt worden sein; und
+- c. die Vorgaben des Kantons hinsichtlich der Verwendung der vorgegebenen Software für die Terminvergabe, die Datenerfassung und die Dokumentation sowie des Reportings für das Impfmonitoring erfüllen.
+
+<sup>3</sup> Der Bund übernimmt für jede Impfung nach Absatz 1 eine Pauschale von Fr. 14.50.
+
+<sup>4</sup>
+
+Mit dem Betrag nach Absatz 3 sind sämtliche Leistungen im Zusammenhang mit der Impfung abgegolten, das heisst:
+
+- a. die Verabreichung der Impfung;
+- b. die Überprüfung des Impfstatus und die Impfanamnese;
+- c. die Überprüfung von Kontraindikationen;
+- d. die Dokumentation;
+- e. die Ausstellung der Impfbescheinigung.
+
+<sup>5</sup> Die Apothekerinnen und Apotheker dürfen den geimpften Personen im Rahmen der Impfung keine weiteren Kosten verrechnen.
+
+###### Art. 64b[^15] Verfahren zur Übernahme der Kosten von Covid-19-Impfungen durch Apothekerinnen und Apotheker
+
+<sup>1</sup>
+
+Die Apothekerinnen und Apotheker senden der zuständigen kantonalen Behörde jeweils per Ende Februar, April, Juni, August, Oktober und Dezember eine Sammelrechnung für die von ihnen in den vergangenen zwei Monaten durchgeführten Impfungen nach Artikel 64*a* Absatz 1. Die Rechnung muss enthalten:
+
+- a. die Anzahl der im Rechnungszeitraum durchgeführten Impfungen;
+- b. die Impfpauschale pro durchgeführte Impfung;
+- c. den Gesamtbetrag für alle durchgeführten Impfungen.
+
+<sup>2</sup> Die Rechnung darf nur Leistungen im Zusammenhang mit den Impfungen beinhalten. Die Übermittlung erfolgt elektronisch.
+
+<sup>3</sup> Die zuständige kantonale Behörde plausibilisiert die Rechnungen aufgrund der im Kanton verteilten Impfdosen, prüft sie auf ihre Vollständigkeit und sendet sie innerhalb der ersten 10 Arbeitstage des der Abrechnungsperiode folgenden Monats elektronisch an die gemeinsame Einrichtung nach Artikel 18 KVG[^16] (gemeinsame Einrichtung).
+
+<sup>4</sup> Die gemeinsame Einrichtung stellt dem BAG für jede Abrechnungsperiode bis zum 20. Arbeitstag des der Abrechnungsperiode folgenden Monats eine Rechnung zu allen von den Kantonen eingegangenen Rechnungen für Impfungen nach Artikel 64*a* Absatz 1 zu. Das BAG bezahlt der gemeinsamen Einrichtung den Rechnungsbetrag innerhalb von 10 Arbeitstagen nach der Zustellung der Rechnung.
+
+<sup>5</sup> Die gemeinsame Einrichtung bezahlt den Apothekerinnen und Apothekern innerhalb von 5 Arbeitstagen nach Eingang der Zahlung des BAG pro durchgeführte Impfung die Pauschale nach Artikel 64*a* Absatz 3.
+
+<sup>6</sup> Sie stellt dem BAG quartalsweise ihre Verwaltungskosten nach Aufwand in Rechnung. Der Stundenansatz beträgt 95 Franken und umfasst Lohnkosten, Sozialleistungen und Infrastrukturkosten. Für die in den Verwaltungskosten nicht enthaltenen Aufwendungen für allfällige Revisionen, Systemanpassungen und Negativzinsen werden die tatsächlichen Kosten vergütet.
+
+###### Art. 64c[^17] Übernahme der Kosten von Covid-19-Impfungen bei Personen ohne Krankenversicherung nach dem KVG oder nach dem MVG
 
 <sup>1</sup>
 
@@ -680,8 +729,8 @@ Der Bund übernimmt die Kosten von Covid-19-Impfungen, die bei den folgenden Per
 
 Er übernimmt die Kosten nur, wenn die Personen nach Absatz 1:
 
-- a. weder nach Artikel 3 KVG[^13] noch nach dem MVG[^14] gegen Krankheit versichert sind; und
-- b. einer Zielgruppe gemäss der Covid-19-Impfstrategie der EKIF und des BAG vom 16. Dezember 2020[^15] angehören.
+- a. weder nach Artikel 3 KVG[^18] noch nach dem MVG[^19] gegen Krankheit versichert sind; und
+- b. einer Zielgruppe gemäss der Covid-19-Impfstrategie der EKIF und des BAG vom 16. Dezember 2020[^20] angehören.
 
 <sup>3</sup>
 
@@ -695,7 +744,7 @@ Er übernimmt die Kosten nur, wenn die Leistungserbringer:
 Er übernimmt für jede Impfung nach Absatz 1 eine der folgenden Pauschalen:
 
 - a. Fr. 14.50 für Impfungen in Impfzentren, in Spitälern und durch mobile Equipen;
-- b. Fr. 24.50 für Impfungen in Arztpraxen.[^16]
+- b. Fr. 24.50 für Impfungen in Arztpraxen.[^21]
 
 <sup>5</sup>
 
@@ -769,7 +818,7 @@ Die zuständige kantonale Behörde kann bei einer besonderen Gefährdung der öf
 
 <sup>1</sup> Der Leichentransport vom Ausland in die Schweiz oder durch die Schweiz richtet sich nach den internationalen Abkommen über die Leichenbeförderung, denen die Schweiz beigetreten ist.
 
-<sup>2</sup> Leichentransporte aus Ländern, mit denen die Schweiz kein Abkommen nach Absatz 1 abgeschlossen hat, richten sich nach den Artikeln 1–11 des Internationalen Abkommens vom 10. Februar 1937[^17] über Leichenbeförderung. Dabei muss der in Artikel 1 dieses Abkommens vorgeschriebene und von der zuständigen Behörde des Abgangsstaates ausgestellte Leichenpass von der dortigen schweizerischen diplomatischen oder konsularischen Vertretung visiert werden. Er kann auch von dieser Vertretung ausgestellt werden.
+<sup>2</sup> Leichentransporte aus Ländern, mit denen die Schweiz kein Abkommen nach Absatz 1 abgeschlossen hat, richten sich nach den Artikeln 1–11 des Internationalen Abkommens vom 10. Februar 1937[^22] über Leichenbeförderung. Dabei muss der in Artikel 1 dieses Abkommens vorgeschriebene und von der zuständigen Behörde des Abgangsstaates ausgestellte Leichenpass von der dortigen schweizerischen diplomatischen oder konsularischen Vertretung visiert werden. Er kann auch von dieser Vertretung ausgestellt werden.
 
 ###### Art. 72 Leichentransport ins Ausland
 
@@ -816,7 +865,7 @@ Dem Gesuch müssen beigelegt werden:
 
 Wer als Kantonsärztin oder als Kantonsarzt Aufgaben nach dem Epidemiengesetz ausübt, muss verfügen über:
 
-- a. ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Ärztin oder Arzt nach dem MedBG[^18]; und
+- a. ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Ärztin oder Arzt nach dem MedBG[^23]; und
 - b. einen eidgenössischen oder einen anerkannten ausländischen Weiterbildungstitel nach dem MedBG oder eine vergleichbare Weiterbildung.
 
 ###### Art. 78 Pflichten
@@ -944,7 +993,7 @@ Das Informationssystem besteht aus:
 - a. dem System «Meldungen»;
 - b. dem Modul «Kontaktmanagement».
 
-<sup>2</sup> Das Modul Kontaktmanagement ist als selbstständiges Modul in das Informations- und Einsatzsystem des Koordinierten Sanitätsdienstes nach Artikel 35 der Verordnung vom 16. Dezember 2009[^19] über die militärischen Informationssysteme integriert.
+<sup>2</sup> Das Modul Kontaktmanagement ist als selbstständiges Modul in das Informations- und Einsatzsystem des Koordinierten Sanitätsdienstes nach Artikel 35 der Verordnung vom 16. Dezember 2009[^24] über die militärischen Informationssysteme integriert.
 
 <sup>3</sup> Das System «Meldungen» enthält die Daten zu den meldepflichtigen Beobachtungen.
 
@@ -996,7 +1045,7 @@ Die Datenerfassung nach Absatz 1 erfolgt nur, wenn die folgenden Voraussetzungen
 Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG notwendig ist, Zugriff auf das System «Meldungen»:
 
 - a. die Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten des BAG;
-- a<sup>bis</sup>.[^20] im Abrufverfahren, beschränkt auf Meldungen zum Coronavirus Sars-<br> CoV-2 und nur zum Zweck der Generierung des Freischaltcodes: die Mitarbeiterinnen und Mitarbeiter der Infoline nach Artikel 7 Absatz 1 Buchstabe c der Verordnung vom 24. Juni 2020[^21] über das Proximity-Tracing-System für das Coronavirus Sars-CoV-2;
+- a<sup>bis</sup>.[^25] im Abrufverfahren, beschränkt auf Meldungen zum Coronavirus Sars-<br> CoV-2 und nur zum Zweck der Generierung des Freischaltcodes: die Mitarbeiterinnen und Mitarbeiter der Infoline nach Artikel 7 Absatz 1 Buchstabe c der Verordnung vom 24. Juni 2020[^26] über das Proximity-Tracing-System für das Coronavirus Sars-CoV-2;
 - b. im Abrufverfahren: die Kantonsärztinnen und Kantonsärzte sowie die Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste.
 
 <sup>2</sup> Die zugriffsberechtigten Personen können Daten im System «Meldungen» lesen, erfassen, mutieren und löschen.
@@ -1025,7 +1074,7 @@ Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG no
 
 ###### Art. 96 Datensicherheit
 
-Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 1993[^22] zum Bundesgesetz über den Datenschutz.
+Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 1993[^27] zum Bundesgesetz über den Datenschutz.
 
 ###### Art. 97 Protokollierung
 
@@ -1097,7 +1146,7 @@ Die Kantone überwachen die Einhaltung:
 
 <sup>1</sup> Die kantonalen und die eidgenössischen Vollzugsbehörden arbeiten im Rahmen ihrer Zuständigkeiten zusammen, insbesondere in den Bereichen der Vorbereitung, der Information, der Erkennung und Überwachung von Krankheiten, der Massnahmen im internationalen Personenverkehr und der internationalen Zusammenarbeit.
 
-<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^23] erfüllt werden.
+<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^28] erfüllt werden.
 
 ###### Art. 104 Berichterstattung
 
@@ -1136,15 +1185,15 @@ Das BAG arbeitet mit den zuständigen Behörden des Bundes und der Kantone zusam
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 20. November 2002[^24] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
-- 2. Influenza-Pandemieverordnung vom 27. April 2005[^25];
-- 3. Verordnung vom 17. Juni 1974[^26] über den Grenzsanitätsdienst;
-- 4. Verordnung des EDI vom 9. Dezember 2005[^27] über grenzsanitätsdienstliche Massnahmen;
-- 5. Verordnung des EDI vom 15. Dezember 2003[^28] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
-- 6. Verordnung vom 22. Dezember 1976[^29] über die kostenlosen Impfungen;
-- 7. Melde-Verordnung vom 13. Januar 1999[^30];
-- 8. Verordnung vom 2. Dezember 1985[^31] über Beiträge an die Bekämpfung von Krankheiten;
-- 9. Verordnung vom 17. Juni 1974[^32] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
+- 1. Verordnung vom 20. November 2002[^29] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
+- 2. Influenza-Pandemieverordnung vom 27. April 2005[^30];
+- 3. Verordnung vom 17. Juni 1974[^31] über den Grenzsanitätsdienst;
+- 4. Verordnung des EDI vom 9. Dezember 2005[^32] über grenzsanitätsdienstliche Massnahmen;
+- 5. Verordnung des EDI vom 15. Dezember 2003[^33] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
+- 6. Verordnung vom 22. Dezember 1976[^34] über die kostenlosen Impfungen;
+- 7. Melde-Verordnung vom 13. Januar 1999[^35];
+- 8. Verordnung vom 2. Dezember 1985[^36] über Beiträge an die Bekämpfung von Krankheiten;
+- 9. Verordnung vom 17. Juni 1974[^37] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
 
 ###### Art. 108 Übergangsbestimmungen
 
@@ -1166,25 +1215,30 @@ Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 [^8]: SR 0.818.103
 [^9]: SR 0.818.103
 [^10]: SR 0.818.103
-[^11]: Treten am 1. Febr. 2021 in Kraft (AS 2021 53).
-[^12]: Eingefügt durch Ziff. I der V vom 3. Febr. 2021, in Kraft vom 4. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 66).
-[^13]: SR 832.10
-[^14]: SR 833.1
-[^15]: Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche, Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Coronavirus > Informationen für Gesundheitsfachpersonen > Covid-19-Impfung > Covid-19-Impfstrategie.
-[^16]: Fassung gemäss Ziff. I der V vom 19. März 2021, in Kraft seit 1. März 2021 (AS 2021 156).
-[^17]: SR 0.818.61
-[^18]: SR 811.11
-[^19]: SR 510.911
-[^20]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft vom 19. Nov. 2020 bis zum 30. Juni 2022 (AS 2020 4733).
-[^21]: SR 818.101.25
-[^22]: SR 235.11
-[^23]: SR 0.818.103
-[^24]: [AS 2002 3902]
-[^25]: [AS 2005 2137, 2007 2941, 2011 5227 Ziff. I 2.9]
-[^26]: [AS 1974 1102, 2003 4837]
-[^27]: [AS 2005 6643]
-[^28]: [AS 2003 4839, 2009 2805]
-[^29]: [AS 1976 2820]
-[^30]: [AS 1999 1092, 2001 3294 Ziff. II 12, 2003 4841, 2013 3041 Ziff. I 10]
-[^31]: [AS 1985 1997, 2006 4705 Ziff. II 83]
-[^32]: [AS 1974 1105, 1991 370 Anhang Ziff. 12, 2007 1469 Anhang 4 Ziff. 48]
+[^11]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021, in Kraft vom 1. Febr. 2021 bis zum 31. Dez. 2021 (AS 2021 53).
+[^12]: SR 832.10
+[^13]: Abrufbar unter: www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche, Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Coronavirus > Informationen für Gesundheitsfachpersonen > Covid-19-Impfung > Covid-19-Impfstrategie.
+[^14]: Abrufbar unter: www.fphch.org/impfen-und-blutentnahme.
+[^15]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021, in Kraft vom 1. Febr. 2021 bis zum 31. Dez. 2021 (AS 2021 53).
+[^16]: SR 832.10
+[^17]: Eingefügt durch Ziff. I der V vom 3. Febr. 2021, in Kraft vom 4. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 66).
+[^18]: SR 832.10
+[^19]: SR 833.1
+[^20]: Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche, Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Coronavirus > Informationen für Gesundheitsfachpersonen > Covid-19-Impfung > Covid-19-Impfstrategie.
+[^21]: Fassung gemäss Ziff. I der V vom 19. März 2021, in Kraft seit 1. März 2021 (AS 2021 156).
+[^22]: SR 0.818.61
+[^23]: SR 811.11
+[^24]: SR 510.911
+[^25]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft vom 19. Nov. 2020 bis zum 30. Juni 2022 (AS 2020 4733).
+[^26]: SR 818.101.25
+[^27]: SR 235.11
+[^28]: SR 0.818.103
+[^29]: [AS 2002 3902]
+[^30]: [AS 2005 2137, 2007 2941, 2011 5227 Ziff. I 2.9]
+[^31]: [AS 1974 1102, 2003 4837]
+[^32]: [AS 2005 6643]
+[^33]: [AS 2003 4839, 2009 2805]
+[^34]: [AS 1976 2820]
+[^35]: [AS 1999 1092, 2001 3294 Ziff. II 12, 2003 4841, 2013 3041 Ziff. I 10]
+[^36]: [AS 1985 1997, 2006 4705 Ziff. II 83]
+[^37]: [AS 1974 1105, 1991 370 Anhang Ziff. 12, 2007 1469 Anhang 4 Ziff. 48]
