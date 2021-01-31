@@ -1,87 +1,54 @@
 ---
 jurisdiction: "UR"
 number: "3.8327"
-title: "REGLEMENT über die Überwachung des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren"
+title: "Reglement über die Überwachung des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/207269/de"
+version: "2021-02-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.8327/versions/443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18245"
-format: "pdf"
+format: "lexwork"
 ---
 
 3.8327
-REGLEMENT
-über die Überwachung des Post- und Fernmeldeverkehrs ausserhalb
-von Strafverfahren
-(vom 25. Oktober 20111; Stand am 1. Januar 2012)
+
+Reglement<br>über die Überwachung des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren
+
+Vom 12.01.2021 (Stand 01.02.2021)
 
 Der Regierungsrat des Kantons Uri,
-in Ausführung von Artikel 3 Absatz 4 des Bundesgesetzes vom
-6. Oktober 20002 betreffs die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) und gestützt auf Artikel 94 Absatz 1 der Kantonsverfassung3,
+
+in Ausführung von Artikel 37 Absatz 3 des Bundesgesetzes vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF, SR 780.1) und gestützt auf Artikel 94 Absatz 1 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-Artikel 1
 
-Gegenstand
+###### Artikel 1 Gegenstand
 
-Dieses Reglement vollzieht das BÜPF, soweit die Überwachung des Postund Fernmeldeverkehrs ausserhalb von Strafverfahren betroffen ist.
-Artikel 2
+<sup>1</sup> Dieses Reglement vollzieht das BÜPF, soweit die Überwachung des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren betroffen ist.
 
-Zuständigkeit
-a) anordnende Behörde
+###### Artikel 2 Zuständigkeit
 
-Die nach Artikel 3 Absatz 4 BÜPF zuständige Behörde ist die Polizeikommandantin oder der Polizeikommandant, ihre oder seine Stellvertretung,
-die Kommandopikettoffizierin oder der Kommandopikettoffizier.
-Artikel 3
+<sup>1</sup> Ausserhalb von Strafverfahren ist die Polizeikommandantin oder der Polizeikommandant, ihre oder seine Stellvertretung, die Kommandopikettoffizierin oder der Kommandopikettoffizier zuständig, eine Überwachung des Post- und Fernmeldeverkehrs anzuordnen.
 
-b) Genehmigungsbehörde
+<sup>2</sup> Das Zwangsmassnahmengericht ist die Genehmigungsbehörde, die Beschwerdeinstanz des Obergerichts die Beschwerdeinstanz.
 
-1 Die Überwachungsanordnung nach Artikel 3 Absatz 1 BÜPF unterliegt der
+###### Artikel 3 Aufhebung bisherigen Rechts
 
-Genehmigungspflicht, wobei für das Verfahren Artikel 274 bis 279 Strafprozessordnung4 sinngemäss anwendbar sind.
-2 Die nach Artikel 3 Absatz 4 BÜPF zuständige Genehmigungsbehörde ist
+<sup>1</sup> Das Reglement vom 25. Oktober 2011 über die Überwachung des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren wird aufgehoben.
 
-das Landgerichtspräsidium Uri für den ganzen Kanton.
+###### Artikel 4 Inkrafttreten
 
-AB vom 4. November 2011
-SR 780.1
-RB 1.1101
-4
-SR 312.0
-1
-2
-3
+<sup>1</sup> Dieses Reglement tritt am 1. Februar 2021 in Kraft.
 
-1
+AB 29.01.2021
 
-3.8327
-Artikel 4
+# Änderungstabelle - Nach Beschluss
 
-c) Beschwerdeinstanz
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 12.01.2021 | 01.02.2021 | Erlass | Erstfassung | AB 29.01.2021 |
 
-Die nach Artikel 3 Absatz 4 BÜPF zuständige Instanz für Beschwerden
-gemäss Artikel 279 Absatz 3 Strafprozessordnung5 ist die strafprozessuale
-Beschwerdeinstanz des Obergerichts, wobei für das Verfahren Artikel 393
-bis 397 Strafprozessordnung6 sinngemäss anwendbar sind.
-Artikel 5
+# Änderungstabelle - Nach Artikel
 
-Aufhebung bisherigen Rechts
-
-Das Reglement über die Überwachung des Post- und Fernmeldeverkehrs
-ausserhalb von Strafverfahren vom 1. Dezember 20097 wird aufgehoben.
-Artikel 6
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. Januar 2012 in Kraft.
-Im Namen des Regierungsrats
-Der Landammann: Markus Züst
-Der Kanzleidirektor: Roman Balli
-
-SR 312.0
-SR 312.0
-7
-RB 3.8327
-5
-6
-
-2
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.01.2021 | 01.02.2021 | Erstfassung | AB 29.01.2021 |
