@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/511"
 title: "Ordinanza del 26 aprile 2017 sugli emolumenti in materia di radioprotezione (OEm-RaP)"
 short: "OEm-RaP"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/511/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2017-511-20180101-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/511/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2017-511-20210201-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sugli emolumenti in materia di radioprotezione
 
 (OEm-RaP)
 
-del 26 aprile 2017 (Stato 1° gennaio 2018)
+del 26 aprile 2017 (Stato 1° febbraio 2021) (Stato 1° febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -49,7 +49,7 @@ In singoli casi debitamente motivati si può rinunciare a riscuotere emolumenti,
 
 ###### Art. 5 Calcolo degli emolumenti
 
-<sup>1</sup> Gli emolumenti sono calcolati secondo gli importi forfetari stabiliti nell’allegato.
+<sup>1</sup> Gli emolumenti sono calcolati secondo l’allegato.[^3]
 
 <sup>2</sup> Per provvedimenti, prestazioni e decisioni che non sono menzionati nell’allegato o per i quali nell’allegato è stabilito un emolumento in funzione del dispendio, gli emolumenti sono calcolati in base al tempo impiegato. La tariffa oraria si situa, a seconda delle conoscenze specifiche necessarie e del livello di funzione del personale incaricato, tra i 100 e i 200 franchi. Il tempo di viaggio e il tempo d’attesa sono calcolati come tempo di lavoro.
 
@@ -59,7 +59,7 @@ L’UFSP e gli organi da esso incaricati possono esigere un supplemento fino al 
 
 ###### Art. 7 Esborsi
 
-Sono considerate esborsi, oltre alle spese previste nell’articolo 6 OgeEm[^3], le spese supplementari concernenti una determinata prestazione, segnatamente gli onorari secondo gli articoli 8*l*–8*t* dell’ordinanza del 25 novembre 1998[^4] sull’organizzazione del Governo e dell’Amministrazione.
+Sono considerate esborsi, oltre alle spese previste nell’articolo 6 OgeEm[^4], le spese supplementari concernenti una determinata prestazione, segnatamente gli onorari secondo gli articoli 8*l*–8*t* dell’ordinanza del 25 novembre 1998[^5] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 8 Fatturazione, decisione circa gli emolumenti
 
@@ -69,7 +69,7 @@ Sono considerate esborsi, oltre alle spese previste nell’articolo 6 OgeEm[^3],
 
 ###### Art. 9 Abrogazione di un altro atto normativo
 
-L’ordinanza del 5 luglio 2006[^5] concernente gli emolumenti nel campo della radioprotezione è abrogata.
+L’ordinanza del 5 luglio 2006[^6] concernente gli emolumenti nel campo della radioprotezione è abrogata.
 
 ###### Art. 10 Disposizione transitoria
 
@@ -83,9 +83,9 @@ Allegato
 
 (art. 5 cpv. 1)
 
-# Importi forfetari
+# Calcolo degli emolumenti
 
-## A. Licenze per la manipolazione di radiazioni ionizzanti (art. 9 dell’ordinanza del 27 aprile 2017[^6] sulla radioprotezione [ORaP])
+## A. Licenze per la manipolazione di radiazioni ionizzanti (art. 9 dell’ordinanza del 26 aprile 2017[^7] sulla radioprotezione [ORaP])
 
 |  | Franchi |
 |---|---|
@@ -144,7 +144,9 @@ Allegato
 | 9.2 Area di lavoro di tipo C | 1 100 |
 | 9.3 Area di lavoro di tipo B | 1 400 |
 | 10. Licenza di trasporto | 800 |
-| 11. Licenza per aziende nel campo di vigilanza della Suva | 200 |
+| 11. Impiego di personale in aziende terze | 300 |
+
+Per aziende nel campo di vigilanza della Suva che sottostanno alla legge federale del 20 marzo 1981[^8] sull’assicurazione contro gli infortuni (LAINF), gli importi forfettari sono ridotti del 15 per cento secondo le posizioni alla cifra II. 1–11.
 
 ## B. Riconoscimento di formazioni e aggiornamenti (art. 180 ORaP)
 
@@ -181,40 +183,37 @@ Allegato
 | 1. Misure gamma | 300 |
 | 2. Misure in scintillatori liquidi | 200 |
 
-## G. Condizionamento, deposito intermedio e deposito in strati geologici profondi di scorie radioattive che devono essere consegnate (art. 119 e 120 ORaP)
+## G. Raccolta, condizionamento, deposito intermedio e deposito in strati geologici profondi di scorie radioattive che devono essere consegnate (art. 119 e 120 ORaP)
+
+L’emolumento deve essere calcolato per sorgente o al m<sup>3</sup> secondo i numeri 1–4.
+
+Se più sorgenti della categoria Q1/Qα1 vengono consegnate insieme e di conseguenza viene superato l’emolumento della categoria Q2/Qα2, all’intera consegna viene applicato l’emolumento secondo la categoria Q2/Qα2. Se l’attività totale della consegna è superiore alla categoria Q2/Qα2, l’emolumento per l’intera consegna viene calcolato in base alla categoria in cui rientra l’attività totale delle sorgenti consegnate.
 
 |  | Franchi |
 |---|---|
-| 1. Condizionamento e deposito intermedio |  |
-| 1.1 Scorie condizionate al m<sup>3</sup> | 17 500 |
-| 1.2 Scorie non condizionate (volume effettivo delle scorie) |  |
-| a. Sorgenti radioattive sigillate |  |
-| Emettitori β/γ |  |
-| Per sorgente Q2: 10<sup>-4</sup> A<sub>2</sub>[^7]<Q2≤10<sup>-3</sup> A<sub>2</sub> | 4 100 |
-| Per sorgente Q3: 10<sup>-3</sup> A<sub>2</sub><Q3≤10<sup>-1</sup> A<sub>2</sub> | 5 851 |
-| Per sorgente Q4: 10<sup>-1</sup> A<sub>2</sub><Q4 | in base al dispendio |
-| *Emettitori α* |  |
-| Per sorgente QA2: 10<sup>-3</sup> A<sub>2</sub><QA2≤10<sup>-1</sup> A<sub>2</sub> | 4 100 |
-| Per sorgente QA3: 10<sup>-1</sup> A<sub>2</sub><QA3 | in base al dispendio |
-| b. Altre scorie non condizionate al m<sup>3</sup> | 94 000 |
-| 1.3 Minimo per le piccole quantità | 100 |
-| 2. Deposito in strati geologici profondi |  |
-| 2.1 Scorie condizionate al m<sup>3</sup> | 24 000 |
-| 2.2 Scorie non condizionate |  |
-| a. Sorgenti radioattive sigillate |  |
-| *Emettitori**β/γ* |  |
-| Per sorgente Q2: 10<sup>-4</sup> A<sub>2</sub><Q2≤10<sup>-3</sup> A<sub>2</sub> | 800 |
-| Per sorgente Q3: 10<sup>-3</sup> A<sub>2</sub><Q3≤10<sup>-1</sup> A<sub>2</sub> | 3 500 |
-| Per sorgente Q4: 10<sup>-1</sup> A<sub>2</sub><Q4 | in base al dispendio |
-| *Emettitori α* |  |
-| Per sorgente QA2: 10<sup>-3</sup> A<sub>2</sub><QA2≤10<sup>-1</sup> A<sub>2</sub> | 800 |
-| Per sorgente QA3: 10<sup>-1</sup> A<sub>2</sub><QA3 | in base al dispendio |
-| b. Altre scorie non condizionate al m<sup>3</sup> | 24 000 |
+| 1. Sorgenti radioattive sigillate (per sorgente) |  |
+| 1.1 Categoria Q1/Qα1 | **200** |
+| 1.2 Categoria Q2/Qα2 | **6 600** |
+| 1.3 Categoria Q3 | **12 300** |
+| 1.4 Categoria Q4/Qα3 | in funzione del dispendio |
+| 2. Scorie precondizionate (al m<sup>3</sup>) | **95 000** |
+| 3. Altre scorie combustibili (al m<sup>3</sup>) | **205 000** |
+| 4. Altre scorie non combustibili (al m<sup>3</sup>) | **242 000** |
+
+| Categoria sorgente | *Emettitori ß/γ* | Categoria sorgente | *Emettitori α* |
+|---|---|---|---|
+|  | attività massima |  | attività massima |
+| Q1 | 10<sup>-4</sup> x A<sub>2</sub>[^9] | Qα1 | 10<sup>-3</sup> x A<sub>2</sub> |
+| Q2 | 10<sup>-3</sup> x A<sub>2</sub> | Qα2 | 10<sup>-1</sup> x A<sub>2</sub> |
+| Q3 | 10<sup>-1</sup> x A<sub>2</sub> | Qα3 | illimitata |
+| Q4 | illimitata |  |  |
 
 [^1]: RS 814.50
 [^2]: RS 172.041.1
-[^3]: RS 172.041.1
-[^4]: RS 172.010.1
-[^5]: [RU 2006 2949, 2013 3407 all. 6 n. 4]
-[^6]: RS 814.501
-[^7]: I valori A2 figurano nell’Acc. europeo del 30 set. 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR; RS 0.741.621).
+[^3]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 24).
+[^4]: RS 172.041.1
+[^5]: RS 172.010.1
+[^6]: [RU 2006 2949, 2013 3407 all. 6 n. 4]
+[^7]: RS 814.501
+[^8]: RS 832.20
+[^9]: I valori A2 figurano nell’Acc. europeo del 30 set. 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR; RS 0.741.621).

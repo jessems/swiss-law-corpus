@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/511"
 title: "Verordnung vom 26. April 2017 über die Gebühren im Strahlenschutz (GebV-StS)"
 short: "GebV-StS"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/511/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2017-511-20180101-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/511/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2017-511-20210201-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren im Strahlenschutz
 
 (GebV-StS)
 
-vom 26. April 2017 (Stand am 1. Januar 2018)
+vom 26. April 2017 (Stand am 1. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -49,7 +49,7 @@ In begründeten Einzelfällen kann auf die Erhebung von Gebühren verzichtet wer
 
 ###### Art. 5 Gebührenbemessung
 
-<sup>1</sup> Für die Gebühren gelten die im Anhang festgelegten Pauschalen.
+<sup>1</sup> Die Gebühren werden nach dem Anhang bemessen.[^3]
 
 <sup>2</sup> Für Massnahmen, Dienstleistungen und Verfügungen, die nicht im Anhang aufgeführt sind oder für die im Anhang eine Gebühr nach Aufwand festgelegt ist, werden die Gebühren nach Zeitaufwand bemessen. Der Stundenansatz beträgt, je nach der erforderlichen Sachkenntnis und der Funktionsstufe der ausführenden Personen, 100–200 Franken. Reise- und Wartezeiten werden als Arbeitszeit verrechnet.
 
@@ -59,7 +59,7 @@ Das BAG und die von ihm beauftragten Stellen können einen Zuschlag von bis zu 5
 
 ###### Art. 7 Auslagen
 
-Als Auslagen gelten über die Kosten nach Artikel 6 AllgGebV[^3] hinaus die Kosten, die für die einzelnen Dienstleistungen zusätzlich anfallen, namentlich Honorare nach den Artikeln 8*l*–8*t* der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^4].
+Als Auslagen gelten über die Kosten nach Artikel 6 AllgGebV[^4] hinaus die Kosten, die für die einzelnen Dienstleistungen zusätzlich anfallen, namentlich Honorare nach den Artikeln 8*l*–8*t* der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^5].
 
 ###### Art. 8 Rechnungsstellung, Gebührenverfügung
 
@@ -69,7 +69,7 @@ Als Auslagen gelten über die Kosten nach Artikel 6 AllgGebV[^3] hinaus die Kost
 
 ###### Art. 9 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 5. Juli 2006[^5] über die Gebühren im Strahlenschutz wird aufgehoben.
+Die Verordnung vom 5. Juli 2006[^6] über die Gebühren im Strahlenschutz wird aufgehoben.
 
 ###### Art. 10 Übergangsbestimmung
 
@@ -83,9 +83,9 @@ Anhang
 
 (Art. 5 Abs. 1)
 
-# Pauschalen
+# Gebührenbemessung
 
-## A. Bewilligungen für den Umgang mit ionisierender Strahlung (Art. 9 der Strahlenschutzverordnung vom 27. April 2017[^6] [StSV])
+## A. Bewilligungen für den Umgang mit ionisierender Strahlung (Art. 9 der Strahlenschutzverordnung vom 27. April 2017[^7] [StSV])
 
 |  | Franken |
 |---|---|
@@ -144,7 +144,9 @@ Anhang
 | 9.2 Arbeitsbereich Typ C | 1 100 |
 | 9.3 Arbeitsbereich Typ B | 1 400 |
 | 10. Transportbewilligung | 800 |
-| 11. Bewilligungserteilung für Betriebe im Aufsichtsbereich der Suva | 200 |
+| 11. Einsatz von Personal in Drittbetrieben | 300 |
+
+Für Betriebe im Aufsichtsbereich der Suva, die dem Bundesgesetz vom 20. März 1981[^8] über die Unfallversicherung (UVG) unterstellt sind, reduzieren sich die Pauschalen nach den Positionen Ziffer II. 1–11 um 15 Prozent.
 
 ## B. Anerkennung von Aus- und Fortbildungen (Art. 180 StSV)
 
@@ -181,40 +183,37 @@ Anhang
 | 1. Gamma-Messung | 300 |
 | 2. Messungen im Flüssigkeitsszintillator | 200 |
 
-## G. Konditionierung, Zwischenlagerung und geologische Tiefenlagerung ablieferungspflichtiger radioaktiver Abfälle (Art. 119 und 120 StSV)
+## G. Sammlung, Konditionierung, Zwischenlagerung und geologische Tiefenlagerung ablieferungspflichtiger radioaktiver Abfälle (Art. 119 und 120 StSV)
+
+Die Gebühr ist pro Quelle oder m<sup>3</sup> nach den Ziffern 1–4 zu berechnen.
+
+Werden gleichzeitig so viele Quellen der Kategorie Q1/Qα1 abgeliefert, dass die Gebühr der Kategorie Q2/Qα2 überschritten wird, so wird für die gesamte Ablieferung die Gebühr nach der Kategorie Q2/Qα2 fällig. Ist die Gesamtaktivität der Ablieferung höher als die Kategorie Q2/Qa2, so wird die Gebühr für die gesamte Ablieferung nach derjenigen Kategorie berechnet, unter welche die Gesamtaktivität der abgelieferten Quellen fällt.
 
 |  | Franken |
 |---|---|
-| 1. Konditionierung und Zwischenlagerung |  |
-| 1.1 Konditionierte Abfälle pro m<sup>3</sup> | 17 500 |
-| 1.2 Nicht konditionierte Abfälle (effektives Abfallvolumen) |  |
-| a. geschlossene radioaktive Quellen |  |
-| *ß/γ-Strahler* |  |
-| Pro Quelle Q2: 10<sup>-4</sup> A<sub>2</sub>[^7]<Q2≤10<sup>-3</sup> A<sub>2</sub> | 4 100 |
-| Pro Quelle Q3: 10<sup>-3</sup> A<sub>2</sub><Q3≤10<sup>-1</sup> A<sub>2</sub> | 5 851 |
-| Pro Quelle Q4: 10<sup>-1</sup> A<sub>2</sub><Q4 | nach Aufwand |
-| *α-Strahler* |  |
-| Pro Quelle QA2: 10<sup>-3</sup> A<sub>2</sub><QA2≤10<sup>-1</sup> A<sub>2</sub> | 4 100 |
-| Pro Quelle QA3: 10<sup>-1</sup> A<sub>2</sub><QA3 | nach Aufwand |
-| b. übrige nicht konditionierte Abfälle pro m<sup>3</sup> | 94 000 |
-| 1.3 Minimum bei Kleinmengen | 100 |
-| 2. geologische Tiefenlagerung |  |
-| 2.1 Konditionierte Abfälle pro m<sup>3</sup> | 24 000 |
-| 2.2 Nicht konditionierte Abfälle |  |
-| a. geschlossene radioaktive Quellen |  |
-| *ß/γ-Strahler* |  |
-| Pro Quelle Q2: 10<sup>-4</sup> A<sub>2</sub><Q2≤10<sup>-3</sup> A<sub>2</sub> | 800 |
-| Pro Quelle Q3: 10<sup>-3</sup> A<sub>2</sub><Q3≤10<sup>-1</sup> A<sub>2</sub> | 3 500 |
-| Pro Quelle Q4: 10<sup>-1</sup> A<sub>2</sub><Q4 | nach Aufwand |
-| α-Strahler |  |
-| Pro Quelle QA2: 10<sup>-3</sup> A<sub>2</sub><QA2≤10<sup>-1</sup> A<sub>2</sub> | 800 |
-| Pro Quelle QA3: 10<sup>-1</sup> A<sub>2</sub><QA3 | nach Aufwand |
-| b. übrige nicht konditionierte Abfälle pro m<sup>3</sup> | 24 000 |
+| 1. Geschlossene radioaktive Quellen (pro Quelle) |  |
+| 1.1 Kategorie Q1/Qα1 | **200** |
+| 1.2 Kategorie Q2/Qα2 | **6 600** |
+| 1.3 Kategorie Q3 | **12 300** |
+| 1.4 Kategorie Q4/Qα3 | nach Aufwand |
+| 2. Vorkonditionierte Abfälle (pro m<sup>3</sup>) | **95 000** |
+| 3. Sonstige brennbare Abfälle (pro m<sup>3</sup>) | **205 000** |
+| 4. Sonstige nicht-brennbare Abfälle (pro m<sup>3</sup>) | **242 000** |
+
+| Quellenkategorie | *ß/γ-Strahler* | Quellenkategorie | *α-Strahler* |
+|---|---|---|---|
+|  | Max. Aktivität |  | Max. Aktivität |
+| Q1 | 10<sup>-4</sup> x A<sub>2</sub>[^9] | Qα1 | 10<sup>-3</sup> x A<sub>2</sub> |
+| Q2 | 10<sup>-3</sup> x A<sub>2</sub> | Qα2 | 10<sup>-1</sup> x A<sub>2</sub> |
+| Q3 | 10<sup>-1</sup> x A<sub>2</sub> | Qα3 | unbegrenzt |
+| Q4 | unbegrenzt |  |  |
 
 [^1]: SR 814.50
 [^2]: SR 172.041.1
-[^3]: SR 172.041.1
-[^4]: SR 172.010.1
-[^5]: [AS 2006 2949, 2013 3407 Anhang 6 Ziff. 4]
-[^6]: SR 814.501
-[^7]: Die A2-Werte sind im Europäischen Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR, SR 0.741.621) zu finden.
+[^3]: Fassung gemäss Ziff. I der V vom 18. Dezember 2020, in Kraft seit 1. Februar 2021 (AS 2021 24).
+[^4]: SR 172.041.1
+[^5]: SR 172.010.1
+[^6]: [AS 2006 2949, 2013 3407 Anhang 6 Ziff. 4]
+[^7]: SR 814.501
+[^8]: SR 832.20
+[^9]: Die A2-Werte sind im Europäischen Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR; SR 0.741.621) zu finden.
