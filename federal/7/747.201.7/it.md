@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011"
 title: "Ordinanza del 14 marzo 1994 concernente la costruzione e l'esercizio dei battelli e degli impianti per il trasporto professionale di viaggiatori (Ordinanza sulla costruzione dei battelli, OCB)"
 short: "OCB"
 lang: "it"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20160201/it/xml/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20160201-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20210201/it/xml/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20210201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>concernente la costruzione e l’esercizio dei <br>battelli e degli impianti delle imprese pubbliche <br>di navigazione
 
-(Ordinanza sulla costruzione dei battelli, OCB)[^1]
+(Ordinanza sulla costruzione dei battelli, OCB)**[^1]**
 
-del 14 marzo 1994 (Stato 1° febbraio 2016)
+del 14 marzo 1994 (Stato 1° febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -304,13 +304,13 @@ La sufficiente stabilità del battello intatto (stabilità battello intatto) dev
 
 <sup>1</sup> Il posto di governo dev’essere installato e costruito in modo da garantire una conduzione[^40] sicura del battello e una sufficiente visibilità sul percorso da seguire e sugli impianti[^41] necessari per approdare e per salpare.
 
-<sup>2</sup> Al posto di governo, all’altezza della testa del conducente, il livello di rumore dei battelli, in condizioni d’esercizio normali, non deve oltrepassare i 70 dB (A).
+<sup>2</sup> ... [^42]
 
-<sup>3</sup> L’illuminazione del battello non deve disturbare il conduttore[^42].
+<sup>3</sup> L’illuminazione del battello non deve disturbare il conduttore[^43].
 
 ## Sezione 2: Requisiti delle macchine
 
-###### Art. 29[^43] Impianti delle macchine, impianti per combustibile
+###### Art. 29[^44] Impianti delle macchine, impianti per combustibile
 
 <sup>1</sup> Gli impianti delle macchine e i gruppi ausiliari nonché le installazioni annesse devono essere costruiti e montati in modo ineccepibile dal profilo della tecnica di sicurezza.
 
@@ -322,11 +322,11 @@ La sufficiente stabilità del battello intatto (stabilità battello intatto) dev
 
 <sup>5</sup> I recipienti e le tubature devono essere costruiti in materiale idoneo alla conservazione continua dei combustibili o dei vettori energetici particolari e resistere alle sollecitazioni prevedibili.
 
-###### Art. 29a[^44] Installazioni per vettori energetici particolari
+###### Art. 29a[^45] Installazioni per vettori energetici particolari
 
 Il DATEC emana disposizioni concernenti le installazioni per l’impiego e lo stoccaggio di vettori energetici particolari destinati alla propulsione di battelli e all’esercizio di gruppi ausiliari a bordo di battelli per passeggeri. Le disposizioni si fondano sulle regole riconosciute della tecnica.
 
-###### Art. 30[^45] Timonerie e impianti di governo
+###### Art. 30[^46] Timonerie e impianti di governo
 
 <sup>1</sup> I battelli devono essere equipaggiati con timonerie o impianti di governo affidabili, conformi alla destinazione d’uso, alle dimensioni principali e alle condizioni d’esercizio dei battelli e in grado di garantire una buona manovrabilità.
 
@@ -334,7 +334,7 @@ Il DATEC emana disposizioni concernenti le installazioni per l’impiego e lo st
 
 <sup>3</sup> La posizione del timone o dell’organo di governo dev’essere chiaramente segnalata nel posto di governo e nei posti di governo laterali.
 
-###### Art. 31[^46] Impianti per l’esaurimento della sentina
+###### Art. 31[^47] Impianti per l’esaurimento della sentina
 
 <sup>1</sup> I battelli devono essere equipaggiati con impianti di esaurimento della sentina che consentano di vuotare i compartimenti delimitati da paratie.
 
@@ -342,7 +342,7 @@ Il DATEC emana disposizioni concernenti le installazioni per l’impiego e lo st
 
 <sup>3</sup> Gli impianti per l’esaurimento della sentina devono essere installati in modo da restare utilizzabili in caso di collisione o di falla.
 
-###### Art. 32[^47] Altri impianti per l’esercizio del battello
+###### Art. 32[^48] Altri impianti per l’esercizio del battello
 
 Il DATEC emana disposizioni concernenti l’installazione, l’impiego e la sicurezza di altri impianti per l’esercizio del battello, come caldaie a vapore, impianti ad aria compressa, impianti elettrici e impianti a gas liquido per uso domestico.
 
@@ -368,7 +368,7 @@ Lo scafo deve essere sufficientemente resistente per reggere alle sollecitazioni
 
 <sup>3</sup> I ponti all’aperto accessibili ai passeggeri devono essere circondati da un’impavesata o da una ringhiera di almeno 1 m di altezza, costruite in modo che i bambini piccoli non possano passarvi attraverso e cadere dal battello.
 
-###### Art. 36[^48] Protezione antincendio
+###### Art. 36[^49] Protezione antincendio
 
 <sup>1</sup> I materiali impiegati negli interni come i materiali di rivestimento e d’isolamento e i pavimenti nonché l’arredamento stesso devono essere difficilmente infiammabili.
 
@@ -382,7 +382,7 @@ Lo scafo deve essere sufficientemente resistente per reggere alle sollecitazioni
 
 ###### Art. 37 Principio
 
-<sup>1</sup> I battelli devono essere attrezzati conformemente alle loro dimensioni e destinazione d’uso.[^49]
+<sup>1</sup> I battelli devono essere attrezzati conformemente alle loro dimensioni e destinazione d’uso.[^50]
 
 <sup>2</sup> L’attrezzatura prescritta deve essere mantenuta pronta all’uso e sempre custodita a bordo in un luogo idoneo.
 
@@ -392,7 +392,7 @@ Lo scafo deve essere sufficientemente resistente per reggere alle sollecitazioni
 
 <sup>2</sup> I battelli che navigano su fiumi devono essere inoltre equipaggiati di un’ancora di poppa. Si può rinunciare all’ancora di poppa se il battello, in caso di guasto di un propulsore principale, può essere girato con la forza delle macchine.
 
-###### Art. 39[^50] Impianti di lotta antincendio
+###### Art. 39[^51] Impianti di lotta antincendio
 
 <sup>1</sup> I battelli devono disporre di impianti di estinzione degli incendi costantemente pronti all’uso che consentano di combattere efficacemente ogni genere d’incendio.
 
@@ -410,13 +410,13 @@ Lo scafo deve essere sufficientemente resistente per reggere alle sollecitazioni
 
 <sup>2</sup> A bordo gli attrezzi di salvataggio devono essere custoditi in modo che in caso di necessità possano essere raggiunti facilmente e in modo sicuro e che la loro distribuzione sia possibile senza indugio. Gli attrezzi di salvataggio ed eventuali mezzi ausiliari vanno sottoposti regolarmente a lavori di manutenzione.
 
-<sup>3</sup> L’effettivo minimo di mezzi di salvataggio individuali sui battelli ammonta al 100 per cento del numero di passeggeri massimo iscritto nella licenza di navigazione.[^51]
+<sup>3</sup> L’effettivo minimo di mezzi di salvataggio individuali sui battelli ammonta al 100 per cento del numero di passeggeri massimo iscritto nella licenza di navigazione.[^52]
 
-<sup>4</sup> Il DATEC emana prescrizioni sul tipo di mezzi di salvataggio autorizzati e sulla composizione dell’effettivo totale.[^52]
+<sup>4</sup> Il DATEC emana prescrizioni sul tipo di mezzi di salvataggio autorizzati e sulla composizione dell’effettivo totale.[^53]
 
-# Capitolo 5: Costruzione e attrezzatura di impianti infrastrutturali[^53]
+# Capitolo 5: Costruzione e attrezzatura di impianti infrastrutturali[^54]
 
-###### Art. 41[^54] Principio
+###### Art. 41[^55] Principio
 
 Gli impianti infrastrutturali devono essere costruiti in modo che, se usati correttamente e con la dovuta diligenza, non mettano in pericolo la vita e la salute delle persone.
 
@@ -430,7 +430,7 @@ Gli impianti infrastrutturali devono essere costruiti in modo che, se usati corr
 
 # Capitolo 6: Esercizio
 
-###### Art. 43[^55] Personale
+###### Art. 43[^56] Personale
 
 <sup>1</sup> L’esercizio di un battello, compresa la preparazione delle installazioni e degli impianti per l’esercizio nonché i lavori da effettuare su tali installazioni e impianti al termine delle corse, può essere affidato soltanto a personale che ha assolto la necessaria formazione e superato i dovuti esami.
 
@@ -453,9 +453,9 @@ Stabilisce i requisiti del personale addetto a:
 
 <sup>3</sup> Il DATEC stabilisce l’effettivo minimo dell’equipaggio sui battelli.
 
-<sup>4</sup> All’equipaggio delle imprese di navigazione titolari di una concessione federale si applicano per analogia l’articolo 15, i capitoli 4, 5 e 7 nonché l’articolo 41 capoverso 1 lettera a dell’ordinanza del 4 novembre 2009[^56] sulle attività rilevanti per la sicurezza nel settore ferroviario.[^57]
+<sup>4</sup> All’equipaggio delle imprese di navigazione titolari di una concessione federale si applicano per analogia l’articolo 15, i capitoli 4, 5 e 7 nonché l’articolo 41 capoverso 1 lettera a dell’ordinanza del 4 novembre 2009[^57] sulle attività rilevanti per la sicurezza nel settore ferroviario.[^58]
 
-<sup>5</sup> Le persone designate dalle imprese di navigazione titolari di una concessione federale per effettuare i controlli della capacità di prestare servizio devono occupare una posizione direttiva nel settore della navigazione e disporre della qualifica corrispondente.[^58]
+<sup>5</sup> Le persone designate dalle imprese di navigazione titolari di una concessione federale per effettuare i controlli della capacità di prestare servizio devono occupare una posizione direttiva nel settore della navigazione e disporre della qualifica corrispondente.[^59]
 
 ###### Art. 45 Conduttore
 
@@ -463,9 +463,9 @@ Stabilisce i requisiti del personale addetto a:
 
 <sup>2</sup> L’autorità competente rilascia in base ad un esame teorico e pratico la licenza di condurre. Questa può essere vincolata a condizioni.
 
-<sup>3</sup> Le imprese di navigazione titolari di una concessione federale notificano senza indugio all’UFT le modifiche degli effettivi dei conduttori di battello.[^59]
+<sup>3</sup> Le imprese di navigazione titolari di una concessione federale notificano senza indugio all’UFT le modifiche degli effettivi dei conduttori di battello.[^60]
 
-###### Art. 45a[^60] Direzione tecnica dei battelli con vettori energetici particolari
+###### Art. 45a[^61] Direzione tecnica dei battelli con vettori energetici particolari
 
 <sup>1</sup> Le imprese di navigazione che impiegano vettori energetici particolari per la propulsione di battelli o l’esercizio di gruppi ausiliari nominano un capotecnico e almeno un suo sostituto.
 
@@ -479,7 +479,7 @@ Stabilisce i requisiti del personale addetto a:
 
 <sup>6</sup> Il DATEC può emanare prescrizioni sulla formazione richiesta per i capitecnici e i loro sostituti.
 
-###### Art. 46[^61] Piano d’emergenza e servizio di salvataggio e di sicurezza
+###### Art. 46[^62] Piano d’emergenza e servizio di salvataggio e di sicurezza
 
 <sup>1</sup> L’impresa di navigazione dispone di un piano d’emergenza per garantire che in caso di evento su un battello le persone a bordo possano essere portate tempestivamente in salvo. Se per attuarlo sono necessari servizi d’intervento, il piano d’emergenza è convenuto con tali servizi.
 
@@ -503,11 +503,11 @@ Stabilisce i requisiti del personale addetto a:
 
 # Capitolo 7: Manutenzione
 
-###### Art. 49[^62] Principio
+###### Art. 49[^63] Principio
 
 Le imprese di navigazione provvedono alla manutenzione e al rinnovamento dei propri battelli, delle loro installazioni e attrezzatura nonché degli impianti infrastrutturali in modo che la sicurezza sia garantita in ogni momento.
 
-###### Art. 49a[^63] Ricorso a terzi
+###### Art. 49a[^64] Ricorso a terzi
 
 <sup>1</sup> Se non dispone delle conoscenze o delle installazioni e degli apparecchi necessari a eseguire determinati lavori di manutenzione, l’impresa di navigazione ricorre a terzi di comprovata competenza professionale per la manutenzione dei battelli e degli impianti infrastrutturali.
 
@@ -515,7 +515,7 @@ Le imprese di navigazione provvedono alla manutenzione e al rinnovamento dei pro
 
 <sup>3</sup> Se la pianificazione, l’esecuzione o la sorveglianza della manutenzione effettuate internamente non soddisfano i requisiti, l’autorità competente può ordinare il ricorso a terzi.
 
-###### Art. 50[^64] Controlli, ispezioni, manutenzione e libro di bordo
+###### Art. 50[^65] Controlli, ispezioni, manutenzione e libro di bordo
 
 <sup>1</sup> Le imprese di navigazione provvedono affinché le ispezioni e i controlli prescritti siano eseguiti tempestivamente e secondo le regole della tecnica.
 
@@ -529,19 +529,19 @@ Per ogni battello di un’impresa di navigazione è tenuto un libro di bordo nel
 
 <sup>3</sup> Il DATEC stabilisce i requisiti minimi relativi alle scadenze, al genere e all’ampiezza dei controlli e delle ispezioni periodici dei battelli, delle loro installazioni e attrezzatura nonché degli impianti infrastrutturali.
 
-###### Art. 51[^65] Misure in caso di sicurezza insufficiente
+###### Art. 51[^66] Misure in caso di sicurezza insufficiente
 
 <sup>1</sup> Le imprese di navigazione ritirano dalla circolazione i battelli che non soddisfano più i requisiti di sicurezza.
 
 <sup>2</sup> Non possono continuare a utilizzare impianti d’approdo che non soddisfano più i requisiti di sicurezza.
 
-# Capitolo 8: Norme completive e disposizioni penali[^66]
+# Capitolo 8: Norme completive e disposizioni penali[^67]
 
 ###### Art. 52 Contratto di trasporto
 
-Per il contratto di trasporto sono applicabili le prescrizioni della legge del 4 ottobre 1985[^67] sul trasporto pubblico e quelle della relativa ordinanza del 5 novembre 1986[^68].
+Per il contratto di trasporto sono applicabili le prescrizioni della legge del 4 ottobre 1985[^68] sul trasporto pubblico e quelle della relativa ordinanza del 5 novembre 1986[^69].
 
-###### Art. 53[^69]
+###### Art. 53[^70]
 
 ###### Art. 54 Disposizioni penali
 
@@ -555,7 +555,7 @@ Il DATEC emana le disposizioni d’esecuzione.
 
 ###### Art. 56 Modificazione del diritto vigente
 
-…[^70]
+...[^71]
 
 ###### Art. 57 Disposizioni transitorie
 
@@ -565,13 +565,13 @@ Il DATEC emana le disposizioni d’esecuzione.
 
 <sup>3</sup> Per i battelli che al momento dell’entrata in vigore della presente ordinanza sono già impostati, è applicabile il diritto precedente.
 
-<sup>4</sup> In caso di trasformazioni di battelli, occorre adeguare alle nuove prescrizioni soltanto i settori direttamente interessati dai lavori di trasformazione. Se un battello viene trasformato in modo da poter essere alimentato da vettori energetici particolari, l’autorità competente decide, in considerazione dei pericoli che può presentare il vettore energetico in questione, sui settori che devono essere adeguati alle prescrizioni.[^71]
+<sup>4</sup> In caso di trasformazioni di battelli, occorre adeguare alle nuove prescrizioni soltanto i settori direttamente interessati dai lavori di trasformazione. Se un battello viene trasformato in modo da poter essere alimentato da vettori energetici particolari, l’autorità competente decide, in considerazione dei pericoli che può presentare il vettore energetico in questione, sui settori che devono essere adeguati alle prescrizioni.[^72]
 
 <sup>5</sup> Qualora s’intenda aumentare la capacità di un battello, l’autorità competente stabilisce quali requisiti occorra soddisfare. Le ispezioni e le prove necessarie per l’autorizzazione di aumento di capacità saranno effettuate conformemente alle nuove prescrizioni.
 
-<sup>6</sup> Le prescrizioni concernenti la costruzione e l’attrezzatura di impianti non si applicano agli impianti infrastrutturali che sono già in servizio all’entrata in vigore della presente ordinanza. Tuttavia questi vanno adeguati alle nuove prescrizioni in caso di ampliamenti, trasformazioni o riparazioni importanti.[^72]
+<sup>6</sup> Le prescrizioni concernenti la costruzione e l’attrezzatura di impianti non si applicano agli impianti infrastrutturali che sono già in servizio all’entrata in vigore della presente ordinanza. Tuttavia questi vanno adeguati alle nuove prescrizioni in caso di ampliamenti, trasformazioni o riparazioni importanti.[^73]
 
-###### Art. 57a[^73] Disposizioni transitorie della modifica dell’11 dicembre 2015
+###### Art. 57a[^74] Disposizioni transitorie della modifica dell’11 dicembre 2015
 
 <sup>1</sup> Le caldaie a vapore e gli impianti ad aria compressa che erano ammessi sui battelli per passeggeri secondo il diritto previgente, ma che dopo l’entrata in vigore della modifica dell’11 dicembre 2015 non adempiono i requisiti di cui all’articolo 17*b*, possono continuare a essere impiegati finché dai controlli periodici prescritti non risultano criticità e la sicurezza dell’esercizio è garantita.
 
@@ -598,7 +598,7 @@ La presente ordinanza entra in vigore il 1° maggio 1994.
 [^5]: RS 747.201.1
 [^6]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
 [^7]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^8]: Nuova espressione giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159). Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: Nuova espr. giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159). Di detta mod. è tenuto conto in tutto il presente testo.
 [^9]: [RU 1987 1052 1795, 1992 573 art. 25 cpv. 3, 1993 1375 art. 7 2599, 1996 146 n. I 3 470 art. 55 cpv. 3. RU 1999 754 all. n. 1]. Vedi ora l’O del 25 nov. 1998 sugli emolumenti dell’UFT (RS 742.102).
 [^10]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
 [^11]: Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
@@ -627,40 +627,41 @@ La presente ordinanza entra in vigore il 1° maggio 1994.
 [^34]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
 [^35]: RS 742.101
 [^36]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^37]: Nuova espressione giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159). Di detta mod. è tenuto conto in tutto il presente testo.
-[^38]: Nuova espressione giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159). Di detta mod. è tenuto conto in tutto il presente testo.
-[^39]: Nuova espressione giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159). Di detta mod. è tenuto conto in tutto il presente testo.
-[^40]: Nuova espressione giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^41]: Nuova espressione giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^42]: Nuova espressione giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159). Di detta mod. è tenuto conto in tutto il presente testo.
-[^43]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^44]: Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^45]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^37]: Nuova espr. giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159). Di detta mod. è tenuto conto in tutto il presente testo.
+[^38]: Nuova espr. giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159). Di detta mod. è tenuto conto in tutto il presente testo.
+[^39]: Nuova espr. giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159). Di detta mod. è tenuto conto in tutto il presente testo.
+[^40]: Nuova espr. giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^41]: Nuova espr. giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^42]: Abrogato dal n. I dell’O dell’11 dic. 2015, con effetto dal 1° feb. 2021 (RU 2016 159).
+[^43]: Nuova espr. giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159). Di detta mod. è tenuto conto in tutto il presente testo.
+[^44]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^45]: Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
 [^46]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
 [^47]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
 [^48]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
 [^49]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
 [^50]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^51]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 911).
+[^51]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
 [^52]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 911).
-[^53]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^53]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 911).
 [^54]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
 [^55]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^56]: RS 742.141.2
-[^57]: Introdotto dal n. I 8 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2) (RU 2009 5959). Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^56]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^57]: RS 742.141.2
 [^58]: Introdotto dal n. I 8 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2) (RU 2009 5959). Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^59]: Introdotto dal n. I 8 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
-[^60]: Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^61]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^59]: Introdotto dal n. I 8 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2) (RU 2009 5959). Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^60]: Introdotto dal n. I 8 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
+[^61]: Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
 [^62]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^63]: Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^64]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^63]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^64]: Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
 [^65]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^66]: Nuovo testo giusta il n. II 73 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^67]: [RU 1986 1974, 1994 2290 n. V, 1995 3517 n. I 10 4093 all. n. 13, 1998 2856. RU 2009 5597 n. III]. Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
-[^68]: [RU 1986 1991, 1994 1848, 1996 3035, 1999 719, 2004 2697. RU 2009 6025 art. 6]. Vedi ora l’O del 4 nov. 2009 sul trasporto di viaggiatori (RS 745.11).
-[^69]: Abrogato dal n. II 73 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^70]: Le mod. possone essere consultate alla RU 1994 1011.
-[^71]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^66]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^67]: Nuovo testo giusta il n. II 73 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^68]: [RU 1986 1974, 1994 2290 n. V, 1995 3517 n. I 10 4093 all. n. 13, 1998 2856. RU 2009 5597 n. III]. Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
+[^69]: [RU 1986 1991, 1994 1848, 1996 3035, 1999 719, 2004 2697. RU 2009 6025 art. 6]. Vedi ora l’O del 4 nov. 2009 sul trasporto di viaggiatori (RS 745.11).
+[^70]: Abrogato dal n. II 73 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^71]: Le mod. possone essere consultate alla RU 1994 1011.
 [^72]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
-[^73]: Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^73]: Nuovo testo giusta il n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
+[^74]: Introdotto dal n. I dell’O dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 159).
