@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "181.1"
 title: "Loi d'organisation judiciaire"
 lang: "fr"
-version: "2020-12-16"
-source: "https://www.lexfind.ch/tolv/192295/fr"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/200184/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8719"
 format: "pdf"
 ---
@@ -413,9 +413,9 @@ ou
 b) une visite des lieux doit être effectuée.
 Effectifs
 
-Art. 307) Quatre à six postes de juges permanents sont attribués au
+Art. 307)26) Quatre à six postes de juges permanents sont attribués au
 Tribunal de première instance. En outre, le Parlement désigne au maximum
-cinq juges suppléants parmi les personnes éligibles selon l'article 7.
+dix juges suppléants parmi les personnes éligibles selon l'article 7.
 
 Présidence et
 vice-présidence
@@ -1037,7 +1037,7 @@ Entrée en vigueur le 1er janvier 2001 : les autres dispositions
 1er décembre 2010
 8) Nouvelle teneur selon le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1 er janvier
 2011
-9) Abrogé(e) par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1 er janvier 2011
+9) Abrogé(e) par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier 2011
 10) Introduit par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1 er janvier 2011
 11) Introduite par le ch. I de la loi du 16 juin 2010. Abrogée par le ch. I de la loi du 29 janvier
 2014, en vigueur depuis le 1er mai 2014
@@ -1057,7 +1057,7 @@ liés au changement de statut des magistrats, fonctionnaires, employés de l’E
 enseignants, en vigueur depuis le 1er janvier 2015
 20) Nouvelle teneur selon le ch. I de la loi du 9 décembre 2015, en vigueur depuis le
 1er mars 2016
-21) Introduit par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
+21) Introduit par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1er mars 2016
 22) Abrogée par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
 23) Nouvelle teneur selon le ch. I de la loi du 27 avril 2016, en vigueur depuis le 1 er août
 2016
@@ -1066,6 +1066,8 @@ enseignants, en vigueur depuis le 1er janvier 2015
 25) Abrogé par l'article 65, alinéa 3, de la loi d'organisation du Parlement de la République
 et Canton du Jura du 30 septembre 2020 (RSJU 171.21), en vigueur depuis le
 16 décembre 2020
+26) Nouvelle teneur selon le ch. I de la loi du 18 novembre 2020, en vigueur depuis le
+1er février 2021
 2)
 
 20
