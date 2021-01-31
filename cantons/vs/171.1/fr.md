@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193028/fr"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/200675/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 sur l'organisation des Conseils et les rapports
 entre les pouvoirs
 (LOCRP)
-du 28.03.1996 (état 01.01.2021)
+du 28.03.1996 (état 01.02.2021)
 
 Le Grand Conseil du canton du Valais
 vu les articles 30 et suivants, 100 à 102 et 104 de la Constitution cantonale;
@@ -621,7 +621,7 @@ Il adopte de sa propre initiative son règlement interne.
 
 Art. 36
 
-Délégation
+Délégation *
 
 Le Grand Conseil ne délègue son pouvoir de légiférer qu'exceptionnellement et en respectant les règles fixées par la Constitution.
 1
@@ -1515,6 +1515,12 @@ L'ordonnance précise expressément les dispositions qui sont soumises à
 l'approbation parlementaire. Les abrogations et modifications de ces dispositions sont soumises aux mêmes règles.
 2
 
+Art. 90a * Consultation des ordonnances
+Dans le cadre du processus législatif, le Conseil d’Etat informe le Grand
+Conseil de l’élaboration ou de la modification d’ordonnances. La commission compétente peut exiger du Conseil d’Etat qu’un projet d’ordonnance
+ou de modification d’ordonnance lui soit soumis pour consultation.
+1
+
 Art. 91
 
 Application du droit fédéral
@@ -1538,6 +1544,9 @@ Compétences financières
 Les compétences financières du Conseil d'Etat sont fixées par la législation, en particulier celle sur la gestion et le contrôle administratifs et financiers du canton.
 1
 
+28
+
+171.1
 Art. 93
 
 Représentation
@@ -1548,9 +1557,6 @@ Le Conseil d'Etat est chargé des rapports du canton avec les autorités fédér
 En particulier, il assure la coopération avec la Confédération et les cantons et les régions transfrontalières.
 2
 
-28
-
-171.1
 Il peut agir en justice au nom de l'Etat et représenter le Grand Conseil devant les tribunaux, à moins que le Grand Conseil n'en décide autrement.
 3
 
@@ -1595,14 +1601,13 @@ les budgets;
 les comptes et rapports de gestion;
 les rapports spéciaux.
 …
+29
 
+171.1
 En l'absence de disposition spéciale, l'article 48 alinéas 2 et 3 de la pré sente loi est applicable quant au mode de traitement de ces rapports par le
 Grand Conseil.
 2
 
-29
-
-171.1
 4.1.1.1 Messages et rapports du Conseil d'Etat
 Art. 97 *
 
@@ -1651,8 +1656,11 @@ communes. *
 
 5
 
+30
+
 Le message cite toutes les sources utilisées. *
 
+171.1
 Art. 101
 
 Déclarations
@@ -1662,9 +1670,6 @@ Conseil au sujet d'événements ou de problèmes importants survenus dans
 le canton ou rencontrés au sein de l'administration.
 1
 
-30
-
-171.1
 Le Conseil d'Etat porte à la connaissance du Grand Conseil les réponses
 aux procédures de consultation fédérale revêtant une importance d'intérêt
 général.
@@ -1713,14 +1718,14 @@ La présence du Conseil d'Etat est obligatoire lorsque la commission le décide 
 entendu.
 3
 
+31
+
+171.1
 Le Conseil d'Etat peut se faire représenter par l'un de ses membres ou se
 faire accompagner d'experts ou de fonctionnaires cantonaux à moins que
 la commission n'en décide autrement.
 4
 
-31
-
-171.1
 Lorsqu'une commission autre que celles de haute surveillance formule
 des recommandations, de nouvelles propositions ou émet un avis divergent
 de celui du Conseil d'Etat, elle invite ce dernier à se déterminer avant de
@@ -1770,8 +1775,11 @@ des mesures pour contenir les abus.
 
 2
 
+32
+
 En cas de contestation, le Grand Conseil tranche.
 
+171.1
 Les impacts financiers des interventions parlementaires sont évalués dès
 que possible par le Conseil d'Etat, au plus tard lors du traitement, et
 doivent être accompagnés d'un tableau actualisé présentant les incidences
@@ -1779,9 +1787,6 @@ financières (coût et financement) de l'ensemble des motions et postulats
 acceptés par le Grand Conseil. *
 3
 
-32
-
-171.1
 Art. 106
 
 Urgence
@@ -1827,6 +1832,9 @@ Un projet d'article constitutionnel, d'acte législatif ou de décision suscepti
 
 L'initiative doit être rédigée de toutes pièces et dûment motivée.
 
+33
+
+171.1
 Art. 109
 
 Examen
@@ -1836,9 +1844,6 @@ considération par le Grand Conseil peut proposer d'en modifier le texte ou
 de lui opposer un contre-projet.
 1
 
-33
-
-171.1
 4.1.2.3 Motion
 Art. 110
 
@@ -1882,6 +1887,9 @@ L'interpellation ne peut viser qu'un seul sujet.
 Aucun vote ne peut intervenir à la suite de la discussion d'une interpellation.
 3
 
+34
+
+171.1
 4.1.2.6 Résolution
 Art. 113
 
@@ -1894,9 +1902,6 @@ Une proposition susceptible d'être l'objet d'une initiative parlementaire,
 d'une motion et d'un postulat ne peut tendre au vote d'une résolution.
 2
 
-34
-
-171.1
 En cas d'événements politiques particulièrement graves pour le canton, le
 président du Grand Conseil, en accord avec le bureau et le Conseil d'Etat,
 peut proposer un projet de résolution ayant le caractère d'un message au
@@ -1936,6 +1941,9 @@ transmet, avec son préavis, au Conseil d'Etat. Dans ce cas, la question de
 la recevabilité peut être soulevée lors des débats du Grand Conseil consacrés à l'examen, au fond, de l'initiative.
 3
 
+35
+
+171.1
 Art. 116
 
 Délibérations sur la recevabilité
@@ -1945,9 +1953,6 @@ la suite du rapport de la commission de justice, soit lors de l'examen au
 fond de l'initiative.
 1
 
-35
-
-171.1
 Le Grand Conseil peut scinder une initiative qui ne respecte pas l'unité de
 la matière ou n'invalider que partiellement une initiative dont une seule partie n'est manifestement pas conforme au droit selon que les différentes parties en elles-mêmes, respectivement les parties qui subsistent, sont valides
 ou non.
@@ -2000,14 +2005,14 @@ Le Conseil d'Etat, la commission chargée de l'examen de l'initiative et les
 députés peuvent proposer l'élaboration d'un contre-projet.
 1
 
+36
+
+171.1
 Si le Grand Conseil l'accepte, il charge, en leur fixant un délai, le Conseil
 d'Etat ou la commission chargée de l'examen de l'initiative d'élaborer les
 textes correspondants.
 2
 
-36
-
-171.1
 Le Grand Conseil adopte en premier lieu et en deux débats les textes du
 contre-projet. Puis il statue sur l'initiative. S'il adopte celle-ci, le contre-projet devient caduc. S'il la rejette, l'initiative et le contre-projet sont soumis au
 vote du peuple.
@@ -2052,6 +2057,9 @@ Le Grand Conseil adopte, dans le délai de deux ans, les textes d'une initiative
 
 Si l'initiative porte sur la révision totale, ce délai est prolongé de deux ans.
 
+37
+
+171.1
 4.1.3.2 Référendum extraordinaire
 Art. 123
 
@@ -2062,9 +2070,6 @@ soumis au référendum facultatif doit être prise, au plus tard, le dernier jou
 de la session au cours de laquelle cet acte a été adopté.
 1
 
-37
-
-171.1
 Le Conseil d'Etat, la commission chargée de l'examen de l'acte soumis au
 référendum et les députés peuvent demander le vote du Grand Conseil,
 soit directement après le vote final, soit à l'ouverture de la dernière séance
@@ -2104,13 +2109,13 @@ Les recours en grâce et les demandes de naturalisation sont traités selon
 la législation spéciale en sessions de mai et de novembre.
 1
 
+38
+
+171.1
 En cas de besoin et pour permettre d'accélerer la procédure de naturalisation, les demandes de naturalisation peuvent être également traitées à
 d'autres sessions. *
 2
 
-38
-
-171.1
 4.2 Rapports entre le Grand Conseil et les autorités judiciaires
 Art. 127
 
@@ -3453,6 +3458,7 @@ modifié
 13.09.2019
 13.09.2019
 13.09.2019
+09.09.2020
 
 01.01.2021
 01.01.2021
@@ -3460,6 +3466,7 @@ modifié
 01.01.2021
 01.01.2021
 01.01.2021
+01.02.2021
 
 Art. 131 al. 1, a)
 Art. 131 al. 1, b)
@@ -3467,6 +3474,7 @@ Art. 133 al. 1, e)
 Art. 135 al. 3
 Art. 136 al. 1
 Art. 137 al. 2
+Art. 36
 
 modifié
 modifié
@@ -3474,6 +3482,15 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
+
+09.09.2020
+
+01.02.2021
+
+Art. 90a
+
+introduit
 
 BO/Abl. 9/2013,
 52/2013
@@ -3513,6 +3530,10 @@ RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
+RO/AGS 2021-033,
+2021-034
+RO/AGS 2021-033,
+2021-034
 
 50
 
@@ -3727,11 +3748,11 @@ Art. 32
 
 01.05.2002
 
-Art. 44 al. 2
+Art. 36
 
-09.10.2008
+09.09.2020
 
-01.03.2009
+01.02.2021
 
 modifié
 modifié
@@ -3739,7 +3760,7 @@ révisé
 totalement
 révisé
 totalement
-modifié
+titre modifié
 
 BO/Abl. 45/2008,
 8/2009
@@ -3778,8 +3799,8 @@ BO/Abl. 33/2001
 BO/Abl. 33/2001
 BO/Abl. 33/2001
 BO/Abl. 33/2001
-BO/Abl. 45/2008,
-8/2009
+RO/AGS 2021-033,
+2021-034
 
 51
 
@@ -3798,14 +3819,22 @@ Entrée en
 vigueur
 01.03.2009
 
+Art. 44 al. 2
 Art. 44 al. 3
+
+modifié
+
+09.10.2008
+
+01.03.2009
+
+introduit
+
 Art. 49 al. 1
 Art. 50 al. 1
 Art. 50 al. 2
 Art. 50 al. 3
 Titre 2.3.5
-
-introduit
 
 28.06.2001
 28.06.2001
@@ -4001,22 +4030,8 @@ Art. 71 al. 4
 
 introduit
 
-Art. 71 al. 5
-
-09.10.2008
-
-01.03.2009
-
-introduit
-
-Art. 71a
-
-28.06.2001
-
-01.05.2002
-
-introduit
-
+BO/Abl. 45/2008,
+8/2009
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 33/2001
@@ -4069,9 +4084,6 @@ BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
 8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 33/2001
 
 52
 
@@ -4090,10 +4102,22 @@ Entrée en
 vigueur
 01.03.2009
 
+Art. 71 al. 5
+Art. 71a
 Art. 71a al. 1
-Art. 71a al. 2
 
+introduit
+
+28.06.2001
+09.10.2008
+
+01.05.2002
+01.03.2009
+
+introduit
 modifié
+
+Art. 71a al. 2
 
 09.10.2008
 
@@ -4123,14 +4147,22 @@ Art. 87
 
 01.01.2014
 
+Art. 90a
+
+09.09.2020
+
+01.02.2021
+
+révisé
+totalement
+introduit
+
 Art. 96 al. 1, a)
 
 15.12.2004
 
 01.05.2005
 
-révisé
-totalement
 modifié
 
 Art. 96 al. 1, b)
@@ -4278,34 +4310,16 @@ Art. 110 al. 1
 modifié
 
 Art. 113 al. 3
-Art. 118 al. 4
 
 28.06.2001
-09.10.2008
 
 01.05.2002
-01.03.2009
-
-modifié
-modifié
-
-Art. 124 al. 1
-
-09.10.2008
-
-01.03.2009
 
 modifié
 
-Art. 126
-
-09.10.2008
-
-01.03.2009
-
-révisé
-totalement
-
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 33/2001
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
@@ -4316,6 +4330,8 @@ BO/Abl. 45/2008,
 8/2009
 BO/Abl. 9/2013,
 52/2013
+RO/AGS 2021-033,
+2021-034
 BO/Abl. 2/2005,
 17/2005
 BO/Abl. 2/2005,
@@ -4355,12 +4371,6 @@ BO/Abl. 45/2008,
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 33/2001
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
 
 53
 
@@ -4373,16 +4383,40 @@ Modification
 
 Source publication
 
-12.09.2007
+09.10.2008
 
 Entrée en
 vigueur
-01.01.2008
+01.03.2009
+
+Art. 118 al. 4
+Art. 124 al. 1
+
+modifié
+
+09.10.2008
+
+01.03.2009
+
+modifié
+
+Art. 126
+
+09.10.2008
+
+01.03.2009
 
 Art. 126 al. 2
-Art. 128 al. 3
 
+12.09.2007
+
+01.01.2008
+
+révisé
+totalement
 introduit
+
+Art. 128 al. 3
 
 09.10.2008
 
@@ -4514,6 +4548,12 @@ Art. 139 al. 3
 modifié
 abrogé
 
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
 BO/Abl. 40/2007,
 2/2008
 BO/Abl. 45/2008,

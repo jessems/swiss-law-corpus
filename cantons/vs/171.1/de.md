@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193028/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/200675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Organisation der Räte und die
 Beziehungen zwischen den Gewalten
 (GORBG)
-vom 28.03.1996 (Stand 01.01.2021)
+vom 28.03.1996 (Stand 01.02.2021)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 30 und folgende, 100 bis 102 und 104 der Kantonsverfassung;
@@ -604,7 +604,7 @@ Er verabschiedet sein internes Reglement in eigener Kompetenz.
 
 Art. 36
 
-Delegation
+Delegation und Kontrolle *
 
 Der Grosse Rat delegiert seine Gesetzgebungsbefugnis nur ausnahmsweise und in Beachtung der in der Verfassung festgelegten Regeln.
 1
@@ -1487,6 +1487,13 @@ Rat unterworfen.
 Die Verordnung gibt ausdrücklich die Bestimmungen an, die der parlamentarischen Genehmigung unterstellt sind. Die Aufhebung und Abänderung dieser Bestimmungen unterliegen den gleichen Regeln.
 2
 
+Art. 90a * Konsultation der Verordnungen
+Im Rahmen des Gesetzgebungsverfahrens informiert der Staatsrat den
+Grossen Rat über die Ausarbeitung oder Abänderung von Verordnungen.
+Die zuständige Kommission kann vom Staatsrat verlangen, dass ihr der
+Entwurf einer Verordnung oder Verordnungsänderung zur Konsultation unterbreitet wird.
+1
+
 Art. 91
 
 Ausführung des Bundesrechts
@@ -1494,6 +1501,9 @@ Ausführung des Bundesrechts
 Der Staatsrat erlässt nur dann Ausführungsbestimmungen zum Bundesrecht, wenn dieses ausdrücklich seine Zuständigkeit festlegt.
 1
 
+28
+
+171.1
 Diese Bestimmungen werden in Form einer Ausführungsverordnung zum
 Bundesrecht erlassen.
 2
@@ -1503,9 +1513,6 @@ oder übergangsrechtliche Zuständigkeit des Staatsrates vorsieht, arbeitet
 letzterer ohne Verzug den ordentlichen Gesetzgebungsentwurf aus und unterbreitet ihn dem Grossen Rat.
 3
 
-28
-
-171.1
 3.2.3 Andere Befugnisse
 Art. 92
 
@@ -3395,6 +3402,7 @@ geändert
 13.09.2019
 13.09.2019
 13.09.2019
+09.09.2020
 
 01.01.2021
 01.01.2021
@@ -3402,6 +3410,7 @@ geändert
 01.01.2021
 01.01.2021
 01.01.2021
+01.02.2021
 
 Art. 131 Abs. 1, a)
 Art. 131 Abs. 1, b)
@@ -3409,6 +3418,7 @@ Art. 133 Abs. 1, e)
 Art. 135 Abs. 3
 Art. 136 Abs. 1
 Art. 137 Abs. 2
+Art. 36
 
 geändert
 geändert
@@ -3416,6 +3426,15 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+
+09.09.2020
+
+01.02.2021
+
+Art. 90a
+
+eingefügt
 
 Quelle Publikation
 BO/Abl. 40/2014,
@@ -3446,6 +3465,10 @@ RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
 RO/AGS 2020-054
+RO/AGS 2021-033,
+2021-034
+RO/AGS 2021-033,
+2021-034
 
 51
 
@@ -3620,24 +3643,32 @@ Art. 27 Abs. 1
 Art. 27 Abs. 2
 Art. 31
 Art. 32
+Art. 36
+
+28.06.2001
+28.06.2001
+28.06.2001
+28.06.2001
+09.09.2020
+
+01.05.2002
+01.05.2002
+01.05.2002
+01.05.2002
+01.02.2021
+
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+Titel geändert
+
 Art. 44 Abs. 2
 
-28.06.2001
-28.06.2001
-28.06.2001
-28.06.2001
 09.10.2008
 
-01.05.2002
-01.05.2002
-01.05.2002
-01.05.2002
 01.03.2009
 
-geändert
-geändert
-totalrevidiert
-totalrevidiert
 geändert
 
 Art. 44 Abs. 3
@@ -3650,21 +3681,13 @@ eingefügt
 
 Art. 49 Abs. 1
 Art. 50 Abs. 1
-Art. 50 Abs. 2
-Art. 50 Abs. 3
 
-28.06.2001
-28.06.2001
 28.06.2001
 28.06.2001
 
 01.05.2002
 01.05.2002
-01.05.2002
-01.05.2002
 
-geändert
-geändert
 geändert
 geändert
 
@@ -3715,26 +3738,34 @@ BO/Abl. 33/2001
 BO/Abl. 33/2001
 BO/Abl. 33/2001
 BO/Abl. 33/2001
+RO/AGS 2021-033,
+2021-034
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
 8/2009
-BO/Abl. 33/2001
-BO/Abl. 33/2001
 BO/Abl. 33/2001
 BO/Abl. 33/2001
 
 171.1
 Element
+Art. 50 Abs. 2
+Art. 50 Abs. 3
 Titel 2.3.5
 
 Beschluss
+28.06.2001
+28.06.2001
 09.10.2008
 
 Inkrafttreten
+01.05.2002
+01.05.2002
 01.03.2009
 
 Änderung
+geändert
+geändert
 eingefügt
 
 Art. 51a
@@ -3941,15 +3972,9 @@ Art. 71a Abs. 2
 
 geändert
 
-Art. 71a Abs. 3
-
-09.10.2008
-
-01.03.2009
-
-geändert
-
 Quelle Publikation
+BO/Abl. 33/2001
+BO/Abl. 33/2001
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
@@ -4003,14 +4028,12 @@ BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
 8/2009
-BO/Abl. 45/2008,
-8/2009
 
 53
 
 171.1
 Element
-Art. 77a
+Art. 71a Abs. 3
 
 Beschluss
 09.10.2008
@@ -4019,6 +4042,14 @@ Inkrafttreten
 01.03.2009
 
 Änderung
+geändert
+
+Art. 77a
+
+09.10.2008
+
+01.03.2009
+
 eingefügt
 
 Art. 87
@@ -4028,6 +4059,14 @@ Art. 87
 01.01.2014
 
 totalrevidiert
+
+Art. 90a
+
+09.09.2020
+
+01.02.2021
+
+eingefügt
 
 Art. 96 Abs. 1, a)
 
@@ -4217,33 +4256,17 @@ Art. 126 Abs. 2
 
 eingefügt
 
-Art. 128 Abs. 3
-
-09.10.2008
-
-01.03.2009
-
-geändert
-
-Art. 129
-Art. 130a
-
-11.02.2009
-15.12.2004
-
-01.01.2011
-01.05.2005
-
-aufgehoben
-eingefügt
-
 54
 
 Quelle Publikation
 BO/Abl. 45/2008,
 8/2009
+BO/Abl. 45/2008,
+8/2009
 BO/Abl. 9/2013,
 52/2013
+RO/AGS 2021-033,
+2021-034
 BO/Abl. 2/2005,
 17/2005
 BO/Abl. 2/2005,
@@ -4291,14 +4314,32 @@ BO/Abl. 45/2008,
 8/2009
 BO/Abl. 40/2007,
 2/2008
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 13/2009
-BO/Abl. 2/2005,
-17/2005
 
 171.1
 Element
+Art. 128 Abs. 3
+
+Beschluss
+09.10.2008
+
+Inkrafttreten
+01.03.2009
+
+Änderung
+geändert
+
+Art. 129
+Art. 130a
+
+11.02.2009
+15.12.2004
+
+01.01.2011
+01.05.2005
+
+aufgehoben
+eingefügt
+
 Art. 131 Abs. 1, a)
 Art. 131 Abs. 1, b)
 Art. 132 Abs. 1
@@ -4317,7 +4358,6 @@ Art. 136 Abs. 1
 Art. 137 Abs. 2
 Art. 138 Abs. 2
 
-Beschluss
 13.09.2019
 13.09.2019
 28.06.2001
@@ -4336,7 +4376,6 @@ Beschluss
 13.09.2019
 16.11.2017
 
-Inkrafttreten
 01.01.2021
 01.01.2021
 01.05.2002
@@ -4355,7 +4394,6 @@ Inkrafttreten
 01.01.2021
 01.08.2018
 
-Änderung
 geändert
 geändert
 geändert
@@ -4415,6 +4453,11 @@ geändert
 aufgehoben
 
 Quelle Publikation
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 13/2009
+BO/Abl. 2/2005,
+17/2005
 RO/AGS 2020-054
 RO/AGS 2020-054
 BO/Abl. 33/2001
