@@ -1,191 +1,197 @@
 ---
 jurisdiction: "ZH"
 number: "415.311"
-title: "Reglement über die Aufnahmeprüfung an die Universität Zürich"
+title: "Verordnung über die Aufnahmeprüfung an die Universität Zürich"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/124358/de"
+version: "2021-02-01"
+source: "https://zh.odat.ch/cc/415.311-112.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22338"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement über die Aufnahmeprüfung an die Universität Zürich
+Verordnung über die Aufnahmeprüfung an die Universität Zürich
 
-415.311
+(vom 2. November 2020)[^1][^2]
 
-Reglement
-über die Aufnahmeprüfung an die Universität Zürich
-(vom 16. Dezember 2002)1, 2
-1. Teil: Allgemeine Bestimmungen
-§ 1. 1 Die Universität Zürich führt für Personen, die nicht im AufnahmeBesitz von anerkannten Ausweisen für die Immatrikulation sind, prüfung und
-Aufnahmeprüfungen im Sinne von § 13 Abs. 2 Ziffer 3 des Gesetzes reduzierte
-Aufnahmeüber die Universität Zürich vom 15. März 19983 durch.
-prüfung
-2 Für Personen mit teilweise anerkannten Vorbildungsausweisen
-werden reduzierte Aufnahmeprüfungen durchgeführt, die aus einzelnen Fächern gemäss § 8 dieses Reglements bestehen.
-3 Die bestandene Aufnahmeprüfung bzw. reduzierte Aufnahmeprüfung berechtigt zur Immatrikulation an allen Fakultäten der Universität Zürich, mit Ausnahme der Medizinischen und der Veterinärmedizinischen Fakultät.
-§ 2. Die Anforderungen der Aufnahmeprüfung und der reduzier- Anforderungen
-ten Aufnahmeprüfung richten sich im Wesentlichen nach den von der
-Schweizerischen Maturitätskommission erlassenen Richtlinien für die
-schweizerische Maturitätsprüfung.
-§ 3. 1 Für Organisation und Durchführung der Prüfungen ist die Organisation
-Zulassungskommission der Universität Zürich zuständig. Sie bestimmt und
-Durchführung
-die Prüfenden sowie die Expertinnen und Experten.
-2 Der konkrete Fächerkanon der reduzierten Aufnahmeprüfung
-wird vom Rektoratsdienst, Leitung Ressort Studierende, festgelegt.
+Der Universitätsrat beschliesst:
 
-2. Teil: Zulassung, Prüfungstermine, An- und Abmeldung
-§ 4. Zur Prüfung zugelassen wird, wer bis zu dem auf die Prüfung Zulassung
-folgenden Jahresende das 18. Altersjahr zurückgelegt hat. In begründeten Fällen kann die Zulassungskommission Ausnahmen bewilligen.
-§ 5.4 1 Die Prüfungen finden jedes Jahr im Sommer statt.
-Prüfungs2 Die Prüfungstermine und die Anmeldefristen werden im Vor- termine und
-Anmeldefristen
-lesungsverzeichnis der Universität veröffentlicht. Die Anmeldefrist
-läuft sechs Wochen vor Beginn der betreffenden Prüfungen ab.
+# A. Allgemeine Bestimmungen
 
-1. 10. 06 - 54
+###### § 1 Gegenstand
 
-1
+Diese Verordnung regelt die Aufnahmeprüfung an der Universität Zürich (UZH).
 
-415.311 Reglement über die Aufnahmeprüfung an die Universität Zürich
-Anmeldung
+###### § 2 Ausführungsbestimmungen
 
-§ 6. Die Kandidatinnen und Kandidaten melden sich bei der
-Universitätskanzlei zur Prüfung an. Dabei sind folgende Unterlagen
-einzureichen:
-1. das ausgefüllte Anmeldeformular mit den gewählten Prüfungsfächern,
-2. die Formulare mit den gewählten Spezialgebieten und die Literaturlisten,
-3. ein Lebenslauf in tabellarischer Form, aus welchem insbesondere
-der bisherige Ausbildungsgang ersichtlich ist,
-4. der Beleg über die Bezahlung der Prüfungsgebühr.
+Die Universitätsleitung erlässt Ausführungsbestimmungen zu dieser Verordnung.
 
-Abmeldung
-von der Prüfung
+###### § 3 Prüfungsziele und -inhalte
 
-§ 7. 1 Die Abmeldung von der Prüfung ist ohne Begründung bis
-zehn Arbeitstage vor Beginn einer Prüfungsperiode, danach nur noch
-aus wichtigen Gründen möglich.
-2 Die verspätete Abmeldung ohne Vorliegen wichtiger Gründe hat
-das Nichtbestehen der Prüfung zur Folge.
+Die Prüfungsziele und -inhalte für die einzelnen Fächer der Aufnahmeprüfung richten sich im Wesentlichen nach den von der Schweizerischen Maturitätskommission erlassenen Richtlinien für die schweizerische Maturitätsprüfung.
 
-3. Teil: Prüfung
-Prüfungsfächer
+###### § 4 Zulassungsvoraussetzungen
 
-§ 8. 1 Die Aufnahmeprüfung umfasst folgende Fächer:
-1. Erstsprache (Deutsch, Französisch oder Italienisch),
-2. eine Zweitsprache aus Deutsch, Französisch, Italienisch, Spanisch,
-Latein, Griechisch, wobei die gemäss Ziffer 1 gewählte Sprache
-ausgeschlossen und Deutsch obligatorisch entweder unter Ziffer 1
-oder Ziffer 2 zu belegen ist,
-3. Englisch,
-4. Mathematik,
-5. Geschichte,
-6. vier Fächer aus den fünf Fächern Biologie, Physik, Chemie, Geografie, Wirtschaft und Recht.
-2 In den Fächern 1–4 wird schriftlich und mündlich, in den Fächern
-5–6 wird nur mündlich geprüft.
+<sup>1</sup> Zur Aufnahmeprüfung kann nur zugelassen werden, wer bis zu dem auf die Aufnahmeprüfung folgenden 31. Dezember das 18. Altersjahr zurücklegen wird. In begründeten Fällen kann die Abteilung Studierende nach Rücksprache mit der Zulassungskommission Ausnahmen bewilligen.
 
-Prüfungsfrist
+<sup>2</sup> Kandidatinnen und Kandidaten, deren Erst- oder Hauptsprache nicht Deutsch ist, haben einen Nachweis über ausreichende Deutschkenntnisse zu erbringen.
 
-§ 9. 1 Die Prüfung ist innerhalb einer durch die Zulassungskommission festgelegten Frist von mindestens zwei und höchstens drei
-Wochen abzulegen.
+<sup>3</sup> Einzelheiten sind in den Ausführungsbestimmungen gemäss § 2 geregelt.
 
-2
+###### § 5 Organisation
 
-Reglement über die Aufnahmeprüfung an die Universität Zürich
+<sup>1</sup> Die Abteilung Studierende organisiert die Aufnahmeprüfung in Rücksprache mit der Zulassungskommission.
 
-415.311
+<sup>2</sup> Sie bestimmt die Prüfenden sowie die Expertinnen und Experten. Diese verfügen in der Regel über ein von der Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom für Maturitätsschulen.
 
-2 Die Prüfung kann nur aus wichtigen Gründen abgebrochen werden. Wer die Prüfung abbricht, hat unverzüglich die Zulassungskommission zu benachrichtigen.
-3 Erachtet die Zulassungskommission die Gründe als wichtig, muss
-die Prüfung am nächstmöglichen Termin in allen Prüfungsteilen nachgeholt werden. Andernfalls gilt sie als nicht bestanden.
+###### § 6 Datenschutz
 
-§ 10. Die Zulassungskommission erlässt Richtlinien zu diesem Richtlinien
-Reglement. Diese enthalten:
-1. die Prüfungsziele und -inhalte für die einzelnen Fächer, welche sich
-im Wesentlichen nach den von der Schweizerischen Maturitätskommission erlassenen Richtlinien für die schweizerische Maturitätsprüfung richten,
-2. das Prüfungsverfahren einschliesslich Dauer der einzelnen Prüfungen,
-3. die Liste der an den einzelnen Prüfungen zugelassenen Hilfsmittel
-und Bücher.
-§ 11. 1 Die Prüfenden stellen die Aufgaben für die schriftlichen Prüfende sowie
-Arbeiten, führen die mündlichen Prüfungen durch und sind für die Expertinnen
-und Experten
-Korrekturen und Bewertungen verantwortlich.
-2 Die Expertinnen und Experten begleiten in der Regel eine
-Gruppe von Kandidatinnen und Kandidaten durch die gesamte mündliche Prüfung. Sie nehmen Einsicht in die schriftlichen Arbeiten.
-§ 12. Aussenstehenden ist der Zutritt zu den Prüfungen nur mit Zutritt
-zur Prüfung
-Bewilligung der Zulassungskommission gestattet.
-§ 13. 1 Für jedes Fach gemäss § 8 erteilen die oder der Prüfende Bewertung
-sowie die Expertin oder der Experte gemeinsam eine Note.
-2 Die Leistung in jedem Fach wird mit ganzen und halben Noten
-ausgedrückt. Dabei steht 6 für die beste, 1 für die geringste Leistung.
-Noten unter 4 stehen für ungenügende Leistungen.
-3 In Fächern, in denen schriftlich und mündlich geprüft wird, werden die Noten der beiden Prüfungsteile gemittelt, wobei Viertelnoten
-aufgerundet werden.
-§ 14. 1 Die Aufnahmeprüfung ist bestanden, wenn der Durch- Bestehen
-schnitt der Noten der neun Prüfungsfächer mindestens 4 beträgt und der Prüfung
-wenn keine Note unter 2, höchstens eine Note unter 3 und höchstens 3
-Noten unter 4 vorliegen.
+<sup>1</sup> Die UZH bearbeitet Daten von Personen, die unter den Geltungsbereich dieser Verordnung fallen, soweit und solange dies für die Umsetzung dieser Verordnung erforderlich ist.
 
-1. 10. 06 - 54
+<sup>2</sup> Es sind dies insbesondere die Identitätsdaten der Kandidatinnen und Kandidaten wie Name, Vorname, Geschlecht, Geburtsdatum und Nationalität, die Kontaktdaten sowie die Daten zur Vorbildung und zu den gewählten Prüfungsgebieten.
 
-3
+###### § 7 Nachteilsausgleich
 
-415.311 Reglement über die Aufnahmeprüfung an die Universität Zürich
-2 Die reduzierte Aufnahmeprüfung ist bestanden, wenn der Durchschnitt der Noten in den geprüften Fächern mindestens 4 beträgt und
-keine Note unter 2 vorliegt.
-3 Werden unerlaubte Mittel verwendet, gelten alle Prüfungsteile als
-nicht bestanden.
+<sup>1</sup> Kandidatinnen und Kandidaten mit einer ärztlich bescheinigten Behinderung oder chronischen Krankheit können mit der Anmeldung zur Teilnahme an der Aufnahmeprüfung gemäss § 8 ein Gesuch um Nachteilsausgleich stellen.
 
-Prüfungsentscheid
+<sup>2</sup> Dem Gesuch ist ein ärztliches Zeugnis beizulegen, aus dem hervorgeht, wie sich die Behinderung oder die chronische Krankheit auf die Aufnahmeprüfung auswirkt.
 
-§ 15. 1 Nach Abschluss der Prüfungen validiert die Zulassungskommission die Ergebnisse und unterbreitet sie der Universitätsleitung.
-2 Die Universitätsleitung entscheidet über das Bestehen der Prüfung. Sie stellt ein Zeugnis aus, das von einem Mitglied der Universitätsleitung unterzeichnet wird.
+<sup>3</sup> Über die Gewährung nachteilsausgleichender Massnahmen entscheidet die Abteilung Studierende nach Rücksprache mit der Fachstelle Studium und Behinderung.
 
-Prüfungswiederholung
+# B. Anmeldung und Abmeldung
 
-§ 16. 1 Die Aufnahmeprüfung bzw. die reduzierte Aufnahmeprüfung kann einmal wiederholt werden.
-2 Für die Wiederholung kann mit Ausnahme der für die reduzierte
-Aufnahmeprüfung festgelegten Fächer eine andere Fächerwahl getroffen werden.
-3 Wird die Prüfung innerhalb eines Jahres wiederholt, so muss sie in
-den Fächern, in denen mindestens die Note 5 erzielt wurde, nicht
-wiederholt werden.
+###### § 8 Anmeldung
 
-4. Teil: Gebühren
-Prüfungsgebühren
+<sup>1</sup> Für die Teilnahme an der Aufnahmeprüfung ist eine fristgerechte Anmeldung bei der Abteilung Studierende erforderlich.
 
-§ 17. 1 Die Prüfungsgebühren sind vor der Anmeldung bei der
-Universitätskasse einzuzahlen und betragen:
-1. für die Aufnahmeprüfung Fr. 500,
-2. für die reduzierte Aufnahmeprüfung bei höchstens zwei Fächern
-Fr. 200, bei höchstens fünf Fächern Fr. 300, für mehr als fünf Fächer
-Fr. 500.
-2 Bei Wiederholung der Prüfung sind die betreffenden Gebühren
-erneut zu entrichten.
-3 Kandidatinnen und Kandidaten, welche die Anmeldung mindestens zehn Arbeitstage vor Beginn der Prüfungsperiode oder später aus
-wichtigen Gründen zurückziehen, haben Anspruch auf Rückerstattung der eingezahlten Prüfungsgebühr, abzüglich eines pauschalen
-Unkostenbeitrags von Fr. 50.
+<sup>2</sup> Mit der Anmeldung einzureichen sind insbesondere:
 
-4
+- 1. Unterlagen zur Identität und Vorbildung,
+- 2. ein allfälliger Nachweis über ausreichende Deutschkenntnisse gemäss § 4 Abs. 2,
+- 3. ein allfälliges Gesuch um Nachteilsausgleich gemäss § 7 Abs. 1.
 
-Reglement über die Aufnahmeprüfung an die Universität Zürich
+<sup>3</sup> Einzelheiten sind in den Ausführungsbestimmungen gemäss § 2 geregelt.
 
-415.311
+###### § 9 Gebühr für die Aufnahmeprüfung
 
-5. Teil: Schlussbestimmung
-§ 18. Dieses Reglement tritt am 1. Januar 2003 in Kraft.
+<sup>1</sup> Die Gebühr für die Aufnahmeprüfung beträgt Fr. 800.
 
-Inkrafttreten
+<sup>2</sup> Bei Wiederholung der Aufnahmeprüfung ist die Gebühr gemäss Abs. 1 erneut zu entrichten.
 
-1
+<sup>3</sup> Die Zahlungs- und allfälligen Rückerstattungsmodalitäten werden in den Ausführungsbestimmungen gemäss § 2 geregelt.
 
-OS 57, 408.
-Vom Universitätsrat erlassen.
-3 LS 415.11.
-4 Fassung gemäss URB vom 21. August 2006 (OS 61, 352). In Kraft seit 1. September 2006.
-2
+###### § 10 Abmeldung von der Aufnahmeprüfung
 
-1. 10. 06 - 54
+<sup>1</sup> Eine Abmeldung von der Aufnahmeprüfung ist nur innerhalb der Abmeldefrist möglich und muss schriftlich erfolgen.
 
-5
+<sup>2</sup> Die Abmeldefrist wird in den Ausführungsbestimmungen gemäss § 2 geregelt.
+
+<sup>3</sup> Wird die Abmeldung nicht fristgerecht eingereicht, gilt die Aufnahmeprüfung bei Nichterscheinen als nicht bestanden. Vorbehalten sind §§ 11 und 17.
+
+###### § 11 Verspätete Abmeldung
+
+<sup>1</sup> Tritt nach der Abmeldefrist gemäss § 10 Abs. 2 und vor Beginn der Aufnahmeprüfung ein zwingender, unvorhergesehener und unabwendbarer Verhinderungsgrund ein, ist dies der Abteilung Studierende umgehend mitzuteilen.
+
+<sup>2</sup> In jedem Fall ist ein schriftlich begründetes Abmeldegesuch bis spätestens drei Arbeitstage nach dem Beginn der Aufnahmeprüfung zusammen mit den entsprechenden Bestätigungen (z.B. Arztzeugnis) bei der Abteilung Studierende einzureichen.
+
+<sup>3</sup> Die Abteilung Studierende entscheidet über das Gesuch. Wird das Gesuch nicht bewilligt, gilt die Aufnahmeprüfung bei Nichterscheinen als nicht bestanden.
+
+# C. Prüfung
+
+###### § 12 Prüfungstermine
+
+<sup>1</sup> Die Aufnahmeprüfung findet einmal jährlich statt.
+
+<sup>2</sup> Die Aufnahmeprüfung dauert mindestens zwei und höchstens drei Wochen.
+
+<sup>3</sup> Die Prüfungstermine werden in geeigneter Weise, insbesondere auf der Website der UZH, veröffentlicht.
+
+###### § 13 Prüfungsfächer
+
+<sup>1</sup> Die Aufnahmeprüfung umfasst Prüfungen in neun Fächern wie folgt:
+
+- 1. Erstsprache (Deutsch, Französisch oder Italienisch),
+- 2. eine Zweitsprache aus Deutsch, Französisch, Italienisch, Spanisch, Latein, Griechisch, wobei die gemäss Ziff. 1 gewählte Sprache ausgeschlossen und Deutsch obligatorisch entweder unter Ziff. 1 oder Ziff. 2 zu belegen ist,
+- 3. Englisch,
+- 4. Mathematik,
+- 5. Geschichte,
+- 6. vier Fächer aus den fünf Fächern Biologie, Physik, Chemie, Geografie, Wirtschaft und Recht, wovon ein Fach vertieft geprüft wird.
+
+<sup>2</sup> In den Fächern gemäss Ziff. 1–4 wird schriftlich und mündlich, in den Fächern gemäss Ziff. 5 und 6 wird nur mündlich geprüft.
+
+###### § 14 Prüfende sowie Expertinnen und Experten
+
+<sup>1</sup> Prüfende erstellen die Aufgaben für die schriftlichen Prüfungen, führen die mündlichen Prüfungen durch und sind für die Korrekturen und Bewertungen verantwortlich.
+
+<sup>2</sup> Expertinnen und Experten überwachen und protokollieren die mündlichen Prüfungen und nehmen Einsicht in die schriftlichen Prüfungen.
+
+###### § 15 Zutritt zu den Prüfungen
+
+Dritten ist der Zutritt zu den Prüfungen nur mit Bewilligung der Abteilung Studierende gestattet.
+
+###### § 16 Verhinderung, Abbruch, unentschuldigtes Fernbleiben
+
+<sup>1</sup> Tritt während der Aufnahmeprüfung vor Beginn der Durchführung einer einzelnen Prüfung ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist dies der Abteilung Studierende umgehend mitzuteilen.
+
+<sup>2</sup> Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während der Durchführung einer Prüfung ein, ist dies der oder dem Prüfenden bzw. der Prüfungsaufsicht umgehend mitzuteilen.
+
+<sup>3</sup> Die nachträgliche Geltendmachung von Verhinderungsgründen, die sich auf eine bereits abgelegte Prüfung beziehen, ist grundsätzlich ausgeschlossen.
+
+###### § 17 Verfahren bei Verhinderung, Abbruch, unentschuldigtem Fernbleiben
+
+<sup>1</sup> In jedem Fall ist ein schriftlich begründetes Abmeldungsgesuch spätestens drei Arbeitstage nach dem Termin der betreffenden Prüfung zusammen mit den entsprechenden Bestätigungen (z.B. Arztzeugnis) bei der Abteilung Studierende einzureichen.
+
+<sup>2</sup> Die Abteilung Studierende entscheidet über die Bewilligung des Gesuchs. Wird das Gesuch nicht bewilligt, gilt die Aufnahmeprüfung als nicht bestanden.
+
+<sup>3</sup> In Zweifelsfällen kann die Abteilung Studierende eine Vertrauensärztin oder einen Vertrauensarzt einbeziehen.
+
+<sup>4</sup> Bleibt eine Kandidatin oder ein Kandidat einer Prüfung ohne Abmeldung fern oder reicht sie oder er ein Gesuch verspätet ein, gilt die Aufnahmeprüfung als nicht bestanden.
+
+###### § 18 Bewertung
+
+<sup>1</sup> Für jedes Fach gemäss § 13 erteilen die oder der Prüfende sowie die Expertin oder der Experte gemeinsam eine Note.
+
+<sup>2</sup> Die Leistung in jedem Fach wird mit ganzen und halben Noten ausgedrückt. Dabei steht 6 für die beste, 1 für die schlechteste Leistung. Noten unter 4 stehen für ungenügende Leistungen.
+
+<sup>3</sup> In Fächern, in denen schriftlich und mündlich geprüft wird, werden die Noten der beiden Prüfungen gemittelt, wobei Viertelnoten aufgerundet werden.
+
+###### § 19 Bestehen der Aufnahmeprüfung
+
+Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt der Noten der neun Prüfungsfächer mindestens 4 beträgt und wenn keine Note unter 2, höchstens eine Note unter 3 und insgesamt höchstens drei Noten unter 4 vorliegen.
+
+###### § 20 Unlauteres Verhalten
+
+<sup>1</sup> Unlauteres Verhalten liegt bei der Vornahme von Betrugshandlungen oder Unredlichkeiten vor. Dazu gehören insbesondere das Mitbringen oder die Verwendung unerlaubter Hilfsmittel und die unerlaubte Kommunikation mit Dritten.
+
+<sup>2</sup> Liegt unlauteres Verhalten gemäss Abs. 1 vor, gilt die Aufnahmeprüfung als nicht bestanden.
+
+<sup>3</sup> Zur Verhinderung unlauteren Verhaltens kann die Abteilung Studierende in Rücksprache mit der Zulassungskommission vorgängig geeignete Massnahmen treffen.
+
+###### § 21 Entscheid über die Aufnahmeprüfung
+
+<sup>1</sup> Nach Abschluss der Aufnahmeprüfung validiert die Zulassungskommission die Ergebnisse.
+
+<sup>2</sup> Die oder der Vorsitzende der Zulassungskommission unterzeichnet das Zeugnis.
+
+###### § 22 Wiederholung der Aufnahmeprüfung
+
+<sup>1</sup> Die Aufnahmeprüfung kann einmal wiederholt werden.
+
+<sup>2</sup> Für die Wiederholung kann eine andere Wahl der Prüfungsfächer getroffen werden.
+
+<sup>3</sup> Wird die Aufnahmeprüfung wiederholt, müssen die Prüfungen in den Fächern, in denen mindestens die Note 5 erzielt wurde, nicht wiederholt werden.
+
+# D. Rechtsschutz
+
+###### § 23
+
+Anordnungen gemäss dieser Verordnung können mit Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden.
+
+# E. Übergangsbestimmung
+
+###### § 24
+
+Kandidatinnen und Kandidaten, die gemäss Reglement über die Aufnahmeprüfungen an die Universität Zürich vom 16. Dezember 2002 bereits einmal an der Aufnahmeprüfung teilgenommen haben, müssen für die Wiederholung der Aufnahmeprüfung gemäss § 22 keinen Sprachnachweis gemäss § 4 Abs. 2 erbringen.
+
+[^1]: OS 76, 15; Begründung siehe ABl 2020-11-20.
+[^2]: Inkrafttreten: 1. Februar 2021.
