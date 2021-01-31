@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Medizinalberufeverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193609/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/195147/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 805
 Medizinalberufeverordnung *
 (MbV)
-vom 28. April 2009 (Stand 1. Januar 2021)
+vom 28. April 2009 (Stand 1. Februar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23
@@ -331,16 +331,18 @@ Blutentnahmen kapillar sowie klinisch-chemische und mikroskopische Untersuchunge
 1bis
 Apothekerinnen und Apotheker, die über den Fähigkeitsausweis FPH «Impfen und
 Blutentnahme» verfügen und die damit verbundene Fortbildung nachweisen können,
-dürfen ohne ärztliche Verschreibung Personen über 16 Jahre, die kein besonderes Impfrisiko aufweisen, gemäss dem aktuellen schweizerischen Impfplan impfen. Folgeimpfungen dürfen mit Ausnahme der Impfungen gegen Grippe und gegen Frühsommer-Meningoenzephalitis (FSME) nur vorgenommen werden, wenn die erste Impfung durch einen
-Arzt oder eine Ärztin erfolgt ist. Die Impfungen sind in einer dafür geeigneten Räumlichkeit einer Apotheke durchzuführen, welche über eine Notfallausrüstung verfügt. *
+dürfen ohne ärztliche Verschreibung Personen über 16 Jahre, die kein besonderes Impfrisiko aufweisen, gemäss dem aktuellen schweizerischen Impfplan sowie gegen Covid-19
+impfen. Folgeimpfungen dürfen mit Ausnahme der Impfungen gegen Grippe, Covid-19
+und gegen Frühsommer-Meningoenzephalitis (FSME) nur vorgenommen werden, wenn
+die erste Impfung durch einen Arzt oder eine Ärztin erfolgt ist. Die Impfungen sind in
+einer dafür geeigneten Räumlichkeit durchzuführen, welche über eine Notfallausrüstung
+verfügt. *
 1
 
 2
 
 Apothekerinnen oder Apothekern, die eine Spitalapotheke leiten, ist der freie Publikumsverkauf untersagt. Im Übrigen haben sie die Befugnisse gemäss Absatz 1.
-3
 
-Die Apotheken gewährleisten eine zeit- und bedarfsgerechte Versorgung mit den gebräuchlichen und den bei Notfällen erforderlichen Arzneimitteln.
 11
 
 SR 832.112.31
@@ -349,6 +351,9 @@ Nr. 805
 
 7
 
+3
+
+Die Apotheken gewährleisten eine zeit- und bedarfsgerechte Versorgung mit den gebräuchlichen und den bei Notfällen erforderlichen Arzneimitteln.
 4
 
 Die verantwortlichen Leiterinnen und Leiter öffentlicher Apotheken können mit ihrem
@@ -389,19 +394,17 @@ Assistenz *
 Als Assistentinnen und Assistenten gelten Personen, die unter fachlicher Kontrolle einer universitären Medizinalperson mit Berufsausübungsbewilligung in einem Medizinalberuf tätig sind. *
 1
 
+8
+
+Nr. 805
+
 2
 
 Die Bewilligung für die Beschäftigung einer Assistenz wird einer universitären Medizinalperson erteilt, wenn der Assistent oder die Assistentin *
 a.
 ein eidgenössisches oder ein als gleichwertig anerkanntes ausländisches Diplom
 gemäss Medizinalberufegesetz besitzt,
-
-8
-
-Nr. 805
-
 b.
-
 vertrauenswürdig ist sowie physisch und psychisch Gewähr für eine einwandfreie
 Berufsausübung bietet.
 Ärztinnen und Ärzte, Apothekerinnen und Apotheker sowie Chiropraktorinnen und Chiropraktoren müssen sich zusätzlich in Weiterbildung zu einem eidgenössischen Weiterbildungstitel gemäss Medizinalberufegesetz befinden.
@@ -439,11 +442,6 @@ Beginn und Ende des Praktikums sind der zuständigen Dienststelle gemäss § 3 A
 zu melden.
 1
 
-2
-
-Der Bewilligungsinhaber oder die Bewilligungsinhaberin sorgt für eine den Fähigkeiten des Praktikanten oder der Praktikantin angemessene fachliche Kontrolle. Er oder sie
-hat anwesend zu sein.
-
 12
 
 SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
@@ -451,6 +449,11 @@ SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 Nr. 805
 
 9
+
+2
+
+Der Bewilligungsinhaber oder die Bewilligungsinhaberin sorgt für eine den Fähigkeiten des Praktikanten oder der Praktikantin angemessene fachliche Kontrolle. Er oder sie
+hat anwesend zu sein.
 
 3a Ambulante ärztliche, zahnärztliche und
 chiropraktische Einrichtungen *
@@ -497,17 +500,19 @@ ein Betreibungsregisterauszug des Gesuchstellers oder der Gesuchstellerin,
 c.
 eine Erklärung des Gesuchstellers oder der Gesuchstellerin, dass die therapeutische Unabhängigkeit der für die Einrichtung fachlich eigenverantwortlich tätigen
 universitären Medizinalpersonen gewährleistet ist.
+
+10
+
+Nr. 805
+
 3
+
 Die Dienststelle Gesundheit und Sport kann zur Prüfung der betrieblichen Bewilligungsvoraussetzungen
 a.
 weitere erforderliche Unterlagen einverlangen; diese sind auf Verlangen auf
 Deutsch zu übersetzen und amtlich zu beglaubigen,
 b.
 eine Inspektion der Einrichtung vornehmen.
-
-10
-
-Nr. 805
 
 § 17d *
 
@@ -540,23 +545,19 @@ gesetzliche Gründe entgegenstehen.
 § 19
 1
 
+…*
+
 Organentnahme
 
-…*
+Nr. 805
+
+11
 
 2
 
 Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Bundesgesetzes über die
 Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8.
 Oktober 200413 für die Zustimmung zur Entnahme von Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen ist die zuständige Kindes- und Erwachsenenschutzbehörde. *
-
-13
-
-SR 810.21
-
-Nr. 805
-
-11
 
 5 Schlussbestimmungen
 § 20
@@ -583,11 +584,13 @@ Die Verordnung über die Medizinalpersonen vom 17. Dezember 1985 14 wird aufgeho
 § 23
 1
 
+13
 14
 
 Inkrafttreten
 Die Verordnung tritt am 1. Juni 2009 in Kraft. Sie ist zu veröffentlichen.
 
+SR 810.21
 G 1985 192 (SRL Nr. 805)
 
 12
@@ -639,6 +642,7 @@ Erlasstitel
 § 13 Abs. 2, b.
 § 13 Abs. 3
 § 14 Abs. 1bis
+§ 14 Abs. 1bis
 § 16
 § 16 Abs. 1
 § 16 Abs. 1
@@ -655,7 +659,6 @@ Erlasstitel
 § 17 Abs. 2
 § 17 Abs. 3
 § 17 Abs. 3, a.
-§ 17 Abs. 4
 
 Beschlussdatum
 28.04.2009
@@ -701,6 +704,7 @@ Beschlussdatum
 23.02.2016
 23.02.2016
 11.04.2017
+19.01.2021
 23.02.2016
 23.02.2016
 03.03.2020
@@ -717,7 +721,6 @@ Beschlussdatum
 15.10.2019
 23.02.2016
 15.10.2019
-23.02.2016
 
 Inkrafttreten
 01.06.2009
@@ -763,6 +766,7 @@ Inkrafttreten
 01.04.2016
 01.04.2016
 01.05.2017
+01.02.2021
 01.04.2016
 01.04.2016
 01.04.2020
@@ -779,7 +783,6 @@ Inkrafttreten
 01.11.2019
 01.04.2016
 01.11.2019
-01.04.2016
 
 Änderung
 Erstfassung
@@ -825,6 +828,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 Titel geändert
 geändert
 geändert
@@ -841,7 +845,6 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
 
 Fundstelle G
 G 2009 89
@@ -887,6 +890,7 @@ G 2011 34
 G 2016 12
 G 2016 12
 G 2017-054
+G 2021-010
 G 2016 12
 G 2016 12
 G 2020-015
@@ -903,10 +907,10 @@ G 2016 12
 G 2019-047
 G 2016 12
 G 2019-047
-G 2016 12
 
 Nr. 805
 Element
+§ 17 Abs. 4
 § 17 Abs. 5
 § 17a
 Titel 3a
@@ -930,6 +934,7 @@ Titel 3a
 Beschlussdatum
 23.02.2016
 23.02.2016
+23.02.2016
 05.01.2021
 05.01.2021
 05.01.2021
@@ -948,6 +953,7 @@ Beschlussdatum
 05.01.2021
 
 Inkrafttreten
+01.04.2016
 01.04.2016
 01.04.2016
 01.01.2021
@@ -974,6 +980,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -988,6 +995,7 @@ geändert
 geändert
 
 Fundstelle G
+G 2016 12
 G 2016 12
 G 2016 12
 G 2021-005
@@ -1342,6 +1350,7 @@ Beschlussdatum
 05.01.2021
 05.01.2021
 05.01.2021
+19.01.2021
 
 15
 Inkrafttreten
@@ -1363,6 +1372,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.02.2021
 
 Element
 § 16 Abs. 1
@@ -1383,6 +1393,7 @@ Titel 3a
 § 19 Abs. 1
 § 19 Abs. 2
 § 20 Abs. 1
+§ 14 Abs. 1bis
 
 Änderung
 geändert
@@ -1401,6 +1412,7 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -1423,3 +1435,4 @@ G 2021-005
 G 2021-005
 G 2021-005
 G 2021-005
+G 2021-010
