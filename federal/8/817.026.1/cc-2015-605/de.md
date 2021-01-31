@@ -4,45 +4,42 @@ sr: "817.026.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/605"
 title: "Verordnung des BLV vom 14. September 2015 über die Einfuhr von Guarkernmehl mit Ursprung oder Herkunft Indien"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/605/20151001/de/xml/fedlex-data-admin-ch-eli-cc-2015-605-20151001-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/605/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2015-605-20210201-de-xml-5.xml"
 format: "akn"
 ---
 
 817.026.1
 
-Verordnung des BLV<br>über die Einfuhr von Guarkernmehl mit Ursprung oder Herkunft Indien
+Verordnung des BLV <br>über die Einfuhr von Guarkernmehl mit Ursprung oder Herkunft Indien
 
-vom 14. September 2015 (Stand am 1. Oktober 2015)
+vom 14. September 2015 (Stand am 1. Februar 2021)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
-gestützt auf Artikel 68 Absatz 1 der Lebensmittel- und <br>Gebrauchsgegenständeverordnung vom 23. November 2005[^1],
+gestützt auf Artikel 86 Absatz 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^1],[^2]
 
 verordnet:
 
-###### Art. 1 Gegenstand
+###### Art. 1[^3] Gegenstand
 
-Diese Verordnung enthält Bestimmungen über die Einfuhr folgender Erzeugnisse:
-
-- a. Guarkernmehl der Zolltarifnummer[^2] 1302 32 90, dessen Ursprung oder Herkunft Indien ist und das zum menschlichen Verzehr bestimmt ist;
-- b. zusammengesetzte Lebensmittel, insbesondere Zubereitungen von Lebensmittelzusatzstoffen, die mindestens 20 Prozent Guarkernmehl nach Buchstabe a enthalten.
+Diese Verordnung regelt die Einfuhr von Guarkernmehl der Zolltarifnummer[^4] 1302 32 90, dessen Ursprung oder Herkunft Indien ist und das zum menschlichen Verzehr bestimmt ist.
 
 ###### Art. 2 Zertifikat (Unbedenklichkeitsbescheinigung) <br>über den Maximalgehalt an Pentachlorphenol
 
-<sup>1</sup> Ein Erzeugnis nach Artikel 1 darf nur in die Schweiz eingeführt werden, wenn es von einem Zertifikat gemäss dem Anhang der Durchführungsverordnung (EU) 2015/175[^3], begleitet wird, das bescheinigt, dass das Erzeugnis nicht mehr als 0,01 mg/kg Pentachlorphenol (PCP) enthält.
+<sup>1</sup> Guarkernmehl nach Artikel 1 darf nur in die Schweiz eingeführt werden, wenn es von einem Zertifikat gemäss Anhang IV der Durchführungsverordnung (EU) 2019/1793[^5], begleitet wird, das bescheinigt, dass das Mehl nicht mehr als 0,01 mg/kg Pentachlorphenol (PCP) enthält.[^6]
 
 <sup>2</sup> Das Zertifikat muss auf Deutsch, Französisch, Italienisch oder Englisch abgefasst sein.
 
 <sup>3</sup> Es muss unterzeichnet sein von einer bevollmächtigten Person des Ministeriums für Handel und Industrie in Indien oder, falls das Ursprungsland und das Versendungsland nicht identisch sind, von einer bevollmächtigten Person des Versendungslandes.
 
-<sup>4</sup> Es ist ab dem Datum der Ausstellung vier Monate gültig.
+<sup>4</sup> Es ist ab dem Datum der Ausstellung vier Monate, längstens aber sechs Monate ab dem Datum der Ergebnisse der Laboranalysen gültig.[^7]
 
 ###### Art. 3 Analysebericht zum Nachweis des PCP-Gehalts
 
 <sup>1</sup> Der Gehalt an PCP muss mit einem Analysebericht belegt werden, der dem Zertifikat beizufügen ist.
 
-<sup>2</sup> Der Bericht muss ausgestellt worden sein von einem Labor, das nach der Norm EN ISO/IEC 17025[^4] für die Analyse von PCP in Lebensmitteln akkreditiert ist.
+<sup>2</sup> Der Bericht muss ausgestellt worden sein von einem Labor, das nach der Norm EN ISO/IEC 17025[^8] für die Analyse von PCP in Lebensmitteln akkreditiert ist.
 
 <sup>3</sup>
 
@@ -54,25 +51,21 @@ Mit dem Analysenergebnis sind auch anzugeben:
 
 ###### Art. 4 Probenahme- und Analysemethoden
 
-<sup>1</sup> Die Probenahme hat gemäss der Richtlinie 2002/63/EG[^5] durch die zuständige indische Kontrollbehörde zu erfolgen.
+<sup>1</sup> Die Probenahme hat gemäss der Richtlinie 2002/63/EG[^9] durch die zuständige indische Kontrollbehörde zu erfolgen.
 
 <sup>2</sup> Die Extraktion vor der Analyse muss mittels eines angesäuerten Lösungsmittels erfolgen.
 
-<sup>3</sup> Die Analyse muss nach der modifizierten QuEChERS-Methode[^6] durchgeführt werden. Soll ein anderes Verfahren angewandt werden, so ist der Nachweis zu erbringen, dass dieses gleichermassen zuverlässig ist.
+<sup>3</sup> Die Analyse muss nach der modifizierten QuEChERS-Methode[^10] durchgeführt werden. Soll ein anderes Verfahren angewandt werden, so ist der Nachweis zu erbringen, dass dieses gleichermassen zuverlässig ist.
 
 ###### Art. 5 Codierung der Sendung
 
-<sup>1</sup> Jede Sendung eines Erzeugnisses nach Artikel 1 muss mit einem Code gekennzeichnet sein.
+<sup>1</sup> Jede Sendung mit Guarkernmehl nach Artikel 1 muss mit einem Code gekennzeichnet sein.[^11]
 
 <sup>2</sup> Dieser Code ist auf das Zertifikat und den Analysebericht zu übertragen.
 
 <sup>3</sup> Jede einzelne Packung oder sonstige Verpackungseinheit der Sendung muss mit diesem Code gekennzeichnet sein.
 
-###### Art. 6 Vorabinformation der Zollämter
-
-<sup>1</sup> Sendungen mit Erzeugnissen nach Artikel 1 müssen dem betroffenen Zollamt[^7] vorgängig angemeldet werden.
-
-<sup>2</sup> Dabei sind das voraussichtliche Ankunftsdatum und die voraussichtliche Ankunftszeit mitzuteilen.
+###### Art. 6[^12]
 
 ###### Art. 7 Kontrolltätigkeiten bei der Einfuhr
 
@@ -98,10 +91,21 @@ Die amtlichen Kontrollen bei der Einfuhr umfassen:
 
 Diese Verordnung tritt am 1. Oktober 2015 in Kraft.
 
-[^1]: [AS 2005 5451, 2006 4909,2007 1469 Anhang 4 Ziff. 47, 2008 789 4377 Anhang 5 Ziff. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Anhang 2 Ziff. II 3, 2012 4713 6809, 2013 3041 Ziff. I 7 3669, 2014 1691 Anhang 3 Ziff. II 4 2073 Anhang 11 Ziff. 3, 2015 5201 Anhang Ziff. II 2, 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 3]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.02).
-[^2]: www.tares.ch
-[^3]: Durchführungsverordnung (EU) 2015/175 der Kommission vom 5. Februar 2015 zur Festlegung von Sondervorschriften für die Einfuhr von Guarkernmehl, dessen Ursprung oder Herkunft Indien ist, wegen des Risikos einer Kontamination mit Pentachlorphenol und Dioxinen, Fassung gemäss ABl. L 30 vom 6.2.2015, S. 10.
-[^4]: Der Text dieser Norm kann beim Bundesamt für Lebensmittelsicherheit und Veterinärwesen, 3003 Bern eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^5]: Richtlinie 2002/63/EG der Kommission vom 11. Juli 2002 zur Festlegung gemeinschaftlicher Probenahmemethoden zur amtlichen Kontrolle von Pestizidrückständen in und auf Erzeugnissen pflanzlichen und tierischen Ursprungs und zur Aufhebung der Richtlinie 79/700/EWG, Fassung gemäss ABl. L 187 vom 16.7.2002, S. 30.
-[^6]: www.crl-pesticides.eu/library/docs/srm/QuechersForGuarGum.pdf
-[^7]: www.ezv.admin.ch/kontakt/01972/index.html?lang=de
+# Übergangsbestimmung zur Änderung vom 21. Dezember 2020[^13]
+
+Erzeugnisse nach Artikel 1 der Verordnung des BLV über die Einfuhr von Guarkernmehl mit Ursprung oder Herkunft Indien in der Fassung vom 14. September 2015[^14], die von einem Zertifikat nach bisherigem Recht begleitet werden, dürfen noch bis zum 31. Januar 2022 eingeführt werden.
+
+[^1]: SR 817.02
+[^2]: Fassung gemäss Ziff. I der V des BLV vom 21. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 42).
+[^3]: Fassung gemäss Ziff. I der V des BLV vom 21. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 42). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^4]: www.tares.ch
+[^5]: Durchführungsverordnung (EU) 2019/1793 der Kommission vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, ABl. L 277 vom 29.10.2019, S. 89.
+[^6]: Fassung gemäss Ziff. I der V des BLV vom 21. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 42).
+[^7]: Fassung gemäss Ziff. I der V des BLV vom 21. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 42).
+[^8]: Der Text dieser Norm kann beim Bundesamt für Lebensmittelsicherheit und Veterinärwesen, 3003 Bern eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^9]: Richtlinie 2002/63/EG der Kommission vom 11. Juli 2002 zur Festlegung gemeinschaftlicher Probenahmemethoden zur amtlichen Kontrolle von Pestizidrückständen in und auf Erzeugnissen pflanzlichen und tierischen Ursprungs und zur Aufhebung der Richtlinie 79/700/EWG, Fassung gemäss ABl. L 187 vom 16.7.2002, S. 30.
+[^10]: www.crl-pesticides.eu/library/docs/srm/QuechersForGuarGum.pdf
+[^11]: Fassung gemäss Ziff. I der V des BLV vom 21. Dez. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 42).
+[^12]: Aufgehoben durch Ziff. I der V des BLV vom 21. Dez. 2020, mit Wirkung seit 1. Febr. 2021 (AS 2021 42).
+[^13]: AS 2021 42
+[^14]: AS 2015 3621
