@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.101"
 title: "Reglement betreffend das Gesetz über den Anwaltsberuf"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183117/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/195122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32192"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 betreffend das Gesetz über den Anwaltsberuf
 (RAnwG)
-vom 20.02.2002 (Stand 01.03.2020)
+vom 20.02.2002 (Stand 01.02.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 4 Absatz 2, 9, 13 Absatz 7, 15 und 23 Absatz 2 des
@@ -277,14 +277,11 @@ Der erste Teil umfasst eine Befragung über:
 a)
 
 die Hauptgebiete der schriftlichen Prüfung, nämlich Zivil- und Zivilprozessrecht, Straf- und Strafprozessrecht, öffentliches Recht und Verwaltungsverfahrensrecht;
-
+b) * das Schuldbetreibungs- und Konkursrecht, die Gesetzgebung über
+die Anwaltstätigkeit und die Standespflichten.
 5
 
 177.101
-b)
-
-das Schuldbetreibungs- und Konkursrecht, das internationale Privatrecht, die Gesetzgebung über die Anwaltstätigkeit und die Standespflichten.
-
 Der zweite Teil besteht aus einem Plädoyer, das einen vor einem Gericht
 hängigen Fall oder ein von der Kommission ausgewähltes Thema zum Gegenstand hat.
 3
@@ -337,13 +334,13 @@ nacheinander befragt.
 Zur Vorbereitung des Plädoyers stehen dem Kandidaten sechs auf einander folgende Stunden in Klausur zur Verfügung.
 2
 
-6
-
-177.101
 3
+
+6
 
 …*
 
+177.101
 Art. 18
 
 Bewertung der Prüfungen
@@ -360,15 +357,11 @@ Der Kandidat erhält für die schriftliche Prüfung drei Noten, für jede schrif
 Für die mündliche erhält der Kandidat fünf Noten, nämlich:
 
 a)
-b)
-
-c)
-
 eine Note für jede mündliche Prüfung in den drei Hauptgebieten;
-eine Durchschnittsnote für die Gebiete Schuldbetreibungs- und
-Konkursrecht, internationales Privatrecht, Gesetzgebung über die Anwaltstätigkeit und die Standespflichten;
+b) * eine Durchschnittsnote für die Gebiete Schuldbetreibungs- und
+Konkursrecht, Gesetzgebung über die Anwaltstätigkeit und die Standespflichten;
+c)
 eine Note für das Plädoyer.
-
 Art. 19
 
 Prüfungsergebnis
@@ -467,13 +460,9 @@ c) * …
 8
 
 177.101
-d)
-
-dem Präsidenten des Anwaltsverbandes.
-
+d) * …
 Der Beschwerdeentscheid des Kantonsgerichts wird der administrativen
-Aufsichtsbehörde der Anwälte und dem Präsidenten des Anwaltsverbandes
-mitgeteilt. *
+Aufsichtsbehörde der Anwälte mitgeteilt. *
 3
 
 Die Aufsichtskammer orientiert die Anzeige erstattende Person über die
@@ -609,6 +598,10 @@ Beschluss
 18.12.2019
 19.02.2020
 19.02.2020
+13.01.2021
+13.01.2021
+13.01.2021
+13.01.2021
 
 Inkrafttreten
 01.06.2002
@@ -650,6 +643,10 @@ Inkrafttreten
 01.01.2020
 01.03.2020
 01.03.2020
+01.02.2021
+01.02.2021
+01.02.2021
+01.02.2021
 
 Element
 Erlass
@@ -691,6 +688,10 @@ Titel T2
 Art. T2-1
 Art. 23 Abs. 2, a)
 Art. 23 Abs. 3
+Art. 14 Abs. 2, b)
+Art. 18 Abs. 3, b)
+Art. 23 Abs. 2, d)
+Art. 23 Abs. 3
 
 Änderung
 Erstfassung
@@ -731,6 +732,10 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 
 Quelle Publikation
@@ -773,6 +778,10 @@ RO/AGS 2020-005
 RO/AGS 2020-005
 2020-024
 2020-024
+RO/AGS 2021-003
+RO/AGS 2021-003
+RO/AGS 2021-003
+RO/AGS 2021-003
 
 11
 
@@ -805,13 +814,17 @@ Art. 12 Abs. 1, c)
 Art. 12 Abs. 1, c)
 Art. 12 Abs. 1, d)
 Art. 12 Abs. 2
+Art. 14 Abs. 2, b)
 Art. 16 Abs. 3
 Art. 16 Abs. 4
 Art. 17 Abs. 3
+Art. 18 Abs. 3, b)
 Art. 22 Abs. 1
 Art. 23 Abs. 2, a)
 Art. 23 Abs. 2, b)
 Art. 23 Abs. 2, c)
+Art. 23 Abs. 2, d)
+Art. 23 Abs. 3
 Art. 23 Abs. 3
 Art. 25
 Art. 25 Abs. 1, a)
@@ -848,14 +861,18 @@ Beschluss
 18.12.2019
 07.09.2005
 07.09.2005
+13.01.2021
 16.10.2019
 16.10.2019
 04.12.2013
+13.01.2021
 04.12.2013
 19.02.2020
 18.06.2014
 18.06.2014
+13.01.2021
 19.02.2020
+13.01.2021
 18.04.2012
 13.04.2016
 16.10.2019
@@ -889,14 +906,18 @@ Inkrafttreten
 01.01.2020
 01.01.2006
 01.01.2006
+01.02.2021
 01.12.2019
 01.12.2019
 01.03.2014
+01.02.2021
 01.03.2014
 01.03.2020
 01.01.2015
 01.01.2015
+01.02.2021
 01.03.2020
+01.02.2021
 01.01.2012
 01.01.2017
 01.12.2019
@@ -931,12 +952,16 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 aufgehoben
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+aufgehoben
+geändert
 geändert
 totalrevidiert
 geändert
@@ -971,14 +996,18 @@ BO/Abl. 46/2005
 RO/AGS 2020-005
 BO/Abl. 46/2005
 BO/Abl. 46/2005
+RO/AGS 2021-003
 RO/AGS 2019-089
 RO/AGS 2019-089
 BO/Abl. 9/2014
+RO/AGS 2021-003
 BO/Abl. 9/2014
 2020-024
 BO/Abl. 26/2014
 BO/Abl. 26/2014
+RO/AGS 2021-003
 2020-024
+RO/AGS 2021-003
 BO/Abl. 19/2012
 BO/Abl. 17/2016
 RO/AGS 2019-089
