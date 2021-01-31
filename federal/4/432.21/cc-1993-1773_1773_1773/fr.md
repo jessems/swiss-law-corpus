@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773"
 title: "Loi fédérale du 18 décembre 1992 sur la Bibliothèque nationale suisse (Loi sur la Bibliothèque nationale, LBNS)"
 short: "LBNS"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20120101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20120101-fr-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20210201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,13 @@ Loi fédérale<br>sur la Bibliothèque nationale suisse
 
 (Loi sur la Bibliothèque nationale, LBNS)
 
-du 18 décembre 1992 (Etat le 1<sup>er</sup> janvier 2012)
+du 18 décembre 1992 (Etat le 1<sup>er</sup> février 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu le message du Conseil fédéral du 19 février 1992[^1],
+vu l’art. 69, al. 2, de la Constitution[^1],[^2]
+
+vu le message du Conseil fédéral du 19 février 1992[^3],
 
 arrête:
 
@@ -85,7 +87,7 @@ La Bibliothèque nationale dresse et tient à jour la liste des banques de donn�
 
 La Bibliothèque nationale fournit des prestations dans le domaine de la diffusion de l’information. Elle peut accepter des mandats de documentation ou de recherche en bibliothéconomie.
 
-###### Art. 8a[^2] Prestations commerciales
+###### Art. 8a[^4] Prestations commerciales
 
 <sup>1</sup>
 
@@ -109,7 +111,7 @@ Le Conseil fédéral peut charger la Bibliothèque nationale d’autres activit�
 
 <sup>3</sup> En étroite collaboration avec d’autres grandes bibliothèques publiques, elle assure des tâches de coordination, en particulier dans le domaine de l’automatisation des bibliothèques.
 
-# Section 3 Emoluments
+# Section 3 Émoluments
 
 ###### Art. 11
 
@@ -125,12 +127,12 @@ Le Conseil fédéral peut charger la Bibliothèque nationale d’autres activit�
 
 La Confédération peut allouer des aides financières aux institutions publiques des cantons et des communes qui travaillent en collaboration avec la Bibliothèque nationale et qui:
 
-- a. ...[^3]
+- a. [^5] ...
 - b. possèdent et complètent d’importants stocks d’imprimés ou d’autres supports d’information tombant sous le coup du mandat.
 
 <sup>2</sup> Le versement des aides financières peut être subordonné à l’obligation de rendre accessibles au public les informations imprimées ou conservées sur d’autres supports que le papier acquises ou produites avec l’aide de la Confédération.
 
-<sup>3</sup> Des aides financières peuvent aussi être accordées en vertu d’un contrat de prestations conformément à l’art. 16, al. 2, de la loi du 5 octobre 1990 sur les subventions[^4].[^5]
+<sup>3</sup> Des aides financières peuvent aussi être accordées en vertu d’un contrat de prestations conformément à l’art. 16, al. 2, de la loi du 5 octobre 1990 sur les subventions[^6].[^7]
 
 ###### Art. 13 Rattachement d’institutions
 
@@ -138,23 +140,9 @@ La Confédération peut allouer des aides financières aux institutions publique
 
 <sup>2</sup> Le Conseil fédéral décide de la reprise.
 
-# Section 5 Commission
+# Section 5 ...
 
-###### Art. 14
-
-<sup>1</sup> Le Conseil fédéral nomme une commission de la Bibliothèque nationale suisse (commission) comprenant neuf membres.
-
-<sup>2</sup>
-
-La commission:
-
-- a. …[^6]
-- b. suit le développement de la bibliothéconomie;
-- c. peut faire des propositions au Département fédéral de l’intérieur en matière de bibliothéconomie;
-- d. donne son avis sur des projets d’actes législatifs ayant trait aux activités de la Bibliothèque nationale ou étant de nature à les influencer;
-- e. encourage la coopération en matière de bibliothéconomie.
-
-<sup>3</sup> La commission doit être consultée avant que ne soient prises des décisions importantes en matière de bibliothéconomie.
+###### Art. 14[^8]
 
 # Section 6 Dispositions finales
 
@@ -166,7 +154,7 @@ La commission:
 
 ###### Art. 16 Abrogation du droit en vigueur
 
-La loi fédérale du 29 septembre 1911 sur la Bibliothèque nationale suisse[^7] est abrogée.
+La loi fédérale du 29 septembre 1911 sur la Bibliothèque nationale suisse[^9] est abrogée.
 
 ###### Art. 17 Référendum et entrée en vigueur
 
@@ -174,13 +162,15 @@ La loi fédérale du 29 septembre 1911 sur la Bibliothèque nationale suisse[^7]
 
 <sup>2</sup> Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juin 1993[^8]
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 1993[^10]
 
-[^1]: FF 1992 II 1421
-[^2]: Introduit par le ch. 2 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
-[^3]: Abrogée par le ch. II 1 de l’annexe à la LF du 11 déc. 2009 sur l’encouragement de la culture, avec effet au 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
-[^4]: RS 616.1
-[^5]: Introduit par le ch. II 1 de l’annexe à la LF du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
-[^6]: Abrogée par le ch. II 21 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^7]: [RS 4 193 204 art. 3 al. 2]
-[^8]: ACF du 21 mai 1993
+[^1]: RS 101
+[^2]: Phrase introduite par le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 47; FF 2020 3037).
+[^3]: FF 1992 II 1421
+[^4]: Introduit par le ch. 2 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+[^5]: Abrogée par le ch. II 1 de l’annexe à la LF du 11 déc. 2009 sur l’encouragement de la culture, avec effet au 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^6]: RS 616.1
+[^7]: Introduit par le ch. II 1 de l’annexe à la LF du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^8]: Abrogé par le ch. I de la LF du 25 sept. 2020, avec effet au 1er fév. 2021 (RO 2021 47; FF 2020 3037).
+[^9]: [RS 4 193 204 art. 3 al. 2]
+[^10]: ACF du 21 mai 1993
