@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011"
 title: "Verordnung vom 14. März 1994 über Bau und Betrieb von Schiffen und Anlagen für den gewerbsmässigen Personentransport (Schiffbauverordnung, SBV)"
 short: "SBV"
 lang: "de"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20160201/de/xml/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20160201-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1011_1011_1011/20210201/de/xml/fedlex-data-admin-ch-eli-cc-1994-1011_1011_1011-20210201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Bau und Betrieb von Schiffen und Anlagen <br>öffentlicher 
 
 (Schiffbauverordnung, SBV)
 
-vom 14. März 1994 (Stand am 1. Februar 2016)
+vom 14. März 1994 (Stand am 1. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -30,7 +30,7 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung regelt den Bau und Betrieb von Schiffen und Infrastrukturanlagen öffentlicher Schifffahrtsunternehmen.
 
-<sup>2</sup> Für den Bau, die Ausrüstung und den Betrieb von Fahrgastschiffen von Schifffahrtsunternehmen ohne eidgenössische Konzession gelten nur die Artikel 5–14, 17–19, 21–40, 43, 44 Absätze 1–3, 45 Absätze 1 und 2, 45*a*, 46, 47, 48 Absatz 1, 49–51, 57 und 57*a*und die dazugehörigen Ausführungsbestimmungen des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation (UVEK).
+<sup>2</sup> Für den Bau, die Ausrüstung und den Betrieb von Fahrgastschiffen von Schifffahrtsunternehmen ohne eidgenössische Konzession gelten nur die Artikel 5–14, <br>17–19, 21–40, 43, 44 Absätze 1–3, 45 Absätze 1 und 2, 45*a*, 46, 47, 48 Absatz 1, 49–51, 57 und 57*a*und die dazugehörigen Ausführungsbestimmungen des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation (UVEK).
 
 <sup>3</sup> Für den Bau, die Ausrüstung und den Betrieb von Schiffen für den gewerbsmässigen Transport von höchstens zwölf Fahrgästen gelten nur die Artikel 22, 27 Absätze 1 und 2, 28–36, 38 und 39 und die dazugehörigen Ausführungsbestimmungen des Departements sowie die Artikel 107–114, 124 und 131–140*a* der Binnenschifffahrtsverordnung vom 8. November 1978[^4].
 
@@ -234,7 +234,7 @@ Im Rahmen der Erteilung des Schiffsausweises nach Artikel 96 der Binnenschifffah
 
 <sup>2</sup> Mit Schiffen ohne Schiffsausweis dürfen nur Probefahrten durchgeführt werden. Probefahrten müssen von der zuständigen Behörde bewilligt werden. Es dürfen sich nur Personen an Bord befinden, die am Bau oder der Erprobung unmittelbar beteiligt sind. Die zuständige Behörde kann die Bewilligung von Probefahrten mit weiteren Auflagen verbinden.
 
-<sup>3</sup> …[^32]
+<sup>3</sup> ...[^32]
 
 ###### Art. 20[^33] Infrastrukturanlagen
 
@@ -304,13 +304,13 @@ Die ausreichende Stabilität des intakten Schiffes (Intaktstabilität) ist nachz
 
 <sup>1</sup> Steuerstände müssen so angeordnet und eingerichtet sein, dass sie ein sicheres Führen des Schiffes gewährleisten. Das Fahrwasser und die zum An- und Ablegen nötigen Einrichtungen müssen vom Steuerstand ausreichend überblickt werden können.
 
-<sup>2</sup> Der Eigengeräuschpegel der Schiffe darf am Steuerstand in Kopfhöhe des Schiffsführers oder der Schiffsführerin bei normalen Betriebsbedingungen 70 dB (A) nicht übersteigen.
+<sup>2</sup> ...[^37]
 
 <sup>3</sup> Die Beleuchtung des Schiffes darf den Schiffsführer oder die Schiffsführerin nicht behindern.
 
 ## 2. Abschnitt: Maschinenbauliche Anforderungen
 
-###### Art. 29[^37] Maschinenanlagen und Brennstoffanlagen
+###### Art. 29[^38] Maschinenanlagen und Brennstoffanlagen
 
 <sup>1</sup> Die Maschinenanlagen und Hilfsaggregate sowie die dazugehörenden Einrichtungen müssen sicherheitstechnisch einwandfrei ausgeführt und eingebaut sein.
 
@@ -322,11 +322,11 @@ Die ausreichende Stabilität des intakten Schiffes (Intaktstabilität) ist nachz
 
 <sup>5</sup> Die Behälter und Leitungen müssen aus Materialien bestehen, die zur dauernden Lagerung von Brennstoffen oder besonderen Energieträgern geeignet sind und den zu erwartenden Belastungen standhalten.
 
-###### Art. 29a[^38] Einrichtungen für besondere Energieträger
+###### Art. 29a[^39] Einrichtungen für besondere Energieträger
 
 Das UVEK erlässt Bestimmungen über die Einrichtungen zur Verwendung und Lagerung besonderer Energieträger für den Schiffsantrieb und für den Betrieb von Hilfsaggregaten an Bord von Fahrgastschiffen. Die Bestimmungen orientieren sich an den anerkannten Regeln der Technik.
 
-###### Art. 30[^39] Ruder- und Steueranlagen
+###### Art. 30[^40] Ruder- und Steueranlagen
 
 <sup>1</sup> Schiffe müssen entsprechend ihrer Verwendung, ihrer Hauptabmessungen und ihrer Einsatzbedingungen mit zuverlässigen Ruder- oder Steueranlagen ausgerüstet sein, die gute Manövriereigenschaften sicherstellen.
 
@@ -334,7 +334,7 @@ Das UVEK erlässt Bestimmungen über die Einrichtungen zur Verwendung und Lageru
 
 <sup>3</sup> Die Lage der Ruder- oder Steueranlage muss im Steuerstand und auf den Nockfahrständen eindeutig erkennbar sein.
 
-###### Art. 31[^40] Lenzanlagen
+###### Art. 31[^41] Lenzanlagen
 
 <sup>1</sup> Schiffe müssen mit Lenzanlagen ausgerüstet sein, mit denen die durch Schotte abgegrenzten Abteilungen gelenzt werden können.
 
@@ -342,7 +342,7 @@ Das UVEK erlässt Bestimmungen über die Einrichtungen zur Verwendung und Lageru
 
 <sup>3</sup> Lenzanlagen müssen so eingebaut sein, dass sie bei einer Kollision oder im Leckfall einsatzfähig bleiben.
 
-###### Art. 32[^41] Andere Anlagen für den Schiffsbetrieb
+###### Art. 32[^42] Andere Anlagen für den Schiffsbetrieb
 
 Das UVEK erlässt Bestimmungen über den Einbau, die Verwendung und die Sicherheit von weiteren Anlagen für den Schiffsbetrieb, wie Dampfkesselanlagen, Druckluftanlagen, elektrische Anlagen oder Flüssiggasanlagen für Haushaltszwecke.
 
@@ -368,7 +368,7 @@ Der Schiffskörper muss eine ausreichende Festigkeit besitzen, um den im Betrieb
 
 <sup>3</sup> Die für Fahrgäste bestimmten freien Decks müssen mit einem festen Schanzkleid oder einer Reling von mindestens 1 m Höhe umgeben sein, die so beschaffen sind, dass Kleinkinder nicht über Bord fallen können.
 
-###### Art. 36[^42] Brandschutz
+###### Art. 36[^43] Brandschutz
 
 <sup>1</sup> Die für den Innenausbau verwendeten Materialien wie Verkleidungs- und Isolierstoffe und Bodenbeläge sowie das Mobiliar in den Innenräumen müssen schwerbrennbar sein.
 
@@ -382,7 +382,7 @@ Der Schiffskörper muss eine ausreichende Festigkeit besitzen, um den im Betrieb
 
 ###### Art. 37 Grundsatz
 
-<sup>1</sup> Schiffe müssen ihrer Grösse und ihrem Verwendungszweck entsprechend eingerichtet und ausgerüstet sein.[^43]
+<sup>1</sup> Schiffe müssen ihrer Grösse und ihrem Verwendungszweck entsprechend eingerichtet und ausgerüstet sein.[^44]
 
 <sup>2</sup> Die vorgeschriebene Ausrüstung muss stets in gebrauchsfähigem Zustand an geeigneter Stelle an Bord untergebracht sein.
 
@@ -392,7 +392,7 @@ Der Schiffskörper muss eine ausreichende Festigkeit besitzen, um den im Betrieb
 
 <sup>2</sup> Schiffe, die Flüsse befahren, sind zusätzlich mit einem Heckanker auszurüsten. Auf den Heckanker kann verzichtet werden, wenn das Schiff bei Ausfall eines Hauptantriebes mit Maschinenkraft aufgedreht werden kann.
 
-###### Art. 39[^44] Anlagen zur Brandbekämpfung
+###### Art. 39[^45] Anlagen zur Brandbekämpfung
 
 <sup>1</sup> Schiffe müssen über ständig betriebsbereite Feuerlöschanlagen verfügen, mit denen jede Art von Brand wirksam bekämpft werden kann.
 
@@ -410,13 +410,13 @@ Der Schiffskörper muss eine ausreichende Festigkeit besitzen, um den im Betrieb
 
 <sup>2</sup> Rettungsgeräte müssen an Bord so verwahrt werden, dass sie bei Bedarf leicht und sicher erreicht werden können und ihre Verteilung ohne Verzögerung möglich ist. Rettungsgeräte und allfällige Hilfsmittel müssen regelmässig gewartet werden.
 
-<sup>3</sup> Der Minimalbestand an Einzelrettungsmitteln auf Schiffen beträgt 100 Prozent der im Schiffsausweis eingetragenen höchstzulässigen Fahrgastzahl.[^45]
+<sup>3</sup> Der Minimalbestand an Einzelrettungsmitteln auf Schiffen beträgt 100 Prozent der im Schiffsausweis eingetragenen höchstzulässigen Fahrgastzahl.[^46]
 
-<sup>4</sup> Das UVEK erlässt Vorschriften über die Art der zugelassenen Rettungsmittel sowie die Zusammensetzung des Gesamtbestandes.[^46]
+<sup>4</sup> Das UVEK erlässt Vorschriften über die Art der zugelassenen Rettungsmittel sowie die Zusammensetzung des Gesamtbestandes.[^47]
 
-# 5. Kapitel: Bau und Ausrüstung von Infrastrukturanlagen[^47]
+# 5. Kapitel: Bau und Ausrüstung von Infrastrukturanlagen[^48]
 
-###### Art. 41[^48] Grundsatz
+###### Art. 41[^49] Grundsatz
 
 Die Infrastrukturanlagen müssen so beschaffen sein, dass bei ihrer bestimmungsgemässen Verwendung und bei Beachtung der gebotenen Sorgfalt Leben und Gesundheit von Personen nicht gefährdet werden.
 
@@ -430,7 +430,7 @@ Die Infrastrukturanlagen müssen so beschaffen sein, dass bei ihrer bestimmungsg
 
 # 6. Kapitel: Betrieb
 
-###### Art. 43[^49] Personal
+###### Art. 43[^50] Personal
 
 <sup>1</sup> Der Betrieb eines Schiffes, einschliesslich der Vorbereitung der Einrichtungen und Anlagen für dessen Betrieb und einschliesslich der erforderlichen Arbeiten an diesen Einrichtungen und Anlagen nach Abschluss der Fahrten, darf nur ausgebildetem und geprüftem Personal übertragen werden.
 
@@ -453,9 +453,9 @@ Es legt Anforderungen an das Personal fest, das:
 
 <sup>3</sup> Das UVEK bestimmt den Minimalbestand der Besatzung auf Schiffen.
 
-<sup>4</sup> Für die Besatzung der eidgenössisch konzessionierten Schifffahrtsunternehmen gelten Artikel 15, die Kapitel 4, 5 und 7 und Artikel 41 Absatz 1 Buchstabe a der Verordnung vom 4. November 2009[^50] über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich sinngemäss.[^51]
+<sup>4</sup> Für die Besatzung der eidgenössisch konzessionierten Schifffahrtsunternehmen gelten Artikel 15, die Kapitel 4, 5 und 7 und Artikel 41 Absatz 1 Buchstabe a der Verordnung vom 4. November 2009[^51] über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich sinngemäss.[^52]
 
-<sup>5</sup> Die von den eidgenössisch konzessionierten Schifffahrtsunternehmen bezeichneten Personen für die Kontrolle der Dienstfähigkeit müssen eine leitende Stellung im Schifffahrtsbereich mit entsprechender Fachqualifikation haben.[^52]
+<sup>5</sup> Die von den eidgenössisch konzessionierten Schifffahrtsunternehmen bezeichneten Personen für die Kontrolle der Dienstfähigkeit müssen eine leitende Stellung im Schifffahrtsbereich mit entsprechender Fachqualifikation haben.[^53]
 
 ###### Art. 45 Schiffsführer oder Schiffsführerin
 
@@ -463,9 +463,9 @@ Es legt Anforderungen an das Personal fest, das:
 
 <sup>2</sup> Die zuständige Behörde stellt aufgrund einer theoretischen und praktischen Prüfung den Führerausweis aus. Dieser kann mit Auflagen verbunden sein.
 
-<sup>3</sup> Die eidgenössisch konzessionierten Schifffahrtsunternehmen erstatten dem BAV unverzüglich Meldung bei Mutationen des Schiffsführerbestandes.[^53]
+<sup>3</sup> Die eidgenössisch konzessionierten Schifffahrtsunternehmen erstatten dem BAV unverzüglich Meldung bei Mutationen des Schiffsführerbestandes.[^54]
 
-###### Art. 45a[^54] Technische Leitung für Schiffe mit besonderen Energieträgern
+###### Art. 45a[^55] Technische Leitung für Schiffe mit besonderen Energieträgern
 
 <sup>1</sup> Schifffahrtsunternehmen, die für den Antrieb von Schiffen oder den Betrieb von Hilfsaggregaten besondere Energieträger verwenden, ernennen einen technischen Leiter oder eine technische Leiterin sowie mindestens einen Stellvertreter oder eine Stellvertreterin.
 
@@ -479,7 +479,7 @@ Es legt Anforderungen an das Personal fest, das:
 
 <sup>6</sup> Das UVEK kann Vorschriften über die erforderliche Ausbildung der technischen Leiter und Leiterinnen sowie der Stellvertreter und Stellvertreterinnen erlassen.
 
-###### Art. 46[^55] Notfallkonzept und Rettungs- und Sicherheitsdienst
+###### Art. 46[^56] Notfallkonzept und Rettungs- und Sicherheitsdienst
 
 <sup>1</sup> Das Schifffahrtsunternehmen muss über ein Notfallkonzept verfügen, das sicherstellt, dass die Personen an Bord bei einem Ereignis auf einem Schiff rechtzeitig in Sicherheit gebracht werden können. Sind zur Umsetzung des Notfallkonzeptes Ereignisdienste erforderlich, so muss das Notfallkonzept mit diesen vereinbart werden.
 
@@ -489,9 +489,9 @@ Es legt Anforderungen an das Personal fest, das:
 
 <sup>4</sup> Das UVEK regelt den Rettungs- und Sicherheitsdienst.
 
-###### Art. 47 Signal‑, Fernmelde- und Navigationsanlagen
+###### Art. 47 Signal-, Fernmelde- und Navigationsanlagen
 
-<sup>1</sup> Wenn es die Verkehrssicherheit oder die Sicherheit an Bord erfordert, sind für die Verbindung zwischen Schiff und Land oder zwischen Schiffen Signal‑, Fernmelde- oder Navigationsanlagen einzurichten.
+<sup>1</sup> Wenn es die Verkehrssicherheit oder die Sicherheit an Bord erfordert, sind für die Verbindung zwischen Schiff und Land oder zwischen Schiffen Signal-, Fernmelde- oder Navigationsanlagen einzurichten.
 
 <sup>2</sup> Die Anlagen unterliegen der Plangenehmigung (Art. 16).
 
@@ -503,11 +503,11 @@ Es legt Anforderungen an das Personal fest, das:
 
 # 7. Kapitel: Instandhaltung
 
-###### Art. 49[^56] Grundsatz
+###### Art. 49[^57] Grundsatz
 
 Die Schifffahrtsunternehmen müssen ihre Schiffe, deren Einrichtungen und Ausrüstung sowie ihre Infrastrukturanlagen so instand halten und erneuern, dass die Sicherheit jederzeit gewährleistet ist.
 
-###### Art. 49a[^57] Beizug Dritter
+###### Art. 49a[^58] Beizug Dritter
 
 <sup>1</sup> Verfügt das Schifffahrtsunternehmen nicht über das erforderliche Fachwissen oder die notwendigen Einrichtungen und Geräte, um bestimmte Instandhaltungsarbeiten durchzuführen, so hat es für die Instandhaltung ihrer Schiffe und Infrastrukturanlagen ausgewiesen fachkundige Dritte beizuziehen.
 
@@ -515,7 +515,7 @@ Die Schifffahrtsunternehmen müssen ihre Schiffe, deren Einrichtungen und Ausrü
 
 <sup>3</sup> Genügt die betriebseigene Planung, Durchführung oder Überwachung der Instandhaltung nicht, so kann die zuständige Behörde den Beizug Dritter anordnen.
 
-###### Art. 50[^58] Kontrollen, Prüfungen, Instandhaltung und Schiffsbuch
+###### Art. 50[^59] Kontrollen, Prüfungen, Instandhaltung und Schiffsbuch
 
 <sup>1</sup> Die Schifffahrtsunternehmen sorgen für die termin- und fachgerechte Durchführung der vorgeschriebenen Kontrollen und Prüfungen.
 
@@ -529,19 +529,19 @@ Für jedes Schiff eines Schifffahrtsunternehmens ist ein Schiffsbuch zu führen,
 
 <sup>3</sup> Das UVEK legt die Mindestanforderungen an die Fristen, die Art und den Umfang der periodischen Kontrollen und Prüfungen der Schiffe, von deren Einrichtungen und Ausrüstung sowie der Infrastrukturanlagen fest.
 
-###### Art. 51[^59] Massnahmen bei ungenügender Sicherheit
+###### Art. 51[^60] Massnahmen bei ungenügender Sicherheit
 
 <sup>1</sup> Die Schifffahrtunternehmen müssen Schiffe, die den Sicherheitsanforderungen nicht mehr genügen, aus dem Verkehr ziehen.
 
 <sup>2</sup> Sie dürfen Landungsanlagen, die den Sicherheitsanforderungen nicht mehr genügen, nicht weiter bedienen.
 
-# 8. Kapitel:[^60] Ergänzendes Recht und Strafbestimmungen
+# 8. Kapitel:[^61] Ergänzendes Recht und Strafbestimmungen
 
 ###### Art. 52 Transportvertrag
 
-Für den Transportvertrag gelten die Vorschriften des Transportgesetzes vom 4. Oktober 1985[^61] sowie der Transportverordnung vom 5. November 1986[^62].
+Für den Transportvertrag gelten die Vorschriften des Transportgesetzes vom 4. Oktober 1985[^62] sowie der Transportverordnung vom 5. November 1986[^63].
 
-###### Art. 53[^63]
+###### Art. 53[^64]
 
 ###### Art. 54 Strafbestimmungen
 
@@ -555,7 +555,7 @@ Das UVEK erlässt die Ausführungsbestimmungen.
 
 ###### Art. 56 Änderung bisherigen Rechts
 
-…[^64]
+...[^65]
 
 ###### Art. 57 Übergangsbestimmungen
 
@@ -565,13 +565,13 @@ Das UVEK erlässt die Ausführungsbestimmungen.
 
 <sup>3</sup> Für Schiffe, die beim Inkrafttreten dieser Verordnung auf Kiel gelegt sind, gilt das bisherige Recht.
 
-<sup>4</sup> Bei Umbauten von Schiffen müssen ausschliesslich die vom Umbau direkt betroffenen Bereiche den neuen Vorschriften angepasst werden. Wird ein Schiff umgebaut, damit es künftig mit besonderen Energieträgern betrieben werden kann, so entscheidet die zuständige Behörde unter Berücksichtigung der möglichen Gefahren des betreffenden Energieträgers über die Bereiche, welche den Vorschriften anzupassen sind.[^65]
+<sup>4</sup> Bei Umbauten von Schiffen müssen ausschliesslich die vom Umbau direkt betroffenen Bereiche den neuen Vorschriften angepasst werden. Wird ein Schiff umgebaut, damit es künftig mit besonderen Energieträgern betrieben werden kann, so entscheidet die zuständige Behörde unter Berücksichtigung der möglichen Gefahren des betreffenden Energieträgers über die Bereiche, welche den Vorschriften anzupassen sind.[^66]
 
 <sup>5</sup> Soll die Kapazität eines Schiffes erhöht werden, so legt die zuständige Behörde fest, welchen Anforderungen es genügen muss. Für die zur Bewilligung der Kapazitätserhöhung erforderlichen Prüfungen und Nachweise gelten die neuen Vorschriften.
 
-<sup>6</sup> Die Vorschriften über Bau und Ausrüstung von Anlagen finden auf Infrastrukturanlagen, die beim Inkrafttreten dieser Verordnung bereits in Betrieb sind, grundsätzlich keine Anwendung. Die Anpassung an die neuen Vorschriften ist bei Erweiterungen, Umbauten oder bedeutenden Reparaturen vorzunehmen.[^66]
+<sup>6</sup> Die Vorschriften über Bau und Ausrüstung von Anlagen finden auf Infrastrukturanlagen, die beim Inkrafttreten dieser Verordnung bereits in Betrieb sind, grundsätzlich keine Anwendung. Die Anpassung an die neuen Vorschriften ist bei Erweiterungen, Umbauten oder bedeutenden Reparaturen vorzunehmen.[^67]
 
-###### Art. 57a[^67] Übergangsbestimmungen zur Änderung vom 11. Dezember 2015
+###### Art. 57a[^68] Übergangsbestimmungen zur Änderung vom 11. Dezember 2015
 
 <sup>1</sup> Dampfkessel- und Druckluftanlagen, die nach bisherigem Recht auf Fahrgastschiffen zugelassen waren, nach Inkrafttreten der Änderung vom 11. Dezember 2015 die Anforderungen nach Artikel 17*b* jedoch noch nicht erfüllen, dürfen so lange weiter betrieben werden, wie die vorgeschriebenen periodischen Kontrollen keine Beanstandungen ergeben und die Betriebssicherheit gewährleistet ist.
 
@@ -627,34 +627,35 @@ Diese Verordnung tritt am 1. Mai 1994 in Kraft.
 [^34]: SR 742.101
 [^35]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
 [^36]: Ausdruck gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^37]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
-[^38]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
-[^39]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^37]: Aufgehoben durch Ziff. I der V vom 11. Dez. 2015, mit Wirkung seit 1. Febr. 2021 (AS 2016 159).
+[^38]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^39]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
 [^40]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
 [^41]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
 [^42]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
 [^43]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
 [^44]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
-[^45]: Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 911).
+[^45]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
 [^46]: Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 911).
-[^47]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^47]: Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 911).
 [^48]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
 [^49]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
-[^50]: SR 742.141.2
-[^51]: Eingefügt durch Ziff. I 8 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2) (AS 2009 5959). Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^50]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^51]: SR 742.141.2
 [^52]: Eingefügt durch Ziff. I 8 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2) (AS 2009 5959). Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
-[^53]: Eingefügt durch Ziff. I 8 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in Kraft seit 1. Jan. 2010 (AS 2009 5959).
-[^54]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
-[^55]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^53]: Eingefügt durch Ziff. I 8 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2) (AS 2009 5959). Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^54]: Eingefügt durch Ziff. I 8 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2), in Kraft seit 1. Jan. 2010 (AS 2009 5959).
+[^55]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
 [^56]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
-[^57]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
-[^58]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^57]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^58]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
 [^59]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
-[^60]: Fassung gemäss Ziff. II 73 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^61]: [AS 1986 1974, 1994 2290 Ziff. V, 1995 3517 Ziff. I 10 4093 Anhang Ziff. 13, 1998 2856. AS 2009 5597 Ziff. III]. Siehe heute: das Personenbeförderungsgesetz vom 20. März 2009 (SR 745.1).
-[^62]: [AS 1986 1991, 1994 1848, 1996 3035, 1999 719, 2004 2697. AS 2009 6025 Art. 6]. Siehe heute: die V vom 4. Nov. 2009 über die Personenbeförderung (SR 745.11).
-[^63]: Aufgehoben durch Ziff. II 73 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-[^64]: Die Änderungen können unter AS 1994 1011 konsultiert werden.
-[^65]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^60]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^61]: Fassung gemäss Ziff. II 73 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^62]: [AS 1986 1974, 1994 2290 Ziff. V, 1995 3517 Ziff. I 10 4093 Anhang Ziff. 13, 1998 2856. AS 2009 5597 Ziff. III]. Siehe heute: das Personenbeförderungsgesetz vom 20. März 2009 (SR 745.1).
+[^63]: [AS 1986 1991, 1994 1848, 1996 3035, 1999 719, 2004 2697. AS 2009 6025 Art. 6]. Siehe heute: die V vom 4. Nov. 2009 über die Personenbeförderung (SR 745.11).
+[^64]: Aufgehoben durch Ziff. II 73 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^65]: Die Änderungen können unter AS 1994 1011 konsultiert werden.
 [^66]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
-[^67]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^67]: Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
+[^68]: Eingefügt durch Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 159).
