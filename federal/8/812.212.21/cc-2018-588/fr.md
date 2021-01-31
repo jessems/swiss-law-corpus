@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordonnance du 21 septembre 2018 sur les médicaments (OMéd)"
 short: "OMéd"
 lang: "fr"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20200401/fr/xml/fedlex-data-admin-ch-eli-cc-2018-588-20200401-fr-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2018-588-20210201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les médicaments
 
 (OMéd)
 
-du 21 septembre 2018 (Etat le 1<sup>er</sup> avril 2020) avril 2020)
+du 21 septembre 2018 (Etat le 1<sup>er</sup> février 2021) février 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1015,9 +1015,10 @@ L’inscription de principes actifs dans la présente annexe tient compte de l�
 | Principe actif | Restrictions d’utilisation | Exigences de qualité |
 |---|---|---|
 | [<sup>68</sup>Ga]Gallium-PSMA-HBED-CC Synonymes: [<sup>68</sup>Ga]-PSMA-11, <sup>68</sup>Ga-Labelled GLU-Urea-LYS(AHX)-HBED-CC | Imagerie de foyers tumoraux chez les patients atteints d’un adénocarcinome de la prostate | [<sup>68</sup>Ga]-PSMA-11 ≥ 95 % de la radioactivité totale à libération marquage au <sup>68</sup>Ga correspond à la Ph. Eur. PSMA-11 et ses complexes métalliques: ≤ 30 μg par dose |
-| [<sup>68</sup>Ga]Gallium-Oxodotreotidum Synonymes: [<sup>68</sup>Ga]-DOTATATE, [<sup>68</sup>Ga]-DOTA-Octreotate | Imagerie de tumeurs neuroendocrines | [<sup>68</sup>Ga]-DOTATATE ≥ 95 % de la radioactivité totale à libération marquage au <sup>68</sup>Ga correspond à la Ph. Eur. DOTATATE et ses complexes métalliques: ≤ 50 μg par dose |
-| [<sup>177</sup>Lu]Lutetium-Edotreotidum Synonymes: [<sup>177</sup>Lu]-DOTATOC, [<sup>177</sup>Lu]-DOTA-(Tyr3)‑Octreotid | Traitement de tumeurs progressives caractérisées par une densité élevée de récepteurs de la somatostatine de sous-type 2 | [<sup>177</sup>Lu]-DOTATOC ≥ 95 % de la radioactivité totale à libération <sup>177</sup>Lu ≥ 99,9 % et <sup>177m</sup>Lu ≤ 0,07 % de la radioactivité totale à péremption DOTATOC et ses complexes métalliques: ≤ 240 μg par dose |
-| … | … | … |
+| [<sup>68</sup>Ga]Gallium-<br>Oxodotreotidum Synonymes: [<sup>68</sup>Ga]-DOTATATE, [<sup>68</sup>Ga]-DOTA-Octreotate | Imagerie de tumeurs neuroendocrines Comme complément à l’imagerie anatomique dans l’évaluation pré-thérapeutique des méningiomes | [<sup>68</sup>Ga]-DOTATATE ≥ 95 % de la radioactivité totale à libération marquage au <sup>68</sup>Ga correspond à la Ph. Eur. DOTATATE et ses complexes métalliques: ≤ 50 μg par dose |
+| [<sup>177</sup>Lu]Lutetium-Edotreotidum Synonymes: [<sup>177</sup>Lu]-DOTATOC, [<sup>177</sup>Lu]-DOTA-<br>(Tyr3)-Octreotid | Traitement de tumeurs progressives caractérisées par une densité <br>élevée de récepteurs de la somatostatine de sous-type 2 | [<sup>177</sup>Lu]-DOTATOC ≥ 95 % de la radioactivité totale à libération marquage au <sup>177</sup>Lu correspond à la Ph. Eur. DOTATOC et ses complexes métalliques: ≤ 240 μg par dose |
+| [<sup>177</sup>Lu]Lutetium-ITG-PSMA-1 Synonymes: [<sup>177</sup>Lu]-DOTAGA-<br>(I-y)fk(Sub-KuE); [<sup>177</sup>Lu]-DOTAGA- <br>D-I-Tyr-D-Phe-D-Lys-suberoyl-Lys-Urea-Glu; | Traitement de carcinomes prostatiques métastatiques, hormono-résistants et positifs à la TEP/TC PSMA | [<sup>177</sup>Lu]-ITG-PSMA-1 ≥ 93 % de la radioactivité totale à libération marquage au <sup>177</sup>Lu correspond à la Ph. Eur. ITG-PSMA-1 et ses complexes métalliques: ≤ 0,1 mg par dose |
+| [<sup>18</sup>F]Fluor-PSMA-1007 Synonym: (3S,10S,14S)-1-(4-(((S)-4-carboxy-2((S)-4-carboxy-2-(6[18F]-fluoronicotinamido) butana-mi-do)butanamido)methyl)-phenyl)-3-(naphthalen-2-ylmethyl)-1,4,12-trioxo-2,5,11,13-tetraazahexadecane-10,14,16-tricarboxylic acid | Imagerie de foyers tumoraux chez les patients atteints d’un adénocarcinome de la prostate | [<sup>18</sup>F]F-PSMA-1007 ≥ 93 % de la radioactivité totale à libération [<sup>18</sup>F]-Fluorid ≤ 5 % de la radioactivité totale à libération [<sup>18</sup>F] ≥ 99,9 % de la radioactivité totale Composés dérivés du PSMA-1007 ≤ 0,5 mg par dose [<sup>19</sup>F]F-PSMA ≤ 0,1 mg par dose |
 
 ## 4 Documentation exigée
 
