@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "831.100"
 title: "Legge cantonale di applicazione della legge federale sulla protezione dell’ambiente"
 lang: "it"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/122882/it"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/195125/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22129"
 format: "pdf"
 ---
@@ -35,8 +35,7 @@ a) disciplina l’applicazione della legge federale sulla protezione dell’ambi
 (LPAmb) e delle relative ordinanze federali di esecuzione;
 b) predispone le misure cantonali complementari per promuovere la protezione dell’ambiente;
 c) promuove la riduzione ed il riciclaggio dei rifiuti.
-Principi della protezione dell’ambiente
-nell’attività dello Stato
+Principi della protezione dell’ambiente nell’attività dello Stato
 1Nell’ambito dello svolgimento dei compiti di loro competenza, e segnatamente delle
 Art. 2
 attività che hanno un’incidenza sul territorio, il Cantone, i Comuni e gli altri enti pubblici tengono
@@ -49,10 +48,10 @@ d) attribuire le spese delle misure per eliminarli a chi le ha causate.
 Collaborazione
 1Il Cantone collabora con i Comuni e gli altri enti pubblici per l’attuazione dei
 Art. 3
-provvedimenti di protezione dell’ambiente, vegliando a garantire il reciproco scambio di
-informazioni e a coordinare i rispettivi interventi.
-2Esso coinvolge le organizzazioni interessate e instaura le opportune relazioni con le regioni
-vicine, segnatamente quelle transfrontaliere.
+provvedimenti di protezione dell’ambiente, vegliando a garantire il reciproco scambio di informazioni
+e a coordinare i rispettivi interventi.
+2Esso coinvolge le organizzazioni interessate e instaura le opportune relazioni con le regioni vicine,
+segnatamente quelle transfrontaliere.
 Capitolo II
 Competenze
 Cantone:
@@ -82,8 +81,8 @@ Art. 6
 cantonale in materia di protezione dell’ambiente, segnatamente nella raccolta e scambio di
 informazioni.
 2I Comuni sono inoltre competenti:
-a) in materia di rilevamento, controllo e risanamento degli impianti a combustione, nei limiti
-stabiliti dal regolamento;
+a) in materia di rilevamento, controllo e risanamento degli impianti a combustione, nei limiti stabiliti
+dal regolamento;
 b) in materia di fuochi all’aperto e compostaggio nei limiti stabiliti dal regolamento;
 c) in materia di protezione del pubblico delle manifestazioni dagli effetti nocivi degli stimoli sonori
 e dei raggi laser nei limiti stabiliti dal regolamento;
@@ -99,12 +98,10 @@ tempestivamente adeguati.
 6I Comuni collaborano tra di loro, predisponendo le opportune modalità organizzative.
 Capitolo III
 Pianificazione cantonale in materia di protezione dell’ambiente
-Rapporto cantonale sulla protezione
-dell’ambiente
-1Il Consiglio di Stato, sentiti i Comuni, gli altri enti pubblici e le organizzazioni
+Rapporto cantonale sulla protezione dell’ambiente
+1Il Consiglio di Stato, sentiti i Comuni, gli altri enti pubblici e le organizzazioni interessate,
 Art. 71
-interessate, esegue gli studi di base, elabora ed aggiorna il Rapporto cantonale sulla protezione
-dell’ambiente.
+esegue gli studi di base, elabora ed aggiorna il Rapporto cantonale sulla protezione dell’ambiente.
 2Il Rapporto sulla protezione dell’ambiente è sottoposto al Gran Consiglio unitamente alle Linee
 direttive ed al Piano finanziario.
 3Il Gran Consiglio lo discute e lo approva oppure lo rinvia totalmente o parzialmente al Consiglio di
@@ -121,13 +118,17 @@ Misure cantonali di promozione
 Misure:
 Informazione e formazione:
 a) Informazione, sensibilizzazione e consulenza
-1Il Consiglio di Stato assicura l’informazione periodica e la sensibilizzazione sui temi
+1Il Consiglio di Stato assicura l’informazione periodica e la sensibilizzazione sui temi della
 Art. 8
-della protezione dell’ambiente, lo stato del carico inquinante e le misure atte a prevenirlo o ridurlo.
+protezione dell’ambiente, lo stato del carico inquinante e le misure atte a prevenirlo o ridurlo.
 2Fornisce inoltre agli enti pubblici e ai privati la consulenza sui provvedimenti e sulle tecniche che
 consentono di prevenire, diminuire o eliminare gli effetti dannosi o molesti sull’ambiente.
 3Esso collabora a tal fine con i Comuni, gli altri enti pubblici e le organizzazioni interessate.
-
+b) Formazione e aggiornamento professionale
+1Il Consiglio di Stato promuove la formazione e l’aggiornamento professionale nel campo
+Art. 9
+della protezione dell’ambiente, in particolare dei funzionari e degli impiegati degli enti pubblici attivi
+nel settore.
 1
 
 2
@@ -135,20 +136,16 @@ consentono di prevenire, diminuire o eliminare gli effetti dannosi o molesti sul
 Art. modificato dalla L 7.11.2006; in vigore dal 1.1.2007 - BU 2006, 574.
 
 831.100
-b) Formazione e aggiornamento professionale
-1Il Consiglio di Stato promuove la formazione e l’aggiornamento professionale nel
-Art. 9
-campo della protezione dell’ambiente, in particolare dei funzionari e degli impiegati degli enti
-pubblici attivi nel settore.
 2Esso veglia a che nei programmi di insegnamento scolastico l’educazione ambientale venga
+
 adeguatamente considerata e promuove l’inserimento di materie legate alla protezione
 dell’ambiente nei programmi degli altri istituti di formazione superiore nel Cantone.
 Ricerca scientifica
-1Il Cantone, in particolare in collaborazione con gli istituti tecnici e scientifici nel
+1Il Cantone, in particolare in collaborazione con gli istituti tecnici e scientifici nel Cantone,
 Art. 10
-Cantone, promuove e sostiene, nei limiti delle proprie disponibilità finanziarie, la ricerca nel settore
-della protezione dell’ambiente e lo sviluppo delle tecnologie atte a ridurre il carico inquinante e a
-favorire l’uso parsimonioso delle risorse.
+promuove e sostiene, nei limiti delle proprie disponibilità finanziarie, la ricerca nel settore della
+protezione dell’ambiente e lo sviluppo delle tecnologie atte a ridurre il carico inquinante e a favorire
+l’uso parsimonioso delle risorse.
 2Può pure sostenere la realizzazione nel Cantone di impianti pilota e di dimostrazione.
 Strumenti della pianificazione del territorio
 Art. 11
@@ -169,20 +166,19 @@ c) vengano utilizzate sostanze non pericolose per l’ambiente;
 d) vengano preferenzialmente adottati procedimenti che consentono l’uso parsimonioso delle
 risorse, e in particolare l’utilizzo di prodotti riciclati o riciclabili.
 3Esso fa in modo che gli stessi impegni vengano assunti anche dai Comuni, dagli altri enti pubblici
-e dai privati da esso incaricati dello svolgimento di compiti di interesse pubblico o che ricevono
-aiuti finanziari dal Cantone.
+e dai privati da esso incaricati dello svolgimento di compiti di interesse pubblico o che ricevono aiuti
+finanziari dal Cantone.
 Provvedimenti supplementari
-1Il Cantone può concedere contributi finanziari per la realizzazione di provvedimenti
+1Il Cantone può concedere contributi finanziari per la realizzazione di provvedimenti che:
 Art. 13
-che:
 a) consentono una ulteriore sensibile limitazione delle emissioni rispetto a quanto già esigibile in
 virtù della legislazione federale;
 b) senza gli aiuti non risulterebbero sopportabili dal profilo economico;
 c) rivestono un interesse pubblico o generale, in quanto permettono di migliorare in modo
 apprezzabile la situazione per quanto riguarda gli effetti considerati.
 2I contributi vengono concessi, nell’ambito di programmi mirati, sia per la costruzione di impianti
-nuovi che per il risanamento di impianti esistenti, pubblici e privati, fino ad un massimo del 20%
-dei costi d’investimento di tali provvedimenti.
+nuovi che per il risanamento di impianti esistenti, pubblici e privati, fino ad un massimo del 20% dei
+costi d’investimento di tali provvedimenti.
 3Valgono per il resto le disposizioni di cui all’art. 23.
 Art. 13a2 1Il Cantone, in base agli obiettivi fissati nel Rapporto sulla protezione dell’ambiente,
 promuove entro il 31 marzo 2018 il risanamento fonico delle strade cantonali e comunali.
@@ -191,30 +187,47 @@ promuove entro il 31 marzo 2018 il risanamento fonico delle strade cantonali e c
 Consiglio con decreto legislativo sottoposto a referendum facoltativo.
 3Il Consiglio di Stato, nei limiti del credito quadro stanziato dal Gran Consiglio, è competente per la
 concessione dei singoli contributi o sussidi e per stabilire eventuali ordini di priorità.
-Capitolo V
-Smaltimento dei rifiuti
-2
-
+Capitolo IV
+Misure cantonali in materia di protezione dell’ambiente3
+Gestione degli organismi alloctoni invasivi
+Art. 13b4 1Il Consiglio di Stato attua le misure di lotta agli organismi alloctoni invasivi
+conformemente a quanto previsto dal diritto federale.
 Art. introdotto dalla L 28.6.2012; in vigore dal 1.1.2013 - BU 2012, 417.
+Capitolo introdotto dalla L 9.11.2020; in vigore dal 1.2.2021 - BU 2021, 40.
+4 Art. introdotto dalla L 9.11.2020; in vigore dal 1.2.2021 - BU 2021, 40.
+2
+3
+
 3
 
 831.100
+2Esso individua gli organismi alloctoni dannosi per l’ambiente di rilevanza cantonale, segnalandoli
+
+all’autorità federale. Per gli stessi sono fissati degli specifici obiettivi di gestione e la strategia per
+raggiungerli.
+3Sui fondi del demanio pubblico e presso le infrastrutture e gli immobili cantonali esso non utilizza
+organismi alloctoni invasivi e attua le misure di lotta agli organismi alloctoni dannosi per l’ambiente
+di rilevanza cantonale.
+4I proprietari o i detentori di terreni contaminati sono informati sugli strumenti per prevenire la
+diffusione degli organismi di cui ai cpv. 1 e 2.
+Capitolo V
+Smaltimento dei rifiuti
 Autorità competenti:
 I. Gran Consiglio
-1Il Gran Consiglio esercita i compiti riservatigli dalla Costituzione, segnatamente
+1Il Gran Consiglio esercita i compiti riservatigli dalla Costituzione, segnatamente votando
 Art. 14
-votando i crediti e rilasciando le concessioni di sua competenza.
+i crediti e rilasciando le concessioni di sua competenza.
 2Esso in particolare:
 a) nell’approvare i crediti di sua competenza per la progettazione e/o costruzione e/o il
 sussidiamento di impianti, determina pure i compiti rispettivi dello Stato, di enti pubblici e di
-eventuali terzi per quanto concerne la progettazione, costruzione e gestione.
-b) approva l’affidamento ad enti pubblici o privati della progettazione e/o costruzione e/o
-gestione di impianti o servizi, nella misura in cui questo affidamento, segnatamente per il
-carattere di monopolio, adempie la natura di una concessione.
+eventuali terzi per quanto concerne la progettazione, costruzione e gestione;
+b) approva l’affidamento ad enti pubblici o privati della progettazione e/o costruzione e/o gestione
+di impianti o servizi, nella misura in cui questo affidamento, segnatamente per il carattere di
+monopolio, adempie la natura di una concessione.
 II. Consiglio di Stato
-1L’applicazione delle disposizioni federali in materia di prevenzione e di smaltimento
+1L’applicazione delle disposizioni federali in materia di prevenzione e di smaltimento dei
 Art. 15
-dei rifiuti compete al Consiglio di Stato.
+rifiuti compete al Consiglio di Stato.
 2Esso in particolare, riservate le competenze del Gran Consiglio:
 a) provvede alla pianificazione della gestione dei rifiuti nel Cantone, con gli strumenti e secondo
 la procedura disciplinati dalla legislazione federale e dal regolamento;
@@ -226,60 +239,60 @@ per la raccolta e lo smaltimento di altri tipi di rifiuti, in particolare specia
 comprensorio d’influenza abbia carattere per lo meno regionale;
 d) può obbligare i detentori di impianti a metterli a disposizione di altri enti pubblici o di privati,
 regolando in tal caso la ripartizione delle spese;
-e) stabilisce un sussidio a favore di quei Comuni siti in zone discoste, che devono sopportare
-costi di trasporto dei rifiuti manifestamente superiori alla media cantonale. La determinazione
+e) stabilisce un sussidio a favore di quei Comuni siti in zone discoste, che devono sopportare costi
+di trasporto dei rifiuti manifestamente superiori alla media cantonale. La determinazione
 dell’importo del sussidio tiene conto della disponibilità finanziaria del Comune;
-f) può stabilire tasse per determinati tipi di rifiuti, in modo tale che queste consentano di
-finanziare pure la pianificazione e lo studio dei necessari interventi;
-g) sorveglia l’esecuzione dei compiti affidati agli altri enti pubblici e ai privati.
-h)3 verifica periodicamente e può adeguare d’ufficio le tariffe applicate nelle discariche per
-materiali inerti tenendo conto segnatamente dei seguenti criteri:
+f) può stabilire tasse per determinati tipi di rifiuti, in modo tale che queste consentano di finanziare
+pure la pianificazione e lo studio dei necessari interventi;
+g) sorveglia l’esecuzione dei compiti affidati agli altri enti pubblici e ai privati;
+h)5 verifica periodicamente e può adeguare d’ufficio le tariffe applicate nelle discariche per materiali
+inerti tenendo conto segnatamente dei seguenti criteri:
 - i principi di causalità, dell’equivalenza, della copertura dei costi e della trasparenza;
 - le prestazioni specifiche dell’esercente;
 - l’evoluzione dei costi;
 - la possibilità di realizzare equi benefici.
-3Il Consiglio di Stato eroga, a titolo di indennizzo, importi annui non vincolati inferiori o pari alle
-tasse di smaltimento dovute dai destinatari degli indennizzi, in particolare dai Comuni sede degli
-impianti di smaltimento per i RSU.
+3Il Consiglio di Stato eroga, a titolo di indennizzo, importi annui non vincolati inferiori o pari alle tasse
+di smaltimento dovute dai destinatari degli indennizzi, in particolare dai Comuni sede degli impianti
+di smaltimento per i RSU.
 III. Azienda cantonale dei rifiuti (ACR)
 1Per l’organizzazione e l’attuazione dello smaltimento dei rifiuti il Cantone può istituire
 Art. 16
 con legge speciale un’azienda cantonale dei rifiuti (ACR), indipendente dall’amministrazione dello
 Stato, avente personalità giuridica propria di diritto pubblico.
-2In seguito all’istituzione dell’azienda i Comuni del Cantone sono tenuti a consegnare all’ACR tutti
-i rifiuti urbani non riciclabili e di quelli ad essi assimilabili, raccolti sull’intero loro territorio.
-3Un analogo obbligo di consegna può essere imposto dal Consiglio di Stato anche ai privati o
-riguardare i rifiuti artigianali e industriali comparabili per genere ai rifiuti urbani e gli altri rifiuti il cui
-smaltimento è affidato all’ACR.
-4Per la raccolta dei rifiuti solidi urbani combustibili non riciclabili, i Comuni provvedono all’acquisto
-e alla distribuzione dei sacchi.4
-5Il compito specificato al paragrafo precedente può essere assunto in modo centralizzato dal
-Cantone tramite l’ACR.5
-
 Integrazione del DL sul controllo delle tariffe di smaltimento nelle discariche d’inerti del 19 aprile 2004
 (BU 2004, 258).
-4 Cpv. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-5 Cpv. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-3
+
+5
 
 4
 
 831.100
+2In seguito all’istituzione dell’azienda i Comuni del Cantone sono tenuti a consegnare all’ACR tutti i
+
+rifiuti urbani non riciclabili e di quelli ad essi assimilabili, raccolti sull’intero loro territorio.
+3Un analogo obbligo di consegna può essere imposto dal Consiglio di Stato anche ai privati o
+
+riguardare i rifiuti artigianali e industriali comparabili per genere ai rifiuti urbani e gli altri rifiuti il cui
+smaltimento è affidato all’ACR.
+4Per la raccolta dei rifiuti solidi urbani combustibili non riciclabili, i Comuni provvedono all’acquisto
+e alla distribuzione dei sacchi.6
+5Il compito specificato al paragrafo precedente può essere assunto in modo centralizzato dal
+Cantone tramite l’ACR.7
 IV. Comuni:
 1. Compiti
 1I Comuni provvedono in particolare a:
 Art. 17
 a) organizzare sull’intero loro territorio la raccolta dei rifiuti urbani;
 b) organizzare la raccolta separata dei rifiuti urbani riciclabili e degli altri tipi di rifiuti per i quali il
-Consiglio di Stato prescrive questo tipo di raccolta ai fini di un più idoneo smaltimento e
-disporre del loro smaltimento;
+Consiglio di Stato prescrive questo tipo di raccolta ai fini di un più idoneo smaltimento e disporre
+del loro smaltimento;
 c) svolgere gli ulteriori compiti affidati loro dal Consiglio di Stato.
 2I Comuni possono organizzare il servizio di raccolta in collaborazione con altri Comuni o affidarne
 l’esecuzione a terzi, anche privati.
 3Essi disciplinano i compiti di loro competenza mediante apposito regolamento.
 2. Finanziamento
-a) Principio6
-Art. 187 1Le spese ed i ricavi generati dalla gestione dei rifiuti urbani sono registrati in un centro
+a) Principio8
+Art. 189 1Le spese ed i ricavi generati dalla gestione dei rifiuti urbani sono registrati in un centro
 costo appositamente dedicato della contabilità comunale.
 2I comuni coprono le spese di tale gestione mediante il prelievo di:
 a) tasse per i costi di raccolta dei rifiuti solidi urbani (RSU), e di raccolta e smaltimento dei
@@ -289,18 +302,16 @@ b) tasse per i costi di smaltimento dei rifiuti solidi urbani (RSU) combustibili
 determinate in funzione del quantitativo dei rifiuti prodotti e prelevate mediante la vendita dei
 sacchi della spazzatura (tasse sul quantitativo);
 c) altre tasse causali definite conformemente all’art. 18c.
-3L’ammontare delle tasse incassate deve di principio corrispondere a quello delle spese
-sostenute. Nei casi in cui a consuntivo risultassero delle eccedenze o dei disavanzi, entro un anno
-dalla relativa approvazione l’importo delle tasse base dev’essere conseguentemente ridotto o
-aumentato.
+3L’ammontare delle tasse incassate deve di principio corrispondere a quello delle spese sostenute.
+Nei casi in cui a consuntivo risultassero delle eccedenze o dei disavanzi, entro un anno dalla relativa
+approvazione l’importo delle tasse base dev’essere conseguentemente ridotto o aumentato.
 b) Tassa base
-Art. 18a8 1La tassa base serve a finanziare i costi fissi di gestione e segnatamente:
+Art. 18a10 1La tassa base serve a finanziare i costi fissi di gestione e segnatamente:
 a) quelli amministrativi e del personale;
 b) di informazione e sensibilizzazione;
 c) di raccolta dei rifiuti solidi urbani (RSU) e delle raccolte separate;
 d) di investimento;
-e) gli altri costi per i quali non è determinabile un nesso causale con i quantitativi di rifiuti
-prodotti.
+e) gli altri costi per i quali non è determinabile un nesso causale con i quantitativi di rifiuti prodotti.
 2Le persone fisiche e giuridiche residenti o aventi sede nel Comune sono assoggettate alla tassa
 indipendentemente dalla frequenza o dall’intensità con le quali esse fruiscono dei servizi comunali.
 3Il Municipio stabilisce mediante ordinanza l’ammontare della tassa base distinguendo almeno le
@@ -312,41 +323,42 @@ delle categorie di rifiuti prodotte.
 5Il Municipio può stabilire mediante ordinanza delle facilitazioni di carattere sociale, come ad
 esempio il diritto per alcune categorie di utenti di ottenere l’esenzione o la riduzione della tassa
 base.
-6Le basi di calcolo sono a disposizione del pubblico.
-c) Tassa sul quantitativo
-Art. 18b9 1La tassa sul quantitativo è destinata a finanziare i costi di smaltimento dei rifiuti solidi
-urbani (RSU) combustibili non riciclabili raccolti in sacchi della spazzatura.
-2Il suo ammontare è determinato in base al peso o al volume e tiene conto della tassa di
-smaltimento applicata dall’ACR ai Comuni (art. 24 cpv. 2 della legge concernente l’istituzione
-dell’azienda cantonale dei rifiuti LACR del 24 marzo 2004).
-Nota marginale modificata dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-Art. modificato dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-8 Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-9 Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+Cpv. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+Cpv. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+8 Nota marginale modificata dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+9 Art. modificato dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+10 Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
 6
 7
 
 5
 
 831.100
-3I relativi importi minimo e massimo sono pubblicati sul Foglio ufficiale a cura del Consiglio di
+6Le basi di calcolo sono a disposizione del pubblico.
 
-Stato entro la fine di ottobre di ogni anno.
+c) Tassa sul quantitativo
+Art. 18b11 1La tassa sul quantitativo è destinata a finanziare i costi di smaltimento dei rifiuti solidi
+urbani (RSU) combustibili non riciclabili raccolti in sacchi della spazzatura.
+2Il suo ammontare è determinato in base al peso o al volume e tiene conto della tassa di smaltimento
+applicata dall’ACR ai Comuni (art. 24 cpv. 2 della legge concernente l’istituzione dell’azienda
+cantonale dei rifiuti LACR del 24 marzo 2004).
+3I relativi importi minimo e massimo sono pubblicati sul Foglio ufficiale a cura del Consiglio di Stato
+entro la fine di ottobre di ogni anno.
 4Il Municipio può stabilire mediante ordinanza delle facilitazioni di carattere sociale, come ad
 esempio il diritto per alcune categorie di utenti di ottenere periodicamente la fornitura gratuita di un
 adeguato numero di sacchi.
 d) Altre tasse causali
-Art. 18c10 1Il Municipio può prelevare delle tasse causali specifiche per il finanziamento di altri
-costi come ad esempio quelli relativi allo smaltimento degli scarti vegetali o dei rifiuti ingombranti.
+Art. 18c12 1Il Municipio può prelevare delle tasse causali specifiche per il finanziamento di altri costi
+come ad esempio quelli relativi allo smaltimento degli scarti vegetali o dei rifiuti ingombranti.
 2Esso può inoltre fissare tasse speciali per i grandi produttori di rifiuti.
 3L’ammontare di queste tasse è determinato conformemente al principio di causalità.
 Sussidi per investimenti:
 a) Impianti di smaltimento pubblici
 1Per gli impianti pubblici per lo smaltimento dei rifiuti sussidiati dalla Confederazione è
 Art. 19
-concesso un sussidio cantonale variante tra il 15% e il 25% dei costi sussidiati dalla
-Confederazione, ritenuto che l’ammontare complessivo dei sussidi federale e cantonale non può
-superare il 50% dei costi d’investimento.
+concesso un sussidio cantonale variante tra il 15% e il 25% dei costi sussidiati dalla Confederazione,
+ritenuto che l’ammontare complessivo dei sussidi federale e cantonale non può superare il 50% dei
+costi d’investimento.
 2Per gli stessi impianti e per le parti di essi che non beneficiano del sussidio federale, può essere
 concesso un sussidio cantonale nella misura massima del 50% dei medesimi costi.
 3Le percentuali di sussidio sono stabilite dal regolamento tenendo conto principalmente
@@ -375,32 +387,32 @@ dell’estensione del comprensorio servito dagli impianti, nonché della forza f
 destinatario.
 d) Spese di esercizio
 Art. 22
-Per le spese di esercizio degli impianti, pubblici o privati, non è concesso alcun
-sussidio.
-e) Diritto applicabile11
-1…12
-Art. 23
-2Ai sussidi concessi con la partecipazione della Confederazione è applicabile la legge federale
-sugli aiuti finanziari e le indennità del 5 ottobre 1990; a quelli concessi senza, la legge sui sussidi
-cantonali del 22 giugno 1994.
-Capitolo VI
-Disposizioni esecutive e procedurali
+Per le spese di esercizio degli impianti, pubblici o privati, non è concesso alcun sussidio.
+e) Diritto applicabile13
 Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-Nota marginale modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
-12 Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
-10
+Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+13 Nota marginale modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
 11
+12
 
 6
 
 831.100
+1…14
+Art. 23
+2Ai sussidi concessi con la partecipazione della Confederazione è applicabile la legge federale sugli
+aiuti finanziari e le indennità del 5 ottobre 1990; a quelli concessi senza, la legge sui sussidi cantonali
+del 22 giugno 1994.
+
+Capitolo VI
+Disposizioni esecutive e procedurali
 Tasse
 1Per l’esame di domande, la concessione di autorizzazioni e permessi, l’esecuzione di
 Art. 24
 controlli e di altre prestazioni specifiche connesse con l’applicazione della legislazione federale e
 delle relative disposizioni cantonali le autorità competenti percepiscono delle tasse.
-2Le spese per l’esecuzione di perizie, misurazioni, pubblicazioni e altre prestazioni di questo
-genere sono poste a carico di chi le ha rese necessarie.
+2Le spese per l’esecuzione di perizie, misurazioni, pubblicazioni e altre prestazioni di questo genere
+sono poste a carico di chi le ha rese necessarie.
 3Il regolamento stabilisce i criteri e le condizioni per il prelievo delle tasse, ritenuto un massimo di
 fr. 20'000.-- per singola tassa.
 Ricorsi
@@ -411,7 +423,7 @@ nell’ambito della quale la decisione viene emanata.
 a sua volta la procedura applicabile, contro le decisioni di autorità amministrative cantonali è dato
 ricorso al Consiglio di Stato.
 Le decisioni del Consiglio di Stato sono impugnabili al Tribunale cantonale amministrativo.
-È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.13
+È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.15
 3Nella misura in cui le decisioni concernenti un medesimo oggetto vengono deferite a più autorità
 ricorsuali, queste provvedono a coordinare anche formalmente le loro decisioni.
 Esecuzione coattiva e sostitutiva
@@ -426,9 +438,9 @@ iscrizione nel registro fondiario. Non appena le spese sono state accertate, l�
 comunque sollecitamente ad iscriverla.
 L’autorità competente può esigere, anche preventivamente, la prestazione di altre adeguate
 garanzie.
-3Se la competenza ad ordinare i provvedimenti è attribuita ad altri enti pubblici o ad organismi
-privati nel Cantone, e questi non adottano le decisioni loro incombenti o non sono in grado di
-provvedere direttamente all’esecuzione sostitutiva, l’autorità cantonale può sostituirsi a loro.
+3Se la competenza ad ordinare i provvedimenti è attribuita ad altri enti pubblici o ad organismi privati
+nel Cantone, e questi non adottano le decisioni loro incombenti o non sono in grado di provvedere
+direttamente all’esecuzione sostitutiva, l’autorità cantonale può sostituirsi a loro.
 4Resta riservata l’esecuzione sostitutiva anticipata da parte dell’autorità competente ad ordinare i
 provvedimenti, nel caso in cui si renda necessaria l’esecuzione di misure d’urgenza.
 5I ricorsi contro le decisioni che dispongono l’esecuzione sostitutiva anticipata non hanno effetto
@@ -438,39 +450,37 @@ Procedura penale
 Art. 27
 giudiziaria.
 2Le contravvenzioni punite dalla legge federale (art. 61 LPAmb) sono perseguite dal Dipartimento,
-giusta la legge del 20 aprile 2010 di procedura per le contravvenzioni.14
+giusta la legge di procedura per le contravvenzioni del 20 aprile 2010.16
 Capitolo VII
 Disposizioni transitorie e finali
-Norme transitorie15
-Art. 2816 1I Comuni provvedono ad adattare i regolamenti comunali alla presente legge entro il
-termine fissato dal Consiglio di Stato.
-2Fintanto che le spese derivanti dalla gestione dei rifiuti urbani non sono contabilizzate
-conformemente all’art. 18 cpv. 1, la copertura mediante i proventi delle tasse può scendere al
-disotto del 100% sino ad un minimo del 70%.
-
+Norme transitorie17
+Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 482.
-Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
-15 Nota marginale modificata dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-16 Art. modificato dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
-13
+16 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
+17 Nota marginale modificata dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
 14
+15
 
 7
 
 831.100
+Art. 2818 1I Comuni provvedono ad adattare i regolamenti comunali alla presente legge entro il
+termine fissato dal Consiglio di Stato.
+2Fintanto che le spese derivanti dalla gestione dei rifiuti urbani non sono contabilizzate
+conformemente all’art. 18 cpv. 1, la copertura mediante i proventi delle tasse può scendere al disotto
+del 100% sino ad un minimo del 70%.
 Entrata in vigore
-1Trascorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione
+1Trascorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione della
 Art. 29
-della Confederazione,17 la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino
-ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data d’entrata in vigore.18
-
+Confederazione,19 la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino ufficiale
+delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne fissa la data d’entrata in vigore.20
 Pubblicata nel BU 2005, 333.
 
-17
+Art. modificato dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+Approvazione federale: 8 giugno 2004 - BU 2005, 341.
+20 Entrata in vigore: 1.1.2006 - BU 2005, 341.
 18
+19
 
 8
-
-Approvazione federale: 8 giugno 2004 - BU 2005, 341.
-Entrata in vigore: 1.1.2006 - BU 2005, 341.
