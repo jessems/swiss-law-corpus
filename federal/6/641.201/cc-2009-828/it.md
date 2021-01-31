@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Ordinanza del 27 novembre 2009 concernente l'imposta sul valore aggiunto (Ordinanza sull'IVA, OIVA)"
 short: "OIVA"
 lang: "it"
-version: "2021-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20210128/it/xml/fedlex-data-admin-ch-eli-cc-2009-828-20210128-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2009-828-20210201-it-xml-1.xml"
 format: "akn"
 ---
 
 641.201
 
-Ordinanza<br>concernente l’imposta sul valore aggiunto
+Ordinanzaconcernente l’imposta sul valore aggiunto
 
 (Ordinanza sull’IVA, OIVA)
 
-del 27 novembre 2009 (Stato 28 gennaio 2021) (Stato 28 gennaio 2021)
+del 27 novembre 2009 (Stato 1° febbraio 2021) (Stato 1° febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -394,16 +394,17 @@ Sono considerate professioni mediche e sanitarie ai sensi dell’articolo 21 cap
 - m. dietisti;
 - n. podologi;
 - o.[^32] persone autorizzate a eseguire analisi per il SARS-CoV-2 secondo l’ordinanza 3 COVID-19 del 19 giugno 2020[^33] per l’esecuzione di tali analisi;
+- p.[^34] farmacisti che effettuano vaccinazioni anti-COVID-19.
 
 ###### Art. 36 Prestazioni culturali (art. 21 cpv. 2 n. 14 e 16 LIVA)
 
-<sup>1</sup> ...[^34]
+<sup>1</sup> ...[^35]
 
 <sup>2</sup> Sono considerati autori ai sensi dell’articolo 21 capoverso 2 numero 16 LIVA gli autori di opere giusta gli articoli 2 e 3 LDA, purché eseguano prestazioni culturali.
 
-###### Art. 37[^35]
+###### Art. 37[^36]
 
-###### Art. 38[^36] Collaborazione tra collettività pubbliche (art. 21 cpv. 2 n. 28 lett. b e c LIVA)
+###### Art. 38[^37] Collaborazione tra collettività pubbliche (art. 21 cpv. 2 n. 28 lett. b e c LIVA)
 
 <sup>1</sup> Per partecipazione di collettività pubbliche a società di diritto privato o pubblico ai sensi dell’articolo 21 capoverso 2 numero 28 lettera b LIVA si intende sia la partecipazione diretta sia quella indiretta.
 
@@ -416,25 +417,25 @@ L’esclusione dall’imposta si estende:
 - a. alle prestazioni effettuate tra le società di diritto privato o pubblico alle quali partecipano esclusivamente collettività pubbliche e le società detenute in modo diretto o indiretto esclusivamente da tali società o gli istituti e le fondazioni fondati in modo diretto o indiretto esclusivamente da tali società;
 - b. alle prestazioni effettuate tra gli istituti o le fondazioni fondati esclusivamente da collettività pubbliche e le società detenute in modo diretto o indiretto esclusivamente da tali istituti e fondazioni o gli istituti e le fondazioni fondati in modo diretto o indiretto esclusivamente da tali istituti e fondazioni.
 
-###### Art. 38a[^37] Istituti di formazione e di ricerca (art. 21 cpv. 7 LIVA)
+###### Art. 38a[^38] Istituti di formazione e di ricerca (art. 21 cpv. 7 LIVA)
 
 <sup>1</sup>
 
 Sono considerati istituti di formazione e di ricerca:
 
-- a. gli istituti del settore delle scuole universitarie che, nell’ambito dell’articolo 63*a* della Costituzione federale[^38], sono promossi da Confederazione e Cantoni in virtù di una base legale;
+- a. gli istituti del settore delle scuole universitarie che, nell’ambito dell’articolo 63*a* della Costituzione federale[^39], sono promossi da Confederazione e Cantoni in virtù di una base legale;
 - b. le organizzazioni di pubblica utilità secondo l’articolo 3 lettera j LIVA nonché le collettività pubbliche secondo l’articolo 12 LIVA;
 - c. gli ospedali pubblici, indipendentemente dalla loro forma giuridica.
 
 <sup>2</sup> Le imprese dell’economia privata non sono considerate istituti di formazione e di ricerca.
 
-###### Art. 39[^39] Opzione per l’imposizione delle prestazioni escluse dall’imposta (art. 22 LIVA)
+###### Art. 39[^40] Opzione per l’imposizione delle prestazioni escluse dall’imposta (art. 22 LIVA)
 
 L’opzione mediante dichiarazione nel rendiconto è esercitata nel medesimo periodo fiscale in cui è sorto il debito fiscale. Trascorso il termine di finalizzazione di cui all’articolo 72 capoverso 1 LIVA, non è più possibile esercitare l’opzione o rinunciare a un’opzione già esercitata.
 
 ### Sezione 4: Prestazioni esenti dall’imposta
 
-###### Art. 40[^40]
+###### Art. 40[^41]
 
 ###### Art. 41 Esenzione dall’imposta per i trasporti aerei internazionali (art. 23 cpv. 4 LIVA)
 
@@ -477,12 +478,12 @@ Fatto salvo il capoverso 2, i trasporti ferroviari transfrontalieri sono esenti 
 
 Sono esenti dall’imposta le operazioni con:
 
-- a. monete d’oro coniate dagli Stati designate nelle voci di tariffa doganale[^41] 7118.9010 e 9705.0000;
-- b.[^42]
+- a. monete d’oro coniate dagli Stati designate nelle voci di tariffa doganale[^42] 7118.9010 e 9705.0000;
+- b.[^43]
   oro a scopi di investimento con il titolo minimo di 995 millesimi, sotto forma di:
   - 1. lingotti fusi, con menzione del titolo e del marchio proveniente da un saggiatore-fonditore riconosciuto, oppure
   - 2. lamelle ritagliate, con menzione del titolo e del marchio proveniente da un saggiatore-fonditore riconosciuto, oppure di un marchio d’artefice registrato in Svizzera;
-- c.[^43] oro in forma di granuli d’un tenore d’oro fino di almeno 995 millesimi, imballati e sigillati da un fonditore-saggiatore riconosciuto;
+- c.[^44] oro in forma di granuli d’un tenore d’oro fino di almeno 995 millesimi, imballati e sigillati da un fonditore-saggiatore riconosciuto;
 - d. oro greggio o semilavorato destinato alla raffinazione o al recupero;
 - e. oro in forma di cascami e rottami.
 
@@ -498,11 +499,11 @@ Sono esenti dall’imposta le operazioni con:
 
 <sup>2</sup> È data una controprestazione in valuta estera quando la fattura o la ricevuta è emessa in valuta estera. Se non è emessa una fattura o una ricevuta, è determinante la valuta in cui è operata la contabilizzazione presso il fornitore della prestazione. È irrilevante la valuta in cui il pagamento è effettuato o in cui è dato il resto.
 
-<sup>3</sup> La conversione viene fatta al tasso di cambio pubblicato dall’AFC, con possibilità di scelta tra il corso medio mensile e il corso del giorno per la vendita delle divise.[^44]
+<sup>3</sup> La conversione viene fatta al tasso di cambio pubblicato dall’AFC, con possibilità di scelta tra il corso medio mensile e il corso del giorno per la vendita delle divise.[^45]
 
-<sup>3bis</sup> Alle valute estere per le quali l’AFC non pubblica alcun corso si applica il corso del giorno per la vendita delle divise pubblicato da una banca situata sul territorio svizzero.[^45]
+<sup>3bis</sup> Alle valute estere per le quali l’AFC non pubblica alcun corso si applica il corso del giorno per la vendita delle divise pubblicato da una banca situata sul territorio svizzero.[^46]
 
-<sup>4</sup> I contribuenti che fanno parte di un gruppo possono operare la conversione basandosi sul corso del gruppo. Tale corso è applicato tanto alle prestazioni infragruppo quanto nei rapporti con terzi.[^46]
+<sup>4</sup> I contribuenti che fanno parte di un gruppo possono operare la conversione basandosi sul corso del gruppo. Tale corso è applicato tanto alle prestazioni infragruppo quanto nei rapporti con terzi.[^47]
 
 <sup>5</sup> Il metodo prescelto (corso medio mensile, corso del giorno o corso del gruppo) va applicato almeno per un periodo fiscale.
 
@@ -520,7 +521,7 @@ Non sono considerati diminuzione della controprestazione le commissioni sulle ca
 
 <sup>4</sup> Se nell’ambito delle imposte dirette sono ammessi, per la determinazione delle componenti salariali, valori forfettari utili anche ai fini del calcolo dell’imposta sul valore aggiunto, tali valori possono essere applicati anche all’imposta sul valore aggiunto.
 
-<sup>5</sup> Ai fini dell’applicazione dei capoversi 2–4 è irrilevante che si tratti di persone strettamente vincolate secondo l’articolo 3 lettera h LIVA.[^47]
+<sup>5</sup> Ai fini dell’applicazione dei capoversi 2–4 è irrilevante che si tratti di persone strettamente vincolate secondo l’articolo 3 lettera h LIVA.[^48]
 
 ###### Art. 48 Tasse cantonali a favore dei fondi di approvvigionamento idrico, di trattamento delle acque di scarico e di smaltimento dei rifiuti (art. 24 cpv. 6 lett. d LIVA)
 
@@ -533,7 +534,7 @@ L’AFC tiene conto del fatto che:
 - a. il fondo non riversa tutte le tasse incassate; e
 - b. gli acquirenti contribuenti hanno dedotto interamente a titolo d’imposta precedente l’imposta loro fatturata sulle prestazioni di servizi di smaltimento e sulle forniture di acqua.
 
-### Sezione 1a:[^48] Imposizione dei margini
+### Sezione 1a:[^49] Imposizione dei margini
 
 ###### Art. 48a Oggetti d’arte, antichità e altri pezzi da collezione (art. 24a cpv. 4 LIVA)
 
@@ -581,14 +582,14 @@ Il contribuente effettua una registrazione dell’acquisto e della vendita dei p
 
 ### Sezione 2: Aliquote d’imposta
 
-###### Art. 49[^49] Medicinali (art. 25 cpv. 2 lett. a n. 8 LIVA)
+###### Art. 49[^50] Medicinali (art. 25 cpv. 2 lett. a n. 8 LIVA)
 
 Sono considerati medicinali:
 
-- a. i medicamenti pronti per l’uso e le premiscele per foraggi medicinali a uso veterinario omologati secondo l’articolo 9 capoverso 1 della legge del 15 dicembre 2000[^50] sugli agenti terapeutici (LATer), come pure i relativi prodotti galenici finiti;
-- b.[^51] i medicamenti pronti per l’uso che ai sensi dell’articolo 9 capoversi 2 e 2<sup>ter</sup> LATer non sono soggetti all’obbligo di omologazione, ad eccezione del sangue umano e animale completo;
-- c.[^52] i medicamenti pronti per l’uso che hanno ottenuto un’omologazione temporanea ai sensi dell’articolo 9*a* LATer o un’autorizzazione temporanea ai sensi dell’articolo 9*b* LATer;
-- d.[^53] i medicamenti pronti per l’uso non omologati ai sensi degli articoli 48 e 49 capoversi 1–4 dell’ordinanza del 14 novembre 2018[^54] sull’autorizzazione dei medicamenti come pure ai sensi dell’articolo 7 dell’ordinanza del 18 agosto 2004[^55] sui medicamenti veterinari.
+- a. i medicamenti pronti per l’uso e le premiscele per foraggi medicinali a uso veterinario omologati secondo l’articolo 9 capoverso 1 della legge del 15 dicembre 2000[^51] sugli agenti terapeutici (LATer), come pure i relativi prodotti galenici finiti;
+- b.[^52] i medicamenti pronti per l’uso che ai sensi dell’articolo 9 capoversi 2 e 2<sup>ter</sup> LATer non sono soggetti all’obbligo di omologazione, ad eccezione del sangue umano e animale completo;
+- c.[^53] i medicamenti pronti per l’uso che hanno ottenuto un’omologazione temporanea ai sensi dell’articolo 9*a* LATer o un’autorizzazione temporanea ai sensi dell’articolo 9*b* LATer;
+- d.[^54] i medicamenti pronti per l’uso non omologati ai sensi degli articoli 48 e 49 capoversi 1–4 dell’ordinanza del 14 novembre 2018[^55] sull’autorizzazione dei medicamenti come pure ai sensi dell’articolo 7 dell’ordinanza del 18 agosto 2004[^56] sui medicamenti veterinari.
 
 ###### Art. 50 Giornali e riviste senza carattere pubblicitario (art. 25 cpv. 2 lett. a n. 9 LIVA)
 
@@ -601,7 +602,7 @@ Sono considerati giornali e riviste senza carattere pubblicitario gli stampati c
 - e. si presentano esteriormente come giornali o riviste;
 - f. non riservano uno spazio preponderante a iscrizioni.
 
-###### Art. 50a[^56] Giornali e riviste elettronici senza carattere pubblicitario (art. 25 cpv. 2 lett. a<sup>bis</sup> LIVA)
+###### Art. 50a[^57] Giornali e riviste elettronici senza carattere pubblicitario (art. 25 cpv. 2 lett. a<sup>bis</sup> LIVA)
 
 <sup>1</sup>
 
@@ -622,7 +623,7 @@ Sono considerati libri e altri stampati senza carattere pubblicitario gli stampa
 - c. hanno un contenuto religioso, letterario, artistico, ricreativo, educativo, istruttivo, informativo, tecnico o scientifico;
 - d. non sono destinati ad accogliere iscrizioni o figurine da collezione, eccezion fatta per i libri scolastici e didattici nonché determinati libri per l’infanzia quali i quaderni d’esercizi con illustrazioni accompagnate da testi a carattere complementare e gli album da dipingere o colorare contenenti modelli e istruzioni.
 
-###### Art. 51a[^57] Libri elettronici senza carattere pubblicitario (art. 25 cpv. 2 lett. a<sup>bis</sup> LIVA)
+###### Art. 51a[^58] Libri elettronici senza carattere pubblicitario (art. 25 cpv. 2 lett. a<sup>bis</sup> LIVA)
 
 <sup>1</sup>
 
@@ -634,7 +635,7 @@ Sono considerati libri elettronici senza carattere pubblicitario i prodotti elet
 
 <sup>2</sup> Dei libri elettronici senza carattere pubblicitario fanno parte anche gli audiolibri il cui contenuto riflette in massima parte l’opera originale.
 
-###### Art. 52[^58] Carattere pubblicitario (art. 25 cpv. 2 lett. a n. 9 e a<sup>bis</sup> LIVA)
+###### Art. 52[^59] Carattere pubblicitario (art. 25 cpv. 2 lett. a n. 9 e a<sup>bis</sup> LIVA)
 
 <sup>1</sup> I prodotti stampati ed elettronici hanno carattere pubblicitario se a livello di contenuti l’intento principale è quello di propagandare le attività commerciali dell’editore o di un terzo che lo sostiene.
 
@@ -649,7 +650,7 @@ Sono considerate terzi che sostengono l’editore:
 
 ###### Art. 53 Preparazione sul posto e servizio presso il cliente (art. 25 cpv. 3 LIVA)
 
-<sup>1</sup> Sono considerati preparazione segnatamente il fatto di cuocere, riscaldare, frullare, preparare o mescolare derrate alimentari[^59]. Non è considerato preparazione il semplice mantenimento della temperatura di derrate alimentari pronte per il consumo.
+<sup>1</sup> Sono considerati preparazione segnatamente il fatto di cuocere, riscaldare, frullare, preparare o mescolare derrate alimentari[^60]. Non è considerato preparazione il semplice mantenimento della temperatura di derrate alimentari pronte per il consumo.
 
 <sup>2</sup> Per servizio s’intende segnatamente il fatto di servire i prodotti commestibili nei piatti, preparare buffet freddi e caldi, versare le bevande nei bicchieri, apparecchiare e sparecchiare i tavoli, servire gli ospiti, nonché la direzione e la sorveglianza del personale di servizio, la gestione e il rifornimento dei buffet a libero servizio.
 
@@ -710,21 +711,21 @@ Al calcolo delle imposte precedenti deducibili si applica per analogia l’artic
 
 <sup>2</sup> Il destinatario della prestazione non è tenuto a verificare se l’imposta sul valore aggiunto sia stata riscossa a ragione. La deduzione dell’imposta precedente è tuttavia esclusa se il destinatario della prestazione sa che la persona che ha trasferito l’imposta sul valore aggiunto non è iscritta quale contribuente.
 
-###### Art. 60[^60]
+###### Art. 60[^61]
 
 ###### Art. 61 Deduzione dell’imposta precedente per le monete d’oro e l’oro fino (art. 107 cpv. 2 LIVA)
 
 L’imposta sulle forniture di beni e sulle prestazioni di servizi utilizzati per le operazioni di cui all’articolo 44 e per le importazioni di cui all’articolo 113 lettera g può essere dedotta quale imposta precedente.
 
-### Sezione 2:[^61] Deduzione dell’imposta precedente fittizia
+### Sezione 2:[^62] Deduzione dell’imposta precedente fittizia
 
 ###### Art. 62 Metalli e pietre preziosi (art. 28a cpv. 1 lett. a LIVA)
 
-Non sono considerati beni mobili accertabili i metalli preziosi delle voci di tariffa doganale 7106–7112[^62] e le pietre preziose delle voci di tariffa doganale 7102–7105.
+Non sono considerati beni mobili accertabili i metalli preziosi delle voci di tariffa doganale 7106–7112[^63] e le pietre preziose delle voci di tariffa doganale 7102–7105.
 
 ###### Art. 63 Diritto alla deduzione dell’imposta precedente fittizia (art. 28a cpv. 1 e 2 LIVA)
 
-<sup>1</sup> La deduzione dell’imposta precedente fittizia è ammessa se vengono acquistati a un prezzo complessivo unicamente beni mobili accertabili.[^63]
+<sup>1</sup> La deduzione dell’imposta precedente fittizia è ammessa se vengono acquistati a un prezzo complessivo unicamente beni mobili accertabili.[^64]
 
 <sup>2</sup> La deduzione dell’imposta precedente fittizia è esclusa se nel prezzo complessivo sono compresi pezzi da collezione (art. 48*a*) o beni mobili non accertabili e non sia possibile determinare approssimativamente la quota percentuale del prezzo d’acquisto relativa ai beni di cui all’articolo 28*a* LIVA.
 
@@ -814,7 +815,7 @@ Se i costi di ristrutturazione di una fase di costruzione superano complessivame
 
 <sup>2</sup> Nel determinare il valore attuale di beni e prestazioni di servizi utilizzati occorre considerare, nel primo periodo fiscale dell’utilizzazione, la perdita di valore per tutto il periodo fiscale. Nell’ultimo periodo fiscale non ancora concluso non si può per contro operare alcun ammortamento, tranne nel caso in cui la modifica dell’utilizzazione intervenga l’ultimo giorno del periodo fiscale.
 
-###### Art. 74[^64] Ristrutturazioni considerevoli di edifici (art. 32 LIVA)
+###### Art. 74[^65] Ristrutturazioni considerevoli di edifici (art. 32 LIVA)
 
 Se i costi di ristrutturazione di una fase di costruzione superano complessivamente il 5 per cento del valore d’assicurazione dell’edificio prima della ristrutturazione, la deduzione dell’imposta precedente può essere corretta dei costi complessivi, indipendentemente dal fatto che si tratti di costi che aumentano o mantengono il valore.
 
@@ -836,7 +837,7 @@ Se i costi di ristrutturazione di una fase di costruzione superano complessivame
 
 (art. 34 cpv. 3 LIVA)
 
-###### Art. 76[^65]
+###### Art. 76[^66]
 
 ### Sezione 2: Metodo delle aliquote saldo
 
@@ -852,10 +853,10 @@ Il metodo delle aliquote saldo non può essere scelto dai contribuenti che:
 - b. applicano la procedura di riporto del pagamento dell’imposta secondo l’articolo 63 LIVA;
 - c. applicano l’imposizione di gruppo secondo l’articolo 13 LIVA;
 - d. hanno la loro sede o uno stabilimento d’impresa nelle valli di Samnaun o Sampuoir;
-- e.[^66] realizzano più del 50 per cento della loro cifra d’affari con prestazioni imponibili eseguite per altri contribuenti che applicano il metodo di rendiconto effettivo, se le persone coinvolte sono poste sotto una direzione unica;
-- f.[^67] in virtù dell’articolo 7 capoverso 3 LIVA eseguono forniture in territorio svizzero.
+- e.[^67] realizzano più del 50 per cento della loro cifra d’affari con prestazioni imponibili eseguite per altri contribuenti che applicano il metodo di rendiconto effettivo, se le persone coinvolte sono poste sotto una direzione unica;
+- f.[^68] in virtù dell’articolo 7 capoverso 3 LIVA eseguono forniture in territorio svizzero.
 
-<sup>3</sup> I contribuenti che applicano il metodo delle aliquote saldo non possono optare per l’imposizione delle prestazioni di cui all’articolo 21 capoverso 2 numeri 1–24, 27, 29 e 30 LIVA. Se l’imposta viene comunque menzionata nella fattura, l’importo indicato è versato all’AFC fatto salvo l’articolo 27 capoverso 2 LIVA.[^68]
+<sup>3</sup> I contribuenti che applicano il metodo delle aliquote saldo non possono optare per l’imposizione delle prestazioni di cui all’articolo 21 capoverso 2 numeri 1–24, 27, 29 e 30 LIVA. Se l’imposta viene comunque menzionata nella fattura, l’importo indicato è versato all’AFC fatto salvo l’articolo 27 capoverso 2 LIVA.[^69]
 
 ###### Art. 78 Adesione al metodo delle aliquote saldo all’inizio dell’assoggettamento (art. 37 cpv. 1–4 LIVA)
 
@@ -863,7 +864,7 @@ Il metodo delle aliquote saldo non può essere scelto dai contribuenti che:
 
 <sup>2</sup> L’AFC autorizza l’applicazione del metodo delle aliquote saldo se nei primi 12 mesi sia la cifra d’affari preventivata sia le imposte previste non superano i limiti di cui all’articolo 37 capoverso 1 LIVA.
 
-<sup>3</sup> Se la notifica non ha luogo entro il termine di cui al capoverso 1, il contribuente applica il metodo di rendiconto effettivo per almeno tre anni prima di poter passare al metodo delle aliquote saldo. Il passaggio anticipato è possibile in concomitanza con ogni adeguamento dell’aliquota saldo corrispondente che non sia riconducibile a una modifica delle aliquote di cui agli articoli 25 e 55 LIVA.[^69]
+<sup>3</sup> Se la notifica non ha luogo entro il termine di cui al capoverso 1, il contribuente applica il metodo di rendiconto effettivo per almeno tre anni prima di poter passare al metodo delle aliquote saldo. Il passaggio anticipato è possibile in concomitanza con ogni adeguamento dell’aliquota saldo corrispondente che non sia riconducibile a una modifica delle aliquote di cui agli articoli 25 e 55 LIVA.[^70]
 
 <sup>4</sup> I capoversi 1–3 si applicano per analogia anche in caso di iscrizione retroattiva.
 
@@ -875,7 +876,7 @@ Il metodo delle aliquote saldo non può essere scelto dai contribuenti che:
 
 <sup>2</sup> L’AFC autorizza l’applicazione del metodo delle aliquote saldo se nel periodo fiscale precedente non è stato superato alcuno dei limiti di cui all’articolo 37 capoverso 1 LIVA.
 
-<sup>3</sup> In caso di passaggio dal metodo di rendiconto effettivo al metodo delle aliquote saldo non si effettuano correzioni sulle scorte di merci, sui mezzi d’esercizio né sui beni d’investimento. Resta salva una correzione conformemente all’articolo 93, se dal momento del passaggio i beni immobili vengono utilizzati in minor misura per un’attività che dà diritto alla deduzione dell’imposta precedente.[^70]
+<sup>3</sup> In caso di passaggio dal metodo di rendiconto effettivo al metodo delle aliquote saldo non si effettuano correzioni sulle scorte di merci, sui mezzi d’esercizio né sui beni d’investimento. Resta salva una correzione conformemente all’articolo 93, se dal momento del passaggio i beni immobili vengono utilizzati in minor misura per un’attività che dà diritto alla deduzione dell’imposta precedente.[^71]
 
 <sup>4</sup>
 
@@ -898,7 +899,7 @@ Se l’applicazione del metodo delle aliquote saldo è stata concessa in base a 
 
 <sup>4</sup> Se il superamento di uno o di entrambi i limiti di oltre il 50 per cento è riconducibile all’assunzione di un patrimonio o di parte di esso nell’ambito della procedura di notifica, il contribuente può decidere se intende passare al metodo di rendiconto effettivo retroattivamente, all’inizio del periodo fiscale in cui ha avuto luogo l’assunzione, o all’inizio del periodo fiscale successivo.
 
-<sup>5</sup> In caso di passaggio dal metodo delle aliquote saldo al metodo di rendiconto effettivo non si effettuano correzioni sulle scorte di merci, sui mezzi d’esercizio né sui beni d’investimento. Resta salvo uno sgravio fiscale successivo conformemente all’articolo 32 LIVA, se dal momento del passaggio le scorte di merci, i mezzi d’esercizio o i beni d’investimento vengono utilizzati in maggior misura per un’attività che dà diritto alla deduzione dell’imposta precedente.[^71]
+<sup>5</sup> In caso di passaggio dal metodo delle aliquote saldo al metodo di rendiconto effettivo non si effettuano correzioni sulle scorte di merci, sui mezzi d’esercizio né sui beni d’investimento. Resta salvo uno sgravio fiscale successivo conformemente all’articolo 32 LIVA, se dal momento del passaggio le scorte di merci, i mezzi d’esercizio o i beni d’investimento vengono utilizzati in maggior misura per un’attività che dà diritto alla deduzione dell’imposta precedente.[^72]
 
 <sup>6</sup>
 
@@ -913,10 +914,10 @@ Se, simultaneamente al passaggio al metodo di rendiconto effettivo, è modificat
 
 <sup>2</sup>
 
-Al momento della cancellazione dal registro dei contribuenti l’imposta sul valore attuale dei beni immobili è conteggiata all’aliquota normale in vigore in quel momento se:[^72]
+Al momento della cancellazione dal registro dei contribuenti l’imposta sul valore attuale dei beni immobili è conteggiata all’aliquota normale in vigore in quel momento se:[^73]
 
 - a. il contribuente ha acquistato, costruito o ristrutturato il bene quando applicava ancora il metodo di rendiconto effettivo e ha effettuato la deduzione dell’imposta precedente;
-- b.[^73] il contribuente ha acquistato il bene nell’ambito della procedura di notifica da un contribuente che applica il metodo di rendiconto effettivo.
+- b.[^74] il contribuente ha acquistato il bene nell’ambito della procedura di notifica da un contribuente che applica il metodo di rendiconto effettivo.
 
 <sup>3</sup> Per stabilire il valore dei beni immobili si tiene conto di un ammortamento lineare di un ventesimo per ogni anno trascorso.
 
@@ -924,7 +925,7 @@ Al momento della cancellazione dal registro dei contribuenti l’imposta sul val
 
 <sup>1</sup>
 
-Se un contribuente che applica il metodo delle aliquote saldo non utilizza oppure utilizza in misura inferiore rispetto all’alienante, per un’attività che dà diritto alla deduzione dell’imposta precedente, un patrimonio o parte di esso dal momento della sua assunzione nell’ambito della procedura di notifica di cui all’articolo 38 LIVA, occorre procedere come segue:[^74]
+Se un contribuente che applica il metodo delle aliquote saldo non utilizza oppure utilizza in misura inferiore rispetto all’alienante, per un’attività che dà diritto alla deduzione dell’imposta precedente, un patrimonio o parte di esso dal momento della sua assunzione nell’ambito della procedura di notifica di cui all’articolo 38 LIVA, occorre procedere come segue:[^75]
 
 - a. se l’alienante applica il metodo delle aliquote saldo, non vanno apportate correzioni;
 - b. se l’alienante applica il metodo effettivo, il consumo proprio ai sensi dell’articolo 31 LIVA va conteggiato, tenendo conto dell’articolo 38 capoverso 4 LIVA, sulla parte del patrimonio che in seguito all’assunzione è utilizzata per un’attività che non dà diritto alla deduzione dell’imposta precedente.
@@ -950,7 +951,7 @@ Il contribuente è autorizzato ad applicare un’unica aliquota saldo tranne nei
 Il contribuente è autorizzato ad applicare due aliquote saldo se:
 
 - a. esercita due o più attività per le quali l’AFC ha previsto due aliquote saldo distinte;
-- b.[^75] almeno due di queste attività costituiscono ciascuna oltre il 10 per cento della cifra d’affari complessiva derivante da prestazioni imponibili.
+- b.[^76] almeno due di queste attività costituiscono ciascuna oltre il 10 per cento della cifra d’affari complessiva derivante da prestazioni imponibili.
 
 <sup>2</sup>
 
@@ -983,7 +984,7 @@ Le cifre d’affari delle attività del contribuente autorizzato ad applicare du
 - a. all’aliquota saldo autorizzata più elevata, se l’aliquota saldo prevista per l’attività in questione è superiore all’aliquota saldo autorizzata più bassa;
 - b. all’aliquota saldo autorizzata più bassa, negli altri casi.
 
-<sup>2</sup> Nei casi di cui all’articolo 19 capoverso 2 LIVA la controprestazione complessiva può essere conteggiata all’aliquota saldo autorizzata applicabile alla prestazione preponderante. Se tuttavia le prestazioni sono tutte soggette alla medesima aliquota di cui all’articolo 25 LIVA, la controprestazione complessiva andrà conteggiata all’aliquota saldo autorizzata più elevata, salvo che il contribuente riesca a dimostrare quale percentuale della prestazione complessiva sia relativa alle singole prestazioni parziali.[^76]
+<sup>2</sup> Nei casi di cui all’articolo 19 capoverso 2 LIVA la controprestazione complessiva può essere conteggiata all’aliquota saldo autorizzata applicabile alla prestazione preponderante. Se tuttavia le prestazioni sono tutte soggette alla medesima aliquota di cui all’articolo 25 LIVA, la controprestazione complessiva andrà conteggiata all’aliquota saldo autorizzata più elevata, salvo che il contribuente riesca a dimostrare quale percentuale della prestazione complessiva sia relativa alle singole prestazioni parziali.[^77]
 
 ###### Art. 89 Regola speciale per i settori misti (art. 37 cpv. 1–4 LIVA)
 
@@ -996,7 +997,7 @@ L’AFC stabilisce in un’ordinanza:
 - a. l’aliquota saldo applicabile ai vari settori misti;
 - b. le attività principali e accessorie usuali nei vari settori misti.
 
-<sup>3</sup> Se un’attività accessoria usuale per il settore o più attività accessorie usuali per il settore per le quali l’ordinanza dell’AFC prevede la stessa aliquota saldo costituiscono oltre il 50 per cento della cifra d’affari complessiva realizzata con l’attività principale imponibile e con le attività accessorie imponibili usuali per il settore, il rendiconto secondo il metodo delle aliquote saldo è retto dagli articoli 86–88.[^77]
+<sup>3</sup> Se un’attività accessoria usuale per il settore o più attività accessorie usuali per il settore per le quali l’ordinanza dell’AFC prevede la stessa aliquota saldo costituiscono oltre il 50 per cento della cifra d’affari complessiva realizzata con l’attività principale imponibile e con le attività accessorie imponibili usuali per il settore, il rendiconto secondo il metodo delle aliquote saldo è retto dagli articoli 86–88.[^78]
 
 <sup>4</sup>
 
@@ -1014,7 +1015,7 @@ Il limite del 50 per cento è calcolato:
 L’AFC mette a disposizione dei contribuenti che applicano il metodo delle aliquote saldo una procedura per il rimborso approssimativo delle imposte precedenti in caso di:
 
 - a. forniture di beni verso l’estero, sempre che il bene sia stato fabbricato in proprio o acquistato gravato dall’imposta;
-- b. prestazioni a beneficiari di cui all’articolo 2 della legge del 22 giugno 2007[^78] sullo Stato ospite (LSO), sempre che il luogo della prestazione sia situato in territorio svizzero e, in caso di forniture, il bene sia stato fabbricato in proprio o acquistato gravato dall’imposta.
+- b. prestazioni a beneficiari di cui all’articolo 2 della legge del 22 giugno 2007[^79] sullo Stato ospite (LSO), sempre che il luogo della prestazione sia situato in territorio svizzero e, in caso di forniture, il bene sia stato fabbricato in proprio o acquistato gravato dall’imposta.
 
 <sup>2</sup>
 
@@ -1023,9 +1024,9 @@ I contribuenti che applicano il metodo delle aliquote saldo e acquistano beni mo
 - a. che il contribuente ha ricevuto nell’ambito della procedura di notifica da una persona che applica il metodo di rendiconto effettivo;
 - b. di cui il contribuente sa o dovrebbe sapere che sono stati importati in esenzione d’imposta;
 - c. che il contribuente ha acquistato in territorio svizzero in esenzione d’imposta; o
-- d. che il contribuente ha ricevuto nell’ambito di una liquidazione dei danni, se gli importi pagati eccedono il valore effettivo del bene al momento della sua assunzione.[^79]
+- d. che il contribuente ha ricevuto nell’ambito di una liquidazione dei danni, se gli importi pagati eccedono il valore effettivo del bene al momento della sua assunzione.[^80]
 
-<sup>2bis</sup> <sup></sup>La procedura di cui al capoverso 2 si applica per analogia quando si vendono pezzi da collezione (art. 48*a*).[^80]
+<sup>2bis</sup> <sup></sup>La procedura di cui al capoverso 2 si applica per analogia quando si vendono pezzi da collezione (art. 48*a*).[^81]
 
 <sup>3</sup> Per aziende e manifestazioni di cui all’articolo 55 capoverso 3, l’AFC prevede un disciplinamento forfetario per la ripartizione approssimativa delle cifre d’affari sulle due aliquote saldo.
 
@@ -1041,21 +1042,21 @@ Eccezion fatta per l’articolo 83 capoverso 1 lettera b, il consumo proprio è 
 
 <sup>1</sup>
 
-Se un bene immobile non è più utilizzato nell’ambito dell’attività imprenditoriale del contribuente o viene destinato a un’attività esclusa dall’imposta secondo l’articolo 21 capoverso 2 LIVA, l’imposta è calcolata sul valore attuale all’aliquota normale in vigore in quel momento se:[^81]
+Se un bene immobile non è più utilizzato nell’ambito dell’attività imprenditoriale del contribuente o viene destinato a un’attività esclusa dall’imposta secondo l’articolo 21 capoverso 2 LIVA, l’imposta è calcolata sul valore attuale all’aliquota normale in vigore in quel momento se:[^82]
 
 - a. il contribuente ha acquistato, costruito o ristrutturato il bene quando applicava il metodo di rendiconto effettivo e ha effettuato la deduzione dell’imposta precedente;
-- b.[^82] il contribuente ha acquistato il bene nell’ambito della procedura di notifica da un contribuente che applica il metodo di rendiconto effettivo.
+- b.[^83] il contribuente ha acquistato il bene nell’ambito della procedura di notifica da un contribuente che applica il metodo di rendiconto effettivo.
 
 <sup>2</sup> Per stabilire il valore dei beni immobili si tiene conto di un ammortamento lineare di un ventesimo per ogni anno trascorso.
 
-###### Art. 94 Prestazioni a persone strettamente vincolate e al personale (art. 37 cpv. 1–4 LIVA)[^83]
+###### Art. 94 Prestazioni a persone strettamente vincolate e al personale (art. 37 cpv. 1–4 LIVA)[^84]
 
 <sup>1</sup>
 
 Fatto salvo l’articolo 93, le prestazioni a persone strettamente vincolate vanno considerate, nel rendiconto secondo il metodo delle aliquote saldo, come segue:
 
-- a. e b.[^84] ...
-- c.[^85] i beni e le prestazioni di servizi sono conteggiati all’aliquota saldo autorizzata alla controprestazione pagata, ma almeno al valore che sarebbe stato convenuto fra terzi indipendenti;
+- a. e b.[^85] ...
+- c.[^86] i beni e le prestazioni di servizi sono conteggiati all’aliquota saldo autorizzata alla controprestazione pagata, ma almeno al valore che sarebbe stato convenuto fra terzi indipendenti;
 - d. se si applicano due aliquote saldo e la prestazione non può essere attribuita a un’attività, si applica l’aliquota più elevata.
 
 <sup>2</sup>
@@ -1065,11 +1066,11 @@ Nel rendiconto secondo il metodo delle aliquote saldo, le prestazioni al persona
 - a. i beni consegnati a titolo oneroso e le prestazioni di servizi eseguite a titolo oneroso al personale vanno conteggiati all’aliquota saldo autorizzata;
 - b. se si applicano due aliquote saldo e la prestazione non può essere attribuita a un’attività, si applica l’aliquota più elevata.
 
-<sup>3</sup> Alle persone strettamente vincolate che fanno parte del personale si applica il capoverso 2.[^86]
+<sup>3</sup> Alle persone strettamente vincolate che fanno parte del personale si applica il capoverso 2.[^87]
 
-<sup>4</sup> Le prestazioni che devono figurare nel certificato di salario ai fini delle imposte dirette sono considerate come eseguite a titolo oneroso. L’imposta è calcolata sull’importo determinante anche per le imposte dirette.[^87]
+<sup>4</sup> Le prestazioni che devono figurare nel certificato di salario ai fini delle imposte dirette sono considerate come eseguite a titolo oneroso. L’imposta è calcolata sull’importo determinante anche per le imposte dirette.[^88]
 
-###### Art. 95[^88] Vendita di mezzi d’esercizio e beni d’investimento (art. 37 cpv. 1–4 LIVA)
+###### Art. 95[^89] Vendita di mezzi d’esercizio e beni d’investimento (art. 37 cpv. 1–4 LIVA)
 
 La vendita di mezzi d’esercizio e beni d’investimento che non sono stati impiegati esclusivamente per l’esecuzione di prestazioni escluse dall’imposta è conteggiata all’aliquota saldo autorizzata. Se sono state autorizzate due aliquote saldo e il mezzo d’esercizio o il bene d’investimento è stato utilizzato in entrambe le attività, le controprestazioni sono conteggiate all’aliquota saldo più elevata.
 
@@ -1081,19 +1082,19 @@ Se applica il metodo delle aliquote saldo e fattura una prestazione applicando u
 
 ###### Art. 97 Principi (art. 37 cpv. 5 LIVA)
 
-<sup>1</sup> Le istituzioni affini di cui all'articolo 37 capoverso 5 LIVA sono segnatamente i consorzi comunali e gli altri raggruppamenti di collettività pubbliche, le parrocchie, le scuole e gli internati privati, gli ospedali privati, i centri medici, i centri di riabilitazione, le case di cura, le organizzazioni private Spitex, le case di riposo, le case di cura, le residenze per anziani, le imprese attive nel sociale come i laboratori per disabili, le residenze e le scuole speciali, i gestori di impianti sportivi e centri culturali sussidiati da collettività pubbliche, le assicurazioni cantonali di edifici, le cooperative idriche, le imprese di trasporto pubblico, le corporazioni forestali di diritto privato sussidiate da collettività pubbliche, gli organizzatori di manifestazioni non ricorrenti nei settori della cultura e dello sport, le associazioni secondo gli articoli 60–79 del Codice civile (CC)[^89] e le fondazioni ai sensi degli articoli 80–89<sup>bis</sup> CC.[^90]
+<sup>1</sup> Le istituzioni affini di cui all'articolo 37 capoverso 5 LIVA sono segnatamente i consorzi comunali e gli altri raggruppamenti di collettività pubbliche, le parrocchie, le scuole e gli internati privati, gli ospedali privati, i centri medici, i centri di riabilitazione, le case di cura, le organizzazioni private Spitex, le case di riposo, le case di cura, le residenze per anziani, le imprese attive nel sociale come i laboratori per disabili, le residenze e le scuole speciali, i gestori di impianti sportivi e centri culturali sussidiati da collettività pubbliche, le assicurazioni cantonali di edifici, le cooperative idriche, le imprese di trasporto pubblico, le corporazioni forestali di diritto privato sussidiate da collettività pubbliche, gli organizzatori di manifestazioni non ricorrenti nei settori della cultura e dello sport, le associazioni secondo gli articoli 60–79 del Codice civile (CC)[^90] e le fondazioni ai sensi degli articoli 80–89<sup>bis</sup> CC.[^91]
 
 <sup>2</sup> Non sono previsti importi limite per l’applicazione del metodo delle aliquote forfetarie.
 
-<sup>3</sup> I contribuenti che applicano il metodo delle aliquote forfetarie non possono optare per l’imposizione delle prestazioni di cui all’articolo 21 capoverso 2 numeri 1–24, 27, 29 e 30 LIVA. Se l’imposta viene comunque menzionata nella fattura, l’importo indicato è versato all’AFC, fatto salvo l’articolo 27 capoverso 2 LIVA.[^91]
+<sup>3</sup> I contribuenti che applicano il metodo delle aliquote forfetarie non possono optare per l’imposizione delle prestazioni di cui all’articolo 21 capoverso 2 numeri 1–24, 27, 29 e 30 LIVA. Se l’imposta viene comunque menzionata nella fattura, l’importo indicato è versato all’AFC, fatto salvo l’articolo 27 capoverso 2 LIVA.[^92]
 
-<sup>4</sup> I servizi autonomi di cui all’articolo 12 capoverso 1 LIVA che si riuniscono in un unico soggetto fiscale (art. 12 cpv. 2 LIVA) possono applicare il metodo delle aliquote forfetarie.[^92]
+<sup>4</sup> I servizi autonomi di cui all’articolo 12 capoverso 1 LIVA che si riuniscono in un unico soggetto fiscale (art. 12 cpv. 2 LIVA) possono applicare il metodo delle aliquote forfetarie.[^93]
 
 ###### Art. 98 Adesione al metodo delle aliquote forfetarie e cambiamento del metodo di rendiconto (art. 37 cpv. 5 LIVA)
 
 <sup>1</sup> Le collettività pubbliche e le istituzioni affini di cui all’articolo 97 capoverso 1 che intendono applicare il metodo delle aliquote forfetarie devono notificarlo per scritto all’AFC.
 
-<sup>2</sup> Il metodo delle aliquote forfetarie è mantenuto per almeno tre periodi fiscali. Se il contribuente sceglie il metodo di rendiconto effettivo, può passare al metodo delle aliquote forfetarie soltanto dopo dieci anni. Il passaggio anticipato è possibile in occasione di qualsiasi adeguamento dell’aliquota forfetaria che non sia riconducibile a una modifica delle aliquote d’imposta di cui agli articoli 25 e 55 LIVA.[^93]
+<sup>2</sup> Il metodo delle aliquote forfetarie è mantenuto per almeno tre periodi fiscali. Se il contribuente sceglie il metodo di rendiconto effettivo, può passare al metodo delle aliquote forfetarie soltanto dopo dieci anni. Il passaggio anticipato è possibile in occasione di qualsiasi adeguamento dell’aliquota forfetaria che non sia riconducibile a una modifica delle aliquote d’imposta di cui agli articoli 25 e 55 LIVA.[^94]
 
 <sup>3</sup> Il passaggio a un altro metodo di rendiconto è ammesso per l’inizio di un periodo fiscale. Deve essere notificato per scritto all’AFC entro 60 giorni dall’inizio del periodo fiscale a partire dal quale ha luogo il passaggio. In caso di notifica tardiva, il passaggio ha luogo all’inizio del periodo fiscale successivo.
 
@@ -1105,7 +1106,7 @@ Se applica il metodo delle aliquote saldo e fattura una prestazione applicando u
 
 <sup>3</sup> Il contribuente deve conteggiare ognuna delle sue attività all’aliquota forfetaria determinante. Il numero delle aliquote forfetarie applicabili non è limitato.
 
-###### Art. 99a[^94] Rendiconto dell’imposta sull’acquisto (art. 37 cpv. 5 LIVA)
+###### Art. 99a[^95] Rendiconto dell’imposta sull’acquisto (art. 37 cpv. 5 LIVA)
 
 I contribuenti che applicano il metodo delle aliquote forfetarie e acquistano prestazioni di imprese con sede all’estero secondo gli articoli 45–49 LIVA versano trimestralmente l’imposta sull’acquisto all’aliquota legale corrispondente.
 
@@ -1158,9 +1159,9 @@ In caso di passaggio dal rendiconto secondo le controprestazioni convenute al re
 
 <sup>3</sup> Se, simultaneamente alla modifica del sistema di rendiconto, è modificato anche il metodo di rendiconto secondo gli articoli 36 e 37 LIVA, si applica l’articolo 79 capoverso 4 o 81 capoverso 6 della presente ordinanza.
 
-###### Art. 107 Modifica del sistema di rendiconto in caso di applicazione del metodo delle aliquote saldo o del metodo delle aliquote forfetarie (art. 39 LIVA)[^95]
+###### Art. 107 Modifica del sistema di rendiconto in caso di applicazione del metodo delle aliquote saldo o del metodo delle aliquote forfetarie (art. 39 LIVA)[^96]
 
-<sup>1</sup> In caso di passaggio dal rendiconto secondo le controprestazioni ricevute al rendiconto secondo le controprestazioni convenute, nel periodo di rendiconto successivo al passaggio il contribuente conteggia i crediti esistenti al momento del passaggio applicando le aliquote saldo o forfetarie autorizzate.[^96]
+<sup>1</sup> In caso di passaggio dal rendiconto secondo le controprestazioni ricevute al rendiconto secondo le controprestazioni convenute, nel periodo di rendiconto successivo al passaggio il contribuente conteggia i crediti esistenti al momento del passaggio applicando le aliquote saldo o forfetarie autorizzate.[^97]
 
 <sup>2</sup> In caso di passaggio dal rendiconto secondo le controprestazioni convenute al rendiconto secondo le controprestazioni ricevute, nel periodo di rendiconto successivo al passaggio il contribuente deve dedurre le posizioni debitori esistenti al momento del passaggio dalle controprestazioni ricevute in tale periodo di rendiconto.
 
@@ -1172,7 +1173,7 @@ Le disposizioni sul segreto di cui all’articolo 74 LIVA non si applicano in ca
 
 # Titolo terzo: Imposta sull’acquisto
 
-###### Art. 109 e 110[^97]
+###### Art. 109 e 110[^98]
 
 ###### Art. 111 Supporti di dati senza valore di mercato (art. 45 cpv. 1 lett. b e 52 cpv. 2 LIVA)
 
@@ -1218,7 +1219,7 @@ Dal calcolo dei costi devono risultare:
 
 Sono esenti dall’imposta sull’importazione:
 
-- a. i beni destinati a capi di Stato, nonché a servizi diplomatici, consolari e internazionali e loro membri, esenti da dazio secondo l’articolo 6 dell’ordinanza del 1° novembre 2006[^98] sulle dogane (OD);
+- a. i beni destinati a capi di Stato, nonché a servizi diplomatici, consolari e internazionali e loro membri, esenti da dazio secondo l’articolo 6 dell’ordinanza del 1° novembre 2006[^99] sulle dogane (OD);
 - b. le bare, le urne cinerarie e gli accessori funebri esenti da dazio secondo l’articolo 7 OD;
 - c. i premi di onore, gli oggetti ricordo e i doni d’onore esenti da dazio secondo l’articolo 8 OD;
 - d. le scorte per carrozze ristorante esenti da dazio secondo l’articolo 10 OD;
@@ -1239,10 +1240,10 @@ Se l’imposta è pagata mediante la procedura accentrata di conteggio (PCD), l�
 
 <sup>1</sup>
 
-L’importo della garanzia ammonta, in caso di crediti fiscali sorti condizionatamente o qualora siano accordate agevolazioni di pagamento secondo l’articolo 76 capoverso 1 LD[^99]:
+L’importo della garanzia ammonta, in caso di crediti fiscali sorti condizionatamente o qualora siano accordate agevolazioni di pagamento secondo l’articolo 76 capoverso 1 LD[^100]:
 
-- a.[^100] al 100 per cento nel caso di immagazzinamento di merci di gran consumo;
-- a<sup>bis</sup>.[^101] al 10 per cento al massimo per gli operatori economici autorizzati («Authorised Economic Operator», AEO) di cui all’articolo 42*a* LD;
+- a.[^101] al 100 per cento nel caso di immagazzinamento di merci di gran consumo;
+- a<sup>bis</sup>.[^102] al 10 per cento al massimo per gli operatori economici autorizzati («Authorised Economic Operator», AEO) di cui all’articolo 42*a* LD;
 - b. al 25 per cento almeno negli altri casi.
 
 <sup>2</sup> Per i transiti internazionali, l’ammontare della garanzia è determinato conformemente ai trattati internazionali.
@@ -1282,8 +1283,8 @@ L’autorizzazione è rilasciata se il contribuente:
 
 - a. conteggia l’imposta sul valore aggiunto secondo il metodo effettivo;
 - b. importa ed esporta regolarmente beni nell’ambito della sua attività imprenditoriale;
-- c.[^102] tiene per detti beni un controllo dettagliato sull’importazione, sul deposito e sull’esportazione;
-- d.[^103] presenta nei suoi periodici rendiconti fiscali con l’AFC, per le importazioni ed esportazioni di beni di cui alla lettera b, eccedenti d’imposta precedente regolarmente superiori a 10 000 franchi per anno, che provengono dal versamento dell’imposta sull’importazione all’AFD; e
+- c.[^103] tiene per detti beni un controllo dettagliato sull’importazione, sul deposito e sull’esportazione;
+- d.[^104] presenta nei suoi periodici rendiconti fiscali con l’AFC, per le importazioni ed esportazioni di beni di cui alla lettera b, eccedenti d’imposta precedente regolarmente superiori a 10 000 franchi per anno, che provengono dal versamento dell’imposta sull’importazione all’AFD; e
 - e. offre le garanzie per un corretto decorso della procedura di riporto.
 
 <sup>2</sup> Il rilascio o il mantenimento dell’autorizzazione può essere subordinato alla prestazione di garanzie pari alle presunte pretese.
@@ -1304,19 +1305,19 @@ All’autorizzazione di cui all’articolo 63 capoverso 2 LIVA si applicano per 
 
 ## Capitolo 1: Diritti e obblighi del contribuente
 
-### Sezione 1:[^104] Rinuncia all’annuncio di inizio dell’assoggettamento (art. 66 cpv. 1 LIVA)
+### Sezione 1:[^105] Rinuncia all’annuncio di inizio dell’assoggettamento (art. 66 cpv. 1 LIVA)
 
 ###### Art. 121a
 
 Le imprese che sul territorio svizzero eseguono esclusivamente prestazioni escluse dall’imposta possono rinunciare ad annunciarsi come contribuenti presso l’AFC. Nel caso delle imprese che non hanno sede, domicilio o stabilimento d’impresa sul territorio svizzero la rinuncia è possibile anche se, oltre alle suddette, eseguono prestazioni per le quali sono esentate dall’assoggettamento secondo l’articolo 10 capoverso 2 lettera b LIVA.
 
-### Sezione 1a: Giustificativi in forma non cartacea (art. 70 cpv. 4 LIVA)[^105]
+### Sezione 1a: Giustificativi in forma non cartacea (art. 70 cpv. 4 LIVA)[^106]
 
-###### Art. 122[^106]
+###### Art. 122[^107]
 
-La trasmissione e la conservazione dei giustificativi in forma non cartacea sono rette dagli articoli 957–958*f*del Codice delle obbligazioni<sup>[^107]</sup> e dall’ordinanza del 24 aprile 2002<sup>[^108]</sup> sui libri di commercio.
+La trasmissione e la conservazione dei giustificativi in forma non cartacea sono rette dagli articoli 957–958*f*del Codice delle obbligazioni<sup>[^108]</sup> e dall’ordinanza del 24 aprile 2002<sup>[^109]</sup> sui libri di commercio.
 
-###### Art. 123 a 125[^109]
+###### Art. 123 a 125[^110]
 
 ### Sezione 2: Rendiconto
 
@@ -1331,7 +1332,7 @@ Il contribuente che applica il metodo di rendiconto effettivo deve indicare in m
   - 1. prestazioni imposte, suddivise secondo le aliquote d’imposta,
   - 2. prestazioni per l’imposizione delle quali si è optato secondo l’articolo 22 LIVA,
   - 3. prestazioni esenti dall’imposta in virtù dell’articolo 23 LIVA,
-  - 4. prestazioni a beneficiari ai sensi dell’articolo 2 LSO[^110], che in virtù dell’articolo 143 della presente ordinanza sono esenti dall’imposta sul valore aggiunto,
+  - 4. prestazioni a beneficiari ai sensi dell’articolo 2 LSO[^111], che in virtù dell’articolo 143 della presente ordinanza sono esenti dall’imposta sul valore aggiunto,
   - 5. prestazioni alle quali è stata applicata la procedura di notifica secondo l’articolo 38 LIVA,
   - 6. prestazioni escluse dall’imposta in virtù dell’articolo 21 LIVA;
 - b. le riduzioni della controprestazione in caso di rendiconto allestito secondo le controprestazioni convenute, nella misura in cui non siano considerate sotto un’altra voce;
@@ -1365,7 +1366,7 @@ Il contribuente che applica il metodo delle aliquote saldo o delle aliquote forf
   il totale delle controprestazioni soggiacenti all’imposta sulle prestazioni eseguite sul territorio svizzero, che comprende in particolare le controprestazioni per:
   - 1. prestazioni imposte, suddivise secondo le aliquote saldo o le aliquote forfetarie,
   - 2. prestazioni esenti dall’imposta in virtù dell’articolo 23 LIVA,
-  - 3. prestazioni a beneficiari ai sensi dell’articolo 2 LSO[^111], che in virtù dell’articolo 143 della presente ordinanza sono esenti dall’imposta sul valore aggiunto,
+  - 3. prestazioni a beneficiari ai sensi dell’articolo 2 LSO[^112], che in virtù dell’articolo 143 della presente ordinanza sono esenti dall’imposta sul valore aggiunto,
   - 4. prestazioni alle quali è stata applicata la procedura di notifica secondo l’articolo 38 LIVA,
   - 5. prestazioni escluse dall’imposta in virtù dell’articolo 21 LIVA;
 - b. le riduzioni della controprestazione in caso di rendiconto allestito secondo le controprestazioni convenute, nella misura in cui non siano considerate sotto un’altra voce;
@@ -1412,7 +1413,7 @@ Dalla riconciliazione delle cifre d’affari deve risultare come si sia raggiunt
 
 <sup>4</sup> La richiesta di documenti supplementari secondo i capoversi 1–3 non costituisce una richiesta di documenti completi ai sensi dell’articolo 78 capoverso 2 LIVA.
 
-###### Art. 129[^112] Correzione (art. 72 LIVA)
+###### Art. 129[^113] Correzione (art. 72 LIVA)
 
 La correzione di lacune constatate in rendiconti precedenti deve avvenire separatamente dall’allestimento dei rendiconti ordinari.
 
@@ -1429,9 +1430,9 @@ L’obbligo di terzi di fornire informazioni secondo l’articolo 73 capoverso 2
 
 ## Capitolo 3: Diritti e obblighi delle autorità
 
-### Sezione 1: Protezione dei dati[^113]
+### Sezione 1: Protezione dei dati[^114]
 
-###### Art. 131[^114] Consulenza in materia di protezione dei dati (art. 76 cpv. 1 LIVA)
+###### Art. 131[^115] Consulenza in materia di protezione dei dati (art. 76 cpv. 1 LIVA)
 
 <sup>1</sup> L’AFC designa un consulente responsabile in materia di protezione e sicurezza dei dati.
 
@@ -1439,19 +1440,19 @@ L’obbligo di terzi di fornire informazioni secondo l’articolo 73 capoverso 2
 
 <sup>3</sup> <sup></sup>Il consulente provvede inoltre affinché si svolgano controlli periodici che garantiscano l’esattezza dei dati raccolti e il loro trasferimento completo su supporti di dati.
 
-###### Art. 132 Trattamento dei dati (art. 76 cpv. 1 e 76a cpv. 1 e 2 LIVA)[^115]
+###### Art. 132 Trattamento dei dati (art. 76 cpv. 1 e 76a cpv. 1 e 2 LIVA)[^116]
 
 <sup>1</sup> Il trattamento di dati è effettuato, nell’ambito dell’adempimento dei compiti prescritti per legge, esclusivamente da collaboratori dell’AFC o da personale tecnico da essa controllato.
 
-<sup>2</sup> L’AFC può trattare in forma elettronica o altra forma i dati che essa rileva o raccoglie oppure riceve da partecipanti a un procedimento, da terzi o da autorità.[^116]
+<sup>2</sup> L’AFC può trattare in forma elettronica o altra forma i dati che essa rileva o raccoglie oppure riceve da partecipanti a un procedimento, da terzi o da autorità.[^117]
 
-<sup>3</sup> ...[^117]
+<sup>3</sup> ...[^118]
 
-###### Art. 133[^118] Responsabilità per il sistema d’informazione (art. 76a cpv. 1 e 76d lett. a LIVA)
+###### Art. 133[^119] Responsabilità per il sistema d’informazione (art. 76a cpv. 1 e 76d lett. a LIVA)
 
 L’AFC è responsabile della sicurezza dell’esercizio e della manutenzione del sistema d’informazione e della legittimità del trattamento dei dati.
 
-###### Art. 134[^119] Categorie di dati (art. 76a cpv. 1 e 3 e 76d lett. b e c LIVA)
+###### Art. 134[^120] Categorie di dati (art. 76a cpv. 1 e 3 e 76d lett. b e c LIVA)
 
 I dati che l’AFC può trattare ai sensi dell’articolo 76*a* capoverso 3 LIVA sono i seguenti:
 
@@ -1462,39 +1463,39 @@ I dati che l’AFC può trattare ai sensi dell’articolo 76*a* capoverso 3 LIVA
 - e. dati su debiti e cessioni di crediti: durata ed entità delle cessioni di crediti, ammontare dei crediti imponibili ceduti;
 - f. dati su procedure di esecuzione, fallimento e sequestro: procedure di esecuzione, fallimento, sequestro e procedura di concordato, atti giudiziali e extragiudiziali finalizzati alla riscossione di crediti;
 - g. dati sull’osservanza degli obblighi fiscali: osservanza degli obblighi di collaborazione fiscale, pagamento puntuale delle imposte dovute, obbligo di tenere la contabilità, accertamenti fatti nell’ambito di un controllo, nonché dati che sono necessari per garantire l’incasso delle imposte dovute dai contribuenti e dalle persone responsabili in solido;
-- h. dati sul sospetto di infrazioni, su reati, oggetti e mezzi di prova sequestrati nonché su procedimenti penali: sospetto fondato di infrazioni, oggetti e mezzi di prova sequestrati, reati e conseguenti sanzioni e ricuperi d’imposta ai sensi dell’articolo 12 della legge del 22 marzo 1974[^120] sul diritto penale amministrativo;
+- h. dati sul sospetto di infrazioni, su reati, oggetti e mezzi di prova sequestrati nonché su procedimenti penali: sospetto fondato di infrazioni, oggetti e mezzi di prova sequestrati, reati e conseguenti sanzioni e ricuperi d’imposta ai sensi dell’articolo 12 della legge del 22 marzo 1974[^121] sul diritto penale amministrativo;
 - i. dati su procedimenti amministrativi: dati riguardanti procedimenti amministrativi e procedimenti giudiziari in ambito fiscale, necessari per l’emissione di avvisi di tassazione e per la valutazione delle pretese di restituzione e delle domande di condono dell’imposta;
 - j. dati su procedure di assistenza amministrativa e giudiziaria: autorità richiedente, data e oggetto della richiesta, persone interessate, svolgimento della procedura e tipo di misure.
 
-###### Art. 135[^121] Statistiche (art. 76a cpv. 2 lett. j LIVA)
+###### Art. 135[^122] Statistiche (art. 76a cpv. 2 lett. j LIVA)
 
 <sup>1</sup> L’AFC allestisce e tiene statistiche nella misura in cui siano necessarie per l’adempimento dei compiti legali.
 
-<sup>2</sup> L’AFC può trasmettere dati, a fini statistici, alle autorità federali e cantonali nonché ad altre persone interessate, sempre che tali dati siano resi anonimi e non contengano indicazioni che permettono di risalire alle persone interessate. È fatto salvo l’articolo 10 capoversi 4 e 5 della legge del 9 ottobre 1992[^122] sulla statistica federale.
+<sup>2</sup> L’AFC può trasmettere dati, a fini statistici, alle autorità federali e cantonali nonché ad altre persone interessate, sempre che tali dati siano resi anonimi e non contengano indicazioni che permettono di risalire alle persone interessate. È fatto salvo l’articolo 10 capoversi 4 e 5 della legge del 9 ottobre 1992[^123] sulla statistica federale.
 
 <sup>3</sup> I dati che non sono stati resi anonimi possono essere utilizzati per controlli interni e per la pianificazione interna.
 
-###### Art. 135a[^123] Comunicazione di dati all’Ufficio federale di statistica (art. 76b e 76d lett. d LIVA)
+###### Art. 135a[^124] Comunicazione di dati all’Ufficio federale di statistica (art. 76b e 76d lett. d LIVA)
 
 L’AFC può accordare all’Ufficio federale di statistica (UST) l’accesso ai rendiconti d’imposta mediante una procedura di richiamo ai fini dell’esecuzione di rilevazioni statistiche, sempreché il contribuente abbia autorizzato l’UST a procurarsi tali dati presso l’AFC.
 
-###### Art. 136[^124] Comunicazione di dati all’AFD (art. 76b cpv. 2 LIVA)
+###### Art. 136[^125] Comunicazione di dati all’AFD (art. 76b cpv. 2 LIVA)
 
 L’AFC accorda al personale dell’AFD incaricato di determinare e riscuotere l’imposta sul valore aggiunto l’accesso ai dati di cui all’articolo 134 mediante una procedura di richiamo, nella misura in cui tali dati siano necessari per una corretta e completa imposizione dell’importazione o per l’esecuzione di procedimenti penali o amministrativi.
 
-###### Art. 137[^125] Durata di conservazione, distruzione e archiviazione dei dati (art. 76c cpv. 1 e 76d lett. e ed f LIVA)
+###### Art. 137[^126] Durata di conservazione, distruzione e archiviazione dei dati (art. 76c cpv. 1 e 76d lett. e ed f LIVA)
 
 <sup>1</sup> L’AFC distrugge i dati al più tardi allo scadere dei termini fissati nell’articolo 70 capoversi 2 e 3 o nell’articolo 105 LIVA. Sono fatti salvi i dati di cui l’AFC necessita periodicamente per la riscossione dell’imposta sul valore aggiunto.
 
-<sup>2</sup> I dati destinati alla distruzione sono offerti all’Archivio federale conformemente alla legge federale del 26 giugno 1998[^126] sull’archiviazione.
+<sup>2</sup> I dati destinati alla distruzione sono offerti all’Archivio federale conformemente alla legge federale del 26 giugno 1998[^127] sull’archiviazione.
 
-###### Art. 138[^127] Valutazione dell’offerta Internet dell’AFC (art. 76d LIVA)
+###### Art. 138[^128] Valutazione dell’offerta Internet dell’AFC (art. 76d LIVA)
 
 <sup>1</sup> Per la valutazione della sua offerta Internet, l’AFC è autorizzata a trattare i dati di persone che fanno uso di tale offerta (logfile).
 
 <sup>2</sup> I dati possono essere trattati solo per tale valutazione e per la durata assolutamente necessaria. Dopo la valutazione sono distrutti o resi anonimi.
 
-###### Art. 139[^128]
+###### Art. 139[^129]
 
 ### Sezione 2: Controllo
 
@@ -1508,7 +1509,7 @@ Una richiesta di documenti completi è data quando sono richiesti i libri contab
 
 ###### Art. 141 Procedura di ricorso (art. 81 LIVA)
 
-L’AFC ha diritto di interporre ricorso presso il Tribunale federale secondo l’articolo 89 capoverso 2 lettera a della legge del 17 giugno 2005[^129] sul Tribunale federale.
+L’AFC ha diritto di interporre ricorso presso il Tribunale federale secondo l’articolo 89 capoverso 2 lettera a della legge del 17 giugno 2005[^130] sul Tribunale federale.
 
 ###### Art. 142 Spese d’esecuzione (art. 86 LIVA)
 
@@ -1524,7 +1525,7 @@ Se l’esecuzione è ritirata conformemente all’articolo 86 capoverso 9 LIVA, 
 
 Sono considerati beneficiari istituzionali:
 
-- a. i beneficiari di cui all’articolo 2 capoverso 1 LSO[^130] che beneficiano dell’esenzione dalle imposte indirette in virtù del diritto internazionale, di un accordo concluso con il Consiglio federale che prevede l’esenzione dalle imposte indirette o di una decisione del Dipartimento federale degli affari esteri (DFAE) presa conformemente all’articolo 26 capoverso 3 LSO;
+- a. i beneficiari di cui all’articolo 2 capoverso 1 LSO[^131] che beneficiano dell’esenzione dalle imposte indirette in virtù del diritto internazionale, di un accordo concluso con il Consiglio federale che prevede l’esenzione dalle imposte indirette o di una decisione del Dipartimento federale degli affari esteri (DFAE) presa conformemente all’articolo 26 capoverso 3 LSO;
 - b. i beneficiari ai sensi dell’articolo 2 capoverso 1 LSO che hanno la loro sede all’estero, qualora siano esonerati dalle imposte indirette in virtù di un atto costitutivo, di un protocollo sui privilegi e le immunità o da altri accordi internazionali.
 
 <sup>3</sup>
@@ -1548,7 +1549,7 @@ Sono considerate persone beneficiarie:
 Sono esenti dall’imposta:
 
 - a. le forniture di beni e le prestazioni di servizi eseguite sul territorio svizzero da contribuenti a favore di beneficiari istituzionali e persone beneficiarie;
-- b.[^131] l’ottenimento di prestazioni di imprese con sede all’estero da parte di beneficiari istituzionali e persone beneficiarie.
+- b.[^132] l’ottenimento di prestazioni di imprese con sede all’estero da parte di beneficiari istituzionali e persone beneficiarie.
 
 <sup>2</sup>
 
@@ -1565,7 +1566,7 @@ L’esenzione fiscale si applica soltanto alle forniture e alle prestazioni di s
 
 <sup>3</sup> L’esenzione fiscale giusta l’articolo 144 capoverso 1 lettera a può essere rivendicata unicamente se il prezzo d’acquisto effettivo delle prestazioni indicate nella fattura o in un documento equivalente ammonta complessivamente ad almeno 100 franchi comprensivi dell’imposta. L’importo minimo non si applica alle prestazioni di servizi in materia d’informatica o di telecomunicazioni giusta l’articolo 10, né alle forniture di acqua in condotte, di gas ed elettricità da parte di aziende di erogazione.
 
-<sup>4</sup> Le condizioni giusta i capoversi 1–3 che danno diritto all’esenzione fiscale non si applicano agli acquisti di carburante per i quali il beneficiario istituzionale o la persona beneficiaria ha diritto all’esenzione dell’imposta sugli oli minerali in virtù degli articoli 26–28 dell’ordinanza del 20 novembre 1996[^132] sull’imposizione degli oli minerali, degli articoli 30 e 31 dell’ordinanza del 23 agosto 1989[^133] concernente i privilegi doganali delle missioni diplomatiche a Berna e dei posti consolari in Svizzera, così come degli articoli 28 e 29 dell’ordinanza del 13 novembre 1985[^134] concernente i privilegi doganali delle organizzazioni internazionali, degli Stati nelle loro relazioni con tali organizzazioni e delle missioni speciali di Stati esteri. In questo caso il fornitore di prestazioni deve poter comprovare che l’AFD non ha riscosso l’imposta sugli oli minerali oppure che l’ha rimborsata.
+<sup>4</sup> Le condizioni giusta i capoversi 1–3 che danno diritto all’esenzione fiscale non si applicano agli acquisti di carburante per i quali il beneficiario istituzionale o la persona beneficiaria ha diritto all’esenzione dell’imposta sugli oli minerali in virtù degli articoli 26–28 dell’ordinanza del 20 novembre 1996[^133] sull’imposizione degli oli minerali, degli articoli 30 e 31 dell’ordinanza del 23 agosto 1989[^134] concernente i privilegi doganali delle missioni diplomatiche a Berna e dei posti consolari in Svizzera, così come degli articoli 28 e 29 dell’ordinanza del 13 novembre 1985[^135] concernente i privilegi doganali delle organizzazioni internazionali, degli Stati nelle loro relazioni con tali organizzazioni e delle missioni speciali di Stati esteri. In questo caso il fornitore di prestazioni deve poter comprovare che l’AFD non ha riscosso l’imposta sugli oli minerali oppure che l’ha rimborsata.
 
 ###### Art. 146 Restituzione dell’imposta (art. 107 cpv. 1 lett. a LIVA)
 
@@ -1591,11 +1592,11 @@ L’imposta sulle forniture e sull’importazione di beni, nonché sulle prestaz
 
 <sup>1</sup> Se le condizioni per l’esenzione fiscale giusta gli articoli 144 e 145 non sono date o vengono meno successivamente, il beneficiario istituzionale o la persona beneficiaria deve pagare al contribuente, nei casi di esenzione fiscale giusta l’articolo 144 capoverso 1 lettera a, l’importo corrispondente all’imposta. Se non viene versato, quest’importo è dovuto dal contribuente nella misura in cui gli sia imputabile una colpa. In caso di ottenimento di prestazioni di servizi da imprese con sede all’estero, i beneficiari istituzionali e le persone beneficiarie sono tenuti a versare successivamente l’imposta.
 
-<sup>2</sup> Sono fatte salve le disposizioni delle Convenzioni di Vienna del 18 aprile 1961[^135] sulle relazioni diplomatiche e del 24 aprile 1963[^136] sulle relazioni consolari nonché degli accordi di sede.
+<sup>2</sup> Sono fatte salve le disposizioni delle Convenzioni di Vienna del 18 aprile 1961[^136] sulle relazioni diplomatiche e del 24 aprile 1963[^137] sulle relazioni consolari nonché degli accordi di sede.
 
 ###### Art. 150 Imposizione volontaria di prestazioni escluse dall’imposta (art. 107 cpv. 1 lett. a LIVA)
 
-L’AFC può autorizzare l’imposizione volontaria delle prestazioni di cui all’articolo 21 capoverso 2 numeri 20 e 21 LIVA, al netto del valore del terreno, purché siano effettuate a favore di beneficiari istituzionali secondo l’articolo 143 capoverso 2 lettera a, indipendentemente dal fatto che il beneficiario istituzionale sia assoggettato all’imposta in territorio svizzero. Tale opzione è limitata a fondi e parti di fondi destinati a scopi amministrativi, segnatamente uffici, sale per conferenze, depositi e parcheggi, o utilizzati esclusivamente per la residenza del capo di una missione diplomatica, di una missione permanente o di un’altra rappresentanza presso organizzazioni intergovernative o di un posto consolare.[^137]
+L’AFC può autorizzare l’imposizione volontaria delle prestazioni di cui all’articolo 21 capoverso 2 numeri 20 e 21 LIVA, al netto del valore del terreno, purché siano effettuate a favore di beneficiari istituzionali secondo l’articolo 143 capoverso 2 lettera a, indipendentemente dal fatto che il beneficiario istituzionale sia assoggettato all’imposta in territorio svizzero. Tale opzione è limitata a fondi e parti di fondi destinati a scopi amministrativi, segnatamente uffici, sale per conferenze, depositi e parcheggi, o utilizzati esclusivamente per la residenza del capo di una missione diplomatica, di una missione permanente o di un’altra rappresentanza presso organizzazioni intergovernative o di un posto consolare.[^138]
 
 # Titolo settimo: Rimborso dell’imposta sul valore aggiunto ad acquirenti con domicilio o sede sociale all’estero
 
@@ -1603,14 +1604,14 @@ L’AFC può autorizzare l’imposizione volontaria delle prestazioni di cui all
 
 <sup>1</sup>
 
-Ha diritto al rimborso delle imposte versate secondo l’articolo 28 capoverso 1 lettere a e c LIVA chi importa beni o riceve prestazioni a titolo oneroso in Svizzera e:[^138]
+Ha diritto al rimborso delle imposte versate secondo l’articolo 28 capoverso 1 lettere a e c LIVA chi importa beni o riceve prestazioni a titolo oneroso in Svizzera e:[^139]
 
 - a. ha il domicilio, la sede sociale o uno stabilimento d’impresa all’estero;
 - b. non soggiace all’obbligo fiscale sul territorio svizzero;
 - c. fatto salvo il capoverso 2, non esegue prestazioni in territorio svizzero; e
 - d. comprova nei confronti dell’AFC la sua qualità di imprenditore nel Paese di domicilio, della sede sociale o dello stabilimento d’impresa.
 
-<sup>2</sup> Il diritto al rimborso dell’imposta è salvaguardato se il richiedente è esentato dall’assoggettamento conformemente all’articolo 10 capoverso 2 lettera b LIVA e non rinuncia a questa esenzione.[^139]
+<sup>2</sup> Il diritto al rimborso dell’imposta è salvaguardato se il richiedente è esentato dall’assoggettamento conformemente all’articolo 10 capoverso 2 lettera b LIVA e non rinuncia a questa esenzione.[^140]
 
 <sup>3</sup> Il rimborso dell’imposta presuppone che lo Stato in cui l’imprenditore estero richiedente ha il domicilio, la sede sociale o lo stabilimento d’impresa garantisca la reciprocità.
 
@@ -1628,13 +1629,13 @@ La reciprocità è considerata garantita se:
 
 ###### Art. 153 Entità del rimborso dell’imposta (art. 107 cpv. 1 lett. b LIVA)
 
-<sup>1</sup> Il rimborso dell’imposta corrisponde, per entità e restrizioni, al diritto alla deduzione dell’imposta precedente di cui agli articoli 28–30 e 33 capoverso 2 LIVA. Il rimborso è limitato all’ammontare corrispondente all’aliquota prevista dalla legge per la specifica prestazione. L’imposta sul valore aggiunto versata per le prestazioni non soggette o esentate da tale imposta ai sensi della LIVA non viene rimborsata.[^140]
+<sup>1</sup> Il rimborso dell’imposta corrisponde, per entità e restrizioni, al diritto alla deduzione dell’imposta precedente di cui agli articoli 28–30 e 33 capoverso 2 LIVA. Il rimborso è limitato all’ammontare corrispondente all’aliquota prevista dalla legge per la specifica prestazione. L’imposta sul valore aggiunto versata per le prestazioni non soggette o esentate da tale imposta ai sensi della LIVA non viene rimborsata.[^141]
 
-<sup>2</sup> Le agenzie di viaggio e gli organizzatori di manifestazioni con sede all’estero non hanno diritto al rimborso delle imposte loro fatturate in Svizzera per forniture e prestazioni di servizi ricevute che essi rifatturano ai loro clienti.[^141]
+<sup>2</sup> Le agenzie di viaggio e gli organizzatori di manifestazioni con sede all’estero non hanno diritto al rimborso delle imposte loro fatturate in Svizzera per forniture e prestazioni di servizi ricevute che essi rifatturano ai loro clienti.[^142]
 
 <sup>3</sup> Le imposte rifondibili sono rimborsate soltanto se il loro importo raggiunge almeno 500 franchi per anno civile.
 
-###### Art. 154[^142] Periodo di rimborso (art. 107 cpv. 1 lett. b LIVA)
+###### Art. 154[^143] Periodo di rimborso (art. 107 cpv. 1 lett. b LIVA)
 
 <sup>1</sup> Il periodo di rimborso corrisponde a un anno civile. La richiesta di rimborso va presentata entro sei mesi a contare dalla fine dell’anno civile in cui è stata emessa la fattura per la prestazione.
 
@@ -1656,13 +1657,13 @@ La reciprocità è considerata garantita se:
 
 Se il rimborso dell’imposta è versato oltre 180 giorni dopo la ricezione della richiesta completa da parte dell’AFC, un interesse rimuneratorio fissato dal DFF è corrisposto a contare dal 181° giorno fino a quello del versamento, a condizione che lo Stato in questione accordi la reciprocità.
 
-# Titolo ottavo: Organo consultivo per l’IVA[^143]
+# Titolo ottavo: Organo consultivo per l’IVA[^144]
 
-###### Art. 157[^144] Statuto (art. 109 LIVA)
+###### Art. 157[^145] Statuto (art. 109 LIVA)
 
-L’organo consultivo per l’IVA (organo consultivo) è una commissione extraparlamentare ai sensi dell’articolo 57*a* della legge del 21 marzo 1997[^145] sull’organizzazione del Governo e dell’Amministrazione.
+L’organo consultivo per l’IVA (organo consultivo) è una commissione extraparlamentare ai sensi dell’articolo 57*a* della legge del 21 marzo 1997[^146] sull’organizzazione del Governo e dell’Amministrazione.
 
-###### Art. 158[^146] Composizione dell’organo consultivo (art. 109 LIVA)
+###### Art. 158[^147] Composizione dell’organo consultivo (art. 109 LIVA)
 
 L’organo consultivo si compone di 14 membri permanenti
 
@@ -1670,11 +1671,11 @@ L’organo consultivo si compone di 14 membri permanenti
 
 <sup>1</sup> L’organo consultivo si riunisce a seconda delle esigenze. Il presidente provvede alla sua convocazione.
 
-<sup>1bis</sup> L’AFC partecipa alle riunioni dell’organo consultivo in qualità di consulente.[^147]
+<sup>1bis</sup> L’AFC partecipa alle riunioni dell’organo consultivo in qualità di consulente.[^148]
 
-<sup>2</sup> L’AFC assume i compiti amministrativi di segretariato e tiene il verbale delle riunioni; il verbale riporta le raccomandazioni dell’organo consultivo ed eventuali pareri di maggioranza e minoranza.[^148]
+<sup>2</sup> L’AFC assume i compiti amministrativi di segretariato e tiene il verbale delle riunioni; il verbale riporta le raccomandazioni dell’organo consultivo ed eventuali pareri di maggioranza e minoranza.[^149]
 
-###### Art. 160[^149] Pareri e raccomandazioni (art. 109 LIVA)
+###### Art. 160[^150] Pareri e raccomandazioni (art. 109 LIVA)
 
 L’organo consultivo presenta i propri pareri e le proprie raccomandazioni all’attenzione del DFF. Può indicare i pareri di maggioranza e quelli di minoranza.
 
@@ -1682,11 +1683,11 @@ L’organo consultivo presenta i propri pareri e le proprie raccomandazioni all�
 
 <sup>1</sup> L’organo consultivo è privo di potere decisionale.
 
-<sup>2</sup> La decisione circa la definizione della prassi spetta all’AFC.[^150]
+<sup>2</sup> La decisione circa la definizione della prassi spetta all’AFC.[^151]
 
-###### Art. 162[^151] Informazione del pubblico
+###### Art. 162[^152] Informazione del pubblico
 
-<sup>1</sup> Le deliberazioni e i documenti sottoposti all’organo consultivo o da esso redatti sono confidenziali. Sono fatti salvi i progetti inerenti alla definizione della prassi dell’AFC; tali progetti sono pubblicati sul sito Internet dell’AFC[^152] contemporaneamente alla convocazione della seduta in cui sono presumibilmente trattati.
+<sup>1</sup> Le deliberazioni e i documenti sottoposti all’organo consultivo o da esso redatti sono confidenziali. Sono fatti salvi i progetti inerenti alla definizione della prassi dell’AFC; tali progetti sono pubblicati sul sito Internet dell’AFC[^153] contemporaneamente alla convocazione della seduta in cui sono presumibilmente trattati.
 
 <sup>2</sup> L’organo consultivo può informare il pubblico, con il consenso dell’AFC, riguardo agli affari da esso trattati.
 
@@ -1696,7 +1697,7 @@ L’organo consultivo presenta i propri pareri e le proprie raccomandazioni all�
 
 ###### Art. 163
 
-L’ordinanza del 29 marzo 2000[^153] relativa alla legge federale concernente l’imposta sul valore aggiunto è abrogata.
+L’ordinanza del 29 marzo 2000[^154] relativa alla legge federale concernente l’imposta sul valore aggiunto è abrogata.
 
 ## Capitolo 2: Disposizioni transitorie
 
@@ -1708,8 +1709,8 @@ Il cessionario risponde soltanto dell’imposta sul valore aggiunto su crediti c
 
 Le disposizioni concernenti lo sgravio fiscale successivo non sono applicabili:
 
-- a.[^154] ai flussi di mezzi finanziari non considerati controprestazioni (art. 18 cpv. 2 LIVA) che con l’entrata in vigore del nuovo diritto non comportano più una riduzione della deduzione dell’imposta precedente secondo l’articolo 33 capoverso 1 LIVA;
-- b. alle prestazioni proprie imposte nell’ambito del consumo proprio per lavori su costruzioni secondo l’articolo 9 capoverso 2 della legge del 2 settembre 1999[^155] sull’IVA.
+- a.[^155] ai flussi di mezzi finanziari non considerati controprestazioni (art. 18 cpv. 2 LIVA) che con l’entrata in vigore del nuovo diritto non comportano più una riduzione della deduzione dell’imposta precedente secondo l’articolo 33 capoverso 1 LIVA;
+- b. alle prestazioni proprie imposte nell’ambito del consumo proprio per lavori su costruzioni secondo l’articolo 9 capoverso 2 della legge del 2 settembre 1999[^156] sull’IVA.
 
 ###### Art. 166 Possibilità di scelta (art. 37 e 114 LIVA)
 
@@ -1717,13 +1718,13 @@ Le disposizioni concernenti lo sgravio fiscale successivo non sono applicabili:
 
 <sup>2</sup> Con l’entrata in vigore della LIVA decorrono nuovamente i termini di cui all’articolo 98 capoverso 2 della presente ordinanza per il passaggio dal metodo di rendiconto effettivo al metodo delle aliquote forfetarie e viceversa.
 
-<sup>3</sup> Nei casi in cui l’articolo 114 capoverso 2 LIVA prevede un termine di 90 giorni, esso prevale sul termine di 60 giorni previsto agli articoli 79, 81 e 98 della presente ordinanza.[^156]
+<sup>3</sup> Nei casi in cui l’articolo 114 capoverso 2 LIVA prevede un termine di 90 giorni, esso prevale sul termine di 60 giorni previsto agli articoli 79, 81 e 98 della presente ordinanza.[^157]
 
-###### Art. 166a[^157] Disposizione transitoria della modifica del 18 ottobre 2017 (art. 10 cpv. 1 lett. a LIVA)
+###### Art. 166a[^158] Disposizione transitoria della modifica del 18 ottobre 2017 (art. 10 cpv. 1 lett. a LIVA)
 
 Per le imprese estere che non hanno uno stabilimento d’impresa in territorio svizzero e che nei 12 mesi precedenti l’entrata in vigore della presente ordinanza hanno eseguito prestazioni imponibili in territorio svizzero, l’esenzione dall’assoggettamento secondo l’articolo 9*a* termina al momento dell’entrata in vigore della presente ordinanza se nel corso di questi 12 mesi l’impresa ha raggiunto il limite della cifra d’affari secondo l’articolo 10 capoverso 2 lettera a o c LIVA proveniente da prestazioni eseguite sul territorio svizzero o all’estero che non sono escluse dall’imposta e se è presumibile che anche nei 12 mesi successivi all’entrata in vigore dell’ordinanza esegue prestazioni imponibili in territorio svizzero. Se le prestazioni non sono state eseguite per tutti e 12 i mesi, la cifra d’affari è riportata su un anno intero.
 
-###### Art. 166b[^158] Disposizione transitoria della modifica del 15 agosto 2018 (art. 7 cpv. 3 lett. b LIVA)
+###### Art. 166b[^159] Disposizione transitoria della modifica del 15 agosto 2018 (art. 7 cpv. 3 lett. b LIVA)
 
 Se vengono forniti dall’estero in territorio svizzero beni che in ragione dell’ammontare d’imposta irrilevante sono esenti dall’imposta sull’importazione, l’assoggettamento del fornitore della prestazione inizia con l’entrata in vigore della modifica del 15 agosto 2018, se nel corso dei 12 mesi precedenti con tali forniture ha raggiunto il limite della cifra d’affari di 100 000 franchi e se è presumibile che anche nei 12 mesi successivi all’entrata in vigore della modifica eseguirà prestazioni simili.
 
@@ -1768,41 +1769,41 @@ Se vengono forniti dall’estero in territorio svizzero beni che in ragione dell
 [^31]: Introdotta dal n. I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3839).
 [^32]: Introdotta dal n. II dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) (RU 2020 5801). Nuovo testo giusta il n. II 1 dell’O del 12 mar. 2021, in vigore dal 28 gen. 2021 al 31 dic. 2021 (RU 2021 145).
 [^33]: RS 818.101.24
-[^34]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
+[^34]: Introdotta dal n. II dell’O del 27 gen. 2021, in vigore dal 1° feb. 2021 al 31 dic. 2021 (RU 2021 53).
 [^35]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
-[^36]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^37]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^38]: RS 101
-[^39]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^40]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
-[^41]: RS 632.10, All.
-[^42]: Nuovo testo giusta il n. I dell’O del 30 ott. 2014, in vigore dal 1° gen. 2013 (RU 2013 3839).
+[^36]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
+[^37]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^38]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^39]: RS 101
+[^40]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^41]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
+[^42]: RS 632.10, All.
 [^43]: Nuovo testo giusta il n. I dell’O del 30 ott. 2014, in vigore dal 1° gen. 2013 (RU 2013 3839).
-[^44]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^45]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^46]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^47]: La correzione del 12 dic. 2017 concerne soltanto il testo francese (RU 2017 7263).
-[^48]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^49]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 2833).
-[^50]: RS 812.21
-[^51]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
+[^44]: Nuovo testo giusta il n. I dell’O del 30 ott. 2014, in vigore dal 1° gen. 2013 (RU 2013 3839).
+[^45]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^46]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^47]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^48]: La correzione del 12 dic. 2017 concerne soltanto il testo francese (RU 2017 7263).
+[^49]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^50]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 2833).
+[^51]: RS 812.21
 [^52]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
-[^53]: Nuovo testo giusta il n. II 1 dell’all. 8 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
-[^54]: RS 812.212.1
-[^55]: RS 812.212.27
-[^56]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^53]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
+[^54]: Nuovo testo giusta il n. II 1 dell’all. 8 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
+[^55]: RS 812.212.1
+[^56]: RS 812.212.27
 [^57]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^58]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^59]: Nuova espr. giusta l’all. n. 1 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283). Di detta mod. é tenuto conto in tutto il presente testo.
-[^60]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
-[^61]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^62]: RS 632.10, allegato
-[^63]: Correzione del 30 gen. 2018 (RU 2018 521).
-[^64]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 2833).
-[^65]: Entrerà in vigore in un secondo tempo.
-[^66]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^67]: Introdotta dal n. I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3143).
-[^68]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^58]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^59]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^60]: Nuova espr. giusta l’all. n. 1 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283). Di detta mod. é tenuto conto in tutto il presente testo.
+[^61]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
+[^62]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^63]: RS 632.10, allegato
+[^64]: Correzione del 30 gen. 2018 (RU 2018 521).
+[^65]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 2833).
+[^66]: Entrerà in vigore in un secondo tempo.
+[^67]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^68]: Introdotta dal n. I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3143).
 [^69]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^70]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^71]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
@@ -1810,86 +1811,87 @@ Se vengono forniti dall’estero in territorio svizzero beni che in ragione dell
 [^73]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^74]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^75]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^76]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^77]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^78]: RS 192.12
-[^79]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^80]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^81]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^76]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^77]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^78]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^79]: RS 192.12
+[^80]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^81]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^82]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^83]: La correzione del 12 dic. 2017 concerne soltanto il testo francese (RU 2017 7263).
-[^84]: Abrogate dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
-[^85]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^83]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^84]: La correzione del 12 dic. 2017 concerne soltanto il testo francese (RU 2017 7263).
+[^85]: Abrogate dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
 [^86]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^87]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^88]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^89]: RS 210
-[^90]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^89]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^90]: RS 210
 [^91]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^92]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^93]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^94]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^95]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^92]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^93]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^94]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^95]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^96]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^97]: Abrogati dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
-[^98]: RS 631.01
-[^99]: RS 631.0
-[^100]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^101]: Introdotta dall’all. n. 2 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
-[^102]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^97]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^98]: Abrogati dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
+[^99]: RS 631.01
+[^100]: RS 631.0
+[^101]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^102]: Introdotta dall’all. n. 2 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4917).
 [^103]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^104]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^105]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^106]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^107]: RS 220
-[^108]: RS 221.431
-[^109]: Abrogati dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
-[^110]: RS 192.12
+[^105]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^106]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^107]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^108]: RS 220
+[^109]: RS 221.431
+[^110]: Abrogati dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
 [^111]: RS 192.12
-[^112]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 2833).
-[^113]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^112]: RS 192.12
+[^113]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 2833).
 [^114]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^115]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^116]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^117]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
-[^118]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^117]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^118]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
 [^119]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^120]: RS 313.0
-[^121]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^122]: RS 431.01
-[^123]: Introdotto dal n. I dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
-[^124]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^120]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^121]: RS 313.0
+[^122]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^123]: RS 431.01
+[^124]: Introdotto dal n. I dell’O dell’8 mar. 2019, in vigore dal 1° apr. 2019 (RU 2019 911).
 [^125]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^126]: RS 152.1
-[^127]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^128]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
-[^129]: RS 173.110
-[^130]: RS 192.12
-[^131]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^132]: RS 641.611
-[^133]: RS 631.144.0
-[^134]: RS 631.145.0
-[^135]: RS 0.191.01
-[^136]: RS 0.191.02
-[^137]: Nuovo testo del per. giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^138]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^126]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^127]: RS 152.1
+[^128]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^129]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6307).
+[^130]: RS 173.110
+[^131]: RS 192.12
+[^132]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^133]: RS 641.611
+[^134]: RS 631.144.0
+[^135]: RS 631.145.0
+[^136]: RS 0.191.01
+[^137]: RS 0.191.02
+[^138]: Nuovo testo del per. giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^139]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^140]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^141]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^142]: Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3143).
-[^143]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4739).
+[^142]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^143]: Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3143).
 [^144]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4739).
-[^145]: RS 172.010
-[^146]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^147]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^148]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^145]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4739).
+[^146]: RS 172.010
+[^147]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^148]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^149]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^150]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
 [^151]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^152]: www.estv.admin.ch > Imposta sul valore aggiunto > Informazioni specifiche > Organo consultivo.
-[^153]: [RU 2000 1347, 2001 3294 ch. II 4, 2004 5387, 2006 23534705 n. II 45, 2007 1469 all. 4 n. 246657 all. n. 9].
-[^154]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 2833).
-[^155]: [RU 2000 1300]
-[^156]: Nuovo testo giusta il n. I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2013 (RU 2013 3839).
-[^157]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
-[^158]: Introdotto dal n. I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3143).
+[^152]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^153]: www.estv.admin.ch > Imposta sul valore aggiunto > Informazioni specifiche > Organo consultivo.
+[^154]: [RU 2000 1347, 2001 3294 ch. II 4, 2004 5387, 2006 23534705 n. II 45, 2007 1469 all. 4 n. 246657 all. n. 9].
+[^155]: Nuovo testo giusta il n. I dell’O del 18 giu. 2010, in vigore dal 1° gen. 2010 (RU 2010 2833).
+[^156]: [RU 2000 1300]
+[^157]: Nuovo testo giusta il n. I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2013 (RU 2013 3839).
+[^158]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6307).
+[^159]: Introdotto dal n. I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3143).
