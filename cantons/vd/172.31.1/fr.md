@@ -3,2364 +3,1180 @@ jurisdiction: "VD"
 number: "172.31.1"
 title: "RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192978/fr"
+version: "2021-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.31.1?id=6859cebf-d400-4969-b36d-0e936886b34c"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22180"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2021 jusqu'au 31.01.2021 (Actuelle)
-Document généré le : 01.01.2021
-
 RÈGLEMENT
-172.31.1
-d'application de la loi du 12 novembre 2001 sur le personnel de
-l'Etat de Vaud
+
+d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud
+
 (RLPers-VD)
+
 du 9 décembre 2002
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud [A]
-vu le préavis du Département des finances[B]
+
+vu la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^1]
+
+vu le préavis du Département des finances[^2]
+
 arrête
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[B] Actuellement Département des infrastructures et des ressources humaines
 
-Chapitre I
+# Chapitre I Généralités
 
-Généralités
+## Section I Dispositions générales
 
-Section I
+###### Art. 1 But
 
-Dispositions générales
+<sup>1</sup> Le présent règlement a pour but de compléter et de préciser les dispositions de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : Lpers[^1] ), dans les domaines qui ne sont pas couverts par un règlement particulier.
 
-Art. 1
+###### Art. 2 Définitions
 
-But
+<sup>1</sup> Dans le présent règlement :
 
-1 Le présent règlement a pour but de compléter et de préciser les dispositions de la loi du 12 novembre
+- Lpers : loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^1] ;
+- autorité d'engagement : le service, qui agit par le chef de service, ou le Conseil d'Etat selon le niveau de la fonction;
+- RRH : responsable des ressources humaines, chargé d'appuyer les services dans la gestion du personnel (répondant du Service du personnel (ci-après : SPEV), article 8, alinéa 2 Lpers);
+- personne désignée : personne à laquelle l'autorité d'engagement, respectivement le chef de service, délègue une partie de ses compétences lorsque la Lpers ou les dispositions réglementaires l'y autorisent;
+- entité administrative : une partie du service (établissement, office ou unité administrative).
 
-2001 sur le personnel de l'Etat de Vaud (ci-après : Lpers [A] ), dans les domaines qui ne sont pas
-couverts par un règlement particulier.
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+<sup>2</sup> Lorsque l'autorité d'engagement est le Conseil d'Etat, les décisions prises en application des dispositions réglementaires de la Lpers relèvent du chef de département.
 
-Art. 2
+<sup>3</sup> Le Conseil d'Etat détermine l'organisation des ressources humaines au niveau des départements et des services, ainsi que leur mission.
 
-Définitions
+## Section II Apprentis
 
-1 Dans le présent règlement :
+###### Art. 3 Apprentis – a) Application du CO (Lpers, art. 2)
 
--
+<sup>1</sup> Les apprentis engagés à l'Etat sont soumis au Code des obligations (ci-après : CO[^3] ) ainsi qu'à la législation cantonale[^4] et fédérale[^5] sur la formation professionnelle.
 
-Lpers : loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud [A] ;
+<sup>2</sup> Les aspects non traités par l'alinéa premier ou le présent règlement font l'objet d'une directive du Conseil d'Etat.
 
--
+###### Art. 4 b) Commission cantonale de coordination (Lpers, art. 2)
 
-autorité d'engagement : le service, qui agit par le chef de service, ou le Conseil d'Etat selon le niveau
-de la fonction;
+<sup>1</sup> Le Conseil d'Etat instaure une commission cantonale de coordination des apprentis.
 
--
+<sup>2</sup> La commission examine toutes les questions liées aux apprentis et à leurs conditions de travail. Elle soumet ses propositions d'amélioration au Conseil d'Etat par l'intermédiaire du SPEV.
 
-RRH : responsable des ressources humaines, chargé d'appuyer les services dans la gestion du
-personnel (répondant du Service du personnel (ci-après : SPEV), article 8, alinéa 2 Lpers);
+# Chapitre II Application de la loi
 
--
+## Section I Politique du personnel
 
-personne désignée : personne à laquelle l'autorité d'engagement, respectivement le chef de service,
-délègue une partie de ses compétences lorsque la Lpers ou les dispositions réglementaires l'y
-autorisent;
+###### Art. 5 Politique du personnel - mise en oeuvre et évaluation (Lpers, art. 5 al. 1 et art. 8 litt. b)
 
-1
+<sup>1</sup> Le Conseil d'Etat oriente sa politique des ressources humaines en fonction de son programme de législature, des besoins des collaborateurs et de l'évolution du marché du travail.
 
--
+<sup>2</sup> Afin de mesurer l'atteinte des objectifs de la politique du Conseil d'Etat, le SPEV met sur pied un système de pilotage comprenant des tableaux de bord.
 
-entité administrative : une partie du service (établissement, office ou unité administrative).
+<sup>3</sup> Le SPEV ou les services évaluent le degré de satisfaction des collaborateurs. Les services transmettent leurs données au SPEV.
 
-2 Lorsque l'autorité d'engagement est le Conseil d'Etat, les décisions prises en application des
+<sup>4</sup> Le SPEV évalue les conditions de travail à l'Etat et les compare avec celles du marché de l'emploi pour vérifier la pertinence de la politique du personnel à l'Etat Vaud.
 
-dispositions réglementaires de la Lpers relèvent du chef de département.
+<sup>5</sup> Le SPEV soutient les services dans l'amélioration de leur gestion des ressources humaines.
 
-3 Le Conseil d'Etat détermine l'organisation des ressources humaines au niveau des départements et
+<sup>6</sup> Le cas échéant, il propose au Conseil d'Etat les ajustements nécessaires.
 
-des services, ainsi que leur mission.
+## Section II Protection des collaborateurs
 
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+###### Art. 6 Préjudice subi par le collaborateur – a) Du fait d'un usager (Lpers, art. 5 al. 3)
 
-Section II
-Art. 3
+<sup>1</sup> Le collaborateur qui, en raison de son activité professionnelle, a subi un préjudice de la part d'un usager peut solliciter de l'Etat un soutien ou une aide financière, notamment en vue d'engager une éventuelle procédure civile ou pénale.
 
-Apprentis
-Apprentis
+<sup>2</sup> Le collaborateur présente sa demande auprès du chef de service ou de la personne désignée. Le service traite la demande avec l'appui du SPEV ou du Service de justice, de l'intérieur et des cultes.
 
-a) Application du CO (Lpers, art. 2)
+###### Art. 7 b) Du fait d'un collaborateur (Lpers, art. 5 al. 3)
 
-1 Les apprentis engagés à l'Etat sont soumis au Code des obligations (ci-après : CO [C] ) ainsi qu'à la
+<sup>1</sup> L'Etat dédommage le collaborateur qui a subi, dans l'exercice de son activité professionnelle, de la part d'un autre collaborateur, une atteinte grave non matérielle ayant entraîné un préjudice.
 
-législation cantonale [D] et fédérale [E] sur la formation professionnelle.
+<sup>2</sup> Il prévoit des formes de dédommagement proportionnées à la nature de l'atteinte subie et conformes aux intérêts du collaborateur en tenant compte de l'ensemble des circonstances.
 
-2 Les aspects non traités par l'alinéa premier ou le présent règlement font l'objet d'une directive du
+<sup>3</sup> Le cas échéant, il assure au collaborateur concerné une activité professionnelle correspondant à ses capacités et une fonction équivalente.
 
-Conseil d'Etat.
+## Section III Mobilité et réinsertion professionnelle
 
-[C] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[D] BLV 413
-[E] RS section 412.1
+###### Art. 8 Mobilité des collaborateurs (Lpers, art. 8)
 
-Art. 4
+<sup>1</sup> Dans le but de favoriser la mobilité professionnelle des collaborateurs, le SPEV met à leur disposition :
 
-b) Commission cantonale de coordination (Lpers, art. 2)
+- a. un système d'information (bourse de l'emploi);
+- b. un soutien et des conseils;
+- c. un bilan de compétences (outil de diagnostic).
 
-1 Le Conseil d'Etat instaure une commission cantonale de coordination des apprentis.
-2 La commission examine toutes les questions liées aux apprentis et à leurs conditions de travail. Elle
+<sup>2</sup> Une directive du SPEV précise les modalités et les conditions relatives au bilan de compétence, en particulier s'agissant de la prise en charge des frais y relatifs et du temps mis à disposition.
 
-soumet ses propositions d'amélioration au Conseil d'Etat par l'intermédiaire du SPEV.
+###### Art. 9 Réinsertion professionnelle – a) Définition (Lpers, art. 8 litt. d)
 
-Chapitre II
+<sup>1</sup> Dans le but d'aider les collaborateurs, le SPEV offre un appui à celui qui connaît, à son poste ou dans sa fonction, des difficultés professionnelles importantes, mais dont l'incapacité, attestée médicalement, n'est ni définitive, ni totale.
 
-Application de la loi
+###### Art. 10 b) Analyse de la situation
 
-Section I
+<sup>1</sup> Sur demande motivée du collaborateur, du service ou des deux, le SPEV analyse la situation pour déterminer l'origine des difficultés.
 
-Politique du personnel
+<sup>2</sup> Il collabore avec le responsable des ressources humaines et, le cas échéant, avec le médecin cantonal.
 
-Art. 5
+<sup>3</sup> Lorsque son analyse débouche sur la possibilité d'un reclassement professionnel, le SPEV soumet ses propositions au collaborateur et au service après les avoir associés à la recherche d'une solution.
 
-Politique du personnel - mise en oeuvre et évaluation (Lpers, art. 5 al. 1 et art. 8
-litt. b)
+<sup>4</sup> Les propositions acceptées sont consignées par écrit sous la forme d'une convention, paraphée par le collaborateur et son service.
 
-1 Le Conseil d'Etat oriente sa politique des ressources humaines en fonction de son programme de
+###### Art. 11 c) Convention
 
-législature, des besoins des collaborateurs et de l'évolution du marché du travail.
+<sup>1</sup> La convention peut prévoir :
 
-2 Afin de mesurer l'atteinte des objectifs de la politique du Conseil d'Etat, le SPEV met sur pied un
+- a. le maintien du collaborateur dans son service;
+- b. le placement ou le transfert provisoire du collaborateur dans un autre service ou entité administrative.
 
-système de pilotage comprenant des tableaux de bord.
+###### Art. 12 d) Mesures
 
-3 Le SPEV ou les services évaluent le degré de satisfaction des collaborateurs. Les services
+<sup>1</sup> Le maintien du collaborateur dans son service est accompagné de mesures appropriées, telles que formation continue, modification du cahier des charges, changement du poste et/ou de la fonction ou de son niveau. Ces mesures font l'objet d'un accord.
 
-transmettent leurs données au SPEV.
+<sup>2</sup> Le collaborateur bénéficie d'un accompagnement de la part du SPEV.
 
-4 Le SPEV évalue les conditions de travail à l'Etat et les compare avec celles du marché de l'emploi pour
+###### Art. 13 e) Placement ou transfert provisoire
 
-vérifier la pertinence de la politique du personnel à l'Etat Vaud.
+<sup>1</sup> Le placement est opéré en principe pour une durée de six mois au maximum. Le collaborateur placé n'occupe pas un poste vacant.
 
-2
+<sup>2</sup> Le transfert est opéré à titre provisoire pour une durée de trois mois. Le collaborateur transféré occupe un poste vacant.
 
-5 Le SPEV soutient les services dans l'amélioration de leur gestion des ressources humaines.
-6 Le cas échéant, il propose au Conseil d'Etat les ajustements nécessaires.
+<sup>3</sup> Le contrat de travail du collaborateur n'est pas modifié.
 
-Section II
-Art. 6
+<sup>4</sup> Pendant la durée du placement ou du transfert provisoire, le travail du collaborateur fait l'objet d'une observation et d'une évaluation. Un certificat intermédiaire de travail est délivré.
 
-Protection des collaborateurs
-Préjudice subi par le collaborateur
+<sup>5</sup> Une directive du SPEV précise les modalités.
 
-a) Du fait d'un usager (Lpers, art. 5 al. 3)
+###### Art. 14 f) Expiration du placement ou du transfert provisoire
 
-1 Le collaborateur qui, en raison de son activité professionnelle, a subi un préjudice de la part d'un
+<sup>1</sup> A l'expiration du placement :
 
-usager peut solliciter de l'Etat un soutien ou une aide financière, notamment en vue d'engager une
-éventuelle procédure civile ou pénale.
-2 Le collaborateur présente sa demande auprès du chef de service ou de la personne désignée. Le
+- a. le collaborateur peut être transféré, si ses prestations donnent satisfaction et si un poste convenable, au sens de l'article 62 Lpers[^1] , est disponible, ou
+- b. le collaborateur retourne dans son service.
 
-service traite la demande avec l'appui du SPEV ou du Service de justice, de l'intérieur et des cultes.
+<sup>2</sup> A l'expiration du transfert provisoire :
 
-Art. 7
+- a. le collaborateur est transféré de manière définitive, si ses prestations donnent satisfaction, ou
+- b. le transfert provisoire est prolongé de trois mois, si une appréciation définitive est prématurée et si le transfert ne fait pas suite à un placement, ou
+- c. le collaborateur retourne dans son service.
 
-b) Du fait d'un collaborateur (Lpers, art. 5 al. 3)
+###### Art. 15 g) Nouveau contrat
 
-1 L'Etat dédommage le collaborateur qui a subi, dans l'exercice de son activité professionnelle, de la
+<sup>1</sup> En cas de transfert définitif, un nouveau contrat de travail est passé entre le collaborateur et le nouveau service.
 
-part d'un autre collaborateur, une atteinte grave non matérielle ayant entraîné un préjudice.
+###### Art. 16 h) Impossibilité du transfert
 
-2 Il prévoit des formes de dédommagement proportionnées à la nature de l'atteinte subie et conformes
+<sup>1</sup> Lorsqu'un transfert définitif n'a pu être opéré, le service peut résilier le contrat, conformément à l'article 59 Lpers[^1] .
 
-aux intérêts du collaborateur en tenant compte de l'ensemble des circonstances.
+###### Art. 17 i) Accompagnement
 
-3 Le cas échéant, il assure au collaborateur concerné une activité professionnelle correspondant à ses
+<sup>1</sup> Le collaborateur peut se faire accompagner d'une personne de confiance.
 
-capacités et une fonction équivalente.
+## Section IV Associations du personnel
 
-Section III
-Art. 8
+###### Art. 18 Associations du personnel et syndicats – a) Conditions de reconnaissance (Lpers, art. 13)
 
-Mobilité et réinsertion professionnelle
-Mobilité des collaborateurs (Lpers, art. 8)
+<sup>1</sup> Le Conseil d'Etat reconnaît les syndicats et les associations faîtières du personnel qui ont pour but la défense des intérêts des collaborateurs de l'Etat.
 
-1 Dans le but de favoriser la mobilité professionnelle des collaborateurs, le SPEV met à leur disposition :
+###### Art. 19 b) Décharges
 
-a.
+<sup>1</sup> La reconnaissance conférée par le Conseil d'Etat permet au syndicat ou à l'association faîtière du personnel de disposer d'une décharge annuelle globale en temps équivalant à 60 jours ouvrables, mais au maximum quinze jours par membre, sous réserve d'un accord particulier convenu avec le Conseil d'Etat.
 
-un système d'information (bourse de l'emploi);
+<sup>2</sup> La décharge ne peut être utilisée que par un collaborateur de l'Etat.
 
-b.
+<sup>3</sup> Les syndicats et les associations faîtières du personnel reconnus disposent de moyens pour l'accomplissement de leur activité et leur présentation sous la forme de locaux de réunion et de tableaux d'affichage.
 
-un soutien et des conseils;
+## Section V Requête et réexamen
 
-c.
+###### Art. 20 Requête (Lpers, art. 14)
 
-un bilan de compétences (outil de diagnostic).
+<sup>1</sup> Le collaborateur peut présenter en tout temps une requête écrite relative à sa situation.
 
-2 Une directive du SPEV précise les modalités et les conditions relatives au bilan de compétence, en
+<sup>2</sup> La requête est adressée, par la voie du service, à l'autorité compétente qui en accuse réception et indique le délai dans lequel la requête sera traitée, délai qui en principe ne dépasse pas 60 jours.
 
-particulier s'agissant de la prise en charge des frais y relatifs et du temps mis à disposition.
+<sup>3</sup> La requête est classée sans suite lorsqu'elle concerne un sujet qui a déjà fait l'objet d'une décision entrée en force.
 
-Art. 9
+###### Art. 21 Réexamen d'une décision – a) Principe (Lpers, art. 14)
 
-Réinsertion professionnelle
+<sup>1</sup> Les contestations susceptibles d'être soumises au Tribunal de prud'hommes de l'Administration cantonale, en vertu de l'article 14, alinéa 1 Lpers[^1] , peuvent faire l'objet d'une demande de réexamen, à moins que la décision indique expressément qu'elle peut faire l'objet d'une contestation auprès dudit Tribunal.
 
-a) Définition (Lpers, art. 8 litt. d)
+###### Art. 22 b) Procédure et délais
 
-1 Dans le but d'aider les collaborateurs, le SPEV offre un appui à celui qui connaît, à son poste ou dans
+<sup>1</sup> Le collaborateur peut déposer une demande de réexamen, écrite et motivée, auprès de l'autorité qui a pris la décision, dans un délai de vingt jours dès sa réception.
 
-sa fonction, des difficultés professionnelles importantes, mais dont l'incapacité, attestée
-médicalement, n'est ni définitive, ni totale.
+<sup>2</sup> L'autorité compétente en accuse réception et indique le délai dans lequel la demande sera traitée.
 
-3
+###### Art. 23 Requête et réexamen pour les fonctions qui relèvent du Conseil d'Etat
 
-Art. 10
+<sup>1</sup> Le Conseil d'Etat peut arrêter une procédure de requête et de réexamen particulière pour les fonctions de chefs de service dont il est autorité d'engagement.
 
-b) Analyse de la situation
+###### Art. 24 Accompagnement
 
-1 Sur demande motivée du collaborateur, du service ou des deux, le SPEV analyse la situation pour
+<sup>1</sup> Dans le cadre de la procédure de requête ou de réexamen, le collaborateur peut se faire accompagner d'une personne de confiance.
 
-déterminer l'origine des difficultés.
+# Chapitre III Engagements et transferts
 
-2 Il collabore avec le responsable des ressources humaines et, le cas échéant, avec le médecin
+###### Art. 25 a) Principe (Lpers, art. 17 al. 1)
 
-cantonal.
+<sup>1</sup> L'autorité d'engagement examine la nécessité du poste à pourvoir et son profil.
 
-3 Lorsque son analyse débouche sur la possibilité d'un reclassement professionnel, le SPEV soumet
+<sup>2</sup> Le SPEV définit le niveau du poste.
 
-ses propositions au collaborateur et au service après les avoir associés à la recherche d'une solution.
-4 Les propositions acceptées sont consignées par écrit sous la forme d'une convention, paraphée par le
+###### Art. 26 b) Mise au concours (Lpers, art 17 al. 1)
 
-collaborateur et son service.
+<sup>1</sup> Après l'examen prévu à l'article 25, le SPEV met le poste au concours par le truchement d'une annonce dans un média approprié et des moyens d'information utilisés au sein de l'Administration cantonale vaudoise.
 
-Art. 11
+<sup>2</sup> Les postes de magistrat ne sont pas soumis à cette procédure.
 
-c) Convention
+###### Art. 27 c) Exceptions (Lpers, art. 17 al. 1)
 
-1 La convention peut prévoir :
+<sup>1</sup> L'autorité d'engagement, avec l'accord préalable du SPEV, ne procède pas à une mise au concours lorsque le poste sera pourvu par :
 
-a.
+- a. voie d'appel;
+- b. transfert.
 
-le maintien du collaborateur dans son service;
+###### Art. 28 d) Contenu de l'annonce (Lpers, art. 17 al. 1)
 
-b.
+<sup>1</sup> L'annonce publiée contient des indications sur la description du poste à pourvoir, les conditions liées au poste, le délai de postulation et, en principe, le niveau salarial.
 
-le placement ou le transfert provisoire du collaborateur dans un autre service ou entité
-administrative.
+###### Art. 29 e) Candidature (Lpers, art. 17 al. 1)
 
-Art. 12
+<sup>1</sup> Pour certaines fonctions, des conditions particulières relatives notamment à la nationalité suisse ou au lieu de domicile peuvent être exigées.
 
-d) Mesures
+###### Art. 30 Cahier des charges (Lpers, art. 17 al. 2)
 
-1 Le maintien du collaborateur dans son service est accompagné de mesures appropriées, telles que
+<sup>1</sup> L'autorité d'engagement établit le cahier des charges.
 
-formation continue, modification du cahier des charges, changement du poste et/ou de la fonction ou
-de son niveau. Ces mesures font l'objet d'un accord.
-2 Le collaborateur bénéficie d'un accompagnement de la part du SPEV.
+<sup>2</sup> Elle adapte ce document à l'évolution du poste.
 
-Art. 13
+###### Art. 31 Promesse solennelle (Lpers, art. 17 al. 3)
 
-e) Placement ou transfert provisoire
+<sup>1</sup> Indépendamment des cas prévus par les lois spéciales ou par le contrat, le Conseil d'Etat détermine par dispositions générales les collaborateurs qui doivent faire une promesse solennelle au moment de leur entrée en fonction. Il désigne également l'autorité compétente pour recevoir cette promesse.
 
-1 Le placement est opéré en principe pour une durée de six mois au maximum. Le collaborateur placé
+<sup>2</sup> Si la loi spéciale n'en prévoit pas d'autre, la promesse solennelle se fait selon la formule suivante : "Vous promettez d'être fidèle à la Constitution fédérale et à la Constitution du canton de Vaud, de maintenir et de défendre la liberté et l'indépendance du pays, d'exercer vos fonctions avec conscience, diligence et fidélité, et de vous conformer scrupuleusement aux devoirs généraux et particuliers qui vous sont ou vous seront imposés par les lois et leurs dispositions d'application.
 
-n'occupe pas un poste vacant.
+<sup>3</sup> Vous promettez ainsi d'agir en toutes circonstances conformément aux intérêts de l'Etat et de vous abstenir de tout ce qui pourrait lui causer perte ou dommage".
 
-2 Le transfert est opéré à titre provisoire pour une durée de trois mois. Le collaborateur transféré
+###### Art. 32 Autorité d'engagement (Lpers, art. 18)
 
-occupe un poste vacant.
+<sup>1</sup> L'engagement des collaborateurs relève de la compétence du chef de service. Celui-ci peut déléguer cette compétence à une ou plusieurs personnes de son service. Il communique leurs noms au SPEV qui tient une liste à jour, ainsi qu'au chef de département à titre d'information.
 
-3 Le contrat de travail du collaborateur n'est pas modifié.
-4 Pendant la durée du placement ou du transfert provisoire, le travail du collaborateur fait l'objet d'une
+###### Art. 33 Forme d'engagement (Lpers, art. 19)
 
-observation et d'une évaluation. Un certificat intermédiaire de travail est délivré.
-5 Une directive du SPEV précise les modalités.
+<sup>1</sup> Le contrat conclu entre le collaborateur et l'Etat revêt la forme écrite.
 
-Art. 14
+<sup>2</sup> Il est signé par le collaborateur et le chef de service ou la personne désignée.
 
-f) Expiration du placement ou du transfert provisoire
+<sup>3</sup> Le contrat contient les éléments essentiels, savoir le début de l'activité, la fonction, le niveau de rémunération, le taux d'activité et, le cas échéant, le lieu de travail.
 
-1 A l'expiration du placement :
+<sup>4</sup> Après le temps d'essai, l'autorité d'engagement confirme le collaborateur dans sa fonction, sous la forme d'une désignation qui, le cas échéant, indique l'entité administrative ou géographique à laquelle est affecté le collaborateur.
 
-a.
+###### Art. 34 Engagement de durée déterminée (Lpers, art. 19 al. 2)
 
-le collaborateur peut être transféré, si ses prestations donnent satisfaction et si un poste
-convenable, au sens de l'article 62 Lpers [A] , est disponible, ou
+<sup>1</sup> L'autorité d'engagement peut conclure un contrat de durée déterminée avec un collaborateur pour assurer une tâche spécifique limitée dans le temps, notamment pour un remplacement. Il occupe un poste.
 
-4
+<sup>2</sup> Le collaborateur est au bénéfice d'un contrat qui ne dépasse pas deux ans. Le contrat ne peut pas être renouvelé plus de trois fois. Si la durée contractuelle totale issue de renouvellements consécutifs dans le même poste ou dans la même fonction dépasse quatre ans, le contrat devient automatiquement de durée indéterminée.
 
-b.
+<sup>3</sup> Une directive du Conseil d'Etat précise les autres conditions et modalités.
 
-le collaborateur retourne dans son service.
+###### Art. 35 Temps d'essai (Lpers, art. 20)
 
-2 A l'expiration du transfert provisoire :
+<sup>1</sup> Avant l'expiration du temps d'essai, l'autorité d'engagement notifie par écrit la décision de le prolonger.
 
-a.
+<sup>2</sup> Dans ce cas, un nouvel entretien d'appréciation a lieu.
 
-le collaborateur est transféré de manière définitive, si ses prestations donnent satisfaction, ou
+###### Art. 35a Réengagement de retraités[^6]
 
-b.
+<sup>1</sup> Le réengagement de personnel au bénéfice d'une pension de retraite s'effectue aux conditions cumulatives suivantes :
 
-le transfert provisoire est prolongé de trois mois, si une appréciation définitive est prématurée et si le
-transfert ne fait pas suite à un placement, ou
+- a. le salaire du retraité est fixé selon les règles ordinaires, conformément aux exigences et responsabilités liées au poste ;
+- b. les prestations de retraite de la Caisse de pensions de l'Etat de Vaud sont versées en sus, à l'exception de la rente-pont AVS à laquelle le retraité s'engage à renoncer durant toute la durée du contrat :
+  - totalement lorsque le montant de la rente pont est inférieur à la rétribution ;
+  - partiellement lorsque le montant de la rente pont est supérieur à la rétribution, soit à hauteur de la rétribution ;
+- c. le retraité est engagé par un contrat de durée déterminée dont la durée n'excède en principe pas une année ;
+- d. en dérogation à l'article 34, alinéa 2, le contrat peut être renouvelé sans limite, sous réserve de la lettre e ci-dessous ;
+- e. l'âge du retraité réengagé et en activité n'excède pas 70 ans révolus.
 
-c.
+###### Art. 36 Transfert – a) Dans un autre service (Lpers, art. 21 et 22)
 
-le collaborateur retourne dans son service.
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+<sup>1</sup> En cas de transfert au sens de l'article 21, lettre a Lpers[^1] , un nouveau contrat est conclu, si le collaborateur change de service. Le collaborateur reste au bénéfice des droits liés à l'ancienneté.
 
-Art. 15
+###### Art. 37 b) Non volontaire (Lpers, art. 21 et 22)
 
-g) Nouveau contrat
+<sup>1</sup> Le transfert au sens de l'article 21, lettres b ou c Lpers[^1] fait l'objet d'une nouvelle désignation par l'autorité d'engagement.
 
-1 En cas de transfert définitif, un nouveau contrat de travail est passé entre le collaborateur et le
+# Chapitre IV Droits des collaborateurs
 
-nouveau service.
+## Section I Fonctions
 
-Art. 16
+###### Art. 38 Niveau des fonctions (Lpers, art. 24 al. 3)
 
-h) Impossibilité du transfert
+<sup>1</sup> Le niveau de chaque fonction est prédéterminé par le SPEV sur la base des résultats d'une méthode d'évaluation choisie par le Conseil d'Etat.
 
-1 Lorsqu'un transfert définitif n'a pu être opéré, le service peut résilier le contrat, conformément à
+<sup>2</sup> Le résultat est transmis à une commission ad hoc composée paritairement de trois représentants de l'Etat et de trois représentants des collaborateurs. Un règlement particulier fixe les modalités de constitution et de fonctionnement de la commission.
 
-l'article 59 Lpers [A] .
+###### Art. 39 Poste et fonction (Lpers, art. 24 al. 3)
 
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+<sup>1</sup> A chaque poste est attribuée, en règle générale, une fonction.
 
-Art. 17
+<sup>2</sup> Le Conseil d'Etat fixe par voie de directive la procédure d'organisation et d'évaluation du niveau des postes.
 
-i) Accompagnement
+## Section II Salaire
 
-1 Le collaborateur peut se faire accompagner d'une personne de confiance.
+###### Art. 40 …[^7]
 
-Section IV
-Art. 18
+###### Art. 41 …[^8]
 
-Associations du personnel
-Associations du personnel et syndicats
+###### Art. 42 Modification du cahier des charges avec changement de fonction (Lpers, art. 23)[^9]
 
-a) Conditions de reconnaissance (Lpers, art. 13)
+<sup>1</sup> Lorsque le cahier des charges du collaborateur est modifié au point qu'il implique un changement de fonction :
 
-1 Le Conseil d'Etat reconnaît les syndicats et les associations faîtières du personnel qui ont pour but la
+- a. le salaire nominal du collaborateur est maintenu si la nouvelle fonction est inférieure à la précédente et que le changement n'est pas imputable au collaborateur ;
+- b. ...
 
-défense des intérêts des collaborateurs de l'Etat.
+<sup>2</sup> L'article 15 est réservé.
 
-Art. 19
+###### Art. 43 Augmentation et blocage du salaire (Lpers, art. 26 al. 3 et 4)
 
-b) Décharges
+<sup>1</sup> L'autorité d'engagement peut octroyer au collaborateur dont les prestations sont particulièrement élevées une ou deux augmentations annuelles supplémentaires, sans dépasser le salaire maximum de la classe finale prévue pour la fonction.
 
-1 La reconnaissance conférée par le Conseil d'Etat permet au syndicat ou à l'association faîtière du
+<sup>2</sup> La justification des prestations particulièrement élevées est consignée dans un document ad hoc.
 
-personnel de disposer d'une décharge annuelle globale en temps équivalant à 60 jours ouvrables, mais
-au maximum quinze jours par membre, sous réserve d'un accord particulier convenu avec le Conseil
-d'Etat.
-2 La décharge ne peut être utilisée que par un collaborateur de l'Etat.
-3 Les syndicats et les associations faîtières du personnel reconnus disposent de moyens pour
+<sup>3</sup> Les augmentations prennent effet au début de l'année civile.
 
-l'accomplissement de leur activité et leur présentation sous la forme de locaux de réunion et de
-tableaux d'affichage.
+<sup>4</sup> Pour décider du blocage du salaire en cas de prestation insuffisante, l'autorité d'engagement procède conformément à l'alinéa 2.
 
-5
+## Section III Primes
 
-Section V
-Art. 20
+###### Art. 44 …[^10]
 
-Requête et réexamen
-Requête (Lpers, art. 14)
+###### Art. 45 …[^11]
 
-1 Le collaborateur peut présenter en tout temps une requête écrite relative à sa situation.
-2 La requête est adressée, par la voie du service, à l'autorité compétente qui en accuse réception et
+###### Art. 46 …[^12]
 
-indique le délai dans lequel la requête sera traitée, délai qui en principe ne dépasse pas 60 jours.
+###### Art. 47 …[^13]
 
-3 La requête est classée sans suite lorsqu'elle concerne un sujet qui a déjà fait l'objet d'une décision
+###### Art. 48 …[^14]
 
-entrée en force.
+###### Art. 49 …[^15]
 
-Art. 21
+###### Art. 50 …[^16]
 
-Réexamen d'une décision
+###### Art. 51 …[^17]
 
-a) Principe (Lpers, art. 14)
+## Section IV Indemnités
 
-1 Les contestations susceptibles d'être soumises au Tribunal de prud'hommes de l'Administration
+###### Art. 52 Gratification d'ancienneté et cadeau de départ (Lpers, art. 28)
 
-cantonale, en vertu de l'article 14, alinéa 1 Lpers [A] , peuvent faire l'objet d'une demande de réexamen, à
-moins que la décision indique expressément qu'elle peut faire l'objet d'une contestation auprès dudit
-Tribunal.
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+<sup>1</sup> Après dix ans d'activité, une gratification d'ancienneté de service est versée tous les cinq ans.
 
-Art. 22
+<sup>2</sup> Le collaborateur qui prend sa retraite peut recevoir un cadeau de départ.
 
-b) Procédure et délais
+<sup>3</sup> Le Conseil d'Etat arrête les différents montants par voie de directives.
 
-1 Le collaborateur peut déposer une demande de réexamen, écrite et motivée, auprès de l'autorité qui a
+###### Art. 53 Indemnité pour dépenses de service (Lpers, art. 28)
 
-pris la décision, dans un délai de vingt jours dès sa réception.
+<sup>1</sup> Les collaborateurs ont droit au remboursement des dépenses et débours que leur activité rend nécessaires.
 
-2 L'autorité compétente en accuse réception et indique le délai dans lequel la demande sera traitée.
+<sup>2</sup> Le Conseil d'Etat décide des cas dans lesquels le remboursement est dû et sur quelle base le montant en est fixé.
 
-Art. 23
+<sup>3</sup> Une indemnité de déménagement peut être accordée au collaborateur transféré.
 
-Requête et réexamen pour les fonctions qui relèvent du Conseil d'Etat
+###### Art. 54 Indemnité pour service de piquet (Lpers, art 28)[^18]
 
-1 Le Conseil d'Etat peut arrêter une procédure de requête et de réexamen particulière pour les fonctions
+<sup>1</sup> …
 
-de chefs de service dont il est autorité d'engagement.
+<sup>2</sup> Une indemnité pour service de piquet est versée selon des modalités fixées par le Conseil d'Etat.
 
-Art. 24
+###### Art. 55 …[^19]
 
-Accompagnement
+## Section V Prestations diverses
 
-1 Dans le cadre de la procédure de requête ou de réexamen, le collaborateur peut se faire accompagner
+###### Art. 56 Prestations en nature (Lpers, art. 28)
 
-d'une personne de confiance.
+<sup>1</sup> La rémunération comprend les prestations en nature (logement, entretien, etc.) que fournit éventuellement l'Etat.
 
-Chapitre III
-Art. 25
+<sup>2</sup> Lorsqu'un collaborateur bénéficie de telles prestations, son salaire peut être réduit pour en tenir compte en tout ou partie.
 
-Engagements et transferts
+<sup>3</sup> Le Conseil d'Etat fixe le montant ou les bases de la déduction, par dispositions générales ou décision d'espèce. Il tient équitablement compte de toutes les circonstances, notamment de l'importance et de la valeur des prestations, du coût de la vie, de la composition de la famille bénéficiaire et des avantages et inconvénients résultant du fait que le collaborateur doit accepter les prestations en nature.
 
-a) Principe (Lpers, art. 17 al. 1)
+## Section VI Protection sociale
 
-1 L'autorité d'engagement examine la nécessité du poste à pourvoir et son profil.
-2 Le SPEV définit le niveau du poste.
+###### Art. 57 Allocations pour enfants (Lpers, art. 32)[^20]
 
-6
+<sup>1</sup> Les collaborateurs reçoivent les allocations pour enfants conformément aux dispositions de la législation vaudoise sur les allocations familiales[^21] .
 
-Art. 26
+<sup>2</sup> Le Conseil d'Etat fixe par voie de directive le montant des allocations. Sont réservées les dispositions du droit fédéral relatives au calcul des allocations différentielles.
 
-b) Mise au concours (Lpers, art 17 al. 1)
+<sup>3</sup> …
 
-1 Après l'examen prévu à l'article 25, le SPEV met le poste au concours par le truchement d'une
+###### Art. 58 Paiement du salaire en cas d'incapacité de travail[^22] – a) Durée (Lpers, art. 33 al. 1)
 
-annonce dans un média approprié et des moyens d'information utilisés au sein de l'Administration
-cantonale vaudoise.
-2 Les postes de magistrat ne sont pas soumis à cette procédure.
+<sup>1</sup> En cas d'absence pour cause de maladie ou d'accident constaté par certificat médical, le salaire est payé, sous réserve de l'alinéa 3,
 
-Art. 27
+- a. pour les collaborateurs en temps d'essai pendant un mois;
+- b. pour les collaborateurs engagés par contrat de durée indéterminée en entier pendant les douze premiers mois et au quatre cinquième pendant les trois mois suivants;
+- c. pour les collaborateurs engagés par un contrat de durée déterminée et les apprentis,
+  - la 1ère année pendant un mois;
+  - la 2e année pendant deux mois;
+  - dès la 3e année pendant quatre mois.
 
-c) Exceptions (Lpers, art. 17 al. 1)
+<sup>2</sup> Dans tous les cas, le droit au salaire cesse dès la date à laquelle le collaborateur est reconnu définitivement invalide conformément aux dispositions régissant la Caisse de pensions de l'Etat de Vaud.
 
-1 L'autorité d'engagement, avec l'accord préalable du SPEV, ne procède pas à une mise au concours
+<sup>3</sup> Dans les cas particulièrement dignes d'intérêt, l'autorité d'engagement, sur préavis du SPEV, peut aller au-delà de ces normes. Inversement, elle peut réduire les prestations de l'Etat ou les supprimer, lorsque l'accident ou la maladie est dû à une faute du collaborateur.
 
-lorsque le poste sera pourvu par :
-a.
+<sup>4</sup> Elle peut faire dépendre le droit au salaire d'un contrôle effectué par un médecin-conseil.
 
-voie d'appel;
+###### Art. 59 b) Information (Lpers, art. 33 al. 1)
 
-b.
+<sup>1</sup> Le collaborateur malade ou victime d'un accident en informe immédiatement l'autorité d'engagement ou la personne désignée. Il indique la nature de l'absence. Si l'absence se prolonge au-delà de trois jours, le collaborateur produit un certificat médical.
 
-transfert.
+<sup>2</sup> Si les absences se prolongent ou se répètent, l'autorité d'engagement soumet le cas au médecin-conseil.
 
-Art. 28
+<sup>3</sup> Dans chaque cas de maladie ou d'accident, on imputera pour la durée des prestations prévues à l'article 58 les prestations dont l'intéressé a bénéficié au cours de la période de deux ans précédant le début de la nouvelle absence.
 
-d) Contenu de l'annonce (Lpers, art. 17 al. 1)
+###### Art. 60 Droit au salaire en cas de service militaire – a) Principes (Lpers, art. 33)
 
-1 L'annonce publiée contient des indications sur la description du poste à pourvoir, les conditions liées
+<sup>1</sup> En cas d'absence pour cause de service militaire, les collaborateurs ont droit à l'entier du salaire. Il en est de même s'ils accomplissent en une seule fois leurs obligations militaires (service long).
 
-au poste, le délai de postulation et, en principe, le niveau salarial.
+<sup>2</sup> En cas de service d'avancement au sens de la législation fédérale, le salaire est réduit de 10% pour les collaborateurs ayant charge de famille et de 25% pour les autres collaborateurs.
 
-Art. 29
+<sup>3</sup> Les réductions de salaire prévues à l'alinéa 2 ne sont opérées que pour le temps de service qui excède celui mentionné à l'alinéa premier ou qui ne coïncide pas avec les vacances.
 
-e) Candidature (Lpers, art. 17 al. 1)
+<sup>4</sup> Les allocations prévues pas la loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes astreintes au service militaire ou à la protection civile[^23] sont acquises à l'Etat jusqu'à concurrence du salaire versé.
 
-1 Pour certaines fonctions, des conditions particulières relatives notamment à la nationalité suisse ou
+<sup>5</sup> Le paiement du salaire est subordonné à un temps de redevance après le dernier service accompli, à défaut de quoi le collaborateur sera appelé à rembourser prorata temporis la différence entre le salaire reçu et les allocations encaissées par l'Etat de la Caisse de compensation.
 
-au lieu de domicile peuvent être exigées.
+<sup>6</sup> Le SPEV fixe le temps de redevance au service de l'Etat exigible après l'école de recrue et les services d'avancement.
 
-Art. 30
+<sup>7</sup> Les mêmes dispositions s'appliquent lorsque les collaborateurs accomplissent en une seule fois leurs obligations militaires (service long), s'il sont astreints à la protection civile ou effectuent un service civil.
 
-Cahier des charges (Lpers, art. 17 al. 2)
+###### Art. 61 b) Service d'avancement
 
-1 L'autorité d'engagement établit le cahier des charges.
-2 Elle adapte ce document à l'évolution du poste.
+<sup>1</sup> Par service d'avancement, on entend les services accomplis dans les écoles et cours spéciaux prévus, par la législation fédérale, pour acquérir un grade.
 
-Art. 31
+<sup>2</sup> Le service d'avancement n'entraîne une réduction de salaire que dans la mesure où il excède, pour l'année en cours, la durée du service ordinaire. En outre, aucune réduction n'est faite lorsque le service d'avancement coïncide avec les vacances.
 
-Promesse solennelle (Lpers, art. 17 al. 3)
+<sup>3</sup> Lorsque les vacances ont subi une réduction par suite de service militaire prolongé, il n'est pas procédé à une réduction de salaire pour le nombre de jours correspondant à cette diminution.
 
-1 Indépendamment des cas prévus par les lois spéciales ou par le contrat, le Conseil d'Etat détermine
+###### Art. 62 c) Caisse de compensation
 
-par dispositions générales les collaborateurs qui doivent faire une promesse solennelle au moment de
-leur entrée en fonction. Il désigne également l'autorité compétente pour recevoir cette promesse.
-2 Si la loi spéciale n'en prévoit pas d'autre, la promesse solennelle se fait selon la formule suivante :
+<sup>1</sup> Les prestations de caisses de compensation allouées aux collaborateurs en raison de son activité au service de l'administration sont acquises à l'Etat jusqu'à concurrence du salaire versé.
 
-"Vous promettez d'être fidèle à la Constitution fédérale et à la Constitution du canton de Vaud, de
-maintenir et de défendre la liberté et l'indépendance du pays, d'exercer vos fonctions avec conscience,
-diligence et fidélité, et de vous conformer scrupuleusement aux devoirs généraux et particuliers qui
-vous sont ou vous seront imposés par les lois et leurs dispositions d'application.
-3 Vous promettez ainsi d'agir en toutes circonstances conformément aux intérêts de l'Etat et de vous
+<sup>2</sup> Le collaborateur est tenu de prendre toutes dispositions pour que sa carte de compensation parvienne à son service employeur qui est chargé de la faire suivre immédiatemet au SPEV.
 
-abstenir de tout ce qui pourrait lui causer perte ou dommage".
+<sup>3</sup> L'Etat rembourse au collaborateur exempté obligatoirement du service en vertu de la législation fédérale, la part de la taxe militaire afférente à son salaire.
 
-7
+###### Art. 63 Tableau des absences
 
-Art. 32
+<sup>1</sup> Chaque service ou entité administrative tient à jour un tableau des absences (maladie, accident, service militaire, vacances, congé, etc.) qui peut être contrôlé par le SPEV.
 
-Autorité d'engagement (Lpers, art. 18)
+<sup>2</sup> Les services, le Tribunal cantonal et le Tribunal administratif communiquent sans délai au SPEV les absences entraînant une réduction du salaire.
 
-1 L'engagement des collaborateurs relève de la compétence du chef de service. Celui-ci peut déléguer
+## Section VII Vacances
 
-cette compétence à une ou plusieurs personnes de son service. Il communique leurs noms au SPEV
-qui tient une liste à jour, ainsi qu'au chef de département à titre d'information.
+###### Art. 64 Durée des vacances (Lpers, art. 34)
 
-Art. 33
+<sup>1</sup> Les collaborateurs dont les vacances ne sont pas fixées par des lois ou règlements spéciaux ou par des dispositions contractuelles particulières, ont droit, chaque année civile, aux vacances suivantes :
 
-Forme d'engagement (Lpers, art. 19)
+- a. jusqu'à l'âge de 59 ans révolus, cinq semaines;
+- b. dès l'année où ils atteignent l'âge de 60 ans, six semaines.
 
-1 Le contrat conclu entre le collaborateur et l'Etat revêt la forme écrite.
-2 Il est signé par le collaborateur et le chef de service ou la personne désignée.
-3 Le contrat contient les éléments essentiels, savoir le début de l'activité, la fonction, le niveau de
+<sup>2</sup> Le collaborateur qui commence ou quitte son activité au cours d'une année a droit, pour cette année-là, à des vacances en proportion de la durée de son activité.
 
-rémunération, le taux d'activité et, le cas échéant, le lieu de travail.
+<sup>3</sup> L'autorité d'engagement fixe la date des vacances en tenant compte des désirs du collaborateur dans la mesure compatible avec les intérêts du service.
 
-4 Après le temps d'essai, l'autorité d'engagement confirme le collaborateur dans sa fonction, sous la
+<sup>4</sup> La période de vacances doit comprendre au moins deux semaines consécutives, le solde pouvant être fractionné dans la mesure où le but des vacances (le repos) reste atteignable.
 
-forme d'une désignation qui, le cas échéant, indique l'entité administrative ou géographique à laquelle
-est affecté le collaborateur.
+###### Art. 65 Réduction des vacances (Lpers, art. 34)
 
-Art. 34
+<sup>1</sup> Dès qu'elles dépassent au total soixante jours par année civile, les absences (maladie, accident, service militaire ou civil - à l'exception de l'accomplissement en une fois des obligations militaires (service long), entraînent une réduction des vacances de 1/12e par mois complet d'absence dès et y compris le deuxième mois d'absence.
 
-Engagement de durée déterminée (Lpers, art. 19 al. 2)
+<sup>2</sup> Lorsqu'une absence entraînant une réduction de vacances survient après les vacances de l'année en cours, la réduction s'opère sur les vacances de l'année suivante.
 
-1 L'autorité d'engagement peut conclure un contrat de durée déterminée avec un collaborateur pour
+<sup>3</sup> Les vacances sont accordées et prises pendant l'année civile correspondante. Elles peuvent exceptionnellement être reportées à l'année suivante, en principe au 30 avril au plus tard, moyennant l'autorisation expresse de l'autorité d'engagement ou de la personne désignée.
 
-assurer une tâche spécifique limitée dans le temps, notamment pour un remplacement. Il occupe un
-poste.
-2 Le collaborateur est au bénéfice d'un contrat qui ne dépasse pas deux ans. Le contrat ne peut pas
+## Section VIII Congés
 
-être renouvelé plus de trois fois. Si la durée contractuelle totale issue de renouvellements consécutifs
-dans le même poste ou dans la même fonction dépasse quatre ans, le contrat devient
-automatiquement de durée indéterminée.
-3 Une directive du Conseil d'Etat précise les autres conditions et modalités.
+### Sous-section I congé de maternité
 
-Art. 35
+###### Art. 66 Principe (Lpers, art. 35 litt. a)[^24]
 
-Temps d'essai (Lpers, art. 20)
+<sup>1</sup> Le service accorde à la collaboratrice, sur la base d'un certificat médical, un congé de maternité qui débute le jour de l'accouchement.
 
-1 Avant l'expiration du temps d'essai, l'autorité d'engagement notifie par écrit la décision de le
+<sup>2</sup> Ce congé ne peut être fractionné.
 
-prolonger.
+###### Art. 67 …[^25]
 
-2 Dans ce cas, un nouvel entretien d'appréciation a lieu.
+###### Art. 68 Ayants droit[^26]
 
-Art. 35a
+<sup>1</sup> Le congé de maternité est accordé aux collaboratrices qui en remplissent les conditions posées par la loi fédérale sur les allocations pour perte de gains en cas de service et de maternité[^23] .
 
-Réengagement de retraités 9, 10
+<sup>2</sup> Pour celles qui ne rempliraient pas les conditions fixées par ladite loi, une directive du Conseil d'Etat précise les modalités d'octroi du congé, en particulier la possibilité de prévoir un temps de redevance.
 
-1 Le réengagement de personnel au bénéfice d'une pension de retraite s'effectue aux conditions
+###### Art. 69 …[^27]
 
-cumulatives suivantes :
-a.
+###### Art. 70 …[^28]
 
-le salaire du retraité est fixé selon les règles ordinaires, conformément aux exigences et
-responsabilités liées au poste ;
+###### Art. 71 …[^29]
 
-b.
+###### Art. 72 Directive
 
-les prestations de retraite de la Caisse de pensions de l'Etat de Vaud sont versées en sus, à
-l'exception de la rente-pont AVS à laquelle le retraité s'engage à renoncer durant toute la durée du
-contrat :
+<sup>1</sup> Une directive du Conseil d'Etat règle les modalités et les conditions d'octroi du congé de maternité.
 
-9
-10
+### Sous-section II congé d'allaitement
 
-Modifié par le règlement du 02.12.2015 entré en vigueur le 01.09.2016
-Modifié par le règlement du 16.11.2016 entré en vigueur le 01.01.2017
+###### Art. 73 Principe (Lpers, art. 35 litt. b)
 
-8
+<sup>1</sup> Au plus tard à la fin du deuxième mois du congé de maternité, la collaboratrice informe, par écrit, le service de son intention de solliciter un congé d'allaitement, dans le but de nourrir son enfant principalement par ce moyen.
 
--
+###### Art. 74 Procédure
 
-totalement lorsque le montant de la rente pont est inférieur à la rétribution ;
+<sup>1</sup> Au plus tard à la fin du congé de maternité, le service accorde le congé d'allaitement sur présentation d'un certificat médical attestant l'allaitement.
 
--
+### Sous-section III congé de paternité
 
-partiellement lorsque le montant de la rente pont est supérieur à la rétribution, soit à hauteur
-de la rétribution ;
+###### Art. 75 (Lpers, art. 35 litt. c)[^30]
 
-c.
+<sup>1</sup> Sur présentation de l'acte de naissance ou d'une pièce officielle, le collaborateur a droit à un congé de paternité.
 
-le retraité est engagé par un contrat de durée déterminée dont la durée n'excède en principe pas une
-année ;
+<sup>2</sup> Le congé peut être pris en une fois, fractionné en blocs de plusieurs jours consécutifs ou en jours isolés.
 
-d.
+<sup>3</sup> Il doit être pris au plus tard dans les six mois qui suivent la naissance de l'enfant.
 
-en dérogation à l'article 34, alinéa 2, le contrat peut être renouvelé sans limite, sous réserve de la
-lettre e ci-dessous ;
+<sup>4</sup> Le congé est également accordé au partenaire de même genre du parent légal de l'enfant, indépendamment qu'il s'agisse d'un homme ou d'une femme, lorsqu'il fait ménage commun avec lui et pourvoie aux soins de l'enfant.
 
-e.
+### Sous-section IV congé pour enfants malades
 
-l'âge du retraité réengagé et en activité n'excède pas 70 ans révolus.
+###### Art. 76 (Lpers, art. 35 litt. d)
 
-Art. 36
+<sup>1</sup> Le service accorde au collaborateur un congé par famille, en cas de maladie ou d'accident d'un enfant. Pour les familles nombreuses, des dispositions particulières peuvent être prises sur préavis du SPEV.
 
-Transfert
+<sup>2</sup> Le congé est accordé à concurrence de cinq jours par an au maximum, au collaborateur qui assume la charge ou la garde effective d'un enfant.
 
-a) Dans un autre service (Lpers, art. 21 et 22)
+<sup>3</sup> Dans le but d'éviter un cumul, il est accordé à l'un des parents lorsque les deux travaillent à l'Etat.
 
-1 En cas de transfert au sens de l'article 21, lettre a Lpers [A] , un nouveau contrat est conclu, si le
+<sup>4</sup> Le service peut exiger la présentation d'un certificat médical.
 
-collaborateur change de service. Le collaborateur reste au bénéfice des droits liés à l'ancienneté.
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+### Sous-section V congé d'adoption
 
-Art. 37
+###### Art. 77 Conditions (Lpers, art. 35 litt. e)[^31]
 
-b) Non volontaire (Lpers, art. 21 et 22)
+<sup>1</sup> Dès l'octroi de l'autorisation d'accueil d'un enfant en vue d'adoption, le collaborateur a droit à un congé d'adoption.
 
-1 Le transfert au sens de l'article 21, lettres b ou c Lpers [A] fait l'objet d'une nouvelle désignation par
+<sup>2</sup> Le congé est accordé pour autant que le collaborateur l'ait sollicité au plus tard à réception de l'autorisation d'accueil.
 
-l'autorité d'engagement.
+<sup>3</sup> ...
 
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+###### Art. 78 Couples travaillant à l'Etat
 
-Chapitre IV
+<sup>1</sup> Le service accorde le congé à l'un des parents lorsque les deux travaillent à l'Etat.
 
-Droits des collaborateurs
+<sup>2</sup> Sur demande du couple le congé peut être réparti entre les conjoints.
 
-Section I
+### Sous-section VI congé parental
 
-Fonctions
+###### Art. 79 Principes (Lpers, art. 35 litt. f)
 
-Art. 38
+<sup>1</sup> Le service accorde un congé parental non rémunéré au collaborateur qui désire suspendre son activité pour se consacrer à son enfant.
 
-Niveau des fonctions (Lpers, art. 24 al. 3)
+<sup>2</sup> Il est accordé une fois par enfant.
 
-1 Le niveau de chaque fonction est prédéterminé par le SPEV sur la base des résultats d'une méthode
+###### Art. 80 Conditions
 
-d'évaluation choisie par le Conseil d'Etat.
+<sup>1</sup> Le congé parental est accordé aux conditions suivantes :
 
-2 Le résultat est transmis à une commission ad hoc composée paritairement de trois représentants de
+- a. l'enfant est âgé de 12 ans au maximum à la date où débute le congé;
+- b. le collaborateur présente sa demande au service au plus tard trois mois avant la date à laquelle il souhaite bénéficier du congé;
+- c. le collaborateur exerce de manière ininterrompue une activité à l'Etat depuis douze mois au moins (temps de service).
 
-l'Etat et de trois représentants des collaborateurs. Un règlement particulier fixe les modalités de
-constitution et de fonctionnement de la commission.
+<sup>2</sup> Sous réserve des lettres a et b, un congé parental pour un autre enfant est octroyé pour autant que le collaborateur ait exercé une activité ininterrompue pendant deux ans au moins depuis l'expiration du dernier congé parental.
 
-Art. 39
+###### Art. 81 Durée
 
-Poste et fonction (Lpers, art. 24 al. 3)
+<sup>1</sup> Le congé est de six mois au moins.
 
-1 A chaque poste est attribuée, en règle générale, une fonction.
-2 Le Conseil d'Etat fixe par voie de directive la procédure d'organisation et d'évaluation du niveau des
+<sup>2</sup> Il ne peut pas être fractionné.
 
-postes.
+###### Art. 82 Exception
 
-9
+<sup>1</sup> En dérogation à l'article 81, un congé parental d'une durée inférieure à six mois, mais au minimum de deux mois, peut être accordé à la mère lorsqu'il suit immédiatement le congé maternité et/ou le congé d'allaitement.
 
-Section II
+<sup>2</sup> Dans ce cas, la collaboratrice présente sa demande en principe au plus tard un mois avant la date du début du congé.
 
-Salaire
+## Section IX Autres congés
 
-Art. 40
+###### Art. 83 Congés de courte durée (Lpers, art. 35 al. 4)[^32]
 
-…6
+<sup>1</sup> Le collaborateur a droit à des congés de courte durée payés, dans les cas suivants :
 
-Art. 41
+| - | pour le mariage du collaborateur ou en cas de partenariat enregistré : | 4 jours |
+|---|---|---|
+| - | en cas de décès (époux, épouse, partenaire enregistré, enfant, père ou mère, concubin) : | jusqu'à 3 jours |
+| - | pour d'autres circonstances de famille importantes | jusqu'à 2 jours |
+| - | pour un changement de domicile (déménagement) | jusqu'à 2 jours |
+| - | pour comparution devant un tribunal ou devant les autorités fédérales, cantonales ou communales | le temps nécessaire |
+| - | pour les inspections d'armes, pour le service de pompier en cas de sinistre et pour les formations d'intervention rapide de la protection civile en cas de catastrophe | le temps nécessaire |
+| - | pour la participation à l'assemblée annuelle des délégués de la Fédération des sociétés de magistrats, fonctionnaires et employés de l'Etat de Vaud | un demi-jour |
+| - | pour la participation au congrès trisannuel des Syndicats suisses des services publics - VPOD | jusqu'à 3 jours |
 
-…6
+<sup>2</sup> A titre exceptionnel, le service peut accorder d'autres congés de courte durée jusqu'à dix jours ouvrables dans des circonstances particulières.
 
-Art. 42
+<sup>3</sup> Une directive du SPEV précise les modalités d'octroi des congés mentionnés aux alinéas 1 et 2.
 
-Modification du cahier des charges avec changement de fonction (Lpers, art. 23)
-7
+###### Art. 84 Congés prolongés
 
-1 Lorsque le cahier des charges du collaborateur est modifié au point qu'il implique un changement de
+<sup>1</sup> Le service peut accorder des congés prolongés aux collaborateurs qui désirent suspendre leur activité, sur la base d'une demande motivée, pour autant que les activités du service n'en soient pas perturbées.
 
-fonction :
-a.
+<sup>2</sup> Un poste équivalent est garanti au collaborateur.
 
-le salaire nominal du collaborateur est maintenu si la nouvelle fonction est inférieure à la précédente
-et que le changement n'est pas imputable au collaborateur ;
+<sup>3</sup> Une directive du SPEV règle les modalités du congé.
 
-b.
+## Section X Entretien d'appréciation
 
-...
+###### Art. 85 Formulaire (Lpers, art. 36)
 
-2 L'article 15 est réservé.
+<sup>1</sup> L'entretien d'appréciation est consigné dans un formulaire signé par le collaborateur et le responsable de l'appréciation. Il est validé par l'autorité d'engagement.
 
-Art. 43
+<sup>2</sup> Le collaborateur apprécié peut demander un temps de réflexion de cinq jours au maximum avant de signer le document.
 
-Augmentation et blocage du salaire (Lpers, art. 26 al. 3 et 4)
+###### Art. 86 Modalités (Lpers, art. 36)
 
-1 L'autorité d'engagement peut octroyer au collaborateur dont les prestations sont particulièrement
+<sup>1</sup> Lorsque le responsable de l'appréciation accepte que le collaborateur soit accompagné, il peut solliciter la présence d'un collaborateur du service ou du département.
 
-élevées une ou deux augmentations annuelles supplémentaires, sans dépasser le salaire maximum de
-la classe finale prévue pour la fonction.
-2 La justification des prestations particulièrement élevées est consignée dans un document ad hoc.
-3 Les augmentations prennent effet au début de l'année civile.
-4 Pour décider du blocage du salaire en cas de prestation insuffisante, l'autorité d'engagement procède
+###### Art. 87 Accès au formulaire (Lpers, art. 36)
 
-conformément à l'alinéa 2.
+<sup>1</sup> L'original du formulaire est inséré dans le dossier personnel du collaborateur. Une copie est remise au collaborateur et au responsable de l'appréciation.
 
-6
-7
+###### Art. 88 Cas particuliers (Lpers, art. 36)
 
-Modifié par le règlement du 28.11.2008 entré en vigueur le 01.12.2008
-Modifié par le règlement du 17.03.2010 entré en vigueur le 01.04.2010
+<sup>1</sup> Lorsque le responsable de l'appréciation est le chef du département, le désaccord sur le constat ou la procédure au sens de l'article 36, alinéa 3 Lpers[^1] est porté devant la délégation du Conseil d'Etat aux ressources humaines.
 
-10
+## Section XI Responsabilités civile et pénale
 
-Section III
+###### Art. 89 Devoir d'information (Lpers, art. 40)
 
-Primes
+<sup>1</sup> Tout fait important de nature à exposer l'Etat à une réclamation en dommages et intérêts est immédiatement signalé au supérieur hiérarchique qui prend toutes les mesures utiles pour recueillir et sauvegarder les preuves.
 
-Art. 44
+###### Art. 90 Cas particulier (Lpers, art. 40)
 
-…2
+<sup>1</sup> Lorsqu'un collaborateur, dont la responsabilité est régie par le droit fédéral, est attaqué en justice en réparation d'un dommage causé à un tiers dans l'exercice de ses fonctions, le Conseil d'Etat lui accorde l'avance des frais du procès et verse au lésé, pour le compte du collaborateur, l'indemnité mise le cas échéant à sa charge par le Tribunal.
 
-Art. 45
+<sup>2</sup> Le Conseil d'Etat peut retirer son aide, voire refuser de verser l'indemnité, si ses intérêts sont gravement compromis dans le procès par le collaborateur attaqué.
 
-…2
+###### Art. 91 Droit de recours (Lpers, art. 40)
 
-Art. 46
+<sup>1</sup> Pour les sommes déboursées à l'article 90, l'Etat dispose d'un droit de recours contre le collaborateur qui a commis l'acte dommageable soit intentionnellement, soit par négligence ou imprudence graves.
 
-…2
+<sup>2</sup> Ce droit se prescrit par un an dès le jour où le collaborateur a été reconnu débiteur par un jugement définitif, transaction, passé-expédient ou de toute autre manière et dans tous les cas par dix ans dès l'acte dommageable.
 
-Art. 47
+## Section XII Autres droits
 
-…2
+### Sous-section I entretien de service
 
-Art. 48
+###### Art. 92 Entretien de service (Lpers, art. 43)
 
-…2
+<sup>1</sup> L'entretien de service a pour objet toute question relative aux conditions de travail.
 
-Art. 49
+<sup>2</sup> Le collaborateur formule sa demande, en principe par écrit, en indiquant les aspects qu'il souhaite évoquer.
 
-…2
+<sup>3</sup> Il se déroule, entre le collaborateur, qui peut se faire accompagner, et son supérieur; ils déterminent de l'éventuelle suite à donner.
 
-Art. 50
+<sup>4</sup> Si l'objet de l'entretien a déjà été traité ou a fait l'objet d'une décision, le supérieur peut refuser de donner suite à la demande du collaborateur.
 
-…2
+### Sous-section II liberté de domicile
 
-Art. 51
+###### Art. 93 Liberté de domicile – a) Etendue (Lpers, art. 44)
 
-…2
+<sup>1</sup> L'élection d'un domicile à l'étranger nécessite une autorisation préalable de l'autorité d'engagement sur préavis du SPEV. Elle peut être autorisée en particulier dans les cas dignes d'intérêt; l'article 44, alinéa 2 Lpers[^1] est réservé.
 
-Section IV
-Art. 52
+###### Art. 94 b) Restriction (Lpers, art 44 al. 2)
 
-Indemnités
-Gratification d'ancienneté et cadeau de départ (Lpers, art. 28)
+<sup>1</sup> Une restriction au sens de l'article 42, alinéa 2 Lpers[^1] est mentionnée dans le cahier des charges. Cette restriction, le cas échéant indiquée sous la forme d'un rayon d'habitation, figure dans le contrat de travail.
 
-1 Après dix ans d'activité, une gratification d'ancienneté de service est versée tous les cinq ans.
-2 Le collaborateur qui prend sa retraite peut recevoir un cadeau de départ.
-3 Le Conseil d'Etat arrête les différents montants par voie de directives.
+### Sous-section III protection et traitement des données
 
-Art. 53
+###### Art. 95 But (Lpers, art. 45)
 
-Indemnité pour dépenses de service (Lpers, art. 28)
+<sup>1</sup> Les dispositions de la présente sous-section visent à protéger les droits des collaborateurs et des candidats à un poste, lorsque des données les concernant sont traitées par l'Etat.
 
-1 Les collaborateurs ont droit au remboursement des dépenses et débours que leur activité rend
+<sup>2</sup> La gestion des données à des fins administratives ne tombe pas sous le coup du traitement des données personnelles.
 
-nécessaires.
+###### Art. 96 Proportionnalité
 
-2 Le Conseil d'Etat décide des cas dans lesquels le remboursement est dû et sur quelle base le montant
+<sup>1</sup> L'Etat ne peut traiter des données concernant le collaborateur que dans la mesure où ces données portent sur les aptitudes du collaborateur à remplir sa fonction ou sont nécessaires à l'exécution du contrat.
 
-en est fixé.
+###### Art. 97 Personnes habilitées à traiter
 
-3 Une indemnité de déménagement peut être accordée au collaborateur transféré.
+<sup>1</sup> L'autorité d'engagement, le responsable des ressources humaines et le SPEV sont habilités, pour l'accomplissement de leur tâche, à traiter les données personnelles des collaborateurs ou des candidats à un poste.
 
-Art. 54
+<sup>2</sup> Ils sont responsables du traitement des données personnelles auxquelles ils ont accès.
 
-Indemnité pour service de piquet (Lpers, art 28) 7
+###### Art. 98 Informations détaillées
 
-1…
-2 Une indemnité pour service de piquet est versée selon des modalités fixées par le Conseil d'Etat.
+<sup>1</sup> Le service informe le collaborateur des dispositions relatives au traitement de son dossier personnel et technique.
 
-2
-7
+###### Art. 99 Consentement
 
-Modifié par le règlement du 07.07.2004 entré en vigueur le 01.07.2004
-Modifié par le règlement du 17.03.2010 entré en vigueur le 01.04.2010
+<sup>1</sup> Le traitement des données personnelles est subordonné au consentement du collaborateur ou du candidat à un poste.
 
-11
+<sup>2</sup> Ce dernier est préalablement informé des conséquences prévisibles du traitement des données le concernant, en particulier lorsque cela concerne des données sensibles ou que le traitement est susceptible de porter une atteinte légitime à l'intéressé.
 
-Art. 55
+###### Art. 100 Données – a) Données personnelles
 
-…7
+<sup>1</sup> Les données personnelles sont toutes les informations relatives à une personne, collaborateurs de l'Etat.
 
-Section V
-Art. 56
+###### Art. 101 b) Données sensibles
 
-Prestations diverses
-Prestations en nature (Lpers, art. 28)
+<sup>1</sup> Les données sensibles sont des données personnelles qui se rapportent :
 
-1 La rémunération comprend les prestations en nature (logement, entretien, etc.) que fournit
+- aux opinions et activités politiques, religieuses, syndicales ou philosophiques;
+- à la sphère intime;
+- au profil de la personnalité;
+- à des sanctions pénales ou administratives.
 
-éventuellement l'Etat.
+<sup>2</sup> A l'exception des sanctions pénales et administratives prononcées contre le collaborateur durant son activité au sein de l'Etat, la collecte, la conservation et la communication des données sensibles sont interdites, sauf circonstances exceptionnelles ou accord du collaborateur.
 
-2 Lorsqu'un collaborateur bénéficie de telles prestations, son salaire peut être réduit pour en tenir
+###### Art. 102 Définition du traitement
 
-compte en tout ou partie.
+<sup>1</sup> On entend par traitement des données personnelles le fait de les :
 
-3 Le Conseil d'Etat fixe le montant ou les bases de la déduction, par dispositions générales ou décision
+- a. collecter;
+- b. conserver;
+- c. communiquer;
+- d. détruire.
 
-d'espèce. Il tient équitablement compte de toutes les circonstances, notamment de l'importance et de
-la valeur des prestations, du coût de la vie, de la composition de la famille bénéficiaire et des avantages
-et inconvénients résultant du fait que le collaborateur doit accepter les prestations en nature.
+###### Art. 103 Collecte – a) Auprès du collaborateur ou du candidat
 
-Section VI
-Art. 57
+<sup>1</sup> La collecte des données doit être reconnaissable et, en principe, recueillie auprès du collaborateur ou du candidat à un poste.
 
-Protection sociale
-Allocations pour enfants (Lpers, art. 32) 4, 5, 8
+###### Art. 104 b) Auprès des tiers
 
-1 Les collaborateurs reçoivent les allocations pour enfants conformément aux dispositions de la
+<sup>1</sup> La collecte des données peut être effectuée auprès d'un tiers si nécessaire.
 
-législation vaudoise sur les allocations familiales [F] .
+<sup>2</sup> Cette procédure nécessite un accord écrit du collaborateur concerné.
 
-2 Le Conseil d'Etat fixe par voie de directive le montant des allocations. Sont réservées les dispositions
+<sup>3</sup> Le consentement du collaborateur ou du candidat à un poste est présumé, si des renseignements sont pris auprès des références citées dans son dossier de candidature ou fournis par le candidat.
 
-du droit fédéral relatives au calcul des allocations différentielles.
-3…
+###### Art. 105 Conservation des données – a) Dossier (Lpers, art. 45)
 
-[F] Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
+<sup>1</sup> Les données personnelles sont conservées dans un dossier personnel, tenu dans un lieu sûr, auprès du service ou de l'entité désignée.
 
-prestations cantonales en faveur de la famille ( BLV 836.01)
+###### Art. 106 b) Contenu
 
-Art. 58
+<sup>1</sup> Le dossier personnel contient :
 
-Paiement du salaire en cas d'incapacité de travail 9, 10
+- a. le contrat et la désignation, ainsi que les modifications y afférentes;
+- b. le cahier des charges;
+- c. les documents d'entretiens d'appréciation;
+- d. l'attestation des cours de formation continue;
+- e. les documents échangés et les éventuelles décisions;
+- f. toutes autres pièces concernant le collaborateur et son activité.
 
-a) Durée (Lpers, art. 33 al. 1)
+<sup>2</sup> Les documents dans le dossier font l'objet d'un bordereau.
 
-1 En cas d'absence pour cause de maladie ou d'accident constaté par certificat médical, le salaire est
+<sup>3</sup> Un dossier technique est constitué auprès du SPEV. Il contient les données permettant de répondre aux obligations légales de l'employeur.
 
-payé, sous réserve de l'alinéa 3,
-a.
+<sup>4</sup> Les dossiers des collaborateurs engagés par le Conseil d'Etat sont tenus sous la responsabilité du chef de département.
 
-pour les collaborateurs en temps d'essai pendant un mois;
+<sup>5</sup> En cas de transfert du collaborateur dans un autre service, l'intégralité du dossier personnel est remis au nouveau service.
 
-b.
+###### Art. 107 c) Modalités d'accès aux dossiers
 
-pour les collaborateurs engagés par contrat de durée indéterminée en entier pendant les douze
-premiers mois et au quatre cinquième pendant les trois mois suivants;
+<sup>1</sup> En tout temps, le collaborateur peut demander à consulter son dossier personnel et son dossier technique.
 
-c.
+<sup>2</sup> Le dossier est consulté sur place. Le collaborateur peut obtenir copie des documents qui y figurent.
 
-pour les collaborateurs engagés par un contrat de durée déterminée et les apprentis,
+###### Art. 108 d) Rectification ou destruction
 
-Modifié par le règlement du 17.03.2010 entré en vigueur le 01.04.2010
-Modifié par le règlement du 13.12.2006 entré en vigueur le 01.01.2007
-5
-Modifié par le règlement du 20.02.2008 entré en vigueur le 01.01.2008
-8
-Modifié par le règlement du 17.12.2014 entré en vigueur le 01.01.2015
-9
-Modifié par le règlement du 02.12.2015 entré en vigueur le 01.09.2016
-10 Modifié par le règlement du 16.11.2016 entré en vigueur le 01.01.2017
-7
-4
+<sup>1</sup> Le collaborateur peut demander la rectification des données inexactes le concernant ou la suppression des données dépassées, ou inadéquates, à moins qu'elles ne doivent être conservées à titre de preuve en vertu d'une norme légale.
 
-12
+###### Art. 109 Communication – a) A l'intérieur de l'Administration
 
--
+<sup>1</sup> L'autorité d'engagement, le responsable des ressources humaines et le SPEV peuvent se communiquer des données personnelles par support papier ou par informatique. Dans ce dernier cas, les dispositions cantonales sur la protection des données s'appliquent.
 
-la 1ère année pendant un mois;
+###### Art. 110 b) A l'extérieur de l'Administration
 
--
+<sup>1</sup> Les données personnelles ne peuvent être communiquées à des tiers que si la personne concernée y a préalablement consenti par écrit.
 
-la 2e année pendant deux mois;
+###### Art. 111 Destruction – a) En cas de départ de l'Etat
 
--
+<sup>1</sup> Les données personnelles sont détruites dix ans après que le collaborateur a quitté l'Etat, sous réserve des dispositions cantonales relatives à l'élimination des documents et des données techniques.
 
-dès la 3e année pendant quatre mois.
+###### Art. 112 b) Dossier de candidature
 
-2 Dans tous les cas, le droit au salaire cesse dès la date à laquelle le collaborateur est reconnu
+<sup>1</sup> Les données personnelles d'un candidat à un poste doivent être détruites ou renvoyées au candidat dès que le service ou le SPEV n'en n'ont plus besoin, mais au plus tard 12 mois après le dernier entretien.
 
-définitivement invalide conformément aux dispositions régissant la Caisse de pensions de l'Etat de
-Vaud.
-3 Dans les cas particulièrement dignes d'intérêt, l'autorité d'engagement, sur préavis du SPEV, peut aller
+<sup>2</sup> Un délai plus long peut être convenu.
 
-au-delà de ces normes. Inversement, elle peut réduire les prestations de l'Etat ou les supprimer, lorsque
-l'accident ou la maladie est dû à une faute du collaborateur.
-4 Elle peut faire dépendre le droit au salaire d'un contrôle effectué par un médecin-conseil.
+### Sous-section IV Certificat de travail
 
-Art. 59
+###### Art. 113 Certificat de travail (Lpers, art. 47)
 
-b) Information (Lpers, art. 33 al. 1)
+<sup>1</sup> Le certificat de travail est délivré par l'autorité d'engagement, qui le signe.
 
-1 Le collaborateur malade ou victime d'un accident en informe immédiatement l'autorité d'engagement
+# Chapitre V Devoirs
 
-ou la personne désignée. Il indique la nature de l'absence. Si l'absence se prolonge au-delà de trois
-jours, le collaborateur produit un certificat médical.
-2 Si les absences se prolongent ou se répètent, l'autorité d'engagement soumet le cas au médecin-
+## Section I Temps de travail
 
-conseil.
+###### Art. 114 Principe (Lpers, art. 48)
 
-3 Dans chaque cas de maladie ou d'accident, on imputera pour la durée des prestations prévues à
+<sup>1</sup> Le choix et l'application de l'horaire de travail prennent en considération les besoins des usagers, les nécessités du service et les intérêts des collaborateurs.
 
-l'article 58 les prestations dont l'intéressé a bénéficié au cours de la période de deux ans précédant le
-début de la nouvelle absence.
+###### Art. 115 Durée hebdomadaire ordinaire de travail (Lpers, art. 48)
 
-Art. 60
+<sup>1</sup> La durée hebdomadaire ordinaire de travail est de 41 heures 30, soit 8 heures 18 par jour.
 
-Droit au salaire en cas de service militaire
+###### Art. 116 Durée maximale (Lpers, art. 48)
 
-a) Principes (Lpers, art. 33)
+<sup>1</sup> La durée maximale du temps de travail effectif est de :
 
-1 En cas d'absence pour cause de service militaire, les collaborateurs ont droit à l'entier du salaire. Il en
+- 11 heures par jour lorsque l'horaire variable est appliqué;
+- 10 heures 30 lorsque des heures supplémentaires sont ordonnées.
 
-est de même s'ils accomplissent en une seule fois leurs obligations militaires (service long).
+<sup>2</sup> Des exceptions aux maxima prévus à l'alinéa premier peuvent être admises dans les secteurs soumis à une activité continue (24 heures/24), dans les limites de la loi fédérale sur le travail[^33] ou en cas d'accord entre les parties.
 
-2 En cas de service d'avancement au sens de la législation fédérale, le salaire est réduit de 10% pour les
+<sup>3</sup> Cette durée maximale ne s'applique pas aux fonctions concernées par l'article 121.
 
-collaborateurs ayant charge de famille et de 25% pour les autres collaborateurs.
+## Section II Aménagement du temps de travail
 
-3 Les réductions de salaire prévues à l'alinéa 2 ne sont opérées que pour le temps de service qui excède
+###### Art. 117 Horaire variable (Lpers, art. 48)
 
-celui mentionné à l'alinéa premier ou qui ne coïncide pas avec les vacances.
+<sup>1</sup> Sous réserve du choix d'un système particulier d'aménagement du temps de travail, les services appliquent l'horaire variable.
 
-4 Les allocations prévues pas la loi fédérale sur le régime des allocations pour perte de gain en faveur
+<sup>2</sup> Le collaborateur peut librement gérer son temps de travail dans les limites de l'alinéa 3.
 
-des personnes astreintes au service militaire ou à la protection civile [G] sont acquises à l'Etat jusqu'à
-concurrence du salaire versé.
+<sup>3</sup> Pour une activité à temps complet, la durée effective du temps de travail peut présenter un solde positif, à concurrence d'un maximum de 60 heures, ou un solde négatif, à concurrence d'un maximum de 30 heures.
 
-5 Le paiement du salaire est subordonné à un temps de redevance après le dernier service accompli, à
+<sup>4</sup> L'horaire variable fait l'objet d'une directive du SPEV, qui prévoit notamment des plages de travail fixes et la gestion de la variation du temps travaillé.
 
-défaut de quoi le collaborateur sera appelé à rembourser prorata temporis la différence entre le salaire
-reçu et les allocations encaissées par l'Etat de la Caisse de compensation.
-6 Le SPEV fixe le temps de redevance au service de l'Etat exigible après l'école de recrue et les services
+###### Art. 118 Système d'aménagement du temps de travail (Lpers, art. 49)
 
-d'avancement.
+<sup>1</sup> Sur proposition du chef de service ou des collaborateurs, les services ou entités administratives peuvent choisir un système particulier d'aménagement du temps de travail en tenant compte des principes prévus à l'article 114.
 
-13
+<sup>2</sup> Un système collectif choisi est soumis à l'accord des trois quart des collaborateurs concernés.
 
-7 Les mêmes dispositions s'appliquent lorsque les collaborateurs accomplissent en une seule fois leurs
+<sup>3</sup> Le SPEV met à disposition des services les modèles d'aménagement, qui, le cas échéant, peuvent être adaptés.
 
-obligations militaires (service long), s'il sont astreints à la protection civile ou effectuent un service
-civil.
-[G] Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de
+## Section IIbis Télétravail
 
-maternité (RS 834.1)
+###### Art. 118a Définition[^34]
 
-Art. 61
+<sup>1</sup> Le télétravail consiste à accomplir, de façon régulière ou occasionnelle, une partie de ses tâches à partir d'un lieu de travail extérieur à l'Administration, en principe depuis son domicile.
 
-b) Service d'avancement
+###### Art. 118b Autorisation[^35]
 
-1 Par service d'avancement, on entend les services accomplis dans les écoles et cours spéciaux prévus,
+<sup>1</sup> Il n'existe pas de droit au télétravail et le télétravail ne peut pas être imposé.
 
-par la législation fédérale, pour acquérir un grade.
+<sup>2</sup> La délivrance et la révocation de l'autorisation de télétravail sont de la compétence de l'autorité d'engagement, dans le respect des directives du service en charge des ressources humaines[^2].
 
-2 Le service d'avancement n'entraîne une réduction de salaire que dans la mesure où il excède, pour
+<sup>3</sup> L'autorisation d'effectuer du télétravail de façon régulière est formalisée dans une convention qui fixe les modalités pratiques du télétravail et rappelle les devoirs du collaborateur, notamment en matière de sécurité et de protection des données.
 
-l'année en cours, la durée du service ordinaire. En outre, aucune réduction n'est faite lorsque le service
-d'avancement coïncide avec les vacances.
-3 Lorsque les vacances ont subi une réduction par suite de service militaire prolongé, il n'est pas
+<sup>4</sup> Chaque partie peut en tout temps mettre fin au télétravail lorsque les conditions requises sur les plans personnel, professionnel ou organisationnel ne sont plus réunies ou se modifient. Sauf en cas de justes motifs ou d'accord contraire, le préavis est d'un mois.
 
-procédé à une réduction de salaire pour le nombre de jours correspondant à cette diminution.
+###### Art. 118c Organisation et temps de travail[^36]
 
-Art. 62
+<sup>1</sup> Le télétravail peut être accompli du lundi au vendredi, entre 6h00 et 20h00.
 
-c) Caisse de compensation
+<sup>2</sup> Le système d'aménagement du temps de travail en vigueur dans le service s'applique durant le télétravail.
 
-1 Les prestations de caisses de compensation allouées aux collaborateurs en raison de son activité au
+<sup>3</sup> Sauf accord contraire, le collaborateur organise librement son temps de travail durant la plage horaire mentionnée à l'al. 1, dans le respect des dispositions légales en matière de santé au travail. Il enregistre le temps de travail effectif dans le système de saisie du temps.
 
-service de l'administration sont acquises à l'Etat jusqu'à concurrence du salaire versé.
+<sup>4</sup> Des heures supplémentaires ne peuvent pas être ordonnées au collaborateur durant le télétravail.
 
-2 Le collaborateur est tenu de prendre toutes dispositions pour que sa carte de compensation
+<sup>5</sup> La durée maximale du temps de télétravail effectif journalier est de 11h00.
 
-parvienne à son service employeur qui est chargé de la faire suivre immédiatemet au SPEV.
+<sup>6</sup> Une directive du service en charge des ressources humaines[^2] définit les modalités de gestion du temps de travail.
 
-3 L'Etat rembourse au collaborateur exempté obligatoirement du service en vertu de la législation
+###### Art. 118d Place de télétravail et matériel[^37]
 
-fédérale, la part de la taxe militaire afférente à son salaire.
+<sup>1</sup> Le collaborateur met à disposition un espace de travail qui, par sa dimension et son aménagement, répond aux exigences de sécurité et d'ergonomie et lui permet de travailler de manière efficace.
 
-Art. 63
+<sup>2</sup> Le télétravail ne donne droit à aucune indemnité et à aucun remboursement de frais.
 
-Tableau des absences
+<sup>3</sup> Une directive du service en charge des ressources humaines[^2] détermine les ressources techniques et le matériel mis à disposition par l'employeur.
 
-1 Chaque service ou entité administrative tient à jour un tableau des absences (maladie, accident,
+###### Art. 118e Confidentialité, sécurité et protection des données[^38]
 
-service militaire, vacances, congé, etc.) qui peut être contrôlé par le SPEV.
+<sup>1</sup> Le collaborateur en télétravail accorde une attention particulière au respect du secret de fonction et à la confidentialité des données traitées.
 
-2 Les services, le Tribunal cantonal et le Tribunal administratif communiquent sans délai au SPEV les
+<sup>2</sup> Il est responsable de la sécurité des données au lieu de télétravail. Il s'assure en particulier que les fichiers informatiques et les documents sont protégés contre les accès non autorisés et les vols.
 
-absences entraînant une réduction du salaire.
+<sup>3</sup> La destruction de documents confidentiels et de ceux contenant des données personnelles s'effectue exclusivement au lieu de travail ordinaire.
 
-Section VII
-Art. 64
+<sup>4</sup> Le télétravail depuis un lieu public est interdit.
 
-Vacances
+## Section III Heures supplémentaires, heures de nuit et jours fériés
 
-Durée des vacances (Lpers, art. 34)
+###### Art. 119 Heures supplémentaires – a) Définition (Lpers, art. 48)
 
-1 Les collaborateurs dont les vacances ne sont pas fixées par des lois ou règlements spéciaux ou par
+<sup>1</sup> Sont considérées comme heures supplémentaires, le temps de travail ordonné par l'autorité d'engagement qui dépasse la durée ordinaire journalière ou hebdomadaire, pour autant que le collaborateur ne présente pas un solde négatif par rapport à la durée prévue à l'article 115.
 
-des dispositions contractuelles particulières, ont droit, chaque année civile, aux vacances suivantes :
-a.
+<sup>2</sup> L'autorité d'engagement ordonne, à l'avance et sous forme écrite, les heures supplémentaires à effectuer.
 
-jusqu'à l'âge de 59 ans révolus, cinq semaines;
+###### Art. 120 b) Limite annuelle (Lpers, art. 48)
 
-b.
+<sup>1</sup> Les heures supplémentaires ne dépassent pas 140 par année civile.
 
-dès l'année où ils atteignent l'âge de 60 ans, six semaines.
+<sup>2</sup> Elles sont compensées en temps. Dans des cas exceptionnels, elles sont payées conformément à un tarif fixé par le Conseil d'Etat.
 
-2 Le collaborateur qui commence ou quitte son activité au cours d'une année a droit, pour cette année-
+###### Art. 121 c) Personnes non concernées (Lpers, art. 48)
 
-là, à des vacances en proportion de la durée de son activité.
+<sup>1</sup> La notion des heures supplémentaires ne s'applique pas aux fonctions de chef de service et dirigeantes, dont l'engagement relève du Conseil d'Etat, conformément à l'article 18, alinéa 1 Lpers[^1] , qui disposent librement d'un crédit-temps de cinq jours.
 
-14
+###### Art. 122 Heures de nuit (Lpers, art. 48 al. 3)
 
-3 L'autorité d'engagement fixe la date des vacances en tenant compte des désirs du collaborateur dans
+<sup>1</sup> Les heures de nuit, savoir celles comprises entre vingt et six heures, sont compensées en temps, avec une majoration de 20%.
 
-la mesure compatible avec les intérêts du service.
+###### Art. 123 Jours fériés (Lpers, art. 48, al. 3)
 
-4 La période de vacances doit comprendre au moins deux semaines consécutives, le solde pouvant être
+<sup>1</sup> Sont jours fériés : les dimanches, les 1er et 2 janvier, le Vendredi-Saint, le lundi de Pâques, l'Ascension, le lundi de Pentecôte, le 1er août, le lundi du Jeûne et Noël.
 
-fractionné dans la mesure où le but des vacances (le repos) reste atteignable.
+<sup>2</sup> A ces jours fériés s'ajoute un jour de congé supplémentaire qui est en principe fixé au 26 décembre, mais que le SPEV peut déplacer à une autre date selon les particularités du calendrier.
 
-Art. 65
+## Section IV Devoirs du collaborateur
 
-Réduction des vacances (Lpers, art. 34)
+###### Art. 124 Devoir de fidélité et de discrétion (Lpers, art. 50)
 
-1 Dès qu'elles dépassent au total soixante jours par année civile, les absences (maladie, accident,
+<sup>1</sup> Agit conformément aux intérêts de l'Etat, le collaborateur qui respecte ses devoirs de fidélité et de discrétion. Il s'abstient de tout acte qui pourrait causer à l'Etat une perte ou un dommage.
 
-service militaire ou civil - à l'exception de l'accomplissement en une fois des obligations militaires
-(service long), entraînent une réduction des vacances de 1/12e par mois complet d'absence dès et y
-compris le deuxième mois d'absence.
-2 Lorsqu'une absence entraînant une réduction de vacances survient après les vacances de l'année en
+<sup>2</sup> En tout temps, le collaborateur doit se montrer digne de la confiance placée en lui.
 
-cours, la réduction s'opère sur les vacances de l'année suivante.
+###### Art. 125 Utilisation du matériel
 
-3 Les vacances sont accordées et prises pendant l'année civile correspondante. Elles peuvent
+<sup>1</sup> Les collaborateurs utilisent le matériel confié à des fins professionnelles conformément aux directives émises.
 
-exceptionnellement être reportées à l'année suivante, en principe au 30 avril au plus tard, moyennant
-l'autorisation expresse de l'autorité d'engagement ou de la personne désignée.
+<sup>2</sup> Les éventuelles exceptions font l'objet de directives qui peuvent prévoir des conditions ou des charges d'utilisation.
 
-Section VIII
+###### Art. 126 Uniforme ou vêtement de service (Lpers, art. 50)
 
-Congés
+<sup>1</sup> Le Conseil d'Etat détermine les catégories de collaborateurs qui doivent porter un uniforme ou un vêtement de service et les conditions dans lesquelles il est remis.
 
-Sous-section I
+<sup>2</sup> Cette obligation est mentionnée dans le contrat.
 
-congé de maternité
+## Section V Activités accessoires
 
-Art. 66
+###### Art. 127 Conditions de l'autorisation (Lpers, art. 51)
 
-Principe (Lpers, art. 35 litt. a) 3, 11
+<sup>1</sup> Lorsqu'une activité accessoire est exercée partiellement ou complètement sur l'horaire de travail, l'autorité d'engagement peut subordonner l'autorisation à la condition que tout ou partie du gain réalisé par l'activité accessoire soit versé à l'Etat.
 
-1 Le service accorde à la collaboratrice, sur la base d'un certificat médical, un congé de maternité qui
+## Section VI Charges publiques
 
-débute le jour de l'accouchement.
+###### Art. 128 Charges publiques – a) Autorisations nécessaires (Lpers, art. 51 al. 3)
 
-2 Ce congé ne peut être fractionné.
+<sup>1</sup> Avant d'accepter une charge publique non obligatoire à teneur de la législation fédérale ou cantonale, les collaborateurs sollicitent une autorisation auprès de l'autorité d'engagement.
 
-Art. 67
+<sup>2</sup> Le collaborateur demande l'autorisation d'exercer une charge publique fédérale, un mandat de député au Grand Conseil ou de conseiller municipal, par écrit, auprès de l'autorité d'engagement vingt jours au moins avant l'acceptation de la candidature, avec indication du délai imparti au requérant pour accepter. Dans les autres cas, elle doit l'être dix jours au moins avant l'acceptation de la charge publique.
 
-… 3, 11
+###### Art. 129 b) Exceptions
 
-Art. 68
+<sup>1</sup> L'autorisation d'exercer une charge publique n'est pas nécessaire lorsque la charge est conférée par le Conseil d'Etat ou l'autorité d'engagement.
 
-Ayants droit 3
+<sup>2</sup> Les collaborateurs au sens de l'article 2, alinéa 2 Lpers[^1] sont d'emblée autorisés à exercer une charge publique sauf s'il s'agit d'une charge judiciaire.
 
-1 Le congé de maternité est accordé aux collaboratrices qui en remplissent les conditions posées par la
+<sup>3</sup> Le Conseil d'Etat peut étendre cette autorisation, par décision générale, à d'autres catégories de collaborateurs pour des charges publiques déterminées.
 
-loi fédérale sur les allocations pour perte de gains en cas de service et de maternité [G] .
+<sup>4</sup> Les collaborateurs engagés par le Conseil d'Etat ne peuvent exercer un mandat de député au Grand Conseil. Cette restriction peut être étendue par décision particulière à d'autres collaborateurs dont l'activité serait incompatible avec l'exercice de cette charge.
 
-2 Pour celles qui ne rempliraient pas les conditions fixées par ladite loi, une directive du Conseil d'Etat
+###### Art. 130 c) Conséquences
 
-précise les modalités d'octroi du congé, en particulier la possibilité de prévoir un temps de redevance.
-[G] Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de
+<sup>1</sup> L'exercice d'une charge publique ne peut justifier une réduction de salaire, la suppression des jours de congé ou une diminution de vacances que s'il en résulte au total une absence de plus de quinze jours par an. Le collaborateur n'a pas droit au remplacement des jours de vacances ou de congé qu'il consacre à sa charge publique.
 
-maternité (RS 834.1)
+###### Art. 131 d) Refus de l'autorisation
 
-3
-11
+<sup>1</sup> Le refus de l'autorisation est communiqué par écrit au collaborateur avec indication des motifs.
 
-Modifié par le règlement du 29.06.2005 entré en vigueur le 01.07.2005
-Modifié par le règlement du 18.04.2018 entré en vigueur le 01.05.2018
+<sup>2</sup> Le collaborateur appelé ou élu à une charge publique, qu'il accepte alors que l'autorisation a été refusée, est réputé démissionnaire.
 
-15
+<sup>3</sup> Sauf accord des parties, le contrat prend fin dans les délais prévus à l'article 59 Lpers[^1] . Le préavis commence à courir dès la date de l'élection ou de l'acceptation de la charge. Dans tous les cas, le contrat prend fin au plus tard au moment où le collaborateur exerce la charge publique.
 
-Art. 69
+## Section VII Grève
 
-…3
+###### Art. 132 Grève – a) Annonce (Lpers, art. 52)
 
-Art. 70
+<sup>1</sup> Les collaborateurs en grève s'annoncent à leur supérieur direct ou au chef de service, le cas échéant dans un délai de 48 heures après la fin de la grève.
 
-… 3, 11
+<sup>2</sup> Les services et entités décentralisées établissent, sous la responsabilité du chef de service, une liste complète des personnes en grève et la durée de l'arrêt de travail. Ils l'adressent sans délai au chef du département et au SPEV.
 
-Art. 71
+<sup>3</sup> Les collaborateurs qui ne s'annoncent pas et qui sont absents sans motifs violent leurs devoirs (art. 59 Lpers[^1] ).
 
-…3
+###### Art. 133 b) Conséquences (Lpers, art. 52)
 
-Art. 72
+<sup>1</sup> Durant la grève au sens de l'article 52 de la Lpers[^1] les relations de travail entre l'Etat et les collaborateurs concernés sont suspendues.
 
-Directive
+<sup>2</sup> Le salaire, calculé en fonction de la durée de la grève et au prorata du taux d'activité, n'est en principe pas versé.
 
-1 Une directive du Conseil d'Etat règle les modalités et les conditions d'octroi du congé de maternité.
+###### Art. 134 c) Service minimum
 
-Sous-section II
-Art. 73
+<sup>1</sup> Après consultation des syndicats faîtiers et des associations faîtières du personnel le Conseil d'Etat arrête les secteurs d'activités soumis à un service minimum. Les collaborateurs s'organisent, sous la responsabilité du chef de service, pour assurer le service minimum.
 
-congé d'allaitement
+<sup>2</sup> En cas de désaccord, le chef de service désigne les collaborateurs chargés d'assurer le service minimum.
 
-Principe (Lpers, art. 35 litt. b)
+# Chapitre VI Fin des rapports de travail
 
-1 Au plus tard à la fin du deuxième mois du congé de maternité, la collaboratrice informe, par écrit, le
+###### Art. 135 Avertissement – a) Principe (Lpers, art. 59 al. 3)
 
-service de son intention de solliciter un congé d'allaitement, dans le but de nourrir son enfant
-principalement par ce moyen.
+<sup>1</sup> Avant de résilier le contrat, l'autorité d'engagement avertit le collaborateur, sous réserve des situations qui justifient une résiliation avec effet immédiat pour de justes motifs (art. 61 Lpers[^1] ).
 
-Art. 74
+###### Art. 136 b) Forme et procédure
 
-Procédure
+<sup>1</sup> L'autorité d'engagement communique par écrit au collaborateur les faits qui lui sont reprochés.
 
-1 Au plus tard à la fin du congé de maternité, le service accorde le congé d'allaitement sur présentation
+<sup>2</sup> Le collaborateur dispose d'un délai de vingt jours pour se déterminer par écrit ou solliciter un entretien.
 
-d'un certificat médical attestant l'allaitement.
+###### Art. 137 c) Contenu de l'avertissement
 
-Sous-section III
-Art. 75
+<sup>1</sup> L'avertissement peut contenir une menace de résiliation du contrat (art. 59 Lpers[^1] ) ou de renvoi avec effet immédiat (art. 61 Lpers).
 
-congé de paternité
+<sup>2</sup> Il peut prévoir une délai d'épreuve qui ne dépasse pas deux ans.
 
-(Lpers, art. 35 litt. c)
+###### Art. 138 d) Assistance
 
-1 Sur présentation de l'acte de naissance ou d'une pièce officielle, le collaborateur a droit à un congé de
+<sup>1</sup> Tout au long de la procédure, le collaborateur peut être assisté.
 
-paternité.
+###### Art. 139 e) Contestation
 
-2 Pour autant que la bonne marche du service le permette, le congé peut être fractionné. Il doit être pris
+<sup>1</sup> L'avertissement peut être contesté auprès du Tribunal de prud'hommes de l'Administration cantonale.
 
-au plus tard dans le mois qui suit la naissance.
+###### Art. 140 e) Suppression
 
-Sous-section IV
-Art. 76
+<sup>1</sup> L'avertissement est détruit après cinq ans à compter de sa date, à moins que le collaborateur ait fait l'objet d'un nouvel avertissement.
 
-congé pour enfants malades
+###### Art. 141 g) Cas particulier
 
-(Lpers, art. 35 litt. d)
+<sup>1</sup> Le Conseil d'Etat peut prévoir une procédure particulière pour les fonctions dont l'engagement relève de sa compétence.
 
-1 Le service accorde au collaborateur un congé par famille, en cas de maladie ou d'accident d'un enfant.
+###### Art. 142 Enquête administrative
 
-Pour les familles nombreuses, des dispositions particulières peuvent être prises sur préavis du SPEV.
+<sup>1</sup> Avant ou pendant une procédure d'avertissement, l'autorité d'engagement peut ordonner l'ouverture d'une enquête administrative.
 
-2 Le congé est accordé à concurrence de cinq jours par an au maximum, au collaborateur qui assume la
+<sup>2</sup> L'enquête est ordonnée notamment lorsque l'autorité d'engagement s'estime insuffisamment renseignée sur la situation d'un collaborateur, ou lorsque des faits sont peu clairs ou contestés par le collaborateur.
 
-charge ou la garde effective d'un enfant.
+<sup>3</sup> L'autorité d'engagement établit le mandat et fixe sa durée prévisible qui, en principe, ne dépasse pas trois mois.
 
-3 Dans le but d'éviter un cumul, il est accordé à l'un des parents lorsque les deux travaillent à l'Etat.
-4 Le service peut exiger la présentation d'un certificat médical.
+<sup>4</sup> L'enquête est confiée à une personne externe à l'administration, à un magistrat ou à un collaborateur.
 
-3
-11
+<sup>5</sup> Lorsque l'enquête est nommément dirigée contre un ou plusieurs collaborateurs, ceux-ci sont informés de son ouverture. Ils sont entendus et peuvent se faire assister.
 
-Modifié par le règlement du 29.06.2005 entré en vigueur le 01.07.2005
-Modifié par le règlement du 18.04.2018 entré en vigueur le 01.05.2018
+<sup>6</sup> Pour mener le mandat qui lui a été confié, l'enquêteur décide des mesures d'instruction. Il a accès à toutes pièces nécessaires à la conduite de son mandat.
 
-16
+<sup>7</sup> L'ensemble des pièces constituées et le rapport définitif sont adressés à l'autorité d'engagement qui les transmet au collaborateur pour consultation. Ce dernier dispose d'un délai de dix jours pour se déterminer.
 
-Sous-section V
-Art. 77
+###### Art. 143 Forme de la résiliation (Lpers, art. 58, 59 et 61)
 
-congé d'adoption
+<sup>1</sup> La résiliation du contrat est signifiée en la forme écrite.
 
-Conditions (Lpers, art. 35 litt. e) 3
+###### Art. 144 Libération de l'obligation de travailler (Lpers, art. 59)
 
-1 Dès l'octroi de l'autorisation d'accueil d'un enfant en vue d'adoption, le collaborateur a droit à un
+<sup>1</sup> En cas de résiliation du contrat au sens de l'article 59 Lpers[^1] , l'autorité d'engagement peut libérer le collaborateur de l'obligation de venir travailler, notamment lorsque l'exercice de l'activité jusqu'à la fin du contrat n'est pas opportune.
 
-congé d'adoption.
+###### Art. 145 Convention de départ (Lpers, art. 59)
 
-2 Le congé est accordé pour autant que le collaborateur l'ait sollicité au plus tard à réception de
+<sup>1</sup> L'autorité d'engagement et le collaborateur peuvent convenir d'une fin des rapports de travail. Dans ce cas, ils passent une convention qui prévoit les modalités de départ.
 
-l'autorisation d'accueil.
+# Chapitre VII Dispositions transitoires et finales
 
-3 Les dispositions relatives au temps de travail compensatoire du congé de maternité s'appliquent, si la
+###### Art. 146 Contrat (Lpers, art. 64)
 
-condition prévue à l'alinéa 2, lettre a, n'est pas remplie.
+<sup>1</sup> Les collaborateurs de l'Etat nommés ou non nommés, reçoivent leur contrat dans un délai de six mois dès l'entrée en vigueur du présent règlement.
 
-Art. 78
+<sup>2</sup> Les collaborateurs soumis à la législation scolaire reçoivent leur contrat dans un délai de six mois dès l'entrée en vigueur des adaptations de la législation scolaire à la Lpers[^1] .
 
-Couples travaillant à l'Etat
+<sup>3</sup> Le contrat est signé par l'autorité d'engagement. Il est également signé par le collaborateur. Il est réputé accepté par le collaborateur s'il n'est pas signé dans un délai que fixera le SPEV.
 
-1 Le service accorde le congé à l'un des parents lorsque les deux travaillent à l'Etat.
-2 Sur demande du couple le congé peut être réparti entre les conjoints.
+###### Art. 147 …[^39]
 
-Sous-section VI
-Art. 79
+###### Art. 148 …[^40]
 
-congé parental
+###### Art. 149 …[^41]
 
-Principes (Lpers, art. 35 litt. f)
+###### Art. 150 …[^42]
 
-1 Le service accorde un congé parental non rémunéré au collaborateur qui désire suspendre son
+###### Art. 151 Décisions prises avant le 1er janvier 2003
 
-activité pour se consacrer à son enfant.
-2 Il est accordé une fois par enfant.
+<sup>1</sup> Les décisions prises en application de loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales[^1] et de ses dispositions d'application, qui sont entrées en force avant le 31 décembre 2002, sont exécutées conformément aux normes de cette loi même si elles déploient leurs effets après le 1er janvier 2003.
 
-Art. 80
+<sup>2</sup> Les décisions prises avant le 1er janvier 2003, qui prennent effet après le 1er janvier 2003, le sont valablement par les autorités compétentes en vertu de la législation en vigueur avant le 31 décembre 2002.
 
-Conditions
+###### Art. 152 Dispositions transitoires – a) Indemnités pour ancienneté
 
-1 Le congé parental est accordé aux conditions suivantes :
+<sup>1</sup> La décision du Conseil d'Etat du 20 janvier 1988 relative à la gratification pour l'ancienneté de service est maintenue.
 
-a.
+###### Art. 153 b) Paiement du salaire en cas d'incapacité de travail
 
-l'enfant est âgé de 12 ans au maximum à la date où débute le congé;
+<sup>1</sup> Pour les collaborateurs engagés par contrat de durée indéterminée avant l'entrée en vigueur du présent règlement et qui sont en incapacité de travail au 31 décembre 2002, la durée du paiement du salaire est prolongée à concurrence de la durée prévue par l'article 58, lettre b.
 
-b.
+###### Art. 154 c) Congé parental
 
-le collaborateur présente sa demande au service au plus tard trois mois avant la date à laquelle il
-souhaite bénéficier du congé;
+<sup>1</sup> La durée de l'activité prévue à l'article 80, lettre c commence à courir depuis l'entrée en fonction du collaborateur à l'Etat.
 
-c.
+###### Art. 155 Auxiliaires (Lpers, art. 2)[^43]
 
-le collaborateur exerce de manière ininterrompue une activité à l'Etat depuis douze mois au moins
-(temps de service).
+<sup>1</sup> L'auxiliaire est une personne engagée pour une activité irrégulière, et momentanée sauf accord différent entre les parties. Il n'occupe pas un poste.
 
-2 Sous réserve des lettres a et b, un congé parental pour un autre enfant est octroyé pour autant que le
+<sup>2</sup> Le contrat du personnel auxiliaire est soumis au CO[^3] , sous réserve des dispositions relatives aux vacances, aux allocations familiales, à l'assurance accidents, à la maladie et aux jours fériés, pour lesquelles les dispositions du présent règlement sont applicables. Les auxiliaires bénéficient des prestations applicables aux collaborateurs engagés par contrat de durée déterminée s'agissant de la durée du paiement du salaire en cas d'incapacité de travail (art. 58, al. 1, lit. c). Les collaboratrices bénéficient des allocations de maternité conformément aux dispositions de la loi fédérale sur les allocations pour perte de gains et de maternité[^23] .
 
-collaborateur ait exercé une activité ininterrompue pendant deux ans au moins depuis l'expiration du
-dernier congé parental.
+<sup>3</sup> Le salaire est fixé par l'autorité d'engagement sur préavis du SPEV. En principe, il ne dépasse pas le minimum de l'article 7 LPP[^44] .
 
-Art. 81
+<sup>4</sup> Le contrat est passé en la forme écrite lorsque l'engagement est supérieur à trois mois.
 
-Durée
+<sup>5</sup> Une directive du Conseil d'Etat précise les autres conditions et modalités d'engagement du personnel auxiliaire.
 
-1 Le congé est de six mois au moins.
-2 Il ne peut pas être fractionné.
+###### Art. 156 Abrogation
 
-3
+<sup>1</sup> A l'exception des articles 34 à 36 l'arrêté du 22 décembre 1950 d'application de la loi de 9 juin 1947 sur le statut général des fonctions publiques cantonales est abrogé .
 
-Modifié par le règlement du 29.06.2005 entré en vigueur le 01.07.2005
+<sup>2</sup> L'arrêté du 24 janvier 2000 relatif aux conflits collectifs et à leurs conséquences est abrogé.
 
-17
+###### Art. 157 Entrée en vigueur
 
-Art. 82
+<sup>1</sup> Le Département des finances[^2] est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2003, à l'exception des articles 39, alinéa 1 et 52, alinéa 1, dont l'entrée en vigueur sera fixée par le Conseil d'Etat ultérieurement.
 
-Exception
-
-1 En dérogation à l'article 81, un congé parental d'une durée inférieure à six mois, mais au minimum de
-
-deux mois, peut être accordé à la mère lorsqu'il suit immédiatement le congé maternité et/ou le congé
-d'allaitement.
-2 Dans ce cas, la collaboratrice présente sa demande en principe au plus tard un mois avant la date du
-
-début du congé.
-
-Section IX
-Art. 83
-
-Autres congés
-Congés de courte durée (Lpers, art. 35 al. 4) 4
-
-1 Le collaborateur a droit à des congés de courte durée payés, dans les cas suivants :
-
--pour le mariage du collaborateur ou en cas de partenariat enregistré :
-
-4 jours
-
--en cas de décès (époux, épouse, partenaire enregistré, enfant, père ou mère, concubin) :
-
-jusqu'à 3
-jours
-
--pour d'autres circonstances de famille importantes
-
-jusqu'à 2
-jours
-
--pour un changement de domicile (déménagement)
-
-jusqu'à 2
-jours
-
--pour comparution devant un tribunal ou devant les autorités fédérales, cantonales ou
-communales
-
-le temps
-nécessaire
-
--pour les inspections d'armes, pour le service de pompier en cas de sinistre et pour les
-formations d'intervention rapide de la protection civile en cas de catastrophe
-
-le temps
-nécessaire
-
--pour la participation à l'assemblée annuelle des délégués de la Fédération des sociétés de un demimagistrats, fonctionnaires et employés de l'Etat de Vaud
-jour
--pour la participation au congrès trisannuel des Syndicats suisses des services publics VPOD
-
-jusqu'à 3
-jours
-
-2 A titre exceptionnel, le service peut accorder d'autres congés de courte durée jusqu'à dix jours
-
-ouvrables dans des circonstances particulières.
-
-3 Une directive du SPEV précise les modalités d'octroi des congés mentionnés aux alinéas 1 et 2.
-
-Art. 84
-
-Congés prolongés
-
-1 Le service peut accorder des congés prolongés aux collaborateurs qui désirent suspendre leur
-
-activité, sur la base d'une demande motivée, pour autant que les activités du service n'en soient pas
-perturbées.
-2 Un poste équivalent est garanti au collaborateur.
-
-4
-
-Modifié par le règlement du 13.12.2006 entré en vigueur le 01.01.2007
-
-18
-
-3 Une directive du SPEV règle les modalités du congé.
-
-Section X
-Art. 85
-
-Entretien d'appréciation
-Formulaire (Lpers, art. 36)
-
-1 L'entretien d'appréciation est consigné dans un formulaire signé par le collaborateur et le responsable
-
-de l'appréciation. Il est validé par l'autorité d'engagement.
-
-2 Le collaborateur apprécié peut demander un temps de réflexion de cinq jours au maximum avant de
-
-signer le document.
-
-Art. 86
-
-Modalités (Lpers, art. 36)
-
-1 Lorsque le responsable de l'appréciation accepte que le collaborateur soit accompagné, il peut
-
-solliciter la présence d'un collaborateur du service ou du département.
-
-Art. 87
-
-Accès au formulaire (Lpers, art. 36)
-
-1 L'original du formulaire est inséré dans le dossier personnel du collaborateur. Une copie est remise au
-
-collaborateur et au responsable de l'appréciation.
-
-Art. 88
-
-Cas particuliers (Lpers, art. 36)
-
-1 Lorsque le responsable de l'appréciation est le chef du département, le désaccord sur le constat ou la
-
-procédure au sens de l'article 36, alinéa 3 Lpers [A] est porté devant la délégation du Conseil d'Etat aux
-ressources humaines.
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-Section XI
-Art. 89
-
-Responsabilités civile et pénale
-Devoir d'information (Lpers, art. 40)
-
-1 Tout fait important de nature à exposer l'Etat à une réclamation en dommages et intérêts est
-
-immédiatement signalé au supérieur hiérarchique qui prend toutes les mesures utiles pour recueillir et
-sauvegarder les preuves.
-
-Art. 90
-
-Cas particulier (Lpers, art. 40)
-
-1 Lorsqu'un collaborateur, dont la responsabilité est régie par le droit fédéral, est attaqué en justice en
-
-réparation d'un dommage causé à un tiers dans l'exercice de ses fonctions, le Conseil d'Etat lui accorde
-l'avance des frais du procès et verse au lésé, pour le compte du collaborateur, l'indemnité mise le cas
-échéant à sa charge par le Tribunal.
-2 Le Conseil d'Etat peut retirer son aide, voire refuser de verser l'indemnité, si ses intérêts sont
-
-gravement compromis dans le procès par le collaborateur attaqué.
-
-19
-
-Art. 91
-
-Droit de recours (Lpers, art. 40)
-
-1 Pour les sommes déboursées à l'article 90, l'Etat dispose d'un droit de recours contre le collaborateur
-
-qui a commis l'acte dommageable soit intentionnellement, soit par négligence ou imprudence graves.
-2 Ce droit se prescrit par un an dès le jour où le collaborateur a été reconnu débiteur par un jugement
-
-définitif, transaction, passé-expédient ou de toute autre manière et dans tous les cas par dix ans dès
-l'acte dommageable.
-
-Section XII
-
-Autres droits
-
-Sous-section I
-
-entretien de service
-
-Art. 92
-
-Entretien de service (Lpers, art. 43)
-
-1 L'entretien de service a pour objet toute question relative aux conditions de travail.
-2 Le collaborateur formule sa demande, en principe par écrit, en indiquant les aspects qu'il souhaite
-
-évoquer.
-
-3 Il se déroule, entre le collaborateur, qui peut se faire accompagner, et son supérieur; ils déterminent
-
-de l'éventuelle suite à donner.
-
-4 Si l'objet de l'entretien a déjà été traité ou a fait l'objet d'une décision, le supérieur peut refuser de
-
-donner suite à la demande du collaborateur.
-
-Sous-section II
-Art. 93
-
-liberté de domicile
-
-Liberté de domicile
-
-a) Etendue (Lpers, art. 44)
-
-1 L'élection d'un domicile à l'étranger nécessite une autorisation préalable de l'autorité d'engagement
-
-sur préavis du SPEV. Elle peut être autorisée en particulier dans les cas dignes d'intérêt; l'article 44,
-alinéa 2 Lpers [A] est réservé.
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-Art. 94
-
-b) Restriction (Lpers, art 44 al. 2)
-
-1 Une restriction au sens de l'article 42, alinéa 2 Lpers [A] est mentionnée dans le cahier des charges.
-
-Cette restriction, le cas échéant indiquée sous la forme d'un rayon d'habitation, figure dans le contrat
-de travail.
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-20
-
-Sous-section III
-Art. 95
-
-protection et traitement des données
-
-But (Lpers, art. 45)
-
-1 Les dispositions de la présente sous-section visent à protéger les droits des collaborateurs et des
-
-candidats à un poste, lorsque des données les concernant sont traitées par l'Etat.
-
-2 La gestion des données à des fins administratives ne tombe pas sous le coup du traitement des
-
-données personnelles.
-
-Art. 96
-
-Proportionnalité
-
-1 L'Etat ne peut traiter des données concernant le collaborateur que dans la mesure où ces données
-
-portent sur les aptitudes du collaborateur à remplir sa fonction ou sont nécessaires à l'exécution du
-contrat.
-
-Art. 97
-
-Personnes habilitées à traiter
-
-1 L'autorité d'engagement, le responsable des ressources humaines et le SPEV sont habilités, pour
-
-l'accomplissement de leur tâche, à traiter les données personnelles des collaborateurs ou des
-candidats à un poste.
-2 Ils sont responsables du traitement des données personnelles auxquelles ils ont accès.
-
-Art. 98
-
-Informations détaillées
-
-1 Le service informe le collaborateur des dispositions relatives au traitement de son dossier personnel
-
-et technique.
-
-Art. 99
-
-Consentement
-
-1 Le traitement des données personnelles est subordonné au consentement du collaborateur ou du
-
-candidat à un poste.
-
-2 Ce dernier est préalablement informé des conséquences prévisibles du traitement des données le
-
-concernant, en particulier lorsque cela concerne des données sensibles ou que le traitement est
-susceptible de porter une atteinte légitime à l'intéressé.
-
-Art. 100
-
-Données
-
-a) Données personnelles
-
-1 Les données personnelles sont toutes les informations relatives à une personne, collaborateurs de
-
-l'Etat.
-
-Art. 101
-
-b) Données sensibles
-
-1 Les données sensibles sont des données personnelles qui se rapportent :
-
--
-
-aux opinions et activités politiques, religieuses, syndicales ou philosophiques;
-
--
-
-à la sphère intime;
-
-21
-
--
-
-au profil de la personnalité;
-
--
-
-à des sanctions pénales ou administratives.
-
-2 A l'exception des sanctions pénales et administratives prononcées contre le collaborateur durant son
-
-activité au sein de l'Etat, la collecte, la conservation et la communication des données sensibles sont
-interdites, sauf circonstances exceptionnelles ou accord du collaborateur.
-
-Art. 102
-
-Définition du traitement
-
-1 On entend par traitement des données personnelles le fait de les :
-
-a.
-
-collecter;
-
-b.
-
-conserver;
-
-c.
-
-communiquer;
-
-d.
-
-détruire.
-
-Art. 103
-
-Collecte
-
-a) Auprès du collaborateur ou du candidat
-
-1 La collecte des données doit être reconnaissable et, en principe, recueillie auprès du collaborateur ou
-
-du candidat à un poste.
-
-Art. 104
-
-b) Auprès des tiers
-
-1 La collecte des données peut être effectuée auprès d'un tiers si nécessaire.
-2 Cette procédure nécessite un accord écrit du collaborateur concerné.
-3 Le consentement du collaborateur ou du candidat à un poste est présumé, si des renseignements
-
-sont pris auprès des références citées dans son dossier de candidature ou fournis par le candidat.
-
-Art. 105
-
-Conservation des données
-
-a) Dossier (Lpers, art. 45)
-
-1 Les données personnelles sont conservées dans un dossier personnel, tenu dans un lieu sûr, auprès
-
-du service ou de l'entité désignée.
-
-Art. 106
-
-b) Contenu
-
-1 Le dossier personnel contient :
-
-a.
-
-le contrat et la désignation, ainsi que les modifications y afférentes;
-
-b.
-
-le cahier des charges;
-
-c.
-
-les documents d'entretiens d'appréciation;
-
-d.
-
-l'attestation des cours de formation continue;
-
-e.
-
-les documents échangés et les éventuelles décisions;
-
-22
-
-f.
-
-toutes autres pièces concernant le collaborateur et son activité.
-
-2 Les documents dans le dossier font l'objet d'un bordereau.
-3 Un dossier technique est constitué auprès du SPEV. Il contient les données permettant de répondre
-
-aux obligations légales de l'employeur.
-
-4 Les dossiers des collaborateurs engagés par le Conseil d'Etat sont tenus sous la responsabilité du
-
-chef de département.
-
-5 En cas de transfert du collaborateur dans un autre service, l'intégralité du dossier personnel est remis
-
-au nouveau service.
-
-Art. 107
-
-c) Modalités d'accès aux dossiers
-
-1 En tout temps, le collaborateur peut demander à consulter son dossier personnel et son dossier
-
-technique.
-
-2 Le dossier est consulté sur place. Le collaborateur peut obtenir copie des documents qui y figurent.
-
-Art. 108
-
-d) Rectification ou destruction
-
-1 Le collaborateur peut demander la rectification des données inexactes le concernant ou la
-
-suppression des données dépassées, ou inadéquates, à moins qu'elles ne doivent être conservées à
-titre de preuve en vertu d'une norme légale.
-
-Art. 109
-
-Communication
-
-a) A l'intérieur de l'Administration
-
-1 L'autorité d'engagement, le responsable des ressources humaines et le SPEV peuvent se
-
-communiquer des données personnelles par support papier ou par informatique. Dans ce dernier cas,
-les dispositions cantonales sur la protection des données s'appliquent.
-
-Art. 110
-
-b) A l'extérieur de l'Administration
-
-1 Les données personnelles ne peuvent être communiquées à des tiers que si la personne concernée y
-
-a préalablement consenti par écrit.
-
-Art. 111
-
-Destruction
-
-a) En cas de départ de l'Etat
-
-1 Les données personnelles sont détruites dix ans après que le collaborateur a quitté l'Etat, sous
-
-réserve des dispositions cantonales relatives à l'élimination des documents et des données
-techniques.
-
-Art. 112
-
-b) Dossier de candidature
-
-1 Les données personnelles d'un candidat à un poste doivent être détruites ou renvoyées au candidat
-
-dès que le service ou le SPEV n'en n'ont plus besoin, mais au plus tard 12 mois après le dernier
-entretien.
-2 Un délai plus long peut être convenu.
-
-23
-
-Sous-section IV
-Art. 113
-
-Certificat de travail
-
-Certificat de travail (Lpers, art. 47)
-
-1 Le certificat de travail est délivré par l'autorité d'engagement, qui le signe.
-
-Chapitre V
-
-Devoirs
-
-Section I
-
-Temps de travail
-
-Art. 114
-
-Principe (Lpers, art. 48)
-
-1 Le choix et l'application de l'horaire de travail prennent en considération les besoins des usagers, les
-
-nécessités du service et les intérêts des collaborateurs.
-
-Art. 115
-
-Durée hebdomadaire ordinaire de travail (Lpers, art. 48)
-
-1 La durée hebdomadaire ordinaire de travail est de 41 heures 30, soit 8 heures 18 par jour.
-
-Art. 116
-
-Durée maximale (Lpers, art. 48)
-
-1 La durée maximale du temps de travail effectif est de :
-
--
-
-11 heures par jour lorsque l'horaire variable est appliqué;
-
--
-
-10 heures 30 lorsque des heures supplémentaires sont ordonnées.
-
-2 Des exceptions aux maxima prévus à l'alinéa premier peuvent être admises dans les secteurs soumis
-
-à une activité continue (24 heures/24), dans les limites de la loi fédérale sur le travail [H] ou en cas
-d'accord entre les parties.
-3 Cette durée maximale ne s'applique pas aux fonctions concernées par l'article 121.
-
-[H] Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
-
-Section II
-Art. 117
-
-Aménagement du temps de travail
-Horaire variable (Lpers, art. 48)
-
-1 Sous réserve du choix d'un système particulier d'aménagement du temps de travail, les services
-
-appliquent l'horaire variable.
-
-2 Le collaborateur peut librement gérer son temps de travail dans les limites de l'alinéa 3.
-3 Pour une activité à temps complet, la durée effective du temps de travail peut présenter un solde
-
-positif, à concurrence d'un maximum de 60 heures, ou un solde négatif, à concurrence d'un maximum
-de 30 heures.
-4 L'horaire variable fait l'objet d'une directive du SPEV, qui prévoit notamment des plages de travail
-
-fixes et la gestion de la variation du temps travaillé.
-
-24
-
-Art. 118
-
-Système d'aménagement du temps de travail (Lpers, art. 49)
-
-1 Sur proposition du chef de service ou des collaborateurs, les services ou entités administratives
-
-peuvent choisir un système particulier d'aménagement du temps de travail en tenant compte des
-principes prévus à l'article 114.
-2 Un système collectif choisi est soumis à l'accord des trois quart des collaborateurs concernés.
-
-3 Le SPEV met à disposition des services les modèles d'aménagement, qui, le cas échéant, peuvent être
-
-adaptés.
-
-Section IIbis
-Art. 118a
-
-Télétravail
-
-Définition 12
-
-1 Le télétravail consiste à accomplir, de façon régulière ou occasionnelle, une partie de ses tâches à
-
-partir d'un lieu de travail extérieur à l'Administration, en principe depuis son domicile.
-
-Art. 118b
-
-Autorisation 12, 13
-
-1 Il n'existe pas de droit au télétravail et le télétravail ne peut pas être imposé.
-2 La délivrance et la révocation de l'autorisation de télétravail sont de la compétence de l'autorité
-
-d'engagement, dans le respect des directives du service en charge des ressources humaines.
-
-3 L'autorisation d'effectuer du télétravail de façon régulière est formalisée dans une convention qui fixe
-
-les modalités pratiques du télétravail et rappelle les devoirs du collaborateur, notamment en matière de
-sécurité et de protection des données.
-4 Chaque partie peut en tout temps mettre fin au télétravail lorsque les conditions requises sur les
-
-plans personnel, professionnel ou organisationnel ne sont plus réunies ou se modifient. Sauf en cas de
-justes motifs ou d'accord contraire, le préavis est d'un mois.
-
-Art. 118c
-
-Organisation et temps de travail 12, 13
-
-1 Le télétravail peut être accompli du lundi au vendredi, entre 6h00 et 20h00.
-2 Le système d'aménagement du temps de travail en vigueur dans le service s'applique durant le
-
-télétravail.
-
-3 Sauf accord contraire, le collaborateur organise librement son temps de travail durant la plage horaire
-
-mentionnée à l'al. 1, dans le respect des dispositions légales en matière de santé au travail. Il
-enregistre le temps de travail effectif dans le système de saisie du temps.
-
-4 Des heures supplémentaires ne peuvent pas être ordonnées au collaborateur durant le télétravail.
-5 La durée maximale du temps de télétravail effectif journalier est de 11h00.
-
-12
-13
-
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-Modifié par le règlement du 09.12.2020 entré en vigueur le 01.01.2021
-
-25
-
-6 Une directive du service en charge des ressources humaines définit les modalités de gestion du
-
-temps de travail.
-
-Art. 118d
-
-Place de télétravail et matériel 12, 13
-
-1 Le collaborateur met à disposition un espace de travail qui, par sa dimension et son aménagement,
-
-répond aux exigences de sécurité et d'ergonomie et lui permet de travailler de manière efficace.
-2 Le télétravail ne donne droit à aucune indemnité et à aucun remboursement de frais.
-
-3 Une directive du service en charge des ressources humaines détermine les ressources techniques et
-
-le matériel mis à disposition par l'employeur.
-
-Art. 118e
-
-Confidentialité, sécurité et protection des données 12, 13
-
-1 Le collaborateur en télétravail accorde une attention particulière au respect du secret de fonction et à
-
-la confidentialité des données traitées.
-
-2 Il est responsable de la sécurité des données au lieu de télétravail. Il s'assure en particulier que les
-
-fichiers informatiques et les documents sont protégés contre les accès non autorisés et les vols.
-
-3 La destruction de documents confidentiels et de ceux contenant des données personnelles s'effectue
-
-exclusivement au lieu de travail ordinaire.
-
-4 Le télétravail depuis un lieu public est interdit.
-
-Section III
-Art. 119
-
-Heures supplémentaires, heures de nuit et jours fériés
-Heures supplémentaires
-
-a) Définition (Lpers, art. 48)
-
-1 Sont considérées comme heures supplémentaires, le temps de travail ordonné par l'autorité
-
-d'engagement qui dépasse la durée ordinaire journalière ou hebdomadaire, pour autant que le
-collaborateur ne présente pas un solde négatif par rapport à la durée prévue à l'article 115.
-2 L'autorité d'engagement ordonne, à l'avance et sous forme écrite, les heures supplémentaires à
-
-effectuer.
-
-Art. 120
-
-b) Limite annuelle (Lpers, art. 48)
-
-1 Les heures supplémentaires ne dépassent pas 140 par année civile.
-2 Elles sont compensées en temps. Dans des cas exceptionnels, elles sont payées conformément à un
-
-tarif fixé par le Conseil d'Etat.
-
-12
-13
-
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-Modifié par le règlement du 09.12.2020 entré en vigueur le 01.01.2021
-
-26
-
-Art. 121
-
-c) Personnes non concernées (Lpers, art. 48)
-
-1 La notion des heures supplémentaires ne s'applique pas aux fonctions de chef de service et
-
-dirigeantes, dont l'engagement relève du Conseil d'Etat, conformément à l'article 18, alinéa 1 Lpers [A] ,
-qui disposent librement d'un crédit-temps de cinq jours.
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-Art. 122
-
-Heures de nuit (Lpers, art. 48 al. 3)
-
-1 Les heures de nuit, savoir celles comprises entre vingt et six heures, sont compensées en temps, avec
-
-une majoration de 20%.
-
-Art. 123
-
-Jours fériés (Lpers, art. 48, al. 3)
-
-1 Sont jours fériés : les dimanches, les 1er et 2 janvier, le Vendredi-Saint, le lundi de Pâques,
-
-l'Ascension, le lundi de Pentecôte, le 1er août, le lundi du Jeûne et Noël.
-
-2 A ces jours fériés s'ajoute un jour de congé supplémentaire qui est en principe fixé au 26 décembre,
-
-mais que le SPEV peut déplacer à une autre date selon les particularités du calendrier.
-
-Section IV
-Art. 124
-
-Devoirs du collaborateur
-Devoir de fidélité et de discrétion (Lpers, art. 50)
-
-1 Agit conformément aux intérêts de l'Etat, le collaborateur qui respecte ses devoirs de fidélité et de
-
-discrétion. Il s'abstient de tout acte qui pourrait causer à l'Etat une perte ou un dommage.
-2 En tout temps, le collaborateur doit se montrer digne de la confiance placée en lui.
-
-Art. 125
-
-Utilisation du matériel
-
-1 Les collaborateurs utilisent le matériel confié à des fins professionnelles conformément aux
-
-directives émises.
-
-2 Les éventuelles exceptions font l'objet de directives qui peuvent prévoir des conditions ou des
-
-charges d'utilisation.
-
-Art. 126
-
-Uniforme ou vêtement de service (Lpers, art. 50)
-
-1 Le Conseil d'Etat détermine les catégories de collaborateurs qui doivent porter un uniforme ou un
-
-vêtement de service et les conditions dans lesquelles il est remis.
-2 Cette obligation est mentionnée dans le contrat.
-
-27
-
-Section V
-Art. 127
-
-Activités accessoires
-Conditions de l'autorisation (Lpers, art. 51)
-
-1 Lorsqu'une activité accessoire est exercée partiellement ou complètement sur l'horaire de travail,
-
-l'autorité d'engagement peut subordonner l'autorisation à la condition que tout ou partie du gain réalisé
-par l'activité accessoire soit versé à l'Etat.
-
-Section VI
-Art. 128
-
-Charges publiques
-Charges publiques
-
-a) Autorisations nécessaires (Lpers, art. 51 al. 3)
-
-1 Avant d'accepter une charge publique non obligatoire à teneur de la législation fédérale ou cantonale,
-
-les collaborateurs sollicitent une autorisation auprès de l'autorité d'engagement.
-
-2 Le collaborateur demande l'autorisation d'exercer une charge publique fédérale, un mandat de député
-
-au Grand Conseil ou de conseiller municipal, par écrit, auprès de l'autorité d'engagement vingt jours au
-moins avant l'acceptation de la candidature, avec indication du délai imparti au requérant pour
-accepter. Dans les autres cas, elle doit l'être dix jours au moins avant l'acceptation de la charge
-publique.
-
-Art. 129
-
-b) Exceptions
-
-1 L'autorisation d'exercer une charge publique n'est pas nécessaire lorsque la charge est conférée par
-
-le Conseil d'Etat ou l'autorité d'engagement.
-
-2 Les collaborateurs au sens de l'article 2, alinéa 2 Lpers [A] sont d'emblée autorisés à exercer une
-
-charge publique sauf s'il s'agit d'une charge judiciaire.
-
-3 Le Conseil d'Etat peut étendre cette autorisation, par décision générale, à d'autres catégories de
-
-collaborateurs pour des charges publiques déterminées.
-
-4 Les collaborateurs engagés par le Conseil d'Etat ne peuvent exercer un mandat de député au Grand
-
-Conseil. Cette restriction peut être étendue par décision particulière à d'autres collaborateurs dont
-l'activité serait incompatible avec l'exercice de cette charge.
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-Art. 130
-
-c) Conséquences
-
-1 L'exercice d'une charge publique ne peut justifier une réduction de salaire, la suppression des jours de
-
-congé ou une diminution de vacances que s'il en résulte au total une absence de plus de quinze jours
-par an. Le collaborateur n'a pas droit au remplacement des jours de vacances ou de congé qu'il
-consacre à sa charge publique.
-
-Art. 131
-
-d) Refus de l'autorisation
-
-1 Le refus de l'autorisation est communiqué par écrit au collaborateur avec indication des motifs.
-
-28
-
-2 Le collaborateur appelé ou élu à une charge publique, qu'il accepte alors que l'autorisation a été
-
-refusée, est réputé démissionnaire.
-
-3 Sauf accord des parties, le contrat prend fin dans les délais prévus à l'article 59 Lpers [A] . Le préavis
-
-commence à courir dès la date de l'élection ou de l'acceptation de la charge. Dans tous les cas, le
-contrat prend fin au plus tard au moment où le collaborateur exerce la charge publique.
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-Section VII
-Art. 132
-
-Grève
-
-Grève
-
-a) Annonce (Lpers, art. 52)
-
-1 Les collaborateurs en grève s'annoncent à leur supérieur direct ou au chef de service, le cas échéant
-
-dans un délai de 48 heures après la fin de la grève.
-
-2 Les services et entités décentralisées établissent, sous la responsabilité du chef de service, une liste
-
-complète des personnes en grève et la durée de l'arrêt de travail. Ils l'adressent sans délai au chef du
-département et au SPEV.
-
-3 Les collaborateurs qui ne s'annoncent pas et qui sont absents sans motifs violent leurs devoirs (art.
-
-59 Lpers [A] ).
-
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-Art. 133
-
-b) Conséquences (Lpers, art. 52)
-
-1 Durant la grève au sens de l'article 52 de la Lpers [A] les relations de travail entre l'Etat et les
-
-collaborateurs concernés sont suspendues.
-
-2 Le salaire, calculé en fonction de la durée de la grève et au prorata du taux d'activité, n'est en principe
-
-pas versé.
-
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-Art. 134
-
-c) Service minimum
-
-1 Après consultation des syndicats faîtiers et des associations faîtières du personnel le Conseil d'Etat
-
-arrête les secteurs d'activités soumis à un service minimum. Les collaborateurs s'organisent, sous la
-responsabilité du chef de service, pour assurer le service minimum.
-2 En cas de désaccord, le chef de service désigne les collaborateurs chargés d'assurer le service
-
-minimum.
-
-29
-
-Chapitre VI
-Art. 135
-
-Fin des rapports de travail
-
-Avertissement
-
-a) Principe (Lpers, art. 59 al. 3)
-
-1 Avant de résilier le contrat, l'autorité d'engagement avertit le collaborateur, sous réserve des
-
-situations qui justifient une résiliation avec effet immédiat pour de justes motifs (art. 61 Lpers [A] ).
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-Art. 136
-
-b) Forme et procédure
-
-1 L'autorité d'engagement communique par écrit au collaborateur les faits qui lui sont reprochés.
-2 Le collaborateur dispose d'un délai de vingt jours pour se déterminer par écrit ou solliciter un
-
-entretien.
-
-Art. 137
-
-c) Contenu de l'avertissement
-
-1 L'avertissement peut contenir une menace de résiliation du contrat (art. 59 Lpers [A] ) ou de renvoi
-
-avec effet immédiat (art. 61 Lpers).
-
-2 Il peut prévoir une délai d'épreuve qui ne dépasse pas deux ans.
-
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-Art. 138
-
-d) Assistance
-
-1 Tout au long de la procédure, le collaborateur peut être assisté.
-
-Art. 139
-
-e) Contestation
-
-1 L'avertissement peut être contesté auprès du Tribunal de prud'hommes de l'Administration cantonale.
-
-Art. 140
-
-e) Suppression
-
-1 L'avertissement est détruit après cinq ans à compter de sa date, à moins que le collaborateur ait fait
-
-l'objet d'un nouvel avertissement.
-
-Art. 141
-
-g) Cas particulier
-
-1 Le Conseil d'Etat peut prévoir une procédure particulière pour les fonctions dont l'engagement relève
-
-de sa compétence.
-
-Art. 142
-
-Enquête administrative
-
-1 Avant ou pendant une procédure d'avertissement, l'autorité d'engagement peut ordonner l'ouverture
-
-d'une enquête administrative.
-
-30
-
-2 L'enquête est ordonnée notamment lorsque l'autorité d'engagement s'estime insuffisamment
-
-renseignée sur la situation d'un collaborateur, ou lorsque des faits sont peu clairs ou contestés par le
-collaborateur.
-3 L'autorité d'engagement établit le mandat et fixe sa durée prévisible qui, en principe, ne dépasse pas
-
-trois mois.
-
-4 L'enquête est confiée à une personne externe à l'administration, à un magistrat ou à un collaborateur.
-5 Lorsque l'enquête est nommément dirigée contre un ou plusieurs collaborateurs, ceux-ci sont
-
-informés de son ouverture. Ils sont entendus et peuvent se faire assister.
-
-6 Pour mener le mandat qui lui a été confié, l'enquêteur décide des mesures d'instruction. Il a accès à
-
-toutes pièces nécessaires à la conduite de son mandat.
-
-7 L'ensemble des pièces constituées et le rapport définitif sont adressés à l'autorité d'engagement qui
-
-les transmet au collaborateur pour consultation. Ce dernier dispose d'un délai de dix jours pour se
-déterminer.
-
-Art. 143
-
-Forme de la résiliation (Lpers, art. 58, 59 et 61)
-
-1 La résiliation du contrat est signifiée en la forme écrite.
-
-Art. 144
-
-Libération de l'obligation de travailler (Lpers, art. 59)
-
-1 En cas de résiliation du contrat au sens de l'article 59 Lpers [A] , l'autorité d'engagement peut libérer le
-
-collaborateur de l'obligation de venir travailler, notamment lorsque l'exercice de l'activité jusqu'à la fin
-du contrat n'est pas opportune.
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-Art. 145
-
-Convention de départ (Lpers, art. 59)
-
-1 L'autorité d'engagement et le collaborateur peuvent convenir d'une fin des rapports de travail. Dans ce
-
-cas, ils passent une convention qui prévoit les modalités de départ.
-
-Chapitre VII
-Art. 146
-
-Dispositions transitoires et finales
-
-Contrat (Lpers, art. 64)
-
-1 Les collaborateurs de l'Etat nommés ou non nommés, reçoivent leur contrat dans un délai de six mois
-
-dès l'entrée en vigueur du présent règlement.
-
-2 Les collaborateurs soumis à la législation scolaire reçoivent leur contrat dans un délai de six mois dès
-
-l'entrée en vigueur des adaptations de la législation scolaire à la Lpers [A] .
-
-3 Le contrat est signé par l'autorité d'engagement. Il est également signé par le collaborateur. Il est
-
-réputé accepté par le collaborateur s'il n'est pas signé dans un délai que fixera le SPEV.
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-31
-
-Art. 147
-
-…1
-
-Art. 148
-
-…1
-
-Art. 149
-
-…1
-
-Art. 150
-
-…1
-
-Art. 151
-
-Décisions prises avant le 1er janvier 2003
-
-1 Les décisions prises en application de loi du 9 juin 1947 sur le statut général des fonctions publiques
-
-cantonales [I] et de ses dispositions d'application, qui sont entrées en force avant le 31 décembre 2002,
-sont exécutées conformément aux normes de cette loi même si elles déploient leurs effets après le 1er
-janvier 2003.
-2 Les décisions prises avant le 1er janvier 2003, qui prennent effet après le 1er janvier 2003, le sont
-
-valablement par les autorités compétentes en vertu de la législation en vigueur avant le 31 décembre
-2002.
-[I] Actuellement loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-Art. 152
-
-Dispositions transitoires
-
-a) Indemnités pour ancienneté
-
-1 La décision du Conseil d'Etat du 20 janvier 1988 relative à la gratification pour l'ancienneté de service
-
-est maintenue.
-
-Art. 153
-
-b) Paiement du salaire en cas d'incapacité de travail
-
-1 Pour les collaborateurs engagés par contrat de durée indéterminée avant l'entrée en vigueur du
-
-présent règlement et qui sont en incapacité de travail au 31 décembre 2002, la durée du paiement du
-salaire est prolongée à concurrence de la durée prévue par l'article 58, lettre b.
-
-Art. 154
-
-c) Congé parental
-
-1 La durée de l'activité prévue à l'article 80, lettre c commence à courir depuis l'entrée en fonction du
-
-collaborateur à l'Etat.
-
-Art. 155
-
-Auxiliaires (Lpers, art. 2) 3
-
-1 L'auxiliaire est une personne engagée pour une activité irrégulière, et momentanée sauf accord
-
-différent entre les parties. Il n'occupe pas un poste.
-
-1
-3
-
-Modifié par le règlement du 25.09.2003 entré en vigueur le 01.10.2003
-Modifié par le règlement du 29.06.2005 entré en vigueur le 01.07.2005
-
-32
-
-2 Le contrat du personnel auxiliaire est soumis au CO [C] , sous réserve des dispositions relatives aux
-
-vacances, aux allocations familiales, à l'assurance accidents, à la maladie et aux jours fériés, pour
-lesquelles les dispositions du présent règlement sont applicables. Les auxiliaires bénéficient des
-prestations applicables aux collaborateurs engagés par contrat de durée déterminée s'agissant de la
-durée du paiement du salaire en cas d'incapacité de travail (art. 58, al. 1, lit. c). Les collaboratrices
-bénéficient des allocations de maternité conformément aux dispositions de la loi fédérale sur les
-allocations pour perte de gains et de maternité [G] .
-3 Le salaire est fixé par l'autorité d'engagement sur préavis du SPEV. En principe, il ne dépasse pas le
-
-minimum de l'article 7 LPP [J] .
-
-4 Le contrat est passé en la forme écrite lorsque l'engagement est supérieur à trois mois.
-5 Une directive du Conseil d'Etat précise les autres conditions et modalités d'engagement du personnel
-
-auxiliaire.
-
-[C] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[G] Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de
-
-maternité (RS 834.1)
-[J] Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
-
-(RS 831.40)
-
-Art. 156
-
-Abrogation
-
-1 A l'exception des articles 34 à 36 l'arrêté du 22 décembre 1950 d'application de la loi
-
-de 9 juin 1947 sur le statut général des fonctions publiques cantonales est abrogé [K] .
-2 L'arrêté du 24 janvier 2000 relatif aux conflits collectifs et à leurs conséquences est abrogé.
-
-[K] Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de
-
-Vaud (BLV 172.320.1)
-
-Art. 157
-
-Entrée en vigueur
-
-1 Le Département des finances[B] est chargé de l'exécution du présent règlement qui entre en vigueur
-
-le 1er janvier 2003, à l'exception des articles 39, alinéa 1 et 52, alinéa 1, dont l'entrée en vigueur sera
-fixée par le Conseil d'Etat ultérieurement.
-
-33
+[^1]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Code des obligations du 30 mars 1911, RS 220
+[^4]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+[^5]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
+[^6]: Historique: Modif. 9 du 02.12.2015 (Introduction Art. 35a; entrée en vigueur au 01.09.2016) / Modif. 10 du 16.11.2016 (Introduction Art. 35a; entrée en vigueur au 01.01.2017)
+[^7]: Historique: Modif. 6 du 28.11.2008 (Abrogation Art. 40; entrée en vigueur au 01.12.2008)
+[^8]: Historique: Modif. 6 du 28.11.2008 (Abrogation Art. 41; entrée en vigueur au 01.12.2008)
+[^9]: Historique: Modif. 7 du 17.03.2010 (Abrogation Al. 1 b; entrée en vigueur au 01.04.2010)
+[^10]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 44; entrée en vigueur au 01.07.2004)
+[^11]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 45; entrée en vigueur au 01.07.2004)
+[^12]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 46; entrée en vigueur au 01.07.2004)
+[^13]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 47; entrée en vigueur au 01.07.2004)
+[^14]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 48; entrée en vigueur au 01.07.2004)
+[^15]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 49; entrée en vigueur au 01.07.2004)
+[^16]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 50; entrée en vigueur au 01.07.2004)
+[^17]: Historique: Modif. 2 du 07.07.2004 (Abrogation Art. 51; entrée en vigueur au 01.07.2004)
+[^18]: Historique: Modif. 7 du 17.03.2010 (Abrogation Al. 1; entrée en vigueur au 01.04.2010; Modification Al. t; entrée en vigueur au 01.04.2010)
+[^19]: Historique: Modif. 7 du 17.03.2010 (Abrogation Art. 55; entrée en vigueur au 01.04.2010)
+[^20]: Historique: Modif. 4 du 13.12.2006 (Modification Al. 1-2; entrée en vigueur au 01.01.2007) / Modif. 5 du 20.02.2008 (Modification Al. 2 a; entrée en vigueur au 01.01.2008) / Modif. 8 du 17.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015; Abrogation Al. 3; entrée en vigueur au 01.01.2015)
+[^21]: Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille ( BLV 836.01)
+[^22]: Historique: Modif. 9 du 02.12.2015 (Modification Al. 2; entrée en vigueur au 01.09.2016) / Modif. 10 du 16.11.2016 (Modification Al. 2; entrée en vigueur au 01.01.2017)
+[^23]: Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de maternité (RS 834.1)
+[^24]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 1; entrée en vigueur au 01.07.2005) / Modif. 11 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018)
+[^25]: Historique: Modif. 3 du 29.06.2005 (Modification Art. 67; entrée en vigueur au 01.07.2005) / Modif. 11 du 18.04.2018 (Abrogation Art. 67; entrée en vigueur au 01.05.2018)
+[^26]: Historique: Modif. 3 du 29.06.2005 (Modification Art. 68; entrée en vigueur au 01.07.2005)
+[^27]: Historique: Modif. 3 du 29.06.2005 (Abrogation Art. 69; entrée en vigueur au 01.07.2005)
+[^28]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 1; entrée en vigueur au 01.07.2005) / Modif. 11 du 18.04.2018 (Abrogation Art. 70; entrée en vigueur au 01.05.2018)
+[^29]: Historique: Modif. 3 du 29.06.2005 (Abrogation Art. 71; entrée en vigueur au 01.07.2005)
+[^30]: Historique: Modif. 14 du 09.12.2020 (Modification Al. 2; entrée en vigueur au 01.02.2021; Introduction Al. 3-4; entrée en vigueur au 01.02.2021)
+[^31]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005) / Modif. 14 du 09.12.2020 (Abrogation Al. 3; entrée en vigueur au 01.02.2021)
+[^32]: Historique: Modif. 4 du 13.12.2006 (Modification Al. 1 tt 1-2; entrée en vigueur au 01.01.2007)
+[^33]: Loi fédérale du 13.03.1964 sur le travail dans l’industrie, l’artisanat et le commerce (RS 822.11)
+[^34]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118a; entrée en vigueur au 01.08.2018)
+[^35]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118b; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Modification Al. 2-4; entrée en vigueur au 01.01.2021)
+[^36]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118c; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Al. 5-6; entrée en vigueur au 01.01.2021)
+[^37]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118d; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 3; entrée en vigueur au 01.01.2021)
+[^38]: Historique: Modif. 12 du 04.07.2018 (Introduction Art. 118e; entrée en vigueur au 01.08.2018) / Modif. 13 du 09.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-4; entrée en vigueur au 01.01.2021)
+[^39]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 147; entrée en vigueur au 01.10.2003)
+[^40]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 148; entrée en vigueur au 01.10.2003)
+[^41]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 149; entrée en vigueur au 01.10.2003)
+[^42]: Historique: Modif. 1 du 25.09.2003 (Abrogation Art. 150; entrée en vigueur au 01.10.2003)
+[^43]: Historique: Modif. 3 du 29.06.2005 (Modification Al. 2; entrée en vigueur au 01.07.2005)
+[^44]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
+[^45]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^46]: RS section 412.1
+[^47]: Loi du 09.06.2009 sur la formation professionnelle ( BLV 413.01)
+[^48]: BLV 413
+[^49]: Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de Vaud (BLV 172.320.1)
