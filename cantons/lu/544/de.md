@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190115/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/195146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gebühren an kantonalen Schulen, privaten
 Berufsfachschulen und den Hochschulen des
 Kantons Luzern
 (Schulgeldverordnung)
-vom 3. März 2015 (Stand 1. September 2020)
+vom 3. März 2015 (Stand 1. Februar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, auf die
@@ -168,6 +168,10 @@ der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag
 der Vereinbarungskantone entspricht.
 3bis
 Bei Abbruch des Studiums oder des Vorbereitungskurses bis vier Wochen nach Semesterbeginn wird maximal die Hälfte der regulären Schul- und Studiengelder erhoben. *
+3ter
+
+Die Gebühren für Angebote zur Kompensation des obligatorischen Sprachaufenthaltes betragen maximal 450 Franken pro Woche und werden von der Prorektorin oder vom
+Prorektor Ausbildung festgelegt. *
 4
 
 Von den Hörerinnen und Hörern wird pro Semesterwochenstunde eine Gebühr von 150
@@ -193,17 +197,17 @@ Schulgelder pro Schuljahr:
 1.
 Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton, nach erfülltem 9. Schuljahr
 Fr. 465.–
-2.
-Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr
-auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
-3. * …
-3.1. * …
 1
 
 4
 
 Nr. 544
+2.
 
+Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr
+auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
+3. * …
+3.1. * …
 3.2. * …
 3.3. * …
 4. * …
@@ -260,16 +264,19 @@ Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
 Fr. 465.–
 b.
 Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
-c. * …
-d. * …
-e.
-Vorbereitungskurs auf die Aufnahmeprüfung Berufsmaturität Fachklasse Grafik
-Fr. 150.–
 
 Nr. 544
 
 5
 
+c. *
+d. *
+e.
+
+…
+…
+Vorbereitungskurs auf die Aufnahmeprüfung Berufsmaturität Fachklasse Grafik
+Fr. 150.–
 f. * Grundlagenkurs Grafik
 Fr. 580.–
 3
@@ -328,17 +335,17 @@ a. * Vorbereitungskurse für die Aufnahmeprüfung: Die Gebühren werden je nach 
 1. * …
 2. * …
 2.1. * …
-2.2. * …
-b. * Aufnahmeprüfung
-Fr. 70.–
-1. * …
-2. * …
 1
 
 6
 
 Nr. 544
 
+2.2. * …
+Aufnahmeprüfung
+Fr. 70.–
+1. * …
+2. * …
 2.1. * …
 2.2. * …
 c. * Anmeldung und Repetition
@@ -366,6 +373,8 @@ b. * Kantone, welche der Berufsfachschulvereinbarung nicht beigetreten sind: Bei
 wie er von diesen beziehungsweise ihren Schulen in Rechnung gestellt wird, mindestens aber in der Höhe des anwendbaren Betrags der Berufsfachschulvereinbarung.
 4
 …*
+b. *
+
 5
 
 …*
@@ -395,14 +404,14 @@ der Schulleitung im Rahmen von 300 bis 45 000 Franken festgelegt, wobei weitgehe
 Kostendeckung zu erreichen ist.
 1
 
+Nr. 544
+
+7
+
 2
 
 Bei Angeboten zum Erwerb und zum Erhalt von Grundkompetenzen Erwachsener kann
 die Schulleitung zugunsten der Lernenden von der Mindestgebühr gemäss Absatz 1 abweichen. *
-
-Nr. 544
-
-7
 
 § 9
 
@@ -485,17 +494,18 @@ Fr. 250.–
 d.
 Berufsfachschulen: Nachholbildung, Modulprüfung ohne Unterrichtsbesuch
 Fr. 125.–
+1
+
+8
+
+Nr. 544
+
 e.
 alle übrigen Diplomprüfungen
 Fr. 250.–
 2
 Im Fall eines Rückzugs der Anmeldung nach Ablauf der Anmeldefrist wird die Gebühr
 nicht zurückbezahlt.
-1
-
-8
-
-Nr. 544
 
 § 11
 
@@ -547,19 +557,18 @@ Zweitsprache) können die Schulleitungen ein Kursgeld oder eine Einschreibegebü
 höchstens 270 Franken erheben. *
 1
 
-§ 14a *
-
 8
 9
 
 SRL Nr. 502
 SRL Nr. 432
 
-…
-
 Nr. 544
 
+§ 14a *
+
 9
+…
 
 § 15
 
@@ -603,6 +612,10 @@ Aufnahmebestätigung und Abmeldung
 Die Schul- und Studiengelder werden auch geschuldet, wenn eine Abmeldung nicht innert 30 Tagen seit Erhalt der schriftlichen Aufnahmebestätigung der Schule erfolgt. *
 1
 
+10
+
+Nr. 544
+
 § 20
 
 Erlass und Teilzahlung
@@ -614,16 +627,16 @@ ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Werde
 Sozialhilfe, Stipendien oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden. *
 1
 
-10
-
-Nr. 544
-
 § 21
 
 Gaststudierende
 Für Gaststudierende im Rahmen nationaler oder internationaler Mobilitätsprogramme
 gelten die Studiengeldregelungen der entsprechenden Abkommen.
 1
+
+Nr. 544
+
+11
 
 § 22
 
@@ -656,9 +669,9 @@ Die Verordnung tritt am 1. Juli 2015 in Kraft. Sie ist zu veröffentlichen.
 
 G 2007 517 (SRL Nr. 544)
 
-Nr. 544
+12
 
-11
+Nr. 544
 
 Änderungstabelle - nach Paragraf
 Element
@@ -668,6 +681,7 @@ Erlass
 § 2 Abs. 3, a.bis
 § 2 Abs. 3, c.bis
 § 2 Abs. 3bis
+§ 2 Abs. 3ter
 § 3 Abs. 1, b., 3.
 § 3 Abs. 1, b., 3.1.
 § 3 Abs. 1, b., 3.1.
@@ -721,7 +735,6 @@ Erlass
 § 6 Abs. 4
 § 6 Abs. 5
 § 6 Abs. 6
-§ 8 Abs. 2
 
 Beschlussdatum
 03.03.2015
@@ -730,6 +743,7 @@ Beschlussdatum
 12.05.2015
 31.05.2016
 13.03.2018
+22.01.2021
 10.03.2020
 16.06.2017
 10.03.2020
@@ -783,7 +797,6 @@ Beschlussdatum
 31.05.2016
 31.05.2016
 31.05.2016
-25.08.2020
 
 Inkrafttreten
 01.07.2015
@@ -792,6 +805,7 @@ Inkrafttreten
 01.08.2015
 01.08.2016
 01.08.2018
+01.02.2021
 01.08.2020
 01.08.2017
 01.08.2020
@@ -845,12 +859,12 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
-01.09.2020
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -907,7 +921,6 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
-eingefügt
 
 Fundstelle G
 G 2015 94
@@ -916,6 +929,7 @@ G 2017-067
 G 2015 204
 G 2016 90
 G 2018-021
+G 2021-011
 G 2020-017
 G 2017-067
 G 2020-017
@@ -969,10 +983,10 @@ G 2016 90
 G 2016 90
 G 2016 90
 G 2016 90
-G 2020-069
 
-12
+Nr. 544
 Element
+§ 8 Abs. 2
 § 10 Abs. 1, a., 3.bis
 § 10 Abs. 1, c.bis
 § 11 Abs. 1, b.
@@ -986,8 +1000,9 @@ Element
 § 20 Abs. 1
 § 22a
 
-Nr. 544
+13
 Beschlussdatum
+25.08.2020
 07.04.2020
 13.03.2018
 13.03.2018
@@ -1002,6 +1017,7 @@ Beschlussdatum
 19.09.2017
 
 Inkrafttreten
+01.09.2020
 01.08.2020
 01.08.2018
 01.08.2018
@@ -1018,6 +1034,7 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1030,6 +1047,7 @@ geändert
 eingefügt
 
 Fundstelle G
+G 2020-069
 G 2020-030
 G 2018-021
 G 2018-021
@@ -1043,9 +1061,9 @@ G 2018-021
 G 2020-017
 G 2017-095
 
-Nr. 544
+14
 
-13
+Nr. 544
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1358,7 +1376,7 @@ G 2020-017
 G 2020-017
 G 2020-017
 
-14
+Nr. 544
 Beschlussdatum
 10.03.2020
 10.03.2020
@@ -1372,8 +1390,9 @@ Beschlussdatum
 10.03.2020
 07.04.2020
 25.08.2020
+22.01.2021
 
-Nr. 544
+15
 Inkrafttreten
 01.08.2020
 01.08.2020
@@ -1387,6 +1406,7 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.09.2020
+01.02.2021
 
 Element
 § 3 Abs. 1, b., 4.
@@ -1401,6 +1421,7 @@ Element
 § 20 Abs. 1
 § 10 Abs. 1, a., 3.bis
 § 8 Abs. 2
+§ 2 Abs. 3ter
 
 Änderung
 aufgehoben
@@ -1413,6 +1434,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -1429,3 +1451,4 @@ G 2020-017
 G 2020-017
 G 2020-030
 G 2020-069
+G 2021-011
