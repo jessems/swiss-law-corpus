@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/801"
 title: "Federal Act of 15 June 2018 on Financial Institutions (Financial Institutions Act, FinIA)"
 short: "FinIA"
 lang: "en"
-version: "2020-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20200218/en/xml/fedlex-data-admin-ch-eli-cc-2018-801-20200218-en-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20210201/en/xml/fedlex-data-admin-ch-eli-cc-2018-801-20210201-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Financial Institutions
 
 (Financial Institutions Act, FinIA)
 
-of 15 June 2018 (Status as of 18 February 2020)
+of 15 June 2018 (Status as of 1 February 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -172,11 +172,9 @@ A financial institution must notify FINMA before:
 - a. establishing, acquiring or closing a foreign subsidiary, branch or representation;
 - b. acquiring or surrendering a qualified participation in a foreign company.
 
-###### Art. 16 Ombudsman's office
+###### Art. 16[^11] Ombudsman
 
-<sup>1</sup> Financial institutions must affiliate to an ombudsman's office at the latest on assuming their activity.
-
-<sup>2</sup> The provisions of Title 5 of the Financial Services Act of 15 June 2018[^11] (FinSA) on ombudsman's offices apply by analogy.
+Financial institutions that provide financial services under Article 3 letter c of the Financial Services Act of 15 June 2018[^12] (FinSA) must affiliate to an ombudsman as stipulated in the provisions of Title 5 of the FinSA at the latest on assuming their activity.
 
 # Chapter 2 Financial Institutions
 
@@ -184,9 +182,9 @@ A financial institution must notify FINMA before:
 
 ###### Art. 17 Definitions
 
-<sup>1</sup> A portfolio manager is a person mandated to manage assets on a commercial basis in the name of and on behalf of clients within the meaning of Article 3 letter c items 1 to 4 FinSA[^12].
+<sup>1</sup> A portfolio manager is a person mandated to manage assets on a commercial basis in the name of and on behalf of clients within the meaning of Article 3 letter c items 1 to 4 FinSA[^13].
 
-<sup>2</sup> A trustee is a person who on a commercial basis manages or holds a separate fund for the benefit of the beneficiaries or for a specified purpose based on the instrument creating a trust within the meaning of the Hague Convention of 1 July 1985[^13] on the Law Applicable to Trusts and on their Recognition.
+<sup>2</sup> A trustee is a person who on a commercial basis manages or holds a separate fund for the benefit of the beneficiaries or for a specified purpose based on the instrument creating a trust within the meaning of the Hague Convention of 1 July 1985[^14] on the Law Applicable to Trusts and on their Recognition.
 
 ###### Art. 18 Legal form
 
@@ -242,7 +240,7 @@ Portfolio managers and trustees may also provide the following services in parti
 
 <sup>1</sup> Portfolio managers and trustees must have sufficient own funds.
 
-<sup>2</sup> Own funds must at all times amount to at least one quarter of the fixed assets reported in the most recent annual financial statement and no more than CHF 10 million.
+<sup>2</sup> Own funds must at all times amount to at least one quarter of the fixed costs reported in the most recent annual financial statement and no more than CHF 10 million.
 
 ## Section 2 Managers of Collective Assets
 
@@ -260,7 +258,7 @@ A manager of collective assets is a person who manages assets on a commercial ba
 Portfolio managers within the meaning of Article 17 paragraph 1 are:
 
 - a.
-  Managers of collective assets in accordance with paragraph 1 letter a whose investors are qualified within the meaning of Article 10 paragraph 3 or 3<sup>ter</sup> of the Collective Investment Schemes Act of 23 June 2006[^14] and fulfil one of the following conditions:
+  Managers of collective assets in accordance with paragraph 1 letter a whose investors are qualified within the meaning of Article 10 paragraph 3 or 3<sup>ter</sup> of the Collective Investment Schemes Act of 23 June 2006[^15] and fulfil one of the following conditions:
   - 1. The assets of collective investment schemes under their management, including the assets acquired through the use of leveraged finance, amount in total to no more than CHF 100 million.
   - 2. The assets of collective investment schemes under their management do not exceed CHF 500 million in total and do not include leveraged financial instruments. The collective investment schemes give no right to redemption in the first five years after making the first investment.
 - b. Managers of collective assets in accordance with paragraph 1 letter b who manage the assets of occupational pension schemes totalling no more than CHF 100 million and in the mandatory segment manage no more than 20% of the assets of an individual occupational pension scheme.
@@ -370,7 +368,7 @@ The fund management company is entitled to:
 
 <sup>3</sup> Prior to approval by FINMA, the outgoing fund management company shall publish the proposed transfer in the publication media.
 
-<sup>4</sup> The investors must be informed in these publications of their right to lodge objections with FINMA within 30 days of publication. The procedure is based on the Administrative Procedure Act of 20 December 1968[^15].
+<sup>4</sup> The investors must be informed in these publications of their right to lodge objections with FINMA within 30 days of publication. The procedure is based on the Administrative Procedure Act of 20 December 1968[^16].
 
 <sup>5</sup> FINMA shall approve the change of fund management company if the legal requirements are met and the continuation of the investment fund is in the interest of the investors.
 
@@ -401,7 +399,7 @@ A securities firm that has its registered office in Switzerland must have the le
 
 ###### Art. 43 Foreign-controlled securities firms
 
-The provisions of the BankA[^16] on foreign-controlled banks apply by analogy.
+The provisions of the BankA[^17] on foreign-controlled banks apply by analogy.
 
 ###### Art. 44 Tasks
 
@@ -440,11 +438,11 @@ In particular, the securities firm may:
 
 ###### Art. 47 Additional capital
 
-The provisions of the BankA[^17] on additional capital apply by analogy.
+The provisions of the BankA[^18] on additional capital apply by analogy.
 
 ###### Art. 48 Accounting
 
-The provisions of the BankA[^18] on accounting apply by analogy.
+The provisions of the BankA[^19] on accounting apply by analogy.
 
 ###### Art. 49 Group and conglomerate supervision
 
@@ -458,7 +456,7 @@ Two or more companies are deemed to be a financial group dominated by a securiti
 
 <sup>2</sup> A financial conglomerate dominated by a securities firm is a financial group as defined in paragraph 1 operating primarily in the field of securities trading and comprising at least one insurance company of considerable economic significance.
 
-<sup>3</sup> The provisions of the BankA[^19] on financial groups and financial conglomerates apply by analogy.
+<sup>3</sup> The provisions of the BankA[^20] on financial groups and financial conglomerates apply by analogy.
 
 ###### Art. 50 Record-keeping duty
 
@@ -470,7 +468,7 @@ The securities firm must keep a record of the orders and transactions it conduct
 
 <sup>2</sup> FINMA shall regulate which information is to be reported to whom and in what form.
 
-<sup>3</sup> Provided this is required for the purposes of the Act, the Federal Council may also impose the reporting duty in accordance with paragraph 1 on persons and companies that buy and sell securities on a commercial basis but without the involvement of a securities firm. Any such company must instruct an audit firm licensed by the Federal Audit Oversight Authority (FAOA) in accordance with Article 9*a* paragraph 1 of the Auditor Oversight Act of 16 December 2005[^20] (AOA) to audit compliance with this reporting duty and must inform FINMA.
+<sup>3</sup> Provided this is required for the purposes of the Act, the Federal Council may also impose the reporting duty in accordance with paragraph 1 on persons and companies that buy and sell securities on a commercial basis but without the involvement of a securities firm. Any such company must instruct an audit firm licensed by the Federal Audit Oversight Authority (FAOA) in accordance with Article 9*a* paragraph 1 of the Auditor Oversight Act of 16 December 2005[^21] (AOA) to audit compliance with this reporting duty and must inform FINMA.
 
 ## Section 5 Branches
 
@@ -555,7 +553,7 @@ The Federal Council may make provision for exempting representations of foreign 
 
 ###### Art. 61 Competence
 
-<sup>1</sup> Portfolio managers and trustees are supervised by FINMA in consultation with a supervisory organisation under FINMASA[^21], subject to consolidated supervision by FINMA in accordance with Articles 30 and 49 of the present Act or Article 1 paragraph 1 FINMASA.
+<sup>1</sup> Portfolio managers and trustees are supervised by FINMA in consultation with a supervisory organisation under FINMASA[^22], subject to consolidated supervision by FINMA in accordance with Articles 30 and 49 of the present Act or Article 1 paragraph 1 FINMASA.
 
 <sup>2</sup> Ongoing supervision of portfolio managers and trustees will be performed by FINMA-approved supervisory organisations.
 
@@ -565,7 +563,7 @@ The Federal Council may make provision for exempting representations of foreign 
 
 ###### Art. 62 Auditing of portfolio managers and trustees
 
-<sup>1</sup> Portfolio managers and trustees must appoint an audit firm in accordance with Article 43*k* paragraph 1 FINMASA[^22] to perform an annual audit, provided that this audit is not conducted by the respective supervisory organisation itself.
+<sup>1</sup> Portfolio managers and trustees must appoint an audit firm in accordance with Article 43*k* paragraph 1 FINMASA[^23] to perform an annual audit, provided that this audit is not conducted by the respective supervisory organisation itself.
 
 <sup>2</sup> The supervisory organisation may increase the audit frequency to a maximum of four years taking account of the activity of those supervised and the associated risks.
 
@@ -577,8 +575,8 @@ The Federal Council may make provision for exempting representations of foreign 
 
 The managers of collective assets, fund management companies, securities firms, financial groups and financial conglomerates must:
 
-- a. appoint an audit firm licensed by the FAOA under Article 9*a* paragraph 1 AOA[^23] to carry out an annual audit under Article 24 FINMASA[^24];
-- b. have their annual accounts, and if applicable their consolidated accounts, audited by an audit company subject to state oversight in accordance with the ordinary auditing principles set out in the Swiss Code of Obligations[^25] (CO).
+- a. appoint an audit firm licensed by the FAOA under Article 9*a* paragraph 1 AOA[^24] to carry out an annual audit under Article 24 FINMASA[^25];
+- b. have their annual accounts, and if applicable their consolidated accounts, audited by an audit company subject to state oversight in accordance with the ordinary auditing principles set out in the Swiss Code of Obligations[^26] (CO).
 
 <sup>2</sup> FINMA may establish an audit frequency of several years for the audit in accordance with paragraph 1 letter a taking account of the activity of those supervised and the associated risks.
 
@@ -590,7 +588,7 @@ The managers of collective assets, fund management companies, securities firms, 
 
 ###### Art. 64 Duty to provide information and to report in the case of delegation of significant functions
 
-<sup>1</sup> If a financial institution delegates significant functions to other persons, these shall be subject to the duty to provide information and to report in accordance with Article 29 FINMASA[^26].
+<sup>1</sup> If a financial institution delegates significant functions to other persons, these shall be subject to the duty to provide information and to report in accordance with Article 29 FINMASA[^27].
 
 <sup>2</sup> FINMA may conduct audits of these persons at any time.
 
@@ -608,7 +606,7 @@ In order to enforce Article 11 paragraphs 3 and 5, FINMA may suspend the voting 
 
 ###### Art. 67 Measures under insolvency law
 
-<sup>1</sup> The provisions of the BankA[^27] on measures in case of the risk of insolvency and bankruptcy apply by analogy to fund management companies and securities firms.
+<sup>1</sup> The provisions of the BankA[^28] on measures in case of the risk of insolvency and bankruptcy apply by analogy to fund management companies and securities firms.
 
 <sup>2</sup> The provisions of the BankA on the protection of deposits and dormant assets apply by analogy to securities firms.
 
@@ -618,7 +616,7 @@ In order to enforce Article 11 paragraphs 3 and 5, FINMA may suspend the voting 
 
 ###### Art. 68
 
-<sup>1</sup> The liability of the financial institutions and their bodies is based on the provisions of the CO[^28].
+<sup>1</sup> The liability of the financial institutions and their bodies is based on the provisions of the CO[^29].
 
 <sup>2</sup> Where a financial institution delegates performance of a task to a third party, it remains liable for any losses caused by the latter unless it proves that it took the due care required in that party's selection, instruction and monitoring. The Federal Council may set out the requirements for such monitoring.
 
@@ -672,17 +670,17 @@ The repeal and amendment of other legislative instruments are set out in the Ann
 
 ###### Art. 74 Transitional provisions
 
-<sup>1</sup> Financial institutions that already possess authorisation by virtue of a financial market act pursuant to Article 1 paragraph 1 FINMASA[^29] for the corresponding activity at the time of this Act coming into force are not required to obtain new authorisation. They must fulfil the requirements of this Act within one year of its coming into force.
+<sup>1</sup> Financial institutions that already possess authorisation by virtue of a financial market act pursuant to Article 1 paragraph 1 FINMASA[^30] for the corresponding activity at the time of this Act coming into force are not required to obtain new authorisation. They must fulfil the requirements of this Act within one year of its coming into force.
 
-<sup>2</sup> Financial institutions that under prior law are not subject to an authorisation requirement but are newly subject to an authorisation requirement at the time of this Act coming into force shall report to FINMA within six months of this Act coming into force. They must satisfy the requirements of this Act and submit an authorisation application within three years of the Act coming into force. They may continue to perform their activity until a decision has been made concerning authorisation, provided that they are affiliated to a self-regulatory organisation in accordance with Article 24 of the Anti-Money Laundering Act of 10 October 1997[^30] (AMLA) and are supervised by said organisation with regard to compliance with the corresponding duties.
+<sup>2</sup> Financial institutions that under prior law are not subject to an authorisation requirement but are newly subject to an authorisation requirement at the time of this Act coming into force shall report to FINMA within six months of this Act coming into force. They must satisfy the requirements of this Act and submit an authorisation application within three years of the Act coming into force. They may continue to perform their activity until a decision has been made concerning authorisation, provided that they are affiliated to a self-regulatory organisation in accordance with Article 24 of the Anti-Money Laundering Act of 10 October 1997[^31] (AMLA) and are supervised by said organisation with regard to compliance with the corresponding duties.
 
 <sup>3</sup> Portfolio managers and trustees that assume their activity within one year of this Act coming into force must report immediately to FINMA and after assuming their activity must satisfy authorisation conditions with the exception of Article 7 paragraph 2. No later than one year after FINMA has authorised a supervisory organisation in accordance with Article 43*a* FINMASA, they must affiliate to such an organisation and submit an application for authorisation. They may perform their activity until a decision has been made concerning authorisation, provided that they are affiliated to a self-regulatory organisation in accordance with Article 24 AMLA and are supervised by said organisation with regard to compliance with the corresponding duties.
 
 <sup>4</sup> In special cases, FINMA may extend the deadlines under paragraphs 1 and 2.
 
-###### Art. 74a[^31] Coordination with the Amendment of the Anti-Money Laundering Act within the context of the Gambling Act of 29 September 2017
+###### Art. 74a[^32] Coordination with the Amendment of the Anti-Money Laundering Act within the context of the Gambling Act of 29 September 2017
 
-...[^32]
+...[^33]
 
 ###### Art. 75 Referendum and commencement
 
@@ -690,21 +688,21 @@ The repeal and amendment of other legislative instruments are set out in the Ann
 
 <sup>2</sup> The Federal Council will determine the commencement date.
 
-<sup>3</sup> This Act shall only come into force with the FinSA[^33].
+<sup>3</sup> This Act shall only come into force with the FinSA[^34].
 
 <sup>4</sup>
 
 The Federal Council may implement the following provisions early:
 
-- a. Amendments to the Federal Act of 23 March 2001[^34] on Consumer Credit (annex No. 2);
-- b. Article 9*a* paragraph 4<sup>bis</sup> AOA[^35] (Annex No 3);
-- c. Articles 1*a*, 1*b*, 47 paragraph 1 letter a and 52*a* BankA[^36] (Annex No 14);
-- d. Article 2 paragraph 2 letter a AMLA[^37] (Annex No 15);
-- e. Articles 4, 5 and 15 paragraph 2 letter a FINMASA[^38] (Annex No 16).
+- a. Amendments to the Federal Act of 23 March 2001[^35] on Consumer Credit (annex No. 2);
+- b. Article 9*a* paragraph 4<sup>bis</sup> AOA[^36] (Annex No 3);
+- c. Articles 1*a*, 1*b*, 47 paragraph 1 letter a and 52*a* BankA[^37] (Annex No 14);
+- d. Article 2 paragraph 2 letter a AMLA[^38] (Annex No 15);
+- e. Articles 4, 5 and 15 paragraph 2 letter a FINMASA[^39] (Annex No 16).
 
 <sup>5</sup> Article 15 paragraph 2 letter a FINMASA shall apply until Article 15 paragraph 2 letter a<sup>bis</sup> FINMASA (Annex No 16) comes into force.
 
-Commencement date: 1 January 2020[^39]
+Commencement date: 1 January 2020[^40]
 
 Annex
 
@@ -714,13 +712,13 @@ Annex
 
 I
 
-The Stock Exchange Act of 24 March 1995[^40] is repealed
+The Stock Exchange Act of 24 March 1995[^41] is repealed
 
 II
 
 The legislative instruments below are amended as follows:
 
-...[^41]
+...[^42]
 
 [^1]: SR 101
 [^2]: BBl 2015 8901
@@ -732,34 +730,35 @@ The legislative instruments below are amended as follows:
 [^8]: SR 952.0
 [^9]: SR 956.1
 [^10]: SR 952.0
-[^11]: SR 950.1
+[^11]: Amended by No I 7 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
 [^12]: SR 950.1
-[^13]: SR 0.221.371
-[^14]: SR 951.31
-[^15]: SR 172.021
-[^16]: SR 952.0
+[^13]: SR 950.1
+[^14]: SR 0.221.371
+[^15]: SR 951.31
+[^16]: SR 172.021
 [^17]: SR 952.0
 [^18]: SR 952.0
 [^19]: SR 952.0
-[^20]: SR 221.302
-[^21]: SR 956.1
+[^20]: SR 952.0
+[^21]: SR 221.302
 [^22]: SR 956.1
-[^23]: SR 221.302
-[^24]: SR 956.1
-[^25]: SR 220
-[^26]: SR 956.1
-[^27]: SR 952.0
-[^28]: SR 220
-[^29]: SR 956.1
-[^30]: SR 955.0
-[^31]: Inserted by the correction made by the Federal Assembly Drafting Committee of 24 Sept. 2019 (AS 2019 5065).
-[^32]: The coordination provisions can be consulted under AS 2019 5065 and AS 2020 501. Correction by Federal Assembly Drafting Committee of 31 Jan. 2020, published on 18 Febr. 2020 (AS 2020 501).
-[^33]: SR 950.1
-[^34]: SR 221.214.1
-[^35]: SR 221.302
-[^36]: SR 952.0
-[^37]: SR 955.0
-[^38]: SR 956.1
-[^39]: O of 6 Nov. 2019 (AS 2019 4631).
-[^40]: [AS 1997 68 2044, 2005 5269 Annex No II 7, 2006 2197 Annex No 146, 2008 5207 Annex No 16, 2012 6679 Annex No 8, 2013 1103, 2014 4073 Annex No 6, 2015 1535 No I 3 5339 Annex No 11]
-[^41]: The amendments may be consulted under AS 2018 5247..
+[^23]: SR 956.1
+[^24]: SR 221.302
+[^25]: SR 956.1
+[^26]: SR 220
+[^27]: SR 956.1
+[^28]: SR 952.0
+[^29]: SR 220
+[^30]: SR 956.1
+[^31]: SR 955.0
+[^32]: Inserted by the correction made by the Federal Assembly Drafting Committee of 24 Sept. 2019 (AS 2019 5065).
+[^33]: The coordination provisions can be consulted under AS 2019 5065 and AS 2020 501. Correction by Federal Assembly Drafting Committee of 31 Jan. 2020, published on 18 Febr. 2020 (AS 2020 501).
+[^34]: SR 950.1
+[^35]: SR 221.214.1
+[^36]: SR 221.302
+[^37]: SR 952.0
+[^38]: SR 955.0
+[^39]: SR 956.1
+[^40]: O of 6 Nov. 2019 (AS 2019 4631).
+[^41]: [AS 1997 68 2044, 2005 5269 Annex No II 7, 2006 2197 Annex No 146, 2008 5207 Annex No 16, 2012 6679 Annex No 8, 2013 1103, 2014 4073 Annex No 6, 2015 1535 No I 3 5339 Annex No 11]
+[^42]: The amendments may be consulted under AS 2018 5247.

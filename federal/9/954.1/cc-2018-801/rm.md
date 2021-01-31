@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/801"
 title: "Lescha federala dals 15 da zercladur 2018 davart ils instituts da finanzas (Lescha davart ils instituts da finanzas, LIFin)"
 short: "LIFin"
 lang: "rm"
-version: "2020-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20200218/rm/xml/fedlex-data-admin-ch-eli-cc-2018-801-20200218-rm-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20210201/rm/xml/fedlex-data-admin-ch-eli-cc-2018-801-20210201-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart ils instituts da finanzas
 
 (Lescha davart ils instituts da finanzas, LIFin)
 
-dals 15 da zercladur 2018 (versiun dal 18 da favrer 2020)
+dals 15 da zercladur 2018 (versiun dal 1. da favrer 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -60,7 +60,7 @@ A questa lescha n’èn betg suttamess:
 - f. instituziuns da provediment ed ulteriuras instituziuns che servan tenor lur intent al provediment professiunal (instituziuns da provediment), fundaziuns da patruns (fonds da provediment da patruns), patruns che administreschan la facultad da lur instituziuns da provediment sco er federaziuns da patruns e federaziuns da lavurants che administreschan la facultad da las instituziuns da lur federaziun;
 - g. instituziuns da l’assicuranza sociala e cassas da cumpensaziun;
 - h. interpresas d’assicuranza en il senn da la Lescha dals 17 da december 2004[^5] davart la surveglianza da las assicuranzas;
-- i. instituziuns d’assicuranza da dretg public tenor l’artitgel 67 alinea 1 da la Lescha federala dals 25 da zercladur 1982[^6] davart la prevenziun professiunala per vegls, survivents ed invaliditad;
+- i. instituziuns d’assicuranza da dretg public tenor l’artitgel 67 alinea 1 da la Lescha federala dals 25 da zercladur 1982[^6] davart la provediment professiunal per vegls, survivents ed invaliditad;
 - j. bancas en il senn da la Lescha da bancas dals 8 da november 1934[^7] (LB).
 
 ###### Art. 3 Pratica d’ina activitad a titel professiunal
@@ -172,11 +172,9 @@ In institut da finanzas fa in’annunzia a la FINMA avant ch’el:
 - a. installescha, acquista u serra a l’exteriur ina filiala, ina succursala u ina represchentanza;
 - b. acquista u smetta ina participaziun qualifitgada vi d’ina societad estra.
 
-###### Art. 16 Servetsch da mediaziun
+###### Art. 16[^11] Servetsch da mediaziun
 
-<sup>1</sup> Instituts da finanzas ston – il pli tard cur ch’els cumenzan cun lur activitad – s’affiliar ad in servetsch da mediaziun.
-
-<sup>2</sup> Las disposiziuns dal 5. titel da la Lescha federala dals 15 da zercladur 2018[^11] davart ils servetschs finanziars (LSFin) che concernan ils servetschs da mediaziun valan tenor il senn.
+Instituts da finanzas che na furneschan betg prestaziuns finanzialas tenor l’artitgel 3 litera c da la Lescha federala dals 15 da zercladur 2018[^12] davart ils servetschs finanziars (LSFin) exclusivamain a clients instituziunals u professiunals tenor l’artitgel 4 alineas 3 e 4 LSFin, ston s’affiliar ad in servetsch da mediaziun tenor las disposiziuns dal 5. titel LSFin il pli tard, cur ch’els cumenzan cun lur activitad.
 
 # 2. chapitel Instituts da finanzas
 
@@ -184,9 +182,9 @@ In institut da finanzas fa in’annunzia a la FINMA avant ch’el:
 
 ###### Art. 17 Definiziuns
 
-<sup>1</sup> Sco administratur da facultad vala, tgi che po – sa basond sin ina incumbensa – disponer en num e sin quint dals clients da las valurs da facultad da tals en il senn da l’artitgel 3 litera c cifras 1–4 LSFin[^12].
+<sup>1</sup> Sco administratur da facultad vala, tgi che po – sa basond sin ina incumbensa – disponer en num e sin quint dals clients da las valurs da facultad da tals en il senn da l’artitgel 3 litera c cifras 1–4 LSFin[^13].
 
-<sup>2</sup> Sco trustee vala, tgi che administrescha – sa basond sin il document da fundaziun d’in trust en il senn da la Convenziun dal 1. da fanadur 1985[^13] concernent la lescha applitgabla per trusts e lur renconuschientscha – a titel professiunal facultads spezialas a favur dals benefiziads u per in tschert intent u dispona da talas.
+<sup>2</sup> Sco trustee vala, tgi che administrescha – sa basond sin il document da fundaziun d’in trust en il senn da la Convenziun dal 1. da fanadur 1985[^14] concernent la lescha applitgabla per trusts e lur renconuschientscha – a titel professiunal facultads spezialas a favur dals benefiziads u per in tschert intent u dispona da talas.
 
 ###### Art. 18 Furma giuridica
 
@@ -260,7 +258,7 @@ Sco administratur da facultads collectivas vala, tgi che administrescha a titel 
 Sco administraturs da facultad en il senn da l’artitgel 17 alinea 1 valan:
 
 - a.
-  administraturs da facultads collectivas tenor l’alinea 1 litera a, da las qualas ils investiders èn qualifitgads en il senn da l’artitgel 10 alinea 3 u 3<sup>ter</sup> da la Lescha dals 23 da zercladur 2006[^14] davart las investiziuns collectivas e che adempleschan ina da las suandantas premissas:
+  administraturs da facultads collectivas tenor l’alinea 1 litera a, da las qualas ils investiders èn qualifitgads en il senn da l’artitgel 10 alinea 3 u 3<sup>ter</sup> da la Lescha dals 23 da zercladur 2006[^15] davart las investiziuns collectivas e che adempleschan ina da las suandantas premissas:
   - 1. Las valurs da facultad administradas da las investiziuns collectivas da chapital, inclusiv las valurs da facultad ch’èn vegnidas acquistadas grazia a l’applicaziun d’instruments finanzials cun effect da levagl, importan tut en tut maximalmain 100 milliuns francs.
   - 2. Las valurs da facultad administradas da las investiziuns collectivas da chapital importan tut en tut maximalmain 500 milliuns francs e na cuntegnan nagins instruments finanzials cun effect da levagl; las investiziuns collectivas da chapital na concedan nagin dretg da rembursament durant ils emprims 5 onns suenter che l’emprima investiziun è vegnida fatga;
 - b. administraturs da facultads collectivas tenor l’alinea 1 litera b che administreschan valurs da facultad d’instituziuns da provediment da tut en tut maximalmain 100 milliuns francs ed en il sectur obligatoric ultra da quai maximalmain 20 pertschient da las valurs da facultad d’ina singula instituziun da provediment.
@@ -370,7 +368,7 @@ La direcziun da fonds ha il dretg:
 
 <sup>3</sup> La direcziun da fonds vertenta communitgescha en ils organs da publicaziun il transferiment planisà avant l’approvaziun tras la FINMA.
 
-<sup>4</sup> En las publicaziuns ston ils investiders vegnir rendids attent a la pussaivladad d’inoltrar objecziuns tar la FINMA entaifer 30 dis dapi la publicaziun. La procedura sa drizza tenor la Lescha federala dals 20 da december 1968[^15] davart la procedura administrativa.
+<sup>4</sup> En las publicaziuns ston ils investiders vegnir rendids attent a la pussaivladad d’inoltrar objecziuns tar la FINMA entaifer 30 dis dapi la publicaziun. La procedura sa drizza tenor la Lescha federala dals 20 da december 1968[^16] davart la procedura administrativa.
 
 <sup>5</sup> La FINMA approvescha la midada da la direcziun da fonds, sche las prescripziuns legalas èn observadas e sche la cuntinuaziun dal fond d’investiziun è en l’interess dals investiders.
 
@@ -401,7 +399,7 @@ Ina chasa da vaglias cun sedia en Svizra sto avair la furma giuridica d’ina so
 
 ###### Art. 43 Chasas da vaglias sut domini ester
 
-Las prescripziuns da la LB[^16] concernent bancas sut domini ester valan tenor il senn.
+Las prescripziuns da la LB[^17] concernent bancas sut domini ester valan tenor il senn.
 
 ###### Art. 44 Incumbensas
 
@@ -440,11 +438,11 @@ La chasa da vaglias po en spezial:
 
 ###### Art. 47 Chapital supplementar
 
-Las prescripziuns da la LB[^17] concernent il chapital supplementar valan tenor il senn.
+Las prescripziuns da la LB[^18] concernent il chapital supplementar valan tenor il senn.
 
 ###### Art. 48 Rendaquint
 
-Las prescripziuns da la LB[^18] concernent il rendaquint valan tenor il senn.
+Las prescripziuns da la LB[^19] concernent il rendaquint valan tenor il senn.
 
 ###### Art. 49 Surveglianza da gruppas e da conglomerats
 
@@ -458,7 +456,7 @@ Duas u pliras interpresas valan sco gruppa da finanzas dominada d’ina chasa da
 
 <sup>2</sup> Sco conglomerat da finanzas dominà d’ina chasa da vaglias vala ina gruppa da finanzas tenor l’alinea 1 ch’è activa oravant tut en il commerzi cun vaglias ed a la quala appartegna almain ina interpresa d’assicuranza d’ina impurtanza economica considerabla.
 
-<sup>3</sup> Las prescripziuns da la LB[^19] concernent las gruppas da finanzas e concernent ils conglomerats da finanzas valan tenor il senn.
+<sup>3</sup> Las prescripziuns da la LB[^20] concernent las gruppas da finanzas e concernent ils conglomerats da finanzas valan tenor il senn.
 
 ###### Art. 50 Obligaziun da far registraziuns
 
@@ -470,7 +468,7 @@ La chasa da vaglias sto registrar las incumbensas e las fatschentas ch’ella fa
 
 <sup>2</sup> La FINMA regla, tge infurmaziuns che ston vegnir dadas a tgi en tge furma.
 
-<sup>3</sup> Sche l’intent da la lescha qua avant maun pretenda quai, po il Cussegl federal suttametter a l’obligaziun d’annunzia tenor l’alinea 1 er persunas e societads che cumpran e vendan valurs mobigliaras a titel professiunal, ma senza l’agid d’ina chasa da vaglias. Las societads ston laschar controllar d’ina societad d’audit ch’è admessa da l’Autoritad federala da surveglianza en chaussas da revisiun (ASR) tenor l’artitgel 9*a* alinea 1 da la Lescha dals 16 da december 2005[^20] davart la surveglianza da la revisiun (LSR), che questa obligaziun d’annunzia vegnia observada, ed èn obligadas da dar las infurmaziuns necessarias a la FINMA.
+<sup>3</sup> Sche l’intent da la lescha qua avant maun pretenda quai, po il Cussegl federal suttametter a l’obligaziun d’annunzia tenor l’alinea 1 er persunas e societads che cumpran e vendan valurs mobigliaras a titel professiunal, ma senza l’agid d’ina chasa da vaglias. Las societads ston laschar controllar d’ina societad d’audit ch’è admessa da l’Autoritad federala da surveglianza en chaussas da revisiun (ASR) tenor l’artitgel 9*a* alinea 1 da la Lescha dals 16 da december 2005[^21] davart la surveglianza da la revisiun (LSR), che questa obligaziun d’annunzia vegnia observada, ed èn obligadas da dar las infurmaziuns necessarias a la FINMA.
 
 ## 5. secziun Succursalas
 
@@ -555,7 +553,7 @@ Il Cussegl federal po prevair che represchentanzas d’instituts da finanzas est
 
 ###### Art. 61 Cumpetenza
 
-<sup>1</sup> Administraturs da facultad e trustees vegnan survegliads da la FINMA consultond in’organisaziun da surveglianza tenor la LFINMA[^21]. Resalvada resta la surveglianza consolidada tras la FINMA tenor ils artitgels 30 e 49 da questa lescha u tenor las leschas davart ils martgads da finanzas tenor l’artitgel 1 alinea 1 LFINMA.
+<sup>1</sup> Administraturs da facultad e trustees vegnan survegliads da la FINMA consultond in’organisaziun da surveglianza tenor la LFINMA[^22]. Resalvada resta la surveglianza consolidada tras la FINMA tenor ils artitgels 30 e 49 da questa lescha u tenor las leschas davart ils martgads da finanzas tenor l’artitgel 1 alinea 1 LFINMA.
 
 <sup>2</sup> L’activitad da surveglianza currenta dals administraturs da facultad e dals trustees vegn exequida d’organisaziuns da surveglianza ch’èn permessas da la FINMA.
 
@@ -565,7 +563,7 @@ Il Cussegl federal po prevair che represchentanzas d’instituts da finanzas est
 
 ###### Art. 62 Verificaziun dals administraturs da facultad e dals trustees
 
-<sup>1</sup> Ils administraturs da facultad ed ils trustees ston incumbensar ina societad d’audit tenor l’artitgel 43k alinea 1 LFINMA[^22] cun ina verificaziun annuala, uschenavant che questa verificaziun na vegn betg fatga da l’organisaziun da surveglianza respectiva sezza.
+<sup>1</sup> Ils administraturs da facultad ed ils trustees ston incumbensar ina societad d’audit tenor l’artitgel 43k alinea 1 LFINMA[^23] cun ina verificaziun annuala, uschenavant che questa verificaziun na vegn betg fatga da l’organisaziun da surveglianza respectiva sezza.
 
 <sup>2</sup> L’organisaziun da surveglianza po extender la periodicitad da la verificaziun a maximalmain 4 onns, resguardond l’activitad dals survegliads e las ristgas ch’èn colliadas cun quai.
 
@@ -577,8 +575,8 @@ Il Cussegl federal po prevair che represchentanzas d’instituts da finanzas est
 
 Ils administraturs da facultads collectivas, las direcziuns da fonds, las chasas da vaglias, las gruppas da finanzas ed ils conglomerats da finanzas ston:
 
-- a. incumbensar ina societad d’audit admessa da la ASR tenor l’artitgel 9*a* alinea 1 LSR[^23] cun ina verificaziun annuala tenor l’artitgel 24 LFINMA[^24];
-- b. laschar verifitgar lur quint annual ed eventualmain lur quint dal concern d’ina interpresa da revisiun, che stat sut la surveglianza dal stadi, e quai tenor ils princips da la revisiun ordinaria dal Dretg d’obligaziuns (DO)[^25].
+- a. incumbensar ina societad d’audit admessa da la ASR tenor l’artitgel 9*a* alinea 1 LSR[^24] cun ina verificaziun annuala tenor l’artitgel 24 LFINMA[^25];
+- b. laschar verifitgar lur quint annual ed eventualmain lur quint dal concern d’ina interpresa da revisiun, che stat sut la surveglianza dal stadi, e quai tenor ils princips da la revisiun ordinaria dal Dretg d’obligaziuns (DO)[^26].
 
 <sup>2</sup> Per la verificaziun tenor l’alinea 1 litera a po la FINMA prevair ina periodicitad da la verificaziun da plirs onns, resguardond l’activitad dals survegliads e las ristgas ch’èn colliadas cun quai.
 
@@ -590,7 +588,7 @@ Ils administraturs da facultads collectivas, las direcziuns da fonds, las chasas
 
 ###### Art. 64 Obligaziun da dar infurmaziuns ed obligaziun d’annunzia en cas d’in transferiment da funcziuns essenzialas
 
-<sup>1</sup> Sch’in institut da finanzas transferescha funcziuns essenzialas ad autras persunas, èn quellas suttamessas a l’obligaziun da dar infurmaziuns ed a l’obligaziun d’annunzia tenor l’artitgel 29 LFINMA[^26].
+<sup>1</sup> Sch’in institut da finanzas transferescha funcziuns essenzialas ad autras persunas, èn quellas suttamessas a l’obligaziun da dar infurmaziuns ed a l’obligaziun d’annunzia tenor l’artitgel 29 LFINMA[^27].
 
 <sup>2</sup> La FINMA po far da tut temp verificaziuns tar questas persunas.
 
@@ -608,7 +606,7 @@ Per far valair l’artitgel 11 alineas 3 e 5 po la FINMA suspender il dretg da v
 
 ###### Art. 67 Mesiras dal dretg d’insolvenza
 
-<sup>1</sup> Las disposiziuns da la LB[^27] davart las mesiras en cas d’in privel d’insolvenza e davart il concurs bancar valan tenor il senn per direcziuns da fonds e per chasas da vaglias.
+<sup>1</sup> Las disposiziuns da la LB[^28] davart las mesiras en cas d’in privel d’insolvenza e davart il concurs bancar valan tenor il senn per direcziuns da fonds e per chasas da vaglias.
 
 <sup>2</sup> Las disposiziuns da la LB davart la garanzia dals deposits e davart las valurs da facultad senza identitad valan tenor il senn per chasas da vaglias.
 
@@ -618,7 +616,7 @@ Per far valair l’artitgel 11 alineas 3 e 5 po la FINMA suspender il dretg da v
 
 ###### Art. 68
 
-<sup>1</sup> La responsabladad dals instituts da finanzas e da lur organs sa drizza tenor las disposiziun dal DO[^28].
+<sup>1</sup> La responsabladad dals instituts da finanzas e da lur organs sa drizza tenor las disposiziun dal DO[^29].
 
 <sup>2</sup> Sch’in institut da finanzas transferescha l’adempliment d’ina incumbensa ad in terz, è el responsabel per il donn che quest terz chaschuna, nun ch’el cumprovia ch’el haja agì cun tut il quità che vegn pretendì da las circumstanzas en quai che reguarda la tscherna, l’instrucziun e la surveglianza da quest terz. Il Cussegl federal po reglar las pretensiuns a la surveglianza.
 
@@ -672,17 +670,17 @@ L’aboliziun e la midada d’auters decrets vegnan regladas en l’agiunta.
 
 ###### Art. 74 Disposiziuns transitoricas
 
-<sup>1</sup> Instituts da finanzas che disponan – il mument che questa lescha entra en vigur – d’ina permissiun tenor ina lescha davart ils martgads da finanzas tenor l’artitgel 1 alinea 1 LFINMA[^29] per l’activitad correspundenta, na basegnan nagina nova permissiun. Els ston ademplir las pretensiuns da questa lescha entaifer 1 onn a partir sia entrada en vigur.
+<sup>1</sup> Instituts da finanzas che disponan – il mument che questa lescha entra en vigur – d’ina permissiun tenor ina lescha davart ils martgads da finanzas tenor l’artitgel 1 alinea 1 LFINMA[^30] per l’activitad correspundenta, na basegnan nagina nova permissiun. Els ston ademplir las pretensiuns da questa lescha entaifer 1 onn a partir sia entrada en vigur.
 
-<sup>2</sup> Instituts da finanzas che na suttastattan tenor il dretg vertent betg ad in’obligaziun da dumandar ina permissiun, ma che suttastattan da nov ad in’obligaziun da dumandar ina permissiun, cur che questa lescha entra en vigur, s’annunzian tar la FINMA entaifer 6 mais a partir da l’entrada en vigur da questa lescha. Els ston ademplir las pretensiuns da questa lescha entaifer 3 onns a partir da l’entrada en vigur ed inoltrar ina dumonda da permissiun. Fin a la decisiun davart la permissiun pon els cuntinuar cun lur activitad, premess ch’els sajan affiliads ad in’organisaziun d’autoregulaziun tenor l’artitgel 24 da la Lescha dals 10 d’october 1997[^30] davart la lavada da daners suspectus (LLDS) e che quella controllia ch’els observian las obligaziuns correspundentas.
+<sup>2</sup> Instituts da finanzas che na suttastattan tenor il dretg vertent betg ad in’obligaziun da dumandar ina permissiun, ma che suttastattan da nov ad in’obligaziun da dumandar ina permissiun, cur che questa lescha entra en vigur, s’annunzian tar la FINMA entaifer 6 mais a partir da l’entrada en vigur da questa lescha. Els ston ademplir las pretensiuns da questa lescha entaifer 3 onns a partir da l’entrada en vigur ed inoltrar ina dumonda da permissiun. Fin a la decisiun davart la permissiun pon els cuntinuar cun lur activitad, premess ch’els sajan affiliads ad in’organisaziun d’autoregulaziun tenor l’artitgel 24 da la Lescha dals 10 d’october 1997[^31] davart la lavada da daners suspectus (LLDS) e che quella controllia ch’els observian las obligaziuns correspundentas.
 
 <sup>3</sup> Administraturs da facultad e trustees che cumenzan cun lur activitad entaifer 1 onn suenter l’entrada en vigur da questa lescha, ston s’annunziar immediatamain tar la FINMA ed ademplir las premissas per la permissiun – cun excepziun da l’artitgel 7 alinea 2 – a partir dal mument ch’els cumenzan cun lur activitad. Il pli tard 1 onn suenter che la FINMA ha permess in’organisaziun da surveglianza tenor l’artitgel 43*a* LFINMA, ston els s’affiliar ad ina tala organisaziun da surveglianza ed inoltrar ina dumonda da permissiun. Fin a la decisiun davart la permissiun pon els pratitgar lur activitad, premess ch’els sajan affiliads ad in’organisaziun d’autoregulaziun tenor l’artitgel 24 LLDS e che quella controllia ch’els observian las obligaziuns correspundentas.
 
 <sup>4</sup> En cas spezials po la FINMA prolungar ils termins tenor ils alineas 1 e 2.
 
-###### Art. 74a[^31] Coordinaziun cun la midada da la Lescha davart la lavada da daners suspectus en il rom da la Lescha da gieus per daners dals 29 da settember 2017
+###### Art. 74a[^32] Coordinaziun cun la midada da la Lescha davart la lavada da daners suspectus en il rom da la Lescha da gieus per daners dals 29 da settember 2017
 
-...[^32]
+...[^33]
 
 ###### Art. 75 Referendum ed entrada en vigur
 
@@ -690,21 +688,21 @@ L’aboliziun e la midada d’auters decrets vegnan regladas en l’agiunta.
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-<sup>3</sup> Questa lescha entra en vigur mo ensemen cun la LSFin[^33].
+<sup>3</sup> Questa lescha entra en vigur mo ensemen cun la LSFin[^34].
 
 <sup>4</sup>
 
 Il Cussegl federal po metter en vigur anticipadamain las suandantas disposiziuns:
 
-- a. la midada da la Lescha federala dals 23 da mars 2001[^34] davart credits da consum (agiunta cifra 2);
-- b. l’artitgel 9*a*alinea 4<sup>bis</sup> LSR[^35] (agiunta cifra 3);
-- c. ils artitgels 1*a*, 1*b*, 47 alinea 1 litera a e 52*a*LB[^36] (agiunta cifra 14);
-- d. l’artitgel 2 alinea 2 litera a LLDS[^37] (agiunta cifra 15);
-- e. ils artitgels 4, 5 e 15 alinea 2 litera a LFINMA[^38] (agiunta cifra 16).
+- a. la midada da la Lescha federala dals 23 da mars 2001[^35] davart credits da consum (agiunta cifra 2);
+- b. l’artitgel 9*a*alinea 4<sup>bis</sup> LSR[^36] (agiunta cifra 3);
+- c. ils artitgels 1*a*, 1*b*, 47 alinea 1 litera a e 52*a*LB[^37] (agiunta cifra 14);
+- d. l’artitgel 2 alinea 2 litera a LLDS[^38] (agiunta cifra 15);
+- e. ils artitgels 4, 5 e 15 alinea 2 litera a LFINMA[^39] (agiunta cifra 16).
 
 <sup>5</sup> L’artitgel 15 alinea 2 litera a LFINMA vala fin a l’entrada en vigur da l’artitgel 15 alinea 2 litera a<sup>bis</sup> LFINMA (agiunta cifra 16).
 
-Data da l’entrada en vigur: 1. da schaner 2020[^39]
+Data da l’entrada en vigur: 1. da schaner 2020[^40]
 
 Agiunta
 
@@ -714,13 +712,13 @@ Agiunta
 
 I
 
-La Lescha da bursas dals 24 da mars 1995[^40] vegn abolida.
+La Lescha da bursas dals 24 da mars 1995[^41] vegn abolida.
 
 II
 
 Ils suandants decrets vegnan midads sco suonda:
 
-...[^41]
+...[^42]
 
 [^1]: SR 101
 [^2]: BBl 2015 8901
@@ -732,34 +730,35 @@ Ils suandants decrets vegnan midads sco suonda:
 [^8]: SR 952.0
 [^9]: SR 956.1
 [^10]: SR 952.0
-[^11]: SR 950.1
+[^11]: Versiun tenor la cifra I 7 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
 [^12]: SR 950.1
-[^13]: SR 0.221.371
-[^14]: SR 951.31
-[^15]: SR 172.021
-[^16]: SR 952.0
+[^13]: SR 950.1
+[^14]: SR 0.221.371
+[^15]: SR 951.31
+[^16]: SR 172.021
 [^17]: SR 952.0
 [^18]: SR 952.0
 [^19]: SR 952.0
-[^20]: SR 221.302
-[^21]: SR 956.1
+[^20]: SR 952.0
+[^21]: SR 221.302
 [^22]: SR 956.1
-[^23]: SR 221.302
-[^24]: SR 956.1
-[^25]: SR 220
-[^26]: SR 956.1
-[^27]: SR 952.0
-[^28]: SR 220
-[^29]: SR 956.1
-[^30]: SR 955.0
-[^31]: Integrà tras la rectificaziun da la Cumissiun da redacziun da la AF dals 24 da sett. 2019 (AS 2019 5065).
-[^32]: Las disposiziuns da coordinaziun pon vegnir consultadas en la AS 2019 5065 ed en la AS 2020 501. Rectificaziun da la Cumissiun da redacziun da la AF dals 31 da schan. 2020, publitgà ils 18 da favr. 2020 (AS 2020 501).
-[^33]: SR 950.1
-[^34]: SR 221.214.1
-[^35]: SR 221.302
-[^36]: SR 952.0
-[^37]: SR 955.0
-[^38]: SR 956.1
-[^39]: O dals 6 da nov. 2019 (AS 2019 4631).
-[^40]: [AS 1997 68 2044, 2005 5269 agiunta cifra II 7, 2006 2197 agiunta cifra 146, 2008 5207 agiunta cifra 16, 2012 6679 agiunta cifra 8, 2013 1103, 2014 4073 agiunta cifra 6, 2015 1535 cifra I 3 5339 agiunta cifra 11]
-[^41]: Las midadas pon vegnir consultadas en la AS 2018 5247.
+[^23]: SR 956.1
+[^24]: SR 221.302
+[^25]: SR 956.1
+[^26]: SR 220
+[^27]: SR 956.1
+[^28]: SR 952.0
+[^29]: SR 220
+[^30]: SR 956.1
+[^31]: SR 955.0
+[^32]: Integrà tras la rectificaziun da la Cumissiun da redacziun da la AF dals 24 da sett. 2019 (AS 2019 5065).
+[^33]: Las disposiziuns da coordinaziun pon vegnir consultadas en la AS 2019 5065 ed en la AS 2020 501. Rectificaziun da la Cumissiun da redacziun da la AF dals 31 da schan. 2020, publitgà ils 18 da favr. 2020 (AS 2020 501).
+[^34]: SR 950.1
+[^35]: SR 221.214.1
+[^36]: SR 221.302
+[^37]: SR 952.0
+[^38]: SR 955.0
+[^39]: SR 956.1
+[^40]: O dals 6 da nov. 2019 (AS 2019 4631).
+[^41]: [AS 1997 68 2044, 2005 5269 agiunta cifra II 7, 2006 2197 agiunta cifra 146, 2008 5207 agiunta cifra 16, 2012 6679 agiunta cifra 8, 2013 1103, 2014 4073 agiunta cifra 6, 2015 1535 cifra I 3 5339 agiunta cifra 11]
+[^42]: Las midadas pon vegnir consultadas en la AS 2018 5247.
