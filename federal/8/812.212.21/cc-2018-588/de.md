@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Verordnung vom 21. September 2018 über die Arzneimittel (Arzneimittelverordnung, VAM)"
 short: "VAM"
 lang: "de"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20200401/de/xml/fedlex-data-admin-ch-eli-cc-2018-588-20200401-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2018-588-20210201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Arzneimittel
 
 (Arzneimittelverordnung, VAM)
 
-vom 21. September 2018 (Stand am 1. April 2020)
+vom 21. September 2018 (Stand am 1. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -1011,14 +1011,15 @@ Anhang 1
 
 Die Wirkstoffe werden unter Berücksichtigung des Standes der Wissenschaft, insbesondere gestützt auf die verfügbaren Daten zur Qualität, Sicherheit und Wirksamkeit, in diesen Anhang aufgenommen.
 
-## 3 Liste der Wirkstoffe, Anwendungseinschränkungen und Qualitätsanforderungen
+## 3 Liste der Wirkstoffe, Anwendungseinschränkungen<br>und Qualitätsanforderungen
 
 | Wirkstoff | Anwendungseinschränkungen | Qualitätsanforderungen |
 |---|---|---|
 | [<sup>68</sup>Ga]Gallium-PSMA-HBED-CC Synonyme: [<sup>68</sup>Ga]-PSMA-11, <sup>68</sup>Ga-Labelled GLU-Urea-LYS(AHX)-HBED-CC | Darstellung von Tumorherden bei Patienten mit Adenokarzinom der Prostata | [<sup>68</sup>Ga]-PSMA-11 ≥ 95 % der totalen Radioaktivität zum Freigabezeitpunkt <sup>68</sup>Ga-Markierungslösung entspricht Ph. Eur. PSMA-11 und seine Metallkomplexe: ≤ 30 μg pro Dosis |
-| [<sup>68</sup>Ga]Gallium-Oxodotreotidum Synonyme: [<sup>68</sup>Ga]-DOTATATE, [<sup>68</sup>Ga]-DOTA-Octreotate | Darstellung von neuroendokrinen Tumorherden | [<sup>68</sup>Ga]-DOTATATE ≥ 95 % der totalen Radioaktivität zum Freigabezeitpunkt <sup>68</sup>Ga-Markierungslösung entspricht Ph. Eur. DOTATATE und seine Metallkomplexe: ≤ 50 μg pro Dosis |
-| [<sup>177</sup>Lu]Lutetium-Edotreotidum Synonyme: [<sup>177</sup>Lu]-DOTATOC, [<sup>177</sup>Lu]-DOTA-(Tyr3)‑Octreotid | Therapie von progredienten Tumoren, die den Somatostatin-Rezeptor Subtyp 2 in hoher Dichte überexprimieren | [<sup>177</sup>Lu]-DOTATOC ≥ 95 % der totalen Radioaktivität zum Freigabezeitpunkt <sup>177</sup>Lu ≥ 99.9 % und <sup>177m</sup>Lu ≤ 0.07 % der totalen Radioaktivität zum Verfallszeitpunkt DOTATOC und seine Metallkomplexe: ≤ 240 μg pro Dosis |
-| ... | ... | ... |
+| [<sup>68</sup>Ga]Gallium-<br>Oxodotreotidum Synonyme: [<sup>68</sup>Ga]-DOTATATE, [<sup>68</sup>Ga]-DOTA-Octreotate | Darstellung von neuroendokrinen Tumorherden Als Ergänzung zur anatomischen Bildgebung bei der prätherapeutischen Beurteilung von Meningeomen | [<sup>68</sup>Ga]-DOTATATE ≥ 95 % der totalen Radioaktivität zum Freigabezeitpunkt <sup>68</sup>Ga-Markierungslösung entspricht Ph. Eur. DOTATATE und seine Metallkomplexe: ≤ 50 μg pro Dosis |
+| [<sup>177</sup>Lu]Lutetium-<br>Edotreotidum Synonyme: [<sup>177</sup>Lu]-DOTATOC, [<sup>177</sup>Lu]-DOTA-<br>(Tyr3)-Octreotid | Therapie von progredienten Tumoren, die den Somatostatin-Rezeptor Subtyp 2 in hoher Dichte überexprimieren | [<sup>177</sup>Lu]-DOTATOC ≥ 95 % der totalen Radioaktivität zum Freigabezeitpunkt <sup>177</sup>Lu –Markierungslösung entspricht Ph. Eur. DOTATOC und seine Metallkomplexe: ≤ 240 μg pro Dosis |
+| [<sup>177</sup>Lu]Lutetium-ITG-PSMA-1 Synonyme: [<sup>177</sup>Lu]-DOTAGA-<br>(I-y)fk(Sub-KuE); [<sup>177</sup>Lu]-DOTAGA- D-I-Tyr-D-Phe-D-Lys-suberoyl-Lys-Urea-Glu; | Therapie des PSMA PET/CT positiven, hormonrefraktären metastasierten Prostatakarzinoms | [<sup>177</sup>Lu]-ITG-PSMA-1 ≥ 93% der totalen Radioaktivität zum Freigabezeitpunkt <sup>177</sup>Lu-Markierungslösung entspricht Ph. Eur. ITG-PSMA-1 und seine Metallkomplexe: ≤ 0.1 mg pro Dosis |
+| [<sup>18</sup>F]Fluor-PSMA-1007 Synonym: (3S,10S,14S)-1-(4-(((S)-4-carboxy-2((S)-4-carboxy-2-(6[18F]-fluoronicotinamido) butana-mi-do)butanamido)methyl)-phenyl)-3-(naphthalen-2-ylmethyl)-1,4,12-trioxo-2,5,11,13-tetraazahexadecane-10,14,16-tricarboxylic acid | Darstellung von Tumorherden bei Patienten mit Adenokarzinom der Prostata | [<sup>18</sup>F]F-PSMA-1007 ≥ 93% der totalen Radioaktivität zum Freigabezeitpunkt [<sup>18</sup>F]-Fluorid ≤ 5% der totalen Radioaktivität zum Freigabezeitpunkt [<sup>18</sup>F] ≥ 99.9% der totalen Radioaktivität PSMA-1007 stämmige Verbindungen ≤ 0.5 mg/Dosis [<sup>19</sup>F]F-PSMA ≤ 0.1 mg pro Dosis |
 
 ## 4 Dokumentationsanforderungen
 

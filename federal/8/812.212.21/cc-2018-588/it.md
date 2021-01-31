@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordinanza del 21 settembre 2018 sui medicamenti (OM)"
 short: "OM"
 lang: "it"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20200401/it/xml/fedlex-data-admin-ch-eli-cc-2018-588-20200401-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2018-588-20210201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui medicamenti
 
 (OM)
 
-del 21 settembre 2018 (Stato 1° aprile 2020) (Stato 1° aprile 2020) (Stato 1° aprile 2020)
+del 21 settembre 2018 (Stato 1° febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1016,9 +1016,10 @@ I principi attivi sono ammessi nel presente allegato tenendo conto dello stato d
 | Principio attivo | Limitazioni d’uso | Requisiti di qualità |
 |---|---|---|
 | [<sup>68</sup>Ga]Gallium-PSMA-HBED-CC Sinonimi: [<sup>68</sup>Ga]-PSMA-11, <sup>68</sup>Ga-Labelled GLU-Urea-LYS(AHX)-HBED-CC | Rappresentazione di focolai tumorali in pazienti affetti da adenocarcinoma della prostata | [<sup>68</sup>Ga]-PSMA-11 ≥ 95 % della radioattività totale al momento della liberazione La marcatura con la soluzione di <sup>68</sup>Ga corrisponde alla Ph. Eur. PSMA-11 e i suoi complessi metallici: ≤ 30 μg per dose |
-| [<sup>68</sup>Ga]Gallium-Oxodotreotidum Sinonimi: [<sup>68</sup>Ga]-DOTATATE, [<sup>68</sup>Ga]-DOTA-Octreotate | Rappresentazone di focolai tumorali neuroendocrini | [<sup>68</sup>Ga]-DOTATATE ≥ 95 % della radioattività totale al momento della liberazione La marcatura con la soluzione di <sup>68</sup>Ga corrisponde alla Ph. Eur DOTATATE e i suoi complessi metallici: ≤ 50 μg per dose |
-| [<sup>177</sup>Lu]Lutetium-Edotreotidum Sinonimi: [<sup>177</sup>Lu]-DOTATOC, [<sup>177</sup>Lu]-DOTA-(Tyr3)-Octreotid | Terapia di tumori progressivi, caratterizzati dalla sovraespressione del recettore della somatostatina del sottotipo 2 | [<sup>177</sup>Lu]-DOTATOC ≥ 95 % della radioattività totale al momento della liberazione <sup>177</sup>Lu ≥ 99.9 % e <sup>177m</sup>Lu ≤ 0.07 % della radioattività totale al momento del decadimento DOTATOC e i suoi complessi metallici: ≤ 240 μg per dose |
-| … | … | … |
+| [<sup>68</sup>Ga]Gallium-<br>Oxodotreotidum Sinonimi: [<sup>68</sup>Ga]-DOTATATE, [<sup>68</sup>Ga]-DOTA-Octreotate | Rappresentazone di focolai tumorali neuroendocrini Come complemento all’imaging anatomico nella valutazione pre-terapeutica dei meningiomi. | [<sup>68</sup>Ga]-DOTATATE ≥ 95 % della radioattività totale al momento della liberazione La marcatura con la soluzione di <sup>68</sup>Ga corrisponde alla Ph. Eur DOTATATE e i suoi complessi metallici: ≤ 50 μg per dose |
+| [<sup>177</sup>Lu]Lutetium-<br>Edotreotidum Sinonimi: [<sup>177</sup>Lu]-DOTATOC, [<sup>177</sup>Lu]-DOTA-(Tyr3)-Octreotid | Terapia di tumori progressivi, caratterizzati dalla sovraespressione <br>del recettore della somatostatina <br>del sottotipo 2 | [<sup>177</sup>Lu]-DOTATOC ≥ 95 % della radioattività totale al momento della liberazione La marcatura con la soluzione di <sup>177</sup>Lu corrisponde alla Ph. Eur DOTATOC e i suoi complessi metallici: ≤ 240 μg per dose |
+| [<sup>177</sup>Lu]Lutetium-ITG-PSMA-1 Sinonimi: [<sup>177</sup>Lu]-DOTAGA-<br>(I-y)fk(Sub-KuE); [<sup>177</sup>Lu]-DOTAGA- <br>D-I-Tyr-D-Phe-D-Lys-suberoyl-Lys-Urea-Glu; | Trattamento di carcinomi prostatici metastatici, ormonoresistenti e positivi alla TEP/TC PSMA. | [<sup>177</sup>Lu]-ITG-PSMA-1 ≥ 93% della radioattività totale al momento della liberazione La marcatura con la soluzione di <sup>177</sup>Lu corrisponde alla Ph. Eur ITG-PSMA-1 e i suoi complessi metallici: ≤ 0.1 mg per dose |
+| [<sup>18</sup>F]Fluor-PSMA-1007 Sinonimo: (3S,10S,14S)-1-(4-(((S)-4-carboxy-2((S)-4-carboxy-2-(6[18F]-fluoronicotinamido) butana-mi-do)butanamido)methyl)-phenyl)-3-(naphthalen-2-ylmethyl)-1,4,12-trioxo-2,5,11,13-tetraazahexadecane-10,14,16-tricarboxylic acid | Rappresentazione di focolai tumorali in pazienti affetti da adenocarcinoma della prostata | [<sup>18</sup>F]F-PSMA-1007 ≥ 93% della radioattività totale al momento della liberazione [<sup>18</sup>F]-Fluorid ≤ 5% della radioattività totale al momento della liberazione [<sup>18</sup>F] ≥ 99.9% della radioattività totale al momento del decadimento Composti derivati da PSMA-1007 ≤ 0.5 mg per dose [<sup>19</sup>F]F-PSMA ≤ 0.1 mg per dose |
 
 ## 4 Requisiti relativi alla documentazione
 
