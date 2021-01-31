@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.284"
 title: "Personalreglement der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/89303/de"
+version: "2021-02-01"
+source: "https://www.lexfind.ch/tolv/213248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18035"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Personalreglement der Thurgauisch-Schaffhauserischen
 Maturitätsschule für Erwachsene
-vom 4. Dezember 2013 (Stand 1. August 2019)
+vom 4. Dezember 2013 (Stand 1. Februar 2021)
 
 Erlassen von der Aufsichtskommission der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene gestützt auf § 6 Abs. 2 lit. a der Vereinbarung über die
-Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene (RB 413.28). *
+Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene1). *
 § 1
 Geltungsbereich
 1 Dieses Reglement legt die Anstellungsbedingungen für die öffentlich-rechtlich
@@ -41,25 +41,34 @@ sinngemäss.
 sinngemäss: *
 1. * § 1 und § 8 - § 11 der Verordnung des Grossen Rates über die Besoldung der
 Lehrpersonen sowie
-2. * die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Berufsfach- und Mittelschulen, ausser die §§
-31-32, 34, 37-40, 43-52 sowie 55-63.
-§ 2bis *
-Schulleitung
-1 Die Schulleitung besteht aus dem Rektor oder der Rektorin, einem Prorektor oder
-einer Prorektorin und einem Leiter oder einer Leiterin Administration.
+2. * die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Berufsfach- und Mittelschulen (RSV BM) 2),
+ausser § 31 bis § 32, § 34, § 37 bis § 40, § 43 bis § 48, § 52 sowie § 55 bis
+§ 63.
+
+1)
+2)
+
+RB 413.28
+RB 413.141
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 413.284
-§ 3
+§ 2bis *
 
 Personalreglement Maturitätsschule für Erwachsene TG/SH
 
-Anstellung und Personalführung *
+Schulleitung
 
-Rektor und Rektorin sowie Prorektor oder Prorektorin werden von der Aufsichtskommission mit schriftlichem Entscheid angestellt.
+Die Schulleitung besteht aus dem Rektor oder der Rektorin, einem Prorektor oder
+einer Prorektorin und einem Leiter oder einer Leiterin Administration.
+1
+
+§ 3
+Anstellung und Personalführung *
+1 Rektor und Rektorin sowie Prorektor oder Prorektorin werden von der Aufsichtskommission mit schriftlichem Entscheid angestellt.
 2 Leiter oder Leiterin Administration und Lehrpersonen werden vom Rektor oder
 von der Rektorin mit schriftlichem Entscheid angestellt.
 3 Für die allgemeine Personalführung sind zuständig: *
@@ -67,8 +76,6 @@ von der Rektorin mit schriftlichem Entscheid angestellt.
 Die Aufsichtskommission gegenüber dem Rektor oder der Rektorin;
 2.
 Der Rektor oder die Rektorin gegenüber den übrigen Mitgliedern der Schulleitung und gegenüber den Lehrpersonen.
-1
-
 § 4
 Lehrpersonen
 1 Als Lehrpersonen können angestellt werden:
@@ -89,22 +96,22 @@ Anstellung für mindestens eine Kursdauer. Ohne Unterbruch können Lehrpersonen 
 befristet angestellt werden.
 2. * Die übrigen Mitarbeiter und Mitarbeiterinnen können bis zu zwei Jahre befristet angestellt werden. Eine Befristung ist insbesondere bei zeitlich eingrenzbaren Projekten, zur Überbrückung von ausserordentlichem Arbeitsanfall oder
 längerer Absenzen infolge Krankheit oder Unfall vorzusehen.
-2bis Die Weiterführung oder Nichtweiterführung von befristeten Anstellungen wird
-der Lehrperson nach Vorliegen der definitiven Klassenzahlen und Fächerführung
-schriftlich bis zum 30. Juni für das Herbstsemester beziehungsweise bis zum 31. Dezember für das Frühlingssemester mitgeteilt, bei Passerellenkursen bis 30. Juni. *
-3 … *
 
 2
 
 Personalreglement Maturitätsschule für Erwachsene TG/SH
 
-§ 6
-
 413.284
 
-Pensum und Beschäftigungsgrad
+Die Weiterführung oder Nichtweiterführung von befristeten Anstellungen wird
+der Lehrperson nach Vorliegen der definitiven Klassenzahlen und Fächerführung
+schriftlich bis zum 30. Juni für das Herbstsemester beziehungsweise bis zum 31. Dezember für das Frühlingssemester mitgeteilt, bei Passerellenkursen bis 30. Juni. *
+3 … *
+2bis
 
-Das Pensum der befristet angestellten Lehrpersonen wird vom Rektor oder von der
+§ 6
+Pensum und Beschäftigungsgrad
+1 Das Pensum der befristet angestellten Lehrpersonen wird vom Rektor oder von der
 Rektorin jeweils für ein Semester oder eine Kursdauer festgelegt. *
 1bis Für unbefristet angestellte Lehrpersonen wird vom Rektor oder der Rektorin eine
 Pensenbandbreite festgelegt. Diese ist so festzulegen, dass zwischen dem oberen und
@@ -112,8 +119,6 @@ dem unterem Wert nicht mehr als 20% einer vollen Anstellung liegt. Das aktuelle
 Pensum wird vom Rektor oder der Rektorin bis 30. Juni für das Herbstsemester beziehungsweise bis 31. Dezember für das Frühlingssemester schriftlich mitgeteilt. *
 2 Für alle übrigen Mitarbeiterinnen und Mitarbeiter ist der im Anstellungsentscheid
 festgelegte Beschäftigungsgrad massgebend. *
-1
-
 § 7
 Besoldung
 1 Die Einreihung der Besoldung des Rektors oder der Rektorin, des Prorektors oder
@@ -132,16 +137,13 @@ Lohnklasse 15–19
 3 Die Besoldung der Lehrpersonen richtet sich nach dem Ausbildungsabschluss und
 der Berufserfahrung gemäss Tabelle im Anhang.
 4 Für das übrige Personal gelten die Grundsätze für das Staatspersonal.
-§ 8
-Rechtsschutz
-1 Gegen personalrechtliche Entscheide des Rektors oder der Rektorin steht der Rekurs bei der Aufsichtskommission offen.
-2 Personalrechtliche Entscheide der Aufsichtskommission können mit Rekurs bei der
-Rekurskommission der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene angefochten werden.
-§ 9*
+§ 7a *
+Qualifikation und Besoldungsanpassung Lehrpersonen
+1 Die Qualifikation der Lehrpersonen erfolgt durch regelmässige Standortbestimmungen gemäss § 49ff. RSV BM.
+2 Besoldungserhöhungen setzen in der Beurteilung der Leistungen der Lehrperson
+das Qualifikationsprädikat «gut» voraus.
 
 1)
-
-…
 
 RB 177.22
 
@@ -151,12 +153,44 @@ RB 177.22
 
 Personalreglement Maturitätsschule für Erwachsene TG/SH
 
+Wurde das Qualifikationsprädikat «ungenügend» erteilt, erfolgt keine Besoldungserhöhung. Fällt die Qualifikation bei einer nächsten Standortbestimmung mit dem
+Prädikat «gut» aus, erfolgt der Lohnaufstieg auf der Basis der zuletzt bezogenen Besoldung.
+4 Die lohnwirksame Qualifikation gilt bis zur nächsten Standortbestimmung.
+3
+
+§ 7b *
+Anhörungsverfahren
+1 Bei einer ungenügenden Beurteilung kann die Lehrperson innert zehn Tagen nach
+der schriftlichen Eröffnung das Gespräch mit dem Präsidenten oder der Präsidentin
+der Aufsichtskommission verlangen und ein schriftlich begründetes Begehren einreichen.
+2 Ein von der Aufsichtskommission zu bestellender Ausschuss prüft das Begehren.
+Der Ausschuss kann die Lehrperson, Mitglieder der Schulleitung sowie ausnahmsweise aussenstehende Fachpersonen anhören.
+3 Der Ausschuss der Aufsichtskommission erlässt eine schriftliche Empfehlung zu
+Handen des Rektors oder der Rektorin. Die Empfehlung wird der Lehrperson mitgeteilt.
+§ 8
+Rechtsschutz
+1 Gegen personalrechtliche Entscheide des Rektors oder der Rektorin steht der Rekurs bei der Aufsichtskommission offen.
+2 Personalrechtliche Entscheide der Aufsichtskommission können mit Rekurs bei der
+Rekurskommission der Thurgauisch-Schaffhauserischen Maturitätsschule für Erwachsene angefochten werden.
+§ 9*
+
+4
+
+…
+
+Personalreglement Maturitätsschule für Erwachsene TG/SH
+
+413.284
+
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
 Ingress
+Ingress
+§ 2 Abs. 2
 § 2 Abs. 2
 § 2 Abs. 2, 1.
+§ 2 Abs. 2, 2.
 § 2 Abs. 2, 2.
 § 2bis
 §3
@@ -171,13 +205,19 @@ Ingress
 § 6 Abs. 1
 § 6 Abs. 1bis
 § 6 Abs. 2
+§ 7a
+§ 7b
 §9
-
-4
 
 Beschluss
 04.12.2013
 24.05.2019
+25.11.2020
+24.05.2019
+25.11.2020
+24.05.2019
+24.05.2019
+25.11.2020
 24.05.2019
 24.05.2019
 24.05.2019
@@ -191,14 +231,19 @@ Beschluss
 24.05.2019
 24.05.2019
 24.05.2019
-24.05.2019
-24.05.2019
-24.05.2019
+25.11.2020
+25.11.2020
 24.05.2019
 
 Inkrafttreten
 01.02.2014
 01.08.2019
+01.02.2021
+01.08.2019
+01.02.2021
+01.08.2019
+01.08.2019
+01.02.2021
 01.08.2019
 01.08.2019
 01.08.2019
@@ -212,17 +257,19 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
+01.02.2021
+01.02.2021
 01.08.2019
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 Titel geändert
 eingefügt
@@ -236,11 +283,19 @@ aufgehoben
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
 aufgehoben
 
 Amtsblatt
 4/2014
 29/2019
+5/2021
+29/2019
+5/2021
+29/2019
+29/2019
+5/2021
 29/2019
 29/2019
 29/2019
@@ -254,10 +309,11 @@ Amtsblatt
 29/2019
 29/2019
 29/2019
+5/2021
+5/2021
 29/2019
-29/2019
-29/2019
-29/2019
+
+5
 
 413.284
 Anhang
