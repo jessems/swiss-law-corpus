@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/511"
 title: "Ordonnance du 26 avril 2017 sur les émoluments perçus dans le domaine de la radioprotection (OE-RaP)"
 short: "OE-RaP"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/511/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-511-20180101-fr-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/511/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-511-20210201-fr-xml-5.xml"
 format: "akn"
 ---
 
 814.56
 
-Ordonnance<br>sur les émoluments perçus dans le domaine<br>de la radioprotection
+Ordonnance <br>sur les émoluments perçus dans le domaine de la radioprotection
 
 (OE-RaP)
 
-du 26 avril 2017 (Etat le 1<sup>er</sup> janvier 2018)
+du 26 avril 2017 (État le 1<sup>er</sup> février 2021)
 
 Le Conseil fédéral suisse,
 
@@ -48,7 +48,7 @@ Dans des cas justifiés, il n’est pas nécessaire de percevoir des émoluments
 
 ###### Art. 5 Calcul des émoluments
 
-<sup>1</sup> Les émoluments sont calculés selon les taux fixés dans l’annexe.
+<sup>1</sup> Les émoluments sont calculés selon les modalités fixées dans l’annexe.[^3]
 
 <sup>2</sup> Les émoluments sont calculés en fonction du temps consacré pour les mesures, prestations de services ou décisions qui ne sont pas mentionnées dans l’annexe ou celles pour lesquelles cette modalité y est fixée. Le tarif horaire se situe, suivant les connaissances techniques nécessaires et le niveau de fonction du personnel en charge, entre 100 et 200 francs. Les temps de déplacement et d’attente sont comptés comme temps de travail.
 
@@ -58,7 +58,7 @@ L’OFSP et les organes qu’il a mandatés peuvent exiger un supplément pouvan
 
 ###### Art. 7 Débours
 
-Sont réputés débours, outre les frais prévus à l’art. 6 OGEmol[^3], les frais supplémentaires afférents à une prestation de services donnée, à savoir les indemnités prévues aux art. 8*l* à 8*t* de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^4].
+Sont réputés débours, outre les frais prévus à l’art. 6 OGEmol[^4], les frais supplémentaires afférents à une prestation de services donnée, à savoir les indemnités prévues aux art. 8*l* à 8*t* de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^5].
 
 ###### Art. 8 Facturation, décision fixant les émoluments
 
@@ -68,7 +68,7 @@ Sont réputés débours, outre les frais prévus à l’art. 6 OGEmol[^3], les f
 
 ###### Art. 9 Abrogation d’un autre acte
 
-L’ordonnance du 5 juillet 2006 sur les émoluments dans le domaine de la radioprotection[^5] est abrogée.
+L’ordonnance du 5 juillet 2006 sur les émoluments dans le domaine de la radioprotection[^6] est abrogée.
 
 ###### Art. 10 Disposition transitoire
 
@@ -82,9 +82,9 @@ Annexe
 
 (art. 5, al. 1)
 
-# Forfaits
+# Calcul des émoluments
 
-## A. Autorisations concernant l’utilisation des rayonnements ionisants (art. 9 de l’ordonnance du 27 avril 2017 sur la radioprotection [ORaP][^6])
+## A. Autorisations concernant l’utilisation des rayonnements ionisants (art. 9 de l’ordonnance du 26 avril 2017 sur la radioprotection [ORaP][^7])
 
 |  | francs |
 |---|---|
@@ -109,8 +109,8 @@ Annexe
 | 4. Médecine nucléaire |  |
 | 4.1 Diagnostic, secteur de travail de type C | 1 400 |
 | 4.2 Thérapie, secteur de travail de type B /C | 2 600 |
-| 4.3 Equipement TEP-CT | 2 000 |
-| 4.4 Equipement SPECT-CT | 1 750 |
+| 4.3 Équipement TEP-CT | 2 000 |
+| 4.4 Équipement SPECT-CT | 1 750 |
 | 4.5 Chambres pour patients | 1 400 |
 | 5. Installations de médecine vétérinaire, de médecine légale et celles utilisées pour la recherche et la formation |  |
 | 5.1 Petite installation de radiographie dentaire jusqu’à 70 kV | 400 |
@@ -130,7 +130,7 @@ Annexe
 | 4.2 Commerce (achat, remise), équipement, test de réception, entretien, examen de l’état, suivi, expériences, démonstrations, présentation, remise d’installations à des fins diagnostiques dans le domaine des faibles doses et des doses modérées au sens de l’art. 26, let. a et b, ORaP, *y compris*l’exécution de mesures d’assurance de qualité sur les installations, sur les appareillages d’examen en médecine nucléaire et les activimètres ou sur les systèmes de réception et de restitution d’images en radiodiagnostic en vertu de l’art. 9, let. g, ORaP. | 3 900 |
 | 4.3 Commerce (achat, remise), équipement, test de réception, entretien, examen de l’état, suivi, expériences, démonstrations, présentation, remise d’installations à des fins diagnotiques/thérapeutiques dans le domaine des doses élevées au sens de l’art. 26, let. c, ORaP, *y compris*l’exécution de mesures d’assurance de qualité sur les installations, sur les appareillages d’examen en médecine nucléaire et les activimètres ou sur les systèmes de réception et de restitution d’images en radiodiagnostic en vertu de l’art. 9, let. g, ORaP. | 5 100 |
 | 5. Commerce de sources radioactives | 550 |
-| 6. Ecoles |  |
+| 6. Écoles |  |
 | 6.1 Utilisation de sources radioactives ou d’installations | 650 |
 | 7. Utilisation de sources radioactives scellées |  |
 | 7.1 jusqu’à 10 sources radioactives scellées | 650 |
@@ -143,7 +143,9 @@ Annexe
 | 9.2 Secteur de travail de type C | 1 100 |
 | 9.3 Secteur de travail de type B | 1 400 |
 | 10. Autorisation de transport | 800 |
-| 11. Octroi d’une autorisation pour les entreprises actives dans le domaine de surveillance de la Suva | 200 |
+| 11. Engagement de personnel dans des entreprises tierces | 300 |
+
+Pour les entreprises actives dans le domaine de surveillance de la Suva qui sont soumises à la loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)[^8], les forfaits -fixés aux rubriques 1 à 11 du ch. II sont réduits de 15 %.
 
 ## B. Reconnaissance des formations et des formations continues (art. 180 ORaP)
 
@@ -165,7 +167,7 @@ Annexe
 |---|---|
 | Agrément d’un service de mesure du radon | 500 |
 
-## E. Emoluments uniques en lien avec les autorisations et les reconnaissances
+## E. Émoluments uniques en lien avec les autorisations et les reconnaissances
 
 |  | francs |
 |---|---|
@@ -180,40 +182,37 @@ Annexe
 | 1. Mesure gamma | 300 |
 | 2. Mesure par scintillation liquide | 200 |
 
-## G. Conditionnement, stockage temporaire et dépôt en couches géologiques profondes de déchets radioactifs soumis à l’obligation de livraison (art. 119 et 120 ORaP)
+## G. Collecte, conditionnement, stockage temporaire et dépôt en couches géologiques profondes de déchets radioactifs soumis à l’obligation de livraison (art. 119 et 120 ORaP)
+
+L’émolument est calculé par source ou par m<sup>3</sup> selon les ch. 1 à 4.
+
+Lorsqu’une livraison groupée comprend plusieurs sources de la catégorie Q1/Qα1, de sorte que l’émolument total dépasse le montant fixé pour la catégorie Q2/Qα2, on applique l’émolument de cette dernière catégorie à l’entier de la livraison. Si l’activité totale de la livraison est supérieure au chiffre prévu pour la catégorie Q2/Qα2, on applique l’émolument de la catégorie correspondant à l’activité totale de cette livraison.
 
 |  | francs |
 |---|---|
-| 1. Conditionnement et stockage temporaire |  |
-| 1.1 Déchets conditionnés par m<sup>3</sup> | 17 500 |
-| 1.2 Déchets non conditionnés (volume de déchets effectif) |  |
-| a. sources radioactives scellées |  |
-| *émetteur β/γ* |  |
-| par source Q2: 10<sup>-4</sup> A<sub>2</sub>[^7]<Q2≤10<sup>-3</sup> A<sub>2</sub> | 4 100 |
-| par source Q3: 10<sup>-3</sup> A<sub>2</sub><Q3≤10<sup>-1</sup> A<sub>2</sub> | 5 851 |
-| par source Q4: 10<sup>-1</sup> A<sub>2</sub><Q4 | en fonction du temps consacré |
-| *émetteur α* |  |
-| par source QA2: 10<sup>-3</sup> A<sub>2</sub><QA2≤10<sup>-1</sup> A<sub>2</sub> | 4 100 |
-| par source QA3:10<sup>-1</sup> A<sub>2</sub><QA3 | en fonction du temps consacré |
-| b. autres déchets non conditionnés par m<sup>3</sup> | 94 000 |
-| 1.3 Minimum pour de petites quantités | 100 |
-| 2. Dépôt en couches géologiques profondes |  |
-| 2.1 Déchets conditionnés par m<sup>3</sup> | 24 000 |
-| 2.2 Déchets non conditionnés |  |
-| a. sources radioactives scellées |  |
-| *émetteur β/γ* |  |
-| par source Q2: 10<sup>-4</sup> A<sub>2</sub><Q2≤10<sup>-3</sup> A<sub>2</sub> | 800 |
-| par source Q3: 10<sup>-3</sup> A<sub>2</sub><Q3≤10<sup>-1</sup> A<sub>2</sub> | 3 500 |
-| par source Q4: 10<sup>-1</sup> A<sub>2</sub><Q4 | en fonction du temps consacré |
-| *émetteur α* |  |
-| par source QA2: 10<sup>-3</sup> A<sub>2</sub><QA2≤10<sup>-1</sup> A<sub>2</sub> | 800 |
-| par source QA3: 10<sup>-1</sup> A<sub>2</sub><QA3 | en fonction du temps consacré |
-| b. autres déchets non conditionnés par m<sup>3</sup> | 24 000 |
+| 1. Sources radioactives scellées (par source) |  |
+| 1.1 Catégorie Q1/Qα1 | **200** |
+| 1.2 Catégorie Q2/Qα2 | **6 600** |
+| 1.3 Catégorie Q3 | **12 300** |
+| 1.4 Catégorie Q4/Qα3 | en fonction du temps consacré |
+| 2. Déchets préconditionnés (par m<sup>3</sup>) | **95 000** |
+| 3. Autres déchets incinérables (par m<sup>3</sup>) | **205 000** |
+| 4. Autres déchets non incinérables (par m<sup>3</sup>) | **242 000** |
+
+| Catégorie de source | *Émetteur ß/γ* | Catégorie de source | *Émetteur α* |
+|---|---|---|---|
+|  | Activité max. |  | Activité max. |
+| Q1 | 10<sup>-4</sup> x A<sub>2</sub>[^9] | Qα1 | 10<sup>-3</sup> x A<sub>2</sub> |
+| Q2 | 10<sup>-3</sup> x A<sub>2</sub> | Qα2 | 10<sup>-1</sup> x A<sub>2</sub> |
+| Q3 | 10<sup>-1</sup> x A<sub>2</sub> | Qα3 | illimitée |
+| Q4 | illimitée |  |  |
 
 [^1]: RS 814.50
 [^2]: RS 172.041.1
-[^3]: RS 172.041.1
-[^4]: RS 172.010.1
-[^5]: [RO 2006 2949, 2013 3407 annexe 6 ch. 4]
-[^6]: RS 814.501
-[^7]: Les valeurs A2 figurent dans l’Accord européen du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR; RS 0.741.621).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 18 décembre 2020, en vigueur depuis le 1er février 2021 (RO 2021 24).
+[^4]: RS 172.041.1
+[^5]: RS 172.010.1
+[^6]: [RO 2006 2949, 2013 3407 annexe 6 ch. 4]
+[^7]: RS 814.501
+[^8]: RS 832.20
+[^9]: Les valeurs A2 figurent dans l’Accord européen du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR; RS 0.741.621).
