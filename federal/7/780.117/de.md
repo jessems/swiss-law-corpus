@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Verordnung des EJPD vom 15. November 2017 über die Durchführung der Überwachung des Post- und Fernmeldeverkehrs (VD-ÜPF)"
 short: "VD-ÜPF"
 lang: "de"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20200301/de/xml/fedlex-data-admin-ch-eli-cc-2018-35-20200301-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2018-35-20210201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EJPD<br>über die Durchführung der Überwachung<br>des Post- und
 
 (VD-ÜPF)
 
-vom 15. November 2017 (Stand am 1. März 2020)
+vom 15. November 2017 (Stand am 1. Februar 2021)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -285,7 +285,7 @@ Anhang 1
 
 (Art. 7 Abs. 3 Bst. a und 26)
 
-# Technische Vorschriften für die Schnittstellen für die Durchführung der Fernmeldeüberwachung (Ausgabe 2.0)[^5]
+# Technische Vorschriften für die Schnittstellen für die Durchführung der Fernmeldeüberwachung (Ausgabe 2.1)[^5]
 
 Anhang 2
 
@@ -297,4 +297,4 @@ Anhang 2
 [^2]: SR 780.11
 [^3]: SR 311.0
 [^4]: Die Weisung kann im Internet beim Staatssekretariat für Migration unter www.sem.admin.ch > Publikationen & Service > Weisungen und Kreisschreiben > I. Ausländerbereich > 3 Aufenthaltsregelung kostenlos abgerufen werden.
-[^5]: Dieser Anhang wird in der AS nicht veröffentlicht. Er kann kostenlos im Internet unter www.li.admin.ch > Dokumentation > Downloads abgerufen oder beim Dienst ÜPF, Fellerstrasse 15, 3003 Bern bezogen werden.
+[^5]: Dieser Anhang wird in der AS nicht veröffentlicht. Er kann kostenlos im Internet unter www.li.admin.ch > Dokumentation > Downloads abgerufen oder beim Dienst ÜPF, Fellerstrasse 15, 3003 Bern, bezogen werden.
