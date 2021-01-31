@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.2"
 title: "Geschäftsordnung der Regierung"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.2/versions/1733/show_as_json"
+version: "2021-02-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.2/versions/3102/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14185"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung der Regierung
 
 (GeschO)
 
-vom 05.05.1997 (Stand 01.10.2014)
+vom 05.05.1997 (Stand 01.02.2021)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -257,9 +257,14 @@ als Verordnung:[^2]
 
 <sup>1</sup> Ein Mitglied kann zu einer Abstimmungsvorlage des Bundes öffentlich Stellung nehmen, wenn:
 
-- a) die Stellungnahme der Abstimmungsempfehlung der Regierung entspricht;
-- b) die Regierung keine Abstimmungsempfehlung beschlossen hat;
-- c) die Regierung eine Abstimmungsempfehlung beschlossen hat und eine davon abweichende Stellungnahme genehmigt.
+- a)\* die Stellungnahme der Abstimmungsempfehlung oder der internen Haltung der Regierung entspricht;
+- b)\* die Regierung keine Abstimmungsempfehlung oder interne Haltung beschlossen hat;
+- c)\* die Regierung eine Abstimmungsempfehlung oder interne Haltung beschlossen hat und eine davon abweichende Stellungnahme genehmigt.
+
+<sup>2</sup> Die Regierung kann zu einer Abstimmungsvorlage des Bundes öffentlich Stellung nehmen oder eine interne Haltung festlegen, wenn:\*
+
+- a) der Kanton besonders betroffen ist oder
+- b) die Regierung aufgrund der strategischen Bedeutung der Fragestellung für den Kanton eine geschlossene Haltung der Regierung nach aussen als vordringlich erachtet.
 
 ###### Art. 27b\* Einsitznahme in einem Initiativ- oder Abstimmungskomitee
 
@@ -307,6 +312,10 @@ nGS 32–38
 | Art. 21, Abs. 2 | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
 | Art. 21, Abs. 3 | aufgehoben | 2014-052 | 01.07.2014 | 01.10.2014 |
 | Art. 27a | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 27a, Abs. 1, a) | geändert | 2021-003 | 12.01.2021 | 01.02.2021 |
+| Art. 27a, Abs. 1, b) | geändert | 2021-003 | 12.01.2021 | 01.02.2021 |
+| Art. 27a, Abs. 1, c) | geändert | 2021-003 | 12.01.2021 | 01.02.2021 |
+| Art. 27a, Abs. 2 | eingefügt | 2021-003 | 12.01.2021 | 01.02.2021 |
 | Art. 27b | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -334,6 +343,10 @@ nGS 32–38
 | 01.07.2014 | 01.10.2014 | Art. 21, Abs. 3 | aufgehoben | 2014-052 |
 | 01.07.2014 | 01.10.2014 | Art. 27a | eingefügt | 2014-052 |
 | 01.07.2014 | 01.10.2014 | Art. 27b | eingefügt | 2014-052 |
+| 12.01.2021 | 01.02.2021 | Art. 27a, Abs. 1, a) | geändert | 2021-003 |
+| 12.01.2021 | 01.02.2021 | Art. 27a, Abs. 1, b) | geändert | 2021-003 |
+| 12.01.2021 | 01.02.2021 | Art. 27a, Abs. 1, c) | geändert | 2021-003 |
+| 12.01.2021 | 01.02.2021 | Art. 27a, Abs. 2 | eingefügt | 2021-003 |
 
 [^1]: sGS 140.1.
 [^2]: Abgekürzt GeschO. In Vollzug ab 1. Juli 1997.
