@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "152.34"
 title: "Richtlinien zur Akkreditierung der Medien und Medienschaffenden"
 lang: "de"
-version: "2015-03-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/152.34/versions/1410/show_as_json"
+version: "2021-02-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/152.34/versions/2207/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21576"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Richtlinien zur Akkreditierung der Medien und Medienschaffenden
 
-Vom 27. Januar 2015 (Stand 1. März 2015)
+Vom 27. Januar 2015 (Stand 1. Februar 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### § 6 Akkreditierungsverfahren
 
-<sup>1</sup> Gesuche für die Akkreditierung sind der Kommunikationsstelle des Regierungsrats einzureichen.
+<sup>1</sup> Gesuche für die Akkreditierung sind der Fachstelle Kommunikation einzureichen. \*
 
 <sup>2</sup> Die Staatskanzlei erteilt die Akkreditierung, sofern das Medium oder die, der Medienschaffende die Voraussetzungen gemäss §§ 3 und 5 erfüllt.
 
@@ -75,12 +75,14 @@ GS 2015/005
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 27.01.2015 | 01.03.2015 | Erlass | Erstfassung | GS 2015/005 |
+| 12.01.2021 | 01.02.2021 | § 6 Abs. 1 | geändert | GS 2021/003 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.01.2015 | 01.03.2015 | Erstfassung | GS 2015/005 |
+| § 6 Abs. 1 | 12.01.2021 | 01.02.2021 | geändert | GS 2021/003 |
 
 [^1]: BGS 151.1
 [^2]: BGS 152.33
