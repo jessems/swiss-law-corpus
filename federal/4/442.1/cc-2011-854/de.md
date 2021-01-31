@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/854"
 title: "Bundesgesetz vom 11. Dezember 2009 über die Kulturförderung (Kulturförderungsgesetz, KFG)"
 short: "KFG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2011-854-20170101-de-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2011-854-20210201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Kulturförderung
 
 (Kulturförderungsgesetz, KFG)
 
-vom 11. Dezember 2009 (Stand am 1. Januar 2017)
+vom 11. Dezember 2009 (Stand am 1. Februar 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -32,7 +32,7 @@ Dieses Gesetz regelt:
 
 - a.
   die Kulturförderung des Bundes in den Bereichen:
-  - 1. Bewahrung des kulturellen Erbes,
+  - 1.[^5] Bewahrung des materiellen und immateriellen kulturellen Erbes,
   - 2. Kunst- und Kulturschaffen einschliesslich Nachwuchsförderung,
   - 3. Vermittlung von Kunst und Kultur,
   - 4. Austausch zwischen den kulturellen und sprachlichen Gemeinschaften in der Schweiz,
@@ -45,13 +45,13 @@ Dieses Gesetz regelt:
 
 Die Kulturförderung des Bundes nach den folgenden Spezialgesetzen bleibt vorbehalten:
 
-- a. Nationalbibliotheksgesetz vom 18. Dezember 1992[^5];
-- b. Museums- und Sammlungsgesetz vom 12. Juni 2009[^6];
-- c. Bundesgesetz vom 6. Oktober 1995[^7] über Finanzhilfen für die Erhaltung und Förderung der rätoromanischen und italienischen Sprache und Kultur;
-- d. Filmgesetz vom 14. Dezember 2001[^8];
-- e. Kulturgütertransfergesetz vom 20. Juni 2003<sup>[^9]</sup>;
-- f. Bundesgesetz vom 1. Juli 1966[^10] über den Natur- und Heimatschutz;
-- g.[^11] Schweizerschulengesetz vom 21. März 2014[^12].
+- a. Nationalbibliotheksgesetz vom 18. Dezember 1992[^6];
+- b. Museums- und Sammlungsgesetz vom 12. Juni 2009[^7];
+- c. Bundesgesetz vom 6. Oktober 1995[^8] über Finanzhilfen für die Erhaltung und Förderung der rätoromanischen und italienischen Sprache und Kultur;
+- d. Filmgesetz vom 14. Dezember 2001[^9];
+- e. Kulturgütertransfergesetz vom 20. Juni 2003<sup>[^10]</sup>;
+- f. Bundesgesetz vom 1. Juli 1966[^11] über den Natur- und Heimatschutz;
+- g.[^12] Schweizerschulengesetz vom 21. März 2014[^13].
 
 <sup>2</sup> Von diesem Vorbehalt ausgenommen sind die Finanzierungsbestimmungen nach Artikel 27 dieses Gesetzes.
 
@@ -81,7 +81,7 @@ Der Bund ergänzt in seinem Zuständigkeitsbereich die kulturpolitischen Aktivit
 
 ###### Art. 6 Gesamtschweizerisches Interesse
 
-<sup>1</sup> Der Bund unterstützt unter Vorbehalt von Artikel 12 nur Projekte, Institutionen und Organisationen, an denen ein gesamtschweizerisches Interesse besteht.[^13]
+<sup>1</sup> Der Bund unterstützt unter Vorbehalt von Artikel 12 nur Projekte, Institutionen und Organisationen, an denen ein gesamtschweizerisches Interesse besteht.[^14]
 
 <sup>2</sup>
 
@@ -108,18 +108,18 @@ Der Bund unterstützt bevorzugt Projekte, die:
 
 ## 2. Abschnitt: Förderungs- und Unterstützungsmassnahmen
 
-###### Art. 9[^14] Soziale Sicherheit der Kulturschaffenden
+###### Art. 9[^15] Soziale Sicherheit der Kulturschaffenden
 
 <sup>1</sup>
 
 Der Bund und die Stiftung Pro Helvetia überweisen einen prozentualen Anteil ihrer Finanzhilfen für Kulturschaffende an:
 
 - a. die Pensionskasse der Person, welche die Finanzhilfe erhält; oder
-- b. eine andere Vorsorgeform nach Artikel 82 Absatz 2 des Bundesgesetzes vom 25. Juni 1982[^15] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge dieser Person.
+- b. eine andere Vorsorgeform nach Artikel 82 Absatz 2 des Bundesgesetzes vom 25. Juni 1982[^16] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge dieser Person.
 
 <sup>2</sup> Der Bundesrat legt den prozentualen Anteil fest.
 
-###### Art. 9a[^16] Kulturelle Teilhabe
+###### Art. 9a[^17] Kulturelle Teilhabe
 
 Der Bund kann Vorhaben zur Stärkung der Teilhabe der Bevölkerung am kulturellen Leben unterstützen.
 
@@ -137,11 +137,13 @@ Der Bund kann den kulturellen und künstlerischen Nachwuchs durch Massnahmen fö
 
 <sup>1</sup> Der Bund fördert in Ergänzung zu kantonalen und kommunalen Bildungsmassnahmen die musikalische Bildung.
 
-<sup>2</sup> Er fördert die Aus- und Weiterbildung von Leiterinnen und Leitern sowie das Angebot an Musiklagern und Musikkursen für Kinder und Jugendliche. Dazu führt er das Programm «Jugend und Musik».[^17]
+<sup>2</sup> Er fördert die Aus- und Weiterbildung von Leiterinnen und Leitern sowie das Angebot an Musiklagern und Musikkursen für Kinder und Jugendliche. Dazu führt er das Programm «Jugend und Musik».[^18]
 
-<sup>3</sup> Er kann den Vollzug des Programms «Jugend und Musik» auf Dritte übertragen.[^18]
+<sup>3</sup> Er kann den Vollzug des Programms «Jugend und Musik» auf Dritte übertragen.[^19]
 
-###### Art. 12a[^19] Tarife an Musikschulen
+<sup>4</sup> Er fördert musikalisch Begabte durch spezifische Massnahmen.[^20]
+
+###### Art. 12a[^21] Tarife an Musikschulen
 
 <sup>1</sup> Musikschulen, die von Kantonen oder Gemeinden unterstützt werden, sehen für alle Kinder und Jugendlichen bis zum Abschluss der Sekundarstufe II Tarife vor, die deutlich unter den Tarifen für Erwachsene liegen.
 
@@ -159,7 +161,7 @@ Der Bund kann:
 
 Der Bund kann Organisationen von Kulturschaffenden und von kulturell tätigen Laien unterstützen.
 
-###### Art. 15[^20] Lese- und Literaturförderung
+###### Art. 15[^22] Lese- und Literaturförderung
 
 Der Bund kann Massnahmen treffen, die der Förderung des Lesens und der Literatur dienen.
 
@@ -174,13 +176,11 @@ Er kann Projekte unterstützen, die:
 - a. im Rahmen von einmaligen Anlässen einen kulturellen Beitrag leisten und ein breites Publikum ansprechen; oder
 - b. besonders innovativ und geeignet sind, neue kulturelle Impulse zu geben.
 
-###### Art. 17 Unterstützung der Fahrenden
+###### Art. 17[^23] Jenische, Sinti und nomadische Lebensweise
 
-Der Bund kann Massnahmen treffen, um den Fahrenden eine ihrer Kultur entsprechende Lebensweise zu ermöglichen.
+Der Bund kann Massnahmen treffen, um die Kultur der Jenischen und der Sinti zu fördern und die nomadische Lebensweise zu ermöglichen.
 
-###### Art. 18 Beitrag für die Stadt Bern
-
-Der Bund kann der Stadt Bern für ihre besonderen kulturellen Leistungen, die sie als Sitz der Bundesversammlung und des Bundesrates erbringt, einen Beitrag entrichten.
+###### Art. 18[^24]
 
 ###### Art. 19 Förderung der Kunstvermittlung
 
@@ -213,7 +213,7 @@ Der Bundesrat kann zur Förderung der internationalen Beziehungen völkerrechtli
 
 ###### Art. 23 Unterstützungsmassnahmen
 
-<sup>1</sup> Für die Massnahmen nach den Artikeln 9*a*, 10, 12–15, 16 Absätze 1 und 2 Buchstabe a, 17 und 18 sowie die damit in unmittelbarem Zusammenhang stehenden Vermittlungsmassnahmen ist das Bundesamt für Kultur zuständig.[^21]
+<sup>1</sup> Für die Massnahmen nach den Artikeln 9*a*, 10, 12–15, 16 Absätze 1 und 2 Buchstabe a, 17 und 18 sowie die damit in unmittelbarem Zusammenhang stehenden Vermittlungsmassnahmen ist das Bundesamt für Kultur zuständig.[^25]
 
 <sup>2</sup> Für die Massnahmen nach den Artikeln 11, 16 Absatz 2 Buchstabe b, 19, 20 und 21 ist die Stiftung Pro Helvetia zuständig (Art. 31–45).
 
@@ -229,7 +229,7 @@ Das Eidgenössische Departement des Innern (EDI) und das Eidgenössische Departe
 
 <sup>2</sup> Eine Unterstützung kann auch durch Beratung oder Abgabe von Empfehlungen sowie durch die Übernahme von Patronaten oder durch andere nicht geldwerte Leistungen erfolgen.
 
-<sup>3</sup> Finanzhilfen können auch durch einen Leistungsvertrag im Sinne von Artikel 16 Absatz 2 des Subventionsgesetzes vom 5. Oktober 1990[^22] gewährt werden.
+<sup>3</sup> Finanzhilfen können auch durch einen Leistungsvertrag im Sinne von Artikel 16 Absatz 2 des Subventionsgesetzes vom 5. Oktober 1990[^26] gewährt werden.
 
 ###### Art. 26 Verfahrensrechtliche Bestimmungen
 
@@ -249,13 +249,13 @@ Das Eidgenössische Departement des Innern (EDI) und das Eidgenössische Departe
 
 Die Bundesversammlung bewilligt folgende Zahlungsrahmen und Verpflichtungskredite:
 
-- a.[^23] je einen Zahlungsrahmen für die Massnahmen nach den Artikeln 9*a*, 10, <br> 12–15, 16 Absätze 1 und 2 Buchstabe a, 17 und 18 sowie für die Massnahmen nach den Artikeln 11, 16 Absatz 2 Buchstabe b und 19–21;
+- a.[^27] je einen Zahlungsrahmen für die Massnahmen nach den Artikeln 9*a*, 10, <br> 12–15, 16 Absätze 1 und 2 Buchstabe a, 17 und 18 sowie für die Massnahmen nach den Artikeln 11, 16 Absatz 2 Buchstabe b und 19–21;
 - b. die Zahlungsrahmen für die spezialgesetzlichen Förderungsbereiche;
-- c. einen Rahmenkredit nach Artikel 16*a* des Bundesgesetzes vom 1. Juli 1966[^24] über den Natur- und Heimatschutz für den Bereich Heimatschutz und Denkmalpflege.
+- c. einen Rahmenkredit nach Artikel 16*a* des Bundesgesetzes vom 1. Juli 1966[^28] über den Natur- und Heimatschutz für den Bereich Heimatschutz und Denkmalpflege.
 
 ###### Art. 28 Förderungskonzepte
 
-<sup>1</sup> Das EDI erlässt Förderungskonzepte für einzelne Bereiche der Kulturförderung nach den Artikeln 9*a*, 10, 12–15, 16 Absätze 1 und 2 Buchstabe a, 17 und 18.[^25]
+<sup>1</sup> Das EDI erlässt Förderungskonzepte für einzelne Bereiche der Kulturförderung nach den Artikeln 9*a*, 10, 12–15, 16 Absätze 1 und 2 Buchstabe a, 17 und 18.[^29]
 
 <sup>2</sup> Die Förderungskonzepte legen die Förderungsziele, die Förderungsinstrumente und die massgeblichen Kriterien für die Förderung fest.
 
@@ -327,7 +327,7 @@ Der Stiftungsrat hat folgende Aufgaben:
 - h. Er erlässt, unter Vorbehalt der Genehmigung durch den Bundesrat, die Anstellungsbedingungen.
 - i. Er erlässt die Geschäftsordnung und die Beitragsverordnung der Stiftung.
 
-<sup>6</sup> Für das Honorar der Mitglieder des Stiftungsrats und für weitere mit diesen Personen vereinbarte Vertragsbedingungen gilt Artikel 6*a* des Bundespersonalgesetzes vom 24. März 2000[^26] (BPG) sinngemäss.
+<sup>6</sup> Für das Honorar der Mitglieder des Stiftungsrats und für weitere mit diesen Personen vereinbarte Vertragsbedingungen gilt Artikel 6*a* des Bundespersonalgesetzes vom 24. März 2000[^30] (BPG) sinngemäss.
 
 ###### Art. 35 Geschäftsleitung
 
@@ -349,7 +349,7 @@ Die Direktorin oder der Direktor steht der Geschäftsleitung vor. Sie oder er:
 
 <sup>1</sup> Die Revisionsstelle wird vom Bundesrat gewählt.
 
-<sup>2</sup> Der Prüfauftrag, die Stellung, Befähigung, Unabhängigkeit, Amtsdauer und Berichterstattung der Revisionsstelle richten sich, unter Vorbehalt von Absatz 3, sinngemäss nach den Artikeln 727–731*a* des Obligationenrechts[^27].
+<sup>2</sup> Der Prüfauftrag, die Stellung, Befähigung, Unabhängigkeit, Amtsdauer und Berichterstattung der Revisionsstelle richten sich, unter Vorbehalt von Absatz 3, sinngemäss nach den Artikeln 727–731*a* des Obligationenrechts[^31].
 
 <sup>3</sup> Die Revisionsstelle erstattet dem Stiftungsrat und dem Bundesrat Bericht über das Ergebnis der Prüfung.
 
@@ -375,7 +375,7 @@ Die Direktorin oder der Direktor steht der Geschäftsleitung vor. Sie oder er:
 
 <sup>1</sup> Das Personal der Stiftung und die Mitglieder der Geschäftsleitung werden privatrechtlich angestellt.
 
-<sup>2</sup> Die Stiftung berücksichtigt bei ihrer Personalpolitik die Artikel 4 und 5 BPG[^28].
+<sup>2</sup> Die Stiftung berücksichtigt bei ihrer Personalpolitik die Artikel 4 und 5 BPG[^32].
 
 <sup>3</sup> Für den Lohn der Direktorin oder des Direktors und der übrigen Mitglieder der Geschäftsleitung sowie für weitere mit diesen Personen vereinbarte Vertragsbedingungen gilt Artikel 6*a* BPG sinngemäss.
 
@@ -453,7 +453,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Januar 2012[^29] <br>Art. 9: 1. Januar 2013[^30]
+Inkrafttreten: 1. Januar 2012[^33] <br>Art. 9: 1. Januar 2013[^34]
 
 Anhang
 
@@ -465,55 +465,59 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Bundesgesetz vom 19. Dezember 2003[^31] über die Ausrichtung von Finanzhilfen an die Stiftung Bibliomedia;
-- 2. Bundesgesetz vom 20. März 2008[^32] über die Ausrichtung von Finanzhilfen an das Verkehrshaus der Schweiz;
-- 3. Bundesgesetz vom 16. Dezember 2005[^33] über die Ausrichtung von Finanzhilfen an den Verein Memoriav;
-- 4. Bundesbeschluss vom 22. Dezember 1887[^34] betreffend die Förderung und Hebung der schweizerischen Kunst;
-- 5. Bundesbeschluss vom 18. Dezember 1917[^35] betreffend die Förderung und Hebung der angewandten (industriellen und gewerblichen) Kunst;
-- 6. Bundesgesetz vom 17. Dezember 1965[^36] betreffend die Stiftung Pro Helvetia;
-- 7. Bundesgesetz vom 7. Oktober 1994[^37] betreffend die Stiftung «Zukunft für Schweizer Fahrende».
+- 1. Bundesgesetz vom 19. Dezember 2003[^35] über die Ausrichtung von Finanzhilfen an die Stiftung Bibliomedia;
+- 2. Bundesgesetz vom 20. März 2008[^36] über die Ausrichtung von Finanzhilfen an das Verkehrshaus der Schweiz;
+- 3. Bundesgesetz vom 16. Dezember 2005[^37] über die Ausrichtung von Finanzhilfen an den Verein Memoriav;
+- 4. Bundesbeschluss vom 22. Dezember 1887[^38] betreffend die Förderung und Hebung der schweizerischen Kunst;
+- 5. Bundesbeschluss vom 18. Dezember 1917[^39] betreffend die Förderung und Hebung der angewandten (industriellen und gewerblichen) Kunst;
+- 6. Bundesgesetz vom 17. Dezember 1965[^40] betreffend die Stiftung Pro Helvetia;
+- 7. Bundesgesetz vom 7. Oktober 1994[^41] betreffend die Stiftung «Zukunft für Schweizer Fahrende».
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^38]
+...[^42]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
 [^3]: BBl 2007 4819
 [^4]: BBl 2007 4857
-[^5]: SR 432.21
-[^6]: SR 432.30
-[^7]: [AS 1996 2280 2514. AS 2009 6605 Anhang Ziff. I].
-[^8]: SR 443.1
-[^9]: SR 444.1
-[^10]: SR 451
-[^11]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
-[^12]: SR 418.0
-[^13]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
-[^14]: Dieser Art. ist am 1. Jan. 2013 in Kraft getreten (AS 2012 6077).
-[^15]: SR 831.40
-[^16]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
+[^5]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 49; BBl 2020 3131).
+[^6]: SR 432.21
+[^7]: SR 432.30
+[^8]: [AS 1996 2280 2514. AS 2009 6605 Anhang Ziff. I].
+[^9]: SR 443.1
+[^10]: SR 444.1
+[^11]: SR 451
+[^12]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
+[^13]: SR 418.0
+[^14]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
+[^15]: Dieser Art. ist am 1. Jan. 2013 in Kraft getreten (AS 2012 6077).
+[^16]: SR 831.40
 [^17]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
 [^18]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
 [^19]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
-[^20]: Fassung gemäss Anhang Ziff. 16 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^21]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
-[^22]: SR 616.1
-[^23]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
-[^24]: SR 451
+[^20]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 49; BBl 2020 3131).
+[^21]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
+[^22]: Fassung gemäss Anhang Ziff. 16 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^23]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 49; BBl 2020 3131).
+[^24]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2020, mit Wirkung seit 1. Febr. 2021 (AS 2021 49; BBl 2020 3131).
 [^25]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
-[^26]: SR 172.220.1
-[^27]: SR 220
-[^28]: SR 172.220.1
-[^29]: BRB vom 20. Dez. 2011
-[^30]: V vom 7. Nov. 2012
-[^31]: [AS 2004 2077, 2008 319]
-[^32]: [AS 2008 3517]
-[^33]: [AS 2006 1255]
-[^34]: [BS 4 199]
-[^35]: [BS 4 212; AS 1991 857 Anhang Ziff. 6]
-[^36]: [AS 1966 665, 1981 821, 1993 879 Anhang 3 Ziff. 10, 2006 2197 Anhang Ziff. 42]
-[^37]: [AS 1996 3040]
-[^38]: Die Änderungen können unter AS 2011 6127 konsultiert werden.
+[^26]: SR 616.1
+[^27]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
+[^28]: SR 451
+[^29]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5587; BBl 2015 497).
+[^30]: SR 172.220.1
+[^31]: SR 220
+[^32]: SR 172.220.1
+[^33]: BRB vom 20. Dez. 2011
+[^34]: V vom 7. Nov. 2012
+[^35]: [AS 2004 2077, 2008 319]
+[^36]: [AS 2008 3517]
+[^37]: [AS 2006 1255]
+[^38]: [BS 4 199]
+[^39]: [BS 4 212; AS 1991 857 Anhang Ziff. 6]
+[^40]: [AS 1966 665, 1981 821, 1993 879 Anhang 3 Ziff. 10, 2006 2197 Anhang Ziff. 42]
+[^41]: [AS 1996 3040]
+[^42]: Die Änderungen können unter AS 2011 6127 konsultiert werden.
