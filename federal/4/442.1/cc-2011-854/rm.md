@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/854"
 title: "Lescha federala dals 11 da december 2009 davart la promoziun da la cultura (Lescha per promover la cultura, LPCu)"
 short: "LPCu"
 lang: "rm"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20170101/rm/xml/fedlex-data-admin-ch-eli-cc-2011-854-20170101-rm-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20210201/rm/xml/fedlex-data-admin-ch-eli-cc-2011-854-20210201-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart la promoziun da la cultura
 
 (Lescha per promover la cultura, LPCu)
 
-dals 11 da december 2009 (versiun dal 1. da schaner 2017)
+dals 11 da december 2009 (versiun dal 1. da favrer 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -34,7 +34,7 @@ Questa lescha regla:
 
 - a.
   la promoziun da la cultura da la Confederaziun en ils suandants secturs:
-  - 1. conservaziun dal patrimoni cultural,
+  - 1.[^5] conservaziun dal patrimoni cultural material ed immaterial,
   - 2. lavur artistica e culturala inclusiv la promoziun da la generaziun giuvna,
   - 3. intermediaziun da l’art e da la cultura,
   - 4. barat tranter las cuminanzas culturalas e linguisticas da la Svizra,
@@ -47,13 +47,13 @@ Questa lescha regla:
 
 La promoziun da la cultura da la Confederaziun resta resalvada tenor las suandantas leschas spezialas:
 
-- a. Lescha davart la Biblioteca naziunala dals 18 da december 1992[^5];
-- b. Lescha davart ils museums e las collecziuns dals 12 da zercladur 2009[^6];
-- c. Lescha federala dals 6 d’october 1995[^7] davart agids finanzials per mantegnair e promover la lingua e cultura rumantscha e taliana;
-- d. Lescha da films dals 14 da december 2001[^8];
-- e. Lescha federala dals 20 da zercladur 2003<sup>[^9]</sup> davart il transferiment da bains culturals;
-- f. Lescha federala dal 1. da fanadur 1966[^10] davart la protecziun da la natira e da la patria;
-- g.<sup>[^11]</sup> Lescha dals 21 da mars 2014<sup>[^12]</sup> davart las scolas svizras a l’exteriur.
+- a. Lescha davart la Biblioteca naziunala dals 18 da december 1992[^6];
+- b. Lescha davart ils museums e las collecziuns dals 12 da zercladur 2009[^7];
+- c. Lescha federala dals 6 d’october 1995[^8] davart agids finanzials per mantegnair e promover la lingua e cultura rumantscha e taliana;
+- d. Lescha da films dals 14 da december 2001[^9];
+- e. Lescha federala dals 20 da zercladur 2003<sup>[^10]</sup> davart il transferiment da bains culturals;
+- f. Lescha federala dal 1. da fanadur 1966[^11] davart la protecziun da la natira e da la patria;
+- g.<sup>[^12]</sup> Lescha dals 21 da mars 2014<sup>[^13]</sup> davart las scolas svizras a l’exteriur.
 
 <sup>2</sup> Da questa resalva èn exceptadas las disposiziuns davart la finanziaziun tenor l’artitgel 27 da questa lescha.
 
@@ -83,7 +83,7 @@ En ses champ da cumpetenza cumplettescha la Confederaziun las activitads da la p
 
 ###### Art. 6 Interess naziunal
 
-<sup>1</sup> Cun resalva da l’artitgel 12 sustegna la Confederaziun mo projects, instituziuns ed organisaziuns ch’èn d’in interess naziunal.<sup>[^13]</sup>
+<sup>1</sup> Cun resalva da l’artitgel 12 sustegna la Confederaziun mo projects, instituziuns ed organisaziuns ch’èn d’in interess naziunal.<sup>[^14]</sup>
 
 <sup>2</sup>
 
@@ -110,18 +110,18 @@ La Confederaziun sustegna da preferenza projects che:
 
 ## 2. part Mesiras da promoziun e da sustegn
 
-###### Art. 9[^14] Segirezza sociala da las persunas che lavuran en il champ cultural
+###### Art. 9[^15] Segirezza sociala da las persunas che lavuran en il champ cultural
 
 <sup>1</sup>
 
 La Confederaziun e la fundaziun Pro Helvetia assegnan ina procentuala da lur subsidis per persunas che lavuran sin il champ cultural a:
 
 - a. la cassa da pensiun da quella persuna che survegn l’agid finanzial; u
-- b. in’autra furma da prevenziun tenor l’artitgel 82 alinea 2 da la Lescha federala dals 25 da zercladur 1982[^15] davart la prevenziun professiunala per vegls, survivents ed invaliditad da questa persuna.
+- b. in’autra furma da provediment tenor l’artitgel 82 alinea 2 da la Lescha federala dals 25 da zercladur 1982[^16] davart il provediment professiunal per vegls, survivents ed invaliditad da questa persuna.
 
 <sup>2</sup> Il Cussegl federal fixescha la procentuala.
 
-###### Art. 9a<sup>[^16]</sup> Participaziun culturala
+###### Art. 9a<sup>[^17]</sup> Participaziun culturala
 
 La Confederaziun po sustegnair projects che han l’intent da rinforzar la participaziun da la populaziun a la vita culturala.
 
@@ -139,11 +139,13 @@ La Confederaziun po promover la generaziun giuvna activa en la cultura ed en l�
 
 <sup>1</sup> La Confederaziun promova la furmaziun musicala cumplementarmain a las mesiras da furmaziun chantunalas e communalas.
 
-<sup>2</sup> Ella promova la scolaziun e la furmaziun supplementara dals manaders sco er la purschida da champs da musica e da curs da musica per uffants e per giuvenils. Per quest intent maina ella il program «Giuventetgna e musica».<sup>[^17]</sup>
+<sup>2</sup> Ella promova la scolaziun e la furmaziun supplementara dals manaders sco er la purschida da champs da musica e da curs da musica per uffants e per giuvenils. Per quest intent maina ella il program «Giuventetgna e musica».<sup>[^18]</sup>
 
-<sup>3</sup> Ella po incumbensar terzas persunas cun l’execuziun dal program «Giuventetgna e musica».<sup>[^18]</sup>
+<sup>3</sup> Ella po incumbensar terzas persunas cun l’execuziun dal program «Giuventetgna e musica».<sup>[^19]</sup>
 
-###### Art. 12a<sup>[^19]</sup> Tariffas da las scolas da musica
+<sup>4</sup> Ella promova talents musicals cun agid da mesiras specificas.[^20]
+
+###### Art. 12a<sup>[^21]</sup> Tariffas da las scolas da musica
 
 <sup>1</sup> Las scolas da musica che vegnan sustegnidas dals chantuns u da las vischnancas prevesan per tut ils uffants e giuvenils fin a la terminaziun dal stgalim secundar II tariffas ch’èn cleramain pli bassas che las tariffas per persunas creschidas.
 
@@ -161,7 +163,7 @@ La Confederaziun po:
 
 La Confederaziun po sustegnair organisaziuns da persunas che lavuran en il champ cultural sco er da laicas e laics activs en il champ cultural.
 
-###### Art. 15<sup>[^20]</sup> Promoziun da la lectura e da la litteratura
+###### Art. 15<sup>[^22]</sup> Promoziun da la lectura e da la litteratura
 
 La Confederaziun po prender mesiras per promover la lectura e la litteratura.
 
@@ -176,13 +178,11 @@ Ella po sustegnair projects che:
 - a. èn ina contribuziun culturala en il rom d’occurrenzas unicas che sa drizzan ad in vast public; u
 - b. èn spezialmain innovativs ed adattads per dar novs impuls a la cultura.
 
-###### Art. 17 Sustegn da las viagiantas e dals viagiants
+###### Art. 17[^23] Jenics, Sinti e moda da viver nomada
 
-La Confederaziun po prender mesiras per pussibilitar a las viagiantas ed als viagiants ina moda da viver che correspunda a lur cultura.
+La Confederaziun po prender mesiras per promover la cultura dals Jenics e dals Sinti e per pussibilitar la moda da viver nomada.
 
-###### Art. 18 Contribuziun per la citad da Berna
-
-La Confederaziun po pajar ina contribuziun a la citad da Berna per las prestaziuns culturalas spezialas ch’ella furnescha sco sedia da l’Assamblea federala e dal Cussegl federal.
+###### Art. 18[^24]
 
 ###### Art. 19 Promoziun da l’intermediaziun da l’art
 
@@ -215,7 +215,7 @@ Per promover las relaziuns internaziunalas po il Cussegl federal far contracts i
 
 ###### Art. 23 Mesiras da sustegn
 
-<sup>1</sup> Per las mesiras tenor ils artitgels 9*a*, 10, 12–15, 16 alineas 1 e 2 litera a, 17 e 18 sco er per las mesiras d’intermediaziun che stattan en in connex direct cun quellas è cumpetent l’Uffizi federal da cultura.<sup>[^21]</sup>
+<sup>1</sup> Per las mesiras tenor ils artitgels 9*a*, 10, 12–15, 16 alineas 1 e 2 litera a, 17 e 18 sco er per las mesiras d’intermediaziun che stattan en in connex direct cun quellas è cumpetent l’Uffizi federal da cultura.<sup>[^25]</sup>
 
 <sup>2</sup> Per las mesiras tenor ils artitgels 11, 16 alinea 2 litera b, 19, 20 e 21 è cumpetenta la fundaziun Pro Helvetia (art. 31–45).
 
@@ -231,7 +231,7 @@ Il Departament federal da l’intern (DFI) ed il Departament federal d’affars 
 
 <sup>2</sup> In sustegn po er vegnir dà cun cussegliar u cun far recumandaziuns sco er cun surpigliar patrunadis u tras autras prestaziuns betg monetaras.
 
-<sup>3</sup> Subsidis finanzials pon er vegnir concedids tras in contract da prestaziuns en il senn da l’artitgel 16 alinea 2 da la Lescha da subvenziuns dals 5 d’october 1990[^22].
+<sup>3</sup> Subsidis finanzials pon er vegnir concedids tras in contract da prestaziuns en il senn da l’artitgel 16 alinea 2 da la Lescha da subvenziuns dals 5 d’october 1990[^26].
 
 ###### Art. 26 Disposiziuns dal dretg processual
 
@@ -251,13 +251,13 @@ Il Departament federal da l’intern (DFI) ed il Departament federal d’affars 
 
 L’Assamblea federala permetta las suandantas limitas d’expensas ed ils suandants credits d’impegn:
 
-- a.<sup>[^23]</sup> mintgamai ina limita d’expensas per las mesiras tenor ils artitgels 9*a*, 10, 12–15, 16 alineas 1 e 2 litera a, 17 e 18 sco er per las mesiras tenor ils artitgels 11, 16 alinea 2 litera b e 19–21;
+- a.<sup>[^27]</sup> mintgamai ina limita d’expensas per las mesiras tenor ils artitgels 9*a*, 10, 12–15, 16 alineas 1 e 2 litera a, 17 e 18 sco er per las mesiras tenor ils artitgels 11, 16 alinea 2 litera b e 19–21;
 - b. las limitas d’expensas per ils secturs da promoziun da dretg spezial;
-- c. in credit general tenor l’artitgel 16*a* da la Lescha federala dal 1. da fanadur 1966[^24] davart la protecziun da la natira e da la patria, per il sectur protecziun da la patria e tgira da monuments.
+- c. in credit general tenor l’artitgel 16*a* da la Lescha federala dal 1. da fanadur 1966[^28] davart la protecziun da la natira e da la patria, per il sectur protecziun da la patria e tgira da monuments.
 
 ###### Art. 28 Concepts da promoziun
 
-<sup>1</sup> Il DFI decretescha concepts da promoziun per singuls secturs da la promoziun da la cultura tenor ils artitgels 9*a*, 10, 12–15, 16 alineas 1 e 2 litera a, 17 e 18.<sup>[^25]</sup>
+<sup>1</sup> Il DFI decretescha concepts da promoziun per singuls secturs da la promoziun da la cultura tenor ils artitgels 9*a*, 10, 12–15, 16 alineas 1 e 2 litera a, 17 e 18.<sup>[^29]</sup>
 
 <sup>2</sup> Ils concepts da promoziun fixeschan las finamiras da la promoziun, ils instruments da la promoziun ed ils criteris decisivs da la promoziun.
 
@@ -329,7 +329,7 @@ Il cussegl da fundaziun ha las suandantas incumbensas:
 - h. Cun resalva da l’approvaziun dal Cussegl federal decretescha el las cundiziuns d’engaschament.
 - i. El fixescha l’urden da gestiun e l’ordinaziun da contribuziuns da la fundaziun.
 
-<sup>6</sup> L’artitgel 6*a* da la Lescha davart il persunal da la Confederaziun dals 24 da mars 2000[^26] (LPers) vala tenor il senn per l’onurari dals commembers dal cussegl da fundaziun e per ulteriuras cundiziuns contractualas ch’èn vegnidas fixadas cun questas persunas.
+<sup>6</sup> L’artitgel 6*a* da la Lescha davart il persunal da la Confederaziun dals 24 da mars 2000[^30] (LPers) vala tenor il senn per l’onurari dals commembers dal cussegl da fundaziun e per ulteriuras cundiziuns contractualas ch’èn vegnidas fixadas cun questas persunas.
 
 ###### Art. 35 Direcziun
 
@@ -351,7 +351,7 @@ Il directur presidiescha la direcziun. El:
 
 <sup>1</sup> Il post da revisiun vegn elegì dal Cussegl federal.
 
-<sup>2</sup> Cun resalva da l’alinea 3, sa drizzan l’incumbensa d’examinaziun, la posiziun, la qualificaziun, l’independenza, la perioda d’uffizi e la rapportaziun dal post da revisiun confurm al senn tenor ils artitgels 727–731*a* dal Dretg d’obligaziuns[^27].
+<sup>2</sup> Cun resalva da l’alinea 3, sa drizzan l’incumbensa d’examinaziun, la posiziun, la qualificaziun, l’independenza, la perioda d’uffizi e la rapportaziun dal post da revisiun confurm al senn tenor ils artitgels 727–731*a* dal Dretg d’obligaziuns[^31].
 
 <sup>3</sup> Il post da revisiun preschenta al cussegl da fundaziun ed al Cussegl federal in rapport davart il resultat da l’examinaziun.
 
@@ -377,7 +377,7 @@ Il directur presidiescha la direcziun. El:
 
 <sup>1</sup> Il persunal da la fundaziun ed ils commembers da la direcziun vegnan engaschads tenor il dretg privat.
 
-<sup>2</sup> En sia politica da persunal resguarda la fundaziun ils artitgels 4 e 5 LPers[^28].
+<sup>2</sup> En sia politica da persunal resguarda la fundaziun ils artitgels 4 e 5 LPers[^32].
 
 <sup>3</sup> L’artitgel 6*a* LPers vala tenor il senn per il salari dal directur e dals ulteriurs commembers da la direcziun sco er per las cundiziuns contractualas ch’èn vegnidas fixadas cun questas persunas.
 
@@ -455,7 +455,7 @@ L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta.
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Entrada en vigur: 1. da schaner 2012[^29]<br>L’art. 9 entra en vigur il 1. da schaner 2013[^30]
+Entrada en vigur: 1. da schaner 2012[^33]<br>L’art. 9 entra en vigur il 1. da schaner 2013[^34]
 
 Agiunta
 
@@ -467,55 +467,59 @@ I
 
 Ils suandants decrets vegnan abolids:
 
-- 1. Lescha federala dals 19 da december 2003[^31] davart il pajament d’agids finanzials a la fundaziun Bibliomedia;
-- 2. Lescha federala dals 20 da mars 2008[^32] davart il pajament d’agids finanzials al Museum svizzer da transports;
-- 3. Lescha federala dals 16 da december 2005[^33] davart il pajament d’agids finanzials a l’uniun Memoriav;
-- 4. Conclus federal dals 22 da december 1887[^34] concernent l’avanzament e la promoziun da l’art en Svizra;
-- 5. Conclus federal dals 18 da december 1917[^35] concernent l’avanzament e la promoziun da l’art applitgà (industrial ed artisanal);
-- 6. Lescha federala dals 17 da december 1965[^36] davart la fundaziun Pro Helvetia;
-- 7. Lescha federala dals 7 d’october 1994[^37] davart la fundaziun «In futur per ils viagiants svizzers».
+- 1. Lescha federala dals 19 da december 2003[^35] davart il pajament d’agids finanzials a la fundaziun Bibliomedia;
+- 2. Lescha federala dals 20 da mars 2008[^36] davart il pajament d’agids finanzials al Museum svizzer da transports;
+- 3. Lescha federala dals 16 da december 2005[^37] davart il pajament d’agids finanzials a l’uniun Memoriav;
+- 4. Conclus federal dals 22 da december 1887[^38] concernent l’avanzament e la promoziun da l’art en Svizra;
+- 5. Conclus federal dals 18 da december 1917[^39] concernent l’avanzament e la promoziun da l’art applitgà (industrial ed artisanal);
+- 6. Lescha federala dals 17 da december 1965[^40] davart la fundaziun Pro Helvetia;
+- 7. Lescha federala dals 7 d’october 1994[^41] davart la fundaziun «In futur per ils viagiants svizzers».
 
 II
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-…[^38]
+…[^42]
 
 [^1]: SR 101
 [^2]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
 [^3]: BBl 2007 4819
 [^4]: BBl 2007 4857
-[^5]: SR 432.21
-[^6]: SR 432.30
-[^7]: [AS 1996 2280 2514; AS 2009 6605 agiunta cifra I]
-[^8]: SR 443.1
-[^9]: SR 444.1
-[^10]: SR 451
-[^11]: Integrà tras la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
-[^12]: SR 418.0
-[^13]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
-[^14]: Quest art. è entrà en vigur il 1. da schan. 2013 (AS 2012 6077).
-[^15]: SR 831.40
-[^16]: Integrà tras la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
+[^5]: Versiun tenor la cifra I da la LF dals 25 da sett. 2020, en vigur dapi il 1. da favr. 2021 (AS 2021 49; BBl 2020 3131).
+[^6]: SR 432.21
+[^7]: SR 432.30
+[^8]: [AS 1996 2280 2514; AS 2009 6605 agiunta cifra I]
+[^9]: SR 443.1
+[^10]: SR 444.1
+[^11]: SR 451
+[^12]: Integrà tras la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
+[^13]: SR 418.0
+[^14]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
+[^15]: Quest art. è entrà en vigur il 1. da schan. 2013 (AS 2012 6077).
+[^16]: SR 831.40
 [^17]: Integrà tras la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
 [^18]: Integrà tras la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
 [^19]: Integrà tras la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
-[^20]: Versiun tenor la cifra 16 da l’agiunta da la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
-[^21]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
-[^22]: SR 616.1
-[^23]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
-[^24]: SR 451
+[^20]: Integrà tras la cifra I da la LF dals 25 da sett. 2020, en vigur dapi il 1. da favr. 2021 (AS 2021 49; BBl 2020 3131).
+[^21]: Integrà tras la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
+[^22]: Versiun tenor la cifra 16 da l’agiunta da la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017 (AS 2016 689; BBl 2013 3729).
+[^23]: Versiun tenor la cifra I da la LF dals 25 da sett. 2020, en vigur dapi il 1. da favr. 2021 (AS 2021 49; BBl 2020 3131).
+[^24]: Abolì tras la cifra I da la LF dals 25 da sett. 2020, cun effect dapi il 1. da favr. 2021 (AS 2021 49; BBl 2020 3131).
 [^25]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
-[^26]: SR 172.220.1
-[^27]: SR 220
-[^28]: SR 172.220.1
-[^29]: COCF dals 20 da dec. 2011.
-[^30]: O dals 7 da nov. 2012.
-[^31]: [AS 2004 2077, 2008 319]
-[^32]: [AS 2008 3517]
-[^33]: [AS 2006 1255]
-[^34]: [CRLF 4 199]
-[^35]: [CRLF 4 212; AS 1991 857 agiunta cifra 6]
-[^36]: [AS 1966 665, 1981 821, 1993 879 agiunta 3 cifra 10, 2006 2197 agiunta cifra 42]
-[^37]: [AS 1996 3040]
-[^38]: Las midadas pon vegnir consultadas en la AS 2011 6127.
+[^26]: SR 616.1
+[^27]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
+[^28]: SR 451
+[^29]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015, en vigur dapi il 1. da schan. 2016 (AS 2015 5587; BBl 2015 497).
+[^30]: SR 172.220.1
+[^31]: SR 220
+[^32]: SR 172.220.1
+[^33]: COCF dals 20 da dec. 2011.
+[^34]: O dals 7 da nov. 2012.
+[^35]: [AS 2004 2077, 2008 319]
+[^36]: [AS 2008 3517]
+[^37]: [AS 2006 1255]
+[^38]: [BS 4 199]
+[^39]: [BS 4 212; AS 1991 857 agiunta cifra 6]
+[^40]: [AS 1966 665, 1981 821, 1993 879 agiunta 3 cifra 10, 2006 2197 agiunta cifra 42]
+[^41]: [AS 1996 3040]
+[^42]: Las midadas pon vegnir consultadas en la AS 2011 6127.

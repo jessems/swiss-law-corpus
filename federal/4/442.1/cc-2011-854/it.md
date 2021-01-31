@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/854"
 title: "Legge federale dell' 11 dicembre 2009 sulla promozione della cultura (Legge sulla promozione della cultura, LPCu)"
 short: "LPCu"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2011-854-20170101-it-xml-1.xml"
+version: "2021-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2011-854-20210201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla promozione della cultura
 
 (Legge sulla promozione della cultura, LPCu)
 
-dell’11 dicembre 2009 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
+dell’11 dicembre 2009 (Stato 1° febbraio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -32,9 +32,9 @@ La presente legge disciplina:
 
 - a.
   la promozione della cultura da parte della Confederazione nei settori seguenti:
-  - 1. salvaguardia del patrimonio culturale,
+  - 1.[^5] salvaguardia del patrimonio culturale materiale e immateriale,
   - 2. creazione artistica e culturale, compresa la promozione delle nuove leve,
-  - 3.[^5] mediazione dell’arte e della cultura,
+  - 3.[^6] mediazione dell’arte e della cultura,
   - 4. scambi tra le comunità culturali e linguistiche in Svizzera,
   - 5. scambi culturali con l’estero;
 - b. l’organizzazione della Fondazione Pro Helvetia.
@@ -45,13 +45,13 @@ La presente legge disciplina:
 
 È fatta salva la promozione della cultura da parte della Confederazione secondo le leggi speciali seguenti:
 
-- a. legge del 18 dicembre 1992[^6] sulla Biblioteca nazionale;
-- b. legge del 12 giugno 2009[^7] sui musei e le collezioni;
-- c. legge federale del 6 ottobre 1995<sup>[^8]</sup> sugli aiuti finanziari per la salvaguardia e la promozione della lingua e cultura romancia e italiana;
-- d. legge del 14 dicembre 2001[^9] sul cinema;
-- e. legge del 20 giugno 2003[^10] sul trasferimento dei beni culturali;
-- f. legge federale del 1° luglio 1966[^11] sulla protezione della natura e del paesaggio;
-- g.[^12] legge del 21 marzo 2014[^13] sulle scuole svizzere all’estero.
+- a. legge del 18 dicembre 1992[^7] sulla Biblioteca nazionale;
+- b. legge del 12 giugno 2009[^8] sui musei e le collezioni;
+- c. legge federale del 6 ottobre 1995<sup>[^9]</sup> sugli aiuti finanziari per la salvaguardia e la promozione della lingua e cultura romancia e italiana;
+- d. legge del 14 dicembre 2001[^10] sul cinema;
+- e. legge del 20 giugno 2003[^11] sul trasferimento dei beni culturali;
+- f. legge federale del 1° luglio 1966[^12] sulla protezione della natura e del paesaggio;
+- g.[^13] legge del 21 marzo 2014[^14] sulle scuole svizzere all’estero.
 
 <sup>2</sup> Sono tuttavia applicabili le disposizioni concernenti il finanziamento di cui all’articolo 27.
 
@@ -81,7 +81,7 @@ Nell’ambito delle sue competenze, la Confederazione completa le attività dei 
 
 ###### Art. 6 Interesse nazionale
 
-<sup>1</sup> Fatto salvo l’articolo 12, la Confederazione sostiene soltanto progetti, istituzioni e organizzazioni d’interesse nazionale.[^14]
+<sup>1</sup> Fatto salvo l’articolo 12, la Confederazione sostiene soltanto progetti, istituzioni e organizzazioni d’interesse nazionale.[^15]
 
 <sup>2</sup>
 
@@ -91,7 +91,7 @@ L’interesse nazionale è dato segnatamente se:
 - b. un progetto ha una portata sovraregionale, in particolare interessa più regioni linguistiche;
 - c. il talento artistico straordinario di una persona promette esiti artistici di livello nazionale o internazionale;
 - d. un’organizzazione fornisce un contributo essenziale all’interattività fra operatori culturali, professionisti o no, di diverse regioni linguistiche o di diverse aree della Svizzera;
-- e.[^15] un progetto è particolarmente innovativo negli ambiti della creazione artistica o della mediazione culturale;
+- e.[^16] un progetto è particolarmente innovativo negli ambiti della creazione artistica o della mediazione culturale;
 - f. una manifestazione culturale è unica nel suo genere e ha rilevanza a livello nazionale o internazionale;
 - g. un progetto contribuisce in modo essenziale agli scambi culturali nazionali o internazionali.
 
@@ -108,18 +108,18 @@ La Confederazione sostiene a titolo prioritario progetti che:
 
 ## Sezione 2: Misure promozionali e di sostegno
 
-###### Art. 9[^16] Sicurezza sociale degli operatori culturali
+###### Art. 9[^17] Sicurezza sociale degli operatori culturali
 
 <sup>1</sup>
 
 La Confederazione e la Fondazione Pro Helvetia versano una percentuale degli aiuti finanziari da loro assegnati agli operatori culturali:
 
 - a. alla cassa pensioni dell’operatore culturale che riceve l’aiuto finanziario; o
-- b. a un’altra forma previdenziale dello stesso ai sensi dell’articolo 82 capoverso 2 della legge federale del 25 giugno 1982[^17] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+- b. a un’altra forma previdenziale dello stesso ai sensi dell’articolo 82 capoverso 2 della legge federale del 25 giugno 1982[^18] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 <sup>2</sup> Il Consiglio federale stabilisce la percentuale di cui al capoverso 1.
 
-###### Art. 9a[^18] Partecipazione culturale
+###### Art. 9a[^19] Partecipazione culturale
 
 La Confederazione può sostenere progetti volti a rafforzare la partecipazione della popolazione alla vita culturale.
 
@@ -137,11 +137,13 @@ La Confederazione può promuovere le nuove leve culturali e artistiche mediante 
 
 <sup>1</sup> La Confederazione promuove la formazione musicale a complemento delle misure prese dai Cantoni e dai Comuni.
 
-<sup>2</sup> Promuove la formazione e la formazione continua dei monitori nonché le offerte di campi e corsi di musica per bambini e giovani. A tale scopo gestisce il programma Gioventù e Musica.[^19]
+<sup>2</sup> Promuove la formazione e la formazione continua dei monitori nonché le offerte di campi e corsi di musica per bambini e giovani. A tale scopo gestisce il programma Gioventù e Musica.[^20]
 
-<sup>3</sup> Può affidare a terzi l’attuazione del programma Gioventù e Musica.[^20]
+<sup>3</sup> Può affidare a terzi l’attuazione del programma Gioventù e Musica.[^21]
 
-###### Art. 12a[^21] Tariffe delle scuole di musica
+<sup>4</sup> Promuove i talenti musicali mediante misure specifiche.[^22]
+
+###### Art. 12a[^23] Tariffe delle scuole di musica
 
 <sup>1</sup> Le scuole di musica sostenute da Cantoni o Comuni prevedono per tutti i bambini e giovani fino alla conclusione del livello secondario II tariffe chiaramente inferiori a quelle applicate agli adulti.
 
@@ -159,7 +161,7 @@ La Confederazione può:
 
 La Confederazione può sostenere organizzazioni di operatori culturali, professionisti o no.
 
-###### Art. 15[^22] Promozione della lettura e della letteratura
+###### Art. 15[^24] Promozione della lettura e della letteratura
 
 La Confederazione può prendere misure destinate a promuovere la lettura e la letteratura.
 
@@ -174,15 +176,13 @@ Può sostenere progetti che:
 - a. nel quadro di manifestazioni speciali forniscono un contributo culturale e si rivolgono a un vasto pubblico; o
 - b. sono particolarmente innovativi e atti a fornire nuovi stimoli culturali.
 
-###### Art. 17 Sostegno delle comunità nomadi
+###### Art. 17[^25] Jenisch, Sinti e stile di vita nomade
 
-La Confederazione può prendere misure al fine di permettere alle comunità nomadi uno stile di vita consono alla loro cultura.
+La Confederazione può prendere misure al fine di promuovere la cultura degli Jenisch e dei Sinti e di permettere lo stile di vita nomade.
 
-###### Art. 18 Contributo alla città di Berna
+###### Art. 18[^26]
 
-La Confederazione può versare un contributo alla città di Berna per le prestazioni culturali particolari che essa fornisce in quanto sede dell’Assemblea federale e del Consiglio federale.
-
-###### Art. 19 Promozione della mediazione artistica[^23]
+###### Art. 1 Promozione della mediazione artistica[^27]
 
 La Confederazione può prendere misure affinché un’opera o una produzione artistica sia resa più accessibile al pubblico.
 
@@ -213,7 +213,7 @@ Il Consiglio federale può, al fine di promuovere le relazioni internazionali, c
 
 ###### Art. 23 Misure di sostegno
 
-<sup>1</sup> Le misure di cui agli articoli 9*a*, 10, 12–15, 16 capoversi 1 e 2 lettera a, 17 e 18 nonché le misure di mediazione a esse direttamente connesse sono di competenza dell’Ufficio federale della cultura.[^24]
+<sup>1</sup> Le misure di cui agli articoli 9*a*, 10, 12–15, 16 capoversi 1 e 2 lettera a, 17 e 18 nonché le misure di mediazione a esse direttamente connesse sono di competenza dell’Ufficio federale della cultura.[^28]
 
 <sup>2</sup> Le misure di cui agli articoli 11, 16 capoverso 2 lettera b, 19, 20 e 21 sono di competenza della Fondazione Pro Helvetia (art. 31–45).
 
@@ -229,7 +229,7 @@ Il Dipartimento federale dell’interno (DFI) e il Dipartimento federale degli a
 
 <sup>2</sup> Un sostegno può essere accordato anche in forma di consulenza o di raccomandazioni, nonché mediante l’assunzione di patronati o mediante altre prestazioni non finanziarie.
 
-<sup>3</sup> Gli aiuti finanziari possono essere accordati anche mediante un contratto di prestazioni ai sensi dell’articolo 16 capoverso 2 della legge del 5 ottobre 1990[^25] sui sussidi.
+<sup>3</sup> Gli aiuti finanziari possono essere accordati anche mediante un contratto di prestazioni ai sensi dell’articolo 16 capoverso 2 della legge del 5 ottobre 1990[^29] sui sussidi.
 
 ###### Art. 26 Disposizioni procedurali
 
@@ -249,13 +249,13 @@ Il Dipartimento federale dell’interno (DFI) e il Dipartimento federale degli a
 
 L’Assemblea federale autorizza i seguenti limiti di spesa e crediti d’impegno:
 
-- a.[^26] limiti di spesa rispettivamente per le misure di cui agli articoli 9*a*, 10, 12–15, 16 capoversi 1 e 2 lettera a, 17 e 18 nonché per le misure di cui agli articoli 11, 16 capoverso 2 lettera b e 19–21;
+- a.[^30] limiti di spesa rispettivamente per le misure di cui agli articoli 9*a*, 10, 12–15, 16 capoversi 1 e 2 lettera a, 17 e 18 nonché per le misure di cui agli articoli 11, 16 capoverso 2 lettera b e 19–21;
 - b. limiti di spesa per i settori della promozione disciplinati in leggi speciali;
-- c. un credito quadro secondo l’articolo 16*a* della legge federale del 1° luglio 1966[^27] sulla protezione della natura e del paesaggio per il settore della protezione del paesaggio e della conservazione dei monumenti storici.
+- c. un credito quadro secondo l’articolo 16*a* della legge federale del 1° luglio 1966[^31] sulla protezione della natura e del paesaggio per il settore della protezione del paesaggio e della conservazione dei monumenti storici.
 
 ###### Art. 28 Strategie promozionali
 
-<sup>1</sup> Il DFI elabora strategie promozionali per singoli ambiti della promozione della cultura di cui agli articoli 9*a*, 10, 12–15, 16 capoversi 1 e 2 lettera a, 17 e 18.[^28]
+<sup>1</sup> Il DFI elabora strategie promozionali per singoli ambiti della promozione della cultura di cui agli articoli 9*a*, 10, 12–15, 16 capoversi 1 e 2 lettera a, 17 e 18.[^32]
 
 <sup>2</sup> Le strategie definiscono gli obiettivi promozionali, gli strumenti promozionali e i criteri determinanti per la promozione.
 
@@ -327,7 +327,7 @@ Il consiglio di fondazione ha i compiti seguenti:
 - h. disciplina le condizioni di assunzione, fatta salva l’approvazione del Consiglio federale;
 - i. emana il regolamento interno e l’ordinanza sui sussidi della Fondazione.
 
-<sup>6</sup> L’articolo 6*a* della legge del 24 marzo 2000[^29] sul personale federale (LPers) si applica per analogia agli onorari e alle altre condizioni contrattuali convenute con i membri del consiglio di fondazione.
+<sup>6</sup> L’articolo 6*a* della legge del 24 marzo 2000[^33] sul personale federale (LPers) si applica per analogia agli onorari e alle altre condizioni contrattuali convenute con i membri del consiglio di fondazione.
 
 ###### Art. 35 Direzione
 
@@ -349,7 +349,7 @@ Il direttore presiede la direzione. Egli:
 
 <sup>1</sup> L’ufficio di revisione è nominato dal Consiglio federale.
 
-<sup>2</sup> Il mandato, lo statuto, le qualifiche, l’indipendenza, la durata del mandato e il rendiconto dell’ufficio di revisione sono retti per analogia dagli articoli 727–731*a* del Codice delle obbligazioni[^30], fatto salvo il capoverso 3.
+<sup>2</sup> Il mandato, lo statuto, le qualifiche, l’indipendenza, la durata del mandato e il rendiconto dell’ufficio di revisione sono retti per analogia dagli articoli 727–731*a* del Codice delle obbligazioni[^34], fatto salvo il capoverso 3.
 
 <sup>3</sup> L’ufficio di revisione rende conto del risultato della sua verifica al consiglio di fondazione e al Consiglio federale.
 
@@ -375,7 +375,7 @@ Il direttore presiede la direzione. Egli:
 
 <sup>1</sup> Il personale della Fondazione e i membri della direzione sono assunti in base a contratti di diritto privato.
 
-<sup>2</sup> La Fondazione tiene conto, nella sua politica del personale, degli articoli 4 e 5 LPers[^31].
+<sup>2</sup> La Fondazione tiene conto, nella sua politica del personale, degli articoli 4 e 5 LPers[^35].
 
 <sup>3</sup> L’articolo 6*a* LPers si applica per analogia allo stipendio e alle altre condizioni contrattuali convenute con il direttore e con gli altri membri della direzione.
 
@@ -453,7 +453,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2012[^32]<br>Art. 9: 1° gennaio 2013[^33]
+Data dell’entrata in vigore: 1° gennaio 2012[^36]<br>Art. 9: 1° gennaio 2013[^37]
 
 Allegato
 
@@ -465,58 +465,62 @@ I
 
 Sono abrogati:
 
-- 1. la legge federale del 19 dicembre 2003[^34] sull’erogazione di aiuti finanziari alla Fondazione Bibliomedia;
-- 2. la legge federale del 20 marzo 2008[^35] sull’erogazione di aiuti finanziari al Museo svizzero dei trasporti;
-- 3. la legge federale del 16 dicembre 2005[^36] sull’erogazione di aiuti finanziari all’Associazione Memoriav;
-- 4. la risoluzione federale del 22 dicembre 1887[^37] per il promovimento e l’incoraggiamento delle arti nella Svizzera;
-- 5. il decreto federale del 18 dicembre 1917[^38] sull’incoraggiamento e l’incremento dell’arte applicata (arte decorativa e industriale);
-- 6. la legge federale del 17 dicembre 1965[^39] concernente la Fondazione «Pro Helvetia»;
-- 7. la legge federale del 7 ottobre 1994[^40] concernente la Fondazione «Un futuro per i nomadi svizzeri».
+- 1. la legge federale del 19 dicembre 2003[^38] sull’erogazione di aiuti finanziari alla Fondazione Bibliomedia;
+- 2. la legge federale del 20 marzo 2008[^39] sull’erogazione di aiuti finanziari al Museo svizzero dei trasporti;
+- 3. la legge federale del 16 dicembre 2005[^40] sull’erogazione di aiuti finanziari all’Associazione Memoriav;
+- 4. la risoluzione federale del 22 dicembre 1887[^41] per il promovimento e l’incoraggiamento delle arti nella Svizzera;
+- 5. il decreto federale del 18 dicembre 1917[^42] sull’incoraggiamento e l’incremento dell’arte applicata (arte decorativa e industriale);
+- 6. la legge federale del 17 dicembre 1965[^43] concernente la Fondazione «Pro Helvetia»;
+- 7. la legge federale del 7 ottobre 1994[^44] concernente la Fondazione «Un futuro per i nomadi svizzeri».
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^41]
+...[^45]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
 [^3]: FF 2007 4421
 [^4]: FF 2007 4459
-[^5]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^6]: RS 432.21
-[^7]: RS 432.30
-[^8]: [RU 1996 2280 2514. RU 2009 6605 all. n. I]
-[^9]: RS 443.1
-[^10]: RS 444.1
-[^11]: RS 451
-[^12]: Introdotta n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
-[^13]: RS 418.0
-[^14]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
-[^15]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^16]: In vigore dal 1° gen. 2013.
-[^17]: RS 831.40
-[^18]: Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^5]: Nuovo testo giusta il n. I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 49; FF 2020 2813).
+[^6]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^7]: RS 432.21
+[^8]: RS 432.30
+[^9]: [RU 1996 2280 2514. RU 2009 6605 all. n. I]
+[^10]: RS 443.1
+[^11]: RS 444.1
+[^12]: RS 451
+[^13]: Introdotta n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^14]: RS 418.0
+[^15]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^16]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^17]: In vigore dal 1° gen. 2013.
+[^18]: RS 831.40
 [^19]: Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
 [^20]: Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
 [^21]: Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
-[^22]: Nuovo testo giusta il n. 16 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^23]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^24]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
-[^25]: RS 616.1
-[^26]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
-[^27]: RS 451
+[^22]: Introdotto dal n. I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 49; FF 2020 2813).
+[^23]: Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^24]: Nuovo testo giusta il n. 16 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^25]: Nuovo testo giusta il n. I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 49; FF 2020 2813).
+[^26]: Abrogato dal n. I della LF del 25 set. 2020, con effetto dal 1° feb. 2021 (RU 2021 49; FF 2020 2813).
+[^27]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^28]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
-[^29]: RS 172.220.1
-[^30]: RS 220
-[^31]: RS 172.220.1
-[^32]: DCF del 20 dic. 2011
-[^33]: DCF del 7 nov. 2012 (RU 2012 6077).
-[^34]: [RU 2004 2077, 2008 319]
-[^35]: [RU 2008 3517]
-[^36]: [RU 2006 1255]
-[^37]: [CS 4 202]
-[^38]: [CS 4 215; RU 1991 857 appendice n. 6]
-[^39]: [RU 1966 685, 1981 821, 1993 879 all. 3 n. 10, 2006 2197 all. n. 42]
-[^40]: [RU 1996 3040]
-[^41]: Le mod. possono essere consultate alla RU 2011 6127.
+[^29]: RS 616.1
+[^30]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^31]: RS 451
+[^32]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^33]: RS 172.220.1
+[^34]: RS 220
+[^35]: RS 172.220.1
+[^36]: DCF del 20 dic. 2011
+[^37]: DCF del 7 nov. 2012 (RU 2012 6077).
+[^38]: [RU 2004 2077, 2008 319]
+[^39]: [RU 2008 3517]
+[^40]: [RU 2006 1255]
+[^41]: [CS 4 202]
+[^42]: [CS 4 215; RU 1991 857 appendice n. 6]
+[^43]: [RU 1966 685, 1981 821, 1993 879 all. 3 n. 10, 2006 2197 all. n. 42]
+[^44]: [RU 1996 3040]
+[^45]: Le mod. possono essere consultate alla RU 2011 6127.
