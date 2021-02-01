@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Internationales Kaffee-Übereinkommen von 2007 vom 28. September 2007 (mit Anlagen und Resolution)"
 lang: "de"
-version: "2020-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20201202/de/xml/fedlex-data-admin-ch-eli-cc-2011-608-20201202-de-xml-1.xml"
+version: "2021-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20210202/de/xml/fedlex-data-admin-ch-eli-cc-2011-608-20210202-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2009
 
 Für die Schweiz in Kraft getreten am 2. Februar 2011
 
-(Stand am 2. Dezember 2020)
+(Stand am 2. Februar 2021)
 
 *Präambel*
 
@@ -522,7 +522,7 @@ Stellt der Rat fest, dass ein Mitglied seine Verpflichtungen aus diesem Überein
 
 <sup>(2)</sup> Der Rat überprüft dieses Übereinkommen fünf Jahre nach seinem Inkrafttreten und trifft gegebenenfalls erforderliche Massnahmen.
 
-<sup>(3)</sup> Der Rat kann beschliessen, dieses Übereinkommen über sein Ablaufdatum hinaus für einen oder mehrere aufeinander folgende Zeiträume, die insgesamt acht Jahre nicht überschreiten dürfen, zu verlängern. Jedes Mitglied, das einer derartigen Verlängerung dieses Übereinkommens nicht zustimmt, teilt dies dem Rat und dem Depositar vor Beginn des Verlängerungszeitraums schriftlich mit und scheidet mit Beginn des Verlängerungszeitraums von der Teilnahme am Übereinkommen aus.
+<sup>(3)</sup> Der Rat kann beschliessen, dieses Übereinkommen über sein Ablaufdatum hinaus für einen oder mehrere aufeinander folgende Zeiträume, die insgesamt acht Jahre nicht überschreiten dürfen, zu verlängern[^8]. Jedes Mitglied, das einer derartigen Verlängerung dieses Übereinkommens nicht zustimmt, teilt dies dem Rat und dem Depositar vor Beginn des Verlängerungszeitraums schriftlich mit und scheidet mit Beginn des Verlängerungszeitraums von der Teilnahme am Übereinkommen aus.
 
 <sup>(4)</sup> Der Rat kann jederzeit die Ausserkraftsetzung dieses Übereinkommens beschliessen. Es wird zu einem vom Rat zu beschliessenden Zeitpunkt ausser Kraft gesetzt.
 
@@ -586,7 +586,7 @@ dass die Sektion für Verträge der Vereinten Nationen in New York den Exekutivd
 
 dass der Rat festgehalten hat, der Exekutivdirektor werde die rechtlichen und finanziellen Optionen für die Bestimmung eines Depositars des Übereinkommens von 2007 prüfen;
 
-dass Absatz 1 von Artikel 76 (Verwahrer von Verträgen) des Wiener Übereinkommens von 1969[^8] über das Recht der Verträge festhält, dass der Verwahrer eines Vertrags von den Verhandlungsstaaten bestimmt werden kann und dass einzelne oder mehrere Staaten, eine internationale Organisation oder der leitende Verwaltungsbeamte einer internationalen Organisation Verwahrer sein können; und
+dass Absatz 1 von Artikel 76 (Verwahrer von Verträgen) des Wiener Übereinkommens von 1969[^9] über das Recht der Verträge festhält, dass der Verwahrer eines Vertrags von den Verhandlungsstaaten bestimmt werden kann und dass einzelne oder mehrere Staaten, eine internationale Organisation oder der leitende Verwaltungsbeamte einer internationalen Organisation Verwahrer sein können; und
 
 dass Absatz 10 von Artikel 2 des Internationalen Kaffee-Übereinkommens von 2007 festhält, dass der Rat den Depositar in einem durch Konsens getroffenen Entscheid bis spätestens 31. Januar 2008 bestimmt und dass dieser Entscheid integraler Bestandteil des Übereinkommens von 2007 ist,
 
@@ -666,4 +666,5 @@ Geltungsbereich am 2. Dezember 2020
 [^5]: [AS 1984 107]
 [^6]: [AS 1996 116]
 [^7]: [AS 2005 2647]
-[^8]: SR 0.111
+[^8]: Mittels Resolution Nr. 471 vom 11. Sept. 2020 wurde beschlossen, die Geltungsdauer des Übereink. bis zum 2. Febr. 2022 zu verlängern (AS 2020 6601).
+[^9]: SR 0.111
