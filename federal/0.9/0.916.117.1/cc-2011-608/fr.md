@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accord international de 2007 sur le café du 28 septembre 2007 (avec annexe et résolution)"
 lang: "fr"
-version: "2020-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20201202/fr/xml/fedlex-data-admin-ch-eli-cc-2011-608-20201202-fr-xml-1.xml"
+version: "2021-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20210202/fr/xml/fedlex-data-admin-ch-eli-cc-2011-608-20210202-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 11 septembre 2009
 
 Entré en vigueur pour la Suisse le 2 février 2011
 
-(Etat le 2 décembre 2020)
+(Etat le 2 février 2021)
 
 *Préambule*
 
@@ -510,7 +510,7 @@ Si le Conseil considère qu’un Membre a commis une infraction aux obligations 
 
 2) Le Conseil passe en revue le présent Accord cinq ans après son entrée en vigueur et prend les décisions appropriées.
 
-3) Le Conseil peut décider de proroger le présent Accord au-delà de sa date d’expiration pour une ou plusieurs périodes successives ne dépassant pas huit années au total. Tout Membre qui n’est pas en mesure d’accepter une telle prorogation du présent Accord en informe par écrit le Conseil et le dépositaire avant le début de la période de prorogation et cesse d’être Partie à l’Accord dès le début de la période de prorogation.
+3) Le Conseil peut décider de proroger le présent Accord au-delà de sa date d’expiration pour une ou plusieurs périodes successives ne dépassant pas huit années au total.[^8] Tout Membre qui n’est pas en mesure d’accepter une telle prorogation du présent Accord en informe par écrit le Conseil et le dépositaire avant le début de la période de prorogation et cesse d’être Partie à l’Accord dès le début de la période de prorogation.
 
 4) Le Conseil peut, à tout moment décider de résilier le présent Accord. La résiliation prend effet à dater du moment que le Conseil décide.
 
@@ -574,7 +574,7 @@ que la Section des traités de l’Organisation des Nations Unies à New York a 
 
 qu’il a noté que le Directeur exécutif examinerait les options juridiques et financières de désignation d’un dépositaire de l’Accord de 2007;
 
-que le par. 1) de l’art. 76 (Dépositaires des traités) de la Convention de Vienne de 1969 sur le droit des traités[^8] dispose que la désignation du dépositaire d’un traité peut être effectuée par les États ayant participé à la négociation et que le dépositaire peut être un ou plusieurs États, une organisation internationale ou le principal fonctionnaire administratif d’une telle organisation, et
+que le par. 1) de l’art. 76 (Dépositaires des traités) de la Convention de Vienne de 1969 sur le droit des traités[^9] dispose que la désignation du dépositaire d’un traité peut être effectuée par les États ayant participé à la négociation et que le dépositaire peut être un ou plusieurs États, une organisation internationale ou le principal fonctionnaire administratif d’une telle organisation, et
 
 que le par. 10) de l’art. 2 de l’Accord international de 2007 sur le Café dispose que le Conseil désigne le dépositaire par une décision prise par consensus avant le 31 janvier 2008 au plus tard et que cette décision fait partie intégrante de l’Accord de 2007,
 
@@ -654,4 +654,5 @@ Champ d’application le 2 décembre 2020
 [^5]: [RO 1984 107]
 [^6]: [RO 1996 116]
 [^7]: [RO 2005 2647]
-[^8]: RS 0.111
+[^8]: Prorogé jusqu’au 2 fév. 2022 par la résolution no 471 du 11 septembre 2020 (RO 2020 6601).
+[^9]: RS 0.111

@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accordo internazionale del 2007 sul caffè del 28 settembre 2007 (con all. e Risoluzione)"
 lang: "it"
-version: "2020-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20201202/it/xml/fedlex-data-admin-ch-eli-cc-2011-608-20201202-it-xml-1.xml"
+version: "2021-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20210202/it/xml/fedlex-data-admin-ch-eli-cc-2011-608-20210202-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera l’11 settembre 2009
 
 Entrato in vigore per la Svizzera il 2 febbraio 2011
 
-(Stato 2 dicembre 2020)
+(Stato 2 febbraio 2021)
 
 *Preambolo*
 
@@ -510,7 +510,7 @@ Se considera che un Membro abbia commesso un’infrazione agli obblighi che gli 
 
 2) Il Consiglio riesamina il presente Accordo cinque anni dopo la sua entrata in vigore e prende le decisioni appropriate.
 
-3) Il Consiglio può decidere di prorogare il presente Accordo oltre la data di scadenza per uno o più periodi successivi che non eccedano otto anni in totale. Il Membro che non accetta tale proroga del presente Accordo ne informa per scritto il Consiglio e il depositario prima dell’inizio del periodo di proroga e cessa di essere Parte del presente Accordo a decorrere dall’inizio del periodo di proroga.
+3) Il Consiglio può decidere di prorogare il presente Accordo oltre la data di scadenza per uno o più periodi successivi che non eccedano otto anni in totale.[^8] Il Membro che non accetta tale proroga del presente Accordo ne informa per scritto il Consiglio e il depositario prima dell’inizio del periodo di proroga e cessa di essere Parte del presente Accordo a decorrere dall’inizio del periodo di proroga.
 
 4) Il Consiglio ha facoltà di risolvere in qualsiasi momento il presente Accordo. La rescissione ha effetto alla data decisa dal Consiglio.
 
@@ -574,7 +574,7 @@ la sezione dei trattati dell’Organizzazione delle Nazioni Unite a New York ha 
 
 ha preso atto che il direttore esecutivo avrebbe esaminato le opzioni giuridiche e finanziarie di designazione di un depositario dell’Accordo del 2007;
 
-il paragrafo 1) dell’articolo 76 (Depositari dei trattati) della Convenzione di Vienna del 1969[^8] sul diritto dei trattati dispone che la designazione del depositario di un trattato può essere fatta dagli Stati che hanno preso parte ai negoziati e che possono essere designati come depositari uno o più Stati, un’organizzazione internazionale o il funzionario amministrativo più elevato in grado dell’organizzazione stessa; e
+il paragrafo 1) dell’articolo 76 (Depositari dei trattati) della Convenzione di Vienna del 1969[^9] sul diritto dei trattati dispone che la designazione del depositario di un trattato può essere fatta dagli Stati che hanno preso parte ai negoziati e che possono essere designati come depositari uno o più Stati, un’organizzazione internazionale o il funzionario amministrativo più elevato in grado dell’organizzazione stessa; e
 
 il paragrafo 10) dell’articolo 2 dell’Accordo internazionale del 2007 sul caffè prevede che il depositario venga designato con decisione presa consensualmente dal Consiglio internazionale del caffè entro il 31 gennaio 2008 e che tale decisione costituisca parte integrante dell’Accordo del 2007,
 
@@ -654,4 +654,5 @@ Campo d’applicazione il 2 dicembre 2020
 [^5]: [RU 1984 107]
 [^6]: [RU 1996 116]
 [^7]: [RU 2005 2647]
-[^8]: RS 0.111
+[^8]: Validità prorogata per un anno al 2 feb. 2022. mediante risoluzione 471 dell’11 set. 2020 (RU 2020 6601).
+[^9]: RS 0.111
