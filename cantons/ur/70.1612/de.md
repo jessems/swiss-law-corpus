@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "70.1612"
 title: "ERLASS über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der COVID-19-Epidemie"
 lang: "de"
-version: "2020-12-22"
-source: "https://www.lexfind.ch/tolv/194309/de"
+version: "2021-02-03"
+source: "https://www.lexfind.ch/tolv/196068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33097"
 format: "pdf"
 ---
@@ -107,18 +107,20 @@ Inkrafttreten und Befristung
 bis zum 30. Juni 2021. Je nach Entwicklung der Lage kann seine Geltungsdauer verlängert werden.
 2 Der Erlass wird dem Landrat unterbreitet, der über seine weitere Geltung
 
-und Befristung entscheidet.
+und Befristung entscheidet.6
 
 Im Namen des Regierungsrats
 
 SR 951.262
 RB 70.1611
+4
 RB 70.1611
 5
 Veröffentlichung im ausserordentlichen Verfahren
+6
+Fassung gemäss LRB vom 3. Februar 2021
 2
 3
-4
 
 2
 
