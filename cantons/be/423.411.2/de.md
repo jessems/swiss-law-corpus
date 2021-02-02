@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.2"
 title: "Einführungsverordnung zur eidgenössischen Covid-19-Gesetzgebung im Kulturbereich"
 lang: "de"
-version: "2020-12-01"
-source: "https://www.lexfind.ch/tolv/192381/de"
+version: "2021-02-03"
+source: "https://www.lexfind.ch/tolv/202077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33095"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zur eidgenössischen Covid-19-Gesetzgebung im
 Kulturbereich (EV Covid-19 Kultur)
-vom 25.11.2020 (Stand 01.12.2020)
+vom 25.11.2020 (Stand 03.02.2021)
 
 Der Regierungsrat des Kantons Bern,
 in Ausführung von Artikel 11 Absatz 3 des Bundesgesetzes vom 25. September
@@ -28,12 +28,13 @@ beschliesst:
 Art. 1
 Gegenstand
 1
-Diese Verordnung regelt den Vollzug der folgenden Massnahmen für Kulturunternehmen nach der eidgenössischen Covid-19-Gesetzgebung im Kulturbereich:
-a
-b
+Diese Verordnung regelt den Vollzug der folgenden Massnahmen nach der
+eidgenössischen Covid-19-Gesetzgebung im Kulturbereich: *
+a*
+b*
 
-Ausfallentschädigungen,
-Beiträge an Transformationsprojekte.
+Ausfallentschädigungen für Kulturunternehmen und Kulturschaffende,
+Beiträge an Transformationsprojekte für Kulturunternehmen.
 
 Art. 2
 Erweiterung des Begriffs Kulturbereich
@@ -65,15 +66,17 @@ c
 Literatur: Erfasst sind auch Buchprojekte von Verlagen, wenn diese Buchprojekte den Kulturbereich betreffen, sowie Vermittlungsprojekte und -veranstaltungen von Buchhandlungen und Bibliotheken.
 
 Art. 3
-Höhe der Ausfallentschädigung
+Höhe der Ausfallentschädigungen *
 1
-Die Ausfallentschädigung nach Artikel 5 Absatz 2 Covid-19-Kulturverordnung
+Die Ausfallentschädigungen nach Artikel 5 Absatz 2 Covid-19-Kulturverordnung decken höchstens 80 Prozent des finanziellen Schadens. *
+2
+
 a
 b
 
-deckt pro Kulturunternehmen höchstens 80 Prozent des finanziellen
-Schadens,
-beträgt pro Kulturunternehmen höchstens 500'000 Franken.
+Sie betragen höchstens 500'000 Franken pro *
+Kulturunternehmen oder
+Kulturschaffende oder Kulturschaffenden.
 
 Art. 4
 Verfahren und Zuständigkeiten
@@ -100,6 +103,33 @@ für Beiträge über 50'000 bis 500'000 Franken die Bildungs- und Kulturdirektio
 Die Befugnis des Bernjurassischen Rats nach Artikel 15 Absatz 1 des Gesetzes vom 13. September 2004 über das Sonderstatut des Berner Juras und
 über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
 (Sonderstatutsgesetz, SStG)1) gilt nicht für die Massnahmen nach dieser Verordnung.
+Art. 4a *
+Datenbearbeitung
+1
+Die Bildungs- und Kulturdirektion bearbeitet alle Personendaten, die sie für
+die Erfüllung ihrer Aufgaben gemäss eidgenössischer Covid-19-Gesetzgebung
+im Kulturbereich benötigt.
+2
+
+Sie kann die benötigten Daten bei folgenden Behörden und Dritten einholen
+und an diese bekanntgeben:
+a
+1)
+
+Verein Suisseculture Sociale,
+BSG 102.1
+
+3
+
+423.411.2
+
+b
+c
+
+Privatversicherungen sowie
+zuständige Stellen des Bundes, der Kantone und der Gemeinden.
+3
+Die Gesuchstellerinnen und Gesuchsteller werden angemessen über den Datenaustausch mit Behörden und Dritten informiert.
 Art. 5
 Mittelvorbehalt
 1
@@ -108,15 +138,6 @@ Art. 6
 Prioritätenordnung für Beiträge an Transformationsprojekte
 1
 Für Beiträge an Transformationsprojekte stehen maximal 30 Prozent der Mittel zur Verfügung.
-
-1)
-
-BSG 102.1
-
-3
-
-423.411.2
-
 2
 
 Reichen die Mittel für die Beiträge an Transformationsprojekte nicht aus, ist
@@ -141,11 +162,19 @@ Finanzierung
 Die Massnahmen werden mit den von Bund und Kanton zur Verfügung gestellten Mitteln finanziert.
 2
 
-Der kantonale Teil wird aus dem Kulturförderungsfonds finanziert und ist begrenzt auf die ausserordentliche Einlage aus dem Lotteriefonds und die Reserven.
+Der kantonale Teil wird aus dem Kulturförderungsfonds finanziert und ist begrenzt auf die ausserordentlichen Einlagen und die Reserven. *
+3
+
+Der Regierungsrat beschliesst abschliessend und separat über die ausserordentlichen Einlagen. *
 Art. 9
 Inkrafttreten und Befristung
 1
 Diese Verordnung tritt am 1. Dezember 2020 in Kraft und gilt bis am 28. Fe bruar 2022.
+
+423.411.2
+
+4
+
 2
 
 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
@@ -161,42 +190,152 @@ Im Namen des Regierungsrates
 Der Präsident: Schnegg
 Der Staatsschreiber: Auer
 
-423.411.2
-
-4
-
-Änderungstabelle - nach Beschluss
-Beschluss
-25.11.2020
-
-Inkrafttreten
-01.12.2020
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-20-124
-
 5
 
 423.411.2
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 25.11.2020
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
 
 Inkrafttreten
 01.12.2020
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+
+Element
+Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 1, a
+Art. 1 Abs. 1, b
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, b
+Art. 3 Abs. 2
+Art. 4a
+Art. 8 Abs. 2
+Art. 8 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 BAG-Fundstelle
 20-124
+21-009
+21-009
+21-009
+21-009
+21-009
+21-009
+21-009
+21-009
+21-009
+21-009
+21-009
+
+423.411.2
+
+6
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 1, a
+Art. 1 Abs. 1, b
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, b
+Art. 3 Abs. 2
+Art. 4a
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+
+Beschluss
+25.11.2020
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+
+Inkrafttreten
+01.12.2020
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+BAG-Fundstelle
+20-124
+21-009
+21-009
+21-009
+21-009
+21-009
+21-009
+21-009
+21-009
+21-009
+21-009
+21-009
