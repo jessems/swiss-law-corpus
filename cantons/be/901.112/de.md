@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "901.112"
 title: "Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-18"
-source: "https://www.lexfind.ch/tolv/194269/de"
+version: "2021-02-04"
+source: "https://www.lexfind.ch/tolv/199057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33096"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im
 Zusammenhang mit der Covid-19-Epidemie (Kantonale
 Härtefallverordnung)
-vom 18.12.2020 (Stand 18.01.2021)
+vom 18.12.2020 (Stand 04.02.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12 des Bundesgesetzes vom 25. September 2020 über die
@@ -64,8 +64,8 @@ Spartenrechnung
 1
 Unternehmen, deren Tätigkeitsbereiche durch Spartenrechnung klar abgegrenzt werden, können beantragen, dass die Anforderungen nach den Artikeln
 3, 4, 6 Absatz 1 Buchstaben a und b, 7 Absatz 1 Buchstabe a, 8 Absatz 1
-Buchstabe a, 9 Absatz 2 Buchstaben b und c, 10 Absatz 1 Buchstabe d, 12 Ab sätze 1 und 1a und 13 Absatz 1 für einzelne oder mehrere Sparten separat beurteilt werden, sofern die betroffenen Sparten zusammen mehr als 50 Prozent
-des gemäss Artikel 3 berechneten Unternehmensumsatzes ausmachen.
+Buchstabe a, 9 Absatz 2 Buchstaben b und c, 10 Absatz 1 Buchstabe d, 12 Ab sätze 1 und 1a und 13 Absatz 1 für einzelne oder mehrere Sparten separat beurteilt werden, sofern die betroffenen Sparten zusammen mehr als 25 Prozent
+des gemäss Artikel 3 berechneten Unternehmensumsatzes ausmachen. *
 Art. 3
 Massgebender Umsatz
 1
@@ -250,21 +250,30 @@ ordentlicher Zins- und Amortisationszahlungspflichten innerhalb einer
 Gruppenstruktur,
 d * ihm aus dem Umsatzrückgang erhebliche ungedeckte Fixkosten resultierten.
 2
-Besonders betroffene Unternehmen gemäss Artikel 4a müssen die Bestätigung gemäss Absatz 1 Buchstabe d nicht erbringen. *
+Besonders betroffene Unternehmen gemäss Artikel 4a müssen die Bestätigung gemäss Absatz 1 Buchstabe b und d nicht erbringen. *
 
 3 Umfang der Unterstützung
 Art. 11
 Wahl der Unterstützung und Beitragssicherung
 1
-Ein Unternehmen kann zwischen der Sofortunterstützung gemäss Artikel 12
-oder der Bürgschaft gemäss Artikel 13 wählen. Sofortunterstützung und Bürgschaft kann nicht kumuliert werden. *
+Ein Unternehmen kann zwischen einer Form der Sofortunterstützung gemäss
+Artikel 12 oder der Bürgschaft gemäss Artikel 13 wählen. Sofortunterstützung
+und Bürgschaft kann nicht kumuliert werden. *
+1a
+
+Die mehrfache Ausrichtung von Sofortunterstützung oder die mehrfache
+Gewährung von Bürgschaften ist ausgeschlossen. Die Wiedererwägung oder
+die Wiederaufnahme gemäss Artikel 56 des Gesetzes vom 23. Mai 1989 über
+die Verwaltungsrechtspflege (VRPG)1) bleibt vorbehalten. *
 2
 
 Im Übrigen gelten die Bestimmungen des Staatsbeitragsgesetzes vom 16.
-September 1992 (StBG)1).
+September 1992 (StBG)2).
 
 1)
+2)
 
+BSG 155.21
 BSG 641.1
 
 901.112
@@ -367,8 +376,7 @@ kann Einsprache bei der zuständigen Stelle erhoben werden.
 Beschwerden gegen Einspracheentscheide beurteilt die Wirtschafts-, Energie- und Umweltdirektion.
 3
 
-Im Übrigen gelten die Vorschriften des Gesetzes vom 23. Mai 1989 über die
-Verwaltungsrechtspflege (VRPG)1).
+Im Übrigen gelten die Vorschriften des VRPG. *
 
 5 Schlussbestimmungen
 Art. 18
@@ -377,10 +385,7 @@ Inkrafttreten und Befristung
 Diese Verordnung tritt am 18. Dezember 2020 in Kraft.
 2
 
-1)
-
 Sie gilt längstens bis am 31. Dezember 2021.
-BSG 155.21
 
 901.112
 
@@ -389,7 +394,7 @@ BSG 155.21
 Art. 19
 Ausserordentliche Veröffentlichung
 1
-Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG) 2) amtlich zu veröffentlichen (ausserordentliche
+Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG) 1) amtlich zu veröffentlichen (ausserordentliche
 Veröffentlichung).
 
 T1 Übergangsbestimmung der Änderung vom 15.01.2021 *
@@ -398,9 +403,15 @@ Art. T1-1 *
 Bei Inkrafttreten dieser Änderung hängige Gesuche sind nach neuem Recht
 zu behandeln.
 
+T2 Übergangsbestimmung der Änderung vom 03.02.2021 *
+Art. T2-1 *
+1
+Bei Inkrafttreten dieser Änderung hängige Gesuche sind nach neuem Recht
+zu behandeln.
+
 Bern, 18. Dezember 2020
 
-2)
+1)
 
 BSG 103.1
 
@@ -486,6 +497,7 @@ Inkrafttreten
 15.01.2021
 15.01.2021
 15.01.2021
+03.02.2021
 
 18.01.2021
 18.01.2021
@@ -498,6 +510,7 @@ Inkrafttreten
 18.01.2021
 18.01.2021
 18.01.2021
+04.02.2021
 
 Element
 Erlass
@@ -541,6 +554,7 @@ Art. 15 Abs. 2
 Art. 15 Abs. 3
 Titel T1
 Art. T1-1
+Art. 2a Abs. 1
 
 Änderung
 Erstfassung
@@ -615,6 +629,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 21-003
 21-003
@@ -627,16 +642,60 @@ eingefügt
 21-003
 21-003
 21-003
+21-011
 
 901.112
+Beschluss
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
 
 10
+Inkrafttreten
+04.02.2021
+04.02.2021
+04.02.2021
+04.02.2021
+04.02.2021
+04.02.2021
+
+Element
+Art. 10 Abs. 2
+Art. 11 Abs. 1
+Art. 11 Abs. 1a
+Art. 17 Abs. 3
+Titel T2
+Art. T2-1
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+21-011
+21-011
+21-011
+21-011
+21-011
+21-011
+
+11
+
+901.112
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 2 Abs. 2
 Art. 2a
+Art. 2a Abs. 1
 Art. 3 Abs. 1a
 Art. 4
 Art. 4 Abs. 1
@@ -666,20 +725,21 @@ Art. 10 Abs. 1, a,
 2.
 Art. 10 Abs. 1, d
 Art. 10 Abs. 2
+Art. 10 Abs. 2
 Art. 11 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 1a
 Art. 12 Abs. 1
 Art. 12 Abs. 1a
 Art. 12 Abs. 1b
 Art. 13 Abs. 1
 Art. 15 Abs. 2
-Art. 15 Abs. 3
-Titel T1
-Art. T1-1
 
 Beschluss
 18.12.2020
 15.01.2021
 15.01.2021
+03.02.2021
 15.01.2021
 15.01.2021
 15.01.2021
@@ -711,6 +771,7 @@ Inkrafttreten
 18.12.2020
 18.01.2021
 18.01.2021
+04.02.2021
 18.01.2021
 18.01.2021
 18.01.2021
@@ -742,6 +803,7 @@ Inkrafttreten
 Erstfassung
 aufgehoben
 eingefügt
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -773,6 +835,7 @@ BAG-Fundstelle
 20-139
 21-003
 21-003
+21-011
 21-003
 21-003
 21-003
@@ -802,10 +865,10 @@ BAG-Fundstelle
 
 15.01.2021
 15.01.2021
+03.02.2021
 15.01.2021
-15.01.2021
-15.01.2021
-15.01.2021
+03.02.2021
+03.02.2021
 15.01.2021
 15.01.2021
 15.01.2021
@@ -814,10 +877,10 @@ BAG-Fundstelle
 
 18.01.2021
 18.01.2021
+04.02.2021
 18.01.2021
-18.01.2021
-18.01.2021
-18.01.2021
+04.02.2021
+04.02.2021
 18.01.2021
 18.01.2021
 18.01.2021
@@ -828,26 +891,64 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
 
 21-003
 21-003
+21-011
+21-003
+21-011
+21-011
 21-003
 21-003
 21-003
 21-003
 21-003
-21-003
-21-003
-21-003
-21-003
-
-11
 
 901.112
+Element
+Art. 15 Abs. 3
+Art. 17 Abs. 3
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+
+12
+Beschluss
+15.01.2021
+03.02.2021
+15.01.2021
+15.01.2021
+03.02.2021
+03.02.2021
+
+Inkrafttreten
+18.01.2021
+04.02.2021
+18.01.2021
+18.01.2021
+04.02.2021
+04.02.2021
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+21-003
+21-011
+21-003
+21-003
+21-011
+21-011
