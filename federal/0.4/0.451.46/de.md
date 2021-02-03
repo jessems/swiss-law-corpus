@@ -4,8 +4,8 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Übereinkommen vom 23. Juni 1979 zur Erhaltung der wandernden wildlebenden Tierarten (mit Anhängen)"
 lang: "de"
-version: "2020-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20200522/de/xml/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20200522-de-xml-1.xml"
+version: "2021-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20210204/de/xml/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20210204-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Originaltext
 
 Abgeschlossen in Bonn am 23. Juni 1979 <br>Von der Bundesversammlung genehmigt am 14. Dezember 1994[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 7. April 1995 <br>In Kraft getreten für die Schweiz am 1. Juli 1995
 
-(Stand am 22. Mai 2020)
+(Stand am 4. Februar 2021)
 
 Die Vertragsparteien –
 
@@ -687,7 +687,7 @@ Wo auf ein höheres Taxon als das der Art Bezug genommen wird, bedeutet dies, we
 |---|---|
 | Danaidae | *Danaus plexippus* |
 
-Geltungsbereich am 12. Juni 2020
+Geltungsbereich am 4. Februar 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -718,7 +718,7 @@ Geltungsbereich am 12. Juni 2020
 | Cook-Inseln | 8. Mai | 2006 B | 1. August | 2006 |
 | Costa Rica | 25. Mai | 2007 B | 1. August | 2007 |
 | Côte d’Ivoire | 7. Januar | 2003 | 1. Juli | 2003 |
-| Dänemark <sup>a</sup><sup>*</sup> | 5. August | 1982 | 1. November | 1983 |
+| Dänemark* <sup>a</sup> | 5. August | 1982 | 1. November | 1983 |
 | Deutschland | 31. Juli | 1984 | 1. Oktober | 1984 |
 | Dominikanische Republik | 23. August | 2017 B | 1. November | 2017 |
 | Dschibuti | 6. Dezember | 2003 B | 1. November | 2004 |
@@ -764,6 +764,7 @@ Geltungsbereich am 12. Juni 2020
 | Luxemburg | 30. November | 1982 | 1. November | 1983 |
 | Madagaskar | 13. Oktober | 2006 | 1. Januar | 2007 |
 | Malawi | 24. Juni | 2019 B | 1. September | 2019 |
+| Malediven | 7. August | 2019 B | 1. November | 2019 |
 | Mali | 28. Juli | 1987 B | 1. Oktober | 1987 |
 | Malta | 1. März | 2001 B | 1. Juni | 2001 |
 | Marokko* | 12. August | 1993 | 1. November | 1993 |
@@ -818,6 +819,7 @@ Geltungsbereich am 12. Juni 2020
 | Tschad | 23. Juni | 1997 | 1. September | 1997 |
 | Tschechische Republik | 8. Februar | 1994 B | 1. Mai | 1994 |
 | Tunesien | 27. Mai | 1987 B | 1. August | 1987 |
+| Turkmenistan | 20. Oktober | 2020 B | 1. Januar | 2021 |
 | Uganda | 16. Mai | 2000 | 1. August | 2000 |
 | Ukraine | 2. August | 1999 B | 1. November | 1999 |
 | Ungarn | 12. Juli | 1983 B | 1. November | 1983 |
@@ -826,6 +828,7 @@ Geltungsbereich am 12. Juni 2020
 | Vereinigte Arabische Emirate | 1. Februar | 2016 B | 1. Mai | 2016 |
 | Vereinigtes Königreich* | 23. Juli | 1985 | 1. Oktober | 1985 |
 | Insel Man | 20. August | 1992 | 1. November | 1992 |
+| Zentralafrikanische Republik | 14. September | 2018 | 1. Dezember | 2018 |
 | Zypern | 2. August | 2001 B | 1. November | 2001 |
 | * Vorbehalte und Erklärungen <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die Texte können auf der Internetseite der deutschen Bundesregierung www.auswaertiges-amt.de>de>aussenpolitik>themen/internationales-recht>vertraege eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup>Das Übereinkommen gilt nicht für Grönland und Färöer. |  |  |  |  |
 
