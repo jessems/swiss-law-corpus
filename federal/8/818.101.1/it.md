@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordinanza del 29 aprile 2015 concernente la lotta contro le malattie trasmissibili dell'essere umano (Ordinanza sulle epidemie, OEp)"
 short: "OEp"
 lang: "it"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20210201-it-xml-1.xml"
+version: "2021-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20210204/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20210204-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la lotta contro le malattie trasmissibili <br>dell’es
 
 (Ordinanza sulle epidemie, OEp)
 
-del 29 aprile 2015 (Stato 1° febbraio 2021) (Stato 1° febbraio 2021)
+del 29 aprile 2015 (Stato 4 febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -669,16 +669,20 @@ Possono essere considerati con priorità in particolare:
 
 <sup>1</sup>
 
-La Confederazione assume i costi delle vaccinazioni anti-COVID-19 effettuate dai farmacisti su persone:
+La Confederazione assume i costi delle vaccinazioni anti-COVID-19 effettuate dai farmacisti su persone appartenenti a un gruppo target secondo la strategia di vaccinazione anti-COVID-19 della Commissione federale per le vaccinazioni (CFV) e dell’UFSP del 16 dicembre 2020[^12] e a una delle categorie seguenti:
 
-- a. assicurate secondo l’articolo 3 della legge federale del 18 marzo 1994[^12] sull’assicurazione malattie (LAMal); e
-- b. appartenenti a un gruppo target secondo la strategia di vaccinazione anti-COVID-19 della Commissione federale per le vaccinazioni (CFV) e dell’UFSP del 16 dicembre 2020[^13].
+- a. persone assicurate secondo l’articolo 3 della legge federale del 18 marzo 1994[^13] sull’assicurazione malattie (LAMal);
+- b. persone assicurate contro le malattie secondo la legge federale del 19 giugno 1992[^14] sull’assicurazione militare (LAM);
+- c.
+  persone che non appartengono a nessuna delle categorie di cui alle lettere a e b, ma:
+  - 1. hanno domicilio o dimora abituale in Svizzera, oppure
+  - 2. esercitano un’attività lucrativa in Svizzera come frontalieri e a causa della loro attività sono soggette a un rischio di esposizione a microrganismi.[^15]
 
 <sup>2</sup>
 
 I farmacisti devono:
 
-- a. aver conseguito un certificato nel quadro del programma di formazione complementare FPH Vaccinazione e prelievo di sangue del 1° dicembre 2011[^14];
+- a. aver conseguito un certificato nel quadro del programma di formazione complementare FPH Vaccinazione e prelievo di sangue del 1° dicembre 2011[^16];
 - b. essere stati incaricati dal Cantone di effettuare vaccinazioni anti-COVID-19; e
 - c. adempiere le prescrizioni del Cantone sull’impiego del software prescritto per la fissazione degli appuntamenti, la registrazione dei dati, la documentazione e la stesura dei rapporti per il monitoraggio della vaccinazione.
 
@@ -696,7 +700,7 @@ Con l’importo di cui al capoverso 3 sono indennizzate tutte le prestazioni for
 
 <sup>5</sup> I farmacisti non possono addebitare alle persone vaccinate ulteriori costi nell’ambito della vaccinazione.
 
-###### Art. 64b[^15] Procedura per l’assunzione dei costi delle vaccinazioni <br>anti-COVID-19 effettuate dai farmacisti
+###### Art. 64b[^17] Procedura per l’assunzione dei costi delle vaccinazioni <br>anti-COVID-19 effettuate dai farmacisti
 
 <sup>1</sup>
 
@@ -708,7 +712,7 @@ Alla fine dei mesi di febbraio, aprile, giugno, agosto, ottobre e dicembre, i fa
 
 <sup>2</sup> La fattura può comprendere soltanto le prestazioni fornite in relazione alle vaccinazioni. Deve essere trasmessa per via elettronica.
 
-<sup>3</sup> L’autorità cantonale competente controlla la plausibilità delle fatture in base alle dosi di vaccino distribuite nel Cantone, ne verifica la completezza e la trasmette per via elettronica all’istituzione comune di cui all’articolo 18 LAMal[^16] (istituzione comune) entro il decimo giorno lavorativo del mese successivo al periodo di fatturazione.
+<sup>3</sup> L’autorità cantonale competente controlla la plausibilità delle fatture in base alle dosi di vaccino distribuite nel Cantone, ne verifica la completezza e la trasmette per via elettronica all’istituzione comune di cui all’articolo 18 LAMal[^18] (istituzione comune) entro il decimo giorno lavorativo del mese successivo al periodo di fatturazione.
 
 <sup>4</sup> L’istituzione comune invia all’UFSP, entro il ventesimo giorno lavorativo del mese successivo al periodo di fatturazione, una fattura per tutte le fatture pervenute dai Cantoni per le vaccinazioni effettuate secondo l’articolo 64*a*capoverso 1. L’UFSP versa all’istituzione comune l’importo fatturato entro 10 giorni lavorativi dal ricevimento della fattura.
 
@@ -716,7 +720,7 @@ Alla fine dei mesi di febbraio, aprile, giugno, agosto, ottobre e dicembre, i fa
 
 <sup>6</sup> L’istituzione comune fattura trimestralmente all’UFSP le spese amministrative in base all’onere effettivo. L’aliquota oraria è di 95 franchi e comprende le spese salariali, le prestazioni sociali e le spese infrastrutturali. Le spese per eventuali revisioni e adeguamenti del sistema e gli interessi negativi non compresi nelle spese amministrative vengono rimborsati in base ai costi effettivi.
 
-###### Art. 64c[^17] Assunzione dei costi delle vaccinazioni anti-COVID-19 effettuate su persone senza assicurazione malattie secondo la LAMal o la LAM
+###### Art. 64c[^19] Assunzione dei costi delle vaccinazioni anti-COVID-19 effettuate su persone senza assicurazione malattie secondo la LAMal o la LAM
 
 <sup>1</sup>
 
@@ -729,8 +733,8 @@ La Confederazione assume i costi delle vaccinazioni anti-COVID-19 effettuate sul
 
 Assume i costi soltanto se le persone di cui al capoverso 1:
 
-- a. non sono assicurate contro le malattie né secondo l’articolo 3 LAMal[^18] né secondo la LAM[^19]; e
-- b. appartengono a un gruppo target secondo la strategia di vaccinazione anti-COVID-19 della CFV e dell’UFSP del 16 dicembre 2020[^20].
+- a. non sono assicurate contro le malattie né secondo l’articolo 3 LAMal[^20] né secondo la LAM[^21]; e
+- b. appartengono a un gruppo target secondo la strategia di vaccinazione anti-COVID-19 della CFV e dell’UFSP del 16 dicembre 2020[^22].
 
 <sup>3</sup>
 
@@ -752,6 +756,8 @@ Con l’importo di cui al capoverso 4 sono indennizzate tutte le prestazioni for
 - e. il rilascio dell’attestato di vaccinazione.
 
 <sup>6</sup> I fornitori di prestazioni non possono addebitare alle persone vaccinate ulteriori costi nell’ambito della vaccinazione.
+
+<sup>7</sup> Alla procedura per l’assunzione dei costi delle vaccinazioni anti-COVID-19 si applica per analogia l’articolo 64*b*.
 
 ## Sezione 3: Trasporto di merci
 
@@ -813,7 +819,7 @@ In presenza di un particolare pericolo per la salute pubblica la competente auto
 
 <sup>1</sup> Il trasporto di cadaveri dall’estero in Svizzera o attraverso la Svizzera avviene conformemente alle convenzioni internazionali sul trasporto di cadaveri cui la Svizzera ha aderito.
 
-<sup>2</sup> Il disciplinamento previsto negli articoli 1–11 della Convenzione internazionale del 10 febbraio 1937[^21] concernente il trasporto dei cadaveri è applicabile ai trasporti dei cadaveri provenienti dai Paesi con i quali la Svizzera non ha concluso una convenzione di cui al capoverso 1. In tali casi, la carta di passo per cadavere prescritta nell’articolo 1 di tale convenzione è allestita dall’autorità competente del Paese di partenza e deve essere vidimata dalla rappresentanza diplomatica o consolare svizzera in detto Paese. Quest’ultima rappresentanza può parimenti allestire la carta di passo.
+<sup>2</sup> Il disciplinamento previsto negli articoli 1–11 della Convenzione internazionale del 10 febbraio 1937[^23] concernente il trasporto dei cadaveri è applicabile ai trasporti dei cadaveri provenienti dai Paesi con i quali la Svizzera non ha concluso una convenzione di cui al capoverso 1. In tali casi, la carta di passo per cadavere prescritta nell’articolo 1 di tale convenzione è allestita dall’autorità competente del Paese di partenza e deve essere vidimata dalla rappresentanza diplomatica o consolare svizzera in detto Paese. Quest’ultima rappresentanza può parimenti allestire la carta di passo.
 
 ###### Art. 72 Trasporto di cadaveri all’estero
 
@@ -860,7 +866,7 @@ Alla domanda devono essere allegati:
 
 Chi funge da medico cantonale secondo la legge sulle epidemie deve possedere:
 
-- a. un diploma federale o estero riconosciuto di medico secondo la LPMed[^22]; e
+- a. un diploma federale o estero riconosciuto di medico secondo la LPMed[^24]; e
 - b. un titolo federale o estero riconosciuto di perfezionamento secondo la LPMed o un perfezionamento equivalente.
 
 ###### Art. 78 Obblighi
@@ -988,7 +994,7 @@ Il sistema d’informazione si compone:
 - a. del sistema «dichiarazioni»;
 - b. del modulo «gestione dei contatti».
 
-<sup>2</sup> Il modulo «gestione dei contatti» è integrato come modulo a sé stante nel Sistema d’informazione e d’impiego del Servizio sanitario coordinato di cui all’articolo 35 dell’ordinanza del 16 dicembre 2009[^23] sui sistemi d’informazione militari.
+<sup>2</sup> Il modulo «gestione dei contatti» è integrato come modulo a sé stante nel Sistema d’informazione e d’impiego del Servizio sanitario coordinato di cui all’articolo 35 dell’ordinanza del 16 dicembre 2009[^25] sui sistemi d’informazione militari.
 
 <sup>3</sup> Il sistema «dichiarazioni» contiene i dati sulle osservazioni soggette all’obbligo di dichiarazione.
 
@@ -1040,7 +1046,7 @@ La registrazione dei dati di cui al capoverso 1 si effettua solo se le seguenti 
 Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguenti persone hanno accesso al sistema «dichiarazioni»:
 
 - a. i collaboratori della divisione Malattie trasmissibili dell’UFSP;
-- a<sup>bis</sup>.[^24] mediante procedura di richiamo, limitatamente alle dichiarazioni concernenti il coronavirus SARS-CoV-2 e al solo scopo di generare il codice di attivazione: i collaboratori della linea telefonica di cui all’articolo 7 capoverso 1 lettera c dell’ordinanza del 24 giugno 2020[^25] sul sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2;
+- a<sup>bis</sup>.[^26] mediante procedura di richiamo, limitatamente alle dichiarazioni concernenti il coronavirus SARS-CoV-2 e al solo scopo di generare il codice di attivazione: i collaboratori della linea telefonica di cui all’articolo 7 capoverso 1 lettera c dell’ordinanza del 24 giugno 2020[^27] sul sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2;
 - b. mediante procedura di richiamo: i medici cantonali e i collaboratori dei servizi medici cantonali.
 
 <sup>2</sup> Le persone con diritto di accesso possono leggere, registrare, modificare e cancellare dati nel sistema «dichiarazioni».
@@ -1069,7 +1075,7 @@ Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguen
 
 ###### Art. 96 Sicurezza dei dati
 
-Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^26] relativa alla legge federale sulla protezione dei dati.
+Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^28] relativa alla legge federale sulla protezione dei dati.
 
 ###### Art. 97 Verbalizzazione
 
@@ -1141,7 +1147,7 @@ I Cantoni sorvegliano l’osservanza:
 
 <sup>1</sup> Le autorità esecutive cantonali e federali collaborano tra loro nell’ambito delle loro competenze, in particolare negli ambiti della preparazione, dell’informazione, dell’individuazione e della sorveglianza di malattie, dei provvedimenti nel trasporto internazionale di viaggiatori e della collaborazione internazionale.
 
-<sup>2</sup> La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI[^27].
+<sup>2</sup> La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI[^29].
 
 ###### Art. 104 Rapporto
 
@@ -1180,15 +1186,15 @@ L’UFSP collabora con le competenti autorità della Confederazione e dei Canton
 
 Sono abrogate le seguenti ordinanze:
 
-- 1. ordinanza del 20 novembre 2002[^28] concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
-- 2. ordinanza del 27 aprile 2005[^29] sulla pandemia d’influenza;
-- 3. ordinanza del 17 giugno 1974[^30] concernente il Servizio sanitario di confine;
-- 4. ordinanza del DFI del 9 dicembre 2005[^31] concernente i provvedimenti del Servizio sanitario di confine;
-- 5. ordinanza del DFI del 15 dicembre 2003[^32] per impedire l’introduzione di malattie infettive emergenti;
-- 6. ordinanza del 22 dicembre 1976[^33] sulle vaccinazioni gratuite;
-- 7. ordinanza del 13 gennaio 1999[^34] sulla dichiarazione;
-- 8. ordinanza del 2 dicembre 1985[^35] concernente l’assegnazione di sussidi per la lotta contro le malattie;
-- 9. ordinanza del 17 giugno 1974[^36] concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di quest’ultimo.
+- 1. ordinanza del 20 novembre 2002[^30] concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
+- 2. ordinanza del 27 aprile 2005[^31] sulla pandemia d’influenza;
+- 3. ordinanza del 17 giugno 1974[^32] concernente il Servizio sanitario di confine;
+- 4. ordinanza del DFI del 9 dicembre 2005[^33] concernente i provvedimenti del Servizio sanitario di confine;
+- 5. ordinanza del DFI del 15 dicembre 2003[^34] per impedire l’introduzione di malattie infettive emergenti;
+- 6. ordinanza del 22 dicembre 1976[^35] sulle vaccinazioni gratuite;
+- 7. ordinanza del 13 gennaio 1999[^36] sulla dichiarazione;
+- 8. ordinanza del 2 dicembre 1985[^37] concernente l’assegnazione di sussidi per la lotta contro le malattie;
+- 9. ordinanza del 17 giugno 1974[^38] concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di quest’ultimo.
 
 ###### Art. 108 Disposizioni transitorie
 
@@ -1211,28 +1217,30 @@ La presente ordinanza entra in vigore il 1° gennaio 2016.
 [^9]: RS 0.818.103
 [^10]: RS 0.818.103
 [^11]: Introdotto dal n. I dell’O del 27 gen. 2021, in vigore dal 1° feb. 2021 al 31 dic. 2021 (RU 2021 53).
-[^12]: RS 832.10
-[^13]: Consultabile su www.ufsp.admin.ch > Malattie > Malattie infettive: focolai, epidemie e pandemie > Insorgenze e epidemie attuali > Coronavirus > Informazioni per i professionisti della salute > Vaccinazione anti-COVID-19 > Strategia di vaccinazione anti-COVID-19
-[^14]: Consultabile su www.fphch.org/impfen-und-blutentnahme
-[^15]: Introdotto dal n. I dell’O del 27 gen. 2021, in vigore dal 1° feb. 2021 al 31 dic. 2021 (RU 2021 53).
-[^16]: RS 832.10
-[^17]: Introdotto dal n. I dell’O del 3 feb. 2021, in vigore dal 4 gen. 2021 al 31 dic. 2021 (RU 2021 66).
+[^12]: Consultabile su www.ufsp.admin.ch > Malattie > Malattie infettive: focolai, epidemie e pandemie > Insorgenze e epidemie attuali > Coronavirus > Informazioni per i professionisti della salute > Vaccinazione anti-COVID-19 > Strategia di vaccinazione anti-COVID-19
+[^13]: RS 832.10
+[^14]: RS 833.1
+[^15]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 4 feb. 2021 al 31 dic. 2021 (RU 2021 66).
+[^16]: Consultabile su www.fphch.org/impfen-und-blutentnahme
+[^17]: Introdotto dal n. I dell’O del 27 gen. 2021, in vigore dal 1° feb. 2021 al 31 dic. 2021 (RU 2021 53).
 [^18]: RS 832.10
-[^19]: RS 833.1
-[^20]: Consultabile su www.ufsp.admin.ch > Malattie > Malattie infettive: focolai, epidemie e pandemie > Insorgenze e epidemie attuali > Coronavirus > Informazioni per i professionisti della salute > Vaccinazione anti-COVID-19 > Strategia di vaccinazione anti-COVID-19.
-[^21]: RS 0.818.61
-[^22]: RS 811.11
-[^23]: RS 510.911
-[^24]: Introdotta dal n. III dell’O del 18 nov. 2020, in vigore dal 19 nov. 2020 al 30 giu. 2022 (RU 2020 4733).
-[^25]: RS 818.101.25
-[^26]: RS 235.11
-[^27]: RS 0.818.103
-[^28]: [RU 2002 3902]
-[^29]: [RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
-[^30]: [RU 1974 1103, 2003 4837]
-[^31]: [RU 2005 6643]
-[^32]: [RU 2003 4839, 2009 2805]
-[^33]: [RU 1976 2820]
-[^34]: [RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
-[^35]: [RU 1985 1997, 1986 326, 2006 4705 n. II 83]
-[^36]: [RU 1974 1106, 1991 370 all. n. 12]
+[^19]: Introdotto dal n. I dell’O del 3 feb. 2021, in vigore dal 4 gen. 2021 al 31 dic. 2021, cpv. 7 in vigore il 4 feb. 2021 al 31 dic. 2021 (RU 2021 66).
+[^20]: RS 832.10
+[^21]: RS 833.1
+[^22]: Consultabile su www.ufsp.admin.ch > Malattie > Malattie infettive: focolai, epidemie e pandemie > Insorgenze e epidemie attuali > Coronavirus > Informazioni per i professionisti della salute > Vaccinazione anti-COVID-19 > Strategia di vaccinazione anti-COVID-19.
+[^23]: RS 0.818.61
+[^24]: RS 811.11
+[^25]: RS 510.911
+[^26]: Introdotta dal n. III dell’O del 18 nov. 2020, in vigore dal 19 nov. 2020 al 30 giu. 2022 (RU 2020 4733).
+[^27]: RS 818.101.25
+[^28]: RS 235.11
+[^29]: RS 0.818.103
+[^30]: [RU 2002 3902]
+[^31]: [RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
+[^32]: [RU 1974 1103, 2003 4837]
+[^33]: [RU 2005 6643]
+[^34]: [RU 2003 4839, 2009 2805]
+[^35]: [RU 1976 2820]
+[^36]: [RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
+[^37]: [RU 1985 1997, 1986 326, 2006 4705 n. II 83]
+[^38]: [RU 1974 1106, 1991 370 all. n. 12]
