@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "901.112"
 title: "Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-01-18"
-source: "https://www.lexfind.ch/tolv/194269/fr"
+version: "2021-02-04"
+source: "https://www.lexfind.ch/tolv/199057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33096"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 cantonale concernant les mesures destinées aux entreprises pour les cas
 de rigueur en lien avec l'épidémie de COVID-19 (Ordonnance cantonale
 sur les cas de rigueur)
-du 18.12.2020 (état au 18.01.2021)
+du 18.12.2020 (état au 04.02.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 12 de la loi fédérale du 25 septembre 2020 sur les bases légales
@@ -69,8 +69,8 @@ moyen d'une comptabilité par secteur peuvent demander que le respect des
 exigences énoncées aux articles 3, 4, 6, alinéa 1, lettres a et b, 7, alinéa 1,
 lettre a, 8, alinéa 1, lettre a, 9, alinéa 2, lettres b et c, 10, alinéa 1, lettre d, 12,
 alinéas 1 et 1a ainsi que 13, alinéa 1 soit vérifié séparément pour certains ou
-plusieurs de leurs secteurs, pour autant que les secteurs concernés pris ensemble représentent plus de 50 pour cent du chiffre d'affaires de l'entreprise
-calculé conformément à l'article 3.
+plusieurs de leurs secteurs, pour autant que les secteurs concernés pris ensemble représentent plus de 25 pour cent du chiffre d'affaires de l'entreprise
+calculé conformément à l'article 3. *
 Art. 3
 Chiffre d’affaires déterminant
 1
@@ -271,27 +271,30 @@ d * que le recul du chiffre d'affaires a entraîné des coûts fixes non couvert
 considérables.
 2
 Les entreprises particulièrement touchées au sens de l'article 4a ne sont pas
-tenues d'apporter la garantie exigée à l'alinéa 1, lettre d. *
+tenues d'apporter la garantie exigée à l'alinéa 1, lettres b et d. *
 
 3 Étendue du soutien
 Art. 11
 
 Choix du soutien et garantie concernant l'utilisation de la subvention
 1
-Une entreprise peut choisir entre le soutien immédiat visé à l'article 12 et le
-cautionnement visé à l'article 13. Le cumul du soutien immédiat et du cautionnement est exclu. *
-2
+Une entreprise peut choisir entre une forme de soutien immédiat visé à l'article 12 et le cautionnement visé à l'article 13. Le cumul du soutien immédiat et
+du cautionnement est exclu. *
+1a
 
-Au surplus, les dispositions de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)1) s'appliquent.
-
+Le versement d'un soutien immédiat à plusieurs reprises ou l'octroi de plusieurs cautionnements sont exclus. La reconsidération ou la révision au sens
+de l'article 56 de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)1) sont réservées. *
 1)
 
-RSB 641.1
+RSB 155.21
 
 901.112
 
 6
 
+2
+
+Au surplus, les dispositions de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)2) s'appliquent.
 Art. 12
 Soutien immédiat
 1
@@ -327,12 +330,17 @@ Un crédit ou un prêt est cautionné à hauteur de 90 pour cent.
 
 S'il n'est pas fait usage du cautionnement dans les 30 jours suivant la notification de la décision de cautionnement, celui-ci devient caduc.
 4
-5
 
 La durée maximale du cautionnement est limitée à dix ans.
 
+5
+
 Des cautionnements ne sont accordés que si la Confédération ne met pas en
 place de nouveau programme de cautionnement.
+
+2)
+
+RSB 641.1
 
 7
 
@@ -383,14 +391,13 @@ Les décisions rendues en vertu de la présente ordonnance peuvent faire l'objet
 
 La Direction de l'économie, de l'énergie et de l'environnement statue sur les
 recours contre les décisions sur opposition.
+3
+
+Au surplus, les dispositions de la LPJA s'appliquent. *
 
 901.112
 
 8
-
-3
-
-Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la ju ridiction administratives (LPJA)1) s'appliquent.
 
 5 Dispositions finales
 Art. 18
@@ -405,7 +412,7 @@ Art. 19
 Publication extraordinaire
 1
 La présente ordonnance est publiée en application des articles 7 et 8 de la loi
-du 18 janvier 1993 sur les publications officielles (LPO) 2) (publication extraordinaire).
+du 18 janvier 1993 sur les publications officielles (LPO) 1) (publication extraordinaire).
 
 T1 Disposition transitoire de la modification du 15.01.2021 *
 Art. T1-1 *
@@ -413,12 +420,16 @@ Art. T1-1 *
 Les demandes pendantes à l'entrée en vigueur de la présente modification
 sont traitées selon le nouveau droit.
 
+T2 Disposition transitoire de la modification du 03.02.2021 *
+Art. T2-1 *
+1
+Les demandes pendantes à l'entrée en vigueur de la présente modification
+sont traitées selon le nouveau droit.
+
 Berne, le 18 décembre 2020
 
 1)
-2)
 
-RSB 155.21
 RSB 103.1
 
 Au nom du Conseil-exécutif,
@@ -471,6 +482,7 @@ Décision
 15.01.2021
 15.01.2021
 15.01.2021
+03.02.2021
 
 Entrée en vigueur
 18.12.2020
@@ -513,6 +525,7 @@ Entrée en vigueur
 18.01.2021
 18.01.2021
 18.01.2021
+04.02.2021
 
 Elément
 
@@ -560,6 +573,7 @@ Art. 15 al. 2
 Art. 15 al. 3
 Titre T1
 Art. T1-1
+Art. 2a al. 1
 
 première version
 abrogé
@@ -601,6 +615,7 @@ modifié
 modifié
 introduit
 introduit
+modifié
 
 20-139
 21-003
@@ -642,10 +657,56 @@ introduit
 21-003
 21-003
 21-003
+21-011
 
 901.112
+Décision
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
 
 10
+Entrée en vigueur
+04.02.2021
+04.02.2021
+04.02.2021
+04.02.2021
+04.02.2021
+04.02.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 10 al. 2
+Art. 11 al. 1
+Art. 11 al. 1a
+Art. 17 al. 3
+Titre T2
+Art. T2-1
+
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+
+21-011
+21-011
+21-011
+21-011
+21-011
+21-011
+
+11
+
+901.112
 
 Tableau des modifications par disposition
 Elément
@@ -655,6 +716,7 @@ Décision
 Texte législatif
 Art. 2 al. 2
 Art. 2a
+Art. 2a al. 1
 Art. 3 al. 1a
 Art. 4
 Art. 4 al. 1
@@ -683,19 +745,20 @@ Art. 9 al. 2a
 Art. 10 al. 1, a, 2.
 Art. 10 al. 1, d
 Art. 10 al. 2
+Art. 10 al. 2
 Art. 11 al. 1
+Art. 11 al. 1
+Art. 11 al. 1a
 Art. 12 al. 1
 Art. 12 al. 1a
 Art. 12 al. 1b
 Art. 13 al. 1
 Art. 15 al. 2
-Art. 15 al. 3
-Titre T1
-Art. T1-1
 
 18.12.2020
 15.01.2021
 15.01.2021
+03.02.2021
 15.01.2021
 15.01.2021
 15.01.2021
@@ -724,10 +787,10 @@ Art. T1-1
 15.01.2021
 15.01.2021
 15.01.2021
+03.02.2021
 15.01.2021
-15.01.2021
-15.01.2021
-15.01.2021
+03.02.2021
+03.02.2021
 15.01.2021
 15.01.2021
 15.01.2021
@@ -738,6 +801,7 @@ Entrée en vigueur
 18.12.2020
 18.01.2021
 18.01.2021
+04.02.2021
 18.01.2021
 18.01.2021
 18.01.2021
@@ -766,10 +830,10 @@ Entrée en vigueur
 18.01.2021
 18.01.2021
 18.01.2021
+04.02.2021
 18.01.2021
-18.01.2021
-18.01.2021
-18.01.2021
+04.02.2021
+04.02.2021
 18.01.2021
 18.01.2021
 18.01.2021
@@ -783,6 +847,7 @@ Référence ROB
 première version
 abrogé
 introduit
+modifié
 introduit
 titre modifié
 modifié
@@ -813,17 +878,18 @@ modifié
 introduit
 modifié
 modifié
+modifié
+introduit
+modifié
 introduit
 introduit
 modifié
 modifié
-modifié
-introduit
-introduit
 
 20-139
 21-003
 21-003
+21-011
 21-003
 21-003
 21-003
@@ -852,16 +918,60 @@ introduit
 21-003
 21-003
 21-003
+21-011
+21-003
+21-011
+21-011
 21-003
 21-003
 21-003
 21-003
 21-003
-21-003
-21-003
-21-003
-21-003
-
-11
 
 901.112
+
+12
+
+Elément
+
+Décision
+
+Art. 15 al. 3
+Art. 17 al. 3
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
+
+15.01.2021
+03.02.2021
+15.01.2021
+15.01.2021
+03.02.2021
+03.02.2021
+
+Entrée en vigueur
+18.01.2021
+04.02.2021
+18.01.2021
+18.01.2021
+04.02.2021
+04.02.2021
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+
+21-003
+21-011
+21-003
+21-003
+21-011
+21-011
