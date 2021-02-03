@@ -4,8 +4,8 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Convention du 23 juin 1979 sur la conservation des espèces migratrices appartenant à la faune sauvage (avec annexes)"
 lang: "fr"
-version: "2020-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20200522/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20200522-fr-xml-1.xml"
+version: "2021-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20210204/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20210204-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 7 avril 1995
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> juillet 1995
 
-(Etat le 22 mai 2020)
+(Etat le 4 février 2021)
 
 Les Parties contractantes,
 
@@ -710,7 +710,7 @@ Sauf indication contraire, lorsqu’il est fait référence à un taxon supérie
 |---|---|
 | Danaidae | *Danaus plexippus* |
 
-Champ d’application le 12 juin 2020
+Champ d’application le 4 février 2021
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -792,6 +792,7 @@ Champ d’application le 12 juin 2020
 | Macédoine du Nord | 26 août | 1999 A | 1<sup>er</sup> novembre | 1999 |
 | Madagascar | 13 octobre | 2006 | 1<sup>er</sup> janvier | 2007 |
 | Malawi | 24 juin | 2019 A | 1<sup>er</sup> septembre | 2019 |
+| Maldives | 7 août | 2019 A | 1<sup>er</sup> novembre | 2019 |
 | Mali | 28 juillet | 1987 A | 1<sup>er</sup> octobre | 1987 |
 | Malte | 1<sup>er</sup> mars | 2001 A | 1<sup>er</sup> juin | 2001 |
 | Maroc<sup>*</sup> | 12 août | 1993 | 1<sup>er</sup> novembre | 1993 |
@@ -821,6 +822,7 @@ Champ d’application le 12 juin 2020
 | Philippines | 15 novembre | 1993 | 1<sup>er</sup> février | 1994 |
 | Pologne | 1<sup>er</sup> février | 1996 A | 1<sup>er</sup> mai | 1996 |
 | Portugal | 21 janvier | 1981 | 1<sup>er</sup> novembre | 1983 |
+| République centrafricaine | 14 septembre | 2018 | 1<sup>er</sup> décembre | 2018 |
 | République dominicaine | 23 août | 2017 A | 1<sup>er</sup> novembre | 2017 |
 | République tchèque | 8 février | 1994 A | 1<sup>er</sup> mai | 1994 |
 | Roumanie | 14 avril | 1998 A | 1<sup>er</sup> juillet | 1998 |
@@ -845,6 +847,7 @@ Champ d’application le 12 juin 2020
 | Togo | 9 novembre | 1995 | 1<sup>er</sup> février | 1996 |
 | Trinité-et-Tobago | 28 septembre | 2018 A | 1<sup>er</sup> décembre | 2018 |
 | Tunisie | 27 mai | 1987 A | 1<sup>er</sup> août | 1987 |
+| Turkménistan | 20 octobre | 2020 A | 1<sup>er</sup> janvier | 2021 |
 | Ukraine | 2 août | 1999 A | 1<sup>er</sup> novembre | 1999 |
 | Union européenne | 1<sup>er</sup> août | 1983 S | 1<sup>er</sup> novembre | 1983 |
 | Uruguay | 1<sup>er</sup> février | 1990 A | 1<sup>er</sup> mai | 1990 |

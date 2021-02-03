@@ -4,8 +4,8 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Convenzione del 23 giugno 1979 sulla conservazione delle specie migratrici della fauna selvatica (con. All.)"
 lang: "it"
-version: "2020-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20200522/it/xml/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20200522-it-xml-1.xml"
+version: "2021-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20210204/it/xml/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20210204-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Strumento d’adesione depositato dalla Svizzera il 7 aprile 1995
 
 Entrata in vigore per la Svizzera il 1° luglio 1995
 
-(Stato 22 maggio 2020)
+(Stato 4 febbraio 2021)
 
 Le Parti contraenti,
 
@@ -709,7 +709,7 @@ Salvo indicazione contraria, nel caso di riferimento ad un taxon superiore alla 
 |---|---|
 | Danaidae | *Danaus plexippus* |
 
-Campo d’applicazione il 12 giugno 2020
+Campo d’applicazione il 4 febbraio 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -736,6 +736,7 @@ Campo d’applicazione il 12 giugno 2020
 | Camerun | 7 settembre | 1981 | 1° novembre | 1983 |
 | Capo Verde | 14 dicembre | 2005 A | 1° maggio | 2006 |
 | Ceca, Repubblica | 8 febbraio | 1994 A | 1° maggio | 1994 |
+| Centrafricana, Repubblica | 14 settembre | 2018 | 1° dicembre | 2018 |
 | Ciad | 23 giugno | 1997 | 1° settembre | 1997 |
 | Cile | 15 settembre | 1981 A | 1° novembre | 1983 |
 | Cina<sup>*</sup> |  |  |  |  |
@@ -791,6 +792,7 @@ Campo d’applicazione il 12 giugno 2020
 | Macedonia del Nord | 26 agosto | 1999 A | 1° novembre | 1999 |
 | Madagascar | 13 ottobre | 2006 | 1° gennaio | 2007 |
 | Malawi | 24 giugno | 2019 A | 1° settembre | 2019 |
+| Maldive | 7 agosto | 2019 A | 1° novembre | 2019 |
 | Mali | 28 luglio | 1987 A | 1° ottobre | 1987 |
 | Malta | 1° marzo | 2001 A | 1° giugno | 2001 |
 | Marocco<sup>*</sup> | 12 agosto | 1993 | 1° novembre | 1993 |
@@ -841,6 +843,7 @@ Campo d’applicazione il 12 giugno 2020
 | Togo | 9 novembre | 1995 | 1° febbraio | 1996 |
 | Trinidad e Tobago | 28 settembre | 2018 A | 1° dicembre | 2018 |
 | Tunisia | 27 maggio | 1987 A | 1° agosto | 1987 |
+| Turkmenistan | 20 ottobre | 2020 A | 1° gennaio | 2021 |
 | Ucraina | 2 agosto | 1999 A | 1° novembre | 1999 |
 | Uganda | 16 maggio | 2000 | 1° agosto | 2000 |
 | Ungheria | 12 luglio | 1983 A | 1° novembre | 1983 |
@@ -852,9 +855,7 @@ Campo d’applicazione il 12 giugno 2020
 | * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in tedesco possono essere consultati sul sito Internet del Governo tedesco: <br>www.auswaertiges-amt.de>de>aussenpolitik>themen/internationales-recht>vertraege oppure richiesti alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup>La Conv. non vale né per la Groenlandia né per le Isole Färöer. |  |  |  |  |
 
-www.auswaertiges-amt.de/de/aussenpolitik/themen/internationales-recht/vertraege
-
-[^1]: RU 1996 2353
+[^1]: RU 1996 2354; FF 1994 III 841 RU 1996 2353
 [^2]: Finora inclusa in Gorilla gorilla
 [^3]: Designazione anteriore: Panthera uncia
 [^4]: Designazione anteriore: Lutra felina
