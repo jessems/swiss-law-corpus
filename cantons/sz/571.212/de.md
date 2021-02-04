@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.212"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-16"
-source: "https://www.lexfind.ch/tolv/192311/de"
+version: "2021-02-05"
+source: "https://www.lexfind.ch/tolv/196067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33006"
 format: "pdf"
 ---
@@ -21,77 +21,112 @@ Bekämpfung der Covid-19-Epidemie vom 19. Juni 2020 (Covid-19-Verordnung
 besondere Lage) 3,
 
 beschliesst 4:
-§1
+
+I.
+
+Allgemeines 5
+
+§16
 
 Gegenstand und Zweck
 
 Diese Verordnung ordnet ergänzende Massnahmen gegenüber der Bevölkerung,
 Organisationen und Institutionen zur Bekämpfung der Covid-19-Epidemie an.
 2
+Sie legt die Zuständigkeiten fest und regelt den Vollzug.
+3
 Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu
 verhindern, Übertragungsketten zu unterbrechen und besonders gefährdete Personen zu schützen.
 1
 
-§25
-
-§36
-
-Maskentragepflicht am Arbeitsplatz
-
-In Innenräumen muss jede arbeitende Person eine Gesichtsmaske tragen.
-Von der Maskentragepflicht ausgenommen sind Personen, die:
-a) allein in einem geschlossenen Raum arbeiten, namentlich in einem Einzelbüro;
-b) nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können;
-c) Tätigkeiten ausüben, bei welchen aus Sicherheitsgründen oder aufgrund der
-Art der Tätigkeit keine Maske getragen werden kann.
-3
-Im Übrigen gelten die weiteren Präventionsmassnahmen nach Art. 10 Covid-19Verordnung besondere Lage.
-1
-2
-
-§47
+II. Massnahmen 7
+§28
+§39
+§ 4 10
 
 Schulen
 
 An den Schulen gelten die Vorgaben des Bildungsdepartementes.
+III. Zuständigkeiten 11
+§ 5 12
 
-§58
-
-SRSZ 1.2.2021
+Kontrollen und Vollzugshilfe
+a) Kantonale Behörden
 
 1
 
-§6
+Die Kantonspolizei und das Amt für Arbeit:
+
+SRSZ 1.2.2022
+
+1
+
+a) kontrollieren die Einhaltung der gestützt auf die Epidemien- und Covid-19Gesetzgebung angeordneten Massnahmen in ihrem Zuständigkeitsbereich;
+b) koordinieren ihre Kontrollmassnahmen und Vollzugstätigkeiten untereinander
+und in Absprache mit dem Departement des Innern;
+c) erlassen unter Vorbehalt anderer Zuständigkeiten die erforderlichen Verfügungen und Anordnungen.
+2
+Die Kantonspolizei ist insbesondere für die Kontrolle von Bar- und Clubbetrieben, Veranstaltungen sowie Kundgebungen zuständig.
+3
+Das Amt für Arbeit ist insbesondere für die Kontrolle von gewerblichen und industriellen Betrieben, Gastronomiebetrieben sowie von Skibetrieben und Wintersportorten zuständig.
+§ 5a 13
+
+b) Kommunale Behörden
+
+Die Bezirke und Gemeinden unterstützen die kantonalen Behörden bei der Kontrolle und beim Vollzug der Massnahmen zur Bekämpfung der Covid-19-Epidemie.
+2
+Sie setzen im Rahmen ihrer Zuständigkeiten, namentlich beim gesteigerten
+Gemeingebrauch, die Massnahmen zur Bekämpfung der Covid-19-Epidemie um.
+1
+
+IV. Schlussbestimmungen 14
+§ 6 15
 
 Strafbestimmungen
 
 Widerhandlungen gegen die Vorschriften dieser Verordnung können gemäss
-Art. 83 Abs. 1 Bst. j und Abs. 2 EpG strafrechtlich geahndet werden.
+Art. 83 Abs. 1 Bst. j und Abs. 2 EpG strafrechtlich geahndet werden, sofern nicht
+das Ordnungsbussenverfahren zur Anwendung gelangt.
 §7
 
 Inkrafttreten und Veröffentlichung
 
-Diese Verordnung tritt am 16. Oktober 2020 in Kraft. 9
+Diese Verordnung tritt am 16. Oktober 2020 in Kraft. 16
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 1
 2
 
-GS 26-21 mit Änderungen vom 20. Oktober 2020 (GS 26-22), vom 25. Oktober 2020 (GS 2623), vom 30. Oktober 2020 (GS 26-24) und vom 15. Dezember 2020 (GS 26-34).
+GS 26-21 mit Änderungen vom 20. Oktober 2020 (GS 26-22), vom 25. Oktober 2020 (GS 2623), vom 30. Oktober 2020 (GS 26-24), vom 15. Dezember 2020 (GS 26-34) und vom 2. Februar
+2021 (GS 26-41).
+2
 SR 818.101.
 3 SR 818.101.26.
-4 Ingress in der Fassung vom 30. Oktober 2020
-5 Aufgehoben am 30. Oktober 2020.
-6 Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 25. Oktober 2020; Überschrift in der
-Fassung vom und Abs. 3 neu eingefügt am 30. Oktober 2020.
-7 Überschrift und Abs. 1 in der Fassung vom 20. Oktober 2020.
-8 Aufgehoben am 15. Dezember 2020.
-9 Änderungen vom 20. Oktober 2020 am 21. Oktober 2020 (Abl 2020 2610), vom 25. Oktober
-2020 am 26. Oktober 2020 (Abl 2020 2674), vom 30. Oktober 2020 am 3. November 2020 (Abl
-2020 2722) und vom 15. Dezember 2020 am 16. Dezember 2020 (Abl 2020 3154) in Kraft
-getreten.
+4 Ingress in der Fassung vom 30. Oktober 2020.
+5 Haupttitel neu eingefügt am 2. Februar 2021.
+6 Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 2. Februar 2021, bisheriger Abs. 2 wird
+zu Abs. 3.
+7 Haupttitel neu eingefügt am 2. Februar 2021.
+8 Aufgehoben am 30. Oktober 2020.
+9 Aufgehoben am 2. Februar 2021.
 1
 
 2
 
-2
+571.212
+
+10 Überschrift und Abs. 1 in der Fassung vom 20. Oktober 2020.
+11 Haupttitel neu eingefügt am 2. Februar 2021.
+12 Neu eingefügt am 2. Februar 2021.
+13 Neu eingefügt am 2. Februar 2021.
+14 Haupttitel neu eingefügt am 2. Februar 2021.
+15 Fassung vom 2. Februar 2021.
+16 Änderungen vom 20. Oktober 2020 am 21. Oktober 2020 (Abl 2020 2610), vom 25. Oktober
+
+2020 am 26. Oktober 2020 (Abl 2020 2674), vom 30. Oktober 2020 am 3. November 2020 (Abl
+2020 2722), vom 15. Dezember 2020 am 16. Dezember 2020 (Abl 2020 3154) und vom 2.
+Februar 2021 am 5. Februar 2021 (Abl 2021 291) in Kraft getreten.
+
+SRSZ 1.2.2022
+
+3
