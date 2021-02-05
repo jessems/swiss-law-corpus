@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.141"
 title: "Reglement zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung)"
 lang: "de"
-version: "2020-12-05"
-source: "https://bgs.zg.ch/api/de/texts_of_law/612.141/versions/2174/show_as_json"
+version: "2021-02-06"
+source: "https://bgs.zg.ch/api/de/texts_of_law/612.141/versions/2214/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32620"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung)
 
-Vom 18. Mai 2020 (Stand 5. Dezember 2020)
+Vom 18. Mai 2020 (Stand 6. Februar 2021)
 
 Die Gesundheitsdirektion des Kantons Zug,
 
@@ -40,7 +40,7 @@ beschliesst:
 
 ###### § 4 Gesuchseingabe
 
-<sup>1</sup> Gesuche um Soforthilfe können bis zum 20. September 2020 eingereicht werden. Sie sind elektronisch mittels Formular, das auf der Website des Amtes für Sport aufgeschaltet ist, einzureichen.
+<sup>1</sup> Gesuche um Soforthilfe können bis zum 31. Dezember 2021 eingereicht werden. Sie sind elektronisch mittels Formular, das auf der Website des Amtes für Sport aufgeschaltet ist, einzureichen. \*
 
 ###### § 5 Inhalt des Gesuchs
 
@@ -58,6 +58,8 @@ beschliesst:
 
 <sup>4</sup> Zuständig für Beiträge bis zu 20 000 Franken ist der Direktionsvorsteher. Zuständig für Beiträge über 20 000 Franken ist der Regierungsrat.
 
+<sup>5</sup> Der Antragssteller bzw. die Antragsstellerin weist die Unterstützungsbeiträge in Folge des Coronavirus (COVID-19) in der Erfolgsrechung aus. \*
+
 ###### § 7 Anspruchsberechtigung
 
 <sup>1</sup> Anspruchsberechtigt sind:
@@ -67,7 +69,7 @@ beschliesst:
 - c) \* die Organisation innerhalb der vergangenen fünf Jahre mindestens einmal einen Unterstützungsbeitrag der öffentlichen Hand erhalten hat (Sportfonds- bzw. Lotteriefondsbeiträge durch das Amt für Sport und Gesundheitsförderung); und
 - d) der Finanzbedarf mindestens 1000 Franken beträgt.
 
-<sup>2</sup> Grundsätzlich gelten für alle Anträge von Sportvereinen und -verbänden, dass sie – analog zum Unterstützungsprogramm für Zuger Unternehmen im Zusammenhang mit dem Coronavirus – vor Ausbruch der Krise nicht bereits in finanziellen Schwierigkeiten waren.
+<sup>2</sup> … \*
 
 ###### § 8 Voraussetzungen
 
@@ -102,16 +104,22 @@ GS 2020/026
 | 01.12.2020 | 05.12.2020 | § 6 Abs. 3 | geändert | GS 2020/081 |
 | 01.12.2020 | 05.12.2020 | § 7 Abs. 1, c) | geändert | GS 2020/081 |
 | 01.12.2020 | 05.12.2020 | § 9 Abs. 1 | geändert | GS 2020/081 |
+| 01.02.2021 | 06.02.2021 | § 4 Abs. 1 | geändert | GS 2021/008 |
+| 01.02.2021 | 06.02.2021 | § 6 Abs. 5 | eingefügt | GS 2021/008 |
+| 01.02.2021 | 06.02.2021 | § 7 Abs. 2 | aufgehoben | GS 2021/008 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.05.2020 | 19.05.2020 | Erstfassung | GS 2020/026 |
+| § 4 Abs. 1 | 01.02.2021 | 06.02.2021 | geändert | GS 2021/008 |
 | § 5 Abs. 2 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 6 Abs. 1 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 6 Abs. 3 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
+| § 6 Abs. 5 | 01.02.2021 | 06.02.2021 | eingefügt | GS 2021/008 |
 | § 7 Abs. 1, c) | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
+| § 7 Abs. 2 | 01.02.2021 | 06.02.2021 | aufgehoben | GS 2021/008 |
 | § 9 Abs. 1 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 
 [^1]: BGS 612.14
