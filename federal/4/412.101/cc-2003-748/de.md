@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV)"
 short: "BBV"
 lang: "de"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20190201/de/xml/fedlex-data-admin-ch-eli-cc-2003-748-20190201-de-xml-1.xml"
+version: "2021-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20210208/de/xml/fedlex-data-admin-ch-eli-cc-2003-748-20210208-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung über die Berufsbildung
 
 (Berufsbildungsverordnung, BBV)
 
-vom 19. November 2003 (Stand am 1. Februar 2019) (Stand am 1. Februar 2019)
+vom 19. November 2003 (Stand am 8. Februar 2021) (Stand am 8. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -991,7 +991,7 @@ Die Gebühren für erstinstanzliche Verfügungen und für Dienstleistungen im Au
 
 <sup>1</sup> Das SBFI entzieht Ausweise und Titel, die auf rechtswidrige Weise erwirkt wurden. Die strafrechtliche Verfolgung bleibt vorbehalten.
 
-<sup>2</sup> Der rechtskräftige Entzug eines Ausweises wird den Kantonen mitgeteilt; ein allfälliger Eintrag im öffentlichen Register wird gelöscht.
+<sup>2</sup> Der rechtskräftige Entzug eines Ausweises wird den Kantonen mitgeteilt; ein allfälliger Eintrag im öffentlichen Register wird gelöscht.[^56]
 
 ## 2. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 
@@ -999,7 +999,7 @@ Die Gebühren für erstinstanzliche Verfügungen und für Dienstleistungen im Au
 
 <sup>1</sup> Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
-<sup>2</sup> Für die Aufhebung von Ausbildungsreglementen, die gestützt auf Artikel 12 des Bundesgesetzes vom 19. April 1978[^56] über die Berufsbildung vom WBF erlassen wurden, ist das SBFI zuständig.
+<sup>2</sup> Für die Aufhebung von Ausbildungsreglementen, die gestützt auf Artikel 12 des Bundesgesetzes vom 19. April 1978[^57] über die Berufsbildung vom WBF erlassen wurden, ist das SBFI zuständig.
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
@@ -1015,13 +1015,13 @@ Die Gebühren für erstinstanzliche Verfügungen und für Dienstleistungen im Au
 
 ###### Art. 76 Berufsbildungsverantwortliche ausserhalb des altrechtlichen <br>Geltungsbereichs (Art. 73 BBG)
 
-<sup>1</sup> Berufsbildnerinnen und Berufsbildner ausserhalb des Geltungsbereiches des Bundesgesetzes vom 19. April 1978[^57] über die Berufsbildung, die während mindestens fünf Jahren Lernende gebildet haben, gelten als qualifiziert im Sinne der Artikel 44 und 45.
+<sup>1</sup> Berufsbildnerinnen und Berufsbildner ausserhalb des Geltungsbereiches des Bundesgesetzes vom 19. April 1978[^58] über die Berufsbildung, die während mindestens fünf Jahren Lernende gebildet haben, gelten als qualifiziert im Sinne der Artikel 44 und 45.
 
-<sup>2</sup> und <sup>3</sup> …[^58]
+<sup>2</sup> und <sup>3</sup> …[^59]
 
 <sup>4</sup> Allfällige Nachqualifikationen haben innerhalb von fünf Jahren nach dem Entscheid des SBFI zu erfolgen.
 
-###### Art. 76a[^59] Lehrbefähigung für das Erteilen von Sportunterricht
+###### Art. 76a[^60] Lehrbefähigung für das Erteilen von Sportunterricht
 
 Das nach bisherigem Recht erworbene eidgenössische Turn- und Sportlehrerdiplom I oder II, das Diplom «Sportlehrerin FH» oder «Sportlehrer FH» sowie das Bachelordiplom in Sport der Eidgenössischen Hochschule für Sport Magglingen gelten als Lehrbefähigung im Sinne von Artikel 46 Absatz 3.
 
@@ -1035,10 +1035,10 @@ Die ersten vier Jahre nach Inkrafttreten des BBG gilt folgende Regelung:
 
 - a.
   Aufgaben nach Artikel 53 Absatz 2 BBG, für die der Bund bisher gestützt auf eines der folgenden Gesetze Beiträge gewährt hat, unterstützt er weiterhin nach diesen Gesetzen:
-  - 1. Bundesgesetz vom 19. April 1978[^60] über die Berufsbildung,
-  - 2. Landwirtschaftsgesetz vom 29. April 1998[^61],
-  - 3. Waldgesetz vom 4. Oktober 1991[^62],
-  - 4. Bundesgesetz vom 19. Juni 1992[^63] über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
+  - 1. Bundesgesetz vom 19. April 1978[^61] über die Berufsbildung,
+  - 2. Landwirtschaftsgesetz vom 29. April 1998[^62],
+  - 3. Waldgesetz vom 4. Oktober 1991[^63],
+  - 4. Bundesgesetz vom 19. Juni 1992[^64] über Finanzhilfen an die Höheren Fachschulen im Sozialbereich.
 - b. Die übrigen Aufgaben nach Artikel 53 Absatz 2 BBG unterstützt der Bund im Rahmen der verfügbaren Mittel nach Artikel 53 Absatz 1 BBG.
 
 ###### Art. 78 Bauvorhaben und Mieten (Art. 73 Abs. 3 BBG)
@@ -1053,7 +1053,7 @@ Die ersten vier Jahre nach Inkrafttreten des BBG gilt folgende Regelung:
 
 <sup>5</sup> Der Zahlungskredit für Bauten und Mieten geht zu Lasten des Zahlungsrahmens nach Artikel 59 Absatz 1 Buchstabe a BBG.
 
-###### Art. 78a[^64] Übergangsbestimmungen zur Änderung vom 15. September 2017
+###### Art. 78a[^65] Übergangsbestimmungen zur Änderung vom 15. September 2017
 
 <sup>1</sup> Für Kurse, die auf eidgenössische Berufsprüfungen oder eidgenössische höhere Fachprüfungen vorbereiten, können Beiträge nach den Artikeln 66*c* und 66*e* beantragt werden, wenn die Kurse nach dem 1. Januar 2017 begonnen haben.
 
@@ -1073,13 +1073,13 @@ Anhang
 
 I
 
-Die Verordnung vom 7. November 1979[^65] über die Berufsbildung (BBV) wird aufgehoben.
+Die Verordnung vom 7. November 1979[^66] über die Berufsbildung (BBV) wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^66]
+…[^67]
 
 [^1]: SR 412.10
 [^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
@@ -1136,14 +1136,15 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^53]: SR 0.632.31
 [^54]: Eingefügt durch Anhang Ziff. 2 der Gebührenverordnung SBFI vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2639).
 [^55]: SR 412.109.3
-[^56]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
+[^56]: Die Berichtigung vom 8. Febr. 2021 betrifft nur den französischen Text (AS 2021 74).
 [^57]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
-[^58]: Aufgehoben durch Anhang Ziff. 1 der V vom 14. Dez. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 155).
-[^59]: Eingefügt durch Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, in Kraft seit 1. Okt. 2012 (AS 2012 3967).
-[^60]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
-[^61]: SR 910.1
-[^62]: SR 921.0
-[^63]: [AS 1992 1973. AS 2003 4557 Anhang I 2]
-[^64]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
-[^65]: [AS 1979 1712, 1985 670 Ziff. I 1, 1993 7, 1998 1822 Art. 26, 2001 979 Ziff. II]
-[^66]: Die Änderungen können unter AS 2003 5047 konsultiert werden.
+[^58]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
+[^59]: Aufgehoben durch Anhang Ziff. 1 der V vom 14. Dez. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 155).
+[^60]: Eingefügt durch Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, in Kraft seit 1. Okt. 2012 (AS 2012 3967).
+[^61]: [AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4, 1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2. AS 2003 4557 Anhang Ziff. I 1]
+[^62]: SR 910.1
+[^63]: SR 921.0
+[^64]: [AS 1992 1973. AS 2003 4557 Anhang I 2]
+[^65]: Eingefügt durch Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5147).
+[^66]: [AS 1979 1712, 1985 670 Ziff. I 1, 1993 7, 1998 1822 Art. 26, 2001 979 Ziff. II]
+[^67]: Die Änderungen können unter AS 2003 5047 konsultiert werden.

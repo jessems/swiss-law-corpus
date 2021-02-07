@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinaziun dals 19 da november 2003 davart la furmaziun professiunala (OFPr)"
 short: "OFPr"
 lang: "rm"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20190201/rm/xml/fedlex-data-admin-ch-eli-cc-2003-748-20190201-rm-xml-1.xml"
+version: "2021-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20210208/rm/xml/fedlex-data-admin-ch-eli-cc-2003-748-20210208-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun<br>davart la furmaziun professiunala
 
 (OFPr)
 
-dals 19 da november 2003 (versiun dal 1. da favrer 2019)
+dals 19 da november 2003 (versiun dals 8 da favrer 2021)
 
 Il Cussegl federal svizzer,
 
@@ -993,7 +993,7 @@ Las taxas che vegnan incassadas dal SEFRI per disposiziuns prendidas en emprima 
 
 <sup>1</sup> Il SEFRI retira attestats e titels ch’èn vegnids acquirids en moda illegala. La persecuziun penala resta resalvada.
 
-<sup>2</sup> La retratga definitiva d’in attestat vegn communitgada als chantuns; in’eventuala inscripziun en il register uffizial vegn annullada.
+<sup>2</sup> La retratga definitiva d’in attestat vegn communitgada als chantuns; in’eventuala inscripziun en il register uffizial vegn annullada.[^56]
 
 ## 2. part Aboliziun e midada dal dretg vertent
 
@@ -1001,7 +1001,7 @@ Las taxas che vegnan incassadas dal SEFRI per disposiziuns prendidas en emprima 
 
 <sup>1</sup> L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta.
 
-<sup>2</sup> Per l’aboliziun da reglaments da scolaziun ch’èn vegnids decretads dal departament sa basond sin l’artitgel 12 da la Lescha federala dals 19 d’avrigl 1978[^56] davart la furmaziun professiunala, è cumpetent il SEFRI.
+<sup>2</sup> Per l’aboliziun da reglaments da scolaziun ch’èn vegnids decretads dal departament sa basond sin l’artitgel 12 da la Lescha federala dals 19 d’avrigl 1978[^57] davart la furmaziun professiunala, è cumpetent il SEFRI.
 
 ## 3. part Disposiziuns transitoricas
 
@@ -1017,13 +1017,13 @@ Las taxas che vegnan incassadas dal SEFRI per disposiziuns prendidas en emprima 
 
 ###### Art. 76 Persunas responsablas per la furmaziun professiunala ordaifer il champ d’applicaziun dal dretg vegl (art. 73 LFPr)
 
-<sup>1</sup> Furmaturs da la professiun ordaifer il champ d’applicaziun da la Lescha federala dals 19 d’avrigl 1978[^57] davart la furmaziun professiunala che han instruì durant almain 5 onns emprendists, valan sco qualifitgads en il senn dals artitgels 44 e 45.
+<sup>1</sup> Furmaturs da la professiun ordaifer il champ d’applicaziun da la Lescha federala dals 19 d’avrigl 1978[^58] davart la furmaziun professiunala che han instruì durant almain 5 onns emprendists, valan sco qualifitgads en il senn dals artitgels 44 e 45.
 
-<sup>2</sup> e <sup>3</sup> …[^58]
+<sup>2</sup> e <sup>3</sup> …[^59]
 
 <sup>4</sup> Eventualas qualificaziuns posteriuras ston vegnir acquiridas entaifer 5 onns suenter la decisiun dal SEFRI.
 
-###### Art. 76a[^59] Qualificaziun d’instruir sport
+###### Art. 76a[^60] Qualificaziun d’instruir sport
 
 Ils diploms survegnids tenor il dretg vegl – il diplom federal I e II per magisters da gimnastica e da sport, il diplom «magister da sport SAP» ed il diplom da bachelor en sport da la Scola auta federala da sport a Magglingen – valan sco qualificaziuns d’instruir tenor l’alinea 3 da l’artitgel 46.
 
@@ -1037,10 +1037,10 @@ Ils emprims 4 onns suenter l’entrada en vigur da la LFPr vala la suandanta reg
 
 - a.
   las incumbensas tenor l’artitgel 53 alinea 2 LFPr che la Confederaziun ha sustegnì fin ussa sin basa d’ina da las suandantas leschas, sustegna ella vinavant tenor questas leschas:
-  - 1. Lescha federala dals 19 d’avrigl 1978[^60] davart la furmaziun professiunala,
-  - 2. Lescha d’agricultura dals 29 d’avrigl 1998[^61],
-  - 3. Lescha dal guaud dals 4 d’october 1991[^62],
-  - 4. Lescha federala dals 19 da zercladur 1992[^63] davart ils agids finanzials a las scolas spezialisadas superiuras da lavur sociala;
+  - 1. Lescha federala dals 19 d’avrigl 1978[^61] davart la furmaziun professiunala,
+  - 2. Lescha d’agricultura dals 29 d’avrigl 1998[^62],
+  - 3. Lescha dal guaud dals 4 d’october 1991[^63],
+  - 4. Lescha federala dals 19 da zercladur 1992[^64] davart ils agids finanzials a las scolas spezialisadas superiuras da lavur sociala;
 - b. las ulteriuras incumbensas tenor l’artitgel 53 alinea 2 LFPr sustegna la Confederaziun en il rom dals meds ch’èn avant maun tenor l’artitgel 53 alinea 1 LFPr.
 
 ###### Art. 78 Projects da construcziun e locaziuns (art. 73 al. 3 LFPr)
@@ -1055,7 +1055,7 @@ Ils emprims 4 onns suenter l’entrada en vigur da la LFPr vala la suandanta reg
 
 <sup>5</sup> Il credit da pajament per ils edifizis e per las locaziuns va a quint da la limita d’expensas tenor l’artitgel 59 alinea 1 litera a LFPr.
 
-###### Art. 78a[^64] Disposiziuns transitoricas da la midada dals 15 da settember 2017
+###### Art. 78a[^65] Disposiziuns transitoricas da la midada dals 15 da settember 2017
 
 <sup>1</sup> Contribuziuns tenor ils artitgels 66*c* e 66*e* pon vegnir dumandadas mo per curs preparatorics per examens professiunals federals u per examens professiunals federals superiurs che han cumenzà suenter il 1. da schaner 2017.
 
@@ -1075,13 +1075,13 @@ Agiunta
 
 I
 
-L’Ordinaziun dals 7 da november 1979[^65] davart la furmaziun professiunala (OFPr) vegn abolida.
+L’Ordinaziun dals 7 da november 1979[^66] davart la furmaziun professiunala (OFPr) vegn abolida.
 
 II
 
 Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 
-...[^66]
+...[^67]
 
 [^1]: SR 412.10
 [^2]: Designaziun da l’unitad administrativa tenor l’al. 3 da l’art. 16 da l’O da publicaziun dals 17 da nov. 2004 (AS 2004 4937), adattada per il 1. da schan. 2013. Questa adattaziun è vegnida fatga en tut il text.
@@ -1138,14 +1138,15 @@ Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 [^53]: SR 0.632.31
 [^54]: Integrà tras la cifra 2 da l’agiunta da l’urden da taxas dal UFFT dals 16 da zer. 2006, en vigur dapi il 1. d’avust 2006 (AS 2006 2639).
 [^55]: SR 412.109.3
-[^56]: [AS 1979 1687, 1985 660 cifra I 21, 1987 600 art. 17 cifra 3, 1991 857 agiunta cifra 4, 1992 288 agiunta cifra 17 2521 art. 55 cifra 1, 1996 2588 art. 25 al. 2 ed agiunta cifra 1, 1998 1822 art. 2, 1999 2374 cifra I 2, 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
+[^56]: La rectificaziun dals 8 da favr. 2021 concerna mo il text franzos (AS 2021 74).
 [^57]: [AS 1979 1687, 1985 660 cifra I 21, 1987 600 art. 17 cifra 3, 1991 857 agiunta cifra 4, 1992 288 agiunta cifra 17 2521 art. 55 cifra 1, 1996 2588 art. 25 al. 2 ed agiunta cifra 1, 1998 1822 art. 2, 1999 2374 cifra I 2, 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
-[^58]: Abolì tras la cifra 1 da l’agiunta da l’O dals 14 da dec. 2018, cun effect dapi il 1. da favr. 2019 (AS 2019 155).
-[^59]: Integrà tras la cifra 3 da l’artitgel 82 da l’O per la promoziun dal sport dals 23 da matg 2012, en vigur dapi il 1. d’oct. 2012 (AS 2012 3967).
-[^60]: [AS 1979 1687, 1985 660 cifra I 21, 1987 600 art. 17 cifra 3, 1991 857 agiunta cifra 4, 1992 288 agiunta cifra 17 2521 art. 55 cifra 1, 1996 2588 art. 25 al. 2 ed agiunta cifra 1, 1998 1822 art. 2, 1999 2374 cifra I 2, 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
-[^61]: SR 910.1
-[^62]: SR 921.0
-[^63]: [AS 1992 1973. AS 2003 4557 agiunta I 2]
-[^64]: Integrà tras la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
-[^65]: [AS 1979 1712, 1985 670 cifra I 1, 1993 7, 1998 1822 art. 26, 2001 979 cifra II]
-[^66]: Las midadas pon vegnir consultadas en la AS 2003 5047.
+[^58]: [AS 1979 1687, 1985 660 cifra I 21, 1987 600 art. 17 cifra 3, 1991 857 agiunta cifra 4, 1992 288 agiunta cifra 17 2521 art. 55 cifra 1, 1996 2588 art. 25 al. 2 ed agiunta cifra 1, 1998 1822 art. 2, 1999 2374 cifra I 2, 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
+[^59]: Abolì tras la cifra 1 da l’agiunta da l’O dals 14 da dec. 2018, cun effect dapi il 1. da favr. 2019 (AS 2019 155).
+[^60]: Integrà tras la cifra 3 da l’artitgel 82 da l’O per la promoziun dal sport dals 23 da matg 2012, en vigur dapi il 1. d’oct. 2012 (AS 2012 3967).
+[^61]: [AS 1979 1687, 1985 660 cifra I 21, 1987 600 art. 17 cifra 3, 1991 857 agiunta cifra 4, 1992 288 agiunta cifra 17 2521 art. 55 cifra 1, 1996 2588 art. 25 al. 2 ed agiunta cifra 1, 1998 1822 art. 2, 1999 2374 cifra I 2, 2003 187 agiunta cifra II 2. AS 2003 4557 agiunta cifra I 1]
+[^62]: SR 910.1
+[^63]: SR 921.0
+[^64]: [AS 1992 1973. AS 2003 4557 agiunta I 2]
+[^65]: Integrà tras la cifra I da l’O dals 15 da sett. 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5147).
+[^66]: [AS 1979 1712, 1985 670 cifra I 1, 1993 7, 1998 1822 art. 26, 2001 979 cifra II]
+[^67]: Las midadas pon vegnir consultadas en la AS 2003 5047.
