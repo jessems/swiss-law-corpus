@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)"
 short: "OFPr"
 lang: "fr"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20190201/fr/xml/fedlex-data-admin-ch-eli-cc-2003-748-20190201-fr-xml-1.xml"
+version: "2021-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20210208/fr/xml/fedlex-data-admin-ch-eli-cc-2003-748-20210208-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la formation professionnelle
 
 (OFPr)
 
-du 19 novembre 2003 (Etat le 1<sup>er</sup> février 2019)
+du 19 novembre 2003 (Etat le 8 février 2021)
 
 Le Conseil fédéral suisse,
 
@@ -34,12 +34,12 @@ arrête:
 
 La Confédération collabore en règle générale avec des organisations du monde du travail qui sont actives à l’échelle nationale et sur l’ensemble du territoire suisse. En l’absence de telles organisations dans un domaine donné de la formation professionnelle, l’autorité fédérale fait appel:
 
-- a. à des organisations actives dans un domaine connexe de la formation professionnelle; ou
+- a. à des organisations actives dans un domaine connexe de la formation professionnelle, ou
 - b. à des organisations actives à l’échelle régionale dans le domaine de la formation professionnelle concerné, ainsi qu’aux cantons concernés.
 
 ###### Art. 2 Recherche sur la formation professionnelle (art. 4 LFPr)
 
-<sup>1</sup> Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)[^2] encourage la recherche suisse sur la formation professionnelle jusqu’à ce qu’une structure durable en terme d’organisation et de personnel ait atteint un niveau scientifique reconnu à l’échelle internationale.
+<sup>1</sup> Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI)[^2] encourage la recherche suisse sur la formation professionnelle jusqu’à ce qu’une structure durable en terme d’organisation et de personnel ait atteint un niveau scientifique reconnu à l’échelle internationale.
 
 <sup>2</sup> Dix ans après l’entrée en vigueur de la présente ordonnance, la Confédération examine si la recherche sur la formation professionnelle peut être intégrée dans les structures nationales existantes d’encouragement de la recherche en tant que domaine de recherche ordinaire sur la formation.
 
@@ -165,7 +165,7 @@ Elles règlent au surplus la composition et les tâches des commissions suisses 
 
 <sup>2</sup> L’enseignement d’une deuxième langue doit en règle générale être prévu. Il sera fonction des besoins de la formation initiale concernée.
 
-<sup>3</sup> Les prescriptions sur la formation dérogeant aux art. 47, 48, let. b, et 49, de la loi du 13 mars 1964 sur le travail[^5] doivent avoir été approuvées par le Secrétariat d’Etat à l’économie (SECO).
+<sup>3</sup> Les prescriptions sur la formation dérogeant aux art. 47, 48, let. b, et 49, de la loi du 13 mars 1964 sur le travail[^5] doivent avoir été approuvées par le Secrétariat d’État à l’économie (SECO).
 
 <sup>4</sup> Les ordonnances sur la formation peuvent prévoir des procédures de promotion. Ces dernières prennent en compte la formation à la pratique professionnelle et la formation scolaire.
 
@@ -209,7 +209,7 @@ Avant d’octroyer l’autorisation de dispenser une formation à la pratique pr
 
 ## Section 4 Formation scolaire
 
-###### Art. 17 Ecole professionnelle (art. 21 LFPr)
+###### Art. 17 École professionnelle (art. 21 LFPr)
 
 <sup>1</sup> En accord avec les organisations du monde du travail compétentes, l’école professionnelle regroupe les formations initiales en unités cohérentes. Ce faisant, elle tient compte des liens entre les contenus des activités professionnelles et des besoins particuliers des personnes en formation.
 
@@ -305,7 +305,7 @@ Il vérifie:
 
 Si, malgré un avertissement, un organe responsable ne respecte pas un règlement d’examen, le SEFRI peut confier l’organisation de l’examen à un autre organe responsable ou annuler l’approbation du règlement d’examen.
 
-###### Art. 28 Ecoles supérieures (art. 29, al. 3, LFPr)
+###### Art. 28 Écoles supérieures (art. 29, al. 3, LFPr)
 
 Les écoles supérieures sont régies par une ordonnance du Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^11] réglant les filières des écoles supérieures.
 
@@ -424,7 +424,7 @@ Le SEFRI publie sous forme électronique une liste[^16]:
 
 Les personnes qui enseignent la pratique ou la théorie dans le cadre de la formation professionnelle initiale doivent avoir une formation répondant aux exigences minimales mentionnées aux art. 44 à 47. Cette formation est attestée:
 
-- a. par un diplôme fédéral ou par un diplôme reconnu par la Confédération; ou,
+- a. par un diplôme fédéral ou par un diplôme reconnu par la Confédération, ou,
 - b. pour les formateurs qui ont suivi un cours de 40 heures, par une attestation.
 
 <sup>2</sup> Les personnes qui, au début de leur activité, ne répondent pas aux exigences minimales doivent acquérir la qualification correspondante dans un délai de cinq ans.
@@ -497,7 +497,7 @@ Pour être autorisé à enseigner les branches spécifiques à la profession, l�
 Pour enseigner la culture générale, le sport ou des branches qui demandent des études du niveau d’une haute école, l’enseignant doit:
 
 - a. être autorisé à enseigner à l’école obligatoire et avoir suivi en plus une formation complémentaire pour enseigner la culture générale ou le sport selon le plan d’études correspondant et une formation à la pédagogie professionnelle de 300 heures de formation;
-- b. être autorisé à enseigner au gymnase et avoir suivi en plus une formation à la pédagogie professionnelle de 300 heures de formation; ou
+- b. être autorisé à enseigner au gymnase et avoir suivi en plus une formation à la pédagogie professionnelle de 300 heures de formation, ou
 - c. avoir fait des études du niveau d’une haute école dans le domaine correspondant et avoir suivi en plus une formation à la pédagogie professionnelle de 1800 heures de formation.[^19]
 
 ###### Art. 47 Activité d’enseignant à titre accessoire (art. 45 et 46 LFPr)
@@ -893,7 +893,7 @@ La réduction d’une subvention fédérale ou le refus d’en allouer de nouvel
 
 Les demandes visant à déclarer obligatoire la cotisation à un fonds en faveur de la formation professionnelle doivent être présentées par:
 
-- a. des organisations du monde du travail actives à l’échelle nationale, sur l’ensemble du territoire suisse et pour toutes les entreprises de la branche; ou par
+- a. des organisations du monde du travail actives à l’échelle nationale, sur l’ensemble du territoire suisse et pour toutes les entreprises de la branche, ou par
 - b. des organisations du monde du travail actives à l’échelle régionale, pour les entreprises de la branche de la région.
 
 <sup>2</sup>
@@ -934,7 +934,7 @@ La demande sera présentée par écrit au SEFRI et contiendra les données suiva
 
 Sur demande, le SEFRI ou des tiers (selon l’art. 67 LFPr) comparent un diplôme étranger avec le diplôme de la formation professionnelle suisse correspondant lorsque:
 
-- a. le titre étranger repose sur des dispositions de droit public ou des dispositions administratives et a été délivré par l’autorité ou institution compétente de l’Etat d’origine; et que
+- a. le titre étranger repose sur des dispositions de droit public ou des dispositions administratives et a été délivré par l’autorité ou institution compétente de l’État d’origine, et que
 - b. le titulaire du titre étranger justifie de connaissances linguistiques dans l’une des langues officielles de la Confédération, lorsque ces connaissances sont nécessaires pour l’exercice de la profession en Suisse.
 
 ###### Art. 69a[^47] Professions réglementées (art. 68 LFPr)
@@ -974,10 +974,10 @@ Le SEFRI ou des tiers reconnaissent un diplôme étranger aux fins d’exercer u
 
 Il est l’autorité de contact pour la reconnaissance réciproque des diplômes dans le cadre de l’exécution:
 
-- a. de l’Accord du 21 juin 1999 entre la Confédération suisse d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes[^51];
-- b. de la Convention du 4 janvier 1960 instituant l’Association européenne de Libre-Echange (AELE)[^52].
+- a. de l’Accord du 21 juin 1999 entre la Confédération suisse d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^51];
+- b. de la Convention du 4 janvier 1960 instituant l’Association européenne de Libre-Échange (AELE)[^52].
 
-###### Art. 71a[^53] Emoluments perçus par le SEFRI
+###### Art. 71a[^53] Émoluments perçus par le SEFRI
 
 Les émoluments perçus pour les décisions rendues en première instance et pour les prestations fournies dans le domaine du SEFRI sont régis par l’ordonnance du 16 juin 2006 sur les émoluments du SEFRI[^54].
 
@@ -991,7 +991,7 @@ Les émoluments perçus pour les décisions rendues en première instance et pou
 
 <sup>1</sup> Le SEFRI retire les titres et les certificats acquis de manière frauduleuse. La poursuite pénale est réservée.
 
-<sup>2</sup> La décision exécutoire de retrait d’un titre est annoncée aux cantons; le cas échéant, l’inscription correspondante est radiée du registre officiel.
+<sup>2</sup> La décision exécutoire de retrait d’un certificat est annoncée aux cantons; le cas échéant, l’inscription correspondante est radiée du registre officiel.[^55]
 
 ## Section 2 Abrogation et modification du droit en vigueur
 
@@ -999,7 +999,7 @@ Les émoluments perçus pour les décisions rendues en première instance et pou
 
 <sup>1</sup> L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
-<sup>2</sup> L’abrogation des règlements d’apprentissage promulgués par le DEFR en vertu de l’art. 12 de la loi du 19 avril 1978 sur la formation professionnelle[^55] incombe au SEFRI.
+<sup>2</sup> L’abrogation des règlements d’apprentissage promulgués par le DEFR en vertu de l’art. 12 de la loi du 19 avril 1978 sur la formation professionnelle[^56] incombe au SEFRI.
 
 ## Section 3 Dispositions transitoires
 
@@ -1015,13 +1015,13 @@ Les émoluments perçus pour les décisions rendues en première instance et pou
 
 ###### Art. 76 Responsables de la formation professionnelle qui ne relèvent pas du champ d’application de l’ancien droit (art. 73 LFPr)
 
-<sup>1</sup> Les formateurs qui n’entrent pas dans le champ d’application de la loi fédérale du 19 avril 1978 sur la formation professionnelle[^56] mais qui ont encadré pendant au moins cinq ans des personnes en formation sont réputés qualifiés au sens des art. 44 et 45.
+<sup>1</sup> Les formateurs qui n’entrent pas dans le champ d’application de la loi fédérale du 19 avril 1978 sur la formation professionnelle[^57] mais qui ont encadré pendant au moins cinq ans des personnes en formation sont réputés qualifiés au sens des art. 44 et 45.
 
-<sup>2</sup> et <sup>3</sup> …[^57]
+<sup>2</sup> et <sup>3</sup> …[^58]
 
 <sup>4</sup> Les qualifications complémentaires doivent être acquises dans un délai de cinq ans après la date de la décision du SEFRI.
 
-###### Art. 76a[^58] Diplômes habilitant à enseigner le sport
+###### Art. 76a[^59] Diplômes habilitant à enseigner le sport
 
 Le diplôme fédéral de maître d’éducation physique I et II, le diplôme de «maître de sport HES/maîtresse de sport HES» ainsi que le diplôme de *bachelor* en sport de la Haute école fédérale de Macolin décernés selon l’ancien droit sont également considérés comme des diplômes habilitant à enseigner le sport au sens de l’art. 46, al. 3.
 
@@ -1035,10 +1035,10 @@ Pendant les quatre premières années qui suivent l’entrée en vigueur de la L
 
 - a.
   les tâches visées à l’art. 53, al. 2, LFPr pour lesquelles la Confédération a alloué des subventions en vertu d’une des bases légales citées ci-après continuent à être subventionnées selon ces bases légales:
-  - 1. la loi fédérale du 19 avril 1978 sur la formation professionnelle[^59];
-  - 2. la loi fédérale du 29 avril 1998 sur l’agriculture[^60];
-  - 3. la loi fédérale du 4 octobre 1991 sur les forêts[^61];
-  - 4. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social[^62].
+  - 1. la loi fédérale du 19 avril 1978 sur la formation professionnelle[^60];
+  - 2. la loi fédérale du 29 avril 1998 sur l’agriculture[^61];
+  - 3. la loi fédérale du 4 octobre 1991 sur les forêts[^62];
+  - 4. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social[^63].
 - b. les autres tâches visées à l’art. 53, al. 2, LFPr sont encouragées par la Confédération dans la limite des moyens financiers disponibles, conformément à l’art. 53, al. 1, LFPr.
 
 ###### Art. 78 Projets de construction et loyers (art. 73, al. 3, LFPr)
@@ -1053,7 +1053,7 @@ Pendant les quatre premières années qui suivent l’entrée en vigueur de la L
 
 <sup>5</sup> Le crédit de paiement pour les constructions et les loyers est pris en compte dans le plafond des dépenses fixé à l’art. 59, al. 1, let. a, de la LFPr.
 
-###### Art. 78a[^63] Dispositions transitoires relatives à la modification du 15 septembre 2017
+###### Art. 78a[^64] Dispositions transitoires relatives à la modification du 15 septembre 2017
 
 <sup>1</sup> Les subventions visées aux art. 66*c* et 66*e* peuvent être demandées pour les cours préparatoires à un examen professionnel fédéral ou un examen professionnel fédéral supérieur pour autant que ces cours aient commencé après le 1<sup>er</sup> janvier 2017.
 
@@ -1073,13 +1073,13 @@ Annexe
 
 I
 
-L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)[^64] est abrogée.
+L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)[^65] est abrogée.
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^65]
+…[^66]
 
 [^1]: RS 412.10
 [^2]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
@@ -1088,19 +1088,19 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^5]: RS 822.11
 [^6]: Abrogé par l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, avec effet au 1er oct. 2012 (RO 2012 3967).
 [^7]: RS 814.501
-[^8]: Introduit par le ch. II 1 de l’O du 24 oct. 2007 (RO 2007 5651). Nouvelle teneur selon le ch. 1 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
+[^8]: Introduit par le ch. II 1 de l’O du 24 oct. 2007 (RO 2007 5651). Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
 [^9]: Nouvelle teneur selon l’art. 35 al. 2 de l’O du 24 juin 2009 sur la maturité professionnelle fédérale, en vigueur depuis le 1er août 2009 (RO 2009 3447).
 [^10]: RS 412.103.1
 [^11]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^12]: Introduit par le ch. I de l’O du 15 sept. 2017 (RO 2017 5147). Abrogé par le ch. 1 de l’annexe à l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
+[^12]: Introduit par le ch. I de l’O du 15 sept. 2017 (RO 2017 5147). Abrogé par l’annexe ch. 1 de l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
 [^13]: RS 837.0
 [^14]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5147).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5147).
 [^16]: www.bvz.admin.ch > FR
 [^17]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5147).
-[^18]: Phrase abrogée par le ch. 2 de l’annexe à l’O du 16 juin 2006 sur les émoluments de l’OFTT, avec effet au 1er août 2006 (RO 2006 2639).
+[^18]: Phrase abrogée par l’annexe ch. 2 de l’O du 16 juin 2006 sur les émoluments de l’OFTT, avec effet au 1er août 2006 (RO 2006 2639).
 [^19]: Nouvelle teneur selon l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
-[^20]: Abrogés par le ch. 1 de l’annexe à l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
+[^20]: Abrogés par l’annexe ch. 1 de l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
 [^21]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5147).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5147).
 [^23]: Abrogé par le ch. I 1 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2007 (RO 2007 5823).
@@ -1125,24 +1125,25 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^42]: RS 281.1
 [^43]: Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011. Les al. 5 à 7 de l’art. 68, avant révision, deviennent les al. 1 à 3 du présent art.
 [^44]: RS 220
-[^45]: Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
-[^46]: Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
-[^47]: Introduit par le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
-[^48]: Introduit par le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
-[^49]: Anciennement art. 69a. Introduit par le ch. II de l’O du 14 sept. 2005 (RO 2005 4645). Abrogé par le ch. 2 de l’annexe à l’O du 21 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 5113).
-[^50]: Abrogé par le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur l’encouragement et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4137).
+[^45]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 12 nov. 2014 relative à la L sur l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
+[^46]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 12 nov. 2014 relative à la L sur l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
+[^47]: Introduit par l’annexe ch. 2 de l’O du 12 nov. 2014 relative à la L sur l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
+[^48]: Introduit par l’annexe ch. 2 de l’O du 12 nov. 2014 relative à la L sur l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
+[^49]: Anciennement art. 69a. Introduit par le ch. II de l’O du 14 sept. 2005 (RO 2005 4645). Abrogé par l’annexe ch. 2 de l’O du 21 déc. 2016, avec effet au 1er janv. 2017 (RO 2016 5113).
+[^50]: Abrogé par l’annexe ch. 2 de l’O du 12 nov. 2014 relative à la L sur l’encouragement et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4137).
 [^51]: RS 0.142.112.681
 [^52]: RS 0.632.31
-[^53]: Introduit par le ch. 2 de l’annexe à l’O du 16 juin 2006 sur les émoluments du SEFRI, en vigueur depuis le 1er août 2006 (RO 2006 2639).
+[^53]: Introduit par l’annexe ch. 2 de l’O du 16 juin 2006 sur les émoluments du SEFRI, en vigueur depuis le 1er août 2006 (RO 2006 2639).
 [^54]: RS 412.109.3
-[^55]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
+[^55]: Erratum du 8 fév. 2021 (RO 2021 74).
 [^56]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
-[^57]: Abrogés par le ch. 1 de l’annexe à l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
-[^58]: Introduit par l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
-[^59]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
-[^60]: RS 910.1
-[^61]: RS 921.0
-[^62]: [RO 1992 1973. RO 2003 4557 annexe ch. I 2]
-[^63]: Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5147).
-[^64]: [RO 1979 1712, 1985 670 ch. I 1, 1993 7, 1998 1822 art. 26, 2001 979 ch. II]
-[^65]: Les mod. peuvent être consultées au RO 2003 5047.
+[^57]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
+[^58]: Abrogés par l’annexe ch. 1 de l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
+[^59]: Introduit par l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3967).
+[^60]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557 annexe ch. I 1]
+[^61]: RS 910.1
+[^62]: RS 921.0
+[^63]: [RO 1992 1973. RO 2003 4557 annexe ch. I 2]
+[^64]: Introduit par le ch. I de l’O du 15 sept. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5147).
+[^65]: [RO 1979 1712, 1985 670 ch. I 1, 1993 7, 1998 1822 art. 26, 2001 979 ch. II]
+[^66]: Les mod. peuvent être consultées au RO 2003 5047.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinance of 19 November 2003 on Vocational and Professional Education and Training (Vocational and Professional Education and Training Ordinance, VPETO)"
 short: "VPETO"
 lang: "en"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20190201/en/xml/fedlex-data-admin-ch-eli-cc-2003-748-20190201-en-xml-1.xml"
+version: "2021-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20210208/en/xml/fedlex-data-admin-ch-eli-cc-2003-748-20210208-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Vocational and Professional Education and Training
 
 (Vocational and Professional Education and Training Ordinance, VPETO)
 
-of 19 November 2003 (Status as of 1 February 2019)
+of 19 November 2003 (Status as of 8 February 2021)
 
 The Swiss Federal Council,
 
@@ -73,7 +73,7 @@ Recognition of non-formal and informal learning shall be decided by:
 
 When establishing an adequate availability of VET programmes and branch courses, the Cantons shall take particular account of courses offered to learners free of charge by private providers.
 
-# Chapter 2 Vocational Education and Training (VET)
+# Chapter 2 Vocational Education and Training
 
 ## Section 1 General Provisions
 
@@ -94,7 +94,7 @@ In implementation of the Federal Vocational and Professional Education and Train
 
 <sup>3</sup> Pupils are assessed at the end of these preparatory courses.
 
-###### Art. 8 Apprenticeship contract (Art. 14 and Art. 18 para. 1 VPETA)
+###### Art. 8 Apprenticeship contract (Art. 14 and 18 para. 1 VPETA)
 
 <sup>1</sup> If several apprenticeship contracts mentioned in Article 14 paragraph 2 sentence 2 of VPETA are needed to cover the various portions of workplace training, then all of these contracts must be signed and approved by the cantonal authorities prior to commencement of the first apprenticeship.
 
@@ -120,7 +120,7 @@ In implementation of the Federal Vocational and Professional Education and Train
 
 <sup>4</sup> If the cantonal authorities are unable to agree on the official location of the workplace training segment, then SERI shall decide.
 
-###### Art. 10 Special requirements for two-year VET programmes (Art. 17 para. 2 and Art. 18 para. 2 VPETA)
+###### Art. 10 Special requirements for two-year VET programmes (Art. 17 para. 2 and 18 para. 2 VPETA)
 
 <sup>1</sup> Compared to three-year and four-year VET programmes, two-year VET programmes provide learners with specific vocational qualifications that are easier to acquire. They take account of the individual capabilities of learners by offering them a particularly broad range of courses and a personalised teaching approach.
 
@@ -167,7 +167,7 @@ VET ordinances also regulate the composition and tasks of Swiss committees for o
 
 <sup>2</sup> As a rule, learners are required to attend a foreign language course. This requirement shall be met in accordance with the needs of the VET programme.
 
-<sup>3</sup> Education regulations that depart from Articles 47, 48 letter b and 49 of the Federal Act of 13 March 1964 on Employment in Business, Trade and Industry (Employment Act, EmpA)[^6], shall require approval from the State Secretariat for Economic Affairs (SECO).
+<sup>3</sup> Education regulations that depart from Articles 47, 48 letter b and 49 of the Federal Act of 13 March 1964[^6] on Employment in Business, Trade and Industry (Employment Act, EmpA), shall require approval from the State Secretariat for Economic Affairs (SECO).
 
 <sup>4</sup> VET ordinances may include provisions regarding special offers that take into account workplace training and classroom instruction.
 
@@ -195,7 +195,7 @@ VET ordinances also regulate the composition and tasks of Swiss committees for o
 
 <sup>3</sup> The VET accreditation for the host company network shall be given to the coordinating company or organisation.
 
-###### Art. 15 Traineeship places (Art. 16 para. 1 let. a and para. 2 let. a VPETA)
+###### Art. 15 Traineeship places (Art. 16 para. 1 let. a and 2 let. a VPETA)
 
 <sup>1</sup> For school-based VET programmes, VET schools shall ensure that the number of traineeship places matches the number of learners. The VET school shall provide the corresponding supervisory authority with proof of this.
 
@@ -253,7 +253,7 @@ Before a school may obtain VET accreditation to provide practical training withi
 
 <sup>3</sup> The host company shall pay learner costs in relation to attendance of branch courses and similar third-party training courses.
 
-## Section 6 Federal Vocational Baccalaureate (FVB) (Art. 25 VPETA)
+## Section 6 Federal Vocational Baccalaureate (Art. 25 VPETA)
 
 ###### Art. 22[^10]
 
@@ -323,14 +323,14 @@ Professional education institutions shall be regulated by an ordinance of the Fe
 
 # Chapter 5 Qualification Procedures, Qualifications and Titles
 
-###### Art. 30 Qualification procedure requirements (Art. 33 and Art. 34 para. 1 VPETA)
+###### Art. 30 Qualification procedure requirements (Art. 33 and 34 para. 1 VPETA)
 
 <sup>1</sup>
 
 Qualification procedures must:
 
-- a. be aligned with qualification targets established in the relevant VET ordinances.
-- b. assess verbal, written and practical aspects that are judged according to the specific features of the corresponding qualification field and take account of school education and practical experience.
+- a. be aligned with qualification targets established in the relevant VET ordinances;
+- b. assess verbal, written and practical aspects that are judged according to the specific features of the corresponding qualification field and take account of school education and practical experience;
 - c. use competence assessment approaches that are appropriate and suited to the target group.
 
 <sup>2</sup> A final interdisciplinary examination or equivalent qualification procedure shall be required if the competence assessment is being performed for the purpose of issuing a qualification.
@@ -395,7 +395,7 @@ SERI’s register of holders of tertiary-level professional qualifications shall
 
 <sup>3</sup> SERI shall obtain the consent of the person concerned before the data mentioned in paragraph 2 above is published. Qualification holders shall be free to withhold their consent without stating their reasons or withhold this consent at a later time.
 
-###### Art. 38 Titles and List of Vocational and Professional Qualifications (Art. 19 para. 2 let. e, Art. 28 para. 2 and 29 para. 3 VPETA)[^16]
+###### Art. 38 Titles and List of Vocational and Professional Qualifications (Art. 19 para. 2 let. e, 28 para. 2 and 29 para. 3 VPETA)[^16]
 
 <sup>1</sup>
 
@@ -420,7 +420,7 @@ SERI shall publish a list in electronic form[^17]:
 
 ## Section 1 General Provisions
 
-###### Art. 40 VET professionals (Art. 45 para. 3 and Art. 46 para. 2 VPETA)
+###### Art. 40 VET professionals (Art. 45 para. 3 and 46 para. 2 VPETA)
 
 <sup>1</sup>
 
@@ -435,7 +435,7 @@ Individuals who provide workplace training or classroom instruction within the f
 
 <sup>4</sup> For specific occupations, minimum education and training requirements may be higher than those established by this Ordinance. These requirements shall be established in corresponding VET ordinances.
 
-###### Art. 41 Teachers at professional education institutions (Art. 29 para. 3 and Art. 46 para. 2 VPETA)
+###### Art. 41 Teachers at professional education institutions (Art. 29 para. 3 and 46 para. 2 VPETA)
 
 The EAER shall establish the minimum requirements for teachers at professional education institutions.
 
@@ -606,7 +606,7 @@ Specialised training for vocational, educational and career guidance counsellors
 
 <sup>1</sup> Education and training institutions shall decide whether candidates may gain access to qualification procedures. When doing so, these institutions shall also consider competences obtained outside their own education and training programmes.
 
-<sup>2</sup> Individuals who successfully complete qualification procedures shall be awarded a qualification from the education and training institution and shall have the right to use the title “certified vocational, educational and career guidance counsellor”.
+<sup>2</sup> Individuals who successfully complete qualification procedures shall be awarded a qualification from the education and training institution and shall have the right to use the title «certified vocational, educational and career guidance counsellor».
 
 # Chapter 8 Confederation’s Share of VPET costs; VPET Fund
 
@@ -663,7 +663,7 @@ Federal lump-sum funding provided to the Cantons under Article 53 VPETA shall be
 
 ## Section 3 Federal Subsidies for Projects to Develop the VPET System and Improve Quality as well as Specific Activities that Serve the Public Interest[^25]
 
-###### Art. 63 Federal subsidies for projects to develop the VPET system and improve quality (Art. 4 and Art. 54 VPETA)[^26]
+###### Art. 63 Federal subsidies for projects to develop the VPET system and improve quality (Art. 4 and 54 VPETA)[^26]
 
 <sup>1</sup> Federal subsidies for projects that seek to develop the VPET system in accordance with Article 54 VPETA shall cover no more than 60 per cent of the total corresponding expenditure. In justifiable cases, this threshold may be extended to a maximum of 80 per cent.
 
@@ -844,7 +844,7 @@ Providers wishing to have their preparatory courses included in this list must s
 
 SERI shall include a preparatory course in the list if the following prerequisites have been met:
 
-- a. the course takes place in Switzerland.
+- a. the course takes place in Switzerland;
 - b. the course content prepares students directly for a federal professional examination and covers all or part of the required competences.
 
 <sup>5</sup> In justified exceptional cases, in particular when Switzerland lacks a corresponding preparatory course, then the list may include a preparatory course that does not take place in Switzerland or a preparatory course offered by a provider whose legal domicile is outside of Switzerland.
@@ -877,7 +877,7 @@ The course provider shall issue a confirmation form to the participant using a t
 
 <sup>2</sup> The said delegation of tasks shall take place by virtue of a performance agreement.
 
-## Section 7 Reduction or Withholding of Federal Funding Art. 58 VPETA)[^38]
+## Section 7 Reduction or Withholding of Federal Funding (Art. 58 VPETA)[^38]
 
 ###### Art. 67
 
@@ -972,7 +972,7 @@ SERI or a third party will recognise a foreign qualification as equivalent to a 
 
 SERI shall act as the point of contact for the mutual recognition of qualifications by virtue of the following international agreements:
 
-- a. Bilateral Agreement of 21 June 1999 between the Swiss Confederation and the European Union and its Member States on the Free Movement of Persons;[^52]
+- a. Bilateral Agreement of 21 June 1999[^52] between the Swiss Confederation and the European Union and its Member States on the Free Movement of Persons;
 - b. Convention of 4 January 1960[^53] Establishing the European Free Trade Association.
 
 ###### Art. 71a[^54] SERI fees
@@ -989,7 +989,7 @@ SERI fees charged for rendering first instance decisions and services shall be g
 
 <sup>1</sup> SERI may withdraw qualifications that were obtained by illicit means. The right to prosecute is reserved.
 
-<sup>2</sup> The cantons shall be notified of the legal revocation of qualifications; any entries in the public register shall be deleted.
+<sup>2</sup> The cantons shall be notified of the legal revocation of qualifications; any entries in the public register shall be deleted.[^56]
 
 ## Section 2 Repeal and Amendment of Current Legislation
 
@@ -997,7 +997,7 @@ SERI fees charged for rendering first instance decisions and services shall be g
 
 <sup>1</sup> The repeal and amendment of previous legislation are set forth in the Annex.
 
-<sup>2</sup> SERI is responsible for repealing training regulations based on Article 12 of the Federal Act of 19 April 1978[^56] on Vocational Education and Training issued by the EAER.
+<sup>2</sup> SERI is responsible for repealing training regulations based on Article 12 of the Federal Act of 19 April 1978[^57] on Vocational Education and Training issued by the EAER.
 
 ## Section 3 Transitional Provisions
 
@@ -1013,15 +1013,15 @@ SERI fees charged for rendering first instance decisions and services shall be g
 
 ###### Art. 76 VET professionals outside the scope of the previous act (Art. 73 VPETA)
 
-<sup>1</sup> Workplace trainers who do not fall within the scope of the Federal Act of 19 April 1978[^57] on Vocational Education and Training but who have trained learners for at least five years shall be considered as qualified for the purposes of Articles 44 and 45.
+<sup>1</sup> Workplace trainers who do not fall within the scope of the Federal Act of 19 April 1978[^58] on Vocational Education and Training but who have trained learners for at least five years shall be considered as qualified for the purposes of Articles 44 and 45.
 
-<sup>2</sup> and <sup>3</sup> …[^58]
+<sup>2</sup> and <sup>3</sup> …[^59]
 
 <sup>4</sup> Any further qualifications must be obtained within five years of SERI’s decision.
 
-###### Art. 76a[^59] Qualifications required to teach sport
+###### Art. 76a[^60] Qualifications required to teach sport
 
-Holders of the following qualifications meet the requirement established in Article 46 paragraph 3 to teach sport: Federal Diploma I or II in Physical Education and Sports Instruction, UAS Degree in Sports Instruction or Bachelor of Science in Sports issued by the Swiss Federal Institute of Sport Magglingen (SFISM).
+Holders of the following qualifications meet the requirement established in Article 46 paragraph 3 to teach sport: Federal Diploma I or II in Physical Education and Sports Instruction, UAS Degree in Sports Instruction or Bachelor of Science in Sports issued by the Swiss Federal Institute of Sport Magglingen.
 
 ###### Art. 77 Lump-sum subsidies (Art. 73 para. 3 and 4 VPETA)
 
@@ -1033,10 +1033,10 @@ For the first four years following commencement of VPETA, the following rule sha
 
 - a.
   the cantonal tasks mentioned in Article 53 paragraph 2 VPETA, for which the Confederation has thus far provided subsidies by virtue of the following federal acts, shall continue to be funded by virtue of these acts:
-  - 1. Federal Act of 19 April 1978[^60] on Vocational Education and Training,
-  - 2. Federal Act of 29 April 1998[^61] on Agriculture,
-  - 3. Federal Act of 4 October 1991[^62] on Forests,
-  - 4. Federal Act of 19 June 1992[^63] on Financial Aid to Professional Education Institutions Specialised in Social Care;
+  - 1. Federal Act of 19 April 1978[^61] on Vocational Education and Training,
+  - 2. Federal Act of 29 April 1998[^62] on Agriculture,
+  - 3. Federal Act of 4 October 1991[^63] on Forests,
+  - 4. Federal Act of 19 June 1992[^64] on Financial Aid to Professional Education Institutions Specialised in Social Care;
 - b. the remaining cantonal tasks mentioned in Article 53 paragraph 2 VPETA shall receive Confederation funding to the extent of available resources mentioned in Article 53 paragraph 1 VPETA.
 
 ###### Art. 78 Buildings and leases (Art. 73 para. 3 VPETA)
@@ -1051,7 +1051,7 @@ For the first four years following commencement of VPETA, the following rule sha
 
 <sup>5</sup> The funds used for building projects and leases shall be drawn from the budget mentioned in Article 59 paragraph 1 letter a VPETA.
 
-###### Art. 78a[^64] Transitional provisions to the amendment of 15 September 2017
+###### Art. 78a[^65] Transitional provisions to the amendment of 15 September 2017
 
 <sup>1</sup> Subsidies under Articles 66*c* and 66*e* may be requested for preparatory courses for federal professional examinations if the said preparatory courses began after 1 January 2017.
 
@@ -1071,33 +1071,33 @@ Annex
 
 I
 
-The Federal Ordinance of 7 November 1979 on Vocational Education and Training (BBV)[^65] is repealed.
+The Federal Ordinance of 7 November 1979[^66] on Vocational Education and Training (BBV) is repealed.
 
 II
 
 The following ordinances are amended as follows:
 
-... [^66]
+... [^67]
 
 [^1]: SR 412.10
-[^2]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (RO 2004 4937) on 1 Jan. 2013. The amendment has been made throughout the text.
+[^2]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013. The amendment has been made throughout the text.
 [^3]: Inserted by No I 6.3 of the O of 9 Nov. 2011 (Review of Extra-Parliamentary Committees), in force since 1 Jan. 2012 (AS 2011 5227).
 [^4]: SR 172.010
 [^5]: Inserted by No I 6.3 of the O of 9 Nov. 2011 (Review of Extra-Parliamentary Committees), in force since 1 Jan. 2012 (AS 2011 5227).
 [^6]: SR 822.11
 [^7]: Repealed by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, with effect from 1 Oct. 2012 (AS 2012 3967).
 [^8]: SR 814.501
-[^9]: Inserted by No II 1 of the O of 24 Oct. 2007 (AS 2007 5651). Amended by Annex 11 No. 1 of the Radiological Protection Ordinance of 26 April 2017, in force since 1 Jan. 2018 (AS 2017 4261).
-[^10]: Amended by Art. 35 para. 2 of the Vocational Baccalaureate Ordinance of 24 June 2009, in force since 1 Aug. 2009 (RO 2009 3447).
+[^9]: Inserted by No II 1 of the O of 24 Oct. 2007 (AS 2007 5651). Amended by Annex 11 No 1 of the Radiological Protection Ordinance of 26 April 2017, in force since 1 Jan. 2018 (AS 2017 4261).
+[^10]: Amended by Art. 35 para. 2 of the Vocational Baccalaureate Ordinance of 24 June 2009, in force since 1 Aug. 2009 (AS 2009 3447).
 [^11]: SR 412.103.1
-[^12]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (RO 2004 4937) on 1 Jan. 2013. The amendment has been made throughout the text.
+[^12]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013. The amendment has been made throughout the text.
 [^13]: Inserted by No I of the O of 15 Sept 2017 (AS 2017 5147). Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
 [^14]: SR 837.0
 [^15]: Amended by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
 [^16]: Amended by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
 [^17]: The list is available at: www.bvz.admin.ch
 [^18]: Amended by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
-[^19]: Sentence repealed by Annex No 2 of the OFPET Ordinance of 16 June 2006, with effect from 1 Aug. 2006 (RO 2006 2639).
+[^19]: Sentence repealed by Annex No 2 of the OFPET Ordinance of 16 June 2006, with effect from 1 Aug. 2006 (AS 2006 2639).
 [^20]: Amended by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, in force since 1 Oct. 2012 (AS 2012 3967).
 [^21]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
 [^22]: Amended by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
@@ -1132,16 +1132,17 @@ The following ordinances are amended as follows:
 [^51]: Repealed by Annex No 2 of the O of 12 Nov. 2014 to the Higher Education Act, with effect from 1 Jan. 2015 (AS 2014 4137).
 [^52]: SR 0.142.112.681
 [^53]: SR 0.632.31
-[^54]: Inserted by Annex No 2 of the SERI Ordinance of 16 June 2006, in force since 1. Aug. 2006 (AS 2006 2639).
+[^54]: Inserted by Annex No 2 of the SERI Ordinance of 16 June 2006, in force since 1 Aug. 2006 (AS 2006 2639).
 [^55]: SR 412.109.3
-[^56]: [AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4, 1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 and Annex No 1, 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
+[^56]: The correction of 8 Feb. 2021 relates to the French text only (AS 2021 74).
 [^57]: [AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4, 1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 and Annex No 1, 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
-[^58]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
-[^59]: Inserted by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, in force since 1 Oct. 2012 (AS 2012 3967).
-[^60]: [AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4, 1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 and Annex No 1, 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
-[^61]: SR 910.1
-[^62]: SR 921.0
-[^63]: [AS 1992 1973. AS 2003 4557 Annex I 2]
-[^64]: Inserted by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
-[^65]: [AS 1979 1712, 1985 670 No I 1, 1993 7, 1998 1822 Art. 26, 2001 979 No II]
-[^66]: The amendments may be consulted under AS 2003 5047..
+[^58]: [AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4, 1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 and Annex No 1, 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
+[^59]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
+[^60]: Inserted by Art. 82 No 3 of the Sport Promotion Ordinance of 23 May 2012, in force since 1 Oct. 2012 (AS 2012 3967).
+[^61]: [AS 1979 1687, 1985 660 No I 21, 1987 600 Art. 17 No 3, 1991 857 Annex No 4, 1992 288 Annex No 17 2521 Art. 55 No 1, 1996 2588 Art. 25 para. 2 and Annex No 1, 1998 1822 Art. 2, 1999 2374 No I 2, 2003 187 Annex No II 2. AS 2003 4557 Annex No I 1]
+[^62]: SR 910.1
+[^63]: SR 921.0
+[^64]: [AS 1992 1973. AS 2003 4557 Annex I 2]
+[^65]: Inserted by No I of the O of 15 Sept 2017, in force since 1 Jan. 2018 (AS 2017 5147).
+[^66]: [AS 1979 1712, 1985 670 No I 1, 1993 7, 1998 1822 Art. 26, 2001 979 No II]
+[^67]: The amendments may be consulted under AS 2003 5047.

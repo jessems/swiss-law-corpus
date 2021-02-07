@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr)"
 short: "OFPr"
 lang: "it"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20190201/it/xml/fedlex-data-admin-ch-eli-cc-2003-748-20190201-it-xml-1.xml"
+version: "2021-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20210208/it/xml/fedlex-data-admin-ch-eli-cc-2003-748-20210208-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla formazione professionale
 
 (OFPr)
 
-del 19 novembre 2003 (Stato 1° febbraio 2019) (Stato 1° febbraio 2019)
+del 19 novembre 2003 (Stato 8 febbraio 2021) (Stato 8 febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -991,7 +991,7 @@ Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il
 
 <sup>1</sup> La SEFRI ritira certificati e titoli ottenuti illecitamente. È fatto salvo il perseguimento penale.
 
-<sup>2</sup> La revoca definitiva di un certificato è comunicata ai Cantoni; un’eventuale iscrizione nel registro pubblico è cancellata.
+<sup>2</sup> La revoca definitiva di un certificato è comunicata ai Cantoni; un’eventuale iscrizione nel registro pubblico è cancellata.[^57]
 
 ## Sezione 2: Abrogazione e modifica del diritto vigente
 
@@ -999,7 +999,7 @@ Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il
 
 <sup>1</sup> L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
 
-<sup>2</sup> La SEFRI è competente dell’abrogazione dei regolamenti di tirocinio emanati dal DEFR in base all’articolo 12 della legge federale del 19 aprile 1978[^57] sulla formazione professionale.
+<sup>2</sup> La SEFRI è competente dell’abrogazione dei regolamenti di tirocinio emanati dal DEFR in base all’articolo 12 della legge federale del 19 aprile 1978[^58] sulla formazione professionale.
 
 ## Sezione 3: Disposizioni transitorie
 
@@ -1015,13 +1015,13 @@ Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il
 
 ###### Art. 76 Responsabili della formazione professionale non soggetti al campo di applicazione del diritto anteriore (art. 73 LFPr)
 
-<sup>1</sup> I responsabili della formazione professionale non soggetti al campo di applicazione della legge federale del 19 aprile 1978[^58] sulla formazione professionale che hanno svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai sensi degli articoli 44 e 45.
+<sup>1</sup> I responsabili della formazione professionale non soggetti al campo di applicazione della legge federale del 19 aprile 1978[^59] sulla formazione professionale che hanno svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai sensi degli articoli 44 e 45.
 
-<sup>2</sup> e <sup>3</sup> ...[^59]
+<sup>2</sup> e <sup>3</sup> ...[^60]
 
 <sup>4</sup> Eventuali qualificazioni complementari devono avvenire entro cinque anni dalla decisione della SEFRI.
 
-###### Art 76a[^60] Abilitazione all’insegnamento dell’educazione fisica
+###### Art 76a[^61] Abilitazione all’insegnamento dell’educazione fisica
 
 Il diploma di maestro di ginnastica e sport I o II ottenuto secondo il diritto anteriore, il diploma di «maestro di sport SUP» e il titolo di bachelor in sport della Scuola universitaria federale dello sport Macolin sono considerati abilitazioni all’insegnamento ai sensi dell’articolo 46 capoverso 3.
 
@@ -1035,10 +1035,10 @@ Durante i primi quattro anni dall’entrata in vigore della LFPr si applica il s
 
 - a.
   i compiti di cui all’articolo 53 capoverso 2 LFPr per i quali finora la Confederazione ha versato contributi in base a una delle seguenti leggi sono sostenuti anche in seguito in base a tali leggi:
-  - 1. legge federale del 19 aprile 1978[^61] sulla formazione professionale,
-  - 2. legge del 29 aprile 1998[^62] sull’agricoltura,
-  - 3. legge forestale del 4 ottobre 1991[^63],
-  - 4. legge federale del 19 giugno 1992[^64] sugli aiuti finanziari alle scuole superiori di lavoro sociale;
+  - 1. legge federale del 19 aprile 1978[^62] sulla formazione professionale,
+  - 2. legge del 29 aprile 1998[^63] sull’agricoltura,
+  - 3. legge forestale del 4 ottobre 1991[^64],
+  - 4. legge federale del 19 giugno 1992[^65] sugli aiuti finanziari alle scuole superiori di lavoro sociale;
 - b. gli altri compiti di cui all’articolo 53 capoverso 2 LFPr sono sostenuti dalla Confederazione nei limiti dei mezzi a disposizione secondo l’articolo 53 capoverso 1.
 
 ###### Art. 78 Progetti di costruzione e locazioni (art. 73 cpv. 3 LFPr)
@@ -1053,7 +1053,7 @@ Durante i primi quattro anni dall’entrata in vigore della LFPr si applica il s
 
 <sup>5</sup> Il credito di pagamento per costruzioni e locazioni è a carico del limite di spesa conformemente all’articolo 59 capoverso 1 lettera a LFPr.
 
-###### Art. 78a[^65] Disposizioni transitorie della modifica del 15 settembre 2017
+###### Art. 78a[^66] Disposizioni transitorie della modifica del 15 settembre 2017
 
 <sup>1</sup> È possibile richiedere i contributi di cui agli articoli 66*c* e 66*e* per i corsi di preparazione agli esami federali di professione e agli esami professionali federali superiori se tali corsi sono iniziati dopo il 1° gennaio 2017.
 
@@ -1073,13 +1073,13 @@ Allegato
 
 I
 
-L’ordinanza del 7 novembre 1979[^66] sulla formazione professionale (OFP) è abrogata.
+L’ordinanza del 7 novembre 1979[^67] sulla formazione professionale (OFP) è abrogata.
 
 II
 
 Le seguenti ordinanze sono modificate come segue:
 
-…[^67]
+...[^68]
 
 [^1]: RS 412.10
 [^2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
@@ -1090,19 +1090,19 @@ Le seguenti ordinanze sono modificate come segue:
 [^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^8]: Abrogato dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, con effetto dal 1° ott. 2012 (RU 2012 3967).
 [^9]: RS 814.501
-[^10]: Introdotto dal n. II 1 dell’O del 24 ott. 2007 (RU 2007 5651). Nuovo testo giusta il n. 1 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
+[^10]: Introdotto dal n. II 1 dell’O del 24 ott. 2007 (RU 2007 5651). Nuovo testo giusta l’all. 11 n. 1 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
 [^11]: Nuovo testo giusta l’art. 35 cpv. 2 dell’O del 24 giu. 2009 sulla maturità professionale, in vigore dal 1° ago. 2009 (RU 2009 3447).
 [^12]: RS 412.103.1
 [^13]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^14]: Introdotto dal n. I dell’O del 15 set. 2017 (RU 2017 5147). Abrogato dal n. 1 dell’all. all’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
+[^14]: Introdotto dal n. I dell’O del 15 set. 2017 (RU 2017 5147). Abrogato dall’all. n. 1 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
 [^15]: RS 837.0
 [^16]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
 [^17]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
 [^18]: www.bvz.admin.ch
 [^19]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
-[^20]: Per. abrogato dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti della SEFRI, con effetto dal 1° ago. 2006 (RU 2006 2639).
+[^20]: Per. abrogato dall’all. n. 2 dell’O dal 16 giu. 2006 sugli emolumenti della SEFRI, con effetto dal 1° ago. 2006 (RU 2006 2639).
 [^21]: Nuovo testo giusta l’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore dal 1° ott. 2012 (RU 2012 3967).
-[^22]: Abrogati dal n. 1 dell’all. all’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
+[^22]: Abrogati dall’all. n. 1 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
 [^23]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
 [^24]: Nuovo testo giusta il n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
 [^25]: Abrogato dal n. I 1 dell’O del 7 nov. 2007 (nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
@@ -1127,24 +1127,25 @@ Le seguenti ordinanze sono modificate come segue:
 [^44]: RS 281.1
 [^45]: Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005). I cpv. 5–7 dell’art. 68 diventano cpv. 1–3 dell’art. 68b.
 [^46]: RS 220
-[^47]: Nuovo testo giusta il n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
-[^48]: Nuovo testo giusta il n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
-[^49]: Introdotto dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
-[^50]: Introdotto dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
-[^51]: Originario art. 69a. Introdotto dal n. II dell’O del 14 set. 2005 (RU 2005 4645). Abrogato dal n. 2 dell’all. all’O del 21 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 5113).
-[^52]: Abrogato dal n. 2 dell’all. all’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4137).
+[^47]: Nuovo testo giusta l’all. n. 2 dell’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
+[^48]: Nuovo testo giusta l’all. n. 2 dell’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
+[^49]: Introdotto dall’all. n. 2 dell’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
+[^50]: Introdotto dall’all. n. 2 dell’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
+[^51]: Originario art. 69a. Introdotto dal n. II dell’O del 14 set. 2005 (RU 2005 4645). Abrogato dall’all. n. 2 dell’O del 21 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 5113).
+[^52]: Abrogato dall’all. n. 2 dell’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4137).
 [^53]: RS 0.142.112.681
 [^54]: RS 0.632.31
-[^55]: Introdotto dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti del SEFRI, in vigore dal 1° ago. 2006 (RU 2006 2639).
+[^55]: Introdotto dall’all. n. 2 dell’O dal 16 giu. 2006 sugli emolumenti del SEFRI, in vigore dal 1° ago. 2006 (RU 2006 2639).
 [^56]: RS 412.109.3
-[^57]: [RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
-[^58]: [RU 1979 1687]
-[^59]: Abrogati dal n. 1 dell’all. all’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
-[^60]: Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore dal 1° ott. 2012 (RU 2012 3967).
-[^61]: [RU 1979 1687]
-[^62]: RS 910.1
-[^63]: RS 921.0
-[^64]: [RU 1992 1973. RU 2003 4557 all. I 2]
-[^65]: Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
-[^66]: [RU 1979 1712, 1985 670 n. I 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26, 2001 979 n. II].
-[^67]: Le mod. possono essere consultate alla RU 2003 5047.
+[^57]: La correzione dell’8 feb. 2021 concerne soltanto il testo francese (RU 2021 74).
+[^58]: [RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
+[^59]: [RU 1979 1687]
+[^60]: Abrogati dall’all. n. 1 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
+[^61]: Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore dal 1° ott. 2012 (RU 2012 3967).
+[^62]: [RU 1979 1687]
+[^63]: RS 910.1
+[^64]: RS 921.0
+[^65]: [RU 1992 1973. RU 2003 4557 all. I 2]
+[^66]: Introdotto dal n. I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+[^67]: [RU 1979 1712, 1985 670 n. I 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26, 2001 979 n. II].
+[^68]: Le mod. possono essere consultate alla RU 2003 5047.
