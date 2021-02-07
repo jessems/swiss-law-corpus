@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "441.800"
 title: "Studierenden-Ordnung der Universität Basel"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189741/de"
+version: "2021-02-08"
+source: "https://www.lexfind.ch/tolv/199059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2761"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Studierenden-Ordnung
 441.800
 
 Studierenden-Ordnung der Universität Basel
-Vom 13. November 2019 (Stand 1. August 2020)
+Vom 13. November 2019 (Stand 8. Februar 2021)
 Die Regenz der Universität Basel,
 gestützt auf § 14 lit. l des Statuts der Universität Basel (Universitätsstatut) vom 3. Mai 2012 1) und
 unter Vorbehalt der Genehmigung durch den Universitätsrat,
@@ -33,10 +33,12 @@ aa)
 die ordentlichen Studierenden im Bachelor- oder im Masterstudium;
 ab)
 die Doktorierenden;
-b) Studierende anderer Hochschulen sowie Schülerinnen und Schüler;
+b)
+Studierende anderer Hochschulen sowie Schülerinnen und Schüler;
 c)
 Studierende in der universitären Weiterbildung;
-d) Hörerinnen und Hörer;
+d)
+Hörerinnen und Hörer;
 e)
 Bewerberinnen und Bewerber für ein Studium an der Universität Basel;
 f)
@@ -64,9 +66,11 @@ Studienangebote und Grade
 
 Die Universität Basel gliedert ihre Studienangebote und akademischen Grade wie folgt:
 a)
-die erste Studienstufe (Bachelorstudium) im Umfang von 180 Kreditpunkten mit dem akademischen Grad Bachelor;
-b) die zweite Studienstufe (Masterstudium) im Umfang von 90 oder 120 Kreditpunkten (bzw.
-180 Kreditpunkte für das Studium der Medizin) mit dem akademischen Grad Master;
+die erste Studienstufe (Bachelorstudium) im Umfang von 180 Kreditpunkten mit dem
+akademischen Grad Bachelor;
+b)
+die zweite Studienstufe (Masterstudium) im Umfang von 90 oder 120 Kreditpunkten
+(bzw. 180 Kreditpunkte für das Studium der Medizin) mit dem akademischen Grad Master;
 c)
 die dritte Studienstufe (Doktorat) mit dem akademischen Grad Doktorin bzw. Doktor.
 
@@ -74,9 +78,8 @@ Darüber hinaus bietet die Universität Basel weitere Studien- und Weiterbildung
 einem Abschluss führen können, so insbesondere zu:
 a)
 Certificate of Advanced Studies (CAS) mit mindestens 10 Kreditpunkten;
-b) Diploma of Advanced Studies (DAS) mit mindestens 30 Kreditpunkten;
-c)
-Master of Advanced Studies (MAS) mit mindestens 60 Kreditpunkten.
+b)
+Diploma of Advanced Studies (DAS) mit mindestens 30 Kreditpunkten;
 2
 
 1)
@@ -87,9 +90,17 @@ SG 440.110
 
 Studierenden-Ordnung
 
-§ 4
+c)
 
 441.800
+
+Master of Advanced Studies (MAS) mit mindestens 60 Kreditpunkten.
+
+Die Universität ist eine Präsenzuniversität. Sie kann ihre Studien- und Weiterbildungsangebote auch
+digital anbieten. 2)
+3
+
+§ 4
 
 Erwerb von Kreditpunkten
 
@@ -141,7 +152,17 @@ allfällige notwendige Mitwirkungshandlungen fristgerecht vorzunehmen.
 Die Fakultäten sorgen für eine adäquate Studienfachberatung.
 1
 
+2)
+
+Eingefügt am 9. Dezember 2020, in Kraft seit 8. Februar 2021 (KB 03.02.2021)
+
+2
+
+Studierenden-Ordnung
+
 § 7
+
+441.800
 
 Datenschutz und Aufbewahrungsfristen
 
@@ -150,17 +171,9 @@ Die Universität Basel bearbeitet zur Erfüllung ihrer Aufgaben Personendaten vo
 Die Universität kann zusätzlich zu den für die Erfüllung ihrer Aufgaben nach Abs. 1 zwingend notwendigen Daten der Studierenden, folgende Daten bearbeiten:
 a)
 Fotografien der Studierenden für den Studierendenausweis;
-1
-
-2
-
-Studierenden-Ordnung
-
 b)
-
-441.800
-
 Angaben zu Gesundheit im Zusammenhang mit Nachteilsausgleichsgewährung, Beurlaubungen und Prüfungen.
+1
 
 Die Universität Basel veröffentlicht die erworbenen Titel und akademischen Grade mit den persönli chen Daten der Studierenden.
 4
@@ -200,46 +213,61 @@ Nachweis über Teilnahmeberechtigung
 
 Personen, die Leistungen der Universität Basel in Anspruch nehmen, sind verpflichtet, sich mittels
 Studierendenausweis oder anderweitiger Nachweise über die Berechtigung zur Benutzung der Universität und ihrer Dienstleistungen auszuweisen.
+1bis
+Die Teilnahme an Online-Veranstaltungen verpflichtet zur Identifizierung mit Bild und Klarnamen. 3)
 2
-Wer dieser Pflicht nicht nachkommt oder die Berechtigung, Leistungen in Anspruch zu nehmen,
-nicht nachweisen kann, wird von der entsprechenden Leistung ausgeschlossen.
+Wer diesen Pflichten nicht nachkommt oder die Berechtigung, Leistungen in Anspruch zu nehmen,
+nicht nachweisen kann, wird von der entsprechenden Leistung ausgeschlossen. 4)
 1
 
 § 11
 1
 
+3)
+4)
+
 Disziplinarmassnahmen
 
 Eines Disziplinarfehlers macht sich schuldig,
 a)
-wer gegen Bestimmungen oder Weisungen der Universität oder ihrer Gliederungseinheiten
-handelt;
-b) wer Veranstaltungen der Universität, bewilligte Veranstaltungen Dritter an der Universität
-oder den geordneten Betrieb auf dem Areal der Universität stört;
-c)
-wer Organe der Universität, Mitglieder des Lehrkörpers, Assistierende, Studierende oder das
-Personal in ihrer Tätigkeit behindert;
-d) wer eine Ausweisschrift oder eine Vergünstigung, die ihr bzw. ihm aufgrund seiner Zugehörigkeit zur Universität zukommt, missbraucht;
-e)
-wer die wissenschaftliche Integrität verletzt;
-f)
-wer die persönliche Integrität anderer Universitätsangehöriger verletzt;
-g) wer wegen schwerwiegenden Straftaten, durch welche die Interessen der Universität beeinträchtigt oder gefährdet werden, verurteilt wurde;
-h) wer sich anderweitig schwerwiegend treuwidrig verhält.
+wer gegen Bestimmungen oder Weisungen der Universität oder ihrer Gliederungseinheiten handelt;
+Eingefügt am 9. Dezember 2020, in Kraft seit 8. Februar 2021 (KB 03.02.2021)
+Fassung vom 9. Dezember 2020, in Kraft seit 8. Februar 2021 (KB 03.02.2021)
+
 3
 
 Studierenden-Ordnung
+
+b)
+c)
+d)
+e)
+f)
+g)
+h)
 2
 
 441.800
 
+wer Veranstaltungen der Universität, bewilligte Veranstaltungen Dritter an der Universität oder den geordneten Betrieb auf dem Areal der Universität stört;
+wer Organe der Universität, Mitglieder des Lehrkörpers, Assistierende, Studierende oder
+das Personal in ihrer Tätigkeit behindert;
+wer eine Ausweisschrift oder eine Vergünstigung, die ihr bzw. ihm aufgrund seiner Zugehörigkeit zur Universität zukommt, missbraucht;
+wer die wissenschaftliche Integrität verletzt;
+wer die persönliche Integrität anderer Universitätsangehöriger verletzt;
+wer wegen schwerwiegenden Straftaten, durch welche die Interessen der Universität beeinträchtigt oder gefährdet werden, verurteilt wurde;
+wer sich anderweitig schwerwiegend treuwidrig verhält.
+
 Das Rektorat kann gegenüber der fehlbaren Person die folgenden Disziplinarmassnahmen treffen:
 a)
 die schriftliche Verwarnung;
-b) vorübergehende oder dauernde Beschränkung von Benützungsrechten an universitären Einrichtungen oder Dienstleistungen;
+b)
+vorübergehende oder dauernde Beschränkung von Benützungsrechten an universitären
+Einrichtungen oder Dienstleistungen;
 c)
 Exmatrikulation für ein oder mehrere Semester;
-d) dauernder Ausschluss vom Studium an der Universität Basel.
+d)
+dauernder Ausschluss vom Studium an der Universität Basel.
 
 Art und Dauer der Disziplinarmassnahme richten sich nach der Bedeutung der beeinträchtigten oder
 gefährdeten Hochschulinteressen sowie nach dem Verschulden, den Beweggründen und dem bisheri gen Verhalten der fehlbaren Person.
@@ -262,7 +290,7 @@ Sie wirken im Rahmen der im Vertrag zwischen den Kantonen Basel-Landschaft und B
 massgebenden Bestimmungen an der Gestaltung der Universität Basel mit.
 1
 
-II. Zulassung 2)
+II. Zulassung 5)
 § 13
 
 Allgemein
@@ -272,18 +300,30 @@ Reglementen.
 2
 Nicht zugelassen wird:
 a)
-wer an einer schweizerischen oder ausländischen Hochschule endgültig vom Weiterstudium
-in einem vergleichbaren Studiengang oder Studienfach ausgeschlossen worden ist respektive
-dort nicht mehr in diesem weiterstudieren darf;
-b) wer einen vergleichbaren Studiengang oder ein vergleichbares Studienfach bereits erfolgreich
-abgeschlossen hat;
+wer an einer schweizerischen oder ausländischen Hochschule endgültig vom Weiterstudium in einem vergleichbaren Studiengang oder Studienfach ausgeschlossen worden ist respektive dort nicht mehr in diesem weiterstudieren darf;
+b)
+wer einen vergleichbaren Studiengang oder ein vergleichbares Studienfach bereits erfolgreich abgeschlossen hat;
 c)
-wer an einer anderen Hochschule aus disziplinarischen Gründen ausgeschlossen worden ist;
-d) wer wegen schwerwiegenden Straftaten, durch welche auch die Interessen der Universität beeinträchtigt oder gefährdet werden, verurteilt wurde;
-e)
-wer sich eines treuwidrigen Verhaltens schuldig gemacht hat oder anderweitig die Interessen
-der Universität beeinträchtigt oder gefährdet.
+wer an einer anderen Hochschule aus disziplinarischen Gründen ausgeschlossen worden
+ist;
+d)
+wer wegen schwerwiegenden Straftaten, durch welche auch die Interessen der Universität
+beeinträchtigt oder gefährdet werden, verurteilt wurde;
 1
+
+5)
+
+§§ 13-19 in Kraft seit 15. Februar 2020 (KB 08.01.2020)
+
+4
+
+Studierenden-Ordnung
+
+e)
+
+441.800
+
+wer sich eines treuwidrigen Verhaltens schuldig gemacht hat oder anderweitig die Interessen der Universität beeinträchtigt oder gefährdet.
 
 Bei Rechtshängigkeit eines Verfahrens oder bei Weiterzug eines entsprechenden Urteils an ein obe res Gericht wird die Bearbeitung der Zulassung sistiert.
 4
@@ -301,17 +341,7 @@ das gewählte Studium erforderlich sind.
 1
 2
 
-2)
-
-§§ 13-19 in Kraft seit 15. Februar 2020 (KB 08.01.2020)
-
-4
-
-Studierenden-Ordnung
-
 § 15
-
-441.800
 
 Zulassung zum Bachelorstudium
 
@@ -331,10 +361,12 @@ empfiehlt dem Rektorat die Zulassung oder Abweisung.
 Es bestehen vier Arten einer Zulassung zum Masterstudium:
 a)
 Zulassung ohne Bedingungen und ohne Auflagen;
-b) Zulassung mit Bedingungen;
+b)
+Zulassung mit Bedingungen;
 c)
 Zulassung mit Auflagen;
-d) Zulassung mit Bedingungen und Auflagen.
+d)
+Zulassung mit Bedingungen und Auflagen.
 1
 
 Als Auflagen und/oder Bedingungen zu erbringende Studienleistungen dürfen insgesamt den Umfang
@@ -361,7 +393,13 @@ wenn der Abschluss einen Notendurchschnitt von mind. 5 / ungerundet (Schweizeris
 1–6, 6 = max / 4 = pass) aufweist. § 16 gilt gleichermassen.
 1
 
+5
+
+Studierenden-Ordnung
+
 § 18
+
+441.800
 
 Abschlüsse von ausländischen Hochschulen
 
@@ -379,14 +417,7 @@ Universität Basel anerkannten Hochschule voraus. Die Promotionsordnungen regeln
 Abschlüsse der universitären Weiterbildung berechtigen nicht zur Zulassung zum Doktorat.
 3
 Die Zulassung erfolgt auf Antrag des jeweiligen Promotionsausschusses durch das Rektorat.
-1
-
-5
-
-Studierenden-Ordnung
-
-441.800
-
+4
 Erfüllt ein Abschluss die in der jeweiligen Promotionsordnung genannten Voraussetzungen nur teilweise, kann die Zulassung zum Doktorat mit der Auflage erfolgen, zusätzliche Studienleistungen zu
 erbringen. In der Regel sind dies Lehrveranstaltungen aus dem Masterstudium. Eine Zulassung mit
 Auflagen ist jedoch nur möglich, wenn die Auflagen 24 Kreditpunkte nicht überschreiten, die fehlenden Kenntnisse und Fähigkeiten keine grundlegende Voraussetzung für das Doktorat sind und in der
@@ -400,7 +431,7 @@ Studierende im Bachelor- oder Masterstudium gemäss Gebührenordnung an.
 6
 Die Doktorierenden müssen sich zum nächstmöglichen Termin immatrikulieren und bleiben während
 der gesamten Dauer der Doktoratsausbildung eingeschrieben.
-4
+1
 
 III. Immatrikulation, Anmeldung und Rückmeldung
 § 20
@@ -430,7 +461,14 @@ zum Studium. Die Anmeldung und Zahlung der Anmeldegebühr erfolgen gemäss dem v
 Die gleichzeitige Anmeldung für mehrere Studiengänge ist nicht möglich. Über Ausnahmen entscheidet das Rektorat.
 3
 Mit der Anmeldung ist eine Anmeldegebühr zu entrichten.
-4
+1
+
+6
+
+Studierenden-Ordnung
+
+441.800
+
 Die Bearbeitung der Anmeldung wird eingestellt, wenn die erforderlichen Unterlagen nicht innert
 den gesetzten Fristen vollständig vorliegen.
 5
@@ -439,7 +477,7 @@ im Rahmen der Anmeldung eingereichten Dokumente gefälscht sind, ausgeschlossen.
 6
 Bewerberinnen und Bewerber, die bereits an einer anderen Hochschule eine Anmeldung vorgenommen oder studiert haben, sind zur wahrheitsgetreuen Auskunft über Abweisungen, Sperren, Fehlversuche bei Leistungsnachweisen, Ausschlüsse und Exmatrikulationen verpflichtet und haben Dokumente
 dazu einzureichen.
-1
+4
 
 § 22
 
@@ -451,22 +489,16 @@ Studierende und Doktorierende haben für das kommende Semester fristgerecht eine
 Mit der Rückmeldung wird wahlweise einer der folgenden Vorgänge eingeleitet:
 a)
 Semestereinschreibung;
+b)
+Antrag auf Studiengang- respektive Studienfachwechsel;
+c)
+Antrag auf Beurlaubung;
+d)
+Exmatrikulation auf eigenes Begehren.
 1
 
-6
-
-Studierenden-Ordnung
-
-b)
-c)
-d)
 § 23
 
-441.800
-
-Antrag auf Studiengang- respektive Studienfachwechsel;
-Antrag auf Beurlaubung;
-Exmatrikulation auf eigenes Begehren.
 Semestereinschreibung
 
 Die Fortsetzung des Studiums im selben Studiengang bedarf der Semestereinschreibung für das Folgesemester. Mit der Semestereinschreibung ist eine Semestergebühr zu bezahlen und sind Lehrveranstaltungen zu belegen.
@@ -505,11 +537,18 @@ Eine Beurlaubung ist für Doktorierende nur bei Vorliegen von triftigen Gründen
 4
 Eine Beurlaubung im ersten Semester nach der Immatrikulation sowie während der Erstellung der
 Bachelor- oder Masterarbeit ist nicht möglich.
-5
-Beurlaubte bleiben immatrikuliert und haben eine reduzierte Semestergebühr zu entrichten.
-6
-Die Beurlaubung wird in den universitären Ausweisen vermerkt.
 1
+
+7
+
+Studierenden-Ordnung
+5
+6
+
+441.800
+
+Beurlaubte bleiben immatrikuliert und haben eine reduzierte Semestergebühr zu entrichten.
+Die Beurlaubung wird in den universitären Ausweisen vermerkt.
 
 § 26
 
@@ -527,20 +566,13 @@ vorgesehenen Verfahren zu belegen.
 Lehrveranstaltungen mit Teilnahmebedingungen
 
 Sofern die Teilnahme an Lehrveranstaltungen gemäss den Vorgaben der Fakultäten bestimmte Vorkenntnisse oder bestandene Prüfungen voraussetzt, haben die Studierenden die entsprechenden Nachweise zu erbringen.
-1
-
-7
-
-Studierenden-Ordnung
-
-441.800
-
+2
 Die Dozierenden sind berechtigt, die Teilnahme an solchen Lehrveranstaltungen zu untersagen, wenn
 dieser Nachweis nicht erbracht werden kann.
 3
 Die Fakultäten können die Teilnahme an Lehrveranstaltungen Studierenden eines bestimmten Studiengangs bzw. -fachs oder bestimmten Studierendengruppen (wie z. B. Studienanfängerinnen und
 Studienanfängern) vorbehalten.
-2
+1
 
 § 28
 
@@ -551,12 +583,13 @@ Exmatrikulation. Diese erfolgt auf eigenes Begehren oder von Amtes wegen.
 2
 Von Amtes wegen wird exmatrikuliert, wer
 a)
-unter § 24 Abs. 2 fällt und weder Studiengangwechsel noch Exmatrikulation vorgenommen
-hat;
-b) aufgrund eines Irrtums oder durch unrichtige Angaben zu Unrecht immatrikuliert wurde;
+unter § 24 Abs. 2 fällt und weder Studiengangwechsel noch Exmatrikulation vorgenommen hat;
+b)
+aufgrund eines Irrtums oder durch unrichtige Angaben zu Unrecht immatrikuliert wurde;
 c)
-die Semestereinschreibung oder die Bezahlung der Semestergebühr nicht innert Frist vorge nommen hat;
-d) sich eines Disziplinarfehlers nach § 11 dieser Ordnung schuldig gemacht hat und die Exmatrikulation die getroffene Disziplinarmassnahme darstellt.
+die Semestereinschreibung oder die Bezahlung der Semestergebühr nicht innert Frist vorgenommen hat;
+d)
+sich eines Disziplinarfehlers nach § 11 dieser Ordnung schuldig gemacht hat und die Exmatrikulation die getroffene Disziplinarmassnahme darstellt.
 1
 
 3
@@ -585,9 +618,16 @@ Studierende im Rahmen der freien Mobilität
 
 Studierende, die an einer anderen schweizerischen universitären Hochschule (Kantonale Universitäten und Eidgenössische Technische Hochschulen) im Bachelor-, Master- oder Doktoratsstudium immatrikuliert sind und dort die volle Semestergebühr bezahlen, werden ohne Immatrikulation für den
 Besuch einzelner Lehrveranstaltungen der betreffenden Studienstufe zugelassen und können Kreditpunkte erwerben. Sie entrichten an der Universität Basel keine Semester- oder Hörergebühren.
-2
-Sie sind nicht berechtigt, akademische Abschlüsse zu erwerben.
 1
+
+8
+
+Studierenden-Ordnung
+2
+
+441.800
+
+Sie sind nicht berechtigt, akademische Abschlüsse zu erwerben.
 
 § 31
 
@@ -595,14 +635,7 @@ Gaststudierende / Gastdoktorierende
 
 Als Gaststudentin / Gaststudent kann zugelassen werden, wer an einer von der Universität Basel anerkannten universitären Hochschule während mindestens eines Jahres erfolgreich studiert hat. Die Zulassung beschränkt sich auf die bisherige Studienrichtung und Studienstufe und ist auf maximal drei
 Semester begrenzt. Gaststudierende entrichten an der Universität Basel die ordentliche Semestergebühr für Studierende und können Kreditpunkte erwerben.
-1
-
-8
-
-Studierenden-Ordnung
-
-441.800
-
+2
 Als Gastdoktorandin / Gastdoktorand kann zugelassen werden, wer an einer von der Universität Ba sel anerkannten universitären Hochschule bereits im Doktorat eingeschrieben ist und sich an der Universität Basel zu Forschungszwecken aufhält. Dies setzt die schriftliche Bestätigung eines Fakultätsmitglieds der Gruppierung I voraus, die Betreuung während des Forschungsaufenthaltes zu übernehmen. Die Zulassung ist in der Regel auf maximal drei Semester begrenzt. Gastdoktorierende entrichten
 an der Universität Basel die ordentliche Semestergebühr für Doktorierende und können Kreditpunkte
 erwerben.
@@ -610,7 +643,7 @@ erwerben.
 Gaststudierende und Gastdoktorierende müssen während der gesamten Dauer ihres Gaststudiums
 gleichzeitig an der Universität Basel und an ihrer Heimuniversität immatrikuliert sein. Sie sind nicht
 berechtigt, akademische Abschlüsse an der Universität Basel zu erwerben.
-2
+1
 
 § 32
 
@@ -649,6 +682,12 @@ Verfahren zu belegen.
 Die Hörerinnen bzw. Hörer legen keine Prüfungen ab und können keine Kreditpunkte oder akademischen Abschlüsse erwerben. Die erbrachten Studienleistungen werden nicht an ein Studium angerechnet.
 1
 
+9
+
+Studierenden-Ordnung
+
+441.800
+
 VII. Studentische Vereine
 § 35
 
@@ -657,20 +696,15 @@ Grundsatz
 Für die Gründung, die Organisation und die Auflösung studentischer Vereine im universitären Bereich gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches.
 1
 
-9
-
-Studierenden-Ordnung
-
 § 36
-
-441.800
 
 Antrag auf Registrierung
 
 Ein Verein kann beim Rektorat einen Antrag auf Registrierung als Studentischer Verein an der Uni versität Basel stellen, sofern
 a)
 die Mitgliedschaft ausschliesslich von Studierenden oder von Absolventinnen bzw. Absolventen der Universität Basel erworben werden kann;
-b) der Vereinszweck im universitären Sinne ist.
+b)
+der Vereinszweck im universitären Sinne ist.
 1
 
 2
@@ -688,7 +722,8 @@ Rechte angemeldeter Vereine
 Die registrierten universitären Vereine haben die folgenden Rechte:
 a)
 sie werden mit ihrer Kontaktadresse in universitären Verzeichnissen aufgeführt;
-b) sie können sich als Verein an der Universität Basel bezeichnen;
+b)
+sie können sich als Verein an der Universität Basel bezeichnen;
 c)
 sie geniessen Vorrechte bei der Benützung universitärer Räume.
 
@@ -731,6 +766,12 @@ Für studentische Veranstaltungen mit universitärem Bezug ist die Nutzung der R
 Universität Basel unentgeltlich, wobei bei der Universität entstehende Zusatzkosten zu vergüten sind.
 1
 
+10
+
+Studierenden-Ordnung
+
+441.800
+
 IX. Rechtsverfahren
 § 41
 
@@ -740,16 +781,9 @@ Verfügungen der Universität Basel können bei der Rekurskommission der Univers
 2
 Studierende können innert 30 Tagen nach Bekanntgabe einer Leistungsbewertung über diese bei der
 zuständigen Fakultät eine Verfügung verlangen. Unbestrittene Leistungsbewertungen gelten als anerkannt.
-1
-
-10
-
-Studierenden-Ordnung
-
-441.800
-
-Der Rechtsschutz richtet sich nach dem Vertrag zwischen den Kantonen Basel-Landschaft und BaselStadt über die gemeinsame Trägerschaft der Universität Basel vom 27. Juni 2006.
 3
+Der Rechtsschutz richtet sich nach dem Vertrag zwischen den Kantonen Basel-Landschaft und BaselStadt über die gemeinsame Trägerschaft der Universität Basel vom 27. Juni 2006.
+1
 
 Schlussbestimmung
 Diese Ordnung ist zu publizieren. Die §§ 13 bis 19 treten am 15. Februar in Kraft und gelten für das
