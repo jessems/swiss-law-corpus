@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "160.110"
 title: "Verordnung über das Initiativverfahren"
 lang: "de"
-version: "2018-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/160.110/versions/1638/show_as_json"
+version: "2021-02-08"
+source: "https://ai.clex.ch/api/de/texts_of_law/160.110/versions/1901/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1668"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Initiativverfahren
 
 (VIV)
 
-vom 23.10.2017 (Stand 01.01.2018)
+vom 23.10.2017 (Stand 08.02.2021)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -89,9 +89,15 @@ beschliesst:
 
 ###### Art. 9 Rückzug
 
-<sup>1</sup> Lehnt der Grosse Rat eine Initiative ab, kann sie bis zum Beschluss des Grossen Rates über die Geschäftsordnung der Landsgemeinde zurückgezogen werden. Heisst er sie gut, ist ein Rückzug mit der Verabschiedung der Initiative zu Handen der Landsgemeinde nicht mehr möglich.
+<sup>1</sup> Lehnt der Grosse Rat eine Initiative ab, kann sie bis zum Beschluss des Grossen Rates über die Geschäftsordnung der Landsgemeinde zurückgezogen werden; wird über die Initiative oder einen allfälligen Gegenvorschlag an der Session entschieden, an der auch die Landsgemeindeordnung verabschiedet wird, kann sie noch innert sieben Tagen ab dieser Session zurückgezogen werden. \*
 
-<sup>2</sup> Der Rückzug ist schriftlich vorzunehmen. Ein bedingter oder teilweiser Rückzug ist nicht möglich.
+<sup>1a</sup> Heisst der Grosse Rat die Initiative gut, ist ein Rückzug mit der Verabschiedung der Initiative zu Handen der Landsgemeinde nicht mehr möglich. \*
+
+<sup>2</sup> Für den Rückzug gilt: \*
+
+- a) \* Er ist schriftlich vorzunehmen.
+- b) \* Ein bedingter oder teilweiser Rückzug ist nicht möglich.
+- c) \* Er muss bis zu den massgeblichen Beschlüssen des Grossen Rates oder innert der Frist von sieben Tagen bei der Ratskanzlei eingegangen sein.
 
 <sup>3</sup> Rückzugsberechtigt sind nur Personen, die zum Zeitpunkt des Rückzugs stimmberechtigt sind. Haben bis zum Zeitpunkt, bis zu dem eine Initiative zurückgezogen werden kann, alle Unterzeichnenden das Stimmrecht verloren, wird die Initiative abgeschrieben.
 
@@ -114,9 +120,21 @@ cGS -
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 23.10.2017 | 01.01.2018 | Erlass | Erstfassung | - |
+| 08.02.2021 | 08.02.2021 | Art. 9 Abs. 1 | geändert | 2021-3 |
+| 08.02.2021 | 08.02.2021 | Art. 9 Abs. 1a | eingefügt | 2021-3 |
+| 08.02.2021 | 08.02.2021 | Art. 9 Abs. 2 | geändert | 2021-3 |
+| 08.02.2021 | 08.02.2021 | Art. 9 Abs. 2, a) | eingefügt | 2021-3 |
+| 08.02.2021 | 08.02.2021 | Art. 9 Abs. 2, b) | eingefügt | 2021-3 |
+| 08.02.2021 | 08.02.2021 | Art. 9 Abs. 2, c) | eingefügt | 2021-3 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 23.10.2017 | 01.01.2018 | Erstfassung | - |
+| Art. 9 Abs. 1 | 08.02.2021 | 08.02.2021 | geändert | 2021-3 |
+| Art. 9 Abs. 1a | 08.02.2021 | 08.02.2021 | eingefügt | 2021-3 |
+| Art. 9 Abs. 2 | 08.02.2021 | 08.02.2021 | geändert | 2021-3 |
+| Art. 9 Abs. 2, a) | 08.02.2021 | 08.02.2021 | eingefügt | 2021-3 |
+| Art. 9 Abs. 2, b) | 08.02.2021 | 08.02.2021 | eingefügt | 2021-3 |
+| Art. 9 Abs. 2, c) | 08.02.2021 | 08.02.2021 | eingefügt | 2021-3 |
