@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210201-it-xml-1.xml"
+version: "2021-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210208/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210208-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 1° febbraio 2021) (Stato 1° febbraio 2021)
+del 16 gennaio 2019 (Stato 8 febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -695,6 +695,9 @@ Allegato 2
 | 16004. Partecipazione a un assembramento nello spazio pubblico con più di cinque persone o con un numero di persone superiore a quello massimo stabilito a livello cantonale (art. 13 lett. g in combinato disposto con l’art. 3*c* cpv. 1 e l’art. 8 cpv. 1 ordinanza COVID-19 situazione particolare) | [tab]50 |
 | 16005. Violazione dell’obbligo, in qualità di ospite, di stare seduti nelle strutture della ristorazione o nei bar riservati agli ospiti dell’albergo (art. 13 lett. h in combinato disposto con l’art. 5*a* cpv. 2 lett. d n. 2 ordinanza COVID-19 situazione particolare) | [tab]100 |
 | 16006. Omissione di portare una mascherina facciale a una manifestazione politica o a una raccolta di firme (art. 13 lett. i in combinato disposto con l’art. 6*c* cpv. 2 ordinanza COVID-19 situazione particolare) | [tab]100 |
+| **XVII.****Legge del 28 settembre 2012**[^38]**sulle epidemie (LEp) in combinato disposto con l’ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori del 27 gennaio 2021**[^39] | [tab] |
+| 17001. Mancata attestazione di un’analisi di biologia molecolare per il SARS-CoV-2 con risultato negativo all’entrata in Svizzera (art. 83 cpv. 1 lett. k LEp in combinato disposto con l’art. 7 cpv. 1 dell’ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori) | [tab]200 |
+| [tab]17002. Dati di contatto errati o mancanti all’entrata in Svizzera (art. 83 cpv. 1 lett. k LEp e art. 3 cpv. 1 e 2 dell’ordinanza COVID-19 <br>provvedimenti nel settore del traffico internazionale viaggiatori) | [tab]100 |
 
 Allegato 3
 
@@ -704,7 +707,7 @@ Allegato 3
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^38]
+...[^40]
 
 [^1]: RS 314.1
 [^2]: RS 741.01
@@ -743,4 +746,6 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^35]: O del 24 nov. 1993 concernente la legge federale sulla pesca (RS 923.01).
 [^36]: RS 943.1
 [^37]: RS 818.101.26
-[^38]: Le mod. possono essere consultate alla RU 2019 529.
+[^38]: RS 818.101
+[^39]: RS 818.101.27
+[^40]: Le mod. possono essere consultate alla RU 2019 529.

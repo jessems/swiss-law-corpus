@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210201-fr-xml-1.xml"
+version: "2021-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210208/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210208-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (Etat le 1<sup>er</sup> février 2021)
+du 16 janvier 2019 (Etat le 8 février 2021)
 
 Le Conseil fédéral suisse,
 
@@ -692,6 +692,9 @@ Annexe 2
 | 16004. Participation à un rassemblement dans l’espace public de plus de 5 personnes ou dépassant le nombre maximal de personnes fixé par le canton (art. 13, let. g, en relation avec les art. 3*c*, al. 1, et 8, al. 1, de l’ordonnance COVID-19 situation particulière) | [tab]50 |
 | 16005. Infractions à l’obligation de consommer assis dans un établissement de restauration ou un bar réservé aux clients d’un hôtel (art. 13, let. h, en relation avec l’art. 5*a*, al. 2, let. d, ch. 2, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
 | 16006. Infractions à l’obligation de porter un masque facial lors de la participation à une manifestation politique ou de la société civile ou à une récolte de signatures (art. 13, let. i, en relation avec l’art. 6*c*, al. 2, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
+| **XVII.****Loi du 28 septembre 2012 sur les épidémies (LEp)**[^38]**, en relation avec l’ordonnance COVID-19 du 27 janvier 2021 mesures dans <br>****le domaine du transport international de voyageurs**[^39] | [tab] |
+| 17001. Ne pas fournir la preuve d’un résultat négatif à une analyse de biologie moléculaire pour le SARS-CoV-2 lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp, en relation avec l’art. 7, al. 1, de l’ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs) | [tab]200 |
+| [tab]17002. Fournir des coordonnées incomplètes ou erronées lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp et 3, al. 1 et 2, de l’ordonnance COVID-19 mesures dans le domaine du transport international de <br>voyageurs) | [tab]100 |
 
 Annexe 3
 
@@ -701,7 +704,7 @@ Annexe 3
 
 Les actes suivants sont modifiés comme suit:
 
-...[^38]
+...[^40]
 
 [^1]: RS 314.1
 [^2]: RS 741.01
@@ -740,4 +743,6 @@ Les actes suivants sont modifiés comme suit:
 [^35]: O du 24 novembre 1993 relative à la loi fédérale sur la pêche (RS 923.01)
 [^36]: RS 943.1
 [^37]: RS 818.101.26
-[^38]: Les mod. peuvent être consultées au RO 2019 529.
+[^38]: RS 818.101
+[^39]: RS 818.101.27
+[^40]: Les mod. peuvent être consultées au RO 2019 529.

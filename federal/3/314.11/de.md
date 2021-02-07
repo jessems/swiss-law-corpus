@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210201-de-xml-1.xml"
+version: "2021-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210208/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210208-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 1. Februar 2021)
+vom 16. Januar 2019 (Stand am 8. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -554,6 +554,7 @@ Anhang 1
 | 2. Behinderndes Benützen der für die Fussgänger bestimmten Verkehrsflächen (Art. 50 Abs. 2 VRV) | 20 |
 | 3. Behinderndes Benützen der Fahrbahn verkehrsarmer Nebenstrassen (Art. 50 Abs. 2 VRV) | 20 |
 | 4. Nichtbeachten des Signals «Verbot für fahrzeugähnliche Geräte» (2.15.3; Art. 19 Abs. 5 SSV) | 20 |
+| [tab] |  |
 | 5. Verwendung von fahrzeugähnlichen Geräten auf nicht zugelassenen Verkehrsflächen (Art. 50 Abs. 1 und 2 VRV) | 20 |
 | 6. Missachten des Vortritts der Fussgänger (Art. 50*a* Abs. 2 VRV) | 30 |
 
@@ -697,6 +698,10 @@ Anhang 2
 | 16004. Sich-Aufhalten in einer Menschenansammlung im öffentlichen Raum, die mehr als 5 Personen oder mehr als die kantonal festgelegte Höchstzahl an Personen umfasst (Art. 13 Bst. g i.V.m. Art. 3*c* Abs. 1 sowie Art. 8 Abs. 1 Covid-Verordnung besondere Lage) | [tab]50 |
 | 16005. Verstoss als Gast gegen die Sitzpflicht in Restaurations- und Barbetrieben für Hotelgäste (Art. 13 Bst. h i.V.m. Art. 5*a* Abs. 2 Bst. d Ziff. 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
 | 16006. Unbefugtes Nichttragen einer Gesichtsmaske an einer politischen oder zivilgesellschaftlichen Kundgebung oder einer Unterschriftensammlung (Art. 13 Bst. i i.V.m. Art. 6*c* Abs. 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
+| **XVII.****Epidemiengesetz vom 28. September 2012**[^38]**(EpG) i.V.m. <br>****Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021**[^39][tab]17001. Fehlender Nachweis einer molekularbiologischen Analyse auf <br>Sars-Cov-2 mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 7 Abs. 1 Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)[tab]200[tab]17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 und 2 <br>Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)[tab]100 [tab] | [tab] |
+| **XVII.****Epidemiengesetz vom 28. September 2012**[^40]**(EpG) i.V.m. <br>****Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021**[^41] | [tab] |
+| 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf <br>Sars-Cov-2 mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 7 Abs. 1 Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs) | [tab]200 |
+| [tab]17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 und 2 <br>Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs) | [tab]100 |
 
 Anhang 3
 
@@ -706,7 +711,7 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^38]
+...[^42]
 
 [^1]: SR 314.1
 [^2]: SR 741.01
@@ -745,4 +750,8 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^35]: V vom 24. Nov. 1993 zum Bundesgesetz über die Fischerei (SR 923.01)
 [^36]: SR 943.1
 [^37]: SR 818.101.26
-[^38]: Die Änderungen können unter AS 2019 529 konsultiert werden.
+[^38]: SR 818.101
+[^39]: SR 818.101.27
+[^40]: SR 818.101
+[^41]: SR 818.101.27
+[^42]: Die Änderungen können unter AS 2019 529 konsultiert werden.
