@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordinance of 19 June 2020 on Measures during the Special Situation to combat the COVID-19 Epidemic (COVID-19 Ordinance Special Situation)"
 lang: "en"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210201/en/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210201-en-xml-1.xml"
+version: "2021-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210208/en/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210208-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on Measures during the Special Situation <br>to combat the COVID-19
 
 (COVID-19 Special Situation Ordinance)
 
-of 19 June 2020 (Status as of 1 February 2021)
+of 19 June 2020 (Status as of 8 February 2021)
 
 The Swiss Federal Council,
 
@@ -87,6 +87,62 @@ All persons in the following public areas must wear a face mask:
 
 <sup>3</sup> The exceptions under Article 3*b* paragraph 2 letters a and b apply to the requirement under paragraph 2.[^19]
 
+# Section 2a[^20] Measures relating to Contact Quarantine and Isolation
+
+###### Art. 3d Ordering contact quarantine
+
+<sup>1</sup>
+
+The responsible cantonal authority shall place into quarantine persons who within the periods specified below have had close contact with:
+
+- a. a person whose infection with Sars-CoV-2 has been confirmed or is probable and who is displaying symptoms: from 48 hours before the symptoms began until 10 days thereafter;
+- b. a person whose infection with Sars-CoV-2 has been confirmed but who is asymptomatic: from 48 hours before the person was tested until the person goes into isolation.
+
+<sup>2</sup>
+
+The following persons are exempted from contact quarantine:
+
+- a. persons who within the three months prior to having close contact with one of the persons under paragraph 1 were infected with and have recovered from Sars-CoV-2 and who have been permitted by the responsible cantonal authority to leave isolation;
+- b. persons who carry out an activity that is of high importance to society and for which there is an acute shortage of staff.
+
+<sup>3</sup> The responsible cantonal authority may in justified cases authorise additional exemptions from or relaxations of the regulations on contact quarantine for specific persons. It shall notify the FOPH of such exemptions and relaxations.
+
+###### Art. 3e Duration and early termination of contact quarantine
+
+<sup>1</sup> Contact quarantine shall last for 10 days from the time of last close contact with the person under Article 3*d* paragraph 1.
+
+<sup>2</sup>
+
+Persons in contact quarantine may leave quarantine early if:
+
+- a.
+  they provide the responsible cantonal authority with proof of a negative result for one of the following tests carried out at their own expense on or after the seventh day of quarantine:
+  - 1. a molecular-biological test for Sars-CoV-2,
+  - 2. a Sars-CoV-2-rapid test; and
+- b. the responsible cantonal authority agrees to the early termination of quarantine.
+
+<sup>3</sup> Persons who leave quarantine early pursuant to paragraph 4 must wear a face mask and maintain a distance of at least 1.5 metres from other persons when outside their home or accommodation until the point in time at which quarantine under paragraph 2 would have ended.
+
+###### Art. 3f Isolation
+
+<sup>1</sup> The responsible cantonal authority shall order persons who are suffering from COVID-19 or who have been infected with Sars-CoV-2 to isolate for 10 days.
+
+<sup>2</sup> If a person displays particularly serious symptoms or if he or she suffers from severe immunosuppression, the responsible cantonal authority may order a longer period in isolation.
+
+<sup>3</sup>
+
+The period in isolation begins:
+
+- a. on the day that symptoms begin;
+- b. if the person suffering from COVID-19 or infected with Sars-CoV-2 is asymptomatic: on the day the test is carried out.
+
+<sup>4</sup>
+
+The responsible cantonal authority shall terminate isolation after 10 days at the earliest, provided the person in isolation:
+
+- a. has been symptom-free for at least 48 hours; or
+- b. continues to display symptoms but these are such that the continuation of isolation is no longer justified.
+
 # Section 3 Measures relating to Publicly Accessible Establishments, Businesses and Events
 
 ###### Art. 4 Precautionary measures plan
@@ -100,7 +156,7 @@ The precautionary measures plan must meet the following requirements:
 - a. It must include measures relating to hygiene and social distancing for the establishment, the business or the event;
 - b. It must include measures that guarantee compliance with the requirement to wear a mask under Article 3*b*.
 - c. It must include measures that restrict access to the establishment, business or event in such a way that allows the required distance to be maintained. This does not apply to access to public transport vehicles.
-- d. If persons are present who are exempted from the requirement to wear a face mask under Article 3*b* paragraph 2 or under Article 6*e* or 6*f*, either the required distance must be maintained or other effective protective measures must be taken, such as erecting suitable barriers. If this is not possible because of the nature of the activity or of the premises, provision must be made for recording the contact details of the persons present in accordance with Article 5.[^20]
+- d. If persons are present who are exempted from the requirement to wear a face mask under Article 3*b* paragraph 2 or under Article 6*e* or 6*f*, either the required distance must be maintained or other effective protective measures must be taken, such as erecting suitable barriers. If this is not possible because of the nature of the activity or of the premises, provision must be made for recording the contact details of the persons present in accordance with Article 5.[^21]
 
 <sup>3</sup> The requirements of paragraph 2 are specified in more detail in Annex 1. The Federal Department of Home Affairs (FDHA) shall update these requirements in consultation with the Federal Department of Economic Affairs, Education and Research (EAER) in line with the latest scientific advice.
 
@@ -110,11 +166,11 @@ The precautionary measures plan must meet the following requirements:
 
 <sup>1</sup> If contact details are recorded in accordance with Annex 1 number 4, the persons concerned must be informed about the recording and its purpose. If the contact details are already known, as in the case of education and training institutions or private events, the persons concerned must be informed that their details may be used for this purpose.
 
-<sup>2</sup> The contact details must on request be passed on in electronic form without delay to the competent cantonal authority or organisation in accordance with Article 33 EpidA for the purpose of identifying and notifying persons who may have been infected.[^21]
+<sup>2</sup> The contact details must on request be passed on in electronic form without delay to the responsible cantonal authority or organisation in accordance with Article 33 EpidA for the purpose of identifying and notifying persons who may have been infected.[^22]
 
 <sup>3</sup> The contact details recorded may not be used for any other purposes, must be retained for 14 days after the persons concerned participated in the event or visited the establishment or business, and must be destroyed immediately thereafter.
 
-###### Art. 5a[^22] Special provisions for restaurants, bars and clubs and on discotheques and dance venues
+###### Art. 5a[^23] Special provisions for restaurants, bars and clubs and on discotheques and dance venues
 
 <sup>1</sup> Restaurants, bars, clubs, discotheques and dance halls are not permitted to operate.
 
@@ -136,9 +192,9 @@ The prohibition does not apply to the following businesses:
   - 4. the proprietor must record the contact details of at least one guest in each group of guests.
 - [tab] <sup>3</sup> Businesses under paragraph 2 letters a and d may open between 6am and 11pm. Businesses under paragraph 2 letter d may remain open until 1am on the night of 31 December to 1 January.
 
-###### Art. 5a<sup>bis</sup>[^23]
+###### Art. 5a<sup>bis</sup>[^24]
 
-###### Art. 5b[^24] Special Provisions for winter sports resorts
+###### Art. 5b[^25] Special Provisions for winter sports resorts
 
 <sup>1</sup> Communes with ski areas and significant numbers of winter sport guests (winter sports resorts) must draw up and implement a precautionary measures plan containing measures to guarantee compliance with social distancing requirements and to prevent gatherings of people in public areas.
 
@@ -151,11 +207,11 @@ The precautionary measures plan must have rules on the following in particular:
 - c. details of the locations where COVID-19 tests can be conducted;
 - d. the deployment of staff to monitor compliance with the measures.
 
-###### Art. 5c[^25] Special provisions for ski area operators
+###### Art. 5c[^26] Special provisions for ski area operators
 
 <sup>1</sup> A ski area is defined as the entirety of transport installations pertaining to an operator, including the related ski slopes, sledge runs and other snow sports facilities.
 
-<sup>2</sup> Ski area operators require authorisation from the competent cantonal authority.
+<sup>2</sup> Ski area operators require authorisation from the responsible cantonal authority.
 
 <sup>3</sup>
 
@@ -175,7 +231,7 @@ The operator’s precautionary measures plan must provide for the following in a
 - b. The movement of persons on access paths to public transport stops and car parks for transport installations as well as in access and waiting areas for these installations must be arranged so as to comply with the requirements of social distancing; on access paths the movement of persons must be organised in coordination with the winter sports resorts and the transport operators.
 - c. Persons standing in the vicinity of and travelling on the transport installations must wear a face mask. Persons standing in the vicinity of the installation must also comply with social distancing requirements.
 - d. Persons who are infected with the coronavirus or who have symptoms of a COVID-19-illness may not be admitted to the ski area; to this end, suitable precautions must be taken, in particular requiring guests to make a personal declaration and instructing staff not to transport guests with obvious symptoms.
-- e.[^26] The precautionary measures plan must be coordinated with the precautionary measures plans of the winter sports resorts.
+- e.[^27] The precautionary measures plan must be coordinated with the precautionary measures plans of the winter sports resorts.
 - f. Compliance with the measures in the precautionary measures plan must be monitored; in particular, compliance with social distancing requirements in access and waiting areas for transport installations must be checked.
 - g. Guests who fail to comply with the measures in the precautionary measures plan despite repeated warnings shall be removed from the ski area.
 
@@ -186,7 +242,7 @@ The cantons shall conduct regular checks on whether the precautionary measures p
 - a. the operator fails to implement the precautionary measures plan correctly despite receiving a warning to do so;
 - b. any of the requirements under paragraph 3 letters a–d is no longer satisfied.
 
-###### Art. 5d[^27] Special provisions for businesses and establishments in the fields of culture, entertainment, leisure and sport
+###### Art. 5d[^28] Special provisions for businesses and establishments in the fields of culture, entertainment, leisure and sport
 
 <sup>1</sup>
 
@@ -195,12 +251,12 @@ Publicly accessible businesses and establishments in the fields of culture, ente
 - a. culture, leisure and entertainment establishments such as cinemas, museums and exhibition halls, reading rooms of libraries and archives, casinos and gaming halls, concert halls and theatres, and the indoor areas and non-freely-accessible outdoor areas of botanical gardens and zoos;
 - b.
   sports and spa establishments, in particular sports and fitness centres, ice rinks and swimming pools, with the exception of:
-  - 1.[^28] ski areas and other facilities on open terrain,
+  - 1.[^29] ski areas and other facilities on open terrain,
   - 2. equestrian facilities,
   - 3. hotel facilities for hotel guests only.
 - [tab] <sup>2</sup> The use of businesses and establishments in the fields of culture and sport for activities for children and young people under the age of 16 remains permitted.
 
-###### Art. 5e[^29] Special provisions for shops and markets
+###### Art. 5e[^30] Special provisions for shops and markets
 
 <sup>1</sup> Shops and outdoor markets are closed to the public. Goods that have been ordered may be collected from the premises.
 
@@ -218,7 +274,7 @@ Paragraph 1 does not apply to the following businesses, including outdoor market
 
 <sup>3</sup> Paragraph 1 does not apply to outdoor livestock and slaughter livestock markets either.
 
-###### Art. 5f[^30] Opening hours for publicly accessible establishments that offer services
+###### Art. 5f[^31] Opening hours for publicly accessible establishments that offer services
 
 Publicly accessible businesses and establishments offering services, such as post offices, banks, travel agencies, barbers and hairdressers, including those offering self-service facilities, must remain closed between 7pm and 6am and on Sundays; the foregoing does not apply to:
 
@@ -229,7 +285,7 @@ Publicly accessible businesses and establishments offering services, such as pos
 - e. car hire offices;
 - f. machines for obtaining a service, in particular for withdrawing money.
 
-###### Art. 6[^31] Special Provisions for events, trade fairs and markets[^32]
+###### Art. 6[^32] Special Provisions for events, trade fairs and markets[^33]
 
 <sup>1</sup>
 
@@ -242,15 +298,15 @@ The holding of events is prohibited. The following are exempt from the prohibiti
 - e. funerals attended by family and close friends;
 - f. events permitted under Article 6*d*;
 - g. sporting or cultural events without spectators or an audience under Articles 6*e* and 6*f* paragraphs 2 and 3;
-- h. events involving family and friends under paragraph 2.[^33]
+- h. events involving family and friends under paragraph 2.[^34]
 
-<sup>2</sup> A maximum of five persons may attend events involving family members and friends (private events). The requirement to draw up and implement a precautionary measures plan does not apply.[^34]
+<sup>2</sup> A maximum of five persons may attend events involving family members and friends (private events). The requirement to draw up and implement a precautionary measures plan does not apply.[^35]
 
 <sup>3</sup> It is prohibited to hold trade fairs and markets indoors.
 
-###### Art. 6a and 6b[^35]
+###### Art. 6a and 6b[^36]
 
-###### Art. 6c[^36] Special provisions for meetings of political bodies, political and civil society demonstrations and collecting signatures
+###### Art. 6c[^37] Special provisions for meetings of political bodies, political and civil society demonstrations and collecting signatures
 
 <sup>1</sup>
 
@@ -258,11 +314,11 @@ Restrictions on numbers do not apply to the following events:
 
 - a. meetings of the legislatures at federal, cantonal and communal level;
 - b. meetings of public-sector bodies that cannot be postponed;
-- c. meetings required to ensure the proper functioning of institutional beneficiaries under Article 2 paragraph 1 of the Host State Act of 22 June 2007[^37].
+- c. meetings required to ensure the proper functioning of institutional beneficiaries under Article 2 paragraph 1 of the Host State Act of 22 June 2007[^38].
 
 <sup>2</sup> Articles 4–6 do not apply to political and civil society demonstrations and to collecting signatures. Participants must wear face masks; however, the exemptions under Article 3*b* paragraph 2 letters a and b apply.
 
-###### Art. 6d[^38] Special provisions for educational and training institutions
+###### Art. 6d[^39] Special provisions for educational and training institutions
 
 <sup>1</sup>
 
@@ -273,9 +329,9 @@ Events requiring physical presence in educational and training institutions are 
 - c.
   the following activities, provided classroom presence is required for their conduct:
   - 1. teaching activities that are an essential part of the teaching programme,
-  - 2. examinations in connection with study courses, in professional education or in order to obtain an official diploma.[^39]
+  - 2. examinations in connection with study courses, in professional education or in order to obtain an official diploma.[^40]
 
-<sup>1bis</sup> In justified cases, more than 50 persons may participate in the examinations specified in paragraph 1.[^40]
+<sup>1bis</sup> In justified cases, more than 50 persons may participate in the examinations specified in paragraph 1.[^41]
 
 <sup>2</sup> Students, teaching staff and all other staff in upper secondary schools must wear a face mask in situations requiring physical presence. An exception to this requirement is situations in which wearing a face mask would significantly impede teaching.
 
@@ -284,26 +340,26 @@ Events requiring physical presence in educational and training institutions are 
 For sporting and cultural activities with classes of students in upper secondary schools, the provisions in Article 6*e* relating to the non-professional sector apply with the following exceptions:
 
 - a. There are no restrictions on group numbers.
-- b. Indoor sports activities are permitted if participants wear a face mask and maintain the required distance; wearing a face mask is not required in large halls provided additional distancing rules and capacity restrictions apply.[^41]
+- b. Indoor sports activities are permitted if participants wear a face mask and maintain the required distance; wearing a face mask is not required in large halls provided additional distancing rules and capacity restrictions apply.[^42]
 
-<sup>4</sup> For cultural activities with young adults in upper secondary schools, the requirements in Article 6*f* for the non-professional sector apply, with the exception of the restriction on group numbers.[^42]
+<sup>4</sup> For cultural activities with young adults in upper secondary schools, the requirements in Article 6*f* for the non-professional sector apply, with the exception of the restriction on group numbers.[^43]
 
-###### Art. 6e[^43] Special provisions that apply to the sports sector
+###### Art. 6e[^44] Special provisions that apply to the sports sector
 
 <sup>1</sup>
 
-The following sports activities are permitted:[^44]
+The following sports activities are permitted:[^45]
 
-- a.[^45] sports activities for children and young persons under the age of 16; competitions are prohibited;
-- b.[^46] outdoor sports activities that do not involve physical contact for individuals and groups of up to 5 persons over the age of 16, provided participants wear a face mask or maintain the required distance; competitions are prohibited;
+- a.[^46] sports activities for children and young persons under the age of 16; competitions are prohibited;
+- b.[^47] outdoor sports activities that do not involve physical contact for individuals and groups of up to 5 persons over the age of 16, provided participants wear a face mask or maintain the required distance; competitions are prohibited;
 - c. training activities and competitions involving elite athletes who are members of the national squad of a national sports association and who train as individuals, in groups of up to 15 persons or as an established competitive team;
 - d. training activities and competitive matches involving teams that compete in a predominantly professional league.
 
 <sup>2</sup> Sports activities in groups of up to 5 persons under paragraph 1 letters a and b are exempted from the requirement to draw up a precautionary measures plan under Article 4.
 
-###### Art. 6f[^47] Special Provisions for the cultural sector
+###### Art. 6f[^48] Special Provisions for the cultural sector
 
-<sup>1</sup> ...[^48]
+<sup>1</sup> ...[^49]
 
 <sup>2</sup>
 
@@ -312,15 +368,15 @@ In the cultural sector, the following activities are permitted, including using 
 - a.
   in the non-professional sector:
   - 1. activities by children and young persons under the age of 16,
-  - 2.[^49] activities by individuals over the age of 16,
-  - 3.[^50] activities in groups of up to 5 persons over the age of 16, provided participants wear face masks and maintain the required distance; face masks are not required in spacious premises provided additional distancing requirements and restrictions on numbers apply;
+  - 2.[^50] activities by individuals over the age of 16,
+  - 3.[^51] activities in groups of up to 5 persons over the age of 16, provided participants wear face masks and maintain the required distance; face masks are not required in spacious premises provided additional distancing requirements and restrictions on numbers apply;
 - b. in the professional sector: rehearsing, practising and performing by artists or ensembles.
 
 <sup>3</sup>
 
-The following applies to the activities that involve singing:[^51]
+The following applies to the activities that involve singing:[^52]
 
-- a.[^52]
+- a.[^53]
   In the non-professional sector, the following is prohibited:
   - 1. persons singing together outside the family circle;
   - 2. practising and performing in choirs or with singers.
@@ -335,17 +391,17 @@ The following applies to the activities that involve singing:[^51]
 
 <sup>1</sup>
 
-The competent cantonal authority may authorise a relaxation of the requirements under Article 4 paragraphs 2–4 and Articles 5–6*f* provided:[^53]
+The responsible cantonal authority may authorise a relaxation of the requirements under Article 4 paragraphs 2–4 and Articles 5–6*f* provided:[^54]
 
 - a. overriding public interests so require;
-- [tab] a<sup>bis</sup>.<sup>[^54]</sup>the epidemiological situation in the canton or the region concerned permits this based on the indicators specified in Article 8 paragraph 1 letter a; and
-- b.[^55] the organiser or operator submits a precautionary measures plan under Article 4 that includes specific measures to prevent the spread of the coronavirus and to break transmission chains.
+- [tab] a<sup>bis</sup>.<sup>[^55]</sup>the epidemiological situation in the canton or the region concerned permits this based on the indicators specified in Article 8 paragraph 1 letter a; and
+- b.[^56] the organiser or operator submits a precautionary measures plan under Article 4 that includes specific measures to prevent the spread of the coronavirus and to break transmission chains.
 
-<sup>2–5</sup> ...[^56]
+<sup>2–5</sup> ...[^57]
 
-<sup>6</sup> ...[^57]
+<sup>6</sup> ...[^58]
 
-###### Art. 8[^58] Additional measures by the cantons
+###### Art. 8[^59] Additional measures by the cantons
 
 <sup>1</sup>
 
@@ -371,14 +427,14 @@ The canton shall take additional measures under Article 40 EpidA if:
 
 The operator and organisers must:
 
-- a. submit their precautionary measures plan to the competent cantonal authorities if requested to do so;
-- b. allow the competent cantonal authorities access to the establishments, businesses or events.
+- a. submit their precautionary measures plan to the responsible cantonal authorities if requested to do so;
+- b. allow the responsible cantonal authorities access to the establishments, businesses or events.
 
-<sup>1bis</sup> The competent cantonal authorities shall conduct regularly checks on compliance with the precautionary measures plans, in particular in winter sports resorts and ski areas.[^59]
+<sup>1bis</sup> The responsible cantonal authorities shall conduct regularly checks on compliance with the precautionary measures plans, in particular in winter sports resorts and ski areas.[^60]
 
-<sup>2</sup> If they establish that no adequate precautionary measures plan has been drawn up or that a plan has not been implemented or only in part, they shall take appropriate measures immediately. They may issue reminders, close down establishments or businesses or prohibit or break up events.[^60]
+<sup>2</sup> If they establish that no adequate precautionary measures plan has been drawn up or that a plan has not been implemented or only in part, they shall take appropriate measures immediately. They may issue reminders, close down establishments or businesses or prohibit or break up events.[^61]
 
-<sup>3</sup> Paragraphs 1 letter a and 2 first sentence also apply to precautionary measures plans in winter sports resorts.[^61]
+<sup>3</sup> Paragraphs 1 letter a and 2 first sentence also apply to precautionary measures plans in winter sports resorts.[^62]
 
 # Section 4 Measures to Protect Workers
 
@@ -388,21 +444,21 @@ The operator and organisers must:
 
 <sup>1bis</sup>
 
-All persons must wear face masks indoors, including in vehicles in which more than one person is present. This requirement does not apply to:[^62]
+All persons must wear face masks indoors, including in vehicles in which more than one person is present. This requirement does not apply to:[^63]
 
-- a.[^63] ...
+- a.[^64] ...
 - b. activities for which masks cannot be worn for safety or security reasons or because of the nature of the activity;
-- c.[^64] persons who are exempted from the requirement wear a mask in accordance with Article 3*b* paragraph 2.[^65]
+- c.[^65] persons who are exempted from the requirement wear a mask in accordance with Article 3*b* paragraph 2.[^66]
 
-<sup>2</sup> Employers shall take further measures in accordance with the STOP Principle (Substitution, Technical measures, Organisational measures, Personal protective equipment), in particular physical separation, separate teams or wearing face masks outdoors.[^66]
+<sup>2</sup> Employers shall take further measures in accordance with the STOP Principle (Substitution, Technical measures, Organisational measures, Personal protective equipment), in particular physical separation, separate teams or wearing face masks outdoors.[^67]
 
-<sup>3</sup> Where the nature of the activity makes this possible and feasible at a reasonable cost, employers shall ensure that employees fulfil their work obligations from home. They shall take the appropriate organisational and technical measures for this purpose. Employees shall not be entitled to any reimbursement of expenses for fulfilling their work obligations from home on the basis of this provision.[^67]
+<sup>3</sup> Where the nature of the activity makes this possible and feasible at a reasonable cost, employers shall ensure that employees fulfil their work obligations from home. They shall take the appropriate organisational and technical measures for this purpose. Employees shall not be entitled to any reimbursement of expenses for fulfilling their work obligations from home on the basis of this provision.[^68]
 
-<sup>4</sup> For the protection of particularly vulnerable employees, Article 27*a* of COVID-19 Ordinance 3 of 19 June 2020[^68] also applies.[^69]
+<sup>4</sup> For the protection of particularly vulnerable employees, Article 27*a* of COVID-19 Ordinance 3 of 19 June 2020[^69] also applies.[^70]
 
 ###### Art. 11 Implementation, inspections and obligations to cooperate
 
-<sup>1</sup> Pursuant to the health protection provisions in Article 6 of the Employment Act of 13 March 1964[^70], the authorities implementing the Employment Act and the Federal Act of 20 March 1981<sup>[^71]</sup> on Accident Insurance are responsible for implementing Article 10.
+<sup>1</sup> Pursuant to the health protection provisions in Article 6 of the Employment Act of 13 March 1964[^71], the authorities implementing the Employment Act and the Federal Act of 20 March 1981<sup>[^72]</sup> on Accident Insurance are responsible for implementing Article 10.
 
 <sup>2</sup> The competent implementing authorities may conduct inspections of businesses and locations at any time without prior notice.
 
@@ -425,7 +481,7 @@ The cantons are required to report the following to the Coordinated Medical Serv
 
 # Section 6 Criminal Provisions
 
-###### Art. 13[^72]
+###### Art. 13[^73]
 
 Any person who commits any of the following acts shall be liable to a fine:
 
@@ -445,13 +501,13 @@ Any person who commits any of the following acts shall be liable to a fine:
 
 The following Ordinances are amended as follows:
 
-...[^73]
+...[^74]
 
-###### Art. 14a[^74] Transitional provisions to the Amendment of 4 December 2020
+###### Art. 14a[^75] Transitional provisions to the Amendment of 4 December 2020
 
-<sup>1</sup> Ski area operators that have already begun operations before 9 December 2020 and wish to continue or that wish to begin operations before 22 December 2020 must submit their precautionary measures plan under Article 5*c* paragraph 4 to the competent cantonal authority by 11 December 2020.
+<sup>1</sup> Ski area operators that have already begun operations before 9 December 2020 and wish to continue or that wish to begin operations before 22 December 2020 must submit their precautionary measures plan under Article 5*c* paragraph 4 to the responsible cantonal authority by 11 December 2020.
 
-<sup>2</sup> If the precautionary measures plan is not submitted on time, operations are only permitted once the competent cantonal authority grants authorisation.
+<sup>2</sup> If the precautionary measures plan is not submitted on time, operations are only permitted once the responsible cantonal authority grants authorisation.
 
 <sup>3</sup> The cantonal authority shall decide within ten days of receiving the precautionary measures plan.
 
@@ -463,11 +519,11 @@ The following Ordinances are amended as follows:
 
 <sup>2</sup> Article 6 paragraph 4 and Article 14 number 2 come into force on 20 June 2020 at 00.00.
 
-<sup>3</sup> ...[^75]
+<sup>3</sup> ...[^76]
 
-<sup>4</sup> ...[^76]
+<sup>4</sup> ...[^77]
 
-<sup>5</sup> ...[^77]
+<sup>5</sup> ...[^78]
 
 Annex 1
 
@@ -589,61 +645,62 @@ Annex 2
 [^17]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
 [^18]: Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
 [^19]: Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
-[^20]: Amended by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
+[^20]: Inserted by No I of the O of 27 Jan. 2021 (Contact Quarantine and Isolation), in force since 8 Feb. 2021 (AS 2021 60).
 [^21]: Amended by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
-[^22]: Inserted by No I of the O of 18 Oct. 2020 (Mandatory masks; Recommendation to work from home) (AS 2020 4159). Amended by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
-[^23]: Inserted by No I of the O of 11 Dec. 2020 (Restrictions on Events and Opening Hours of Restaurants and other publicly accessible Businesses and Establishments) (AS 2020 5377). Repealed by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), with effect from 18. Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
-[^24]: Inserted by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^22]: Amended by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
+[^23]: Inserted by No I of the O of 18 Oct. 2020 (Mandatory masks; Recommendation to work from home) (AS 2020 4159). Amended by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
+[^24]: Inserted by No I of the O of 11 Dec. 2020 (Restrictions on Events and Opening Hours of Restaurants and other publicly accessible Businesses and Establishments) (AS 2020 5377). Repealed by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), with effect from 18. Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
 [^25]: Inserted by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
-[^26]: Amended by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
-[^27]: Inserted by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
-[^28]: The correction of 21 Jan. 2021 relates to the French and Italian texts only (AS 2021 26).
-[^29]: Inserted by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
+[^26]: Inserted by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^27]: Amended by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
+[^28]: Inserted by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
+[^29]: The correction of 21 Jan. 2021 relates to the French and Italian texts only (AS 2021 26).
 [^30]: Inserted by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
-[^31]: Amended by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
-[^32]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
-[^33]: Amended by No I of the O of 11 Dec. 2020 (Restrictions on Events and Opening Hours of Restaurants and other publicly accessible Businesses and Establishments), in force from 12 Dec. 2020 to 28 Feb. 2021 (AS 2020 5377, 2021 6).
-[^34]: Amended by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
-[^35]: Inserted by No I of the O of 2 Sept. 2020 (Large-Scale Events) (AS 2020 3679). Repealed by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), with effect from 29 Oct 2020 (AS 2020 4503).
-[^36]: Inserted by No I of the O of 2 Sept. 2020 (Large-Scale Events) (AS 2020 3679). Amended by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
-[^37]: SR 192.12
-[^38]: Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 2 Nov. 2020 (AS 2020 4503).
-[^39]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
-[^40]: Inserted by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
-[^41]: Amended by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
-[^42]: Inserted by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
-[^43]: Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
-[^44]: Amended by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
+[^31]: Inserted by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
+[^32]: Amended by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
+[^33]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^34]: Amended by No I of the O of 11 Dec. 2020 (Restrictions on Events and Opening Hours of Restaurants and other publicly accessible Businesses and Establishments), in force from 12 Dec. 2020 to 28 Feb. 2021 (AS 2020 5377, 2021 6).
+[^35]: Amended by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
+[^36]: Inserted by No I of the O of 2 Sept. 2020 (Large-Scale Events) (AS 2020 3679). Repealed by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), with effect from 29 Oct 2020 (AS 2020 4503).
+[^37]: Inserted by No I of the O of 2 Sept. 2020 (Large-Scale Events) (AS 2020 3679). Amended by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
+[^38]: SR 192.12
+[^39]: Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 2 Nov. 2020 (AS 2020 4503).
+[^40]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^41]: Inserted by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^42]: Amended by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
+[^43]: Inserted by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
+[^44]: Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
 [^45]: Amended by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
 [^46]: Amended by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
-[^47]: Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
-[^48]: Repealed by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), with effect from 22 Dec. 2020 to 28 Feb. 2021 (AS 2020 5813, 2021 6).
-[^49]: Amended by No I of the O of 11 Dec. 2020 (Restrictions on Events and Opening Hours of Restaurants and other publicly accessible Businesses and Establishments), in force from 12 Dec. 2020 to 28 Feb. 2021 (AS 2020 5377, 2021 6).
+[^47]: Amended by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), in force from 22 Dec. 2020 until 28 Feb. 2021 (AS 2020 5813, 2021 6).
+[^48]: Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
+[^49]: Repealed by No I of the O of 18 Dec. 2020 (Tightening of Measures in December), with effect from 22 Dec. 2020 to 28 Feb. 2021 (AS 2020 5813, 2021 6).
 [^50]: Amended by No I of the O of 11 Dec. 2020 (Restrictions on Events and Opening Hours of Restaurants and other publicly accessible Businesses and Establishments), in force from 12 Dec. 2020 to 28 Feb. 2021 (AS 2020 5377, 2021 6).
-[^51]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^51]: Amended by No I of the O of 11 Dec. 2020 (Restrictions on Events and Opening Hours of Restaurants and other publicly accessible Businesses and Establishments), in force from 12 Dec. 2020 to 28 Feb. 2021 (AS 2020 5377, 2021 6).
 [^52]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
 [^53]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
-[^54]: Inserted by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
-[^55]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
-[^56]: Inserted by No I of the O of 11 Dec. 2020 (Restrictions on Events and Opening Hours of Restaurants and other publicly accessible Businesses and Establishments) (AS 2020 5377). Repealed by No 1 of the O of 6 Jan. 2021, with effect from 9 Jan. 2021 (Repeal of relaxation of requirements by the cantons under certain circumstances) (AS 2021 2).
-[^57]: Amended by No I of the O of 18 Dec. 2020 (Tightening of Measures in December) (AS 2020 5813). Repealed by No 1 of the O of 6 Jan. 2021, with effect from 9 Jan. 2021 (Repeal of relaxation of requirements by the cantons under certain circumstances) (AS 2021 2).
-[^58]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
-[^59]: Inserted by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
-[^60]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
-[^61]: Inserted by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
-[^62]: Amended by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
-[^63]: Repealed by No I of the O of 13. Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
-[^64]: Amended by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
-[^65]: Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
-[^66]: Amended by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
-[^67]: Inserted by No I of the O of 18 Oct. 2020 (Mandatory masks; Recommendation to work from home) (AS 2020 4159). Amended by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
-[^68]: SR 818.101.24
-[^69]: Inserted by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
-[^70]: SR 822.11
-[^71]: SR 832.20
-[^72]: Amended by No I of the O of 27 Jan. 2021 (Additional Criminal Provisions and Introduction of the Fixed Penalty Procedure), in force from 1 Feb. 2021 to 31 Dec. 2021, let. h until 28 Feb. 2021 (AS 2021 52).
-[^73]: The amendments may be consulted under AS 2020 2213.
-[^74]: Inserted by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
-[^75]: Repealed by No I of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-Scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
-[^76]: Inserted by No I of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-Scale Events) (AS 2020 3547). Repealed by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), with effect from 29 Oct 2020 (AS 2020 4503).
-[^77]: Inserted by No I of the O of 2 Sept. 2020 (Large-Scale Events) (AS 2020 3679). Repealed by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), with effect from 29 Oct 2020 (AS 2020 4503).
+[^54]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^55]: Inserted by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^56]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^57]: Inserted by No I of the O of 11 Dec. 2020 (Restrictions on Events and Opening Hours of Restaurants and other publicly accessible Businesses and Establishments) (AS 2020 5377). Repealed by No 1 of the O of 6 Jan. 2021, with effect from 9 Jan. 2021 (Repeal of relaxation of requirements by the cantons under certain circumstances) (AS 2021 2).
+[^58]: Amended by No I of the O of 18 Dec. 2020 (Tightening of Measures in December) (AS 2020 5813). Repealed by No 1 of the O of 6 Jan. 2021, with effect from 9 Jan. 2021 (Repeal of relaxation of requirements by the cantons under certain circumstances) (AS 2021 2).
+[^59]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^60]: Inserted by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^61]: Amended by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^62]: Inserted by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^63]: Amended by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
+[^64]: Repealed by No I of the O of 13. Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
+[^65]: Amended by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
+[^66]: Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
+[^67]: Amended by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
+[^68]: Inserted by No I of the O of 18 Oct. 2020 (Mandatory masks; Recommendation to work from home) (AS 2020 4159). Amended by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
+[^69]: SR 818.101.24
+[^70]: Inserted by No I of the O of 13 Jan. 2021 (Further Tightening of Measures), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 7).
+[^71]: SR 822.11
+[^72]: SR 832.20
+[^73]: Amended by No I of the O of 27 Jan. 2021 (Additional Criminal Provisions and Introduction of the Fixed Penalty Procedure), in force from 1 Feb. 2021 to 31 Dec. 2021, let. h until 28 Feb. 2021 (AS 2021 52).
+[^74]: The amendments may be consulted under AS 2020 2213.
+[^75]: Inserted by No I of the O of 4 Dec. 2020 (Special Arrangements for Public Holidays and Winter Sports Centres), in force since 9 Dec. 2020 (AS 2020 5189).
+[^76]: Repealed by No I of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-Scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
+[^77]: Inserted by No I of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-Scale Events) (AS 2020 3547). Repealed by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), with effect from 29 Oct 2020 (AS 2020 4503).
+[^78]: Inserted by No I of the O of 2 Sept. 2020 (Large-Scale Events) (AS 2020 3679). Repealed by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees), with effect from 29 Oct 2020 (AS 2020 4503).
