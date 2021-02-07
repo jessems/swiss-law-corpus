@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Ordonnance du 20 mars 2020 sur les mesures en cas de pertes de gain en lien avec le coronavirus (COVID-19) (Ordonnance sur les pertes de gain COVID-19)"
 lang: "fr"
-version: "2021-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210120/fr/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210120-fr-xml-1.xml"
+version: "2021-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210208/fr/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210208-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les mesures en cas de pertes de gain <br>en lien avec le coro
 
 (Ordonnance sur les pertes de gain COVID-19)
 
-du 20 mars 2020 (Etat le 20 janvier 2021)
+du 20 mars 2020 (Etat le 8 février 2021)
 
 Le Conseil fédéral suisse,
 
@@ -61,7 +61,7 @@ Les personnes visées à l’al. 1 ont droit à l’allocation pour autant qu’
 
 <sup>2</sup> Les parents qui doivent interrompre leur activité lucrative pour assurer la garde de leur enfant pendant les vacances scolaires n’ont droit à l’allocation qu’en cas de fermeture de l’institution prévue pour assurer cette garde ou de mise en quarantaine de la personne prévue pour assurer cette garde.[^11]
 
-<sup>2bis</sup> Une quarantaine au sens de l’art. 2 de l’ordonnance du 2 juillet 2020 COVID-19 mesures dans le domaine du transport international de voyageurs[^12] ne donne pas droit à l’allocation.[^13]
+<sup>2bis</sup> Les pertes de gain dues à une quarantaine-voyage au sens de l’art. 7 de l’ordonnance COVID-19 du 27 janvier 2021 mesures dans le domaine du transport international de voyageurs[^12] ne donnent pas droit à l’allocation.[^13]
 
 <sup>3</sup>
 
@@ -98,15 +98,15 @@ Les personnes qui exercent une activité lucrative indépendante au sens de l’
 
 <sup>1</sup> Pour un ayant droit au sens de l’art. 2, al. 1<sup>bis</sup>, let. a, ch. 1, le droit à l’allocation prend effet le quatrième jour suivant la fermeture ordonnée de l’institution ou la mesure de quarantaine ordonnée au tiers prévu pour assurer la garde de l’enfant.
 
-<sup>2</sup> Pour un ayant droit au sens de l’art. 2, al. 1<sup>bis</sup>, let. a, ch. 2, le droit à l’allocation prend effet dès le début de la mesure de quarantaine ordonnée à la personne exerçant une activité lucrative ou à l’enfant. Dix indemnités journalières au plus sont versées par mesure de quarantaine.
+<sup>2</sup> Pour un ayant droit au sens de l’art. 2, al. 1<sup>bis</sup>, let. a, ch. 2, le droit à l’allocation prend effet dès le début de la mesure de quarantaine-contact ordonnée à la personne exerçant une activité lucrative ou à l’enfant. Sept indemnités journalières au plus sont versées par mesure de quarantaine.[^27]
 
-<sup>3</sup> Pour un ayant droit au sens de l’art. 2, al. 3 ou 3<sup>bis</sup>, le droit à l’allocation prend effet dès le début des mesures ordonnées par l’autorité.[^27]
+<sup>3</sup> Pour un ayant droit au sens de l’art. 2, al. 3 ou 3<sup>bis</sup>, le droit à l’allocation prend effet dès le début des mesures ordonnées par l’autorité.[^28]
 
-<sup>4</sup> Pour un ayant droit au sens de l’art. 2, al. 1<sup>bis</sup>, let. a, ch. 1, ou de l’art. 2, al. 3 ou 3<sup>bis</sup>, le droit à l’allocation prend fin lorsque les mesures ordonnées sont levées.[^28]
+<sup>4</sup> Pour un ayant droit au sens de l’art. 2, al. 1<sup>bis</sup>, let. a, ch. 1, ou de l’art. 2, al. 3 ou 3<sup>bis</sup>, le droit à l’allocation prend fin lorsque les mesures ordonnées sont levées.[^29]
 
-<sup>5</sup> Pour un ayant droit au sens de l’art. 2, al. 3<sup>quater</sup>, le droit à l’allocation prend effet dès le moment où il n’est pas possible de l’occuper conformément à l’art. 27*a*, al. 1 à 4, de l’ordonnance 3 COVID-19 du 19 juin 2020[^29], ou dès lors qu’il refuse d’accomplir la tâche qui lui a été attribuée conformément à l’art. 27*a*, al. 6, de l’ordonnance 3 COVID-19. Le droit à l’allocation prend fin dès la reprise du travail ou dès l’abrogation de l’art. 27*a* de l’ordonnance 3 COVID-19.[^30]
+<sup>5</sup> Pour un ayant droit au sens de l’art. 2, al. 3<sup>quater</sup>, le droit à l’allocation prend effet dès le moment où il n’est pas possible de l’occuper conformément à l’art. 27*a*, al. 1 à 4, de l’ordonnance 3 COVID-19 du 19 juin 2020[^30], ou dès lors qu’il refuse d’accomplir la tâche qui lui a été attribuée conformément à l’art. 27*a*, al. 6, de l’ordonnance 3 COVID-19. Le droit à l’allocation prend fin dès la reprise du travail ou dès l’abrogation de l’art. 27*a* de l’ordonnance 3 COVID-19.[^31]
 
-<sup>6</sup> Pour un ayant droit au sens de l’art. 2, al. 3<sup>quinquies</sup>, le droit à l’allocation prend effet à compter de l’interruption de l’activité professionnelle et prend fin avec la reprise de cette activité.[^31]
+<sup>6</sup> Pour un ayant droit au sens de l’art. 2, al. 3<sup>quinquies</sup>, le droit à l’allocation prend effet à compter de l’interruption de l’activité professionnelle et prend fin avec la reprise de cette activité.[^32]
 
 ###### Art. 4 Forme de l’allocation et nombre d’indemnités journalières
 
@@ -118,25 +118,25 @@ Les personnes qui exercent une activité lucrative indépendante au sens de l’
 
 <sup>1</sup> L’indemnité journalière est égale à 80 % du revenu moyen de l’activité lucrative obtenu avant le début du droit à l’allocation.
 
-<sup>2</sup> Pour déterminer le montant du revenu, l’art. 11, al. 1, de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^32] s’applique par analogie.[^33]
+<sup>2</sup> Pour déterminer le montant du revenu, l’art. 11, al. 1, de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^33] s’applique par analogie.[^34]
 
-<sup>2bis</sup> Pour les ayants droit exerçant une activité lucrative indépendante au sens de l’art. 2, al. 1<sup>bis</sup>, let. b, ch. 2, al. 3 ou 3<sup>bis</sup>, qui ont déjà perçu une allocation en vertu de la version de la présente ordonnance qui était en vigueur jusqu’au 16 septembre 2020, la base de calcul reste la même. [^34]
+<sup>2bis</sup> Pour les ayants droit exerçant une activité lucrative indépendante au sens de l’art. 2, al. 1<sup>bis</sup>, let. b, ch. 2, al. 3 ou 3<sup>bis</sup>, qui ont déjà perçu une allocation en vertu de la version de la présente ordonnance qui était en vigueur jusqu’au 16 septembre 2020, la base de calcul reste la même. [^35]
 
-<sup>2ter</sup> Pour les ayants droit exerçant une activité lucrative indépendante au sens de l’art. 2, al. 1<sup>bis</sup>, let. b, ch. 2, al. 3, 3<sup>bis</sup> ou 3<sup>quinquies</sup>, le revenu soumis aux cotisations AVS en 2019 est déterminant pour le calcul de l’allocation. Une fois le montant de l’allocation fixé, un nouveau calcul se fondant sur une base de calcul plus récente est exclu.[^35]
+<sup>2ter</sup> Pour les ayants droit exerçant une activité lucrative indépendante au sens de l’art. 2, al. 1<sup>bis</sup>, let. b, ch. 2, al. 3, 3<sup>bis</sup> ou 3<sup>quinquies</sup>, le revenu soumis aux cotisations AVS en 2019 est déterminant pour le calcul de l’allocation. Une fois le montant de l’allocation fixé, un nouveau calcul se fondant sur une base de calcul plus récente est exclu.[^36]
 
-<sup>2quater</sup> Pour les salariés au sens de l’art. 10 LPGA[^36], la perte de salaire engendrée par les mesures de lutte contre l’épidémie de COVID-19 ordonnées par une autorité est déterminante pour le calcul de l’allocation. L’indemnité journalière correspond à 80 % de cette perte de salaire.[^37]
+<sup>2quater</sup> Pour les salariés au sens de l’art. 10 LPGA[^37], la perte de salaire engendrée par les mesures de lutte contre l’épidémie de COVID-19 ordonnées par une autorité est déterminante pour le calcul de l’allocation. L’indemnité journalière correspond à 80 % de cette perte de salaire.[^38]
 
-<sup>2quinquies</sup> En dérogation à l’al. 2<sup>quater</sup>, le revenu soumis aux cotisations AVS est déterminant pour le calcul de l’allocation des ayants droit visés à l’art. 2, al. 3<sup>quater</sup>.[^38]
+<sup>2quinquies</sup> En dérogation à l’al. 2<sup>quater</sup>, le revenu soumis aux cotisations AVS est déterminant pour le calcul de l’allocation des ayants droit visés à l’art. 2, al. 3<sup>quater</sup>.[^39]
 
 <sup>3</sup> Le montant maximal de l’allocation s’élève à 196 francs par jour.
 
-<sup>4</sup> ...[^39]
+<sup>4</sup> ...[^40]
 
-###### Art. 6[^40] Extinction du droit
+###### Art. 6[^41] Extinction du droit
 
-En dérogation à l’art. 24, al. 1, LPGA[^41], le droit à l’allocation s’éteint au 30 juin 2021.
+En dérogation à l’art. 24, al. 1, LPGA[^42], le droit à l’allocation s’éteint au 30 juin 2021.
 
-###### Art. 7[^42] Exercice du droit à l’allocation
+###### Art. 7[^43] Exercice du droit à l’allocation
 
 <sup>1</sup> Il incombe aux ayants droit de faire valoir leur droit à l’allocation.
 
@@ -145,7 +145,7 @@ En dérogation à l’art. 24, al. 1, LPGA[^41], le droit à l’allocation s’
 Les personnes visées à l’art. 2, al. 3<sup>bis</sup>, font valoir leur droit à l’allocation de la manière suivante:
 
 - a. elles indiquent, pour chaque mois pour lequel elles font valoir leur droit à l’allocation, le chiffre d’affaires qu’elles ont réalisé ainsi que le chiffre d’affaires mensuel moyen de la période de référence définie à l’art. 2, al. 3<sup>ter</sup>;
-- b. elles expliquent quelles mesures de lutte contre l’épidémie de COVID-19 ordonnées par une autorité sont à l’origine de la baisse du chiffre d’affaires.[^43]
+- b. elles expliquent quelles mesures de lutte contre l’épidémie de COVID-19 ordonnées par une autorité sont à l’origine de la baisse du chiffre d’affaires.[^44]
 
 <sup>2</sup> Si l’employeur continue de verser le salaire, il peut faire valoir le droit à l’allocation.
 
@@ -159,13 +159,13 @@ Les personnes visées à l’art. 2, al. 3<sup>bis</sup>, font valoir leur droit
 
 <sup>4</sup> Si les deux parents ont droit à une allocation, une seule caisse de compensation est compétente pour les deux.
 
-<sup>5</sup> L’allocation est fixée selon la procédure simplifiée visée à l’art. 51 LPGA[^44]. En dérogation à l’art. 49, al. 1, LPGA, cette procédure s’applique aussi en cas de prestations importantes.
+<sup>5</sup> L’allocation est fixée selon la procédure simplifiée visée à l’art. 51 LPGA[^45]. En dérogation à l’art. 49, al. 1, LPGA, cette procédure s’applique aussi en cas de prestations importantes.
 
-###### Art. 8a[^45] Réexamen périodique
+###### Art. 8a[^46] Réexamen périodique
 
 <sup>1</sup> Les conditions d’octroi sont réexaminées à intervalles réguliers.
 
-<sup>2</sup> À cette fin, les caisses de compensation AVS peuvent procéder à des vérifications aléatoires qu’elles effectuent elles-mêmes ou qu’elles confient à des experts externes.[^46]
+<sup>2</sup> À cette fin, les caisses de compensation AVS peuvent procéder à des vérifications aléatoires qu’elles effectuent elles-mêmes ou qu’elles confient à des experts externes.[^47]
 
 ###### Art. 9 Cotisations aux assurances sociales
 
@@ -184,23 +184,23 @@ Sont payées sur l’allocation des cotisations:
 
 <sup>1</sup> La mise en œuvre de l’allocation est effectuée par les caisses de compensation AVS.
 
-<sup>2</sup> L’allocation, les frais de mise en œuvre par les caisses de compensation ainsi que les réexamens périodiques et les vérifications aléatoires sont financés par la Confédération.[^47]
+<sup>2</sup> L’allocation, les frais de mise en œuvre par les caisses de compensation ainsi que les réexamens périodiques et les vérifications aléatoires sont financés par la Confédération.[^48]
 
-###### Art. 10a[^48] Surveillance et contrôle
+###### Art. 10a[^49] Surveillance et contrôle
 
 <sup>1</sup> L’Office fédéral des assurances sociales (OFAS) surveille l’exécution de la présente ordonnance. Les caisses de compensation AVS et leurs mandataires doivent fournir à l’OFAS et aux autres autorités de surveillance les renseignements nécessaires à l’exécution de leur tâche de surveillance.
 
 <sup>2</sup> Le Contrôle fédéral des finances collabore avec l’OFAS pour déterminer les risques et éviter des versements indus de prestations. Il peut procéder à des contrôles spécifiques auprès des caisses de compensation AVS et accéder pour ce faire aux données nécessaires relatives aux allocations COVID-19.
 
-###### Art. 10b[^49] Analyses statistiques
+###### Art. 10b[^50] Analyses statistiques
 
 <sup>1</sup> Les caisses de compensation AVS mettent à la disposition de la Centrale de compensation (CdC), à des fins d’analyses statistiques, les données relatives à l’allocation pour perte de gain COVID-19.
 
 <sup>2</sup> À cette fin, la CdC transmet les données à l’Office fédéral des assurances sociales.
 
-###### Art. 10c[^50] Dispositions transitoires de la modification du 4 novembre 2020
+###### Art. 10c[^51] Dispositions transitoires de la modification du 4 novembre 2020
 
-<sup>1</sup> En dérogation à l’art. 24, al. 1, LPGA[^51], le droit aux allocations dues en vertu de l’art. 2, al. 1<sup>bis</sup>, let. a, ch. 1 ou 2, de la version de la présente ordonnance qui était en vigueur jusqu’au 16 septembre 2020 s’éteint au 30 juin 2021.
+<sup>1</sup> En dérogation à l’art. 24, al. 1, LPGA[^52], le droit aux allocations dues en vertu de l’art. 2, al. 1<sup>bis</sup>, let. a, ch. 1 ou 2, de la version de la présente ordonnance qui était en vigueur jusqu’au 16 septembre 2020 s’éteint au 30 juin 2021.
 
 <sup>2</sup> En dérogation à l’art. 24, al. 1, LPGA, le droit aux autres allocations dues en vertu de la version de la présente ordonnance qui était en vigueur jusqu’au 16 septembre 2020 est éteint. Les personnes qui, à l’entrée en vigueur de la modification du 4 novembre 2020, avaient droit à de telles allocations et qui font valoir un droit à des allocations en vertu de la version de la présente ordonnance en vigueur à partir du 17 septembre 2020 doivent déposer une nouvelle demande.
 
@@ -208,13 +208,13 @@ Sont payées sur l’allocation des cotisations:
 
 <sup>1</sup> La présente ordonnance entre en vigueur avec effet rétroactif au 17 mars 2020.
 
-<sup>2</sup> ...[^52]
+<sup>2</sup> ...[^53]
 
-<sup>3</sup> ...[^53]
+<sup>3</sup> ...[^54]
 
-<sup>4</sup> ...[^54]
+<sup>4</sup> ...[^55]
 
-<sup>5</sup> Elle a effet jusqu’au 30 juin 2021.[^55]
+<sup>5</sup> Elle a effet jusqu’au 30 juin 2021.[^56]
 
 [^1]: RS 818.102
 [^2]: Nouvelle teneur selon le ch. I 7 de l’O du 7 oct. 2020 inscrivant les ordonnances COVID-19 dans le cadre légal de la loi COVID-19, en vigueur depuis le 8 oct. 2020 (RO 2020 3971).
@@ -228,7 +228,7 @@ Sont payées sur l’allocation des cotisations:
 [^10]: Introduit par le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020 (RO 2020 1257).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 3705).
 [^12]: RS 818.101.27
-[^13]: Introduit par l’art. 6 ch. 2 de l’O COVID-19 mesures dans le domaine du transport international de voyageurs du 2 juil. 2020, en vigueur depuis le 6 juil. 2020 (RO 2020 2737).
+[^13]: Introduit par l’art. 6 ch. 2 de l’O COVID-19 mesures dans le domaine du transport international de voyageurs du 2 juil. 2020 (RO 2020 2737). Nouvelle teneur selon l’annexe 2 ch.3 de l’O COVID-19 mesures dans le domaine du transport international de voyageurs du 27 janv. 2021, en vigueur depuis le 8 fév. 2021 (RO 2021 61).
 [^14]: RS 837.0
 [^15]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^16]: Introduit par le ch. I de l’O du 16 avr. 2020 (RO 2020 1257). Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
@@ -242,32 +242,33 @@ Sont payées sur l’allocation des cotisations:
 [^24]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^25]: Abrogé par le ch. I de l’O du 11 sept. 2020, avec effet au 17 sept. 2020 (RO 2020 3705).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 3705).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^27]: Nouvelle teneur selon le ch. II de l’O du 27 janv. 2021 (Quarantaine-contact et isolement), en vigueur depuis le 8 fév. 2021 (RO 2021 60).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^29]: RS 818.101.24
-[^30]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^30]: RS 818.101.24
 [^31]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
-[^32]: RS 834.1
-[^33]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 3705).
-[^34]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^35]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Nouvelle teneur selon le l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
-[^36]: RS 830.1
-[^37]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^38]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
-[^39]: Abrogé par le ch. I de l’O du 11 sept. 2020, avec effet au 17 sept. 2020 (RO 2020 3705).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^41]: RS 830.1
-[^42]: Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020 (RO 2020 1257).
-[^43]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^44]: RS 830.1
-[^45]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 3705).
-[^46]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^48]: Introduit par le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020 (RO 2020 1257).
-[^49]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^50]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^51]: RS 830.1
-[^52]: Abrogé par le ch. I de l’O du 4 nov. 2020, avec effet au 17 sept. 2020 (RO 2020 4571).
-[^53]: Introduit par le ch. I de l’O du 16 avr. 2020 (RO 2020 1257). Abrogé par le ch. I de l’O du 22 avr. 2020, avec effet au 23 avr. 2020 (RO 2020 1335).
-[^54]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Abrogé par le ch. I de l’O du 4 nov. 2020, avec effet au 17 sept. 2020 (RO 2020 4571).
-[^55]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^32]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
+[^33]: RS 834.1
+[^34]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 3705).
+[^35]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^36]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Nouvelle teneur selon le l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
+[^37]: RS 830.1
+[^38]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^39]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
+[^40]: Abrogé par le ch. I de l’O du 11 sept. 2020, avec effet au 17 sept. 2020 (RO 2020 3705).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^42]: RS 830.1
+[^43]: Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020 (RO 2020 1257).
+[^44]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^45]: RS 830.1
+[^46]: Introduit par le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 3705).
+[^47]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^49]: Introduit par le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020 (RO 2020 1257).
+[^50]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^51]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^52]: RS 830.1
+[^53]: Abrogé par le ch. I de l’O du 4 nov. 2020, avec effet au 17 sept. 2020 (RO 2020 4571).
+[^54]: Introduit par le ch. I de l’O du 16 avr. 2020 (RO 2020 1257). Abrogé par le ch. I de l’O du 22 avr. 2020, avec effet au 23 avr. 2020 (RO 2020 1335).
+[^55]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Abrogé par le ch. I de l’O du 4 nov. 2020, avec effet au 17 sept. 2020 (RO 2020 4571).
+[^56]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
