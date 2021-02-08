@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordinanza del 13 novembre 1962 sulle norme della circolazione stradale (ONC)"
 short: "ONC"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20210101-it-xml-1.xml"
+version: "2021-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20210209/it/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20210209-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sulle norme della circolazione stradale
 
-(ONC)**[^1]**
+(ONC)[^1]
 
-del 13 novembre 1962 (Stato 1° gennaio 2021)
+del 13 novembre 1962 (Stato 9 febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1743,7 +1743,7 @@ Allegato II
 [^139]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
 [^140]: Nuovo testo giusta il n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
 [^141]: Introdotto dal n. I dell’O del 22 dic. 1976 (RU 1976 2810). Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^142]: Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
+[^142]: Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139). La correzione del 9 feb. 2021 concerne soltanto il testo francese (RU 2021 76).
 [^143]: Per. 2 introdotto dal n. I dell’O del 25 gen. 1989, in vigore dal 1° mag. 1989 (RU 1989 410).
 [^144]: Abrogato dal n. I dell’O del 24 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2451).
 [^145]: Nuovo testo giusta il n. I dell’O del 14 nov. 1979, in vigore dal 1° gen. 1980 (RU 1979 1583).

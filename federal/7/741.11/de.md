@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Verkehrsregelnverordnung vom 13. November 1962 (VRV)"
 short: "VRV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20210101-de-xml-1.xml"
+version: "2021-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20210209/de/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20210209-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verkehrsregelnverordnung
 
 (VRV)**[^1]**
 
-vom 13. November 1962 (Stand am 1. Januar 2021)
+vom 13. November 1962 (Stand am 9. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -1734,7 +1734,7 @@ Anhang II
 [^137]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2139).
 [^138]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2139).
 [^139]: Eingefügt durch Ziff. I der V vom 22. Dez. 1976 (AS 1976 2810). Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2451).
-[^140]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2139).
+[^140]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2139). Die Berichtigung vom 9. Febr. 2021 betrifft nur den französischen Text (AS 2021 76).
 [^141]: Zweiter Satz eingefügt durch Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989 (AS 1989 410).
 [^142]: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2451).
 [^143]: Fassung gemäss Ziff. I der V vom 14. Nov. 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1583).

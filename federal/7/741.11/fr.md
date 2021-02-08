@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordonnance du 13 novembre 1962 sur les règles de la circulation routière (OCR)"
 short: "OCR"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20210101-fr-xml-1.xml"
+version: "2021-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20210209/fr/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20210209-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les règles de la circulation routière
 
 (OCR)**[^1]**
 
-du 13 novembre 1962 (Etat le 1<sup>er</sup> janvier 2021)
+du 13 novembre 1962 (Etat le 9 février 2021)
 
 Le Conseil fédéral suisse,
 
@@ -631,7 +631,7 @@ Il est interdit de dépasser des véhicules par la droite en déboîtant puis en
 
 <sup>6</sup> Sur les autoroutes ayant au moins trois voies dans le même sens, la voie extérieure de gauche ne peut être utilisée que par les véhicules avec lesquels il est permis de rouler à plus de 100 km/h.[^146]
 
-<sup>7</sup> Si, sur des autoroutes ou semi-autoroutes ayant au moins deux voies par sens de circulation, les véhicules circulent au pas ou sont à l’arrêt, ces véhicules doivent laisser un couloir libre pour le passage des véhicules du service du feu, du service de santé, de la police ou de la douane entre la voie la plus à gauche et la voie située juste à sa droite.[^147]
+<sup>7</sup> Si, sur des autoroutes ou semi-autoroutes ayant au moins deux voies par sens de circulation, les véhicules circulent au pas ou sont à l’arrêt, ces véhicules doivent laisser un couloir libre pour le passage des véhicules du service du feu, du service de santé, de la police ou de la douane et des véhicules auxiliaires entre la voie la plus à gauche et la voie située juste à sa droite.[^147]
 
 ###### Art. 37 Chaussées à sens unique (art. 57, al. 1, LCR)
 
@@ -1010,7 +1010,6 @@ Un cycliste âgé de plus de seize ans peut transporter:
 | d. autocars ayant plus de deux essieux | 15,00 |
 | e. véhicules articulés | 16,50 |
 | f. trains routiers | 18,75 |
-| [tab] |  |
 | g. bus à plate-forme pivotante | 18,75.[^234] |
 
 <sup>2</sup> La longueur des bus à plate-forme pivotante et des autres autocars, y compris les accessoires amovibles, tels que les coffres à skis, ne doit pas dépasser la longueur maximale prescrite à l’al. 1.[^235]
@@ -1733,7 +1732,7 @@ Annexe II
 [^144]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2139).
 [^145]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2139).
 [^146]: Introduit par le ch. I de l’O du 22 déc. 1976 (RO 1976 2810 Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2451).
-[^147]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2139).
+[^147]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 2139). Erratum du 9 fév. 2021 (RO 2021 76).
 [^148]: 2e phrase introduite par le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989 (RO 1989 410).
 [^149]: Abrogé par le ch. I de l’O du 24 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2451).
 [^150]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1583).
