@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Protocole additionnel du 20 février 2008 à la Convention relative au contrat de transport international de marchandises par route (CMR) concernant la lettre de voiture électronique"
 lang: "fr"
-version: "2020-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20200702/fr/xml/fedlex-data-admin-ch-eli-cc-2011-280-20200702-fr-xml-1.xml"
+version: "2021-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20210209/fr/xml/fedlex-data-admin-ch-eli-cc-2011-280-20210209-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument d’adhésion déposé par la Suisse le 26 janvier 2009
 
 Entré en vigueur pour la Suisse le 5 juin 2011
 
-(Etat le 2 juillet 2020)
+(Etat le 9 février 2021)
 
 Les Parties au présent Protocole,
 
@@ -189,7 +189,7 @@ Fait à Genève, le vingt février deux mille huit, en un seul exemplaire, en la
 
 (Suivent les signatures)
 
-Champ d’application le 2 juillet 2020
+Champ d’application le 9 février 2021
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -206,6 +206,8 @@ Champ d’application le 2 juillet 2020
 | Luxembourg | 26 décembre | 2017 A | 26 mars | 2018 |
 | Moldova | 14 mars | 2018 A | 12 juin | 2018 |
 | Norvège | 11 juin | 2020 | 9 septembre | 2020 |
+| Oman<sup>*</sup> | 23 septembre | 2020 A | 22 décembre | 2020 |
+| Ouzbékistan | 16 octobre | 2020 A | 14 janvier | 2021 |
 | Pays-Bas <sup>b</sup> | 7 janvier | 2009 | 5 juin | 2011 |
 | Pologne | 13 juin | 2019 A | 11 septembre | 2019 |
 | Portugal | 26 septembre | 2019 A | 25 décembre | 2019 |
@@ -219,6 +221,7 @@ Champ d’application le 2 juillet 2020
 | Suisse | 26 janvier | 2009 | 5 juin | 2011 |
 | Tadjikistan | 9 juillet | 2019 A | 7 octobre | 2019 |
 | Turquie<sup>*</sup> | 31 janvier | 2018 A | 1<sup>er</sup> mai | 2018 |
+| Ukraine<sup>*</sup> | 10 juillet | 2020 A | 8 octobre | 2020 |
 | <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole ne s’applique pas aux îles Féroé et au Groenland.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RS 0.741.611
