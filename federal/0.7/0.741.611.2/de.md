@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Zusatzprotokoll vom 20. Februar 2008 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR) betreffend den elektronischen Frachtbrief"
 lang: "de"
-version: "2020-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20200702/de/xml/fedlex-data-admin-ch-eli-cc-2011-280-20200702-de-xml-1.xml"
+version: "2021-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20210209/de/xml/fedlex-data-admin-ch-eli-cc-2011-280-20210209-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 2009
 
 In Kraft getreten für die Schweiz am 5. Juni 2011
 
-(Stand am 2. Juli 2020)
+(Stand am 9. Februar 2021)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -189,7 +189,7 @@ Geschehen zu Genf am 20. Februar 2008, in einer Originalausfertigung in englisch
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 2. Juli 2020
+Geltungsbereich am 9. Februar 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -206,6 +206,7 @@ Geltungsbereich am 2. Juli 2020
 | Moldau | 14. März | 2018 B | 12. Juni | 2018 |
 | Niederlande <sup>b</sup> | 7. Januar | 2009 | 5. Juni | 2011 |
 | Norwegen | 11. Juni | 2020 | 9. September | 2020 |
+| Oman<sup>*</sup> | 23. September | 2020 B | 22. Dezember | 2020 |
 | Polen | 13. Juni | 2019 B | 11. September | 2019 |
 | Portugal | 26. September | 2019 B | 25. Dezember | 2019 |
 | Rumänien | 14. März | 2019 B | 12. Juni | 2019 |
@@ -218,6 +219,8 @@ Geltungsbereich am 2. Juli 2020
 | Tadschikistan | 9. Juli | 2019 B | 7. Oktober | 2019 |
 | Tschechische Republik | 14. April | 2011 B | 13. Juli | 2011 |
 | Türkei<sup>*</sup> | 31. Januar | 2018 B | 1. Mai | 2018 |
+| Ukraine<sup>*</sup> | 10. Juli | 2020 B | 8. Oktober | 2020 |
+| Usbekistan | 16. Oktober | 2020 B | 14. Januar | 2021 |
 | Vereinigtes Königreich | 20. Dezember | 2019 B | 19. März | 2020 |
 | * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Protokoll gilt nicht für die Färöer und Grönland. |  |  |  |  |

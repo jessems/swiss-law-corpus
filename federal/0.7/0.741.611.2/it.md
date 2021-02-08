@@ -4,8 +4,8 @@ sr: "0.741.611.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/280"
 title: "Protocollo addizionale del 20 febbraio 2008 della Convenzione concernente il contratto di trasporto internazionale di merci su strada (CMR), relativo alla lettera di vettura elettronica"
 lang: "it"
-version: "2020-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20200702/it/xml/fedlex-data-admin-ch-eli-cc-2011-280-20200702-it-xml-1.xml"
+version: "2021-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/280/20210209/it/xml/fedlex-data-admin-ch-eli-cc-2011-280-20210209-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Strumento di adesione depositato dalla Svizzera il 26 gennaio 2009
 
 Entrato in vigore per la Svizzera il 5 giugno 2011
 
-(Stato 2 luglio 2020)
+(Stato 9 febbraio 2021)
 
 Le Parti del presente Protocollo,
 
@@ -189,7 +189,7 @@ Fatto a Ginevra il venti febbraio duemilaotto, in un solo esemplare, nelle lingu
 
 (Seguono le firme)
 
-Campo d’applicazione il 2 luglio 2020
+Campo d’applicazione il 9 febbraio 2021
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -206,6 +206,7 @@ Campo d’applicazione il 2 luglio 2020
 | Lussemburgo | 26 dicembre | 2017 A | 26 marzo | 2018 |
 | Moldova | 14 marzo | 2018 A | 12 giugno | 2018 |
 | Norvegia | 11 giugno | 2020 | 9 settembre | 2020 |
+| Oman<sup>*</sup> | 23 settembre | 2020 A | 22 dicembre | 2020 |
 | Paesi Bassi <sup>b</sup> | 7 gennaio | 2009 | 5 giugno | 2011 |
 | Polonia | 13 giugno | 2019 A | 11 settembre | 2019 |
 | Portogallo | 26 settembre | 2019 A | 25 dicembre | 2019 |
@@ -219,7 +220,9 @@ Campo d’applicazione il 2 luglio 2020
 | Svizzera | 26 gennaio | 2009 | 5 giugno | 2011 |
 | Tagikistan | 9 luglio | 2019 A | 7 ottobre | 2019 |
 | Turchia<sup>*</sup> | 31 gennaio | 2018 A | 1° maggio | 2018 |
-| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| Ucraina<sup>*</sup> | 10 luglio | 2020 A | 8 ottobre | 2020 |
+| Uzbekistan | 16 ottobre | 2020 A | 14 gennaio | 2021 |
+| <sup>*</sup> Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Il Prot. non si applica alle Isole Faeröer e alla Groenlandia. |  |  |  |  |
 | <sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
