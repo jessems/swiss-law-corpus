@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-01-21"
-source: "https://www.lexfind.ch/tolv/194912/fr"
+version: "2021-02-10"
+source: "https://www.lexfind.ch/tolv/199155/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 21.01.2021)
+du 04.11.2020 (état au 10.02.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1 et 40, alinéas 1 et 2 de la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l’homme (loi sur
@@ -163,12 +163,13 @@ Initiatives et référendums dans les communes
 1
 Les articles 8a à 8c s'appliquent par analogie
 a
-b
 
 aux votations facultatives selon l'article 14 de la loi du 16 mars 1998 sur
 les communes (LCo)2) et aux initiatives selon les articles 15 à 19 LCo;
 aux conférences régionales, concernant les référendums populaires selon
 l'article 150 LCo et les initiatives populaires selon l'article 151 LCo.
+
+b
 
 2.3 Institutions de formation
 Art. 9
@@ -184,12 +185,13 @@ continue, la formation professionnelle et l’orientation professionnelle ainsi 
 la législation sur les écoles de musique.
 2
 
-a
+Cette obligation ne vaut pas pour
+
+a*
 b
 c
 
-Cette obligation ne vaut pas pour
-les élèves de l’école enfantine et du degré primaire;
+les élèves de l’école enfantine et de la 1 re à la 4e années du degré primaire (3H à 6H);
 les personnes pouvant attester qu’elles ne peuvent pas porter de masque
 facial pour des raisons particulières, notamment médicales, pour autant
 que d’autres mesures de protection appropriées soient prises;
@@ -200,28 +202,32 @@ que d’autres mesures de protection appropriées soient prises.
 Art. 11
 Enseignement du sport
 1
-L’enseignement du sport aux degrés secondaires I et II n'admet que des activités sans contact physique, pour autant que,
+L’enseignement du sport en 5e et 6e années du degré primaire (7H et 8H) ainsi qu’aux degrés secondaires I et II n'admet que des activités sans contact physique, pour autant que, *
 a
 
-b
 2)
 
 dans les espaces clos, les personnes concernées portent un masque facial et maintiennent la distance requise; elles peuvent se passer de
 masque dans les locaux spacieux s’ils permettent de respecter des règles
 de distanciation physique supplémentaires;
-en plein air, les personnes concernées portent un masque facial ou respectent la distance requise.
 RSB 170.11
 
 5
 
 815.123
 
+b
+
+en plein air, les personnes concernées portent un masque facial ou respectent la distance requise.
+
 Art. 12
 Enseignement dans les domaines artistique et culturel
 1
 Les répétitions s’inscrivant dans le cadre d’un enseignement artistique ou
-culturel aux degrés secondaires I et II ne peuvent avoir lieu que si les personnes concernées portent un masque facial et maintiennent la distance requise; elles peuvent se passer de masque dans les locaux spacieux si des
-règles de distanciation physique supplémentaires sont appliquées.
+culturel en 5e et 6e années du degré primaire (7H et 8H) ainsi qu’aux degrés
+secondaires I et II ne peuvent avoir lieu que si les personnes concernées
+portent un masque facial et maintiennent la distance requise; elles peuvent se
+passer de masque dans les locaux spacieux si des règles de distanciation physique supplémentaires sont appliquées. *
 
 2.4 … *
 Art. 13 *
@@ -474,6 +480,13 @@ domaines skiables. Si le plan de protection n’est pas respecté malgré averti
 
 Si le plan de protection n'est pas respecté, le Conseil-exécutif statue sur la révocation de l'autorisation sur proposition de la Direction de l'intérieur et de la
 justice (art. 5c, al. 5, lit. a ordonnance COVID-19 situation particulière).
+Art. 20d *
+
+Vaccination contre le COVID-19 par les pharmaciens et pharmaciennes
+1
+Les pharmaciens et pharmaciennes autorisés à administrer des vaccins sur la
+base de l'article 19, alinéa 2 de l'ordonnance du 24 octobre 2001 sur les activités professionnelles dans le secteur sanitaire (ordonnance sur la santé publique, OSP)1) sont habilités à et chargés de vacciner des personnes en bonne
+santé dès 16 ans contre le COVID-19 dans les pharmacies.
 
 3.2 Communes
 Art. 21
@@ -497,6 +510,15 @@ Les communes effectuent les contrôles sur une base volontaire, sauf disposition
 2
 
 Elles conviennent de leurs contrôles avec la Police cantonale et les autres autorités de contrôle.
+
+1)
+
+RSB 811.111
+
+11
+
+815.123
+
 Art. 23
 Contrôles
 1
@@ -510,11 +532,6 @@ Si les autorités communales constatent que des mesures de lutte contre l'épid�
 3
 
 Si les mesures ne sont pas mises en œuvre correctement en temps utile malgré le rappel à l'ordre de la commune, celle-ci avertit la Police cantonale.
-
-11
-
-815.123
-
 Art. 24
 Déclaration
 1
@@ -550,7 +567,13 @@ la Lenk,
 Meiringen,
 Saanen,
 Zweisimmen.
+
+815.123
+
+12
+
 2
+
 Les stations de sports d'hiver doivent disposer de suffisamment de capacités
 de tests pour les personnes présentant des symptômes de COVID-19 (art. 5,
 al. 3, lit. d ordonnance COVID-19 situation particulière).
@@ -565,10 +588,6 @@ Art. 25
 1
 Quiconque enfreint les prescriptions de la présente ordonnance s'expose à
 des poursuites pénales au sens de l’article 83, alinéa 1, lettre j et alinéa 2 LEp.
-
-815.123
-
-12
 
 5 Dispositions finales
 Art. 26
@@ -613,6 +632,16 @@ Les articles 6a, 8, 9 à 12 et 16a à 16h sont valables jusqu'au 28 février
 
 Les articles 2 et 3 à 5 ne sont pas applicables du 22 décembre 2020 jusqu'au
 28 février 2021. *
+1)
+2)
+
+RSB 815.123
+RSB 815.124
+
+13
+
+815.123
+
 Art. 29
 Publication extraordinaire
 1
@@ -621,21 +650,17 @@ du 18 janvier 1993 sur les publications officielles (LPO) 3) (publication extrao
 
 Berne, le 4 novembre 2020
 
-1)
-2)
 3)
 
-RSB 815.123
-RSB 815.124
 RSB 103.1
 
 Au nom du Conseil-exécutif,
 le président: Schnegg
 le chancelier: Auer
 
-13
-
 815.123
+
+14
 
 Tableau des modifications par date de décision
 Décision
@@ -856,7 +881,7 @@ introduit
 20-136
 20-136
 
-815.123
+15
 Décision
 11.12.2020
 18.12.2020
@@ -888,8 +913,12 @@ Décision
 20.01.2021
 20.01.2021
 20.01.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
 
-14
+815.123
 Entrée en vigueur
 12.12.2020
 19.12.2020
@@ -921,6 +950,10 @@ Entrée en vigueur
 21.01.2021
 21.01.2021
 21.01.2021
+10.02.2021
+10.02.2021
+10.02.2021
+10.02.2021
 
 Elément
 
@@ -958,6 +991,10 @@ Art. 28 al. 2a
 Art. 28 al. 2b
 Art. 28 al. 3
 Art. 28 al. 3a
+Art. 10 al. 2, a
+Art. 11 al. 1
+Art. 12 al. 1
+Art. 20d
 
 modifié
 introduit
@@ -989,6 +1026,10 @@ modifié
 introduit
 abrogé
 modifié
+modifié
+modifié
+modifié
+introduit
 
 20-136
 20-138
@@ -1020,10 +1061,14 @@ modifié
 21-004
 21-004
 21-004
-
-15
+21-010
+21-010
+21-010
+21-010
 
 815.123
+
+16
 
 Tableau des modifications par disposition
 Elément
@@ -1046,6 +1091,9 @@ Art. 8a
 Art. 8b
 Art. 8c
 Art. 8d
+Art. 10 al. 2, a
+Art. 11 al. 1
+Art. 12 al. 1
 Titre 2.4
 Art. 13
 Art. 14
@@ -1068,9 +1116,6 @@ Art. 16 al. 2
 Titre 2.6
 Art. 16a
 Titre 2.7
-Art. 16b
-Art. 16c
-Art. 16d
 
 04.11.2020
 27.11.2020
@@ -1088,6 +1133,9 @@ Art. 16d
 18.12.2020
 18.12.2020
 18.12.2020
+03.02.2021
+03.02.2021
+03.02.2021
 11.12.2020
 11.12.2020
 11.12.2020
@@ -1109,9 +1157,6 @@ Art. 16d
 11.12.2020
 25.11.2020
 25.11.2020
-20.01.2021
-20.01.2021
-20.01.2021
 20.01.2021
 
 Entrée en vigueur
@@ -1131,6 +1176,9 @@ Entrée en vigueur
 19.12.2020
 19.12.2020
 19.12.2020
+10.02.2021
+10.02.2021
+10.02.2021
 12.12.2020
 12.12.2020
 12.12.2020
@@ -1152,9 +1200,6 @@ Entrée en vigueur
 12.12.2020
 25.11.2020
 25.11.2020
-21.01.2021
-21.01.2021
-21.01.2021
 21.01.2021
 
 Modification
@@ -1177,6 +1222,9 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -1196,9 +1244,6 @@ abrogé
 modifié
 abrogé
 abrogé
-introduit
-introduit
-introduit
 introduit
 introduit
 introduit
@@ -1219,6 +1264,9 @@ introduit
 20-138
 20-138
 20-138
+21-010
+21-010
+21-010
 20-136
 20-136
 20-136
@@ -1241,18 +1289,18 @@ introduit
 20-123
 20-123
 21-004
-21-004
-21-004
-21-004
+
+17
 
 815.123
-
-16
 
 Elément
 
 Décision
 
+Art. 16b
+Art. 16c
+Art. 16d
 Art. 16e
 Art. 16f
 Art. 16g
@@ -1268,6 +1316,7 @@ Art. 18 al. 2
 Art. 20a
 Art. 20b
 Art. 20c
+Art. 20d
 Art. 22 al. 1
 Art. 24a
 Art. 28 al. 2
@@ -1288,6 +1337,9 @@ Art. 28 al. 3a
 20.01.2021
 20.01.2021
 20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
 10.12.2020
 25.11.2020
 10.12.2020
@@ -1299,6 +1351,7 @@ Art. 28 al. 3a
 10.12.2020
 10.12.2020
 10.12.2020
+03.02.2021
 10.12.2020
 10.12.2020
 19.11.2020
@@ -1320,6 +1373,9 @@ Entrée en vigueur
 21.01.2021
 21.01.2021
 21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
 11.12.2020
 25.11.2020
 11.12.2020
@@ -1331,6 +1387,7 @@ Entrée en vigueur
 11.12.2020
 11.12.2020
 11.12.2020
+10.02.2021
 11.12.2020
 11.12.2020
 20.11.2020
@@ -1355,6 +1412,9 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
+introduit
 modifié
 introduit
 modifié
@@ -1363,6 +1423,7 @@ introduit
 modifié
 introduit
 abrogé
+introduit
 introduit
 introduit
 introduit
@@ -1386,6 +1447,9 @@ modifié
 21-004
 21-004
 21-004
+21-004
+21-004
+21-004
 20-134
 20-123
 20-134
@@ -1397,6 +1461,7 @@ modifié
 20-134
 20-134
 20-134
+21-010
 20-134
 20-134
 20-120
