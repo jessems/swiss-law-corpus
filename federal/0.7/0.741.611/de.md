@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1970/851_851_851"
 title: "Übereinkommen vom 19. Mai 1956 über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR) (mit Unterzeichnungsprotokoll)"
 short: "CMR"
 lang: "de"
-version: "2011-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/851_851_851/20110830/de/xml/fedlex-data-admin-ch-eli-cc-1970-851_851_851-20110830-de-xml-1.xml"
+version: "2021-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/851_851_851/20210210/de/xml/fedlex-data-admin-ch-eli-cc-1970-851_851_851-20210210-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,15 +14,15 @@ format: "akn"
 
 AS **1970** 851; BBl **1969** I 773
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen <br>über den Beförderungsvertrag <br>im internationalen Strassengüterverkehr (CMR)
 
-Abgeschlossen In Genf am 19. Mai 1956 <br>Unterzeichnet von der Schweiz am 19. Mai 1956 <br>Von der Bundesversammlung genehmigt am 4. Dezember 1969[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 27. Februar 1970 <br>In Kraft getreten für die Schweiz am 28. Mai 1970
+Abgeschlossen In Genf am 19. Mai 1956 <br>Unterzeichnet von der Schweiz am 19. Mai 1956 <br>Von der Bundesversammlung genehmigt am 4. Dezember 1969[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 27. Februar 1970 <br>In Kraft getreten für die Schweiz am 28. Mai 1970
 
-(Stand am 30. August 2011)
+(Stand am 10. Februar 2021)
 
-Präambel
+*Präambel*
 
 Die Vertragsparteien
 
@@ -272,7 +272,7 @@ Wird das Gut dem Empfänger ohne Einziehung der nach dem Beförderungsvertrag vo
 
 <sup>2.</sup> Der Wert des Gutes bestimmt sich nach dem Börsenpreis, mangels eines solchen nach dem Marktpreis oder mangels beider nach dem gemeinen Wert von Gütern gleicher Art und Beschaffenheit.
 
-3.[^3] Die Entschädigung darf jedoch 8,33 Rechnungseinheiten für jedes fehlende Kilogramm des Rohgewichts nicht übersteigen.
+3.[^2] Die Entschädigung darf jedoch 8,33 Rechnungseinheiten für jedes fehlende Kilogramm des Rohgewichts nicht übersteigen.
 
 <sup>4.</sup> Ausserdem sind – ohne weiteren Schadenersatz – Fracht, Zölle und sonstige aus Anlass der Beförderung des Gutes entstandene Kosten zurückzuerstatten, und zwar im Falle des gänzlichen Verlustes in voller Höhe, im Falle des teilweisen Verlustes anteilig.
 
@@ -280,11 +280,11 @@ Wird das Gut dem Empfänger ohne Einziehung der nach dem Beförderungsvertrag vo
 
 <sup>6.</sup> Höhere Entschädigungen können nur dann beansprucht werden, wenn der Wert des Gutes oder ein besonderes Interesse an der Lieferung nach den Artikeln 24 und 26 angegeben worden ist.
 
-7.[^4] Die in diesem Übereinkommen genannte Rechnungseinheit ist das Sonderziehungsrecht des Internationalen Währungsfonds. Der in Absatz 3 genannte Betrag wird in die Landeswährung des Staates des angerufenen Gerichts umgerechnet; die Umrechnung erfolgt entsprechend dem Wert der betreffenden Währung am Tag des Urteils oder an dem von den Parteien vereinbarten Tag. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Staates, der Mitglied des Internationalen Währungsfonds ist, wird nach der vom Internationalen Währungsfonds angewendeten Bewertungsmethode errechnet, die an dem betreffenden Tag für seine Operationen und Transaktionen gilt. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Staates, der nicht Mitglied des Internationalen Währungsfonds ist, wird auf eine von diesem Staat bestimmte Weise errechnet.
+7.[^3] Die in diesem Übereinkommen genannte Rechnungseinheit ist das Sonderziehungsrecht des Internationalen Währungsfonds. Der in Absatz 3 genannte Betrag wird in die Landeswährung des Staates des angerufenen Gerichts umgerechnet; die Umrechnung erfolgt entsprechend dem Wert der betreffenden Währung am Tag des Urteils oder an dem von den Parteien vereinbarten Tag. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Staates, der Mitglied des Internationalen Währungsfonds ist, wird nach der vom Internationalen Währungsfonds angewendeten Bewertungsmethode errechnet, die an dem betreffenden Tag für seine Operationen und Transaktionen gilt. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Staates, der nicht Mitglied des Internationalen Währungsfonds ist, wird auf eine von diesem Staat bestimmte Weise errechnet.
 
-8.[^5] Dessen ungeachtet kann ein Staat, der nicht Mitglied des Internationalen Währungsfonds ist und dessen Recht die Anwendung des Absatzes 7 nicht zulässt, bei der Ratifikation des Protokolls zum CMR[^6] oder dem Beitritt zu jenem Protokoll oder jederzeit danach erklären, dass sich der in seinem Hoheitsgebiet geltende Haftungshöchstbetrag des Absatzes 3 auf 25 Werteinheiten beläuft. Die in diesem Absatz genannte Werteinheit entspricht 10/31 Gramm Gold von 900/1000 Feingehalt. Die Umrechnung des Betrags nach diesem Absatz in die Landeswährung erfolgt nach dem Recht des betreffenden Staates.
+8.[^4] Dessen ungeachtet kann ein Staat, der nicht Mitglied des Internationalen Währungsfonds ist und dessen Recht die Anwendung des Absatzes 7 nicht zulässt, bei der Ratifikation des Protokolls zum CMR[^5] oder dem Beitritt zu jenem Protokoll oder jederzeit danach erklären, dass sich der in seinem Hoheitsgebiet geltende Haftungshöchstbetrag des Absatzes 3 auf 25 Werteinheiten beläuft. Die in diesem Absatz genannte Werteinheit entspricht 10/31 Gramm Gold von 900/1000 Feingehalt. Die Umrechnung des Betrags nach diesem Absatz in die Landeswährung erfolgt nach dem Recht des betreffenden Staates.
 
-9.[^7] Die in Absatz 7 letzter Satz genannte Berechnung und die in Absatz 8 genannte Umrechnung erfolgen in der Weise, dass der Betrag nach Absatz 3, in der Landeswährung des Staates ausgedrückt, soweit wie möglich dem dort in Rechnungseinheiten ausgedrückten tatsächlichen Wert entspricht. Die Staaten teilen dem Generalsekretär der Vereinten Nationen die Art der Berechnung nach Absatz 7 oder das Ergebnis der Umrechnung nach Absatz 8 bei der Hinterlegung einer der in Artikel 3 des Protokolls zum CMR genannten Urkunden sowie immer dann mit, wenn sich die Berechnungsart oder das Umrechnungsergebnis ändert.
+9.[^6] Die in Absatz 7 letzter Satz genannte Berechnung und die in Absatz 8 genannte Umrechnung erfolgen in der Weise, dass der Betrag nach Absatz 3, in der Landeswährung des Staates ausgedrückt, soweit wie möglich dem dort in Rechnungseinheiten ausgedrückten tatsächlichen Wert entspricht. Die Staaten teilen dem Generalsekretär der Vereinten Nationen die Art der Berechnung nach Absatz 7 oder das Ergebnis der Umrechnung nach Absatz 8 bei der Hinterlegung einer der in Artikel 3 des Protokolls zum CMR genannten Urkunden sowie immer dann mit, wenn sich die Berechnungsart oder das Umrechnungsergebnis ändert.
 
 ###### Art. 24
 
@@ -352,7 +352,7 @@ Andere Gerichte können nicht angerufen werden.
 
 <sup>3.</sup> Ist in einer Streitsache im Sinne des Absatzes 1 ein Urteil eines Gerichtes eines Vertragsstaates in diesem Staat vollstreckbar geworden, so wird es auch in allen anderen Vertragsstaaten vollstreckbar, sobald die in dem jeweils in Betracht kommenden Staat hierfür vorgeschriebenen Formerfordernisse erfüllt sind. Diese Formerfordernisse dürfen zu keiner sachlichen Nachprüfung führen.
 
-<sup>4.</sup> Die Bestimmungen des Absatzes 3 gelten für Urteile im kontradiktorischen Verfahren, für Versäumnisurteile und für gerichtliche Vergleiche, jedoch nicht für nur vorläufig vollstreckbare Urteile sowie nicht für Verurteilungen, durch die dem Kläger bei vollständiger oder teilweiser Abweisung[^8] der Klage neben den Verfahrenskosten Schadenersatz und Zinsen auferlegt werden.
+<sup>4.</sup> Die Bestimmungen des Absatzes 3 gelten für Urteile im kontradiktorischen Verfahren, für Versäumnisurteile und für gerichtliche Vergleiche, jedoch nicht für nur vorläufig vollstreckbare Urteile sowie nicht für Verurteilungen, durch die dem Kläger bei vollständiger oder teilweiser Abweisung[^7] der Klage neben den Verfahrenskosten Schadenersatz und Zinsen auferlegt werden.
 
 <sup>5.</sup> Angehörige der Vertragsstaaten, die ihren Wohnsitz oder eine Niederlassung in einem dieser Staaten haben, sind nicht verpflichtet, Sicherheit für die Kosten eines gerichtlichen Verfahrens zu leisten, das wegen einer diesem Übereinkommen unterliegenden Beförderung eingeleitet wird.
 
@@ -521,10 +521,11 @@ Geschehen zu Genf am neunzehnten Mai neunzehnhundertsechsundfünfzig in einer ei
 
 (Es folgen die Unterschriften)
 
-# Geltungsbereich am 30. August 2011<sup>[^9]</sup>
+Geltungsbereich am 10. Februar 2021
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Afghanistan | 7. Oktober | 2020 B | 5. Januar | 2021 |
 | Albanien | 20. Juli | 2006 B | 18. Oktober | 2006 |
 | Armenien | 9. Juni | 2006 B | 7. September | 2006 |
 | Aserbaidschan | 18. September | 2006 B | 17. Dezember | 2006 |
@@ -552,13 +553,15 @@ Geschehen zu Genf am neunzehnten Mai neunzehnhundertsechsundfünfzig in einer ei
 | Luxemburg | 20. April | 1964 | 19. Juli | 1964 |
 | Malta | 21. Dezember | 2007 B | 20. März | 2008 |
 | Marokko* | 23. Februar | 1995 B | 24. Mai | 1995 |
-| Mazedonien | 20. Juni | 1997 N | 17. September | 1991 |
+| Nordmazedonien | 20. Juni | 1997 N | 17. September | 1991 |
 | Moldau | 26. Mai | 1993 B | 24. August | 1993 |
 | Mongolei | 18. September | 2003 B | 17. Dezember | 2003 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
-| Niederlande<sup>a</sup> | 27. September | 1960 | 2. Juli | 1961 |
+| Niederlande <sup>a</sup> | 27. September | 1960 | 2. Juli | 1961 |
 | Norwegen | 1. Juli | 1969 B | 29. September | 1969 |
+| Oman* | 23. September | 2020 B | 22. Dezember | 2020 |
 | Österreich | 18. Juli | 1960 | 2. Juli | 1961 |
+| Pakistan* | 30. Mai | 2019 B | 28. August | 2019 |
 | Polen | 13. Juni | 1962 | 11. September | 1962 |
 | Portugal | 22. September | 1969 B | 21. Dezember | 1969 |
 | Rumänien* | 23. Januar | 1973 B | 23. April | 1973 |
@@ -579,19 +582,16 @@ Geschehen zu Genf am neunzehnten Mai neunzehnhundertsechsundfünfzig in einer ei
 | Ungarn* | 29. April | 1970 B | 28. Juli | 1970 |
 | Usbekistan | 28. September | 1995 B | 27. Dezember | 1995 |
 | Vereinigtes Königreich | 21. Juli | 1967 B | 19. Oktober | 1967 |
-| [tab]Gibraltar | 31. Oktober | 1968 | 29. Januar | 1969 |
-| [tab]Guernsey | 3. März | 1972 | 1. Juni | 1972 |
-| [tab]Insel Man | 12. November | 1969 | 10. Februar | 1970 |
+| Gibraltar | 31. Oktober | 1968 | 29. Januar | 1969 |
+| Guernsey | 3. März | 1972 | 1. Juni | 1972 |
+| Insel Man | 12. November | 1969 | 10. Februar | 1970 |
 | Zypern | 2. Juli | 2003 B | 30. September | 2003 |
-| <sup>a</sup> | Für das Königreich in Europa. |  |  |  |
-| * | Vorbehalte und Erklärungen <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
+| * Vorbehalte und Erklärungen <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: AS 1970 850
-[^3]: Fassung gemäss Art. 2 Ziff. 1 des Prot. zum CMR vom 5. Juli 1978, in Kraft für die Schweiz seit 8. Jan. 1984 (AS 1983 1933).
+[^1]: AS 1970 850
+[^2]: Fassung gemäss Art. 2 Ziff. 1 des Prot. zum CMR vom 5. Juli 1978, in Kraft für die Schweiz seit 8. Jan. 1984 (AS 1983 1933).
+[^3]: Eingefügt durch Art. 2 Ziff. 2 des Prot. zum CMR vom 5. Juli 1978, in Kraft für die Schweiz seit 8. Jan. 1984 (AS 1983 1933).
 [^4]: Eingefügt durch Art. 2 Ziff. 2 des Prot. zum CMR vom 5. Juli 1978, in Kraft für die Schweiz seit 8. Jan. 1984 (AS 1983 1933).
-[^5]: Eingefügt durch Art. 2 Ziff. 2 des Prot. zum CMR vom 5. Juli 1978, in Kraft für die Schweiz seit 8. Jan. 1984 (AS 1983 1933).
-[^6]: SR 0.741.611.1
-[^7]: Eingefügt durch Art. 2 Ziff. 2 des Prot. zum CMR vom 5. Juli 1978, in Kraft für die Schweiz seit 8. Jan. 1984 (AS 1983 1933).
-[^8]: Fassung für Österreich: «Ab- oder Zurückweisung».
-[^9]: AS 1970 871, 1973 1776, 1981 1012, 1983 1932, 1990 1770, 1991 2270, 2005 2189, 2007 4403 und 2011 4317. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+[^5]: SR 0.741.611.1
+[^6]: Eingefügt durch Art. 2 Ziff. 2 des Prot. zum CMR vom 5. Juli 1978, in Kraft für die Schweiz seit 8. Jan. 1984 (AS 1983 1933).
+[^7]: Fassung für Österreich: «Ab- oder Zurückweisung».

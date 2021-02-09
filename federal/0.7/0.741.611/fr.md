@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1970/851_851_851"
 title: "Convention du 19 mai 1956 relative au contrat de transport international de marchandises par route (CMR) (avec prot. de signature)"
 short: "CMR"
 lang: "fr"
-version: "2011-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/851_851_851/20110830/fr/xml/fedlex-data-admin-ch-eli-cc-1970-851_851_851-20110830-fr-xml-1.xml"
+version: "2021-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/851_851_851/20210210/fr/xml/fedlex-data-admin-ch-eli-cc-1970-851_851_851-20210210-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Convention<br>relative au contrat de transport international<br>de marchandises 
 
 Conclue à Genève le 19 mai 1956<br>Signée par la Suisse le 19 mai 1956<br>Approuvée par l’Assemblée fédérale le 4 décembre 1969[^1]<br>Instrument de ratification déposé par la Suisse le 27 février 1970<br>Entrée en vigueur pour la Suisse le 28 mai 1970
 
-(Etat le 30 août 2011)
+(État le 10 février 2021)
 
 Préambule
 
@@ -38,7 +38,7 @@ Sont convenues de ce qui suit:
 
 <sup>2.</sup> Pour l’application de la présente Convention, il faut entendre par «véhicules» les automobiles, les véhicules articulés, les remorques et les semi-remorques, tels qu’ils sont définis par l’art. 4 de la Convention sur la circulation routière en date du 19 septembre 1949.
 
-<sup>3.</sup> La présente Convention s’applique même si les transports rentrant dans son champ d’application sont effectués par des Etats ou par des institutions ou organisations gouvernementales.
+<sup>3.</sup> La présente Convention s’applique même si les transports rentrant dans son champ d’application sont effectués par des États ou par des institutions ou organisations gouvernementales.
 
 <sup>4.</sup>
 
@@ -248,7 +248,7 @@ Il y a retard à la livraison lorsque la marchandise n’a pas été livrée dan
 
 <sup>3.</sup> Dans les trente jours qui suivent la réception de cet avis, l’ayant droit peut exiger que la marchandise lui soit livrée contre paiement des créances résultant de la lettre de voiture et contre restitution de l’indemnité qu’il a reçue, déduction faite éventuellement des frais qui auraient été compris dans cette indemnité, et sous réserve de tous droits à l’indemnité pour retard à la livraison prévue à l’art. 23 et, s’il y a lieu, à l’art. 26.
 
-<sup>4.</sup> A défaut soit de la demande prévue au par. 2, soit d’instructions données dans le délai de trente jours prévu au par. 3, ou encore si la marchandise n’a été retrouvée que plus d’un an après le paiement de l’indemnité, le transporteur en dispose conformément à la loi du lieu où se trouve la marchandise.
+<sup>4.</sup> À défaut soit de la demande prévue au par. 2, soit d’instructions données dans le délai de trente jours prévu au par. 3, ou encore si la marchandise n’a été retrouvée que plus d’un an après le paiement de l’indemnité, le transporteur en dispose conformément à la loi du lieu où se trouve la marchandise.
 
 ###### Art. 21
 
@@ -274,11 +274,11 @@ Si la marchandise est livrée au destinataire sans encaissement du remboursement
 
 <sup>6.</sup> Des indemnités plus élevées ne peuvent être réclamées qu’en cas de déclaration de la valeur de la marchandise ou de déclaration d’intérêt spécial à la livraison, conformément aux art. 24 et 26.
 
-7.[^3] L’unité de compte mentionnée dans la présente Convention est le Droit de tirage spécial tel que défini par le Fonds monétaire international. Le montant visé au par. 3 du présent article est converti dans la monnaie nationale de l’Etat dont relève le tribunal saisi du litige sur la base de la valeur de cette monnaie à la date du jugement ou à la date adoptée d’un commun accord par les parties. La valeur, en Droit de tirage spécial, de la monnaie nationale d’un Etat qui est membre du Fonds monétaire international, est calculée selon la méthode d’évaluation appliquée par le Fonds monétaire international à la date en question pour ses propres opérations et transactions. La valeur, en Droit de tirage spécial, de la monnaie nationale d’un Etat qui n’est pas membre du Fonds monétaire international, est calculée de la façon déterminée par cet Etat.
+7.[^3] L’unité de compte mentionnée dans la présente Convention est le Droit de tirage spécial tel que défini par le Fonds monétaire international. Le montant visé au par. 3 du présent article est converti dans la monnaie nationale de l’État dont relève le tribunal saisi du litige sur la base de la valeur de cette monnaie à la date du jugement ou à la date adoptée d’un commun accord par les parties. La valeur, en Droit de tirage spécial, de la monnaie nationale d’un État qui est membre du Fonds monétaire international, est calculée selon la méthode d’évaluation appliquée par le Fonds monétaire international à la date en question pour ses propres opérations et transactions. La valeur, en Droit de tirage spécial, de la monnaie nationale d’un État qui n’est pas membre du Fonds monétaire international, est calculée de la façon déterminée par cet État.
 
-8.[^4] Toutefois, un Etat qui n’est pas membre du Fonds monétaire international et dont la législation ne permet pas d’appliquer les dispositions du par. 7 du présent article peut, au moment de la ratification du Protocole à la CMR[^5] ou de l’adhésion à celui-ci, ou à tout moment ultérieur, déclarer que la limite de la responsabilité prévue au par. 3 du présent article et applicable sur son territoire est fixée à 25 unités monétaires. L’unité monétaire dont il est question dans le présent paragraphe correspond à 10/31 de gramme d’or au titre de neuf cents millièmes de fin. La conversion en monnaie nationale du montant indiqué dans le présent paragraphe s’effectue conformément à la législation de l’Etat concerné.
+8.[^4] Toutefois, un État qui n’est pas membre du Fonds monétaire international et dont la législation ne permet pas d’appliquer les dispositions du par. 7 du présent article peut, au moment de la ratification du Protocole à la CMR[^5] ou de l’adhésion à celui-ci, ou à tout moment ultérieur, déclarer que la limite de la responsabilité prévue au par. 3 du présent article et applicable sur son territoire est fixée à 25 unités monétaires. L’unité monétaire dont il est question dans le présent paragraphe correspond à 10/31 de gramme d’or au titre de neuf cents millièmes de fin. La conversion en monnaie nationale du montant indiqué dans le présent paragraphe s’effectue conformément à la législation de l’État concerné.
 
-9.[^6] Le calcul mentionné à la dernière phrase du par. 7, et de la conversion mentionnée au par. 8, du présent article doivent être faits de façon à exprimer en monnaie nationale de l’Etat la même valeur réelle, dans la mesure du possible, que celle exprimée en unités de compte au par. 3 du présent article. Lors du dépôt d’un instrument visé à l’art. 3 du Protocole à la CMR et chaque fois qu’un changement se produit dans leur méthode de calcul ou dans la valeur de leur monnaie nationale par rapport à l’unité de compte ou à l’unité monétaire, les Etats communiquent au Secrétaire général de l’Organisation des Nations Unies leur méthode de calcul conformément au par. 7, ou les résultats de la conversion conformément au par. 8, du présent article, selon le cas.
+9.[^6] Le calcul mentionné à la dernière phrase du par. 7, et de la conversion mentionnée au par. 8, du présent article doivent être faits de façon à exprimer en monnaie nationale de l’État la même valeur réelle, dans la mesure du possible, que celle exprimée en unités de compte au par. 3 du présent article. Lors du dépôt d’un instrument visé à l’art. 3 du Protocole à la CMR et chaque fois qu’un changement se produit dans leur méthode de calcul ou dans la valeur de leur monnaie nationale par rapport à l’unité de compte ou à l’unité monétaire, les États communiquent au Secrétaire général de l’Organisation des Nations Unies leur méthode de calcul conformément au par. 7, ou les résultats de la conversion conformément au par. 8, du présent article, selon le cas.
 
 ###### Art. 24
 
@@ -380,7 +380,7 @@ Si un transport régi par un contrat unique est exécuté par des transporteurs 
 
 ###### Art. 36
 
-A moins qu’il ne s’agisse d’une demande reconventionnelle ou d’une exception formulée dans une instance relative à une demande fondée sur le même contrat de transport, l’action en responsabilité pour perte, avarie ou retard ne peut être dirigée que contre le premier transporteur, le dernier transporteur, ou le transporteur qui exécutait la partie du transport au cours de laquelle s’est produit le fait ayant causé la perte, l’avarie ou le retard; l’action peut être dirigée à la fois contre plusieurs de ces transporteurs.
+À moins qu’il ne s’agisse d’une demande reconventionnelle ou d’une exception formulée dans une instance relative à une demande fondée sur le même contrat de transport, l’action en responsabilité pour perte, avarie ou retard ne peut être dirigée que contre le premier transporteur, le dernier transporteur, ou le transporteur qui exécutait la partie du transport au cours de laquelle s’est produit le fait ayant causé la perte, l’avarie ou le retard; l’action peut être dirigée à la fois contre plusieurs de ces transporteurs.
 
 ###### Art. 37
 
@@ -509,10 +509,11 @@ Fait à Genève, le dix-neuf mai mil neuf cent cinquante-six, en un seul exempla
 
 (Suivent les signatures)
 
-# Champ d'application le 30 août 2011[^7]
+Champ d’application le 10 février 2021
 
-| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Afghanistan | 7 octobre | 2020 A | 5 janvier | 2021 |
 | Albanie | 20 juillet | 2006 A | 18 octobre | 2006 |
 | Allemagne | 7 novembre | 1961 | 5 février | 1962 |
 | Arménie | 9 juin | 2006 A | 7 septembre | 2006 |
@@ -542,15 +543,17 @@ Fait à Genève, le dix-neuf mai mil neuf cent cinquante-six, en un seul exempla
 | Liban | 22 mars | 2006 A | 20 juin | 2006 |
 | Lituanie | 17 mars | 1993 A | 15 juin | 1993 |
 | Luxembourg | 20 avril | 1964 | 19 juillet | 1964 |
-| Macédoine | 20 juin | 1997 S | 17 septembre | 1991 |
+| Macédoine du Nord | 20 juin | 1997 S | 17 septembre | 1991 |
 | Malte | 21 décembre | 2007 A | 20 mars | 2008 |
 | Maroc<sup>*</sup> | 23 février | 1995 A | 24 mai | 1995 |
 | Moldova | 26 mai | 1993 A | 24 août | 1993 |
 | Mongolie | 18 septembre | 2003 A | 17 décembre | 2003 |
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Norvège | 1<sup>er</sup> juillet | 1969 A | 29 septembre | 1969 |
+| Oman* | 23 septembre | 2020 A | 22 décembre | 2020 |
 | Ouzbékistan | 28 septembre | 1995 A | 27 décembre | 1995 |
-| Pays-Bas<sup>a</sup> | 27 septembre | 1960 | 2 juillet | 1961 |
+| Pakistan* | 30 mai | 2019 A | 28 août | 2019 |
+| Pays-Bas <sup>a</sup> | 27 septembre | 1960 | 2 juillet | 1961 |
 | Pologne | 13 juin | 1962 | 11 septembre | 1962 |
 | Portugal | 22 septembre | 1969 A | 21 décembre | 1969 |
 | République tchèque | 2 juin | 1993 S | 1<sup>er</sup> janvier | 1993 |
@@ -558,7 +561,7 @@ Fait à Genève, le dix-neuf mai mil neuf cent cinquante-six, en un seul exempla
 | Royaume-Uni | 21 juillet | 1967 A | 19 octobre | 1967 |
 | [tab]Gibraltar | 31 octobre | 1968 | 29 janvier | 1969 |
 | [tab]Guernesey | 3 mars | 1972 | 1<sup>er</sup> juin | 1972 |
-| [tab]Ile de Man | 12 novembre | 1969 | 10 février | 1970 |
+| [tab]Île de Man | 12 novembre | 1969 | 10 février | 1970 |
 | Russie<sup>*</sup> | 2 septembre | 1983 A | 1<sup>er</sup> décembre | 1983 |
 | Serbie | 12 mars | 2001 S | 27 avril | 1992 |
 | Slovaquie | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
@@ -571,8 +574,7 @@ Fait à Genève, le dix-neuf mai mil neuf cent cinquante-six, en un seul exempla
 | Turkménistan | 18 septembre | 1996 A | 17 décembre | 1996 |
 | Turquie<sup>*</sup> | 2 août | 1995 A | 31 octobre | 1995 |
 | Ukraine<sup>*</sup> | 16 février | 2007 A | 17 mai | 2007 |
-| * | Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en<br>anglais pourront être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
-| <sup>a</sup> | Pour le Royaume en Europe. |  |  |  |
+| * Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en<br>anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. <sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 1970 850
 [^2]: Nouvelle teneur selon l’art. 2 ch. 1 du prot. du 5 juillet 1978, en vigueur pour la Suisse depuis le 8 janv. 1984 (RS 0.741.611.1).
@@ -580,4 +582,3 @@ Fait à Genève, le dix-neuf mai mil neuf cent cinquante-six, en un seul exempla
 [^4]: Introduit par l’art. 2 ch. du prot. du 5 juillet 1978, en vigueur pour la Suisse depuis le 8 janv. 1984 (RO 1983 1933).
 [^5]: RS 0.741.611.1
 [^6]: Introduit par l’art. 2 ch. du prot. du 5 juillet 1978, en vigueur pour la Suisse depuis le 8 janv. 1984 (RO 1983 1933).
-[^7]: RO 1970 870, 1973 1776, 1981 1012, 1983 1932, 1990 1770, 1991 2270, 2005 2189, 2007 4403 et 2011 4317. Une version du champ d’application mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
