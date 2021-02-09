@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-21"
-source: "https://www.lexfind.ch/tolv/194912/de"
+version: "2021-02-10"
+source: "https://www.lexfind.ch/tolv/199155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 21.01.2021)
+vom 04.11.2020 (Stand 10.02.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1 und Artikel 40 Absatz 1 und Absatz 2 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer
@@ -181,13 +181,15 @@ Geltungsbereich
 Diese Pflicht gilt in Schulen gemäss der Volksschulgesetzgebung, der Mittelschulgesetzgebung, der Gesetzgebung über die Berufsbildung, die Weiterbildung und die Berufsberatung sowie der Musikschulgesetzgebung.
 2
 
-a
+Diese Pflicht gilt nicht
+
+a*
 b
 
 c
 
-Diese Pflicht gilt nicht
-für Schülerinnen und Schüler im Kindergarten und auf der Primarstufe,
+für Schülerinnen und Schüler im Kindergarten und im ersten bis vierten
+Schuljahr der Primarstufe,
 für Personen, die nachweisen können, dass sie aus besonderen Gründen,
 insbesondere medizinischen, keine Gesichtsmasken tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind,
 für alle Personen in Situationen, in denen das Tragen einer Gesichtsmaske den Unterricht wesentlich erschwert, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind.
@@ -195,8 +197,8 @@ für alle Personen in Situationen, in denen das Tragen einer Gesichtsmaske den U
 Art. 11
 Sportunterricht
 1
-Im Sportunterricht auf der Sekundarstufe I und II dürfen nur Aktivitäten ohne
-Körperkontakt ausgeübt werden, wobei
+Im Sportunterricht des fünften und sechsten Schuljahrs der Primarstufe sowie
+auf der Sekundarstufe I und II dürfen nur Aktivitäten ohne Körperkontakt ausgeübt werden, wobei *
 a
 
 b
@@ -209,9 +211,8 @@ eingehalten werden muss.
 Art. 12
 Unterricht im Bereich Künste bzw. Kultur
 1
-Im Unterricht im Bereich Künste bzw. Kultur auf der Sekundarstufe I und II
-dürfen Proben stattfinden, wenn eine Gesichtsmaske getragen und der erforderliche Abstand eingehalten wird; auf das Tragen einer Gesichtsmaske kann
-verzichtet werden in grossen Räumlichkeiten, wenn zusätzliche Abstandsvorgaben gelten.
+Im Unterricht im Bereich Künste bzw. Kultur des fünften und sechsten Schuljahrs der Primarstufe sowie auf der Sekundarstufe I und II dürfen Proben stattfinden, wenn eine Gesichtsmaske getragen und der erforderliche Abstand eingehalten wird; auf das Tragen einer Gesichtsmaske kann verzichtet werden in
+grossen Räumlichkeiten, wenn zusätzliche Abstandsvorgaben gelten. *
 
 5
 
@@ -465,6 +466,10 @@ Schutzkonzept trotz Mahnung nicht eingehalten, erstattet sie oder er der Direkti
 Der Regierungsrat entscheidet auf Antrag der Direktion für Inneres und Justiz
 über den Widerruf der Bewilligung wegen Nichteinhaltung des Schutzkonzepts
 (Art. 5c Abs. 5 Bst. a der Covid-19-Verordnung besondere Lage).
+Art. 20d * Covid-19-Impfungen durch Apothekerinnen und Apotheker
+1
+Apothekerinnen und Apotheker, die gestützt auf Artikel 19 Absatz 2 der Verordnung vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen (Gesundheitsverordnung, GesV)1) über eine Bewilligung zur Durchführung von Impfungen verfügen, sind ermächtigt und beauftragt, an gesunden
+Personen ab 16 Jahren Covid-19-Impfungen in der Apotheke vorzunehmen.
 
 3.2 Gemeinden
 Art. 21
@@ -491,16 +496,19 @@ nichts anderes vorsieht. *
 
 Die Gemeinden sprechen ihre Kontrolltätigkeit mit der Kantonspolizei und den
 weiteren Kontrollbehörden ab.
-Art. 23
-Kontrolltätigkeit
-1
-Die Gemeinden sind berechtigt, gemäss Artikel 11 Absatz 2 der Covid-19 Verordnung besondere Lage jederzeit unangemeldet zwecks Kontrollen der Massnahmen alle öffentlich zugänglichen Betriebsräume zu betreten, die Umsetzung der rechtlichen Vorgaben zu überprüfen und die relevanten Kontaktdaten
-einzusehen.
+1)
+
+BSG 811.111
 
 11
 
 815.123
 
+Art. 23
+Kontrolltätigkeit
+1
+Die Gemeinden sind berechtigt, gemäss Artikel 11 Absatz 2 der Covid-19 Verordnung besondere Lage jederzeit unangemeldet zwecks Kontrollen der Massnahmen alle öffentlich zugänglichen Betriebsräume zu betreten, die Umsetzung der rechtlichen Vorgaben zu überprüfen und die relevanten Kontaktdaten
+einzusehen.
 2
 
 Stellen die Gemeinden fest, dass Massnahmen zur Bekämpfung der Covid19-Epidemie nicht umgesetzt oder eingehalten werden, weisen sie die betroffenen oder verantwortlichen Personen auf die geltenden Vorschriften hin und fordern diese auf, die Massnahmen korrekt umzusetzen. Hierzu setzen sie eine
@@ -544,15 +552,16 @@ Lenk,
 Meiringen,
 Saanen,
 Zweisimmen.
-2
-In den Wintersportorten müssen im betreffenden Ort oder in der betreffenden
-Region genügend Testkapazitäten für Personen mit Symptomen von Covid-19
-zur Verfügung gestellt werden (Art. 5c Abs. 3 Bst. d Covid-19 Verordnung besondere Lage).
 
 815.123
 
 12
 
+2
+
+In den Wintersportorten müssen im betreffenden Ort oder in der betreffenden
+Region genügend Testkapazitäten für Personen mit Symptomen von Covid-19
+zur Verfügung gestellt werden (Art. 5c Abs. 3 Bst. d Covid-19 Verordnung besondere Lage).
 3
 
 In Ergänzung zu Artikel 5b Absatz 2 der Covid-19 Verordnung besondere
@@ -598,17 +607,10 @@ Die Artikel 8a bis 8d gelten bis zum 22. Januar 2021. *
 Die Artikel 6a, 8, 9 bis 12 sowie 16a bis 16h gelten bis zum 28. Februar
 2021. *
 3
-
-…*
-
-3a
-
-Die Artikel 2 sowie 3 bis 5 sind vom 22. Dezember 2020 bis zum 28. Februar
-2021 nicht anwendbar. *
-
 1)
 2)
 
+…*
 BSG 815.123
 BSG 815.124
 
@@ -616,15 +618,19 @@ BSG 815.124
 
 815.123
 
+3a
+
+Die Artikel 2 sowie 3 bis 5 sind vom 22. Dezember 2020 bis zum 28. Februar
+2021 nicht anwendbar. *
 Art. 29
 Ausserordentliche Veröffentlichung
 1
-Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PUG) 3) amtlich zu veröffentlichen (ausserordentliche
+Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PUG) 1) amtlich zu veröffentlichen (ausserordentliche
 Veröffentlichung).
 
 Bern, 4. November 2020
 
-3)
+1)
 
 BSG 103.1
 
@@ -888,6 +894,10 @@ Beschluss
 20.01.2021
 20.01.2021
 20.01.2021
+03.02.2021
+03.02.2021
+03.02.2021
+03.02.2021
 
 815.123
 Inkrafttreten
@@ -920,6 +930,10 @@ Inkrafttreten
 21.01.2021
 21.01.2021
 21.01.2021
+10.02.2021
+10.02.2021
+10.02.2021
+10.02.2021
 
 Element
 Art. 6a
@@ -951,6 +965,10 @@ Art. 28 Abs. 2a
 Art. 28 Abs. 2b
 Art. 28 Abs. 3
 Art. 28 Abs. 3a
+Art. 10 Abs. 2, a
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 20d
 
 Änderung
 eingefügt
@@ -982,6 +1000,10 @@ geändert
 eingefügt
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 20-138
@@ -1013,6 +1035,10 @@ BAG-Fundstelle
 21-004
 21-004
 21-004
+21-010
+21-010
+21-010
+21-010
 
 815.123
 
@@ -1036,6 +1062,9 @@ Art. 8a
 Art. 8b
 Art. 8c
 Art. 8d
+Art. 10 Abs. 2, a
+Art. 11 Abs. 1
+Art. 12 Abs. 1
 Titel 2.4
 Art. 13
 Art. 14
@@ -1059,9 +1088,6 @@ Titel 2.6
 Art. 16a
 Titel 2.7
 Art. 16b
-Art. 16c
-Art. 16d
-Art. 16e
 
 Beschluss
 04.11.2020
@@ -1080,6 +1106,9 @@ Beschluss
 18.12.2020
 18.12.2020
 18.12.2020
+03.02.2021
+03.02.2021
+03.02.2021
 11.12.2020
 11.12.2020
 11.12.2020
@@ -1101,9 +1130,6 @@ Beschluss
 11.12.2020
 25.11.2020
 25.11.2020
-20.01.2021
-20.01.2021
-20.01.2021
 20.01.2021
 20.01.2021
 
@@ -1124,6 +1150,9 @@ Inkrafttreten
 19.12.2020
 19.12.2020
 19.12.2020
+10.02.2021
+10.02.2021
+10.02.2021
 12.12.2020
 12.12.2020
 12.12.2020
@@ -1145,9 +1174,6 @@ Inkrafttreten
 12.12.2020
 25.11.2020
 25.11.2020
-21.01.2021
-21.01.2021
-21.01.2021
 21.01.2021
 21.01.2021
 
@@ -1168,6 +1194,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1187,9 +1216,6 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1212,6 +1238,9 @@ BAG-Fundstelle
 20-138
 20-138
 20-138
+21-010
+21-010
+21-010
 20-136
 20-136
 20-136
@@ -1233,14 +1262,14 @@ BAG-Fundstelle
 20-136
 20-123
 20-123
-21-004
-21-004
-21-004
 21-004
 21-004
 
 17
 Element
+Art. 16c
+Art. 16d
+Art. 16e
 Art. 16f
 Art. 16g
 Art. 16h
@@ -1255,6 +1284,7 @@ Art. 18 Abs. 2
 Art. 20a
 Art. 20b
 Art. 20c
+Art. 20d
 Art. 22 Abs. 1
 Art. 24a
 Art. 28 Abs. 2
@@ -1276,6 +1306,9 @@ Beschluss
 20.01.2021
 20.01.2021
 20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
 10.12.2020
 25.11.2020
 10.12.2020
@@ -1287,6 +1320,7 @@ Beschluss
 10.12.2020
 10.12.2020
 10.12.2020
+03.02.2021
 10.12.2020
 10.12.2020
 19.11.2020
@@ -1307,6 +1341,9 @@ Inkrafttreten
 21.01.2021
 21.01.2021
 21.01.2021
+21.01.2021
+21.01.2021
+21.01.2021
 11.12.2020
 25.11.2020
 11.12.2020
@@ -1318,6 +1355,7 @@ Inkrafttreten
 11.12.2020
 11.12.2020
 11.12.2020
+10.02.2021
 11.12.2020
 11.12.2020
 20.11.2020
@@ -1338,6 +1376,9 @@ Inkrafttreten
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1346,6 +1387,7 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1369,6 +1411,9 @@ BAG-Fundstelle
 21-004
 21-004
 21-004
+21-004
+21-004
+21-004
 20-134
 20-123
 20-134
@@ -1380,6 +1425,7 @@ BAG-Fundstelle
 20-134
 20-134
 20-134
+21-010
 20-134
 20-134
 20-120
