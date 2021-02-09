@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-856-20210101-fr-xml-1.xml"
+version: "2021-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20210210/fr/xml/fedlex-data-admin-ch-eli-cc-2012-856-20210210-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur la réduction des émissions de CO<sub>2</sub>
 
 (Ordonnance sur le CO<sub>2</sub>)
 
-du 30 novembre 2012 (Etat le 1<sup>er</sup> janvier 2021)
+du 30 novembre 2012 (Etat le 10 février 2021)
 
 Le Conseil fédéral suisse,
 
@@ -2986,7 +2986,7 @@ Annexe 9
 - [tab] Dans de tels cas, la quantité de droits d’émission attribués chaque année à titre gratuit est calculée comme suit:
 - *Attribution**<sub>i</sub>**= (E**<sub>directes</sub>**/ (E**<sub>directes</sub>**+ Ein**<sub>directes</sub>**)) * Réf * NA * CA**<sub>i</sub>*** FCS**<sub>i</sub>*
 - Attribution<sub>i</sub> Attribution pour l’année i
-- E<sub>directes</sub> Émissions directes générées au sein de l’élément d’attribution correspondant assorti d’un référentiel de produit au cours de la période de référence visée au ch. 2. Sont également prises en compte les émissions liées à la chaleur consommée au sein de l’élément d’attribution, acquise directement auprès d’autres installations couvertes ou non par le SEQE, multipliées par [...] tonne(s) de CO<sub>2</sub> par TJ.
+- E<sub>directes</sub> Émissions directes générées au sein de l’élément d’attribution correspondant assorti d’un référentiel de produit au cours de la période de référence visée au ch. 2. Sont également prises en compte les émissions liées à la chaleur consommée au sein de l’élément d’attribution, acquise directement auprès d’autres installations couvertes ou non par le SEQE, multipliées par 62,3 tonne(s) de CO<sub>2</sub> par TJ.
 - E<sub>indirectes</sub> Émissions indirectes liées à l’électricité consommée au sein de l’élément d’attribution assorti d’un référentiel de produit au cours de la période de référence visée au ch. 2.
 - Réf référentiel
 - NA Niveau d’activité (rapporté au référentiel concerné)

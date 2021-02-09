@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2012-856-20210101-de-xml-1.xml"
+version: "2021-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20210210/de/xml/fedlex-data-admin-ch-eli-cc-2012-856-20210210-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Reduktion der CO<sub>2</sub>-Emissionen
 
 (CO<sub>2</sub>-Verordnung)
 
-vom 30. November 2012 (Stand am 1. Januar 2021)
+vom 30. November 2012 (Stand am 10. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -2987,7 +2987,7 @@ Anhang 9
 - [tab] Die Menge der jährlich kostenlos zuzuteilenden Emissionsrechte wird in diesen Fällen wie folgt berechnet:
 - *Zuteilung**<sub>i</sub>**= (E**<sub>direkt</sub>**/ (E**<sub>direkt</sub>**+ E**<sub>indirekt</sub>**)) * BM * AR * AF**<sub>i</sub>*** SKF**<sub>i</sub>*
 - Zuteilung<sub>i</sub> Zuteilung im Jahr i
-- E<sub>direkt</sub> Direkte Emissionen innerhalb des entsprechenden Zuteilungselements mit Produktbenchmark in der Bezugsperiode nach Ziffer 2. Berücksichtigt werden zusätzlich auch die Emissionen aus der innerhalb des Zuteilungselements genutzten Wärme, die direkt von anderen Anlagen im oder ausserhalb des EHS bezogen wurde, bestimmt mit [...] t CO<sub>2</sub> pro TJ.
+- E<sub>direkt</sub> Direkte Emissionen innerhalb des entsprechenden Zuteilungselements mit Produktbenchmark in der Bezugsperiode nach Ziffer 2. Berücksichtigt werden zusätzlich auch die Emissionen aus der innerhalb des Zuteilungselements genutzten Wärme, die direkt von anderen Anlagen im oder ausserhalb des EHS bezogen wurde, bestimmt mit 62,3 t CO<sub>2</sub> pro TJ.
 - E<sub>indirekt</sub> Indirekte Emissionen aus dem innerhalb des entsprechenden Zuteilungselements mit Produktbenchmark genutzten Stroms in der Bezugsperiode nach Ziffer 2.
 - BM Benchmark
 - AR Aktivitätsrate (auf den entsprechenden Benchmark bezogen)
