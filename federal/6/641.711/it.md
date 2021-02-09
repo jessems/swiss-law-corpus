@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2012-856-20210101-it-xml-1.xml"
+version: "2021-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20210210/it/xml/fedlex-data-admin-ch-eli-cc-2012-856-20210210-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla riduzione delle emissioni di CO<sub>2</sub>
 
 (Ordinanza sul CO<sub>2</sub>)
 
-del 30 novembre 2012 (Stato 1° gennaio 2021)
+del 30 novembre 2012 (Stato 10 febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -2983,8 +2983,8 @@ Allegato 9
 - [tab] In questi casi, la quantità di diritti di emissione da assegnare annualmente a titolo gratuito è calcolata come segue:
 - [tab] *Assegnazione**<sub>i</sub>**= (E**<sub>dirette</sub>**/ (E**<sub>dirette</sub>**+ E**<sub>indirette</sub>**)) * PR * QA * FA**<sub>i</sub>*** FCI**<sub>i</sub>*
 - Assegnazionei assegnazione nell’anno i
-- E<sub>dirette</sub> emissioni dirette all’interno del rispettivo elemento di assegnazione con parametro di riferimento relativo al prodotto nel periodo di riferimento di cui al numero 2. Si tiene conto anche delle emissioni del calore consumato all’interno dell’elemento di assegnazione prelevato direttamente da altri impianti nel o fuori dal SSQE, calcolate in [...] t CO<sub>2</sub> per TJ
-- E<sub>indirette</sub> emissioni indirette dell’energia elettrica consumata nel periodo di riferimento di cui al numero 2 all’interno del rispettivo elemento di assegnazione con parametro di riferimento relativo al prodotto.
+- E<sub>dirette</sub> emissioni dirette all’interno del rispettivo elemento di assegnazione con parametro di riferimento relativo al prodotto nel periodo di riferimento di cui al numero 2. Si tiene conto anche delle emissioni del calore consumato all’interno dell’elemento di assegnazione prelevato direttamente da altri impianti nel o fuori dal SSQE, calcolate in 62,3 t CO<sub>2</sub> per TJ
+- E<sub>indirette</sub> emissioni indirette dell’energia elettrica consumata nel periodo di riferimento di cui al numero 2 all’interno del rispettivo elemento di assegnazione con parametro di riferimento relativo al prodotto
 - PR parametro di riferimento
 - QA quota di attività (riferita al rispettivo parametro di riferimento)
 - FA<sub>i</sub> fattore di adeguamento nell’anno conformemente all’allegato 9 numero 3
