@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1970/851_851_851"
 title: "Convenzione del 19 maggio 1956 concernente il contratto di trasporto internazionale di merci su strada (CMR) (con Protocollo di firma)"
 short: "CMR"
 lang: "it"
-version: "2011-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/851_851_851/20110830/it/xml/fedlex-data-admin-ch-eli-cc-1970-851_851_851-20110830-it-xml-1.xml"
+version: "2021-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/851_851_851/20210210/it/xml/fedlex-data-admin-ch-eli-cc-1970-851_851_851-20210210-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,15 +14,23 @@ format: "akn"
 
 RU **1970** 851; FF **1969** I 545
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione<br>concernente il contratto di trasporto<br>internazionale di merci su strada (CMR)
 
-Conchiusa a Ginevra il 19 maggio 1956<br>Firmata dalla Svizzera il 19 maggio 1956<br>Approvata dall’Assemblea federale il 4 dicembre 1969[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 27 febbraio 1970<br>Entrata in vigore per la Svizzera il 28 maggio 1970
+Conchiusa a Ginevra il 19 maggio 1956
 
-(Stato 30 agosto 2011)
+Firmata dalla Svizzera il 19 maggio 1956
 
-Preambolo
+Approvata dall’Assemblea federale il 4 dicembre 1969[^1]
+
+Istrumento di ratificazione depositato dalla Svizzera il 27 febbraio 1970
+
+Entrata in vigore per la Svizzera il 28 maggio 1970
+
+(Stato 10 febbraio 2021)
+
+*Preambolo*
 
 Le Parti contraenti,
 
@@ -270,7 +278,7 @@ Se la merce è riconsegnata al destinatario senza incasso del rimborso che avreb
 
 <sup>2.</sup> Il valore della merce è stabilito in base al corso in borsa o, in mancanza, in base al prezzo corrente sul mercato, o, in mancanza di entrambi, in base al valore ordinario delle merci della stessa natura e qualità.
 
-3.[^3] Tuttavia l’indennità non può superare 8,33 unità di conto per ogni chilogrammo di peso lordo mancante.
+3.[^2] Tuttavia l’indennità non può superare 8,33 unità di conto per ogni chilogrammo di peso lordo mancante.
 
 <sup>4.</sup> Sono inoltre rimborsati il prezzo del trasporto, i diritti di dogana e le altre spese sostenute in occasione del trasporto della merce, interamente in caso di perdita totale e proporzionalmente in caso di perdita parziale; non è dovuto altro risarcimento di danni.
 
@@ -278,11 +286,11 @@ Se la merce è riconsegnata al destinatario senza incasso del rimborso che avreb
 
 <sup>6.</sup> Possono essere reclamate indennità maggiori solo quando sia stato dichiarato il valore della merce o sia stata fatta una dichiarazione d’interesse speciale alla riconsegna, conformemente agli articoli 24 e 26.
 
-7.[^4] L’unità di conto menzionata nella presente Convenzione consiste nel diritto speciale di prelievo così come definito dal Fondo monetario internazionale. L’ammontare di cui al paragrafo 3 del presente articolo viene convertito nella moneta nazionale dello Stato da cui dipende il Tribunale investito della controversia sulla base del valore di detta moneta alla data della sentenza o alla data concordata dalle Parti. Il valore, in diritto speciale di prelievo, della moneta nazionale dello Stato membro del Fondo monetario internazionale, viene calcolato alla data in questione secondo il metodo di valutazione applicato dal Fondo monetario internazionale per le sue operazioni e transazioni. Il valore, in diritto speciale di prelievo, della moneta nazionale, di uno Stato che non sia membro del Fondo monetario internazionale, viene calcolato secondo quanto stabilito da detto Stato.
+7.[^3] L’unità di conto menzionata nella presente Convenzione consiste nel diritto speciale di prelievo così come definito dal Fondo monetario internazionale. L’ammontare di cui al paragrafo 3 del presente articolo viene convertito nella moneta nazionale dello Stato da cui dipende il Tribunale investito della controversia sulla base del valore di detta moneta alla data della sentenza o alla data concordata dalle Parti. Il valore, in diritto speciale di prelievo, della moneta nazionale dello Stato membro del Fondo monetario internazionale, viene calcolato alla data in questione secondo il metodo di valutazione applicato dal Fondo monetario internazionale per le sue operazioni e transazioni. Il valore, in diritto speciale di prelievo, della moneta nazionale, di uno Stato che non sia membro del Fondo monetario internazionale, viene calcolato secondo quanto stabilito da detto Stato.
 
-8[^5] Tuttavia, uno Stato che non sia membro del Fondo monetario internazionale e la cui legislazione non permetta di applicare le disposizioni del paragrafo 7 del presente articolo può, al momento della ratifica del Protocollo alla CMR[^6] o dell’adesione a quest’ultima o in qualunque altro momento, dichiarare che il limite della responsabilità previsto al paragrafo 3 del presente articolo e applicabile sul suo territorio è fissato a 25 unità monetarie. L’unità monetaria di cui al presente paragrafo corrisponde a 10/31 di grammo oro al titolo di 900 millesimi di fino. La conversione nella moneta nazionale della somma di cui al presente paragrafo viene effettuata conformemente alla legislazione dello Stato interessato.
+8[^4] Tuttavia, uno Stato che non sia membro del Fondo monetario internazionale e la cui legislazione non permetta di applicare le disposizioni del paragrafo 7 del presente articolo può, al momento della ratifica del Protocollo alla CMR[^5] o dell’adesione a quest’ultima o in qualunque altro momento, dichiarare che il limite della responsabilità previsto al paragrafo 3 del presente articolo e applicabile sul suo territorio è fissato a 25 unità monetarie. L’unità monetaria di cui al presente paragrafo corrisponde a 10/31 di grammo oro al titolo di 900 millesimi di fino. La conversione nella moneta nazionale della somma di cui al presente paragrafo viene effettuata conformemente alla legislazione dello Stato interessato.
 
-9.[^7] Il calcolo menzionato nell’ultima frase del paragrafo 7, e la conversione di cui al paragrafo 8, del presente articolo devono essere effettuati in modo da tradurre in moneta nazionale dello Stato lo stesso valore reale, per quanto possibile, di quello espresso in unità di conto al paragrafo 3 del presente articolo. Al momento del deposito di uno strumento, di cui all’articolo 3 del Protocollo alla CMR ed ogni qual volta si verifichi un cambiamento nel loro metodo di calcolo o nel valore della loro moneta nazionale in rapporto all’unità di conto o all’unità monetaria, gli Stati comunicheranno al Segretario generale dell’ONU il loro metodo di calcolo conformemente al paragrafo 7, o i risultati della conversione conformemente al paragrafo 8, del presente articolo, a seconda dei casi.
+9.[^6] Il calcolo menzionato nell’ultima frase del paragrafo 7, e la conversione di cui al paragrafo 8, del presente articolo devono essere effettuati in modo da tradurre in moneta nazionale dello Stato lo stesso valore reale, per quanto possibile, di quello espresso in unità di conto al paragrafo 3 del presente articolo. Al momento del deposito di uno strumento, di cui all’articolo 3 del Protocollo alla CMR ed ogni qual volta si verifichi un cambiamento nel loro metodo di calcolo o nel valore della loro moneta nazionale in rapporto all’unità di conto o all’unità monetaria, gli Stati comunicheranno al Segretario generale dell’ONU il loro metodo di calcolo conformemente al paragrafo 7, o i risultati della conversione conformemente al paragrafo 8, del presente articolo, a seconda dei casi.
 
 ###### Art. 24
 
@@ -519,10 +527,11 @@ Fatto a Ginevra, il diciannove maggio millenovecentocinquantasei, in un solo ese
 
 (Seguono le firme)
 
-# Campo d'applicazione il 30 agosto 2011[^8]
+Campo d’applicazione il 10 febbraio 2021
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Afghanistan | 7 ottobre | 2020 A | 5 gennaio | 2021 |
 | Albania | 20 luglio | 2006 A | 18 ottobre | 2006 |
 | Armenia | 9 giugno | 2006 A | 7 settembre | 2006 |
 | Austria | 18 luglio | 1960 | 2 luglio | 1961 |
@@ -551,14 +560,16 @@ Fatto a Ginevra, il diciannove maggio millenovecentocinquantasei, in un solo ese
 | Libano | 22 marzo | 2006 A | 20 giugno | 2006 |
 | Lituania | 17 marzo | 1993 A | 15 giugno | 1993 |
 | Lussemburgo | 20 aprile | 1964 | 19 luglio | 1964 |
-| Macedonia | 20 giugno | 1997 S | 17 settembre | 1991 |
+| Macedonia del Nord | 20 giugno | 1997 S | 17 settembre | 1991 |
 | Malta | 21 dicembre | 2007 A | 20 marzo | 2008 |
 | Marocco<sup>*</sup> | 23 febbraio | 1995 A | 24 maggio | 1995 |
 | Moldova | 26 maggio | 1993 A | 24 agosto | 1993 |
 | Mongolia | 18 settembre | 2003 A | 17 dicembre | 2003 |
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
 | Norvegia | 1° luglio | 1969 A | 29 settembre | 1969 |
-| Paesi Bassi<sup>a</sup> | 27 settembre | 1960 | 2 luglio | 1961 |
+| Oman* | 23 settembre | 2020 A | 22 dicembre | 2020 |
+| Paesi Bassi <sup>a</sup> | 27 settembre | 1960 | 2 luglio | 1961 |
+| Pakistan* | 30 maggio | 2019 A | 28 agosto | 2019 |
 | Polonia | 13 giugno | 1962 | 11 settembre | 1962 |
 | Portogallo | 22 settembre | 1969 A | 21 dicembre | 1969 |
 | Regno Unito | 21 luglio | 1967 A | 19 ottobre | 1967 |
@@ -581,14 +592,11 @@ Fatto a Ginevra, il diciannove maggio millenovecentocinquantasei, in un solo ese
 | Ucraina<sup>*</sup> | 16 febbraio | 2007 A | 17 maggio | 2007 |
 | Ungheria<sup>*</sup> | 29 aprile | 1970 A | 28 luglio | 1970 |
 | Uzbekistan | 28 settembre | 1995 A | 27 dicembre | 1995 |
-| * | Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e in inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| <sup>a</sup> | Al Regno in Europa. |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Al Regno in Europa. |  |  |  |  |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: RU 1970 850
-[^3]: Nuovo testo giusta l’art. 2 n. 1 del Prot. del 5 lug. 1978, in vigore per la Svizzera dall’8 gen. 1984 (RU 1983 1933).
+[^1]: RU 1970 850
+[^2]: Nuovo testo giusta l’art. 2 n. 1 del Prot. del 5 lug. 1978, in vigore per la Svizzera dall’8 gen. 1984 (RU 1983 1933).
+[^3]: Introdotto dall’art. 2 n. 2 del Prot. del 5 lug. 1978, in vigore per la Svizzera dall’8 gen. 1984 (RU 1983 1933).
 [^4]: Introdotto dall’art. 2 n. 2 del Prot. del 5 lug. 1978, in vigore per la Svizzera dall’8 gen. 1984 (RU 1983 1933).
-[^5]: Introdotto dall’art. 2 n. 2 del Prot. del 5 lug. 1978, in vigore per la Svizzera dall’8 gen. 1984 (RU 1983 1933).
-[^6]: RS 0.741.611.1
-[^7]: Introdotto dall’art. 2 n. 2 del Prot. del 5 lug. 1978, in vigore per la Svizzera dall’8 gen. 1984 (RU 1983 1933).
-[^8]: RU 1970 871, 1973 1776, 1981 1012, 1983 1932, 1990 1770, 1991 2270, 2005 2189, 2007 4403 e 2011 4317. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (http://www.dfae.admin.ch/trattati).
+[^5]: RS 0.741.611.1
+[^6]: Introdotto dall’art. 2 n. 2 del Prot. del 5 lug. 1978, in vigore per la Svizzera dall’8 gen. 1984 (RU 1983 1933).
