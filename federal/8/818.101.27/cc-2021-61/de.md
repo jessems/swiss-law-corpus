@@ -4,18 +4,18 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Verordnung vom 27. Januar 2021 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210208/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210208-de-xml-1.xml"
+version: "2021-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210211/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210211-de-xml-1.xml"
 format: "akn"
 ---
 
 818.101.27
 
-Verordnung <br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) im Bereich <br>des internationalen Personenverkehrs
+Verordnung<br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) im Bereich <br>des internationalen Personenverkehrs
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 27. Januar 2021 (Stand am 8. Februar 2021)
+vom 27. Januar 2021 (Stand am 11. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -254,13 +254,10 @@ Vereinigtes Königreich
 
 Vereinigte Staaten von Amerika
 
-Zypern
-
 ## 2. Gebiete der Nachbarstaaten
 
 Gebiete in Deutschland:
 
-- – Land Sachsen
 - – Land Thüringen
 
 Gebiete in Frankreich:
@@ -271,7 +268,6 @@ Gebiete in Italien:
 
 - – Region Emilia Romagna
 - – Region Friaul / Julisch Venetien
-- – Region Venetien
 
 Gebiete in Österreich:
 
