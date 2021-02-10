@@ -4,8 +4,8 @@ sr: "0.443.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/442"
 title: "Convenzione del Consiglio d'Europa del 30 gennaio 2017 sulla coproduzione cinematografica (riveduta)"
 lang: "it"
-version: "2020-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/442/20200512/it/xml/fedlex-data-admin-ch-eli-cc-2019-442-20200512-it-xml-1.xml"
+version: "2021-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/442/20210211/it/xml/fedlex-data-admin-ch-eli-cc-2019-442-20210211-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Strumento di ratifica depositato dalla Svizzera il 10 aprile 2019
 
 Entrata in vigore per la Svizzera il 1° agosto 2019
 
-(Stato 12 maggio 2020)
+(Stato 11 febbraio 2021)
 
 Preambolo
 
@@ -362,17 +362,22 @@ Allegato II
 | Luogo degli effetti visivi o delle immagini generate al computer (CGI) | 1 |
 |  | 16 |
 
-Campo d’applicazione il 12 maggio 2020
+Campo d’applicazione l’11 febbraio 2021
 
 | Stati contraenti | Ratifica Firmato senza riserva di ratifica (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Armenia<sup>*</sup> | 20 dicembre | 2020 | 1° febbraio | 2021 |
 | Bulgaria | 10 dicembre | 2019 | 1° aprile | 2020 |
+| Ceca, Repubblica<sup>*</sup> | 11 dicembre | 2020 | 1° aprile | 2021 |
 | Croazia | 28 settembre | 2018 | 1° gennaio | 2019 |
 | Danimarca | 25 gennaio | 2019 | 1° maggio | 2019 |
+| Estonia | 21 maggio | 2021 | 1° maggio | 2021 |
 | Georgia | 13 marzo | 2019 | 1° luglio | 2019 |
 | Irlanda* | 16 maggio | 2019 F | 1° settembre | 2019 |
 | Lettonia* | 17 aprile | 2019 | 1° agosto | 2019 |
 | Lituania* | 26 settembre | 2018 | 1° gennaio | 2019 |
+| Lussemburgo<sup>*</sup> | 26 gennaio | 2021 | 1° maggio | 2021 |
+| Macedonia del Nord<sup>*</sup> | 19 giugno | 2020 | 1° ottobre | 2020 |
 | Malta | 16 gennaio | 2018 | 1° maggio | 2018 |
 | Montenegro | 9 agosto | 2019 | 1° dicembre | 2019 |
 | Norvegia* | 3 marzo | 2017 | 1° ottobre | 2017 |
@@ -384,7 +389,7 @@ Campo d’applicazione il 12 maggio 2020
 | Svezia | 3 maggio | 2017 F | 1° ottobre | 2017 |
 | Svizzera | 10 aprile | 2019 | 1° agosto | 2019 |
 | Ungheria | 10 settembre | 2019 | 1° dicembre | 2020 |
-| * Riserve e dichiarazioni (conformemente all’art. 5 della Conv., le dichiarazioni concernenti le autorità competenti non sono indicate con * nel presente campo di applicazione).Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int > Explorer > Bureau des Traités > Liste complète oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni (conformemente all’art. 5 della Conv., le dichiarazioni concernenti le autorità competenti non sono indicate con * nel presente campo di applicazione).Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int > Explorer > Bureau des Traités > Liste complète oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 Autorità competente svizzera:
 

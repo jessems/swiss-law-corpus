@@ -4,8 +4,8 @@ sr: "0.443.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/442"
 title: "Übereinkommen des Europarats vom 30. Januar 2017 über die Gemeinschaftsproduktion von Kinofilmen (revidiert)"
 lang: "de"
-version: "2020-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/442/20200512/de/xml/fedlex-data-admin-ch-eli-cc-2019-442-20200512-de-xml-1.xml"
+version: "2021-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/442/20210211/de/xml/fedlex-data-admin-ch-eli-cc-2019-442-20210211-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 10. April 2019
 
 In Kraft getreten für die Schweiz am 1. August 2019
 
-(Stand am 12. Mai 2020)
+(Stand am 11. Februar 2021)
 
 *Präambel*
 
@@ -360,20 +360,24 @@ Anhang II
 | Ort der visuellen Effekte oder Bildsynthese (CGI) | 1 |
 |  | 16 |
 
-Geltungsbereich am 12. Mai 2020
+Geltungsbereich am 11. Februar 2021
 
 | Vertragsstaaten | Ratifikation Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Armenien* | 20. Dezember | 2020 | 1. Februar | 2021 |
 | Bulgarien | 10. Dezember | 2019 | 1. April | 2020 |
 | Dänemark | 25. Januar | 2019 | 1. Mai | 2019 |
+| Estland | 21. Mai | 2021 | 1. Mai | 2021 |
 | Georgien | 13. März | 2019 | 1. Juli | 2019 |
 | Irland* | 16. Mai | 2019 U | 1. September | 2019 |
 | Kroatien | 28. September | 2018 | 1. Januar | 2019 |
 | Lettland* | 17. April | 2019 | 1. August | 2019 |
 | Litauen* | 26. September | 2018 | 1. Januar | 2019 |
+| Luxemburg* | 26. Januar | 2021 | 1. Mai | 2021 |
 | Malta | 16. Januar | 2018 | 1. Mai | 2018 |
 | Montenegro | 9. August | 2019 | 1. Dezember | 2019 |
 | Niederlande* | 24. August | 2017 | 1. Dezember | 2017 |
+| Nordmazedonien* | 19. Juni | 2020 | 1. Oktober | 2020 |
 | Norwegen* | 3. März | 2017 | 1. Oktober | 2017 |
 | Polen* | 18. April | 2019 | 1. August | 2019 |
 | Schweden | 3. Mai | 2017 U | 1. Oktober | 2017 |
@@ -381,6 +385,7 @@ Geltungsbereich am 12. Mai 2020
 | Serbien | 27. November | 2018 | 1. März | 2019 |
 | Slowakei | 29. Juni | 2017 | 1. Oktober | 2017 |
 | Slowenien<sup>*</sup> | 23. Januar | 2020 | 1. Mai | 2020 |
+| Tschechische Republik* | 11. Dezember | 2020 | 1. April | 2021 |
 | Ungarn | 10. September | 2019 | 1. Januar | 2020 |
 | * Vorbehalte und Erklärungen (Erklärungen zu den in Artikel 5 genannten zuständigen Behörden dürfen in diesem Bereich nicht mit einem * gekennzeichnet werden).Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
