@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2021-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210123/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210123-fr-xml-1.xml"
+version: "2021-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210211/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210211-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>réglant les échanges d’importation, de transit et d’e
 
 (OITE-PT-DFI)
 
-du 18 novembre 2015 (Etat le 23 janvier 2021)
+du 18 novembre 2015 (Etat le 11 février 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -146,7 +146,7 @@ Annexe 1
 | 46. Décision 2008/636/CE | Décision 2008/636/CE de la Commission du 22 juillet 2008 établissant la liste des pays tiers en provenance desquels les États membres autorisent les importations d’ovules et d’embryons de l’espèce porcine, version du JO L 206 du 2.8.2008, p. 32 |
 | 47. ... |  |
 | 48. Décision 2008/698/CE | Décision 2008/698/CE de la Commission du 8 août 2008 concernant l’admission temporaire et les importations dans la Communauté de chevaux enregistrés en provenance d’Afrique du Sud, version du JO L 235 du 2.9.2008, p. 16 |
-| [tab]49. Règlement (CE) n<sup>o</sup> 798/2008 | Règlement (CE) n<sup>o</sup> 798/2008 de la Commission du 8 août 2008 établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification vétérinaire, JO L 226 du 23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2021/24, JO L 11 du 14.1.2021, p. 1 |
+| 49. Règlement (CE) n<sup>o</sup> 798/2008 | Règlement (CE) n<sup>o</sup> 798/2008 de la Commission du 8 août 2008 établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification vétérinaire, JO L 226 du 23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2021/130, JO L 40 du 4.2.2021, p. 16 |
 | 50. ... |  |
 | 51. Décision 2008/946/CE | Décision 2008/946/CE de la Commission du 12 décembre 2008 portant application de la directive 2006/88/CE du Conseil en ce qui concerne les exigences liées à la mise en quarantaine d’animaux d’aquaculture, JO L 337 du 16.12.2008, p. 94 |
 | 52. Règlement (CE) n<sup>o</sup> 1251/2008 | Règlement (CE) n<sup>o</sup> 1251/2008 de la Commission du 12 décembre 2008 portant application de la directive 2006/88/CE du Conseil en ce qui concerne les conditions et les exigences de certification applicables à la mise sur le marché et à l’importation dans la Communauté d’animaux d’aquaculture et de produits issus de ces animaux et établissant une liste des espèces vectrices, JO L 337 du 16.12.2008, p. 41; modifié en dernier lieu par le règlement d’exécution (UE) 2020/2202, JO L 438 du 28.12.2020, p. 1 |
