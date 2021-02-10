@@ -4,8 +4,8 @@ sr: "0.443.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/442"
 title: "Convention du Conseil de l'Europe du 30 janvier 2017 sur la coproduction cinématographique (révisée)"
 lang: "fr"
-version: "2020-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/442/20200512/fr/xml/fedlex-data-admin-ch-eli-cc-2019-442-20200512-fr-xml-1.xml"
+version: "2021-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/442/20210211/fr/xml/fedlex-data-admin-ch-eli-cc-2019-442-20210211-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 10 avril 2019
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> août 2019
 
-(Etat le 12 mai 2020)
+(Etat le 11 février 2021)
 
 Préambule
 
@@ -362,29 +362,34 @@ Annexe II
 | Lieu des effets visuels ou images de synthèse (CGI) | 1 |
 |  | 16 |
 
-Champ d’application le 12 mai 2020
+Champ d’application le 11 février 2021
 
 | États parties | Ratification Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Arménie<sup>*</sup> | 20 décembre | 2020 | 1<sup>er</sup> février | 2021 |
 | Bulgarie | 10 décembre | 2019 | 1<sup>er</sup> avril | 2020 |
 | Croatie | 28 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Danemark | 25 janvier | 2019 | 1<sup>er</sup> mai | 2019 |
+| Estonie | 21 mai | 2021 | 1<sup>er</sup> mai | 2021 |
 | Géorgie | 13 mars | 2019 | 1<sup>er</sup> juillet | 2019 |
 | Hongrie | 10 septembre | 2019 | 1<sup>er</sup> janvier | 2020 |
 | Irlande* | 16 mai | 2019 Si | 1<sup>er</sup> septembre | 2019 |
 | Lettonie* | 17 avril | 2019 | 1<sup>er</sup> août | 2019 |
 | Lituanie* | 26 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Luxembourg<sup>*</sup> | 26 janvier | 2021 | 1<sup>er</sup> mai | 2021 |
+| Macédoine du Nord<sup>*</sup> | 19 juin | 2020 | 1<sup>er</sup> octobre | 2020 |
 | Malte | 16 janvier | 2018 | 1<sup>er</sup> mai | 2018 |
 | Monténégro | 9 août | 2019 | 1<sup>er</sup> décembre | 2019 |
 | Norvège* | 3 mars | 2017 | 1<sup>er</sup> octobre | 2017 |
 | Pays-Bas* | 24 août | 2017 | 1<sup>er</sup> décembre | 2017 |
 | Pologne* | 18 avril | 2019 | 1<sup>er</sup> août | 2019 |
+| République tchèque<sup>*</sup> | 11 décembre | 2020 | 1<sup>er</sup> avril | 2021 |
 | Serbie | 27 novembre | 2018 | 1<sup>er</sup> mars | 2019 |
 | Slovaquie | 29 juin | 2017 | 1<sup>er</sup> octobre | 2017 |
 | Slovénie<sup>*</sup> | 23 janvier | 2020 | 1<sup>er</sup> mai | 2020 |
 | Suisse | 10 avril | 2019 | 1<sup>er</sup> août | 2019 |
 | Suède | 3 mai | 2017 Si | 1<sup>er</sup> octobre | 2017 |
-| * Réserves et déclarations (les déclarations concernant les autorités compétentes, conformément à l’art. 5 de la Convention, ne sont pas énumérées avec * dans le présent champ d’application).Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations (les déclarations concernant les autorités compétentes, conformément à l’art. 5 de la Convention, ne sont pas énumérées avec * dans le présent champ d’application).Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Autorité compétente de la Suisse:
 
