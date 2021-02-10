@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinanza del 27 gennaio 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210208/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210208-it-xml-1.xml"
+version: "2021-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210211/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210211-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>il coronavirus (COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 27 gennaio 2021 (Stato 8 febbraio 2021)
+del 27 gennaio 2021 (Stato 11 febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -212,8 +212,6 @@ Andorra
 
 Brasile
 
-Cipro
-
 Estonia
 
 Irlanda
@@ -256,20 +254,20 @@ Regno Unito
 
 Stati Uniti
 
-### 2. Regioni degli Stati limitrofi
+## 2. Regioni degli Stati limitrofi
 
 Regioni in Germania:
 
-- – Land Sassonia
 - – Land Turingia
-- [tab] Regioni in Francia:
+
+Regioni in Francia:
+
 - – Regione Provenza-Alpi-Costa Azzurra
 
 Regioni in Italia:
 
 - – Regione Emilia Romagna
 - – Regione Friuli Venezia Giulia
-- – Regione Veneto
 
 Regioni in Austria:
 

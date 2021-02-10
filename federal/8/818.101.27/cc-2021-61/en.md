@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinance of 27 January 2021 on Measures to Combat the Coronavirus (COVID-19) in International Passenger Transport (COVID-19 Ordinance on International Passenger Transport Measures)"
 lang: "en"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210208/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210208-en-xml-1.xml"
+version: "2021-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210211/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210211-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>on Measures to Combat <br>the Coronavirus (COVID-19) in <br>Intern
 
 (COVID-19 Ordinance on International Passenger Transport Measures)
 
-of 27 January 2021 (Status as of 8 February 2021)
+of 27 January 2021 (Status as of 11 February 2021)
 
 The Swiss Federal Council,
 
@@ -25,7 +25,7 @@ on the basis of Article 41 paragraphs 1 and 3 of the Epidemics Act of <br>28 Sep
 
 ordains:
 
-# Section 1: Purpose and Subject Matter
+# Section 1 Purpose and Subject Matter
 
 ###### Art. 1
 
@@ -41,7 +41,7 @@ It regulates the following matters for persons who enter Switzerland from a coun
 
 <sup>3</sup> It further regulates recording the contact data of persons who enter Switzerland by rail, bus, ship or aircraft from a country or region that does not have an increased risk of infection.
 
-# Section 2: Countries and Regions with an Increased Risk of Infection
+# Section 2 Countries and Regions with an Increased Risk of Infection
 
 ###### Art. 2
 
@@ -60,7 +60,7 @@ There is an increased risk of infection with Sars-CoV-2A in a country or region 
 
 <sup>4</sup> Regions on the border with Switzerland which have close economic, social and cultural ties with Switzerland may be exempted from inclusion in the lists mentioned in paragraph 2 even if they meet the requirements set out in paragraph 1.
 
-# Section 3: Recording Contact Data
+# Section 3 Recording Contact Data
 
 ###### Art. 3 Obligations for persons entering Switzerland
 
@@ -111,7 +111,7 @@ As soon as it is notified that a person infected with Sars-CoV-2 has entered Swi
 
 <sup>5</sup> The cantons shall destroy the data one month after they have received the same from the FOPH.
 
-# Section 4: Testing, Quarantine, and Notification Requirements for Persons entering Switzerland
+# Section 4 Testing, Quarantine, and Notification Requirements for Persons entering Switzerland
 
 ###### Art. 7 Requirement to be tested and to quarantine
 
@@ -175,7 +175,7 @@ The following persons are exempted from the requirement to be tested and to quar
 
 Any person who is required to go into quarantine on entry in accordance with this Ordinance must notify the competent cantonal authority within two days of their arrival in Switzerland and follow the instructions they are given by this authority.
 
-# Section 5: Checks and Reports by Border Control Authorities
+# Section 5 Checks and Reports by Border Control Authorities
 
 ###### Art. 10
 
@@ -190,7 +190,7 @@ The border control authorities may conduct risk-based checks on persons entering
 
 <sup>3</sup> The border control authorities may impose fixed penalty fines.
 
-# Section 6: Final Provisions
+# Section 6 Final Provisions
 
 ###### Art. 11 Repeal and amendment of other legislation
 
@@ -213,8 +213,6 @@ Annex 1
 Andorra
 
 Brazil
-
-Cyprus
 
 Czech Republic
 
@@ -262,7 +260,6 @@ United States of America
 
 Regions in Germany:
 
-- – State of Saxony
 - – State of Thüringen
 
 Regions in France:
@@ -273,7 +270,6 @@ Regions in Italy:
 
 - – Region of Emilia Romagna
 - – Region of Friuli Venezia Giulia
-- – Region of Veneto
 
 Regions in Austria:
 
