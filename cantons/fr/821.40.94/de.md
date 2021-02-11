@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.94"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Bars, Discos und Restaurants»)"
 lang: "de"
-version: "2021-01-13"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.94/versions/6723/show_as_json"
+version: "2021-02-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.94/versions/6770/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung de
 
 (KWPV-Gastro-COVID-19)
 
-vom 24.11.2020 (Fassung in Kraft getreten am 13.01.2021)
+vom 24.11.2020 (Fassung in Kraft getreten am 12.02.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -115,22 +115,7 @@ beschliesst:
 
 <sup>4</sup> Bei Erneuerung des Gesuchs müssen nur die Belege nach Absatz 1 Bst. c Ziff. 2, 3, 4 und 5 für den Monat, auf den sich das Gesuch bezieht, erneut eingereicht werden.
 
-###### Art. 4a Vorgezogene Aktivierung der Massnahme in Form einer «Sofortmassnahme»
-
-<sup>1</sup> In Ergänzung von Artikel 3 und 4 gelten die folgenden Bedingungen für die Bearbeitung der Gesuche infolge der vorgezogenen Aktivierung der Massnahme in Form einer «Sofortmassnahme»:
-
-- a) Empfängerkreis: Ein Gesuch stellen können die Personen im Sinne von Artikel 3 Abs. 1 Bst. a, deren öffentlich zugängliche Einrichtung oder Betrieb im Sinne von Artikel 1 der Verordnung vom 16. November 2020 über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde (BMSV-COVID-19) auf behördliche Anordnung geschlossen wurde.
-- b) Dauer des Beitrags: Die Impulsmassnahme, die in Form einer «Sofortmassnahme» vorgezogen aktiviert wird, gilt ab dem 1. November 2020 bis spätestens am 31. Januar 2021.
-- c) Gesuchstellung: ab dem 4. Januar 2021.
-- d) Aufhebung von Ausschlussbestimmungen: Artikel 3 Abs. 2 Bst. b und c sind nicht auf die «Sofortmassnahme» nach diesem Artikel anwendbar.
-- e) Ergänzende Unterlagen, Erleichterungen: Die in Artikel 4 Abs. 1 Bst. c Ziff. 5 verlangte Abrechnung der Kurzarbeitsentschädigung muss nicht eingereicht werden.
-- f) Selbstdeklaration: Die Bestätigungen, die mit den ergänzenden Unterlagen nach Artikel 4 Abs. 1 Bst. c Ziff. 6 bis 9 verlangt werden, erfolgen durch Selbstdeklaration.
-
-<sup>2</sup> Der FTV wird Kontrollen durchführen.
-
-<sup>3</sup> Die Anforderungen an den Gesundheitsschutz gemäss der Verordnung vom 10. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus bleiben vorbehalten.
-
-<sup>4</sup> Die zusätzlichen Mittel, die für die Finanzierung des Gesuchs nötig sind, werden in Ergänzung der in Artikel 2 Abs. 1 festgelegten Mittel mit dem Betrag verrechnet, der für Härtefälle im Sinne von Artikel 6 Abs. 3 des Gesetzes vom 14. Oktober 2020 zur Genehmigung der Sofortmassnahmen des Staatsrats zur Bewältigung der COVID-19-Epidemie bestimmt ist.
+###### Art. 4a …
 
 ###### Art. 5 Entscheid- und Finanzkompetenzen
 
@@ -180,6 +165,7 @@ beschliesst:
 | 14.12.2020 | Art. 3 Abs. 2, a) | geändert | 04.01.2021 | 2020_181 |
 | 22.12.2020 | Art. 4a | eingefügt | 22.12.2020 | 2020_188 |
 | 13.01.2021 | Art. 4a Abs. 1, b) | geändert | 13.01.2021 | 2021_005 |
+| 08.02.2021 | Art. 4a | aufgehoben | 12.02.2021 | 2021_015 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -188,4 +174,5 @@ beschliesst:
 | Erlass | Grunderlass | 24.11.2020 | 24.11.2020 | 2020_162 |
 | Art. 3 Abs. 2, a) | geändert | 14.12.2020 | 04.01.2021 | 2020_181 |
 | Art. 4a | eingefügt | 22.12.2020 | 22.12.2020 | 2020_188 |
+| Art. 4a | aufgehoben | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 4a Abs. 1, b) | geändert | 13.01.2021 | 13.01.2021 | 2021_005 |
