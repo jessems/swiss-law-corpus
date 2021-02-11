@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "505.11"
 title: "Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2021-01-29"
-source: "https://www.lexfind.ch/tolv/195012/de"
+version: "2021-02-12"
+source: "https://www.lexfind.ch/tolv/199243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33308"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über Härtefallmassnahmen für Unternehmen im
 Zusammenhang mit Covid-19 (Härtefallverordnung BL)
-Vom 26. Januar 2021 (Stand 29. Januar 2021)
+Vom 26. Januar 2021 (Stand 12. Februar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -70,9 +70,11 @@ b.
 und einer branchenspezifischen Fixkostenquote (Fixkosten in Prozent
 des Umsatzes) gemäss Anhang 1.
 3
-Bei besonderer Betroffenheit kann der Anteil gemäss Abs. 2 Bst. a um maximal 10 Prozentpunkte erhöht werden.
+Bei Branchen gemäss Anhang 2, welche besondere Härte erleiden, wird der
+Anteil gemäss Abs. 2 Bst. a um maximal 10 Prozentpunkte erhöht. *
 4
-Die Dauer der Schliessung wird auf ganze Monate aufgerundet.
+Die Schliessungsdauer nach Abs. 2 Bst. a bemisst sich an der auf ganze Monate gerundeten Dauer der behördlich angeordneten Schliessungen im Kanton
+Basel-Landschaft. *
 5
 Es gelten die Mindestanforderungen und Höchstgrenzen gemäss Art. 2–4
 und Art. 8 Abs. 2 und 4 der Covid-19-Härtefallverordnung des Bundes.
@@ -102,7 +104,6 @@ Vermögens- und Kapitalsituation
 In Bezug auf Art. 4 Abs. 1 der Covid-19-Härtefallverordnung des Bundes gilt
 für Rückerstattungen oder für Darlehen an Eigentümer oder an ausländische
 Gruppengesellschaften eine Wesentlichkeitsgrenze von maximal 10 % des Afonds-perdu-Beitrags, jedoch maximal CHF 10'000.–.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.006
@@ -305,6 +306,46 @@ Erstfassung
 
 GS 2021.006
 
+12.02.2021
+
+12.02.2021
+
+§ 3 Abs. 3
+
+geändert
+
+GS 2021.013
+
+12.02.2021
+
+12.02.2021
+
+§ 3 Abs. 4
+
+geändert
+
+GS 2021.013
+
+12.02.2021
+
+12.02.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.013
+
+12.02.2021
+
+12.02.2021
+
+Anhang 2
+
+eingefügt
+
+GS 2021.013
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.006
@@ -334,33 +375,81 @@ Erstfassung
 
 GS 2021.006
 
+§ 3 Abs. 3
+
+12.02.2021
+
+12.02.2021
+
+geändert
+
+GS 2021.013
+
+§ 3 Abs. 4
+
+12.02.2021
+
+12.02.2021
+
+geändert
+
+GS 2021.013
+
+Anhang 1
+
+12.02.2021
+
+12.02.2021
+
+Inhalt geändert
+
+GS 2021.013
+
+Anhang 2
+
+12.02.2021
+
+12.02.2021
+
+eingefügt
+
+GS 2021.013
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.006
 
 1
 
-Anhang zu SGS 505.11, Stand 29.01.2021
+Anhang 1 zu SGS 505.11, Stand 12.02.2021
 
-Anhang 1
-NOGA
+Anhang 1: Fixkostenquoten nach Branchen gemäss
+Bundesamt für Statistik
+NOGA Bezeichnung
 08
 
-Bezeichnung
+Fixkostenquote
+(Fixkosten/
+Umsatz)
 
 08
 
 Gewinnung von Steinen und Erden, sonstiger Bergbau
 
+27,9 %
+
 09
+
+Erbringung von Dienstleistungen für den Bergbau und
+für die Gewinnung von Steinen und Erden
 
 20,8 %
 
 10
 
-Erbringung von Dienstleistungen für den Bergbau und
-für die Gewinnung von Steinen und Erden
 Herstellung von Nahrungs- und Futtermitteln
+
+21,4 %
 
 11
 
@@ -378,7 +467,7 @@ Tabakverarbeitung
 
 Herstellung von Textilien
 
-23,l0 %
+23,0 %
 
 14
 
@@ -396,17 +485,27 @@ Herstellung von Leder, Lederwaren und Schuhen
 
 Herstellung von Holz-, Flecht-, Korb- und Korkwaren
 (ohne Möbel)
-Herstellung von Papier, Pappe und Waren daraus
 
 19,2 %
+
+17
+
+Herstellung von Papier, Pappe und Waren daraus
+
+20,8 %
+
+18
+
+Herstellung von Druckerzeugnissen; Vervielfältigung
+von bespielten Ton-, Bild- und Datenträgern
 
 24,0 %
 
 19
 
-Herstellung von Druckerzeugnissen; Vervielfältigung
-von bespielten Ton-, Bild- und Datenträgern
 Kokerei und Mineralölverarbeitung
+
+18,7 %
 
 20
 
@@ -428,12 +527,15 @@ Herstellung von Gummi- und Kunststoffwaren
 
 23
 
+Herstellung von Glas und Glaswaren, Keramik, Verarbeitung von Steinen und Erden
+
 24,9 %
 
 24
 
-Herstellung von Glas und Glaswaren, Keramik, Verarbeitung von Steinen und Erden
 Metallerzeugung und -bearbeitung
+
+19,6 %
 
 25
 
@@ -443,12 +545,18 @@ Herstellung von Metallerzeugnissen
 
 26
 
+Herstellung von Datenverarbeitungsgeräten, elektronischen und optischen Erzeugnissen
+
 27,5 %
 
+2
+
+Anhang 1 zu SGS 505.11, Stand 12.02.2021
 27
 
-Herstellung von Datenverarbeitungsgeräten, elektronischen und optischen Erzeugnissen
 Herstellung von elektrischen Ausrüstungen
+
+20,0 %
 
 28
 
@@ -474,24 +582,6 @@ Herstellung von Möbeln
 
 22,9 %
 
-17
-18
-
-Fixkostenquote
-(Fixkosten/Umsatz)
-27,9 %
-
-21,4 %
-
-20,8 %
-
-18,7 %
-
-19,6 %
-
-20,0 %
-
-2
 32
 
 Herstellung von sonstigen Waren
@@ -500,12 +590,15 @@ Herstellung von sonstigen Waren
 
 33
 
+Reparatur und Installation von Maschinen und Ausrüstungen
+
 18,9 %
 
 35
 
-Reparatur und Installation von Maschinen und Ausrüstungen
 Energieversorgung
+
+14,7 %
 
 36
 
@@ -521,14 +614,23 @@ Abwasserentsorgung
 
 38
 
+Sammlung, Behandlung und Beseitigung von Abfällen;
+Rückgewinnung
+
 25,2 %
+
+39
+
+Beseitigung von Umweltverschmutzungen und sonstige
+Entsorgung
+
+31,4 %
 
 41
 
-Sammlung, Behandlung und Beseitigung von Abfällen;
-Rückgewinnung
-Beseitigung von Umweltverschmutzungen und sonstige Entsorgung
 Hochbau
+
+18,4 %
 
 42
 
@@ -538,14 +640,22 @@ Tiefbau
 
 43
 
+Vorbereitende Baustellenarbeiten, Bauinstallation und
+sonstiges Ausbaugewerbe
+
 20,4 %
+
+45
+
+Handel mit Motorfahrzeugen; Instandhaltung und Reparatur von Motorfahrzeugen
+
+10,2 %
 
 46
 
-Vorbereitende Baustellenarbeiten, Bauinstallation und
-sonstiges Ausbaugewerbe
-Handel mit Motorfahrzeugen; Instandhaltung und Reparatur von Motorfahrzeugen
 Grosshandel (ohne Handel mit Motorfahrzeugen)
+
+6,2 %
 
 47
 
@@ -573,12 +683,15 @@ Luftfahrt
 
 52
 
+Lagerei sowie Erbringung von sonstigen Dienstleistungen für den Verkehr
+
 22,6 %
 
 53
 
-Lagerei sowie Erbringung von sonstigen Dienstleistungen für den Verkehr
 Post-, Kurier- und Expressdienste
+
+29,0 %
 
 55
 
@@ -592,6 +705,9 @@ Gastronomie
 
 30,2 %
 
+3
+
+Anhang 1 zu SGS 505.11, Stand 12.02.2021
 58
 
 Verlagswesen
@@ -600,14 +716,16 @@ Verlagswesen
 
 59
 
+Herstellung, Verleih und Vertrieb von Filmen und Fernsehprogrammen; Kinos; Tonstudios und Verlegen
+von Musik
+
 31,8 %
 
 60
 
-Herstellung, Verleih und Vertrieb von Filmen und
-Fernsehprogrammen; Kinos; Tonstudios und Verlegen
-von Musik
 Rundfunkveranstalter
+
+26,3 %
 
 61
 
@@ -618,31 +736,15 @@ Telekommunikation
 62
 
 Erbringung von Dienstleistungen der Informationstechnologie
-Informationsdienstleistungen
 
 27,2 %
 
-39
-
-45
-
 63
 
-14,7 %
-
-31,4 %
-18,4 %
-
-10,2 %
-6,2 %
-
-29,0 %
-
-26,3 %
+Informationsdienstleistungen
 
 25,8 %
 
-3
 68
 
 Grundstücks- und Wohnungswesen
@@ -657,13 +759,21 @@ Rechts- und Steuerberatung, Wirtschaftsprüfung
 
 70
 
+Verwaltung und Führung von Unternehmen und Betrieben; Unternehmensberatung
+
 35,8 %
+
+71
+
+Architektur- und Ingenieurbüros; technische, physikalische und chemische Untersuchung
+
+24,3 %
 
 72
 
-Verwaltung und Führung von Unternehmen und Betrieben; Unternehmensberatung
-Architektur- und Ingenieurbüros; technische, physikalische und chemische Untersuchung
 Forschung und Entwicklung
+
+30,9 %
 
 73
 
@@ -673,12 +783,15 @@ Werbung und Marktforschung
 
 74
 
+Sonstige freiberufliche, wissenschaftliche und technische Tätigkeiten
+
 27,2 %
 
 75
 
-Sonstige freiberufliche, wissenschaftliche und technische Tätigkeiten
 Veterinärwesen
+
+20,2 %
 
 77
 
@@ -694,12 +807,15 @@ Vermittlung und Überlassung von Arbeitskräften
 
 79
 
+Reisebüros, Reiseveranstalter und Erbringung sonstiger Reservierungsdienstleistungen
+
 10,6 %
 
 80
 
-Reisebüros, Reiseveranstalter und Erbringung sonstiger Reservierungsdienstleistungen
 Wach- und Sicherheitsdienste sowie Detekteien
+
+26,8 %
 
 81
 
@@ -709,13 +825,16 @@ Gebäudebetreuung; Garten- und Landschaftsbau
 
 82
 
+Erbringung von wirtschaftlichen Dienstleistungen für
+Unternehmen und Privatpersonen a. n. g.
+
 28,1 %
 
 85
 
-Erbringung von wirtschaftlichen Dienstleistungen für
-Unternehmen und Privatpersonen a. n. g.
 Erziehung und Unterricht
+
+45,7 %
 
 87
 
@@ -729,6 +848,9 @@ Sozialwesen (ohne Heime)
 
 41,7 %
 
+4
+
+Anhang 1 zu SGS 505.11, Stand 12.02.2021
 90
 
 Kreative, künstlerische und unterhaltende Tätigkeiten
@@ -738,38 +860,125 @@ Kreative, künstlerische und unterhaltende Tätigkeiten
 91
 
 Bibliotheken, Archive, Museen, botanische und zoologische Gärten
-Spiel-, Wett- und Lotteriewesen
 
 108,0 %
 
-Erbringung von Dienstleistungen des Sports, der Unterhaltung und der Erholung
-Interessenvertretungen sowie kirchliche und sonstige
-religiöse Vereinigungen (ohne Sozialwesen und Sport)
-Reparatur von Datenverarbeitungsgeräten und Gebrauchsgütern
-Erbringung von sonstigen überwiegend persönlichen
-Dienstleistungen
-
-28,0 %
-
-71
-
 92
-93
-94
-95
-96
 
-24,3 %
-30,9 %
-
-20,2 %
-
-26,8 %
-
-45,7 %
+Spiel-, Wett- und Lotteriewesen
 
 37,1 %
 
+93
+
+Erbringung von Dienstleistungen des Sports, der Unterhaltung und der Erholung
+
+28,0 %
+
+94
+
+Interessenvertretungen sowie kirchliche und sonstige
+religiöse Vereinigungen (ohne Sozialwesen und
+Sport)
+
 42,4 %
+
+95
+
+Reparatur von Datenverarbeitungsgeräten und Gebrauchsgütern
+
 19,7 %
+
+96
+
+Erbringung von sonstigen überwiegend persönlichen
+Dienstleistungen
+
 30,9 %
+
+1
+
+Anhang 2 zu SGS 505.11, Stand 12.02.2021
+
+Anhang 2: Erhöhungsberechtigte Branchen gemäss
+Bundesamt für Statistik
+NOGA 08
+
+Bezeichnung
+
+561001
+
+Restaurants, Imbissstuben, Tea-Rooms und Gelaterias
+
+561002
+
+Restaurants mit Beherbergungsangebot
+
+561003
+
+Verwaltung von Restaurantbetrieben
+
+563001
+
+Bars
+
+563002
+
+Diskotheken, Dancings, Night Clubs
+
+900101
+
+Theater- und Ballettgruppen
+
+900102
+
+Orchester, Chöre, Musiker
+
+900400
+
+Betrieb von Kultur- und Unterhaltungseinrichtungen
+
+910100
+
+Bibliotheken und Archive
+
+910200
+
+Museen
+
+910300
+
+Betrieb von historischen Stätten und Gebäuden und ähnlichen
+Attraktionen
+
+910400
+
+Botanische und zoologische Gärten sowie Naturparks
+
+931100
+
+Betrieb von Sportanlagen
+
+931200
+
+Sportvereine
+
+931300
+
+Gymnastik- und Fitnesszentren
+
+931900
+
+Erbringung von sonstigen Dienstleistungen des Sports
+
+932100
+
+Vergnügungs- und Themenparks
+
+932900
+
+Erbringung von Dienstleistungen der Unterhaltung und der Erholung a. n. g.
+
+960401
+
+Saunas, Solarien
