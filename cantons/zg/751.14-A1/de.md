@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.14-A1"
 title: "Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW)"
 lang: "de"
-version: "2014-12-06"
-source: "https://www.lexfind.ch/tolv/117305/de"
+version: "2021-02-13"
+source: "https://www.lexfind.ch/tolv/199209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21347"
 format: "pdf"
 ---
@@ -17,8 +17,12 @@ Gesetz
 über Strassen und Wege (Anhang 1: Verzeichnis der
 Kantonsstrassen gemäss § 5 GSW)
 (GSW)
-Vom 30. Mai 1996 (Stand 6. Dezember 2014)
+Vom 30. Mai 1996 (Stand 13. Februar 2021)
 
+Der Regierungsrat des Kantons Zug,
+gestützt auf § 5 Abs. 1 und § 9 Abs. 1 und 2 des Gesetzes über Strassen und
+Wege vom 30. Mai 1996 (GSW)1), *
+beschliesst:
 § 1
 1
 Strassen (Strassennummer und Beschrieb des Strassenverlaufs)
@@ -48,6 +52,19 @@ Adrian) und Erlenplatz – Vorstadt – Postplatz
 
 Sihlbrugg (Strasse 4) – Grenze ZG/ZH (Sihlbrücke)
 
+1)
+
+BGS 751.14
+
+GS 25, 319
+
+1
+
+751.14-A1
+Nummer Beschrieb
+
+2
+
 368
 
 Zollweid (Strasse 25) – Hünenberg – Holzhäusern – Buonas – Risch –
@@ -66,15 +83,6 @@ Knonau)
 A
 
 Rotkreuz (Strasse B) – Grenze ZG/LU (bei Meierskappel)
-
-GS 25, 319
-
-1
-
-751.14-A1
-Nummer Beschrieb
-
-2
 
 B
 
@@ -135,6 +143,8 @@ P
 Sihlbrugg (Strasse 338) – Neuheim – Edlibach – Schmittli (Strasse
 381)
 
+751.14-A1
+Nummer Beschrieb
 Q
 
 Nidfuren (Strasse 381) – Edlibach – Menzingen – Finstersee – Grenze
@@ -157,7 +167,6 @@ U
 
 Feldstrasse (Strasse 4) – Baarerstrasse (Strasse 4b)
 
-751.14-A1
 § 2
 Brücken
 1
@@ -166,7 +175,7 @@ unterhalten:
 a) * Holzbrücke Sins, Hünenberg
 b) * Mühlauerbrücke, Hünenberg
 c) * Steinbogenbrücke Lorzentobel inkl. Zufahrtsstrecken, Baar und Menzingen
-d) * Alte Sagentobelbrücke, Walchwil
+d) * …
 2
 Folgende Brücke steht im Eigentum des Kantons und wird von der
 Gemeinde unterhalten:
@@ -194,6 +203,10 @@ Erlass
 § 2 Abs. 1, d)
 02.12.2014 06.12.2014
 § 2 Abs. 2, a)
+19.06.2018 13.02.2021
+Ingress
+19.06.2018 13.02.2021
+§ 2 Abs. 1, d)
 
 4
 
@@ -210,32 +223,52 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+aufgehoben
 
 GS 2014/064
 GS 2014/064
 GS 2014/064
 GS 2014/064
 GS 2014/064
+GS 2021/009
+GS 2021/009
 
 751.14-A1
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 § 1 Abs. 1, Tabelle, "G" / "Beschrieb"
 § 1 Abs. 1, Tabelle, "H" / "Beschrieb"
 § 2 Abs. 1, a)
 § 2 Abs. 1, b)
 § 2 Abs. 1, c)
 § 2 Abs. 1, d)
+§ 2 Abs. 1, d)
 § 2 Abs. 2, a)
 
-Beschluss Inkrafttreten Änderung GS Fundstelle
-30.05.1996 05.02.2010
-Erstfassung GS 25, 319
-14.07.2009 13.11.2013
+Beschluss
+30.05.1996
+19.06.2018
+14.07.2009
+
+Inkrafttreten
+05.02.2010
+13.02.2021
+13.11.2013
+
+Änderung
+Erstfassung
 geändert
+geändert
+
+GS Fundstelle
+GS 25, 319
+GS 2021/009
 GS 2014/014
+
 14.07.2009 13.11.2013
 
 geändert
@@ -246,24 +279,28 @@ GS 2014/014
 02.12.2014
 02.12.2014
 02.12.2014
+19.06.2018
 02.12.2014
 
 geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 geändert
 
 GS 2014/064
 GS 2014/064
 GS 2014/064
 GS 2014/064
+GS 2021/009
 GS 2014/064
 
 06.12.2014
 06.12.2014
 06.12.2014
 06.12.2014
+13.02.2021
 06.12.2014
 
 5
