@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.14-A1"
 title: "Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW)"
 lang: "de"
-version: "2014-12-06"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.14-A1/versions/1387/show_as_json"
+version: "2021-02-13"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.14-A1/versions/2215/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21347"
 format: "lexwork"
 ---
@@ -15,7 +15,13 @@ Gesetz<br>über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gem
 
 (GSW)
 
-Vom 30. Mai 1996 (Stand 6. Dezember 2014)
+Vom 30. Mai 1996 (Stand 13. Februar 2021)
+
+Der Regierungsrat des Kantons Zug,
+
+gestützt auf § 5 Abs. 1 und § 9 Abs. 1 und 2 des Gesetzes über Strassen und Wege vom 30. Mai 1996 (GSW)[^1], \*
+
+beschliesst:
 
 ###### § 1
 
@@ -59,7 +65,7 @@ Vom 30. Mai 1996 (Stand 6. Dezember 2014)
 - a) \* Holzbrücke Sins, Hünenberg
 - b) \* Mühlauerbrücke, Hünenberg
 - c) \* Steinbogenbrücke Lorzentobel inkl. Zufahrtsstrecken, Baar und Menzingen
-- d) \* Alte Sagentobelbrücke, Walchwil
+- d) \* …
 
 <sup>2</sup> Folgende Brücke steht im Eigentum des Kantons und wird von der Gemeinde unterhalten:
 
@@ -79,16 +85,22 @@ GS 25, 319
 | 02.12.2014 | 06.12.2014 | § 2 Abs. 1, c) | geändert | GS 2014/064 |
 | 02.12.2014 | 06.12.2014 | § 2 Abs. 1, d) | eingefügt | GS 2014/064 |
 | 02.12.2014 | 06.12.2014 | § 2 Abs. 2, a) | geändert | GS 2014/064 |
+| 19.06.2018 | 13.02.2021 | Ingress | geändert | GS 2021/009 |
+| 19.06.2018 | 13.02.2021 | § 2 Abs. 1, d) | aufgehoben | GS 2021/009 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.05.1996 | 05.02.2010 | Erstfassung | GS 25, 319 |
+| Ingress | 19.06.2018 | 13.02.2021 | geändert | GS 2021/009 |
 | § 1 Abs. 1, Tabelle, "G" / "Beschrieb" | 14.07.2009 | 13.11.2013 | geändert | GS 2014/014 |
 | § 1 Abs. 1, Tabelle, "H" / "Beschrieb" | 14.07.2009 | 13.11.2013 | geändert | GS 2014/014 |
 | § 2 Abs. 1, a) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
 | § 2 Abs. 1, b) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
 | § 2 Abs. 1, c) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
 | § 2 Abs. 1, d) | 02.12.2014 | 06.12.2014 | eingefügt | GS 2014/064 |
+| § 2 Abs. 1, d) | 19.06.2018 | 13.02.2021 | aufgehoben | GS 2021/009 |
 | § 2 Abs. 2, a) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
+
+[^1]: BGS 751.14
