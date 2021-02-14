@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.15"
 title: "Kantonsratsbeschluss über den Kantonsstrassenplan"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.15/versions/2986/show_as_json"
+version: "2021-02-15"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.15/versions/3124/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15655"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss<br>über den Kantonsstrassenplan
 
-vom 28.09.1987 (Stand 01.01.2020)
+vom 28.09.1987 (Stand 15.02.2021)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -97,7 +97,7 @@ nGS 23–41
 
 # Anhänge
 
-- [Anhang 1: Kantonsstrassenpläne](https://www.gesetzessammlung.sg.ch/api/annex_document_dictionaries/1671)
+- [Anhang 1: Kantonsstrassenpläne](https://www.gesetzessammlung.sg.ch/api/annex_document_dictionaries/2270)
 
 # \* Änderungstabelle - Nach Bestimmung
 
@@ -106,6 +106,7 @@ nGS 23–41
 | Erlass | Grunderlass | 23–41 | 28.09.1987 | 01.01.1989 |
 | Anhang 1 | Inhalt geändert | 2013-018 | 18.09.2013 | 01.01.2013 |
 | Anhang 1 | Inhalt geändert | 2020-001 | 19.09.2018 | 01.01.2020 |
+| Anhang 1 | Inhalt geändert | 2021-022 | 15.02.2021 | 15.02.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -114,10 +115,11 @@ nGS 23–41
 | 28.09.1987 | 01.01.1989 | Erlass | Grunderlass | 23–41 |
 | 18.09.2013 | 01.01.2013 | Anhang 1 | Inhalt geändert | 2013-018 |
 | 19.09.2018 | 01.01.2020 | Anhang 1 | Inhalt geändert | 2020-001 |
+| 15.02.2021 | 15.02.2021 | Anhang 1 | Inhalt geändert | 2021-022 |
 
 [^1]: ABl 1986, 1585 und 1706.
 [^2]: sGS 732.1.
-[^3]: nGS 23–41. Vom Grossen Rat erlassen am 28. September 1987; in Vollzug ab 1. Januar 1989. Geändert durch Ziff. 5 des GRB über den Bau einer Thurbrücke bei Lütisburg samt Geh- und Radweg entlang der Toggenburger Strasse vom 7. April 1994, nGS 29–26 (sGS 732.43); Nachtrag vom 28. September 1995, nGS 30–128; II. Nachtrag vom 24. September 1997, nGS 37–48; III. Nachtrag vom 29. November 2001, nGS 37–49; IV. Nachtrag vom 25. September 2006, nGS 41–84; Art. 11 des G über die Umsetzung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen vom 23. September 2007, nGS 43–40 (sGS 813.6); V. Nachtrag vom 24. September 2008, nGS 43–157; VI. Nachtrag vom 1. Dezember 2009, nGS 45–37; VII. Nachtrag vom 1. Dezember 2009, nGS 45–38; VIII. Nachtrag vom 16. Februar 2011, nGS 46–82; IX. Nachtrag vom 18. September 2013, nGS 2013-018; X. Nachtrag vom 24. November 2014, nGS 2015-014; XI. Nachtrag vom 19. September 2018, nGS 2020-001.
+[^3]: nGS 23–41. Vom Grossen Rat erlassen am 28. September 1987; in Vollzug ab 1. Januar 1989. Geändert durch Ziff. 5 des GRB über den Bau einer Thurbrücke bei Lütisburg samt Geh- und Radweg entlang der Toggenburger Strasse vom 7. April 1994, nGS 29–26 (sGS 732.43); Nachtrag vom 28. September 1995, nGS 30–128; II. Nachtrag vom 24. September 1997, nGS 37–48; III. Nachtrag vom 29. November 2001, nGS 37–49; IV. Nachtrag vom 25. September 2006, nGS 41–84; Art. 11 des G über die Umsetzung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen vom 23. September 2007, nGS 43–40 (sGS 813.6); V. Nachtrag vom 24. September 2008, nGS 43–157; VI. Nachtrag vom 1. Dezember 2009, nGS 45–37; VII. Nachtrag vom 1. Dezember 2009, nGS 45–38; VIII. Nachtrag vom 16. Februar 2011, nGS 46–82; IX. Nachtrag vom 18. September 2013, nGS 2013-018; X. Nachtrag vom 24. November 2014, nGS 2015-014; XI. Nachtrag vom 19. September 2018, nGS 2020-001; XII. Nachtrag vom 15. Februar 2021, nGS 2021-022.
 [^4]: sGS 732.1.
 [^5]: sGS 732.1.
 [^6]: nGS 45–37.
