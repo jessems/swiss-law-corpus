@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "150.250"
 title: "Decreto esecutivo concernente l'annullamento e il rinvio delle elezioni comunali per il periodo 2020-2024"
 lang: "it"
-version: "2020-05-15"
-source: "https://www.lexfind.ch/tolv/188278/it"
+version: "2021-02-15"
+source: "https://www.lexfind.ch/tolv/199223/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32351"
 format: "pdf"
 ---
@@ -16,12 +16,9 @@ per il periodo 2020-2024
 (del 18 marzo 2020)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-–
-–
-–
-–
+-
 
-–
+-
 
 richiamata la risoluzione n. 1262 dell’11 marzo 2020 con la quale il Consiglio di Stato ha
 dichiarato lo stato di necessità su tutto il territorio del Cantone Ticino;
@@ -64,21 +61,27 @@ Art. 62
 Il Consiglio di Stato, per il tramite dei suoi servizi, informa i Comuni e i Consorzi e
 impartisce le direttive per la gestione del rinvio delle elezioni e per l’applicazione del presente
 decreto esecutivo.
-Art. 7
-Il presente decreto esecutivo è pubblicato sul sito del Cantone (pubblicazione
-straordinaria ex art. 9 LPU), entra in vigore immediatamente3 ed esplica i suoi effetti fino alla
-conclusione del rinnovo degli organi comunali per il periodo 2020-2024.
+Art. 6a3 Le sedute dei sorteggi previsti dalla LEDP possono essere effettuate anche mediante
+diffusione audio e video in tempo reale oppure limitando la presenza ai rappresentanti delle liste
+secondo l’articolo 46 LEDP.
 
 Art. introdotto dal DE 13.5.2020; in vigore dal 15.5.2020 - BU 2020, 174.
 Art. modificato dal DE 13.5.2020; in vigore dal 15.5.2020 - BU 2020, 174.
-3 Entrata in vigore: 18 marzo 2020 - BU 2020, 83.
+3 Art. introdotto dal DE 3.2.2021; in vigore dal 15.2.2021 - BU 2021, 65.
 1
 2
 
 1
 
 150.250
+Art. 7
+Il presente decreto esecutivo è pubblicato sul sito del Cantone (pubblicazione
+straordinaria ex art. 9 LPU), entra in vigore immediatamente4 ed esplica i suoi effetti fino alla
+conclusione del rinnovo degli organi comunali per il periodo 2020-2024.
 Pubblicato straordinariamente nel sito internet del Cantone il 18 marzo 2020 e ordinariamente nel
 BU 2020, 83.
 
+4
+
+Entrata in vigore: 18 marzo 2020 - BU 2020, 83.
 2
