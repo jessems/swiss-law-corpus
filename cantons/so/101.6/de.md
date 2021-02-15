@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.6"
 title: "Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2021-01-20"
-source: "https://www.lexfind.ch/tolv/194284/de"
+version: "2021-02-16"
+source: "https://www.lexfind.ch/tolv/199224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33160"
 format: "pdf"
 ---
@@ -13,15 +13,14 @@ format: "pdf"
 Verordnung über Härtefallmassnahmen
 für Unternehmen im Zusammenhang mit
 Covid-19 (Härtefallverordnung-SO)
-Vom 7. Dezember 2020 (Stand 20. Januar 2021)
+Vom 7. Dezember 2020 (Stand 16. Februar 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 12 f. des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19Epidemie (Covid-19-Gesetz) vom 25. September 20201), die Verordnung
 über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der
 Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November
 20202), Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn (KV) vom
-8. Juni 19863) und § 128 Absatz 3 des Gesetzes über die Staats- und
-Gemeindesteuern (Steuergesetz) vom 1. Dezember 19854)
+8. Juni 19863) und § 128 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 1. Dezember 19854)
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -34,14 +33,15 @@ wirtschaftlichen Tätigkeit von den vom Bund angeordneten Massnamen
 zur Bekämpfung von Covid-19 im Sinne eines Härtefalls besonders betroffen sind.
 § 2
 Verhältnis zu den Massnahmen des Bundes
-1
 Die finanzielle Beteiligung des Bundes an den vom Kanton gewährten
 Härtefallmassnahmen richtet sich nach Artikel 12 des Bundesgesetzes über
-die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September 20205).
+die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September
+20205).
 2
 Die nachfolgenden Bestimmungen stehen unter dem Vorbehalt des Vertragsabschlusses mit dem Staatssekretariat für Wirtschaft gemäss Artikel 16
 der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom
 25. November 20206).*
+1
 
 1)
 2)
@@ -64,7 +64,6 @@ GS 2020, 79
 101.6
 § 3
 Zuständigkeiten
-1
 Die Fachstelle Standortförderung ist zuständig für:
 a)
 die Entgegennahme und Prüfung von Gesuchen;
@@ -90,20 +89,21 @@ Die Fachstelle Standortförderung, das Steueramt, das Amt für Wirtschaft
 und Arbeit, das Amt für Finanzen, die Bürgschaftsorganisation, das kantonale Konkursamt und die Betreibungsämter können sämtliche Personendaten bearbeiten, die sie zur Erfüllung der Aufgaben gemäss dieser Verordnung benötigen.
 4
 Die Fachstelle Standortförderung darf zur Gesuchsprüfung Dritte beiziehen. Die Absätze 2 und 3 sowie § 17 sind analog anwendbar.
+1
 
 2. Arten und Höchstgrenzen von
 Härtefallmassnahmen
 § 4
 Härtefallbeiträge
 1
-Die Fachstelle Standortförderung gewährt in erster Linie nicht rückzahlbare Härtefallbeiträge.
+Die Fachstelle Standortförderung gewährt einmalig nicht rückzahlbare
+Härtefallbeiträge.*
 2
-Die Höhe des nicht rückzahlbaren Härtefallbeitrages beläuft sich pro Unternehmen auf höchstens 20 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019, jedoch auf höchstens 200'000 Franken.*
+Die Höhe des nicht rückzahlbaren Härtefallbeitrages beläuft sich pro Unternehmen auf höchstens 20 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019, jedoch auf höchstens 750'000 Franken.*
 2bis
-In Abweichung von Absatz 2 kann der nicht rückzahlbare Härtefallbeitrag auf maximal 400'000 Franken erhöht werden, wenn die Eigentümer
-bzw. die Eigentümerinnen zusätzliches Eigenkapital einbringen oder
-Fremdkapitalgeber bzw. Fremdkapitalgeberinnen auf ihre Forderungen
-verzichten. Das zusätzliche Eigenkapital und der Forderungsverzicht müssen insgesamt mindestens dem vom Kanton zusätzlich gewährten Härtefallbeitrag entsprechen.*
+In Abweichung von Absatz 2 kann der nicht rückzahlbare Härtefallbeitrag auf maximal 1.5 Millionen Franken erhöht werden, wenn die Eigentümer bzw. die Eigentümerinnen zusätzliches Eigenkapital einbringen oder Fremdkapitalgeber bzw. Fremdkapitalgeberinnen auf ihre Forderungen verzichten. Das zusätzliche Eigenkapital und der Forderungsverzicht
+müssen insgesamt mindestens dem vom Kanton zusätzlich gewährten Härtefallbeitrag entsprechen. Dabei bleibt der Höchstbeitrag auf 20 Prozent
+des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 begrenzt.*
 3
 Für Unternehmen, die nach dem 31. Dezember 2017 gegründet worden
 sind, gilt der nach § 8 Absatz 2 berechnete Umsatz als durchschnittlicher
@@ -115,14 +115,13 @@ Jahresumsatz der Jahre 2018 und 2019.
 § 5
 Solidarbürgschaft
 1
-Erreicht ein Unternehmen den maximalen Härtefallbeitrag von 200'000
+Erreicht ein Unternehmen den maximalen Härtefallbeitrag von 750'000
 Franken, kann die Fachstelle Standortförderung unter Vorbehalt von Absatz 2 und § 6 zusätzlich zu einem Härtefallbeitrag eine Solidarbürgschaft
 durch eine Bürgschaftsorganisation zusichern, sofern der verbürgte Kredit
-mindestens 100'000 Franken beträgt.*
+mindestens 500'000 Franken beträgt.*
 2
 Die Höhe der vom Kanton mittels einer Bürgschaftsorganisation eingegangenen Bürgschaft beträgt pro Unternehmen höchstens 25 Prozent des
-durchschnittlichen Jahresumsatzes 2018 und 2019 jedoch höchstens
-500'000 Franken (inkl. Zinszahlungen und Spesen).
+durchschnittlichen Jahresumsatzes 2018 und 2019 jedoch höchstens 2 Millionen Franken (inkl. Zinszahlungen und Spesen).*
 3
 Die Dauer einer Solidarbürgschaft nach dieser Verordnung beträgt höchstens zehn Jahre. Die nach dieser Verordnung gewährten Kredite sind innerhalb dieser Frist vollständig zu amortisieren.
 4
@@ -148,18 +147,18 @@ Der Bürgschaftsnehmer bzw. die Bürgschaftsnehmerin darf seine bzw.
 ihre Rechte und Pflichten aus dieser Verordnung oder aus dem Bürgschaftsvertrag weder abtreten noch sonst wie übertragen.
 § 6
 Kumulation von Härtefallmassnahmen*
-1
 Pro Unternehmen darf die rückzahlbare und die nicht rückzahlbare Unterstützung gesamthaft nicht mehr als 25 Prozent des durchschnittlichen
-Jahresumsatzes 2018 und 2019 und höchstens 700'000 Franken betragen.*
-1[[bis
-]] Bringen die Eigentümer bzw. die Eigentümerinnen zusätzliches Eigenkapital ein oder verzichten Fremdkapitalgeber bzw. Fremdkapitalgeberinnen gemäss § 4 Absatz 2bis auf Forderungen, darf die rückzahlbare und die
+Jahresumsatzes 2018 und 2019 und höchstens 2.75 Millionen Franken betragen.*
+1bis
+Bringen die Eigentümer bzw. die Eigentümerinnen zusätzliches Eigenkapital ein oder verzichten Fremdkapitalgeber bzw. Fremdkapitalgeberinnen gemäss § 4 Absatz 2bis auf Forderungen, darf die rückzahlbare und die
 nicht rückzahlbare Unterstützung pro Unternehmen gesamthaft nicht
 mehr als 25 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019
-und höchstens 900'000 Franken betragen.*
+und höchstens 3.5 Millionen Franken betragen.*
 2
 Für Unternehmen, die nach dem 31. Dezember 2017 gegründet worden
 sind, gilt der nach § 8 Absatz 2 berechnete Umsatz als durchschnittlicher
 Jahresumsatz der Jahre 2018 und 2019.
+1
 
 3
 
@@ -178,12 +177,12 @@ c)
 über eine Unternehmens-Identifikationsnummer (UID-Nummer) verfügen.
 § 7a* Unternehmen mit klar abgrenzbaren Tätigkeitsbereichen
 1
-Unternehmen, deren Tätigkeitsbereiche mittels Spartenrechnung klar abgegrenzt werden, können beantragen, dass die Anforderungen nach § 4
+Unternehmen, deren Tätigkeitsbereiche mittels Spartenrechnung klar
+abgegrenzt werden, können beantragen, dass die Anforderungen nach § 4
 Absatz 2 und 3, § 5 Absatz 2, 3 und 4, § 6, § 8 Absatz 1 Buchstabe b und c,
 § 9 Absatz 1 Buchstabe c, § 10 sowie § 10a je Sparte separat beurteilt werden.
 § 8
 Zeitpunkt der Gründung und Umsatz
-1
 Das Unternehmen belegt, dass:
 a)
 es vor dem 1. März 2020 ins Handelsregister eingetragen worden ist
@@ -191,17 +190,18 @@ oder, bei fehlendem Handelsregistereintrag, vor dem 1. März 2020
 gegründet worden ist;
 b)
 es im Durchschnitt der Jahre 2018 und 2019 einen Umsatz von mindestens 50'000 Franken erzielt hat;
-c)
-seine Lohnkosten überwiegend im Kanton Solothurn anfallen.
+c)*
+seine Lohnkosten überwiegend in der Schweiz anfallen.
 2
 Hat das Unternehmen die Geschäftstätigkeit auf den 1. Januar 2020 oder
 später aufgenommen oder wurde es 2019 oder 2018 gegründet und sind
 darum die Geschäftsjahre 2019 oder 2018 überlang, so gilt als durchschnittlicher Umsatz nach Absatz 1 Buchstabe b der Umsatz, der zwischen dem
 1. Januar 2018 und dem 29. Februar 2020 erzielt wurde, berechnet auf
 12 Monate.
+1
+
 § 9
 Vermögens- und Kapitalsituation
-1
 Das Unternehmen hat zu belegen, dass es:
 a)
 profitabel oder überlebensfähig ist;
@@ -216,8 +216,8 @@ Als profitabel oder überlebensfähig gilt ein Unternehmen, das:
 a)*
 …
 b)
-sich zum Zeitpunkt der Einreichung des Gesuchs nicht in einem
-Konkursverfahren oder in Liquidation befindet;
+sich zum Zeitpunkt der Einreichung des Gesuchs nicht in einem Konkursverfahren oder in Liquidation befindet;
+1
 
 4
 
@@ -231,7 +231,6 @@ sich am 15. März 2020 nicht in einem Betreibungsverfahren für Sozialversicheru
 
 § 10
 Umsatzrückgang
-1
 Das Unternehmen belegt, dass sein Jahresumsatz 2020 in Zusammenhang
 mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19Epidemie unter 60 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 liegt.
 1bis
@@ -243,9 +242,11 @@ letzten 12 Monate verwenden.*
 Für Unternehmen, die nach dem 31. Dezember 2017 gegründet worden
 sind, gilt der nach § 8 Absatz 2 berechnete Umsatz als durchschnittlicher
 Jahresumsatz der Jahre 2018 und 2019.
+1
+
 § 10a* Ungedeckte Fixkosten
 1
-Das Unternehmen bestätigt, dass aus dem Umsatzrückgang am Jahresende 2020 bzw. bei einer Berechnung nach § 10 Absatz 1 bis am Ende der 12
+Das Unternehmen bestätigt, dass aus dem Umsatzrückgang am Jahresende 2020 bzw. bei einer Berechnung nach § 10 Absatz 1bis am Ende der 12
 Monate erhebliche ungedeckte Fixkosten resultieren.*
 § 10b* Entfallende Anspruchsvoraussetzungen für behördlich geschlossene Unternehmen
 1
@@ -253,10 +254,26 @@ Für Unternehmen, die aufgrund von Massnahmen des Bundes oder des
 Kantons zur Eindämmung der Covid-19-Epidemie ihren Betrieb zwischen
 dem 1. November 2020 und dem 30. Juni 2021 für mindestens 40 Tage
 schliessen müssen, entfallen die Anspruchsvoraussetzungen nach den §§ 9
-Absatz 1 Buchstabe b, 10 Absätze 1 und 1bis und 10a.
+Absatz 1 Buchstabe b und 10 Absätze 1 und 1bis.*
+§ 10c* Anspruchsvoraussetzungen für teilgeschlossene Unternehmen
+Als teilgeschlossen gelten Unternehmen, die aufgrund von Massnahmen
+des Bundes oder des Kantons zur Eindämmung der Covid-19-Epidemie ihren Betrieb zwischen dem 1. November 2020 und dem 30. Juni 2021 für
+mindestens 40 Tage teilweise schliessen müssen.
+2
+Das teilgeschlossene Unternehmen belegt, dass
+a)
+sein Jahresumsatz 2020 oder der Umsatz der letzten 12 Monate in
+Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie unter 75 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 liegt; und
+b)
+mehr als 25 Prozent der Umsatzeinbusse (im Vergleich mit dem
+durchschnittlichen Jahresumsatz 2018 und 2019) durch die behördliche Schliessung verursacht wurde.
+1
+
+5
+
+101.6
 § 11
 Einschränkung der Verwendung
-1
 Das Unternehmen bestätigt gegenüber dem Kanton, dass es:
 a)*
 während drei Jahren oder bis zur Rückzahlung der erhaltenen Härtefallmassnahmen
@@ -270,10 +287,8 @@ b)
 die ihm gewährten Mittel nicht an eine mit ihm direkt oder indirekt
 verbundene Gruppengesellschaft, die ihren Sitz nicht in der Schweiz
 hat, überträgt; zulässig ist jedoch insbesondere das Erfüllen vorbestehender ordentlicher Zins- und Amortisationszahlungspflichten innerhalb einer Gruppenstruktur.
+1
 
-5
-
-101.6
 § 12
 Ausschluss der Anspruchsberechtigung
 1
@@ -282,9 +297,8 @@ a)
 an deren Kapital Bund, Kantone oder Gemeinden mit mehr als
 12'000 Einwohnerinnen und Einwohnern insgesamt zu mehr als 10
 Prozent beteiligt sind;
-b)
-die im Kanton weder eine Geschäftstätigkeit ausüben noch eigenes
-Personal beschäftigen.
+b)*
+die in der Schweiz weder eine Geschäftstätigkeit ausüben noch eigenes Personal beschäftigen.
 
 4. Verfahren
 § 13
@@ -308,6 +322,9 @@ Eintretensvoraussetzung
 1
 Auf Gesuche um Gewährung von Härtefallmassnahmen von Unternehmen, welche ihren Sitz gemäss Handelsregistereintrag oder UID-Register
 per 1. Oktober 2020 nicht im Kanton Solothurn haben, wird nicht eingetreten. Im falschen Kanton eingereichte Gesuche werden nicht weitergeleitet.
+6
+
+101.6
 § 16
 Einzureichende Unterlagen
 1
@@ -324,29 +341,22 @@ c)*
 Auszug aus dem Handelsregister (Ausstellungsdatum höchstens 30
 Tage vor Antragstellung) oder Bescheinigung über den Beginn der
 Selbständigkeit durch die zuständige Ausgleichskasse (falls das Unternehmen nicht im Handelsregister eingetragen ist);
-6
-
-101.6
 d)*
-e)
-f)*
-
 …
+e)
 letzte definitive Steuerverfügung (falls steuerpflichtig);
+f)*
 Jahresabschlüsse 2018 und 2019 (revidierte Jahresrechnung mit Bericht der Revisionsstelle, falls das Unternehmen der Revisionspflicht
 unterliegt);
-g)
-definitiver Jahresabschluss 2020; soweit dieser noch nicht vorliegt, ist
-die provisorische Fassung einzureichen;
-h)* die Mehrwertsteuerabrechnung 2018, 2019 und 2020, soweit nicht
-mehrwertsteuerpflichtig entsprechende Selbstdeklaration inkl. der
-vom Treuhänder bzw. von der Treuhänderin bestätigten Jahresumsätze 2018, 2019 und 2020;
+g)*
+durch einen Treuhänder bzw. eine Treuhänderin bestätigter definitiver Jahresabschluss 2020; soweit dieser noch nicht vorliegt, ist die
+durch einen Treuhänder bzw. eine Treuhänderin bestätigte provisorische Fassung einzureichen;
+h)*
+durch einen Treuhänder bzw. eine Treuhänderin bestätigte Jahresumsätze 2018, 2019, 2020 bzw. Monatsumsätze 2021 bei Umsatzrückgang gemäss § 10 Absatz 1bis;
 i)*
-Auszug des Geschäftskontos per 31. Dezember 2020 sowie letzter
-aktueller Kontoabschluss;
+Kontobescheinigung des Geschäftskontos per 31. Dezember 2020;
 j)*
-bei Umsatzrückgang gemäss § 10 Absatz 1 bis die Mehrwertsteuerabrechnung für die bereits abgelaufenen und deklarationspflichtigen
-Monate, Quartale oder Semester 2021; soweit für Monate noch keine Mehrwertsteuerabrechnung deklariert wurde oder das Unternehmen nicht mehrwertsteuerpflichtig ist die entsprechende Selbstdeklaration inkl. der vom Treuhänder bzw. von der Treuhänderin bestätigten Monatsumsätze 2021;
+…
 k)*
 Fixkostenübersicht.
 2
@@ -356,12 +366,16 @@ Verordnung, kann die Fachstelle Standortförderung weitere Belege einverlangen.
 Soweit keine Unterlagen einverlangt werden, gelten die im Gesuch gemachten Angaben als verbindliche Selbstdeklaration. Es kann eine stichprobenweise Überprüfung erfolgen.
 § 17
 Datenbekanntgabe
-1
-Die Fachstelle Standortförderung wird ermächtigt, bei anderen Amtsstellen von Bund und Kantonen Daten zum betreffenden Unternehmen einzuholen oder diesen Amtsstellen Daten zum betreffenden Unternehmen bekannt zu geben, soweit dies für die Überprüfung der Anforderungen an
+Die Fachstelle Standortförderung wird ermächtigt, bei anderen Amtsstellen von Bund und Kantonen Daten zum betreffenden Unternehmen einzuholen oder diesen Amtsstellen Daten zum betreffenden Unternehmen
+bekannt zu geben, soweit dies für die Überprüfung der Anforderungen an
 die Unternehmen gemäss dieser Verordnung, die Bewirtschaftung der Unterstützungen und die Missbrauchsbekämpfung nötig ist.
 2
 Das Steueramt kann der Fachstelle Standortförderung die für die Erfüllung ihrer Aufgaben erforderlichen Auskünfte aus Steuerakten erteilen.
+1
 
+7
+
+101.6
 5. Gewährung von Härtefallmassnahmen
 § 18
 Grundsatz
@@ -375,13 +389,8 @@ Härtefallmassnahmen.
 3
 Auf die Gewährung von Härtefallmassnahmen gemäss dieser Verordnung
 besteht kein Rechtsanspruch.
-
-7
-
-101.6
 § 19
 Entscheid über die Gewährung von Härtefallmassnahmen
-1
 Die Bewilligung des Gesuchs auf Härtefallmassnahmen erfolgt für
 a)
 Härtefallbeiträge durch Verfügung an das Unternehmen;
@@ -392,9 +401,10 @@ Finanzinstitut mit Schweizer Bankenlizenz.
 2
 Die Abweisung oder das Nichteintreten erfolgt durch einfache Mitteilung
 an das Unternehmen.
+1
+
 § 20
 Rückforderung von Härtefallmassnahmen
-1
 Leistungen gemäss dieser Verordnung werden von einem Unternehmen
 ganz oder teilweise zurückgefordert,
 a)
@@ -404,8 +414,10 @@ gemäss dieser Verordnung nicht, nicht vollständig oder falsch deklariert hat u
 b)
 falls § 11 dieser Verordnung nicht eingehalten wird.
 2
-Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November
+Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in
+Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November
 19701).
+1
 
 6. Kantonale Unterstützungsmassnahmen*
 § 20bis* Kantonaler Unterstützungsbeitrag
@@ -415,34 +427,38 @@ Interesse ein Unternehmen mit einem nicht rückzahlbaren Beitrag grundsätzlich 
 2
 Auf die Gewährung eines kantonalen Unterstützungsbeitrags besteht
 kein Rechtsanspruch.
+
+1)
+
+8
+
+BGS 124.11.
+
+101.6
 § 20ter* Erlass der Gebühr für die gastwirtschaftliche Betriebsbewilligung
 2021
 1
 Die Gebühren nach § 92 des Wirtschafts- und Arbeitsgesetzes vom 8.
-März 20152), die von Inhabern bzw. Inhaberinnen von gastwirtschaftlichen
+März 20151), die von Inhabern bzw. Inhaberinnen von gastwirtschaftlichen
 Betriebsbewilligungen gemäss § 9 Absatz 1 WAG erhoben werden, werden
 für das Jahr 2021 vollumfänglich erlassen.
 2
 Das Amt für Wirtschaft und Arbeit ist für den Vollzug zuständig.
 § 21
 Befristung
-1
 Diese Verordnung gilt längstens bis zum 31. Dezember 2021.
 
-1)
-2)
+1
 
-8
-
-BGS 124.11.
-BGS 940.11.
-
-101.6
 RRB Nr. 2020/1784 vom 7. Dezember 2020.
 Inkrafttreten am 1. Januar 2021.
 Die Notverordnung gilt längstens bis zum 31. Dezember 2021.
 Publiziert im Amtsblatt vom 11. Dezember 2020.
 Vom Kantonsrat genehmigt am ... (KRB Nr. ...).
+
+1)
+
+BGS 940.11.
 
 9
 
@@ -527,6 +543,18 @@ Element
 19.01.2021
 19.01.2021
 19.01.2021
+15.02.2021
+15.02.2021
+15.02.2021
+15.02.2021
+15.02.2021
+15.02.2021
+15.02.2021
+15.02.2021
+15.02.2021
+15.02.2021
+15.02.2021
+15.02.2021
 
 20.01.2021
 20.01.2021
@@ -539,9 +567,21 @@ Element
 20.01.2021
 20.01.2021
 20.01.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
 
 § 6 Abs. 1
-§ 6 Abs. 1[[bis]]
+§ 6 Abs. 1bis
 § 9 Abs. 2, a)
 § 9 Abs. 2, c)
 § 9 Abs. 2, d)
@@ -564,6 +604,18 @@ Element
 Titel 6.
 § 20bis
 § 20ter
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 2bis
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 1bis
+§ 8 Abs. 1, c)
+§ 10b Abs. 1
+§ 10c
+§ 12 Abs. 1, b)
+§ 16 Abs. 1, g)
 
 10
 
@@ -621,6 +673,18 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 GS 2021, 3
 GS 2021, 3
@@ -633,6 +697,18 @@ GS 2021, 3
 GS 2021, 3
 GS 2021, 3
 GS 2021, 3
+GS 2021, 8
+GS 2021, 8
+GS 2021, 8
+GS 2021, 8
+GS 2021, 8
+GS 2021, 8
+GS 2021, 8
+GS 2021, 8
+GS 2021, 8
+GS 2021, 8
+GS 2021, 8
+GS 2021, 8
 
 GS 2021, 3
 GS 2021, 3
@@ -646,76 +722,78 @@ GS 2021, 3
 GS 2021, 3
 
 101.6
-* Änderungstabelle - Nach Artikel
-Element
-§ 2 Abs. 2
-§ 4 Abs. 2
-§ 4 Abs. 2bis
-§ 5 Abs. 1
-§6
-
 Beschluss
-24.12.2020
-19.01.2021
-19.01.2021
-19.01.2021
-19.01.2021
+15.02.2021
+15.02.2021
+15.02.2021
 
 Inkrafttreten
-01.01.2021
-20.01.2021
-20.01.2021
-20.01.2021
-20.01.2021
+16.02.2021
+16.02.2021
+16.02.2021
 
-GS Fundstelle
-GS 2020, 94
-GS 2021, 3
-GS 2021, 3
-GS 2021, 3
-GS 2021, 3
-
-20.01.2021
-20.01.2021
-01.01.2021
-01.01.2021
-20.01.2021
-20.01.2021
-20.01.2021
-20.01.2021
-01.01.2021
-20.01.2021
-20.01.2021
-01.01.2021
-20.01.2021
-20.01.2021
+Element
+§ 16 Abs. 1, h)
+§ 16 Abs. 1, i)
+§ 16 Abs. 1, j)
 
 Änderung
 geändert
 geändert
-eingefügt
-geändert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
 aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
+
+GS Fundstelle
+GS 2021, 8
+GS 2021, 8
+GS 2021, 8
+
+11
+
+101.6
+* Änderungstabelle - Nach Artikel
+Element
+§ 2 Abs. 2
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 2
+§ 4 Abs. 2bis
+§ 4 Abs. 2bis
+§ 5 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 2
+§6
+
+Beschluss
+24.12.2020
+15.02.2021
+19.01.2021
+15.02.2021
+19.01.2021
+15.02.2021
+19.01.2021
+15.02.2021
+15.02.2021
+19.01.2021
+
+Inkrafttreten
+01.01.2021
+16.02.2021
+20.01.2021
+16.02.2021
+20.01.2021
+16.02.2021
+20.01.2021
+16.02.2021
+16.02.2021
+20.01.2021
 
 § 6 Abs. 1
-§ 6 Abs. 1[[bis]]
+§ 6 Abs. 1
+§ 6 Abs. 1bis
+§ 6 Abs. 1bis
 § 7 Abs. 1, a)
 § 7a
+§ 8 Abs. 1, c)
 § 9 Abs. 2, a)
 § 9 Abs. 2, c)
 § 9 Abs. 2, d)
@@ -723,31 +801,38 @@ geändert
 § 10a
 § 10a Abs. 1
 § 10b
+§ 10b Abs. 1
+§ 10c
 § 11 Abs. 1, a)
 § 11 Abs. 1, a)
 § 11 Abs. 1, a),
 1.
 § 11 Abs. 1, a),
 2.
+§ 12 Abs. 1, b)
 § 14 Abs. 1
 § 16 Abs. 1
 § 16 Abs. 1, b)
 § 16 Abs. 1, c)
 § 16 Abs. 1, d)
 § 16 Abs. 1, f)
+§ 16 Abs. 1, g)
+§ 16 Abs. 1, h)
 § 16 Abs. 1, h)
 § 16 Abs. 1, i)
 § 16 Abs. 1, i)
+§ 16 Abs. 1, i)
+§ 16 Abs. 1, j)
 § 16 Abs. 1, j)
 § 16 Abs. 1, k)
-Titel 6.
-§ 20bis
-§ 20ter
 
 19.01.2021
+15.02.2021
 19.01.2021
+15.02.2021
 15.12.2020
 24.12.2020
+15.02.2021
 19.01.2021
 19.01.2021
 19.01.2021
@@ -755,9 +840,78 @@ Titel 6.
 24.12.2020
 19.01.2021
 19.01.2021
+15.02.2021
+15.02.2021
 24.12.2020
 19.01.2021
 19.01.2021
+
+12
+
+GS Fundstelle
+GS 2020, 94
+GS 2021, 8
+GS 2021, 3
+GS 2021, 8
+GS 2021, 3
+GS 2021, 8
+GS 2021, 3
+GS 2021, 8
+GS 2021, 8
+GS 2021, 3
+
+20.01.2021
+16.02.2021
+20.01.2021
+16.02.2021
+01.01.2021
+01.01.2021
+16.02.2021
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
+01.01.2021
+20.01.2021
+20.01.2021
+16.02.2021
+16.02.2021
+01.01.2021
+20.01.2021
+20.01.2021
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
 19.01.2021
 
 20.01.2021
@@ -766,36 +920,41 @@ geändert
 
 GS 2021, 3
 
+15.02.2021
 19.01.2021
 19.01.2021
 19.01.2021
 24.12.2020
 19.01.2021
 19.01.2021
+15.02.2021
 24.12.2020
+15.02.2021
 24.12.2020
 19.01.2021
+15.02.2021
 19.01.2021
-19.01.2021
-19.01.2021
-19.01.2021
+15.02.2021
 19.01.2021
 
+16.02.2021
 20.01.2021
 20.01.2021
 20.01.2021
 01.01.2021
 20.01.2021
 20.01.2021
+16.02.2021
 01.01.2021
+16.02.2021
 01.01.2021
 20.01.2021
+16.02.2021
 20.01.2021
-20.01.2021
-20.01.2021
-20.01.2021
+16.02.2021
 20.01.2021
 
+geändert
 geändert
 geändert
 geändert
@@ -803,33 +962,39 @@ geändert
 aufgehoben
 geändert
 geändert
-eingefügt
+geändert
 geändert
 eingefügt
+geändert
+geändert
 eingefügt
-eingefügt
-eingefügt
+aufgehoben
 eingefügt
 
+GS 2021, 8
 GS 2021, 3
 GS 2021, 3
 GS 2021, 3
 GS 2020, 94
 GS 2021, 3
 GS 2021, 3
+GS 2021, 8
 GS 2020, 94
+GS 2021, 8
 GS 2020, 94
 GS 2021, 3
+GS 2021, 8
 GS 2021, 3
-GS 2021, 3
-GS 2021, 3
-GS 2021, 3
+GS 2021, 8
 GS 2021, 3
 
 GS 2021, 3
+GS 2021, 8
 GS 2021, 3
+GS 2021, 8
 GS 2020, 85
 GS 2020, 94
+GS 2021, 8
 GS 2021, 3
 GS 2021, 3
 GS 2021, 3
@@ -837,8 +1002,36 @@ GS 2021, 3
 GS 2020, 94
 GS 2021, 3
 GS 2021, 3
+GS 2021, 8
+GS 2021, 8
 GS 2020, 94
 GS 2021, 3
 GS 2021, 3
 
-11
+101.6
+Element
+Titel 6.
+§ 20bis
+§ 20ter
+
+Beschluss
+19.01.2021
+19.01.2021
+19.01.2021
+
+Inkrafttreten
+20.01.2021
+20.01.2021
+20.01.2021
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2021, 3
+GS 2021, 3
+GS 2021, 3
+
+13
