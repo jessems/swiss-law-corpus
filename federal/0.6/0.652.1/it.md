@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Convenzione del 25 gennaio 1988 sulla reciproca assistenza amministrativa in materia fiscale, emendata dal suo protocollo"
 lang: "it"
-version: "2020-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20200626/it/xml/fedlex-data-admin-ch-eli-cc-2016-806-20200626-it-xml-1.xml"
+version: "2021-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20210217/it/xml/fedlex-data-admin-ch-eli-cc-2016-806-20210217-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera il 26 settembre 2016
 
 Entrata in vigore per la Svizzera il 1° gennaio 2017
 
-(Stato 26 giugno 2020)
+(Stato 17 febbraio 2021)
 
 *Preambolo*
 
@@ -416,7 +416,7 @@ Il Depositario presso cui è compiuto un atto, una notifica o una comunicazione 
 
 Fatto il 1° giugno 2011 dai Depositari in virtù dell’articolo X.4 del Protocollo di modifica della Convenzione sulla reciproca assistenza amministrativa in materia fiscale, in francese e in inglese, entrambi i testi facenti ugualmente fede, in due esemplari che saranno depositati negli archivi di ogni Depositario. I Depositari trasmetteranno una copia autenticata a ogni Parte della Convenzione, come emendata dal Protocollo, e a ogni Stato legittimato a diventarne Parte.
 
-Campo d’applicazione il 26 giugno 2020
+Campo d’applicazione il 17 febbraio 2021
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -434,6 +434,7 @@ Campo d’applicazione il 26 giugno 2020
 | Barbados* | 4 luglio | 2016 | 1° novembre | 2016 |
 | Belgio* | 8 dicembre | 2014 | 1° aprile | 2015 |
 | Belize* | 29 maggio | 2013 | 1° settembre | 2013 |
+| Bosnia ed Erzegovina<sup>*</sup> | 21 settembre | 2020 | 1° gennaio | 2021 |
 | Brasile* | 1° giugno | 2016 | 1° ottobre | 2016 |
 | Brunei* | 28 marzo | 2019 | 1° luglio | 2019 |
 | Bulgaria* | 14 marzo | 2016 | 1° luglio | 2016 |
@@ -478,6 +479,7 @@ Campo d’applicazione il 26 giugno 2020
 | Israele* | 31 agosto | 2016 | 1° dicembre | 2016 |
 | Italia* | 17 gennaio | 2012 | 1° maggio | 2012 |
 | Kazakistan* | 8 aprile | 2015 | 1° agosto | 2015 |
+| Kenya<sup>*</sup> | 22 luglio | 2020 | 1° novembre | 2020 |
 | Kuwait* | 17 agosto | 2018 | 1° dicembre | 2018 |
 | Lettonia* | 15 luglio | 2014 | 1° novembre | 2014 |
 | Libano<sup>*</sup> | 12 maggio | 2017 | 1° settembre | 2017 |
@@ -495,11 +497,13 @@ Campo d’applicazione il 26 giugno 2020
 | Monaco<sup>*</sup> | 14 dicembre | 2016 | 1° maggio | 2017 |
 | Mongolia* | 19 febbraio | 2020 | 1° giugno | 2020 |
 | Montenegro* | 28 gennaio | 2020 | 1° maggio | 2020 |
+| Namibia<sup>*</sup> | 9 dicembre | 2020 | 1° aprile | 2021 |
 | Nauru* | 28 giugno | 2016 | 1° ottobre | 2016 |
 | Nigeria* | 29 maggio | 2015 | 1° settembre | 2015 |
 | Niue* | 6 giugno | 2016 | 1° ottobre | 2016 |
 | Norvegia* | 18 febbraio | 2011 | 1° giugno | 2011 |
 | Nuova Zelanda* | 21 novembre | 2013 | 1° marzo | 2014 |
+| Oman<sup>*</sup> | 7 luglio | 2020 | 1° novembre | 2020 |
 | Paesi Bassi* | 29 maggio | 2013 | 1° settembre | 2013 |
 | Aruba* | 29 maggio | 2013 | 1° settembre | 2013 |
 | Curaçao* | 29 maggio | 2013 | 1° settembre | 2013 |
@@ -547,7 +551,7 @@ Campo d’applicazione il 26 giugno 2020
 | Ungheria* | 7 novembre | 2014 | 1° marzo | 2015 |
 | Uruguay* | 31 agosto | 2016 | 1° dicembre | 2016 |
 | Vanuatu* | 23 agosto | 2018 | 1° dicembre | 2018 |
-| * Riserve e dichiarazioni.** ObiezioniLe riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, ad eccezione delle riserve e dichiarazioni della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.** ObiezioniLe riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
 
 Riserve e dichiarazioni
 
