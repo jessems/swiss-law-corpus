@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "811.11"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189008/de"
+version: "2021-02-17"
+source: "https://www.lexfind.ch/tolv/199322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23027"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ erteilt, jedoch längstens bis zum Erreichen des 70. Altersjahres der der Bewill
 Gesuchstellerin oder des Gesuchstellers. Danach wird sie jeweils für
 die Dauer von längstens drei Jahren erteilt.
 
-1. 7. 20 - 109
+1. 4. 21 - 112
 
 1
 
@@ -131,7 +131,7 @@ ihrer unselbstständig tätigen Medizinalpersonen.
 2 Bei kurzfristiger Abwesenheit im Sinne von § 8 gewährleistet sie
 die Erreichbarkeit während ihre unselbstständig tätigen Medizinalpersonen Tätigkeiten im Sinne von § 3 GesG2 vornehmen.
 
-1. 7. 20 - 109
+1. 4. 21 - 112
 
 3
 
@@ -216,7 +216,7 @@ c. die Gewährleistung der Qualität der Leistungserbringung,
 d. die Meldung von Mitgliederwechseln in der gesamtverantwortlichen
 Leitung,
 
-1. 7. 20 - 109
+1. 4. 21 - 112
 
 5
 
@@ -299,7 +299,7 @@ Verhütung von Krankheiten übernehmen, sofern sie aufgrund ihrer
 Fachkenntnisse befähigt sind, diese nach dem aktuellen Stand der
 Wissenschaften auszuführen.
 
-1. 7. 20 - 109
+1. 4. 21 - 112
 
 7
 
@@ -314,7 +314,8 @@ Impfungen vorzunehmen:
 a. Impfung gegen Grippe,
 b. Impfung gegen Frühsommer-Meningoenzephalitis (FSME),
 c. Impfung gegen Hepatitis A und B,
-d. Impfung gegen Diphtherie, Tetanus, Pertussis und Poliomyelitis.
+d. Impfung gegen Diphtherie, Tetanus, Pertussis und Poliomyelitis,
+e.8 Impfung gegen Covid-19.
 4 Impfungen durch Apothekerinnen und Apotheker sind unzulässig
 bei Vorliegen einer
 a. Kontraindikation,
@@ -388,7 +389,7 @@ Voraussetzungen nach § 7 erfüllen.
 3 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 4 In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
 
-1. 7. 20 - 109
+1. 4. 21 - 112
 
 9
 
@@ -420,8 +421,10 @@ LS 810.1.
 5 SR 832.102.
 6 Fassung gemäss RRB vom 27. Mai 2015 (OS 70, 305; ABl 2015-06-05). In
 Kraft seit 1. September 2015 (ABl 2015-09-18).
-7 Fassung gemäss RRB vom 29. April 2020 (OS 75, 310; ABl 2020-05-08). In Kraft
-seit 1. Juli 2020.
+7 Fassung gemäss RRB vom 29. April 2020 (OS 75, 310; ABl 2020-05-08). In
+Kraft seit 1. Juli 2020.
+8 Eingefügt durch RRB vom 3. Februar 2021 (OS 76, 30; ABl 2021-02-12). In
+Kraft seit 17. Februar 2021.
 2
 
 10
