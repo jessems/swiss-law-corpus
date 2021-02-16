@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Convention du 25 janvier 1988 concernant l'assistance administrative mutuelle en matière fiscale, telle qu'amendée par son Protocole"
 lang: "fr"
-version: "2020-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20200626/fr/xml/fedlex-data-admin-ch-eli-cc-2016-806-20200626-fr-xml-1.xml"
+version: "2021-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20210217/fr/xml/fedlex-data-admin-ch-eli-cc-2016-806-20210217-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 26 septembre 2016
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2017
 
-(Etat le 26 juin 2020)
+(Etat le 17 février 2021)
 
 *Préambule*
 
@@ -416,7 +416,7 @@ Le Dépositaire auprès duquel un acte, une notification ou une communication se
 
 Établi par les Dépositaires le 1<sup>er</sup> juin 2011 en vertu de l’art. X.4 du Protocole d’amendement à la Convention concernant l’assistance administrative mutuelle en matière fiscale, en français et en anglais, les deux textes faisant également foi, en deux exemplaires dont un sera déposé dans les archives de chaque Dépositaire. Les Dépositaires en communiqueront copie certifiée conforme à chacune des Parties à la Convention telle qu’amendée par le Protocole et à chacun des États ayant qualité pour devenir partie.
 
-Champ d’application le 26 juin 2020
+Champ d’application le 17 février 2021
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -436,6 +436,7 @@ Champ d’application le 26 juin 2020
 | Barbade* | 4 juillet | 2016 | 1<sup>er</sup> novembre | 2016 |
 | Belgique* | 8 décembre | 2014 | 1<sup>er</sup> avril | 2015 |
 | Belize* | 29 mai | 2013 | 1<sup>er</sup> septembre | 2013 |
+| Bosnie et Herzégovine<sup>*</sup> | 21 septembre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Brésil* | 1<sup>er</sup> juin | 2016 | 1<sup>er</sup> octobre | 2016 |
 | Brunéi* | 28 mars | 2019 | 1<sup>er</sup> juillet | 2019 |
 | Bulgarie* | 14 mars | 2016 | 1<sup>er</sup> juillet | 2016 |
@@ -481,6 +482,7 @@ Champ d’application le 26 juin 2020
 | Jamaïque* | 29 novembre | 2018 | 1<sup>er</sup> mars | 2019 |
 | Japon* | 28 juin | 2013 | 1<sup>er</sup> octobre | 2013 |
 | Kazakhstan* | 8 avril | 2015 | 1<sup>er</sup> août | 2015 |
+| Kenya<sup>*</sup> | 22 juillet | 2020 | 1<sup>er</sup> novembre | 2020 |
 | Koweït* | 17 août | 2018 | 1<sup>er</sup> décembre | 2018 |
 | Lettonie* | 15 juillet | 2014 | 1<sup>er</sup> novembre | 2014 |
 | Liban* | 12 mai | 2017 | 1<sup>er</sup> septembre | 2017 |
@@ -497,11 +499,13 @@ Champ d’application le 26 juin 2020
 | Monaco* | 14 décembre | 2016 | 1<sup>er</sup> mai | 2017 |
 | Mongolie* | 19 février | 2020 | 1<sup>er</sup> juin | 2020 |
 | Monténégro* | 28 janvier | 2020 | 1<sup>er</sup> mai | 2020 |
+| Namibie<sup>*</sup> | 9 décembre | 2020 | 1<sup>er</sup> avril | 2021 |
 | Nauru* | 28 juin | 2016 | 1<sup>er</sup> octobre | 2016 |
 | Nigéria* | 29 mai | 2015 | 1<sup>er</sup> septembre | 2015 |
 | Nioué* | 6 juin | 2016 | 1<sup>er</sup> octobre | 2016 |
 | Norvège* | 18 février | 2011 | 1<sup>er</sup> juin | 2011 |
 | Nouvelle-Zélande* | 21 novembre | 2013 | 1<sup>er</sup> mars | 2014 |
+| Oman<sup>*</sup> | 7 juillet | 2020 | 1<sup>er</sup> novembre | 2020 |
 | Ouganda* | 26 mai | 2016 | 1<sup>er</sup> septembre | 2016 |
 | Pakistan* | 14 décembre | 2016 | 1<sup>er</sup> mai | 2017 |
 | Panama* | 16 mars | 2017 | 1<sup>er</sup> juillet | 2017 |

@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Übereinkommen vom 25. Januar 1988 über die gegenseitige Amtshilfe in Steuersachen, geändert durch sein Protokoll"
 lang: "de"
-version: "2020-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20200626/de/xml/fedlex-data-admin-ch-eli-cc-2016-806-20200626-de-xml-1.xml"
+version: "2021-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20210217/de/xml/fedlex-data-admin-ch-eli-cc-2016-806-20210217-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 26. September 2016
 
 Für die Schweiz in Kraft getreten am 1. Januar 2017
 
-(Stand am 26. Juni 2020)
+(Stand am 17. Februar 2021)
 
 *Präambel*
 
@@ -416,7 +416,7 @@ Der Verwahrer, dem eine Handlung, Notifikation oder Mitteilung zur Kenntnis gebr
 
 Geschehen durch die Verwahrer am 1. Juni 2011 nach Artikel X.4 des Änderungsprotokolls zum Übereinkommen über die gegenseitige Amtshilfe in Steuersachen in französischer und englischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in zwei Urschriften, von denen je eine im Archiv jeden Verwahrers hinterlegt wird. Die Verwahrer übermitteln allen Vertragsparteien des Übereinkommens in der durch das Protokoll geänderten Fassung sowie allen zum Beitritt berechtigten Staaten beglaubigte Abschriften.
 
-Geltungsbereich am 26. Juni 2020
+Geltungsbereich am 17. Februar 2021
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -432,13 +432,14 @@ Geltungsbereich am 26. Juni 2020
 | Barbados<sup>*</sup> | 4. Juli | 2016 | 1. November | 2016 |
 | Belgien<sup>*</sup> | 8. Dezember | 2014 | 1. April | 2015 |
 | Belize<sup>*</sup> | 29. Mai | 2013 | 1. September | 2013 |
+| Bosnien und Herzegowina<sup>*</sup> | 21. September | 2020 | 1. Januar | 2021 |
 | Brasilien<sup>*</sup> | 1. Juni | 2016 | 1. Oktober | 2016 |
 | Brunei* | 28. März | 2019 | 1. Juli | 2019 |
 | Bulgarien<sup>*</sup> | 14. März | 2016 | 1. Juli | 2016 |
 | Chile<sup>*</sup> | 7. Juli | 2016 | 1. November | 2016 |
 | China<sup>*</sup> | 16. Oktober | 2015 | 1. Februar | 2016 |
-| China-Hongkong* | 16. Oktober | 2015 | 1. Februar | 2016 |
-| China-Macau* | 16. Oktober | 2015 | 1. Februar | 2016 |
+| Hongkong* | 16. Oktober | 2015 | 1. Februar | 2016 |
+| Macau* | 16. Oktober | 2015 | 1. Februar | 2016 |
 | Cook-Inseln* | 29. Mai | 2017 | 1. September | 2017 |
 | Costa Rica<sup>*</sup> | 5. April | 2013 | 1. August | 2013 |
 | Deutschland<sup>*</sup> | 28. August | 2015 | 1. Dezember | 2015 |
@@ -452,7 +453,7 @@ Geltungsbereich am 26. Juni 2020
 | Estland<sup>*</sup> | 8. Juli | 2014 | 1. November | 2014 |
 | Finnland<sup>*</sup> | 21. Dezember | 2010 | 1. Juni | 2011 |
 | Frankreich<sup>*</sup> | 13. Dezember | 2011 | 1. April | 2012 |
-| Frankreich-Neukaledonien* | 1. Dezember | 2018 | 1. Dezember | 2018 |
+| Neukaledonien* | 1. Dezember | 2018 | 1. Dezember | 2018 |
 | Georgien<sup>*</sup> | 28. Februar | 2011 | 1. Juni | 2011 |
 | Ghana<sup>*</sup> | 29. Mai | 2013 | 1. September | 2013 |
 | Grenada* | 31. Mai | 2018 | 1. September | 2018 |
@@ -471,6 +472,7 @@ Geltungsbereich am 26. Juni 2020
 | Kap Verde | 6. Januar | 2020 | 1. Mai | 2020 |
 | Kasachstan<sup>*</sup> | 8. April | 2015 | 1. August | 2015 |
 | Katar* | 17. September | 2018 | 1. Januar | 2019 |
+| Kenia<sup>*</sup> | 22. Juli | 2020 | 1. November | 2020 |
 | Kolumbien<sup>*</sup> | 19. März | 2014 | 1. Juli | 2014 |
 | Korea (Süd-)<sup>*</sup> | 26. März | 2012 | 1. Juli | 2012 |
 | Kroatien<sup>*</sup> | 28. Februar | 2014 | 1. Juni | 2014 |
@@ -490,6 +492,7 @@ Geltungsbereich am 26. Juni 2020
 | Monaco* | 14. Dezember | 2016 | 1. Mai | 2017 |
 | Mongolei* | 19. Februar | 2020 | 1. Juni | 2020 |
 | Montenegro* | 28. Januar | 2020 | 1. Mai | 2020 |
+| Namibia<sup>*</sup> | 9. Dezember | 2020 | 1. April | 2021 |
 | Nauru<sup>*</sup> | 28. Juni | 2016 | 1. Oktober | 2016 |
 | Neuseeland<sup>*</sup> | 21. November | 2013 | 1. März | 2014 |
 | Niederlande<sup>*</sup> | 29. Mai | 2013 | 1. September | 2013 |
@@ -501,6 +504,7 @@ Geltungsbereich am 26. Juni 2020
 | Niue<sup>*</sup> | 6. Juni | 2016 | 1. Oktober | 2016 |
 | Nordmazedonien* | 30. September | 2019 | 1. Januar | 2020 |
 | Norwegen<sup>*</sup> | 18. Februar | 2011 | 1. Juni | 2011 |
+| Oman<sup>*</sup> | 7. Juli | 2020 | 1. November | 2020 |
 | Österreich<sup>*</sup> | 28. August | 2014 | 1. Dezember | 2014 |
 | Pakistan* | 14. Dezember | 2016 | 1. Mai | 2017 |
 | Panama* | 16. März | 2017 | 1. Juli | 2017 |
