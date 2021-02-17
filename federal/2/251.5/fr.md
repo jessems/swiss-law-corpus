@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/175"
 title: "Ordonnance du 12 mars 2004 sur les sanctions en cas de restrictions illicites à la concurrence (Ordonnance sur les sanctions LCart, OS LCart)"
 short: "OS LCart"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/175/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-175-20130101-fr-xml-1.xml"
+version: "2021-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/175/20210218/fr/xml/fedlex-data-admin-ch-eli-cc-2004-175-20210218-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les sanctions en cas de restrictions illicites à la concurren
 
 (Ordonnance sur les sanctions LCart, OS LCart)
 
-du 12 mars 2004 (Etat le 1<sup>er</sup> janvier 2013)
+du 12 mars 2004 (État le 18 février 2021)
 
 Le Conseil fédéral suisse,
 
@@ -109,7 +109,7 @@ Elle renonce à la sanction uniquement si l’entreprise:
 Il n’est renoncé à la sanction aux termes de l’al. 1, let. b, que:
 
 - a. si une autre entreprise n’a pas déjà satisfait aux conditions requises pour être exemptée d’une sanction aux termes de l’al. 1, let. a, et
-- b. si l’autorité en matière de concurrence ne dispose pas déjà de preuves suffisantes pour établir l’existence de la restriction illicite à la concurrence.
+- b. si l’autorité en matière de concurrence ne dispose pas déjà de preuves suffisantes pour établir l’existence de la restriction illicite à la concurrence.[^2]
 
 ###### Art. 9 Forme et teneur de l’autodénonciation
 
@@ -188,3 +188,4 @@ Si l’entreprise n’est pas informée de l’ouverture d’une procédure au s
 La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2004.
 
 [^1]: RS 251
+[^2]: Erratum du 18 fév. 2021, ne concerne que le texte italien (RO 2021 100).

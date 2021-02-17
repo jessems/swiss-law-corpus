@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/175"
 title: "Ordinanza del 12 marzo 2004 sulle sanzioni in caso di limitazioni illecite della concorrenza (LCart - Ordinanza sulle sanzioni, OS LCart)"
 short: "OS LCart"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/175/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2004-175-20130101-it-xml-1.xml"
+version: "2021-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/175/20210218/it/xml/fedlex-data-admin-ch-eli-cc-2004-175-20210218-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle sanzioni in caso di limitazioni illecite<br>della concorrenza
 
 (LCart – Ordinanza sulle sanzioni, OS LCart)
 
-del 12 marzo 2004 (Stato 1° gennaio 2013) (Stato 1° gennaio 2013)
+del 12 marzo 2004 (Stato 18 febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -108,8 +108,8 @@ Rinuncia alla sanzione solo se l’impresa:
 
 Si rinuncia alla sanzione secondo il capoverso 1 lettera b solo se:
 
-- a. un’altra impresa ha già adempiuto le condizioni per essere esentata dalla sanzione conformemente al capoverso 1 lettera a; e
-- b. l’autorità in materia di concorrenza dispone già di prove sufficienti per stabilire l’esistenza della limitazione illecita della concorrenza.
+- a. un’altra impresa non ha già adempiuto le condizioni per essere esentata dalla sanzione conformemente al capoverso 1 lettera a; e
+- b. l’autorità in materia di concorrenza non dispone già di prove sufficienti per stabilire l’esistenza della limitazione illecita della concorrenza.[^2]
 
 ###### Art. 9 Forma e tenore dell’autodenuncia
 
@@ -188,3 +188,4 @@ Se entro cinque mesi dal ricevimento dell’annuncio l’impresa non è informat
 La presente ordinanza entra in vigore il 1° aprile 2004.
 
 [^1]: RS 251
+[^2]: Correzione del 18 feb. 2021 (RU 2021 100).
