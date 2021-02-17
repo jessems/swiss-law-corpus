@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/755"
 title: "Ordinanza del 28 novembre 2014 concernente l'importazione, il transito e l'esportazione di animali da compagnia (OITEAc)"
 short: "OITEAc"
 lang: "it"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20180301/it/xml/fedlex-data-admin-ch-eli-cc-2014-755-20180301-it-xml-1.xml"
+version: "2021-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20210218/it/xml/fedlex-data-admin-ch-eli-cc-2014-755-20210218-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione, il transito<br>e l’esportazione di 
 
 (OITEAc)
 
-del 28 novembre 2014 (Stato 1° marzo 2018)
+del 28 novembre 2014 (Stato 18 febbraio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -413,18 +413,16 @@ Allegato 1
 
 # Elenco degli animali da compagnia
 
-Si applica l’allegato I del regolamento (CE) n. 576/2013[^23] che prevede gli animali da compagnia seguenti:
-
 - 1. cani;
 - 2. gatti;
 - 3. furetti;
 - 4. conigli domestici;
 - 5. roditori;
-- 6. uccelli, a eccezione del pollame ai sensi della direttiva 2009/158/CE[^24];
+- 6. uccelli, ad eccezione di galline, tacchini, faraone, anatre, oche, quaglie, piccioni, fagiani, pernici, e uccelli corridori (ratiti);
 - 7. rettili;
 - 8. anfibi;
 - 9. pesci d’acquario e animali acquatici tenuti per scopi ornamentali;
-- 10. animali invertebrati, a eccezione di api e crostacei.
+- 10. animali invertebrati, ad eccezione di api e crostacei.
 
 Allegato 2
 
@@ -436,9 +434,9 @@ Allegato 3
 
 # Suddivisione degli Stati e dei territori
 
-Si applica l’allegato II del regolamento di esecuzione (UE) n. 577/2013[^25] che prevede la seguente suddivisione degli Stati e dei territori:
+Si applica la seguente suddivisione degli Stati e dei territori:
 
-a. i seguenti Stati:
+a. Stati membri dell’UE e altri Stati europei che utilizzano un passaporto <br>per animali da compagnia riconosciuto dall’UE:
 
 - 1.
   gli Stati membri dell’UE, inclusi:
@@ -446,18 +444,19 @@ a. i seguenti Stati:
   - 1.2 Baleari, Isole Canarie, Ceuta e Melilla
   - 1.3 Faeröer
   - 1.4 Guyana Francese, Guadalupa, Martinica, Mayotte e Riunione
-  - 1.5 Gibilterra
-  - 1.6 Groenlandia, e
+  - 1.5 Groenlandia
 - 2.
-  i seguenti altri Stati europei che utilizzano un passaporto per animali da compagnia riconosciuto dall’UE:
+  i seguenti altri Stati e territori europei che utilizzano un passaporto per animali da compagnia riconosciuto dall’UE:
   - 2.1 Andorra
-  - 2.2 Islanda
-  - 2.3 Monaco
-  - 2.4 Norvegia
-  - 2.5 San Marino
-  - 2.6 Città del Vaticano
+  - 2.2 Gibilterra
+  - 2.3 Islanda
+  - 2.4 Monaco
+  - 2.5 Irlanda del Nord
+  - 2.6 Norvegia
+  - 2.7 San Marino
+  - 2.8 Città del Vaticano
 
-b. i seguenti Stati e territori con situazione epizooziologica favorevole riguardo alla rabbia:
+b. i seguenti Stati e territori con situazione epizooziologica favorevole riguardo <br>alla rabbia:
 
 - 1. Antigua e Barbuda
 - 2. Argentina
@@ -466,36 +465,36 @@ b. i seguenti Stati e territori con situazione epizooziologica favorevole riguar
 - 5. Australia
 - 6. Bahrein
 - 7. Barbados
-- 8. Bielorussia
+- 8. Belarus
 - 9. Bermuda
-- 10. Bonaire
-- 11. Bosnia ed Erzegovina
+- 10. Bonaire, Sint Eustatius e Saba
+- 11. Bosnia e Erzegovina
 - 12. Isole Vergini Britanniche
 - 13. Cile
 - 14. Curaçao
 - 15. Isole Falkland
 - 16. Figi
-- 17. Polinesia Francese
-- 18. Hong Kong
-- 19. Giamaica
-- 20. Giappone
-- 21. Isole Cayman
-- 22. Canada
-- 23. Malaysia
-- 24. Maurizio
-- 25. …
-- 26. Macedonia
-- 27. Messico
-- 28. Montserrat
-- 29. Nuova Caledonia
-- 30. Nuova Zelanda
-- 31. Russia
-- 32. Saba
-- 33. Singapore
-- 34. Sant’Eustachio
+- 17. Polinesia francese
+- 18. Guernsey
+- 19. Hong Kong
+- 20. Isola di Man
+- 21. Giamaica
+- 22. Giappone
+- 23. Jersey
+- 24. Isole Cayman
+- 25. Canada
+- 26. Malaysia
+- 27. Maurizio
+- 28. Messico
+- 29. Montserrat
+- 30. Nuova Caledonia
+- 31. Nuova Zelanda
+- 32. Macedonia del Nord
+- 33. Russia
+- 34. Singapore
 - 35. Sant’Elena
 - 36. Saint Kitts e Nevis
-- 37. Santa Lucia
+- 37. Saint Lucia
 - 38. Sint Maarten
 - 39. Saint Pierre e Miquelon
 - 40. Saint Vincent e Grenadine
@@ -504,11 +503,12 @@ b. i seguenti Stati e territori con situazione epizooziologica favorevole riguar
 - 43. Vanuatu
 - 44. Emirati Arabi Uniti
 - 45. Stati Uniti d’America (inclusi Guam, Isole Vergini Americane, Marianne settentrionali, Porto Rico e Samoa americane)
-- 46. Wallis e Futuna
+- 46. Regno Unito eccetto l’Irlanda del Nord
+- 47. Wallis e Futuna
 
 c. i seguenti Stati e territori in cui la presenza di rabbia urbana non può essere esclusa:
 
-Tutti gli Stati e i territori che non sono elencati alle lettere a e b.
+tutti gli Stati e i territori che non sono elencati nelle lettere a e b.
 
 Allegato 4
 
@@ -521,18 +521,18 @@ Allegato 4
 - 1.1
   Requisiti tecnici:
   - 1.1.1 chip passivo RFID;
-  - 1.1.2 tecnologia HDX o FDX-B conforme alla norma ISO 11784:1996/Amd 2:2010[^26];
-  - 1.1.3 leggibile mediante un lettore conforme alla norma ISO 11785:1996/Cor 1:2008[^27].
+  - 1.1.2 tecnologia HDX o FDX-B conforme alla norma ISO 11784:1996/Amd 2:2010[^23];
+  - 1.1.3 leggibile mediante un lettore conforme alla norma ISO 11785:1996/Cor 1:2008[^24].
 - 1.2 Se un animale è munito di un altro microchip, il detentore o la persona autorizzata deve fornire a ogni controllo i mezzi necessari per la lettura dello stesso.
 
 ## 2. Passaporto per animali da compagnia per animali provenienti da Stati di cui all’articolo 6 capoverso 1 lettera a
 
-- 2.1 Il passaporto per animali da compagnia destinato agli animali provenienti da Stati di cui all’articolo 6 capoverso 1 lettera a deve soddisfare i requisiti di cui all’allegato III del regolamento di esecuzione (UE) n. 577/2013[^28].
+- 2.1 Il passaporto per animali da compagnia destinato agli animali provenienti da Stati di cui all’articolo 6 capoverso 1 lettera a deve soddisfare i requisiti di cui all’allegato III del regolamento di esecuzione (UE) n. 577/2013[^25].
 - 2.2 Nei passaporti per animali da compagnia rilasciati da Stati non comunitari, l’emblema dell’UE e i dati che rinviano a essa devono essere sostituiti dai dati concernenti il Paese in questione.
 
 ## 3. Certificato veterinario per gli animali provenienti da Stati di cui all’articolo 6 capoverso 1 lettere b e c
 
-Il il certificato veterinario destinato agli animali provenienti da Stati e territori di cui all’articolo 6 capoverso 1 lettere b e c deve soddisfare i requisiti di cui all’allegato IV del regolamento di esecuzione (UE) n. 577/2013[^29].
+Il il certificato veterinario destinato agli animali provenienti da Stati e territori di cui all’articolo 6 capoverso 1 lettere b e c deve soddisfare i requisiti di cui all’allegato IV del regolamento di esecuzione (UE) n. 577/2013[^26].
 
 ## 4. Vaccinazione antirabbica
 
@@ -542,21 +542,21 @@ Il il certificato veterinario destinato agli animali provenienti da Stati e terr
   - 4.1.2 principio attivo ricombinato esprimente la glicoproteina immunizzante del virus della rabbia in un vettore del virus vivo.
 - 4.2
   Requisiti per il vaccino, se viene somministrato:
-  - 4.2.1 in Svizzera: omologazione conformemente alla legge del 15 dicembre 2000[^30] sugli agenti terapeutici;
+  - 4.2.1 in Svizzera: omologazione conformemente alla legge del 15 dicembre 2000[^27] sugli agenti terapeutici;
   - 4.2.2 in uno Stato membro dell’UE: approvazione per la commercializzazione conformemente alle prescrizioni europee;
-  - 4.2.3 in un Paese terzo: il rispetto dei requisiti di cui ai capitoli 1.1.8 e 2.1.13 del *Manuel des tests de diagnostic et des vaccins pour les animaux terrestres*[^31] dell’Organizzazione mondiale per la salute animale.
+  - 4.2.3 in un Paese terzo: il rispetto dei requisiti di cui ai capitoli 1.1.8 e 2.1.13 del *Manuel des tests de diagnostic et des vaccins pour les animaux terrestres*[^28] dell’Organizzazione mondiale per la salute animale.
 
 ## 5. Dichiarazioni
 
-Per le dichiarazioni conformemente agli articoli 12 capoverso 3 lettera a, 13 capoverso 4 lettera a e 15 capoverso 4 lettera a si applicano i requisiti di cui all’allegato I del regolamento di esecuzione (UE) n. 577/2013[^32].
+Per le dichiarazioni conformemente agli articoli 12 capoverso 3 lettera a, 13 capoverso 4 lettera a e 15 capoverso 4 lettera a si applicano i requisiti di cui all’allegato I del regolamento di esecuzione (UE) n. 577/2013[^29].
 
 Allegato 5
 
 (art. 16 cpv. 1)
 
-# Misure prima dell’importazione di uccelli per quanto riguarda il certificato veterinario
+# Misure prima dell’importazione di uccelli per quanto riguarda <br>il certificato veterinario
 
-Si applicano i requisiti di cui agli allegati II e III della decisione 2007/25/CE[^33].
+Si applicano i requisiti di cui agli allegati II e III della decisione 2007/25/CE[^30].
 
 Allegato 6
 
@@ -566,46 +566,43 @@ Allegato 6
 
 I
 
-L’ordinanza del 18 aprile 2007[^34] concernente l’importazione di animali da compagnia è abrogata.
+L’ordinanza del 18 aprile 2007[^31] concernente l’importazione di animali da compagnia è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-## …[^35]
+## …[^32]
 
 [^1]: RS 916.40
 [^2]: RS 0.916.026.81
 [^3]: Nuovo testo giusta il n. II 1 dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 721).
 [^4]: RS 916.443.10
 [^5]: RS 916.443.11
-[^6]: Nuovo testo giusta il n. II 4 dell’all. all’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
+[^6]: Nuovo testo giusta l’all. n. II 4 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
 [^7]: RS 455.1
 [^8]: RS 453.0
 [^9]: RS 916.443.10
-[^10]: Nuovo testo giusta il n. II 4 dell’all. all’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
+[^10]: Nuovo testo giusta l’all. n. II 4 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
 [^11]: Nuovo testo giusta il n. II 1 dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 721).
 [^12]: RS 916.443.11
-[^13]: Nuovo testo giusta il n. II 4 dell’all. all’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
-[^14]: Nuovo testo giusta il n. II 4 dell’all. all’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
+[^13]: Nuovo testo giusta l’all. n. II 4 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
+[^14]: Nuovo testo giusta l’all. n. II 4 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
 [^15]: www.usav.admin.ch > Animali > Viaggiare con animali da compagnia > Cani, gatti e furetti
 [^16]: Introdotto dal n. II 4 dell’all. all’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
-[^17]: Nuovo testo giusta il n. II 4 dell’all. all’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
+[^17]: Nuovo testo giusta l’all. n. II 4 dell’O del 18 nov. 2015 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Paesi terzi, in vigore dal 1° gen. 2016 (RU 2015 5201).
 [^18]: RS 916.443.10
 [^19]: RS 916.472
-[^20]: RS 172.041.11. A partire del 1° gen. 2015: l’O del 19 nov. 2014 (RU 2014 4329).
+[^20]: [RU 2005 5433. RU 2014 4329 art. 8].Vedi ora l’O del 19 nov. 2014 (RS 172.041.11).
 [^21]: Nuovo testo giusta il n. II 1 dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 721).
 [^22]: Introdotto dal n. II 1 dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 721).
-[^23]: Regolamento (UE) n. 576/2013 del Parlamento europeo e del Consiglio, del 12 giugno 2013, sui movimenti a carattere non commerciale di animali da compagnia e che abroga il regolamento (CE) n. 998/2003, versione della GU L 178 del 28.6.2013, pag. 1.
-[^24]: Direttiva 2009/158/CE del Consiglio, del 30 novembre 2009, relativa alle norme di polizia sanitaria per gli scambi intracomunitari e le importazioni in provenienza dai paesi terzi di pollame e uova da cova, GU L 343 del 22.12.2009, pag. 74; modificato da ultimo dalla decisione di esecuzione 2011/879/UE, GU L 343 del 23.12.2011, pag. 105.
-[^25]: Regolamento di esecuzione (UE) n. 577/2013 della Commissione, del 28 giugno 2013, relativo ai modelli dei documenti di identificazione per i movimenti a carattere non commerciale di cani, gatti e furetti, alla definizione di elenchi di territori e paesi terzi, e ai requisiti relativi al formato, all’aspetto e alle lingue delle dichiarazioni attestanti il rispetto di determinate condizioni di cui al regolamento (UE) n. 576/2013 del Parlamento europeo e del Consiglio, GU L 178 del 28.6.2013, pag. 109; modificato da ultimo dal regolamento di esecuzione (UE) 2016/561, GU L 96 del 12.4.2016, pag. 26.
-[^26]: Il testo di tale norma può essere consultato gratuitamente od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^27]: Il testo di tale norma può essere consultato gratuitamente od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^28]: Cfr. nota a piè di pagina nell’allegato 3.
-[^29]: Cfr. nota a piè di pagina nell’allegato 3.
-[^30]: RS 812.21
-[^31]: Manuel des tests de diagnostic et des vaccins pour les animaux terrestres, versione 2011; www.oie.int > Français > Normes internationales > Manuel terrestre > Accès en ligne
-[^32]: Cfr. nota a piè di pagina nell’allegato 3.
-[^33]: Decisione 2007/25/CE della Commissione, del 22 dicembre 2006, relativa a talune misure di protezione contro l’influenza aviaria ad alta patogenicità e ai movimenti di volatili al seguito dei rispettivi proprietari all’interno della Comunità, GU L 8 del 13.1.2007, pag. 29; modificata da ultimo dalla decisione di esecuzione 2013/635/UE, GU L 293 del 5.11.2013, pag. 40.
-[^34]: [RU 2007 2769, 2008 4191, 2012 2865, 2013 2141 3111 all. n. II 3, 2014 2243 all. n. 4 4055]
-[^35]: Le mod. possono essere consultate alla RU 2014 4521.
+[^23]: Il testo di tale norma può essere consultato gratuitamente od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^24]: Il testo di tale norma può essere consultato gratuitamente od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^25]: Cfr. nota a piè di pagina nell’all. 3.
+[^26]: Cfr. nota a piè di pagina nell’all. 3.
+[^27]: RS 812.21
+[^28]: Manuel des tests de diagnostic et des vaccins pour les animaux terrestres, versione 2011; www.oie.int > Français > Normes internationales > Manuel terrestre > Accès en ligne
+[^29]: Cfr. nota a piè di pagina nell’all. 3.
+[^30]: Decisione 2007/25/CE della Commissione, del 22 dicembre 2006, relativa a talune misure di protezione contro l’influenza aviaria ad alta patogenicità e ai movimenti di volatili al seguito dei rispettivi proprietari all’interno della Comunità, GU L 8 del 13.1.2007, pag. 29; modificata da ultimo dalla decisione di esecuzione (UE) 2020/2107, GU L 425 del 16.12.2020, pag. 103.
+[^31]: [RU 2007 2769, 2008 4191, 2012 2865, 2013 2141 3111 all. n. II 3, 2014 2243 all. n. 4 4055]
+[^32]: Le mod. possono essere consultate alla RU 2014 4521.
