@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la Criminalità organizzata transnazionale per combattere il traffico di migranti via terra, via mare e via aria"
 lang: "it"
-version: "2018-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20181029/it/xml/fedlex-data-admin-ch-eli-cc-2006-863-20181029-it-xml-1.xml"
+version: "2021-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20210218/it/xml/fedlex-data-admin-ch-eli-cc-2006-863-20210218-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 29 ottobre 2018)
+(Stato 18 febbraio 2021)
 
 *Preambolo*
 
@@ -329,7 +329,7 @@ Gli Stati Parte prendono in considerazione la conclusione di accordi bilaterali 
 
 (Seguono le firme)
 
-Campo d’applicazione il 29 ottobre 2018
+Campo d’applicazione il 18 febbraio 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -364,6 +364,7 @@ Campo d’applicazione il 29 ottobre 2018
 | Ceca, Repubblica<sup>**</sup> | 24 settembre | 2013 | 24 ottobre | 2013 |
 | Cile | 29 novembre | 2004 | 29 dicembre | 2004 |
 | Cipro | 6 agosto | 2003 | 28 gennaio | 2004 |
+| Comore | 15 dicembre | 2020 A | 14 gennaio | 2021 |
 | Congo (Kinshasa) | 28 ottobre | 2005 A | 27 novembre | 2005 |
 | Corea del Sud | 5 novembre | 2015 | 5 dicembre | 2015 |
 | Costa d’Avorio | 8 giugno | 2017 A | 8 luglio | 2017 |
@@ -377,11 +378,13 @@ Campo d’applicazione il 29 ottobre 2018
 | Egitto | 1° marzo | 2005 A | 31 marzo | 2005 |
 | El Salvador<sup>*</sup> | 18 marzo | 2004 | 17 aprile | 2004 |
 | Estonia<sup>**</sup> | 12 maggio | 2004 | 11 giugno | 2004 |
+| Eswatini | 24 settembre | 2012 | 24 ottobre | 2012 |
 | Etiopia<sup>*</sup> | 22 giugno | 2012 A | 22 luglio | 2012 |
 | Figi<sup>*</sup> | 19 settembre | 2017 A | 19 ottobre | 2017 |
 | Filippine | 28 maggio | 2002 | 28 gennaio | 2004 |
 | Finlandia<sup>**</sup> | 7 settembre | 2006 | 7 ottobre | 2006 |
 | Francia | 29 ottobre | 2002 | 28 gennaio | 2004 |
+| Gabon | 10 maggio | 2019 A | 9 giugno | 2019 |
 | Gambia | 5 maggio | 2003 | 28 gennaio | 2004 |
 | Georgia | 5 settembre | 2006 | 5 ottobre | 2006 |
 | Germania<sup>**</sup> | 14 giugno | 2006 | 14 luglio | 2006 |
@@ -414,7 +417,7 @@ Campo d’applicazione il 29 ottobre 2018
 | Liechtenstein | 20 febbraio | 2008 | 21 marzo | 2008 |
 | Lituania<sup>* **</sup> | 12 maggio | 2003 | 28 gennaio | 2004 |
 | Lussemburgo | 24 settembre | 2012 | 24 ottobre | 2012 |
-| Macedonia | 12 gennaio | 2005 | 11 febbraio | 2005 |
+| Macedonia del Nord | 12 gennaio | 2005 | 11 febbraio | 2005 |
 | Madagascar | 15 settembre | 2005 | 15 ottobre | 2005 |
 | Malawi<sup>*</sup> | 17 marzo | 2005 A | 16 aprile | 2005 |
 | Mali | 12 aprile | 2002 | 28 gennaio | 2004 |
@@ -439,6 +442,7 @@ Campo d’applicazione il 29 ottobre 2018
 | Paesi Bassi<sup>**</sup><sup>c</sup> | 27 luglio | 2005 | 26 agosto | 2005 |
 | Aruba | 18 gennaio | 2007 | 18 gennaio | 2007 |
 | Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
+| Palau | 27 maggio | 2019 A | 26 giugno | 2019 |
 | Panama | 18 agosto | 2004 | 17 settembre | 2004 |
 | Paraguay | 23 settembre | 2008 A | 23 ottobre | 2008 |
 | Perù | 23 gennaio | 2002 | 28 gennaio | 2004 |
@@ -467,7 +471,6 @@ Campo d’applicazione il 29 ottobre 2018
 | Suriname | 25 maggio | 2007 A | 24 giugno | 2007 |
 | Svezia<sup>**</sup> | 6 settembre | 2006 | 6 ottobre | 2006 |
 | Svizzera | 27 ottobre | 2006 | 26 novembre | 2006 |
-| Swaziland | 24 settembre | 2012 | 24 ottobre | 2012 |
 | Tagikistan | 8 luglio | 2002 A | 28 gennaio | 2004 |
 | Tanzania | 24 maggio | 2006 | 23 giugno | 2006 |
 | Timor–Leste | 9 novembre | 2009 A | 9 dicembre | 2009 |

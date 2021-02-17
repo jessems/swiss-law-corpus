@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Zusatzprotokoll vom 15. November 2000 gegen die Schleusung von Migranten auf dem Land-, See- und Luftweg zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2018-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20181029/de/xml/fedlex-data-admin-ch-eli-cc-2006-863-20181029-de-xml-1.xml"
+version: "2021-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20210218/de/xml/fedlex-data-admin-ch-eli-cc-2006-863-20210218-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 29. Oktober 2018)
+(Stand am 18. Februar 2021)
 
 *Präambel*
 
@@ -329,7 +329,7 @@ Die Vertragsstaaten erwägen den Abschluss zweiseitiger oder regionaler Überein
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 29. Oktober 2018
+Geltungsbereich am 18. Februar 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -368,10 +368,12 @@ Geltungsbereich am 29. Oktober 2018
 | Ecuador* | 17. September | 2002 | 28. Januar | 2004 |
 | El Salvador* | 18. März | 2004 | 17. April | 2004 |
 | Estland** | 12. Mai | 2004 | 11. Juni | 2004 |
+| Eswatini | 24. September | 2012 | 24. Oktober | 2012 |
 | [tab]Europäische Union* | 6. September | 2006 | 6. Oktober | 2006 |
 | Fidschi* | 19. September | 2017 B | 19. Oktober | 2017 |
 | Finnland | 7. September | 2006 | 7. Oktober | 2006 |
 | Frankreich | 29. Oktober | 2002 | 28. Januar | 2004 |
+| Gabun | 10. Mai | 2019 B | 9. Juni | 2019 |
 | Gambia | 5. Mai | 2003 | 28. Januar | 2004 |
 | Georgien | 5. September | 2006 | 5. Oktober | 2006 |
 | Ghana | 21. August | 2012 B | 20. September | 2012 |
@@ -396,6 +398,7 @@ Geltungsbereich am 29. Oktober 2018
 | Kenia | 5. Januar | 2005 B | 4. Februar | 2005 |
 | Kirgisistan | 2. Oktober | 2003 | 28. Januar | 2004 |
 | Kiribati | 15. September | 2005 B | 15. Oktober | 2005 |
+| Komoren | 15. Dezember | 2020 B | 14. Januar | 2021 |
 | Kongo (Kinshasa) | 28. Oktober | 2005 B | 27. November | 2005 |
 | Korea (Süd-) | 5. November | 2015 | 5. Dezember | 2015 |
 | Kroatien** | 24. Januar | 2003 | 28. Januar | 2004 |
@@ -416,7 +419,6 @@ Geltungsbereich am 29. Oktober 2018
 | Malta | 24. September | 2003 | 28. Januar | 2004 |
 | Mauretanien | 22. Juli | 2005 B | 21. August | 2005 |
 | Mauritius | 24. September | 2003 B | 28. Januar | 2004 |
-| Mazedonien | 12. Januar | 2005 | 11. Februar | 2005 |
 | Mexiko** | 4. März | 2003 | 28. Januar | 2004 |
 | Moldau* | 16. September | 2005 | 16. Oktober | 2005 |
 | Monaco | 5. Juni | 2001 | 28. Januar | 2004 |
@@ -433,9 +435,11 @@ Geltungsbereich am 29. Oktober 2018
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Niger | 18. März | 2009 B | 17. April | 2009 |
 | Nigeria | 27. September | 2001 | 28. Januar | 2004 |
+| Nordmazedonien | 12. Januar | 2005 | 11. Februar | 2005 |
 | Norwegen** | 23. September | 2003 | 28. Januar | 2004 |
 | Oman | 13. Mai | 2005 B | 12. Juni | 2005 |
 | Österreich** | 30. November | 2007 | 30. Dezember | 2007 |
+| Palau | 27. Mai | 2019 B | 26. Juni | 2019 |
 | Panama | 18. August | 2004 | 17. September | 2004 |
 | Paraguay | 23. September | 2008 B | 23. Oktober | 2008 |
 | Peru | 23. Januar | 2002 | 28. Januar | 2004 |
@@ -463,7 +467,6 @@ Geltungsbereich am 29. Oktober 2018
 | Südafrika* | 20. Februar | 2004 | 21. März | 2004 |
 | Sudan* | 9. Oktober | 2018 | 8. November | 2018 |
 | Suriname | 25. Mai | 2007 B | 24. Juni | 2007 |
-| Swasiland | 24. September | 2012 | 24. Oktober | 2012 |
 | Syrien* | 8. April | 2009 | 8. Mai | 2009 |
 | Tadschikistan | 8. Juli | 2002 B | 28. Januar | 2004 |
 | Tansania | 24. Mai | 2006 | 23. Juni | 2006 |
@@ -482,7 +485,7 @@ Geltungsbereich am 29. Oktober 2018
 | Vereinigtes Königreich | 9. Februar | 2006 | 11. März | 2006 |
 | Zentralafrikanische Republik | 6. Oktober | 2006 B | 5. November | 2006 |
 | Zypern | 6. August | 2003 | 28. Januar | 2004 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die von den Vertragsstaaten gemäss Artikel 8 Absatz 6 bestimmten Behörden sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die von den Vertragsstaaten gemäss Artikel 8 Absatz 6 bestimmten Behörden sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Protokoll findet keine Anwendung auf die Färöer und Grönland. |  |  |  |  |
 | <sup>b</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
 | <sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
