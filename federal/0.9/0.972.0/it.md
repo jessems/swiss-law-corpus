@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Accordo del 13 giugno 1976 per l'istituzione di un Fondo internazionale di sviluppo agricolo (con All.)"
 lang: "it"
-version: "2020-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20200708/it/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20200708-it-xml-9.xml"
+version: "2021-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20210218/it/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20210218-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>per l’istituzione di un Fondo internazionale<br>di sviluppo agricol
 
 Conchiuso a Roma il 13 giugno 1976<br>Approvato dall’Assemblea federale il 24 giugno 1977[^1]<br>Ratificato con strumento depositato dalla Svizzera il 21 ottobre 1977<br>Entrato in vigore per la Svizzera il 30 novembre 1977
 
-(Stato 8 luglio 2020)
+(Stato 18 febbraio 2021)
 
 *Preambolo*
 
@@ -93,9 +93,9 @@ Le risorse del Fondo sono le seguenti:
 - i) contributi iniziali;
 - ii) contributi supplementari;
 - iii) contributi speciali di Stati non membri e provenienti da altre fonti;
-- iv) risorse provenienti o che proverranno da operazioni del Fondo e da altre fonti.
+- iv)[^4] risorse che provengono che proverranno da operazioni del Fondo e da altre fonti, in particolare tramite prestiti da parte di Membri o da altre fonti.
 
-## Sezione 2[^4] – Contributi iniziali
+## Sezione 2[^5] – Contributi iniziali
 
 - a) Il contributo iniziale di ciascun Membro originario o non originario è pari all’ammontare specificato dal Membro medesimo nello strumento di ratifica, di accettazione, di approvazione o di adesione da esso depositato conformemente alle disposizioni dell’articolo 13 sezione 1 b) e c) del presente Accordo ed espresso nella valuta parimenti ivi specificata.
 - b) Il contributo iniziale di ciascun Membro è esigibile e pagabile, come previsto nella sezione 5 b) e c) del presente articolo, sia sotto forma di versamento unico, sia in tre quote annuali di uguale importo, a discrezione del Membro stesso. Il versamento unico o il pagamento della prima annualità debbono essere effettuati entro il trentesimo giorno dalla data di entrata in vigore del presente Accordo per detto Membro; in caso di pagamento annuale, la seconda e la terza annualità sono dovute rispettivamente alla prima e alla seconda scadenza della data in cui doveva essere pagata la prima annualità.
@@ -111,24 +111,29 @@ Il Consiglio dei Governatori può autorizzare, in qualsiasi momento, un Membro a
 ## Sezione 5 – Condizioni disciplinanti i contributi
 
 - a) I contributi vengono versati senza restrizioni per quanto riguarda il loro impiego, e vengono rimborsati ai Membri contribuenti soltanto secondo quanto disposto dalla sezione 4 dell’articolo 9.
-- b)[^5] I contributi vengono versati in valuta liberamente convertibile.
+- b)[^6] I contributi vengono versati in valuta liberamente convertibile.
 - c)
   I contributi al Fondo vengono versati in contanti oppure, sino alla concorrenza di un ammontare che non sia immediatamente necessario alle operazioni del Fondo, sotto forma di buoni o di obbligazioni non negoziabili, irrevocabili e senza interessi, pagabili a vista. Per finanziare le proprie operazioni, il Fondo utilizza tutti i contributi, qualunque ne sia la forma di versamento, nel modo seguente:
   - i) i contributi vengono utilizzati in proporzione al loro ammontare, ad intervalli ragionevoli, secondo le decisioni del Consiglio di Amministrazione;
   - ii) nel caso in cui una parte soltanto di un contributo sia versata in contanti, viene utilizzata detta parte, secondo il disposto del comma i), prima del resto del contributo. Salvo nella misura in cui detta quota versata in contanti sia in tal modo impiegata, il Fondo può depositarla o investirla in maniera da farle produrre un reddito che contribuisca a coprire le proprie spese amministrative e altre spese;
-  - iii) i contributi iniziali, ivi compresi tutti gli aumenti, vengono utilizzati prima dei contributi supplementari. La stessa norma si applica ai futuri contributi supplementari.
-- d)[^6] Fatte salve le disposizioni della lettera c) della presente sezione, i contributi al Fondo possono anche prendere la forma di un elemento di liberalità in un prestito concesso da un partner a condizioni favorevoli; a tale scopo, con «prestito concesso da un partner a condizioni favorevoli» si intende qualsiasi prestito concesso da un Membro o da una delle istituzioni che beneficiano del suo appoggio che comporti un elemento di liberalità a vantaggio del Fondo e che sia inoltre compatibile con il quadro relativo ai prestiti concessi dai partner a condizioni favorevoli («Concessional Partner Loan Framework») approvato dal Consiglio di amministrazione, mentre con «istituzione che beneficia dell’appoggio di uno Stato» si intende qualsiasi impresa o istituto finanziario operante nell’ambito dello sviluppo, statale o sotto il controllo delle autorità statali di uno dei Membri, ad eccezione delle istituzioni multilaterali.
+  - iii)[^7] i contributi iniziali, ivi compresi tutti gli aumenti, vengono utilizzati prima dei contributi supplementari. La stessa norma si applica ai futuri contributi supplementari.
+- d)[^8] Fatte salve le disposizioni della lettera c) della presente sezione, i contributi al Fondo possono anche prendere la forma di un elemento di liberalità in un prestito concesso da un partner a condizioni favorevoli; a tale scopo, con «prestito concesso da un partner a condizioni favorevoli» si intende qualsiasi prestito concesso da un Membro o da una delle istituzioni che beneficiano del suo appoggio che comporti un elemento di liberalità a vantaggio del Fondo e che sia inoltre compatibile con il quadro relativo ai prestiti concessi dai partner a condizioni favorevoli («Concessional Partner Loan Framework») approvato dal Consiglio di amministrazione, mentre con «istituzione che beneficia dell’appoggio di uno Stato» si intende qualsiasi impresa o istituto finanziario operante nell’ambito dello sviluppo, statale o sotto il controllo delle autorità statali di uno dei Membri, ad eccezione delle istituzioni multilaterali.
+- e)[^9] Fatte salve le disposizioni della lettera c) della presente sezione, i contributi al Fondo possono essere versati sotto forma di una riduzione o di un credito generato dalla riscossione anticipata dei contributi, conformemente al meccanismo approvato dal Consiglio dei Governatori.
 
 ## Sezione 6 – Contributi speciali
 
 Le risorse del Fondo possono essere aumentate mediante contributi speciali di Stati non membri o di altre fonti, secondo modalità e condizioni che siano compatibili con la sezione 5 del presente articolo e che siano approvate dal Consiglio dei Governatori, dietro raccomandazione del Consiglio di amministrazione.
+
+## Sezione 7[^10] – Attività di assunzione di prestiti
+
+Il Fondo è autorizzato a prendere a prestito fondi dai suoi Stati Membri o da altre fonti, ad acquistare e vendere titoli che ha emesso o garantito e a esercitare, nel quadro delle sue attività di prestito, tutti i poteri necessari o auspicabili al fine di raggiungere i suoi obiettivi.
 
 ###### Art. 5 Valute
 
 ## Sezione 1 – Impiego delle valute
 
 - a) I Membri non hanno né impongono restrizione alcuna al possesso o all’impiego, da parte del Fondo, delle valute liberamente convertibili.
-- b)[^7] I contributi in valuta non convertibile che un Membro versa al Fondo prima del 26 gennaio 1995 a titolo di proprio contributo iniziale o di contributi supplementari possono essere utilizzati dal Fondo, previa consultazione del Membro stesso, per coprire le spese amministrative o altre spese del Fondo nei territori del Membro suddetto o, previa approvazione dello stesso, per pagare beni o servizi prodotti nei suoi territori e necessari per le attività finanziate dal Fondo in altri Stati.
+- b)[^11] I contributi in valuta non convertibile che un Membro versa al Fondo prima del 26 gennaio 1995 a titolo di proprio contributo iniziale o di contributi supplementari possono essere utilizzati dal Fondo, previa consultazione del Membro stesso, per coprire le spese amministrative o altre spese del Fondo nei territori del Membro suddetto o, previa approvazione dello stesso, per pagare beni o servizi prodotti nei suoi territori e necessari per le attività finanziate dal Fondo in altri Stati.
 
 ## Sezione 2 – Valutazione delle valute
 
@@ -155,7 +160,7 @@ Il Fondo è dotato:
 - c)
   Il Consiglio dei Governatori può delegare al Consiglio di amministrazione uno qualsiasi dei propri poteri, ad eccezione di quelli di:
   - i) adottare emendamenti al presente Accordo;
-  - ii)[^8] approvare l’ammissione di Membri;
+  - ii)[^12] approvare l’ammissione di Membri;
   - iii) sospendere un Membro;
   - iv) far cessare le operazioni del Fondo e ripartirne i beni;
   - v) deliberare sui ricorsi contro le decisioni prese dal Consiglio di amministrazione in relazione all’interpretazione o all’applicazione del presente Accordo;
@@ -163,22 +168,22 @@ Il Fondo è dotato:
 - d) Il Consiglio dei Governatori tiene una sessione all’anno e ogni altra sessione straordinaria da esso decisa, convocata dai Membri che dispongano di almeno un quarto del totale dei voti al Consiglio dei Governatori, o richiesta dal Consiglio di amministrazione con una maggioranza dei due terzi dei voti.
 - e) Il Consiglio dei Governatori può istituire, con un regolamento, una procedura che permetta al Consiglio di amministrazione di ottenere dallo stesso Consiglio dei Governatori, senza che esso si riunisca, una votazione su un dato argomento.
 - f) Il Consiglio dei Governatori può adottare, con una maggioranza di due terzi del totale dei voti, norme e regolamenti compatibili con il presente Accordo, che appaiano opportuni per la gestione degli affari del Fondo.
-- g)[^9] Il «quorum», per ogni riunione del Consiglio dei Governatori, è costituito da un numero di Governatori che dispongano dei due terzi del totale dei voti di tutti i membri del Consiglio.
+- g)[^13] Il «quorum», per ogni riunione del Consiglio dei Governatori, è costituito da un numero di Governatori che dispongano dei due terzi del totale dei voti di tutti i membri del Consiglio.
 
 ## Sezione 3 – Votazione al Consiglio dei Governatori
 
-- a)[^10]
+- a)[^14]
   Il totale dei voti di cui dispone il Consiglio dei Governatori si suddivide in voti originali e voti di ricostituzione. Tutti i Membri hanno uguale accesso a detti voti in base ai seguenti principi:
   - i)
     *i voti originali,* in totale mille otto cento (1800), si suddividono in voti di Membro e voti di contributo:
     - A) *i voti di Membro* sono ripartiti in egual misura tra tutti i Membri,
-    - B) *i voti di contributo* sono ripartiti tra tutti i Membri in proporzione, per ciascuno di essi, al rapporto tra i contributi cumulativi forniti alle risorse totali del Fondo, autorizzati dal Consiglio dei Governatori prima del 26 gennaio 1995 e versati dai Membri conformemente alle sezioni 2, 3 e 4 dell’articolo 4 del presente Accordo, e la somma totale dei contributi in questione forniti da tutti i Membri;
+    - B)[^15] *i voti di contributo* sono ripartiti tra tutti i Membri in proporzione, per ciascuno di essi, al rapporto tra i contributi cumulativi forniti alle risorse totali del Fondo, autorizzati dal Consiglio dei Governatori prima del 26 gennaio 1995 e versati dai Membri conformemente alle sezioni 2, 3 e 4 dell’articolo 4 del presente Accordo, e la somma totale dei contributi in questione forniti da tutti i Membri;
   - ii)
-    *i voti di ricostituzione* si suddividono in voti di Membro e voti di contributo di cui il Consiglio dei Governatori stabilisce il totale ogni volta che invita al versamento di contributi supplementari in virtù della sezione 3 dell’articolo 4 del presente Accordo («una ricostituzione»), a partire dalla quarta ricostituzione. Salvo decisione contraria del Consiglio dei Governatori con una maggioranza dei due terzi del totale dei voti, a ogni ricostituzione vengono attribuiti cento (100) voti per l’equivalente di cento cinquant’otto milioni di dollari USA (158 000 000 USD) versati sul totale della ricostituzione o per una frazione di tale importo:
+    *i voti di ricostituzione* si suddividono in voti di Membro e voti di contributo di cui il Consiglio dei Governatori stabilisce il totale ogni volta che invita al versamento di contributi supplementari in virtù della sezione 3 dell’articolo 4 del presente Accordo («una ricostituzione»), a partire dalla quarta ricostituzione. Salvo decisione contraria del Consiglio dei Governatori con una maggioranza dei due terzi del totale dei voti, a ogni ricostituzione vengono attribuiti cento (100) voti per l’equivalente di cento cinquant’otto milioni di dollari USA (158 000 000 USD) versati sul totale della ricostituzione o per una frazione di tale importo:[^16]
     - A) *i voti di Membro* sono parimenti ripartiti tra tutti i Membri in base ai principi già stabiliti al paragrafo i) lettera A),
-    - B) *i voti di contributo* sono ripartiti tra tutti i Membri in proporzione, per ciascuno di essi, al rapporto tra il contributo che un Membro ha fornito alle risorse concesse al Fondo dai Membri per ogni ricostituzione e la somma totale dei contributi in questione forniti da tutti i Membri in occasione della ricostituzione in questione;
+    - B)[^17] *i voti di contributo* sono ripartiti tra tutti i Membri in proporzione, per ciascuno di essi, al rapporto tra il contributo che un Membro ha fornito alle risorse concesse al Fondo dai Membri per ogni ricostituzione e la somma totale dei contributi in questione forniti da tutti i Membri in occasione della ricostituzione in questione;
   - iii) il Consiglio dei Governatori stabilisce il totale dei voti da ripartire come voti di Membro e come voti di contributo secondo quanto disposto ai paragrafi i) e ii) della presente sezione. Dopo ogni cambiamento del numero di Membri del Fondo, i voti di Membro e i voti di contributo ripartiti secondo quanto disposto ai paragrafi i) e ii) della presente sezione sono ridistribuiti in conformità ai principi enunciati in detti paragrafi. Nel ripartire i voti, il Consiglio dei Governatori si accerta che i Membri assegnati alla categoria III prima del 26 gennaio 1995 ricevano un terzo del totale dei voti sotto forma di voti di Membro.
-- b) Salvo disposizioni contrarie del presente Accordo, le decisioni del Consiglio dei Governatori vengono prese con la maggioranza semplice del totale dei voti.
+- b)[^18] Ai fini della presente sezione 3 lettera a) i) B) e ii) B), l’elemento di liberalità di qualsiasi prestito da parte di un partner concesso a condizioni favorevoli e la riduzione o il credito generato dalla riscossione anticipata dei contributi sono considerati «contributi versati» e i voti di contributo sono ripartiti di conseguenza;
 
 ## Sezione 4 – Presidente del Consiglio dei Governatori
 
@@ -186,23 +191,23 @@ Il Consiglio dei Governatori elegge, tra i Governatori, un Presidente il cui man
 
 ## Sezione 5 – Consiglio di amministrazione
 
-- a)[^11] Il Consiglio di amministrazione conta diciotto (18) membri e al massimo diciotto (18) supplenti, eletti tra i Membri del Fondo in occasione della sessione annuale del Consiglio dei Governatori. I seggi in Consiglio di amministrazione sono ripartiti dal Consiglio dei Governatori a opportuni intervalli, specificati nell’Allegato II del presente Accordo. I membri del Consiglio di amministrazione e i loro supplenti, i quali possono votare solamente in assenza di un membro, sono eletti e nominati conformemente alle procedure enunciate nell’accluso Allegato II che costituisce parte integrante del presente Accordo.
-- b)[^12] I membri del Consiglio di amministrazione vengono eletti per un periodo triennale.
+- a)[^19] Il Consiglio di amministrazione conta diciotto (18) membri e al massimo diciotto (18) supplenti, eletti tra i Membri del Fondo in occasione della sessione annuale del Consiglio dei Governatori. I seggi in Consiglio di amministrazione sono ripartiti dal Consiglio dei Governatori a opportuni intervalli, specificati nell’Allegato II del presente Accordo. I membri del Consiglio di amministrazione e i loro supplenti, i quali possono votare solamente in assenza di un membro, sono eletti e nominati conformemente alle procedure enunciate nell’accluso Allegato II che costituisce parte integrante del presente Accordo.
+- b)[^20] I membri del Consiglio di amministrazione vengono eletti per un periodo triennale.
 - c) Il Consiglio di amministrazione assicura la direzione degli affari generali del Fondo ed esercita, a tale scopo, i poteri che gli sono conferiti dal presente Accordo o delegati dal Consiglio dei Governatori.
 - d) Il Consiglio di amministrazione si riunisce ogni qualvolta lo richiedano gli affari del Fondo.
 - e) I rappresentanti di un Membro o di un Membro‑supplente del Consiglio di amministrazione adempiono alle loro funzioni senza retribuzione da parte del Fondo. Tuttavia, il Consiglio dei Governatori può stabilire basi su cui possano essere concesse indennità ragionevoli per spese di viaggio e di sostentamento ad un rappresentante di ogni Membro e di ogni supplente.
-- f)[^13] Il «quorum», per ogni riunione del Consiglio di amministrazione, è costituito da un numero di membri che dispongano dei due terzi del totale dei voti di tutti i membri di tale Consiglio.
+- f)[^21] Il «quorum», per ogni riunione del Consiglio di amministrazione, è costituito da un numero di membri che dispongano dei due terzi del totale dei voti di tutti i membri di tale Consiglio.
 
 ## Sezione 6 – Votazione al Consiglio di amministrazione
 
-- a)[^14] A opportuni intervalli, il Consiglio dei Governatori stabilisce la ripartizione dei voti tra i membri del Consiglio di amministrazione, in conformità ai principi definiti alla sezione 3 a) del presente articolo.
+- a)[^22] A opportuni intervalli, il Consiglio dei Governatori stabilisce la ripartizione dei voti tra i membri del Consiglio di amministrazione, in conformità ai principi definiti alla sezione 3 a) del presente articolo.
 - b) Salvo disposizioni contrarie del presente Accordo, le decisioni del Consiglio di amministrazione vengono prese con la maggioranza dei tre quinti dei voti, a condizione che detta maggioranza rappresenti più della metà del totale dei voti di cui dispongono i Membri del Consiglio di amministrazione.
 
 ## Sezione 7 – Presidente del Consiglio di amministrazione
 
 Il Presidente del Fondo è Presidente del Consiglio di amministrazione, alle cui riunioni partecipa senza diritto di voto.
 
-## Sezione 8[^15] – Presidente e personale del Fondo
+## Sezione 8[^23] – Presidente e personale del Fondo
 
 - a) Il Consiglio dei Governatori nomina il presidente con la maggioranza di due terzi del totale dei voti. Il presidente dura in carica quattro anni e può venire rieletto una volta sola. Il Consiglio dei Governatori può porre fine al mandato presidenziale con decisione presa a maggioranza dei due terzi dei voti.
 - b) Nonostante la predetta limitazione a quattro anni (lett. a), il Consiglio dei Governatori può, in circostanze speciali e su raccomandazione del Consiglio d’amministrazione, prorogare la durata in carica del presidente; tale proroga non può superare sei mesi.
@@ -231,7 +236,7 @@ Il Fondo pubblica una relazione annuale contenente il proprio bilancio di chiusu
 ## Sezione 1 – Impiego delle risorse e condizioni di finanziamento
 
 - a) Il Fondo impiega le proprie risorse per i fini di cui all’articolo 2.
-- b) Il Fondo concede mezzi finanziari soltanto agli Stati in sviluppo che sono Membri del Fondo, o ad organizzazioni intergovernative ai cui lavori partecipano detti Membri. Nel caso di un prestito concesso ad una organizzazione intergovernativa, il Fondo può richiedere una garanzia governativa o altre forme di garanzia.
+- b)[^24] Il Fondo concede mezzi finanziari soltanto agli Stati in sviluppo che sono Membri del Fondo. Questi finanziamenti possono essere concessi sia direttamente agli Stati Membri in sviluppo o alle loro suddivisioni politiche, sia tramite organizzazioni intergovernative ai cui lavori partecipano detti Membri, sia infine a, o tramite, banche nazionali di sviluppo, organismi e imprese del settore privato o altre entità scelte di volta in volta dal Consiglio di amministrazione. In caso di prestito a un’entità diversa da uno Stato membro, il Fondo richiede, in linea di principio, una garanzia governativa o altre forme di garanzia appropriate, a meno che il Consiglio di amministrazione non decida altrimenti sulla base di una valutazione approfondita riguardante i rischi correlati e le misure di salvaguardia.
 - c) Il Fondo adotta disposizioni per assicurare che le risorse provenienti da qualsiasi finanziamento vengano impiegate esclusivamente ai fini per i quali detto finanziamento è stato concesso, tenendo debitamente conto delle considerazioni di economia, di efficacia e di giustizia sociale.
 - d)
   Per l’assegnazione delle proprie risorse, il Fondo si ispira ai seguenti concetti prioritari:
@@ -242,13 +247,13 @@ Il Fondo pubblica una relazione annuale contenente il proprio bilancio di chiusu
 
 ## Sezione 2 – Modalità e condizioni di finanziamento
 
-- a)[^16] Il Fondo può concedere mezzi finanziari sotto forma di prestiti, di doni, di un meccanismo di sostenibilità del debito, di apporti di mezzi propri o di altri mezzi, secondo le modalità e le condizioni che esso giudica opportune, tenuto conto della situazione e delle prospettive economiche del Membro, nonché della natura e delle esigenze dell’attività prospettata. Il Fondo può anche concedere, previa decisione del Consiglio di amministrazione, mezzi finanziari supplementari per l’ideazione e l’esecuzione di progetti e programmi finanziati tramite i suoi prestiti, i suoi doni, il meccanismo di sostenibilità del debito, gli apporti di mezzi propri o di altri mezzi.
-- b)[^17] Il Consiglio di amministrazione stabilisce, a intervalli, la proporzione delle risorse del Fondo da impegnare nel corso dell’intero esercizio, per finanziare operazioni in una delle forme indicate nel paragrafo a), tenuto debito conto delle possibilità di vita del Fondo, a lunga scadenza, e della necessità di garantire la continuità delle sue operazioni. Il Consiglio di amministrazione definisce un meccanismo di sostenibilità del debito, nonché le relative procedure e condizioni, i cui contributi finanziari non saranno compresi nei limiti previsti per i doni. Una elevata proporzione dei prestiti è consentita a condizioni particolarmente favorevoli.
+- a)[^25] Il Fondo può concedere mezzi finanziari sotto forma di prestiti, di doni, di un meccanismo di sostenibilità del debito, di apporti di mezzi propri o di altri mezzi, secondo le modalità e le condizioni che esso giudica opportune, tenuto conto della situazione e delle prospettive economiche del Membro, nonché della natura e delle esigenze dell’attività prospettata. Il Fondo può anche concedere, previa decisione del Consiglio di amministrazione, mezzi finanziari supplementari per l’ideazione e l’esecuzione di progetti e programmi finanziati tramite i suoi prestiti, i suoi doni, il meccanismo di sostenibilità del debito, gli apporti di mezzi propri o di altri mezzi.
+- b)[^26] Il Consiglio di amministrazione stabilisce, a intervalli, la proporzione delle risorse del Fondo da impegnare nel corso dell’intero esercizio, per finanziare operazioni in una delle forme indicate nel paragrafo a), tenuto debito conto delle possibilità di vita del Fondo, a lunga scadenza, e della necessità di garantire la continuità delle sue operazioni. Il Consiglio di amministrazione definisce un meccanismo di sostenibilità del debito, nonché le relative procedure e condizioni, i cui contributi finanziari non saranno compresi nei limiti previsti per i doni. Una elevata proporzione dei prestiti è consentita a condizioni particolarmente favorevoli.
 - c) Il Presidente sottopone progetti e programmi al Consiglio di amministrazione, per esame ed approvazione.
 - d) Il Consiglio di amministrazione adotta le decisioni relative alla selezione ed all’approvazione dei progetti e programmi in base alle politiche generali, ai criteri e regolamenti adottati dal Consiglio dei Governatori.
 - e) Per quanto riguarda l’esame dei progetti e programmi che gli vengono sottoposti ai fini del finanziamento, il Fondo ricorre, come regola generale, ai servizi di istituzioni internazionali e può, se del caso, rivolgersi ai servizi di altri enti specializzati competenti. Tali istituzioni ed enti sono scelti dal Consiglio d’amministrazione previa consultazione del beneficiario, e fanno direttamente capo al Fondo durante la loro «missione di esame».
-- f)[^18] L’accordo di prestito, o qualsiasi altro accordo ritenuto appropriato, avviene in ogni caso tra il Fondo e il beneficiario, quest’ultimo essendo responsabile dell’attuazione del progetto o del programma concordato.
-- g)[^19] Salvo che il Consiglio di amministrazione decida altrimenti, il Fondo affida la gestione dei prestiti ad istituzioni o entità nazionali, regionali, internazionali o di altro tipo competenti, affinché esse procedano all’esborso dei fondi provenienti da ciascun prestito e vigilino sull’esecuzione del progetto o programma concordato. Tali istituzioni o entità, a carattere mondiale, regionale o nazionale, vengono selezionate caso per caso, con l’approvazione del beneficiario. Prima di sottoporre un prestito all’approvazione del Consiglio di amministrazione, il Fondo si accerta che l’istituzione o l’entità a cui detta vigilanza verrà affidata approvi i risultati dell’esame relativo al progetto o programma. Le necessarie disposizioni a tal fine vengono adottate mediante un accordo tra il Fondo e l’istituzione o ente incaricato dell’esame, da un lato, e l’istituzione o l’entità a cui verrà affidata la sorveglianza, dall’altro.
+- f)[^27] L’accordo di prestito, o qualsiasi altro accordo ritenuto appropriato, avviene in ogni caso tra il Fondo e il beneficiario, quest’ultimo essendo responsabile dell’attuazione del progetto o del programma concordato.
+- g)[^28] Salvo che il Consiglio di amministrazione decida altrimenti, il Fondo affida la gestione dei prestiti ad istituzioni o entità nazionali, regionali, internazionali o di altro tipo competenti, affinché esse procedano all’esborso dei fondi provenienti da ciascun prestito e vigilino sull’esecuzione del progetto o programma concordato. Tali istituzioni o entità, a carattere mondiale, regionale o nazionale, vengono selezionate caso per caso, con l’approvazione del beneficiario. Prima di sottoporre un prestito all’approvazione del Consiglio di amministrazione, il Fondo si accerta che l’istituzione o l’entità a cui detta vigilanza verrà affidata approvi i risultati dell’esame relativo al progetto o programma. Le necessarie disposizioni a tal fine vengono adottate mediante un accordo tra il Fondo e l’istituzione o ente incaricato dell’esame, da un lato, e l’istituzione o l’entità a cui verrà affidata la sorveglianza, dall’altro.
 - h) Ai fini dei paragrafi f) e g), tutto quanto si riferisce ai «prestiti» si applica anche ai «doni».
 - i) Il Fondo può aprire ad un ente nazionale di sviluppo una «linea di credito» che gli consenta di concedere e di gestire prestiti sussidiari, per finanziare progetti e programmi conformemente alle clausole contrattuali inerenti al prestito ed alle modalità fissate dal Fondo. Prima che il Consiglio di amministrazione approvi tale decisione, l’ente nazionale di sviluppo ed il suo programma vengono esaminati, conformemente alle disposizioni del paragrafo e). L’attuazione del programma è sottoposta alla vigilanza delle istituzioni scelte secondo le disposizioni del paragrafo g).
 - j) Per quanto riguarda l’acquisto di beni e servizi da finanziare con le risorse del Fondo, il Consiglio di amministrazione emana opportuni regolamenti, i quali sono generalmente conformi ai principi delle licitazioni internazionali, e concedono la giusta preferenza agli esperti, tecnici, e forniture di Paesi in sviluppo.
@@ -261,7 +266,7 @@ Oltre alle operazioni specificate in altre parti del presente Accordo, il Fondo 
 
 ## Sezione 1 – Relazioni con l’Organizzazione delle Nazioni Unite
 
-Il Fondo intraprenderà negoziati con l’Organizzazione delle Nazioni Unite in vista di un accordo che lo colleghi alla Organizzazione stessa, quale sua istituzione specializzata, come dall’articolo 57 della Carta delle Nazioni Unite[^20]. Ogni accordo concluso conformemente all’articolo 63 della Carta deve essere approvato dal Consiglio dei Governatori, con una maggioranza dei due terzi sul totale dei voti, dietro raccomandazione del Consiglio di amministrazione.
+Il Fondo intraprenderà negoziati con l’Organizzazione delle Nazioni Unite in vista di un accordo che lo colleghi alla Organizzazione stessa, quale sua istituzione specializzata, come dall’articolo 57 della Carta delle Nazioni Unite[^29]. Ogni accordo concluso conformemente all’articolo 63 della Carta deve essere approvato dal Consiglio dei Governatori, con una maggioranza dei due terzi sul totale dei voti, dietro raccomandazione del Consiglio di amministrazione.
 
 ## Sezione 2 – Relazioni con altre organizzazioni o istituzioni e con altri enti
 
@@ -303,6 +308,13 @@ Il Fondo ha la personalità giuridica internazionale.
   - ii) sul territorio di qualsiasi Membro che abbia aderito alla Convenzione sui privilegi e le immunità delle istituzioni specializzate soltanto per quanto riguarda istituzioni diverse dal Fondo, quelli che sono definiti nelle clausole standard della Convenzione stessa, salvo che il Membro notifichi al Depositario che dette clausole non si applicano al Fondo, o vi si applicano con riserva delle modifiche indicate nella notifica;
   - iii) quelli definiti in altri accordi stipulati dal Fondo.
 - c) Quando un Membro è costituito da un gruppo di Stati, questo garantisce l’applicazione, sul territorio di tutti gli Stati stessi, dei privilegi e delle immunità definiti dal presente articolo.
+- d)[^30]
+  Fatte salve le sezioni 2 a)–2 c) del presente articolo, un’azione contro il Fondo per attività derivanti dai poteri che gli conferisce la sezione 7 dell’articolo 4 può essere intentata solo davanti a un tribunale competente per il territorio di un Membro, nel quale, a seconda dei casi, il Fondo:
+  - i) abbia nominato un agente incaricato di ricevere citazioni o notificazioni giudiziali, o abbia emesso o garantito titoli;
+  - ii)
+    benché resti inteso che:
+    - A) nessun procedimento potrà essere intentato da Stati Membri o da persone che agiscono per conto di detti Stati o che fanno valere diritti da essi ceduti;
+    - B) i beni e gli altri attivi del Fondo, ovunque si trovino e chiunque ne sia detentore, saranno esenti da ogni misura di sequestro, pignoramento o esecuzione, fintanto che una sentenza definitiva non sia stata pronunciata contro il Fondo.
 
 ###### Art. 11 Interpretazione ed arbitrato
 
@@ -317,7 +329,7 @@ Le controversie sorte tra il Fondo ed uno Stato il quale abbia cessato di essere
 
 ###### Art. 12 Emendamenti
 
-- a)[^21]
+- a)[^31]
   Fatto salvo tutto quanto si riferisce all’Allegato II:
   - i) ogni proposta di emendamento al presente Accordo formulata da un Membro o dal Consiglio di amministrazione viene comunicata al Presidente, il quale ne dà avviso a tutti i Membri. Il Presidente trasmette al Consiglio di amministrazione le proposte di emendamento al presente Accordo formulate da un Membro; il Consiglio di amministrazione sottopone le proprie raccomandazioni al riguardo al Consiglio dei Governatori;
   - ii)
@@ -348,10 +360,10 @@ Le controversie sorte tra il Fondo ed uno Stato il quale abbia cessato di essere
 
 ## Sezione 3 – Entrata in vigore
 
-- a)[^22] Il presente Accordo entrerà in vigore non appena il Depositario avrà ricevuto strumenti di ratifica, accettazione, approvazione o adesione depositati da almeno sei Stati appartenenti alla categoria I, sei della categoria II e 24 della categoria III, a condizione che tali strumenti siano stati depositati da Stati delle categorie I e II i cui contributi iniziali, quali sono stati stabiliti in detti strumenti, rappresentino in totale almeno l’equivalente di 750 milioni di dollari USA (valore al 10 giugno 1976), e purché le condizioni di cui sopra siano osservate entro 18 mesi dalla data in cui il presente Accordo verrà aperto alla firma, o da qualsiasi data ulteriore eventualmente fissata dagli Stati che hanno effettuato il deposito di tali strumenti entro il suddetto termine, con maggioranza di due terzi dei Membri di ciascuna categoria, e notificata al Depositario.
+- a)[^32] Il presente Accordo entrerà in vigore non appena il Depositario avrà ricevuto strumenti di ratifica, accettazione, approvazione o adesione depositati da almeno sei Stati appartenenti alla categoria I, sei della categoria II e 24 della categoria III, a condizione che tali strumenti siano stati depositati da Stati delle categorie I e II i cui contributi iniziali, quali sono stati stabiliti in detti strumenti, rappresentino in totale almeno l’equivalente di 750 milioni di dollari USA (valore al 10 giugno 1976), e purché le condizioni di cui sopra siano osservate entro 18 mesi dalla data in cui il presente Accordo verrà aperto alla firma, o da qualsiasi data ulteriore eventualmente fissata dagli Stati che hanno effettuato il deposito di tali strumenti entro il suddetto termine, con maggioranza di due terzi dei Membri di ciascuna categoria, e notificata al Depositario.
 - b) Per gli Stati che depositeranno uno strumento di ratifica, accettazione, approvazione o adesione dopo l’entrata in vigore del presente Accordo, l’Accordo stesso entrerà in vigore alla data stessa del deposito.
-- c)[^23] Gli obblighi che i Membri originari e non originari si sono assunti anteriormente al 26 gennaio 1995 nel quadro del presente Accordo rimarranno intatti e continueranno a essere vincolanti per tutti i Membri del Fondo.
-- d)[^24] In tutte le parti del presente Accordo in cui si parla di categorie o delle categorie I, II e III, si fa riferimento alle categorie in cui i Membri erano suddivisi anteriormente al 26 gennaio 1995, quali sono indicate nell’Allegato III[^25] in appresso, il quale è parte integrante del presente Accordo.
+- c)[^33] Gli obblighi che i Membri originari e non originari si sono assunti anteriormente al 26 gennaio 1995 nel quadro del presente Accordo rimarranno intatti e continueranno a essere vincolanti per tutti i Membri del Fondo.
+- d)[^34] In tutte le parti del presente Accordo in cui si parla di categorie o delle categorie I, II e III, si fa riferimento alle categorie in cui i Membri erano suddivisi anteriormente al 26 gennaio 1995, quali sono indicate nell’Allegato III[^35] in appresso, il quale è parte integrante del presente Accordo.
 
 ## Sezione 4 – Riserve
 
@@ -371,7 +383,7 @@ Allegato I
 
 | Categoria I | Categoria II | Categoria III |
 |---|---|---|
-| Australia Austria Belgio Canada Danimarca Finlandia Francia Germania Giappone Irlanda Italia Lussemburgo Norvegia Nuova Zelanda Paesi Bassi [tab]Regno Unito di Gran Bretagna e d’Irlanda del Nord Spagna Stati Uniti d’America Svezia Svizzera | Algeria Arabia Saudita Emirati arabi uniti Gabon Indonesia Irak Iran Kuwait Libia Nigeria Qatar Venezuela | Argentina Bangladesh Bolivia Botswana Brasile Camerun Capo Verde Ciad Cile Colombia Congo (Brazzaville) Congo (Kinshasa) Corea (Sud) Costarica Cuba Ecuador Egitto El Salvador Etiopia Filippine Ghana Giamaica Grecia Guatemala Guinea Haiti Honduras India Israele[^26] Kenya Liberia Mali Malta Marocco Messico Nicaragua Pakistan Panama Papuasia-Nuova Guinea Perù Portogallo Repubblica Dominicana Romania Rwanda Senegal Serbia Sierra Leone Siria Somalia Sri Lanka Sudan Swaziland Tanzania Thailandia Tunisia Turchia Uganda Uruguay Zambia |
+| Australia Austria Belgio Canada Danimarca Finlandia Francia Germania Giappone Irlanda Italia Lussemburgo Norvegia Nuova Zelanda Paesi Bassi [tab]Regno Unito di Gran Bretagna e d’Irlanda del Nord Spagna Stati Uniti d’America Svezia Svizzera | Algeria Arabia Saudita Emirati arabi uniti Gabon Indonesia Irak Iran Kuwait Libia Nigeria Qatar Venezuela | Argentina Bangladesh Bolivia Botswana Brasile Camerun Capo Verde Ciad Cile Colombia Congo (Brazzaville) Congo (Kinshasa) Corea (Sud) Costarica Cuba Ecuador Egitto El Salvador Etiopia Filippine Ghana Giamaica Grecia Guatemala Guinea Haiti Honduras India Israele[^36] Kenya Liberia Mali Malta Marocco Messico Nicaragua Pakistan Panama Papuasia-Nuova Guinea Perù Portogallo Repubblica Dominicana Romania Rwanda Senegal Serbia Sierra Leone Siria Somalia Sri Lanka Sudan Swaziland Tanzania Thailandia Tunisia Turchia Uganda Uruguay Zambia |
 
 # Parte seconda – Annunci di contributi iniziali<sup>a</sup>
 
@@ -735,26 +747,36 @@ Campo d’applicazione l’8 luglio 2020
 [^1]: RU 1978 838
 [^2]: Originaria Sez. 3. Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
 [^3]: Nuovo testo giusta la Risoluzione 100/XX del Consiglio dei Governatori del 21 feb. 1997, in vigore dal 21 feb. 1997 (RU 2008 3765).
-[^4]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
+[^4]: Nuovo testo giusta la Risoluzione 220/XLIV del Consiglio dei Governatori del 18 feb. 2021, in vigore dal 18 feb. 2021 (RU 2025 68).
 [^5]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
-[^6]: Introdotta dalla Risoluzione 201/XLI del Consiglio dei Governatori del 13 feb. 2018, in vigore dal 13 feb. 2018 (RU 2025 66).
-[^7]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
-[^8]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
-[^9]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
-[^10]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
+[^6]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
+[^7]: Nuovo testo giusta la Risoluzione 220/XLIV del Consiglio dei Governatori del 18 feb. 2021, in vigore dal 18 feb. 2021 (RU 2025 68).
+[^8]: Introdotta dalla Risoluzione 201/XLI del Consiglio dei Governatori del 13 feb. 2018, in vigore dal 13 feb. 2018 (RU 2025 66).
+[^9]: Introdotta dalla Risoluzione 220/XLIV del Consiglio dei Governatori del 18 feb. 2021, in vigore dal 18 feb. 2021 (RU 2025 68).
+[^10]: Introdotta dalla Risoluzione 220/XLIV del Consiglio dei Governatori del 18 feb. 2021, in vigore dal 18 feb. 2021 (RU 2025 68).
 [^11]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
 [^12]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
 [^13]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
 [^14]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
-[^15]: Nuovo testo giusta il decreto dell’11 dic. 1986, in vigore dall’11 mar. 1987 (RU 1987 782).
-[^16]: Nuovo testo giusta la Risoluzione 208/XLII del Consiglio dei Governatori del 14 feb. 2019, in vigore dal 10 set. 2019 (RU 2025 67).
-[^17]: Nuovo testo giusta la Risoluzione 141/XXIX del Consiglio dei Governatori del 16 feb. 2006, in vigore dal 22 dic. 2006 (RU 2025 65).
-[^18]: Nuovo testo giusta la Risoluzione 208/XLII del Consiglio dei Governatori del 14 feb. 2019, in vigore dal 10 set. 2019 (RU 2025 67).
-[^19]: Nuovo testo giusta la Risoluzione 143/XXIX del Consiglio dei Governatori del 16 feb. 2006, in vigore dal 16 feb. 2006 (RU 2025 64).
-[^20]: RS 0.120
+[^15]: Nuovo testo giusta la Risoluzione 220/XLIV del Consiglio dei Governatori del 18 feb. 2021, in vigore dal 18 feb. 2021 (RU 2025 68).
+[^16]: Nuovo periodo giusta la Risoluzione 220/XLIV del Consiglio dei Governatori del 18 feb. 2021, in vigore dal 18 feb. 2021 (RU 2025 68).
+[^17]: Nuovo testo giusta la Risoluzione 220/XLIV del Consiglio dei Governatori del 18 feb. 2021, in vigore dal 18 feb. 2021 (RU 2025 68).
+[^18]: Nuovo testo giusta la Risoluzione 220/XLIV del Consiglio dei Governatori del 18 feb. 2021, in vigore dal 18 feb. 2021 (RU 2025 68).
+[^19]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
+[^20]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
 [^21]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
 [^22]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
-[^23]: Introdotto dalla Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
-[^24]: Introdotto dalla Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
-[^25]: Il presente allegato non è pubblicato nella RU. I testi nelle lingue francese e inglese possono essere consultati sul sito Internet dell’organizzazione della FISA: http://www.ifad.org/pub/basic/index.htm
-[^26]: Per quanto si riferisce all’art. 7 sez. 1b), sull’impiego delle risorse del Fondo in favore dei 4 «Paesi in sviluppo», il disposto di tale sezione non si applica a questo Paese, che non chiederà né riceverà mezzi finanziari dal Fondo.
+[^23]: Nuovo testo giusta il decreto dell’11 dic. 1986, in vigore dall’11 mar. 1987 (RU 1987 782).
+[^24]: Nuovo testo giusta la Risoluzione 220/XLIV del Consiglio dei Governatori del 18 feb. 2021, in vigore dal 18 feb. 2021 (RU 2025 68).
+[^25]: Nuovo testo giusta la Risoluzione 208/XLII del Consiglio dei Governatori del 14 feb. 2019, in vigore dal 10 set. 2019 (RU 2025 67).
+[^26]: Nuovo testo giusta la Risoluzione 141/XXIX del Consiglio dei Governatori del 16 feb. 2006, in vigore dal 22 dic. 2006 (RU 2025 65).
+[^27]: Nuovo testo giusta la Risoluzione 208/XLII del Consiglio dei Governatori del 14 feb. 2019, in vigore dal 10 set. 2019 (RU 2025 67).
+[^28]: Nuovo testo giusta la Risoluzione 143/XXIX del Consiglio dei Governatori del 16 feb. 2006, in vigore dal 16 feb. 2006 (RU 2025 64).
+[^29]: RS 0.120
+[^30]: Introdotta dalla Risoluzione 220/XLIV del Consiglio dei Governatori del 18 feb. 2021, in vigore dal 18 feb. 2021 (RU 2025 68).
+[^31]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
+[^32]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
+[^33]: Introdotto dalla Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
+[^34]: Introdotto dalla Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
+[^35]: Il presente allegato non è pubblicato nella RU. I testi nelle lingue francese e inglese possono essere consultati sul sito Internet dell’organizzazione della FISA: http://www.ifad.org/pub/basic/index.htm
+[^36]: Per quanto si riferisce all’art. 7 sez. 1b), sull’impiego delle risorse del Fondo in favore dei 4 «Paesi in sviluppo», il disposto di tale sezione non si applica a questo Paese, che non chiederà né riceverà mezzi finanziari dal Fondo.

@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Vereinbarung vom 13. Juni 1976 über die Errichtung des Internationalen Fonds für landwirtschaftliche Entwicklung (mit Anlagen)"
 lang: "de"
-version: "2020-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20200708/de/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20200708-de-xml-9.xml"
+version: "2021-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20210218/de/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20210218-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. Oktober 1977
 
 In Kraft getreten für die Schweiz am 30. November 1977
 
-(Stand am 8. Juli 2020)
+(Stand am 18. Februar 2021)
 
 *Präambel*
 
@@ -99,9 +99,9 @@ Die Mittel des Fonds ergeben sich aus den
 - i) Erstbeiträgen;
 - ii) Zusatzbeiträgen;
 - iii) Sonderbeiträgen von Nicht-Mitgliedstaaten und aus anderen Quellen;
-- iv) Mitteln, die dem Fonds aus seinen Geschäften oder aus anderen Quellen zugeflossen sind oder zufliessen werden.
+- iv)[^4] Mittel, die aus der Tätigkeit des Fonds und aus anderen Quellen stammen oder stammen werden, insbesondere durch Kreditaufnahme bei den Mitgliedern und aus anderen Quellen.
 
-## Abschnitt 2[^4] – Erstbeiträge
+## Abschnitt 2[^5] – Erstbeiträge
 
 - a) Der Erstbeitrag eines Gründungsmitgliedes wie eines Nicht-Gründungsmitgliedes beläuft sich auf den Betrag und wird in der Währung ausgedrückt, welche das Mitglied in der gemäss Abschnitt 1 b) und c) von Artikel 13 dieser Vereinbarung von dem Mitglied hinterlegten Ratifikations‑, Annahme-, Genehmigungs- oder Beitrittsurkunde vorgesehen hat.
 - b) Der Erstbeitrag jedes Mitgliedes wird fällig und zahlbar in der in den Abschnitten 5 b) und c) dieses Artikels vorgesehenen Form und nach Wahl des Mitgliedes mit einer einmaligen Zahlung oder in drei gleichen Jahresraten. Die einmalige Zahlung oder die erste Jahresrate wird am dreissigsten Tage nach Inkrafttreten dieser Vereinbarung für das betreffende Mitglied fällig; die zweite und dritte Jahresrate werden ein Jahr bzw. zwei Jahre nach Fälligkeit der ersten Jahresrate fällig.
@@ -117,24 +117,29 @@ Der Gouverneursrat kann jederzeit ein Mitglied zur Erhöhung eines jeden seiner 
 ## Abschnitt 5 – Beitragsbestimmungen
 
 - a) Beiträge sind ohne Vorbehalt bezüglich deren Verwendung zu leisten und sind dem beitragleistenden Mitglied nur gemäss Abschnitt 4 von Artikel 9 zurückzuerstatten.
-- b)[^5] Die Beiträge sind in frei konvertierbaren Währungen zu leisten.
+- b)[^6] Die Beiträge sind in frei konvertierbaren Währungen zu leisten.
 - c)
   Beiträge an den Fonds sind in bar zu leisten oder können, soweit der Fonds solche Beiträge nicht unmittelbar für seine Geschäftstätigkeit benötigt, in der Form unübertragbarer, unwiderruflicher, zinsfreier, auf Sicht zahlbarer Schuldscheine oder Obligationen geleistet werden. Zur Finanzierung seiner Geschäfte wird der Fonds alle Beiträge (ungeachtet der Form, in der sie geleistet werden) wie folgt beziehen:
   - i) über die Beiträge wird *pro rata* über vom Verwaltungsrat zu bestimmende angemessene Zeiträume verfügt;
-  - ii) wird ein Beitrag nur teilweise in bar geleistet, so wird über diesen Teil gemäss Absatz i) vor dem verbleibenden Rest verfügt. Ausser für den Fall, dass über den in bar einbezahlten Beitragsteil bereits verfügt wurde, wird dieser Teil vom Fonds hinterlegt oder angelegt, um ein Einkommen zu erzielen, das zur Deckung der Verwaltungskosten oder anderer Ausgaben beiträgt;
-  - iii) zunächst ist über die Erstbeiträge und deren allfällige Erhöhungen zu verfügen, bevor zulasten der Zusatzbeiträge gezogen wird. Die gleiche Regelung findet auch bezüglich künftiger Zusatzbeiträge Anwendung.
-- d)[^6] Ungeachtet des vorstehenden Buchstabens c können Beiträge zum Fonds auch in Form einer Zuwendungskomponente in einem von einem Partner zu günstigen Bedingungen gewährten Darlehen geleistet werden; Zu diesem Zweck bezeichnet der Ausdruck «zinsgünstiges Partnerdarlehen» ein von einem Mitglied oder einer von ihm unterstützten Institution gewährtes Darlehen, das ein Zuschusselement zugunsten des Fonds enthält und mit dem vom Verwaltungsrat genehmigten Rahmen für zinsgünstige Partnerdarlehen im Einklang steht, und der Ausdruck «staatlich unterstützte Institution» ein staatliches oder unter staatlicher Aufsicht stehendes Entwicklungsunternehmen oder Finanzinstitut eines Mitglieds, mit Ausnahme von multilateralen Institutionen.
+  - ii) wird ein Beitrag nur teilweise in bar geleistet, so wird über diesen Teil gemäss Absatz i) vor dem verbleibenden Rest verfügt. Ausser für den Fall, dass über den in bar einbezahlten Beitragsteil bereits verfügt wurde, wird dieser Teil vom Fonds hinterlegt oder angelegt, um ein Einkommen zu erzielen, das zur Deckung der Verwaltungskosten oder anderer Ausgaben beiträgt.
+  - iii)[^7] Die ursprünglichen Beiträge, einschließlich aller Erhöhungen, werden vor den zusätzlichen Beiträgen verwendet. Dies gilt auch für zukünftige zusätzliche Beiträge.
+- d)[^8] Ungeachtet des vorstehenden Buchstabens c können Beiträge zum Fonds auch in Form einer Zuwendungskomponente in einem von einem Partner zu günstigen Bedingungen gewährten Darlehen geleistet werden; Zu diesem Zweck bezeichnet der Ausdruck «zinsgünstiges Partnerdarlehen» ein von einem Mitglied oder einer von ihm unterstützten Institution gewährtes Darlehen, das ein Zuschusselement zugunsten des Fonds enthält und mit dem vom Verwaltungsrat genehmigten Rahmen für zinsgünstige Partnerdarlehen im Einklang steht, und der Ausdruck «staatlich unterstützte Institution» ein staatliches oder unter staatlicher Aufsicht stehendes Entwicklungsunternehmen oder Finanzinstitut eines Mitglieds, mit Ausnahme von multilateralen Institutionen.
+- e)[^9] Ungeachtet des vorstehenden Buchstaben (c) können Beiträge zum Fonds auch in Form eines Abschlags oder eines Guthabens, das durch die vorzeitige Einziehung von Beiträgen entsteht, nach Massgabe des vom Gouverneursrat genehmigten Mechanismus geleistet werden.
 
 ## Abschnitt 6 – Sonderbeiträge
 
 Die Mittel des Fonds können um die von Nicht‑Mitgliedstaaten oder aus anderen Quellen zufliessenden Sonderbeiträge nach Verfahren und zu Bedingungen erhöht werden, die im Sinne von Abschnitt 5 dieses Artikels vom Gouverneursrat auf Empfehlung des Verwaltungsrates gutzuheissen sind.
+
+## Abschnitt 7[^10] – Kreditaufnahme
+
+Der Fonds ist berechtigt, von seinen Mitgliedstaaten oder aus anderen Quellen Gelder zu leihen, von ihm ausgegebene oder garantierte Wertpapiere zu kaufen und zu verkaufen und im Rahmen seiner Kreditaufnahme die zur Erreichung seiner Ziele erforderlichen oder wünschenswerten Befugnisse auszuüben.
 
 ###### Art. 5 Währungen
 
 ## Abschnitt 1 – Verwendung der Währungen
 
 - a) Die Mitglieder können bezüglich des Bestandes an oder der Verwendung von frei konvertierbaren Währungen durch den Fonds keine Einschränkungen geltend machen oder auferlegen.
-- b)[^7] Die Beiträge in nicht konvertierbaren Währungen, die dem Fonds vor dem 26. Januar 1995 als Erst- oder Zusatzbeitrag eines Mitgliedes zufliessen, können vom Fonds nach Rücksprache mit diesem Mitglied zur Deckung von Verwaltungs- oder anderem Aufwand des Fonds im Gebiete dieses Mitgliedes verwendet werden. Sie können mit Zustimmung dieses Mitgliedes auch für die Bezahlung von auf seinem Gebiet erzeugten Waren oder erbrachten Dienstleistungen verwendet werden, welche vom Fonds für seine von ihm finanzierte Tätigkeit in anderen Staaten benötigt werden.
+- b)[^11] Die Beiträge in nicht konvertierbaren Währungen, die dem Fonds vor dem 26. Januar 1995 als Erst- oder Zusatzbeitrag eines Mitgliedes zufliessen, können vom Fonds nach Rücksprache mit diesem Mitglied zur Deckung von Verwaltungs- oder anderem Aufwand des Fonds im Gebiete dieses Mitgliedes verwendet werden. Sie können mit Zustimmung dieses Mitgliedes auch für die Bezahlung von auf seinem Gebiet erzeugten Waren oder erbrachten Dienstleistungen verwendet werden, welche vom Fonds für seine von ihm finanzierte Tätigkeit in anderen Staaten benötigt werden.
 
 ## Abschnitt 2 – Bewertung der Währungen
 
@@ -161,7 +166,7 @@ Der Fonds besitzt:
 - c)
   Der Gouverneursrat kann seine Entscheidungsbefugnisse mit Ausnahme der nachstehend aufgeführten auf den Verwaltungsrat übertragen:
   - i) Annahme von Abänderungen der vorliegenden Vereinbarung;
-  - ii)[^8] Genehmigung eines Mitgliedbeitrittes;
+  - ii)[^12] Genehmigung eines Mitgliedbeitrittes;
   - iii) Suspendierung eines Mitgliedes;
   - iv) Beendigung der Geschäftstätigkeit des Fonds und Verteilung seines Vermögens;
   - v) Entscheide über Rekurse gegen Beschlüsse des Verwaltungsrates bezüglich die Auslegung und Durchführung dieser Vereinbarung;
@@ -169,22 +174,22 @@ Der Fonds besitzt:
 - d) Der Gouverneursrat hält jährlich eine Sitzung ab, Sondersitzungen, wenn er solche zu halten beschliesst oder wenn eine solche von Mitgliedern mit mindestens einem Viertel der Gesamtstimmenzahl im Gouverneursrat, oder wenn eine solche vom Verwaltungsrat mit einer Zweidrittelsmehrheit der abgegebenen Stimmen verlangt wird.
 - e) Der Gouverneursrat kann auf dem Verordnungswege ein Verfahren festlegen, wonach der Verwaltungsrat einen Beschluss des Gouverneursrates in einem bestimmten Belange erwirken kann, ohne dass hiezu eine Sitzung des Gouverneursrates einberufen werden muss.
 - f) Der Gouverneursrat kann mit Zweidrittelsmehrheit der Gesamtstimmenzahl Vorschriften und Statuten, die der Geschäftstätigkeit des Fonds dienlich sind, annehmen, sofern sie mit dieser Vereinbarung übereinstimmen.
-- g)[^9] Das Quorum einer Sitzung des Gouverneursrates ist mit zwei Dritteln der Gesamtstimmenzahl aller Mitglieder erreicht.
+- g)[^13] Das Quorum einer Sitzung des Gouverneursrates ist mit zwei Dritteln der Gesamtstimmenzahl aller Mitglieder erreicht.
 
 ## Abschnitt 3 – Abstimmungen im Gouverneursrat
 
-- a)[^10]
+- a)[^14]
   Die Gesamtzahl der Stimmen im Gouverneursrat setzt sich zusammen aus Gründungsstimmen und Wiederauffüllungsstimmen. Alle Mitglieder haben auf folgender Grundlage gleichen Zugang zu diesen Stimmen:
   - i)
     Die Gründungsstimmen, deren Anzahl insgesamt eintausendachthundert (1800) beträgt, setzen sich zusammen aus Mitgliedsstimmen und Beitragssstimmen:
     - A) die Mitgliedsstimmen sind gleichmässig auf alle Mitglieder verteilt,
-    - B) die Beitragsstimmen sind anteilmässig auf alle Mitglieder verteilt; der Anteil jedes Mitgliedes richtet sich nach dem Verhältnis zwischen seinen kumulativen Beiträgen zu den Gesamtmitteln des Fonds, die vom Gouverneursrat vor dem 26. Januar 1995 genehmigt und von den Mitgliedern in Übereinstimmung mit den Abschnitten 2, 3 und 4 von Artikel 4 dieser Vereinbarung geleistet wurden, und der Gesamtsumme der von allen Mitgliedern geleisteten Beiträge;
+    - B)[^15] die Beitragsstimmen werden auf alle Mitglieder verteilt, und zwar für jedes Mitglied im Verhältnis des Verhältnisses zwischen den kumulativen Beiträgen, die es zu den vom Gouverneursrat vor dem 26. Januar 1995 genehmigten und von den Mitgliedern nach Artikel 4 Abschnitte 2, 3 und 4 dieses Übereinkommens geleisteten Gesamtmitteln des Fonds beigetragen hat, und der Gesamtsumme der von allen Mitgliedern gezahlten betreffenden Beiträge;
   - ii)
-    Die Wiederauffüllungssstimmen setzen sich zusammen aus Mitgliedsstimmen und Beitragssstimmen, deren Gesamtzahl der Gouverneursrat jedes Mal festlegt, wenn er gemäss Artikel 4 Abschnitt 3 dieser Vereinbarung ab der vierten Wiederauffüllung zur Zahlung zusätzlicher Beiträge aufruft («Wiederauffüllung»). Sofern der Gouverneursrat nicht mit einer Mehrheit von zwei Dritteln der Gesamtstimmenzahl anders beschliesst, werden bei jeder Wiederauffüllung einhundert (100) Stimmen für jeweils einen Beitrag in Höhe von einhundertachtundfünfzig Millionen US-Dollar (158 000 000 USD) zur Gesamtsumme der Wiederauffüllung oder anteilmässig für einen Bruchteil dieses Beitrags zugeteilt:
+    Die Wiederauffüllungssstimmen setzen sich zusammen aus Mitgliedsstimmen und Beitragssstimmen, deren Gesamtzahl der Gouverneursrat jedes Mal festlegt, wenn er gemäss Artikel 4 Abschnitt 3 dieser Vereinbarung ab der vierten Wiederauffüllung zur Zahlung zusätzlicher Beiträge aufruft («Wiederauffüllung»). Sofern der Gouverneursrat nicht mit einer Mehrheit von zwei Dritteln der Gesamtstimmenzahl etwas anderes beschließt, werden die für jede Auffüllung zugeteilten Stimmen im Verhältnis von hundert (100) Stimmen für den Gegenwert von je einhundertachtundfünfzig Millionen US-Dollar (158 000 000 USD), die auf den Gesamtbetrag der Auffüllung entfallen, oder einen Bruchteil des betreffenden Betrags festgelegt:[^16]
     - A) die Mitgliedsstimmen werden auf der Grundlage von Absatz i) A) oben gleichmässig unter allen Mitgliedern verteilt,
-    - B) die Beitragssstimmen werden anteilmässig auf alle Mitglieder verteilt; der Anteil jedes Mitgliedes richtet sich nach dem Verhältnis zwischen seinem Beitrag zu den Mitteln, welche die Mitglieder bei jeder Wiederauffüllung in den Fonds eingezahlt haben, und der Gesamtsumme der von allen Mitgliedern geleisteten Beiträge zu der betreffenden Wiederauffüllung;
+    - B)[^17] die Beitragsstimmen werden auf alle Mitglieder verteilt, und zwar für jedes Mitglied im Verhältnis des Beitrags, den es zu den von den Mitgliedern für jede Auffüllung in den Fonds eingebrachten Mitteln geleistet hat, zur Gesamtsumme der von allen Mitgliedern für die betreffende Auffüllung gezahlten Beiträge;
   - iii) Der Gouverneursrat bestimmt die Gesamtzahl der Stimmen, die gemäss Absatz i und ii dieses Abschnitts als Mitgliedsstimmen und Beitragssstimmen zu verteilen sind. Im Anschluss an jede Änderung der Anzahl der Mitglieder des Fonds werden die gemäss Absatz i und ii dieses Abschnitts verteilten Mitgliedsstimmen und Beitragssstimmen in Übereinstimmung mit den in diesen Absätzen dargelegten Grundsätzen neu verteilt. Bei derVerteilung der Stimmen stellt der Gouverneursrat sicher, dass die Mitglieder, die vor dem 26. Januar 1995 als Mitglieder der Kategorie III eingestuft waren, ein Drittel der Gesamtstimmenzahl als Mitgliedsstimmen erhalten.
-- b) Die Beschlüsse des Gouverneursrates werden, sofern in dieser Vereinbarung nicht anders bestimmt, mit einfachem Mehr der Gesamtstimmenzahl gefasst.
+- b)[^18] Für die Zwecke der oben genannten Unterabsätze a) i) B) und ii) B) des Abschnitts 3 gelten das Zuwendungselement einer zu vorteilhaften Bedingung gewährten Partnerdarlehens und der Abschlag oder die Gutschrift, die durch die vorzeitige Einziehung von Beiträgen entsteht, als «geleistete Beiträge», und die Beitragsstimmen werden entsprechend aufgeteilt.
 
 ## Abschnitt 4 – Vorsitz des Gouverneursrates
 
@@ -192,23 +197,23 @@ Der Gouverneursrat wählt aus seinen Reihen einen Vorsitzenden mit zweijähriger
 
 ## Abschnitt 5 – der Verwaltungsrat
 
-- a)[^11] Der Verwaltungsrat setzt sich aus 18 Mitgliedern und höchstens 18 stellvertretenden Mitgliedern zusammen, die an der Jahressitzung des Gouverneursrates aus den Mitgliedern des Fonds gewählt werden. Die Sitze im Verwaltungsrat werden in angemessenen Zeitabständen, die in der Anlage II zu dieser Vereinbarung angegeben sind, vom Gouverneursrat verteilt. Die Mitglieder des Verwaltungsrates und ihre Stellvertreter, welche nur in Abwesenheit eines Mitgliedes Stimmrecht erhalten, werden gemäss den in Anlage II dargelegten Verfahren gewählt oder ernannt; Anlage II ist Bestandteil dieser Vereinbarung.
-- b)[^12] Die Mitglieder des Verwaltungsrates sind für eine dreijährige Amtsperiode gewählt.
+- a)[^19] Der Verwaltungsrat setzt sich aus 18 Mitgliedern und höchstens 18 stellvertretenden Mitgliedern zusammen, die an der Jahressitzung des Gouverneursrates aus den Mitgliedern des Fonds gewählt werden. Die Sitze im Verwaltungsrat werden in angemessenen Zeitabständen, die in der Anlage II zu dieser Vereinbarung angegeben sind, vom Gouverneursrat verteilt. Die Mitglieder des Verwaltungsrates und ihre Stellvertreter, welche nur in Abwesenheit eines Mitgliedes Stimmrecht erhalten, werden gemäss den in Anlage II dargelegten Verfahren gewählt oder ernannt; Anlage II ist Bestandteil dieser Vereinbarung.
+- b)[^20] Die Mitglieder des Verwaltungsrates sind für eine dreijährige Amtsperiode gewählt.
 - c) Der Verwaltungsrat ist für die Führung der allgemeinen Geschäftstätigkeit verantwortlich und wird hiefür die in dieser Vereinbarung gegebenen oder durch den Gouverneursrat delegierten Entscheidungsbefugnisse ausüben.
 - d) Der Verwaltungsrat versammelt sich so oft es die Geschäftstätigkeit des Fonds erheischt.
 - e) Die Vertreter eines Mitgliedes oder eines stellvertretenden Mitgliedes des Verwaltungsrates üben ihre Tätigkeit ohne Entschädigung seitens des Fonds aus. Der Gouverneursrat kann hingegen die Grundlage festlegen, aufgrund derer vernünftige Reise‑ und Unterhaltsspesen einem solchen Vertreter eines jeden Mitgliedes und eines jeden stellvertretenden Mitgliedes vergütet werden können.
-- f)[^13] Das Quorum einer Sitzung des Verwaltungsrates ist mit zwei Dritteln der Gesamtstimmenzahl aller Mitglieder erreicht.
+- f)[^21] Das Quorum einer Sitzung des Verwaltungsrates ist mit zwei Dritteln der Gesamtstimmenzahl aller Mitglieder erreicht.
 
 ## Abschnitt 6 – Abstimmungen im Verwaltungsrat
 
-- a)[^14] Der Gouverneursrat bestimmt in angemessenen Zeitabständen die Verteilung der Stimmen unter den Mitgliedern des Verwaltungsrates in Übereinstimmung mit den Grundsätzen, die in Artikel 6 Abschnitt 3 Buchstabe a) dieser Vereinbarung dargelegt sind.
+- a)[^22] Der Gouverneursrat bestimmt in angemessenen Zeitabständen die Verteilung der Stimmen unter den Mitgliedern des Verwaltungsrates in Übereinstimmung mit den Grundsätzen, die in Artikel 6 Abschnitt 3 Buchstabe a) dieser Vereinbarung dargelegt sind.
 - b) Insofern in dieser Vereinbarung nicht anders bestimmt, werden Beschlüsse des Verwaltungsrates mit einer Dreifünftelsmehrheit der abgegebenen Stimmen gefasst, vorausgesetzt, dass eine solche Mehrheit mehr denn die Hälfte der Gesamtstimmenzahl aller Mitglieder des Verwaltungsrates erreicht.
 
 ## Abschnitt 7 – Vorsitz im Verwaltungsrat
 
 Vorsitzender des Verwaltungsrates ist der Präsident des Fonds. Er nimmt an den Sitzungen ohne Stimmrecht teil.
 
-## Abschnitt 8[^15] – Präsident und Sekretariat des Fonds
+## Abschnitt 8[^23] – Präsident und Sekretariat des Fonds
 
 - a) Der Gouverneursrat bestellt mit Zweidrittelsmehrheit der Gesamtstimmenzahl einen Präsidenten. Seine Amtszeit dauert vier Jahre, die Wiederernennung ist für nur eine weitere Amtszeit möglich. Die Anstellung des Präsidenten kann vom Gouverneursrat mit Zweidrittelsmehrheit der Gesamtstimmenzahl beendet werden.
 - b) Trotz der Beschränkung auf vier Jahre, welche der in Absatz a) des vorliegenden Abschnitts bezeichneten Anstellung des Präsidenten gesetzt ist, kann der Gouverneursrat, unter besonderen Umständen, auf Empfehlung des Verwaltungsrates die Dauer der Anstellung des Präsidenten über die in Absatz a) vorgeschriebene Dauer hinaus verlängern. Eine solche Verlängerung darf sechs Monate nicht überschreiten.
@@ -237,7 +242,7 @@ Der Fonds veröffentlicht einen Jahresbericht mit einer geprüften Geschäftsrec
 ## Abschnitt 1 – Verwendung der Mittel und Finanzierungsbedingungen
 
 - a) Die Mittel des Fonds werden zur Verwirklichung des in Artikel 2 festgelegten Zieles eingesetzt.
-- b) Der Fonds stellt seine Finanzmittel nur Entwicklungsländern, die Mitglieder des Fonds sind, oder zwischenstaatlichen Organisationen, an denen solche Mitglieder teilhaben, zur Verfügung. Im Falle von Darlehen an zwischenstaatliche Organisationen kann der Fonds geeignete staatliche oder andere Garantien verlangen.
+- b)[^24] Der Fonds gewährt Finanzmittel nur zugunsten von Entwicklungsstaaten, die Mitglieder des Fonds sind. Diese Finanzmittel können entweder unmittelbar den Entwicklungsländern oder ihren politischen Untergliederungen, zwischen¬staatlichen Organisationen, an deren Arbeit diese Mitglieder beteiligt sind, nationalen Entwicklungsbanken, Einrichtungen und Unternehmen des Privatsektors oder über diese oder anderen vom Verwaltungsrat von Zeit zu Zeit ausgewählten Einrichtungen gewährt werden. Bei Darlehen an eine Einrichtung, die kein Mitgliedstaat ist, verlangt der Fonds grundsätzlich eine staatliche Garantie oder andere geeignete Formen der Garantie, es sei denn, der Verwaltungsrat beschliesst auf der Grundlage einer eingehenden Bewertung der damit verbundenen Risiken und der Schutzmassnahmen etwas anderes.
 - c) Der Fonds trifft Massnahmen, damit die aus einer Finanzierung anfallenden Mittel allein für den Zweck eingesetzt werden, für den die Finanzierung vorgenommen wurde. Dabei ist der Wirtschaftlichkeit, Effizienz und sozialen Gerechtigkeit gebührende Beachtung zu schenken.
 - d)
   Bei der Zuteilung seiner Mittel wird der Fonds folgende Prioritäten berücksichtigen:
@@ -248,13 +253,13 @@ Der Fonds veröffentlicht einen Jahresbericht mit einer geprüften Geschäftsrec
 
 ## Abschnitt 2 – Finanzierungsmodalitäten und -bedingungen
 
-- a)[^16] Der Fonds kann Finanzmittel in Form von Darlehen, Zuschüssen und einem Mechanismus zur Gewährleistung der Schuldentragfähigkeit/Schuldennachhaltigkeit, Eigenkapitalbeiträge oder anderen Mitteln zu den Bedingungen bereitstellen, die er unter Berücksichtigung der wirtschaftlichen Lage und Aussichten des Mitglieds sowie der Art und der Erfordernisse der geplanten Tätigkeit für angemessen hält. Der Fonds kann durch Beschluss des Verwaltungsrats auch zusätzliche Finanzmittel für die Planung und Durchführung von Projekten und Programmen bereitstellen, die durch seine Darlehen, Zuschüsse und den Mechanismus zur Gewährleistung der Schuldentragfähigkeit, Eigenkapitalbeiträge oder anderen Mitteln finanziert werden.
-- b)[^17] Der Verwaltungsrat legt von Zeit zu Zeit den Anteil der Fondsmittel fest, der in jedem Haushaltsjahr zur Finanzierung von Operationen in einer der unter Buchstabe a genannten Formen gebunden werden soll, wobei er die langfristige Tragfähigkeit des Fonds und die Notwendigkeit, die Kontinuität seiner Operationen zu gewährleisten, gebührend berücksichtigt. Der Verwaltungsrat legt einen Mechanismus zur Gewährleistung der Schuldennachhaltigkeit sowie die entsprechenden Verfahren und Modalitäten fest, deren finanzielle Unterstützung nicht in der oben genannten Zuschussobergrenze enthalten ist.
+- a)[^25] Der Fonds kann Finanzmittel in Form von Darlehen, Zuschüssen und einem Mechanismus zur Gewährleistung der Schuldentragfähigkeit/Schuldennachhaltigkeit, Eigenkapitalbeiträge oder anderen Mitteln zu den Bedingungen bereitstellen, die er unter Berücksichtigung der wirtschaftlichen Lage und Aussichten des Mitglieds sowie der Art und der Erfordernisse der geplanten Tätigkeit für angemessen hält. Der Fonds kann durch Beschluss des Verwaltungsrats auch zusätzliche Finanzmittel für die Planung und Durchführung von Projekten und Programmen bereitstellen, die durch seine Darlehen, Zuschüsse und den Mechanismus zur Gewährleistung der Schuldentragfähigkeit, Eigenkapitalbeiträge oder anderen Mitteln finanziert werden.
+- b)[^26] Der Verwaltungsrat legt von Zeit zu Zeit den Anteil der Fondsmittel fest, der in jedem Haushaltsjahr zur Finanzierung von Operationen in einer der unter Buchstabe a genannten Formen gebunden werden soll, wobei er die langfristige Tragfähigkeit des Fonds und die Notwendigkeit, die Kontinuität seiner Operationen zu gewährleisten, gebührend berücksichtigt. Der Verwaltungsrat legt einen Mechanismus zur Gewährleistung der Schuldennachhaltigkeit sowie die entsprechenden Verfahren und Modalitäten fest, deren finanzielle Unterstützung nicht in der oben genannten Zuschussobergrenze enthalten ist.
 - c) Der Präsident legt dem Verwaltungsrat Projekte und Programme zur Prüfung und Genehmigung vor.
 - d) Der Verwaltungsrat trifft die Entscheide bezüglich Wahl und Genehmigung der Projekte und Programme. Diese Entscheide sollen gemäss den vom Gouverneursrat festgelegten grossen Richtlinien, Kriterien und Vorschriften getroffen werden.
 - e) Für die Beurteilung der Projekte und Programme, die ihm zur Finanzierung vorgelegt werden, nimmt der Fonds grundsätzlich die Dienste internationaler Institutionen in Anspruch und kann, wenn angezeigt, sich der Dienste anderer in diesem Bereich spezialisierter Organisationen bedienen. Solche Institutionen und Organisationen werden vom Verwaltungsrat nach Rücksprache mit dem betreffenden Empfänger ausgewählt und sind für die vorzunehmende Beurteilung unmittelbar dem Fonds gegenüber verantwortlich.
-- f)[^18] Die Darlehensvereinbarung oder eine andere als angemessen erachtete Vereinbarung wird in jedem Fall zwischen dem Fonds und dem Empfänger geschlossen, wobei der Empfänger für die Durchführung des vereinbarten Projekts oder Programms verantwortlich ist.
-- g)[^19] Sofern der Verwaltungsrat nichts anderes beschliesst, überträgt der Fonds die Verwaltung der Darlehen an zuständige nationale, regionale, internationale oder andere Institutionen oder Einrichtungen, damit diese die Auszahlung der Mittel aus jedem Darlehen vornehmen und die Durchführung des vereinbarten Projekts oder Programms überwachen. Diese Institutionen oder Einrichtungen mit globalem, regionalem oder nationalem Charakter werden in jedem Fall mit Zustimmung des Empfängers ausgewählt. Bevor der Fonds ein Darlehen zur Genehmigung durch den Verwaltungsrat vorlegt, vergewissert er sich, dass die Institution oder Einrichtung, der diese Aufsicht übertragen wurde, die Ergebnisse der Prüfung des genannten Projekts oder Programms unterzeichnet. Die hierfür erforderlichen Vorkehrungen werden in einer Vereinbarung einerseits zwischen dem Fonds und der mit der Prüfung beauftragten Einrichtung oder Stelle und der Institution oder Einrichtung, die mit der Aufsicht betraut wird, andererseits getroffen.
+- f)[^27] Die Darlehensvereinbarung oder eine andere als angemessen erachtete Vereinbarung wird in jedem Fall zwischen dem Fonds und dem Empfänger geschlossen, wobei der Empfänger für die Durchführung des vereinbarten Projekts oder Programms verantwortlich ist.
+- g)[^28] Sofern der Verwaltungsrat nichts anderes beschliesst, überträgt der Fonds die Verwaltung der Darlehen an zuständige nationale, regionale, internationale oder andere Institutionen oder Einrichtungen, damit diese die Auszahlung der Mittel aus jedem Darlehen vornehmen und die Durchführung des vereinbarten Projekts oder Programms überwachen. Diese Institutionen oder Einrichtungen mit globalem, regionalem oder nationalem Charakter werden in jedem Fall mit Zustimmung des Empfängers ausgewählt. Bevor der Fonds ein Darlehen zur Genehmigung durch den Verwaltungsrat vorlegt, vergewissert er sich, dass die Institution oder Einrichtung, der diese Aufsicht übertragen wurde, die Ergebnisse der Prüfung des genannten Projekts oder Programms unterzeichnet. Die hierfür erforderlichen Vorkehrungen werden in einer Vereinbarung einerseits zwischen dem Fonds und der mit der Prüfung beauftragten Einrichtung oder Stelle und der Institution oder Einrichtung, die mit der Aufsicht betraut wird, andererseits getroffen.
 - h) Was in den Unterabschnitten f) und g) über Darlehen gesagt wurde, gilt auch für Geschenke.
 - i) Der Fonds kann einer nationalen Entwicklungsorganisation einen Kredit eröffnen, damit sie innerhalb der Bedingungen der Anleihensvereinbarung und in dem vom Fonds gutgeheissenen Rahmen Teildarlehen für die Finanzierung von Projekten und Programmen gewähre und verwalte. Bevor der Verwaltungsrat die Eröffnung eines solchen Kredites genehmigt, ist die betreffende nationale Entwicklungsorganisation und ihr Programm gemäss den Vorschriften unter Absatz e) zu beurteilen. Die Ausführung genannten Programmes untersteht der Oberaufsicht der gemäss den Vorschriften von Absatz g) bestimmten Institution.
 - j) Der Verwaltungsrat genehmigt geeignete Vorschriften für die Beschaffung von Gütern und Dienstleistungen, die vom Fonds finanziert werden sollen. Diese Vorschriften sollen grundsätzlich den Regeln internationaler wettbewerbliche Ausschreibungen entsprechen und in angemessener Weise Experten, Technikern und Lieferungen aus Entwicklungsländern den Vorzug geben.
@@ -267,7 +272,7 @@ Zusätzlich zu den in dieser Vereinbarung andernorts angeführten Geschäften ka
 
 ## Abschnitt 1 – Beziehungen zu den Vereinten Nationen
 
-Der Fonds nimmt mit den Vereinten Nationen Verhandlungen im Hinblick auf eine abzuschliessende Vereinbarung auf, wonach seine Beziehung zu den Vereinten Nationen diejenige einer Spezialorganisation gemäss Artikel 57 der Charta der Vereinten Nationen[^20] würde. Vereinbarungen, die aufgrund von Artikel 63 der Charta abgeschlossen werden, bedürfen nach Empfehlung des Verwaltungsrates der Genehmigung seitens des Gouverneursrates mit Zweidrittelsmehrheit der Gesamtstimmenzahl.
+Der Fonds nimmt mit den Vereinten Nationen Verhandlungen im Hinblick auf eine abzuschliessende Vereinbarung auf, wonach seine Beziehung zu den Vereinten Nationen diejenige einer Spezialorganisation gemäss Artikel 57 der Charta der Vereinten Nationen[^29] würde. Vereinbarungen, die aufgrund von Artikel 63 der Charta abgeschlossen werden, bedürfen nach Empfehlung des Verwaltungsrates der Genehmigung seitens des Gouverneursrates mit Zweidrittelsmehrheit der Gesamtstimmenzahl.
 
 ## Abschnitt 2 – Beziehungen zu anderen Organisationen, Institutionen und Organen
 
@@ -309,6 +314,13 @@ Der Fonds besitzt internationale Rechtspersönlichkeit.
   - ii) im Gebiet jedes Mitgliedes, welches dem Abkommen über Vorrechte und Immunitäten der Spezialorganisationen nur mit Bezug auf andere Organisationen als den Fonds beigetreten ist, jene welche in den allgemeinen Klauseln des Abkommens umschrieben werden, es sei denn, das betreffende Mitglied setze den Depositar darüber in Kenntnis, dass solche Klauseln nicht auf den Fonds anzuwenden seien oder nur mit solchen Änderungen, wie in der Notifizierung festgelegt;
   - iii) solche, wie sie in anderen vom Fonds abgeschlossenen Abkommen umschrieben sind.
 - c) Ein Mitglied, welches aus einer Staatengruppe besteht, wird dafür sorgen, dass die in diesem Artikel umschriebenen Vorrechte und Immunitäten in den Gebieten aller Mitglieder der Gruppe gewährleistet sind.
+- d)[^30]
+  Ungeachtet der vorstehenden Abschnitte 2 a) bis c) kann der Fonds aufgrund seiner Befugnisse nach Artikel 4 Abschnitt 7 nur vor einem zuständigen Gericht im Territorium eines Mitglieds verklagt werden, in dem, je nachdem, was zutrifft:
+  - i) er einen Zustellungsbevollmächtigten benannt hat;
+  - ii)
+    der Fonds Wertpapiere ausgegeben oder garantiert hat; dies gilt jedoch nur unter der Voraussetzung, dass:
+    - A) keine Klage von Mitgliedstaaten oder von Personen, die im Namen dieser Staaten handeln oder von ihnen abgetretene Rechte geltend machen, erhoben werden kann,
+    - B) das Eigentum und die Vermögenswerte des Fonds, gleichgültig wo und in wessen Händen sie sich befinden, jeglicher Form von Beschlagnahme, Pfändung oder Zwangsvollstreckung entzogen sind, solange nicht ein rechtskräftiges Urteil gegen den Fonds ergangen ist.
 
 ###### Art. 11 Auslegung und Schiedsverfahren
 
@@ -323,7 +335,7 @@ Eine Streitigkeit zwischen dem Fonds und einem Staate, dessen Mitgliedschaft erl
 
 ###### Art. 12 Änderungen der Vereinbarung
 
-- a)[^21]
+- a)[^31]
   Mit Ausnahme von Fragen, welche die Anlage II betreffen:
   - i) wird jeder von einem Mitglied oder vom Verwaltungsrat gemachte Vorschlag zur Änderung dieser Vereinbarung dem Präsidenten und von diesem allen Mitgliedern mitgeteilt. Der Präsident leitet die von einem Mitglied gemachten Vorschläge zur Änderung dieser Vereinbarung dem Verwaltungsrat zu, welcher seinerseits seine Vernehmlassung hierzu dem Gouverneursrat vorlegt;
   - ii) werden Änderungsvorschläge vom Gouverneursrat mit Vierfünftelsmehrheit der Gesamtstimmenzahl angenommen. Änderungen treten, wenn nicht anders vom Gouverneursrat bestimmt, drei Monate nach ihrer Annahme in Kraft, es sei denn, die Änderung betreffe
@@ -353,10 +365,10 @@ Eine Streitigkeit zwischen dem Fonds und einem Staate, dessen Mitgliedschaft erl
 
 ## Abschnitt 3 – Inkrafttreten
 
-- a)[^22] Diese Vereinbarung tritt in Kraft, sobald der Depositar die Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunden von wenigstens sechs Staaten der Kategorie I, sechs Staaten der Kategorie II und 24 Staaten der Kategorie III erhalten hat, vorausgesetzt, dass die Erstbeiträge gemäss den von den Staaten der Kategorien I und II hinterlegten Urkunden mindestens den Gegenwert von 750 Millionen US‑Dollar zum Kurs vom 10. Juni 1976 ergeben. Weiter ist vorausgesetzt, dass die vorgenannten Bedingungen innert 18 Monaten seit die vorliegende Vereinbarung zur Unterzeichnung aufliegt, erfüllt sind, oder an dem Datum, das die Staaten, welche diese Urkunden hinterlegt haben, mit Zweidrittelsmehrheit der Mitglieder jeder Kategorie bestimmen mögen, und sobald dem Depositar hiervon Mitteilung gemacht wurde.
+- a)[^32] Diese Vereinbarung tritt in Kraft, sobald der Depositar die Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunden von wenigstens sechs Staaten der Kategorie I, sechs Staaten der Kategorie II und 24 Staaten der Kategorie III erhalten hat, vorausgesetzt, dass die Erstbeiträge gemäss den von den Staaten der Kategorien I und II hinterlegten Urkunden mindestens den Gegenwert von 750 Millionen US‑Dollar zum Kurs vom 10. Juni 1976 ergeben. Weiter ist vorausgesetzt, dass die vorgenannten Bedingungen innert 18 Monaten seit die vorliegende Vereinbarung zur Unterzeichnung aufliegt, erfüllt sind, oder an dem Datum, das die Staaten, welche diese Urkunden hinterlegt haben, mit Zweidrittelsmehrheit der Mitglieder jeder Kategorie bestimmen mögen, und sobald dem Depositar hiervon Mitteilung gemacht wurde.
 - b) Für Staaten, welche eine Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunde nach Inkrafttreten dieser Vereinbarung hinterlegen, tritt die Vereinbarung am Datum der Hinterlegung in Kraft.
-- c)[^23] Die durch die Gründungsmitglieder und die Nicht-Gründungsmitglieder im Rahmen dieser Vereinbarung vor dem 26. Januar 1995 eingegangenen Verpflichtungen bleiben unverändert in Kraft und sind für alle Mitglieder des Fonds bindend.
-- d)[^24] In allen Teilen dieser Vereinbarung, in denen Kategorien oder die Kategorien I, II oder III Erwähnung finden, sind die Mitgliederkategorien gemeint, die bis zum 26. Januar 1995 bestanden und in der Anlage III[^25] aufgeführt sind, welche Bestandteil dieser Vereinbarung ist.
+- c)[^33] Die durch die Gründungsmitglieder und die Nicht-Gründungsmitglieder im Rahmen dieser Vereinbarung vor dem 26. Januar 1995 eingegangenen Verpflichtungen bleiben unverändert in Kraft und sind für alle Mitglieder des Fonds bindend.
+- d)[^34] In allen Teilen dieser Vereinbarung, in denen Kategorien oder die Kategorien I, II oder III Erwähnung finden, sind die Mitgliederkategorien gemeint, die bis zum 26. Januar 1995 bestanden und in der Anlage III[^35] aufgeführt sind, welche Bestandteil dieser Vereinbarung ist.
 
 ## Abschnitt 4 – Vorbehalte
 
@@ -376,7 +388,7 @@ Anlage I
 
 | Kategorie I | Kategorie II | Kategorie III |
 |---|---|---|
-| Australien Belgien Dänemark Deutschland Finnland Frankreich Irland Italien Japan Kanada Luxemburg Neuseeland Niederlande Norwegen Österreich Schweden Schweiz Spanien [tab]Vereinigtes Königreich Grossbritannien und Nordirland[tab]Vereinigte Staaten von Amerika | Algerien Gabun Indonesien Irak Iran Katar Kuwait Libyen Nigeria Saudi-Arabien Venezuela [tab]Vereinigte Arabische Emirate | Ägypten Äthiopien Argentinien Bangladesch Bolivien Botswana Brasilien Chile Costa Rica Dominikanische Republik Ekuador El Salvador Ghana Griechenland Guatemala Guinea Haiti Honduras Indien Israel[^26] Jamaika Kamerun Kapverden Kenia Kolumbien Kongo (Brazzaville) Kongo (Kinshasa) Korea (Süd) Kuba Liberia Mali Malta Marokko Mexiko Nicaragua Pakistan Panama Papua-Neuguinea Peru Portugal Philippinen Rumänien Rwanda Sambia Senegal Serbien Sierra Leone Somalia Sri Lanka Sudan Swasiland Syrien Tansania Thailand Tschad Tunesien Türkei Uganda Uruguay |
+| Australien Belgien Dänemark Deutschland Finnland Frankreich Irland Italien Japan Kanada Luxemburg Neuseeland Niederlande Norwegen Österreich Schweden Schweiz Spanien [tab]Vereinigtes Königreich Grossbritannien und Nordirland[tab]Vereinigte Staaten von Amerika | Algerien Gabun Indonesien Irak Iran Katar Kuwait Libyen Nigeria Saudi-Arabien Venezuela [tab]Vereinigte Arabische Emirate | Ägypten Äthiopien Argentinien Bangladesch Bolivien Botswana Brasilien Chile Costa Rica Dominikanische Republik Ekuador El Salvador Ghana Griechenland Guatemala Guinea Haiti Honduras Indien Israel[^36] Jamaika Kamerun Kapverden Kenia Kolumbien Kongo (Brazzaville) Kongo (Kinshasa) Korea (Süd) Kuba Liberia Mali Malta Marokko Mexiko Nicaragua Pakistan Panama Papua-Neuguinea Peru Portugal Philippinen Rumänien Rwanda Sambia Senegal Serbien Sierra Leone Somalia Sri Lanka Sudan Swasiland Syrien Tansania Thailand Tschad Tunesien Türkei Uganda Uruguay |
 
 # Zweiter Teil – Zusagen von Erstbeiträgen<sup><sup>a</sup></sup>
 
@@ -741,26 +753,36 @@ Geltungsbereich am 8. Juli 2020
 [^1]: AS 1978 838
 [^2]: Ursprünglich Abschn. 4. Fassung gemäss Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
 [^3]: Fassung gemäss Resolution 100/XX des Gourverneursrats vom 21. Febr. 1997, in Kraft seit 21. Febr. 1997 (AS 2008 3765).
-[^4]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
+[^4]: Fassung gemäss Resolution 220/XLIV des Gourverneursrats vom 18. Febr. 2021, in Kraft seit 18. Febr. 2021 (AS 2025 68).
 [^5]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
-[^6]: Eingefügt durch Resolution 201/XLI des Gourverneursrats vom 13. Febr. 2018, in Kraft seit 13. Febr. 2018 (AS 2025 66).
-[^7]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
-[^8]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
-[^9]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
-[^10]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
+[^6]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
+[^7]: Fassung gemäss Resolution 220/XLIV des Gourverneursrats vom 18. Febr. 2021, in Kraft seit 18. Febr. 2021 (AS 2025 68).
+[^8]: Eingefügt durch Resolution 201/XLI des Gourverneursrats vom 13. Febr. 2018, in Kraft seit 13. Febr. 2018 (AS 2025 66).
+[^9]: Eingefügt durch Resolution 220/XLIV des Gourverneursrats vom 18. Febr. 2021, in Kraft seit 18. Febr. 2021 (AS 2025 68).
+[^10]: Eingefügt durch Resolution 220/XLIV des Gourverneursrats vom 18. Febr. 2021, in Kraft seit 18. Febr. 2021 (AS 2025 68).
 [^11]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
 [^12]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
 [^13]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
 [^14]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
-[^15]: Fassung gemäss Beschluss vom 11. Dez. 1986, in Kraft seit 11. März 1987 (AS 1987 782).
-[^16]: Fassung gemäss Resolution 208/XLII des Gouverneurrats vom 14. Febr. 2019, in Kraft seit 10. Sept. 2019 (AS 2025 67).
-[^17]: Fassung gemäss Resolution 141/XXIX des Gouverneurrats vom 16. Febr. 2006, in Kraft seit 22. Dez. 2006 (AS 2025 65).
-[^18]: Fassung gemäss Resolution 208/XLII des Gouverneurrats vom 14. Febr. 2019, in Kraft seit 10. Sept. 2019 (AS 2025 67).
-[^19]: Fassung gemäss Resolution 143/XXIX des Gouverneurrats vom 16. Febr. 2006, in Kraft seit 16. Febr. 2006 (AS 2025 64).
-[^20]: SR 0.120
+[^15]: Fassung gemäss Resolution 220/XLIV des Gourverneursrats vom 18. Febr. 2021, in Kraft seit 18. Febr. 2021 (AS 2025 68).
+[^16]: Fassung des zweiten Satzes gemäss Resolution 220/XLIV des Gourverneursrats vom 18. Febr. 2021, in Kraft seit 18. Febr. 2021 (AS 2025 68).
+[^17]: Fassung gemäss Resolution 220/XLIV des Gourverneursrats vom 18. Febr. 2021, in Kraft seit 18. Febr. 2021 (AS 2025 68).
+[^18]: Fassung gemäss Resolution 220/XLIV des Gourverneursrats vom 18. Febr. 2021, in Kraft seit 18. Febr. 2021 (AS 2025 68).
+[^19]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
+[^20]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
 [^21]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
-[^22]: Fassung gemäss Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
-[^23]: Eingefügt durch Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
-[^24]: Eingefügt durch Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
-[^25]: Diese Anlage wird in der AS nicht veröffentlicht. Die französischen und englischen Texte können eingesehen werden auf der Internetseite der IFAD: http://www.ifad.org/pub/basic/index.htm
-[^26]: Was Art. 7, Abschn. 1b) über die Verwendung der Ressourcen des Fonds zugunsten der Entwicklungsländer anbelangt, so wird dieses Land von den Bestimmungen des Abschnitts nicht berührt. Auch wird dieses Land weder Mittel des Fonds beanspruchen noch erhalten.
+[^22]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
+[^23]: Fassung gemäss Beschluss vom 11. Dez. 1986, in Kraft seit 11. März 1987 (AS 1987 782).
+[^24]: Fassung gemäss Resolution 220/XLIV des Gourverneursrats vom 18. Febr. 2021, in Kraft seit 18. Febr. 2021 (AS 2025 68).
+[^25]: Fassung gemäss Resolution 208/XLII des Gouverneurrats vom 14. Febr. 2019, in Kraft seit 10. Sept. 2019 (AS 2025 67).
+[^26]: Fassung gemäss Resolution 141/XXIX des Gouverneurrats vom 16. Febr. 2006, in Kraft seit 22. Dez. 2006 (AS 2025 65).
+[^27]: Fassung gemäss Resolution 208/XLII des Gouverneurrats vom 14. Febr. 2019, in Kraft seit 10. Sept. 2019 (AS 2025 67).
+[^28]: Fassung gemäss Resolution 143/XXIX des Gouverneurrats vom 16. Febr. 2006, in Kraft seit 16. Febr. 2006 (AS 2025 64).
+[^29]: SR 0.120
+[^30]: Eingefügt durch Resolution 220/XLIV des Gourverneursrats vom 18. Febr. 2021, in Kraft seit 18. Febr. 2021 (AS 2025 68).
+[^31]: Fassung gemäss Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
+[^32]: Fassung gemäss Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
+[^33]: Eingefügt durch Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
+[^34]: Eingefügt durch Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
+[^35]: Diese Anlage wird in der AS nicht veröffentlicht. Die französischen und englischen Texte können eingesehen werden auf der Internetseite der IFAD: http://www.ifad.org/pub/basic/index.htm
+[^36]: Was Art. 7, Abschn. 1b) über die Verwendung der Ressourcen des Fonds zugunsten der Entwicklungsländer anbelangt, so wird dieses Land von den Bestimmungen des Abschnitts nicht berührt. Auch wird dieses Land weder Mittel des Fonds beanspruchen noch erhalten.

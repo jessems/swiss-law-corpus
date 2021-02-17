@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Accord du 13 juin 1976 portant création du Fonds international de développement agricole (avec annexes)"
 lang: "fr"
-version: "2020-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20200708/fr/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20200708-fr-xml-9.xml"
+version: "2021-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20210218/fr/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20210218-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>portant création du Fonds international<br>de développement agricole
 
 Conclu à Rome le 13 juin 1976<br>Approuvé par l’Assemblée fédérale le 24 juin 1977[^1]<br>Instrument de ratification déposé par la Suisse le 21 octobre 1977<br>Entré en vigueur pour la Suisse le 30 novembre 1977
 
-(État le 8 juillet 2020)
+(État le 18 février 2021)
 
 *Préambule*
 
@@ -93,9 +93,9 @@ Les ressources du Fonds sont les suivantes:
 - i) contributions initiales;
 - ii) contributions supplémentaires;
 - iii) contributions spéciales d’États non membres et d’autres sources;
-- iv) ressources provenant ou qui proviendront des opérations du Fonds et d’autres sources.
+- iv)[^4] ressources qui proviennent ou proviendront des opérations du Fonds et d’autres sources, notamment par l’emprunt auprès des Membres et d’autres sources.
 
-## Section 2[^4] – Contributions initiales
+## Section 2[^5] – Contributions initiales
 
 - a) La contribution initiale d’un Membre originaire comme d’un Membre non originaire s’élèvera au montant et sera exprimée dans la monnaie spécifiés par le Membre dans l’instrument de ratification, d’acceptation, d’approbation ou d’adhésion déposé par le Membre conformément aux dispositions de la section 1 b) et c) de l’art. 13 du présent Accord.
 - b) La contribution initiale de chaque Membre est exigible et payable comme prévu à la section 5 b) et c) du présent article, soit sous la forme d’un versement unique, soit en trois annuités égales, au choix du Membre. Le versement unique ou la première annuité sont dus le trentième jour suivant la date d’entrée en vigueur du présent Accord pour ledit Membre; dans le cas de versements par annuités, la deuxième et la troisième annuités sont dues le premier et le deuxième anniversaires de la date à laquelle la première annuité était due.
@@ -111,24 +111,29 @@ Le Conseil des gouverneurs peut autoriser à tout moment un Membre à accroître
 ## Section 5 – Conditions régissant les contributions
 
 - a) Les contributions sont versées sans restriction quant à leur utilisation et ne sont remboursées aux Membres contribuants que conformément à la section 4 de l’art. 9.
-- b)[^5] Les contributions sont versées en monnaies librement convertibles.
+- b)[^6] Les contributions sont versées en monnaies librement convertibles.
 - c)
   Les contributions au Fonds sont versées en espèces ou, jusqu’à concurrence d’un montant qui n’est pas immédiatement nécessaire aux opérations du Fonds, sous forme de bons ou obligations non négociables, irrévocables et ne portant pas intérêts, payables à vue. Pour financer ses opérations, le Fonds utilise toutes les contributions, sous quelque forme qu’elles aient été faites, de la manière suivante:
   - i) les contributions sont utilisées au prorata de celles‑ci, à des intervalles raisonnables, selon les décisions du Conseil d’administration;
   - ii) dans le cas où une partie seulement d’une contribution est versée en espèces, c’est cette partie qui est utilisée, comme prévu à l’al. i), avant le reste de la contribution. Sauf dans la mesure où ladite partie versée en espèces est ainsi utilisée, le Fonds peut en faire le dépôt ou le placement de façon à lui faire produire des revenus qui contribuent à couvrir ses dépenses d’administration et autres frais;
-  - iii) les contributions initiales, y compris toutes augmentations, sont utilisées avant les contributions supplémentaires. La même règle s’applique aux futures contributions supplémentaires.
-- d)[^6] Nonobstant l’alinéa c) ci-dessus, les contributions au Fonds peuvent aussi prendre la forme d’un élément de libéralité dans un prêt consenti par un partenaire à des conditions favorables; à cette fin, on entend par «prêt consenti par un partenaire à des conditions favorables» tout prêt accordé par un Membre ou l’une des institutions bénéficiant de son appui, qui comporte un élément de libéralité au profit du Fonds et qui est par ailleurs cohérent avec le Cadre relatif aux prêts de partenaires à des conditions favorables approuvé par le Conseil d’administration, et on entend par «institution bénéficiant de l’appui d’un État» toute entreprise ou institution financière de développement publique ou sous la tutelle publique d’un Membre, à l’exception des institutions multilatérales.
+  - iii)[^7] les contributions initiales, y compris toutes augmentations, sont utilisées avant les contributions supplémentaires. La même règle s’applique aux futures contributions supplémentaires.
+- d)[^8] Nonobstant l’alinéa c) ci-dessus, les contributions au Fonds peuvent aussi prendre la forme d’un élément de libéralité dans un prêt consenti par un partenaire à des conditions favorables; à cette fin, on entend par «prêt consenti par un partenaire à des conditions favorables» tout prêt accordé par un Membre ou l’une des institutions bénéficiant de son appui, qui comporte un élément de libéralité au profit du Fonds et qui est par ailleurs cohérent avec le Cadre relatif aux prêts de partenaires à des conditions favorables approuvé par le Conseil d’administration, et on entend par «institution bénéficiant de l’appui d’un État» toute entreprise ou institution financière de développement publique ou sous la tutelle publique d’un Membre, à l’exception des institutions multilatérales.
+- e)[^9] Nonobstant l’alinéa c) ci-dessus, les contributions au Fonds peuvent aussi être versées sous la forme d’un abattement ou d’un crédit généré par l’encaissement anticipé des contributions, conformément au mécanisme approuvé par le Conseil des gouverneurs.
 
 ## Section 6 – Contributions spéciales
 
 Les ressources du Fonds peuvent être accrues par des contributions spéciales d’États non membres ou d’autres sources selon des modalités et à des conditions qui sont compatibles avec la section 5 du présent article et qui sont approuvées par le Conseil des gouverneurs sur recommandation du Conseil d’administration.
+
+## Section 7[^10] – Activités d’emprunt
+
+Le Fonds est autorisé à emprunter des fonds auprès de ses États membres ou d’autres sources, à acheter et à vendre des titres qu’il a émis ou garantis, et à exercer, dans le cadre de ses activités d’emprunt, les pouvoirs nécessaires ou souhaitables pour atteindre ses objectifs.
 
 ###### Art. 5 Monnaies
 
 ## Section 1 – Utilisation des monnaies
 
 - a) Les Membres ne maintiennent ni n’imposent aucune restriction à la détention ou à l’utilisation par le Fonds des monnaies librement convertibles.
-- b)[^7] Les contributions en monnaie non convertible qu’un Membre apporte au Fonds au titre de sa contribution initiale ou de ses contributions supplémentaires avant le 26 janvier 1995 peuvent être utilisées par le Fonds, en consultation avec ledit Membre, pour régler les dépenses d’administration ou autres que le Fonds a engagées dans les territoires du Membre en question ou, avec l’agrément de ce dernier, pour payer des biens ou services produits dans ses territoires et nécessaires aux activités financées par le Fonds dans d’autres États.
+- b)[^11] Les contributions en monnaie non convertible qu’un Membre apporte au Fonds au titre de sa contribution initiale ou de ses contributions supplémentaires avant le 26 janvier 1995 peuvent être utilisées par le Fonds, en consultation avec ledit Membre, pour régler les dépenses d’administration ou autres que le Fonds a engagées dans les territoires du Membre en question ou, avec l’agrément de ce dernier, pour payer des biens ou services produits dans ses territoires et nécessaires aux activités financées par le Fonds dans d’autres États.
 
 ## Section 2 – Évaluation des monnaies
 
@@ -155,7 +160,7 @@ Le Fonds est doté:
 - c)
   Le Conseil des gouverneurs peut déléguer au Conseil d’administration un quelconque de ses pouvoirs, à l’exception des pouvoirs ci‑après:
   - i) adopter des amendements au présent Accord;
-  - ii)[^8] approuver l’admission de Membres;
+  - ii)[^12] approuver l’admission de Membres;
   - iii) suspendre un Membre;
   - iv) mettre fin aux opérations du Fonds et en répartir les avoirs;
   - v) statuer sur les recours formés contre les décisions prises par le Conseil d’administration concernant l’interprétation ou l’application du présent Accord;
@@ -163,22 +168,22 @@ Le Fonds est doté:
 - d) Le Conseil des gouverneurs tient une session annuelle et toute session extraordinaire qui peut être décidée par lui, convoquée par des Membres disposant d’un quart au moins du nombre total des voix au Conseil des gouverneurs ou demandée par le Conseil d’administration à la majorité des deux tiers des suffrages exprimés.
 - e) Le Conseil des gouverneurs peut instituer, par voie de règlement, une procédure permettant au Conseil d’administration d’obtenir du Conseil des gouverneurs sans qu’il se réunisse, un vote sur une question déterminée.
 - f) Le Conseil des gouverneurs peut, à la majorité des deux tiers du nombre total des voix, adopter les règles ou règlements compatibles avec le présent Accord qui apparaîtraient appropriés à la conduite des affaires du Fonds.
-- g)[^9] Le quorum à toute réunion du Conseil des gouverneurs est constitué par un nombre de gouverneurs disposant des deux tiers du nombre total des voix de tous ses membres.
+- g)[^13] Le quorum à toute réunion du Conseil des gouverneurs est constitué par un nombre de gouverneurs disposant des deux tiers du nombre total des voix de tous ses membres.
 
 ## Section 3 – Vote au Conseil des gouverneurs
 
-- a)[^10]
+- a)[^14]
   Le nombre total de voix au Conseil des gouverneurs se décompose en voix originelles et voix de reconstitution. Tous les Membres ont un accès égal à ces voix sur la base suivante:
   - i)
     l*es voix originelles**,* au nombre de mille huit cents (1 800) au total, se décomposent en voix de Membre et voix de contribution:
     - A) *les voix de Membre* sont réparties également entre tous les Membres,
-    - B) *les voix de contribution* sont réparties entre tous les Membres à proportion, pour chaque Membre, du rapport entre les contributions cumulatives qu’il a versées aux ressources totales du Fonds, autorisées par le Conseil des gouverneurs avant le 26 janvier 1995 et apportées par les Membres en conformité avec les sections 2, 3 et 4 de l’art. 4 du présent Accord, et la somme totale des contributions en cause versées par tous les Membres;
+    - B)[^15] *les voix de contribution*sont réparties entre tous les Membres à proportion, pour chaque Membre, du rapport entre les contributions cumulatives qu’il a versées aux ressources totales du Fonds, autorisées par le Conseil des gouverneurs avant le 26 janvier 1995 et apportées par les Membres en conformité avec les sections 2, 3 et 4 de l’art. 4 du présent Accord, et la somme totale des contributions en cause versées par tous les Membres;
   - ii)
-    l*es voix de reconstitution* se composent de voix de Membre et de voix de contribution dont le nombre total est arrêté par le Conseil des gouverneurs chaque fois qu’il appelle au versement de contributions supplémentaires en vertu de la section 3 de l’art. 4 du présent Accord («une reconstitution»), à compter de la Quatrième reconstitution. Sauf décision contraire du Conseil des gouverneurs à une majorité des deux tiers du nombre total des voix, les voix attribuées pour chaque reconstitution sont déterminées à raison de cent (100) voix pour l’équivalent de chaque cent cinquante-huit millions de dollars des États-Unis (158 000 000 USD) apportés au montant total de la reconstitution, ou une fraction du montant en cause:
+    l*es voix de reconstitution* se composent de voix de Membre et de voix de contribution dont le nombre total est arrêté par le Conseil des gouverneurs chaque fois qu’il appelle au versement de contributions supplémentaires en vertu de la section 3 de l’art. 4 du présent Accord («une reconstitution»), à compter de la Quatrième reconstitution. Sauf décision contraire du Conseil des gouverneurs à une majorité des deux tiers du nombre total des voix, les voix attribuées pour chaque reconstitution sont déterminées à raison de cent (100) voix pour l’équivalent de chaque cent cinquante-huit millions de dollars des États-Unis (158 000 000 USD) apportés au montant total de la reconstitution, ou une fraction du montant en cause:[^16]
     - A) *les voix de Membre* sont également réparties entre tous les Membres sur la base déjà indiquée en i) A) ci-dessus,
-    - B) *les voix de contribution* sont réparties entre tous les Membres à proportion, pour chaque Membre, du rapport entre la contribution qu’il a versée aux ressources apportées au Fonds par les Membres pour chaque reconstitution et la somme totale des contributions versées par tous les Membres à la reconstitution en cause;
+    - B)[^17] *les voix de contribution* sont réparties entre tous les Membres à proportion, pour chaque Membre, du rapport entre la contribution qu’il a versée aux ressources apportées au Fonds par les Membres pour chaque reconstitution et la somme totale des contributions versées par tous les Membres à la reconstitution en cause;
 - iii) Le Conseil des gouverneurs arrête le nombre total de voix à répartir comme voix de Membre et voix de contribution, selon les par. i) et ii) de la présente section. Après tout changement dans le nombre de Membres du Fonds, les voix de Membre et les voix de contribution qui ont été réparties selon les dispositions des par. i) et ii) de la présente section sont redistribuées en accord avec les principes énoncés dans ces paragraphes. Dans la répartition des voix, le Conseil des gouverneurs s’assure que les Membres classés comme Membres de la Catégorie III avant le 26 janvier 1995 reçoivent un tiers du nombre total de voix comme voix de Membre.
-- b) Sauf dispositions contraires du présent Accord, les décisions du Conseil des gouverneurs sont prises à la majorité simple du nombre total des voix.
+- b)[^18] Aux fins des al. a) i) B) et ii) B) de la section 3 susvisés, l’élément de libéralité de tout prêt de partenaire consenti à des conditions favorables et l’abattement ou le crédit généré par l’encaissement anticipé des contributions sont considérés comme des «contributions versées», et les voix de contribution sont réparties en conséquence.
 
 ## Section 4 – Président dit Conseil des gouverneurs
 
@@ -186,26 +191,26 @@ Le Conseil des gouverneurs élit parmi les gouverneurs un Président pour un man
 
 ## Section 5 – Conseil d’administration
 
-- a)[^11] Le Conseil d’administration se compose de 18 membres et un maximum de 18 membres suppléants, élus parmi les Membres du Fonds à la session annuelle du Conseil des gouverneurs. Les sièges au Conseil d’administration sont répartis par le Conseil des gouverneurs à intervalles appropriés et spécifiés dans l’annexe II au présent Accord. Les membres du Conseil d’administration et leurs suppléants, qui ne peuvent voter qu’en l’absence d’un membre, sont élus et nommés selon les procédures énoncées à l’annexe II ci‑jointe, qui fait partie intégrante du présent Accord.
-- b)[^12] Les membres du Conseil d’administration sont élus pour une durée de trois ans.
+- a)[^19] Le Conseil d’administration se compose de 18 membres et un maximum de 18 membres suppléants, élus parmi les Membres du Fonds à la session annuelle du Conseil des gouverneurs. Les sièges au Conseil d’administration sont répartis par le Conseil des gouverneurs à intervalles appropriés et spécifiés dans l’annexe II au présent Accord. Les membres du Conseil d’administration et leurs suppléants, qui ne peuvent voter qu’en l’absence d’un membre, sont élus et nommés selon les procédures énoncées à l’annexe II ci‑jointe, qui fait partie intégrante du présent Accord.
+- b)[^20] Les membres du Conseil d’administration sont élus pour une durée de trois ans.
 - c) Le Conseil d’administration assure la conduite des opérations générales du Fonds et exerce à cet effet les pouvoirs qui lui sont conférés par le présent Accord ou délégués par le Conseil des gouverneurs.
 - d) Le Conseil d’administration se réunit aussi souvent que l’exigent les affaires du Fonds.
 - e) Les représentants d’un membre ou d’un membre suppléant du Conseil d’administration remplissent leurs fonctions sans rémunération du Fonds. Toutefois, le Conseil des gouverneurs peut décider des bases sur lesquelles des indemnités raisonnables pour frais de voyage et de subsistance peuvent être accordées à un représentant de chaque membre et de chaque suppléant.
-- f)[^13] Le quorum à toute réunion du Conseil d’administration est constitué par un nombre de membres disposant des deux tiers du nombre total des voix de tous ses membres.
+- f)[^21] Le quorum à toute réunion du Conseil d’administration est constitué par un nombre de membres disposant des deux tiers du nombre total des voix de tous ses membres.
 
 ## Section 6 – Vole au Conseil d’administration
 
-- a)[^14] Le Conseil des gouverneurs arrête à intervalles appropriés la répartition des voix entre les membres du Conseil d’administration en conformité avec les principes établis à la section 3 a) de l’art. 6 du présent Accord.
+- a)[^22] Le Conseil des gouverneurs arrête à intervalles appropriés la répartition des voix entre les membres du Conseil d’administration en conformité avec les principes établis à la section 3 a) de l’art. 6 du présent Accord.
 - b) Sauf dispositions contraires du présent Accord, les décisions du Conseil d’administration sont prises à la majorité des trois cinquièmes des suffrages exprimés, à condition que cette majorité représente plus de la moitié du nombre total des voix dont dispose l’ensemble des membres du Conseil d’administration.
 
 ## Section 7 – Président du Conseil d’administration
 
 Le Président du Fonds est Président du Conseil d’Administration, aux réunions duquel il participe sans droit de vote.
 
-## Section 8[^15] – Président et personnel du Fonds
+## Section 8[^23] – Président et personnel du Fonds
 
 - a) Le Conseil des gouverneurs nomme le Président à la majorité des deux tiers du nombre total des voix. Le Président est nommé pour une durée de quatre ans et son mandat ne peut être renouvelé qu’une fois. Le Conseil des gouverneurs peut mettre fin au mandat du Président par décision prise à la majorité des deux tiers du nombre total des voix.
-- b)[^16] En dépit de la limitation de quatre ans imposée au mandat du Président indiquée au paragraphe a) de la présente Section, le Conseil des gouverneurs peut, dans des circonstances spéciales, sur la recommandation du Conseil d’administration, proroger la durée du mandat du Président au‑delà de la durée prescrite au paragraphe a) ci‑dessus. Une telle prorogation ne peut dépasser six mois.
+- b)[^24] En dépit de la limitation de quatre ans imposée au mandat du Président indiquée au paragraphe a) de la présente Section, le Conseil des gouverneurs peut, dans des circonstances spéciales, sur la recommandation du Conseil d’administration, proroger la durée du mandat du Président au‑delà de la durée prescrite au paragraphe a) ci‑dessus. Une telle prorogation ne peut dépasser six mois.
 - c) Le Président peut nommer un Vice‑Président et le charger de s’acquitter des tâches qu’il lui confie.
 - d) Le Président dirige le personnel du Fonds et, sous le contrôle et la direction du Conseil des gouverneurs et du Conseil d’administration, assure la conduite des affaires du Fonds. Le Président organise les services du personnel, et il nomme ou licencie les membres du personnel conformément aux règles fixées par le Conseil d’administration.
 - e) Dans le recrutement du personnel et la fixation des conditions d’emploi, on prendra en considération tant la nécessité d’assurer les services de personnes possédant les plus hautes qualités de travail, de compétence et d’intégrité que l’importance de respecter le critère de la distribution géographique équitable.
@@ -231,7 +236,7 @@ Le Fonds publie un rapport annuel contenant un état vérifié de ses comptes et
 ## Section 1 – Utilisation des ressources et conditions de financement
 
 - a) Le Fonds utilise ses ressources aux fins de l’objectif énoncé à l’art. 2.
-- b) Le Fonds n’accorde de moyens financiers qu’aux États en développement qui sont Membres du Fonds ou à des organisations intergouvernementales aux travaux desquelles ces Membres participent. En cas de prêt à une organisation intergouvernementale, le Fonds peut requérir une garantie gouvernementale ou d’autres formes de garantie.
+- b)[^25] Le Fonds n’accorde de moyens financiers qu’au profit d’États en développement qui sont Membres du Fonds. Ces financements peuvent être accordés soit directement aux États membres en développement ou à leurs subdivisions politiques, soit à des organisations intergouvernementales aux travaux desquelles ces Membres participent, soit à des banques nationales de développement, à des organismes et entreprises du secteur privé, ou par leur intermédiaire, ou à d’autres entités choisies de temps à autre par le Conseil d’administration. En cas de prêt à une entité autre qu’un État membre, le Fonds requiert en principe une garantie gouvernementale ou d’autres formes de garantie appropriées, excepté si le Conseil d’administration en décide autrement sur la base d’une évaluation approfondie concernant les risques encourus et les mesures de sauvegarde.
 - c) Le Fonds prend des dispositions pour s’assurer que les ressources provenant de tout financement sont utilisées exclusivement aux fins auxquelles ledit financement a été accordé, compte dûment tenu des considérations d’économie, d’efficacité et de justice sociale.
 - d)
   Pour l’affectation de ses ressources, le Fonds s’inspire des priorités suivantes:
@@ -242,13 +247,13 @@ Le Fonds publie un rapport annuel contenant un état vérifié de ses comptes et
 
 ## Section 2 – Modalités et conditions du financement
 
-- a)[^17] Le Fonds peut accorder des moyens financiers sous forme de prêts, de dons, d’un mécanisme de soutenabilité de la dette, d’apports de fonds propres ou d’autres moyens, suivant des modalités et à des conditions qu’il juge appropriées, eu égard à la situation et aux perspectives économiques du membre ainsi qu’à la nature et aux exigences de l’activité envisagée. Le Fonds peut aussi accorder, par décision du Conseil d’administration, des moyens financiers supplémentaires pour la conception et l’exécution de projets et programmes financés par ses prêts, ses dons, le mécanisme de la soutenabilité de la dette, des apports de fonds propres ou d’autres moyens.
-- b)[^18] Le Conseil d’administration fixe de temps à autre la proportion des ressources du Fonds à engager durant tout exercice pour financer des opérations sous l’une des formes indiquées au paragraphe a), en tenant dûment compte de la viabilité à long terme du Fonds et de la nécessité d’assurer la continuité de ses opérations. Le Conseil d’administration établit un mécanisme de soutenabilité de la dette, ainsi que les procédures et modalités y afférentes, dont les concours financiers ne seront pas compris dans le plafond prévu ci-dessus pour les dons. Une forte proportion des prêts sont consentis à des conditions particulièrement favorables.
+- a)[^26] Le Fonds peut accorder des moyens financiers sous forme de prêts, de dons, d’un mécanisme de soutenabilité de la dette, d’apports de fonds propres ou d’autres moyens, suivant des modalités et à des conditions qu’il juge appropriées, eu égard à la situation et aux perspectives économiques du membre ainsi qu’à la nature et aux exigences de l’activité envisagée. Le Fonds peut aussi accorder, par décision du Conseil d’administration, des moyens financiers supplémentaires pour la conception et l’exécution de projets et programmes financés par ses prêts, ses dons, le mécanisme de la soutenabilité de la dette, des apports de fonds propres ou d’autres moyens.
+- b)[^27] Le Conseil d’administration fixe de temps à autre la proportion des ressources du Fonds à engager durant tout exercice pour financer des opérations sous l’une des formes indiquées au paragraphe a), en tenant dûment compte de la viabilité à long terme du Fonds et de la nécessité d’assurer la continuité de ses opérations. Le Conseil d’administration établit un mécanisme de soutenabilité de la dette, ainsi que les procédures et modalités y afférentes, dont les concours financiers ne seront pas compris dans le plafond prévu ci-dessus pour les dons. Une forte proportion des prêts sont consentis à des conditions particulièrement favorables.
 - c) Le Président soumet projets et programmes au Conseil d’administration pour examen et approbation.
 - d) Le Conseil d’administration prend les décisions relatives à la sélection et à l’approbation des projets et programmes sur la base des politiques générales, critères et règlements adoptés par le Conseil des gouverneurs.
 - e) En ce qui concerne l’examen des projets et programmes qui lui sont soumis aux fins de financement, le Fonds fait appel en règle générale aux services d’institutions internationales et peut, le cas échéant, recourir aux services d’autres organismes compétents spécialisés. Ces institutions et organismes sont choisis par le Conseil d’administration après consultation avec le bénéficiaire et relèvent directement du Fonds dans leur mission d’examen.
-- f)[^19] L’accord de prêt, ou tout autre accord jugé approprié, est conclu, dans chaque cas, entre le Fonds et le bénéficiaire, ce dernier étant responsable de l’exécution du projet ou programme convenu.
-- g)[^20] À moins que le Conseil d’administration n’en décide autrement, le Fonds confie l’administration des prêts à des institutions ou entités nationales, régionales, internationales ou autres compétentes afin que celles-ci procèdent au déboursement des fonds provenant de chaque prêt ainsi qu’à la surveillance de l’exécution du projet ou programme convenu. Ces institutions ou entités, à caractère mondial, régional ou national, sont sélectionnées dans chaque cas avec l’approbation du bénéficiaire. Avant de soumettre un prêt à l’approbation du Conseil d’administration, le Fonds s’assure que l’institution ou l’entité à laquelle cette surveillance est confiée souscrit aux résultats de l’examen dudit projet ou programme. Les dispositions nécessaires à cet effet sont prises par accord entre le Fonds et l’institution ou l’organisme chargé de l’examen, d’une part, et l’institution ou l’entité à laquelle sera confiée la surveillance, d’autre part.
+- f)[^28] L’accord de prêt, ou tout autre accord jugé approprié, est conclu, dans chaque cas, entre le Fonds et le bénéficiaire, ce dernier étant responsable de l’exécution du projet ou programme convenu.
+- g)[^29] À moins que le Conseil d’administration n’en décide autrement, le Fonds confie l’administration des prêts à des institutions ou entités nationales, régionales, internationales ou autres compétentes afin que celles-ci procèdent au déboursement des fonds provenant de chaque prêt ainsi qu’à la surveillance de l’exécution du projet ou programme convenu. Ces institutions ou entités, à caractère mondial, régional ou national, sont sélectionnées dans chaque cas avec l’approbation du bénéficiaire. Avant de soumettre un prêt à l’approbation du Conseil d’administration, le Fonds s’assure que l’institution ou l’entité à laquelle cette surveillance est confiée souscrit aux résultats de l’examen dudit projet ou programme. Les dispositions nécessaires à cet effet sont prises par accord entre le Fonds et l’institution ou l’organisme chargé de l’examen, d’une part, et l’institution ou l’entité à laquelle sera confiée la surveillance, d’autre part.
 - h) Aux fins des par. f) et g), toute référence à un «prêt» s’applique également à un «don».
 - i) Le Fonds peut ouvrir à un organisme national de développement une ligne de crédit lui permettant de consentir et d’administrer des prêts subsidiaires en vue de financer des projets et programmes conformément aux stipulations du prêt et aux modalités établies par le Fonds. Avant que le Conseil d’administration approuve l’ouverture d’une telle ligne de crédit, l’organisme national de développement et son programme sont examinés en conformité des dispositions du par. e). L’exécution dudit programme est soumise à la surveillance des institutions choisies conformément aux dispositions du par. g).
 - j) En ce qui concerne l’achat de biens et services à financer à l’aide des ressources du Fonds, le Conseil d’administration adopte des règlements appropriés qui, en règle générale, sont conformes aux principes des appels d’offres internationaux et donnent la préférence appropriée aux experts, techniciens et fournitures de pays en développement.
@@ -261,7 +266,7 @@ Outre les opérations spécifiées dans d’autres parties du présent Accord, l
 
 ## Section 1 – Relations avec l’Organisation des Nations Unies
 
-Le Fonds entamera des négociations avec l’Organisation des Nations Unies en vue de conclure un accord le reliant à l’Organisation des Nations Unies comme l’une des institutions spécialisées visées à l’Art. 57 de la Charte des Nations Unies[^21]. Tout accord conclu conformément à l’Art. 63 de la Charte doit être approuvé par le Conseil des gouverneurs, à la majorité des deux tiers du nombre total des voix, sur la recommandation du Conseil d’administration.
+Le Fonds entamera des négociations avec l’Organisation des Nations Unies en vue de conclure un accord le reliant à l’Organisation des Nations Unies comme l’une des institutions spécialisées visées à l’Art. 57 de la Charte des Nations Unies[^30]. Tout accord conclu conformément à l’Art. 63 de la Charte doit être approuvé par le Conseil des gouverneurs, à la majorité des deux tiers du nombre total des voix, sur la recommandation du Conseil d’administration.
 
 ## Section 2 – Relations avec d’autres organisations, institutions et organismes
 
@@ -303,6 +308,13 @@ Le Fonds a la personnalité juridique internationale.
   - ii) sur le territoire de tout Membre n’ayant adhéré à la Convention sur les privilèges et immunités des institutions spécialisées qu’à l’égard d’institutions autres que le Fonds, ceux définis dans les clauses standard de ladite Convention, sauf si le Membre notifie au Dépositaire que lesdites clauses ne s’appliquent pas au Fonds ou s’y appliquent sous réserve des modifications indiquées dans la notification;
   - iii) ceux définis dans d’autres accords conclus par le Fonds.
 - c) Lorsqu’un Membre est un groupement d’États, celui‑ci assure l’application, sur le territoire de tous les États constituant le groupement, des privilèges et immunités définis dans le présent article.
+- d)[^31]
+  Nonobstant les sections 2 a) à c) ci-dessus, le Fonds ne peut faire l’objet de poursuites découlant des pouvoirs que lui confère la section 7 de l’art. 4 que devant un tribunal compétent sur le territoire d’un Membre où, selon le cas:
+  - i) il a désigné un agent chargé de recevoir des significations ou sommations;
+  - ii)
+    le Fonds a émis ou garanti des titres, étant entendu néanmoins que:
+    - A) aucune poursuite ne pourra être intentée par des États membres ou par des personnes agissant pour le compte desdits États ou faisant valoir des droits cédés par eux,
+    - B) les biens et les avoirs du Fonds, en quelque lieu qu’ils se trouvent et quels qu’en soient les détenteurs, seront à l’abri de toute forme de saisie, d’opposition ou d’exécution, avant qu’un jugement définitif contre le Fonds n’ait été rendu.
 
 ###### Art. 11 Interprétation et arbitrage
 
@@ -317,7 +329,7 @@ Les différends survenant entre le Fonds et un État qui a cessé d’être Memb
 
 ###### Art. 12 Amendements
 
-- a)[^22]
+- a)[^32]
   À l’exception de ce qui a trait à l’annexe II:
   - i) toute proposition d’amendement au présent Accord formulée par un Membre ou par le Conseil d’administration est communiquée au Président, qui en avise tous les Membres. Le Président transmet au Conseil d’administration les propositions d’amendement au présent Accord formulées par un Membre; le Conseil d’administration soumet ses recommandations les concernant au Conseil des gouverneurs;
   - ii)
@@ -350,10 +362,10 @@ c) Le Président notifie immédiatement à tous les Membres et au Dépositaire l
 
 ## Section 3 – Entrée en vigueur
 
-- a)[^23] Le présent Accord entrera en vigueur dès que le Dépositaire aura reçu des instruments de ratification, d’acceptation, d’approbation ou d’adhésion déposés par au moins six États de la catégorie I, six États de la catégorie II et 24 États de la catégorie III, à condition que de tels instruments aient été déposés par des États des catégories I et II dont les contributions initiales, telles qu’elles sont stipulées dans lesdits instruments, représentent au total et au minimum l’équivalent de 750 millions de dollars des États-Unis (valeur en vigueur au 10 juin 1976), et pour autant que les conditions stipulées ci‑dessus aient été remplies dans les 18 mois suivant la date à laquelle le présent Accord sera ouvert à la signature ou à toute date ultérieure que les États ayant déposé de tels instruments dans ce délai pourront avoir fixée, à la majorité des deux tiers des Membres de chaque catégorie, et notifiée au Dépositaire.
+- a)[^33] Le présent Accord entrera en vigueur dès que le Dépositaire aura reçu des instruments de ratification, d’acceptation, d’approbation ou d’adhésion déposés par au moins six États de la catégorie I, six États de la catégorie II et 24 États de la catégorie III, à condition que de tels instruments aient été déposés par des États des catégories I et II dont les contributions initiales, telles qu’elles sont stipulées dans lesdits instruments, représentent au total et au minimum l’équivalent de 750 millions de dollars des États-Unis (valeur en vigueur au 10 juin 1976), et pour autant que les conditions stipulées ci‑dessus aient été remplies dans les 18 mois suivant la date à laquelle le présent Accord sera ouvert à la signature ou à toute date ultérieure que les États ayant déposé de tels instruments dans ce délai pourront avoir fixée, à la majorité des deux tiers des Membres de chaque catégorie, et notifiée au Dépositaire.
 - b) Pour les États qui déposeront un instrument de ratification, d’acceptation, d’approbation ou d’adhésion après l’entrée en vigueur du présent Accord, celui‑ci entrera en vigueur à la date dudit dépôt.
-- c)[^24] Les obligations acceptées par les Membres originaires et non originaires dans le cadre du présent Accord avant le 26 janvier 1995 resteront inchangées et continueront de lier chaque Membre du Fonds.
-- d)[^25] Dans toutes les parties du présent Accord où il est fait mention de catégories ou des catégories I, II et III, la mention se réfère aux catégories de Membres qui existaient avant le 26 janvier 1995, telles qu’indiquées dans l’annexe III[^26] ci-après qui fait partie du présent Accord.
+- c)[^34] Les obligations acceptées par les Membres originaires et non originaires dans le cadre du présent Accord avant le 26 janvier 1995 resteront inchangées et continueront de lier chaque Membre du Fonds.
+- d)[^35] Dans toutes les parties du présent Accord où il est fait mention de catégories ou des catégories I, II et III, la mention se réfère aux catégories de Membres qui existaient avant le 26 janvier 1995, telles qu’indiquées dans l’annexe III[^36] ci-après qui fait partie du présent Accord.
 
 ## Section 4 – Réserves
 
@@ -373,7 +385,7 @@ Annexe I
 
 | Catégorie I | Catégorie II | Catégorie III |
 |---|---|---|
-| Allemagne Australie Autriche Belgique Canada Danemark Espagne États-Unis d’Amérique Finlande France Irlande Italie Japon Luxembourg Norvège Nouvelle-Zélande Pays-Bas [tab]Royaume-Uni de Grande‑Bretagne et d’Irlande du Nord Suède Suisse | Algérie Arabie Saoudite Émirats arabes unis Gabon Indonésie Irak Iran Koweït Nigéria Qatar Libye Venezuela | Argentine Bangladesh Bolivie Botswana Brésil Cameroun Cap-Vert Chili Colombie Congo (Brazzaville) Congo (Kinshasa) Corée (Sud) Costa Rica Cuba Égypte El Salvador Équateur Éthiopie Ghana Grèce Guatemala Guinée Haïti Honduras Inde Israël[^27] Jamaïque Kenya Liberia Mali Malte Maroc Mexique Nicaragua Ouganda Pakistan Panama [tab]Papouasie-Nouvelle-Guinée Pérou Philippines Portugal République Dominicaine Roumanie Rwanda Sénégal Serbie Sierra Leone Somalie Souaziland Soudan Sri Lanka Syrie Tanzanie Tchad Thaïlande Tunisie Turquie Uruguay Zambie |
+| Allemagne Australie Autriche Belgique Canada Danemark Espagne États-Unis d’Amérique Finlande France Irlande Italie Japon Luxembourg Norvège Nouvelle-Zélande Pays-Bas [tab]Royaume-Uni de Grande‑Bretagne et d’Irlande du Nord Suède Suisse | Algérie Arabie Saoudite Émirats arabes unis Gabon Indonésie Irak Iran Koweït Nigéria Qatar Libye Venezuela | Argentine Bangladesh Bolivie Botswana Brésil Cameroun Cap-Vert Chili Colombie Congo (Brazzaville) Congo (Kinshasa) Corée (Sud) Costa Rica Cuba Égypte El Salvador Équateur Éthiopie Ghana Grèce Guatemala Guinée Haïti Honduras Inde Israël[^37] Jamaïque Kenya Liberia Mali Malte Maroc Mexique Nicaragua Ouganda Pakistan Panama [tab]Papouasie-Nouvelle-Guinée Pérou Philippines Portugal République Dominicaine Roumanie Rwanda Sénégal Serbie Sierra Leone Somalie Souaziland Soudan Sri Lanka Syrie Tanzanie Tchad Thaïlande Tunisie Turquie Uruguay Zambie |
 
 # Deuxième partie – Annonces de contributions initiales<sup>a</sup>
 
@@ -736,32 +748,42 @@ Champ d’application le 8 juillet 2020
 | Yémen | 13 décembre | 1977 A | 13 décembre | 1977 |
 | Zambie | 16 décembre | 1977 A | 16 décembre | 1977 |
 | Zimbabwe | 22 janvier | 1981 A | 22 janvier | 1981 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 1978 838
 [^2]: Anciennement Section 4. Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
 [^3]: Nouvelle teneur selon la Rés. 100/XX du Conseil des gouverneurs du 21 fév. 1997, en vigueur depuis le 21 fév. 1997 (RO 2008 3765)
-[^4]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
+[^4]: Nouvelle teneur selon la Rés. 220/XLIV du Conseil des gouverneurs du 18 fév. 2021, en vigueur depuis le 18 fév. 2021 (RO 2025 68).
 [^5]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
-[^6]: Introduite par la Rés. 201/XLI du Conseil des gouverneurs du 13 fév. 2018, en vigueur depuis le 13 fév. 2018 (RO 2025 66).
-[^7]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
-[^8]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
-[^9]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
-[^10]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
+[^6]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
+[^7]: Nouvelle teneur selon la Rés. 220/XLIV du Conseil des gouverneurs du 18 fév. 2021, en vigueur depuis le 18 fév. 2021 (RO 2025 68).
+[^8]: Introduite par la Rés. 201/XLI du Conseil des gouverneurs du 13 fév. 2018, en vigueur depuis le 13 fév. 2018 (RO 2025 66).
+[^9]: Introduite par la Rés. 220/XLIV du Conseil des gouverneurs du 18 fév. 2021, en vigueur depuis le 18 fév. 2021 (RO 2025 68).
+[^10]: Introduite par la Rés. 220/XLIV du Conseil des gouverneurs du 18 fév. 2021, en vigueur depuis le 18 fév. 2021 (RO 2025 68).
 [^11]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
 [^12]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
 [^13]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
 [^14]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
-[^15]: Nouvelle teneur adoptée le 11 déc. 1986, en vigueur depuis le 11 mars 1987 (RO 1987 782).
-[^16]: Nouvelle teneur adoptée le 11 déc. 1986, en vigueur depuis le 11 mars 1987 (RO 1987 782).
-[^17]: Nouvelle teneur selon la Rés. 208/XLII du Conseil des gouverneurs du 14 fév. 2019, en vigueur depuis le 10 sept. 2019 (RO 2025 67).
-[^18]: Nouvelle teneur selon la Rés. 141/XXIX du Conseil des gouverneurs du 16 fév. 2006, en vigueur depuis le 22 déc. 2006 (RO 2025 65).
-[^19]: Nouvelle teneur selon la Rés. 208/XLII du Conseil des gouverneurs du 14 fév. 2019, en vigueur depuis le 10 sept. 2019 (RO 2025 67).
-[^20]: Nouvelle teneur selon la Rés. 143/XXIX du Conseil des gouverneurs du 16 fév. 2006, en vigueur depuis le 16 fév. 2006 (RO 2025 64).
-[^21]: RS 0.120
+[^15]: Nouvelle teneur selon la Rés. 220/XLIV du Conseil des gouverneurs du 18 fév. 2021, en vigueur depuis le 18 fév. 2021 (RO 2025 68).
+[^16]: Nouvelle teneur de la phrase selon la Rés. 220/XLIV du Conseil des gouverneurs du 18 fév. 2021, en vigueur depuis le 18 fév. 2021 (RO 2025 68).
+[^17]: Nouvelle teneur selon la Rés. 220/XLIV du Conseil des gouverneurs du 18 fév. 2021, en vigueur depuis le 18 fév. 2021 (RO 2025 68).
+[^18]: Nouvelle teneur selon la Rés. 220/XLIV du Conseil des gouverneurs du 18 fév. 2021, en vigueur depuis le 18 fév. 2021 (RO 2025 68).
+[^19]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
+[^20]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
+[^21]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
 [^22]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
-[^23]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
-[^24]: Introduite par la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
-[^25]: Introduite par la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
-[^26]: Cette annexe n’est pas publiée au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’organisation de la FIDA: http://www.ifad.org/pub/basic/index.htm
-[^27]: En ce qui concerne l’art. 7, sect. 1b) traitant de l’utilisation des ressources du Fonds en faveur des «pays en développement», ce pays ne sera pas visé par les dispositions de cette section, et ne sollicitera ni ne recevra de moyens financiers du Fonds.
+[^23]: Nouvelle teneur adoptée le 11 déc. 1986, en vigueur depuis le 11 mars 1987 (RO 1987 782).
+[^24]: Nouvelle teneur adoptée le 11 déc. 1986, en vigueur depuis le 11 mars 1987 (RO 1987 782).
+[^25]: Nouvelle teneur selon la Rés. 220/XLIV du Conseil des gouverneurs du 18 fév. 2021, en vigueur depuis le 18 fév. 2021 (RO 2025 68).
+[^26]: Nouvelle teneur selon la Rés. 208/XLII du Conseil des gouverneurs du 14 fév. 2019, en vigueur depuis le 10 sept. 2019 (RO 2025 67).
+[^27]: Nouvelle teneur selon la Rés. 141/XXIX du Conseil des gouverneurs du 16 fév. 2006, en vigueur depuis le 22 déc. 2006 (RO 2025 65).
+[^28]: Nouvelle teneur selon la Rés. 208/XLII du Conseil des gouverneurs du 14 fév. 2019, en vigueur depuis le 10 sept. 2019 (RO 2025 67).
+[^29]: Nouvelle teneur selon la Rés. 143/XXIX du Conseil des gouverneurs du 16 fév. 2006, en vigueur depuis le 16 fév. 2006 (RO 2025 64).
+[^30]: RS 0.120
+[^31]: Introduite par la Rés. 220/XLIV du Conseil des gouverneurs du 18 fév. 2021, en vigueur depuis le 18 fév. 2021 (RO 2025 68).
+[^32]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
+[^33]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
+[^34]: Introduite par la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
+[^35]: Introduite par la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
+[^36]: Cette annexe n’est pas publiée au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’organisation de la FIDA: http://www.ifad.org/pub/basic/index.htm
+[^37]: En ce qui concerne l’art. 7, sect. 1b) traitant de l’utilisation des ressources du Fonds en faveur des «pays en développement», ce pays ne sera pas visé par les dispositions de cette section, et ne sollicitera ni ne recevra de moyens financiers du Fonds.
