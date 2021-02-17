@@ -3,17 +3,19 @@ jurisdiction: "BS"
 number: "610.500"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2014-01-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.500/versions/2927/show_as_json"
+version: "2021-02-18"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.500/versions/5185/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4098"
 format: "lexwork"
 ---
 
 610.500
 
-Staatsbeitragsgesetz
+Staatsbeitragsgesetz \*
 
-Vom 11. Dezember 2013 (Stand 26. Januar 2014)
+(StBG)
+
+Vom 11. Dezember 2013 (Stand 18. Februar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -84,6 +86,17 @@ beschliesst:
 <sup>1</sup> Die Staatsbeiträge sind in der Regel auf vier Jahre zu befristen.
 
 <sup>2</sup> Abweichungen sind zu begründen.
+
+###### § 7a \* Überbrückungsmassnahme
+
+<sup>1</sup> Läuft ein Staatsbeitrag aus und liegt gemäss Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 14. März 2012 die ordentliche Ausgabenkompetenz für die Erneuerung beim Grossen Rat, kann der Regierungsrat den Staatsbeitrag in Sinne einer Überbrückungsmassnahme maximal um ein Jahr ausserordentlich verlängern und die damit verbundene Ausgabe bis maximal zu ihrer bisherigen Höhe bewilligen, sofern:
+
+- a) es sich dabei um einen Betriebsbeitrag handelt;
+- b) bis zum Ablauf des bisherigen Staatsbeitrags kein rechtskräftiger Beschluss des Grossen Rates zur Ausgabe vorliegt;
+- c) die verspätete Beschlussfassung nicht von der Empfängerin oder dem Empfänger des Staatsbeitrags verursacht worden ist und
+- d) Liquiditätsengpässe drohen, welche die Existenz der Empfängerin oder des Empfängers des Staatsbeitrags gefährden.
+
+<sup>2</sup> Bewilligt der Grosse Rat später einen höheren Betrag, wird der höhere Betrag rückwirkend gewährt. Andernfalls bleibt der vom Regierungsrat gemäss dieser Überbrückungsmassnahme gewährte Staatsbeitrag bis zu dessen Ablauf, jedoch maximal ein Jahr bestehen.
 
 # III. Bemessung und Steuerung von Staatsbeiträgen
 
@@ -207,7 +220,7 @@ beschliesst:
 
 <sup>1</sup> Alle hängigen und noch nicht von der zuständigen Behörde entschiedenen Staatsbeitragsgesuche unterliegen mit dem Wirksamwerden dieses Gesetzes den neuen Gesetzesbestimmungen.
 
-Schlussbestimmung
+*Schlussbestimmung*
 
 Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum und wird nach Eintritt der Rechtskraft sofort wirksam.[^15]
 
@@ -218,12 +231,16 @@ KB 14.12.2013
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 11.12.2013 | 26.01.2014 | Erlass | Erstfassung | KB 14.12.2013 |
+| 16.12.2020 | 18.02.2021 | Erlasstitel | geändert | KB 19.12.2020 |
+| 16.12.2020 | 18.02.2021 | § 7a | eingefügt | KB 19.12.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.12.2013 | 26.01.2014 | Erstfassung | KB 14.12.2013 |
+| Erlasstitel | 16.12.2020 | 18.02.2021 | geändert | KB 19.12.2020 |
+| § 7a | 16.12.2020 | 18.02.2021 | eingefügt | KB 19.12.2020 |
 
 [^1]: § 23: Diese Änderungen werden hier nicht abgedruckt.
 [^2]: SG 190.100.
