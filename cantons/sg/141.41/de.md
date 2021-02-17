@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193486/de"
+version: "2021-02-18"
+source: "https://www.lexfind.ch/tolv/199400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Januar 2021)
+vom 4. Januar 2011 (Stand 18. Februar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -202,6 +202,7 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
 Anhang 3
 Anhang 3
 Anhang 3
@@ -219,7 +220,6 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
-Anhang 4
 
 4
 
@@ -308,24 +308,24 @@ Vollzugsbeginn
 2018-001
 2020-067
 2020-122
+2021-012
 2013-001
 2016-025
 2016-056
 2017-046
-2018-017
 2018-001
+2018-017
 2018-052
 2019-002
 2019-020
 2019-036
-2019-048
 2019-047
+2019-048
 2020-017
 2020-028
 2020-054
 2020-084
 2020-100
-2015-020
 
 05.12.2017
 05.12.2017
@@ -339,6 +339,7 @@ Vollzugsbeginn
 05.12.2017
 25.08.2020
 15.12.2020
+16.02.2021
 11.06.2013
 15.12.2015
 19.04.2016
@@ -356,7 +357,6 @@ Vollzugsbeginn
 23.06.2020
 13.10.2020
 08.12.2020
-03.02.2015
 
 01.01.2018
 01.01.2018
@@ -370,6 +370,7 @@ Vollzugsbeginn
 01.01.2018
 01.11.2020
 01.01.2021
+18.02.2021
 01.07.2013
 01.01.2016
 01.05.2016
@@ -387,10 +388,10 @@ Vollzugsbeginn
 17.03.2020
 01.01.2021
 01.01.2021
-01.01.2015
 
 141.41
 Bestimmung
+Anhang 4
 Anhang 4
 Anhang 5
 Anhang 5
@@ -439,8 +440,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2015-020
 2018-001
 2015-019
 2016-055
@@ -466,6 +469,7 @@ nGS-Fundstelle
 2020-042
 
 Erlassdatum
+03.02.2015
 05.12.2017
 27.01.2015
 17.05.2016
@@ -491,6 +495,7 @@ Erlassdatum
 19.05.2020
 
 Vollzugsbeginn
+01.01.2015
 01.01.2018
 01.01.2015
 01.06.2016
@@ -531,7 +536,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -549,7 +553,6 @@ nGS-Fundstelle
 2016-055
 2017-008
 2017-017
-2017-023
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -568,7 +571,6 @@ Erlassdatum
 17.05.2016
 22.11.2016
 13.12.2016
-14.03.2017
 
 Vollzugsbeginn
 01.02.2011
@@ -586,7 +588,6 @@ Vollzugsbeginn
 01.06.2016
 01.01.2017
 01.06.2017
-01.04.2017
 
 Bestimmung
 Erlass
@@ -604,12 +605,12 @@ Anhang 5
 Anhang 7
 Anhang 7
 Anhang 8
-Anhang 2
 
 5
 
 141.41
 Erlassdatum
+14.03.2017
 14.03.2017
 16.05.2017
 27.06.2017
@@ -622,6 +623,7 @@ Erlassdatum
 
 Vollzugsbeginn
 01.04.2017
+01.04.2017
 01.07.2017
 01.10.2017
 01.10.2017
@@ -632,6 +634,7 @@ Vollzugsbeginn
 01.01.2018
 
 Bestimmung
+Anhang 2
 Anhang 5
 Anhang 6
 Anhang 2
@@ -683,7 +686,6 @@ Art. 6
 23.06.2020
 25.08.2020
 13.10.2020
-13.10.2020
 
 01.01.2018
 01.01.2018
@@ -713,7 +715,6 @@ Art. 6
 01.07.2020
 17.03.2020
 01.11.2020
-01.01.2021
 01.01.2021
 
 Art. 6, Abs. 1
@@ -745,7 +746,6 @@ Anhang 7
 Anhang 3
 Anhang 2
 Anhang 3
-Anhang 7
 
 6
 
@@ -755,16 +755,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
 Inhalt geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -795,11 +795,11 @@ Inhalt geändert
 
 nGS-Fundstelle
 2017-023
+2017-023
 2017-033
 2017-046
 2017-046
 2017-046
-2018-001
 2018-001
 2018-001
 2018-001
@@ -816,13 +816,14 @@ nGS-Fundstelle
 2018-001
 2018-001
 2018-001
+2018-001
 2018-052
 2019-002
 2019-020
 2019-036
 2019-036
-2019-048
 2019-047
+2019-048
 2019-089
 2019-102
 2020-004
@@ -835,33 +836,42 @@ nGS-Fundstelle
 2020-054
 2020-067
 2020-084
-2020-080
 
 141.41
 Erlassdatum
+13.10.2020
 10.11.2020
 08.12.2020
 15.12.2020
+16.02.2021
 
 Vollzugsbeginn
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2021
+18.02.2021
 
 Bestimmung
+Anhang 7
 Anhang 6
 Anhang 3
+Anhang 2
 Anhang 2
 
 Änderungstyp
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2020-080
 2020-097
 2020-100
 2020-122
+2021-012
 
 7
 
@@ -1356,14 +1366,15 @@ Verfügungen im
 Zusammenhang mit
 Covid-19-Härtefallmassnahmen
 
-Art. 12 der
-Verordnung des
-Kantons St.Gallen
-über Härtefallmassnahmen für
+Art. 12 des
+Gesetzes über
+die wirtschaftliche
+Unterstützung von
 Unternehmen in
 Zusammenhang
-mit der Covid-19
-Epidemie
+mit der Covid19-Epidemie
+
+6	Geändert durch XVIII. Nachtrag vom 16. Februar 2021, nGS 2021-012.
 
 Ermächtigte
 Mitarbeiterinnen
@@ -1376,8 +1387,6 @@ Arbeit oder
 Leiterin oder Leiter
 der Hauptabteilung
 Standortförderung
-
-6	Eingefügt durch Abschnitt II der V des Kantons St.Gallen über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 15. Dezember 2020, nGS 2020122.
 
 141.41
 Angelegenheit
