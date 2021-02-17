@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/175"
 title: "Verordnung vom 12. März 2004 über die Sanktionen bei unzulässigen Wettbewerbsbeschränkungen (KG-Sanktionsverordnung, SVKG)"
 short: "SVKG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/175/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2004-175-20130101-de-xml-1.xml"
+version: "2021-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/175/20210218/de/xml/fedlex-data-admin-ch-eli-cc-2004-175-20210218-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Sanktionen bei unzulässigen<br>Wettbewerbsbeschränkung
 
 (KG-Sanktionsverordnung, SVKG)
 
-vom 12. März 2004 (Stand am 1. Januar 2013)
+vom 12. März 2004 (Stand am 18. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -109,7 +109,7 @@ Sie erlässt die Sanktion nur, wenn das Unternehmen:
 Der Erlass der Sanktion gemäss Absatz 1 Buchstabe b wird nur gewährt, sofern:
 
 - a. nicht bereits ein anderes Unternehmen die Voraussetzungen für einen Erlass gemäss Absatz 1 Buchstabe a erfüllt; und
-- b. die Wettbewerbsbehörde nicht bereits über ausreichende Beweismittel verfügt, um den Wettbewerbsverstoss zu beweisen.
+- b. die Wettbewerbsbehörde nicht bereits über ausreichende Beweismittel verfügt, um den Wettbewerbsverstoss zu beweisen.[^2]
 
 ###### Art. 9 Form und Inhalt der Selbstanzeige
 
@@ -188,3 +188,4 @@ Wird dem Unternehmen innerhalb von fünf Monaten nach Eingang der Meldung keine 
 Diese Verordnung tritt am 1. April 2004 in Kraft.
 
 [^1]: SR 251
+[^2]: Die Berichtigung vom 18. Febr. 2021 betrifft nur den italienischen Text (AS 2021 100).
