@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/755"
 title: "Verordnung vom 28. November 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht)"
 short: "EDAV-Ht"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20180301/de/xml/fedlex-data-admin-ch-eli-cc-2014-755-20180301-de-xml-1.xml"
+version: "2021-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20210218/de/xml/fedlex-data-admin-ch-eli-cc-2014-755-20210218-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Ein-, Durch- und Ausfuhr von Heimtieren
 
 (EDAV-Ht)
 
-vom 28. November 2014 (Stand am 1. März 2018)
+vom 28. November 2014 (Stand am 18. Februar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -420,7 +420,7 @@ Es gilt Anhang I der Verordnung (EG) Nr. 576/2013[^23], der folgende Heimtiere v
 - 3. Frettchen;
 - 4. Hauskaninchen;
 - 5. Nagetiere;
-- 6. Vögel, ausgenommen Geflügel im Sinne der Richtlinie 2009/158/EG[^24];
+- 6. Vögel, ausgenommen Hühner, Truthühner, Perlhühner, Enten, Gänse, Wachteln, Tauben, Fasane, Rebhühner und Laufvögel (*Ratitae*);
 - 7. Reptilien;
 - 8. Amphibien;
 - 9. Zierfische und für Zierzwecke gehaltene Wassertiere;
@@ -434,9 +434,9 @@ Anhang 3
 
 # Einteilung der Staaten und Territorien
 
-Es gilt Anhang II der Durchführungsverordnung (EU) Nr. 577/2013[^25], der folgende Einteilung der Staaten und Territorien vorsieht:
+Es gilt die folgende Einteilung der Staaten und Territorien:
 
-a. die folgenden Staaten:
+a. EU-Mitgliedstaaten und weitere europäische Staaten und Territorien, <br>die einen von der EU anerkannten Heimtierpass verwenden:
 
 - 1.
   die EU-Mitgliedstaaten, einschliesslich:
@@ -444,16 +444,17 @@ a. die folgenden Staaten:
   - 1.2 Balearen, Kanarische Inseln, Ceuta und Melilla
   - 1.3 Färöer
   - 1.4 Französisch-Guayana, Guadeloupe, Martinique, Mayotte und Réunion
-  - 1.5 Gibraltar
-  - 1.6 Grönland, und
+  - 1.5 Grönland
 - 2.
-  die folgenden weiteren europäischen Staaten, die einen von der EU anerkannten Heimtierpass verwenden:
+  die folgenden weiteren europäischen Staaten und Territorien, die einen von der EU anerkannten Heimtierpass verwenden:
   - 2.1 Andorra
-  - 2.2 Island
-  - 2.3 Monaco
-  - 2.4 Norwegen
-  - 2.5 San Marino
-  - 2.6 Vatikanstadt
+  - 2.2 Gibraltar
+  - 2.3 Island
+  - 2.4 Monaco
+  - 2.5 Nordirland
+  - 2.6 Norwegen
+  - 2.7 San Marino
+  - 2.8 Vatikanstadt
 
 b. die folgenden Staaten und Territorien mit günstiger Seuchenlage bezüglich <br>Tollwut:
 
@@ -466,7 +467,7 @@ b. die folgenden Staaten und Territorien mit günstiger Seuchenlage bezüglich <
 - 7. Barbados
 - 8. Belarus
 - 9. Bermuda
-- 10. Bonaire
+- 10. Bonaire, St. Eustatius und Saba
 - 11. Bosnien und Herzegowina
 - 12. Britische Jungferninseln
 - 13. Chile
@@ -474,23 +475,23 @@ b. die folgenden Staaten und Territorien mit günstiger Seuchenlage bezüglich <
 - 15. Falklandinseln
 - 16. Fidschi
 - 17. Französisch-Polynesien
-- 18. Hongkong
-- 19. Jamaika
-- 20. Japan
-- 21. Kaimaninseln
-- 22. Kanada
-- 23. Malaysia
-- 24. Mauritius
-- 25. …
-- 26. Mazedonien
-- 27. Mexiko
-- 28. Montserrat
-- 29. Neukaledonien
-- 30. Neuseeland
-- 31. Russland
-- 32. Saba
-- 33. Singapur
-- 34. St. Eustatius
+- 18. Guernsey
+- 19. Hongkong
+- 20. Insel Man
+- 21. Jamaika
+- 22. Japan
+- 23. Jersey
+- 24. Kaimaninseln
+- 25. Kanada
+- 26. Malaysia
+- 27. Mauritius
+- 28. Mexiko
+- 29. Montserrat
+- 30. Neukaledonien
+- 31. Neuseeland
+- 32. Nordmazedonien
+- 33. Russland
+- 34. Singapur
 - 35. St. Helena
 - 36. St. Kitts und Nevis
 - 37. St. Lucia
@@ -502,7 +503,8 @@ b. die folgenden Staaten und Territorien mit günstiger Seuchenlage bezüglich <
 - 43. Vanuatu
 - 44. Vereinigte Arabische Emirate
 - 45. Vereinigte Staaten (einschliesslich Amerikanisch-Samoa, Amerikanische Jungferninseln, Guam, Nördliche Marianen und Puerto Rico)
-- 46. Wallis und Futuna
+- 46. Vereinigtes Königreich ohne Nordirland
+- 47. Wallis und Futuna
 
 c. die folgenden Staaten und Territorien, in denen urbane Tollwut nicht ausgeschlossen werden kann:
 
@@ -519,18 +521,18 @@ Anhang 4
 - 1.1
   Technische Anforderungen:
   - 1.1.1 passiver RFID-Chip;
-  - 1.1.2 HDX-Übertragung oder FDX-B-Übertragung nach der ISO-Norm 11784:1996/Amd 2:2010[^26];
-  - 1.1.3 ablesbar mit einem Lesegerät, das der ISO-Norm 11785:1996/Cor 1:2008[^27] entspricht.
+  - 1.1.2 HDX-Übertragung oder FDX-B-Übertragung nach der ISO-Norm 11784:1996/Amd 2:2010[^24];
+  - 1.1.3 ablesbar mit einem Lesegerät, das der ISO-Norm 11785:1996/Cor 1:2008[^25] entspricht.
 - 1.2 Ist ein Tier mit einem anderen Mikrochip versehen, so muss die Halterin, der Halter oder die ermächtigte Person bei jeder Kontrolle die für das Ablesen des Mikrochips erforderlichen Mittel zur Verfügung stellen.
 
 ## 2. Heimtierpass für Tiere aus Staaten nach Artikel 6 Absatz 1 Buchstabe a
 
-- 2.1 Für den Heimtierpass für Tiere aus Staaten nach Artikel 6 Absatz 1 Buchstabe a gelten die Anforderungen nach Anhang III der Durchführungsverordnung (EU) Nr. 577/2013[^28].
+- 2.1 Für den Heimtierpass für Tiere aus Staaten nach Artikel 6 Absatz 1 Buchstabe a gelten die Anforderungen nach Anhang III der Durchführungsverordnung (EU) Nr. 577/2013[^26].
 - 2.2 In Heimtierpässen aus Staaten, die nicht der EU angehören, müssen das Emblem der EU und Angaben, die auf diese hinweisen, durch die Angaben über das betreffende Land ersetzt sein.
 
 ## 3. Veterinärbescheinigung für Tiere aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstaben b und c
 
-Für die Veterinärbescheinigung für Tiere aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstaben b und c gelten die Anforderungen nach Anhang IV der Durchführungsverordnung (EU) Nr. 577/2013[^29].
+Für die Veterinärbescheinigung für Tiere aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstaben b und c gelten die Anforderungen nach Anhang IV der Durchführungsverordnung (EU) Nr. 577/2013[^27].
 
 ## 4. Tollwutimpfung
 
@@ -540,13 +542,13 @@ Für die Veterinärbescheinigung für Tiere aus Staaten und Territorien nach Art
   - 4.1.2 rekombinanter Wirkstoff, der das immunisierende Glykoprotein des Tollwutvirus in einem Lebendvirusvektor exprimiert.
 - 4.2
   Anforderungen an den Impfstoff bei Verabreichung:
-  - 4.2.1 in der Schweiz: Zulassung nach dem Heilmittelgesetz vom 15. Dezember 2000[^30];
+  - 4.2.1 in der Schweiz: Zulassung nach dem Heilmittelgesetz vom 15. Dezember 2000[^28];
   - 4.2.2 in einem EU-Mitgliedstaat: Genehmigung für das Inverkehrbringen nach den europäischen Vorschriften;
-  - 4.2.3 in einem Drittstaat: Einhaltung der Anforderungen nach den Kapiteln 1.1.8 und 2.1.13 des *Manuel des tests de diagnostic et des va**c**cins pour les animaux terrestres*[^31] der Weltorganisation für Tiergesundheit.
+  - 4.2.3 in einem Drittstaat: Einhaltung der Anforderungen nach den Kapiteln 1.1.8 und 2.1.13 des *Manuel des tests de diagnostic et des va**c**cins pour les animaux terrestres*[^29] der Weltorganisation für Tiergesundheit.
 
 ## 5. Erklärungen
 
-Für die Erklärungen nach den Artikeln 12 Absatz 3 Buchstabe a, 13 Absatz 4 Buchstabe a und 15 Absatz 4 Buchstabe a gelten die Anforderungen nach Anhang I der Durchführungsverordnung (EU) Nr. 577/2013[^32].
+Für die Erklärungen nach den Artikeln 12 Absatz 3 Buchstabe a, 13 Absatz 4 Buchstabe a und 15 Absatz 4 Buchstabe a gelten die Anforderungen nach Anhang I der Durchführungsverordnung (EU) Nr. 577/2013[^30].
 
 Anhang 5
 
@@ -554,7 +556,7 @@ Anhang 5
 
 # Massnahmen vor der Einfuhr von Vögeln in Bezug <br>auf die Veterinärbescheinigung
 
-Es gelten die Anforderungen nach den Anhängen II und III der Entscheidung 2007/25/EG[^33].
+Es gelten die Anforderungen nach den Anhängen II und III der Entscheidung 2007/<br>25/EG[^31].
 
 Anhang 6
 
@@ -564,13 +566,13 @@ Anhang 6
 
 I
 
-Die Verordnung vom 18. April 2007[^34] über die Einfuhr von Heimtieren wird aufgehoben.
+Die Verordnung vom 18. April 2007[^32] über die Einfuhr von Heimtieren wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^35]
+...[^33]
 
 [^1]: SR 916.40
 [^2]: SR 0.916.026.81
@@ -591,19 +593,17 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^17]: Fassung gemäss Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
 [^18]: SR 916.443.10
 [^19]: SR 916.472
-[^20]: SR 172.041.11. Ab dem 1. Jan. 2015: Gebührenverordnung Publikationen vom 19. Nov. 2014 (AS 2014 4329).
+[^20]: [AS 2005 5433. AS 2014 4329 Art. 8]. Siehe heute: die Gebührenverordnung Publikationen vom 19. Nov. 2014 (SR 172.041.11).
 [^21]: Fassung gemäss Ziff. II 1 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
 [^22]: Eingefügt durch Ziff. II 1 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
 [^23]: Verordnung (EU) Nr. 576/2013 des Europäischen Parlaments und des Rates vom 12. Juni 2013 über die Verbringung von Heimtieren zu anderen als Handelszwecken und zur Aufhebung der Verordnung (EG) Nr. 998/2003, Fassung gemäss ABl. L 178 vom 28.6.2013, S. 1.
-[^24]: Richtlinie 2009/158/EG des Rates vom 30. Nov. 2009 über die tierseuchenrechtlichen Bedingungen für den innergemeinschaftlichen Handel mit Geflügel und Bruteiern sowie für ihre Einfuhr aus Drittländern, ABl. L 343 vom 22.12.2009, S. 74; zuletzt geändert durch Durchführungsbeschluss 2011/879/EU, ABl. L 343 vom 23.12.2011, S. 105.
-[^25]: Durchführungsverordnung (EU) Nr. 577/2013 der Kommission vom 28. Juni 2013 zu den Muster-Identifizierungsdokumenten für die Verbringung von Hunden, Katzen und Frettchen zu anderen als Handelszwecken, zur Erstellung der Listen der Gebiete und Drittländer sowie zur Festlegung der Anforderungen an Format, Layout und Sprache der Erklärungen zur Bestätigung der Einhaltung bestimmter Bedingungen gemäss der Verordnung (EU) Nr. 576/2013 des Europäischen Parlaments und des Rates, ABl. L 178 vom 28.6.2013, S. 109; zuletzt geändert durch Durchführungsverordnung (EU) 2016/561, ABl. L 96 vom 12.4.2016, S. 26.
-[^26]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^27]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^28]: Siehe Fussnote zu Anhang 3.
-[^29]: Siehe Fussnote zu Anhang 3.
-[^30]: SR 812.21
-[^31]: Manuel des tests de diagnostic et des vaccins pour les animaux terrestres, Version 2011; www.oie.int > Français > Normes internationales > Manuel terrestre > Accès en ligne.
-[^32]: Siehe Fussnote zu Anhang 3.
-[^33]: Entscheidung 2007/25/EG der Kommission vom 22. Dez. 2006 hinsichtlich bestimmter Massnahmen zum Schutz gegen die hoch pathogene Aviäre Influenza und zur Regelung der Verbringung von Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Durchführungsbeschluss 2013/635/EU, ABl. L 293 vom 5.11.2013, S. 40.
-[^34]: [AS 2007 2769, 2008 4191, 2012 2865, 2013 2141 3111 Anhang Ziff. II 3, 2014 2243 Anhang Ziff. 4 4055]
-[^35]: Die Änderungen können unter AS 2014 4521 konsultiert werden.
+[^24]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^25]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^26]: Siehe Fussnote zu Anhang 3.
+[^27]: Siehe Fussnote zu Anhang 3.
+[^28]: SR 812.21
+[^29]: Manuel des tests de diagnostic et des vaccins pour les animaux terrestres, Version 2011; www.oie.int > Français > Normes internationales > Manuel terrestre > Accès en ligne.
+[^30]: Siehe Fussnote zu Anhang 3.
+[^31]: Entscheidung 2007/25/EG der Kommission vom 22. Dez. 2006 hinsichtlich bestimmter Massnahmen zum Schutz gegen die hoch pathogene Aviäre Influenza und zur Regelung der Verbringung von Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Durchführungsbeschluss (EU) 2020/2107, ABl. L 425 vom 16.12.2020, S 103.
+[^32]: [AS 2007 2769, 2008 4191, 2012 2865, 2013 2141 3111 Anhang Ziff. II 3, 2014 2243 Anhang Ziff. 4 4055]
+[^33]: Die Änderungen können unter AS 2014 4521 konsultiert werden.
