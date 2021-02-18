@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Convenzione del 18 marzo 1970 sull'assunzione all'estero delle prove in materia civile o commerciale"
 lang: "it"
-version: "2020-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20200518/it/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20200518-it-xml-1.xml"
+version: "2021-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20210219/it/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20210219-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994
 
 Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-(Stato 18 maggio 2020)
+(Stato 19 febbraio 2021)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -345,11 +345,12 @@ Fatto all’Aja, il 18 marzo 1970, in francese ed in inglese, i due testi facent
 
 (Seguono le firme)
 
-Campo d’applicazione il 18 maggio 2020
+Campo d’applicazione il 19 febbraio 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania* <sup>a</sup> | 16 luglio | 2010 A | 22 novembre | 2011 |
+| Andorra <sup>a</sup> | 26 aprile | 2017 A | 2 novembre | 2020 |
 | Argentina* <sup>a</sup> | 8 maggio | 1987 A | 13 gennaio | 1995 |
 | Armenia* <sup>a</sup> | 27 giugno | 2012 A | 19 maggio | 2015 |
 | Australia* <sup>a</sup> | 23 ottobre | 1992 A | 13 gennaio | 1995 |
@@ -377,11 +378,13 @@ Campo d’applicazione il 18 maggio 2020
 | Islanda* <sup>a</sup> | 10 novembre | 2008 A | 23 novembre | 2009 |
 | Israele* | 19 luglio | 1979 | 17 settembre | 1979 |
 | Italia* | 22 giugno | 1982 | 21 agosto | 1982 |
+| Kazakistan* <sup>a</sup> | 26 settembre | 2016 A | 2 novembre | 2020 |
 | Kuwait* | 8 maggio | 2002 A | 11 novembre | 2005 |
 | Lettonia* <sup>a</sup> | 28 marzo | 1995 A | 11 luglio | 1998 |
 | Liechtenstein* <sup>a</sup> | 12 novembre | 2008 A | 23 novembre | 2009 |
 | Lituania* <sup>a</sup> | 2 agosto | 2000 A | 12 marzo | 2002 |
 | Lussemburgo* | 26 luglio | 1977 | 24 settembre | 1977 |
+| Macedonia del Nord* <sup>a</sup> | 19 marzo | 2009 A | 2 novembre | 2020 |
 | Malta* <sup>a</sup> | 24 febbraio | 2011 A | 22 novembre | 2011 |
 | Marocco <sup>a</sup> | 24 marzo | 2011 A | 22 novembre | 2011 |
 | Messico* <sup>a</sup> | 27 luglio | 1989 A | 13 gennaio | 1995 |
@@ -399,7 +402,7 @@ Campo d’applicazione il 18 maggio 2020
 | Guernesey* | 19 novembre | 1985 A | 18 gennaio | 1986 |
 | Isola di Man* | 16 aprile | 1980 A | 15 giugno | 1980 |
 | Isole Caimane* | 16 settembre | 1980 A | 15 novembre | 1980 |
-| Isole Falkland e dipendenze <br> (Georgia del Sud e Isole Sand<br> wich del Sud)* | 26 novembre | 1979 A | 25 gennaio | 1980 |
+| Isole Falkland e dipendenze <br> Georgia del Sud e Isole Sand<br> wich del Sud)* | 26 novembre | 1979 A | 25 gennaio | 1980 |
 | Jersey* | 6 gennaio | 1987 A | 7 marzo | 1987 |
 | Romania* <sup>a</sup> | 21 agosto | 2003 A | 11 novembre | 2005 |
 | Russia* <sup>a</sup> | 1° maggio | 2001 A | 12 marzo | 2002 |
@@ -421,14 +424,11 @@ Campo d’applicazione il 18 maggio 2020
 | Ucraina* <sup>a</sup> | 1° febbraio | 2001 A | 12 marzo | 2002 |
 | Ungheria* <sup>a</sup> | 13 luglio | 2004 A | 11 novembre | 2005 |
 | Venezuela* <sup>a</sup> | 1° novembre | 1993 A | 11 luglio | 1998 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazione non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> L’adesione è sottoposta a una procedura d’accettazione. La data d’entrata in vigore è quella tra la Svizzera e questo Stato parte o questo territorio. |  |  |  |  |
-| <sup>b</sup> Fino al 30 giu. 1997, la Conv. era applicabile ad Hong Kong in base a une dichiarazione d’estensione territoriale della Gran Bretagna. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione sino-britannica del 19 dic. 1984, gli accordi che erano applicabili ad Hong Kong prima della sua retrocessione alle Repubblica Popolare Cinese restano applicabili alla RAS. |  |  |  |  |
-| <sup>c</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 16 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet della Conferenza dell’Aja: www.hcch.net > Français > Instruments > Conventions, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> L’adesione è sottoposta a una procedura d’accettazione. La data d’entrata in vigore è quella tra la Svizzera e questo Stato parte o questo territorio.<sup>b</sup> Fino al 30 giu. 1997, la Conv. era applicabile ad Hong Kong in base a une dichiarazione d’estensione territoriale della Gran Bretagna. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione sino-britannica del 19 dic. 1984, gli accordi che erano applicabili ad Hong Kong prima della sua retrocessione alle Repubblica Popolare Cinese restano applicabili alla RAS.<sup>c</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 16 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
 
 Riserve e dichiarazioni
 
-**Svizzera**
+# Svizzera
 
 1. Ad art. 1
 
@@ -459,11 +459,11 @@ Conformemente all’articolo 23, la Svizzera dichiara che le rogatorie aventi pe
 - c) si esige da una persona che presenti anche altri documenti diversi da quelli designati nella domanda di assistenza giudiziaria e che si trovano verosimilmente in suo possesso, in sua custodia o in suo potere di disporne; o
 - d) rischiano di essere compromessi interessi degni di protezione delle persone coinvolte.
 
-**Lista delle autorità svizzere**
+# Lista delle autorità svizzere[^5]
 
 a) Autorità centrali cantonali
 
-Una lista aggiornata delle autorità centrali cantonali con gli indirizzi completi può essere consultata all’indirizzo seguente: www.rhf.admin.ch/rhf/it/home/zivil/behoerden/zentral.html
+Una lista aggiornata delle autorità centrali cantonali con gli indirizzi completi può essere consultata all’indirizzo seguente: https://www.rhf.admin.ch > Diritto civile > autorità > Lista delle autorità centrali cantonali
 
 Per determinare l’autorità svizzera competente per luogo si può consultare la banca dati delle località e dei tribunali svizzeri all’indirizzo seguente:
 
@@ -477,3 +477,4 @@ Dipartimento federale di giustizia e polizia, DFGP, Ufficio federale di giustizi
 [^2]: [CS 12 257. RU 2009 7101]
 [^3]: RS 0.274.12
 [^4]: RS 0.193.501
+[^5]: La lista è stata adeguata in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).

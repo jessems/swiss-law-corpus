@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Übereinkommen vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil- oder Handelssachen"
 lang: "de"
-version: "2020-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20200518/de/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20200518-de-xml-1.xml"
+version: "2021-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20210219/de/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20210219-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1994**2824, **1995**1085; BBl **1993**III 1261
 
 Abgeschlossen in Den Haag am 18. März 1970 <br>Von der Bundesversammlung genehmigt am 9. Juni 1994[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 2. November 1994 <br>Inkrafttreten für die Schweiz am 1. Januar 1995
 
-(Stand am 18. Mai 2020)
+(Stand am 19. Februar 2021)
 
 Die Unterzeichnerstaaten dieses Übereinkommens
 
@@ -339,11 +339,12 @@ Geschehen in Den Haag am 18. März 1970 in englischer und französischer Sprache
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 18. Mai 2020
+Geltungsbereich am 19. Februar 2021
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien* <sup>a</sup> | 16. Juli | 2010 B | 22. November | 2011 |
+| Andorra <sup>a</sup> | 26. April | 2017 B | 2. November | 2020 |
 | Argentinien* <sup>a</sup> | 8. Mai | 1987 B | 13. Januar | 1995 |
 | Armenien* <sup>a</sup> | 27. Juni | 2012 B | 19. Mai | 2015 |
 | Australien* <sup>a</sup> | 23. Oktober | 1992 B | 13. Januar | 1995 |
@@ -355,7 +356,7 @@ Geltungsbereich am 18. Mai 2020
 | China* <sup>a</sup> | 8. Dezember | 1997 B | 12. März | 2002 |
 | Hongkong* <sup>b</sup> | 16. Juni | 1997 | 1. Juli | 1997 |
 | Macau* <sup>c</sup> | 16. Dezember | 1999 | 20. Dezember | 1999 |
-| Costa Rica <sup>a</sup> | 16. März | 2016 B | 31. Januar | 2017 |
+| Costa Rica<sup>a</sup> | 16. März | 2016 B | 31. Januar | 2017 |
 | Dänemark* | 20. Juni | 1972 | 7. Oktober | 1972 |
 | Deutschland* | 27. April | 1979 | 26. Juni | 1979 |
 | Estland* <sup>a</sup> | 2. Februar | 1996 B | 11. Juli | 1998 |
@@ -366,6 +367,7 @@ Geltungsbereich am 18. Mai 2020
 | Island* <sup>a</sup> | 10. November | 2008 B | 23. November | 2009 |
 | Israel* | 19. Juli | 1979 | 17. September | 1979 |
 | Italien* | 22. Juni | 1982 | 21. August | 1982 |
+| Kasachstan* <sup>a</sup> | 26. September | 2016 B | 2. November | 2020 |
 | Kolumbien <sup>a</sup> | 13. Januar | 2012 B | 19. Mai | 2015 |
 | Korea (Süd-)* <sup>a</sup> | 14. Dezember | 2009 B | 22. November | 2011 |
 | Kroatien* <sup>a</sup> | 1. Oktober | 2009 B | 22. November | 2011 |
@@ -374,18 +376,19 @@ Geltungsbereich am 18. Mai 2020
 | Liechtenstein* <sup>a</sup> | 12. November | 2008 B | 23. November | 2009 |
 | Litauen* <sup>a</sup> | 2. August | 2000 B | 12. März | 2002 |
 | Luxemburg* | 26. Juli | 1977 | 24. September | 1977 |
-| Malta* <sup>a</sup> | 24. Februar | 2011 B | 22. November | 2011 |
+| Malta* a | 24. Februar | 2011 B | 22. November | 2011 |
 | Marokko <sup>a</sup> | 24. März | 2011 B | 22. November | 2011 |
 | Mexiko* <sup>a</sup> | 27. Juli | 1989 B | 13. Januar | 1995 |
 | Monaco* <sup>a</sup> | 17. Januar | 1986 B | 13. Januar | 1995 |
 | Montenegro* <sup>a</sup> | 16. Januar | 2012 B | 19. Mai | 2015 |
 | Niederlande* | 8. April | 1981 | 7. Juni | 1981 |
 | Aruba* | 28. Mai | 1986 | 27. Juli | 1986 |
+| Nordmazedonien* <sup>a</sup> | 19. März | 2009 B | 2. November | 2020 |
 | Norwegen* | 3. August | 1972 | 7. Oktober | 1972 |
 | Polen* <sup>a</sup> | 13. Februar | 1996 B | 11. Juli | 1998 |
 | Portugal* | 12. März | 1975 | 11. Mai | 1975 |
 | Rumänien* <sup>a</sup> | 21. August | 2003 B | 11. November | 2005 |
-| Russland* <sup>a</sup> | 1. Mai | 2001 B | 12. März | 2002 |
+| Russland*<sup>a</sup> | 1. Mai | 2001 B | 12. März | 2002 |
 | Schweden* | 2. Mai | 1975 | 1. Juli | 1975 |
 | Schweiz* | 2. November | 1994 | 1. Januar | 1995 |
 | Serbien* <sup>a</sup> | 2. Juli | 2010 B | 22. November | 2011 |
@@ -408,14 +411,14 @@ Geltungsbereich am 18. Mai 2020
 | Vereinigtes Königreich* | 16. Juli | 1976 | 14. September | 1976 |
 | Akrotiri und Dhekelia* | 25. Juni | 1979 B | 24. August | 1979 |
 | Anguilla* | 3. Juli | 1986 B | 1. September | 1986 |
-| Falkland-Inseln und abhängige Gebiete (Südgeorgien und <br> Südliche Sandwich-Inseln)* | 26. November | 1979 B | 25. Januar | 1980 |
+| Falkland-Inseln und abhängige<br> Gebiete (Südgeorgien und <br> Südliche Sandwich-Inseln)* | 26. November | 1979 B | 25. Januar | 1980 |
 | Gibraltar* | 21. November | 1978 B | 20. Januar | 1979 |
 | Guernsey* | 19. November | 1985 B | 18. Januar | 1986 |
 | Insel Man* | 16. April | 1980 B | 15. Juni | 1980 |
 | Jersey* | 6. Januar | 1987 B | 7. März | 1987 |
 | Kaimaninseln* | 16. September | 1980 B | 15. November | 1980 |
 | Zypern* <sup>a</sup> | 13. Januar | 1983 B | 13. Januar | 1995 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite <br>der Haager Konferenz: www.hcch.net/ > Français > Instruments > Conventions eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Der Beitritt unterliegt dem Annahmeverfahren. Das Datum des Inkrafttretens ist jenes zwischen der Schweiz und diesem Vertragsstaat, bzw. Hoheitsgebiet.<sup>b</sup> Bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreiches in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet Hong Kong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesisch-britischen Erklärung vom 19. Dez. 1984 bleiben diejenigen Abkommen, welche vor der Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren, auch in der SAR anwendbar.<sup>c</sup> Auf Grund einer Erklärung der Volksrepublik China vom 16. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz: www.hcch.net > Français > Instruments > Conventions eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Der Beitritt unterliegt dem Annahmeverfahren. Das Datum des Inkrafttretens ist jenes zwischen der Schweiz und diesem Vertragsstaat, bzw. Hoheitsgebiet.<sup>b</sup> Bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreiches in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet Hong Kong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesisch-britischen Erklärung vom 19. Dez. 1984 bleiben diejenigen Abkommen, welche vor der Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren, auch in der SAR anwendbar.<sup>c</sup> Auf Grund einer Erklärung der Volksrepublik China vom 16. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
@@ -450,11 +453,11 @@ Gemäss Artikel 23 erklärt die Schweiz, dass Rechtshilfeersuchen, die ein «pre
 - c) von einer Person verlangt wird, sie solle auch andere als die im Rechtshilfebegehren spezifizierten Urkunden vorlegen, die sich vermutlich in ihrem Besitz, ihrem Gewahrsam oder ihrer Verfügungsgewalt befinden; oder
 - d) schutzwürdige Interessen der Betroffenen gefährdet sind.
 
-Liste der schweizerischen Behörden
+Liste der schweizerischen Behörden[^5]
 
 a) kantonale Zentralbehörden
 
-Eine aktualisierte Liste der kantonalen Zentralbehörden mit den vollständigen Adressen ist im Internet an folgender Adresse abrufbar: <br>www.rhf.admin.ch/rhf/de/home/zivil/behoerden/zentral.html
+Eine aktualisierte Liste der kantonalen Zentralbehörden mit den vollständigen Adressen ist im Internet an folgender Adresse abrufbar: <br>https://www.rhf.admin.ch > Zivilrecht > Behörden > Liste der kantonalen Zentralbehörden
 
 Die örtlich zuständige schweizerische Behörde kann im Internet auf der Orts- und Gerichtsdatenbank Schweiz ermittelt werden: www.elorge.admin.ch
 
@@ -466,3 +469,4 @@ Eidgenössisches Justiz- und Polizeidepartement, EJPD, Bundesamt für Justiz, 30
 [^2]: [BS 12 277. AS 2009 7101]
 [^3]: SR 0.274.12
 [^4]: SR 0.193.501
+[^5]: Die Liste wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
