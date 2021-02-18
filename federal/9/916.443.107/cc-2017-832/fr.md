@@ -4,16 +4,16 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2021-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20210212/fr/xml/fedlex-data-admin-ch-eli-cc-2017-832-20210212-fr-xml-1.xml"
+version: "2021-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20210219/fr/xml/fedlex-data-admin-ch-eli-cc-2017-832-20210219-fr-xml-1.xml"
 format: "akn"
 ---
 
 916.443.107
 
-Ordonnance de l’OSAV<br>instituant des mesures contre la propagation de la peste porcine africaine par les échanges d’importation, de transit et d’exportation avec les États membres de l’Union européenne, l’Islande et la Norvège**[^1]**
+Ordonnance de l’OSAV<br>instituant des mesures contre la propagation de la peste porcine africaine par les échanges d’importation, de transit et d’exportation avec les États membres de l’Union européenne, l’Islande et la Norvège[^1]
 
-du 18 décembre 2017 (Etat le 12 février 2021)
+du 18 décembre 2017 (Etat le 19 février 2021)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -97,7 +97,7 @@ Les États membres de l’UE et les zones considérés à risque élevé par rap
 
 | Acte de l’UE | Titre et date de publication de l’acte et dates de publication des actes modificateurs |
 |---|---|
-| Décision d’exécution 2014/709/UE | Décision d’exécution 2014/709/UE de la Commission du 9 octobre 2014 concernant des mesures zoosanitaires de lutte contre la peste porcine africaine dans certains États membres et abrogeant la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014, p. 63; modifiée en dernier lieu par la décision d’exécution (UE) 2021/123, JO L 38 du 3.2.2021, p. 63 |
+| Décision d’exécution 2014/709/UE | Décision d’exécution 2014/709/UE de la Commission du 9 octobre 2014 concernant des mesures zoosanitaires de lutte contre la peste porcine africaine dans certains États membres et abrogeant la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014, p. 63; modifiée en dernier lieu par la décision d’exécution (UE) 2021/175, JO L 52 du 15.2.2021, p. 1 |
 
 L’annexe de la décision d’exécution précitée classe certaines zones des États membres concernés dans les quatre parties ci-après en fonction du risque d’introduction du virus de la peste porcine africaine:
 
@@ -184,8 +184,8 @@ Aucune zone de protection et de surveillance selon la directive 2002/60/CE<sup>[
 [^6]: RS 817.190
 [^7]: Introduit par le ch. I de l’O de l’OSAV du 13 juin 2018, en vigueur depuis le 15 juin 2018 (RO 2018 2327).
 [^8]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 17 oct. 2018, en vigueur depuis le 19 oct. 2018 (RO 2018 3455).
-[^9]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 10 fév. 2021, en vigueur depuis le 12 fév. 2021 (RO 2021 81).
-[^10]: Décision d’exécution 2014/709/UE de la Commission du 9 octobre 2014 concernant des mesures zoosanitaires de lutte contre la peste porcine africaine dans certains États membres et abrogeant la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014, p. 63; modifiée en dernier lieu par la décision d’exécution (UE) 2021/123, JO L 38 du 3.2.2021, p. 63.
+[^9]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 17 fév. 2021, en vigueur depuis le 19 fév. 2021 (RO 2021 98).
+[^10]: Décision d’exécution 2014/709/UE de la Commission du 9 octobre 2014 concernant des mesures zoosanitaires de lutte contre la peste porcine africaine dans certains États membres et abrogeant la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014, p. 63; modifiée en dernier lieu par la décision d’exécution (UE) 2021/175, JO L 52 du 15.2.2021, p. 1
 [^11]: Directive 2002/60/CE du Conseil du 27 juin 2002 établissant des dispositions spécifiques pour la lutte contre la peste porcine africaine et modifiant la directive 92/119/CEE, en ce qui concerne la maladie de Teschen et la peste porcine africaine, JO L 192 du 20.7.2002, p. 27; modifiée en dernier lieu par la directive 2008/73/CE, JO L 219 du 14.8.2008, p. 40.
 [^12]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 5 nov. 2018, en vigueur depuis le 7 nov. 2018 (RO 2018 3901).
 [^13]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 17 oct. 2018, en vigueur depuis le 19 oct. 2018 (RO 2018 3455).
