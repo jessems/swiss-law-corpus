@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Convention du 18 mars 1970 sur l'obtention des preuves à l'étranger en matière civile ou commerciale"
 lang: "fr"
-version: "2020-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20200518/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20200518-fr-xml-1.xml"
+version: "2021-02-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20210219/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20210219-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur l’obtention des preuves à l’étranger <br>en matière civ
 
 Conclue à La Haye le 18 mars 1970<br>Approuvée par l’Assemblée fédérale le 9 juin 1994[^1]<br>Instrument de ratification déposé par la Suisse le 2 novembre 1994<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1995
 
-(Etat le 18 mai 2020)
+(État le 19 février 2021)
 
 Les États signataires de la présente Convention,
 
@@ -110,7 +110,7 @@ En exécutant la commission rogatoire, l’autorité requise applique les moyens
 
 La commission rogatoire n’est pas exécutée pour autant que la personne qu’elle vise invoque une dispense ou une interdiction de déposer, établies:
 
-- a. soit par la loi de l’État requis; ou
+- a. soit par la loi de l’État requis, ou
 - b. soit par la loi de l’État requérant et spécifiées dans la commission rogatoire ou, le cas échéant, attestées par l’autorité requérante à la demande de l’autorité requise.
 
 En outre, tout État contractant peut déclarer qu’il reconnaît de telles dispenses et interdictions établies par la loi d’autres États que l’État requérant et l’État requis, dans la mesure spécifiée dans cette déclaration.
@@ -159,7 +159,7 @@ Tout État contractant peut déclarer que les actes d’instruction prévus ci-d
 
 En matière civile ou commerciale, toute personne régulièrement désignée à cet effet comme commissaire peut procéder, sans contrainte, sur le territoire d’un État contractant à tout acte d’instruction concernant une procédure engagée devant un tribunal d’un autre État contractant:
 
-- a. si une autorité compétente désignée par l’État de l’exécution a donné son autorisation, soit d’une manière générale, soit pour chaque cas particulier; et
+- a. si une autorité compétente désignée par l’État de l’exécution a donné son autorisation, soit d’une manière générale, soit pour chaque cas particulier, et
 - b. si elle respecte les conditions que l’autorité compétente a fixées dans l’autorisation.
 
 Tout État contractant peut déclarer que les actes d’instruction prévus ci-dessus peuvent être accomplis sans son autorisation préalable.
@@ -339,13 +339,14 @@ Fait à La Haye, le 18 mars 1970, en français et en anglais, les deux textes fa
 
 (Suivent les signatures)
 
-Champ d’application le 18 mai 2020
+Champ d’application le 19 février 2021
 
 | États parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud* <sup>a</sup> | 8 juillet | 1997 A | 11 juillet | 1998 |
 | Albanie* <sup>a</sup> | 16 juillet | 2010 A | 22 novembre | 2011 |
 | Allemagne* | 27 avril | 1979 | 26 juin | 1979 |
+| Andorre <sup>a</sup> | 26 avril | 2017 A | 2 novembre | 2020 |
 | Argentine* <sup>a</sup> | 8 mai | 1987 A | 13 janvier | 1995 |
 | Arménie* <sup>a</sup> | 27 juin | 2012 A | 19 mai | 2015 |
 | Australie* <sup>a</sup> | 23 octobre | 1992 A | 13 janvier | 1995 |
@@ -359,7 +360,7 @@ Champ d’application le 18 mai 2020
 | Macao* <sup>c</sup> | 16 décembre | 1999 | 20 décembre | 1999 |
 | Chypre* <sup>a</sup> | 13 janvier | 1983 A | 13 janvier | 1995 |
 | Colombie<sup>a</sup> | 13 janvier | 2012 A | 19 mai | 2015 |
-| Costa Rica <sup>a</sup> | 16 mars | 2016 A | 31 janvier | 2017 |
+| Costa Rica<sup>a</sup> | 16 mars | 2016 A | 31 janvier | 2017 |
 | Croatie* <sup>a</sup> | 1<sup>er</sup> octobre | 2009 A | 22 novembre | 2011 |
 | Corée (Sud)* <sup>a</sup> | 14 décembre | 2009 A | 22 novembre | 2011 |
 | Danemark* | 20 juin | 1972 | 7 octobre | 1972 |
@@ -377,13 +378,15 @@ Champ d’application le 18 mai 2020
 | Islande* <sup>a</sup> | 10 novembre | 2008 A | 23 novembre | 2009 |
 | Israël* | 19 juillet | 1979 | 17 septembre | 1979 |
 | Italie* | 22 juin | 1982 | 21 août | 1982 |
+| Kazakhstan* <sup>a</sup> | 26 septembre | 2016 A | 2 novembre | 2020 |
 | Koweït <sup>a</sup> | 8 mai | 2002 A | 11 novembre | 2005 |
 | Lettonie* <sup>a</sup> | 28 mars | 1995 A | 11 juillet | 1998 |
 | Liechtenstein* <sup>a</sup> | 12 novembre | 2008 A | 23 novembre | 2009 |
 | Lituanie* <sup>a</sup> | 2 août | 2000 A | 12 mars | 2002 |
 | Luxembourg* | 26 juillet | 1977 | 24 septembre | 1977 |
-| Malte<sup>*</sup> <sup>a</sup> | 24 février | 2011 A | 22 novembre | 2011 |
-| Maroc<sup>a</sup> | 24 mars | 2011 A | 22 novembre | 2011 |
+| Macédoine du Nord* <sup>a</sup> | 19 mars | 2009 A | 2 novembre | 2020 |
+| Malte*<sup>a</sup> | 24 février | 2011 A | 22 novembre | 2011 |
+| Maroc <sup>a</sup> | 24 mars | 2011 A | 22 novembre | 2011 |
 | Mexique* <sup>a</sup> | 27 juillet | 1989 A | 13 janvier | 1995 |
 | Monaco* <sup>a</sup> | 17 janvier | 1986 A | 13 janvier | 1995 |
 | Monténégro<sup>* a</sup> | 16 janvier | 2012 A | 19 mai | 2015 |
@@ -403,7 +406,7 @@ Champ d’application le 18 mai 2020
 | Îles Cayman* | 16 septembre | 1980 A | 15 novembre | 1980 |
 | Îles Falkland et dépendances<br> (Géorgie du Sud et îles <br> Sandwich du Sud)* | 26 novembre | 1979 A | 25 janvier | 1980 |
 | Jersey* | 6 janvier | 1987 A | 7 mars | 1987 |
-| Russie<sup>*</sup> <sup>a</sup> | 1<sup>er</sup> mai | 2001 A | 12 mars | 2002 |
+| Russie*<sup>a</sup> | 1<sup>er</sup> mai | 2001 A | 12 mars | 2002 |
 | Serbie* <sup>a</sup> | 2 juillet | 2010 A | 22 novembre | 2011 |
 | Seychelles* <sup>a</sup> | 7 janvier | 2004 A | 11 novembre | 2005 |
 | Singapour* <sup>a</sup> | 27 octobre | 1978 A | 13 janvier | 1995 |
@@ -415,10 +418,7 @@ Champ d’application le 18 mai 2020
 | Turquie* | 13 août | 2004 | 12 octobre | 2004 |
 | Ukraine* <sup>a</sup> | 1<sup>er</sup> février | 2001 A | 12 mars | 2002 |
 | Venezuela* <sup>a</sup> | 1<sup>er</sup> novembre | 1993 A | 11 juillet | 1998 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye: www.hcch.net/ > Français > Instruments > Conventions, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>L’adhésion est soumise à une procédure d’acceptation. La date d’entrée en vigueur est celle entre la Suisse et cet État partie ou ce territoire. |  |  |  |  |
-| <sup>b</sup>Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une <br>déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997,<br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britannique due 19 déc. 1984,<br>les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS. |  |  |  |  |
-| <sup>c</sup>Suite à une déclaration de la République populaire de Chine du 16 déc. 1999,<br>la convention est applicable à la Région administrative spéciale de Macao à partir du<br>20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye: www.hcch.net > Français > Instruments > Conventions, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’adhésion est soumise à une procédure d’acceptation. La date d’entrée en vigueur est celle entre la Suisse et cet État partie ou ce territoire.<sup>b</sup> Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une <br>déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997,<br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britannique due 19 déc. 1984,<br>les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS.<sup>c</sup> Suite à une déclaration de la République populaire de Chine du 16 déc. 1999,<br>la convention est applicable à la Région administrative spéciale de Macao à partir du<br>20 déc. 1999. |  |  |  |  |
 
 Réserves et déclarations
 
@@ -453,11 +453,11 @@ Conformément à l’art. 23, la Suisse déclare que les commissions rogatoires 
 - c) il est exigé d’une personne qu’elle présente aussi d’autres pièces que celles désignées dans la demande d’entraide judiciaire et qui se trouvent vraisemblablement en sa possession, sa détention ou son pouvoir de disposition; ou
 - d) des intérêts dignes de protection des personnes visées risquent d’être compromis.
 
-**Liste des autorités suisses**
+# Liste des autorités suisses[^5]
 
 a) Autorités centrales cantonales
 
-Une liste mise à jour des autorités centrales cantonales avec leurs coordonnées peut être consultée en ligne à l’adresse suivante: www.rhf.admin.ch/rhf/fr/home/zivil/behoerden/zentral.html
+Une liste mise à jour des autorités centrales cantonales avec leurs coordonnées peut être consultée en ligne à l’adresse suivante: https://www.rhf.admin.ch > Droit civil > autorités > Liste des autorités centrales cantonales
 
 Pour déterminer l’autorité centrale compétente à raison du lieu, on peut consulter en ligne la banque de données des localités et tribunaux suisses à l’adresse suivante: www.elorge.admin.ch
 
@@ -469,3 +469,4 @@ Département fédéral de Justice et Police, DFJP, Office fédéral de la justic
 [^2]: [RS 12 249. RO 2009 7101]
 [^3]: RS 0.274.12
 [^4]: RS 0.193.501
+[^5]: Cette liste a été adaptée en application de l’art. 12, al. 2, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
