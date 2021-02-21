@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2021-01-19"
-source: "https://www.lexfind.ch/tolv/194443/fr"
+version: "2021-02-22"
+source: "https://www.lexfind.ch/tolv/199381/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Ordonnance relative aux mesures cantonales pour freiner la
 propagation du coronavirus
-du 10.11.2020 (version entrée en vigueur le 19.01.2021)
+du 10.11.2020 (version entrée en vigueur le 22.02.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
@@ -163,11 +163,9 @@ Le port d'un masque facial est obligatoire pour tous les étudiants et étudiant
 tout le périmètre de l'établissement de formation, y compris pendant les
 pauses, ainsi que lors des déplacements entre l'arrêt de transport public et
 l'établissement de formation lorsque la distance interpersonnelle ne peut pas
-être respectée.
-2
-L'ensemble du personnel (enseignant, pédago-thérapeutique, administratif,
-technique et d'intendance) ou toute autre personne intervenant ponctuellement dans l'établissement de formation doit porter un masque facial et respecter les règles en matière de distance interpersonnelle dans la mesure du
-possible, sur tout le périmètre de l'établissement de formation, y compris pendant les pauses.
+être respectée. La Direction de l'instruction publique, de la culture et du sport
+peut décider du port obligatoire d'un masque facial pour les élèves de l'école
+primaire si la situation sanitaire le justifie.
 
 4
 
@@ -175,6 +173,10 @@ possible, sur tout le périmètre de l'établissement de formation, y compris pe
 
 COVID-19, mesures cantonales – O
 
+L'ensemble du personnel (enseignant, pédago-thérapeutique, administratif,
+technique et d'intendance) ou toute autre personne intervenant ponctuellement dans l'établissement de formation doit porter un masque facial et respecter les règles en matière de distance interpersonnelle dans la mesure du
+possible, sur tout le périmètre de l'établissement de formation, y compris pendant les pauses.
+3
 Les mesures de protection spécifiques de chaque degré voire filière d'enseignement sont fixées par des concepts de protection élaborés et adoptés par la
 Direction compétente, après consultation du bureau de l'Organe cantonal de
 conduite (OCC). Les procédures à suivre en cas de suspicion ou de constatation de cas de maladie figurent également dans ces concepts.
@@ -182,7 +184,7 @@ conduite (OCC). Les procédures à suivre en cas de suspicion ou de constatation
 Les voyages à l'étranger, autres que les voyages individuels d'échange, sont
 interdits jusqu'à la fin de l'année scolaire 2020/21. Les stages professionnels
 individuels à l'étranger peuvent être maintenus.
-3
+2
 
 Art. 7
 
@@ -196,7 +198,8 @@ Sur la proposition des autorités sanitaires, les Directions compétentes
 peuvent organiser l'enseignement sous une autre forme, notamment en divisant les classes ou en dispensant l'enseignement partiellement ou totalement à
 distance.
 3
-Les camps scolaires et voyages d'étude, ainsi que d'autres activités similaires comprenant une nuitée, sont interdits jusqu'au 31 mars 2021.
+Les camps scolaires et voyages d'études, ainsi que d'autres activités similaires comprenant une nuitée, sont interdits jusqu'au terme de l'année scolaire
+2020/21.
 4
 Les mesures de protection applicables à l'enseignement de l'éducation physique et du sport sont publiées sur le site Internet du Service du sport.
 5
@@ -209,11 +212,6 @@ Enseignement – Tertiaire
 1
 L'enseignement de niveau tertiaire s'effectue conformément aux modalités
 fixées à l'article 6d de l'ordonnance fédérale COVID-19 situation particulière.
-Art. 9
-Enseignement – Au sein du Conservatoire
-1
-Le port du masque facial est obligatoire pour l'ensemble du personnel (enseignant, administratif, technique et d'intendance) et les élèves dès 12 ans sur
-tout le périmètre du Conservatoire, sauf cas particuliers.
 
 5
 
@@ -221,6 +219,11 @@ tout le périmètre du Conservatoire, sauf cas particuliers.
 
 COVID-19, mesures cantonales – O
 
+Art. 9
+Enseignement – Au sein du Conservatoire
+1
+Le port du masque facial est obligatoire pour l'ensemble du personnel (enseignant, administratif, technique et d'intendance) et les élèves dès 12 ans sur
+tout le périmètre du Conservatoire, sauf cas particuliers.
 Art. 10
 
 Enseignement – Fourniture et prise en charge des masques faciaux
@@ -253,11 +256,6 @@ au maximum et moyennant le port du masque facial et le respect de la distance in
 Les leçons particulières et individuelles demeurent autorisées.
 4
 Des dérogations peuvent être octroyées en application de l'article 7 de l'ordonnance fédérale COVID-19 situation particulière.
-Art. 12
-Mesures relatives aux activités sportives et de danse
-1
-Les personnes de moins de 16 ans peuvent pratiquer la danse et tous les
-types d'activités sportives, sans aucune restriction et sans port du masque facial.
 
 6
 
@@ -265,6 +263,12 @@ types d'activités sportives, sans aucune restriction et sans port du masque fac
 
 COVID-19, mesures cantonales – O
 
+Art. 12
+Mesures relatives aux activités sportives et de danse
+1
+Les personnes de moins de 16 ans peuvent pratiquer la danse et tous les
+types d'activités sportives, sans aucune restriction et sans port du masque facial.
+2
 Pour les personnes de plus de 16 ans, les activités sportives et de danse im pliquant un contact physique (p. ex. football, hockey, basketball, sports de
 combat, danse sportive) sont interdites. Pour ces disciplines, les entraînements individuels sans contact physique sont autorisés et les exercices techniques en groupe sans contact physique sont autorisés en extérieur seulement.
 3
@@ -287,8 +291,6 @@ règles relatives aux sports de contact. Un plan de protection est obligatoire.
 Les leçons particulières et individuelles en extérieur demeurent autorisées.
 8
 …
-2
-
 Art. 13
 
 Mesures relatives aux activités dans le domaine de la culture
@@ -296,12 +298,6 @@ Mesures relatives aux activités dans le domaine de la culture
 1
 Les personnes de moins de 16 ans peuvent pratiquer toutes les activités
 culturelles, sauf le chant, sans aucune restriction et sans port du masque facial.
-2
-Dans le domaine de la culture, les activités suivantes, y compris l'utilisation
-des installations et établissements nécessaires à cette fin, sont autorisées:
-a) dans le domaine non professionnel:
-1.
-les répétitions effectuées à titre individuel après 16 ans;
 
 7
 
@@ -309,8 +305,12 @@ les répétitions effectuées à titre individuel après 16 ans;
 
 COVID-19, mesures cantonales – O
 
+Dans le domaine de la culture, les activités suivantes, y compris l'utilisation
+des installations et établissements nécessaires à cette fin, sont autorisées:
+a) dans le domaine non professionnel:
+1.
+les répétitions effectuées à titre individuel après 16 ans;
 2.
-
 les répétitions en groupe d'au maximum 5 personnes de plus de 16
 ans si les personnes concernées portent un masque facial et respectent la distance interpersonnelle; elles peuvent renoncer au
 masque facial dans de grands locaux, à condition que des règles
@@ -326,6 +326,8 @@ mesures de protection spécifiques sont mises en place.
 Les leçons particulières et individuelles demeurent autorisées.
 5
 La pratique du chant dans les classes primaires de 1H à 8H est autorisée.
+2
+
 Art. 13a Dérogations
 1
 Les allégements visés par l'article 7 de l'ordonnance fédérale COVID-19 situation particulière sont décidés par la Direction de la sécurité et de la justice,
@@ -666,6 +668,8 @@ Elément touché
 19.01.2021
 19.01.2021
 19.01.2021
+08.02.2021
+08.02.2021
 
 Art. 2a
 Art. 3a al. 1
@@ -711,6 +715,8 @@ Art. 3c
 Art. 12 al. 1
 Art. 13 al. 1
 Art. 14 al. 1
+Art. 6 al. 1
+Art. 7 al. 3
 
 Type de
 modification
@@ -755,6 +761,8 @@ introduit
 modifié
 abrogé
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -807,6 +815,8 @@ vigueur
 19.01.2021
 19.01.2021
 19.01.2021
+22.02.2021
+22.02.2021
 
 Source (ROF depuis 2002)
 2020_186
@@ -853,6 +863,8 @@ Source (ROF depuis 2002)
 2021_006
 2021_006
 2021_006
+2021_014
+2021_014
 
 821.40.73
 
@@ -1133,6 +1145,8 @@ Art. 3b al. 4
 Art. 3c
 Art. 4 al. 1
 Art. 4 al. 1
+Art. 6 al. 1
+Art. 7 al. 3
 Art. 11 al. 1
 Art. 12 al. 1
 Art. 12 al. 1
@@ -1187,6 +1201,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -1226,6 +1242,8 @@ Adoption
 19.01.2021
 24.11.2020
 04.12.2020
+08.02.2021
+08.02.2021
 06.01.2021
 14.12.2020
 19.01.2021
@@ -1275,6 +1293,8 @@ vigueur
 19.01.2021
 01.12.2020
 10.12.2020
+22.02.2021
+22.02.2021
 09.01.2021
 18.12.2020
 19.01.2021
@@ -1321,6 +1341,8 @@ Source (ROF depuis 2002)
 2021_006
 2020_160
 2020_173
+2021_014
+2021_014
 2021_001
 2020_180
 2021_006

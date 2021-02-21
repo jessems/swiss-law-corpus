@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2021-01-19"
-source: "https://www.lexfind.ch/tolv/194443/de"
+version: "2021-02-22"
+source: "https://www.lexfind.ch/tolv/199381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Verordnung über kantonale Massnahmen zur Eindämmung
 der Ausbreitung des Coronavirus
-vom 10.11.2020 (Fassung in Kraft getreten am 19.01.2021)
+vom 10.11.2020 (Fassung in Kraft getreten am 22.02.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz; EpG);
@@ -176,7 +176,10 @@ Bildungsbereich – Allgemeine Bestimmungen (alle Bildungsstufen)
 Für alle Studierenden sowie sämtliche Schülerinnen und Schüler ab Orientierungsstufe besteht auf dem gesamten Gelände der Bildungseinrichtung,
 auch in den Pausen, und auf dem Weg von einer Haltestelle des öffentlichen
 Verkehrs zur Bildungseinrichtung eine Maskenpflicht, wenn der Abstand
-nicht eingehalten werden kann.
+nicht eingehalten werden kann. Die Direktion für Erziehung, Kultur und
+Sport kann das Tragen einer Gesichtsmaske für Schülerinnen und Schüler der
+Primarschule für obligatorisch erklären, sofern die gesundheitliche Lage es
+gebietet.
 2
 Das gesamte Personal (Lehrpersonal, pädagogisch-therapeutisches Fachpersonal sowie administratives, technisches und Hauswartpersonal) und alle Personen, die gelegentlich in der Bildungseinrichtung tätig sind, müssen auf dem
 gesamten Gelände der Bildungseinrichtung, auch in den Pausen, eine Gesichtsmaske tragen und sich wenn immer möglich an die Abstandsregeln halten.
@@ -200,7 +203,7 @@ Klassen aufgeteilt werden oder durch die Umstellung auf teilweisen oder
 vollständigen Fernunterricht.
 3
 Schullager und Studienreisen sowie ähnliche Aktivitäten mit Übernachtung
-sind bis 31. März 2021 verboten.
+sind bis Ende des Schuljahres 2020/21 verboten.
 4
 Die Schutzmassnahmen für den Bewegungs- und Sportunterricht werden
 auf der Website des Sportamtes veröffentlicht.
@@ -682,6 +685,8 @@ Beschluss
 19.01.2021
 19.01.2021
 19.01.2021
+08.02.2021
+08.02.2021
 
 Berührtes Element
 Art. 3a Abs. 1
@@ -727,6 +732,8 @@ Art. 3c
 Art. 12 Abs. 1
 Art. 13 Abs. 1
 Art. 14 Abs. 1
+Art. 6 Abs. 1
+Art. 7 Abs. 3
 
 Änderungstyp
 geändert
@@ -772,6 +779,10 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+
+11
 
 Inkrafttreten
 27.12.2020
@@ -817,6 +828,8 @@ Inkrafttreten
 19.01.2021
 19.01.2021
 19.01.2021
+22.02.2021
+22.02.2021
 
 Quelle (ASF seit 2002)
 2020_186
@@ -862,32 +875,16 @@ Quelle (ASF seit 2002)
 2021_006
 2021_006
 2021_006
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 1 Abs. 2, a)
-
-Änderungstyp
-Grunderlass
-geändert
-
-Beschluss
-10.11.2020
-04.12.2020
-
-11
-
-Inkrafttreten Quelle (ASF seit 2002)
-10.11.2020
-2020_145
-10.12.2020
-2020_173
+2021_014
+2021_014
 
 821.40.73
 
 COVID-19, kantonale Massnahmen – V
+Änderungstabelle – Nach Artikel
 Berührtes Element
+Erlass
+Art. 1 Abs. 2, a)
 Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1
@@ -936,50 +933,42 @@ Art. 3b Abs. 1, o)
 Art. 3b Abs. 1, p)
 Art. 3b Abs. 1, p)
 Art. 3b Abs. 1, p)
-Art. 3b Abs. 1a
-Art. 3b Abs. 1a
-Art. 3b Abs. 2
-Art. 3b Abs. 2
 
 Änderungstyp
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
+Grunderlass
 geändert
 geändert
 geändert
 aufgehoben
 eingefügt
 aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 aufgehoben
+aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 aufgehoben
@@ -988,14 +977,18 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
-geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
 aufgehoben
 eingefügt
 geändert
-geändert
-geändert
+aufgehoben
 
 Beschluss
+10.11.2020
+04.12.2020
 04.12.2020
 14.12.2020
 19.01.2021
@@ -1044,14 +1037,12 @@ Beschluss
 14.12.2020
 22.12.2020
 06.01.2021
-22.12.2020
-06.01.2021
-14.12.2020
-22.12.2020
 
 12
 
 Inkrafttreten
+10.11.2020
+10.12.2020
 10.12.2020
 18.12.2020
 19.01.2021
@@ -1100,12 +1091,10 @@ Inkrafttreten
 18.12.2020
 27.12.2020
 09.01.2021
-27.12.2020
-09.01.2021
-18.12.2020
-27.12.2020
 
 Quelle (ASF seit 2002)
+2020_145
+2020_173
 2020_173
 2020_180
 2021_006
@@ -1154,15 +1143,15 @@ ROF 2020_180
 2020_180
 2020_186
 2021_001
-2020_186
-2021_001
-2020_180
-2020_186
 
 821.40.73
 
 COVID-19, kantonale Massnahmen – V
 Berührtes Element
+Art. 3b Abs. 1a
+Art. 3b Abs. 1a
+Art. 3b Abs. 2
+Art. 3b Abs. 2
 Art. 3b Abs. 2
 Art. 3b Abs. 3
 Art. 3b Abs. 4
@@ -1170,6 +1159,8 @@ Art. 3b Abs. 4
 Art. 3c
 Art. 4 Abs. 1
 Art. 4 Abs. 1
+Art. 6 Abs. 1
+Art. 7 Abs. 3
 Art. 11 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 1
@@ -1204,11 +1195,17 @@ Art. 14 Abs. 1
 Art. 14 Abs. 1
 
 Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1245,6 +1242,10 @@ geändert
 geändert
 
 Beschluss
+22.12.2020
+06.01.2021
+14.12.2020
+22.12.2020
 06.01.2021
 14.12.2020
 14.12.2020
@@ -1252,6 +1253,8 @@ Beschluss
 19.01.2021
 24.11.2020
 04.12.2020
+08.02.2021
+08.02.2021
 06.01.2021
 14.12.2020
 19.01.2021
@@ -1288,6 +1291,10 @@ Beschluss
 13
 
 Inkrafttreten
+27.12.2020
+09.01.2021
+18.12.2020
+27.12.2020
 09.01.2021
 18.12.2020
 18.12.2020
@@ -1295,6 +1302,8 @@ Inkrafttreten
 19.01.2021
 01.12.2020
 10.12.2020
+22.02.2021
+22.02.2021
 09.01.2021
 18.12.2020
 19.01.2021
@@ -1329,6 +1338,10 @@ Inkrafttreten
 19.01.2021
 
 Quelle (ASF seit 2002)
+2020_186
+2021_001
+2020_180
+2020_186
 2021_001
 2020_180
 2020_180
@@ -1336,6 +1349,8 @@ Quelle (ASF seit 2002)
 2021_006
 2020_160
 2020_173
+2021_014
+2021_014
 2021_001
 2020_180
 2021_006
