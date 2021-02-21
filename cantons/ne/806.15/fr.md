@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/184008/fr"
+version: "2021-02-22"
+source: "https://www.lexfind.ch/tolv/200565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les émoluments perçus par le service de la
 consommation et des affaires vétérinaires (SCAV)
 
 Etat au
-1er janvier 2020
+22 février 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -27,17 +27,17 @@ vu l'ordonnance sur les denrées alimentaires et les objets usuels (ODAlOUs),
 du 23 novembre 20052);
 vu l’ordonnance du DFI sur l'exécution de la législation sur les denrées
 alimentaires, du 23 novembre 20053);
-vu la loi d'application de la loi fédérale sur les denrées alimentaires et les
-objets usuels, du 28 juin 19954);
+vu la loi d'application de la loi fédérale sur les denrées alimentaires et les objets
+usuels, du 28 juin 19954);
 vu l'ordonnance sur les émoluments de vérification, du 16 décembre 20055);
 vu la loi fédérale sur la protection des animaux (LPA), du 9 mars 19786);
 vu la loi d'introduction sur la législation fédérale sur la protection des animaux,
 du 24 janvier 20127);
 vu le règlement concernant la police sanitaire des animaux, du 31 mars 19998);
 vu la loi sur la taxe et la police des chiens, du 11 février 19979);
-vu l'ordonnance sur les émoluments de vérification et de contrôle en
-métrologie (Ordonnance sur les émoluments de vérification, OEmV), du 23
-novembre 200510);
+vu l'ordonnance sur les émoluments de vérification et de contrôle en métrologie
+(Ordonnance sur les émoluments de vérification, OEmV), du 23 novembre
+200510);
 vu la loi fédérale sur la concurrence déloyale (LCD), du 19 décembre 198611);
 vu l'ordonnance sur l'indication des prix (OIP), du 11 décembre 197812);
 vu la loi sur la police du commerce (LPCom), du 18 février 201413);
@@ -97,8 +97,8 @@ Fr.
 
 selon l'ordonnance
 sur les émoluments
-de vérification, du
-23 novembre 2005
+de vérification, du 23
+novembre 2005
 
 Art. 217) Le service de la consommation et des affaires vétérinaires (SCAV)
 perçoit les émoluments suivants:
@@ -167,9 +167,9 @@ Fr.
 Teneur selon A du 22 avril 2009 (FO 2009 N° 16), A du 18 décembre 2013 (FO 2013 N° 51)
 avec effet au 1er janvier 2014 et A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au
 1er janvier 2017
-17) Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017, A
-du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le
-5 mai 2018 et A du 29 janvier 2020 (FO 2020 N° 5) avec effet rétroactif au 1 er janvier 2020
+17) Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018, A du 29 janvier 2020 (FO 2020 N° 5) avec effet rétroactif au 1 er
+janvier 2020 et A du 22 février 2021 (FO 2021 N° 8) avec effet immédiat
 
 2
 
@@ -594,28 +594,37 @@ Rédaction d'une décision administrative:
 – frais administratifs
 – frais de déplacement
 
-6.
-6.1.
-
 selon le tarif horaire (art. 1)
 Fr.
 30.–
 Fr.
 1.– / km
 
-Eaux de baignade
-Contrôle ayant donné lieu à contestation
-– selon tarif horaire (art. 1)
+Autorisation :
+
+selon temps consacré
+
+5.3
+
 5
 
 806.15
-– frais administratifs
-– frais de déplacement
-(les contrôles de routine sont exemptés)
+– de dispenser les cours obligatoires
+6.
+6.1.
+
 6.2.
 
 6.3.
 
+6
+
+Eaux de baignade
+Contrôle ayant donné lieu à contestation
+– selon tarif horaire (art. 1)
+– frais administratifs
+– frais de déplacement
+(les contrôles de routine sont exemptés)
 Autorisation
 – autorisation d'exploiter une piscine publique
 neuve
@@ -639,6 +648,13 @@ Contrôles:
 – contrôle d'une pharmacie privée de vétérinaire
 – contrôle de la remise de médicaments
 vétérinaires à des apiculteurs
+
+Fr.
+
+500.– à
+1'500.–
+
+Fr.
 
 30.–
 1.- Fr./km
@@ -703,24 +719,6 @@ pharmacie privée de vétérinaire
 – autorisation de remise de médicaments
 vétérinaires à des apiculteurs
 
-7.4.
-
-Blocs d'ordonnances vétérinaires:
-
-8.
-
-Importation
-
-8.1
-
-Importation d'animaux nécessitant des mesures
-de surveillance, mise en quarantaine:
-a. frais de traitement
-
-6
-
-Fr.
-
 Fr.
 
 400.– à 600.–
@@ -751,15 +749,28 @@ Fr.
 
 100.– à 300.–
 
+806.15
+7.4.
+
+Blocs d'ordonnances vétérinaires:
+
+8.
+
+Importation
+
+8.1
+
+Importation d'animaux nécessitant des mesures
+de surveillance, mise en quarantaine:
+
+8.2.
+
 Fr.
 
 15.– la pièce
 
+a. frais de traitement
 selon le tarif horaire (art. 1)
-
-806.15
-8.2.
-
 b. frais administratifs
 Fr.
 30.Contrôle vétérinaire officiel en cas d'importation:
@@ -867,32 +878,21 @@ Police du commerce
 
 11.1.
 
-Contrôles ayant conduit à constater un état de
-fait contraire au droit, prestations spéciales et
-autres contrôles qui ne sont pas effectués d’office
-et qui occasionnent un surcroît de travail
-dépassant le cadre des contrôles ordinaires:
+Contrôles ayant conduit à constater un état de fait
+contraire au droit, prestations spéciales et autres
+contrôles qui ne sont pas effectués d’office et qui
+occasionnent un surcroît de travail dépassant le
+cadre des contrôles ordinaires:
+
+7
+
+806.15
 – frais de contrôle et d’établissement de
 décisions:
 selon tarif horaire (art. 1), mais au maximum
 – frais administratifs
 – frais de déplacement (les contrôles de routine
 sont exemptés):
-
-Fr.
-Fr.
-
-1.000.–
-par contrôle
-30.–
-
-Fr.
-
-1.– / km
-
-7
-
-806.15
 11.2.
 
 11.3
@@ -919,8 +919,11 @@ denrées alimentaires
 supérieure
 – Exploiter un automate délivrant des produits
 du tabac
-– Organiser une loterie
-– Organiser une tombola ou un loto
+– Organiser une petite loterie
+– Organiser un petit tournoi de poker
+occasionnel
+– Organiser des petits tournois de poker
+réguliers (autorisation semestrielle)
 – Exercer durablement le commerce de détail
 de boissons alcooliques
 – Exercer temporairement le commerce de
@@ -938,14 +941,17 @@ CO)
 – Organiser des activités sportives à risque
 – Organiser des activités sportives à risque,
 renouvellement
-– Vendre des engins pyrotechniques au public
-de manière permanente
-– Vendre des engins pyrotechniques au public
-de manière temporaire
-– Permis d’exploitation (art. 11 LEP) à
-l’exception des structures d’accueil de la petite
-enfance, pour lesquelles il n’est pas perçu
-d’émolument
+
+Fr.
+Fr.
+
+1.000.–
+par contrôle
+30.–
+
+Fr.
+
+1.– / km
 
 Fr.
 
@@ -973,11 +979,17 @@ Fr.
 
 Fr.
 Fr.
-Fr.
 
 100.–
-300.–
-50.–
+150.– à 300.–
+
+Fr.
+
+150.–
+
+Fr.
+
+1'000.–
 
 Fr.
 
@@ -1013,20 +1025,22 @@ Fr.
 
 50.–
 
-Fr.
-
-500.–
-
-Fr.
-
-100.–
-
-Fr.
-
-300.–
-
 806.15
-
+– Vendre des engins pyrotechniques au public
+de manière permanente
+– Vendre des engins pyrotechniques au public
+de manière temporaire
+– Permis d’exploitation (art. 11 LEP) à
+l’exception des structures d’accueil de la petite
+enfance, pour lesquelles il n’est pas perçu
+d’émolument
+– Permis d’exploitation (art. 11 LEP) pour
+établissement d’hôtellerie ou de parahôtellerie
+d’une capacité inférieure ou égale à 6
+personnes
+– Etablissement d'un duplicata en cas de perte
+de l'autorisation
+– Autres autorisations
 11.4
 
 11.5
@@ -1036,17 +1050,6 @@ Fr.
 
 11.8
 
-11.9
-
-11.10
-
-– Permis d’exploitation (art. 11 LEP) pour
-établissement d’hôtellerie ou de parahôtellerie
-d’une capacité inférieure ou égale à 6
-personnes
-– Etablissement d'un duplicata en cas de perte
-de l'autorisation
-– Autres autorisations
 Modification d’autorisations:
 – Nom de l’enseigne, personne responsable,
 réduction du domaine d’activité, ajout de
@@ -1081,14 +1084,18 @@ correction:
 selon tarif horaire fixé à l’article premier
 Encaissement de redevances redistribuées à des
 tiers:
-- Par entité taxée et par année, à charge du
-tiers bénéficiaire
-Dérogations
-- Dérogation d'horaire pour expositions
-commerciales, pour une année
-Encaissement des taxes de séjour:
-- Par entité taxée et par année, à charge du
-tiers bénéficiaire
+
+Fr.
+
+500.–
+
+Fr.
+
+100.–
+
+Fr.
+
+300.–
 
 Fr.
 
@@ -1138,6 +1145,25 @@ Fr.
 
 50.–
 
+9
+
+806.15
+
+11.9
+
+11.10
+
+Exceptions
+
+- Par entité taxée et par année, à charge du
+tiers bénéficiaire
+Dérogations
+- Dérogation d'horaire pour expositions
+commerciales, pour une année
+Encaissement des taxes de séjour:
+- Par entité taxée et par année, à charge du
+tiers bénéficiaire
+
 Fr.
 
 50.–
@@ -1150,26 +1176,20 @@ Fr.
 
 50.–
 
-9
-
-806.15
-Exceptions
-
 Art. 318) 1Les émoluments fixés aux articles 1 et 2 peuvent être réduits selon
 les règles suivantes:
-– Lorsqu'un consommateur présente à l'analyse une marchandise dont il
-doute sérieusement de la qualité, le service décide des analyses à effectuer
-et facture un émolument compris entre 30 et 100 francs. Une appréciation
+– Lorsqu'un consommateur présente à l'analyse une marchandise dont il doute
+sérieusement de la qualité, le service décide des analyses à effectuer et
+facture un émolument compris entre 30 et 100 francs. Une appréciation
 globale est communiquée, sans le détail des résultats d'analyse.
-– Une réduction de 50% des émoluments peut être octroyée lors de
-prestations effectuées pour des associations de consommateurs, des
-institutions reconnues d'utilité publique ou dans d'autres situations
-particulières.
+– Une réduction de 50% des émoluments peut être octroyée lors de prestations
+effectuées pour des associations de consommateurs, des institutions
+reconnues d'utilité publique ou dans d'autres situations particulières.
 2
 
-Les tarifs pour frais d'analyse mentionnés aux articles premier et 2 peuvent
-être majorés jusqu'à concurrence de 50% au cas où l'analyse présente des
-difficultés particulières en raison de la nature de l'échantillon.
+Les tarifs pour frais d'analyse mentionnés aux articles premier et 2 peuvent être
+majorés jusqu'à concurrence de 50% au cas où l'analyse présente des difficultés
+particulières en raison de la nature de l'échantillon.
 Disposition
 transitoire relative
 à la modification
@@ -1178,8 +1198,8 @@ du 17 décembre
 
 Art. 3a19) Les structures d'accueil des enfants qui disposent au 31 décembre
 2014 d'une autorisation au sens de la loi sur l'accueil des enfants (LAE), du 28
-septembre 201020), sont exonérées des émoluments prévus à l'article 2,
-chiffres 11.3 et 11.7, pour l'établissement de leur première autorisation.
+septembre 201020), sont exonérées des émoluments prévus à l'article 2, chiffres
+11.3 et 11.7, pour l'établissement de leur première autorisation.
 
 Disposition
 transitoire relative
@@ -1191,9 +1211,9 @@ d’une patente au sens de la loi sur les établissements publics (LEP), du 1er
 février 1993, sont exonérés des émoluments prévus à l’article 2, chiffre 11.3 et,
 si le concept d’autocontrôle est accepté suite à son premier examen, des
 émoluments prévus à l’article 2, chiffre 11.7. Si des compléments doivent être
-demandés ou si le concept d’autocontrôle est refusé parce que jugé
-notoirement insuffisant, des émoluments fixés en fonction de l’article premier
-sont facturés pour le travail supplémentaire induit.
+demandés ou si le concept d’autocontrôle est refusé parce que jugé notoirement
+insuffisant, des émoluments fixés en fonction de l’article premier sont facturés
+pour le travail supplémentaire induit.
 
 Abrogation du droit Art. 4
 en vigueur
@@ -1202,10 +1222,24 @@ Sont abrogées les dispositions légales suivantes:
 
 - l'arrêté fixant les émoluments et les contributions perçus par le laboratoire
 cantonal, du 22 janvier 200322);
-- l'arrêté concernant les émoluments perçus par le service vétérinaire
-cantonal, du 12 novembre 200323);
-- le règlement concernant l'office de vérification en métrologie, du 23
-décembre 199824).
+- l'arrêté concernant les émoluments perçus par le service vétérinaire cantonal,
+du 12 novembre 200323);
+- le règlement concernant l'office de vérification en métrologie, du 23 décembre
+199824).
+18)
+
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1er janvier 2012
+Introduit par A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1er janvier 2015
+20) RSN 400.1
+21) Introduit par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
+22) FO 2003 N° 8
+23) FO 2003 N° 88
+24) FO 1999 N° 1
+19)
+
+10
+
+806.15
 Entrée en vigueur
 
 Art. 5
@@ -1219,15 +1253,4 @@ Le présent arrêté entre en vigueur le 1er janvier 2007.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-18)
-
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1er janvier 2012
-Introduit par A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1er janvier 2015
-20) RSN 400.1
-21) Introduit par A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au 1er janvier 2017
-22) FO 2003 N° 8
-23) FO 2003 N° 88
-24) FO 1999 N° 1
-19)
-
-10
+11
