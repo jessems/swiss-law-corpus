@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2021-01-19"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6725/show_as_json"
+version: "2021-02-22"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6768/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus
 
-vom 10.11.2020 (Fassung in Kraft getreten am 19.01.2021)
+vom 10.11.2020 (Fassung in Kraft getreten am 22.02.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -105,7 +105,7 @@ beschliesst:
 
 ###### Art. 6 Bildungsbereich – Allgemeine Bestimmungen (alle Bildungsstufen)
 
-<sup>1</sup> Für alle Studierenden sowie sämtliche Schülerinnen und Schüler ab Orientierungsstufe besteht auf dem gesamten Gelände der Bildungseinrichtung, auch in den Pausen, und auf dem Weg von einer Haltestelle des öffentlichen Verkehrs zur Bildungseinrichtung eine Maskenpflicht, wenn der Abstand nicht eingehalten werden kann.
+<sup>1</sup> Für alle Studierenden sowie sämtliche Schülerinnen und Schüler ab Orientierungsstufe besteht auf dem gesamten Gelände der Bildungseinrichtung, auch in den Pausen, und auf dem Weg von einer Haltestelle des öffentlichen Verkehrs zur Bildungseinrichtung eine Maskenpflicht, wenn der Abstand nicht eingehalten werden kann. Die Direktion für Erziehung, Kultur und Sport kann das Tragen einer Gesichtsmaske für Schülerinnen und Schüler der Primarschule für obligatorisch erklären, sofern die gesundheitliche Lage es gebietet.
 
 <sup>2</sup> Das gesamte Personal (Lehrpersonal, pädagogisch-therapeutisches Fachpersonal sowie administratives, technisches und Hauswartpersonal) und alle Personen, die gelegentlich in der Bildungseinrichtung tätig sind, müssen auf dem gesamten Gelände der Bildungseinrichtung, auch in den Pausen, eine Gesichtsmaske tragen und sich wenn immer möglich an die Abstandsregeln halten.
 
@@ -119,7 +119,7 @@ beschliesst:
 
 <sup>2</sup> Auf Vorschlag der Gesundheitsbehörden können die zuständigen Direktionen den Unterricht in einer anderen Form organisieren, beispielsweise indem Klassen aufgeteilt werden oder durch die Umstellung auf teilweisen oder vollständigen Fernunterricht.
 
-<sup>3</sup> Schullager und Studienreisen sowie ähnliche Aktivitäten mit Übernachtung sind bis 31. März 2021 verboten.
+<sup>3</sup> Schullager und Studienreisen sowie ähnliche Aktivitäten mit Übernachtung sind bis Ende des Schuljahres 2020/21 verboten.
 
 <sup>4</sup> Die Schutzmassnahmen für den Bewegungs- und Sportunterricht werden auf der Website des Sportamtes veröffentlicht.
 
@@ -307,6 +307,8 @@ beschliesst:
 | 19.01.2021 | Art. 12 Abs. 1 | geändert | 19.01.2021 | 2021_006 |
 | 19.01.2021 | Art. 13 Abs. 1 | geändert | 19.01.2021 | 2021_006 |
 | 19.01.2021 | Art. 14 Abs. 1 | geändert | 19.01.2021 | 2021_006 |
+| 08.02.2021 | Art. 6 Abs. 1 | geändert | 22.02.2021 | 2021_014 |
+| 08.02.2021 | Art. 7 Abs. 3 | geändert | 22.02.2021 | 2021_014 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -373,6 +375,8 @@ beschliesst:
 | Art. 3c | eingefügt | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 4 Abs. 1 | geändert | 24.11.2020 | 01.12.2020 | 2020_160 |
 | Art. 4 Abs. 1 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 6 Abs. 1 | geändert | 08.02.2021 | 22.02.2021 | 2021_014 |
+| Art. 7 Abs. 3 | geändert | 08.02.2021 | 22.02.2021 | 2021_014 |
 | Art. 11 Abs. 1 | geändert | 06.01.2021 | 09.01.2021 | 2021_001 |
 | Art. 12 Abs. 1 | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 12 Abs. 1 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
