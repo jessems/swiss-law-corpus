@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2021-01-19"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6725/show_as_json"
+version: "2021-02-22"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6768/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus
 
-du 10.11.2020 (version entrée en vigueur le 19.01.2021)
+du 10.11.2020 (version entrée en vigueur le 22.02.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -105,7 +105,7 @@ Arrête:
 
 ###### Art. 6 Enseignement – Dispositions générales (pour tous les degrés d'enseignement)
 
-<sup>1</sup> Le port d'un masque facial est obligatoire pour tous les étudiants et étudiantes ainsi que pour tous les élèves dès le niveau du cycle d'orientation sur tout le périmètre de l'établissement de formation, y compris pendant les pauses, ainsi que lors des déplacements entre l'arrêt de transport public et l'établissement de formation lorsque la distance interpersonnelle ne peut pas être respectée.
+<sup>1</sup> Le port d'un masque facial est obligatoire pour tous les étudiants et étudiantes ainsi que pour tous les élèves dès le niveau du cycle d'orientation sur tout le périmètre de l'établissement de formation, y compris pendant les pauses, ainsi que lors des déplacements entre l'arrêt de transport public et l'établissement de formation lorsque la distance interpersonnelle ne peut pas être respectée. La Direction de l'instruction publique, de la culture et du sport peut décider du port obligatoire d'un masque facial pour les élèves de l'école primaire si la situation sanitaire le justifie.
 
 <sup>2</sup> L'ensemble du personnel (enseignant, pédago-thérapeutique, administratif, technique et d'intendance) ou toute autre personne intervenant ponctuellement dans l'établissement de formation doit porter un masque facial et respecter les règles en matière de distance interpersonnelle dans la mesure du possible, sur tout le périmètre de l'établissement de formation, y compris pendant les pauses.
 
@@ -119,7 +119,7 @@ Arrête:
 
 <sup>2</sup> Sur la proposition des autorités sanitaires, les Directions compétentes peuvent organiser l'enseignement sous une autre forme, notamment en divisant les classes ou en dispensant l'enseignement partiellement ou totalement à distance.
 
-<sup>3</sup> Les camps scolaires et voyages d'étude, ainsi que d'autres activités similaires comprenant une nuitée, sont interdits jusqu'au 31 mars 2021.
+<sup>3</sup> Les camps scolaires et voyages d'études, ainsi que d'autres activités similaires comprenant une nuitée, sont interdits jusqu'au terme de l'année scolaire 2020/21.
 
 <sup>4</sup> Les mesures de protection applicables à l'enseignement de l'éducation physique et du sport sont publiées sur le site Internet du Service du sport.
 
@@ -307,6 +307,8 @@ Arrête:
 | 19.01.2021 | Art. 12 al. 1 | modifié | 19.01.2021 | 2021_006 |
 | 19.01.2021 | Art. 13 al. 1 | modifié | 19.01.2021 | 2021_006 |
 | 19.01.2021 | Art. 14 al. 1 | modifié | 19.01.2021 | 2021_006 |
+| 08.02.2021 | Art. 6 al. 1 | modifié | 22.02.2021 | 2021_014 |
+| 08.02.2021 | Art. 7 al. 3 | modifié | 22.02.2021 | 2021_014 |
 
 # Tableau des modifications – Par article
 
@@ -373,6 +375,8 @@ Arrête:
 | Art. 3c | introduit | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 4 al. 1 | modifié | 24.11.2020 | 01.12.2020 | 2020_160 |
 | Art. 4 al. 1 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 6 al. 1 | modifié | 08.02.2021 | 22.02.2021 | 2021_014 |
+| Art. 7 al. 3 | modifié | 08.02.2021 | 22.02.2021 | 2021_014 |
 | Art. 11 al. 1 | modifié | 06.01.2021 | 09.01.2021 | 2021_001 |
 | Art. 12 al. 1 | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 12 al. 1 | modifié | 19.01.2021 | 19.01.2021 | 2021_006 |
