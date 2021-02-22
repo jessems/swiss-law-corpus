@@ -4,28 +4,22 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocollo di Cartagena del 29 gennaio 2000 sulla biosicurezza relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20180501/it/xml/fedlex-data-admin-ch-eli-cc-2004-44-20180501-it-xml-1.xml"
+version: "2021-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20210223/it/xml/fedlex-data-admin-ch-eli-cc-2004-44-20210223-it-xml-5.xml"
 format: "akn"
 ---
 
 0.451.431
 
-RU **2004**579; FF **2001**3658
+<sup></sup>RU **2004**579; FF **2001**3658
 
 Traduzione
 
 Protocollo di Cartagena<br>sulla biosicurezza relativo alla Convenzione<br>sulla diversità biologica
 
-Concluso a Montreal il 29 gennaio 2000
+Concluso a Montreal il 29 gennaio 2000<br>Approvato dall’Assemblea federale il 4 marzo 2002[^1]<br>Ratificato tramite strumenti depositati dalla Svizzera il 26 marzo 2003<br>Entrato in vigore per la Svizzera l’11 settembre 2003
 
-Approvato dall’Assemblea federale il 4 marzo 2002[^1]
-
-Ratificato tramite strumenti depositati dalla Svizzera il 26 marzo 2003
-
-Entrato in vigore per la Svizzera l’11 settembre 2003
-
-(Stato 1° maggio 2018)
+(Stato 23 febbraio 2021)
 
 Le Parti al presente Protocollo,
 
@@ -388,7 +382,7 @@ La Conferenza delle Parti, operante come riunione delle Parti al presente Protoc
 
 <sup>4.</sup> Secondo quanto disposto dal comma 1, le Parti tengono parimenti conto delle esigenze dei Paesi in via di sviluppo, in particolar modo di quelle dei Paesi meno sviluppati e dei piccoli Stati insulari in via di sviluppo, nonché quelle delle Parti con economia in transizione, qualora tentino di stabilire e soddisfare le loro esigenze in materia di sviluppo delle competenze ai fini dell’applicazione di questo Protocollo.
 
-<sup>5.</sup> Le direttive relative al meccanismo di finanziamento della Convenzione contenute nelle decisioni pertinenti della Conferenza delle Parti, comprese quelle che sono state approvate prima dell’adozione del presente Protocollo, si applicano, *mutatis m**u**tandis*, alle disposizioni del presente articolo.
+<sup>5.</sup> Le direttive relative al meccanismo di finanziamento della Convenzione contenute nelle decisioni pertinenti della Conferenza delle Parti, comprese quelle che sono state approvate prima dell’adozione del presente Protocollo, si applicano, *mutatis mutandis*, alle disposizioni del presente articolo.
 
 <sup>6.</sup> I Paesi sviluppati possono altresì fornire risorse finanziarie e tecnologiche per l’applicazione delle disposizioni del Protocollo nell’ambito di accordi bilaterali, regionali e multilaterali, di cui i Paesi in via di sviluppo e i Paesi con economia in transizione potranno avvalersi.
 
@@ -567,9 +561,9 @@ Questioni da esaminare
 - g) *informazione relativa all’utilizzazione prevista*: informazione relativa all’utilizzazione prevista dell’organismo vivente modificato, compresa ogni nuova utilizzazione diversa da quella dell’organismo ricevente o parentale;
 - h) *ambiente ricevente*: informazione sull’ubicazione e le caratteristiche geografiche, climatiche ed ecologiche dell’ambiente ricevente potenziale, compresa l’informazione pertinente sulla diversità biologica ed i centri di origine all’interno dell’ambiente stesso.
 
-Campo d’applicazione il 1° maggio 2018
+Campo d’applicazione il 23 febbraio 2021
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 20 febbraio | 2013 A | 21 maggio | 2013 |
 | Albania | 8 febbraio | 2005 A | 9 maggio | 2005 |
@@ -624,6 +618,7 @@ Campo d’applicazione il 1° maggio 2018
 | Emirati Arabi Uniti | 12 settembre | 2014 A | 11 dicembre | 2014 |
 | Eritrea | 10 marzo | 2005 A | 8 giugno | 2005 |
 | Estonia | 24 marzo | 2004 | 22 giugno | 2004 |
+| Eswatini | 13 gennaio | 2006 A | 13 aprile | 2006 |
 | Etiopia | 9 ottobre | 2003 | 7 gennaio | 2004 |
 | Figi | 5 giugno | 2001 | 11 settembre | 2003 |
 | Filippine | 5 ottobre | 2006 | 3 gennaio | 2007 |
@@ -665,7 +660,7 @@ Campo d’applicazione il 1° maggio 2018
 | Libia | 14 giugno | 2005 A | 12 settembre | 2005 |
 | Lituania | 7 novembre | 2003 | 5 febbraio | 2004 |
 | Lussemburgo | 28 agosto | 2002 | 11 settembre | 2003 |
-| Macedonia | 14 giugno | 2005 | 12 settembre | 2005 |
+| Macedonia del Nord | 14 giugno | 2005 | 12 settembre | 2005 |
 | Madagascar | 24 novembre | 2003 | 22 febbraio | 2004 |
 | Malawi | 27 febbraio | 2009 | 27 maggio | 2009 |
 | Malaysia | 3 settembre | 2003 | 2 dicembre | 2003 |
@@ -713,6 +708,7 @@ Campo d’applicazione il 1° maggio 2018
 | Seicelle | 13 maggio | 2004 | 11 agosto | 2004 |
 | Senegal | 8 ottobre | 2003 | 6 gennaio | 2004 |
 | Serbia | 8 febbraio | 2006 A | 9 maggio | 2006 |
+| Sierra Leone | 15 giugno | 2020 A | 13 settembre | 2020 |
 | Siria | 1° aprile | 2004 A | 30 giugno | 2004 |
 | Slovacchia | 24 novembre | 2003 | 22 febbraio | 2004 |
 | Slovenia | 20 novembre | 2002 | 11 settembre | 2003 |
@@ -724,7 +720,6 @@ Campo d’applicazione il 1° maggio 2018
 | Suriname | 27 marzo | 2008 A | 25 giugno | 2008 |
 | Svezia | 8 agosto | 2002 | 11 settembre | 2003 |
 | Svizzera | 26 marzo | 2002 | 11 settembre | 2003 |
-| Swaziland | 13 gennaio | 2006 A | 13 aprile | 2006 |
 | Tagikistan | 12 febbraio | 2004 A | 12 maggio | 2004 |
 | Tanzania | 24 aprile | 2003 A | 11 settembre | 2003 |
 | Thailandia | 10 novembre | 2005 A | 8 febbraio | 2006 |
@@ -739,15 +734,13 @@ Campo d’applicazione il 1° maggio 2018
 | Ungheria | 13 gennaio | 2004 | 12 aprile | 2004 |
 | Unione europea<sup>*</sup> | 27 agosto | 2002 | 11 settembre | 2003 |
 | Uruguay | 2 novembre | 2011 | 31 gennaio | 2012 |
+| Uzbekistan | 25 ottobre | 2019 A | 23 gennaio | 2020 |
 | Venezuela | 13 maggio | 2002 | 11 settembre | 2003 |
 | Vietnam | 21 gennaio | 2004 A | 20 aprile | 2004 |
 | Yemen | 1° dicembre | 2005 A | 1° marzo | 2006 |
 | Zambia | 27 aprile | 2004 A | 25 luglio | 2004 |
 | Zimbabwe | 25 febbraio | 2005 | 26 maggio | 2005 |
-| <sup>*</sup> Riserve e dichiarazioni. Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Il Prot. non si applica a Macao, Regione amministrativa speciale della Repubblica popolare di Cina. |  |  |  |  |
-| <sup>b</sup> Il Prot. non si applica né alle Isole Faroer né alla Groenlandia. |  |  |  |  |
-| <sup>c</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni. Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org , oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. <sup>a</sup> Il Prot. non si applica a Macao, Regione amministrativa speciale della Repubblica popolare di Cina. <sup>b</sup> Il Prot. non si applica né alle Isole Faroer né alla Groenlandia. <sup>c</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RU 2004 577
 [^2]: RS 0.451.43
