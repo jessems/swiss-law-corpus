@@ -1,18 +1,18 @@
 ---
 jurisdiction: "FR"
 number: "431.1.15"
-title: "Verordnung über die Beschränkung der Studienplätze 2020/21 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
+title: "Verordnung über die Beschränkung der Studienplätze 2021/22 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "de"
-version: "2020-05-19"
-source: "https://www.lexfind.ch/tolv/188344/de"
+version: "2021-02-23"
+source: "https://www.lexfind.ch/tolv/200521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "pdf"
 ---
 
 431.1.15
 Verordnung über die Beschränkung der Studienplätze
-2020/21 für den Studiengang Bachelor of Science in Sportund Bewegungswissenschaften an der Universität Freiburg
-vom 19.05.2020 (Fassung in Kraft getreten am 19.05.2020)
+2021/22 für den Studiengang Bachelor of Science in Sportund Bewegungswissenschaften an der Universität Freiburg
+vom 23.02.2021 (Fassung in Kraft getreten am 23.02.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 24 des Gesetzes vom 19. November 1997 über die Universität (UniG);
@@ -21,10 +21,12 @@ Seit Herbst 2007 bietet die Mathematisch-Naturwissenschaftliche Fakultät 1)
 der Universität Freiburg den Studiengang Bachelor of Science (BSc) in
 Sport- und Bewegungswissenschaften (SBW) an.
 Diese Studienrichtung, die der Abteilung Medizin angegliedert ist, erfreut
-sich eines grossen Interesses. Jedes Jahr stellen rund 100 Studienanwärterinnen und -anwärter bis 30. April ein Zulassungsgesuch für das kommende Studienjahr. Die Sportinfrastrukturen auf der Pérolles-Ebene und in ihrer Umgebung erlauben es nicht, jährlich mehr als 50 Studierende aufzunehmen, wenn
-die Sicherheitsnormen in der Organisation der praktisch-methodischen Kurse
-eingehalten werden sollen. Deshalb ist eine Beschränkung der Studienplätze
-notwendig.
+sich grosser Beliebtheit. Jedes Jahr stellen rund 100 Studienanwärterinnen
+und -anwärter bis zum 30. April ein Zulassungsgesuch für das kommende
+Studienjahr. Die Sportinfrastrukturen auf der Pérolles-Ebene und in ihrer
+Umgebung erlauben es nicht, jährlich mehr als 50 Studierende aufzunehmen,
+wenn die Sicherheitsnormen in der Organisation der praktisch-methodischen
+Kurse eingehalten werden sollen. Deshalb ist eine Beschränkung der Studienplätze notwendig.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
@@ -32,15 +34,14 @@ Art. 1
 Geltungsbereich und Zweck
 1
 Diese Verordnung gilt für alle Studienanwärterinnen und -anwärter, die ab
-dem Herbstsemester 2020 ein Studienprogramm des Bachelor of Science in
+dem Herbstsemester 2021 ein Studienprogramm des Bachelor of Science in
 SBW (Hauptfach oder Nebenfach) an der Universität Freiburg beginnen
 möchten.
-2
-Die Verordnung regelt die Beschränkung der Studienplätze und das Auswahlverfahren.
 
 1)
 
-Anmerkung des Autors – Heute: Mathematisch-Naturwissenschaftliche und Medizinische Fakultät.
+Anmerkung des Verfassers – Heute: Mathematisch-Naturwissenschaftliche und Medizinische
+Fakultät.
 
 1
 
@@ -48,18 +49,20 @@ Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
 
 431.1.15
 
+Die Verordnung regelt die Beschränkung der Studienplätze und das Auswahlverfahren.
+3
 Die Verordnung gilt nicht für Studienanwärterinnen und -anwärter, die ein
 Studienprogramm des Bachelor of Science in SBW (Hauptfach oder Nebenfach) an der Universität Freiburg fortsetzen möchten, für welches das Volumen der verbleibenden Kurse der praktisch-methodischen Ausbildung von
 der Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät als
 unbedeutend beurteilt wird. In diesem Fall können die Studienanwärterinnen
 und -anwärter ungeachtet der Aufnahmekapazität nach Artikel 2 zugelassen
 werden.
-3
+2
 
 Art. 2
 Aufnahmekapazität
 1
-Für das akademische Jahr 2020/21 wird die Aufnahmekapazität auf insgesamt 50 neue Studienplätze für alle SBW-Studienprogramme festgelegt.
+Für das akademische Jahr 2021/22 wird die Aufnahmekapazität auf insgesamt 50 neue Studienplätze für alle SBW-Studienprogramme festgelegt.
 Art. 3
 Test der körperlichen und motorischen Fähigkeiten (TKMF)
 1
@@ -85,6 +88,13 @@ unerlaubter Hilfsmittel.
 Wird eine Studienanwärterin oder ein Studienanwärter wegen Unredlichkeit
 von der weiteren Teilnahme am TKMF ausgeschlossen oder werden Unredlichkeiten nach Abschluss des Tests festgestellt, so gilt ein Testergebnis von
 null Punkten.
+
+2
+
+Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
+
+431.1.15
+
 Art. 5
 
 Beschränkung der Studierendenzahl, Zulassungsentscheid und
@@ -93,14 +103,8 @@ Bestätigung des Studienplatzes
 Übersteigt die Anzahl Studienanwärterinnen und -anwärter, die den TKMF
 bestanden haben, die Anzahl zur Verfügung stehender Studienplätze, so werden die Plätze in der Reihenfolge der beim TKMF erzielten Resultate zugeteilt.
 2
-
-Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
-
-431.1.15
-
-Der Entscheid über die Zuteilung eines Studienplatzes wird den Studienanwärterinnen und -anwärtern bis spätestens 1. September 2020 vom Dekanat
-der Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät
-schriftlich mitgeteilt.
+Der Entscheid über die Zuteilung eines Studienplatzes wird den Studienanwärterinnen und -anwärtern bis spätestens am 30. Juli 2021 vom Dekanat der
+Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät schriftlich mitgeteilt.
 3
 Damit ein Studienplatz zugeteilt werden kann, müssen alle übrigen allgemeinen Zulassungsbedingungen der Universität Freiburg erfüllt sein. Die
 Dienststelle für Zulassung und Einschreibung erlässt ihren Entscheid unabhängig vom Verfahren, das in dieser Verordnung beschrieben wird.
@@ -115,13 +119,11 @@ Dasselbe gilt, wenn die Bedingungen nach Absatz 3 nicht erfüllt sind.
 Der so frei gewordene Studienplatz wird derjenigen Person zugeteilt, die
 von den nicht ausgewählten Studienanwärterinnen und Studienanwärtern das
 beste Ergebnis erzielt hat.
-2
-
 Art. 6
 Gültigkeit des TKMF
 1
-Ein bestandener TKMF 2020 ist ausschliesslich für einen Studienbeginn im
-Herbst 2020 gültig. Er kann nicht auf das folgende akademische Jahr übertragen werden.
+Ein bestandener TKMF 2021 ist ausschliesslich für einen Studienbeginn im
+Herbst 2021 gültig. Er kann nicht auf das folgende akademische Jahr übertragen werden.
 Art. 7
 Wiederholung des TKMF
 1
@@ -131,11 +133,6 @@ Abs. 3 bleibt vorbehalten.
 Die Studienanwärterin oder der Studienanwärter kann sich frühestens im
 darauffolgenden Jahr für ein zweites und letztes Mal für den TKMF
 einschreiben.
-Art. 8
-Datum des TKMF
-1
-Angesichts der aktuellen Situation im Zusammenhang mit der COVID-19Pandemie wird der ursprünglich für den 29. und 30. Juni 2020 geplante
-TKMF auf den 22. und 23. August 2020 verschoben.
 
 3
 
@@ -143,6 +140,10 @@ Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
 
 431.1.15
 
+Art. 8
+Datum des TKMF
+1
+Der TKMF findet am 5. und 6. Juli 2021 statt.
 Art. 9
 Rechtsmittel
 1
@@ -163,7 +164,7 @@ Universität, Bachelor of Science in Sport- und Bewegungswissenschaften – V
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-19.05.2020
+23.02.2021
 
 Berührtes Element
 Erlass
@@ -172,8 +173,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-19.05.2020
-2020_054
+23.02.2021
+2021_023
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -183,10 +184,10 @@ Erlass
 Grunderlass
 
 Beschluss
-19.05.2020
+23.02.2021
 
 5
 
 Inkrafttreten Quelle (ASF seit 2002)
-19.05.2020
-2020_054
+23.02.2021
+2021_023

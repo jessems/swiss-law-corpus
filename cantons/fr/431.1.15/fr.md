@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.15"
-title: "Verordnung über die Beschränkung der Studienplätze 2020/21 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
+title: "Verordnung über die Beschränkung der Studienplätze 2021/22 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "fr"
-version: "2020-05-19"
-source: "https://www.lexfind.ch/tolv/188344/fr"
+version: "2021-02-23"
+source: "https://www.lexfind.ch/tolv/200521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 431.1.15
 Ordonnance limitant le nombre de places d'études
 au niveau bachelor en sciences du sport et de la motricité
-à l'Université de Fribourg pour l'année académique 2020/21
-du 19.05.2020 (version entrée en vigueur le 19.05.2020)
+à l'Université de Fribourg pour l'année académique 2021/22
+du 23.02.2021 (version entrée en vigueur le 23.02.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 24 de la loi du 19 novembre 1997 sur l'Université (LUni);
@@ -35,10 +35,7 @@ Champ d'application et but
 1
 La présente ordonnance s'applique à tous les candidats et toutes les candidates qui souhaitent commencer un programme d'études de niveau bachelor
 en SSM (branche principale ou branche complémentaire) à l'Université de
-Fribourg dès le semestre d'automne 2020.
-2
-Elle règle la limitation du nombre de places d'études ainsi que la procédure
-de sélection.
+Fribourg dès le semestre d'automne 2021.
 
 1)
 
@@ -50,18 +47,21 @@ Université, bachelor en sciences du sport et de la motricité – O
 
 431.1.15
 
+Elle règle la limitation du nombre de places d'études ainsi que la procédure
+de sélection.
+3
 Elle ne s'applique pas aux candidats et candidates qui désirent poursuivre un
 programme d'études de niveau bachelor en SSM (branche principale ou
 branche complémentaire) à l'Université de Fribourg, pour lequel le volume de
 cours de la formation pratique et méthodologique restant à accomplir est jugé
 négligeable par la Faculté des sciences et de médecine. Dans ce cas, les candidats et candidates peuvent être admis, nonobstant les capacités d'accueil
 fixées à l'article 2.
-3
+2
 
 Art. 2
 Capacité d'accueil
 1
-Pour l'année académique 2020/21, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
+Pour l'année académique 2021/22, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
 Art. 3
 Test de capacités physiques et motrices (TCPM)
 1
@@ -93,15 +93,16 @@ Limitation du nombre d'étudiants et étudiantes, décision d'admission et confi
 Si le nombre de candidats et candidates ayant réussi le TCPM est supérieur
 au nombre de places d'études disponibles, celles-ci sont attribuées selon
 l'ordre des résultats obtenus au test.
-2
-La décision relative à l'attribution de la place d'études est communiquée aux
-candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 1er septembre 2020.
+
 2
 
 Université, bachelor en sciences du sport et de la motricité – O
 
 431.1.15
 
+La décision relative à l'attribution de la place d'études est communiquée aux
+candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 30 juillet 2021.
+3
 L'attribution de la place d'études est soumise à la réserve que les autres
 conditions générales d'admission à l'Université de Fribourg soient remplies.
 Le Service d'admission et d'inscription rend sa décision indépendamment de
@@ -116,13 +117,13 @@ place d'études devient disponible. Il en va de même si la condition de l'alin�
 6
 La place d'études ainsi libérée est attribuée au meilleur candidat ou à la
 meilleure candidate qui n'a pas été sélectionné-e.
-3
+2
 
 Art. 6
 Validité du TCPM
 1
-La validité du TCPM 2020 s'applique exclusivement pour un début d'études
-en automne 2020. Elle ne peut être reportée à l'année académique suivante.
+La validité du TCPM 2021 s'applique exclusivement pour un début d'études
+en automne 2021. Elle ne peut être reportée à l'année académique suivante.
 Art. 7
 Répétition du TCPM
 1
@@ -135,9 +136,7 @@ pour un second et dernier essai au TCPM.
 Art. 8
 Dates du TCPM
 1
-Compte tenu de la situation actuelle liée à la pandémie de COVID-19, le
-TCPM, initialement prévu les 29 et 30 juin 2020, est reporté aux 22 et 23
-août 2020.
+Le TCPM a lieu les 5 et 6 juillet 2021.
 Art. 9
 Voies de droit
 1
@@ -149,7 +148,6 @@ d'un recours auprès du Rectorat.
 3
 Les décisions du Rectorat peuvent faire l'objet d'un recours auprès de la
 Commission de recours de l'Université de Fribourg.
-
 3
 
 431.1.15
@@ -160,7 +158,7 @@ Adoption
 
 Elément touché
 
-19.05.2020
+23.02.2021
 
 Acte
 
@@ -170,17 +168,17 @@ acte de base
 
 Entrée en
 vigueur
-19.05.2020
+23.02.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-19.05.2020
+23.02.2021
 
 Source (ROF depuis 2002)
 
-2020_054
+2021_023
 
 Tableau des modifications – Par article
 Elément touché
@@ -191,8 +189,8 @@ modification
 acte de base
 
 Adoption
-19.05.2020
+23.02.2021
 
 4
 
-2020_054
+2021_023
