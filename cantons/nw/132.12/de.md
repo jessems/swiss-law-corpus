@@ -3,84 +3,61 @@ jurisdiction: "NW"
 number: "132.12"
 title: "Regierungsratsbeschluss über die Zahl der in jeder politischen Gemeinde zu wählenden Mitglieder des Landrates"
 lang: "de"
-version: "2017-02-07"
-source: "https://www.lexfind.ch/tolv/68257/de"
+version: "2021-02-23"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/132.12/versions/632/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13314"
-format: "pdf"
+format: "lexwork"
 ---
 
 132.12
-Regierungsratsbeschluss
-über die Zahl der in jeder politischen Gemeinde zu
-wählenden Mitglieder des Landrates
-vom 7. Februar 20171
 
-De r Reg ieru ngsr a t von N idw alden ,
-gestützt auf Art. 65 der Kantonsverfassung und Art. 53 des Wahl- und
-Abstimmungsgesetzes vom 22. März 1997 (WAG)2,
-beschliess t:
-1.
-1 Aufgrund der kantonalen Einwohnerstatistik vom 31. Dezember
-20163 haben in den Landrat des Kantons Nidwalden zu wählen:
+Regierungsratsbeschluss<br>über die Zahl der in jeder politischen Gemeinde zu wählenden Mitglieder des Landrates
 
-Politische Gemeinde
-Beckenried
-Buochs
-Dallenwil
-Emmetten
-Ennetbürgen
-Ennetmoos
-Hergiswil
-Oberdorf
-Stans
-Stansstad
-Wolfenschiessen
+vom 23.02.2021 (Stand 23.02.2021)
 
-Einwohner
-3‘568
-5‘369
-1‘832
-1‘386
-4‘507
-2‘110
-5‘652
-3‘135
-8‘137
-4‘420
-2‘119
+Der Regierungsrat von Nidwalden,
 
-Landratsmitglieder
-5
-8
-3
-2
-6
-3
-8
-4
-12
-6
-3
+gestützt auf Art. 58 der Kantonsverfassung und Art. 53–56 des Wahl- und Abstimmungsgesetzes vom 22. März 1997 (WAG)[^1],
 
-2 Diese Mandatsverteilung findet bei der Gesamterneuerungswahl des
-Landrates im Jahre 2018 Anwendung.
+beschliesst:
 
-2.
-Dieser Beschluss kann gemäss Art. 78 Abs. 2 und Art. 78a WAG binnen
-3 Tagen nach erfolgter Veröffentlichung beim Verfassungsgericht angefochten werden.
+###### Ziff. 1
 
-Stand: 1. März 2017
+<sup>1</sup> Aufgrund der kantonalen Einwohnerstatistik vom 31. Dezember 2020[^2] haben in den Landrat des Kantons Nidwalden zu wählen:
 
-1
+| Politische Gemeinde | Einwohnerinnen und Einwohner | Landratsmitglieder |
+|---|---|---|
+| Beckenried | 3'733 | 5 |
+| Buochs | 5'314 | 7 |
+| Dallenwil | 1'846 | 3 |
+| Emmetten | 1'552 | 2 |
+| Ennetbürgen | 4'811 | 7 |
+| Ennetmoos | 2'236 | 3 |
+| Hergiswil | 5'836 | 8 |
+| Oberdorf | 3'084 | 4 |
+| Stans | 8'083 | 11 |
+| Stansstad | 4'696 | 7 |
+| Wolfenschiessen | 2'117 | 3 |
 
-132.12
+<sup>2</sup> Diese Mandatsverteilung findet bei der Gesamterneuerungswahl des Landrates im Jahre 2022 Anwendung.
 
-1
+###### Ziff. 2
 
-A 2017, 245
-NG 132.2
-3
-A 2017, 140
-2
+<sup>1</sup> Dieser Beschluss kann gemäss Art. 78 Abs. 2 und Art. 78a WAG binnen 3 Tagen nach erfolgter Veröffentlichung beim Verfassungsgericht angefochten werden.
 
-2
+A 2021, 392
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.02.2021 | 23.02.2021 | Erlass | Erstfassung | A 2021, 392 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.02.2021 | 23.02.2021 | Erstfassung | A 2021, 392 |
+
+[^1]: NG 132.2
+[^2]: A 2021, 230
