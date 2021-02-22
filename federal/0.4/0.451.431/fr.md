@@ -4,28 +4,22 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la Convention sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20180501/fr/xml/fedlex-data-admin-ch-eli-cc-2004-44-20180501-fr-xml-1.xml"
+version: "2021-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20210223/fr/xml/fedlex-data-admin-ch-eli-cc-2004-44-20210223-fr-xml-5.xml"
 format: "akn"
 ---
 
 0.451.431
 
-RO **2004** 579; FF **2001** 3884
+<sup></sup>RO **2004** 579; FF **2001** 3884
 
 Texte original
 
 Protocole de Cartagena <br>sur la prévention des risques biotechnologiques<br>relatif à la Convention sur la diversité biologique
 
-Conclu à Montréal le 29 janvier 2000
+Conclu à Montréal le 29 janvier 2000<br>Approuvé par l’Assemblée fédérale le 4 mars 2002[^1]<br>Instrument de ratification déposé par la Suisse le 26 mars 2003<br>Entré en vigueur pour la Suisse le 11 septembre 2003
 
-Approuvé par l’Assemblée fédérale le 4 mars 2002[^1]
-
-Instrument de ratification déposé par la Suisse le 26 mars 2003
-
-Entré en vigueur pour la Suisse le 11 septembre 2003
-
-(Etat le 1<sup>er</sup> mai 2018)
+(État le 23 février 2021)
 
 Les Parties au présent Protocole,
 
@@ -85,7 +79,7 @@ Aux fins du Protocole:
   «Biotechnologie moderne» s’entend:
   - a. de l’application de techniques *in vitro* aux acides nucléiques, y compris la recombinaison de l’acide désoxyribonucléique (ADN) et l’introduction directe d’acides nucléiques dans des cellules ou organites,
   - b. de la fusion cellulaire d’organismes n’appartenant pas à une même famille taxonomique,
-- qui surmontent les barrières naturelles de la physiologie de la reproduction ou de la recombinaison et qui ne sont pas des techniques utilisées pour la reproduction et la sélection de type classique.
+- qui surmontent les barrières naturelles de la physiologie de la reproduction ou de la recombinaison et qui ne sont pas des techniques utilisées pour la reproduction et la sélection de type classique;
 - j. «Organisation régionale d’intégration économique» s’entend de toute organisation constituée par des Etats souverains d’une région donnée, à laquelle ses Etats membres ont transféré leur compétence pour toutes les questions relevant du Protocole et qui a été dûment habilitée, conformément à ses procédures internes, à signer, ratifier, accepter ou approuver le Protocole, ou à y adhérer;
 - k. «Mouvement transfrontière» s’entend de tout mouvement d’un organisme vivant modifié en provenance d’une Partie et à destination d’une autre Partie, à ceci près qu’aux fins des art. 17 et 24, «mouvement transfrontière» s’étend aux mouvements entre Parties et non-Parties.
 
@@ -523,15 +517,53 @@ Annexe III
 
 # Evaluation des risques
 
-Objectif1.Aux fins du présent Protocole, l’évaluation des risques a pour objet de déterminer et d’évaluer les effets défavorables potentiels des organismes vivants modifiés sur la conservation et l’utilisation durable de la diversité biologique dans le milieu récepteur potentiel probable, en tenant compte également des risques pour la santé humaine.Utilisation des évaluations des risques2.L’évaluation des risques est utilisée notamment par les autorités compétentes pour prendre une décision en connaissance de cause concernant les organismes vivants modifiés.Principes généraux3.L’évaluation des risques devrait être effectuée selon des méthodes scientifiques éprouvées et dans la transparence et peut tenir compte des avis techniques et directives des organisations internationales compétentes.4.Il ne faut pas nécessairement déduire de l’absence de connaissances ou de consensus scientifiques la gravité d’un risque, l’absence de risque, ou l’existence d’un risque acceptable.5.Les risques associés aux organismes vivants modifiés ou aux produits qui en sont dérivés, à savoir le matériel transformé provenant d’organismes vivants modifiés qui contient des combinaisons nouvelles décelables de matériel génétique réplicable obtenu par le recours à la biotechnologie moderne, devraient être considérés en regard des risques posés par les organismes récepteurs ou parents non modifiés dans le milieu récepteur potentiel probable.6.L’évaluation des risques devrait être effectuée au cas par cas. La nature et le degré de précision de l’information requise peuvent varier selon le cas, en fonction de l’organisme vivant modifié concerné, de son utilisation prévue et du milieu récepteur potentiel probable.Méthodes7.L’évaluation des risques peut nécessiter un complément d’information sur des questions particulières, qui peut être défini et demandé à l’occasion de l’évaluation; en revanche, des informations sur d’autres questions peuvent ne pas être pertinentes, dans certains cas.8.Pour atteindre son objectif, l’évaluation des risques comportera, le cas échéant, les étapes suivantes: a. l’identification de toutes nouvelles caractéristiques génotypiques et phénotypiques liées à l’organisme vivant modifié qui peuvent avoir des effets défavorables sur la diversité biologique dans le milieu récepteur potentiel probable, et comporter aussi des risques pour la santé humaine;b. l’évaluation de la probabilité que ces effets défavorables surviennent, compte tenu du degré et du type d’exposition du milieu récepteur potentiel probable de l’organisme vivant modifiéc. l’évaluation des conséquences qu’auraient ces effets défavorables s’ils survenaient;d. l’estimation du risque global présenté par l’organisme vivant modifié sur la base de l’évaluation de la probabilité de survenue des effets défavorables repérés et de leurs conséquences;e. une recommandation indiquant si les risques sont acceptables ou gérables, y compris, au besoin, la définition de stratégies de gestion de ces risques; etf. lorsqu’il existe des incertitudes quant à la gravité du risque, on peut demander un complément d’information sur des points précis préoccupants, ou mettre en oeuvre des stratégies appropriées de gestion des risques et/ou contrôler l’organisme vivant modifié dans le milieu récepteur.Points à examiner9.Selon le cas, l’évaluation des risques tient compte des données techniques et scientifiques pertinentes concernant: a. *l’organisme récepteur ou les organismes parents:* Les caractéristiques biologiques de l’organisme récepteur ou des organismes parents, y compris des précisions concernant la taxonomie, le nom commun, l’origine, les centres d’origine et les centres de diversité génétique, lorsqu’ils sont connus, et une description de l’habitat où les organismes peuvent persister ou proliférer;b. *l’organisme ou les organismes donneurs:* Taxonomie et nom commun, source et caractéristiques biologiques pertinentes des organismes donneurs;c. *le vecteur:* Les caractéristiques du vecteur, y compris son identité, le cas échéant, sa source ou son origine, et les aires de répartition de ses hôtes;d. *l’insert ou les inserts et/ou les caractéristiques de la modification:* Les caractéristiques génétiques de l’acide nucléique inséré et la fonction qu’il détermine, et/ou les caractéristiques de la modification introduite;e. *l’organisme vivant modifié:* Identité de l’organisme vivant modifié, et différences entre les caractéristiques biologiques de l’organisme vivant modifié et celles de l’organisme récepteur ou des organismes parents;f. *la détection et l’identification de l’organisme vivant modifié:* Méthodes de détection et d’identification proposées et leur particularité, précision et fiabilité;g. *l’information relative à l’utilisation prévue:* Information relative à l’utilisation prévue de l’organisme vivant modifié, y compris toute utilisation nouvelle ou toute utilisation différant de celle de l’organisme récepteur ou parent; eth. *le milieu récepteur:* Information sur l’emplacement et les caractéristiques géographiques, climatiques et écologiques du milieu récepteur potentiel probable, y compris information pertinente sur la diversité biologique et les centres d’origine qui s’y trouvent.
+Objectif
 
-Champ d’application le 1
+1. Aux fins du présent Protocole, l’évaluation des risques a pour objet de déterminer et d’évaluer les effets défavorables potentiels des organismes vivants modifiés sur la conservation et l’utilisation durable de la diversité biologique dans le milieu récepteur potentiel probable, en tenant compte également des risques pour la santé humaine.
 
-er
+Utilisation des évaluations des risques
 
-mai 2018
+2. L’évaluation des risques est utilisée notamment par les autorités compétentes pour prendre une décision en connaissance de cause concernant les organismes vivants modifiés.
 
-| Etats parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+Principes généraux
+
+3. L’évaluation des risques devrait être effectuée selon des méthodes scientifiques éprouvées et dans la transparence et peut tenir compte des avis techniques et directives des organisations internationales compétentes.
+
+4. Il ne faut pas nécessairement déduire de l’absence de connaissances ou de consensus scientifiques la gravité d’un risque, l’absence de risque, ou l’existence d’un risque acceptable.
+
+5. Les risques associés aux organismes vivants modifiés ou aux produits qui en sont dérivés, à savoir le matériel transformé provenant d’organismes vivants modifiés qui contient des combinaisons nouvelles décelables de matériel génétique réplicable obtenu par le recours à la biotechnologie moderne, devraient être considérés en regard des risques posés par les organismes récepteurs ou parents non modifiés dans le milieu récepteur potentiel probable.
+
+6. L’évaluation des risques devrait être effectuée au cas par cas. La nature et le degré de précision de l’information requise peuvent varier selon le cas, en fonction de l’organisme vivant modifié concerné, de son utilisation prévue et du milieu récepteur potentiel probable.
+
+Méthodes
+
+7. L’évaluation des risques peut nécessiter un complément d’information sur des questions particulières, qui peut être défini et demandé à l’occasion de l’évaluation; en revanche, des informations sur d’autres questions peuvent ne pas être pertinentes, dans certains cas.
+
+8. Pour atteindre son objectif, l’évaluation des risques comportera, le cas échéant, les étapes suivantes:
+
+- a. l’identification de toutes nouvelles caractéristiques génotypiques et phénotypiques liées à l’organisme vivant modifié qui peuvent avoir des effets défavorables sur la diversité biologique dans le milieu récepteur potentiel probable, et comporter aussi des risques pour la santé humaine;
+- b. l’évaluation de la probabilité que ces effets défavorables surviennent, compte tenu du degré et du type d’exposition du milieu récepteur potentiel probable de l’organisme vivant modifié
+- c. l’évaluation des conséquences qu’auraient ces effets défavorables s’ils survenaient;
+- d. l’estimation du risque global présenté par l’organisme vivant modifié sur la base de l’évaluation de la probabilité de survenue des effets défavorables repérés et de leurs conséquences;
+- e. une recommandation indiquant si les risques sont acceptables ou gérables, y compris, au besoin, la définition de stratégies de gestion de ces risques; et
+- f. lorsqu’il existe des incertitudes quant à la gravité du risque, on peut demander un complément d’information sur des points précis préoccupants, ou mettre en oeuvre des stratégies appropriées de gestion des risques et/ou contrôler l’organisme vivant modifié dans le milieu récepteur.
+
+Points à examiner
+
+9. Selon le cas, l’évaluation des risques tient compte des données techniques et scientifiques pertinentes concernant:
+
+- a. *l’organisme récepteur ou les organismes parents:* Les caractéristiques biologiques de l’organisme récepteur ou des organismes parents, y compris des précisions concernant la taxonomie, le nom commun, l’origine, les centres d’origine et les centres de diversité génétique, lorsqu’ils sont connus, et une description de l’habitat où les organismes peuvent persister ou proliférer;
+- b. *l’organisme ou les organismes donneurs:* Taxonomie et nom commun, source et caractéristiques biologiques pertinentes des organismes donneurs;
+- c. *le vecteur:* Les caractéristiques du vecteur, y compris son identité, le cas échéant, sa source ou son origine, et les aires de répartition de ses hôtes;
+- d. *l’insert ou les inserts et/ou les caractéristiques de la modification:* Les caractéristiques génétiques de l’acide nucléique inséré et la fonction qu’il détermine, et/ou les caractéristiques de la modification introduite;
+- e. *l’organisme vivant modifié:* Identité de l’organisme vivant modifié, et différences entre les caractéristiques biologiques de l’organisme vivant modifié et celles de l’organisme récepteur ou des organismes parents;
+- f. *la détection et l’identification de l’organisme vivant modifié:* Méthodes de détection et d’identification proposées et leur particularité, précision et fiabilité;
+- g. *l’information relative à l’utilisation prévue:* Information relative à l’utilisation prévue de l’organisme vivant modifié, y compris toute utilisation nouvelle ou toute utilisation différant de celle de l’organisme récepteur ou parent; et
+- h. *le milieu récepteur:* Information sur l’emplacement et les caractéristiques géographiques, climatiques et écologiques du milieu récepteur potentiel probable, y compris information pertinente sur la diversité biologique et les centres d’origine qui s’y trouvent.
+
+Champ d’application le 23 février 2021
+
+| Etats parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 20 février | 2013 A | 21 mai | 2013 |
 | Afrique du Sud | 14 août | 2003 A | 12 novembre | 2003 |
@@ -563,7 +595,7 @@ mai 2018
 | Cambodge | 17 septembre | 2003 A | 16 décembre | 2003 |
 | Cameroun | 20 février | 2003 | 11 septembre | 2003 |
 | Cap-Vert | 1<sup>er</sup> novembre | 2005 A | 30 janvier | 2006 |
-| Chine<sup>a</sup> | 8 juin | 2005 | 6 septembre | 2005 |
+| Chine <sup>a</sup> | 8 juin | 2005 | 6 septembre | 2005 |
 | [tab] Hong Kong | 9 mai | 2011 | 9 mai | 2011 |
 | Chypre | 5 décembre | 2003 A | 4 mars | 2004 |
 | Colombie | 20 mai | 2003 | 11 septembre | 2003 |
@@ -576,7 +608,7 @@ mai 2018
 | Côte d’Ivoire | 12 mars | 2015 A | 10 juin | 2015 |
 | Croatie | 29 août | 2002 | 11 septembre | 2003 |
 | Cuba | 17 septembre | 2002 | 11 septembre | 2003 |
-| Danemark<sup>b</sup> | 27 août | 2002 | 11 septembre | 2003 |
+| Danemark <sup>b</sup> | 27 août | 2002 | 11 septembre | 2003 |
 | Djibouti | 8 avril | 2002 A | 11 septembre | 2003 |
 | Dominique | 13 juillet | 2004 A | 11 octobre | 2004 |
 | Egypte | 23 décembre | 2003 | 22 mars | 2004 |
@@ -586,6 +618,7 @@ mai 2018
 | Erythrée | 10 mars | 2005 A | 8 juin | 2005 |
 | Espagne<sup>*</sup> | 16 janvier | 2002 | 11 septembre | 2003 |
 | Estonie | 24 mars | 2004 | 22 juin | 2004 |
+| Eswatini | 13 janvier | 2006 A | 13 avril | 2006 |
 | Ethiopie | 9 octobre | 2003 | 7 janvier | 2004 |
 | Fidji | 5 juin | 2001 | 11 septembre | 2003 |
 | Finlande | 9 juillet | 2004 | 7 octobre | 2004 |
@@ -625,7 +658,7 @@ mai 2018
 | Libye | 14 juin | 2005 A | 12 septembre | 2005 |
 | Lituanie | 7 novembre | 2003 | 5 février | 2004 |
 | Luxembourg | 28 août | 2002 | 11 septembre | 2003 |
-| Macédoine | 14 juin | 2005 | 12 septembre | 2005 |
+| Macédoine du Nord | 14 juin | 2005 | 12 septembre | 2005 |
 | Madagascar | 24 novembre | 2003 | 22 février | 2004 |
 | Malaisie | 3 septembre | 2003 | 2 décembre | 2003 |
 | Malawi | 27 février | 2009 | 27 mai | 2009 |
@@ -648,9 +681,10 @@ mai 2018
 | Nigéria | 15 juillet | 2003 | 13 octobre | 2003 |
 | Nioué | 8 juillet | 2002 A | 11 septembre | 2003 |
 | Norvège | 10 mai | 2001 | 11 septembre | 2003 |
-| Nouvelle-Zélande<sup>c</sup> | 24 février | 2005 | 25 mai | 2005 |
+| Nouvelle-Zélande <sup>c</sup> | 24 février | 2005 | 25 mai | 2005 |
 | Oman | 11 avril | 2003 A | 11 septembre | 2003 |
 | Ouganda | 30 novembre | 2001 | 11 septembre | 2003 |
+| Ouzbékistan | 25 octobre | 2019 A | 23 janvier | 2020 |
 | Pakistan | 2 mars | 2009 | 31 mai | 2009 |
 | Palaos | 13 juin | 2003 | 11 septembre | 2003 |
 | Palestine | 2 janvier | 2015 A | 2 avril | 2015 |
@@ -678,6 +712,7 @@ mai 2018
 | Sénégal | 8 octobre | 2003 | 6 janvier | 2004 |
 | Serbie | 8 février | 2006 A | 9 mai | 2006 |
 | Seychelles | 13 mai | 2004 | 11 août | 2004 |
+| Sierra Leone | 15 juin | 2020 A | 13 septembre | 2020 |
 | Slovaquie | 24 novembre | 2003 | 22 février | 2004 |
 | Slovénie | 20 novembre | 2002 | 11 septembre | 2003 |
 | Somalie | 26 juillet | 2010 A | 24 octobre | 2010 |
@@ -686,7 +721,6 @@ mai 2018
 | Suède | 8 août | 2002 | 11 septembre | 2003 |
 | Suisse | 26 mars | 2002 | 11 septembre | 2003 |
 | Suriname | 27 mars | 2008 A | 25 juin | 2008 |
-| Swaziland | 13 janvier | 2006 A | 13 avril | 2006 |
 | Syrie | 1<sup>er</sup> avril | 2004 A | 30 juin | 2004 |
 | Tadjikistan | 12 février | 2004 A | 12 mai | 2004 |
 | Tanzanie | 24 avril | 2003 A | 11 septembre | 2003 |
@@ -706,10 +740,7 @@ mai 2018
 | Yémen | 1<sup>er</sup> décembre | 2005 A | 1<sup>er</sup> mars | 2006 |
 | Zambie | 27 avril | 2004 A | 25 juillet | 2004 |
 | Zimbabwe | 25 février | 2005 | 26 mai | 2005 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> Le Protocole ne s’applique pas à Macao, région administrative spéciale de la République populaire de Chine. |  |  |  |  |
-| <sup>b</sup> Le Protocole ne s’applique pas aux îles Féroés et au Groenland. |  |  |  |  |
-| <sup>c</sup> Le Protocole ne s’applique pas aux Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Protocole ne s’applique pas à Macao, région administrative spéciale de la République populaire de Chine.<sup>b</sup> Le Protocole ne s’applique pas aux îles Féroés et au Groenland.<sup>c</sup> Le Protocole ne s’applique pas aux Tokélaou. |  |  |  |  |
 
 [^1]: RO 2004 577
 [^2]: RS 0.451.43
