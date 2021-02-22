@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Accordo di Parigi del 12 dicembre 2015 (Accordo sul clima)"
 lang: "it"
-version: "2020-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20201208/it/xml/fedlex-data-admin-ch-eli-cc-2017-619-20201208-it-xml-1.xml"
+version: "2021-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20210223/it/xml/fedlex-data-admin-ch-eli-cc-2017-619-20210223-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Ratificato con strumenti depositati dalla Svizzera il 6 ottobre 2017
 
 Entrato in vigore per la Svizzera il 5 novembre 2017
 
-(Stato 8 dicembre 2020)
+(Stato 23 febbraio 2021)
 
 Le Parti del presente Accordo,
 
@@ -453,7 +453,7 @@ Fatto a Parigi, il 12 dicembre 2015.
 
 (Seguono le firme)
 
-Campo d’applicazione il 18 maggio 2020
+Campo d’applicazione il 23 febbraio 2021
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -461,6 +461,7 @@ Campo d’applicazione il 18 maggio 2020
 | Albania | 21 settembre | 2016 | 4 novembre | 2016 |
 | Algeria | 20 ottobre | 2016 | 19 novembre | 2016 |
 | Andorra | 24 marzo | 2017 | 23 aprile | 2017 |
+| Angola | 16 novembre | 2020 | 16 dicembre | 2020 |
 | Antigua e Barbuda | 21 settembre | 2016 | 4 novembre | 2016 |
 | Arabia Saudita | 3 novembre | 2016 | 3 dicembre | 2016 |
 | Argentina | 21 settembre | 2016 | 4 novembre | 2016 |
@@ -468,7 +469,6 @@ Campo d’applicazione il 18 maggio 2020
 | Australia | 9 novembre | 2016 | 9 dicembre | 2016 |
 | Austria | 5 ottobre | 2016 | 4 novembre | 2016 |
 | Azerbaigian | 9 gennaio | 2017 | 8 febbraio | 2017 |
-| Burundi | 17 gennaio | 2018 | 16 febbraio | 2018 |
 | Bahamas | 22 agosto | 2016 | 4 novembre | 2016 |
 | Bahrein | 23 dicembre | 2016 | 22 gennaio | 2017 |
 | Bangladesh | 21 settembre | 2016 | 4 novembre | 2016 |
@@ -478,6 +478,7 @@ Campo d’applicazione il 18 maggio 2020
 | Belize | 22 aprile | 2016 | 4 novembre | 2016 |
 | Benin | 31 ottobre | 2016 | 30 novembre | 2016 |
 | Bhutan | 19 settembre | 2017 | 19 ottobre | 2017 |
+| Burundi | 17 gennaio | 2018 | 16 febbraio | 2018 |
 | Bolivia | 5 ottobre | 2016 | 4 novembre | 2016 |
 | Bosnia e Erzegovina | 16 marzo | 2017 | 15 aprile | 2017 |
 | Botswana | 11 novembre | 2016 | 11 dicembre | 2016 |
@@ -621,6 +622,7 @@ Campo d’applicazione il 18 maggio 2020
 | Somalia | 22 aprile | 2016 | 4 novembre | 2016 |
 | Spagna* | 12 gennaio | 2017 | 11 febbraio | 2017 |
 | Sri Lanka | 21 settembre | 2016 | 4 novembre | 2016 |
+| Stati Uniti | 20 gennaio | 2021 | 19 febbraio | 2021 |
 | Sudafrica | 1° novembre | 2016 | 1° dicembre | 2016 |
 | Sudan | 2 agosto | 2017 | 1° settembre | 2017 |
 | Suriname | 13 febbraio | 2019 | 15 marzo | 2019 |

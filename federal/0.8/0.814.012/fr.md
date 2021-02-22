@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Accord de Paris du 12 décembre 2015 (Accord sur le climat)"
 lang: "fr"
-version: "2020-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20201208/fr/xml/fedlex-data-admin-ch-eli-cc-2017-619-20201208-fr-xml-1.xml"
+version: "2021-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20210223/fr/xml/fedlex-data-admin-ch-eli-cc-2017-619-20210223-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 6 octobre 2017
 
 Entré en vigueur pour la Suisse le 5 novembre 2017
 
-(Etat le 8 décembre 2020) décembre 2020)
+(Etat le 23 février 2021)
 
 Les Parties au présent Accord,
 
@@ -454,7 +454,7 @@ Fait à Paris le douze décembre deux mille quinze.
 
 (Suivent les signatures)
 
-Champ d’application le 18 mai 2020
+Champ d’application le 23 février 2021
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -464,6 +464,7 @@ Champ d’application le 18 mai 2020
 | Algérie | 20 octobre | 2016 | 19 novembre | 2016 |
 | Allemagne | 5 octobre | 2016 | 4 novembre | 2016 |
 | Andorre | 24 mars | 2017 | 23 avril | 2017 |
+| Angola | 16 novembre | 2020 | 16 décembre | 2020 |
 | Antigua-et-Barbuda | 21 septembre | 2016 | 4 novembre | 2016 |
 | Arabie Saoudite | 3 novembre | 2016 | 3 décembre | 2016 |
 | Argentine | 21 septembre | 2016 | 4 novembre | 2016 |
@@ -517,6 +518,7 @@ Champ d’application le 18 mai 2020
 | Espagne* | 12 janvier | 2017 | 11 février | 2017 |
 | Estonie | 4 novembre | 2016 | 4 décembre | 2016 |
 | Eswatini | 21 septembre | 2016 | 4 novembre | 2016 |
+| États-Unis | 20 janvier | 2021 | 19 février | 2021 |
 | Éthiopie | 9 mars | 2017 | 8 avril | 2017 |
 | Fidji | 22 avril | 2016 | 4 novembre | 2016 |
 | Finlande | 14 novembre | 2016 | 14 décembre | 2016 |
