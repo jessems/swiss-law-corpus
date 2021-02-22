@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Übereinkommen von Paris vom 12. Dezember 2015 (Klimaübereinkommen)"
 lang: "de"
-version: "2020-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20201208/de/xml/fedlex-data-admin-ch-eli-cc-2017-619-20201208-de-xml-1.xml"
+version: "2021-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20210223/de/xml/fedlex-data-admin-ch-eli-cc-2017-619-20210223-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ AS **2017** 5735; BBl **2017** 317
 
 Übereinkommen von Paris
 
-(Klimaübereinkommen)**[^2]**
+(Klimaübereinkommen)[^2]
 
 Abgeschlossen in Paris am 12. Dezember 2015
 
@@ -27,7 +27,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 6. Oktober 2017
 
 In Kraft getreten für die Schweiz am 5. November 2017
 
-(Stand am 8. Dezember 2020)
+(Stand am 23. Februar 2021)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -453,7 +453,7 @@ Geschehen zu Paris am 12. Dezember 2015.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 18. Mai 2020
+Geltungsbereich am 23. Februar 2021
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -462,6 +462,7 @@ Geltungsbereich am 18. Mai 2020
 | Albanien | 21. September | 2016 | 4. November | 2016 |
 | Algerien | 20. Oktober | 2016 | 19. November | 2016 |
 | Andorra | 24. März | 2017 | 23. April | 2017 |
+| Angola | 16. November | 2020 | 16. Dezember | 2020 |
 | Antigua und Barbuda | 21. September | 2016 | 4. November | 2016 |
 | Äquatorialguinea | 30. Oktober | 2018 | 29. November | 2018 |
 | Argentinien | 21. September | 2016 | 4. November | 2016 |
@@ -643,6 +644,7 @@ Geltungsbereich am 18. Mai 2020
 | Vanuatu* | 21. September | 2016 | 4. November | 2016 |
 | Venezuela | 21. Juli | 2017 | 20. August | 2017 |
 | Vereinigte Arabische Emirate | 21. September | 2016 | 4. November | 2016 |
+| Vereinigte Staaten | 20. Januar | 2021 | 19. Februar | 2021 |
 | Vereinigtes Königreich | 18. November | 2016 | 18. Dezember | 2016 |
 | Vietnam | 3. November | 2016 | 3. Dezember | 2016 |
 | Zentralafrikanische Republik | 11. Oktober | 2016 | 10. November | 2016 |
