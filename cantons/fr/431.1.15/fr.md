@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "431.1.15"
-title: "Verordnung über die Beschränkung der Studienplätze 2020/21 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
+title: "Verordnung über die Beschränkung der Studienplätze 2021/22 für den Studiengang Bachelor of Science in Sport- und Bewegungswissenschaften an der Universität Freiburg"
 lang: "fr"
-version: "2020-05-19"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.15/versions/6525/show_as_json"
+version: "2021-02-23"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.15/versions/6775/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6587"
 format: "lexwork"
 ---
 
 431.1.15
 
-Ordonnance limitant le nombre de places d'études au niveau bachelor en sciences du sport et de la motricité à l'Université de Fribourg pour l'année académique 2020/21
+Ordonnance limitant le nombre de places d'études au niveau bachelor en sciences du sport et de la motricité à l'Université de Fribourg pour l'année académique 2021/22
 
-du 19.05.2020 (version entrée en vigueur le 19.05.2020)
+du 23.02.2021 (version entrée en vigueur le 23.02.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -31,7 +31,7 @@ Arrête:
 
 ###### Art. 1 Champ d'application et but
 
-<sup>1</sup> La présente ordonnance s'applique à tous les candidats et toutes les candidates qui souhaitent commencer un programme d'études de niveau bachelor en SSM (branche principale ou branche complémentaire) à l'Université de Fribourg dès le semestre d'automne 2020.
+<sup>1</sup> La présente ordonnance s'applique à tous les candidats et toutes les candidates qui souhaitent commencer un programme d'études de niveau bachelor en SSM (branche principale ou branche complémentaire) à l'Université de Fribourg dès le semestre d'automne 2021.
 
 <sup>2</sup> Elle règle la limitation du nombre de places d'études ainsi que la procédure de sélection.
 
@@ -39,7 +39,7 @@ Arrête:
 
 ###### Art. 2 Capacité d'accueil
 
-<sup>1</sup> Pour l'année académique 2020/21, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
+<sup>1</sup> Pour l'année académique 2021/22, la capacité d'accueil est fixée à 50 nouvelles places d'études au total, tous programmes SSM confondus.
 
 ###### Art. 3 Test de capacités physiques et motrices (TCPM)
 
@@ -61,7 +61,7 @@ Arrête:
 
 <sup>1</sup> Si le nombre de candidats et candidates ayant réussi le TCPM est supérieur au nombre de places d'études disponibles, celles-ci sont attribuées selon l'ordre des résultats obtenus au test.
 
-<sup>2</sup> La décision relative à l'attribution de la place d'études est communiquée aux candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 1<sup>er</sup> septembre 2020.
+<sup>2</sup> La décision relative à l'attribution de la place d'études est communiquée aux candidats et candidates par le Décanat de la Faculté des sciences et de médecine, par écrit, au plus tard le 30 juillet 2021.
 
 <sup>3</sup> L'attribution de la place d'études est soumise à la réserve que les autres conditions générales d'admission à l'Université de Fribourg soient remplies. Le Service d'admission et d'inscription rend sa décision indépendamment de la procédure réglée par la présente ordonnance.
 
@@ -73,7 +73,7 @@ Arrête:
 
 ###### Art. 6 Validité du TCPM
 
-<sup>1</sup> La validité du TCPM 2020 s'applique exclusivement pour un début d'études en automne 2020. Elle ne peut être reportée à l'année académique suivante.
+<sup>1</sup> La validité du TCPM 2021 s'applique exclusivement pour un début d'études en automne 2021. Elle ne peut être reportée à l'année académique suivante.
 
 ###### Art. 7 Répétition du TCPM
 
@@ -83,7 +83,7 @@ Arrête:
 
 ###### Art. 8 Dates du TCPM
 
-<sup>1</sup> Compte tenu de la situation actuelle liée à la pandémie de COVID-19, le TCPM, initialement prévu les 29 et 30 juin 2020, est reporté aux 22 et 23 août 2020.
+<sup>1</sup> Le TCPM a lieu les 5 et 6 juillet 2021.
 
 ###### Art. 9 Voies de droit
 
@@ -93,18 +93,18 @@ Arrête:
 
 <sup>3</sup> Les décisions du Rectorat peuvent faire l'objet d'un recours auprès de la Commission de recours de l'Université de Fribourg.
 
-2020_054
+2021_023
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 19.05.2020 | Acte | acte de base | 19.05.2020 | 2020_054 |
+| 23.02.2021 | Acte | acte de base | 23.02.2021 | 2021_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 19.05.2020 | 19.05.2020 | 2020_054 |
+| Acte | acte de base | 23.02.2021 | 23.02.2021 | 2021_023 |
 
 [^1]: Note d'auteur – Actuellement: Faculté des sciences et de médecine.
