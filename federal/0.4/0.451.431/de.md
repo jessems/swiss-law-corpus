@@ -4,28 +4,22 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protokoll von Cartagena vom 29. Januar 2000 über die biologische Sicherheit zum Übereinkommen über die biologische Vielfalt (mit Anlagen)"
 lang: "de"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20180501/de/xml/fedlex-data-admin-ch-eli-cc-2004-44-20180501-de-xml-1.xml"
+version: "2021-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20210223/de/xml/fedlex-data-admin-ch-eli-cc-2004-44-20210223-de-xml-5.xml"
 format: "akn"
 ---
 
 0.451.431
 
-AS **2004** 579; BBl **2001** 4079
+<sup></sup>AS **2004** 579; BBl **2001** 4079
 
 Übersetzung
 
 Protokoll von Cartagena <br>über die biologische Sicherheit <br>zum Übereinkommen über die biologische Vielfalt
 
-Abgeschlossen in Montreal am 29. Januar 2000
+Abgeschlossen in Montreal am 29. Januar 2000<br>Von der Bundesversammlung genehmigt am 4. März 2002[^1]<br>Ratifikationsurkunde von der Schweiz hinterlegt am 26. März 2003<br>In Kraft getreten für die Schweiz am 11. September 2003
 
-Von der Bundesversammlung genehmigt am 4. März 2002[^1]
-
-Ratifikationsurkunde von der Schweiz hinterlegt am 26. März 2003
-
-In Kraft getreten für die Schweiz am 11. September 2003
-
-(Stand am 1. Mai 2018)
+(Stand am 23. Februar 2021)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -102,7 +96,7 @@ Unbeschadet des Artikels 4 und des Rechtes einer Vertragspartei, alle lebenden v
 
 <sup>2.</sup> Unbeschadet des Artikels 4 und des Rechtes einer Vertragspartei, alle lebenden veränderten Organismen einer Risikobeurteilung zu unterziehen, bevor sie über eine Einfuhr beschliesst, und Normen für die Anwendung in geschlossenen Systemen in ihrem Hoheitsbereich festzulegen, finden die Bestimmungen dieses Protokolls über das Verfahren der vorherigen Zustimmung in Kenntnis der Sachlage keine Anwendung auf die grenzüberschreitende Verbringung lebender veränderter Organismen, die zur Anwendung in geschlossenen Systemen bestimmt sind, welche nach den Normen der einführenden Vertragspartei erfolgt.
 
-###### Art. 7 Anwendung des Verfahrens der vorherigen Zustimmung <br>in Kenntnis der Sachlage
+###### Art. 7 Anwendung des Verfahrens der vorherigen Zustimmung in Kenntnis der Sachlage
 
 <sup>1.</sup> Unbeschadet der Artikel 5 und 6 findet vor der ersten absichtlichen grenzüberschreitenden Verbringung lebender veränderter Organismen zum Zweck der absichtlichen Einbringung in die Umwelt der einführenden Vertragspartei das in den Artikeln 8–10 und 12 beschriebene Verfahren der vorherigen Zustimmung in Kenntnis der Sachlage Anwendung.
 
@@ -160,7 +154,7 @@ Innerhalb von zweihundertsiebzig Tagen nach Eingang der Anmeldung teilt die einf
 
 <sup>7.</sup> Die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, beschliesst auf ihrer ersten Tagung geeignete Verfahren und Mechanismen, um die Entscheidungsfindung einführender Vertragsparteien zu erleichtern.
 
-###### Art. 11 Verfahren bei lebenden veränderten Organismen, die zur <br>unmittelbaren Verwendung als Lebens- oder Futtermittel oder zur Verarbeitung vorgesehen sind
+###### Art. 11 Verfahren bei lebenden veränderten Organismen, die zur unmittelbaren Verwendung als Lebens- oder Futtermittel oder zur Verarbeitung vorgesehen sind
 
 <sup>1.</sup> Eine Vertragspartei, die endgültig über die innerstaatliche Verwendung einschliesslich des Inverkehrbringens eines lebenden veränderten Organismus entscheidet, der möglicherweise zur unmittelbaren Verwendung als Lebens- oder Futtermittel oder zur Verarbeitung grenzüberschreitend verbracht wird, teilt diese <br>Entscheidung den anderen Vertragsparteien innerhalb von fünfzehn Tagen über die Informationsstelle für biologische Sicherheit mit. Diese Mitteilung hat mindestens die Angaben nach Anlage II zu enthalten. Die Vertragspartei stellt der innerstaatlichen Anlaufstelle jeder Vertragspartei, die das Sekretariat vorher darüber informiert hat, dass sie keinen Zugang zur Informationsstelle für biologische Sicherheit hat, eine schriftliche Kopie der Mitteilung zur Verfügung. Diese Bestimmung findet auf Entscheidungen über Feldversuche keine Anwendung.
 
@@ -244,7 +238,7 @@ Anmeldungen nach Buchstabe a können auch auf nachfolgende ähnliche Verbringung
 - a) lebende veränderte Organismen oder bestimmte Merkmale lebender veränderter Organismen zu identifizieren, die nachteilige Auswirkungen auf die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt haben können, wobei auch Risiken für die menschliche Gesundheit zu berücksichtigen sind, und
 - b) geeignete Massnahmen zur Handhabung solcher lebenden veränderten Organismen oder bestimmten Merkmale zu ergreifen.
 
-###### Art. 17 Unabsichtliche grenzüberschreitende Verbringungen <br>und Notmassnahmen
+###### Art. 17 Unabsichtliche grenzüberschreitende Verbringungen und Notmassnahmen
 
 <sup>1.</sup> Jede Vertragspartei ergreift geeignete Massnahmen, um betroffene oder möglicherweise betroffene Staaten, die Informationsstelle für biologische Sicherheit und gegebenenfalls einschlägige internationale Organisationen zu benachrichtigen, wenn ihr ein zu einer Freisetzung führendes Ereignis unter ihrer Hoheitsgewalt bekannt wird, bei dem es zu einer unabsichtlichen grenzüberschreitenden Verbringung eines lebenden veränderten Organismus kommt oder kommen kann, die wahrscheinlich erhebliche nachteilige Auswirkungen auf die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt hat, wobei auch Risiken für die menschliche Gesundheit in diesen Staaten zu berücksichtigen sind. Die Benachrichtigung erfolgt, sobald die Vertragspartei von der genannten Lage Kenntnis erhält.
 
@@ -284,7 +278,7 @@ Jede Vertragspartei sorgt dafür, dass die Begleitunterlagen folgende Angaben en
 
 <sup>3.</sup> Das Sekretariat informiert die Vertragsparteien unverzüglich über die bei ihm nach Absatz 2 eingegangenen Mitteilungen und stellt diese Informationen auch über die Informationsstelle für biologische Sicherheit zur Verfügung.
 
-###### Art. 20 Informationsaustausch und die Informationsstelle <br>für biologische Sicherheit
+###### Art. 20 Informationsaustausch und die Informationsstelle für biologische Sicherheit
 
 <sup>1.</sup> Als Teil des Vermittlungsmechanismus nach Artikel 18 Absatz 3 des Übereinkommens wird eine Informationsstelle für biologische Sicherheit eingerichtet, um
 
@@ -330,7 +324,7 @@ Unbeschadet des Absatzes 5 gelten folgende Angaben nicht als vertraulich:
 
 <sup>2.</sup> Zur Durchführung des Absatzes 1 in Bezug auf die Zusammenarbeit wird dem Bedarf von Vertragsparteien, die Entwicklungsländer sind, vor allem demjenigen der am wenigsten entwickelten Staaten und der kleinen Inselstaaten, an finanziellen Mitteln sowie am Zugang zu Technologie und Fachwissen sowie an der Weitergabe im Einklang mit den einschlägigen Bestimmungen des Übereinkommens im Hinblick auf den Kapazitätsaufbau im Bereich der biologischen Sicherheit uneingeschränkt Rechnung getragen. Die Zusammenarbeit beim Kapazitätsaufbau umfasst je nach Lage, Möglichkeiten und Erfordernissen jeder Vertragspartei auch die wissenschaftliche und technische Schulung in der ordnungsgemässen und sicheren Beherrschung der Biotechnologie und im Einsatz von Techniken der Risikobeurteilung und der Risikobewältigung im Bereich der biologischen Sicherheit sowie die Verbesserung technologischer und institutioneller Kapazitäten im Bereich der biologischen Sicherheit. Auch den Erfordernissen von Vertragsparteien mit im Übergang befindlichen Wirtschaftssystemen wird bei diesem Kapazitätsaufbau im Bereich der biologischen Sicherheit uneingeschränkt Rechnung getragen.
 
-###### Art. 23 Bewusstseinsbildung in der Öffentlichkeit und Beteiligung <br>der Öffentlichkeit
+###### Art. 23 Bewusstseinsbildung in der Öffentlichkeit und Beteiligung der Öffentlichkeit
 
 <sup>1.</sup> Die Vertragsparteien
 
@@ -379,7 +373,7 @@ Die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses P
 
 <sup>6.</sup> Die Vertragsparteien, die entwickelte Länder sind, können auch finanzielle und technologische Mittel zur Durchführung dieses Protokolls auf bilateralem, regionalem oder multilateralem Weg zur Verfügung stellen, welche die Vertragsparteien, die Entwicklungsländer sind, und die Vertragsparteien mit im Übergang befindlichen Wirtschaftssystemen in Anspruch nehmen können.
 
-###### Art. 29 Die Konferenz der Vertragsparteien, die als Tagung <br>der Vertragsparteien dieses Protokolls dient
+###### Art. 29 Die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient
 
 <sup>1.</sup> Die Konferenz der Vertragsparteien dient als Tagung der Vertragsparteien dieses Protokolls.
 
@@ -470,7 +464,7 @@ Geschehen zu Montreal am 29. Januar 2000.
 
 Anlage I
 
-# Erforderliche Angaben in Anmeldungen nach <br>den Artikeln 8, 10 und 13
+# Erforderliche Angaben in Anmeldungen nach den Artikeln 8, 10 und 13
 
 - a) Name, Adresse und Kontaktdaten des Exporteurs;
 - b) Name, Adresse und Kontaktdaten des Importeurs;
@@ -552,7 +546,7 @@ Zu berücksichtigende Punkte
 - g) *Angaben zur beabsichtigten Verwendung:.* Angaben über die beabsichtigte Verwendung des lebenden veränderten Organismus, einschliesslich einer im Vergleich zum Empfängerorganismus oder zu den Ausgangsorganismen neuen oder geänderten Verwendung, und
 - h) *aufnehmende Umwelt:* Angaben über die Örtlichkeit und die geografischen, klimatischen und ökologischen Merkmale, einschliesslich einschlägiger Angaben über die biologische Vielfalt und die Ursprungszentren der voraussichtlichen aufnehmenden Umwelt.
 
-Geltungsbereich am 1. Mai 2018
+Geltungsbereich am 23. Februar 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -594,6 +588,7 @@ Geltungsbereich am 1. Mai 2018
 | El Salvador | 26. September | 2003 | 25. Dezember | 2003 |
 | Eritrea | 10. März | 2005 B | 8. Juni | 2005 |
 | Estland | 24. März | 2004 | 22. Juni | 2004 |
+| Eswatini | 13. Januar | 2006 B | 13. April | 2006 |
 | Europäische Union* | 27. August | 2002 | 11. September | 2003 |
 | Fidschi | 5. Juni | 2001 | 11. September | 2003 |
 | Finnland | 9. Juli | 2004 | 7. Oktober | 2004 |
@@ -654,7 +649,6 @@ Geltungsbereich am 1. Mai 2018
 | Marshallinseln | 27. Januar | 2003 B | 11. September | 2003 |
 | Mauretanien | 22. Juli | 2005 B | 20. Oktober | 2005 |
 | Mauritius | 11. April | 2002 B | 11. September | 2003 |
-| Mazedonien | 14. Juni | 2005 | 12. September | 2005 |
 | Mexiko | 27. August | 2002 | 11. September | 2003 |
 | Moldau | 4. März | 2003 | 11. September | 2003 |
 | Mongolei | 22. Juli | 2003 B | 20. Oktober | 2003 |
@@ -669,6 +663,7 @@ Geltungsbereich am 1. Mai 2018
 | Niger | 30. September | 2004 | 29. Dezember | 2004 |
 | Nigeria | 15. Juli | 2003 | 13. Oktober | 2003 |
 | Niue | 8. Juli | 2002 B | 11. September | 2003 |
+| Nordmazedonien | 14. Juni | 2005 | 12. September | 2005 |
 | Norwegen | 10. Mai | 2001 | 11. September | 2003 |
 | Oman | 11. April | 2003 B | 11. September | 2003 |
 | Österreich | 27. August | 2002 | 11. September | 2003 |
@@ -693,6 +688,7 @@ Geltungsbereich am 1. Mai 2018
 | Senegal | 8. Oktober | 2003 | 6. Januar | 2004 |
 | Serbien | 8. Februar | 2006 B | 9. Mai | 2006 |
 | Seychellen | 13. Mai | 2004 | 11. August | 2004 |
+| Sierra Leone | 15. Juni | 2020 B | 13. September | 2020 |
 | Simbabwe | 25. Februar | 2005 | 26. Mai | 2005 |
 | Slowakei | 24. November | 2003 | 22. Februar | 2004 |
 | Slowenien | 20. November | 2002 | 11. September | 2003 |
@@ -705,7 +701,6 @@ Geltungsbereich am 1. Mai 2018
 | Sudan | 13. Juni | 2005 B | 11. September | 2005 |
 | Südafrika | 14. August | 2003 B | 12. November | 2003 |
 | Suriname | 27. März | 2008 B | 25. Juni | 2008 |
-| Swasiland | 13. Januar | 2006 B | 13. April | 2006 |
 | Syrien | 1. April | 2004 B | 30. Juni | 2004 |
 | Tadschikistan | 12. Februar | 2004 B | 12. Mai | 2004 |
 | Tansania | 24. April | 2003 B | 11. September | 2003 |
@@ -722,6 +717,7 @@ Geltungsbereich am 1. Mai 2018
 | Ukraine | 6. Dezember | 2002 B | 11. September | 2003 |
 | Ungarn | 13. Januar | 2004 | 12. April | 2004 |
 | Uruguay | 2. November | 2011 | 31. Januar | 2012 |
+| Usbekistan | 25. Oktober | 2019 B | 23. Januar | 2020 |
 | Venezuela | 13. Mai | 2002 | 11. September | 2003 |
 | Vereinigte Arabische Emirate | 12. September | 2014 B | 11. Dezember | 2014 |
 | Vereinigtes Königreich | 19. November | 2003 | 17. Februar | 2004 |
@@ -729,12 +725,7 @@ Geltungsbereich am 1. Mai 2018
 | Vietnam | 21. Januar | 2004 B | 20. April | 2004 |
 | Zentralafrikanische Republik | 18. November | 2008 | 16. Februar | 2009 |
 | Zypern | 5. Dezember | 2003 B | 4. März | 2004 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französi-schen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
-| <sup>a</sup> Das Protokoll gilt nicht für Macau, besondere Verwaltungsregion der Volkrepublik China. |  |  |  |  |
-| <sup>b</sup> Das Protokoll gilt nicht für die Färöer-Inseln und Grönland. |  |  |  |  |
-| <sup>c</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
-
-- [tab]
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französi-schen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Macau, besondere Verwaltungsregion der Volkrepublik China.<sup>b</sup> Das Protokoll gilt nicht für die Färöer-Inseln und Grönland.<sup>c</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: AS 2004 577
 [^2]: SR 0.451.43
