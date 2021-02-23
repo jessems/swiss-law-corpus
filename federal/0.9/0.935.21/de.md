@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuten vom 27. September 1970 der Weltorganisation für Tourismus (WTO) (mit Anhang)"
 short: "WTO"
 lang: "de"
-version: "2021-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20210125/de/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20210125-de-xml-1.xml"
+version: "2021-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20210224/de/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20210224-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -26,7 +26,7 @@ Schweizerische Annahmeerklärung hinterlegt am 12. Januar 1976
 
 In Kraft getreten für die Schweiz am 12. Januar 1976
 
-(Stand am 25. Januar 2021)
+(Stand am 24. Februar 2021)
 
 # Gründung
 
@@ -394,7 +394,7 @@ Geschehen zu Mexiko am 27. September 1970.
 | Der Präsident der ausserordentlichen Generalversammlung und Präsident der offiziellen Fremdenverkehrsorganisationen: Georges Faddoul | Der Generalsekretär der Internationalen Union der offiziellen Fremdenverkehrsorganisationen: Robert C. Lonati |
 |---|---|
 
-Geltungsbereich am 11. Juli 2017
+Geltungsbereich am 24. Februar 2021
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -470,6 +470,7 @@ Geltungsbereich am 11. Juli 2017
 | Kenia | 24. September | 1971 | 2. Januar | 1975 |
 | Kirgisistan | 2. September | 1993 | 8. Oktober | 1993 |
 | Kolumbien | 12. Juni | 1971 | 2. Januar | 1975 |
+| Komoren | 16. September | 2017 B | 16. September | 2017 |
 | Kongo (Brazzaville) | 29. Juli | 1977 | 20. September | 1979 |
 | Kongo (Kinshasa) | 20. Januar | 1972 | 2. Januar | 1975 |
 | Korea (Nord-) | 28. August | 1987 | 1. Oktober | 1987 |
@@ -536,6 +537,7 @@ Geltungsbereich am 11. Juli 2017
 | Simbabwe | 30. Juni | 1981 | 17. September | 1981 |
 | Slowakei | 22. Januar | 1993 N | 1. Januar | 1993 |
 | Slowenien | 28. September | 1993 | 8. Oktober | 1993 |
+| Somalia | 16. September | 2017 B | 16. September | 2017 |
 | Spanien | 4. Juli | 1974 | 2. Januar | 1975 |
 | Sri Lanka | 5. Dezember | 1972 | 2. Januar | 1975 |
 | Südafrika | 12. April | 1994 | 12. April | 1994 |
