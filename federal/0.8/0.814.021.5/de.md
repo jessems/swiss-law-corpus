@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2021-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210127/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210127-de-xml-1.xml"
+version: "2021-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210224/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210224-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 27. Januar 2021)
+(Stand am 24. Februar 2021)
 
 Übersetzung
 
@@ -318,7 +318,7 @@ Jede Vertragspartei kann jederzeit vor Inkrafttreten dieser Änderung für sie e
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 27. Januar 2021
+Geltungsbereich am 24. Februar 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -346,6 +346,7 @@ Geltungsbereich am 27. Januar 2021
 | Deutschland | 14. November | 2017 | 1. Januar | 2019 |
 | Ecuador | 22. Januar | 2018 | 1. Januar | 2019 |
 | Estland | 27. September | 2018 | 1. Januar | 2019 |
+| Eswatini | 24. November | 2020 | 22. Februar | 2021 |
 | Europäische Union* | 27. September | 2018 | 1. Januar | 2019 |
 | Fidschi | 16. Juni | 2020 | 14. September | 2020 |
 | Finnland | 14. November | 2017 | 1. Januar | 2019 |
@@ -358,6 +359,7 @@ Geltungsbereich am 27. Januar 2021
 | Heiliger Stuhl* | 17. Juni | 2020 B | 15. September | 2020 |
 | Honduras | 28. Januar | 2019 | 28. April | 2019 |
 | Irland | 12. März | 2018 | 1. Januar | 2019 |
+| Island | 25. Januar | 2021 | 25. April | 2021 |
 | Japan | 18. Dezember | 2018 | 1. Januar | 2019 |
 | Jordanien | 16. Oktober | 2019 | 14. Januar | 2020 |
 | Kanada | 3. November | 2017 | 1. Januar | 2019 |

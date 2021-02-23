@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2021-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210127/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210127-it-xml-1.xml"
+version: "2021-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210224/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210224-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018
 
 Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 27 gennaio 2021)
+(Stato 24 febbraio 2021)
 
 Traduzione
 
@@ -321,7 +321,7 @@ Ogni Parte può, in qualsiasi momento prima che il presente emendamento entri in
 
 (Seguono le firme)
 
-Campo d’applicazione il 27 gennaio 2021
+Campo d’applicazione il 24 febbraio 2021
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -357,6 +357,7 @@ Campo d’applicazione il 27 gennaio 2021
 | Danimarca <sup>a</sup> | 6 dicembre | 2018 | 1° gennaio | 2019 |
 | Ecuador | 22 gennaio | 2018 | 1° gennaio | 2019 |
 | Estonia | 27 settembre | 2018 | 1° gennaio | 2019 |
+| Eswatini | 24 novembre | 2020 | 22 febbraio | 2021 |
 | Etiopia | 5 luglio | 2019 | 3 ottobre | 2019 |
 | Figi | 16 giugno | 2020 | 14 settembre | 2020 |
 | Finlandia | 14 novembre | 2017 | 1° gennaio | 2019 |
@@ -371,6 +372,7 @@ Campo d’applicazione il 27 gennaio 2021
 | Guinea-Bissau | 22 ottobre | 2018 | 1° gennaio | 2019 |
 | Honduras | 28 gennaio | 2019 | 28 aprile | 2019 |
 | Irlanda | 12 marzo | 2018 | 1° gennaio | 2019 |
+| Islanda | 25 gennaio | 2021 | 25 aprile | 2021 |
 | Isole Marshall | 15 maggio | 2017 | 1° gennaio | 2019 |
 | Kirghizistan | 8 settembre | 2020 | 7 dicembre | 2020 |
 | Kiribati | 26 ottobre | 2018 | 1° gennaio | 2019 |
