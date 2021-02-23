@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2021-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210127/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210127-fr-xml-1.xml"
+version: "2021-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210224/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210224-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Instrument de ratification déposé par la Suisse le 7 novembre 2018
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2019
 
-(Etat le 27 janvier 2021)
+(Etat le 24 février 2021)
 
 Texte original
 
@@ -319,7 +319,7 @@ Toute Partie peut, à tout moment avant l’entrée en vigueur du présent Amend
 
 (Suivent les signatures)
 
-Champ d’application le 27 janvier 2021
+Champ d’application le 24 février 2021
 
 | états parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -354,6 +354,7 @@ Champ d’application le 27 janvier 2021
 | Danemark <sup>a</sup> | 6 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | équateur | 22 janvier | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Estonie | 27 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Eswatini | 24 novembre | 2020 | 22 février | 2021 |
 | éthiopie | 5 juillet | 2019 | 3 octobre | 2019 |
 | Fidji | 16 juin | 2020 | 14 septembre | 2020 |
 | Finlande | 14 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
@@ -368,6 +369,7 @@ Champ d’application le 27 janvier 2021
 | Îles Cook | 22 août | 2019 | 20 novembre | 2019 |
 | Îles Marshall | 15 mai | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Irlande | 12 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Islande | 25 janvier | 2021 | 25 avril | 2021 |
 | Japon | 18 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Jordanie | 16 octobre | 2019 | 14 janvier | 2020 |
 | Kirghizistan | 8 septembre | 2020 | 7 décembre | 2020 |
