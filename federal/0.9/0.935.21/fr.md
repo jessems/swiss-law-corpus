@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuts du 27 septembre 1970 de l'Organisation mondiale du tourisme (OMT) (avec annexe)"
 short: "OMT"
 lang: "fr"
-version: "2021-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20210125/fr/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20210125-fr-xml-1.xml"
+version: "2021-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20210224/fr/xml/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20210224-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Instrument d’adoption déposé par la Suisse le 12 janvier 1976
 
 Entrés en vigueur pour la Suisse le 12 janvier 1976
 
-(Etat le 25 janvier 2021)
+(Etat le 24 février 2021)
 
 # Constitution
 
@@ -404,7 +404,7 @@ Fait à Mexico le 27 septembre 1970.
 | Le Président<br>de l’Assemblée générale extraordinaire,<br>Président de l’Union internationale<br>des organismes officiels de tourisme: Georges Faddoul | Le Secrétaire général<br>de l’Union internationale<br>des organismes officiels<br>de tourisme: Robert C. Lonati |
 |---|---|
 
-Champ d’application le 11 juillet 2017
+Champ d’application le 24 février 2021
 
 | États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -426,7 +426,7 @@ Champ d’application le 11 juillet 2017
 | Barbade | 17 septembre | 2015 | 17 septembre | 2015 |
 | Bélarus | 9 juin | 2005 | 14 juin | 2005 |
 | Belgique |  |  |  |  |
-| [tab] Communauté flamande <sup>a</sup> | 24 octobre | 1997 | 24 octobre | 1997 |
+| [tab] Communauté flamande<sup>a</sup> | 24 octobre | 1997 | 24 octobre | 1997 |
 | Bénin | 31 décembre | 1974 | 2 janvier | 1975 |
 | Bhoutan | 4 février | 2003 | 19 octobre | 2003 |
 | Bolivie | 21 mai | 1975 | 21 mai | 1975 |
@@ -446,6 +446,7 @@ Champ d’application le 11 juillet 2017
 | [tab] Macao <sup>a</sup> <sup>c</sup> | 8 avril | 1980 | 17 septembre | 1981 |
 | Chypre | 4 septembre | 1974 | 12 janvier | 1975 |
 | Colombie | 12 juin | 1971 | 2 janvier | 1975 |
+| Comores | 16 septembre | 2017 A | 16 septembre | 2017 |
 | Congo (Brazzaville) | 29 juillet | 1977 | 20 septembre | 1979 |
 | Congo (Kinshasa) | 20 janvier | 1972 | 2 janvier | 1975 |
 | Corée (Nord) | 28 août | 1987 | 1<sup>er</sup> octobre | 1987 |
@@ -552,6 +553,7 @@ Champ d’application le 11 juillet 2017
 | Sierra Leone | 6 mai | 1974 | 2 janvier | 1975 |
 | Slovaquie | 22 janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 28 septembre | 1993 | 8 octobre | 1993 |
+| Somalie | 16 septembre | 2017 A | 16 septembre | 2017 |
 | Soudan | 18 avril | 1975 | 18 avril | 1975 |
 | Sri Lanka | 5 décembre | 1972 | 2 janvier | 1975 |
 | Suisse | 12 janvier | 1976 | 12 janvier | 1976 |
