@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "811.21"
 title: "Vollzugsverordnung zum Landratsbeschluss über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen"
 lang: "de"
-version: "2021-01-15"
-source: "https://www.lexfind.ch/tolv/195151/de"
+version: "2021-02-24"
+source: "https://www.lexfind.ch/tolv/200529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33152"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Härtefallmassnahmen werden nur Unternehmen gewährt, welche:
 1. die Anforderungen gemäss Bundesrecht; und
 2. die zusätzlichen kantonalen Voraussetzungen gemäss dieser Verordnung erfüllen.
 
-Stand: 15. Januar 2021
+Stand: 24. Februar 2021
 
 1
 
@@ -137,7 +137,7 @@ dass:
 gegenüber Aktionären, Gesellschafter oder nahestehenden Personen, welche einem Drittvergleich nicht standhalten;
 3. alle Angaben im eingereichten Formular wahr und vollständig sind;
 
-Stand: 15. Januar 2021
+Stand: 24. Februar 2021
 
 3
 
@@ -203,36 +203,33 @@ Versicherungsleistungen im Zusammenhang mit Covid-19 oder andere damit zusammenh
 
 § 13
 
-b) Priorisierung
+b) Priorisierung7
 
-1 Für nicht rückzahlbare Beiträge stehen kantonale Mittel von insgesamt
-1.47 Million Franken aus dem Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen zur Verfügung.
-2 Den Unternehmen, die ihr Gesuch bis am 15. Februar 2021 einreichen, werden grundsätzlich nicht rückzahlbare Beiträge gewährt.
-3 Reicht der Anteil gemäss Abs. 1 für diese Gesuche nicht aus, kann der
-überschiessende Betrag in Form von Bürgschaften gewährt werden, sofern der Rahmenkredit noch nicht ausgeschöpft ist. Die Entscheidungskommission entscheidet, inwieweit den einzelnen Unternehmen nicht
-rückzahlbare Beiträge oder Bürgschaften gewährt werden.
-4 Reicht der Rahmenkredit für die Gesuche gemäss Abs. 2 nicht aus,
-kann die Entscheidungskommission die beantragten Finanzhilfen kürzen
-oder ablehnen.
-5 Bei ihren Entscheiden gemäss Abs. 3 und 4 orientiert sich die Entscheidungskommission an folgenden Grundsätzen:
+1 Den Unternehmen, die ihr Gesuch bis am 15. Februar 2021 einreichen, werden grundsätzlich nicht rückzahlbare Beiträge gewährt.
+2 Reicht der Anteil für nicht rückzahlbare Beiträge gemäss § 4 Abs. 3
+der Notverordnung zur Zusatzfinanzierung von Härtefallmassnahmen für
+Unternehmen (Covid-19-Zusatzfinanzierungsnotverordnung)8 für diese
+Gesuche nicht aus, wird der überschiessende Betrag in Form von Bürgschaften gewährt werden. Die Entscheidungskommission entscheidet, inwieweit den einzelnen Unternehmen nicht rückzahlbare Beiträge oder
+Bürgschaften gewährt werden.
+3 Reichen die insgesamt zur Verfügung stehenden Mittel für die Gesuche gemäss Abs. 2 nicht aus, muss die Entscheidungskommission die
+beantragten Finanzhilfen kürzen oder ablehnen.
+4 Bei ihren Entscheiden gemäss Abs. 2 und 3 orientiert sich die Entscheidungskommission an folgenden Grundsätzen:
 1. Unternehmen aus Branchen, die in Art. 12 des Covid-19 Gesetzes2
 speziell erwähnt sind, sind zu bevorzugen;
-2. Bürgschaften haben in der Regel einen Darlehensbetrag von mindestens 100'000.- Franken abzusichern;
+2. Bürgschaften haben in der Regel einen Darlehensbetrag von mindestens 40'000.– Franken abzusichern;
+3. Unternehmen werden möglichst rechtsgleich behandelt, wobei die
+Unterschiede in der Vermögens- und Kapitalsituation, der Geschäftstätigkeit sowie der vorhandenen Liquidität zu berücksichtigen
+sind.
 
-Stand: 15. Januar 2021
+Stand: 24. Februar 2021
 
 5
 
 811.21
-3.
 
 kantonale Covid-19-Härtefallverordnung
 
-Unternehmen werden möglichst rechtsgleich behandelt, wobei die
-Unterschiede in der Vermögens- und Kapitalsituation, der Geschäftstätigkeit sowie der vorhandenen Liquidität zu berücksichtigen
-sind.
-
-6 Gesuche, die nach dem 15. Februar 2021 eingehen, werden nach
+5 Gesuche, die nach dem 15. Februar 2021 eingehen, werden nach
 dem Eingangsdatum priorisiert.
 
 § 14
@@ -249,9 +246,9 @@ dem Finanzdirektor sowie einer durch den Vorstand des Nidwaldner Gewerbeverbande
 7. Auszahlung nicht rückzahlbarer Beiträge
 
 1 Der Kanton zahlt die nicht rückzahlbaren Beiträge direkt an die Gesuchstellerin beziehungsweise den Gesuchsteller aus.
-2 Wird einem Unternehmen zusätzlich eine Bürgschaft gewährt, erfolgt
-die Auszahlung der nicht rückzahlbaren Beiträge erst nach Auszahlung
-des Darlehens durch die Bank.
+2
+
+Aufgehoben7
 
 § 16
 
@@ -269,13 +266,7 @@ der Zusicherung durch den Kanton zu erfolgen.
 5 Die Banken sind verpflichtet, dem Kanton jeweils eine Kopie der Korrespondenz einschliesslich dem unterschriebenen Darlehensvertrag mit
 der Darlehensnehmerin zuzustellen.
 
-6
-
-kantonale Covid-19-Härtefallverordnung
-
 § 17
-
-811.21
 
 b) Ablehnung eines Kredits
 
@@ -283,6 +274,13 @@ b) Ablehnung eines Kredits
 Ablehnung ist zu begründen.
 2 Unternehmen, denen kein Darlehen gewährt wird, können sich beim
 Kanton melden.
+
+6
+
+kantonale Covid-19-Härtefallverordnung
+
+811.21
+
 3 Die NKB zahlt den bewilligten Betrag auf Antrag des Kantons aus, falls
 die Bank eines Unternehmens den Kredit nicht gewährt und die Entscheidungskommission die Zusicherung nach erneuter Prüfung unter Einbezug der NKB erteilt.
 
@@ -290,8 +288,10 @@ die Bank eines Unternehmens den Kredit nicht gewährt und die Entscheidungskommi
 
 9. Formulare, Richtlinien
 
-1 Die Volkswirtschaftsdirektion ist für die Erstellung der erforderlichen
+Die Volkswirtschaftsdirektion ist für die Erstellung der erforderlichen
 Formulare und Richtlinien verantwortlich.
+1
+
 2 Sie sorgt für die Information der Unternehmen und Banken im Kanton
 Nidwalden.
 
@@ -313,7 +313,7 @@ Inkrafttreten, Übergangsbestimmung
 1 Diese Verordnung tritt am 1. Januar 2021 in Kraft; sie wird am 23. Dezember 2020 zusätzlich ausserordentlich im Internet veröffentlicht.
 2 Die Entscheidungskommission darf erst nach Inkrafttreten des Landratsbeschlusses vom 16. Dezember 2020 über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen3 nicht rückzahlbare Beiträge gewähren beziehungsweise Bürgschaften zusichern.
 
-Stand: 15. Januar 2021
+Stand: 24. Februar 2021
 
 7
 
@@ -335,6 +335,11 @@ SR 220
 6
 Fassung gemäss Regierungsratsbeschluss vom 14. Januar 2021, A 2021, 125; in Kraft
 seit 15. Januar 2021
+7
+Fassung gemäss Regierungsratsbeschluss vom 23. Februar 2021, A 2021, 398; in Kraft
+seit 24. Februar 2021
+8
+NG 811.4
 2
 
 8
