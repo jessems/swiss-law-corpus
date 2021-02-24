@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convention du 20 mai 1987 relative à un régime de transit commun (avec appendices et prot. add.)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210101-fr-xml-1.xml"
+version: "2021-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210225/fr/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210225-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 28 octobre 1987
 
 Entrée en vigueur le 1<sup>er</sup> janvier 1988
 
-(Etat le 1<sup>er</sup> janvier 2021)
+(Etat le 25 février 2021)
 
 La République d’Autriche, la République de Finlande, la République d’Islande, le Royaume de Norvège, le Royaume de Suède, la Confédération suisse <br>(ci-après dénommés «pays de l’AELE»)<br>et<br>la Communauté économique européenne <br>(ci-après dénommée «Communauté»),
 
@@ -7646,23 +7646,20 @@ requérante désignée ci-dessus, demande par la présente
 | <sup>2</sup> | Personne physique ou morale |  |  |  |  |  |  |  |
 | <sup>3</sup> | En cas de titre exécutoire global, indiquer le montant des créances de nature différente. |  |  |  |  |  |  |  |
 
-Champ d’application le 1
-
-er
-
-février 2016
+Champ d’application le 25 février 2021
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Islande <sup>a</sup> | 28 octobre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Macédoine du Nord | 28 mai | 2015 A | 1<sup>er</sup> juillet | 2015 |
 | Norvège <sup>a</sup> | 31 juillet | 1987 | 1<sup>er</sup> janvier | 1988 |
+| Royaume-Uni | 1<sup>er</sup> janvier | 2021 A | 1<sup>er</sup> janvier | 2021 |
 | Serbie | 9 décembre | 2015 A | 1<sup>er</sup> février | 2016 |
 | Suisse <sup>a</sup> | 28 octobre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Turquie | 1<sup>er</sup> décembre | 2012 A | 1<sup>er</sup> décembre | 2012 |
-| Union européenne <sup>b</sup> | 15 juin | 1987 | 1<sup>er</sup> janvier | 1988 |
+| Union européenne (UE) <sup>b</sup> | 15 juin | 1987 | 1<sup>er</sup> janvier | 1988 |
 | <sup>a</sup>Membre de l’AELE. |  |  |  |  |
-| <sup>b</sup>Membres de l’Union européenne: Allemagne, Autriche, Belgique, Bulgarie, Chypre, Croatie, Danemark, Espagne, Estonie, Finlande, France, Grèce, Hongrie, Irlande, Italie, Lettonie, Lituanie, Luxembourg, Malte, Pays-Bas, Pologne, Portugal, République tchèque, Roumanie, Royaume-Uni, Slovaque, Slovénie, Suède. |  |  |  |  |
+| <sup>b</sup>Membres de l’Union européenne: Allemagne, Autriche, Belgique, Bulgarie, Chypre, Croatie, Danemark, Espagne, Estonie, Finlande, France, Grèce, Hongrie, Irlande, Italie, Lettonie, Lituanie, Luxembourg, Malte, Pays-Bas, Pologne, Portugal, République tchèque, Roumanie, Slovaquie, Slovénie, Suède. |  |  |  |  |
 
 [^1]: Cette Conv. comprenait primitivement les parties contractantes suivantes: la CEE, la République d’Autriche, la République de Finlande, la République d’Islande, le Royaume de Norvège, le Royaume de Suède et la Confédération suisse. La République d’Autriche, la République de Finlande et le Royaume de Suède ont adhéré aux Communautés européennes le 1er janv. 1995 et, depuis cette date, ne sont plus des parties contractantes autonomes à la Conv. La Pologne, la Slovaquie, la Tchéquie et la Hongrie ont adhéré à la Conv. le 1er juil. 1996 (RO 1996 2508). Suite à leur adhésion à l’UE, ces 4 pays ne sont plus des parties contractantes autonomes à la Conv. depuis le 1er mai 2004. Sont également parties contractantes la République de Croatie depuis le 1er juil. 2012 (RO 2013 81), la République de Turquie depuis le 1er déc. 2012 (RO 2013 827), la Macédoine depuis le 1er juil 2015 (RO 2015 5967) et la Serbie depuis le 1er fév. 2016 (RO 2016 535).
 [^2]: Art. 1 al. 1 let. b de l’AF du 8 oct. 1987 (RO 1988 300).
