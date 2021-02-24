@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convenzione del 20 maggio 1987 relativa ad un regime comune di transito (con appendici e Protocollo addizionale)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210101-it-xml-1.xml"
+version: "2021-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210225/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210225-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987
 
 Entrata in vigore il 1° gennaio 1988
 
-(Stato 1° gennaio 2021)
+(Stato 25 febbraio 2021)
 
 La Repubblica d’Austria, la Repubblica di Finlandia, la Repubblica d’Islanda,<br>il Regno di Norvegia, il Regno di Svezia, la Confederazione Svizzera (in seguito <br>denominati «Paesi AELS») e la Comunità economica europea (in seguito denominata «Comunità»),
 
@@ -6122,7 +6122,9 @@ Le caselle dell’elenco degli articoli possono essere ingrandite in senso verti
 - c) Casella articolo (1/6) – numero d’ordine dell’articolo corrente;
 - d) Casella Codice metodo pagamento spese di trasporto(4/2) – inserire il codice del metodo di pagamento delle spese di trasporto.
 
-Allegato B2 bis dell’appendice III bis
+Allegato B2 bis dell’appendice III
+
+bis
 
 # Requisiti comuni in materia di dati per T2L/T2LF come prova della posizione doganale di merci unionali
 
@@ -6383,9 +6385,11 @@ Ai fini del presente dato le casse mobili e i semirimorchi utilizzati per il tra
 
 Se del caso, per i container contemplati dalla norma ISO 6346, l’identificativo (prefisso) assegnato dall’Ufficio internazionale dei contenitori e del trasporto intermodale (*Bureau international des containers* – BIC) viene fornito in aggiunta al numero di identificazione del container.
 
-Per le casse mobili e i semirimorchi si utilizza il codice ILU (*Intermodal Loading Units*) quale introdotto dalla norma europea EN 13044.
+Per le casse mobili e i semirimorchi si utilizza il codice ILU (*Intermodal Loading*Units) quale introdotto dalla norma europea EN 13044.
 
-Allegato B3 bis dell’appendice III bis
+Allegato B3 bis dell’appendice III
+
+bis
 
 # Formato e codici dei requisiti comuni in materia di dati per T2L/T2LF come prova della posizione doganale di merci unionali
 
@@ -6425,7 +6429,7 @@ Esempi di lunghezze e formati del campo:
 
 7. La cardinalità a livello di articolo nella tabella di cui al titolo II del presente allegato indica il numero di volte in cui il dato può essere ripetuto in relazione all’articolo nella prova della posizione doganale di merci unionali in questione.
 
-## Titolo II: Formati e cardinalità dei requisiti comuni in materia di dati per la prova della posizione doganale di merci unionali
+# Titolo II: Formati e cardinalità dei requisiti comuni in materia di dati per la prova della posizione doganale di merci unionali
 
 | Numero d’ordine del dato | Denominazione del dato | Formato del dato (tipo/lunghezza) | Elenco dei codici nel titolo III (S/N) | Cardinalità a livello di intestazione | Cardinalità a livello di articolo | Note |
 |---|---|---|---|---|---|---|
@@ -6458,7 +6462,7 @@ Esempi di lunghezze e formati del campo:
 | 7/2 | Container | n1 | S | 1x |  |  |
 | 7/10 | Numero di identificazione del container | an..17 | N | 9999x | 9999x |  |
 
-## Titolo III: Codici relativi ai requisiti comuni in materia di dati per la prova della posizione doganale di merci unionali
+# Titolo III: Codici relativi ai requisiti comuni in materia di dati per la prova della posizione doganale di merci unionali
 
 Il presente titolo contiene i codici da utilizzare per le prove standard su supporto cartaceo della posizione doganale di merci unionali.
 
@@ -7620,19 +7624,20 @@ richiedente designata qui sopra, domanda con la presente
 | <sup>2</sup> Persona fisica o giuridica. |  |  |  |  |  |  |  |  |  |  |  |
 | <sup>3</sup> In caso di titolo esecutivo globale, indicare l’importo dei crediti di natura differente. |  |  |  |  |  |  |  |  |  |  |  |
 
-Campo d’applicazione il 1° febbraio 2016
+Campo d’applicazione il 25 febbraio 2021
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Statipartecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Islanda <sup>a</sup> | 28 ottobre | 1987 | 1° gennaio | 1988 |
 | Macedonia del Nord | 28 maggio | 2015 A | 1° luglio | 2015 |
 | Norvegia <sup>a</sup> | 31 luglio | 1987 | 1° gennaio | 1988 |
+| Regno Unito | 1° gennaio | 2021 A | 1° gennaio | 2021 |
 | Serbia | 9 dicembre | 2015 A | 1° febbraio | 2016 |
 | Svizzera <sup>a</sup> | 28 ottobre | 1987 | 1° gennaio | 1988 |
 | Turchia | 1° dicembre | 2012 A | 1° dicembre | 2012 |
 | Unione europea <sup>b</sup> | 15 giugno | 1987 | 1° gennaio | 1988 |
-| <sup>a</sup> Stato partecipante dell’AELS. |  |  |  |  |
-| <sup>b</sup>Membri dell’Unione europea: Austria, Belgio, Bulgaria, Cipro, Croazia, Danimarca, Estonia, Finlandia, Francia, Germania, Grecia, Irlanda, Italia, Lettonia, Lituania, Lussemburgo, Malta, Paesi Bassi, Polonia, Portogallo, Regno Unito, Repubblica ceca, Romania, Slovacchia, Slovenia, Spagna, Svezia, Ungheria. |  |  |  |  |
+| <sup>a</sup>Stato partecipante dell’AELS. |  |  |  |  |
+| <sup>b</sup> Membri dell’Unione europea: Austria, Belgio, Bulgaria, Cipro, Croazia, Danimarca, Estonia, Finlandia, Francia, Germania, Grecia, Irlanda, Italia, Lettonia, Lituania, Lussemburgo, Malta, Paesi Bassi, Polonia, Portogallo, Repubblica ceca, Romania, <br>Slovacchia, Slovenia, Spagna, Svezia, Ungheria. |  |  |  |  |
 
 [^1]: La Conv. concerneva originariamente le seguenti Parti contraenti: Comunità economica europea, Repubblica d’Austria, Repubblica di Finlandia, Repubblica d’Islanda, Regno di Norvegia, Regno di Svezia e Confederazione Svizzera. Il 1° gen. 1995, la Repubblica d’Austria, la Repubblica di Finlandia e il Regno di Svezia hanno aderito alle Comunità europee e da tale data non sono più Parti contraenti autonome della Conv. Il 1° lug. 1996, la Repubblica di Polonia, la Repubblica slovacca, la Repubblica ceca e la Repubblica di Ungheria hanno aderito alla Conv. (RU 1996 2508). Con l’adesione all’Unione Europea, dal 1° mag. 2004 questi paesi non sono più Parti contraenti autonome della Conv. La Repubblica di Croazia ha aderito alla Conv. il 1° lug. 2012 (RU 2013 81), la Repubblica della Turchia il 1° dic. 2012 (RU 2013 827), l’ex Repubblica Jugoslava di Macedonia il 1° lug. 2015 (RU 2015 5967) e la Repubblica di Serbia il 1° feb. 2016 (RU 2016 535).
 [^2]: Art. 1 n. 1 lett. b del DF dell’8 ott. 1987 (RU 1988 300).

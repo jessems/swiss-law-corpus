@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Übereinkommen vom 20. Mai 1987 über ein gemeinsames Versandverfahren (mit Anlagen und Zusatzprotokoll)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210101-de-xml-1.xml"
+version: "2021-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210225/de/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210225-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Originaltext
 
 Abgeschlossen am 20. Mai 1987 <br>Von der Bundesversammlung genehmigt am 8. Oktober 1987[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1987 <br>In Kraft getreten am 1. Januar 1988
 
-(Stand am 1. Januar 2021)
+(Stand am 25. Februar 2021)
 
 Die Republik Österreich, die Republik Finnland, die Republik Island, <br>das Königreich Norwegen, das Königreich Schweden und die Schweizerische <br>Eidgenossenschaft (nachstehend «EFTA-Länder» genannt) und die Europäische Wirtschaftsgemeinschaft (nachstehend «Gemeinschaft» genannt),
 
@@ -1137,7 +1137,7 @@ Die Bewilligungen gemäss Artikel 55 Absatz 1 Buchstabe f werden nur Antragstell
 
 - (a) der Antragsteller ist ein Eisenbahnunternehmen;
 - (b) der Antragsteller ist im Zollgebiet einer Vertragspartei ansässig;
-- (c) der Antragsteller nimmt das Versandverfahren regelmässig in Anspruch, oder die zuständige Zollbehörde weiss, dass er seinen Verpflichtungen aus dem Verfahren nachkommen kann; und
+- (c) der Antragsteller nimmt das Versandverfahren regelmässig in Anspruch, <br> oder die zuständige Zollbehörde weiss, dass er seinen Verpflichtungen aus dem Verfahren nachkommen kann; und
 - (d) der Antragsteller hat keine schwerwiegenden oder wiederholten Zuwiderhandlungen gegen die Zoll- oder Steuervorschriften begangen.
 
 <sup>5.</sup>
@@ -4327,7 +4327,7 @@ Vorbehaltlich etwaiger besonderer Vorschriften über den Einsatz von Datenverarb
 
 Siehe Anhang B6 Titel III
 
-Anhang B3 zu Anlage IIIa
+Anhang B3 zu Anlage III
 
 # In den Vordrucken zur Ausstellung des Papiers zum Nachweis des zollrechtlichen Status von Unionswaren zu verwendende Codes
 
@@ -5198,7 +5198,7 @@ Der/Die Unterzeichnete verpflichtet sich, die Wahldomizile beizubehalten oder ei
 
 Zollstelle der Sicherheitsleistung
 
-Verpflichtungserklärung des Bürgen genehmigt am ……………. für das Zollverfahren mit der Zollanmeldung/Anmeldung zur vorübergehenden Verwahrung Nr. …………… vom …………… (10)
+Verpflichtungserklärung des Bürgen genehmigt am ................ für das Zollverfahren mit der Zollanmeldung/Anmeldung zur vorübergehenden Verwahrung Nr. ............... vom ............... (10)
 
 (Stempel und Unterschrift)
 
@@ -5318,7 +5318,7 @@ Der Höchstbetrag der Sicherheitsleistung setzt sich zusammen aus einem Betrag i
 
 - a) vorübergehende Verwahrung – ...,
 - b) Unionsversandverfahren/gemeinsames Versandverfahren – ...,
-- c) Zolllagerverfahren – …,
+- c) Zolllagerverfahren – ...,
 - d) vorübergehende Verwendung mit vollständiger Befreiung von den Einfuhrabgaben – ...,
 - e) aktive Veredelung – ...,
 - f) Endverwendung – ... (9),
@@ -6324,7 +6324,7 @@ Falls zutreffend ist bei Containern gemäss ISO-Norm Nr. 6346 die vom Bureau Int
 
 Bei Wechselbehältern und Sattelanhängern ist der durch die europäische Norm EN 13044 eingeführte ILU-Code (Code zur Identifizierung intermodaler Ladeeinheiten) zu verwenden.
 
-Anhang B3a zu Anlage III
+Anhang B3a zu Anlage IIIa
 
 # Formate und Codes der gemeinsamen Datenanforderungen für T2L/T2LF als Nachweise des zollrechtlichen Status von Unionswaren
 
@@ -7585,7 +7585,7 @@ den Erlass von Sicherungsmassnahmen hinsichtlich der nachstehend bezeichneten Pe
 | <sup>2</sup> | Natürliche oder juristische Person |  |  |  |  |  |  |  |
 | <sup>3</sup> | Sofern es sich um einen globalen Vollstreckungstitel handelt, sind die Forderungsbeträge getrennt nach Forderungen aufzuführen. |  |  |  |  |  |  |  |
 
-Geltungsbereich am 1. Februar 2016
+Geltungsbereich am 25. Februar 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -7596,7 +7596,8 @@ Geltungsbereich am 1. Februar 2016
 | Schweiz <sup>b</sup> | 28. Oktober | 1987 | 1. Januar | 1988 |
 | Serbien | 9. Dezember | 2015 B | 1. Februar | 2016 |
 | Türkei | 1. Dezember | 2012 B | 1. Dezember | 2012 |
-| <sup>a</sup>Mitglieder der Europäischen Union: Belgien, Bulgarien, Dänemark, Deutschland, Estland, Finnland, Frankreich, Griechenland, Irland, Kroatien, Italien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien Spanien, Tschechische Republik, Ungarn, Vereinigtes Königreich, Zypern.<sup>b</sup>Mitglied der EFTA. |  |  |  |  |
+| Vereinigtes Königreich | 1. Januar | 2021 B | 1. Januar | 2021 |
+| <sup>a</sup>Mitglieder der Europäischen Union: Belgien, Bulgarien, Dänemark, Deutschland, Estland, Finnland, Frankreich, Griechenland, Irland, Kroatien, Italien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien, Spanien, Tschechische Republik, Ungarn, Zypern.<sup>b</sup>Mitglied der EFTA. |  |  |  |  |
 
 [^1]: Das Übereink. umfasste ursprünglich folgende Vertragsparteien: Europäische Wirtschaftsgemeinschaft, Republik Österreich, Republik Finnland, Republik Island, Königreich Norwegen, Königreich Schweden und Schweizerische Eidgenossenschaft. Die Republik Österreich, die Republik Finnland und das Königreich Schweden sind am 1. Jan. 1995 den Europäischen Gemeinschaften beigetreten und sind seither nicht mehr selbständige Vertragsparteien des Übereink. Die Republik Polen, die Slowakische Republik, die Tschechische Republik und die Republik Ungarn sind dem Übereink. am 1. Juli 1996 beigetreten (AS 1996 2508). Mit dem Beitritt zur Europäischen Union, sind diese vier Länder seit dem 1. Mai 2004 nicht mehr selbständige Vertragsparteien des Übereinkommens. Die Republik Kroatien ist dem Übereink. am 1. Juli 2012 beigetreten (AS 2013 81), die Republik Türkei am 1. Dez. 2012 (AS 2013 827), die ehemalige jugoslawische Republik Mazdonien (heute: Nordmazedonien) am 1. Juli 2015 (AS 2015 5967) und die Republik Serbien am 1. Febr. 2016 (AS 2016 535).
 [^2]: Art. 1 Abs. 1 Bst. b des BB vom 8. Okt. 1987 (AS 1988 300).
