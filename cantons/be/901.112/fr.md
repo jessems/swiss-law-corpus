@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "901.112"
 title: "Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-02-04"
-source: "https://www.lexfind.ch/tolv/199057/fr"
+version: "2021-02-25"
+source: "https://www.lexfind.ch/tolv/200062/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33096"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 cantonale concernant les mesures destinées aux entreprises pour les cas
 de rigueur en lien avec l'épidémie de COVID-19 (Ordonnance cantonale
 sur les cas de rigueur)
-du 18.12.2020 (état au 04.02.2021)
+du 18.12.2020 (état au 25.02.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 12 de la loi fédérale du 25 septembre 2020 sur les bases légales
@@ -88,31 +88,46 @@ a été réalisé entre le 1er janvier 2018 et le 29 février 2020.
 Art. 4
 Coûts fixes *
 1
-Sont considérés comme coûts fixes au sens de la présente ordonnance tous
-les coûts indépendants du chiffre d'affaires, sans les salaires et les cotisations
-à l'AVS, à l'AI, aux APG et à l'AC, en particulier *
+Sont considérés comme coûts fixes pour le calcul du soutien immédiat et des
+cautionnements tous les coûts indépendants du chiffre d'affaires, sans les
+amortissements comptables, les salaires et les cotisations à l'AVS, à l'AI, aux
+APG et à l'AC, en particulier *
 a*
+b*
+c*
+d*
+e*
+f*
+g*
+h*
+i*
 
-les cotisations de l'employeur à la prévoyance professionnelle et aux allocations familiales,
-b * les loyers, fermages et échéances de leasing,
-c * les taxes,
-d * les coûts d'entretien,
-e * les frais d'assurance,
-f * les frais administratifs,
-g * les coûts de publicité et de marketing,
-h * les charges financières.
+les cotisations de l'employeur pour la prévoyance professionnelle, les allocations familiales, l'assurance d'indemnités journalières en cas de maladie et l'assurance-accidents,
+les loyers, fermages et échéances de leasing,
+les taxes,
+les coûts d'entretien,
+les frais d'assurance,
+les frais administratifs,
+les coûts de publicité et de marketing,
+les charges financières,
+les amortissements financiers.
+
+3
 2
+
+901.112
 Sont déduites des coûts fixes énumérés à l'alinéa 1 *
+
 a
 b
 
 les remises de loyer ou de fermage,
 d'autres indemnités en lien avec l'épidémie de COVID-19.
-
 3
-
-901.112
-
+Sont considérés comme amortissements au sens de l'alinéa 1, lettre i les
+remboursements périodiques convenus contractuellement de crédits contractés pour acquérir des immobilisations corporelles. Ne sont pas considérés
+comme tels les remboursements exceptionnels, les remboursements des crédits COVID-19 de la Confédération et les paiements destinés à des sociétés du
+groupe directement ou indirectement liées ainsi qu'à des associés. *
 Art. 4a *
 Entreprises particulièrement touchées
 1
@@ -129,14 +144,14 @@ Art. 5
 Conditions formelles
 1
 L'entreprise doit prouver qu'elle
-a
+a*
+
+revêt la forme juridique d’une entreprise individuelle, d’une société de personnes ou d’une personne morale;
+a1 * avait son siège principal dans le canton de Berne au 1 er octobre 2020;
 b
-c
-
-revêt la forme juridique d’une entreprise individuelle, d’une société de personnes ou d’une personne morale ayant son siège principal dans le canton;
 dispose d’un numéro d’identification des entreprises (IDE);
+c
 a été créée avant le 1er mars 2020 et est inscrite au registre du commerce.
-
 Art. 6
 Conditions générales
 1
@@ -152,6 +167,10 @@ que la Confédération, des cantons ou des communes de plus de
 12'000 habitants et habitantes ne détiennent pas au total plus de dix pour
 cent de son capital.
 
+901.112
+
+4
+
 Art. 7
 Conditions d'octroi d'un soutien immédiat
 1
@@ -166,16 +185,11 @@ est rentable ou viable au sens de l'alinéa 2.
 Sont réputées rentables ou viables les entreprises qui
 a*
 b
-
-…
-ne font pas l'objet d'une procédure de faillite ou d'une liquidation au moment du dépôt de la demande;
-
-901.112
 c*
 d*
 
-4
-
+…
+ne font pas l'objet d'une procédure de faillite ou d'une liquidation au moment du dépôt de la demande;
 ne faisaient pas, au 15 mars 2020, l'objet d'une procédure de poursuite
 relative à des cotisations sociales;
 ont acquitté les cotisations sociales qui étaient en poursuite avant le 15
@@ -214,33 +228,35 @@ Subsidiarité des mesures pour les cas de rigueur
 L'entreprise doit prouver *
 
 a*
+b*
 
 qu'elle a pris les mesures nécessaires pour protéger ses liquidités et sa
 base de capital;
-b * qu'elle n'a pas droit aux aides financières actuelles ou futures au titre du
+qu'elle n'a pas droit aux aides financières actuelles ou futures au titre du
 COVID-19 accordées spécifiquement par la Confédération, notamment
 aux domaines de la culture, du sport, des transports publics ou des médias;
-c * que son chiffre d'affaires sur douze mois consécutifs entre le 1 er janvier
-2020 et le dépôt de la demande est inférieur à 60 pour cent du chiffre d'affaires au sens de l'article 3 en raison des mesures ordonnées par les autorités aux fins de la lutte contre l’épidémie de COVID-19.
-2a
-Les entreprises particulièrement touchées au sens de l'article 4a ne sont pas
-tenues d'apporter les preuves exigées à l'alinéa 2, lettres a et c. *
-3
-
-Parmi les mesures au sens de l'alinéa 2, lettre a figure en particulier la renonciation aux décisions suivantes à compter du 1er juillet 2020:
-a
-
-distribution de dividendes ou de tantièmes,
 
 5
 
 901.112
 
+que son chiffre d'affaires sur douze mois consécutifs entre le 1 er janvier
+2020 et le dépôt de la demande est inférieur à 60 pour cent du chiffre d'affaires au sens de l'article 3 en raison des mesures ordonnées par les autorités aux fins de la lutte contre l’épidémie de COVID-19.
+2a
+Les entreprises particulièrement touchées au sens de l'article 4a ne sont pas
+tenues d'apporter les preuves exigées à l'alinéa 2, lettres a et c. *
+c*
+
+3
+
+Parmi les mesures au sens de l'alinéa 2, lettre a figure en particulier la renonciation aux décisions suivantes à compter du 1er juillet 2020:
+a
 b
 c
 d
 e
 
+distribution de dividendes ou de tantièmes,
 restitution volontaire de prêts contractés par la société auprès d'associés,
 octroi de prêts à des associés,
 réduction du capital de la société,
@@ -273,6 +289,10 @@ considérables.
 Les entreprises particulièrement touchées au sens de l'article 4a ne sont pas
 tenues d'apporter la garantie exigée à l'alinéa 1, lettres b et d. *
 
+901.112
+
+6
+
 3 Étendue du soutien
 Art. 11
 
@@ -284,14 +304,6 @@ du cautionnement est exclu. *
 
 Le versement d'un soutien immédiat à plusieurs reprises ou l'octroi de plusieurs cautionnements sont exclus. La reconsidération ou la révision au sens
 de l'article 56 de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)1) sont réservées. *
-1)
-
-RSB 155.21
-
-901.112
-
-6
-
 2
 
 Au surplus, les dispositions de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)2) s'appliquent.
@@ -314,7 +326,17 @@ et le dépôt de la demande ainsi que selon la durée de la cessation d'activit�
 Les entreprises qui demandent un soutien immédiat à la fois en vertu de l'ali néa 1 et de l'alinéa 1a doivent retenir comme période au sens de l'article 9, alinéa 2, lettre c celle allant du 1 er janvier 2020 au 31 décembre 2020 et faire valoir les coûts fixes visés à l'alinéa 1a échus durant cette période. *
 2
 
+1)
+2)
+
 Il peut être versé en plusieurs tranches.
+
+RSB 155.21
+RSB 641.1
+
+7
+
+901.112
 
 Art. 13
 Cautionnements
@@ -337,14 +359,6 @@ La durée maximale du cautionnement est limitée à dix ans.
 
 Des cautionnements ne sont accordés que si la Confédération ne met pas en
 place de nouveau programme de cautionnement.
-
-2)
-
-RSB 641.1
-
-7
-
-901.112
 
 4 Compétences et exécution
 Art. 14
@@ -373,6 +387,10 @@ Les demandes de cautionnements doivent être déposées d'ici au 31 juillet
 
 Les demandes déposées après expiration du délai ne sont pas recevables.
 
+901.112
+
+8
+
 Art. 16
 Communication des données
 1
@@ -395,9 +413,9 @@ recours contre les décisions sur opposition.
 
 Au surplus, les dispositions de la LPJA s'appliquent. *
 
-901.112
-
-8
+Art. 17a * Frais de procédure
+1
+Les procédures de demande et d'opposition sont gratuites.
 
 5 Dispositions finales
 Art. 18
@@ -414,6 +432,14 @@ Publication extraordinaire
 La présente ordonnance est publiée en application des articles 7 et 8 de la loi
 du 18 janvier 1993 sur les publications officielles (LPO) 1) (publication extraordinaire).
 
+1)
+
+RSB 103.1
+
+9
+
+901.112
+
 T1 Disposition transitoire de la modification du 15.01.2021 *
 Art. T1-1 *
 1
@@ -426,19 +452,21 @@ Art. T2-1 *
 Les demandes pendantes à l'entrée en vigueur de la présente modification
 sont traitées selon le nouveau droit.
 
+T3 Disposition transitoire de la modification du 24.02.2021 *
+Art. T3-1 *
+1
+Les demandes pendantes à l'entrée en vigueur de la présente modification
+sont traitées selon le nouveau droit.
+
 Berne, le 18 décembre 2020
-
-1)
-
-RSB 103.1
 
 Au nom du Conseil-exécutif,
 le président: Schnegg
 le chancelier: Auer
 
-9
-
 901.112
+
+10
 
 Tableau des modifications par date de décision
 Décision
@@ -659,7 +687,7 @@ modifié
 21-003
 21-011
 
-901.112
+11
 Décision
 03.02.2021
 03.02.2021
@@ -667,8 +695,18 @@ Décision
 03.02.2021
 03.02.2021
 03.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
-10
+901.112
 Entrée en vigueur
 04.02.2021
 04.02.2021
@@ -676,6 +714,16 @@ Entrée en vigueur
 04.02.2021
 04.02.2021
 04.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
 
 Elément
 
@@ -689,6 +737,16 @@ Art. 11 al. 1a
 Art. 17 al. 3
 Titre T2
 Art. T2-1
+Art. 4 al. 1
+Art. 4 al. 1, a
+Art. 4 al. 1, h
+Art. 4 al. 1, i
+Art. 4 al. 3
+Art. 5 al. 1, a
+Art. 5 al. 1, a1
+Art. 17a
+Titre T3
+Art. T3-1
 
 modifié
 modifié
@@ -696,6 +754,16 @@ introduit
 modifié
 introduit
 introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
 
 21-011
 21-011
@@ -703,10 +771,20 @@ introduit
 21-011
 21-011
 21-011
-
-11
+21-014
+21-014
+21-014
+21-014
+21-014
+21-014
+21-014
+21-014
+21-014
+21-014
 
 901.112
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -720,6 +798,8 @@ Art. 2a al. 1
 Art. 3 al. 1a
 Art. 4
 Art. 4 al. 1
+Art. 4 al. 1
+Art. 4 al. 1, a
 Art. 4 al. 1, a
 Art. 4 al. 1, b
 Art. 4 al. 1, c
@@ -728,8 +808,13 @@ Art. 4 al. 1, e
 Art. 4 al. 1, f
 Art. 4 al. 1, g
 Art. 4 al. 1, h
+Art. 4 al. 1, h
+Art. 4 al. 1, i
 Art. 4 al. 2
+Art. 4 al. 3
 Art. 4a
+Art. 5 al. 1, a
+Art. 5 al. 1, a1
 Art. 7 al. 2, a
 Art. 7 al. 2, c
 Art. 7 al. 2, d
@@ -747,13 +832,6 @@ Art. 10 al. 1, d
 Art. 10 al. 2
 Art. 10 al. 2
 Art. 11 al. 1
-Art. 11 al. 1
-Art. 11 al. 1a
-Art. 12 al. 1
-Art. 12 al. 1a
-Art. 12 al. 1b
-Art. 13 al. 1
-Art. 15 al. 2
 
 18.12.2020
 15.01.2021
@@ -762,6 +840,9 @@ Art. 15 al. 2
 15.01.2021
 15.01.2021
 15.01.2021
+24.02.2021
+15.01.2021
+24.02.2021
 15.01.2021
 15.01.2021
 15.01.2021
@@ -769,9 +850,13 @@ Art. 15 al. 2
 15.01.2021
 15.01.2021
 15.01.2021
+24.02.2021
+24.02.2021
 15.01.2021
+24.02.2021
 15.01.2021
-15.01.2021
+24.02.2021
+24.02.2021
 15.01.2021
 15.01.2021
 15.01.2021
@@ -788,13 +873,6 @@ Art. 15 al. 2
 15.01.2021
 15.01.2021
 03.02.2021
-15.01.2021
-03.02.2021
-03.02.2021
-15.01.2021
-15.01.2021
-15.01.2021
-15.01.2021
 15.01.2021
 
 Entrée en vigueur
@@ -805,6 +883,9 @@ Entrée en vigueur
 18.01.2021
 18.01.2021
 18.01.2021
+25.02.2021
+18.01.2021
+25.02.2021
 18.01.2021
 18.01.2021
 18.01.2021
@@ -812,9 +893,13 @@ Entrée en vigueur
 18.01.2021
 18.01.2021
 18.01.2021
+25.02.2021
+25.02.2021
 18.01.2021
+25.02.2021
 18.01.2021
-18.01.2021
+25.02.2021
+25.02.2021
 18.01.2021
 18.01.2021
 18.01.2021
@@ -831,13 +916,6 @@ Entrée en vigueur
 18.01.2021
 18.01.2021
 04.02.2021
-18.01.2021
-04.02.2021
-04.02.2021
-18.01.2021
-18.01.2021
-18.01.2021
-18.01.2021
 18.01.2021
 
 Modification
@@ -856,10 +934,17 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
 introduit
 introduit
 introduit
 introduit
+modifié
 introduit
 abrogé
 modifié
@@ -875,13 +960,6 @@ modifié
 introduit
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
 introduit
 modifié
 modifié
@@ -893,6 +971,9 @@ modifié
 21-003
 21-003
 21-003
+21-014
+21-003
+21-014
 21-003
 21-003
 21-003
@@ -900,9 +981,13 @@ modifié
 21-003
 21-003
 21-003
+21-014
+21-014
 21-003
+21-014
 21-003
-21-003
+21-014
+21-014
 21-003
 21-003
 21-003
@@ -920,58 +1005,101 @@ modifié
 21-003
 21-011
 21-003
-21-011
-21-011
-21-003
-21-003
-21-003
-21-003
-21-003
+
+13
 
 901.112
-
-12
 
 Elément
 
 Décision
 
+Art. 11 al. 1
+Art. 11 al. 1a
+Art. 12 al. 1
+Art. 12 al. 1a
+Art. 12 al. 1b
+Art. 13 al. 1
+Art. 15 al. 2
 Art. 15 al. 3
 Art. 17 al. 3
+Art. 17a
 Titre T1
 Art. T1-1
 Titre T2
 Art. T2-1
+Titre T3
+Art. T3-1
 
-15.01.2021
-03.02.2021
-15.01.2021
-15.01.2021
 03.02.2021
 03.02.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+03.02.2021
+24.02.2021
+15.01.2021
+15.01.2021
+03.02.2021
+03.02.2021
+24.02.2021
+24.02.2021
 
 Entrée en vigueur
-18.01.2021
-04.02.2021
-18.01.2021
-18.01.2021
 04.02.2021
 04.02.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+04.02.2021
+25.02.2021
+18.01.2021
+18.01.2021
+04.02.2021
+04.02.2021
+25.02.2021
+25.02.2021
 
 Modification
 
 Référence ROB
 
 modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
 modifié
 introduit
 introduit
 introduit
 introduit
+introduit
+introduit
+introduit
 
-21-003
-21-011
-21-003
-21-003
 21-011
 21-011
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-011
+21-014
+21-003
+21-003
+21-011
+21-011
+21-014
+21-014
