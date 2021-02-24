@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Übereinkommen vom 30. Mai 2008 über Streumunition"
 lang: "de"
-version: "2020-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20200709/de/xml/fedlex-data-admin-ch-eli-cc-2012-617-20200709-de-xml-1.xml"
+version: "2021-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20210225/de/xml/fedlex-data-admin-ch-eli-cc-2012-617-20210225-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 17. Juli 2012
 
 Für die Schweiz in Kraft getreten am 1. Januar 2013
 
-(Stand am 9. Juli 2020)
+(Stand am 25. Februar 2021)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -401,7 +401,7 @@ Der arabische, der chinesische, der englische, der französische, der russische 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 9. Juli 2020
+Geltungsbereich am 25. Februar 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -474,6 +474,7 @@ Geltungsbereich am 9. Juli 2020
 | Namibia | 31. August | 2018 | 1. Februar | 2019 |
 | Nauru | 4. Februar | 2013 | 1. August | 2013 |
 | Neuseeland <sup>b</sup> | 22. Dezember | 2009 | 1. August | 2010 |
+| Niue | 6. August | 2020 B | 1. Februar | 2021 |
 | Nicaragua | 2. November | 2009 | 1. August | 2010 |
 | Niederlande | 23. Februar | 2011 | 1. August | 2011 |
 | Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 23. Februar | 2011 | 1. August | 2011 |
@@ -504,6 +505,7 @@ Geltungsbereich am 9. Juli 2020
 | Spanien | 17. Juni | 2009 | 1. August | 2010 |
 | Sri Lanka | 1. März | 2018 B | 1. September | 2018 |
 | St. Kitts und Nevis | 13. September | 2013 B | 1. März | 2014 |
+| St. Lucia | 15. September | 2020 B | 1. März | 2021 |
 | St. Vincent und die Grenadinen | 29. Oktober | 2010 | 1. Mai | 2011 |
 | Südafrika | 28. Mai | 2015 | 1. November | 2015 |
 | Togo | 22. Juni | 2012 | 1. Dezember | 2012 |

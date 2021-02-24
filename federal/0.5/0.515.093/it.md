@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convenzione del 30 maggio 2008 sulle munizioni a grappolo"
 lang: "it"
-version: "2020-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20200709/it/xml/fedlex-data-admin-ch-eli-cc-2012-617-20200709-it-xml-1.xml"
+version: "2021-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20210225/it/xml/fedlex-data-admin-ch-eli-cc-2012-617-20210225-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificata con strumenti depositati dalla Svizzera il 17 luglio 2012
 
 Entrata in vigore per la Svizzera il 1° gennaio 2013
 
-(Stato 9 luglio 2020)
+(Stato 25 febbraio 2021)
 
 Gli Stati Parte della presente Convenzione,
 
@@ -402,9 +402,9 @@ I testi della presente Convenzione redatti nelle lingue inglese, araba, cinese, 
 
 (Seguono le firme)
 
-Campo d’applicazione il 9 luglio 2020
+Campo d’applicazione il 25 febbraio 2021
 
-| Stati Parte | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 8 settembre | 2011 | 1° marzo | 2012 |
 | Albania | 16 giugno | 2009 | 1° agosto | 2010 |
@@ -482,6 +482,7 @@ Campo d’applicazione il 9 luglio 2020
 | Niger | 2 giugno | 2009 | 1° agosto | 2010 |
 | Norvegia* | 3 dicembre | 2008 | 1° agosto | 2010 |
 | Nuova Zelanda <sup>b</sup> | 22 dicembre | 2009 | 1° agosto | 2010 |
+| Niue | 6 agosto | 2020 A | 1° febbraio | 2021 |
 | Paesi Bassi | 23 febbraio | 2011 | 1° agosto | 2011 |
 | Palau | 19 aprile | 2016 | 1° ottobre | 2016 |
 | Palestina | 2 gennaio | 2015 A | 1° luglio | 2015 |
@@ -497,6 +498,7 @@ Campo d’applicazione il 9 luglio 2020
 | Saint Vincent e Grenadine | 29 ottobre | 2010 | 1° maggio | 2011 |
 | Samoa | 28 aprile | 2010 | 1° ottobre | 2010 |
 | San Marino | 10 luglio | 2009 | 1° agosto | 2010 |
+| Santa Lucia | 15 settembre | 2020 A | 1° marzo | 2021 |
 | Santa Sede* | 3 dicembre | 2008 | 1° agosto | 2010 |
 | São Tomé e Príncipe | 27 gennaio | 2020 | 1° luglio | 2020 |
 | Seicelle | 20 maggio | 2010 | 1° novembre | 2010 |
@@ -516,9 +518,7 @@ Campo d’applicazione il 9 luglio 2020
 | Ungheria | 3 luglio | 2012 | 1° gennaio | 2013 |
 | Uruguay | 24 settembre | 2009 | 1° agosto | 2010 |
 | Zambia | 12 agosto | 2009 | 1° agosto | 2010 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate RU, eccetto quelle della Svizzera.<br>Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> La Conv. non si applica alle Isole Faeröer |  |  |  |  |
-| <sup>b</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate RU, eccetto quelle della Svizzera.<br>Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faeröer<sup>b</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
 
 Dichiarazione
 

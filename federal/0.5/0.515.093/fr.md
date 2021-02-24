@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convention du 30 mai 2008 sur les armes à sous-munitions"
 lang: "fr"
-version: "2020-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20200709/fr/xml/fedlex-data-admin-ch-eli-cc-2012-617-20200709-fr-xml-1.xml"
+version: "2021-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20210225/fr/xml/fedlex-data-admin-ch-eli-cc-2012-617-20210225-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 17 juillet 2012
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2013
 
-(Etat le 9 juillet 2020)
+(Etat le 25 février 2021)
 
 Les États parties à la présente Convention,
 
@@ -402,7 +402,7 @@ Les textes de la présente Convention rédigés en anglais, arabe, chinois, espa
 
 (Suivent les signatures)
 
-Champ d’application le 9 juillet 2020
+Champ d’application le 25 février 2021
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -481,6 +481,7 @@ Champ d’application le 9 juillet 2020
 | Niger | 2 juin | 2009 | 1<sup>er</sup> août | 2010 |
 | Norvège* | 3 décembre | 2008 | 1<sup>er</sup> août | 2010 |
 | Nouvelle-Zélande <sup>b</sup> | 22 décembre | 2009 | 1<sup>er</sup> août | 2010 |
+| Nioué | 6 août | 2020 A | 1<sup>er</sup> février | 2021 |
 | Palaos | 19 avril | 2016 | 1<sup>er</sup> octobre | 2016 |
 | Palestine | 2 janvier | 2015 A | 1<sup>er</sup> juillet | 2015 |
 | Panama | 29 novembre | 2010 | 1<sup>er</sup> mai | 2011 |
@@ -499,6 +500,7 @@ Champ d’application le 9 juillet 2020
 | Saint-Marin | 10 juillet | 2009 | 1<sup>er</sup> août | 2010 |
 | Saint-Siège* | 3 décembre | 2008 | 1<sup>er</sup> août | 2010 |
 | Saint-Vincent-et-les Grenadines | 29 octobre | 2010 | 1<sup>er</sup> mai | 2011 |
+| Sainte-Lucie | 15 septembre | 2020 A | 1<sup>er</sup> mars | 2021 |
 | Samoa | 28 avril | 2010 | 1<sup>er</sup> octobre | 2010 |
 | Sao Tomé-et-Principe | 27 janvier | 2020 | 1<sup>er</sup> juillet | 2020 |
 | Seychelles | 20 mai | 2010 | 1<sup>er</sup> novembre | 2010 |
