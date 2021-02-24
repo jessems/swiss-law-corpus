@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeB 111.100"
 title: "Gemeindeordnung der Bürgergemeinde Bettingen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeB%20111.100/versions/3295/show_as_json"
+version: "2021-02-25"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeB%20111.100/versions/5193/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4997"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BeB 111.100
 
 Gemeindeordnung der Bürgergemeinde Bettingen[^1]
 
-Vom 18. April 1985 (Stand 1. Januar 2015)
+Vom 18. April 1985 (Stand 25. Februar 2021)
 
 Die Versammlung der Bürgergemeinde Bettingen,
 
@@ -74,7 +74,7 @@ beschliesst folgende Gemeindeordnung:
 - 4. Prüfung und Genehmigung von Rechnung und Verwaltungsbericht.
 - 5. Erlass und Änderung von Ordnungen, insbesondere über die Entschädigung des Bürgerratspräsidenten, der Mitglieder des Bürgerrates, des Schreibers und des Kassiers, über die Wahlen und Abstimmungen sowie über die Ausübung des Initiativrechts.
 - 6. Genehmigung der vom Bürgerrat abgeschlossenen wichtigen Verträge.
-- 7. \* Wahl der Mitglieder der Rechnungsprüfungskommission und der Wahlprüfungskommission sowie der Mitglieder weiterer Kommissionen mit eigener Entscheidungsbefugnis.
+- 7. \* Wahl der Bürgerratspräsidentin oder des Bürgerratspräsidenten sowie der Mitglieder des Bürgerrates, der Mitglieder der Rechnungsprüfungskommission und der Wahlprüfungskommission sowie der Mitglieder weiterer Kommissionen mit eigener Entscheidungsbefugnis.
 - 8. Bewilligung wiederkehrender und einmaliger Ausgaben.
 - 9. Beschlussfassung über die Aufnahme von Gemeindeanleihen.
 - 10. Beschlussfassung über Erwerb, Veräusserung und Verpfändung von Grundstücken.
@@ -88,9 +88,9 @@ beschliesst folgende Gemeindeordnung:
 
 ###### § 8 Urnenwahl
 
-<sup>1</sup> Der Bürgerratspräsident sowie die Mitglieder des Bürgerrates werden durch Stimmabgabe an der Urne gewählt.
+<sup>1</sup> Die Bürgerratspräsidentin oder der Bürgerratspräsident sowie die Mitglieder des Bürgerrates sowie die Mitglieder der Rechnungsprüfungskommission, der Wahlprüfungskommission sowie die Mitglieder weiterer Kommissionen mit eigener Entscheidungsbefugnis werden an der Urne gewählt, wenn es die Bürgergemeindeversammlung beschliesst. \*
 
-<sup>2</sup> Die Mitglieder der Rechnungsprüfungskommission sowie die Mitglieder weiterer Kommissionen mit eigener Entscheidungsbefugnis werden an der Urne gewählt, wenn es die Bürgergemeindeversammlung beschliesst. \*
+<sup>2</sup> … \*
 
 ###### § 9 Wahlverfahren
 
@@ -409,6 +409,9 @@ KB 07.09.1985
 | 25.04.2012 | 01.01.2013 | § 46 | Titel geändert | - |
 | 25.04.2012 | 01.01.2013 | § 49 Abs. 1, lit. a) | geändert | - |
 | 08.12.2014 | 01.01.2015 | § 30 | totalrevidiert | - |
+| 23.10.2020 | 25.02.2021 | § 6 Abs. 1, lit. 7. | geändert | KB 20.02.2021 |
+| 23.10.2020 | 25.02.2021 | § 8 Abs. 1 | geändert | KB 20.02.2021 |
+| 23.10.2020 | 25.02.2021 | § 8 Abs. 2 | aufgehoben | KB 20.02.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -418,8 +421,11 @@ KB 07.09.1985
 | § 2 Abs. 1, lit. 2. | 25.04.2012 | 01.01.2013 | aufgehoben | - |
 | § 5 Abs. 1 | 06.04.1989 | 21.06.1989 | geändert | - |
 | § 6 Abs. 1, lit. 7. | 25.04.2012 | 01.01.2013 | geändert | - |
+| § 6 Abs. 1, lit. 7. | 23.10.2020 | 25.02.2021 | geändert | KB 20.02.2021 |
 | § 6 Abs. 1, lit. 11. | 26.11.1992 | 01.01.1993 | geändert | - |
+| § 8 Abs. 1 | 23.10.2020 | 25.02.2021 | geändert | KB 20.02.2021 |
 | § 8 Abs. 2 | 25.04.2012 | 01.01.2013 | geändert | - |
+| § 8 Abs. 2 | 23.10.2020 | 25.02.2021 | aufgehoben | KB 20.02.2021 |
 | § 24 Abs. 1 | 25.04.2012 | 01.01.2013 | geändert | - |
 | § 26 Abs. 2 | 25.04.2012 | 01.01.2013 | geändert | - |
 | § 30 | 08.12.2014 | 01.01.2015 | totalrevidiert | - |
