@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "901.112"
 title: "Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-02-04"
-source: "https://www.lexfind.ch/tolv/199057/de"
+version: "2021-02-25"
+source: "https://www.lexfind.ch/tolv/200062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33096"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im
 Zusammenhang mit der Covid-19-Epidemie (Kantonale
 Härtefallverordnung)
-vom 18.12.2020 (Stand 04.02.2021)
+vom 18.12.2020 (Stand 25.02.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12 des Bundesgesetzes vom 25. September 2020 über die
@@ -82,15 +82,20 @@ zwischen dem 1. Januar 2018 und dem 29. Februar 2020 erzielt worden ist.
 Art. 4
 Fixkosten *
 1
-Als Fixkosten im Sinne dieser Verordnung gelten alle vom Umsatz unabhängigen Kosten exklusive Löhne und Beiträge für AHV, IV, EO und ALV, insbesondere *
-a * Arbeitgeberbeiträge der beruflichen Vorsorge und Familienzulagen,
+Als Fixkosten zur Berechnung der Sofortunterstützung und Bürgschaften gelten alle vom Umsatz unabhängigen Kosten exklusive Abschreibungen, Löhne
+und Beiträge für AHV, IV, EO und ALV, insbesondere *
+a*
+
+Arbeitgeberbeiträge für die berufliche Vorsorge sowie für Familienzulagen,
+Krankentaggeldversicherung und Unfallversicherung,
 b * Miete, Pacht und Leasing,
 c * Gebühren,
 d * Wartungskosten,
 e * Versicherungskosten,
 f * Verwaltungskosten,
 g * Werbe- und Marketingkosten,
-h * Finanzkosten.
+h * Finanzkosten,
+i * Amortisationen.
 2
 Von den Fixkosten gemäss Absatz 1 werden abgezogen *
 a
@@ -103,6 +108,9 @@ weitere Entschädigungen im Zusammenhang mit der Covid-19-Epidemie.
 
 901.112
 
+3
+
+Als Amortisationen gemäss Absatz 1 Buchstabe i gelten vertraglich vereinbarte, periodische Rückzahlungen von Krediten, die für den Erwerb von Sachanlagen aufgenommen wurden. Ausgeschlossen sind Sonderrückzahlungen, Rückzahlungen des Covid-19-Kredits des Bundes und Zahlungen an direkt oder indirekt verbundene Gruppengesellschaften sowie Gesellschafterinnen und Gesellschafter. *
 Art. 4a *
 Besonders betroffene Unternehmen
 1
@@ -116,15 +124,15 @@ Art. 5
 Formelle Voraussetzungen
 1
 Das Unternehmen hat nachzuweisen, dass es
-a
-b
-c
+a*
 
 die Rechtsform eines Einzelunternehmens, einer Personengesellschaft
-oder einer juristischen Person mit Hauptsitz im Kanton hat,
+oder einer juristischen Person hat,
+a1 * seinen Hauptsitz am 1. Oktober 2020 im Kanton hatte,
+b
 über eine Unternehmens-Identifikationsnummer (UID-Nummer) verfügt,
+c
 vor dem 1. März 2020 gegründet und im Handelsregister eingetragen ist.
-
 Art. 6
 Generelle Voraussetzungen
 1
@@ -148,23 +156,24 @@ a
 
 einen Umsatz gemäss Artikel 3 von mindestens 100'000 Franken erzielt
 hat,
+
+901.112
 b
-profitabel oder überlebensfähig im Sinne von Absatz 2 ist.
 2
+
+4
+
+profitabel oder überlebensfähig im Sinne von Absatz 2 ist.
 Als profitables oder überlebensfähiges Unternehmen gilt, wer
+
 a*
 b
 c*
+d*
 
 …
 sich zum Zeitpunkt der Einreichung des Gesuchs nicht in einem Konkursverfahren oder in Liquidation befindet,
 sich am 15. März 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befunden hat,
-
-901.112
-d*
-
-4
-
 vor dem 15. März 2020 in Betreibung gesetzte Sozialversicherungsbeiträge bezahlt oder hierfür eine Abzahlungsvereinbarung abgeschlossen hat.
 
 Art. 8
@@ -199,15 +208,23 @@ Subsidiarität der Härtefallmassnahmen
 Das Unternehmen hat nachzuweisen, dass *
 
 a*
+b*
+c*
 
 es die Massnahmen, die zum Schutz seiner Liquidität und seiner Kapitalbasis nötig sind, ergriffen hat,
-b * es keinen Anspruch auf bestehende oder zukünftige branchenspezifische
+es keinen Anspruch auf bestehende oder zukünftige branchenspezifische
 Covid-19-Finanzhilfen des Bundes namentlich in den Bereichen Kultur,
 Sport, öffentlicher Verkehr oder Medien hat,
-c * sein Umsatz in zwölf aufeinanderfolgenden Monaten im Zeitraum vom 1.
+sein Umsatz in zwölf aufeinanderfolgenden Monaten im Zeitraum vom 1.
 Januar 2020 bis zur Gesuchseinreichung in Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie
 unter 60 Prozent des Umsatzes gemäss Artikel 3 liegt.
+
+5
+
+901.112
+
 2a
+
 Besonders betroffene Unternehmen gemäss Artikel 4a müssen den Nachweis gemäss Absatz 2 Buchstaben a und c nicht erbringen. *
 3
 
@@ -217,16 +234,12 @@ der Verzicht auf Beschluss der nachfolgenden Handlungen nach dem 1. Juli
 a
 b
 c
+d
+e
 
 Ausschüttung von Dividenden oder Tantiemen,
 freiwillige Rückzahlung von Gesellschafterdarlehen,
 Vergabe von Darlehen an Gesellschafter,
-
-5
-d
-e
-
-901.112
 Reduktion des Gesellschaftskapitals,
 Aktienrückkaufprogramme.
 
@@ -259,6 +272,11 @@ Wahl der Unterstützung und Beitragssicherung
 Ein Unternehmen kann zwischen einer Form der Sofortunterstützung gemäss
 Artikel 12 oder der Bürgschaft gemäss Artikel 13 wählen. Sofortunterstützung
 und Bürgschaft kann nicht kumuliert werden. *
+
+901.112
+
+6
+
 1a
 
 Die mehrfache Ausrichtung von Sofortunterstützung oder die mehrfache
@@ -269,17 +287,6 @@ die Verwaltungsrechtspflege (VRPG)1) bleibt vorbehalten. *
 
 Im Übrigen gelten die Bestimmungen des Staatsbeitragsgesetzes vom 16.
 September 1992 (StBG)2).
-
-1)
-2)
-
-BSG 155.21
-BSG 641.1
-
-901.112
-
-6
-
 Art. 12
 Sofortunterstützung
 1
@@ -317,8 +324,16 @@ Es wird für 90 Prozent eines Kredits oder Darlehens gebürgt.
 
 Wenn mit der Bürgschaft 30 Tage nach Eröffnung der Verfügung kein Kredit
 oder Darlehen besichert wird, verfällt sie.
+1)
+2)
+
+BSG 155.21
+BSG 641.1
+
+7
 4
 
+901.112
 Die Laufzeit der Bürgschaft ist auf höchstens zehn Jahre befristet.
 
 5
@@ -331,11 +346,6 @@ Zuständigkeiten
 1
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion vollzieht
 diese Verordnung. Sie kann Dritte für den Vollzug beiziehen.
-
-7
-
-901.112
-
 2
 
 Sie hat geeignete Massnahmen für die Missbrauchsbekämpfung und für die
@@ -378,6 +388,14 @@ Beschwerden gegen Einspracheentscheide beurteilt die Wirtschafts-, Energie- und 
 
 Im Übrigen gelten die Vorschriften des VRPG. *
 
+901.112
+
+8
+
+Art. 17a * Verfahrenskosten
+1
+Das Gesuchs- und das Einspracheverfahren sind kostenlos.
+
 5 Schlussbestimmungen
 Art. 18
 Inkrafttreten und Befristung
@@ -386,10 +404,6 @@ Diese Verordnung tritt am 18. Dezember 2020 in Kraft.
 2
 
 Sie gilt längstens bis am 31. Dezember 2021.
-
-901.112
-
-8
 
 Art. 19
 Ausserordentliche Veröffentlichung
@@ -405,6 +419,12 @@ zu behandeln.
 
 T2 Übergangsbestimmung der Änderung vom 03.02.2021 *
 Art. T2-1 *
+1
+Bei Inkrafttreten dieser Änderung hängige Gesuche sind nach neuem Recht
+zu behandeln.
+
+T3 Übergangsbestimmung der Änderung vom 24.02.2021 *
+Art. T3-1 *
 1
 Bei Inkrafttreten dieser Änderung hängige Gesuche sind nach neuem Recht
 zu behandeln.
@@ -652,6 +672,16 @@ Beschluss
 03.02.2021
 03.02.2021
 03.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 10
 Inkrafttreten
@@ -661,6 +691,16 @@ Inkrafttreten
 04.02.2021
 04.02.2021
 04.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
 
 Element
 Art. 10 Abs. 2
@@ -669,12 +709,32 @@ Art. 11 Abs. 1a
 Art. 17 Abs. 3
 Titel T2
 Art. T2-1
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a
+Art. 4 Abs. 1, h
+Art. 4 Abs. 1, i
+Art. 4 Abs. 3
+Art. 5 Abs. 1, a
+Art. 5 Abs. 1, a1
+Art. 17a
+Titel T3
+Art. T3-1
 
 Änderung
 geändert
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -685,6 +745,16 @@ BAG-Fundstelle
 21-011
 21-011
 21-011
+21-014
+21-014
+21-014
+21-014
+21-014
+21-014
+21-014
+21-014
+21-014
+21-014
 
 11
 
@@ -699,6 +769,8 @@ Art. 2a Abs. 1
 Art. 3 Abs. 1a
 Art. 4
 Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a
 Art. 4 Abs. 1, a
 Art. 4 Abs. 1, b
 Art. 4 Abs. 1, c
@@ -707,8 +779,13 @@ Art. 4 Abs. 1, e
 Art. 4 Abs. 1, f
 Art. 4 Abs. 1, g
 Art. 4 Abs. 1, h
+Art. 4 Abs. 1, h
+Art. 4 Abs. 1, i
 Art. 4 Abs. 2
+Art. 4 Abs. 3
 Art. 4a
+Art. 5 Abs. 1, a
+Art. 5 Abs. 1, a1
 Art. 7 Abs. 2, a
 Art. 7 Abs. 2, c
 Art. 7 Abs. 2, d
@@ -727,13 +804,6 @@ Art. 10 Abs. 1, d
 Art. 10 Abs. 2
 Art. 10 Abs. 2
 Art. 11 Abs. 1
-Art. 11 Abs. 1
-Art. 11 Abs. 1a
-Art. 12 Abs. 1
-Art. 12 Abs. 1a
-Art. 12 Abs. 1b
-Art. 13 Abs. 1
-Art. 15 Abs. 2
 
 Beschluss
 18.12.2020
@@ -743,6 +813,9 @@ Beschluss
 15.01.2021
 15.01.2021
 15.01.2021
+24.02.2021
+15.01.2021
+24.02.2021
 15.01.2021
 15.01.2021
 15.01.2021
@@ -750,9 +823,13 @@ Beschluss
 15.01.2021
 15.01.2021
 15.01.2021
+24.02.2021
+24.02.2021
 15.01.2021
+24.02.2021
 15.01.2021
-15.01.2021
+24.02.2021
+24.02.2021
 15.01.2021
 15.01.2021
 15.01.2021
@@ -775,6 +852,9 @@ Inkrafttreten
 18.01.2021
 18.01.2021
 18.01.2021
+25.02.2021
+18.01.2021
+25.02.2021
 18.01.2021
 18.01.2021
 18.01.2021
@@ -782,9 +862,13 @@ Inkrafttreten
 18.01.2021
 18.01.2021
 18.01.2021
+25.02.2021
+25.02.2021
 18.01.2021
+25.02.2021
 18.01.2021
-18.01.2021
+25.02.2021
+25.02.2021
 18.01.2021
 18.01.2021
 18.01.2021
@@ -812,10 +896,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -839,6 +930,9 @@ BAG-Fundstelle
 21-003
 21-003
 21-003
+21-014
+21-003
+21-014
 21-003
 21-003
 21-003
@@ -846,9 +940,13 @@ BAG-Fundstelle
 21-003
 21-003
 21-003
+21-014
+21-014
 21-003
+21-014
 21-003
-21-003
+21-014
+21-014
 21-003
 21-003
 21-003
@@ -867,34 +965,13 @@ BAG-Fundstelle
 15.01.2021
 03.02.2021
 15.01.2021
-03.02.2021
-03.02.2021
-15.01.2021
-15.01.2021
-15.01.2021
-15.01.2021
-15.01.2021
 
 18.01.2021
 18.01.2021
 04.02.2021
 18.01.2021
-04.02.2021
-04.02.2021
-18.01.2021
-18.01.2021
-18.01.2021
-18.01.2021
-18.01.2021
 
 geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
 eingefügt
 geändert
 geändert
@@ -902,53 +979,96 @@ geändert
 21-003
 21-003
 21-011
-21-003
-21-011
-21-011
-21-003
-21-003
-21-003
-21-003
 21-003
 
 901.112
 Element
+Art. 11 Abs. 1
+Art. 11 Abs. 1a
+Art. 12 Abs. 1
+Art. 12 Abs. 1a
+Art. 12 Abs. 1b
+Art. 13 Abs. 1
+Art. 15 Abs. 2
 Art. 15 Abs. 3
 Art. 17 Abs. 3
+Art. 17a
 Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
+Titel T3
+Art. T3-1
 
 12
 Beschluss
-15.01.2021
-03.02.2021
-15.01.2021
-15.01.2021
 03.02.2021
 03.02.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+03.02.2021
+24.02.2021
+15.01.2021
+15.01.2021
+03.02.2021
+03.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
-18.01.2021
-04.02.2021
-18.01.2021
-18.01.2021
 04.02.2021
 04.02.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+04.02.2021
+25.02.2021
+18.01.2021
+18.01.2021
+04.02.2021
+04.02.2021
+25.02.2021
+25.02.2021
 
 Änderung
 geändert
+eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
-21-003
-21-011
-21-003
-21-003
 21-011
 21-011
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-011
+21-014
+21-003
+21-003
+21-011
+21-011
+21-014
+21-014
