@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "30.2217"
 title: "REGLEMENT zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-01-28"
-source: "https://www.lexfind.ch/tolv/194906/de"
+version: "2021-02-26"
+source: "https://www.lexfind.ch/tolv/200152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33082"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 30.2217
 REGLEMENT
 zur Bekämpfung der Verbreitung des Coronavirus (Kantonales Covid19-Reglement)
-(vom 26. Januar 20211; Stand am 28. Januar 2021)
+(vom 26. Januar 20211; Stand am 26. Februar 2021)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 40 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz [EpG]) vom
@@ -58,12 +58,15 @@ Artikel 3
 Inkrafttreten und Geltungsdauer
 
 Dieses Reglement tritt am 28. Januar 2021 um 0.00 Uhr in Kraft. Es gilt bis
-zum 28. Februar 2021.6
+zum 1. April 2021.6 7
 Im Auftrag des Regierungsrats
 Der Landammann: Urban Camenzind
 Der Kanzleidirektor: Roman Balli
 
 Dringliche Veröffentlichung vom 26 Januar 2021 im Sinne von Art. 1d Abs. 1 Bst. a Reglement über das Amtsblatt und das Rechtsbuch (RB 3.1311)
+7
+Fassung gemäss RRB vom 26. Februar 2021. Dringliche Veröffentlichung vom 26. Februar 2021 im Sinne von Artikel 1d Absatz 1 Buchstabe a Reglement über das Amtsblatt
+und das Rechtsbuch (RB 3.1311)
 6
 
 2
