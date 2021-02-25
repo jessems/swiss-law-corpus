@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convenzione di Minamata del 10 ottobre 2013 sul mercurio"
 lang: "it"
-version: "2020-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20200810/it/xml/fedlex-data-admin-ch-eli-cc-2017-467-20200810-it-xml-1.xml"
+version: "2021-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20210226/it/xml/fedlex-data-admin-ch-eli-cc-2017-467-20210226-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera il 25 maggio 2016[^2]
 
 Entrata in vigore per la Svizzera il 16 agosto 2017
 
-(Stato 10 agosto 2020) (Stato 10 agosto 2020)
+(Stato 26 febbraio 2021)
 
 Le parti della presente convenzione,
 
@@ -975,7 +975,7 @@ In caso di disaccordo sulla competenza della commissione di conciliazione, è qu
 
 Se non altrimenti concordato, le spese della commissione di conciliazione sono a carico in ugual misura delle parti della disputa. La commissione tiene un registro delle proprie spese e fornisce alle parti un rendiconto conclusivo.
 
-Campo d’applicazione il 10 agosto 2020
+Campo d’applicazione il 26 febbraio 2021
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1039,6 +1039,7 @@ Campo d’applicazione il 10 agosto 2020
 | Iran* | 16 giugno | 2017 | 14 settembre | 2017 |
 | Irlanda | 18 marzo | 2019 | 16 giugno | 2019 |
 | Islanda | 3 maggio | 2018 A | 1° agosto | 2018 |
+| Italia | 5 gennaio | 2021 | 5 aprile | 2021 |
 | Kiribati | 28 luglio | 2017 A | 26 ottobre | 2017 |
 | Kuwait | 3 dicembre | 2015 | 16 agosto | 2017 |
 | Laos | 21 settembre | 2017 A | 20 dicembre | 2017 |
@@ -1073,6 +1074,7 @@ Campo d’applicazione il 10 agosto 2020
 | Paraguay | 26 giugno | 2018 | 24 settembre | 2018 |
 | Perù* | 21 gennaio | 2016 | 16 agosto | 2017 |
 | Portogallo | 28 agosto | 2018 A | 26 novembre | 2018 |
+| Qatar | 4 novembre | 2020 A | 2 febbraio | 2020 |
 | Regno Unito | 23 marzo | 2018 | 21 giugno | 2018 |
 | Romania | 18 maggio | 2017 | 16 agosto | 2017 |
 | Ruanda | 29 giugno | 2017 A | 27 settembre | 2017 |

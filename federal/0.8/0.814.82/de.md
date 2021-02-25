@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Übereinkommen von Minamata vom 10. Oktober 2013 über Quecksilber"
 lang: "de"
-version: "2020-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20200810/de/xml/fedlex-data-admin-ch-eli-cc-2017-467-20200810-de-xml-1.xml"
+version: "2021-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20210226/de/xml/fedlex-data-admin-ch-eli-cc-2017-467-20210226-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 2016[^2]
 
 In Kraft getreten für die Schweiz am 16. August 2017
 
-(Stand am 10. August 2020)
+(Stand am 26. Februar 2021)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -975,7 +975,7 @@ Bei Uneinigkeit darüber, ob die Vergleichskommission für die Prüfung einer ih
 
 Die Kosten der Vergleichskommission werden von den Streitparteien zu gleichen Teilen getragen, wenn sie nichts anderes vereinbaren. Die Kommission führt über alle ihre Kosten Buch und legt den Parteien eine Schlussabrechnung vor.
 
-Geltungsbereich am 10. August 2020
+Geltungsbereich am 26. Februar 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1023,10 +1023,12 @@ Geltungsbereich am 10. August 2020
 | Iran* | 16. Juni | 2017 | 14. September | 2017 |
 | Irland | 18. März | 2019 | 16. Juni | 2019 |
 | Island | 3. Mai | 2018 B | 1. August | 2018 |
+| Italien | 5. Januar | 2021 | 5. April | 2021 |
 | Jamaika<sup>*</sup> | 19. Juli | 2017 | 17. Oktober | 2017 |
 | Japan | 2. Februar | 2016 | 16. August | 2017 |
 | Jordanien | 12. November | 2015 | 16. August | 2017 |
 | Kanada* | 7. April | 2017 | 16. August | 2017 |
+| Katar | 4. November | 2020 B | 2. Februar | 2021 |
 | Kiribati | 28. Juli | 2017 B | 26. Oktober | 2017 |
 | Kolumbien | 26. August | 2019 | 24. November | 2019 |
 | Komoren | 23. Juli | 2019 | 21. Oktober | 2019 |
