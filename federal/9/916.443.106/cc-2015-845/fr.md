@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2021-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210211/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210211-fr-xml-1.xml"
+version: "2021-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210226/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210226-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>réglant les échanges d’importation, de transit et d’e
 
 (OITE-PT-DFI)
 
-du 18 novembre 2015 (Etat le 11 février 2021)
+du 18 novembre 2015 (Etat le 26 février 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -146,7 +146,7 @@ Annexe 1
 | 46. Décision 2008/636/CE | Décision 2008/636/CE de la Commission du 22 juillet 2008 établissant la liste des pays tiers en provenance desquels les États membres autorisent les importations d’ovules et d’embryons de l’espèce porcine, version du JO L 206 du 2.8.2008, p. 32 |
 | 47. ... |  |
 | 48. Décision 2008/698/CE | Décision 2008/698/CE de la Commission du 8 août 2008 concernant l’admission temporaire et les importations dans la Communauté de chevaux enregistrés en provenance d’Afrique du Sud, version du JO L 235 du 2.9.2008, p. 16 |
-| 49. Règlement (CE) n<sup>o</sup> 798/2008 | Règlement (CE) n<sup>o</sup> 798/2008 de la Commission du 8 août 2008 établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification vétérinaire, JO L 226 du 23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2021/130, JO L 40 du 4.2.2021, p. 16 |
+| 49. Règlement (CE) n<sup>o</sup> 798/2008 | Règlement (CE) n<sup>o</sup> 798/2008 de la Commission du 8 août 2008 établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification vétérinaire, JO L 226 du 23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2021/256, JO L 58 du 19.2.2021, p. 36 |
 | 50. ... |  |
 | 51. Décision 2008/946/CE | Décision 2008/946/CE de la Commission du 12 décembre 2008 portant application de la directive 2006/88/CE du Conseil en ce qui concerne les exigences liées à la mise en quarantaine d’animaux d’aquaculture, JO L 337 du 16.12.2008, p. 94 |
 | 52. Règlement (CE) n<sup>o</sup> 1251/2008 | Règlement (CE) n<sup>o</sup> 1251/2008 de la Commission du 12 décembre 2008 portant application de la directive 2006/88/CE du Conseil en ce qui concerne les conditions et les exigences de certification applicables à la mise sur le marché et à l’importation dans la Communauté d’animaux d’aquaculture et de produits issus de ces animaux et établissant une liste des espèces vectrices, JO L 337 du 16.12.2008, p. 41; modifié en dernier lieu par le règlement d’exécution (UE) 2020/2202, JO L 438 du 28.12.2020, p. 1 |
@@ -187,7 +187,7 @@ Annexe 1
 | 90. Règlement (UE) 2019/759 | Règlement (UE) 2019/759 de la Commission du 13 mai 2019 <br>portant dispositions d’application transitoires relatives aux conditions sanitaires d’importation des denrées alimentaires contenant à la fois des produits d’origine végétale et des produits transformés d’origine animale (produits composés), version du JO L 125 du 14.5.2019, p. 11 |
 | 91. Décision d’exécution (UE) 2019/1351 | Décision d’exécution (UE) 2019/1351 de la Commission du 19 août 2019 fixant des conditions particulières pour les importations dans l’Union et le transit par celle-ci de produits à base de viande ainsi que d’estomacs, de vessies et de boyaux traités obtenus à partir d’animaux de l’espèce porcine provenant de la République de Serbie à la suite de l’apparition de la peste porcine africaine dans ce pays, et modifiant la décision d’exécution 2013/426/UE, version du JO L 216I du 20.8.2019, p. 1 |
 | 92. Règlement délégué (UE) 2019/625 | Règlement délégué (UE) 2019/625 de la Commission du 4 mars 2019 complétant le règlement (UE) 2017/625 du Parlement européen et du Conseil en ce qui concerne les exigences applicables à l’entrée dans l’Union d’envois de certains animaux et biens destinés à la consommation humaine, version du JO L 131 du 17.5.2019, p. 18 |
-| 93. Règlement d’exécution (UE) 2019/626 | Règlement d’exécution (UE) 2019/626 de la Commission du 5 mars 2019 concernant les listes des pays tiers ou régions de pays tiers en provenance desquels l’entrée dans l’Union européenne de certains animaux et biens destinés à la consommation humaine est autorisée, modifiant le règlement d’exécution (UE) 2016/759 en ce qui concerne ces listes, JO L 131 du 17.5.2019, p. 31; modifié en dernier lieu par le règlement d’exécution (UE) 2020/2209, JO L 438 du 28.12.2020, p. 24 |
+| 93. Règlement d’exécution (UE) 2019/626 | Règlement d’exécution (UE) 2019/626 de la Commission du 5 mars 2019 concernant les listes des pays tiers ou régions de pays tiers en provenance desquels l’entrée dans l’Union européenne de certains animaux et biens destinés à la consommation humaine est autorisée, modifiant le règlement d’exécution (UE) 2016/759 en ce qui concerne ces listes, JO L 131 du 17.5.2019, p. 31; modifié en dernier lieu par le règlement d’exécution (UE) 2021/171, JO L 50 du 15.2.2021, p. 4 |
 | 94. Règlement d’exécution (UE) 2019/628 | Règlement d’exécution (UE) 2019/628 de la Commission du 8 avril 2019 concernant les modèles de certificats officiels relatifs à certains animaux et biens et modifiant le règlement (CE) n° 2074/2005 et le règlement d’exécution (UE) 2016/759 en ce qui concerne ces modèles de certificats, version du JO L 131 du 17.5.2019, p. 101 |
 | 95. Règlement d’exécution (UE) 2020/1641 | Règlement d’exécution (UE) 2020/1641 de la Commission <br>du 5 novembre 2020 relatif aux importations de mollusques bivalves, échinodermes, tuniciers et gastéropodes marins vivants, réfrigérés, congelés ou transformés destinés à la consommation humaine en provenance des États-Unis d’Amérique, version du JO L 370 du 6.11.2020, p. 4 |
 | 96. Règlement d’exécution (UE) 2020/2208 | Règlement d’exécution (UE) 2020/2208 de la Commission du 22 décembre 2020 prenant en considération le Royaume-Uni en tant que pays tiers autorisé à importer des lots de foin et de paille dans l’Union, version du JO L 438 du 28.12.2020, p. 21. |
