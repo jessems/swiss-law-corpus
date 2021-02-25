@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2020-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20200810/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20200810-fr-xml-1.xml"
+version: "2021-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20210226/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20210226-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 25 mai 2016[^2]
 
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(Etat le 10 août 2020)
+(Etat le 26 février 2021)
 
 Les Parties à la présente Convention,
 
@@ -975,7 +975,7 @@ En cas de désaccord au sujet de la compétence de la commission de conciliation
 
 Les frais de la commission de conciliation sont supportés par les parties au différend à parts égales, à moins qu’elles n’en conviennent autrement. La commission tient un relevé de tous ses frais et en fournit un état final aux parties.
 
-Champ d’application le 10 août 2020
+Champ d’application le 26 février 2021
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1036,6 +1036,7 @@ Champ d’application le 10 août 2020
 | Iran* | 16 juin | 2017 | 14 septembre | 2017 |
 | Irlande | 18 mars | 2019 | 16 juin | 2019 |
 | Islande | 3 mai | 2018 A | 1<sup>er</sup> août | 2018 |
+| Italie | 5 janvier | 2021 | 5 avril | 2021 |
 | Jamaïque<sup>*</sup> | 19 juillet | 2017 | 17 octobre | 2017 |
 | Japon | 2 février | 2016 | 16 août | 2017 |
 | Jordanie | 12 novembre | 2015 | 16 août | 2017 |
@@ -1073,6 +1074,7 @@ Champ d’application le 10 août 2020
 | Pérou* | 21 janvier | 2016 | 16 août | 2017 |
 | Philippines | 8 juillet | 2020 | 6 octobre | 2020 |
 | Portugal | 28 août | 2018 A | 26 novembre | 2018 |
+| Qatar | 4 novembre | 2020 A | 2 février | 2021 |
 | République dominicaine | 20 mars | 2018 | 18 juin | 2018 |
 | République tchèque* | 19 juin | 2017 | 17 septembre | 2017 |
 | Roumanie | 18 mai | 2017 | 16 août | 2017 |
