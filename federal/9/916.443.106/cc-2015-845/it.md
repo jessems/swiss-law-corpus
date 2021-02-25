@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2021-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210211/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210211-it-xml-1.xml"
+version: "2021-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210226/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210226-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente l’importazione, il transito e l’esportazion
 
 (OITE-PT-DFI)
 
-del 18 novembre 2015 (Stato 11 febbraio 2021)
+del 18 novembre 2015 (Stato 26 febbraio 2021) (Stato 26 febbraio 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -146,7 +146,7 @@ Allegato 1
 | 46. Decisione 2008/636/CE | Decisione 2008/636/CE della Commissione, del 22 luglio 2008, che stabilisce l’elenco dei paesi terzi dai quali gli Stati membri autorizzano l’importazione di ovuli ed embrioni della specie suina, versione della GU L 206 del 2.8.2008, pag. 32. |
 | 47. ... |  |
 | 48. Decisione 2008/698/CE | Decisione 2008/698/CE della Commissione, dell’8 agosto 2008, relativa all’ammissione temporanea e alle importazioni nella Comunità di cavalli registrati in provenienza dal Sudafrica, versione della GU L 235 del 2.9.2008, pag. 16. |
-| 49. Regolamento (CE) n. 798/2008 | Regolamento (CE) n. 798/2008 della Commissione, dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro territori, zone o compartimenti da cui sono consentiti le importazioni e il transito nella Comunità di pollame e prodotti a base di pollame e che definisce le condizioni di certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2021/130, GU L 40 del 4.2.2021, pag. 16. |
+| 49. Regolamento (CE) n. 798/2008 | Regolamento (CE) n. 798/2008 della Commissione, <br>dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro territori, zone o compartimenti da cui sono consentiti le importazioni e il transito nella Comunità di pollame e prodotti a base di pollame e che definisce le condizioni di certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2021/256, GU L 58 del 19.2.2021, pag. 36. |
 | 50. ... |  |
 | 51. Decisione 2008/946/CE | Decisione 2008/946/CE della Commissione, del 12 dicembre 2008, recante modalità di applicazione della direttiva 2006/88/CE del Consiglio per quanto riguarda le prescrizioni in materia di quarantena degli animali d’acquacoltura, versione della GU L 337 del 16.12.2008, pag. 94. |
 | 52. Regolamento (CE) n. 1251/2008 | Regolamento (CE) n. 1251/2008 della Commissione, del 12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le certificazioni necessarie per l’immissione sul mercato e l’importazione nella Comunità di animali d’acquacoltura e i relativi prodotti e che stabilisce un elenco di specie vettrici, GU L 337 del 16.12.2008, pag. 41; modificato da ultimo dal regolamento di esecuzione (UE) 2020/2202, GU L 438 del 28.12.2020, pag. 1. |
@@ -187,7 +187,7 @@ Allegato 1
 | 90. Regolamento (UE) 2019/759 | Regolamento (UE) 2019/759 della Commissione del 13 maggio 2019 che stabilisce misure transitorie per l’applicazione di prescrizioni in materia di sanità pubblica relative alle importazioni di alimenti <br>contenenti prodotti di origine vegetale e prodotti trasformati di origine animale (prodotti composti), versione della GU L 125 del 14.5.2019, pag. 11. |
 | 91. Decisione di esecuzione (UE) 2019/1351 | Decisione di esecuzione (UE) 2019/1351 della Commissione, del 19 agosto 2019, che stabilisce condizioni speciali per le importazioni nell’Unione e il transito attraverso di essa di prodotti a base di carne e stomaci, vesciche e intestini trattati ottenuti da animali della specie suina provenienti dalla Repubblica di Serbia in seguito all’insorgenza della peste suina africana in tale paese e che modifica la decisione di esecuzione 2013/426/UE, versione della GU L 216I del 20.8.2019, pag. 1. |
 | 92. Regolamento delegato (UE) 2019/625 | Regolamento delegato (UE) 2019/625 della Commissione, del 4 marzo 2019, che integra il regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda le prescrizioni per l’ingresso nell’Unione di partite di determinati animali e merci <br>destinati al consumo umano, versione della GU L 131 del 17.5.2019, pag. 18. |
-| 93. Regolamento di esecuzione (UE) 2019/626 | Regolamento di esecuzione (UE) 2019/626 della Commissione, <br>del 5 marzo 2019, relativo agli elenchi di paesi terzi o loro regioni da cui è autorizzato l’ingresso nell’Unione europea di determinati animali e merci destinati al consumo umano che modifica il regolamento di esecuzione (UE) 2016/759 per quanto riguarda tali elenchi, GU L 131 del 17.5.2019, pag. 31, modificato da ultimo dal regolamento di esecuzione (UE) 2020/2209, GU L 438 del 28.12.2020, pag. 24. |
+| 93. Regolamento di esecuzione (UE) 2019/626 | Regolamento di esecuzione (UE) 2019/626 della Commissione, del 5 marzo 2019, relativo agli elenchi di paesi terzi o loro regioni da cui è autorizzato l’ingresso nell’Unione europea di determinati animali e merci destinati al consumo umano che modifica il regolamento di esecuzione (UE) 2016/759 per quanto riguarda tali elenchi, GU L 131 del 17.5.2019, pag. 31, modificato da ultimo dal regolamento di esecuzione (UE) 2021/171, GU L 50 del 15.2.2021, pag. 4. |
 | 94. Regolamento di esecuzione (UE) 2019/628 | Regolamento di esecuzione (UE) 2019/628 della Commissione, <br>dell’8 aprile 2019, relativo a modelli di certificati ufficiali per determinati animali e merci che modifica il regolamento (CE) n. 2074/2005 e il regolamento di esecuzione (UE) 2016/759 per quanto riguarda tali modelli di certificati, versione della GU L 131 del 17.5.2019, pag. 101. |
 | 95. Regolamento di esecuzione (UE) 2020/1641 | Regolamento di esecuzione (UE) 2020/1641 della Commissione, <br>del 5 novembre 2020, relativo alle importazioni dagli Stati Uniti d’America di molluschi bivalvi, echinodermi, tunicati e gasteropodi marini vivi, refrigerati, congelati o trasformati destinati al consumo umano, versione della GU L 370 del 6.11.2020, pag. 4 |
 | 96. Regolamento di esecuzione (UE) 2020/2208 | Regolamento di esecuzione (UE) 2020/2208 della Commissione del 22 dicembre 2020 che inserisce il Regno Unito tra i paesi terzi autorizzati a importare nell’Unione partite di fieno e paglia, versione della GU L 438 del 28.12.2020, pag. 21. |

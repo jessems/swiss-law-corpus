@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2021-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210211/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210211-de-xml-1.xml"
+version: "2021-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210226/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210226-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Ein-, Durch- und Ausfuhr von Tieren und <br>Tier
 
 (EDAV-DS-EDI)
 
-vom 18. November 2015 (Stand am 11. Februar 2021) (Stand am 11. Februar 2021)
+vom 18. November 2015 (Stand am 26. Februar 2021) (Stand am 26. Februar 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -146,7 +146,7 @@ Anhang 1
 | 46. Entscheidung 2008/636/EG | Entscheidung 2008/636/EG der Kommission vom 22. Juli 2008 zur Festlegung der Liste von Drittländern, aus denen die Mitgliedstaaten Einfuhren von Eizellen und Embryonen von Schweinen zulassen, Fassung gemäss ABl. L 206 vom 2.8.2008, S. 32. |
 | 47. ... |  |
 | 48. Entscheidung 2008/698/EG | Entscheidung 2008/698/EG der Kommission vom 8. August 2008 über die vorübergehende Zulassung und die Einfuhr registrierter Pferde aus Südafrika in die Gemeinschaft, Fassung gemäss ABl. L 235 vom 2.9.2008, S. 16. |
-| 49. Verordnung (EG) Nr. 798/2008 | Verordnung (EG) Nr. 798/2008 der Kommission vom 8. August 2008 zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügel-erzeugnissen in die Gemeinschaft und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2021/130, ABl. L 40 vom 4.2.2021, S. 16. |
+| 49. Verordnung (EG) Nr. 798/2008 | Verordnung (EG) Nr. 798/2008 der Kommission vom 8. August 2008 zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügel-erzeugnissen in die Gemeinschaft und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2021/256, ABl. L 58 vom 19.2.2021, S. 36. |
 | 50. ... |  |
 | 51. Entscheidung 2008/946/EG | Entscheidung 2008/946/EG der Kommission vom 12. Dezember 2008 zur Durchführung der Richtlinie 2006/88/EG des Rates in Bezug auf Quarantänevorschriften für Tiere in Aquakultur, Fassung gemäss ABl. L 337 vom 16.12.2008, S. 94. |
 | 52. Verordnung (EG) Nr. 1251/2008 | Verordnung (EG) Nr. 1251/2008 der Kommission vom 12. Dezember 2008 zur Durchführung der Richtlinie 2006/88/EG des Rates hinsichtlich der Bedingungen und Bescheinigungsvorschriften für das Inverkehrbringen und die Einfuhr in die Gemeinschaft von Tieren in Aquakultur und Aquakulturerzeugnissen sowie zur Festlegung einer Liste von Überträgerarten, ABl. L 337 vom 16.12.2008, S. 41; zuletzt geändert durch Durchführungsverordnung (EU) 2020/2202, ABl. L 438 vom 28.12.2020, S. 1. |
@@ -187,7 +187,7 @@ Anhang 1
 | 90. Verordnung (EU) 2019/759 | Verordnung (EU) 2019/759 der Kommission vom 13. Mai 2019 mit Übergangsmassnahmen zur Anwendung der hygienerechtlichen Anforderungen für die Einfuhr von Lebensmitteln, die sowohl Erzeugnisse pflanzlichen Ursprungs als auch Verarbeitungserzeugnisse tierischen Ursprungs enthalten (zusammengesetzte Erzeugnisse), Fassung gemäss ABl. L 125 vom 14.5.2019, S. 11. |
 | 91. Durchführungsbeschluss (EU) 2019/1351 | Durchführungsbeschluss (EU) 2019/1351 der Kommission vom 19. August 2019 zur Festlegung besonderer Bedingungen für die Einfuhr in die Union und die Durchfuhr durch die Union von Fleischerzeugnissen und behandelten Mägen, Blasen und Därmen von Schweinen mit Ursprung in der Republik Serbien nach Auftreten der Afrikanischen Schweinepest in diesem Land und zur Änderung des Durchführungsbeschlusses 2013/426/EU, Fassung gemäss ABl. L 216I vom 20.8.2019, S. 1. |
 | 92. Delegierte <br>Verordnung (EU) 2019/625 | Delegierte Verordnung (EU) 2019/625 der Kommission vom 4. März 2019 zur Ergänzung der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an den Eingang von Sendungen bestimmter für den menschlichen Verzehr bestimmter Tiere und Waren in die Union, Fassung gemäss ABl. L 131 vom 17.5.2019, S. 18. |
-| 93. Durchführungs- verordnung (EU) 2019/626 | Durchführungsverordnung (EU) 2019/626 der Kommission vom 5. März 2019 betreffend die Listen der Drittländer oder Drittlandsgebiete, aus denen der Eingang bestimmter für den menschlichen Verzehr bestimmter Tiere und Waren in die Europäische Union zugelassen ist, zur Änderung der Durchführungsverordnung (EU) 2016/759 in Bezug auf diese Listen, ABl. L 131 vom 17.5.2019, S. 31; zuletzt geändert durch Durchführungsverordnung (EU) 2020/2209, ABl. L 438 vom 28.12.2020, S. 24. |
+| 93. Durchführungs-<br>verordnung (EU) 2019/626 | Durchführungsverordnung (EU) 2019/626 der Kommission vom 5. März 2019 betreffend die Listen der Drittländer oder Drittlandsgebiete, aus denen der Eingang bestimmter für den menschlichen Verzehr bestimmter Tiere und Waren in die Europäische Union zugelassen ist, zur Änderung der Durchführungsverordnung (EU) 2016/759 in Bezug auf diese Listen, ABl. L 131 vom 17.5.2019, S. 31; zuletzt geändert durch Durchführungsverordnung (EU) 2021/171, ABl. L 50 vom 15.2.2021, S. 4. |
 | 94. Durchführungsverordnung (EU) 2019/628 | Durchführungsverordnung (EU) 2019/628 der Kommission <br>vom 8. April 2019 zu den Mustern amtlicher Bescheinigungen für bestimmte Tiere und Waren und zur Änderung der Verordnung (EG) Nr. 2074/2005 und der Durchführungsverordnung (EU) 2016/759 in Bezug auf diese Musterbescheinigungen, Fassung gemäss ABl. L 131 vom 17.5.2019, S. 101. |
 | 95. Durchführungs-<br>verordnung (EU) 2020/1641 | Durchführungsverordnung (EU) 2020/1641 der Kommission vom 5. November 2020 über die Einfuhr lebender, gekühlter, tiefgefrorener oder verarbeiteter Muscheln, Stachelhäuter, Manteltiere und Meeresschnecken für den menschlichen Verzehr aus den Vereinigten Staaten von Amerika, Fassung gemäss ABl. L 370 vom 6.11.2020, S. 4. |
 | 96. Durchführungs-<br>verordnung (EU) 2020/2208 | Durchführungsverordnung (EU) 2020/2208 der Kommission vom 22. Dezember 2020 zur Berücksichtigung des Vereinigten Königreichs als Drittland, aus dem die Einfuhr von Sendungen mit Heu und Stroh in die Union zugelassen ist, Fassung gemäss ABl. L 438 vom 28.12.2020, S. 21. |
