@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de l'Ukraine (O-Ukraine)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-325-20210101-fr-xml-1.xml"
+version: "2021-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20210228/fr/xml/fedlex-data-admin-ch-eli-cc-2016-325-20210228-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>de blocage de valeurs patrimoniales dans le contexte de l’Ukrain
 
 (O-Ukraine)
 
-du 25 mai 2016 (Etat le 1<sup>er</sup> janvier 2021)
+du 25 mai 2016 (Etat le 28 février 2021)
 
 Le Conseil fédéral suisse,
 
@@ -51,6 +51,8 @@ Si la mise en œuvre du blocage nécessite des mesures telles qu’une mention c
 
 <sup>5</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 27 février 2021.[^5]
 
+<sup>6</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 27 février 2022.[^6]
+
 Annexe
 
 (art. 1)
@@ -84,3 +86,4 @@ Annexe
 [^3]: Introduit par le ch. I de l’O du 20 déc. 2017, en vigueur depuis le 28 fév. 2018 (RO 2018 563).
 [^4]: Introduit par le ch. I de l’O du 19 déc. 2018, en vigueur depuis le 28 fév. 2019 (RO 2019 13).
 [^5]: Introduit par le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 28 fév. 2020 (RO 2020 3).
+[^6]: Introduit par le ch. I de l’O du 11 déc. 2020, en vigueur depuis le 28 fév. 2021 (RO 2021 19).
