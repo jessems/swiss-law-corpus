@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.053"
 title: "LOI sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont"
 lang: "fr"
-version: "2020-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2ce408ee-e002-429a-b5bc-f1bd02b09ec5/html"
+version: "2021-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f61c10a8-4006-4fa1-95ae-9f36e696f117/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24269"
 format: "portal-html"
 ---
@@ -31,9 +31,9 @@ décrète
 
 ###### Art. 1a Autorités compétentes[^1]
 
-<sup>1</sup> Le département en charge de l'action sociale (ci-après : le département), par le service en charge des assurances sociales (ci-après : le service) est l'autorité compétente pour exécuter la loi lorsque celle-ci n'en dispose pas autrement.
+<sup>1</sup> Le département en charge de l'action sociale (ci-après : le département)[^2], par le service en charge des assurances sociales (ci-après : le service) est l'autorité compétente pour exécuter la loi lorsque celle-ci n'en dispose pas autrement.
 
-###### Art. 1b Organisation et délégation[^2]
+###### Art. 1b Organisation et délégation[^3]
 
 <sup>1</sup> Le Conseil d'Etat délègue à un ou plusieurs organes décisionnels décentralisés (ci-après : organes décisionnels) l'exécution des tâches relatives aux prestations régies par la présente loi, à l'exception de celles prévues par l'article 27b.
 
@@ -59,21 +59,21 @@ décrète
 
 <sup>3</sup> Sont considérés comme enfants au sens de l'alinéa 1, lettre b :
 
-- a. les enfants avec lesquels existe un lien de filiation en vertu du code civil ;
+- a. les enfants avec lesquels existe un lien de filiation en vertu du code civil[^4] ;
 - b. les enfants du conjoint, du partenaire enregistré ou de la personne avec laquelle l'ayant droit fait durablement ménage commun (ci-après : le concubin) ;
-- c. les enfants recueillis donnant droit à des allocations familiales en application de l'article 4, alinéa 1, lettre c de la loi fédérale du 24 mars 2006 sur les allocations familiales (LAFam)[^3] .
+- c. les enfants recueillis donnant droit à des allocations familiales en application de l'article 4, alinéa 1, lettre c de la loi fédérale du 24 mars 2006 sur les allocations familiales (LAFam)[^5] .
 
 <sup>4</sup> Lorsque les circonstances le justifient, le Conseil d'Etat peut prévoir un droit aux prestations même en l'absence de ménage commun au sens de l'alinéa 1, lettre b, si celui-ci est suspendu en raison d'un séjour prolongé hors canton pour des raisons professionnelles ou liées à une formation, dans un home ou dans un internat.
 
-<sup>5</sup> Les personnes pouvant prétendre à des prestations en vertu de la loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA)[^4] n'ont pas droit aux prestations complémentaires cantonales pour familles. Le Conseil d'Etat fixe les conditions d'octroi des prestations complémentaires cantonales pour familles aux personnes au bénéfice d'une admission provisoire qui ne peuvent pas prétendre aux prestations de la LARA en raison de leur autonomie financière.
+<sup>5</sup> Les personnes pouvant prétendre à des prestations en vertu de la loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA)[^6] n'ont pas droit aux prestations complémentaires cantonales pour familles. Le Conseil d'Etat fixe les conditions d'octroi des prestations complémentaires cantonales pour familles aux personnes au bénéfice d'une admission provisoire qui ne peuvent pas prétendre aux prestations de la LARA en raison de leur autonomie financière.
 
-###### Art. 4 Exclusion du cumul[^5]
+###### Art. 4 Exclusion du cumul[^7]
 
-<sup>1</sup> Le cumul des prestations complémentaires cantonales pour familles et de la prestation financière du revenu d'insertion vaudois (RI) au sens des articles 31 et suivants de la loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV)[^6] est exclu.
+<sup>1</sup> Le cumul des prestations complémentaires cantonales pour familles et de la prestation financière du revenu d'insertion vaudois (RI) au sens des articles 31 et suivants de la loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV)[^8] est exclu.
 
 <sup>2</sup> Les prestations complémentaires cantonales pour familles ne sont versées que dans la mesure où le montant octroyé permet à l'ayant droit d'éviter le recours à la prestation financière du RI. Le Conseil d'Etat peut prévoir des exceptions.
 
-<sup>3</sup> Le droit à une prestation complémentaire au sens de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS et à l'AI (LPC)[^7] exclut le droit à des prestations complémentaires cantonales pour familles. Est réservé le droit au remboursement des frais de garde pour enfants au sens de l'article 14.
+<sup>3</sup> Le droit à une prestation complémentaire au sens de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS et à l'AI (LPC) exclut le droit à des prestations complémentaires cantonales pour familles. Est réservé le droit au remboursement des frais de garde pour enfants au sens de l'article 14, lorsque ces frais ne peuvent être reconnus comme dépenses au sens de l'article 10, alinéa 3, lettre f LPC.
 
 ###### Art. 5 Concours de droits
 
@@ -106,11 +106,11 @@ décrète
 - b. du remboursement des frais de garde pour enfants ;
 - c. du remboursement des frais de maladie et d'invalidité.
 
-<sup>2</sup> La prestation complémentaire annuelle, versée mensuellement, est une prestation en espèces au sens de l'article 15 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^8] . Le remboursement des frais de garde et des frais de maladie est une prestation en nature, au sens de l'article 14 LPGA .
+<sup>2</sup> La prestation complémentaire annuelle, versée mensuellement, est une prestation en espèces au sens de l'article 15 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^9] . Le remboursement des frais de garde et des frais de maladie est une prestation en nature, au sens de l'article 14 LPGA .
 
 ## Sous-section II Prestation complémentaire annuelle pour familles
 
-###### Art. 9 Calcul de la prestation complémentaire annuelle pour familles[^9]
+###### Art. 9 Calcul de la prestation complémentaire annuelle pour familles[^10]
 
 <sup>1</sup> Le montant de la prestation complémentaire annuelle pour familles correspond à la part des dépenses reconnues de la famille qui excède les revenus déterminants de la famille au cours d'une année civile, mais ne peut dépasser :
 
@@ -125,15 +125,15 @@ décrète
 
 <sup>5</sup> Les montants mensuels de la prestation complémentaire annuelle sont arrondis au franc supérieur ; ils seront arrondis à 50 francs s'ils sont inférieurs à cette somme.
 
-###### Art. 10 Dépenses reconnues[^10]
+###### Art. 10 Dépenses reconnues[^11]
 
 <sup>1</sup> Les dépenses reconnues comprennent :
 
-- a. les montants annuels destinés à la couverture des besoins vitaux calculés sur la base des montants forfaitaires fixés à l'article 10, alinéa 1, lettre a, chiffres 1 et 2 LPC[^7] et adaptés selon l'échelle d'équivalence du barème du revenu d'insertion vaudois. Le Conseil d'Etat peut réduire ces montants de 15 % au plus ;
+- a. les montants annuels destinés à la couverture des besoins vitaux calculés sur la base des montants forfaitaires fixés à l'article 10, alinéa 1, lettre a, chiffres 1 et 2 LPC[^12] et adaptés selon l'échelle d'équivalence du barème du revenu d'insertion vaudois. Le Conseil d'Etat peut réduire ces montants de 15 % au plus ;
 - b. le montant annuel des frais de loyer, jusqu'à concurrence des montants admis dans le cadre du revenu d'insertion vaudois ; s'y ajoutent 10% au maximum pour les charges ;
-- c. les dépenses reconnues au sens de l'article 10, alinéa 3 LPC, à l'exclusion du montant forfaitaire annuel pour l'assurance obligatoire des soins au sens de l'article 10, alinéa 3, lettre d LPC.
+- c. les dépenses reconnues au sens de l'article 10, alinéa 3 LPC, à l'exclusion du montant pour l'assurance obligatoire des soins au sens de l'article 10, alinéa 3, lettre d et des frais de garde au sens de l'article 10, alinéa 3, lettre f, LPC.
 
-###### Art. 11 Revenu déterminant[^11]
+###### Art. 11 Revenu déterminant[^13]
 
 <sup>1</sup> Le revenu déterminant comprend :
 
@@ -144,9 +144,10 @@ décrète
 - e. l'allocation cantonale en cas de maternité ou d'adoption et en faveur des familles s'occupant d'un mineur handicapé à domicile ;
 - f. les aides aux études et à la formation professionnelle, à l'exception des frais d'étude, d'écolage et de matériel d'étude ;
 - g. les indemnités journalières d'assurance ;
-- h. les prestations versées au sens de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain en cas de service et de maternité[^12] ;
-- i. les revenus reconnus au sens de l'article 11, alinéa 1, lettres d à g LPC[^7] ;
-- j. le produit de la fortune mobilière et immobilière.
+- h. les prestations versées au sens de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain en cas de service et de maternité[^14] ;
+- i. les revenus reconnus au sens de l'article 11, alinéa 1, lettres d à f LPC ;
+- j. le produit de la fortune mobilière et immobilière, y compris la valeur annuelle d'un usufruit ou d'un droit d'habitation ou la valeur locative annuelle d'un immeuble dont le bénéficiaire de prestations complémentaires cantonales pour familles ou une autre personne comprise dans le calcul de ces prestations est propriétaire, et qui sert d'habitation à l'une de ces personnes au moins ;
+- k. les revenus ou parts de fortune auxquels il a été renoncé au sens de l'article 11a LPC.
 
 <sup>2</sup> Les montants annuels suivants sont toujours pris en compte à titre de revenu net minimal de l'activité lucrative (revenu hypothétique) :
 
@@ -156,11 +157,11 @@ CHF 24'370.– si la famille compte deux personnes majeures ou plus.
 
 Est assimilé au revenu d'activité lucrative, tout revenu de substitution perçu en lieu et place de l'activité lucrative.
 
-<sup>3</sup> Le Conseil d'Etat peut prévoir des dérogations à l'alinéa 1, lettre a, pour les jeunes en formation au sens de l'article 25, alinéa 5 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)[^13] .
+<sup>3</sup> Le Conseil d'Etat peut prévoir des dérogations à l'alinéa 1, lettre a, pour les jeunes en formation au sens de l'article 25, alinéa 5 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)[^15] .
 
 <sup>4</sup> Le Conseil d'Etat peut prévoir des dérogations à l'alinéa 2 afin de tenir compte des cas dans lesquels des membres majeurs de la famille ne sont pas en mesure d'exercer une activité lucrative pendant une période donnée, pour des raisons de santé ou d'autres motifs indépendants de leur volonté.
 
-###### Art. 12 Naissance et extinction du droit à la prestation complémentaire annuelle pour familles[^14]
+###### Art. 12 Naissance et extinction du droit à la prestation complémentaire annuelle pour familles[^16]
 
 <sup>1</sup> Le Conseil d'Etat fixe le début du droit à la prestation complémentaire annuelle pour familles, ainsi que les modalités de révision du droit.
 
@@ -170,7 +171,7 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 ###### Art. 13 Adaptation des prestations
 
-<sup>1</sup> Lors d'une adaptation des prestations complémentaires à l'AVS et à l'AI en vertu de l'article 19 LPC[^7] , le Conseil d'Etat peut adapter de manière analogue les montants prévus aux articles 10 et 11 de la présente loi.
+<sup>1</sup> Lors d'une adaptation des prestations complémentaires à l'AVS et à l'AI en vertu de l'article 19 LPC[^12] , le Conseil d'Etat peut adapter de manière analogue les montants prévus aux articles 10 et 11 de la présente loi.
 
 ## Sous-section III Remboursement des frais de garde pour enfants
 
@@ -182,13 +183,13 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 <sup>3</sup> Le Conseil d'Etat précise les modalités d'octroi du remboursement.
 
-<sup>4</sup> L'article 20 LPGA[^8] est applicable par analogie.
+<sup>4</sup> L'article 20 LPGA[^9] est applicable par analogie.
 
 <sup>5</sup> En outre, en dérogation à l'article 3, alinéa 1, lettre c, lorsque les dépenses reconnues au sens de l'article 10 sont égales ou inférieures aux revenus déterminants au sens de l'article 11, la part des frais de garde dépassant l'excédent de revenu de la famille peut être remboursée, si les autres conditions d'octroi des prestations complémentaires cantonales pour familles sont remplies.
 
-###### Art. 15 Remboursement des frais de maladie et d'invalidité[^15]
+###### Art. 15 Remboursement des frais de maladie et d'invalidité[^17]
 
-<sup>1</sup> Les bénéficiaires d'une prestation complémentaire annuelle pour familles ont droit au remboursement des frais de maladie et d'invalidité au sens des articles 14 et 15 LPC[^7] en ce qu'ils concernent l'ayant droit et tous les membres de la famille au sens de l'article 7 de la loi.
+<sup>1</sup> Les bénéficiaires d'une prestation complémentaire annuelle pour familles ont droit au remboursement des frais de maladie et d'invalidité au sens des articles 14 et 15 LPC[^12] en ce qu'ils concernent l'ayant droit et tous les membres de la famille au sens de l'article 7 de la loi.
 
 <sup>2</sup> Le Conseil d'Etat précise les modalités d'octroi du remboursement et fixe des limites au remboursement.
 
@@ -196,9 +197,9 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 # Section III PRESTATIONS CANTONALES DE LA RENTE-PONT
 
-###### Art. 16 Ayants droit[^16]
+###### Art. 16 Ayants droit[^18]
 
-<sup>1</sup> Ont droit aux prestations cantonales de la rente-pont jusqu'à l'âge d'ouverture ordinaire du droit à la rente de vieillesse prévu par la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)[^13] , sous réserve de l'alinéa 2, les personnes qui remplissent les conditions cumulatives suivantes :
+<sup>1</sup> Ont droit aux prestations cantonales de la rente-pont jusqu'à l'âge d'ouverture ordinaire du droit à la rente de vieillesse prévu par la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)[^15] , sous réserve de l'alinéa 2, les personnes qui remplissent les conditions cumulatives suivantes :
 
 - a. elles ont leur domicile dans le Canton de Vaud depuis 3 ans au moins au moment où elles déposent la demande de rente-pont ;
 - b. elles ont atteint l'âge ouvrant le droit à la rente anticipée au sens de la LAVS, ou
@@ -207,24 +208,24 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 - c. elles n'ont pas droit à des indemnités de chômage ou ont épuisé leur droit à de telles indemnités ;
 - d. ...
-- e. leurs dépenses reconnues et revenus déterminants, y compris les normes de fortunes, sont inférieurs aux limites imposées par la LPC[^7] pour ouvrir le droit à des prestations complémentaires à l'AVS et à l'AI ;
+- e. leurs dépenses reconnues et revenus déterminants, y compris les normes de fortunes, sont inférieurs aux limites imposées par la LPC[^12] pour ouvrir le droit à des prestations complémentaires à l'AVS et à l'AI ;
 - f. elles n'ont pas fait valoir leur droit à une rente de vieillesse anticipée au sens de la LASV ou elles ont déposé une demande de rente anticipée et sont dans l'attente de la décision d'octroi, respectivement du versement de la rente anticipée ; les prestations de la rente-pont accordées à ce titre sont considérées comme avance et doivent être restituées par le bénéficiaire conformément à l'article 28, alinéa 1 bis.
 
-<sup>2</sup> Le droit aux prestations cantonales de la rente-pont n'est pas ouvert aux personnes qui atteignent l'âge de la retraite anticipée au sens de la LAVS, et dont la situation financière est telle que l'autorité peut anticiper qu'elles pourront prétendre à des prestations complémentaires au sens de la LPC[^7] si elles exercent leur droit à une rente de vieillesse à l'âge ordinaire prévu par la LAVS.
+<sup>2</sup> Le droit aux prestations cantonales de la rente-pont n'est pas ouvert aux personnes qui atteignent l'âge de la retraite anticipée au sens de la LAVS, et dont la situation financière est telle que l'autorité peut anticiper qu'elles pourront prétendre à des prestations complémentaires au sens de la LPC[^12] si elles exercent leur droit à une rente de vieillesse à l'âge ordinaire prévu par la LAVS.
 
 ###### Art. 17 Cas de rigueur
 
 <sup>1</sup> Le Conseil d'Etat peut prévoir des dérogations aux conditions d'octroi des prestations cantonales de la rente-pont fixées par la présente loi, afin de tenir compte de situations particulièrement pénibles et dignes d'intérêt.
 
-###### Art. 18 Prestations[^17]
+###### Art. 18 Prestations[^19]
 
-<sup>1</sup> Les prestations cantonales de la rente-pont sont calculées conformément aux critères de la prestation complémentaire annuelle au sens de la LPC[^7] . Le Conseil d'Etat précise les composantes du calcul de la rente-pont.
+<sup>1</sup> Les prestations cantonales de la rente-pont sont calculées conformément aux critères de la prestation complémentaire annuelle au sens de la LPC[^12] . Le Conseil d'Etat précise les composantes du calcul de la rente-pont.
 
 <sup>2</sup> …
 
 <sup>3</sup> Le Conseil d'Etat fixe les modalités d'octroi par règlement.
 
-###### Art. 19 Naissance et extinction du droit aux prestations cantonales de la rente-pont[^18]
+###### Art. 19 Naissance et extinction du droit aux prestations cantonales de la rente-pont[^20]
 
 <sup>1</sup> Le droit aux prestations cantonales de la rente-pont prend naissance le premier jour du mois où la demande est déposée, mais au plus tôt au 1er janvier de l'année où la décision est rendue, et où sont remplies toutes les conditions légales auxquelles il est subordonné.
 
@@ -236,9 +237,9 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 ## Sous-section I Organisation, obligation de renseigner et financement
 
-###### Art. 20 …[^19]
+###### Art. 20 …[^21]
 
-###### Art. 20a Compétences des organes décisionnels et financement de leurs activités[^20]
+###### Art. 20a Compétences des organes décisionnels et financement de leurs activités[^22]
 
 <sup>1</sup> Le Conseil d'Etat désigne les organes décisionnels et il valide leur organisation.
 
@@ -254,13 +255,13 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 <sup>5</sup> L'Etat verse aux organes décisionnels, aux conditions prévues par le règlement, une participation financière aux frais supportés pour l'exécution de leurs tâches ; le cas échéant, cette participation porte aussi sur les frais des agences d'assurances sociales délégataires au sein de l'alinéa 4.
 
-###### Art. 20b Compétences de la Caisse cantonale de compensation et financement y relatif[^21]
+###### Art. 20b Compétences de la Caisse cantonale de compensation et financement y relatif[^23]
 
 <sup>1</sup> La Caisse cantonale de compensation (ci-après : la Caisse) est chargée du paiement des prestations aux ayants droits, ainsi que de la délivrance et la gestion du support informatique, en conformité avec les directives du département.
 
 <sup>2</sup> L'Etat verse à la Caisse, aux conditions prévues par le règlement, un montant correspondant aux prestations versées au titre de la loi et aux frais inhérents aux compétences mentionnées à l'alinéa 1.
 
-###### Art. 20c Communication de données entre autorités chargées de l'application de la loi[^22]
+###### Art. 20c Communication de données entre autorités chargées de l'application de la loi[^24]
 
 <sup>1</sup> Les autorités et organes décisionnels chargées de l'application de la loi se communiquent les données nécessaires à l'exercice de leurs tâches.
 
@@ -268,11 +269,11 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 <sup>3</sup> Le Conseil d'Etat peut préciser les modalités de traitement des données.
 
-###### Art. 20d Obligation de renseigner[^23]
+###### Art. 20d Obligation de renseigner[^25]
 
 <sup>1</sup> Les autorités cantonales et communales, ainsi que les offices à caractère public concernés, sont tenus de fournir gratuitement aux organes d'application tous les renseignements nécessaires à l'application de la présente loi.
 
-###### Art. 21 Contrôle et surveillance[^24]
+###### Art. 21 Contrôle et surveillance[^26]
 
 <sup>1</sup> Le département, par son service, assure la surveillance et le contrôle de la Caisse, des organes décisionnels et des agences pour toutes les activités prévues par la présente loi.
 
@@ -289,9 +290,9 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 ###### Art. 22 Obligation de renseigner
 
-<sup>1</sup> Les dispositions de la LPGA[^8] et celles de la LAVS[^13] s'appliquent par analogie à l'obligation de renseigner des bénéficiaires des prestations prévues par la présente loi et à la communication des données entre autorités compétentes.
+<sup>1</sup> Les dispositions de la LPGA[^9] et celles de la LAVS[^15] s'appliquent par analogie à l'obligation de renseigner des bénéficiaires des prestations prévues par la présente loi et à la communication des données entre autorités compétentes.
 
-###### Art. 22a Obligation de collaborer[^25]
+###### Art. 22a Obligation de collaborer[^27]
 
 <sup>1</sup> La personne qui sollicite une prestation financière ou qui en bénéficie déjà fournit des renseignements complets sur sa situation personnelle et financière.
 
@@ -305,7 +306,7 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 <sup>6</sup> Pour fixer la prestation financière, l'administration fiscale fournit au moyen d'une procédure d'appel à l'autorité compétente les renseignements nécessaires concernant la personne sollicitant une aide.
 
-###### Art. 22b Enquête[^26]
+###### Art. 22b Enquête[^28]
 
 <sup>1</sup> Une enquête peut être ordonnée lorsque l'autorité d'application s'estime insuffisamment renseignée sur la situation financière ou personnelle d'un bénéficiaire.
 
@@ -317,14 +318,14 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 <sup>5</sup> L'enquêteur effectue les missions et les enquêtes transversales ordonnées par le département. Il participe aux séances de coordination que le département organise et renseigne ce dernier sur ses activités.
 
-###### Art. 23 Financement des PC familles[^27]
+###### Art. 23 Financement des PC familles[^29]
 
 <sup>1</sup> Les PC familles sont financées par :
 
 - a. une contribution de l'Etat à laquelle les communes participent conformément à l'article 26 ;
-- b. des cotisations à charge des employeurs assujettis à la loi du 23 septembre 2008 d'application de la loi fédérale sur les allocations familiales et sur les prestations cantonales en faveur de la famille (LVLAFam)[^28] , y compris les employeurs agricoles assujettis au titre de l'article 4 de cette loi, qui sont tenus de payer des cotisations au sens de l'article 12 LAVS[^13] ;
+- b. des cotisations à charge des employeurs assujettis à la loi du 23 septembre 2008 d'application de la loi fédérale sur les allocations familiales et sur les prestations cantonales en faveur de la famille (LVLAFam)[^30] , y compris les employeurs agricoles assujettis au titre de l'article 4 de cette loi, qui sont tenus de payer des cotisations au sens de l'article 12 LAVS[^15] ;
 - c. des cotisations à charge des salariés assujettis à la LVLAFam, dont l'employeur n'est pas tenu de payer des cotisations au sens de l'article 6 LAVS ;
-- d. des cotisations à charge des indépendants assujettis à la loi fédérale sur les allocations familiales dans l'agriculture[^29] ou à la LAFam[^3], pour leur revenu provenant d'une activité agricole et non-agricole ;
+- d. des cotisations à charge des indépendants assujettis à la loi fédérale sur les allocations familiales dans l'agriculture[^31] ou à la LAFam[^5], pour leur revenu provenant d'une activité agricole et non-agricole ;
 - e. des cotisations à la charge des salariés travaillant au service d'un employeur, au sens de la lettre b, qui sont tenus de payer des cotisations au sens de l'article 5 LAVS.
 
 <sup>2</sup> Les cotisations des personnes visées à l'alinéa 1, lettres b à e sont affectées au financement des PC Familles octroyées aux personnes qui exercent une activité lucrative.
@@ -333,14 +334,14 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 <sup>3</sup> La contribution de l'Etat est affectée au financement des PC Familles octroyées aux personnes qui exercent une activité lucrative, qui disposent d'un revenu de substitution ou qui n'ont pas d'activité lucrative.
 
-###### Art. 24 Financement de la rente-pont[^30]
+###### Art. 24 Financement de la rente-pont[^32]
 
 <sup>1</sup> Les prestations cantonales de la rente pont sont financées par :
 
 - a. une contribution de l'Etat à laquelle les communes participent conformément à l'article 26 ;
 - b. une part du produit des cotisations à la charge des salariés au sens de l'article 23, alinéa 1, lettres c) et e).
 
-###### Art. 25 Prélèvement des cotisations et contrôle[^31]
+###### Art. 25 Prélèvement des cotisations et contrôle[^33]
 
 <sup>1</sup> Le taux unique des cotisations définies à l'article 23 est fixé à 0,06% des salaires et revenus déterminants AVS.
 
@@ -349,7 +350,7 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 - a. ...
 - b. ...
 
-<sup>2</sup> Les cotisations sont perçues par les caisses d'allocations familiales visées par l'article 14 LAFam[^3] et actives dans le Canton de Vaud.
+<sup>2</sup> Les cotisations sont perçues par les caisses d'allocations familiales visées par l'article 14 LAFam[^5] et actives dans le Canton de Vaud.
 
 <sup>3</sup> Afin de les reverser aux caisses d'allocations familiales, les employeurs retiennent les cotisations des salariés visés à l'article 23, alinéa 1, lettre e.
 
@@ -359,13 +360,13 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 ###### Art. 26 Répartition des dépenses et des revenus
 
-<sup>1</sup> La répartition entre l'Etat et les communes des dépenses et des revenus engagés en vertu de la présente loi s'effectue selon les principes établis dans la loi du 24 novembre 2003 sur l'organisation et le financement de la politique sociale[^32] .
+<sup>1</sup> La répartition entre l'Etat et les communes des dépenses et des revenus engagés en vertu de la présente loi s'effectue selon les principes établis dans la loi du 24 novembre 2003 sur l'organisation et le financement de la politique sociale[^34] .
 
 ###### Art. 27 Evaluation
 
 <sup>1</sup> Le Conseil d'Etat institue une commission d'évaluation de la présente loi (ci-après : la Commission).
 
-<sup>2</sup> La Commission est composée de représentants d'associations d'employeurs et d'employés, ainsi que des collectivités publiques concernées. Elle est présidée par le chef du département en charge de l'action sociale.
+<sup>2</sup> La Commission est composée de représentants d'associations d'employeurs et d'employés, ainsi que des collectivités publiques concernées. Elle est présidée par le chef du département en charge de l'action sociale[^2].
 
 <sup>3</sup> Le Conseil d'Etat désigne les membres pour la durée d'une législature. Leur mandat est renouvelable.
 
@@ -380,9 +381,9 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 <sup>6</sup> Il règle les modalités d'organisation et de fonctionnement de la Commission.
 
-## Sous-section Ibis Comité pour l'octroi de prestations ponctuelles[^33]
+## Sous-section Ibis Comité pour l'octroi de prestations ponctuelles[^35]
 
-###### Art. 27a Comité pour l'octroi de prestations ponctuelles[^34]
+###### Art. 27a Comité pour l'octroi de prestations ponctuelles[^36]
 
 <sup>1</sup> Le Conseil d'Etat, sur proposition du département, constitue un Comité pour l'octroi de prestations ponctuelles, et en assure la surveillance.
 
@@ -396,7 +397,7 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 <sup>5</sup> Le Comité remet un rapport annuel à la Commission d'évaluation.
 
-###### Art. 27b Prestations[^35]
+###### Art. 27b Prestations[^37]
 
 <sup>1</sup> Le Comité peut, par l'octroi d'aides financières uniques ou périodiques, soutenir des familles en difficultés financières domiciliées dans le canton et disposant d'un titre de séjour.
 
@@ -408,16 +409,16 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 <sup>5</sup> Le règlement fixe notamment le fonctionnement et le cercle des bénéficiaires.
 
-###### Art. 27c Financement des prestations et des tâches générales du Comité[^36]
+###### Art. 27c Financement des prestations et des tâches générales du Comité[^38]
 
 <sup>1</sup> Les prestations du Comité et les frais administratifs y relatifs sont financées par :
 
 - a. une contribution de l'Etat à laquelle les communes participent conformément à l'article 26 ;
 - b. un maximum de 5% de l'ensemble des cotisations des personnes visées à l'article 23 alinéa 2, lorsque l'activité du Comité concerne des personnes qui exercent une activité lucrative.
 
-## Sous-section II Restitution, sanctions et disposition pénale[^37]
+## Sous-section II Restitution, sanctions et disposition pénale[^39]
 
-###### Art. 28 Restitution[^38]
+###### Art. 28 Restitution[^40]
 
 <sup>1</sup> Les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont perçues indûment doivent être restituées.
 
@@ -425,11 +426,11 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 <sup>2</sup> La restitution ne peut être exigée lorsque le bénéficiaire était de bonne foi et qu'elle le mettrait dans une situation difficile.
 
-<sup>3</sup> Les héritiers du bénéficiaire décédé sont tenus à restitution, pour autant qu'ils tirent profit de la succession, et jusqu'à concurrence de celle-ci.
+<sup>3</sup> Les héritiers du bénéficiaire décédé sont tenus à restitution, pour autant qu'ils tirent profit de la succession, et jusqu'à concurrence de celle-ci. La restitution est seulement exigible pour la part de la succession supérieure à 40'000 francs.
 
 <sup>4</sup> L'obligation de restituer se prescrit par dix ans à compter du jour où la dernière prestation a été versée. A l'égard des héritiers du bénéficiaire, le délai de prescription est de un an dès la dévolution de la succession.
 
-###### Art. 28a Sanctions[^39]
+###### Art. 28a Sanctions[^41]
 
 <sup>1</sup> Le département peut prononcer une sanction à l'encontre de l'organe décisionnel décentralisé ou de l'agence qui n'applique pas la loi de manière conforme.
 
@@ -442,11 +443,11 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 ###### Art. 29 Contraventions de droit cantonal
 
-<sup>1</sup> Celui qui, pour se procurer ou procurer à un tiers des prestations fondées sur la loi, aura sciemment trompé l'autorité par des déclarations inexactes ou omis de lui fournir les informations indispensables sera puni d'une amende d'un montant de dix mille francs au plus. La poursuite a lieu conformément à la loi du 19 mai 2009 sur les contraventions[^40] .
+<sup>1</sup> Celui qui, pour se procurer ou procurer à un tiers des prestations fondées sur la loi, aura sciemment trompé l'autorité par des déclarations inexactes ou omis de lui fournir les informations indispensables sera puni d'une amende d'un montant de dix mille francs au plus. La poursuite a lieu conformément à la loi du 19 mai 2009 sur les contraventions[^42] .
 
 ## Sous-section III Procédure et voies de droit
 
-###### Art. 30 Procédure et voies de droit[^41]
+###### Art. 30 Procédure et voies de droit[^43]
 
 <sup>1</sup> Les décisions rendues sur la base de la loi peuvent faire l'objet d'une réclamation dans les 30 jours dès la notification de la décision.
 
@@ -458,17 +459,17 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 <sup>4bis</sup> Les réclamations et les recours n'ont pas d'effet suspensif, sauf décision contraire de l'autorité de réclamation ou de recours.
 
-<sup>5</sup> Au surplus, les dispositions de la loi du 28 octobre 2008 sur la procédure administrative[^42] s'appliquent.
+<sup>5</sup> Au surplus, les dispositions de la loi du 28 octobre 2008 sur la procédure administrative[^44] s'appliquent.
 
 # Section V Dispositions transitoires et finales
 
-###### Art. 30a Dispositions transitoires de la loi du 11.12.2012[^43]
+###### Art. 30a Dispositions transitoires de la loi du 11.12.2012[^45]
 
 <sup>1</sup> Lorsque les cotisations prélevées au titre de l'article 23 de la loi n'ont pas été affectées dans leur totalité dans l'année en cours, le Conseil d'Etat peut attribuer une part de cet excédent à des mesures d'insertion professionnelles pour familles. Cette mesure est valable pour les cotisations perçues du 1er janvier 2012 au 31 décembre 2015.
 
 <sup>2</sup> La part de cotisation affectée ne peut dépasser le 5% de l'ensemble des cotisations prélevées dans l'année civile.
 
-###### Art. 30b Dispositions transitoires de la loi du 08.12.2015[^44] – Période transitoire
+###### Art. 30b Dispositions transitoires de la loi du 08.12.2015[^46] – Période transitoire
 
 <sup>1</sup> Durant l'année qui suit l'entrée en vigueur de la loi, la Caisse exécute les tâches prévues par l'article 20a, alinéa 2, lettres a à c, tant que celles-ci n'ont pas été déléguées à des organes décisionnels décentralisés ou à des agences d'assurances sociales.
 
@@ -476,54 +477,59 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 <sup>3</sup> L'Etat verse à la Caisse, aux conditions prévues par le règlement, un montant correspondant aux frais d'administration liés à l'exécution des tâches décrites à l'alinéa 1.
 
+###### Art. 30c Dispositions transitoires de la loi du 8 décembre 2020[^47]
+
+<sup>1</sup> L'ancien droit reste applicable pendant trois ans à compter de l'entrée en vigueur de la présente modification aux ayants-droits au 31 décembre 2020 pour lesquels, du fait de la modification légale, le droit aux prestations serait diminué ou perdu.
+
 ###### Art. 31 Disposition finale
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte, conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 1a; entrée en vigueur au 01.01.2016) / Modif. 10 du 20.12.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 1b, Al. 1bis; entrée en vigueur au 01.01.2023)
-[^2]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 1b; entrée en vigueur au 01.01.2016) / Modif. 6 du 11.12.2018 (Modification Al. 1; entrée en vigueur au 01.03.2019) / Modif. 10 du 20.12.2022 (Introduction Al. 1bis; entrée en vigueur au 01.01.2023)
-[^3]: Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
-[^4]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
-[^5]: Historique: Modif. 8 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 3; entrée en vigueur au 01.03.2021; Introduction Art. 11, Al. 1, k; entrée en vigueur au 01.03.2021; Introduction Art. 30c; entrée en vigueur au 01.03.2021)
-[^6]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[^7]: Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
-[^8]: Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
-[^9]: Historique: Modif. 1 du 11.12.2012 (Modification Al. 5; entrée en vigueur au 01.01.2013)
-[^10]: Historique: Modif. 8 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1, c; entrée en vigueur au 01.03.2021; Introduction Art. 11, Al. 1, k; entrée en vigueur au 01.03.2021; Introduction Art. 30c; entrée en vigueur au 01.03.2021)
-[^11]: Historique: Modif. 1 du 11.12.2012 (Modification Al. 1 a; entrée en vigueur au 01.01.2013) / Modif. 3 du 08.12.2015 (Introduction Al. 1 j; entrée en vigueur au 01.01.2016) / Modif. 8 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1, i-j; entrée en vigueur au 01.03.2021; Introduction Al. 1, k; entrée en vigueur au 01.03.2021; Introduction Art. 30c; entrée en vigueur au 01.03.2021)
-[^12]: Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de maternité (RS 834.1)
-[^13]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
-[^14]: Historique: Modif. 5 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017; Abrogation Al. 3; entrée en vigueur au 01.01.2017)
-[^15]: Historique: Modif. 1 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^16]: Historique: Modif. 4 du 07.06.2016 (Modification Al. 1 b,e,f, 2; entrée en vigueur au 01.01.2017; Abrogation Al. 1 d; entrée en vigueur au 01.01.2017) / Modif. 9 du 14.12.2021 (Introduction Art. 1c; entrée en vigueur au 01.07.2021; Modification Al. 1, f; entrée en vigueur au 01.07.2021; Introduction Al. 3; entrée en vigueur au 01.07.2021; Introduction Art. 20c, Al. 2bis; entrée en vigueur au 01.07.2021; Introduction Art. 27d; entrée en vigueur au 01.07.2021)
-[^17]: Historique: Modif. 4 du 07.06.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017; Abrogation Al. 2; entrée en vigueur au 01.01.2017)
-[^18]: Historique: Modif. 6 du 11.12.2018 (Modification Al. 1; entrée en vigueur au 01.03.2019)
-[^19]: Historique: Modif. 3 du 08.12.2015 (Abrogation Art. 20; entrée en vigueur au 01.01.2016)
-[^20]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 20a; entrée en vigueur au 01.01.2016)
-[^21]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 20b; entrée en vigueur au 01.01.2016)
-[^22]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 20c; entrée en vigueur au 01.01.2016) / Modif. 9 du 14.12.2021 (Introduction Art. 1c; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 3; entrée en vigueur au 01.07.2021; Introduction Al. 2bis; entrée en vigueur au 01.07.2021; Introduction Art. 27d; entrée en vigueur au 01.07.2021)
-[^23]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 20d; entrée en vigueur au 01.01.2016)
-[^24]: Historique: Modif. 3 du 08.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016; Introduction Al. 2-4; entrée en vigueur au 01.01.2016) / Modif. 6 du 11.12.2018 (Introduction Al. 3, d; entrée en vigueur au 01.03.2019)
-[^25]: Historique: Modif. 6 du 11.12.2018 (Introduction Art. 22a; entrée en vigueur au 01.03.2019) / Modif. 9 du 14.12.2021 (Introduction Art. 1c; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 3; entrée en vigueur au 01.07.2021; Introduction Art. 20c, Al. 2bis; entrée en vigueur au 01.07.2021; Modification Al. 5; entrée en vigueur au 01.07.2021; Introduction Art. 27d; entrée en vigueur au 01.07.2021)
-[^26]: Historique: Modif. 6 du 11.12.2018 (Introduction Art. 22b; entrée en vigueur au 01.03.2019)
-[^27]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1 d,2; entrée en vigueur au 01.01.2013; Introduction Al. 2bis; entrée en vigueur au 01.01.2013) / Modif. 6 du 11.12.2018 (Modification Al. 2; entrée en vigueur au 01.03.2019; Abrogation Al. 2bis; entrée en vigueur au 01.03.2019)
-[^28]: Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille ( BLV 836.01)
-[^29]: Loi fédérale du 20.06.1952 sur les allocations familiales dans l'agriculture (RS 836.1)
-[^30]: Historique: Modif. 6 du 11.12.2018 (Modification Al. 1, b; entrée en vigueur au 01.03.2019)
-[^31]: Historique: Modif. 2 du 11.12.2012 (Introduction Al. 1bis; entrée en vigueur au 01.01.2013) / Modif. 6 du 11.12.2018 (Abrogation Al. 1bis; entrée en vigueur au 01.03.2019; Modification Al. 3; entrée en vigueur au 01.03.2019) / Modif. 11 du 11.12.2024 (Modification Al. 1; entrée en vigueur au 01.01.2026)
-[^32]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
-[^33]: Historique: Modif. 6 du 11.12.2018 (Introduction ; entrée en vigueur au 01.03.2019)
-[^34]: Historique: Modif. 6 du 11.12.2018 (Introduction Art. 27a; entrée en vigueur au 01.03.2019) / Modif. 7 du 11.12.2019 (Introduction Al. 2bis; entrée en vigueur au 01.03.2020)
-[^35]: Historique: Modif. 6 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1-5; entrée en vigueur au 01.03.2019; Introduction Art. 27b; entrée en vigueur au 01.03.2019)
-[^36]: Historique: Modif. 6 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1; entrée en vigueur au 01.03.2019; Introduction Art. 27c; entrée en vigueur au 01.03.2019)
-[^37]: Historique: Modif. 9 du 14.12.2021 (Modification ; entrée en vigueur au 01.07.2021)
-[^38]: Historique: Modif. 4 du 07.06.2016 (Introduction Al. 1 bis; entrée en vigueur au 01.01.2017) / Modif. 8 du 08.12.2020 (Introduction Art. 11, Al. 1, k; entrée en vigueur au 01.03.2021; Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 3; entrée en vigueur au 01.03.2021; Introduction Art. 30c; entrée en vigueur au 01.03.2021)
-[^39]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 28a; entrée en vigueur au 01.01.2016) / Modif. 6 du 11.12.2018 (Introduction Al. 3; entrée en vigueur au 01.03.2019)
-[^40]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^41]: Historique: Modif. 3 du 08.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016; Abrogation Al. 2-4; entrée en vigueur au 01.01.2016; Introduction Al. 4bis; entrée en vigueur au 01.01.2016) / Modif. 5 du 14.12.2016 (Modification Al. 2-4; entrée en vigueur au 01.01.2017) / Modif. 6 du 11.12.2018 (Modification Al. 1-4; entrée en vigueur au 01.03.2019)
-[^42]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^43]: Correspond à l'article 2 de la loi modifiante du 11.12.2012
-[^44]: Correspond à l'article 2 de la loi modifiante du 08.12.2015
-[^45]: Code civil suisse du 10 décembre 1907, RS 210
-[^46]: Voir l'organigramme de l'Etat de Vaud
-[^47]: Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse, survivants et invalidité (RS 831.30)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 1b; entrée en vigueur au 01.01.2016) / Modif. 6 du 11.12.2018 (Modification Al. 1; entrée en vigueur au 01.03.2019) / Modif. 10 du 20.12.2022 (Introduction Al. 1bis; entrée en vigueur au 01.01.2023)
+[^4]: Code civil suisse du 10 décembre 1907, RS 210
+[^5]: Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+[^6]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
+[^7]: Historique: Modif. 8 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 3; entrée en vigueur au 01.03.2021)
+[^8]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^9]: Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
+[^10]: Historique: Modif. 1 du 11.12.2012 (Modification Al. 5; entrée en vigueur au 01.01.2013)
+[^11]: Historique: Modif. 8 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1, c; entrée en vigueur au 01.03.2021)
+[^12]: Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[^13]: Historique: Modif. 1 du 11.12.2012 (Modification Al. 1 a; entrée en vigueur au 01.01.2013) / Modif. 3 du 08.12.2015 (Introduction Al. 1 j; entrée en vigueur au 01.01.2016) / Modif. 8 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1, i-j; entrée en vigueur au 01.03.2021; Introduction Al. 1, k; entrée en vigueur au 01.03.2021)
+[^14]: Loi fédérale du 25.09.1952 sur les allocations pour perte de gain en cas de service et de maternité (RS 834.1)
+[^15]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[^16]: Historique: Modif. 5 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017; Abrogation Al. 3; entrée en vigueur au 01.01.2017)
+[^17]: Historique: Modif. 1 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^18]: Historique: Modif. 4 du 07.06.2016 (Modification Al. 1 b,e,f, 2; entrée en vigueur au 01.01.2017; Abrogation Al. 1 d; entrée en vigueur au 01.01.2017) / Modif. 9 du 14.12.2021 (Introduction Art. 1c; entrée en vigueur au 01.07.2021; Modification Al. 1, f; entrée en vigueur au 01.07.2021; Introduction Al. 3; entrée en vigueur au 01.07.2021; Introduction Art. 20c, Al. 2bis; entrée en vigueur au 01.07.2021; Introduction Art. 27d; entrée en vigueur au 01.07.2021)
+[^19]: Historique: Modif. 4 du 07.06.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017; Abrogation Al. 2; entrée en vigueur au 01.01.2017)
+[^20]: Historique: Modif. 6 du 11.12.2018 (Modification Al. 1; entrée en vigueur au 01.03.2019)
+[^21]: Historique: Modif. 3 du 08.12.2015 (Abrogation Art. 20; entrée en vigueur au 01.01.2016)
+[^22]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 20a; entrée en vigueur au 01.01.2016)
+[^23]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 20b; entrée en vigueur au 01.01.2016)
+[^24]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 20c; entrée en vigueur au 01.01.2016) / Modif. 9 du 14.12.2021 (Introduction Art. 1c; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 3; entrée en vigueur au 01.07.2021; Introduction Al. 2bis; entrée en vigueur au 01.07.2021; Introduction Art. 27d; entrée en vigueur au 01.07.2021)
+[^25]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 20d; entrée en vigueur au 01.01.2016)
+[^26]: Historique: Modif. 3 du 08.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016; Introduction Al. 2-4; entrée en vigueur au 01.01.2016) / Modif. 6 du 11.12.2018 (Introduction Al. 3, d; entrée en vigueur au 01.03.2019)
+[^27]: Historique: Modif. 6 du 11.12.2018 (Introduction Art. 22a; entrée en vigueur au 01.03.2019) / Modif. 9 du 14.12.2021 (Introduction Art. 1c; entrée en vigueur au 01.07.2021; Introduction Art. 16, Al. 3; entrée en vigueur au 01.07.2021; Introduction Art. 20c, Al. 2bis; entrée en vigueur au 01.07.2021; Modification Al. 5; entrée en vigueur au 01.07.2021; Introduction Art. 27d; entrée en vigueur au 01.07.2021)
+[^28]: Historique: Modif. 6 du 11.12.2018 (Introduction Art. 22b; entrée en vigueur au 01.03.2019)
+[^29]: Historique: Modif. 2 du 11.12.2012 (Modification Al. 1 d,2; entrée en vigueur au 01.01.2013; Introduction Al. 2bis; entrée en vigueur au 01.01.2013) / Modif. 6 du 11.12.2018 (Modification Al. 2; entrée en vigueur au 01.03.2019; Abrogation Al. 2bis; entrée en vigueur au 01.03.2019)
+[^30]: Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille ( BLV 836.01)
+[^31]: Loi fédérale du 20.06.1952 sur les allocations familiales dans l'agriculture (RS 836.1)
+[^32]: Historique: Modif. 6 du 11.12.2018 (Modification Al. 1, b; entrée en vigueur au 01.03.2019)
+[^33]: Historique: Modif. 2 du 11.12.2012 (Introduction Al. 1bis; entrée en vigueur au 01.01.2013) / Modif. 6 du 11.12.2018 (Abrogation Al. 1bis; entrée en vigueur au 01.03.2019; Modification Al. 3; entrée en vigueur au 01.03.2019) / Modif. 11 du 11.12.2024 (Modification Al. 1; entrée en vigueur au 01.01.2026)
+[^34]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[^35]: Historique: Modif. 6 du 11.12.2018 (Introduction ; entrée en vigueur au 01.03.2019)
+[^36]: Historique: Modif. 6 du 11.12.2018 (Introduction Art. 27a; entrée en vigueur au 01.03.2019) / Modif. 7 du 11.12.2019 (Introduction Al. 2bis; entrée en vigueur au 01.03.2020)
+[^37]: Historique: Modif. 6 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1-5; entrée en vigueur au 01.03.2019; Introduction Art. 27b; entrée en vigueur au 01.03.2019)
+[^38]: Historique: Modif. 6 du 11.12.2018 (Introduction tArt; entrée en vigueur au 01.03.2019; Introduction Al. 1; entrée en vigueur au 01.03.2019; Introduction Art. 27c; entrée en vigueur au 01.03.2019)
+[^39]: Historique: Modif. 9 du 14.12.2021 (Modification ; entrée en vigueur au 01.07.2021)
+[^40]: Historique: Modif. 4 du 07.06.2016 (Introduction Al. 1 bis; entrée en vigueur au 01.01.2017) / Modif. 8 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 3; entrée en vigueur au 01.03.2021)
+[^41]: Historique: Modif. 3 du 08.12.2015 (Introduction Art. 28a; entrée en vigueur au 01.01.2016) / Modif. 6 du 11.12.2018 (Introduction Al. 3; entrée en vigueur au 01.03.2019)
+[^42]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^43]: Historique: Modif. 3 du 08.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016; Abrogation Al. 2-4; entrée en vigueur au 01.01.2016; Introduction Al. 4bis; entrée en vigueur au 01.01.2016) / Modif. 5 du 14.12.2016 (Modification Al. 2-4; entrée en vigueur au 01.01.2017) / Modif. 6 du 11.12.2018 (Modification Al. 1-4; entrée en vigueur au 01.03.2019)
+[^44]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^45]: Correspond à l'article 2 de la loi modifiante du 11.12.2012
+[^46]: Correspond à l'article 2 de la loi modifiante du 08.12.2015
+[^47]: Historique: Modif. 8 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.03.2021; Introduction Al. 1; entrée en vigueur au 01.03.2021; Introduction Art. 30c; entrée en vigueur au 01.03.2021)
+[^48]: Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse, survivants et invalidité (RS 831.30)
