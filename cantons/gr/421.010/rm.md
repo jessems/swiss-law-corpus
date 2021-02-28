@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "rm"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/47720/rm"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/206251/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 421.010
 
 Ordinaziun tar la lescha da scola (ordinaziun da scola)
-dals 25-09-2012 (versiun dals 01-08-2018)
+dals 25-09-2012 (versiun dals 01-03-2021)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin l'art. 97 da la lescha
 davart las scolas popularas dal chantun Grischun (lescha da scola) 2)
@@ -202,8 +202,8 @@ chantunalas vegnan ademplidas.
 Art. 16
 Obligaziuns da las direcziuns da scola
 1
-L'uffizi po declerar occurrenzas e curs da furmaziun supplementara sco
-obligatorics per las direcziuns da scola.
+L'uffizi po declerar occurrenzas e curs da furmaziun supplementara sco obligatorics
+per las direcziuns da scola.
 2
 Las direcziuns da scola èn obligadas da dar infurmaziuns a l'uffizi.
 
@@ -755,19 +755,12 @@ responsablas per la scola cun almain in pajament a quint e cun in pajament final
 onn da scola. Decisivs èn las scolaras ed ils scolars che vegnan instruids da
 l'instituziun responsabla per la scola il di da referenza da la dumbraziun da las
 scolaras e dals scolars.
+2
+…*
 
 14
 
 421.010
-2
-
-La pauschala da la gulivaziun da las grevezzas geografic-topograficas e da scola
-sin basa dal factur "quota da scolaras e scolars" vegn pajada en duas ratas tuttina
-grondas. Sch'ina vischnanca n'ha betg in'atgna scola e sch'ella fa part a medem temp
-da passa in consorzi da scola, vegn la contribuziun pajada a quel consorzi che
-survegn la pli gronda pauschala per la scola regulara. Il consorzi da scola che
-survegn questa contribuziun sto metter a quint la contribuziun a la vischnanca
-correspundenta. *
 Art. 64
 Pauschala per la direcziun da la scola
 1
@@ -812,15 +805,15 @@ scola. *
 Il product or dal dumber da scolaras e da scolars multiplitgà cun la tariffa da
 partenza respectiva tenor l'alinea 1 sa reducescha linearmain cun il dumber da
 scolaras e da scolars a 0 francs tar 66 scolaras e scolars.
-
-15
-
-421.010
 Art. 67
 Pauschala supplementara per scolas secundaras da vallada
 1
 Imputablas sco pauschala supplementara per scolas secundaras da vallada èn
 sulettamain quellas lecziuns ch'èn vegnidas dadas effectivamain.
+
+15
+
+421.010
 Art. 68
 
 Contribuziuns da la vischnanca e dals geniturs a la scolaziun
@@ -870,18 +863,18 @@ Pauschalas per transports da scolaras e scolars *
 1
 Il chantun conceda contribuziuns pauschalas a las instituziuns responsablas per la
 scola per vias da scola da scolaras e scolars da passa 2 kilometers. *
-
-16
-
-421.010
 2
-
 Sco via da scola vala la distanza tranter il lieu da domicil da las scolaras e dals
 scolars ed il lieu da scola. L'uffizi fixescha la distanza tranter ils lieus
 correspundents che po vegnir imputada. Decisiv è il register dals lieus da l'uffizi
 federal da statistica. La basa furma l'enquista dal dumber da scolaras e scolars e dal
 lieu da domicil che vegn fatga mintgamai il settember. *
+
+16
+
+421.010
 3
+
 Per in onn da scola e per mintga scolara u scolar importa la pauschala 65 francs per
 kilometer viadi da scola simpel imputabel. *
 
@@ -922,9 +915,6 @@ L'uffizi relascha directivas davart l'organisaziun, davart las obligaziuns e dav
 incumbensas dal servetsch psicologic da scola e divida il territori chantunal en
 regiuns da cussegliaziun.
 
-17
-
-421.010
 8. Disposiziuns finalas
 Art. 74
 Aboliziun dal dretg vertent
@@ -938,7 +928,11 @@ conclus da la regenza davart l'elegibladad da mussadras dals 8 da mars 1994;
 c)
 ordinaziun davart la surveglianza da las scolinas en il chantun Grischun dals
 27 d'october 1998;
+17
+
+421.010
 d)
+
 ordinaziun davart la promoziun d'uffants cun impediments en las scolinas dal
 chantun Grischun dals 2 da fanadur 1996;
 e)
@@ -987,16 +981,12 @@ ordinaziun davart la scolaziun speziala dals 27 da november 2007.
 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa
 ordinaziun, vegnan applitgadas las disposiziuns correspundentas da questa
 ordinaziun.
-
-18
-
-421.010
 Art. 75
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur il 1. d'avust 2013.
 
-19
+18
 
 421.010
 
@@ -1024,8 +1014,7 @@ Conclus
 11-06-2018
 11-06-2018
 11-06-2018
-
-20
+09-02-2021
 
 Entrada en vigur
 01-08-2013
@@ -1050,6 +1039,7 @@ Entrada en vigur
 01-08-2018
 01-08-2018
 01-08-2018
+01-03-2021
 
 Element
 relasch
@@ -1074,6 +1064,7 @@ Art. 58 al. 1, a)
 Art. 58 al. 1, b)
 Art. 58 al. 1, c)
 Art. 69 al. 1, a)
+Art. 63 al. 2
 
 Modificaziun
 emprima versiun
@@ -1098,6 +1089,7 @@ integraziun
 integraziun
 integraziun
 midada
+aboliziun
 
 Publicaziun en la CUL
 2014-037
@@ -1121,6 +1113,9 @@ Publicaziun en la CUL
 2018-007
 2018-007
 2018-007
+2021-006
+
+19
 
 421.010
 
@@ -1141,6 +1136,7 @@ Art. 58 al. 1, b)
 Art. 58 al. 1, c)
 Art. 62
 Art. 63 al. 2
+Art. 63 al. 2
 Art. 66 al. 1
 Art. 69 al. 1, a)
 Art. 69 al. 2
@@ -1148,6 +1144,8 @@ Art. 71
 Art. 71 al. 1
 Art. 71 al. 2
 Art. 71 al. 3
+
+20
 
 Conclus
 25-09-2012
@@ -1165,6 +1163,7 @@ Conclus
 11-06-2018
 30-06-2015
 30-06-2015
+09-02-2021
 30-06-2015
 11-06-2018
 30-06-2015
@@ -1189,6 +1188,7 @@ Entrada en vigur
 01-08-2018
 01-01-2016
 01-01-2016
+01-03-2021
 01-01-2016
 01-08-2018
 01-01-2016
@@ -1213,6 +1213,7 @@ integraziun
 integraziun
 aboliziun
 integraziun
+aboliziun
 midada
 midada
 midada
@@ -1236,6 +1237,7 @@ Publicaziun en la CUL
 2018-007
 2015-021
 2015-021
+2021-006
 2015-021
 2018-007
 2015-021
@@ -1243,5 +1245,3 @@ Publicaziun en la CUL
 2015-021
 2015-021
 2015-021
-
-21
