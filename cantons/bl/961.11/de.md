@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.11"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-20"
-source: "https://www.lexfind.ch/tolv/194276/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200107/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33009"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Massnahmen zur Bekämpfung der Covid-19Epidemie (Covid-19 Vo BL)
-Vom 10. November 2020 (Stand 20. Januar 2021)
+Vom 10. November 2020 (Stand 1. März 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf Art. 40 und Art. 75 des Bundesgesetzes über die Bekämpfung
@@ -30,40 +30,9 @@ Diese Verordnung regelt ergänzend zum Bundesrecht die Massnahmen gegenüber der
 2
 Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19)
 zu verhindern und Übertragungsketten zu unterbrechen.
-§ 2
-Maskenpflicht in Betrieben
-1
-In Innenräumen von Betrieben sind alle Personen verpflichtet, eine Gesichtsmaske zu tragen.
-2
-Davon ausgenommen sind:
-a.
-Personen, die nachweisen können, dass sie aus besonderen Gründen,
-insbesondere medizinischen, keine Gesichtsmasken tragen können;
-b.
-Personen, die sich alleine in abgetrennten Räumen (Einzelbüros) aufhalten;
-c.
-Tätigkeiten, bei denen aus Sicherheitsgründen oder aufgrund der Art der
-Tätigkeit keine Gesichtsmaske getragen werden kann.
-3
-Es gelten zudem die Ausnahmen von der Maskenpflicht gemäss
-Art. 3b Abs. 2 Covid-19-Verordnung besondere Lage4).
-1)
-2)
-3)
-4)
+§ 2*
 
-SR 818.101
-SR 818.101.26
-SR 818.101.1
-SR 818.101.26
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2020.085
-
-961.11
-
-2
+…
 
 § 3
 Maskenpflicht in Bildungseinrichtungen
@@ -77,7 +46,19 @@ Schülern der 5. bzw. 6. Primarschulklasse;
 b.
 Personen, die nachweisen können, dass sie aus besonderen Gründen,
 insbesondere medizinischen, keine Gesichtsmasken tragen können.
+1) SR 818.101
+2) SR 818.101.26
+3) SR 818.101.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2020.085
+
+961.11
+
+2
 3
+
 Weitere Ausnahmen können in kantonalen Schutzkonzepten geregelt werden.
 § 4
 Maskenpflicht in Einrichtungen der Kinderbetreuung
@@ -115,14 +96,6 @@ Besondere Bestimmungen im Gesundheitsbereich
 In Spitälern gilt ein generelles Besuchsverbot.
 2
 Über Ausnahmen entscheidet das Spital.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2020.085
-
-3
-
-961.11
-
 § 7
 Strafbestimmung
 1
@@ -137,7 +110,7 @@ GS 2020.085
 
 961.11
 
-4
+3
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -230,13 +203,23 @@ geändert
 
 GS 2021.003
 
+23.02.2021
+
+01.03.2021
+
+§2
+
+aufgehoben
+
+GS 2021.015
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.085
 
 961.11
 
-5
+4
 
 Änderungstabelle - Nach Artikel
 Element
@@ -258,6 +241,16 @@ Erlass
 Erstfassung
 
 GS 2020.085
+
+§2
+
+23.02.2021
+
+01.03.2021
+
+aufgehoben
+
+GS 2021.015
 
 § 3 Abs. 2, lit. a.
 
