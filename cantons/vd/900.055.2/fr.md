@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "900.055.2"
 title: "RÈGLEMENT sur l'emploi du fonds de soutien à l'industrie dans le contexte de la pandémie de coronavirus (COVID-19)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200702/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200764/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33182"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 (Actuelle)
-Document généré le : 24.03.2021
+Entrée en vigueur dès le 01.03.2021 (Actuelle)
+Document généré le : 30.03.2021
 
 RÈGLEMENT
 900.055.2
@@ -65,12 +65,26 @@ Généralités
 
 Art. 2
 
-Bénéficiaires
+Bénéficiaires 1
 
-1 Peuvent bénéficier d'aides du fonds de soutien à l'industrie, les entreprises classifiées dans la section
+1 Peuvent bénéficier des aides du fonds de soutien à l'industrie les entreprises classifiées dans la
 
-« C - INDUSTRIE MANUFACTURIERE » de la nomenclature générale des activités économiques (NOGA)
-2008.
+section "C - INDUSTRIE MANUFACTURIERE" de la nomenclature générale des activités économiques
+(NOGA) 2008 à la condition que leur outil de production soit situé sur le territoire vaudois et qu'il
+réponde à tous les critères suivants :
+a.
+
+transformation de matières premières ou de matières ayant déjà subi une ou plusieurs
+transformations ;
+
+b.
+
+utilisation de machines automatisées dans le cadre de la production ;
+
+c.
+
+production en série et et volume important de pièces produites.
+
 2 Le recours à une aide financière doit être justifié et documenté par un recul avéré de la marche des
 
 affaires de l'entreprise.
@@ -121,8 +135,13 @@ Types d'aides
 1 Les aides suivantes peuvent être allouées au moyen du fonds :
 
 a.
+1
 
 aide à fonds perdu ;
+
+Modifié par le règlement du 10.03.2021 entré en vigueur le 01.03.2021
+
+2
 
 b.
 
@@ -136,8 +155,6 @@ passagères selon l'alinéa 2 de l'article 3.
 4 L'arrière-cautionnement ne peut être accordé que pour les crédits cautionnés par Cautionnement
 
 romand, société coopérative.
-
-2
 
 5 Lors de l'octroi d'un cautionnement ou d'un arrière-cautionnement, le montant octroyé ne peut pas
 
@@ -204,6 +221,8 @@ g.
 
 établir un rapport sur les aides octroyées ;
 
+3
+
 h.
 
 informer semestriellement le département en charge des finances[E] de l'état de situation des aides
@@ -217,8 +236,6 @@ octroyées au titre du fonds.
 2 A l'exception de la lettre f de l'alinéa 1, le service peut déléguer la responsabilité de ces tâches à un
 
 tiers.
-
-3
 
 3 Le fonds est utilisé pour les dépenses de fonctionnement liées à sa propre gestion.
 
@@ -295,21 +312,21 @@ demandeur, en fonction du type d'aide.
 
 l'entreprise requérante.
 
+4
+
 [D] Loi fédérale d 06.10.2006 sur les aides financières aux organisations de cautionnement en
 
 faveur des petites et moyennes entreprises (RS 951.25)
 
 Art. 8
 
-Examen de la demande et fixation du montant de l'aide
+Examen de la demande et fixation du montant de l'aide 1
 
 1 Le Service procède à l'examen de la demande.
 
-4
-
 a.
 
-La fixation du montant de l'aide se fonde notamment sur :
+La décision sur une demande d'aide et la fixation de son montant se fondent notamment sur :
 1.
 
 la situation financière du demandeur ;
@@ -361,6 +378,12 @@ Les conditions de versement des acomptes sont fixées dans la décision d'octroi
 
 3 Les aides à fonds perdu octroyées sont versées une fois les vérifications effectuées.
 
+1
+
+Modifié par le règlement du 10.03.2021 entré en vigueur le 01.03.2021
+
+5
+
 Section IV
 Art. 11
 
@@ -381,9 +404,6 @@ Art. 12
 Durée
 
 1 Un cautionnement ou un arrière-cautionnement est accordé pour une durée de 10 ans au maximum.
-
-5
-
 2 Un plan d'amortissement est établi en lien avec l'offre de crédit par la banque.
 
 Art. 13
@@ -426,6 +446,8 @@ Devoir de collaboration
 nécessaires au suivi de l'aide et au contrôle de sa bonne affectation, notamment leurs pièces
 comptables et tout autre document jugé pertinent.
 
+6
+
 Art. 17
 
 Comptabilisation et imposition
@@ -447,4 +469,4 @@ Entrée en vigueur et échéance
 
 règlement qui entre en vigueur le 1er janvier 2021 et échoit le 31 mai 2021.
 
-6
+7
