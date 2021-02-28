@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "940.12"
 title: "Verordnung zum Wirtschafts- und Arbeitsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/81355/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16487"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 940.12
 Verordnung zum Wirtschafts- und
 Arbeitsgesetz (VWAG)
-Vom 22. September 2015 (Stand 1. Januar 2016)
+Vom 22. September 2015 (Stand 1. März 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf den § 100 Absatz 2 des Wirtschafts- und Arbeitsgesetzes
@@ -32,21 +32,21 @@ In einem Take-away/Imbiss-Betrieb im Sinne von § 4 Absatz 3 Buchstabe a
 WAG3) werden fertig zubereitete Speisen und Getränke ohne Möglichkeit
 zum Verzehr an Ort und Stelle angeboten.
 3
-Gewerbsmässigkeit im Sinne von § 4 Absatz 3 Buchtabe b WAG 4) liegt vor,
+Gewerbsmässigkeit im Sinne von § 4 Absatz 3 Buchtabe b WAG4) liegt vor,
 wenn die Beherbergung regelmässig angeboten wird oder mit der Beherbergung mehr als 10'000 Franken Umsatz pro Jahr erzielt wird.
 4
-Nicht als Kollektivstreitigkeiten im Sinne von § 4 Absatz 7 WAG 5) gelten
+Nicht als Kollektivstreitigkeiten im Sinne von § 4 Absatz 7 WAG5) gelten
 Auseinandersetzungen zwischen Arbeitnehmenden und Gemeinden, dem
-Kanton, kantonalen öffentlich-rechtlichen Anstalten und öffentlichen
-Spitälern.
+Kanton, kantonalen öffentlich-rechtlichen Anstalten und öffentlichen Spitälern.
 
 2. Ausübung wirtschaftlicher Tätigkeiten
 2.1. Öffnungszeiten von Geschäften
 § 2
 Advents- und Saisonverkäufe (G § 7)
 1
-Die Öffnungszeiten für Advents- und Saisonverkäufe sind von 9 Uhr bis 18
-Uhr.
+Die Öffnungszeiten für Advents- und Saisonverkäufe sind von 9 Uhr bis
+18 Uhr.
+
 1)
 2)
 3)
@@ -64,15 +64,14 @@ GS 2015, 48
 1
 
 940.12
-2
-
 Dem kantonalen Gewerbeverband und dem kantonalen Gewerkschaftsbund steht bei der Bestimmung der Saisonverkäufe ein gemeinsames Vorschlagsrecht an den Regierungsrat zu, welches jeweils bis am 31. Oktober
 ausgeübt werden kann.
 3
 Der Regierungsrat publiziert die Daten der Saisonverkäufe im Amtsblatt.
+2
+
 § 3
 Ausnahmen im Einzelfall (G § 8)
-1
 Ausnahmen gemäss § 8 WAG1) können gewährt werden, wenn überwiegende öffentliche Interessen oder überwiegende ausserordentliche private
 Interessen oder ein ausserordentliches, einmaliges Ergebnis vorliegen.
 2
@@ -82,13 +81,13 @@ Betracht: Ausstellungen und Anlässe wie "Tag der offenen Tür".
 Ausnahmebewilligungen für Anlässe wie "Tag der offenen Tür" können
 erteilt werden, wenn es sich beispielsweise um eine Neugründung, eine
 Wiedereröffnung nach Umbau oder um ein Firmenjubiläum handelt.
+1
 
 2.2. Gastwirtschaftliche Tätigkeiten
 2.2.1. Bewilligungen
 § 4
 
-Meldepflicht im Zusammenhang mit bewilligungspflichtigen
-Tätigkeiten (G § 9)
+Meldepflicht im Zusammenhang mit bewilligungspflichtigen Tätigkeiten (G § 9)
 1
 Wesentliche Änderungen in der Betriebsführung eines Gastwirtschaftsbetriebs oder wesentliche Abweichungen von einem Gesuch oder einer Bewilligung für einen gastwirtschaftlichen Gelegenheitsanlass sind vorgängig
 der zuständigen Behörde zu melden.
@@ -104,7 +103,6 @@ der Öffnungszeiten über die gesetzlichen Öffnungszeiten hinaus (§§
 19 und 21 WAG2)).
 § 5
 Nachweis einer minimalen fachlichen Qualifikation (G § 11)
-1
 Der Nachweis einer minimalen fachlichen Qualifikation ist erbracht, wenn
 ein Fähigkeitsausweis oder eine ausreichende berufliche Qualifikation vorliegt.
 2
@@ -114,6 +112,8 @@ Kantonales Gastgewerberecht, unter besonderer Berücksichtigung
 einschlägiger Bestimmungen der Bau-, Umweltschutz-, und Brandschutzgesetzgebung;
 b)
 Lebensmittel- und Gesundheitsrecht, inklusive Alkoholgesetzgebung;
+1
+
 1)
 2)
 
@@ -149,7 +149,7 @@ Eine ausreichende berufliche Qualifikation wird vermutet, wenn der Gesuchsteller
 Unterlagen für die Prüfung der Bewilligungsvoraussetzungen
 (G § 11)
 1
-Wer um eine Betriebsbewilligung nach § 9 Absatz 1 WAG 1) ersucht, hat
+Wer um eine Betriebsbewilligung nach § 9 Absatz 1 WAG1) ersucht, hat
 bis spätestens 14 Tage vor Eröffnung oder Übernahme des Betriebs folgende Unterlagen einzureichen:
 a)
 schriftliches Gesuch mit Angaben zum Zeitpunkt der Eröffnung oder
@@ -176,7 +176,7 @@ erfüllt sind;
 j)
 Brandschutzbewilligung.
 2
-Wer um eine Anlassbewilligung nach § 9 Absatz 2 WAG 2) ersucht, hat bis
+Wer um eine Anlassbewilligung nach § 9 Absatz 2 WAG2) ersucht, hat bis
 spätestens drei Monate vor der Durchführung des Anlasses ein schriftliches
 Gesuch mit Angaben zum Zeitpunkt sowie zur Art und Durchführung des
 Anlasses einzureichen. Die zuständige Behörde der Einwohnergemeinde
@@ -200,42 +200,50 @@ BGS 940.11.
 Bezeichnung der gastwirtschaftlichen Räumlichkeiten (G § 1,
 G § 12)
 1
-Die zuständige Behörde führt in der Betriebsbewilligung anhand der Baubewilligung die für die gastwirtschaftlilchen Nutzung bewilligten Räume
-auf.
+Die zuständige Behörde führt in der Betriebsbewilligung anhand der
+Baubewilligung die für die gastwirtschaftlilchen Nutzung bewilligten
+Räume auf.
 § 8
 Auflagen für Anlassbewilligungen (G § 12)
-1
 Der Regierungsrat erlässt Empfehlungen über die bei Anlassbewilligungen, insbesondere bei grösseren Anlässen, zu prüfenden Auflagen.
+
+1
+
 2.2.2. Ausübung der gastwirtschaftlichen Tätigkeit
 2.2.2.1. Allgemeines
 § 9
 Verantwortlichkeit (G § 15)
-1
 Der Bewilligungsinhaber oder die Bewilligungsinhaberin dürfen in ihren
 Betrieben keine rechtswidrigen Handlungen vornehmen oder dulden.
 2
 Störende Gäste, die sich nicht an die Weisungen der Bewilligungsinhaber
 halten, dürfen weggewiesen werden.
+1
+
 § 10
 Abwesenheit und Stellvertretung (G § 15)
-1
 Bei Abwesenheit des Inhabers oder der Inhaberin einer Betriebsbewilligung bestimmt er oder sie eine Ansprechsperson.
 2
 Ist der Inhaber oder die Inhaberin einer Betriebsbewilligung länger als
-vier Wochen an der persönlichen Betriebsführung verhindert, ist eine Person als Vertretung zu bezeichnen und diese der zuständigen Behörde mit zuteilen.
+vier Wochen an der persönlichen Betriebsführung verhindert, ist eine Person als Vertretung zu bezeichnen und diese der zuständigen Behörde mitzuteilen.
 3
 Die stellvertretende Person ist berechtigt und verpflichtet, in allen Bereichen der Betriebsführung selbständig zu handeln.
+1
+
 § 11
 Amtsblatt (G § 16)
-1
 In Take-away/Imbiss-Betrieben im Sinne von § 4 Absatz 3 Buchstabe a
 WAG1) muss das Amtsblatt nicht aufgelegt werden.
+
+1
+
 2.2.2.2. Öffnungszeiten von Betrieben
 § 12
 Abweichende Anordnungen der Einwohnergemeinden (G § 21)
-1
-Die Einwohnergemeinden bringen nach § 21 Absatz 1 WAG 2) festgelegte,
+Die Einwohnergemeinden bringen nach § 21 Absatz 1 WAG2) festgelegte,
 abweichende Öffnungszeiten der zuständigen Behörde zur Kenntnis.
+
+1
 
 1)
 2)
@@ -249,8 +257,7 @@ BGS 940.11.
 § 13
 Ausnahmen (G § 21)
 1
-Einzelbetriebliche Ausnahmen gemäss § 21 Absatz 2 WAG 1) können
-gewährt werden, wenn:
+Einzelbetriebliche Ausnahmen gemäss § 21 Absatz 2 WAG1) können gewährt werden, wenn:
 a)
 überwiegende öffentliche Interessen oder überwiegende ausserordentliche private Interessen vorliegen;
 b)
@@ -258,12 +265,13 @@ ein ausserordentliches, einmaliges Ereignis vorliegt.
 2.2.2.3. Erotische Unterhaltung
 § 14
 Meldepflicht (G § 22)
-1
 Der Inhaber oder die Inhaberin einer Betriebsbewilligung meldet der
 zuständigen Behörde, wenn erotische Unterhaltung angeboten wird.
+
+1
+
 § 15
 Ausstattung (G § 22)
-1
 Unmittelbar angrenzend an die Bühne oder an eine ähnliche Einrichtung
 ist für die auftretenden Personen eine Garderobe einzurichten.
 2
@@ -271,12 +279,12 @@ Die auftretende Person hat die Bühne oder ähnliche Einrichtung über die
 Garderobe zu betreten und zu verlassen.
 3
 Am Eingang des Lokals ist auf die erotische Unterhaltung und das Zutrittsalter ab 18 Jahren hinzuweisen.
+1
 
 2.3. Handel mit alkoholhaltigen Getränken
 § 16
 
-Meldepflicht im Zusammenhang mit bewilligungspflichtigen
-Tätigkeiten (G § 23)
+Meldepflicht im Zusammenhang mit bewilligungspflichtigen Tätigkeiten (G § 23)
 1
 Wesentliche Änderungen in der Führung eines Betriebs oder der Durchführung eines Einzelanlasses sind vorgängig der zuständigen Behörde zu
 melden.
@@ -291,7 +299,7 @@ die Verlegung des Lokals resp. des Anlasses.
 Unterlagen für die Prüfung der Bewilligungsvoraussetzungen
 (G § 25)
 1
-Wer um eine Betriebsbewilligung nach § 23 Absatz 1 WAG 2) ersucht, hat
+Wer um eine Betriebsbewilligung nach § 23 Absatz 1 WAG2) ersucht, hat
 bis spätestens 14 Tage vor Eröffnung oder Übernahme des Betriebs folgende Unterlagen einzureichen:
 a)
 schriftliches Gesuch mit Angaben zum Zeitpunkt der Eröffnung oder
@@ -315,8 +323,7 @@ BGS 940.11.
 
 940.12
 2
-
-Wer um eine Anlassbewilligung nach § 23 Absatz 2 WAG 1) ersucht, hat bis
+Wer um eine Anlassbewilligung nach § 23 Absatz 2 WAG1) ersucht, hat bis
 spätestens 14 Tage, bei grösseren Anlässen bis spätestens drei Monate vor
 der Durchführung des Anlasses, ein schriftliches Gesuch mit Angaben zum
 Zeitpunkt sowie zur Art und Durchführung des Anlasses einzureichen.
@@ -329,11 +336,9 @@ dies für die Beurteilung des Gesuchs notwendig erscheint.
 2.4.1. Bewilligungen
 § 18
 
-Meldepflicht im Zusammenhang mit bewilligungspflichtigen
-Tätigkeiten (G § 28)
+Meldepflicht im Zusammenhang mit bewilligungspflichtigen Tätigkeiten (G § 28)
 1
-Wesentliche Änderungen in der Betriebsführung sind vorgängig der
-zuständigen Behörde zu melden.
+Wesentliche Änderungen in der Betriebsführung sind vorgängig der zuständigen Behörde zu melden.
 2
 Als wesentlich gelten insbesondere Änderungen:
 a)
@@ -345,7 +350,7 @@ der für die Ausübung der Sexarbeit bestimmten Räumlichkeiten.
 Unterlagen für die Prüfung der Bewilligungsvoraussetzungen
 (G § 29)
 1
-Wer um eine Betriebsbewilligung nach § 28 Absatz 1 WAG 2) ersucht, hat
+Wer um eine Betriebsbewilligung nach § 28 Absatz 1 WAG2) ersucht, hat
 bis spätestens 14 Tage vor Eröffnung oder Übernahme des Betriebs folgende Unterlagen einzureichen:
 a)
 schriftliches Gesuch mit Angaben zum Zeitpunkt der Eröffnung oder
@@ -370,7 +375,7 @@ erfüllt sind;
 i)
 Brandschutzbewilligung.
 2
-Wer um eine Vermittlungsbewilligung nach § 28 Absatz 2 WAG 3) ersucht,
+Wer um eine Vermittlungsbewilligung nach § 28 Absatz 2 WAG3) ersucht,
 hat bis spätestens 14 Tage vor Eröffnung oder Übernahme des Betriebs die
 in Absatz 1 Buchstabe a-e und g genannten Unterlagen einzureichen.
 
@@ -390,7 +395,9 @@ BGS 940.11.
 Bezeichnung der für die Ausübung der Sexarbeit zur Verfügung
 gestellten oder vermittelten Räumlichkeiten (G § 29, G § 30)
 1
-Die zuständige Behörde führt in der Betriebsbewilligung anhand der Baubewilligung die für die Ausübung der Sexarbeit bestimmten Räume auf.
+Die zuständige Behörde führt in der Betriebsbewilligung anhand der
+Baubewilligung die für die Ausübung der Sexarbeit bestimmten Räume
+auf.
 2.4.2. Ausübung der bewilliungspflichtigen Tätigkeiten
 § 21
 
@@ -403,14 +410,28 @@ Störende Gäste, die sich nicht an die Weisungen der Bewilligungsinhaber
 halten, dürfen weggewiesen werden.
 § 22
 Abwesenheit und Stellvertretung (G § 31)
-1
 Bei Abwesenheit des Inhabers oder der Inhaberin einer Betriebsbewilligung bestimmt er oder sie eine Ansprechsperson.
 2
 Ist der Inhaber oder die Inhaberin einer Betriebsbewilligung länger als
 vier Wochen an der persönlichen Betriebsführung verhindert, ist eine Person als Vertretung zu bezeichnen und diese der zuständigen Behörde mitzuteilen.
 3
 Die stellvertretende Person ist berechtigt und verpflichtet, in allen Bereichen der Betriebsführung selbständig zu handeln.
+1
 
+2.5. Kleinspiele*
+§ 22bis* Altersgrenze (G § 38)
+1
+Minderjährige sind zu bewilligungspflichtigen Kleinspielen nicht zugelassen.
+2
+Die Bewilligungsbehörde kann die Altersgrenze herabsetzen oder ganz
+aufheben. Massgebend ist das Gefährdungspotenzial des Spiels in Bezug
+auf Spielsucht und unangemessene Spieleinsätze.
+3
+Bei kleinen Pokerturnieren darf die Bewilligungsbehörde die Altersgrenze nicht unter 16 Jahre herabsetzen.
+
+7
+
+940.12
 3. Wirtschaftsförderung
 3.1. Allgemeine Wirtschaftsförderung
 3.1.1. Förderungsmassnahmen
@@ -428,57 +449,65 @@ Werbung und sonstige Massnahmen (G § 66)
 An Innovationsberatungsstellen, regionale Wirtschaftsförderungsstellen,
 Bürgschaftsgenossenschaften, Promotionsorganisationen, Tourismusorganisationen usw. können im Rahmen von Leistungsvereinbarungen, Beiträge gewährt werden, sofern sie sich für die Ziele der Wirtschaftsförderung
 besonders einsetzen.
-
-7
-
-940.12
 § 25
 Forschung und Entwicklung (G § 67)
-1
 Die Unterstützung für Forschung und Entwicklung durch den Kanton
 setzt voraus, dass die Projekte von anerkannten Fachinstanzen positiv beurteilt werden.
 2
 Die Projekte sollen in der Regel von anderen Trägern mitunterstützt werden.
+1
+
 § 26
 Abgabe von Grundeigentum (G § 67)
-1
 Mit der Abgabe von Industrie- und Gewerbeland sind Fristen zur Realisierung des Bauvorhabens sowie weitere sichernde Nebenbestimmungen wie
 Vorkaufsrecht, Rückkaufsrecht, Zweckentfremdungsverbot usw. zu verbinden.
+
+1
+
 § 27
 Beiträge (G § 67)
-1
 Beiträge sind vom Nachweis angemessener Eigenleistungen abhängig.
+
+1
+
 § 28
 Darlehen (G § 67)
-1
 Darlehen werden nur in Ausnahmefällen gewährt.
 2
 Sie sind angemessen zu amortisieren.
+1
+
 § 29
 Bürgschaften (G § 67)
-1
 Investitionskredite können bis zu einem Drittel der Gesamtkosten verbürgt werden.
 2
 Die Bürgschaften werden auf eine Dauer von längstens 10 Jahren eingegangen.
-3
+1
+
+8
+
+940.12
 Bürgschaften werden nur gewährt, sofern der verbürgte Kredit angemessen amortisiert wird.
+
+3
+
 § 30
 Zinsverbilligungen (G § 67)
-1
-Zinsverbilligungen werden während längestens 6 Jahren degressiv
-gewährt.
+Zinsverbilligungen werden während längestens 6 Jahren degressiv gewährt.
 2
 Sie erstrecken sich auf höchstens 4/5 der Gesamtkosten eines Projektes.
 3
 Zu den Gesamtkosten zählen die Investitionskosten sowie weitere Aufwendungen, die sich unmittelbar aus dem Vorhaben ergeben, wie Personal- und Materialkosten. Nicht zu den Gesamtkosten zählen die Betriebskosten der die Nullserie übersteigenden Produktion.
+1
+
 § 31
 Ausnahmefälle (G § 67)
-1
 Als besonders förderungswürdig gelten Projekte insbesondere:
 a)
 wenn sie bei systemrelevanten Unternehmen angesiedelt sind;
 b)
-wenn sie für die regionale Wirtschaft eine besondere Bedeutung haben;
+wenn sie für die regionale Wirtschaft eine besondere Bedeutung
+haben;
 c)
 wenn sie eine wesentliche technologische Erneuerung beinhalten,
 oder
@@ -487,12 +516,7 @@ wenn durch sie eine grosse Anzahl von Arbeitsplätzen erhalten oder
 geschaffen werden kann.
 2
 Der Regierungsrat entscheidet im Einzelfall über die besondere Förderungswürdigkeit und legt den Umfang und die Dauer der Förderung fest.
-
-8
-
-940.12
 3
-
 Die Ausnahmeregelung setzt voraus, dass keine andere Finanzierung
 möglich ist.
 4
@@ -500,6 +524,8 @@ Die Ausnahmeregelung kann bei Bürgschaften und Darlehen angewendet werden.
 5
 Die Ausnahmeregelung kann sowohl für bestehende Firmen wie auch für
 Neuansiedlungen angewendet werden.
+1
+
 3.1.2. Voraussetzungen
 § 32
 Förderungswürdigkeit (G § 70)
@@ -525,37 +551,60 @@ d)
 angemessene Eigenleistungen und ausgewogenes Finanzierungsverhältnis;
 e)
 Innovations- oder Diversifikationseffekt.
+9
+
+940.12
 4
 Zur Beurteilung von Gesuchen kann die Wirtschaftsförderungsstelle Experten anhören, Gutachten einholen oder weitere sachdienliche Abklärungen vornehmen.
+
 § 33
 Lohn- und Arbeitsbedingungen (G § 70)
 1
-Als orts- und berufsüblich gelten Arbeitsbedingungen, wie sie in den
-betreffenden Branchen von den Sozialpartnern insbesondere in Gesamtarbeitsverträgen vereinbart wurden.
+Als orts- und berufsüblich gelten Arbeitsbedingungen, wie sie in den betreffenden Branchen von den Sozialpartnern insbesondere in Gesamtarbeitsverträgen vereinbart wurden.
 2
 Fehlen konkrete Vereinbarungen, sind die Empfehlungen der Tripartiten
 Kommission gemäss §§ 88 ff. WAG1) beizuziehen.
 3.1.3. Durchführung
+3.1.3.1 Allgemeines*
 § 34
 Auskünfte und Unterlagen (G § 71)
 1
 Die Gesuchsteller haben sämtliche für die Beurteilung des Gesuches notwendigen Auskünfte zu erteilen und alle benötigten Unterlagen gemäss
 den Vorgaben der Wirtschaftsförderungsstelle einzureichen.
+3.1.3.2. Transparenz*
+§ 34bis* Förderungsmassnahmen (G § 71)
+Einmal jährlich werden veröffentlicht:
+a)
+Einmalige Förderungsmassnahmen der Fachstelle Standortförderung
+im Berichtsjahr in der Höhe von 5'000 Franken und mehr, unter Angabe der Empfängerin oder des Empfängers sowie der Beitragshöhe;
+b)
+jährlich wiederkehrende Förderungsmassnahmen der Fachstelle
+Standortförderung, die im Berichtsjahr in der Höhe von 5'000 Franken und mehr ausgerichtet werden, unter Angabe der Empfängerin
+oder des Empfängers sowie der Beitragshöhe und Beitragsdauer.
 
-1)
+1
 
-BGS 940.11.
-
-9
-
-940.12
+§ 34ter* Steuererleichterungen (G § 71)
+1
+Bewilligte Anträge auf Steuererleichterung im Berichtsjahr werden, unter
+Angabe der Empfängerin oder des Empfängers, des Standortes, des Erleichterungssatzes und der Dauer der Steuererleichterung sowie der Anzahl Arbeitsplätze, die dadurch geschaffen oder neu ausgerichtet werden
+sollen, einmal jährlich veröffentlicht.
+3.1.3.3 Finanzierung*
 § 35
 Rückstellungen (G § 72)
-1
 Zur Abdeckung von allfälligen Bürgschafts- und Darlehensverlusten wird
 ein Betrag von mindestens 10% der eingegangenen Verpflichtungen als
 Rückstellung ausgewiesen.
 
+1
+
+1)
+
+10
+
+BGS 940.11.
+
+940.12
 4. Marktaufsicht
 4.1. Messwesen
 § 36
@@ -569,11 +618,13 @@ der zuständigen Behörde.
 Gebühren und Entschädigung des Eichmeisters oder der Eichmeisterin (G § 86)
 1
 Der Eichmeister oder die Eichmeisterin bezieht für alle Eicharbeiten von
-den Messmittelbesitzern die in der Bundesgesetzgebung festgesetzten Gebühren und Entschädigungen.
+den Messmittelbesitzern die in der Bundesgesetzgebung festgesetzten
+Gebühren und Entschädigungen.
 2
 Für den Vollzug der Deklarationsverordnung und von behördlich angeordneten Kontrollaufträgen bezieht der Eichmeister oder die Eichmeisterin
 vom Kanton eine Stundenentschädigung nach Art. 3 Absatz 2 und Anhang
-der eidgenössichen Eichgebührenverordnung1), soweit nicht von einem Privaten eine entsprechende Gebühr zu erheben ist.
+der eidgenössichen Eichgebührenverordnung1), soweit nicht von einem
+Privaten eine entsprechende Gebühr zu erheben ist.
 3
 Mit der Stundenentschädigung sind der Arbeitsaufwand sowie alle Auslagen, insbesondere Spesen, abgegolten.
 4
@@ -588,40 +639,37 @@ Organisation der Tripartiten Kommission (G § 88)
 Die zuständige Behörde führt die Geschäftsstelle der Tripartiten Kommission.
 § 39
 Auskunfts- und Einsichtsrecht (G § 89)
-1
 Für die von der Tripartiten Kommission beigezogenen Fachleute gilt das
 Auskunfts- und Einsichtsrecht sowie das Amtsgeheimnis gemäss Bundesrecht.2)
+1
 
 1)
 2)
-
-10
 
 SR 941.298.1.
 Artikel 360b Absatz 5 des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911
 (SR 220).
 
-5. Abgaben und Gebühren
+11
 
 940.12
-
+5. Abgaben und Gebühren
 § 40
 Festlegung der Gebührenhöhe (G § 93)
 1
-Die Gebühren gemäss § 93 Abs. 1 WAG 1) werden im ersten Jahr oder bis
+Die Gebühren gemäss § 93 Abs. 1 WAG1) werden im ersten Jahr oder bis
 zum Vorliegen einer ersten rechtskräftigen Steuerveranlagung nach einer
 Selbsteinschätzung bei der Gesuchseinreichung provisorisch festgelegt.
 Provisorische Veranlagungen werden - soweit erforderlich - beim Vorliegen
 der definitiven Bemessungskriterien angepasst.
 2
 In den Folgejahren werden die Gebühren für eine gastwirtschaftliche
-Betriebsbewilligung gemäss § 9 Absatz 1 sowie § 93 Absatz 1 WAG 2) und
+Betriebsbewilligung gemäss § 9 Absatz 1 sowie § 93 Absatz 1 WAG2) und
 für eine Betriebs- oder Vermittlungsbewilligung im Bereich der Sexarbeit
-gemäss § 28 sowie § 93 Absatz 1 WAG 3) nach der letzten rechtskräftigen
+gemäss § 28 sowie § 93 Absatz 1 WAG3) nach der letzten rechtskräftigen
 Steuerveranlagung festgelegt.
 3
-Die Gebühren für eine Betriebsbewilligung für den Alkoholhandel
-gemäss § 23 Absatz 1 sowie § 93 Absatz 2 WAG 4) werden bei der Gesuchseinreichung nach einer Selbsteinschätzung festgelegt. In den Folgejahren
+Die Gebühren für eine Betriebsbewilligung für den Alkoholhandel gemäss § 23 Absatz 1 sowie § 93 Absatz 2 WAG4) werden bei der Gesuchseinreichung nach einer Selbsteinschätzung festgelegt. In den Folgejahren
 werden sie nach den gemeldeten Umsatzzahlen des Vorjahres festgelegt.
 4
 Bei unterjähriger Gebührenpflicht ist die ganze Jahresgebühr geschuldet.
@@ -639,16 +687,16 @@ c)
 Handel mit alkoholhaltigen Getränken;
 d)
 Sexarbeit;
-e)
-Lotterie und Geschicklichkeitsspiele;
+e)*
+Kleinspiele;
 f)
 Arbeit in Industrie, Gewerbe und Handel;
-g)
-allgemeine Wirtschaftsförderung;
-h)
-Tourismusförderung;
-i)
-wirtschaftliche Landesversorgung;
+g)*
+…
+h)*
+…
+i)*
+…
 j)
 Messwesen;
 k)
@@ -657,11 +705,68 @@ l)
 Filmwesen;
 m)
 Vollzug aller in § 3 WAG5) aufgeführten Bundesgesetzgebungen.
-2
+1bis
+Der Chef oder die Chefin des Kantonalen Führungsstabes ist kantonale
+Zentralstelle für die wirtschaftliche Landesversorgung.*
+
+1)
+2)
+3)
+4)
+5)
+
+12
+
+BGS 940.11.
+BGS 940.11.
+BGS 940.11.
+BGS 940.11.
+BGS 940.11.
+
+940.12
 Das Volkswirtschaftsdepartement ist zuständige Behörde für:
 a)
 den Entscheid über Streitfälle bezüglich des Rechts auf Auskunft
-und Einsichtnahme der Tripartiten Kommission in notwendige Dokumente der Betriebe gemäss Artikel 360b Absatz 5 OR 6);
+und Einsichtnahme der Tripartiten Kommission in notwendige Dokumente der Betriebe gemäss Artikel 360b Absatz 5 OR 1);
+b)
+die Anordnung von Sanktionen gemäss Artikel 13 Absatz 1 Bundesgesetz gegen die Schwarzarbeit 2);
+c)*
+…
+2bis
+Das Departementssekretariat des Volkswirtschaftsdepartementes ist
+zuständige Behörde für:*
+a)
+Standortförderung;
+b)
+Tourismusförderung.
+3
+Das Volkswirtschaftsdepartement ist zudem Beschwerdeinstanz im Sinne
+von § 84 Absatz 2 und § 87 WAG3).
+4
+Die Polizeiorgane sind befugt, die Gastwirtschafts- und Beherbergungsbetriebe, die Betriebe zur Ausübung von Sexarbeit sowie gastwirtschaftliche Gelegenheitsanlässe zu betreten und zu kontrollieren.
+2
+
+§ 42
+
+Koordination beim Verfahren zur Erteilung von Anlassbewilligungen (G § 100, G § 102)
+1
+Sind für die Durchführung eines gastwirtschaftlichen Gelegenheitsanlasses, neben einer Bewilligung nach § 9 Absatz 2 WAG4), weitere kantonale
+oder kommunale Bewilligungen im Sinne von § 11 Absatz 4 WAG5) erforderlich, so ist die zuständige Behörde der Einwohnergemeinde Leitbehörde.
+1bis
+Bei überkommunalen oder regionalen Anlässen ist diejenige Einwohnergemeinde Leitbehörde, auf deren Gebiet die Hauptattraktivität aus
+gastwirtschaftlicher Sicht stattfindet.*
+1ter
+Bei Zuständigkeitskonflikten sprechen sich die Einwohnergemeinden ab
+und legen die Leitbehörde fest. Können sich die Einwohnergemeinden
+nicht einigen, bestimmt das Amt für Wirtschaft und Arbeit die Leitbehörde.*
+2
+Die zuständige Behörde der Einwohnergemeinde koordiniert die verschiedenen Verfahren und eröffnet alle Entscheide gleichzeitig und aufeinander abgestimmt.*
+2bis
+Die zuständige Behörde der Einwohnergemeinde führt die nach Artikel
+41 Absatz 2 des Bundesgesetzes über Geldspiele6) bewilligungsfreien Kleinlotterien in der Anlassbewilligung auf und stellt der zuständigen kantonalen Behörde davon eine Kopie zu.*
+3
+Der Polizei Kanton Solothurn ist eine Kopie der Anlassbewilligung zuzustellen.
+
 1)
 2)
 3)
@@ -669,52 +774,230 @@ und Einsichtnahme der Tripartiten Kommission in notwendige Dokumente der Betrieb
 5)
 6)
 
-BGS 940.11.
-BGS 940.11.
-BGS 940.11.
-BGS 940.11.
-BGS 940.11.
 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 (Fünfter Teil: Obligationenrecht) vom 30. März 1911 (SR 220).
-
-11
-
-940.12
-b)
-
-die Anordnung von Sanktionen gemäss Artikel 13 Absatz 1 Bundesgesetz gegen die Schwarzarbeit 1);
-c)
-den Vollzug aller Aufgaben der wirtschaftlichen Landesversorgung,
-soweit sie im Gesetz nicht anderen Organen übertragen sind.
-3
-Das Volkswirtschaftsdepartement ist zudem Beschwerdeinstanz im Sinne
-von § 84 Absatz 2 und § 87 WAG2).
-4
-Die Polizeiorgane sind befugt, die Gastwirtschafts- und Beherbergungsbetriebe, die Betriebe zur Ausübung von Sexarbeit sowie gastwirtschaftliche Gelegenheitsanlässe zu betreten und zu kontrollieren.
-§ 42
-
-Koordination beim Verfahren zur Erteilung von Anlassbewilligungen (G § 100, G § 102)
-1
-Sind für die Durchführung eines gastwirtschaftlichen Gelegenheitsanlasses, neben einer Bewilligung nach § 9 Absatz 2 WAG 3), weitere kantonale
-oder kommunale Bewilligungen im Sinne von § 11 Absatz 4 WAG 4) erforderlich, so ist die zuständige Behörde der Einwohnergemeinde Leitbehörde.
-2
-In dieser Funktion koordiniert sie die verschiedenen Verfahren und eröffnet alle Entscheide gleichzeitig und aufeinander abgestimmt.
-3
-Der Polizei Kanton Solothurn ist eine Kopie der Anlassbewilligung zuzustellen.
-RRB Nr. 2015/1505 vom 22. September 2015.
-Die Einspruchsfrist ist am 23. November 2015 unbenutzt abgelaufen.
-Inkrafttreten am 1. Januar 2016.
-Publiziert im Amtsblatt vom 27. November 2015.
-
-1)
-2)
-3)
-4)
-
-12
-
 Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom
 17. Juni 2007 (SR 822.41).
 BGS 940.11.
 BGS 940.11.
 BGS 940.11.
+Bundesgesetz über Geldspiele (Geldspielgesetz, BGS) vom 29. September 2017
+(SR 935.11).
+
+13
+
+940.12
+RRB Nr. 2015/1505 vom 22. September 2015.
+Die Einspruchsfrist ist am 23. November 2015 unbenutzt abgelaufen.
+Inkrafttreten am 1. Januar 2016.
+Publiziert im Amtsblatt vom 27. November 2015.
+
+14
+
+940.12
+* Änderungstabelle - Nach Beschluss
+Beschluss
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+
+Inkrafttreten
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
+Element
+Titel 2.5.
+§ 22bis
+Titel 3.1.3.1
+Titel 3.1.3.2.
+§ 34bis
+§ 34ter
+Titel 3.1.3.3
+§ 41 Abs. 1, e)
+§ 41 Abs. 1, g)
+§ 41 Abs. 1, h)
+§ 41 Abs. 1, i)
+§ 41 Abs. 1bis
+§ 41 Abs. 2, c)
+§ 41 Abs. 2bis
+§ 42 Abs. 1bis
+§ 42 Abs. 1ter
+§ 42 Abs. 2
+§ 42 Abs. 2bis
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+
+15
+
+940.12
+* Änderungstabelle - Nach Artikel
+Element
+Titel 2.5.
+§ 22bis
+Titel 3.1.3.1
+Titel 3.1.3.2.
+§ 34bis
+§ 34ter
+Titel 3.1.3.3
+§ 41 Abs. 1, e)
+§ 41 Abs. 1, g)
+§ 41 Abs. 1, h)
+§ 41 Abs. 1, i)
+§ 41 Abs. 1bis
+§ 41 Abs. 2, c)
+§ 41 Abs. 2bis
+§ 42 Abs. 1bis
+§ 42 Abs. 1ter
+§ 42 Abs. 2
+§ 42 Abs. 2bis
+
+16
+
+Beschluss
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+
+Inkrafttreten
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
+GS 2020, 75
