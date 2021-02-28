@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Ordonnance du 20 mars 2020 sur les mesures en cas de pertes de gain en lien avec le coronavirus (COVID-19) (Ordonnance sur les pertes de gain COVID-19)"
 lang: "fr"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210208/fr/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210208-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210301-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les mesures en cas de pertes de gain <br>en lien avec le coro
 
 (Ordonnance sur les pertes de gain COVID-19)
 
-du 20 mars 2020 (Etat le 8 février 2021)
+du 20 mars 2020 (Etat le 1<sup>er</sup> mars 2021)
 
 Le Conseil fédéral suisse,
 
@@ -236,8 +236,8 @@ Sont payées sur l’allocation des cotisations:
 [^18]: Erratum de la 3e phrase du 20 janv. 2021 (RO 2021 18).
 [^19]: Introduit par le ch. I de l’O du 1er juil. 2020 (RO 2020 2729). Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^20]: RS 818.101.24
-[^21]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
-[^22]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
+[^21]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mars 2021 (RO 2021 5, 109).
+[^22]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mars 2021 (RO 2021 5, 109).
 [^23]: RS 221.229.1
 [^24]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^25]: Abrogé par le ch. I de l’O du 11 sept. 2020, avec effet au 17 sept. 2020 (RO 2020 3705).
@@ -246,15 +246,15 @@ Sont payées sur l’allocation des cotisations:
 [^28]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^30]: RS 818.101.24
-[^31]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
-[^32]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
+[^31]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mars 2021 (RO 2021 5, 109).
+[^32]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mars 2021 (RO 2021 5, 109).
 [^33]: RS 834.1
 [^34]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 3705).
 [^35]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^36]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Nouvelle teneur selon le l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
+[^36]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Nouvelle teneur selon le l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mars 2021 (RO 2021 5, 109).
 [^37]: RS 830.1
 [^38]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^39]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
+[^39]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mars 2021 (RO 2021 5, 109).
 [^40]: Abrogé par le ch. I de l’O du 11 sept. 2020, avec effet au 17 sept. 2020 (RO 2020 3705).
 [^41]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^42]: RS 830.1
