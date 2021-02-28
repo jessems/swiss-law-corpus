@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/47804/rm"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/242169/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Lescha davart las scolas popularas dal chantun Grischun
 (lescha da scola)
-dals 21-03-2012 (versiun dals 01-01-2016)
+dals 21-03-2012 (versiun dals 01-03-2021)
 
 Il cussegl grond dal chantun Grischun1),
-sa basond sin l'art. 31 al. 1 e sin l'art. 89 al. 2 da la constituziun chantunala 2),
-suenter avair gì invista da la missiva da la regenza dals 5 da fanadur 2011 3),
+sa basond sin l'art. 31 al. 1 e sin l'art. 89 al. 2 da la constituziun chantunala2),
+suenter avair gì invista da la missiva da la regenza dals 5 da fanadur 20113),
 concluda:
 
 1. Disposiziuns generalas
@@ -719,7 +719,7 @@ manca. El po remartgar la retratga en il diplom d'instrucziun.
 Sche las relaziuns sa midan en moda essenziala, po il departament revocar la
 retratga.
 3
-Il departament communitgescha al secretariat general da la conferenza svizra da las
+Il departament communitgescha al secretariat general da la Conferenza da las
 directuras e dals directurs chantunals da l'educaziun publica (CDEP) la retratga e la
 reconcessiun da la permissiun d'instruir.
 Art. 59
@@ -869,7 +869,7 @@ Las tariffas da la salarisaziun minimala correspundan al stadi da l'index naziun
 dals pretschs da consum da 104.2 puncts (index da basa dal december 2005). La
 regenza fixescha la cumpensaziun da la chareschia tenor las disposiziuns da la
 lescha davart la relaziun da lavur da las collavuraturas e dals collavuraturs dal
-chantun Grischun1).
+chantun Grischun4).
 
 7. Las persunas cun la pussanza dals geniturs
 Art. 67
@@ -878,7 +878,7 @@ Dretgs
 En il rom da questa lescha valan quellas persunas sco persunas cun la pussanza
 dals geniturs, las qualas han il dretg da tgira per l'uffant correspundent.
 
-1)
+4)
 
 16
 
@@ -944,7 +944,7 @@ Cumpensaziun da la chareschia *
 2
 Las contribuziuns dal chantun correspundan a l'onn da basa 2009. La regenza
 fixescha la cumpensaziun da la chareschia tenor las disposiziuns da la lescha davart
-la relaziun da lavur da las collavuraturas e dals collavuraturs dal chantun Grischun 1).
+la relaziun da lavur da las collavuraturas e dals collavuraturs dal chantun Grischun5).
 
 8.2. CONTRIBUZIUNS DAL CHANTUN E DA LAS
 INSTITUZIUNS CH'ÈN RESPONSABLAS PER LA SCOLA
@@ -964,10 +964,7 @@ fr. 1460
 2. * scola secundara:
 fr. 1380
 3
-Las pauschalas vegnan cumplettadas cun contribuziuns annualas da la gulivaziun
-da las grevezzas geografic-topograficas e da scola sin basa dal dumber da la quota
-da scolaras e scolars tenor l'artitgel 7 alinea 5 da la lescha davart la gulivaziun da
-finanzas. *
+…*
 Art. 73
 Pauschala per la direcziun da scola
 1
@@ -991,7 +988,7 @@ scolaras e scolars per lieu en il stgalim primar ed en il stgalim secundar I sur
 ina pauschala supplementara per scolara e per scolar per onn. Exceptads da quai èn
 scolaras e scolars da las classas da talent.
 
-1)
+5)
 
 18
 
@@ -1130,14 +1127,14 @@ Art. 86
 Las contribuziuns dal chantun, da las instituziuns ch'èn responsablas per la scola e
 da las persunas cun la pussanza dals geniturs per structuras dal di supplementaras sa
 drizzan tenor la lescha davart la promoziun da la tgira d'uffants cumplementara a la
-famiglia en il chantun Grischun1).
+famiglia en il chantun Grischun6).
 Art. 87
 Contribuziuns da construcziun per la scolaziun speziala
 1
 Il chantun Grischun paja contribuziuns da construcziun a las instituziuns da la
 scolaziun speziala analogamain a las disposiziuns en la lescha davart l'integraziun
 sociala e professiunala da persunas cun impediments (lescha d'integraziun da
-persunas cun impediments; LIPI) dal chantun Grischun2).
+persunas cun impediments; LIPI) dal chantun Grischun7).
 Art. 88
 
 Pauschala supplementara per l'instrucziun da linguas estras sin il
@@ -1160,8 +1157,8 @@ La regenza po permetter projects surordinads per il svilup da la scola sco er �
 enclegientscha cun l'instituziun ch'è responsabla per la scola – experiments da scola
 durant in temp limità e per in territori restrenschì che divergeschan da las
 disposiziuns da questa lescha.
-1)
-2)
+6)
+7)
 
 DG 548.300
 DG 440.100
@@ -1364,7 +1361,7 @@ Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras quest
 lescha, vegnan applitgadas las disposiziuns correspundentas da questa lescha.
 Art. 101
 
-Midada dal dretg vertent1)
+Midada dal dretg vertent8)
 
 Art. 102
 Contribuziuns da construcziun en il sectur da la scola populara
@@ -1381,20 +1378,19 @@ manadas a fin tenor il dretg vegl.
 Art. 104
 Referendum, entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 2).
+Questa lescha è suttamessa al referendum facultativ9).
 2
-La regenza fixescha il termin da l'entrada en vigur 3) da questa lescha.
+La regenza fixescha il termin da l'entrada en vigur10) da questa lescha.
 
-1)
-2)
-
-3)
+8)
 
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 Il termin da referendum è scadì ils 4 da fanadur 2012. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
+10)
 messa en vigur cun CR dals 25 da settember 2012 per il 1. d'avust 2013 cun excepziun da
 l'art. 24 al. 1
+9)
 
 25
 
@@ -1423,6 +1419,7 @@ Conclus
 18-11-2014
 18-11-2014
 18-11-2014
+19-10-2020
 
 26
 
@@ -1448,6 +1445,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-03-2021
 
 Element
 relasch
@@ -1471,6 +1469,7 @@ Art. 83 al. 2
 Art. 85 al. 1
 Art. 85 al. 2
 Art. 85 al. 3
+Art. 72 al. 3
 
 Modificaziun
 emprima versiun
@@ -1492,6 +1491,7 @@ midada dal titel
 midada
 midada
 midada
+aboliziun
 aboliziun
 aboliziun
 
@@ -1516,6 +1516,7 @@ Publicaziun en la CUL
 2014-031
 2014-031
 2014-031
+2021-005
 
 421.000
 
@@ -1528,6 +1529,7 @@ Art. 72 al. 2
 Art. 72 al. 2, a)
 Art. 72 al. 2, b), 1.
 Art. 72 al. 2, b), 2.
+Art. 72 al. 3
 Art. 72 al. 3
 Art. 74 al. 2
 Art. 74 al. 3
@@ -1552,6 +1554,7 @@ Conclus
 18-11-2014
 18-11-2014
 18-11-2014
+19-10-2020
 18-11-2014
 18-11-2014
 18-11-2014
@@ -1575,6 +1578,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-03-2021
 01-01-2016
 01-01-2016
 01-01-2016
@@ -1598,6 +1602,7 @@ midada
 midada
 midada
 midada
+aboliziun
 midada
 aboliziun
 midada
@@ -1620,6 +1625,7 @@ Publicaziun en la CUL
 2014-031
 2014-031
 2014-031
+2021-005
 2014-031
 2014-031
 2014-031

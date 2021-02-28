@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/47804/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/242169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz für die Volksschulen des Kantons Graubünden
 (Schulgesetz)
-Vom 21. März 2012 (Stand 1. Januar 2016)
+Vom 21. März 2012 (Stand 1. März 2021)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 und Art. 89 Abs. 2 der Kantonsverfassung2),
@@ -32,7 +32,7 @@ Bildungsziele und -bereiche
 1
 Die Volksschule ist bestrebt, in Berücksichtigung der historisch gewachsenen
 sprachlich-kulturellen Eigenart der Gemeinschaft die Schülerinnen und Schüler zu
-einer Haltung zu erziehen, die sich an christlichen, humanistischen und demokrati schen Wertvorstellungen orientiert.
+einer Haltung zu erziehen, die sich an christlichen, humanistischen und demokratischen Wertvorstellungen orientiert.
 2
 Die Volksschule fördert die Urteilsfähigkeit, die schöpferischen Kräfte, das Wissen
 und die Leistungsbereitschaft der Kinder und Jugendlichen. Dabei unterstützt sie
@@ -63,7 +63,8 @@ Kenntnis der Schulsprache sowie grundlegende Kompetenzen in weiteren Sprachen,
 Mathematik und Naturwissenschaften, Sozial- und Geisteswissenschaften, Musik,
 Kunst und Gestaltung, Bewegung und Gesundheit.
 6
-Die Volksschule berücksichtigt die Interessen und Bedürfnisse von Kindern und Jugendlichen mit besonderem Förderbedarf, mit besonderen Begabungen und mit
+Die Volksschule berücksichtigt die Interessen und Bedürfnisse von Kindern und
+Jugendlichen mit besonderem Förderbedarf, mit besonderen Begabungen und mit
 fremdsprachigem Hintergrund.
 
 2. Schulträgerschaften
@@ -77,7 +78,7 @@ Schulträgerschaften
 Die Gemeinden führen die öffentliche Volksschule. Sie können diese Aufgabe an
 Gemeindeverbände delegieren.
 2
-Daneben können Privatschulen als vom Kanton bewilligte Schulen betrieben wer den.
+Daneben können Privatschulen als vom Kanton bewilligte Schulen betrieben werden.
 Art. 5
 Vertragliche Zusammenarbeit
 1
@@ -118,11 +119,12 @@ Sekundarstufe I
 1
 Die Sekundarstufe I dauert drei Jahre und gliedert sich in die Real- und in die Se kundarschule.
 2
-Die Realschule vertieft und erweitert die von den vorangehenden Stufen vermittel te Grundbildung. Sie bereitet auf die Berufsausbildung vor.
+Die Realschule vertieft und erweitert die von den vorangehenden Stufen vermittelte Grundbildung. Sie bereitet auf die Berufsausbildung vor.
 3
-Die Sekundarschule vertieft und erweitert die von den vorangehenden Stufen ver mittelte Grundbildung. Sie bereitet auf die Berufsausbildung sowie auf weiterführende Schulen vor.
+Die Sekundarschule vertieft und erweitert die von den vorangehenden Stufen vermittelte Grundbildung. Sie bereitet auf die Berufsausbildung sowie auf weiterführende Schulen vor.
 
-3.2. SCHULPFLICHT, SCHULORT UND UNENTGELTLICHKEIT
+3.2. SCHULPFLICHT, SCHULORT UND
+UNENTGELTLICHKEIT
 Art. 10
 Recht auf Schulbesuch, Schulpflicht
 1
@@ -143,15 +145,15 @@ Schuleintritt, Vorverlegung und Aufschub der Schulpflicht
 1
 Kinder, die bis zum 31. Dezember das fünfte Altersjahr erfüllt haben, können auf
 Beginn des Schuljahres desselben Kalenderjahres in die Kindergartenstufe eintreten.
-
 3
 
 421.000
 2
 
-Kinder, die bis zum 31. Dezember das siebte Altersjahr erfüllt haben, treten auf Beginn des Schuljahres desselben Kalenderjahres in die Primarstufe ein.
+Kinder, die bis zum 31. Dezember das siebte Altersjahr erfüllt haben, treten auf
+Beginn des Schuljahres desselben Kalenderjahres in die Primarstufe ein.
 3
-Der Eintritt in die Kindergarten- und in die Primarstufe kann im Interesse des Kin des um ein Jahr vorverlegt oder aufgeschoben werden.
+Der Eintritt in die Kindergarten- und in die Primarstufe kann im Interesse des Kindes um ein Jahr vorverlegt oder aufgeschoben werden.
 Art. 13
 Dauer der Schulpflicht
 1
@@ -187,7 +189,7 @@ Verpflegungs- und Betreuungsangebote für weiter gehende Tagesstrukturen.
 Art. 16
 Privatschulen, Bewilligungspflicht und Aufsicht
 1
-Privatschulen, in denen die Schulpflicht erfüllt werden kann, bedürfen einer Bewil ligung der Regierung. Diese wird erteilt, wenn das Bildungsangebot demjenigen der
+Privatschulen, in denen die Schulpflicht erfüllt werden kann, bedürfen einer Bewilligung der Regierung. Diese wird erteilt, wenn das Bildungsangebot demjenigen der
 öffentlichen Volksschule entspricht und der Lehrplan erfüllt wird.
 2
 Die Aufsicht obliegt dem Amt.
@@ -299,8 +301,8 @@ dürfen.
 2
 Das Amt kann darüber hinaus gehenden Urlaub gewähren.
 3
-In begründeten Fällen kann das Amt Schülerinnen und Schüler vorübergehend ganz
-oder teilweise vom Unterricht dispensieren.
+In begründeten Fällen kann das Amt Schülerinnen und Schüler vorübergehend
+ganz oder teilweise vom Unterricht dispensieren.
 6
 
 421.000
@@ -309,7 +311,7 @@ Art. 29
 Fächer, Lehrplan
 1
 Die Regierung bestimmt die Pflicht-, Wahl- und Wahlpflichtfächer und erlässt den
-Lehrplan für die Stufen der Volksschule. Der Lehrplan regelt verbindlich die Stufen ziele und die grundlegenden Inhalte des Unterrichts. Er kann für einzelne Fächer
+Lehrplan für die Stufen der Volksschule. Der Lehrplan regelt verbindlich die Stufenziele und die grundlegenden Inhalte des Unterrichts. Er kann für einzelne Fächer
 verbindliche Ziele festlegen.
 2
 Der Lehrplan umfasst die Stundendotation sowie die Lektionentafeln, welche die
@@ -391,8 +393,7 @@ Zur Vorbereitung auf die Mittelschule kann die Regierung in den italienischsprac
 Art. 38
 Talentklassen, Talentschulen
 1
-Die Schulträgerschaften können Schülerinnen und Schüler mit besonderen Talenten
-insbesondere im Bereich Sport in Talentklassen fördern. Die Führung einer Talentklasse bedarf der Bewilligung durch die Regierung.
+Die Schulträgerschaften können Schülerinnen und Schüler mit besonderen Talenten insbesondere im Bereich Sport in Talentklassen fördern. Die Führung einer Talentklasse bedarf der Bewilligung durch die Regierung.
 2
 Der Unterricht in Talentklassen kann von der Stundentafel abweichen, muss aber
 grundsätzlich den Lehrplan erfüllen.
@@ -411,7 +412,8 @@ Fremdsprachige Kinder
 Die Schulträgerschaften stellen zusätzliche Angebote für fremdsprachige Schülerinnen und Schüler zur Verfügung.
 2
 Die Regierung legt die durch die Schulträgerschaften zu erbringenden Leistungen
-fest. Sie kann für die Schulung von Kindern vorläufig Aufgenommener, Asylsuchender oder Fahrender Anordnungen treffen, die von den Bestimmungen des Schulgesetzes abweichen.
+fest. Sie kann für die Schulung von Kindern vorläufig Aufgenommener, Asylsuchender oder Fahrender Anordnungen treffen, die von den Bestimmungen des
+Schulgesetzes abweichen.
 Art. 40
 Zusätzliche Angebote
 1
@@ -461,8 +463,8 @@ sprachlicher, sensorischer oder wahrnehmungsbedingter Behinderung betroffen oder
 d)
 bei Schülerinnen und Schülern mit besonderen Begabungen.
 3
-Die Bestimmungen für Schülerinnen und Schüler mit besonderem Förderbedarf gemäss Absatz 2 Litera a bis c gelten sinngemäss auch für Kinder im Vorschulalter und
-für Jugendliche nach Erfüllung der Schulpflicht bis zur Vollendung des 20. Altersjahres.
+Die Bestimmungen für Schülerinnen und Schüler mit besonderem Förderbedarf gemäss Absatz 2 Litera a bis c gelten sinngemäss auch für Kinder im Vorschulalter
+und für Jugendliche nach Erfüllung der Schulpflicht bis zur Vollendung des 20. Altersjahres.
 Art. 44
 Sonderpädagogische Massnahmen
 1
@@ -496,8 +498,8 @@ Die Umsetzung der nieder- und hochschwelligen sonderpädagogischen Massnahmen er
 421.000
 2
 
-Die Umsetzung erfolgt integrativ, soweit die Schulung und Förderung für die Schülerin oder den Schüler mit besonderem Förderbedarf in der Regelklasse vorteilhaft
-und für die Regelklasse tragbar sind.
+Die Umsetzung erfolgt integrativ, soweit die Schulung und Förderung für die
+Schülerin oder den Schüler mit besonderem Förderbedarf in der Regelklasse vorteilhaft und für die Regelklasse tragbar sind.
 3
 Andernfalls erfolgt die Umsetzung teilintegrativ als Gruppen- oder Einzelunterricht
 oder separativ in Abteilungen von Institutionen der Sonderschulung oder in Familien.
@@ -580,7 +582,7 @@ Disziplinarmassnahmen
 Gegen Schülerinnen und Schüler, deren Verhalten zu Beanstandungen Anlass gibt,
 können Lehrpersonen, die Schulleitung oder der Schulrat erzieherisch sinnvolle Disziplinarmassnahmen anordnen.
 2
-Schülerinnen und Schüler, welche trotz Mahnung und Orientierung der Erziehungsberechtigten insbesondere den Unterricht oder den Schulbetrieb in schwerwie gender Weise belasten, können durch Schulratsbeschluss auf Grund eines schriftlichen Berichts der Lehrperson sowie eines Berichts des Amtes vom Unterricht ausgeschlossen werden.
+Schülerinnen und Schüler, welche trotz Mahnung und Orientierung der Erziehungsberechtigten insbesondere den Unterricht oder den Schulbetrieb in schwerwiegender Weise belasten, können durch Schulratsbeschluss auf Grund eines schriftlichen Berichts der Lehrperson sowie eines Berichts des Amtes vom Unterricht ausgeschlossen werden.
 
 12
 
@@ -613,9 +615,7 @@ für die Lehrtätigkeit fehlt. Es kann den Entzug im Lehrdiplom vermerken.
 2
 Bei wesentlicher Änderung der Verhältnisse kann das Departement den Entzug widerrufen.
 3
-Das Departement meldet dem Generalsekretariat der Schweizerischen Konferenz
-der kantonalen Erziehungsdirektoren (EDK) den Entzug und die Wiedereinräumung
-der Unterrichtsberechtigung.
+Das Departement meldet dem Generalsekretariat der Konferenz der kantonalen Erziehungsdirektorinnen und -direktoren (EDK) den Entzug und die Wiedereinräumung der Unterrichtsberechtigung.
 Art. 59
 Pflichten, Berufsauftrag
 1
@@ -677,7 +677,8 @@ Sekundarstufe I:
 2
 Das Pensum einer Klassenlehrperson der Primarstufe und der Sekundarstufe I reduziert sich um eine Lektion pro Schulwoche.
 3
-Lehrpersonen mit einem Vollpensum haben ab dem 55. Altersjahr Anspruch auf Altersentlastung.
+Lehrpersonen mit einem Vollpensum haben ab dem 55. Altersjahr Anspruch auf
+Altersentlastung.
 Art. 63
 Minimale jährliche Weiterbildung
 1
@@ -738,7 +739,7 @@ Für Schulleitungspersonen beträgt die Mindestbesoldung 110 Prozent des Ansatze
 für die Sekundarstufe I.
 4
 Die Mindestbesoldungssätze entsprechen dem Stand des Landesindexes der Konsumentenpreise von 104.2 Punkten (Basisindex Dezember 2005). Die Regierung legt
-den Teuerungsausgleich nach den Bestimmungen des Gesetzes über das Arbeitsver hältnis der Mitarbeitenden des Kantons Graubünden fest.
+den Teuerungsausgleich nach den Bestimmungen des Gesetzes über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden fest.
 
 7. Die Erziehungsberechtigten
 Art. 67
@@ -819,8 +820,7 @@ Fr. 1460
 2. * Sekundarschule
 Fr. 1380
 3
-Die Pauschalen werden ergänzt mit jährlichen Beiträgen aus dem Gebirgs- und
-Schullastenausgleich aufgrund der Masszahl Schülerquote gemäss Artikel 7 Absatz 5 des Finanzausgleichsgesetzes. *
+…*
 Art. 73
 Schulleitungspauschale
 1
@@ -836,8 +836,7 @@ Zusatzpauschale
 1. Für Kleinschulen
 1
 Schulträgerschaften mit abgelegenen Standorten und weniger als 66 Schülerinnen
-und Schülern je Standort in der Primarstufe und Sekundarstufe I erhalten jährlich
-eine Zusatzpauschale pro Schülerin und Schüler. Davon ausgenommen sind Schülerinnen und Schüler der Talentklassen.
+und Schülern je Standort in der Primarstufe und Sekundarstufe I erhalten jährlich eine Zusatzpauschale pro Schülerin und Schüler. Davon ausgenommen sind Schülerinnen und Schüler der Talentklassen.
 2
 Die Ausgangssätze der Zusatzpauschalen für Kleinschulen betragen für Schulen
 auf der Primarstufe ab 5 Schülerinnen und Schülern maximal 4000 Franken und auf
@@ -846,6 +845,7 @@ Schülerin und Schüler. Sie reduzieren sich mit steigender Anzahl Schülerinnen
 Schüler. *
 3
 …*
+
 17
 
 421.000
@@ -878,7 +878,7 @@ Die Pauschale pro Schülerin und Schüler beträgt 300 Franken. *
 Art. 78
 Sonderpädagogisches Angebot im hochschwelligen Bereich
 1
-Der Kanton trägt die Kosten für das sonderpädagogische Angebot im hochschwel ligen Bereich.
+Der Kanton trägt die Kosten für das sonderpädagogische Angebot im hochschwelligen Bereich.
 2
 Die Regierung kann eine Kostenbeteiligung der Schulträgerschaft pro betroffene
 Schülerinnen und Schüler beschliessen. Die Kostenbeteiligung darf nicht mehr als
@@ -912,7 +912,7 @@ Im Einzelfall kann der Kanton auch Beiträge an Fachpersonen ausrichten.
 Art. 81
 2. Für Angebote für fremdsprachige Kinder
 1
-Der Kanton leistet an Angebote für fremdsprachige Schülerinnen und Schüler ge mäss Artikel 39 einen Beitrag von 85 Franken pro anerkannte und erteilte Unterrichtseinheit. *
+Der Kanton leistet an Angebote für fremdsprachige Schülerinnen und Schüler gemäss Artikel 39 einen Beitrag von 85 Franken pro anerkannte und erteilte Unterrichtseinheit. *
 2
 Die Regierung kann den Beitrag der Teuerung anpassen. *
 3
@@ -933,7 +933,7 @@ betroffene Schülerin und betroffenen Schüler gemäss Artikel 72 um bis zu 60 P
 Art. 84
 5. Bei Weiterbildung der Lehrpersonen
 1
-Der Kanton zahlt Beiträge an die anrechenbaren Kosten der obligatorischen Wei terbildung sowie an den Weiterbildungsurlaub gemäss Artikel 64.
+Der Kanton zahlt Beiträge an die anrechenbaren Kosten der obligatorischen Weiterbildung sowie an den Weiterbildungsurlaub gemäss Artikel 64.
 Art. 85
 6. An Transportkosten
 1
@@ -953,9 +953,8 @@ Art. 86
 7. An Tagesstrukturen
 1
 Die Beiträge des Kantons, der Schulträgerschaften und der Erziehungsberechtigten
-für weiter gehende Tagesstrukturen richten sich nach dem Gesetz über die Förderung
-der familienergänzenden Kinderbetreuung im Kanton Graubünden vom 18. Mai
-2003.
+für weiter gehende Tagesstrukturen richten sich nach dem Gesetz über die Förderung der familienergänzenden Kinderbetreuung im Kanton Graubünden vom
+18. Mai 2003.
 Art. 87
 Baubeiträge Sonderschulung
 1
@@ -990,8 +989,8 @@ Die Regierung kann in begründeten Fällen, soweit die Erreichung der Bildungszi
 Art. 90
 Departement, Amt
 1
-Das Departement sorgt für den Vollzug des Gesetzes. Es legt die Rahmenbedingungen für die allgemeine Schulentwicklung, die Sicherung der Schulqualität sowie für
-die Führung und Organisation der Schulen fest.
+Das Departement sorgt für den Vollzug des Gesetzes. Es legt die Rahmenbedingungen für die allgemeine Schulentwicklung, die Sicherung der Schulqualität sowie
+für die Führung und Organisation der Schulen fest.
 2
 Das Amt beaufsichtigt und fördert das Schulwesen.
 
@@ -1001,8 +1000,7 @@ Das Amt beaufsichtigt und fördert das Schulwesen.
 Art. 91
 Inspektorat, Schulpsychologischer Dienst und weitere Fachstellen
 1
-Zur Aufgabenerfüllung bietet das Amt in den Sprachregionen besondere Dienstleistungen an. Es führt das Inspektorat, den Schulpsychologischen Dienst und weitere
-Fachstellen, in deren Grundangebot insbesondere folgende Aufgaben fallen:
+Zur Aufgabenerfüllung bietet das Amt in den Sprachregionen besondere Dienstleistungen an. Es führt das Inspektorat, den Schulpsychologischen Dienst und weitere Fachstellen, in deren Grundangebot insbesondere folgende Aufgaben fallen:
 a)
 Aufsicht über die öffentlichen und privaten Volksschulen sowie den Privatunterricht;
 b)
@@ -1062,7 +1060,7 @@ zehn Tagen an das Departement weitergezogen werden, sofern das Gesetz nichts
 anderes bestimmt.
 3
 Negative Zuweisungsentscheide und Verfügungen betreffend Nichtpromotion beziehungsweise Promotion können innert zehn Tagen an das Amt weitergezogen werden. Das Amt kann ein besonderes Verfahren zur Einsprachebeurteilung vorsehen.
-Entscheide des Amtes können innert zehn Tagen an das Verwaltungsgericht weiter gezogen werden.
+Entscheide des Amtes können innert zehn Tagen an das Verwaltungsgericht weitergezogen werden.
 4
 Verfügungen des Amtes über die Anordnung und Aufhebung von sonderpädagogischen Massnahmen im hochschwelligen Bereich können innert zehn Tagen an das
 Verwaltungsgericht weitergezogen werden.
@@ -1153,7 +1151,7 @@ Verweisen geltende Erlasse auf Bestimmungen, die durch dieses Gesetz ersetzt
 werden, finden die entsprechenden Bestimmungen dieses Gesetzes Anwendung.
 Art. 101
 
-Änderung bisherigen Rechts1)
+Änderung bisherigen Rechts4)
 
 Art. 102
 Baubeiträge im Volksschulbereich
@@ -1162,7 +1160,7 @@ Rechtskräftig zugesicherte Beiträge im Zusammenhang mit Bauprojekten im
 Volksschulbereich werden nach bisherigem Recht ausgerichtet, soweit die Abrechnungen innerhalb von drei Jahren nach Inkrafttreten dieses Gesetzes eingereicht
 werden.
 
-1)
+4)
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 
@@ -1177,12 +1175,12 @@ zu Ende geführt.
 Art. 104
 Referendum, Inkrafttreten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 2).
+Dieses Gesetz untersteht dem fakultativen Referendum5).
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 3) dieses Gesetzes.
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens6) dieses Gesetzes.
 
-2)
-3)
+5)
+6)
 
 24
 
@@ -1215,6 +1213,7 @@ Beschluss
 18.11.2014
 18.11.2014
 18.11.2014
+19.10.2020
 
 Inkrafttreten
 01.08.2013
@@ -1238,6 +1237,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.03.2021
 
 Element
 Erlass
@@ -1261,6 +1261,7 @@ Art. 83 Abs. 2
 Art. 85 Abs. 1
 Art. 85 Abs. 2
 Art. 85 Abs. 3
+Art. 72 Abs. 3
 
 Änderung
 Erstfassung
@@ -1282,6 +1283,7 @@ Titel geändert
 geändert
 geändert
 geändert
+aufgehoben
 aufgehoben
 aufgehoben
 
@@ -1306,6 +1308,7 @@ AGS Fundstelle
 2014-031
 2014-031
 2014-031
+2021-005
 
 25
 
@@ -1320,6 +1323,7 @@ Art. 72 Abs. 2
 Art. 72 Abs. 2, a)
 Art. 72 Abs. 2, b), 1.
 Art. 72 Abs. 2, b), 2.
+Art. 72 Abs. 3
 Art. 72 Abs. 3
 Art. 74 Abs. 2
 Art. 74 Abs. 3
@@ -1346,6 +1350,7 @@ Beschluss
 18.11.2014
 18.11.2014
 18.11.2014
+19.10.2020
 18.11.2014
 18.11.2014
 18.11.2014
@@ -1369,6 +1374,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.03.2021
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1392,6 +1398,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -1414,6 +1421,7 @@ AGS Fundstelle
 2014-031
 2014-031
 2014-031
+2021-005
 2014-031
 2014-031
 2014-031

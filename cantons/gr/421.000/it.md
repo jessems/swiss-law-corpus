@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/47804/it"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/242169/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Legge per le scuole popolari del Cantone dei Grigioni
 (Legge scolastica)
-del 21 marzo 2012 (stato 1 gennaio 2016)
+del 21 marzo 2012 (stato 1 marzo 2021)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
-visti gli art. 31 cpv. 1 e 89 cpv. 2 della Costituzione cantonale 2), visto il messaggio
+Il Gran Consiglio del Cantone dei Grigioni1),
+visti gli art. 31 cpv. 1 e 89 cpv. 2 della Costituzione cantonale2), visto il messaggio
 del Governo del 5 luglio 20113),
 decide:
 
@@ -26,10 +26,9 @@ Oggetto, campo d'applicazione
 1
 La presente legge disciplina l'istruzione e l'educazione nella scuola popolare.
 2
-La legge vale per le scuole pubbliche e, per quanto essa non preveda eccezioni,
-vale per analogia anche per le strutture per l'istruzione scolastica speciale, nonché
-per l'insegnamento privato e per le scuole private presso le quali è possibile
-adempiere all'obbligo scolastico.
+La legge vale per le scuole pubbliche e, per quanto essa non preveda eccezioni, vale per analogia anche per le strutture per l'istruzione scolastica speciale, nonché per
+l'insegnamento privato e per le scuole private presso le quali è possibile adempiere
+all'obbligo scolastico.
 Art. 2
 Obiettivi e settori dell'istruzione
 1
@@ -37,11 +36,10 @@ In considerazione della storica singolarità linguistico-culturale della collett
 scuola popolare si impegna a educare gli allievi secondo valori cristiani, umanistici e
 democratici.
 2
-La scuola popolare promuove la capacità di giudizio, le doti creative, le
-conoscenze e la disponibilità alla prestazione dei bambini e degli adolescenti. Li
-sostiene nello sviluppo di una propria personalità indipendente, nell'acquisizione di
-competenze sociali, nonché lungo il cammino verso un comportamento responsabile
-nei confronti del prossimo e dell'ambiente.
+La scuola popolare promuove la capacità di giudizio, le doti creative, le conoscenze
+e la disponibilità alla prestazione dei bambini e degli adolescenti. Li sostiene nello
+sviluppo di una propria personalità indipendente, nell'acquisizione di competenze
+sociali, nonché lungo il cammino verso un comportamento responsabile nei confronti del prossimo e dell'ambiente.
 3
 La scuola popolare sostiene e completa l'educazione familiare.
 1)
@@ -60,17 +58,14 @@ pagina 653
 4
 
 Nella scuola popolare, tutti gli allievi acquisiscono e sviluppano conoscenze e
-competenze fondamentali che permettono loro di apprendere per tutta la vita e di
-trovare il loro posto nella società e nella vita professionale.
+competenze fondamentali che permettono loro di apprendere per tutta la vita e di trovare il loro posto nella società e nella vita professionale.
 5
 L'istruzione impartita nella scuola popolare comprende in particolare la cura e la
-conoscenza della lingua scolastica, nonché competenze di base in altre lingue,
-matematica e scienze naturali, scienze sociali e umane, musica, arti visive e arti
-applicate, movimento e salute.
+conoscenza della lingua scolastica, nonché competenze di base in altre lingue, matematica e scienze naturali, scienze sociali e umane, musica, arti visive e arti applicate,
+movimento e salute.
 6
 La scuola popolare tiene conto degli interessi e delle esigenze dei bambini e degli
-adolescenti con bisogni educativi speciali, con doti particolari e di lingua madre
-straniera.
+adolescenti con bisogni educativi speciali, con doti particolari e di lingua madre straniera.
 
 2. Enti scolastici
 Art. 3
@@ -112,12 +107,10 @@ Scuola dell'infanzia
 La scuola dell'infanzia dura due anni.
 2
 La scuola dell'infanzia promuove le capacità creative del bambino e il suo sviluppo
-fisico, intellettuale, sociale ed emotivo, ne arricchisce il bagaglio empirico e
-sperimentale e coltiva la sua capacità di esprimersi.
+fisico, intellettuale, sociale ed emotivo, ne arricchisce il bagaglio empirico e sperimentale e coltiva la sua capacità di esprimersi.
 3
 La frequenza della scuola dell'infanzia è di principio facoltativa. L'ente scolastico
-può dichiarare obbligatoria la frequenza della scuola dell'infanzia per bambini
-alloglotti.
+può dichiarare obbligatoria la frequenza della scuola dell'infanzia per bambini alloglotti.
 Art. 8
 Grado elementare
 1
@@ -131,19 +124,16 @@ Grado secondario I
 Il grado secondario I dura tre anni ed è suddiviso in scuola di avviamento pratico e
 scuola secondaria.
 2
-La scuola di avviamento pratico approfondisce e amplia l'istruzione di base
-trasmessa dai gradi precedenti. Essa prepara a una formazione professionale.
+La scuola di avviamento pratico approfondisce e amplia l'istruzione di base trasmessa dai gradi precedenti. Essa prepara a una formazione professionale.
 3
-La scuola secondaria approfondisce e amplia l'istruzione di base trasmessa dai
-gradi precedenti. Essa prepara alla formazione professionale e alle scuole superiori.
+La scuola secondaria approfondisce e amplia l'istruzione di base trasmessa dai gradi precedenti. Essa prepara alla formazione professionale e alle scuole superiori.
 
 3.2. OBBLIGO SCOLASTICO, LUOGO DI FREQUENZA DELLA
 SCUOLA E CARATTERE GRATUITO
 Art. 10
 Diritto di frequentare la scuola, obbligo scolastico
 1
-Tutti i bambini che risiedono stabilmente nel Cantone hanno il diritto di
-frequentare la scuola popolare pubblica.
+Tutti i bambini che risiedono stabilmente nel Cantone hanno il diritto di frequentare la scuola popolare pubblica.
 2
 È obbligatorio frequentare la scuola di grado elementare e di grado secondario I.
 3
@@ -164,8 +154,7 @@ alla scuola dell'infanzia all'inizio dell'anno scolastico del medesimo anno civi
 421.000
 2
 
-I bambini che compiono il settimo anno d'età entro il 31 dicembre accedono al
-grado elementare all'inizio dell'anno scolastico del medesimo anno civile.
+I bambini che compiono il settimo anno d'età entro il 31 dicembre accedono al grado elementare all'inizio dell'anno scolastico del medesimo anno civile.
 3
 Nell'interesse del bambino, l'accesso alla scuola dell'infanzia e al grado elementare
 può essere anticipato o ritardato di un anno.
@@ -173,12 +162,10 @@ Art. 13
 Durata dell'obbligo scolastico
 1
 L'obbligo scolastico dura di norma nove anni scolastici. Gli allievi che portano a
-termine in anticipo l'insegnamento previsto dal programma didattico vengono
-prosciolti anticipatamente dall'obbligo scolastico.
+termine in anticipo l'insegnamento previsto dal programma didattico vengono prosciolti anticipatamente dall'obbligo scolastico.
 2
 Il diritto di frequentare la scuola popolare cessa con l'adempimento dell'obbligo
-scolastico di nove anni oppure con il completamento anticipato della scuola
-popolare.
+scolastico di nove anni oppure con il completamento anticipato della scuola popolare.
 Art. 14
 Carattere gratuito
 1
@@ -207,10 +194,7 @@ vitto e assistenza per strutture diurne di portata più ampia.
 Art. 16
 Scuole private, obbligo di autorizzazione e vigilanza
 1
-Le scuole private presso le quali può essere adempito l'obbligo scolastico
-necessitano di un'autorizzazione del Governo. Questa viene rilasciata se l'offerta di
-formazione corrisponde a quella della scuola popolare pubblica e se viene assolto il
-programma didattico.
+Le scuole private presso le quali può essere adempito l'obbligo scolastico necessitano di un'autorizzazione del Governo. Questa viene rilasciata se l'offerta di formazione corrisponde a quella della scuola popolare pubblica e se viene assolto il programma didattico.
 2
 La vigilanza compete all'Ufficio.
 
@@ -226,8 +210,7 @@ viene assolto.
 Art. 18
 Insegnamento privato, obbligo di autorizzazione e vigilanza
 1
-Sono considerati insegnamento privato l'insegnamento individuale e
-l'insegnamento in un gruppo che comprende al massimo quattro allievi.
+Sono considerati insegnamento privato l'insegnamento individuale e l'insegnamento in un gruppo che comprende al massimo quattro allievi.
 2
 Per l'insegnamento privato è necessaria un'autorizzazione del Dipartimento. Questa
 viene rilasciata se l'offerta di formazione corrisponde a quella della scuola popolare
@@ -237,9 +220,8 @@ La vigilanza compete all'Ufficio.
 Art. 19
 Altre prestazioni
 1
-Gli allievi che frequentano una scuola privata o ai quali l'insegnamento viene
-impartito privatamente non possono far valere nei confronti del comune un diritto
-alle prestazioni messe a disposizione dalla scuola popolare pubblica.
+Gli allievi che frequentano una scuola privata o ai quali l'insegnamento viene impartito privatamente non possono far valere nei confronti del comune un diritto alle
+prestazioni messe a disposizione dalla scuola popolare pubblica.
 
 4. Organizzazione della scuola
 4.1. CONDUZIONE E ORGANIZZAZIONE
@@ -250,14 +232,11 @@ Gli enti scolastici della scuola popolare emanano un regolamento scolastico.
 Art. 21
 Direzioni scolastiche
 1
-Per adempiere ai compiti operativi, gli enti scolastici possono istituire, da soli o
-insieme ad altri enti scolastici, delle direzioni scolastiche.
+Per adempiere ai compiti operativi, gli enti scolastici possono istituire, da soli o insieme ad altri enti scolastici, delle direzioni scolastiche.
 Art. 22
 Posti di pratica
 1
-Nei limiti delle loro possibilità, gli enti scolastici sono tenuti a mettere a
-disposizione posti di pratica per gli istituti di formazione di insegnanti di ogni grado
-scolastico.
+Nei limiti delle loro possibilità, gli enti scolastici sono tenuti a mettere a disposi zione posti di pratica per gli istituti di formazione di insegnanti di ogni grado scolastico.
 
 5
 
@@ -279,8 +258,7 @@ Il periodo scolastico annuale è di 39 settimane.
 2
 Il Dipartimento fissa l'inizio dell'anno scolastico in accordo con altri Cantoni.
 3
-Il Dipartimento fissa le vacanze autunnali e di Natale. Le vacanze rimanenti
-vengono stabilite dagli enti scolastici.
+Il Dipartimento fissa le vacanze autunnali e di Natale. Le vacanze rimanenti vengono stabilite dagli enti scolastici.
 Art. 25
 Lezioni
 1
@@ -293,17 +271,14 @@ In casi motivati, il Dipartimento può autorizzare eccezioni.
 Art. 26
 Orario fisso
 1
-Nella scuola dell'infanzia e nel grado elementare, l'orario fisso garantisce al
-mattino, da lunedì a venerdì, lezioni continue o un'assistenza gratuita.
+Nella scuola dell'infanzia e nel grado elementare, l'orario fisso garantisce al mattino, da lunedì a venerdì, lezioni continue o un'assistenza gratuita.
 2
 Nella scuola dell'infanzia l'orario fisso ammonta ad almeno tre ore consecutive. Nel
 grado elementare l'orario fisso ammonta ad almeno quattro lezioni consecutive.
 3
-Durante l'orario fisso, è obbligatorio frequentare le lezioni di insegnamento o
-l'assistenza.
+Durante l'orario fisso, è obbligatorio frequentare le lezioni di insegnamento o l'assistenza.
 4
-La frequenza delle lezioni marginali con assistenza durante l'orario fisso è
-facoltativa.
+La frequenza delle lezioni marginali con assistenza durante l'orario fisso è facoltativa.
 Art. 27
 Strutture diurne
 1
@@ -313,9 +288,7 @@ Chi esercita l'autorità parentale è libero di scegliere se far frequentare le 
 diurne ai propri figli.
 3
 La legge sulla promozione dell'assistenza ai bambini complementare alla famiglia
-nel Cantone dei Grigioni del 18 maggio 2003 trova applicazione per analogia a
-offerte nel quadro di ulteriori strutture diurne conformemente alla legislazione
-scolastica.
+nel Cantone dei Grigioni del 18 maggio 2003 trova applicazione per analogia a offerte nel quadro di ulteriori strutture diurne conformemente alla legislazione scolastica.
 
 6
 
@@ -339,15 +312,12 @@ Art. 29
 Materie, programma didattico
 1
 Il Governo stabilisce le materie obbligatorie, le materie opzionali e le materie
-d'opzione obbligatoria ed emana il programma didattico per i gradi della scuola
-popolare. Il programma didattico disciplina in modo vincolante gli obiettivi del
-grado e i contenuti fondamentali delle lezioni. Per singole materie, può fissare
-obiettivi vincolanti.
+d'opzione obbligatoria ed emana il programma didattico per i gradi della scuola popolare. Il programma didattico disciplina in modo vincolante gli obiettivi del grado e
+i contenuti fondamentali delle lezioni. Per singole materie, può fissare obiettivi vincolanti.
 2
-Il programma didattico include la dotazione di ore, nonché la griglia oraria, che
-stabilisce il numero totale di unità d'insegnamento e il quadro per la loro ripartizione
-tra le materie. Su base annua, la dotazione di ore non può essere inferiore alla media
-dei Cantoni di lingua tedesca e dei Cantoni plurilingui.
+Il programma didattico include la dotazione di ore, nonché la griglia oraria, che stabilisce il numero totale di unità d'insegnamento e il quadro per la loro ripartizione tra
+le materie. Su base annua, la dotazione di ore non può essere inferiore alla media dei
+Cantoni di lingua tedesca e dei Cantoni plurilingui.
 3
 Per quanto possibile il programma didattico va coordinato a livello intercantonale.
 Art. 30
@@ -359,8 +329,7 @@ Nel grado elementare devono essere insegnate quali lingue straniere almeno una
 lingua cantonale e l'inglese.
 2
 La prima lingua straniera nelle scuole elementari di lingua romancia e italiana è il
-tedesco. La prima lingua straniera nelle scuole elementari di lingua tedesca è
-l'italiano.
+tedesco. La prima lingua straniera nelle scuole elementari di lingua tedesca è l'italiano.
 3
 L'insegnamento della prima lingua straniera inizia nella 3a classe elementare,
 l'insegnamento dell'inglese inizia nella 5a classe elementare.
@@ -383,13 +352,11 @@ Art. 31
 Nel grado secondario I devono essere insegnate quali lingue straniere almeno una
 lingua cantonale e l'inglese.
 2
-Per le lingue nazionali non insegnate quali materie obbligatorie vanno messe a
-disposizione offerte adeguate.
+Per le lingue nazionali non insegnate quali materie obbligatorie vanno messe a disposizione offerte adeguate.
 Art. 32
 Cambiamento della lingua scolastica in scuole di lingua romancia
 1
-Se un comune opta per un cambiamento nella lingua scolastica dall'idioma al
-rumantsch grischun o viceversa, questo passaggio avviene progressivamente di anno
+Se un comune opta per un cambiamento nella lingua scolastica dall'idioma al ru mantsch grischun o viceversa, questo passaggio avviene progressivamente di anno
 scolastico in anno scolastico.
 Art. 33
 Scuole e classi bilingui
@@ -399,14 +366,10 @@ il contemporaneo utilizzo di due lingue cantonali quali lingue scolastiche.
 Art. 34
 Insegnamento della religione
 1
-Le Chiese riconosciute dallo Stato in base al diritto pubblico impartiscono a
-proprie spese agli allievi l'insegnamento della religione nella scuola popolare
-pubblica. A tale scopo, gli enti scolastici mettono loro a disposizione le aule
-gratuitamente.
+Le Chiese riconosciute dallo Stato in base al diritto pubblico impartiscono a proprie spese agli allievi l'insegnamento della religione nella scuola popolare pubblica.
+A tale scopo, gli enti scolastici mettono loro a disposizione le aule gratuitamente.
 2
-Prima dell'inizio dell'anno scolastico, chi esercita l'autorità parentale può
-annunciare per iscritto la disiscrizione, appellandosi alla libertà di credo e di
-coscienza.
+Prima dell'inizio dell'anno scolastico, chi esercita l'autorità parentale può annunciare per iscritto la disiscrizione, appellandosi alla libertà di credo e di coscienza.
 Art. 35
 Materiale didattico
 1
@@ -419,8 +382,7 @@ Il materiale didattico viene pubblicato nelle lingue tedesco, romancio e italian
 Art. 36
 Mediateche
 1
-Gli enti scolastici creano mediateche proprie per gli allievi oppure provvedono
-affinché gli allievi possano ottenere libri adatti all'età e altri media da mediateche.
+Gli enti scolastici creano mediateche proprie per gli allievi oppure provvedono affinché gli allievi possano ottenere libri adatti all'età e altri media da mediateche.
 
 4.4. OFFERTE COMPLEMENTARI
 Art. 37
@@ -428,37 +390,32 @@ Scuole secondarie di valle
 1
 Quale preparazione alla scuola media, nelle valli di lingua italiana il Governo può
 riconoscere delle scuole secondarie quali scuole secondarie di valle.
+
 8
 
 421.000
 Art. 38
 Classi e scuole destinate a ragazzi dotati di particolari talenti
 1
-Gli enti scolastici possono promuovere in classi apposite gli allievi dotati di
-particolari talenti, segnatamente nello sport. La gestione di una classe per allievi
-dotati di particolari talenti necessita dell'autorizzazione del Governo.
+Gli enti scolastici possono promuovere in classi apposite gli allievi dotati di particolari talenti, segnatamente nello sport. La gestione di una classe per allievi dotati di
+particolari talenti necessita dell'autorizzazione del Governo.
 2
 L'insegnamento nelle classi per allievi dotati di particolari talenti può divergere
 dalla griglia oraria, ma deve di principio rispettare il programma didattico.
 3
 Gli enti scolastici che non gestiscono classi per allievi dotati di particolari talenti
-sono tenuti a consentire la frequenza di una tale classe presso un altro ente
-scolastico.
+sono tenuti a consentire la frequenza di una tale classe presso un altro ente scolastico.
 4
 L'ente scolastico di provenienza versa una tassa scolastica. Questa va concordata
 con l'ente scolastico della classe per allievi dotati di particolari talenti. Se i due enti
-scolastici non riescono ad accordarsi sulla tassa scolastica, quest'ultima viene
-stabilita dal Dipartimento.
+scolastici non riescono ad accordarsi sulla tassa scolastica, quest'ultima viene stabilita dal Dipartimento.
 Art. 39
 Bambini alloglotti
 1
-Gli enti scolastici mettono a disposizione offerte supplementari per allievi
-alloglotti.
+Gli enti scolastici mettono a disposizione offerte supplementari per allievi alloglotti.
 2
-Il Governo stabilisce le prestazioni che gli enti scolastici devono fornire. Per
-l'istruzione scolastica di figli di persone ammesse provvisoriamente, richiedenti
-l'asilo o nomadi, può adottare disposizioni divergenti dalle disposizioni della legge
-scolastica.
+Il Governo stabilisce le prestazioni che gli enti scolastici devono fornire. Per l'istruzione scolastica di figli di persone ammesse provvisoriamente, richiedenti l'asilo o
+nomadi, può adottare disposizioni divergenti dalle disposizioni della legge scolastica.
 Art. 40
 Offerte supplementari
 1
@@ -469,15 +426,11 @@ lavoro sociale scolastico od offerte time-out.
 Art. 41
 Valutazione
 1
-Gli allievi del grado elementare e del grado secondario I vengono valutati
-regolarmente. Vengono considerati in particolare le prestazioni, l'evoluzione
-dell'apprendimento, nonché l'attitudine al lavoro e il comportamento sociale.
+Gli allievi del grado elementare e del grado secondario I vengono valutati regolarmente. Vengono considerati in particolare le prestazioni, l'evoluzione dell'apprendimento, nonché l'attitudine al lavoro e il comportamento sociale.
 2
-Alla fine di ogni semestre la valutazione avviene tramite una pagella, che può
-venire completata da un rapporto di apprendimento individuale.
+Alla fine di ogni semestre la valutazione avviene tramite una pagella, che può venire completata da un rapporto di apprendimento individuale.
 3
-Nella 1a e nella 2a classe elementare la valutazione può anche avvenire
-esclusivamente in forma di rapporto di apprendimento.
+Nella 1a e nella 2a classe elementare la valutazione può anche avvenire esclusivamente in forma di rapporto di apprendimento.
 
 9
 
@@ -487,49 +440,38 @@ Promozione, passaggio
 1
 In merito alla promozione decide, alla fine dell'anno scolastico, l'insegnante di
 classe, dopo consultazione degli altri insegnanti, sulla base del raggiungimento degli
-obiettivi di apprendimento, nonché sulla base dell'attitudine di apprendimento, di
-lavoro e del comportamento sociale dell'allievo.
+obiettivi di apprendimento, nonché sulla base dell'attitudine di apprendimento, di lavoro e del comportamento sociale dell'allievo.
 2
 La competenza per l'assegnazione adeguata alle capacità alla scuola di avviamento
-pratico o alla scuola secondaria spetta di principio all'insegnante di classe. Se
-l'insegnante di classe decide un'assegnazione alla scuola di avviamento pratico,
-l'allievo ha la possibilità di sostenere un esame il cui esito è l'unico fattore
-determinante per passare alla scuola secondaria.
+pratico o alla scuola secondaria spetta di principio all'insegnante di classe. Se l'insegnante di classe decide un'assegnazione alla scuola di avviamento pratico, l'allievo
+ha la possibilità di sostenere un esame il cui esito è l'unico fattore determinante per
+passare alla scuola secondaria.
 
 4.6. PROVVEDIMENTI DI PEDAGOGIA SPECIALIZZATA
 Art. 43
 Diritto
 1
-Gli allievi con bisogni educativi speciali hanno diritto a misure di pedagogia
-specializzata.
+Gli allievi con bisogni educativi speciali hanno diritto a misure di pedagogia specializzata.
 2
 Un bisogno educativo speciale è dato:
 a)
-per allievi che manifestamente non sono in grado, non sono più in grado o
-sono solo parzialmente in grado di seguire senza sostegno il programma
-didattico della scuola regolare;
+per allievi che manifestamente non sono in grado, non sono più in grado o so no solo parzialmente in grado di seguire senza sostegno il programma didattico della scuola regolare;
 b)
 per allievi con grandi difficoltà manifeste nel comportamento, nella capacità
-di apprendimento o di prestazione, nonché nelle competenze linguistiche
-scritte e orali;
+di apprendimento o di prestazione, nonché nelle competenze linguistiche scritte e orali;
 c)
-per allievi colpiti da o a rischio di handicap fisico, mentale, psichico,
-linguistico, sensoriale o percettivo;
+per allievi colpiti da o a rischio di handicap fisico, mentale, psichico, linguistico, sensoriale o percettivo;
 d)
 per allievi particolarmente dotati.
 3
-Le disposizioni per allievi con bisogni educativi speciali conformemente al
-capoverso 2 lettere a – c valgono per analogia anche per bambini in età prescolare e
-per giovani dopo l'adempimento dell'obbligo scolastico, fino al compimento del 20°
-anno d'età.
+Le disposizioni per allievi con bisogni educativi speciali conformemente al capoverso 2 lettere a – c valgono per analogia anche per bambini in età prescolare e per
+giovani dopo l'adempimento dell'obbligo scolastico, fino al compimento del 20° anno d'età.
 Art. 44
 Provvedimenti di pedagogia specializzata
 1
-I provvedimenti di pedagogia specializzata si suddividono in provvedimenti a
-bassa e ad alta soglia.
+I provvedimenti di pedagogia specializzata si suddividono in provvedimenti a bassa e ad alta soglia.
 2
-Sono provvedimenti a bassa soglia in particolare il sostegno integrativo e i
-provvedimenti pedagogico-terapeutici.
+Sono provvedimenti a bassa soglia in particolare il sostegno integrativo e i provvedimenti pedagogico-terapeutici.
 3
 Sono provvedimenti ad alta soglia:
 a)
@@ -550,8 +492,7 @@ dell'ammissione alla scuola dell'infanzia.
 Art. 45
 Adeguamento del programma didattico
 1
-In virtù di una perizia psicoscolastica, gli allievi con bisogni educativi speciali
-possono beneficiare di un insegnamento secondo un programma didattico adattato.
+In virtù di una perizia psicoscolastica, gli allievi con bisogni educativi speciali possono beneficiare di un insegnamento secondo un programma didattico adattato.
 Art. 46
 Forme di istruzione e sostegno
 1
@@ -563,17 +504,15 @@ L'attuazione avviene in forma integrativa se l'istruzione e il sostegno nella cl
 regolare risultano vantaggiosi per l'allievo con bisogni educativi speciali e sostenibili
 per la classe regolare.
 3
-In caso contrario, l'attuazione avviene in forma parzialmente integrativa quale
-insegnamento a gruppi o individuale, oppure in forma separativa in sezioni di
-strutture per l'istruzione scolastica speciale oppure all'interno di famiglie.
+In caso contrario, l'attuazione avviene in forma parzialmente integrativa quale insegnamento a gruppi o individuale, oppure in forma separativa in sezioni di strutture
+per l'istruzione scolastica speciale oppure all'interno di famiglie.
 Art. 47
 Garanzia dell'offerta di pedagogia specializzata
 1
 L'ente scolastico garantisce l'offerta di pedagogia specializzata e la sua attuazione
 nel settore a bassa soglia.
 2
-Il Cantone garantisce l'offerta di pedagogia specializzata e la sua attuazione nel
-settore ad alta soglia.
+Il Cantone garantisce l'offerta di pedagogia specializzata e la sua attuazione nel settore ad alta soglia.
 Art. 48
 Disposizione
 1
@@ -585,17 +524,15 @@ alta soglia spetta all'Ufficio.
 Art. 49
 Pianificazione dell'offerta
 1
-Il Governo stabilisce direttive relative all'offerta di pedagogia specializzata nel
-settore a bassa soglia.
+Il Governo stabilisce direttive relative all'offerta di pedagogia specializzata nel settore a bassa soglia.
 2
 Sulla base di un'analisi del bisogno, stabilisce periodicamente la pianificazione
 dell'offerta nel settore ad alta soglia.
 Art. 50
 Mandati di prestazioni
 1
-Il Dipartimento conferisce alle strutture per l'istruzione scolastica speciale
-riconosciute dei mandati di prestazioni. La base per i mandati di prestazioni è
-costituita dalla pianificazione dell'offerta.
+Il Dipartimento conferisce alle strutture per l'istruzione scolastica speciale riconosciute dei mandati di prestazioni. La base per i mandati di prestazioni è costituita
+dalla pianificazione dell'offerta.
 11
 
 421.000
@@ -604,11 +541,9 @@ Art. 51
 Servizio medico e servizio dentistico scolastici
 1
 Il servizio medico e il servizio dentistico scolastici vengono prestati nella scuola
-popolare secondo le istruzioni della Confederazione e del Cantone. Le visite di
-controllo sono obbligatorie.
+popolare secondo le istruzioni della Confederazione e del Cantone. Le visite di controllo sono obbligatorie.
 2
-L'ente scolastico nomina il medico e il dentista scolastici. Esso organizza lo
-svolgimento di misure.
+L'ente scolastico nomina il medico e il dentista scolastici. Esso organizza lo svolgimento di misure.
 Art. 52
 Assicurazioni
 1
@@ -617,8 +552,7 @@ a)
 assicurazione degli allievi contro gli infortuni a scuola, durante manifestazioni
 scolastiche e lungo il percorso casa-scuola;
 b)
-assicurazione di responsabilità civile per il personale scolastico e per gli
-allievi durante l'attività scolastica.
+assicurazione di responsabilità civile per il personale scolastico e per gli allievi durante l'attività scolastica.
 
 5. Allievi
 Art. 53
@@ -626,8 +560,7 @@ Diritti
 1
 Gli allievi hanno diritto:
 a)
-all'istruzione secondo lo stato attuale delle conoscenze e secondo il
-programma didattico;
+all'istruzione secondo lo stato attuale delle conoscenze e secondo il programma didattico;
 b)
 al rispetto e al rafforzamento della loro personalità.
 Art. 54
@@ -640,16 +573,14 @@ Gli allievi devono:
 a)
 frequentare le lezioni e le manifestazioni scolastiche;
 b)
-assumere la responsabilità per il proprio processo di apprendimento e la
-corresponsabilità per quello della classe, secondo la loro età;
+assumere la responsabilità per il proprio processo di apprendimento e la corresponsabilità per quello della classe, secondo la loro età;
 c)
 rispettare il regolamento della scuola.
 Art. 55
 Sanzioni disciplinari
 1
 Gli insegnanti, la direzione scolastica o il consiglio scolastico possono ordinare
-sanzioni disciplinari sensate dal profilo educativo nei confronti di allievi il cui
-comportamento dà adito a contestazioni.
+sanzioni disciplinari sensate dal profilo educativo nei confronti di allievi il cui comportamento dà adito a contestazioni.
 
 12
 
@@ -657,28 +588,23 @@ comportamento dà adito a contestazioni.
 2
 
 Gli allievi che disturbano in maniera importante in particolare le lezioni o l'attività
-scolastica, benché siano stati diffidati e i rispettivi titolari dell'autorità parentale
-siano stati informati, possono venire esclusi dalle lezioni tramite decisione del
-consiglio scolastico presa sulla base di un rapporto scritto dell'insegnante e di un
-rapporto dell'Ufficio.
+scolastica, benché siano stati diffidati e i rispettivi titolari dell'autorità parentale siano stati informati, possono venire esclusi dalle lezioni tramite decisione del consiglio scolastico presa sulla base di un rapporto scritto dell'insegnante e di un rapporto
+dell'Ufficio.
 
 6. Insegnanti
 6.1. ASSUNZIONE E DOVERI
 Art. 56
 Rapporto d'impiego
 1
-Sono considerate insegnanti secondo le disposizioni seguenti le persone che
-insegnano nella scuola popolare. Le disposizioni relative agli insegnanti si applicano
-per analogia ai loro supplenti, nonché agli insegnanti e agli specialisti nel settore dei
+Sono considerate insegnanti secondo le disposizioni seguenti le persone che insegnano nella scuola popolare. Le disposizioni relative agli insegnanti si applicano per
+analogia ai loro supplenti, nonché agli insegnanti e agli specialisti nel settore dei
 provvedimenti di pedagogia speciale.
 2
 Gli insegnanti della scuola popolare pubblica sono assunti dall'ente scolastico con
 contratto di diritto pubblico.
 3
 Per quanto la presente legge e l'ordinanza non contengano prescrizioni in merito,
-gli enti scolastici disciplinano autonomamente le condizioni d'impiego. In via
-sussidiaria si applicano per analogia le disposizioni del diritto sul personale del
-Cantone.
+gli enti scolastici disciplinano autonomamente le condizioni d'impiego. In via sussidiaria si applicano per analogia le disposizioni del diritto sul personale del Cantone.
 Art. 57
 Diritto all'insegnamento
 1
@@ -693,9 +619,8 @@ all'insegnamento. Esso può annotare la revoca nel diploma di insegnante.
 In caso di sostanziali cambiamenti della situazione, il Dipartimento può annullare
 la revoca.
 3
-Il Dipartimento comunica al Segretariato generale della Conferenza svizzera dei
-direttori cantonali della pubblica educazione (CDPE) la revoca e la nuova
-concessione del diritto all'insegnamento.
+Il Dipartimento comunica al Segretariato generale della Conferenza delle direttrici
+e dei direttori cantonali della pubblica educazione (CDPE) la revoca e la nuova concessione del diritto all'insegnamento.
 Art. 59
 Doveri, incarico professionale
 1
@@ -705,13 +630,13 @@ obiettivi e alle direttive della presente legge.
 I compiti principali degli insegnanti includono in particolare:
 a)
 la preparazione, lo svolgimento e la valutazione delle lezioni;
+
 13
 
 421.000
 b)
 
-la garanzia della collaborazione interdisciplinare con altri insegnanti e
-specialisti;
+la garanzia della collaborazione interdisciplinare con altri insegnanti e specialisti;
 c)
 la partecipazione alla strutturazione, all'organizzazione e allo sviluppo della
 scuola;
@@ -721,8 +646,7 @@ e)
 il perfezionamento professionale autonomo;
 f)
 la frequenza di corsi di perfezionamento professionale dichiarati obbligatori
-dall'Ufficio, in particolare in caso di introduzione di nuove materie
-d'insegnamento;
+dall'Ufficio, in particolare in caso di introduzione di nuove materie d'insegnamento;
 g)
 la partecipazione a manifestazioni scolastiche.
 3
@@ -742,13 +666,11 @@ nonché del materiale didattico obbligatorio.
 Art. 61
 Supplenza
 1
-L'ente scolastico deve designare un supplente professionalmente adeguato per
-insegnanti che devono interrompere l'attività di insegnamento per oltre tre giorni.
+L'ente scolastico deve designare un supplente professionalmente adeguato per insegnanti che devono interrompere l'attività di insegnamento per oltre tre giorni.
 Art. 62
 Tempo pieno
 1
-Per un impiego a tempo pieno va prestato il seguente numero di unità
-d'insegnamento per settimana di scuola:
+Per un impiego a tempo pieno va prestato il seguente numero di unità d'insegnamento per settimana di scuola:
 a)
 scuola dell'infanzia:
 24 ore
@@ -759,8 +681,7 @@ c)
 grado secondario I:
 29 lezioni
 2
-Il volume d'impiego di un insegnante di classe del grado elementare e del grado
-secondario I si riduce di una lezione per settimana di scuola.
+Il volume d'impiego di un insegnante di classe del grado elementare e del grado secondario I si riduce di una lezione per settimana di scuola.
 3
 A partire dai 55 anni d'età, gli insegnanti assunti a tempo pieno hanno diritto a uno
 sgravio per anzianità.
@@ -778,14 +699,11 @@ enti scolastici disciplinano l'assunzione dei costi dei corsi e delle spese.
 Art. 64
 Congedo di perfezionamento
 1
-L'ente scolastico può concedere agli insegnanti un congedo di perfezionamento
-pagato.
+L'ente scolastico può concedere agli insegnanti un congedo di perfezionamento pagato.
 2
 Per gli insegnanti che hanno insegnato per almeno dieci anni e con un volume
-d'impiego di almeno 20 lezioni settimanali nel grado elementare o nel grado
-secondario I, rispettivamente di 14 ore settimanali a livello di scuola dell'infanzia, il
-Cantone partecipa una volta ai costi di un congedo di perfezionamento di al massimo
-tre mesi.
+d'impiego di almeno 20 lezioni settimanali nel grado elementare o nel grado secondario I, rispettivamente di 14 ore settimanali a livello di scuola dell'infanzia, il Cantone partecipa una volta ai costi di un congedo di perfezionamento di al massimo tre
+mesi.
 
 6.2. STIPENDIO
 Art. 65
@@ -798,8 +716,7 @@ Lo stipendio annuo degli insegnanti della scuola popolare pubblica comprende lo
 stipendio base e la tredicesima mensilità. La tredicesima mensilità ammonta a 1/12
 dello stipendio annuo percepito.
 3
-Con lo stipendio sono indennizzati tutti i doveri conformemente
-all'articolo 59 capoversi 1 e 2.
+Con lo stipendio sono indennizzati tutti i doveri conformemente all'articolo 59 capoversi 1 e 2.
 Art. 66
 Stipendio annuo minimo
 1
@@ -819,8 +736,7 @@ insegnanti con diploma in pedagogia speciale: minimo fr. 79 000
 c)
 grado secondario I:
 1.
-insegnanti di scuola di avviamento pratico e di scuola secondaria e
-insegnanti con diploma in pedagogia speciale: minimo fr. 88 000
+insegnanti di scuola di avviamento pratico e di scuola secondaria e insegnanti con diploma in pedagogia speciale: minimo fr. 88 000
 2.
 insegnanti specialisti con una o più di una materia oppure con uno o più
 di un settore: minimo fr. 82 000
@@ -828,18 +744,15 @@ di un settore: minimo fr. 82 000
 L'importo minimo dello scatto per anzianità di servizio più elevato ammonta al 154
 percento dello stipendio minimo.
 3
-Lo stipendio minimo per i direttori ammonta al 110 percento dello stipendio
-minimo per il grado secondario I.
+Lo stipendio minimo per i direttori ammonta al 110 percento dello stipendio minimo per il grado secondario I.
 
 15
 
 421.000
 4
 
-Le basi di stipendio minime corrispondono allo stato dell'indice nazionale dei
-prezzi al consumo di 104,2 punti (indice base dicembre 2005). Il Governo fissa la
-compensazione del rincaro secondo le disposizioni della legge sul rapporto di lavoro
-dei collaboratori del Cantone dei Grigioni.
+Le basi di stipendio minime corrispondono allo stato dell'indice nazionale dei prezzi al consumo di 104,2 punti (indice base dicembre 2005). Il Governo fissa la compensazione del rincaro secondo le disposizioni della legge sul rapporto di lavoro dei
+collaboratori del Cantone dei Grigioni.
 
 7. Titolari dell'autorità parentale
 Art. 67
@@ -851,13 +764,10 @@ persone alle quali spetta l'autorità parentale sul bambino in questione.
 I titolari dell'autorità parentale vengono regolarmente informati sul comportamento
 e sulle prestazioni dei bambini per i quali esercitano l'autorità parentale. Essi hanno
 diritto a essere informati dagli insegnanti, dalle autorità scolastiche e dai servizi in
-merito a dati e questioni che riguardano i bambini per i quali esercitano l'autorità
-parentale.
+merito a dati e questioni che riguardano i bambini per i quali esercitano l'autorità parentale.
 3
-I titolari dell'autorità parentale possono inoltre richiedere la rettifica di dati
-personali non corretti, la cancellazione di dati personali non necessari o elaborati
-illecitamente, nonché il blocco di dati personali degni di protezione dei bambini per i
-quali esercitano l'autorità parentale.
+I titolari dell'autorità parentale possono inoltre richiedere la rettifica di dati personali non corretti, la cancellazione di dati personali non necessari o elaborati illecitamente, nonché il blocco di dati personali degni di protezione dei bambini per i quali
+esercitano l'autorità parentale.
 4
 Durante l'anno scolastico, l'ente scolastico svolge almeno due giornate delle porte
 aperte, che permettono, segnatamente ai titolari dell'autorità parentale, di vedere
@@ -869,10 +779,8 @@ I titolari dell'autorità parentale sono i primi responsabili per l'educazione e
 regolare frequenza scolastica dei bambini per i quali esercitano l'autorità parentale,
 per l'adempimento del loro obbligo scolastico e per i compiti a ciò correlati.
 2
-I titolari dell'autorità parentale intrattengono un rapporto di cooperazione con
-insegnanti e autorità scolastiche. Essi possono venire obbligati a cooperare a
-decisioni importanti che riguardano individualmente il bambino per il quale
-esercitano l'autorità parentale e a partecipare a colloqui preparatori.
+I titolari dell'autorità parentale intrattengono un rapporto di cooperazione con insegnanti e autorità scolastiche. Essi possono venire obbligati a cooperare a decisioni
+importanti che riguardano individualmente il bambino per il quale esercitano l'autorità parentale e a partecipare a colloqui preparatori.
 3
 I titolari dell'autorità parentale informano gli insegnanti sul comportamento dei
 bambini e sugli eventi accaduti nel loro ambiente, per quanto siano rilevanti per la
@@ -893,8 +801,7 @@ legislazione non preveda che vengano assunti da altri.
 Art. 70
 2. In caso di scuole private e insegnamento privato
 1
-Il Cantone e gli enti scolastici non sono tenuti ad assumere i costi
-dell'insegnamento privato e delle scuole private.
+Il Cantone e gli enti scolastici non sono tenuti ad assumere i costi dell'insegnamento privato e delle scuole private.
 Art. 71
 Compensazione del rincaro *
 1
@@ -921,36 +828,30 @@ fr. 1 460
 2. * scuola secondaria
 fr. 1 380
 3
-Le forfetarie vengono completate con contributi annuali dalla perequazione
-dell'aggravio geotopografico e degli oneri scolastici versati in base al parametro
-quota degli allievi conformemente all'articolo 7 capoverso 5 della legge sulla
-perequazione finanziaria. *
+…*
 Art. 73
 Forfetaria per direzioni scolastiche
 1
 Gli enti scolastici ricevono una forfetaria annuale per allievo, non appena hanno
 istituito direzioni scolastiche. La forfetaria è vincolata all'adempimento di condizioni
-minime riguardo all'assunzione, alla formazione e ai doveri conformemente
-all'ordinanza.
+minime riguardo all'assunzione, alla formazione e ai doveri conformemente all'ordinanza.
+2
+La forfetaria per allievo ammonta a 300 franchi.
+
 17
 
 421.000
-2
-
-La forfetaria per allievo ammonta a 300 franchi.
-Il Cantone può promuovere la formazione e il perfezionamento di direttori
-scolastici in particolare organizzando corsi e versando sussidi una tantum fino a un
-massimo di 5000 franchi per direttore scolastico.
 3
 
+Il Cantone può promuovere la formazione e il perfezionamento di direttori scolastici in particolare organizzando corsi e versando sussidi una tantum fino a un massimo
+di 5000 franchi per direttore scolastico.
 Art. 74
 
 Forfetaria supplementare
 1. Per piccole scuole
 1
 Gli enti scolastici con ubicazioni discoste e con meno di 66 allievi per ubicazione
-nel grado elementare e nel grado secondario I ricevono ogni anno una forfetaria
-supplementare per allievo. Ne sono esclusi gli allievi delle classi per allievi dotati di
+nel grado elementare e nel grado secondario I ricevono ogni anno una forfetaria supplementare per allievo. Ne sono esclusi gli allievi delle classi per allievi dotati di
 particolari talenti.
 2
 Le aliquote di base delle forfetarie supplementari per piccole scuole ammontano
@@ -962,27 +863,23 @@ per allievo. Esse diminuiscono con l'aumento del numero di allievi. *
 Art. 75
 2. Per classi per allievi dotati di particolari talenti
 1
-Gli enti scolastici con classi per allievi dotati di particolari talenti ricevono ogni
-anno una forfetaria supplementare di 4000 franchi per allievo di tale classe.
+Gli enti scolastici con classi per allievi dotati di particolari talenti ricevono ogni anno una forfetaria supplementare di 4000 franchi per allievo di tale classe.
 2
 Il Governo può adeguare al rincaro il contributo.
 Art. 76
 3. Per scuole secondarie di valle
 1
-Per offerte supplementari conformemente al programma didattico di scuola
-secondaria, la scuola secondaria di valle riceve ogni anno una forfetaria
-supplementare di 2850 franchi per lezione specifica computabile.
+Per offerte supplementari conformemente al programma didattico di scuola secondaria, la scuola secondaria di valle riceve ogni anno una forfetaria supplementare di
+2850 franchi per lezione specifica computabile.
 2
 Se viene gestita una 3a classe secondo le disposizioni della Confederazione per le
-scuole di maturità, la scuola secondaria di valle riceve ogni anno una forfetaria
-supplementare di 11 500 franchi per allievo con domicilio nel Cantone.
+scuole di maturità, la scuola secondaria di valle riceve ogni anno una forfetaria supplementare di 11 500 franchi per allievo con domicilio nel Cantone.
 3
 Il Governo può adeguare al rincaro le forfetarie supplementari.
 Art. 77
 Forfetaria per pedagogia specializzata nel settore a bassa soglia
 1
-Il Cantone partecipa con una forfetaria annua per allievo ai costi degli enti
-scolastici per l'offerta di pedagogia specializzata nel settore a bassa soglia.
+Il Cantone partecipa con una forfetaria annua per allievo ai costi degli enti scolastici per l'offerta di pedagogia specializzata nel settore a bassa soglia.
 2
 La forfetaria per allievo ammonta a 300 franchi. *
 3
@@ -1002,24 +899,21 @@ Il Governo può decidere una partecipazione ai costi da parte dell'ente scolasti
 ogni allievo interessato. La partecipazione ai costi non può superare il 15 percento
 dei costi cantonali annui medi per allievo.
 3
-Il Cantone può prevedere una partecipazione finanziaria dei titolari dell'autorità
-parentale per il vitto e l'assistenza.
+Il Cantone può prevedere una partecipazione finanziaria dei titolari dell'autorità parentale per il vitto e l'assistenza.
 Art. 79
 Domicilio fuori Cantone, strutture fuori Cantone
 1
 Il finanziamento delle prestazioni per allievi domiciliati in un altro Cantone e delle
 prestazioni di strutture stazionarie situate fuori Cantone, nonché di strutture per
-l'istruzione scolastica speciale in forma di esternato situate fuori Cantone si
-conforma alla Convenzione intercantonale per le istituzioni sociali (CIIS) del
-13 dicembre 2002.
+l'istruzione scolastica speciale in forma di esternato situate fuori Cantone si conforma alla Convenzione intercantonale per le istituzioni sociali (CIIS) del 13 dicembre
+2002.
 Art. 80
 
 Contributi
 1. Per l'istruzione scolastica speciale
 1
-Il Cantone versa contributi all'attività di strutture per l'istruzione scolastica
-speciale. Questi corrispondono al massimo ai costi computabili non coperti da terzi,
-in ogni caso non superano il disavanzo rimanente.
+Il Cantone versa contributi all'attività di strutture per l'istruzione scolastica speciale. Questi corrispondono al massimo ai costi computabili non coperti da terzi, in
+ogni caso non superano il disavanzo rimanente.
 2
 Il versamento di contributi è vincolato all'adempimento dei mandati di prestazioni.
 3
@@ -1036,19 +930,15 @@ Il Governo può adeguare al rincaro il contributo. *
 Art. 82
 3. Per nomadi e persone in centri collettivi *
 1
-Il Cantone può assumersi i costi per la scolarizzazione dei figli di nomadi. Nel
-settore dell'asilo, esso può assumersi i costi per l'attività scolastica in centri
-collettivi. Il Dipartimento disciplina i dettagli caso per caso. *
+Il Cantone può assumersi i costi per la scolarizzazione dei figli di nomadi. Nel settore dell'asilo, esso può assumersi i costi per l'attività scolastica in centri collettivi. Il
+Dipartimento disciplina i dettagli caso per caso. *
 Art. 83
 4. Per esperimenti scolastici e per lo sviluppo della scuola
 1
-Il Governo può versare contributi agli enti scolastici per esperimenti scolastici
-conformemente all'articolo 89.
+Il Governo può versare contributi agli enti scolastici per esperimenti scolastici conformemente all'articolo 89.
 2
 Per sostenere progetti di sviluppo della scuola, il Governo può concedere agli enti
-scolastici partecipanti un aumento della forfetaria scolastica ordinaria
-conformemente all'articolo 72 fino a un massimo del 60 per cento per allievo
-coinvolto. *
+scolastici partecipanti un aumento della forfetaria scolastica ordinaria conformemente all'articolo 72 fino a un massimo del 60 per cento per allievo coinvolto. *
 
 19
 
@@ -1057,14 +947,12 @@ Art. 84
 5. Per il perfezionamento professionale degli insegnanti
 1
 Il Cantone versa contributi ai costi computabili del perfezionamento professionale
-obbligatorio, nonché per il congedo di perfezionamento conformemente
-all'articolo 64.
+obbligatorio, nonché per il congedo di perfezionamento conformemente all'articolo 64.
 Art. 85
 6. Per i costi di trasporto
 1
 Il Cantone versa agli enti scolastici contributi forfetari per trasporti computabili di
-allievi. In singoli casi il Dipartimento può aumentare le forfetarie, se un
-adeguamento della struttura della scuola comporta risparmi per il Cantone. *
+allievi. In singoli casi il Dipartimento può aumentare le forfetarie, se un adeguamento della struttura della scuola comporta risparmi per il Cantone. *
 2
 …*
 3
@@ -1078,18 +966,15 @@ bambini complementare alla famiglia nel Cantone dei Grigioni del 18 maggio 2003.
 Art. 87
 Sussidi edilizi per l'istruzione scolastica speciale
 1
-Il Cantone versa sussidi edilizi alle strutture per l'istruzione scolastica speciale
-rifacendosi per analogia alle disposizioni contenute nella legge per l'integrazione
-sociale e professionale di persone disabili (legge sull'integrazione dei disabili;
-LIDis) del Cantone dei Grigioni.
+Il Cantone versa sussidi edilizi alle strutture per l'istruzione scolastica speciale rifacendosi per analogia alle disposizioni contenute nella legge per l'integrazione sociale
+e professionale di persone disabili (legge sull'integrazione dei disabili; LIDis) del
+Cantone dei Grigioni.
 Art. 88
 
 Forfetaria supplementare per l'insegnamento delle lingue straniere
 nel grado secondario I
 1
-Il Cantone versa una forfetaria supplementare di 500 franchi per allievo e per
-settimana alle spese per la messa a disposizione di offerte idonee per l'insegnamento
-delle lingue nazionali che non vengono insegnate quali materie obbligatorie.
+Il Cantone versa una forfetaria supplementare di 500 franchi per allievo e per settimana alle spese per la messa a disposizione di offerte idonee per l'insegnamento delle lingue nazionali che non vengono insegnate quali materie obbligatorie.
 2
 Il Governo può adeguare al rincaro la forfetaria supplementare.
 
@@ -1108,13 +993,10 @@ che divergono dalle disposizioni della presente legge.
 421.000
 3
 
-Nel campo d'applicazione della presente legge, il Governo decide in merito alla
-stipulazione di accordi di diritto amministrativo, in particolare in merito ad accordi
-sulle tasse scolastiche, nonché ad accordi sulla collaborazione e il coordinamento
-con altri Cantoni e con l'estero, incluso il relativo finanziamento.
+Nel campo d'applicazione della presente legge, il Governo decide in merito alla stipulazione di accordi di diritto amministrativo, in particolare in merito ad accordi sulle tasse scolastiche, nonché ad accordi sulla collaborazione e il coordinamento con
+altri Cantoni e con l'estero, incluso il relativo finanziamento.
 4
-In casi motivati, se il raggiungimento degli obiettivi dell'istruzione rimane
-garantito, il Governo può autorizzare eccezioni.
+In casi motivati, se il raggiungimento degli obiettivi dell'istruzione rimane garantito, il Governo può autorizzare eccezioni.
 Art. 90
 Dipartimento, Ufficio
 1
@@ -1133,27 +1015,22 @@ a)
 vigilanza sulle scuole popolari pubbliche e private, nonché sull'insegnamento
 privato;
 b)
-esecuzione e consulenza nel settore della pedagogia speciale e
-dell'integrazione;
+esecuzione e consulenza nel settore della pedagogia speciale e dell'integrazione;
 c)
 esame della qualità e garanzia della stessa nelle singole scuole popolari;
 d)
 elaborazione di questioni scolastiche generali;
 e)
-consulenza, accertamento, rapporto e proposta da parte del servizio
-psicologico scolastico;
+consulenza, accertamento, rapporto e proposta da parte del servizio psicologico scolastico;
 f)
-diagnosi, terapia e valutazione nel settore dei provvedimenti di pedagogia
-specializzata, nonché di altri servizi operanti nel settore dei bambini e degli
-adolescenti;
+diagnosi, terapia e valutazione nel settore dei provvedimenti di pedagogia specializzata, nonché di altri servizi operanti nel settore dei bambini e degli adolescenti;
 g)
 consulenza di insegnanti, titolari dell'autorità parentale, direzioni e autorità
 scolastiche.
 2
 L'Ufficio può delegare compiti a terzi o chiamarli a consulto.
 3
-Le prestazioni dell'Ispettorato, del Servizio psicologico scolastico e degli altri
-servizi sono gratuite nei limiti dell'offerta di base. Per prestazioni più estese possono
+Le prestazioni dell'Ispettorato, del Servizio psicologico scolastico e degli altri servizi sono gratuite nei limiti dell'offerta di base. Per prestazioni più estese possono
 essere richiesti contributi alle spese.
 
 9.2. AUTORITÀ COMUNALI
@@ -1168,18 +1045,15 @@ composto da almeno tre membri.
 421.000
 2
 
-Al consiglio scolastico competono la direzione e la vigilanza sulla scuola. Esso
-attua gli atti normativi e i decreti cantonali, per quanto in base alla legislazione o al
-regolamento scolastico non sia competente un altro organo. Esso rappresenta le
-scuole verso l'esterno.
+Al consiglio scolastico competono la direzione e la vigilanza sulla scuola. Esso at tua gli atti normativi e i decreti cantonali, per quanto in base alla legislazione o al regolamento scolastico non sia competente un altro organo. Esso rappresenta le scuole
+verso l'esterno.
 
 10. Rimedi legali
 Art. 93
 Esecuzione sostitutiva
 1
-Il Dipartimento è autorizzato ad agire a spese degli enti scolastici al posto del
-consiglio scolastico o della direzione scolastica, se questi non adempiono ai loro
-doveri nell'esecuzione della presente legge.
+Il Dipartimento è autorizzato ad agire a spese degli enti scolastici al posto del consiglio scolastico o della direzione scolastica, se questi non adempiono ai loro doveri
+nell'esecuzione della presente legge.
 Art. 94
 Riduzioni dei contributi
 1
@@ -1189,21 +1063,18 @@ conformemente alla presente legge.
 Art. 95
 Vie legali
 1
-I provvedimenti di autorità comunali in questioni concernenti la scuola possono
-essere impugnati entro dieci giorni dinanzi al consiglio scolastico.
+I provvedimenti di autorità comunali in questioni concernenti la scuola possono essere impugnati entro dieci giorni dinanzi al consiglio scolastico.
 2
-Provvedimenti e decisioni del consiglio scolastico in questioni concernenti la
-scuola possono essere impugnati entro dieci giorni dinanzi al Dipartimento, se la
-legge non stabilisce altrimenti.
+Provvedimenti e decisioni del consiglio scolastico in questioni concernenti la scuola possono essere impugnati entro dieci giorni dinanzi al Dipartimento, se la legge
+non stabilisce altrimenti.
 3
 Decisioni di attribuzione negative e decisioni concernenti la mancata promozione e
 la promozione possono essere impugnate entro dieci giorni dinanzi all'Ufficio.
 L'Ufficio può prevedere una procedura di riesame speciale. Le decisioni dell'Ufficio
 possono essere impugnate entro dieci giorni dinanzi al Tribunale amministrativo.
 4
-Le decisioni dell'Ufficio sulla disposizione e sulla revoca di provvedimenti di
-pedagogia specializzata nel settore ad alta soglia possono essere impugnate entro
-dieci giorni dinanzi al Tribunale amministrativo.
+Le decisioni dell'Ufficio sulla disposizione e sulla revoca di provvedimenti di pedagogia specializzata nel settore ad alta soglia possono essere impugnate entro dieci
+giorni dinanzi al Tribunale amministrativo.
 Art. 96
 Disposizione penale
 1
@@ -1292,12 +1163,10 @@ c)
 legge sulla promozione delle persone andicappate (legge sugli andicappati)
 del 18 febbraio 1979.
 2
-Se atti normativi vigenti rimandano a disposizioni che vengono sostituite dalla
-presente legge, trovano applicazione le corrispondenti disposizioni della presente
-legge.
+Se atti normativi vigenti rimandano a disposizioni che vengono sostituite dalla presente legge, trovano applicazione le corrispondenti disposizioni della presente legge.
 Art. 101
 
-Modifica del diritto previgente1)
+Modifica del diritto previgente4)
 
 Art. 102
 Sussidi edilizi nel settore della scuola popolare
@@ -1308,18 +1177,17 @@ vengono presentati entro tre anni dall'entrata in vigore della presente legge.
 Art. 103
 Diritto transitorio
 1
-I procedimenti pendenti al momento dell'entrata in vigore della presente legge
-vengono portati a termine secondo il diritto previgente.
+I procedimenti pendenti al momento dell'entrata in vigore della presente legge vengono portati a termine secondo il diritto previgente.
 Art. 104
 Referendum, entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 2).
+La presente legge è soggetta a referendum facoltativo5).
 2
-Il Governo stabilisce la data dell'entrata in vigore 3) della presente legge.
+Il Governo stabilisce la data dell'entrata in vigore6) della presente legge.
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 24
 
@@ -1353,6 +1221,7 @@ Decisione
 18.11.2014
 18.11.2014
 18.11.2014
+19.10.2020
 
 Entrata in vigore
 01.08.2013
@@ -1376,6 +1245,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.03.2021
 
 Elemento
 atto normativo
@@ -1399,6 +1269,7 @@ Art. 83 cpv. 2
 Art. 85 cpv. 1
 Art. 85 cpv. 2
 Art. 85 cpv. 3
+Art. 72 cpv. 3
 
 Cambiamento
 prima versione
@@ -1420,6 +1291,7 @@ modifica titolo
 modifica
 modifica
 modifica
+abrogazione
 abrogazione
 abrogazione
 
@@ -1444,6 +1316,7 @@ Rimando AGS
 2014-031
 2014-031
 2014-031
+2021-005
 
 25
 
@@ -1458,6 +1331,7 @@ Art. 72 cpv. 2
 Art. 72 cpv. 2, a)
 Art. 72 cpv. 2, b), 1.
 Art. 72 cpv. 2, b), 2.
+Art. 72 cpv. 3
 Art. 72 cpv. 3
 Art. 74 cpv. 2
 Art. 74 cpv. 3
@@ -1484,6 +1358,7 @@ Decisione
 18.11.2014
 18.11.2014
 18.11.2014
+19.10.2020
 18.11.2014
 18.11.2014
 18.11.2014
@@ -1507,6 +1382,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.03.2021
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1530,6 +1406,7 @@ modifica
 modifica
 modifica
 modifica
+abrogazione
 modifica
 abrogazione
 modifica
@@ -1552,6 +1429,7 @@ Rimando AGS
 2014-031
 2014-031
 2014-031
+2021-005
 2014-031
 2014-031
 2014-031
