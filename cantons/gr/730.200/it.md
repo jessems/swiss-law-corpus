@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "730.200"
 title: "Gesetz über den Finanzausgleich im Kanton Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51430/it"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200081/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9755"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Legge sulla perequazione finanziaria nel Cantone dei
 Grigioni (Legge sulla perequazione finanziaria, LPFC)
-del 5 dicembre 2013 (stato 1 gennaio 2016)
+del 5 dicembre 2013 (stato 1 marzo 2021)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visti l'art. 31 cpv. 1 e l'art. 96 della Costituzione cantonale2),
 visto il messaggio del Governo del 20 agosto 20133),
 decide:
@@ -24,17 +24,14 @@ decide:
 Art. 1
 Oggetto
 1
-La presente legge disciplina la perequazione finanziaria per i comuni. Essa com prende la perequazione delle risorse, la perequazione dell'aggravio geotopografico e
+La presente legge disciplina la perequazione finanziaria per i comuni. Essa comprende la perequazione delle risorse, la perequazione dell'aggravio geotopografico e
 degli oneri scolastici, la perequazione degli oneri in ambito sociale, nonché la compensazione individuale dei casi di rigore per oneri speciali.
 2
 Essa disciplina inoltre:
 a)
 i contributi per la promozione di aggregazioni di comuni;
-b)
-l'esecuzione e l'analisi dell'efficacia della perequazione finanziaria;
-c)
-la perequazione limitata nel tempo in relazione alla riforma della perequazione
-finanziaria nel Cantone dei Grigioni (riforma PF).
+b) * l'esecuzione e l'analisi dell'efficacia della perequazione finanziaria.
+c) * …
 Art. 2
 Obiettivi
 1
@@ -88,23 +85,20 @@ Potenziale di risorse
 Il potenziale di risorse di un comune corrisponde alle sue risorse utilizzabili fiscalmente, nonché ai suoi ricavi da canoni d'acqua.
 2
 Esso è calcolato sulla base:
-a)
-delle imposte sul reddito e sulla sostanza delle persone fisiche secondo l'imposta cantonale semplice al 100 per cento;
-b)
-delle imposte sugli utili e sul capitale delle persone giuridiche secondo l'imposta cantonale semplice al 100 per cento;
-c)
-delle imposte alla fonte, delle imposte sugli utili di liquidazione e delle imposte sul dispendio secondo l'imposta cantonale semplice al 100 per cento;
-d)
-delle imposte fondiarie e immobiliari al massimo all'1,5 per mille, nonché
-e)
-dei canoni d'acqua netti al 100 per cento, compresi gli indennizzi per le perdite nell'utilizzazione delle forze idriche.
+a) * delle imposte sul reddito e sulla sostanza incluse le imposte sul plusvalore da
+liquidazione e sul dispendio delle persone fisiche secondo l'imposta cantonale
+semplice al 100 per cento nonché delle imposte alla fonte secondo il tasso fiscale stabilito dal Gran Consiglio;
+b) * delle imposte sugli utili e sul capitale delle persone giuridiche secondo il tasso
+fiscale stabilito dal Gran Consiglio;
+c) * …
+d) * dei valori fiscali degli immobili al massimo all'1,5 per mille; nonché
+e) * dei canoni d'acqua netti, compresi gli indennizzi per le perdite nell'utilizzazione delle forze idriche.
 3
 La media del potenziale di risorse per persona determinante di tutti i comuni corrisponde al valore dell'indice di 100 punti. I comuni con un valore dell'indice superiore ai 100 punti sono considerati finanziariamente forti. I comuni con un valore
 dell'indice inferiore ai 100 punti sono considerati finanziariamente deboli.
 4
 Se un comune finanziariamente debole riceve ogni anno ricavi da concessioni ricorrenti pari a oltre il 50 per cento del potenziale di risorse, questi ricavi vengono
 considerati fino a un valore dell'indice di 100 punti.
-
 2
 
 730.200
@@ -120,7 +114,7 @@ La perequazione delle risorse viene finanziata dal Cantone e dai comuni finanzia
 I comuni finanziariamente forti versano un contributo annuo compreso tra il 15 e il
 20 per cento della quota alle proprie risorse determinanti che supera la media per
 persona determinante di tutti i comuni (valore dell'indice di 100 punti). Per le risorse
-che superano il valore dell'indice di 200 punti, l'aliquota contributiva viene aumenta ta come segue:
+che superano il valore dell'indice di 200 punti, l'aliquota contributiva viene aumentata come segue:
 a)
 fino al valore dell'indice di 250 punti: + 5 punti percentuali;
 b)
@@ -128,7 +122,7 @@ fino al valore dell'indice di 300 punti: + 10 punti percentuali;
 c)
 a partire dal valore dell'indice di 300 punti: + 15 punti percentuali.
 3
-Il Cantone versa la differenza tra il volume complessivo necessario alla perequazione delle risorse e il contributo dei comuni finanziariamente forti.
+Il Cantone versa la differenza tra il volume complessivo necessario alla perequa zione delle risorse e il contributo dei comuni finanziariamente forti.
 Art. 6
 Dotazione
 1
@@ -168,8 +162,7 @@ I parametri vengono convertiti ciascuno in un indice e posti su di una base para
 La distribuzione dei mezzi tra i comuni avviene in considerazione di una quota di
 al massimo il 10 per cento del potenziale di risorse conformemente all'articolo 4.
 5
-I mezzi in base al parametro quota di allievi vengono esposti separatamente e ver sati a complemento delle forfetarie per la scuola regolare conformemente alla legge
-scolastica.
+…*
 6
 Per comuni che si aggregano il Governo può garantire contributi di perequazione al
 livello attuale per un periodo transitorio di al massimo 10 anni.
@@ -184,7 +177,7 @@ a)
 legge sull'aiuto agli indigenti1);
 b)
 ordinanza sull'anticipo di contributi per il mantenimento di figli aventi diritto
-al mantenimento 2).
+al mantenimento2).
 3
 Tra le spese nette rientrano le prestazioni che i comuni sono tenuti a fornire per legge, dedotte le entrate da rimborsi, dall'obbligo di sostegno tra parenti e da prestazioni assicurative. Per le spese nette il Governo può fissare dei costi standard.
 4
@@ -208,13 +201,11 @@ della perequazione supera il 50 per cento del numero degli abitanti del Cantone.
 6
 Le spese nette vengono fissate e compensate nell'anno successivo su domanda dei
 comuni.
-Art. 9
-Compensazione individuale dei casi di rigore per oneri speciali
-1
-Il Governo può concedere un contributo speciale a un comune se esso dimostra
-che, a causa di condizioni o avvenimenti straordinari, è gravato in modo eccessivo.
-Il contributo di compensazione presuppone che l'aggravio non possa venire influenzato dal comune, che non venga considerato nella compensazione degli oneri e che
-non possa venire compensato con riduzioni degli oneri.
+7
+I comuni sono tenuti a rimborsare contributi ingiustificati. Il rimborso deve essere
+richiesto entro tre anni dalla decisione ordinaria in merito alla perequazione degli
+oneri in ambito sociale. *
+
 1)
 2)
 
@@ -224,8 +215,14 @@ CSC 546.250
 CSC 215.050
 
 730.200
+Art. 9
+Compensazione individuale dei casi di rigore per oneri speciali
+1
+Il Governo può concedere un contributo speciale a un comune se esso dimostra
+che, a causa di condizioni o avvenimenti straordinari, è gravato in modo eccessivo.
+Il contributo di compensazione presuppone che l'aggravio non possa venire influenzato dal comune, che non venga considerato nella compensazione degli oneri e che
+non possa venire compensato con riduzioni degli oneri.
 2
-
 Un onere speciale è dato se sono cumulativamente soddisfatte le fattispecie seguenti:
 a)
 l'onere netto pro capite nella corrispondente categoria di uscite è eccessivo rispetto all'aggravio medio di tutti i comuni;
@@ -246,9 +243,9 @@ Finanziamento speciale perequazione finanziaria
 1
 Per finanziare ed eseguire la perequazione delle risorse e la compensazione degli
 oneri, nonché i contributi per la promozione delle aggregazioni di comuni viene te nuto un finanziamento speciale conformemente alle disposizioni della legislazione
-cantonale sulla gestione finanziaria 1).
+cantonale sulla gestione finanziaria1).
 2
-Il finanziamento speciale viene alimentato con contributi dei comuni finanziaria mente forti conformemente all'articolo 5 capoverso 2, nonché con mezzi statali generali del Cantone. I mezzi cantonali ammontano almeno al 150 e al massimo al 250
+Il finanziamento speciale viene alimentato con contributi dei comuni finanziariamente forti conformemente all'articolo 5 capoverso 2, nonché con mezzi statali generali del Cantone. I mezzi cantonali ammontano almeno al 150 e al massimo al 250
 per cento dei contributi dei comuni.
 3
 In caso di sostanza mancante del finanziamento speciale, anticipi da mezzi statali
@@ -260,15 +257,6 @@ Dotazione dei mezzi
 Il Gran Consiglio stabilisce annualmente nel quadro del preventivo le cifre seguenti:
 a)
 l'aliquota di contribuzione per il finanziamento della perequazione delle risorse da parte dei comuni finanziariamente forti conformemente all'articolo 5 capoverso 2;
-b)
-la percentuale per la dotazione minima dei comuni finanziariamente deboli
-conformemente all'articolo 6 capoverso 3;
-c)
-il volume complessivo per la perequazione dell'aggravio geotopografico e degli oneri scolastici conformemente all'articolo 7. Esso varia tra il 70 e il 100
-per cento dei mezzi per la perequazione delle risorse;
-d)
-il volume complessivo per la compensazione individuale dei casi di rigore per
-oneri speciali conformemente all'articolo 9.
 1)
 
 CSC 710.100 e CSC 710.110
@@ -276,6 +264,17 @@ CSC 710.100 e CSC 710.110
 5
 
 730.200
+b)
+c)
+d)
+
+la percentuale per la dotazione minima dei comuni finanziariamente deboli
+conformemente all'articolo 6 capoverso 3;
+il volume complessivo per la perequazione dell'aggravio geotopografico e degli oneri scolastici conformemente all'articolo 7. Esso varia tra il 70 e il 100
+per cento dei mezzi per la perequazione delle risorse;
+il volume complessivo per la compensazione individuale dei casi di rigore per
+oneri speciali conformemente all'articolo 9.
+
 Art. 12
 Distribuzione dei mezzi
 1
@@ -285,15 +284,12 @@ e la compensazione individuale dei casi di rigore per oneri speciali. La sua dec
 2
 I calcoli si fondano sui parametri più recenti a disposizione.
 3
-I contributi della perequazione delle risorse, dell'aggravio geotopografico e degli
-oneri scolastici vengono versati ai comuni senza vincolo di destinazione. I mezzi
-della compensazione degli oneri in base al parametro quota di allievi conformemente
-all'articolo 7 capoverso 5 vanno attribuiti al settore della scuola popolare.
+I contributi della perequazione delle risorse nonché della perequazione dell'aggravio geotopografico e degli oneri scolastici vengono versati ai comuni senza vincolo
+di destinazione. *
 Art. 13
 Versamenti rateali
 1
-Il Cantone versa ai comuni i contributi per la perequazione delle risorse e per la pe requazione dell'aggravio geotopografico e degli oneri scolastici in giugno e in dicembre con due rate di pari importo. Fanno eccezione i contributi conformemente
-all'articolo 7 capoverso 5.
+Il Cantone versa ai comuni i contributi per la perequazione delle risorse e per la pe requazione dell'aggravio geotopografico e degli oneri scolastici in giugno e in dicembre in due rate di pari importo. *
 2
 Anche i comuni finanziariamente forti devono versare i loro contributi alla perequazione delle risorse in giugno e in dicembre con due rate di pari importo.
 Art. 14
@@ -312,94 +308,51 @@ Art. 15
 Obbligo di collaborazione
 1
 I servizi cantonali e i comuni partecipano alla preparazione dei dati di base necessari per l'esecuzione della presente legge.
-Art. 16
-Analisi dell'efficacia
-1
-Il Governo esegue periodicamente una verifica completa dell'esecuzione e dell'effi cacia della perequazione delle risorse e della compensazione degli oneri, nonché dello sviluppo delle aggregazioni di comuni.
-2
-Esso informa il Gran Consiglio in forma adeguata in merito ai risultati e, se neces sario, chiede delle misure per migliorare la perequazione delle risorse e la compen sazione degli oneri.
 
 6
 
 730.200
+Art. 15a *
+Calcoli errati
+1
+Un calcolo errato della perequazione delle risorse nonché della perequazione
+dell'aggravio geotopografico e degli oneri scolastici viene corretto a posteriori soltanto se per più di un decimo dei comuni viene accertato uno scostamento superiore
+all'uno per cento dei corrispondenti contributi.
+2
+Vengono corretti soltanto i calcoli che risultano errati entro sei mesi dalla decisione
+formale dei calcoli.
+Art. 16
+Analisi dell'efficacia
+1
+Il Governo esegue periodicamente una verifica completa dell'esecuzione e dell'efficacia della perequazione delle risorse e della compensazione degli oneri, nonché dello sviluppo delle aggregazioni di comuni.
+2
+Esso informa il Gran Consiglio in forma adeguata in merito ai risultati e, se neces sario, chiede delle misure per migliorare la perequazione delle risorse e la compen sazione degli oneri.
+
 6. Disposizioni finali
 Art. 17
 
-Abrogazione e modifica di atti normativi 1)
+Abrogazione e modifica di atti normativi1)
 
-Art. 18
+Art. 18 *
 
-Disposizioni transitorie
-1. Bilancio globale PF
-1
-Le conseguenze finanziarie della riforma PF per i singoli comuni vengono riassunte in un bilancio globale (bilancio globale PF).
-2
-Il bilancio globale PF considera:
-a)
-la nuova impostazione della perequazione finanziaria;
-b)
-la nuova suddivisione dei finanziamenti tra il Cantone e i comuni per i compiti
-finora svolti in comune in base alla legge mantello PF e all'ordinanza mantello
-PF.
-3
-Nel settore del conto di gestione corrente i calcoli si basano sulla media degli anni
-2010 e 2011. Nel settore degli investimenti ci si basa sulla media degli anni 2006 –
-2011.
-Art. 19
+…
 
-2. Perequazione limitata nel tempo a seguito del cambiamento di sistema
-1
-Il Cantone concede un contributo di compensazione per una durata di al massimo
-tre anni ai comuni finanziariamente deboli con un tasso fiscale medio negli anni
-2008 – 2012 pari ad almeno il 105 per cento e con un onere supplementare dovuto
-all'introduzione della riforma PF.
-2
-Il contributo di compensazione pareggia la perequazione delle risorse. Esso porta le
-risorse determinanti dei comuni interessati alla soglia di compensazione indicata. La
-soglia di compensazione corrisponde nel primo anno dall'entrata in vigore della presente legge al 90 per cento del potenziale di risorse medio di tutti i comuni (valore
-dell'indice di 90 punti). La soglia di compensazione si riduce negli anni successivi di
-cinque punti percentuali all'anno.
-3
-Il bilancio globale PF è determinante per l'entità dell'onere supplementare dovuto
-all'introduzione della riforma PF.
-4
-I comuni vengono suddivisi in due gruppi in ragione dell'onere supplementare per
-abitante. I comuni del secondo gruppo ricevono un contributo ridotto del 50 per cen to. Per tutti i comuni viene compensato al massimo l'onere supplementare secondo il
-bilancio globale PF. L'attribuzione dei comuni ai due gruppi di compensazione è fissata nell'appendice alla presente legge.
+Art. 19 *
 
-1)
+…
 
-Le modifiche del diritto previgente non vengono indicate.
+Art. 20 *
 
-7
+…
 
-730.200
-Art. 20
-3. Aggiunte da finanziamenti attuali
-1
-Le aggiunte concernenti l'imposta supplementare, i contributi di finanziamento di
-Cantone e comuni e la quota al gettito fiscale delle società di domicilio e delle società holding, nonché delle fondazioni di famiglia vengono conteggiate tramite il finanziamento speciale perequazione finanziaria.
-Art. 21
-4. Conteggio di versamenti a posteriori
-1
-I versamenti non ancora effettuati al momento dell'entrata in vigore della presente
-legge per prestazioni fornite tra Cantone e comuni nei settori di compiti interessati
-dalla riforma PF vengono conteggiati e versati secondo la modalità previgente.
-Art. 22
-5. Delimitazione dei contributi alle scuole
-1
-Per l'anno scolastico in corso al momento dell'entrata in vigore della legge mantello
-PF, i contributi cantonali interessati dalla riforma PF corrisposti agli enti scolastici
-conformemente alla legge scolastica vengono versati secondo il diritto previgente
-per il periodo da metà agosto a metà dicembre.
-2
-Per l'anno scolastico in corso al momento dell'entrata in vigore della legge mantello
-PF, i contributi comunali alle scuole professionali di base extracantonali conformemente alla legge sulla formazione professionale e sulle offerte di formazione continua vengono versati secondo il diritto previgente per il periodo da metà agosto a
-metà dicembre.
-3
-Per l'anno scolastico in corso al momento dell'entrata in vigore della legge mantello
-PF, i contributi comunali a scuole medie conformemente alla legge sulle scuole me die vengono versati secondo il nuovo diritto per il periodo da inizio gennaio a metà
-agosto.
+Art. 21 *
+
+…
+
+Art. 22 *
+
+…
+
 Art. 23
 6. Impegni contributivi in sospeso
 1
@@ -408,13 +361,21 @@ comuni, i contributi vengono garantiti e versati solo per i progetti per i quali
 dell'entrata in vigore della presente disposizione e per i quali i conteggi degli investi menti realizzati saranno presentati al più tardi entro la fine del 2019. Diritti derivanti
 da garanzie di sussidio per opere pubbliche in relazione ad aggregazioni di comuni
 vengono indennizzati senza limitazioni.
+1)
+
+Le modifiche del diritto previgente non vengono indicate.
+
+7
+
+730.200
 Art. 24
 Entrata in vigore
 1
-Il Governo stabilisce la data dell'entrata in vigore 1) della presente legge. Esso può
+Il Governo stabilisce la data dell'entrata in vigore 2) della presente legge. Esso può
 porre in vigore retroattivamente l'articolo 17 capoverso 2, al più presto con effetto al
 1° gennaio 2014.
-1)
+
+2)
 
 8
 
@@ -425,18 +386,103 @@ Posta in vigore il 1° gennaio 2016 con DG del 18 novembre 2014 ad eccezione del
 Tabella modifiche - Secondo decisione
 Decisione
 05.12.2013
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
 
 Entrata in vigore
 01.01.2016
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Elemento
 atto normativo
+Art. 1 cpv. 2, b)
+Art. 1 cpv. 2, c)
+Art. 4 cpv. 2, a)
+Art. 4 cpv. 2, b)
+Art. 4 cpv. 2, c)
+Art. 4 cpv. 2, d)
+Art. 4 cpv. 2, e)
+Art. 7 cpv. 5
+Art. 8 cpv. 7
+Art. 12 cpv. 3
+Art. 13 cpv. 1
+Art. 15a
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
 
 Cambiamento
 prima versione
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+introduzione
+modifica
+modifica
+introduzione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
 
 Rimando AGS
 2014-031
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
 
 9
 
@@ -445,20 +491,105 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 2, b)
+Art. 1 cpv. 2, c)
+Art. 4 cpv. 2, a)
+Art. 4 cpv. 2, b)
+Art. 4 cpv. 2, c)
+Art. 4 cpv. 2, d)
+Art. 4 cpv. 2, e)
+Art. 7 cpv. 5
+Art. 8 cpv. 7
+Art. 12 cpv. 3
+Art. 13 cpv. 1
+Art. 15a
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
 
 10
 
 Decisione
 05.12.2013
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
 
 Entrata in vigore
 01.01.2016
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Cambiamento
 prima versione
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+introduzione
+modifica
+modifica
+introduzione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
 
 Rimando AGS
 2014-031
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
 
 730.200-A1
 
