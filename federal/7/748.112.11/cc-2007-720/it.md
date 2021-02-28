@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/720"
 title: "Ordinanza del 28 settembre 2007 sugli emolumenti dell'Ufficio federale dell'aviazione civile (OEm-UFAC)"
 short: "OEm-UFAC"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2007-720-20190101-it-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2007-720-20210301-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti dell’Ufficio federale dell’aviazione civile
 
 (OEm-UFAC)
 
-del 28 settembre 2007 (Stato 1° gennaio 2019)
+del 28 settembre 2007 (Stato 1° marzo 2021) (Stato 1° marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -124,7 +124,7 @@ Sono considerati esborsi i costi di cui all’articolo 6 OgeEm[^8]:
 
 # Sezione 2: Apparecchi aeronautici
 
-###### Art. 14 Certificati di omologazione
+###### Art. 14[^11] Certificati di omologazione
 
 <sup>1</sup>
 
@@ -132,20 +132,21 @@ L’AESA riscuote direttamente:
 
 - a. gli emolumenti per gli esami di omologazione in vista del rilascio di certificati di omologazione, certificati di omologazione ristretti o certificati di omologazione supplementari;
 - b. gli emolumenti per l’approvazione di modifiche e riparazioni;
-- c. gli emolumenti annuali per i titolari di certificati di omologazione o di certificati di omologazione ristretti.[^11]
+- c. gli emolumenti annuali per i titolari di certificati di omologazione o di certificati di omologazione ristretti.
 
-<sup>2</sup> Per i certificati di omologazione, per altri certificati e per esami degli aeromobili che non rientrano nelle competenze dell’AESA, gli emolumenti sono riscossi dall’UFAC e calcolati secondo il tempo impiegato. È applicato il quadro tariffario seguente:[^12]
+<sup>2</sup> Per i certificati di omologazione, per altri certificati e per esami degli aeromobili che non rientrano nelle competenze dell’AESA, gli emolumenti sono riscossi dall’UFAC e calcolati secondo il tempo impiegato. È applicato il quadro tariffario seguente:
 
-|  | Emolumento minimo <br>Fr. | Emolumento massimo<br>Fr. |
+|  | Emolumento minimo<br>Fr. | Emolumento massimo<br>Fr. |
 |---|---|---|
-| a. per i certificati di omologazione di aeromobili a motore costruiti da dilettanti | 2 000.– | 10 000.– |
-| b. per i certificati di omologazione di alianti (con o senza motore) e di aerostati costruiti da dilettanti | 1 000.– | 5 000.– |
-| c. per i certificati di omologazione di altri tipi di aeromobili | 10 000.– | 700 000.– |
-| d. per i certificati di omologazione di motori ed eliche | 1 000.– | 150 000.– |
-| e.[^13] per i certificati di omologazione completivi e le grandi riparazioni di aeromobili, motori ed eliche, nonché per i certificati di parti e pertinenze di aeromobili | 200.– | 50 000.– |
-| f. per l’ammissione di modifiche e riparazioni di minore entità | 200.– | 20 000.– |
+| a. per i certificati di omologazione di aeromobili costruiti da dilettanti | 500.– | 150 000.– |
+| b. per i certificati di omologazione di altri tipi di aeromobili | 1 000.– | 700 000.– |
+| c. per i certificati di omologazione di motori ed eliche | 1 000.– | 150 000.– |
+| d. per le modifiche di maggiore entità come un certificato di tipo esteso o ammissioni del tipo completive, le grandi riparazioni di aeromobili, motori ed eliche nonché per i certificati di parti o pertinenze destinati al mantenimento dell’aeronavigabilità | 200.– | 50 000.– |
+| e. per l’ammissione di modifiche e riparazioni di minore entità | 200.– | 20 000.– |
+| f. per il mantenimento annuale dell’aeronavigabilità di un tipo | 200.– | 100 000.– |
+| g. per l’approvazione delle condizioni di volo legate a un’autorizzazione di volo | 200.– | 180 000.– |
 
-<sup>3</sup> Per l’esame di altri apparecchi aeronautici o simulatori, l’emolumento è calcolato secondo il tempo impiegato da 1000 a 150 000 franchi al massimo.
+<sup>3</sup> Per l’esame di altri apparecchi aeronautici, l’emolumento è calcolato secondo il tempo impiegato da 1000 a 150 000 franchi al massimo.
 
 ###### Art. 15 Esami di aeronavigabilità
 
@@ -153,9 +154,9 @@ L’AESA riscuote direttamente:
 
 |  | Emolumento minimo <br>Fr. | Emolumento massimo<br>Fr. |
 |---|---|---|
-| a.[^14] per gli aeroplani con un peso al decollo inferiore o pari a 5700 kg e per gli elicotteri monomotore | 360.– | 8 000.– |
-| b.[^15] per gli aeroplani con un peso al decollo superiore a 5700 kg e per gli elicotteri plurimotore | 1000.– | 30 000.– |
-| c.[^16] per gli alianti e gli aerostati | 200.– | 2 000.– |
+| a.[^12] per gli aeroplani con un peso al decollo inferiore o pari a 5700 kg e per gli elicotteri monomotore | 360.– | 8 000.– |
+| b.[^13] per gli aeroplani con un peso al decollo superiore a 5700 kg e per gli elicotteri plurimotore | 1000.– | 30 000.– |
+| c.[^14] per gli alianti e gli aerostati | 200.– | 2 000.– |
 | d. per gli altri aeromobili, i motori non montati, le eliche e gli altri oggetti di equipaggiamento | 300.– | 2 000.– |
 
 <sup>2</sup> Per gli esami che richiedono un onere straordinario, in particolare a causa di sistemi complessi (avionica) dell’aeromobile, possono essere riscossi supplementi fino al 20 per cento dell’emolumento massimo.
@@ -172,9 +173,9 @@ L’AESA riscuote direttamente:
 | b. per l’iscrizione: |  |
 | 1. di un aliante, di un motoveleggiatore o di un aerostato | 300.– |
 | 2. di un aeromobile con un peso al decollo inferiore o pari a 5700 kg o di un elicottero monomotore | 400.– |
-| 3. di un aeromobile con un peso al decollo superiore a 5700 kg o di un elicottero plurimotore | 600.– |
+| 3.[^15] di un aeromobile con un peso al decollo superiore a 5700 kg o di un elicottero plurimotore | 800.– |
 | c. per il rilascio e il rinnovo di un certificato di revisione dell’aeronavigabilità o di un attestato d’esame | 110.– |
-| d. per il rilascio di un’attestazione ufficiale della cancellazione dalla matricola o di non iscrizione | 110.– |
+| d.[^16] per il rilascio di un’attestazione ufficiale della cancellazione dalla matricola o di non iscrizione | 60.– |
 | e. per il rilascio di un certificato di navigabilità, di un certificato di navigabilità ristretto o di un’autorizzazione di volo | 60.– |
 
 <sup>2</sup> Per la cancellazione e l’iscrizione di un cambiamento di proprietario o d’esercente, è riscossa la metà dell’emolumento fissato nel capoverso 1 lettera b.
@@ -187,7 +188,7 @@ L’AESA riscuote direttamente:
 
 <sup>6</sup> Per l’esame e l’approvazione di un programma di manutenzione, un emolumento è calcolato secondo il tempo impiegato nei limiti di un quadro tariffario da 90 a 7000 franchi.[^18]
 
-<sup>7</sup> Per gli interventi di vigilanza corrente di un aeromobile iscritto nella matricola degli aeromobili è riscosso un emolumento annuo all’inizio dell’anno civile come segue:
+<sup>7</sup> Per gli interventi di vigilanza corrente di un aeromobile iscritto nella matricola degli aeromobili è riscosso un emolumento annuo alla fine dell’anno civile come segue:[^19]
 
 |  | Fr. |
 |---|---|
@@ -195,11 +196,11 @@ L’AESA riscuote direttamente:
 | b. per gli altri aeromobili con un peso al decollo inferiore o pari a 5700 kg o per un elicottero monomotore | 300.– |
 | c. per gli altri aeromobili con un peso al decollo superiore a 5700 kg o di un elicottero plurimotore | 600.– |
 
-<sup>8</sup> In caso di deposito dei documenti di bordo per un intero anno civile e della cancellazione di un aeromobile entro il primo semestre dell’anno civile, è riscossa la metà dell’emolumento fissato nel capoverso 7. [^19]
+<sup>8</sup> Se i documenti di bordo sono depositati ininterrottamente durante almeno sei mesi di un anno civile o un aeromobile è cancellato entro i primi sei mesi di un anno civile, è riscossa la metà dell’emolumento fissato nel capoverso 7.[^20]
 
-<sup>9</sup> In caso di iscrizione di un aeromobile entro il primo semestre dell’anno civile è riscossa la metà dell’emolumento fissato al capoverso 7. In caso di iscrizione dopo il primo semestre dell’anno civile non è riscosso alcun emolumento.[^20]
+<sup>9</sup> In caso di iscrizione di un aeromobile entro il primo semestre dell’anno civile è riscossa la metà dell’emolumento fissato al capoverso 7. In caso di iscrizione dopo il primo semestre dell’anno civile non è riscosso alcun emolumento.[^21]
 
-###### Art. 17[^21] Imprese di progettazione e prova di capacità di progettazione
+###### Art. 17[^22] Imprese di progettazione e prova di capacità di progettazione
 
 <sup>1</sup> Per l’approvazione di un’impresa di progettazione e per la vigilanza nonché per la certificazione della capacità di progettazione mediante procedure alternative, gli emolumenti sono direttamente riscossi dall’AESA.
 
@@ -207,14 +208,14 @@ L’AESA riscuote direttamente:
 
 ###### Art. 18 Imprese di produzione di aeromobili
 
-<sup>1</sup> Per l’approvazione di un’impresa di produzione gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:[^22]
+<sup>1</sup> Per l’approvazione di un’impresa di produzione gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:[^23]
 
 |  | Emolumento minimo<br>Fr. | Emolumento massimo<br>Fr. |
 |---|---|---|
 | a. per il rilascio | 2000.– | 150 000.– |
-| b.[^23] per l’estensione o la modifica | 200.– | 150 000.– |
-| c.[^24] per la vigilanza corrente (per prestazione) | 200.– | 50 000.– |
-| d.[^25] per le ispezioni straordinarie | 200.– | 50 000.– |
+| b.[^24] per l’estensione o la modifica | 200.– | 150 000.– |
+| c.[^25] per la vigilanza corrente (per prestazione) | 200.– | 50 000.– |
+| d.[^26] per le ispezioni straordinarie | 200.– | 50 000.– |
 
 <sup>2</sup> Il trattamento della domanda per l’approvazione del manuale dell’impresa e l’esame dell’impresa sono compresi nell’emolumento.
 
@@ -227,16 +228,16 @@ Un emolumento calcolato secondo il tempo impiegato senza quadro tariffario è ri
 
 ###### Art. 19 Imprese di manutenzione
 
-<sup>1</sup> Per l’approvazione di un’impresa di manutenzione gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:[^26]
+<sup>1</sup> Per l’approvazione di un’impresa di manutenzione gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:[^27]
 
 |  | Emolumento minimo<br>Fr. | Emolumento massimo<br>Fr. |
 |---|---|---|
 | a. per il rilascio | 2000.– | 150 000.– |
-| b.[^27] per l’estensione o la modifica | 200.– | 150 000.– |
-| c.[^28] per la vigilanza corrente (per prestazione) | 200.– | 50 000.– |
-| d.[^29] per le ispezioni straordinarie | 200.– | 50 000.– |
+| b.[^28] per l’estensione o la modifica | 200.– | 150 000.– |
+| c.[^29] per la vigilanza corrente (per prestazione) | 200.– | 50 000.– |
+| d.[^30] per le ispezioni straordinarie | 200.– | 50 000.– |
 
-<sup>2</sup> Il trattamento della domanda per l’approvazione del manuale dell’impresa, l’esame dell’impresa e gli oneri aggiuntivi per la sorveglianza dei certificati emessi da Stati terzi sono compresi nell’emolumento.[^30]
+<sup>2</sup> Il trattamento della domanda per l’approvazione del manuale dell’impresa, l’esame dell’impresa e gli oneri aggiuntivi per la sorveglianza dei certificati emessi da Stati terzi sono compresi nell’emolumento.[^31]
 
 <sup>3</sup>
 
@@ -247,25 +248,25 @@ Un emolumento calcolato secondo il tempo impiegato senza quadro tariffario è ri
 
 ###### Art. 20 Impresa addetta alla gestione del mantenimento dell’aeronavigabilità
 
-<sup>1</sup> Il trattamento della domanda per l’approvazione del manuale dell’impresa, l’esame dell’impresa e gli oneri aggiuntivi per la sorveglianza dei certificati emessi da Stati terzi sono compresi nell’emolumento.[^31]
+<sup>1</sup> Il trattamento della domanda per l’approvazione del manuale dell’impresa, l’esame dell’impresa e gli oneri aggiuntivi per la sorveglianza dei certificati emessi da Stati terzi sono compresi nell’emolumento.[^32]
 
 |  | Emolumento minimo<br>Fr. | Emolumento massimo<br>Fr. |
 |---|---|---|
 | a. per il rilascio | 2000.– | 50 000.– |
-| b.[^32] per l’estensione o la modifica | 200.– | 50 000.– |
-| c.[^33] per la vigilanza corrente (per prestazione) | 200.– | 20 000.– |
-| d.[^34] per le ispezioni straordinarie | 200.– | 20 000.– |
+| b.[^33] per l’estensione o la modifica | 200.– | 50 000.– |
+| c.[^34] per la vigilanza corrente (per prestazione) | 200.– | 20 000.– |
+| d.[^35] per le ispezioni straordinarie | 200.– | 20 000.– |
 
 <sup>2</sup> Il trattamento della domanda per l’approvazione del manuale per la gestione del mantenimento dell’aeronavigabilità e l’esame dell’impresa sono compresi nell’emolumento.
 
 - [tab] <sup>3</sup> Per le approvazioni speciali e le autorizzazioni eccezionali, un emolumento è calcolato secondo il tempo impiegato senza quadro tariffario.
 
-<sup>4</sup> Per l’approvazione di un’impresa addetta alla gestione del mantenimento dell’aeronavigabilità, per il rilascio di certificati sull’esame dell’aeronavigabilità, gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:[^35]
+<sup>4</sup> Per l’approvazione di un’impresa addetta alla gestione del mantenimento dell’aeronavigabilità, per il rilascio di certificati sull’esame dell’aeronavigabilità, gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:[^36]
 
 |  | Emolumento minimo<br>Fr. | Emolumento massimo<br>Fr. |
 |---|---|---|
 | a. per il rilascio | 1000.– | 30 000.– |
-| b.[^36] per l’estensione | 200.– | 30 000.– |
+| b.[^37] per l’estensione | 200.– | 30 000.– |
 
 # Sezione 3: Registro aeronautico
 
@@ -274,6 +275,28 @@ Un emolumento calcolato secondo il tempo impiegato senza quadro tariffario è ri
 <sup>1</sup> L’emolumento per l’iscrizione di un aeromobile nel registro aeronautico dipende dalla massa massima ammissibile al decollo. L’emolumento è di 9 franchi per 100 kg.
 
 <sup>2</sup> Si applica un quadro tariffario da 195 a 10 320 franchi.
+
+###### Art. 21a[^38] Organismo incaricato di compiti combinati di aeronavigabilità
+
+<sup>1</sup> Per l’approvazione di un organismo incaricato di compiti combinati di aeronavigabilità gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:
+
+|  | Emolumento minimo<br>Fr. | Emolumento massimo<br>Fr. |
+|---|---|---|
+| a. per il rilascio | 2 000.– | 50 000.– |
+| b. per l’estensione o la modifica | 200.– | 50 000.– |
+| c. per la vigilanza corrente (per prestazione) | 200.– | 20 000.– |
+| d. per le ispezioni straordinarie | 200.– | 20 000.– |
+
+<sup>2</sup> Il trattamento della domanda per l’approvazione del manuale dell’organismo incaricato di compiti combinati di aeronavigabilità e l’esame dell’impresa sono compresi nell’emolumento.
+
+<sup>3</sup> Per le approvazioni speciali e le autorizzazioni eccezionali, un emolumento è calcolato secondo il tempo impiegato senza quadro tariffario.
+
+<sup>4</sup> Per l’approvazione di un organismo incaricato di compiti combinati di aeronavigabilità, per il rilascio di certificati sull’esame dell’aeronavigabilità, gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario:
+
+|  | Emolumento minimo<br>Fr. | Emolumento massimo<br>Fr. |
+|---|---|---|
+| a. per il rilascio | 1 000.– | 30 000.– |
+| b. per l’estensione | 200.– | 30 000.– |
 
 ###### Art. 22 Trasferimento di proprietà
 
@@ -307,59 +330,50 @@ Per ogni altra iscrizione nel registro aeronautico un emolumento è riscosso sec
 
 # Sezione 4: Personale aeronautico, personale di certificazione e personale della sicurezza aerea
 
-###### Art. 29[^37] Esami del personale aeronavigante
+###### Art. 29[^39] Esami del personale aeronavigante
 
-Per gli esami e la ripetizione di esami del personale aeronavigante, svolti in presenza di ispettori dell’UFAC per il conseguimento e il mantenimento di qualifiche specifiche molto elevate oppure per le attività di vigilanza, nonché per i corsi tenuti dall’UFAC, sono riscossi gli emolumenti seguenti:
+<sup>1</sup> Per gli esami e la ripetizione di esami del personale aeronavigante, svolti in presenza di ispettori dell’UFAC per il conseguimento e il mantenimento di qualifiche specifiche molto elevate oppure per le attività di vigilanza, nonché per i corsi tenuti dall’UFAC, sono riscossi gli emolumenti seguenti:
 
 |  | Fr. |
 |---|---|
-| a. radiotelefonista di volo |  |
-| 1. licenza autonoma (VFR) |  |
-| – esame teorico | 100.– |
-| – esame pratico | 100.– |
-| 2. estensione della licenza di pilota (VFR/IFR) |  |
-| – esame teorico | 75.– |
-| – esame pratico | 100.– |
-| 3. valutazione delle competenze linguistiche (Language Proficiency Check) |  |
+| a. esame di radiotelefonia |  |
+| 1. esame pratico al suolo VFR/IFR | 100.– |
+| 2. valutazione delle competenze linguistiche (Language Proficiency Check) |  |
 | – per il livello 4, valutazione iniziale, proroga e rinnovo in un centro specializzato | 150.– |
 | – per il livello 4, proroga e rinnovo, con volo | 75.– |
 | – per il livello 5/6, valutazione iniziale, proroga e rinnovo in un centro specializzato | 250.– |
 | – per il livello 6, valutazione delle competenze orali per i madrelingua | 200.– |
 | b. pilota di aeromobili leggeri LAPL(A) e LAPL(H) |  |
-| 1. esame teorico completo | 200.– |
-| 2. esame teorico parziale (per esame parziale) | 100.– |
-| 3. esame di volo (Skill Test e Proficiency Check) su aeroplano monomotore SE, su aeroplano Ecolight o su motoveleggiatore TMG | 250.– |
-| c. pilota privato PPL(A), PPL(H) |  |
-| 1. esame teorico completo | 200.– |
-| 2. esame teorico parziale (per esame parziale) | 100.– |
-| 3. esame di volo (Skill Test) su aeroplano o elicottero monomotore SE, su aeroplano Ecolight o su motoveleggiatore TMG | 350.– |
-| 4. esame di volo (Skill Test) su aeroplano o elicottero plurimotore ME | 400.– |
+| 1. esame teorico, per materia | 20.– |
+| 2. esame di volo (Skill Test e Proficiency Check) su aeroplano monomotore SE, su aeroplano Ecolight o su motoveleggiatore TMG | 250.– |
+| c. pilota privato PPL(A) e PPL(H), pilota di alianti (SFCL) e pilota di aerostati (BFCL) |  |
+| 1. esame teorico, per materia | 20.– |
+| 2. esame di volo (Skill Test) su aeroplano o elicottero monomotore SE, su aeroplano Ecolight o su motoveleggiatore TMG | 350.– |
+| 3. esame di volo (Skill Test) su aeroplano o elicottero plurimotore ME | 400.– |
+| 4. esame di volo (Skill Test e Proficiency Check) per l’acquisizione e il mantenimento di una licenza di pilota di alianti | 250.– |
+| 5. esame di volo (Skill Test e Proficiency Check) per l’acquisizione e il mantenimento di una licenza di pilota di aerostato e per l’estensione della licenza a un’altra categoria di aerostati | 450.– |
 | d. pilota professionale, CPL(A) e CPL(H) |  |
-| 1. esame teorico completo | 400.– |
-| 2. esame teorico parziale (per esame parziale) | 200.– |
-| 3. esame di volo (Skill Test) su aeroplano monomotore | 400.– |
-| 4. esame di volo (Skill Test) su aeroplano plurimotore | 450.– |
+| 1. esame teorico, per materia | 30.– |
+| 2. esame di volo (Skill Test) su aeroplano monomotore | 400.– |
+| 3. esame di volo (Skill Test) su aeroplano plurimotore | 450.– |
 | e. Multi-Crew Pilot Licence MPL, esame di volo | 1250.– |
 | f. pilota di linea ATPL(A) e ATPL(H) |  |
-| 1. esame teorico completo | 800.– |
-| 2. esame teorico parziale (per esame parziale) | 400.– |
-| 3. esame di volo | 800.– |
-| g. abilitazione per tipo e classe (Proficiency Check e Skill Test) |  |
-| 1. esame per tipo e classe (Proficiency Check) su aeroplano o elicottero monomotore SE, su aeroplano Ecolight o su motoveleggiatore TMG | 150.– |
-| 2. esame per tipo e classe (Skill Test) su aeroplano o elicottero monomotore SE, su aeroplano Ecolight o su motoveleggiatore TMG | 200.– |
-| 3. esame per tipo e classe (Proficiency Check e Skill Test) su aeroplano o elicottero plurimotore ME certificato monopilota | 400.– |
-| 4. esame di volo su aeroplano o elicottero certificato pluripilota | 800.– |
-| 5. volo con esaminatore, per volo | 350.– |
-| h. volo strumentale (aeroplano ed elicottero) |  |
-| 1. esame teorico iniziale completo | 400.– |
-| 2. esame teorico iniziale parziale (per esame parziale) | 200.– |
-| 3. esame di volo iniziale (IR Skill Test) | 700.– |
-| 4. volo di controllo periodico per abilitazioni per tipo e classe con rinnovo della licenza di volo strumentale (IR Proficiency Check) |  |
-| – su aeroplano o elicottero monomotore certificato monopilota | <br>300.– |
-| – su aeroplano o elicottero plurimotore certificato monopilota | <br>350.– |
-| – su aeroplano o elicottero certificato pluripilota | <br>700.– |
-| 5. esame su simulatore o su adeguati dispositivi di addestramento, sotto la vigilanza di un perito dell’UFAC | <br>350.– |
-| i. esami per l’estensione della licenza di pilota d’aeroplano e di elicottero |  |
+| 1. esame teorico, per materia | 55.– |
+| 2. esame di volo | 800.– |
+| g. volo strumentale (aeroplano ed elicottero) |  |
+| 1. esame teorico, per materia | 55.– |
+| 2. esame di volo (IR Skill Test) su aeroplano o elicottero monomotore | 500.– |
+| 3. esame di volo (IR Skill Test) su aeroplano o elicottero plurimotore | 700.– |
+| h. abilitazione per tipo e classe (Proficiency Check e Skill Test) e proroga e rinnovo delle qualifiche del volo strumentale (Proficiency Check) |  |
+| 1. esame per tipo e classe (Skill Test e Proficiency Check) su aeroplano o elicottero monomotore SE, su aeroplano Ecolight o su motoveleggiatore TMG in volo a vista (VFR) | 250.– |
+| 2. esame per tipo e classe (Skill Test e Proficiency Check) su aeroplano o elicottero monomotore SE, su aeroplano Ecolight o su motoveleggiatore TMG con abilitazione di volo strumentale (VFR e IFR) | 350.– |
+| 3. proroga o rinnovo dell’abilitazione di volo strumentale (Proficiency Check) su aeroplano o elicottero monomotore (soltanto IFR) | 250.– |
+| 4. esame per tipo e classe (Skill Test e Proficiency Check) su aeroplano o elicottero plurimotore certificato monopilota in volo a vista (VFR) | 400.– |
+| 5. esame per tipo e classe (Skill Test e Proficiency Check) su aeroplano o elicottero plurimotore certificato monopilota con abilitazione di volo strumentale (VFR e IFR) | 500.– |
+| 6. proroga o rinnovo dell’abilitazione di volo strumentale (Proficiency Check) su aeroplano o elicottero plurimotore certificato monopilota (soltanto IFR) | 400.– |
+| 7. esame di volo (Skill Test e Proficiency Check) su aeroplano o elicottero certificato pluripilota | 800.– |
+| 8. volo con esaminatore, per volo | 350.– |
+| i. esami per l’estensione della licenza di pilota d’aeroplano, di elicottero, di aliante e di aerostato |  |
 | 1. agli atterraggi in montagna (aeroplano ed elicottero, Skill Test o Proficiency Check) | 500.– |
 | 2. ai decolli con nebbia bassa o nebbia alta (elicottero) | 350.– |
 | 3. alla qualifica d’istruttore, salvo altrimenti specificato qui di seguito |  |
@@ -367,50 +381,52 @@ Per gli esami e la ripetizione di esami del personale aeronavigante, svolti in p
 | – rinnovo o proroga (AoC) | 300.– |
 | 4. alla qualifica d’istruttore IRI(A) e IRI(H) |  |
 | – esame iniziale (AoC) | 500.– |
-| – rinnovo o proroga (AoC) | 250.– |
-| 5. alla qualifica d’istruttore TRI(A), TRI(H), SFI(A), SFI(H) |  |
+| – rinnovo o proroga (AoC) | 400.– |
+| 5. alla qualifica d’istruttore TRI(A), TRI(H), SFI(A) e SFI(H) |  |
 | – esame iniziale (AoC) | 600.– |
 | – rinnovo o proroga (AoC) | 500.– |
+| 6. alla qualifica di volo nelle nubi a bordo di un aliante |  |
+| – esame di volo (Proficiency Check) | 150.– |
+| 7. ai voli commerciali |  |
+| – esame di volo (Proficiency Check) | 450.– |
 | j. corso d’istruttore di volo agli atterraggi in montagna (elicottero) |  |
 | 1. esame di ammissione | 400.– |
-| 2. corso di base | 2000.– |
-| k. licenza di volovelista SPL e LAPL(S) |  |
-| 1. licenza di volovelista |  |
-| – esame teorico completo | 200.– |
-| – esame teorico parziale (per esame parziale) | 100.– |
-| – esame di volo (Skill Test e Proficiency Check) | 250.– |
-| 2. estensione al volo strumentale (volo nelle nubi) |  |
-| – esame di volo | 150.– |
-| 3. estensione ai voli commerciali, esame di volo (Proficiency Check) | 250.– |
-| 4. estensione alla qualifica d’istruttore di volo a vela |  |
-| – esame iniziale (Initial Assessment of Competence (AoC) | 400.– |
-| – rinnovo o proroga (AoC) | 300.– |
-| l. licenze di pilota di aerostato BPL e LAPL(B) |  |
-| 1. licenze di pilota di aerostato |  |
-| – esame teorico completo | 200.– |
-| – esame teorico parziale (per esame parziale) | 100.– |
-| – esame di volo (Skill Test e Proficiency Check) | 450.– |
-| 2. estensione ai voli commerciali, esame di volo (Proficiency Check) | 450.– |
-| 3. estensione alla qualifica d’istruttore di pilota di aerostato |  |
-| – esame iniziale (Initial Assessment of Competence (AoC) | 400.– |
-| – rinnovo o proroga (AoC) | 300.– |
-| m. licenza di pilota di aliante da pendio (cat. deltaplano e parapendio) |  |
+| 2. esame di base | 2000.– |
+| k. licenza di pilota di aliante da pendio (cat. deltaplano e parapendio) |  |
 | 1. esame teorico | 125.– |
 | 2. esame di volo | 125.– |
 
-###### Art. 29a[^38] Abilitazione per perito esaminatore
+<sup>2</sup> Gli emolumenti per gli esami teorici possono essere versati in anticipo.
 
-<sup>1</sup> Per il trattamento di una domanda per il rilascio di un’abilitazione per perito esaminatore o per la sua procedura di ritiro, viene calcolato un emolumento secondo il tempo impiegato nei limiti di un quadro tariffario da 100 a 5000 franchi.
+###### Art. 29a[^40] Abilitazione per perito esaminatore e per esaminatore delle competenze linguistiche
 
-<sup>2</sup> Per l’istruzione e la vigilanza corrente di un perito esaminatore viene calcolato un emolumento annuale per ogni perito, secondo il tempo impiegato nei limiti di un quadro tariffario da 100 a 40 000 franchi.
+<sup>1</sup> Per il trattamento di una domanda per il rilascio di un’abilitazione per perito esaminatore e per esaminatore delle competenze linguistiche è riscosso un emolumento di 100 franchi.
 
-###### Art. 29b[^39] Organismi aziendali di valutazione
+<sup>2</sup> Per l’istruzione e la vigilanza corrente di un perito esaminatore sono riscossi gli emolumenti seguenti:
+
+|  | Fr. |
+|---|---|
+| a. formazione pratica e valutazione delle competenze di un perito esaminatore (Examiner AoC) (per prestazione) |  |
+| 1. aeroplani certificati monopilota | 400.– |
+| 2. aeroplani certificati pluripilota | 500.– |
+| 3. elicotteri | 400.– |
+| 4. aerostati | 200.– |
+| 5. alianti | 200.– |
+| b. corsi per periti esaminatori (per giorno) |  |
+| 1. aeroplani certificati monopilota | 300.– |
+| 2. aeroplani certificati pluripilota | 500.– |
+| 3. elicotteri | 300.– |
+| 4. aerostati | 100.– |
+| 5. alianti | 100.– |
+| 6. competenze linguistiche | 100.– |
+
+###### Art. 29b[^41] Organismi aziendali di valutazione
 
 <sup>1</sup> Per gli esami svolti all’interno di organismi aziendali di valutazione approvati dall’UFAC (Company-Examiner), l’UFAC riscuote ogni anno dall’azienda un emolumento per la vigilanza sugli organismi di valutazione, calcolato secondo il tempo impiegato nei limiti di un quadro tariffario da 200 a 40 000 franchi.
 
 <sup>2</sup> Gli emolumenti d’esame di cui all’articolo 29 non sono riscossi qualora l’azienda si assuma le spese di indennizzo ai periti.
 
-###### Art. 29c[^40] Esaminatori aeromedici e centri aeromedici
+###### Art. 29c[^42] Esaminatori aeromedici e centri aeromedici
 
 <sup>1</sup> Per la nomina e l’istituzione di un esaminatore aeromedico (Aero Medical Examiner, AME) è riscosso un emolumento pari a 5000 franchi.
 
@@ -418,11 +434,11 @@ Per gli esami e la ripetizione di esami del personale aeronavigante, svolti in p
 
 <sup>3</sup> L’UFAC può condonare integralmente o in parte gli emolumenti di cui ai capoversi 1 e 2, nella misura in cui la nomina e l’istituzione di un AME o la certificazione e l’esercizio di un AeMC siano nell’interesse dell’UFAC o non costituiscano un onere eccessivo per l’UFAC.
 
-###### Art. 29d[^41] Limitazione, sospensione o ritiro
+###### Art. 29d[^43] Limitazione, sospensione o ritiro
 
 Per la limitazione, la sospensione o il ritiro di abilitazioni aeromediche, l’emolumento è calcolato secondo il tempo impiegato, senza quadro tariffario.
 
-###### Art. 29e[^42] Trasmissione di dossier aeromedici da o per l’estero
+###### Art. 29e[^44] Trasmissione di dossier aeromedici da o per l’estero
 
 Per la trasmissione della documentazione del titolare di una certificazione aeromedica da un’autorità straniera all’UFAC o dall’UFAC a un’autorità straniera, è riscosso un emolumento presso il titolare di tale certificazione secondo il tempo impiegato, senza quadro tariffario.
 
@@ -436,21 +452,18 @@ Per la trasmissione della documentazione del titolare di una certificazione aero
 | 1. di una licenza professionale | 125.– |
 | 2. di una licenza non professionale | 100.– |
 | 3. di una licenza di radiotelefonista di volo autonomo | 100.– |
-| b. per il trattamento di una domanda di rinnovo, di proroga o di estensione |  |
-| 1. di una licenza professionale | 80.– |
-| 2. di una licenza non professionale | 50.– |
-| 3. di un’abilitazione per tipo e classe in una licenza professionale | 80.– |
-| 4. di un’abilitazione per tipo e classe in una licenza non professionale | 50.– |
-| c. per il rilascio di un duplicato | 50.– |
+| b.[^45] per il trattamento di una domanda di primo rilascio, rinnovo o proroga di un’abilitazione per tipo e classe o di estensione |  |
+| 1. di una licenza professionale | 75.– |
+| 2. di una licenza non professionale | 45.– |
+| c.[^46] per il rilascio di un duplicato o l’emissione di un nuovo documento in seguito alla modifica dei dati personali | 45.– |
 | d. per il rilascio di un’autorizzazione speciale | 600.– |
-| [tab] |  |
-| e.[^43] per la conversione, la trasmissione, il riconoscimento o la convalida di una licenza straniera |  |
+| e.[^47] per la conversione, la trasmissione, il riconoscimento o la convalida di una licenza straniera |  |
 | 1. di piloti non professionisti | 230.– |
 | 2. di piloti professionisti | 600.– |
-| f. [^44] per la conversione di un’abilitazione di volo strumentale in rotta (EIR) o di un corso modulare IR(A) basato sulla competenza, rilasciato da Stati non membri dell’AESA | 140.– |
+| f.[^48] per la conversione in un’abilitazione AESA di un’abilitazione di volo strumentale in rotta (EIR), di un’abilitazione di volo strumentale di base (BIR) o di un corso modulare IR(A) basato sulle competenze (CB IR) rilasciati da Stati non membri dell’AESA | 140.– |
 | g. per il controllo del libretto di volo | 25.– |
 
-<sup>2</sup> Per il trattamento di una domanda per il rilascio o il rinnovo di un riconoscimento di licenze estere di pilota per l’esercizio di un aeromobile immatricolato in Svizzera («Certificate of Validation») è riscosso un emolumento di 230 franchi. [^45]
+<sup>2</sup> Per il trattamento di una domanda per il rilascio o il rinnovo di un riconoscimento di licenze estere di pilota per l’esercizio di un aeromobile immatricolato in Svizzera («Certificate of Validation») è riscosso un emolumento di 230 franchi. [^49]
 
 <sup>3</sup> Per ogni atto di gestione del dossier, un emolumento può essere riscosso secondo il tempo impiegato. L’importo massimo ammonta a 120 franchi.
 
@@ -469,7 +482,7 @@ Per la trasmissione della documentazione del titolare di una certificazione aero
 
 ###### Art. 32 Esami del personale di certificazione
 
-Per gli esami e gli esami estesi del personale di certificazione, gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:[^46]
+Per gli esami e gli esami estesi del personale di certificazione, gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:[^50]
 
 |  | Emolumento minimo<br>Fr. | Emolumento massimo<br>Fr. |
 |---|---|---|
@@ -478,7 +491,7 @@ Per gli esami e gli esami estesi del personale di certificazione, gli emolumenti
 
 ###### Art. 33 Licenze del personale di certificazione
 
-<sup>1</sup> Per le licenze del personale di certificazione sono riscossi gli emolumenti seguenti:[^47]
+<sup>1</sup> Per le licenze del personale di certificazione sono riscossi gli emolumenti seguenti:[^51]
 
 |  | Fr. |
 |---|---|
@@ -486,13 +499,15 @@ Per gli esami e gli esami estesi del personale di certificazione, gli emolumenti
 | b. per il trattamento di una domanda di rinnovo o di estensione |  |
 | 1. rinnovo o estensione | 100.– |
 | 2. estensione a un tipo o una categoria di aeromobili supplementari | 50.– |
-| c.[^48] per il rilascio di una licenza, di un’autorizzazione speciale o di un duplicato | 50.– |
+| c.[^52] per il rilascio di una licenza, di un’autorizzazione speciale o di un duplicato | 50.– |
+| d.[^53] per il primo rilascio di un’autorizzazione a svolgere esami di aeronavigabilità a personale di certificazione indipendente | 1000.– |
+| e.[^54] per il rinnovo dell’autorizzazione a svolgere esami di aeronavigabilità a personale di certificazione indipendente | 700.– |
 
 <sup>2</sup> Per ogni atto di gestione del dossier un emolumento può essere riscosso secondo il tempo impiegato. L’importo massimo ammonta a 120 franchi.
 
-<sup>3</sup> Per l’approvazione di corsi per tipo di aeromobile svolti al di fuori di un organismo di formazione per il personale di certificazione, può essere riscosso un emolumento secondo il tempo impiegato, pari al massimo a 360 franchi.[^49]
+<sup>3</sup> Per l’approvazione di corsi per tipo di aeromobile svolti al di fuori di un organismo di formazione per il personale di certificazione, può essere riscosso un emolumento secondo il tempo impiegato, pari al massimo a 360 franchi.[^55]
 
-<sup>4</sup> Per il trattamento di una domanda di autorizzazione speciale che consenta di svolgere e di attestare lavori di manutenzione specifici, può essere riscosso un emolumento secondo il tempo impiegato, pari al massimo a 600 franchi.[^50]
+<sup>4</sup> Per il trattamento di una domanda di autorizzazione speciale che consenta di svolgere e di attestare lavori di manutenzione specifici, può essere riscosso un emolumento secondo il tempo impiegato, pari al massimo a 600 franchi.[^56]
 
 ###### Art. 34 Licenze del personale della sicurezza aerea
 
@@ -516,11 +531,21 @@ Per gli esami e gli esami estesi del personale di certificazione, gli emolumenti
 
 Per altri esami e licenze, gli emolumenti sono riscossi secondo il tempo impiegato nei limiti del quadro tariffario da 50 a 600 franchi.
 
+###### Art. 36a[^57] Operatori di aeromobili senza occupanti
+
+Per la registrazione e il certificato di attitudine degli operatori di aeromobili senza occupanti sono riscossi gli emolumenti seguenti:
+
+|  | Fr. |
+|---|---|
+| a. per la prima registrazione, compresi la formazione e l’esame | 30.– |
+| b. per la proroga, compresi la formazione e l’esame | 20.– |
+| c. per la registrazione senza formazione ed esame (aeromodellismo) | 10.– |
+
 # Sezione 5: Manifestazioni aeronautiche pubbliche e autorizzazioni di polizia aerea
 
 ###### Art. 37 Manifestazioni aeronautiche pubbliche
 
-<sup>1</sup> Per l’autorizzazione di una manifestazione aeronautica pubblica, deve essere versato un emolumento di base di 400 franchi.[^51]
+<sup>1</sup> Per l’autorizzazione di una manifestazione aeronautica pubblica, deve essere versato un emolumento di base di 400 franchi.[^58]
 
 <sup>2</sup> Per il trattamento di una domanda e per la sorveglianza della manifestazione, un emolumento è inoltre riscosso secondo il tempo impiegato. Si applica un importo massimo di 40 000 franchi.
 
@@ -530,81 +555,97 @@ Per altri esami e licenze, gli emolumenti sono riscossi secondo il tempo impiega
 
 |  | Fr. |
 |---|---|
-| a.[^52] autorizzazione per alianti da pendio, cervi volanti, paracaduti ascensionali, palloni frenati e aeromobili senza occupante (art. 14 e 18 cpv. 1 lett. b dell’O del 24 nov. 1994[^53] sulle categorie speciali di aeromobili), secondo il tempo impiegato | da 50.– a 5 000.– |
-| b. autorizzazione per l’aerotrasporto di materie ammesse condizionalmente (art. 14 cpv. 3 LNA) | 300.– |
-| c. autorizzazione al lancio di oggetti o di sostanze da un aeromobile (art. 13 cpv. 1 dell’O del 4 mag. 1981[^54] concernente le norme di circolazione per aeromobili; ONCA) | 300.– |
-| d. autorizzazione all’impiego o al lancio di corpi volanti (art. 23 cpv. 3 ONA[^55]) | 400.– |
-| e.[^56] autorizzazione di volo sotto le quote minime (art. 44 cpv. 2 lett. f ONCA) |  |
+| a. autorizzazione per alianti da pendio, cervi volanti, paracaduti ascensionali, palloni frenati e aeromobili senza occupante (art. 14 e 18 cpv. 1 lett. b dell’O del 24 novembre 1994[^59] sulle categorie speciali di aeromobili), secondo il tempo impiegato | da 50.– a 5 000.– |
+| b. autorizzazione per l’aerotrasporto di materie ammesse condizionalmente (art. 14 cpv. 3 LNA[^60]) | 300.– |
+| c. autorizzazione al lancio di oggetti o di sostanze da un aeromobile (art. 9 cpv. 1 dell’O del 20 maggio 2015[^61] concernente le norme di circolazione per aeromobili, ONCA) | 300.– |
+| d. autorizzazione all’impiego o al lancio di corpi volanti (art. 23 cpv. 3 ONA[^62]) | 400.– |
+| e. autorizzazione di volo sotto le quote minime (art. 28 cpv. 2 lett. f ONCA) | <br> |
 | 1. per voli commerciali | 400.– |
 | 2. per voli non commerciali | 250.– |
-| f.[^57] autorizzazione per atterraggi esterni |  |
-| 1. di aeroplani, eliplani, dirigibili, aeromobili a motore che non sono iscritti nella matricola svizzera degli aeromobili (art. 6 cpv. 1 dell’O del 14 mag. 2014[^58] sugli atterraggi esterni, OAEs) | 500.– |
+| f. autorizzazione per atterraggi esterni |  |
+| 1. di aeroplani, elicotteri, dirigibili, aeromobili a motore che non sono iscritti nella matricola svizzera degli aeromobili (art. 6 cpv. 1 dell’O del 14 maggio 2014[^63] sugli atterraggi esterni, OAEs) | 500.– |
 | 2. su distese d’acqua pubbliche (art. 6 cpv. 2 OAEs) | 500.– |
 | 3. a più di 2000 m di altitudine nell’ambito di voli d’istruzione per le persone al servizio di organizzazioni di salvataggio o di polizia (art. 36 OAEs) | 0.– |
-| g.[^59] autorizzazioni per atterraggi esterni a più di 1100 m di altitudine e al di fuori delle aree d’atterraggio in montagna nell’ambito di trasporti di persone a scopo turistico o sportivo (art. 26 OAEs) |  |
-| [tab]secondo il tempo impiegato nei limiti di un quadro tariffario: | da 100.– a 5 000.– |
-| h.[^60] autorizzazione |  |
-| 1. per grandi eventi d’importanza internazionale della durata di più giorni (art. 16 cpv. 3, 29 e 39 cpv. 4 OAEs) |  |
-| 2. per deroghe alle condizioni di cui all’articolo 8 capoverso 1 e alle restrizioni temporali e geografiche di cui agli articoli 25, 27 capoverso 1 lettere a e c, 32 e 34 OAEs (art. 10 cpv. 1 OAEs) |  |
-| 3. per atterraggi esterni a scopo di lavoro in zone protette di cui all’articolo 19 capoversi 1 e 2 OAEs (art. 28 cpv. 1 OAEs) |  |
-| [tab]secondo il tempo impiegato nei limiti di un quadro tariffario: | da 100.– a 50 000.– |
-| i. autorizzazione eccezionale per voli di collaudo ed altri casi speciali (art. 2b cpv. 2 ONA) | 300.– |
-| j. autorizzazione per l’uso dello spazio aereo svizzero da parte di aeromobili di categoria speciale immatricolati all’estero (art. 2 cpv. 1 lett. e LNA) | 150.– |
-| k.[^61] ... |  |
+| g. autorizzazioni per atterraggi esterni a più di 1100 m di altitudine e al di fuori delle aree d’atterraggio in montagna nell’ambito di trasporti di persone a scopo turistico o sportivo (art. 26 OAEs) | 180.– |
+| h. autorizzazione per grandi eventi d’importanza internazionale della durata di più giorni (art. 16 cpv. 3, 29 e 39 cpv. 4 OAEs) | 180.– |
+| i. autorizzazione per deroghe alle condizioni di cui all’articolo 8 capoverso 1 e alle restrizioni temporali e geografiche di cui agli articoli 25, 27 capoverso 1 lettere a e c, 32 e 34 OAEs (art. 10 cpv. 1 OAEs) | 180.– |
+| j. autorizzazione per atterraggi esterni a scopo di lavoro in zone protette di cui all’articolo 19 capoversi 1 e 2 OAEs (art. 28 cpv. 1 OAEs) | 180.– |
+| k. autorizzazione eccezionale per progetti di ricerca e di sviluppo (art. 2*b* cpv. 3 ONA) | 300.– |
+| l. autorizzazione per l’uso dello spazio aereo svizzero da parte di aeromobili di categoria speciale immatricolati all’estero (art. 2 cpv. 1 lett. e LNA) |  |
+| 1. durata dell’autorizzazione: al massimo una settimana per anno civile | da 100.- a 250.– |
+| 2. durata dell’autorizzazione: a partire da una settimana per anno civile | da 200.- a 500.– [^64] |
 
 <sup>2</sup> Per altre autorizzazioni di polizia aerea, gli emolumenti sono riscossi secondo il tempo impiegato nei limiti di un quadro tariffario da 50 a 600 franchi.
 
-# Sezione 6: Esercizio di aeromobili a motore complessi ed esercizio commerciale di aeromobili a motore non complessi[^62]
+# Sezione 6:[^65] Certificazione e sorveglianza di operazioni di trasporto aereo
 
-###### Art. 39[^63] Campo di applicazione
+###### Art. 39 Campo di applicazione
 
 Le disposizioni di questa sezione si applicano:
 
-- a. all’esercizio commerciale e non commerciale di aeromobili a motore complessi;
-- b. all’esercizio commerciale di aeromobili a motore non complessi.
+- a. al trasporto commerciale di persone e merci (CAT);
+- b. all’esercizio non commerciale di aeromobili a motore complessi (NCC);
+- c. all’esercizio non commerciale di aeromobili a motore non complessi (NCO);
+- d. alle operazioni specializzate (SPO).
 
-###### Art. 40[^64] Certificato di operatore aereo, manuale d’esercizio, manuale di volo e altri documenti e sistemi operativi
+###### Art. 40 Trasporto commerciale di persone e merci (CAT)
 
-<sup>1</sup> Per un certificato di operatore aereo (AOC), un manuale d’esercizio (OM), un manuale di volo (FOM) o altri documenti e sistemi operativi, gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:
+<sup>1</sup> Per un certificato di operatore aereo (AOC), un manuale d’esercizio (OM), un’autorizzazione di esercizio o altri documenti e sistemi operativi, gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:
 
-|  | Emolumento minimo<br>Fr. | Emolumento massimo<br>Fr. |
+|  | Emolumento minimo<br>Fr. | Emolumento massimo <br>Fr. |
 |---|---|---|
-| a. per il primo rilascio o la prima approvazione | 600.– | 250 000.– |
-| b. per l’approvazione di ogni modifica o rinnovo, limitazione o ritiro | 200.– | 250 000.– |
-| c. per la vigilanza corrente (per prestazione) | 100.– | 20 000.– |
+| a. per il rilascio | 500.– | 250 000.– |
+| b. per la modifica o il rinnovo, la limitazione o il ritiro | 100.– | 250 000.– |
 
-<sup>2</sup> Per approvazioni speciali, autorizzazioni supplementari ed eccezionali, nonché per ogni altra approvazione, esame o autorizzazione e qualsiasi loro modifica, limitazione o ritiro, è riscosso un emolumento secondo il tempo impiegato, senza quadro tariffario.
+<sup>2</sup> Per la vigilanza corrente e le ispezioni straordinarie è riscosso un emolumento secondo il tempo impiegato nel limite di un quadro tariffario da 100 a 20 000 franchi.
 
-###### Art. 41[^65]
+<sup>3</sup> Per approvazioni speciali, autorizzazioni supplementari ed eccezionali, nonché per ogni altra approvazione, esame o autorizzazione e qualsiasi loro modifica, limitazione o ritiro, è riscosso un emolumento secondo il tempo impiegato, senza quadro tariffario.
 
-###### Art. 42[^66] Autorizzazione di esercizio
+###### Art. 41 Concessione di rotte
 
-Per un’autorizzazione di esercizio concessa a un’impresa che effettua trasporti commerciali di persone o di merci su aeromobili, gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:
+Per il trattamento di una domanda per il rilascio, il rinnovo o la modifica di una concessione di rotte, è riscosso un emolumento secondo il tempo impiegato nei limiti di un quadro tariffario da 500 a 10 000 franchi.
 
-|  | Emolumento minimo<br>Fr. | Emolumento massimo<br>Fr. |
-|---|---|---|
-| a. per il primo rilascio o il ritiro | 500.– | 20 000.– |
-| b. per la modifica | 200.– | 10 000.– |
-| c. per la vigilanza corrente (per prestazione) | 100.– | 10 000.– |
-| d. per le ispezioni straordinarie | 100.– | 10 000.– |
+###### Art. 42 Esercizio non commerciale di aeromobili a motore complessi (NCC)
 
-###### Art. 43[^67]
+<sup>1</sup> Per una dichiarazione concernente l’esercizio non commerciale di aeromobili a motore complessi (NCC) sono riscossi gli emolumenti seguenti:
 
-###### Art. 44 Concessione di rotte
+|  | Fr. |
+|---|---|
+| a. per la prima conferma | 150.– |
+| b. per la modifica | 100.– |
 
-- [tab] Per il trattamento di una domanda per il rilascio, il rinnovo o la modifica di una concessione di rotte, un emolumento è riscosso secondo il tempo impiegato nei limiti di un quadro tariffario da 500 a 10 000 franchi.
+<sup>2</sup> Per la vigilanza corrente e le ispezioni straordinarie è riscosso un emolumento secondo il tempo impiegato nel limite di un quadro tariffario da 100 a 20 000 franchi.
 
-# Sezione 7:[^68] Esercizio non commerciale di aeromobili a motore non complessi
+<sup>3</sup> Per approvazioni speciali, autorizzazioni supplementari ed eccezionali, nonché per ogni altra approvazione, esame o autorizzazione e qualsiasi loro modifica, limitazione o ritiro, è riscosso un emolumento secondo il tempo impiegato, senza quadro tariffario.
 
-###### Art. 45
+###### Art. 43 Esercizio non commerciale di aeromobili a motore non complessi (NCO)
 
-<sup>1</sup> Per un’autorizzazione, conferma o verifica aziendale di operazioni non commerciali con aeromobili a motore non complessi e per loro modifiche, limitazioni o ritiri, è riscosso un emolumento secondo il tempo impiegato nei limiti del quadro tariffario da 100 a 40 000 franchi.
+<sup>1</sup> Per un’autorizzazione, conferma o altra verifica aziendale di operazioni non commerciali con aeromobili a motore non complessi (NCO) è riscosso un emolumento secondo il tempo impiegato nei limiti di un quadro tariffario da 100 a 20 000 franchi.
 
-<sup>2</sup> Per la vigilanza corrente è riscosso un emolumento secondo il tempo impiegato, senza quadro tariffario
+<sup>2</sup> Per la vigilanza corrente e le ispezioni straordinarie è riscosso un emolumento secondo il tempo impiegato nei limiti di un quadro tariffario da 100 a 20 000 franchi.
+
+<sup>3</sup> Per approvazioni speciali, autorizzazioni supplementari ed eccezionali, nonché per ogni altra approvazione, esame o autorizzazione e qualsiasi loro modifica, limitazione o ritiro, è riscosso un emolumento secondo il tempo impiegato, senza quadro tariffario.
+
+###### Art. 44 Operazioni di volo specializzate (SPO)
+
+<sup>1</sup> Per una dichiarazione concernente operazioni di volo specializzate (SPO) sono riscossi gli emolumenti seguenti:
+
+|  | Fr. |
+|---|---|
+| a. per la prima attestazione | 150.– |
+| b. per la modifica | 100.– |
+
+<sup>2</sup> Per la vigilanza corrente e le ispezioni straordinarie è riscosso un emolumento secondo il tempo impiegato nei limiti di un quadro tariffario da 100 a 20 000 franchi.
+
+- [tab] <sup>3</sup> Per approvazioni speciali, autorizzazioni supplementari ed eccezionali, nonché per ogni altra approvazione, esame o autorizzazione e qualsiasi loro modifica, limitazione o ritiro, è riscosso un emolumento secondo il tempo impiegato, senza quadro tariffario.
+
+# Sezione 7: ...
+
+###### Art. 45[^66]
 
 # Sezione 8: Organismi di formazione
 
-###### Art. 46[^69] Personale aeronavigante
+###### Art. 46[^67] Personale aeronavigante
 
 <sup>1</sup> Per la certificazione o l’autorizzazione di organismi di formazione o di dispositivi e sistemi di addestramento per il personale aeronavigante, gli emolumenti vengono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:
 
@@ -614,7 +655,11 @@ Per un’autorizzazione di esercizio concessa a un’impresa che effettua traspo
 | b. per l’approvazione di ogni modifica, limitazione o ritiro | 200.– | 250 000.– |
 | c. per la vigilanza corrente (per prestazione) | 300.– | 20 000.– |
 
+<sup>1bis</sup> Per ognuno dei controlli ricorrenti eseguiti nel quadro della vigilanza sui dispositivi di addestramento delle procedure di volo e navigazione (FNPT) è riscosso un emolumento di 1500 franchi.[^68]
+
 <sup>2</sup> Per approvazioni speciali, autorizzazioni supplementari ed eccezionali, nonché per ogni altra approvazione, esame o autorizzazione e qualsiasi loro modifica, limitazione o ritiro, è riscosso un emolumento secondo il tempo impiegato, senza quadro tariffario.
+
+<sup>3</sup> Se i controlli ricorrenti eseguiti nel quadro della vigilanza sugli FNPT causano un onere sproporzionato, è riscosso un emolumento secondo il tempo impiegato, senza quadro tariffario.[^69]
 
 ###### Art. 47 Personale di manutenzione
 
@@ -703,65 +748,65 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 [^8]: RS 172.041.1
 [^9]: Abrogata dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4411).
 [^10]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^11]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^12]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^13]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
+[^11]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^12]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
+[^13]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
 [^14]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
-[^15]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^16]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
+[^15]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^16]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
 [^17]: RS 748.01
 [^18]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
-[^19]: Introdotto dal n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
-[^20]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^21]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^19]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^20]: Introdotto dal n. I dell’O del 10 nov. 2010 (RU 2010 5413). Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^21]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
 [^22]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
 [^23]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^24]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
+[^24]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
 [^25]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
-[^26]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^26]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
 [^27]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^28]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
+[^28]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
 [^29]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
-[^30]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^30]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
 [^31]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
 [^32]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^33]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
+[^33]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
 [^34]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
-[^35]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^35]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
 [^36]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^37]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5025).
-[^38]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^39]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^40]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^37]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^38]: Introdotto dal n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^39]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^40]: Introdotto dal n. I dell’O del 28 ott. 2015 (RU 2015 4411). Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
 [^41]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
 [^42]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^43]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^44]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^45]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
-[^46]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^43]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^44]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^45]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^46]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
 [^47]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^48]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^49]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^50]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^51]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
+[^48]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^49]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
+[^50]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^51]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
 [^52]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^53]: RS 748.941
-[^54]: RU 1981 1066, 1985 1908 n. II, 1989 560, 1992 548, 1993 1377, 1994 3076 art. 22 n. 1, 1997 905, 2001 511, 2006 4279 4701, 2008 639, 2011 1153. RU 2015 1643 art. 32 cpv. 1]. Vedi ora l’O del 20 mag. 2015 (RS 748.121.11).
-[^55]: RS 748.01
-[^56]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
-[^57]: Nuovo testo giusta il n. 4 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal 1° set. 2014 (RU 2014 1339).
-[^58]: RS 748.132.3
-[^59]: Nuovo testo giusta il n. 4 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal 1° set. 2014 (RU 2014 1339).
-[^60]: Nuovo testo giusta il n. 4 dell’all. all’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal 1° set. 2014 (RU 2014 1339).
-[^61]: Abrogata dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4411).
-[^62]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^63]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^64]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^65]: Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4411).
-[^66]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^67]: Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4411).
-[^68]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
-[^69]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^53]: Introdotta dal n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^54]: Introdotta dal n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^55]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^56]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^57]: Introdotto dal n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^58]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
+[^59]: RS 748.941
+[^60]: RS 748.0
+[^61]: RS 748.121.11
+[^62]: RS 748.01
+[^63]: RS 748.132.3
+[^64]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^65]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^66]: Abrogato dal n. I dell’O del 3 feb. 2021, con effetto dal 1° mar. 2021 (RU 2021 83).
+[^67]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
+[^68]: Introdotto dal n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
+[^69]: Introdotto dal n. I dell’O del 3 feb. 2021, in vigore dal 1° mar. 2021 (RU 2021 83).
 [^70]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
 [^71]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4411).
 [^72]: Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
