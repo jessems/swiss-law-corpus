@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/189889/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/202054/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les impôts (LI)
-du 21.05.2000 (état au 01.01.2020)
+du 21.05.2000 (état au 01.03.2021)
 
 Le Grand Conseil du canton de Berne,
 en application de l'article 103, 1 er alinéa et de l'article 113, 1 er et 2e alinéas de la
@@ -1719,8 +1719,8 @@ b*
 
 les prestations en capital provenant de la prévoyance;
 les sommes versées ensuite de décès, de dommages corporels permanents ou d'atteinte durable à la santé.
-c* …
-d* …
+c–d *
+…
 2
 Pour les époux vivant en ménage commun, ainsi que pour les personnes
 contribuables veuves, séparées de fait ou judiciairement, divorcées ou célibataires qui font ménage commun avec des enfants ou des personnes à charge
@@ -1774,6 +1774,10 @@ Prestation en capital imposable en CHF
 
 26'500 suivants
 
+1,10 pour les
+
+52'800 suivants
+
 35
 
 661.11
@@ -1781,10 +1785,6 @@ Prestation en capital imposable en CHF
 Impôt simple en pour cent
 
 Prestation en capital imposable en CHF
-
-1,10 pour les
-
-52'800 suivants
 
 1,15 pour les
 
@@ -1842,13 +1842,13 @@ Art. 46
 Fortune nette
 1
 L'impôt sur la fortune a pour objet l'ensemble de la fortune nette conformé ment aux dispositions ci-après.
-
-661.11
 2
 
-36
-
 La fortune grevée d'usufruit est imposable auprès des usufruitiers.
+
+661.11
+
+36
 
 3
 
@@ -3269,11 +3269,7 @@ créances visés à l'article 11, alinéa 4 LB,
 les instruments de dette destinés à absorber les pertes en présence de
 mesures en cas d'insolvabilité au sens des articles 28 à 32 LB.
 
-Art. 98 *
-
-…
-
-Art. 99 *
+Art. 98–99 *
 
 …
 
@@ -3494,22 +3490,13 @@ communal. *
 
 La retenue est calculée compte tenu des forfaits prévus pour les frais professionnels (art. 31) et pour les primes d'assurance (art. 38, al. 1, lit. d, f et g), ain si que des déductions sociales visées à l'article 40. L'Intendance cantonale des
 impôts publie les différents forfaits. *
-a* …
-b* …
-c* …
-d* …
-e* …
 2a
+
 Pour les époux vivant en ménage commun et exerçant tous deux une activité
 lucrative, la retenue est calculée selon un barème tenant compte du revenu
 global du couple (art. 10, al. 1), des forfaits et des déductions selon l'alinéa 2,
 ainsi que de la déduction pour époux exerçant tous deux une activité lucrative
 (art. 38, al. 2). *
-
-661.11
-
-68
-
 2b
 
 L'Administration fédérale des contributions (AFC) et les cantons uniformisent
@@ -3518,6 +3505,11 @@ compte en particulier du 13e mois de salaire, des gratifications, des horaires
 variables, des salaires horaires et des activités professionnelles accessoires ou
 à temps partiel. En outre, l'AFC règle comment procéder en cas de changement de barème, d'adaptation ou de rectification rétroactive du traitement et de
 versement de prestations avant un engagement ou après son terme. *
+
+661.11
+
+68
+
 3
 
 Les impôts cantonaux sont déterminés selon la quotité de l'impôt de l'année
@@ -3555,11 +3547,6 @@ La taxation ordinaire ultérieure est maintenue jusqu'au terme de l'assujettisse
 6
 
 L'impôt retenu à la source est imputé sans intérêt à l'impôt établi en procédure de taxation ordinaire ultérieure.
-
-69
-
-661.11
-
 Art. 114b * Taxation ordinaire ultérieure sur demande
 1
 Toute personne assujettie à l'impôt à la source en vertu de l'article 112, alinéa
@@ -3569,6 +3556,11 @@ taxée en procédure de taxation ordinaire ultérieure si elle en fait la demand
 
 Sa demande vaut aussi pour son conjoint ou sa conjointe si tous deux vivent
 en ménage commun.
+
+69
+
+661.11
+
 3
 
 Elle doit être déposée au plus tard le 31 mars de l'année qui suit l'année fiscale concernée ou, si la personne intéressée quitte la Suisse, le jour de l'annonce de son départ.
@@ -3600,14 +3592,6 @@ des mesures en matière de lutte contre le travail au noir (loi fédérale sur l
 Les impôts cantonal et communal sur le revenu sont ainsi acquittés. Ces revenus ne sont pas pris en compte pour déterminer le taux d’imposition dans la
 procédure ordinaire de taxation.
 
-1)
-
-RS 822.41
-
-661.11
-
-70
-
 4.2 Personnes physiques qui ne sont ni domiciliées ni en séjour en
 Suisse au regard du droit fiscal et personnes morales qui n'ont ni leur
 siège ni leur administration effective en Suisse *
@@ -3618,17 +3602,22 @@ du statut de résident à la semaine ou de frontalier qui, sans être domicilié
 en séjour en Suisse au regard du droit fiscal, réalisent un revenu d'une activité
 lucrative dépendante, sont soumises à l’impôt à la source sur ce revenu conformément aux articles 112 à 114. En sont exclus les revenus imposés dans le
 cadre de la procédure simplifiée selon l'article 115a. *
+
+1)
+
+RS 822.41
+
+661.11
+
+70
+
 1a
 
 Sont également soumises à l'impôt à la source en vertu des articles 112 à
 114 les personnes domiciliées à l'étranger qui travaillent dans les transports internationaux, à bord d'un bateau, d'un aéronef ou d'un véhicule de transports
 routiers, et reçoivent un salaire ou d'autres rémunérations d'un employeur
 ayant son siège ou un établissement stable dans le canton de Berne; les marins travaillant à bord de navires de haute mer sont exemptés de cet impôt. *
-2
-
-…*
-
-3
+2–3
 
 …*
 
@@ -3659,11 +3648,6 @@ pour les conférenciers et conférencières.
 4
 L'organisateur ou l'organisatrice du spectacle en Suisse répond solidairement
 du paiement de l'impôt.
-
-71
-
-661.11
-
 Art. 118
 Organes des personnes morales
 1
@@ -3679,7 +3663,11 @@ ou de la direction d'entreprises étrangères ayant un établissement stable dan
 le canton de Berne doivent l'impôt sur les tantièmes, les jetons de présence,
 les indemnités fixes, les participations de collaborateur et autres rémunérations
 similaires qui leur sont versés par l'intermédiaire de l'établissement stable. *
+
+71
 3
+
+661.11
 
 Le taux de l'impôt est fixé à 18 pour cent du revenu brut.
 
@@ -3712,11 +3700,8 @@ stable dans le canton de Berne, doivent l'impôt sur ces prestations.
 
 Le taux de l'impôt est fixé à neuf pour cent du revenu brut pour les prestations
 périodiques et à sept pour cent du revenu brut pour les prestations en capital.
-
-661.11
 Art. 122 *
 
-72
 …
 
 Art. 122a * Participations de collaborateur
@@ -3731,6 +3716,10 @@ L’impôt s’élève à 18 pour cent de l’avantage appréciable en argent.
 Art. 123 *
 
 …
+
+661.11
+
+72
 
 Art. 123a * Impôt pris en considération
 1
@@ -3755,11 +3744,6 @@ Art. 123c * Taxation ordinaire ultérieure d'office
 1
 En cas de situation problématique manifeste, en particulier en lien avec les
 déductions forfaitaires calculées dans le taux d'imposition à la source, l'Inten dance cantonale des impôts peut demander d'office une taxation ordinaire ultérieure en faveur ou en défaveur de la personne contribuable.
-
-73
-
-661.11
-
 Art. 124 * Répartition du montant de l'impôt
 1
 Les impôts versés pour les personnes soumises à l’impôt à la source au sens
@@ -3772,19 +3756,15 @@ Dispositions d'exécution
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires. Il règle en
 particulier
 a*
-b*
-
-c*
-d*
-e*
-
-f*
-g*
-h*
-
-1)
 
 la procédure de perception et de versement de l'impôt (art. 112 ss),
+
+73
+
+661.11
+
+b*
+
 les déductions forfaitaires (art. 114, al. 2) à prendre en compte lors du calcul du montant de l'impôt à retenir à la source et la prise en compte du revenu du conjoint, assortie de la déduction pour époux exerçant tous deux
 une activité lucrative (art. 114, al. 2a),
 la moyenne pondérée des quotités d'impôt des communes (art. 114, al. 4),
@@ -3798,11 +3778,13 @@ les conditions et la procédure de taxation ordinaire ultérieure à la demande 
 les conditions et la procédure de taxation ordinaire ultérieure d'office en
 cas de situation problématique manifeste (art. 123c).
 
-Ancienne lettre e
+c*
+d*
+e*
 
-661.11
-
-74
+f*
+g*
+h*
 
 5 Impôt sur les gains immobiliers
 5.1 Assujettissement et objet de l'impôt
@@ -3827,6 +3809,14 @@ elles est imposable sur sa part de la propriété aliénée.
 
 Les règles générales valant pour l’assujettissement aux impôts sur le revenu
 et la fortune s’appliquent par analogie à l’impôt sur les gains immobiliers. *
+1)
+
+Ancienne lettre e
+
+661.11
+
+74
+
 Art. 127
 Exonérations
 1
@@ -3848,10 +3838,6 @@ période d’exonération de l’impôt selon l’article 83, alinéa 1, lettre 
 comptée pour déterminer la déduction pour durée de possession selon
 l’article 144.
 
-75
-
-661.11
-
 Art. 128
 Objet de l'impôt
 1
@@ -3860,10 +3846,6 @@ l'aliénation de droits sur ces objets.
 2
 
 Les gains inférieurs à 5200 francs ne sont pas imposés. *
-
-661.11
-
-76
 
 Art. 129
 
@@ -3883,6 +3865,10 @@ de la pierre, du gravier, du sable, de la marne, de la tourbe, du charbon et
 d'autres minéraux, ainsi que le droit de prendre ou d'utiliser l'eau ou la force hydraulique.
 a
 
+75
+
+661.11
+
 Art. 130
 Aliénation
 1
@@ -3896,22 +3882,12 @@ a
 
 b
 
-1)
-2)
-
 Sont assimilés à une aliénation:
 les actes juridiques qui ont les mêmes effets économiques qu'une aliénation sur le pouvoir de disposer d'un immeuble, comme l'aliénation d'une
 participation majoritaire à une société immobilière et le transfert à titre
 onéreux d'un droit d'emption sur un immeuble;
 la constitution de servitudes de droit privé sur des immeubles ou des
 forces hydrauliques ou les restrictions de droit public à la propriété foncière, pour autant que celles-ci soient concédées pour une durée illimitée.
-
-RS 210
-RS 211.412.11
-
-77
-
-661.11
 
 5.1.2 Report de l'impôt
 Art. 131
@@ -3931,13 +3907,24 @@ gains réalisés sur l'immeuble.
 L'avancement d'hoirie est également considéré comme gratuit, lorsque la
 prestation du ou de la cessionnaire consiste exclusivement
 a
+b
+c
+
+1)
+2)
 
 en la reprise d'une charge constituée de créances hypothécaires en faveur de tiers,
-b
 en la constitution d'un entretien viager en faveur du cédant ou de la cédante ou
-c
 en l'engagement de verser des compensations aux cohéritiers et cohéritières.
+RS 210
+RS 211.412.11
+
+661.11
+
+76
+
 4
+
 Lorsque les prestations fournies par le ou la cessionnaire vont au-delà des
 exceptions énumérées au 3e alinéa, l'ensemble de l'acte juridique n'est plus
 considéré comme gratuit.
@@ -3961,11 +3948,6 @@ d'arrondissement d'une aire agricole, soit dans le cadre d'une procédure
 d'expropriation ou en raison d'une expropriation imminente.
 2
 Le premier alinéa, lettre a s'applique également par analogie aux amortissements récupérés grâce à l'aliénation.
-
-661.11
-
-78
-
 Art. 133
 2 Autres éléments de la fortune commerciale et restructurations
 1
@@ -3983,6 +3965,11 @@ c * en cas de restructurations d'institutions de prévoyance (art. 83, 1 er al.,
 e).
 2
 Le premier alinéa, lettre a s'applique également par analogie aux amortissements récupérés grâce à l'aliénation.
+
+77
+
+661.11
+
 Art. 134
 3 Fortune privée et transfert de propriété entre époux
 1
@@ -4010,14 +3997,6 @@ L'impôt est reporté uniquement si les dépenses d'investissement de l'immeuble
 
 Si le produit est supérieur au réinvestissement, la différence entre le produit et
 le réinvestissement est imposée au titre de gain brut.
-1)
-
-RS 210
-
-79
-
-661.11
-
 Art. 136
 Imposition
 1
@@ -4037,6 +4016,14 @@ Si le droit d'imposer un gain brut ayant bénéficié du report de l'impôt dans
 autre canton appartient au canton de Berne, celui-ci l'impose au moment de
 l'aliénation de l'immeuble de remplacement sis sur son territoire, sauf nouveau
 fait constitutif du report de l'impôt. *
+
+1)
+
+RS 210
+
+661.11
+
+78
 
 5.2 Calcul du gain et déduction pour durée de possession
 Art. 137
@@ -4065,11 +4052,6 @@ valeur en capital, sauf s'il s'agit d'un entretien viager convenu lors de l'ali�
 En cas d'échange, le produit est le prix de l'échange, si celui-ci ne diffère pas
 substantiellement de la valeur vénale. Lorsque le prix de l'échange n'a pas été
 fixé adéquatement ou qu'il n'a pas été fixé, le produit est la valeur vénale.
-
-661.11
-
-80
-
 4
 
 Il y a lieu de déduire du produit le montant qui doit être remis aux cohéritiers
@@ -4089,6 +4071,14 @@ correspondant au produit réel de l'aliénation.
 A la différence de l'impôt sur les donations, le prix d'acquisition dans les actes
 juridiques mixtes (donation et avancement d'hoirie) est la valeur officielle ou le
 prix plus élevé.
+1)
+
+RS 211.412.11
+
+79
+
+661.11
+
 3
 
 Les prestations périodiques, qu'elles aient été acquittées ou non, sont comprises dans le prix d'acquisition à raison de la valeur en capi tal admise pour
@@ -4107,8 +4097,8 @@ b*
 c*
 
 d*
-
-1)
+e*
+f*
 
 après un report de l'impôt selon l'article 131, par la valeur officielle de l'immeuble à la date de la donation, de la dévolution de l'hérédité ou de
 l'avancement d'hoirie, sans tenir compte de la somme rapportable ni des
@@ -4122,21 +4112,10 @@ l'immeuble de remplacement diminué du gain brut pour lequel l'impôt a
 été reporté;
 après un report de l'impôt selon l'article 133, alinéa 1, lettres b et c, par le
 prix d'acquisition avant la restructuration;
-
-RS 211.412.11
-
-81
-
-661.11
-
-e*
-
 après un report de l'impôt selon l'article 134, alinéa 1, lettre b, par le prix
 d'acquisition du propriétaire ou de la propriétaire précédente.
 après un report de l'impôt dans un autre canton, pour lequel le droit d'imposer appartient au canton de Berne, par les frais d'investissement de
 l'immeuble de remplacement diminués du gain brut ayant bénéficié du report de l'impôt dans l'autre canton.
-
-f*
 
 Art. 141
 3 En cas d'aliénation partielle
@@ -4150,18 +4129,17 @@ Impenses
 Les dépenses indissociables d’une acquisition ou d’une aliénation, ainsi que
 les dépenses faites en vue d’améliorer un bien aliéné ou d’augmenter sa valeur
 qui ont été supportées par la personne contribuable elle-même sont considérées comme des impenses. *
+
+661.11
 2
+
+80
 
 Les dépenses suivantes sont en particulier des impenses:
 
 a
 b
 c
-
-d
-e*
-f
-g
 
 les droits de mutation, les frais d'actes et d'enchères;
 les commissions et les frais de courtage pour l'achat ou la vente;
@@ -4173,25 +4151,23 @@ volontaires versées à cette fin à la collectivité ou à une association, ain
 que les constructions érigées sur un immeuble en vertu d'une convention
 avec l'autorité, telles les places de jeu destinées aux enfants et les locaux
 et autres installations destinés à l'usage de la collectivité;
+d
 les contributions des propriétaires fonciers payées à la commune conformément à la loi ou conformément au règlement communal ou les contributions aux frais correspondantes convenues par contrat;
-les taxes sur la plus-value dont les propriétaires fonciers se sont acquittés
+e * les taxes sur la plus-value dont les propriétaires fonciers se sont acquittés
 au titre de la compensation pour les avantages résultant de mesures
 d’aménagement;
+f
 les propres prestations fournies à titre professionnel en vue d'améliorer ou
 d'augmenter la valeur de l'immeuble pour autant qu'elles aient été régulièrement comptabilisées et imposées à titre de revenu ou de bénéfice;
+g
 le bénéfice brut imposé selon l'article 130, 2 e alinéa, lettre a, en cas de
 vente d'un immeuble par une société immobilière.
-
-661.11
 3
-
+Ne sont pas considérés comme impenses en particulier *
 a
 b
 c
 
-82
-
-Ne sont pas considérés comme impenses en particulier *
 les dépenses faites pour l’entretien ordinaire et l’administration,
 les sommes rapportées après un partage successoral ou un avancement
 d’hoirie,
@@ -4203,6 +4179,15 @@ Imputation des pertes
 La personne contribuable peut déduire du gain immobilier imposable les
 pertes qu'elle subit ou a subies pendant la même année civile, l'année précédente ou l'année suivante, en aliénant des immeubles ou des forces hydrauliques, ou en octroyant des droits sur de tels objets, à condition que l'assujettissement subjectif à l'impôt dans le canton de Berne ait existé pour les transac tions concernées. Les pertes inférieures à 5200 francs 1) ne sont pas prises en
 compte.
+1)
+
+Rectifié le 26 novembre 2010 par la Commission de rédaction en application de l'article 25 de la
+loi sur les publications officielles
+
+81
+
+661.11
+
 2
 
 Si, dans la période d'évaluation durant laquelle a été réalisé un gain immobilier sur un immeuble faisant partie de la fortune commerciale, les exercices
@@ -4229,16 +4214,6 @@ entière à compter de l'acquisition, mais au maximum de 70 pour cent.
 Pour les immeubles dont l'acquisition a donné lieu à un report de l'impôt, la
 déduction est calculée à partir de la dernière aliénation imposée ou du dernier
 transfert de propriété à titre onéreux sans gain.
-
-1)
-
-Rectifié le 26 novembre 2010 par la Commission de rédaction en application de l'article 25 de la
-loi sur les publications officielles
-
-83
-
-661.11
-
 3
 
 En cas de report de l'impôt dans le cadre d'un remploi, la déduction fait l'objet
@@ -4259,6 +4234,15 @@ Art. 146 * Impôt simple
 1
 L'impôt simple sur les gains immobiliers est calculé d'après les taux unitaires
 suivants:
+1)
+
+Rectifié le 26 novembre 2010 par la Commission de rédaction en application de l'article 25 de la
+loi sur les publications officielles
+
+661.11
+
+82
+
 Taux unitaire en pour cent
 
 Gain imposable en CHF
@@ -4299,18 +4283,9 @@ Majoration
 Lorsque la durée de possession visée à l’article 144 est inférieure à cinq ans,
 l’impôt est majoré de *
 a
-1)
-
-70 pour cent, pour une durée de possession inférieure à un an,
-Rectifié le 26 novembre 2010 par la Commission de rédaction en application de l'article 25 de la
-loi sur les publications officielles
-
-661.11
-
-84
-
 b
 
+70 pour cent, pour une durée de possession inférieure à un an,
 50 pour cent, pour une durée de possession d’un an ou plus mais inférieure à deux ans,
 c
 35 pour cent, pour une durée de possession de deux ans ou plus mais inférieure à trois ans,
@@ -4334,6 +4309,10 @@ Art. 148 *
 
 …
 
+83
+
+661.11
+
 6 Procédure
 6.1 Autorités
 Art. 149
@@ -4345,10 +4324,27 @@ assure une taxation et une perception de l'impôt justes et uniformes.
 
 Elle surveille les communes et les tiers chargés d'exécuter la présente loi.
 
-3
+2a
 
-Elle tient, en collaboration avec les communes, les registres d’impôt des personnes physiques et des personnes morales. Ces registres contiennent en particulier des informations sur l’assujettissement à l’impôt, le numéro GCP visé à
-l’article 6 de la loi du 28 novembre 2006 sur l’harmonisation des registres officiels (LReg)1), l’état civil et l’appartenance à une Eglise nationale. *
+Elle tient un fichier de données personnelles *
+
+a
+
+dans lequel sont traitées des données des personnes physiques et des
+personnes morales ainsi que des personnes les représentant;
+b
+qui indique en particulier pour les personnes physiques la confession, le
+conjoint ou la conjointe, le partenaire enregistré ou la partenaire enregistrée, les mesures relatives à la protection de l’enfant et de l’adulte, ainsi
+que des informations sur le ménage, pour autant que ces données soient
+disponibles;
+c
+dans lequel, si nécessaire, ces informations peuvent être traitées dans
+l’ordre chronologique (historisation).
+3
+Elle tient en outre, en collaboration avec les communes, les registres d’impôt
+des personnes physiques et des personnes morales. Ces registres contiennent
+en particulier des informations sur l’assujettissement à l’impôt, le numéro GCP,
+l’état civil et l’appartenance à une Eglise nationale. *
 Art. 150
 Tâches des communes
 1
@@ -4357,19 +4353,14 @@ législation et, d'un commun accord, par la Direction des finances.
 2
 
 Les frais de la procédure fiscale sont répartis entre le canton et les communes en tenant compte des services rendus mutuellement.
-
-1)
-
-RSB 152.05
-
-85
-
-661.11
-
 3
 
 Le Conseil-exécutif fixe, par voie d'ordonnance, les rémunérations après
 consultation des communes et autorise en dernier ressort les dépenses nécessaires.
+
+661.11
+
+84
 
 6.2 Principes généraux
 Art. 151 * Droit subsidiaire
@@ -4406,25 +4397,24 @@ Les personnes chargées de l'application de la présente loi ou qui y collaboren
 l'exercice de leur fonction ou l'accomplissement de leurs tâches ainsi que sur
 les délibérations des autorités et refuser aux tiers la consultation des dossiers
 officiels.
-
-1)
-
-RSB 155.21
-
-661.11
-
-86
-
 2
 
 Des renseignements peuvent être communiqués à des tiers uniquement
 lorsque
 a
 b
-c
+1)
 
 la personne contribuable délivre une autorisation écrite;
 une disposition légale fédérale ou cantonale le prévoit;
+RSB 155.21
+
+85
+
+661.11
+
+c
+
 un intérêt public prépondérant le commande et que la Direction des finances accorde une autorisation écrite.
 
 Art. 154
@@ -4462,17 +4452,17 @@ Epoux
 1
 Les époux vivant en ménage commun exercent les droits et s'acquittent des
 obligations qu'ils ont en vertu de la présente loi de manière conjointe.
-
-87
-
-661.11
-
 2
 
 La déclaration d'impôt doit porter les deux signatures. Lorsqu'elle n'est signée
 que par l'un des conjoints, un délai est accordé à l'époux qui n'a pas signé. Si
 le délai expire sans avoir été utilisé, la représentation contractuelle entre époux
 est présumée.
+
+661.11
+
+86
+
 3
 
 Pour que les recours et autres écrits soient réputés introduits en temps utile, il
@@ -4515,11 +4505,6 @@ Moyens de preuve
 1
 Les enregistrements sur des supports de données ou d'images ont la même
 force probante que les documents pouvant être lus directement.
-
-661.11
-
-88
-
 2
 
 Ces enregistrements doivent être présentés à l'Intendance cantonale des impôts de façon à ce qu'ils puissent être lus directement. Le Conseil-exécutif peut
@@ -4527,6 +4512,11 @@ prévoir des exceptions.
 3
 
 Lorsque la loi impose la signature individuelle, le Conseil-exécutif peut autoriser une autre forme de signature en lieu et place de la signature autographe.
+
+87
+
+661.11
+
 4
 
 Les moyens de preuve produits par la personne contribuable doivent être acceptés, à condition qu'ils soient propres à établir des faits pertinents pour la
@@ -4571,11 +4561,6 @@ La personne contribuable doit choisir avec soin son représentant ou sa représe
 Elle est également autorisée à se faire représenter contractuellement par une
 personne non titulaire d'un brevet d'avocat dans la procédure de taxation et
 dans la procédure devant la Commission des recours en matière fiscale.
-
-89
-
-661.11
-
 4
 
 Sur demande, les représentants contractuels doivent produire une procuration écrite.
@@ -4583,6 +4568,11 @@ Art. 161
 Délais
 1
 Les délais fixés dans la présente loi ne peuvent être prolongés.
+
+661.11
+
+88
+
 2
 
 Les délais impartis par l'autorité peuvent être prolongés s'il existe des motifs
@@ -4620,30 +4610,29 @@ immobiliers n'est pas reçu.
 3
 Un nouveau délai de prescription commence à courir
 a
-b
-c
-d
 
 lorsque l'autorité prend une mesure tendant à fixer ou faire valoir la
 créance d'impôt et en informe la personne contribuable ou une personne
 solidairement responsable avec elle du paiement de l'impôt,
+b
 lorsque la personne contribuable ou une personne solidairement responsable avec elle reconnaît expressément la dette d'impôt,
+c
 lorsqu'une demande en remise d'impôt est déposée,
+d
 lorsqu'une poursuite pénale est introduite ensuite de soustraction d'impôt
 consommée ou de délit fiscal.
-
-661.11
-
-90
-
 4
-
 La prescription du droit de procéder à la taxation est acquise dans tous les
 cas quinze ans après la fin de la période fiscale.
 5
 
 Le délai de prescription de la taxation des gains immobiliers commence à
 courir après la fin de l'année civile pendant laquelle les gains ont été réalisés.
+
+89
+
+661.11
+
 Art. 163
 Prescription du droit de percevoir l'impôt
 1
@@ -4675,11 +4664,6 @@ concernée peut demander à ne pas y figurer en adressant un courrier à l’Int
 Toute personne qui établit qu’elle a un intérêt économique à connaître les éléments imposables d’une autre personne physique peut demander en tout
 temps à la commune de domicile de cette autre personne de les lui communiquer tels qu’ils ressortent de la dernière taxation entrée en force. Les rensei gnements lui sont fournis moyennant émolument et comprennent le revenu et
 la fortune imposables de l’autre personne, ainsi que la valeur officielle des immeubles sis dans la commune de domicile. *
-
-91
-
-661.11
-
 4
 
 Toute personne qui établit qu’elle a un intérêt économique à connaître les éléments imposables d’une personne morale dont le siège est dans le canton de
@@ -4691,6 +4675,11 @@ force. Les renseignements lui sont fournis moyennant émolument et comprennent l
 La demande de renseignements doit être motivée et déposée en la forme
 écrite. La personne contribuable faisant l’objet de la demande est informée des
 renseignements fournis sur elle. *
+
+661.11
+
+90
+
 6
 
 Si sa demande est rejetée, le requérant ou la requérante peut réclamer que
@@ -4726,11 +4715,6 @@ Art. 166
 Tâches de l'Intendance cantonale des impôts
 1
 L'Intendance cantonale des impôts est compétente pour la taxation.
-
-661.11
-
-92
-
 2
 
 Elle établit les éléments de fait et de droit permettant une taxation complète et
@@ -4742,6 +4726,11 @@ examiner sur place les comptes et les pièces justificatives. Tout ou partie des
 frais entraînés par ces mesures d'instruction peuvent être mis à la charge de la
 personne contribuable ou de toute autre personne astreinte à fournir des renseignements, lorsque celles-ci les ont rendus nécessaires par un manquement
 coupable à leurs obligations en procédure.
+
+91
+
+661.11
+
 Art. 167
 Obligation de coopérer
 1
@@ -4765,28 +4754,20 @@ Attestations de tiers
 Sont tenus de fournir des attestations écrites à la personne contribuable
 a
 b
-c*
-d
-
-e
 
 l'employeur, sur ses prestations au travailleur ou à la travailleuse,
 les créanciers et créancières et les débiteurs et débitrices, sur l'état, le
 montant, les intérêts des dettes et créances, ainsi que sur les sûretés
 dont elles sont assorties,
-les assureurs, sur la valeur fiscale des assurances et sur les prestations
+c * les assureurs, sur la valeur fiscale des assurances et sur les prestations
 payées ou dues en vertu de contrats d’assurance,
+d
 les fiduciaires, les gérants et gérantes de fortune, les créanciers et créancières gagistes, les mandataires et les autres personnes qui ont ou ont eu
 la possession ou l'administration de la fortune de la personne contribuable, sur cette fortune et ses revenus, et
+e
 les personnes qui sont ou ont été en relations d'affaires avec la personne
 contribuable, sur leurs prétentions et prestations réciproques.
-
-93
-
-661.11
-
 2
-
 Lorsque, malgré sommation, la personne contribuable ne produit pas les at testations requises, l'Intendance cantonale des impôts peut les exiger directement de tierces personnes. Le secret professionnel protégé légalement est réservé.
 Art. 169
 Renseignements de tiers
@@ -4795,6 +4776,10 @@ Les associés et associées, les copropriétaires et les propriétaires communs
 doivent donner à la demande des autorités fiscales des renseignements sur
 leurs rapports de droit avec la personne contribuable, en particulier sur sa part,
 ses droits et ses revenus.
+
+661.11
+
+92
 
 6.4.2 Taxation des impôts périodiques
 Art. 170
@@ -4824,26 +4809,25 @@ Les personnes physiques dont le revenu provient d'une activité lucrative indép
 a*
 
 leurs comptes annuels de la période fiscale signés (bilan, compte de résultats) si elles tiennent une comptabilité ordinaire;
-
-661.11
-
-94
-
-b*
-
-les états des recettes et des dépenses, du patrimoine, ainsi que des pré lèvements et des apports privés de la période fiscale si elles tiennent une
+b * les états des recettes et des dépenses, du patrimoine, ainsi que des pré lèvements et des apports privés de la période fiscale si elles tiennent une
 comptabilité simplifiée conformément à l'article 957, alinéa 2 CO.
 3
 Pour la taxation de leur bénéfice, les sociétés de capitaux et les sociétés co opératives doivent en outre indiquer, à la fin de la période fiscale ou de leur assujettissement, le montant de leur capital propre. Ce capital propre comprend *
 a
 b
 c
-d
 
 le capital-actions ou le capital social libéré,
 les réserves issues d'apports en capital selon l'article 24, alinéas 3 à 7 figurant au bilan commercial,
 les réserves ouvertes et les réserves latentes constituées au moyen de
 bénéfices imposés,
+
+93
+
+661.11
+
+d
+
 la part des fonds étrangers qui est économiquement assimilable au capital
 propre.
 
@@ -4872,15 +4856,7 @@ collaborateur, ainsi que l’attribution et l’exercice d’options de collabor
 doivent également faire l’objet d’une attestation. *
 3
 
-1)
-
 Un double de l'attestation doit être adressé à la personne contribuable. 1)
-
-Ancien alinéa 2
-
-95
-
-661.11
 
 Art. 173 * Placements collectifs
 1
@@ -4895,6 +4871,14 @@ base de la déclaration d'impôt et des justificatifs déposés par la personne
 contribuable, ainsi que des investigations effectuées. Elle tient aussi compte
 des renseignements qu'elle reçoit de l'étranger en application des conventions
 internationales. *
+1)
+
+Ancien alinéa 2
+
+661.11
+
+94
+
 2
 
 Elle effectue la taxation d'office sur la base d'une appréciation consciencieuse
@@ -4928,11 +4912,6 @@ Avis de mutation et déclaration sommaire
 Le Conseil-exécutif règle les conditions de dépôt de la déclaration sommaire
 du montant présumé du gain immobilier lors de la réquisition d’inscription de
 transactions de vente au registre foncier. *
-
-661.11
-
-96
-
 2
 
 Le bureau du registre foncier annonce à l'Intendance cantonale des impôts
@@ -4945,6 +4924,11 @@ dès l'enregistrement dans le grand livre ou dès connaissance d'une mutation
 L’avis de mutation comprend les données figurant dans le registre foncier et
 sur les pièces justificatives telles que les données personnelles, la description
 de l’immeuble, les données concernant la vente, les données relatives à la précédente acquisition de l’immeuble, ainsi que la déclaration sommaire à déposer éventuellement par l’aliénateur ou l’aliénatrice. *
+
+95
+
+661.11
+
 Art. 177
 Déclaration d'impôt
 1
@@ -4979,13 +4963,7 @@ a
 la personne contribuable fait valoir des impenses qui n'ont pas encore été
 facturées au moment de la taxation et qu'une réserve correspondante a
 été formulée dans la décision de taxation,
-
-97
-
-661.11
-
 b
-
 la personne contribuable demande après coup la prise en compte d'une
 perte (art. 143),
 c
@@ -4998,6 +4976,10 @@ est du gain réalisé sur le même objet.
 4
 Dès que les conditions sont réunies, la personne contribuable a un délai d'un
 an pour déposer la demande de complément de la taxation.
+
+661.11
+
+96
 
 6.4.4 Fixation des valeurs officielles
 Art. 179
@@ -5027,26 +5009,20 @@ Compétences
 L'Intendance cantonale des impôts
 a
 b
-c
-d
-e
 
 procède à l'évaluation officielle en collaboration avec les communes,
 collecte les bases d'évaluation, et convoque, si besoin est, la commission
 cantonale d'estimation,
+c
 nomme les estimateurs et les estimatrices cantonaux et réglemente leur
 formation,
+d
 répartit les tâches liées à l'évaluation,
+e
 participe aux séances de la commission cantonale d'estimation avec voix
 consultative.
-
-661.11
 2
-
-98
-
 La commune
-
 a
 
 tient le registre des valeurs officielles et archive les dossiers de l'évaluation officielle concernant son territoire,
@@ -5058,10 +5034,14 @@ communique les modifications pouvant conduire à une évaluation extraordinaire.
 Le Conseil-exécutif fixe
 a
 b
-c
 
 les indemnités des estimateurs et estimatrices cantonaux,
 les contributions allouées par le canton aux communes,
+
+97
+c
+
+661.11
 les frais engendrés par le traitement des données.
 
 Art. 181
@@ -5087,11 +5067,6 @@ Lorsque les valeurs vénales ou les valeurs de rendement ont changé dans
 une mesure notable dans une grande partie ou dans l'ensemble du canton depuis la dernière évaluation générale, le Grand Conseil ordonne par décret une
 évaluation générale des immeubles et des forces hydrauliques. Il fixe la valeur
 médiane cible, la date déterminante et la période d'évaluation. *
-
-99
-
-661.11
-
 2
 
 Pour la préparation de l'évaluation générale, le Conseil-exécutif constitue une
@@ -5099,6 +5074,11 @@ commission cantonale d'estimation.
 3
 
 La commission cantonale d'estimation fixe, dans le cadre des principes d'évaluation, des normes d'évaluation pour les divers genres d'immeubles non agricoles et les forces hydrauliques.
+
+661.11
+
+98
+
 Art. 183
 Evaluation extraordinaire
 1
@@ -5136,16 +5116,15 @@ Décision
 1
 L'Intendance cantonale des impôts fixe les valeurs officielles des immeubles,
 des droits qui s'y rattachent et des forces hydrauliques.
-
-661.11
-
-100
-
 2
 
 Toute décision fixant la valeur officielle peut être contestée séparément. Les
 destinataires de la décision sont les personnes imposables sur les éléments de
 leur fortune qui ont fait l'objet de l'évaluation ainsi que les communes.
+
+99
+
+661.11
 
 6.4.5 Procédure de perception des impôts à la source
 Art. 185
@@ -5183,16 +5162,16 @@ distribué par un groupe étranger.
 f* …
 2
 Les débiteurs et les débitrices de la prestation imposable répondent du paiement de l'impôt à la source.
-
-101
-
-661.11
-
 3
 
 Ils reçoivent, pour leur collaboration, une commission de perception de un à
 deux pour cent des montants établis et versés dans les délais. Le Conseil-exécutif fixe le montant de cette commission par voie d'ordonnance. Le montant de
 la commission due pour l'impôt retenu à la source sur des prestations en capital est de un pour cent du montant total de l'impôt fédéral, cantonal et communal retenu, dans la limite de 50 francs par prestation en capital. *
+
+661.11
+
+100
+
 Art. 186a * Obligations en procédure simplifiée
 1
 Dans la procédure simplifiée selon l’article 115a, l’employeur est tenu
@@ -5229,11 +5208,6 @@ de notification en Suisse. A défaut ou si l’adresse indiquée perd sa validit
 personne contribuable un délai approprié pour lui indiquer une adresse de notification valable. Si ce délai échoit sans avoir été utilisé, l’imposition à la source
 se substitue à l’imposition du revenu du travail en procédure ordinaire. L’article
 161, alinéa 3 s'applique par analogie.
-
-661.11
-
-102
-
 Art. 187
 Décision
 1
@@ -5241,11 +5215,18 @@ Les personnes soumises à l'impôt à la source peuvent, jusqu'au 31 mars de
 l'année fiscale qui suit l'échéance de la prestation, exiger que l'Intendance cantonale des impôts rende une décision relative à l'existence et à l'étendue de
 l'assujettissement si elles sont dans l'une ou l'autre des situations suivantes: *
 a*
+b*
 
 elles contestent l'impôt à la source indiqué sur l'attestation mentionnée à
 l'article 186, alinéa 1, lettre c;
-b * l'employeur ne leur a pas remis cette attestation.
+l'employeur ne leur a pas remis cette attestation.
+
+101
+
+661.11
+
 1a
+
 Le débiteur ou la débitrice de la prestation imposable peut, jusqu'au 31 mars
 de l’année fiscale qui suit l’échéance de la prestation, exiger que l’Intendance
 cantonale des impôts rende une décision relative à l’existence et l’étendue de
@@ -5278,11 +5259,6 @@ Art. 189
 Conditions
 1
 Les décisions rendues selon la présente loi peuvent faire l'objet d'une réclamation, à moins que la loi n'en dispose autrement.
-
-103
-
-661.11
-
 2
 
 La personne contribuable, la commune, l'Intendance cantonale des impôts et,
@@ -5294,6 +5270,11 @@ La réclamation doit être adressée par écrit à l'Intendance cantonale des im
 2
 
 Les communes et l'Intendance cantonale des impôts déposeront leurs réclamations dans les 60 jours à compter de la notification de la décision à la per sonne contribuable.
+
+661.11
+
+102
+
 Art. 191
 Motifs de réclamation
 1
@@ -5329,11 +5310,6 @@ Art. 193
 Décision sur réclamation
 1
 L'Intendance cantonale des impôts rend, après enquête, une décision sur réclamation.
-
-661.11
-
-104
-
 2
 
 Elle peut déterminer à nouveau tous les éléments imposables et, après avoir
@@ -5348,13 +5324,18 @@ Frais de la procédure de réclamation
 La procédure de réclamation est en principe gratuite.
 2
 
-Des émoluments sont perçus
-
 a
 
+Des émoluments sont perçus
 pour les réclamations contre des décisions qui ont dû être rendues d'office
 en raison d'un manquement coupable aux obligations en procédure;
+
+103
+
+661.11
+
 b
+
 pour les frais de mesures d'instruction rendues nécessaires par un manquement coupable aux obligations en procédure.
 3
 Il n'est pas alloué de dépens.
@@ -5383,11 +5364,6 @@ Art. 197
 Motifs de recours
 1
 Toute erreur dans la décision attaquée constitue un motif de recours.
-
-105
-
-661.11
-
 2
 
 Le recours peut se limiter à contester une amende prononcée par l'Intendance des impôts ou les frais de procédure.
@@ -5405,6 +5381,11 @@ Procédure de recours
 1
 La Commission des recours en matière fiscale invite l'Intendance cantonale
 des impôts à se déterminer et à lui faire parvenir le dossier.
+
+661.11
+
+104
+
 2
 
 En procédure de recours, la Commission des recours en matière fiscale a les
@@ -5436,11 +5417,6 @@ matière fiscale sont mis à la charge de la partie qui succombe. Lorsque le rec
 Tout ou partie des frais sont mis à la charge du recourant ou de la recourante
 qui obtient gain de cause, lorsqu'en se conformant aux obligations qui lui incombaient, il ou elle aurait déjà pu obtenir satisfaction dans la procédure de
 taxation ou de réclamation ou lorsqu'il ou elle a entravé l'instruction de la Commission cantonale des recours en matière fiscale par son attitude dilatoire.
-
-661.11
-
-106
-
 3
 
 La Commission des recours en matière fiscale peut renoncer à prononcer des
@@ -5455,6 +5431,11 @@ qui lui ont été occasionnés. L'Intendance cantonale des impôts et les commun
 Art. 201
 1
 Les décisions sur recours peuvent faire l'objet d'un recours au Tribunal administratif.
+
+105
+
+661.11
+
 2
 
 La personne contribuable, la commune, l'Intendance cantonale des impôts et,
@@ -5485,11 +5466,6 @@ lorsqu'un crime ou un délit a influé sur la décision, la décision sur récla
 La révision est exclue lorsque la personne requérante a invoqué des motifs
 qu'elle aurait déjà pu faire valoir au cours de la procédure ordinaire si elle avait
 fait preuve de toute la diligence raisonnablement exigible.
-
-107
-
-661.11
-
 Art. 203
 Délai
 1
@@ -5505,6 +5481,11 @@ sur recours est de la compétence de l'autorité qui a rendu ces décisions.
 2
 
 S'il existe un motif de révision, l'autorité annule la décision, la décision sur réclamation ou la décision sur recours antérieures et statue à nouveau.
+
+661.11
+
+106
+
 3
 
 Le rejet de la demande de révision et la nouvelle décision, la nouvelle décision sur réclamation ou la nouvelle décision sur recours peuvent être attaqués
@@ -5536,11 +5517,6 @@ fiscale lui permettent d'établir qu'une taxation n'a pas été effectuée, alor
 qu'elle aurait dû l'être, ou qu'une taxation entrée en force est incomplète ou
 qu'une taxation non effectuée ou in complète est due à un crime ou à un délit, il
 est procédé au rappel de l'impôt qui n'a pas été perçu, y compris les intérêts.
-
-661.11
-
-108
-
 2
 
 Lorsque la personne contribuable a déposé une déclaration complète et précise concernant son revenu, sa fortune, son bénéfice net ou son capital propre,
@@ -5553,6 +5529,11 @@ Péremption
 Le droit d'introduire une procédure de rappel d'impôt s'éteint dix ans après la
 fin de la période fiscale pour laquelle la taxation n'a pas été effectuée, alors
 qu'elle aurait dû l'être, ou pour laquelle la taxation entrée en force était incomplète.
+
+107
+
+661.11
+
 2
 
 L'introduction d'une procédure de poursuite pénale pour soustraction d'impôt
@@ -5586,11 +5567,6 @@ Il n'est pas alloué de dépens.
 
 Au surplus, les dispositions concernant les principes généraux de procédure,
 les procédures de taxation et de recours s'appliquent par analogie.
-
-109
-
-661.11
-
 Art. 208a * Rappel d’impôt simplifié pour les héritiers
 1
 Chacun des héritiers et héritières a droit, indépendamment des autres, au
@@ -5608,6 +5584,11 @@ qu’il ou elle s’efforce d’acquitter le rappel d’impôt dû.
 Le rappel d’impôt est calculé sur les trois périodes fiscales précédant l’année
 du décès conformément aux dispositions sur la taxation ordinaire et est perçu
 avec les intérêts moratoires.
+
+661.11
+
+108
+
 3
 
 Le rappel d’impôt simplifié est exclu en cas de liquidation officielle de la succession ou de liquidation de la succession selon les règles de la faillite.
@@ -5645,11 +5626,6 @@ l'usufruitier ou de l'usufruitière.
 
 Les faits déterminant la taxation sont établis et mentionnés dans l'inventaire
 fiscal.
-
-661.11
-
-110
-
 Art. 211
 Mesures conservatoires
 1
@@ -5663,6 +5639,11 @@ l'interdiction de disposer peuvent être ordonnées.
 3
 
 L'autorité chargée de l'apposition des scellés ou le notaire dressant l'inventaire avisent la préfecture des infractions commises lors de la mise sous scellés ou de l'établissement de l'inventaire.
+
+109
+
+661.11
+
 Art. 212
 Obligation de collaborer et indication des dispositions applicables
 1
@@ -5696,11 +5677,6 @@ générale doivent assister à l'inventaire. *
 
 Le notaire chargé de l'inventaire rend les tiers et les héritiers attentifs aux dispositions légales fédérales et cantonales qui sont applicables, ainsi qu'aux
 suites pénales de la violation de ces dispositions.
-
-111
-
-661.11
-
 Art. 213
 Obligation de renseigner et de délivrer des attestations
 1
@@ -5712,6 +5688,11 @@ l'apposition des scellés, ainsi qu'au notaire dressant l'inventaire.
 Toutes les personnes participant à l'apposition des scellés et à l'établissement
 de l'inventaire sont tenues de renseigner les autorités chargées de l'exécution
 de la présente loi.
+
+661.11
+
+110
+
 3
 
 Au surplus, l'obligation de renseigner et de fournir des attestations dans la
@@ -5746,11 +5727,6 @@ prend les frais à sa charge lorsque la personne décédée et le conjoint survi
 ou la conjointe survivante ne possédaient ensemble qu’une fortune brute minime. *
 
 6.9 Dispositions d'exécution
-
-661.11
-
-112
-
 Art. 215
 1
 Au surplus, le Conseil-exécutif règle la procédure, en particulier
@@ -5760,8 +5736,6 @@ c
 d
 e
 f
-g*
-h
 
 la procédure d'appel électronique (art. 155),
 les enregistrements sur des supports de données ou d'images et les
@@ -5771,6 +5745,14 @@ la procédure de taxation et les délais de dépôt de la déclaration d'impôt
 (art. 170),
 le partage de la valeur officielle des forces hydrauliques (art. 179),
 la répartition des frais entre le canton et les communes (art. 150 et 180),
+
+111
+
+661.11
+
+g*
+h
+
 le montant de la commission de perception (art. 186),
 la procédure d'inventaire et la valeur minimale de fortune entraînant obligatoirement l'établissement d'un inventaire, ainsi que les frais de la procédure d'inventaire (art. 209ss).1)
 
@@ -5799,19 +5781,10 @@ Soustraction consommée
 Est punie d'une amende
 a
 
-1)
-
 la personne contribuable, qui, intentionnellement ou par négligence, fait
 en sorte qu'une taxation ne soit pas effectuée alors qu'elle devrait l'être,
 ou qu'une taxation entrée en force soit incomplète,
-Ancienne lettre g
-
-113
-
-661.11
-
 b
-
 la personne qui, tenue de percevoir un impôt à la source, ne le retient pas
 ou ne retient qu'un montant insuffisant, que ce soit intentionnellement ou
 par négligence,
@@ -5821,6 +5794,15 @@ la personne qui, intentionnellement ou par négligence, obtient une restitution 
 En règle générale, l'amende est fixée au montant de l'impôt soustrait. En cas
 de faute légère, l'amende peut être réduite jusqu'au tiers de ce montant; en cas
 de faute grave, elle peut être au plus fixée au triple du montant soustrait.
+
+1)
+
+Ancienne lettre g
+
+661.11
+
+112
+
 3
 
 Lorsque la personne contribuable dénonce spontanément et pour la première
@@ -5858,11 +5840,6 @@ les cas graves ou en cas de récidive.
 Lorsqu’une personne au sens de l’alinéa 1 se dénonce spontanément et pour
 la première fois et que les conditions prévues à l’article 217, alinéa 3, lettres a
 et b sont remplies, il est renoncé à la poursuite pénale et la responsabilité soli daire est supprimée. *
-
-661.11
-
-114
-
 Art. 220
 Contraventions commises dans la procédure d'inventaire
 1
@@ -5876,6 +5853,11 @@ la personne qui incite à un tel acte ou y prête assistance.
 2
 L'amende est de 10'000 francs au plus; elle est de 50'000 francs au plus dans
 les cas graves ou en cas de récidive.
+
+113
+
+661.11
+
 3
 
 La tentative de dissimulation ou de distraction de biens successoraux est
@@ -5912,11 +5894,6 @@ ou une tentative de soustraction d'impôt a été commise au profit d'une person
 
 Lorsqu'une personne morale a incité, prêté assistance ou participé, dans
 l'exercice de son activité, à la soustraction commise par un tiers, les dispositions pénales correspondantes lui sont applicables par analogie.
-
-115
-
-661.11
-
 3
 
 La poursuite pénale des organes ou des représentants de la personne morale
@@ -5925,6 +5902,11 @@ en vertu de l'article 219 est réservée.
 
 Les alinéas 1 à 3 s'appliquent par analogie aux collectivités et établissements
 de droit étranger et aux communautés de personnes étrangères sans personnalité juridique.
+
+661.11
+
+114
+
 Art. 222a * Dénonciation spontanée des personnes morales
 1
 Lorsqu’une personne morale assujettie à l’impôt dénonce spontanément et
@@ -5965,15 +5947,6 @@ pénale.
 Lorsque d’anciens membres des organes ou d’anciens représentants de la
 personne morale dénoncent pour la première fois une soustraction d’impôt
 dont aucune autorité fiscale n’a connaissance, il est renoncé à la poursuite pénale de la personne morale, ainsi que de tous les membres des organes et représentants anciens ou actuels. Leur responsabilité solidaire est supprimée.
-
-1)
-
-RS 221.301
-
-661.11
-
-116
-
 5
 
 Pour toute dénonciation spontanée ultérieure, l’amende est réduite au cinquième de l’impôt soustrait lorsque les conditions prévues à l’alinéa 1 sont
@@ -5982,6 +5955,14 @@ remplies.
 
 Lorsqu’une personne morale cesse d’être assujettie à l’impôt en Suisse, elle
 ne peut plus déposer de dénonciation spontanée.
+
+1)
+
+RS 221.301
+
+115
+
+661.11
 
 7.2 Délits
 Art. 223
@@ -6021,16 +6002,16 @@ impôts à la source. Cette disposition s’applique également aux cas visés a
 articles 219, alinéa 3, et 222a, alinéas 3 et 4. *
 
 7.3 Procédure pénale
-
-117
-
-661.11
-
 Art. 225 * Compétences
 1
 La procédure en soustraction d’impôts, la procédure en violation des obligations en procédure et la procédure relative aux contraventions en matière d’inventaire peuvent être menées conjointement à une procédure de taxation, une
 procédure de rappel d’impôt ou une procédure de recours conformément à la
 présente loi.
+
+661.11
+
+116
+
 2
 
 La procédure pénale pour fraude fiscale ou pour détournement d’impôts à la
@@ -6079,20 +6060,20 @@ de brefs motifs.
 3
 La personne concernée est invitée à s’exprimer avant sa condamnation sur
 les griefs retenus à son encontre. *
-1)
-
-RS 312.0
-
-661.11
-
-118
-
 4
 
 Les moyens de preuve rassemblés dans le cadre de la procédure en rappel
 d’impôt peuvent être utilisés dans la procédure pénale pour soustraction d’impôt uniquement s’ils n’ont pas été rassemblés sous peine de taxation d’office
 (art. 174, al. 2) ni sous peine d’amende pour violation d’une obligation en procédure. Au surplus, les moyens de preuve prévus à l’article 19, alinéa 1 LPJA
 sont recevables. *
+1)
+
+RS 312.0
+
+117
+
+661.11
+
 5
 
 Les frais sont mis à la charge de la personne contribuable lorsque celle-ci est
@@ -6139,9 +6120,9 @@ La prescription de la poursuite pénale ne court plus dès que l’autorité can
 Les prétentions au paiement des amendes et des frais se prescrivent par dix
 ans à compter de l'entrée en force de la décision ou du jugement.
 
-119
-
 661.11
+
+118
 
 8 Perception, garanties et remise
 8.1 Compétences
@@ -6203,14 +6184,13 @@ a
 le jour où la personne contribuable qui entend quitter durablement la
 Suisse prend des dispositions en vue de son départ,
 
-661.11
+119
 b
 c
 d
 e
 
-120
-
+661.11
 lors de la réquisition de la radiation du registre du commerce d'une personne morale assujettie à l'impôt,
 dès qu'une personne contribuable sans domicile en Suisse cesse d'avoir
 une entreprise ou une participation à une entreprise, un établissement
@@ -6253,9 +6233,9 @@ permis d'établissement, sont, au regard du droit fiscal, domiciliés ou en séj
 dans le canton de Berne ne sont pas soumis à la perception des impôts par
 tranches.
 
-121
-
 661.11
+
+120
 
 2
 
@@ -6304,9 +6284,9 @@ Exécution forcée
 Lorsque les impôts passés en force, les émoluments ou les amendes ne sont
 pas acquittés après la sommation, une procédure de poursuite est introduite.
 
-661.11
+121
 
-122
+661.11
 
 2
 
@@ -6360,9 +6340,9 @@ conséquences particulièrement dures, tout ou partie des montants dus peuvent
 
 RS 281.1
 
-123
-
 661.11
+
+122
 
 2
 
@@ -6415,9 +6395,9 @@ Les montants d’impôt déjà acquittés ne peuvent être remis que si leur pai
 
 Une taxation entrée en force ne peut pas être vérifiée en procédure de remise.
 
-661.11
+123
 
-124
+661.11
 
 Art. 240b * Motifs de remise
 1
@@ -6463,9 +6443,9 @@ est surendettée, de sorte qu’une remise d’impôt bénéficierait avant tout
 ses autres créanciers et créancières de même rang, à moins qu’ils abandonnent leurs créances dans une mesure équivalente;
 privilégie d’autres créanciers et créancières de même rang durant la période déterminante;
 
-125
-
 661.11
+
+124
 
 e*
 
@@ -6508,23 +6488,22 @@ personnels de remise de la personne contribuable.2)
 5
 
 L'acquisition d'un immeuble à la suite d'une vente forcée ne donne pas naissance à une hypothèque légale au sens du 1er alinéa, lettre b.3)
-Art. 242
+
 1)
 2)
 3)
-
-Sûretés
 
 RSB 211.1
 Anciens alinéas 3 et 4
 Anciens alinéas 3 et 4
 
+125
+
 661.11
 
-126
-
+Art. 242
+Sûretés
 1
-
 Si la personne contribuable n'a pas de domicile en Suisse ou que le paiement
 de l'impôt ou de l'amende paraît menacé, l'Intendance cantonale des impôts
 peut exiger des sûretés pour les impôts cantonaux et les impôts communaux
@@ -6575,17 +6554,19 @@ paiement a eu lieu.
 
 Le rejet de la demande en restitution par l'Intendance cantonale des impôts
 ouvre les mêmes voies de droit qu'une décision de taxation.
-4
 
-Le droit à la restitution s'éteint dix ans après la fin de l'année au cours de la quelle a eu lieu le paiement.
 1)
 
 RS 281.1
 
-127
-5
-
 661.11
+
+126
+
+4
+
+Le droit à la restitution s'éteint dix ans après la fin de l'année au cours de la quelle a eu lieu le paiement.
+5
 
 Les impôts peuvent aussi être restitués par compensation. *
 
@@ -6632,6 +6613,10 @@ paiement (art. 239s.),
 les montants minimums de perception et de restitution,
 l'élimination de créances irrécouvrables.
 
+127
+
+661.11
+
 9 Impôts communaux
 9.1 Souveraineté fiscale
 Art. 247
@@ -6639,11 +6624,6 @@ Communes
 1
 Les communes municipales, les communes mixtes et leurs sections peuvent
 prélever des impôts communaux.
-
-661.11
-
-128
-
 2
 
 Le prélèvement des impôts paroissiaux est réglé par la loi sur les impôts paroissiaux du 16 mars 19941).
@@ -6687,20 +6667,19 @@ un impôt à la source sur les revenus de personnes physiques et de personnes mo
 2
 Lorsque les impôts cantonaux sont prélevés à la source sur des revenus déterminés de personnes physiques ou morales, les impôts communaux sont
 également perçus selon les dispositions applicables aux impôts cantonaux.
+1)
+
+RSB 415.0
+
+661.11
+
+128
+
 Art. 250
 Calcul de l'impôt
 1
 Les barèmes et les éléments imposables retenus pour les impôts cantonaux
 ainsi que les éventuels allégements fiscaux accordés pour les impôts cantonaux valent également pour les impôts communaux.
-
-1)
-
-RSB 415.0
-
-129
-
-661.11
-
 2
 
 La quotité de l'impôt est un multiplicateur de l'impôt simple. Elle s'applique
@@ -6743,19 +6722,18 @@ Lorsqu’une personne contribuable possède une fortune immobilière privée
 dans une autre commune que la commune compétente désignée à l’article
 165, les impôts sont en principe partagés entre les communes conformément
 aux règles du droit fédéral concernant l’interdiction de la double imposition. *
-2
-
-Le Conseil-exécutif édicte les dispositions d'exécution requises et fixe l'émolument à payer par la commune de situation de l'immeuble. Il est en particulier
-habilité à introduire une procédure de communication des prétentions fiscales.
-
 1)
 
 RS 642.14
 
+129
+
 661.11
 
-130
+2
 
+Le Conseil-exécutif édicte les dispositions d'exécution requises et fixe l'émolument à payer par la commune de situation de l'immeuble. Il est en particulier
+habilité à introduire une procédure de communication des prétentions fiscales.
 Art. 254
 
 2 Entreprises, immeubles commerciaux et établissements
@@ -6799,17 +6777,17 @@ Art. 256
 1
 Lorsqu'un gain immobilier est réalisé dans plusieurs communes, ces dernières se partagent l'impôt sur les gains immobiliers proportionnellement à leur
 part de la valeur officielle ou à la part du gain total qui leur revient.
+
+661.11
+
+130
+
 2
 
 Les pertes immobilières (art. 143) sont déduites des gains immobiliers taxés
 dans la même commune. L'excédent éventuel de pertes est déduit des gains
 sur lesquels la personne contribuable a été taxée dans d'autres communes
 bernoises, proportionnellement aux gains nets. L'imputation des pertes d'exploitation (art. 143, 2e al.) s'applique par analogie. *
-
-131
-
-661.11
-
 3
 
 Lors de la taxation de gains immobiliers dont l'imposition a été différée, le partage entre les communes a lieu proportionnellement aux parts du gain total qui
@@ -6848,27 +6826,24 @@ La personne économiquement détentrice de droits et de constructions non
 inscrits au registre foncier (art. 52, 1 er al., lit. d à f ) est assujettie à la taxe immobilière pour ces éléments.
 4
 
-La taxe immobilière n'est pas perçue
-
 a
+
+La taxe immobilière n'est pas perçue
+lorsque le droit fédéral exclut l'imposition;
+
+131
+
+661.11
+
 b*
 
-c*
-
-lorsque le droit fédéral exclut l'imposition;
 sur les bâtiments publics et administratifs, les églises, les synagogues et
 les presbytères (y compris les assises, cours et chemins) du canton, des
 communes et de leurs sections, des conférences régionales et des syndicats de communes, des communes bourgeoises, des paroisses et des
 paroisses générales ainsi que des collectivités reconnues au sens de la
 loi sur les communautés israélites;
-…
-
-661.11
-
-132
-
+c* …
 5
-
 Les autres dispositions de la présente loi qui règlent les exonérations ne sont
 pas applicables.
 Art. 260
@@ -6911,6 +6886,11 @@ taxe doit être utilisé pour financer des installations ou des manifestations t
 
 Les personnes physiques non domiciliées dans la commune sont assujetties
 à la taxe sur les nuitées passées sur le territoire de la commune.
+
+661.11
+
+132
+
 3
 
 La taxe est prélevée sur chaque nuitée. Les propriétaires et les usufruitiers,
@@ -6920,11 +6900,6 @@ de longue durée peuvent être taxés sur la base d'un forfait annuel.
 
 Les entreprises hôtelières et les particuliers qui hébergent des touristes ou
 leur louent des logements sont solidairement responsables de l'impôt.
-
-133
-
-661.11
-
 Art. 264
 Taxe pour la promotion du tourisme
 1
@@ -6966,16 +6941,15 @@ Les personnes physiques et les personnes morales qui, à la fin de l’année ci
 Le produit de l’impôt alimente un financement spécial de la commune et est
 affecté au financement de mesures propres à garantir le maintien d’une proportion équilibrée de résidences principales et de résidences secondaires, à promouvoir l’hôtellerie et à maximiser le taux d’occupation des résidences secondaires.
 
+133
+
+661.11
+
 9.4 Procédure
 Art. 266
 Voies de droit
 1
 La commune fixe les impôts communaux facultatifs.
-
-661.11
-
-134
-
 2
 
 La décision de taxation peut faire l'objet d'une réclamation. Lorsque la perception d'une taxe de promotion du tourisme est confiée à une autre collectivité, la réclamation est traitée soit par le conseil communal soit par l'autorité qu'il
@@ -7014,19 +6988,18 @@ pas la perception des impôts au canton.
 
 Une autre répartition contractuelle des tâches selon l'article 246, 1 er alinéa,
 lettres e et f est réservée.
+
+661.11
+
+134
+
 Art. 270 * Garantie
 1
 Il existe, en faveur de la commune,
 a
 
 une hypothèque légale au sens de l’article 109a, lettre a LiCCS pour garantir l’impôt sur la fortune frappant les immeubles et les forces hydrauliques;
-
-135
-
-661.11
-
 b
-
 une hypothèque légale au sens de l’article 109a, lettre b LiCCS pour garantir l’impôt sur les gains immobiliers;
 c
 une hypothèque légale au sens de l’article 109a, lettre c LiCCS pour garantir la taxe immobilière.
@@ -7057,6 +7030,11 @@ des personnes physiques est régie par le nouveau droit.
 
 Une déclaration d'impôt remplie conformément aux dispositions réglant l'évaluation bisannuelle praenumerando doit être déposée en 2001. Cette déclaration d'impôt peut être prise en compte pour estimer le montant de l'impôt dû
 dans le cadre de la perception provisoire selon l'article 233.
+
+135
+
+661.11
+
 Art. 273
 Revenus extraordinaires réalisés en 1999 et 2000
 1
@@ -7064,15 +7042,6 @@ Les revenus extraordinaires réalisés durant les années 1999 et 2000 ou lors
 d'un exercice clos au cours de ces années sont soumis à un impôt annuel entier pour l'année fiscale où ils ont été acquis, selon le barème de l'article 46 de
 la loi du 29 octobre 1944 sur les impôts directs de l'Etat et des communes 1).
 Les articles 47 et 47a de la loi en question sont réservés.
-
-1)
-
-RSB 661.11
-
-661.11
-
-136
-
 2
 
 Sont considérés comme des revenus extraordinaires les prestations en capital, les indemnités en capital remplaçant des prestations périodiques, les amortissements et les provisions justifiés par l'usage commercial qui n'ont pas été
@@ -7095,30 +7064,37 @@ pour la période fiscale 1999/ 2000. Les taxations déjà entrées en force sero
 révisées en faveur de la personne contribuable.
 2
 
+Sont considérés comme des charges extraordinaires
+
 a
 
-Sont considérés comme des charges extraordinaires
+b
+c*
+
+1)
 
 les frais d'entretien d'immeubles, dans la mesure où ils excèdent chaque
 année le montant de la déduction forfaitaire. Pour les immeubles faisant
 partie de la fortune privée qui sont essentiellement utilisés à des fins commerciales ou professionnelles et pour les immeubles faisant partie de la
 fortune commerciale, la déduction forfaitaire est calculée sur la base d'un
 rendement brut de six pour cent de la valeur officielle de l'année correspondante;
-b
 les cotisations de l'assuré versées à des institutions de prévoyance professionnelle pour le rachat d'années de cotisation;
-c * les frais de maladie, d'accident, d'invalidité, de formation continue et de
+les frais de maladie, d'accident, d'invalidité, de formation continue et de
 reconversion professionnelles, dans la mesure où ils dépassent les frais
 déjà pris en compte.
+
+RSB 661.11
+
+661.11
+
+136
+
 3
+
 Les charges extraordinaires découlant d'une activité lucrative indépendante
 doivent d'abord être compensées avec les revenus extraordinaires provenant
 d'une activité lucrative indépendante. Les éventuels excédents de charges
 doivent être traités selon le 1er alinéa.
-
-137
-
-661.11
-
 Art. 275
 Taxation intermédiaire selon l'ancien droit
 1
@@ -7155,19 +7131,18 @@ des pertes.
 Les pertes des années 1993 à 2000 qui n'ont pas encore été prises en
 compte lors du calcul du revenu imposable peuvent être déduites du revenu
 imposable de la période fiscale 2001.
-Art. 277
-Immeubles et forces hydrauliques
-1
-La période d'évaluation selon l'ancien droit reste applicable aux valeurs officielles des immeubles non agricoles et des forces hydrauliques.
-
 1)
 
 RSB 661.11
 
+137
+
 661.11
 
-138
-
+Art. 277
+Immeubles et forces hydrauliques
+1
+La période d'évaluation selon l'ancien droit reste applicable aux valeurs officielles des immeubles non agricoles et des forces hydrauliques.
 2
 
 Les servitudes d'interdiction de construire constituées ou prolongées en vertu
@@ -7212,20 +7187,19 @@ d'aliéner des immeubles.
 
 L'impôt sur l'excédent de liquidation obtenu par l'actionnaire est réduit dans la
 même proportion.
-
 1)
 
 Abrogé, actuellement D du 22.1.1997 concernant l'évaluation officielle des immeubles et des
 forces hydrauliques; RSB 661.543
 
-139
-
 661.11
+
+138
 
 4
 
 La liquidation et la radiation de la société immobilière doivent intervenir au
-plus tard dans le délai imparti par la loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct1).
+plus tard dans le délai imparti par la loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct2).
 5
 
 Lorsque l'actionnaire acquiert d'une société immobilière d'actionnaires-locataires, en propriété par étages et contre cession de ses droits de participation,
@@ -7247,13 +7221,13 @@ concernées avant le 1er janvier 2000 et réalise ces bénéfices avant le 1 er 
 Pour les participations détenues avant le 1 er janvier 2000, les valeurs déterminantes pour l'impôt sur le bénéfice, au début de l'exercice commercial qui est
 clos pendant l'année civile 2000, sont considérées comme coût d'investissement.
 
-1)
+2)
 
 RS 642.11
 
-661.11
+139
 
-140
+661.11
 
 3
 
@@ -7290,9 +7264,9 @@ qui ont été inscrites au registre foncier avant le 1 er janvier 1975, la dédu
 pour durée de possession se calcule, en cas de revente, selon l'article 144, 2 e
 alinéa.
 
-141
-
 661.11
+
+140
 
 Art. 285
 Prestations périodiques antérieures à 1975
@@ -7342,9 +7316,9 @@ la créance fiscale est née avant l'entrée en vigueur de la présente loi.
 Les dispositions de droit pénal fiscal s'appliquent dès l'entrée en vigueur de la
 présente loi, même si l'infraction a été consommée avant cette date.
 
-661.11
+141
 
-142
+661.11
 
 Art. 288 * Assurances à prime unique
 1
@@ -7409,12 +7383,13 @@ RSB 211.1
 RSB 415.0
 Abrogée par L cantonale du 11. 6. 2008 sur les allocations familiales (LCAFam); RSB 832.71
 
-143
+661.11
 4.
 5.
 6.
 
-661.11
+142
+
 Décret du 6 septembre 1956 concernant la répartition des valeurs officielles de forces hydrauliques entre les communes intéressées,
 Décret du 18 mai 1971 sur la perception provisoire des impôts et sur les
 tranches,
@@ -7468,9 +7443,9 @@ Cf. ROB 08–28, ch. III., 2.
 Cf. ROB 10–113 dispositions transitoires
 Cf. ROB 10–113 dispositions transitoires
 
-661.11
+143
 
-144
+661.11
 
 T4 Dispositions transitoires de la modification du 23.09.2012 *
 Art. T4-1 *
@@ -7518,9 +7493,9 @@ Art. T4-2
 Rectifié par la Commission de rédaction le 11 mai 2012 en application de l’article 25 de la loi sur
 les publications officielles.
 
-145
-
 661.11
+
+144
 
 4
 
@@ -7556,9 +7531,9 @@ décharge restent valables.
 1.1.2016
 ROB 17-008
 
-661.11
+145
 
-146
+661.11
 
 T7 Dispositions transitoires de la modification du 09.03.2020 *
 Art. T7-1 * Articles 98 et 99
@@ -7581,7 +7556,7 @@ Les alinéas 1 à 3 s'appliquent par analogie aux personnes imposées sur la
 base de l'article 7, alinéa 2 et de l'article 79, alinéa 2.
 Art. T7-2 * Dispositions applicables à compter de 2021
 1
-Les dispositions suivantes s'appliquent à compter du 1er janvier 2021:
+Les dispositions suivantes s'appliquent à compter du 1 er janvier 2021:
 a
 b
 c
@@ -7597,9 +7572,9 @@ Au nom du Grand Conseil,
 le président: Neuenschwander
 le chancelier: Nuspliger
 
-147
-
 661.11
+
+146
 
 Tableau des modifications par date de décision
 Décision
@@ -7820,7 +7795,7 @@ modifié
 08-28
 08-28
 
-661.11
+147
 Décision
 24.02.2008
 24.02.2008
@@ -7867,7 +7842,7 @@ Décision
 24.02.2008
 24.02.2008
 
-148
+661.11
 Entrée en vigueur
 01.01.2008
 01.01.2008
@@ -8055,7 +8030,7 @@ modifié
 08-28
 08-28
 
-149
+661.11
 Décision
 24.02.2008
 24.02.2008
@@ -8102,7 +8077,7 @@ Décision
 23.03.2010
 23.03.2010
 
-661.11
+148
 Entrée en vigueur
 01.01.2008
 01.01.2008
@@ -8290,7 +8265,7 @@ modifié
 10-113
 10-113
 
-661.11
+149
 Décision
 23.03.2010
 23.03.2010
@@ -8337,7 +8312,7 @@ Décision
 23.03.2010
 16.06.2011
 
-150
+661.11
 Entrée en vigueur
 01.01.2011
 01.01.2011
@@ -8525,10 +8500,10 @@ modifié
 10-113
 11-116
 
-151
+661.11
 Décision
 
-661.11
+150
 
 16.06.2011
 16.06.2011
@@ -8717,7 +8692,7 @@ modifié
 13-77
 13-77
 
-661.11
+151
 Décision
 26.03.2013
 26.03.2013
@@ -8764,7 +8739,7 @@ Décision
 26.03.2013
 26.03.2013
 
-152
+661.11
 Entrée en vigueur
 01.01.2016
 01.01.2016
@@ -8952,10 +8927,10 @@ modifié
 13-77
 13-77
 
-153
+661.11
 Décision
 
-661.11
+152
 
 26.03.2013
 26.03.2013
@@ -9185,7 +9160,7 @@ modifié
 
 16-012
 
-661.11
+153
 Décision
 09.09.2015
 09.06.2016
@@ -9232,7 +9207,7 @@ Décision
 09.03.2020
 09.03.2020
 
-154
+661.11
 Entrée en vigueur
 01.01.2016
 01.04.2017
@@ -9420,7 +9395,7 @@ modifié
 20-074
 20-074
 
-155
+661.11
 Décision
 09.03.2020
 09.03.2020
@@ -9467,7 +9442,7 @@ Décision
 09.03.2020
 09.03.2020
 
-661.11
+154
 Entrée en vigueur
 01.01.2020
 01.01.2020
@@ -9655,7 +9630,7 @@ abrogé
 20-074
 20-074
 
-661.11
+155
 Décision
 09.03.2020
 09.03.2020
@@ -9702,7 +9677,7 @@ Décision
 09.03.2020
 09.03.2020
 
-156
+661.11
 Entrée en vigueur
 01.01.2020
 01.01.2020
@@ -9890,7 +9865,7 @@ modifié
 20-074
 20-074
 
-157
+661.11
 Décision
 09.03.2020
 09.03.2020
@@ -9937,7 +9912,7 @@ Décision
 09.03.2020
 09.03.2020
 
-661.11
+156
 Entrée en vigueur
 01.01.2020
 01.01.2020
@@ -10124,6 +10099,31 @@ introduit
 20-074
 20-074
 20-074
+
+157
+Décision
+10.03.2020
+10.03.2020
+
+661.11
+Entrée en vigueur
+01.03.2021
+01.03.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 149 al. 2a
+Art. 149 al. 3
+
+introduit
+modifié
+
+21-005
+21-005
 
 661.11
 
@@ -11763,6 +11763,8 @@ Art. 142 al. 3
 Art. 146
 Art. 147 al. 1
 Art. 148
+Art. 149 al. 2a
+Art. 149 al. 3
 Art. 149 al. 3
 Art. 149 al. 3
 Art. 151
@@ -11773,8 +11775,6 @@ Art. 164 al. 3
 Art. 164 al. 4
 Art. 164 al. 5
 Art. 164 al. 6
-Art. 165 al. 1
-Art. 165 al. 5
 
 24.02.2008
 09.03.2020
@@ -11808,8 +11808,10 @@ Art. 165 al. 5
 23.03.2010
 24.02.2008
 09.06.2016
+10.03.2020
 28.11.2006
 23.03.2010
+10.03.2020
 23.03.2010
 08.09.2005
 26.03.2013
@@ -11818,8 +11820,6 @@ Art. 165 al. 5
 09.09.2015
 09.09.2015
 09.09.2015
-08.09.2005
-10.04.2008
 
 Entrée en vigueur
 01.01.2008
@@ -11854,8 +11854,10 @@ Entrée en vigueur
 01.01.2011
 01.01.2008
 01.04.2017
+01.03.2021
 01.07.2007
 01.01.2011
+01.03.2021
 01.01.2011
 01.01.2007
 01.01.2014
@@ -11864,8 +11866,6 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2007
-01.01.2009
 
 Modification
 
@@ -11903,6 +11903,8 @@ modifié
 modifié
 modifié
 abrogé
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -11913,8 +11915,6 @@ modifié
 introduit
 introduit
 introduit
-modifié
-modifié
 
 08-28
 20-074
@@ -11948,8 +11948,10 @@ modifié
 10-113
 08-28
 17-008
+21-005
 07-50
 10-113
+21-005
 10-113
 06-39
 13-77
@@ -11958,8 +11960,6 @@ modifié
 16-012
 16-012
 16-012
-06-39
-08-109
 
 661.11
 
@@ -11969,6 +11969,8 @@ Elément
 
 Décision
 
+Art. 165 al. 1
+Art. 165 al. 5
 Art. 167 al. 3
 Art. 168 al. 1, c
 Art. 171 al. 2
@@ -12011,9 +12013,9 @@ Art. 217 al. 4
 Art. 219 al. 3
 Art. 220 al. 1, a
 Art. 220 al. 4
-Art. 221 al. 3
-Art. 222a
 
+08.09.2005
+10.04.2008
 09.03.2020
 24.02.2008
 09.03.2020
@@ -12056,10 +12058,10 @@ Art. 222a
 23.03.2010
 23.03.2010
 23.03.2010
-23.03.2010
-23.03.2010
 
 Entrée en vigueur
+01.01.2007
+01.01.2009
 01.01.2020
 01.01.2008
 01.01.2020
@@ -12102,13 +12104,13 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -12151,9 +12153,9 @@ introduit
 introduit
 modifié
 introduit
-modifié
-introduit
 
+06-39
+08-109
 20-074
 08-28
 20-074
@@ -12196,8 +12198,6 @@ introduit
 10-113
 10-113
 10-113
-10-113
-10-113
 
 167
 
@@ -12211,6 +12211,8 @@ Modification
 
 Référence ROB
 
+23.03.2010
+23.03.2010
 14.12.2004
 23.03.2010
 14.12.2004
@@ -12227,6 +12229,8 @@ Référence ROB
 26.03.2013
 
 Entrée en vigueur
+01.01.2011
+01.01.2011
 01.01.2007
 01.01.2011
 01.01.2007
@@ -12242,6 +12246,8 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 
+Art. 221 al. 3
+Art. 222a
 Art. 223 al. 1
 Art. 223 al. 3
 Art. 224 al. 1
@@ -12284,9 +12290,9 @@ Art. 240c al. 1, e
 Art. 240c al. 1, g
 Art. 240c al. 1, h
 Art. 241 al. 1
-Art. 241 al. 1, b
-Art. 241 al. 2
 
+modifié
+introduit
 modifié
 introduit
 modifié
@@ -12302,6 +12308,8 @@ modifié
 modifié
 introduit
 
+10-113
+10-113
 06-129
 10-113
 06-129
@@ -12362,8 +12370,6 @@ modifié
 09.03.2020
 09.03.2020
 16.06.2011
-09.09.2015
-16.06.2011
 
 01.01.2017
 01.01.2017
@@ -12385,8 +12391,6 @@ modifié
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2012
-01.01.2016
 01.01.2012
 
 introduit
@@ -12410,8 +12414,6 @@ modifié
 modifié
 introduit
 modifié
-modifié
-abrogé
 
 13-77
 13-77
@@ -12433,8 +12435,6 @@ abrogé
 20-074
 20-074
 20-074
-11-116
-16-012
 11-116
 
 661.11
@@ -12445,6 +12445,8 @@ Elément
 
 Décision
 
+Art. 241 al. 1, b
+Art. 241 al. 2
 Art. 241 al. 3
 Art. 244
 Art. 244 al. 5
@@ -12487,9 +12489,9 @@ Titre T5
 Art. T5-1
 Titre T6
 Art. T6-1
-Titre T7
-Art. T7-1
 
+09.09.2015
+16.06.2011
 24.02.2008
 24.02.2008
 24.02.2008
@@ -12532,10 +12534,10 @@ Art. T7-1
 26.03.2013
 24.05.2017
 24.05.2017
-09.03.2020
-09.03.2020
 
 Entrée en vigueur
+01.01.2016
+01.01.2012
 01.01.2008
 01.01.2008
 01.01.2008
@@ -12578,14 +12580,14 @@ Entrée en vigueur
 01.01.2014
 01.04.2017
 01.04.2017
-01.01.2020
-01.01.2020
 
 Modification
 
 Référence ROB
 
 modifié
+abrogé
+modifié
 titre modifié
 introduit
 modifié
@@ -12614,8 +12616,6 @@ introduit
 modifié
 modifié
 modifié
-introduit
-introduit
 introduit
 introduit
 introduit
@@ -12630,6 +12630,8 @@ introduit
 introduit
 introduit
 
+16-012
+11-116
 08-28
 08-28
 08-28
@@ -12672,8 +12674,6 @@ introduit
 13-77
 17-020
 17-020
-20-074
-20-074
 
 169
 
@@ -12683,11 +12683,17 @@ Elément
 
 Décision
 
+Titre T7
+Art. T7-1
 Art. T7-2
 
 09.03.2020
+09.03.2020
+09.03.2020
 
 Entrée en vigueur
+01.01.2020
+01.01.2020
 01.01.2020
 
 Modification
@@ -12695,5 +12701,9 @@ Modification
 Référence ROB
 
 introduit
+introduit
+introduit
 
+20-074
+20-074
 20-074

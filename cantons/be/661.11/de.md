@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/189889/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/202054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 661.11
 
 Steuergesetz (StG)
-vom 21.05.2000 (Stand 01.01.2020)
+vom 21.05.2000 (Stand 01.03.2021)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 103 Absatz 1 und Artikel 113 Absätze 1 und 2 der
@@ -1581,8 +1581,8 @@ b*
 Kapitalleistungen aus Vorsorge,
 Zahlungen bei Tod sowie für bleibende körperliche und gesundheitliche
 Nachteile.
-c* …
-d* …
+c–d *
+…
 2
 Für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie
 für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und
@@ -1611,6 +1611,10 @@ zu versteuernde Kapitalleistung in CHF
 
 211'300
 
+1,80 für die weiteren
+
+316'900
+
 661.11
 
 34
@@ -1618,10 +1622,6 @@ zu versteuernde Kapitalleistung in CHF
 Einfache Steuer in Prozent
 
 zu versteuernde Kapitalleistung in CHF
-
-1,80 für die weiteren
-
-316'900
 
 1,90 für die weiteren
 
@@ -3067,17 +3067,13 @@ Pflichtwandelanleihen und Anleihen mit Forderungsverzicht nach Artikel
 11 Absatz 4 BankG,
 Schuldinstrumente zur Verlusttragung bei Insolvenzmassnahmen im Sinne der Artikel 28 bis 32 BankG.
 
-Art. 98 *
-
-…
-
-Art. 99 *
-
-…
+Art. 98–99 *
 
 1)
 
 SR 952.0
+
+…
 
 661.11
 
@@ -3273,24 +3269,18 @@ Art. 114
 Berechnung des Quellensteuerabzugs *
 1
 Der Quellensteuerabzug wird auf der Grundlage der für die Einkommenssteuer natürlicher Personen geltenden Steuertarife festgesetzt; er umfasst die eidgenössischen, kantonalen und kommunalen Steuern. *
-2
-
-Bei der Berechnung des Abzugs werden Pauschalen für die Berufskosten
-(Art. 31) und für die Versicherungsprämien (Art. 38 Abs. 1 Bst. d, f und g) sowie
-die Sozialabzüge gemäss Artikel 40 berücksichtigt. Die kantonale Steuerverwaltung veröffentlicht die einzelnen Pauschalen. *
-a*
-
-…
 
 661.11
 
 66
 
-b* …
-c* …
-d* …
-e* …
+2
+
+Bei der Berechnung des Abzugs werden Pauschalen für die Berufskosten
+(Art. 31) und für die Versicherungsprämien (Art. 38 Abs. 1 Bst. d, f und g) sowie
+die Sozialabzüge gemäss Artikel 40 berücksichtigt. Die kantonale Steuerverwaltung veröffentlicht die einzelnen Pauschalen. *
 2a
+
 Der Abzug für die in rechtlich und tatsächlich ungetrennter Ehe lebenden
 Ehegatten, die beide erwerbstätig sind, richtet sich nach Tarifen, die ihr Gesamteinkommen (Art. 10 Abs. 1), die Pauschalen und Abzüge gemäss Absatz 2
 sowie den Abzug bei Erwerbstätigkeit beider Ehegatten (Art. 38 Abs. 2) berücksichtigen. *
@@ -3405,11 +3395,7 @@ einem Transport auf der Strasse Lohn oder andere Vergütungen von einer
 Arbeitgeberin oder einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton
 Bern erhalten; davon ausgenommen bleibt die Besteuerung der Seeleute für
 Arbeit an Bord eines Hochseeschiffs. *
-2
-
-…*
-
-3
+2–3
 
 …*
 
@@ -3433,14 +3419,13 @@ b*
 
 50 Prozent der Bruttoeinkünfte bei Künstlerinnen und Künstlern,
 20 Prozent der Bruttoeinkünfte bei Sportlerinnen und Sportlern sowie Referentinnen und Referenten.
+4
+Der mit der Organisation der Darbietung in der Schweiz beauftragte Veranstalter haftet solidarisch für die Steuer.
 
 69
 
 661.11
 
-4
-
-Der mit der Organisation der Darbietung in der Schweiz beauftragte Veranstalter haftet solidarisch für die Steuer.
 Art. 118
 Organe juristischer Personen
 1
@@ -3481,16 +3466,14 @@ Im Ausland wohnhafte Empfängerinnen und Empfänger von Leistungen aus
 privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten
 Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstätte im Kanton
 Bern sind für diese Leistungen steuerpflichtig.
-
-661.11
-
-70
-
 2
 
 Die Steuer beträgt für wiederkehrende Leistungen neun Prozent und für Kapitalleistungen sieben Prozent der Bruttoeinkünfte.
+
+661.11
 Art. 122 *
 
+70
 …
 
 Art. 122a * Mitarbeiterbeteiligungen
@@ -3526,15 +3509,15 @@ Art. 123c * Nachträgliche ordentliche Veranlagung von Amtes wegen
 1
 Bei stossenden Verhältnissen, insbesondere im Zusammenhang mit den im
 Quellensteuersatz einberechneten Pauschalabzügen, kann die kantonale Steuerverwaltung von Amtes wegen eine nachträgliche ordentliche Veranlagung zugunsten oder zulasten der steuerpflichtigen Person verlangen.
+Art. 124 * Aufteilung des Steuerertrages
+1
+Die für quellenbesteuerte Personen im Sinne der Artikel 117 bis 122a abgelieferten Steuern werden zwischen dem Kanton und der anspruchsberechtigten
+Gemeinde gemäss Artikel 251 Absatz 3 im Verhältnis zwei zu eins geteilt. *
 
 71
 
 661.11
 
-Art. 124 * Aufteilung des Steuerertrages
-1
-Die für quellenbesteuerte Personen im Sinne der Artikel 117 bis 122a abgelieferten Steuern werden zwischen dem Kanton und der anspruchsberechtigten
-Gemeinde gemäss Artikel 251 Absatz 3 im Verhältnis zwei zu eins geteilt. *
 Art. 125
 Ausführungsbestimmungen
 1
@@ -3573,11 +3556,16 @@ Steuerpflicht
 Steuerpflichtig sind natürliche und juristische Personen, die *
 a*
 b*
-1)
 
 ein Grundstück oder eine Wasserkraft im Kanton Bern veräussern,
 ein Recht an einem Grundstück oder einer Wasserkraft im Kanton Bern
 einräumen oder veräussern oder
+c * als Miterben oder nach öffentlichem Recht an einem Grundstückgewinn
+beteiligt sind.
+d* …
+2
+Sind mehrere Personen an der Veräusserung beteiligt, ist jede für den veräusserten Eigentumsanteil steuerpflichtig.
+1)
 
 Entspricht dem bisherigen Buchstaben e
 
@@ -3585,13 +3573,6 @@ Entspricht dem bisherigen Buchstaben e
 
 72
 
-c*
-
-als Miterben oder nach öffentlichem Recht an einem Grundstückgewinn
-beteiligt sind.
-d* …
-2
-Sind mehrere Personen an der Veräusserung beteiligt, ist jede für den veräusserten Eigentumsanteil steuerpflichtig.
 3
 
 Die allgemeinen Regelungen zur Steuerpflicht bei der Einkommens- und Vermögenssteuer gelten für die Grundstückgewinnsteuer sinngemäss. *
@@ -3632,13 +3613,7 @@ Gewinnsteuer unterworfen sind
 a
 
 Gewinne aus Grundstückshandel nach Artikel 21 Absatz 4 bzw. nach Artikel 85 Absatz 4,
-
-73
-
-661.11
-
 b
-
 Leistungen für die zeitlich beschränkte Belastung von Grundstücken und
 Wasserkräften mit Dienstbarkeiten, öffentlich-rechtlichen Eigentumsbeschränkungen und für die zeitlich beschränkte Einräumung persönlicher
 Rechte auf Ausbeutung oder Benutzung.
@@ -3646,6 +3621,11 @@ Rechte auf Ausbeutung oder Benutzung.
 Als Rechte auf Ausbeutung gelten insbesondere das Recht auf Abbau von
 Steinen, Kies, Sand, Lehm, Torf, Kohle und andern Mineralien sowie das Recht
 auf Bezug oder Benutzung von Wasser oder Wasserkraft.
+
+73
+
+661.11
+
 Art. 130
 Veräusserung
 1
@@ -3677,17 +3657,6 @@ Unentgeltliche Handänderungen
 Die Besteuerung des Grundstückgewinns wird bei Eigentumswechsel durch
 Schenkung, Erbgang (Erbfolge, Erbteilung, Vermächtnis) oder Erbvorbezug
 aufgeschoben.
-
-1)
-2)
-
-SR 210
-SR 211.412.11
-
-661.11
-
-74
-
 2
 
 Die Erwerberinnen oder Erwerber treten in bezug auf sämtliche latenten Steuerlasten in die Rechtsstellung ihrer Rechtsvorgängerinnen bzw. Rechtsvorgänger ein. Latente Steuerlasten ergeben sich aus allen auf dem Grundstück erzielten Gewinnen, deren Besteuerung bisher aufgeschoben worden ist.
@@ -3695,14 +3664,24 @@ Die Erwerberinnen oder Erwerber treten in bezug auf sämtliche latenten Steuerla
 
 Ein Erbvorbezug gilt noch als unentgeltlich, wenn die Leistung der übernehmenden Person ausschliesslich besteht
 a
+b
+c
+1)
+2)
 
 in der Übernahme von aufhaftenden Grundpfandforderungen zu Gunsten
 Dritter,
-b
 in der Vereinbarung einer Verpfründung zu Gunsten der abtretenden Person,
-c
 in der Verpflichtung zu Ausgleichsleistungen an Miterbinnen und Miterben.
+SR 210
+SR 211.412.11
+
+661.11
+
+74
+
 4
+
 Leistungen, welche über die in Absatz 3 genannten Ausnahmen hinausgehen,
 führen zur Entgeltlichkeit des ganzen Rechtsgeschäfts.
 Art. 132
@@ -3722,11 +3701,6 @@ Grenzbereinigung, Arrondierung landwirtschaftlicher Heimwesen sowie
 bei Landumlegungen im Enteignungsverfahren oder bei drohender Enteignung.
 2
 Absatz 1 Buchstabe a findet auf die durch Veräusserung wieder eingebrachten Abschreibungen sinngemäss Anwendung.
-
-75
-
-661.11
-
 Art. 133
 b Übriges Geschäftsvermögen und Umstrukturierungen
 1
@@ -3742,6 +3716,11 @@ b * Umstrukturierungen von Personenunternehmungen (Art. 22) und von juristischen
 c * Umstrukturierungen von Vorsorgeeinrichtungen (Art. 83 Abs. 1 Bst. e).
 2
 Absatz 1 Buchstabe a findet auf die durch Veräusserung wieder eingebrachten Abschreibungen sinngemäss Anwendung.
+
+75
+
+661.11
+
 Art. 134
 c Privatvermögen und Eigentumswechsel unter Ehegatten
 1
@@ -3768,15 +3747,6 @@ Ein Steueraufschub gilt nur soweit, als die Anlagekosten des Ersatzgrundstückes
 2
 
 Soweit der Erlös die Reinvestition übersteigt, wird der Unterschied als Rohgewinn besteuert.
-
-1)
-
-SR 210
-
-661.11
-
-76
-
 Art. 136
 Besteuerung
 1
@@ -3795,6 +3765,14 @@ bzw. das übernommene Grundstück betreffende Gewinnberechnung einbezogen und al
 
 Steht ein ausserkantonaler aufgeschobener Rohgewinn dem Kanton Bern zur
 Besteuerung zu, wird er bei der Weiterveräusserung des bernischen Ersatzgrundstücks besteuert, sofern nicht erneut ein Steueraufschubstatbestand vorliegt. *
+
+1)
+
+SR 210
+
+661.11
+
+76
 
 5.2 Gewinnberechnung und Besitzesdauerabzug
 Art. 137
@@ -3824,11 +3802,6 @@ wird.
 
 Beim Tausch gilt der Tauschpreis als Erlös, sofern er nicht wesentlich vom
 Verkehrswert abweicht. Ist der Tauschpreis nicht oder nicht angemessen festgesetzt worden, gilt der Verkehrswert als Erlös.
-
-77
-
-661.11
-
 4
 
 Vom Erlös ist der Betrag abzuziehen, der Miterben im Sinne der Artikel 28 bis
@@ -3842,6 +3815,15 @@ Erwerbspreis
 Als Erwerbspreis von Grundstücken gilt der im Grundbuch eingetragene oder
 der tatsächlich bezahlte niedrigere Preis. Ein höherer Preis kann nur angerechnet werden, wenn die Vorbesitzerin oder der Vorbesitzer die Grundstückgewinnsteuer und allfällige Strafsteuern aufgrund des wirklichen Erlöses bezahlt
 hat.
+
+1)
+
+SR 211.412.11
+
+77
+
+661.11
+
 2
 
 Bei gemischten Rechtsgeschäften (Schenkung und Erbvorbezug) gilt in Abgrenzung zur Schenkungssteuer der amtliche Wert oder das höhere Entgelt als
@@ -3864,7 +3846,9 @@ a
 b*
 c*
 
-1)
+d*
+e*
+f*
 
 nach erfolgtem Steueraufschub gemäss Artikel 131 der amtliche Wert zum
 Zeitpunkt der Schenkung, des Erbgangs oder des Erbvorbezugs ohne
@@ -3876,16 +3860,6 @@ nach erfolgtem Steueraufschub gemäss Artikel 132 Absatz 1 Buchstabe a,
 Artikel 133 Absatz 1 Buchstabe a und Artikel 134 Absatz 1 Buchstabe a
 die um den aufgeschobenen Rohgewinn gekürzten Anlagekosten des
 Ersatzgrundstücks,
-
-SR 211.412.11
-
-661.11
-d*
-e*
-f*
-
-78
-
 nach erfolgtem Steueraufschub gemäss Artikel 133 Absatz 1 Buchstaben
 b und c der Erwerbspreis, der vor den Umstrukturierungen massgebend
 war,
@@ -3900,6 +3874,11 @@ Art. 141
 1
 Wird ein Grundstück nur zum Teil veräussert oder wird bloss ein Recht an einem Grundstück eingeräumt, so ist der entsprechende Teil des Erwerbspreises
 anzurechnen.
+
+661.11
+
+78
+
 Art. 142
 Aufwendungen
 1
@@ -3913,29 +3892,21 @@ a
 b
 c
 
-d
-e*
-f
-
 Kosten der Handänderung, Verschreibung und Versteigerung,
 Provisionen und Auslagen für die Vermittlung des Kaufs oder Verkaufs,
 Auslagen für dauernde Wertvermehrung am Grundstück wie Neu- und
 Umbauten, Wasserversorgung, Licht- und Heizungsanlagen, Strassenbauten, Bodenverbesserungen und Uferschutzbauten, einschliesslich der
 dafür dem Gemeinwesen oder einem Verband freiwillig geleisteten Beiträge, sowie mit der Behörde vertraglich vereinbarte Bauten auf dem Grundstück wie Kinderspielplätze, gemeinschaftlich genutzte Räume oder andere Einrichtungen,
+d
 Grundeigentümerbeiträge, die der Gemeinde gemäss Gesetz oder
 Gemeindereglement geleistet werden oder entsprechende vertragliche
 Kostenbeiträge,
-von der Grundeigentümerin oder vom Grundeigentümer als Ausgleich für
+e * von der Grundeigentümerin oder vom Grundeigentümer als Ausgleich für
 Planungsvorteile geleistete Mehrwertabgaben,
+f
 gewerbsmässig erbrachte Eigenleistungen zur Verbesserung oder Wertvermehrung, soweit sie ordnungsgemäss verbucht und als Einkommen
 bzw. Gewinn besteuert worden sind,
-
-79
-
-661.11
-
 g
-
 beim Verkauf des Grundstücks durch die Immobiliengesellschaft der nach
 Artikel 130 Absatz 2 Buchstabe a besteuerte Rohgewinn.
 3
@@ -3947,6 +3918,10 @@ c
 Ausgaben für den ordentlichen Unterhalt und die Verwaltung,
 Ausgleichszahlungen infolge Erbteilung oder Erbvorbezug,
 entrichtete Erbschafts- oder Schenkungssteuern.
+
+79
+
+661.11
 
 Art. 143
 Verlustanrechnung
@@ -3979,15 +3954,6 @@ Prozent.
 
 Der Abzug berechnet sich bei Grundstücken, die unter Steueraufschub erworben worden sind, von der letzten besteuerten Veräusserung oder entgeltlichen
 Handänderung ohne Gewinn an.
-
-1)
-
-Durch die Redaktionskommission am 26. November 2010 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
-
-661.11
-
-80
-
 3
 
 Bei Steueraufschub wegen Ersatzbeschaffung findet eine geteilte Berechnung
@@ -3997,10 +3963,18 @@ Art. 145
 Abrundung und Zusammenrechnung
 1
 Für die Steuerberechnung werden Restbeträge des steuerbaren Grundstückgewinns unter 100 Franken nicht mitgerechnet.
+1)
+
+Durch die Redaktionskommission am 26. November 2010 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
+
+661.11
+
+80
+
 2
 
 Für die Besteuerung werden alle während eines Kalenderjahres erzielten
-Grundstückgewinne von mindestens 5200 Franken1) zusammengerechnet.
+Grundstückgewinne von mindestens 5200 Franken2) zusammengerechnet.
 
 5.3 Steuerberechnung
 Art. 146 * Einfache Steuer
@@ -4048,20 +4022,12 @@ Beträgt die Besitzesdauer nach Artikel 144 weniger als fünf Jahre, so erhöht
 sich die Steuer bei einer Besitzesdauer *
 a
 b
-1)
-
-von weniger als 1 Jahr um: 70 Prozent
-von 1 bis weniger als 2 Jahren um: 50 Prozent
-Durch die Redaktionskommission am 26. November 2010 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
-
-81
-
-661.11
-
 c
 d
 e
 
+von weniger als 1 Jahr um: 70 Prozent
+von 1 bis weniger als 2 Jahren um: 50 Prozent
 von 2 bis weniger als 3 Jahren um: 35 Prozent
 von 3 bis weniger als 4 Jahren um: 20 Prozent
 von 4 bis weniger als 5 Jahren um: 10 Prozent.
@@ -4069,11 +4035,19 @@ von 4 bis weniger als 5 Jahren um: 10 Prozent.
 Dieser Zuschlag wird nicht erhoben,
 a
 b
-c
+2)
 
 wenn das Grundstück im Zuge einer Erbschaftsliquidation veräussert
 wird,
 wenn die verkaufende Person aus persönlichen Gründen zu einem Verkauf gezwungen war oder
+Durch die Redaktionskommission am 26. November 2010 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
+
+81
+
+661.11
+
+c
+
 wenn die verkaufende Person nachweist, dass Umstände vorliegen, die
 jede spekulative Absicht ausschliessen.
 
@@ -4091,11 +4065,25 @@ Die kantonale Steuerverwaltung vollzieht dieses Gesetz. Sie sorgt für die richt
 
 Sie führt die Aufsicht über die Gemeinden und Dritte, die am Vollzug beteiligt
 sind.
-3
+2a
 
-Sie betreibt in Zusammenarbeit mit den Gemeinden die Steuerregister für natürliche und juristische Personen. Darin sind insbesondere Angaben über die
-Steuerpflicht, die ZPV-Nummer nach Artikel 6 des Gesetzes vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG) 1), der Zivilstand
-und die Zugehörigkeit zu einer Landeskirche enthalten. *
+Sie betreibt eine Personendatensammlung, in der *
+
+a
+
+Daten der natürlichen und juristischen Personen und ihrer Vertretungen
+bearbeitet werden,
+b
+für natürliche Personen insbesondere die Konfession, Ehepartnerinnen
+und Ehepartner, Partnerinnen und Partner in eingetragener Partnerschaft,
+Massnahmen des Kindes- und Erwachsenenschutzes sowie Angaben
+zum Haushalt enthalten sind, soweit diese Daten vorliegen,
+c
+soweit erforderlich die Angaben gemäss Buchstabe b nach ihrem zeitlichen Verlauf geordnet bearbeitet werden können (Historisierung).
+3
+Sie betreibt zudem in Zusammenarbeit mit den Gemeinden die Steuerregister
+für natürliche und juristische Personen. Darin sind insbesondere Angaben über
+die Steuerpflicht, die ZPV-Nummer, der Zivilstand und die Zugehörigkeit zu einer Landeskirche enthalten. *
 Art. 150
 Aufgaben der Gemeinden
 1
@@ -4106,19 +4094,14 @@ Gesetzgebung und im gegenseitigen Einvernehmen durch die Finanzdirektion
 
 Die Kosten für das steuerrechtliche Verfahren werden unter Berücksichtigung
 der gegenseitigen Dienstleistungen auf Kanton und Gemeinden aufgeteilt.
-
-1)
-
-BSG 152.05
-
-661.11
-
-82
-
 3
 
 Der Regierungsrat setzt die Vergütungen nach Anhörung der Gemeinden
 durch Verordnung fest und bewilligt die erforderlichen Ausgaben abschliessend.
+
+661.11
+
+82
 
 6.2 Verfahrensgrundsätze
 Art. 151 * Subsidiäres Recht
@@ -4156,21 +4139,21 @@ Aufgaben bekannt werden, und über die Verhandlungen in den Behörden Stillschwe
 
 a
 b
+c
+
 1)
 
 Eine Auskunfterteilung an Dritte ist nur zulässig, wenn
 die steuerpflichtige Person eine schriftliche Einwilligung erteilt,
 eine gesetzliche Grundlage im Bundesrecht oder im kantonalen Recht besteht oder
+ein überwiegendes öffentliches Interesse besteht und die Finanzdirektion
+die Auskunfterteilung schriftlich bewilligt.
+
 BSG 155.21
 
 83
 
 661.11
-
-c
-
-ein überwiegendes öffentliches Interesse besteht und die Finanzdirektion
-die Auskunfterteilung schriftlich bewilligt.
 
 Art. 154
 Amtshilfe unter Steuerbehörden
@@ -4212,11 +4195,6 @@ nach diesem Gesetz den steuerpflichtigen Personen zukommenden Verfahrensrechte u
 Sie unterschreiben die Steuererklärung gemeinsam. Ist die Steuererklärung
 nur von einem der beiden Ehegatten unterzeichnet, so wird dem nichtunterzeichnenden Ehegatten eine Frist eingeräumt. Nach deren unbenutztem Ablauf
 wird die vertragliche Vertretung unter Ehegatten angenommen.
-
-661.11
-
-84
-
 3
 
 Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht, wenn ein
@@ -4224,6 +4202,11 @@ Ehegatte innert Frist handelt. Ein von Ehegatten gemeinsam oder von einem
 Ehegatten selbstständig eingelegtes Rechtsmittel kann nur gemeinsam oder
 von demjenigen Ehegatten, der das Rechtsmittel eingelegt hat, zurückgezogen
 werden.
+
+661.11
+
+84
+
 4
 
 Sämtliche Mitteilungen der Steuerbehörden an Ehegatten, die in rechtlich und
@@ -4261,15 +4244,15 @@ Sie sind der kantonalen Steuerverwaltung so vorzulegen, dass sie ohne Hilfsmitte
 
 Wo das Gesetz die persönliche Unterzeichnung vorschreibt, kann der Regierungsrat an Stelle der handschriftlichen Unterzeichnung eine andere Form der
 Unterzeichnung zulassen.
+4
+
+Die von der steuerpflichtigen Person angebotenen Beweise müssen abgenommen werden, soweit sie geeignet sind, die für die Veranlagung erheblichen
+Tatsachen festzustellen.
 
 85
 
 661.11
 
-4
-
-Die von der steuerpflichtigen Person angebotenen Beweise müssen abgenommen werden, soweit sie geeignet sind, die für die Veranlagung erheblichen
-Tatsachen festzustellen.
 Art. 159
 Eröffnung
 1
@@ -4311,16 +4294,16 @@ Art. 161
 Fristen
 1
 Die vom Gesetz bestimmten Fristen können nicht erstreckt werden.
-
-661.11
-
-86
-
 2
 
 Eine von einer Behörde angesetzte Frist wird erstreckt, wenn zureichende
 Gründe vorliegen und das Erstreckungsgesuch innert der Frist gestellt worden
 ist.
+
+661.11
+
+86
+
 3
 
 Ein Fristversäumnis wird entschuldigt, wenn die steuerpflichtige Person die
@@ -4367,15 +4350,13 @@ Das Recht, eine Steuer zu veranlagen, ist 15 Jahre nach Ablauf der Steuerperiode
 5
 
 Bei Grundstückgewinnen beginnt die Verjährungsfrist nach Ablauf des Kalenderjahres, in dem der Gewinn erzielt worden ist.
-
-87
 Art. 163
 Bezugsverjährung
 1
 Steuerforderungen verjähren
 rechtskräftig geworden ist.
+2
 
-661.11
 fünf
 
 Jahre,
@@ -4386,10 +4367,13 @@ die
 
 Veranlagung
 
-2
-
 Stillstand und Unterbrechung der Verjährungsfrist richten sich nach Artikel
 162 Absätze 2 und 3.
+
+87
+
+661.11
+
 3
 
 Die Verjährung tritt in jedem Fall zehn Jahre nach Ablauf des Jahres ein, in
@@ -9716,6 +9700,8 @@ Beschluss
 09.03.2020
 09.03.2020
 09.03.2020
+10.03.2020
+10.03.2020
 
 154
 Inkrafttreten
@@ -9728,6 +9714,8 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.03.2021
+01.03.2021
 
 Element
 Art. 250 Abs. 2, a
@@ -9739,6 +9727,8 @@ Art. 274 Abs. 2, c
 Titel T7
 Art. T7-1
 Art. T7-2
+Art. 149 Abs. 2a
+Art. 149 Abs. 3
 
 Änderung
 geändert
@@ -9750,6 +9740,8 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 
 BAG-Fundstelle
 20-074
@@ -9761,6 +9753,8 @@ BAG-Fundstelle
 20-074
 20-074
 20-074
+21-005
+21-005
 
 155
 
@@ -11553,6 +11547,8 @@ BAG-Fundstelle
 
 163
 Element
+Art. 149 Abs. 2a
+Art. 149 Abs. 3
 Art. 149 Abs. 3
 Art. 149 Abs. 3
 Art. 151
@@ -11596,13 +11592,13 @@ Art. 187 Abs. 2
 Art. 188 Abs. 3
 Art. 206
 Art. 208 Abs. 1
-Art. 208a
-Art. 212 Abs. 4
 
 661.11
 Beschluss
+10.03.2020
 28.11.2006
 23.03.2010
+10.03.2020
 23.03.2010
 08.09.2005
 26.03.2013
@@ -11644,12 +11640,12 @@ Beschluss
 09.03.2020
 23.03.2010
 23.03.2010
-23.03.2010
-01.02.2012
 
 Inkrafttreten
+01.03.2021
 01.07.2007
 01.01.2011
+01.03.2021
 01.01.2011
 01.01.2007
 01.01.2014
@@ -11691,10 +11687,10 @@ Inkrafttreten
 01.01.2020
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2013
 
 Änderung
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -11738,12 +11734,12 @@ geändert
 eingefügt
 Titel geändert
 geändert
-eingefügt
-geändert
 
 BAG-Fundstelle
+21-005
 07-50
 10-113
+21-005
 10-113
 06-39
 13-77
@@ -11785,11 +11781,11 @@ BAG-Fundstelle
 20-074
 10-113
 10-113
-10-113
-12-47
 
 661.11
 Element
+Art. 208a
+Art. 212 Abs. 4
 Art. 214 Abs. 3
 Art. 214 Abs. 4
 Art. 214 Abs. 6
@@ -11833,11 +11829,11 @@ Art. 235
 Art. 237 Abs. 1
 Art. 237 Abs. 3
 Art. 239 Abs. 5
-Art. 240 Abs. 3, a
-Art. 240 Abs. 5
 
 164
 Beschluss
+23.03.2010
+01.02.2012
 22.11.2005
 01.02.2012
 23.03.2010
@@ -11865,6 +11861,8 @@ Beschluss
 26.03.2013
 
 Inkrafttreten
+01.01.2011
+01.01.2013
 01.07.2006
 01.01.2013
 01.01.2011
@@ -11892,6 +11890,8 @@ Inkrafttreten
 01.01.2017
 
 Änderung
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -11919,6 +11919,8 @@ geändert
 eingefügt
 
 BAG-Fundstelle
+10-113
+12-47
 06-40
 12-47
 10-113
@@ -11980,8 +11982,6 @@ geändert
 23.03.2010
 24.02.2008
 24.02.2008
-24.02.2008
-24.02.2008
 
 01.01.2017
 01.01.2017
@@ -11992,8 +11992,6 @@ geändert
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2008
-01.01.2008
 01.01.2008
 01.01.2008
 
@@ -12008,8 +12006,6 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
 
 13-77
 13-77
@@ -12020,13 +12016,13 @@ geändert
 10-113
 10-113
 10-113
-08-28
-08-28
 08-28
 08-28
 
 165
 Element
+Art. 240 Abs. 3, a
+Art. 240 Abs. 5
 Art. 240 Abs. 7
 Art. 240a
 Art. 240b
@@ -12070,11 +12066,11 @@ Art. 270
 Art. 274 Abs. 2, c
 Art. 288
 Titel T1
-Art. T1-1
-Titel T2
 
 661.11
 Beschluss
+24.02.2008
+24.02.2008
 24.02.2008
 23.03.2010
 23.03.2010
@@ -12083,12 +12079,16 @@ Beschluss
 
 Inkrafttreten
 01.01.2008
+01.01.2008
+01.01.2008
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2020
 
 Änderung
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -12096,6 +12096,8 @@ eingefügt
 geändert
 
 BAG-Fundstelle
+08-28
+08-28
 08-28
 10-113
 10-113
@@ -12151,8 +12153,6 @@ eingefügt
 09.03.2020
 23.03.2010
 23.11.2004
-23.11.2004
-24.02.2008
 
 01.01.2012
 01.01.2016
@@ -12187,8 +12187,6 @@ eingefügt
 01.01.2020
 01.01.2011
 01.01.2005
-01.01.2005
-01.01.2008
 
 geändert
 geändert
@@ -12222,8 +12220,6 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 
 11-116
@@ -12259,11 +12255,11 @@ eingefügt
 20-074
 10-113
 05-27
-05-27
-08-28
 
 661.11
 Element
+Art. T1-1
+Titel T2
 Art. T2-1
 Titel T3
 Art. T3-1
@@ -12280,6 +12276,8 @@ Art. T7-2
 
 166
 Beschluss
+23.11.2004
+24.02.2008
 24.02.2008
 23.03.2010
 23.03.2010
@@ -12295,6 +12293,8 @@ Beschluss
 09.03.2020
 
 Inkrafttreten
+01.01.2005
+01.01.2008
 01.01.2008
 01.01.2011
 01.01.2011
@@ -12323,8 +12323,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
+05-27
+08-28
 08-28
 10-113
 10-113
