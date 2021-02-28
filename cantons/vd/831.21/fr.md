@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.21"
 title: "LOI sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2019-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/291638f1-1e59-4dfa-806a-42c1c751bdf1/html"
+version: "2021-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/da57b4ca-531c-4db9-8e59-ffe1a6fc8809/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18532"
 format: "portal-html"
 ---
@@ -53,11 +53,12 @@ décrète
 - a. fixe les règles relatives à l'organisation et à la procédure d'octroi des prestations complémentaires, conformément à l'article 21, alinéa 2, LPC[^1] ;
 - b. pourvoit à l'information de la population sur l'existence des prestations complémentaires, conformément à l'article 21, alinéa 3, LPC ;
 - c. fixe les règles relatives à l'obligation de renseigner, conformément à l'article 24 OPC-AVS/AI[^2] , et au devoir de collaboration des tiers concernés, conformément à l'article 28 LPGA[^4] ;
-- d. fixe le montant de la taxe journalière en home selon l'article 10, alinéa 2, lettres a, LPC ;
+- d. fixe la limite maximale des frais à prendre en considération en raison d'un séjour dans un home selon l'article 10, alinéa 2, lettre a, LPC, y compris pour les bénéficiaires PC hébergés hors du Canton de Vaud ;
 - e. peut fixer le montant de la fortune prise en compte comme revenu selon l'article 11, alinéa 2, LPC ;
 - f. peut, conformément à l'article 14, alinéas 2 , 3 et 7 LPC, fixer les limites au remboursement des frais de maladie et d'invalidité et désigner les frais directement remboursés au fournisseur. Les prestations prises en considération doivent être économiques et adéquates.
+- g. est habilité à procéder à la demande de réduction ou d'augmentation des montants maximaux reconnus au titre de loyers selon l'article 10 alinéa 1quinquies LPC.
 
-<sup>2</sup> Le Conseil d'Etat peut déléguer au département en charge des affaires sociales les compétences énumérées à l'alinéa 1er, lettre f.
+<sup>2</sup> Le Conseil d'Etat peut déléguer au département en charge des affaires sociales les compétences énumérées à l'alinéa 1er, lettres f et g.
 
 ###### Art. 3a Montant reconnu pour les dépenses personnelles[^12]
 
@@ -87,13 +88,15 @@ décrète
 
 <sup>2</sup> Les autorités cantonales et communales, ainsi que les offices à caractère public concernés, sont tenus de fournir gratuitement tous les renseignements nécessaires à l'application de la présente loi.
 
+<sup>3</sup> L'Office vaudois de l'assurance maladie (OVAM) est habilité à communiquer à la Caisse le montant des primes d'assurance-maladie des personnes bénéficiaires PC ou ayant déposé une demande PC. Le règlement fixe les modalités de cette communication.
+
 ###### Art. 7 Répartition des frais[^15]
 
 <sup>1</sup> Les frais d'administration de la Caisse pour l'exécution de la présente loi sont à la charge de l'Etat. Les frais des agences d'assurances sociales sont supportés par les communes.
 
 ###### Art. 8 Procédure et voie de droit[^16]
 
-<sup>1</sup> Les décisions sur oppostition de la Caisse peuvent faire l'objet d'un recours au Tribunal cantonal.
+<sup>1</sup> Les décisions sur opposition de la Caisse peuvent faire l'objet d'un recours au Tribunal cantonal.
 
 ###### Art. 9 Répartition des dépenses et des revenus
 
@@ -126,11 +129,11 @@ décrète
 [^8]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
 [^9]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 [^10]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
-[^11]: Historique: Modif. 2 du 23.09.2014 (Modification Al. 1 d; entrée en vigueur au 01.01.2015) / Modif. 3 du 11.12.2018 (Introduction Al. 2; entrée en vigueur au 01.01.2019) / Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1, d; entrée en vigueur au 01.03.2021; Introduction Al. 1, g; entrée en vigueur au 01.03.2021; Modification Al. 2; entrée en vigueur au 01.03.2021; Introduction Art. 6, Al. 3; entrée en vigueur au 01.03.2021)
-[^12]: Historique: Modif. 2 du 23.09.2014 (Introduction Al. 1 c; entrée en vigueur au 01.01.2015; Introduction Al. 1 a-b; entrée en vigueur au 01.01.2016) / Modif. 4 du 08.12.2020 (Introduction Art. 3, Al. 1, g; entrée en vigueur au 01.03.2021; Modification tArt; entrée en vigueur au 01.03.2021; Introduction Art. 6, Al. 3; entrée en vigueur au 01.03.2021) / Modif. 5 du 04.11.2025 (Modification Al. 1; entrée en vigueur au 01.01.2025; Modification Al. 1, a-c; entrée en vigueur au 01.01.2025; Introduction Al. 1, d; entrée en vigueur au 01.01.2025; Introduction Art. 9b; entrée en vigueur au 01.01.2025)
+[^11]: Historique: Modif. 2 du 23.09.2014 (Modification Al. 1 d; entrée en vigueur au 01.01.2015) / Modif. 3 du 11.12.2018 (Introduction Al. 2; entrée en vigueur au 01.01.2019) / Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1, d; entrée en vigueur au 01.03.2021; Introduction Al. 1, g; entrée en vigueur au 01.03.2021; Modification Al. 2; entrée en vigueur au 01.03.2021)
+[^12]: Historique: Modif. 2 du 23.09.2014 (Introduction Al. 1 c; entrée en vigueur au 01.01.2015; Introduction Al. 1 a-b; entrée en vigueur au 01.01.2016) / Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021) / Modif. 5 du 04.11.2025 (Modification Al. 1; entrée en vigueur au 01.01.2025; Modification Al. 1, a-c; entrée en vigueur au 01.01.2025; Introduction Al. 1, d; entrée en vigueur au 01.01.2025; Introduction Art. 9b; entrée en vigueur au 01.01.2025)
 [^13]: Règlement du 09.01.2008 d'application de la loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité ( BLV 831.21.1)
-[^14]: Historique: Modif. 4 du 08.12.2020 (Introduction Art. 3, Al. 1, g; entrée en vigueur au 01.03.2021; Modification tArt; entrée en vigueur au 01.03.2021; Introduction Al. 3; entrée en vigueur au 01.03.2021)
+[^14]: Historique: Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Introduction Al. 3; entrée en vigueur au 01.03.2021)
 [^15]: Historique: Modif. 5 du 04.11.2025 (Introduction Art. 3a, Al. 1, d; entrée en vigueur au 01.01.2025; Modification tArt; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Art. 9b; entrée en vigueur au 01.01.2025)
-[^16]: Historique: Modif. 1 du 06.05.2008 (Modification Art. 8; entrée en vigueur au 01.01.2009) / Modif. 4 du 08.12.2020 (Introduction Art. 3, Al. 1, g; entrée en vigueur au 01.03.2021; Introduction Art. 6, Al. 3; entrée en vigueur au 01.03.2021; Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1; entrée en vigueur au 01.03.2021)
+[^16]: Historique: Modif. 1 du 06.05.2008 (Modification Art. 8; entrée en vigueur au 01.01.2009) / Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1; entrée en vigueur au 01.03.2021)
 [^17]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 [^18]: Correspond à l'article 2 de la loi modifiante du 23.09.2014
