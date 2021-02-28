@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.16"
 title: "Règlement de la filière de culture générale et maturité spécialisée"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194336/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/206474/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10149"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 de la filière de culture générale et maturité spécialisée
 
 État au
-1er janvier 2021
+1er mars 2021
 
 La cheffe du Département de l'éducation et de la famille,
 vu le règlement de la Conférence suisse des Directeurs cantonaux de
@@ -179,7 +179,8 @@ a) avoir suivi l’anglais pendant toute la 11e ;
 b) comptabiliser 26 points dans les 5 disciplines à niveaux du cycle 3 en fin de
 11e.
 Les conditions d’inscription font partie intégrante des conditions d’admission ;
-si elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
+si elles ne sont pas remplies, l’élève ne peut être admis-e en fin d’année, sous
+réserve de l’article 12.
 3
 
 4
@@ -206,25 +207,36 @@ Facteur de pondération
 
 1,5
 
-Art. 124)
-
+Inscription et
+admission tardive
 1)
 2)
 
 3)
 
-4)
-
 Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1 er janvier 2021
 Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
-(FO 2020 N° 33) avec effet au 1er janvier 2021
+(FO 2020 N° 33) avec effet au 1er janvier 2021 et A du 4 mars 2021 (FO 2021 N° 10) avec effet
+au 1er mars 2021
 Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
 (FO 2020 N° 33) avec effet au 1er janvier 2021
-Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
 
 3
 
 414.110.16
+Art. 124) 1L’élève qui ne remplissait pas les conditions d’inscription au semestre
+(art. 10, al. 1) mais qui remplit celles fixées en fin de 11ème année (art. 10, al. 2)
+peut déposer une demande d’admission tardive.
+Si la capacité d’accueil le permet, l’admission est accordée à titre provisoire ;
+elle ne peut être demandée qu’une seule fois.
+2
+
+L’admission définitive est décidée sous réserve de situation exceptionnelle,
+après un semestre par le directeur ou la directrice. Les résultats, notamment,
+doivent satisfaire aux conditions de promotion. En cas de décision négative,
+l'élève doit quitter l'école.
+3
+
 Cas particuliers
 
 Art. 135) 1Les élèves d’autres cantons issus de l’école publique sont admis
@@ -283,6 +295,20 @@ admettre des élèves en qualité d'auditeurs.
 
 Les auditeurs peuvent être soumis à une taxe d'auditeur. La direction de l'école
 décide de l'éventuelle exemption.
+
+4)
+5)
+
+6)
+
+4
+
+Teneur selon A du 4 mars 2021 (FO 2021 N° 10) avec effet au 1 er mars 2021
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 13 mai 2019
+(FO 2019 N° 21) avec effet au 1er juin 2019
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+414.110.16
 Admissibilité en 2e
 année
 
@@ -298,19 +324,7 @@ et en fonction des places disponibles, sous réserve de résultats minimaux dans
 certaines disciplines selon une directive interne propre à chaque option.
 Changement
 d'option
-5)
 
-6)
-7)
-
-4
-
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 13 mai 2019
-(FO 2019 N° 21) avec effet au 1er juin 2019
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1 er juin 2019
-
-414.110.16
 Art. 18 1Un changement d'option est possible et la direction décide de l'année
 d'entrée en formation dans le nouveau cursus. Dans tous les cas, la formation
 dans l'option commence au 4e semestre au plus tard.
@@ -349,19 +363,12 @@ Art. 20 1Toutes les branches qui figurent au plan d'études font l'objet d'une
 
 L'échelle de notes s'étend de 1 à 6, 6 étant la note maximale. La note 4
 correspond à une évaluation satisfaisant aux exigences juste suffisantes.
-1
-
 Regroupement de
 disciplines
 
 Art. 21
 
-Calcul des
-moyennes
-
-Art. 22 1Les moyennes des disciplines se calculent au centième de point et
-sont arrondies, au demi-point supérieur à partir de vingt-cinq centièmes ou à
-l'entier supérieur à partir de septante-cinq centièmes.
+1
 
 Les domaines sont des regroupements de disciplines spécifiques.
 
@@ -369,13 +376,26 @@ Les domaines sont des regroupements de disciplines spécifiques.
 
 En 1ère année du certificat de culture générale, la biologie, la chimie et la
 physique sont considérées comme une seule discipline.
+Calcul des
+moyennes
 
+Art. 22 1Les moyennes des disciplines se calculent au centième de point et
+sont arrondies, au demi-point supérieur à partir de vingt-cinq centièmes ou à
+l'entier supérieur à partir de septante-cinq centièmes.
 2
 
 L'enseignant peut tenir compte, dans l'établissement des moyennes, de
 l'évolution des résultats de l'élève, de son aptitude à suivre l'enseignement de
 la classe supérieure et du travail accompli en classe au cours de l'année. Cette
 modification peut porter au maximum sur un quart de point.
+
+7)
+
+Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1 er juin 2019
+
+5
+
+414.110.16
 3
 
 La moyenne d'un domaine est la combinaison des moyennes des disciplines
@@ -399,10 +419,6 @@ Au terme de chaque premier semestre, l'école délivre un bulletin.
 Ce bulletin consigne pour chaque discipline la moyenne des résultats obtenus
 par l'élève pendant le semestre, exprimée en point entier ou demi-point. Le
 bulletin est indicatif, sauf pour les élèves admis conditionnellement ou
-
-5
-
-414.110.16
 provisoirement et les élèves qui répètent l'année ; le bulletin prend alors une
 valeur décisionnelle.
 Bulletin annuel
@@ -453,10 +469,18 @@ En dérogation à l’article 17, alinéa 2, les élèves non promu-e-s de 1ère
 de maturité gymnasiale qui souhaitent entrer en 2ème année en option pédagogie
 sont admis-es, pour autant que toutes les places n’aient pas été pourvues au
 sens de l’alinéa 2, s’ils ou elles ont au minimum 12,5 points (mathématiques,
-français, allemand) ; si besoin, les places sont attribuées sur la base du nombre
-de points obtenus calculés au centième.
 3
 
+8)
+
+6
+
+Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 er février 2017 et A
+du 13 mai 2019 (FO 2019 N° 21) avec effet au 1er juin 2019
+
+414.110.16
+français, allemand) ; si besoin, les places sont attribuées sur la base du nombre
+de points obtenus calculés au centième.
 Conditions
 d'admission pour
 l'option santé
@@ -467,14 +491,6 @@ culture générale :
 a) une moyenne de la discipline "biologie, chimie, physique" égale ou
 supérieure à 4.0.
 
-8)
-
-6
-
-Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1er février 2017 et A
-du 13 mai 2019 (FO 2019 N° 21) avec effet au 1er juin 2019
-
-414.110.16
 Conditions de
 promotion pour
 l'option santé et
@@ -540,6 +556,10 @@ en situation d'échec.
 
 Si un élève est empêché de se présenter aux examens pour raison de force
 majeure dûment justifiée, la direction peut décider d'organiser une session
+
+7
+
+414.110.16
 spéciale. Les raisons de maladie doivent être justifiées dûment par un certificat
 médical.
 Jury d'examen
@@ -551,10 +571,6 @@ un expert ou une experte.
 
 En cas d'empêchement soudain d'un membre du jury, la direction de l'école
 peut temporairement le remplacer.
-
-7
-
-414.110.16
 Disciplines et
 domaines
 
@@ -631,6 +647,8 @@ e) en sus pour l'option arts visuels :
 –
 –
 
+8
+
 psychologie ;
 philosophie, éthique ;
 biologie ;
@@ -639,6 +657,7 @@ dessin ;
 histoire de l’art ;
 ateliers d’arts visuels.
 
+414.110.16
 f) en sus pour l'option musique :
 –
 –
@@ -657,10 +676,6 @@ instrument secondaire ;
 disciplines musicales.
 
 g) en sus pour l'option sport :
-
-8
-
-414.110.16
 –
 –
 –
@@ -733,22 +748,10 @@ ou
 "histoire,
 géographie,
 civisme"
-- mathématiques
-- psychologie
-- "philosophie,
-éthique"
-ou
-"histoire,
-géographie,
-civisme"
-- créativité
 
 x
 
 Option santé
-
-Option travail
-social
 
 9)
 
@@ -764,19 +767,15 @@ x
 x
 x
 
-x
-x
-
-x
-
-x
-
 Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 er février 2017 et A
 du 13 mai 2019 (FO 2019 N° 21) avec effet au 1er juin 2019
 
 9
 
 414.110.16
+Option travail
+social
+
 Option arts
 visuels
 
@@ -785,6 +784,15 @@ musique
 
 Option sport
 
+- mathématiques
+- psychologie
+- "philosophie,
+éthique"
+ou
+"histoire,
+géographie,
+civisme"
+- créativité
 - mathématiques
 - psychologie
 - "philosophie,
@@ -813,6 +821,12 @@ géographie,
 civisme"
 - disciplines sportives
 
+x
+x
+
+x
+
+x
 x
 x
 
@@ -857,6 +871,10 @@ Art. 38 1La moyenne finale de chaque discipline inscrite dans le certificat de
 culture générale correspond à :
 a) la moyenne des notes de la dernière année enseignée de la discipline
 considérée si celle-ci n'est pas soumise à examen. Elle est arrondie au demipoint ou à l'entier ;
+
+10
+
+414.110.16
 b) la moyenne à parts égales de la note de la dernière année enseignée et de
 la note obtenue à l'examen dans la discipline considérée. Elle est arrondie au
 demi-point ou à l'entier, de telle façon que, sur l'ensemble des disciplines
@@ -865,10 +883,6 @@ d'examen concernées, le total des gains n'excède pas un quart de point.
 
 L'ordre de traitement des notes pour l'application de l'alinéa 1b) est défini
 comme suit :
-
-10
-
-414.110.16
 a) les notes inférieures à 4 sont arrondies au demi-point ou à l'entier de manière
 à minimiser le nombre d'insuffisances, avec un gain total nul ou d'un quart de
 point ;
@@ -921,11 +935,6 @@ d'admission
 Art. 4210) 1Pour être admis en filière de maturité spécialisée de la même option
 que celle de leur certificat de culture générale, les élèves doivent remplir les
 conditions cumulatives suivantes :
-a) être titulaire d’un certificat de culture générale obtenu dans les 2 ans
-précédant l’inscription à la maturité spécialisée ;
-b) répondre aux conditions d'admission de l'option choisie, conditions fixées par
-une directive de l'école.
-
 10)
 
 Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1 er juin 2019
@@ -933,6 +942,10 @@ Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1 er juin 2019
 11
 
 414.110.16
+a) être titulaire d’un certificat de culture générale obtenu dans les 2 ans
+précédant l’inscription à la maturité spécialisée ;
+b) répondre aux conditions d'admission de l'option choisie, conditions fixées par
+une directive de l'école.
 Le délai de l’alinéa 1, lettre a, est d’un an concernant l’admission en maturité
 spécialisée option pédagogie.
 1bis
@@ -998,15 +1011,15 @@ Obtention du titre
 
 Art. 45 1La maturité spécialisée option pédagogie est obtenue si les conditions
 cumulatives suivantes sont remplies :
+
+12
+
+414.110.16
 a) le total des points de français, allemand, mathématiques, sciences
 expérimentales, sciences humaines et du travail de maturité est égal au
 moins à 24 ;
 b) le total des points des branches citées en a) et l'anglais est égal au moins à
 28 ;
-
-12
-
-414.110.16
 c) ne pas avoir plus de deux notes inferieures à 4.0 dans les branches citées en
 a) ;
 d) ne pas avoir plus de 1 point d’écart à 4 dans les branches citées en a).
@@ -1060,9 +1073,6 @@ générale ;
 - le sujet et l’appréciation du travail de maturité ;
 - selon l'option, la validation des stages pratiques et/ou des cours théoriques
 ou les résultats d'examen ;
-- la signature de la direction de l’école et du département, ainsi que le lieu et
-la date.
-
 11)
 
 Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 er février 2017
@@ -1070,6 +1080,9 @@ Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 e
 13
 
 414.110.16
+- la signature de la direction de l’école et du département, ainsi que le lieu et
+la date.
+
 TITRE 4
 Dispositions finales
 CHAPITRE 8
