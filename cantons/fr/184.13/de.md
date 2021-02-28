@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.13"
 title: "Verordnung über den E-Government-Schalter des Staates"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/196065/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33325"
 format: "pdf"
 ---
@@ -12,23 +12,22 @@ format: "pdf"
 184.13
 Verordnung über den E-Government-Schalter des Staates
 (E-GovSchV)
-vom 15.05.2017 (Fassung in Kraft getreten am 01.06.2017)
+vom 15.05.2017 (Fassung in Kraft getreten am 01.03.2021)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 2. November 2016 über den E-GovernmentSchalter des Staates (E-GovSchG);
+gestützt auf das Gesetz vom 2. November 2016 über den E-GovernmentSchalter des Staates (E-GovSchG), umgewandelt in das E-GovernmentGesetz vom 18. Dezember 2020 (E-GovG);
 gestützt auf die Stellungnahme der E-Governmentkommission vom 27. April
 2017;
 auf Antrag der Finanzdirektion und der Staatskanzlei,
 
 beschliesst:
 Art. 1
-Verwaltungsorgan (Art. 10 und 11 Abs. 1 E-GovSchG)
+Verwaltungsorgan (Art. 14 und 15 Abs. 1 E-GovG)
 1
 Die Staatskanzlei ist das Organ, das mit der Verwaltung des virtuellen
 Schalters beauftragt ist. Sie erhält technische Unterstützung vom Amt für Informatik und Telekommunikation.
 Art. 2
-
-Mittel zur Identifikation und zur Unterschrift (Art. 10 EGovSchG)
+Mittel zur Identifikation und zur Unterschrift (Art. 14 E-GovG)
 1
 Im Rahmen des Möglichen bewilligt der virtuelle Schalter die Verwendung
 der Mittel zur Identifikation und zur Unterschrift, die vom Bund oder von
@@ -37,7 +36,7 @@ den schweizerischen Organen des E-Governments anerkannt werden.
 Das höchststehende Mittel zur Identifikation, das auf Kantonsebene zugelassen wird, kann für alle Verfahren, die über den virtuellen Schalter behandelt werden, verwendet werden, selbst wenn es für die fragliche Transaktion
 nicht verlangt wird.
 Art. 3
-Änderung der Nutzungsbedingungen (Art. 10 E-GovSchG)
+Änderung der Nutzungsbedingungen (Art. 14 E-GovG)
 1
 Jede bedeutende Änderung der allgemeinen Nutzungsbedingungen muss zunächst auf Stellungnahme der Behörde für Öffentlichkeit und Datenschutz
 von der E-Governmentkommission genehmigt werden.
@@ -54,7 +53,7 @@ Nutzung des virtuellen Schalters eingeschränkt oder gesperrt werden.
 2
 
 Art. 4
-Pflichten der Userinnen und User (Art. 9 E-GovSchG)
+Pflichten der Userinnen und User (Art. 11 E-GovG)
 1
 Wer eine Bewilligung für den Zugriff auf den virtuellen Schalter hat, muss:
 a) die Daten, die ihn betreffen, über den virtuellen Schalter aktualisieren;
@@ -69,7 +68,7 @@ Wer unfreiwillig auf Daten zugreift, obwohl er nicht genügend ermächtigt
 ist, verpflichtet sich, diese vertraulich zu behandeln, sie nicht für andere
 Zwecke zu verwenden und sie allenfalls zu vernichten. Er teilt das dem Verwaltungsorgan des virtuellen Schalters mit.
 Art. 5
-Ende der Bewilligung (Art. 10 E-GovSchG)
+Ende der Bewilligung (Art. 14 E-GovG)
 1
 Die betroffene Person kann mit einer Kündigungsfrist von einem Monat
 ohne Angabe von Gründen auf ihr Recht, den virtuellen Schalter zu nutzen,
@@ -86,7 +85,7 @@ es zum Beispiel den Zugang vorübergehend sperren lässt.
 Ein elektronisches Konto, das seit über 36 Monaten inaktiv ist, wird nach
 einer Verwarnung aufgehoben.
 Art. 6
-Vorteile (Art. 4 Abs. 5 E-GovSchG)
+Vorteile (Art. 6 Abs. 5 E-GovG)
 1
 In der Spezialgesetzgebung werden die Fälle, in denen natürlichen und juristischen Personen ein Vorteil gewährt wird, weil sie gewisse Transaktionen
 über den virtuellen Schalter erledigen, geregelt, falls dem Staat ein wesentlicher Vorteil aus der Nutzung des elektronischen Wegs entsteht.
@@ -97,7 +96,7 @@ In der Spezialgesetzgebung werden die Fälle, in denen natürlichen und juristis
 E-Government-Schalter des Staates – V
 
 Art. 7
-Verzeichnis der Userinnen und User (Art. 10 ff. E-GovSchG)
+Verzeichnis der Userinnen und User (Art. 14 ff. E-GovG)
 1
 Für den technischen Betrieb des E-Government-Schalters wird ein Verzeichnis der Userinnen und User geschaffen; es kann folgende Informationen
 enthalten:
@@ -111,7 +110,7 @@ e) die weiteren Personendaten, die freiwillig geliefert werden, und, während de
 Daten, die behandelt werden müssen, um die gewünschte Transaktion
 auszuführen.
 Art. 8
-Aufbewahrung der Daten (Art. 12 ff. E-GovSchG)
+Aufbewahrung der Daten (Art. 16 ff. E-GovG)
 1
 Der virtuelle Schalter gibt der betroffenen Person einen Überblick über den
 Verlauf der Transaktionen, die sie in den letzten 24 Monaten getätigt hat.
@@ -147,14 +146,13 @@ betreffende Verfahren gilt, und derjenigen über die Archivierung geregelt.
 4
 
 Art. 9
-
-Identifikation der natürlichen Personen (Art. 10 und 15 EGovSchG)
+Identifikation der natürlichen Personen (Art. 14 und 19 E-GovG)
 1
 Das Informatiksystem gleicht die Daten, welche die Person eingibt, um sich
 zu identifizieren, mit denjenigen im kantonalen Bezugssystem ab und meldet
 der Userin oder dem User allfällige Abweichungen, damit es über genaue und
 nachgeführte Daten im kantonalen Bezugssystem und in den einschlägigen
-Registern und Datenbanken verfügt (Art. 10 Abs. 2 E-GovSchG). Die Userin
+Registern und Datenbanken verfügt (Art. 14 Abs. 2 E-GovG). Die Userin
 oder der User wird aufgefordert, ihre oder seine Eingabe zu korrigieren oder
 die nötigen Schritte zu unternehmen, um die geforderten Daten nachzuführen.
 2
@@ -163,7 +161,7 @@ Verfügung im Sinn des Gesetzes über die Verwaltungsrechtspflege erlässt
 oder prüft, ob ein besonderer Grund vorliegt, ihr doch den Zugriff auf den
 virtuellen Schalter zu bewilligen.
 Art. 10
-Besondere Zugangsberechtigung (Art. 10 und 14 E-GovSchG)
+Besondere Zugangsberechtigung (Art. 14 und 18 E-GovG)
 1
 Wenn die Zugangsberechtigung zu gewissen Leistungen von besonderen
 Anforderungen abhängt, muss sie von der betreffenden Verwaltungseinheit
@@ -173,10 +171,11 @@ Der Vermerk der AHV-Nummer darf nur verlangt werden, wenn eine eidgenössische o
 oder vorschreibt. Die freiwillige Bekanntgabe dieser Information durch die
 Userin oder den User bleibt vorbehalten.
 Art. 11
-Identifikation der natürlichen Personen (Art. 11 E-GovSchG)
+Identifikation der natürlichen Personen (Art. 15 E-GovG)
 1
 Eine Person, die über ein elektronisches Konto verfügt und die einer anderen Person die Vollmacht, sie zu vertreten und in ihrem Namen und auf eigene Rechnung Transaktionen auszuführen, erteilen will, unterzeichnet eine
 Vollmacht auf einem Formular, das von der Staatskanzlei erstellt wird.
+
 4
 
 184.13
@@ -206,7 +205,7 @@ von Leserechten auf dem elektronischen Konto.
 Art. 12
 
 Nutzungsvertrag der juristischen Personen und weiterer Firmen
-(Art. 10 und 16 E-GovSchG)
+(Art. 14 und 22 E-GovG)
 1
 Der Vertrag zur Nutzung des virtuellen Schalters durch eine juristische Person wird grundsätzlich in der ordentlichen schriftlichen Form abgeschlossen.
 Die Staatskanzlei bestimmt, in welchen Fällen der Nutzungsvertrag elektronisch abgeschlossen werden kann. Das gilt auch für die Modalitäten der Vertretung.
@@ -239,7 +238,7 @@ Direktionen des Staatsrats und der Staatskanzlei (SGF 122.0.12) wird wie
 folgt geändert:
 ...
 Art. 15
-Gebühren (Art. 4 Abs. 2 und 3 E-GovSchG)
+Gebühren (Art. 6 Abs. 2 und 3 E-GovG)
 1
 Der Tarif vom 9. Januar 1968 der Verwaltungsgebühren (SGF 126.21) wird
 wie folgt geändert:
@@ -257,29 +256,183 @@ E-Government-Schalter des Staates – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 15.05.2017
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
 
 Berührtes Element
 Erlass
+Ingress
+Art. 1
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 9 Abs. 1
+Art. 10
+Art. 11
+Art. 12
+Art. 15
 
 Änderungstyp
 Grunderlass
+geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.06.2017
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
+Quelle (ASF seit 2002)
 2017_041
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+
+Inkrafttreten
+01.06.2017
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
+Quelle (ASF seit 2002)
+2017_041
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
+2021_017
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Ingress
+Art. 1
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 9 Abs. 1
+Art. 10
+Art. 11
+Art. 12
+Art. 15
 
 Änderungstyp
 Grunderlass
+geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+Titel geändert
+Titel geändert
 
 Beschluss
 15.05.2017
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
+09.02.2021
 
 7
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.06.2017
-2017_041
