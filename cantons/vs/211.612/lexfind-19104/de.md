@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.612"
 title: "Verordnung über die Führung des informatisierten Grundbuchs"
 lang: "de"
-version: "2014-06-27"
-source: "https://www.lexfind.ch/tolv/97080/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19104"
 format: "pdf"
 ---
@@ -14,15 +14,16 @@ format: "pdf"
 Verordnung
 über die Führung des informatisierten
 Grundbuchs
-vom 17.10.2012 (Stand 27.06.2014)
+vom 17.10.2012 (Stand 01.03.2021)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 942 Absätze 3 und 4, 949a, 953 und 970 des
-Schweizerischen Zivilgesetzbuches (ZGB);
-eingesehen die Artikel 2, 8, 13, 26 und folgende und 159 und folgende der
-Schweizerischen Grundbuchverordnung vom 23. September 2011 (GBV);
+eingesehen die Artikel 942 Absätze 3 und 4, 949a bis 949d, 953 und 970
+des Schweizerischen Zivilgesetzbuches (ZGB);
+eingesehen die Artikel 2, 3, 8, 13, 26 und folgende, 32, 38 und folgende,
+86 Absatz 3 und 159 und folgende der Schweizerischen Grundbuchverordnung vom 23. September 2011 (GBV);
+eingesehen der Artikel 28 der Kantonale Grundbuchverordnung vom 5. November 2014 (kGBV);
 eingesehen die Artikel 73 und 76 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 24. März 1998 (EGZGB);
-auf Antrag des Departements für Volkswirtschaft, Energie und Raumentwicklung,
+auf Antrag des für das Grundbuch zuständigen Departements, *
 verordnet:
 
 1 Allgemeine Bestimmungen
@@ -120,6 +121,79 @@ Für den erweiterten Zugang werden Gebühren in Form einer jährlichen
 Pauschalgebühr und einer Gebühr pro Abfrage gemäss Anhang 2 erhoben.
 1
 
+3a Elektronischer Geschäftsverkehr *
+Art. 7a *
+
+Organisation
+
+Die Dienststelle ist für die Einrichtung und Verwaltung des elektronischen
+Geschäftsverkehrs mit den Grundbuchämtern zuständig. Sie kann ihre Aufgaben gemäss Artikel 949d ZGB delegieren.
+1
+
+Art. 7b *
+
+Anwendungsbereich
+
+Der Geschäftsverkehr mit dem Grundbuchamt umfasst Eingaben an das
+Grundbuchamt und Zustellungen des Grundbuchamts an die beteiligten
+Parteien gemäss Artikel 38 GBV.
+1
+
+Insbesondere sind anwendbar: die Artikel 3 (Gleichwertigkeit der Formen),
+32 (Erstellung von Auszügen), 39 bis 45 (Betrieb und Automatisierung) und
+86 Absatz 3 (Beglaubigung von Unterschriften) GBV, die Anweisungen und
+Verordnungen des EJPD und die Mustervorlagen des EGBA (Art. 40 Abs. 2
+und 41 GBV) und die Rechtsvorschriften über die Erstellung elektronischer
+öffentlicher Urkunden und elektronischer Beglaubigungen. Die Richtlinien
+der Dienststelle regeln die Modalitäten.
+2
+
+Art. 7c *
+
+Auskunftsrecht und Verfahren
+
+Nur die zugriffsberechtigten Personen mit erweitertem Zugang gemäss Artikel 4 der vorliegenden Verordnung können den elektronischen Geschäftsverkehr mit den Grundbuchämtern durchführen.
+1
+
+3
+
+211.612
+Die Benutzer sind verpflichtet, mit der Dienststelle eine Vereinbarung abzuschliessen, in der die Einzelheiten geregelt sind, insbesondere der Kreis
+der Begünstigten des Zugangsrechts und gegebenenfalls die gewährten
+Rechte oder Daten, die ihnen zugänglich gemacht werden.
+2
+
+Elektronische Eingaben an die Grundbuchämter können, gemäss Artikel
+40 Absatz 1 GBV, über die Zustellplattformen nach den Artikeln 2 und 4
+VeÜ-ZSSV oder über die Internetseiten des Bundes oder des Kantons erfolgen.
+3
+
+Art. 7d *
+
+Anmeldungen
+
+Anmeldungen an das Grundbuchamt sind entweder vollständig in Papierform oder vollständig elektronisch einzureichen.
+1
+
+Eingaben gelten in dem Zeitpunkt als beim Grundbuchamt eingegangen,
+den die Quittung der Zustellplattform als Zeitpunkt des Eingangs angibt
+(Art. 43 GBV).
+2
+
+Zu einer elektronischen Anmeldung gehörende Papierschuldbriefe sind
+unter Angabe der elektronischen Referenznummer spätestens am Tag des
+Eingangs der elektronischen Anmeldung zu versenden. Der Zeitpunkt des
+Eingangs des Papierschuldbriefes ist nicht massgebend.
+3
+
+Art. 7e *
+
+Gebühren
+
+Die Gebühren für die Nutzung des elektronischen Geschäftsverkehrs mit
+den Grundbuchämtern sind durch die kantonale Grundbuchverordnung geregelt.
+1
+
 4 Schlussbestimmungen
 Art. 8
 
@@ -141,6 +215,9 @@ Die vorliegende Verordnung tritt mit ihrer Veröffentlichung im Amtsblatt in
 Kraft.
 1
 
+4
+
+211.612
 T1 Übergangsbestimmung der Änderung vom 18.06.2014 *
 Art. T1-1 *
 Die besonderen Vereinbarungen gemäss Artikel 5, welche durch die verschiedenen Berechtigten vor Erlass der vorliegenden Änderung unterzeichnet worden, bleiben in Kraft. Die Bestimmungen dieser Vereinbarungen
@@ -148,9 +225,6 @@ werden ausgedehnt und finden zwingend auf die Zugriffsberechtigungen
 Anwendung.
 1
 
-3
-
-211.612
 A1 Anhang 1 zu Artikel 4
 Art. A1-1
 1
@@ -224,13 +298,8 @@ eingetragene
 Ingenieur
 -Geo
 meter
-Departement
-für
-Finanzen
-und
-Institutionen:
 
-4
+5
 
 211.612
 Benutzer
@@ -321,35 +390,23 @@ ja
 
 ja
 
-Dien nein
-ststelle
+Departement
 für
-Personalmanagement
+Finanzen
+und
+Institutionen:
 
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-5
+6
 
 211.612
 Benutzer
 
 1
+
+Dien nein
+ststelle
+für
+Personalmanagement
 
 2
 
@@ -369,28 +426,77 @@ Benutzer
 
 10
 
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+ja
+
+nein
+
+nein
+
+nein
+
+ja
+
+nein
+
+nein
+
+nein
+
+Dien
+ststelle
+für
+innere
+und
+kommunale
+Ange
+legenheiten:
 1.
 nein
 Juristische
 Sektion
 
-nein
+7
 
-ja
+211.612
+Benutzer
 
-nein
+2
 
-nein
+3
 
-nein
+4
 
-ja
+5
 
-nein
+6
 
-nein
+7
 
-nein
+8
+
+9
+
+10
 
 2.
 nein
@@ -415,40 +521,6 @@ nein
 nein
 
 nein
-
-Dien
-ststelle
-für
-innere
-und
-kommunale
-Ange
-legenheiten:
-
-6
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
 
 Senein
 kretariat
@@ -524,12 +596,9 @@ nein
 
 nein
 
-Departement
-für
-Bildung
-und
-Sicherheit:
-7
+8
+
+1
 
 211.612
 Benutzer
@@ -600,35 +669,16 @@ nein
 
 nein
 
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-ja
-
-ja
+Departement
+für
+Bildung
+und
+Sicherheit:
 
 Kant
 onspolizei:
-1.
-ja
-Stab/
-Abteilung
-Wirts
-chaft
-sdelikte
 
-8
+9
 
 211.612
 Benutzer
@@ -654,13 +704,30 @@ Benutzer
 10
 
 1.
+ja
+Stab/
+Abteilung
+Wirts
+chaft
+sdelikte
+
+ja
+
+ja
+
+ja
+
+ja
+
+ja
+
+ja
+
 nein
-Kant
-onales
-Amt
-für
-Zivilschut
-z/ZSBauten
+
+ja
+
+ja
 
 nein
 
@@ -679,6 +746,47 @@ nein
 nein
 
 nein
+
+Dien
+ststelle
+für
+zivile
+Sicherheit
+und
+Militär:
+1.
+nein
+Kant
+onales
+Amt
+für
+Zivilschut
+z/ZSBauten
+
+10
+
+211.612
+Benutzer
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
 
 Dien nein
 ststelle
@@ -728,37 +836,6 @@ nein
 
 nein
 
-Dien
-ststelle
-für
-zivile
-Sicherheit
-und
-Militär:
-
-9
-
-211.612
-Benutzer
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
 Dien nein
 ststelle
 für
@@ -783,6 +860,29 @@ nein
 nein
 
 nein
+
+11
+
+211.612
+Benutzer
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
 
 Ver- nein
 waltung
@@ -837,7 +937,31 @@ nein
 
 nein
 
-10
+Dien nein
+ststelle
+für
+Unterichts
+wesen
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+12
 
 1
 
@@ -863,30 +987,6 @@ Benutzer
 9
 
 10
-
-Dien nein
-ststelle
-für
-Unterichts
-wesen
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
 
 Dien nein
 ststelle
@@ -936,7 +1036,38 @@ nein
 
 nein
 
-11
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+nein
+
+Departement
+für
+Volks
+wirtschaf
+t,
+Ener
+gie
+und
+Rau
+mentwicklung:
+Ge- nein
+neralsekretariat
+
+13
 
 211.612
 Benutzer
@@ -960,27 +1091,6 @@ Benutzer
 9
 
 10
-
-Ge- nein
-neralsekretariat
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
-
-nein
 
 Ver- ja
 waltung
@@ -1006,42 +1116,6 @@ nein
 nein
 
 ja
-
-Departement
-für
-Volks
-wirtschaf
-t,
-Ener
-gie
-und
-Rau
-mentwicklung:
-
-12
-
-211.612
-Benutzer
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
 
 Dien nein
 ststelle
@@ -1120,6 +1194,31 @@ nein
 
 ja
 
+14
+
+211.612
+Benutzer
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
 Dien nein
 sstelle für
 Ener
@@ -1145,29 +1244,6 @@ nein
 nein
 
 nein
-
-13
-
-211.612
-Benutzer
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
 
 Dien ja
 ststelle
@@ -1244,9 +1320,7 @@ nein
 
 nein
 
-14
-
-1
+15
 
 211.612
 Benutzer
@@ -1348,7 +1422,7 @@ und
 Umwelt
 Generalsekratriat
 
-15
+16
 
 211.612
 Benutzer
@@ -1457,12 +1531,10 @@ und
 Arch
 äologie:
 
-16
+17
 
 211.612
 Benutzer
-
-1
 
 2
 
@@ -1560,7 +1632,9 @@ nein
 
 nein
 
-17
+18
+
+1
 
 211.612
 Benutzer
@@ -1596,6 +1670,24 @@ nein
 nein
 
 nein
+
+nein
+
+nein
+
+nein
+
+ja
+
+ja
+
+ja
+
+ja
+
+ja
+
+ja
 
 nein
 
@@ -1607,7 +1699,8 @@ Departement
 für
 Gesund
 heit,
-Soziales
+Sozi
+ales
 und
 Kultur
 Ge- nein
@@ -1618,13 +1711,27 @@ für
 Gesund
 heits
 wesen:
+1.
+ja
+Sektion
+Verwaltung
+und
+Finanzen**
 
-18
+19
 
 211.612
 Benutzer
 
 1
+
+Dien nein
+ststelle
+für
+Verbraucherschut
+z
+und
+Veterinärwesen
 
 2
 
@@ -1643,39 +1750,6 @@ Benutzer
 9
 
 10
-
-1.
-ja
-Sektion
-Verwaltung
-und
-Finanzen**
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-ja
-
-nein
-
-nein
-
-nein
-
-Dien nein
-ststelle
-für
-Verbraucherschut
-z
-und
-Veterinärwesen
 
 nein
 
@@ -1722,10 +1796,12 @@ ja
 Juristische
 Sektion
 
-19
+20
 
 211.612
 Benutzer
+
+1
 
 2
 
@@ -1823,9 +1899,7 @@ nein
 
 nein
 
-20
-
-1
+21
 
 211.612
 Benutzer
@@ -1948,10 +2022,12 @@ Staat
 skanzl
 ei:
 
-21
+22
 
 211.612
 Benutzer
+
+1
 
 2
 
@@ -2080,11 +2156,9 @@ nein
 
 ja
 
-22
-
-1
-
 nein
+
+23
 
 211.612
 Benutzer
@@ -2187,7 +2261,7 @@ nein
 
 ja
 
-23
+24
 
 211.612
 Benutzer
@@ -2263,7 +2337,7 @@ Gebühren für den Zugang zu den informatisierten Grundbuchdaten
 Öffentlich zugängliche Daten des Hauptbuches: der Zugang zu den öffentlichen Daten gemäss Artikel 27 Absatz 1 GBV ist gebührenfrei.
 1
 
-24
+25
 
 211.612
 2
@@ -2273,6 +2347,8 @@ Erweiterter Zugang:
 a)
 
 b)
+
+26
 
 Urkundspersonen - Ingenieur-Geometer - Personen gemäss Artikel
 28 Absatz 1 Buchstabe b GBV:
@@ -2295,8 +2371,6 @@ Kantonale und kommunale Behörden:
 1.
 der Zugang zu den informatiserten Grundbuchdaten erfolgt für
 die kommunalen und kantonalen Behörden gebührenfrei.
-
-25
 
 211.612
 
@@ -2335,7 +2409,21 @@ Inkrafttreten
 
 27.06.2014
 
-26
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Element
 Erlass
@@ -2370,6 +2458,13 @@ Tabelle, "Im
 Geometerregister
 eingetragene
 IngenieurGeometer" / "7"
+Ingress
+Titel 3a
+Art. 7a
+Art. 7b
+Art. 7c
+Art. 7d
+Art. 7e
 
 Änderung
 Erstfassung
@@ -2405,11 +2500,36 @@ geändert
 
 BO/Abl. 26/2014
 
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+
+27
+
 211.612
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
+Titel 3a
+Art. 7a
+Art. 7b
+Art. 7c
+Art. 7d
+Art. 7e
 Art. 8 Abs. 1
 Titel T1
 Art. T1-1
@@ -2442,8 +2562,17 @@ Geometerregister
 eingetragene
 IngenieurGeometer" / "7"
 
+28
+
 Beschluss
 17.10.2012
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
 18.06.2014
 18.06.2014
 18.06.2014
@@ -2451,6 +2580,13 @@ Beschluss
 
 Inkrafttreten
 01.02.2013
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 27.06.2014
 27.06.2014
 27.06.2014
@@ -2461,10 +2597,24 @@ Erstfassung
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 geändert
 
 Quelle Publikation
 BO/Abl. 5/2013
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
@@ -2509,5 +2659,3 @@ BO/Abl. 26/2014
 geändert
 
 BO/Abl. 26/2014
-
-27
