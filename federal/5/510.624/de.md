@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/391"
 title: "Verordnung vom 21. Mai 2008 über die Landesgeologie (Landesgeologieverordnung, LGeolV)"
 short: "LGeoIV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2008-391-20180101-de-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2008-391-20210301-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Landesgeologie
 
 (Landesgeologieverordnung, LGeolV)
 
-vom 21. Mai 2008 (Stand am 1. Januar 2018)
+vom 21. Mai 2008 (Stand am 1. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -168,11 +168,15 @@ Die geologischen Informationen werden wie folgt den Zugangsberechtigungsstufen n
 
 <sup>3</sup> Über Zugang und Nutzung entscheiden die zuständigen Fachstellen des Bundes für die Landesgeologie.
 
+###### Art. 13a[^16] Gebühren
+
+Die Gebühren für den Zugang zu geologischen Daten und Informationen und für deren Nutzung, für amtliche Leistungen der Landesgeologie und für Dienstleistungen der Fachstellen für Landesgeologie richten sich sinngemäss nach den Artikeln 43–46*a* GeoIV[^17].
+
 # 5. Abschnitt: Organisation
 
-###### Art. 14[^16] Eidgenössische geologische Fachkommission
+###### Art. 14[^18] Eidgenössische geologische Fachkommission
 
-<sup>1</sup> Der Bundesrat setzt auf gemeinsamen Antrag des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport und des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation die Eidgenössische geologische Fachkommission (EGK) ein. Sie ist eine Verwaltungskommission nach Artikel 8*a* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^17].
+<sup>1</sup> Der Bundesrat setzt auf gemeinsamen Antrag des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport und des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation die Eidgenössische geologische Fachkommission (EGK) ein. Sie ist eine Verwaltungskommission nach Artikel 8*a* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^19].
 
 <sup>2</sup> Die EGK berät Bundesrat und Bundesverwaltung in geologischen Fragen.
 
@@ -180,7 +184,7 @@ Die geologischen Informationen werden wie folgt den Zugangsberechtigungsstufen n
 
 ###### Art. 15 Koordinationsorgan
 
-<sup>1</sup> Für die Koordination im Bereich der Landesgeologie wird ein Koordinationsorgan nach Artikel 55 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^18] (RVOG) eingesetzt.
+<sup>1</sup> Für die Koordination im Bereich der Landesgeologie wird ein Koordinationsorgan nach Artikel 55 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^20] (RVOG) eingesetzt.
 
 <sup>2</sup>
 
@@ -206,7 +210,7 @@ Dieses hat folgende Aufgaben:
 
 ###### Art. 17 Mitwirkung der Fachstelle
 
-Betrifft ein Vorhaben einer Stelle des Bundes den geologischen Untergrund, so holt diese im konzentrierten Entscheidverfahren nach Artikel 62*a* RVOG[^19] die Stellungnahme der zuständigen Fachstelle für Landesgeologie ein.
+Betrifft ein Vorhaben einer Stelle des Bundes den geologischen Untergrund, so holt diese im konzentrierten Entscheidverfahren nach Artikel 62*a* RVOG[^21] die Stellungnahme der zuständigen Fachstelle für Landesgeologie ein.
 
 ###### Art. 18 Mitwirkung der Kantone
 
@@ -220,9 +224,7 @@ Die zuständige Fachstelle für Landesgeologie vertritt die Schweiz in internati
 
 # 6. Abschnitt: Schlussbestimmungen
 
-###### Art. 20 Übergangsbestimmung
-
-Die Gebühren für Leistungen der Landesgeologie bestimmen sich bis zum Inkrafttreten einer neuen Gebührenregelung für Geoinformationen, längstens aber bis zum 31. Dezember 2009, nach der Verordnung vom 3. Juli 2001[^20] über die Gebühren des Bundesamtes für Wasser und Geologie und nach den gestützt darauf vom Bundesamt für Landestopografie erlassenen, beim Inkrafttreten dieser Verordnung bestehenden Preislisten.
+###### Art. 20[^22]
 
 ###### Art. 21 Inkrafttreten
 
@@ -243,8 +245,10 @@ Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 [^13]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6745).
 [^14]: SR 730.01
 [^15]: SR 641.711
-[^16]: Fassung gemäss Ziff. I 4.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^17]: SR 172.010.1
-[^18]: SR 172.010
-[^19]: SR 172.010
-[^20]: [AS 2001 2133, 2003 3677, 2006 4705 Ziff. II 58 4889 Anhang 2 Ziff. 1. AS 2009 6189 Ziff. II 5]
+[^16]: Eingefügt durch Ziff. II 1 der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^17]: SR 510.620
+[^18]: Fassung gemäss Ziff. I 4.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^19]: SR 172.010.1
+[^20]: SR 172.010
+[^21]: SR 172.010
+[^22]: Aufgehoben durch Ziff. II 1 der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).

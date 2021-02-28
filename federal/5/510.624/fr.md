@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/391"
 title: "Ordonnance du 21 mai 2008 sur la géologie nationale (OGN)"
 short: "OGN"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-391-20180101-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2008-391-20210301-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la géologie nationale
 
 (OGN)
 
-du 21 mai 2008 (Etat le 1<sup>er</sup> janvier 2018)
+du 21 mai 2008 (État le 1<sup>er</sup> mars 2021)
 
 Le Conseil fédéral suisse,
 
@@ -146,7 +146,7 @@ Les services spécialisés en charge de la géologie nationale peuvent fournir l
 - b. exécuter des travaux de coopération au développement dans les domaines de la géologie et de l’hydrogéologie;
 - c. proposer sous une forme particulière des données et des informations de la géologie nationale.
 
-<sup>3</sup> Ils peuvent collaborer avec des tiers pour fournir leurs prestations.
+<sup>2</sup> Ils peuvent collaborer avec des tiers pour fournir leurs prestations.
 
 ###### Art. 12 Bases de calcul applicables aux prestations commerciales
 
@@ -168,11 +168,15 @@ Les informations géologiques sont dotées des niveaux d’autorisation d’acc�
 
 <sup>3</sup> Les services spécialisés de la Confédération en charge de la géologie nationale décident de l’accès et de l’utilisation.
 
+###### Art. 13a[^16] Émoluments
+
+Les art. 43 à 46*a* OGéo[^17] s’appliquent par analogie aux émoluments dus pour l’accès aux données et aux informations géologiques ainsi que pour leur utilisation, pour les prestations officielles de la géologie nationale et pour les prestations des services spécialisés chargés de la géologie nationale.
+
 # Section 5 Organisation
 
-###### Art. 14[^16] Commission fédérale de géologie
+###### Art. 14[^18] Commission fédérale de géologie
 
-<sup>1</sup> Le Conseil fédéral institue une Commission fédérale de géologie (CFG) à la demande conjointe du Département fédéral de la défense, de la protection de la population et des sports et du Département fédéral de l’environnement, des transports, de l’énergie et de la communication. La CFG est une commission consultative au sens de l’art. 8*a*, al. 2, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^17].
+<sup>1</sup> Le Conseil fédéral institue une Commission fédérale de géologie (CFG) à la demande conjointe du Département fédéral de la défense, de la protection de la population et des sports et du Département fédéral de l’environnement, des transports, de l’énergie et de la communication. La CFG est une commission consultative au sens de l’art. 8*a*, al. 2, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^19].
 
 <sup>2</sup> La CFG conseille le Conseil fédéral et l’administration fédérale sur toutes les questions liées à la géologie.
 
@@ -180,7 +184,7 @@ Les informations géologiques sont dotées des niveaux d’autorisation d’acc�
 
 ###### Art. 15 Organe de coordination
 
-<sup>1</sup> Un organe de coordination au sens de l’art. 55 de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^18] est institué pour la coordination dans le domaine de la géologie nationale.
+<sup>1</sup> Un organe de coordination au sens de l’art. 55 de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^20] est institué pour la coordination dans le domaine de la géologie nationale.
 
 <sup>2</sup>
 
@@ -206,7 +210,7 @@ Il accomplit les tâches suivantes:
 
 ###### Art. 17 Participation du service spécialisé
 
-Si un projet d’un service de la Confédération concerne le sous-sol géologique, ce service consulte le service spécialisé en charge de la géologie nationale, conformément à la concentration des procédures d’élaboration des décisions au sens de l’art. 62*a* LOGA[^19].
+Si un projet d’un service de la Confédération concerne le sous-sol géologique, ce service consulte le service spécialisé en charge de la géologie nationale, conformément à la concentration des procédures d’élaboration des décisions au sens de l’art. 62*a* LOGA[^21].
 
 ###### Art. 18 Participation des cantons
 
@@ -220,9 +224,7 @@ Le service spécialisé en charge de la géologie nationale représente la Suiss
 
 # Section 6 Dispositions finales
 
-###### Art. 20 Disposition transitoire
-
-Jusqu’à l’entrée en vigueur d’un nouveau règlement régissant les émoluments pour les géoinformations, mais au plus tard jusqu’au 31 décembre 2009, les émoluments perçus pour les prestations de la géologie nationale sont calculés conformément aux dispositions de l’ordonnance du 3 juillet 2001 sur les émoluments de l’Office fédéral des eaux et de la géologie[^20] et aux listes de prix de l’Office fédéral de topographie qui se fondent sur l’ordonnance précitée et qui sont en vigueur à l’entrée en vigueur de la présente ordonnance.
+###### Art. 20[^22]
 
 ###### Art. 21 Entrée en vigueur
 
@@ -243,8 +245,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2008.
 [^13]: Introduite par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6745).
 [^14]: RS 730.01
 [^15]: RS 641.711
-[^16]: Nouvelle teneur selon le ch. I 4.4 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-[^17]: RS 172.010.1
-[^18]: RS 172.010
-[^19]: RS 172.010
-[^20]: [RO 2001 2133, 2003 3677, 2006 4705 ch. II 58 4889 annexe 2 ch. 1. RO 2009 6189 ch. II 5]
+[^16]: Introduit par le ch. II 1 de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
+[^17]: RS 510.620
+[^18]: Nouvelle teneur selon le ch. I 4.4 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+[^19]: RS 172.010.1
+[^20]: RS 172.010
+[^21]: RS 172.010
+[^22]: Abrogé par le ch. II 1 de l’O du 3 avr. 2020, avec effet au 1er mars 2021 (RO 2021 37).

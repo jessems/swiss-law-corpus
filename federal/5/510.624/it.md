@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/391"
 title: "Ordinanza del 21 maggio 2008 sulla geologia nazionale (OGN)"
 short: "OGN"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2008-391-20180101-it-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2008-391-20210301-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla geologia nazionale
 
 (OGN)
 
-del 21 maggio 2008 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
+del 21 maggio 2008 (Stato 1° marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -168,11 +168,15 @@ Le informazioni geologiche sono attribuite ai livelli di autorizzazione all’ac
 
 <sup>3</sup> I servizi specializzati della Confederazione competenti in materia di geologia nazionale decidono in merito all’accesso e all’utilizzazione.
 
+###### Art. 13a[^16] Emolumenti
+
+Gli emolumenti per l’accesso a dati e informazioni geologici e per la loro utilizzazione, per le prestazioni ufficiali della geologia nazionale e per le prestazioni di servizio dei servizi specializzati in materia di geologia nazionale sono retti per analogia dagli articoli 43–46*a* OGI[^17].
+
 # Sezione 5: Organizzazione
 
-###### Art. 14[^16] Commissione federale di geologia
+###### Art. 14[^18] Commissione federale di geologia
 
-<sup>1</sup> Il Consiglio federale istituisce la Commissione federale di geologia (CFG) su proposta congiunta del Dipartimento federale della difesa, della protezione della popolazione e dello sport e del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni. Si tratta di una commissione consultiva secondo l’articolo 8*a* capoverso 2 dell’ordinanza del 25 novembre 1998[^17] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>1</sup> Il Consiglio federale istituisce la Commissione federale di geologia (CFG) su proposta congiunta del Dipartimento federale della difesa, della protezione della popolazione e dello sport e del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni. Si tratta di una commissione consultiva secondo l’articolo 8*a* capoverso 2 dell’ordinanza del 25 novembre 1998[^19] sull’organizzazione del Governo e dell’Amministrazione.
 
 <sup>2</sup> La CFG fornisce consulenza al Consiglio federale e all’Amministrazione federale nelle questioni geologiche.
 
@@ -180,7 +184,7 @@ Le informazioni geologiche sono attribuite ai livelli di autorizzazione all’ac
 
 ###### Art. 15 Organo di coordinamento
 
-<sup>1</sup> Per il coordinamento nell’ambito della geologia nazionale è istituito un organo di coordinamento giusta l’articolo 55 della legge del 21 marzo 1997[^18] sull’organizzazione del Governo e dell’Amministrazione (LOGA).
+<sup>1</sup> Per il coordinamento nell’ambito della geologia nazionale è istituito un organo di coordinamento giusta l’articolo 55 della legge del 21 marzo 1997[^20] sull’organizzazione del Governo e dell’Amministrazione (LOGA).
 
 <sup>2</sup>
 
@@ -206,7 +210,7 @@ Tale organo ha i compiti seguenti:
 
 ###### Art. 17 Partecipazione del servizio specializzato
 
-Se un progetto di un servizio della Confederazione riguarda il substrato geologico, in occasione dell’accentramento delle procedure decisionali giusta l’articolo 62*a* LOGA[^19] tale servizio chiede il parere del competente servizio specializzato in materia di geologia nazionale.
+Se un progetto di un servizio della Confederazione riguarda il substrato geologico, in occasione dell’accentramento delle procedure decisionali giusta l’articolo 62*a* LOGA[^21] tale servizio chiede il parere del competente servizio specializzato in materia di geologia nazionale.
 
 ###### Art. 18 Partecipazione dei Cantoni
 
@@ -220,9 +224,7 @@ Il competente servizio specializzato in materia di geologia nazionale rappresent
 
 # Sezione 6: Disposizioni finali
 
-###### Art. 20 Disposizione transitoria
-
-Fino all’entrata in vigore di un nuovo disciplinamento in materia di emolumenti per le geoinformazioni, ma al più tardi fino al 31 dicembre 2009, gli emolumenti per le prestazioni della geologia nazionale sono calcolati conformemente alle disposizioni dell’ordinanza del 3 luglio 2001[^20] sugli emolumenti dell’Ufficio federale delle acque e della geologia, nonché ai listini dei prezzi emanati su tale base dall’Ufficio federale di topografia e vigenti al momento dell’entrata in vigore della presente ordinanza.
+###### Art. 20[^22]
 
 ###### Art. 21 Entrata in vigore
 
@@ -243,8 +245,10 @@ La presente ordinanza entra in vigore il 1° luglio 2008.
 [^13]: Introdotta dal n. I dell’O del 1° nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6745).
 [^14]: RS 730.01
 [^15]: RS 641.711
-[^16]: Nuovo testo giusta il n. I 4.4 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-[^17]: RS 172.010.1
-[^18]: RS 172.010
-[^19]: RS 172.010
-[^20]: [RU 2001 2133, 2003 3677, 2006 4705 n. II 58 4889 all. 2 n. 1. RU 2009 6189 n. II 5]
+[^16]: Introdotto dal n. II 1 dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^17]: RS 510.620
+[^18]: Nuovo testo giusta il n. I 4.4 dell’O del 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+[^19]: RS 172.010.1
+[^20]: RS 172.010
+[^21]: RS 172.010
+[^22]: Abrogato dal n. II 1 dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
