@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.121"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/188305/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/222366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4180"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Reglement über die Zuständigkeiten für
 Ausgabenbewilligungen in der Volkswirtschafts- und
 Gesundheitsdirektion
-Vom 24. Januar 2018 (Stand 1. Mai 2020)
-
+Vom 24. Januar 2018 (Stand 1. März 2021)
 Der Vorsteher der Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft,
 gestützt auf § 48 Abs. 1 und 2 der Finanzhaushaltsverordnung vom 14. November 20171) (Vo FHG),
 beschliesst:
@@ -126,8 +125,8 @@ GS 2018.015
 
 3
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -366,6 +365,16 @@ Anhang I
 Inhalt geändert
 
 GS 2020.041
+
+26.02.2021
+
+01.03.2021
+
+Anhang I
+
+Inhalt geändert
+
+GS 2021.016
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -378,7 +387,7 @@ GS 2018.015
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -615,6 +624,16 @@ Anhang I
 Inhalt geändert
 
 GS 2020.041
+
+Anhang I
+
+26.02.2021
+
+01.03.2021
+
+Inhalt geändert
+
+GS 2021.016
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1692,15 +1711,15 @@ Fachliche Zuständigkeit mit Einzel- oder Kollektivunterschrift gemäss Stellenb
 
 Stv. = Stellvertreter
 
-ANHANG I des Amtes für Lebensmittelsicherheit und Veterinärwesen
-zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019
-Ausgabenkompetenz über das ganze Amt
+ANHANG I des Amts für Lebensmittelsicherheit und Veterinärwesen
+zum Reglement über die Zuständigkeit für Ausgabenbewilligungen in der VGD (SGS 143.121)
+Ausgabenkompetenz
 
 Erstunterschrift
 
 Zweitunterschrift
 
-CHF 50‘000 ≤ einmalige Ausgaben
+CHF 20‘000 ≤ einmalige Ausgaben
 ≤ CHF 300‘000 bzw.
 CHF 20‘000 ≤ wiederkehrenden Ausgaben ≤ CHF 100‘000
 Ausgaben für Beratungsdienstleistungen
@@ -1708,77 +1727,19 @@ Ausgaben für Beratungsdienstleistungen
 
 Dienststellenleiter/in
 
-Zuständige/r Abteilungsleiter/in
-
-Ausgabenkompetenz im Bereich Veterinärwesen
-
-Erstunterschrift
-
-Zweitunterschrift
+Fachlich zuständige Mitarbeiterin / Fachlich zuständiger
+Mitarbeiter
 
 CHF 5‘000
-CHF 5‘000
 
-KT
+Abt.-, Fachbereichsoder Ressortleitung
 
-Zuständige/r Ressortleiter/in
+Fachlich zuständige Mitarbeiterin / Fachlich zuständiger
+Mitarbeiter
 
-≤ einmalige Ausgaben
-≤ CHF 50‘000 bzw.
-≤ wiederkehrenden Ausgaben ≤ CHF 20‘000
+≤ Ausgaben
 
-Ausgabenkompetenz in der Lebensmittelsicherheit
-
-Betrag
-
-Erstunterschrift
-
-Konto 3111 0 000 Anschaffungen von Apparaten und Geräten
-
-≤ CHF 5‘000
-
-Konto 3109 0 000 Verbrauchsmaterialien
-
-≤ CHF 5‘000
-
-Konto 3151 0 000 Unterhalt von Apparaten und Geräten
-
-≤ CHF 5‘000
-
-Konto 3420 0 000 Untersuchung durch Dritte
-
-≤ CHF 2‘000
-
-Konto 3199 0 000 Vergütung Proben
-
-≤ CHF 2‘000
-
-Ausgabenkompetenz im Sekretariat & Querschnittsfunktion
-
-Betrag
-
-Erstunterschrift
-
-Konto 3100 0 000 Bürobedarf
-
-≤ CHF 2‘000
-
-Sekretariat
-
-Konto 3132 0 000 QS (Qualitätssicherung)
-
-≤ CHF 5‘000
-
-QM-Verantwortliche/r
-
-Zweitunterschrift
-
-Abteilungs- & Ressortleiter/In
-Abteilungs- & Ressortleiter/In
-Abteilungs- & Ressortleiter/In
-Abteilungs- & Ressortleiter/In
-Abteilungs- & Ressortleiter/In
-Zweitunterschrift
+≤ CHF 20‘000
 
 Amt für Gesundheit
 ANHANG I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (Ausgabenreglement VGD, SGS 143.121) vom 01.03.2019
