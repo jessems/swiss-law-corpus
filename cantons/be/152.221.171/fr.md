@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/127025/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/201963/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction des finances (Ordonnance
 d'organisation FIN, OO FIN)
-du 18.10.1995 (état au 01.01.2020)
+du 18.10.1995 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 31 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -90,8 +90,7 @@ Intendance des impôts (ICI),
 c
 Office du personnel (OP),
 d * Office d’informatique et d’organisation (OIO),
-e* …
-f* …
+e–f * …
 2
 Le Secrétariat général et les offices se subdivisent au besoin en autres unités
 administratives (sections, etc.). *
@@ -439,60 +438,50 @@ pour autant que la législation spéciale ne les confie pas à d'autres services
 a * les TIC, y compris la sécurité TIC,
 b * la sécurité de l'information,
 c * les marchés publics.
-d* …
-e* …
-f* …
-g* …
-h* …
-i* …
-k* …
-l* …
-m* …
-n* …
-o* …
-p* …
-q* …
+d–q *
+…
 2
 Il assume les tâches qui lui sont conférées par la législation spéciale, notamment *
+a
+
+dans le domaine des TIC: conformément à l'ordonnance du 24 janvier
+2018 sur les technologies de l'information et de la communication de l'administration (OTIC)1),
+b
+dans le domaine des marchés publics: conformément à l'ordonnance du
+5 novembre 2014 sur l’organisation des marchés publics (OOMP)2),
+c * dans le domaine des registres officiels: conformément à la loi du 10 mars
+2020 sur les fichiers centralisés de données personnelles (LFDP) 3) et à
+l'ordonnance du 20 janvier 2021 sur la plate-forme des systèmes des registres communaux (O GERES)4).
+3
+Il assume en outre les tâches suivantes: *
 a
 b
 
 1)
 2)
-
-dans le domaine des TIC: conformément à l'ordonnance du 24 janvier
-2018 sur les technologies de l'information et de la communication de l'administration (OTIC)1),
-dans le domaine des marchés publics: conformément à l'ordonnance du
-5 novembre 2014 sur l’organisation des marchés publics (OOMP)2),
-RSB 152.042
-RSB 731.22
-
-152.221.171
-
-10
-
-c
-
-dans le domaine des registres officiels: conformément à la loi du 28 novembre 2006 sur l'harmonisation des registres officiels (LReg)3).
-3
-Il assume en outre les tâches suivantes: *
-a
-b
-c
-d
+3)
+4)
 
 Il traite des questions fondamentales dans le domaine de l'organisation.
 Il est responsable du service juridique et de la préparation de la législation
 dans son domaine d'activité.
+
+RSB 152.042
+RSB 731.22
+RSB 152.05
+RSB 152.051
+
+152.221.171
+c
+d
+
+10
+
 Il se charge, dans son domaine d'activité, de la planification, de l'exécution et du compte rendu concernant les tâches et les moyens, ainsi que
 de la gestion des risques.
 Il collabore, dans son domaine d'activité, avec d'autres autorités et collectivités publiques, et représente le canton dans des organisations spécialisées.
 
-Art. 12 *
-
-…
-
-Art. 13 *
+Art. 12–13 *
 
 …
 
@@ -515,10 +504,6 @@ Art. 15
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
 Berne, 18 octobre 1995
-
-3)
-
-RSB 152.05
 
 Au nom du Conseil-exécutif,
 la présidente: Schaer
@@ -791,6 +776,7 @@ Décision
 24.01.2018
 23.01.2019
 20.11.2019
+20.01.2021
 
 12
 Entrée en vigueur
@@ -836,6 +822,7 @@ Entrée en vigueur
 01.03.2018
 01.03.2019
 01.01.2020
+01.03.2021
 
 Elément
 
@@ -885,6 +872,7 @@ Art. 11 al. 2
 Art. 11 al. 3
 Art. 1 al. 1, o
 Art. 11 al. 1, b
+Art. 11 al. 2, c
 
 modifié
 modifié
@@ -926,6 +914,7 @@ abrogé
 abrogé
 introduit
 introduit
+modifié
 modifié
 modifié
 
@@ -971,6 +960,7 @@ modifié
 18-012
 19-004
 19-080
+21-006
 
 13
 
@@ -1241,6 +1231,7 @@ Art. 11 al. 1, o
 Art. 11 al. 1, p
 Art. 11 al. 1, q
 Art. 11 al. 2
+Art. 11 al. 2, c
 Art. 11 al. 3
 Art. 12
 Art. 13
@@ -1284,6 +1275,7 @@ Annexe 1
 24.01.2018
 24.01.2018
 24.01.2018
+20.01.2021
 24.01.2018
 20.10.2004
 01.11.2000
@@ -1328,6 +1320,7 @@ Entrée en vigueur
 01.03.2018
 01.03.2018
 01.03.2018
+01.03.2021
 01.03.2018
 01.01.2005
 01.01.2001
@@ -1375,6 +1368,7 @@ abrogé
 abrogé
 abrogé
 introduit
+modifié
 introduit
 abrogé
 abrogé
@@ -1418,6 +1412,7 @@ Contenu modifié
 18-012
 18-012
 18-012
+21-006
 18-012
 04-86
 00-116

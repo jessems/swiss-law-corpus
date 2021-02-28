@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/127025/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/201963/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Finanzdirektion
 (Organisationsverordnung FIN; OrV FIN)
-vom 18.10.1995 (Stand 01.01.2020)
+vom 18.10.1995 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 31 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -90,8 +90,7 @@ Steuerverwaltung (SV),
 c
 Personalamt (PA),
 d * Amt für Informatik und Organisation (KAIO).
-e* …
-f* …
+e–f * …
 2
 Das Generalsekretariat und die Ämter gliedern sich nach Bedarf in weitere
 Organisationseinheiten (Abteilungen usw.). *
@@ -105,10 +104,6 @@ b*
 Steuerveranlagung,
 Steuerinkasso.
 
-3
-
-152.221.171
-
 Art. 3
 Unternehmen und Institutionen
 1
@@ -116,6 +111,11 @@ Die Finanzdirektion betreut die ihr zugeteilten Beteiligungen des Kantons an
 Unternehmen und Institutionen, insbesondere die Beteiligungen des Kantons
 an der Berner Kantonalbank AG (BEKB), der Bedag Informatik AG sowie der
 Bernischen Pensionskasse (BPK). *
+
+3
+
+152.221.171
+
 2
 
 Sie vertritt den Kanton gegenüber diesen Unternehmen und Institutionen in
@@ -148,28 +148,25 @@ Fragen im Aufgabengebiet der Finanzdirektion, soweit die Entscheidungsbefugnis n
 Sie oder er erlässt eine Geschäftsordnung und regelt darin die Organisation
 der Finanzdirektion im Einzelnen, insbesondere *
 a*
-b*
-c
-d
-e
-f*
 
 die Gliederung des Generalsekretariates und der Ämter in weitere Organisationseinheiten (Abteilungen usw.),
-die Zuweisung der einzelnen Aufgaben an die Organisationseinheiten,
+b * die Zuweisung der einzelnen Aufgaben an die Organisationseinheiten,
+c
 die Vertretungsbefugnisse und die Unterschriftenberechtigung,
+d
 die interne Information,
+e
 die Information der Öffentlichkeit,
-weitere, die Aufbau- und Ablauforganisation der Finanzdirektion betreffende Fragen.
+f * weitere, die Aufbau- und Ablauforganisation der Finanzdirektion betreffende Fragen.
+3
+Die Direktorin oder der Direktor erlässt die Stellenbeschreibungen aller ihr
+oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter und genehmigt
+die Reglemente gemäss Artikel 6 Absatz 2.
 
 152.221.171
 
 4
 
-3
-
-Die Direktorin oder der Direktor erlässt die Stellenbeschreibungen aller ihr
-oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter und genehmigt
-die Reglemente gemäss Artikel 6 Absatz 2.
 Art. 6
 Vorsteherinnen und Vorsteher
 1
@@ -199,6 +196,7 @@ f
 g
 
 h
+i
 
 berät und unterstützt die Direktorin oder den Direktor bei der Führung der
 Finanzdirektion;
@@ -215,16 +213,16 @@ zu den anderen Direktionen und der Staatskanzlei, dem Regierungsrat,
 den Organen des Grossen Rates sowie den Behörden des Bundes und
 anderer Kantone;
 koordiniert Belange der Zweisprachigkeit und die Information der Öffentlichkeit über die Tätigkeit der Finanzdirektion;
+stellt die Verbindung zu den Unternehmen und Institutionen sicher, soweit
+diese Aufgabe nicht einem Amt übertragen ist;
 
 5
 
 152.221.171
 
-i
+k*
 
-stellt die Verbindung zu den Unternehmen und Institutionen sicher, soweit
-diese Aufgabe nicht einem Amt übertragen ist;
-k * bereitet die Gesetzgebung im Zuständigkeitsbereich der Finanzdirektion
+bereitet die Gesetzgebung im Zuständigkeitsbereich der Finanzdirektion
 vor, soweit diese nicht einem Amt übertragen ist, und unterstützt die Ämter bei ihren Gesetzgebungsaufgaben;
 l * ist zuständig für den Rechtsdienst der Finanzdirektion und derjenigen Ämter der Finanzdirektion, die über keinen eigenen Rechtsdienst verfügen,
 und unterstützt die Rechtsdienste der Ämter bei ihrer Aufgabenerfüllung;
@@ -249,6 +247,7 @@ b
 
 c
 d
+e
 
 ist das Dienstleistungs- und Kompetenzzentrum für alle fachlichen und
 systemtechnischen Fragen der Haushaltsführung;
@@ -257,14 +256,14 @@ in den Bereichen der Steuerung von Finanzen und Leistungen und des Finanzausglei
 erarbeitet und koordiniert direktionsübergreifende Massnahmen im Bereich der fachlichen und systemtechnischen Haushaltsführung;
 leitet direktionsübergreifende und direktionsinterne Koordinationsgremien
 im Konzernrechnungswesen;
+bearbeitet finanzpolitische Grundsatzfragen oder wirkt bei deren Bearbeitung mit;
 
 152.221.171
-e
 
 6
 
-bearbeitet finanzpolitische Grundsatzfragen oder wirkt bei deren Bearbeitung mit;
 f
+
 steuert und koordiniert den Betrieb und die Weiterentwicklung der NEF,
 insbesondere hinsichtlich der gesamtstaatlichen Prozesse im Bereich der
 fachlichen und systemtechnischen Haushaltsführung;
@@ -297,19 +296,20 @@ koordiniert die statistischen Belange des Kantons, stellt die Zusammenarbeit mit
 führt ein kantonales Statistikregister und erstellt die Finanzstatistik;
 s
 besorgt in ihrem Geschäftskreis die Planung, den Vollzug und das Berichtswesen bezüglich Aufgaben und Mittel sowie das Risikomanagement.
-
-7
-
-152.221.171
-
 Art. 9
 Steuerverwaltung (SV)
 1
 Die Steuerverwaltung
 a
-b*
 
 bearbeitet alle in den Bereich der Finanzdirektion fallenden Steuerfragen;
+
+7
+
+152.221.171
+
+b*
+
 ist zuständig für den Rechtsdienst und die Vorbereitung der Gesetzgebung in ihrem Geschäftskreis;
 c * veranlagt und bezieht die direkten Kantons- und Gemeindesteuern unter
 Einschluss der Kirchensteuern sowie die Erbschafts- und Schenkungssteuern;
@@ -345,19 +345,21 @@ Personalamt (PA)
 1
 Das Personalamt
 a
+b
+c*
+d
 
 erarbeitet die Grundlagen der kantonalen Personalpolitk und Personalentwicklung;
+erarbeitet und koordiniert direktionsübergreifende Massnahmen zur Umsetzung der Personalpolitik und zur Personalentwicklung;
+bereitet die Personalgesetzgebung vor und stellt ihre einheitliche Anwendung sowie den Rechtsdienst sicher;
+leitet direktionsübergreifende Koordinationsgremien im Personalwesen;
 
 152.221.171
-b
 
 8
 
-erarbeitet und koordiniert direktionsübergreifende Massnahmen zur Umsetzung der Personalpolitik und zur Personalentwicklung;
-c * bereitet die Personalgesetzgebung vor und stellt ihre einheitliche Anwendung sowie den Rechtsdienst sicher;
-d
-leitet direktionsübergreifende Koordinationsgremien im Personalwesen;
 e
+
 berät und unterstützt die Personaldienste der Direktionen und der Staatskanzlei in allen Belangen der Personalarbeit und Personalentwicklung und
 erlässt die notwendigen fachlichen Weisungen;
 f * erarbeitet und realisiert direktionsübergreifende Massnahmen zur Ausund Weiterbildung des Personals und koordiniert die Lernendenausbildung in der Kantonsverwaltung;
@@ -384,11 +386,6 @@ Führung und Zusammenarbeit.
 2
 Die Zweigstelle Kantonspersonal der Ausgleichskasse ist administrativ dem
 Personalamt unterstellt.
-
-9
-
-152.221.171
-
 Art. 11 *
 Amt für Informatik und Organisation (KAIO)
 1
@@ -397,20 +394,15 @@ zuweist: *
 a * ICT einschliesslich ICT-Sicherheit,
 b * Informationssicherheit,
 c * öffentliches Beschaffungswesen.
-d* …
-e* …
-f* …
-g* …
-h* …
-i* …
-k* …
-l* …
-m* …
-n* …
-o* …
-p* …
-q* …
+d–q *
+…
+
+9
+
+152.221.171
+
 2
+
 Es erfüllt die ihm in der besonderen Gesetzgebung zugewiesenen Aufgaben,
 namentlich *
 a
@@ -418,39 +410,23 @@ a
 im Bereich ICT: gemäss der Verordnung vom 24. Januar 2018 über die Informations-und Telekommunikationstechnik der Verwaltung (ICTV)1),
 b
 im Bereich des öffentlichen Beschaffungswesens: gemäss der Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV)2),
-c
-im Bereich der amtlichen Register: gemäss dem Gesetz vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG) 3).
+c * im Bereich der amtlichen Register: gemäss dem Gesetz vom 10. März
+2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)3) und der Verordnung vom 20. Januar 2021
+über die Gemeinderegistersysteme-Plattform (GERES V)4).
 3
 Zudem erfüllt es folgende Aufgaben: *
 a
 b
-
-1)
-2)
-3)
-
-Es bearbeitet grundsätzliche Fragen aus dem Organisationsbereich.
-Es ist zuständig für den Rechtsdienst und die Vorbereitung der Gesetzgebung in seinem Aufgabenbereich.
-
-BSG 152.042
-BSG 731.22
-BSG 152.05
-
-152.221.171
 c
 d
 
-10
-
+Es bearbeitet grundsätzliche Fragen aus dem Organisationsbereich.
+Es ist zuständig für den Rechtsdienst und die Vorbereitung der Gesetzgebung in seinem Aufgabenbereich.
 Es besorgt in seinem Geschäftskreis die Planung, den Vollzug und das
 Berichtswesen bezüglich Aufgaben und Mittel sowie das Risikomanagement.
 Es arbeitet in seinem Aufgabengebiet mit anderen Behörden und Gemeinwesen zusammen und vertritt den Kanton in Fachorganisationen.
 
-Art. 12 *
-
-…
-
-Art. 13 *
+Art. 12–13 *
 
 …
 
@@ -465,6 +441,20 @@ zwei stellvertretende Generalsekretärinnen oder Generalsekretäre;
 c * vier Amtsvorsteherinnen oder Amtsvorsteher.
 2
 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
+
+1)
+2)
+3)
+4)
+
+BSG 152.042
+BSG 731.22
+BSG 152.05
+BSG 152.051
+
+152.221.171
+
+10
 
 6 Schlussbestimmung
 Art. 15
@@ -745,6 +735,7 @@ Beschluss
 24.01.2018
 23.01.2019
 20.11.2019
+20.01.2021
 
 12
 Inkrafttreten
@@ -789,6 +780,7 @@ Inkrafttreten
 01.03.2018
 01.03.2019
 01.01.2020
+01.03.2021
 
 Element
 Art. 10 Abs. 1, q
@@ -832,6 +824,7 @@ Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 1 Abs. 1, o
 Art. 11 Abs. 1, b
+Art. 11 Abs. 2, c
 
 Änderung
 geändert
@@ -873,6 +866,7 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 
@@ -918,6 +912,7 @@ BAG-Fundstelle
 18-012
 19-004
 19-080
+21-006
 
 13
 
@@ -1182,6 +1177,7 @@ Art. 11 Abs. 1, o
 Art. 11 Abs. 1, p
 Art. 11 Abs. 1, q
 Art. 11 Abs. 2
+Art. 11 Abs. 2, c
 Art. 11 Abs. 3
 Art. 12
 Art. 13
@@ -1226,6 +1222,7 @@ Beschluss
 24.01.2018
 24.01.2018
 24.01.2018
+20.01.2021
 24.01.2018
 20.10.2004
 01.11.2000
@@ -1269,6 +1266,7 @@ Inkrafttreten
 01.03.2018
 01.03.2018
 01.03.2018
+01.03.2021
 01.03.2018
 01.01.2005
 01.01.2001
@@ -1312,6 +1310,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -1355,6 +1354,7 @@ BAG-Fundstelle
 18-012
 18-012
 18-012
+21-006
 18-012
 04-86
 00-116
