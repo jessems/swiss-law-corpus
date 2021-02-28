@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.111220.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière et sur certaines mesures cantonales complémentaires"
 lang: "fr"
-version: "2021-01-18"
-source: "https://www.lexfind.ch/tolv/194273/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200279/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33088"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 18.01.2021 (Actuelle)
-Document généré le : 18.01.2021
+Entrée en vigueur dès le 01.03.2021 (Actuelle)
+Document généré le : 04.03.2021
 
 ARRÊTÉ
 818.00.111220.1
@@ -111,11 +111,28 @@ i.
 
 3 ...
 
+Art. 3a
+
+Restaurants pour collaborateurs travaillant à l'extérieur 3
+
+1 Les restaurants peuvent fonctionner comme restaurants d'entreprise au sens de l'article 5a , alinéa 2,
+
+lettre b, de l'ordonnance COVID -19 situation particulière pour les employés travaillant à l'extérieur.
+2 Le Département de l'économie, de l'innovation et du sport
+
+d'application de l'alinéa 1er.
+
 Art. 4
+
+fixe les conditions et les modalités
 
 Autres établissements publics 2
 
 1 ...
+
+1
+2
+3
 
 a.
 
@@ -132,6 +149,12 @@ c.
 d.
 
 ...
+
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+
+2
 
 e.
 
@@ -150,20 +173,11 @@ h.
 ...
 
 2 ...
-
-1
-2
-
-Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-
-2
-
 3 ...
 
 Art. 5
 
-Marchés 2
+Marchés 2, 3
 
 1 Les marchés en milieu ouvert qui demeurent possibles selon l'ordonnance COVID-19 Situation
 
@@ -174,7 +188,7 @@ le port du masque par les clients et les tenanciers de stands est obligatoire;
 
 b.
 
-les stands doivent à une distance raisonnable les uns des autres;
+les stands doivent être situés à une distance raisonnable les uns des autres;
 
 c.
 
@@ -229,34 +243,32 @@ toute personne, y compris les passants, et les horaires auxquels cette obligatio
 
 5 Les communes sont responsables du contrôle et du respect de l'application du présent article.
 
+2
+3
+
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+
+3
+
 Art. 6
 
-Domaines skiables 1
+Domaines skiables 1, 3
 
 1 Le Chef de l'EMCC est l'autorité compétente pour autoriser l'exploitation d'un domaine skiable,
 
 conformément à l'article 5c de l'ordonnance COVID-19 Situation particulière. Il consulte préalablement
 le Médecin cantonal.
-1bis L'EMCC précise les exigences à respecter et les modalités à suivre par les établissements visés à
-
-l'article 3, alinéa 1 pour pouvoir ouvrir.
-2
-1
-
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
-
-3
-
+1bis ...
 2 ...
 
 Art. 7
 
-Manifestations 2
+Manifestations 2, 3
 
 1 Les manifestations politiques ou de la société civile au sens de l'article 6c, alinéa 2 de l'ordonnance
 
-COVID-19 Situation particulière sont autorisées jusqu'à cinq personnes.
+COVID-19 Situation particulière sont autorisées jusqu'à 15 personnes.
 2 ...
 
 3 Les manifestations visant à la libre formation de l'opinion politique organisées à l'extérieur (stands
@@ -265,17 +277,12 @@ d'information et de campagne) sont limitées à 20 personnes.
 
 Art. 8
 
-Activités et installations sportives 1, 2
+Activités et installations sportives 1, 2, 3
 
-1 La pratique du sport, y compris la danse artistique et sportive, est autorisée dans la mesure prévue
-
-par l'ordonnance COVID-19 Situation particulière et aux conditions posées dans le présent article.
+1 ...
 1bis ...
-2 Les enfants entre 12 et 16 ans doivent porter un masque pour la pratique du sport collectif. Ils
-
-peuvent y renoncer aux conditions posées par l'article 6e, alinéa 1er, lettre b de l'ordonnance COVID-19
-Situation particulière.
-3 Les vestiaires et douches des installations sportives sont fermés.
+2 ...
+3 ...
 4 ...
 
 a.
@@ -292,11 +299,17 @@ c.
 
 Art. 9
 
-Activités et établissements culturels 1, 2
+Activités et établissements culturels 1, 2, 3
 
-1 Les musées et autres institutions culturelles demeurent accessibles aux classes d'école visées par
+1 Les institutions culturelles fermées au public en vertu de l'ordonnance COVID-19 Situation particulière
 
-l'article 6d, alinéa 1, lettre a de l'ordonnance COVID-19 Situation particulière.
+demeurent accessibles aux classes d'école visées par l'article 6d, alinéa 1, lettre a de ladite
+ordonnance.
+
+1
+3
+2
+
 a.
 
 ...
@@ -309,18 +322,16 @@ c.
 
 ...
 
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+
+4
+
 2 Les cinémas et théâtres sont accessibles pour des représentations données aux classes d'école
 
 visées par l'article 6d, alinéa 1 lettre a dans le cadre de leurs cours.
 3 ...
-
-2
-1
-
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
-
-4
 
 Art. 10
 
@@ -342,7 +353,7 @@ signalées.
 
 Art. 12
 
-Mesures dans le cadre professionnel 2
+Mesures dans le cadre professionnel 2, 3
 
 1 ...
 2 Les réunions professionnelles doivent dans toute la mesure du possible avoir lieu par
@@ -368,9 +379,15 @@ l'aération régulière des locaux.
 travail et qui sont nécessaires à l'accomplissement des missions de l'entité considérée. En sont
 notamment exclus les séminaires et formations.
 
-5 Le Chef de l'EMCC est compétent pour octroyer des dérogations au nombre limite fixé à l'alinéa 2 si la
+5 Le Chef de l'EMCC est compétent pour octroyer des dérogations au nombre limite fixé à l'alinéa 3 si la
 
 tenue de la réunion en présentiel est indispensable à l'activité de l'entité considérée.
+
+6 Lorsque des entreprises et institutions publiques ou parapubliques accueillent des élèves de dixième
+
+et de onzième année de la scolarité obligatoire pour des stages préprofessionnels au sens de l'article
+76 de la loi sur l'enseignement obligatoire, ces élèves ne sont pas pris en compte dans le nombre limite
+fixé à l'alinéa 3.
 
 Art. 13
 
@@ -380,6 +397,13 @@ Véhicules
 
 personne, sauf si tous les occupants font partie d'une même cellule familiale ou s'il existe une
 séparation étanche entre les occupants.
+2
+3
+
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+
+5
 
 Art. 14
 
@@ -388,12 +412,6 @@ Allégements ponctuels
 1 Le Département de la santé et l'action sociale est l'autorité compétente pour octroyer les allégements
 
 au sens de l'article 7, alinéa 1er de l'Ordonnance COVID-19 situation particulière.
-
-2
-
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-
-5
 
 Art. 15
 
