@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.12"
 title: "Dienstordnung der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185541/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200144/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3136"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Bau- und Umweltschutzdirektion
-Vom 23. Oktober 2018 (Stand 1. April 2020)
+Vom 23. Oktober 2018 (Stand 1. März 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 20171)
@@ -183,36 +183,43 @@ der Direktionsvorsteherin oder dem Direktionsvorsteher vorgängig zu dokumentier
 § 10
 Leitung und Organisation
 1
-Die Generalsekretärin oder der Generalsekretär führt das Generalsekretariat.
-2
-Das Generalsekretariat gliedert sich in folgende funktionale Einheiten:
-a.
-Abteilung Kommunikation;
-b.
-Abteilung Recht;
-c.
-Abteilung Wirtschaft und Finanzen;
-d.
-Abteilung Personal;
+Der Generalsekretärin oder dem Generalsekretär obliegt: *
+a. * die Gesamtverantwortung für die Führung des Generalsekretariats;
+b. * die Leitung der funktionalen Einheit Strategie.
+1bis
+Der stellvertretenden Generalsekretärin oder dem stellvertretenden Generalsekretär obliegt die Leitung der funktionalen Einheit Prozesse. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
 
+5
+
 144.12
 
-5
-e.
-f. *
-g.
-h.
-i.
+2
 
-Abteilung Informatik;
+Das Generalsekretariat gliedert sich in folgende funktionale Einheiten:
+a. * Strategie, bestehend aus folgenden Abteilungen:
+1. * Abteilung Recht;
+2. * Abteilung Wirtschaft und Finanzen;
+3. * Abteilung Zentrale Beschaffungsstelle;
+4. * administrativ zugeordnetes Aktuariat der Baurekurskommission;
+b. * Prozesse, bestehend aus folgenden Abteilungen:
+1. * Abteilung Kommunikation;
+2. * Abteilung Personal;
+3. * Abteilung Informatik;
+4. * Abteilung Rechnungswesen;
+5. * Abteilung Zentrale Dienste.
+*
+c.
 …
-Zentrale Beschaffungsstelle;
-Sekretariat der Direktionsvorsteherin oder des Direktionsvorstehers;
-administrativ zugeordnetes Aktuariat der Baurekurskommission.
-
+d. * …
+e. * …
+f. * …
+g. * …
+h. * …
+i. * …
 § 11
 Aufgaben
 1
@@ -234,7 +241,16 @@ c.
 das Rechtswesen der Direktion und der Dienststellen auf sämtlichen
 Rechtsgebieten, insbesondere dem Planungs-, Bau-, Umwelt-, Energieund Vergaberecht, die Vertretung der Dienststellen, der Direktion und des
 Regierungsrats vor den Gerichten und anderen Rechtsmittelinstanzen sowie die Behandlung von Beschwerden;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+6
+
+144.12
+
 d.
+
 die Federführung und Koordination der Umweltschutzfachstellen in Umweltverträglichkeitsverfahren;
 e.
 das Controlling, die Bearbeitung von Sachdossiers und Unterstützung der
@@ -246,23 +262,11 @@ Direktion sowie der Dienststellen im Personalwesen, soweit die Aufgaben
 nicht vom Dienstleistungszentrum in der Finanz- und Kirchendirektion
 wahrgenommen werden, die Koordination im Berufsbildungswesen und
 der Geschäftsverkehr mit dem Personalamt des Kantons;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.067
-
-6
-
-144.12
-
 g.
-
 die Beschaffung, Wartung, Weiterentwicklung und Projektierung der direktionsinternen Fachapplikationen, soweit dies nicht von der Zentralen
 Informatik der Finanz- und Kirchendirektion wahrgenommen wird, die
 Kundenvertretung gegenüber der Zentralen Informatik, die Verantwortlichkeit für die Verfügbarkeit und die Qualitätssicherung der Geobasisdaten in der Direktion und deren Einspielung ins kantonale GeoDataWarehouse;
-*
-h.
-…
+h. * …
 i.
 umfassende Beratung, Unterstützung und Mitwirkung in allen Phasen des
 Beschaffungsprozesses der Direktion sowie der anderen Direktionen der
@@ -276,24 +280,12 @@ Rechtsmittelinstanzen, sofern sie abweichend von ihrer Vorinstanz entschieden ha
 § 12
 Fachführung
 1
-In den Fachbereichen Kommunikation, Recht, Wirtschaft und Finanzen, Personal, Informatik, öffentlicher Verkehr (vorbehältlich baulicher Aspekte) sowie
-Beschaffungswesen obliegt die Fachführung für die ganze Direktion dem Generalsekretariat.
+In den Fachbereichen Kommunikation, Recht, Wirtschaft und Finanzen,
+Rechnungswesen, Personal, Informatik sowie Beschaffungswesen obliegt die
+Fachführung für die ganze Direktion den entsprechenden Abteilungen des Generalsekretariats. *
 2
 Die in Abs. 1 aufgeführten Stellen sind berechtigt, in den genannten Fachbereichen den anderen Dienststellen Anweisungen zu erteilen und Fachaufsicht
 auszuüben.
-3
-Die Fachführungsaufgabe bedeutet insbesondere auch, dass:
-a.
-Medienmitteilungen und Medienveranstaltungen von Dienststellen sowie
-weiteres, für eine breitere Öffentlichkeit bestimmtes Informationsmaterial
-(Broschüren usw.) mit der Abteilung Kommunikation vorgängig koordiniert
-und abgesprochen werden; Medienkontakte sind der Abteilung Kommunikation unverzüglich zu melden;
-b.
-direktionsexterne Juristinnen oder Juristen nur mit vorgängiger Zustimmung der Abteilung Recht konsultiert werden dürfen;
-c.
-der gesamte Vollzug der Finanzhaushaltsgesetzgebung ausschliesslich
-mit vorgängiger Zustimmung der Abteilung Wirtschaft und Finanzen abzuwickeln ist und diese das Rechnungswesen mit Kreditoren-, Debitorenrechnung und Anlagebuchhaltung der gesamten Direktion führt sowie
-Weisungen betreffend Controlling und Reporting erteilen kann;
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -303,25 +295,46 @@ GS 2018.067
 
 144.12
 
-d.
+3
 
-für die gesamte Direktion sämtliche Neu- und Wiederbesetzungen, die
+Die Fachführungsaufgabe bedeutet insbesondere auch, dass:
+a.
+Medienmitteilungen und Medienveranstaltungen von Dienststellen sowie
+weiteres, für eine breitere Öffentlichkeit bestimmtes Informationsmaterial
+(Broschüren usw.) mit der Abteilung Kommunikation vorgängig koordiniert
+und abgesprochen werden; Medienkontakte sind der Abteilung Kommunikation unverzüglich zu melden;
+b.
+direktionsexterne Juristinnen oder Juristen nur mit vorgängiger Zustimmung der Abteilung Recht konsultiert werden dürfen;
+c. * der gesamte Vollzug der Finanzhaushaltsgesetzgebung ausschliesslich
+mit vorgängiger Zustimmung der Abteilung Wirtschaft und Finanzen abzuwickeln ist und diese Weisungen betreffend finanzieller Steuerung und
+Reporting der Direktion erteilen kann;
+bis *
+c . das Rechnungswesen mit Hauptbuch, Kreditoren-, Debitorenrechnung
+und Anlagebuchhaltung der gesamten Direktion durch die Abteilung
+Rechnungswesen geführt wird;
+d. * für die gesamte Direktion sämtliche Neu- und Wiederbesetzungen, die
 Stellenausschreibungen sowie die Anstellungen von Mitarbeiterinnen und
 Mitarbeitern, die Funktionsänderungen, die Personalentscheide, die Personalentwicklung, die Berufsbildung und die Personalplanung über die
 Abteilung Personal der Direktion zu koordinieren und abzuwickeln sind.
 Bei Arbeitsverträgen, die nicht von der Direktionsvorsteherin oder vom Direktionsvorsteher mitunterzeichnet werden, erfolgt die Zweitunterschrift
-durch die Abteilung Personal; die Dienststellen unterbreiten über ihre Bereichsleitung Anträge auf Leistungsprämien und Stufenanstiege der Generalsekretärin oder dem Generalsekretär zum Entscheid;
+durch die Abteilung Personal; die Dienststellen unterbreiten über ihre Bereichsleitung Anträge auf Leistungsprämien und Stufenanstiege der stellvertretenden Generalsekretärin oder dem stellvertretenden Generalsekretär zum Entscheid;
+e.
 der Einkauf, die Lagerung und Wartung sowie die Installation von EDVMaterial sowohl im Hardware- wie im Softwarebereich der vorgängigen
 Zustimmung der Informatikabteilung bedarf, die auch rechtzeitig in alle
 Projekte mit EDV-relevanten Aspekten miteinzubeziehen ist und bei Bedarf die Evaluation von Informatikmitteln koordiniert. Ausnahmen werden
 von der Direktion gewährt;
+f.
 die zentrale Beschaffung der notwendigen Infrastruktur und die Festlegung der Schnittstellen und Verantwortlichkeiten in der Zusammenarbeit
 und Umsetzung von Beschaffungsverfahren mit den ausschreibenden
 Stellen und den Beauftragten durch die Zentrale Beschaffungsstelle erfolgt.
 
-e.
+* Änderungstabellen am Schluss des Erlasses
 
-f.
+GS 2018.067
+
+8
+
+144.12
 
 2.2 Amt für Industrielle Betriebe
 § 13
@@ -342,17 +355,7 @@ Aufgaben
 1
 Das Amt für Industrielle Betriebe erfüllt die betrieblichen Aufgaben, die der Direktion auf den Gebieten Planung, Bau, Betrieb und Unterhalt von Abwasser-,
 Wasser-, Energie- und Abfallanlagen zugewiesen sind.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.067
-
-8
-
-144.12
-
 2
-
 Die Aufgaben des Amts für Industrielle Betriebe umfassen namentlich:
 a.
 Planung, Bau, Betrieb und Erhaltung der kantonalen Abwasser-, Energieund Abfallanlagen im Rahmen der gesetzlichen Bestimmungen, der Vorgaben der Direktion und der Aufsichtsbehörde;
@@ -372,6 +375,15 @@ Gebührenplanung zur Verrechnung der Kosten der Abwasser-, Energieund Deponieanl
 g.
 Bereitstellung der Rechnungsdaten, Erstellung der Betriebsrechnung und
 Beschaffung der Grundlagen zur Verrechnung der Kosten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+9
+
+144.12
+
 2.3 Amt für Raumplanung
 § 15
 Leitung und Organisation
@@ -392,23 +404,9 @@ d.
 Ortsplanung;
 e.
 Kantonale Denkmalpflege;
-*
-f.
-Lärmschutz;
+f. * Lärmschutz;
 g. * Abteilung öffentlicher Verkehr.
-
-1) SGS 149.5
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.067
-
-9
-
-144.12
-
 3
-
 Die funktionalen Einheiten sind zugleich die Fachstellen im Sinne der Bundesgesetzgebung über die Raumplanung, die Fuss- und Wanderwege, den
 Natur- und Heimatschutz bezüglich Denkmalpflege sowie den Lärmschutz.
 § 16
@@ -425,19 +423,7 @@ b.
 kantonsplanerische Aufgaben wie Raumbeobachtung, Prognosen, Richtpläne, kantonale Nutzungspläne. Entwicklungsplanungen, raumplanerische Varianzverfahren bzw. die Koordination der Aufgaben hinsichtlich
 Erstellung und Aktualisierung des Agglomerationsprogramms, Koordination dieser Aufgaben im Kanton und mit den zuständigen Stellen von
 Bund, anderen Kantonen und weiteren Planungsträgern;
-c.
-Bearbeitung, Koordination und Prüfung von Bauvorschriften und Nutzungsplänen einschliesslich Einsprachen- und Beschwerdebehandlungen
-sowie Antragstellung zu Handen des Regierungsrats; Mitwirkung an
-grenzüberschreitender Zusammenarbeit, insbesondere an strategischer
-Raumentwicklung, im Rahmen der grenzüberschreitenden Organisationen und Gremien in Absprache mit der Direktion;
-d.
-Behandlung weiterer raumplanerischer Aufgaben im Interesse oder Auftrag der Gemeinden und der Regionen;
-e.
-Vorbereitung und Vollzug von Massnahmen zum Schutz und zur Pflege
-von Kulturdenkmälern sowie zur Erhaltung und Förderung von Ortsbildern;
-f. * Behandlung von Lärmschutzaufgaben einschliesslich messtechnische Ermittlungen sowie Einsprachen- und Beschwerdenbehandlungen in den
-Bereichen Strassenverkehrslärm, Eisenbahn- und Fluglärm, Industrieund Gewerbelärm, Schiesslärm, Erschütterungen sowie Lärmarten ohne
-Grenzwerte und Veranstaltungslärm (inkl. Laser);
+1) SGS 149.5
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -447,8 +433,24 @@ GS 2018.067
 
 144.12
 
-g. *
+c.
 
+Bearbeitung, Koordination und Prüfung von Bauvorschriften und Nutzungsplänen einschliesslich Einsprachen- und Beschwerdebehandlungen
+sowie Antragstellung zu Handen des Regierungsrats; Mitwirkung an
+grenzüberschreitender Zusammenarbeit, insbesondere an strategischer
+Raumentwicklung, im Rahmen der grenzüberschreitenden Organisationen und Gremien in Absprache mit der Direktion;
+d.
+Behandlung weiterer raumplanerischer Aufgaben im Interesse oder Auftrag der Gemeinden und der Regionen;
+e.
+Vorbereitung und Vollzug von Massnahmen zum Schutz und zur Pflege
+von Kulturdenkmälern sowie zur Erhaltung und Förderung von Ortsbildern;
+*
+f.
+Behandlung von Lärmschutzaufgaben einschliesslich messtechnische Ermittlungen sowie Einsprachen- und Beschwerdenbehandlungen in den
+Bereichen Strassenverkehrslärm, Eisenbahn- und Fluglärm, Industrieund Gewerbelärm, Schiesslärm, Erschütterungen sowie Lärmarten ohne
+Grenzwerte und Veranstaltungslärm (inkl. Laser);
+*
+g.
 die Bearbeitung sämtlicher kantonaler Aufgaben im Bereich des öffentlichen Verkehrs und zu dessen Förderung mit dem Ziel, die Erschliessung
 des Kantonsgebiets und den Anschluss an ausserkantonales Territorium
 mit einem attraktiven öffentlichen Verkehrsmittel zu sichern und eine umweltgerechte, volkswirtschaftlich optimale Verkehrsordnung anzustreben;
@@ -469,6 +471,15 @@ d.
 kontinuierliche Nachführung der Richt- und Nutzungspläne sowie der zugehörigen Reglemente in Zusammenarbeit mit den Gemeinden;
 e.
 Spezialaufgaben im kantonalen Interesse wie Auslastungs- und Betriebskonzepte bei öffentlichen Anlagen und Bauten, spezielle Projekte, Ausstellungen usw.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+11
+
+144.12
+
 2.4 Amt für Umweltschutz und Energie
 § 17
 Leitung und Organisation
@@ -491,17 +502,8 @@ d.
 Ressort Altlasten und Nachhaltige Entwicklung;
 e.
 Ressort Ressourcenwirtschaft und Anlagen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.067
-
-144.12
-
-11
 f.
-
 Ressort Störfallvorsorge und Chemikalien.
-
 § 18
 Aufgaben
 1
@@ -523,6 +525,15 @@ d.
 Koordination, Information und Beratung bei Projekten und Fachfragen;
 e.
 Leitung der Sitzungen der Kommission zur Beurteilung von Risikoermittlungen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+12
+
+144.12
+
 2.5 Bauinspektorat
 § 19
 Leitung und Organisation
@@ -549,16 +560,7 @@ Aufgaben
 Das Bauinspektorat besorgt die Aufgaben, die der Direktion auf den Gebieten
 des Baubewilligungsverfahrens, der Bauinspektion und des Baupolizeiwesens
 zugewiesen sind.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.067
-
-12
-
-144.12
-
 2
-
 Das Bauinspektorat erfüllt namentlich folgende Aufgaben:
 a.
 Bearbeitung und Bewilligung der Gesuche für Bauten, bauliche Anlagen
@@ -579,7 +581,16 @@ f.
 Antragstellung an die Untersuchungsbehörden bei Übertretung von Vorschriften im Kompetenzbereich des Amts;
 g.
 Kontrolle über die Einhaltung von Sicherheitsvorschriften und Unfallverhütungsmassnahmen im Bauwesen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+13
+
+144.12
+
 h.
+
 Fachprüfung im eigenen Kompetenzbereich im Falle von Stockwerkeigentumsbegründungen, Behandlung bau- und zonenrechtlicher Probleme
 und Grundstückmutationen im Rahmen der entsprechenden Prüfungsverfahren;
 i.
@@ -603,18 +614,7 @@ Umsetzung, Organisation, Begleitung und Kontrolle von Zwangsvollzugsmassnahmen i
 Ist ein Vorhaben ausserhalb Baugebiet zonenkonform, stellt die Bau- und
 Umweltschutzdirektion die Zonenkonformität fest und entscheidet über sich auf
 die Frage der Zonenkonformität beziehende Einsprachen.
-1) SR 700
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.067
-
-13
-
-144.12
-
 4
-
 Wird die Zonenkonformität eines Vorhabens ausserhalb Baugebiet nicht bejaht, entscheidet die Bau- und Umweltschutzdirektion unter gleichzeitiger Beurteilung der Einsprachen, ob eine Ausnahmebewilligung im Sinne von Art. 24 ff.
 RPG2) erteilt werden kann.
 5
@@ -626,7 +626,20 @@ Leitung und Organisation
 1
 Die Dienststellenleiterin oder der Dienststellenleiter führt das Hochbauamt als
 Kantonsarchitektin oder Kantonsarchitekt. Sie oder er bildet zusammen mit seiner Stellvertreterin oder seinem Stellvertreter die Amtsleitung.
+
+1) SR 700
+2) SR 700
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+14
+
+144.12
+
 2
+
 Die Dienststellenleiterin oder der Dienststellenleiter, die Stellvertreterin oder
 der Stellvertreter sowie die Leiterinnen und Leiter der Geschäftsbereiche bilden
 die Geschäftsleitung des Hochbauamts. Ihr Vorsitzender ist die Dienststellenleiterin oder der Dienststellenleiter.
@@ -667,19 +680,8 @@ Geschäftsbereich Support (SUP):
 Fachbereich Administration;
 2.
 Fachbereich Zeichnungsbetrieb;
-2) SR 700
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.067
-
-144.12
-
-14
 3.
-
 Stabstelle Qualitätssicherung.
-
 § 22
 Aufgaben
 1
@@ -688,7 +690,17 @@ Es ist zuständig für die Planung, Durchführung und Überwachung des bauli che
 Pacht- und Baurechtswesen. Überdies begleitet das Hochbauamt ausgewählte
 Altlastensanierungsprojekte im Sinne einer Bauherrenvertretung, bei denen der
 Kanton Basel-Landschaft hohe Ausfallkosten zu tragen hat.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+15
+
+144.12
+
 2
+
 Das Portfoliomanagement (PFM) ist verantwortlich für die Immobilienportfoliostrategie, die mittel- und langfristige Finanzplanung und -steuerung der Investitions- und Erfolgsrechnung zur Gewährleistung des Werterhalts des kantonalen Immobilienportfolios. Das Portfoliomanagement ist verantwortlich für Strategie und Umsetzung von Kauf und Verkauf von Grundstücken, für die Projektentwicklung und für das Bedarfsmanagement.
 3
 Das Projekt- und Baumanagement (PBM) ist verantwortlich für die Umsetzung von nachhaltigen Bauprojekten, die koordinierte Projektabwicklung und
@@ -705,17 +717,7 @@ Leitung und Organisation
 1
 Das Lufthygieneamt beider Basel ist administrativ der Bau- und Umweltschutzdirektion unterstellt, fachlich gemeinsam der Bau- und Umweltschutzdirektion des Kantons Basel-Landschaft und dem Departement für Wirtschaft,
 Soziales und Umwelt des Kantons Basel-Stadt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.067
-
-15
-
-144.12
-
 2
-
 Die Gründung und der Betrieb des Lufthygieneamts beider Basel basieren auf
 der Vereinbarung vom 21. Mai 19851) über das Lufthygieneamt beider Basel,
 welche auch vorsieht, dass die Aufgaben und die Organisation in einer
@@ -727,7 +729,19 @@ Leitung und Organisation
 Die Dienststellenleiterin oder der Dienststellenleiter als Kantonsingenieurin
 oder Kantonsingenieur ist Vorsitzende oder Vorsitzender der Geschäftsleitung
 des Tiefbauamts. Die Stellvertreterin oder der Stellvertreter sowie die Leiterinnen und Leiter der Geschäftsbereiche sind die Mitglieder der Geschäftsleitung.
+1) SGS 144.6
+2) SGS 144.61
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+16
+
+144.12
+
 2
+
 Der Geschäftsleitung steht die Assistentin oder der Assistent der Kantonsingenieurin oder des Kantonsingenieurs zur administrativen Unterstützung zur
 Seite.
 3
@@ -758,42 +772,26 @@ Durchführen von hydrologischen Erhebungen, Ausarbeiten von Grundlagen für den 
 d.
 Planen, Realisieren, Unterhalten und Erhalten der Kantonsstrassen (inkl.
 kantonale Hochleistungsstrassen);
-1) SGS 144.6
-2) SGS 144.61
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.067
-
-16
-
-144.12
-
 e.
-f.
-
 Planen und Realisieren der kantonalen Radrouten;
+f.
 Planen, Realisieren und Erhalten (Erneuern und Verändern) der Verkehrsinfrastruktur für den öffentlichen Verkehr auf Strasse und Schiene
 (Vorortsbahnen);
+g.
 Planen, Realisieren und Unterhalten der öffentlichen Gewässer;
+h.
 fachspezifische Berichte zu Baugesuchen, Nutzungsplanungen und
 Grundstücksmutationen in Bezug auf die bestehenden und geplanten
 Verkehrsinfrastrukturen und Gewässer;
+i.
 Erteilen von Bewilligungen im Zusammenhang mit der Sondernutzung
 von Kantonsstrassen und Gewässern;
+j.
 Fachberatung und Einsätze als technischer Betrieb im Ereignisfall für die
 Anlagen der Kantonsstrassen (inkl. kantonale Hochleistungsstrassen)
 und Gewässer im Rahmen des kantonalen Bevölkerungsschutzes;
-Evaluieren, Beschaffen und Bewirtschaften der Fahrzeugflotte der kantonalen Verwaltung.
-
-g.
-h.
-
-i.
-j.
-
 k.
-
+Evaluieren, Beschaffen und Bewirtschaften der Fahrzeugflotte der kantonalen Verwaltung.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
@@ -893,6 +891,256 @@ eingefügt
 
 GS 2020.017
 
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 1bis
+
+eingefügt
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. a.
+
+geändert
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. a., 1.
+
+eingefügt
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. a., 2.
+
+eingefügt
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. a., 3.
+
+eingefügt
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. a., 4.
+
+eingefügt
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. b.
+
+geändert
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. b., 1.
+
+eingefügt
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. b., 2.
+
+eingefügt
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. b., 3.
+
+eingefügt
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. b., 4.
+
+eingefügt
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. b., 5.
+
+eingefügt
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. c.
+
+aufgehoben
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. d.
+
+aufgehoben
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. e.
+
+aufgehoben
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. g.
+
+aufgehoben
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. h.
+
+aufgehoben
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 10 Abs. 2, lit. i.
+
+aufgehoben
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 12 Abs. 1
+
+geändert
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 12 Abs. 3, lit. c.
+
+geändert
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 12 Abs. 3, lit. cbis.
+
+eingefügt
+
+GS 2021.005
+
+19.01.2021
+
+01.03.2021
+
+§ 12 Abs. 3, lit. d.
+
+geändert
+
+GS 2021.005
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
@@ -922,6 +1170,186 @@ Erstfassung
 
 GS 2018.067
 
+§ 10 Abs. 1
+
+19.01.2021
+
+01.03.2021
+
+geändert
+
+GS 2021.005
+
+§ 10 Abs. 1, lit. a.
+
+19.01.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.005
+
+§ 10 Abs. 1, lit. b.
+
+19.01.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.005
+
+§ 10 Abs. 1bis
+
+19.01.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. a.
+
+19.01.2021
+
+01.03.2021
+
+geändert
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. a., 1.
+
+19.01.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. a., 2.
+
+19.01.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. a., 3.
+
+19.01.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. a., 4.
+
+19.01.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. b.
+
+19.01.2021
+
+01.03.2021
+
+geändert
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. b., 1.
+
+19.01.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. b., 2.
+
+19.01.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. b., 3.
+
+19.01.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. b., 4.
+
+19.01.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. b., 5.
+
+19.01.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. c.
+
+19.01.2021
+
+01.03.2021
+
+aufgehoben
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. d.
+
+19.01.2021
+
+01.03.2021
+
+aufgehoben
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. e.
+
+19.01.2021
+
+01.03.2021
+
+aufgehoben
+
+GS 2021.005
+
 § 10 Abs. 2, lit. f.
 
 18.02.2020
@@ -932,6 +1360,36 @@ aufgehoben
 
 GS 2020.017
 
+§ 10 Abs. 2, lit. g.
+
+19.01.2021
+
+01.03.2021
+
+aufgehoben
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. h.
+
+19.01.2021
+
+01.03.2021
+
+aufgehoben
+
+GS 2021.005
+
+§ 10 Abs. 2, lit. i.
+
+19.01.2021
+
+01.03.2021
+
+aufgehoben
+
+GS 2021.005
+
 § 11 Abs. 2, lit. h.
 
 18.02.2020
@@ -941,6 +1399,46 @@ GS 2020.017
 aufgehoben
 
 GS 2020.017
+
+§ 12 Abs. 1
+
+19.01.2021
+
+01.03.2021
+
+geändert
+
+GS 2021.005
+
+§ 12 Abs. 3, lit. c.
+
+19.01.2021
+
+01.03.2021
+
+geändert
+
+GS 2021.005
+
+§ 12 Abs. 3, lit. cbis.
+
+19.01.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.005
+
+§ 12 Abs. 3, lit. d.
+
+19.01.2021
+
+01.03.2021
+
+geändert
+
+GS 2021.005
 
 § 15 Abs. 2, lit. f.
 
