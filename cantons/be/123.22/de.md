@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "123.22"
 title: "Einführungsverordnung zum eidgenössischen Ausweisgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/132526/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200142/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23609"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 123.22
 
 Einführungsverordnung zum eidgenössischen Ausweisgesetz (EV AwG)
-vom 23.12.2009 (Stand 01.08.2012)
+vom 23.12.2009 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 4 Absatz 1, Artikel 5 Absatz 1 und Artikel 12 Absatz 3 des
@@ -138,9 +138,17 @@ Die Aufnahme des Gesichtsbildes als Fotografie zur Ausstellung von sämtlichen A
 Art. 9
 Bezug von Personendaten
 1
-Als Grundlage für die Ausstellung von Ausweisen für Schweizer Staatsangehörige dienen gemäss Artikel 10 Absatz 1 VAwG die Daten aus dem elektronischen Personenstandsregister (Infostar). Ergänzend kann das Amt für Migration und Personenstand Daten der Einwohnerkontrollregister gemäss Verordnung vom 12. März 2008 über die Harmonisierung amtlicher Register (RegV)
-{{fn|BSG 152.051} über die Gemeinderegistersysteme (GERES) und die
-zentrale Personenverwaltung beziehen.
+Als Grundlage für die Ausstellung von Ausweisen für Schweizer Staatsangehörige dienen gemäss Artikel 10 Absatz 1 VAwG die Daten aus dem elektronischen Personenstandsregister (Infostar). Ergänzend kann das Amt für Bevölkerungsdienste Daten der Einwohnerkontrollregister gemäss der Verordnung vom
+20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES V) 1) beziehen. *
+
+1)
+
+BSG 152.051
+
+123.22
+
+4
+
 Art. 10
 Beizubringende Dokumente
 1
@@ -148,18 +156,13 @@ Das Amt für Migration und Personenstand kann von den antragstellenden
 Personen oder von der gesetzlichen Vertretung der antragstellenden Personen
 als weitere Dokumente insbesondere verlangen:
 a
-
-Niederlassungsausweis,
-
-123.22
 b
 c
 d
 e
 f
 
-4
-
+Niederlassungsausweis,
 Ausweise zur Prüfung der Identität (Schweizer Pass oder Schweizer Identitätskarte; Ausländerausweis; Pass eines anderen Staates),
 Sorgerechtsentscheid,
 Familienausweis,
@@ -195,6 +198,11 @@ Gebühren
 Für die Ausstellung von Ausweisen und für weitere Dienstleistungen werden
 Gebühren sowie obligatorische und fakultative Zuschläge gemäss Artikel 47
 VAwG erhoben.
+
+5
+
+123.22
+
 Art. 14
 2. Bei Verlustmeldungen
 1
@@ -205,14 +213,6 @@ Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; Geb
 
 Die Gebühr wird zwischen dem Amt für Migration und Personenstand und der
 Kantonspolizei Bern zu je 50 Prozent geteilt.
-1)
-
-BSG 154.21
-
-5
-
-123.22
-
 Art. 15 *
 3. In weiteren Fällen
 1
@@ -244,6 +244,14 @@ bestimmt die Öffnungszeiten der Ausweiszentren.
 
 Es kann in den Ausweiszentren Öffnungszeiten von Montag bis Samstag vorsehen.
 
+1)
+
+BSG 154.21
+
+123.22
+
+6
+
 6 Schlussbestimmungen
 Art. 19
 Aufhebung eines Erlasses
@@ -259,11 +267,6 @@ A1 Anhang 1: Sitz der Ausweiszentren im Kanton Bern (Art. 2 Abs.
 Art. A1-1
 1
 Sitz der Ausweiszentren im Kanton Bern (Art. 2 Abs. 1):
-
-123.22
-
-6
-
 Nr.
 
 Amtssitz
@@ -326,22 +329,27 @@ Der Staatsschreiber: Nuspliger
 Beschluss
 23.12.2009
 23.05.2012
+20.01.2021
 
 Inkrafttreten
 01.03.2010
 01.08.2012
+01.03.2021
 
 Element
 Erlass
 Art. 15
+Art. 9 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 BAG-Fundstelle
 10-11
 12-45
+21-006
 
 123.22
 
@@ -350,20 +358,25 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 9 Abs. 1
 Art. 15
 
 Beschluss
 23.12.2009
+20.01.2021
 23.05.2012
 
 Inkrafttreten
 01.03.2010
+01.03.2021
 01.08.2012
 
 Änderung
 Erstfassung
 geändert
+geändert
 
 BAG-Fundstelle
 10-11
+21-006
 12-45
