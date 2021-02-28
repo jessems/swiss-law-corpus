@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "113.4"
 title: "Verordnung über COVID-19-Massnahmen: Bevölkerung"
 lang: "de"
-version: "2021-01-20"
-source: "https://ar.clex.ch/api/de/texts_of_law/113.4/versions/1343/show_as_json"
+version: "2021-03-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/113.4/versions/1348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33003"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über COVID-19-Massnahmen: Bevölkerung
 
-vom 12.12.2020 (Stand 20.01.2021)
+vom 12.12.2020 (Stand 01.03.2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -41,7 +41,7 @@ verordnet:
 
 ###### Art. 5 Geltungsdauer
 
-<sup>1</sup> Die Massnahmen dieser Verordnung dauern bis und mit 28. Februar 2021, 24.00 Uhr. \*
+<sup>1</sup> Die Massnahmen dieser Verordnung dauern bis und mit 31. März 2021, 24.00 Uhr. \*
 
 Lf. Nr. / Abl. 1416 / Nr. 54 / 13.12.2020
 
@@ -53,6 +53,7 @@ Lf. Nr. / Abl. 1416 / Nr. 54 / 13.12.2020
 | 19.01.2021 | 20.01.2021 | Art. 1 Abs. 1 | aufgehoben | 1419 / 22.01.2021 |
 | 19.01.2021 | 20.01.2021 | Art. 2 | aufgehoben | 1419 / 22.01.2021 |
 | 19.01.2021 | 20.01.2021 | Art. 5 Abs. 1 | geändert | 1419 / 22.01.2021 |
+| 27.02.2021 | 01.03.2021 | Art. 5 Abs. 1 | geändert | 1424 / 01.03.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -62,6 +63,7 @@ Lf. Nr. / Abl. 1416 / Nr. 54 / 13.12.2020
 | Art. 1 Abs. 1 | 19.01.2021 | 20.01.2021 | aufgehoben | 1419 / 22.01.2021 |
 | Art. 2 | 19.01.2021 | 20.01.2021 | aufgehoben | 1419 / 22.01.2021 |
 | Art. 5 Abs. 1 | 19.01.2021 | 20.01.2021 | geändert | 1419 / 22.01.2021 |
+| Art. 5 Abs. 1 | 27.02.2021 | 01.03.2021 | geändert | 1424 / 01.03.2021 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
