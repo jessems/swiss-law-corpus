@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "17.1"
 title: "Gesetz über den Datenschutz"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/18196/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/211168/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4251"
 format: "pdf"
 ---
 
 17.1
 Loi sur la protection des données (LPrD)
-du 25.11.1994 (version entrée en vigueur le 01.01.2017)
+du 25.11.1994 (version entrée en vigueur le 01.03.2021)
 
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d'Etat du 13 septembre 1994;
@@ -56,9 +56,9 @@ Art. 3
 Définitions
 1
 On entend par:
-a) données personnelles ( données ), toutes les informations qui se rapportent à une personne identifiée ou identifiable;
-b) personne concernée , la personne physique ou morale au sujet de laquelle des données sont traitées;
-c) données sensibles , les données personnelles sur:
+a) données personnelles (données), toutes les informations qui se rapportent à une personne identifiée ou identifiable;
+b) personne concernée, la personne physique ou morale au sujet de laquelle des données sont traitées;
+c) données sensibles, les données personnelles sur:
 1.
 les opinions ou activités religieuses, philosophiques, politiques ou
 syndicales,
@@ -69,17 +69,30 @@ des mesures d'aide sociale,
 4.
 des sanctions pénales ou administratives et les procédures y relatives;
 d) traitement, toute opération relative à des données personnelles – quels
-que soient les moyens et procédés utilisés – notamment la collecte, la
-conservation, l'exploitation, la modification, la communication, l'archivage ou la destruction de données;
+que soient les moyens et procédés utilisés –, notamment la collecte, la
+conservation, l'hébergement, l'exploitation, la modification, la communication, l'archivage ou la destruction de données;
 e) communication, le fait de rendre des données personnelles accessibles,
 par exemple en autorisant leur consultation, en les transmettant ou en
 les diffusant;
+e1) externalisation du traitement, une forme de sous-traitance impliquant la
+délocalisation du traitement sur les infrastructures du sous-traitant;
 f)
 fichier, tout ensemble de données personnelles dont la structure permet
 de rechercher les données par personne concernée;
 g) responsable du fichier, l'organe public qui décide du but et du contenu
 du fichier;
 h) participant au fichier, l'organe public qui, sans être responsable du fichier, est en droit d'introduire des données dans le fichier ou d'y procéder à des mutations.
+i)
+sous-traitant, la personne privée ou l'organe public relevant d'une autre
+collectivité qui traite des données personnelles pour le compte d'un ou
+plusieurs responsables du fichier.
+
+2
+
+17.1
+
+Protection des données – L
+
 2
 2.1
 
@@ -91,13 +104,6 @@ Base légale
 1
 L'organe public n'est en droit de traiter des données personnelles que si une
 disposition légale le prévoit, ou, à défaut, si les dispositions réglant l'accomplissement de sa tâche l'impliquent.
-
-2
-
-17.1
-
-Protection des données – L
-
 Art. 5
 Finalité
 1
@@ -134,17 +140,18 @@ tiers que si une disposition légale le prévoit, si la nature de la tâche l'ex
 si des circonstances particulières le justifient.
 2
 La collecte de données doit être reconnaissable comme telle pour la personne auprès de laquelle elle est effectuée.
-3
-Lorsque des données sont recueillies de manière systématique, notamment
-au moyen d'un questionnaire, le but et la base légale du traitement ainsi que
-les destinataires des données doivent être indiqués. Dans les autres cas, ces
-indications sont fournies sur demande.
 
 3
 
 17.1
 
 Protection des données – L
+
+Lorsque des données sont recueillies de manière systématique, notamment
+au moyen d'un questionnaire, le but et la base légale du traitement ainsi que
+les destinataires des données doivent être indiqués. Dans les autres cas, ces
+indications sont fournies sur demande.
+3
 
 Art. 10
 Communication ordinaire – Conditions
@@ -181,19 +188,20 @@ Des données personnelles peuvent toutefois être communiquées dans les
 Etats n'offrant pas une telle garantie, lorsque l'une des conditions suivantes
 est réalisée:
 a) des garanties suffisantes, notamment contractuelles, permettent d'assurer un niveau de protection adéquat à l'étranger;
-b) la personne concernée a, en l'espèce, donné son consentement explicite;
-c) le traitement est en relation directe avec la conclusion ou l'exécution
-d'un contrat, et les données traitées concernent le cocontractant ou la
-cocontractante;
 4
 
 17.1
 
 Protection des données – L
 
-d)
+b)
+c)
 
-la communication est, en l'espèce, indispensable soit à la sauvegarde
+la personne concernée a, en l'espèce, donné son consentement explicite;
+le traitement est en relation directe avec la conclusion ou l'exécution
+d'un contrat, et les données traitées concernent le cocontractant ou la
+cocontractante;
+d) la communication est, en l'espèce, indispensable soit à la sauvegarde
 d'un intérêt public prépondérant, soit à la constatation, l'exercice ou la
 défense d'un droit en justice;
 e) la communication est, en l'espèce, nécessaire à la protection de la vie ou
@@ -201,6 +209,113 @@ de l'intégrité corporelle de la personne concernée.
 3
 L'organe public informe le ou la préposé-e cantonal-e à la protection des
 données des garanties prises en vertu de l'alinéa 2 let. a avant la communica tion des données à l'étranger.
+Art. 12b Externalisation – Principes
+1
+Le traitement de données personnelles, y compris de données sensibles, peut
+être externalisé aux conditions posées par les présentes dispositions.
+2
+Les lieux de traitement doivent être situés en tout temps sur le territoire
+suisse ou sur le territoire d'un Etat garantissant un niveau de protection des
+données équivalent.
+3
+Lorsque l'externalisation implique une délégation de tâches à des tiers au
+sens de l'article 54 de la Constitution du canton de Fribourg du 16 mai 2004,
+les exigences particulières prévues par cette disposition sont applicables.
+4
+Le Conseil d'Etat présente tous les deux ans à la Commission des finances
+et de gestion un rapport sur l'externalisation.
+Art. 12c Externalisation – Responsabilités
+1
+L'organe public qui procède à une externalisation demeure responsable de la
+protection des données personnelles, en particulier de leur confidentialité ainsi que de la pérennité de leur conservation et de leur exploitation. En particulier:
+a) il prend les précautions commandées par les circonstances quant au
+choix du sous-traitant, à son instruction et à sa surveillance;
+b) il assure la protection et la sécurité des données et de ses propres systèmes d'information par la conclusion d'un contrat qui décrit au minimum:
+1.
+l'objet, la nature, la finalité et la durée de l'externalisation;
+2.
+les catégories de données concernées;
+3.
+les obligations et les droits de chaque partie;
+5
+
+17.1
+
+Protection des données – L
+
+4.
+
+les droits et possibilités de contrôle de l'autorité de surveillance en
+matière de protection des données;
+5.
+l'interdiction faite au sous-traitant de sous-traiter à son tour un
+traitement sans l'autorisation préalable du responsable du fichier;
+6.
+le devoir du sous-traitant d'informer immédiatement le responsable du fichier lorsque, en vertu d'une loi étrangère ou d'une décision de justice, il est tenu de communiquer des données à une autorité étrangère ou risque de devoir le faire;
+c) il ne confie pas au sous-traitant des traitements qu'il ne serait pas en
+droit d'effectuer lui-même;
+d) il veille à ce que les données et les outils informatiques concernés par
+une externalisation puissent être récupérés en tout temps, notamment
+dans le but de changer de sous-traitant, de procéder à leur réinternalisation ou de les verser aux archives historiques.
+2
+Lorsque l'externalisation concerne plusieurs organes différents au sein d'une
+même collectivité publique, un organe principalement responsable est désigné.
+3
+Au sein de l'administration cantonale, la responsabilité de la mise en œuvre
+et du suivi des règles de la présente section est assumée conjointement par
+l'organe compétent à raison de la matière et par le service en charge de l'in formatique 1). Sont réservés les cas dans lesquels l'organe compétent à raison
+de la matière gère de manière autonome ses systèmes informatiques.
+Art. 12d Externalisation – Mesures de sécurité
+1
+L'intégrité, l'authenticité, la disponibilité et la confidentialité des données
+personnelles externalisées ainsi que la pérennité de leur conservation et de
+leur exploitation doivent être garanties par des mesures organisationnelles et
+techniques appropriées et adaptées à l'évolution des technologies disponibles.
+2
+La définition des mesures de sécurité tient compte des risques que le traitement des données en question présente pour la personnalité et les droits fondamentaux des personnes concernées.
+3
+Lorsque l'externalisation concerne des données indispensables au fonctionnement de l'administration, la continuité des activités externalisées doit, en
+cas d'incident, être garantie par un dispositif adéquat.
+
+1)
+
+Actuellement: Service de l'informatique et des télécommunications.
+
+6
+
+17.1
+
+Protection des données – L
+
+Art. 12e Externalisation – Mesures relatives aux données sensibles
+1
+Le traitement de données personnelles sensibles qui présente un risque
+concret d'atteinte aux droits des personnes concernées et le traitement de données qui font l'objet d'une obligation légale ou contractuelle de garder le secret peuvent être externalisés si la confidentialité à l'égard du sous-traitant est
+assurée de manière que ce dernier ne puisse avoir accès à leur contenu.
+2
+Lorsque le sous-traitant doit impérativement avoir accès aux données pour
+des raisons techniques, le contrat d'externalisation fixe les exigences particulières nécessaires, en particulier l'engagement du sous-traitant de n'accéder au
+contenu des données qu'avec le consentement exprès de l'organe public qui
+procède à l'externalisation et l'obligation de tenir un journal des accès.
+Art. 12f Essais pilotes
+1
+Sur la base d'un dossier dûment établi et après consultation de l'Autorité
+cantonale de la transparence et de la protection des données, le Conseil d'Etat
+peut autoriser par voie d'ordonnance le traitement automatisé de données sensibles si cela paraît indispensable pour réaliser un essai pilote ou préparer une
+application pendant la procédure d'adoption ou d'adaptation de sa base légale.
+2
+Une phase d'essai peut être considérée comme indispensable pour traiter les
+données:
+a) si l'accomplissement des tâches nécessite l'introduction d'innovations
+techniques dont les effets doivent être évalués;
+b) si l'accomplissement des tâches nécessite la prise de mesures organisationnelles ou techniques importantes dont l'efficacité doit être examinée, notamment dans le cadre d'une collaboration entre les organes fédéraux et les cantons.
+3
+L'organe responsable transmet, au plus tard deux ans après la mise en œuvre
+de la phase d'essai, un rapport d'évaluation au Conseil d'Etat et à l'autorité de
+surveillance. Dans ce rapport, il lui propose la poursuite ou l'interruption du
+traitement.
+4
+Si le Conseil d'Etat autorise la poursuite du traitement, il engage immédiatement la procédure législative pour donner une base légale formelle au traitement de ces données.
 Art. 13
 Destruction
 1
@@ -209,19 +324,23 @@ a plus besoin.
 2
 Sont réservées les dispositions cantonales et communales sur l'archivage des
 documents administratifs.
+
+7
+
+17.1
+
+Protection des données – L
+
 Art. 13a Vidéosurveillance
 1
 Les dispositions spéciales de la législation sur la vidéosurveillance sont réservées.
 2.3 Traitement de données à des fins ne se rapportant pas à des
 personnes
 Art. 14
-
 Collecte auprès d'un organe public
-
+1
 Lorsque des données personnelles doivent être recueillies en vue d'un traitement à des fins ne se rapportant pas à des personnes, notamment d'un traitement à des fins de statistique, de recherche ou de planification, elles peuvent
 être obtenues auprès de l'organe public qui les détient.
-1
-
 Art. 15
 Licéité du traitement
 1
@@ -234,12 +353,6 @@ a) ce traitement entre dans les attributions de l'organe qui demande les
 données, et que
 b) ces fins ne sont pas manifestement incompatibles avec les fins pour lesquelles les données ont été initialement recueillies.
 Sont réservées les restrictions à la communication prévues à l'article 11.
-5
-
-17.1
-
-Protection des données – L
-
 Art. 16
 Conditions particulières
 1
@@ -257,16 +370,23 @@ Responsabilité – En général
 1
 Tout organe public qui traite des données personnelles est responsable de la
 protection des données.
-2
+
+8
+
+17.1
+
+Protection des données – L
+
 Lorsque plusieurs organes publics traitent conjointement des données, la répartition de leurs obligations relatives à la protection des données est réglée
 dans la déclaration prévue à l'article 19.
+2
+
 Art. 18
-Responsabilité – Traitement sur mandat
+Responsabilité – Sous-traitance
 1
-L'organe public qui fait traiter des données personnelles par un tiers demeure responsable de la protection des données. Il doit notamment donner au
-ou à la mandataire les instructions nécessaires et veiller à ce que celui-ci ou
-celle-ci n'utilise les données ou ne les communique que pour l'exécution du
-mandat.
+L'organe public qui fait traiter des données personnelles par un sous-traitant
+demeure responsable de la protection des données. Il doit notamment donner
+au sous-traitant les instructions nécessaires et veiller à ce que ce dernier n'utilise les données ou ne les communique que pour l'exécution du mandat.
 2
 Lorsque le ou la mandataire n'est pas soumis-e à la présente loi, l'organe public assure la protection des données par un contrat, à moins que d'autres dispositions légales n'offrent une protection suffisante.
 Art. 19
@@ -280,13 +400,6 @@ b) la dénomination, la base légale et le but du fichier;
 c) le cercle et le nombre approximatif des personnes concernées;
 d) la liste des données qui seront enregistrées;
 e) les participants au fichier et la répartition des responsabilités;
-
-6
-
-17.1
-
-Protection des données – L
-
 f)
 les destinataires réguliers de données.
 En outre, lorsque des données sensibles sont traitées, la déclaration doit
@@ -301,11 +414,22 @@ a) les fichiers renfermant uniquement des informations accessibles au public;
 b) les fichiers d'enregistrement de la correspondance;
 c) les fichiers d'adresses;
 d) les fichiers de fournisseurs et de clients;
-e) les fichiers qui sont exclusivement des instruments de travail personnels.
+
+9
+
+17.1
+
+Protection des données – L
+
+e)
+
+les fichiers qui sont exclusivement des instruments de travail personnels.
 2
 En outre, le Conseil d'Etat peut, après avoir pris l'avis de la Commission
-cantonale de la transparence et de la protection des données, prévoir des exceptions à l'obligation de déclarer pour d'autres catégories de fichiers qui ne
-présentent manifestement pas de risques pour les droits des personnes concernées.
+cantonale de la transparence, de la protection des données et de la médiation,
+prévoir des exceptions à l'obligation de déclarer pour d'autres catégories de
+fichiers qui ne présentent manifestement pas de risques pour les droits des
+personnes concernées.
 Art. 21
 Registre des fichiers
 1
@@ -323,14 +447,8 @@ L'organe public qui traite des données personnelles doit prendre les mesures
 d'organisation et les mesures techniques appropriées contre tout traitement
 non autorisé des données.
 2
-Le Conseil d'Etat détermine, après avoir pris l'avis de la Commission cantonale de la transparence et de la protection des données, les exigences minimales en la matière.
-
-7
-
-17.1
-
-Protection des données – L
-
+Le Conseil d'Etat détermine, après avoir pris l'avis de la Commission cantonale de la transparence, de la protection des données et de la médiation, les
+exigences minimales en la matière.
 Art. 22a Procédure en cas de non-respect des prescriptions
 1
 En cas de violation ou de risque de violation des prescriptions sur la protection des données, l'autorité de surveillance invite l'organe public concerné à
@@ -345,10 +463,18 @@ Le destinataire de la recommandation adopte, dans le délai imparti par l'autori
 La décision de rejet, total ou partiel, de la recommandation est sujette à recours. Les dispositions du code de procédure et de juridiction administrative
 sont applicables par analogie. Toutefois, seule l'autorité de surveillance a
 qualité pour recourir.
-5
+
+10
+
+17.1
+
+Protection des données – L
+
 Lorsque la décision émane d'un organe pour lequel le code de procédure et
 de juridiction administrative ne prévoit pas de voie de droit, le recours est
 adressé au Tribunal cantonal.
+5
+
 4
 
 Droits des personnes concernées
@@ -376,15 +502,8 @@ avec le responsable du fichier, la personne concernée peut également consulter
 Lorsqu'il s'agit de données sur la santé, la communication peut être faite par
 un ou une médecin désigné-e par la personne concernée. Les dispositions de
 la loi du 16 novembre 1999 sur la santé sont réservées.
-8
-
-17.1
-
-Protection des données – L
 4
-
 La procédure est gratuite. Le Conseil d'Etat peut prévoir des exceptions.
-
 Art. 25
 Droit d'accès – Restrictions
 1
@@ -399,6 +518,13 @@ personne concernée ne fasse valoir un intérêt digne de protection.
 3
 Le responsable du fichier doit indiquer pour quel motif il refuse, restreint ou
 diffère la communication des renseignements.
+
+11
+
+17.1
+
+Protection des données – L
+
 Art. 26
 Droits en cas d'atteinte
 1
@@ -427,16 +553,7 @@ sujettes à recours conformément à ce code.
 En outre, les dispositions suivantes sont applicables:
 a) les organes publics communiquent également les décisions précitées à
 l'autorité de surveillance;
-9
-
-17.1
-
-Protection des données – L
-
-b)
-
-l'autorité de surveillance a qualité pour recourir contre ces décisions.
-
+b) l'autorité de surveillance a qualité pour recourir contre ces décisions.
 Art. 28
 Réparation du dommage et du tort moral
 1
@@ -450,38 +567,41 @@ Elle peut demander que le ou la juge ordonne la publication ou la communication 
 Art. 29
 En général
 1
-La surveillance de la protection des données est assurée par l'Autorité cantonale de la transparence et de la protection des données.
-2
-Les communes peuvent instituer leur propre autorité de surveillance qui assume, sur le plan communal, les mêmes tâches que l'autorité cantonale.
-3
-L'autorité communale est indépendante dans l'exercice de ses attributions et
-dispose des moyens nécessaires à l'accomplissement de ses tâches. A défaut,
-la surveillance est exercée par l'autorité cantonale.
-Art. 29a Autorité cantonale
-1
-L'Autorité cantonale de la transparence et de la protection des données comprend une commission, un ou une préposé-e à la transparence et un ou une
-préposé-e à la protection des données.
-2
-Elle exerce les tâches qui lui incombent en vertu de la présente loi par l'intermédiaire de la Commission cantonale et du ou de la préposé-e à la protection des données.
-3
-Les tâches qu'elle exerce dans le domaine du droit d'accès aux documents
-sont régies par la législation y relative.
-Art. 30
-
-Commission cantonale – Composition, organisation et fonctionnement
-1
-La Commission cantonale de la transparence et de la protection des données
-est formée d'un président ou d'une présidente et de six membres, élus par le
-Grand Conseil à la suite d'une proposition du Conseil d'Etat. Son secrétariat
-est assuré conjointement par le ou la préposé-e à la protection des données et
-le ou la préposé-e à la transparence.
-
-10
+La surveillance de la protection des données est assurée par l'Autorité cantonale de la transparence, de la protection des données et de la médiation.
+12
 
 17.1
 
 Protection des données – L
 
+Les communes peuvent instituer leur propre autorité de surveillance qui assume, sur le plan communal, les mêmes tâches que l'autorité cantonale.
+3
+L'autorité communale est indépendante dans l'exercice de ses attributions et
+dispose des moyens nécessaires à l'accomplissement de ses tâches. A défaut,
+la surveillance est exercée par l'autorité cantonale.
+2
+
+Art. 29a Autorité cantonale
+1
+L'Autorité cantonale de la transparence, de la protection des données et de la
+médiation comprend une commission, un ou une préposé-e à la transparence, un ou une préposé-e à la protection des données et un médiateur ou
+une médiatrice cantonal-e.
+2
+Elle exerce les tâches qui lui incombent en vertu de la présente loi par l'intermédiaire de la Commission cantonale et du ou de la préposé-e à la protection des données.
+3
+Les tâches qu'elle exerce dans les domaines du droit d'accès aux documents
+et de la médiation administrative sont régies par les législations y relatives.
+Art. 30
+
+Commission cantonale – Composition, organisation et fonctionnement
+1
+La Commission cantonale de la transparence, de la protection des données
+et de la médiation est formée d'un président ou d'une présidente et de six
+membres, élus par le Grand Conseil à la suite d'une proposition du Conseil
+d'Etat. Son secrétariat est assuré conjointement par le ou la préposé-e à la
+protection des données et le ou la préposé-e à la transparence; pour les dossiers en lien avec les activités de médiation, le secrétariat peut être assuré
+par le médiateur ou la médiatrice cantonal-e.
+2
 Le président ou la présidente et les membres doivent posséder, dans leur ensemble, les connaissances nécessaires à l'accomplissement des tâches de la
 Commission; celle-ci comprend en particulier un ou une professionnel-le de
 la santé, un ou une spécialiste en informatique et au moins un ou une profes sionnel-le des médias.
@@ -491,7 +611,12 @@ et inviter des tierces personnes à assister à tout ou partie de ses séances e
 cas échéant, à s'y exprimer avec voix consultative.
 4
 Pour le surplus, la Commission règle son organisation et son fonctionnement.
-2
+
+13
+
+17.1
+
+Protection des données – L
 
 Art. 30a Commission cantonale – Attributions
 1
@@ -499,6 +624,8 @@ La Commission exerce une surveillance générale dans le domaine de la protectio
 a) d'assurer la coordination entre les exigences de la protection des données et l'exercice du droit d'accès aux documents officiels;
 bis
 a ) de diriger l'activité du ou de la préposé-e à la protection des données;
+ater) de mener la procédure de nomination du ou de la préposé-e à la protection des données pour le Conseil d'Etat et de préaviser à son intention la
+ou les candidatures qu'elle privilégie;
 b) de donner son avis sur les projets d'actes législatifs touchant à la protection des données ainsi que dans les cas prévus par la loi;
 c) de mettre en œuvre la procédure prévue à l'article 22a en cas de violation ou de risque de violation des prescriptions sur la protection des
 données;
@@ -506,9 +633,8 @@ d) d'interjeter les recours prévus à l'article 27 al. 2;
 e) d'exercer la haute surveillance sur les autorités communales de surveillance, dont elle reçoit le rapport d'activité.
 2
 La Commission adresse chaque année au Grand Conseil, par l'intermédiaire
-du Conseil d'Etat, un rapport sur son activité et celle des deux préposé-e-s .
-Elle peut, dans la mesure où l'intérêt général le justifie, informer le public de
-ses constatations.
+du Conseil d'Etat, un rapport sur son activité ainsi que sur celle des deux préposé-e-s et du médiateur ou de la médiatrice cantonal-e. Elle peut, dans la
+mesure où l'intérêt général le justifie, informer le public de ses constatations.
 Art. 31
 Préposé-e cantonal-e à la protection des données
 1
@@ -519,16 +645,7 @@ Il ou elle a pour tâches:
 a) de contrôler l'application de la législation relative à la protection des
 données, notamment en procédant systématiquement à des vérifications
 auprès des organes concernés;
-
-11
-
-17.1
-
-Protection des données – L
-
-b)
-
-de conseiller les organes concernés, notamment lors de l'étude de projets de traitement;
+b) de conseiller les organes concernés, notamment lors de l'étude de projets de traitement;
 c) de renseigner les personnes concernées sur leurs droits;
 d) d'exécuter les travaux qui lui sont confiés par la Commission;
 e) de faire rapport à la Commission sur son activité et ses constatations;
@@ -536,7 +653,15 @@ f)
 de collaborer avec le préposé fédéral à la protection des données et à la
 transparence ainsi qu'avec les autorités de surveillance de la protection
 des données des autres cantons et avec celles de l'étranger;
-g) d'examiner l'adéquation du niveau de protection assuré à l'étranger, au
+14
+
+17.1
+
+Protection des données – L
+
+g)
+
+d'examiner l'adéquation du niveau de protection assuré à l'étranger, au
 sens de l'article 12a al. 3.
 3
 Le ou la préposé-e recueille les informations nécessaires à l'accomplissement de ses tâches. Il ou elle peut notamment demander des renseignements,
@@ -544,10 +669,10 @@ exiger la production de documents, procéder à des inspections et se faire pré
 Art. 32
 Dispositions communes
 1
-L'Autorité cantonale de la transparence et de la protection des données est
-indépendante dans l'exercice de ses attributions.
+L'Autorité cantonale de la transparence, de la protection des données et de la
+médiation est indépendante dans l'exercice de ses attributions.
 2
-Elle est rattachée administrativement à la Direction dont elle relève 1).
+Elle est rattachée administrativement à la Direction dont elle relève 2).
 3
 Elle dispose d'une enveloppe budgétaire dont le montant est déterminé
 chaque année à l'occasion de l'adoption du budget de l'Etat.
@@ -568,22 +693,26 @@ Droit transitoire – Déclaration des fichiers existants
 1
 Les organes publics qui tiennent un fichier au moment de l'entrée en vigueur
 de la présente loi disposent d'un délai d'une année pour procéder à la déclaration prévue à l'article 19.
-
-1)
-
-Actuellement: Chancellerie d'Etat.
-
-12
-
-17.1
-
-Protection des données – L
-
 Art. 34
 Droit transitoire – Communes sans fichiers automatisés
 1
 Tant qu'une commune ne dispose d'aucun fichier automatisé, ses organes ne
 sont pas soumis à l'obligation de déclarer leurs fichiers à l'autorité de surveillance.
+Art. 34a Droit transitoire – Contrats d'externalisation
+1
+Pour autant que besoin, les contrats d'externalisation conclus avant l'entrée
+en vigueur de la modification du 18 décembre 2020 de la présente loi sont
+adaptés aux exigences des articles 12b et suivants lors de leur renouvellement, mais au plus tard dans un délai de cinq ans.
+2)
+
+Actuellement: Chancellerie d'Etat.
+
+15
+
+17.1
+
+Protection des données – L
+
 Art. 35
 Modifications – Loi sur le contrôle des habitants
 1
@@ -620,24 +749,17 @@ Modifications – Loi sur les impôts communaux et paroissiaux
 La loi du 10 mai 1963 sur les impôts communaux et paroissiaux (RSF
 632.1) est modifiée comme il suit:
 ...
-
-13
-
-17.1
-
-Protection des données – L
-
 Art. 41
 Entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi, dont il fixe la
-date de l'entrée en vigueur. 2)
+date de l'entrée en vigueur. 3)
 
-2)
+3)
 
 Date d'entrée en vigueur: 1er juillet 1995 (ACE 21.03.1995).
 
-14
+16
 
 17.1
 
@@ -675,6 +797,17 @@ Elément touché
 17.06.2011
 17.06.2011
 05.10.2016
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
 
 Acte
 Art. 24
@@ -704,6 +837,17 @@ Art. 20
 Art. 22
 Art. 30
 Art. 30
+Art. 3 al. 1, d)
+Art. 3 al. 1, e1)
+Art. 3 al. 1, i)
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 12e
+Art. 12f
+Art. 18
+Art. 18 al. 1
+Art. 34a
 
 Type de
 modification
@@ -735,6 +879,17 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -766,24 +921,24 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2017
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.1995
-01.12.2008
-01.01.2011
-01.12.2008
-01.01.2012
-01.12.2008
-01.01.2011
-01.01.2011
-01.12.2008
-01.12.2008
-01.01.2001
-01.12.2008
-01.12.2008
+01.03.2021
 
 Source (ROF depuis 2002)
 
@@ -815,15 +970,55 @@ BL/AGS 1999 f 430 / d 439
 2009_096a
 2009_096a
 2016_125
+2020_195
+2020_195
+2020_195
+2020_195
+2020_195
+2020_195
+2020_195
+2020_195
+2020_195
+2020_195
+2020_195
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 3 al. 1, d)
+
+Type de
+modification
+acte de base
+modifié
+
+Adoption
+25.11.1994
+18.12.2020
+
+17
+
+BL/AGS 1994 f 599 / d 604
+2020_195
+
+17.1
+
+Protection des données – L
+Elément touché
+Art. 3 al. 1, e1)
+Art. 3 al. 1, i)
 Art. 10
 Art. 12
 Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 12e
+Art. 12f
 Art. 13a
 Art. 18
+Art. 18
+Art. 18 al. 1
 Art. 20
 Art. 22
 Art. 22a
@@ -831,58 +1026,6 @@ Art. 23
 Art. 24
 Art. 24
 Art. 27
-
-Type de
-modification
-acte de base
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-
-Adoption
-25.11.1994
-08.05.2008
-09.09.2009
-08.05.2008
-07.12.2010
-08.05.2008
-17.06.2011
-17.06.2011
-08.05.2008
-08.05.2008
-16.11.1999
-08.05.2008
-08.05.2008
-
-15
-
-BL/AGS 1994 f 599 / d 604
-2008_053
-2009_096
-2008_053
-2010_149
-2008_053
-2009_096a
-2009_096a
-2008_053
-2008_053
-BL/AGS 1999 f 430 / d 439
-2008_053
-2008_053
-
-17.1
-
-Protection des données – L
-Elément touché
 Art. 28
 Art. 29
 Art. 29
@@ -898,9 +1041,31 @@ Art. 31
 Art. 32
 Art. 32
 Art. 32
+Art. 34a
 
 Type de
 modification
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -916,8 +1081,30 @@ modifié
 modifié
 modifié
 modifié
+introduit
 
 Adoption
+18.12.2020
+18.12.2020
+08.05.2008
+09.09.2009
+08.05.2008
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+07.12.2010
+08.05.2008
+18.12.2020
+18.12.2020
+17.06.2011
+17.06.2011
+08.05.2008
+08.05.2008
+16.11.1999
+08.05.2008
+08.05.2008
 08.05.2008
 08.05.2008
 09.09.2009
@@ -933,11 +1120,33 @@ Adoption
 14.11.2002
 08.05.2008
 09.09.2009
+18.12.2020
 
-16
+18
 
 Entrée en
 vigueur
+01.03.2021
+01.03.2021
+01.12.2008
+01.01.2011
+01.12.2008
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2012
+01.12.2008
+01.03.2021
+01.03.2021
+01.01.2011
+01.01.2011
+01.12.2008
+01.12.2008
+01.01.2001
+01.12.2008
+01.12.2008
 01.12.2008
 01.12.2008
 01.01.2011
@@ -953,8 +1162,30 @@ vigueur
 01.01.2003
 01.12.2008
 01.01.2011
+01.03.2021
 
 Source (ROF depuis 2002)
+2020_195
+2020_195
+2008_053
+2009_096
+2008_053
+2020_195
+2020_195
+2020_195
+2020_195
+2020_195
+2010_149
+2008_053
+2020_195
+2020_195
+2009_096a
+2009_096a
+2008_053
+2008_053
+BL/AGS 1999 f 430 / d 439
+2008_053
+2008_053
 2008_053
 2008_053
 2009_096
@@ -970,3 +1201,4 @@ Source (ROF depuis 2002)
 2002_120
 2008_053
 2009_096
+2020_195
