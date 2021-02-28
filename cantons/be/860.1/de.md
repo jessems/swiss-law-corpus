@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192553/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/201976/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)
-vom 11.06.2001 (Stand 01.01.2021)
+vom 11.06.2001 (Stand 01.03.2021)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -369,21 +369,21 @@ Regierungsrat
 Der Regierungsrat
 a
 b
-c
-d
+c*
+d*
 e
 
 definiert die strategischen Ziele und Schwerpunkte der Sozialhilfe,
 beantragt das Bereitstellen der finanziellen Mittel durch den Grossen Rat,
-genehmigt die Leitbilder, Planungen und Berichte der Gesundheits- und
-Fürsorgedirektion,
-legt die Grundzüge des strategischen Controllings fest und nimmt Kenntnis von den Wirkungskontrollen der Gesundheits- und Fürsorgedirektion,
+genehmigt die Leitbilder, Planungen und Berichte der Gesundheits-,
+Sozial- und Integrationsdirektion,
+legt die Grundzüge des strategischen Controllings fest und nimmt Kenntnis von den Wirkungskontrollen der Gesundheits-, Sozial- und Integrationsdirektion,
 erfüllt weitere Aufgaben nach diesem Gesetz.
 
 Art. 14
-Gesundheits- und Fürsorgedirektion
+Gesundheits-, Sozial- und Integrationsdirektion *
 1
-Die Gesundheits- und Fürsorgedirektion
+Die Gesundheits-, Sozial- und Integrationsdirektion *
 a
 b
 c
@@ -413,9 +413,7 @@ Die Gemeinden stellen nach den kantonalen Vorgaben die individuellen Leistungsan
 regelmässig die Wirkung der Leistungsangebote.
 2
 
-Sie unterstützen die Gesundheits- und Fürsorgedirektion beim Bereitstellen
-von institutionellen Leistungsangeboten und stellen mit deren Ermächtigung
-solche Angebote bereit.
+Sie unterstützen die Gesundheits-, Sozial- und Integrationsdirektion beim Bereitstellen von institutionellen Leistungsangeboten und stellen mit deren Ermächtigung solche Angebote bereit. *
 
 860.1
 
@@ -424,7 +422,8 @@ solche Angebote bereit.
 3
 
 Sie können auf eigene Kosten Leistungsangebote bereitstellen, welche über
-die kantonalen Vorgaben oder die Ermächtigung der Gesundheits- und Fürsorgedirektion hinausgehen. *
+die kantonalen Vorgaben oder die Ermächtigung der Gesundheits-, Sozial- und
+Integrationsdirektion hinausgehen. *
 Art. 16
 
 Sozialbehörde
@@ -481,7 +480,7 @@ Fassung vom 24. 1. 2011
 4
 
 Sie nimmt Controlling- und Planungsaufgaben wahr, indem sie den Bedarf an
-Leistungsangeboten in der Gemeinde erhebt und der Gesundheits- und Fürsorgedirektion über ihre Arbeit und diejenige des Sozialdienstes Bericht erstattet.
+Leistungsangeboten in der Gemeinde erhebt und der Gesundheits-, Sozialund Integrationsdirektion über ihre Arbeit und diejenige des Sozialdienstes Bericht erstattet. *
 5
 
 Die Gemeinden können der Sozialbehörde Aufgaben im Bereich der institutionellen Sozialhilfe übertragen.
@@ -534,30 +533,30 @@ die Festsetzung und Gewährung von Leistungen.
 Sie erfüllen auch Aufgaben nach besonderer Gesetzgebung, namentlich in
 den Bereichen Bevorschussung und Inkasso von Unterhaltsbeiträgen sowie
 Kindes- und Erwachsenenschutz. Sie können weitere Aufgaben aufgrund eines
-Leistungsvertrages zwischen der Trägerschaft und der Gesundheits- und Fürsorgedirektion erfüllen. *
-3
-
-Die Trägerschaften der Sozialdienste erstatten der Gesundheits- und Fürsorgedirektion regelmässig Bericht und liefern ihr die erforderlichen Daten.
+Leistungsvertrages zwischen der Trägerschaft und der Gesundheits-, Sozialund Integrationsdirektion erfüllen. *
 
 860.1
 
 10
 
+3
+
+Die Trägerschaften der Sozialdienste erstatten der Gesundheits-, Sozial- und
+Integrationsdirektion regelmässig Bericht und liefern ihr die erforderlichen Daten. *
 Art. 19a * Sozialinspektorat
 1
-Die Gesundheits- und Fürsorgedirektion sorgt dafür, dass alle Sozialdienste
-im Kanton die Möglichkeit haben, Sachverhalte in begründeten Einzelfällen mit
-Sozialinspektionen abzuklären.
+Die Gesundheits-, Sozial- und Integrationsdirektion sorgt dafür, dass alle
+Sozialdienste im Kanton die Möglichkeit haben, Sachverhalte in begründeten
+Einzelfällen mit Sozialinspektionen abzuklären. *
 2
 
 Die Gemeinden können ein Sozialinspektorat führen, das Sozialinspektionen
 gemäss Artikel 50a ff. durchführt, oder Dritte mit der Durchführung solcher Inspektionen beauftragen.
 3
 
-Die Gesundheits- und Fürsorgedirektion kann eigene Sozialinspektorinnen
-und Sozialinspektoren einsetzen oder mit Dritten Leistungsverträge betreffend
-Sozialinspektionen gemäss Artikel 50a ff. abschliessen, in denen Art, Menge
-und Qualität der Leistungen, deren Abgeltung und die Qualitätssicherung geregelt werden.
+Die Gesundheits-, Sozial- und Integrationsdirektion kann eigene Sozialinspektorinnen und Sozialinspektoren einsetzen oder mit Dritten Leistungsverträge
+betreffend Sozialinspektionen gemäss Artikel 50a ff. abschliessen, in denen Art,
+Menge und Qualität der Leistungen, deren Abgeltung und die Qualitätssicherung geregelt werden. *
 4
 
 Der Kanton und die Gemeinden können Institutionen des privaten Rechts errichten, die im Auftrag der Sozialdienste Sozialinspektionen gemäss Artikel 50a
@@ -581,24 +580,24 @@ Kommission.
 2
 
 Das Kontaktgremium befasst sich insbesondere mit Fragen der Aufgabenteilung zwischen Kanton und Gemeinden.
-3
-
-Die konsultative Kommission berät den Regierungsrat, die Verwaltung und die
-Gemeinden bei der Umsetzung dieses Gesetzes, insbesondere im Hinblick auf
-eine ganzheitliche Existenzsicherungspolitik des Kantons.
 
 11
 
 860.1
 
+3
+
+Die konsultative Kommission berät den Regierungsrat, die Verwaltung und die
+Gemeinden bei der Umsetzung dieses Gesetzes, insbesondere im Hinblick auf
+eine ganzheitliche Existenzsicherungspolitik des Kantons.
 4
 
 Der Regierungsrat bestellt die konsultative Kommission und ordnet deren Aufgaben und Organisation. Er kann der Kommission eine oder mehrere Vertretungen der Leistungserbringer und der Fachorganisationen beigeben.
 Art. 21
 Ombudsstellen
 1
-Die Gesundheits- und Fürsorgedirektion kann Ombudsstellen im Bereich der
-institutionellen Sozialhilfe fördern und unterstützen.
+Die Gesundheits-, Sozial- und Integrationsdirektion kann Ombudsstellen im
+Bereich der institutionellen Sozialhilfe fördern und unterstützen. *
 
 3 Leistungsangebote der individuellen Sozialhilfe
 3.1 Allgemeines
@@ -633,15 +632,15 @@ Abschiebeverbot
 1
 Die Gemeinden dürfen bedürftige Personen weder abschieben noch dürfen
 sie ihnen den Zuzug erschweren oder verwehren.
-2
-
-Bei Widerhandlung hat die fehlbare Gemeinde der Hilfe gewährenden
-Gemeinde sämtliche Kosten zu ersetzen. Der Kostenersatz ist vom Lastenausgleich ausgeschlossen.
 
 860.1
 
 12
 
+2
+
+Bei Widerhandlung hat die fehlbare Gemeinde der Hilfe gewährenden
+Gemeinde sämtliche Kosten zu ersetzen. Der Kostenersatz ist vom Lastenausgleich ausgeschlossen.
 3
 
 Für Ausländerinnen und Ausländer bleiben die Bestimmungen über den Widerruf oder die Verweigerung von Anwesenheitsbewilligungen sowie über die
@@ -676,17 +675,16 @@ Art. 29
 Die persönliche Hilfe wird in Form von Beratung, Betreuung, Vermittlung und
 Information gewährt.
 
+13
+
+860.1
+
 3.3 Wirtschaftliche Hilfe
 Art. 30
 Grundsatz
 1
 Die wirtschaftliche Hilfe deckt der bedürftigen Person den Grundbedarf für
 den Lebensunterhalt und ermöglicht ihr die angemessene Teilnahme am sozialen Leben.
-
-13
-
-860.1
-
 2
 
 Vorbehalten bleiben insbesondere Einschränkungen für Personen, die aufgrund staatsvertraglicher Regelungen keinen Anspruch auf Sozialhilfe geltend
@@ -735,7 +733,13 @@ Bank- oder Postüberweisung,
 Begleichung von anfallenden Rechnungen,
 Vergütung der Kosten von institutionellen Leistungsangeboten,
 Bevorschussung von ausstehenden Drittleistungen.
+
+860.1
+
+14
+
 2
+
 Die Hilfe kann ausnahmsweise auch durch Sachleistungen, durch Kostengutsprachen oder durch Abgabe von Gutscheinen erbracht werden.
 3
 
@@ -744,11 +748,8 @@ Auf Antrag eines Ehegatten oder einer in eingetragener Partnerschaft lebenden Pe
 
 Die Bevorschussung von Unterhaltsbeiträgen für Kinder und die Inkassohilfe
 richten sich nach der besonderen Gesetzgebung.
-
-860.1
 Art. 33 *
 
-14
 …
 
 Art. 34 *
@@ -782,6 +783,11 @@ Der Sozialdienst prüft mit der bedürftigen Person Massnahmen, die zur beruflic
 
 Als Massnahmen zur beruflichen oder sozialen Integration gelten insbesondere berufliche Qualifizierungsmassnahmen, Integrationshilfen in den Arbeitsmarkt, Beschäftigungsprogramme, Familienarbeit, Freiwilligenarbeit sowie
 Therapien.
+
+15
+
+860.1
+
 3
 
 Erbringt die bedürftige Person die mit dem Sozialdienst vereinbarte Eigenleistung im Rahmen einer Massnahme zur beruflichen und sozialen Integration, ist
@@ -790,11 +796,6 @@ Art. 36
 Kürzungen
 1
 Die wirtschaftliche Hilfe wird bei Pflichtverletzungen oder bei selbstverschuldeter Bedürftigkeit gekürzt. In leichten, begründeten Fällen kann von einer Kürzung abgesehen werden.
-
-15
-
-860.1
-
 2
 
 Die Leistungskürzung muss dem Fehlverhalten der bedürftigen Person angemessen sein und darf den absolut nötigen Existenzbedarf nicht berühren. Sie
@@ -823,16 +824,6 @@ Art. 39
 Sicherung des Verwendungszwecks
 1
 Zur Sicherung des Verwendungszwecks kann der Sozialdienst die wirtschaftliche Hilfe für die bedürftige Person auch an Dritte ausrichten.
-2
-
-Die wirtschaftliche Hilfe darf nicht verpfändet oder abgetreten werden. Sie
-darf mit Ausnahme von Rückerstattungsforderungen auch nicht mit Gegenforderungen der Gemeinde verrechnet werden.
-
-3.4 Rückerstattung
-Art. 40 *
-Leistungsempfängerinnen und Leistungsempfänger
-1
-Personen, die wirtschaftliche Hilfe bezogen haben, sind zu deren Rückerstattung verpflichtet, sobald sich ihre wirtschaftlichen Verhältnisse wesentlich verbessert haben.
 
 1)
 2)
@@ -844,6 +835,16 @@ BSG 213.22
 
 16
 
+2
+
+Die wirtschaftliche Hilfe darf nicht verpfändet oder abgetreten werden. Sie
+darf mit Ausnahme von Rückerstattungsforderungen auch nicht mit Gegenforderungen der Gemeinde verrechnet werden.
+
+3.4 Rückerstattung
+Art. 40 *
+Leistungsempfängerinnen und Leistungsempfänger
+1
+Personen, die wirtschaftliche Hilfe bezogen haben, sind zu deren Rückerstattung verpflichtet, sobald sich ihre wirtschaftlichen Verhältnisse wesentlich verbessert haben.
 2
 
 Personen, die wirtschaftliche Hilfe bei vorhandenem Vermögen beziehen,
@@ -870,6 +871,15 @@ Artikel 40 vorliegt.
 
 Ob die Rückerstattung geltend gemacht werden kann, beurteilt sich nach
 Massgabe der familienrechtlichen oder auf Grund von Artikel 13 des Bundesgesetzes vom 18. Juni 2004 über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG 1)) obliegenden Unterhaltsund Beistandspflichten.
+
+1)
+
+SR 211.231
+
+17
+
+860.1
+
 Art. 42
 Drittpersonen
 1
@@ -885,15 +895,6 @@ fällig gewordenen Leistung einer Lebensversicherung begünstigt sind.
 2
 Die persönlichen Verhältnisse der bereicherten Personen und ihre Beziehung
 zur verstorbenen Person sind angemessen zu berücksichtigen.
-
-1)
-
-SR 211.231
-
-17
-
-860.1
-
 Art. 43 *
 Befreiung von der Rückerstattungspflicht
 1
@@ -923,6 +924,11 @@ ab, ob die Voraussetzungen für eine Rückerstattung gegeben sind.
 Sind die Voraussetzungen für die Rückerstattung erfüllt, ist der Sozialdienst
 verpflichtet, den Rückerstattungsanspruch geltend zu machen. Er trifft mit der
 pflichtigen Person nach Möglichkeit eine Vereinbarung über die Rückerstattungsmodalitäten.
+
+860.1
+
+18
+
 3
 
 Kommt keine Vereinbarung zu Stande, verfügt der Sozialdienst die Rückerstattung.
@@ -932,11 +938,6 @@ Der Sozialdienst informiert andere Sozialdienste im Kanton Bern, die ebenfalls A
 Art. 44a * Inkasso
 1
 Die Gemeinden erhalten eine Inkassoprovision als Anreiz für die Inkassobemühungen ihrer Sozialdienste.
-
-860.1
-
-18
-
 2
 
 Der Regierungsrat bestimmt die Höhe der Inkassoprovision und die Erträge,
@@ -971,6 +972,11 @@ anstelle der Fristen nach Absatz 1 neu eine fünfjährige Verjährungsfrist.
 3
 
 Die einjährige Verjährungsfrist nach Absatz 1 und die fünfjährige Verjährungsfrist nach Absatz 2 werden durch jede Einforderungshandlung und durch Teilzahlungen der rückerstattungspflichtigen Person unterbrochen. Sie ruhen, solange die rückerstattungspflichtige Person in der Schweiz nicht betrieben werden kann.
+
+19
+
+860.1
+
 4
 
 Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergeleitet,
@@ -980,10 +986,6 @@ den Rückerstattungsanspruch.
 
 Der Rückerstattungsanspruch, der durch ein Grundpfand sichergestellt ist,
 unterliegt keiner Verjährung.
-
-19
-
-860.1
 
 3.5 Zuständigkeit
 Art. 46 *
@@ -1024,32 +1026,24 @@ Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFG)1). *
 
 Der Regierungsrat kann für Personen nach Absatz 1 eine andere Zuständigkeit vorsehen, insbesondere für Fälle, in denen Personen nach Absatz 1 mit
 Personen zusammenleben, welche nach SAFG unterstützt werden. *
-3
+3–4
 
 …*
-
-4
-
-…*
-
-Art. 46b *
 
 1)
 
 BSG 861.1
 
-…
-
 860.1
+Art. 46b *
 
 20
+…
 
 Art. 46c * Übertragung an Dritte
 1
-Die Gesundheits- und Fürsorgedirektion und die Gemeinden können die
-Gewährung der Sozialhilfe gemäss Artikel 46a in ihrem Zuständigkeitsbereich
-mit einem Leistungsvertrag an öffentliche oder private Trägerschaften übertragen. Diese können im Rahmen der übertragenen Zuständigkeiten Verfügungen
-erlassen. *
+Die Gesundheits-, Sozial- und Integrationsdirektion und die Gemeinden können die Gewährung der Sozialhilfe gemäss Artikel 46a in ihrem Zuständigkeitsbereich mit einem Leistungsvertrag an öffentliche oder private Trägerschaften
+übertragen. Diese können im Rahmen der übertragenen Zuständigkeiten Verfügungen erlassen. *
 2
 
 Die Bestimmungen von Artikel 62 bis 64 gelten sinngemäss.
@@ -1070,8 +1064,7 @@ der burgerlichen Sozialhilfe zurücktreten. Der Regierungsrat regelt das Verfahr
 Art. 48
 2. Burgergutsbeitrag
 1
-Burgergemeinden und Burgerkorporationen, die nicht die burgerliche Sozialhilfe ausüben, haben der Gesundheits- und Fürsorgedirektion jährlich einen
-Burgergutsbeitrag zu leisten.
+Burgergemeinden und Burgerkorporationen, die nicht die burgerliche Sozialhilfe ausüben, haben der Gesundheits-, Sozial- und Integrationsdirektion jährlich einen Burgergutsbeitrag zu leisten. *
 2
 
 Die Burgergutsbeiträge der Burgergemeinden und Burgerkorporationen sind
@@ -1219,8 +1212,7 @@ betroffenen Person abgelegt.
 Die betroffene Person wird vom Sozialdienst nach Abschluss der Sozialinspektion über die Beweismittelerhebungen informiert.
 4
 
-Die Sozialdienste erstatten der Gesundheits- und Fürsorgedirektion jährlich
-Bericht über die erfolgten Sozialinspektionen und deren Ergebnisse.
+Die Sozialdienste erstatten der Gesundheits-, Sozial- und Integrationsdirektion jährlich Bericht über die erfolgten Sozialinspektionen und deren Ergebnisse. *
 Art. 51
 Entscheid
 1
@@ -1232,11 +1224,10 @@ zu erlassen.
 Art. 52
 Rechtsschutz *
 1
-Gegen Verfügungen der Sozialdienste und von öffentlichen und privaten Trägerinnen oder Trägern im Zuständigkeitsbereich der Gemeinden kann bei der
+Gegen Verfügungen der Sozialdienste und von öffentlichen und privaten Trägerinnen und Trägern im Zuständigkeitsbereich der Gemeinden kann bei der
 Regierungsstatthalterin oder beim Regierungsstatthalter Beschwerde erhoben
-werden. Gegen Verfügungen von öffentlichen oder privaten Trägerinnen oder
-Trägern im Zuständigkeitsbereich der Gesundheits- und Fürsorgedirektion
-kann Beschwerde an diese erhoben werden. *
+werden. Gegen Verfügungen von öffentlichen oder privaten Trägerinnen und
+Trägern im Zuständigkeitsbereich der Gesundheits-, Sozial- und Integrationsdirektion kann Beschwerde an diese erhoben werden. *
 2
 
 Anstelle der Regierungsstatthalterin oder des Regierungsstatthalters entscheidet die Oberwaisenkammer über Beschwerden gegen Verfügungen der
@@ -1245,14 +1236,14 @@ durch Verordnung. *
 3
 
 Beschwerdeentscheide unterliegen der Beschwerde an das Verwaltungsgericht. *
-4
-
-Zur Prozessvertretung vor den Beschwerdeinstanzen sind Personen und Organisationen nach freier Wahl der beschwerdeführenden Person zugelassen.
 
 860.1
 
 24
 
+4
+
+Zur Prozessvertretung vor den Beschwerdeinstanzen sind Personen und Organisationen nach freier Wahl der beschwerdeführenden Person zugelassen.
 Art. 53
 Kosten
 1
@@ -1270,15 +1261,7 @@ von Artikel 78 ff. dem Lastenausgleich.
 Der Aufwand der Burgergemeinden unterliegt nicht dem Lastenausgleich.
 
 3.8 … *
-Art. 55 *
-
-…
-
-Art. 56 *
-
-…
-
-Art. 57 *
+Art. 55–57 *
 
 …*
 
@@ -1300,37 +1283,34 @@ Die Leistungen werden vom Kanton, von Gemeinden oder von privaten Trägerschafte
 Art. 59
 Bedarfserhebung und Planung
 1
-Die Gesundheits- und Fürsorgedirektion erhebt und analysiert regelmässig
-den Bedarf an institutionellen Leistungsangeboten.
+Die Gesundheits-, Sozial- und Integrationsdirektion erhebt und analysiert regelmässig den Bedarf an institutionellen Leistungsangeboten. *
 2
 
 Sie plant gestützt auf die Bedarfsanalyse die Leistungsangebote und erarbeitet umfassende Leitbilder.
+3
+
+Sie berücksichtigt dabei die Planungsgrundlagen, Berichte und Daten der
+Gemeinden und der Leistungserbringer.
 
 25
 
 860.1
 
-3
-
-Sie berücksichtigt dabei die Planungsgrundlagen, Berichte und Daten der
-Gemeinden und der Leistungserbringer.
 Art. 60 *
 Bereitstellung
 1
-Die Gesundheits- und Fürsorgedirektion stellt im Rahmen der verfügbaren
-Mittel und der strategischen Vorgaben des Regierungsrates die erforderlichen
-Leistungsangebote bereit.
+Die Gesundheits-, Sozial- und Integrationsdirektion stellt im Rahmen der verfügbaren Mittel und der strategischen Vorgaben des Regierungsrates die erforderlichen Leistungsangebote bereit. *
 2
 
-a
-b
+Zu diesem Zweck
+
+a*
+b*
 c
 
-Zu diesem Zweck
-schliesst die zuständige Stelle der Gesundheits- und Fürsorgedirektion
-mit Leistungserbringern Leistungsverträge ab,
-ermächtigt die zuständige Stelle der Gesundheits- und Fürsorgedirektion
-Gemeinden zur Bereitstellung von Angeboten gemäss Artikel 71a,
+schliesst die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion mit Leistungserbringern Leistungsverträge ab,
+ermächtigt die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion Gemeinden zur Bereitstellung von Angeboten gemäss Artikel
+71a,
 erbringt ausnahmsweise der Kanton Leistungen.
 
 Art. 60a * Zugänglichkeit des Angebots
@@ -1347,9 +1327,7 @@ wenn diese mit der bereitstellenden Gemeinde einen Vertrag über die Benutzung d
 Art. 61
 Interkantonale Zusammenarbeit
 1
-Die Gesundheits- und Fürsorgedirektion und die Gemeinden können beim
-Bereitstellen der Leistungsangebote auch ausserkantonale Leistungserbringer
-berücksichtigen, soweit das zur Bedarfsdeckung nötig ist.
+Die Gesundheits-, Sozial- und Integrationsdirektion und die Gemeinden können beim Bereitstellen der Leistungsangebote auch ausserkantonale Leistungserbringer berücksichtigen, soweit das zur Bedarfsdeckung nötig ist. *
 2
 
 Der Regierungsrat kann bei Bedarf mit anderen Kantonen Verträge über die
@@ -1385,11 +1363,7 @@ erforderlichen Ausbildungs- und Praktikumsplätze zur Verfügung stellen. *
 
 Die Leistungsverträge regeln zudem, ob und unter welchen Bedingungen die
 Leistungen für die Leistungsempfängerinnen und Leistungsempfänger kostenlos oder kostenpflichtig sind. *
-3
-
-…*
-
-4
+3–4
 
 …*
 
@@ -1411,11 +1385,12 @@ Wer Leistungen anbietet, die der Kanton bereitstellt, oder wer für sein Leistun
 des Kantons unterstellt.
 2
 
-Die Gemeinden beaufsichtigen die Erbringer von Leistungen, die sie mit Ermächtigung der Gesundheits- und Fürsorgedirektion bereitstellen oder die einer kommunalen Bewilligungspflicht unterliegen.
+Die Gemeinden beaufsichtigen die Erbringer von Leistungen, die sie mit Ermächtigung der Gesundheits-, Sozial- und Integrationsdirektion bereitstellen
+oder die einer kommunalen Bewilligungspflicht unterliegen. *
 3
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion überprüft periodisch, ob die Leistungserbringer die gesetzlichen Voraussetzungen für ihre
-Tätigkeit erfüllen und ihre Leistungen in guter Qualität erbringen.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+überprüft periodisch, ob die Leistungserbringer die gesetzlichen Voraussetzungen für ihre Tätigkeit erfüllen und ihre Leistungen in guter Qualität erbringen. *
 
 27
 
@@ -1424,18 +1399,18 @@ Tätigkeit erfüllen und ihre Leistungen in guter Qualität erbringen.
 Art. 66 *
 Bewilligungspflicht
 1
-Leistungserbringer, die eine stationäre Einrichtung betreiben und den aufgenommenen Personen Unterkunft, Verpflegung, Betreuung und Pflege gewähren, bedürfen einer Betriebsbewilligung der zuständigen Stelle der Gesundheits- und Fürsorgedirektion.
+Leistungserbringer, die eine stationäre Einrichtung betreiben und den aufgenommenen Personen Unterkunft, Verpflegung, Betreuung und Pflege gewähren, bedürfen einer Betriebsbewilligung der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion. *
 2
 
 Sonderschulen bedürfen einer Betriebsbewilligung der zuständigen Stelle der
-Gesundheits- und Fürsorgedirektion. *
+Gesundheits-, Sozial- und Integrationsdirektion. *
 3
 
 Der Regierungsrat kann die Zuständigkeit für die Erteilung von Bewilligungen
 zur Pflege in privaten Haushalten den Gemeinden übertragen.
 Art. 66a * Bewilligungsvoraussetzungen
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion erteilt die Bewilligung, wenn der Leistungserbringer
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion erteilt die Bewilligung, wenn der Leistungserbringer *
 a
 b
 
@@ -1460,10 +1435,9 @@ Die Bewilligung kann befristet, unter Bedingungen erteilt oder mit Auflagen
 verbunden werden.
 Art. 66c * Entzug und Erlöschen der Bewilligung
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion entzieht eine
-Betriebsbewilligung, wenn deren Voraussetzungen nicht mehr erfüllt sind oder
-nachträglich Tatsachen festgestellt werden, aufgrund derer sie hätte verweigert
-werden müssen.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion entzieht eine Betriebsbewilligung, wenn deren Voraussetzungen nicht mehr erfüllt
+sind oder nachträglich Tatsachen festgestellt werden, aufgrund derer sie hätte
+verweigert werden müssen. *
 2
 
 Die Bewilligung erlischt mit der Aufgabe des Betreuungs-, Pflege- oder Bildungsangebots.
@@ -1474,9 +1448,9 @@ Die Bewilligung erlischt mit der Aufgabe des Betreuungs-, Pflege- oder Bildungsa
 
 Art. 66d * Massnahmen gegen Inhaberinnen und Inhaber einer Bewilligung
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann bei Verletzung betrieblicher Pflichten, Missachtung von Auflagen oder Bedingungen
-oder Verstoss gegen die Vorschriften dieses Gesetzes oder der Ausführungserlasse gegen die Inhaberin oder den Inhaber einer Betriebsbewilligung folgende
-Massnahmen anordnen:
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann bei Verletzung betrieblicher Pflichten, Missachtung von Auflagen oder Bedingungen oder Verstoss gegen die Vorschriften dieses Gesetzes oder der
+Ausführungserlasse gegen die Inhaberin oder den Inhaber einer Betriebsbewilligung folgende Massnahmen anordnen: *
 a
 b
 c
@@ -1488,27 +1462,33 @@ den Entzug der Bewilligung.
 Die Bewilligung kann ganz oder teilweise, auf bestimmte oder auf unbestimmte Zeit entzogen oder in eine befristete Bewilligung umgewandelt werden.
 Art. 66e * Mitwirkungspflichten
 1
-Die Leistungserbringer erteilen der zuständigen Stelle der Gesundheits- und
-Fürsorgedirektion oder der Gemeinde Auskünfte, gewähren ihr Einsicht in Akten, verschaffen ihr Zutritt zu den Räumlichkeiten und Einrichtungen und unterstützen sie in allen Belangen, soweit dies für die Wahrnehmung der Aufsicht erforderlich ist.
+Die Leistungserbringer erteilen der zuständigen Stelle der Gesundheits-,
+Sozial- und Integrationsdirektion oder der Gemeinde Auskünfte, gewähren ihr
+Einsicht in Akten, verschaffen ihr Zutritt zu den Räumlichkeiten und Einrichtungen und unterstützen sie in allen Belangen, soweit dies für die Wahrnehmung
+der Aufsicht erforderlich ist. *
 2
 
 Ihre Organe und Hilfspersonen können sich gegenüber der zuständigen Stelle
-der Gesundheits- und Fürsorgedirektion oder der Gemeinde nicht auf gesetzliche Geheimhaltungspflichten berufen.
+der Gesundheits-, Sozial- und Integrationsdirektion oder der Gemeinde nicht
+auf gesetzliche Geheimhaltungspflichten berufen. *
 3
 
-Die Leistungserbringer sind verpflichtet, der Gesundheits- und Fürsorgedirektion die für die Beaufsichtigung und Steuerung erforderlichen Betriebs-, Leistungs- und Qualitätsdaten zu liefern.
+Die Leistungserbringer sind verpflichtet, der Gesundheits-, Sozial- und Integrationsdirektion die für die Beaufsichtigung und Steuerung erforderlichen
+Betriebs-, Leistungs- und Qualitätsdaten zu liefern. *
 Art. 66f * Amtshilfe
 1
 Die Gerichts- und Verwaltungsbehörden melden der zuständigen Stelle der
-Gesundheits- und Fürsorgedirektion unverzüglich Vorfälle, die auf eine Verletzung betrieblicher Pflichten hindeuten.
+Gesundheits-, Sozial- und Integrationsdirektion unverzüglich Vorfälle, die auf
+eine Verletzung betrieblicher Pflichten hindeuten. *
 Art. 66g * Verjährung
 1
 Die administrative Verfolgung verjährt nach Ablauf von zwei Jahren, nachdem
-die zuständige Stelle der Gesundheits- und Fürsorgedirektion vom beanstandeten Vorfall Kenntnis erhalten hat.
+die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion vom
+beanstandeten Vorfall Kenntnis erhalten hat. *
 2
 
-Die Frist wird durch jede Untersuchungs- und Prozesshandlung über den beanstandeten Vorfall unterbrochen, welche die zuständige Stelle der Gesundheits- und Fürsorgedirektion, eine Strafverfolgungsbehörde oder ein Gericht
-vornimmt.
+Die Frist wird durch jede Untersuchungs- und Prozesshandlung über den beanstandeten Vorfall unterbrochen, welche die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion, eine Strafverfolgungsbehörde oder ein
+Gericht vornimmt. *
 
 29
 
@@ -1525,8 +1505,8 @@ Art. 67 *
 Behinderungs- oder altersbedingter Pflege- und Betreuungsbedarf
 bei Erwachsenen
 1
-Die Gesundheits- und Fürsorgedirektion stellt die erforderlichen Angebote für
-erwachsene Menschen mit einem behinderungs- oder altersbedingten Pflegeund Betreuungsbedarf bereit.
+Die Gesundheits-, Sozial- und Integrationsdirektion stellt die erforderlichen
+Angebote für erwachsene Menschen mit einem behinderungs- oder altersbedingten Pflege- und Betreuungsbedarf bereit. *
 2
 
 Zu den Angeboten gehören insbesondere die Leistungen von
@@ -1552,8 +1532,9 @@ Art. 68 *
 
 Pflege-, Betreuungs- oder Bildungsbedarf bei Kindern und Jugendlichen
 1
-Die Gesundheits- und Fürsorgedirektion stellt die erforderlichen Angebote für
-Kinder und Jugendliche mit einem behinderungsbedingten oder sonstigem besonderen Pflege-, Betreuungs- oder Bildungsbedarf bereit.
+Die Gesundheits-, Sozial- und Integrationsdirektion stellt die erforderlichen
+Angebote für Kinder und Jugendliche mit einem behinderungsbedingten oder
+sonstigem besonderen Pflege-, Betreuungs- oder Bildungsbedarf bereit. *
 2
 
 a
@@ -1584,8 +1565,9 @@ Art. 69
 Gesundheitsförderung und Suchthilfe
 1. Leistungsangebote
 1
-Die Gesundheits- und Fürsorgedirektion stellt die erforderlichen Angebote der
-allgemeinen Gesundheitsförderung, der Suchtprävention und der Suchthilfe bereit. *
+Die Gesundheits-, Sozial- und Integrationsdirektion stellt die erforderlichen
+Angebote der allgemeinen Gesundheitsförderung, der Suchtprävention und der
+Suchthilfe bereit. *
 2
 
 Zu den Angeboten gehören die Leistungen insbesondere von Einrichtungen
@@ -1608,14 +1590,14 @@ Art. 71 *
 Soziale Integration
 1. Bereitstellung durch den Kanton
 1
-Die Gesundheits- und Fürsorgedirektion stellt die erforderlichen Angebote zur
-sozialen Integration insbesondere in den folgenden Bereichen bereit:
+Die Gesundheits-, Sozial- und Integrationsdirektion stellt die erforderlichen
+Angebote zur sozialen Integration insbesondere in den folgenden Bereichen
+bereit: *
 a
 b
 c
 d
 e*
-
 1)
 
 2)
@@ -1663,8 +1645,8 @@ die Mindestanforderungen an die Leistungsangebote.
 Art. 72 *
 Berufliche Integration und Beschäftigungsangebote
 1
-Die Gesundheits- und Fürsorgedirektion stellt die erforderlichen Angebote zur
-Beschäftigung, Arbeitsvermittlung und beruflichen Wiedereingliederung von gegenüber der Arbeitslosenversicherung nicht anspruchsberechtigten Erwerbslosen bereit.
+Die Gesundheits-, Sozial- und Integrationsdirektion stellt die erforderlichen
+Angebote zur Beschäftigung, Arbeitsvermittlung und beruflichen Wiedereingliederung von gegenüber der Arbeitslosenversicherung nicht anspruchsberechtigten Erwerbslosen bereit. *
 2
 
 Sie sorgt beim Abschluss der Leistungsverträge für eine angemessene regionale Angebotsverteilung.
@@ -1683,8 +1665,8 @@ Sie sorgt für die Koordination mit den Angeboten der Arbeitsmarktbehörden.
 Art. 73
 Besondere Massnahmen
 1
-Die Gesundheits- und Fürsorgedirektion kann zur Erreichung des Zwecks und
-der Wirkungsziele der Sozialhilfe besondere Massnahmen treffen.
+Die Gesundheits-, Sozial- und Integrationsdirektion kann zur Erreichung des
+Zwecks und der Wirkungsziele der Sozialhilfe besondere Massnahmen treffen. *
 2
 
 Sie kann namentlich Leistungsangebote für besondere Bedürfnisse bereitstellen und Beiträge an Organisationen des Sozialwesens gewähren.
@@ -1710,11 +1692,7 @@ des Kantons oder der Gemeinden an die Leistungserbringer oder an die Leistungsem
 2
 
 Die Beiträge werden durch Vertrag oder durch Verfügung gewährt. Sie unterliegen im Rahmen der Bestimmungen von Artikel 78 ff. dem Lastenausgleich.
-3
-
-…*
-
-4
+3–4
 
 …*
 
@@ -1724,17 +1702,14 @@ Beiträge an Leistungserbringer können als Betriebs- oder Investitionsbeiträge
 gewährt werden. Der Regierungsrat kann Vorschriften über die für die Beitragsgewährung anrechenbaren Kosten erlassen.
 2
 
-Die Gesundheits- und Fürsorgedirektion oder mit deren Ermächtigung die
-Gemeinden können Leistungserbringern Beiträge an die Kosten der Liquidation
-von institutionellen Leistungsangeboten sowie zur sozialverträglichen Ausgestaltung eines Stellenabbaus ausrichten.
+Die Gesundheits-, Sozial- und Integrationsdirektion oder mit deren Ermächtigung die Gemeinden können Leistungserbringern Beiträge an die Kosten der
+Liquidation von institutionellen Leistungsangeboten sowie zur sozialverträglichen Ausgestaltung eines Stellenabbaus ausrichten. *
 Art. 74b *
 
 Beiträge an Leistungsempfänger
 1. Voraussetzungen
 1
-Die Gesundheits- und Fürsorgedirektion gewährt Beiträge an Personen für
-die Inanspruchnahme von institutionellen Leistungsangeboten, soweit diese
-nicht mit Betriebsbeiträgen der Gesundheits- und Fürsorgedirektion, mit Leistungen Dritter oder mit Eigenleistungen der Leistungsempfänger finanziert werden können.
+Die Gesundheits-, Sozial- und Integrationsdirektion gewährt Beiträge an Personen für die Inanspruchnahme von institutionellen Leistungsangeboten, soweit diese nicht mit Betriebsbeiträgen der Gesundheits-, Sozial- und Integrationsdirektion, mit Leistungen Dritter oder mit Eigenleistungen der Leistungsempfänger finanziert werden können. *
 2
 
 Sie gewährt die Beiträge aufgrund einer individuellen Bedarfsabklärung durch
@@ -1754,8 +1729,7 @@ die für die Beitragsgewährung anrechenbaren Kosten.
 
 Art. 74c * 2. Sicherung des Verwendungszwecks und Rückerstattung
 1
-Die Gesundheits- und Fürsorgedirektion kontrolliert die zweckkonforme Verwendung der Beiträge. Zur Sicherung des Verwendungszwecks können die
-Beiträge an Dritte ausgerichtet werden.
+Die Gesundheits-, Sozial- und Integrationsdirektion kontrolliert die zweckkonforme Verwendung der Beiträge. Zur Sicherung des Verwendungszwecks können die Beiträge an Dritte ausgerichtet werden. *
 2
 
 Personen, die unrechtmässig Beiträge bezogen oder die Beiträge nicht
@@ -1779,10 +1753,9 @@ Sozialversicherer voll, die Eigenmittel angemessen anzurechnen.
 Der Regierungsrat kann nähere Vorschriften zur Beitragsfestsetzung, zur Tarifierung der Leistungen und zur Anrechnung der Eigenmittel der Leistungserbringer erlassen.
 Art. 75a * Finanzierung der Pflegekosten
 1
-Die Gesundheits- und Fürsorgedirektion vergütet den Leistungserbringern die
-nicht von den Sozialversicherungen und den Leistungsempfängern gedeckten
-Pflegekosten gemäss Artikel 25a des Bundesgesetzes vom 18. März 1994
-über die Krankenversicherung (KVG)1).
+Die Gesundheits-, Sozial- und Integrationsdirektion vergütet den Leistungserbringern die nicht von den Sozialversicherungen und den Leistungsempfängern
+gedeckten Pflegekosten gemäss Artikel 25a des Bundesgesetzes vom 18.
+März 1994 über die Krankenversicherung (KVG)1). *
 2
 
 Der Regierungsrat kann Pauschalen festsetzen und regelt die Kostenbeteiligung der Leistungsempfänger durch Verordnung.
@@ -1790,14 +1763,14 @@ Art. 76
 Beiträge des Kantons
 1
 Der Kanton gewährt Beiträge an die Leistungserbringer, die im Auftrag der
-Gesundheits- und Fürsorgedirektion Leistungen anbieten und erbringen.
+Gesundheits-, Sozial- und Integrationsdirektion Leistungen anbieten und erbringen. *
 2
 
 Die entsprechenden Ausgaben werden abschliessend vom Regierungsrat bewilligt.
 3
 
-Der Regierungsrat kann diese Befugnis ganz oder teilweise der Gesundheitsund Fürsorgedirektion übertragen.
-
+Der Regierungsrat kann diese Befugnis ganz oder teilweise der Gesundheits-,
+Sozial- und Integrationsdirektion übertragen. *
 1)
 
 SR 832.10
@@ -1821,8 +1794,9 @@ Das Rechtsverhältnis zwischen den Leistungserbringern und den Leistungsempfäng
 4a.1 Allgemeines *
 Art. 77b *
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann Massnahmen im Bereich der Aus- und Weiterbildung in nichtuniversitären Gesundheitsberufen ergreifen, wenn die Sicherstellung des beruflichen Nachwuchses in
-den Betrieben der Leistungserbringer nach Absatz 2 gefährdet ist.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann Massnahmen im Bereich der Aus- und Weiterbildung in nichtuniversitären
+Gesundheitsberufen ergreifen, wenn die Sicherstellung des beruflichen Nachwuchses in den Betrieben der Leistungserbringer nach Absatz 2 gefährdet ist. *
 2
 
 Die Bestimmungen über die Aus- und Weiterbildung gelten für folgende Leistungserbringer:
@@ -1854,9 +1828,8 @@ vom Regierungsrat bezeichneten nichtuniversitären Gesundheitsberufen.
 
 Art. 77e * Aus- und Weiterbildungsleistung
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion legt gegenüber
-jedem Leistungserbringer die in einem Rechnungsjahr zu erbringende Aus- und
-Weiterbildungsleistung fest. Sie stützt sich dabei auf die kantonale Versorgungsplanung und die kantonalen Vorgaben über das Ausbildungspotenzial.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion legt
+gegenüber jedem Leistungserbringer die in einem Rechnungsjahr zu erbringende Aus- und Weiterbildungsleistung fest. Sie stützt sich dabei auf die kantonale Versorgungsplanung und die kantonalen Vorgaben über das Ausbildungspotenzial. *
 2
 
 Die kantonalen Vorgaben zur Berechnung des Ausbildungspotenzials des
@@ -1878,18 +1851,17 @@ Der Regierungsrat regelt die Gewichtung für jede Aus- und Weiterbildung
 durch Verordnung und macht Vorgaben zum Ausbildungspotenzial der Leistungserbringer.
 Art. 77f * Abgeltung
 1
-Der Leistungserbringer meldet der zuständigen Stelle der Gesundheits- und
-Fürsorgedirektion am Ende des Rechnungsjahres für jeden nichtuniversitären
-Gesundheitsberuf die Aus- und Weiterbildungswochen, die während des Rechnungsjahres erbracht worden sind.
+Der Leistungserbringer meldet der zuständigen Stelle der Gesundheits-,
+Sozial- und Integrationsdirektion am Ende des Rechnungsjahres für jeden nichtuniversitären Gesundheitsberuf die Aus- und Weiterbildungswochen, die während des Rechnungsjahres erbracht worden sind. *
 2
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion entrichtet dem
-Leistungserbringer die Abgeltung für die im Rechnungsjahr erbrachte Aus- und
-Weiterbildungsleistung. Vergütungen für die Aus- und Weiterbildungsleistung,
-die der Leistungserbringer nach KVG erhält, werden davon abgezogen.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion entrichtet dem Leistungserbringer die Abgeltung für die im Rechnungsjahr erbrachte Aus- und Weiterbildungsleistung. Vergütungen für die Aus- und Weiterbildungsleistung, die der Leistungserbringer nach KVG erhält, werden davon
+abgezogen. *
 3
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann dem Leistungserbringer während des Rechnungsjahres auf der Grundlage der festgelegten Aus- und Weiterbildungsleistung periodische Vorschüsse ausrichten.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann dem Leistungserbringer während des Rechnungsjahres auf der Grundlage der festgelegten Aus- und Weiterbildungsleistung periodische Vorschüsse
+ausrichten. *
 4
 
 Der Regierungsrat regelt die Einzelheiten zur Entrichtung der Abgeltung durch
@@ -1919,20 +1891,19 @@ Art. 77h *
 Datenlieferung
 1. Pflicht
 1
-Die Leistungserbringer liefern der zuständigen Stelle der Gesundheits- und
-Fürsorgedirektion innert angesetzter Frist alle Daten, die für die Prüfungen im
-Rahmen von Artikel 77e bis 77g erforderlich sind.
+Die Leistungserbringer liefern der zuständigen Stelle der Gesundheits-,
+Sozial- und Integrationsdirektion innert angesetzter Frist alle Daten, die für die
+Prüfungen im Rahmen von Artikel 77e bis 77g erforderlich sind. *
 2
 
 Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann insbesondere die Art und den Umfang der Daten sowie den Zeitpunkt der Datenlieferung regeln.
 Art. 77i * 2. Sanktion
 1
 Liefert ein Leistungserbringer die Daten nicht oder nicht nach den Vorgaben
-des Regierungsrates, erhebt die zuständige Stelle der Gesundheits- und Fürsorgedirektion ihm gegenüber einen Betrag von bis zu 20'000 Franken.
+des Regierungsrates, erhebt die zuständige Stelle der Gesundheits-, Sozialund Integrationsdirektion ihm gegenüber einen Betrag von bis zu 20'000 Franken. *
 Art. 77k * Delegation
 1
-Der Regierungsrat kann seine Regelungskompetenzen im Bereich der nichtuniversitären Aus- und Weiterbildung an die Gesundheits- und Fürsorgedirektion
-durch Verordnung übertragen.
+Der Regierungsrat kann seine Regelungskompetenzen im Bereich der nichtuniversitären Aus- und Weiterbildung an die Gesundheits-, Sozial- und Integrationsdirektion durch Verordnung übertragen. *
 
 37
 
@@ -1942,13 +1913,11 @@ durch Verordnung übertragen.
 Leistungserbringer *
 Art. 77l * Zweck
 1
-Zur Sicherung des beruflichen Nachwuchses in den nichtuniversitären Gesundheitsberufen kann die zuständige Stelle der Gesundheits- und Fürsorgedirektion den im Kanton Bern gelegenen Leistungserbringern Beiträge für die
-theoretische Aus- und Weiterbildung ihres Personals gewähren.
+Zur Sicherung des beruflichen Nachwuchses in den nichtuniversitären Gesundheitsberufen kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion den im Kanton Bern gelegenen Leistungserbringern Beiträge für die theoretische Aus- und Weiterbildung ihres Personals gewähren. *
 2
 
-Die Gesundheits- und Fürsorgedirektion erstattet dem Regierungsrat jährlich
-Bericht. Sie gibt darin insbesondere Auskunft über die Höhe der gewährten
-Beiträge.
+Die Gesundheits-, Sozial- und Integrationsdirektion erstattet dem Regierungsrat jährlich Bericht. Sie gibt darin insbesondere Auskunft über die Höhe der
+gewährten Beiträge. *
 Art. 77m * Voraussetzungen
 1
 Beiträge können für eine Aus- oder Weiterbildung von Personal des Leistungserbringers gewährt werden, wenn es sich um einen vom Regierungsrat
@@ -2003,8 +1972,7 @@ Fach- und Administrativpersonal der Sozialdienste im Bereich der individuellen S
 c
 die Besoldungsaufwendungen für die Praktikantinnen und Praktikanten in
 den Sozialdiensten,
-d
-80 Prozent der anrechenbaren Beiträge an die Leistungserbringer im Bereich der institutionellen Sozialhilfe, soweit sie im Rahmen der gesetzlichen Vorschriften und der Ermächtigung der zuständigen Stelle der Gesundheits- und Fürsorgedirektion gewährt worden sind,
+d * 80 Prozent der anrechenbaren Beiträge an die Leistungserbringer im Bereich der institutionellen Sozialhilfe, soweit sie im Rahmen der gesetzlichen Vorschriften und der Ermächtigung der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion gewährt worden sind,
 d1 * mindestens 80 Prozent der anrechenbaren Aufwendungen für Leistungsangebote gemäss Artikel 71a Absatz 1 Buchstabe a,
 e
 die anrechenbaren Aufwendungen für Leistungsangebote gemäss Artikel
@@ -2038,17 +2006,19 @@ Er kann für den Einbezug der Besoldungs- und Weiterbildungsaufwendungen
 in den Lastenausgleich Pauschalen festlegen oder leistungsorientierte Abgeltungsformen vorsehen.
 Art. 80b * Ersatzabgabe
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann eine
-Ersatzabgabe von Gemeinden verlangen, die der Verpflichtung, einen Sozialdienst zu führen, nicht nachkommen.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann eine Ersatzabgabe von Gemeinden verlangen, die der Verpflichtung,
+einen Sozialdienst zu führen, nicht nachkommen. *
 2
 
 Die Ersatzabgabe ist nach dem Aufwand zu bemessen, der dem Kanton entsteht, wenn er für die Einwohnerinnen und Einwohner der entsprechenden
 Gemeinde Leistungen eines Sozialdienstes bereitstellen muss.
 Art. 80c * Sanktionen gegen Gemeinden
 1
-Wenn die Gemeinde oder die Trägerschaft des Sozialdienstes der zuständigen Stelle der Gesundheits- und Fürsorgedirektion für die Erstellung der Lastenausgleichsabrechnung unvollständige oder falsche Angaben macht oder die
-erforderlichen Berichte und statistischen Angaben nicht oder nicht rechtzeitig
-liefert, kann die zuständige Stelle der Gesundheits- und Fürsorgedirektion
+Wenn die Gemeinde oder die Trägerschaft des Sozialdienstes der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion für die Erstellung
+der Lastenausgleichsabrechnung unvollständige oder falsche Angaben macht
+oder die erforderlichen Berichte und statistischen Angaben nicht oder nicht
+rechtzeitig liefert, kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion *
 a
 
 den Aufwand der betroffenen Gemeinde ganz oder teilweise aus dem Lastenausgleich ausschliessen oder
@@ -2057,7 +2027,8 @@ fällige Zahlungen zurückbehalten, bis die ergänzten oder korrigierten Daten g
 2
 Wenn der Sozialdienst die verbindlichen Bemessungsgrundlagen der
 wirtschaftlichen Hilfe systematisch missachtet, kann die zuständige Stelle der
-Gesundheits- und Fürsorgedirektion den Aufwand der Gemeinde im betroffenen Zeitraum vom Lastenausgleich ausschliessen.
+Gesundheits-, Sozial- und Integrationsdirektion den Aufwand der Gemeinde im
+betroffenen Zeitraum vom Lastenausgleich ausschliessen. *
 3
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter ergreift die erforderlichen aufsichtsrechtlichen Massnahmen.
@@ -2066,7 +2037,7 @@ Art. 80d *
 Anrechenbarer Aufwand der Gemeinden
 1. Bonus und Malus
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion beurteilt jährlich die Wirkungen und Leistungen der Sozialdienste.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion beurteilt jährlich die Wirkungen und Leistungen der Sozialdienste. *
 2
 
 Die Überprüfung der Wirkungen und Leistungen erfolgt insbesondere aufgrund der Kosteneffizienz der Sozialdienste bei der Ausrichtung der wirtschaftlichen Hilfe.
@@ -2095,8 +2066,8 @@ Der Regierungsrat regelt durch Verordnung, welche strukturellen Faktoren in
 die Berechnung mit einbezogen und wie die Ergebnisse ermittelt werden.
 3
 
-Die Gesundheits- und Fürsorgedirektion steht den Sozialdiensten und den
-Gemeinden zur Verbesserung der Situation beratend zur Verfügung.
+Die Gesundheits-, Sozial- und Integrationsdirektion steht den Sozialdiensten
+und den Gemeinden zur Verbesserung der Situation beratend zur Verfügung. *
 Art. 80f * 3. Berechnung und Eröffnung
 1
 Der Bonus beträgt zehn Prozent des Betrags, um den die tatsächlichen Aufwendungen den auf die gesamte Einwohnerzahl hochgerechnete Vergleichswert unterschritten haben, jedoch maximal 20 Franken pro Einwohner.
@@ -2108,12 +2079,13 @@ Der Malus beträgt zehn Prozent des Betrags, um den die tatsächlichen Aufwendun
 Der Bonus oder Malus wird allen dem Sozialdienst angeschlossenen Gemeinden gutgeschrieben oder belastet.
 4
 
-Die Gesundheits- und Fürsorgedirektion eröffnet den Entscheid über die Ausrichtung eines Bonus oder Auferlegung eines Malus den Trägerschaften der
-Sozialdienste mit der Lastenausgleichsabrechnung.
+Die Gesundheits-, Sozial- und Integrationsdirektion eröffnet den Entscheid
+über die Ausrichtung eines Bonus oder Auferlegung eines Malus den Trägerschaften der Sozialdienste mit der Lastenausgleichsabrechnung. *
 Art. 80g * Datenlieferung der Gemeinden
 1
-Die Gemeinden sind verpflichtet, der zuständigen Stelle der Gesundheits- und
-Fürsorgedirektion regelmässig die erforderlichen Daten zur Verfügung zu stellen, damit die dem Lastenausgleich zugeführten Aufwendungen der Gemeinden überprüft werden können.
+Die Gemeinden sind verpflichtet, der zuständigen Stelle der Gesundheits-,
+Sozial- und Integrationsdirektion regelmässig die erforderlichen Daten zur Verfügung zu stellen, damit die dem Lastenausgleich zugeführten Aufwendungen
+der Gemeinden überprüft werden können. *
 
 41
 
@@ -2128,12 +2100,12 @@ durch die zuständige Stelle ermöglichen.
 Die Daten sollen Auswertungen über Aufwand, Ertrag und Umfang der Leistungen der Gemeinden ermöglichen.
 4
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion stellt sicher,
-dass die Daten pseudonymisiert elektronisch übermittelt werden. Die Zuordnung des Pseudonyms darf nur der Gemeinde möglich sein. Es darf ausschliesslich in der von der Gesundheits- und Fürsorgedirektion geführten Software nach Absatz 5 verwendet werden.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion stellt
+sicher, dass die Daten pseudonymisiert elektronisch übermittelt werden. Die
+Zuordnung des Pseudonyms darf nur der Gemeinde möglich sein. Es darf ausschliesslich in der von der Gesundheits-, Sozial- und Integrationsdirektion geführten Software nach Absatz 5 verwendet werden. *
 5
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion bearbeitet die
-Daten mit einer von ihr betriebenen Software. Diese dient
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion bearbeitet die Daten mit einer von ihr betriebenen Software. Diese dient *
 a
 b
 c
@@ -2146,7 +2118,7 @@ der Berechnung der Bonus- und Malusleistungen der Sozialdienste.
 6
 Die Verantwortung für den Datenschutz im Sinne von Artikel 8 Absatz 2 des
 Datenschutzgesetzes vom 19. Februar 1986 (KDSG) 1) trägt die zuständige
-Stelle der Gesundheits- und Fürsorgedirektion.
+Stelle der Gesundheits-, Sozial- und Integrationsdirektion. *
 7
 
 …*
@@ -2154,8 +2126,7 @@ Stelle der Gesundheits- und Fürsorgedirektion.
 Art. 81
 Aufteilung
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion ermittelt alljährlich den Gesamtbetrag des lastenausgleichsberechtigten Aufwandes des
-Kantons und der Gemeinden.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion ermittelt alljährlich den Gesamtbetrag des lastenausgleichsberechtigten Aufwandes des Kantons und der Gemeinden. *
 2
 
 Der Gesamtbetrag des lastenausgleichsberechtigten Aufwandes wird nach
@@ -2166,10 +2137,7 @@ Gemeindeanteile
 1
 Die zuständige Stelle der Finanzdirektion berechnet die von den einzelnen
 Gemeinden zu tragenden Lastenanteile nach den Bestimmungen des FILAG.
-2
 
-Die Gesundheits- und Fürsorgedirektion ermittelt im Sinne von Artikel 80d bis
-80f die Gemeinden, denen ein Bonus zusteht oder ein Malus in Rechnung gestellt wird und verrechnet den Betrag mit dem Lastenanteil gemäss Absatz 3. *
 1)
 
 BSG 152.04
@@ -2178,17 +2146,20 @@ BSG 152.04
 
 42
 
+2
+
+Die Gesundheits-, Sozial- und Integrationsdirektion ermittelt im Sinne von Artikel 80d bis 80f die Gemeinden, denen ein Bonus zusteht oder ein Malus in
+Rechnung gestellt wird und verrechnet den Betrag mit dem Lastenanteil gemäss Absatz 3. *
 3
 
 Der Saldo aus den Bonus- und Maluszahlungen wird in die Lastenausgleichsabrechnung des Folgejahrs mit einbezogen. *
 4
 
-Ist der Lastenanteil einer Gemeinde kleiner als ihr lastenausgleichsberechtigter Aufwand, wird ihr der Differenzbetrag von der Gesundheits- und Fürsorgedirektion vergütet. Ist der Lastenanteil einer Gemeinde grösser als ihr lastenausgleichsberechtigter Aufwand, hat sie den Differenzbetrag der Gesundheits- und
-Fürsorgedirektion zu vergüten.1)
+Ist der Lastenanteil einer Gemeinde kleiner als ihr lastenausgleichsberechtigter Aufwand, wird ihr der Differenzbetrag von der Gesundheits-, Sozial- und Integrationsdirektion vergütet. Ist der Lastenanteil einer Gemeinde grösser als ihr
+lastenausgleichsberechtigter Aufwand, hat sie den Differenzbetrag der Gesundheits-, Sozial- und Integrationsdirektion zu vergüten. 1) *
 5
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion eröffnet den
-Gemeinden die Lastenanteile und die Differenzbeträge durch Verfügung. 2)
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion eröffnet den Gemeinden die Lastenanteile und die Differenzbeträge durch Verfügung.2) *
 Art. 83
 Verfahren
 1
@@ -2202,11 +2173,23 @@ Ausführungsbestimmungen
 Der Regierungsrat erlässt die für den Vollzug erforderlichen Ausführungsbestimmungen.
 2
 
-Er kann seine Regelungsbefugnisse ganz oder teilweise der Gesundheitsund Fürsorgedirektion übertragen.
+Er kann seine Regelungsbefugnisse ganz oder teilweise der Gesundheits-,
+Sozial- und Integrationsdirektion übertragen. *
 Art. 85
 Strafbestimmung
 1
 Wer Leistungen oder Beiträge des Kantons oder der Gemeinden durch unrichtige oder unvollständige Angaben oder durch Verschweigung von Tatsachen erwirkt, wird mit Busse bestraft. Fahrlässiges Handeln ist nicht strafbar. *
+
+1)
+2)
+
+Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
+Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
+
+43
+
+860.1
+
 Art. 86
 Übergangsrecht
 1
@@ -2219,16 +2202,6 @@ Die Rückerstattung von wirtschaftlicher Hilfe, die vor dem Inkrafttreten dieses
 Gesetzes bezogen worden ist, richtet sich nach den Bestimmungen des neuen
 Rechts. Bisheriges Recht bleibt hingegen insoweit massgebend, als es für die
 rückerstattungspflichtige Person günstiger ist.
-1)
-2)
-
-Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
-Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
-
-43
-
-860.1
-
 3
 
 Die Aufwendungen des Kantons und der Gemeinden des Jahres 2001 werden beim Lastenausgleich im Jahre 2002 nach den Bestimmungen dieses Gesetzes abgerechnet. Die Korrekturen des Jahres 2000 werden nach bisherigem
@@ -2258,6 +2231,11 @@ einzuführen haben.
 Der Regierungsrat bestimmt in einer Verordnung, bis zu welchem Zeitpunkt
 der Kanton und die Gemeinden die institutionellen Leistungsangebote nach
 den Bestimmungen dieses Gesetzes bereitzustellen haben.
+
+860.1
+
+44
+
 Art. 88
 Änderung von Erlassen
 1
@@ -2265,28 +2243,16 @@ Folgende Erlasse werden geändert:
 1.
 2.
 3.
-
-1)
-2)
-3)
+4.
+5.
 
 Gesetz vom 28. Mai 1911 betreffend die Einführung des schweizerischen
 Zivilgesetzbuches (EG ZGB)1)
 Gesetz vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von
 Unterhaltsbeiträgen für Kinder2)
 Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG) 3)
-BSG 211.1
-BSG 213.22
-Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
-
-860.1
-4.
-5.
-
-44
-
 Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG)4)
-Polizeigesetz vom 8. Juni 1997 (PolG)2)
+Polizeigesetz vom 8. Juni 1997 (PolG)5)
 
 Art. 89
 Aufhebung von Erlassen
@@ -2321,6 +2287,24 @@ T1 Übergangsbestimmungen der Änderung vom 01.02.2011 *
 Art. T1-1 *
 11
 Der Regierungsrat regelt durch Verordnung die Übergangsfristen für diejenigen Änderungen des Sozialhilfegesetzes, die keine Auswirkung auf die Globalbilanz haben.
+1)
+2)
+3)
+4)
+
+5)
+
+BSG 211.1
+BSG 213.22
+Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
+Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
+zur Jugendstrafprozessordnung; BSG 271.1
+BSG 551.1
+
+45
+
+860.1
+
 12
 
 Ein Bonus oder Malus gemäss Artikel 80d ff. SHG wird erstmals im Jahre
@@ -2330,21 +2314,13 @@ einbezogen.
 
 Bern, 11. Juni 2001
 
-4)
-
-2)
-
 Im Namen des Grossen Rates
 Die Präsidentin: Egger-Jenzer
 Der Vizestaatsschreiber: Krähenbühl
 
-Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung; BSG 271.1
-BSG 551.1
-
-45
-
 860.1
+
+46
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2567,7 +2543,7 @@ BAG-Fundstelle
 11-104
 11-104
 
-860.1
+47
 Beschluss
 24.01.2011
 24.01.2011
@@ -2615,7 +2591,7 @@ Beschluss
 01.02.2011
 01.02.2011
 
-46
+860.1
 Inkrafttreten
 01.01.2012
 01.01.2012
@@ -2804,7 +2780,7 @@ BAG-Fundstelle
 11-105
 11-105
 
-47
+860.1
 Beschluss
 01.02.2011
 01.02.2011
@@ -2852,7 +2828,7 @@ Beschluss
 13.06.2013
 13.06.2013
 
-860.1
+48
 Inkrafttreten
 01.01.2012
 01.01.2012
@@ -3041,7 +3017,7 @@ BAG-Fundstelle
 13-89
 13-89
 
-860.1
+49
 Beschluss
 13.06.2013
 13.06.2013
@@ -3060,8 +3036,36 @@ Beschluss
 03.12.2019
 03.12.2019
 10.06.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
-48
+860.1
 Inkrafttreten
 01.01.2014
 01.01.2014
@@ -3080,6 +3084,34 @@ Inkrafttreten
 01.07.2020
 01.07.2020
 01.01.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Element
 Titel 4a.3
@@ -3099,6 +3131,34 @@ Art. 46b
 Art. 46c Abs. 1
 Art. 80 Abs. 1, d1
 Art. 70 Abs. 2
+Art. 13 Abs. 1, c
+Art. 13 Abs. 1, d
+Art. 14
+Art. 14 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 17 Abs. 4
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 19a Abs. 1
+Art. 19a Abs. 3
+Art. 21 Abs. 1
+Art. 46c Abs. 1
+Art. 48 Abs. 1
+Art. 50g Abs. 4
+Art. 52 Abs. 1
+Art. 59 Abs. 1
+Art. 60 Abs. 1
+Art. 60 Abs. 2, a
+Art. 60 Abs. 2, b
+Art. 61 Abs. 1
+Art. 65 Abs. 2
+Art. 65 Abs. 3
+Art. 66 Abs. 1
+Art. 66 Abs. 2
+Art. 66a Abs. 1
+Art. 66c Abs. 1
+Art. 66d Abs. 1
 
 Änderung
 eingefügt
@@ -3117,6 +3177,34 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -3137,8 +3225,268 @@ BAG-Fundstelle
 20-053
 20-053
 20-115
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 
-49
+860.1
+Beschluss
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+
+50
+Inkrafttreten
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
+Element
+Art. 66e Abs. 1
+Art. 66e Abs. 2
+Art. 66e Abs. 3
+Art. 66f Abs. 1
+Art. 66g Abs. 1
+Art. 66g Abs. 2
+Art. 67 Abs. 1
+Art. 68 Abs. 1
+Art. 69 Abs. 1
+Art. 71 Abs. 1
+Art. 72 Abs. 1
+Art. 73 Abs. 1
+Art. 74a Abs. 2
+Art. 74b Abs. 1
+Art. 74c Abs. 1
+Art. 75a Abs. 1
+Art. 76 Abs. 1
+Art. 76 Abs. 3
+Art. 77b Abs. 1
+Art. 77e Abs. 1
+Art. 77f Abs. 1
+Art. 77f Abs. 2
+Art. 77f Abs. 3
+Art. 77h Abs. 1
+Art. 77i Abs. 1
+Art. 77k Abs. 1
+Art. 77l Abs. 1
+Art. 77l Abs. 2
+Art. 80 Abs. 1, d
+Art. 80b Abs. 1
+Art. 80c Abs. 1
+Art. 80c Abs. 2
+Art. 80d Abs. 1
+Art. 80e Abs. 3
+Art. 80f Abs. 4
+Art. 80g Abs. 1
+Art. 80g Abs. 4
+Art. 80g Abs. 5
+Art. 80g Abs. 6
+Art. 81 Abs. 1
+Art. 82 Abs. 2
+Art. 82 Abs. 4
+Art. 82 Abs. 5
+Art. 84 Abs. 2
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+
+51
 
 860.1
 
@@ -3153,19 +3501,31 @@ Art. 8a Abs. 2, d
 Art. 8a Abs. 2, e
 Art. 8b
 Art. 8c
+Art. 13 Abs. 1, c
+Art. 13 Abs. 1, d
+Art. 14
+Art. 14 Abs. 1
 Art. 14 Abs. 1, f
+Art. 15 Abs. 2
+Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 16 Abs. 2
 Art. 16 Abs. 3
 Art. 16 Abs. 4
 Art. 17
+Art. 17 Abs. 4
 Art. 18 Abs. 2
 Art. 18 Abs. 3
 Art. 19 Abs. 2
+Art. 19 Abs. 2
+Art. 19 Abs. 3
 Art. 19a
+Art. 19a Abs. 1
+Art. 19a Abs. 3
 Art. 19b
 Art. 19b Abs. 3
 Art. 20
+Art. 21 Abs. 1
 Art. 30 Abs. 2
 Art. 32 Abs. 3
 Art. 33
@@ -3174,18 +3534,6 @@ Art. 34 Abs. 4
 Art. 40
 Art. 41
 Art. 42 Abs. 1
-Art. 43
-Art. 44
-Art. 44a
-Art. 44b
-Art. 45
-Art. 46
-Art. 46 Abs. 3
-Art. 46 Abs. 4
-Art. 46a
-Art. 46a Abs. 1, a
-Art. 46a Abs. 2
-Art. 46a Abs. 2
 
 Beschluss
 11.06.2001
@@ -3197,19 +3545,31 @@ Beschluss
 01.02.2012
 24.01.2011
 24.01.2011
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+24.01.2011
+16.12.2020
+24.01.2011
+16.12.2020
 24.01.2011
 24.01.2011
 24.01.2011
 24.01.2011
-24.01.2011
-24.01.2011
+16.12.2020
 01.02.2011
 01.02.2011
 01.02.2012
+16.12.2020
+16.12.2020
 01.02.2011
+16.12.2020
+16.12.2020
 24.01.2011
 19.11.2015
 24.01.2011
+16.12.2020
 24.01.2011
 08.09.2005
 02.09.2014
@@ -3218,18 +3578,6 @@ Beschluss
 24.01.2011
 08.09.2005
 24.01.2011
-24.01.2011
-24.01.2011
-01.02.2011
-24.01.2011
-24.01.2011
-20.01.2009
-28.03.2006
-24.01.2011
-20.01.2009
-24.01.2011
-24.01.2011
-03.12.2019
 
 Inkrafttreten
 01.01.2002
@@ -3241,19 +3589,31 @@ Inkrafttreten
 01.01.2013
 01.01.2012
 01.01.2012
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
+01.03.2021
 01.01.2012
 01.01.2012
 01.01.2013
+01.03.2021
+01.03.2021
 01.01.2012
+01.03.2021
+01.03.2021
 01.01.2012
 01.01.2017
 01.01.2012
+01.03.2021
 01.01.2012
 01.01.2007
 01.01.2016
@@ -3262,18 +3622,6 @@ Inkrafttreten
 01.01.2012
 01.01.2007
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2010
-01.01.2010
-01.01.2012
-01.01.2010
-01.01.2012
-01.01.2012
-01.07.2020
 
 Änderung
 Erstfassung
@@ -3285,20 +3633,9 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-aufgehoben
 geändert
 geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
+Titel geändert
 geändert
 aufgehoben
 geändert
@@ -3306,15 +3643,26 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
 aufgehoben
-eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3329,19 +3677,31 @@ BAG-Fundstelle
 12-47
 11-104
 11-104
+21-001
+21-001
+21-001
+21-001
+11-104
+21-001
+11-104
+21-001
 11-104
 11-104
 11-104
 11-104
-11-104
-11-104
+21-001
 11-105
 11-105
 12-47
+21-001
+21-001
 11-105
+21-001
+21-001
 11-104
 16-068
 11-104
+21-001
 11-104
 06-39
 15-16
@@ -3350,6 +3710,198 @@ BAG-Fundstelle
 11-104
 06-39
 11-104
+
+860.1
+Element
+Art. 43
+Art. 44
+Art. 44a
+Art. 44b
+Art. 45
+Art. 46
+Art. 46 Abs. 3
+Art. 46 Abs. 4
+Art. 46a
+Art. 46a Abs. 1, a
+Art. 46a Abs. 2
+Art. 46a Abs. 2
+Art. 46a Abs. 2a
+Art. 46a Abs. 3
+Art. 46a Abs. 4
+Art. 46b
+Art. 46b
+Art. 46c
+Art. 46c Abs. 1
+Art. 46c Abs. 1
+Art. 48 Abs. 1
+Art. 50 Abs. 2
+Art. 50 Abs. 3
+Art. 50 Abs. 4
+Art. 50 Abs. 5
+Art. 50a
+Art. 50b
+Art. 50c
+Art. 50d
+Art. 50e
+Art. 50f
+Art. 50g
+Art. 50g Abs. 4
+Art. 52
+Art. 52 Abs. 1
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+Art. 52 Abs. 3
+Titel 3.8
+Art. 55
+Art. 56
+Art. 57
+Art. 57
+Art. 58 Abs. 1
+Art. 58 Abs. 2
+
+52
+Beschluss
+24.01.2011
+24.01.2011
+01.02.2011
+24.01.2011
+24.01.2011
+20.01.2009
+28.03.2006
+24.01.2011
+20.01.2009
+24.01.2011
+24.01.2011
+03.12.2019
+03.12.2019
+24.01.2011
+24.01.2011
+24.01.2011
+03.12.2019
+24.01.2011
+03.12.2019
+16.12.2020
+16.12.2020
+01.02.2012
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+16.12.2020
+24.01.2011
+24.01.2011
+16.12.2020
+01.02.2012
+24.01.2011
+20.01.2009
+20.01.2009
+20.01.2009
+26.06.2003
+20.01.2009
+01.02.2011
+01.02.2011
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2010
+01.01.2010
+01.01.2012
+01.01.2010
+01.01.2012
+01.01.2012
+01.07.2020
+01.07.2020
+01.01.2012
+01.01.2012
+01.01.2012
+01.07.2020
+01.01.2012
+01.07.2020
+01.03.2021
+01.03.2021
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.03.2021
+01.01.2012
+01.01.2012
+01.03.2021
+01.01.2013
+01.01.2012
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2004
+01.01.2010
+01.01.2012
+01.01.2012
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
 11-104
 11-104
 11-105
@@ -3362,198 +3914,6 @@ BAG-Fundstelle
 11-104
 11-104
 20-053
-
-860.1
-Element
-Art. 46a Abs. 2a
-Art. 46a Abs. 3
-Art. 46a Abs. 4
-Art. 46b
-Art. 46b
-Art. 46c
-Art. 46c Abs. 1
-Art. 50 Abs. 2
-Art. 50 Abs. 3
-Art. 50 Abs. 4
-Art. 50 Abs. 5
-Art. 50a
-Art. 50b
-Art. 50c
-Art. 50d
-Art. 50e
-Art. 50f
-Art. 50g
-Art. 52
-Art. 52 Abs. 1
-Art. 52 Abs. 2
-Art. 52 Abs. 3
-Titel 3.8
-Art. 55
-Art. 56
-Art. 57
-Art. 57
-Art. 58 Abs. 1
-Art. 58 Abs. 2
-Art. 58 Abs. 3
-Art. 60
-Art. 60a
-Art. 63 Abs. 1
-Art. 63 Abs. 2
-Art. 63 Abs. 3
-Art. 63 Abs. 3
-Art. 63 Abs. 4
-Art. 64 Abs. 1
-Art. 64 Abs. 2
-Titel 4.2
-Art. 65
-Art. 66
-Art. 66 Abs. 2
-Art. 66a
-Art. 66b
-
-50
-Beschluss
-03.12.2019
-24.01.2011
-24.01.2011
-24.01.2011
-03.12.2019
-24.01.2011
-03.12.2019
-01.02.2012
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-24.01.2011
-24.01.2011
-01.02.2012
-24.01.2011
-20.01.2009
-20.01.2009
-20.01.2009
-26.06.2003
-20.01.2009
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-09.09.2015
-09.09.2015
-13.06.2013
-09.09.2015
-09.09.2015
-01.02.2011
-01.02.2011
-24.01.2011
-24.01.2011
-24.01.2011
-24.01.2011
-24.01.2011
-24.01.2011
-
-Inkrafttreten
-01.07.2020
-01.01.2012
-01.01.2012
-01.01.2012
-01.07.2020
-01.01.2012
-01.07.2020
-01.01.2013
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2004
-01.01.2010
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2017
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2017
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.08.2013
-01.01.2012
-01.01.2012
-
-Änderung
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-BAG-Fundstelle
 20-053
 11-104
 11-104
@@ -3561,6 +3921,8 @@ BAG-Fundstelle
 20-053
 11-104
 20-053
+21-001
+21-001
 12-47
 11-105
 11-105
@@ -3572,8 +3934,10 @@ BAG-Fundstelle
 11-105
 11-105
 11-105
+21-001
 11-104
 11-104
+21-001
 12-47
 11-104
 09-78
@@ -3583,9 +3947,206 @@ BAG-Fundstelle
 09-78
 11-105
 11-105
+
+53
+Element
+Art. 58 Abs. 3
+Art. 59 Abs. 1
+Art. 60
+Art. 60 Abs. 1
+Art. 60 Abs. 2, a
+Art. 60 Abs. 2, b
+Art. 60a
+Art. 61 Abs. 1
+Art. 63 Abs. 1
+Art. 63 Abs. 2
+Art. 63 Abs. 3
+Art. 63 Abs. 3
+Art. 63 Abs. 4
+Art. 64 Abs. 1
+Art. 64 Abs. 2
+Titel 4.2
+Art. 65
+Art. 65 Abs. 2
+Art. 65 Abs. 3
+Art. 66
+Art. 66 Abs. 1
+Art. 66 Abs. 2
+Art. 66 Abs. 2
+Art. 66a
+Art. 66a Abs. 1
+Art. 66b
+Art. 66c
+Art. 66c Abs. 1
+Art. 66d
+Art. 66d Abs. 1
+Art. 66e
+Art. 66e Abs. 1
+Art. 66e Abs. 2
+Art. 66e Abs. 3
+Art. 66f
+Art. 66f Abs. 1
+Art. 66g
+Art. 66g Abs. 1
+Art. 66g Abs. 2
+Art. 67
+Art. 67 Abs. 1
+Art. 67 Abs. 3
+Art. 68
+Art. 68 Abs. 1
+Art. 68 Abs. 3
+
+860.1
+Beschluss
+01.02.2011
+16.12.2020
+01.02.2011
+16.12.2020
+16.12.2020
+16.12.2020
+01.02.2011
+16.12.2020
+09.09.2015
+09.09.2015
+13.06.2013
+09.09.2015
+09.09.2015
+01.02.2011
+01.02.2011
+24.01.2011
+24.01.2011
+16.12.2020
+16.12.2020
+24.01.2011
+16.12.2020
+24.01.2011
+16.12.2020
+24.01.2011
+16.12.2020
+24.01.2011
+24.01.2011
+16.12.2020
+24.01.2011
+16.12.2020
+24.01.2011
+16.12.2020
+16.12.2020
+16.12.2020
+24.01.2011
+16.12.2020
+24.01.2011
+16.12.2020
+16.12.2020
+01.02.2011
+16.12.2020
+01.02.2011
+01.02.2011
+16.12.2020
+01.02.2011
+
+Inkrafttreten
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.03.2021
+01.03.2021
+01.01.2012
+01.03.2021
+01.08.2013
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.01.2012
+01.03.2021
+01.01.2012
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
 11-105
+21-001
 11-105
+21-001
+21-001
+21-001
 11-105
+21-001
 16-079
 16-079
 13-89
@@ -3595,28 +4156,47 @@ BAG-Fundstelle
 11-105
 11-104
 11-104
+21-001
+21-001
+11-104
+21-001
+11-104
+21-001
+11-104
+21-001
 11-104
 11-104
+21-001
 11-104
+21-001
 11-104
+21-001
+21-001
+21-001
+11-104
+21-001
+11-104
+21-001
+21-001
+11-105
+21-001
+11-105
+11-105
+21-001
+11-105
 
-51
+860.1
 Element
-Art. 66c
-Art. 66d
-Art. 66e
-Art. 66f
-Art. 66g
-Art. 67
-Art. 67 Abs. 3
-Art. 68
-Art. 68 Abs. 3
+Art. 69 Abs. 1
 Art. 69 Abs. 1
 Art. 70 Abs. 2
 Art. 71
+Art. 71 Abs. 1
 Art. 71 Abs. 1, e
 Art. 71a
 Art. 72
+Art. 72 Abs. 1
+Art. 73 Abs. 1
 Titel 4.4
 Art. 74
 Art. 74 Abs. 1
@@ -3625,46 +4205,46 @@ Art. 74 Abs. 3
 Art. 74 Abs. 4
 Art. 74 Abs. 4
 Art. 74a
+Art. 74a Abs. 2
 Art. 74b
+Art. 74b Abs. 1
 Art. 74c
+Art. 74c Abs. 1
 Art. 75 Abs. 1
 Art. 75a
+Art. 75a Abs. 1
+Art. 76 Abs. 1
+Art. 76 Abs. 3
 Titel 4.4a
 Art. 77a
 Titel 4a
 Titel 4a.1
 Art. 77b
+Art. 77b Abs. 1
 Titel 4a.2
 Art. 77c
 Art. 77d
 Art. 77e
+Art. 77e Abs. 1
 Art. 77f
+Art. 77f Abs. 1
+Art. 77f Abs. 2
+Art. 77f Abs. 3
 Art. 77g
 Art. 77h
-Art. 77i
-Art. 77k
-Titel 4a.3
-Art. 77l
-Art. 77m
-Art. 77n
 
-860.1
+54
 Beschluss
-24.01.2011
-24.01.2011
-24.01.2011
-24.01.2011
-24.01.2011
 01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
+16.12.2020
 10.06.2020
 01.02.2011
+16.12.2020
 07.06.2012
 01.02.2011
 01.02.2011
+16.12.2020
+16.12.2020
 01.02.2011
 01.02.2011
 01.02.2011
@@ -3673,45 +4253,45 @@ Beschluss
 05.06.2005
 01.02.2011
 01.02.2011
+16.12.2020
+01.02.2011
+16.12.2020
+01.02.2011
+16.12.2020
 01.02.2011
 01.02.2011
-01.02.2011
-01.02.2011
+16.12.2020
+16.12.2020
+16.12.2020
 24.01.2011
 24.01.2011
 13.06.2013
 13.06.2013
 13.06.2013
+16.12.2020
 13.06.2013
 13.06.2013
 13.06.2013
 13.06.2013
+16.12.2020
 13.06.2013
-13.06.2013
-13.06.2013
-13.06.2013
-13.06.2013
-13.06.2013
-13.06.2013
+16.12.2020
+16.12.2020
+16.12.2020
 13.06.2013
 13.06.2013
 
 Inkrafttreten
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
+01.03.2021
 01.01.2021
 01.01.2012
+01.03.2021
 01.04.2013
 01.01.2012
 01.01.2012
+01.03.2021
+01.03.2021
 01.01.2012
 01.01.2012
 01.01.2012
@@ -3720,44 +4300,44 @@ Inkrafttreten
 01.01.2006
 01.01.2012
 01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
 01.01.2012
 01.01.2012
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
+01.01.2014
+01.01.2014
+01.01.2014
+01.03.2021
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
+01.03.2021
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2014
 01.01.2014
 
 Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
-aufgehoben
 geändert
-eingefügt
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 Titel geändert
@@ -3767,6 +4347,19 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -3774,38 +4367,25 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 
 BAG-Fundstelle
-11-104
-11-104
-11-104
-11-104
-11-104
 11-105
-11-105
-11-105
-11-105
-11-105
+21-001
 20-115
 11-105
+21-001
 13-1
 11-105
 11-105
+21-001
+21-001
 11-105
 11-105
 11-105
@@ -3814,84 +4394,170 @@ BAG-Fundstelle
 05-106
 11-105
 11-105
+21-001
+11-105
+21-001
+11-105
+21-001
 11-105
 11-105
-11-105
-11-105
+21-001
+21-001
+21-001
 11-104
 11-104
 13-89
 13-89
 13-89
+21-001
 13-89
 13-89
 13-89
 13-89
+21-001
 13-89
-13-89
-13-89
-13-89
-13-89
-13-89
-13-89
+21-001
+21-001
+21-001
 13-89
 13-89
 
-860.1
+55
 Element
+Art. 77h Abs. 1
+Art. 77i
+Art. 77i Abs. 1
+Art. 77k
+Art. 77k Abs. 1
+Titel 4a.3
+Art. 77l
+Art. 77l Abs. 1
+Art. 77l Abs. 2
+Art. 77m
+Art. 77n
 Art. 79 Abs. 1, a
 Art. 79 Abs. 1, d
 Art. 80
+Art. 80 Abs. 1, d
 Art. 80 Abs. 1, d1
 Art. 80a
 Art. 80b
+Art. 80b Abs. 1
 Art. 80c
+Art. 80c Abs. 1
+Art. 80c Abs. 2
 Art. 80d
+Art. 80d Abs. 1
 Art. 80e
+Art. 80e Abs. 3
 Art. 80f
+Art. 80f Abs. 4
 Art. 80g
+Art. 80g Abs. 1
+Art. 80g Abs. 4
+Art. 80g Abs. 5
+Art. 80g Abs. 6
 Art. 80g Abs. 7
+Art. 81 Abs. 1
+Art. 82 Abs. 2
 Art. 82 Abs. 2
 Art. 82 Abs. 3
+Art. 82 Abs. 4
+Art. 82 Abs. 5
+Art. 84 Abs. 2
 Art. 85 Abs. 1
 Titel T1
 Art. T1-1
 
-52
+860.1
 Beschluss
+16.12.2020
+13.06.2013
+16.12.2020
+13.06.2013
+16.12.2020
+13.06.2013
+13.06.2013
+16.12.2020
+16.12.2020
+13.06.2013
+13.06.2013
 01.02.2011
 01.02.2011
 01.02.2011
+16.12.2020
 03.12.2019
 01.02.2011
 01.02.2011
+16.12.2020
 01.02.2011
+16.12.2020
+16.12.2020
 01.02.2011
+16.12.2020
 01.02.2011
+16.12.2020
 01.02.2011
+16.12.2020
 24.01.2011
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 02.09.2014
+16.12.2020
 01.02.2011
+16.12.2020
 01.02.2011
+16.12.2020
+16.12.2020
+16.12.2020
 14.12.2004
 01.02.2011
 01.02.2011
 
 Inkrafttreten
+01.03.2021
+01.01.2014
+01.03.2021
+01.01.2014
+01.03.2021
+01.01.2014
+01.01.2014
+01.03.2021
+01.03.2021
+01.01.2014
+01.01.2014
 01.01.2012
 01.01.2012
 01.01.2012
+01.03.2021
 01.07.2020
 01.01.2012
 01.01.2012
+01.03.2021
 01.01.2012
+01.03.2021
+01.03.2021
 01.01.2012
+01.03.2021
 01.01.2012
+01.03.2021
 01.01.2012
+01.03.2021
 01.01.2012
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2016
+01.03.2021
 01.01.2012
+01.03.2021
 01.01.2012
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2007
 01.01.2012
 01.01.2012
@@ -3901,14 +4567,41 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
+geändert
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3916,20 +4609,47 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+21-001
+13-89
+21-001
+13-89
+21-001
+13-89
+13-89
+21-001
+21-001
+13-89
+13-89
 11-105
 11-105
 11-105
+21-001
 20-053
 11-105
 11-105
+21-001
 11-105
+21-001
+21-001
 11-105
+21-001
 11-105
+21-001
 11-105
+21-001
 11-104
+21-001
+21-001
+21-001
+21-001
 15-16
+21-001
 11-105
+21-001
 11-105
+21-001
+21-001
+21-001
 06-129
 11-105
 11-105
