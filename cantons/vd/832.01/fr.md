@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "832.01"
 title: "LOI d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/200306/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/212379/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23389"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2020 (Actuelle)
-Document généré le : 25.02.2021
+Entrée en vigueur dès le 01.03.2021 (Actuelle)
+Document généré le : 01.01.2022
 
 LOI
 832.01
@@ -347,7 +347,7 @@ de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr), n'ont en pr
 sous réserve du cas de rigueur prévu à l'article 13.
 4…
 
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 13
 
@@ -619,6 +619,35 @@ modification de leur situation familiale et/ou de revenu et de fortune susceptib
 au subside.
 2 L'OVAM informe les bénéficiaires de cette obligation et des conséquences de son inobservation.
 
+Art. 21b
+
+Obligation d'annonce du remboursement des primes encaissées en trop et
+compensation des prestations 16
+
+1 Les assureurs annoncent sans délai à l'OVAM les assurés bénéficiaires d'une ristourne au titre de la
+
+compensation des primes encaissées en trop au sens de l'article 18 de la loi fédérale sur la surveillance
+de l'assurance-maladie sociale. L'annonce, qui comporte l'identité de l'assuré, le montant de la
+ristourne, le mode de remboursement ainsi que les périodes de primes concernées, doit être effectuée
+préalablement à l'annonce de l'assureur à l'assuré.
+2 Lorsque la ristourne concerne des périodes de primes des bénéficiaires de l'article 18, alinéas 1, lettre
+
+a, et 2, et qu'elle est accordée sous forme de paiement direct de l'assureur à l'assuré, l'autorité
+administrative compétente pour l'octroi de la prestation financière au sens de l'article 18, alinéas 1,
+lettre a, et 2 peut procéder à une compensation des prestations dues ou effectivement versées à
+l'assuré avec le montant de la ristourne.
+
+3 Lorsque la ristourne concerne des périodes de paiement des primes des bénéficiaires de l'article 18,
+
+alinéas 1, lettre a, et 2, et qu'elle est accordée sous forme d'une compensation par l'assureur sur les
+primes dues par l'assuré, l'autorité administrative compétente pour l'octroi de la prestation financière
+au sens de l'article 18, alinéas 1, lettre a, et 2 peut procéder à une compensation des versements dus
+ou effectivement réalisés à l'assureur avec le montant de la ristourne.
+
+4 D'entente avec les assureurs, le département définit les mécanismes d'adaptation des flux financiers
+
+permettant de procéder à la compensation au sens des alinéas 2 et 3.
+
 Chapitre III
 Art. 22
 
@@ -629,6 +658,14 @@ Renouvellement périodique
 1 La décision d'octroi du subside est renouvelée périodiquement selon les modalités fixées par le
 
 règlement [E] .
+
+10
+16
+
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
+
+10
 
 [E] Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
 
@@ -658,15 +695,6 @@ alinéas 1 et 1bis, est garantie, l'assureur renonce à engager des poursuites, 
 poursuites entreprises à l'encontre des bénéficiaires du RI ou des prestations complémentaires
 AVS/AI. Il confirme à l'OVAM avoir agi sans retard. L'OVAM peut transmettre à l'assureur les données
 nécessaires à l'exécution de cette tâche.
-
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-11 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
-10
-1
-
-10
-
 5 Afin d'éviter tout retard dans le traitement des dossiers, l'assureur veille à transmettre les
 
 informations nécessaires à l'OVAM dans les meilleurs délais, dans le respect des dispositions de droit
@@ -696,6 +724,16 @@ par des bénéficiaires du RI, selon les modalités fixées dans le règlement[E
 
 et 1 ter sont réglées par voie de directive de l'OVAM.
 
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+11 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
+13 Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
+1
+
+10
+
+11
+
 2 Les créances irrécouvrables remboursées aux assureurs sont imputées sur les subsides au sens de
 
 l'article 66 LAMal.
@@ -718,15 +756,6 @@ du montant recouvré de la dette de l'assuré dès le paiement de tout ou partie
 3 L'OVAM est habilité à conclure avec les assureurs des conventions réglant les rétrocessions, rachats
 
 et radiations des actes de défaut de biens et des titres équivalents.
-
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-13 Modifié par la loi du 07.06.2016 entrée en vigueur le 01.01.2017
-1
-
-10
-
-11
 
 Art. 23c
 
@@ -759,6 +788,20 @@ dans la loi sur l'organisation et le financement de la politique sociale.
 3…
 4…
 
+10
+11
+2
+3
+8
+
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
+Modifié par la loi du 05.12.2001 entrée en vigueur le 01.01.2002
+Modifié par la loi du 24.11.2003 entrée en vigueur le 01.01.2005
+Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
+
+12
+
 Art. 26
 
 …3
@@ -777,22 +820,6 @@ Recours 1, 6, 10, 11
 1bis Les décisions sur réclamation de l'OVAM peuvent faire l'objet d'un recours au Tribunal cantonal.
 2 Les réclamations et les recours n'ont pas d'effet suspensif.
 3 La loi du 28 octobre 2008 sur la procédure administrative est applicable.
-
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
-Modifié par la loi du 05.12.2001 entrée en vigueur le 01.01.2002
-3
-Modifié par la loi du 24.11.2003 entrée en vigueur le 01.01.2005
-8
-Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
-1
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-6
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-10 Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-11
-2
-
-12
 
 Art. 29
 
@@ -828,6 +855,17 @@ restitution naît d'un acte punissable, pour lequel la loi pénale prévoit un d
 ce délai est déterminant.
 3 Les subsides indûment perçus sont restitués à l'OVAM par l'assuré fautif ou l'assureur fautif.
 
+Modifié par la loi du 24.11.2003 entrée en vigueur le 01.01.2005
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+6
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+10 Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+11 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2019
+3
+1
+
+13
+
 Art. 31a
 
 Prise en compte des réductions des primes déjà versées 10
@@ -860,17 +898,6 @@ entraînent une suspension du droit aux prestations, le canton peut prendre en c
 participations aux coûts pour lesquelles un acte de défaut de biens ou un titre équivalent a été délivré,
 ainsi que les intérêts moratoires et frais de poursuite. Les modalités relatives à la prise en charge
 desdites créances sont réglées conventionnellement entre l'OVAM et les assureurs.
-
-6
-10
-1
-
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
-
-13
-
 2 Dans un délai de trois mois à compter de l'entrée en vigueur de la présente modification, les assureurs
 
 communiquent à l'OVAM, par assuré débiteur concerné par des arriérés de créances relatives à
@@ -903,6 +930,15 @@ l'assurance obligatoire des soins, après déduction des subsides octroyés au t
 articles 11 à 13 de la loi, représente un pourcentage de leur revenu déterminant unifié au sens de
 l'article 6 LHPS (taux d'effort) supérieur à une quotité fixée par le Conseil d'Etat. Cette dernière ne
 peut être inférieure à 10%.
+
+10
+1
+
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+Modifié par la loi du 29.05.2001 entrée en vigueur le 01.01.2002
+
+14
+
 [I] Correspond à l'article 2 de la loi modifiante du 14.12.2016
 
 Art. 33
@@ -923,4 +959,4 @@ Art. 35
 l'article 27, chiffre 2, de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté,
 conformément à l'article 34 ci-dessus.
 
-14
+15
