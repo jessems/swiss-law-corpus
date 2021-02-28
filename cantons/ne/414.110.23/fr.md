@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.23"
 title: "Règlement des filières de formation initiale des écoles techniques"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194337/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/206457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12224"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 des filières de formation initiale des écoles techniques
 
 État au
-1er janvier 2021
+1er mars 2021
 
 La conseillère d'État, cheffe du département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -143,13 +143,11 @@ temps
 Art. 8a9) 1Peuvent s’inscrire en formation à plein temps les élèves qui
 comptabilisent 16 points dans les 4 disciplines suivantes : français,
 mathématiques, allemand et sciences de la nature à la fin du premier semestre
-de 11e.
+de 11ème.
 2
 
-Sont admis comme élève régulier les élèves promus en fin de 11e, pendant
+Sont admis comme élève régulier les élèves promus en fin de 11ème, pendant
 l’année civile en cours ou précédente, et qui comptabilisent 16 points en fin de
-11e dans les 4 disciplines suivantes : français, mathématiques, allemand et
-sciences de la nature.
 
 8)
 
@@ -159,11 +157,15 @@ sciences de la nature.
 
 Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
 (FO 2020 N° 33) avec effet au 1er janvier 2021
-Introduit par A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
+Introduit par A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021 et modifié par A
+du 4 mars 2021 (FO 2021 N° 10) avec effet au 1er mars 2021
 
 414.110.23
+11èmedans les 4 disciplines suivantes : français, mathématiques, allemand et
+sciences de la nature.
 Les conditions d’inscription font partie intégrante des conditions d’admission ;
-si elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
+si elles ne sont pas remplies, l’élève ne peut être admis-e en fin d’année, sous
+réserve de l’article 8c.
 3
 
 4
@@ -194,10 +196,20 @@ L’admission des élèves issus d’une école non reconnue est traitée dans u
 directive séparée du département.
 2
 
+Inscription et
+admission tardive
+
+Art. 8c12) 1L’élève qui ne remplissait pas les conditions d’inscription au
+semestre (art. 8a, al. 1) mais qui remplit celles fixées en fin de 11ème année (art.
+8a, al. 2) peut déposer une demande d’admission tardive.
+L’admission tardive n’est accordée que si la capacité d’accueil le permet ; elle
+ne peut être demandée qu’une seule fois.
+2
+
 Examen
 d’admission
 
-Art. 912) Dans des cas exceptionnels ou pour les élèves issus de classes
+Art. 913) Dans des cas exceptionnels ou pour les élèves issus de classes
 terminales, les candidats-es qui ne satisfont pas aux conditions définies à
 l’article 8 peuvent, sur décision de la direction de l’école, être soumis-es à un
 examen d’admission ou être admis-es sur dossier.
@@ -211,7 +223,7 @@ d’entrée pour les filières en école à plein temps.
 
 Contrat
 
-Art. 1113) 1L’inscription n’est définitive qu’après la signature d’un contrat de
+Art. 1114) 1L’inscription n’est définitive qu’après la signature d’un contrat de
 formation ou d’apprentissage établi conformément aux dispositions légales en
 la matière.
 2
@@ -222,6 +234,18 @@ Les apprenti-e-s ayant signé un contrat d’apprentissage tardivement peuvent
 être accepté-e-s jusqu’au 30 septembre, sous réserve des places disponibles.
 3
 
+10)
+
+RSN 414.110.1
+Introduit par A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
+12) Introduit par A du 4 mars 2021 (FO 2021 N° 10) avec effet au 1 er mars 2021
+13) Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
+14) Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1 er janvier 2021
+11)
+
+3
+
+414.110.23
 4
 
 Le contrat est validé par le service des formations postobligatoires et de
@@ -236,17 +260,6 @@ personne en formation ne peut en principe pas poursuivre en école à plein
 temps.
 2
 
-10)
-
-RSN 414.110.1
-Introduit par A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
-12) Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
-13) Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
-11)
-
-3
-
-414.110.23
 La direction de l’école statue sur chaque dossier en fonction des résultats des
 personnes en formation et de leur investissement. Le préavis du conseil de
 classe peut être requis.
@@ -309,6 +322,10 @@ par des épreuves écrites, des interrogations orales ou par des travaux pratiqu
 Les épreuves ont un caractère obligatoire. Les personnes absentes sont
 astreintes à une épreuve de rattrapage qui peut se dérouler en dehors de
 l’horaire régulier des cours.
+
+4
+
+414.110.23
 3
 
 Pour toute absence non justifiée à une évaluation annoncée, la note de 1.0 est
@@ -321,10 +338,7 @@ exclue par la direction de l’école. En mode dual, l’exclusion doit être va
 préalable par le SFPO.
 Échelle de notes
 
-4
-
-414.110.23
-Art. 1814) 1Les résultats obtenus aux évaluations sont exprimés selon l’échelle
+Art. 1815) 1Les résultats obtenus aux évaluations sont exprimés selon l’échelle
 fédérale des notes :
 6 = très bien, qualitativement et quantitativement
 5 = bien, correspond au but fixé
@@ -348,7 +362,7 @@ personne en formation, son représentant légal ou sa représentante légale et 
 parents si elle est mineure.
 Conformément à l’arrêté concernant l’accès aux prestations du service de
 l’enseignement obligatoire et du service des formations postobligatoires et de
-l’orientation, du 30 octobre 201315), l’accès à cette liste peut être accordé à
+l’orientation, du 30 octobre 201316), l’accès à cette liste peut être accordé à
 certaines conditions :
 2
 
@@ -379,6 +393,16 @@ l’objet d’une évaluation continue au moyen de notes.
 Lorsque des notes sont attribuées dans des branches complémentaires
 (activités facultatives, …) celles-ci peuvent figurer en tant que telles sur les
 bulletins, sans intervenir dans les conditions de promotion.
+
+15)
+16)
+
+Teneur selon A du 26 mars 2018 (FO 2018 N° 14) avec effet rétroactif au 15 janvier 2018
+RSN 410.194
+
+5
+
+414.110.23
 3
 
 Le nombre de notes par branche et par semestre est défini dans une directive
@@ -386,20 +410,9 @@ interne de l’école.
 Calcul des
 moyennes
 
-Art. 2216) 1Toutes les moyennes sont calculées au centième de point et
+Art. 2217) 1Toutes les moyennes sont calculées au centième de point et
 arrondies au demi supérieur à partir de vingt-cinq centièmes ou à l’entier
 supérieur à partir de septante-cinq centièmes.
-
-14)
-
-Teneur selon A du 26 mars 2018 (FO 2018 N° 14) avec effet rétroactif au 15 janvier 2018
-RSN 410.194
-16) Teneur selon A du 26 mars 2018 (FO 2018 N° 14) avec effet rétroactif au 15 janvier 2018
-15)
-
-5
-
-414.110.23
 2
 
 Certaines branches peuvent être regroupées, selon les plans de formation
@@ -428,7 +441,7 @@ TITRE IV
 Promotion
 Promotion
 
-Art. 2317) 1Pour être promue, la personne en formation en école à plein temps
+Art. 2318) 1Pour être promue, la personne en formation en école à plein temps
 doit remplir les conditions cumulatives suivantes :
 a) une moyenne générale annuelle de 4.0 au moins ;
 b) une moyenne de 4.0 au moins dans toutes les branches pratiques ;
@@ -460,6 +473,15 @@ En mode dual, il appartient à l’entreprise formatrice de prendre une décisio
 
 2
 
+17)
+18)
+
+6
+
+Teneur selon A du 26 mars 2018 (FO 2018 N° 14) avec effet rétroactif au 15 janvier 2018
+Teneur selon A du 12 août 2019 (FO 2019 N° 33) avec effet à la rentrée scolaire 2019-2020
+
+414.110.23
 Répétition d’une
 année
 
@@ -473,13 +495,6 @@ En mode dual, un avenant au contrat doit être transmis par l’entreprise tant 
 SFPO qu’à l’école.
 3
 
-17)
-
-6
-
-Teneur selon A du 12 août 2019 (FO 2019 N° 33) avec effet à la rentrée scolaire 2019-2020
-
-414.110.23
 Rupture du contrat Art. 27 Si les résultats d’un élève en école à plein temps sont très insuffisants,
 en cas de résultats
 la direction de l’école peut rompre le contrat de formation en tout temps.
@@ -515,7 +530,7 @@ qualification
 
 Art. 30 Les conditions de répétition de la procédure de qualification sont régies
 par l’article 33 de l’ordonnance fédérale sur la formation professionnelle (OFPr),
-du 19 novembre 200318), ainsi que par les ordonnances sur la formation
+du 19 novembre 200319), ainsi que par les ordonnances sur la formation
 professionnelle initiale.
 
 Titre délivré
@@ -538,21 +553,19 @@ auprès du Département de l’éducation et de la famille (DEF).
 Les décisions prises dans le cadre de la promotion ou des procédures de
 qualification peuvent faire l’objet d’un recours auprès du Département de
 l’éducation et de la famille (DEF).
-3
-
-Le recours doit être adressé par écrit, dans les trente jours dès la
-communication de la décision, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 197919).
-
-18)
 19)
 
 RS 412.101
-RSN 152.130
 
 7
 
 414.110.23
+3
+
+Le recours doit être adressé par écrit, dans les trente jours dès la
+communication de la décision, conformément à la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 197920).
+
 TITRE VII
 Dispositions transitoires et finales
 Disposition
@@ -568,9 +581,9 @@ Abrogation
 
 Art. 34 Le présent règlement abroge :
 a) le règlement des études des personnes en formation au CIFOM-ET
-(admission, promotion, procédure de qualification), du 30 juin 200920) ;
+(admission, promotion, procédure de qualification), du 30 juin 200921) ;
 b) le règlement de l’École technique du CPLN, filière de formation initiale en
-école à plein temps, du 10 août 200921).
+école à plein temps, du 10 août 200922).
 
 Entrée en vigueur
 
@@ -586,9 +599,10 @@ Il sera publié dans la Feuille officielle et sera inséré au Recueil de la lé
 neuchâteloise.
 
 20)
+
+RSN 152.130
+FO 2009 N° 49
+22) FO 2009 N° 33
 21)
 
 8
-
-FO 2009 N° 49
-FO 2009 N° 33
