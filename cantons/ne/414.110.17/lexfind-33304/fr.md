@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.17"
 title: "Règlement concernant le Cours de maturité et de sensibilisation à la profession de l’Ecole du secteur tertiaire du Centre interrégional de formation des Montagnes neuchâteloises"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194448/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/206452/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33304"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ interrégional de formation des Montagnes neuchâteloises
 (Ester-CIFOM)
 
 Etat au
-1er janvier 2021
+1er mars 2021
 
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
 vu l'ordonnance sur la formation professionnelle, du 19 novembre 20032);
@@ -97,7 +97,8 @@ a) avoir suivi l’anglais pendant toute la 11e;
 b) comptabiliser 26 points dans les 5 disciplines à niveaux du cycle 3 en fin de
 11e.
 Les conditions d’inscription font partie intégrante des conditions d’admission; si
-elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
+elles ne sont pas remplies, l’élève ne peut être admis-e en fin d’année, sous
+réserve de l’article 6a.
 3
 
 4
@@ -107,13 +108,25 @@ Pour ceux qui ont terminé leur scolarité obligatoire avant 2018, sont admis le
 conditions de promotion au terme du premier et du second semestre de 11e
 année avec un total de 18 points au moins en français, allemand, anglais ou
 italien et mathématiques.
+Inscription et
+admission tardive
+
+Art. 6a9) 1L’élève qui ne remplissait pas les conditions d’inscription au semestre
+(art. 6, al. 1) mais qui remplit celles fixées en fin de 11e année (art. 6, al. 2) peut
+déposer une demande d’admission tardive.
+Si la capacité d’accueil le permet, l’admission est accordée à titre provisoire et
+l’article 9, alinéa 3 est applicable; l’admission tardive ne peut être demandée
+qu’une seule fois.
+2
+
 Pondération
 
-Capacité d’accueil
-
-Art. 79) Pour calculer le nombre de points requis, à l’exception des résultats
+Art. 710) Pour calculer le nombre de points requis, à l’exception des résultats
 des élèves concernés par l’article 6, alinéa 4, les moyennes du premier semestre
 et de fin d’année sont pondérées comme suit:
+
+7)
+
 Niveau
 
 Facteur de pondération
@@ -125,6 +138,18 @@ Facteur de pondération
 2
 
 1,5
+
+Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
+Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021 et A du 4 mars
+2021 (FO 2021 N° 10) avec effet au 1er mars 2021
+9) Introduit par A du 4 mars 2021 (FO 2021 N° 10) avec effet au 1 er mars 2021
+10) Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
+8)
+
+2
+
+414.110.17
+Capacité d’accueil
 
 Art. 8
 
@@ -142,18 +167,6 @@ Art. 9 1Les élèves d’autres cantons issus de l’école publique sont admis
 comme élèves réguliers s’ils remplissent les conditions d’admission de leur
 canton pour la filière visée. Les conditions particulières fixées dans les accords
 intercantonaux restent réservées.
-
-7)
-8)
-9)
-
-2
-
-Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
-Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
-Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
-
-414.110.17
 Les élèves issus d’une école publique ou privée de l’étranger sont admis sur
 dossier par la direction de l’école sous un statut provisoire. La direction peut
 décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
@@ -211,6 +224,9 @@ Art. 13 Un bulletin annuel est délivré au terme de l'année. Dans chaque
 branche la moyenne annuelle est calculée sur la base des notes obtenues
 durant l'année.
 
+3
+
+414.110.17
 Moyennes
 
 Art. 14 1Les moyennes semestrielles et annuelles de branche sont calculées
@@ -220,9 +236,6 @@ au centième et arrondies au demi à partir de 0.25 et à l'entier à partir de 
 La moyenne générale de toutes les moyennes semestrielles et annuelles se
 calcule au centième.
 
-3
-
-414.110.17
 CHAPITRE 4
 Conditions de réussite
 Conditions de
@@ -273,12 +286,19 @@ Département de l'éducation, de la culture et des sports.
 
 Les recours doivent être adressés par écrit, dans les 30 jours dès la
 communication de la décision, selon la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197910).
+administratives (LPJA), du 27 juin 197911).
 Durée du projet
 
 Art. 20 Le CMS est prévu pour une durée d'un an. Il débute à la rentrée scolaire
 2012-2013.
 
+11)
+
+4
+
+RSN 152.130
+
+414.110.17
 Entrée en vigueur
 
 Art. 21
@@ -291,8 +311,4 @@ Le présent règlement entre en vigueur à la rentrée scolaire 2012-2013.
 
 Il sera publié dans la Feuille officielle.
 
-10)
-
-4
-
-RSN 152.130
+5
