@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-02-10"
-source: "https://www.lexfind.ch/tolv/199155/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 10.02.2021)
+du 04.11.2020 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1 et 40, alinéas 1 et 2 de la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l’homme (loi sur
@@ -58,7 +58,7 @@ RS 818.101.24
 2 Mesures cantonales
 2.1 Etablissements de restauration
 Art. 2
-Limitation du nombre de clients et clientes
+Limitation du nombre de clients et clientes1)
 1
 Un maximum de 50 personnes peuvent être accueillies simultanément dans
 un établissement de restauration. *
@@ -67,7 +67,7 @@ Art. 2a *
 …
 
 Art. 3
-Coordonnées de la clientèle
+Coordonnées de la clientèle2)
 1
 La collecte de coordonnées est définie à l'article 5 et à l’annexe, chiffre 4, de
 l’ordonnance COVID-19 situation particulière.
@@ -89,7 +89,7 @@ numéro de table ou de place.
 3
 Les coordonnées doivent être conservées dans une liste électronique ordonnée et regroupées par jour.
 Art. 4
-Coordonnées du personnel de l'établissement
+Coordonnées du personnel de l'établissement3)
 1
 Les exploitants et exploitantes sont tenus de recenser les personnes qui travaillent dans leur établissement de restauration.
 2
@@ -97,24 +97,34 @@ Les exploitants et exploitantes sont tenus de recenser les personnes qui travail
 Les coordonnées doivent être conservées dans une liste électronique ordonnée indiquant les heures de présence dans l'établissement et regroupées par
 jour.
 Art. 5
-Recommandation de l'utilisation de l'application SwissCovid
+Recommandation de l'utilisation de l'application SwissCovid4)
 1
 Les exploitants et exploitantes d'établissements de restauration sont tenus de
 recommander à leur clientèle l'utilisation de l'application SwissCovid par des affiches, des dépliants ou tout autre moyen approprié.
+
+1)
+2)
+3)
+4)
+
+Cet article n'est pas applicable (art. 28, al. 3a).
+Cet article n'est pas applicable (art. 28, al. 3a).
+Cet article n'est pas applicable (art. 28, al. 3a).
+Cet article n'est pas applicable (art. 28, al. 3a).
+
+3
+
+815.123
 
 2.2 Manifestations
 Art. 6 *
 
 …
 
-3
-
-815.123
-
 Art. 6a *
 Manifestations politiques ou de la société civile
 1
-En dérogation à l'article 6c, alinéa 2 de l’ordonnance COVID-19 situation particulière, les manifestations politiques ou de la société civile de plus de 5 personnes sont interdites. *
+En dérogation à l'article 6c, alinéa 2 de l’ordonnance COVID-19 situation particulière, les manifestations politiques ou de la société civile de plus de 15 personnes sont interdites. *
 Art. 7 *
 
 …
@@ -127,49 +137,20 @@ La vente d'aliments ou de boissons à consommer sur place n'est pas autorisée s
 2.2a Initiatives populaires et demandes de vote populaire au niveau
 cantonal et communal *
 Art. 8a *
-Interdiction de récolter des signatures
-1
-La récolte de signatures et la mise à disposition de listes permettant de récolter des signatures pour des initiatives populaires et des demandes de vote populaire cantonales sont interdites.
+
+…
+
 Art. 8b *
-Suspension des délais
-1
-Les délais de dépôt de listes de signatures pour une initiative populaire selon
-les articles 146, alinéa 2 et 147, alinéa 1 de la loi du 5 juin 2012 sur les droits
-politiques (LDP)1) sont suspendus.
-2
 
-Les délais de dépôt de listes de signatures pour une demande de vote populaire (référendum) ou un projet populaire selon l'article 128, alinéa 1 LDP sont
-suspendus si la récolte des signatures est annoncée à la Chancellerie d’Etat
-dans les dix jours qui suivent la publication des projets dans la Feuille officielle.
+…
+
 Art. 8c *
-Attestation de la qualité d’électeur ou d’électrice
-1
-Aucune liste de signatures ne peut être remise aux services communaux qui
-tiennent le registre des électeurs et électrices durant la suspension des délais.
-2
 
-Les services communaux veillent à ce que les listes de signatures déjà déposées soient conservées en lieu sûr.
-
-1)
-
-RSB 141.1
-
-815.123
-
-4
+…
 
 Art. 8d *
-Initiatives et référendums dans les communes
-1
-Les articles 8a à 8c s'appliquent par analogie
-a
 
-aux votations facultatives selon l'article 14 de la loi du 16 mars 1998 sur
-les communes (LCo)2) et aux initiatives selon les articles 15 à 19 LCo;
-aux conférences régionales, concernant les référendums populaires selon
-l'article 150 LCo et les initiatives populaires selon l'article 151 LCo.
-
-b
+…
 
 2.3 Institutions de formation
 Art. 9
@@ -188,10 +169,15 @@ la législation sur les écoles de musique.
 Cette obligation ne vaut pas pour
 
 a*
+
+les élèves de l’école enfantine et de la 1 re à la 4e années du degré primaire (3H à 6H);
+
+815.123
 b
 c
 
-les élèves de l’école enfantine et de la 1 re à la 4e années du degré primaire (3H à 6H);
+4
+
 les personnes pouvant attester qu’elles ne peuvent pas porter de masque
 facial pour des raisons particulières, notamment médicales, pour autant
 que d’autres mesures de protection appropriées soient prises;
@@ -205,19 +191,11 @@ Enseignement du sport
 L’enseignement du sport en 5e et 6e années du degré primaire (7H et 8H) ainsi qu’aux degrés secondaires I et II n'admet que des activités sans contact physique, pour autant que, *
 a
 
-2)
+b
 
 dans les espaces clos, les personnes concernées portent un masque facial et maintiennent la distance requise; elles peuvent se passer de
 masque dans les locaux spacieux s’ils permettent de respecter des règles
 de distanciation physique supplémentaires;
-RSB 170.11
-
-5
-
-815.123
-
-b
-
 en plein air, les personnes concernées portent un masque facial ou respectent la distance requise.
 
 Art. 12
@@ -247,6 +225,10 @@ Art. 16 *
 
 …
 
+5
+
+815.123
+
 2.6 Syndicats d'améliorations foncières et forestières *
 Art. 16a * Assemblées statutaires et assemblées constitutives
 1
@@ -260,16 +242,6 @@ loi du 16 mars 1998 sur les communes (LCo)2) restent réservées.
 
 En lieu et place d'une séance d'information au sens de l'article 19 OPAF, la
 commune informe par écrit les habitants et habitantes ainsi que les propriétaires connus des immeubles dans le périmètre.
-
-1)
-2)
-
-RSB 913.111
-RSB 170.11
-
-815.123
-
-6
 
 2.7 Exécution judiciaire *
 Art. 16b * Port du masque obligatoire
@@ -294,6 +266,19 @@ Art. 16d * Visites
 1
 Les visites au sein des établissements d'exécution au sens des articles 6 à 10
 et 13 OEJ sont interdites à l'exception des visites d'avocats et d'avocates derrière une vitre de séparation.
+
+1)
+2)
+3)
+
+RSB 913.111
+RSB 170.11
+RSB 341.11
+
+815.123
+
+6
+
 2
 
 Chaque direction d'établissement d'exécution peut autoriser à titre exceptionnel d'autres visites officielles.
@@ -314,15 +299,6 @@ reportées au sens de l'article 75, alinéa 1, lettres b et e OEJ.
 
 Les sorties et congés qui n'ont pas été effectués ne sont pas pris en compte
 dans le cadre de l'exécution progressive.
-
-3)
-
-RSB 341.11
-
-7
-
-815.123
-
 Art. 16f * Rémunération du travail
 1
 Les personnes détenues qui ne peuvent plus travailler en raison des mesures
@@ -337,9 +313,17 @@ L'Office de l'exécution judiciaire prend des mesures organisationnelles supplé
 a
 b
 
+1)
+
 réduire autant que possible les contacts au sein des établissements
 d'exécution au sens des articles 6 à 10 et 13 OEJ ;
 empêcher les contaminations dues à l'extérieur.
+
+RSB 341.1
+
+7
+
+815.123
 
 3 Compétences et exécution
 3.1 Généralités
@@ -359,14 +343,6 @@ Les compétences de la Direction de la santé, des affaires sociales et de l’i
 
 Les services cantonaux chargés de l'exécution peuvent en tout temps effectuer des contrôles sans préavis et, si nécessaire, exiger d'accéder aux locaux
 et aux lieux.
-1)
-
-RSB 341.1
-
-815.123
-
-8
-
 5
 
 Les préfets et les préfètes coordonnent le contrôle de la mise en œuvre des
@@ -395,6 +371,11 @@ préfet ou la préfète.
 
 Le préfet ou la préfète adopte la mesure par voie de décision dans les
 48 heures, sans quoi elle devient caduque.
+
+815.123
+
+8
+
 5
 
 Avant de décider de lever la mesure, le préfet ou la préfète consulte la Direction de la santé, des affaires sociales et de l’intégration au sujet du plan de protection de l’exploitant, de l'exploitante, de l’organisateur ou de l’organisatrice.
@@ -418,10 +399,6 @@ b
 l'Office du médecin cantonal si ces mesures doivent être ordonnées immédiatement afin de contenir l’épidémie et si elles sont de portée locale et
 limitées dans le temps;
 le Conseil-exécutif dans tous les autres cas, sur proposition de la Direction de la santé, des affaires sociales et de l’intégration.
-
-9
-
-815.123
 
 Art. 20
 Capacités sanitaires dans les hôpitaux et les cliniques
@@ -447,6 +424,11 @@ Art. 20a * Autorisation pour les exploitants de domaines skiables
 Les préfets et les préfètes sont compétents pour octroyer l'autorisation prévue
 à l’article 5c, alinéa 2 de l'ordonnance COVID-19 situation particulière et pour
 la révoquer ou pour édicter des règles supplémentaires selon l'article 5c, alinéa 5 de l’ordonnance COVID-19 situation particulière.
+
+9
+
+815.123
+
 2
 
 Les compétences des Directions et du Conseil-exécutif selon les articles 20b
@@ -467,11 +449,6 @@ capacités de tests (art. 5c, al. 3, lit. a à d ordonnance COVID-19 situation p
 
 Le Conseil-exécutif décide de la fermeture de domaines skiables en raison de
 la situation épidémiologique sur proposition de la Direction de la santé, des affaires sociales et de l’intégration (art. 5c, al. 5, lit. b ordonnance COVID-19 situation particulière).
-
-815.123
-
-10
-
 Art. 20c * Plans de protection dans les domaines skiables
 1
 Le préfet ou la préfète surveille le respect des plans de protection dans les
@@ -487,6 +464,14 @@ Vaccination contre le COVID-19 par les pharmaciens et pharmaciennes
 Les pharmaciens et pharmaciennes autorisés à administrer des vaccins sur la
 base de l'article 19, alinéa 2 de l'ordonnance du 24 octobre 2001 sur les activités professionnelles dans le secteur sanitaire (ordonnance sur la santé publique, OSP)1) sont habilités à et chargés de vacciner des personnes en bonne
 santé dès 16 ans contre le COVID-19 dans les pharmacies.
+
+1)
+
+RSB 811.111
+
+815.123
+
+10
 
 3.2 Communes
 Art. 21
@@ -510,15 +495,6 @@ Les communes effectuent les contrôles sur une base volontaire, sauf disposition
 2
 
 Elles conviennent de leurs contrôles avec la Police cantonale et les autres autorités de contrôle.
-
-1)
-
-RSB 811.111
-
-11
-
-815.123
-
 Art. 23
 Contrôles
 1
@@ -542,6 +518,11 @@ effectués et les éventuelles contestations.
 La Police cantonale transmet les déclarations des communes au secrétariat
 général des préfectures et lui déclare les contrôles qu’elle a effectués et les
 éventuelles contestations.
+
+11
+
+815.123
+
 3
 
 Le secrétariat général des préfectures rassemble ces rapports et communique ses conclusions aux communes, à la Police cantonale ainsi qu'à la Direction de la santé, des affaires sociales et de l’intégration.
@@ -567,13 +548,7 @@ la Lenk,
 Meiringen,
 Saanen,
 Zweisimmen.
-
-815.123
-
-12
-
 2
-
 Les stations de sports d'hiver doivent disposer de suffisamment de capacités
 de tests pour les personnes présentant des symptômes de COVID-19 (art. 5,
 al. 3, lit. d ordonnance COVID-19 situation particulière).
@@ -596,13 +571,21 @@ Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
 a
 
+1)
+
 ordonnance du 9 juillet 2020 sur les mesures destinées à lutter contre
 l’épidémie de COVID-191),
+
+RSB 815.123
+
+815.123
+b
+
+12
+
 ordonnance du 7 octobre 2020 sur le port du masque obligatoire visant à
 lutter contre l'épidémie de COVID-19 (ordonnance sur le port du masque
-obligatoire)2).
-
-b
+obligatoire)1).
 
 Art. 27
 Abrogation d'un arrêté du Conseil-exécutif
@@ -622,8 +605,8 @@ Les articles 8a à 8d sont valables jusqu'au 22 janvier 2021. *
 
 2b
 
-Les articles 6a, 8, 9 à 12 et 16a à 16h sont valables jusqu'au 28 février
-2021. *
+Les articles 6a, 8, 9 à 12 et 16a à 16h sont valables jusqu'au 31 mars 2021. *
+
 3
 
 …*
@@ -631,36 +614,28 @@ Les articles 6a, 8, 9 à 12 et 16a à 16h sont valables jusqu'au 28 février
 3a
 
 Les articles 2 et 3 à 5 ne sont pas applicables du 22 décembre 2020 jusqu'au
-28 février 2021. *
-1)
-2)
-
-RSB 815.123
-RSB 815.124
-
-13
-
-815.123
-
+31 mars 2021. *
 Art. 29
 Publication extraordinaire
 1
 La présente ordonnance est publiée en application des articles 7 et 8 de la loi
-du 18 janvier 1993 sur les publications officielles (LPO) 3) (publication extraordinaire).
+du 18 janvier 1993 sur les publications officielles (LPO) 2) (publication extraordinaire).
 
 Berne, le 4 novembre 2020
 
-3)
+1)
+2)
 
+RSB 815.124
 RSB 103.1
 
 Au nom du Conseil-exécutif,
 le président: Schnegg
 le chancelier: Auer
 
-815.123
+13
 
-14
+815.123
 
 Tableau des modifications par date de décision
 Décision
@@ -881,7 +856,7 @@ introduit
 20-136
 20-136
 
-15
+815.123
 Décision
 11.12.2020
 18.12.2020
@@ -917,8 +892,11 @@ Décision
 03.02.2021
 03.02.2021
 03.02.2021
+25.02.2021
+25.02.2021
+25.02.2021
 
-815.123
+14
 Entrée en vigueur
 12.12.2020
 19.12.2020
@@ -954,6 +932,9 @@ Entrée en vigueur
 10.02.2021
 10.02.2021
 10.02.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Elément
 
@@ -995,6 +976,9 @@ Art. 10 al. 2, a
 Art. 11 al. 1
 Art. 12 al. 1
 Art. 20d
+Art. 6a al. 1
+Art. 28 al. 2b
+Art. 28 al. 3a
 
 modifié
 introduit
@@ -1030,6 +1014,9 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
 
 20-136
 20-138
@@ -1065,10 +1052,13 @@ introduit
 21-010
 21-010
 21-010
+21-015
+21-015
+21-015
+
+15
 
 815.123
-
-16
 
 Tableau des modifications par disposition
 Elément
@@ -1084,6 +1074,7 @@ Art. 6
 Art. 6 al. 2, b
 Art. 6 al. 2, c
 Art. 6a
+Art. 6a al. 1
 Art. 6a al. 1
 Art. 7
 Titre 2.2a
@@ -1115,7 +1106,6 @@ Art. 16 al. 1, l
 Art. 16 al. 2
 Titre 2.6
 Art. 16a
-Titre 2.7
 
 04.11.2020
 27.11.2020
@@ -1127,6 +1117,7 @@ Titre 2.7
 06.11.2020
 18.12.2020
 20.01.2021
+25.02.2021
 11.12.2020
 18.12.2020
 18.12.2020
@@ -1157,7 +1148,6 @@ Titre 2.7
 11.12.2020
 25.11.2020
 25.11.2020
-20.01.2021
 
 Entrée en vigueur
 05.11.2020
@@ -1170,6 +1160,7 @@ Entrée en vigueur
 07.11.2020
 19.12.2020
 21.01.2021
+01.03.2021
 12.12.2020
 19.12.2020
 19.12.2020
@@ -1200,7 +1191,6 @@ Entrée en vigueur
 12.12.2020
 25.11.2020
 25.11.2020
-21.01.2021
 
 Modification
 
@@ -1216,6 +1206,7 @@ modifié
 introduit
 introduit
 modifié
+modifié
 abrogé
 introduit
 introduit
@@ -1244,7 +1235,6 @@ abrogé
 modifié
 abrogé
 abrogé
-introduit
 introduit
 introduit
 
@@ -1258,6 +1248,7 @@ introduit
 20-116
 20-138
 21-004
+21-015
 20-136
 20-138
 20-138
@@ -1288,16 +1279,16 @@ introduit
 20-136
 20-123
 20-123
-21-004
-
-17
 
 815.123
+
+16
 
 Elément
 
 Décision
 
+Titre 2.7
 Art. 16b
 Art. 16c
 Art. 16d
@@ -1326,13 +1317,16 @@ Art. 28 al. 2a
 Art. 28 al. 2a
 Art. 28 al. 2a
 Art. 28 al. 2b
+Art. 28 al. 2b
 Art. 28 al. 3
 Art. 28 al. 3
 Art. 28 al. 3
 Art. 28 al. 3
+Art. 28 al. 3a
 Art. 28 al. 3a
 Art. 28 al. 3a
 
+20.01.2021
 20.01.2021
 20.01.2021
 20.01.2021
@@ -1361,14 +1355,17 @@ Art. 28 al. 3a
 18.12.2020
 20.01.2021
 20.01.2021
+25.02.2021
 25.11.2020
 11.12.2020
 18.12.2020
 20.01.2021
 18.12.2020
 20.01.2021
+25.02.2021
 
 Entrée en vigueur
+21.01.2021
 21.01.2021
 21.01.2021
 21.01.2021
@@ -1397,12 +1394,14 @@ Entrée en vigueur
 19.12.2020
 21.01.2021
 21.01.2021
+01.03.2021
 25.11.2020
 12.12.2020
 19.12.2020
 21.01.2021
 19.12.2020
 21.01.2021
+01.03.2021
 
 Modification
 
@@ -1415,6 +1414,7 @@ introduit
 introduit
 introduit
 introduit
+introduit
 modifié
 introduit
 modifié
@@ -1439,10 +1439,13 @@ introduit
 modifié
 modifié
 modifié
+modifié
 abrogé
 introduit
+modifié
 modifié
 
+21-004
 21-004
 21-004
 21-004
@@ -1471,9 +1474,11 @@ modifié
 20-138
 21-004
 21-004
+21-015
 20-123
 20-136
 20-138
 21-004
 20-138
 21-004
+21-015
