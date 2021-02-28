@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/105940/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/201997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 811.01
 
 Gesundheitsgesetz * (GesG)
-vom 02.12.1984 (Stand 01.12.2018)
+vom 02.12.1984 (Stand 01.03.2021)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -139,16 +139,17 @@ Aufgaben des Staates
 1
 Der Regierungsrat führt die Oberaufsicht über das öffentliche Gesundheitswesen.
 Art. 8 *
-2 Gesundheits- und Fürsorgedirektion
+2 Gesundheits-, Sozial- und Integrationsdirektion *
 1
-Die Gesundheits- und Fürsorgedirektion vollzieht dieses Gesetz, soweit hierfür nicht andere Behörden oder Institutionen als zuständig bezeichnet sind.
+Die Gesundheits-, Sozial- und Integrationsdirektion vollzieht dieses Gesetz,
+soweit hierfür nicht andere Behörden oder Institutionen als zuständig bezeichnet sind. *
 2
 
 Sie entscheidet über die Befreiung vom Berufsgeheimnis im Sinne von Artikel
 321 Ziffer 2 des Schweizerischen Strafgesetzbuches1).
 3
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion erteilt und entzieht die in diesem Gesetz vorgesehenen Bewilligungen. *
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion erteilt und entzieht die in diesem Gesetz vorgesehenen Bewilligungen. *
 4
 
 …*
@@ -157,7 +158,7 @@ Art. 9
 3 Sanitätskollegium; besondere Kommissionen
 1
 Das Sanitätskollegium berät den Regierungsrat, die zuständigen Direktionen
-sowie die Polizei- und Gerichtsbehörden in Fachfragen im Rahmen dieses Gesetzes. Die Mitglieder werden auf Antrag der Gesundheits- und Fürsorgedirektion vom Regierungsrat gewählt. *
+sowie die Polizei- und Gerichtsbehörden in Fachfragen im Rahmen dieses Gesetzes. Die Mitglieder werden auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion vom Regierungsrat gewählt. *
 2
 
 Der Regierungsrat ist ermächtigt, für besondere Fragen des Gesundheitswesens weitere Kommissionen einzusetzen.
@@ -176,17 +177,16 @@ SR 311.0
 Art. 10
 4 Gesundheitsplanung und Auswertung
 1
-Die Gesundheits- und Fürsorgedirektion erstellt eine Gesundheitsplanung und
-wertet damit gemachte Erfahrungen aus. *
+Die Gesundheits-, Sozial- und Integrationsdirektion erstellt eine Gesundheitsplanung und wertet damit gemachte Erfahrungen aus. *
 2
 
 Die Genehmigung der Grundsätze der Gesundheitsplanung erfolgt durch den
 Grossen Rat.
 3
 
-Die durch öffentliche Gelder unterstützten Institutionen des Gesundheitswesens haben der Gesundheits- und Fürsorgedirektion unter Wahrung des Persönlichkeitsschutzes jene Angaben zur Verfügung zu stellen, welche zur Planung und Auswertung erforderlich sind. Liefern nicht unterstützte Institutionen
-entsprechende Unterlagen freiwillig, so kann ihnen der daraus entstehende
-Aufwand angemessen entschädigt werden. *
+Die durch öffentliche Gelder unterstützten Institutionen des Gesundheitswesens haben der Gesundheits-, Sozial- und Integrationsdirektion unter Wahrung
+des Persönlichkeitsschutzes jene Angaben zur Verfügung zu stellen, welche
+zur Planung und Auswertung erforderlich sind. Liefern nicht unterstützte Institutionen entsprechende Unterlagen freiwillig, so kann ihnen der daraus entstehende Aufwand angemessen entschädigt werden. *
 Art. 11 *
 
 …
@@ -253,7 +253,7 @@ Berufsausübungsbewilligung
 Wer eine Tätigkeit des Gesundheitswesens ausübt, für die aus Gründen der
 Qualitätssicherung für den Gesundheitsschutz erhöhte Anforderungen gestellt
 werden müssen, benötigt eine Berufsausübungsbewilligung der zuständigen
-Stelle der Gesundheits- und Fürsorgedirektion.
+Stelle der Gesundheits-, Sozial- und Integrationsdirektion. *
 2
 
 Der Regierungsrat bestimmt die einzelnen bewilligungspflichtigen Tätigkeiten
@@ -293,10 +293,8 @@ b
 die erforderliche praktische Erfahrung hat,
 c * vertrauenswürdig ist sowie physisch und psychisch Gewähr für eine
 einwandfreie Berufsausübung bietet.
-d* …
-e* …
-f* …
-g* …
+d–g *
+…
 2
 Die Bewilligungsvoraussetzungen für die selbstständige Ausübung eines universitären Medizinalberufs richten sich nach Artikel 36 MedBG. *
 3
@@ -315,12 +313,13 @@ Art. 16 *
 Betriebsbewilligung
 1 Grundsatz
 1
-Die Führung von Betrieben, in denen bewilligungspflichtige Tätigkeiten ausgeübt werden, setzt eine Betriebsbewilligung der zuständigen Stelle der Gesundheits- und Fürsorgedirektion voraus, sofern die Räumlichkeiten und Einrichtungen oder die angebotenen Dienstleistungen zum Schutz der Gesundheit eine
-staatliche Kontrolle erfordern. *
+Die Führung von Betrieben, in denen bewilligungspflichtige Tätigkeiten ausgeübt werden, setzt eine Betriebsbewilligung der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion voraus, sofern die Räumlichkeiten und
+Einrichtungen oder die angebotenen Dienstleistungen zum Schutz der Gesundheit eine staatliche Kontrolle erfordern. *
 2
 
 Der Regierungsrat bezeichnet die bewilligungspflichtigen Betriebe und regelt
 die Qualitätskontrollen.
+
 1)
 2)
 
@@ -361,13 +360,12 @@ Art. 17 *
 Administrative Massnahmen
 1 Entzug der Bewilligung
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion entzieht eine
-Berufsausübungs- oder eine Betriebsbewilligung, wenn deren Voraussetzungen nicht mehr erfüllt sind oder nachträglich Tatsachen festgestellt werden, auf
-Grund derer sie hätte verweigert werden müssen.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion entzieht eine Berufsausübungs- oder eine Betriebsbewilligung, wenn deren Voraussetzungen nicht mehr erfüllt sind oder nachträglich Tatsachen festgestellt
+werden, auf Grund derer sie hätte verweigert werden müssen. *
 Art. 17a * 2 Disziplinarmassnahmen
 1
-Bei Verletzung beruflicher Pflichten oder anderer gesundheitsrechtlicher Vorschriften kann die zuständige Stelle der Gesundheits- und Fürsorgedirektion
-die in Artikel 43 MedBG vorgesehenen Disziplinarmassnahmen gegen die Inhaberin oder den Inhaber einer Berufsausübungsbewilligung anordnen.
+Bei Verletzung beruflicher Pflichten oder anderer gesundheitsrechtlicher Vorschriften kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion die in Artikel 43 MedBG vorgesehenen Disziplinarmassnahmen gegen
+die Inhaberin oder den Inhaber einer Berufsausübungsbewilligung anordnen. *
 
 811.01
 
@@ -375,11 +373,10 @@ die in Artikel 43 MedBG vorgesehenen Disziplinarmassnahmen gegen die Inhaberin o
 
 Art. 17b *
 
-3 Massnahmen gegen Inhaberinnen oder Inhaber einer Betriebsbewilligung
+3 Massnahmen gegen Inhaberinnen und Inhaber einer Betriebsbewilligung *
 1
 Bei Verletzung betrieblicher Pflichten oder anderer gesundheitsrechtlicher
-Vorschriften kann die zuständige Stelle der Gesundheits- und Fürsorgedirektion folgende Massnahmen gegen die Inhaberin oder den Inhaber einer
-Betriebsbewilligung anordnen:
+Vorschriften kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion folgende Massnahmen gegen die Inhaberin oder den Inhaber einer Betriebsbewilligung anordnen: *
 a
 b
 c
@@ -393,8 +390,7 @@ werden.
 Art. 17c * 4 Meldepflicht
 1
 Die Gerichts- und Verwaltungsbehörden melden der zuständigen Stelle der
-Gesundheits- und Fürsorgedirektion unverzüglich Vorfälle, bei denen berufliche
-oder betriebliche Pflichten verletzt worden sein könnten.
+Gesundheits-, Sozial- und Integrationsdirektion unverzüglich Vorfälle, bei denen berufliche oder betriebliche Pflichten verletzt worden sein könnten. *
 Art. 18 *
 5 Verjährung *
 1
@@ -430,24 +426,27 @@ fachlicher Aufsicht und Verantwortung einer Fachperson stehen.
 
 Art. 19a * 2 Aufsichtsrechtliche Massnahmen
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann eine bewilligungsfreie Tätigkeit verbieten oder einschränken, wenn sie die Gesundheit
-der behandelten Personen gefährdet oder schädigt.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann eine bewilligungsfreie Tätigkeit verbieten oder einschränken, wenn sie die
+Gesundheit der behandelten Personen gefährdet oder schädigt. *
 2
 
-Bei begründetem Verdacht auf eine Gesundheitsgefährdung kann die zuständige Stelle der Gesundheits-und Fürsorgedirektion den Nachweis der Gesundheitsverträglichkeit verlangen. Sie kann die Tätigkeit vorsorglich verbieten,
-wenn das zum Schutz der Betroffenen notwendig erscheint.
+Bei begründetem Verdacht auf eine Gesundheitsgefährdung kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion den Nachweis
+der Gesundheitsverträglichkeit verlangen. Sie kann die Tätigkeit vorsorglich
+verbieten, wenn das zum Schutz der Betroffenen notwendig erscheint. *
 Art. 20 *
 Mitteilungen, Veröffentlichung
 1
-Fachpersonen, die für ihre Tätigkeit einer Bewilligung bedürfen, haben der zuständigen Stelle der Gesundheits- und Fürsorgedirektion das Praxisdomizil sowie die definitive Aufgabe ihrer Tätigkeit zu melden.
+Fachpersonen, die für ihre Tätigkeit einer Bewilligung bedürfen, haben der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion das Praxisdomizil sowie die definitive Aufgabe ihrer Tätigkeit zu melden. *
 2
 
 Inhaberinnen und Inhaber einer Berufsausübungs- oder Betriebsbewilligung
-werden in einem öffentlichen Register der zuständigen Stelle der Gesundheitsund Fürsorgedirektion aufgeführt. Die Einsichtnahme ist kostenlos.
+werden in einem öffentlichen Register der zuständigen Stelle der Gesundheits-,
+Sozial- und Integrationsdirektion aufgeführt. Die Einsichtnahme ist kostenlos. *
 3
 
-Die Gesundheits- und Fürsorgedirektion kann die Register nach Absatz 2
-durch ein Abrufverfahren im Internet öffentlich zugänglich machen. *
+Die Gesundheits-, Sozial- und Integrationsdirektion kann die Register nach
+Absatz 2 durch ein Abrufverfahren im Internet öffentlich zugänglich machen. *
 4
 
 Der Entzug einer Berufsausübungs- oder Betriebsbewilligung oder das Verbot
@@ -498,12 +497,12 @@ Die Fachperson hat ihre bewilligte Tätigkeit persönlich auszuüben. Sie kann
 einzelne Verrichtungen an Personen unter ihrer fachlichen Aufsicht und Verantwortung übertragen, wenn diese dafür hinreichend qualifiziert sind und die allenfalls erforderlichen Fähigkeitsausweise besitzen.
 2
 
-Die Fachperson darf sich nur durch eine andere Fachperson vertreten lassen,
-die als Inhaberin oder Inhaber einer Berufsausübungsbewilligung zur Ausübung derselben Tätigkeit berechtigt ist.
+Sie darf sich nur durch eine andere Fachperson vertreten lassen, die als Inhaberin oder Inhaber einer Berufsausübungsbewilligung zur Ausübung derselben
+Tätigkeit berechtigt ist. *
 3
 
-Die Fachperson kann wegen Krankheit, Ferien oder anderweitiger vorübergehender Verhinderung mit Bewilligung der zuständigen Stelle der Gesundheitsund Fürsorgedirektion durch eine Person vertreten werden, die die fachlichen
-Voraussetzungen erfüllt, aber nicht Inhaberin einer Berufsausübungsbewilligung ist.
+Sie kann wegen Krankheit, Ferien oder anderweitiger vorübergehender Verhinderung mit Bewilligung der zuständigen Stelle der Gesundheits-, Sozial- und
+Integrationsdirektion durch eine Person vertreten werden, welche die fachlichen Voraussetzungen erfüllt, aber nicht Inhaberin oder Inhaber einer Berufsausübungsbewilligung ist. *
 Art. 26 *
 Dokumentationspflicht
 1
@@ -534,7 +533,8 @@ der Patientin oder dem Patienten übergibt.
 
 Wenn die vorschriftsmässige Aufbewahrung der Behandlungsdokumentation
 durch die Fachperson nicht gewährleistet wird, kann die zuständige Stelle der
-Gesundheits- und Fürsorgedirektion die Ersatzvornahme durch eine von ihr bezeichnete Stelle auf Kosten der Fachperson anordnen.
+Gesundheits-, Sozial- und Integrationsdirektion die Ersatzvornahme durch eine
+von ihr bezeichnete Stelle auf Kosten der Fachperson anordnen. *
 Art. 27 *
 Schweigepflicht
 1
@@ -542,8 +542,7 @@ Die Fachperson ist verpflichtet, über alles, was ihr Patientinnen und Patienten
 im Zusammenhang mit der Behandlung mitteilen und was sie dabei wahrnimmt, gegenüber Drittpersonen Stillschweigen zu bewahren.
 2
 
-Die Schweigepflicht entfällt, wenn die Patientin oder der Patient oder die zuständige Stelle der Gesundheits- und Fürsorgedirektion zur Auskunftserteilung
-ermächtigt hat oder wenn auf Grund einer gesetzlichen Bestimmung eine Auskunftspflicht oder ein Auskunftsrecht besteht.
+Die Schweigepflicht entfällt, wenn die Patientin oder der Patient oder die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion zur Auskunftserteilung ermächtigt hat oder wenn auf Grund einer gesetzlichen Bestimmung eine Auskunftspflicht oder ein Auskunftsrecht besteht. *
 Art. 28 *
 Auskunftspflicht, Auskunftsrecht
 1
@@ -576,11 +575,7 @@ und zur Jugendstrafprozessordnung (EG ZSJ)2) befreit. *
 
 Weitere spezialgesetzliche Auskunftspflichten und Auskunftsrechte bleiben
 vorbehalten.
-Art. 29 *
-
-…
-
-Art. 30 *
+Art. 29–30 *
 
 …
 
@@ -599,13 +594,19 @@ In Ortschaften mit mindestens zwei öffentlichen Apotheken sind deren Inhaberinn
 gewährleisten.
 3
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion ist über die Organisation des ambulanten Notfalldienstes zu orientieren. Sie regelt die Organisation des ambulanten Notfalldienstes, wenn diese nicht anderweitig sichergestellt ist, und entscheidet bei Streitigkeiten aus der Notfalldienstpflicht.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion ist
+über die Organisation des ambulanten Notfalldienstes zu orientieren. Sie regelt
+die Organisation des ambulanten Notfalldienstes, wenn diese nicht anderweitig
+sichergestellt ist, und entscheidet bei Streitigkeiten aus der Notfalldienstpflicht. *
 Art. 30b * 2 Ausnahmen
 1
 Die Organisatoren des Notfalldienstes können bei Vorliegen eines wichtigen
 Grundes eine Person auf Gesuch hin von der Notfalldienstpflicht befreien oder
 sie von dieser Pflicht ausschliessen.
+2
 
+Von der Notfalldienstpflicht befreite oder ausgeschlossene Fachpersonen
+können wieder in Pflicht genommen werden, wenn der Befreiungs- oder Ausschlussgrund weggefallen oder wenn es zur Sicherstellung der Versorgung notwendig ist.
 1)
 2)
 
@@ -616,10 +617,6 @@ BSG 271.1
 
 811.01
 
-2
-
-Von der Notfalldienstpflicht befreite oder ausgeschlossene Fachpersonen
-können wieder in Pflicht genommen werden, wenn der Befreiungs- oder Ausschlussgrund weggefallen oder wenn es zur Sicherstellung der Versorgung notwendig ist.
 3
 
 Fachpersonen, die keinen Notfalldienst leisten, haben eine Ersatzabgabe an
@@ -643,8 +640,7 @@ Der Regierungsrat regelt die Anwendung von Arzneimitteln durch Fachpersonen.
 Art. 32 *
 2 Privatapotheken
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion ermächtigt zur
-Führung einer Privatapotheke
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion ermächtigt zur Führung einer Privatapotheke *
 a
 
 Ärztinnen und Ärzte in Ortschaften, in denen die Notfallversorgung mit
@@ -660,17 +656,17 @@ Für die Erteilung der Bewilligung gelten im Übrigen sinngemäss die Vorschrift
 Art. 33 *
 3 Heilmittelbestände
 1
-Die Fachpersonen haben ihre Heilmittelbestände nach den Regeln der Fachkunde zu halten. Die zuständige Stelle der Gesundheits- und Fürsorgedirektion
-überprüft die Einhaltung dieser Vorschriften durch periodische, stichprobenartige Inspektionen.
+Die Fachpersonen haben ihre Heilmittelbestände nach den Regeln der Fachkunde zu halten. Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion überprüft die Einhaltung dieser Vorschriften durch periodische,
+stichprobenartige Inspektionen. *
+Art. 34 *
+Forschung am Menschen
+1
+Medizinische Forschungsuntersuchungen am Menschen sind nur mit Bewilligung der kantonalen Ethikkommission zulässig.
 
 811.01
 
 14
 
-Art. 34 *
-Forschung am Menschen
-1
-Medizinische Forschungsuntersuchungen am Menschen sind nur mit Bewilligung der kantonalen Ethikkommission zulässig.
 2
 
 Urteilsfähige Personen dürfen nur in eine medizinische Forschungsuntersuchung einbezogen werden, wenn sie nach vorgängiger vollständiger und verständlicher Aufklärung schriftlich eingewilligt haben. Der Regierungsrat bestimmt in Übereinstimmung mit den gesamtschweizerisch anerkannten Regeln,
@@ -703,8 +699,7 @@ die berechtigten Personen nichts anderes verfügt haben.
 3
 
 Vorbehalten bleiben die Vorschriften des Strafverfahrens sowie besondere
-Anordnungen der zuständigen Stelle der Gesundheits- und Fürsorgedirektion
-zur Sicherung der Diagnose.
+Anordnungen der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion zur Sicherung der Diagnose. *
 Art. 35a * Organ- und Gewebeentnahme *
 1
 Die Entnahme von Organen und Gewebe zu Transplantationszwecken richtet
@@ -712,16 +707,16 @@ sich nach der Transplantationsgesetzgebung des Bundes. *
 2
 
 Die Entnahme von Gewebe bei Verstorbenen zu Forschungszwecken ist zulässig, wenn die verstorbene Person oder an ihrer Stelle die nächsten Angehörigen oder eine ihr nahe stehende Person nichts anderes verfügt haben. *
-
-15
-
-811.01
-
 3
 
 Die Entnahme von Organen und Gewebe bei Verstorbenen zu anderen
 Zwecken ist nur zulässig, wenn die verstorbene Person oder an ihrer Stelle die
 nächsten Angehörigen oder eine ihr nahe stehende Person ausdrücklich eingewilligt haben. *
+
+15
+
+811.01
+
 4
 
 Die Bevölkerung ist auf angemessene Weise über die Rechte und Pflichten
@@ -743,7 +738,7 @@ Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen
 über die Rechte und Pflichten der Fachpersonen. Er kann den Erlass und den
 Vollzug von Ausführungsbestimmungen betreffend die Berufsausübung und die
 Fort- und Weiterbildung an interkantonale Institutionen, an Private oder an die
-Gesundheits- und Fürsorgedirektion delegieren.
+Gesundheits-, Sozial- und Integrationsdirektion delegieren. *
 
 2.3 … *
 3 Rechte und Pflichten der Patientinnen und Patienten *
@@ -755,23 +750,23 @@ Die Fachperson hat die Patientin oder den Patienten im Rahmen ihrer Zuständigke
 2
 
 a
-b
-c
 
 Die Aufklärung hat sich insbesondere zu erstrecken auf
+
 den Gesundheitszustand der Patientin oder des Patienten und im Rahmen der Zuständigkeit der Fachperson auf die entsprechende Diagnose,
+b
 den Gegenstand, die Modalitäten, den Zweck, die Risiken, die Vor- und
 Nachteile und die Kosten der beabsichtigten vorbeugenden, diagnostischen oder therapeutischen Massnahmen und
+c
 die Behandlungsalternativen.
+3
+Die Aufklärung hat mit der gebotenen Schonung zu erfolgen, wenn vorauszusehen ist, dass sie die Patientin oder den Patienten übermässig belastet oder
+den Krankheitsverlauf ungünstig beeinflusst. Sie kann ausnahmsweise unterbleiben, wenn sofortiges Handeln notwendig ist. Die Patientinnen und Patienten sind in diesem Fall aufzuklären, sobald es ihr Zustand erlaubt.
 
 811.01
 
 16
 
-3
-
-Die Aufklärung hat mit der gebotenen Schonung zu erfolgen, wenn vorauszusehen ist, dass sie die Patientin oder den Patienten übermässig belastet oder
-den Krankheitsverlauf ungünstig beeinflusst. Sie kann ausnahmsweise unterbleiben, wenn sofortiges Handeln notwendig ist. Die Patientinnen und Patienten sind in diesem Fall aufzuklären, sobald es ihr Zustand erlaubt.
 Art. 39a * Einsicht, Herausgabe
 1
 Die Fachperson hat den Patientinnen und Patienten auf Verlangen Einsicht in
@@ -804,11 +799,7 @@ In Notfällen wird die Zustimmung vermutet, wenn die Massnahme dringlich
 und unerlässlich ist, um eine unmittelbare und schwere Gefährdung des
 Lebens oder der Gesundheit der Patientin oder des Patienten abzuwenden,
 und wenn keine entgegenstehende Meinungsäusserung bekannt ist. Die Aufklärung ist nachzuholen, sobald die Umstände es erlauben.
-Art. 40a *
-
-…
-
-Art. 40b *
+Art. 40a–40b *
 
 …
 
@@ -818,31 +809,7 @@ Der Regierungsrat erlässt durch Verordnung ausführende Bestimmungen
 über die Rechte und Pflichten der Patientinnen und Patienten.
 
 3.2 … *
-Art. 41 *
-
-…
-
-17
-
-811.01
-
-Art. 41a *
-
-…
-
-Art. 41b *
-
-…
-
-Art. 41c *
-
-…
-
-Art. 41d *
-
-…
-
-Art. 41e *
+Art. 41–41e *
 
 …
 
@@ -851,13 +818,13 @@ Art. 42
 Kosten für Gesundheitspolizei und Verwaltung
 1
 Der Staat und die Gemeinden tragen die ihnen aus dem Vollzug dieses Gesetzes entstehenden Kosten für die Gesundheitspolizei und die Verwaltung.
-Art. 43 *
+Art. 43–43a *
 
 …
 
-Art. 43a *
+17
 
-…
+811.01
 
 Art. 44
 Vorbehalt
@@ -868,30 +835,9 @@ Gebühren
 1
 Die Erhebung von Gebühren richtet sich nach den Vorschriften des Gesetzes
 über den Finanzhaushalt des Staates Bern1).
-Art. 45a *
+Art. 45a–45d *
 
 …
-
-Art. 45b *
-
-…
-
-Art. 45c *
-
-…
-
-Art. 45d *
-
-…
-
-1)
-
-Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
-620.0
-
-811.01
-
-18
 
 5 Rechtspflege, Strafbestimmungen und Einführung des
 Gesetzes *
@@ -900,7 +846,7 @@ Art. 46 *
 Rechtspflege
 1
 Für Rechtsmittel gegen Verfügungen und für Klagen gegenüber Staat und
-Gemeinden gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege1) und des Gemeindegesetzes2).
+Gemeinden gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege2) und des Gemeindegesetzes3).
 Art. 47 *
 
 Strafbestimmungen
@@ -913,6 +859,11 @@ b
 c
 d
 
+1)
+
+2)
+3)
+
 wer eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder einen
 bewilligungspflichtigen Betrieb ohne Bewilligung oder auf Grund einer
 durch unwahre Angaben erwirkten Bewilligung ausübt beziehungsweise
@@ -922,22 +873,20 @@ wer sich als Vertreterin oder Vertreter eines bewilligungspflichtigen Berufs
 ausgibt, ohne über den entsprechenden Titel zu verfügen;
 wer eine Tätigkeit des Gesundheitswesens unter Missachtung eines Verbots oder von Auflagen nach Artikel 19a ausübt.
 
+Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
+620.0
+BSG 155.21
+BSG 170.11
+
+811.01
+
+18
+
 Art. 48 *
 2 Andere Widerhandlungen
 1
 Wer anderen Vorschriften dieses Gesetzes oder der auf ihm beruhenden Erlasse zuwiderhandelt, wird mit Busse bestraft. In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann auf Busse bis zu 50'000 Franken erkannt
 werden.
-
-1)
-2)
-
-BSG 155.21
-BSG 170.11
-
-19
-
-811.01
-
 Art. 49
 3 Widerhandlungen in Geschäftsbetrieben durch Beauftragte
 1
@@ -957,26 +906,26 @@ leitenden Personen oder Liquidatoren angewendet.
 Art. 49a * 4 Information
 1
 Die Gerichte teilen rechtskräftige Urteile betreffend Pflichtverletzungen von
-Fachpersonen der zuständigen Stelle der Gesundheits- und Fürsorgedirektion
-mit.
+Fachpersonen der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion mit. *
 Art. 50
 Einziehung; Verfall unrechtmässig erworbener Vermögensvorteile
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion ist zur
-administrativen Einziehung von Einrichtungen und Gegenständen befugt, die
-einer verbotenen Tätigkeit dienen oder gedient haben. *
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion ist
+zur administrativen Einziehung von Einrichtungen und Gegenständen befugt,
+die einer verbotenen Tätigkeit dienen oder gedient haben. *
 2
 
 Vermögensvorteile, die aufgrund einer Verletzung dieses Gesetzes oder der
 gestützt darauf erlassenen Ausführungsbestimmungen und Verfügungen erlangt wurden, verfallen ohne Rücksicht auf die Strafbarkeit der Verletzung zugunsten des Staates Bern.
+
+19
+
+811.01
+
 3
 
 Besitzt jemand Vermögenswerte, durch die er einen unrechtmässigen Vorteil
 erlangt hat, nicht mehr, so steht dem Staate ihm gegenüber eine Ersatzforderung in der Höhe des unrechtmässigen Vorteils zu.
-
-811.01
-
-20
 
 5.2 Einführungs- und Übergangsbestimmungen
 Art. 51
@@ -1015,9 +964,9 @@ Art. 55 *
 
 …
 
-21
-
 811.01
+
+20
 
 T1 Übergangsbestimmungen der Änderung vom 16.03.1993 *
 Art. T1-1 *
@@ -1056,9 +1005,9 @@ RRB Nr. 4718 vom 19. Dezember 1984:
 Betriebsbewilligung (Art. 17 und Art. 38 Bst. h) und Psychotherapeuten (Art. 38
 Bst. k) treten mit dem Erlass der entsprechenden Verordnung in Kraft.
 
-811.01
+21
 
-22
+811.01
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1281,7 +1230,7 @@ BAG-Fundstelle
 01-83
 01-83
 
-23
+811.01
 Beschluss
 06.02.2001
 06.02.2001
@@ -1329,7 +1278,7 @@ Beschluss
 19.01.2010
 19.01.2010
 
-811.01
+22
 Inkrafttreten
 01.01.2002
 01.01.2002
@@ -1518,7 +1467,7 @@ BAG-Fundstelle
 10-86
 10-86
 
-811.01
+23
 Beschluss
 19.01.2010
 19.01.2010
@@ -1554,8 +1503,19 @@ Beschluss
 09.09.2015
 23.01.2018
 23.01.2018
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
-24
+811.01
 Inkrafttreten
 01.01.2011
 01.01.2011
@@ -1591,6 +1551,17 @@ Inkrafttreten
 01.01.2017
 01.12.2018
 01.12.2018
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Element
 Art. 15b Abs. 1, f
@@ -1627,6 +1598,17 @@ Art. 18
 Art. 4 Abs. 2
 Art. 28 Abs. 3
 Art. 28 Abs. 3a
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 3
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 3
+Art. 15 Abs. 1
+Art. 16 Abs. 1
+Art. 17 Abs. 1
+Art. 17a Abs. 1
+Art. 17b
 
 Änderung
 aufgehoben
@@ -1663,6 +1645,17 @@ Titel geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 
 BAG-Fundstelle
 10-86
@@ -1699,6 +1692,119 @@ BAG-Fundstelle
 16-079
 18-074
 18-074
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+
+811.01
+Beschluss
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+
+24
+Inkrafttreten
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
+Element
+Art. 17b Abs. 1
+Art. 17c Abs. 1
+Art. 19a Abs. 1
+Art. 19a Abs. 2
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 25 Abs. 2
+Art. 25 Abs. 3
+Art. 26 Abs. 5
+Art. 27 Abs. 2
+Art. 30a Abs. 3
+Art. 32 Abs. 1
+Art. 33 Abs. 1
+Art. 35 Abs. 3
+Art. 38 Abs. 1
+Art. 49a Abs. 1
+Art. 50 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 
 25
 
@@ -1719,15 +1825,22 @@ Art. 5 Abs. 2, d
 Art. 5 Abs. 2, e
 Art. 5 Abs. 2, f
 Art. 8
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 3
 Art. 8 Abs. 3
 Art. 8 Abs. 4
 Art. 9 Abs. 1
+Art. 9 Abs. 1
 Art. 10 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 3
 Art. 10 Abs. 3
 Art. 11
 Titel 2
 Art. 14
 Art. 15
+Art. 15 Abs. 1
 Art. 15 Abs. 3
 Art. 15a
 Art. 15b
@@ -1740,14 +1853,7 @@ Art. 15b Abs. 2
 Art. 15b Abs. 3
 Art. 16
 Art. 16 Abs. 1
-Art. 16a
-Art. 16b
-Art. 17
-Art. 17a
-Art. 17b
-Art. 17c
-Art. 18
-Art. 18
+Art. 16 Abs. 1
 
 Beschluss
 02.12.1984
@@ -1763,15 +1869,22 @@ Beschluss
 19.01.2010
 19.01.2010
 10.03.1993
+16.12.2020
+16.12.2020
 29.10.1997
+16.12.2020
 29.10.1997
 10.03.1993
+16.12.2020
 10.03.1993
+16.12.2020
 10.03.1993
+16.12.2020
 28.03.2006
 06.02.2001
 06.02.2001
 06.02.2001
+16.12.2020
 19.01.2010
 06.02.2001
 06.02.2001
@@ -1784,14 +1897,7 @@ Beschluss
 19.01.2010
 06.02.2001
 19.01.2010
-06.02.2001
-06.02.2001
-19.01.2010
-19.01.2010
-19.01.2010
-13.06.2013
-19.01.2010
-13.06.2013
+16.12.2020
 
 Inkrafttreten
 01.01.1985
@@ -1807,15 +1913,22 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.1993
+01.03.2021
+01.03.2021
 01.01.1998
+01.03.2021
 01.01.1998
 01.01.1993
+01.03.2021
 01.01.1993
+01.03.2021
 01.01.1993
+01.03.2021
 01.01.2010
 01.01.2002
 01.01.2002
 01.01.2002
+01.03.2021
 01.01.2011
 01.01.2002
 01.01.2002
@@ -1828,14 +1941,7 @@ Inkrafttreten
 01.01.2011
 01.01.2002
 01.01.2011
-01.01.2002
-01.01.2002
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2014
-01.01.2011
-01.01.2014
+01.03.2021
 
 Änderung
 Erstfassung
@@ -1851,35 +1957,35 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
 Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 1984 d 191 | f 197
@@ -1895,15 +2001,22 @@ BAG-Fundstelle
 10-86
 10-86
 1993 d 221 | f 224
+21-001
+21-001
 97-95
+21-001
 97-95
 1993 d 221 | f 224
+21-001
 1993 d 221 | f 224
+21-001
 1993 d 221 | f 224
+21-001
 08-134, 09-90
 01-83
 01-83
 01-83
+21-001
 10-86
 01-83
 01-83
@@ -1916,20 +2029,31 @@ BAG-Fundstelle
 10-86
 01-83
 10-86
-01-83
-01-83
-10-86
-10-86
-10-86
-13-89
-10-86
-13-89
+21-001
 
 811.01
 Element
+Art. 16a
+Art. 16b
+Art. 17
+Art. 17 Abs. 1
+Art. 17a
+Art. 17a Abs. 1
+Art. 17b
+Art. 17b
+Art. 17b Abs. 1
+Art. 17c
+Art. 17c Abs. 1
+Art. 18
+Art. 18
 Art. 19
 Art. 19a
+Art. 19a Abs. 1
+Art. 19a Abs. 2
 Art. 20
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 20 Abs. 3
 Art. 20 Abs. 3
 Art. 21
 Titel 2.2
@@ -1939,8 +2063,12 @@ Art. 22
 Art. 23
 Art. 24
 Art. 25
+Art. 25 Abs. 2
+Art. 25 Abs. 3
 Art. 26
+Art. 26 Abs. 5
 Art. 27
+Art. 27 Abs. 2
 Art. 28
 Art. 28 Abs. 3
 Art. 28 Abs. 3
@@ -1949,14 +2077,210 @@ Art. 28 Abs. 4
 Art. 29
 Art. 30
 Art. 30a
+Art. 30a Abs. 3
+
+26
+Beschluss
+06.02.2001
+06.02.2001
+19.01.2010
+16.12.2020
+19.01.2010
+16.12.2020
+19.01.2010
+16.12.2020
+16.12.2020
+13.06.2013
+16.12.2020
+19.01.2010
+13.06.2013
+06.02.2001
+06.02.2001
+16.12.2020
+16.12.2020
+06.02.2001
+16.12.2020
+16.12.2020
+19.01.2010
+16.12.2020
+06.02.2001
+06.02.2001
+25.06.1996
+09.09.1997
+19.01.2010
+19.01.2010
+19.01.2010
+06.02.2001
+16.12.2020
+16.12.2020
+06.02.2001
+16.12.2020
+06.02.2001
+16.12.2020
+06.02.2001
+01.02.2012
+23.01.2018
+23.01.2018
+11.06.2009
+19.01.2010
+19.01.2010
+06.02.2001
+16.12.2020
+
+Inkrafttreten
+01.01.2002
+01.01.2002
+01.01.2011
+01.03.2021
+01.01.2011
+01.03.2021
+01.01.2011
+01.03.2021
+01.03.2021
+01.01.2014
+01.03.2021
+01.01.2011
+01.01.2014
+01.01.2002
+01.01.2002
+01.03.2021
+01.03.2021
+01.01.2002
+01.03.2021
+01.03.2021
+01.01.2011
+01.03.2021
+01.01.2002
+01.01.2002
+01.02.1997
+01.07.1998
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2002
+01.03.2021
+01.03.2021
+01.01.2002
+01.03.2021
+01.01.2002
+01.03.2021
+01.01.2002
+01.01.2013
+01.12.2018
+01.12.2018
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2002
+01.03.2021
+
+Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+
+BAG-Fundstelle
+01-83
+01-83
+10-86
+21-001
+10-86
+21-001
+10-86
+21-001
+21-001
+13-89
+21-001
+10-86
+13-89
+01-83
+01-83
+21-001
+21-001
+01-83
+21-001
+21-001
+10-86
+21-001
+01-83
+01-83
+97-3
+98-12
+10-86
+10-86
+10-86
+01-83
+21-001
+21-001
+01-83
+21-001
+01-83
+21-001
+01-83
+12-47
+18-074
+18-074
+09-148, 10-44
+10-86
+10-86
+01-83
+21-001
+
+27
+Element
 Art. 30b
 Art. 30b Abs. 3
 Art. 31
 Art. 32
+Art. 32 Abs. 1
 Art. 33
+Art. 33 Abs. 1
 Art. 34
 Art. 34 Abs. 2
 Art. 35
+Art. 35 Abs. 3
 Art. 35a
 Art. 35a
 Art. 35a Abs. 1
@@ -1966,204 +2290,13 @@ Art. 35b
 Art. 36
 Art. 37 Abs. 1
 Art. 38
+Art. 38 Abs. 1
 Titel 2.3
 Titel 3
 Titel 3.1
 Art. 39
 Art. 39a
 Art. 39a Abs. 2
-
-26
-Beschluss
-06.02.2001
-06.02.2001
-06.02.2001
-19.01.2010
-06.02.2001
-06.02.2001
-25.06.1996
-09.09.1997
-19.01.2010
-19.01.2010
-19.01.2010
-06.02.2001
-06.02.2001
-06.02.2001
-06.02.2001
-01.02.2012
-23.01.2018
-23.01.2018
-11.06.2009
-19.01.2010
-19.01.2010
-06.02.2001
-06.02.2001
-19.01.2010
-19.01.2010
-06.02.2001
-06.02.2001
-06.02.2001
-01.02.2012
-06.02.2001
-06.02.2001
-28.11.2006
-28.11.2006
-28.11.2006
-28.11.2006
-28.11.2006
-19.01.2010
-28.11.2006
-06.02.2001
-06.02.2001
-06.02.2001
-06.02.2001
-06.02.2001
-06.02.2001
-31.03.2008
-
-Inkrafttreten
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2011
-01.01.2002
-01.01.2002
-01.02.1997
-01.07.1998
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2013
-01.12.2018
-01.12.2018
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2002
-01.01.2002
-01.01.2011
-01.01.2011
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2013
-01.01.2002
-01.01.2002
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.01.2011
-01.07.2007
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.12.2008
-
-Änderung
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-
-BAG-Fundstelle
-01-83
-01-83
-01-83
-10-86
-01-83
-01-83
-97-3
-98-12
-10-86
-10-86
-10-86
-01-83
-01-83
-01-83
-01-83
-12-47
-18-074
-18-074
-09-148, 10-44
-10-86
-10-86
-01-83
-01-83
-10-86
-10-86
-01-83
-01-83
-01-83
-12-47
-01-83
-01-83
-07-51
-07-51
-07-51
-07-51
-07-51
-10-86
-07-51
-01-83
-01-83
-01-83
-01-83
-01-83
-01-83
-08-102
-
-27
-Element
 Art. 40
 Art. 40a
 Art. 40b
@@ -2182,6 +2315,198 @@ Art. 45a
 Art. 45a
 Art. 45b
 Art. 45b
+
+811.01
+Beschluss
+06.02.2001
+19.01.2010
+19.01.2010
+06.02.2001
+16.12.2020
+06.02.2001
+16.12.2020
+06.02.2001
+01.02.2012
+06.02.2001
+16.12.2020
+06.02.2001
+28.11.2006
+28.11.2006
+28.11.2006
+28.11.2006
+28.11.2006
+19.01.2010
+28.11.2006
+06.02.2001
+16.12.2020
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+06.02.2001
+31.03.2008
+06.02.2001
+01.02.2012
+01.02.2012
+06.02.2001
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+06.02.2001
+27.11.2000
+27.11.2000
+29.11.2000
+05.06.2005
+29.11.2000
+05.06.2005
+
+Inkrafttreten
+01.01.2002
+01.01.2011
+01.01.2011
+01.01.2002
+01.03.2021
+01.01.2002
+01.03.2021
+01.01.2002
+01.01.2013
+01.01.2002
+01.03.2021
+01.01.2002
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.01.2011
+01.07.2007
+01.01.2002
+01.03.2021
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2002
+01.12.2008
+01.01.2002
+01.01.2013
+01.01.2013
+01.01.2002
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2002
+01.01.2002
+01.01.2002
+01.08.2001
+01.01.2006
+01.08.2001
+01.01.2006
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+
+BAG-Fundstelle
+01-83
+10-86
+10-86
+01-83
+21-001
+01-83
+21-001
+01-83
+12-47
+01-83
+21-001
+01-83
+07-51
+07-51
+07-51
+07-51
+07-51
+10-86
+07-51
+01-83
+21-001
+01-83
+01-83
+01-83
+01-83
+01-83
+08-102
+01-83
+12-47
+12-47
+01-83
+12-47
+12-47
+12-47
+12-47
+12-47
+12-47
+12-47
+01-83
+01-48
+01-48
+01-43
+05-106
+01-43
+05-106
+
+811.01
+Element
 Art. 45c
 Art. 45c
 Art. 45d
@@ -2192,6 +2517,8 @@ Art. 47
 Art. 47 Abs. 1
 Art. 48
 Art. 49a
+Art. 49a Abs. 1
+Art. 50 Abs. 1
 Art. 50 Abs. 1
 Art. 55
 Titel T1
@@ -2199,26 +2526,8 @@ Art. T1-1
 Titel T2
 Art. T2-1
 
-811.01
+28
 Beschluss
-06.02.2001
-01.02.2012
-01.02.2012
-06.02.2001
-01.02.2012
-01.02.2012
-01.02.2012
-01.02.2012
-01.02.2012
-01.02.2012
-01.02.2012
-06.02.2001
-27.11.2000
-27.11.2000
-29.11.2000
-05.06.2005
-29.11.2000
-05.06.2005
 29.11.2000
 05.06.2005
 29.11.2000
@@ -2229,7 +2538,9 @@ Beschluss
 14.12.2004
 14.12.2004
 06.02.2001
+16.12.2020
 29.10.1997
+16.12.2020
 16.03.1993
 16.03.1993
 16.03.1993
@@ -2237,24 +2548,6 @@ Beschluss
 06.02.2001
 
 Inkrafttreten
-01.01.2002
-01.01.2013
-01.01.2013
-01.01.2002
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2002
-01.01.2002
-01.01.2002
-01.08.2001
-01.01.2006
-01.08.2001
-01.01.2006
 01.08.2001
 01.01.2006
 01.08.2001
@@ -2265,7 +2558,9 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2002
+01.03.2021
 01.01.1998
+01.03.2021
 01.01.1994
 01.01.1994
 01.01.1994
@@ -2275,24 +2570,6 @@ Inkrafttreten
 Änderung
 geändert
 aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
 geändert
 aufgehoben
 geändert
@@ -2301,6 +2578,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 aufgehoben
 eingefügt
@@ -2309,24 +2588,6 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
-01-83
-12-47
-12-47
-01-83
-12-47
-12-47
-12-47
-12-47
-12-47
-12-47
-12-47
-01-83
-01-48
-01-48
-01-43
-05-106
-01-43
-05-106
 01-43
 05-106
 01-43
@@ -2337,7 +2598,9 @@ BAG-Fundstelle
 06-129
 06-129
 01-83
+21-001
 97-95
+21-001
 1993 d 233 | f 245
 1993 d 233 | f 245
 1993 d 233 | f 245
