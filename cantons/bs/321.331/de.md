@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-23"
-source: "https://www.lexfind.ch/tolv/199335/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200165/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Covid-19 zusätzliche Massnahmen: Verordnung
 Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur
 Bekämpfung der Covid-19-Epidemie
 (Covid-19-Verordnung zusätzliche Massnahmen)
-Vom 3. November 2020 (Stand 23. Januar 2021)
+Vom 3. November 2020 (Stand 1. März 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten
 des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1), Art. 2 und 8 der Verordnung über
@@ -98,26 +98,25 @@ Aufgehoben am 15. Dezember 2020, in Kraft seit 21. Dezember 2020 (KB 19.12.2020)
 
 Covid-19 zusätzliche Massnahmen: Verordnung
 
-§ 3a 14)
+§ 3a
 
 321.331
 
-Schliessung von Einrichtungen im Sportbereich
+Einrichtungen im Sportbereich 14)
 
-Turnhallen, Hallenbäder, Tanzstudios, Fitness- und Wellnesszentren, Eissportanlagen und Innenräume von sonstigen Sportanlagen und Sportstadien, jeweils einschliesslich der Garderoben, sind geschlossen.
-2
-Zulässig ist die Nutzung von Turnhallen und Hallenbädern einschliesslich der Garderoben für Schülerinnen und Schüler der Primarstufe für den obligatorischen und freiwilligen Schulsport sowie die
-Nutzung von Turnhallen ohne Garderoben für Schülerinnen und Schüler der Sekundarstufe für alternativen Unterricht.
+… 15)
+Die Nutzung von Turnhallen ist für Schülerinnen und Schüler der Sekundarstufe im Rahmen des
+Schulsports nur für alternativen Unterricht zulässig. 16)
 2bis
-Zulässig ist die Nutzung von Turnhallen, Hallenbädern, Tanzstudios, Eissportanlagen und Innenräumen von sonstigen Sportanlagen einschliesslich der Garderoben für ausserschulische Sportaktivitäten
-von Kindern und Jugendlichen vor ihrem 16. Geburtstag in festen Gruppen bis zu 15 Personen. 15)
+… 17)
 3
-Abs. 1 gilt nicht für Trainingsaktivitäten und Wettkämpfe beziehungsweise Wettkampfspiele gemäss
-Art. 6e Abs. 1 lit. c und d Covid-19-Verordnung besondere Lage sowie für Prüfungen zur Erlangung
-eines Studien- oder Lehrabschlusses bei Bildungsgängen im Bereich Sport, Tanz, Bewegung und Gesundheit. 16)
+Die Nutzung von Turnhallen und Hallenbädern sowie Innenräumen von sonstigen Sportanlagen und
+Sportstadien ist für Prüfungen zur Erlangung eines Studien- oder Lehrabschlusses bei Bildungsgängen
+im Bereich Sport, Tanz, Bewegung und Gesundheit zulässig. 18)
 1
+2
 
-§ 3b 17)
+§ 3b 19)
 1
 
 Schliessung von weiteren Einrichtungen und Betrieben
@@ -125,13 +124,14 @@ Schliessung von weiteren Einrichtungen und Betrieben
 Folgende öffentlich zugängliche Einrichtungen und Betriebe sind für das Publikum geschlossen:
 a)
 Spielsalons und Casinos;
+20)
 b)
-Innenräume von Freizeit- und Unterhaltungseinrichtungen (namentlich Jugendtreffpunkte
-oder Bowling- und Billiardcenter);
-c) 18)
+Innenräume von Freizeit- und Unterhaltungseinrichtungen (namentlich Bowling- und Billiardcenter) mit Ausnahme von Jugendtreffpunkten;
+21)
+c)
 Bordell- und Erotikbetriebe, Cabarets und ähnliche Lokale. Prostitution ist verboten.
 
-§ 3c 19)
+§ 3c 22)
 
 Veranstaltungen
 
@@ -142,23 +142,28 @@ Maskenpflicht in Bildungseinrichtungen
 Auf Arealen und in Innenräumen von Bildungseinrichtungen sowie von Einrichtungen der Tagesstrukturen gilt für alle Personen eine Maskentragpflicht.
 2
 Davon ausgenommen sind:
-a) 20)
-Schülerinnen und Schüler der Primarstufe;
-b)
-Personen, die aus besonderen Gründen, insbesondere aus medizinischen, keine Gesichtsmaske tragen können.
+a) 23)
+Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser sie besuchen eine Mehrjahrgangsklasse mit Schülerinnen und Schülern der 5. bzw. 6. Primarschulklasse;
+b) 24)
+Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere aus
+medizinischen, keine Gesichtsmaske tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind.
 1
+
+3
+
+Weitere Ausnahmen können im kantonalen Schutzkonzept für die Volksschulen geregelt werden. 25)
 
 § 5
 
 Strafbestimmung
 
 Wer als Betreiberin bzw. Betreiber oder Organisatorin bzw. Organisator die §§ 2 - 3b verletzt, wird
-gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft. 21)
+gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft. 26)
 1
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 4. November 2020 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
-der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. Oktober 2020 aufgehoben. § 3 gilt befristet bis zum 31. Dezember 2020. § 4 gilt befristet bis zum 17. Januar 2021 22).
+der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. Oktober 2020 aufgehoben. § 3 gilt befristet bis zum 31. Dezember 2020. § 4 gilt befristet bis zum 17. Januar 2021 27).
 14)
 15)
 16)
@@ -168,15 +173,25 @@ der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. Okto
 20)
 21)
 22)
+23)
+24)
+25)
+26)
+27)
 
+Fassung vom 24. Februar 2021, in Kraft seit 1. März 2021 (KB 27.02.2021)
+Aufgehoben am 24. Februar 2021, in Kraft seit 1. März 2021 (KB 27.02.2021)
+Fassung vom 24. Februar 2021, in Kraft seit 1. März 2021 (KB 27.02.2021)
+Aufgehoben am 24. Februar 2021, in Kraft seit 1. März 2021 (KB 27.02.2021)
+Fassung vom 24. Februar 2021, in Kraft seit 1. März 2021 (KB 27.02.2021)
 Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 (KB 21.11.2020)
-Eingefügt am 19. Januar 2021, in Kraft seit 23. Januar 2021 (KB 20.01.2021)
-Fassung vom 8. Dezember 2020, in Kraft seit 14. Dezember 2020 (KB 12.12.2020)
-Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 (KB 21.11.2020)
+Fassung vom 24. Februar 2021, in Kraft seit 1. März 2021 (KB 27.02.2021)
 Fassung vom 15. Dezember 2020, in Kraft seit 21. Dezember 2020 (KB 19.12.2020)
 Aufgehoben am 15. Dezember 2020, in Kraft seit 21. Dezember 2020 (KB 19.12.2020)
-Fassung vom 30. Dezember 2020, in Kraft seit 4. Januar 2021 (KB 02.01.2021)
+Fassung vom 24. Februar 2021, in Kraft seit 1. März 2021 (KB 27.02.2021)
+Fassung vom 24. Februar 2021, in Kraft seit 1. März 2021 (KB 27.02.2021)
+Eingefügt am 24. Februar 2021, in Kraft seit 1. März 2021 (KB 27.02.2021)
 Fassung vom 19. Januar 2021, in Kraft seit 23. Januar 2021 (KB 20.01.2021)
-Die Befristung für die §§ 3 - 4 wird neu bis 28. Februar 2021 festgelegt (RRB vom 19.01.2021, KB 20.01.2021)
+Die Befristung für die §§ 3 - 4 wird neu bis 31. März 2021 festgelegt (RRB vom 24.02.2021, KB 27.02.2021)
 
 2
