@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.417"
 title: "Reglement betreffend Erweiterungsstudien an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/131580/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23416"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Gleichwertigkeit von Vorbildungsausweisen erfüllt werden.
 § 3. Die Gebühren richten sich nach der Weisung zu den Gebüh- Gebühren
 ren der Pädagogischen Hochschule Zürich4.
 
-1. 7. 17 - 97
+1. 4. 21 - 112
 
 1
 
@@ -55,11 +55,11 @@ Erweiterungsstudium für ein
 zusätzliches
 Fach
 
-§ 4. 1 Zum Erweiterungsstudium für ein zusätzliches Fach zugelassen werden Bewerberinnen und Bewerber, die
-a. über ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom der betreffenden Stufe mit Hochschul- oder gleichwertigem Abschluss verfügen
-oder
-b. an der Pädagogischen Hochschule Zürich (PHZH) das Studium für
-Quereinsteigende mit einem kantonalen Lehrdiplom der betreffenden Stufe abgeschlossen oder ein kantonales Stufendiplom Sekundarstufe I erworben haben.
+§ 4.5 1 Zum Erweiterungsstudium für ein zusätzliches Fach zugelassen werden Bewerberinnen und Bewerber, die
+a. über ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom der betreffenden
+Stufe verfügen oder
+b. an der Pädagogischen Hochschule Zürich (PHZH) ein kantonales
+Stufendiplom Sekundarstufe I erworben haben.
 2 Ausnahmsweise können Studierende der PHZH, welche die Zulassungsvoraussetzungen noch nicht erfüllen, unter Vorbehalt des Erwerbs
 des Stufendiploms zum Erweiterungsstudium zugelassen werden. Die
 Prorektoratsleitung Ausbildung regelt die Einzelheiten.
@@ -67,10 +67,15 @@ Prorektoratsleitung Ausbildung regelt die Einzelheiten.
 Erweiterungsstudium für eine
 zusätzliche Stufe
 
-§ 5. 1 Zum Erweiterungsstudium Kindergartenstufe werden Bewerberinnen und Bewerber zugelassen, die über ein von der EDK anerkanntes Lehrdiplom für die Primarstufe mit Hochschul- oder gleichwertigem Abschluss verfügen.
-2 Zum Erweiterungsstudium Primarstufe werden Bewerberinnen
-und Bewerber zugelassen, die über ein von der EDK anerkanntes
-Lehrdiplom für die Kindergartenstufe oder die Kindergarten-Unterstufe mit Hochschul- oder gleichwertigem Abschluss verfügen.
+§ 5.5 1 Zum Erweiterungsstudium Primarstufe (Schuljahre 1 und 2)
+wird zugelassen, wer über ein von der EDK anerkanntes Lehrdiplom
+für die Primarstufe (Schuljahre 3 bis 8) verfügt.
+2 Zum Erweiterungsstudium Unterstufe (Schuljahre 3 bis 5) wird
+zugelassen, wer über ein von der EDK anerkanntes Lehrdiplom für die
+Kindergartenstufe verfügt.
+3 Zum Erweiterungsstudium Primarstufe (Schuljahre 1 bis 8) wird
+zugelassen, wer über ein von der EDK anerkanntes Lehrdiplom für die
+Kindergartenstufe oder die Kindergarten-Unterstufe verfügt.
 
 C. Studienangebote und Studienstruktur
 Erweiterungsstudium für ein
@@ -86,17 +91,23 @@ des Wahlpflichtbereichs möglich.
 3 Facherweiterungen für die Sekundarstufe I sind für alle Fächer
 gemäss kantonalem Lehrplan der Volksschule möglich.
 
+Erweiterungsstudium für eine
+zusätzliche Stufe
+
+§ 7.5 Erweiterungsstudien führen zu folgenden Diplomen:
+a. für Lehrpersonen mit einem von der EDK anerkannten Lehrdiplom für die Primarstufe: Erweiterungsdiplom für die Primarstufe
+(Schuljahre 1 und 2),
+
 2
 
 Reglement betreffend Erweiterungsstudien an der PHZH
 
 414.417
 
-§ 7. Stufenerweiterungen führen zu folgenden Stufendiplomen: Erweiterungsfür eine
-a. Kindergartenstufe (für Lehrpersonen mit einem Lehrdiplom für studium
-zusätzliche Stufe
-die Primarstufe),
-b. Primarstufe (für Lehrpersonen mit einem Lehrdiplom für die Kindergartenstufe oder die Kindergarten-Unterstufe).
+b. für Lehrpersonen mit einem von der EDK anerkannten Lehrdiplom für die Kindergartenstufe: Erweiterungsdiplom für die Primarstufe (Schuljahre 3 bis 5),
+c. für Lehrpersonen mit einem von der EDK anerkannten Lehrdiplom für die Kindergartenstufe oder die Kindergarten-Unterstufe:
+Erweiterungsdiplom für die Primarstufe (Schuljahre 3 bis 8 bzw.
+6 bis 8).
 § 8. 1 Die Erweiterungsstudien können in unregelmässigen Zeit- Durchführung
 abständen angeboten werden. Der Entscheid liegt bei der Prorektoratsleitung Ausbildung.
 2 Sie kann eine Mindestteilnehmendenzahl festlegen.
@@ -110,31 +121,30 @@ fung entfällt.
 Eignungs2 Bei erheblichen Zweifeln an der beruflichen Eignung kann die beurteilung
 zuständige Abteilungsleitung eine erweiterte Eignungsbeurteilung
 einleiten. Eine negative Beurteilung führt zum Ausschluss auf dem Erweiterungsstudium.
-§ 12. 1 Nach erfolgreichem Abschluss des Erweiterungsstudiums Studienwird eine Diplomurkunde ausgestellt, die das ursprüngliche Lehrdip- abschluss
+§ 12.5 1 Nach erfolgreichem Abschluss des Erweiterungsstudiums Studienwird eine Diplomurkunde ausgestellt, die das ursprüngliche Lehrdip- abschluss
 lom ergänzt und die Lehrbefähigung für das Fach oder die zusätzliche
 Stufe bescheinigt.
 2 Die Diplomurkunde enthält:
 a. die Personalien der/des Diplomierten,
-b. den Vermerk «Erweiterungsdiplom, Lehrbefähigung für … (Fach
-bzw. Klassenstufe)»,
+b. den Vermerk «Erweiterungsdiplom, Lehrbefähigung für … [Fach
+oder Schuljahre x bis y der Primarstufe]»,
 c. den Vermerk: «Dieses Diplom ergänzt das von der Schweizerischen
-Konferenz der kantonalen Erziehungsdirektoren anerkannte Lehrdiplom für … (Stufe, evtl. Fächer) … vom (Datum des Lehrdiploms)»,
+Konferenz der kantonalen Erziehungsdirektoren anerkannte Lehrdiplom für … [Stufe, Schuljahre x bis y vom (Datum des Lehrdiploms)]»,
 d. die Unterschrift der Prorektorin oder des Prorektors Ausbildung
 und der zuständigen Abteilungsleitung.
 3 Bei Studierenden, die gemäss § 4 Abs. 1 lit. b zugelassen wurden,
-lautet der Vermerk gemäss Abs. 2 lit. c: «Dieses Diplom ergänzt das
-kantonale Lehrdiplom für die Sekundarstufe I» vom … (Datum des
-Lehrdiploms).
-4 Die absolvierten Ausbildungsmodule, die Diplomnote und die
-Kreditpunkte werden auf einem Beiblatt zur Diplomurkunde ausgewiesen.
+lautet der Vermerk gemäss Abs. 2 lit. c: «Dieses Diplom ergänzt das kantonale Lehrdiplom für die Sekundarstufe I vom … [Datum des Lehrdiploms]».
 
-1. 7. 17 - 97
+1. 4. 21 - 112
 
 3
 
 414.417
 
 Reglement betreffend Erweiterungsstudien an der PHZH
+
+4 Die absolvierten Ausbildungsmodule, die Diplomnote und die
+Kreditpunkte werden auf einem Beiblatt zur Diplomurkunde ausgewiesen.
 
 D. Schlussbestimmung
 Aufhebung bisherigen Rechts
@@ -150,6 +160,8 @@ OS 72, 376; Begründung siehe ABl 2017-04-21.
 Inkrafttreten: 1. August 2017.
 3 LS 414.10.
 4 LS 414.410.5.
+5 Fassung gemäss B vom 18. November 2020 (OS 76, 37; ABl 2020-11-27). In
+Kraft seit 1. März 2021.
 2
 
 4
