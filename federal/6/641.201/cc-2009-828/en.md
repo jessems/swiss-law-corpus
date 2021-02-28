@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Ordinance of 27 November 2009 on Value Added Tax (Value Added Tax Ordinance, VAT Ordinance)"
 short: "VAT Ordinance"
 lang: "en"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20210201/en/xml/fedlex-data-admin-ch-eli-cc-2009-828-20210201-en-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20210301/en/xml/fedlex-data-admin-ch-eli-cc-2009-828-20210301-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Value Added Tax
 
 (Value Added Tax Ordinance, VAT Ordinance)
 
-of 27 November 2009 (Status as of 1 February 2021)
+of 27 November 2009 (Status as of 1 March 2021)
 
 The Swiss Federal Council,
 
@@ -1571,7 +1571,7 @@ The tax exemption applies only to supplies of goods and supplies of services:
 
 ###### Art. 147 Retention obligation (Art. 107 para. 1 let. a VAT Act)
 
-The taxable person must retain in full the originals of the official forms used, together with the other receipts, in accordance with Article 70 paragraph 2 VAT Act. For electronically transmitted and stored official forms, Articles 122–125 apply by analogy.
+The taxable person must retain in full the originals of the official forms used, together with the other receipts, in accordance with Article 70 paragraph 2 VAT Act. For electronically transmitted and stored official forms, Article 122[^123] applies by analogy.
 
 ###### Art. 148 Input tax deduction (Art. 107 para. 1 let. a VAT Act)
 
@@ -1581,7 +1581,7 @@ The tax on supplies of goods, on imports of goods and on supplies of services th
 
 <sup>1</sup> If the conditions for a tax exemption under Articles 144 and 145 are not met or subsequently not fulfilled, in cases of tax exemption under Article 144 paragraph 1 letter a the institutional or the individual beneficiary is obliged to pay the taxable person an amount equivalent to the tax due. If this amount is not paid, it is due by the taxable person, to the extent this person is at fault. Institutional and individual beneficiaries are obliged to pay the tax subsequently on the acquisition of supplies of services from businesses with their place of business abroad.
 
-<sup>2</sup> The provisions of the Vienna Conventions dated 18 April 1961[^123] on Diplomatic Relations and dated 24 April 1963[^124] on Consular Relations and of the Headquarters Agreement are reserved.
+<sup>2</sup> The provisions of the Vienna Conventions dated 18 April 1961[^124] on Diplomatic Relations and dated 24 April 1963[^125] on Consular Relations and of the Headquarters Agreement are reserved.
 
 ###### Art. 150 Voluntary taxation of supplies exempt without credit (Art. 107 para. 1 let. a VAT Act)
 
@@ -1593,14 +1593,14 @@ The FTA can approve the voluntary taxation of the supplies referred to in Articl
 
 <sup>1</sup>
 
-The right to a refund of the taxes incurred under Article 28 paragraph 1 letter a and c VAT Act shall be granted to persons who import goods or have supplies made on the territory of the Swiss Confederation against a consideration provided they also:[^125]
+The right to a refund of the taxes incurred under Article 28 paragraph 1 letter a and c VAT Act shall be granted to persons who import goods or have supplies made on the territory of the Swiss Confederation against a consideration provided they also:[^126]
 
 - a. have their domicile, place of business or permanent establishment abroad;
 - b. are not a taxable person on Swiss territory;
 - c. do not make supplies on Swiss territory subject to paragraph 2; and
 - d. prove to the FTA their business character in the state of their domicile, of their place of business or of the permanent establishment.
 
-<sup>2</sup> The entitlement to a tax refund remains intact if the person is exempt from tax liability under Article 10 paragraph 2 letter b VAT Act and does not waive this exemption.[^126]
+<sup>2</sup> The entitlement to a tax refund remains intact if the person is exempt from tax liability under Article 10 paragraph 2 letter b VAT Act and does not waive this exemption.[^127]
 
 <sup>3</sup> Refund of the tax is conditional on the state of residence or of place of business or of the permanent establishment of the applicant business granting a corresponding reciprocal right.
 
@@ -1618,13 +1618,13 @@ Reciprocal right is deemed to be given if:
 
 ###### Art. 153 Scope of the tax refund (Art. 107 para. 1 let. b VAT Act)
 
-<sup>1</sup> The tax refund is commensurate in scope and limitations with the right of input tax deduction under Articles 28–30 and 33 paragraph 2 VAT Act. A refund is made at a rate of tax that is no higher than the statutory maximum rate for the supply concerned. Value added tax paid on supplies that are not subject to or exempt from tax under the VAT Act is not refunded.[^127]
+<sup>1</sup> The tax refund is commensurate in scope and limitations with the right of input tax deduction under Articles 28–30 and 33 paragraph 2 VAT Act. A refund is made at a rate of tax that is no higher than the statutory maximum rate for the supply concerned. Value added tax paid on supplies that are not subject to or exempt from tax under the VAT Act is not refunded.[^128]
 
-<sup>2</sup> Travel agents and organisers of events with their place of business abroad are not entitled to refunds of the taxes which have been invoiced to them on the territory of the Swiss Confederation for the acquisition of supplies of goods and supplies of services that they charge on to customers.[^128]
+<sup>2</sup> Travel agents and organisers of events with their place of business abroad are not entitled to refunds of the taxes which have been invoiced to them on the territory of the Swiss Confederation for the acquisition of supplies of goods and supplies of services that they charge on to customers.[^129]
 
 <sup>3</sup> Repayable taxes are refunded only if their amount in a calendar year reaches at least 500 francs.
 
-###### Art. 154[^129] Refund period (Art. 107 para. 1 let. b VAT Act)
+###### Art. 154[^130] Refund period (Art. 107 para. 1 let. b VAT Act)
 
 <sup>1</sup> The refund period corresponds to the calendar year. The application for a refund must be made within six months of the end of the calendar year in which an invoice was issued for the supply made.
 
@@ -1646,13 +1646,13 @@ Reciprocal right is deemed to be given if:
 
 If the tax refund is paid out later than 180 days after receipt of the complete application by the FTA, refund interest set by the FDF is paid for the period from the 181st day until payment, provided the relevant state grants reciprocal rights.
 
-# Title 8 Value Added Tax Consultative Commission[^130]
+# Title 8 Value Added Tax Consultative Commission[^131]
 
-###### Art. 157[^131] Status (Art. 109 VAT Act)
+###### Art. 157[^132] Status (Art. 109 VAT Act)
 
-The Value Added Tax Consultative Commission (Consultative Commission) is an extra-parliamentary commission under Article 57*a* of the Government and Administrative Organisation Act of 21 March 1997[^132].
+The Value Added Tax Consultative Commission (Consultative Commission) is an extra-parliamentary commission under Article 57*a* of the Government and Administrative Organisation Act of 21 March 1997[^133].
 
-###### Art. 158[^133] Composition of the Consultative Commission (Art. 109 VAT Act)
+###### Art. 158[^134] Composition of the Consultative Commission (Art. 109 VAT Act)
 
 The Consultative Commission comprises fourteen permanent members.
 
@@ -1660,11 +1660,11 @@ The Consultative Commission comprises fourteen permanent members.
 
 <sup>1</sup> The Consultative Commission meets as necessary. Meetings are convened by the chairperson.
 
-<sup>1bis</sup> The FTA attends the meetings of the Consultative Commissions in an advisory capacity.[^134]
+<sup>1bis</sup> The FTA attends the meetings of the Consultative Commissions in an advisory capacity.[^135]
 
-<sup>2</sup> The FTA performs the administrative secretarial work and takes the minutes; the minutes shall include the recommendations of the Consultative Commissions and any majority and minority opinions.[^135]
+<sup>2</sup> The FTA performs the administrative secretarial work and takes the minutes; the minutes shall include the recommendations of the Consultative Commissions and any majority and minority opinions.[^136]
 
-###### Art. 160[^136] Comments and recommendations (Art. 109 VAT Act)
+###### Art. 160[^137] Comments and recommendations (Art. 109 VAT Act)
 
 The Consultative Commission submits its comments and recommendations to the FDF. It may disclose any majority and minority opinions.
 
@@ -1672,11 +1672,11 @@ The Consultative Commission submits its comments and recommendations to the FDF.
 
 <sup>1</sup> The Consultative Commission has no power of decision.
 
-<sup>2</sup> The decision to establish practice lies with the FTA.[^137]
+<sup>2</sup> The decision to establish practice lies with the FTA.[^138]
 
-###### Art. 162[^138] Public information (Art. 109 VAT Act)
+###### Art. 162[^139] Public information (Art. 109 VAT Act)
 
-<sup>1</sup> The discussions and the documents laid before or drawn up by the Consultative Commission are confidential. This does not include drafts of established practice by the FTA; these are published electronically on the FTA website[^139] at the same time that the invitation to the meeting of the Consultative Commission at which they are expected to be discussed is sent.
+<sup>1</sup> The discussions and the documents laid before or drawn up by the Consultative Commission are confidential. This does not include drafts of established practice by the FTA; these are published electronically on the FTA website[^140] at the same time that the invitation to the meeting of the Consultative Commission at which they are expected to be discussed is sent.
 
 <sup>2</sup> With the consent of the FTA, the Consultative Commission may provide the public with information about its business.
 
@@ -1686,7 +1686,7 @@ The Consultative Commission submits its comments and recommendations to the FDF.
 
 ###### Art. 163
 
-The Ordinance of 29 March 2000[^140] to the Federal Act on Value Added Tax is repealed.
+The Ordinance of 29 March 2000[^141] to the Federal Act on Value Added Tax is repealed.
 
 ## Chapter 2 Transitional Provisions
 
@@ -1698,8 +1698,8 @@ The assignee is liable only for the VAT on receivables which it acquires under a
 
 The provisions concerning subsequent input tax deduction do not apply to:
 
-- a.[^141] flows of funds not qualifying as considerations (Art. 18 para. 2 VAT Act), which after the new law comes into force no longer result in a reduction of the input tax deduction under Article 33 paragraph 2 VAT Act;
-- b. own supplies taxed as own use for construction purposes under Article 9 paragraph 2 of the VAT Act dated 2 September 1999[^142].
+- a.[^142] flows of funds not qualifying as considerations (Art. 18 para. 2 VAT Act), which after the new law comes into force no longer result in a reduction of the input tax deduction under Article 33 paragraph 2 VAT Act;
+- b. own supplies taxed as own use for construction purposes under Article 9 paragraph 2 of the VAT Act dated 2 September 1999[^143].
 
 ###### Art. 166 Choice of method (Art. 37 and 114 VAT Act)
 
@@ -1707,13 +1707,13 @@ The provisions concerning subsequent input tax deduction do not apply to:
 
 <sup>2</sup> When the VAT Act comes into force, the notice periods under Article 98 paragraph 2 for changing from the effective reporting method to the flat tax rate method and vices versa begin to run again.
 
-<sup>3</sup> Where Article 114 paragraph 2 VAT Act provides for a notice period of 90 days, this notice period takes precedence over the 60-day notice period under Articles 79, 81 and 98 of this Ordinance.[^143]
+<sup>3</sup> Where Article 114 paragraph 2 VAT Act provides for a notice period of 90 days, this notice period takes precedence over the 60-day notice period under Articles 79, 81 and 98 of this Ordinance.[^144]
 
-###### Art. 166a[^144] Transitional provision to the Amendment of 18 October 2017 (Art. 10 para. 1 let. a VAT Act)
+###### Art. 166a[^145] Transitional provision to the Amendment of 18 October 2017 (Art. 10 para. 1 let. a VAT Act)
 
 In the case of foreign businesses without a permanent establishment on Swiss territory that have made taxable supplies on Swiss territory in the twelve months before this Ordinance comes into force, the exemption from tax liability under Article 9*a* terminates when this Ordinance comes into force, provided in these twelve months they have reached the turnover threshold under Article 10 paragraph 2 letter a or c VAT Act for supplies on Swiss territory and abroad that are not exempt from the tax without credit and it must be assumed that they will also provide taxable supplies on Swiss territory in the twelve months following this Ordinance coming into force. If the supplies were not made for the entire twelve months before this Ordinance comes into force, the turnover must be extrapolated to a full year.
 
-###### Art. 166b[^145] Transitional provision to the Amendment of 15 August 2018 (Art. 7 para. 3 let. b VAT Act)
+###### Art. 166b[^146] Transitional provision to the Amendment of 15 August 2018 (Art. 7 para. 3 let. b VAT Act)
 
 Where goods supplied from abroad onto Swiss territory are exempt from import tax because of the negligible amount of tax, the supplier becomes liable for tax when the Amendment of 15 August 2018 comes into force if it achieved a turnover of 100 000 francs or more from supplying such goods in the previous twelve months and it must be assumed that it will continue to make such supplies in the twelve months following the amendment coming into force.
 
@@ -1750,7 +1750,7 @@ Where goods supplied from abroad onto Swiss territory are exempt from import tax
 [^23]: Inserted by No I of the O of 30 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3839).
 [^24]: Inserted by No II of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No II 1 of the O of 12 March 2021, in force from 28 Jan. 2021 to 31 Dec. 2021 (AS 2021 145).
 [^25]: SR 818.101.24
-[^26]: Inserted by No II of the O of 27 Jan. 2021, in force from 1 Feb. 2021 to 31 Dec. 2021 (AS 2021 53).
+[^26]: Inserted by No II of the O of 27 Jan. 2021, in force from 1 Feb. 2021 to 31 Dec. 2021 (AS 2021 53). The correction of 1 March 2021 relates to the Italian text only (AS 2021 122).
 [^27]: Repealed by No I of the O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6307).
 [^28]: Repealed by No I of the O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6307).
 [^29]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
@@ -1847,26 +1847,27 @@ Where goods supplied from abroad onto Swiss territory are exempt from import tax
 [^120]: SR 641.611
 [^121]: SR 631.144.0
 [^122]: SR 631.145.0
-[^123]: SR 0.191.01
-[^124]: SR 0.191.02
-[^125]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
+[^123]: The reference has been adapted in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512) on 1. Jan. 2018.
+[^124]: SR 0.191.01
+[^125]: SR 0.191.02
 [^126]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 [^127]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 [^128]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
-[^129]: Amended by No I of the O of 15 Aug. 2018, in force since 1 Jan. 2019 (AS 2018 3143).
-[^130]: Amended by No I of the O of 12 Oct. 2011, in force since 1 Jan. 2012 (AS 2011 4739).
+[^129]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
+[^130]: Amended by No I of the O of 15 Aug. 2018, in force since 1 Jan. 2019 (AS 2018 3143).
 [^131]: Amended by No I of the O of 12 Oct. 2011, in force since 1 Jan. 2012 (AS 2011 4739).
-[^132]: SR 172.010
-[^133]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
-[^134]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
-[^135]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
+[^132]: Amended by No I of the O of 12 Oct. 2011, in force since 1 Jan. 2012 (AS 2011 4739).
+[^133]: SR 172.010
+[^134]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
+[^135]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 [^136]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 [^137]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
 [^138]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
-[^139]: www.estv.admin.ch > Mehrwertsteuer > Fachinformationen > Konsultativgremium.
-[^140]: [AS 2000 1347, 2001 3294 No II 4, 2004 5387, 2006 2353 4705 No II 45, 2007 1469 Annex 4 No 24 6657 Annex No 9]
-[^141]: Amended by No I of the O of 18 June 2010, in force since 1 Jan. 2010 (AS 2010 2833).
-[^142]: [AS 2000 1300]
-[^143]: Amended by No I of the O of 30 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3839).
-[^144]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
-[^145]: Inserted by No I of the O of 15 Aug. 2018, in force since 1 Jan. 2019 (AS 2018 3143).
+[^139]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
+[^140]: www.estv.admin.ch > Mehrwertsteuer > Fachinformationen > Konsultativgremium.
+[^141]: [AS 2000 1347, 2001 3294 No II 4, 2004 5387, 2006 2353 4705 No II 45, 2007 1469 Annex 4 No 24 6657 Annex No 9]
+[^142]: Amended by No I of the O of 18 June 2010, in force since 1 Jan. 2010 (AS 2010 2833).
+[^143]: [AS 2000 1300]
+[^144]: Amended by No I of the O of 30 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 3839).
+[^145]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6307).
+[^146]: Inserted by No I of the O of 15 Aug. 2018, in force since 1 Jan. 2019 (AS 2018 3143).
