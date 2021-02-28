@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "446.12"
 title: "LOI sur le patrimoine mobilier et immatériel"
 lang: "fr"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/200233/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/232394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24334"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2019 (Actuelle)
-Document généré le : 25.02.2021
+Entrée en vigueur dès le 01.03.2021 (Actuelle)
+Document généré le : 27.09.2023
 
 LOI
 sur le patrimoine mobilier et immatériel
@@ -20,8 +20,8 @@ sur le patrimoine mobilier et immatériel
 
 du 8 avril 2014
 LE GRAND CONSEIL DU CANTON DE VAUD
-vu les articles 52 et 53 de la Constitution du Canton de Vaud du 14 avril 2003[A]
-vu la loi du 22 février 2005 sur les subventions[B]
+vu les articles 52 et 53 de la Constitution du Canton de Vaud du 14 avril 2003 [A]
+vu la loi du 22 février 2005 sur les subventions [B]
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 [A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
@@ -63,35 +63,52 @@ au patrimoine culturel immobilier.
 
 [C] Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
 
-1
-
 Art. 3
 
 Définitions
 
-1 a) Patrimoine mobilier : l'ensemble des objets ou groupes d'objets mobiliers qui présentent un intérêt
+1 On entend par :
 
+1
+
+a.
+
+Patrimoine mobilier : l'ensemble des objets ou groupes d'objets mobiliers qui présentent un intérêt
 archéologique, historique, géologique, biologique, esthétique, scientifique, technique, ethnologique,
 anthropologique, documentaire, artistique ou éducatif, à titre religieux ou profane, en tant qu'héritage
 du passé ou témoin du monde actuel.
 
-b) Patrimoine immatériel : les pratiques, représentations, expressions, connaissances et savoir-faire –
+b.
+
+Patrimoine immatériel : les pratiques, représentations, expressions, connaissances et savoir-faire –
 ainsi que les instruments, objets, artefacts et espaces culturels qui leur sont associés – que les
-communautés, les groupes et le cas échéant, les individus reconnaissent comme faisant partie de leur
-patrimoine culturel.
-c) Sauvegarde : les mesures visant à préserver, conserver et mettre en valeur le patrimoine mobilier et
+communautés, les groupes et le cas échéant, les individus reconnaissent comme faisant partie de
+leur patrimoine culturel.
+
+c.
+
+Sauvegarde : les mesures visant à préserver, conserver et mettre en valeur le patrimoine mobilier et
 immatériel, y compris l'identification, la documentation, la recherche, la préservation, la protection, la
 mise en valeur, la transmission et la revitalisation des différents aspects de ces patrimoines.
-d) Bien culturel mobilier : tout objet ou groupe d'objets relevant du patrimoine mobilier. En font
+
+d.
+
+Bien culturel mobilier : tout objet ou groupe d'objets relevant du patrimoine mobilier. En font
 notamment partie les échantillons représentatifs des règnes minéral, végétal et animal, les vestiges
 archéologiques mobiliers, les objets et collections présentant un intérêt historique, ethnologique ou
-anthropologique, les sources historiques, les oeuvres d'art, les collections techniques et scientifiques
-ainsi que les documents sous toute forme de support.
-e) Elément du patrimoine immatériel : composante du patrimoine immatériel se manifestant
+anthropologique, les sources historiques, les oeuvres d'art, les collections techniques et
+scientifiques ainsi que les documents sous toute forme de support.
+
+e.
+
+Élément du patrimoine immatériel : composante du patrimoine immatériel se manifestant
 notamment dans les traditions et expressions orales, arts du spectacle, pratiques sociales, rituels et
 événements festifs, connaissances et pratiques concernant la nature et l'univers, savoir-faire liés à
 l'artisanat traditionnel.
-f) Collection : ensemble de biens culturels mobiliers détenus par une institution patrimoniale en raison
+
+f.
+
+Collection : ensemble de biens culturels mobiliers détenus par une institution patrimoniale en raison
 de leur valeur exemplaire, de référence ou de leur importance esthétique ou éducative. Les fonds
 déposés auprès d'une institution patrimoniale font partie des collections.
 
@@ -117,8 +134,6 @@ Terminologie
 
 indifféremment aux hommes et aux femmes.
 
-2
-
 Titre II
 Art. 6
 
@@ -129,6 +144,8 @@ Autorité cantonale compétente
 
 prévues par la présente loi, sauf disposition contraire de la loi ou du règlement[D].
 2 Il s'appuie sur une Commission du patrimoine mobilier et immatériel.
+
+2
 
 [D] Règlement du 01.04.2015 d'application de la loi du 08.04.2014 sur le patrimoine mobilier et
 
@@ -171,8 +188,6 @@ fonctionnement.
 
 immatériel (BLV 446.12.1)
 
-3
-
 Titre III
 
 Mesures de la sauvegarde du patrimoine mobilier et
@@ -197,6 +212,8 @@ d'éléments du patrimoine immatériel à les lui signaler.
 3 Il peut établir une fiche descriptive complète du bien culturel mobilier ou de l'élément du patrimoine
 
 immatériel recensé.
+
+3
 
 Chapitre II
 
@@ -245,7 +262,6 @@ population ou les visiteurs du canton.
 patrimoniales cantonales mentionnées à l'article 29 sont inscrits d'office à l'inventaire, à l'exception
 des documents détenus par la Bibliothèque cantonale et universitaire aux seules fins d'information et
 de formation de la population.
-4
 
 Art. 12
 
@@ -276,6 +292,9 @@ Art. 13
 Caractère de l'inventaire
 
 1 L'inventaire est public.
+
+4
+
 2 Le département peut exceptionnellement renoncer aux mesures de publicité si elles sont de nature à
 
 compromettre la préservation ou la sécurité du bien culturel mobilier ou de l'élément du patrimoine
@@ -323,8 +342,6 @@ acquisitive ni être acquis de bonne foi par un tiers.
 
 2 Le droit à la restitution n'est pas soumis à prescription.
 
-5
-
 Art. 17
 
 Annonce
@@ -354,6 +371,8 @@ indique les causes.
 
 doivent procéder aux annonces prévues aux alinéas 1, lettre c) et 2, ainsi que la forme de ces
 annonces.
+
+5
 
 Art. 18
 
@@ -399,8 +418,6 @@ Inscription
 
 élément du patrimoine immatériel.
 
-6
-
 2 Il inscrit d'office à l'inventaire les biens culturels mobiliers propriété de l'Etat conformément à
 
 l'article 11, alinéa 2.
@@ -428,6 +445,9 @@ b.
 
 culturel mobilier ou d'un détenteur de l'élément du patrimoine immatériel lorsque cela est possible.
 3 Il peut procéder à d'autres investigations si nécessaire.
+
+6
+
 4 Il détermine en fonction du préavis de la commission, des observations reçues ainsi que de
 
 l'ensemble des circonstances, s'il y a lieu d'inscrire le bien culturel mobilier ou l'élément du patrimoine
@@ -475,8 +495,6 @@ Publicité
 
 l'objet d'une communication publique, sous réserve de l'article 13, alinéa 2.
 
-7
-
 Chapitre III
 Art. 25
 
@@ -508,6 +526,8 @@ Droit de préemption de l'Etat
 conservatoires ou inscrits à l'inventaire.
 2 Le règlement fixe la procédure.
 
+7
+
 Titre IV
 
 Trouvailles
@@ -532,15 +552,13 @@ légalement.
 
 monétaires offrant un intérêt scientifique.
 
-[G] Code civil suisse du 10.12.1907 (RS 210)
+[G] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 28
 
 Attribution
 
 1 Le département en charge de la culture attribue les trouvailles aux collections appropriées.
-
-8
 
 Titre V
 Art. 29
@@ -583,6 +601,8 @@ Missions générales des institutions patrimoniales cantonales
 
 patrimoine culturel mobilier.
 
+8
+
 2 Elles contribuent à la sauvegarde du patrimoine immatériel en collaborant avec le conservateur du
 
 patrimoine immatériel prévu à l'article 35.
@@ -623,8 +643,6 @@ g.
 concevoir et mettre en oeuvre des actions d'éducation visant à assurer l'accès de tous au patrimoine
 mobilier et immatériel, notamment par la médiation culturelle et la sensibilisation du public ;
 
-9
-
 h.
 
 conseiller à des fins de sauvegarde les propriétaires de biens culturels mobiliers dans le cadre de
@@ -659,6 +677,8 @@ support, y compris numérique, ou imprimé dans le canton (dépôt légal).
 2 Elle constitue un centre de documentation concernant le Canton de Vaud et élabore des informations
 
 y relatives qu'elle diffuse sur le plan cantonal, national et international.
+
+9
 
 3 Elle permet à la population de s'informer sur tous les thèmes du savoir humain, par la mise à
 
@@ -700,8 +720,6 @@ Accès aux prestations
 
 cantonale concernée est perçu pour les expositions temporaires.
 
-10
-
 3 Les institutions patrimoniales cantonales mettent en œuvre, en fonction des moyens disponibles, des
 
 mesures favorisant l'accès aux prestations muséographiques et à leur compréhension pour toutes les
@@ -738,6 +756,8 @@ plan local, national et international.
 
 patrimoine immatériel sont définis par voie réglementaire.
 
+10
+
 Art. 36
 
 Institutions patrimoniales reconnues
@@ -767,13 +787,11 @@ d.
 les conditions de sa modification et de sa résiliation, et notamment les effets sur les biens culturels
 mobiliers concernés.
 
-11
-
 Titre VI
 Art. 37
 
 Financement
-Financement et subventionnement des institutions patrimoniales cantonales 1
+Financement et subventionnement des institutions patrimoniales cantonales 1, 2
 
 1 L'Etat dote les institutions patrimoniales cantonales et le conservateur du patrimoine immatériel du
 
@@ -788,11 +806,11 @@ constitution de collections ou financer une mission particulière.
 
 a.
 
-fonds du Musée de l'Elysée ;
+...
 
 b.
 
-fonds du Musée cantonal d'archéologie et d'histoire ;
+fonds des musées cantonaux d'archéologie;
 
 c.
 
@@ -811,8 +829,17 @@ f.
 fonds de coordination du réseau vaudois des bibliothèques affiliées au Réseau romand et tessinois
 (RERO),
 
-sont destinés à faciliter l'achat d'objets culturels mobiliers, l'organisation d'expositions temporaires
-particulières ou d'événements spéciaux ainsi que des publications.
+sont destinés à faciliter l'achat d'objets culturels mobiliers, le financement de travaux de restauration,
+l'organisation d'expositions temporaires particulières ou d'événements spéciaux ainsi que des
+publications.
+1
+2
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
+
+11
+
 5 Les fonds spécifiques des institutions patrimoniales cantonales sont alimentées :
 
 -
@@ -837,12 +864,6 @@ prestation pécuniaire qui sert à financer ses coûts de fonctionnement directe
 des tâches que l'Etat lui confie et les investissements qui en découlent.
 2 Le département est l'autorité compétente pour l'octroi de cette contribution.
 3 Le règlement[D] détermine sa forme et les modalités de son versement et de son suivi.
-
-1
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-12
 
 [D] Règlement du 01.04.2015 d'application de la loi du 08.04.2014 sur le patrimoine mobilier et
 
@@ -895,6 +916,8 @@ et immatériel" inscrit au bilan de l'Etat est institué. Il est géré par le d
 
 par un crédit inscrit au budget ;
 
+12
+
 -
 
 par des dons ou des legs.
@@ -918,8 +941,6 @@ sauvegarde dans le cadre d'une convention au sens de l'article 23.
 
 biens culturels mobiliers ou des éléments du patrimoine immatériel qui leur sont confiés par l'Etat.
 4 La présente loi n'instaure pas un droit aux subventions.
-
-13
 
 Art. 42
 
@@ -972,6 +993,8 @@ d'importance cantonale.
 
 convention.
 
+13
+
 4 Les subventions sont révoquées si elles ne sont pas utilisées conformément à leur but, si les charges
 
 ou conditions ne sont pas respectées ou lorsqu'elles ont été accordées indûment. Pour le surplus, les
@@ -1000,8 +1023,6 @@ d.
 
 les sanctions en cas de non-respect des obligations incombant au bénéficiaire, y compris la
 restitution.
-
-14
 
 Titre VII
 Art. 46
@@ -1041,6 +1062,11 @@ création d'une fondation de droit public pour le Musée cantonal des Beaux-Arts
 [M] Loi du 18.03.2014 pour la création d’une fondation de droit public pour le Musée cantonal des
 
 Beaux-Arts (mcb-a) (434.01)
+1
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+14
 
 Art. 48
 
@@ -1057,9 +1083,5 @@ Mise en vigueur
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 2 Il la mettra en vigueur de manière concomitante à la loi sur la vie culturelle et la création artistique.
-
-1
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
 
 15
