@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "614.05"
 title: "LOI sur la Cour des comptes"
 lang: "fr"
-version: "2017-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5fa83aa0-7065-45e7-a078-c3878b6ca56b/html"
+version: "2021-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b26dbded-5b66-4d7c-994c-40e62ee4941c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24149"
 format: "portal-html"
 ---
@@ -120,15 +120,15 @@ décrète
 
 ###### Art. 15 Administration et statut des membres de la Cour des comptes[^4]
 
-<sup>1</sup> La Cour des comptes élabore son budget sur la base des directives budgétaires de l'Etat. Il est proposé au Conseil d'Etat par l'intermédiaire du département en charge des finances et il est ensuite présenté au Grand Conseil. Le président de la Cour des comptes a le droit d'être entendu par la Commission des finances ou peut être convoqué par cette dernière. Le représentant du Conseil d'Etat peut apporter ses propres observations.
+<sup>1</sup> La Cour des comptes élabore son budget sur la base des directives budgétaires de l'Etat. Il est proposé au Conseil d'Etat par l'intermédiaire du département en charge des finances[^5] et il est ensuite présenté au Grand Conseil. Le président de la Cour des comptes a le droit d'être entendu par la Commission des finances ou peut être convoqué par cette dernière. Le représentant du Conseil d'Etat peut apporter ses propres observations.
 
-<sup>2</sup> La Cour des comptes engage ses collaborateurs selon les dispositions de la législation sur le personnel de l'Etat de Vaud[^5] . Le Conseil d'Etat fixe le niveau de fonction des collaborateurs de la Cour des comptes, sur proposition de cette dernière.
+<sup>2</sup> La Cour des comptes engage ses collaborateurs selon les dispositions de la législation sur le personnel de l'Etat de Vaud[^6] . Le Conseil d'Etat fixe le niveau de fonction des collaborateurs de la Cour des comptes, sur proposition de cette dernière.
 
 <sup>3</sup> Sauf si la présente loi en dispose autrement, la Cour des comptes applique les procédures administratives internes arrêtées par le Conseil d'Etat.
 
 ###### Art. 16 Traitement et prévoyance professionnelle
 
-<sup>1</sup> Le traitement des membres de la Cour des comptes est fixé par décret[^6] .
+<sup>1</sup> Le traitement des membres de la Cour des comptes est fixé par décret[^7] .
 
 <sup>2</sup> Les membres de la Cour des comptes sont affiliés pour leur prévoyance professionnelle à la Caisse de pensions de l'Etat de Vaud.
 
@@ -149,9 +149,9 @@ décrète
 
 <sup>3</sup> Le Bureau du Grand Conseil est compétent pour ouvrir l'enquête administrative et pour prononcer les sanctions disciplinaires et le renvoi pour justes motifs.
 
-<sup>4</sup> Pour le surplus, les articles 33 à 44 de la loi d'organisation judiciaire[^7] s'appliquent par analogie à la procédure disciplinaire et de renvoi pour justes motifs.
+<sup>4</sup> Pour le surplus, les articles 33 à 44 de la loi d'organisation judiciaire[^8] s'appliquent par analogie à la procédure disciplinaire et de renvoi pour justes motifs.
 
-<sup>5</sup> Les décisions rendues par le Bureau du Grand Conseil peuvent faire l'objet d'un recours au Tribunal neutre. Les dispositions de la loi sur la procédure administrative[^8] relatives au recours de droit administratif sont applicables.
+<sup>5</sup> Les décisions rendues par le Bureau du Grand Conseil peuvent faire l'objet d'un recours au Tribunal neutre. Les dispositions de la loi sur la procédure administrative[^9] relatives au recours de droit administratif sont applicables.
 
 ###### Art. 19 Cessation de fonction
 
@@ -161,7 +161,7 @@ décrète
 
 ## Section I Organisation du travail
 
-###### Art. 20 Activité générale[^9]
+###### Art. 20 Activité générale[^10]
 
 <sup>1</sup> La Cour des comptes exerce sa mission dans le respect des principes énoncés par la présente loi ainsi que selon les principes et normes professionnelles en matière d'audit.
 
@@ -177,7 +177,7 @@ décrète
 
 <sup>3</sup> En cas d'acceptation, le Grand Conseil, respectivement le Conseil d'Etat, alloue à la Cour des comptes les moyens nécessaires à l'exécution du mandat.
 
-###### Art. 22 Particularités d'un mandat spécial du Grand Conseil[^10]
+###### Art. 22 Particularités d'un mandat spécial du Grand Conseil[^11]
 
 <sup>1</sup> Les mandats confiés par le Grand Conseil font l'objet d'une décision de ce dernier, sur requête soit de vingt députés, soit de l'une de ses Commissions de surveillance, soit de sa Commission de haute surveillance sur le Tribunal cantonal. Cette décision nécessite la majorité des membres du Grand Conseil.
 
@@ -199,7 +199,7 @@ décrète
 
 <sup>1</sup> La Cour des comptes peut s'adjoindre, dans le cadre de son budget, des spécialistes externes lorsqu'un mandat de contrôle nécessite des connaissances particulières ou que ses effectifs en personnel sont temporairement insuffisants.
 
-###### Art. 26 Obligation de collaborer et de renseigner[^11]
+###### Art. 26 Obligation de collaborer et de renseigner[^12]
 
 <sup>1</sup> Dans le cadre de sa mission, la Cour des comptes dispose de tout pouvoir d'investigation. Les entités soumises à son contrôle sont tenues de collaborer avec celle-ci, notamment en fournissant tous renseignements et toutes pièces, ainsi qu'en autorisant tout accès à leur système informatique, dans la mesure où cela est utile à l'exécution de sa mission.
 
@@ -223,7 +223,7 @@ décrète
 
 ## Section II Rapports et suivi des recommandations
 
-###### Art. 29 Principes généraux[^12]
+###### Art. 29 Principes généraux[^13]
 
 <sup>1</sup> La Cour des comptes établit un rapport sur chaque contrôle qu'elle effectue.
 
@@ -239,7 +239,7 @@ décrète
 
 <sup>3</sup> Lorsqu'il existe un intérêt public prépondérant, notamment en cas d'urgence, le projet de rapport peut exceptionnellement ne pas être mis en consultation.
 
-###### Art. 31 Transmission des rapports[^13]
+###### Art. 31 Transmission des rapports[^14]
 
 <sup>1</sup> Avant de le publier, la Cour des comptes transmet son rapport final au responsable de l'entité contrôlée, aux Commissions de surveillance du Grand Conseil, au Conseil d'Etat ainsi qu'au Contrôle cantonal des finances.
 
@@ -249,13 +249,13 @@ décrète
 
 <sup>1</sup> La Cour des comptes publie ses rapports, pour autant qu'aucun intérêt prépondérant, public ou privé, ne s'y oppose.
 
-###### Art. 33 Suivi des recommandations[^14]
+###### Art. 33 Suivi des recommandations[^15]
 
 <sup>1</sup> La Cour des comptes peut émettre des recommandations.
 
 <sup>2</sup> L'entité contrôlée doit lui indiquer quelles suites elle donne à ces recommandations. La Cour des comptes peut entreprendre ses propres contrôles.
 
-<sup>3</sup> Dans son rapport annuel, la Cour des comptes doit mentionner ses recommandations ainsi que les suites qui leur ont été données. Les entités auxquelles des recommandations ont été adressées doivent prendre position par écrit. Une fois par semestre, la Cour des comptes établit un inventaire des recommandations non traitées et le transmet aux Commissions de surveillance du Grand Conseil et au Conseil d'Etat.
+<sup>3</sup> Dans son rapport annuel, la Cour des comptes doit mentionner ses recommandations ainsi que les suites qui leur ont été données. Les entités auxquelles des recommandations ont été adressées doivent prendre position par écrit. Une fois par année, la Cour des comptes établit un inventaire des recommandations non traitées et le transmet aux Commissions de surveillance du Grand Conseil et au Conseil d'Etat.
 
 ###### Art. 34
 
@@ -271,16 +271,16 @@ décrète
 [^2]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
 [^3]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023)
 [^4]: Historique: Modif. 1 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
-[^5]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^6]: Décret du 20.11.2007 fixant le traitement des membres de la Cour des comptes ( BLV 614.055)
-[^7]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
-[^8]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^9]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 2; entrée en vigueur au 01.01.2023)
-[^10]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 1,4; entrée en vigueur au 01.01.2023)
-[^11]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023)
-[^12]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 3; entrée en vigueur au 01.01.2023)
-[^13]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 2; entrée en vigueur au 01.01.2023)
-[^14]: Historique: Modif. 2 du 08.12.2020 (Modification Al. 3; entrée en vigueur au 01.03.2021)
-[^15]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Voir l'organigramme de l'Etat de Vaud
+[^6]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^7]: Décret du 20.11.2007 fixant le traitement des membres de la Cour des comptes ( BLV 614.055)
+[^8]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[^9]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^10]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 2; entrée en vigueur au 01.01.2023)
+[^11]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 1,4; entrée en vigueur au 01.01.2023)
+[^12]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 4; entrée en vigueur au 01.01.2023)
+[^13]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 3; entrée en vigueur au 01.01.2023)
+[^14]: Historique: Modif. 3 du 24.05.2022 (Introduction Art. 3, Al. 1, cbis; entrée en vigueur au 01.01.2023; Modification Al. 2; entrée en vigueur au 01.01.2023)
+[^15]: Historique: Modif. 2 du 08.12.2020 (Modification Al. 3; entrée en vigueur au 01.03.2021)
 [^16]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 173.31)
 [^17]: Loi du 12 décembre 1979 d'organisation judiciaire (BLV 173.01)
