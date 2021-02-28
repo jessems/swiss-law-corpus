@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.74"
 title: "Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus"
 lang: "fr"
-version: "2021-01-19"
-source: "https://www.lexfind.ch/tolv/194444/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200517/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33014"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance relative aux mesures de préservation de la
 capacité sanitaire dans le cadre de la lutte contre le
 coronavirus (OMPCS)
-du 28.10.2020 (version entrée en vigueur le 19.01.2021)
+du 28.10.2020 (version entrée en vigueur le 01.03.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 3 al. 4 de la loi fédérale du 25 septembre 2020 sur les bases lé gales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de
@@ -85,8 +85,8 @@ Art. 6
 Durée de validité
 1
 Sous réserve de l'article 117 de la Constitution du canton de Fribourg du
-16 mai 2004, la présente ordonnance reste en vigueur jusqu'au 28 février
-2021, à minuit.
+16 mai 2004, la présente ordonnance reste en vigueur jusqu'au 31 mars 2021,
+à minuit.
 2
 Si la situation sanitaire l'exige, sa durée de validité peut être prolongée.
 
@@ -105,11 +105,13 @@ Elément touché
 22.12.2020
 22.12.2020
 19.01.2021
+02.03.2021
 
 Acte
 Art. 6 al. 1
 Art. 5 al. 2
 Art. 5 al. 3
+Art. 6 al. 1
 Art. 6 al. 1
 
 Type de
@@ -119,6 +121,7 @@ modifié
 introduit
 introduit
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -127,6 +130,7 @@ vigueur
 22.12.2020
 22.12.2020
 19.01.2021
+01.03.2021
 
 Source (ROF depuis 2002)
 
@@ -137,6 +141,7 @@ vigueur
 22.12.2020
 14.12.2020
 19.01.2021
+01.03.2021
 
 Source (ROF depuis 2002)
 
@@ -145,6 +150,7 @@ Source (ROF depuis 2002)
 2020_189
 2020_189
 2021_006
+2021_028
 
 Tableau des modifications – Par article
 Elément touché
@@ -153,12 +159,14 @@ Art. 5 al. 2
 Art. 5 al. 3
 Art. 6 al. 1
 Art. 6 al. 1
+Art. 6 al. 1
 
 Type de
 modification
 acte de base
 introduit
 introduit
+modifié
 modifié
 modifié
 
@@ -168,6 +176,7 @@ Adoption
 22.12.2020
 14.12.2020
 19.01.2021
+02.03.2021
 
 3
 
@@ -176,3 +185,4 @@ Adoption
 2020_189
 2020_182
 2021_006
+2021_028
