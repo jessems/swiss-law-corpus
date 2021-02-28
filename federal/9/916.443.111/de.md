@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/847"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU-EDI)"
 short: "EDAV-EU-EDI"
 lang: "de"
-version: "2018-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20181215/de/xml/fedlex-data-admin-ch-eli-cc-2015-847-20181215-de-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2015-847-20210301-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Ein-, Durch- und Ausfuhr von Tieren und <br>Tier
 
 (EDAV-EU-EDI)
 
-vom 18. November 2015 (Stand am 15. Dezember 2018)
+vom 18. November 2015 (Stand am 1. März 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -114,25 +114,50 @@ Anhang 3
 
 (Art. 3)
 
-# Formale Anforderungen an die Gesundheitsbescheinigungen
+# Formale Anforderungen an Gesundheitsbescheinigungen
 
-1. Die Vertreterin oder der Vertreter der zuständigen Behörde des Versandstaats oder des Unternehmens, die oder der eine Gesundheitsbescheinigung ausstellt, muss die Gesundheitsbescheinigung unterzeichnen und mit einem amtlichen Stempel versehen. Dies gilt bei mehrseitigen Gesundheitsbescheinigungen für jede Seite. Die Unterschrift und der Stempel müssen eine andere Farbe als die übrigen Angaben haben. Der Name und die Amtsbezeichnung der unterzeichnenden Person sind in einem gut leserlichen Aufdruck in Druckbuchstaben beizufügen.
+## 1 Formale Anforderungen an Gesundheitsbescheinigungen <br>in Papierform
 
-2. Die Gesundheitsbescheinigungen müssen inhaltlich und äusserlich dem Muster entsprechen, das für das betreffende Tier oder Tierprodukt und den betreffenden Staat festgelegt wurde. Sie müssen vollständig ausgefüllt und dürfen nur für einen einzigen Bestimmungsbetrieb ausgestellt sein.
+1. Die Gesundheitsbescheinigungen müssen mit der Unterschrift der unterzeichnungsberechtigten Person und mit einem amtlichen Stempel versehen sein. Die Unterschrift muss sich farblich von der Druckfarbe der Bescheinigung absetzen. Diese Anforderung gilt auch für Stempel, bei denen es sich nicht um Prägestempel oder Wasserzeichen handelt. Der Name und die Amtsbezeichnung der unterzeichnenden Person sind in einem gut leserlichen Aufdruck in Druckbuchstaben beizufügen.
+
+2. Die Gesundheitsbescheinigungen müssen dem Muster entsprechen, das für das betreffende Tier oder Tierprodukt und den betreffenden Staat festgelegt wurde. Sie müssen vollständig ausgefüllt und dürfen nur für einen einzigen Bestimmungsbetrieb ausgestellt sein. Nicht zutreffende Passagen müssen von der unterzeichnungsberechtigten Person durchgestrichen und mit ihren Initialen und einem Stempel versehen oder vollständig aus der Bescheinigung entfernt werden.
 
 3. Die Gesundheitsbescheinigungen müssen in deutscher, französischer, italienischer oder englischer Sprache und bei Durch- und Ausfuhrsendungen zusätzlich in einer Amtssprache des Bestimmungsstaates ausgestellt sein, oder es muss ihnen eine beglaubigte Übersetzung in die betreffende Sprache beiliegen.
 
 4. Die Gesundheitsbescheinigungen müssen bestehen aus:
 
 - a. einem einzigen Blatt Papier;
-- b. zwei oder mehr Seiten, die Teil eines zusammenhängenden, nicht zu trennenden Blattes Papier sind; oder
-- c. einer Reihe nummerierter Seiten, auf denen jeweils angegeben ist, dass es sich um eine bestimmte Seite einer endlichen Reihe handelt (z. B. «Seite 2 von 4 Seiten»).
+- b. mehreren fest miteinander verbundenen Seiten, die eine Einheit bilden; oder
+- c. mehreren aufeinanderfolgenden Seiten, deren Nummerierung kenntlich macht, dass es sich jeweils um eine bestimmte Seite einer endlichen Reihe handelt (z. B. «Seite 2 von 4 Seiten»).
 
-5. Die Gesundheitsbescheinigungen müssen eine individuelle Identifizierungsnummer tragen. Besteht eine Gesundheitsbescheinigung aus einer Reihe von Seiten, so ist die Identifizierungsnummer auf jeder Seite anzugeben.
+5. Die Gesundheitsbescheinigungen müssen eine individuelle Identifizierungsnummer tragen. Besteht eine Gesundheitsbescheinigung aus mehreren aufeinanderfolgenden Seiten, so ist jede Seite mit der Identifizierungsnummer sowie mit der Unterschrift der unterzeichnungsberechtigten Person und dem amtlichen Stempel zu versehen.
 
-6. Allfällige Änderungen sind durch Streichungen und mit Unterschrift und Stempel der ausstellenden Person zu kennzeichnen.
+6. Allfällige Änderungen sind durch Streichungen und mit Unterschrift der unterzeichnungsberechtigten Person und amtlichem Stempel zu kennzeichnen.
 
-7. Die Gesundheitsbescheinigungen müssen ausgestellt werden, bevor die Sendung, zu der sie gehören, die Kontrolle der zuständigen Behörde des Versandstaats verlässt.
+7. Die Gesundheitsbescheinigungen müssen ausgestellt werden, bevor die Sendung, zu der sie gehören, die Kontrolle der zuständigen Behörde verlässt.
+
+## 2 Formale Anforderungen an Gesundheitsbescheinigungen <br>in elektronischer Form, die via TRACES übermittelt werden
+
+1. Die Gesundheitsbescheinigungen müssen dem Muster entsprechen, das für das betreffende Tier oder Tierprodukt und den betreffenden Staat festgelegt wurde.
+
+2. Die Gesundheitsbescheinigungen müssen über TRACES übermittelt werden, bevor die Sendung, zu der sie gehören, die Kontrolle der zuständigen Behörden verlässt.
+
+## 3 Ersatzbescheinigungen
+
+1. Die zuständige Behörde darf eine Ersatzbescheinigung ausstellen, wenn die Originalbescheinigung:
+
+- a. Schreibversehen aufweist;
+- b. beschädigt ist; oder
+- c. verloren gegangen ist.
+
+2. In der Ersatzbescheinigung dürfen keine Änderungen an den in der Originalbescheinigung enthaltenen Angaben zur Identifizierung, zur Rückverfolgbarkeit und zu den Gesundheitsgarantien der Sendung vorgenommen werden.
+
+3. Die Ersatzbescheinigung muss:
+
+- a. klar erkennbar auf die Identifizierungsnummer und das Datum der Ausstellung des Originals verweisen und deutlich darauf hinweisen, dass sie die Originalbescheinigung ersetzt;
+- b. mit einer neuen Identifizierungsnummer versehen sein, die sich von der des Originals unterscheidet;
+- c. mit dem Datum ihrer Ausstellung versehen sein; und
+- d. der zuständigen Behörde entweder im Original in Papierform vorgelegt oder elektronisch über TRACES übermittelt werden.
 
 [^1]: SR 916.443.11
 [^2]: Entscheidung 2004/558/EG der Kommission vom 15. Juli 2004 zur Umsetzung der Richtlinie 64/432/EWG des Rates hinsichtlich ergänzender Garantien im innergemeinschaftlichen Handel mit Rindern in Bezug auf die infektiöse bovine Rhinotracheitis und der Genehmigung der von einigen Mitgliedstaaten vorgelegten Tilgungsprogramme, ABl. L 249 vom 23.7.2004, S. 20; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/888, ABl. L 135 vom 24.5.2017, S. 27.
