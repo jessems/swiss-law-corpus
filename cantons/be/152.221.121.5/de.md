@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.5"
 title: "Verordnung über das Sanitätskollegium"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/127352/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/201955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Sanitätskollegium
-vom 30.05.1990 (Stand 01.01.2007)
+vom 30.05.1990 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 3 des Gesundheitsgesetzes vom 2. Dezember
@@ -104,9 +104,7 @@ das Gesamtkollegium.
 Art. 7
 Wahl
 1
-Die Mitglieder des Sanitätskollegiums und die Vorsitzenden des Gesamtkollegiums und der Sektionen werden auf Antrag der Gesundheits- und Fürsorgedirektion vom Regierungsrat gewählt. Die kantonalen Berufsverbände der Ärzte,
-Zahnärzte, Apotheker und Tierärzte reichen unverbindliche Wahlvorschläge
-ein. Die ordentliche Amtsdauer beträgt vier Jahre, wobei die Wiederwahlen jeweils auf den gleichen Zeitpunkt wie diejenigen für das Staatspersonal erfolgen. *
+Die Mitglieder des Sanitätskollegiums und die Vorsitzenden des Gesamtkollegiums und der Sektionen werden auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion vom Regierungsrat gewählt. Die kantonalen Berufsverbände der Ärzte, Zahnärzte, Apotheker und Tierärzte reichen unverbindliche Wahlvorschläge ein. Die ordentliche Amtsdauer beträgt vier Jahre, wobei die Wiederwahlen jeweils auf den gleichen Zeitpunkt wie diejenigen für das Staatspersonal erfolgen. *
 2
 
 Die Vizepräsidentinnen und Vizepräsidenten werden von den Mitgliedern der
@@ -177,15 +175,12 @@ Art. 12 *
 1
 Das Sanitätskollegium kann insbesondere zur Stellungnahme und Begutachtung in folgenden Angelegenheiten herangezogen werden:
 a
-b*
-c*
-d
 
 Gesetzes- und Verordnungsentwürfe, die das öffentliche Gesundheitswesen betreffen;
+b–c *
 …
-…
+d
 Berufsausübung durch Gesundheitsfachpersonen.
-
 Art. 13
 Zuständigkeiten
 1
@@ -215,11 +210,15 @@ erforderlichen Untersuchungshandlungen selbständig vor. 2)
 5
 
 Die Geschäftserledigung erfolgt durch Zustellung des Berichts des Sanitätskollegiums an die auftraggebende Direktion oder Behörde. 3)
+6
 
+Über die Zustellung eines Gutachtens des Sanitätskollegiums an die Verfahrensbeteiligten entscheidet die auftraggebende Direktion oder Behörde. 4)
 1)
 2)
 3)
+4)
 
+Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6
 Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6
 Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6
 Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6
@@ -228,9 +227,6 @@ Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6
 
 152.221.121.5
 
-6
-
-Über die Zustellung eines Gutachtens des Sanitätskollegiums an die Verfahrensbeteiligten entscheidet die auftraggebende Direktion oder Behörde. 4)
 7
 
 Die Information der Öffentlichkeit über Gutachten des Sanitätskollegiums
@@ -246,7 +242,7 @@ Jährlich findet mindestens eine Sitzung des Gesamtkollegiums statt.
 
 3
 
-Die Gesundheits- und Fürsorgedirektion kann jederzeit zu Sitzungen aufbieten. *
+Die Gesundheits-, Sozial- und Integrationsdirektion kann jederzeit zu Sitzungen aufbieten. *
 Art. 16 *
 Beschlussfassung, Stimmrecht
 1
@@ -275,21 +271,18 @@ Die Kantonsärztin oder der Kantonsarzt, die Kantonsapothekerin oder der
 Kantonsapotheker und die Kantonstierärztin oder der Kantonstierarzt treten bei
 allen Geschäften, in denen sie einen Gutachtensauftrag erteilt haben oder als
 Vorinstanz beteiligt waren, in den Ausstand.
-
-4)
+Art. 17
+Zirkulation
+1
+Die Akten sind in der Regel vor den Sitzungen unter den Mitgliedern in Zirkulation zu setzen.
 2)
 
-Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6
 Absätze 3 bis 7 entsprechen den bisherigen Absätzen 2 bis 6
 
 152.221.121.5
 
 6
 
-Art. 17
-Zirkulation
-1
-Die Akten sind in der Regel vor den Sitzungen unter den Mitgliedern in Zirkulation zu setzen.
 2
 
 Einfache oder dringende Fälle können aufgrund eines schriftlichen, motivierten Antrages der Referentin oder des Referenten auf dem Zirkulationsweg erledigt werden, sofern kein Mitglied des Gesamtkollegiums oder der zuständigen
@@ -316,11 +309,12 @@ Sektionen zu unterzeichnen. *
 Art. 20 *
 Sekretariat und Administration
 1
-Die Gesundheits- und Fürsorgedirektion stellt der Präsidentin oder dem Präsidenten des Gesamtkollegiums die notwendigen finanziellen Mittel zur Führung
-eines Sekretariates zur Verfügung.
+Die Gesundheits-, Sozial- und Integrationsdirektion stellt der Präsidentin oder
+dem Präsidenten des Gesamtkollegiums die notwendigen finanziellen Mittel zur
+Führung eines Sekretariates zur Verfügung. *
 2
 
-Bei Bedarf können im administrativen Bereich die Dienstleistungen der Gesundheits- und Fürsorgedirektion in Anspruch genommen werden.
+Bei Bedarf können im administrativen Bereich die Dienstleistungen der Gesundheits-, Sozial- und Integrationsdirektion in Anspruch genommen werden. *
 3
 
 Die Akten des Sanitätskollegiums werden bei der Präsidentin oder beim Präsidenten des Gesamtkollegiums registriert und aufbewahrt.
@@ -331,7 +325,7 @@ Art. 21
 Das Sanitätskollegium untersteht der Aufsicht des Regierungsrates.
 2
 
-Es ist der Gesundheits- und Fürsorgedirektion administrativ beigeordnet. *
+Es ist der Gesundheits-, Sozial- und Integrationsdirektion administrativ beigeordnet. *
 
 7
 
@@ -385,6 +379,11 @@ Beschluss
 26.10.2005
 26.10.2005
 25.10.2006
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 Inkrafttreten
 01.10.1990
@@ -413,6 +412,11 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2007
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Element
 Erlass
@@ -441,6 +445,11 @@ Art. 19 Abs. 2
 Art. 19 Abs. 3
 Art. 20
 Art. 7 Abs. 3, c
+Art. 7 Abs. 1
+Art. 15 Abs. 3
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 21 Abs. 2
 
 Änderung
 Erstfassung
@@ -464,6 +473,11 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -497,6 +511,11 @@ BAG-Fundstelle
 05-125
 05-125
 06-122
+21-001
+21-001
+21-001
+21-001
+21-001
 
 9
 
@@ -512,6 +531,7 @@ Art. 3 Abs. 2
 Art. 4 Abs. 2
 Art. 5 Abs. 2
 Art. 7 Abs. 1
+Art. 7 Abs. 1
 Art. 7 Abs. 3, b
 Art. 7 Abs. 3, c
 Art. 9
@@ -523,12 +543,16 @@ Art. 13 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 2
 Art. 15 Abs. 3
+Art. 15 Abs. 3
 Art. 16
 Art. 16a
 Art. 18
 Art. 19 Abs. 2
 Art. 19 Abs. 3
 Art. 20
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 21 Abs. 2
 Art. 21 Abs. 2
 
 Beschluss
@@ -540,6 +564,7 @@ Beschluss
 26.10.2005
 26.10.2005
 10.03.1993
+16.12.2020
 26.10.2005
 25.10.2006
 26.10.2005
@@ -551,13 +576,17 @@ Beschluss
 26.10.2005
 26.10.2005
 26.10.2005
+16.12.2020
 26.10.2005
 26.10.2005
 26.10.2005
 26.10.2005
 26.10.2005
 26.10.2005
+16.12.2020
+16.12.2020
 10.03.1993
+16.12.2020
 
 Inkrafttreten
 01.10.1990
@@ -568,6 +597,7 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.1993
+01.03.2021
 01.01.2006
 01.01.2007
 01.01.2006
@@ -579,13 +609,17 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2006
+01.03.2021
 01.01.2006
 01.01.2006
 01.01.2006
 01.01.2006
 01.01.2006
 01.01.2006
+01.03.2021
+01.03.2021
 01.01.1993
+01.03.2021
 
 Änderung
 Erstfassung
@@ -598,6 +632,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -608,7 +643,11 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -624,6 +663,7 @@ BAG-Fundstelle
 05-125
 05-125
 1993 d 218 | f 231
+21-001
 05-125
 06-122
 05-125
@@ -635,10 +675,14 @@ BAG-Fundstelle
 05-125
 05-125
 05-125
+21-001
 05-125
 05-125
 05-125
 05-125
 05-125
 05-125
+21-001
+21-001
 1993 d 218 | f 231
+21-001
