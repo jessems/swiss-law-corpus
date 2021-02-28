@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20210101-it-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20210301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente la riduzione dei rischi nell’utilizzazione <br>di de
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, <br>ORRPChim)
 
-del 18 maggio 2005 (Stato 1° gennaio 2021)
+del 18 maggio 2005 (Stato 1° marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1551,9 +1551,12 @@ Allegato 1.10
 
 <sup>2</sup> L’etichetta deve essere scritta in almeno due lingue ufficiali, in modo visibile, leggibile e indelebile.
 
-## 4 Disposizione transitoria della modifica del 31 ottobre 2018
+## 4 Disposizione transitoria della modifica del 1° febbraio 2021
 
-Le sostanze che in virtù del regolamento (UE) 2018/675[^71] sono ora elencate nell’allegato XVII appendici 1–6 del regolamento EU-REACH nonché le sostanze e i preparati che contengono sostanze di questo tipo possono essere forniti al grande pubblico fino al 31 maggio 2019.
+Le seguenti sostanze che in virtù del regolamento (UE) 2020/2096[^71] sono ora elencate nell’allegato XVII appendici 1–6 del regolamento EU-REACH nonché le sostanze e i preparati che contengono sostanze di questo tipo possono essere forniti al grande pubblico fino alle seguenti date:
+
+- a. fino al 4 luglio 2021: le sostanze pirocatecolo (CAS 120-80-9), acetaldeide (CAS 75-07-0), spirodiclofen (CAS 148477-71-8), 2-benzil-2-dimetilammino-4′-morfolinobutirofenone (CAS 119313-12-1), propiconazolo (CAS 60207-90-1) e 1-vinilimidazolo (CAS 1072-63-5);
+- b. fino al 30 settembre 2021: tutte le sostanze non contemplate dalla lettera a.
 
 Allegato 1.11
 
@@ -1971,9 +1974,7 @@ L’immissione sul mercato per l’impiego delle sostanze elencate al numero 5 e
 | 35. | Acido 1,2- <br>benzenedicarbossilico, esteri alchilici di-C7- 11-ramificati e lineari n. CE 271-084-6<br>n. CAS 68515-42-4 | Tossico per la riproduzione (categoria 1B) | 2 novembre 2023 | – | – |
 | 36. | Acido 1,2- <br>benzendicarbossilico, dipentilestere, ramificato e lineare <br>n. CE 284-032-2 n. CAS 84777-06-0 | Tossico per la riproduzione (categoria 1B) | 2 novembre 2023 | – | – |
 | 37. | Ftalato di bis(2-metossietile) n. CE 204-212-6 n. CAS 117-82-8 | Tossico per la riproduzione (categoria 1B) | 2 novembre 2023 | – | – |
-
 | N. di registrazione | Sostanza | Proprietà intrinseche alla base dei divieti | Periodo di transizione | Impieghi o categorie di impiego esentati | Periodi di revisione |
-|---|---|---|---|---|---|
 | 38. | Dipentilftalato n. CE 205-017-9 n. CAS 131-18-0 | Tossico per la riproduzione (categoria 1B) | 2 novembre 2023 | – | – |
 | 39. | N-pentilisopentilftalato <br>n. CE —<br>n. CAS 776297-69-9 | Tossico per la riproduzione (categoria 1B) | 2 novembre 2023 | – | – |
 | 40. | Olio di antracene<br>n. CE 292-602-7 <br>n. CAS 90640-80-5 | Cancerogeno (categoria 1B), se il contenuto di benzo[a]pirene supera lo 0,005 %,<br>PBT, vPvB | 2 febbraio 2024 | – | – |
@@ -1987,9 +1988,7 @@ L’immissione sul mercato per l’impiego delle sostanze elencate al numero 5 e
 | 48. | Perborato di sodio; acido perborico, sale di sodio<br>n. CE 239-172-9; <br>234-390-0 <br>n. CAS — | Tossico per la riproduzione (categoria 1B) | 2 febbraio 2024 | – | – |
 | 49. | Perossometaborato di sodio<br>n. CE 231-556-4 <br>n. CAS 7632-04-4 | Tossico per la riproduzione (categoria 1B) | 2 febbraio 2024 | – | – |
 | 50. | 5-sec-butil-2-(2,4-dimetilcicloes-3-en-1-il)-5- metil-1,3-diossano [1], 5-sec-butil-2-(4,6-dimetilcicloes-3-en-1-il)-5-metil-1,3-diossano [2] (comprendenti qualsiasi singolo stereoisomero di [1] e [2] o qualsiasi combinazione degli stessi)<br>n. CE — <br>n. CAS — | vPvB | 2 maggio 2024 | – | – |
-
 | N. di registrazione | Sostanza | Proprietà intrinseche alla base dei divieti | Periodo di transizione | Impieghi o categorie di impiego esentati | Periodi di revisione |
-|---|---|---|---|---|---|
 | 51. | 2-(2H-benzotriazol-2-il)-4,6-diterzpentilfenolo <br>(UV-328)<br>n. CE 247-384-8 <br>n. CAS 25973-55-1 | PBT, vPvB | 2 agosto 2024 | – | – |
 | 52. | 2,4-di-terz-butil-6-<br>(5-clorobenzotriazol-2-il) fenolo <br>(UV-327)<br>n. CE 223-383-8 <br>n. CAS 3864-99-1 | vPvB | 2 agosto 2024 | – | – |
 | 53. | 2-(2H-benzotriazol-<br>2-il)-4-(terz-butil)-6-(sec- butil)fenolo <br>(UV-350)<br>n. CE 253-037-1 <br>n. CAS 36437-37-3 | vPvB | 2 agosto 2024 | – | – |
@@ -4554,11 +4553,11 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 [^64]: L’elenco degli Stati è disponibile su Internet all’indirizzo www.icao.int > Au sujet de l’OACI > Liste – États membres de l’OACI.
 [^65]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli (direttiva quadro), GU L 263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2017/1347, modificato dalla GU L 192 del 24.7.2017, pag. 1.
 [^66]: In vigore dal 1° giu. 2021 (RU 2019 1495).
-[^67]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dic. 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato l’ultima volta dal regolamento (UE) 2018/675, GU L 114 del 4.5.2018, pag. 4.
-[^68]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento (UE) 2018/669, GU L 115 del 4.5.2018, pag. 1.
+[^67]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2020/2096, GU L 425 del 16.12.2020, pag. 3.
+[^68]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2018/1182, GU L 261 dell’11.8.2020 pag. 2.
 [^69]: Cfr. nota al n. 1 cpv. 1.
 [^70]: RS 817.02
-[^71]: Regolamento (UE) 2018/675 della Commissione, del 2 maggio 2018, recante modifica delle appendici dell’allegato XVII del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH) per quanto riguarda le sostanze CMR, versione della GU L 114 del 4.5.2018, pag. 4.
+[^71]: Regolamento (UE) 2020/2096 della Commissione, del 15 dicembre 2020, recante modifica dell’allegato XVII del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), per quanto riguarda le sostanze cancerogene, mutagene o tossiche per la riproduzione (CMR), i dispositivi disciplinati dal regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio, gli inquinanti organici persistenti, determinate sostanze o miscele liquide, il nonilfenolo e i metodi di prova per i coloranti azoici, versione della GU L 425 del 16.12.2020, pag. 3.
 [^72]: Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati membri relative alla classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi, GU L 200 del 30.7.1999, pag. 1; modificata l’ultima volta dal regolamento (CE) n. 1272/2008, GU L 353 del 31.12.2008, pag. 1. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo http://eur-lex.europa.eu/.
 [^73]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pag. 3.
 [^74]: Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967, pag. 1; modificata l’ultima volta dalla direttiva 2009/2/CE, GU L 11 del 16.1.2009, pag. 6.

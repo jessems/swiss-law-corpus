@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinance of 18 May 2005 on the Reduction of Risks relating to the Use of Certain Particularly Dangerous Substances, Preparations and Articles (Chemical Risk Reduction Ordinance, ORRChem)"
 short: "ORRChem"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20210101-en-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20210301/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20210301-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Reduction of Risks relating to the Use of Certain Particula
 
 (Chemical Risk Reduction Ordinance, ORRChem)
 
-of 18 May 2005 (Status as of 1 January 2021)
+of 18 May 2005 (Status as of 1 March 2021)
 
 The Swiss Federal Council,
 
@@ -1546,9 +1546,12 @@ Annex 1.10
 
 <sup>2</sup> This marking must appear in at least two official languages, be clearly legible and indelible.
 
-## 4 Transitional Provision to the Amendment of 31 October 2018
+## 4 Transitional Provision to the Amendment of 1 February 2021
 
-Substances included by Regulation (EU) 2018/675[^72] in Annex XVII Appendices 1–6 of the EU REACH Regulation, and substances and preparations that contain such substances may not be supplied to the general public before 31 May 2019.
+The following substances included by Regulation (EU) 2020/2096[^72] in Annex XVII Appendices 1–6 of the EU REACH Regulation, and substances and preparations that contain such substances may continue to be supplied to the general public until the following dates:
+
+- a. until 4 July 2021: pyrocatechol (CAS 120-80-9), acetaldehyde (CAS 75-07-0), spirodiclofen (CAS 148477-71-8), 2-benzyl-2-dimethylamino-4′- morpholinobutyrophenone (CAS 119313-12-1), propiconazole (CAS 60207-90-1) and 1-vinylimidazole (CAS 1072-63-5);
+- b. until 30 September 2021: all substances that do not fall under letter a.
 
 Annex 1.11
 
@@ -4544,11 +4547,11 @@ For batteries in electrical and electronic equipment, Annex 2.15 applies.
 [^65]: The list of states can be found on the ICAO website at www.icao.int > About ICAO > List Member States.
 [^66]: Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive), OJ L 263 of 9.10.2007, p. 1; last amended by Regulation (EU) 2017/1347, OJ L 192 of 24.7.2017, p. 1.
 [^67]: In force from 1 June 2021 (AS 2019 1495).
-[^68]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1; last amended by Regulation (EU) 2018/675, OJ L 114 of 4.5.2018, p. 4.
+[^68]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1; last amended by Regulation (EU) 2020/2096, OJ L 125 of 16.12.2020, p. 3.
 [^69]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Regulation (EU) 2018/669, OJ L 115 of 4.5.2018, p. 1.
 [^70]: See footnote to No 1 para. 1.
 [^71]: SR 817.02
-[^72]: Commission Regulation (EU) 2018/675 of 2 May 2018 amending the Appendices to Annex XVII to Regulation (EC) No 1907/2006 of the European Parliament and of the Council concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH) as regards CMR substances, amended by OJ L 114 of 4.5.2018, p. 4.
+[^72]: Commission Regulation (EU) 2020/2096 of 15 December 2020 amending Annex XVII to Regulation (EC) No 1907/2006 of the European Parliament and of the Council concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), as regards carcinogenic, mutagenic or reproductive toxicant (CMR) substances, devices covered by Regulation (EU) 2017/745 of the European Parliament and of the Council, persistent organic pollutants, certain liquid substances or mixtures, nonylphenol and testing methods for azocolourants, last amended by OJ L 425 of 16.12.2020, p. 3.
 [^73]: Directive 1999/45/EC of the European Parliament and of the Council of 31 May 1999 on the approximation of the laws, regulations and administrative provisions of the Member States relating to the classification, packaging and labelling of dangerous preparations, OJ L 200, 30.7.1999, p. 1; last amended by Regulation (EC) No 1272/2008, OJ L 353, 31.12.2008, p. 1. The texts of the European Union legal documents mentioned in this Annex may be accessed at: http://eur-lex.europa.eu/
 [^74]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Regulation (EU) No 618/2012, OJ L 179, 11.7.2012, p. 3.
 [^75]: Council Directive 67/548/EEC of 27 June 1967 on the approximation of laws, regulations and administrative provisions relating to the classification, packaging and labelling of dangerous substances, OJ L 196, 16.8.1967, p. 1; last amended by Directive 2009/2/EC, OJ L 11, 16.1.2009, p. 6.
