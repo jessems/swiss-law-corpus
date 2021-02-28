@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.113"
 title: "Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen Verwaltung"
 lang: "de"
-version: "2019-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/141.113/versions/1356/show_as_json"
+version: "2021-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/141.113/versions/1506/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12844"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Arbeitszeit bei der kantonalen Verwaltung
 
-vom 19.08.2008 (Stand 01.07.2019)
+vom 19.08.2008 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -58,7 +58,7 @@ beschliesst:
 
 <sup>1</sup> Die Schalter und die Telefonzentrale sind von Montag bis Freitag zwischen 08.00 und 11.45 Uhr und zwischen 13.30 und 17.00 Uhr besetzt; vor Feiertagen bis 16.00 Uhr.
 
-<sup>2</sup> Die Departementsvorsteherin oder der Departementsvorsteher kann bei Bedarf die Öffnungszeiten im Einzelfall oder generell verlängern.
+<sup>2</sup> Die Departementsvorsteherin oder der Departementsvorsteher kann bei Bedarf die Öffnungszeiten im Einzelfall oder generell verlängern oder verkürzen. \*
 
 <sup>3</sup> Besprechungen sind mit gegenseitiger Terminabsprache auch ausserhalb der Schalteröffnungszeiten möglich.
 
@@ -210,7 +210,8 @@ Ursprüngliche Fundstelle: OGS 2008, 65 und 69
 Geändert durch:
 
 - Nachtrag vom 13. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 84),
-- Nachtrag vom 19. Februar 2019, in Kraft seit 1. Juli 2019 (OGS 2019, 20)
+- Nachtrag vom 19. Februar 2019, in Kraft seit 1. Juli 2019 (OGS 2019, 20),
+- Nachtrag vom 26. Februar (richtig Januar) 2021, in Kraft seit 1. März 2021 (OGS 2021, 10)
 
 OGS 2008, 65 und 69
 
@@ -222,6 +223,7 @@ OGS 2008, 65 und 69
 | 13.12.2016 | 01.01.2017 | Art. 3a | eingefügt | OGS 2016, 84 |
 | 19.02.2019 | 01.07.2019 | Art. 3 Abs. 2 | geändert | OGS 2019, 20 |
 | 19.02.2019 | 01.07.2019 | Art. 6 Abs. 1, k. | aufgehoben | OGS 2019, 20 |
+| 26.02.2021 | 01.03.2021 | Art. 4 Abs. 2 | geändert | OGS 2021, 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -230,6 +232,7 @@ OGS 2008, 65 und 69
 | Erlass | 19.08.2008 | 01.10.2008 | Erstfassung | OGS 2008, 65 und 69 |
 | Art. 3 Abs. 2 | 19.02.2019 | 01.07.2019 | geändert | OGS 2019, 20 |
 | Art. 3a | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 84 |
+| Art. 4 Abs. 2 | 26.02.2021 | 01.03.2021 | geändert | OGS 2021, 10 |
 | Art. 6 Abs. 1, k. | 19.02.2019 | 01.07.2019 | aufgehoben | OGS 2019, 20 |
 
 [^1]: GDB 141.11
