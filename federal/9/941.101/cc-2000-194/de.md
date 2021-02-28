@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/194"
 title: "Münzverordnung vom 12. April 2000 (MünzV)"
 short: "MünzV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2000-194-20190101-de-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2000-194-20210301-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Münzverordnung
 
 (MünzV)
 
-vom 12. April 2000 (Stand am 1. Januar 2019)
+vom 12. April 2000 (Stand am 1. März 2021)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 1, 4, 5 und 6 des Bundesgesetzes vom 22. Dezember 1999[^1] über die Währung und die Zahlungsmittel, <br>sowie auf Artikel 4 des Bundesgesetzes vom 4. Oktober 1974[^2] über Massnahmen zur Verbesserung des Bundeshaushaltes,
+gestützt auf die Artikel 4, 5 und 6 des Bundesgesetzes vom 22. Dezember 1999[^1] über die Währung und die Zahlungsmittel,[^2]
 
 verordnet:
 
@@ -70,11 +70,23 @@ Die Prägeprogramme für die Umlaufmünzen werden vom EFD im Einvernehmen mit de
 
 <sup>4</sup> Für Grossbezüger und Grosseinlieferer von Münzen können besondere Regelungen getroffen werden.
 
-###### Art. 6 Rückzug aus dem Verkehr
+###### Art. 6[^6] Rückzug aus dem Verkehr
 
-<sup>1</sup> Die Schweizerische Nationalbank entzieht dem Verkehr die unansehnlichen, beschädigten und ausser Kurs gesetzten Münzen.
+<sup>1</sup> Die Schweizerische Nationalbank entzieht die abgenützten, beschädigten und ausser Kurs gesetzten Münzen dem Verkehr.
 
-<sup>2</sup> Für unansehnliche Münzen ist der Nennwert zu vergüten; für beschädigte Münzen kann ein Abzug gemacht werden.
+<sup>2</sup> Für abgenützte und beschädigte Münzen ist der Nennwert zu vergüten.
+
+<sup>3</sup>
+
+Beschädigte Münzen werden von der Schweizerischen Nationalbank nur angenommen, wenn die folgenden Voraussetzungen erfüllt sind:
+
+- a. Eine Gefährdung des Personals durch die Arbeiten im Zusammenhang mit der Annahme und der Prüfung der Münzen kann ausgeschlossen werden.
+- b. Die beschädigten Münzen sind frei von Fremdstoffen und Fremdmaterialien.
+- c. Die beschädigten Münzen sind einzeln als Münzen erkennbar und automatenfähig.
+
+<sup>4</sup> Eingelieferte Münzen, die den Voraussetzungen nach Absatz 3 nicht entsprechen, übergibt die Schweizerischen Nationalbank der eidgenössischen Münzstätte. Diese entsorgt die Münzen fachgerecht. Der Einlieferer kann die Münzen auf eigene Kosten zurückfordern.
+
+<sup>5</sup> Die eidgenössische Münzstätte überprüft die eingelieferten Münzen im Verdachtsfall auf ihre Echtheit.
 
 ###### Art. 7 Gefälschte Münzen
 
@@ -86,23 +98,31 @@ Die Prägeprogramme für die Umlaufmünzen werden vom EFD im Einvernehmen mit de
 
 <sup>4</sup> Erweisen sich verdächtige Münzen als echt, so vergütet die Schweizerische Nationalbank ihren Nennwert.
 
+###### Art. 7a[^7] Vereinbarungen mit der Schweizerischen Nationalbank
+
+<sup>1</sup> Das EFD kann zur Regelung der Zusammenarbeit und der Koordination in den Bereichen der Münzausgabe und des Münzverkehrs mit der Schweizerischen Nationalbank Vereinbarungen abschliessen.
+
+<sup>2</sup> Es kann den Abschluss von administrativ-technischen Vereinbarungen, die keine bedeutenden finanziellen Aufwendungen verursachen, an die EFV delegieren.
+
 ###### Art. 8 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-- a. die Münzverordnung vom 19. November 1997[^6];
-- b. der Bundesratsbeschluss vom 1. April 1971[^7] über die Ausserkurssetzung der Silbermünzen;
-- c. die Verordnung vom 2. Juli 1980[^8] über die Auswechslung der Fünfrappenstücke.
+- a. die Münzverordnung vom 19. November 1997[^8];
+- b. der Bundesratsbeschluss vom 1. April 1971[^9] über die Ausserkurssetzung der Silbermünzen;
+- c. die Verordnung vom 2. Juli 1980[^10] über die Auswechslung der Fünfrappenstücke.
 
 ###### Art. 9 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2000 in Kraft.
 
 [^1]: SR 941.10
-[^2]: SR 611.010
+[^2]: Fassung gemäss Ziff. I der V vom 12. Dezember 2020, in Kraft seit 1. März 2021 (AS 2021 46).
 [^3]: Fassung gemäss Art. 2 der V vom 12. April 2006 über die Ausserkurssetzung der Einrappenstücke, in Kraft seit 1. Jan. 2007 (AS 2006 1799).
 [^4]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3149).
 [^5]: Fassung gemäss Anhang Ziff. 3 der Postorganisationsverordnung vom 24. Okt. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6089).
-[^6]: [AS 1997 2757, 1999 704 Ziff. II 32]
-[^7]: [AS 1971 366 1293]
-[^8]: [AS 1980 895, 1981 498]
+[^6]: Fassung gemäss Ziff. I der V vom 12. Dezember 2020, in Kraft seit 1. März 2021 (AS 2021 46).
+[^7]: Eingefügt durch Ziff. I der V vom 12. Dezember 2020, in Kraft seit 1. März 2021 (AS 2021 46).
+[^8]: [AS 1997 2757, 1999 704 Ziff. II 32]
+[^9]: [AS 1971 366 1293]
+[^10]: [AS 1980 895, 1981 498]
