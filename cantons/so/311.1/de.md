@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "311.1"
 title: "Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/78850/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200073/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15846"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über das kantonale Strafrecht
 und die Einführung des Schweizerischen
 Strafgesetzbuches
-Vom 14. September 1941 (Stand 1. Januar 2018)
+Vom 14. September 1941 (Stand 1. März 2021)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 335 und 391 des Schweizerischen Strafgesetzbuches
@@ -37,7 +37,6 @@ sind auch strafbar, sofern nicht nach dem Sinne der Vorschrift nur die vorsätzl
 
 § 3*
 Strafandrohungen
-1
 Die Strafandrohungen «Gefängnis» und «Gefängnis oder (mit) Busse»,
 mit oder ohne Angabe eines Höchstbetrages, in kantonalen Gesetzen und
 Verordnungen wird durch «Freiheitsstrafe bis zu drei Jahren oder Geldstrafe» ersetzt.
@@ -49,6 +48,7 @@ angedroht, liegt eine Übertretung vor. Die Artikel 104 - 109 StGB sind anwendba
 Droht ein kantonales Gesetz oder eine kantonale Verordnung Busse von
 mehr als 10'000 Franken an, so sind Artikel 34 - 36 StGB anwendbar; die
 Spezialgesetzgebung ist vorbehalten.
+1
 
 1)
 
@@ -72,11 +72,10 @@ Friedensrichters zu halten.*
 1.2.1. Übertretungen gegen Leib und Leben
 § 5
 Unterlassung der Anzeige in Notwehr und Notstand
+1
 Wer in der Notwehr oder in einem Notstand einen Menschen verletzt
 oder getötet hat und es unterlässt, den Vorfall ohne Verzögerung einer
 Polizeibehörde anzuzeigen, wird mit Busse bestraft.
-1
-
 § 6
 Unterlassung der Nothilfe
 1
@@ -91,8 +90,10 @@ wer andere davon abhält, Nothilfe zu leisten oder sie dabei stört,
 wird mit Haft oder Busse bestraft.
 § 7
 Niederkunfts-Verheimlichung
-1
 Die Mutter, die ihre Niederkunft verheimlicht, wird, sofern nicht Kindestötung (Art. 116 StGB) vorliegt, mit Haft oder Busse bestraft.
+
+1
+
 1.2.2. Übertretungen gegen das Vermögen
 § 8
 Verunreinigung von fremdem Eigentum
@@ -119,13 +120,14 @@ wird mit Haft oder Busse bestraft.
 
 § 10
 Feldfrevel
-1
 Wer nicht eingesammelte Feld- oder Gartenfrüchte oder Futter im Wert
 von nicht mehr als 10 Franken entwendet, wird auf Antrag mit Busse bestraft.
 2
 Übersteigt der Wert der entwendeten Früchte oder des Futters den Betrag von 10 Franken, so wird die Tat nach den Bestimmungen über Diebstahl oder Entwendung bestraft.
 3
 Hat der Täter aus Not gehandelt, so kann der Richter von einer Bestrafung Umgang nehmen.
+1
+
 § 11*
 1.2.3. Gefährdung der Jugend
 § 12
@@ -145,11 +147,12 @@ Schau stellt,
 wird, wenn nicht Artikel 197 StGB zutrifft, mit Haft oder Busse bestraft.*
 
 § 12bis* Abgabe alkoholischer Getränke an Minderjährige
-1
 Wer einer Person unter 18 Jahren gebrannte Wasser oder Alcopops abgibt, ohne die elterliche Obhut innezuhaben, wird mit Busse bestraft.
 2
 Wer einer Person unter 16 Jahren alkoholische Getränke abgibt, ohne die
 elterliche Obhut innezuhaben, wird mit Busse bestraft.
+1
+
 1.2.4. Gemeingefährliche Übertretungen
 § 13
 Gefährdung durch verbotenes Schiessen
@@ -186,13 +189,14 @@ Wer trotz erfolgter Warnung durch die Polizei es unterlässt, gefahrdrohende Ein
 wer an Stellen, wo Gefahr für Personen besteht, Gruben, Brücken, Kellereingänge und dergleichen zur Nachtzeit offenlässt,
 3
 wird mit Haft oder Busse bestraft.
-
 § 17*
+
 § 18
 Störung des Verkehrs
-1
 Wer das freie und sichere Befahren oder Begehen der öffentlichen Strassen und Wege gefährdet, insbesondere durch Aufstellen, Verlegen oder
 Liegenlassen von Gegenständen, wird mit Haft oder Busse bestraft.
+1
+
 § 19
 Vernachlässigung eines Geisteskranken
 1
@@ -294,7 +298,6 @@ andern missbraucht,
 wer mit seinem Radioapparat oder einer ähnlichen Einrichtung die Nachbarschaft stört, sofern nicht eine strengere Strafbestimmung in Anwendung kommt,
 3
 wird mit Haft bis 8 Tage oder Busse bis 100 Franken bestraft.
-
 1
 
 § 27
@@ -356,6 +359,16 @@ oder Busse bestraft.
 
 1
 
+§ 31bis* Feuerverbot
+Wer ein Feuerverbot nach § 39bis des Gesetzes über die Kantonspolizei
+vom 23. September 19901) missachtet, wird mit Busse bestraft.
+
+1
+
+§ 31ter* Flugverbot
+1
+Wer ein Flugverbot nach § 39ter des Gesetzes über die Kantonspolizei vom
+23. September 19902) missachtet, wird mit Busse bestraft.
 § 32
 
 Weigerung der Namensangabe, Irreführung von Behörden und
@@ -389,8 +402,17 @@ oder Busse bestraft.
 2.1. Zuständigkeit und Verfahren
 § 37*
 
+1)
+2)
+
 …
 
+BGS 511.11.
+BGS 511.11.
+
+7
+
+311.1
 § 38*
 
 …
@@ -408,32 +430,26 @@ c)*
 …
 d)*
 …
-
-1a)
-
-7
-
-311.1
 e)*
+…
 f)*
+…
 g)*
-
-…
-…
 Verfügung über Geldstrafen, Bussen und Einziehungen (Art. 374
 Abs. 1 StGB);
+h)*
 …
+i)*
 …
+j)*
 …
+k)*
 …
+l)
 Bezeichnung des Facharztes zur Entgegennahme der Anzeige nach
 Artikel 120 StGB.
 
-h)*
-i)*
-j)*
-k)*
-l)
+1a)
 
 § 39bis* Zuständigkeit des Departementes des Innern
 Zum Entscheid über die Einschränkung oder Aufhebung eines Tätigkeitsverbotes oder eines Kontakt- und Rayonverbotes nach Artikel 67c Absätze
@@ -443,6 +459,7 @@ Zum Entscheid über die Einschränkung oder Aufhebung eines Tätigkeitsverbotes 
 
 § 40
 Zuständigkeit des Regierungsrates zum Erlass von Verordnungen
+1
 Der Regierungsrat erlässt die nötig werdenden Vollzugsverordnungen.
 2
 Er erlässt je eine Verordnung über
@@ -452,9 +469,6 @@ die Jugendrechtspflege;*
 …*
 5
 die Führung des Strafregisters (Art. 365 ff. StGB).*
-
-1
-
 § 41
 
 Zuständigkeit des Regierungsrates zum Erlass einer Verordnung
@@ -465,24 +479,22 @@ erlassen.2)
 § 42*
 § 43*
 
-…
-
-§ 44* Hinweis auf die Strafprozessordnung
-1
-Die Verfahrensvorschriften der Schweizerischen Strafprozessordnung3)
-sind anwendbar, soweit nicht in diesem oder einem andern Gesetz Sondervorschriften enthalten sind.
-
 1)
 2)
-3)
 
 8
 
+…
+
 SR 311.0.
 BGS 512.215.
-SR 312.0 .
 
 311.1
+§ 44* Hinweis auf die Strafprozessordnung
+1
+Die Verfahrensvorschriften der Schweizerischen Strafprozessordnung1)
+sind anwendbar, soweit nicht in diesem oder einem andern Gesetz Sondervorschriften enthalten sind.
+
 2.2. Die Jugendrechtspflege
 2.2.1. Organisation
 § 45*
@@ -554,6 +566,13 @@ SR 312.0 .
 
 …
 
+1)
+
+SR 312.0 .
+
+9
+
+311.1
 § 62*
 
 …
@@ -569,9 +588,7 @@ SR 312.0 .
 § 65*
 
 …
-9
 
-311.1
 § 66*
 
 …
@@ -643,37 +660,31 @@ SR 312.0 .
 3. Übergangs- und Schlussbestimmungen
 § 83
 Ergänzung des Gebührentarifs
-Die Gebühren (Staatsgebühren, Sitzungsgelder und Reiseentschädigungen) werden durch Verordnung des Regierungsrates festgesetzt.
-
 1
+Die Gebühren (Staatsgebühren, Sitzungsgelder und Reiseentschädigungen) werden durch Verordnung des Regierungsrates festgesetzt.
+10
 
+311.1
 § 84
 
 1)
 
-10
-
-1)
-
-Obsolet. Die Besoldung des Jugendanwalts richtet sich nach der Besoldungsverordnung des Kantonsrates; BGS 126.511.1.
-
-311.1
 § 85
 Übergangsbestimmung
-1
 Ist beim Inkrafttreten des Strafgesetzbuches ein Verfahren wegen einer
 Handlung anhängig, die das neue Gesetz nicht mit Strafe bedroht oder für
 die ein Strafausschliessungsgrund gilt, so ist das Verfahren einzustellen.
 2
 Ist beim Inkrafttreten des Strafgesetzbuches bei der Untersuchungsbehörde oder beim Gericht ein Verfahren wegen einer Handlung anhängig,
 die nach dem neuen Recht als Übertretung strafbar ist, so wird das Verfahren von den Behörden, die sich bereits damit befasst haben, zu Ende geführt.
+1
+
 § 86
 
-1)
+2)
 
 § 87
 Aufhebung gesetzlicher Bestimmungen
-1
 Auf den Zeitpunkt des Inkrafttretens werden alle mit diesem Gesetz in
 Widerspruch stehenden Vorschriften aufgehoben, insbesondere.
 a)
@@ -692,9 +703,12 @@ das Gesetz betreffend den bedingten Straferlass vom 29. Oktober
 f)
 das Gesetz über die Kompetenz des Regierungsrates betreffend
 Strafbestimmungen in Verordnungen vom 4. März 1865.
+
+1
+
 § 88
 
-2)
+3)
 
 § 89
 Inkrafttreten
@@ -704,7 +718,9 @@ Dieses Gesetz tritt mit dem 1. Januar 1942 in Kraft.
 
 1)
 2)
+3)
 
+Obsolet. Die Besoldung des Jugendanwalts richtet sich nach der Besoldungsverordnung des Kantonsrates; BGS 126.511.1.
 Obsolet. Die Besoldung des Jugendanwalts richtet sich nach der Besoldungsverordnung des Kantonsrates; BGS 126.511.1.
 Der Beschluss des Kleinen Rathes über die Sicherstellung der Aarebörder von
 Staad bis Olten vom 20. Hornung 1810 ist durch den RRB über den Schutz der
@@ -993,6 +1009,8 @@ Inkrafttreten
 27.08.2013
 27.08.2013
 05.07.2017
+06.05.2020
+06.05.2020
 
 01.01.2007
 01.01.2007
@@ -1002,6 +1020,8 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2018
+01.03.2021
+01.03.2021
 
 Element
 § 39 Abs. 1a),
@@ -1041,6 +1061,8 @@ g)
 § 12bis
 § 35
 § 39bis Abs. 1
+§ 31bis
+§ 31ter
 
 Änderung
 aufgehoben
@@ -1097,10 +1119,14 @@ totalrevidiert
 eingefügt
 aufgehoben
 geändert
+eingefügt
+eingefügt
 
 GS 2013, 36
 GS 2013, 36
 GS 2017, 36
+GS 2020, 21
+GS 2020, 21
 
 13
 
@@ -1141,6 +1167,11 @@ bis
 06.06.1971
 § 30ter
 16.03.2004
+§ 31bis
+06.05.2020
+ter
+§ 31
+06.05.2020
 § 34
 16.02.1992
 § 35
@@ -1178,8 +1209,7 @@ h)
 § 39 Abs. 1a),
 03.03.1991
 k)
-bis
-§ 39
+§ 39bis
 16.05.2006
 § 39bis Abs. 1
 05.07.2017
@@ -1193,10 +1223,6 @@ bis
 19.12.1958
 § 43
 03.03.1991
-§ 44
-10.03.2010
-§ 45
-13.03.1977
 
 14
 
@@ -1217,6 +1243,8 @@ Inkrafttreten
 01.10.1985
 01.07.1971
 31.08.2004
+01.03.2021
+01.03.2021
 01.07.1992
 01.01.2014
 01.01.1970
@@ -1241,6 +1269,8 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1250,6 +1280,8 @@ aufgehoben
 
 GS Fundstelle
 GS 2013, 36
+GS 2020, 21
+GS 2020, 21
 GS 2013, 36
 -
 
@@ -1308,8 +1340,6 @@ aufgehoben
 01.01.2007
 01.01.1963
 01.03.1992
-01.01.2011
-01.05.1977
 
 totalrevidiert
 geändert
@@ -1317,8 +1347,6 @@ geändert
 aufgehoben
 geändert
 aufgehoben
-aufgehoben
-totalrevidiert
 aufgehoben
 
 GS 2017, 36
@@ -1326,6 +1354,8 @@ GS 2017, 36
 
 311.1
 Element
+§ 44
+§ 45
 § 46
 § 47
 § 48
@@ -1365,6 +1395,8 @@ Element
 § 82
 
 Beschluss
+10.03.2010
+13.03.1977
 13.03.1977
 13.03.1977
 13.03.1977
@@ -1404,6 +1436,8 @@ Beschluss
 07.06.1970
 
 Inkrafttreten
+01.01.2011
+01.05.1977
 01.05.1977
 01.05.1977
 01.05.1977
@@ -1443,6 +1477,8 @@ Inkrafttreten
 01.01.1971
 
 Änderung
+totalrevidiert
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
