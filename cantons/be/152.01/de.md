@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201952/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/211121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der Verwaltung
 (Organisationsgesetz, OrG)
-vom 20.06.1995 (Stand 01.01.2021)
+vom 20.06.1995 (Stand 01.03.2021)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -104,31 +104,36 @@ und Klausurtagungen durch.
 3
 
 Jedes Mitglied des Regierungsrates kann jederzeit die Einberufung einer Sitzung verlangen.
+4
+
+Wenn die Umstände es erfordern, kann der Regierungsrat Geschäfte in Form
+von Telefon- oder Videokonferenzen oder mit anderen Mitteln wie schriftlich in
+Form eines Zirkulationsverfahrens verhandeln. *
 Art. 5
 Beschlussfassung
 1
-Zur gültigen Verhandlung müssen wenigstens vier Mitglieder des Regierungsrates anwesend sein.
-2
-
-Der Regierungsrat entscheidet mit Stimmenmehrheit. Ein Beschluss muss,
-um gültig zu sein, wenigstens drei Stimmen auf sich vereinigen. Stimmenthaltung ist nicht zulässig.
+Zur gültigen Verhandlung müssen wenigstens vier Mitglieder des Regierungsrates teilnehmen. *
 
 3
 
 152.01
 
+2
+
+Der Regierungsrat entscheidet mit Stimmenmehrheit. Ein Beschluss muss,
+um gültig zu sein, wenigstens die Stimmen von drei Mitgliedern auf sich vereinigen. Stimmenthaltung ist nicht zulässig. *
 3
 
 Die Regierungspräsidentin oder der Regierungspräsident stimmt mit. Bei
 Stimmengleichheit zählt ihre oder seine Stimme doppelt.
 4
 
-Die Beschlussfassung bei Katastrophen und in Notlagen richtet sich nach
-dem Gesetz über die Katastrophenhilfe und Gesamtverteidigung 1). *
+…*
+
 Art. 6
 Ausstand
 1
-Die Vorschriften des Personalgesetzes2) und des Gesetzes über die Verwaltungsrechtspflege3) über den Ausstand gelten sinngemäss auch für Mitglieder
+Die Vorschriften des Personalgesetzes1) und des Gesetzes über die Verwaltungsrechtspflege2) über den Ausstand gelten sinngemäss auch für Mitglieder
 des Regierungsrates.
 2
 
@@ -137,8 +142,8 @@ stellt keinen Ausstandsgrund dar.
 Art. 7
 Information
 1
-Der Regierungsrat informiert nach den Grundsätzen der Verfassung 4) und des
-Informationsgesetzes5).
+Der Regierungsrat informiert nach den Grundsätzen der Verfassung 3) und des
+Informationsgesetzes4).
 2
 
 Die Verhandlungen des Regierungsrates sind nicht öffentlich.
@@ -161,16 +166,11 @@ Repräsentationskredit
 1
 Der Regierungsrat verfügt über einen Repräsentationskredit. Dessen Höhe
 wird jährlich im Voranschlag festgelegt.
-
 1)
-
 2)
 3)
 4)
-5)
 
-Aufgehoben, jetzt Kantonales Bevölkerungsschutz- und Zivilschutzgesetz vom 24. 6. 2004, BSG
-521.1
 BSG 153.01
 BSG 155.21
 BSG 101.1
@@ -216,8 +216,8 @@ Art. 15
 Präsidialentscheide
 1
 In Fällen besonderer Dringlichkeit ordnet die Regierungspräsidentin oder der
-Regierungspräsident vorsorgliche Massnahmen an. Ist eine ordentliche oder
-ausserordentliche Verhandlung des Regierungsrates nicht möglich, so entscheidet sie oder er an dessen Stelle.
+Regierungspräsident vorsorgliche Massnahmen an. Ist eine Verhandlung des
+Regierungsrates nicht möglich, so entscheidet sie oder er an dessen Stelle. *
 2
 
 Die Regierungspräsidentin oder der Regierungspräsident kann im weiteren
@@ -225,7 +225,7 @@ ausnahmsweise für den Regierungsrat entscheiden, falls die Erledigungsweise
 nicht zweifelhaft sein kann.
 3
 
-Präsidialentscheide gemäss den Absätzen 1 und 2 müssen dem Regierungsrat ohne Verzug nachträglich zur Genehmigung unterbreitet werden.
+Präsidialentscheide gemäss den Absätzen 1 und 2 müssen dem Regierungsrat ohne Verzug nachträglich zur Kenntnisnahme unterbreitet werden. *
 
 5
 
@@ -798,8 +798,6 @@ b
 c
 d
 e
-f*
-g*
 
 den Geschäftsgang des Regierungsrates,
 die Organisation und die Aufgaben der Direktionen und der Staatskanzlei,
@@ -807,17 +805,15 @@ die Durchführung des Mitberichtsverfahrens,
 die Durchführung der Vernehmlassungsverfahren,
 die Wahl, Amtsdauer sowie Informations- und Meldepflichten von
 Kantonsvertreterinnen und Kantonsvertretern,
-die Einzelheiten der Sprachregelung im Verwaltungskreis Biel/Bienne und
+f * die Einzelheiten der Sprachregelung im Verwaltungskreis Biel/Bienne und
 für die regionalen Behörden im Verwaltungskreis Seeland,
-die Grundsätze der Tätigkeit kantonaler Dienststellen am Markt zur Randnutzung des Verwaltungsvermögens,
+g * die Grundsätze der Tätigkeit kantonaler Dienststellen am Markt zur Randnutzung des Verwaltungsvermögens,
 
 152.01
-h*
 
 16
 
-die Sicherung der Qualität der Verwaltungstätigkeit.
-
+h * die Sicherung der Qualität der Verwaltungstätigkeit.
 Art. 51
 Verhältnis zum bisherigen Recht
 1
@@ -826,8 +822,7 @@ gehen abweichenden Aufgabenzuteilungen und Bezeichnungen nach anderen
 im Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden Erlassen vor.
 2
 
-Der Regierungsrat bringt innert zweier Jahre seit dem Inkrafttreten des Gesetzes durch Verordnung die Aufgabenzuteilungen und Bezeichnungen von Organisationseinheiten in Gesetzen, Dekreten, Verordnungen und anderen Erlassen
-mit diesem Gesetz und seinen Ausführungsbestimmungen in Übereinstimmung.
+Der Regierungsrat bringt innert zweier Jahre seit dem Inkrafttreten des Gesetzes durch Verordnung die Aufgabenzuteilungen und Bezeichnungen von Organisationseinheiten in Gesetzen, Dekreten, Verordnungen und anderen Erlassen mit diesem Gesetz und seinen Ausführungsbestimmungen in Übereinstimmung.
 Art. 52
 Änderung von Erlassen
 1
@@ -1054,8 +1049,7 @@ Spiez, Einwohnergemeinde Frutigen, Einwohnergemeinde Kandergrund, Einwohnergemei
 a) * Einwohnergemeinde Beatenberg, Einwohnergemeinde Bönigen,
 Einwohnergemeinde Brienz (BE), Gemischte Gemeinde Brienzwiler,
 Einwohnergemeinde Därligen, Einwohnergemeinde Grindelwald,
-Einwohnergemeinde Gsteigwiler,
-Einwohnergemeinde Gündlischwand, Einwohnergemeinde Habkern, Einwohnergemeinde Hofstetten bei Brienz, Einwohnergemeinde Interlaken, Gemischte
+Einwohnergemeinde Gsteigwiler, Einwohnergemeinde Gündlischwand, Einwohnergemeinde Habkern, Einwohnergemeinde Hofstetten bei Brienz, Einwohnergemeinde Interlaken, Gemischte
 Gemeinde
 Iseltwald,
 Einwohnergemeinde
@@ -1098,10 +1092,7 @@ a) * Gemischte Gemeinde Belprahon, Gemischte Gemeinde Champoz,
 Gemischte Gemeinde Corcelles (BE), Einwohnergemeinde Court,
 Gemischte Gemeinde Crémines, Gemischte Gemeinde Eschert,
 Einwohnergemeinde Grandval, Gemischte Gemeinde Loveresse,
-Einwohnergemeinde
-Moutier,
-Einwohnergemeinde
-Perrefitte,
+Einwohnergemeinde Moutier, Einwohnergemeinde Perrefitte,
 Einwohnergemeinde Petit-Val, Einwohnergemeinde Rebévelier,
 Einwohnergemeinde Reconvilier, Gemischte Gemeinde Roches
 (BE), Einwohnergemeinde Saicourt, Gemischte Gemeinde Saules
@@ -1254,21 +1245,19 @@ Scheuren,
 Einwohnergemeinde
 Schwadernau,
 Einwohnergemeinde Sutz-Lattrigen, Einwohnergemeinde TwannTüscherz. Dazu kommt das Gebiet des Bielersees bis zur Kantonsgrenze Bern-Neuenburg.
-b) * Verwaltungskreis Seeland: Einwohnergemeinde Aarberg, Einwohnergemeinde Arch, Einwohnergemeinde Bargen (BE), Einwohnergemeinde Brüttelen, Einwohnergemeinde Büetigen, Einwohnergemeinde Bühl, Einwohnergemeinde Büren an der Aare, Einwohnergemeinde Diessbach bei Büren, Einwohnergemeinde Dotzigen, Einwohnergemeinde Epsach, Einwohnergemeinde Erlach, Einwohnergemeinde
-Finsterhennen, Einwohnergemeinde Gals, Einwohnergemeinde
-Gampelen, Einwohnergemeinde Grossaffoltern, Einwohnergemeinde
-Hagneck, Einwohnergemeinde Hermrigen, Einwohnergemeinde
-Jens, Einwohnergemeinde Ins, Einwohnergemeinde Kallnach,
-Einwohnergemeinde Kappelen, Einwohnergemeinde Leuzigen,
+b) * Verwaltungskreis
+Seeland:
 Einwohnergemeinde
-Lüscherz,
-Einwohnergemeinde
-Lyss,
-Einwohnergemeinde Meienried, Einwohnergemeinde Merzligen,
-Einwohnergemeinde Müntschemier, Einwohnergemeinde Oberwil bei
-Büren, Einwohnergemeinde Radelfingen, Einwohnergemeinde
-Rapperswil (BE), Einwohnergemeinde Rüti bei Büren, Einwohnergemeinde Schüpfen, Einwohnergemeinde Seedorf (BE), Einwohnergemeinde Siselen, Einwohnergemeinde Studen, Einwohnergemeinde
-Täuffelen, Gemischte Gemeinde Treiten, Einwohnergemeinde
+Aarberg,
+Einwohnergemeinde Arch, Einwohnergemeinde Bargen (BE),
+Einwohnergemeinde Brüttelen, Einwohnergemeinde Büetigen,
+Einwohnergemeinde Bühl, Einwohnergemeinde Büren an der Aare,
+Einwohnergemeinde Diessbach bei Büren, Einwohnergemeinde Dotzigen, Einwohnergemeinde Epsach, Einwohnergemeinde Erlach,
+Einwohnergemeinde Finsterhennen, Einwohnergemeinde Gals,
+Einwohnergemeinde Gampelen, Einwohnergemeinde Grossaffoltern,
+Einwohnergemeinde Hagneck, Einwohnergemeinde Hermrigen,
+Einwohnergemeinde Jens, Einwohnergemeinde Ins, Einwohnergemeinde Kallnach, Einwohnergemeinde Kappelen, Einwohnergemeinde Leuzigen, Einwohnergemeinde Lüscherz, Einwohnergemeinde
+Lyss, Einwohnergemeinde Meienried, Einwohnergemeinde Merzligen, Einwohnergemeinde Müntschemier, Einwohnergemeinde Oberwil bei Büren, Einwohnergemeinde Radelfingen, Einwohnergemeinde Rapperswil (BE), Einwohnergemeinde Rüti bei Büren, Einwohnergemeinde Schüpfen, Einwohnergemeinde Seedorf (BE), Einwohnergemeinde Siselen, Einwohnergemeinde Studen, Einwohnergemeinde Täuffelen, Gemischte Gemeinde Treiten, Einwohnergemeinde
 Tschugg, Gemischte Gemeinde Vinelz, Einwohnergemeinde Walperswil, Einwohnergemeinde Wengi, Einwohnergemeinde Worben.
 
 27
@@ -2874,6 +2863,20 @@ Inkrafttreten
 
 01.01.2021
 
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
 Element
 Art. A1-1 Abs. 1,
 26., a)
@@ -2895,6 +2898,12 @@ Art. A1-1 Abs. 1,
 22., a)
 Art. A2-1 Abs. 1,
 4., a)
+Art. 4 Abs. 4
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 4
+Art. 15 Abs. 1
+Art. 15 Abs. 3
 
 Änderung
 geändert
@@ -2938,6 +2947,20 @@ geändert
 
 20-140
 
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+
+21-103
+21-103
+21-103
+21-103
+21-103
+21-103
+
 152.01
 
 40
@@ -2946,7 +2969,13 @@ geändert
 Element
 Erlass
 Art. 2a
+Art. 4 Abs. 4
+Art. 5 Abs. 1
+Art. 5 Abs. 2
 Art. 5 Abs. 4
+Art. 5 Abs. 4
+Art. 15 Abs. 1
+Art. 15 Abs. 3
 Art. 16
 Art. 16 Abs. 1
 Art. 16 Abs. 2
@@ -2980,17 +3009,17 @@ Art. 28
 Art. 28
 Art. 28
 Art. 28
-Art. 28
-Art. 29
-Art. 29
-Art. 29
-Art. 29
-Art. 30
 
 Beschluss
 20.06.1995
 26.03.2002
+08.06.2021
+08.06.2021
+08.06.2021
 24.06.2004
+08.06.2021
+08.06.2021
+08.06.2021
 18.01.2016
 18.01.2016
 18.01.2016
@@ -3024,17 +3053,17 @@ Beschluss
 05.06.2005
 02.09.2009
 25.03.2013
-05.06.2019
-31.03.2008
-01.02.2012
-18.11.2013
-05.06.2019
-19.03.2014
 
 Inkrafttreten
 01.01.1996
 01.01.2005
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2005
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -3068,16 +3097,16 @@ Inkrafttreten
 01.01.2006
 01.01.2010
 01.01.2015
-01.01.2020
-01.12.2008
-01.01.2013
-01.07.2014
-01.01.2020
-01.01.2015
 
 Änderung
 Erstfassung
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 geändert
 Titel geändert
 geändert
@@ -3111,18 +3140,18 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 
 BAG-Fundstelle
 95-116
 03-115
+21-103
+21-103
+21-103
 04-100
+21-103
+21-103
+21-103
 16-048
 16-048
 16-048
@@ -3156,15 +3185,15 @@ BAG-Fundstelle
 05-106
 10-43
 14-80
-19-071
-08-102
-12-47
-14-44
-19-071
-14-81
 
 41
 Element
+Art. 28
+Art. 29
+Art. 29
+Art. 29
+Art. 29
+Art. 30
 Art. 30
 Art. 30 Abs. 1
 Art. 31
@@ -3204,15 +3233,15 @@ Art. 48d
 Art. 50 Abs. 1, f
 Art. 50 Abs. 1, g
 Art. 50 Abs. 1, h
-Titel T1
-Art. T1-1
-Art. T1-2
-Titel A1
-Art. A1-1
-Art. A1-1 Abs. 1
 
 152.01
 Beschluss
+05.06.2019
+31.03.2008
+01.02.2012
+18.11.2013
+05.06.2019
+19.03.2014
 05.06.2019
 23.01.2018
 19.04.2004
@@ -3252,14 +3281,14 @@ Beschluss
 11.06.2009
 26.03.2002
 26.03.2002
-05.06.2019
-05.06.2019
-05.06.2019
-12.11.2014
-12.11.2014
-28.10.2015
 
 Inkrafttreten
+01.01.2020
+01.12.2008
+01.01.2013
+01.07.2014
+01.01.2020
+01.01.2015
 01.01.2020
 01.12.2018
 01.01.2005
@@ -3299,17 +3328,17 @@ Inkrafttreten
 01.01.2011
 01.01.2005
 01.01.2005
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2015
-01.01.2015
-01.01.2016
 
 Änderung
 aufgehoben
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -3346,14 +3375,14 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+19-071
+08-102
+12-47
+14-44
+19-071
+14-81
 19-071
 18-074
 04-72
@@ -3393,15 +3422,15 @@ BAG-Fundstelle
 09-147 | 10-44
 03-115
 03-115
-19-071
-19-071
-19-071
-14-110
-14-110
-15-88
 
 152.01
 Element
+Titel T1
+Art. T1-1
+Art. T1-2
+Titel A1
+Art. A1-1
+Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1,
 1., a)
 Art. A1-1 Abs. 1,
@@ -3442,24 +3471,42 @@ Art. A1-1 Abs. 1,
 12.
 Art. A1-1 Abs. 1,
 12., a)
-Art. A1-1 Abs. 1,
-12., a)
-Art. A1-1 Abs. 1,
-12., a)
-Art. A1-1 Abs. 1,
-12., a)
 
 42
 Beschluss
+05.06.2019
+05.06.2019
+05.06.2019
+12.11.2014
+12.11.2014
+28.10.2015
 07.11.2012
 
 Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2015
+01.01.2015
+01.01.2016
 01.01.2013
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
+19-071
+19-071
+19-071
+14-110
+14-110
+15-88
 12-103
 
 08.08.2006
@@ -3614,32 +3661,14 @@ geändert
 
 03-116
 
-05.08.2008
-
-01.01.2010
-
-geändert
-
-08-104
-
-07.11.2012
-
-01.01.2013
-
-geändert
-
-12-103
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
-
 43
 Element
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+12., a)
+Art. A1-1 Abs. 1,
+12., a)
 Art. A1-1 Abs. 1,
 12., a)
 Art. A1-1 Abs. 1,
@@ -3680,24 +3709,42 @@ Art. A1-1 Abs. 1,
 22., a)
 Art. A1-1 Abs. 1,
 22., a)
-Art. A1-1 Abs. 1,
-22., a)
-Art. A1-1 Abs. 1,
-22., a)
-Art. A1-1 Abs. 1,
-22., a)
 
 152.01
 Beschluss
-16.11.2016
+05.08.2008
 
 Inkrafttreten
-01.01.2017
+01.01.2010
 
 Änderung
 geändert
 
 BAG-Fundstelle
+08-104
+
+07.11.2012
+
+01.01.2013
+
+geändert
+
+12-103
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+16.11.2016
+
+01.01.2017
+
+geändert
+
 16-081
 
 22.11.2017
@@ -3852,32 +3899,14 @@ geändert
 
 13-97
 
-22.11.2017
-
-01.01.2018
-
-geändert
-
-17-062
-
-06.11.2019
-
-01.01.2020
-
-geändert
-
-19-067
-
-16.12.2020
-
-01.01.2021
-
-geändert
-
-20-140
-
 152.01
 Element
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
+Art. A1-1 Abs. 1,
+22., a)
 Art. A1-1 Abs. 1,
 24., a)
 Art. A1-1 Abs. 1,
@@ -3919,24 +3948,42 @@ Art. A2-1 Abs. 1,
 3., a)
 Art. A2-1 Abs. 1,
 3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
-Art. A2-1 Abs. 1,
-3., a)
 
 44
 Beschluss
-08.08.2006
+22.11.2017
 
 Inkrafttreten
-01.01.2007
+01.01.2018
 
 Änderung
 geändert
 
 BAG-Fundstelle
+17-062
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
+16.12.2020
+
+01.01.2021
+
+geändert
+
+20-140
+
+08.08.2006
+
+01.01.2007
+
+geändert
+
 06-99
 
 06.11.2013
@@ -4095,30 +4142,6 @@ geändert
 
 08-105
 
-13.10.2009
-
-01.01.2010
-
-geändert
-
-09-107
-
-27.04.2010
-
-01.01.2011
-
-geändert
-
-10-42
-
-10.08.2010
-
-01.01.2011
-
-geändert
-
-10-110
-
 45
 Element
 Art. A2-1 Abs. 1,
@@ -4128,7 +4151,11 @@ Art. A2-1 Abs. 1,
 Art. A2-1 Abs. 1,
 3., a)
 Art. A2-1 Abs. 1,
-3., b)
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
+Art. A2-1 Abs. 1,
+3., a)
 Art. A2-1 Abs. 1,
 3., b)
 Art. A2-1 Abs. 1,
@@ -4144,11 +4171,7 @@ Art. A2-1 Abs. 1,
 Art. A2-1 Abs. 1,
 3., b)
 Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
-Art. A2-1 Abs. 1,
-4., a)
+3., b)
 Art. A2-1 Abs. 1,
 4., a)
 Art. A2-1 Abs. 1,
@@ -4170,15 +4193,39 @@ Art. A2-1 Abs. 1,
 
 152.01
 Beschluss
-28.10.2015
+13.10.2009
 
 Inkrafttreten
-01.01.2016
+01.01.2010
 
 Änderung
 geändert
 
 BAG-Fundstelle
+09-107
+
+27.04.2010
+
+01.01.2011
+
+geändert
+
+10-42
+
+10.08.2010
+
+01.01.2011
+
+geändert
+
+10-110
+
+28.10.2015
+
+01.01.2016
+
+geändert
+
 15-88
 
 06.11.2019
@@ -4333,32 +4380,14 @@ geändert
 
 16-081
 
-22.11.2017
-
-01.01.2018
-
-geändert
-
-17-062
-
-28.11.2018
-
-01.01.2019
-
-geändert
-
-18-100
-
-06.11.2019
-
-01.01.2020
-
-geändert
-
-19-067
-
 152.01
 Element
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
+Art. A2-1 Abs. 1,
+4., a)
 Art. A2-1 Abs. 1,
 4., a)
 Art. A2-1 Abs. 1,
@@ -4378,15 +4407,39 @@ Art. A2-1 Abs. 1,
 
 46
 Beschluss
-16.12.2020
+22.11.2017
 
 Inkrafttreten
-01.01.2021
+01.01.2018
 
 Änderung
 geändert
 
 BAG-Fundstelle
+17-062
+
+28.11.2018
+
+01.01.2019
+
+geändert
+
+18-100
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-067
+
+16.12.2020
+
+01.01.2021
+
+geändert
+
 20-140
 
 05.08.2008

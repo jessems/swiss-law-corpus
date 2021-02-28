@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201952/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/211121/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur l'organisation du Conseil-exécutif et de l'administration (Loi
 d'organisation, LOCA)
-du 20.06.1995 (état au 01.01.2021)
+du 20.06.1995 (état au 01.03.2021)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -104,33 +104,37 @@ fondamentaux.
 3
 
 Chaque membre du Conseil-exécutif peut en tout temps demander la convocation d'une séance.
+4
+
+Lorsque les circonstances l'exigent, le Conseil-exécutif peut délibérer des affaires par conférence téléphonique, par visioconférence ou par d'autres
+moyens tels que par écrit, à savoir par voie de circulation. *
 Art. 5
 Prise de décisions
 1
 Le Conseil-exécutif délibère valablement si quatre au moins de ses membres
-sont présents.
-2
-
-Le Conseil-exécutif prend ses décisions à la majorité des voix. Pour être valable, une décision doit réunir les voix de trois membres au moins. L'abstention
-n'est pas admise.
+participent. *
 
 3
 
 152.01
 
+2
+
+Le Conseil-exécutif prend ses décisions à la majorité des voix. Pour être valable, une décision doit réunir les voix de trois membres au moins. L'abstention
+n'est pas admise. *
 3
 
 Le président ou la présidente du gouvernement vote. En cas d'égalité des
 voix, son vote compte double.
 4
 
-En cas de catastrophe ou en situation d'urgence, les décisions sont arrêtées
-conformément à la loi sur les secours en cas de catastrophe et la défense gé nérale1). *
+…*
+
 Art. 6
 Récusation
 1
-Les dispositions de la loi sur le personnel 2) et de la loi sur la procédure et la
-juridiction administratives3) relatives à la récusation s'appliquent par analogie
+Les dispositions de la loi sur le personnel 1) et de la loi sur la procédure et la
+juridiction administratives2) relatives à la récusation s'appliquent par analogie
 aux membres du Conseil-exécutif.
 2
 
@@ -139,7 +143,7 @@ pas un motif de récusation.
 Art. 7
 Information
 1
-Le Conseil-exécutif informe le public sur ses activités conformément aux principes inscrits dans la Constitution4) et dans la loi sur l'information du public 5).
+Le Conseil-exécutif informe le public sur ses activités conformément aux principes inscrits dans la Constitution3) et dans la loi sur l'information du public 4).
 2
 
 Les délibérations du Conseil-exécutif ne sont pas publiques.
@@ -163,14 +167,10 @@ Crédit de représentation
 Le Conseil-exécutif dispose d'un crédit de représentation. Le montant en est
 défini chaque année dans le budget.
 1)
-
 2)
 3)
 4)
-5)
 
-Abrogée; actuellement L cantonale du 19. 3. 2014 sur la protection de la population et sur la
-protection civile ((LCPPCi); RSB 521.1
 Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01
 RSB 155.21
 RSB 101.1
@@ -221,7 +221,8 @@ Art. 15
 Décision présidentielle
 1
 Dans les cas d'urgence particulière, le président ou la présidente du gouvernement ordonne des mesures provisoires. S'il est impossible de réunir le
-Conseil-exécutif en séance ordinaire ou extraordinaire, le président ou la présidente décide en lieu et place du gouvernement.
+Conseil-exécutif en séance, le président ou la présidente décide en lieu et
+place du gouvernement. *
 2
 
 Le président ou la présidente du gouvernement peut en outre à titre exceptionnel décider en lieu et place du Conseil-exécutif s'il ne peut y avoir de doute
@@ -233,8 +234,8 @@ quant à la manière de régler l'affaire.
 
 3
 
-Les décisions présidentielles au sens du 1 er et du 2e alinéa sont soumises
-sans délai au Conseil-exécutif pour approbation.
+Les décisions présidentielles au sens des alinéas 1 et 2 sont soumises sans
+délai au Conseil-exécutif pour prise de connaissance. *
 4
 
 Le Conseil-exécutif peut déléguer au président ou à la présidente du gouvernement la compétence exclusive de régler des affaires de caractère formel.
@@ -527,9 +528,8 @@ Art. 38
 2
 
 Le territoire cantonal se subdivise en 26 districts: Aarberg, Aarwangen, BasSimmental, Berne, Berthoud, Bienne, Büren, Cerlier, Courtelary, Fraubrunnen,
-Frutigen, Gessenay, Haut-Simmental, Interlaken, Konolfingen, Laupen, Moutier,
-La Neuveville, Nidau, Oberhasli, Schwarzenburg, Seftigen, Signau, Thoune,
-Trachselwald, Wangen.
+Frutigen, Gessenay, Haut-Simmental, Interlaken, Konolfingen, Laupen, Moutier, La Neuveville, Nidau, Oberhasli, Schwarzenburg, Seftigen, Signau,
+Thoune, Trachselwald, Wangen.
 3
 
 L’appartenance des communes à un district et l’orthographe officielle de leurs
@@ -568,8 +568,8 @@ a
 région administrative du Jura bernois: arrondissement administratif du
 Jura bernois;
 b
-région administrative du Seeland: arrondissements administratifs de
-Biel/Bienne et du Seeland;
+région administrative du Seeland: arrondissements administratifs de Biel/
+Bienne et du Seeland;
 c
 région administrative de l’Emmental et de la Haute-Argovie: arrondissements administratifs de l’Emmental et de la Haute-Argovie;
 d
@@ -836,9 +836,6 @@ b
 c
 d
 e
-f*
-g*
-h*
 
 la marche de ses affaires,
 l'organisation et les tâches des Directions et de la Chancellerie d'Etat,
@@ -846,11 +843,10 @@ l'organisation des procédures de corapport,
 l'organisation des procédures de consultation,
 les modalités de désignation des représentants et des représentantes du
 canton, la durée de leur période de fonctions ainsi que le devoir d'information et de communication qui leur incombe,
-les détails de la réglementation relative à l’usage des langues dans l’arrondissement administratif de Biel/Bienne et, pour les autorités régionales, dans l’arrondissement administratif du Seeland,
-les principes régissant les activités des services cantonaux sur le marché
+f * les détails de la réglementation relative à l’usage des langues dans l’arrondissement administratif de Biel/Bienne et, pour les autorités régionales, dans l’arrondissement administratif du Seeland,
+g * les principes régissant les activités des services cantonaux sur le marché
 pour l’exploitation marginale du patrimoine administratif,
-l’assurance-qualité des activités de l’administration.
-
+h * l’assurance-qualité des activités de l’administration.
 Art. 51
 Rapport avec la législation antérieure
 1
@@ -1032,8 +1028,9 @@ a) Commune municipale de Brüttelen, Commune municipale d'Erlach,
 Commune municipale de Finsterhennen, Commune municipale de
 Gals, Commune municipale de Gampelen, Commune municipale
 d'Ins, Commune municipale de Lüscherz, Commune municipale de
-Müntschemier, Commune municipale de Siselen, Commune mixte de
-Treiten, Commune municipale de Tschugg, Commune mixte de Vinelz.
+Müntschemier, Commune municipale de Siselen, Commune mixte
+de Treiten, Commune municipale de Tschugg, Commune mixte de
+Vinelz.
 9. District germanophone de Fraubrunnen, ayant pour chef-lieu Fraubrunnen:
 a) * Commune municipale de Bätterkinden, Commune municipale de
 Deisswil bei Münchenbuchsee, Commune municipale de Diemerswil,
@@ -1306,9 +1303,12 @@ municipale de Heimberg, Commune municipale de Hilterfingen,
 Commune municipale de Homberg, Commune municipale de Horrenbach-Buchen, Commune municipale d'Oberhofen am Thunersee,
 Commune municipale d'Oberlangenegg, Commune municipale de
 Pohlern, Commune municipale de Reutigen, Commune municipale
-de Seftigen, Commune municipale de Sigriswil, Commune municipale de Steffisburg, Commune municipale de Stocken-Höfen, Commune municipale de Teuffenthal (BE), Commune municipale de Thierachern, Commune municipale de Thun, Commune municipale d'Uebeschi, Commune municipale d'Uetendorf, Commune municipale
-d'Unterlangenegg, Commune municipale d'Uttigen, Commune municipale de Wachseldorn, Commune municipale de Wattenwil, Commune municipale de Zwieselberg. Il comprend en outre les eaux du
-lac de Thoune touchant aux communes riveraines.
+de Seftigen, Commune municipale de Sigriswil, Commune municipale de Steffisburg, Commune municipale de Stocken-Höfen, Commune municipale de Teuffenthal (BE), Commune municipale de
+Thierachern, Commune municipale de Thun, Commune municipale
+d'Uebeschi, Commune municipale d'Uetendorf, Commune municipale d'Unterlangenegg, Commune municipale d'Uttigen, Commune
+municipale de Wachseldorn, Commune municipale de Wattenwil,
+Commune municipale de Zwieselberg. Il comprend en outre les eaux
+du lac de Thoune touchant aux communes riveraines.
 b) * Arrondissement administratif du Haut-Simmental et de Gessenay:
 Commune municipale de Boltigen, Commune municipale de Gsteig,
 Commune municipale de Lauenen, Commune municipale de Lenk,
@@ -2802,6 +2802,20 @@ Entrée en vigueur
 
 01.01.2021
 
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
 Elément
 
 Modification
@@ -2830,6 +2844,12 @@ Art. A1-1 al. 1,
 22., a)
 Art. A2-1 al. 1, 4.,
 a)
+Art. 4 al. 4
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 4
+Art. 15 al. 1
+Art. 15 al. 3
 
 modifié
 
@@ -2874,6 +2894,20 @@ modifié
 modifié
 
 20-140
+
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+
+21-103
+21-103
+21-103
+21-103
+21-103
+21-103
 
 41
 
@@ -2886,7 +2920,13 @@ Décision
 
 Texte législatif
 Art. 2a
+Art. 4 al. 4
+Art. 5 al. 1
+Art. 5 al. 2
 Art. 5 al. 4
+Art. 5 al. 4
+Art. 15 al. 1
+Art. 15 al. 3
 Art. 16
 Art. 16 al. 1
 Art. 16 al. 2
@@ -2919,16 +2959,16 @@ Art. 28
 Art. 28
 Art. 28
 Art. 28
-Art. 28
-Art. 28
-Art. 29
-Art. 29
-Art. 29
-Art. 29
 
 20.06.1995
 26.03.2002
+08.06.2021
+08.06.2021
+08.06.2021
 24.06.2004
+08.06.2021
+08.06.2021
+08.06.2021
 18.01.2016
 18.01.2016
 18.01.2016
@@ -2961,17 +3001,17 @@ Art. 29
 26.06.2003
 05.06.2005
 02.09.2009
-25.03.2013
-05.06.2019
-31.03.2008
-01.02.2012
-18.11.2013
-05.06.2019
 
 Entrée en vigueur
 01.01.1996
 01.01.2005
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2005
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -3004,12 +3044,6 @@ Entrée en vigueur
 01.01.2004
 01.01.2006
 01.01.2010
-01.01.2015
-01.01.2020
-01.12.2008
-01.01.2013
-01.07.2014
-01.01.2020
 
 Modification
 
@@ -3017,6 +3051,12 @@ Référence ROB
 
 première version
 introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
 modifié
 titre modifié
 modifié
@@ -3050,16 +3090,16 @@ modifié
 modifié
 modifié
 modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
 
 95-116
 03-115
+21-103
+21-103
+21-103
 04-100
+21-103
+21-103
+21-103
 16-048
 16-048
 16-048
@@ -3092,12 +3132,6 @@ abrogé
 03-112
 05-106
 10-43
-14-80
-19-071
-08-102
-12-47
-14-44
-19-071
 
 152.01
 
@@ -3107,6 +3141,12 @@ Elément
 
 Décision
 
+Art. 28
+Art. 28
+Art. 29
+Art. 29
+Art. 29
+Art. 29
 Art. 30
 Art. 30
 Art. 30 al. 1
@@ -3145,13 +3185,13 @@ Art. 48b
 Art. 48c
 Art. 48d
 Art. 50 al. 1, f
-Art. 50 al. 1, g
-Art. 50 al. 1, h
-Titre T1
-Art. T1-1
-Art. T1-2
-Titre A1
 
+25.03.2013
+05.06.2019
+31.03.2008
+01.02.2012
+18.11.2013
+05.06.2019
 19.03.2014
 05.06.2019
 23.01.2018
@@ -3190,14 +3230,14 @@ Titre A1
 26.03.2002
 07.03.2019
 11.06.2009
-26.03.2002
-26.03.2002
-05.06.2019
-05.06.2019
-05.06.2019
-12.11.2014
 
 Entrée en vigueur
+01.01.2015
+01.01.2020
+01.12.2008
+01.01.2013
+01.07.2014
+01.01.2020
 01.01.2015
 01.01.2020
 01.12.2018
@@ -3236,12 +3276,6 @@ Entrée en vigueur
 01.01.2005
 01.01.2020
 01.01.2011
-01.01.2005
-01.01.2005
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2015
 
 Modification
 
@@ -3251,6 +3285,12 @@ modifié
 abrogé
 modifié
 modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -3278,12 +3318,6 @@ modifié
 introduit
 introduit
 modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
 modifié
 introduit
 introduit
@@ -3292,6 +3326,12 @@ introduit
 introduit
 modifié
 
+14-80
+19-071
+08-102
+12-47
+14-44
+19-071
 14-81
 19-071
 18-074
@@ -3330,12 +3370,6 @@ modifié
 03-115
 19-049
 09-147 | 10-44
-03-115
-03-115
-19-071
-19-071
-19-071
-14-110
 
 43
 
@@ -3349,15 +3383,33 @@ Modification
 
 Référence ROB
 
+26.03.2002
+26.03.2002
+05.06.2019
+05.06.2019
+05.06.2019
+12.11.2014
 12.11.2014
 28.10.2015
 07.11.2012
 
 Entrée en vigueur
+01.01.2005
+01.01.2005
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2015
 01.01.2015
 01.01.2016
 01.01.2013
 
+Art. 50 al. 1, g
+Art. 50 al. 1, h
+Titre T1
+Art. T1-1
+Art. T1-2
+Titre A1
 Art. A1-1
 Art. A1-1 al. 1
 Art. A1-1 al. 1, 1.,
@@ -3397,17 +3449,23 @@ Art. A1-1 al. 1,
 Art. A1-1 al. 1,
 11., a)
 Art. A1-1 al. 1, 12.
-Art. A1-1 al. 1,
-12., a)
-Art. A1-1 al. 1,
-12., a)
-Art. A1-1 al. 1,
-12., a)
 
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
 modifié
 modifié
 modifié
 
+03-115
+03-115
+19-071
+19-071
+19-071
+14-110
 14-110
 15-88
 12-103
@@ -3549,32 +3607,12 @@ modifié
 01-54
 
 22.11.2017
-26.11.2003
 
 01.01.2018
-01.01.2004
 
-modifié
 modifié
 
 17-062
-03-116
-
-05.08.2008
-
-01.01.2010
-
-modifié
-
-08-104
-
-07.11.2012
-
-01.01.2013
-
-modifié
-
-12-103
 
 152.01
 
@@ -3588,11 +3626,17 @@ Modification
 
 Référence ROB
 
-06.11.2013
+26.11.2003
 
 Entrée en vigueur
-01.01.2014
+01.01.2004
 
+Art. A1-1 al. 1,
+12., a)
+Art. A1-1 al. 1,
+12., a)
+Art. A1-1 al. 1,
+12., a)
 Art. A1-1 al. 1,
 12., a)
 Art. A1-1 al. 1,
@@ -3633,12 +3677,30 @@ Art. A1-1 al. 1,
 22., a)
 Art. A1-1 al. 1,
 22., a)
-Art. A1-1 al. 1,
-22., a)
-Art. A1-1 al. 1,
-22., a)
-Art. A1-1 al. 1,
-22., a)
+
+modifié
+
+03-116
+
+05.08.2008
+
+01.01.2010
+
+modifié
+
+08-104
+
+07.11.2012
+
+01.01.2013
+
+modifié
+
+12-103
+
+06.11.2013
+
+01.01.2014
 
 modifié
 
@@ -3796,30 +3858,6 @@ modifié
 
 12-7
 
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
-
-22.11.2017
-
-01.01.2018
-
-modifié
-
-17-062
-
-06.11.2019
-
-01.01.2020
-
-modifié
-
-19-067
-
 45
 
 152.01
@@ -3832,11 +3870,17 @@ Modification
 
 Référence ROB
 
-16.12.2020
+06.11.2013
 
 Entrée en vigueur
-01.01.2021
+01.01.2014
 
+Art. A1-1 al. 1,
+22., a)
+Art. A1-1 al. 1,
+22., a)
+Art. A1-1 al. 1,
+22., a)
 Art. A1-1 al. 1,
 22., a)
 Art. A1-1 al. 1,
@@ -3876,12 +3920,30 @@ Art. A2-1 al. 1, 2.,
 b)
 Art. A2-1 al. 1, 3.,
 a)
-Art. A2-1 al. 1, 3.,
-a)
-Art. A2-1 al. 1, 3.,
-a)
-Art. A2-1 al. 1, 3.,
-a)
+
+modifié
+
+13-97
+
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
+
+06.11.2019
+
+01.01.2020
+
+modifié
+
+19-067
+
+16.12.2020
+
+01.01.2021
 
 modifié
 
@@ -4035,9 +4097,69 @@ modifié
 
 07-139
 
+152.01
+
+46
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 29.04.2008
 
+Entrée en vigueur
 01.01.2009
+
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+a)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 3.,
+b)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
 
 modifié
 
@@ -4059,69 +4181,9 @@ modifié
 
 09-107
 
-152.01
-
-46
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
 27.04.2010
 
-Entrée en vigueur
 01.01.2011
-
-Art. A2-1 al. 1, 3.,
-a)
-Art. A2-1 al. 1, 3.,
-a)
-Art. A2-1 al. 1, 3.,
-a)
-Art. A2-1 al. 1, 3.,
-a)
-Art. A2-1 al. 1, 3.,
-a)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 3.,
-b)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
 
 modifié
 
@@ -4279,9 +4341,49 @@ modifié
 
 13-97
 
+47
+
+152.01
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 13.11.2013
 
+Entrée en vigueur
 01.01.2014
+
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 4.,
+a)
+Art. A2-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 5.,
+a)
+Art. A2-1 al. 1, 5.,
+b)
+Art. A2-1 al. 1, 5.,
+c)
+Art. A2-1 al. 1, 5.,
+d)
+Art. A2-1 al. 1, 5.,
+d)
 
 modifié
 
@@ -4303,43 +4405,9 @@ modifié
 
 17-062
 
-47
-
-152.01
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
 28.11.2018
 
-Entrée en vigueur
 01.01.2019
-
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 4.,
-a)
-Art. A2-1 al. 1, 5.,
-a)
-Art. A2-1 al. 1, 5.,
-a)
-Art. A2-1 al. 1, 5.,
-a)
-Art. A2-1 al. 1, 5.,
-b)
-Art. A2-1 al. 1, 5.,
-c)
-Art. A2-1 al. 1, 5.,
-d)
-Art. A2-1 al. 1, 5.,
-d)
 
 modifié
 
