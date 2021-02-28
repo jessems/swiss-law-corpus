@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "813.133"
 title: "Verordnung über die Kantonale Kommission für Gesundheitsförderungs- und Suchtfragen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192549/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20112"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Kantonale Kommission für Gesundheitsförderungs- und
 Suchtfragen (GSKV)
-vom 19.09.2007 (Stand 01.01.2021)
+vom 19.09.2007 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 37 des Gesetzes vom 20. Juni 1995 über die Organisation
@@ -52,12 +52,11 @@ je eine Vertreterin oder ein Vertreter der Partner der Suchthilfe aus den
 Leistungsbereichen Beratung und Therapie, Sozialtherapie, Substitution,
 Schadensminderung sowie Wohnen und Arbeit,
 je eine Vertreterin oder ein Vertreter der regionalen Plattformen,
-je eine Vertreterin oder ein Vertreter der Direktion für Inneres und Justiz,
-der Bildungs- und Kulturdirektion und der Sicherheitsdirektion,
+je eine Vertreterin oder ein Vertreter der Bildungs- und Kulturdirektion, der
+Direktion für Inneres und Justiz und der Sicherheitsdirektion,
 eine Vertreterin oder ein Vertreter der Partner der Suchtmedizin,
 eine Vertreterin oder ein Vertreter der Partner der Psychiatrie,
-eine Vertreterin oder ein Vertreter der Partner der Gesundheitsförderung
-und Prävention,
+Vertreterinnen und Vertreter des Amts für Integration und Soziales,
 Vertreterinnen und Vertreter der Gesundheits-, Sozial- und Integrationsdirektion,
 weitere Mitglieder.
 
@@ -76,7 +75,8 @@ intensiv mit Gesundheitsförderungs- und Suchtfragen befassen.
 Art. 3 *
 Wahl und Konstituierung *
 1
-Der Regierungsrat wählt auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion die Präsidentin oder den Präsidenten der Kommission. Die Gesundheits-, Sozial- und Integrationsdirektion wählt die weiteren Kommissionsmitglieder. *
+Der Regierungsrat ernennt die Kommissionsmitglieder auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion für eine Amtsdauer von vier
+Jahren. *
 2
 
 Das Vizepräsidium kann mit zwei Personen besetzt werden. Im Übrigen konstituiert sich die Kommission selbst. *
@@ -139,7 +139,9 @@ auch ein beauftragtes Mitglied zeichnungsberechtigt erklärt werden.
 Art. 10 *
 Entschädigung
 1
-Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen1). *
+Die Entschädigung der Kommissionsmitglieder richtet sich unter Vorbehalt
+von Absatz 2 nach der Verordnung vom 2. Juli 1980 über die Taggelder und
+Reiseentschädigungen der Mitglieder staatlicher Kommissionen 1). *
 2
 
 …*
@@ -251,6 +253,13 @@ Beschluss
 18.11.2020
 18.11.2020
 18.11.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 Inkrafttreten
 01.01.2008
@@ -288,6 +297,13 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Element
 Erlass
@@ -325,6 +341,13 @@ Art. 11 Abs. 1, d
 Art. 11 Abs. 1, f
 Art. 11 Abs. 1, g
 Art. 12 Abs. 1
+Art. 1 Abs. 1
+Art. 2 Abs. 1, c
+Art. 2 Abs. 1, f
+Art. 3 Abs. 1
+Art. 4 Abs. 3
+Art. 8 Abs. 1
+Art. 10 Abs. 1
 
 Änderung
 Erstfassung
@@ -356,6 +379,13 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -399,22 +429,69 @@ BAG-Fundstelle
 20-126
 20-126
 20-126
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 
 813.133
+Beschluss
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 6
+Inkrafttreten
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
+Element
+Art. 11 Abs. 1, c
+Art. 11 Abs. 1, d
+Art. 11 Abs. 1, f
+Art. 11 Abs. 1, g
+Art. 12 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-001
+21-001
+21-001
+21-001
+21-001
+
+7
+
+813.133
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 1 Abs. 1
+Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 2
 Art. 2
 Art. 2 Abs. 1, a
 Art. 2 Abs. 1, c
+Art. 2 Abs. 1, c
 Art. 2 Abs. 1, d
 Art. 2 Abs. 1, e
+Art. 2 Abs. 1, f
 Art. 2 Abs. 1, f
 Art. 2 Abs. 1, g
 Art. 2 Abs. 1, h
@@ -422,99 +499,117 @@ Art. 3
 Art. 3
 Art. 3
 Art. 3 Abs. 1
+Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 3 Abs. 2
 Art. 3 Abs. 3
 Art. 4 Abs. 1
 Art. 4 Abs. 3
+Art. 4 Abs. 3
 Art. 6 Abs. 1
 Art. 7 Abs. 1
 Art. 8 Abs. 1
+Art. 8 Abs. 1
 Art. 10
+Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 11 Abs. 1, b
 Art. 11 Abs. 1, c
+Art. 11 Abs. 1, c
+Art. 11 Abs. 1, d
 Art. 11 Abs. 1, d
 Art. 11 Abs. 1, f
-Art. 11 Abs. 1, g
-Art. 11 Abs. 1, g
-Art. 12 Abs. 1
+Art. 11 Abs. 1, f
 
 Beschluss
 19.09.2007
 18.11.2020
+16.12.2020
 18.11.2020
 02.04.2008
 24.10.2012
 18.11.2020
 18.11.2020
+16.12.2020
 18.11.2020
 18.11.2020
 18.11.2020
+16.12.2020
 18.11.2020
 18.11.2020
 02.04.2008
 02.04.2008
 18.11.2020
 18.11.2020
+16.12.2020
 24.10.2012
 18.11.2020
 18.11.2020
 24.10.2012
 18.11.2020
+16.12.2020
 18.11.2020
 18.11.2020
 18.11.2020
+16.12.2020
 29.10.2014
 18.11.2020
+16.12.2020
 18.11.2020
 18.11.2020
 24.10.2012
 18.11.2020
+16.12.2020
 18.11.2020
+16.12.2020
 18.11.2020
-24.10.2012
-18.11.2020
-18.11.2020
+16.12.2020
 
 Inkrafttreten
 01.01.2008
 01.01.2021
+01.03.2021
 01.01.2021
 01.07.2008
 01.01.2013
 01.01.2021
 01.01.2021
+01.03.2021
 01.01.2021
 01.01.2021
 01.01.2021
+01.03.2021
 01.01.2021
 01.01.2021
 01.07.2008
 01.07.2008
 01.01.2021
 01.01.2021
+01.03.2021
 01.01.2013
 01.01.2021
 01.01.2021
 01.01.2013
 01.01.2021
+01.03.2021
 01.01.2021
 01.01.2021
 01.01.2021
+01.03.2021
 01.01.2015
 01.01.2021
+01.03.2021
 01.01.2021
 01.01.2021
 01.01.2013
 01.01.2021
+01.03.2021
 01.01.2021
+01.03.2021
 01.01.2021
-01.01.2013
-01.01.2021
-01.01.2021
+01.03.2021
 
 Änderung
 Erstfassung
@@ -528,10 +623,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
+Titel geändert
 geändert
 Titel geändert
-Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -549,43 +651,87 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
 geändert
 geändert
 
 BAG-Fundstelle
 07-98
 20-126
+21-001
 20-126
 08-41
 12-99
 20-126
 20-126
+21-001
 20-126
 20-126
 20-126
+21-001
 20-126
 20-126
 08-41
 08-41
 20-126
 20-126
+21-001
 12-99
 20-126
 20-126
 12-99
 20-126
+21-001
 20-126
 20-126
 20-126
+21-001
 14-106
 20-126
+21-001
 20-126
 20-126
 12-99
 20-126
+21-001
 20-126
+21-001
 20-126
+21-001
+
+813.133
+Element
+Art. 11 Abs. 1, g
+Art. 11 Abs. 1, g
+Art. 11 Abs. 1, g
+Art. 12 Abs. 1
+Art. 12 Abs. 1
+
+8
+Beschluss
+24.10.2012
+18.11.2020
+16.12.2020
+18.11.2020
+16.12.2020
+
+Inkrafttreten
+01.01.2013
+01.01.2021
+01.03.2021
+01.01.2021
+01.03.2021
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
 12-99
 20-126
+21-001
 20-126
+21-001
