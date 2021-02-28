@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.612"
 title: "Verordnung über die Führung des informatisierten Grundbuchs"
 lang: "fr"
-version: "2014-06-27"
-source: "https://www.lexfind.ch/tolv/97080/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19104"
 format: "pdf"
 ---
@@ -13,16 +13,18 @@ format: "pdf"
 
 Ordonnance
 sur la tenue du registre foncier informatisé
-du 17.10.2012 (état 27.06.2014)
+du 17.10.2012 (état 01.03.2021)
 
 Le Conseil d'Etat du canton du Valais
-vu les articles 942 alinéas 3 et 4, 949a, 953 et 970 du Code civil suisse
-(CC);
-vu les articles 2, 8, 13, 26 et suivants et 159 et suivants de l’Ordonnance
-sur le registre foncier du 23 septembre 2011 (ORF);
-vu l’articles 73 et 76 de la loi cantonale d’application du Code civil suisse du
-24 mars 1998 (LACC);
-sur la proposition du Département de l’économie, de l’énergie et du territoire,
+vu les articles 942 alinéas 3 et 4, 949a à 949d, 953 et 970 du Code civil
+suisse (CC);
+vu les articles 2, 3, 8, 13, 26 et suivants, 32, 38 et suivants, 86 alinéa 3 et
+159 et suivants de l’Ordonnance sur le registre foncier du 23 septembre
+2011 (ORF);
+vu l’article 28 de l’ordonnance cantonale sur le registre foncier du 5 novembre 2014 (OcRF);
+vu les articles 73 et 76 de la loi cantonale d’application du Code civil suisse
+du 24 mars 1998 (LACC);
+sur la proposition du département en charge du registre foncier, *
 ordonne:
 
 1 Dispositions générales
@@ -121,6 +123,74 @@ un émolument calculé selon le nombre d’appels, conformément à l’annexe
 2.
 1
 
+3a Communications et transactions électroniques *
+Art. 7a *
+
+Organisation
+
+Le service est compétent pour la mise en place et la gestion des commu nications et des transactions électroniques avec les registres fonciers. Il
+peut déléguer ses tâches conformément à l’article 949d CC.
+1
+
+Art. 7b *
+
+Champ d’application
+
+Les communications et transactions électroniques comprennent les requêtes transmises aux registres fonciers et les notifications aux parties par
+les registres fonciers selon l’article 38 ORF.
+1
+
+Sont notamment applicables: les articles 3 (équivalence des formes), 32
+(établissement d’extraits), 39 à 45 (déroulement et automatisation) et 86
+alinéa 3 (légalisation des signatures) ORF, les directives et règlements du
+DFJP et les modèles de l’OFRF (art. 40 al. 2 et 41 ORF), ainsi que la législation sur l’établissement d’actes authentiques électroniques et la légalisation électronique. Les directives du service règlent les modalités.
+2
+
+Art. 7c *
+
+Droit d’accès et procédure
+
+Seuls les titulaires d’un droit à un accès étendu, au sens de l’article 4 de
+la présente ordonnance, peuvent communiquer et conduire des transactions par voie électronique avec les registres fonciers.
+1
+
+Les utilisateurs ont l’obligation de conclure avec le service une convention
+qui règle les détails, notamment le cercle des bénéficiaires du droit d’accès
+et, cas échéant, les droits octroyés ou données qui sont rendues accessibles à ces personnes.
+2
+
+3
+
+211.612
+Les requêtes électroniques peuvent être transmises aux registres fonciers, conformément à l'article 40 alinéa 1 ORF, par l'intermédiaire de plateformes de messagerie, au sens des articles 2 et 4 OCEl-PCPP, ou par l’intermédiaire des pages Internet de la Confédération ou du Canton.
+3
+
+Art. 7d *
+
+Réquisitions
+
+Les réquisitions peuvent être transmises au registre foncier soit exclusivement sur support papier, soit intégralement par voie électronique.
+1
+
+Les requêtes sont réputées être parvenues à l’office au moment indiqué
+dans la quittance de réception délivrée par la plateforme de messagerie
+(art. 43 ORF).
+2
+
+Les cédules hypothécaires sur papier rattachées à une réquisition électronique doivent être adressées à l’office du registre foncier au plus tard le
+jour de réception de la requête électronique et être munies du numéro de
+référence électronique. Le moment de réception des cédules hypothécaires
+sur papier n’est pas déterminant.
+3
+
+Art. 7e *
+
+Emoluments
+
+Les émoluments pour les communications et transactions électroniques
+avec les registres fonciers sont perçus conformément à l’ordonnance cantonale sur le registre foncier.
+1
+
 4 Dispositions finales
 Art. 8
 1
@@ -140,6 +210,9 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur dès sa publication dans le Bulletin officiel.
 1
 
+4
+
+211.612
 T1 Disposition transitoire de la modification du 18.06.2014 *
 Art. T1-1 *
 Les conventions particulières de l’article 5 signées par les différents titulaires du droit avant la présente modification restent valables. Les clauses
@@ -150,9 +223,6 @@ A1 Annexe 1 à l'article 4
 Art. A1-1
 1
 
-3
-
-211.612
 Utili- 1
 sateur
 
@@ -226,34 +296,7 @@ non
 
 non
 
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Département
-des
-financ
-es et
-des
-institutions:
-Etat- non
-major
-
-4
+5
 
 211.612
 Utili- 1
@@ -276,6 +319,27 @@ sateur
 9
 
 10
+
+Etat- non
+major
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
 
 Adoui
 ministration
@@ -328,6 +392,37 @@ oui
 
 oui
 
+Département
+des
+financ
+es et
+des
+institutions:
+
+6
+
+211.612
+Utili- 1
+sateur
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
 Ser- non
 vice
 des
@@ -353,30 +448,6 @@ non
 non
 
 non
-
-5
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
 
 1.
 non
@@ -427,6 +498,38 @@ non
 
 non
 
+Service
+des
+affaire
+s intérieur
+es et
+communales
+:
+
+7
+
+211.612
+Utili- 1
+sateur
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
 Senon
 crétariat
 à
@@ -451,38 +554,6 @@ non
 non
 
 non
-
-Service
-des
-affaire
-s intérieur
-es et
-communales
-:
-
-6
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
 
 Ser- non
 vice
@@ -535,34 +606,7 @@ non
 
 non
 
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-Département
-de la
-formation
-et de
-la
-sécurité:
-Etat- non
-major
-
-7
+8
 
 211.612
 Utili- 1
@@ -585,6 +629,27 @@ sateur
 9
 
 10
+
+Etat- non
+major
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
 
 Ser- non
 vice
@@ -612,38 +677,17 @@ non
 
 non
 
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-non
-
-oui
-
-oui
+Département
+de la
+formation
+et de
+la
+sécurité:
 
 Police
 cantonale:
-1.
-oui
-Etatmajor/S
-ection
-financière
-Service
-de la
-sécurité civile
-et
-militaire:
 
-8
+9
 
 211.612
 Utili- 1
@@ -668,15 +712,28 @@ sateur
 10
 
 1.
+oui
+Etatmajor/S
+ection
+financière
+
+oui
+
+oui
+
+oui
+
+oui
+
+oui
+
+oui
+
 non
-Office
-cantonal
-de la
-protection
-civile/
-Cons
-tructions
-Pci
+
+oui
+
+oui
 
 non
 
@@ -695,6 +752,46 @@ non
 non
 
 non
+
+Service
+de la
+sécurité civile
+et
+militaire:
+1.
+non
+Office
+cantonal
+de la
+protection
+civile/
+Cons
+tructions
+Pci
+
+10
+
+211.612
+Utili- 1
+sateur
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
 
 Ser- non
 vice
@@ -745,30 +842,6 @@ non
 
 non
 
-9
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
 Ser- non
 vice
 de la
@@ -794,6 +867,30 @@ non
 non
 
 non
+
+11
+
+211.612
+Utili- 1
+sateur
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
 
 Ser- non
 vice
@@ -846,30 +943,6 @@ non
 
 non
 
-10
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
 Ser- non
 vice
 de
@@ -892,6 +965,30 @@ non
 non
 
 non
+
+12
+
+211.612
+Utili- 1
+sateur
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
 
 Ser- non
 vice
@@ -943,7 +1040,36 @@ non
 
 non
 
-11
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+non
+
+Département
+de
+l'économie,
+de
+l'éner
+gie
+et du
+territoire:
+Etat- non
+major
+
+13
 
 211.612
 Utili- 1
@@ -966,27 +1092,6 @@ sateur
 9
 
 10
-
-Etat- non
-major
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
-
-non
 
 Ser- oui
 vice
@@ -1036,39 +1141,6 @@ non
 
 non
 
-Département
-de
-l'économie,
-de
-l'éner
-gie
-et du
-territoire:
-
-12
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
 Ser- non
 vice
 de
@@ -1096,6 +1168,30 @@ non
 non
 
 non
+
+14
+
+211.612
+Utili- 1
+sateur
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
 
 Ser- oui
 vice
@@ -1150,30 +1246,6 @@ non
 
 non
 
-13
-
-211.612
-Utili- 1
-sateur
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
 Ser- oui
 vice
 du
@@ -1197,6 +1269,30 @@ non
 non
 
 non
+
+15
+
+211.612
+Utili- 1
+sateur
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
 
 Ser- oui
 vice
@@ -1251,7 +1347,7 @@ non
 
 non
 
-14
+16
 
 non
 
@@ -1356,7 +1452,7 @@ et de
 l'environnement
 :
 
-15
+17
 
 211.612
 Utili- 1
@@ -1467,7 +1563,7 @@ s et
 archéol
 ogie:
 
-16
+18
 
 211.612
 Utili- 1
@@ -1572,7 +1668,7 @@ non
 
 non
 
-17
+19
 
 211.612
 Utili- 1
@@ -1656,7 +1752,7 @@ gestion
 et financ
 es**
 
-18
+20
 
 211.612
 Utili- 1
@@ -1759,7 +1855,7 @@ de
 l'action
 sociale:
 
-19
+21
 
 211.612
 Utili- 1
@@ -1869,7 +1965,7 @@ cellerie
 d'Eta
 t:
 
-20
+22
 
 211.612
 Utili- 1
@@ -2029,7 +2125,7 @@ oui
 
 oui
 
-21
+23
 
 211.612
 Utili- 1
@@ -2148,7 +2244,7 @@ non
 
 non
 
-22
+24
 
 non
 
@@ -2249,7 +2345,7 @@ Limitations:
 
 ** limitation aux immeubles propriété du canton
 *** d'après la section, restrictions en fonction des activités officielles
-23
+25
 
 211.612
 **** immeubles de propriété privée
@@ -2273,7 +2369,7 @@ a)
 
 b)
 
-24
+26
 
 les personnes habilitées à dresser des actes authentiques - ingénieurs-géomètres - personnes selon l’article 28 alinéa 1 lettre b ORF:
 1.
@@ -2359,6 +2455,26 @@ BO/Abl. 26/2014
 
 27.06.2014
 
+modifié
+
+BO/Abl. 26/2014
+
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
 Art. 8 al. 1
 Titre T1
 Art. T1-1
@@ -2390,6 +2506,13 @@ Tableau,
 "Ingenieursgéomètres (inscrits
 au registre des
 géomètres)" / "7"
+Préambule
+Titre 3a
+Art. 7a
+Art. 7b
+Art. 7c
+Art. 7d
+Art. 7e
 
 première
 version
@@ -2399,15 +2522,27 @@ introduit
 modifié
 
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
 
 BO/Abl. 26/2014
-
-BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 
-25
+27
 
 211.612
 
@@ -2424,6 +2559,13 @@ Entrée en
 vigueur
 01.02.2013
 
+Préambule
+Titre 3a
+Art. 7a
+Art. 7b
+Art. 7c
+Art. 7d
+Art. 7e
 Art. 8 al. 1
 Titre T1
 Art. T1-1
@@ -2456,18 +2598,32 @@ Tableau,
 au registre des
 géomètres)" / "7"
 
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
 18.06.2014
 18.06.2014
 18.06.2014
 18.06.2014
 
-26
+28
 
 Modification
 
 Source publication
 BO/Abl. 5/2013
 
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 27.06.2014
 27.06.2014
 27.06.2014
@@ -2478,6 +2634,13 @@ version
 modifié
 introduit
 introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
 modifié
 
 18.06.2014
@@ -2520,6 +2683,13 @@ modifié
 
 BO/Abl. 26/2014
 
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
+RO/AGS 2020-134
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
