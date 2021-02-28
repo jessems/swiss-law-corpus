@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "951.01"
 title: "LOI organisant la Banque Cantonale Vaudoise"
 lang: "fr"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/183980/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/250719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19858"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.05.2010 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.03.2021 jusqu'au 28.02.2025 (Actuelle)
+Document généré le : 11.02.2025
 
 LOI
 organisant la Banque Cantonale Vaudoise
@@ -21,7 +21,6 @@ organisant la Banque Cantonale Vaudoise
 du 20 juin 1995
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 
 Chapitre I
@@ -32,19 +31,14 @@ Forme juridique
 
 1 La Banque Cantonale Vaudoise (ci-après: la Banque), instituée par le décret du Grand Conseil du
 
-Canton de Vaud du 19 décembre 1845 [A] , est une société anonyme de droit public non soumise au
-Code des obligations [B] , au sens de l'article 763, alinéa 2, de ce code.
+Canton de Vaud du 19 décembre 1845 , est une société anonyme de droit public non soumise au Code
+des obligations [A] , au sens de l'article 763, alinéa 2, de ce code.
 2 Pour autant que la présente loi ni les statuts de la banque ne contiennent de dispositions contraires,
 
 les dispositions du Code des obligations sont applicables à la Banque à titre supplétif, sous réserve
-des dispositions de la législation fédérale applicables aux banques [C] .
-[A] RA 1845 p.713
-
-[B] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-
-[C] Voir loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0) et
-
-l'ensemble de la section RS 952
+des dispositions de la législation fédérale applicables aux banques[B] .
+[A] Code des obligations du 30 mars 1911, RS 220
+[B] Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
 
 Art. 2
 
@@ -68,6 +62,7 @@ différentes régions du canton, au développement de toutes les branches de l'�
 financement des tâches des collectivités et corporations publiques. Elle contribue également à
 satisfaire aux besoins du crédit hypothécaire du canton. Elle gère ses risques selon les règles
 prudentielles d'usage.
+
 2
 
 Modifié par la loi du 30.01.2007 entrée en vigueur le 01.04.2007
@@ -82,11 +77,11 @@ fondé sur des critères économiques, écologiques et sociaux.
 
 applicable aux banques. Pour atteindre son but, elle peut acheter et vendre des immeubles, prendre des
 participations ou créer des sociétés filiales.
-4 En vertu de l'article 763, alinéa 2 CO [B] , le Conseil d'Etat veille à l'accomplissement des missions
+4 En vertu de l'article 763, alinéa 2 CO [A] , le Conseil d'Etat veille à l'accomplissement des missions
 
 générales définies à l'article 4, notamment sur la base des informations transmises dans le cadre de
 l'article 13.
-[B] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[A] Code des obligations du 30 mars 1911, RS 220
 
 Art. 5
 
@@ -113,12 +108,9 @@ par le but de la Banque.
 
 Art. 7
 
-Gérance de la Caisse d'Epargne Cantonale Vaudoise
+... 4
 
-1 La Banque est chargée de l'administration et de la gérance de la Caisse d'Epargne Cantonale
-
-Vaudoise, instituée par décret du 26 juin 1848 [D] .
-[D] RA 1848 p.130
+1 ...
 
 Chapitre II
 Art. 8
@@ -137,8 +129,10 @@ les opérations traitées par la Banque et arrêtent les autres modalités impor
 l'approbation du Conseil d'Etat.
 
 3
+4
 
 Modifié par la loi du 02.03.2010 entrée en vigueur le 01.05.2010
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
 
 2
 
@@ -341,9 +335,9 @@ interne et externe ;
 
 e.
 
-il désigne la société d'audit, au sens de la législation applicable aux banques [C] ; il propose à
+il désigne la société d'audit, au sens de la législation applicable aux banques[B] ; il propose à
 l'Assemblée générale des actionnaires de la désigner également en qualité d'Organe de révision au
-sens du Code des obligations [B] ;
+sens du Code des obligations [A] ;
 
 f.
 
@@ -380,11 +374,8 @@ l.
 
 règlements.
 
-[B] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-
-[C] Voir loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0) et
-
-l'ensemble de la section RS 952
+[A] Code des obligations du 30 mars 1911, RS 220
+[B] Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
 
 5
 
@@ -442,12 +433,12 @@ Art. 20
 
 c) Organe de révision 2
 
-1 L'Organe de révision assure la vérification prévue par le Code des obligations [B] .
+1 L'Organe de révision assure la vérification prévue par le Code des obligations [A] .
 2 Il est désigné par l'Assemblée générale, sur proposition du Conseil d'administration. Son
 
 indépendance doit être assurée par un tournus régulier des personnes qui dirigent la révision et de
 l'organe de révision lui-même.
-[B] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[A] Code des obligations du 30 mars 1911, RS 220
 
 Art. 20a
 
@@ -457,8 +448,6 @@ Transparence des rémunérations 2
 
 du Conseil d'administration qu'il nomme directement.
 
-2 Toutes les indemnités que la Banque a versées directement ou indirectement :
-
 1
 2
 
@@ -466,6 +455,8 @@ Modifié par la loi du 25.06.2002 entrée en vigueur le 01.11.2002
 Modifié par la loi du 30.01.2007 entrée en vigueur le 01.04.2007
 
 6
+
+2 Toutes les indemnités que la Banque a versées directement ou indirectement :
 
 1. aux membres du Conseil d'administration;
 2. aux personnes auxquelles le Conseil d'administration a délégué tout ou partie de la gestion de
@@ -478,15 +469,18 @@ Surveillance de la FINMA et responsabilité des organes 1, 3
 
 1 La Banque est soumise à la surveillance intégrale de l'Autorité fédérale de surveillance des marchés
 
-financiers (FINMA), en application de la loi fédérale sur la surveillance des marchés financiers [E] .
+financiers (FINMA), en application de la loi fédérale sur la surveillance des marchés financiers[C] .
 
 2 Les membres des organes de la Banque, qu'ils soient nommés par l'Etat ou par l'Assemblée générale,
 
 répondent, à l'égard de la Banque de même qu'envers chaque actionnaire ou créancier de cette
 dernière, du dommage qu'ils leur causent en manquant intentionnellement ou par négligence à leurs
 devoirs. Au surplus, la responsabilité de la Banque et des membres de ses organes est régie
-exclusivement par la loi fédérale sur les banques et les caisses d'épargne du 8 novembre 1934.
-[E] Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
+exclusivement par la loi fédérale sur les banques et les caisses d'épargne du 8 novembre 1934[B].
+[B] Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
+[C] Loi fédérale du 22.06.2007 sur l’Autorité fédérale de surveillance des marchés financiers (RS
+
+956.1)
 
 Chapitre III
 Art. 22
@@ -524,14 +518,6 @@ au 31 décembre 1995.
 
 succession universelle. Le CFV est dissous, sans liquidation, à la même date.
 
-Art. 25
-
-Echange d'actions
-
-1 A l'occasion de l'augmentation de capital nécessaire à la fusion, la valeur nominale des actions de la
-
-BCV est modifiée et l'ensemble de ses actionnaires reçoivent de nouveaux titres.
-
 1
 3
 
@@ -539,6 +525,14 @@ Modifié par la loi du 25.06.2002 entrée en vigueur le 01.11.2002
 Modifié par la loi du 02.03.2010 entrée en vigueur le 01.05.2010
 
 7
+
+Art. 25
+
+Echange d'actions
+
+1 A l'occasion de l'augmentation de capital nécessaire à la fusion, la valeur nominale des actions de la
+
+BCV est modifiée et l'ensemble de ses actionnaires reçoivent de nouveaux titres.
 
 2 Les actionnaires du CFV reçoivent de la BCV, en échange de leurs actions au porteur, des actions au
 
@@ -551,12 +545,12 @@ de leurs anciennes actions.
 4 Les actionnaires des deux établissements dont les droits de caractère civil seraient lésés peuvent
 
 saisir la Cour civile du Tribunal cantonal dans un délai de 30 jours dès la publication de la décision du
-Conseil d'Etat. Les règles du Code de procédure civile [F] sont applicables, la cause étant instruite et
+Conseil d'Etat. Les règles du Code de procédure civile[D] sont applicables, la cause étant instruite et
 jugée selon la procédure ordinaire.
 5 Le Conseil d'Etat détermine la valeur nominale des actions de la banque fusionnée, décide de
 
 l'augmentation de son capital-actions au 31 décembre 1995 et en arrête les modalités.
-[F] Code de procédure civile du 14.12.1966 (BLV 270.11)
+[D] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
 Art. 26
 
@@ -587,10 +581,8 @@ interne ainsi que l'Organe de révision.
 
 des membres du Conseil général du CFV et du Conseil d'administration de la BCV qui remplissent au 30
 décembre 1995 les conditions fixées à l'article 9, alinéa 5, de la loi du 25 mai 1981 organisant la
-Banque Cantonale Vaudoise [G] .
+Banque Cantonale Vaudoise .
 3 Il désigne le président et le ou les vice-présidents.
-
-[G] RA 1981 p.137
 
 Art. 29
 
@@ -601,6 +593,8 @@ Remplacement des administrateurs
 sont pas remplacés en cas de départ jusqu'à ce que le Conseil d'administration atteigne vingt-et-un
 membres.
 
+8
+
 Art. 30
 
 Dispositions fiscales
@@ -608,8 +602,6 @@ Dispositions fiscales
 1 La part cantonale aux droits de mutation sur les transferts immobiliers résultant de la fusion n'est pas
 
 perçue.
-
-8
 
 Art. 31
 
@@ -621,7 +613,7 @@ l'occasion de la fusion.
 
 Art. 31a
 
-Dispositions transitoires de la loi du 25.06.2002[H]
+Dispositions transitoires de la loi du 25.06.2002[E]
 
 1 Dans l'attente de l'adoption d'une disposition générale concernant les mandats donnés par l'Etat à ses
 
@@ -631,7 +623,7 @@ du Conseil d'administration qu'il nomme au sens del'article 12, alinéa 1, lettr
 
 dix-huit mois après l'entrée en vigueur de la présente loi.
 
-[H] Correspond aux articles 2 et 3 de la loi modifiante du 25.06.2002
+[E] Correspond aux articles 2 et 3 de la loi modifiante du 25.06.2002
 
 Art. 32
 
@@ -641,6 +633,18 @@ Abrogation
 
 février 1969 organisant le Crédit Foncier Vaudois.
 
+Art. 32a
+
+Fusion de la BCV et de la Caisse d'Epargne Cantonale Vaudoise 4
+
+1 La Banque reprend les actifs et les passifs de la Caisse d'Epargne Cantonale Vaudoise (ci-après : la
+
+Caisse d'Epargne) par fusion avec effet au 31 décembre 2021.
+
+2 La Caisse d'Epargne n'ayant pas émis d'actions, la fusion s'effectue sans augmentation du capital de
+
+la BCV.
+
 Art. 33
 
 Entrée en vigueur
@@ -649,5 +653,9 @@ Entrée en vigueur
 
 l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en
 vigueur.
+
+4
+
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
 
 9
