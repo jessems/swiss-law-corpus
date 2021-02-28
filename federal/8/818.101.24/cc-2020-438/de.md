@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210208/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210208-de-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210301-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 8. Februar 2021)
+vom 19. Juni 2020 (Stand am 1. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -851,12 +851,12 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 
 - – Kongenitale Herzerkrankung nach individueller Beurteilung durch den behandelnden Kardiologen / die behandelnde Kardiologin
 
-## 3. Chronische Atemwegserkrankungen
+## 3. Chronische Lungen- und Atemwegserkrankungen
 
 - – Chronisch Obstruktive Lungenerkrankungen GOLD Stadium II-IV
 - – Lungenemphysem
 - – Unkontrolliertes, insbesondere schweres Asthma bronchiale
-- – Interstitielle Lungenerkrankungen
+- – Interstitielle Lungenerkrankungen / Lungenfibrose
 - – Aktiver Lungenkrebs
 - – Pulmonalarterielle Hypertonie
 - – Pulmonalvaskuläre Erkrankung
@@ -864,18 +864,19 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 - – Zystische Fibrose
 - – Chronische Lungeninfektionen (atypische Mykobakteriosen, Bronchiektasen etc.)
 - – Beatmete Patient/innen
+- – Krankheiten mit einer schwer verminderten Lungenkapazität
 
 ## 4. Diabetes
 
-- – Diabetes mellitus, mit Spätkomplikationen oder einem HbA1c von > 8 %
+- – Diabetes mellitus, mit Spätkomplikationen oder einem HbA1c von 8 % oder mehr
 
 ## 5. Erkrankungen/Therapien, die das Immunsystem schwächen
 
-- – Schwere Immunsuppression (z. B. CD4+ < 200/µl)
+- – Schwere Immunsuppression (z. B. HIV-Infektion mit einer <br> CD4+ T-Zellzahl < 200/µl)
 - – Neutropenie (<1000 Neutrophile/µl) während ≥ 1 Woche
 - – Lymphozytopenie (<200 Lymphozyten/µl)
 - – Hereditäre Immundefekte
-- – Einnahme von Medikamenten, die die Immunabwehr unterdrücken (wie z. B. Langzeit-Einnahme von Glukokortikoide, monoklonale Antikörper, Zytostatika, etc.)
+- – Einnahme von Medikamenten, die die Immunabwehr unterdrücken (wie z. B. Langzeit-Einnahme von Glukokortikoiden (Prednisolon-Äquivalent > 20 mg/Tag), monoklonalen Antikörpern, Zytostatika, Biologika etc.)
 - – Aggressive Lymphome (alle Entitäten)
 - – Akute Lymphatische Leukämie
 - – Akute Myeloische Leukämie
@@ -887,6 +888,9 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 - – Chronische Lymphatische Leukämie
 - – Multiples Myelom
 - – Sichelzellkrankheit
+- – Knochenmarktransplantation
+- – Organtransplantation
+- – Personen auf einer Warteliste für Transplantationen
 
 ## 6. Krebs
 
@@ -894,12 +898,20 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 
 ## 7. Adipositas
 
-- – Patient/innen mit einem Body-Mass-Index (BMI) von 40 kg/m<sup>2</sup> oder mehr
+- – Patient/innen mit einem Body-Mass-Index (BMI) von 35 kg/m<sup>2</sup> oder mehr
+
+### 8. Lebererkrankung
+
+- – Leberzirrhose
+
+### 9. Nierenerkrankung
+
+- – chronische Niereninsuffizienz ab GFR < 60 ml/min
 
 [^1]: SR 818.102
 [^2]: SR 812.21
 [^3]: SR 818.101
-[^4]: Fassung gemäss Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 28. Febr. 2021 (AS 2021 5).
+[^4]: Fassung gemäss Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. März 2021 (AS 2021 5, 109).
 [^5]: Fassung gemäss Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), in Kraft seit 6. Juli 2020 (AS 2020 2611).
 [^6]: SR 142.20
 [^7]: SR 0.142.112.681
@@ -958,7 +970,7 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 [^60]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
 [^61]: SR 832.112.31
 [^62]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 14. Sept. 2020 (AS 2020 3695).
-[^63]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 28. Febr. 2021 (AS 2021 5).
+[^63]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. März 2021 (AS 2021 5, 109).
 [^64]: SR 830.31
 [^65]: SR 818.101.26
 [^66]: [AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 Art. 14 Ziff. 2]

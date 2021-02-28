@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210208/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210208-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210301-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 8 février 2021)
+du 19 juin 2020 (Etat le 1<sup>er</sup> mars 2021)
 
 Le Conseil fédéral suisse,
 
@@ -899,12 +899,12 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 
 - – Maladie cardiaque congénitale selon l’évaluation individuelle par le cardiologue traitant
 
-## 3. Maladies respiratoires chroniques
+## 3. Maladies pulmonaires et respiratoires chroniques
 
 - – Maladies pulmonaires obstructives chroniques, stades II-IV de GOLD
 - – Emphysème pulmonaire
 - – Asthme bronchique non contrôlé, notamment sévère
-- – Maladies pulmonaires interstitielles
+- – Maladies pulmonaires interstitielles / fibrose pulmonaire
 - – Cancer actif des poumons
 - – Hypertension artérielle pulmonaire
 - – Maladie vasculaire pulmonaire
@@ -912,18 +912,19 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 - – Fibrose kystique
 - – Infections pulmonaires chroniques (mycobactérioses atypiques, bronchectasies, etc.)
 - – Patients sous assistance respiratoire
+- – Maladies associées à une capacité pulmonaire fortement réduite
 
 ## 4. Diabète
 
-- – Diabète sucré, avec complications tardives ou une HbA1c > 8 %
+- – Diabète sucré, avec complications tardives ou une HbA1c ≥ 8 %
 
 ## 5. Maladies ou traitements affaiblissant le système immunitaire
 
-- – Immunosuppression sévère (p. ex. CD4+ < 200µl)
+- – Immunosuppression sévère (p. ex., infection au VIH avec un nombre de cellules T CD4+ < 200/µl)
 - – Neutropénie (< 1000 neutrophiles/µl) ≥ 1 semaine
 - – Lymphocytopénie (< 200 lymphocytes/µl)
 - – Immunodéficiences héréditaires
-- – Prise de médicaments qui répriment les défenses immunitaires (p. ex. prise de glucocorticoïdes, d’anticorps monoclonaux, de cytostatiques, etc. durant une longue période)
+- – Prise de médicaments qui répriment les défenses immunitaires (p. ex., prise de glucocorticoïdes durant une longue période [une dose équivalente de prednisolone > 20 mg/jour], anticorps monoclonaux, cytostatiques, produits biologiques, etc.)
 - – Lymphomes agressifs (tous les types)
 - – Leucémie lymphatique aiguë
 - – Leucémie myéloïde aiguë
@@ -935,6 +936,9 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 - – Leucémie lymphatique chronique
 - – Myélome multiple
 - – Drépanocytose
+- – Greffe de moelle osseuse
+- – Greffe dʼorganes
+- – Personnes sur liste dʼattente en vue dʼune greffe
 
 ## 6. Cancer
 
@@ -942,12 +946,20 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 
 ## 7. Obésité
 
-- – Patients ayant un indice de masse corporelle (IMC) d’au moins 40 kg/m<sup>2</sup>
+- – Patients ayant un indice de masse corporelle (IMC) dʼau moins 35 kg/m<sup>2</sup>
+
+### 8. Maladies hépatiques
+
+- – Cirrhose du foie
+
+### 9. Maladies rénales
+
+- – Insuffisance rénale chronique avec DFG < 60 ml/min
 
 [^1]: RS 818.102
 [^2]: RS 812.21
 [^3]: RS 818.101
-[^4]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mars 2021 (RO 2021 5, 109).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2020 (Assouplissements en matière de frontière, d’entrée, de séjour et d’admission sur le marché du travail), en vigueur depuis le 6 juil. 2020 (RO 2020 2611).
 [^6]: RS 142.20
 [^7]: RS 0.142.112.681
@@ -1006,7 +1018,7 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 [^60]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire), en vigueur depuis le 28 janv. 2021 (RO 2021 54).
 [^61]: RS 832.112.31
 [^62]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 14 sept. 2020 (RO 2020 3695).
-[^63]: Introduit par le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 5).
+[^63]: Introduit par le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mars 2021 (RO 2021 5, 109).
 [^64]: RS 830.31
 [^65]: RS 818.101.26
 [^66]: [RO 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 ch. 2]
