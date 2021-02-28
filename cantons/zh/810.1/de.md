@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2020-03-01"
-source: "https://zh.odat.ch/cc/810.1-108.html"
+version: "2021-03-01"
+source: "https://zh.odat.ch/cc/810.1-112.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22315"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -299,15 +299,31 @@ Die Direktion beaufsichtigt Personen, die Tätigkeiten nach § 3 ausüben.
 
 <sup>3</sup> Der Regierungsrat kann die Voraussetzungen zur Gewährung zusätzlicher Subventionen konkretisieren und entscheidet über deren Art und Höhe. Sie werden unter der Bedingung gewährt, dass die Schulen den zürcherischen Spitälern und Pflegeheimen in angemessenem Umfang Personal zur Verfügung stellen.
 
-###### § 21 Praktische Aus- und Weiterbildung
+###### § 21 Praktische Aus- und Weiterbildung[^11]
 
 Der Kanton kann, soweit notwendig, den praktischen Teil der Grundausbildung sowie die Weiterbildung in Berufen des Gesundheitswesens in eigenen Einrichtungen fördern oder Dritte damit beauftragen.
 
-###### § 22 Ausbildungsstellen und Praktikumsplätze
+###### § 22[^12] Aus- und Weiterbildung – a. Aus- und Weiterbildungspflicht
 
-<sup>1</sup> Die Direktion kann die bewilligungspflichtigen Institutionen verpflichten, eine angemessene Zahl von Aus- und Weiterbildungsstellen sowie von Praktikumsplätzen zur Verfügung zu stellen.
+<sup>1</sup> Die Direktion kann die nach diesem Gesetz bewilligungspflichtigen Institutionen verpflichten, in angemessenem Umfang die Aus- und Weiterbildung im Bereich der Gesundheitsberufe sicherzustellen.
 
-<sup>2</sup> Kommt eine Institution ihren Verpflichtungen nicht nach, kann die Direktion die Staatsbeiträge kürzen oder Ersatzabgaben erheben. Die Höhe der Staatsbeitragskürzung oder der Ersatzabgabe entspricht bis zu 150 Prozent der durchschnittlichen Kosten von Aus- und Weiterbildungsstellen bzw. von Praktikumsplätzen im jeweiligen Beruf.
+<sup>2</sup> Sie berücksichtigt bei der Berechnung des Umfangs der Aus- und Weiterbildungsverpflichtung der Institutionen insbesondere den gesamtkantonalen Bedarf, die Besonderheiten der einzelnen Institutionstypen und Berufsgruppen und den Arbeitsmarkt.
+
+<sup>3</sup> Die Institutionen dürfen Minderleistungen bei der Aus- und Weiterbildung in einem Beruf durch Mehrleistungen in einem anderen Beruf ausgleichen. Sie dürfen untereinander mit Aus- und Weiterbildungsleistungen handeln. Der Regierungsrat regelt das Nähere.
+
+###### § 22a[^13] b. Ersatzabgaben
+
+<sup>1</sup> Erfüllt eine Institution ihre Aus- und Weiterbildungspflicht nicht, kürzt die Direktion allfällige Staatsbeiträge oder erhebt eine Ersatzabgabe. In begründeten Fällen kann sie darauf verzichten.
+
+<sup>2</sup> Die Höhe der Kürzung oder Ersatzabgabe beträgt 150% der durchschnittlichen Kosten der nicht geleisteten Aus- oder Weiterbildung. Der Regierungsrat kann für einzelne Institutionstypen oder Berufsgruppen einen tieferen Prozentsatz für die Kürzung oder Ersatzabgabe vorsehen.
+
+<sup>3</sup> Aus den Ersatzabgaben und den durch die Kürzung eingesparten Beiträgen kann die Direktion Beiträge an Institutionen ausrichten, die ihre Aus- und Weiterbildungsverpflichtung übertreffen. Der Regierungsrat regelt das Nähere.
+
+###### § 22b[^13] c. Vollzug und Datenaustausch
+
+<sup>1</sup> Für den Vollzug der Vorschriften über die Aus- und Weiterbildungsverpflichtung kann die Direktion Verbände der bewilligungspflichtigen Institutionen beiziehen. Diese werden aus den Ersatzabgaben oder ergänzend aus der Staatskasse entschädigt.
+
+<sup>2</sup> Die bewilligungspflichtigen Institutionen, die Bildungsinstitutionen, die beigezogenen Verbände und die Direktion stellen einander die für den Vollzug erforderlichen Daten einschliesslich ausbildungsbezogene Personendaten kostenlos zur Verfügung.
 
 ###### § 23 Aussergewöhnliche Ereignisse
 
@@ -321,7 +337,7 @@ Die Direktion sorgt für die regelmässige Information der Bevölkerung über de
 
 ###### § 25 Medizinalberufe nach Bundesrecht
 
-<sup>1</sup> Die Bewilligung der selbstständigen Ausübung von universitären Medizinalberufen gemäss Art. 2 des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe[^11] und des Psychotherapieberufes gemäss Bundesgesetz vom 18. März 2011 über die Psychologieberufe[^12] richtet sich nach Bundesrecht. Gleiches gilt für die Berufspflichten.[^4]
+<sup>1</sup> Die Bewilligung der selbstständigen Ausübung von universitären Medizinalberufen gemäss Art. 2 des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe[^14] und des Psychotherapieberufes gemäss Bundesgesetz vom 18. März 2011 über die Psychologieberufe[^15] richtet sich nach Bundesrecht. Gleiches gilt für die Berufspflichten.[^4]
 
 <sup>2</sup> Ohne Bewilligung zur selbstständigen Berufsausübung berechtigt sind die Professorinnen und Professoren der Universität Zürich mit einem Lehrauftrag für klinische Fächer im Rahmen ihrer Anstellung.
 
@@ -329,7 +345,7 @@ Die Direktion sorgt für die regelmässige Information der Bevölkerung über de
 
 <sup>4</sup> Für die Tierärztinnen und Tierärzte gelten § 15 Abs. 1, 2, 3 lit. a und 4 sowie die §§ 20–22 nicht. Wo die allgemeinen Bestimmungen gelten, werden sie sinngemäss angewendet.
 
-###### § 25a[^9][^13] Privatapotheken
+###### § 25a[^9][^16] Privatapotheken
 
 Zur Führung einer ärztlichen Privatapotheke ist eine Bewilligung der Direktion erforderlich. Die Bewilligung wird praxisberechtigten Ärztinnen und Ärzten sowie ambulanten gemeinnützigen Instituten erteilt. Die Inhaberinnen und Inhaber von ärztlichen Privatapotheken dürfen Arzneimittel nur an Patientinnen und Patienten abgeben, die bei ihnen in Behandlung stehen. Die Abgabe hat unter ärztlicher Aufsicht und Verantwortung zu erfolgen.
 
@@ -337,7 +353,7 @@ Zur Führung einer ärztlichen Privatapotheke ist eine Bewilligung der Direktion
 
 Die Bewilligung zur selbstständigen Tätigkeit als Drogistin oder Drogist setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches oder eidgenössisch anerkanntes ausländisches Drogistendiplom verfügt.
 
-§§ 27–29.[^14]
+§§ 27–29.[^17]
 
 ###### § 30 Hebammen
 
@@ -381,14 +397,14 @@ Die Voraussetzungen für die Bewilligung zur Ausübung der weiteren nach § 3 be
 <sup>2</sup> Bewilligungen werden nur für folgende Institutionen erteilt:
 
 - a. Spitäler,
-- b. Altersheime, Alters- und Pflegeheime sowie Pflegeheime, einschliesslich Pflegezentren, Pflegewohnungen, Sterbehospize und andere stationäre Pflegeeinrichtungen im Sinne des KVG[^15],
+- b. Altersheime, Alters- und Pflegeheime sowie Pflegeheime, einschliesslich Pflegezentren, Pflegewohnungen, Sterbehospize und andere stationäre Pflegeeinrichtungen im Sinne des KVG[^18],
 - c. Institutionen der spitalexternen Kranken- und Gesundheitspflege (Spitex),
 - d. Polikliniken,
 - e. [^4] ambulante ärztliche, zahnärztliche und chiropraktische Institutionen,
 - f. Krankentransport- und Rettungsunternehmen,
 - g. Detail- und Versandhandelsbetriebe für Arzneimittel,
 - h. tierärztliche Gesundheitsdienste,
-- i. Institutionen, die nach dem Bundesgesetz über die Krankenversicherung[^15] oder nach dem Bundesgesetz über Arzneimittel und Medizinprodukte[^16] bewilligungspflichtig sind.
+- i. Institutionen, die nach dem Bundesgesetz über die Krankenversicherung[^18] oder nach dem Bundesgesetz über Arzneimittel und Medizinprodukte[^19] bewilligungspflichtig sind.
 
 <sup>3</sup> Der Regierungsrat kann Bestimmungen über die Höchstzahl von Mitarbeiterinnen und Mitarbeitern erlassen, die von ambulanten ärztlichen Institutionen beschäftigt werden dürfen.
 
@@ -415,21 +431,21 @@ Die Voraussetzungen für die Bewilligung zur Ausübung der weiteren nach § 3 be
 
 <sup>1</sup> Die Institutionen des Gesundheitswesens leisten in dringenden Fällen Beistand. Bei Katastrophen oder anderen aussergewöhnlichen Ereignissen können sie zur Einsatzleistung nach § 23 verpflichtet werden.
 
-<sup>2</sup> Spitäler oder Geburtshäuser mit kantonalem Leistungsauftrag nehmen Personen auf, die einer stationären Behandlung bedürfen. Die Direktion kann ihnen nach Voranzeige Patientinnen und Patienten zuweisen, die andernorts nicht untergebracht werden können oder deren Zustand eine Verlegung als geboten erscheinen lässt.[^17]
+<sup>2</sup> Spitäler oder Geburtshäuser mit kantonalem Leistungsauftrag nehmen Personen auf, die einer stationären Behandlung bedürfen. Die Direktion kann ihnen nach Voranzeige Patientinnen und Patienten zuweisen, die andernorts nicht untergebracht werden können oder deren Zustand eine Verlegung als geboten erscheinen lässt.[^11]
 
 <sup>3</sup> Über die Pflichtleistungen nach Massgabe der Sozialversicherungsgesetzgebung des Bundes hinaus besteht kein Recht auf Inanspruchnahme von medizinischen Leistungen. Bei Nichtpflichtleistungen gilt die Beistandspflicht der Institutionen solange und im Umfang, als es nach den Umständen zumutbar ist. Der Regierungsrat kann in einer Verordnung den kantonalen Spitälern die Vornahme von solchen Nichtpflichtleistungen untersagen, deren Kosten die durchschnittlichen Untersuchungs-, Diagnose-, Therapie- und Pflegekosten in einem für das Gemeinwesen untragbaren Ausmass übersteigen. Die Spitäler der hochspezialisierten Versorgung und die Universität werden angehört.
 
 ###### § 39 Patientendokumentation
 
-In den Institutionen des Gesundheitswesens werden Patientendokumentationen gemäss § 13 geführt. Für Institutionen im Geltungsbereich des Patientinnen- und Patientengesetzes[^18] gelten die entsprechenden Vorschriften jenes Gesetzes.
+In den Institutionen des Gesundheitswesens werden Patientendokumentationen gemäss § 13 geführt. Für Institutionen im Geltungsbereich des Patientinnen- und Patientengesetzes[^20] gelten die entsprechenden Vorschriften jenes Gesetzes.
 
 ###### § 40 Weitere Verpflichtungen
 
 Von den allgemeinen Bestimmungen über die Berufe im Gesundheitswesen werden die §§ 12, 15 und 16 sinngemäss angewendet.
 
-## 2. Abschnitt: Spitalplanung[^19]
+## 2. Abschnitt: Spitalplanung[^21]
 
-§§ 41–43.[^20]
+§§ 41–43.[^22]
 
 ## 3. Abschnitt: Krankentransport- und Rettungswesen
 
@@ -449,9 +465,9 @@ Von den allgemeinen Bestimmungen über die Berufe im Gesundheitswesen werden die
 
 Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung über die Arzneimittel und Medizinprodukte, die Lebensmittel und Gebrauchsgegenstände sowie über Chemikalien.
 
-# 5. Teil: Gesundheitsförderung, Prävention und Bekämpfung übertragbarer Krankheiten[^21]
+# 5. Teil: Gesundheitsförderung, Prävention und Bekämpfung übertragbarer Krankheiten[^23]
 
-## 1. Abschnitt: Gesundheitsförderung und Prävention[^22]
+## 1. Abschnitt: Gesundheitsförderung und Prävention[^24]
 
 ###### § 46 Grundsatz
 
@@ -486,7 +502,7 @@ Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung �
 
 <sup>6</sup> Die Abgabe von Alkohol an Personen unter 16 Jahren oder von gebrannten Wassern an Personen unter 18 Jahren ist auch dann verboten, wenn sie kostenlos erfolgt. Vom Verbot ausgenommen ist die Abgabe durch Inhaber der elterlichen Sorge.
 
-<sup>7</sup> Kanton und Gemeinden können die Einhaltung der Abs. 5 und 6 kontrollieren, indem sie Personen, die das erforderliche Mindestalter noch nicht erreicht haben, mit dem Abschluss von Scheingeschäften betrauen.[^23]
+<sup>7</sup> Kanton und Gemeinden können die Einhaltung der Abs. 5 und 6 kontrollieren, indem sie Personen, die das erforderliche Mindestalter noch nicht erreicht haben, mit dem Abschluss von Scheingeschäften betrauen.[^25]
 
 <sup>8</sup> Der Kanton sorgt zusammen mit den Gemeinden für ein Netz von Suchtpräventionsstellen. Er unterstützt Therapieangebote sowie Massnahmen Dritter zur Prävention, Therapie und Schadensminderung.
 
@@ -496,17 +512,17 @@ Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung �
 
 <sup>2</sup> Der Kanton sorgt für die entsprechende Aus- und Weiterbildung der Lehrkräfte und stellt entsprechende Lehrmittel bereit.
 
-###### § 50[^21] Gesundheit während der Schulpflicht – a. Im Allgemeinen
+###### § 50[^23] Gesundheit während der Schulpflicht – a. Im Allgemeinen
 
 <sup>1</sup> Schulen, an denen die Schulpflicht erfüllt werden kann, ergreifen Massnahmen zur Prävention und ärztlichen Überwachung ihrer schulpflichtigen Schülerinnen und Schüler.
 
-<sup>2</sup> Sie sorgen für die Beratung in Impffragen und die Erfüllung der Aufgaben nach Art. 21 Abs. 1 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)[^24]. Der Regierungsrat bezeichnet die Impfungen, die nach Art. 21 Abs. 2 EpG kostenlos angeboten werden.
+<sup>2</sup> Sie sorgen für die Beratung in Impffragen und die Erfüllung der Aufgaben nach Art. 21 Abs. 1 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)[^26]. Der Regierungsrat bezeichnet die Impfungen, die nach Art. 21 Abs. 2 EpG kostenlos angeboten werden.
 
 <sup>3</sup> Sie bezeichnen eine Schulärztin oder einen Schularzt. Diese oder dieser unterstützt die Schulen bei der Erfüllung der Aufgaben nach Abs. 1 und 2 sowie § 54 b. Die freie Arztwahl ist gewährleistet.
 
 ###### § 51 b. Zahnmedizinische Gesundheit
 
-<sup>1</sup> Die Gemeinden sorgen für die regelmässige zahnärztliche Untersuchung und Behandlung der in der Gemeinde wohnhaften schulpflichtigen Kinder. Sie können die Massnahmen auf die vor- und nachschulpflichtigen Kinder ausdehnen.[^21]
+<sup>1</sup> Die Gemeinden sorgen für die regelmässige zahnärztliche Untersuchung und Behandlung der in der Gemeinde wohnhaften schulpflichtigen Kinder. Sie können die Massnahmen auf die vor- und nachschulpflichtigen Kinder ausdehnen.[^23]
 
 <sup>2</sup> Die Untersuchung ist obligatorisch. Die Gemeinden tragen die Kosten der Untersuchung.
 
@@ -524,9 +540,9 @@ Die Direktion und die Gemeinden können gemeinnützige Institutionen bis zu 100 
 
 <sup>3</sup> Sie können hierüber Verordnungen erlassen. Erweist sich zur Bekämpfung bestimmter überregionaler Gefahren eine einheitliche Regelung für notwendig, kann der Regierungsrat sie treffen.
 
-## 2. Abschnitt: Bekämpfung übertragbarer Krankheiten[^22]
+## 2. Abschnitt: Bekämpfung übertragbarer Krankheiten[^24]
 
-###### § 54[^21] Allgemeines
+###### § 54[^23] Allgemeines
 
 <sup>1</sup> Die Direktion vollzieht das Epidemiengesetz, soweit keine anderen Stellen zuständig sind. Der Regierungsrat kann Aufgaben Dritten übertragen.
 
@@ -534,13 +550,13 @@ Die Direktion und die Gemeinden können gemeinnützige Institutionen bis zu 100 
 
 <sup>3</sup> Der Kanton kann an die Kosten, die Dritten durch ihre Mitwirkung beim Vollzug des Epidemiengesetzes entstehen, Subventionen bis zu 100 Prozent leisten, soweit sie nicht anderweitig gedeckt sind.
 
-###### § 54a[^22] Zusammenarbeit von Kanton und Gemeinden
+###### § 54a[^24] Zusammenarbeit von Kanton und Gemeinden
 
 <sup>1</sup> Kanton und Gemeinden treffen Vorbereitungsmassnahmen nach Art. 8 Abs. 1 EpG. Sie sorgen insbesondere dafür, dass Impfungen grösserer Bevölkerungsgruppen durchgeführt werden können. Die Direktion kann die Vorbereitungsmassnahmen näher bestimmen.
 
 <sup>2</sup> Die Gemeinden wirken bei der Verhütung und Bekämpfung übertragbarer Krankheiten mit.
 
-###### § 54b[^22] Massnahmen in Institutionen
+###### § 54b[^24] Massnahmen in Institutionen
 
 <sup>1</sup> Schulen, an denen die Schulpflicht erfüllt werden kann, und Institutionen, die Personen mit einem erhöhten Ansteckungs- oder Übertragungsrisiko ausbilden, betreuen oder beschäftigen, erfüllen folgende Pflichten:
 
@@ -550,13 +566,13 @@ Die Direktion und die Gemeinden können gemeinnützige Institutionen bis zu 100 
 
 <sup>2</sup> Zum Zweck gemäss Abs. 1 lit. c können die kantonalen Vollzugsbehörden den verantwortlichen Personen der Institutionen mitteilen, dass eine auszubildende, betreute oder beschäftigte Person Krankheitserreger übertragen kann oder ansteckungsgefährdet ist.
 
-###### § 54c[^22] Laboruntersuchungen
+###### § 54c[^24] Laboruntersuchungen
 
 <sup>1</sup> Die Direktion kann die Universität Zürich und das Universitätsspital Zürich, ausnahmsweise auch andere Institutionen, verpflichten, Laboruntersuchungen zur Feststellung von übertragbaren Krankheiten durchzuführen. Der Regierungsrat regelt die Einzelheiten.
 
 <sup>2</sup> Der Kanton trägt die Kosten für angeordnete Untersuchungen, soweit sie nicht anderweitig gedeckt sind.
 
-###### § 54d[^22] Mitwirkungspflichten von Gesundheitsfachpersonen und -institutionen
+###### § 54d[^24] Mitwirkungspflichten von Gesundheitsfachpersonen und -institutionen
 
 <sup>1</sup> Die Direktion kann Institutionen des Gesundheitswesens zur Mitwirkung bei Vorbereitungsmassnahmen nach Art. 8 EpG verpflichten.
 
@@ -568,7 +584,7 @@ Die Direktion und die Gemeinden können gemeinnützige Institutionen bis zu 100 
 
 <sup>3</sup> Gesundheitsfachpersonen, Institutionen und gemeinnützige Organisationen erteilen der zuständigen Vollzugsbehörde Auskunft über Beobachtungen zu nach Art. 12 Abs. 6 EpG meldepflichtigen übertragbaren Krankheiten.
 
-###### § 54e[^22] Informationsrecht bei Einschränkung einer Tätigkeit
+###### § 54e[^24] Informationsrecht bei Einschränkung einer Tätigkeit
 
 Missachtet eine Person eine ihr auferlegte Einschränkung einer Tätigkeit oder der Berufsausübung nach Art. 38 EpG, kann die Direktion ihren Arbeitgeber oder Personen, die für ihre Tätigkeit verantwortlich sind, über die auferlegte Einschränkung informieren.
 
@@ -600,7 +616,7 @@ Die Gemeinden stellen auf den Friedhöfen genügend Grabplätze für Erd- und Ur
 
 ## 1. Abschnitt: Vollzug
 
-###### § 58[^25] Ausführungsbestimmungen
+###### § 58[^27] Ausführungsbestimmungen
 
 Die Verordnung des Regierungsrates betreffend Nichtpflichtleistungen gemäss § 38 Abs. 3 ist dem Kantonsrat zur Genehmigung vorzulegen.
 
@@ -618,7 +634,7 @@ Die Verordnung des Regierungsrates betreffend Nichtpflichtleistungen gemäss § 
 
 <sup>3</sup> Die Befugnisse nach Abs. 2 lit. a stehen in ihrem Aufsichtsbereich auch den Gemeinden und den Bezirksbehörden zu.
 
-###### § 60[^21] Bezirksärztinnen und -ärzte
+###### § 60[^23] Bezirksärztinnen und -ärzte
 
 <sup>1</sup> Die Direktion ernennt Bezirksärztinnen und Bezirksärzte und deren Stellvertretungen. Sie ist für ihre Fortbildung zuständig.
 
@@ -634,7 +650,7 @@ Die Verordnung des Regierungsrates betreffend Nichtpflichtleistungen gemäss § 
 
 <sup>5</sup> Sie kann Bezirkszahnärztinnen und Bezirkszahnärzte und Bezirkstierärztinnen und Bezirkstierärzte sowie deren Stellvertretungen ernennen. Abs. 2 lit. b und c, Abs. 3 und 4 gelten sinngemäss.
 
-###### § 60a[^22] Entzug der aufschiebenden Wirkung
+###### § 60a[^24] Entzug der aufschiebenden Wirkung
 
 Dem Lauf der Rekursfrist und der Einreichung eines Rekurses gegen die Anordnung von Massnahmen nach Art. 33–38 EpG kommt keine aufschiebende Wirkung zu, sofern die anordnende Stelle oder die Rekursinstanz nichts anderes verfügt.
 
@@ -656,8 +672,8 @@ Dem Lauf der Rekursfrist und der Einreichung eines Rekurses gegen die Anordnung 
 - j. für Alkohol, Tabak und andere Suchtmittel mit vergleichbarem Gefährdungspotenzial an Orten und Veranstaltungen gemäss § 48 Abs. 3 Werbung betreibt,
 - k. Tabak und Tabakerzeugnisse an Personen unter 16 Jahren oder an allgemein zugänglichen Automaten verkauft beziehungsweise kostenlos an Personen unter 16 Jahren abgibt, ohne dass ihm die elterliche Sorge zusteht,
 - l. Alkohol an Personen unter 16 Jahren beziehungsweise gebrannte Wasser an Personen unter 18 Jahren kostenlos abgibt, ohne dass ihm die elterliche Sorge zusteht.
-- m. [^22] eine gestützt auf § 54 Abs. 2 obligatorisch erklärte Impfung verweigert,
-- n. [^22] Melde- oder Mitwirkungspflichten nach § 54 b Abs. 1 oder § 54 d verletzt.
+- m. [^24] eine gestützt auf § 54 Abs. 2 obligatorisch erklärte Impfung verweigert,
+- n. [^24] Melde- oder Mitwirkungspflichten nach § 54 b Abs. 1 oder § 54 d verletzt.
 
 <sup>2</sup> Wer gewerbsmässig oder gewinnsüchtig handelt, wird mit Busse bis Fr. 500 000 bestraft.
 
@@ -681,7 +697,7 @@ Tabakautomaten, die der Regelung von § 48 Abs. 5 widersprechen, sind spätesten
 
 ## 4. Abschnitt: Aufhebung bisherigen Rechts und Übergangsrecht
 
-###### § 64[^17] Aufhebung
+###### § 64[^11] Aufhebung
 
 Das Gesetz über das Gesundheitswesen vom 4. November 1962 wird aufgehoben.
 
@@ -691,9 +707,7 @@ Bis zur Schaffung eidgenössisch anerkannter Diplome der Komplementärmedizin ka
 
 ###### § 66 Medizinalberufe nach Bundesrecht – a. Im Allgemeinen
 
-Bis zum Inkrafttreten des Bundesgesetzes über die universitären Medizinalberufe (MedBG)[^11] gelten an Stelle von
-
-§ 25 dieses Gesetzes die nachstehenden Zulassungsregeln.
+Bis zum Inkrafttreten des Bundesgesetzes über die universitären Medizinalberufe (MedBG)[^14] gelten an Stelle von § 25 dieses Gesetzes die nachstehenden Zulassungsregeln.
 
 ###### § 67 b. Ärztinnen und Ärzte
 
@@ -736,7 +750,7 @@ Die Bewilligung zur selbstständigen Tätigkeit als Apothekerin oder Apotheker s
 Die Bewilligung zur selbstständigen chiropraktorischen Tätigkeit setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder der Gesuchsteller:
 
 - 1. über ein von der Schweizerischen Gesundheitsdirektorenkonferenz ausgestelltes oder ein von ihr anerkanntes ausländisches Diplom verfügt und
-- 2. die Weiterbildung nachweist, die gemäss Bundesgesetz über die Krankenversicherung[^15] erforderlich ist, um Leistungen zulasten der obligatorischen Krankenpflegeversicherung erbringen zu können.
+- 2. die Weiterbildung nachweist, die gemäss Bundesgesetz über die Krankenversicherung[^18] erforderlich ist, um Leistungen zulasten der obligatorischen Krankenpflegeversicherung erbringen zu können.
 
 [^1]: OS 63, 204. Inkrafttreten: 1. Juli 2008 (OS 63, 224).
 [^2]: ABl 2005, 121.
@@ -748,19 +762,21 @@ Die Bewilligung zur selbstständigen chiropraktorischen Tätigkeit setzt in fach
 [^8]: LS 175.2.
 [^9]: Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
 [^10]: LS 413.31.
-[^11]: SR 811.11.
-[^12]: SR 935.81.
-[^13]: Fassung gemäss Änderung vom 30. November 2008 (OS 66, 652; ABl 2007, 2060). In Kraft seit 1. Mai 2012 (gemäss Urteil des Verwaltungsgerichts VB.2011.00722 vom 17. Januar 2012).
-[^14]: Aufgehoben durch G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
-[^15]: SR 832.10.
-[^16]: SR 812.21.
-[^17]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-[^18]: LS 813.13.
-[^19]: Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
-[^20]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-[^21]: Fassung gemäss G vom 29. Oktober 2018 (OS 75, 187; ABl 2017-02-03). In Kraft seit 1. März 2020.
-[^22]: Eingefügt durch G vom 29. Oktober 2018 (OS 75, 187; ABl 2017-02-03). In Kraft seit 1. März 2020.
-[^23]: Eingefügt durch G vom 27. Juni 2011 (OS 66, 850; ABl 2010, 2385). In Kraft seit 1. Januar 2012.
-[^24]: SR 818.101.
-[^25]: Fassung gemäss G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
-[^26]: Eingefügt durch G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
+[^11]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^12]: Fassung gemäss G vom 21. September 2020 (OS 76, 47; ABl 2018-12-21). In Kraft seit 1. März 2021.
+[^13]: Eingefügt durch G vom 21. September 2020 (OS 76, 47; ABl 2018-12-21). In Kraft seit 1. März 2021.
+[^14]: SR 811.11.
+[^15]: SR 935.81.
+[^16]: Fassung gemäss Änderung vom 30. November 2008 (OS 66, 652; ABl 2007, 2060). In Kraft seit 1. Mai 2012 (gemäss Urteil des Verwaltungsgerichts VB.2011.00722 vom 17. Januar 2012).
+[^17]: Aufgehoben durch G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
+[^18]: SR 832.10.
+[^19]: SR 812.21.
+[^20]: LS 813.13.
+[^21]: Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
+[^22]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^23]: Fassung gemäss G vom 29. Oktober 2018 (OS 75, 187; ABl 2017-02-03). In Kraft seit 1. März 2020.
+[^24]: Eingefügt durch G vom 29. Oktober 2018 (OS 75, 187; ABl 2017-02-03). In Kraft seit 1. März 2020.
+[^25]: Eingefügt durch G vom 27. Juni 2011 (OS 66, 850; ABl 2010, 2385). In Kraft seit 1. Januar 2012.
+[^26]: SR 818.101.
+[^27]: Fassung gemäss G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
+[^28]: Eingefügt durch G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
