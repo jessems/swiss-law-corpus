@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "862.61"
-title: "Verordnung über die kantonalen pädagogischen und sozialpädagogischen Institutionen der Gesundheits- und Fürsorgedirektion"
+title: "Verordnung über die kantonalen pädagogischen und sozialpädagogischen Institutionen der Gesundheits-, Sozial- und Integrationsdirektion"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/101871/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200133/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19806"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ format: "pdf"
 
 Ordonnance
 sur les institutions pédagogiques et socio-pédagogiques cantonales de
-la Direction de la santé publique et de la prévoyance sociale *
+la Direction de la santé, des affaires sociales et de l’intégration *
 (Ordonnance sur les institutions pédagogiques, OIPS)
-du 08.02.2006 (état au 01.01.2019)
+du 08.02.2006 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 19 de la loi du 19 mars 1992 sur l'école obligatoire 1) et l'article 60,
@@ -30,8 +30,8 @@ Art. 1
 Statut juridique
 1
 Les institutions pédagogiques et socio-pédagogiques cantonales ci-dessous
-sont des unités administratives de la Direction de la santé publique et de la
-prévoyance sociale du canton de Berne: *
+sont des unités administratives de la Direction de la santé, des affaires sociales
+et de l’intégration du canton de Berne: *
 a
 
 Centre pédagogique de logopédie et d’entraînement auditif de Münchenbuchsee (CPLEAM),
@@ -41,7 +41,8 @@ c
 Centre de pédagogie spécialisée Landorf Köniz – Schlössli Kehrsatz
 (CPSKK).
 2
-Ils sont rattachés administrativement à l'Office des personnes âgées et handicapées.
+Elles sont rattachées administrativement à l'Office des personnes âgées et
+des personnes handicapées. *
 Art. 2
 Tâches
 1
@@ -67,9 +68,8 @@ de Berne. *
 3
 
 En leur qualité de centres de compétences, les institutions pédagogiques et
-socio-pédagogiques cantonales de la Direction de la santé publique et de la
-prévoyance sociale du canton de Berne (ci-après institutions), fournissent des
-prestations de type résidentiel et ambulatoire. *
+socio-pédagogiques cantonales de la Direction de la santé, des affaires sociales et de l’intégration du canton de Berne (ci-après institutions), fournissent
+des prestations de type résidentiel et ambulatoire. *
 Art. 3 *
 Règlement, plan directeur, programme
 1
@@ -85,15 +85,14 @@ Les principes d'exploitation et de pédagogie des institutions sont rassemblés
 dans un programme.
 
 2 Surveillance
-2.1 Direction de la santé publique et de la prévoyance sociale
+2.1 Direction de la santé, des affaires sociales et de l’intégration *
 Art. 4
 Surveillance
 1
-Les institutions sont placées sous la haute surveillance de l'Office des personnes âgées et handicapées. *
+Les institutions sont placées sous la haute surveillance de l'Office des personnes âgées et des personnes handicapées. *
 2
 
-Le directeur ou la directrice de la santé publique et de la prévoyance sociale
-
+Le directeur ou la directrice de la santé, des affaires sociales et de l’intégration *
 a*
 
 propose au Conseil-exécutif la nomination des directeurs ou des directrices;
@@ -105,11 +104,10 @@ et la description du poste de directeur ou de directrice;
 d
 approuve le budget et les comptes annuels;
 e * pilote les prestations dans le cadre des conventions que le directeur ou la
-directrice de la santé publique et de la prévoyance sociale conclut avec
+directrice de la santé, des affaires sociales et de l’intégration conclut avec
 les institutions.
 3
-L'Office des personnes âgées et handicapées traite les dénonciations faites à
-l'autorité de surveillance contre les organes des institutions. *
+L'Office des personnes âgées et des personnes handicapées traite les dénonciations faites à l'autorité de surveillance contre les organes des institutions. *
 
 3
 
@@ -123,14 +121,14 @@ Un comité composé de cinq à neuf membres est constitué pour chaque instituti
 2
 
 Il constitue l'autorité supérieure des institutions et est habilité à soumettre des
-propositions à la Direction de la santé publique et de la prévoyance sociale. *
+propositions à la Direction de la santé, des affaires sociales et de l’intégration. *
 3
 
 Les membres du comité ont accès aux locaux de l'institution et aux dossiers
 nécessaires à l'accomplissement de leurs tâches.
 4
 
-L'organisation et la marche des affaires du comité sont définies dans un rè glement.
+L'organisation et la marche des affaires du comité sont définies dans un règlement.
 Art. 6
 Tâches
 1
@@ -139,9 +137,9 @@ Le comité assure la conduite stratégique et la surveillance directe des instit
 
 Le comité
 
-a
-b
-c
+a*
+b*
+c*
 d
 e*
 f*
@@ -151,21 +149,23 @@ h*
 i*
 j
 
-élabore son règlement intérieur et le soumet pour approbation à la Direction de la santé publique et de la prévoyance sociale,
+élabore son règlement intérieur et le soumet pour approbation à la Direction de la santé, des affaires sociales et de l’intégration,
 approuve le règlement, l'organigramme, le plan directeur et le programme
-de l'institution, à l’intention du directeur ou de la directrice de la santé publique et de la prévoyance sociale,
-approuve le budget à l'intention de la Direction de la santé publique et de
-la prévoyance sociale,
+de l'institution, à l’intention du directeur ou de la directrice de la santé, des
+affaires sociales et de l’intégration,
+approuve le budget à l'intention de la Direction de la santé, des affaires
+sociales et de l’intégration,
 prend connaissance des comptes annuels,
 élabore la description du poste de directeur ou de directrice de l’institution
-et la soumet pour approbation au directeur ou à la directrice de la santé
-publique et de la prévoyance sociale,
-soumet au directeur ou à la directrice de la santé publique et de la pré voyance sociale deux propositions pour la nomination du directeur ou de
-la directrice de chaque institution ainsi que sa prise de position,
+et la soumet pour approbation au directeur ou à la directrice de la santé,
+des affaires sociales et de l’intégration,
+soumet au directeur ou à la directrice de la santé, des affaires sociales et
+de l’intégration deux propositions pour la nomination du directeur ou de la
+directrice de chaque institution ainsi que sa prise de position,
 nomme le suppléant ou la suppléante du directeur ou de la directrice sur
 proposition de ce dernier ou de cette dernière,
-soutient et conseille la direction de l'établissement pour toute question relative à la conduite de l'institution, au mandat pédagogique ou à l'administration, et rend un avis à l'intention de la Direction de la santé publique et
-de la prévoyance sociale sur les affaires relevant des domaines précités,
+soutient et conseille la direction de l'établissement pour toute question relative à la conduite de l'institution, au mandat pédagogique ou à l'administration, et rend un avis à l'intention de la Direction de la santé, des affaires
+sociales et de l’intégration sur les affaires relevant des domaines précités,
 évalue périodiquement la direction de l'institution,
 assume le rôle de médiateur en cas de conflit,
 
@@ -177,13 +177,13 @@ k*
 
 représente l’institution auprès de tiers, pour autant que cette tâche n’ait
 pas été déléguée au directeur ou à la directrice ou qu’elle ne relève pas
-des compétences de la Direction de la santé publique et de la prévoyance
-sociale,
+des compétences de la Direction de la santé, des affaires sociales et de
+l’intégration,
 l * élabore et signe, avec le directeur ou la directrice, les conventions de
-prestations que le directeur ou la directrice de la santé publique et de la
-prévoyance sociale conclut avec les institutions.
+prestations que le directeur ou la directrice de la santé, des affaires sociales et de l’intégration conclut avec les institutions.
 3
-Le comité fait des propositions à la Direction de la santé publique et de la prévoyance sociale concernant la mise à disposition et l'assainissement des bâtiments et des équipements.
+Le comité fait des propositions à la Direction de la santé, des affaires sociales
+et de l’intégration concernant la mise à disposition et l'assainissement des bâtiments et des équipements. *
 Art. 7
 Composition, élection
 1
@@ -192,8 +192,7 @@ l'Ecole de logopédie ainsi que d'autres personnes compétentes.
 2
 
 Le président ou la présidente ainsi que les membres du comité sont nommés
-par le directeur ou la directrice de la santé publique et de la prévoyance sociale
-pour une durée de quatre ans. Pour le reste, le comité se constitue lui-même.
+par le directeur ou la directrice de la santé, des affaires sociales et de l’intégra tion pour une durée de quatre ans. Pour le reste, le comité se constitue luimême. *
 Art. 8
 Indemnisation
 1
@@ -243,7 +242,8 @@ La direction assure la conduite opérationnelle des institutions. *
 2
 
 Elle élabore, conjointement avec le comité, la convention de prestations
-conclue avec le directeur ou la directrice de la santé publique et de la prévoyance sociale, et la cosigne avec le président ou la présidente du comité. *
+conclue avec le directeur ou la directrice de la santé, des affaires sociales et de
+l’intégration, et la cosigne avec le président ou la présidente du comité. *
 3
 
 a
@@ -285,11 +285,11 @@ Art. 14
 Recours, procédure
 1
 Les décisions prises par la direction des institutions peuvent donner lieu à un
-recours auprès de la Direction de la santé publique et de la prévoyance sociale. *
+recours auprès de la Direction de la santé, des affaires sociales et de l’intégra tion. *
 2
 
 La procédure est définie par les dispositions de la loi du 23 mai 1989 sur la
-procédure et la juridiction administratives 1).
+procédure et la juridiction administratives (LPJA)1). *
 
 5 Dispositions transitoires et dispositions finales
 Art. 15
@@ -543,15 +543,18 @@ modifié
 
 862.61
 Décision
-24.10.2018
-24.10.2018
-24.10.2018
-24.10.2018
-24.10.2018
-24.10.2018
-24.10.2018
 
 8
+
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+16.12.2020
+
 Entrée en vigueur
 01.01.2019
 01.01.2019
@@ -560,6 +563,55 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.03.2021
+
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Elément
 
@@ -574,6 +626,30 @@ Art. 10 al. 3
 Art. 11 al. 1
 Art. 11 al. 3
 Art. 14 al. 1
+Titre de l'acte législatif
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 2 al. 3
+Titre 2.1
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 4 al. 2, e
+Art. 4 al. 3
+Art. 5 al. 2
+Art. 6 al. 2, a
+Art. 6 al. 2, b
+Art. 6 al. 2, c
+Art. 6 al. 2, e
+Art. 6 al. 2, f
+Art. 6 al. 2, h
+Art. 6 al. 2, k
+Art. 6 al. 2, l
+Art. 6 al. 3
+Art. 7 al. 2
+Art. 11 al. 2
+Art. 11 al. 3
+Art. 14 al. 1
+Art. 14 al. 2
 
 modifié
 modifié
@@ -582,6 +658,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 18-073
 18-073
@@ -590,6 +667,55 @@ modifié
 18-073
 18-073
 18-073
+21-001
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 
 9
 
@@ -613,44 +739,43 @@ Entrée en vigueur
 
 Texte législatif
 Titre de l'acte législatif
+Titre de l'acte législatif
 Art. 1 al. 1
+Art. 1 al. 1
+Art. 1 al. 2
 Art. 2 al. 1
 Art. 2 al. 2
 Art. 2 al. 3
+Art. 2 al. 3
 Art. 3
+Titre 2.1
 Art. 4 al. 1
+Art. 4 al. 1
+Art. 4 al. 2
 Art. 4 al. 2, a
 Art. 4 al. 2, a
 Art. 4 al. 2, c
 Art. 4 al. 2, c
 Art. 4 al. 2, e
+Art. 4 al. 2, e
+Art. 4 al. 3
 Art. 4 al. 3
 Art. 5 al. 1
 Art. 5 al. 2
 Art. 5 al. 2
+Art. 5 al. 2
 Art. 6 al. 1
+Art. 6 al. 2, a
+Art. 6 al. 2, b
+Art. 6 al. 2, c
+Art. 6 al. 2, e
 Art. 6 al. 2, e
 Art. 6 al. 2, e
 Art. 6 al. 2, f
 Art. 6 al. 2, f
+Art. 6 al. 2, f
 Art. 6 al. 2, g
 Art. 6 al. 2, g
-Art. 6 al. 2, h
-Art. 6 al. 2, h
-Art. 6 al. 2, i
-Art. 6 al. 2, i
-Art. 6 al. 2, k
-Art. 6 al. 2, k
-Art. 6 al. 2, l
-Art. 6 al. 2, l
-Art. 9
-Art. 10 al. 1
-Art. 10 al. 1
-Art. 10 al. 3
-Art. 10 al. 3
-Art. 11 al. 1
-Art. 11 al. 1
-Art. 11 al. 2
 
 première version
 modifié
@@ -658,86 +783,88 @@ modifié
 06-32
 11-57
 
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-24.10.2018
-01.06.2011
-24.10.2018
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-24.10.2018
-01.06.2011
-01.06.2011
-24.10.2018
-01.06.2011
-24.10.2018
-01.06.2011
-24.10.2018
-01.06.2011
-24.10.2018
-01.06.2011
-24.10.2018
-01.06.2011
-24.10.2018
-01.06.2011
-24.10.2018
-08.05.2013
-01.06.2011
-24.10.2018
-01.06.2011
-24.10.2018
-01.06.2011
-24.10.2018
-01.06.2011
+16.12.2020
 
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2019
-01.07.2011
-01.01.2019
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2019
-01.07.2011
-01.07.2011
-01.01.2019
-01.07.2011
-01.01.2019
-01.07.2011
-01.01.2019
-01.07.2011
-01.01.2019
-01.07.2011
-01.01.2019
-01.07.2011
-01.01.2019
-01.07.2011
-01.01.2019
-01.08.2013
-01.07.2011
-01.01.2019
-01.07.2011
-01.01.2019
-01.07.2011
-01.01.2019
-01.07.2011
+01.03.2021
 
 modifié
-modifié
+
+21-001
+
+01.06.2011
+16.12.2020
+16.12.2020
+01.06.2011
+01.06.2011
+01.06.2011
+16.12.2020
+01.06.2011
+16.12.2020
+01.06.2011
+16.12.2020
+16.12.2020
+01.06.2011
+24.10.2018
+01.06.2011
+24.10.2018
+01.06.2011
+16.12.2020
+01.06.2011
+16.12.2020
+01.06.2011
+01.06.2011
+24.10.2018
+16.12.2020
+01.06.2011
+16.12.2020
+16.12.2020
+16.12.2020
+01.06.2011
+24.10.2018
+16.12.2020
+01.06.2011
+24.10.2018
+16.12.2020
+01.06.2011
+24.10.2018
+
+01.07.2011
+01.03.2021
+01.03.2021
+01.07.2011
+01.07.2011
+01.07.2011
+01.03.2021
+01.07.2011
+01.03.2021
+01.07.2011
+01.03.2021
+01.03.2021
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.07.2011
+01.03.2021
+01.07.2011
+01.03.2021
+01.07.2011
+01.07.2011
+01.01.2019
+01.03.2021
+01.07.2011
+01.03.2021
+01.03.2021
+01.03.2021
+01.07.2011
+01.01.2019
+01.03.2021
+01.07.2011
+01.01.2019
+01.03.2021
+01.07.2011
+01.01.2019
+
 modifié
 modifié
 modifié
@@ -776,43 +903,41 @@ modifié
 modifié
 
 11-57
+21-001
+21-001
 11-57
 11-57
 11-57
+21-001
 11-57
+21-001
 11-57
-11-57
-18-073
-11-57
-18-073
-11-57
-11-57
-11-57
-11-57
-18-073
-11-57
+21-001
+21-001
 11-57
 18-073
 11-57
 18-073
 11-57
-18-073
+21-001
+11-57
+21-001
+11-57
 11-57
 18-073
+21-001
+11-57
+21-001
+21-001
+21-001
 11-57
 18-073
+21-001
 11-57
 18-073
+21-001
 11-57
 18-073
-13-42
-11-57
-18-073
-11-57
-18-073
-11-57
-18-073
-11-57
 
 862.61
 
@@ -822,6 +947,29 @@ Elément
 
 Décision
 
+Art. 6 al. 2, h
+Art. 6 al. 2, h
+Art. 6 al. 2, h
+Art. 6 al. 2, i
+Art. 6 al. 2, i
+Art. 6 al. 2, k
+Art. 6 al. 2, k
+Art. 6 al. 2, k
+Art. 6 al. 2, l
+Art. 6 al. 2, l
+Art. 6 al. 2, l
+Art. 6 al. 3
+Art. 7 al. 2
+Art. 9
+Art. 10 al. 1
+Art. 10 al. 1
+Art. 10 al. 3
+Art. 10 al. 3
+Art. 11 al. 1
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 11 al. 2
+Art. 11 al. 3
 Art. 11 al. 3
 Art. 11 al. 3
 Art. 12 al. 1
@@ -829,23 +977,75 @@ Art. 12 al. 2
 Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
+Art. 14 al. 1
+Art. 14 al. 2
 
 01.06.2011
 24.10.2018
+16.12.2020
+01.06.2011
+24.10.2018
+01.06.2011
+24.10.2018
+16.12.2020
+01.06.2011
+24.10.2018
+16.12.2020
+16.12.2020
+16.12.2020
+08.05.2013
+01.06.2011
+24.10.2018
+01.06.2011
+24.10.2018
+01.06.2011
+24.10.2018
+01.06.2011
+16.12.2020
+01.06.2011
+24.10.2018
+16.12.2020
 01.06.2011
 01.06.2011
 29.10.2008
 01.06.2011
 24.10.2018
+16.12.2020
+16.12.2020
 
 Entrée en vigueur
 01.07.2011
 01.01.2019
+01.03.2021
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.03.2021
+01.07.2011
+01.01.2019
+01.03.2021
+01.03.2021
+01.03.2021
+01.08.2013
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.07.2011
+01.03.2021
+01.07.2011
+01.01.2019
+01.03.2021
 01.07.2011
 01.07.2011
 01.01.2009
 01.07.2011
 01.01.2019
+01.03.2021
+01.03.2021
 
 Modification
 
@@ -858,11 +1058,61 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 11-57
 18-073
+21-001
+11-57
+18-073
+11-57
+18-073
+21-001
+11-57
+18-073
+21-001
+21-001
+21-001
+13-42
+11-57
+18-073
+11-57
+18-073
+11-57
+18-073
+11-57
+21-001
+11-57
+18-073
+21-001
 11-57
 11-57
 08-122
 11-57
 18-073
+21-001
+21-001
