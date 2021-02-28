@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20210201-it-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20210301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° febbraio 2021)
+del 26 ottobre 2011 (Stato 1° marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -569,7 +569,7 @@ Per l’importazione degli animali di seguito elencati e di sperma di bovini è 
 
 Le prescrizioni specifiche di disciplinamento del mercato come la ripartizione dei contingenti doganali sono contenute nell’OAlle.
 
-- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio a****p****plicabili.**
+- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
 
 | Voce di tariffa | Aliquota di dazio**[1]**(CHF) |  | Numero di capi/dosi senza obbligo di PGI | Contingente doganale (parziale) (n.) |
 |---|---|---|---|---|
@@ -605,7 +605,7 @@ Le prescrizioni specifiche di disciplinamento del mercato come la ripartizione d
 
 La carne e i prodotti carnei di cinghiale come pure gli alimenti dietetici e per bambini non rientrano nel campo d’applicazione dell’OBM. Non sottostanno all’obbligo di PGI né sono computati sul contingente doganale. Le voci di tariffa nelle quali possono venir classificati questi prodotti sono contrassegnate, nella colonna 5, con l’informazione complementare [3-4].
 
-- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di d****a****zio applicabili.**
+- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
 - [3–1] Il contingente doganale n. 06.3 è compreso nel contingente doganale preferenziale 301 secondo l’ordinanza 18 giungo 2008 sul libero scambio 1 (RS *632.421.0*).
 - [3–2] Il contingente doganale n. 05.1 è compreso nel contingente doganale preferenziale 102 secondo l’ordinanza del 18 giungo 2008 sul libero scambio 1.
 - [3–3] Esclusi dall’obbligo di PGI e dal computo sul contingente doganale: alimenti dietetici e per bambini.
@@ -963,7 +963,7 @@ Le importazioni nel traffico turistico sono disciplinate all’articolo 47.
 
 Le prescrizioni specifiche di disciplinamento del mercato come la ripartizione dei contingenti doganali interi e parziali sono contenute negli articoli 34 a 36.
 
-- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio appl****i****cabili.**
+- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
 - [4–1] L’aliquota di dazio è stabilita nell’ordinanza del DEFR del 27 gennaio 2005 concernente gli elementi mobili (em) applicabili all’importazione di prodotti agricoli trasformati (RS *632.111.722.1*).
 - [4–2] Importato nei limiti del contingente doganale speciale («contingente Fontal»): CHF 50.– per 100 kg lordi.
 - [4–3] I prodotti importati nel quadro del contingente doganale parziale n. 07.3 possono essere utilizzati esclusivamente per l’alimentazione umana.
@@ -1077,7 +1077,7 @@ Non vi sono aliquote di dazio che divergono dalla tariffa generale.
 
 Per l’importazione dei prodotti di seguito elencati non è necessario un PGI.
 
-- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio appl****i****cabili.**
+- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
 
 | Voce di tariffa | Aliquota di dazio per 100 kg lordi**[1]** (CHF) |
 |---|---|
@@ -1100,7 +1100,7 @@ Per l’importazione dei prodotti di seguito elencati non è necessario un PGI.
 
 Per l’importazione dei prodotti di seguito elencati non è necessario un PGI. Le prescrizioni specifiche di disciplinamento del mercato sono contenute nell’ordinanza del 7 dicembre 1998 concernente l’importazione e l’esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF; RS *916.121.10*).
 
-- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio appl****i****cabili.**
+- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
 - [7–1] 60 000 pezzi possono essere importati all’aliquota di dazio zero nei limiti del contingente doganale n. 104 secondo l’ordinanza del 18 giugno 2008 sul libero scambio 1 (RS *632.421.0*). Il contingente doganale preferenziale è liberato a scaglioni (art. 18*a*OIEVFF) e in funzione dell’ordine di accettazione delle dichiarazioni doganali.
 
 | Voce di tariffa | Aliquota di dazio per 100 kg lordi **[1]**(CHF) |  | Contingente doganale (n.) |
@@ -1193,7 +1193,7 @@ Le importazioni nel traffico turistico sono disciplinate all’articolo 47.
 
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute nell’OIEVFF (RS *916.121.10*). Le voci di tariffa senza obbligo di PGI non sono interessate dalle norme dell’OIEVFF [10-4].
 
-- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa gene****rale. Nella tariffa d’uso www.tares.ch possono essere consultate ult****e****riori aliquote di dazio applicabili. Nel periodo d’approvvigiona****mento completo possono essere applicate le aliquote di dazio fuori contingente ridotte. Per la voce di tariffa 0709.3019 l’aliquota di dazio può essere applicata dal 4 luglio al 9 sette****m****bre.**
+- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa gene****rale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili. Nel periodo d’approvvigiona****mento completo possono essere applicate le aliquote di dazio fuori contingente ridotte. Per la voce di tariffa 0709.3019 l’aliquota di dazio può essere applicata dal 4 luglio al 9 settembre.**
 - [10-1] Pomodori peretti per salsa, importati dal 20 agosto al 23 settembre.
 
 Il gruppo delle voci di tariffa secondo l’articolo 4 OIEVFF è indicato nella colonna 5.
@@ -1277,7 +1277,7 @@ Il gruppo delle voci di tariffa secondo l’articolo 4 OIEVFF è indicato nella 
 | 0704.9049 |  | **100.00** |  | 20 |  | **periodo d’approvvigionamento completo** |
 | 0704.9050 |  |  |  | 20 | 15 |  |
 | 0704.9051 |  |  |  | 0 | 15 |  |
-| 0704.9059 |  | **120.00** |  | 20 |  | **periodo d’auto- approvvigi****o****namento** |
+| 0704.9059 |  | **120.00** |  | 20 |  | **periodo d’auto- approvvigionamento** |
 | 0704.9060 |  |  |  | 20 | 15 |  |
 | 0704.9061 |  |  |  | 0 | 15 |  |
 | 0704.9062 |  | **100.00** |  | 20 |  | **periodo d’approvvigionamento completo** |
@@ -1322,7 +1322,7 @@ Il gruppo delle voci di tariffa secondo l’articolo 4 OIEVFF è indicato nella 
 | 0705.2119 |  |  |  | 20 |  |  |
 | 0705.2910 |  |  |  | 20 | 15 |  |
 | 0705.2911 |  |  |  | 0 | 15 |  |
-| 0705.2919 |  | **200.00** |  | 20 |  | **periodo d’auto-a approvvigi****o****namento** |
+| 0705.2919 |  | **200.00** |  | 20 |  | **periodo d’auto-a approvvigionamento** |
 | 0705.2920 |  |  |  | 20 | 15 |  |
 | 0705.2921 |  |  |  | 0 | 15 |  |
 | 0705.2929 |  | **250.00** |  | 20 |  | **periodo d’approvvigionamento completo** |
@@ -1411,7 +1411,7 @@ Il gruppo delle voci di tariffa secondo l’articolo 4 OIEVFF è indicato nella 
 | 0709.2090 |  |  |  | PGI non necessario | 15 | [10-4] |
 | 0709.3010 |  |  |  | 20 | 15 |  |
 | 0709.3011 |  |  |  | 0 | 15 |  |
-| 0709.3019 |  | **150.00** |  | 20 |  | **dal 4 luglio al 9 sette****m****bre** |
+| 0709.3019 |  | **150.00** |  | 20 |  | **dal 4 luglio al 9 settembre** |
 | 0709.4010 |  |  |  | 20 | 15 | [10-2.4] |
 | 0709.4011 |  |  |  | 0 | 15 | [10-2.4] |
 | 0709.4019 |  | **200.00** |  | 20 |  | **periodo d’approvvigionamento completo** [10-2.4] |
@@ -1486,7 +1486,7 @@ Le importazioni nel traffico turistico sono disciplinate all’articolo 47.
 
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute nell’OIEVFF (RS *916.121.10*). Le voci di tariffa senza obbligo di PGI non sono interessate dalle norme dell’OIEVFF [12-3].
 
-- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa g****e****nerale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili. Nel periodo d’approvvigionamento co****m****pleto poss****o****no essere applicate le aliquote di dazio fuori contingente ridotte.**
+- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili. Nel periodo d’approvvigionamento completo possono essere applicate le aliquote di dazio fuori contingente ridotte.**
 - [12–1] Per la frutta spappolata o schiacciata durante il trasporto non è necessario un PGI.
 - [12–2] Contingente doganale n. 19: senza prodotti per ulteriore lavorazione industriale.
 
@@ -1555,7 +1555,7 @@ Le importazioni nel traffico turistico sono disciplinate all’articolo 47.
 
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute nell’OIEVFF (RS *916.121.10*). La voce di tariffa 0808.4011 non è interessata dalle norme dell’OIEVFF [13-1].
 
-- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa g****e****nerale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di d****a****zio applicabili.**
+- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
 
 | Voce di tariffa | Aliquota di dazio per 100 kg lordi**[1]**(CHF) |  | Numero di kg lordi senza obbligo di PGI | Contingenti doganali (n.) | Informazioni complementari |
 |---|---|---|---|---|---|
@@ -1620,7 +1620,7 @@ Prezzi soglia per gruppo di prodotti in franchi per 100 chilogrammi lordi
 
 Se una voce di tariffa rientra in un gruppo di prodotti, essa è indicata nella colonna 2.
 
-- **[14–1.1–11]** **Le voci di tariffa il cui valore indicativo d’importazione coinc****i****de con il prezzo soglia sono in grassetto.**
+- **[14–1.1–11]** **Le voci di tariffa il cui valore indicativo d’importazione coincide con il prezzo soglia sono in grassetto.**
 - [14–2] Eccetto le faggiole.
 - [14–4] Le aliquote di dazio sono calcolate in funzione di ricette standard stabilite nell’ordinanza del DEFR del 7 dicembre 1998 concernente le agevolazioni doganali, i valori di resa e le ricette standard (RS *916.112.231*).
 - [14–5] Le aliquote di dazio di miscugli di cereali per l’alimentazione di animali sono stabilite secondo l’articolo 28 capoverso 5.
@@ -2072,7 +2072,7 @@ La fascia di fluttuazione per i prezzi soglia e i valori indicativi d’importaz
 
 Per l’importazione dei prodotti di seguito elencati non è necessario un PGI.
 
-- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio appl****i****cabili.**
+- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
 
 | Voce di tariffa | Aliquota di dazio per 100 kg lordi**[1]** (CHF) |
 |---|---|
@@ -2260,7 +2260,7 @@ Le prescrizioni specifiche di disciplinamento del mercato sono contenute negli a
 
 Per l’importazione dei prodotti di seguito elencati è necessario un PGI secondo le disposizioni della LAP (RS *531*), se sono utilizzati per l’alimentazione umana. Le deroghe sono indicate nella colonna 3.
 
-- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di d****a****zio applicabili.**
+- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
 
 | Voce di tariffa | Aliquota di dazio per 100 kg lordi**[1]**(CHF) |  | Informazioni complementari |
 |---|---|---|---|
@@ -2407,7 +2407,7 @@ Le prescrizioni specifiche di disciplinamento del mercato sono contenute nell’
 
 Per l’importazione di alcuni dei prodotti di seguito elencati è necessario un PGI secondo le disposizioni della LAP (RS *531*). Le aliquote di dazio sono stabilite secondo l’articolo 5.
 
-- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa g****e****nerale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di d****a****zio applicabili.**
+- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
 - [18–1] Con obbligo di PGI a partire da 20 chilogrammi lordi secondo le disposizioni della LAP.
 
 | Voce di tariffa | Aliquota di dazio per 100 kg lordi<br>**[1]** (CHF) |  | Informazioni complementari |
@@ -2442,7 +2442,7 @@ Le importazioni nel traffico turistico sono disciplinate all’articolo 47.
 
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute nell’ordinanza del 14 novembre 2007 sul vino (RS *916.140*).
 
-- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa gen****e****rale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di d****a****zio applicabili.**
+- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
 
 | Voce di tariffa | Aliquota di dazio per 100 litri<br>**[1]** (CHF) |  | Numero di kg lordi senza obbligo di PGI | Contingenti doganali (n.) | Informazioni complementari |
 |---|---|---|---|---|---|
@@ -2501,53 +2501,53 @@ Allegato 2
 
 # Aliquote di dazio dei disciplinamenti di mercato: <br>cereali da semina, alimenti per animali, semi oleosi, merci dalla cui trasformazione si ottengono alimenti per animali nonché aliquote di dazio sui cereali grezzi per l’alimentazione umana
 
-| Voce <br>di tariffa | Aliquota<br> di dazio per 100 kg <br>lordi<br>(CHF) |  | Voce <br>di tariffa | Aliquota<br> di dazio per 100 kg <br>lordi<br>(CHF) |  | Voce <br>di tariffa | Aliquota<br> di dazio per 100 kg <br>lordi<br>(CHF) |  | Voce <br>di tariffa | Aliquota<br> di dazio per 100 kg <br>lordi<br>(CHF) |  |
+| Voce di <br>tariffa | Aliquota di dazio per 100 kg lordi<br>(CHF) |  | Voce di <br>tariffa | Aliquota di dazio per 100 kg lordi<br>(CHF) |  | Voce di <br>tariffa | Aliquota di dazio per 100 kg lordi<br>(CHF) |  | Voce di <br>tariffa | Aliquota di dazio per 100 kg lordi <br>(CHF) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |
 | 0505.9011 | 5.70 |  | 0508.0091 | 5.70 |  | 0511.9110 | 0.00 |  | 0511.9911 | 4.70 |  |
-| 0511.9919 | 4.70 |  | 0708.9010 | 5.00 | * | 0709.9991 | 8.00 | * | 0712.9070 | 8.00 | * |
-| 0713.1011 | 4.00 | * | 0713.1012 | 0.40 | * | 0713.1091 | 4.00 | * | 0713.2011 | 4.00 | * |
-| 0713.2012 | 0.40 | * | 0713.2091 | 4.00 | * | 0713.3111 | 5.00 | * | 0713.3112 | 0.50 | * |
-| 0713.3191 | 5.00 | * | 0713.3211 | 5.00 | * | 0713.3212 | 0.50 | * | 0713.3291 | 5.00 | * |
-| 0713.3311 | 5.00 | * | 0713.3312 | 0.50 | * | 0713.3391 | 5.00 | * | 0713.3411 | 4.00 | * |
-| 0713.3412 | 0.40 | * | 0713.3491 | 4.00 | * | 0713.3511 | 5.00 | * | 0713.3512 | 0.50 | * |
-| 0713.3591 | 5.00 | * | 0713.3911 | 5.00 | * | 0713.3912 | 0.50 | * | 0713.3991 | 5.00 | * |
-| 0713.4011 | 5.00 | * | 0713.4012 | 0.50 | * | 0713.4091 | 5.00 | * | 0713.5012 | 5.00 | * |
-| 0713.5013 | 0.50 | * | 0713.5091 | 5.00 | * | 0713.6011 | 4.00 | * | 0713.6012 | 0.40 | * |
-| 0713.6091 | 4.00 | * | 0713.9021 | 5.00 | * | 0713.9022 | 0.50 | * | 0713.9081 | 5.00 | * |
+| 0511.9919 | 4.70 |  | 0708.9010 | 3.00 | * | 0709.9991 | 7.00 | * | 0712.9070 | 7.00 | * |
+| 0713.1011 | 2.00 | * | 0713.1012 | 0.20 | * | 0713.1091 | 2.00 | * | 0713.2011 | 2.00 | * |
+| 0713.2012 | 0.20 | * | 0713.2091 | 2.00 | * | 0713.3111 | 3.00 | * | 0713.3112 | 0.30 | * |
+| 0713.3191 | 3.00 | * | 0713.3211 | 3.00 | * | 0713.3212 | 0.30 | * | 0713.3291 | 3.00 | * |
+| 0713.3311 | 3.00 | * | 0713.3312 | 0.30 | * | 0713.3391 | 3.00 | * | 0713.3411 | 2.00 | * |
+| 0713.3412 | 0.20 | * | 0713.3491 | 2.00 | * | 0713.3511 | 3.00 | * | 0713.3512 | 0.30 | * |
+| 0713.3591 | 3.00 | * | 0713.3911 | 3.00 | * | 0713.3912 | 0.30 | * | 0713.3991 | 3.00 | * |
+| 0713.4011 | 3.00 | * | 0713.4012 | 0.30 | * | 0713.4091 | 3.00 | * | 0713.5012 | 3.00 | * |
+| 0713.5013 | 0.30 | * | 0713.5091 | 3.00 | * | 0713.6011 | 2.00 | * | 0713.6012 | 0.20 | * |
+| 0713.6091 | 2.00 | * | 0713.9021 | 3.00 | * | 0713.9022 | 0.30 | * | 0713.9081 | 3.00 | * |
 | 0714.1010 | 0.00 |  | 0714.2010 | 0.00 |  | 0714.3010 | 0.00 |  | 0714.4010 | 0.00 |  |
 | 0714.5010 | 0.00 |  | 0714.9020 | 0.00 |  | 0802.2110 | 0.00 |  | 0802.2120 | 0.00 |  |
 | 0802.2210 | 1.70 |  | 0802.2220 | 0.00 |  | 0802.3110 | 0.00 |  | 0802.3120 | 0.00 |  |
 | 0802.3210 | 1.70 |  | 0802.3220 | 0.00 |  | 0813.4081 | 0.00 |  | 0813.4092 | 0.00 |  |
 | 0813.5012 | 4.70 |  | 0813.5021 | 4.70 |  | 0813.5081 | 0.00 |  | 0813.5092 | 4.70 |  |
-| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 12.00 |  | 1001.1939 | 8.00 | * |
-| 1001.1940 | 0.80 | * | 1001.9100 | 40.00 |  | 1001.9931 | 12.00 |  | 1001.9939 | 8.00 | * |
-| 1001.9940 | 0.80 | * | 1002.1000 | 55.00 |  | 1002.9031 | 12.00 |  | 1002.9039 | 11.00 |  |
-| 1002.9040 | 1.10 |  | 1003.1000 | 51.50 |  | 1003.9020 | 5.00 | * | 1003.9030 | 0.30 | * |
-| 1003.9041 | 2.30 | * | 1003.9051 | 12.00 |  | 1003.9059 | 10.00 | * | 1003.9060 | 1.50 | * |
-| 1004.1000 | 42.00 |  | 1004.9021 | 0.35 |  | 1004.9031 | 12.00 |  | 1004.9039 | 2.00 |  |
-| 1004.9040 | 0.50 |  | 1005.1000 | 43.00 |  | 1005.9021 | 2.00 | * | 1005.9031 | 12.00 |  |
-| 1005.9039 | 8.00 | * | 1005.9040 | 0.80 | * | 1006.1021 | 12.00 |  | 1006.1029 | 0.00 | * |
-| 1006.2021 | 12.00 |  | 1006.2029 | 0.00 | * | 1006.3021 | 12.00 |  | 1006.3029 | 0.00 | * |
-| 1006.4021 | 12.00 |  | 1006.4029 | 0.00 | * | 1007.9031 | 12.00 |  | 1007.9039 | 8.00 |  |
-| 1007.9040 | 0.25 |  | 1008.1031 | 12.00 |  | 1008.1039 | 4.00 |  | 1008.1040 | 0.10 |  |
-| 1008.2931 | 12.00 |  | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 12.00 |  |
-| 1008.3039 | 4.00 |  | 1008.3040 | 0.10 |  | 1008.4031 | 12.00 |  | 1008.4039 | 8.00 | * |
-| 1008.4040 | 0.25 | * | 1008.5031 | 12.00 |  | 1008.5039 | 8.00 | * | 1008.5040 | 0.25 | * |
-| 1008.6010 | 57.00 |  | 1008.6041 | 12.00 |  | 1008.6049 | 12.00 |  | 1008.6050 | 1.20 |  |
-| 1008.9035 | 12.00 |  | 1008.9037 | 8.00 | * | 1008.9040 | 0.25 | * | 1101.0051 | 15.00 | * |
-| 1101.0059 | 19.00 | * | 1102.2010 | 22.85 | * | 1102.2020 | 14.00 | * | 1102.9013 | 23.00 |  |
-| 1102.9045 | 17.00 |  | 1102.9046 | 15.00 |  | 1102.9052 | 2.70 |  | 1102.9062 | 19.00 | * |
-| 1103.1112 | 18.00 | * | 1103.1192 | 16.00 | * | 1103.1320 | 15.00 | * | 1103.1390 | 24.00 | * |
-| 1103.1912 | 20.00 |  | 1103.1922 | 20.00 |  | 1103.1929 | 20.55 |  | 1103.1932 | 0.70 |  |
-| 1103.1993 | 16.00 | * | 1103.2012 | 15.00 | * | 1103.2022 | 17.00 |  | 1103.2092 | 15.00 | * |
-| 1104.1220 | 21.00 |  | 1104.1290 | 20.60 |  | 1104.1912 | 16.00 | * | 1104.1922 | 19.00 | * |
-| 1104.1929 | 23.30 | * | 1104.1993 | 16.00 | * | 1104.2220 | 20.55 |  | 1104.2230 | 20.00 |  |
-| 1104.2320 | 10.00 |  | 1104.2390 | 25.55 | * | 1104.2912 | 16.00 | * | 1104.2923 | 1.70 |  |
-| 1104.2932 | 23.30 | * | 1104.2933 | 18.00 | * | 1104.2993 | 14.00 | * | 1104.3070 | 3.70 |  |
+| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 10.00 | * | 1001.1939 | 8.00 |  |
+| 1001.1940 | 0.80 |  | 1001.9100 | 40.00 |  | 1001.9931 | 10.00 | * | 1001.9939 | 8.00 |  |
+| 1001.9940 | 0.80 |  | 1002.1000 | 55.00 |  | 1002.9031 | 10.00 | * | 1002.9039 | 9.00 | * |
+| 1002.9040 | 0.90 | * | 1003.1000 | 51.50 |  | 1003.9020 | 4.00 | * | 1003.9030 | 0.25 | * |
+| 1003.9041 | 1.85 | * | 1003.9051 | 10.00 | * | 1003.9059 | 8.00 | * | 1003.9060 | 1.20 | * |
+| 1004.1000 | 42.00 |  | 1004.9021 | 0.35 |  | 1004.9031 | 10.00 | * | 1004.9039 | 2.00 |  |
+| 1004.9040 | 0.50 |  | 1005.1000 | 43.00 |  | 1005.9021 | 1.75 | * | 1005.9031 | 10.00 | * |
+| 1005.9039 | 7.00 | * | 1005.9040 | 0.70 | * | 1006.1021 | 10.00 | * | 1006.1029 | 0.00 |  |
+| 1006.2021 | 10.00 | * | 1006.2029 | 0.00 |  | 1006.3021 | 10.00 | * | 1006.3029 | 0.00 |  |
+| 1006.4021 | 10.00 | * | 1006.4029 | 0.00 |  | 1007.9031 | 10.00 | * | 1007.9039 | 8.00 |  |
+| 1007.9040 | 0.25 |  | 1008.1031 | 10.00 | * | 1008.1039 | 4.00 |  | 1008.1040 | 0.10 |  |
+| 1008.2931 | 10.00 | * | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 10.00 | * |
+| 1008.3039 | 4.00 |  | 1008.3040 | 0.10 |  | 1008.4031 | 10.00 | * | 1008.4039 | 8.00 |  |
+| 1008.4040 | 0.25 |  | 1008.5031 | 10.00 | * | 1008.5039 | 8.00 |  | 1008.5040 | 0.25 |  |
+| 1008.6010 | 57.00 |  | 1008.6041 | 10.00 | * | 1008.6049 | 10.00 | * | 1008.6050 | 1.00 | * |
+| 1008.9035 | 10.00 | * | 1008.9037 | 8.00 |  | 1008.9040 | 0.25 |  | 1101.0051 | 15.00 |  |
+| 1101.0059 | 19.00 |  | 1102.2010 | 22.50 | * | 1102.2020 | 13.00 | * | 1102.9013 | 21.00 | * |
+| 1102.9045 | 15.00 | * | 1102.9046 | 13.00 | * | 1102.9052 | 2.70 |  | 1102.9062 | 19.00 |  |
+| 1103.1112 | 18.00 |  | 1103.1192 | 16.00 |  | 1103.1320 | 14.00 | * | 1103.1390 | 23.50 | * |
+| 1103.1912 | 18.00 | * | 1103.1922 | 20.00 |  | 1103.1929 | 20.55 |  | 1103.1932 | 0.70 |  |
+| 1103.1993 | 16.00 |  | 1103.2012 | 15.00 |  | 1103.2022 | 15.00 | * | 1103.2092 | 15.00 |  |
+| 1104.1220 | 21.00 |  | 1104.1290 | 20.60 |  | 1104.1912 | 16.00 |  | 1104.1922 | 17.00 | * |
+| 1104.1929 | 22.65 | * | 1104.1993 | 16.00 |  | 1104.2220 | 20.55 |  | 1104.2230 | 20.00 |  |
+| 1104.2320 | 10.00 |  | 1104.2390 | 24.85 | * | 1104.2912 | 16.00 |  | 1104.2923 | 1.70 |  |
+| 1104.2932 | 22.65 | * | 1104.2933 | 16.00 | * | 1104.2993 | 14.00 |  | 1104.3070 | 3.70 |  |
 | 1104.3081 | 3.70 |  | 1104.3093 | 0.00 |  | 1105.1021 | 9.70 |  | 1105.2021 | 11.70 |  |
-| 1106.1010 | 7.00 | * | 1106.2010 | 0.00 |  | 1106.3010 | 20.70 |  | 1107.1013 | 2.70 |  |
-| 1107.1094 | 2.70 |  | 1107.2013 | 2.70 |  | 1107.2094 | 2.70 |  | 1108.1120 | 0.00 | * |
+| 1106.1010 | 5.00 | * | 1106.2010 | 0.00 |  | 1106.3010 | 20.70 |  | 1107.1013 | 2.70 |  |
+| 1107.1094 | 2.70 |  | 1107.2013 | 2.70 |  | 1107.2094 | 2.70 |  | 1108.1120 | 0.00 |  |
 | 1108.1220 | 0.00 |  | 1108.1320 | 0.00 |  | 1108.1420 | 2.70 |  | 1108.1912 | 4.70 |  |
 | 1108.1992 | 4.70 |  | 1108.2020 | 5.70 |  | 1201.9010 | 0.00 |  | 1201.9021 | 0.10 |  |
 | 1201.9023 | 24.35 |  | 1201.9024 | 18.65 |  | 1201.9026 | 0.10 |  | 1201.9027 | 0.10 |  |
@@ -2557,11 +2557,11 @@ Allegato 2
 | 1202.4227 | 0.10 |  | 1203.0010 | 7.70 |  | 1203.0021 | 0.10 |  | 1203.0023 | 82.85 |  |
 | 1203.0024 | 77.15 |  | 1203.0026 | 0.10 |  | 1203.0027 | 0.10 |  | 1204.0010 | 0.00 |  |
 | 1204.0021 | 0.10 |  | 1204.0023 | 50.05 |  | 1204.0024 | 42.90 |  | 1204.0026 | 0.10 |  |
-| 1204.0027 | 0.10 |  | 1205.1010 | 3.00 | * | 1205.1021 | 0.10 |  | 1205.1023 | 52.90 |  |
-| 1205.1024 | 45.75 |  | 1205.1026 | 0.10 |  | 1205.1027 | 0.10 |  | 1205.1040 | 3.00 | * |
+| 1204.0027 | 0.10 |  | 1205.1010 | 1.00 | * | 1205.1021 | 0.10 |  | 1205.1023 | 52.90 |  |
+| 1205.1024 | 45.75 |  | 1205.1026 | 0.10 |  | 1205.1027 | 0.10 |  | 1205.1040 | 1.00 | * |
 | 1205.1051 | 0.10 |  | 1205.1053 | 60.00 |  | 1205.1054 | 52.90 |  | 1205.1056 | 0.10 |  |
-| 1205.1057 | 0.10 |  | 1205.9010 | 3.00 | * | 1205.9021 | 0.10 |  | 1205.9023 | 52.90 |  |
-| 1205.9024 | 45.75 |  | 1205.9026 | 0.10 |  | 1205.9027 | 0.10 |  | 1205.9040 | 3.00 | * |
+| 1205.1057 | 0.10 |  | 1205.9010 | 1.00 | * | 1205.9021 | 0.10 |  | 1205.9023 | 52.90 |  |
+| 1205.9024 | 45.75 |  | 1205.9026 | 0.10 |  | 1205.9027 | 0.10 |  | 1205.9040 | 1.00 | * |
 | 1205.9051 | 0.10 |  | 1205.9053 | 60.00 |  | 1205.9054 | 52.90 |  | 1205.9056 | 0.10 |  |
 | 1205.9057 | 0.10 |  | 1206.0010 | 0.00 |  | 1206.0021 | 0.10 |  | 1206.0023 | 58.30 |  |
 | 1206.0024 | 49.55 |  | 1206.0026 | 0.10 |  | 1206.0027 | 0.10 |  | 1206.0040 | 2.70 |  |
@@ -2608,12 +2608,12 @@ Allegato 2
 | 2102.2021 | 0.00 |  | 2103.3011 | 9.70 |  | 2301.1011 | 0.00 |  | 2301.1019 | 0.00 |  |
 | 2301.2010 | 0.00 |  | 2302.1010 | 16.00 |  | 2302.3020 | 15.00 |  | 2302.4030 | 16.00 |  |
 | 2302.4091 | 16.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  | 2303.1012 | 4.00 |  |
-| 2303.1018 | 0.00 |  | 2303.2010 | 4.00 | * | 2303.3010 | 0.00 |  | 2304.0010 | 0.00 |  |
+| 2303.1018 | 0.00 |  | 2303.2010 | 4.00 |  | 2303.3010 | 0.00 |  | 2304.0010 | 0.00 |  |
 | 2305.0010 | 0.00 |  | 2306.1010 | 0.70 |  | 2306.2010 | 0.00 |  | 2306.3010 | 0.00 |  |
 | 2306.4110 | 0.00 |  | 2306.4910 | 0.00 |  | 2306.5010 | 0.00 |  | 2306.6010 | 0.00 |  |
 | 2306.9011 | 12.70 |  | 2306.9021 | 0.00 |  | 2308.0020 | 3.70 |  | 2308.0030 | 0.00 |  |
-| 2308.0040 | 9.70 |  | 2308.0050 | 7.00 | * | 2308.0060 | 0.00 |  | 2309.9011 | 5.75 | * |
-| 2309.9041 | 0.00 |  | 2309.9081 | 162.10 | * | 2309.9082 | 5.75 | * | 2309.9089 | 5.75 | * |
+| 2308.0040 | 9.70 |  | 2308.0050 | 7.00 |  | 2308.0060 | 0.00 |  | 2309.9011 | 5.05 | * |
+| 2309.9041 | 0.00 |  | 2309.9081 | 162.05 | * | 2309.9082 | 5.05 | * | 2309.9089 | 5.05 | * |
 | 3505.1010 | 0.00 |  | 3505.2010 | 12.70 |  | 3809.1010 | 18.70 |  | 3823.1110 | 0.00 |  |
 | 3823.1210 | 4.70 |  | 3823.1910 | 0.00 |  |  |  |  |  |  |  |
 | **[1]**Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio sono contrassegnate con «*». |  |  |  |  |  |  |  |  |  |  |  |
@@ -2683,7 +2683,7 @@ Allegato 3
 |  |  | **[2]** |
 |  | di maiale, compresi pâté e granulato di carne per la fabbricazione di minestre nonché suini da macello provenienti dalle zone franche | **<br><br>6481** |
 |  |  | **[2]** |
-| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le import****a****zioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le import****a****zioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire.** |  |  |
+| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire.** |  |  |
 | **[2]****Quantità indicativa.** |  |  |
 
 ## 4. Disciplinamenti del mercato: latte e latticini, nonché caseina
@@ -2700,11 +2700,8 @@ Allegato 3
 | 07.2 | Latte in polvere | **300** |
 | 07.3 | Latticini diversi | **210** |
 | 07.4 | Burro e altre materie grasse del latte | **100** |
-| 07.4.1 | Aumento temporaneo del contingente doganale parziale per il 2020: dal 1° giugno fino al 31 dicembre | <br>1000 |
-| 07.4.2 | Aumento temporaneo del contingente doganale parziale per il 2020: dal 1° settembre fino al 31 dicembre | <br>1800 |
-| 07.4.3 | Aumento temporaneo del contingente doganale parziale per il 2020: dal 23 novembre fino al 31 dicembre 2020 | <br>2000 |
+| 07.4.1 | Aumento temporaneo del contingente <br>doganale parziale per il 2021: <br>dal 1° marzo fino al 31 dicembre 2021 | <br>1500 |
 | 07.5 | «Contingente Fontal» | **2624** |
-|  |  | [4] |
 | 07.6 | Altri latticini | **[5]** |
 | 08 | Caseina | 697<br>**[5]** |
 | **[1]****In grassetto le indicazioni che divergono dalla tariffa generale.** |  |  |
@@ -2725,7 +2722,7 @@ Allegato 3
 |  |  | **[2]** |
 | 11 | Prodotti diversi da quelli di uova essiccate | 6866 |
 |  |  | **[2]** |
-| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le import****a****zioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le import****a****zioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire.** |  |  |
+| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire.** |  |  |
 | **[2]****È possibile superare la quantità prevista dal contingente doganale.** |  |  |
 
 ## 6. Disciplinamento del mercato: fiori recisi
@@ -2756,7 +2753,7 @@ Allegato 3
 | Contingente doganale n. | Prodotto | Volume del contingente doganale (tonnellate)<br>**[1]** |
 |---|---|---|
 | 15 | Ortaggi o legumi freschi | 166 076<br>**[2]** |
-| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importa****z****i****oni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire.** |  |  |
+| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importa****zioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire.** |  |  |
 | **[2]****È possibile superare la quantità prevista dal contingente doganale.** |  |  |
 
 ## 9. Disciplinamento del mercato: ortaggi o legumi congelati
@@ -2776,7 +2773,7 @@ Allegato 3
 |  |  | **[2]** |
 | 19 | Altra frutta fresca | 13 360 |
 |  |  | **[2]** [3] |
-| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le import****a****zioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le import****a****zioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire**. |  |  |
+| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire**. |  |  |
 | **[2]****È possibile superare la quantità prevista dal contingente doganale.** |  |  |
 | **[3]**Esclusi i prodotti destinati alla trasformazione industriale. |  |  |
 
@@ -2799,7 +2796,7 @@ Allegato 3
 | 27.1 | Aumento temporaneo del contingente doganale per il 2017 | **30 000** |
 | 28 | Cereali grezzi per l’alimentazione umana | 70 000 |
 |  |  | **[2]** |
-| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le import****a****zioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le import****a****zioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire.** |  |  |
+| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire.** |  |  |
 | **[2]****È possibile superare la quantità prevista dal contingente doganale.** |  |  |
 
 ## 13. Disciplinamento del mercato: vino, succo d’uva e mosto
@@ -2810,7 +2807,7 @@ Allegato 3
 | 22 | Succo d’uva | 100 000 |
 |  |  | **[2]** |
 | 23, 24 e 25 | Vino | 1 700 000 |
-| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le import****a****zioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le import****a****zioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire.** |  |  |
+| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono computate sul contingente da ripartire.** |  |  |
 | **[2]****È possibile superare la quantità prevista dal contingente doganale.** |  |  |
 
 Allegato 4
