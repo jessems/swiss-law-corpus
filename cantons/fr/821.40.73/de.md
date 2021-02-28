@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2021-02-22"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6768/show_as_json"
+version: "2021-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6784/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus
 
-vom 10.11.2020 (Fassung in Kraft getreten am 22.02.2021)
+vom 10.11.2020 (Fassung in Kraft getreten am 01.03.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -145,7 +145,7 @@ beschliesst:
 
 ###### Art. 11 Andere Bildungsgänge und Kurse
 
-<sup>1</sup> Gemäss der COVID-19-Verordnung besondere Lage des Bundes ist Präsenzunterricht für Personen ab 16 Jahren verboten, auch im Freizeitbereich. Fernunterricht ist möglich.
+<sup>1</sup> Gemäss der COVID-19-Verordnung besondere Lage des Bundes ist Präsenzunterricht für Personen mit Jahrgang 2000 oder älter verboten, auch im Freizeitbereich. Fernunterricht ist möglich.
 
 <sup>2</sup> Wenn der Fernunterricht nicht möglich ist und die Unterrichtsaktivitäten notwendiger Bestandteil eines zertifizierenden Bildungsgangs sind und als grundlegend erachtet werden (Sicherheit und Hilfeleistungen, Gesundheit, Soziales und Integration), darf der Unterricht mit bis zu 30 Teilnehmenden im Präsenzmodus abgehalten werden, sofern Gesichtsmasken getragen werden und der Abstand zwischen den Personen eingehalten wird.
 
@@ -153,48 +153,9 @@ beschliesst:
 
 <sup>4</sup> In Anwendung von Artikel 7 der COVID-19-Verordnung besondere Lage des Bundes können Ausnahmen bewilligt werden.
 
-###### Art. 12 Massnahmen in den Bereichen sportliche Aktivitäten und Tanz
+###### Art. 12 …
 
-<sup>1</sup> Personen unter 16 Jahren dürfen ohne Einschränkung und ohne Gesichtsmaske tanzen und alle übrigen Sportarten ausüben.
-
-<sup>2</sup> Für Personen ab 16 Jahren sind Tanzen und Sportarten mit Körperkontakt (z. B. Fussball, Hockey, Basketball, Kampfsport, Tanzsport) verboten. Bei diesen Sportarten sind individuelle Trainings ohne Körperkontakt erlaubt und Technikübungen in Gruppen ohne Körperkontakt sind nur im Freien gestattet.
-
-<sup>3</sup> Sporttrainings im Freien ohne Körperkontakt, mit Ausnahme von Wettkämpfen, sind einzeln und in Gruppen von bis zu 5 Personen erlaubt.
-
-- a) …
-- b) …
-
-<sup>4</sup> Auf das Tragen einer Gesichtsmaske kann verzichtet werden, wenn die sportliche Aktivität im Freien stattfindet. Die Schutzkonzepte für Skigebiete und Wintersportarten bleiben vorbehalten.
-
-<sup>5</sup> Sportliche Aktivitäten, namentlich Trainings und Wettkämpfe, sind auch drinnen erlaubt für:
-
-- a) Leistungssportlerinnen und ‑sportler, die dem nationalen Kader oder dem Nationalteam eines nationalen Sportverbands angehören und die als Einzelpersonen, in Gruppen bis zu 15 Personen oder als beständige Wettkampfteams trainieren;
-- b) Teams, die einer Liga mit überwiegend professionellem Spielbetrieb angehören.
-
-<sup>6</sup> Vorbehalten bleibt der Turn- und Sportunterricht im schulischen Rahmen, sofern Gesichtsmasken getragen werden (ausser im Freien) und die Regeln zu den Sportarten mit Körperkontakt eingehalten werden. Ein Schutzkonzept ist obligatorisch.
-
-<sup>7</sup> Privat- und Einzellektionen im Freien sind weiterhin erlaubt.
-
-<sup>8</sup> …
-
-###### Art. 13 Massnahmen bei Aktivitäten im Kulturbereich (Musik, Gesang und Theater)
-
-<sup>1</sup> Personen unter 16 Jahren dürfen alle kulturellen Aktivitäten ausser Singen ohne Einschränkung und ohne Gesichtsmaske ausüben.
-
-<sup>2</sup> Im Kulturbereich sind folgende Aktivitäten zulässig, einschliesslich der Nutzung der hierfür notwendigen Einrichtungen und Betriebe:
-
-- a) im nichtprofessionellen Bereich:
-  -  Proben von Einzelpersonen ab 16 Jahren;
-  -  Proben in Gruppen bis zu 5 Personen ab 16 Jahren, wenn eine Gesichtsmaske getragen und der Abstand zwischen den Personen eingehalten wird; auf das Tragen einer Gesichtsmaske kann in grossen Räumen verzichtet werden, wenn zusätzliche Abstandsvorgaben und Kapazitätsbeschränkungen gelten;
-- b) im professionellen Bereich: Proben von Künstlerinnen und Künstlern oder Ensembles sowie Konzerte und Aufführungen ohne Publikum.
-
-<sup>2a</sup> Im nichtprofessionellen Bereich sind Vorstellungen und Aufführungen verboten.
-
-<sup>3</sup> Proben von Chören oder solche mit Sängerinnen und Sängern sind nur für professionelle Künstlerinnen und Künstler zulässig und nur, wenn spezifische Schutzmassnahmen umgesetzt werden.
-
-<sup>4</sup> Privat- und Einzellektionen sind weiterhin erlaubt.
-
-<sup>5</sup> In den Primarklassen der 1H bis 8H ist Singen erlaubt.
+###### Art. 13 …
 
 ###### Art. 13a Abweichungen
 
@@ -204,7 +165,7 @@ beschliesst:
 
 ###### Art. 14 Geltungsdauer
 
-<sup>1</sup> Diese Massnahmen gelten bis 28. Februar 2021. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer verlängert werden. Allfällige spätere bundesrechtliche Massnahmen bleiben vorbehalten.
+<sup>1</sup> Diese Massnahmen gelten bis 31. März 2021. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer verlängert werden. Allfällige spätere bundesrechtliche Massnahmen bleiben vorbehalten.
 
 <sup>2</sup> Sie ersetzen die Massnahmen gemäss Beschluss vom 3. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus, der im Amtsblatt vom 6. November 2020 veröffentlicht wurde.
 
@@ -241,6 +202,8 @@ beschliesst:
 | 14.12.2020 | Art. 2 Abs. 1 | geändert | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 2 Abs. 1a | eingefügt | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 2 Abs. 2, c) | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 2a | eingefügt | 12.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3a Abs. 2 | geändert | 12.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 3b Abs. 1, j) | geändert | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 3b Abs. 1, k) | aufgehoben | 19.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 3b Abs. 1, l) | aufgehoben | 19.12.2020 | 2020_180 |
@@ -260,8 +223,6 @@ beschliesst:
 | 14.12.2020 | Art. 13 Abs. 2, a), 2. | geändert | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 13 Abs. 2, b) | geändert | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 13 Abs. 2a | eingefügt | 18.12.2020 | 2020_180 |
-| 14.12.2020 | Art. 2a | eingefügt | 12.12.2020 | ROF 2020_180 |
-| 14.12.2020 | Art. 3a Abs. 2 | geändert | 12.12.2020 | ROF 2020_180 |
 | 22.12.2020 | Art. 2 Abs. 2, a) | geändert | 27.12.2020 | 2020_186 |
 | 22.12.2020 | Art. 2a | aufgehoben | 27.12.2020 | 2020_186 |
 | 22.12.2020 | Art. 3a Abs. 1 | geändert | 27.12.2020 | 2020_186 |
@@ -309,6 +270,10 @@ beschliesst:
 | 19.01.2021 | Art. 14 Abs. 1 | geändert | 19.01.2021 | 2021_006 |
 | 08.02.2021 | Art. 6 Abs. 1 | geändert | 22.02.2021 | 2021_014 |
 | 08.02.2021 | Art. 7 Abs. 3 | geändert | 22.02.2021 | 2021_014 |
+| 02.03.2021 | Art. 11 Abs. 1 | geändert | 01.03.2021 | 2021_028 |
+| 02.03.2021 | Art. 12 | aufgehoben | 01.03.2021 | 2021_028 |
+| 02.03.2021 | Art. 13 | aufgehoben | 01.03.2021 | 2021_028 |
+| 02.03.2021 | Art. 14 Abs. 1 | geändert | 01.03.2021 | 2021_028 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -331,12 +296,12 @@ beschliesst:
 | Art. 2 Abs. 3 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 2 Abs. 3a | eingefügt | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 2 Abs. 4 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
-| Art. 2a | eingefügt | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
+| Art. 2a | eingefügt | 14.12.2020 | 12.12.2020 | 2020_180 |
 | Art. 2a | aufgehoben | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3 | aufgehoben | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3a | eingefügt | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3a Abs. 1 | geändert | 22.12.2020 | 27.12.2020 | 2020_186 |
-| Art. 3a Abs. 2 | geändert | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
+| Art. 3a Abs. 2 | geändert | 14.12.2020 | 12.12.2020 | 2020_180 |
 | Art. 3a Abs. 2 | geändert | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3a Abs. 3 | geändert | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3a Abs. 4 | geändert | 06.01.2021 | 09.01.2021 | 2021_001 |
@@ -378,6 +343,8 @@ beschliesst:
 | Art. 6 Abs. 1 | geändert | 08.02.2021 | 22.02.2021 | 2021_014 |
 | Art. 7 Abs. 3 | geändert | 08.02.2021 | 22.02.2021 | 2021_014 |
 | Art. 11 Abs. 1 | geändert | 06.01.2021 | 09.01.2021 | 2021_001 |
+| Art. 11 Abs. 1 | geändert | 02.03.2021 | 01.03.2021 | 2021_028 |
+| Art. 12 | aufgehoben | 02.03.2021 | 01.03.2021 | 2021_028 |
 | Art. 12 Abs. 1 | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 12 Abs. 1 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 12 Abs. 2 | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
@@ -392,6 +359,7 @@ beschliesst:
 | Art. 12 Abs. 6 | geändert | 06.01.2021 | 09.01.2021 | 2021_001 |
 | Art. 12 Abs. 7 | geändert | 06.01.2021 | 09.01.2021 | 2021_001 |
 | Art. 12 Abs. 8 | aufgehoben | 06.01.2021 | 09.01.2021 | 2021_001 |
+| Art. 13 | aufgehoben | 02.03.2021 | 01.03.2021 | 2021_028 |
 | Art. 13 Abs. 1 | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 13 Abs. 1 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 13 Abs. 2, a), 1. | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
@@ -409,3 +377,4 @@ beschliesst:
 | Art. 14 Abs. 1 | geändert | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 14 Abs. 1 | geändert | 06.01.2021 | 09.01.2021 | 2021_001 |
 | Art. 14 Abs. 1 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
+| Art. 14 Abs. 1 | geändert | 02.03.2021 | 01.03.2021 | 2021_028 |
