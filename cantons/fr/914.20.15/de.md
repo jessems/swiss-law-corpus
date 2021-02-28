@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "de"
-version: "2019-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.20.15/versions/5954/show_as_json"
+version: "2021-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.20.15/versions/6774/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode
 
-vom 28.03.2017 (Fassung in Kraft getreten am 01.05.2019)
+vom 28.03.2017 (Fassung in Kraft getreten am 01.03.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -32,45 +32,45 @@ beschliesst:
 <sup>1</sup> Die jährlichen Versicherungsprämien werden wie folgt festgesetzt (pro Tier); Absatz 2 dieses Artikels bleibt vorbehalten:
 
 - a) Rindviehgattung
-  -  bis 160 Tage alte Tiere: Fr. 6.00
-  -  160 bis 730 Tage alte Tiere: Fr. 7.50
-  -  über 730 Tage alte Tiere: Fr. 10.35
+  -  bis 160 Tage alte Tiere
+  -  160 bis 730 Tage alte Tiere
+  -  über 730 Tage alte Tiere
 - b) Pferdegattung
-  -  Equiden bis 30 Monate sowie Ponys, Kleinpferde und Esel: Fr. 1.40
-  -  Pferde, Maultiere und Maulesel über 30 Monate: Fr. 2.30
+  -  Equiden bis 30 Monate sowie Ponys, Kleinpferde und Esel
+  -  Pferde, Maultiere und Maulesel über 30 Monate
 - c) Schweinegattung
-  -  Mutterschweine (einschliesslich Saugferkel): Fr. 2.40
-  -  abgesetzte Ferkel (9–25 kg): Fr. 0.70
-  -  alle anderen Schweine: Fr. 0.95
+  -  Mutterschweine (einschliesslich Saugferkel)
+  -  abgesetzte Ferkel (9–25 kg)
+  -  alle anderen Schweine
 - d) Schafgattung
-  -  Jungschafe bis 1-jährig: Fr. 1.20
-  -  Schafe und Widder über 1-jährig: Fr. 3.25
+  -  Jungschafe bis 1-jährig
+  -  Schafe und Widder über 1-jährig
 - e) Ziegengattung
-  -  Jungziegen bis 1-jährig sowie Zwergziegen: Fr. 1.20
-  -  Ziegen und Ziegenböcke über 1-jährig: Fr. 3.25
+  -  Jungziegen bis 1-jährig sowie Zwergziegen
+  -  Ziegen und Ziegenböcke über 1-jährig
 - f) Damhirsche und Rothirsche in Gehegen
-  -  Damhirsche jeden Alters: Fr. 2.00
-  -  Rothirsche jeden Alters: Fr. 3.35
+  -  Damhirsche jeden Alters
+  -  Rothirsche jeden Alters
 - g) Lamas und Alpakas
-  -  Lamas bis 2-jährig: Fr. 5.65
-  -  Lamas über 2-jährig: Fr. 8.35
-  -  Alpakas bis 2-jährig: Fr. 6.00
-  -  Alpakas über 2-jährig: Fr. 9.00
+  -  Lamas bis 2-jährig
+  -  Lamas über 2-jährig
+  -  Alpakas bis 2-jährig
+  -  Alpakas über 2-jährig
 - h) Geflügel
-  -  Truthühner und Gänse jeden Alters: Fr. 0.17
-  -  Junghennen, Junghähne und Küken (ohne Mastpoulets): Fr. 0.045
-  -  Legehennen, Zuchthennen und -hähne (Lege- und Mastlinien): Fr. 0.12
-  -  Mastpoulets jeden Alters: Fr. 0.045
-  -  Wachteln: Fr. 0.045
-  -  andere Kategorien von Hausgeflügel (in Gefangenschaft gehaltenes Geflügel): Fr. 0.12
-- i) Fische aus Fischzuchten, pro 100 kg: Fr. 6.00
-- j) Bienen, pro Volk: Fr. 3.00
+  -  Truthühner und Gänse jeden Alters
+  -  Junghennen, Junghähne und Küken (ohne Mastpoulets)
+  -  Legehennen, Zuchthennen und -hähne (Lege- und Mastlinien)
+  -  Mastpoulets jeden Alters
+  -  Wachteln
+  -  andere Kategorien von Hausgeflügel (in Gefangenschaft gehaltenes Geflügel)
+- i) Fische aus Fischzuchten, pro 100 kg
+- j) Bienen, pro Volk
 
 <sup>2</sup> Die Mindestprämie beträgt:
 
-- a) für Personen, die ausschliesslich Geflügel halten: Fr. 10.00
-- b) für Personen, die ausschliesslich Bienen halten: Fr. 15.00
-- c) für die übrigen Tierhalterinnen und -halter: Fr. 25.00
+- a) für Personen, die ausschliesslich Geflügel halten
+- b) für Personen, die ausschliesslich Bienen halten
+- c) für die übrigen Tierhalterinnen und -halter
 
 ###### Art. 2 Prämien und Gebühren der Viehhändler (Art. 27 NTVG und 28 TiersV)
 
@@ -86,17 +86,17 @@ beschliesst:
 
 <sup>1</sup> Der Schätzungswert darf die folgenden Höchstbeträge nicht überschreiten (pro Tier):
 
-- a) Rindviehgattung: Fr. 6000
-- b) Pferdegattung: Fr. 8000
-- c) Schweinegattung: Fr. 1400
-- d) Schafgattung: Fr. 1000
-- e) Ziegengattung: Fr. 1000
-- f) Damhirsche und Rothirsche: Fr. 1000
-- g) Lamas und Alpakas: Fr. 6000
-- h) Geflügel (ohne Truthühner und Gänse): Fr. 35
-- i) Truthühner und Gänse: Fr. 50
-- j) Fische aus Fischzuchten, pro kg: Fr. 5
-- k) Bienen, pro Volk: Fr. 170
+- a) Rindviehgattung
+- b) Pferdegattung
+- c) Schweinegattung
+- d) Schafgattung
+- e) Ziegengattung
+- f) Damhirsche und Rothirsche
+- g) Lamas und Alpakas
+- h) Geflügel (ohne Truthühner und Gänse)
+- i) Truthühner und Gänse
+- j) Fische aus Fischzuchten, pro kg
+- k) Bienen, pro Volk
 
 ###### Art. 5 Aufhebung bisherigen Rechts
 
@@ -115,6 +115,9 @@ beschliesst:
 | 28.03.2017 | Erlass | Grunderlass | 01.05.2017 | 2017_031 |
 | 19.03.2019 | Art. 1 Abs. 1, b), 1. | geändert | 01.05.2019 | 2019_017 |
 | 19.03.2019 | Art. 1 Abs. 1, b), 2. | geändert | 01.05.2019 | 2019_017 |
+| 26.01.2021 | Art. 1 Abs. 1, c), 1. | geändert | 01.03.2021 | 2021_010 |
+| 26.01.2021 | Art. 1 Abs. 1, c), 2. | geändert | 01.03.2021 | 2021_010 |
+| 26.01.2021 | Art. 1 Abs. 1, c), 3. | geändert | 01.03.2021 | 2021_010 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -123,3 +126,6 @@ beschliesst:
 | Erlass | Grunderlass | 28.03.2017 | 01.05.2017 | 2017_031 |
 | Art. 1 Abs. 1, b), 1. | geändert | 19.03.2019 | 01.05.2019 | 2019_017 |
 | Art. 1 Abs. 1, b), 2. | geändert | 19.03.2019 | 01.05.2019 | 2019_017 |
+| Art. 1 Abs. 1, c), 1. | geändert | 26.01.2021 | 01.03.2021 | 2021_010 |
+| Art. 1 Abs. 1, c), 2. | geändert | 26.01.2021 | 01.03.2021 | 2021_010 |
+| Art. 1 Abs. 1, c), 3. | geändert | 26.01.2021 | 01.03.2021 | 2021_010 |

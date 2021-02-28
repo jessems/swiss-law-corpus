@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "fr"
-version: "2019-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.20.15/versions/5954/show_as_json"
+version: "2021-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.20.15/versions/6774/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant, pour la période annuelle d'assurance, les primes dues à Sanima et les montants maximaux de la valeur estimative des espèces assurées
 
-du 28.03.2017 (version entrée en vigueur le 01.05.2019)
+du 28.03.2017 (version entrée en vigueur le 01.03.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -32,45 +32,45 @@ Arrête:
 <sup>1</sup> Sous réserve de l'alinéa 2 du présent article, les primes annuelles d'assurance sont fixées comme il suit (par animal):
 
 - a) Espèce bovine
-  -  animaux jusqu'à 160 jours: Fr. 6.00
-  -  animaux de plus de 160 jours jusqu'à 730 jours: Fr. 7.50
-  -  animaux de plus de 730 jours: Fr. 10.35
+  -  animaux jusqu'à 160 jours
+  -  animaux de plus de 160 jours jusqu'à 730 jours
+  -  animaux de plus de 730 jours
 - b) Espèce chevaline
-  -  équidés jusqu'à 30 mois ainsi que poneys, petits chevaux et ânes: Fr. 1.40
-  -  chevaux, mulets et bardots de plus de 30 mois: Fr. 2.30
+  -  équidés jusqu'à 30 mois ainsi que poneys, petits chevaux et ânes
+  -  chevaux, mulets et bardots de plus de 30 mois
 - c) Espèce porcine
-  -  truies (y compris les porcelets non sevrés): Fr. 2.40
-  -  porcelets sevrés (9 à 25 kg): Fr. 0.70
-  -  autres porcs: Fr. 0.95
+  -  truies (y compris les porcelets non sevrés)
+  -  porcelets sevrés (9 à 25 kg)
+  -  autres porcs
 - d) Espèce ovine
-  -  agneaux de moins de 1 an: Fr. 1.20
-  -  brebis et béliers de plus de 1 an: Fr. 3.25
+  -  agneaux de moins de 1 an
+  -  brebis et béliers de plus de 1 an
 - e) Espèce caprine
-  -  chevreaux de moins de 1 an et chèvres naines: Fr. 1.20
-  -  chèvres et boucs de plus de 1 an: Fr. 3.25
+  -  chevreaux de moins de 1 an et chèvres naines
+  -  chèvres et boucs de plus de 1 an
 - f) Daims et cerfs rouges détenus en enclos
-  -  daims de tout âge: Fr. 2.00
-  -  cerfs rouges de tout âge: Fr. 3.35
+  -  daims de tout âge
+  -  cerfs rouges de tout âge
 - g) Lamas et alpagas
-  -  lamas de moins de 2 ans: Fr. 5.65
-  -  lamas de plus de 2 ans: Fr. 8.35
-  -  alpagas de moins de 2 ans: Fr. 6.00
-  -  alpagas de plus de 2 ans: Fr. 9.00
+  -  lamas de moins de 2 ans
+  -  lamas de plus de 2 ans
+  -  alpagas de moins de 2 ans
+  -  alpagas de plus de 2 ans
 - h) Volaille
-  -  dindes de tout âge: Fr. 0.17
-  -  poulettes, jeunes coqs et poussins (sans les poulets de chair): Fr. 0.045
-  -  poules pondeuses, poules et coqs d'élevage (souches de ponte et de chair): Fr. 0.12
-  -  poulets de chair de tout âge: Fr. 0.045
-  -  cailles: Fr. 0.045
-  -  autre volaille domestique (volaille détenue en captivité): Fr. 0.12
-- i) Poissons élevés en pisciculture, par 100 kg: Fr. 6.00
-- j) Abeilles, par colonie: Fr. 3.00
+  -  dindes de tout âge
+  -  poulettes, jeunes coqs et poussins (sans les poulets de chair)
+  -  poules pondeuses, poules et coqs d'élevage (souches de ponte et de chair)
+  -  poulets de chair de tout âge
+  -  cailles
+  -  autre volaille domestique (volaille détenue en captivité)
+- i) Poissons élevés en pisciculture, par 100 kg
+- j) Abeilles, par colonie
 
 <sup>2</sup> La prime minimale, y compris la prime d'élimination, acquittée par chaque détenteur est la suivante:
 
-- a) Détenteurs de volaille uniquement: Fr. 10.00
-- b) Détenteurs de colonies d'abeilles uniquement: Fr. 15.00
-- c) Tous les autres détenteurs: Fr. 25.00
+- a) Détenteurs de volaille uniquement
+- b) Détenteurs de colonies d'abeilles uniquement
+- c) Tous les autres détenteurs
 
 ###### Art. 2 Primes et taxes dues par les marchands de bétail (art. 27 LAAR et 28 OEpiz)
 
@@ -86,17 +86,17 @@ Arrête:
 
 <sup>1</sup> La valeur estimative des espèces assurées ne doit pas dépasser les montants maximaux suivants (par animal):
 
-- a) Espèce bovine: Fr. 6000
-- b) Espèce chevaline: Fr. 8000
-- c) Espèce porcine: Fr. 1400
-- d) Espèce ovine: Fr. 1000
-- e) Espèce caprine: Fr. 1000
-- f) Daims et cerfs Rouges: Fr. 1000
-- g) Lamas et alpagas: Fr. 6000
-- h) Volaille (sans les dindes ni les oies): Fr. 35
-- i) Dindes et oies: Fr. 50
-- j) Poissons élevés en pisciculture, par kg: Fr. 5
-- k) Abeilles, par colonie: Fr. 170
+- a) Espèce bovine
+- b) Espèce chevaline
+- c) Espèce porcine
+- d) Espèce ovine
+- e) Espèce caprine
+- f) Daims et cerfs rouges
+- g) Lamas et alpagas
+- h) Volaille (sans les dindes ni les oies)
+- i) Dindes et oies
+- j) Poissons élevés en pisciculture, par kg
+- k) Abeilles, par colonie
 
 ###### Art. 5 Abrogation
 
@@ -115,6 +115,9 @@ Arrête:
 | 28.03.2017 | Acte | acte de base | 01.05.2017 | 2017_031 |
 | 19.03.2019 | Art. 1 al. 1, b), 1. | modifié | 01.05.2019 | 2019_017 |
 | 19.03.2019 | Art. 1 al. 1, b), 2. | modifié | 01.05.2019 | 2019_017 |
+| 26.01.2021 | Art. 1 al. 1, c), 1. | modifié | 01.03.2021 | 2021_010 |
+| 26.01.2021 | Art. 1 al. 1, c), 2. | modifié | 01.03.2021 | 2021_010 |
+| 26.01.2021 | Art. 1 al. 1, c), 3. | modifié | 01.03.2021 | 2021_010 |
 
 # Tableau des modifications – Par article
 
@@ -123,3 +126,6 @@ Arrête:
 | Acte | acte de base | 28.03.2017 | 01.05.2017 | 2017_031 |
 | Art. 1 al. 1, b), 1. | modifié | 19.03.2019 | 01.05.2019 | 2019_017 |
 | Art. 1 al. 1, b), 2. | modifié | 19.03.2019 | 01.05.2019 | 2019_017 |
+| Art. 1 al. 1, c), 1. | modifié | 26.01.2021 | 01.03.2021 | 2021_010 |
+| Art. 1 al. 1, c), 2. | modifié | 26.01.2021 | 01.03.2021 | 2021_010 |
+| Art. 1 al. 1, c), 3. | modifié | 26.01.2021 | 01.03.2021 | 2021_010 |
