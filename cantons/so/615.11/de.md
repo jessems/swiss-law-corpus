@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2020-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/4897/show_as_json"
+version: "2021-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5048/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GT)
 
-Vom 08.03.2016 (Stand 01.03.2020)
+Vom 08.03.2016 (Stand 01.03.2021)
 
 Der Kantonsrat von Solothurn
 
@@ -561,9 +561,16 @@ beschliesst:
 - a) die Abgabe von Berichten, Skizzen und Statistiken
 - b) Fotoaufnahmen, Polaroidbilder, Videoprints und Spurenfotogramme, pro Bild
 
-###### § 64 Verfügungen
+###### § 64 Verfügungen, Vorladungen und Vorführungen\*
 
 <sup>1</sup> Die Gebühren für die Zustellung von Verwaltungsverfügungen betragen 100 Franken.
+
+<sup>2</sup> Die Zustellung der ersten Vorladung ist gebührenfrei. Die Gebühr für die Zustellung der zweiten Vorladung an dieselbe Person und in derselben Sache beträgt 50 Franken, ausser die vorgeladene Person konnte der ersten Vorladung aus hinreichenden Gründen nicht nachkommen.\*
+
+<sup>3</sup> Die Gebühren für Vorführungen setzen sich zusammen aus:\*
+
+- a) der Gebühr nach § 66 Absatz 1 und
+- b) den Personalkosten gemäss Weisung des Regierungsrates über den Vollzug des Gebührentarifs.
 
 ###### § 65 Motorfahrrad
 
@@ -578,11 +585,11 @@ beschliesst:
 - a) je nach Fahrzeugkategorie, pro Kilometer
 - b) Personalkosten gemäss Weisung des Regierungsrates über den Vollzug des Gebührentarifs
 
-###### § 67 Polizeiboote
+###### § 67 Polizeiboote und unbemannte Luftfahrzeuge\*
 
 <sup>1</sup> Es sind folgende Gebühren geschuldet:
 
-- a) Verwendung eines Polizeibootes, pro Stunde
+- a)\* Verwendung eines Polizeibootes oder eines unbemannten Luftfahrzeuges, pro Stunde
 - b) Personalkosten gemäss Weisung des Regierungsrates über den Vollzug des Gebührentarifs
 
 ###### § 68 Verschiedene Bewilligungen
@@ -600,6 +607,14 @@ beschliesst:
 <sup>2</sup> Kostenersatz wird insbesondere verlangt vom Veranstalter von Anlässen, die einen aufwendigen, ausserordentlichen Polizeieinsatz erforderlich machen. Kostenersatz kann auch verlangt werden vom Verursacher ausserordentlicher Aufwendungen, die bei einem anderen Polizeieinsatz entstehen, namentlich wenn er vorsätzlich oder grobfahrlässig verursacht worden ist oder wenn er in überwiegend privatem oder kommerziellem Interesse erfolgt ist.
 
 <sup>3</sup> Das Departement kann auf den Kostenersatz ganz oder teilweise verzichten bei Veranstaltungen, die teilweise im öffentlichen Interesse liegen oder einem ideellen Zweck dienen, sowie bei Anlässen, die keinen oder nur einen geringen Gewinn abwerfen.
+
+###### § 69<sup>bis</sup>\* Polizeiliche Leistungen bei Veranstaltungen mit Gewaltausübung
+
+<sup>1</sup> Bei Veranstaltungen, bei denen Gewalt an Personen oder Sachen verübt wurde, können dem Veranstalter und der an der Gewaltausübung beteiligten Person zusätzlich zum Kostenersatz nach § 69 die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung in Rechnung gestellt werden.
+
+<sup>2</sup> Der Veranstalter wird nur kostenpflichtig, wenn er nicht über die erforderliche Bewilligung verfügt oder wenn er Bewilligungsauflagen vorsätzlich oder grobfahrlässig nicht eingehalten hat. Der von ihm zu tragende Kostenanteil richtet sich nach Massgabe seiner Einhaltung der Bewilligungsauflagen. Die Kosten nach Absatz 1 dürfen höchstens zu 40 Prozent dem Veranstalter auferlegt werden. Seine Kostenpflicht beträgt höchstens 10'000 Franken, in besonders schweren Fällen höchstens 30'000 Franken.
+
+<sup>3</sup> Der Kostenanteil der an der Gewaltausübung beteiligten Person richtet sich nach Massgabe ihrer individuellen Verantwortung für den Polizeieinsatz nach Absatz 1 und nach ihrem individuellen Tatbeitrag an der Gewaltausübung. Die Kosten nach Absatz 1 dürfen ihr höchstens zu 60 Prozent auferlegt werden. Für die maximale Kostenpflicht gilt Absatz 2 letzter Satz sinngemäss.
 
 ###### § 70 Häusliche Gewalt
 
@@ -622,6 +637,10 @@ beschliesst:
 <sup>3</sup> Die Gebühr für die Rückzahlung wird mit dem zu viel geleisteten Betrag verrechnet.
 
 <sup>4</sup> Wurde die Ordnungsbusse aufgrund eines Fehlers der Polizei des Kantons Solothurn überzahlt, erfolgt die Rückerstattung des zu viel bezahlten Betrages vollumfänglich und gebührenfrei.
+
+###### § 73<sup>bis</sup>\* Kostenersatz für Leistungen beigezogener Dritter
+
+<sup>1</sup> Ist für die Aufgabenerfüllung der Polizei der Beizug einer Drittperson zwingend nötig, ist die Verursacherin oder der Verursacher zum vollen Kostenersatz für die erbrachten Leistungen verpflichtet.
 
 ### 2.2.13. Raumplanung
 
@@ -1647,6 +1666,13 @@ GS 2016, 8
 | 05.11.2019 | 01.03.2020 | § 94 Abs. 1, e) | geändert | GS 2019, 46 |
 | 05.11.2019 | 01.03.2020 | § 152 | aufgehoben | GS 2019, 46 |
 | 05.11.2019 | 01.03.2020 | § 152<sup>bis</sup> | eingefügt | GS 2019, 46 |
+| 06.05.2020 | 01.03.2021 | § 64 | Sachüberschrift geändert | GS 2020, 22 |
+| 06.05.2020 | 01.03.2021 | § 64 Abs. 2 | eingefügt | GS 2020, 22 |
+| 06.05.2020 | 01.03.2021 | § 64 Abs. 3 | eingefügt | GS 2020, 22 |
+| 06.05.2020 | 01.03.2021 | § 67 | Sachüberschrift geändert | GS 2020, 22 |
+| 06.05.2020 | 01.03.2021 | § 67 Abs. 1, a) | geändert | GS 2020, 22 |
+| 06.05.2020 | 01.03.2021 | § 69<sup>bis</sup> | eingefügt | GS 2020, 22 |
+| 06.05.2020 | 01.03.2021 | § 73<sup>bis</sup> | eingefügt | GS 2020, 22 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1696,7 +1722,14 @@ GS 2016, 8
 | § 52 Abs. 1, f) | 07.05.2019 | 01.10.2019 | aufgehoben | GS 2019, 15 |
 | § 52 Abs. 1, g) | 07.05.2019 | 01.10.2019 | aufgehoben | GS 2019, 15 |
 | § 62 Abs. 1, a) | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
+| § 64 | 06.05.2020 | 01.03.2021 | Sachüberschrift geändert | GS 2020, 22 |
+| § 64 Abs. 2 | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 22 |
+| § 64 Abs. 3 | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 22 |
+| § 67 | 06.05.2020 | 01.03.2021 | Sachüberschrift geändert | GS 2020, 22 |
+| § 67 Abs. 1, a) | 06.05.2020 | 01.03.2021 | geändert | GS 2020, 22 |
+| § 69<sup>bis</sup> | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 22 |
 | § 72 Abs. 1 | 07.05.2019 | 01.10.2019 | geändert | GS 2019, 15 |
+| § 73<sup>bis</sup> | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 22 |
 | § 86<sup>bis</sup> | 19.12.2018 | 01.09.2019 | eingefügt | GS 2018, 35 |
 | § 94 Abs. 1, e) | 05.11.2019 | 01.03.2020 | geändert | GS 2019, 46 |
 | Titel 2.2.16.<sup>bis</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
