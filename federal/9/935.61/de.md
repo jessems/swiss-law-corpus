@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA)"
 short: "BGFA"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2002-153-20170101-de-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2002-153-20210301-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Freizügigkeit der Anwältinnen und Anwälte
 
 (Anwaltsgesetz, BGFA)
 
-vom 23. Juni 2000 (Stand am 1. Januar 2017)
+vom 23. Juni 2000 (Stand am 1. März 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -34,9 +34,16 @@ Dieses Gesetz gewährleistet die Freizügigkeit der Anwältinnen und Anwälte un
 
 <sup>1</sup> Dieses Gesetz gilt für Personen, die über ein Anwaltspatent verfügen und in der Schweiz im Rahmen des Anwaltsmonopols Parteien vor Gerichtsbehörden vertreten.
 
-<sup>2</sup> Es bestimmt die Modalitäten für die Vertretung von Parteien vor Gerichtsbehörden durch Anwältinnen und Anwälte, die Staatsangehörige von Mitgliedstaaten der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA) sind.[^4]
+<sup>2</sup>
 
-<sup>3</sup> Diese Modalitäten gelten auch für Schweizerinnen und Schweizer, die berechtigt sind, den Anwaltsberuf unter einer der im Anhang aufgeführten Berufsbezeichnungen in einem Mitgliedstaat der EU oder der EFTA[^5] auszuüben.
+Es bestimmt die Modalitäten für die Vertretung von Parteien vor Gerichtsbehörden durch Anwältinnen und Anwälte, die:
+
+- a. Staatsangehörige von Mitgliedstaaten der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA) sind;
+- b. Staatsangehörige des Vereinigten Königreichs von Grossbritannien und Nordirlands sind, die von Teil Vier des Abkommens vom 25. Februar 2019[^4] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Rechte der Bürgerinnen und Bürger infolge des Austritts des Vereinigten Königreichs aus der <br> Europäischen Union und des Wegfalls des Freizügigkeitsabkommens erfasst werden.[^5]
+
+<sup>3</sup> Diese Modalitäten gelten auch für Schweizerinnen und Schweizer, die berechtigt sind, den Anwaltsberuf unter einer der im Anhang aufgeführten Berufsbezeichnungen in einem Mitgliedstaat der EU oder der EFTA[^6] auszuüben.
+
+<sup>4</sup> Die Bestimmungen über Anwältinnen und Anwälte aus Mitgliedstaaten der EU oder der EFTA gelten sinngemäss auch für Anwältinnen und Anwälte des Vereinigten Königreichs nach Absatz 2 Buchstabe b.[^7]
 
 ###### Art. 3 Verhältnis zum kantonalen Recht
 
@@ -76,7 +83,7 @@ Das Register enthält folgende persönliche Daten:
 
 <sup>4</sup> Gegen Eintragungen ins kantonale Register steht das Beschwerderecht auch dem Anwaltsverband des betroffenen Kantons zu.
 
-###### Art. 7[^6] Fachliche Voraussetzungen
+###### Art. 7[^8] Fachliche Voraussetzungen
 
 <sup>1</sup>
 
@@ -96,7 +103,7 @@ Für den Registereintrag müssen die Anwältinnen und Anwälte über ein Anwalts
 Für den Registereintrag müssen die Anwältinnen und Anwälte folgende persönliche Voraussetzungen erfüllen:
 
 - a. sie müssen handlungsfähig sein;
-- b.[^7] es darf keine strafrechtliche Verurteilung vorliegen wegen Handlungen, die mit dem Anwaltsberuf nicht zu vereinbaren sind, es sei denn, diese Verurteilung erscheine nicht mehr im Strafregisterauszug für Privatpersonen;
+- b.[^9] es darf keine strafrechtliche Verurteilung vorliegen wegen Handlungen, die mit dem Anwaltsberuf nicht zu vereinbaren sind, es sei denn, diese Verurteilung erscheine nicht mehr im Strafregisterauszug für Privatpersonen;
 - c. es dürfen gegen sie keine Verlustscheine bestehen;
 - d. sie müssen in der Lage sein, den Anwaltsberuf unabhängig auszuüben; sie können Angestellte nur von Personen sein, die ihrerseits in einem kantonalen Register eingetragen sind.
 
@@ -119,9 +126,9 @@ Einsicht in das Register erhalten:
 
 <sup>2</sup> Jede Person hat ein Recht auf Auskunft, ob eine Anwältin oder ein Anwalt im Register eingetragen ist und ob gegen sie oder ihn ein Berufsausübungsverbot verhängt ist.
 
-###### Art. 10a[^8] Meldung
+###### Art. 10a[^10] Meldung
 
-Die Daten des Registers, die für die Zuweisung und Verwendung der Unternehmens-Identifikationsnummer nach dem Bundesgesetz vom 18. Juni 2010[^9] über die Unternehmens-Identifikationsnummer erforderlich sind, werden dem Bundesamt für Statistik mitgeteilt.
+Die Daten des Registers, die für die Zuweisung und Verwendung der Unternehmens-Identifikationsnummer nach dem Bundesgesetz vom 18. Juni 2010[^11] über die Unternehmens-Identifikationsnummer erforderlich sind, werden dem Bundesamt für Statistik mitgeteilt.
 
 ###### Art. 11 Berufsbezeichnung
 
@@ -140,7 +147,7 @@ Für Anwältinnen und Anwälte gelten folgende Berufsregeln:
 - c. Sie meiden jeden Konflikt zwischen den Interessen ihrer Klientschaft und den Personen, mit denen sie geschäftlich oder privat in Beziehung stehen.
 - d. Sie können Werbung machen, solange diese objektiv bleibt und solange sie dem Informationsbedürfnis der Öffentlichkeit entspricht.
 - e. Sie dürfen vor Beendigung eines Rechtsstreits mit der Klientin oder dem Klienten keine Vereinbarung über die Beteiligung am Prozessgewinn als Ersatz für das Honorar abschliessen; sie dürfen sich auch nicht dazu verpflichten, im Falle eines ungünstigen Abschlusses des Verfahrens auf das Honorar zu verzichten.
-- f.[^10] Sie haben eine Berufshaftpflichtversicherung nach Massgabe der Art und des Umfangs der Risiken, die mit ihrer Tätigkeit verbunden sind, abzuschliessen; die Versicherungssumme muss mindestens eine Million Franken pro Jahr betragen; anstelle der Haftpflichtversicherung können andere, gleichwertige Sicherheiten erbracht werden.
+- f.[^12] Sie haben eine Berufshaftpflichtversicherung nach Massgabe der Art und des Umfangs der Risiken, die mit ihrer Tätigkeit verbunden sind, abzuschliessen; die Versicherungssumme muss mindestens eine Million Franken pro Jahr betragen; anstelle der Haftpflichtversicherung können andere, gleichwertige Sicherheiten erbracht werden.
 - g. Sie sind verpflichtet, in dem Kanton, in dessen Register sie eingetragen sind, amtliche Pflichtverteidigungen und im Rahmen der unentgeltlichen Rechtspflege Rechtsvertretungen zu übernehmen.
 - h. Sie bewahren die ihnen anvertrauten Vermögenswerte getrennt von ihrem eigenen Vermögen auf.
 - i. Sie klären ihre Klientschaft bei Übernahme des Mandates über die Grundsätze ihrer Rechnungsstellung auf und informieren sie periodisch oder auf Verlangen über die Höhe des geschuldeten Honorars.
@@ -156,7 +163,7 @@ Für Anwältinnen und Anwälte gelten folgende Berufsregeln:
 
 Jeder Kanton bezeichnet eine Behörde, welche die Anwältinnen und Anwälte beaufsichtigt, die auf seinem Gebiet Parteien vor Gerichtsbehörden vertreten.
 
-###### Art. 15[^11] Meldepflicht
+###### Art. 15[^13] Meldepflicht
 
 <sup>1</sup> Die kantonalen Gerichts- und Verwaltungsbehörden melden der Aufsichtsbehörde ihres Kantons unverzüglich das Fehlen persönlicher Voraussetzungen nach Artikel 8 sowie Vorfälle, welche die Berufsregeln verletzen könnten.
 
@@ -313,7 +320,7 @@ Die Anwältinnen und Anwälte können neben der Berufsbezeichnung des Kantons, i
 
 ###### Art. 35 Änderung bisherigen Rechts
 
-…[^12]
+...[^14]
 
 ###### Art. 36 Übergangsrecht
 
@@ -323,9 +330,9 @@ Personen, die auf Grund bisherigen kantonalen Rechts über ein Anwaltspatent ver
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Artikel 2 Absätze 2 und 3 und Artikel 10 Absatz 1 Buchstabe b sowie die Abschnitte 4, 5 und 6 treten nur im Falle des Inkrafttretens des Abkommens vom 21. Juni 1999[^13] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit in Kraft.
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Artikel 2 Absätze 2 und 3 und Artikel 10 Absatz 1 Buchstabe b sowie die Abschnitte 4, 5 und 6 treten nur im Falle des Inkrafttretens des Abkommens vom 21. Juni 1999[^15] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit in Kraft.
 
-<sup>3</sup> Für die Angehörigen von Mitgliedstaaten der EFTA treten die Artikel 2 Absätze 2 und 3 und Artikel 10 Absatz 1 Buchstabe b sowie die Abschnitte 4, 5 und 6 nur im Falle des Inkrafttretens des Bundesgesetzes vom 14. Dezember 2001[^14] bezüglich der Bestimmungen über die Personenfreizügigkeit im Abkommen vom 21. Juni 2001 zur Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) in Kraft.[^15]
+<sup>3</sup> Für die Angehörigen von Mitgliedstaaten der EFTA treten die Artikel 2 Absätze 2 und 3 und Artikel 10 Absatz 1 Buchstabe b sowie die Abschnitte 4, 5 und 6 nur im Falle des Inkrafttretens des Bundesgesetzes vom 14. Dezember 2001[^16] bezüglich der Bestimmungen über die Personenfreizügigkeit im Abkommen vom 21. Juni 2001 zur Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) in Kraft.[^17]
 
 Datum des Inkrafttretens: 1. Juni 2002
 
@@ -400,15 +407,17 @@ Zypern Δικηγόρος
 [^1]: SR 101
 [^2]: SR 0.142.112.681
 [^3]: BBl 1999 6013
-[^4]: Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2134; BBl 2002 2637).
-[^5]: Ausdruck beigefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2134; BBl 2002 2637). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^6]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
-[^7]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
-[^8]: Eingefügt durch Anhang Ziff. 3 des BG vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
-[^9]: SR 431.03
-[^10]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
-[^11]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
-[^12]: Die Änderung kann unter AS 2002 863 konsultiert werden.
-[^13]: SR 0.142.112.681
-[^14]: AS 2002 685. Dieses BG ist am 1. Juni 2002 in Kraft getreten.
-[^15]: Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2134; BBl 2002 2637).
+[^4]: SR 0.142.113.672
+[^5]: Fassung gemäss Anhang Ziff. 2 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und dem Vereinigten Königreich über die Rechte der Bürgerinnen und Bürger infolge dessen Austritt aus der EU und des Wegfalls des Freizügigkeitsabkommens, in Kraft seit 1. März 2021 (AS 2021 85; BBl 2020 1029).
+[^6]: Ausdruck beigefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2134; BBl 2002 2637). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^7]: Eingefügt durch Anhang Ziff. 2 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Abk. zwischen der Schweiz und dem Vereinigten Königreich über die Rechte der Bürgerinnen und Bürger infolge dessen Austritt aus der EU und des Wegfalls des Freizügigkeitsabkommens, in Kraft seit 1. März 2021 (AS 2021 85; BBl 2020 1029).
+[^8]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
+[^9]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
+[^10]: Eingefügt durch Anhang Ziff. 3 des BG vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. Jan. 2011 (AS 2010 4989; BBl 2009 7855).
+[^11]: SR 431.03
+[^12]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
+[^13]: Fassung gemäss Ziff. I des BG vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4399; BBl 2005 6621).
+[^14]: Die Änderung kann unter AS 2002 863 konsultiert werden.
+[^15]: SR 0.142.112.681
+[^16]: AS 2002 685. Dieses BG ist am 1. Juni 2002 in Kraft getreten.
+[^17]: Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2134; BBl 2002 2637).
