@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.51"
 title: "Verordnung über die Betreuung und Pflege von Personen in Heimen und privaten Haushalten"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/101927/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/201975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19810"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Betreuung und Pflege von Personen in Heimen und privaten
 Haushalten (Heimverordnung; HEV)
-vom 18.09.1996 (Stand 01.01.2019)
+vom 18.09.1996 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 65 des Gesetzes vom 11. Juni 2001 über die öffentliche
@@ -73,15 +73,14 @@ Ausnahmen
 Die Verordnung findet keine Anwendung auf
 a
 b
-c
+c*
 d
 e*
 f
 
 die der Spitalversorgungsgesetzgebung unterstehenden Einrichtungen,
 die kantonalen Heime,
-Heime, die der Aufsicht der Justiz-, Gemeinde- und Kirchendirektion oder
-der Polizei- und Militärdirektion unterstehen,
+Heime, die der Aufsicht der Direktion für Inneres und Justiz oder der Sicherheitsdirektion unterstehen,
 Pflegekinderverhältnisse,
 …
 die Betreuung und Pflege durch Familienangehörige sowie Personen in
@@ -99,28 +98,33 @@ Bewilligungsbehörden
 1
 Bewilligungsbehörde für die Heime im Alters- und Behindertenbereich und für
 Kinder- und Jugendheime ist das Alters- und Behindertenamt, für die Heime
-und privaten Haushalte im Suchtbereich das Spitalamt der Gesundheits- und
-Fürsorgedirektion. *
+und privaten Haushalte im Suchtbereich das Spitalamt der Gesundheits-,
+Sozial- und Integrationsdirektion. *
 2
 
 Ist bezüglich des fraglichen Betriebs gleichzeitig ein Baubewilligungsverfahren hängig, nimmt die Bewilligungsbehörde in einem Amtsbericht gegenüber
-der Leitbehörde im Sinne des Koordinationsgesetzes Stellung zu den baulichen Voraussetzungen für den geplanten Heimbetrieb. *
-3
+der Leitbehörde im Sinne des Koordinationsgesetzes vom 21. März 1994
+(KoG)1) Stellung zu den baulichen Voraussetzungen für den geplanten Heimbetrieb. *
 
-Die Prüfung der übrigen Erfordernisse für die Erteilung einer Betriebsbewilligung erfolgt im ordentlichen Verfahren durch die Bewilligungsbehörde. *
+1)
+
+BSG 724.1
 
 3
 
 862.51
 
+3
+
+Die Prüfung der übrigen Erfordernisse für die Erteilung einer Betriebsbewilligung erfolgt im ordentlichen Verfahren durch die Bewilligungsbehörde. *
 4
 
 Die Bewilligungsbehörde kann Dritte mit der Abklärung der Bewilligungsvoraussetzungen beauftragen. *
 5
 
-Die Bewilligungsbehörde sorgt gegebenenfalls für eine Koordination des Bewilligungsverfahrens mit dem Verfahren zur Zulassung als Leistungserbringer
-gemäss dem Bundesgesetz vom 18. März 1994 über die Krankenversicherung
-(KVG1)) und mit dem Abschluss von Leistungsverträgen.2)
+Sie sorgt gegebenenfalls für eine Koordination des Bewilligungsverfahrens
+mit dem Verfahren zur Zulassung als Leistungserbringer gemäss dem Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG) 2) und mit dem
+Abschluss von Leistungsverträgen.3) *
 6
 
 Im Alters- und Behindertenbereich erteilt die zuständige Gemeindebehörde
@@ -155,21 +159,22 @@ den Nachweis zu erbringen, dass sie charakterlich, gesundheitlich und nach ihrer
 
 Die erforderliche Ausbildung richtet sich nach Grösse und Dienstleistungsangebot des Heimes. In der Regel wird eine Ausbildung als Heimleiterin oder
 Heimleiter oder eine andere gleichwertige Ausbildung vorausgesetzt. *
-3
 
-Wenn es die Grösse und das Dienstleistungsangebot des Heimes oder die
-spezifische Betreuungs- und Pflegebedürftigkeit der aufzunehmenden Personen erfordern, kann die Bewilligungsbehörde eine zusätzliche Weiter- oder
-Spezialausbildung verlangen.
-1)
 2)
+3)
 
-BSG 832.1
+SR 832.10
 Absätze 5 und 6 entsprechen den bisherigen Absätzen 4 und 5
 
 862.51
 
 4
 
+3
+
+Wenn es die Grösse und das Dienstleistungsangebot des Heimes oder die
+spezifische Betreuungs- und Pflegebedürftigkeit der aufzunehmenden Personen erfordern, kann die Bewilligungsbehörde eine zusätzliche Weiter- oder
+Spezialausbildung verlangen.
 4
 
 Personen, die ein Kinder- oder Jugendheim leiten, haben die Anforderungen
@@ -209,21 +214,21 @@ Art. 11
 5. Räumlichkeiten, Einrichtung
 1
 Raumangebot, Raumanordnung, Einrichtung und Umgebung müssen den Bedürfnissen der Aufzunehmenden entsprechen.
-2
-
-Im Individualbereich muss jeder Person mindestens eine Wohnfläche von
-zehn Quadratmetern zur Verfügung stehen.
-3
-
 1)
-
-Den Richtlinien der Invalidenversicherung für Heimbauten ist zu entsprechen.
 
 Entspricht dem bisherigen Absatz 4
 
 5
 
 862.51
+
+2
+
+Im Individualbereich muss jeder Person mindestens eine Wohnfläche von
+zehn Quadratmetern zur Verfügung stehen.
+3
+
+Den Richtlinien der Invalidenversicherung für Heimbauten ist zu entsprechen.
 
 4
 
@@ -264,8 +269,6 @@ c
 d*
 e
 f
-g
-h
 
 Standort, Heimgebäude und Einrichtung (Pläne, Belegungs- und Nutzungsangaben),
 das Betriebskonzept,
@@ -275,16 +278,17 @@ Leitung des Heimes verantwortlichen Personen sowie die Regelung der
 Stellvertretung,
 Zahl, Ausbildung und Einsatz des Personals (Organigramm, Stellenplan),
 das System der ärztlichen und pharmazeutischen Versorgung,
-das Verpflegungssystem,
-Bezeichnung des zuständigen Organs für die Behandlung von Beschwerden,
 
 862.51
 
 6
 
-i*
+g
+h
 
-die Gewährleistung der seelsorgerischen Betreuung der Heimbewohnerinnen und -bewohner.
+das Verpflegungssystem,
+Bezeichnung des zuständigen Organs für die Behandlung von Beschwerden,
+i * die Gewährleistung der seelsorgerischen Betreuung der Heimbewohnerinnen und -bewohner.
 2
 Bei Heimen, für welche Bau- oder Betriebsbeiträge beantragt werden, ist das
 Gesuch zu ergänzen mit Angaben über
@@ -306,7 +310,7 @@ Art. 14
 8. Mitberichte
 1
 Die Bewilligungsbehörde holt eine Stellungnahme der Standortgemeinde, der
-Fachämter der Gesundheits- und Fürsorgedirektion sowie Mitberichte der Gebäudeversicherung und bei Bauvorhaben der Bau-, Verkehrs- und Energiedirektion ein. *
+Fachämter der Gesundheits-, Sozial- und Integrationsdirektion sowie Mitberichte der Gebäudeversicherung und bei Bauvorhaben der Bau- und Verkehrsdirektion ein. *
 2
 
 Bei Heimen für Kinder und Jugendliche hat die Behörde zusätzlich das Kantonale Jugendamt zu konsultieren. *
@@ -356,7 +360,7 @@ Art. 17
 3. Mitbericht
 1
 Falls zweifelhaft ist, ob die Voraussetzungen für die Bewilligungserteilung vorliegen, holt die zuständige Behörde eine Stellungnahme der zuständigen Stelle
-der Gesundheits- und Fürsorgedirektion ein. *
+der Gesundheits-, Sozial- und Integrationsdirektion ein. *
 
 2.3 Bewilligungserteilung
 Art. 18
@@ -466,7 +470,7 @@ Personen sowie den gesetzlichen Vorschriften entsprechen.
 Art. 25
 Rechte der aufgenommenen Personen
 1
-Die Heimleitung, das Heimpersonal sowie die für Betreuung und Pflege ver antwortlichen Personen in privaten Haushalten haben die Würde, das Selbstbestimmungsrecht und die sexuelle Integrität der aufgenommenen Personen
+Die Heimleitung, das Heimpersonal sowie die für Betreuung und Pflege verantwortlichen Personen in privaten Haushalten haben die Würde, das Selbstbestimmungsrecht und die sexuelle Integrität der aufgenommenen Personen
 zu achten.
 2
 
@@ -537,7 +541,7 @@ Die Organe der Trägerschaft der Heime sorgen dafür, dass die Betriebsführung 
 2
 
 Die zuständige Gemeindebehörde beaufsichtigt unter der Oberaufsicht des
-Alters- und Behindertenamtes die von ihr bewilligten Betreuungs- und Pflegeverhältnisse.
+Alters- und Behindertenamtes die von ihr bewilligten Betreuungs- und Pflegeverhältnisse. *
 
 11
 
@@ -549,11 +553,7 @@ Die kantonale Bewilligungsbehörde übt die Aufsicht über den Betrieb in den
 Heimen und bei den von ihr bewilligten Pflege- und Betreuungsverhältnissen in
 privaten Haushalten aus. Sie kann für diese Aufgabe die Gemeindebehörden
 sowie öffentliche und private Organe der Sozialhilfe beiziehen. *
-Art. 35 *
-
-…
-
-Art. 36 *
+Art. 35–36 *
 
 …
 
@@ -594,30 +594,25 @@ und den sofortigen Bewilligungsentzug verfügen.
 
 Sie sorgt, soweit erforderlich, für eine anderweitige Unterbringung der betroffenen Personen oder für deren interimistische Betreuung durch eine andere
 Heimleitung.
-
-862.51
-
-12
-
 Art. 41
 3. Widerruf
 1
 Die Bewilligungsbehörde widerruft eine Bewilligung, wenn sich herausstellt,
 dass die Voraussetzungen für die Erteilung nicht erfüllt waren.
+
+862.51
 Art. 42 *
 
+12
 …
 
 Art. 43
 Mitteilungen
 1
-Die Gesundheits- und Fürsorgedirektion teilt der Standortgemeinde Erteilung,
-Änderung, Erlöschen, Widerruf und Entzug von Betriebsbewilligungen sowie
-weitere wesentliche Verfügungen mit.
+Die Gesundheits-, Sozial- und Integrationsdirektion teilt der Standortgemeinde Erteilung, Änderung, Erlöschen, Widerruf und Entzug von Betriebsbewilligungen sowie weitere wesentliche Verfügungen mit. *
 2
 
-Die zuständige Gemeindebehörde erstattet die gleichen Mitteilungen der Gesundheits- und Fürsorgedirektion betreffend die Bewilligungen gemäss Artikel
-15.
+Die zuständige Gemeindebehörde erstattet die gleichen Mitteilungen der Gesundheits-, Sozial- und Integrationsdirektion betreffend die Bewilligungen gemäss Artikel 15. *
 
 4 Rechtspflege
 Art. 44
@@ -641,11 +636,6 @@ gewerbsmässige Pflege von Betagten und Behinderten in Heimen und Familien behal
 
 Die zuständige Behörde stellt nach Ablauf der Bewilligungsdauer eine unbefristete Bewilligung aus, wenn die Anforderungen dieser Verordnung erfüllt
 sind.
-
-13
-
-862.51
-
 Art. 47
 Bewilligung bestehender subventionierter Heime
 1
@@ -655,6 +645,11 @@ bewilligt.
 
 Im Rahmen der ordentlichen Aufsichtstätigkeit werden sie daraufhin überprüft,
 ob sie den Anforderungen dieser Verordnung genügen.
+
+13
+
+862.51
+
 3
 
 Spätestens nach Ablauf von zehn Jahren nach Inkrafttreten dieser Verordnung sollen diese Heime über eine definitive Bewilligung verfügen.
@@ -692,15 +687,9 @@ Personen, die am 1. Januar 2002 als Heimleiterin oder Heimleiter tätig sind
 und die Anforderungen von Artikel 8 Absatz 2 nicht erfüllen, sind vom Nachweis
 einer entsprechenden Ausbildung befreit, sofern sie zu diesem Zeitpunkt
 a
-
-über 50 Jahre alt sind und
-
-862.51
-
-14
-
 b
 
+über 50 Jahre alt sind und
 über mehr als 10 Jahre Praxiserfahrung im stationären Bereich oder über
 andere umfassende Führungserfahrung verfügen.
 2
@@ -708,6 +697,10 @@ Kinder- und Jugendheime, die am 1. Januar 2002 neu der Bewilligungspflicht
 unterstellt worden sind, gelten nach Inkrafttreten der Verordnungsänderung als
 provisorisch bewilligt. Spätestens nach Ablauf von zehn Jahren müssen diese
 Heime über eine definitive Bewilligung verfügen.
+
+862.51
+
+14
 
 T2 Übergangsbestimmungen der Änderung vom 26.10.2016 *
 Art. T2-1 *
@@ -956,6 +949,15 @@ Beschluss
 08.11.2017
 08.11.2017
 24.10.2018
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 16
 Inkrafttreten
@@ -966,6 +968,15 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2019
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Element
 Art. 2 Abs. 1, a
@@ -975,12 +986,30 @@ Art. 2 Abs. 1, d
 Art. 2 Abs. 2
 Art. 5 Abs. 1
 Art. 6 Abs. 1
+Art. 4 Abs. 1, c
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 5
+Art. 14 Abs. 1
+Art. 17 Abs. 1
+Art. 34 Abs. 2
+Art. 43 Abs. 1
+Art. 43 Abs. 2
 
 Änderung
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -993,6 +1022,15 @@ BAG-Fundstelle
 17-056
 17-056
 18-073
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 
 17
 
@@ -1009,13 +1047,17 @@ Art. 2 Abs. 1, c
 Art. 2 Abs. 1, d
 Art. 2 Abs. 2
 Art. 4
+Art. 4 Abs. 1, c
 Art. 4 Abs. 1, e
 Art. 5 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 2
 Art. 6 Abs. 2
 Art. 6 Abs. 3
 Art. 6 Abs. 4
+Art. 6 Abs. 5
 Art. 6 Abs. 6
 Art. 7 Abs. 4
 Art. 8 Abs. 2
@@ -1028,20 +1070,16 @@ Art. 12 Abs. 5
 Art. 13 Abs. 1, d
 Art. 13 Abs. 1, i
 Art. 14 Abs. 1
+Art. 14 Abs. 1
 Art. 14 Abs. 2
 Art. 15 Abs. 1
+Art. 17 Abs. 1
 Art. 17 Abs. 1
 Art. 18 Abs. 2
 Art. 20 Abs. 1
 Art. 28
 Art. 31 Abs. 1
 Art. 33
-Art. 34
-Art. 34 Abs. 3
-Art. 35
-Art. 36
-Art. 38
-Art. 39
 
 Beschluss
 18.09.1996
@@ -1053,13 +1091,17 @@ Beschluss
 08.11.2017
 08.11.2017
 26.10.2005
+16.12.2020
 26.10.2016
 08.11.2017
 24.10.2001
 24.10.2018
+16.12.2020
 24.01.2001
+16.12.2020
 24.01.2001
 20.10.2004
+16.12.2020
 24.10.2001
 24.10.2001
 24.10.2001
@@ -1072,20 +1114,16 @@ Beschluss
 24.10.2001
 24.10.2001
 24.10.2001
+16.12.2020
 24.10.2001
 26.01.2000
 24.01.2001
+16.12.2020
 24.10.2001
 24.10.2001
 24.10.2001
 24.10.2001
 24.10.2001
-24.10.2001
-14.10.2009
-24.10.2001
-24.10.2001
-24.10.2001
-24.01.2001
 
 Inkrafttreten
 01.01.1997
@@ -1097,13 +1135,17 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2006
+01.03.2021
 01.01.2017
 01.01.2018
 01.01.2002
 01.01.2019
+01.03.2021
 01.02.2001
+01.03.2021
 01.02.2001
 01.01.2005
+01.03.2021
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1116,20 +1158,16 @@ Inkrafttreten
 01.01.2002
 01.01.2002
 01.01.2002
+01.03.2021
 01.01.2002
 01.04.2000
 01.02.2001
+01.03.2021
 01.01.2002
 01.01.2002
 01.01.2002
 01.01.2002
 01.01.2002
-01.01.2002
-01.01.2010
-01.01.2002
-01.01.2002
-01.01.2002
-01.02.2001
 
 Änderung
 Erstfassung
@@ -1141,7 +1179,11 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1160,20 +1202,16 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 geändert
-aufgehoben
-geändert
-geändert
 geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
+aufgehoben
 
 BAG-Fundstelle
 96-71
@@ -1185,13 +1223,17 @@ BAG-Fundstelle
 17-056
 17-056
 05-122
+21-001
 16-070
 17-056
 01-78
 18-073
+21-001
 01-15
+21-001
 01-15
 04-79
+21-001
 01-78
 01-78
 01-78
@@ -1204,25 +1246,30 @@ BAG-Fundstelle
 01-78
 01-78
 01-78
+21-001
 01-78
 00-17
 01-15
+21-001
 01-78
 01-78
 01-78
 01-78
 01-78
-01-78
-09-119
-01-78
-01-78
-01-78
-01-15
 
 862.51
 Element
+Art. 34
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 35
+Art. 36
+Art. 38
+Art. 39
 Art. 40 Abs. 1
 Art. 42
+Art. 43 Abs. 1
+Art. 43 Abs. 2
 Art. 45
 Titel T1
 Art. T1-1
@@ -1232,7 +1279,16 @@ Art. T2-1
 18
 Beschluss
 24.10.2001
+16.12.2020
+14.10.2009
 24.10.2001
+24.10.2001
+24.10.2001
+24.01.2001
+24.10.2001
+24.10.2001
+16.12.2020
+16.12.2020
 26.04.2006
 24.10.2001
 24.10.2001
@@ -1241,7 +1297,16 @@ Beschluss
 
 Inkrafttreten
 01.01.2002
+01.03.2021
+01.01.2010
 01.01.2002
+01.01.2002
+01.01.2002
+01.02.2001
+01.01.2002
+01.01.2002
+01.03.2021
+01.03.2021
 01.01.2007
 01.01.2002
 01.01.2002
@@ -1250,7 +1315,16 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
 aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1259,7 +1333,16 @@ eingefügt
 
 BAG-Fundstelle
 01-78
+21-001
+09-119
 01-78
+01-78
+01-78
+01-15
+01-78
+01-78
+21-001
+21-001
 06-56
 01-78
 01-78

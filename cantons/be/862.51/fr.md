@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.51"
 title: "Verordnung über die Betreuung und Pflege von Personen in Heimen und privaten Haushalten"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/101927/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/201975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19810"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les foyers et les ménages privés prenant en charge des personnes
 tributaires de soins (Ordonnance sur les foyers, OFoy)
-du 18.09.1996 (état au 01.01.2019)
+du 18.09.1996 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 65 de la loi du 11 juin 2001 sur l'aide sociale (loi sur l'aide sociale,
@@ -74,15 +74,15 @@ Exceptions
 La présente ordonnance ne s'applique pas
 a
 b
-c
+c*
 d
 e*
 f
 
 aux institutions soumises à la législation sur les soins hospitaliers,
 aux foyers cantonaux,
-aux foyers soumis à la surveillance de la Direction de la justice, des affaires communales et des affaires ecclésiastiques ou de la Direction de la
-police et des affaires militaires,
+aux foyers soumis à la surveillance de la Direction de l’intérieur et de la
+justice ou de la Direction de la sécurité,
 au placement d'enfants,
 …
 aux personnes prises en charge et soignées par des membres de leur famille ou par des personnes qui leur sont liées par un partenariat enregistré ou qui vivent avec elles dans une communauté de type familial.
@@ -102,15 +102,15 @@ Art. 6
 Autorités délivrant les autorisations
 1
 Les autorisations d'exploiter sont délivrées par l'Office des personnes âgées
-et handicapées de la Direction de la santé publique et de la prévoyance sociale
-pour les institutions accueillant des personnes âgées et handicapées ainsi que
-pour les foyers pour enfants et adolescents et par l'Office des hôpitaux pour les
-institutions ainsi que les ménages privés hébergeant des toxicomanes. *
+et des personnes handicapées de la Direction de la santé, des affaires sociales
+et de l’intégration pour les institutions accueillant des personnes âgées et handicapées ainsi que pour les foyers pour enfants et adolescents et par l'Office
+des hôpitaux pour les institutions ainsi que les ménages privés hébergeant des
+toxicomanes. *
 2
 
 Lorsque le foyer demande simultanément une autorisation d'exploiter et un
 permis de construire, l'autorité délivrant les autorisations donne son avis
-concernant les conditions requises pour la construction du foyer dans le rapport qu'il élabore à l'intention de l'autorité directrice au sens de la loi de coordination. *
+concernant les conditions requises pour la construction du foyer dans le rapport qu'il élabore à l'intention de l'autorité directrice au sens de la loi de coordination du 21 mars 1994 (LCoord)1). *
 3
 
 L'autorité délivrant les autorisations examine les autres conditions requises
@@ -123,13 +123,13 @@ Elle peut mandater des tiers pour procéder à cet examen. *
 
 Elle coordonne le cas échéant la procédure d'autorisation avec la procédure
 d'admission pour les fournisseurs de prestations au sens de la loi fédérale du
-18 mars 1994 sur l'assurance-maladie (LAMal) 1) et avec la conclusion de
-contrats de prestations.2)
+18 mars 1994 sur l'assurance-maladie (LAMal) 2) et avec la conclusion de
+contrats de prestations.3) *
 6
 
 L'autorité communale compétente délivre les autorisations relatives à la prise
 en charge et aux soins pour les ménages privés accueillant des personnes
-âgées et handicapées situés sur le territoire de la commune. 3) *
+âgées et handicapées situés sur le territoire de la commune. 4) *
 
 2.2 Conditions d'octroi
 Art. 7
@@ -144,12 +144,13 @@ Si l'autorisation est délivrée à une personne physique, celle-ci assume la re
 3
 
 L'autorisation peut également être délivrée à deux personnes physiques assumant conjointement la responsabilité du foyer.
-
 1)
 2)
 3)
+4)
 
-RS 832.1
+RSB 724.1
+RS 832.10
 Ancien alinéa 4
 Ancien alinéa 5
 
@@ -316,9 +317,7 @@ l'organisation du projet.
 Art. 14
 8. Corapports
 1
-L'autorité délivrant les autorisations demande à la commune-siège et aux offices spécialisés de la Direction de la santé publique et de la prévoyance sociale de lui envoyer leur avis; elle réclame en outre un corapport à l'Assurance
-immobilière et à la Direction des travaux publics, des transports et de l'énergie
-lorsqu'il y a projet de construction. *
+L'autorité délivrant les autorisations demande à la commune-siège et aux offices spécialisés de la Direction de la santé, des affaires sociales et de l’intégration de lui envoyer leur avis; elle réclame en outre un corapport à l'Assurance immobilière et à la Direction des travaux publics et des transports lorsqu'il y a projet de construction. *
 2
 
 Pour les foyers pour enfants et adolescents, l'autorité doit également consulter l'Office des mineurs. *
@@ -368,7 +367,7 @@ Art. 17
 3. Corapport
 1
 Lorsque l'autorité compétente doute que les conditions d'octroi d'une autorisation soient remplies, elle demande au service compétent de la Direction de la
-santé publique et de la prévoyance sociale de lui donner son avis. *
+santé, des affaires sociales et de l’intégration de lui donner son avis. *
 
 2.3 Octroi de l'autorisation
 Art. 18
@@ -398,7 +397,7 @@ Les limitations sont imposées compte tenu des capacités du foyer ou du ménage
 3
 
 L'autorisation peut être limitée à un certain degré de prise en charge et de
-soins qu'il faut assurer aux pensionnaires. Les charges contenues dans l'autorisation règlent les mesures à adopter lorsque la prise en charge et les soins
+soins qu'il faut assurer aux pensionnaires. Les charges contenues dans l'auto risation règlent les mesures à adopter lorsque la prise en charge et les soins
 requis par les pensionnaires dépassent les compétences accordées au foyer
 ou au ménage privé.
 Art. 20
@@ -517,7 +516,7 @@ prises, il en informe l'autorité de surveillance.
 Art. 27
 Dénonciation à l'autorité de surveillance
 1
-Les faits qui justifient l'appel à l'autorité de surveillance peuvent lui être annoncés en tout temps.
+Les faits qui justifient l'appel à l'autorité de surveillance peuvent lui être an noncés en tout temps.
 2
 
 L'autorité de surveillance examine le cas, prend les mesures qui s'imposent et
@@ -530,7 +529,7 @@ leur possibilité de faire une dénonciation à l'autorité de surveillance.
 Art. 29
 Normes qualitatives
 1
-La prise en charge et les soins doivent répondre aux normes qualitatives gé néralement reconnues (p. ex. les normes établies par des associations spécialisées ou professionnelles).
+La prise en charge et les soins doivent répondre aux normes qualitatives généralement reconnues (p. ex. les normes établies par des associations spécialisées ou professionnelles).
 Art. 30
 Prise en charge médicale
 1
@@ -562,19 +561,15 @@ Organes de surveillance
 Les organes responsables veillent à ce que les foyers soient dirigés conformément aux prescriptions légales.
 2
 
-L'autorité communale compétente s'assure, sous la haute surveillance de l'Office des personnes âgées et handicapées, que les conditions de prise en
-charge et de soins sont conformes aux autorisations qu'elle a délivrées.
+L'autorité communale compétente s'assure, sous la haute surveillance de l'Office des personnes âgées et des personnes handicapées, que les conditions
+de prise en charge et de soins sont conformes aux autorisations qu'elle a délivrées. *
 3
 
 L'autorité cantonale délivrant les autorisations exerce la surveillance sur l'exploitation des foyers ainsi que sur les conditions de prise en charge et de soins
 dans les ménages privés auxquels elle a accordé une autorisation. A cette fin,
 elle peut faire appel aux autorités communales ainsi qu'à des organes publics
 et privés de l'aide sociale. *
-Art. 35 *
-
-…
-
-Art. 36 *
+Art. 35–36 *
 
 …
 
@@ -633,14 +628,14 @@ Art. 42 *
 Art. 43
 Communications
 1
-La Direction de la santé publique et de la prévoyance sociale communique à
-la commune-siège toutes les informations concernant l'attribution, la modification, l'extinction, la révocation ou le retrait des autorisations d'exploiter ainsi
-que toute autre décision importante.
+La Direction de la santé, des affaires sociales et de l’intégration communique
+à la commune-siège toutes les informations concernant l'attribution, la modification, l'extinction, la révocation ou le retrait des autorisations d'exploiter ainsi
+que toute autre décision importante. *
 2
 
 L'autorité communale compétente communique les mêmes informations à la
-Direction de la santé publique et de la prévoyance sociale en ce qui concerne
-les autorisations qu'elle délivre en vertu de l'article 15.
+Direction de la santé, des affaires sociales et de l’intégration en ce qui
+concerne les autorisations qu'elle délivre en vertu de l'article 15. *
 
 4 Voies de droit
 Art. 44
@@ -981,6 +976,15 @@ Décision
 08.11.2017
 08.11.2017
 24.10.2018
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 16
 Entrée en vigueur
@@ -992,6 +996,15 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2019
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Elément
 
@@ -1007,12 +1020,30 @@ Art. 2 al. 1, d
 Art. 2 al. 2
 Art. 5 al. 1
 Art. 6 al. 1
+Art. 4 al. 1, c
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 6 al. 5
+Art. 14 al. 1
+Art. 17 al. 1
+Art. 34 al. 2
+Art. 43 al. 1
+Art. 43 al. 2
 
 modifié
 introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1025,6 +1056,15 @@ modifié
 17-056
 17-056
 18-073
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 
 17
 
@@ -1044,13 +1084,17 @@ Art. 2 al. 1, c
 Art. 2 al. 1, d
 Art. 2 al. 2
 Art. 4
+Art. 4 al. 1, c
 Art. 4 al. 1, e
 Art. 5 al. 1
 Art. 6 al. 1
 Art. 6 al. 1
+Art. 6 al. 1
+Art. 6 al. 2
 Art. 6 al. 2
 Art. 6 al. 3
 Art. 6 al. 4
+Art. 6 al. 5
 Art. 6 al. 6
 Art. 7 al. 4
 Art. 8 al. 2
@@ -1063,19 +1107,15 @@ Art. 12 al. 5
 Art. 13 al. 1, d
 Art. 13 al. 1, i
 Art. 14 al. 1
+Art. 14 al. 1
 Art. 14 al. 2
 Art. 15 al. 1
+Art. 17 al. 1
 Art. 17 al. 1
 Art. 18 al. 2
 Art. 20 al. 1
 Art. 28
 Art. 31 al. 1
-Art. 33
-Art. 34
-Art. 34 al. 3
-Art. 35
-Art. 36
-Art. 38
 
 18.09.1996
 24.10.2001
@@ -1086,13 +1126,17 @@ Art. 38
 08.11.2017
 08.11.2017
 26.10.2005
+16.12.2020
 26.10.2016
 08.11.2017
 24.10.2001
 24.10.2018
+16.12.2020
 24.01.2001
+16.12.2020
 24.01.2001
 20.10.2004
+16.12.2020
 24.10.2001
 24.10.2001
 24.10.2001
@@ -1105,16 +1149,12 @@ Art. 38
 24.10.2001
 24.10.2001
 24.10.2001
+16.12.2020
 24.10.2001
 26.01.2000
 24.01.2001
+16.12.2020
 24.10.2001
-24.10.2001
-24.10.2001
-24.10.2001
-24.10.2001
-24.10.2001
-14.10.2009
 24.10.2001
 24.10.2001
 24.10.2001
@@ -1129,13 +1169,17 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2006
+01.03.2021
 01.01.2017
 01.01.2018
 01.01.2002
 01.01.2019
+01.03.2021
 01.02.2001
+01.03.2021
 01.02.2001
 01.01.2005
+01.03.2021
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1148,16 +1192,12 @@ Entrée en vigueur
 01.01.2002
 01.01.2002
 01.01.2002
+01.03.2021
 01.01.2002
 01.04.2000
 01.02.2001
+01.03.2021
 01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2010
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1175,7 +1215,11 @@ introduit
 introduit
 modifié
 modifié
+modifié
 abrogé
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1194,19 +1238,15 @@ modifié
 modifié
 introduit
 modifié
+modifié
 introduit
 modifié
 modifié
-abrogé
-modifié
-modifié
 modifié
 abrogé
 modifié
 modifié
-abrogé
-abrogé
-abrogé
+modifié
 
 96-71
 01-78
@@ -1217,13 +1257,17 @@ abrogé
 17-056
 17-056
 05-122
+21-001
 16-070
 17-056
 01-78
 18-073
+21-001
 01-15
+21-001
 01-15
 04-79
+21-001
 01-78
 01-78
 01-78
@@ -1236,16 +1280,12 @@ abrogé
 01-78
 01-78
 01-78
+21-001
 01-78
 00-17
 01-15
+21-001
 01-78
-01-78
-01-78
-01-78
-01-78
-01-78
-09-119
 01-78
 01-78
 01-78
@@ -1258,18 +1298,36 @@ Elément
 
 Décision
 
+Art. 33
+Art. 34
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 35
+Art. 36
+Art. 38
 Art. 39
 Art. 40 al. 1
 Art. 42
+Art. 43 al. 1
+Art. 43 al. 2
 Art. 45
 Titre T1
 Art. T1-1
 Titre T2
 Art. T2-1
 
+24.10.2001
+24.10.2001
+16.12.2020
+14.10.2009
+24.10.2001
+24.10.2001
+24.10.2001
 24.01.2001
 24.10.2001
 24.10.2001
+16.12.2020
+16.12.2020
 26.04.2006
 24.10.2001
 24.10.2001
@@ -1277,9 +1335,18 @@ Art. T2-1
 26.10.2016
 
 Entrée en vigueur
+01.01.2002
+01.01.2002
+01.03.2021
+01.01.2010
+01.01.2002
+01.01.2002
+01.01.2002
 01.02.2001
 01.01.2002
 01.01.2002
+01.03.2021
+01.03.2021
 01.01.2007
 01.01.2002
 01.01.2002
@@ -1290,18 +1357,36 @@ Modification
 
 Référence ROB
 
+abrogé
+modifié
 modifié
 modifié
 abrogé
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
 modifié
 introduit
 introduit
 introduit
 introduit
 
+01-78
+01-78
+21-001
+09-119
+01-78
+01-78
+01-78
 01-15
 01-78
 01-78
+21-001
+21-001
 06-56
 01-78
 01-78
