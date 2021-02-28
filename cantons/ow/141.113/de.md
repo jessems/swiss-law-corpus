@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.113"
 title: "Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen Verwaltung"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/66204/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200078/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12844"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 141.113
 Ausführungsbestimmungen
 über die Arbeitszeit bei der kantonalen Verwaltung
-vom 19. August 2008 (Stand 1. Juli 2019)
+vom 19. August 2008 (Stand 1. März 2021)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 11 Absatz 3 und Artikel 46 Buchstabe c der Personalverordnung vom 29. Januar 19981),
 beschliesst:
@@ -95,7 +95,7 @@ vor Feiertagen bis 16.00 Uhr.
 2
 
 Die Departementsvorsteherin oder der Departementsvorsteher kann bei
-Bedarf die Öffnungszeiten im Einzelfall oder generell verlängern.
+Bedarf die Öffnungszeiten im Einzelfall oder generell verlängern oder verkürzen. *
 3
 
 Besprechungen sind mit gegenseitiger Terminabsprache auch ausserhalb der Schalteröffnungszeiten möglich.
@@ -273,7 +273,7 @@ Grundsatz
 
 1
 
-Die Arbeitszeit kann jeweils für ein Jahr in folgenden Bandbreiten vereinbart werden:
+Die Arbeitszeit kann jeweils für ein Jahr in folgenden Bandbreiten verein bart werden:
 Variante
 
 1
@@ -442,8 +442,9 @@ Geändert durch:
 - Nachtrag vom 13. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS
 2016, 84),
 - Nachtrag vom 19. Februar 2019, in Kraft seit 1. Juli 2019 (OGS 2019,
-20)
-
+20),
+- Nachtrag vom 26. Februar (richtig Januar) 2021, in Kraft seit 1. März
+2021 (OGS 2021, 10)
 9)
 10)
 
@@ -475,24 +476,29 @@ Erstfassung
 13.12.2016
 19.02.2019
 19.02.2019
+26.02.2021
 
 01.01.2017
 01.07.2019
 01.07.2019
+01.03.2021
 
 Art. 3a
 Art. 3 Abs. 2
 Art. 6 Abs. 1, k.
+Art. 4 Abs. 2
 
 eingefügt
 geändert
 aufgehoben
+geändert
 
 OGS 2008, 65
 und 69
 OGS 2016, 84
 OGS 2019, 20
 OGS 2019, 20
+OGS 2021, 10
 
 8
 
@@ -519,24 +525,29 @@ Erstfassung
 
 Art. 3 Abs. 2
 Art. 3a
+Art. 4 Abs. 2
 Art. 6 Abs. 1, k.
 
 19.02.2019
 13.12.2016
+26.02.2021
 19.02.2019
 
 01.07.2019
 01.01.2017
+01.03.2021
 01.07.2019
 
 geändert
 eingefügt
+geändert
 aufgehoben
 
 OGS 2008, 65
 und 69
 OGS 2019, 20
 OGS 2016, 84
+OGS 2021, 10
 OGS 2019, 20
 
 9
