@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2020-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4962/show_as_json"
+version: "2021-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/5049/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.09.2020)
+Vom 13.03.1977 (Stand 01.03.2021)
 
 Der Kantonsrat von Solothurn
 
