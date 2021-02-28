@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.120"
 title: "Reglement zur Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/188238/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/222399/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4213"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Reglement zur Dienstordnung der Volkswirtschafts- und
 Gesundheitsdirektion (RDO VGD)
-Vom 1. März 2019 (Stand 1. Mai 2020)
-
+Vom 1. März 2019 (Stand 1. März 2021)
 Der Vorsteher der Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft,
 gestützt auf § 3 Abs. 4, § 4 Abs. 3, § 6 Abs. 3, § 7 Abs. 3 und § 8 Abs. 4 der
 Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion vom
@@ -114,12 +113,12 @@ GS 2019.021
 143.120
 
 3
-6
 
 Die Delegation gemäss Abs. 5 erfordert die Genehmigung durch die Direktionsvorsteherin oder den Direktionsvorsteher und wird in Anhang I dieses Reglements festgehalten.
 7
-Ausserdem gilt das Reglement vom 24. Januar 20181) über die Zuständigkeit
+Ausserdem gilt das Reglement vom 24. Januar 20182) über die Zuständigkeit
 für Ausgabenbewilligungen in der Volkswirtschafts- und Gesundheitsdirektion.
+6
 
 4…*
 § 4
@@ -132,27 +131,27 @@ Genehmigungen von Gemeindereglementen;
 b. * …
 c.
 Anerkennungen bzw. Zulassungen von Familienausgleichskassen und
-entsprechende Entzüge sowie Untersagen der Tätigkeit von Familienausgleichskassen im Kanton Basel-Landschaft gemäss §§ 14–16 des Einführungsgesetzes vom 7. Mai 20092) zum Bundesgesetz über die Familienzulagen sowie Beschwerden gegen Verfügungen des Kantonalen Amtes
+entsprechende Entzüge sowie Untersagen der Tätigkeit von Familienausgleichskassen im Kanton Basel-Landschaft gemäss §§ 14–16 des Einführungsgesetzes vom 7. Mai 20093) zum Bundesgesetz über die Familienzulagen sowie Beschwerden gegen Verfügungen des Kantonalen Amtes
 für Industrie, Gewerbe und Arbeit über Wohnbaubeiträge gemäss
-§ 14 Abs. 1 Bst. a der Verordnung vom 30. November 20043) zum Verwaltungsverfahrensgesetz Basel-Landschaft (Vo VwVG BL);
+§ 14 Abs. 1 Bst. a der Verordnung vom 30. November 20044) zum Verwaltungsverfahrensgesetz Basel-Landschaft (Vo VwVG BL);
 d.
 Genehmigungen der Ersterhebung oder der Erneuerung der amtlichen
 Vermessung gemäss § 18 Abs. 1 der kantonalen Verordnung vom
-12. Juni 20124) über die amtliche Vermessung (KVAV) sowie Ausführungsbeschlüsse über Baulandumlegungen gemäss § 28 Abs. 2 der Verordnung vom 27. Oktober 19985) zum Raumplanungs- und Baugesetz
+12. Juni 20125) über die amtliche Vermessung (KVAV) sowie Ausführungsbeschlüsse über Baulandumlegungen gemäss § 28 Abs. 2 der Verordnung vom 27. Oktober 19986) zum Raumplanungs- und Baugesetz
 (RBV);
-e. * Ausnahmebewilligungen für Rodungen gemäss § 5 der kantonalen Waldverordnung vom 22. Dezember 19986) (kWaV), Erlass der Waldgrenzkarten gemäss § 10 Abs. 2 kWaV, Genehmigungen von Revierverbandsverträgen gemäss § 58 Abs. 3 kWaV, Ernennungen der Vertreterinnen und
+e. * Ausnahmebewilligungen für Rodungen gemäss § 5 der kantonalen Waldverordnung vom 22. Dezember 19987) (kWaV), Erlass der Waldgrenzkarten gemäss § 10 Abs. 2 kWaV, Genehmigungen von Revierverbandsverträgen gemäss § 58 Abs. 3 kWaV, Ernennungen der Vertreterinnen und
 Vertreter des Kantons in der Revierkommission gemäss § 60 Abs. 2
 kWaV, Genehmigungen der Bestimmung der Revierförsterin oder des
 Revierförsters gemäss § 63 kWaV sowie Wahlen der Jagdaufseherin
-oder des Jagdaufsehers gemäss § 24 des Gesetzes vom 7. Juni 20077)
+oder des Jagdaufsehers gemäss § 24 des Gesetzes vom 7. Juni 20078)
 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagd gesetz);
-1)
 2)
 3)
 4)
 5)
 6)
 7)
+8)
 
 SGS 143.121
 SGS 838
@@ -173,13 +172,13 @@ GS 2019.021
 f. *
 
 Festlegungen des Antritts neuer Besitzstände gemäss § 32 Abs. 4 des
-Landwirtschaftsgesetzes Basel-Landschaft vom 8. Januar 19981) (LG BL);
+Landwirtschaftsgesetzes Basel-Landschaft vom 8. Januar 19989) (LG BL);
 *
 g.
 Vergabeentscheide bei Aufträgen über dem Schwellenwert des Einladungsverfahrens gemäss § 27 Abs. 1 Bst. b der kantonalen Verordnung
-zum Beschaffungsgesetz vom 25. Januar 20002);
+zum Beschaffungsgesetz vom 25. Januar 200010);
 h. * Rückerstattungspflicht für Investitionsbeiträge an Alters- und Pflegheime
-gemäss § 48 des Altersbetreuungs- und Pflegegesetzes vom 16. November 20173) (APG) bzw. § 22 des Gesetzes vom 20. Oktober 20054) über
+gemäss § 48 des Altersbetreuungs- und Pflegegesetzes vom 16. November 201711) (APG) bzw. § 22 des Gesetzes vom 20. Oktober 200512) über
 die Betreuung und Pflege im Alter (GeBPA).
 2
 Die Direktionsvorsteherin oder der Direktionsvorsteher delegiert die Befugnis zur Unterzeichnung der übrigen Verfügungen der Direktion, soweit diese
@@ -188,31 +187,31 @@ a.
 die fachlich zuständige Juristin oder den fachlich zuständigen Juristen für
 verfahrensleitende Verfügungen im Rahmen der Beschwerdeinstruktion
 gemäss § 35 Abs. 1 Bst. a–c und e des Verwaltungsverfahrensgesetzes
-Basel-Landschaft vom 13. Juni 19985) (VwVG BL) und für die Befreiung
-von der Krankenversicherungspflicht sowie die Zuweisung zu einem Versicherer gemäss Art. 6 des Bundesgesetzes vom 18. März 19946) über
+Basel-Landschaft vom 13. Juni 199813) (VwVG BL) und für die Befreiung
+von der Krankenversicherungspflicht sowie die Zuweisung zu einem Versicherer gemäss Art. 6 des Bundesgesetzes vom 18. März 199414) über
 die Krankenversicherung (KVG) und Art. 2ff. der Verordnung vom
-27. Juni 19957) über die Krankenversicherung (KVV) sowie für Verfügungen betreffend Entbindungen vom Berufsgeheimnis gemäss Art. 321 des
-Schweizerischen Strafgesetzbuches vom 21. Dezember 19378) (StGB)
-und § 22 Abs. 2 Bst. b des Gesundheitsgesetzes vom 21. Februar 20089)
+27. Juni 199515) über die Krankenversicherung (KVV) sowie für Verfügungen betreffend Entbindungen vom Berufsgeheimnis gemäss Art. 321 des
+Schweizerischen Strafgesetzbuches vom 21. Dezember 193716) (StGB)
+und § 22 Abs. 2 Bst. b des Gesundheitsgesetzes vom 21. Februar 200817)
 (GesG);
 b. * die Generalsekretärin oder den Generalsekretär für alle sonstigen Verfügungen im Aufgabengebiet des Generalsekretariats und Verfügungen
-betreffend Entbindung vom Amtsgeheimnis gemäss Art. 320 StGB; Verfügungen über den Zugang zu Informationen gemäss § 31 Abs. 4 des Gesetzes vom 10. Februar 201110) über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG);
+betreffend Entbindung vom Amtsgeheimnis gemäss Art. 320 StGB; Verfügungen über den Zugang zu Informationen gemäss § 31 Abs. 4 des Gesetzes vom 10. Februar 201118) über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG);
 c.
 die jeweilige Dienststellenleiterin und den jeweiligen Dienststellenleiter für
 alle sonstigen Verfügungen im Aufgabengebiet ihrer bzw. seiner Dienststelle.
 3
 Die Dienststellenleiterin oder der Dienststellenleiter kann die ihr bzw. ihm gemäss Abs. 2 Bst. c zustehende Zeichnungsbefugnis weiterdelegieren.
 
-1) SGS 510
-2) SGS 420.11
-3) SGS 941
-4) Vorgängerversion zu SGS 941
-5) SGS 175
-6) SR 832.10
-7) SR 832.102
-8) SR 311.0
-9) SGS 901
-10) SGS 162
+9) SGS 510
+10) SGS 420.11
+11) SGS 941
+12) Vorgängerversion zu SGS 941
+13) SGS 175
+14) SR 832.10
+15) SR 832.102
+16) SR 311.0
+17) SGS 901
+18) SGS 162
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -221,9 +220,10 @@ GS 2019.021
 143.120
 
 5
-4
 
 Die Delegation gemäss Abs. 3 erfordert die Genehmigung durch die Direktionsvorsteherin oder den Direktionsvorsteher und wird im Anhang I dieses Reglements festgehalten.
+4
+
 § 5*
 
 …
@@ -268,10 +268,9 @@ GS 2019.021
 
 143.120
 
-2
-
 Die fachlich zuständige Dienststelle führt eine Liste über sämtliche Verträge
 der Dienststelle. *
+2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -281,8 +280,8 @@ GS 2019.021
 
 7
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -491,6 +490,16 @@ Anhang I
 Inhalt geändert
 
 GS 2020.040
+
+26.02.2021
+
+01.03.2021
+
+Anhang I
+
+Inhalt geändert
+
+GS 2021.016
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -503,7 +512,7 @@ GS 2019.021
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -710,6 +719,16 @@ Anhang I
 Inhalt geändert
 
 GS 2020.040
+
+Anhang I
+
+26.02.2021
+
+01.03.2021
+
+Inhalt geändert
+
+GS 2021.016
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1787,15 +1806,15 @@ Fachliche Zuständigkeit mit Einzel- oder Kollektivunterschrift gemäss Stellenb
 
 Stv. = Stellvertreter
 
-ANHANG I des Amtes für Lebensmittelsicherheit und Veterinärwesen
-zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (SGS 143.121) vom 01.03.2019
-Ausgabenkompetenz über das ganze Amt
+ANHANG I des Amts für Lebensmittelsicherheit und Veterinärwesen
+zum Reglement über die Zuständigkeit für Ausgabenbewilligungen in der VGD (SGS 143.121)
+Ausgabenkompetenz
 
 Erstunterschrift
 
 Zweitunterschrift
 
-CHF 50‘000 ≤ einmalige Ausgaben
+CHF 20‘000 ≤ einmalige Ausgaben
 ≤ CHF 300‘000 bzw.
 CHF 20‘000 ≤ wiederkehrenden Ausgaben ≤ CHF 100‘000
 Ausgaben für Beratungsdienstleistungen
@@ -1803,77 +1822,19 @@ Ausgaben für Beratungsdienstleistungen
 
 Dienststellenleiter/in
 
-Zuständige/r Abteilungsleiter/in
-
-Ausgabenkompetenz im Bereich Veterinärwesen
-
-Erstunterschrift
-
-Zweitunterschrift
+Fachlich zuständige Mitarbeiterin / Fachlich zuständiger
+Mitarbeiter
 
 CHF 5‘000
-CHF 5‘000
 
-KT
+Abt.-, Fachbereichsoder Ressortleitung
 
-Zuständige/r Ressortleiter/in
+Fachlich zuständige Mitarbeiterin / Fachlich zuständiger
+Mitarbeiter
 
-≤ einmalige Ausgaben
-≤ CHF 50‘000 bzw.
-≤ wiederkehrenden Ausgaben ≤ CHF 20‘000
+≤ Ausgaben
 
-Ausgabenkompetenz in der Lebensmittelsicherheit
-
-Betrag
-
-Erstunterschrift
-
-Konto 3111 0 000 Anschaffungen von Apparaten und Geräten
-
-≤ CHF 5‘000
-
-Konto 3109 0 000 Verbrauchsmaterialien
-
-≤ CHF 5‘000
-
-Konto 3151 0 000 Unterhalt von Apparaten und Geräten
-
-≤ CHF 5‘000
-
-Konto 3420 0 000 Untersuchung durch Dritte
-
-≤ CHF 2‘000
-
-Konto 3199 0 000 Vergütung Proben
-
-≤ CHF 2‘000
-
-Ausgabenkompetenz im Sekretariat & Querschnittsfunktion
-
-Betrag
-
-Erstunterschrift
-
-Konto 3100 0 000 Bürobedarf
-
-≤ CHF 2‘000
-
-Sekretariat
-
-Konto 3132 0 000 QS (Qualitätssicherung)
-
-≤ CHF 5‘000
-
-QM-Verantwortliche/r
-
-Zweitunterschrift
-
-Abteilungs- & Ressortleiter/In
-Abteilungs- & Ressortleiter/In
-Abteilungs- & Ressortleiter/In
-Abteilungs- & Ressortleiter/In
-Abteilungs- & Ressortleiter/In
-Zweitunterschrift
+≤ CHF 20‘000
 
 Amt für Gesundheit
 ANHANG I zum Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der VGD (Ausgabenreglement VGD, SGS 143.121) vom 01.03.2019
