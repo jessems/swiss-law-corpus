@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.12"
 title: "Dienstordnung der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2020-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/144.12/versions/2590/show_as_json"
+version: "2021-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/144.12/versions/2887/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3136"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Bau- und Umweltschutzdirektion
 
-Vom 23.10.2018 (Stand 01.04.2020)
+Vom 23.10.2018 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -105,19 +105,33 @@ beschliesst:
 
 ###### § 10 Leitung und Organisation
 
-<sup>1</sup> Die Generalsekretärin oder der Generalsekretär führt das Generalsekretariat.
+<sup>1</sup> Der Generalsekretärin oder dem Generalsekretär obliegt: \*
+
+- a. \* die Gesamtverantwortung für die Führung des Generalsekretariats;
+- b. \* die Leitung der funktionalen Einheit Strategie.
+
+<sup>1<sup>bis</sup></sup> Der stellvertretenden Generalsekretärin oder dem stellvertretenden Generalsekretär obliegt die Leitung der funktionalen Einheit Prozesse. \*
 
 <sup>2</sup> Das Generalsekretariat gliedert sich in folgende funktionale Einheiten:
 
-- a. Abteilung Kommunikation;
-- b. Abteilung Recht;
-- c. Abteilung Wirtschaft und Finanzen;
-- d. Abteilung Personal;
-- e. Abteilung Informatik;
+- a. \* Strategie, bestehend aus folgenden Abteilungen:
+  -  Abteilung Recht;
+  -  Abteilung Wirtschaft und Finanzen;
+  -  Abteilung Zentrale Beschaffungsstelle;
+  -  administrativ zugeordnetes Aktuariat der Baurekurskommission;
+- b. \* Prozesse, bestehend aus folgenden Abteilungen:
+  -  Abteilung Kommunikation;
+  -  Abteilung Personal;
+  -  Abteilung Informatik;
+  -  Abteilung Rechnungswesen;
+  -  Abteilung Zentrale Dienste.
+- c. \* …
+- d. \* …
+- e. \* …
 - f. \* …
-- g. Zentrale Beschaffungsstelle;
-- h. Sekretariat der Direktionsvorsteherin oder des Direktionsvorstehers;
-- i. administrativ zugeordnetes Aktuariat der Baurekurskommission.
+- g. \* …
+- h. \* …
+- i. \* …
 
 ###### § 11 Aufgaben
 
@@ -139,7 +153,7 @@ beschliesst:
 
 ###### § 12 Fachführung
 
-<sup>1</sup> In den Fachbereichen Kommunikation, Recht, Wirtschaft und Finanzen, Personal, Informatik, öffentlicher Verkehr (vorbehältlich baulicher Aspekte) sowie Beschaffungswesen obliegt die Fachführung für die ganze Direktion dem Generalsekretariat.
+<sup>1</sup> In den Fachbereichen Kommunikation, Recht, Wirtschaft und Finanzen, Rechnungswesen, Personal, Informatik sowie Beschaffungswesen obliegt die Fachführung für die ganze Direktion den entsprechenden Abteilungen des Generalsekretariats. \*
 
 <sup>2</sup> Die in Abs. 1 aufgeführten Stellen sind berechtigt, in den genannten Fachbereichen den anderen Dienststellen Anweisungen zu erteilen und Fachaufsicht auszuüben.
 
@@ -147,8 +161,9 @@ beschliesst:
 
 - a. Medienmitteilungen und Medienveranstaltungen von Dienststellen sowie weiteres, für eine breitere Öffentlichkeit bestimmtes Informationsmaterial (Broschüren usw.) mit der Abteilung Kommunikation vorgängig koordiniert und abgesprochen werden; Medienkontakte sind der Abteilung Kommunikation unverzüglich zu melden;
 - b. direktionsexterne Juristinnen oder Juristen nur mit vorgängiger Zustimmung der Abteilung Recht konsultiert werden dürfen;
-- c. der gesamte Vollzug der Finanzhaushaltsgesetzgebung ausschliesslich mit vorgängiger Zustimmung der Abteilung Wirtschaft und Finanzen abzuwickeln ist und diese das Rechnungswesen mit Kreditoren-, Debitorenrechnung und Anlagebuchhaltung der gesamten Direktion führt sowie Weisungen betreffend Controlling und Reporting erteilen kann;
-- d. für die gesamte Direktion sämtliche Neu- und Wiederbesetzungen, die Stellenausschreibungen sowie die Anstellungen von Mitarbeiterinnen und Mitarbeitern, die Funktionsänderungen, die Personalentscheide, die Personalentwicklung, die Berufsbildung und die Personalplanung über die Abteilung Personal der Direktion zu koordinieren und abzuwickeln sind. Bei Arbeitsverträgen, die nicht von der Direktionsvorsteherin oder vom Direktionsvorsteher mitunterzeichnet werden, erfolgt die Zweitunterschrift durch die Abteilung Personal; die Dienststellen unterbreiten über ihre Bereichsleitung Anträge auf Leistungsprämien und Stufenanstiege der Generalsekretärin oder dem Generalsekretär zum Entscheid;
+- c. \* der gesamte Vollzug der Finanzhaushaltsgesetzgebung ausschliesslich mit vorgängiger Zustimmung der Abteilung Wirtschaft und Finanzen abzuwickeln ist und diese Weisungen betreffend finanzieller Steuerung und Reporting der Direktion erteilen kann;
+- c<sup>bis</sup>. \* das Rechnungswesen mit Hauptbuch, Kreditoren-, Debitorenrechnung und Anlagebuchhaltung der gesamten Direktion durch die Abteilung Rechnungswesen geführt wird;
+- d. \* für die gesamte Direktion sämtliche Neu- und Wiederbesetzungen, die Stellenausschreibungen sowie die Anstellungen von Mitarbeiterinnen und Mitarbeitern, die Funktionsänderungen, die Personalentscheide, die Personalentwicklung, die Berufsbildung und die Personalplanung über die Abteilung Personal der Direktion zu koordinieren und abzuwickeln sind. Bei Arbeitsverträgen, die nicht von der Direktionsvorsteherin oder vom Direktionsvorsteher mitunterzeichnet werden, erfolgt die Zweitunterschrift durch die Abteilung Personal; die Dienststellen unterbreiten über ihre Bereichsleitung Anträge auf Leistungsprämien und Stufenanstiege der stellvertretenden Generalsekretärin oder dem stellvertretenden Generalsekretär zum Entscheid;
 - e. der Einkauf, die Lagerung und Wartung sowie die Installation von EDV-Material sowohl im Hardware- wie im Softwarebereich der vorgängigen Zustimmung der Informatikabteilung bedarf, die auch rechtzeitig in alle Projekte mit EDV-relevanten Aspekten miteinzubeziehen ist und bei Bedarf die Evaluation von Informatikmitteln koordiniert. Ausnahmen werden von der Direktion gewährt;
 - f. die zentrale Beschaffung der notwendigen Infrastruktur und die Festlegung der Schnittstellen und Verantwortlichkeiten in der Zusammenarbeit und Umsetzung von Beschaffungsverfahren mit den ausschreibenden Stellen und den Beauftragten durch die Zentrale Beschaffungsstelle erfolgt.
 
@@ -388,14 +403,64 @@ GS 2018.067
 | 18.02.2020 | 01.04.2020 | § 16 Abs. 1 | geändert | GS 2020.017 |
 | 18.02.2020 | 01.04.2020 | § 16 Abs. 2, Bst. f. | geändert | GS 2020.017 |
 | 18.02.2020 | 01.04.2020 | § 16 Abs. 2, Bst. g. | eingefügt | GS 2020.017 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 1 | geändert | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 1, Bst. a. | eingefügt | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 1, Bst. b. | eingefügt | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. a. | geändert | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. a., 1. | eingefügt | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. a., 2. | eingefügt | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. a., 3. | eingefügt | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. a., 4. | eingefügt | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. b. | geändert | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. b., 1. | eingefügt | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. b., 2. | eingefügt | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. b., 3. | eingefügt | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. b., 4. | eingefügt | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. b., 5. | eingefügt | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. c. | aufgehoben | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. d. | aufgehoben | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. e. | aufgehoben | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. g. | aufgehoben | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. h. | aufgehoben | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 10 Abs. 2, Bst. i. | aufgehoben | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 12 Abs. 1 | geändert | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 12 Abs. 3, Bst. c. | geändert | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 12 Abs. 3, Bst. c<sup>bis</sup>. | eingefügt | GS 2021.005 |
+| 19.01.2021 | 01.03.2021 | § 12 Abs. 3, Bst. d. | geändert | GS 2021.005 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 23.10.2018 | 01.01.2019 | Erstfassung | GS 2018.067 |
+| § 10 Abs. 1 | 19.01.2021 | 01.03.2021 | geändert | GS 2021.005 |
+| § 10 Abs. 1, Bst. a. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
+| § 10 Abs. 1, Bst. b. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
+| § 10 Abs. 1<sup>bis</sup> | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
+| § 10 Abs. 2, Bst. a. | 19.01.2021 | 01.03.2021 | geändert | GS 2021.005 |
+| § 10 Abs. 2, Bst. a., 1. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
+| § 10 Abs. 2, Bst. a., 2. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
+| § 10 Abs. 2, Bst. a., 3. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
+| § 10 Abs. 2, Bst. a., 4. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
+| § 10 Abs. 2, Bst. b. | 19.01.2021 | 01.03.2021 | geändert | GS 2021.005 |
+| § 10 Abs. 2, Bst. b., 1. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
+| § 10 Abs. 2, Bst. b., 2. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
+| § 10 Abs. 2, Bst. b., 3. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
+| § 10 Abs. 2, Bst. b., 4. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
+| § 10 Abs. 2, Bst. b., 5. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
+| § 10 Abs. 2, Bst. c. | 19.01.2021 | 01.03.2021 | aufgehoben | GS 2021.005 |
+| § 10 Abs. 2, Bst. d. | 19.01.2021 | 01.03.2021 | aufgehoben | GS 2021.005 |
+| § 10 Abs. 2, Bst. e. | 19.01.2021 | 01.03.2021 | aufgehoben | GS 2021.005 |
 | § 10 Abs. 2, Bst. f. | 18.02.2020 | 01.04.2020 | aufgehoben | GS 2020.017 |
+| § 10 Abs. 2, Bst. g. | 19.01.2021 | 01.03.2021 | aufgehoben | GS 2021.005 |
+| § 10 Abs. 2, Bst. h. | 19.01.2021 | 01.03.2021 | aufgehoben | GS 2021.005 |
+| § 10 Abs. 2, Bst. i. | 19.01.2021 | 01.03.2021 | aufgehoben | GS 2021.005 |
 | § 11 Abs. 2, Bst. h. | 18.02.2020 | 01.04.2020 | aufgehoben | GS 2020.017 |
+| § 12 Abs. 1 | 19.01.2021 | 01.03.2021 | geändert | GS 2021.005 |
+| § 12 Abs. 3, Bst. c. | 19.01.2021 | 01.03.2021 | geändert | GS 2021.005 |
+| § 12 Abs. 3, Bst. c<sup>bis</sup>. | 19.01.2021 | 01.03.2021 | eingefügt | GS 2021.005 |
+| § 12 Abs. 3, Bst. d. | 19.01.2021 | 01.03.2021 | geändert | GS 2021.005 |
 | § 15 Abs. 2, Bst. f. | 18.02.2020 | 01.04.2020 | geändert | GS 2020.017 |
 | § 15 Abs. 2, Bst. g. | 18.02.2020 | 01.04.2020 | eingefügt | GS 2020.017 |
 | § 16 Abs. 1 | 18.02.2020 | 01.04.2020 | geändert | GS 2020.017 |
