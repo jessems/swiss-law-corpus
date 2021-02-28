@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/394"
 title: "Ordinanza del 21 maggio 2008 sulla misurazione nazionale (OMN)"
 short: "OMN"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/394/20080701/it/xml/fedlex-data-admin-ch-eli-cc-2008-394-20080701-it-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/394/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2008-394-20210301-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla misurazione nazionale
 
 (OMN)
 
-del 21 maggio 2008 (Stato 1° luglio 2008)
+del 21 maggio 2008 (Stato 1° marzo 2021) (Stato 1° marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -266,11 +266,11 @@ L’Ufficio federale di topografia gestisce l’Istituto geografico militare per
 
 # Sezione 7: Utilizzazione
 
-###### Art. 29
+###### Art. 29[^7]
 
-<sup>1</sup> Il DDPS può stabilire per quali geodati di base e geoservizi della misurazione nazionale è ammessa in generale l’utilizzazione senza l’autorizzazione dell’autorità competente.
+<sup>1</sup> L’Ufficio federale di topografia stabilisce per quali geodati di base e geoservizi della misurazione nazionale è ammessa l’utilizzazione senza l’autorizzazione dell’autorità competente.
 
-<sup>2</sup> L’Ufficio federale di topografia stabilisce caso per caso per quali geodati di base e geoservizi della misurazione nazionale è ammessa l’utilizzazione senza l’autorizzazione dell’autorità competente.
+<sup>2</sup> Esso stabilisce in particolare quali geodati di base della misurazione nazionale sono liberamente accessibili e utilizzabili quali dati pubblici aperti ai sensi dell’articolo 28*a* OGI[^8].
 
 # Sezione 8: Disposizioni finali
 
@@ -278,11 +278,7 @@ L’Ufficio federale di topografia gestisce l’Istituto geografico militare per
 
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-###### Art. 31 Disposizioni transitorie
-
-<sup>1</sup> Per gli atlanti nazionali sono conclusi contratti di diritto pubblico entro due anni dall’entrata in vigore della presente ordinanza. Fino alla conclusione di detti contratti, le decisioni e i contratti esistenti mantengono la loro validità.
-
-<sup>2</sup> I contratti relativi all’utilizzazione di geodati di base e geoservizi della misurazione nazionale nonché ai relativi emolumenti, vigenti alla data dell’entrata in vigore della presente ordinanza, rimangono in vigore fino alla fine della durata concordata, ma al più tardi fino all’entrata in vigore di nuove disposizioni d’ordinanza relative agli emolumenti della geoinformazione della Confederazione oppure fino al 31 dicembre 2009.
+###### Art. 31[^9]
 
 ###### Art. 32 Entrata in vigore
 
@@ -294,7 +290,9 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^7]
+Le ordinanze qui appresso sono modificate come segue:
+
+...[^10]
 
 [^1]: RS 170.512
 [^2]: RS 172.010
@@ -302,4 +300,7 @@ Allegato
 [^4]: RS 510.620
 [^5]: RS 510.620
 [^6]: RS 512.271
-[^7]: Le mod. possono essere consultate alla RU 2008 2871.
+[^7]: Nuovo testo giusta il n. II 2 dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^8]: RS 510.620
+[^9]: Abrogato dal n. II 2 dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
+[^10]: Le mod. possono essere consultate alla RU 2008 2871.
