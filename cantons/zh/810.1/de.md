@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/184223/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200204/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22315"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ b. sich in einem Beruf betätigt, den die Krankenversicherungsgesetzgebung zur G
 c. übertragbare, die Allgemeinheit gefährdende Krankheiten feststellt
 oder behandelt,
 
-1. 4. 20 - 108
+1. 4. 21 - 112
 
 1
 
@@ -134,7 +134,7 @@ aufnehmen kann.
 4 Auf Inhaberinnen und Inhaber ausserkantonaler Berufsausübungsbewilligungen findet dieses Verfahren unabhängig von der Dauer der
 Berufsausübung sinngemäss Anwendung.
 
-1. 4. 20 - 108
+1. 4. 21 - 112
 
 3
 
@@ -224,7 +224,7 @@ b. den Ermittlungsbehörden bei der Identifikation von Leichen behilflich zu sei
 § 16. Die Bekanntmachung der Berufstätigkeit und Werbung Bekanntmüssen sachlich sein und dürfen nicht zu Täuschungen Anlass geben. machung
 Dies gilt auch für nach diesem Gesetz bewilligungsfreie Heiltätigkeiten.
 
-1. 4. 20 - 108
+1. 4. 21 - 112
 
 5
 
@@ -320,7 +320,7 @@ b. durch Tarife nicht oder ungenügend gedeckte Leistungen im Rahmen der Notfall
 Durchführung des Notfalldienstes. Die durchführenden Stellen erstat- Instanzenzug
 ten der Direktion jährlich über ihre Tätigkeit Bericht.
 
-1. 4. 20 - 108
+1. 4. 21 - 112
 
 7
 
@@ -395,24 +395,47 @@ der Grundausbildung sowie die Weiterbildung in Berufen des Gesund- Aus- und
 15
 heitswesens in eigenen Einrichtungen fördern oder Dritte damit Weiterbildung
 beauftragen.
-§ 22. 1 Die Direktion kann die bewilligungspflichtigen Institutio- Ausbildungsnen verpflichten, eine angemessene Zahl von Aus- und Weiterbildungs- stellen und
-Praktikumsstellen sowie von Praktikumsplätzen zur Verfügung zu stellen.
-plätze
-2 Kommt eine Institution ihren Verpflichtungen nicht nach, kann
-die Direktion die Staatsbeiträge kürzen oder Ersatzabgaben erheben.
-Die Höhe der Staatsbeitragskürzung oder der Ersatzabgabe entspricht
-bis zu 150 Prozent der durchschnittlichen Kosten von Aus- und Weiterbildungsstellen bzw. von Praktikumsplätzen im jeweiligen Beruf.
-§ 23. Bei Katastrophen oder anderen aussergewöhnlichen Ereig- Aussergewöhnnissen kann die Direktion zur Sicherstellung der medizinischen Ver- liche Ereignisse
-sorgung Personen zu Einsatzleistungen verpflichten, die bewilligungspflichtige Tätigkeiten berufsmässig verrichten.
-1. 4. 20 - 108
+§ 22.28 1 Die Direktion kann die nach diesem Gesetz bewilligungs- Aus- und
+pflichtigen Institutionen verpflichten, in angemessenem Umfang die Weiterbildung
+Aus- und Weiterbildung im Bereich der Gesundheitsberufe sicherzu- a. Aus- und
+Weiterbildungsstellen.
+pflicht
+2 Sie berücksichtigt bei der Berechnung des Umfangs der Aus- und
+Weiterbildungsverpflichtung der Institutionen insbesondere den gesamtkantonalen Bedarf, die Besonderheiten der einzelnen Institutionstypen
+und Berufsgruppen und den Arbeitsmarkt.
+3 Die Institutionen dürfen Minderleistungen bei der Aus- und Weiterbildung in einem Beruf durch Mehrleistungen in einem anderen Beruf ausgleichen. Sie dürfen untereinander mit Aus- und Weiterbildungsleistungen handeln. Der Regierungsrat regelt das Nähere.
+1. 4. 21 - 112
 
 9
 
 810.1
-Information der
-Bevölkerung
 
 Gesundheitsgesetz (GesG)
+
+b. Ersatzabgaben
+
+§ 22 a.27 1 Erfüllt eine Institution ihre Aus- und Weiterbildungspflicht nicht, kürzt die Direktion allfällige Staatsbeiträge oder erhebt
+eine Ersatzabgabe. In begründeten Fällen kann sie darauf verzichten.
+2 Die Höhe der Kürzung oder Ersatzabgabe beträgt 150% der durchschnittlichen Kosten der nicht geleisteten Aus- oder Weiterbildung. Der
+Regierungsrat kann für einzelne Institutionstypen oder Berufsgruppen
+einen tieferen Prozentsatz für die Kürzung oder Ersatzabgabe vorsehen.
+3 Aus den Ersatzabgaben und den durch die Kürzung eingesparten
+Beiträgen kann die Direktion Beiträge an Institutionen ausrichten, die
+ihre Aus- und Weiterbildungsverpflichtung übertreffen. Der Regierungsrat regelt das Nähere.
+
+c. Vollzug und
+Datenaustausch
+
+§ 22 b.27 1 Für den Vollzug der Vorschriften über die Aus- und Weiterbildungsverpflichtung kann die Direktion Verbände der bewilligungspflichtigen Institutionen beiziehen. Diese werden aus den Ersatzabgaben oder ergänzend aus der Staatskasse entschädigt.
+2 Die bewilligungspflichtigen Institutionen, die Bildungsinstitutionen, die beigezogenen Verbände und die Direktion stellen einander die
+für den Vollzug erforderlichen Daten einschliesslich ausbildungsbezogene Personendaten kostenlos zur Verfügung.
+
+Aussergewöhnliche Ereignisse
+
+§ 23. Bei Katastrophen oder anderen aussergewöhnlichen Ereignissen kann die Direktion zur Sicherstellung der medizinischen Versorgung Personen zu Einsatzleistungen verpflichten, die bewilligungspflichtige Tätigkeiten berufsmässig verrichten.
+
+Information der
+Bevölkerung
 
 § 24. Die Direktion sorgt für die regelmässige Information der
 Bevölkerung über den Umfang der Bewilligungspflicht und der kantonalen Aufsicht. Sie kann Dritte mit der Information beauftragen.
@@ -428,38 +451,32 @@ Berufspflichten.22
 2 Ohne Bewilligung zur selbstständigen Berufsausübung berechtigt
 sind die Professorinnen und Professoren der Universität Zürich mit
 einem Lehrauftrag für klinische Fächer im Rahmen ihrer Anstellung.
-3 Die allgemeinen Bestimmungen des 2. Teils (§§ 3–24) dieses Gesetzes gelten auch für die Medizinalberufe und den Psychotherapieberuf, sofern das Bundesrecht nichts Abweichendes regelt.
-4 Für die Tierärztinnen und Tierärzte gelten § 15 Abs. 1, 2, 3 lit. a
-und 4 sowie die §§ 20–22 nicht. Wo die allgemeinen Bestimmungen
-gelten, werden sie sinngemäss angewendet.
 
-Privatapotheken
-
-§ 25 a.14, 18 Zur Führung einer ärztlichen Privatapotheke ist eine
-Bewilligung der Direktion erforderlich. Die Bewilligung wird praxisberechtigten Ärztinnen und Ärzten sowie ambulanten gemeinnützigen Instituten erteilt. Die Inhaberinnen und Inhaber von ärztlichen
-Privatapotheken dürfen Arzneimittel nur an Patientinnen und Patienten abgeben, die bei ihnen in Behandlung stehen. Die Abgabe hat unter
-ärztlicher Aufsicht und Verantwortung zu erfolgen.
-
-Drogistinnen
-und Drogisten
-
-§ 26. Die Bewilligung zur selbstständigen Tätigkeit als Drogistin
-oder Drogist setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches oder eidgenössisch
-anerkanntes ausländisches Drogistendiplom verfügt.
-§§ 27–29.21
-
-Hebammen
-
-§ 30. 1 Die Bewilligung zur selbstständigen Tätigkeit als Hebamme setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin über
-eines der folgenden Diplome verfügt:
-a. Diplom in Geburtshilfe, das vom Schweizerischen Roten Kreuz im
-Auftrag der Schweizerischen Gesundheitsdirektorenkonferenz ausgestellt worden ist,
 10
 
 Gesundheitsgesetz (GesG)
 
 810.1
 
+3 Die allgemeinen Bestimmungen des 2. Teils (§§ 3–24) dieses Gesetzes gelten auch für die Medizinalberufe und den Psychotherapieberuf, sofern das Bundesrecht nichts Abweichendes regelt.
+4 Für die Tierärztinnen und Tierärzte gelten § 15 Abs. 1, 2, 3 lit. a
+und 4 sowie die §§ 20–22 nicht. Wo die allgemeinen Bestimmungen
+gelten, werden sie sinngemäss angewendet.
+
+§ 25 a.14, 18 Zur Führung einer ärztlichen Privatapotheke ist eine PrivatBewilligung der Direktion erforderlich. Die Bewilligung wird praxis- apotheken
+berechtigten Ärztinnen und Ärzten sowie ambulanten gemeinnützigen Instituten erteilt. Die Inhaberinnen und Inhaber von ärztlichen
+Privatapotheken dürfen Arzneimittel nur an Patientinnen und Patienten abgeben, die bei ihnen in Behandlung stehen. Die Abgabe hat unter
+ärztlicher Aufsicht und Verantwortung zu erfolgen.
+§ 26. Die Bewilligung zur selbstständigen Tätigkeit als Drogistin Drogistinnen
+oder Drogist setzt in fachlicher Hinsicht voraus, dass die Gesuchstelle- und Drogisten
+rin oder der Gesuchsteller über ein eidgenössisches oder eidgenössisch
+anerkanntes ausländisches Drogistendiplom verfügt.
+§§ 27–29.21
+§ 30. 1 Die Bewilligung zur selbstständigen Tätigkeit als Heb- Hebammen
+amme setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin über
+eines der folgenden Diplome verfügt:
+a. Diplom in Geburtshilfe, das vom Schweizerischen Roten Kreuz im
+Auftrag der Schweizerischen Gesundheitsdirektorenkonferenz ausgestellt worden ist,
 b. ausländisches Diplom in Geburtshilfe, das vom Schweizerischen
 Roten Kreuz im Auftrag dieser Konferenz anerkannt worden ist,
 c. eidgenössisches oder eidgenössisch anerkanntes ausländisches Diplom in Geburtshilfe.
@@ -471,29 +488,8 @@ Fachliche
 ein von der Direktion als gleichwertig anerkanntes ausserkantonales a.
 Anforderungen
 oder ausländisches Diplom verfügt.
-§ 32. 1 Die Bewilligung berechtigt die Inhaberin oder den Inha- b. Tätigkeitsber, selbstständig abnehmbaren Zahnersatz (Total- und Teilprothesen) bereich
-herzustellen und die dazu erforderlichen Zahnreinigungen, Abdrücke
-und Einpassungen vorzunehmen.
-2 Unzulässig sind zahnärztliche Tätigkeiten wie namentlich zahnchirurgische, zahnkonservierende oder orthodontische Behandlungen,
-das Beschleifen von Zähnen und Parodontitis-Behandlungen.
-§ 33. Die Direktion regelt die Zulassungsvoraussetzungen zur c. Kantonale
-kantonalen Zahnprothetikprüfung und erlässt ein Prüfungsreglement. Zahnprothetikprüfung
-Sie bestellt eine Prüfungskommission.
-§ 34. Die Voraussetzungen für die Bewilligung zur Ausübung der Weitere Berufe
-weiteren nach § 3 bewilligungspflichtigen Berufe im Gesundheits- im Gesundheitswesen
-wesen regelt der Regierungsrat durch Verordnung.
 
-3. Teil: Spitäler, Pflegeheime und andere Institutionen
-des Gesundheitswesens
-1. Abschnitt: Allgemeine Bestimmungen
-§ 35. 1 Eine Betriebsbewilligung der Direktion ist erforderlich, Betriebsbewilligung
-wenn
-a. Verrichtungen, die nach § 3 dieses Gesetzes bewilligungspflichtig a. Grundsatz
-sind, nicht im Namen und auf Rechnung der Inhaberin oder des
-Inhabers einer persönlichen Berufsbewilligung erbracht werden
-oder
-
-1. 4. 20 - 108
+1. 4. 21 - 112
 
 11
 
@@ -501,9 +497,40 @@ oder
 
 Gesundheitsgesetz (GesG)
 
-b.
+b. Tätigkeitsbereich
 
-Spitalbetten oder mehr als fünf Pflege- oder Altersheimbetten
+§ 32. 1 Die Bewilligung berechtigt die Inhaberin oder den Inhaber, selbstständig abnehmbaren Zahnersatz (Total- und Teilprothesen)
+herzustellen und die dazu erforderlichen Zahnreinigungen, Abdrücke
+und Einpassungen vorzunehmen.
+2 Unzulässig sind zahnärztliche Tätigkeiten wie namentlich zahnchirurgische, zahnkonservierende oder orthodontische Behandlungen,
+das Beschleifen von Zähnen und Parodontitis-Behandlungen.
+
+c. Kantonale
+Zahnprothetikprüfung
+
+§ 33. Die Direktion regelt die Zulassungsvoraussetzungen zur
+kantonalen Zahnprothetikprüfung und erlässt ein Prüfungsreglement.
+Sie bestellt eine Prüfungskommission.
+
+Weitere Berufe
+im Gesundheitswesen
+
+§ 34. Die Voraussetzungen für die Bewilligung zur Ausübung der
+weiteren nach § 3 bewilligungspflichtigen Berufe im Gesundheitswesen regelt der Regierungsrat durch Verordnung.
+
+3. Teil: Spitäler, Pflegeheime und andere Institutionen
+des Gesundheitswesens
+1. Abschnitt: Allgemeine Bestimmungen
+Betriebsbewilligung
+a. Grundsatz
+
+§ 35. 1 Eine Betriebsbewilligung der Direktion ist erforderlich,
+wenn
+a. Verrichtungen, die nach § 3 dieses Gesetzes bewilligungspflichtig
+sind, nicht im Namen und auf Rechnung der Inhaberin oder des
+Inhabers einer persönlichen Berufsbewilligung erbracht werden
+oder
+b. Spitalbetten oder mehr als fünf Pflege- oder Altersheimbetten
 stationär betrieben werden.
 2 Bewilligungen werden nur für folgende Institutionen erteilt:
 a. Spitäler,
@@ -516,13 +543,18 @@ e.22 ambulante ärztliche, zahnärztliche und chiropraktische Institutionen,
 f.
 Krankentransport- und Rettungsunternehmen,
 g. Detail- und Versandhandelsbetriebe für Arzneimittel,
+12
+
+Gesundheitsgesetz (GesG)
+
+810.1
+
 h. tierärztliche Gesundheitsdienste,
 i. Institutionen, die nach dem Bundesgesetz über die Krankenversicherung10 oder nach dem Bundesgesetz über Arzneimittel und Medizinprodukte8 bewilligungspflichtig sind.
 3 Der Regierungsrat kann Bestimmungen über die Höchstzahl von
 Mitarbeiterinnen und Mitarbeitern erlassen, die von ambulanten ärztlichen Institutionen beschäftigt werden dürfen.
-b. Voraussetzungen
-
 § 36. 1 Die Bewilligung wird erteilt, wenn die Institution:
+b. Voraussetzungen
 a. den angebotenen Leistungen entsprechend eingerichtet ist,
 b. über das für eine fachgerechte Versorgung der Patientinnen und
 Patienten notwendige Personal verfügt,
@@ -535,29 +567,28 @@ von Altersheimen, über eine Bewilligung gemäss § 3 verfügen, die
 das Leistungsangebot der Institution fachlich abdeckt.
 2 Im Übrigen gelten die Vorschriften über die Bewilligungserteilung und den Bewilligungsentzug der Berufe im Gesundheitswesen
 sinngemäss.
-
-Gesundheitspolizeiliche
-Aufsicht
-
-§ 37. 1 Die Altersheime, die Alters- und Pflegeheime, Pflegeheime
-sowie die Spitex-Institutionen unterstehen der gesundheitspolizeilichen Aufsicht des Bezirksrates und der gesundheitspolizeilichen Oberaufsicht der Direktion. Der Bezirksrat erstattet der Direktion jährlich
+§ 37. 1 Die Altersheime, die Alters- und Pflegeheime, Pflegeheime Gesundheitssowie die Spitex-Institutionen unterstehen der gesundheitspolizei- polizeiliche
+lichen Aufsicht des Bezirksrates und der gesundheitspolizeilichen Ober- Aufsicht
+aufsicht der Direktion. Der Bezirksrat erstattet der Direktion jährlich
 Bericht.
-12
-
-Gesundheitsgesetz (GesG)
-
-810.1
-
 2 Die übrigen bewilligungspflichtigen Institutionen unterstehen der
 gesundheitspolizeilichen Aufsicht der Direktion.
 3 Die gesundheitspolizeiliche Aufsicht über Säuglings- und Kinderheime, Erziehungsheime, Erholungsheime, Heime für Behinderte und
 weitere nach diesem Gesetz nicht bewilligungspflichtige Einrichtungen obliegt den Gemeinden unter der Oberaufsicht des Bezirksrats.
 Kantonale Institutionen unterstehen der Aufsicht der Direktion, die
 sie betreiben.
-
 § 38. 1 Die Institutionen des Gesundheitswesens leisten in drin- Beistands- und
 genden Fällen Beistand. Bei Katastrophen oder anderen aussergewöhn- Aufnahmelichen Ereignissen können sie zur Einsatzleistung nach § 23 verpflich- pflicht
 tet werden.
+
+1. 4. 21 - 112
+
+13
+
+810.1
+
+Gesundheitsgesetz (GesG)
+
 2 Spitäler oder Geburtshäuser mit kantonalem Leistungsauftrag
 nehmen Personen auf, die einer stationären Behandlung bedürfen. Die
 Direktion kann ihnen nach Voranzeige Patientinnen und Patienten
@@ -568,21 +599,19 @@ die Beistandspflicht der Institutionen solange und im Umfang, als es
 nach den Umständen zumutbar ist. Der Regierungsrat kann in einer Verordnung den kantonalen Spitälern die Vornahme von solchen Nichtpflichtleistungen untersagen, deren Kosten die durchschnittlichen Untersuchungs-, Diagnose-, Therapie- und Pflegekosten in einem für das
 Gemeinwesen untragbaren Ausmass übersteigen. Die Spitäler der
 hochspezialisierten Versorgung und die Universität werden angehört.
-§ 39. In den Institutionen des Gesundheitswesens werden Patien- Patiententendokumentationen gemäss § 13 geführt. Für Institutionen im Gel- dokumentation
-tungsbereich des Patientinnen- und Patientengesetzes5 gelten die entsprechenden Vorschriften jenes Gesetzes.
-§ 40. Von den allgemeinen Bestimmungen über die Berufe im Weitere
-Gesundheitswesen werden die §§ 12, 15 und 16 sinngemäss angewendet. Verpflichtungen
+
+Patientendokumentation
+
+§ 39. In den Institutionen des Gesundheitswesens werden Patientendokumentationen gemäss § 13 geführt. Für Institutionen im Geltungsbereich des Patientinnen- und Patientengesetzes5 gelten die entsprechenden Vorschriften jenes Gesetzes.
+
+Weitere
+Verpflichtungen
+
+§ 40. Von den allgemeinen Bestimmungen über die Berufe im
+Gesundheitswesen werden die §§ 12, 15 und 16 sinngemäss angewendet.
 
 2. Abschnitt: Spitalplanung13
 §§ 41–43.16
-
-1. 4. 20 - 108
-
-13
-
-810.1
-
-Gesundheitsgesetz (GesG)
 
 3. Abschnitt: Krankentransport- und Rettungswesen
 Krankentransport- und
@@ -596,31 +625,6 @@ sowie Einsatzrichtlinien erlassen oder entsprechende Verbandsrichtlinien verbind
 Alarmierung der Rettungsdienste durch eine oder mehrere vernetzte
 Alarmzentralen sicher. Sie beschafft und unterhält die für Grossereignisse notwendige Ausrüstung. Sie kann entsprechende Einrichtungen
 selbst betreiben oder Dritten Leistungsaufträge erteilen.
-4 Die zuständigen Alarmzentralen vermitteln die Krankentransportdienste und alarmieren die Rettungsdienste. Sie sind gegenüber
-den Rettungsdiensten weisungsberechtigt.
-
-4. Teil: Heilmittel, Lebensmittel und Chemikalien
-Vollzug der
-Bundesgesetzgebung
-
-§ 45. Der Regierungsrat erlässt die Vorschriften zum Vollzug der
-Bundesgesetzgebung über die Arzneimittel und Medizinprodukte, die
-Lebensmittel und Gebrauchsgegenstände sowie über Chemikalien.
-
-5. Teil: Gesundheitsförderung, Prävention und Bekämpfung
-übertragbarer Krankheiten26
-1. Abschnitt: Gesundheitsförderung und Prävention25
-Grundsatz
-
-§ 46. 1 Der Kanton und die Gemeinden unterstützen Massnahmen zur Verbesserung der Gesundheit der Bevölkerung (Gesundheitsförderung) und zur Verhütung, Früherkennung und Früherfassung von
-Krankheiten (Prävention).
-2 Sie können eigene Massnahmen treffen oder Massnahmen Dritter bis zu 100 Prozent subventionieren.
-
-Berichterstattung
-
-§ 47. 1 Die Direktion überwacht den Gesundheitszustand der
-Bevölkerung, soweit damit nicht die Bundesbehörden betraut sind,
-und informiert die Öffentlichkeit regelmässig darüber.
 
 14
 
@@ -628,10 +632,26 @@ Gesundheitsgesetz (GesG)
 
 810.1
 
+4 Die zuständigen Alarmzentralen vermitteln die Krankentransportdienste und alarmieren die Rettungsdienste. Sie sind gegenüber
+den Rettungsdiensten weisungsberechtigt.
+
+4. Teil: Heilmittel, Lebensmittel und Chemikalien
+§ 45. Der Regierungsrat erlässt die Vorschriften zum Vollzug der Vollzug der
+Bundesgesetzgebung über die Arzneimittel und Medizinprodukte, die Bundesgesetzgebung
+Lebensmittel und Gebrauchsgegenstände sowie über Chemikalien.
+
+5. Teil: Gesundheitsförderung, Prävention und Bekämpfung
+übertragbarer Krankheiten26
+1. Abschnitt: Gesundheitsförderung und Prävention25
+§ 46. 1 Der Kanton und die Gemeinden unterstützen Massnah- Grundsatz
+men zur Verbesserung der Gesundheit der Bevölkerung (Gesundheitsförderung) und zur Verhütung, Früherkennung und Früherfassung von
+Krankheiten (Prävention).
+2 Sie können eigene Massnahmen treffen oder Massnahmen Dritter bis zu 100 Prozent subventionieren.
+§ 47. 1 Die Direktion überwacht den Gesundheitszustand der BerichtBevölkerung, soweit damit nicht die Bundesbehörden betraut sind, erstattung
+und informiert die Öffentlichkeit regelmässig darüber.
 2 Sie kann bei Personen und Institutionen, die ihrer Aufsicht unterstehen, sowie in öffentlichen und privaten Schulen die erforderlichen
 Daten erheben.
 3 Sie kann Dritte mit der Erfüllung dieser Aufgaben beauftragen.
-
 § 48. 1 Der Kanton und die Gemeinden bekämpfen den Sucht- Bekämpfung
 des Suchtmittelmittelmissbrauch.
 missbrauchs
@@ -640,6 +660,15 @@ Gefährdungspotenzial ist verboten auf öffentlichem Grund sowie in
 öffentlichen Gebäuden. Vom Verbot ausgenommen sind:
 a. Anschriften und Schilder von Betrieben,
 b. Werbung direkt in und an den Verkaufsstellen,
+
+1. 4. 21 - 112
+
+15
+
+810.1
+
+Gesundheitsgesetz (GesG)
+
 c. Hinweise auf Anlässe zur Verkaufsförderung für Bier, Wein sowie
 andere Getränke, die weniger als 15 Prozent vergorenen Alkohol
 enthalten,
@@ -659,18 +688,11 @@ noch nicht erreicht haben, mit dem Abschluss von Scheingeschäften
 betrauen.17
 8 Der Kanton sorgt zusammen mit den Gemeinden für ein Netz von
 Suchtpräventionsstellen. Er unterstützt Therapieangebote sowie Massnahmen Dritter zur Prävention, Therapie und Schadensminderung.
-§ 49. 1 Kanton und Gemeinden sorgen dafür, dass die Schülerin- Anleitung in
-nen und Schüler der Volks-, Mittel- und Berufsschulen dazu angeleitet Schulen
+Anleitung in
+Schulen
+
+§ 49. 1 Kanton und Gemeinden sorgen dafür, dass die Schülerinnen und Schüler der Volks-, Mittel- und Berufsschulen dazu angeleitet
 werden, ihre Gesundheit zu fördern und Erkrankungen zu verhüten.
-
-1. 4. 20 - 108
-
-15
-
-810.1
-
-Gesundheitsgesetz (GesG)
-
 2 Der Kanton sorgt für die entsprechende Aus- und Weiterbildung
 der Lehrkräfte und stellt entsprechende Lehrmittel bereit.
 
@@ -692,39 +714,30 @@ die nach Art. 21 Abs. 2 EpG kostenlos angeboten werden.
 dieser unterstützt die Schulen bei der Erfüllung der Aufgaben nach
 Abs. 1 und 2 sowie § 54 b. Die freie Arztwahl ist gewährleistet.
 
-b. Zahnmedizinische
-Gesundheit
+16
 
-§ 51. 1 Die Gemeinden sorgen für die regelmässige zahnärztliche
-Untersuchung und Behandlung der in der Gemeinde wohnhaften schulpflichtigen Kinder. Sie können die Massnahmen auf die vor- und nachschulpflichtigen Kinder ausdehnen.26
+Gesundheitsgesetz (GesG)
+
+810.1
+
+§ 51. 1 Die Gemeinden sorgen für die regelmässige zahnärztliche b. ZahnUntersuchung und Behandlung der in der Gemeinde wohnhaften schul- medizinische
+pflichtigen Kinder. Sie können die Massnahmen auf die vor- und nach- Gesundheit
+schulpflichtigen Kinder ausdehnen.26
 2 Die Untersuchung ist obligatorisch. Die Gemeinden tragen die
 Kosten der Untersuchung.
 3 An die Behandlungskosten leisten die Gemeinden einen Beitrag,
 der nach der Leistungsfähigkeit der Inhaberinnen und Inhaber der
 elterlichen Sorge abgestuft ist.
-
-Erwachsenenzahnpflege
-
-§ 52. Die Direktion und die Gemeinden können gemeinnützige
-Institutionen bis zu 100 Prozent subventionieren, welche schwer behandelbare Patientinnen und Patienten zahnmedizinisch versorgen.
-
-Ergänzende
-Schutzmassnahmen
-
-§ 53. 1 Die Gemeinden sorgen allgemein für die Beseitigung von
-lokal auftretenden Gefahren für die Gesundheit und für die lokale
+§ 52. Die Direktion und die Gemeinden können gemeinnützige ErwachsenenInstitutionen bis zu 100 Prozent subventionieren, welche schwer be- zahnpflege
+handelbare Patientinnen und Patienten zahnmedizinisch versorgen.
+§ 53. 1 Die Gemeinden sorgen allgemein für die Beseitigung von Ergänzende
+lokal auftretenden Gefahren für die Gesundheit und für die lokale Schutzmassnahmen
 Verhütung von Gesundheitsschädigungen.
 2 Sie sind unter Vorbehalt besonderer Bestimmungen der Spezialgesetzgebungen befugt, gegen Gefährdungen durch Rauch, Russ,
 Dünste, Lärm, Erschütterungen sowie gegen Gewässerverunreinigungen und dergleichen einzuschreiten.
 3 Sie können hierüber Verordnungen erlassen. Erweist sich zur
 Bekämpfung bestimmter überregionaler Gefahren eine einheitliche
 Regelung für notwendig, kann der Regierungsrat sie treffen.
-
-16
-
-Gesundheitsgesetz (GesG)
-
-810.1
 
 2. Abschnitt: Bekämpfung übertragbarer Krankheiten25
 § 54.26 1 Die Direktion vollzieht das Epidemiengesetz, soweit keine Allgemeines
@@ -738,8 +751,19 @@ fungen grösserer Bevölkerungsgruppen durchgeführt werden können. Kanton
 Gemeinden
 Die Direktion kann die Vorbereitungsmassnahmen näher bestimmen.
 2 Die Gemeinden wirken bei der Verhütung und Bekämpfung übertragbarer Krankheiten mit.
-§ 54 b.25 1 Schulen, an denen die Schulpflicht erfüllt werden kann, Massnahmen
-und Institutionen, die Personen mit einem erhöhten Ansteckungs- oder in Institutionen
+1. 4. 21 - 112
+
+17
+
+810.1
+
+Gesundheitsgesetz (GesG)
+
+Massnahmen
+in Institutionen
+
+§ 54 b.25 1 Schulen, an denen die Schulpflicht erfüllt werden kann,
+und Institutionen, die Personen mit einem erhöhten Ansteckungs- oder
 Übertragungsrisiko ausbilden, betreuen oder beschäftigen, erfüllen folgende Pflichten:
 a. Sie treffen Massnahmen zur Verhütung übertragbarer Krankheiten.
 Der Regierungsrat legt diese Massnahmen fest. Die Direktion kann
@@ -751,19 +775,13 @@ EpG meldepflichtigen übertragbaren Krankheiten auf Anfrage
 Daten nach Art. 59 Abs. 2 EpG mit.
 2 Zum Zweck gemäss Abs. 1 lit. c können die kantonalen Vollzugsbehörden den verantwortlichen Personen der Institutionen mitteilen,
 dass eine auszubildende, betreute oder beschäftigte Person Krankheitserreger übertragen kann oder ansteckungsgefährdet ist.
-§ 54 c.25 1 Die Direktion kann die Universität Zürich und das Uni- Laborversitätsspital Zürich, ausnahmsweise auch andere Institutionen, ver- untersuchungen
-pflichten, Laboruntersuchungen zur Feststellung von übertragbaren
+
+Laboruntersuchungen
+
+§ 54 c.25 1 Die Direktion kann die Universität Zürich und das Universitätsspital Zürich, ausnahmsweise auch andere Institutionen, verpflichten, Laboruntersuchungen zur Feststellung von übertragbaren
 Krankheiten durchzuführen. Der Regierungsrat regelt die Einzelheiten.
 2 Der Kanton trägt die Kosten für angeordnete Untersuchungen,
 soweit sie nicht anderweitig gedeckt sind.
-
-1. 4. 20 - 108
-
-17
-
-810.1
-
-Gesundheitsgesetz (GesG)
 
 Mitwirkungspflichten von
 Gesundheitsfachpersonen
@@ -785,11 +803,14 @@ einer Tätigkeit
 § 54 e.25 Missachtet eine Person eine ihr auferlegte Einschränkung
 einer Tätigkeit oder der Berufsausübung nach Art. 38 EpG, kann die
 Direktion ihren Arbeitgeber oder Personen, die für ihre Tätigkeit verantwortlich sind, über die auferlegte Einschränkung informieren.
+18
+
+Gesundheitsgesetz (GesG)
+
+810.1
 
 6. Teil: Bestattungswesen
-Bestattungsort
-
-§ 55. 1 Die Bestattung erfolgt auf dem Friedhof der Gemeinde,
+§ 55. 1 Die Bestattung erfolgt auf dem Friedhof der Gemeinde, Bestattungsort
 wo die oder der Verstorbene den letzten Wohnsitz hatte.
 2 Wenn die oder der Verstorbene nicht im Kanton Zürich wohnte
 und die Leiche nicht an den ausserkantonalen Wohnort überführt
@@ -800,19 +821,10 @@ kann die Bestattung auch in einer anderen Gemeinde erfolgen, sofern
 diese zustimmt.
 4 Bei Kremationen ist die Leichenasche in einer Urne zu sammeln.
 Die Angehörigen der verstorbenen Person verfügen darüber im Rahmen der Schicklichkeit.
-
-Kostenregelung
-
-§ 56. 1 Die Bestattung erfolgt in der Wohngemeinde unentgeltlich.
+§ 56. 1 Die Bestattung erfolgt in der Wohngemeinde unentgeltlich. Kostenregelung
 2 Für Bestattungen ausserhalb der Wohngemeinde kann den Personen, die um die auswärtige Bestattung ersucht haben, oder den Erben
 Rechnung gestellt werden.
 3 An Bestattungen ausserhalb der Wohngemeinde leistet die Wohngemeinde eine vom Regierungsrat festzusetzende Vergütung.
-18
-
-Gesundheitsgesetz (GesG)
-
-810.1
-
 § 57. Die Gemeinden stellen auf den Friedhöfen genügend Grab- Grabanspruch
 plätze für Erd- und Urnenbestattungen zur Verfügung.
 
@@ -826,7 +838,18 @@ a. Aufgaben, welche die Gesundheitsgesetzgebung den Gemeinden
 oder den Bezirksbehörden überträgt,
 b. besondere Vorschriften über die Berufsbildung im Bereich des
 Gesundheitswesens und die Gesundheitspflege an den Schulen.
-2 Die Direktion ist befugt:
+
+1. 4. 21 - 112
+
+19
+
+810.1
+
+Gesundheitsgesetz (GesG)
+
+2
+
+Die Direktion ist befugt:
 a. bei Personen und Institutionen, die eine Heiltätigkeit auskünden
 oder ausüben, jederzeit unangemeldet Kontrollen und Inspektionen durchzuführen,
 b. verwaltungsrechtliche Sanktionen zu ergreifen, insbesondere Praxen
@@ -834,9 +857,11 @@ und Institutionen zu schliessen, Gegenstände zu beschlagnahmen
 oder illegale Bekanntmachungen zu beseitigen.
 3 Die Befugnisse nach Abs. 2 lit. a stehen in ihrem Aufsichtsbereich
 auch den Gemeinden und den Bezirksbehörden zu.
-§ 60.26 1 Die Direktion ernennt Bezirksärztinnen und Bezirksärzte Bezirksärztinnen
-und deren Stellvertretungen. Sie ist für ihre Fortbildung zuständig.
+Bezirksärztinnen
 und -ärzte
+
+§ 60.26 1 Die Direktion ernennt Bezirksärztinnen und Bezirksärzte
+und deren Stellvertretungen. Sie ist für ihre Fortbildung zuständig.
 2 Bezirksärztinnen und Bezirksärzte
 a. führen Aufgaben nach dem Epidemiengesetz durch,
 b. beraten die Gemeindebehörden,
@@ -846,15 +871,6 @@ Bezirksärzte hoheitlich.
 4 Die Direktion kann Gemeinden, die eigene amtsärztliche Dienste
 unterhalten, einzelnen Spitälern oder dem Institut für Rechtsmedizin der
 Universität Zürich Aufgaben nach Abs. 2 übertragen.
-
-1. 4. 20 - 108
-
-19
-
-810.1
-
-Gesundheitsgesetz (GesG)
-
 5 Sie kann Bezirkszahnärztinnen und Bezirkszahnärzte und Bezirkstierärztinnen und Bezirkstierärzte sowie deren Stellvertretungen ernennen. Abs. 2 lit. b und c, Abs. 3 und 4 gelten sinngemäss.
 
 Entzug der
@@ -870,48 +886,38 @@ Busse
 
 a.
 
-b.
-
-c.
-
-d.
-
-e.
-
-f.
-g.
-h.
-
 20
 
 § 61. 1 Mit Busse bis Fr. 50 000 wird bestraft, wer vorsätzlich
 nach diesem Gesetz bewilligungspflichtige Tätigkeiten ausübt oder
 für solche wirbt, ohne im Besitz einer Berufsausübungsbewilligung
 zu sein,
-als Inhaberin oder Inhaber einer nach diesem Gesetz ausgestellten
-Bewilligung ihre oder seine Befugnisse überschreitet, gegen ihre
-oder seine beruflichen Pflichten verstösst oder die Berufstätigkeit
-unsachlich oder in einer Weise bekannt macht, die zu Täuschungen
-Anlass gibt,
-eine nach diesem Gesetz bewilligungsfreie Heiltätigkeit ausübt und
-dies unsachlich oder in einer Weise bekannt macht, die zu Täuschungen Anlass gibt,
-eine befristete selbstständige Tätigkeit im Sinne von Art. 5 des
-bilateralen Abkommens vom 21. Juni 1999 über die Freizügigkeit12
-ohne vorgängige Anzeige bei der Direktion oder vor der Mitteilung durch die Direktion gemäss § 9 Abs. 3 aufnimmt,
-als Inhaberin oder Inhaber einer ausserkantonalen Berufsausübungsbewilligung ohne vorgängige Anzeige bei der Direktion
-oder vor der Mitteilung durch die Direktion gemäss § 9 Abs. 3 die
-selbstständige Tätigkeit aufnimmt,
-ohne Bewilligung unselbstständig Tätige oder Vertreterinnen und
-Vertreter bewilligungspflichtige Tätigkeiten ausüben lässt,
-unselbstständig Tätigen Verrichtungen überträgt, die deren berufliche Qualifikationen übersteigen,
-eine Institution gemäss § 35 betreibt, ohne über eine Betriebsbewilligung zu verfügen. Ist die Betreiberin eine juristische Person, machen sich diejenigen natürlichen Personen strafbar, in deren Verantwortung die Pflicht zum Einholen der Bewilligung fällt,
 
 Gesundheitsgesetz (GesG)
 
 810.1
 
-i.
+b.
 
+als Inhaberin oder Inhaber einer nach diesem Gesetz ausgestellten
+Bewilligung ihre oder seine Befugnisse überschreitet, gegen ihre
+oder seine beruflichen Pflichten verstösst oder die Berufstätigkeit
+unsachlich oder in einer Weise bekannt macht, die zu Täuschungen
+Anlass gibt,
+c. eine nach diesem Gesetz bewilligungsfreie Heiltätigkeit ausübt und
+dies unsachlich oder in einer Weise bekannt macht, die zu Täuschungen Anlass gibt,
+d. eine befristete selbstständige Tätigkeit im Sinne von Art. 5 des
+bilateralen Abkommens vom 21. Juni 1999 über die Freizügigkeit12
+ohne vorgängige Anzeige bei der Direktion oder vor der Mitteilung durch die Direktion gemäss § 9 Abs. 3 aufnimmt,
+e. als Inhaberin oder Inhaber einer ausserkantonalen Berufsausübungsbewilligung ohne vorgängige Anzeige bei der Direktion
+oder vor der Mitteilung durch die Direktion gemäss § 9 Abs. 3 die
+selbstständige Tätigkeit aufnimmt,
+f.
+ohne Bewilligung unselbstständig Tätige oder Vertreterinnen und
+Vertreter bewilligungspflichtige Tätigkeiten ausüben lässt,
+g. unselbstständig Tätigen Verrichtungen überträgt, die deren berufliche Qualifikationen übersteigen,
+h. eine Institution gemäss § 35 betreibt, ohne über eine Betriebsbewilligung zu verfügen. Ist die Betreiberin eine juristische Person, machen sich diejenigen natürlichen Personen strafbar, in deren Verantwortung die Pflicht zum Einholen der Bewilligung fällt,
+i.
 für Alkohol, Tabak und andere Suchtmittel mit vergleichbarem Gefährdungspotenzial auf öffentlichem Grund sowie in öffentlichen
 Gebäuden gemäss § 48 Abs. 2 verbotene Werbung betreibt,
 j.
@@ -926,9 +932,19 @@ l.
 Alkohol an Personen unter 16 Jahren beziehungsweise gebrannte
 Wasser an Personen unter 18 Jahren kostenlos abgibt, ohne dass
 ihm die elterliche Sorge zusteht.
-m.25 eine gestützt auf § 54 Abs. 2 obligatorisch erklärte Impfung verweigert,
+25
+m. eine gestützt auf § 54 Abs. 2 obligatorisch erklärte Impfung verweigert,
 n.25 Melde- oder Mitwirkungspflichten nach § 54 b Abs. 1 oder § 54 d
 verletzt.
+
+1. 4. 21 - 112
+
+21
+
+810.1
+
+Gesundheitsgesetz (GesG)
+
 2 Wer gewerbsmässig oder gewinnsüchtig handelt, wird mit Busse
 bis Fr. 500 000 bestraft.
 3 Wer fahrlässig handelt, wird mit Busse bis Fr. 5000 bestraft.
@@ -938,19 +954,16 @@ werden.
 6 Der Regierungsrat ist berechtigt, Verstösse gegen das Ausführungsrecht zum Gesundheitsgesetz unter Strafe zu stellen. Als Sanktion kann Busse bis Fr. 10 000 vorgesehen werden.
 
 3. Abschnitt: Übergangsbestimmungen
-§ 62. Bewilligungen, die gestützt auf bisheriges Recht erteilt wur- Altrechtliche
-den, bleiben in Kraft. Sie sind innert fünf Jahren nach Inkrafttreten Bewilligungen
+Altrechtliche
+Bewilligungen
+
+§ 62. Bewilligungen, die gestützt auf bisheriges Recht erteilt wurden, bleiben in Kraft. Sie sind innert fünf Jahren nach Inkrafttreten
 dieses Gesetzes an die gestützt auf § 4 Abs. 3 festzulegenden Befristungen anzupassen. Die Rechte und Pflichten der Bewilligungsinhaberinnen und -inhaber richten sich nach diesem Gesetz.
-§ 63. Tabakautomaten, die der Regelung von § 48 Abs. 5 wider- Tabaksprechen, sind spätestens ein Jahr nach Inkrafttreten dieses Gesetzes automaten
+
+Tabakautomaten
+
+§ 63. Tabakautomaten, die der Regelung von § 48 Abs. 5 widersprechen, sind spätestens ein Jahr nach Inkrafttreten dieses Gesetzes
 ausser Betrieb zu setzen.
-
-1. 4. 20 - 108
-
-21
-
-810.1
-
-Gesundheitsgesetz (GesG)
 
 4. Abschnitt: Aufhebung bisherigen Rechts und Übergangsrecht
 Aufhebung
@@ -973,11 +986,14 @@ Allgemeinen
 § 66. Bis zum Inkrafttreten des Bundesgesetzes über die universitären Medizinalberufe (MedBG)7 gelten an Stelle von § 25 dieses
 Gesetzes die nachstehenden Zulassungsregeln.
 
-b. Ärztinnen
-und Ärzte
+22
 
-§ 67. 1 Die Bewilligung zur selbstständigen ärztlichen Tätigkeit
-setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder der
+Gesundheitsgesetz (GesG)
+
+810.1
+
+§ 67. 1 Die Bewilligung zur selbstständigen ärztlichen Tätigkeit b. Ärztinnen
+setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder der und Ärzte
 Gesuchsteller:
 1. über ein eidgenössisches oder eidgenössisch anerkanntes ausländisches Arztdiplom verfügt und
 2. einen eidgenössischen oder eidgenössisch anerkannten ausländischen Weiterbildungstitel erworben hat.
@@ -987,18 +1003,8 @@ berechtigt:
 Lehrauftrag für klinische Fächer im Rahmen ihrer Anstellung,
 2. im Grenzgebiet zu anderen Kantonen und zum Ausland praxisberechtigte Ärztinnen und Ärzte mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Diplom für die gelegentliche
 Berufstätigkeit, die sie von ihrem Praxisstandort aus im Grenzgebiet des Kantons Zürich ausüben.
-
-c. Zahnärztinnen und Zahnärzte
-
-§ 68. 1 Die Bewilligung zur selbstständigen zahnärztlichen Tätigkeit setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder
-der Gesuchsteller über ein eidgenössisches oder eidgenössisch anerkanntes ausländisches Zahnarztdiplom verfügt.
-
-22
-
-Gesundheitsgesetz (GesG)
-
-810.1
-
+§ 68. 1 Die Bewilligung zur selbstständigen zahnärztlichen Tätig- c. Zahnärztinkeit setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder nen und Zahnder Gesuchsteller über ein eidgenössisches oder eidgenössisch aner- ärzte
+kanntes ausländisches Zahnarztdiplom verfügt.
 2 Zur selbstständigen zahnärztlichen Tätigkeit sind ohne Bewilligung berechtigt:
 1. Professorinnen und Professoren der Universität Zürich mit einem
 Lehrauftrag für klinische Zahnmedizin im Rahmen ihrer Anstellung,
@@ -1006,28 +1012,14 @@ Lehrauftrag für klinische Zahnmedizin im Rahmen ihrer Anstellung,
 oder eidgenössisch anerkanntem ausländischem Diplom für die
 gelegentliche Berufstätigkeit, die sie von ihrem Praxisstandort aus
 im Grenzgebiet des Kantons Zürich ausüben.
-
 § 69. 1 Die Bewilligung zur selbstständigen tierärztlichen Tätig- d. Tierärztinnen
 keit setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder und Tierärzte
 der Gesuchsteller über ein eidgenössisches oder eidgenössisch anerkanntes ausländisches Tierarztdiplom verfügt.
 2 Zur selbstständigen tierärztlichen Tätigkeit sind ohne Bewilligung berechtigt:
 1. Professorinnen und Professoren der Universität Zürich mit einem
 Lehrauftrag für klinische Fächer im Rahmen ihrer Anstellung,
-2. im Grenzgebiet zu anderen Kantonen und zum Ausland praxisberechtigte Tierärztinnen und Tierärzte mit eidgenössischem oder
-eidgenössisch anerkanntem ausländischem Diplom für die gelegentliche Berufstätigkeit, die sie von ihrem Praxisstandort aus im Grenzgebiet des Kantons Zürich ausüben.
-3 Für die Tierärztinnen und Tierärzte gelten § 15 Abs. 1, 2, 3 lit. a
-und 4 sowie die §§ 20–22 nicht. Wo die allgemeinen Bestimmungen
-dieses Gesetzes gelten, werden sie auf Tierärztinnen und Tierärzte
-sinngemäss angewendet.
-§ 70. Die Bewilligung zur selbstständigen Tätigkeit als Apothe- e. Apothekerinkerin oder Apotheker setzt in fachlicher Hinsicht voraus, dass die nen und
-Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches oder Apotheker
-eidgenössisch anerkanntes ausländisches Apothekerdiplom verfügt.
-§ 71. Die Bewilligung zur selbstständigen chiropraktorischen Tätig- f. Chiroprakkeit setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder torinnen und
-Chiropraktoren
-der Gesuchsteller:
-1. über ein von der Schweizerischen Gesundheitsdirektorenkonferenz ausgestelltes oder ein von ihr anerkanntes ausländisches Diplom verfügt und
 
-1. 4. 20 - 108
+1. 4. 21 - 112
 
 23
 
@@ -1035,6 +1027,25 @@ der Gesuchsteller:
 
 Gesundheitsgesetz (GesG)
 
+2. im Grenzgebiet zu anderen Kantonen und zum Ausland praxisberechtigte Tierärztinnen und Tierärzte mit eidgenössischem oder
+eidgenössisch anerkanntem ausländischem Diplom für die gelegentliche Berufstätigkeit, die sie von ihrem Praxisstandort aus im Grenzgebiet des Kantons Zürich ausüben.
+3 Für die Tierärztinnen und Tierärzte gelten § 15 Abs. 1, 2, 3 lit. a
+und 4 sowie die §§ 20–22 nicht. Wo die allgemeinen Bestimmungen
+dieses Gesetzes gelten, werden sie auf Tierärztinnen und Tierärzte
+sinngemäss angewendet.
+e. Apothekerinnen und
+Apotheker
+
+§ 70. Die Bewilligung zur selbstständigen Tätigkeit als Apothekerin oder Apotheker setzt in fachlicher Hinsicht voraus, dass die
+Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches oder
+eidgenössisch anerkanntes ausländisches Apothekerdiplom verfügt.
+
+f. Chiropraktorinnen und
+Chiropraktoren
+
+§ 71. Die Bewilligung zur selbstständigen chiropraktorischen Tätigkeit setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder
+der Gesuchsteller:
+1. über ein von der Schweizerischen Gesundheitsdirektorenkonferenz ausgestelltes oder ein von ihr anerkanntes ausländisches Diplom verfügt und
 2. die Weiterbildung nachweist, die gemäss Bundesgesetz über die
 Krankenversicherung10 erforderlich ist, um Leistungen zulasten der
 obligatorischen Krankenpflegeversicherung erbringen zu können.
@@ -1053,7 +1064,17 @@ ABl 2005, 121.
 10 SR 832.10.
 11 SR 935.81.
 12 SR 0.142.112.681.
-13 Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010,
+2
+
+24
+
+Gesundheitsgesetz (GesG)
+
+810.1
+
+13
+
+Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010,
 918). In Kraft seit 1. Januar 2011.
 14 Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011
 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
@@ -1074,24 +1095,18 @@ seit 1. Mai 2014.
 Kraft seit 1. Mai 2014.
 22 Fassung gemäss G vom 24. November 2014 (OS 70, 259; ABl 2014-03-14). In
 Kraft seit 1. September 2015.
-23 Eingefügt durch G vom 19. Dezember 2017 (OS 73, 1; ABl 2017-07-21). In Kraft
-seit 1. Januar 2018.
-2
-
-24
-
-Gesundheitsgesetz (GesG)
-
-810.1
-
-24
-
-Fassung gemäss G vom 19. Dezember 2017 (OS 73, 1; ABl 2017-07-21). In Kraft
-seit 1. Januar 2018.
-25 Eingefügt durch G vom 29. Oktober 2018 (OS 75, 187; ABl 2017-02-03). In Kraft
-seit 1. März 2020.
-26 Fassung gemäss G vom 29. Oktober 2018 (OS 75, 187; ABl 2017-02-03). In Kraft
-seit 1. März 2020.
-1. 4. 20 - 108
+23 Eingefügt durch G vom 19. Dezember 2017 (OS 73, 1; ABl 2017-07-21). In
+Kraft seit 1. Januar 2018.
+24 Fassung gemäss G vom 19. Dezember 2017 (OS 73, 1; ABl 2017-07-21). In
+Kraft seit 1. Januar 2018.
+25 Eingefügt durch G vom 29. Oktober 2018 (OS 75, 187; ABl 2017-02-03). In
+Kraft seit 1. März 2020.
+26 Fassung gemäss G vom 29. Oktober 2018 (OS 75, 187; ABl 2017-02-03). In
+Kraft seit 1. März 2020.
+27 Eingefügt durch G vom 21. September 2020 (OS 76, 47; ABl 2018-12-21). In
+Kraft seit 1. März 2021.
+28 Fassung gemäss G vom 21. September 2020 (OS 76, 47; ABl 2018-12-21). In
+Kraft seit 1. März 2021.
+1. 4. 21 - 112
 
 25
