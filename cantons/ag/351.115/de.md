@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "351.115"
 title: "Heilmittel- und Betäubungsmittelverordnung"
 lang: "de"
-version: "2020-10-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/351.115/versions/2895/show_as_json"
+version: "2021-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/351.115/versions/3646/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1429"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Heilmittel- und Betäubungsmittelverordnung
 
 (HBV)
 
-Vom 11.11.2009 (Stand 01.10.2020)
+Vom 11.11.2009 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -198,7 +198,7 @@ beschliesst:
 
 <sup>1</sup> Die Abgabe von Heilmitteln an Gewerbeausstellung durch Apotheken und Drogerien bedarf eine vorgängige Bewilligung des Departements.
 
-<sup>2</sup> Die Bewilligung wird erteilt, wenn infrastrukturell und personell eine ordnungsgemäss Abgabe der Heilmittel sichergestellt ist.
+<sup>2</sup> Die Bewilligung wird erteilt, wenn infrastrukturell und personell eine ordnungsgemässe Abgabe der Heilmittel sichergestellt ist. \*
 
 ###### § 22 Selbstbedienung
 
@@ -212,7 +212,8 @@ beschliesst:
 
 - a) Impfung gegen Grippe,
 - b) Impfung gegen Frühsommer-Meningoenzephalitis (FSME),
-- c) Tetanus-Prophylaxe bei Verletzungen (Kombinationsimpfstoff).
+- c) \* Tetanus-Prophylaxe bei Verletzungen (Kombinationsimpfstoff),
+- d) \* Impfung gegen Covid-19.
 
 <sup>2</sup> Apothekerinnen und Apotheker dürfen keine Impfungen vornehmen bei
 
@@ -341,6 +342,9 @@ Dr. Grünenfelder
 | 08.11.2017 | 01.01.2018 | Ingress | geändert | 2017/9-25 |
 | 08.11.2017 | 01.01.2018 | § 23 Abs. 2 | eingefügt | 2017/9-25 |
 | 16.09.2020 | 01.10.2020 | § 22a | eingefügt | 2020/14-06 |
+| 20.01.2021 | 01.03.2021 | § 21 Abs. 2 | geändert | AGS 2021/02-06 |
+| 20.01.2021 | 01.03.2021 | § 22a Abs. 1, lit. c) | geändert | AGS 2021/02-06 |
+| 20.01.2021 | 01.03.2021 | § 22a Abs. 1, lit. d) | eingefügt | AGS 2021/02-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -348,7 +352,10 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 454 |
 | Ingress | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
+| § 21 Abs. 2 | 20.01.2021 | 01.03.2021 | geändert | AGS 2021/02-06 |
 | § 22a | 16.09.2020 | 01.10.2020 | eingefügt | 2020/14-06 |
+| § 22a Abs. 1, lit. c) | 20.01.2021 | 01.03.2021 | geändert | AGS 2021/02-06 |
+| § 22a Abs. 1, lit. d) | 20.01.2021 | 01.03.2021 | eingefügt | AGS 2021/02-06 |
 | § 23 Abs. 2 | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 24 Abs. 3 | 25.05.2010 | 25.05.2010 | aufgehoben | 2010 S. 201 |
 
