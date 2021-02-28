@@ -3,297 +3,184 @@ jurisdiction: "BE"
 number: "326.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/132626/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/253498/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23623"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Loi portant introduction de la loi fédérale sur l'aide aux victimes d'infractions (LiLAVI)
 
-326.1
-
-Loi
-portant introduction de la loi fédérale sur l'aide aux victimes d'infractions
-(LiLAVI)
-du 02.09.2009 (état au 01.01.2017)
+du 02.09.2009 (état au 01.03.2021)
 
 Le Grand Conseil du canton de Berne,
-vu les articles 9, 15 et 29 de la loi fédérale du 23 mars 2007 sur l’aide aux vic times d’infractions (loi sur l’aide aux victimes, LAVI)1),
+
+vu les articles 9, 15 et 29 de la loi fédérale du 23 mars 2007 sur l’aide aux victimes d’infractions (loi sur l’aide aux victimes, LAVI)[^1],
+
 sur proposition du Conseil-exécutif,
+
 arrête:
 
-1 Centres de consultation
-Art. 1
-Offre
-1
-La Direction de la santé publique et de la prévoyance sociale veille à ce que
-des centres de consultation au sens de l’article 9 LAVI soient institués.
-2
+# 1 Centres de consultation
 
-Elle cordonne l’offre en centres de consultation et peut donner à ces derniers
-les directives nécessaires.
-3
+###### Art. 1 Offre
 
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale mandate les centres de consultation par contrat de prestations.
-4
+<sup>1</sup> La Direction de la santé, des affaires sociales et de l’intégration veille à ce que des centres de consultation au sens de l’article 9 LAVI soient institués. \*
 
-Il peut conclure des contrats avec des tiers pour l’exécution de tâches particu lières.Il peut conclure des contrats avec des tiers pour l’exécution de tâches
-particulières.
-Art. 2
-Information sur l’aide aux victimes
-1
-Les centres de consultation sont chargés d’informer la population et les institutions sur leurs services.
+<sup>2</sup> Elle cordonne l’offre en centres de consultation et peut donner à ces derniers les directives nécessaires.
 
-1)
+<sup>3</sup> Le service compétent de la Direction de la santé, des affaires sociales et de l’intégration mandate les centres de consultation par contrat de prestations. \*
 
-RS 312.5
-* Tableaux des modifications à la fin du document
-10-43
+<sup>4</sup> Il peut conclure des contrats avec des tiers pour l’exécution de tâches particulières.Il peut conclure des contrats avec des tiers pour l’exécution de tâches particulières.
 
-326.1
+###### Art. 2 Information sur l’aide aux victimes
 
-2
+<sup>1</sup> Les centres de consultation sont chargés d’informer la population et les institutions sur leurs services.
 
-Art. 3
+###### Art. 3 Contrat de prestations 1 Conditions
 
-Contrat de prestations
-1 Conditions
-1
-La conclusion d’un contrat de prestations est soumise aux conditions préalables suivantes:
-a
+<sup>1</sup> La conclusion d’un contrat de prestations est soumise aux conditions préalables suivantes:
 
-un besoin attesté selon la planification de la Direction de la santé publique
-et de la prévoyance sociale,
-b
-une qualification suffisante du personnel,
-c
-une organisation du centre de consultation conforme à sa mission.
-2
-Le respect des conditions de travail usuelles du lieu et de la branche doit être
-garanti.
-Art. 4 *
+- a \* un besoin attesté selon la planification de la Direction de la santé, des affaires sociales et de l’intégration,
+- b une qualification suffisante du personnel,
+- c une organisation du centre de consultation conforme à sa mission.
 
-…
+<sup>2</sup> Le respect des conditions de travail usuelles du lieu et de la branche doit être garanti.
 
-Art. 5
-2 Violation du contrat *
-1
-En cas de violation des obligations contractuelles et après avertissement resté sans effet, le service compétent de la Direction de la santé publique et de la
-prévoyance sociale peut, par voie de décision, diminuer la rétribution du centre
-de consultation, la supprimer, voire exiger son remboursement avec intérêts
-dès la date du versement.
-2
+###### Art. 4 \*…
 
-Une violation grave des obligations contractuelles peut entraîner la résiliation
-immédiate du contrat.
-Art. 6
-Surveillance
-1
-Les centres de consultation sont soumis à la surveillance de la Direction de la
-santé publique et de la prévoyance sociale.
-2
+###### Art. 5 2 Violation du contrat \*
 
-Ils fournissent en temps utile à la Direction de la santé publique et de la prévoyance sociale tous les renseignements nécessaires à l’exercice de sa mission de planification et de surveillance.
+<sup>1</sup> En cas de violation des obligations contractuelles et après avertissement resté sans effet, le service compétent de la Direction de la santé, des affaires sociales et de l’intégration peut, par voie de décision, diminuer la rétribution du centre de consultation, la supprimer, voire exiger son remboursement avec intérêts dès la date du versement. \*
 
-2. Conseils, aide immédiate et aide à plus long terme fournie par
-les centres de consultation
-Art. 7
-1
-Les centres de consultation conseillent la victime ainsi que ses proches, et
-fournissent de manière simple et rapide une aide immédiate et une aide à plus
-long terme.
-2
+<sup>2</sup> Une violation grave des obligations contractuelles peut entraîner la résiliation immédiate du contrat.
 
-La Direction de la santé publique et de la prévoyance sociale rend une décision à la demande de la victime ou de ses proches.
+###### Art. 6 Surveillance
 
-3
+<sup>1</sup> Les centres de consultation sont soumis à la surveillance de la Direction de la santé, des affaires sociales et de l’intégration. \*
 
-326.1
+<sup>2</sup> Ils fournissent en temps utile à la Direction de la santé, des affaires sociales et de l’intégration tous les renseignements nécessaires à l’exercice de sa mission de planification et de surveillance. \*
 
-3
+# 2. Conseils, aide immédiate et aide à plus long terme fournie par les centres de consultation
 
-Le Conseil-exécutif règle par voie d’ordonnance l’étendue de l’aide immédiate
-et de l’aide à plus long terme fournie par les centres de consultation.
+###### Art. 7
 
-3. Contribution aux frais pour l’aide à plus long terme fournie par
-un tiers
-Art. 8
-1
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale détermine par lettre la contribution aux frais pour l’aide à plus long
-terme fournie par un tiers, à la demande de la victime ou de ses proches.
-2
+<sup>1</sup> Les centres de consultation conseillent la victime ainsi que ses proches, et fournissent de manière simple et rapide une aide immédiate et une aide à plus long terme.
 
-La Direction de la santé publique et de la prévoyance sociale rend une décision à la demande de la victime ou de ses proches.
-3
+<sup>2</sup> La Direction de la santé, des affaires sociales et de l’intégration rend une décision à la demande de la victime ou de ses proches. \*
 
-Le Conseil-exécutif règle par voie d’ordonnance l’étendue des contributions
-aux frais de l’aide à plus long terme fournie par un tiers.
+<sup>3</sup> Le Conseil-exécutif règle par voie d’ordonnance l’étendue de l’aide immédiate et de l’aide à plus long terme fournie par les centres de consultation.
 
-4. Indemnisation et réparation morale
-Art. 9
-1
-La Direction de la santé publique et de la prévoyance sociale fixe le montant
-de l’indemnisation et de la réparation morale à la demande de la victime ou de
-ses proches.
+# 3. Contribution aux frais pour l’aide à plus long terme fournie par un tiers
 
-5. Dispositions communes
-Art. 10
-Consultation du dossier
-1
-La Direction de la santé publique et de la prévoyance sociale est habilitée à
-consulter les dossiers judiciaires.
-Art. 11 *
-Libération de l’obligation de dénoncer
-1
-Les collaborateurs et collaboratrices de la Direction de la santé publique et de
-la prévoyance sociale qui traitent les demandes de prestations relatives à l’aide
-aux victimes d’infractions sont libérés de l’obligation de dénoncer au sens de
-l’article 48, alinéa 1 de la loi du 11 juin 2009 portant introduction du code de
-procédure civile, du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM)1).
+###### Art. 8
 
-1)
+<sup>1</sup> Le service compétent de la Direction de la santé, des affaires sociales et de l’intégration détermine par lettre la contribution aux frais pour l’aide à plus long terme fournie par un tiers, à la demande de la victime ou de ses proches. \*
 
-RSB 271.1
+<sup>2</sup> La Direction de la santé, des affaires sociales et de l’intégration rend une décision à la demande de la victime ou de ses proches. \*
 
-326.1
+<sup>3</sup> Le Conseil-exécutif règle par voie d’ordonnance l’étendue des contributions aux frais de l’aide à plus long terme fournie par un tiers.
 
-4
+# 4. Indemnisation et réparation morale
 
-Art. 12
-Recouvrement
-1
-La Direction de la santé publique et de la prévoyance sociale est compétente
-pour faire valoir les prétentions dans lesquelles le canton est subrogé.
-Art. 13
-Compensation des charges
-1
-Les dépenses du canton pour l’aide aux victimes sont soumises à la compensation des charges selon la législation sur l’aide sociale.
-Art. 14
-Représentation auprès de la Confédération et des cantons
-1
-La Direction de la santé publique et de la prévoyance sociale représente le
-canton de Berne auprès de la Confédération et des cantons.
-Art. 15
-Voies de droit
-1
-Les décisions de la Direction de la santé publique et de la prévoyance sociale
-peuvent faire l’objet d’un recours auprès du Tribunal administratif du canton de
-Berne.
+###### Art. 9
 
-6 Dispositions finales
-Art. 16
-Modification d’actes législatifs
-1
-Les actes législatifs suivants sont modifiés:
-1.
-2.
-3.
+<sup>1</sup> La Direction de la santé, des affaires sociales et de l’intégration fixe le montant de l’indemnisation et de la réparation morale à la demande de la victime ou de ses proches. \*
 
-Loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (Loi d’organisation, LOCA)1)
-Loi du 6 octobre 1940 sur l’introduction du Code pénal suisse (LiCPS) 2)
-Code de procédure pénale du 15 mars 1995 (CPP)3)
+# 5. Dispositions communes
 
-Art. 17
-Entrée en vigueur
-1
-Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
+###### Art. 10 Consultation du dossier
 
-Berne, le 2 septembre 2009
+<sup>1</sup> La Direction de la santé, des affaires sociales et de l’intégration est habilitée à consulter les dossiers judiciaires. \*
 
-1)
-2)
-3)
+###### Art. 11 \* Libération de l’obligation de dénoncer
 
-Au nom du Grand Conseil,
-la présidente: Bornoz Flück
-le vice-chancelier: Schwob
+<sup>1</sup> Les collaborateurs et collaboratrices de la Direction de la santé, des affaires sociales et de l’intégration qui traitent les demandes de prestations relatives à l’aide aux victimes d’infractions sont libérés de l’obligation de dénoncer au sens de l’article 48, alinéa 1 de la loi du 11 juin 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM)[^2]. \*
 
-RSB 152.01
-Abrogée par L du 9. 4. 2009 sur le droit pénal cantonal (LDPén); RSB 311.1
-Abrogé par L du 11. 6. 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1
+###### Art. 12 Recouvrement
 
-5
-ACE n° 0613 du 28 avril 2010:
-entrée en vigueur le 1er juillet 2010
+<sup>1</sup> La Direction de la santé, des affaires sociales et de l’intégration est compétente pour faire valoir les prétentions dans lesquelles le canton est subrogé. \*
 
-326.1
+###### Art. 13 Compensation des charges
 
-326.1
+<sup>1</sup> Les dépenses du canton pour l’aide aux victimes sont soumises à la compensation des charges selon la législation sur l’aide sociale.
 
-6
+###### Art. 14 Représentation auprès de la Confédération et des cantons
+
+<sup>1</sup> La Direction de la santé, des affaires sociales et de l’intégration représente le canton de Berne auprès de la Confédération et des cantons. \*
+
+###### Art. 15 Voies de droit
+
+<sup>1</sup> Les décisions de la Direction de la santé, des affaires sociales et de l’intégration peuvent faire l’objet d’un recours auprès du Tribunal administratif du canton de Berne. \*
+
+# 6 Dispositions finales
+
+###### Art. 16 Modification d’actes législatifs
+
+<sup>1</sup> Les actes législatifs suivants sont modifiés:
+
+- 1. Loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (Loi d’organisation, LOCA)[^3]
+- 2. Loi du 6 octobre 1940 sur l’introduction du Code pénal suisse (LiCPS)[^4]
+- 3. Code de procédure pénale du 15 mars 1995 (CPP)[^5]
+
+###### Art. 17 Entrée en vigueur
+
+<sup>1</sup> Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
+
+Berne, le 2 septembre 2009 Au nom du Grand Conseil, la présidente: Bornoz Flück le vice-chancelier: Schwob
+
+ACE n° 0613 du 28 avril 2010: entrée en vigueur le 1<sup>er</sup> juillet 2010
 
 Tableau des modifications par date de décision
-Décision
-02.09.2009
-27.10.2010
-09.09.2015
-09.09.2015
 
-Entrée en vigueur
-01.07.2010
-01.01.2011
-01.01.2017
-01.01.2017
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 11
-Art. 4
-Art. 5
-
-première version
-modifié
-abrogé
-titre modifié
-
-10-43
-10-109
-16-079
-16-079
-
-7
-
-326.1
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 02.09.2009 | 01.07.2010 | Texte législatif | première version | 10-43 |
+| 27.10.2010 | 01.01.2011 | Art. 11 | modifié | 10-109 |
+| 09.09.2015 | 01.01.2017 | Art. 4 | abrogé | 16-079 |
+| 09.09.2015 | 01.01.2017 | Art. 5 | titre modifié | 16-079 |
+| 16.12.2020 | 01.03.2021 | Art. 1 al. 1 | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 1 al. 3 | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 3 al. 1, a | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 5 al. 1 | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 6 al. 1 | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 6 al. 2 | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 7 al. 2 | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 8 al. 1 | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 8 al. 2 | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 9 al. 1 | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 10 al. 1 | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 11 al. 1 | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 12 al. 1 | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 14 al. 1 | modifié | 21-001 |
+| 16.12.2020 | 01.03.2021 | Art. 15 al. 1 | modifié | 21-001 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 02.09.2009 | 01.07.2010 | première version | 10-43 |
+| Art. 1 al. 1 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 1 al. 3 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 3 al. 1, a | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 4 | 09.09.2015 | 01.01.2017 | abrogé | 16-079 |
+| Art. 5 | 09.09.2015 | 01.01.2017 | titre modifié | 16-079 |
+| Art. 5 al. 1 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 6 al. 1 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 6 al. 2 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 7 al. 2 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 8 al. 1 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 8 al. 2 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 9 al. 1 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 10 al. 1 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 11 | 27.10.2010 | 01.01.2011 | modifié | 10-109 |
+| Art. 11 al. 1 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 12 al. 1 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 14 al. 1 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 15 al. 1 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
 
-Texte législatif
-Art. 4
-Art. 5
-Art. 11
-
-02.09.2009
-09.09.2015
-09.09.2015
-27.10.2010
-
-Entrée en vigueur
-01.07.2010
-01.01.2017
-01.01.2017
-01.01.2011
-
-Modification
-
-Référence ROB
-
-première version
-abrogé
-titre modifié
-modifié
-
-10-43
-16-079
-16-079
-10-109
+[^1]: RS 312.5
+[^2]: RSB 271.1
+[^3]: RSB 152.01
+[^4]: Abrogée par L du 9. 4. 2009 sur le droit pénal cantonal (LDPén); RSB 311.1
+[^5]: Abrogé par L du 11. 6. 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1
