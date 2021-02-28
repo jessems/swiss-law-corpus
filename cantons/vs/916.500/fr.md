@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "916.500"
-title: "Beschluss betreffend die Sömmerung 2020"
+title: "Beschluss betreffend die Sömmerung 2021"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/185602/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200676/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19727"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 916.500
 
 Arrêté
-concernant l'estivage 2020
-du 25.03.2020 (état 01.03.2020)
+concernant l'estivage 2021
+du 17.03.2021 (état 01.03.2021)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les denrées alimentaires et les objets usuels du 20 juin
@@ -106,12 +106,17 @@ la dénomination commerciale;
 la quantité exprimée en unités de confection;
 le fournisseur ou la personne qui reprend les médicaments.
 
-Les prescriptions en matière de protection des animaux, notamment
-celles qui concernent le transport et la détention, sont également applicables à l'estivage.
+Les utilisations et la remise d’antibiotiques doivent être notifiées au SI
+ABV. En cas de traitements, il faut indiquer le numéro BDTA de l’unité d’élevage où séjourne effectivement l’animal lors du traitement. En cas de remise à titre de stocks, il faut indiquer le numéro BDTA de l’unité d’élevage
+qui a acquis les MédV.
 7
 
-L'application de médicaments vétérinaires à distance (au moyen de sarbacanes ou de fusils anesthésiants) est interdite. Exceptions: l'administration de tranquillisants au moyen de sarbacane ou de fusils anesthésiants.
+Les prescriptions en matière de protection des animaux, notamment
+celles qui concernent le transport et la détention, sont également applicables à l'estivage.
 8
+
+L'application de médicaments vétérinaires à distance (au moyen de sarbacanes ou de fusils anesthésiants) est interdite. Exceptions: l'administration de tranquillisants au moyen de sarbacane ou de fusils anesthésiants.
+9
 
 Art. 2
 
@@ -131,6 +136,9 @@ En principe, toutes les lois, ordonnances et directives applicables au trafic
 des animaux sont applicables à l'estivage. On veillera aux points suivants.
 1
 
+3
+
+916.500
 Art. 4
 
 Tâches du détenteur d'animaux responsable de l'exploitation
@@ -142,16 +150,6 @@ points suivants:
 
 a)
 
-il doit réceptionner les documents d'accompagnement prescrits, les
-listes des animaux et les certificats requis que lui remettent les détenteurs d'animaux le jour où les animaux sont amenés à l'exploitation
-d'estivage; aux termes de l'article 8 de l'ordonnance sur les épizooties
-(OFE), il doit établir un registre des animaux; celui-ci mentionne les
-variations d'effectif (arrivées et départs), les numéros des marques
-d'identification et les données relatives aux inséminations et aux
-saillies;
-3
-
-916.500
 b)
 c)
 
@@ -159,6 +157,13 @@ d)
 
 e)
 
+il doit réceptionner les documents d'accompagnement prescrits, les
+listes des animaux et les certificats requis que lui remettent les détenteurs d'animaux le jour où les animaux sont amenés à l'exploitation
+d'estivage; aux termes de l'article 8 de l'ordonnance sur les épizooties
+(OFE), il doit établir un registre des animaux; celui-ci mentionne les
+variations d'effectif (arrivées et départs), les numéros des marques
+d'identification et les données relatives aux inséminations et aux
+saillies;
 il doit tenir le registre des animaux à jour en y inscrivant les éventuelles mutations survenant au cours de l'estivage;
 à la fin de l'estivage, il restitue les documents d'accompagnement apportés au début de l'estivage à condition:
 1.
@@ -188,6 +193,9 @@ Une liste des animaux ne peut être qu'utilisée conjointement avec un document 
 cocher la case "Liste des animaux jointe".
 3
 
+4
+
+916.500
 Art. 6
 
 Notification des mouvements d'animaux des espèces bovine,
@@ -198,9 +206,6 @@ www.agate.ch. Les informations de celle-ci concernant les divers types et
 possibilités de notification doivent être prises en considération.
 1
 
-4
-
-916.500
 Si le détenteur d’animaux responsable de l’exploitation d’estivage n’a pas
 encore reçu son login personnel pour accéder au portail www.agate.ch, il
 peut le demander au helpdesk par écrit en envoyant un courrier électronique à info@agatehelpdesk.ch ou par téléphone en composant le numéro
@@ -237,6 +242,9 @@ au helpdesk d'Agate info@agatehelpdesk.ch ou composer le numéro de
 tél. 0848 222 400.
 1
 
+5
+
+916.500
 Art. 9
 
 Notification des changements d'adresse à la banque de données sur les chiens
@@ -248,15 +256,12 @@ temporaires. Le helpdesk d’Amicus répondra aux questions au numéro
 0848 777 100.
 1
 
-5
-
-916.500
 3 Prescription d'estivage applicables au pacage frontalier
 Art. 10
 
 Champ d'application
 
-Par pacage frontalier, on entend, par définition, l’action de mener au pâturage du bétail bovin vers une zone frontalière limitée à dix kilomètres d’un
+Par pacage frontalier, on entend, par définition, l’action de mener au pâturage du bétail bovin vers une zone frontalière limitée à 10 kilomètres d’un
 côté et de l’autre de la frontière entre un Etat membre de l'UE et la Suisse.
 Cependant, les autorités compétentes concernées peuvent exceptionnellement autoriser une profondeur plus grande de part et d’autre de la frontière
 entre la Suisse et l’UE.
@@ -276,6 +281,9 @@ contre le BTV-4 et le BTV-8. Ceux qui sont estivés en Autriche doivent être
 vaccinés contre le BTV-8. Les animaux qui sont estivés dans le Bade-Wurtemberg ne doivent pas être vaccinés contre le BTV-8.
 2
 
+6
+
+916.500
 Les animaux qu’il est prévu d’estiver doivent faire l’objet d’un examen vétérinaire officiel dans les 48 heures avant leur départ pour le pacage. Le vétérinaire officiel établit un certificat sanitaire, qui accompagne les animaux à
 leur lieu de destination. Le certificat sanitaire à utiliser pour le pacage saisonnier ou le pacage journalier des bovins est celui reproduit dans le système TRACES. Pour le pacage des autres catégories d'animaux, l'accord
 vétérinaire bilatéral ne fixe aucun certificat spécial. C'est la raison pour laquelle il faudra convenir avec les services vétérinaires du lieu de destination du certificat à utiliser. Le certificat sanitaire à utiliser pour le pacage
@@ -288,22 +296,18 @@ b)
 c)
 
 d)
-6
+e)
+f)
 
 la confirmation officielle que l’exploitation de provenance des animaux
 qu’il est prévu d’estiver ne fait l’objet d’aucune interdiction ou limitation liée à une épizootie bovine;
 la confirmation officielle que le troupeau de provenance est reconnu
 officiellement indemne de leucose, de tuberculose et de brucellose;
-au cours des trente derniers jours, les bovins qu'il est prévu d'estiver
-ont séjourné dans l'exploitation de provenance et ils n'ont pas eu de
+au cours des 30 derniers jours, les bovins qu'il est prévu d'estiver ont
+séjourné dans l'exploitation de provenance et ils n'ont pas eu de
 contact avec des animaux importés;
 nombre d’animaux de l’espèce bovine et identification des animaux
 (marque auriculaire);
-
-916.500
-e)
-f)
-
 numéro d’agrément du transporteur (si la distance de transport est
 supérieure à 50km);
 adresse de l’exploitation de destination, y compris code d’enregistrement du pâturage; en cas de pacage frontalier en Allemagne, cette
@@ -315,6 +319,9 @@ frais liés au contrôle. La convention doit contenir une disposition stipulant
 que le détenteur d'animaux est tenu d'informer les autorités étrangères (annonce de l'arrivée des animaux et de la date prévue du retour en Suisse).
 4
 
+7
+
+916.500
 L’office vétérinaire cantonal compétent informe les autorités vétérinaires
 du pays voisin du départ des animaux au plus tard dans les 24 heures précédant la date prévue d’arrivée des animaux sur le lieu de pacage frontalier
 (au moyen d'un message TRACES). En accord avec les autorités vétérinaires régionales compétentes du pays limitrophe, l'information nécessaire
@@ -341,9 +348,6 @@ Mesures spéciales applicables au pacage transfrontalier dans le Voralberg
 que les animaux contractent la tuberculose bovine.
 9
 
-7
-
-916.500
 En cas de pacage journalier, les mesures visées aux alinéas 2 à 6 ne
 doivent être prises qu’au début de la période de pacage. Pour tous les
 autres franchissements de la frontière dans la même année calendaire, aucun contrôle vétérinaire officiel ou message TRACES n’est nécessaire et
@@ -362,6 +366,9 @@ des pays qui nous entourent, sont considérés comme "officiellement indemnes d'
 nombreux endroits).
 1
 
+8
+
+916.500
 Les autorités vétérinaires compétentes procèdent sans tarder à un
 contrôle vétérinaire officiel des animaux au lieu de destination. Le détenteur
 d'animaux doit annoncer à temps, à l'autorité vétérinaire étrangère, l'arrivée
@@ -370,7 +377,7 @@ des animaux sur le lieu de pacage.
 
 Selon la décision 2001/672 CE, les animaux doivent être enregistrés dans
 la banque de données nationale sur les mouvements d’animaux du pays
-destination au plus tard sept jours après la date de montée à l'alpage.
+destination au plus tard 7 jours après la date de montée à l'alpage.
 3
 
 Le vétérinaire officiel de l'exploitation d'estivage procède à l’examen des
@@ -384,8 +391,9 @@ a)
 b)
 c)
 d)
+e)
 
-8
+f)
 
 date de départ;
 nombre de bovins et l'identification des animaux (numéro de la
@@ -393,12 +401,6 @@ marque auriculaire);
 adresse de l’exploitation de destination;
 numéro d’agrément du transporteur (si la distance de transport est
 supérieure à 50km);
-
-916.500
-e)
-
-f)
-
 confirmation du vétérinaire officiel que les animaux ont été examinés
 dans les 48 heures avant leur départ pour le retour dans leur exploitation de provenance et qu’ils n’ont présenté aucun signe de maladie infectieuse;
 confirmation du vétérinaire officiel que la zone de pacage dans laquelle les animaux ont séjourné ne fait l’objet d’aucune interdiction ou
@@ -418,6 +420,9 @@ frontière dans la même année calendaire, aucun contrôle vétérinaire offici
 ou message TRACES n’est nécessaire.
 6
 
+9
+
+916.500
 Art. 13
 
 Mesures en Suisse après le retour des animaux
@@ -444,14 +449,16 @@ prendre en raison de foyers d'épizooties. Dans des cas fondés, le vétérinair
 l'égard d'autres maladies.
 4
 
-9
-
-916.500
 Mesures spéciales applicables au pacage transfrontalier dans les pays où
 des zones ont été délimitées pour cause de la maladie de la langue bleue:
 tous les animaux qui n’ont pas été vaccinés contre la maladie de la langue
 bleue avant le départ pour l’estivage doivent faire l’objet d’une analyse sanguine de dépistage du virus de la maladie de la langue bleue.
 5
+
+Mesures spéciales applicables au pacage transfrontalier dans le Vorarlberg (Autriche) : tous les bovins doivent faire l’objet d’un dépistage de la tuberculose bovine au moyen du test cutané à la tuberculine. Le test de dépistage est effectué au plus tôt 8 semaines après le retour des animaux en
+Suisse. Les bovins sont frappés d’une interdiction de déplacement jusqu’à
+ce que les résultats des tests de dépistage soient connus.
+6
 
 Art. 14
 
@@ -462,6 +469,9 @@ douanière, et leur transport de retour, de la frontière douanière au troupeau
 de provenance, le certificat sanitaire établi par le vétérinaire officiel fait office de document d’accompagnement au sens de l’article 12 OFE. Le détenteur des animaux ne doit par conséquent pas établir de document d’accompagnement.
 1
 
+10
+
+916.500
 Art. 15
 
 Autorisation de transports transfrontaliers
@@ -490,9 +500,6 @@ de traiter en automne le bétail bovin qui sera estivé. Le traitement des anima
 (art. 231 al. 2 de l’OFE).
 1
 
-10
-
-916.500
 Art. 18
 
 Avortements
@@ -507,6 +514,9 @@ doivent être isolées du troupeau tant que les examens vétérinaires ne sont
 pas terminés.
 2
 
+11
+
+916.500
 Les employés de l'exploitation d'alpage doivent rechercher le matériel
 d'avortement (foetus, placenta), le sécuriser et le conserver afin que le vétérinaire puisse prélever un échantillon. Ils doivent prendre toutes les mesures de précaution qui sont en leur pouvoir compte tenu des circonstances pour empêcher une propagation; ils doivent notamment éliminer le
 foetus et le placenta selon les prescriptions une fois que ces derniers ont
@@ -538,9 +548,6 @@ il faut soumettre à un examen virologique tous les avortons découverts sur les
 le vétérinaire cantonal peut accorder des dispenses ou décider des
 dérogations pour autant que des conditions de sécurité soient respectées.
 
-11
-
-916.500
 Art. 20
 
 Bovins - Cas particuliers
@@ -557,6 +564,9 @@ plus tôt 15 jours avant la date prévue de l'inalpe. Une gestation probable ne
 peut pas être prise en considération.
 2
 
+12
+
+916.500
 En cas d’avortement, les bêtes évoquées à l’alinéa 2 ne peuvent être alpées ou doivent quitter l’exploitation d’estivage.
 3
 
@@ -570,7 +580,7 @@ les génisses âgées de quatre ans et plus, sont exclues d’un alpage commun.
 
 Pour une vache une durée de gestation de 283 +/- 21 jours peut être
 considérée comme normale. Un vêlage avant terme, (gestation de moins
-de 262 jours) et dont le veau survit c'est à dire qu'il atteint l'âge de dix jours
+de 262 jours) et dont le veau survit c'est à dire qu'il atteint l'âge de 10 jours
 au moins, peut être considéré comme un vêlage normal. Une attestation
 vétérinaire est alors exigée.
 6
@@ -585,9 +595,6 @@ les mesures requises ne sont pas prises dans un délai convenable.
 Lors de réclamations justifiées, les procureurs et directeurs d’alpages ordonnent une expertise aux frais de l’alpage.
 9
 
-12
-
-916.500
 Art. 21
 
 Moutons
@@ -615,6 +622,9 @@ Chèvres
 
 Tout avortement doit être annoncé au vétérinaire délégué.
 
+13
+
+916.500
 5 Chiens de protecion de troupeaux
 Art. 23
 
@@ -638,16 +648,11 @@ la protection des troupeaux et se compose au minimum de:
 4
 
 a)
-
-le responsable cantonal pour la protection des troupeaux (SCA, office
-de l'économie animale);
-
-13
-
-916.500
 b)
 c)
 
+le responsable cantonal pour la protection des troupeaux (SCA, office
+de l'économie animale);
 un représentant de l'Office vétérinaire cantonal (Ovet, Service de la
 consommation et affaires vétérinaires, SCAV);
 un représentant du Service de la chasse, pêche et faune (SCPF).
@@ -668,11 +673,14 @@ a)
 b)
 c)
 
+14
+
 des données sur la présence de chiens: le nombre, leur localisation
 sur l'alpage (zone approximative);
 des indications sur l'attitude à adopter par les promeneurs;
 un ou plusieurs numéros de téléphone en cas de problème.
 
+916.500
 Art. 25
 
 Mesures en cas d'agression, de comportement suspect ou inadéquat
@@ -700,9 +708,6 @@ de l'OFEV "Chiens de protection des troupeaux".
 Si la situation l'exige, l'Ovet peut ordonner des mesures sécuritaires urgentes jusqu'à décision de l'organe compétent.
 4
 
-14
-
-916.500
 6 Places de traites mobiles
 Art. 26
 
@@ -713,7 +718,7 @@ dans la production laitière dans toute zone aménagée pour ces infrastruc ture
 1
 
 Les zones d'estivage concernées sont toutes celles qui utilisent les traites
-mobiles stationnant au moins sept jours de suite sur la même place.
+mobiles stationnant au moins 7 jours de suite sur la même place.
 2
 
 Art. 27
@@ -728,11 +733,14 @@ a)
 b)
 
 l’aire de traite qui est la surface comprenant la place occupée par
-l’installation de traite mobile et la surface s’étendant jusqu’à une distance de trois mètres sur tout le pourtour depuis le bord extérieur de
+l’installation de traite mobile et la surface s’étendant jusqu’à une distance de 3 mètres sur tout le pourtour depuis le bord extérieur de
 l’installation de traite mobile;
 l’aire d’attente qui est attenante à l’aire de traite et où se tiennent les
 vaches en attendant leur tour pour la traite.
 
+15
+
+916.500
 Art. 28
 
 Aire de traite
@@ -761,9 +769,6 @@ Les excréments ne doivent pas représenter un danger pour les eaux,
 même en cas de fortes précipitations (ruissellement ou percolation).
 2
 
-15
-
-916.500
 7 Personne garante de la mise en oeuvre des bonnes pratiques
 lors de la production des denrées alimentaires d'origine
 animale
@@ -782,6 +787,9 @@ et en particulier elle doit prendre toutes les précautions et mesures nécessai
 Elle doit veiller à ce que les denrées alimentaires ne subissent pas d'altération préjudiciable et à une manipulation hygiénique de ces dernières.
 3
 
+16
+
+916.500
 Elle veille au respect des prescriptions de l’ordonnance du DFI réglant
 l'hygiène dans la production laitière (OHyPL), notamment:
 4
@@ -813,17 +821,19 @@ prendre d’urgence les mesures qu’ils jugeront utiles en vue de l'exécution
 du présent arrêté.
 3
 
-16
+17
 
 916.500
 
 Tableau des modifications par date de décision
 Décision
-25.03.2020
+17.03.2021
+
+18
 
 Entrée en
 vigueur
-01.03.2020
+01.03.2021
 
 Elément
 
@@ -836,9 +846,7 @@ Acte législatif
 première
 version
 
-RO/AGS 2020-035
-
-17
+RO/AGS 2021-032
 
 916.500
 
@@ -849,13 +857,11 @@ Décision
 
 Acte législatif
 
-25.03.2020
-
-18
+17.03.2021
 
 Entrée en
 vigueur
-01.03.2020
+01.03.2021
 
 Modification
 
@@ -864,4 +870,6 @@ Source publication
 première
 version
 
-RO/AGS 2020-035
+RO/AGS 2021-032
+
+19

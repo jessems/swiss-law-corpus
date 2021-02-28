@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "916.500"
-title: "Beschluss betreffend die Sömmerung 2020"
+title: "Beschluss betreffend die Sömmerung 2021"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/185602/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200676/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19727"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 916.500
 
 Beschluss
-betreffend die Sömmerung 2020
-vom 25.03.2020 (Stand 01.03.2020)
+betreffend die Sömmerung 2021
+vom 17.03.2021 (Stand 01.03.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (Lebensmittelgesetz, LMG);
@@ -106,12 +106,17 @@ der Handelsname;
 die Menge in Konfektionseinheiten;
 die Bezugsquelle, resp. die Person, welche die Arzneimittel zurücknimmt.
 
-Die Tierschutzvorschriften namentlich zum Transport und zur Haltung gelten auch während der Sömmerung.
+Anwendungen und Abgabe von Antibiotika sind gemäss ISABV-V zu melden. Bei Behandlungen ist die TVD-Nummer des tatsächlichen Tierstandortes des betreffenden Tieres bei der Behandlung anzugeben. Bei Abgabe
+auf Vorrat ist die TVD-Nummer des Tierstandortes anzugeben, die die TAM
+bezogen hat.
 7
+
+Die Tierschutzvorschriften namentlich zum Transport und zur Haltung gelten auch während der Sömmerung.
+8
 
 Die Fernapplikation von Tierarzneimitteln (mit Blasrohren oder "Narkosegewehren") ist verboten. Davon ausgenommen ist die Verabreichung von
 Beruhigungsmitteln mit Blasrohren oder "Narkosegewehren".
-8
+9
 
 Art. 2
 
@@ -131,6 +136,9 @@ Weisungen wie für den übrigen Tierverkehr. Die nachfolgenden Punkte sind
 besonders zu beachten.
 1
 
+3
+
+916.500
 Art. 4
 
 Aufgaben des für den Sömmerungsbetrieb verantwortlichen
@@ -142,6 +150,11 @@ Jeder Sömmerungsbetrieb muss einen verantwortlichen Tierhalter bezeichnen. Der 
 a)
 
 b)
+c)
+
+d)
+
+e)
 
 er muss die vorgeschriebenen Begleitdokumente, Tierlisten und
 Zeugnisse von den Tierhaltern am Tag der Auffuhr einziehen und ein
@@ -149,16 +162,6 @@ Tierverzeichnis gemäss Artikel 8 TSV erstellen; das Tierverzeichnis
 enthält die Zu- und Abgänge, die Kennzeichen sowie die Belegungsund Sprungdaten;
 er muss allfällige Mutationen während der Sömmerungsperiode im
 Tierverzeichnis nachführen;
-
-3
-
-916.500
-c)
-
-d)
-
-e)
-
 Ende der Sömmerung: er gibt die beim Auftrieb mitgebrachten Begleitdokumente wieder zurück unter folgenden Bedingungen:
 1.
 es findet keine Handänderung statt und die Tiere gehen wieder
@@ -190,6 +193,9 @@ werden. Auf dem Begleitdokument ist das Kästchen "Tierliste s. Beilage“
 anzukreuzen.
 3
 
+4
+
+916.500
 Art. 6
 
 Melden von Tierbewegungen von Tieren der Rinder-, Schafund Ziegengattung an die TVD
@@ -202,9 +208,6 @@ Falls dem verantwortlichen Tierhalter des Sömmerungsbetriebs die persönlichen 
 Tel. 0848 222 400 angefordert werden.
 2
 
-4
-
-916.500
 Art. 7
 
 Melden von Zugängen von Schweinen auf Sömmerungsbetrieben an die TVD
@@ -240,6 +243,9 @@ vorgesehen ist ein Feld, in welchem temporäre Adressen eingetragen werden könn
 100.
 1
 
+5
+
+916.500
 3 Sömmerungsvorschriften für den Grenzweidegang
 Art. 10
 
@@ -257,9 +263,6 @@ Massnahmen in der Schweiz vor Antritt der Sömmerung
 In Bezug auf die Bovine Virus-Diarrhoe (BVD) gelten sinngemäss die Bestimmungen nach Artikel 18.
 1
 
-5
-
-916.500
 In Bezug auf die Blauzungenkrankheit gelten die aktuellen Bestimmungen
 und Anforderungen derjenigen Länder, in welche die Tiere zur Sömmerung
 verbracht werden. Tiere, die in Frankreich gesömmert werden, müssen gegen BTV-4 und BTV-8 geimpft werden. Tiere, die in Österreich gesömmert
@@ -283,8 +286,7 @@ b)
 c)
 
 d)
-e)
-f)
+6
 
 Bestätigung des Amtstierarztes, dass der Betrieb, dessen Tiere gesömmert werden, nicht wegen einer Rinderkrankheit gesperrt oder
 anderweitig beschränkt ist;
@@ -295,6 +297,11 @@ letzten 30 Tagen auf dem Herkunftsbetrieb gehalten worden und nicht
 mit einem Tier in Kontakt gekommen, das aus dem Ausland importiert
 wurde;
 Anzahl der Rinder und Kennzeichnung (Ohrmarke);
+
+916.500
+e)
+f)
+
 Zulassungsnummer des Transportunternehmens (bei Transportstrecken über 50 km);
 Anschrift des Bestimmungsbetriebes inkl. Registriernummer des ausgeschiedenen Weideplatzes; beim Grenzweidegang nach Deutschland ist dieses Feld nicht auszufüllen.
 
@@ -304,9 +311,6 @@ des Halters gegenüber den ausländischen Behörden (rechtzeitige Meldung
 der Ankunft und der geplanten Rückkehr) festgehalten werden.
 4
 
-6
-
-916.500
 Das zuständige kantonale Veterinäramt meldet den Veterinärbehörden
 des Nachbarlandes den Abgang der Tiere spätestens 24 Stunden vor Antritt
 des geplanten Grenzweideganges in Form einer TRACES-Meldung. In Absprache mit den zuständigen regionalen Veterinärbehörden des Nachbarlandes kann die notwendige Information auch in anderer Form übermittelt
@@ -324,13 +328,16 @@ Die Tiere stehen während des gesamten Weideganges im Ausland unter
 zolltechnischer Kontrolle. Der Tierbesitzer hat sich beim Zoll über die entsprechenden Vorschriften und Abläufe zu orientieren.
 7
 
-Aufgrund der nachführten bilateralen Verträge erhebt der Schweizer Zoll
-keine "veterinärtechnischen“ Gebühren im Auftrag des BLV mehr.
+Aufgrund der Anwendung der bilateralen Verträge erhebt der Schweizer
+Zoll keine veterinärtechnischen Gebühren im Auftrag des BLV mehr.
 8
 
 Besondere Massnahmen für den Grenzweidegang in Vorarlberg (Österreich): Die Kantone machen die Tierhalter auf das erhöhte Risiko einer Infektion mit boviner Tuberkulose aufmerksam.
 9
 
+7
+
+916.500
 Beim Tagesweidegang müssen Massnahmen nach den Absätzen 2 bis 6
 nur zu Beginn der Weideperiode ergriffen werden. Für alle weiteren Grenzübertritte im gleichen Kalenderjahr ist keine amtstierärztliche Untersuchung
 oder TRACES-Meldung mehr notwendig und es fallen auch keine weiteren
@@ -351,12 +358,8 @@ Die Tiere sind am Bestimmungsort von den zuständigen Veterinärbehörden unverz
 verantwortlich, dass die ausländischen Behörden rechtzeitig über die Ankunft der Tiere informiert werden.
 2
 
-7
-
-916.500
-Die Tiere sind gemäss Entscheidung 2001/672/EG spätestens sieben
-Tage nach Datum des Auftriebs in die nationale Tierverkehrsdatenbank des
-Sömmerungslandes aufzunehmen.
+Die Tiere sind gemäss Entscheidung 2001/672/EG spätestens 7 Tage
+nach Datum des Auftriebs in die nationale Tierverkehrsdatenbank des Sömmerungslandes aufzunehmen.
 3
 
 Vor der Rückkehr muss innerhalb von 48 Stunden vor der Abreise durch
@@ -370,7 +373,7 @@ c)
 d)
 e)
 
-f)
+8
 
 Datum des Abtransportes;
 Anzahl der Rinder und Kennzeichnung (Ohrmarke);
@@ -378,6 +381,10 @@ Anschrift des Bestimmungsbetriebes;
 Zulassungsnummer des Transportunternehmens (bei Transportstrecken über 50km);
 Bestätigung des Amtstierarztes, die Rinder innerhalb von 48 Stunden
 vor der Rückkehr in den Heimatbetrieb untersucht und frei von Anzeichen einer Infektionskrankheit befunden zu haben;
+
+916.500
+f)
+
 Bestätigung des Amtstierarztes, dass die Sömmerungsweide nicht
 wegen einer Rinderkrankheit gesperrt werden musste oder während
 der Weidezeit ein Tuberkulose-, Brucellose- oder Leukosefall aufgetreten ist.
@@ -399,9 +406,6 @@ Die von der ausländischen Behörde ausgestellte Gesundheitsbescheinigung ist un
 und Weise dieser Kontrolle wird durch das kantonale Veterinäramt festgelegt.
 1
 
-8
-
-916.500
 Im gegenseitigen Einverständnis können Grenzkantone mit den Veterinärbehörden des Nachbarlandes Vereinfachungen des Verfahrens vereinbaren. Dies betrifft insbesondere den Ort der amtstierärztlichen Untersuchung
 im Herkunfts- sowie im Bestimmungsland (evt. Untersuchung in Sammelstellen anstatt auf dem Herkunftsbetrieb).
 2
@@ -421,6 +425,14 @@ die Blauzungenkrankheit geimpft wurden, müssen mittels Blutuntersuchung
 auf das Vorhandensein von Blauzungenvirus untersucht werden.
 5
 
+Besondere Massnahmen für den Grenzweidegang in Vorarlberg (Österreich): Alle Rinder werden einer Untersuchung auf bovine Tuberkulose mittels Hauttuberkulintest unterzogen. Die Untersuchung findet frühestens 8
+Wochen nach der Rückkehr in die Schweiz statt. Die Rinder unterliegen bis
+zum Vorliegen des Untersuchungsresultates einer Verbringungssperre.
+6
+
+9
+
+916.500
 Art. 14
 
 Begleitdokument nach Artikel 12 TSV
@@ -449,9 +461,6 @@ Rindvieh - Rauschbrand
 In Gebieten, in denen früher Rauschbrand aufgetreten ist, werden Impfungen empfohlen.
 1
 
-9
-
-916.500
 Art. 17
 
 Dasselkrankheit
@@ -472,6 +481,9 @@ Tiere, welche Anzeichen von Verwerfen zeigen oder bereits verworfen haben, sind 
 der Herde abgesondert zu halten, bis die tierärztliche Untersuchung abgeschlossen ist.
 2
 
+10
+
+916.500
 Vorhandenes Abortmaterial (Frucht, Nachgeburt) ist vom Alppersonal für
 eine Probenentnahme durch einen Tierarzt/eine Tierärztin zu suchen, sicherzustellen und aufzubewahren. Das Alppersonal hat alle unter den gegebenen Umständen zumutbaren Vorsichtsmassnahmen gegen eine Weiterverbreitung zu treffen,insbesondere die Frucht und die Nachgeburt nach
 deren Untersuchung vorschriftsgemäss zu entsorgen. Verunreinigte Gerätschaften sind nach jedem Gebrauch, das Tier sowie dessen Standplatz
@@ -492,8 +504,6 @@ a)
 b)
 c)
 
-10
-
 dürfen Rinder, nur verbracht werden, wenn sie keiner Sperre unterliegen. Es wird den für die Sömmerung verantwortlichen Tierhaltern
 oder Tierhalterinnen empfohlen, den BVD-Status der Tiere auf der
 Tierverkehrsdatenbank zu kontrollieren;
@@ -501,7 +511,6 @@ müssen alle aufgefundenen Aborte auf Sömmerungsbetrieben virologisch auf BVD u
 der Kantonstierarzt kann Ausnahmen gewähren oder verfügen, sofern
 die Sicherheitsbedingungen erfüllt sind.
 
-916.500
 Art. 20
 
 Rinder - Sonderfälle
@@ -521,6 +530,9 @@ Die Tiere gemäss Absatz 2 dieses Artikels, müssen im Fall eines Abortes
 den Sömmerungsbetrieb verlassen.
 3
 
+11
+
+916.500
 Im Zweifelsfall hat der mit der Kontrolle beauftragte Tierarzt das Recht
 und die Pflicht, mit Hilfe des verantwortlichen Alppersonals, eine neue Untersuchung durchzuführen.
 4
@@ -530,7 +542,8 @@ Kühe, die innerhalb von 24 Monaten keine vollständige Trächtigkeit gehabt hab
 
 Bei Kühen ist eine Trächtigkeitsdauer von 283 +/- 21 Tagen als normal zu
 betrachten. Ebenso zu beurteilen ist ein vorzeitiges Abkalben (Trächtigkeit
-von weniger als 262 Tage), wobei das Kalb während mindestens zehn Tagen überlebt. In diesem Fall ist eine tierärztliche Bestätigung erforderlich.
+von weniger als 262 Tage), wobei das Kalb während mindestens 10 Tagen
+überlebt. In diesem Fall ist eine tierärztliche Bestätigung erforderlich.
 6
 
 Während der Sömmerungszeit sind die Alpvorstände und Alpvögte berechtigt, ein Tier, das in eine der beiden vorgenannten Kategorien eingereiht werden müsste, wegzubringen.
@@ -551,9 +564,6 @@ Schafe
 Bei Räude wird eine vorbeugende Behandlung der Schafe vor der Sömmerung gegen die Räude empfohlen.
 1
 
-11
-
-916.500
 Es dürfen nur Tiere mit einem gesunden Fundament aufgetrieben werden.
 Hinkende Tiere, besonders solche, die Anzeichen der Klauenfäule (Moderhinke) zeigen, werden herdenweise in den Herkunftsbestand zurückgewiesen.
 2
@@ -568,10 +578,13 @@ Jeder Abort ist dem delegierten Tierarzt zu melden.
 Art. 22
 1
 
+12
+
 Ziegen
 
 Jeder Abort ist dem delegierten Tierarzt zu melden.
 
+916.500
 5 Herdenschutzhunde
 Art. 23
 
@@ -586,7 +599,7 @@ Bundesrechts, d.h. insbesondere den Richtlinien des BAFUs.
 2
 
 Der Hundehalter im Sinne der Tierschutzgesetzgebung ist die Person,
-welche den Anspruch hat, über ein Tier länger als worübergehend zu verfügen. Personen, die während mehreren Wochen die Verantwortung für ein
+welche den Anspruch hat, über ein Tier länger als vorübergehend zu verfügen. Personen, die während mehreren Wochen die Verantwortung für ein
 Tier haben, gelten als Tierhalter. Für die Herdenschutzhunde gilt während
 der Sömmerung der Verantwortliche der Alpe als Hundehalter.
 3
@@ -599,14 +612,11 @@ a)
 b)
 c)
 
-12
-
 dem kantonalen Herdenschutzbeauftragten (DLW, Amt für Viehwirtschaft);
 einem Vertreter des Veterinäramtes (Dienststelle für Verbraucherschutz und Veterinärwesen, DVSV);
 einem Vertreter der Dienstelle für Jagd, Fischerei und Wildtiere
 (DJFW).
 
-916.500
 Art. 24
 
 Informationen für Spaziergänger
@@ -630,6 +640,9 @@ Anweisungen zum richtigen Verhalten der Spaziergänger bei Begegnung mit dem Her
 eine oder mehrere Telefonnummern, die man bei Problemen anrufen
 kann.
 
+13
+
+916.500
 Art. 25
 
 Massnahmen bei Fällen von Aggressivität, bei verdächtigem
@@ -666,18 +679,12 @@ Ziel und Anwendungsgebiete
 Die Einhaltung der Gesetzgebung betreffend die Verordnung über die Hygiene bei der Milchproduktion in allen für diese Infrastrukturen eingerichteten Zonen gewährleisten und den Wasserschutz garantieren.
 1
 
-13
-
-916.500
 Betrifft diejenigen Sömmerungsgebiete, die mobile Melkstände benutzen,
-die an mindestens sieben aufeinanderfolgenden Tagen am gleichen Ort
-aufgestellt sind.
+die an mindestens 7 aufeinanderfolgenden Tagen am gleichen Ort aufgestellt sind.
 2
 
 Art. 27
 1
-
-Definition
 
 Ein Platz für einen mobilen Melkstand umfasst zwei Zonen:
 
@@ -685,11 +692,16 @@ a)
 
 b)
 
-der Melkplatz umfasst die Fläche des Platzes, auf dem die Melkanlage aufgestellt ist, plus die Fläche bis zum Abstand von drei Metern
-um die äussere Begrenzung des mobilen Melkstandes herum;
+14
+
+Definition
+
+der Melkplatz umfasst die Fläche des Platzes, auf dem die Melkanlage aufgestellt ist, plus die Fläche bis zum Abstand von 3 Metern um
+die äussere Begrenzung des mobilen Melkstandes herum;
 der Warteraum grenzt an den Melkplatz an und ist der Ort, an dem
 die Kühe vor dem Melken versammelt werden.
 
+916.500
 Art. 28
 
 Melkplatz
@@ -717,9 +729,6 @@ Ausscheidungen dürfen keine Gefahr für die Gewässer darstellen, auch
 nicht bei starken Regenfällen (Abfluss oder Versickerung).
 2
 
-14
-
-916.500
 7 Verantwortliche Person für die Umsetzung der guten
 Herstellungspraxis bei der Produktion von Lebensmitteln
 tierischen Ursprungs
@@ -742,6 +751,9 @@ Sie muss darauf achten, dass die Lebensmittel nicht verderben und dass
 sie hygienisch bearbeitet werden.
 3
 
+15
+
+916.500
 Sie achtet auf die Einhaltung der Vorschriften der Verordnung des EDI
 über die Hygiene in der Milchproduktion, im Besonderen:
 4
@@ -774,18 +786,16 @@ in Dringlichkeitsfällen, alle ihnen notwendig erscheinenden Massnahmen
 zur Ausführung dieses Beschlusses zu treffen.
 3
 
-15
+16
 
 916.500
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-25.03.2020
-
-16
+17.03.2021
 
 Inkrafttreten
-01.03.2020
+01.03.2021
 
 Element
 Erlass
@@ -794,7 +804,9 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2020-035
+RO/AGS 2021-032
+
+17
 
 916.500
 
@@ -802,16 +814,16 @@ RO/AGS 2020-035
 Element
 Erlass
 
+18
+
 Beschluss
-25.03.2020
+17.03.2021
 
 Inkrafttreten
-01.03.2020
+01.03.2021
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2020-035
-
-17
+RO/AGS 2021-032
