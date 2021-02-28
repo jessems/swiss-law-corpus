@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Loi fédérale du 23 juin 2000 sur la libre circulation des avocats (Loi sur les avocats, LLCA)"
 short: "LLCA"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-153-20170101-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2002-153-20210301-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale<br>sur la libre circulation des avocats
 
 (Loi sur les avocats, LLCA)
 
-du 23 juin 2000 (Etat le 1<sup>er</sup> janvier 2017)
+du 23 juin 2000 (Etat le 1<sup>er</sup> mars 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 95 de la Constitution[^1],<br>vu l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses Etats membres sur la libre circulation des personnes[^2],<br>vu le message du Conseil fédéral du 28 avril 1999[^3],
+vu l’art. 95 de la Constitution[^1],<br>vu l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses États membres sur la libre circulation des personnes[^2],<br>vu le message du Conseil fédéral du 28 avril 1999[^3],
 
 arrête:
 
@@ -34,9 +34,16 @@ La présente loi garantit la libre circulation des avocats et fixe les principes
 
 <sup>1</sup> La présente loi s’applique aux titulaires d’un brevet d’avocat qui pratiquent, dans le cadre d’un monopole, la représentation en justice en Suisse.
 
-<sup>2</sup> Elle détermine les modalités selon lesquelles les avocats ressortissants des Etats membres de l’Union européenne (UE) ou de l’Association européenne de libre échange (AELE) peuvent pratiquer la représentation en justice.[^4]
+<sup>2</sup>
 
-<sup>3</sup> Ces modalités s’appliquent également aux ressortissants suisses habilités à exercer la profession d’avocat dans un Etat membre de l’UE ou de l’AELE[^5] sous un titre figurant en annexe.
+Elle détermine les modalités selon lesquelles les personnes suivantes peuvent pratiquer la représentation en justice:
+
+- a. les avocats ressortissants des États membres de l’Union européenne (UE) ou de l’Association européenne de libre-échange (AELE);
+- b. les avocats ressortissants du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord auxquels s’applique la quatrième partie de l’Accord du 25 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne et de la fin de l’applicabilité de l’Accord sur la libre circulation des personnes[^4].[^5]
+
+<sup>3</sup> Ces modalités s’appliquent également aux ressortissants suisses habilités à exercer la profession d’avocat dans un État membre de l’UE ou de l’AELE[^6] sous un titre figurant en annexe.
+
+<sup>4</sup> Les dispositions concernant les avocats ressortissants des États membres de l’UE ou de l’AELE sont applicables par analogie aux avocats ressortissants du Royaume-Uni visés à l’al. 2, let. b.[^7]
 
 ###### Art. 3 Droit cantonal
 
@@ -76,13 +83,13 @@ Le registre contient les données personnelles suivantes:
 
 <sup>4</sup> L’association des avocats du canton concerné dispose d’un droit de recours contre les inscriptions au registre cantonal des avocats.
 
-###### Art. 7[^6] Conditions de formation
+###### Art. 7[^8] Conditions de formation
 
 <sup>1</sup>
 
 Pour être inscrit au registre, l’avocat doit être titulaire d’un brevet d’avocat. Les cantons ne peuvent délivrer un tel brevet que si le titulaire a effectué:
 
-- a. des études de droit sanctionnées soit par une licence ou un master délivrés par une université suisse, soit par un diplôme équivalent délivré par une université de l’un des Etats qui ont conclu avec la Suisse un accord de reconnaissance mutuelle des diplômes;
+- a. des études de droit sanctionnées soit par une licence ou un master délivrés par une université suisse, soit par un diplôme équivalent délivré par une université de l’un des États qui ont conclu avec la Suisse un accord de reconnaissance mutuelle des diplômes;
 - b. un stage d’une durée d’un an au moins effectué en Suisse et sanctionné par un examen portant sur les connaissances juridiques théoriques et pratiques.
 
 <sup>2</sup> Les cantons dans lesquels l’italien est langue officielle peuvent reconnaître un diplôme étranger obtenu en langue italienne équivalant à une licence ou à un master.
@@ -96,7 +103,7 @@ Pour être inscrit au registre, l’avocat doit être titulaire d’un brevet d�
 Pour être inscrit au registre, l’avocat doit remplir les conditions personnelles suivantes:
 
 - a. avoir l’exercice des droits civils;
-- b.[^7] ne pas faire l’objet d’une condamnation pénale pour des faits incompatibles avec la profession d’avocat, à moins que cette condamnation ne figure plus sur l’extrait privé du casier judiciaire;
+- b.[^9] ne pas faire l’objet d’une condamnation pénale pour des faits incompatibles avec la profession d’avocat, à moins que cette condamnation ne figure plus sur l’extrait privé du casier judiciaire;
 - c. ne pas faire l’objet d’un acte de défaut de biens;
 - d. être en mesure de pratiquer en toute indépendance; il ne peut être employé que par des personnes elles-mêmes inscrites dans un registre cantonal.
 
@@ -113,15 +120,15 @@ L’avocat qui ne remplit plus l’une des conditions d’inscription est radié
 Sont admis à consulter le registre:
 
 - a. les autorités judiciaires et administratives fédérales et cantonales devant lesquelles l’avocat exerce son activité;
-- b. les autorités judiciaires et administratives des Etats membres de l’UE ou de l’AELE devant lesquelles un avocat inscrit au registre exerce ses activités;
+- b. les autorités judiciaires et administratives des États membres de l’UE ou de l’AELE devant lesquelles un avocat inscrit au registre exerce ses activités;
 - c. les autorités cantonales de surveillance des avocats;
 - d. l’avocat, pour les indications qui le concernent.
 
 <sup>2</sup> Toute personne a le droit de demander si un avocat est inscrit au registre et s’il fait l’objet d’une interdiction de pratiquer.
 
-###### Art. 10a[^8] Communication
+###### Art. 10a[^10] Communication
 
-Les données du registre nécessaires à l’attribution et à l’utilisation du numéro d’identification des entreprises au sens de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^9], sont communiquées à l’Office fédéral de la statistique.
+Les données du registre nécessaires à l’attribution et à l’utilisation du numéro d’identification des entreprises au sens de la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^11], sont communiquées à l’Office fédéral de la statistique.
 
 ###### Art. 11 Titre professionnel
 
@@ -140,7 +147,7 @@ L’avocat est soumis aux règles professionnelles suivantes:
 - c. il évite tout conflit entre les intérêts de son client et ceux des personnes avec lesquelles il est en relation sur le plan professionnel ou privé;
 - d. il peut faire de la publicité, pour autant que celle-ci se limite à des faits objectifs et qu’elle satisfasse à l’intérêt général;
 - e. il ne peut pas, avant la conclusion d’une affaire, passer une convention avec son client par laquelle ce dernier accepterait de faire dépendre les honoraires du résultat de l’affaire; il ne peut pas non plus s’engager à renoncer à ses honoraires en cas d’issue défavorable du procès;
-- f.[^10] il doit être au bénéfice d’une assurance responsabilité civile professionnelle offrant une couverture adaptée à la nature et à l’étendue des risques liés à son activité; la somme couvrant les événements dommageables pour une année doit s’élever au minimum à un million de francs; des sûretés équivalentes peuvent remplacer l’assurance responsabilité civile;
+- f.[^12] il doit être au bénéfice d’une assurance responsabilité civile professionnelle offrant une couverture adaptée à la nature et à l’étendue des risques liés à son activité; la somme couvrant les événements dommageables pour une année doit s’élever au minimum à un million de francs; des sûretés équivalentes peuvent remplacer l’assurance responsabilité civile;
 - g. il est tenu d’accepter les défenses d’office et les mandats d’assistance judiciaire dans le canton au registre duquel il est inscrit;
 - h. il conserve séparément les avoirs qui lui sont confiés et son patrimoine;
 - i. lorsqu’il accepte un mandat, il informe son client des modalités de facturation et le renseigne périodiquement ou à sa demande sur le montant des honoraires dus;
@@ -156,7 +163,7 @@ L’avocat est soumis aux règles professionnelles suivantes:
 
 Chaque canton désigne une autorité chargée de la surveillance des avocats qui pratiquent la représentation en justice sur son territoire.
 
-###### Art. 15[^11] Devoir de communication
+###### Art. 15[^13] Devoir de communication
 
 <sup>1</sup> Les autorités judiciaires et administratives cantonales annoncent sans retard à l’autorité de surveillance de leur canton le défaut d’une condition personnelle au sens de l’art. 8, ou les faits susceptibles de constituer une violation des règles professionnelles.
 
@@ -208,11 +215,11 @@ En cas de violation de la présente loi, l’autorité de surveillance peut pron
 
 <sup>2</sup> L’interdiction temporaire de pratiquer est radiée du registre dix ans après la fin de ses effets.
 
-# Section 4 Prestation de services par les avocats des Etats membres de l’UE ou de l’AELE
+# Section 4 Prestation de services par les avocats des États membres de l’UE ou de l’AELE
 
 ###### Art. 21 Principes
 
-<sup>1</sup> L’avocat ressortissant d’un Etat membre de l’UE ou de l’AELE habilité à exercer dans son Etat de provenance sous l’une des dénominations figurant en annexe peut pratiquer la représentation en justice en Suisse sous la forme de prestation de services.
+<sup>1</sup> L’avocat ressortissant d’un État membre de l’UE ou de l’AELE habilité à exercer dans son État de provenance sous l’une des dénominations figurant en annexe peut pratiquer la représentation en justice en Suisse sous la forme de prestation de services.
 
 <sup>2</sup> L’avocat prestataire de services n’est pas inscrit au registre cantonal des avocats.
 
@@ -226,7 +233,7 @@ Pour les procédures où l’assistance d’un avocat est obligatoire, l’avoca
 
 ###### Art. 24 Titre professionnel
 
-L’avocat prestataire de services fait usage de son titre professionnel d’origine exprimé dans la ou l’une des langues officielles de l’Etat de provenance, accompagné du nom de l’organisme professionnel dont il relève ou de celui de la juridiction auprès de laquelle il est habilité à exercer en application de la législation de cet Etat.
+L’avocat prestataire de services fait usage de son titre professionnel d’origine exprimé dans la ou l’une des langues officielles de l’État de provenance, accompagné du nom de l’organisme professionnel dont il relève ou de celui de la juridiction auprès de laquelle il est habilité à exercer en application de la législation de cet État.
 
 ###### Art. 25 Règles professionnelles
 
@@ -234,37 +241,37 @@ L’avocat prestataire de services est soumis aux règles professionnelles prév
 
 ###### Art. 26 Communication des mesures disciplinaires
 
-L’autorité de surveillance informe l’autorité compétente de l’Etat de provenance des mesures disciplinaires qu’elle a prises à l’encontre de l’avocat prestataire de services.
+L’autorité de surveillance informe l’autorité compétente de l’État de provenance des mesures disciplinaires qu’elle a prises à l’encontre de l’avocat prestataire de services.
 
-# Section 5 Exercice permanent, par les avocats des Etats membres de l’UE ou de l’AELE, de la profession d’avocat sous leur titre d’origine
+# Section 5 Exercice permanent, par les avocats des États membres de l’UE ou de l’AELE, de la profession d’avocat sous leur titre d’origine
 
 ###### Art. 27 Principes
 
-<sup>1</sup> L’avocat ressortissant d’un Etat membre de l’UE ou de l’AELE habilité à exercer dans son Etat de provenance sous un titre figurant en annexe peut pratiquer la représentation en justice en Suisse à titre permanent, sous son titre professionnel d’origine, après s’être inscrit au tableau.
+<sup>1</sup> L’avocat ressortissant d’un État membre de l’UE ou de l’AELE habilité à exercer dans son État de provenance sous un titre figurant en annexe peut pratiquer la représentation en justice en Suisse à titre permanent, sous son titre professionnel d’origine, après s’être inscrit au tableau.
 
 <sup>2</sup> Les art. 23 à 25 sont applicables.
 
 ###### Art. 28 Inscription au tableau
 
-<sup>1</sup> L’autorité de surveillance tient un tableau public des avocats des Etats membres de l’UE ou de l’AELE autorisés à pratiquer la représentation en justice en Suisse de manière permanente sous leur titre d’origine.
+<sup>1</sup> L’autorité de surveillance tient un tableau public des avocats des États membres de l’UE ou de l’AELE autorisés à pratiquer la représentation en justice en Suisse de manière permanente sous leur titre d’origine.
 
-<sup>2</sup> L’avocat s’inscrit auprès de l’autorité de surveillance du canton sur le territoire duquel il a une adresse professionnelle. Il établit sa qualité d’avocat en produisant une attestation de son inscription auprès de l’autorité compétente de son Etat de provenance; cette attestation ne doit pas dater de plus de trois mois.
+<sup>2</sup> L’avocat s’inscrit auprès de l’autorité de surveillance du canton sur le territoire duquel il a une adresse professionnelle. Il établit sa qualité d’avocat en produisant une attestation de son inscription auprès de l’autorité compétente de son État de provenance; cette attestation ne doit pas dater de plus de trois mois.
 
-<sup>3</sup> Après avoir inscrit l’avocat au tableau, l’autorité de surveillance en informe l’autorité compétente de l’Etat de provenance.
+<sup>3</sup> Après avoir inscrit l’avocat au tableau, l’autorité de surveillance en informe l’autorité compétente de l’État de provenance.
 
-###### Art. 29 Coopération avec l’autorité compétente de l’Etat de provenance
+###### Art. 29 Coopération avec l’autorité compétente de l’État de provenance
 
-<sup>1</sup> Avant d’ouvrir une procédure disciplinaire contre un avocat ressortissant d’un Etat membre de l’UE ou de l’AELE exerçant de manière permanente en Suisse sous son titre d’origine, l’autorité de surveillance informe l’autorité compétente de l’Etat de provenance.
+<sup>1</sup> Avant d’ouvrir une procédure disciplinaire contre un avocat ressortissant d’un État membre de l’UE ou de l’AELE exerçant de manière permanente en Suisse sous son titre d’origine, l’autorité de surveillance informe l’autorité compétente de l’État de provenance.
 
-<sup>2</sup> L’autorité de surveillance coopère avec l’autorité compétente de l’Etat de provenance pendant la procédure disciplinaire en lui donnant notamment la possibilité de déposer des observations.
+<sup>2</sup> L’autorité de surveillance coopère avec l’autorité compétente de l’État de provenance pendant la procédure disciplinaire en lui donnant notamment la possibilité de déposer des observations.
 
-# Section 6 Inscription des avocats des Etats membres de l’UE ou de l’AELE au registre cantonal des avocats
+# Section 6 Inscription des avocats des États membres de l’UE ou de l’AELE au registre cantonal des avocats
 
 ###### Art. 30 Principes
 
 <sup>1</sup>
 
-L’avocat ressortissant d’un Etat membre de l’UE ou de l’AELE peut être inscrit à un registre cantonal des avocats sans remplir les conditions prévues à l’art. 7, let. b:
+L’avocat ressortissant d’un État membre de l’UE ou de l’AELE peut être inscrit à un registre cantonal des avocats sans remplir les conditions prévues à l’art. 7, let. b:
 
 - a. s’il a réussi une épreuve d’aptitude (art. 31), ou
 - b.
@@ -274,18 +281,18 @@ L’avocat ressortissant d’un Etat membre de l’UE ou de l’AELE peut être 
 
 <sup>2</sup> Il jouit alors des mêmes droits et obligations qu’un avocat titulaire d’un brevet cantonal inscrit au registre.
 
-###### Art. 31 Epreuve d’aptitude
+###### Art. 31 Épreuve d’aptitude
 
 <sup>1</sup>
 
-Peuvent se présenter à l’épreuve d’aptitude les avocats ressortissants des Etats membres de l’UE ou de l’AELE qui:
+Peuvent se présenter à l’épreuve d’aptitude les avocats ressortissants des États membres de l’UE ou de l’AELE qui:
 
 - a. ont suivi avec succès un cycle d’études d’une durée minimale de trois ans dans une université et, le cas échéant, la formation complémentaire requise en plus de ce cycle d’études, et
-- b. possèdent un diplôme permettant l’exercice de la profession d’avocat dans un Etat membre de l’UE ou de l’AELE.
+- b. possèdent un diplôme permettant l’exercice de la profession d’avocat dans un État membre de l’UE ou de l’AELE.
 
 <sup>2</sup> La commission des examens d’avocat du canton au registre duquel l’avocat souhaite être inscrit lui fait passer une épreuve d’aptitude.
 
-<sup>3</sup> L’épreuve porte sur les matières qui figurent au programme de l’examen cantonal d’accès à la profession d’avocat, et qui sont substantiellement différentes de celles comprises dans le cadre de la formation suivie par le candidat dans son Etat de provenance. Le contenu de l’épreuve est fixé compte tenu également de l’expérience professionnelle du candidat.
+<sup>3</sup> L’épreuve porte sur les matières qui figurent au programme de l’examen cantonal d’accès à la profession d’avocat, et qui sont substantiellement différentes de celles comprises dans le cadre de la formation suivie par le candidat dans son État de provenance. Le contenu de l’épreuve est fixé compte tenu également de l’expérience professionnelle du candidat.
 
 <sup>4</sup> L’épreuve d’aptitude peut être repassée deux fois.
 
@@ -313,7 +320,7 @@ L’avocat peut utiliser, outre le titre professionnel du canton au registre duq
 
 ###### Art. 35 Modification du droit en vigueur
 
-…[^12]
+…[^14]
 
 ###### Art. 36 Droit transitoire
 
@@ -323,17 +330,17 @@ Les titulaires de brevets d’avocat délivrés conformément à l’ancien droi
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Les art. 2, al. 2 et 3, 10, al. 1, let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses Etats membres sur la libre circulation des personnes[^13] entre lui-même en vigueur.
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Les art. 2, al. 2 et 3, 10, al. 1, let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses États membres sur la libre circulation des personnes[^15] entre lui-même en vigueur.
 
-<sup>3</sup> Pour les ressortissants des Etats membres de l’AELE, les art. 2, al. 2 et 3, 10, al. 1, let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si la loi fédérale du 14 décembre 2001 relative aux dispositions concernant la libre circulation des personnes de l’Accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)[^14] entre elle-même en vigueur.[^15]
+<sup>3</sup> Pour les ressortissants des États membres de l’AELE, les art. 2, al. 2 et 3, 10, al. 1, let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si la loi fédérale du 14 décembre 2001 relative aux dispositions concernant la libre circulation des personnes de l’Accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)[^16] entre elle-même en vigueur.[^17]
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juin 2002[^16]
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 2002[^18]
 
 Annexe
 
 (art. 21, al. 1, et 27, al. 1)
 
-# Liste des titres professionnels dans les Etats membres de l’UE et de l’AELE selon les directives 77/249/CEE et 98/5/CE
+# Liste des titres professionnels dans les États membres de l’UE et de l’AELE selon les directives 77/249/CEE et 98/5/CE
 
 Allemagne Rechtsanwalt
 
@@ -400,16 +407,18 @@ Suède Advokat
 [^1]: RS 101
 [^2]: RS 0.142.112.681
 [^3]: FF 1999 5331
-[^4]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er août 2002 (RO 2002 2134; FF 2002 2477).
-[^5]: Nouvelle expression selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er août 2002 (RO 2002 2134; FF 2002 2477). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4399; FF 2005 6207).
-[^7]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4399; FF 2005 6207).
-[^8]: Introduit par le ch. 3 de l’annexe à la LF du 18 juin 2010 sur le numéro d’identification des entreprises, en vigueur depuis le 1er janv. 2011 (RO 2010 4989; FF 2009 7093).
-[^9]: RS 431.03
-[^10]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4399; FF 2005 6207).
-[^11]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4399; FF 2005 6207).
-[^12]: La mod. peut être consultée au RO 2002 863.
-[^13]: RS 0.142.112.681
-[^14]: RO 2002 685. Cette loi est entrée en vigueur le 1er juin 2002.
-[^15]: Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er août 2002 (RO 2002 2134; FF 2002 2477).
-[^16]: ACF du 24 avril 2002
+[^4]: RS 0.142.113.672; FF 2020 1041
+[^5]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de l’Accord entre la Suisse et le Royaume-Uni relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes, en vigueur depuis le 1er mars 2021 (RO 2021 85; FF 2020 989).
+[^6]: Nouvelle expression selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er août 2002 (RO 2002 2134; FF 2002 2477). Il a été tenu compte de cette mod. dans tout le texte.
+[^7]: Introduit par l’annexe ch. 2 de l’AF du 25 sept. 2020 portant approbation et mise en œuvre de l’Accord entre la Suisse et le Royaume-Uni relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes, en vigueur depuis le 1er mars 2021 (RO 2021 85; FF 2020 989).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4399; FF 2005 6207).
+[^9]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4399; FF 2005 6207).
+[^10]: Introduit par l’annexe ch. 3 de la LF du 18 juin 2010 sur le numéro d’identification des entreprises, en vigueur depuis le 1er janv. 2011 (RO 2010 4989; FF 2009 7093).
+[^11]: RS 431.03
+[^12]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4399; FF 2005 6207).
+[^13]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4399; FF 2005 6207).
+[^14]: La mod. peut être consultée au RO 2002 863.
+[^15]: RS 0.142.112.681
+[^16]: RO 2002 685. Cette loi est entrée en vigueur le 1er juin 2002.
+[^17]: Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er août 2002 (RO 2002 2134; FF 2002 2477).
+[^18]: ACF du 24 avril 2002
