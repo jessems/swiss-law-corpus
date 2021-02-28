@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "730.200"
 title: "Gesetz über den Finanzausgleich im Kanton Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51430/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9755"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über den Finanzausgleich im Kanton Graubünden
 (Finanzausgleichsgesetz, FAG)
-Vom 5. Dezember 2013 (Stand 1. Januar 2016)
+Vom 5. Dezember 2013 (Stand 1. März 2021)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 und Art. 96 der Kantonsverfassung2),
@@ -31,10 +31,8 @@ Soziales sowie den individuellen Härteausgleich für besondere Lasten.
 Es regelt im Weiteren:
 a)
 die Beiträge zur Förderung von Gemeindezusammenschlüssen;
-b)
-den Vollzug und die Analyse über die Wirksamkeit des Finanzausgleichs;
-c)
-den befristeten Ausgleich im Zusammenhang mit der Reform des Finanzausgleichs im Kanton Graubünden (FA-Reform).
+b) * den Vollzug und die Analyse über die Wirksamkeit des Finanzausgleichs.
+c) * …
 Art. 2
 Ziele
 1
@@ -45,7 +43,8 @@ b)
 die Unterschiede in der finanziellen Leistungsfähigkeit und Steuerbelastung
 zwischen den Gemeinden verringern;
 c)
-den Gemeinden eine Grundausstattung mit finanziellen Ressourcen gewährleisten;
+den Gemeinden eine Grundausstattung mit finanziellen Ressourcen
+gewährleisten;
 1)
 2)
 3)
@@ -86,30 +85,26 @@ Ressourcenpotenzial
 Das Ressourcenpotenzial einer Gemeinde entspricht ihren fiskalisch ausschöpfbaren Ressourcen sowie ihren Wasserzinserträgen.
 2
 Es wird berechnet auf der Grundlage:
-a)
-der Einkommens- und Vermögenssteuern der natürlichen Personen gemäss
-einfacher Kantonssteuer zu 100 Prozent;
-b)
-der Gewinn- und Kapitalsteuern der juristischen Personen gemäss einfacher
-Kantonssteuer zu 100 Prozent;
-c)
-der Quellensteuern, der Liquidationsgewinnsteuern und der Aufwandsteuern
-gemäss einfacher Kantonssteuer zu 100 Prozent;
-d)
-der Grund- und Liegenschaftensteuern zu maximal 1,5 Promille sowie
-e)
-der Netto-Wasserzinsen zu 100 Prozent einschliesslich der Abgeltungsleistungen für Einbussen der Wasserkraftnutzung.
+a) * der Einkommens- und Vermögenssteuern einschliesslich Liquidationsgewinnsteuern und Aufwandsteuern der natürlichen Personen gemäss einfacher
+Kantonssteuer zu 100 Prozent sowie der Quellensteuern gemäss dem vom
+Grossen Rat festgelegten Steuerfuss;
+b) * der Gewinn- und Kapitalsteuern der juristischen Personen gemäss dem vom
+Grossen Rat festgelegten Steuerfuss;
+c) * …
+d) * der Steuerwerte der Liegenschaften zu maximal 1,5 Promille; sowie
+e) * der Netto-Wasserzinsen einschliesslich der Abgeltungsleistungen für Einbussen der Wasserkraftnutzung.
 3
-Der Durchschnitt des Ressourcenpotenzials sämtlicher Gemeinden pro massgebende Person entspricht dem Indexwert von 100 Punkten. Gemeinden mit einem Index wert über 100 Punkten gelten als ressourcenstark. Gemeinden mit einem Indexwert
+Der Durchschnitt des Ressourcenpotenzials sämtlicher Gemeinden pro massgebende Person entspricht dem Indexwert von 100 Punkten. Gemeinden mit einem Indexwert über 100 Punkten gelten als ressourcenstark. Gemeinden mit einem Indexwert
 unter 100 Punkten gelten als ressourcenschwach.
-4
-Erhält eine ressourcenschwache Gemeinde jährlich wiederkehrende Konzessionserträge von mehr als 50 Prozent ihres Ressourcenpotenzials, so werden diese Erträge
-bis zu einem Indexwert von 100 Punkten angerechnet.
+
 2
 
 730.200
-5
+4
 
+Erhält eine ressourcenschwache Gemeinde jährlich wiederkehrende Konzessionserträge von mehr als 50 Prozent ihres Ressourcenpotenzials, so werden diese Erträge
+bis zu einem Indexwert von 100 Punkten angerechnet.
+5
 Die Berechnung des Ressourcenpotenzials sowie des Ressourcenindexes erfolgt
 jährlich auf der Grundlage des Durchschnitts der letzten zwei verfügbaren Jahre,
 einschliesslich der Nachträge aus den vorangehenden Jahren.
@@ -158,25 +153,24 @@ Der Ausgleich bemisst sich nach folgenden drei Masszahlen:
 a)
 Anzahl Einwohner in dispersen Siedlungen und Bevölkerungsdichte aufgrund
 der produktiven Fläche pro Einwohner (Besiedlungsstruktur);
-b)
-Länge der Gemeindestrassen und Kantonsstrassen innerorts pro Einwohner
-nach Kostenkategorien gewichtet (Strassenlängen);
-c)
-Anzahl Schüler pro Einwohner (Schülerquote).
 
 3
 
 730.200
-3
+b)
 
+Länge der Gemeindestrassen und Kantonsstrassen innerorts pro Einwohner
+nach Kostenkategorien gewichtet (Strassenlängen);
+c)
+Anzahl Schüler pro Einwohner (Schülerquote).
+3
 Die Masszahlen werden je in eine Indexzahl umgerechnet und auf eine vergleichbare Basis gesetzt. Der Gesamtindex entspricht dem arithmetischen Mittel aus den
 drei Masszahlen.
 4
 Die Verteilung der Mittel auf die Gemeinden erfolgt unter Berücksichtigung eines
 Anteils von maximal 10 Prozent des Ressourcenpotenzials gemäss Artikel 4.
 5
-Die Mittel aufgrund der Masszahl Schülerquote werden separat ausgewiesen und
-ergänzend zu den Regelschulpauschalen gemäss Schulgesetz ausgerichtet.
+…*
 6
 Für Gemeinden, die sich zusammenschliessen, kann die Regierung die Ausgleichsbeiträge für eine Übergangsfrist von maximal 10 Jahren auf dem bisherigen Niveau
 zusichern.
@@ -189,7 +183,7 @@ Der Kanton gewährt den Gemeinden, die im Bereich der materiellen Sozialhilfe
 Der Ausgleich bemisst sich nach den Nettoaufwendungen der Gemeinden aufgrund
 von Leistungen gemäss:
 a)
-Gesetz über die Unterstützung Bedürftiger 1);
+Gesetz über die Unterstützung Bedürftiger1);
 b)
 Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder2).
 3
@@ -211,11 +205,10 @@ von 7,5 bis 9 Prozent des Ressourcenpotenzials: 80 Prozent;
 f)
 ab dem 9. Prozent des Ressourcenpotenzials: 100 Prozent.
 5
-Die Regierung erhöht die Ausgleichsschwellen gemäss Absatz 4 um je einen Pro zentpunkt, sofern das Total der Einwohner in den Ausgleichsgemeinden 50 Prozent
+Die Regierung erhöht die Ausgleichsschwellen gemäss Absatz 4 um je einen Prozentpunkt, sofern das Total der Einwohner in den Ausgleichsgemeinden 50 Prozent
 der Gesamteinwohner des Kantons übertrifft.
 6
-Die Nettoaufwendungen werden auf Gesuch der Gemeinden hin jeweils im Folge jahr festgelegt und ausgeglichen.
-
+Die Nettoaufwendungen werden auf Gesuch der Gemeinden hin jeweils im Folgejahr festgelegt und ausgeglichen.
 1)
 2)
 
@@ -225,6 +218,10 @@ BR 546.250
 BR 215.050
 
 730.200
+7
+
+Die Gemeinden sind für ungerechtfertigte Beiträge rückzahlungspflichtig. Eine
+Rückforderung hat innerhalb von drei Jahren nach der ordentlichen Beschlussfassung des Lastenausgleichs Soziales zu erfolgen. *
 Art. 9
 Individueller Härteausgleich für besondere Lasten
 1
@@ -258,6 +255,14 @@ Prozent der Gemeindebeiträge.
 3
 Bei fehlendem Vermögen der Spezialfinanzierung sind Vorschüsse aus allgemeinen
 Staatsmitteln nur vorübergehend und höchstens bis zur Höhe der letzten Mittelzuweisung zulässig.
+
+1)
+
+BR 710.100 und BR 710.110
+
+5
+
+730.200
 Art. 11
 Dotierung der Mittel
 1
@@ -266,19 +271,10 @@ a)
 den Beitragssatz zur Finanzierung des Ressourcenausgleichs durch die ressourcenstarken Gemeinden gemäss Artikel 5 Absatz 2;
 b)
 den Prozentsatz für die minimale Ressourcenausstattung der ressourcenschwachen Gemeinden gemäss Artikel 6 Absatz 3;
-1)
-
-BR 710.100 und BR 710.110
-
-5
-
-730.200
 c)
-d)
-
 das Gesamtvolumen für den Gebirgs- und Schullastenausgleich gemäss Artikel 7. Dieses beträgt 70 bis 100 Prozent der Mittel für den Ressourcenausgleich;
+d)
 das Gesamtvolumen für den individuellen Härteausgleich für besondere Lasten gemäss Artikel 9.
-
 Art. 12
 Verteilung der Mittel
 1
@@ -286,15 +282,13 @@ Die Regierung legt die Verteilung der Beiträge auf die Gemeinden für den Resso
 2
 Die Berechnungen basieren auf den jeweils neusten verfügbaren Datengrundlagen.
 3
-Die Beiträge des Ressourcen-, Gebirgs- und Schullastenausgleichs werden den
-Gemeinden ohne Zweckbindung ausgerichtet. Die Lastenausgleichsmittel aufgrund
-der Masszahl Schülerquote gemäss Artikel 7 Absatz 5 sind dem Volksschulbereich
-zuzurechnen.
+Die Beiträge des Ressourcenausgleichs, des Gebirgs- und Schullastenausgleichs
+werden den Gemeinden ohne Zweckbindung ausgerichtet. *
 Art. 13
 Teilzahlungen
 1
 Der Kanton entrichtet den Gemeinden die Beiträge für den Ressourcenausgleich
-und den Gebirgs- und Schullastenausgleich in zwei gleich grossen Teilzahlungen jeweils im Juni und Dezember. Davon ausgenommen sind die Beiträge gemäss Artikel 7 Absatz 5.
+und den Gebirgs- und Schullastenausgleich in zwei gleich grossen Teilzahlungen jeweils im Juni und Dezember. *
 2
 Die ressourcenstarken Gemeinden haben ihre Beiträge für den Ressourcenausgleich ebenfalls in zwei gleich grossen Zahlungen jeweils im Juni und Dezember zu
 entrichten.
@@ -319,6 +313,15 @@ für den Vollzug dieses Gesetzes nötigen Datengrundlagen mit.
 6
 
 730.200
+Art. 15a *
+Fehlerhafte Berechnungen
+1
+Eine fehlerhafte Berechnung des Ressourcenausgleichs sowie des Gebirgs- und
+Schullastenausgleichs wird im Nachhinein nur dann korrigiert, wenn bei mehr als einem Zehntel der Gemeinden eine Abweichung von mehr als einem Prozent der entsprechenden Beiträge festgestellt wird.
+2
+Es werden nur Berechnungen korrigiert, deren Fehlerhaftigkeit innerhalb von sechs
+Monaten, nachdem die Berechnungen formell beschlossen worden sind, festgestellt
+werden.
 Art. 16
 Wirksamkeitsanalyse
 1
@@ -333,33 +336,25 @@ Art. 17
 
 Aufhebung und Änderung von Erlassen1)
 
-Art. 18
+Art. 18 *
 
-Übergangsbestimmungen
-1. FA-Globalbilanz
-1
-Die finanziellen Auswirkungen der FA-Reform für die einzelnen Gemeinden werden in einer Globalbilanz (FA-Globalbilanz) zusammengefasst.
-2
-Die FA-Globalbilanz berücksichtigt:
-a)
-die Neugestaltung des Finanzausgleichs;
-b)
-die neue Finanzierungaufteilung zwischen dem Kanton und den Gemeinden
-bei den bisherigen Verbundaufgaben aufgrund des FA-Mantelgesetzes und der
-FA-Mantelverordnung.
-3
-Die Berechnungen basieren im Bereich der Laufenden Rechnung auf dem Durchschnitt der Jahre 2010 und 2011. Im Investitionsbereich wird vom Durchschnitt der
-Jahre 2006 bis 2011 ausgegangen.
-Art. 19
-2. Befristeter Ausgleich infolge des Systemwechsels
-1
-Der Kanton gewährt ressourcenschwachen Gemeinden mit einem durchschnittlichen Steuerfuss in den Jahren 2008 bis 2012 von mindestens 105 Prozent und mit einer Mehrbelastung durch die Einführung der FA-Reform während einer Dauer von
-längstens fünf Jahren einen Ausgleichsbeitrag.
-2
-Der Ausgleichsbeitrag ergänzt den Ressourcenausgleich. Er erhöht die massgebenden Ressourcen der betroffenen Gemeinden auf die vorgegebene Ausgleichsschwelle. Die Ausgleichsschwelle entspricht im ersten Jahr nach Inkrafttreten dieses Gesetzes 90 Prozent des durchschnittlichen Ressourcenpotenzials sämtlicher Gemeinden
-(Indexwert von 90 Punkten). Die Ausgleichsschwelle reduziert sich in den Folgejahren um jährlich fünf Prozentpunkte.
-3
-Massgebend für den Umfang der Mehrbelastung durch die Einführung der FAReform ist die FA-Globalbilanz.
+…
+
+Art. 19 *
+
+…
+
+Art. 20 *
+
+…
+
+Art. 21 *
+
+…
+
+Art. 22 *
+
+…
 
 1)
 
@@ -368,39 +363,6 @@ Massgebend für den Umfang der Mehrbelastung durch die Einführung der FAReform 
 7
 
 730.200
-4
-
-Die Gemeinden werden nach Massgabe der Mehrbelastung pro Einwohner in zwei
-Gruppen eingeteilt. Die Gemeinden in der Gruppe zwei erhalten einen um 50 Prozent reduzierten Beitrag. Ausgeglichen wird für sämtliche Gemeinden höchstens die
-Mehrbelastung gemäss der FA-Globalbilanz. Die Zuteilung der Gemeinden in die
-zwei Ausgleichsgruppen ist im Anhang dieses Gesetzes festgelegt.
-Art. 20
-3. Nachträge aus bisheriger Finanzierung
-1
-Die Nachträge betreffend die Zuschlagssteuer, die Finanzierungsbeiträge von
-Kanton und Gemeinden sowie den Anteil am Steuerertrag der Domizil- und Holdinggesellschaften sowie der Familienstiftungen werden über die Spezialfinanzierung Finanzausgleich abgerechnet.
-Art. 21
-4. Abrechnung nachschüssiger Zahlungen
-1
-Die bis zum Zeitpunkt des Inkrafttretens dieses Gesetzes noch nicht geleisteten
-Zahlungen an erbrachte Leistungen zwischen dem Kanton und den Gemeinden in
-den von der FA-Reform betroffenen Aufgabenbereichen werden gemäss bisherigem
-Modus abgerechnet und ausgerichtet.
-Art. 22
-5. Abgrenzung der Beiträge an Schulen
-1
-Die durch die FA-Reform betroffenen Kantonsbeiträge an die Schulträgerschaften
-gemäss Schulgesetz für das im Zeitpunkt des Inkrafttretens des FA-Mantelgesetzes
-laufende Schuljahr werden für den Zeitraum von Mitte August bis Ende Dezember
-nach altem Recht ausgerichtet.
-2
-Die Gemeindebeiträge an die ausserkantonalen Berufsfachschulen gemäss Gesetz
-über die Berufsbildung und weiterführende Bildungsangebote für das im Zeitpunkt
-des Inkrafttretens des FA-Mantelgesetzes laufende Schuljahr werden für den Zeitraum von Mitte August bis Ende Dezember nach altem Recht ausgerichtet.
-3
-Die Gemeindebeiträge an die Mittelschulen gemäss Mittelschulgesetz für das im
-Zeitpunkt des Inkrafttretens des FA-Mantelgesetzes laufende Schuljahr werden für
-den Zeitraum von Anfang Januar bis Mitte August nach neuem Recht ausgerichtet.
 Art. 23
 6. Offene Beitragsverpflichtungen
 1
@@ -410,10 +372,6 @@ für welche ein den Vorgaben des zuständigen Amtes entsprechendes Beitragsgesuc
 vor Inkrafttreten dieses Gesetzes eingereicht wurde und die Abrechnungen für die
 realisierten Investitionen bis spätestens Ende 2019 unterbreitet werden. Ansprüche
 aus Beitragszusicherungen für öffentliche Werke im Zusammenhang mit Gemeindezusammenschlüssen werden uneingeschränkt abgegolten.
-
-8
-
-730.200
 Art. 24
 Inkrafttreten
 1
@@ -423,50 +381,220 @@ setzen.
 
 1)
 
+8
+
 Mit RB vom 18. November 2014 mit Ausnahme von Artikel 17 Absatz 2 auf den 1. Januar
 2016 in Kraft gesetzt. Artikel 17 Absatz 2 tritt am 1. Januar 2015 in Kraft.
-
-9
 
 730.200
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 05.12.2013
-
-10
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
 
 Inkrafttreten
 01.01.2016
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Element
 Erlass
+Art. 1 Abs. 2, b)
+Art. 1 Abs. 2, c)
+Art. 4 Abs. 2, a)
+Art. 4 Abs. 2, b)
+Art. 4 Abs. 2, c)
+Art. 4 Abs. 2, d)
+Art. 4 Abs. 2, e)
+Art. 7 Abs. 5
+Art. 8 Abs. 7
+Art. 12 Abs. 3
+Art. 13 Abs. 1
+Art. 15a
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2014-031
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+
+9
 
 730.200
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 2, b)
+Art. 1 Abs. 2, c)
+Art. 4 Abs. 2, a)
+Art. 4 Abs. 2, b)
+Art. 4 Abs. 2, c)
+Art. 4 Abs. 2, d)
+Art. 4 Abs. 2, e)
+Art. 7 Abs. 5
+Art. 8 Abs. 7
+Art. 12 Abs. 3
+Art. 13 Abs. 1
+Art. 15a
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
+
+10
 
 Beschluss
 05.12.2013
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
+19.10.2020
 
 Inkrafttreten
 01.01.2016
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2014-031
-
-11
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
 
 730.200-A1
 

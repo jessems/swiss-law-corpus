@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "730.200"
 title: "Gesetz über den Finanzausgleich im Kanton Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51430/rm"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200081/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9755"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart la gulivaziun da finanzas en il chantun
 Grischun (lescha davart la gulivaziun da finanzas, LGF)
-dals 05-12-2013 (versiun dals 01-01-2016)
+dals 05-12-2013 (versiun dals 01-03-2021)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 31 al. 1 e 96 da la constituziun chantunala 2),
@@ -32,11 +32,8 @@ gulivaziun individuala d'inegualitads per grevezzas spezialas.
 Ella regla plinavant:
 a)
 las contribuziuns per promover fusiuns da vischnancas;
-b)
-l'execuziun e la controlla da l'efficacitad da la gulivaziun da finanzas;
-c)
-la gulivaziun limitada en connex cun la refurma da la gulivaziun da finanzas
-en il chantun Grischun (refurma da la GF).
+b) * l'execuziun e l'analisa da l'efficacitad da la gulivaziun da finanzas.
+c) * …
 Art. 2
 Finamiras
 1
@@ -96,21 +93,16 @@ Il potenzial da resursas d'ina vischnanca correspunda a las resursas ch'ella po
 prelevar or da sias taglias sco er als retgavs da ses tschains d'aua.
 2
 El vegn calculà sin la basa da:
-a)
-las taglias sin las entradas e sin la facultad da las persunas natiralas tenor la
-taglia chantunala simpla a 100 pertschient;
-b)
-las taglias sin il gudogn e sin il chapital da las persunas giuridicas tenor la
-taglia chantunala simpla a 100 pertschient;
-c)
-las taglias a la funtauna, las taglias sin il gudogn da liquidaziun e las taglias
-sin las expensas tenor la taglia chantunala simpla a 100 pertschient;
-d)
-las taglias funsilas e las taglias sin immobiglias a maximalmain 1,5 promil;
-sco er
-e)
-ils tschains d'aua nets a 100 pertschient inclusiv las prestaziuns da
-cumpensaziun per las perditas da l'utilisaziun da la forza idraulica.
+a) * las taglias sin las entradas e sin la facultad inclusiv las taglias sin il gudogn da
+liquidaziun e las taglias sin las expensas da las persunas natiralas tenor la
+taglia chantunala simpla a 100 pertschient sco er las taglias a la funtauna tenor
+il pe da taglia fixà dal Cussegl grond;
+b) * las taglias sin il gudogn e sin il chapital da las persunas giuridicas tenor il pe
+da taglia fixà dal Cussegl grond;
+c) * …
+d) * las valurs fiscalas da las immobiglias a maximalmain 1,5 promil; sco er
+e) * ils tschains d'aua nets inclusiv las prestaziuns da cumpensaziun per las
+perditas da l'utilisaziun da la forza idraulica.
 3
 La media dal potenzial da resursas da tut las vischnancas per persuna decisiva
 correspunda a la valur d'index da 100 puncts. Vischnancas cun ina valur d'index da
@@ -192,9 +184,7 @@ cumparegliabla. L'index total correspunda a la media aritmetica dals trais factu
 Ils meds finanzials vegnan repartids sin las vischnancas resguardond ina part da 10
 pertschient dal potenzial da resursas tenor l'artitgel 4.
 5
-Ils meds finanzials pervia da la quota da scolaras e scolars vegnan cumprovads
-separadamain e cumpletteschan las pauschalas per la scola regulara tenor la lescha
-da scola.
+…*
 6
 Per vischnancas che fusiuneschan po la regenza garantir las contribuziuns da
 gulivaziun al nivel vertent durant in termin transitoric da maximalmain 10 onns.
@@ -207,7 +197,7 @@ grevezza sproporziunada en il sectur da l'agid social material.
 La gulivaziun vegn calculada tenor las expensas nettas da las vischnancas sin basa
 da prestaziuns tenor:
 a)
-la lescha davart il sustegn da persunas basegnusas 1);
+la lescha davart il sustegn da persunas basegnusas1);
 b)
 l'ordinaziun davart il pajament anticipà da contribuziuns al mantegniment per
 uffants cun dretg da mantegniment2).
@@ -239,6 +229,10 @@ surpassa 50 pertschient dal total d'abitantas e d'abitants dal chantun.
 6
 Sin dumonda da las vischnancas vegnan las expensas nettas fixadas e gulivadas
 mintgamai l'onn suandant.
+7
+Las vischnancas èn obligadas da restituir contribuziuns nungiustifitgadas. Ina
+dumonda da restituziun sto vegnir fatga entaifer 3 onns suenter che la gulivaziun da
+las grevezzas socialas è vegnida concludida sin via ordinaria. *
 1)
 2)
 
@@ -329,17 +323,15 @@ spezialas. Sia decisiun è definitiva.
 Las calculaziuns sa basan sin las datas las pli novas che stattan mintgamai a
 disposiziun.
 3
-Las contribuziuns da la gulivaziun da las resursas e da las grevezzas geografictopograficas e da scola vegnan pajadas a las vischnancas senza esser liadas ad in
-intent. Ils meds finanzials da la gulivaziun da las grevezzas pervia dal factur "quota
-da scolaras e scolars" tenor l'artitgel 7 alinea 5 ston vegnir quintadas vitiers al sectur
-da la scola populara.
+Las contribuziuns da la gulivaziun da las resursas e da la gulivaziun da las
+grevezzas geografic-topograficas e da scola vegnan pajadas a las vischnancas senza
+esser liadas ad in intent. *
 Art. 13
 Pajaments parzials
 1
 Il chantun paja a las vischnancas las contribuziuns per la gulivaziun da las resursas
 e per la gulivaziun da las grevezzas geografic-topograficas e da scola en dus
-pajaments parzials da medema grondezza mintgamai il zercladur ed il december.
-Exceptadas da quai èn las contribuziuns tenor l'artitgel 7 alinea 5.
+pajaments parzials da medema grondezza mintgamai il zercladur ed il december. *
 2
 Las vischnancas cun bleras resursas ston er pajar lur contribuziuns a la gulivaziun
 da las resursas en dus pajaments da medema grondezza mintgamai il zercladur ed il
@@ -364,6 +356,16 @@ Obligaziun da cooperar
 1
 Ils posts da servetsch chantunals e las vischnancas coopereschan per elavurar las
 basas da datas ch'èn necessarias per exequir questa lescha.
+Art. 15a *
+Calculaziuns incorrectas
+1
+Ina calculaziun incorrecta da la gulivaziun da las resursas sco er da la gulivaziun da
+las grevezzas geografic-topograficas e da scola vegn curregida posteriuramain mo,
+sch'i vegn constatada ina divergenza da passa 1 pertschient da las contribuziuns
+correspundentas tar pli ch'in 10avel da las vischnancas.
+2
+Curregidas vegnan mo calculaziuns, da las qualas l'incorrectadad vegn constatada
+entaifer 6 mais suenter che las calculaziuns èn vegnidas concludidas formalmain.
 Art. 16
 Analisa da l'efficacitad
 1
@@ -380,93 +382,31 @@ Art. 17
 
 Aboliziun e midada da relaschs1)
 
-Art. 18
+Art. 18 *
 
-Disposiziuns transitoricas
-1. bilantscha globala da la GF
-1
-Las consequenzas finanzialas da la refurma da la GF per las singulas vischnancas
-vegnan resumadas en ina bilantscha globala (bilantscha globala da la GF).
-2
-La bilantscha globala da la GF resguarda:
-a)
-la nova concepziun da la gulivaziun da finanzas;
-b)
-la nova repartiziun da la finanziaziun tranter il chantun e las vischnancas en
-las incumbensas communablas vertentas sin fundament da la lescha generala
-davart la refurma da la GF e sin fundament da l'ordinaziun generala da la
-refurma da la GF.
-3
-Per il quint current sa basan las calculaziuns sin la media dals onns 2010 e 2011.
-Per las investiziuns vegni sa basà sin la media dals onns 2006 fin 2011.
-Art. 19
-2. gulivaziun limitada pervia da la midada dal sistem
-1
-A las vischnancas cun paucas resursas che han in pe da taglia mesaun d'almain 105
-pertschient durant ils onns 2008 fin 2012 e che han ina grevezza supplementara
-pervia da l'introducziun da la refurma da la GF conceda il chantun ina contribuziun
-da gulivaziun durant maximalmain 5 onns.
+…
+
+Art. 19 *
+
+…
+
+Art. 20 *
+
+…
+
+Art. 21 *
+
+…
+
+Art. 22 *
+
+…
 
 1)
 
 Las midadas e las aboliziuns dal dretg vertent na vegnan betg menziunadas.
 
 7
-
-730.200
-2
-
-La contribuziun da gulivaziun cumplettescha la gulivaziun da las resursas. Ella
-augmenta las resursas decisivas da las vischnancas pertutgadas a la limita da
-gulivaziun prescritta. La limita da gulivaziun correspunda l'emprim onn suenter
-l'entrada en vigur da questa lescha a 90 pertschient da la media dal potenzial da
-resursas da tut las vischnancas (valur d'index da 90 puncts). La limita da gulivaziun
-sa reducescha durant ils onns suandants per annualmain 5 puncts procentuals.
-3
-La bilantscha globala da la GF è decisiva per la dimensiun da la grevezza
-supplementara che resulta tras l'introducziun da la refurma da la GF.
-4
-Las vischnancas vegnan divididas en 2 gruppas a norma da la grevezza
-supplementara per abitanta u abitant. Las vischnancas da la gruppa 2 survegnan ina
-contribuziun reducida per 50 pertschient. Per tut las vischnancas vegn gulivada la
-grevezza supplementara maximalmain tenor la bilantscha globala da la GF.
-L'attribuziun da las vischnancas en 2 gruppas da gulivaziun è fixada en l'agiunta a
-questa lescha.
-Art. 20
-3. supplements or da la finanziaziun vertenta
-1
-Ils supplements concernent la taglia supplementara, concernent las contribuziuns
-da finanziaziun dal chantun e da las vischnancas sco er concernent la quota vi dal
-retgav fiscal da las societads da domicil e da holding e da las fundaziuns da famiglia
-vegnan scuntradas sur la finanziaziun speziala "gulivaziun da finanzas".
-Art. 21
-4. quintar giu pajaments posteriurs
-1
-Sche prestaziuns ch'èn vegnidas furnidas tranter il chantun e las vischnancas en ils
-champs d'incumbensa ch'èn pertutgads da la refurma da la GF n'èn betg anc
-vegnidas pajadas fin il mument che questa lescha entra en vigur, vegnan ils
-pajaments da questas prestaziuns quintads giu e pajads tenor il modus vertent.
-Art. 22
-5. limitaziun da las contribuziuns a scolas
-1
-Las contribuziuns chantunalas ch'èn pertutgadas da la refurma da la GF, che van a
-favur da las instituziuns ch'èn responsablas per la scola tenor la lescha da scola e che
-valan per l'onn da scola vertent il mument da l'entrada en vigur da la lescha generala
-davart la refurma da la GF, vegnan pajadas per la perioda da mez avust fin la fin da
-december tenor il dretg vegl.
-2
-Las contribuziuns communalas a las scolas professiunalas spezialisadas
-extrachantunalas tenor la lescha davart la furmaziun professiunala e purschidas da
-furmaziun cuntinuanta che valan per l'onn da scola vertent il mument da l'entrada en
-vigur da la lescha generala davart la refurma da la GF, vegnan pajadas per la perioda
-da mez avust fin la fin da december tenor il dretg vegl.
-3
-Las contribuziuns communalas a las scolas medias tenor la lescha davart las scolas
-medias che valan per l'onn da scola vertent il mument da l'entrada en vigur da la
-lescha generala davart la refurma da la GF, vegnan pajadas per la perioda dal
-cumenzament da schaner fin mez avust tenor il dretg nov.
-
-8
 
 730.200
 Art. 23
@@ -488,50 +428,220 @@ en vigur retroactivamain l'artitgel 17 alinea 2, il pli baud per il 1. da schane
 
 1)
 
+8
+
 Messa en vigur cun CR dals 18 da november 2014 per il 1. da schaner 2016 cun excepziun
 da l'artitgel 17 alinea 2. L'artitgel 17 entra en vigur il 1. da schaner 2015.
-
-9
 
 730.200
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 05-12-2013
-
-10
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
 
 Entrada en vigur
 01-01-2016
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
 
 Element
 relasch
+Art. 1 al. 2, b)
+Art. 1 al. 2, c)
+Art. 4 al. 2, a)
+Art. 4 al. 2, b)
+Art. 4 al. 2, c)
+Art. 4 al. 2, d)
+Art. 4 al. 2, e)
+Art. 7 al. 5
+Art. 8 al. 7
+Art. 12 al. 3
+Art. 13 al. 1
+Art. 15a
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
 
 Modificaziun
 emprima versiun
+midada
+aboliziun
+midada
+midada
+aboliziun
+midada
+midada
+aboliziun
+integraziun
+midada
+midada
+integraziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
 
 Publicaziun en la CUL
 2014-031
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+
+9
 
 730.200
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 2, b)
+Art. 1 al. 2, c)
+Art. 4 al. 2, a)
+Art. 4 al. 2, b)
+Art. 4 al. 2, c)
+Art. 4 al. 2, d)
+Art. 4 al. 2, e)
+Art. 7 al. 5
+Art. 8 al. 7
+Art. 12 al. 3
+Art. 13 al. 1
+Art. 15a
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
+
+10
 
 Conclus
 05-12-2013
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
+19-10-2020
 
 Entrada en vigur
 01-01-2016
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
+01-03-2021
 
 Modificaziun
 emprima versiun
+midada
+aboliziun
+midada
+midada
+aboliziun
+midada
+midada
+aboliziun
+integraziun
+midada
+midada
+integraziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
 
 Publicaziun en la CUL
 2014-031
-
-11
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
+2021-005
 
 730.200-A1
 
