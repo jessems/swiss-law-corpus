@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "643.212"
-title: "Reglement über die Notengebung an den berufsbildenden Schulen des Kantons Basel-Landschaft"
+title: "Reglement über die Notengebung an den berufsbildenden Schulen des Kantons Basel-Landschaft --> 640.214"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/16108/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/222043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3748"
 format: "pdf"
 ---
@@ -13,13 +13,12 @@ format: "pdf"
 
 643.212
 
-Reglement über die Notengebung an den
-berufsbildenden Schulen des Kantons Basel-Landschaft
-Vom 15. Mai 2007 (Stand 1. August 2007)
-
-Die Bildungs-, Kultur- und Sportdirektion, gestützt auf § 14 der Verordnung
-vom 9. November 20041) über Beurteilung, Beförderung, Zeugnis und Übertritt
-(VO BBZ), beschliesst auf Antrag des Amtes für Berufsbildung und Berufsbera tung:
+Reglement über die Notengebung an den berufsbildenden
+Schulen des Kantons Basel-Landschaft
+Vom 15. Mai 2007 (Stand 1. März 2021)
+Die Bildungs-, Kultur- und Sportdirektion,
+gestützt auf § 17 der Verordnung über die schulische Laufbahn (Laufbahnverordnung) vom 11. Juni 20131),
+beschliesst auf Antrag des Amtes für Berufsbildung und Berufsberatung:
 § 1
 Gegenstand
 1
@@ -50,8 +49,7 @@ Fähigkeiten und Fertigkeiten, sowie überprüfbare Kompetenzen und Haltungen.
 2
 Die QNW während des Semesters werden mit ganzen, halben, Viertels- oder
 Zehntelsnoten bewertet.
-
-1) GS 35.273, SGS 640.21
+1) SGS 640.21
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -61,10 +59,10 @@ GS 36.0253
 
 643.212
 
+Der Durchschnitt aller Noten von QNW wird für die Zeugnisnote auf die
+nächste halbe Note gerundet; ergibt sich eine Viertelsnote, so ist die Zeugnis note aufzurunden.
 3
 
-Der Durchschnitt aller Noten von QNW wird für die Zeugnisnote auf die
-nächste halbe Note gerundet; ergibt sich eine Viertelsnote, so ist die Zeugnisnote aufzurunden.
 § 4
 Leistungsbeurteilung
 1
@@ -87,38 +85,47 @@ Sehr schwach / Nicht ausgeführt = 1
 § 5
 Qualifikationsnachweise (QNW)
 1
-Es bestehen folgende Methoden von Qualifikationsnachweisen
+Es bestehen folgende Methoden von Qualifikationsnachweisen:
 a.
-Einzelarbeiten
+Einzelarbeiten;
 b.
-Gruppenarbeiten
+Gruppenarbeiten.
 2
-Es bestehen folgende Arten von Qualifikationsnachweisen
+Es bestehen folgende Arten von Qualifikationsnachweisen:
 a.
-Schriftliche Arbeiten
+schriftliche Arbeiten;
 b.
-Praktische und gestalterische Arbeiten
+praktische und gestalterische Arbeiten;
 c.
-Mündliche Nachweise und Referate
+mündliche Nachweise und Referate;
 d.
-Ergebnisse der Hausaufgaben
+Ergebnisse der Hausaufgaben;
 e.
-Semesterarbeiten
-§ 6
-
-Gewichtung der Qualifikationsnachweise (QNW) und Streichung von Noten
-1
-Die Arbeiten gemäss § 5 werden benotet und können entsprechend den Absätzen 3 und 4 gewichtet werden.
-2
-Vor Ansetzung des QNW sind der Umfang des QNW-Stoffes und die Gewichtung der Note bekannt zu geben.
+Semesterarbeiten.
 3
-Die Gewichtung einer einzelnen QNW-Note darf nicht mehr als 50% der Semesternote ausmachen.
+Es bestehen folgende Durchführungsformen von Qualifikationsnachweisen: *
+a.
+analog;
+b.
+digital.
 4
-Die Streichung von Noten ist zulässig, wenn sie auf die ganze Klasse oder
-den ganzen Kurs angewandt wird.
+Kommen digitale Tools zum Einsatz, die besondere Risiken mit sich bringen,
+müssen diese vorgängig den datenschutzrechtlichen Prüfprozess gemäss § 12
+IDG2) durchlaufen. *
 5
-Zusatzarbeiten, die zu zählenden Noten führen, müssen der ganzen Klasse
-angeboten werden.
+Die Schulen definieren im Rahmen ihres pädagogischen Konzepts ihres
+Schulprogramms folgende Eckpfeiler für Qualifikationsnachweise: *
+a.
+Prüfungsinhalte und Anforderungsniveau;
+b.
+Ausgestaltungsform der analogen Qualifikationsnachweise;
+c.
+Ausgestaltungsform der digitalen Qualifikationsnachweise;
+d.
+IT-Infrastruktur für die jeweiligen Prüfungsformen;
+e.
+alternative Leistungserhebung bei Störung der IT-Infrastruktur;
+2) SGS 162
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -128,34 +135,63 @@ GS 36.0253
 
 643.212
 
+f.
+
+Form der eidesstattlichen Erklärung für analoge und digitale Qualifikationsnachweise.
+
+§ 6
+
+Gewichtung der Qualifikationsnachweise (QNW) und Streichung von Noten
+1
+Die Arbeiten gemäss § 5 werden benotet und können entsprechend den
+Abs. 3 und 4 gewichtet werden.
+2
+Vor Ansetzung des QNW sind der Umfang des QNW-Stoffes und die Gewichtung der Note bekannt zu geben.
+3
+Die Gewichtung einer einzelnen QNW-Note darf nicht mehr als 50 % der Semesternote ausmachen.
+4
+Die Streichung von Noten ist zulässig, wenn sie auf die ganze Klasse oder
+den ganzen Kurs angewandt wird.
+5
+Zusatzarbeiten, die zu zählenden Noten führen, müssen der ganzen Klasse
+angeboten werden.
 § 7
 
 Rahmenbedingungen der Qualifikationsnachweise (QNW) und
 der Notengebung
 1
 Pro Semester und Fach sind in der Regel so viele Noten zu setzen, wie das
-Fach oder in der Allgemeinbildung der Lernbereich in Wochenstunden unterrichtet wird, mindestens jedoch drei Noten.
+Fach oder in der Allgemeinbildung der Lernbereich in Wochenstunden unterrichtet wird, mindestens jedoch 3 Noten.
 2
-In einer Klasse dürfen pro Tag nicht mehr als drei, pro Woche nicht mehr als
-fünf angekündigte QNW durchgeführt werden.
+In einer Klasse dürfen pro Tag nicht mehr als 3, pro Woche nicht mehr als
+5 angekündigte QNW durchgeführt werden.
 3
 Die Ankündigung von QNW, ausgenommen Zusatzarbeiten, hat in der Regel
-spätestens eine Woche vor dem Termin des QNW zu erfolgen.
+spätestens 1 Woche vor dem Termin des QNW zu erfolgen.
 4
 Es können auch nicht angekündigte QNW stattfinden.
 5
 Die Rückgabe der korrigierten und bewerteten QNW erfolgt nach spätestens
-zwei Wochen. Eine ausnahmsweise spätere Rückgabe ist rechtzeitig bekannt
-zu geben und zu begründen.
+2 Wochen. Eine ausnahmsweise spätere Rückgabe ist rechtzeitig bekannt zu
+geben und zu begründen.
 6
 Der nächste schriftliche QNW darf erst stattfinden, wenn der vorherige im selben Fach korrigiert und die Note besprochen worden ist.
 7
-Die Beurteilung von mündlichen Leistungen gemäss § 5 Absatz 2 ist in den
-Sprachen obligatorisch, für die anderen Fächer - sofern sie nicht mit einer
-mündlichen Abschlussprüfung oder einer mündlichen Berufsmaturitäts-prüfung
-abschliessen - nach Ermessen der Lehrperson freiwillig. Die Beurteilungskriterien sind bei mündlichen QNW offen zu legen und die Beurteilungen der Leistungen sind den Lernenden nach der Notensetzung bekannt zu geben.
+Die Beurteilung von mündlichen Leistungen gemäss § 5 Abs. 2 ist in den
+Sprachen obligatorisch, für die anderen Fächer – sofern sie nicht mit einer
+mündlichen Abschlussprüfung oder einer mündlichen Berufsmaturitätsprüfung
+abschliessen – nach Ermessen der Lehrperson freiwillig. Die Beurteilungskriterien sind bei mündlichen QNW offen zu legen, und die Beurteilungen der Leistungen sind den Lernenden nach der Notensetzung bekannt zu geben.
 8
 Die Lehrperson entscheidet im Rahmen der QNW-Anordnung über Zulässigkeit und Art von Hilfsmitteln.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0253
+
+4
+
+643.212
+
 § 8
 Nachhol-Qualifikationsnachweise
 1
@@ -168,23 +204,12 @@ Verhalten anlässlich eines QNW
 Das Fernbleiben von einem angekündigten QNW hat in der Regel die Ansetzung eines Termins für einen erneuten QNW zur Folge.
 2
 Unredliches Verhalten in einem QNW wird mit einem Abzug in der Bewertung
-oder mit dem Einziehen und der Annullierung des QNW geahndet 1).
+oder mit dem Einziehen und der Annullierung des QNW geahndet. 3)
 3
 Die Lehrperson kommuniziert im Voraus, welche Abzüge bei unredlichem
 Verhalten drohen.
 4
-Bei Annullierung des QNW ist die Lehrperson berechtigt, einen Semester-QNW anzusetzen.
-
-1) Auch die Note 1 ist möglich; es darf allerdings kein «Sanktions-Einer» gesetzt werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0253
-
-4
-
-643.212
-
+Bei Annullierung des QNW ist die Lehrperson berechtigt, einen SemesterQNW anzusetzen.
 § 10
 Nicht abgegebene Arbeiten und Leistungsverweigerungen
 1
@@ -200,6 +225,8 @@ Inkrafttreten
 1
 Dieses Reglement tritt am 1. August 2007 in Kraft.
 
+3) Auch die Note 1 ist möglich; es darf allerdings kein «Sanktions-Einer» gesetzt werden.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0253
@@ -208,8 +235,8 @@ GS 36.0253
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -228,6 +255,36 @@ Erlass
 Erstfassung
 
 GS 36.0253
+
+08.02.2021
+
+01.03.2021
+
+§ 5 Abs. 3
+
+eingefügt
+
+GS 2021.019
+
+08.02.2021
+
+01.03.2021
+
+§ 5 Abs. 4
+
+eingefügt
+
+GS 2021.019
+
+08.02.2021
+
+01.03.2021
+
+§ 5 Abs. 5
+
+eingefügt
+
+GS 2021.019
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -240,7 +297,7 @@ GS 36.0253
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -257,6 +314,36 @@ Erlass
 Erstfassung
 
 GS 36.0253
+
+§ 5 Abs. 3
+
+08.02.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.019
+
+§ 5 Abs. 4
+
+08.02.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.019
+
+§ 5 Abs. 5
+
+08.02.2021
+
+01.03.2021
+
+eingefügt
+
+GS 2021.019
 
 * Änderungstabellen am Schluss des Erlasses
 
