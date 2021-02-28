@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Atto costitutivo dell'Organizzazione delle Nazioni Unite per lo sviluppo industriale, dell'8 aprile 1979 (con All.)"
 lang: "it"
-version: "2019-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20190221/it/xml/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20190221-it-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20210301/it/xml/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20210301-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificato con strumenti depositati dalla Svizzera il 10 febbraio 1981
 
 Entrato in vigore per la Svizzera il 21 giugno 1985
 
-(Stato 21 febbraio 2019)
+(Stato 1° marzo 2021)
 
 *Preambolo*
 
@@ -430,7 +430,7 @@ Tranne contraria decisione di tutti i Membri parti d’una controversia non comp
   - a) Il tribunale arbitrale chiude la propria procedura con un lodo che vincola tutte le parti.
   - b) La commissione di conciliazione chiude la propria procedura con un rapporto che comunica a tutte le parti in lite e che contiene delle raccomandazioni di cui dette parti terranno il massimo conto.
 
-Campo d’applicazione il 21 febbraio 2019
+Campo d’applicazione il 1° marzo 2021
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -438,6 +438,7 @@ Campo d’applicazione il 21 febbraio 2019
 | Albania | 19 aprile | 1988 A | 19 aprile | 1988 |
 | Algeria | 6 novembre | 1980 | 21 giugno | 1985 |
 | Angola | 9 agosto | 1985 | 9 agosto | 1985 |
+| Antigua e Barbuda | 1° aprile | 2019 | 1° aprile | 2019 |
 | Arabia Saudita | 21 giugno | 1985 A | 21 giugno | 1985 |
 | Argentina | 6 marzo | 1981 | 21 giugno | 1985 |
 | Armenia | 12 maggio | 1992 A | 12 maggio | 1992 |
@@ -535,6 +536,7 @@ Campo d’applicazione il 21 febbraio 2019
 | Mauritania | 29 giugno | 1981 | 9 agosto | 1985 |
 | Maurizio | 9 dicembre | 1981 | 21 giugno | 1985 |
 | Messico | 21 gennaio | 1980 | 21 giugno | 1985 |
+| Micronesia | 7 marzo | 2019 A | 7 marzo | 2019 |
 | Moldova | 1° giugno | 1993 A | 1° giugno | 1993 |
 | Monaco | 23 gennaio | 2003 A | 23 gennaio | 2003 |
 | Mongolia* | 3 giugno | 1985 | 21 giugno | 1985 |
@@ -606,7 +608,7 @@ Campo d’applicazione il 21 febbraio 2019
 | Yemen | 29 gennaio | 1982 | 29 luglio | 1985 |
 | Zambia | 15 maggio | 1981 | 21 giugno | 1985 |
 | Zimbabwe | 21 giugno | 1985 A | 21 giugno | 1985 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet dell’Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 del DF del 20 giu. 1980 (RU 1985 1286).
 [^2]: RS 0.120

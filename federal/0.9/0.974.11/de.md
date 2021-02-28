@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Satzung der Organisation der Vereinten Nationen vom 8. April 1979 für industrielle Entwicklung (mit Anhängen)"
 lang: "de"
-version: "2019-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20190221/de/xml/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20190221-de-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20210301/de/xml/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20210301-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 10. Februar 1981
 
 In Kraft getreten für die Schweiz am 21. Juni 1985
 
-(Stand am 21. Februar 2019)
+(Stand am 1. März 2021)
 
 *Präambel*
 
@@ -413,7 +413,7 @@ Vorbehältlich anderslautender Beschlüsse aller Mitglieder, die an einer Streit
   - a) Das Schiedsgericht schliesst sein Verfahren mit einem Schiedsspruch, der für alle Parteien verbindlich ist.
   - b) Die Schlichtungskommission schliesst ihr Verfahren mit einem an alle Streitparteien gerichteten Bericht; er enthält Empfehlungen, welche die Parteien ernstlich zu berücksichtigen haben.
 
-Geltungsbereich am 21. Februar 2019
+Geltungsbereich am 1. März 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -422,6 +422,7 @@ Geltungsbereich am 21. Februar 2019
 | Albanien | 19. April | 1988 B | 19. April | 1988 |
 | Algerien | 6. November | 1980 | 21. Juni | 1985 |
 | Angola | 9. August | 1985 | 9. August | 1985 |
+| Antigua und Barbuda | 1. April | 2019 | 1. April | 2019 |
 | Äquatorialguinea | 4. Mai | 1984 | 20. Januar | 1986 |
 | Argentinien | 6. März | 1981 | 21. Juni | 1985 |
 | Armenien | 12. Mai | 1992 B | 12. Mai | 1992 |
@@ -512,6 +513,7 @@ Geltungsbereich am 21. Februar 2019
 | Mauretanien | 29. Juni | 1981 | 9. August | 1985 |
 | Mauritius | 9. Dezember | 1981 | 21. Juni | 1985 |
 | Mexiko | 21. Januar | 1980 | 21. Juni | 1985 |
+| Mikronesien | 7. März | 2019 B | 7. März | 2019 |
 | Moldau | 1. Juni | 1993 B | 1. Juni | 1993 |
 | Monaco | 23. Januar | 2003 B | 23. Januar | 2003 |
 | Mongolei* | 3. Juni | 1985 | 21. Juni | 1985 |
@@ -589,7 +591,7 @@ Geltungsbereich am 21. Februar 2019
 | Vietnam | 6. Mai | 1983 | 19. Juli | 1985 |
 | Zentralafrikanische Republik | 8. Januar | 1982 | 9. Januar | 1986 |
 | Zypern | 28. April | 1983 | 21. Juni | 1985 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 1985 1286
 [^2]: SR 0.120

@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Acte constitutif de l'Organisation des Nations Unies pour le développement industriel, du 8 avril 1979 (avec annexes)"
 lang: "fr"
-version: "2019-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20190221/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20190221-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20210301-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,11 +25,11 @@ Instrument de ratification déposé par la Suisse le 10 février 1981
 
 Entré en vigueur pour la Suisse le 21 juin 1985
 
-(Etat le 21 février 2019)
+(Etat le 1<sup>er</sup> mars 2021)
 
 *Préambule*
 
-Les Etats parties au présent Acte constitutif,
+Les États parties au présent Acte constitutif,
 
 agissant conformément à la Charte des Nations Unies[^2],
 
@@ -51,7 +51,7 @@ ayant présent à l’esprit ces idées directrices,
 
 désireux d’établir, aux termes du Chap. IX de la Charte des Nations Unies, une institution spécialisée portant le nom d’Organisation des Nations Unies pour le développement industriel (ONUDI) (ci‑après dénommée «l’Organisation») qui devra jouer le rôle central et être responsable d’examiner et de promouvoir la coordination de toutes les activités menées dans le domaine du développement industriel par les organismes des Nations Unies, conformément aux attributions que la Charte des Nations Unies confère au Conseil économique et social, ainsi qu’aux accords applicables en matière de relations,
 
-conviennent du présent Acte constitutif.
+conviennent du présent Acte constitutif:
 
 # Chapitre I Objectifs et fonctions
 
@@ -86,10 +86,10 @@ Pour atteindre ses objectifs susmentionnés, l’Organisation prend, d’une man
 
 ###### Art. 3 Membres
 
-La qualité de Membre de l’Organisation est accessible à tous les Etats qui adhèrent à ses objectifs et à ses principes:
+La qualité de Membre de l’Organisation est accessible à tous les États qui adhèrent à ses objectifs et à ses principes:
 
-- a) les Etats membres de l’Organisation des Nations Unies ou d’une institution spécialisée ou de l’Agence internationale de l’énergie atomique peuvent être admis comme Membres de l’Organisation en devenant parties au présent Acte constitutif conformément à l’Art. 24 et au par. 2 de l’Art. 25;
-- b) les Etats autres que ceux visés à l’al. a) peuvent être admis comme Membres de l’Organisation en devenant parties au présent Acte constitutif conformément au par. 3 de l’Art. 24 et à l’al. c) du par. 2 de l’Art. 25, après que leur admission a été approuvée par la Conférence, à la majorité des deux tiers des Membres présents et votants, sur recommandation du Conseil.
+- a) les États membres de l’Organisation des Nations Unies ou d’une institution spécialisée ou de l’Agence internationale de l’énergie atomique peuvent être admis comme Membres de l’Organisation en devenant parties au présent Acte constitutif conformément à l’Art. 24 et au par. 2 de l’Art. 25;
+- b) les États autres que ceux visés à l’al. a) peuvent être admis comme Membres de l’Organisation en devenant parties au présent Acte constitutif conformément au par. 3 de l’Art. 24 et à l’al. c) du par. 2 de l’Art. 25, après que leur admission a été approuvée par la Conférence, à la majorité des deux tiers des Membres présents et votants, sur recommandation du Conseil.
 
 ###### Art. 4 Observateurs
 
@@ -155,7 +155,7 @@ Outre les autres fonctions spécifiées dans le présent Acte constitutif, la Co
 
 ###### Art. 9 Conseil du développement industriel
 
-<sup>1.</sup> Le Conseil comprend cinquante‑trois Membres de l’Organisation élus par la Conférence, laquelle tient dûment compte du principe d’une représentation géographique équitable. Pour l’élection des membres du Conseil, la Conférence adopte la répartition des sièges suivante: trente‑trois membres du Conseil sont élus parmi les Etats énumérés dans les parties A et C de l’Annexe I au présent Acte constitutif, quinze parmi les Etats énumérés dans la partie B et cinq parmi les Etats énumérés dans la partie D.
+<sup>1.</sup> Le Conseil comprend cinquante‑trois Membres de l’Organisation élus par la Conférence, laquelle tient dûment compte du principe d’une représentation géographique équitable. Pour l’élection des membres du Conseil, la Conférence adopte la répartition des sièges suivante: trente‑trois membres du Conseil sont élus parmi les États énumérés dans les parties A et C de l’Annexe I au présent Acte constitutif, quinze parmi les États énumérés dans la partie B et cinq parmi les États énumérés dans la partie D.
 
 <sup>2.</sup> Les membres du Conseil sont en fonction à partir de la clôture de la session ordinaire de la Conférence à laquelle ils ont été élus jusqu’à la clôture de la session ordinaire de la Conférence quatre ans plus tard, étant entendu toutefois que les membres élus à la première session sont en fonction à partir de cette élection et que la moitié d’entre eux ne sont en fonction que jusqu’à la clôture de la session ordinaire qui se tient deux ans après. Les membres du Conseil sont rééligibles.
 
@@ -183,7 +183,7 @@ Outre les autres fonctions spécifiées dans le présent Acte constitutif et cel
 
 ###### Art. 10 Comité des programmes et des budgets
 
-<sup>1.</sup> Le Comité des programmes et des budgets comprend vingt‑sept membres de l’Organisation, élus par la Conférence, laquelle tient dûment compte du principe d’une représentation géographique équitable. Pour l’élection des membres du Comité, la Conférence adopte la répartition des sièges suivante: quinze membres du Comité sont élus parmi les Etats énumérés dans les parties A et C de l’Annexe I au présent Acte constitutif, neuf parmi les Etats énumérés dans la partie B et trois parmi les Etats énumérés dans la partie D. Pour désigner leurs représentants au Comité, les Etats tiendront compte de leurs qualifications et de leur expérience personnelles.
+<sup>1.</sup> Le Comité des programmes et des budgets comprend vingt‑sept membres de l’Organisation, élus par la Conférence, laquelle tient dûment compte du principe d’une représentation géographique équitable. Pour l’élection des membres du Comité, la Conférence adopte la répartition des sièges suivante: quinze membres du Comité sont élus parmi les États énumérés dans les parties A et C de l’Annexe I au présent Acte constitutif, neuf parmi les États énumérés dans la partie B et trois parmi les États énumérés dans la partie D. Pour désigner leurs représentants au Comité, les États tiendront compte de leurs qualifications et de leur expérience personnelles.
 
 <sup>2.</sup> Les membres du Comité sont en fonction à partir de la clôture de la session ordinaire de la Conférence à laquelle ils ont été élus jusqu’à la clôture de la session ordinaire de la Conférence deux ans plus tard. Les membres du Comité sont rééligibles.
 
@@ -301,7 +301,7 @@ Le Directeur général peut, avec l’approbation du Conseil et sous réserve de
 La capacité juridique, les privilèges et les immunités visés au par. 1 seront:
 
 - a) sur le territoire de tout Membre qui a adhéré, pour ce qui est de l’Organisation, à la Convention sur les privilèges et immunités des institutions spécialisées, ceux qui sont définis dans les clauses types de ladite Convention modifiée par une annexe à ladite Convention, approuvée par le Conseil;
-- b) sur le territoire de tout Membre qui n’a pas adhéré, pour ce qui est de l’Organisation, à la Convention sur les privilèges et immunités des institutions spécialisées, mais qui a adhéré à la Convention sur les privilèges et immunités des Nations Unies, ceux qui sont définis dans cette dernière Convention, à moins que ledit Etat ne notifie au Dépositaire, au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, qu’il n’appliquera pas cette dernière Convention à l’Organisation; la Convention sur les privilèges et immunités des Nations Unies cesse de s’appliquer à l’Organisation trente jours après que ledit Etat en a donné notification au Dépositaire;
+- b) sur le territoire de tout Membre qui n’a pas adhéré, pour ce qui est de l’Organisation, à la Convention sur les privilèges et immunités des institutions spécialisées, mais qui a adhéré à la Convention sur les privilèges et immunités des Nations Unies, ceux qui sont définis dans cette dernière Convention, à moins que ledit État ne notifie au Dépositaire, au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, qu’il n’appliquera pas cette dernière Convention à l’Organisation; la Convention sur les privilèges et immunités des Nations Unies cesse de s’appliquer à l’Organisation trente jours après que ledit État en a donné notification au Dépositaire;
 - c) ceux qui sont définis dans d’autres accords conclus par l’Organisation.
 
 ###### Art. 22 Règlement des différends et demandes d’avis consultatif
@@ -334,28 +334,28 @@ Sous réserve des dispositions du par. 3, un amendement entre en vigueur et a fo
 Un amendement relatif aux art. 6, 9, 10, 13, 14 ou 23 ou à l’Annexe II entre en vigueur et a force obligatoire à l’égard de tous les Membres lorsque:
 
 - a) le Conseil l’a recommandé à la Conférence à la majorité des deux tiers de tous les membres du Conseil;
-- b) il a été approuvé par la Conférence à la majorité des deux tiers de tous les membres; et
+- b) il a été approuvé par la Conférence à la majorité des deux tiers de tous les membres, et
 - c) les trois quarts des Membres ont déposé des instruments de ratification, d’acceptation ou d’approbation dudit amendement auprès du dépositaire.
 
 ###### Art. 24 Signature, ratification, acceptation, approbation et adhésion
 
-<sup>1.</sup> Le présent Acte constitutif sera ouvert à la signature de tous les Etats visés à l’al. a) de l’Art. 3 au Ministère fédéral des affaires étrangères de la République d’Autriche jusqu’au 7 octobre 1979, puis au Siège de l’Organisation des Nations Unies, à New York, jusqu’à la date d’entrée en vigueur dudit Acte constitutif.
+<sup>1.</sup> Le présent Acte constitutif sera ouvert à la signature de tous les États visés à l’al. a) de l’Art. 3 au Ministère fédéral des affaires étrangères de la République d’Autriche jusqu’au 7 octobre 1979, puis au Siège de l’Organisation des Nations Unies, à New York, jusqu’à la date d’entrée en vigueur dudit Acte constitutif.
 
-<sup>2.</sup> Le présent Acte constitutif fera l’objet d’une ratification, acceptation ou approbation par les Etats signataires. Les instruments de ratification, d’acceptation ou d’approbation de ces Etats seront déposés auprès du Dépositaire.
+<sup>2.</sup> Le présent Acte constitutif fera l’objet d’une ratification, acceptation ou approbation par les États signataires. Les instruments de ratification, d’acceptation ou d’approbation de ces États seront déposés auprès du Dépositaire.
 
-<sup>3.</sup> Après l’entrée en vigueur du présent Acte constitutif conformément au par. 1 de l’Art. 25, les Etats visés à l’al. a) de l’Art. 3 qui n’auront pas signé l’Acte constitutif, ainsi que les Etats dont la demande d’admission aura été approuvée conformément à l’al. b) dudit Article, pourront adhérer au présent Acte constitutif en déposant un instrument d’adhésion.
+<sup>3.</sup> Après l’entrée en vigueur du présent Acte constitutif conformément au par. 1 de l’Art. 25, les États visés à l’al. a) de l’Art. 3 qui n’auront pas signé l’Acte constitutif, ainsi que les États dont la demande d’admission aura été approuvée conformément à l’al. b) dudit Article, pourront adhérer au présent Acte constitutif en déposant un instrument d’adhésion.
 
 ###### Art. 25 Entrée en vigueur
 
-<sup>1.</sup> Le présent Acte constitutif entrera en vigueur lorsqu’au moins quatre-vingts Etats ayant déposé leur instrument de ratification, d’acceptation ou d’approbation auront avisé le Dépositaire qu’ils se sont mis d’accord, après s’être consultés, pour que le présent Acte constitutif entre en vigueur.
+<sup>1.</sup> Le présent Acte constitutif entrera en vigueur lorsqu’au moins quatre-vingts États ayant déposé leur instrument de ratification, d’acceptation ou d’approbation auront avisé le Dépositaire qu’ils se sont mis d’accord, après s’être consultés, pour que le présent Acte constitutif entre en vigueur.
 
 <sup>2.</sup>
 
 Le présent Acte constitutif entrera en vigueur:
 
-- a) pour les Etats ayant procédé à la notification visée au par. 1, à la date de l’entrée en vigueur du présent Acte constitutif;
-- b) pour les Etats ayant déposé leur instrument de ratification, d’acceptation ou d’approbation avant l’entrée en vigueur du présent Acte constitutif, mais n’ayant pas procédé à la notification visée au par. 1, à la date ultérieure à laquelle ils auront avisé le Dépositaire que le présent Acte constitutif entre en vigueur à leur égard;
-- c) pour les Etats ayant déposé leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion après l’entrée en vigueur du présent Acte constitutif, à la date dudit dépôt.
+- a) pour les États ayant procédé à la notification visée au par. 1, à la date de l’entrée en vigueur du présent Acte constitutif;
+- b) pour les États ayant déposé leur instrument de ratification, d’acceptation ou d’approbation avant l’entrée en vigueur du présent Acte constitutif, mais n’ayant pas procédé à la notification visée au par. 1, à la date ultérieure à laquelle ils auront avisé le Dépositaire que le présent Acte constitutif entre en vigueur à leur égard;
+- c) pour les États ayant déposé leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion après l’entrée en vigueur du présent Acte constitutif, à la date dudit dépôt.
 
 ###### Art. 26 Dispositions transitoires
 
@@ -371,7 +371,7 @@ Aucune réserve ne peut être formulée au sujet du présent Acte constitutif.
 
 <sup>1.</sup> Le Secrétaire général de l’Organisation des Nations Unies est le dépositaire du présent Acte constitutif.
 
-<sup>2.</sup> Le Dépositaire avise les Etats intéressés et le Directeur général de toutes questions concernant le présent Acte constitutif.
+<sup>2.</sup> Le Dépositaire avise les États intéressés et le Directeur général de toutes questions concernant le présent Acte constitutif.
 
 ###### Art. 29 Textes authentiques
 
@@ -381,9 +381,9 @@ Les textes anglais, arabe, chinois, espagnol, français et russe du présent Act
 
 Annexe I
 
-# Listes d’Etats
+# Listes d’États
 
-1. Si un Etat qui n’est pas visé dans l’une quelconque des listes ci‑après devient Membre de l’Organisation, la Conférence décide, après des consultations appropriées, sur laquelle de ces listes ledit pays doit être inscrit.
+1. Si un État qui n’est pas visé dans l’une quelconque des listes ci‑après devient Membre de l’Organisation, la Conférence décide, après des consultations appropriées, sur laquelle de ces listes ledit pays doit être inscrit.
 
 2. Après des consultations appropriées, la Conférence peut, à n’importe quel moment, modifier le classement d’un Membre dans les listes ci-après.
 
@@ -391,7 +391,7 @@ Annexe I
 
 **Listes**
 
-(Les listes d’Etats à insérer dans la présente Annexe par le Dépositaire sont celles qui ont été établies par l’Assemblée générale des Nations Unies aux fins du par. 4 de la section II de sa résolution 2152 (XXI) et qui sont valables à la date de l’entrée en vigueur du présent Acte constitutif.)
+(Les listes d’États à insérer dans la présente Annexe par le Dépositaire sont celles qui ont été établies par l’Assemblée générale des Nations Unies aux fins du par. 4 de la section II de sa résolution 2152 (XXI) et qui sont valables à la date de l’entrée en vigueur du présent Acte constitutif.)
 
 Annexe II
 
@@ -426,9 +426,13 @@ Sauf décision contraire de tous les Membres parties à un différend qui n’a 
   - a) Le tribunal arbitral clôt sa procédure par une sentence qui lie toutes les parties.
   - b) La commission de conciliation clôt sa procédure par un rapport qu’elle communique à toutes les parties au différend et qui contient des recommandations dont lesdites parties tiennent le plus grand compte.
 
-Champ d’application le 21 février 2019
+Champ d’application le 1
 
-| Etats parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+er
+
+mars 2021
+
+| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 9 septembre | 1981 | 21 juin | 1985 |
 | Afrique du Sud | 24 octobre | 2000 A | 24 octobre | 2000 |
@@ -436,6 +440,7 @@ Champ d’application le 21 février 2019
 | Algérie | 6 novembre | 1980 | 21 juin | 1985 |
 | Allemagne | 13 juillet | 1983 | 21 juin | 1985 |
 | Angola | 9 août | 1985 | 9 août | 1985 |
+| Antigua-et-Barbuda | 1<sup>er</sup> avril | 2019 | 1<sup>er</sup> avril | 2019 |
 | Arabie Saoudite | 21 juin | 1985 A | 21 juin | 1985 |
 | Argentine | 6 mars | 1981 | 21 juin | 1985 |
 | Arménie | 12 mai | 1992 A | 12 mai | 1992 |
@@ -474,14 +479,14 @@ Champ d’application le 21 février 2019
 | Cuba | 16 mars | 1981 | 21 juin | 1985 |
 | Djibouti | 20 août | 1991 | 20 août | 1991 |
 | Dominique | 8 juin | 1982 | 27 novembre | 1985 |
-| Egypte | 9 janvier | 1981 | 21 juin | 1985 |
+| Égypte | 9 janvier | 1981 | 21 juin | 1985 |
 | El Salvador | 29 janvier | 1988 | 29 janvier | 1988 |
-| Emirats arabes unis | 4 décembre | 1981 | 1<sup>er</sup> août | 1985 |
-| Equateur | 15 avril | 1982 | 21 juin | 1985 |
-| Erythrée | 20 juin | 1995 A | 20 juin | 1995 |
+| Émirats arabes unis | 4 décembre | 1981 | 1<sup>er</sup> août | 1985 |
+| Équateur | 15 avril | 1982 | 21 juin | 1985 |
+| Érythrée | 20 juin | 1995 A | 20 juin | 1995 |
 | Espagne | 21 septembre | 1981 | 21 juin | 1985 |
 | Eswatini | 19 août | 1981 | 3 avril | 1986 |
-| Ethiopie | 23 février | 1981 | 21 juin | 1985 |
+| Éthiopie | 23 février | 1981 | 21 juin | 1985 |
 | Fidji | 21 décembre | 1981 | 30 décembre | 1985 |
 | Finlande | 5 juin | 1981 | 21 juin | 1985 |
 | Gabon | 1<sup>er</sup> février | 1982 | 6 août | 1985 |
@@ -497,7 +502,7 @@ Champ d’application le 21 février 2019
 | Haïti | 9 juillet | 1982 | 5 août | 1985 |
 | Honduras | 3 mars | 1983 | 21 juin | 1985 |
 | Hongrie | 15 août | 1983 | 2 juillet | 1985 |
-| Iles Marshall | 16 mars | 2015 A | 16 mars | 2015 |
+| Îles Marshall | 16 mars | 2015 A | 16 mars | 2015 |
 | Inde | 21 janvier | 1980 | 21 juin | 1985 |
 | Indonésie | 10 novembre | 1980 | 21 juin | 1985 |
 | Iran | 9 août | 1985 | 9 août | 1985 |
@@ -530,6 +535,7 @@ Champ d’application le 21 février 2019
 | Maurice | 9 décembre | 1981 | 21 juin | 1985 |
 | Mauritanie | 29 juin | 1981 | 9 août | 1985 |
 | Mexique | 21 janvier | 1980 | 21 juin | 1985 |
+| Micronésie | 7 mars | 2019 A | 7 mars | 2019 |
 | Moldova | 1<sup>er</sup> juin | 1993 A | 1<sup>er</sup> juin | 1993 |
 | Monaco | 23 janvier | 2003 A | 23 janvier | 2003 |
 | Mongolie* | 3 juin | 1985 | 21 juin | 1985 |
@@ -602,7 +608,7 @@ Champ d’application le 21 février 2019
 | Yémen | 29 janvier | 1982 | 29 juillet | 1985 |
 | Zambie | 15 mai | 1981 | 21 juin | 1985 |
 | Zimbabwe | 21 juin | 1985 A | 21 juin | 1985 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1985 1286
 [^2]: RS 0.120
