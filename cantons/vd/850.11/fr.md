@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/194421/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/209760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2020 (Actuelle)
-Document généré le : 20.01.2021
+Entrée en vigueur dès le 01.03.2021 (Actuelle)
+Document généré le : 15.10.2021
 
 LOI
 850.11
@@ -81,6 +81,25 @@ l'action psycho-éducative dispensée à domicile et lors d'hébergement en éta
 AVASAD) ainsi qu'aux autres organismes favorisant le maintien à domicile au sens de l'article 10,
 alinéa 2, lettre b.
 
+Art. 2a
+
+Centrale des solidarités 14
+
+1 La loi institue également la centrale des solidarités au titre de projet pilote qui s'adresse aux citoyens
+
+vaudois sans aucun réseau de proximité ou dont le réseau ne peut remplir qu'une partie des
+besoins, sans proches ou sans soutien par un organisme social ou médico-social.
+2 Cette centrale a pour but
+
+urgents et essentiels.
+
+de fournir des informations et de coordonner la réponse à des besoins
+
+3 Cette centrale est instituée pour une période de 2 ans, soit jusqu'au 31 décembre 2022. Au terme de
+
+cette période, une évaluation sera présentée au Conseil d'Etat pour déterminer si le projet est pérennisé
+par le biais d'une décision de ce dernier.
+
 Art. 3
 
 Champ d'application personnel 6, 11
@@ -109,6 +128,18 @@ Autorité compétente 13
 
 compétente pour exécuter la loi.
 
+Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+14 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
+6
+Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
+13 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+3
+
+11
+
+2
+
 2 Il délègue aux services compétents la mission de veiller à l'application de la loi, en particulier en ce qui
 
 concerne la coordination entre les régimes sociaux chargés de financer les aides et les fournisseurs de
@@ -119,21 +150,10 @@ peut confier à la Caisse cantonale de compensation AVS (ci-après : la Caisse) 
 tâches prévues par la loi.
 3 Le règlement [H] précise les modalités.
 
-[G] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[G] Voir l'organigramme de l'Etat de Vaud
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
 l'action médico-sociale (BLV 850.11.1)
-
-Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-6
-Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
-13 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
-3
-
-11
-
-2
 
 Art. 4a
 
@@ -172,6 +192,15 @@ fournisseurs de prestations.
 que peuvent facturer les fournisseurs de prestations aux bénéficiaires de la loi, ainsi qu'au montant
 mensuel affecté à leurs dépenses personnelles. Elles ont notamment pour but de régler les conditions
 de prise en charge financière des bénéficiaires et le tarif des prestations.
+
+Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
+Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
+11 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+3
+4
+
+3
+
 3 En cas d'absence de conventions entre le département et les EMS, les EPSM, les PPS ou les HNM, le
 
 Conseil d'Etat fixe les tarifs par voie d'arrêté.
@@ -193,15 +222,6 @@ Art. 6a
 Avance d'aide 12
 
 1 L'aide financière individuelle peut être accordée à titre d'avance :
-
-Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
-11 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-12 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-3
-4
-
-3
 
 a.
 
@@ -227,7 +247,7 @@ la succession.
 
 fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[K].
 
-[K] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[K] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 6b
 
@@ -249,14 +269,24 @@ cession de créance ou nantissement.
 4 Le remboursement peut être exigé dès que les avoirs sont réalisables.
 5 Les conditions de l'article 6a s'appliquent pour le surplus.
 
+12
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+4
+
 Art. 6c
 
-Dessaisissement 12
+Dessaisissement 12, 14
 
 1 La personne qui se dessaisit de sa fortune, et qui doit de ce fait faire appel aux prestations des
 
 régimes sociaux, ne peut en principe pas bénéficier d'une aide financière individuelle.
 
+1bis On entend notamment par dessaisissement de fortune, le fait qu'une personne renonce à exercer
+
+une activité lucrative que l'on pourrait raisonnablement exiger d'elle, les revenus, parts de fortune et
+droits légaux ou contractuels auxquels l'ayant droit a renoncé sans obligation légale ou sans contreprestation adéquate ainsi que la consommation excessive de la fortune.
 2 L'aide individuelle peut cependant être accordée exceptionnellement dans les situations suivantes :
 
 a.
@@ -273,12 +303,6 @@ c.
 dans des cas de rigueur, lorsque les circonstances le justifient au regard des buts de la présente loi.
 
 3 Le règlement fixe les modalités.
-
-12
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-4
 
 Art. 6d
 
@@ -312,6 +336,17 @@ l'affectation prévue.
 visites en EMS au sens de la réglementation sur les établissements sanitaires, s'assure de la qualité de
 prise en charge sociale des personnes accueillies et peut visiter les établissements en tout temps.
 4…
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
+5
+Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
+11 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+12
+14
+
+5
+
 5 Le règlement [H] précise la portée et les modalités relatives à la surveillance, au contrôle et aux
 
 informations requises.
@@ -339,14 +374,6 @@ Obligation de renseigner
 
 concernés, fournissent gratuitement au département les informations dont il a besoin pour atteindre le
 but qui lui incombe en vertu de la loi (octroi de l'aide financière individuelle).
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-11 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-12
-5
-
-5
 
 Titre II
 
@@ -379,6 +406,9 @@ b.
 
 des prestations délivrées par les organismes favorisant le maintien à domicile et qui comprennent
 notamment :
+
+11
+
 -
 
 l'aide, le soutien, l'accompagnement et l'encadrement socio-éducatif ainsi que l'encadrement
@@ -391,6 +421,10 @@ des mesures de soutien à l'entourage, dont notamment les services de relève;
 -
 
 les mesures favorisant l'accessibilité aux transports adaptés des personnes à mobilité réduite;
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+
+6
 
 -
 
@@ -424,12 +458,6 @@ BLV 850.61)
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
 l'action médico-sociale (BLV 850.11.1)
-
-11
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-
-6
 
 Art. 11
 
@@ -470,6 +498,7 @@ reconnu par le département.
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
 l'action médico-sociale (BLV 850.11.1)
+7
 
 Section II
 Art. 13
@@ -494,15 +523,6 @@ Autorisation d'exploiter 12
 1 Pour obtenir une autorisation d'exploiter délivrée par le département, le CAT doit notamment répondre
 
 aux conditions cumulatives suivantes :
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-12 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-11
-5
-
-7
-
 a.
 
 disposer de locaux adaptés et du personnel nécessaire ;
@@ -543,6 +563,14 @@ vivant à domicile.
 
 l'action médico-sociale (BLV 850.11.1)
 
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
+12 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+11
+5
+
+8
+
 Art. 15
 
 Aide individuelle 5, 11
@@ -573,14 +601,6 @@ sont dispensées.
 2 Les personnes âgées qui, moyennant un bail à loyer, vivent en logement protégé, disposent au
 
 minimum d'un appartement adapté, d'espaces communautaires et d'un encadrement sécuritaire.
-11
-5
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-
-8
-
 2bis Les personnes souffrant de troubles psychiques ou handicapées psychiques qui, moyennant un bail
 
 à loyer, vivent en logement supervisé, disposent au minimum d'un appartement individuel, d'espaces
@@ -618,6 +638,14 @@ d.
 collaborer avec les dispositifs d'information et d'orientation des résidents mis en place par le réseau
 de soins.
 
+5
+11
+
+Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+
+9
+
 2 L'aide financière peut être octroyée sur la base d'une évaluation des besoins et des ressources du
 
 bénéficiaire par une OSAD reconnue ou par une institution signataire d'une convention tarifaire.
@@ -645,12 +673,6 @@ le retour à domicile.
 2 Le court séjour est en principe limité, par année civile, à 30 jours en EMS et à 60 jours en EPSM.
 2bis Le court séjour est réservé aux personnes domiciliées sur territoire vaudois.
 3 Le règlement [H] précise les modalités.
-
-11
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-
-9
 
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
@@ -684,6 +706,14 @@ alinéa 2, lettre b.
 2 Pour être subventionnés, ces organismes doivent, en principe, remplir les conditions cumulatives
 
 suivantes :
+11
+5
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
+
+10
+
 a.
 
 être constitués en association, fondation ou institution de droit public;
@@ -717,8 +747,6 @@ Subventions aux établissements médico-sociaux pour les prestations de maintien
 
 1 Le département peut accorder une subvention :
 
-5
-
 a.
 
 aux établissements médico-sociaux et aux Associations/Fondation régionales d'aide et de soins à
@@ -729,10 +757,6 @@ b.
 
 aux établissements médico-sociaux pour les prestations de court séjour au sens de l'article 18 de la
 loi.
-
-Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-
-10
 
 2 La contribution de l'Etat est inscrite au budget du département et fait l'objet d'une convention entre le
 
@@ -770,6 +794,11 @@ public (BLV 810.01)
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
 l'action médico-sociale (BLV 850.11.1)
+5
+
+Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
+
+11
 
 Titre III
 
@@ -805,12 +834,6 @@ Elle propose des prestations psycho-éducatives ponctuelles.
 
 l'assurance obligatoire des soins.
 
-11
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-
-11
-
 3 La PPS bénéficie d'une participation de l'Etat à ses frais d'investissements et d'exploitation analogue
 
 à celle prévue par les articles 26 et 26 f LPFES[A] en faveur des EMS reconnus d'intérêt public.
@@ -844,6 +867,14 @@ b.
 
 conclure un contrat type d'hébergement avec le bénéficiaire, dont les modalités sont fixées par le
 règlement ;
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+12 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+11
+10
+
+12
 
 c.
 
@@ -883,15 +914,6 @@ i.
 
 d'EMS et celles relatives à la sous-traitance et à l'obligation de restitution de la participation financière
 s'appliquent par analogie.
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-12 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-11
-10
-
-12
-
 [A] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
 
 public (BLV 810.01)
@@ -926,6 +948,11 @@ Prestations socio-hôtelières
 1 Dans le cadre du long séjour, le résident bénéficie de prestations dans les domaines hôtelier et social,
 
 fixées dans un standard dont les modalités sont précisées dans le règlement [H] .
+11
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+
+13
 
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
@@ -949,12 +976,6 @@ Appui social
 1 Le département fournit l'appui social au résident, sous forme d'encadrement, de soutien, d'écoute,
 
 d'information, de conseil et d'intervention en sa faveur auprès d'autres organismes.
-
-11
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-
-13
 
 Chapitre III
 Art. 28
@@ -1000,6 +1021,12 @@ déterminant.
 
 l'action médico-sociale (BLV 850.11.1)
 
+11
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+
+14
+
 Art. 29a
 
 Compléments pour cas de rigueur 12
@@ -1022,13 +1049,6 @@ maintien d'un pouvoir d'achat raisonnable.
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
 l'action médico-sociale (BLV 850.11.1)
-11
-12
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-14
 
 Art. 31
 
@@ -1066,6 +1086,14 @@ Art. 33
 2 ...
 3 ...
 
+12
+9
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 10.12.2013 entrée en vigueur le 01.01.2014
+
+15
+
 Titre IV
 Art. 34
 
@@ -1078,7 +1106,7 @@ fondées sur l'article 4 bis peuvent faire l'objet d'un recours auprès du Servi
 sociales et de l'hébergement[G].
 2 La loi sur la procédure administrative [M] est applicable.
 
-[G] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[G] Voir l'organigramme de l'Etat de Vaud
 [M] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 35
@@ -1088,21 +1116,6 @@ Recours 1, 3
 1 Les décisions rendues sur réclamation et sur recours peuvent faire l'objet d'un recours au Tribunal
 
 cantonal.
-
-9
-12
-2
-3
-1
-
-Modifié par la loi du 10.12.2013 entrée en vigueur le 01.01.2014
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-
-15
-
 2…
 
 Art. 36
@@ -1133,6 +1146,16 @@ frais socio-hôteliers courants des résidents au bénéfice d'une aide individu
 
 droit naît d'un acte punissable, pour lequel la loi pénale prévoit un délai de prescription plus long, ce
 délai est déterminant.
+
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
+1
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+12 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+2
+3
+
+16
 
 Art. 37
 
@@ -1168,11 +1191,6 @@ tard par cinq ans à compter du jour où la dernière subvention ou aide individ
 2 Si le droit d'exiger la restitution naît d'un acte punissable, pour lequel la loi pénale prévoit un délai de
 
 prescription plus long, ce délai est déterminant.
-12
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-16
 
 Art. 38a
 
@@ -1193,6 +1211,12 @@ publication, est perçu en sus.
 
 celui-ci a rendu nécessaire l'intervention de l'autorité ou a adopté un comportement téméraire ou
 abusif.
+
+12
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+17
 
 Titre V
 Art. 39
@@ -1232,14 +1256,6 @@ le retrait de la qualité de responsable d'un HNM ou d'une PPS.
 
 faire l'objet d'une publication dans la Feuille des Avis Officiels, une fois exécutoire.
 
-12
-11
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-
-17
-
 Art. 40
 
 Fausses déclarations, contraventions
@@ -1266,6 +1282,12 @@ Dispositions transitoires de la loi modifiante du 07.11.2017[O]
 pour se mettre en conformité avec les dispositions les concernant.
 [O] Correspond à l'article 2 de la loi modifiante du 07.11.2017
 
+11
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+
+18
+
 Art. 41
 
 Abrogation
@@ -1283,4 +1305,21 @@ Entrée en vigueur
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date de son
 entrée en vigueur.
 
-18
+Art. 40b
+
+Disposition transitoire de la loi du 8 décembre 2020 14
+
+1 Dans le cadre de l'examen d'un droit à une aide financière individuelle sur la base de la présente loi,
+
+celui-ci sera déterminé sur la base de la décision PC rendue par l'organe d'exécution PC compétent.
+2 La présente disposition transitoire est valable pendant une période de 3 ans à compter
+
+vigueur de la présente modification.
+
+14
+
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
+
+de l'entrée en
+
+19
