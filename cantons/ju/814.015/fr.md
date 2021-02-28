@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "814.015"
-title: "Loi sur les déchets"
+title: "Loi sur les déchets et les sites pollués"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/49620/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/215394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9375"
 format: "pdf"
 ---
@@ -12,57 +12,113 @@ format: "pdf"
 814.015
 
 Loi
-sur les déchets
-du 24 mars 1999
+sur les déchets et les sites pollués
+(Loi sur les déchets, LDSP)
+du 9 décembre 2020
 
 Le Parlement de la République et Canton du Jura,
 vu l'article 36 de la loi fédérale du 7 octobre 1983 sur la protection de
 l'environnement (LPE)1),
-vu l'ordonnance fédérale du 10 décembre 1990 sur le traitement des
-déchets (OTD)2),
-vu l'article 26a de l'ordonnance fédérale du 16 décembre 1985 sur la
-protection de l'air (Opair)3),
-vu l'article 45, alinéa 1, de la Constitution cantonale4),
+vu l’ordonnance fédérale du 4 décembre 2015 sur la limitation et
+l’élimination des déchets (OLED)2),
+vu l’ordonnance fédérale du 22 juin 2005 sur les mouvements de déchets
+(OMoD)3),
+vu l’ordonnance fédérale du 26 août 1998 sur l'assainissement des sites
+pollués (Ordonnance sur les sites contaminés, OSites)4),
+vu l'article 45, alinéa 1, de la Constitution cantonale5),
 arrête :
 
 SECTION 1 : Généralités
-But
+But et champ
+d'application
 
 Article premier 1 La présente loi a pour but de régler la gestion des
-déchets en application de la législation fédérale en la matière.
+déchets et des sites pollués en application de la législation fédérale en la
+matière.
+2
+
+L'application des prescriptions particulières contenues dans d'autres
+textes législatifs demeure réservée.
+Terminologie
+
+Art. 2 Les termes utilisés dans la présente loi pour désigner des
+personnes s'appliquent indifféremment aux femmes et aux hommes.
 
 Définitions
-a) Elimination
 
-2 Par élimination, la loi entend la valorisation des déchets ou leur stockage
-
-b) Traitement
-
-3 Par traitement, la loi entend toute modification physique, biologique ou
-
-définitif, ainsi que les étapes préalables que sont la collecte, le transport, le
-stockage provisoire et le traitement.
-
-chimique des déchets.
-c) Déchets
-
-4 Sont réputés déchets les choses meubles dont le détenteur se défait ou
-
-dont l'élimination est commandée par l'intérêt public.
-Responsabilisation
-
-Art. 2 Chacun veille à la réduction des déchets, à leur tri et à leur
-élimination conformément aux prescriptions fédérales, cantonales et
-communales.
+Art. 3 Au sens de la présente loi, on entend par :
+a) "élimination" le traitement ou le stockage définitif des déchets, ainsi
+que les étapes préalables que sont la collecte, le transport ou le
+stockage provisoire;
 
 1
 
 814.015
+b) "traitement" toute modification physique, biologique ou chimique des
+déchets;
+c) "déchets" les choses meubles dont le détenteur se défait ou dont
+l'élimination est commandée par l'intérêt public;
+d) "déchets urbains" les déchets produits par les ménages ainsi que ceux
+provenant d’entreprises comptant moins de 250 postes à plein temps
+et dont la composition est comparable à celle des déchets ménagers
+en termes de matières contenues et de proportions;
+e) "biodéchets" les déchets d'origine végétale, animale ou microbienne;
+f) "déchets spéciaux" les déchets désignés comme tels dans l’annexe 1
+à l’ordonnance du DETEC du 18 octobre 2005 concernant les listes
+pour les mouvements de déchets6);
+g) "déchets spéciaux des ménages" les déchets spéciaux issus de
+produits et objets utilisés dans le cadre domestique;
+h) "déchets de chantier" les déchets produits lors de la construction, de la
+transformation ou de la déconstruction d'installations fixes;
+i) "sites pollués" les emplacements d’une étendue limitée pollués par des
+déchets; ces sites comprennent :
+ les sites de stockage définitifs : décharges désaffectées ou encore
+exploitées et tout autre lieu de stockage définitif de déchets; sont
+exclus les sites dans lesquels sont déposés exclusivement des
+matériaux d’excavation et des déblais non pollués;
+ les aires d’exploitation : sites pollués par des installations ou des
+exploitations désaffectées ou encore exploitées dans lesquelles ont
+été utilisées des substances dangereuses pour l’environnement;
+ les lieux d’accident : sites pollués à la suite d’événements
+extraordinaires, pannes d’exploitation y comprises;
+j) "sites contaminés" les sites pollués qui nécessitent un assainissement;
+k) "coûts de défaillance" la part des frais dus par des personnes non
+identifiables ou insolvables;
+l) "écopoint" le lieu de collecte et de tri situé dans les quartiers
+d'habitation et offrant à la population un moyen simple d'éliminer tout
+ou partie des déchets valorisables courants;
+m) "centre de collecte communal, intercommunal ou régional" le lieu de
+collecte et de tri pour une large gamme de déchets urbains destiné à
+accueillir les déchets encombrants et de grandes quantités de déchets
+valorisables;
+n) "centre de tri" l'installation permettant d'effectuer un tri et un
+conditionnement des déchets avant leur recyclage; le centre de tri se
+distingue des autres lieux de collecte par le traitement d'un plus grand
+nombre de déchets et d'un volume pouvant être nettement supérieur et
+provenant plus fréquemment de l'industrie et/ou de l'artisanat, ainsi
+que par le conditionnement et la valorisation des matériaux
+directement sur place;
+o) "suremballage" les conditionnements, notamment les plastiques et les
+cartons, qui entourent les produits destinés à la vente, sans être
+nécessaires à leur protection sanitaire ou à leur conservation.
+2
 
+814.015
+
+Responsabilisation
+et campagnes
+d'information
+
+Art. 4 1 Chacun veille à la limitation des déchets, à leur tri et à leur
+élimination conformément à la législation.
+2
+
+L'Etat et les communes mènent des campagnes d'information, de
+sensibilisation et de réduction des déchets à la source.
 Principe de
 causalité
 
-Art. 3 1 Les frais résultant des mesures prescrites par la présente loi sont
+Art. 5 1 Les frais résultant des mesures prescrites par la présente loi sont
 supportés par celui qui les a causés.
 2
 
@@ -71,470 +127,535 @@ exceptions prévues par la législation demeurent réservées.
 Mesures
 préventives
 
-Art. 4 1 Les déchets solides ou liquides ne doivent pas être introduits dans
-les canalisations, les stations d'épuration, les installations d'élimination de
-déchets s'ils peuvent nuire à l'existence, au fonctionnement ou au
-rendement de ces installations ou en aggraver l'impact sur
-l'environnement.
+1 Il est interdit de déposer des déchets en dehors des
+Art. 6
+emplacements prévus à cet effet ainsi que de jeter ou d'abandonner de
+petites quantités de déchets tels que des emballages, y compris les
+bouteilles, les canettes et les sachets en plastique, des restes de repas,
+des chewing-gums, des papiers ou des mégots de cigarettes.
 2 Les exploitants informent le public sur la nature des déchets admis dans
 
 leurs installations.
-3
+3 Les déchets solides ou liquides ne doivent pas être introduits dans les
 
-Il est interdit de déposer des déchets en dehors des emplacements
-prévus à cet effet.
-4 Il est interdit de brûler des déchets en plein air, à l'exception des déchets
+canalisations, les stations d’épuration ou les installations d’élimination de
+déchets s’ils peuvent nuire à l’existence, au fonctionnement ou au
+rendement de ces installations ou en aggraver l’impact sur
+l’environnement.
+4 L'incinération de tout déchet naturel est interdite dans les zones bâties et
 
-végétaux si leur incinération n'entraîne pas d'émissions excessives.
-Réserve d'autres
-textes légaux
+à proximité de celles-ci. L'autorité communale peut octroyer des
+dérogations. Pour le surplus, il est renvoyé aux dispositions fédérales en
+la matière.
+Plan cantonal de
+gestion des
+déchets
 
-Art. 5
-L'application des prescriptions particulières contenues dans
-d'autres textes législatifs demeure réservée.
-
-Inventaire
-
-Art. 6 1 Un inventaire de toutes les décharges est établi par l'Office de
-l’environnement15); il est intégré au plan directeur cantonal.
-2 Il précise la nature des matériaux déposés et les éventuelles mesures
-
-d'assainissement.
-Plan de gestion
-des déchets
-
-Art. 7 Le Gouvernement adopte un plan de gestion des déchets
-conformément à l'ordonnance fédérale sur le traitement des déchets (OTD)
-et procède périodiquement à sa mise à jour.
-
-Statistique
-
-Art. 8 L'Office de l’environnement15) établit chaque année une statistique
-publique des déchets produits ou éliminés dans le Canton. A cet effet, les
-exploitants fournissent les données nécessaires.
-
+Art. 7 1 Le Gouvernement adopte un plan cantonal de gestion des
+déchets conformément à l'ordonnance fédérale sur la limitation et
+l'élimination des déchets2) et procède périodiquement à sa mise à jour.
 2
+
+Le plan cantonal de gestion des déchets a force obligatoire pour les
+autorités.
+
+3
 
 814.015
 
+Organisation au
+niveau des
+communes
+
+Art. 8 En vue d'accomplir, de manière efficace, les obligations que leur
+impose la présente loi, les communes peuvent se regrouper sous l'une
+des formes prévues par la législation sur les communes.
+
+Utilisation
+conjointe
+d'installations
+
+Art. 9 L'Etat et les communes peuvent prendre une participation dans
+des centres agréés ou conclure des contrats en vue d'une utilisation
+conjointe d'installations de traitement.
+
+Statistiques
+
+Art. 10 Les exploitants d’installations de traitement de déchets ainsi que
+les communes fournissent chaque année à l'Office de l'environnement les
+données nécessaires à l'établissement d'une statistique publique des
+déchets produits ou éliminés dans le canton.
 SECTION 2 : Déchets urbains
-Définition
 
-Art. 9 1 Les déchets urbains sont les déchets produits par les ménages
-ainsi que les autres déchets de composition analogue provenant de
-l'industrie, du commerce, de l'artisanat et des services.
-2
-
-Les déchets de voirie et les déchets encombrants sont également
-considérés comme déchets urbains.
-Mode
+Principes
 d'élimination
 
-Art. 10 S'ils ne peuvent être valorisés, les déchets urbains sont éliminés
-dans des installations appropriées.
+Art. 11 1 Dans la mesure du possible, les déchets urbains doivent être
+valorisés.
+2 A défaut, ils sont éliminés dans des installations appropriées.
+3 Les communes mettent à disposition de leurs citoyens un ou plusieurs
 
+écopoints, ainsi qu'un centre de collecte communal, intercommunal ou
+régional.
 Tâches des
 communes
 
-Art. 11 1 Les communes organisent et réglementent le tri, la collecte et le
-transport jusqu'aux installations d'élimination. Dans la mesure du possible,
-elles se regroupent afin de planifier le rassemblement et le transport des
-déchets.
+Art. 12 1 La gestion des déchets urbains incombe aux communes.
+2 Les communes édictent un règlement sur la gestion des déchets et un
 
+règlement sur les tarifs.
+3 Ces règlements sont soumis au préavis de l'Office de l'environnement
+
+puis à l'approbation du délégué aux affaires communales.
 Couverture des
 frais
 
-2 Le règlement communal prévoit en particulier la perception d'émoluments
+Art. 13 1 Les communes prélèvent des taxes de manière à assurer
+l'autofinancement de la gestion des déchets urbains.
+2 Pour couvrir le financement de l'élimination des déchets, en particulier
 
-Transport par le
-rail
+les déchets urbains incinérables, ainsi que la redevance au fonds pour la
+gestion des déchets (ci-après : "le fonds") prévue à l'article 43, les
+communes prélèvent une taxe causale.
 
-Art. 12 Le transport des déchets se fait si possible par le rail.
+4
+
+814.015
+3 Pour couvrir les coûts fixes et les coûts de l'élimination des déchets pour
+
+lesquels il n'est pas prélevé de taxe à la quantité, les communes prélèvent
+une taxe de base.
+4
+
+En cas de ramassage porte-à-porte régulier, une taxe causale est
+appliquée pour couvrir les coûts de la collecte.
+Transport par rail
+
+Art. 14 Le transport des déchets urbains se fait si possible par le rail.
 
 Collecte séparée
-a) des déchets
+a) des biodéchets
+
+Art. 15 1 Les communes prescrivent la séparation à la source des
+biodéchets.
+2 Elles veillent à ce que les habitants disposent d'un lieu de collecte ou
+
+organisent un ramassage porte-à-porte.
+3
+
+Demeure réservée la règlementation de la collecte des déchets de
+tables et de cuisine des établissements de la restauration.
+b) des autres
+déchets urbains
 valorisables
 
-Art. 13 Les communes organisent la collecte séparée des déchets urbains
-valorisables, notamment le verre, le papier, les métaux, et veillent à leur
-élimination appropriée.
+Art. 16 1 Les communes organisent la collecte séparée des autres
+déchets urbains valorisables, dont l'élimination n'incombe pas à des tiers
+en vertu de la législation fédérale, et veillent à leur élimination appropriée.
+2 Elles peuvent confier la collecte ou la gestion des autres déchets urbains
 
-b) des déchets
-compostables
-
-Art. 14 1 Les communes encouragent et prescrivent la séparation à la
-source des déchets compostables.
-
-permettant de couvrir les frais d'élimination et d'information ainsi que la
-redevance versée par la commune au fonds prévu à l'article 34.
-
-2 Elles encouragent le compostage individuel ou de quartier.
-3
-
-Au besoin, elles mettent à disposition des habitants un site de
-compostage public.
-
-3
-
-814.015
-
+valorisables à des tiers au moyen d'une concession.
 c) des déchets
-spéciaux des
-ménages
-
-Art. 15 1 Les communes organisent, en collaboration avec l'Etat, la
-collecte séparée des déchets spéciaux provenant des ménages,
-notamment les piles, les peintures, les solvants, les toxiques, les
-médicaments, les huiles minérales et végétales, les tubes fluorescents, les
-appareils de réfrigération, les appareils électroniques, et les acheminent
-vers un centre de tri ou de traitement agréé.
-2
-
-L'obligation pour les fabricants et les commerçants de reprendre
-gratuitement, après usage, certains produits destinés au public et vendus
-au détail est régie par le droit fédéral.
-3 Le Gouvernement établit la liste des déchets spéciaux selon l'alinéa 1
-
-dont l'élimination est prise en charge par le fonds prévu à l'article 34.
-d) des déchets
 encombrants
 
-Art. 16 Les communes encouragent et prescrivent la valorisation des
-déchets encombrants, notamment les cycles, les meubles, les matelas et,
-au besoin, en assurent l'élimination.
+Art. 17 Les communes mettent en place des mesures de valorisation,
+organisent la collecte et veillent à l'élimination appropriée des déchets
+encombrants.
 
-Groupement de
-communes
+Suremballage
 
-Art. 17 1 L'Etat favorise le groupement de communes en vue d'accomplir
-en commun les obligations résultant de la présente loi.
-2 Les formes de groupement sont définies à l'article 122 de la loi sur les
+Art. 18 1 Les commerces de détail doivent reprendre les emballages
+issus des produits qui viennent d'être achetés sur place et qui constituent
+un suremballage.
+2 Pour les commerces de détail dont la surface de vente est supérieure à
 
-communes5).
-3
-
-Le groupement garantit un droit d'adhésion ultérieure des communes
-concernées pour autant qu'elles participent à l'investissement.
-Zones d'apport
-
-Art. 18 1 Le Gouvernement définit dans le plan de gestion des déchets
-des zones d'apport pour les déchets urbains et leur attribue une installation
-d'élimination.
-2
-
-Les exploitants d'installations d'élimination sont tenus de prendre en
-charge les déchets urbains de leur zone d'apport.
-3 Ils sont tenus de prendre en charge les déchets urbains d'autres zones
-
-lorsque des raisons importantes le justifient.
-4
-
-Pour des raisons particulières, le Gouvernement peut autoriser une
-commune à livrer ses déchets urbains à une autre installation d'élimination.
-
-4
-
-814.015
-
-SECTION 3 : Déchets spéciaux
-Définition
-
-Art. 19 Les déchets spéciaux sont les types de déchets mentionnés dans
-l'annexe 2 de l'ordonnance fédérale du 12 novembre 1986 sur les
-mouvements de déchets spéciaux6).
-
-Obligation du
-détenteur
-
-Art. 20 L'obligation d'éliminer les déchets spéciaux incombe au détenteur,
-qui doit les traiter :
-a) soit au moyen de ses propres installations, si elles sont agréées;
-b) soit en les remettant à un centre de traitement agréé.
-
-Rôle de l'Etat
-
-Art. 21 1 L'Etat veille à ce que les déchets spéciaux soient acheminés
-dans des centres de tri et de traitement agréés.
-2 L'Etat peut exploiter un centre de tri et, au besoin, un centre de traitement
-
-de déchets spéciaux.
-3 L'Etat peut également prendre une participation dans des centres agréés
-
-ou conclure des contrats en vue d'une utilisation conjointe d'installations de
-traitement.
-Collecte,
-transport et
-traitement
-
-Art. 22 Celui qui veut assurer à titre professionnel la collecte, le transport
-ou le traitement de déchets spéciaux doit être au bénéfice d'une
-autorisation délivrée par l'Office de l’environnement15), après consultation
-de la commune, ou par le canton de domicile de l'entreprise.
-SECTION 4 : Déchets de chantier et matériaux inertes
-
-Déchets de
-chantier
-
-Art. 23
-Les déchets provenant de travaux de construction, de
-déconstruction ou d'excavation doivent être triés sur place et répartis en :
-a) matériaux d'excavation et déblais non pollués;
-b) déchets assimilables aux matériaux inertes : pierres ou matières
-minérales telles que béton, tuiles, fibrociment, briques, verre, gravats
-ou déblais provenant de la réfection de routes;
-c) revêtements bitumeux;
-d) métaux utilisés en construction;
-e) déchets combustibles (assimilables aux déchets urbains) tels que
-plastiques, papier, bois, textiles, carton;
-f) déchets spéciaux.
+200 m2, une plateforme de déballage clairement visible est mise à
+disposition. L'Office de l'environnement peut octroyer une dérogation
+lorsqu'il est établi qu'un commerce de détail ne produit qu'une faible
+quantité de suremballage.
 
 5
 
 814.015
 
-Matériaux inertes
+Manifestations
+Vaisselle
+réutilisable
 
-Art. 24 Sont considérés comme matériaux inertes :
-a) les matériaux d'excavation et les déblais non pollués;
-b) les déchets dont la composition chimique satisfait aux tests de
-lixiviation au sens du chiffre 11 de l'annexe 1 de l'ordonnance fédérale
-sur le traitement des déchets;
-c) les déchets pierreux et les matières minérales telles que béton, tuiles,
-fibrociment, briques, verre, gravats ou déblais provenant de la réfection
-de routes, à l'exception des revêtements bitumeux.
-
-Mode
-d'élimination
-
-Art. 25 Les déchets de chantier triés sur place et répartis selon les
-catégories prévues à l'article 23 doivent être éliminés comme il suit :
-a) les matériaux d'excavation et les déblais non pollués doivent être
-valorisés ou, au besoin, utilisés pour des remises en culture ou
-déposés dans des décharges contrôlées pour déblais; l'utilisation des
-matériaux d'excavation et déblais non pollués pour des remises en
-culture est soumise à autorisation;
-b) les revêtements bitumeux ainsi que les matériaux inertes tels que
-pierres, matières minérales, béton, tuiles, fibrociment, briques, verre,
-gravats ou déblais provenant de la réfection de routes, doivent être
-valorisés par des entreprises agréées; seuls les matériaux inertes qui
-ne peuvent être valorisés doivent être stockés par leur détenteur dans
-les décharges contrôlées pour matériaux inertes;
-c) les métaux utilisés en construction doivent être récupérés et valorisés;
-d) les déchets combustibles (assimilables aux déchets urbains) tels que
-plastiques, papier, bois, textiles, carton, doivent être incinérés dans des
-installations appropriées;
-e) les déchets spéciaux doivent être éliminés conformément aux articles
-19 à 22.
+Art. 19 1 Les organisateurs de manifestations doivent limiter la quantité
+de déchets produits, par l'utilisation de vaisselle réutilisable.
+2 Les communes peuvent déroger à cette obligation.
 
 Zones d'apport
 
-Art. 26 Le Gouvernement définit, si nécessaire, des zones d'apport pour
-les déchets de chantiers.
-SECTION 5 : Autres déchets et engrais organiques
-
-Véhicules
-
-Art. 27 1 Les véhicules hors d'usage et leurs accessoires (pneus,
-batteries, etc.) doivent être acheminés vers des centres de traitement
-agréés.
-
-Entreprises de
-démolition de
-véhicules
-
+Art. 20 1 Le Gouvernement définit des zones d'apport pour les déchets
+urbains incinérables et leur attribue une installation d'élimination.
 2
 
-L'installation et le fonctionnement des entreprises de démolition de
-véhicules sont soumis à autorisation. La législation cantonale sur les
-constructions et l'aménagement du territoire est réservée.
+Les exploitants d'installations d'élimination des déchets urbains
+incinérables sont tenus de prendre en charge ces déchets de leur zone
+d'apport.
+SECTION 3 : Déchets spéciaux
+Déchets spéciaux
+des ménages
+
+Art. 21 1 L'Etat organise la collecte des déchets spéciaux des ménages
+en collaboration avec les communes et se charge de leur élimination.
+2 L’obligation de reprise de certains déchets prévue par le droit fédéral est
+
+réservée.
+Déchets spéciaux
+des entreprises
+a) Rôle de l'Etat
+
+Art. 22 L'Etat élimine les déchets spéciaux d'entreprises dont les
+détenteurs ne sont pas identifiables ou sont insolvables.
+
+b) Rôle des
+entreprises
+
+Art. 23 Les entreprises doivent éliminer les déchets spéciaux qu'elles
+produisent et les traiter :
+a) soit au moyen de leurs propres installations, si elles sont agréées;
+b) soit en les remettant à un centre de traitement agréé.
+SECTION 4 : Déchets de chantiers
+
+Tri
+
+Art. 24 1 Les déchets produits lors de travaux de construction, de
+transformation ou de déconstruction d'installations fixes doivent être triés
+sur place et éliminés séparément.
+2 Les preuves de l’élimination doivent être conservées durant cinq ans.
+3 Celui qui découvre des déchets ou des matériaux pollués dans le cadre
+
+de travaux d'excavation est tenu d’en informer l’Office de l'environnement.
+
 6
 
 814.015
 
+Modes
+d'élimination
+
+Art. 25 1 Les déchets de chantier doivent être valorisés en tant que
+matières lorsque leurs propriétés le permettent. A défaut, ils sont valorisés
+thermiquement ou, en dernier recours, éliminés en décharge agréée.
+2 Pour autant qu’ils ne représentent pas une atteinte à l’environnement, à
+
+la nature ou au paysage, les matériaux d’excavation et déblais non
+pollués peuvent être utilisés pour effectuer des remblayages hors de la
+zone à bâtir si ceux-ci permettent d’améliorer significativement la fertilité
+des sols ou la sécurité des personnes travaillant sur les biens-fonds
+concernés.
 3
 
-Afin de garantir l'élimination conforme des véhicules hors d'usage, le
-Gouvernement peut conclure des conventions avec d'autres cantons ou
-avec des organisations professionnelles.
-Boues
-d'épuration
+Le département auquel est rattaché l'Office de l'environnement (ciaprès : "le Département") édicte les directives nécessaires.
+Zones d'apport
 
-Art. 287) 1 La valorisation dans l'agriculture des boues d'épuration
-produites dans le Canton ou dans d'autres régions est interdite.
+Art. 26 1 Le Gouvernement peut définir des zones d'apport pour les
+déchets de chantiers incinérables.
 2
 
-Les boues d'épuration doivent être incinérées dans des installations
-agréées. L'exportation en vue de leur incinération dans un pays tiers peut
-être exceptionnellement admise par l'Office de l’environnement15) en cas
-d'insuffisance temporaire des capacités d'incinération en Suisse,
-l'autorisation relevant de la Confédération.
-3
+Les exploitants d'installations d'élimination des déchets de chantier
+incinérables pour lesquels une zone d'apport a été définie sont tenus de
+prendre en charge les déchets concernés de leur zone d'apport.
+Mesures
+incitatives
 
-Les boues de fosses individuelles (bâtiments d'habitation isolés, à
-l'exclusion de tout bâtiment industriel ou artisanal) peuvent être valorisées
-en agriculture après l'octroi d'une dérogation par l'Office de
-l’environnement.
-Cadavres
-d'animaux,
-déchets carnés
+Art. 27 1 Lors de travaux de construction, le maître d'ouvrage veille à
+privilégier l’utilisation de matériaux recyclés.
+L’Etat, par le Service des infrastructures, fixe des taux minimaux
+d’utilisation de matériaux recyclés pour ses propres chantiers et ceux qu’il
+subventionne.
+2
 
-Art. 29 L'élimination des cadavres d'animaux et des déchets carnés est
-régie par la législation fédérale et cantonale sur les épizooties.
-SECTION 6 : Décharges contrôlées
+3 Le Service des infrastructures informe les architectes, les ingénieurs et
 
-Procédure :
-autorisation
+les communes des évolutions techniques permettant d’augmenter la part
+d’utilisation de matériaux recyclés.
+SECTION 5 : Autres déchets
+Boues d'épuration
 
-Art. 30 La construction, l'aménagement, l'agrandissement et l'exploitation
-d'une décharge contrôlée nécessitent une autorisation. La législation
-cantonale sur les construction et l'aménagement du territoire et
-l'ordonnance fédérale du 19 octobre 1988 relative à l'impact sur
-l'environnement8) sont réservées.
+Art. 28 Les boues des installations individuelles doivent être traitées dans
+une station centrale d'épuration des eaux.
 
-Types de
-décharges
-contrôlées
+Autres déchets
 
-Art. 31 Seuls sont autorisés les types de décharges suivants :
-
-Autorisation
-a) Demandes
-
-1 Les demandes d'autorisation pour l'aménagement et
-Art. 32
-l'exploitation de décharges contrôlées sont présentées conformément aux
-dispositions de l'ordonnance fédérale sur le traitement des déchets.
-
-a) décharges contrôlées pour déblais;
-b) décharges contrôlées pour matériaux inertes;
-c) décharges contrôlées bioactives;
-d) décharges contrôlées pour résidus stabilisés.
+Art. 29 Les déchets non mentionnés dans la présente loi sont gérés
+conformément à la législation fédérale en la matière.
 
 7
 
 814.015
 
-b) Délivrance
+Zones d'apport
 
-2 Les autorisations d'aménager et d'exploiter une décharge sont délivrées
-
-si l'aménagement et l'exploitation répondent aux exigences de la
-législation fédérale et cantonale en la matière.
-SECTION 7 : Garanties financières
-Principe
-
-Art. 33 1 Quiconque exploite ou souhaite exploiter une décharge contrôlée
-ou une autre installation d'élimination des déchets présentant des risques
-pour l'environnement doit en garantir la couverture des frais de fermeture,
-des interventions ultérieures et de l'assainissement au moyen d'une
-provision, d'une assurance ou de toute autre manière.
+Art. 30 1 Le Gouvernement peut définir des zones d'apport pour certains
+types de déchets particuliers.
 2
 
-La garantie financière est fournie avec la demande d'autorisation
-d'exploiter ou lors de l'octroi du permis de construire.
-SECTION 8 : Financement
+Les exploitants d'installations d'élimination des déchets pour lesquels
+une zone d'apport a été définie sont tenus de prendre en charge les
+déchets concernés de leur zone d'apport.
+SECTION 6 : Décharges et installations de traitement des déchets
+Régime
+d'autorisation
+a) Décharge
+
+Art. 31 La construction, l'aménagement, l'agrandissement et l'exploitation
+d'une décharge nécessitent une autorisation. La législation cantonale sur
+les constructions et l'aménagement du territoire et l'ordonnance fédérale
+du 19 octobre 1988 relative à l'étude de l'impact sur l'environnement7) sont
+réservées.
+
+b) Installation de
+traitement des
+déchets
+
+Art. 32
+La construction, l'agrandissement et l'exploitation d'une
+installation de traitement des déchets nécessite une autorisation. La
+législation cantonale sur les constructions et l'aménagement du territoire
+et l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement7)
+sont réservées.
+
+Délivrance
+
+Art. 33 1 Les autorisations d'aménager et d'exploiter une décharge ou
+d'exploiter une installation de traitement des déchets sont délivrées si
+l'aménagement et l'exploitation répondent aux exigences de la législation
+fédérale et cantonale en la matière.
+2 En complément aux indications exigées par l’ordonnance fédérale sur la
+
+limitation et l’élimination des déchets2), l’autorisation définit en particulier :
+a) la quantité et la composition des déchets admissibles;
+b) le contrôle des déchets lors de leur réception;
+c) le mode d’élimination des déchets;
+d) les exigences concernant l’équipement de l’entreprise et les
+qualifications requises des spécialistes chargés de l’exploitation.
+3 La validité de l'autorisation d'exploiter une décharge ou une installation
+
+de traitement des déchets est limitée à cinq ans au maximum.
+Caractère public
+des décharges et
+des centres de tri
+
+Art. 34 Dans les limites de la législation et de l'autorisation d'exploiter,
+l'exploitant d'une décharge ou d'un centre de tri est tenu d’accepter les
+déchets de toute personne ou entreprise à des conditions commerciales
+correspondant aux conditions du marché.
+8
+
+814.015
+
+Déchets hors
+canton
+
+Art. 35 Des quotas de prise en charge de déchets provenant de
+l’extérieur du canton peuvent être définis dans les autorisations
+d’exploiter.
+SECTION 7 : Gestion des sites pollués
+
+Cadastre cantonal
+des sites pollués
+
+Art. 36 L'Office de l'environnement tient à jour le cadastre cantonal des
+sites pollués.
+
+Planification
+
+Art. 37 1 L’Office de l'environnement planifie les mesures d’investigation
+et d’assainissement de l’ensemble des sites pollués inscrits au cadastre
+cantonal.
+2 Il veille à la réalisation de l’ensemble des mesures jusqu'à fin 2030 au
+
+plus tard s'agissant des investigations et jusqu'à fin 2050 au plus tard
+s'agissant des assainissements. Les cas particuliers sont réservés.
+Exécution des
+mesures
+
+Art. 38 1 Les mesures nécessaires d’investigation, de surveillance ou
+d’assainissement sont à prendre en premier lieu par le détenteur du site.
+2 L'exécution de ces mesures
+
+peut être confiée par convention à l'Etat
+lorsqu'il paraît vraisemblable qu'elles seront en majeure partie financées
+par des subventions au sens de l'article 39, alinéa 2 ou,
+exceptionnellement, dans des cas particuliers où une telle convention
+permet de faciliter l'exécution de ces mesures.
+3 Dans les cas où il est établi qu'un tiers sera appelé à supporter une part
+
+importante des frais, l'Office de l'environnement peut désigner celui-ci
+comme responsable des mesures à prendre.
+4 L'Office de l'environnement fixe le délai dans lequel des mesures doivent
+
+être prises et ordonne, au besoin, l'exécution par substitution.
+5
+
+La créance de l'Etat est garantie par une hypothèque légale,
+conformément à l'article 88 de la loi d'introduction du Code civil suisse du
+9 novembre 19788).
+Répartition des
+frais
+
+Art. 39 1 Celui qui est à l'origine des mesures nécessaires assume les
+frais d'investigation, de surveillance et d'assainissement du site pollué. Au
+surplus, il est renvoyé à l'article 32d de la loi fédérale sur la protection de
+l'environnement1).
+9
+
+814.015
+2
+
+L'Etat peut octroyer des subventions aux communes pour les frais
+d'investigation, de surveillance et d'assainissement des anciennes
+décharges communales.
+3
+
+La subvention cantonale s'élève en principe à 40 % des coûts
+d'investigation, de surveillance et d'assainissement. Ce taux peut être
+augmenté en valeur absolue de 10 % au maximum en cas d'exigences et
+de charges exceptionnelles visant à protéger l'environnement ou lorsque
+les projets sont particulièrement onéreux par rapport à la population
+concernée. Le Département fixe par voie de directives les critères d'octroi
+des subventions cantonales.
+SECTION 8 : Garanties financières
+Décharges et
+installations de
+traitement des
+déchets
+
+Art. 40 1 Quiconque exploite une décharge ou une installation de
+traitement des déchets doit en garantir, sous une forme adéquate, la
+couverture des frais de fermeture, d’évacuation des déchets,
+d’interventions ultérieures et d'assainissement.
+2 La garantie est libérée si la décharge ou l’installation de traitement des
+
+déchets n’est plus en exploitation et que le site ne présente plus de risque
+d'atteinte nuisible ou incommodante.
+Autorité
+
+Art. 41 L'Office de l'environnement est compétent pour fixer les garanties
+financières fondées sur la législation relative à la protection de
+l'environnement.
+SECTION 9 : Fonds pour la gestion des déchets
+
 Fonds pour la
 gestion des
 déchets
 
-Art. 34 1 Un fonds est créé pour le financement de la gestion des déchets.
-Il est géré par l'Office de l’environnement15).
-2 Ce fonds est alimenté par une redevance prélevée sur chaque tonne ou
+Art. 42 1 Un fonds est créé pour le financement des mesures de gestion
+des déchets et des sites pollués à charge de l'Etat. Il est géré par l'Office
+de l'environnement.
+2 Le fonds est alimenté de la façon suivante :
 
-m3 de déchets stockés en décharge contrôlée ou incinérés.
-3 La redevance est perçue auprès des exploitants de décharges contrôlées
+a) par une redevance prélevée sur chaque tonne ou m3 de déchets
+stockés de manière définitive en décharge ou utilisé dans le cadre d'un
+remblayage hors de la zone à bâtir sur le territoire jurassien;
+b) par une redevance prélevée sur chaque tonne de déchets incinérables
+produits sur le territoire jurassien ou provenant de l'extérieur du canton
+mais conditionnés sur le territoire jurassien;
 
-et d'usines d'incinération. Pour les déchets urbains, cette redevance est
-perçue auprès des communes dans lesquelles les déchets sont produits.
-4 Par des prélèvements sur le fonds, l'Etat subventionne la construction,
-
-l'équipement, l'extension et l'amélioration des objets d'intérêt cantonal
-suivants :
-a) usines ou installations d'incinération des déchets;
-b) décharges contrôlées pour résidus stabilisés;
-c) décharges contrôlées bioactives;
-d) installations régionales d'élimination des déchets;
-e) stations de transbordement et de voies de raccordement ferroviaire
-pour le transport de déchets d'une collectivité publique.
-5 Les ressources du fonds sont également utilisées pour financer :
-
-a) l'élimination des déchets spéciaux selon l'article 15, alinéa 3;
-
-8
+10
 
 814.015
-
-b) les études et les travaux de planification dans le domaine du traitement
-des déchets, dans la mesure où ils contribuent au respect de
-l'environnement et à la réduction des quantités;
-c) l'analyse et l'assainissement des décharges et des autres sites pollués;
-d) la formation du personnel cantonal et communal chargé de
-l'exploitation des centres de tri et de traitement;
-e) des campagnes d'information et de sensibilisation.
-6 Les montants prélevés sur le fonds peuvent aussi être versés sous forme
-
-de participation au capital, de garantie des risques ou de prêt.
-7 L'organe compétent en matière financière statue sur l'octroi des montants
-
-prélevés sur le fonds.
-8
-
-Le Parlement règle par voie de décret le montant et le mode de
-perception de la redevance prévue à l'alinéa 2 ainsi que l'utilisation du
-fonds.
-Taxe sur les
-véhicules
-
-Art. 35 1 Une taxe peut être prélevée pour financer l'élimination des
-véhicules hors d'usage et de leurs accessoires.
-2 Le Parlement en définit les modes de calcul et de perception par voie de
-
-décret.
-SECTION 9 : Exécution, dispositions pénales et voies de droit
-Compétences et
-tâches
-1. des
-communes
-a) En général
-
-Art. 36 1 Les communes veillent à l'application des prescriptions fédérales
-et cantonales relatives aux déchets.
-2
-
-Sous réserve de l'article 15, alinéa 3, elles assument le coût de
-l'élimination des déchets dont les producteurs ne sont pas identifiés ou qui
-ne sont pas en mesure de remplir leurs obligations en raison de leur
-insolvabilité.
+c) par des contributions de l’Etat fixées en fonction de l'état du fonds, des
+besoins à court terme et des disponibilités budgétaires.
 3
 
-Elles informent la population sur les questions relatives aux déchets,
-notamment sur la réduction de la quantité de ceux-ci, leur collecte et leur
-valorisation.
+La redevance est perçue auprès des exploitants de décharges, des
+communes, des exploitants de centres de tri ou, pour les autres cas,
+auprès des producteurs de déchets ou du requérant d'un remblayage hors
+de la zone à bâtir.
+4 Les personnes assujetties à la redevance tiennent à la disposition de
 
-9
+l’Office de l'environnement tous les documents nécessaires à la
+vérification des indications fournies. Celui-ci est habilité à effectuer des
+contrôles.
+5 Le fonds est utilisé pour financer :
+
+a) les coûts de défaillance à charge de l'Etat;
+b) les subventions accordées aux communes pour les mesures
+d'investigation, de surveillance et d'assainissement des anciennes
+décharges communales;
+c) les études nécessaires à la réalisation de projets cantonaux ou
+intercantonaux dans le domaine des déchets;
+d) les outils de suivi et les frais particuliers de l'Office de l'environnement
+en lien avec la gestion des déchets et des sites pollués;
+e) les campagnes d'information, de sensibilisation et de réduction des
+déchets à la source en complément aux campagnes réalisées par les
+communes;
+f) la collecte et l'élimination des déchets spéciaux.
+6
+
+L'organe compétent en matière financière statue sur l'octroi des
+montants prélevés sur le fonds.
+7
+
+L'Office de l'environnement établit annuellement un rapport sur la
+gestion du fonds.
+Fixation des
+redevances
+
+Art. 43 Le Gouvernement fixe, par voie d'arrêté, les redevances
+jusqu'aux montants maximaux suivants :
+a) déchets incinérables : 35 francs par tonne;
+b) déchets stockés de manière définitive dans une décharge de type A,
+ainsi que matériaux utilisés lors d'un remblayage hors de la zone à
+bâtir : 3 francs par m3;
+c) déchets stockés de manière définitive dans une décharge de type B :
+15 francs par tonne;
+d) déchets stockés de manière définitive dans une décharge de types DE : 30 francs par tonne.
+
+11
 
 814.015
 
-b) En matière de
-police des
-déchets
+Affectation des
+redevances
 
-Art. 37 1 L'autorité communale ordonne le rétablissement conforme à la loi
+Art. 44 La redevance est versée dans le fonds.
+SECTION 10 : Autorités compétentes et exécution
+
+1. Communes
+Tâches
+a) En général
+
+Art. 45 1 Sous réserve des tâches qui incombent à l'Etat, les communes
+veillent à l'application des prescriptions fédérales et cantonales relatives aux
+déchets urbains, aux déchets de voirie y compris ceux provenant de
+l’entretien des routes communales ainsi qu’aux déchets de l’épuration des
+eaux usées.
+2
+
+Dans les limites de l'alinéa 1, les communes assument le coût de
+l'élimination des déchets dont le détenteur ne peut être identifié ou est
+insolvable.
+3 Les communes organisent et réglementent le tri, la collecte et le transport
+
+des déchets urbains jusqu'aux installations d'élimination.
+4 Les communes peuvent confier à des tiers l’accomplissement des tâches
+
+que la présente loi leur impose.
+b) En matière de
+police des déchets
+
+Art. 46 1 L'autorité communale ordonne le rétablissement conforme à la loi
 lorsqu'elle constate un état de fait illicite ou la non-observation d'une
-prescription ou d'une décision exécutoire relative, par exemple :
-a) à l'utilisation du service de collecte des déchets et des équipements qui
-en font partie;
-b) à l'évacuation de déchets, de matériaux et d'objets usagés;
-c) à la remise en état du terrain.
+prescription ou d'une décision exécutoire concernant notamment :
+a) l'utilisation du service de collecte des déchets et des équipements qui en
+font partie;
+b) l'évacuation de déchets, de matériaux et d'objets usagés;
+c) la remise en état du terrain.
 2 Les règles régissant la police des constructions et la police des eaux sont
 
 applicables par analogie.
-2. de l'Office de
-l’environnement
-a) Compétence
+2. Office de
+l'environnement
+a) Compétences
 
-Art. 38 1 L'Office de l’environnement15) est le service compétent en
-matière de déchets.
+Art. 47 1 L'Office de l'environnement est chargé de l'application des
+législations fédérale et cantonale en matière de déchets et de sites pollués.
 2
 
 Le cas échéant, il ordonne aux communes qui n'assument pas leurs
@@ -542,207 +663,201 @@ obligations de prendre les mesures découlant de la présente loi et, si
 nécessaire, agit à leur place et à leurs frais.
 3 Dans des cas particuliers, il prend des mesures de police à la place de la
 
-commune et aux frais d'icelle.
-b) Tâches
-
-Art. 39 L'Office de l’environnement15) assume notamment les tâches
-suivantes :
-a) la délivrance des autorisations requises par la présente loi;
-b) la reconnaissance des entreprises et des centres d'élimination;
-c) le contrôle de la mise en application du plan de gestion des déchets;
-d) l'administration du fonds et le traitement des demandes de
-financement;
-e) le contrôle des installations d'élimination des déchets;
-f) l'information relative à la gestion des déchets;
-g) le contrôle des anciennes décharges et des autres sites pollués.
-
-3. du Département de
-l'Environnement
-et de
-l'Equipement
-
-Art. 40 1 La haute surveillance de l'application de la présente loi, de ses
-dispositions d'exécution et des décisions fondées sur elles incombe au
-Département de l'Environnement et de l'Equipement qui l'exerce au nom
-du Gouvernement.
-2
-
-Le Département de l'Environnement et de l'Equipement édicte les
-directives nécessaires.
-
-10
-
-814.015
-
-Obligation de
-renseigner et
-secret de
-fonction
-
-Art. 41 L'obligation de renseigner les autorités et le secret de fonction sont
-régis par la loi fédérale sur la protection de l'environnement.
-
-Dispositions
-pénales
-
-Art. 42 1 Celui qui, intentionnellement :
-a) aura déposé des déchets en dehors des emplacements prévus à cet
-effet,
-b) aura introduit des déchets solides ou liquides dans des installations non
-autorisées,
-c) aura livré des déchets à des personnes ou à des entreprises non
-titulaires d'une autorisation ou non agréées,
-d) aura collecté ou traité des déchets sans autorisation ou sans avoir été
-agréé,
-e) n'aura pas observé des prescriptions ou des décisions exécutoires en
-matière d'élimination des déchets,
-sera puni d'une amende de 20 000 francs au plus, à moins que l'état de
-fait ne constitue une infraction au sens de la loi fédérale sur la protection
-de l'environnement. Si l'auteur a agi par négligence, l'amende sera de
-10 000 francs au plus. Dans les cas graves, une amende de 50 000 francs
-au plus pourra être prononcée.12)
-2 La tentative et la complicité sont punissables.
-3 L'Etat et les communes peuvent exercer les droits d'une partie dans une
-
-procédure pénale.
-Opposition et
-recours
-
-Art. 43 1 Les décisions du Canton et des communes sont sujettes à
-opposition et recours selon les dispositions du Code de procédure
-administrative9).
-2 Le droit de recours du Canton, des communes, des cantons voisins, de la
-
-Confédération et des organisations dont le but est la protection de
-l'environnement est régi par la loi fédérale sur la protection de
-l'environnement.
-3 Le Département de l'Environnement et de l'Equipement exerce le droit de
-
-recours dévolu au Canton lorsque des atteintes émanant d'un canton
-voisin affectent son territoire.
-
-11
-
-814.015
-
-SECTION 10 : Dispositions transitoires et finales
-Dispositions
-d'exécution
-a) Parlement
-
-Art. 44 Le Parlement règle par voie de décret les modalités du
-financement prévu aux articles 34 et 35.
-
-b) Gouvernement
-
-Art. 45 1 Le Gouvernement édicte les dispositions nécessaires à
-l'exécution de la présente loi.
-2
-
-Le Gouvernement est compétent pour édicter des prescriptions en
-matière de déchets tant que le Conseil fédéral n'a pas fait usage de sa
-compétence.
-c) Département
-de l'Environnement et de
-l'Equipement
-
-Art. 46 Le Département de l'Environnement et de l'Equipement édicte les
-prescriptions de nature technique nécessaires à l'application de la
-présente loi.
-
-d) Communes
-
-Art. 47 1 Les communes édictent, dans un délai de trois ans à compter de
-l'entrée en vigueur de la présente loi, un règlement sur les déchets, les
-règlements existants étant adaptés dans le même délai.
-2 Les règlements sont soumis pour préavis à l'Office de l’environnement15)
-
-et approuvés par le Service des communes.
-Décharges :
-a) Demandes
-d'autorisation
-
-Art. 48 Les propriétaires ou exploitants de décharges ou de services de
-transport qui ne sont pas au bénéfice de l'autorisation exigée par
-l'ordonnance fédérale sur le traitement des déchets ont un délai d'une
-année à partir de l'entrée en vigueur de la présente loi pour déposer une
-demande.
-
-b) Suppression
-
-Art. 49 Les décharges publiques ou privées qui ne satisfont pas à la
-législation doivent être supprimées.
-
-c) Assainissement
-
-Art. 5013) 1 Les décharges et les autres sites pollués, jugés dangereux
-pour la protection des eaux et de l'environnement, doivent être assainis.
-2 L’Office de l’environnement fixe un délai d'assainissement. Il ordonne, au
-
-besoin, l’exécution par substitution.
+commune et aux frais de celle-ci.
 
 12
 
 814.015
 
-La créance de l’Etat est garantie par une hypothèque légale,
-conformément à l’article 88 de la loi d’introduction du Code civil suisse 14).
-3
+b) Tâches
 
-4 Les frais d’investigation, de surveillance et d’assainissement sont répartis
+Art. 48 1 L'Office de l'environnement assume notamment les tâches
+suivantes :
+a) la délivrance des autorisations requises par la législation;
+b) la mise en œuvre du plan de gestion des déchets;
+c) l'administration du fonds et le traitement des demandes de
+financement;
+d) le contrôle des installations d'élimination des déchets soumises à
+autorisation conformément aux articles 31 et 32;
+e) le contrôle de la gestion des déchets conforme à la loi;
+f) le suivi des anciennes décharges et des autres sites pollués;
+g) l'obtention des subventions de la Confédération et représentation de
+l'allocataire devant les autorités fédérales.
+2 Il peut confier à des tiers l'accomplissement des tâches que la présente
 
-par l’Office de l’environnement entre les personnes à l’origine des
-mesures, conformément aux prescriptions de la loi fédérale sur la
-protection de l’environnement1).
-Abrogation
+loi lui impose, notamment en matière de contrôle et de surveillance.
+3. Département
 
-Art. 51 L'article 12 de la loi du 26 octobre 1978 sur la circulation routière
-et l'imposition des véhicules routiers10) est abrogé.
+Art. 49 La haute surveillance de l'application de la présente loi, de ses
+dispositions d'exécution et des décisions qui en découlent incombe au
+Département qui l'exerce au nom du Gouvernement.
 
-Référendum
+4. Commission
+consultative pour
+les déchets et les
+sites pollués
 
-Art. 52 La présente loi est soumise au référendum facultatif.
+Art. 50 1 Une commission consultative pour les déchets et les sites pollués est créée. Elle est composée de six à dix membres nommés par le
+Gouvernement pour la législature.
+2 La commission est composée de membres issus des syndicats ou des
 
-Entrée en
-vigueur
+groupements de communes des trois districts chargés de la gestion des
+déchets, de l'association jurassienne des communes et de l'Office de
+l'environnement. Des spécialistes et des représentants d'associations
+peuvent être invités à participer aux séances.
+3 La commission vise à établir une collaboration efficiente entre l'Etat et
 
-Art. 53 Le Gouvernement fixe l'entrée en vigueur11) de la présente loi.
-Delémont, le 24 mars 1999
+les communes. Elle a pour rôle de :
+a) discuter de la politique générale des déchets et thématiser les
+problématiques nouvelles en matière de gestion de ceux-ci;
+b) discuter de la politique générale des sites pollués;
+c) contribuer à fédérer les intérêts des collectivités publiques.
+4
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Charles Froidevaux
-Le vice-chancelier : Jean-Claude Montavon
-
-1)
-
-RS 814.01
-RS 814.600
-3) RS 814.318.142.1
-4) RSJU 101
-5) RSJU 190.11
-6) RS 814.610
-7) Nouvelle teneur selon le ch. l de la loi du 20 novembre 2002, en vigueur depuis le
-1er janvier 2004
-8) RS 814.011
-9) RSJU 175.1
-10) RSJU 741.11
-2)
+La présidence et le secrétariat sont assumés par l'Office de
+l'environnement.
+5 La commission se réunit au moins une fois par année.
 
 13
 
 814.015
 
-11) 1er juillet 1999
-12) Nouvelle teneur selon le ch. XXl de la loi du 22 novembre 2006 modifiant les actes
+SECTION 11 : Dispositions pénales et voies de droit
+Dispositions
+pénales
 
-législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier 2007
-13) Nouvelle teneur selon le ch. XIIl de la loi du 29 février 2012 portant adaptation du droit
+Art. 51 1 Celui qui, intentionnellement :
+a) aura déposé des déchets en dehors des emplacements prévus à cet
+effet,
+b) aura jeté ou abandonné de petites quantités de déchets tels que des
+emballages, y compris les bouteilles, les canettes et les sachets en
+plastique, des restes de repas, des chewing-gums, des papiers ou des
+mégots de cigarettes,
+c) aura introduit des déchets solides ou liquides dans des installations
+non autorisées,
+d) aura livré des déchets à des personnes ou à des entreprises non
+titulaires d'une autorisation ou non agréées,
+e) aura collecté, traité des déchets ou exploité une installation de
+traitement des déchets sans autorisation ou sans avoir été agréé,
+f) aura omis ou refusé de communiquer à l'Office de l'environnement les
+indications sur les quantités de déchets qui sont nécessaires pour
+calculer la redevance sur les déchets, ou l’aura fait de manière
+inappropriée ou fallacieuse,
+g) aura omis ou refusé de communiquer à l'Office de l'environnement les
+statistiques de collecte ou de traitement des déchets,
+h) n'aura pas observé des prescriptions ou des décisions exécutoires en
+matière d'élimination des déchets,
+i) aura contrevenu de toute autre manière à la présente loi ou à ses
+dispositions d'exécution,
+sera puni d'une amende de 20 000 francs au plus, à moins que l'état de
+fait ne constitue une infraction au sens de la loi fédérale sur la protection
+de l'environnement1). Si l'auteur a agi par négligence, l'amende sera de
+10 000 francs au plus. Dans les cas graves, une amende de 50 000 francs
+au plus pourra être prononcée.
+2 La tentative et la complicité sont punissables.
+3 L’Office de l'environnement et les communes peuvent exercer les droits
 
-cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur
-depuis le 1er juin 2012
-14) RSJU 211.1
-15) Nouvelle dénomination selon l’article 55 du décret d’organisation du Gouvernement et
-l’administration cantonale, en vigueur depuis le 1 er janvier 2008 (RSJU 172.111)
+d'une partie dans une procédure pénale.
+Opposition et
+recours
+
+Art. 52 1 Les décisions rendues en vertu de la présente loi et de ses
+dispositions d'exécution sont sujettes à opposition et à recours
+conformément aux dispositions du Code de procédure administrative 9).
 
 14
+
+814.015
+
+2 Le droit de recours du Canton, des communes, des cantons voisins, de
+
+la Confédération et des organisations dont le but est la protection de
+l'environnement est régi par la loi fédérale sur la protection de
+l'environnement1).
+3 Le Département exerce le droit de recours dévolu au Canton lorsque des
+
+atteintes émanant d'un canton voisin affectent son territoire.
+SECTION 12 : Dispositions transitoires
+Procédures en
+cours
+
+Art. 53 Les projets déposés avant l'entrée en vigueur de la présente loi
+sont en règle générale traités selon le nouveau droit.
+
+Centres de
+collecte
+communaux,
+intercommunaux
+ou régionaux
+
+Art. 54 Les communes disposent d'un délai de quatre ans depuis l'entrée
+en vigueur de la présente loi pour mettre à disposition de leurs citoyens un
+centre de collecte communal, intercommunal ou régional.
+
+SECTION 13 : Dispositions finales
+Dispositions
+d'exécution
+a) Gouvernement
+
+Art. 55
+Le Gouvernement édicte les dispositions nécessaires à
+l'exécution de la présente loi.
+
+b) Département
+
+Art. 56 Le Département édicte les directives et les prescriptions
+techniques nécessaires à l'application de la présente loi.
+
+Modification du
+droit en vigueur
+
+Art. 57 La loi du 29 janvier 2020 portant introduction de la loi fédérale sur
+les amendes d’ordre10) est modifiée comme il suit :
+Article 6, alinéa 2, lettre k
+…11)
+
+Abrogation
+
+Art. 58 Sont abrogés :
+ la loi du 24 mars 1999 sur les déchets;
+ le décret du 24 mars 1999 sur le financement de la gestion des déchets.
+
+Référendum
+
+Art. 59 La présente loi est soumise au référendum facultatif.
+
+15
+
+814.015
+
+Entrée en vigueur
+
+Art. 60 Le Gouvernement fixe l'entrée en vigueur12) de la présente loi.
+Delémont, le 9 décembre 2020
+AU NOM DU PARLEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Eric Dobler
+Le secrétaire : Jean-Baptiste Maître
+
+Les articles 3 à 12, 15 à 45, 47 à 49, 55, 56 et 60 ont été approuvés par le
+Département fédéral de l'environnement, des transports, de l'énergie et de
+la communication le 20 décembre 2021
+
+1)
+
+RS 814.01
+RS 814.600
+3) RS 814.610
+4) RS 814.680
+5) RSJU 101
+6) RS 814.610.1
+7) RS 814.011
+8) RSJU 211.1
+9) RSJU 175.1
+10) RSJU 324.1
+11) Texte inséré dans ladite loi
+12) 1er mars 2021,
+sauf article 19 : 1er janvier 2022
+2)
+
+16
