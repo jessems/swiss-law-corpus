@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/47720/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/206251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 421.010
 
 Verordnung zum Schulgesetz (Schulverordnung)
-Vom 25. September 2012 (Stand 1. August 2018)
+Vom 25. September 2012 (Stand 1. März 2021)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 97 des Gesetzes für die
-Volksschulen des Kantons Graubünden (Schulgesetz) 2)
+Volksschulen des Kantons Graubünden (Schulgesetz)2)
 von der Regierung erlassen am 25. September 2012
 
 1. Schulträgerschaften
@@ -73,7 +73,7 @@ Auf Gesuch der Erziehungsberechtigten kann ein Kind in begründeten Fällen in d
 Schule einer anderen Schulträgerschaft aufgenommen werden. Deren Schulrat entscheidet über die Aufnahme sowie über das Schulgeld mit dem Einverständnis der
 abgebenden Schulträgerschaft.
 2
-Das Schulgeld und die allfälligen Transportkosten entrichtet in der Regel die abge bende Schulträgerschaft. Die Erziehungsberechtigten haben das Schulgeld und die
+Das Schulgeld und die allfälligen Transportkosten entrichtet in der Regel die abgebende Schulträgerschaft. Die Erziehungsberechtigten haben das Schulgeld und die
 allfälligen Transportkosten zu bezahlen, sofern der Schulbesuch in der anderen
 Schulträgerschaft vorwiegend aus Gründen erfolgt, die in ihren oder des Kindes persönlichen Interessen liegen.
 Art. 7
@@ -248,7 +248,7 @@ Anpassung der minimalen und maximalen Abteilungsgrössen, Ausnahmen
 Wenn fremdsprachige, behinderte oder anderweitig intensiv förderbedürftige Schülerinnen und Schüler in eine Abteilung aufgenommen werden, ist die höchstzulässige Schülerzahl angemessen zu reduzieren. Das Departement erlässt Richtlinien zum
 Vollzug.
 2
-Das Departement kann auf Antrag der Schulträgerschaft eine befristete Bewilli gung erteilen zur vorübergehenden Abweichung von der minimalen beziehungsweise maximalen Anzahl Schülerinnen und Schüler pro Abteilung.
+Das Departement kann auf Antrag der Schulträgerschaft eine befristete Bewilligung erteilen zur vorübergehenden Abweichung von der minimalen beziehungsweise maximalen Anzahl Schülerinnen und Schüler pro Abteilung.
 Art. 22
 Besondere Schulanlässe
 1
@@ -274,8 +274,8 @@ Art. 25
 Urlaubstage
 1
 Die von der Schulträgerschaft gewährten Urlaubstage für Schülerinnen und Schüler
-können auch in Form von Einzellektionen bewilligt werden. Der Gesamtumfang
-darf 15 Schultage oder das Dreifache der wöchentlichen Lektionendotation der entsprechenden Schulstufe nicht überschreiten.
+können auch in Form von Einzellektionen bewilligt werden. Der Gesamtumfang darf
+15 Schultage oder das Dreifache der wöchentlichen Lektionendotation der entsprechenden Schulstufe nicht überschreiten.
 
 3.3. LERNINHALTE, LEHRPLAN UND LEHRMITTEL
 Art. 26
@@ -373,8 +373,7 @@ Art. 35
 Zusätzliche Angebote für Fremdsprachige
 1
 Die Schulträgerschaften bieten Förderunterricht für fremdsprachige Schülerinnen
-und Schüler an. Bei Bedarf bilden sie Einschulungsklassen für fremdsprachige
-Schülerinnen und Schüler.
+und Schüler an. Bei Bedarf bilden sie Einschulungsklassen für fremdsprachige Schülerinnen und Schüler.
 2
 Der Förderunterricht für Fremdsprachige findet in der Regel während der ordentlichen Unterrichtszeit statt.
 3
@@ -389,7 +388,6 @@ Kosten in der Sprache, Geschichte und Kultur ihres Landes unterrichtet werden, i
 nach Möglichkeit die notwendige Zeit auch während des üblichen Unterrichts einzuräumen.
 2
 Die Schulträgerschaften stellen dazu Unterrichtslokalitäten unentgeltlich zur Verfügung.
-
 8
 
 421.010
@@ -439,7 +437,7 @@ Art. 42
 Überspringen einer Klasse
 1
 Auf Grund eines Berichts der Klassenlehrperson zu Leistung und Entwicklungsstand einer Schülerin oder eines Schülers kann der Schulrat das Gesuch der Erziehungsberechtigten zum Überspringen einer Klasse bewilligen. Bei Unklarheiten oder
-wenn unter den Beteiligten keine Einigung zu erzielen ist, kann der Schulpsycholo gische Dienst beigezogen werden.
+wenn unter den Beteiligten keine Einigung zu erzielen ist, kann der Schulpsychologische Dienst beigezogen werden.
 Art. 43
 Übertrittsverfahren
 1
@@ -477,7 +475,6 @@ Als teilintegrativ gilt jene Schulungs- und Förderform, bei der einzelne Einhei
 des Unterrichts in Form von Gruppen- oder Einzelunterricht ausserhalb der Regelklasse stattfinden.
 3
 Als separativ gilt jene Schulungs- und Förderform, bei der der Hauptteil des Unterrichts ausserhalb der Regelklasse stattfindet.
-
 10
 
 421.010
@@ -608,7 +605,7 @@ Altersentlastung
 Lehrpersonen mit einem Vollpensum wird ab dem 55. Altersjahr eine Altersentlastung von zwei Unterrichtseinheiten und ab dem 60. Altersjahr von drei Unterrichtseinheiten pro Woche gewährt. Die Altersentlastung wird ab Beginn des Schuljahres
 gewährt, in dem die Lehrperson das 55. beziehungsweise 60. Altersjahr erfüllt.
 2
-Die Altersentlastung gilt auch für Lehrpersonen, die bei mehreren Schulträger schaften angestellt sind.
+Die Altersentlastung gilt auch für Lehrpersonen, die bei mehreren Schulträgerschaften angestellt sind.
 Art. 60
 Auflösung Arbeitsverhältnis
 1
@@ -644,10 +641,7 @@ Der Kanton überweist die Regelschulpauschalen den Schulträgerschaften pro
 Schuljahr mit mindestens einer Akontozahlung und einer Schlusszahlung. Massgebend sind die Schülerinnen und Schüler, welche die Schulträgerschaften am Stichtag
 der Schülerzahlerhebung unterrichten.
 2
-Die Pauschale aus dem Gebirgs- und Schullastenausgleich aufgrund der Masszahl
-Schülerquote wird in zwei gleich grossen Raten ausbezahlt. Führt eine Gemeinde
-keine eigene Schule und ist zugleich an mehr als einem Schulverband angeschlossen, so wird der Beitrag an jenen Schulverband ausgerichtet, der die höchste Regel schulpauschale erhält. Der beitragsempfangende Schulverband hat den Beitrag der
-entsprechenden Gemeinde anzurechnen. *
+…*
 Art. 64
 Schulleitungspauschale
 1
@@ -664,12 +658,7 @@ Zusatzpauschale für Kleinschulen
 1
 Der Standort ist der Ort, an dem die Mehrheit der wöchentlichen Lektionen einer
 Abteilung unterrichtet wird.
-
-14
-
-421.010
 2
-
 Ein Standort gilt als abgelegen, wenn:
 a)
 er sich ausserhalb eines geschlossenen Siedlungsgebietes oder in peripherer
@@ -678,7 +667,12 @@ gleichen Schulsprache und -stufe befindet;
 b)
 oder das Einzugsgebiet sehr weitläufig ist und die Mehrheit der Schülerinnen
 und Schüler einen langen Schulweg hat.
+
+14
+
+421.010
 3
+
 Das Departement erstellt jährlich eine Liste der Schulträgerschaften mit abgelege nen Standorten. Für die Erstellung der Liste gilt die Situation Stand Oktober des
 Vorjahres.
 Art. 66
@@ -716,17 +710,17 @@ a)
 Entlöhnung der Lehrperson und der Stellvertretung;
 b)
 Reisekosten sowie Kosten für die auswärtige Unterkunft und Verpflegung gemäss einem vom Departement festzulegenden Ansatz.
-15
-
-421.010
 4
-
 Bei der obligatorischen Weiterbildung übernimmt der Kanton zusätzlich die Kosten
 für Kursunterlagen.
 5
 Obligatorische Weiterbildungskurse fallen in der Regel mindestens zur Hälfte in
 die unterrichtsfreie Zeit. Die Dauer der Stellvertretung wird durch das Departement
 festgelegt.
+
+15
+
+421.010
 Art. 70
 2. Voraussetzungen für Beitragsausrichtung
 1
@@ -766,19 +760,19 @@ Schulpsychologischer Dienst, Aufgaben
 1
 Der Schulpsychologische Dienst berät und unterstützt Kinder und Jugendliche, Eltern, Lehrpersonen, Schulleitungen, kommunale Schulbehörden und Institutionen
 der Kinder- und Jugendhilfe bei der Bewältigung von Schul-, Entwicklungs- und Erziehungsproblemen.
-
-16
-
-421.010
 2
-
 Der Schulpsychologische Dienst führt Abklärungen und Beratungen durch bei
 Lern-, Leistungs-, Verhaltens- und Entwicklungsschwierigkeiten sowie bei Fragen
 der Bildungslaufbahn von Kindern und Jugendlichen.
 3
 Neben der Hilfe im Einzelfall wirkt der Schulpsychologische Dienst mit bei der
 Prävention von Schul-, Entwicklungs- und Erziehungsproblemen.
+
+16
+
+421.010
 4
+
 Das Amt erlässt Richtlinien über die Organisation, Pflichten und Aufgaben des
 Schulpsychologischen Dienstes und teilt das Kantonsgebiet in Beratungsregionen
 ein.
@@ -825,19 +819,19 @@ Verordnung über die Fort- und Weiterbildung von Lehrpersonen der Volksschule un
 o)
 Verordnung über die Schulaufsicht im Kanton Graubünden vom 27. Oktober
 1998;
-
-17
-
-421.010
 p)
-
 Verordnung über die Versicherungsleistungen für die Schülerinnen und Schüler und für die Lehrpersonen vom 20. Mai 1975;
 q)
 Verordnung über die sprachliche Förderung fremdsprachiger Kinder in den
 Kindergärten und Volksschulen des Kantons Graubünden vom 25. Juni 1996;
 r)
 Verordnung über die Sonderschulung vom 27. November 2007.
+
+17
+
+421.010
 2
+
 Verweisen geltende Erlasse auf Bestimmungen, die durch diese Verordnung ersetzt
 werden, finden die entsprechenden Bestimmungen dieser Verordnung Anwendung.
 Art. 75
@@ -873,6 +867,7 @@ Beschluss
 11.06.2018
 11.06.2018
 11.06.2018
+09.02.2021
 
 Inkrafttreten
 01.08.2013
@@ -897,6 +892,7 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.03.2021
 
 Element
 Erlass
@@ -921,6 +917,7 @@ Art. 58 Abs. 1, a)
 Art. 58 Abs. 1, b)
 Art. 58 Abs. 1, c)
 Art. 69 Abs. 1, a)
+Art. 63 Abs. 2
 
 Änderung
 Erstfassung
@@ -945,6 +942,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+aufgehoben
 
 AGS Fundstelle
 2014-037
@@ -968,6 +966,7 @@ AGS Fundstelle
 2018-007
 2018-007
 2018-007
+2021-006
 
 19
 
@@ -989,6 +988,7 @@ Art. 58 Abs. 1, a)
 Art. 58 Abs. 1, b)
 Art. 58 Abs. 1, c)
 Art. 62
+Art. 63 Abs. 2
 Art. 63 Abs. 2
 Art. 66 Abs. 1
 Art. 69 Abs. 1, a)
@@ -1016,6 +1016,7 @@ Beschluss
 11.06.2018
 30.06.2015
 30.06.2015
+09.02.2021
 30.06.2015
 11.06.2018
 30.06.2015
@@ -1040,6 +1041,7 @@ Inkrafttreten
 01.08.2018
 01.01.2016
 01.01.2016
+01.03.2021
 01.01.2016
 01.08.2018
 01.01.2016
@@ -1064,6 +1066,7 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -1087,6 +1090,7 @@ AGS Fundstelle
 2018-007
 2015-021
 2015-021
+2021-006
 2015-021
 2018-007
 2015-021
