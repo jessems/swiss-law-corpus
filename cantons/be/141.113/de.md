@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/128851/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Stimmregister
-vom 10.12.1980 (Stand 01.05.2016)
+vom 10.12.1980 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 168 des Gesetzes vom 5. Juni 2012 über die politischen
@@ -66,7 +66,7 @@ BSG 170.11
 
 Die in eidgenössischen und kantonalen Angelegenheiten stimmberechtigten
 Auslandschweizerinnen und Auslandschweizer sind gesondert auszuweisen
-(Bundesgesetz über die politischen Rechte der Auslandschweizer 1)). *
+(Bundesgesetz über die politischen Rechte der Auslandschweizer1)). *
 Art. 4 *
 Stimmregisterführung
 1
@@ -198,10 +198,9 @@ der frühere Wohnort;
 die Daten des Beginns des Stimmrechts in eidgenössischen, kantonalen
 und Gemeindeangelegenheiten;
 g * die ZPV-Nummer der Zentralen Personenverwaltung der Kantonsverwaltung;
-h * die Angaben gemäss Ziffer 5 des Anhangs 1 der Verordnung vom 12.
-März 2008 über die Harmonisierung amtlicher Register 2);
+h * die umfassende Beistandschaft, die Einsetzung der oder des Vorsorgebeauftragten und das Datum derer Anordnung;
 i
-bei Streichungen das Datum und der Grund der Streichung, bei Anmerkungen auch deren Dauer.3)
+bei Streichungen das Datum und der Grund der Streichung, bei Anmerkungen auch deren Dauer.2)
 2
 Der Gemeinderat kann ausserdem die Angabe des Berufes vorschreiben. *
 a*
@@ -229,10 +228,8 @@ Bis zum fünften Tag vor einer Abstimmung oder Wahl haben die Stimmberechtigten 
 
 1)
 2)
-3)
 
 Fassung vom 23. 10. 2002
-BSG 152.051
 Entspricht dem bisherigen Buchstaben h
 
 5
@@ -311,7 +308,7 @@ geführt werden;
 b * nur das Stimmrecht in Gemeindeangelegenheiten verletzt, so kann Beschwerde gemäss Artikel 60 ff. des Gesetzes vom 23. Mai 1989 über die
 Verwaltungsrechtspflege (VRPG2)) geführt werden;
 c * gleichzeitig sowohl das Stimmrecht in eidgenössischen oder kantonalen
-Angelegenheiten und das Stimmrecht in Gemeindeangelegenheiten verletzt, so kann gemäss Artikel 86 ff. des GPR 3) Stimmrechtsbeschwerde
+Angelegenheiten und das Stimmrecht in Gemeindeangelegenheiten verletzt, so kann gemäss Artikel 86 ff. des GPR3) Stimmrechtsbeschwerde
 geführt werden.
 2
 Der Entscheid soll nach Möglichkeit so rasch ergehen, dass er für die Abstimmung oder Wahl noch wirksam werden kann.
@@ -605,19 +602,24 @@ BAG-Fundstelle
 9
 Beschluss
 16.03.2016
+20.01.2021
 
 141.113
 Inkrafttreten
 01.05.2016
+01.03.2021
 
 Element
 Art. 11 Abs. 2
+Art. 14 Abs. 1, h
 
 Änderung
 aufgehoben
+geändert
 
 BAG-Fundstelle
 16-026
+21-006
 
 141.113
 
@@ -651,6 +653,7 @@ Art. 14 Abs. 1
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, g
 Art. 14 Abs. 1, h
+Art. 14 Abs. 1, h
 Art. 14 Abs. 2
 Art. 15
 Art. 16 Abs. 1
@@ -666,7 +669,6 @@ Art. 21 Abs. 1, b
 Art. 21 Abs. 1, c
 Art. 22 Abs. 1
 Art. 24 Abs. 1
-Titel T1
 
 Beschluss
 10.12.1980
@@ -695,6 +697,7 @@ Beschluss
 23.10.2002
 12.03.2008
 30.06.2010
+20.01.2021
 23.10.2002
 23.10.2002
 23.10.2002
@@ -710,7 +713,6 @@ Beschluss
 23.10.2002
 23.10.2002
 23.10.2002
-30.06.2010
 
 Inkrafttreten
 01.01.1981
@@ -739,6 +741,7 @@ Inkrafttreten
 01.01.2003
 01.06.2008
 01.09.2010
+01.03.2021
 01.01.2003
 01.01.2003
 01.01.2003
@@ -754,7 +757,6 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2003
-01.09.2010
 
 Änderung
 Erstfassung
@@ -788,6 +790,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
 aufgehoben
@@ -798,7 +801,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
 1980 d 332 | f 334
@@ -827,6 +829,7 @@ BAG-Fundstelle
 02-80
 08-40
 10-60
+21-006
 02-80
 02-80
 02-80
@@ -842,21 +845,25 @@ BAG-Fundstelle
 02-80
 02-80
 02-80
-10-60
 
 11
 Element
+Titel T1
 Art. T1-1
 
 141.113
 Beschluss
 30.06.2010
+30.06.2010
 
 Inkrafttreten
+01.09.2010
 01.09.2010
 
 Änderung
 eingefügt
+eingefügt
 
 BAG-Fundstelle
+10-60
 10-60
