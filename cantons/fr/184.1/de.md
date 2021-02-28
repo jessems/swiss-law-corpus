@@ -1,25 +1,29 @@
 ---
 jurisdiction: "FR"
 number: "184.1"
-title: "Gesetz über den E-Government-Schalter des Staates"
+title: "E-Government-Gesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.1/versions/6745/show_as_json"
+version: "2021-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.1/versions/6758/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33324"
 format: "lexwork"
 ---
 
 184.1
 
-Gesetz über den E-Government-Schalter des Staates
+E-Government-Gesetz
 
-(E-GovSchG)
+(E-GovG)
 
-vom 02.11.2016 (Fassung in Kraft getreten am 01.01.2021)
+vom 18.12.2020 (Fassung in Kraft getreten am 01.03.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
-gestützt auf die Botschaft 2016-CE-41 des Staatsrats vom 30. August 2016;
+nach Einsicht in die Botschaft 2016-CE-41 des Staatsrats vom 30. August 2016;
+
+nach Einsicht in die Botschaft 2019-CE-239 des Staatsrats vom 21. April 2020;
+
+nach Einsicht in die ergänzende Botschaft 2019-CE-239 des Staatsrats vom 22. September 2020;
 
 auf Antrag dieser Behörde,
 
@@ -33,7 +37,15 @@ beschliesst:
 
 <sup>2</sup> Mit dem virtuellen Schalter sollen die Verwaltungshandlungen für die Benützerinnen und Benützer einfacher und günstiger und für die Verwaltung effizienter werden, da für die elektronischen Dienstleistungen ein zentrales Zugangsportal zur Verfügung gestellt wird.
 
-###### Art. 2 Terminologie
+###### Art. 2 Gültigkeit für die Gemeinden
+
+<sup>1</sup> Die Gemeinden (einschliesslich der Gemeindeanstalten und der Gemeindeverbände) beteiligen sich an den Informatiklösungen des E-Governments gemäss den Bestimmungen von Artikel 33.
+
+<sup>2</sup> Für sie gelten ausserdem die Bestimmungen des Abschnitts 4 über die Auslagerung und, soweit in Artikel 7 festgehalten wird, die Bestimmungen von Abschnitt 2 über den virtuellen Schalter.
+
+<sup>3</sup> Die Mitwirkung einiger Gemeinden bei der Pilotphase der Schaffung und des Betriebs des kantonalen Bezugssystems wird vom Staatsrat festgelegt.
+
+###### Art. 3 Terminologie
 
 <sup>1</sup> In diesem Gesetz bezeichnet der Begriff oder der Ausdruck:
 
@@ -42,8 +54,13 @@ beschliesst:
 - c) «Transaktion» eine elektronische Übertragung von Daten zwischen einer Benützerin oder einem Benützer und einer Verwaltungsbehörde oder zwischen Verwaltungsbehörden;
 - d) «Leistung» eine Tätigkeit oder ein Ergebnis, die oder das von einer Verwaltungsbehörde nach einem durch eine Transaktion ausgelösten Verfahren erbracht wird;
 - e) «virtueller Schalter» die gesicherte Infrastruktur, die sich auf Informations- und Kommunikationstechnologie stützt und mit der die Benützerinnen und Benützer Informationen oder Leistungen der Verwaltung erhalten.
+- f) «E-Government» die Nutzung von Informations- und Kommunikationstechnologien sowohl beim Betrieb und bei der Organisation der Gemeinwesen als auch in ihren Beziehungen zu Dritten;
+- g) «Auslagerung» eine Form der Bearbeitung durch Auftragsbearbeiter, die zur Folge hat, dass das Bearbeiten von Daten oder die Verwaltung von Informatiktools auf die Infrastrukturen des Auftragsbearbeiters übertragen werden;
+- h) «Auftragsbearbeiter» eine Privatperson oder ein zu einem anderen Gemeinwesen gehörendes öffentliches Organ, die oder das für eine Verwaltungsbehörde Daten bearbeitet oder Informatiktools verwaltet.
 
-###### Art. 3 Betroffene Leistungen
+# 2 Virtueller Schalter
+
+###### Art. 4 Betroffene Leistungen
 
 <sup>1</sup> Der virtuelle Schalter ermöglicht den Benützerinnen und Benützern namentlich:
 
@@ -55,9 +72,19 @@ beschliesst:
 
 <sup>3</sup> Der virtuelle Schalter gibt an, welche Verwaltungseinheiten über den virtuellen Schalter Leistungen anbieten, um welche Leistungen es sich handelt, welche Transaktionen auf diesem Weg getätigt werden können oder müssen und welche Informatiktools und -standards verwendet werden müssen.
 
-###### Art. 4 Kosten und Gebühren
+###### Art. 5 Bearbeiten von Personendaten
 
-<sup>1</sup> Die Nutzung des virtuellen Schalters ist gratis. Die Zugangskosten (Telekommunikation, Authentifizierungsmittel usw.) gehen hingegen grundsätzlich zulasten der Benützerinnen und Benützer.
+<sup>1</sup> Das für die Ausführung der Leistung oder der gewünschten Dienstleistung nötige Bearbeiten der Personendaten erfordert die freie und aufgeklärte Einwilligung der betroffenen Person. Es unterliegt der Gesetzgebung über den Datenschutz.
+
+<sup>2</sup> Wenn das Einverständnis für eine wiederkehrende Leistung gegeben wurde, kann die betroffene Person ihr Einverständnis jederzeit ohne Angabe von Gründen widerrufen.
+
+<sup>3</sup> Der Beweis für das Einverständnis wird aufbewahrt und muss jederzeit vorgewiesen werden können.
+
+<sup>4</sup> Die vom virtuellen Schalter behandelten Daten werden während eines begrenzten Zeitraums aufbewahrt. Der Staatsrat regelt die Einzelheiten.
+
+###### Art. 6 Kosten und Gebühren
+
+<sup>1</sup> Die Nutzung des virtuellen Schalters ist gratis.
 
 <sup>2</sup> Im Nutzungsvertrag kann aber eine Gebühr vorgesehen werden, wenn eine Kategorie von Benützerinnen und Benützern zu besonderen Leistungen, die bei den Verwaltungsbehörden Kosten verursachen, Zugang hat.
 
@@ -67,60 +94,66 @@ beschliesst:
 
 <sup>5</sup> Der Staatsrat kann auf dem Verordnungsweg einige finanzielle Vorteile vorsehen, um die Benützung des virtuellen Schalters zu fördern.
 
-###### Art. 5 Gemeinden
+###### Art. 7 Gemeinden
 
-<sup>1</sup> Die Gemeinden (einschliesslich der Gemeindeanstalten und der Gemeindeverbände) beteiligen sich an den Informatiklösungen des E-Governments gemäss den Bestimmungen von Artikel 20.
+<sup>1</sup> Auf der Grundlage von verwaltungsrechtlichen Verträgen mit dem Staat können die Gemeinden (einschliesslich der Gemeindeanstalten und der Gemeindeverbände) ihre eigenen Leistungen über den virtuellen Schalter anbieten.
 
-<sup>2</sup> Sie können aufgrund einer verwaltungsrechtlichen Vereinbarung mit dem Staat auch eigene Dienstleistungen über den virtuellen Schalter anbieten. In der Vereinbarung wird insbesondere die Beteiligung der Gemeinde an den Investitions- und Betriebskosten des virtuellen Schalters festgelegt.
+<sup>2</sup> In den Verträgen werden insbesondere die Beteiligung der Gemeinden an den Investitions- und Betriebskosten des virtuellen Schalters festgehalten.
 
-###### Art. 6 Drittorgane
+###### Art. 8 Drittorgane
 
 <sup>1</sup> Aufgrund einer verwaltungsrechtlichen Vereinbarung mit dem Staat können Drittorgane ermächtigt werden, Leistungen über den virtuellen Schalter zu erbringen, namentlich wenn sie im Zusammenhang mit den Verwaltungsverfahren stehen.
 
 <sup>2</sup> In der Vereinbarung werden insbesondere die betreffenden Dienstleistungen und die Beteiligung des Drittorgans an den Investitions- und Betriebskosten des virtuellen Schalters festgelegt. In der Vereinbarung wird ausserdem auf die Anforderungen der Gesetzgebung über den Datenschutz hingewiesen.
 
-###### Art. 7 Haftung der Gemeinwesen
+###### Art. 9 Haftung der Gemeinwesen
 
 <sup>1</sup> Die Gemeinwesen haften nicht für direkte oder indirekte Schäden, die daraus entstehen, dass nicht auf den virtuellen Schalter zugegriffen oder dieser nicht genutzt werden kann oder dass Drittpersonen Daten fälschen. Der Fall einer ungesetzlichen Handlung ihrer Amtsträgerinnen und Amtsträger bleibt vorbehalten.
 
 <sup>2</sup> Die Haftung für das Bearbeiten von Personendaten wird in der Gesetzgebung über den Datenschutz geregelt.
 
-###### Art. 8 Haftung der Drittorgane
+###### Art. 10 Haftung der Drittorgane
 
-<sup>1</sup> Drittorgane, die über den virtuellen Schalter Leistungen anbieten (Art. 6), sind allein für die gelieferten Daten und die Schäden, die daraus entstehen könnten, haftbar.
+<sup>1</sup> Drittorgane, die über den virtuellen Schalter Leistungen anbieten (Art. 8), sind allein für die gelieferten Daten und die Schäden, die daraus entstehen könnten, haftbar.
 
-###### Art. 9 Haftung der Benützerinnen und Benützer
+###### Art. 11 Haftung der Benützerinnen und Benützer
 
 <sup>1</sup> Die Benützerinnen und Benützer sind verantwortlich für ihr eigenes Informatiksystem, namentlich für den Schutz gegen böswillige Handlungen.
 
 <sup>2</sup> Sie tragen alle Folgen aus der Verwendung ihrer Zugangsrechte durch eine Drittperson, der sie ihre User-ID und ihr Passwort mitgeteilt haben.
 
-# 2 Zugang zum Schalter
+###### Art. 12 Datenschutz durch datenschutzfreundliche Voreinstellungen und Zustimmung
 
-###### Art. 10 Zugangsberechtigung
+<sup>1</sup> Der E-Government-Schalter und die Anwendungen, die er unterstützt, sind so voreingestellt, dass standardmässig sichergestellt wird, dass nur die Personendaten, die für die jeweiligen Bearbeitungszwecke nötig sind, bearbeitet werden.
+
+<sup>2</sup> Wenn die betroffene Person es wünscht, kann sie einem erweiterten Bearbeiten ihrer Daten zustimmen, um Zugang zu zusätzlichen Dienstleistungen und Leistungen zu erhalten.
+
+###### Art. 13 Mitwirken in interkantonalen Organisationen
+
+<sup>1</sup> Der Staatsrat kann beschliessen, an einer interkantonalen Organisation mitzuwirken, um Kompetenzen zu teilen und gemeinsam Lösungen für den virtuellen Schalter zu entwickeln. Er kann ihr Aufgaben in diesem Bereich delegieren.
+
+###### Art. 14 Zugangsberechtigung
 
 <sup>1</sup> Wer eine Transaktion über den virtuellen Schalter tätigen will, muss über die Rechte für seine Rolle im betreffenden Verfahren, das nötige Passwort und allenfalls die nötige User-ID verfügen. Der Zugang hängt ausserdem von der Zustimmung zu einem elektronisch oder schriftlich abgeschlossenen Nutzungsvertrag ab.
 
-<sup>2</sup> Um die Person zu identifizieren und ihr Zugang zu Leistungen zu geben, verwenden die Organe, die mit der Verwaltung des virtuellen Schalters oder der betreffenden Lösung beauftragt sind, das kantonale Bezugssystem (Art. 13 ff.) sowie die bestehenden Informationen in den sachdienlichen Registern und Datenbanken.
+<sup>2</sup> Um die Person zu identifizieren und ihr Zugang zu Leistungen zu geben, verwenden die Organe, die mit der Verwaltung des virtuellen Schalters oder der betreffenden Lösung beauftragt sind, das kantonale Bezugssystem (Art. 17 ff.) sowie die bestehenden Informationen in den sachdienlichen Registern und Datenbanken.
 
-###### Art. 11 Vertretung
+###### Art. 15 Vertretung
 
 <sup>1</sup> Bei gesetzlicher oder vertraglicher Vertretung hängen der Zugang zu den Daten und zu den Informationen zur vertretenen Person und das Recht, über den virtuellen Schalter in ihrem Namen zu handeln, ausserdem vom Nachweis der Vertretungsvollmacht beim Organ, das mit der Verwaltung des virtuellen Schalters beauftragt ist, ab.
 
 <sup>2</sup> Bei einer vertraglichen Vertretung werden in der Vollmacht das Ausmass der Vertretungsvollmacht und insbesondere die betroffenen Leistungen klar festgehalten. Sie kann jederzeit widerrufen werden.
 
-###### Art. 12 Verlauf
+###### Art. 16 Verlauf
 
 <sup>1</sup> Der Schalter speichert während eines begrenzten Zeitraums die nötigen Daten, um:
 
 - a) den Benützerinnen und Benützern eine Übersicht über die Transaktionen, die sie betreffen, zu geben;
 - b) den Betrieb des Schalters zu ermöglichen.
 
-# 3 E-Government
+# 3 Kantonales Bezugssystem
 
-## 3.1 User-ID und Bezugssystem
-
-###### Art. 13 Grundsätze
+###### Art. 17 Grundsätze
 
 <sup>1</sup> Um den Verwaltungsbehörden zentral zuverlässige Referenzdaten zur Verfügung zu stellen, wird in diesem Gesetz die Schaffung folgender Instrumente gestattet:
 
@@ -132,15 +165,15 @@ beschliesst:
 
 <sup>3</sup> Grunddaten sind nicht besonders schützenswerte Personendaten von allgemeinem Nutzen, wie Informationen über die Organe der Gemeinwesen (Namen und Adressen der Gemeinden und der Verwaltungseinheiten usw.), Postadressen, die Länderliste und standardisierte Verzeichnisse (Anreden, Geschlechter, Staatsangehörigkeiten, Arten von juristischen Personen usw.).
 
-<sup>4</sup> Die Verwaltung der Register und der Datenbanken beruht auf vorgängigen Bewilligungen in der Spezialgesetzgebung. Artikel 21 dieses Gesetzes bleibt vorbehalten.
+<sup>4</sup> Die Verwaltung der Register und der Datenbanken beruht auf vorgängigen Bewilligungen in der Spezialgesetzgebung. Artikel 35 dieses Gesetzes bleibt vorbehalten.
 
-###### Art. 14 Persönliche User-ID
+###### Art. 18 Persönliche User-ID
 
 <sup>1</sup> Die persönliche User-ID ist eine nichtsprechende und unveränderliche Nummer, die einer einzigen natürlichen oder juristischen Person zu Identifikationszwecken zugeteilt wird.
 
 <sup>2</sup> Eine Nummer, die nicht mehr gebraucht wird, darf nicht einer anderen Person zugeteilt werden.
 
-###### Art. 15 Bezugssystem der natürlichen Personen
+###### Art. 19 Bezugssystem der natürlichen Personen
 
 <sup>1</sup> Der Eintrag der natürlichen Personen im kantonalen Bezugssystem enthält insbesondere folgende Daten:
 
@@ -151,11 +184,30 @@ beschliesst:
 - e) Zivilstand;
 - f) User-ID der Ehegattin oder des Ehegatten oder der eingetragenen Partnerin oder des eingetragenen Partners;
 - g) User-ID der Person, von der die betreffende Person gesetzlich oder freiwillig vertreten wird;
-- h) (namentlich eidgenössische) nichtsprechende User-ID, die quer durch die Verwaltung verwendet wird;
-- i) Sprache der Korrespondenz;
-- j) weitere Daten, welche die Benützerin oder der Benützer freiwillig bekanntgegeben hat.
+- h) AHV-Nummer;
+- i) sektorielle Identifikatoren, die von den Fachbereichen verwendet werden;
+- j) Sprache der Korrespondenz;
+- k) weitere Daten, welche die Benützerin oder der Benützer freiwillig bekanntgegeben hat.
 
-###### Art. 16 Bezugssystem der juristischen Personen
+###### Art. 20 Systematische Verwendung der AHV-Nummer – Grundsätze
+
+<sup>1</sup> In Anwendung von Artikel 50e Abs. 3 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung wird die systematische Verwendung der AHV-Nummer im kantonalen Bezugssystem zu folgenden Zwecken bewilligt:
+
+- a) sichere und eindeutige Identifizierung der verzeichneten natürlichen Personen;
+- b) Gewährleistung einer höchstmöglichen Genauigkeit der bearbeiteten Daten;
+- c) automatische Nachführung der Daten einer Person bei Änderungen.
+
+<sup>2</sup> Die Verwendung der AHV-Nummer zu anderen Zwecken als denjenigen gemäss Absatz 1 ist verboten. Insbesondere ist es verboten, die AHV-Nummer als Mittel zur Verknüpfung der Daten unter sich zu Profiling- oder Untersuchungszwecken zu verwenden. Die Spezialgesetze bleiben vorbehalten.
+
+<sup>3</sup> Sofern ein Bundesgesetz oder ein kantonales Gesetz andere öffentliche Organe oder Dritte ermächtigt, diese Angabe zu bearbeiten, darf die AHV-Nummer ihnen über ein Abrufverfahren bekanntgegeben werden.
+
+###### Art. 21 Systematische Verwendung der AHV-Nummer – Sicherheitsmassnahmen
+
+<sup>1</sup> Die AHV-Nummer wird mit geeigneten organisatorischen und technischen Massnahmen, die der Entwicklung der verfügbaren Technologien angepasst sind und den Anforderungen des Bundesrechts entsprechen, gegen jegliches unbewilligte Bearbeiten geschützt.
+
+<sup>2</sup> Die Kantonale Behörde für Öffentlichkeit und Datenschutz wird bei der Wahl der zu treffenden Massnahmen konsultiert.
+
+###### Art. 22 Bezugssystem der juristischen Personen
 
 <sup>1</sup> Der Eintrag einer juristischen Person im kantonalen Bezugssystem umfasst insbesondere folgende Daten:
 
@@ -164,11 +216,27 @@ beschliesst:
 - c) persönliche User-ID-Nummer;
 - d) Datum der Gründung oder der Auflösung der juristischen Person;
 - e) User-ID der Mitglieder der Organe oder der Vertreterinnen und Vertreter der betreffenden juristischen Person;
-- f) (namentlich eidgenössische) nichtsprechende User-ID, die quer durch die Verwaltung verwendet wird;
+- f) Unternehmens-Identifikationsnummer (UID-Nummer) im Sinn des Bundesgesetzes vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer (UIDG) und nicht sprechende Identifikationsnummer (BUR-Nummer) im Sinne von Artikel 10 des Bundesstatistikgesetzes vom 9. Oktober 1992;
 - g) Sprache der Korrespondenz;
 - h) weitere Daten, welche die Benützerin oder der Benützer freiwillig bekanntgegeben hat.
 
-###### Art. 17 Datenschutz und -sicherheit
+###### Art. 23 Systematische Verwendung der UID- und der BUR-Nummer – Grundsätze
+
+<sup>1</sup> Die UID- und die BUR-Nummer dürfen systematisch zu folgenden Zwecken im kantonalen Bezugssystem verwendet werden:
+
+- a) sichere und eindeutige Identifizierung der verzeichneten juristischen Personen;
+- b) Gewährleistung einer höchstmöglichen Genauigkeit der bearbeiteten Daten;
+- c) automatische Nachführung der Daten einer Person bei Änderungen.
+
+<sup>2</sup> Die Verwendung der UID- und der BUR-Nummer zu anderen Zwecken als denjenigen gemäss Absatz 1 ist verboten. Insbesondere ist es verboten, die UID- und die BUR-Nummer als Mittel zur Verknüpfung der Daten untereinander zu Profiling- oder Ermittlungszwecken zu verwenden. Die Spezialgesetze bleiben vorbehalten.
+
+<sup>3</sup> Die UID- und die BUR-Nummer dürfen weiteren öffentlichen Organen und Dritten mit Abrufverfahren bekanntgegeben werden, soweit es das Bundesrecht erlaubt, dabei gelten die Bedingungen gemäss diesem Recht.
+
+###### Art. 24 Systematische Verwendung der UID- und der BUR-Nummer – Sicherheitsmassnahmen
+
+<sup>1</sup> Die UID- und die BUR-Nummer werden mit geeigneten organisatorischen und technischen Massnahmen, die der Entwicklung der verfügbaren Technologien angepasst sind und den Anforderungen des Bundesrechts entsprechen, gegen jegliches unbewilligte Bearbeiten geschützt.
+
+###### Art. 25 Datenschutz und -sicherheit
 
 <sup>1</sup> Das kantonale Bezugssystem enthält auch allfällige Anmerkungen zur Zuverlässigkeit der Daten und zu den Beschränkungen des Zugangs zu den Daten.
 
@@ -176,13 +244,55 @@ beschliesst:
 
 <sup>3</sup> Die Personendaten werden mit Sicherheitsmassnahmen gegen jede Verletzung der Vertraulichkeit und gegen jedes unbewilligte Bearbeiten geschützt. Mit diesen Massnahmen wird namentlich sichergestellt, dass eine Anwendung nur auf die Daten, die für das Erbringen der nachgefragten Leistung nötig sind, zugreift.
 
-## 3.2 Allgemeine Grundsätze des E-Governments
+###### Art. 26 Für das kantonale Bezugssystem verantwortliches Organ
 
-###### Art. 18 Strategie
+<sup>1</sup> Der Staatsrat bezeichnet das für das kantonale Bezugssystem verantwortliche Organ, das die Eigenschaft eines Verantwortlichen der Datensammlung im Sinne der Gesetzgebung über den Datenschutz hat.
+
+<sup>2</sup> Das verantwortliche Organ wird ermächtigt, systematisch die AHV-, die UID- und die BUR-Nummer gemäss diesem Gesetz zu verwenden.
+
+# 4 Auslagerung
+
+###### Art. 27 Grundsätze
+
+<sup>1</sup> Das elektronische Bearbeiten von Daten und das Verwalten von Informatiktools dürfen zu den Bedingungen gemäss diesem Abschnitt ausgelagert werden.
+
+<sup>2</sup> Vorbehalten bleiben aber:
+
+- a) die Anforderungen gemäss der Gesetzgebung über den Datenschutz, wenn die Auslagerung das Bearbeiten von Personendaten betrifft;
+- b) die besonderen Anforderungen gemäss Artikel 54 der Kantonsverfassung vom 16. Mai 2004, wenn die Auslagerung eine Delegation von Aufgaben an Dritte im Sinne dieser Bestimmung zur Folge hat.
+
+###### Art. 28 Wahren besonderer Geheimnisse
+
+<sup>1</sup> Das Bearbeiten von Daten, für die eine gesetzliche oder vertragliche Geheimhaltungspflicht gilt, darf nur ausgelagert werden, wenn die Vertraulichkeit gegenüber dem Auftragsbearbeiter sichergestellt wird, so dass dieser keinen Zugriff auf ihren Inhalt hat.
+
+<sup>2</sup> Wenn der Auftragsbearbeiter aus technischen Gründen unbedingt Zugriff auf die Daten haben muss, werden im Auslagerungsvertrag die nötigen besonderen Anforderungen festgelegt, insbesondere die Verpflichtung des Auftragsbearbeiters, nur mit ausdrücklichem Einverständnis der Verwaltungsbehörde, welche die Daten auslagert, auf den Inhalt der Daten zuzugreifen, und die Pflicht, ein Zugriffsjournal zu führen.
+
+###### Art. 29 Sicherheitsmassnahmen
+
+<sup>1</sup> Die Integrität, die Authentizität, die Verfügbarkeit und die Vertraulichkeit des Informationserbes, die von einer Auslagerung betroffen sind, sowie deren ständige Aufbewahrung und Verwendung müssen mit geeigneten organisatorischen und technischen Massnahmen, die der Entwicklung der verfügbaren Technologien angepasst sind, sichergestellt werden.
+
+<sup>2</sup> Wenn die Auslagerung Daten betrifft, die für den Betrieb der Verwaltung unentbehrlich sind, muss die Fortführung der ausgelagerten Tätigkeiten bei einem Zwischenfall mit einem angemessenen Dispositiv sichergestellt werden.
+
+###### Art. 30 Verantwortung
+
+<sup>1</sup> Die Verwaltungsbehörde, die Daten auslagert, bleibt verantwortlich für die ständige Aufbewahrung und den ständigen Betrieb ihres Informationserbes. Insbesondere:
+
+- a) ergreift sie die Vorsichtsmassnahmen, die bei der Wahl des Auftragsbearbeiters, den Weisungen an ihn und der Aufsicht über ihn aufgrund der Umstände geboten sind;
+- b) gewährleistet sie die Datensicherheit und die Sicherheit ihrer eigenen Informationssysteme mit dem Abschluss eines Vertrags, in dem mindestens der Gegenstand, die Art, der Zweck und die Dauer der Auslagerung, die betroffenen Kategorien von Daten sowie die Pflichten und Rechte jeder Partei festgehalten werden;
+- c) überträgt sie dem Auftragsbearbeiter kein Bearbeiten, das sie nicht selber ausführen darf;
+- d) sorgt sie dafür, dass sie die von einer Auslagerung betroffenen Daten und In-formatiktools jederzeit zurückbekommen kann, namentlich damit sie den Auftragsbearbeiter wechseln, die Daten wieder bei sich bearbeiten oder sie dem historischen Archiv abliefern kann.
+
+<sup>2</sup> Wenn die Auslagerung mehrere verschiedene Behörden desselben Gemeinwesens betrifft, wird eine hauptverantwortliche Behörde bezeichnet.
+
+<sup>3</sup> Bei der Kantonsverwaltung übernehmen die Verwaltungsbehörde und das Amt, das für die Informatik zuständig ist[^1], gemeinsam die Verantwortung für die Umsetzung und die Kontrolle der Vorschriften dieses Abschnitts. Fälle, in denen die Verwaltungsbehörde ihre Informatiksysteme autonom verwaltet, bleiben vorbehalten.
+
+# 5 Entwicklung des E-Government
+
+###### Art. 31 Strategie
 
 <sup>1</sup> Der Staatsrat verabschiedet die kantonale E-Government-Strategie und berücksichtigt dabei die E-Government Strategie Schweiz.
 
-###### Art. 19 Einheitliche Lösungen
+###### Art. 32 Einheitliche Lösungen
 
 <sup>1</sup> So weit wie möglich wird bei neuen Projekten und bedeutenden Änderungen der bestehenden Anwendung die Erbringung von Leistungen über den virtuellen Schalter oder Gateways, mit denen sie nachträglich in den virtuellen Schalter integriert werden können, eingeplant; dabei werden einheitliche Lösungen, die von den Organen, die mit dem E-Government beauftragt wurden, gewählt wurden, verwendet für:
 
@@ -193,7 +303,7 @@ beschliesst:
 - e) die offenen öffentlichen Daten;
 - f) die Archivierung.
 
-###### Art. 20 Gemeinden
+###### Art. 33 Gemeinden
 
 <sup>1</sup> Soweit möglich nutzen die Gemeinden (einschliesslich der Gemeindeanstalten und der Gemeindeverbände) dieselben technischen Lösungen wie der Staat, um ihre digitalen Leistungen zu erbringen.
 
@@ -203,48 +313,40 @@ beschliesst:
 
 <sup>4</sup> Wenn die neuen Lösungen, die vom Staat vorgeschrieben werden, mit Lösungen, die bereits von einer oder mehreren Gemeinden eingeführt wurden, in Konflikt geraten, muss der Staat sie berücksichtigen und sicherstellen, dass die Daten effizient, zuverlässig und ohne Kostenfolgen übertragen werden.
 
-###### Art. 21 Abweichung beim Datenschutz
+###### Art. 34 Elektronische Identifizierungsmittel
 
-<sup>1</sup> Nach Anhörung der kantonalen Behörde für Öffentlichkeit und Datenschutz darf der Staatsrat das automatisierte Bearbeiten von heiklen Daten bewilligen, wenn das unbedingt nötig ist, um einen Pilotversuch durchzuführen oder eine Anwendung während des Genehmigungs- und Anpassungsverfahrens für die gesetzliche Grundlage vorzubereiten. Allfällige Anmerkungen zur Zuverlässigkeit der Daten und zu den Beschränkungen des Zugangs zu den Daten müssen aber berücksichtigt werden.
+<sup>1</sup> Der Zugang zu den elektronischen Leistungen, die vom Staat und von den Gemeinden erbracht werden, kann grundsätzlich davon abhängig gemacht werden, dass die Nutzerinnen und Nutzer ein elektronisches Identifizierungsmittel verwenden.
 
-<sup>2</sup> Eine Versuchsphase kann als unbedingt nötig für das Bearbeiten von Daten betrachtet werden, wenn:
+<sup>2</sup> Für gewisse Leistungen kann der Staat die Verwendung eines bestimmten elektronischen Identifizierungsmittels vorschreiben, das dem vorgesehenen Anforderungsniveau für die betreffenden Leistungen entsprechen muss; die Kosten für die Verwendung werden dann vom Staat übernommen.
 
-- a) es für die Erfüllung der Aufgaben die Einführung von technischen Innovationen, deren Auswirkungen beurteilt werden müssen, braucht;
-- b) für die Erfüllung der Aufgaben organisatorische oder technische Massnahmen, deren Wirksamkeit geprüft werden muss, ergriffen werden müssen, namentlich im Rahmen einer Zusammenarbeit zwischen den Organen des Bundes und den Kantonen.
+<sup>3</sup> Der Staat kann Registrierungsbehörden schaffen, die kostenlos Personen, die im Besitz des oder der gewählten Mittel zur elektronischen Identifizierung sind, prüfen. Im Einvernehmen mit dem Staat können die Gemeinden diese Dienstleistung ebenfalls anbieten.
 
-<sup>3</sup> Das verantwortliche Organ übermittelt dem Staatsrat spätestens zwei Jahre nach der Umsetzung der Versuchsphase einen Beurteilungsbericht. In diesem Bericht beantragt es ihm, dass das Bearbeiten fortgesetzt oder abgebrochen wird.
+<sup>4</sup> Der Staatsrat regelt die Einzelheiten in einer Verordnung.
 
-<sup>4</sup> Wenn der Staatsrat die Fortsetzung des Bearbeitens bewilligt, leitet er unverzüglich ein Gesetzgebungsverfahren ein, um dem Bearbeiten dieser Daten eine formale gesetzliche Grundlage zu geben.
+###### Art. 35 Abweichung beim Datenschutz
 
-# 4 Schlussbestimmungen
+<sup>1</sup> Die automatisierte Verarbeitung besonders schützenswerter Personendaten in Pilotprojekten oder während der Phase der Verabschiedung oder Anpassung von Rechtsgrundlagen wird im Gesetz über den Datenschutz geregelt.
 
-###### Art. 22 Änderung bisherigen Rechts
+# 6 Übergangsrecht
 
-<sup>1</sup> Das Gesetz vom 23. Mai 1991 über die Verwaltungsrechtspflege (SGF 150.1) wird gemäss dem Anhang[^1] zu diesem Gesetz geändert.
+###### Art. 36
 
-###### Art. 23 Inkrafttreten und Referendum
+<sup>1</sup> Falls nötig werden die Auslagerungsverträge, die vor dem Inkrafttreten dieses Gesetzes abgeschlossen wurden, bei ihrer Erneuerung, aber spätestens innert 5 Jahren an die Anforderungen des Abschnitts über die Auslagerung angepasst.
 
-<sup>1</sup> Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes.[^2]
+<sup>2</sup> Die Einzelheiten zur Verwaltung der Zustimmung gemäss Artikel 5 und zur Verwendung der Mittel zur elektronischen Identifikation gemäss Artikel 34 werden nach und nach, aber spätestens innert 3 Jahren umgesetzt.
 
-<sup>2</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
-
-2016_138
+2020_195
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 02.11.2016 | Erlass | Grunderlass | 01.01.2017 | 2016_138 |
-| 21.08.2020 | Art. 5 Abs. 1 | geändert | 01.01.2021 | 2020_098 |
-| 21.08.2020 | Art. 20 Abs. 1 | geändert | 01.01.2021 | 2020_098 |
+| 18.12.2020 | Erlass | Grunderlass | 01.03.2021 | 2020_195 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 02.11.2016 | 01.01.2017 | 2016_138 |
-| Art. 5 Abs. 1 | geändert | 21.08.2020 | 01.01.2021 | 2020_098 |
-| Art. 20 Abs. 1 | geändert | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Erlass | Grunderlass | 18.12.2020 | 01.03.2021 | 2020_195 |
 
-[^1]: Anhang mit den Änderungen in der SGF nicht wiedergegeben.
-[^2]: Datum des Inkrafttretens: 1. Januar 2017 (StRB 20.12.2016).
+[^1]: Heute: Amt für Informatik und Telekommunikation.
