@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/394"
 title: "Verordnung vom 21. Mai 2008 über die Landesvermessung (Landesvermessungsverordnung, LVV)"
 short: "LVV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/394/20080701/de/xml/fedlex-data-admin-ch-eli-cc-2008-394-20080701-de-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/394/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2008-394-20210301-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über die Landesvermessung
 
 (Landesvermessungsverordnung, LVV)
 
-vom 21. Mai 2008(Stand am 1. Juli 2008)
+vom 21. Mai 2008 (Stand am 1. März 2021)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 3 Absatz 2 des Publikationsgesetzes vom 18. Juni 2004[^1], <br>Artikel 48*a* Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2]<br>und die Artikel 5–7, 9 Absatz 2, 12 Absatz 2, 13, 15 Absatz 3, 19 Absatz 1, <br>22 Absatz 3, 24 Absatz 2, 25 Absatz 2, 26 und 46 Absätze 1 und 4 des <br>Geoinformationsgesetzes vom 5. Oktober 2007[^3] (GeoIG),
+gestützt auf Artikel 3 Absatz 2 des Publikationsgesetzes vom 18. Juni 2004[^1], <br>Artikel 48*a* Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2] <br>und die Artikel 5–7, 9 Absatz 2, 12 Absatz 2, 13, 15 Absatz 3, 19 Absatz 1, <br>22 Absatz 3, 24 Absatz 2, 25 Absatz 2, 26 und 46 Absätze 1 und 4 des <br>Geoinformationsgesetzes vom 5. Oktober 2007[^3] (GeoIG),
 
 verordnet:
 
@@ -64,7 +64,7 @@ Gegenstand der geodätischen Landesvermessung sind:
 
 <sup>3</sup> Es regelt die geodätischen Definitionen und die technischen Einzelheiten.
 
-###### Art. 5 Höhenbezugssysteme und Höhenbezugsrahmen der<br>Landesvermessung
+###### Art. 5 Höhenbezugssysteme und Höhenbezugsrahmen der <br>Landesvermessung
 
 <sup>1</sup> Das Bundesamt für Landestopografie bestimmt ergänzend zu den lokal und global gelagerten geodätischen Bezugssystemen potenzialtheoretisch strenge Höhenbezugssysteme.
 
@@ -266,11 +266,11 @@ Das Bundesamt für Landestopografie betreibt im Auftrag der Gruppe Verteidigung 
 
 # 7. Abschnitt: Nutzung
 
-###### Art. 29
+###### Art. 29[^7]
 
-<sup>1</sup> Das VBS kann festlegen, für welche Geobasisdaten und Geodienste der Landesvermessung die Nutzung generell ohne Einwilligung zulässig ist.
+<sup>1</sup> Das Bundesamt für Landestopografie bestimmt, für welche Geobasisdaten und Geodienste der Landesvermessung die Nutzung ohne Einwilligung zulässig ist.
 
-<sup>2</sup> Das Bundesamt für Landestopografie bestimmt im Einzelfall, für welche Geobasisdaten und Geodienste der Landesvermessung die Nutzung ohne Einwilligung zulässig ist.
+<sup>2</sup> Es legt insbesondere fest, welche Geobasisdaten der Landesvermessung als offene Verwaltungsdaten im Sinne von Artikel 28*a* GeoIV[^8] frei zugänglich und nutzbar sind.
 
 # 8. Abschnitt: Schlussbestimmungen
 
@@ -278,11 +278,7 @@ Das Bundesamt für Landestopografie betreibt im Auftrag der Gruppe Verteidigung 
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
-###### Art. 31 Übergangsbestimmungen
-
-<sup>1</sup> Für die nationalen Atlanten sind innert zwei Jahren nach Inkrafttreten dieser Verordnung öffentlich-rechtliche Verträge abzuschliessen. Bis zum Abschluss dieser Verträge behalten die bestehenden Beschlüsse und Verträge ihre Gültigkeit.
-
-<sup>2</sup> Im Zeitpunkt des Inkrafttretens dieser Verordnung bestehende Verträge über die Nutzung von Geobasisdaten und Geodiensten der Landesvermessung und über die dafür zu entrichtenden Gebühren bleiben bis zum Ende der vereinbarten Dauer, längstens jedoch bis zum Inkrafttreten neuer Verordnungsbestimmungen über die Gebühren der Geoinformation des Bundes oder bis zum 31. Dezember 2009 in Kraft.
+###### Art. 31[^9]
 
 ###### Art. 32 Inkrafttreten
 
@@ -296,7 +292,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^7]
+...[^10]
 
 [^1]: SR 170.512
 [^2]: SR 172.010
@@ -304,4 +300,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^4]: SR 510.620
 [^5]: SR 510.620
 [^6]: SR 512.271
-[^7]: Die Änderungen können unter AS 2008 2871 konsultiert werden
+[^7]: Fassung gemäss Ziff. II 2 der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^8]: SR 510.620
+[^9]: Aufgehoben durch Ziff. II 2 der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
+[^10]: Die Änderungen können unter AS 2008 2871 konsultiert werden.
