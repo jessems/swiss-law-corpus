@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20210201-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20210301-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (Etat le 1<sup>er</sup> février 2021)
+du 4 avril 2007 (Etat le 1<sup>er</sup> mars 2021)
 
 Le Département fédéral des finances (DFF),
 
@@ -381,7 +381,7 @@ Annexe 1
 | 1008. 30 20 | Alpiste | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 2.–– |
 | 1008. 40 29 | Fonio (*Digitaria spp.*) | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 4.–– |
 | 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 4.–– |
-| 1008. 60 39 | Triticale | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 6.–– |
+| 1008. 60 39 | Triticale | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 5.–– |
 | 1008. 90 27 | Autres céréales | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 4.–– |
 | 1102. 20 10 | Farine de maïs | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
 | 1102. 90 51 | Farine de riz | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
@@ -410,7 +410,7 @@ Annexe 1
 | 1104. 29 18 | Autres grains travaillés de froment (blé), de seigle, de méteil ou de triticale, mondés ou perlés | pour usages techniques | 40.— |
 | 1104. 29 22 | Autres grains travaillés de millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | ––.85 |
 | 1104. 29 22 | Autres grains travaillés de millet | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
-| 1104. 29 32 | Autres grains travaillés d’orge | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 10.80 |
+| 1104. 29 32 | Autres grains travaillés d’orge | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 9.60 |
 | 1104. 29 32 | Autres grains travaillés d’orge | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 29 99 | Autres grains travaillés d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 30 89 | Germes de froment (blé) | pour dégraissage partiel pour l’alimentation humaine | 28.80 |
