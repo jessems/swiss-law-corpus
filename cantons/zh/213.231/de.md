@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "213.231"
 title: "Reglement der Direktion der Justiz und des Innern über die Organisation und die Tätigkeit der Prüfungskommission für die Staatsanwaltschaften"
 lang: "de"
-version: "2013-10-01"
-source: "https://zh.odat.ch/cc/213.231-082.html"
+version: "2021-03-01"
+source: "https://zh.odat.ch/cc/213.231-112.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22607"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -213,13 +213,13 @@ Die Oberstaatsanwaltschaft stellt das Fähigkeitszeugnis auf Antrag der Prüfung
 
 # VI. Entschädigungen
 
-###### § 29 Mitglieder ausserhalb der Staatsanwaltschaften
+###### § 29[^5] Mitglieder ausserhalb der Staatsanwaltschaften
 
-Mitglieder der Prüfungskommission, welche nicht Angehörige einer Staatsanwaltschaft sind, werden für ihre Tätigkeit zulasten der Rechnung der Oberstaatsanwaltschaft gemäss § 55 Abs. 2 VVO[^5] entschädigt. Sie erstellen hierfür ihre Abrechnungen zuhanden der Präsidentin oder des Präsidenten.
+Mitglieder und Ersatzmitglieder der Prüfungskommission, die nicht Angehörige einer Staatsanwaltschaft sind, werden für ihre Tätigkeit zulasten der Rechnung der Oberstaatsanwaltschaft gemäss § 55 Abs. 2 VVO[^6] entschädigt. Sie erstellen hierfür ihre Abrechnungen zuhanden der Präsidentin oder des Präsidenten.
 
-###### § 30 Angehörige der Staatsanwaltschaften
+###### § 30[^5] Angehörige der Staatsanwaltschaften
 
-Mitgliedern der Prüfungskommission, welche Angehörige einer Staatsanwaltschaft sind, steht nur die Entschädigung von Fahr- und anderen Spesen im Zusammenhang mit ihrer Tätigkeit für die Prüfungskommission zu. Sie sind hierfür jedoch soweit möglich zu entlasten.
+Mitglieder und Ersatzmitglieder der Prüfungskommission, die Angehörige einer Staatsanwaltschaft sind, werden für ihre Tätigkeit, insbesondere für die Begleitung und Beurteilung der Kandidaturen, pauschal mit Fr. 4000 pro Jahr entschädigt.
 
 ###### § 31 Präsidium
 
@@ -235,4 +235,5 @@ Dieses Reglement tritt auf den 1. Februar 2006 in Kraft.
 [^2]: LS 213.23.
 [^3]: LS 211.1.
 [^4]: Fassung gemäss Vfg. vom 19. Juli 2013 (OS 68, 310; ABl 2013-08-02). In Kraft seit 1. Oktober 2013.
-[^5]: LS 177.111.
+[^5]: Fassung gemäss Vfg. vom 26. November 2020 (OS 76, 29; ABl 2020-12-04). In Kraft seit 1. März 2021.
+[^6]: LS 177.111.
