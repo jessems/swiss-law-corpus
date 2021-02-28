@@ -3,250 +3,133 @@ jurisdiction: "BE"
 number: "326.111"
 title: "Kantonale Opferhilfeverordnung"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190094/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/253499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21649"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
-
-326.111
-
 Kantonale Opferhilfeverordnung (KOHV)
-vom 28.04.2010 (Stand 01.09.2020)
+
+vom 28.04.2010 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 7 Absatz 3 und Artikel 8 Absatz 3 des Einführungsgesetzes
-vom 2. September 2009 zum Bundesgesetz über die Hilfe an Opfer von Straftaten (EG OHG1)),
+
+gestützt auf Artikel 7 Absatz 3 und Artikel 8 Absatz 3 des Einführungsgesetzes vom 2. September 2009 zum Bundesgesetz über die Hilfe an Opfer von Straftaten (EG OHG[^1]),
+
 auf Antrag der Gesundheits- und Fürsorgedirektion,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
-Formulare
-1
-Für die Gesuchseinreichung sind die entsprechenden Formulare der Gesundheits- und Fürsorgedirektion zu verwenden.
-Art. 2
-Kostengutsprache
-1
-Für Leistungen der Soforthilfe und für Kostenbeiträge für längerfristige Hilfe
-Dritter können auf Gesuch hin Kostengutsprachen erteilt werden.
+# 1 Allgemeine Bestimmungen
 
-2 Soforthilfe
-Art. 3
-1
-Die Soforthilfe umfasst in der Regel höchstens die Kosten für
-a*
-b
-c
-d
-e
+###### Art. 1 Formulare
 
-35 Nächte Notunterkunft,
-21 Tage Überbrückungsgeld,
-4 Stunden juristische Hilfe,
-10 Stunden psychologische Hilfe,
-medizinische sowie weitere soziale und materielle Hilfe in der Höhe von je
-1200 Franken.
-2
-Die Bemessung der Soforthilfe richtet sich nach den Bestimmungen über die
-Kostenbeiträge für längerfristige Hilfe Dritter.
-3
+<sup>1</sup> Für die Gesuchseinreichung sind die entsprechenden Formulare der Gesundheits-, Sozial- und Integrationsdirektion zu verwenden. \*
 
-Über Beträge, welche die Höchstwerte gemäss Absatz 1 übersteigen, legen
-die Beratungsstellen gesondert Rechenschaft ab.
-1)
+###### Art. 2 Kostengutsprache
 
-BSG 326.1
-* Änderungstabellen am Schluss des Erlasses
-10-39
+<sup>1</sup> Für Leistungen der Soforthilfe und für Kostenbeiträge für längerfristige Hilfe Dritter können auf Gesuch hin Kostengutsprachen erteilt werden.
 
-326.111
+# 2 Soforthilfe
 
-2
+###### Art. 3
 
-3 Kostenbeiträge für längerfristige Hilfe Dritter
-Art. 4
-Juristische Hilfe
-1
-Eine Kostengutsprache wird in der Regel für höchstens 15 Stunden juristische
-Hilfe für Abklärungen pro Rechtsgebiet oder für Verfahren pro Instanz erteilt.
-2
+<sup>1</sup> Die Soforthilfe umfasst in der Regel höchstens die Kosten für
 
-Es können weitere Kostengutsprachen erteilt werden.
+- a \* 35 Nächte Notunterkunft,
+- b 21 Tage Überbrückungsgeld,
+- c 4 Stunden juristische Hilfe,
+- d 10 Stunden psychologische Hilfe,
+- e medizinische sowie weitere soziale und materielle Hilfe in der Höhe von je 1200 Franken.
 
-3
+<sup>2</sup> Die Bemessung der Soforthilfe richtet sich nach den Bestimmungen über die Kostenbeiträge für längerfristige Hilfe Dritter.
 
-Der Stundenansatz richtet sich nach den Bestimmungen über die Entschädigung der amtlich bestellten Anwältinnen und Anwälte gemäss der Anwaltsgesetzgebung. *
-4
+<sup>3</sup> Über Beträge, welche die Höchstwerte gemäss Absatz 1 übersteigen, legen die Beratungsstellen gesondert Rechenschaft ab.
 
-Im Genugtuungs- und Entschädigungsverfahren beträgt die Pauschale für die
-Parteikosten 500 bis 800 Franken. Übersteigt der Aufwand diese Pauschale, so
-können die Kosten gemäss dem Ansatz nach Absatz 3 unter Berücksichtigung
-der anrechenbaren Einnahmen der anspruchsberechtigten Person übernommen werden.
-Art. 5
+# 3 Kostenbeiträge für längerfristige Hilfe Dritter
 
-Psychologische Hilfe
-1 Leistungserbringer und Bemessung
-1
-Kostenbeiträge können geleistet werden für psychologische Hilfe bei
-a
-b
+###### Art. 4 Juristische Hilfe
 
-einer Fachärztin oder einem Facharzt für Psychiatrie und Psychotherapie,
-einer Fachärztin oder einem Facharzt für Kinder- und Jugendpsychiatrie
-und -psychotherapie, oder
-c
-einer Psychotherapeutin oder einem Psychotherapeuten mit einer Berufsausübungsbewilligung nach eidgenössischem oder kantonalem Recht.
-2
-In Abweichung von Absatz 1 können nach Einholung einer Expertise Kostenbeiträge für psychologische Hilfe bei anderen Therapeutinnen oder Therapeuten geleistet werden.
-3
+<sup>1</sup> Eine Kostengutsprache wird in der Regel für höchstens 15 Stunden juristische Hilfe für Abklärungen pro Rechtsgebiet oder für Verfahren pro Instanz erteilt.
 
-Jedem Gesuch ist ein aktueller Therapiebericht beizulegen.
+<sup>2</sup> Es können weitere Kostengutsprachen erteilt werden.
 
-4
+<sup>3</sup> Der Stundenansatz richtet sich nach den Bestimmungen über die Entschädigung der amtlich bestellten Anwältinnen und Anwälte gemäss der Anwaltsgesetzgebung. \*
 
-Der Stundenansatz einer Therapie gemäss Absatz 1 Buchstabe c und Absatz
-2 beträgt höchstens 150 Franken zuzüglich Auslagen und Mehrwertsteuer.
-Art. 6
-2 Kostengutsprache
-1
-Eine Kostengutsprache wird in der Regel für höchstens 30 Stunden psychologische Hilfe erteilt.
-2
+<sup>4</sup> Im Genugtuungs- und Entschädigungsverfahren beträgt die Pauschale für die Parteikosten 500 bis 800 Franken. Übersteigt der Aufwand diese Pauschale, so können die Kosten gemäss dem Ansatz nach Absatz 3 unter Berücksichtigung der anrechenbaren Einnahmen der anspruchsberechtigten Person übernommen werden.
 
-Es kann eine weitere Kostengutsprache für höchstens 30 Stunden erteilt werden.
+###### Art. 5 Psychologische Hilfe 1 Leistungserbringer und Bemessung
 
-3
+<sup>1</sup> Kostenbeiträge können geleistet werden für psychologische Hilfe bei
 
-326.111
+- a einer Fachärztin oder einem Facharzt für Psychiatrie und Psychotherapie,
+- b einer Fachärztin oder einem Facharzt für Kinder- und Jugendpsychiatrie und -psychotherapie, oder
+- c einer Psychotherapeutin oder einem Psychotherapeuten mit einer Berufsausübungsbewilligung nach eidgenössischem oder kantonalem Recht.
 
-3
+<sup>2</sup> In Abweichung von Absatz 1 können nach Einholung einer Expertise Kostenbeiträge für psychologische Hilfe bei anderen Therapeutinnen oder Therapeuten geleistet werden.
 
-In Ausnahmefällen können weitere Kostengutsprachen nach Einholung einer
-Expertenmeinung erteilt werden.
-Art. 7
-Materielle Hilfe
-1
-Die Bemessung des Überbrückungsgeldes richtet sich nach Artikel 8 der Verordnung vom 24. Oktober 2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)1). *
+<sup>3</sup> Jedem Gesuch ist ein aktueller Therapiebericht beizulegen.
 
-4 Übergangs- und Schlussbestimmungen
-Art. 8
-Übergangsbestimmung
-1
-Für hängige Gesuche um Kostenbeiträge, die vor dem Inkrafttreten dieser
-Verordnung eingereicht wurden, gilt das bisherige Recht.
-Art. 9
-Aufhebung eines Erlasses
-1
-Die Einführungsverordnung vom 13. Januar 1993 zum Bundesgesetz vom 4.
-Oktober 1991 über die Hilfe an Opfer von Straftaten (BSG 326.111) wird aufgehoben.
-Art. 10
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Juli 2010 in Kraft.
+<sup>4</sup> Der Stundenansatz einer Therapie gemäss Absatz 1 Buchstabe c und Absatz 2 beträgt höchstens 150 Franken zuzüglich Auslagen und Mehrwertsteuer.
 
-T1 Übergangsbestimmung der Änderung vom 20.10.2010 *
-Art. T1-1 *
-1
-Für hängige Gesuche um Kostenbeiträge, die vor dem Inkrafttretendieser Änderung eingereicht wurden, gilt das bisherige Recht.
+###### Art. 6 2 Kostengutsprache
 
-Bern, 28. April 2010
+<sup>1</sup> Eine Kostengutsprache wird in der Regel für höchstens 30 Stunden psychologische Hilfe erteilt.
 
-1)
+<sup>2</sup> Es kann eine weitere Kostengutsprache für höchstens 30 Stunden erteilt werden.
 
-BSG 860.111
+<sup>3</sup> In Ausnahmefällen können weitere Kostengutsprachen nach Einholung einer Expertenmeinung erteilt werden.
 
-Im Namen des Regierungsrates
-Der Präsident: Käser
-Der Staatsschreiber: Nuspliger
+###### Art. 7 Materielle Hilfe
 
-326.111
+<sup>1</sup> Die Bemessung des Überbrückungsgeldes richtet sich nach Artikel 8 der Verordnung vom 24. Oktober 2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)[^2]. \*
 
-4
+# 4 Übergangs- und Schlussbestimmungen
+
+###### Art. 8 Übergangsbestimmung
+
+<sup>1</sup> Für hängige Gesuche um Kostenbeiträge, die vor dem Inkrafttreten dieser Verordnung eingereicht wurden, gilt das bisherige Recht.
+
+###### Art. 9 Aufhebung eines Erlasses
+
+<sup>1</sup> Die Einführungsverordnung vom 13. Januar 1993 zum Bundesgesetz vom 4. Oktober 1991 über die Hilfe an Opfer von Straftaten (BSG 326.111) wird aufgehoben.
+
+###### Art. 10 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2010 in Kraft.
+
+# T1 Übergangsbestimmung der Änderung vom 20.10.2010 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Für hängige Gesuche um Kostenbeiträge, die vor dem Inkrafttretendieser Änderung eingereicht wurden, gilt das bisherige Recht.
+
+Bern, 28. April 2010 Im Namen des Regierungsrates Der Präsident: Käser Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-28.04.2010
-20.10.2010
-20.10.2010
-20.10.2010
-27.04.2016
-01.07.2020
 
-Inkrafttreten
-28.04.2010
-01.01.2011
-01.01.2011
-01.01.2011
-01.05.2016
-01.09.2020
-
-Element
-Erlass
-Art. 4 Abs. 3
-Titel T1
-Art. T1-1
-Art. 7 Abs. 1
-Art. 3 Abs. 1, a
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-
-BAG-Fundstelle
-10-39
-10-81
-10-81
-10-81
-16-036
-20-071
-
-5
-
-326.111
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 28.04.2010 | 28.04.2010 | Erlass | Erstfassung | 10-39 |
+| 20.10.2010 | 01.01.2011 | Art. 4 Abs. 3 | geändert | 10-81 |
+| 20.10.2010 | 01.01.2011 | Titel T1 | eingefügt | 10-81 |
+| 20.10.2010 | 01.01.2011 | Art. T1-1 | eingefügt | 10-81 |
+| 27.04.2016 | 01.05.2016 | Art. 7 Abs. 1 | geändert | 16-036 |
+| 01.07.2020 | 01.09.2020 | Art. 3 Abs. 1, a | geändert | 20-071 |
+| 16.12.2020 | 01.03.2021 | Art. 1 Abs. 1 | geändert | 21-001 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 3 Abs. 1, a
-Art. 4 Abs. 3
-Art. 7 Abs. 1
-Titel T1
-Art. T1-1
 
-Beschluss
-28.04.2010
-01.07.2020
-20.10.2010
-27.04.2016
-20.10.2010
-20.10.2010
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.04.2010 | 28.04.2010 | Erstfassung | 10-39 |
+| Art. 1 Abs. 1 | 16.12.2020 | 01.03.2021 | geändert | 21-001 |
+| Art. 3 Abs. 1, a | 01.07.2020 | 01.09.2020 | geändert | 20-071 |
+| Art. 4 Abs. 3 | 20.10.2010 | 01.01.2011 | geändert | 10-81 |
+| Art. 7 Abs. 1 | 27.04.2016 | 01.05.2016 | geändert | 16-036 |
+| Titel T1 | 20.10.2010 | 01.01.2011 | eingefügt | 10-81 |
+| Art. T1-1 | 20.10.2010 | 01.01.2011 | eingefügt | 10-81 |
 
-Inkrafttreten
-28.04.2010
-01.09.2020
-01.01.2011
-01.05.2016
-01.01.2011
-01.01.2011
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-10-39
-20-071
-10-81
-16-036
-10-81
-10-81
+[^1]: BSG 326.1
+[^2]: BSG 860.111
