@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.11"
 title: "Kantonspolizeiverordnung"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183129/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22289"
 format: "pdf"
 ---
@@ -33,14 +33,14 @@ b. das Personal der Verwaltung.
 Aufgabenträger
 
 § 3.11 Das Polizeikorps besteht aus höchstens 48 Offizierinnen und Bestand des
-Offizieren sowie 2244 Unteroffizierinnen und Unteroffizieren, Gefrei- Polizeikorps
+Offizieren sowie 2269 Unteroffizierinnen und Unteroffizieren, Gefrei- Polizeikorps
 ten, Soldatinnen und Soldaten sowie Aspirantinnen und Aspiranten.
 § 4. 1 Die Kantonspolizei ist der Sicherheitsdirektion6 unterstellt. Organisation
 2 Die Organisation der Kantonspolizei richtet sich unter Berücksichtigung betriebswirtschaftlicher Gesichtspunkte nach den polizeitaktischen Erfordernissen.
 3 Die Kommandantin oder der Kommandant und die ihr oder ihm
 direkt unterstellten Offizierinnen und Offiziere bilden das Polizeikommando.
 
-1. 4. 20 - 108
+1. 4. 21 - 112
 
 1
 
@@ -131,7 +131,7 @@ den im Rahmen des Projekts «Stellenbewertung Kantonspolizei» gültigen Grunds�
 § 16.8 Als Beförderung gilt die Verleihung eines höheren Dienst- Beförderung
 grades.
 
-1. 4. 20 - 108
+1. 4. 21 - 112
 
 3
 
@@ -226,7 +226,7 @@ und Lohnklasse gemäss bisheriger Regelung bei der Flughafen-Sicherheitspolizei.
 2 Das Polizeikommando bietet Zusatzausbildungen an, um Angehörigen der ehemaligen Flughafen-Sicherheitspolizei zu ermöglichen,
 eine ihrer bisherigen Funktion entsprechende Funktion beim Polizeikorps zu übernehmen.
 
-1. 4. 20 - 108
+1. 4. 21 - 112
 
 5
 
@@ -253,8 +253,8 @@ In Kraft seit 1. März 2011.
 In Kraft seit 1. April 2012.
 10 Fassung gemäss RRB vom 13. Dezember 2011 (OS 67, 104; ABl 2011, 3842).
 In Kraft seit 1. April 2012.
-11 Fassung gemäss RRB vom 18. Dezember 2019 (OS 75, 66; ABl 2019-12-27). In
-Kraft seit 1. März 2020.
+11 Fassung gemäss RRB vom 16. Dezember 2020 (OS 76, 46; ABl 2020-12-24). In
+Kraft seit 1. März 2021.
 2
 
 6
