@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.4"
 title: "Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle 3+1 (concentré) en école à plein temps"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200554/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/206467/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12432"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ type Economie, modèle 3+1 (concentré) en école à plein
 temps
 
 Etat au
-1er janvier 2021
+1er mars 2021
 
 La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -84,7 +84,8 @@ a) avoir suivi l'anglais pendant toute la 11e;
 b) comptabiliser 26 points sur les 5 disciplines à niveaux du cycle 3 en fin de
 11e.
 Les conditions d’inscription font partie intégrante des conditions d’admission; si
-elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
+elles ne sont pas remplies, l’élève ne peut être admis-e en fin d’année, sous
+réserve de l’article 5.
 3
 
 4
@@ -95,6 +96,9 @@ et d’une classe de raccordement qui ont rempli les conditions de promotion au
 terme du premier et du second semestre de 11e année avec un total de 18 points
 au moins en français, allemand, anglais ou italien et mathématiques.
 Pondération
+
+Inscription et
+admission tardive
 
 Art. 44) Pour calculer le nombre de points requis, à l’exception des résultats
 des élèves concernés par l’article 3, alinéa 4, les moyennes du premier semestre
@@ -111,7 +115,14 @@ Facteur de pondération
 
 1,5
 
-Art. 55)
+Art. 55) 1L’élève qui ne remplissait pas les conditions d’inscription au semestre
+(art. 3, al. 1) mais qui remplit celles fixées en fin de 11e année (art. 3, al. 2) peut
+déposer une demande d’admission tardive.
+Si la capacité d’accueil le permet, l’admission est accordée à titre provisoire et
+l’article 6, alinéa 3 est applicable; l’admission tardive ne peut être demandée
+qu’une seule fois.
+2
+
 Autres
 provenances
 
@@ -119,6 +130,26 @@ Art. 66) 1Les élèves d’autres cantons issus de l’école publique sont admi
 comme élèves réguliers s’ils remplissent les conditions d’admission de leur
 canton pour la filière visée. Les conditions particulières fixées dans les accords
 intercantonaux restent réservées.
+
+2)
+3)
+
+4)
+
+5)
+6)
+
+2
+
+Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1 er janvier 2021
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 4 mars 2021
+(FO 2021 N° 10) avec effet au 1er mars 2021
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
+(FO 2020 N° 33) avec effet au 1er janvier 2021
+Introduit par A du 4 mars 2021 (FO 2021 N° 10) avec effet au 1er mars 2021
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+414.110.15.4
 Les élèves issus d’une école publique ou privée de l’étranger sont admis sur
 dossier par la direction de l’école sous un statut provisoire. La direction peut
 décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
@@ -129,24 +160,6 @@ atteintes pour des raisons de maîtrise de la langue d’enseignement.
 
 Le statut provisoire implique que les conditions de promotion doivent être
 atteintes à la fin du premier semestre pour pouvoir continuer le cursus. En cas
-
-2)
-3)
-4)
-
-5)
-6)
-
-2
-
-Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1 e janvier 2021
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
-(FO 2020 N° 33) avec effet au 1e janvier 2021
-Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-
-414.110.15.4
 de non-atteinte des conditions, l’élève doit quitter l’école et ne peut se présenter
 dans une filière présentant des conditions d’accès au moins équivalentes.
 Les conditions d’accès pour les élèves issus d’une école privée suisse sont
@@ -216,7 +229,9 @@ contrat de formation).
 3
 
 Le contrat doit être validé par le service.
+3
 
+414.110.15.4
 Fréquentation
 des cours
 
@@ -231,9 +246,6 @@ L'élève a l'obligation de suivre tous les cours prévus à l'horaire.
 En cas d'absences trop fréquentes ou de manque d'assiduité manifeste, des
 mesures disciplinaires peuvent être prises (avertissement, suspension,
 exclusion).
-3
-
-414.110.15.4
 3
 
 Les modalités de gestion des absences sont fixées dans des dispositions
@@ -301,20 +313,18 @@ conditionnellement et pour ceux qui répètent l'année scolaire.
 Combinaisons de
 moyennes
 
+4
+
+414.110.15.4
 Art. 18 Quand la note semestrielle est une combinaison de moyennes de
 plusieurs disciplines, la moyenne des disciplines correspond à la moyenne
 arithmétique simple.
-
 Moyenne générale Art. 19
 
 1
 
 La moyenne générale est la moyenne des notes semestrielles des
 branches concernées.
-
-4
-
-414.110.15.4
 2
 
 Elle se calcule au centième et est arrondie au dixième supérieur à partir de cinq
@@ -376,15 +386,15 @@ Art. 23 Pour être promus, les élèves doivent satisfaire aux conditions
 cumulatives suivantes:
 a) Branches CFC:
 - une moyenne générale de 4.0 au moins;
+
+5
+
+414.110.15.4
 - une somme des écarts entre les moyennes de branches insuffisantes et
 4.0 inférieure ou égale à 1.0.
 b) Branches MP:
 - une moyenne générale de 4.0 au moins;
 - pas plus de 2 moyennes de branche inférieures à 4.0 ;
-
-5
-
-414.110.15.4
 - une somme des écarts entre les moyennes de branches insuffisantes et
 4.0 inférieure ou égale à 2.0.
 Décision
@@ -450,8 +460,12 @@ compétences pratiques liées à l'obtention du CFC.
 Lieu de stage de
 longue durée
 
+6
+
 Art. 30 1Le stage de longue durée se déroule dans une entreprise au bénéfice
 d'une autorisation de former au sens de la loi sur la formation professionnelle.
+
+414.110.15.4
 2
 
 Il peut se dérouler dans un autre canton, voire à l'étranger, sous certaines
@@ -469,12 +483,8 @@ personne en formation.
 
 Il doit être validé par le service.
 
-6
-
-414.110.15.4
 Evaluations durant Art. 32 Durant le stage de longue durée, l'entreprise doit évaluer les
-le stage de longue
-prestations de la personne en formation par le biais de deux situations de travail
+le stage de longue prestations de la personne en formation par le biais de deux situations de travail
 durée
 
 et d'apprentissage (STA) et une unité de formation (UF) ou un contrôle de
@@ -556,6 +566,9 @@ Anglais
 
 note d'examen et note d'école
 
+7
+
+414.110.15.4
 - branche 4
 
 ICA
@@ -584,9 +597,6 @@ du TIP
 3
 
 Pour la MP, les branches suivantes sont prises en compte:
-7
-
-414.110.15.4
 Français
 
 note d'examen et note d'école
@@ -663,6 +673,14 @@ ou à l'entier.
 La note d'examen dans les branches MP est arrondie pour l'examen oral et écrit
 au demi-point ou à l'entier. La moyenne d'examen est également arrondie au
 demi-point ou à l'entier.
+
+7)
+
+8
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016
+
+414.110.15.4
 Admission à
 l'examen
 
@@ -685,14 +703,6 @@ cas de force majeure peuvent être pris en considération.
 
 Les élèves qui se présentent pour la 3e fois au CFC sont admis en tant que
 candidats libres. Ils sont soumis à une taxe d'examen.
-
-7)
-
-8
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016
-
-414.110.15.4
 Manquements
 
 Art. 418) 1En cas d'indiscipline ou de manquement grave durant un examen
@@ -785,35 +795,34 @@ moyenne arrondie au dixième
 3
 
 Pour la MP, les branches suivantes sont prises en compte:
+
+8)
+9)
+
+Teneur selon A du 11 janvier 2021 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
+
+9
+
+414.110.15.4
 - Français
 - Allemand ou Italien
 - Anglais
 - Mathématiques
 - Finance et comptabilité
-
-8)
-9)
-
-moyenne arrondie au demi
-ou à l'entier
-moyenne arrondie au demi
-ou à l'entier
-moyenne arrondie au demi
-ou à l'entier
-moyenne arrondie au demi
-ou à l'entier
-moyenne arrondie au demi
-ou à l'entier
-
-Teneur selon A du 11 janvier 2021 (FO 2021 N° 2) avec effet au 1 er janvier 2021
-Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1er avril 2016
-
-9
-
-414.110.15.4
 - Economie et droit
 - Histoire et institutions politiques
 
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
+moyenne arrondie au demi
+ou à l'entier
 moyenne arrondie au demi
 ou à l'entier
 note d'école
@@ -867,10 +876,12 @@ note 4.0 inférieure ou égale à 2.0.
 
 Mention
 
+10
+
+414.110.15.4
 Art. 47 La mention "Très bien" est décernée aux candidats obtenant le
 certificat de maturité avec une moyenne générale de 5.5 au moins et la mention
 "Bien" à ceux dont la moyenne générale est de 5.0 au moins.
-
 Articulation CFC
 et MP
 
@@ -880,10 +891,6 @@ qu'elle remplisse les conditions requises pour l'obtenir.
 
 En cas d'échec au CFC et de réussite des examens de MP, le titre de maturité
 est remis au moment où le CFC est acquis.
-
-10
-
-414.110.15.4
 Répétition de
 l'examen CFC
 
@@ -952,6 +959,10 @@ calcul des notes.
 Lorsque la personne ne suit pas d'enseignement, seule compte la note
 d'examen. Dans les branches du domaine complémentaire, un examen
 particulier doit être passé.
+
+11
+
+414.110.15.4
 Diplôme
 international de
 langue
@@ -966,12 +977,9 @@ Recours
 
 Art. 52 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
-
-11
-
-414.110.15.4
 selon la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
 197910).
+
 Entrée en vigueur
 
 Art. 53 1Le présent règlement entre en vigueur dès l'année scolaire 20152016. Il s'applique aux élèves qui entrent en 1e année à ce moment-là.
