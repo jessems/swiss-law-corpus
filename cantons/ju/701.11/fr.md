@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.11"
 title: "Ordonnance sur les constructions et l’aménagement du territoire"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193824/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200631/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9448"
 format: "pdf"
 ---
@@ -54,21 +54,20 @@ a) Définition et
 généralités
 
 Art. 5 1 La voie d'accès relie le terrain à bâtir au réseau public. Elle
-comprend l'accès au bâtiment, le tronçon de route y conduisant ainsi que
-le raccordement de ce tronçon à une route et, le cas échéant, à un
-chemin pour piétons ou à un trottoir.
+comprend l'accès au bâtiment ou à l'installation, le tronçon de route y
+conduisant ainsi que le raccordement de ce tronçon à une route et, le
+cas échéant, à un chemin pour piétons ou à un trottoir.9)
 2 La voie d'accès est aménagée de manière à tenir compte :
 
 a) de la sécurité de tous les usagers;
 b) de la lutte contre le bruit;
 c) des particularités du site et de la topographie;
 d) de la nécessité de modérer la circulation;
-e) de la perspective d'un faible trafic.
-
 1
 
 701.11
 
+e) de la perspective d'un faible trafic.
 b) Largeur de la
 chaussée
 
@@ -123,23 +122,24 @@ plan spécial.
 Lorsque l'équipement constitue une charge disproportionnée pour le
 maître de l'ouvrage, l'autorité compétente pour octroyer le permis de
 construire peut admettre un aménagement partiel.
-3
-
-Un aménagement partiel ne peut toutefois être autorisé que si
-l'aménagement ultérieur est garanti en droit et en fait.
 
 2
 
 701.11
 
+3
+
+Un aménagement partiel ne peut toutefois être autorisé que si
+l'aménagement ultérieur est garanti en droit et en fait.
 CHAPITRE III : Protection des sites et des monuments
 1. Principe
 
-Art. 10 Lorsque l'identité d'un bâtiment digne de protection risque d'être
-menacée par l'application des prescriptions de police, l'autorité qui
-délivre le permis de construire peut autoriser des exceptions, pour autant
-que le programme de l'intervention ne soit pas abusif et que la sécurité et
-l'hygiène ne soient pas gravement compromis.
+Art. 109) Lorsque l'identité d'un bâtiment ou d'une installation digne de
+protection risque d'être menacée par l'application des prescriptions de
+police, l'autorité qui délivre le permis de construire peut autoriser des
+exceptions, pour autant que le programme de l'intervention ne soit pas
+abusif et que la sécurité et l'hygiène ne soient pas gravement
+compromis.
 
 2. Exigences
 
@@ -168,11 +168,11 @@ détaillées.
 3. Obligation
 d'entretien
 
-Art. 12 Lorsqu'un bâtiment digne de protection est menacé du fait de
-son état de vétusté ou du manque d'entretien, les communes sont
-tenues d'exiger l'exécution de travaux susceptibles de sauvegarder son
-existence, sans toutefois exposer son propriétaire à des frais excessifs
-(art. 14, al. 2, LCAT).
+Art. 129) Lorsqu'un bâtiment ou une installation digne de protection est
+menacé du fait de son état de vétusté ou du manque d'entretien, les
+communes sont tenues d'exiger l'exécution de travaux susceptibles de
+sauvegarder son existence, sans toutefois exposer son propriétaire à des
+frais excessifs (art. 14, al. 2, LCAT).
 
 4. Inventaires
 
@@ -182,11 +182,11 @@ dans le plan directeur cantonal.
 
 L'inscription au plan directeur cantonal a pour effet, notamment, de
 signaler aux ayants droit qu'un site ou un objet est digne de protection.
-3 Le plan directeur cantonal peut être consulté par chacun.
-
 3
 
 701.11
+
+3 Le plan directeur cantonal peut être consulté par chacun.
 
 5. Organes
 spécialisés
@@ -298,10 +298,10 @@ c) d’un concept de mobilité assurant à long terme l’utilisation minimale
 des cases de stationnement et les modalités de contrôle de cette
 utilisation. Ce concept de mobilité fait partie intégrante du permis de
 construire.
-
 5
 
 701.11
+
 2 Un nombre adéquat de cases de stationnement doit dans tous les cas
 
 être mis à la disposition des visiteurs conformément à la norme VSS
@@ -411,10 +411,10 @@ spécial et regroupant au moins dix logements de plus de trois pièces.
 Art. 21 1 La surface réservée aux espaces de détente doit représenter
 au moins 20 % de la surface brute de plancher de tous les logements de
 trois pièces et plus.
-
 7
 
 701.11
+
 2 Pour les ensembles d'habitations constitués en tout ou en grande partie
 
 de maisons individuelles, la surface requise peut être réduite jusqu'à
@@ -515,11 +515,6 @@ b) pour un jour moyen d'hiver (8 février) deux heures et demie entre 8 h
 
 de la topographie ou de constructions existantes, les tolérances de la
 durée admissible d'ombre portée devront être réduites en conséquence.
-
-9
-
-701.11
-
 5. Terrains de
 camping :
 définitions;
@@ -527,6 +522,11 @@ exigences
 
 Art. 28 1 Un terrain de camping peut avoir un caractère saisonnier ou
 résidentiel.
+
+9
+
+701.11
+
 2
 
 Est réputé terrain de camping saisonnier l'emplacement réservé au
@@ -572,16 +572,16 @@ b) permettre aux personnes peu mobiles telles que les personnes
 besoins de consommation quotidiens;
 c) s'intégrer dans le site;
 d) ne pas porter préjudice aux zones d'habitation.
-
-10
-
-701.11
-
 2
 
 Le maître de l'ouvrage doit prendre en charge tous les frais de
 construction des infrastructures publiques et de l'équipement de détail
 nécessaires (art. 32, al. 2, lettre b).
+
+10
+
+701.11
+
 c) Raccordement
 aux transports
 publics
@@ -646,6 +646,7 @@ l'industrie ou du commerce automobile.
 
 L'implantation d'une entreprise de démolition ne peut être autorisée
 qu'en zone industrielle.
+
 11
 
 701.11
@@ -670,8 +671,8 @@ CHAPITRE VII : Sécurité, prévention des incendies, hygiène
 
 1. Généralités
 
-Art. 37 Toute construction doit être édifiée dans les règles de l'art. La
-construction et l'exploitation des bâtiments et des ouvrages ne doivent
+Art. 379) Toute construction doit être édifiée dans les règles de l'art. La
+construction et l'exploitation des bâtiments et des installations ne doivent
 pas constituer un danger pour les personnes et les choses.
 
 2. Sécurité
@@ -713,17 +714,17 @@ suffisants. La loi sur le travail demeure réservée.
 
 701.11
 
-5. Hauteur et
-grandeur
-minimales des
-locaux
+5. Vide d'étage
+et grandeur
+minimaux des
+locaux9)
 
-Art. 41 1 La hauteur libre des locaux destinés au séjour de personnes
-doit avoir au minimum 2,3 m.
-2 Les pièces mansardées doivent avoir la hauteur minimale sur les deux
+Art. 41 1 Le vide d'étage des locaux destinés au séjour de personnes
+doit être au minimum de 2,40 m.9)
+2
 
-tiers au moins de la surface de plancher, et sur la moitié au moins pour
-les maisons familiales.
+Les pièces mansardées doivent avoir le vide d'étage minimal sur la
+moitié au moins de la surface de plancher.9)
 3
 
 La surface de plancher des locaux d'habitation, salle de ménage et
@@ -794,9 +795,8 @@ pour autant que des intérêts prépondérants (tels que les intérêts liés à
 protection des sites et des monuments) ne s'y opposent pas.
 CHAPITRE X :
 
-1. Intensité
-d'utilisation du
-sol
+1. Terrain de
+référence
 
 Définitions en matière de
 d'aménagement du territoire
@@ -805,103 +805,400 @@ constructions
 
 et
 
-Art. 48 1 L'intensité d'utilisation du sol est le rapport entre la construction
-et la surface de la parcelle.
-2
+Art. 489) 1 Le terrain de référence équivaut au terrain naturel.
+2 On entend par terrain naturel la parcelle à bâtir telle qu’elle existe avant
 
-Les communes peuvent définir l'intensité maximale et minimale
-d'utilisation du sol au moyen :
-a) de l'indice d'utilisation;
-b) du taux d'occupation.
+le début des travaux de construction.
 3
 
-A défaut de prescriptions communales, les mesures de police des
-constructions (distances, dimensions des bâtiments) définissent
-l'intensité d'utilisation du sol.
-2. Indice
-d'utilisation
+Si la surface de la parcelle à bâtir a été modifiée en raison
+d'excavations ou de remblais antérieurs, on considère comme terrain
+naturel le terrain tel qu’il existait avant ces opérations.
+4 Si les opérations visées à l’alinéa 3 ont été effectuées sur la base d’un
 
-Art. 49 1 L'indice d'utilisation est le rapport entre la surface brute des
-planchers destinée à l'habitation et aux activités et la surface
-déterminante du bien-fonds.
+permis de construire, les conditions de celui-ci déterminent le terrain
+naturel.
+5 Si le terrain naturel qui existait avant les opérations visées à l’alinéa 3
+
+ne peut être déterminé, la référence est le terrain naturel environnant.
 
 14
 
 701.11
 
-2 La surface brute des planchers est égale à la somme des surfaces de
+6 Si les opérations visées à l’alinéa 3 ont été effectuées depuis plus de
 
-chaque niveau au-dessous et au-dessus du sol, murs et parois dans leur
-section horizontale compris. Ne sont pas comptés :
-a) les caves, greniers et galetas;
-b) les chaufferies et les soutes à combustibles, les buanderies et
-séchoirs des logements, ainsi que les abris de protection civile;
-c) les machineries d'ascenseurs, les installations de ventilation et de
-climatisation;
-d) les locaux communautaires des ensembles d'habitation;
-e) les garages pour véhicules à moteur, bicyclettes et voitures d'enfants
-qui servent aux habitants, aux travailleurs et aux visiteurs;
-f) les aires de circulation telles que couloirs, escaliers, ascenseurs
-desservant exclusivement des surfaces non directement utiles;
-g) les toitures-terrasses ouvertes sur un côté au moins ainsi que les
-jardins d'hiver, serres et vérandas chauffés par une autre source
-d'énergie;
-h) les balcons et loggias ouverts;
-i) les locaux commerciaux de stockage souterrains qui ne sont ni
-ouverts au public, ni dotés de places de travail.
-3 Pour les pièces mansardées, la surface est calculée à 1,5 m au-dessus
+dix ans et que la hauteur du terrain aménagé correspond à celle des
+parcelles voisines, on considère le terrain aménagé comme terrain
+naturel.
+7 Pour des motifs liés à l’aménagement du territoire ou à l’équipement, le
 
-du plancher.
-3. Taux
-d'occupation
+terrain de référence peut être déterminé différemment dans le cadre
+d’une procédure de planification ou d’autorisation de construire.
+2. Constructions
+a) Bâtiments
 
-Art. 50 1 Le taux d'occupation est le rapport entre l'emprise au sol des
-bâtiments et la surface constructible du terrain. Il peut être déterminé
-séparément pour les bâtiments principaux et pour les annexes.
-2 Les parties de bien-fonds comportant des bâtiments souterrains sont
+Art. 499) Un bâtiment est une construction immobilière pourvue d’une
+toiture fixe et généralement fermée abritant des personnes, des animaux
+ou des choses.
 
-réputées non bâties lorsque les bâtiments n'affleurent pas et qu'on ne
-remarque que leur accès et leur entrée.
-4. Surface
-déterminante du
-bien-fonds
+b) Petite
+construction
 
-Art. 51 1 La surface déterminante du bien-fonds est la surface des
-parcelles ou parties de parcelles, situées à l'intérieur de la zone à bâtir,
-faisant l'objet de la demande de permis de construire. Ne sont pas
-comptés :
-a) les routes de l'équipement de base figurant dans des projets pour
-lesquels la procédure légale est engagée ou achevée;
-b) les forêts et les cours d'eau;
-c) les parties de bien-fonds ayant une autre affectation.
-2 Dans leurs prescriptions, les communes peuvent prévoir que les zones
+Art. 509) Une petite construction est une construction non accolée à un
+bâtiment, qui ne dépasse pas 60 m2 de surface de plancher et 4 m de
+hauteur totale, et qui ne comprend que des surfaces utiles secondaires.
 
-vertes et les zones d'utilité publique seront imputables à la surface
-déterminante, dans la mesure où elles servent à la détente.
+c) Annexe
+
+Art. 519) Une annexe est une construction accolée à un bâtiment, qui ne
+dépasse pas 60 m2 de surface de plancher et 4 m de hauteur totale, et
+qui ne comprend que des surfaces utiles secondaires.
+
+d) Construction
+souterraine
+
+Art. 529) Une construction souterraine est une construction qui, à
+l'exception de l’accès et des garde-corps, se trouve entièrement audessous du terrain de référence ou du terrain excavé.
+
+e) Construction
+partiellement
+souterraine
+
+Art. 539) Une construction partiellement souterraine est une construction
+qui ne dépasse pas 1,20 m au-dessus du terrain de référence ou du
+terrain excavé.
+
+3. Eléments de
+bâtiments
+a) Plan des
+façades
+
+Art. 549) 1 Le plan des façades est la surface enveloppant le bâtiment,
+définie par les lignes verticales comprises entre les angles extérieurs du
+corps de bâtiment.
+2 Les plans des façades sont situés au-dessus du terrain de référence.
+3 Les saillies ne sont pas prises en considération.
+
+b) Pied de
+façade
+
+Art. 559) Le pied de façade est l'intersection entre le plan de la façade et
+le terrain de référence.
 
 15
 
 701.11
 
-5. Report de
-l'indice
-d'utilisation
+c) Projection du
+pied de façade
 
-Art. 52 1 Le report d'indice d'utilisation consiste dans le transfert total ou
-partiel, sur une ou plusieurs autres parcelles contiguës, de l'indice
-applicable à une ou plusieurs parcelles données. L'indice calculé sur
-l'ensemble de ces parcelles ne doit pas dépasser la valeur admise pour
-la zone par la réglementation communale.
+Art. 569) La projection du pied de façade correspond à la représentation
+du pied de façade sur le plan cadastral.
+
+d) Saillies
+
+Art. 579) Les saillies sont les parties saillantes du plan de façade, à
+l’exception des avant-toits, dont la profondeur n'excède pas 1,20 m et
+dont la largeur n'excède pas 30 % de la largeur du plan de façade
+considéré.
+
+4. Longueur et
+largeur
+a) Longueur du
+bâtiment
+
+Art. 589) La longueur du bâtiment est le côté le plus long du plus petit
+rectangle dans lequel s’inscrit la projection du pied de façade.
+
+b) Largeur du
+bâtiment
+
+Art. 599) La largeur est le côté le plus court du plus petit rectangle dans
+lequel s’inscrit la projection du pied de façade.
+
+5. Hauteurs
+a) Généralités
+
+Art. 609) 1 A défaut de prescriptions communales, les hauteurs des
+constructions sont fixées par le décret concernant le règlement-norme
+sur les constructions (DRN)4).
+2 Les communes peuvent définir :
+
+a) la hauteur totale;
+b) la hauteur de façade.
+b) Hauteur totale
+
+Art. 619) 1 La hauteur totale est la plus grande hauteur entre le point le
+plus haut de la charpente du toit, mesurée à l’aplomb du terrain de
+référence.
 2
 
-Le report d'indice d'utilisation s'effectue généralement dans le cadre
-d'un plan spécial. A défaut, il est mentionné au registre foncier.
-6. Manières de
+Aucune partie de construction ne doit dépasser la hauteur totale
+admissible, à l'exception des cheminées, ventilations et superstructures
+techniques de minime importance.
+c) Hauteur de
+façade
+
+Art. 629) 1 La hauteur de façade est la plus grande hauteur entre
+l’intersection du plan de la façade et le plan supérieur de la charpente du
+toit mesurée à l’aplomb du pied de façade correspondant.
+2 Dans leur règlement, les communes peuvent compléter les présentes
+
+dispositions en ce qui concerne les terrains fortement en pente et les
+bâtiments différenciés en plan et en élévation.
+
+16
+
+701.11
+
+d) Hauteur du
+mur de combles
+
+Art. 639) La hauteur du mur de combles se mesure entre le niveau du
+sol brut des combles et l’intersection du plan de façade et du plan
+supérieur de la charpente du toit.
+
+e) Vide d'étage
+
+Art. 649) Le vide d'étage est la différence de hauteur entre le plancher et
+le plafond finis, ou entre le plancher fini et la face inférieure des solives
+lorsqu'elles déterminent la hauteur utile.
+
+6. Niveaux
+a) Etages
+
+Art. 659) 1 Les étages sont les niveaux d’un bâtiment, à l’exception du
+sous-sol, des combles et de l’attique.
+2 Le nombre d’étages est compté indépendamment pour chaque corps
+
+de bâtiment.
+b) Sous-sol
+
+Art. 669) Le sous-sol est un niveau dont le plancher fini de l’étage
+supérieur ne dépasse pas en moyenne 1,20 m par rapport au pied de
+façade.
+
+c) Combles
+
+Art. 66a10) Sont considérés comme des combles les niveaux dont la
+hauteur du mur de combles ne dépasse pas 1,50 m.
+
+d) Attique
+
+Art. 66b10) 1 Un attique est un niveau dont deux façades au moins (Sud
+et Ouest) sont en retrait de 2,50 m au moins par rapport au niveau
+inférieur.
+2
+
+Les communes peuvent prévoir dans leur réglementation les
+caractéristiques des niveaux pouvant être considérés comme attiques.
+7. Distances
+a) Distance à la
+limite
+
+Art. 66c10) 1 La distance à la limite est la distance entre la projection du
+pied de façade et la limite de la parcelle.
+2
+
+Lorsque la limite de la zone à bâtir sépare un même bien-fonds, la
+distance se calcule par rapport à la limite de la zone.
+3
+
+Pour les constructions autres que souterraines et partiellement
+souterraines, il y a lieu d'observer les grandes et petites distances à la
+limite telles qu'elles sont fixées par la réglementation communale, à
+défaut par le décret concernant le règlement-norme sur les constructions
+(DRN)4).
+
+17
+
+701.11
+
+4 La grande distance se mesure perpendiculairement à la plus longue
+
+façade ensoleillée. Les petites distances se mesurent aux autres
+façades. En cas de doute, l'autorité délivrant le permis de construire
+désigne la façade sur laquelle se mesure la grande distance.
+5 Ces distances peuvent être augmentées en fonction de la longueur du
+
+bâtiment. Le règlement communal fixe les suppléments de distances.
+b) Distance entre
+bâtiments
+
+Art. 66d10) 1 La distance entre bâtiments est la distance entre les
+projections des pieds de façade de deux bâtiments.
+2
+
+En l'absence de disposition spécifique, la distance entre bâtiments
+correspond à la somme des distances à la limite prescrites pour chacun
+d'eux.
+3
+
+Lorsqu'un bâtiment édifié conformément à d'anciennes dispositions
+légales n'observe pas la distance à la limite prescrite, la distance entre
+bâtiments avec une nouvelle construction est réduite de la longueur
+manquante. L'autorité délivrant le permis de construire peut toutefois
+augmenter la distance entre bâtiments si la durée admissible de l'ombre
+portée (art. 27) s'en trouvait dépassée, soit à l'égard du bâtiment
+construit selon l'ancien droit, soit à l'égard du bâtiment nouveau.
+c) Alignement
+
+Art. 66e10) 1 L'alignement est la limite d’implantation des constructions,
+dictée notamment par des motifs d’urbanisme ou réservant l’espace à
+des installations existantes ou projetées.
+2
+
+Les alignements arrière et les alignements de cour intérieure
+déterminent la profondeur horizontale tolérée pour la construction et les
+dimensions des cours intérieures.
+3 Les alignements accessoires indiquent la ligne jusqu'à laquelle il est
+
+permis de bâtir si les distances à la limite et entre bâtiments prévues par
+le règlement de construction l'autorisent.
+d) Périmètre
+d'évolution
+
+Art. 66f10) Le périmètre d'évolution est la surface constructible délimitée
+dans le cadre d’un plan d’affectation et qui peut s’écarter des règles de
+distances.
+
+e) Petites
+constructions
+et annexes
+
+Art. 66g10) 1 Pour les petites constructions et les annexes, la distance à
+la limite est réduite à 2 m.
+
+18
+
+701.11
+
+2 L'édification d'une petite construction ou d'une annexe à la limite est
+
+autorisée dans les cas suivants :
+a) le propriétaire voisin a déjà construit à la limite de propriété et la
+façade contiguë existante ne présente pas d'ouverture;
+b) les deux propriétaires construisent simultanément;
+c) le propriétaire du fonds adjacent donne son accord par écrit.
+3
+
+La distance entre bâtiments entre une petite construction ou une
+annexe et un autre bâtiment sis sur la même parcelle est libre.
+f) Empiètements
+sur la distance à
+la limite
+
+Art. 66h10) 1 Les avant-toits peuvent empiéter sur la distance à la limite
+ou l'alignement de 1,20 m au plus.
+2
+
+La distance à la limite et les alignements ne s'appliquent pas aux
+saillies.
+3 Pour les constructions souterraines et les constructions partiellement
+
+souterraines, la distance à la limite est de 1 m au moins. Avec l'accord
+écrit du voisin, cette distance peut être réduite en partie ou entièrement.
+4
+
+Les dispositions relatives au droit de voisinage figurant dans la loi
+d'introduction du Code civil suisse (LiCC)5) sont applicables en tant que
+dispositions communales de droit public en ce qui concerne les murs de
+soutènement, les clôtures, les talus, les fosses d'aisances et à fumier.
+g) Constructions
+rapprochées
+
+Art. 66i10) 1 Avec l'accord écrit du voisin, une construction peut être
+autorisée à une distance à la limite inférieure, voire à la limite du bienfonds, si la distance entre bâtiments est observée.
+2 A
+
+défaut du consentement du voisin, une construction nouvelle plus
+rapprochée n'est admise que moyennant une dérogation au sens de
+l'article 25 de la loi sur les constructions et l'aménagement du territoire 1).
+Dans ce cas, la distance à la limite minimale prévue par le droit privé (art.
+63 LiCC5)) doit être observée.
+3
+
+Un changement d'affectation non accompagné de modifications
+extérieures d'un immeuble construit à la limite de la parcelle ne nécessite
+pas l'accord du voisin.
+4 Les dispositions concernant l'ordre contigu ou semi-contigu demeurent
+
+réservées.
+
+19
+
+701.11
+
+8. Mesures
+d'utilisation du
+sol
+a) Surface de
+terrain
+déterminante
+(STd)
+
+Art. 66j10) 1 La surface de terrain déterminante correspond aux terrains
+ou parties de terrains compris dans la zone à bâtir correspondante.
+2 La surface des accès au bâtiment est prise en compte.
+3
+
+Ne sont pas comptées les surfaces relatives au réseau routier
+(principal, collecteur et de desserte).
+b) Indice brut
+d'utilisation du
+sol (IBUS)
+
+Art. 66k10) 1 L'indice brut d'utilisation du sol est le rapport entre la
+somme des surfaces de plancher (SP) et la surface de terrain
+déterminante (STd).
+2
+
+La somme des surfaces de plancher se compose des éléments
+suivants :
+a) surface utile principale (SUP);
+b) surface utile secondaire (SUS);
+c) surfaces de dégagement (SD);
+d) surfaces de construction (SC);
+e) surfaces d’installations (SI).
+3 Les surfaces dont le vide d’étage est inférieur à 1,50 m ne sont pas
+
+prises en compte.
+c) Report de
+l'IBUS
+
+Art. 66l10) 1 Le report de l'indice brut d'utilisation du sol consiste dans le
+transfert total ou partiel, sur une ou plusieurs autres parcelles contiguës,
+de l'indice applicable à une ou plusieurs parcelles données. L'indice
+calculé sur l'ensemble de ces parcelles ne doit pas dépasser la valeur
+admise pour la zone par la réglementation communale.
+2
+
+Le report de l'indice brut d'utilisation du sol s'effectue généralement
+dans le cadre d'un plan spécial. A défaut, il est mentionné au registre
+foncier.
+d) Intensité
+d'utilisation du
+sol
+
+Art. 66m10) 1 Les communes définissent l'intensité minimale d'utilisation
+du sol au moyen de l'indice brut d'utilisation du sol.
+2
+
+A défaut de prescriptions communales, les mesures de police des
+constructions (distances, dimensions des bâtiments) définissent
+l'intensité maximale d'utilisation du sol.
+
+20
+
+701.11
+
+9. Manières de
 bâtir
 a) Généralités
 
-Art. 53 1 L'ordre des constructions est déterminé par le plan de zones
-communal. Il peut être :
+Art. 66n10) 1 L'ordre des constructions est déterminé par le plan de
+zones communal. Il peut être :
 a) non-contigu;
 b) contigu.
 2
@@ -910,230 +1207,34 @@ Les communes peuvent prescrire un autre ordre de construction,
 notamment l'ordre semi-contigu.
 b) Ordre noncontigu
 
-Art. 54 1 Dans l'ordre non-contigu, les constructions doivent respecter
-les distances prescrites à la limite et entre les bâtiments.
+Art. 66o10) 1 Dans l'ordre non-contigu, les constructions doivent
+respecter les distances à la limite et les distances entre bâtiments.
 2 L'ordre non-contigu est illustré par le schéma suivant :
 
 3 A moins qu'elles ne soient fixées dans un plan spécial, les distances à
 
 une route publique sont celles prescrites par l'article 6 de la loi sur les
-constructions et l'aménagement du territoire.
-
-16
-
-701.11
-
+constructions et l'aménagement du territoire1).
 c) Ordre contigu
 
-Art. 55 1 Dans l'ordre contigu, les constructions sont implantées, en
+Art. 66p10) 1 Dans l'ordre contigu, les constructions sont implantées, en
 règle générale, en limite de propriété. Le règlement communal ou un
 plan spécial fixe les principales prescriptions, notamment les
-alignements, les profondeurs des bâtiments, les gabarits verticaux, les
-distances à observer pour les bâtiments ou parties de bâtiments non
-construits en limite de propriété.
+alignements, les profondeurs des bâtiments, les hauteurs totales, les
+hauteurs de façade, les distances à observer pour les bâtiments ou
+parties de bâtiments non construits en limite de propriété.
+
+21
+
+701.11
+
 2 L'ordre contigu est illustré par le schéma suivant :
 
-7. Calcul des
-distances
-a) Distances par
-rapport à la limite
-du bien-fonds
+10. Schémas
 
-Art. 56 1 Pour les ouvrages en saillie du sol naturel, il y a lieu d'observer
-les grandes et petites distances à la limite telles qu'elles sont fixées par
-la réglementation communale, à défaut par le décret concernant le
-règlement-norme sur les constructions (DRN)4).
-2
-
-La distance à la limite est la distance la plus courte, calculée à
-l'horizontale, séparant la paroi extérieure de l'ouvrage de la limite du
-bien-fonds.
-3 La grande distance se mesure perpendiculairement à la plus longue
-
-façade ensoleillée. Les petites distances se mesurent aux autres
-façades. En cas de doute, l'autorité délivrant le permis de construire
-désigne la façade sur laquelle se mesure la grande distance.
-4 Ces distances peuvent être augmentées en fonction de la longueur du
-
-bâtiment. Le règlement communal fixe les suppléments de distances.
-b) Distances par
-rapport à la limite
-de la zone à bâtir
-
-Art. 57 Lorsque la limite de la zone à bâtir sépare un même bien-fonds,
-les distances se calculent par rapport à la limite de la zone.
-
-17
-
-701.11
-
-c) Distance entre
-bâtiments
-
-Art. 58 1 La distance entre bâtiments doit correspondre au moins à la
-somme des distances à la limite prescrite pour chacun d'eux. La distance
-entre bâtiments construits sur un même bien-fonds se mesure comme si
-une limite de propriété passait entre eux.
-2
-
-La distance entre une nouvelle construction et un bâtiment édifié
-conformément à d'anciennes dispositions légales qui n'observe pas la
-distance à la limite prescrite est réduite de la longueur manquante.
-L'autorité délivrant le permis de construire peut toutefois augmenter la
-distance entre bâtiments si la durée admissible de l'ombre portée
-(art. 27) s'en trouvait dépassée, soit à l'égard du bâtiment construit selon
-l'ancien droit, soit à l'égard du bâtiment nouveau.
-d) Constructions
-annexes
-
-Art. 59 1 Pour les constructions à un niveau, édifiées en annexes ou en
-contiguïté et qui ne sont pas destinées au séjour permanent d'hommes
-ou d'animaux, il suffit d'observer, sur tous les côtés, une distance à la
-limite de 2 m, pour autant que la hauteur moyenne de ces ouvrages ne
-dépasse pas 4 m et que la superficie du plancher ne soit pas supérieure
-à 60 m2.
-2
-
-L'édification d'une construction annexe à la limite est autorisée aux
-conditions suivantes :
-a) le propriétaire voisin a déjà construit à la limite de propriété et la
-façade contiguë existante ne présente pas d'ouverture;
-b) les deux propriétaires construisent simultanément;
-c) le propriétaire du fonds adjacent donne son accord par écrit.
-3 La distance entre un bâtiment annexe et un bâtiment principal sis sur la
-
-même parcelle est libre.
-e) Empiètements
-sur la distance à
-la limite
-
-Art. 60 1 Les parties saillantes de bâtiments telles qu'avant-toits, perrons
-et balcons, etc. (ouverts ou fermés sur les côtés) ne peuvent empiéter
-que de 1,2 m au plus sur la distance à la limite ou l'alignement.
-2
-
-Pour les constructions édifiées sous le sol naturel, et jusqu'à une
-hauteur de 1,2 m, la distance aux limites est de 1 m au moins. Avec
-l'accord écrit du voisin, cette distance peut être réduite en partie ou
-entièrement.
-3
-
-Les dispositions relatives au droit de voisinage figurant dans la loi
-d'introduction du Code civil suisse (LiCC)5) sont applicables en tant que
-dispositions communales de droit public en ce qui concerne les murs de
-soutènement, les clôtures, les talus, les fosses d'aisances et à fumier.
-
-18
-
-701.11
-
-f) Constructions
-rapprochées
-
-Art. 61 1 Avec l'accord écrit du voisin, une construction peut être
-autorisée à une distance à la limite inférieure, voire à la limite du bienfonds si la distance réglementaire entre bâtiments est observée.
-2 A
-
-défaut du consentement du voisin, une construction nouvelle plus
-rapprochée n'est admise que moyennant une dérogation au sens de
-l'article 25 de la loi sur les constructions et l'aménagement du territoire.
-Dans ce cas, la distance minimale de droit privé (art. 63 LiCC) doit être
-observée.
-3
-
-Un changement d'affectation non accompagné de modifications
-extérieures d'un immeuble construit à la limite ne nécessite pas l'accord
-du voisin.
-4 Les dispositions concernant l'ordre contigu ou semi-contigu demeurent
-
-réservées.
-8. Terrain naturel
-
-Art. 62 1 On entend par terrain naturel la parcelle à bâtir telle qu'elle
-existe avant le début des travaux de construction.
-2 S'il est établi que la surface de la parcelle à bâtir a été surélevée par
-
-des remblais, on considère comme terrain naturel le terrain tel qu'il se
-présentait avant le remblayage.
-3 Si le remblai a été effectué sur la base d'un permis de construire, les
-
-conditions de celui-ci déterminent le terrain naturel.
-4 Si le remblai a été effectué depuis plus de dix ans et que la hauteur du
-
-terrain aménagé correspond à celle des parcelles voisines, on considère
-le terrain remblayé comme terrain naturel.
-5
-
-Les règles ci-dessus s'appliquent également lorsque le terrain a été
-creusé.
-9. Niveaux,
-définition
-
-Art. 63 1 On compte comme niveaux complets le rez-de-chaussée et les
-étages supérieurs.
-2 Le sous-sol compte comme niveau complet :
-
-a) lorsque la surface au sol des locaux d'habitation ou de travail
-représente plus de 50 % de la surface brute du plancher d'un niveau
-normal;
-
-19
-
-701.11
-
-b) en ordre non-contigu si, sur une façade au moins, il dépasse en
-moyenne le terrain aménagé d'une hauteur de plus de 1,2 m mesurée
-jusqu'à l'arête supérieure du plancher du rez-de-chaussée. Il n'est
-pas tenu compte des creusages pour les entrées de maisons ou de
-garages pour autant que la longueur des creusages, mesurée sur la
-façade, ne dépasse pas la moitié de la longueur de celle-ci.
-3
-
-Les combles comptent comme niveau complet lorsque la hauteur
-mesurée entre le plancher fini et l'arête supérieure du chevron dans le
-plan de la façade est supérieure à 1,50 m.
-4
-
-Dans leur règlement, les communes peuvent limiter ou interdire
-l'aménagement des combles.
-10. Hauteurs
-a) Généralités
-
-Art. 64 1 A défaut de prescriptions communales, les hauteurs des
-constructions sont fixées par le décret concernant le règlement-norme
-sur les constructions (DRN).
-2 Les communes peuvent définir :
-
-a) la hauteur totale;
-b) la hauteur à l'intersection de la façade et de la toiture.
-b) Hauteur totale
-
-Art. 65 1 La hauteur totale admissible est délimitée par un plan parallèle
-au terrain naturel mesurée à la verticale de celui-ci.
-2
-
-Aucune partie de construction ne doit dépasser la hauteur totale
-admissible, à l'exception des cheminées, ventilations et superstructures
-techniques de minime importance.
-3 Le calcul de la hauteur totale est illustré par le schéma suivant :
-
-20
-
-701.11
-
-c) Hauteur
-
-Art. 66 1 La hauteur à l'intersection de la façade et de la toiture se
-mesure au milieu des façades, entre le terrain naturel et l'arête
-supérieure du chevron (dans le plan de la façade pour les toits inclinés,
-entre le sol naturel et l'acrotère pour les toits plats).
-2 Dans leur règlement, les communes peuvent compléter les présentes
-
-dispositions en ce qui concerne les terrains fortement en pente et les
-bâtiments différenciés en plan et en élévation.
-3 Le calcul de la hauteur à l'intersection de la façade et de la toiture est
-
-illustré par le schéma suivant :
+Art. 66q10) Les schémas figurant dans l'annexe n° 2 de l'accord
+intercantonal du 22 septembre 2005 harmonisant la terminologie dans le
+domaine des constructions11) sont applicables pour le surplus.
 
 11. Registre des
 résidences
@@ -1162,7 +1263,7 @@ Est considéré comme logement de vacances la maison ou
 l'appartement offert dans un catalogue de vacances pour des périodes
 de vacances.
 
-21
+22
 
 701.11
 
@@ -1219,7 +1320,7 @@ communale prend contact avec le Service de l'aménagement du territoire
 qui lui fournit les directives détaillées nécessaires à l'exécution des
 travaux.
 
-22
+23
 
 701.11
 
@@ -1284,8 +1385,7 @@ c) les voies cyclables;
 d) les autres réseaux essentiels au fonctionnement du système;
 e) la gestion des finances liées à la réalisation de l'équipement (plan
 financier).
-
-23
+24
 
 701.11
 
@@ -1338,7 +1438,7 @@ Art. 79 Les plans et directives des communes doivent pouvoir être
 consultés par quiconque et en tout temps auprès du service communal
 compétent et du Service cantonal de l'aménagement du territoire.
 
-24
+25
 
 701.11
 
@@ -1395,7 +1495,7 @@ procès-verbal résume l'essentiel des positions en présence et indique, en
 conclusion, si l'opposition est retirée ou maintenue. Le procès-verbal doit
 être contresigné par les participants.
 
-25
+26
 
 701.11
 
@@ -1458,7 +1558,7 @@ d'importance des plans et prescriptions sans procéder à un dépôt public.
 d'opposition de dix jours aux propriétaires fonciers qui n'ont pas donné
 leur accord écrit à la modification.
 
-26
+27
 
 701.11
 
@@ -1511,7 +1611,7 @@ auprès des communes, des associations et organisations d'importance
 cantonale concernées par l'aménagement du territoire.
 2 La population est régulièrement informée des études entreprises.
 
-27
+28
 
 701.11
 
@@ -1566,12 +1666,12 @@ Art. 93 Le Département de l'Environnement et de l'Equipement publie
 régulièrement l'état de la coordination ainsi que la mise à jour du plan
 directeur cantonal.
 
-28
+29
 
 701.11
 
-CHAPITRE XIV : Dispositions finales
-1. Abrogation du
+CHAPITRE XIV : Dispositions transitoire finales9)
+Abrogation du
 droit en vigueur
 
 Art. 94 Sont abrogées :
@@ -1579,7 +1679,20 @@ a) l'ordonnance du 6 décembre 1978 sur les constructions;
 b) l'ordonnance du 6 décembre 1978 concernant la construction de
 centres d'achat.
 
-2. Entrée en
+Dispositions
+transitoires
+relatives à la
+modification du
+19 janvier 2021
+
+Art. 94a10) 1 Les communes adaptent leur réglementation sur les
+constructions à la modification du 19 janvier 2021 jusqu'au 31 décembre
+2024.
+2 Le nouveau droit n'est applicable que dans les communes ayant adapté
+
+leur réglementation. L'ancien droit reste applicable dans les autres
+communes.
+Entrée en
 vigueur
 
 Art. 95 La présente ordonnance entre en vigueur le 1er août 1990.
@@ -1591,28 +1704,24 @@ Le président : François Mertenat
 Le vice-chancelier : Jean-Claude Montavon
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-8)
 
 RSJU 701.1
 RS 814.41
-RS 210
-RSJU 701.31
-RSJU 211.1
-RS 700.1
-Nouvelle teneur selon le ch. I de l'ordonnance du 8 septembre 2020, en vigueur
+3) RS 210
+4) RSJU 701.31
+5) RSJU 211.1
+6) RS 700.1
+7) Nouvelle teneur selon le ch. I de l'ordonnance du 8 septembre 2020, en vigueur
 depuis le 1er janvier 2021
-Introduit par le ch. I de l'ordonnance du 8 septembre 2020, en vigueur depuis le
+8) Introduit par le ch. I de l'ordonnance du 8 septembre 2020, en vigueur depuis le
 1er janvier 2021
-
-29
-
-701.11
+9) Nouvelle teneur selon le ch. I de l'ordonnance du 19 janvier 2021 portant adaptation
+de la législation cantonale à l'accord intercantonal harmonisant la terminologie dans
+le domaine des constructions, en vigueur depuis le 1er mars 2021
+10) Introduit par le ch. I de l'ordonnance du 19 janvier 2021 portant adaptation de la
+législation cantonale à l'accord intercantonal harmonisant la terminologie dans le
+domaine des constructions, en vigueur depuis le 1er mars 2021
+11) RSJU 701.91
+2)
 
 30
