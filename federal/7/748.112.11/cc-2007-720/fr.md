@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/720"
 title: "Ordonnance du 28 septembre 2007 sur les émoluments de l'Office fédéral de l'aviation civile (OEmol-OFAC)"
 short: "OEmol-OFAC"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-720-20190101-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2007-720-20210301-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments de l’Office fédéral de l’aviation civile
 
 (OEmol-OFAC)
 
-du 28 septembre 2007 (Etat le 1<sup>er</sup> janvier 2019)
+du 28 septembre 2007 (Etat le 1<sup>er</sup> mars 2021)
 
 Le Conseil fédéral suisse,
 
@@ -49,9 +49,9 @@ Toute personne qui provoque une décision de l’OFAC ou sollicite une prestatio
 
 ###### Art. 4 Exemption d’émoluments
 
-<sup>1</sup> Aucun émolument n’est perçu pour l’octroi de concessions ni pour la délivrance d’autorisations aux entreprises étrangères de transport aérien, pour autant que l’Etat étranger concerné accorde la réciprocité à la Confédération.
+<sup>1</sup> Aucun émolument n’est perçu pour l’octroi de concessions ni pour la délivrance d’autorisations aux entreprises étrangères de transport aérien, pour autant que l’État étranger concerné accorde la réciprocité à la Confédération.
 
-<sup>2</sup> Lorsqu’un Etat tiers ou les Nations Unies empruntent l’espace aérien suisse, l’autorisation particulière qui leur est délivrée ne donne pas lieu à la perception d’un émolument, pour autant que l’Etat tiers accorde la réciprocité.
+<sup>2</sup> Lorsqu’un État tiers ou les Nations Unies empruntent l’espace aérien suisse, l’autorisation particulière qui leur est délivrée ne donne pas lieu à la perception d’un émolument, pour autant que l’État tiers accorde la réciprocité.
 
 ###### Art. 5 Calcul des émoluments
 
@@ -85,7 +85,7 @@ Le Département fédéral de l’environnement, des transports, de l’énergie 
 
 Sont réputés débours, outre les frais visés à l’art. 6 OGEmol[^8]:
 
-- a.[^9] …
+- a.[^9] ...
 - b. les frais occasionnés par l’administration de la preuve, par des examens spéciaux, par des expertises scientifiques ou par la réunion de documentation ou de matériel;
 - c. les frais occasionnés par des évaluations et des prises de position des organes communaux, cantonaux et fédéraux requises en application des dispositions du droit aérien;
 - d. les frais extraordinaires engagés pour la formation d’inspecteurs de l’OFAC, notamment en vue de l’inscription au registre matricule de types particuliers d’aéronefs;
@@ -124,7 +124,7 @@ Sont réputés débours, outre les frais visés à l’art. 6 OGEmol[^8]:
 
 # Section 2 Aéronefs et appareils aéronautiques
 
-###### Art. 14 Certificats de type
+###### Art. 14[^11] Certificats de type
 
 <sup>1</sup>
 
@@ -132,30 +132,31 @@ Sont perçus directement par l’AESA:
 
 - a. les émoluments relatifs aux examens de type en vue de l’octroi de certificats de type, de certificats de type restreints ou de certificats de type supplémentaires;
 - b. les émoluments relatifs aux admissions de modifications et de réparations;
-- c. la redevance annuelle pour les titulaires de certificats de type ou de certificats de type restreints.[^11]
+- c. la redevance annuelle pour les titulaires de certificats de type ou de certificats de type restreints.
 
-<sup>2</sup> Les émoluments relatifs aux certificats de type, aux autres certificats et aux admissions pour les aéronefs qui n’entrent pas dans la compétence de l’AESA, calculés en fonction du temps consacré, sont perçus par l’OFAC. Ils sont compris dans le cadre tarifaire suivant:[^12]
+<sup>2</sup> Les émoluments relatifs aux certificats de type, aux autres certificats et aux admissions pour les aéronefs qui n’entrent pas dans la compétence de l’AESA, calculés en fonction du temps consacré, sont perçus par l’OFAC. Ils sont compris dans le cadre tarifaire suivant:
 
-|  | Emolument<br>minimal<br>Fr. | Emolument<br>maximal<br>Fr. |
+|  | Émolument <br>minimal<br>Fr. | Émolument<br>maximal<br>Fr. |
 |---|---|---|
-| a. pour les certificats de type d’aéronefs à moteur construits par des amateurs | 2 000.– | 10 000.– |
-| b. pour les certificats de type de planeurs (avec ou sans moteur) et de ballons construits par des amateurs | 1 000.– | 5 000.– |
-| c. pour les certificats de type d’autres aéronefs | 10 000.– | 700 000.– |
-| d. pour les certificats de type de moteurs et d’hélices | 1 000.– | 150 000.– |
-| e.[^13] pour les certificats de type supplémentaires et les grandes réparations d’aéronefs, de moteurs et d’hélices, ainsi que pour les certificats de parties et d’équipements d’aéronefs | 200.– | 50 000.– |
-| f. pour les admissions de petites modifications et de petites réparations | 200.– | 20 000.– |
+| a. pour les certificats d’aéronefs de construction amateur | 500.– | 150 000.– |
+| b. pour les certificats de type d’autres aéronefs | 1 000.– | 700 000.– |
+| c. pour les certificats de type de moteurs et d’hélices | 1 000.– | 150 000.– |
+| d. pour les modifications majeures, comme une extension du certificat de type ou un certificat de type supplémentaire, et les réparations majeures d’un aéronef, d’un moteur ou d’une hélice et pour la certification d’éléments d’aéronef et d’équipements servant au maintien de la navigabilité | 200.– | 50 000.– |
+| e. pour les admissions de modifications et réparations mineures | 200.– | 20 000.– |
+| f. pour le maintien annuel de la navigabilité d’un type | 200.– | 100 000.– |
+| g. pour l’approbation des conditions de vol liées à une autorisation de vol | 200.– | 180 000.– |
 
-<sup>3</sup> L’émolument relatif aux examens d’autres appareils aéronautiques ou de simulateurs, calculé en fonction du temps consacré, est de 1000 francs au moins et de 150 000 francs au plus.
+<sup>3</sup> L’émolument relatif aux examens d’autres appareils aéronautiques, calculé en fonction du temps consacré, est de 1000 francs au moins et de 150 000 francs au plus.
 
 ###### Art. 15 Examens de navigabilité
 
 <sup>1</sup> Les émoluments relatifs à des examens d’entrée, à des examens ultérieurs périodiques ou extraordinaires, à des examens en vue de l’exportation d’un aéronef, à des examens de reproduction et à des examens partiels de reproduction, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:
 
-|  | Emolument<br>minimal<br>Fr. | Emolument<br>maximal<br>Fr. |
+|  | Émolument<br>minimal<br>Fr. | Émolument<br>maximal<br>Fr. |
 |---|---|---|
-| [tab]a.[^14] pour les avions d’un poids au décollage inférieur ou égal à 5700 kg et pour les hélicoptères monomoteurs | 360.– | 8 000.– |
-| b.[^15] pour les avions d’un poids au décollage supérieur à 5700 kg et pour les hélicoptères multimoteurs | 1000.– | 30 000.– |
-| [tab]c.[^16] pour les planeurs et les ballons | 200.– | 2 000.– |
+| [tab]a.[^12] pour les avions d’un poids au décollage inférieur ou égal à 5700 kg et pour les hélicoptères monomoteurs | 360.– | 8 000.– |
+| b.[^13] pour les avions d’un poids au décollage supérieur à 5700 kg et pour les hélicoptères multimoteurs | 1000.– | 30 000.– |
+| [tab]c.[^14] pour les planeurs et les ballons | 200.– | 2 000.– |
 | d. pour les autres aéronefs, les moteurs non montés, les hélices et les autres objets d’équipement | 300.– | 2 000.– |
 
 <sup>2</sup> Un supplément jusqu’à concurrence de 20 % de l’émolument maximal peut être perçu si l’examen occasionne une charge de travail extraordinaire, eu égard notamment à la complexité des systèmes (avionique) de l’aéronef.
@@ -172,9 +173,9 @@ Sont perçus directement par l’AESA:
 | b. pour l’inscription: |  |
 | 1. d’un planeur, d’un motoplaneur et d’un ballon | 300.– |
 | 2. d’un aéronef d’un poids au décollage inférieur ou égal à 5700 kg ou d’un hélicoptère monomoteur | 400.– |
-| 3. d’un aéronef d’un poids au décollage supérieur à 5700 kg ou d’un hélicoptère multimoteur | 600.– |
+| 3.[^15] d’un aéronef d’un poids au décollage supérieur à 5700 kg ou d’un hélicoptère multimoteur | 800.– |
 | c. pour l’établissement et le renouvellement d’un certificat d’examen de navigabilité ou d’une attestation d’examen | 110.– |
-| d. pour l’établissement d’une attestation officielle de radiation du registre matricule ou d’absence d’inscription | 110.– |
+| d.[^16] pour l’établissement d’une attestation officielle de radiation du registre matricule ou d’absence d’inscription | 60.– |
 | e. pour l’établissement d’un certificat de navigabilité, d’un certificat de navigabilité restreint ou d’une autorisation de vol | 60.– |
 
 <sup>2</sup> La moitié de l’émolument fixé à l’al. 1, let. b, est perçue pour la radiation ainsi que pour l’inscription d’un changement de propriétaire ou d’exploitant.
@@ -187,7 +188,7 @@ Sont perçus directement par l’AESA:
 
 <sup>6</sup> L’émolument relatif à l’examen et à l’approbation d’un programme de maintenance, calculé en fonction du temps consacré, est de 90 francs au moins et de 7000 francs au plus.[^18]
 
-<sup>7</sup> Un émolument est perçu chaque année pour les actes de surveillance courants d’un aéronef inscrit dans le registre matricule. Cet émolument annuel, dû au début de l’année civile, est le suivant:
+<sup>7</sup> Un émolument est perçu chaque année pour les actes de surveillance courants d’un aéronef inscrit dans le registre matricule. Cet émolument annuel, dû à la fin de l’année civile, est le suivant:[^19]
 
 |  | Fr. |
 |---|---|
@@ -195,11 +196,11 @@ Sont perçus directement par l’AESA:
 | b. pour tout autre aéronef d’un poids au décollage inférieur ou égal à 5700 kg ou pour un hélicoptère monomoteur | 300.– |
 | c. pour tout autre aéronef d’un poids au décollage supérieur à 5700 kg ou pour un hélicoptère multimoteur | 600.– |
 
-<sup>8</sup> La moitié de l’émolument fixé à l’al. 7 est perçue en cas de dépôt des papiers de bord pendant une année civile complète et en cas de radiation d’un aéronef au cours des six premiers mois de l’année civile.[^19]
+<sup>8</sup> La moitié de l’émolument fixé à l’al. 7 est perçue lorsque les papiers de bord sont déposés pendant une durée ininterrompue de six mois au moins ou en cas de radiation d’un aéronef au cours des six premiers mois de l’année civile.[^20]
 
-<sup>9</sup> La moitié de l’émolument fixé à l’al. 7 est perçue en cas d’inscription d’un aéronef au cours des six premiers mois de l’année civile. Aucun émolument n’est perçu en cas d’inscription après les six premiers mois de l’année civile.[^20]
+<sup>9</sup> La moitié de l’émolument fixé à l’al. 7 est perçue en cas d’inscription d’un aéronef au cours des six premiers mois de l’année civile. Aucun émolument n’est perçu en cas d’inscription après les six premiers mois de l’année civile.[^21]
 
-###### Art. 17[^21] Organisme de conception d’aéronefs et démonstration de la capacité de conception
+###### Art. 17[^22] Organisme de conception d’aéronefs et démonstration de la capacité de conception
 
 <sup>1</sup> Sont perçus directement par l’AESA les émoluments relatifs à l’agrément et à la surveillance d’un organisme de conception d’aéronefs ainsi qu’à la certification de la capacité de conception au moyen de procédures alternatives.
 
@@ -207,14 +208,14 @@ Sont perçus directement par l’AESA:
 
 ###### Art. 18 Organisme de production d’aéronefs
 
-<sup>1</sup> Les émoluments relatifs à l’agrément d’un organisme de production d’aéronefs, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:[^22]
+<sup>1</sup> Les émoluments relatifs à l’agrément d’un organisme de production d’aéronefs, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:[^23]
 
-|  | Emolument<br>minimal<br>Fr. | Emolument<br>maximal<br>Fr. |
+|  | Émolument<br>minimal<br>Fr. | Émolument<br>maximal<br>Fr. |
 |---|---|---|
 | a. pour l’octroi | 2000.– | 150 000.– |
-| b.[^23] pour l’extension ou la modification | 200.– | 150 000.– |
-| c.[^24] pour la surveillance courante (par prestation) | 200.– | 50 000.– |
-| d.[^25] pour les inspections extraordinaires | 200.– | 50 000.– |
+| b.[^24] pour l’extension ou la modification | 200.– | 150 000.– |
+| c.[^25] pour la surveillance courante (par prestation) | 200.– | 50 000.– |
+| d.[^26] pour les inspections extraordinaires | 200.– | 50 000.– |
 
 <sup>2</sup> Le traitement de la demande d’approbation du manuel d’exploitation et l’examen de l’organisme sont compris dans l’émolument.
 
@@ -227,16 +228,16 @@ Un émolument calculé en fonction du temps consacré sans cadre tarifaire est p
 
 ###### Art. 19 Organisme de maintenance d’aéronefs
 
-<sup>1</sup> Les émoluments relatifs à l’agrément d’un organisme de maintenance d’aéronefs, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:[^26]
+<sup>1</sup> Les émoluments relatifs à l’agrément d’un organisme de maintenance d’aéronefs, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:[^27]
 
-|  | Emolument<br>minimal<br>Fr. | Emolument<br>maximal<br>Fr. |
+|  | Émolument<br>minimal<br>Fr. | Émolument<br>maximal<br>Fr. |
 |---|---|---|
 | a. pour l’octroi | 2000.– | 150 000.– |
-| b.[^27] pour l’extension ou la modification | 200.– | 150 000.– |
-| c.[^28] pour la surveillance courante (par prestation) | 200.– | 50 000.– |
-| d.[^29] pour les inspections extraordinaires | 200.– | 50 000.– |
+| b.[^28] pour l’extension ou la modification | 200.– | 150 000.– |
+| c.[^29] pour la surveillance courante (par prestation) | 200.– | 50 000.– |
+| d.[^30] pour les inspections extraordinaires | 200.– | 50 000.– |
 
-<sup>2</sup> Le traitement de la demande d’approbation du manuel d’exploitation, l’examen de l’organisme et les frais supplémentaires occasionnés par le contrôle des certificats établis par des Etats tiers sont compris dans l’émolument.[^30]
+<sup>2</sup> Le traitement de la demande d’approbation du manuel d’exploitation, l’examen de l’organisme et les frais supplémentaires occasionnés par le contrôle des certificats établis par des États tiers sont compris dans l’émolument.[^31]
 
 <sup>3</sup>
 
@@ -247,26 +248,26 @@ Un émolument calculé en fonction du temps consacré sans cadre tarifaire est p
 
 ###### Art. 20 Organisme de gestion du maintien de la navigabilité
 
-<sup>1</sup> Les émoluments relatifs à l’agrément d’un organisme de gestion du maintien de la navigabilité, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:[^31]
+<sup>1</sup> Les émoluments relatifs à l’agrément d’un organisme de gestion du maintien de la navigabilité, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:[^32]
 
-|  | Emolument<br>minimal<br>Fr. | Emolument<br>maximal<br>Fr. |
+|  | Émolument<br>minimal<br>Fr. | Émolument<br>maximal<br>Fr. |
 |---|---|---|
 | a. pour l’octroi | 2000.– | 50 000.– |
-| b.[^32] pour l’extension ou la modification | 200.– | 50 000.– |
+| b.[^33] pour l’extension ou la modification | 200.– | 50 000.– |
 | [tab] |  |  |
-| [tab]c.[^33] pour la surveillance courante (par prestation) | 200.– | 20 000.– |
-| [tab]d.[^34] pour les inspections extraordinaires | 200.– | 20 000.– |
+| [tab]c.[^34] pour la surveillance courante (par prestation) | 200.– | 20 000.– |
+| [tab]d.[^35] pour les inspections extraordinaires | 200.– | 20 000.– |
 
 <sup>2</sup> Le traitement de la demande d’approbation des spécifications de la gestion du maintien de la navigabilité et l’examen de l’organisme sont compris dans l’émolument.
 
 <sup>3</sup> Un émolument calculé en fonction du temps consacré sans cadre tarifaire est perçu pour les autorisations spéciales et exceptionnelles.
 
-<sup>4</sup> Les émoluments relatifs à l’agrément d’un organisme de gestion du maintien de la navigabilité pour l’octroi d’un certificat d’examen de navigabilité, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:[^35]
+<sup>4</sup> Les émoluments relatifs à l’agrément d’un organisme de gestion du maintien de la navigabilité pour l’octroi d’un certificat d’examen de navigabilité, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:[^36]
 
-|  | Emolument<br>minimal<br>Fr. | Emolument<br>maximal<br>Fr. |
+|  | Émolument<br>minimal<br>Fr. | Émolument<br>maximal<br>Fr. |
 |---|---|---|
 | a. pour l’octroi | 1000.– | 30 000.– |
-| b.[^36] pour l’extension | 200.– | 30 000.– |
+| b.[^37] pour l’extension | 200.– | 30 000.– |
 
 # Section 3 Registre des aéronefs
 
@@ -275,6 +276,28 @@ Un émolument calculé en fonction du temps consacré sans cadre tarifaire est p
 <sup>1</sup> L’émolument perçu pour l’inscription d’un aéronef au registre des aéronefs dépend de la masse maximale admissible au décollage. Il est de 9 francs par 100 kg.
 
 <sup>2</sup> Le cadre tarifaire applicable va de 195 à 10 320 francs.
+
+###### Art. 21a[^38] Organisme chargé de tâches combinées de navigabilité
+
+<sup>1</sup> Les émoluments relatifs à l’agrément d’un organisme chargé de tâches combinées de navigabilité, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:
+
+|  | Émolument<br>minimal<br>Fr. | Émolument<br>maximal<br>Fr. |
+|---|---|---|
+| a. pour l’octroi | 2000.– | 50 000.– |
+| b. pour l’extension ou la modification | 200.– | 50 000.– |
+| c. pour la surveillance courante (par prestation) | 200.– | 20 000.– |
+| d. pour les inspections extraordinaires | 200.– | 20 000.– |
+
+<sup>2</sup> Le traitement de la demande d’approbation des spécifications de l’organisme chargé de tâches combinées de navigabilité, et l’examen de l’organisme sont compris dans l’émolument.
+
+<sup>3</sup> Un émolument calculé en fonction du temps consacré sans cadre tarifaire est perçu pour les autorisations spéciales et exceptionnelles.
+
+<sup>4</sup> Les émoluments relatifs à l’agrément d’un organisme chargé de tâches combinées de navigabilité pour l’octroi d’un certificat d’examen de navigabilité, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:
+
+|  | Émolument<br>minimal<br>Fr. | Émolument<br>maximal<br>Fr. |
+|---|---|---|
+| a. pour l’octroi | 1000.– | 30 000.– |
+| b. pour l’extension | 200.– | 30 000.– |
 
 ###### Art. 22 Transfert de propriété
 
@@ -308,110 +331,103 @@ Pour toute autre inscription au registre des aéronefs, un émolument de 1200 fr
 
 # Section 4 Personnel aéronautique, de certification et du service de la navigation aérienne
 
-###### Art. 29[^37] Examens du personnel navigant
+###### Art. 29[^39] Examens du personnel navigant
 
-Les émoluments suivants sont perçus pour les examens et la répétition des examens du personnel navigant supervisés par des inspecteurs de l’OFAC en vue de l’acquisition et du maintien de compétences spécifiques élevées ou pour l’activité de surveillance ainsi que pour les cours organisés par l’OFAC:
+<sup>1</sup> Les émoluments suivants sont perçus pour les examens et la répétition des examens du personnel navigant supervisés par des inspecteurs de l’OFAC en vue de l’acquisition et du maintien de compétences spécifiques élevées ou pour l’activité de surveillance ainsi que pour les cours organisés par l’OFAC:
 
 |  | Fr. |
 |---|---|
-| a. radiotéléphoniste de bord |  |
-| 1. licence autonome (VFR) |  |
-| – examen théorique | 100.– |
-| – examen pratique | 100.– |
-| 2. extension de la licence de pilote (VFR/IFR) |  |
-| – examen théorique | 75.– |
-| – examen pratique | 100.– |
-| 3. évaluations des compétences linguistiques (Language Proficiency Check) |  |
+| a. examen de radiotéléphonie |  |
+| 1. examen pratique au sol VFR/IFR | 100.– |
+| 2. évaluations des compétences linguistiques (Language Proficiency Check) |  |
 | – pour le niveau 4, évaluation initiale, prorogation et renouvellement au centre d’examen | 150.– |
-| – pour le niveau 4, prorogation et renouvellement combiné avec vol | 75.– |
+| – pour le niveau 4, prorogation et renouvellement combinés avec vol | 75.– |
 | – pour les niveaux 5/6, évaluation initiale, prorogation et renouvellement au centre d’examen | 250.– |
 | – pour le niveau 6, évaluation de l’expression orale pour les locuteurs natifs | 200.– |
-| b. pilote d’aéronef léger LAPL(A) et LAPL(H) |  |
-| 1. examen théorique complet | 200.– |
-| 2. examen théorique partiel (par session) | 100.– |
-| 3. examen de vol (Skill Test et Proficiency Check) sur avion monomoteur SE, sur avion Ecolight ou sur motoplaneur TMG | 250.– |
-| c. pilote privé PPL(A) et PPL(H) |  |
-| 1. examen théorique complet | 200.– |
-| 2. examen théorique partiel (par session) | 100.– |
-| 3. examen de vol (Skill Test) sur avion ou hélicoptère monomoteur SE, sur avion Ecolight ou sur motoplaneur TMG | 350.– |
-| 4. examen de vol (Skill Test) sur avion ou hélicoptère multimoteur ME | 400.– |
-| d. pilote professionnel CPL(A) et CPL(H) |  |
-| 1. examen théorique complet | 400.– |
-| 2. examen théorique partiel (par session) | 200.– |
-| 3. examen de vol (Skill Test) sur aéronef monomoteur | 400.– |
-| 4. examen de vol (Skill Test) sur aéronef multimoteur | 450.– |
+| b. pilotes d’aéronef léger LAPL(A) et LAPL(H) |  |
+| 1. examen théorique, par branche | 20.– |
+| 2. examen de vol (Skill Test et Proficiency Check) sur avion monomoteur, sur hélicoptère, sur avion Ecolight ou sur motoplaneur TMG | 250.– |
+| c. pilotes privés PPL(A) et PPL(H), pilotes de planeur (SFCL) pilotes de ballon (BFCL) |  |
+| 1. examen théorique, par branche | 20.– |
+| 2. examen de vol (Skill Test) sur avion ou hélicoptère monomoteur SE, sur avion Ecolight ou sur motoplaneur TMG | 350.– |
+| 3. examen de vol (Skill Test) sur avion ou hélicoptère multimo-teur ME | 400.– |
+| 4. examen de vol (Skill Test et Proficiency Check) pour l’acquisition et le maintien d’une licence de pilote de planeur | 250.– |
+| 5. examen de vol (Skill Test et Proficiency Check) pour l’acquisition et le maintien d’une licence de pilote de ballon et pour l’extension de la licence à une autre classe de ballons | 450.– |
+| d. pilotes professionnels CPL(A) et CPL(H) |  |
+| 1. examen théorique, par branche | 30.– |
+| 2. examen de vol (Skill Test) sur aéronef monomoteur | 400.– |
+| 3. examen de vol (Skill Test) sur aéronef multimoteur | 450.– |
 | e. licence multipilote MPL, examen de vol | 1250.– |
-| f. pilote de ligne ATPL(A) et ATPL(H) |  |
-| 1. examen théorique complet | 800.– |
-| 2. examen théorique partiel (par session) | 400.– |
-| 3. examen de vol | 800.– |
-| g. qualification de type et de classe (Proficiency Check et Skill Test) |  |
-| 1. examen de type et examen de classe (Proficiency Check) sur avion ou hélicoptère monomoteur SE, sur avion Ecolight ou sur motoplaneur TMG | 150.– |
-| 2. examen de type et examen de classe (Skill Test) sur avion ou hélicoptère monomoteur SE, sur avion Ecolight ou sur motoplaneur TMG | 200.– |
-| 3. examen de type et examen de classe (Skill Test et Proficiency Check) sur avion ou hélicoptère multimoteur ME certifié monopilote | 400.– |
-| 4. examen de vol (Skill Test et Proficiency Check) sur avion ou hélicoptère certifié multipilote | 800.– |
-| 5. vol avec examinateur, par vol | 350.– |
-| h. vol aux instruments (avion et hélicoptère) |  |
-| 1. examen théorique initial complet | 400.– |
-| 2. examen théorique initial partiel (par session) | 200.– |
-| 3. examen de vol initial (IR Skill Test) | 700.– |
-| 4. vol de contrôle périodique pour qualification de classe ou de type avec renouvellement du permis de vol aux instruments (IR Proficiency Check) |  |
-| – sur avion ou hélicoptère monomoteur certifié monopilote | 300.– |
-| – sur avion ou hélicoptère multimoteur certifié monopilote | 350.– |
-| – sur avion ou hélicoptère certifié multipilote | 700.– |
-| 5. examen sur simulateur ou sur dispositifs d’entraînement appropriés, sous la surveillance d’un expert de l’OFAC | 350.– |
-| i. examens pour extension de la licence de pilote d’avion et d’hélicoptère |  |
+| f. pilotes de ligne ATPL(A) et ATPL(H) |  |
+| 1. examen théorique, par branche | 55.– |
+| 2. examen de vol | 800.– |
+| g. vol aux instruments (avion et hélicoptère) |  |
+| 1. examen théorique, par branche | 55.– |
+| 2. examen de vol (IR Skill Test) sur avion ou hélicoptère monomoteur | 500.– |
+| 3. examen de vol (IR Skill Test) sur avion ou hélicoptère multimoteur | 700.– |
+| h. qualification de type et de classe (Skill Test et Proficiency Check) et prorogation et renouvellement des qualifications de vol aux instruments (Proficiency Check) |  |
+| 1. examen de type et examen de classe (Skill test et Proficiency Check) sur avion ou hélicoptère monomoteur SE, sur avion Ecolight ou sur motoplaneur TMG en vol à vue (VFR) | 250.– |
+| 2. examen de type et examen de classe (Skill test et Proficiency Check) sur avion ou hélicoptère monomoteur SE, sur avion Ecolight ou sur motoplaneur TMG en vol à vue (VFR) avec qualification de vol aux instruments (VFR et IFR) | 350.– |
+| 3. prorogation ou renouvellement de la qualification de vol aux instruments (Proficiency Check) sur avion ou hélicoptère monomoteur (uniquement IFR) | 250.– |
+| 4. examen de type et examen de classe (Skill Test et Proficiency Check) sur avion ou hélicoptère multimoteur certifié monopilote en vol à vue (VFR) | 400.– |
+| 5. examen de type et examen de classe (Skill Test et Proficiency Check) sur avion ou hélicoptère multimoteur certifié monopilote avec qualification de vol aux instruments (VFR et IFR) | 500.– |
+| 6. prorogation ou renouvellement de la qualification de vol aux instruments (Proficiency Check) sur avion ou hélicoptère multimoteur certifié monopilote (uniquement IFR) | 400.– |
+| 7. examen de vol (Skill Test et Proficiency Check) sur avion ou hélicoptère certifié multipilote | 800.– |
+| 8. vol en compagnie d’un examinateur, par vol | 350.– |
+| i. examens pour l’extension de la licence de pilote d’avion, d’hélicoptère, de planeur ou de ballon |  |
 | 1. aux atterrissages en montagne (avion et hélicoptère, Skill Test ou Proficiency Check) | 500.– |
-| 2. aux décollages d’hélicoptère par brouillard au sol ou brouillard élevé (hélicoptère) | 350.– |
-| 3. à la qualification d’instructeur, dans la mesure où ce n’est pas réglé aux chiffres suivants |  |
+| 2. aux décollages par brouillard au sol ou brouillard élevé (hélicoptère) | 350.– |
+| 3. à la qualification d’instructeur, dans la mesure où ce n’est pas réglementé aux chiffres suivants |  |
 | – examen initial (Initial Assessment of Competence AoC) | 400.– |
-| – renouvellement ou revalidation (AoC) | 300.– |
+| – renouvellement ou prorogation (AoC) | 300.– |
 | 4. à la qualification d’instructeur IRI(A) et IRI(H) |  |
 | – examen initial (AoC) | 500.– |
-| – renouvellement ou revalidation (AoC) | 250.– |
-| 5. à la qualification d’instructeur TRI(A), TRI(H), SFI(A) et FI(H) |  |
+| – renouvellement ou prorogation (AoC) | 400.– |
+| 5. à la qualification d’instructeur TRI(A), TRI(H), SFI(A) et SFI(H) |  |
 | – examen initial (AoC) | 600.– |
-| – renouvellement ou revalidation (AoC) | 500.– |
+| – renouvellement ou prorogation (AoC) | 500.– |
+| 6. à la qualification de vol dans les nuages à bord de planeurs |  |
+| – examen de vol (Proficiency Check) | 150.– |
+| 7. aux vols commerciaux en ballon |  |
+| – examen de vol (Proficiency Check) | 450.– |
 | j. cours d’instructeur d’atterrissage en montagne (hélicoptère) |  |
 | 1. examen d’admission | 400.– |
 | 2. cours de base | 2000.– |
-| k. pilote de planeur SPL et LAPL(S) |  |
-| 1. licence de pilote de planeur |  |
-| – examen théorique complet | 200.– |
-| – examen théorique partiel (par session) | 100.– |
-| – examen de vol (Skill Test et Proficiency Check) | 250.– |
-| 2. extension au vol aux instruments (vol dans les nuages) |  |
-| – examen de vol | 150.– |
-| 3. extension aux vols commerciaux, examen de vol (Proficiency Check) | 250.– |
-| 4. extension aux permis d’instructeur de vol à voile |  |
-| – examen initial (Initial Assessment of Competence AoC) | 400.– |
-| – renouvellement ou revalidation (AoC) | 300.– |
-| l. pilote de ballon BPL et LAPL(B) |  |
-| 1. licence de pilote de ballon |  |
-| – examen théorique complet | 200.– |
-| – examen théorique partiel (par session) | 100.– |
-| – examen de vol (Skill Test et Proficiency Check) | 450.– |
-| 2. extension aux vols commerciaux, examen de vol (Proficiency Check) | 450.– |
-| 3. extension aux permis d’instructeur de pilotes de ballon |  |
-| – examen initial (Initial Assessment of Competence AoC) | 400.– |
-| – renouvellement ou revalidation (AoC) | 300.– |
-| m. pilote de planeur de pente (catégories delta et parapente) |  |
+| k. pilotes de planeur de pente (catégories delta et parapente) |  |
 | 1. examen théorique | 125.– |
 | 2. examen de vol | 125.– |
 
-###### Art. 29a[^38] Autorisation d’expert examinateur
+<sup>2</sup> Les émoluments pour les examens théoriques peuvent être perçus à l’avance.
 
-<sup>1</sup> L’émolument relatif au traitement d’une demande d’octroi de l’autorisation d’expert examinateur ou à la procédure de retrait d’une telle autorisation, calculé en fonction du temps consacré, est compris entre 100 et 5000 francs.
+###### Art. 29a[^40] Autorisation d’expert examinateur et d’évaluateur des compétences linguistiques
 
-<sup>2</sup> L’émolument relatif à l’instruction et à la surveillance ordinaire d’un expert examinateur, calculé en fonction du temps consacré, est compris entre 100 et 40 000 francs par année et par expert.
+<sup>1</sup> Un émolument de 100 francs est perçu pour le traitement d’une demande d’octroi de l’autorisation d’expert examinateur ou d’évaluateur des compétences linguistiques.
 
-###### Art. 29b[^39] Entreprise disposant de sa propre organisation d‘examens
+<sup>2</sup> Les émoluments suivants sont perçus pour l’instruction et la surveillance ordinaire d’un expert examinateur:
+
+|  | Fr. |
+|---|---|
+| a. formation pratique et évaluation des compétences d’un expert examinateur (Examiner AoC) (par prestation) |  |
+| 1. avions certifiés monopilote | 400.– |
+| 2. avions certifiés multipilote | 500.– |
+| 3. hélicoptère | 400.– |
+| 4. ballons | 200.– |
+| 5. planeurs | 200.– |
+| b. cours pour experts examinateurs et évaluateurs (par jour) |  |
+| 1. avions certifiés monopilote | 300.– |
+| 2. avions certifiés multipilote | 500.– |
+| 3. hélicoptère | 300.– |
+| 4. ballons | 100.– |
+| 5. planeurs | 100.– |
+| 6. compétences linguistiques | 100.– |
+
+###### Art. 29b[^41] Entreprise disposant de sa propre organisation d‘examens
 
 <sup>1</sup> L’émolument relatif aux examens organisés par une entreprise disposant de sa propre organisation d’examen approuvée par l’OFAC (Company-Examiner), perçu auprès de l’entreprise à titre de surveillance de l’organisation des examens, calculé en fonction du temps consacré, est compris entre 200 et 40 000 francs par année.
 
 <sup>2</sup> Les émoluments d’examen prévus à l’art. 29 ne sont pas dus si l’entreprise prend en charge elle-même le dédommagement des experts.
 
-###### Art. 29c[^40] Examinateurs aéromédicaux et centres aéromédicaux
+###### Art. 29c[^42] Examinateurs aéromédicaux et centres aéromédicaux
 
 <sup>1</sup> Un émolument de 5000 francs est perçu pour la nomination et l’initiation d’un examinateur aéromédical (Aero Medical Examiner, AME).
 
@@ -419,13 +435,13 @@ Les émoluments suivants sont perçus pour les examens et la répétition des ex
 
 <sup>3</sup> L’OFAC peut renoncer en partie ou en totalité à la perception des émoluments mentionnés aux al. 1 et 2, dans la mesure où la nomination ou l’initiation d’un AME ou la certification d’un AeMC répondent à l’intérêt de l’OFAC ou n’entraînent qu’une charge de travail réduite pour l’OFAC.
 
-###### Art. 29d[^41] Limitation, suspension ou retrait
+###### Art. 29d[^43] Limitation, suspension ou retrait
 
 Un émolument calculé en fonction du temps consacré sans cadre tarifaire est perçu pour la limitation, la suspension ou le retrait d’une autorisation aéromédicale.
 
-###### Art. 29e[^42] Transfert de dossiers aéromédicaux de ou vers l’étranger
+###### Art. 29e[^44] Transfert de dossiers aéromédicaux de ou vers l’étranger
 
-Un émolument calculé en fonction du temps consacré sans cadre tarifaire est perçu auprès du titulaire d’un certificat médical pour le transfert de son dossier aéromédical par une autorité étrangère à l’OFAC ou par l’OFAC à une autorité étrangère
+Un émolument calculé en fonction du temps consacré sans cadre tarifaire est perçu auprès du titulaire d’un certificat médical pour le transfert de son dossier aéromédical par une autorité étrangère à l’OFAC ou par l’OFAC à une autorité étrangère.
 
 ###### Art. 30 Licences du personnel navigant
 
@@ -437,20 +453,18 @@ Un émolument calculé en fonction du temps consacré sans cadre tarifaire est p
 | 1. d’une licence professionnelle | 125.– |
 | 2. d’une licence non professionnelle | 100.– |
 | 3. d’une licence autonome de radiotéléphoniste de bord | 100.– |
-| b. pour le traitement d’une demande de renouvellement, de revalidation ou d’extension |  |
-| 1. d’une licence professionnelle | 80.– |
-| 2. d’une licence non professionnelle | 50.– |
-| 3. d’une qualification de type ou de classe dans une licence professionnelle | 80.– |
-| 4. d’une qualification de type ou de classe dans une licence non professionnelle | 50.– |
-| c. pour l’établissement d’un duplicata | 50.– |
+| b.[^45] pour le traitement d’une demande d’inscription, de renouvellement ou de prorogation d’une qualification de type ou de classe ou d’extension |  |
+| 1. d’une licence professionnelle | 75.– |
+| 2. d’une licence non professionnelle | 45.– |
+| c.[^46] pour l’établissement d’un duplicata ou l’établissement d’un nouveau document à la suite de la modification des données personnelles | 45.– |
 | d. pour l’établissement d’un permis spécial | 600.– |
-| e.[^43] pour la conversion, le transfert, la reconnaissance ou la validation d’une licence étrangère |  |
+| e.[^47] pour la conversion, le transfert, la reconnaissance ou la validation d’une licence étrangère |  |
 | 1. de pilote non professionnel | 230.– |
 | 2. de pilote professionnel | 600.– |
-| f. [^44] pour la conversion d’une qualification de vol aux instruments en route (EIR) ou d’un cours modulaire IR(A) reposant sur les compétences (CB IR) délivré par un Etat tiers (non AESA) | 140.– |
+| f. [^48] pour la conversion dans une qualification AESA d’une qualification de vol aux instruments en route (EIR), d’une qualification de base pour le vol aux instruments (BIR) ou d’un cours modulaire IR(A) reposant sur les compétences (CB IR) délivré par un État tiers (non AESA) | 140.– |
 | g. pour le contrôle du carnet de vol | 25.– |
 
-<sup>2</sup> Un émolument de 230 francs est perçu pour le traitement d’une demande d’établissement ou de renouvellement d’une reconnaissance de licences étrangères de pilote pour l’exploitation d’un aéronef immatriculé en Suisse («Certificate of Validation»).[^45]
+<sup>2</sup> Un émolument de 230 francs est perçu pour le traitement d’une demande d’établissement ou de renouvellement d’une reconnaissance de licences étrangères de pilote pour l’exploitation d’un aéronef immatriculé en Suisse («Certificate of Validation»).[^49]
 
 <sup>3</sup> Pour tout acte de gestion courante du dossier administratif, un émolument de 120 francs au plus peut être perçu en fonction du temps consacré.
 
@@ -469,16 +483,16 @@ Un émolument calculé en fonction du temps consacré sans cadre tarifaire est p
 
 ###### Art. 32 Examens du personnel de certification
 
-Les émoluments relatifs aux examens et aux examens étendus du personnel de certification, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:[^46]
+Les émoluments relatifs aux examens et aux examens étendus du personnel de certification, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:[^50]
 
-|  | Emolument<br>minimal<br>Fr. | Emolument<br>maximal<br>Fr. |
+|  | Émolument<br>minimal<br>Fr. | Émolument<br>maximal<br>Fr. |
 |---|---|---|
 | a. examen théorique (par branche d’examen) | 150.– | 300.– |
 | b. examen pratique | 300.– | 500.– |
 
 ###### Art. 33 Licences du personnel de certification
 
-<sup>1</sup> Les émoluments suivants sont perçus pour les licences du personnel de certification:[^47]
+<sup>1</sup> Les émoluments suivants sont perçus pour les licences du personnel de certification:[^51]
 
 |  | Fr. |
 |---|---|
@@ -486,13 +500,15 @@ Les émoluments relatifs aux examens et aux examens étendus du personnel de cer
 | b. pour le traitement d’une demande de renouvellement ou d’extension |  |
 | 1. renouvellement ou extension | 100.– |
 | 2. extension à un type ou à une catégorie d’aéronef supplémentaire | 50.– |
-| c.[^48] pour l’établissement d’une licence, d’une autorisation spéciale ou d’un duplicata | 50.– |
+| c.[^52] pour l’établissement d’une licence, d’une autorisation spéciale ou d’un duplicata | 50.– |
+| d.[^53] pour le premier établissement d’une habilitation autorisant le personnel de certification indépendant à réaliser des examens de navigabilité | 1000.– |
+| e.[^54] pour le renouvellement d’une habilitation autorisant le personnel de certification indépendant à réaliser des examens de navigabilité | 700.– |
 
 <sup>2</sup> Pour tout acte de gestion courante du dossier administratif, un émolument de 120 francs au plus peut être perçu en fonction du temps consacré.
 
-<sup>3</sup> Pour l’autorisation de cours sur des types d’aéronefs hors d’un organisme de formation du personnel de certification, un émolument de 360 francs au plus peut être perçu en fonction du temps consacré.[^49]
+<sup>3</sup> Pour l’autorisation de cours sur des types d’aéronefs hors d’un organisme de formation du personnel de certification, un émolument de 360 francs au plus peut être perçu en fonction du temps consacré.[^55]
 
-<sup>4</sup> Pour le traitement d’une demande d’autorisation spéciale certifiant l’exécution et l’attestation de travaux de maintenance spécifiques, un émolument de 600 francs au plus peut être perçu en fonction du temps consacré.[^50]
+<sup>4</sup> Pour le traitement d’une demande d’autorisation spéciale certifiant l’exécution et l’attestation de travaux de maintenance spécifiques, un émolument de 600 francs au plus peut être perçu en fonction du temps consacré.[^56]
 
 ###### Art. 34 Licences du personnel du service de la navigation aérienne
 
@@ -506,7 +522,7 @@ Les émoluments relatifs aux examens et aux examens étendus du personnel de cer
 
 <sup>2</sup> Pour tout acte de gestion courante du dossier administratif, un émolument de 120 francs au plus peut être perçu en fonction du temps consacré.
 
-###### Art. 35 Emolument de participation aux cours
+###### Art. 35 Émolument de participation aux cours
 
 <sup>1</sup> Les cours organisés par l’OFAC sont soumis à une participation aux frais.
 
@@ -516,11 +532,21 @@ Les émoluments relatifs aux examens et aux examens étendus du personnel de cer
 
 Les émoluments relatifs aux autres examens et licences, calculés en fonction du temps consacré, sont compris entre 50 et 600 francs.
 
+###### Art. 36a[^57] Exploitants d’aéronef sans occupant
+
+Les émoluments suivants sont perçus pour l’enregistrement et le certificat d’aptitude des exploitants d’aéronef sans occupant:
+
+|  | Fr. |
+|---|---|
+| a. pour le premier enregistrement, y compris la formation et l’examen | 30.– |
+| b. pour la prorogation, y compris la formation et l’examen | 20.– |
+| c. pour l’enregistrement sans formation, ni examen (aéromodélisme) | 10.– |
+
 # Section 5 Manifestations publiques d’aviation et autorisations de police aérienne
 
 ###### Art. 37 Manifestations publiques d’aviation
 
-<sup>1</sup> L’autorisation d’une manifestation publique d’aviation est soumise dans tous les cas à un émolument de base de 400 francs.[^51]
+<sup>1</sup> L’autorisation d’une manifestation publique d’aviation est soumise dans tous les cas à un émolument de base de 400 francs.[^58]
 
 <sup>2</sup> Un émolument de 40 000 francs au plus calculé en fonction du temps consacré au traitement de la demande et à la surveillance de la manifestation s’y ajoute.
 
@@ -530,99 +556,117 @@ Les émoluments relatifs aux autres examens et licences, calculés en fonction d
 
 |  | Fr. |
 |---|---|
-| a.[^52] autorisation pour planeurs de pente, cerfs-volants, parachutes ascensionnels, ballons captifs et aéronefs sans occupant (art. 14 et 18, al. 1, let. b de l’O du 24 nov. 1994 sur les aéronefs de catégories spéciales[^53]), en fonction du temps consacré | de 50.– à 5000.– |
-| b. autorisation de transporter par aéronef des matières admises conditionnellement (art. 14, al. 3, LA) | 300.– |
-| c. autorisation de jeter des objets ou des matières d’un aéronef (art. 13, al. 1, de l’O du 4 mai 1981 concernant les règles de l’air applicables aux aéronefs [ORA][^54]) | 300.– |
-| d. autorisation pour l’utilisation ou le lancement de projectiles (art. 23, al. 3, OSAv[^55]) | 400.– |
-| [tab]e.[^56] autorisation de voler au-dessous des hauteurs minimales (art. 44, al. 2, let. f, ORA) |  |
+| a. autorisation pour planeurs de pente, cerfs-volants, parachutes ascensionnels, ballons captifs et aéronefs sans occupant (art. 14 et 18, al. 1, let. b de l’O du 24 nov. 1994 sur les aéronefs de catégories spéciales<sup>[^59]</sup>), en fonction du temps consacré | de 50.– à 5 000.– |
+| b. autorisation de transporter par aéronef des matières admises conditionnellement (art. 14, al. 3, LA[^60]) | 300.– |
+| c. autorisation de jeter des objets ou des matières d’un aéronef (art. 9, al. 1, de l’O du DETEC du 20 mai 2015 concernant les règles de l’air applicables aux aéronefs [ORA]<sup>[^61]</sup>) | 300.– |
+| d. autorisation pour l’utilisation ou le lancement de projectiles (art. 23, al. 3, OSAv <sup>[^62]</sup>) | 400.– |
+| e. autorisation de voler au-dessous des hauteurs minimales (art. 28, al. 2, let. f, ORA) |  |
 | 1. pour des vols commerciaux | 400.– |
 | 2. pour des vols non commerciaux | 250.– |
-| [tab][tab][tab] |  |
-| [tab]f.[^57] Autorisation d’atterrissage en campagne |  |
-| 1. au moyen d’avions, d’autogires, de dirigeables et d’aéronefs à moteur, qui ne sont pas inscrits dans le registre matricule suisse des aéronefs (art. 6, al. 1, de l’ordonnance du 14 mai 2014 sur les atterrissages en campagne [OSAC][^58]) | 500.– |
+| f. autorisation d’atterrissage en campagne |  |
+| 1. au moyen d’avions, d’hélicoptères, de dirigeables et d’aéronefs à moteur, qui ne sont pas inscrits dans le registre matricule suisse des aéronefs (art. 6, al. 1, de l’ordonnance du 14 mai 2014 sur les atterrissages en campagne [OSAC]<sup>[^63]</sup>) | 500.– |
 | 2. sur des étendues d’eau publiques (art. 6, al. 2, OSAC) | 500.– |
 | 3. à plus de 2000 m d’altitude dans le cadre de l’instruction de personnes au service d’organismes de sauvetage ou de la police (art. 36 OSAC) | 0.– |
-| [tab]g.[^59] Autorisation d’atterrissage en campagne à plus de 1100 m d’altitude et en dehors des places d’atterrissage en montagne désignées, dans le cadre du transport de personnes à des fins touristiques ou sportives (art. 26 OSAC) |  |
-| [tab]en fonction du temps consacré et selon cadre tarifaire: | de 100.– à 5 000.– |
-| h.[^60] autorisation |  |
-| 1. pour des grandes manifestations d’importance internationale d’une durée de plusieurs jours (art. 16, al. 3, 29 et 39, al. 4, OSAC); |  |
-| 2. dérogeant aux conditions figurant à l’art. 8, al. 1, et aux restrictions temporelles et géographiques prévues par les art. 25, 27, al. 1, let. a et c, 32 et 34 OSAC (art. 10, al. 1, OSAC) |  |
-| 3. pour les atterrissages en campagne à des fins de travail dans les zones réservées visées à l’art. 19, al. 1 et 2, OSAC (art. 28, al. 1, OSAC) |  |
-| [tab]en fonction du temps consacré et selon cadre tarifaire: | de 100.– à 50 000.– |
-| i. autorisation exceptionnelle pour des vols d’essai et autres cas particuliers (art. 2*b*, al. 2, OSAv) | 300.– |
-| j. autorisation pour l’usage de l’espace aérien suisse par des aéronefs de catégorie spéciale, immatriculés à l’étranger (art. 2, al. 1, let. e, LA) | 150.– |
-| [tab] |  |
-| k.[^61] … |  |
+| g. autorisation d’atterrissage en campagne à plus de 1100 m d’altitude et en dehors des places d’atterrissage en montagne désignées, dans le cadre du transport de personnes à des fins touristiques ou sportives (art. 26 OSAC) | 180.– |
+| h. autorisation pour des grandes manifestations d’importance internationale d’une durée de plusieurs jours (art. 16, al. 3, 29 et 39, al. 4, OSAC) | 180.– |
+| i. autorisation dérogeant aux conditions figurant à l’art. 8, al. 1, et aux restrictions temporelles et géographiques prévues par les art. 25, 27, al. 1, let. a et c, 32 et 34 OSAC (art. 10, al. 1, OSAC) | 180.– |
+| j. autorisation pour les atterrissages en campagne à des fins de travail dans les zones réservées visées à l’art. 19, al. 1 et 2, OSAC (art. 28, al. 1, OSAC) | 180.– |
+| k. autorisation exceptionnelle pour des projets de recherche et de développement (art. 2*b*, al. 3, OSAv) | 300.– |
+| l. autorisation pour l’usage de l’espace aérien suisse par des aéronefs de catégorie spéciale, immatriculés à l’étranger (art. 2, al. 1, let. e, LA) |  |
+| 1. durée de l’autorisation n’excédant pas une semaine par année civile | de 100.– à 250.– |
+| 2. durée de l’autorisation supérieure à une semaine par année civile | de 200.– à 500.–[^64] |
 
 <sup>2</sup> Les émoluments relatifs à toutes autres autorisations de police aérienne, calculés en fonction du temps consacré, sont compris entre 50 et 600 francs.
 
-# Section 6 Exploitation d’aéronefs à motorisation complexe et exploitation commerciale d’aéronefs à motorisation non complexe[^62]
+# Section 6[^65] Certification et surveillance d’opérations de transport aérien
 
-###### Art. 39[^63] Champ d’application
+###### Art. 39 Champ d’application
 
-Les dispositions de la présente section s’appliquent à:
+Les dispositions de la présente section s’appliquent:
 
-- a. l’exploitation commerciale et non commerciale d’aéronefs à motorisation complexe;
-- b. l’exploitation commerciale d’aéronefs à motorisation non complexe.
+- a. au transport commercial de personnes et de marchandises (CAT);
+- b. à l’exploitation d’aéronefs à motorisation complexe à des fins non commerciales (NCC);
+- c. à l’exploitation d’aéronefs à motorisation non complexe à des fins non commerciales (NCO);
+- d. aux exploitations spécialisées (SPO).
 
-###### Art. 40[^64] Certificat de transporteur aérien, manuel d’exploitation, manuel de vol et autres documents et systèmes d’exploitation
+###### Art. 40 Transport commercial de personnes et de marchandises (CAT)
 
-<sup>1</sup> Les émoluments relatifs à un certificat de transporteur aérien (AOC), à un manuel d’exploitation (OM), à un manuel de vol (FOM) ou à d’autres documents et systèmes d’exploitation, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:
+<sup>1</sup> Les émoluments relatifs à un certificat de transporteur aérien (AOC), à un manuel d’exploitation (OM), à une autorisation d’exploitation ou à d’autres documents et systèmes d’exploitation, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:
 
-|  | Emolument minimal <br>Fr. | Emolument maximal<br>Fr. |
+|  | Émolument minimal <br>Fr. | Émolument maximal<br>Fr. |
 |---|---|---|
-| a. pour le premier octroi ou la première approbation | 600.– | 250 000.– |
-| b. pour l’approbation de chaque modification ou le renouvellement, la limitation ou le retrait | 200.– | 250 000.– |
-| c. pour la surveillance courante (par prestation) | 100.– | 20 000.– |
+| a. pour la délivrance | 500.– | 250 000.– |
+| b. pour la modification ou le renouvellement, la limitation ou le retrait | 100.– | 250 000.– |
 
-<sup>2</sup> Un émolument calculé en fonction du temps consacré sans cadre tarifaire est perçu pour les autorisations spéciales, supplémentaires et exceptionnelles, pour les autres approbations, examens ou autorisations ainsi que pour leur modification, limitation ou retrait.
+<sup>2</sup> Un émolument calculé en fonction du temps consacré et compris dans un cadre tarifaire allant de 100 à 20 000 francs est perçu pour la surveillance courante et pour les inspections extraordinaires.
 
-###### Art. 41[^65]
+<sup>3</sup> Un émolument calculé en fonction du temps consacré est perçu sans cadre tarifaire pour les autorisations spéciales, supplémentaires et exceptionnelles, pour les autres approbations, examens ou autorisations ainsi que pour leur modification, limitation ou retrait.
 
-###### Art. 42[^66] Autorisation d’exploitation
-
-Les émoluments relatifs à une autorisation d’exploitation délivrée à une entreprise qui effectue le transport commercial de personnes ou de marchandises au moyen d’aéronefs, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:
-
-|  | Emolument minimal <br>Fr. | Emolument maximal<br>Fr. |
-|---|---|---|
-| a. pour l’octroi ou le retrait | 500.– | 20 000.– |
-| b. pour la modification | 200.– | 10 000.– |
-| c. pour la surveillance courante (par prestation) | 100.– | 10 000.– |
-| d. pour les inspections extraordinaires | 100.– | 10 000.– |
-
-###### Art. 43[^67]
-
-###### Art. 44 Concession de routes
+###### Art. 41 Concession de routes
 
 Les émoluments relatifs au traitement d’une demande d’octroi, de renouvellement ou de modification d’une concession de routes, calculés en fonction du temps consacré, sont compris entre 500 et 10 000 francs.
 
-# Section 7[^68] Exploitation non commerciale d’aéronefs à motorisation non complexe
+###### Art. 42 Exploitation d’aéronefs à motorisation complexe à des fins non commerciales (NCC)
 
-###### Art. 45
+<sup>1</sup> Les émoluments suivants sont perçus pour une déclaration concernant l’exploitation d’un aéronef à motorisation complexe à des fins non commerciales (NCC):
 
-<sup>1</sup> L’émolument relatif à une autorisation, une confirmation ou un examen d’entreprise destinés à des opérations non commerciales d’aéronefs à motorisation non complexe, ainsi que pour leur modification, limitation ou retrait, calculé en fonction du temps consacré, est compris entre 100 et 40 000 francs.
+|  | Fr. |
+|---|---|
+| a. pour la première attestation | 150.– |
+| b. pour la modification | 100.– |
 
-<sup>2</sup> Un émolument calculé en fonction du temps consacré sans cadre tarifaire est perçu pour la surveillance courante.
+<sup>2</sup> Un émolument calculé en fonction du temps consacré et compris dans un cadre tarifaire allant de 100 à 20 000 francs est perçu pour la surveillance courante et pour les inspections extraordinaires.
+
+<sup>3</sup> Un émolument calculé en fonction du temps consacré est perçu sans cadre tarifaire pour les autorisations spéciales, supplémentaires et exceptionnelles, pour les autres approbations, examens ou autorisations ainsi que pour leur modification, limitation ou retrait.
+
+###### Art. 43 Exploitation d’aéronefs à motorisation non complexe à des fins non commerciales (NCO)
+
+<sup>1</sup> Un émolument calculé en fonction du temps consacré et compris dans un cadre tarifaire allant de 100 à 20 000 francs est perçu pour une autorisation, une attestation ou pour un autre examen opérationnel concernant l’exploitation d’aéronefs à motorisation non complexe à des fins non commerciales (NCO).
+
+<sup>2</sup> Un émolument calculé en fonction du temps consacré et compris dans un cadre tarifaire allant de 100 à 20 000 francs est perçu pour la surveillance courante et pour les inspections extraordinaires.
+
+## <sup>3</sup> Un émolument calculé en fonction du temps consacré est perçu sans cadre tarifaire pour les autorisations spéciales, supplémentaires et exceptionnelles, pour les autres approbations, examens ou autorisations ainsi que pour leur modification, limitation ou retrait.
+
+###### Art. 44 Exploitations spécialisées (SPO)
+
+<sup>1</sup> Les émoluments suivants sont perçus pour une déclaration concernant une exploitation spécialisée (SPO):
+
+|  | Fr. |
+|---|---|
+| a. pour la première attestation | 150.– |
+| b. pour la modification | 100.– |
+
+<sup>2</sup> Un émolument calculé en fonction du temps consacré et compris dans un cadre tarifaire allant de 100 à 20 000 francs est perçu pour la surveillance courante et pour les inspections extraordinaires.
+
+<sup>3</sup> Un émolument calculé en fonction du temps consacré est perçu sans cadre tarifaire pour les autorisations spéciales, supplémentaires et exceptionnelles, pour les autres approbations, examens ou autorisations ainsi que pour leur modification, limitation ou retrait.
+
+# Section 7 ...
+
+###### Art. 45[^66]
 
 # Section 8 Organismes de formation
 
-###### Art. 46[^69] Organisme de formation du personnel navigant
+###### Art. 46[^67] Organisme de formation du personnel navigant
 
 <sup>1</sup> Les émoluments relatifs à une certification ou à une autorisation d’un organisme de formation du personnel navigant ou d’un équipement ou système de simulation de vol, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:
 
-|  | Emolument minimal <br>Fr. | Emolument maximal<br>Fr. |
+|  | Émolument minimal <br>Fr. | Émolument maximal<br>Fr. |
 |---|---|---|
 | a. pour le premier octroi ou la première approbation | 600.– | 250 000.– |
 | b. pour l’approbation de chaque modification, la limitation ou le retrait | 200.– | 250 000.– |
 | c. pour la surveillance courante (par prestation) | 300.– | 20 000.– |
 
+<sup>1bis</sup> Un émolument de 1500 francs est perçu pour chacun des contrôles récurrents exécutés dans le cadre de la surveillance des systèmes d’entraînement aux procédures de vol et de navigation (FNPT).[^68]
+
 <sup>2</sup> Un émolument calculé en fonction du temps consacré sans cadre tarifaire est perçu pour les autorisations spéciales, supplémentaires et exceptionnelles, pour les autres approbations, examens ou autorisations ainsi que pour leur modification, limitation ou retrait.
+
+<sup>3</sup> Lorsque les contrôles récurrents exécutés dans le cadre de la surveillance de FNPT occasionnent une charge de travail excessive, l’émolument est calculé sans cadre tarifaire, en fonction du temps consacré.[^69]
 
 ###### Art. 47 Organisme de formation de maintenance
 
 <sup>1</sup> Les émoluments relatifs à l’agrément d’un organisme de formation de maintenance, y compris la demande d’approbation de l’organisme, du programme de formation et du règlement d’école, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:[^70]
 
-|  | Emolument<br>minimal<br>Fr. | Emolument<br>maximal<br>Fr. |
+|  | Émolument<br>minimal<br>Fr. | Émolument<br>maximal<br>Fr. |
 |---|---|---|
 | a. pour l’octroi | 1000.– | 100 000.– |
 | b.[^71] pour l’extension ou la modification | 200.– | 100 000.– |
@@ -650,11 +694,11 @@ Sont considérées comme relevant de l’infrastructure aéronautique au sens de
 - d. les aérodromes militaires, pour autant qu’ils soient ouverts à une co-utilisation civile au sens de l’art. 30 de l’ordonnance du 23 novembre 1994 sur l’infrastructure aéronautique (OSIA)[^74];
 - e. les installations de navigation aérienne.
 
-###### Art. 49 Emoluments pour les installations
+###### Art. 49 Émoluments pour les installations
 
 <sup>1</sup> Les émoluments relatifs à une installation de l’infrastructure aéronautique, calculés en fonction du temps consacré, sont compris dans le cadre tarifaire suivant:
 
-|  | Emolument<br>minimal<br>Fr. | Emolument<br>maximal<br>Fr. |
+|  | Émolument<br>minimal<br>Fr. | Émolument<br>maximal<br>Fr. |
 |---|---|---|
 | a. pour l’octroi, le renouvellement, la modification, le transfert ou le retrait d’une concession d’exploitation | 500.– | 200 000.– |
 | b. pour l’octroi, la modification, le transfert ou le retrait d’une autorisation d’exploitation | 500.– | 100 000.– |
@@ -705,65 +749,65 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2008.
 [^8]: RS 172.041.1
 [^9]: Abrogée par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4411).
 [^10]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
 [^17]: RS 748.01
 [^18]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
-[^19]: Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
-[^20]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^20]: Introduit par le ch. I de l’O du 10 nov. 2010 (RO 2010 5413). Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^21]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
 [^31]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
 [^36]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5025).
-[^38]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^39]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^40]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^38]: Introduit par le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^40]: Introduit par le ch. I de l’O du 28 oct. 2015 (RO 2015 4411). Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
 [^41]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
 [^42]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^43]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^44]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^49]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^50]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
 [^52]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^53]: RS 748.941
-[^54]: [RO 1981 1066, 1985 1908 ch. II, 1989 560, 1992 548, 1993 1377, 1994 3076 art. 22 ch. 1, 1997 905, 2001 511, 2006 4279 4701, 2008 639, 2011 1153. RO 2015 1643 art. 32 al. 1]. Voir actuellement l’O du 20 mai 2015 (RS 748.121.11).
-[^55]: RS 748.01
-[^56]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
-[^57]: Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
-[^58]: RS 748.132.3
-[^59]: Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
-[^60]: Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 mai 2014 sur les atterrissages en campagne, en vigueur depuis le 1er sept. 2014 (RO 2014 1339).
-[^61]: Abrogée par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4411).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^65]: Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4411).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^67]: Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4411).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^53]: Introduite par le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^54]: Introduite par le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^55]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^56]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^57]: Introduit par le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
+[^59]: RS 748.941
+[^60]: RS 748.0
+[^61]: RS 748.121.11
+[^62]: RS 748.01
+[^63]: RS 748.132.3
+[^64]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^66]: Abrogé par le ch. I de l’O du 3 fév. 2021, avec effet au 1er mars 2021 (RO 2021 83).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
+[^68]: Introduit par le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
+[^69]: Introduit par le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 1er mars 2021 (RO 2021 83).
 [^70]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
 [^71]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4411).
 [^72]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5413).
