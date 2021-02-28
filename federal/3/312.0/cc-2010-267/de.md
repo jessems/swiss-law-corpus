@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)"
 short: "StPO"
 lang: "de"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20200201/de/xml/fedlex-data-admin-ch-eli-cc-2010-267-20200201-de-xml-3.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2010-267-20210301-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Schweizerische Strafprozessordnung
 
 (Strafprozessordnung, StPO)
 
-vom 5. Oktober 2007 (Stand am 1. Februar 2020)
+vom 5. Oktober 2007 (Stand am 1. März 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -4046,6 +4046,32 @@ Das Gericht befindet frei darüber, ob:
 
 <sup>4</sup> Es gibt den betroffenen Personen und Behörden Gelegenheit, sich zum vorgesehenen Entscheid zu äussern und Anträge zu stellen.
 
+###### Art. 364a[^157] Sicherheitshaft im Hinblick auf einen selbstständigen nachträglichen Entscheid des Gerichts
+
+<sup>1</sup>
+
+Die Behörde, die für die Einleitung des Verfahrens auf Erlass eines selbstständigen nachträglichen Entscheids des Gerichts zuständig ist, kann die verurteilte Person festnehmen lassen, wenn ernsthaft zu erwarten ist, dass:
+
+- a. gegen die Person der Vollzug einer freiheitsentziehenden Sanktion angeordnet wird; und
+- b.
+  die Person:
+  - 1. sich deren Vollzug entzieht, oder
+  - 2. erneut ein Verbrechen oder ein schweres Vergehen begeht.
+
+<sup>2</sup> Das Verfahren richtet sich sinngemäss nach den Artikeln 222–228.
+
+<sup>3</sup> Die zuständige Behörde reicht dem für den selbstständigen nachträglichen Entscheid zuständigen Gericht so rasch als möglich die entsprechenden Akten und ihren Antrag ein.
+
+###### Art. 364b[^158] Sicherheitshaft während des Gerichtsverfahrens
+
+<sup>1</sup> Die Verfahrensleitung kann die verurteilte Person unter den Voraussetzungen von Artikel 364*a*Absatz 1 festnehmen lassen.
+
+<sup>2</sup> Sie führt in sinngemässer Anwendung von Artikel 224 ein Haftverfahren durch und beantragt dem Zwangsmassnahmengericht beziehungsweise der Verfahrensleitung des Berufungsgerichts die Anordnung der Sicherheitshaft. Das Verfahren richtet sich sinngemäss nach den Artikeln 225 und 226.
+
+<sup>3</sup> Bei vorbestehender Sicherheitshaft richtet sich das Verfahren sinngemäss nach Artikel 227.
+
+<sup>4</sup> Im Übrigen gelten die Artikel 222 und 230–233 sinngemäss.
+
 ###### Art. 365 Entscheid
 
 <sup>1</sup> Das Gericht entscheidet gestützt auf die Akten. Es kann auch eine Verhandlung anordnen.
@@ -4121,7 +4147,7 @@ Ein Abwesenheitsverfahren kann nur stattfinden, wenn:
 
 ###### Art. 372 Voraussetzungen und Zuständigkeit
 
-<sup>1</sup> Kann eine Friedensbürgschaft nach Artikel 66 StGB[^157] nicht im Rahmen des Strafverfahrens gegen die beschuldigte Person angeordnet werden, so findet ein selbstständiges Verfahren statt.
+<sup>1</sup> Kann eine Friedensbürgschaft nach Artikel 66 StGB[^159] nicht im Rahmen des Strafverfahrens gegen die beschuldigte Person angeordnet werden, so findet ein selbstständiges Verfahren statt.
 
 <sup>2</sup> Befindet sich die beschuldigte Person wegen Wiederholungs- oder Ausführungsgefahr in Haft, so wird keine Friedensbürgschaft angeordnet.
 
@@ -4129,7 +4155,7 @@ Ein Abwesenheitsverfahren kann nur stattfinden, wenn:
 
 ###### Art. 373 Verfahren
 
-<sup>1</sup> Die Staatsanwaltschaft befragt die beteiligten Personen und übermittelt anschliessend die Akten dem Zwangsmassnahmengericht. Dieses ordnet die in Artikel 66 StGB[^158] genannten Massnahmen an. Gegen die Anordnung von Haft kann die betroffene Person bei der Beschwerdeinstanz Beschwerde führen.
+<sup>1</sup> Die Staatsanwaltschaft befragt die beteiligten Personen und übermittelt anschliessend die Akten dem Zwangsmassnahmengericht. Dieses ordnet die in Artikel 66 StGB[^160] genannten Massnahmen an. Gegen die Anordnung von Haft kann die betroffene Person bei der Beschwerdeinstanz Beschwerde führen.
 
 <sup>2</sup> Die bedrohte Person hat die gleichen Rechte wie die Privatklägerschaft. Sie kann in begründeten Fällen verpflichtet werden, für die Kosten des Verfahrens und für Entschädigungen Sicherheit zu leisten.
 
@@ -4143,7 +4169,7 @@ Ein Abwesenheitsverfahren kann nur stattfinden, wenn:
 
 ###### Art. 374 Voraussetzungen undVerfahren
 
-<sup>1</sup> Ist eine beschuldigte Person schuldunfähig und kommt eine Anwendung der Artikel 19 Absatz 4 oder 263 StGB[^159] nicht in Betracht, so beantragt die Staatsanwaltschaft dem erstinstanzlichen Gericht schriftlich eine Massnahme nach den Artikeln 59–61, 63, 64, 67, 67*b* oder 67*e* StGB, ohne vorher das Verfahren wegen Schuldunfähigkeit einzustellen.[^160]
+<sup>1</sup> Ist eine beschuldigte Person schuldunfähig und kommt eine Anwendung der Artikel 19 Absatz 4 oder 263 StGB[^161] nicht in Betracht, so beantragt die Staatsanwaltschaft dem erstinstanzlichen Gericht schriftlich eine Massnahme nach den Artikeln 59–61, 63, 64, 67, 67*b* oder 67*e* StGB, ohne vorher das Verfahren wegen Schuldunfähigkeit einzustellen.[^162]
 
 <sup>2</sup>
 
@@ -4217,7 +4243,7 @@ Die Staatsanwaltschaft des Bundes kann gegen kantonale Entscheide Rechtsmittel e
 
 <sup>2</sup> Die Privatklägerschaft kann einen Entscheid hinsichtlich der ausgesprochenen Sanktion nicht anfechten.
 
-<sup>3</sup> Nach dem Tode der beschuldigten oder verurteilten Person oder der Privatklägerschaft können die Angehörigen im Sinne von Artikel 110 Absatz 1 StGB[^161] in der Reihenfolge der Erbberechtigung ein Rechtsmittel ergreifen oder das Rechtsmittelverfahren weiterführen, soweit sie in ihren rechtlich geschützten Interessen betroffen sind.
+<sup>3</sup> Nach dem Tode der beschuldigten oder verurteilten Person oder der Privatklägerschaft können die Angehörigen im Sinne von Artikel 110 Absatz 1 StGB[^163] in der Reihenfolge der Erbberechtigung ein Rechtsmittel ergreifen oder das Rechtsmittelverfahren weiterführen, soweit sie in ihren rechtlich geschützten Interessen betroffen sind.
 
 ###### Art. 383 Sicherheitsleistung
 
@@ -4494,7 +4520,7 @@ Das Berufungsgericht kann die Berufung in einem schriftlichen Verfahren behandel
 - b. der Zivilpunkt angefochten ist;
 - c. Übertretungen Gegenstand des erstinstanzlichen Urteils bilden und mit der Berufung nicht ein Schuldspruch wegen eines Verbrechens oder Vergehens beantragt wird;
 - d. die Kosten-, Entschädigungs- und Genugtuungsfolgen angefochten sind;
-- e. Massnahmen im Sinne der Artikel 66–73 StGB[^162] angefochten sind.
+- e. Massnahmen im Sinne der Artikel 66–73 StGB[^164] angefochten sind.
 
 <sup>2</sup>
 
@@ -4549,7 +4575,7 @@ Wer durch ein rechtskräftiges Urteil, einen Strafbefehl, einen nachträglichen 
 
 <sup>2</sup>
 
-Die Revision wegen Verletzung der Konvention vom 4. November 1950[^163] zum Schutze der Menschenrechte und Grundfreiheiten (EMRK) kann verlangt werden, wenn:
+Die Revision wegen Verletzung der Konvention vom 4. November 1950[^165] zum Schutze der Menschenrechte und Grundfreiheiten (EMRK) kann verlangt werden, wenn:
 
 - a. der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind;
 - b. eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen; und
@@ -4668,7 +4694,7 @@ Auslagen sind namentlich:
 
 <sup>1</sup> Die Verfahrenskosten werden vom Bund oder dem Kanton getragen, der das Verfahren geführt hat; abweichende Bestimmungen dieses Gesetzes bleiben vorbehalten.
 
-<sup>2</sup> und <sup>3</sup> ...[^164]
+<sup>2</sup> und <sup>3</sup> ...[^166]
 
 ###### Art. 424 Berechnung und Gebühren
 
@@ -4849,7 +4875,7 @@ Urteile und andere verfahrenserledigende Entscheide, gegen die ein Rechtsmittel 
 
 ###### Art. 439 Vollzug von Strafen und Massnahmen
 
-<sup>1</sup> Bund und Kantone bestimmen die für den Vollzug von Strafen und Massnahmen zuständigen Behörden sowie das entsprechende Verfahren; besondere Regelungen in diesem Gesetz und im StGB[^165] bleiben vorbehalten.
+<sup>1</sup> Bund und Kantone bestimmen die für den Vollzug von Strafen und Massnahmen zuständigen Behörden sowie das entsprechende Verfahren; besondere Regelungen in diesem Gesetz und im StGB[^167] bleiben vorbehalten.
 
 <sup>2</sup> Die Vollzugsbehörde erlässt einen Vollzugsbefehl.
 
@@ -4888,7 +4914,7 @@ Sie unterbreitet den Fall innert 5 Tagen seit der Inhaftierung:
 
 ###### Art. 442 Vollstreckung von Entscheiden überVerfahrenskosten<br>und weitere finanzielle Leistungen
 
-<sup>1</sup> Verfahrenskosten, Geldstrafen, Bussen und weitere im Zusammenhang mit einem Strafverfahren zu erbringende finanzielle Leistungen werden nach den Bestimmungen des SchKG[^166] eingetrieben.
+<sup>1</sup> Verfahrenskosten, Geldstrafen, Bussen und weitere im Zusammenhang mit einem Strafverfahren zu erbringende finanzielle Leistungen werden nach den Bestimmungen des SchKG[^168] eingetrieben.
 
 <sup>2</sup> Forderungen aus Verfahrenskosten verjähren in 10 Jahren seit Eintritt der Rechtskraft des Kostenentscheides. Der Verzugszins beträgt 5 Prozent.
 
@@ -4898,7 +4924,7 @@ Sie unterbreitet den Fall innert 5 Tagen seit der Inhaftierung:
 
 ###### Art. 443 Vollstreckung der Strafurteile im Zivilpunkt
 
-Soweit das Urteil Zivilansprüche betrifft, wird es nach Massgabe des am Ort der Vollstreckung geltenden Zivilprozessrechts und des SchKG[^167] vollstreckt.
+Soweit das Urteil Zivilansprüche betrifft, wird es nach Massgabe des am Ort der Vollstreckung geltenden Zivilprozessrechts und des SchKG[^169] vollstreckt.
 
 ###### Art. 444 Amtliche Bekanntmachungen
 
@@ -4982,7 +5008,7 @@ Für Einsprachen gegen Strafbefehle gilt Artikel 453 sinngemäss.
 
 Privatstrafklageverfahren nach bisherigem kantonalem Recht, die bei Inkrafttreten dieses Gesetzes bei einem erstinstanzlichen Gericht hängig sind, werden bis zum Abschluss des erstinstanzlichen Verfahrens nach bisherigem Recht, vom bisher zuständigen Gericht, fortgeführt.
 
-### 5. Abschnitt:[^168] Übergangsbestimmung zur Änderung vom 28. September 2012
+### 5. Abschnitt:[^170] Übergangsbestimmung zur Änderung vom 28. September 2012
 
 ###### Art. 456a
 
@@ -4996,7 +5022,7 @@ In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2011[^169]
+Datum des Inkrafttretens: 1. Januar 2011[^171]
 
 Anhang 1
 
@@ -5008,14 +5034,14 @@ I
 
 Die nachstehenden Bundesgesetze werden aufgehoben:
 
-- 1. Bundesgesetz vom 15. Juni 1934[^170] über die Bundesstrafrechtspflege;
-- 2. Bundesgesetz vom 20. Juni 2003[^171] über die verdeckte Ermittlung.
+- 1. Bundesgesetz vom 15. Juni 1934[^172] über die Bundesstrafrechtspflege;
+- 2. Bundesgesetz vom 20. Juni 2003[^173] über die verdeckte Ermittlung.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^172]
+...[^174]
 
 Anhang 2
 
@@ -5023,9 +5049,9 @@ Anhang 2
 
 # Koordinationsbestimmungen
 
-## 1. Koordination von Artikel 305 Absatz 2 Buchstabe b Strafprozessordnung mit dem neuen Opferhilfegesetz[^173]
+## 1. Koordination von Artikel 305 Absatz 2 Buchstabe b Strafprozessordnung mit dem neuen Opferhilfegesetz[^175]
 
-Unabhängig davon, ob das neue Opferhilfegesetz vom 23. März 2007*[^174]* (neues OHG) oder die Strafprozessordnung vom 5. Oktober 2007 (StPO) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 305 Absatz 2 Buchstabe b StPO wie folgt geändert:
+Unabhängig davon, ob das neue Opferhilfegesetz vom 23. März 2007[^176] (neues OHG) oder die Strafprozessordnung vom 5. Oktober 2007 (StPO) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 305 Absatz 2 Buchstabe b StPO wie folgt geändert:
 
 ...
 
@@ -5033,7 +5059,7 @@ Unabhängig davon, ob das neue Opferhilfegesetz vom 23. März 2007*[^174]* (neue
 
 Unabhängig davon, ob das neue OHG oder die StPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer 9 des Anhangs 1 der StPO gegenstandslos und das neue OHG wird gemäss Ziffer 10 des Anhangs 1 der StPO geändert.
 
-## 3. Koordination des Militärstrafprozesses vom 23. März 1979<sup>[^175]</sup> (Anhang 1 Ziffer 12) mit dem neuen OHG
+## 3. Koordination des Militärstrafprozesses vom 23. März 1979<sup>[^177]</sup> (Anhang 1 Ziffer 12) mit dem neuen OHG
 
 Unabhängig davon, ob das neue OHG oder die StPO zuerst in Kraft tritt, werden mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die Artikel 84a, 104 Absatz 3 und 118 Absatz 2 von Ziffer 12 des Anhangs 1 der StPO wie folgt geändert:
 
@@ -5041,7 +5067,7 @@ Unabhängig davon, ob das neue OHG oder die StPO zuerst in Kraft tritt, werden m
 
 ## 4. Koordination von Art. 269 Abs. 2 Bst. a mit dem BB vom 18. Dezember 2015 über die Genehmigung und die Umsetzung des Internationalen Übereinkommens zum Schutz aller Personen vor dem Verschwindenlassen
 
-Unabhängig davon, ob zuerst die vorliegende Änderung der Strafprozessordnung oder die Änderung vom 18. Dezember 2015*[^176]* in Kraft tritt, lautet mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die nachfolgende Bestimmung wie folgt:
+Unabhängig davon, ob zuerst die vorliegende Änderung der Strafprozessordnung oder die Änderung vom 18. Dezember 2015[^178] in Kraft tritt, lautet mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die nachfolgende Bestimmung wie folgt:
 
 ...
 
@@ -5201,23 +5227,25 @@ Unabhängig davon, ob zuerst die vorliegende Änderung der Strafprozessordnung o
 [^154]: Aufgehoben durch Anhang Ziff. 3 des BG vom 19. Juni 2015 (Änderungen des Sanktionenrechts), mit Wirkung seit 1. Jan. 2018 (AS 2016 1249; BBl 2012 4721).
 [^155]: SR 311.0
 [^156]: Fassung gemäss Anhang Ziff. 5 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
-[^157]: SR 311.0
-[^158]: SR 311.0
+[^157]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020 (Sicherheitshaft im selbstständigen nachträglichen Verfahren), in Kraft seit 1. März 2021 (AS 2021 75; BBl 2019 6697)
+[^158]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020 (Sicherheitshaft im selbstständigen nachträglichen Verfahren), in Kraft seit 1. März 2021 (AS 2021 75; BBl 2019 6697)
 [^159]: SR 311.0
-[^160]: Fassung gemäss Anhang Ziff. 1 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^160]: SR 311.0
 [^161]: SR 311.0
-[^162]: SR 311.0
-[^163]: SR 0.101
-[^164]: Aufgehoben durch Anhang Ziff. II 7 des Strafbehördenorganisationsgesetzes vom 19. März 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^165]: SR 311.0
-[^166]: SR 281.1
-[^167]: SR 281.1
-[^168]: Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
-[^169]: BRB vom 31. März 2010
-[^170]: [BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4, 1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071 Ziff. II 1 3096 Anhang Ziff. 2 3308, 2003 2133 Anhang Ziff. 9, 2004 1633 Ziff. I 4, 2005 5685 Anhang Ziff. 19, 2006 1205 Anhang Ziff. 10, 2007 6087, 2008 1607 Anhang Ziff. 1 4989 Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3]
-[^171]: [AS 2004 1409, 2006 2197 Anhang Ziff. 29, 2007 5437 Anhang Ziff. II 6, 2006 5437 Art. 2 Ziff. 2. AS 2010 1881 Anhang 1 Ziff. I 2]
-[^172]: Die Änderungen können unter AS 2010 1881 konsultiert werden.
-[^173]: Das neue OHG trat am 1. Jan. 2009 in Kraft.
-[^174]: SR 312.5
-[^175]: SR 322.1
-[^176]: AS 2016 4687
+[^162]: Fassung gemäss Anhang Ziff. 1 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^163]: SR 311.0
+[^164]: SR 311.0
+[^165]: SR 0.101
+[^166]: Aufgehoben durch Anhang Ziff. II 7 des Strafbehördenorganisationsgesetzes vom 19. März 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^167]: SR 311.0
+[^168]: SR 281.1
+[^169]: SR 281.1
+[^170]: Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
+[^171]: BRB vom 31. März 2010
+[^172]: [BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4, 1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071 Ziff. II 1 3096 Anhang Ziff. 2 3308, 2003 2133 Anhang Ziff. 9, 2004 1633 Ziff. I 4, 2005 5685 Anhang Ziff. 19, 2006 1205 Anhang Ziff. 10, 2007 6087, 2008 1607 Anhang Ziff. 1 4989 Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3]
+[^173]: [AS 2004 1409, 2006 2197 Anhang Ziff. 29, 2007 5437 Anhang Ziff. II 6, 2006 5437 Art. 2 Ziff. 2. AS 2010 1881 Anhang 1 Ziff. I 2]
+[^174]: Die Änderungen können unter AS 2010 1881 konsultiert werden.
+[^175]: Das neue OHG trat am 1. Jan. 2009 in Kraft.
+[^176]: SR 312.5
+[^177]: SR 322.1
+[^178]: AS 2016 4687
