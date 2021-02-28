@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.611"
 title: "Reglement zur Verordnung über das Übersetzungswesen"
 lang: "de"
-version: "2016-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.611/versions/2914/show_as_json"
+version: "2021-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.611/versions/2915/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4057"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement zur Verordnung über das Übersetzungswesen
 
-Vom 17.09.2014 (Stand 01.10.2016)
+Vom 17.09.2014 (Stand 01.03.2021)
 
 Die Fachgruppe Übersetzungswesen (kurz: Fachgruppe),
 
@@ -38,7 +38,7 @@ erlässt das nachfolgende Reglement:
 
 ###### § 3 Aufnahmeverfahren (§ 10 der Verordnung)
 
-<sup>1</sup> Die Bewerbung gemäss § 10 Abs. 1 dieser Verordnung hat auf dem von der Koordinationsstelle zur Verfügung gestellten offiziellen Formular zu erfolgen. Neben einem aktuellen Strafregisterauszug sind die Nachweise bezüglich der Sprachkenntnisse (Deutsch mindestens Niveau C2), die Erklärung bezüglich der Pflichten sowie die Entbindung vom Amtsgeheimnis für Polizei, Staatsanwaltschaft, Gerichte, Betreibungsämter und Kindes- und Erwachsenenschutzbehörden beizulegen.
+<sup>1</sup> Die Bewerbung gemäss § 10 Abs. 1 dieser Verordnung hat auf dem von der Koordinationsstelle zur Verfügung gestellten offiziellen Formular zu erfolgen. Neben einem aktuellen Strafregisterauszug sind die Nachweise bezüglich der Sprachkenntnisse (Deutsch sowie Arbeitssprachen mindestens Niveau C2), die Erklärung bezüglich der Pflichten sowie die Entbindung vom Amtsgeheimnis für Polizei, Staatsanwaltschaft, Gerichte, Betreibungsämter und Kindes- und Erwachsenenschutzbehörden beizulegen. \*
 
 <sup>2</sup> Sind diese formalen Anforderungen erfüllt und besteht Bedarf an Übersetzerinnen oder Übersetzern bezüglich der von der Bewerberin bzw. dem Bewerber beantragten Arbeitssprachen, führt eine Delegation der Fachgruppe, wenn möglich unter Beizug eines Gerichtspräsidiums oder einer Staatsanwältin bzw. eines Staatsanwalts, mit der Bewerberin bzw. dem Bewerber ein persönliches Gespräch.
 
@@ -127,12 +127,14 @@ GS 2014.122
 | 16.09.2016 | 01.10.2016 | § 5 Abs. 1 | geändert | GS 2016.052 |
 | 16.09.2016 | 01.10.2016 | § 5 Abs. 4 | eingefügt | GS 2016.052 |
 | 16.09.2016 | 01.10.2016 | § 14 Abs. 2 | geändert | GS 2016.052 |
+| 02.02.2021 | 01.03.2021 | § 3 Abs. 1 | geändert | GS 2021.014 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.09.2014 | 01.01.2015 | Erstfassung | GS 2014.122 |
+| § 3 Abs. 1 | 02.02.2021 | 01.03.2021 | geändert | GS 2021.014 |
 | § 5 Abs. 1 | 16.09.2016 | 01.10.2016 | geändert | GS 2016.052 |
 | § 5 Abs. 4 | 16.09.2016 | 01.10.2016 | eingefügt | GS 2016.052 |
 | § 14 Abs. 2 | 16.09.2016 | 01.10.2016 | geändert | GS 2016.052 |
