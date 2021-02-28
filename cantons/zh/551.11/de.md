@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.11"
 title: "Kantonspolizeiverordnung"
 lang: "de"
-version: "2020-03-01"
-source: "https://zh.odat.ch/cc/551.11-108.html"
+version: "2021-03-01"
+source: "https://zh.odat.ch/cc/551.11-112.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22289"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -35,7 +35,7 @@ Die Kantonspolizei umfasst:
 
 ###### § 3[^6] Bestand des Polizeikorps
 
-Das Polizeikorps besteht aus höchstens 48 Offizierinnen und Offizieren sowie 2244 Unteroffizierinnen und Unteroffizieren, Gefreiten, Soldatinnen und Soldaten sowie Aspirantinnen und Aspiranten.
+Das Polizeikorps besteht aus höchstens 48 Offizierinnen und Offizieren sowie 2269 Unteroffizierinnen und Unteroffizieren, Gefreiten, Soldatinnen und Soldaten sowie Aspirantinnen und Aspiranten.
 
 ###### § 4 Organisation
 
@@ -192,7 +192,7 @@ Soweit diese Verordnung keine Vorschriften enthält, ist das allgemeine Personal
 [^3]: LS 551.1.
 [^4]: LS 177.10.
 [^5]: Fassung gemäss RRB vom 5. November 2008 (OS 63, 595; ABl 2008, 1958). In Kraft seit 1. Januar 2009.
-[^6]: Fassung gemäss RRB vom 18. Dezember 2019 (OS 75, 66; ABl 2019-12-27). In Kraft seit 1. März 2020.
+[^6]: Fassung gemäss RRB vom 16. Dezember 2020 (OS 76, 46; ABl 2020-12-24). In Kraft seit 1. März 2021.
 [^7]: Fassung gemäss RRB vom 13. Dezember 2011 (OS 67, 104; ABl 2011, 3842). In Kraft seit 1. April 2012.
 [^8]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 133; ABl 2010, 3075). In Kraft seit 1. März 2011.
 [^9]: Eingefügt durch RRB vom 13. Dezember 2011 (OS 67, 104; ABl 2011, 3842). In Kraft seit 1. April 2012.
