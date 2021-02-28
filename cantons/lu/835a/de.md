@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-23"
-source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3711/show_as_json"
+version: "2021-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3719/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (VCov19)
 
-vom 13.10.2020 (Stand 23.01.2021)
+vom 13.10.2020 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -126,7 +126,7 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>2<sup>bis</sup></sup> Die §§ 2a, 3a, 4a, 5 und 5b gelten bis 28. Februar 2021. \*
+<sup>2<sup>bis</sup></sup> Die §§ 2a, 3a, 4a, 5 und 5b gelten bis 31. März 2021. \*
 
 K 2020 3305 | G 2020-074
 
@@ -184,6 +184,7 @@ K 2020 3305 | G 2020-074
 | § 10 Abs. 2 | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
 | § 10 Abs. 2<sup>bis</sup> | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 | § 10 Abs. 2<sup>bis</sup> | 19.01.2021 | 23.01.2021 | geändert | G 2021-009 |
+| § 10 Abs. 2<sup>bis</sup> | 25.02.2021 | 01.03.2021 | geändert | G 2021-012 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -239,6 +240,7 @@ K 2020 3305 | G 2020-074
 | 21.12.2020 | 22.12.2020 | § 2a Abs. 3 | aufgehoben | G 2021-001 |
 | 19.01.2021 | 23.01.2021 | § 8a | aufgehoben | G 2021-009 |
 | 19.01.2021 | 23.01.2021 | § 10 Abs. 2<sup>bis</sup> | geändert | G 2021-009 |
+| 25.02.2021 | 01.03.2021 | § 10 Abs. 2<sup>bis</sup> | geändert | G 2021-012 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
