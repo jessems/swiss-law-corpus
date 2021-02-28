@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "416.11.1"
 title: "RÈGLEMENT d'application de la loi du 1er juillet 2014 sur l'aide aux études et à la formation professionnelle"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/211250/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/219655/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18960"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.04.2019 (Actuelle)
-Document généré le : 01.01.2022
+Entrée en vigueur dès le 01.03.2021 (Actuelle)
+Document généré le : 15.07.2022
 
 RÈGLEMENT
 416.11.1
@@ -347,7 +347,7 @@ alinéa 1, in fine, et 28, alinéa 5, de la loi[A] .
 
 Art. 16
 
-Détermination de la durée relative (art. 17 de la loi)
+Détermination de la durée relative (art. 17 de la loi) 2
 
 1 Toute année entamée, ayant donné droit à l'octroi d'une allocation, est comptabilisée, qu'elle ait été
 
@@ -358,10 +358,14 @@ menée à terme ou interrompue.
 prêt lorsque la durée relative est atteinte, toutes circonstances personnelles, familiales ou de santé,
 passagères ou durables, de nature à perturber de manière sensible et indépendamment de la volonté
 du requérant le cours normal de la formation.
+En dérogation à l'alinéa premier et afin de tenir compte des mesures extraordinaires prises par les
+établissements de formation dans le cadre de la crise sanitaire COVID-19, l'office peut renoncer à
+comptabiliser une année.
+3
 
 Art. 17
 
-Détermination de la durée absolue (art. 18 de la loi)
+Détermination de la durée absolue (art. 18 de la loi) 2
 
 1 Sont prises en compte dans la durée absolue de dix ans toutes les années de formation, qu'elles aient
 
@@ -381,7 +385,17 @@ commission.
 
 alinéa 2, ou encore, lorsque cela se justifie, un échec définitif sanctionnant l'une des formations suivies
 durant le parcours.
+5 En dérogation à l'alinéa premier et afin de tenir compte des mesures extraordinaires prises par les
+
+établissements de formation dans le cadre de la crise sanitaire COVID-19, l'office peut renoncer à
+comptabiliser une année.
 [A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
+
+2
+
+Modifié par le règlement du 06.07.2022 entré en vigueur le 01.03.2021
+
+6
 
 Art. 18
 
@@ -396,9 +410,6 @@ suffisamment importante pour l'imposer. L'article 14, alinéa 3, est applicable.
 
 alinéa 1, de la loi[A] et n'est pas tenu au remboursement des frais de formation tel que prévu à
 l'article 19, alinéa 3, de la loi.
-
-6
-
 [A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
 
 Art. 19
@@ -454,6 +465,8 @@ compte de ces enfants.
 
 auquel il est rattaché en application de l'article 6.
 
+7
+
 4 Aux charges normales de base des parents s'ajoutent les charges normales complémentaires et la
 
 charge fiscale au sens de l'article 34.
@@ -466,9 +479,6 @@ c) Calcul de la part contributive
 
 ressources perçues par les parents qui sont destinées au requérant et qui sont de ce fait portées au
 budget propre de ce dernier.
-
-7
-
 2 Lorsque les parents poursuivent également une formation reconnue au sens de la loi[A] , leurs frais de
 
 formation sont pris en considération dans le calcul de leur part contributive.
@@ -526,14 +536,14 @@ la part contributive de ses parents au sens de l'article 22.
 
 requérant, une allocation à hauteur de ce différentiel lui est octroyée.
 
+8
+
 6 Est prise en considération pour déterminer la répartition de l'allocation du requérant indépendant
 
 entre bourse et prêt, selon le barème défini en annexe, la fortune imposable de ses parents, au sens de
 la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[G] .
 [A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
 [G] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-8
 
 Art. 24
 
@@ -593,6 +603,8 @@ b.
 
 en totalité, si le requérant est séparé ou divorcé et exerce seul la garde.
 
+9
+
 2 Si le requérant séparé ou divorcé exerce une garde partagée, un supplément forfaitaire pour le
 
 logement lui est alloué.
@@ -605,8 +617,6 @@ articles 8 et 10 à 20 de la loi[A] .
 4 Les revenus et les charges normales des enfants sont prises en compte de la même manière dans le
 
 calcul de la capacité financière du conjoint du requérant.
-
-9
 
 [A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
 
@@ -658,6 +668,9 @@ parents, l'office procède à la détermination de leur part contributive confor
 
 formation, cette dernière est prise en compte à partir du moment où elle entre en vigueur. Dans ce cas,
 le droit à l'allocation est calculé au pro rata des mois de formation encore à effectuer.
+
+10
+
 3 Si la contribution d'entretien est fixée de manière globale pour l'entretien de la famille ou de tous les
 
 enfants, la part retenue en faveur de l'entretien du requérant correspond au montant total de la
@@ -672,8 +685,6 @@ Refus des parents de contribuer à l'entretien (art. 25 de la loi)
 attentifs aux conséquences de leur refus.
 
 2 La mise en place d'une médiation est proposée.
-
-10
 
 Art. 31
 
@@ -721,6 +732,12 @@ années consécutives durant lesquelles il a exercé une activité lucrative gar
 financière, au sens de l'alinéa 3, valent première formation.
 [A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
 
+1
+
+Modifié par le règlement du 27.03.2019 entré en vigueur le 01.04.2019
+
+11
+
 Art. 34
 
 Composition des charges normales (art. 29 de la loi)
@@ -737,13 +754,6 @@ sociale. Elles sont établies selon un forfait tenant compte du domicile pris en
 
 médicaux et dentaires, ainsi que les autres frais. Elles sont établies de manière forfaitaire selon la
 composition de la famille.
-
-1
-
-Modifié par le règlement du 27.03.2019 entré en vigueur le 01.04.2019
-
-11
-
 4 La charge fiscale est prise en considération pour les personnes fiscalement imposables. Elle est
 
 établie de manière forfaitaire selon un taux déterminé par le revenu fiscal net au sens de la LI[G] et la
@@ -799,6 +809,8 @@ domicile du requérant ou son lieu de résidence, en cas de logement séparé ou
 
 correspondent au maximum au prix d'un abonnement annuel en transport public.
 
+12
+
 Art. 38
 
 d) Frais de repas
@@ -814,7 +826,6 @@ moins 30 minutes pour prendre le repas de midi à domicile, hors du temps de dé
 3 Le forfait pour le complément aux frais de repas couvre jusqu'à 5 jours au maximum
 
 durant 38 semaines pour les formations en école et durant 44 semaines pour les formations duales.
-12
 
 Art. 39
 
@@ -872,6 +883,8 @@ programme de cours, la forme ou la structure de la formation ou encore la langue
 sont notamment pas déterminantes.
 [A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
 
+13
+
 Art. 41
 
 Formation à temps partiel (art. 31 de la loi)
@@ -886,8 +899,6 @@ de formation sont pris en compte en totalité. L'article 36, alinéa 2, est rés
 réglementée à temps partiel, l'article 31, alinéa 2, de la loi s'applique.
 
 [A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
-
-13
 
 Section IV
 Art. 42
@@ -942,6 +953,8 @@ exigible et non de manière anticipée.
 
 4 Sont compétents pour procéder à cette renonciation :
 
+14
+
 a.
 
 l'office jusqu'à 15'000.- ;
@@ -962,8 +975,6 @@ Remboursement des frais de formation (art. 33 de la loi)
 
 s'appliquent également au remboursement des frais de formation prévu aux articles 19, alinéa 3, 20,
 alinéa 2, et 33, alinéa 3, de la loi[A] .
-14
-
 2 En cas de changement de formation ou de reprise d'une formation après abandon, le remboursement
 
 est exigé à l'issue de la nouvelle formation achevée ou interrompue.
@@ -1014,13 +1025,13 @@ loi[A] , il s'assure lui-même de l'inscription ou l'immatriculation régulière
 l'établissement de formation concerné, ainsi que de l'existence d'un contrat d'apprentissage dûment
 approuvé par l'autorité compétente.
 
+15
+
 5 Exceptionnellement, l'office peut renoncer à la recherche d'informations, si leur obtention requiert la
 
 mise en œuvre d'un dispositif manifestement disproportionné. Dans ce cas, il se prononce en l'état du
 dossier.
 [A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
-
-15
 
 Art. 47
 
@@ -1072,6 +1083,9 @@ Réexamen (art. 41 de la loi)
 1 Est notamment considéré comme changement sensible dans la situation personnelle ou financière du
 
 requérant et de sa famille dont la déclaration est obligatoire :
+
+1
+
 a.
 
 toute circonstance qui provoque l'interruption ou la cessation de la formation pour laquelle l'aide a
@@ -1085,6 +1099,10 @@ c.
 
 tout changement personnel ou familial concernant notamment l'état civil ou le domicile.
 
+Modifié par le règlement du 27.03.2019 entré en vigueur le 01.04.2019
+
+16
+
 2 L'augmentation de l'allocation prend effet rétroactivement au mois de la survenance des faits, si le
 
 changement est annoncé dans les 30 jours. A défaut, elle prend effet dès le mois de l'annonce du
@@ -1094,11 +1112,6 @@ changement.
 4 En cas de changement de situation en cours d'année de formation, mais avant qu'une décision ne soit
 
 rendue, la modification prend effet dès le mois de la survenance.
-1
-
-Modifié par le règlement du 27.03.2019 entré en vigueur le 01.04.2019
-
-16
 
 5 Le cas du bénéficiaire qui omet de déclarer un fait nouveau justifiant la diminution de l'allocation est
 
@@ -1157,6 +1170,9 @@ dans le cadre de l'entraide administrative ou à des fins statistiques, à moins
 expresse et motivée, des données nominatives soient nécessaires pour un cas particulier, notamment
 en application de l'article 9, alinéa 2, de la loi[A] . Les règles sur le secret de fonction et la protection des
 données sont réservées.
+
+17
+
 [A] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
 
 Section III
@@ -1166,8 +1182,6 @@ Commission cantonale des bourses d'études
 Composition de la commission (art. 46 de la loi)
 
 1 La commission est composée de quinze à dix-sept membres, dont :
-
-17
 
 a.
 
@@ -1234,6 +1248,8 @@ prépondérante.
 
 par correspondance.
 
+18
+
 Art. 54
 
 Composition du bureau (art. 48 de la loi)
@@ -1249,8 +1265,6 @@ formation professionnelle.
 extérieurs.
 
 4 Le droit de saisine du bureau appartient au chef de l'office.
-
-18
 
 Art. 55
 
@@ -1275,6 +1289,14 @@ Dispositions transitoires du règlement modifiant du 27 mars 2019 1
 
 cantonal des bourses dès l'année de formation 2019-2020.
 
+Art. 55b
+
+Dispositions transitoires du règlement modifiant du 6 juillet 2022 2
+
+1 Le Règlement du 6 juillet 2022 modifiant le présent règlement s'applique aux situations nées depuis le
+
+1er mars 2021.
+
 Art. 56
 
 Abrogation (art. 49 de la loi)
@@ -1292,13 +1314,18 @@ Entrée en vigueur (art. 51 de la loi)
 règlement qui entre en vigueur le 1er avril 2016.
 
 Annexes 1
-1. Barèmes
 
 1
+2
 
 Modifié par le règlement du 27.03.2019 entré en vigueur le 01.04.2019
+Modifié par le règlement du 06.07.2022 entré en vigueur le 01.03.2021
 
 19
+
+1. Barèmes
+
+20
 
 Barèmes
 
