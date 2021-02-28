@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.3"
 title: "Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200549/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/206461/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12438"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ maturité professionnelle orientation Economie et services,
 type Economie, modèle i (intégré) en école à plein temps
 
 Etat au
-1er janvier 2021
+1er mars 2021
 
 La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -85,8 +85,9 @@ a) avoir suivi l'anglais pendant toute la 11e;
 b) avoir suivi au moins 3 disciplines de niveau 2 pendant toute la 11e parmi les
 5 disciplines à niveaux du cycle 3;
 c) comptabiliser 29 points sur les 5 disciplines à niveaux en fin de 11e.
-Les conditions d’inscription font partie intégrantes des conditions d’admission ;
-si elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
+Les conditions d’inscription font partie intégrante des conditions d’admission; si
+elles ne sont pas remplies, l’élève ne peut être admis-e en fin d’année, sous
+réserve de l’article 3b.
 3
 
 Les conditions d’inscription font partie intégrante des conditions d’admission; si
@@ -95,8 +96,8 @@ elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
 
 Pondération
 
-Autres
-provenances
+Inscription et
+admission tardive
 
 Art. 3a4) Pour calculer le nombre de points requis, à l’exception des résultats
 des élèves concernés par l’article 3, alinéa 4, les moyennes du premier semestre
@@ -113,16 +114,45 @@ Facteur de pondération
 
 1,5
 
-Art. 45) 1Les élèves d’autres cantons issus de l’école publique sont admis
+Art. 3b5) 1L’élève qui ne remplissait pas les conditions d’inscription (art. 3, al.
+1) mais qui remplit celles fixées en fin de 11e année (art. 3, al. 2) peut déposer
+une demande d’admission tardive.
+Si la capacité d’accueil le permet, l’admission est accordée à titre provisoire et
+l’article 4, alinéa 3 est applicable; l’admission tardive ne peut être demandée
+qu’une seule fois.
+2
+
+Autres
+provenances
+
+Art. 46) 1Les élèves d’autres cantons issus de l’école publique sont admis
 comme élèves réguliers s’ils remplissent les conditions d’admission de leur
 canton pour la filière visée. Les conditions particulières fixées dans les accords
 intercantonaux restent réservées.
 Les élèves issus d’une école publique ou privée de l’étranger sont admis sur
 dossier par la direction de l’école sous un statut provisoire. La direction peut
-décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
-atteintes pour des raisons de maîtrise de la langue d’enseignement.
 2
 
+3)
+
+4)
+
+5)
+6)
+
+2
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat, A du 24 juin 2019 (FO
+2020 N° 33) avec effet au 1er janvier 2021 et A du 4 mars 2021 (FO 2021 N° 10) avec effet au
+1er mars 2021
+Introduit par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et modifié par A du 24
+juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
+Introduit par A du 4 mars 2021 (FO 2021 N° 10) avec effet au 1 er mars 2021
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+414.110.15.3
+décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
+atteintes pour des raisons de maîtrise de la langue d’enseignement.
 3
 
 Le statut provisoire implique que les conditions de promotion doivent être
@@ -137,21 +167,6 @@ Sur décision de la direction de l’école, un élève peut être soumis à un 
 d’admission.
 5
 
-3)
-
-4)
-
-5)
-
-2
-
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
-(FO 2020 N° 33) avec effet au 1er janvier 2021
-Introduit par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et modifié par A du 24
-juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-
-414.110.15.3
 En principe, les titulaires d’une maturité gymnasiale, d’une maturité
 professionnelle ou une maturité spécialisée n’ont pas la possibilité de suivre
 gratuitement une voie de maturité professionnelle subséquente. Le service se
@@ -212,6 +227,9 @@ contrat de formation).
 
 Le contrat doit être validé par le service.
 
+3
+
+414.110.15.3
 Fréquentation
 des cours
 
@@ -236,10 +254,6 @@ des acquis
 Art. 11 1Avant l'entrée en formation, des dispenses de cours et/ou d'examen
 peuvent être octroyées aux titulaires d'un titre du secondaire 2 et/ou d'un
 diplôme international de langue.
-
-3
-
-414.110.15.3
 2
 
 La direction peut dispenser de certains cours les élèves pouvant justifier de
@@ -297,10 +311,13 @@ conditionnellement et pour ceux qui répètent l'année scolaire.
 Combinaisons
 de moyennes
 
+4
+
 Art. 16 Quand la note semestrielle est une combinaison de moyennes de
 plusieurs disciplines, la moyenne des disciplines correspond à la moyenne
 arithmétique simple.
 
+414.110.15.3
 Moyenne générale Art. 17
 
 1
@@ -312,9 +329,6 @@ concernées.
 Elle se calcule au centième et est arrondie au dixième supérieur à partir de cinq
 centièmes.
 
-4
-
-414.110.15.3
 CHAPITRE 4
 Conditions de promotion
 Principe
@@ -367,14 +381,14 @@ a) Branches CFC:
 – une somme des écarts entre les moyennes de branches insuffisantes et
 4.0 inférieure ou égale à 1.0.
 b) Branches MP:
+5
+
+414.110.15.3
 – moyenne générale de 4.0 au moins;
 – pas plus de 2 moyennes de branche inférieures à 4.0;
 – une somme des écarts entre les moyennes de branches insuffisantes et
 4.0 inférieure ou égale à 2.0.
 
-5
-
-414.110.15.3
 Décision
 
 Art. 22 Sur la base du bulletin semestriel et du préavis du conseil de classe, la
@@ -449,15 +463,15 @@ dans une entreprise.
 
 Il peut se dérouler dans un autre canton, voire à l'étranger, sous certaines
 conditions.
+6
+
+414.110.15.3
 Contrat de stage
 de courte durée
-
-6
 
 Art. 29 Un contrat de stage de courte durée est signé entre l'entreprise et la
 personne en formation. Une copie est remise à la direction de l'école.
 
-414.110.15.3
 Rupture de contrat Art. 30
 
 Sauf circonstances particulières, l'élève qui n'a pas effectué son stage
@@ -577,7 +591,9 @@ note d'examen et note d'école
 - Economie et droit
 
 note d'examen et note d'école
+7
 
+414.110.15.3
 - Histoire et institutions politiques
 
 note d'école
@@ -587,16 +603,12 @@ note d'école
 note d'école
 
 - Travail interdisciplinaire
-
-note d'école (TIB) et note du TIP
-
-7
-
-414.110.15.3
 Travail
 interdisciplinaire
 
-Art. 336) 1Le travail interdisciplinaire constitue une branche de la maturité
+note d'école (TIB) et note du TIP
+
+Art. 337) 1Le travail interdisciplinaire constitue une branche de la maturité
 professionnelle.
 2
 
@@ -658,7 +670,7 @@ Les élèves qui se présentent pour la 3e fois au CFC sont admis en tant que
 candidats libres. Ils sont soumis à une taxe d'examen.
 Manquements
 
-Art. 377) 1En cas d'indiscipline ou de manquement grave durant un examen
+Art. 378) 1En cas d'indiscipline ou de manquement grave durant un examen
 (telles que fraude ou tentative de fraude), dans des branches menant au CFC
 et à la maturité professionnelle, les candidat-e-s sont exclu-e-s des procédures
 de qualification menant aux deux titres. Le renvoi est considéré comme un échec
@@ -667,10 +679,19 @@ En cas d’absence ou de retard injustifié à un examen comptant dans la
 procédure de qualification, la note de 1.0 est attribuée à l’épreuve concernée.
 2
 
+7)
+8)
+
+8
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016
+Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet au 1er janvier 2021
+
+414.110.15.3
 Note de CFC et
 MP
 
-Art. 388)
+Art. 389)
 suit:
 
 1
@@ -681,17 +702,6 @@ Dans chaque branche, la note finale du certificat est établie comme
 
 Pour le CFC, les branches suivantes sont prises en compte:
 
-6)
-7)
-8)
-
-8
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016
-Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet au 1er janvier 2021
-Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
-
-414.110.15.3
 a) partie entreprise:
 - branche 1
 
@@ -811,15 +821,19 @@ réussite du CFC
 
 Art. 40 Pour obtenir le CFC, les candidats doivent remplir les conditions
 cumulatives suivantes:
+
+9)
+
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
+
+9
+
+414.110.15.3
 a) pour la partie entreprise:
 - une moyenne générale de 4.0 au moins;
 - une seule insuffisance, mais pas inférieure à 3.0.
 b) pour la partie scolaire:
 - une moyenne générale de 4.0 au moins ;
-
-9
-
-414.110.15.3
 - la somme des écarts entre les notes pondérées de branches insuffisantes
 et la note 4.0 est inférieure ou égale à 2.0;
 - pas plus de deux moyennes de branches insuffisantes.
@@ -886,6 +900,10 @@ Pour le calcul de la note de branche, seule la nouvelle note compte.
 Pour les élèves qui ne fréquentent plus l'école et/ou la pratique professionnelle
 intégrée, les anciennes notes et les notes de Travaux de projet sont prises en
 compte.
+
+10
+
+414.110.15.3
 5
 
 Pour les personnes qui suivent à nouveau la formation à la pratique
@@ -896,17 +914,15 @@ l'examen MP
 
 Art. 46
 fois.
-2
 
 1
 
 L'examen final de maturité professionnelle peut être répété une seule
 
+2
+
 Toutes les branches sont réexaminées à l'exception de celles pour lesquelles
 la note de maturité est de 4.0 au moins.
-10
-
-414.110.15.3
 3
 
 Lorsque la note du travail interdisciplinaire est insuffisante:
@@ -942,7 +958,7 @@ Recours
 Art. 48 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
 selon la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19799).
+197910).
 
 Entrée en vigueur
 
@@ -957,7 +973,7 @@ règlement.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil
 de la législation neuchâteloise.
 
-9)
+10)
 
 RSN 152.130
 
