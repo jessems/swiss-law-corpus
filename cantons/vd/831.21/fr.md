@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "831.21"
 title: "LOI sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/192370/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/209473/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18532"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 (Actuelle)
-Document généré le : 18.12.2020
+Entrée en vigueur dès le 01.03.2021 (Actuelle)
+Document généré le : 05.10.2021
 
 LOI
 831.21
@@ -96,11 +96,16 @@ BLV 850.61)
 
 Art. 3
 
-Compétences du Conseil d'Etat 2, 3
+Compétences du Conseil d'Etat 2, 3, 4
 
 1 Dans le cadre des compétences dévolues au canton par la législation fédérale, le Conseil d'Etat, dans
 
 le règlement :
+
+2
+3
+4
+
 a.
 
 fixe les règles relatives à l'organisation et à la procédure d'octroi des prestations complémentaires,
@@ -118,11 +123,19 @@ devoir de collaboration des tiers concernés, conformément à l'article 28 LPGA
 
 d.
 
-fixe le montant de la taxe journalière en home selon l'article 10, alinéa 2, lettres a, LPC ;
+fixe la limite maximale des frais à prendre en considération en raison d'un séjour dans un home
+selon l'article 10, alinéa 2, lettre a, LPC, y compris pour les bénéficiaires PC hébergés hors du Canton
+de Vaud ;
 
 e.
 
 peut fixer le montant de la fortune prise en compte comme revenu selon l'article 11, alinéa 2, LPC ;
+
+Modifié par la loi du 23.09.2014 entrée en vigueur le 01.01.2015
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.01.2019
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
+
+2
 
 f.
 
@@ -130,28 +143,24 @@ peut, conformément à l'article 14, alinéas 2 , 3 et 7 LPC, fixer les limites 
 de maladie et d'invalidité et désigner les frais directement remboursés au fournisseur. Les
 prestations prises en considération doivent être économiques et adéquates.
 
-2 Le Conseil d'Etat peut déléguer au département en charge des affaires sociales[J] les compétences
+g.
 
-énumérées à l'alinéa 1er, lettre f.
+est habilité à procéder à la demande de réduction ou d'augmentation des montants maximaux
+reconnus au titre de loyers selon l'article 10 alinéa 1quinquies LPC.
 
-2
-3
+2 Le Conseil d'Etat peut déléguer au département en charge des affaires sociales les compétences
 
-Modifié par la loi du 23.09.2014 entrée en vigueur le 01.01.2015
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.01.2019
-
-2
+énumérées à l'alinéa 1er, lettres f et g.
 
 [A] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
 [B] Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
 
 survivants et invalidité (RS 831.301)
 [D] Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
-[J] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
 
 Art. 3a
 
-Montant reconnu pour les dépenses personnelles 2
+Montant reconnu pour les dépenses personnelles 2, 4
 
 1 Le montant mensuel reconnu pour les dépenses personnelles selon l'article 10, alinéa 2, lettre b,
 
@@ -190,11 +199,19 @@ personnelles.
 
 particulier les renseignements d'ordre financier et statistique.
 
-3 Le règlement [K] précise les modalités de contrôle et de surveillance.
+3 Le règlement [J] précise les modalités de contrôle et de surveillance.
 
-[K] Règlement du 09.01.2008 d'application de la loi du 13.11.2007 sur les prestations
+[J] Règlement du 09.01.2008 d'application de la loi du 13.11.2007 sur les prestations
 
 complémentaires à l'assurance-vieillesse, survivants et invalidité ( BLV 831.21.1)
+
+2
+4
+
+Modifié par la loi du 23.09.2014 entrée en vigueur le 01.01.2015
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
+
+3
 
 Art. 5
 
@@ -205,15 +222,9 @@ Allocation de Noël
 une personne seule et de Fr 200.- pour un couple. Cette allocation est versée en une seule fois, à la fin
 de l'année.
 
-2
-
-Modifié par la loi du 23.09.2014 entrée en vigueur le 01.01.2015
-
-3
-
 Art. 6
 
-Autres autorités compétentes
+Autres autorités compétentes 4
 
 1 La Caisse cantonale de compensation (ci-après : la Caisse) exécute, avec la collaboration des
 
@@ -222,6 +233,10 @@ demandes, prend les décisions et paie les prestations.
 2 Les autorités cantonales et communales, ainsi que les offices à caractère public concernés, sont
 
 tenus de fournir gratuitement tous les renseignements nécessaires à l'application de la présente loi.
+3 L'Office vaudois de l'assurance maladie (OVAM) est habilité à communiquer à la Caisse le montant
+
+des primes d'assurance-maladie des personnes bénéficiaires PC ou ayant déposé une demande PC. Le
+règlement fixe les modalités de cette communication.
 
 Art. 7
 
@@ -233,9 +248,9 @@ frais des agences d'assurances sociales sont supportés par les communes.
 
 Art. 8
 
-Procédure et voie de droit 1
+Procédure et voie de droit 1, 4
 
-1 Les décisions sur oppostition de la Caisse peuvent faire l'objet d'un recours au Tribunal cantonal.
+1 Les décisions sur opposition de la Caisse peuvent faire l'objet d'un recours au Tribunal cantonal.
 
 Art. 9
 
@@ -244,16 +259,20 @@ Répartition des dépenses et des revenus
 1 La répartition entre l'Etat et les communes des dépenses et des revenus engagés en vertu de la loi
 
 s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique
-sociale [L] .
-[L] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+sociale [K] .
+[K] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 
 Art. 9a
 
-Dispositions transitoires de la loi du 23.09.2014[M]
+Dispositions transitoires de la loi du 23.09.2014[L]
 
 1 Entre le 1er janvier et le 31 décembre 2015, le montant mensuel pour les dépenses personnelles au
 
 sens de l'article 3a, alinéa 1, lettres a et b LVPC s'élève au moins à :
+
+4
+1
+
 a.
 
 Fr. 320.- pour une personne séjournant dans un établissement socio-éducatif s'occupant du
@@ -264,11 +283,16 @@ b.
 Fr. 320.- pour une personne séjournant dans un établissement médico-social ou home non
 médicalisé à mission psychiatrique.
 
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+
+4
+
 2 Les montants supplémentaires liés à ces dépenses sont répartis à raison d'un tiers à charge des
 
 communes et de deux tiers à charge de l'Etat.
 
-[M] Correspond à l'article 2 de la loi modifiante du 23.09.2014
+[L] Correspond à l'article 2 de la loi modifiante du 23.09.2014
 
 Art. 10
 
@@ -277,12 +301,6 @@ Abrogation
 1 La loi du 29 novembre 1965 sur les prestations complémentaires à l'assurance-vieillesse, survivants
 
 et invalidité est abrogée.
-
-1
-
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-
-4
 
 Art. 11
 
