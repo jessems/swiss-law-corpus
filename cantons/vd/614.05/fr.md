@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "614.05"
 title: "LOI sur la Cour des comptes"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/183619/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/221545/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24149"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2017 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.03.2021 jusqu'au 31.12.2022 (Actuelle)
+Document généré le : 11.10.2022
 
 LOI
 sur la Cour des comptes
@@ -21,7 +21,6 @@ sur la Cour des comptes
 du 12 mars 2013
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 
 Chapitre I
@@ -249,30 +248,31 @@ Administration et statut des membres de la Cour des comptes 1
 
 1 La Cour des comptes élabore son budget sur la base des directives budgétaires de l'Etat. Il est
 
-proposé au Conseil d'Etat par l'intermédiaire du département en charge des finances et il est ensuite
+proposé au Conseil d'Etat par l'intermédiaire du département en charge des finances[B] et il est ensuite
 présenté au Grand Conseil. Le président de la Cour des comptes a le droit d'être entendu par la
 Commission des finances ou peut être convoqué par cette dernière. Le représentant du Conseil d'Etat
 peut apporter ses propres observations.
 2 La Cour des comptes engage ses collaborateurs selon les dispositions de la législation sur le
 
-personnel de l'Etat de Vaud[B] . Le Conseil d'Etat fixe le niveau de fonction des collaborateurs de la Cour
+personnel de l'Etat de Vaud[C] . Le Conseil d'Etat fixe le niveau de fonction des collaborateurs de la Cour
 des comptes, sur proposition de cette dernière.
 3 Sauf si la présente loi en dispose autrement, la Cour des comptes applique les procédures
 
 administratives internes arrêtées par le Conseil d'Etat.
+[B] Voir l'organigramme de l'Etat de Vaud
 
-[B] Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 173.31)
+[C] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 
 Art. 16
 
 Traitement et prévoyance professionnelle
 
-1 Le traitement des membres de la Cour des comptes est fixé par décret[C] .
+1 Le traitement des membres de la Cour des comptes est fixé par décret[D] .
 2 Les membres de la Cour des comptes sont affiliés pour leur prévoyance professionnelle à la Caisse de
 
 pensions de l'Etat de Vaud.
 
-[C] Décret du 20.11.2007 fixant le traitement des membres de la Cour des comptes ( BLV 614.055)
+[D] Décret du 20.11.2007 fixant le traitement des membres de la Cour des comptes ( BLV 614.055)
 
 Art. 17
 
@@ -314,17 +314,16 @@ Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
 
 sanctions disciplinaires et le renvoi pour justes motifs.
 
-4 Pour le surplus, les articles 33 à 44 de la loi d'organisation judiciaire[D] s'appliquent par analogie à la
+4 Pour le surplus, les articles 33 à 44 de la loi d'organisation judiciaire[E] s'appliquent par analogie à la
 
 procédure disciplinaire et de renvoi pour justes motifs.
 
 5 Les décisions rendues par le Bureau du Grand Conseil peuvent faire l'objet d'un recours au Tribunal
 
-neutre. Les dispositions de la loi sur la procédure administrative[E] relatives au recours de droit
+neutre. Les dispositions de la loi sur la procédure administrative[F] relatives au recours de droit
 administratif sont applicables.
-[D] Loi du 12 décembre 1979 d'organisation judiciaire (BLV 173.01)
-
-[E] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[E] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[F] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 19
 
@@ -510,19 +509,23 @@ ne s'y oppose.
 
 Art. 33
 
-Suivi des recommandations
+Suivi des recommandations 2
 
 1 La Cour des comptes peut émettre des recommandations.
 2 L'entité contrôlée doit lui indiquer quelles suites elle donne à ces recommandations. La Cour des
 
 comptes peut entreprendre ses propres contrôles.
 
+2
+
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
+
 7
 
 3 Dans son rapport annuel, la Cour des comptes doit mentionner ses recommandations ainsi que les
 
 suites qui leur ont été données. Les entités auxquelles des recommandations ont été adressées
-doivent prendre position par écrit. Une fois par semestre, la Cour des comptes établit un inventaire des
+doivent prendre position par écrit. Une fois par année, la Cour des comptes établit un inventaire des
 recommandations non traitées et le transmet aux Commissions de surveillance du Grand Conseil et au
 Conseil d'Etat.
 
