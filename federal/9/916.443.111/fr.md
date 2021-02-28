@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/847"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les Etats membres de l'UE, l'Islande, la Norvège et l’Irlande du Nord (OITE-UE-DFI)"
 short: "OITE-UE-DFI"
 lang: "fr"
-version: "2018-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20181215/fr/xml/fedlex-data-admin-ch-eli-cc-2015-847-20181215-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/847/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2015-847-20210301-fr-xml-1.xml"
 format: "akn"
 ---
 
 916.443.111
 
-Ordonnance du DFI<br>réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les Etats membres de l’UE, l’Islande et la Norvège
+Ordonnance du DFI<br>réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les États membres de l’UE, l’Islande et la Norvège
 
 (OITE-UE-DFI)
 
-du 18 novembre 2015 (Etat le 15 décembre 2018)
+du 18 novembre 2015 (Etat le 1<sup>er</sup> mars 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -116,23 +116,48 @@ Annexe 3
 
 # Exigences formelles auxquelles doivent satisfaire les certificats sanitaires
 
-1. Le représentant de l’autorité du pays exportateur ou de l’entreprise qui délivre le certificat sanitaire doit le signer et le munir du cachet officiel. Cette exigence vaut pour chaque page du certificat, si celui-ci en comporte plus d’une. Le cachet et la signature doivent être d’une couleur différente de celle des autres données figurant sur le certificat. On y ajoutera le nom et le titre de fonction du signataire en caractères lisibles et en capitales.
+## 1 Exigences formelles auxquelles doivent satisfaire les certificats<br>sanitaires sous forme papier
 
-2. Le contenu et l’aspect du certificat sanitaire doivent correspondre au modèle fixé pour l’animal, le produit animal et l’État en question. Le certificat doit être rempli entièrement et ne peut être établi que pour un seul établissement de destination.
+1. Les certificats sanitaires doivent être munis de la signature de la personne habilitée à les signer et d’un cachet officiel. La couleur de la signature doit être différente de celle du texte imprimé. Cette règle vaut également pour les cachets, à l’exclusion des reliefs et des filigranes. On y ajoutera le nom et le titre de fonction du signataire en caractères lisibles et en capitales.
 
-3. Les certificats doivent être rédigés en allemand, français, italien ou anglais ainsi que dans la langue officielle du pays de destination s’il s’agit d’un lot en transit ou d’un lot destiné à l’exportation, ou être accompagnés d’une traduction légalisée dans la langue pertinente.
+2. Les certificats sanitaires doivent être conformes au modèle fixé pour l’animal, le produit animal et l’État en question. Ils doivent être remplis entièrement et ne peuvent être établis que pour un seul établissement de destination. Les mentions non pertinentes doivent être biffées et paraphées par la personne habilitée à signer le certificat et cachetées ou être entièrement supprimées.
 
-4. Les certificats doivent être constitués:
+3. Les certificats sanitaires doivent être rédigés en allemand, en français, en italien ou en anglais et, s’il s’agit de lots présentés au transit et à l’exportation, dans la langue officielle du pays de destination; sinon ils doivent être accompagnés d’une traduction légalisée dans la langue pertinente.
+
+4. Les certificats sanitaires doivent être constitués:
 
 - a. d’une feuille de papier unique;
-- b. de deux ou plusieurs pages faisant partie d’une feuille de papier unique qui ne doit pas être divisée; ou
-- c. d’une séquence de pages numérotées de manière à indiquer qu’il s’agit d’une page spécifique d’une séquence finie (par exemple: «page 2 sur 4»).
+- b. de plusieurs pages indivisibles constituant un tout, ou
+- c. d’une séquence de pages numérotées de manière à indiquer qu’il s’agit d’une page spécifique d’une séquence finie (par ex.: «page 2 sur 4»).
 
-5. Les certificats doivent porter un numéro d’identification unique. Lorsque le certificat se compose d’une séquence de pages, chaque page doit indiquer ce numéro.
+5. Les certificats sanitaires doivent porter un numéro d’identification unique. Lorsque le certificat se compose d’une séquence de pages, chaque page doit être munie du numéro d’identification, de la signature de la personne habilitée à signer et du cachet officiel.
 
-6. Les éventuelles modifications doivent être effectuées au moyen de ratures dûment signées et cachetées par la personne chargée de la certification.
+6. Les éventuelles modifications doivent être effectuées au moyen de ratures signées par la personne habilitée à signer et munies d’un cachet officiel.
 
-7. Le certificat doit être délivré avant que le lot auquel il se réfère ne quitte le service de contrôle de l’autorité compétente du pays expéditeur.
+7. Les certificats sanitaires doivent être délivrés avant que le lot auquel ils se réfèrent ne quitte le service de contrôle de l’autorité compétente.
+
+## 2 Exigences formelles auxquelles doivent satisfaire <br>les certificats sanitaires sous forme électronique qui sont <br>transmis via TRACES
+
+1. Les certificats sanitaires doivent être conformes au modèle fixé pour l’animal, le produit animal et l’État en question.
+
+2. Les certificats sanitaires doivent être transmis via TRACES avant que le lot auquel ils se réfèrent ne quitte le service de contrôle de l’autorité compétente.
+
+## 3 Certificats de remplacement
+
+1. L’autorité compétente peut délivrer un certificat de remplacement lorsque le certificat initial:
+
+- a. présente des erreurs de plume;
+- b. a été endommagé, ou
+- c. a été perdu.
+
+2. Le certificat de remplacement ne doit pas modifier les informations contenues dans le certificat initial en ce qui concerne l’identification, la traçabilité et les garanties sanitaires des lots.
+
+3. Le certificat de remplacement doit:
+
+- a. renvoyer clairement au numéro d’identification et à la date de délivrance du certificat initial, et indiquer clairement qu’il remplace le certificat initial;
+- b. porter un nouveau numéro d’identification, distinct de celui du certificat initial;
+- c. porter la date de sa délivrance, et
+- d. être soit présenté dans sa version originale sur papier à l’autorité compétente, soit transmis sous forme électronique via TRACES.
 
 [^1]: RS 916.443.11
 [^2]: Décision 2004/558/CE de la Commission du 15 juillet 2004 mettant en œuvre la directive 64/432/CEE du Conseil en ce qui concerne des garanties additionnelles pour les échanges intracommunautaires de bovins en rapport avec la rhinotrachéite infectieuse bovine et l’approbation des programmes d’éradication présentés par certains États membres, JO L 249 du 23.7.2004, p. 20; modifiée en dernier lieu par la décision d’exécution (UE) 2017/888, JO L 135 du 24.5.2017, p. 27.
