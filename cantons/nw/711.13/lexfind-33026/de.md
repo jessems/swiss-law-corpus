@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.13"
 title: "Verordnung zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/195149/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200525/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33026"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ diesen Schulen tätiges Personal müssen bei Präsenzunterricht eine Gesichtsmas
 2 Für Aktivitäten in den Bereichen Sport und Kultur in Klassen der Sekundarstufe I gelten die Vorgaben für den nichtprofessionellen Bereich
 der Art. 6e und 6f der Covid-19-Verordnung besondere Lage3 mit Ausnahme der Beschränkung der Gruppengrösse.
 
-Stand: 1. Januar 2021
+Stand: 23. Februar 2021
 
 1
 
@@ -59,18 +59,23 @@ Fernunterricht erteilt.
 
 §3
 
-Besondere Bestimmungen für Veranstaltungen
-
-1 Es ist verboten, Veranstaltungen gemäss Art. 6 Abs. 1 der Covid-19Verordnung besondere Lage3 mit über 30 Personen durchzuführen. Nicht
-mitzuzählen sind dabei Personen, die im Rahmen ihrer beruflichen Tätigkeit mitwirken, und Personen, die bei der Durchführung der Veranstaltung
-mithelfen.
-2 An den Weihnachtstagen dürfen am 24., 25. und 26. Dezember Gottesdienste mit bis zu 50 Personen durchgeführt werden.6
+Aufgehoben8
 
 §4
 
 Für das Publikum geschlossene Einrichtungen
 und Betriebe
 Erotik- und Sexbetriebe sind für das Publikum geschlossen.
+§ 4a
+
+Covid-19-Impfungen durch Apothekerinnen und Apotheker8
+
+1 Das Amt ist für die Beauftragung der Apothekerinnen und Apotheker,
+die Covid-19-Impfungen durchführen dürfen, gemäss Art. 64a Abs. 2 lit. b
+der Verordnung über die Bekämpfung übertragbarer Krankheiten des
+Menschen (Epidemienverordnung, EpV)9 zuständig.
+2 Das Amt führt eine Liste der beauftragten Apothekerinnen und Apotheker und stellt diese der Gemeinsamen Einrichtung KVG (GEKVG) zu.
+
 §5
 Evaluation
 Der Regierungsrat überprüft die Erforderlichkeit der Massnahmen gemäss dieser Verordnung regelmässig, mindestens alle zwei Wochen.
@@ -109,8 +114,13 @@ Kraft seit 10. Dezember 2020
 7
 Fassung gemäss Regierungsratsbeschluss vom 15. Dezember 2020, A 2021, 6; in Kraft
 seit 1. Januar 2021
+8
+Fassung gemäss Regierungsratsbeschluss vom 23. Februar 2021, A 2021, 394; in Kraft
+seit 1. März 2021
+9
+SR 818.101.1
 2
 
-Stand: 1. Januar 2021
+Stand: 23. Februar 2021
 
 3
