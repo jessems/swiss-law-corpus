@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.611"
 title: "Kantonale Grundbuchverordnung"
 lang: "de"
-version: "2015-01-02"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.611/versions/1684/show_as_json"
+version: "2021-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.611/versions/2788/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18686"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Grundbuchverordnung
 
 (kGBV)
 
-vom 05.11.2014 (Stand 02.01.2015)
+vom 05.11.2014 (Stand 01.03.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -189,7 +189,7 @@ verordnet:[^1]
 
 ###### Art. 28 Elektronischer Geschäftsverkehr
 
-<sup>1</sup> Die Regelung des elektronischen Geschäftsverkehrs bildet Gegenstand einer separaten Verordnung.
+<sup>1</sup> Die Grundbuchämter sind berechtigt elektronischen Geschäftsverkehr durchzuführen. Die Regelung bildet Gegenstand einer separaten Verordnung. \*
 
 # 4 Grundbuchgebühren
 
@@ -348,11 +348,13 @@ CSW BO/Abl. 1/2015
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 05.11.2014 | 02.01.2015 | Erlass | Erstfassung | BO/Abl. 1/2015 |
+| 23.12.2020 | 01.03.2021 | Art. 28 Abs. 1 | geändert | RO/AGS 2020-130 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 05.11.2014 | 02.01.2015 | Erstfassung | BO/Abl. 1/2015 |
+| Art. 28 Abs. 1 | 23.12.2020 | 01.03.2021 | geändert | RO/AGS 2020-130 |
 
 [^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
