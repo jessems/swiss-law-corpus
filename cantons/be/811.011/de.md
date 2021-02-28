@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.011"
 title: "Verordnung über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/106002/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/201996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20192"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Rechte und Pflichten der Patientinnen und Patienten und der
 Gesundheitsfachpersonen (Patientenrechtsverordnung, PatV)
-vom 23.10.2002 (Stand 01.01.2013)
+vom 23.10.2002 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 38 und 40c des Gesundheitsgesetzes vom 2. Dezember
@@ -33,7 +33,7 @@ a
 die Rechte und Pflichten der Patientinnen und Patienten sowie der Gesundheitsfachpersonen,
 b* …
 c
-die Rechte und Pflichten der Patientinnen und Patienten in den öffentlich-rechtlichen Institutionen des Gesundheitswesens des Kantons.
+die Rechte und Pflichten der Patientinnen und Patienten in den öffentlichrechtlichen Institutionen des Gesundheitswesens des Kantons.
 2
 Anwendbar sind im Übrigen die Vorschriften des GesG und des Gesetzes
 vom 2. Dezember 1973 über Spitäler und Schulen für Spitalberufe (Spitalgesetz, SpG)2)sowie des Datenschutzgesetzes vom 19. Februar 19863).
@@ -142,24 +142,10 @@ b
 den Geburtsverlauf betreffende Behandlungsdokumentationen.
 3
 Für Behandlungsdokumentationen, die über Behandlungen erstellt werden,
-deren Risiken sich nach dem gewöhnlichen Lauf der Dinge erst spät verwirkli chen können, ist eine angemessen längere Aufbewahrungsfrist vorzusehen.
+deren Risiken sich nach dem gewöhnlichen Lauf der Dinge erst spät verwirklichen können, ist eine angemessen längere Aufbewahrungsfrist vorzusehen.
 
 3…*
-Art. 7 *
-
-…
-
-Art. 8 *
-
-…
-
-Art. 9 *
-
-…
-
-Art. 10 *
-
-…
+Art. 7–10 * …
 
 4 Information der Bevölkerung über die Entnahme von Organen
 und Gewebe bei Verstorbenen
@@ -192,8 +178,8 @@ Umfang der Datenbearbeitung,
 Bestimmungen über die Schweigepflicht,
 Auflagen und Vereinbarungen betreffend Datensicherheit und Datenschutz.
 3
-Die Gesundheits- und Fürsorgedirektion kann Vorschriften über die Aufnahme
-bestimmter Vertragsbestimmungen erlassen.
+Die Gesundheits-, Sozial- und Integrationsdirektion kann Vorschriften über die
+Aufnahme bestimmter Vertragsbestimmungen erlassen. *
 Art. 13
 Information des Personals
 1
@@ -315,6 +301,7 @@ Beschluss
 24.10.2012
 24.10.2012
 24.10.2012
+16.12.2020
 
 Inkrafttreten
 01.01.2003
@@ -327,6 +314,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.03.2021
 
 Element
 Erlass
@@ -339,6 +327,7 @@ Art. 7
 Art. 8
 Art. 9
 Art. 10
+Art. 12 Abs. 3
 
 Änderung
 Erstfassung
@@ -351,6 +340,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 BAG-Fundstelle
 02-74
@@ -363,6 +353,7 @@ BAG-Fundstelle
 12-97
 12-97
 12-97
+21-001
 
 811.011
 
@@ -380,6 +371,7 @@ Art. 8
 Art. 9
 Art. 10
 Art. 11 Abs. 1
+Art. 12 Abs. 3
 
 Beschluss
 23.10.2002
@@ -392,6 +384,7 @@ Beschluss
 24.10.2012
 24.10.2012
 25.08.2010
+16.12.2020
 
 Inkrafttreten
 01.01.2003
@@ -404,6 +397,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.11.2010
+01.03.2021
 
 Änderung
 Erstfassung
@@ -415,6 +409,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 
 BAG-Fundstelle
@@ -428,3 +423,4 @@ BAG-Fundstelle
 12-97
 12-97
 10-68
+21-001
