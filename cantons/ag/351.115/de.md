@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "351.115"
 title: "Heilmittel- und Betäubungsmittelverordnung"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/193680/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/245791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1429"
 format: "pdf"
 ---
@@ -12,11 +12,10 @@ format: "pdf"
 351.115
 
 Heilmittel- und Betäubungsmittelverordnung (HBV)
-Vom 11. November 2009 (Stand 1. Oktober 2020)
+Vom 11. November 2009 (Stand 1. März 2021)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 40 Abs. 3, 42 Abs. 3, 43 Abs. 2 sowie 57 des Gesundheitsgesetzes
-(GesG) vom 20. Januar 2009 1), *
+gestützt auf die §§ 40 Abs. 3, 42 Abs. 3, 43 Abs. 2 sowie 57 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009 1), *
 beschliesst:
 
 1. Einleitung
@@ -48,7 +47,6 @@ Bewilligungen in Anwendungsbereich dieser Verordnung werden vom Departement Gesu
 SAR 301.100
 
 * Änderungstabellen am Schluss des Erlasses
-2009 S. 454
 
 1
 
@@ -63,7 +61,7 @@ Wer Heilmittel der Abgabekategorien A–D gemäss den Bestimmungen der eidgenös
 Die Bewilligung zur Abgabe von Heilmitteln entspricht bei
 a)
 Apotheken und Drogerien der Betriebsbewilligung gemäss § 35 der Verordnung über die Berufe, Organisationen und Betriebe im Gesundheitswesen
-(VBOB) vom 11. November 2009 1), 2)
+(VBOB) vom 11. November 2009 2), 3)
 b)
 Ärztinnen und Ärzten der Bewilligung gemäss § 44 Abs. 2 GesG sowie § 24,
 c)
@@ -88,8 +86,8 @@ Qualitätssicherung
 1
 Jedes Detailhandelsgeschäft hat ein anerkanntes Qualitätssicherungssystem anzuwenden, das dem Risiko der Berufstätigkeit angemessen ist. Vom Berufsverband anerkannte oder gleichwertige Qualitätssicherungssysteme gelten als angemessen.
 
-1)
 2)
+3)
 
 2
 
@@ -101,7 +99,8 @@ Berichtigung: AGS 2010 S. 38
 § 6
 Räumlichkeiten und Einrichtungen
 1
-Im Rahmen des Verfahrens zur Erteilung einer Betriebsbewilligung zur Führung einer Apotheke ist der Nachweis zu erbringen, dass zweckmässige Räumlichkeiten
+Im Rahmen des Verfahrens zur Erteilung einer Betriebsbewilligung zur Führung
+einer Apotheke ist der Nachweis zu erbringen, dass zweckmässige Räumlichkeiten
 und Einrichtungen gemäss den vollzugserläuternden Richtlinien des Departements
 vorhanden sind, die eine fachgerechte Herstellung, Lagerung und Abgabe der Heilmittel erlauben.
 § 7
@@ -160,7 +159,7 @@ a)
 Name und Praxisadresse der ausstellenden Person in Druckschrift,
 b)
 eigenhändige Unterschrift der ausstellenden Person oder qualifizierte elektronische Signatur gemäss Art. 14 Abs. 2bis des Obligationenrechts (OR) vom
-30. März 1911 1),
+30. März 1911 4),
 c)
 Datum der Ausstellung,
 d)
@@ -173,7 +172,8 @@ Ausführung
 Rezepte sind durch eine Apothekerin oder einen Apotheker persönlich oder unter
 deren Aufsicht auszuführen.
 2
-Auf den auszuführenden Rezepten für rezeptpflichtige Heilmittel sind bei jeder Abgabe der Name der Apotheke und das Datum der Abgabe zu vermerken.
+Auf den auszuführenden Rezepten für rezeptpflichtige Heilmittel sind bei jeder
+Abgabe der Name der Apotheke und das Datum der Abgabe zu vermerken.
 3
 Die Ausführung des Rezepts richtet sich nach den Vorschriften der ausstellenden
 Person. Bei Unstimmigkeiten im Rezept nimmt die Apotheke Kontakt mit der ausstellenden Person auf.
@@ -200,7 +200,7 @@ Bei Abwesenheit der Drogistin oder des Drogisten hat die gesamtverantwortliche
 Leitungsperson der Apotheke die Fachkompetenz im Drogeriebereich auf andere
 Weise sicherzustellen.
 
-1)
+4)
 
 4
 
@@ -221,9 +221,10 @@ nur zulässig, wenn sie räumlich und baulich klar vom übrigen Geschäftsbereic
 § 14
 Räumlichkeiten und Einrichtungen
 1
-Im Rahmen des Verfahrens zur Erteilung einer Betriebsbewilligung zur Führung einer Drogerie ist der Nachweis zu erbringen, dass zweckmässige Räumlichkeiten und
-Einrichtungen gemäss den vollzugserläuternden Richtlinien des Departements vorhanden sind, die eine fachgerechte Herstellung, Lagerung und Abgabe der Heilmittel
-erlauben.
+Im Rahmen des Verfahrens zur Erteilung einer Betriebsbewilligung zur Führung
+einer Drogerie ist der Nachweis zu erbringen, dass zweckmässige Räumlichkeiten
+und Einrichtungen gemäss den vollzugserläuternden Richtlinien des Departements
+vorhanden sind, die eine fachgerechte Herstellung, Lagerung und Abgabe der Heilmittel erlauben.
 § 15
 Herstellung von Arzneimitteln
 1
@@ -268,7 +269,7 @@ kann erneuert werden.
 § 19
 Spitäler und Heime ohne Apotheke
 1
-Spitäler und Heime, welche keine eigene Apotheke betreiben, müssen die Verantwortung für die Abgabe von Heilmitteln mittels Vertrag einer Apothekerin oder ei nem Apotheker mit Berufsausübungsbewilligung übertragen.
+Spitäler und Heime, welche keine eigene Apotheke betreiben, müssen die Verantwortung für die Abgabe von Heilmitteln mittels Vertrag einer Apothekerin oder einem Apotheker mit Berufsausübungsbewilligung übertragen.
 2
 Dieser Vertrag muss insbesondere ein den konkreten Verhältnissen des Spitals oder
 Heims angemessenes Pensum vorsehen und ist dem Departement einzureichen.
@@ -287,7 +288,7 @@ Abgabe an Gewerbeausstellungen
 1
 Die Abgabe von Heilmitteln an Gewerbeausstellung durch Apotheken und Drogerien bedarf eine vorgängige Bewilligung des Departements.
 2
-Die Bewilligung wird erteilt, wenn infrastrukturell und personell eine ordnungsgemäss Abgabe der Heilmittel sichergestellt ist.
+Die Bewilligung wird erteilt, wenn infrastrukturell und personell eine ordnungsgemässe Abgabe der Heilmittel sichergestellt ist. *
 
 6
 
@@ -307,8 +308,8 @@ a)
 Impfung gegen Grippe,
 b)
 Impfung gegen Frühsommer-Meningoenzephalitis (FSME),
-c)
-Tetanus-Prophylaxe bei Verletzungen (Kombinationsimpfstoff).
+c) * Tetanus-Prophylaxe bei Verletzungen (Kombinationsimpfstoff),
+d) * Impfung gegen Covid-19.
 2
 Apothekerinnen und Apotheker dürfen keine Impfungen vornehmen bei
 a)
@@ -344,9 +345,9 @@ Vollzug erlassen.
 Anwendung von Arzneimitteln
 1
 Personen gemäss Art. 27a Abs. 2 lit. a–d der Verordnung über die Arzneimittel
-(Arzneimittelverordnung, VAM) vom 17. Oktober 2001 1) sind berechtigt, die in ihrem Beruf notwendigen Arzneimittel anzuwenden.
+(Arzneimittelverordnung, VAM) vom 17. Oktober 2001 5) sind berechtigt, die in ihrem Beruf notwendigen Arzneimittel anzuwenden.
 
-1)
+5)
 
 SR 812.212.21
 
@@ -435,8 +436,7 @@ Zuständigkeiten
 1
 Dem Departement obliegt die Aufsicht über das Betäubungsmittelwesen. Es ist unter Vorbehalt von Absatz 3 zuständig für die Erteilung und den Entzug von Bewilligungen gemäss den Bestimmungen des eidgenössischen Betäubungsmittelrechts.
 2
-Im Übrigen liegt die Zuständigkeit zum Vollzug der Betäubungsmittelgesetzgebung
-bei der Kantonsapothekerin oder dem Kantonsapotheker. Sie oder er sorgt insbesondere für die Durchführung der Kontrollen sowie die Entsorgung von beschlagnahmten Betäubungsmitteln.
+Im Übrigen liegt die Zuständigkeit zum Vollzug der Betäubungsmittelgesetzgebung bei der Kantonsapothekerin oder dem Kantonsapotheker. Sie oder er sorgt insbesondere für die Durchführung der Kontrollen sowie die Entsorgung von beschlagnahmten Betäubungsmitteln.
 3
 Zuständig für die Bewilligung von Betäubungsmittel-Substitutions-programmen ist
 die Kantonsärztin oder der Kantonsarzt.
@@ -478,34 +478,54 @@ DR. GRÜNENFELDER
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+11.11.2009
 25.05.2010
 08.11.2017
 08.11.2017
 16.09.2020
+20.01.2021
+20.01.2021
+20.01.2021
 
 Inkrafttreten
+01.01.2010
 25.05.2010
 01.01.2018
 01.01.2018
 01.10.2020
+01.03.2021
+01.03.2021
+01.03.2021
 
 Element
+Erlass
 § 24 Abs. 3
 Ingress
 § 23 Abs. 2
 § 22a
+§ 21 Abs. 2
+§ 22a Abs. 1, lit. c)
+§ 22a Abs. 1, lit. d)
 
 Änderung
+Erstfassung
 aufgehoben
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
+2009 S. 454
 2010 S. 201
 2017/9-25
 2017/9-25
 2020/14-06
+AGS 2021/02-06
+AGS 2021/02-06
+AGS 2021/02-06
 
 11
 
@@ -513,33 +533,53 @@ AGS Fundstelle
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Ingress
+§ 21 Abs. 2
 § 22a
+§ 22a Abs. 1, lit. c)
+§ 22a Abs. 1, lit. d)
 § 23 Abs. 2
 § 24 Abs. 3
 
 12
 
 Beschluss
+11.11.2009
 08.11.2017
+20.01.2021
 16.09.2020
+20.01.2021
+20.01.2021
 08.11.2017
 25.05.2010
 
 Inkrafttreten
+01.01.2010
 01.01.2018
+01.03.2021
 01.10.2020
+01.03.2021
+01.03.2021
 01.01.2018
 25.05.2010
 
 Änderung
+Erstfassung
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
 aufgehoben
 
 AGS Fundstelle
+2009 S. 454
 2017/9-25
+AGS 2021/02-06
 2020/14-06
+AGS 2021/02-06
+AGS 2021/02-06
 2017/9-25
 2010 S. 201
