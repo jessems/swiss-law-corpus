@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.111"
 title: "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/105757/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/201995/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20167"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ format: "pdf"
 Ordonnance
 sur les activités professionnelles dans le secteur sanitaire (Ordonnance
 sur la santé publique, OSP)
-du 24.10.2001 (état au 01.01.2018)
+du 24.10.2001 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14 à 38 de la loi du 2 décembre 1984 sur la santé publique
-(LSP)1) et la loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (loi sur les produits thérapeutiques, LPTh)2),
+(LSP)1) et la loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (loi sur les produits thérapeutiques, LPTh) 2),
 sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
 
@@ -95,7 +95,8 @@ ostéopathes.
 Art. 3
 Documents à fournir
 1
-La personne qui souhaite obtenir une autorisation d'exercer est tenue de fournir les documents suivants au service compétent de la Direction de la santé publique et de la prévoyance sociale (SAP; ci-après service compétent):
+La personne qui souhaite obtenir une autorisation d'exercer est tenue de fournir les documents suivants au service compétent de la Direction de la santé,
+des affaires sociales et de l’intégration (DSSI; ci-après service compétent): *
 a
 b
 
@@ -107,8 +108,7 @@ d
 un certificat médical attestant qu'elle remplit les conditions de santé requises pour l'exercice de la profession;
 e
 un extrait du casier judiciaire;
-f* …
-g* …
+f–g * …
 2
 En cas de besoin, le service compétent peut exiger des documents supplémentaires.
 3
@@ -410,9 +410,10 @@ soient trompés ou abusés, conformément à l'article 29, alinéa 3 LSP.
 c
 
 Art. 13 *
-Office des personnes âgées et handicapées
+Office des personnes âgées et des personnes handicapées *
 1
-L’Office des personnes âgées et handicapées (OPAH) est compétent pour délivrer *
+L’Office des personnes âgées et des personnes handicapées (OPAH) est
+compétent pour délivrer *
 a
 b
 
@@ -585,38 +586,15 @@ Les psychothérapeutes ne possédant pas de formation médicale de base
 sont habilités à traiter les maladies et les troubles psychiques à l'aide de
 moyens psychologiques.
 Art. 24
-1
+1–5
 …*
-2
-
-…*
-
-3
-
-…*
-
-4
-
-…*
-
-5
-
-…*
-
-6
 
 Conditions d'octroi de l'autorisation
 
+6
+
 Les conditions d'octroi sont régies par l'article 24 de la loi fédérale du 18 mars
 2011 sur les professions relevant du domaine de la psychologie (loi sur les professions de la psychologie, LPsy)1). *
-
-1)
-
-RS 935.81
-
-11
-
-811.111
 
 2.6 Hommes sages-femmes et sages-femmes *
 Art. 25
@@ -625,11 +603,17 @@ Activité
 Les hommes sages-femmes et les sages-femmes sont habilités
 a
 b
+1)
+
+à conseiller et surveiller les femmes enceintes et à les préparer à l'accou chement;
+à diriger l'accouchement;
+RS 935.81
+
+11
 c
 d*
 
-à conseiller et surveiller les femmes enceintes et à les préparer à l'accouchement;
-à diriger l'accouchement;
+811.111
 à prodiguer les soins nécessaires à la parturiente et au nouveau-né;
 …
 
@@ -665,11 +649,6 @@ Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993 sur
 la reconnaissance des diplômes de fin d'études. *
-
-811.111
-
-12
-
 2
 
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
@@ -677,6 +656,10 @@ sa profession sous la surveillance d'un professionnel ou d'une professionnelle
 des soins infirmiers pendant au moins deux ans après l'obtention du diplôme.
 L'OPAH peut reconnaître au maximum une année de pratique dans une activité
 équivalente à l'étranger.
+
+811.111
+
+12
 
 2.8 Physiothérapeutes
 Art. 29
@@ -713,15 +696,16 @@ lutter contre la maladie ou le handicap;
 leur permettre de retrouver et de maintenir leur autonomie personnelle,
 sociale et professionnelle.
 
-13
-
-811.111
-
 Art. 32
 Conditions d'octroi de l'autorisation
 1
 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993 sur
 la reconnaissance des diplômes de fin d'études.
+
+13
+
+811.111
+
 2
 
 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
@@ -1038,7 +1022,7 @@ pendant au moins six mois après avoir achevé sa formation.
 4
 
 La Commission spécialisée pour les médecines douces édicte des directives
-sur l'évaluation de la formation à l'intention de la SAP.
+sur l'évaluation de la formation à l'intention de la DSSI. *
 5
 
 L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
@@ -1078,7 +1062,7 @@ pendant au moins six mois après avoir achevé sa formation.
 4
 
 La Commission spécialisée pour les médecines douces édicte des directives
-sur l'évaluation de la formation à l'intention de la SAP.
+sur l'évaluation de la formation à l'intention de la DSSI. *
 5
 
 L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
@@ -1119,7 +1103,7 @@ pendant au moins six mois après avoir achevé sa formation.
 4
 
 La Commission spécialisée pour les médecines douces édicte des directives
-sur l'évaluation de la formation à l'intention de la SAP.
+sur l'évaluation de la formation à l'intention de la DSSI. *
 5
 
 L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
@@ -1169,7 +1153,7 @@ pendant au moins six mois après avoir achevé sa formation.
 4
 
 La Commission spécialisée pour les médecines douces édicte des directives
-sur l'évaluation de la formation à l'intention de la SAP.
+sur l'évaluation de la formation à l'intention de la DSSI. *
 5
 
 L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
@@ -1380,8 +1364,8 @@ Elles peuvent intervenir en tout temps et aussi souvent que nécessaire (inspect
 
 L'OPHC peut charger les pharmaciens et les pharmaciennes, les droguistes
 ou les médecins titulaires d'un diplôme fédéral d'effectuer des inspections. Les
-inspecteurs et les inspectrices sont nommés par la SAP, sur proposition de
-l'OPHC. La SAP fixe le montant des indemnités qui leur sont versées. *
+inspecteurs et les inspectrices sont nommés par la DSSI, sur proposition de
+l'OPHC. La DSSI fixe le montant des indemnités qui leur sont versées. *
 4
 
 L'OPHC peut prélever gratuitement, dans le cadre de la surveillance du marché, les échantillons nécessaires pour contrôler la sécurité des produits thérapeutiques, exiger les renseignements et les documents indispensables et demander tout autre soutien. *
@@ -1396,27 +1380,19 @@ Les activités suivantes doivent être accomplies en personne ou surveillées
 par le pharmacien ou la pharmacienne: *
 a*
 b*
-c*
-d*
-e*
-f*
 
 …
 les conseils donnés au public ou aux membres du corps médical sur des
 médicaments,
-la remise au public de médicaments des catégories A, B et C.
-…
-…
-…
+c * la remise au public de médicaments des catégories A, B et C.
+d–f * …
+2
+La remise de médicaments de la catégorie D peut être effectuée uniquement
+par le ou la droguiste ou sous sa surveillance. *
 
 811.111
 
 26
-
-2
-
-La remise de médicaments de la catégorie D peut être effectuée uniquement
-par le ou la droguiste ou sous sa surveillance. *
 
 3.1.7 Contrôle
 Art. 67 *
@@ -1454,6 +1430,8 @@ Avant d'exécuter une ordonnance, le pharmacien ou la pharmacienne doit vérifie
 a
 b*
 c*
+d
+
 1)
 
 a été délivrée par un professionnel ou une professionnelle autorisée et
@@ -1462,6 +1440,7 @@ indique la désignation, la teneur en substances actives et la forme galénique 
 ainsi que la posologie;
 est un original daté et signé ou porte une signature électronique au sens
 de l'article 14, alinéa 2bis du Code des obligations (CO)1);
+porte le nom et l'année de naissance du patient ou de la patiente.
 
 RS 220
 
@@ -1469,15 +1448,12 @@ RS 220
 
 811.111
 
-d
+2
 
-porte le nom et l'année de naissance du patient ou de la patiente.
 Si le pharmacien ou la pharmacienne constate ou soupçonne des risques
 d'interactions avec d'autres médicaments utilisés par le patient ou la patiente
 ou l'existence d'une erreur de la part de la personne ayant délivré l'ordonnance
 médicale, il ou elle doit prendre contact sans tarder avec l'auteur de l'ordonnance avant de l'exécuter. *
-2
-
 3
 
 Le pharmacien ou la pharmacienne est tenue de donner des informations au
@@ -1647,39 +1623,7 @@ En règle générale, peut être remis une seule fois en début de traitement au
 sens de l'article 31, alinéa 2 LSP, l'emballage original le plus petit d'un médicament. *
 
 3.2.2 … *
-Art. 76 *
-
-…
-
-Art. 77 *
-
-…
-
-Art. 78 *
-
-…
-
-Art. 79 *
-
-…
-
-Art. 80 *
-
-…
-
-Art. 81 *
-
-…
-
-Art. 82 *
-
-…
-
-Art. 83 *
-
-…
-
-Art. 84 *
+Art. 76–84 *
 
 …
 
@@ -1695,34 +1639,35 @@ Art. 86
 Surveillance
 1
 Les activités et les entreprises du secteur sanitaire au sens de la LSP et de la
-présente ordonnance sont placées sous la surveillance de la SAP.
-
-1)
-
-RSB 154.21
-
-31
-
-811.111
-
+présente ordonnance sont placées sous la surveillance de la DSSI. *
 Art. 87
 Voies de droit
 1
 Les décisions du service compétent peuvent faire l'objet d'un recours auprès
-du directeur ou de la directrice de la santé publique et de la prévoyance sociale
-conformément aux dispositions de la loi du 23 mai 1989 sur la procédure et la
-juridiction administratives1).
+du directeur ou de la directrice de la santé, des affaires sociales et de l’intégra tion conformément aux dispositions de la loi du 23 mai 1989 sur la procédure
+et la juridiction administratives (LPJA)2). *
 
 5 Dispositions transitoires et dispositions finales
 Art. 88
 Activités précédemment soumises à autorisation
 1
-Les autorisations délivrées avant l'entrée en vigueur de la présente ordon nance restent valables, pour autant que l'activité sanitaire en question soit soumise à autorisation en vertu de cette ordonnance.
+Les autorisations délivrées avant l'entrée en vigueur de la présente ordonnance restent valables, pour autant que l'activité sanitaire en question soit soumise à autorisation en vertu de cette ordonnance.
 2
 
 Si une activité sanitaire n'est plus soumise à autorisation selon les termes de
 la présente ordonnance, l'autorisation délivrée conformément au droit antérieur
 perd sa validité.
+
+1)
+2)
+
+RSB 154.21
+RSB 155.21
+
+31
+
+811.111
+
 Art. 89
 Activités nouvellement soumises à autorisation
 1
@@ -1738,54 +1683,39 @@ Art. 90
 Modification d'un acte législatif
 1
 L'ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale (ordonnance sur les émoluments, OEmo)2) est modifiée comme suit:
+cantonale (ordonnance sur les émoluments, OEmo) 1) est modifiée comme suit:
 Art. 91
 Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
-2.
-1)
-2)
 
 ordonnance du 15 août 1911 concernant les assistants et les remplaçants
 des médecins, des dentistes et des vétérinaires (RSB 811.113),
-ordonnance du 3 décembre 1965 sur l'exercice de l'art dentaire (RSB
+2. ordonnance du 3 décembre 1965 sur l'exercice de l'art dentaire (RSB
 811.131),
-RSB 155.21
+3. ordonnance du 10 août 1988 sur les techniciennes-dentistes et les techniciens-dentistes (RSB 811.132),
+4. ordonnance du 15 janvier 1986 sur la prestation de serment des médecins, des dentistes, des pharmaciens et des vétérinaires (RSB 811.141),
+5. ordonnance du 5 septembre 1990 sur les chiropraticiens et les chiropraticiennes (811.21),
+6. ordonnance du 25 mai 1945 sur l'exercice de la profession de garde-malade (RSB 811.51),
+7. ordonnance du 14 septembre 1988 sur les sages-femmes (RSB 811.53),
+8. ordonnance du 4 mai 1988 sur les physiothérapeutes (RSB 811.61),
+9. ordonnance du 12 mars 1988 sur les ergothérapeutes (RSB 811.62),
+10. ordonnance du 27 octobre 1971 sur les pédicures (RSB 811.63),
+11. ordonnance du 25 septembre 1985 sur les diététiciennes et les diététiciens (RSB 811.66),
+12. ordonnance du 14 septembre 1988 sur les psychothérapeutes (RSB
+811.67),
+1)
+
 RSB 154.21
 
 811.111
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
 
 32
 
-ordonnance du 10 août 1988 sur les techniciennes-dentistes et les techniciens-dentistes (RSB 811.132),
-ordonnance du 15 janvier 1986 sur la prestation de serment des médecins, des dentistes, des pharmaciens et des vétérinaires (RSB 811.141),
-ordonnance du 5 septembre 1990 sur les chiropraticiens et les chiropraticiennes (811.21),
-ordonnance du 25 mai 1945 sur l'exercice de la profession de garde-malade (RSB 811.51),
-ordonnance du 14 septembre 1988 sur les sages-femmes (RSB 811.53),
-ordonnance du 4 mai 1988 sur les physiothérapeutes (RSB 811.61),
-ordonnance du 12 mars 1988 sur les ergothérapeutes (RSB 811.62),
-ordonnance du 27 octobre 1971 sur les pédicures (RSB 811.63),
-ordonnance du 25 septembre 1985 sur les diététiciennes et les diététiciens (RSB 811.66),
-ordonnance du 14 septembre 1988 sur les psychothérapeutes (RSB
-811.67),
-ordonnance du 21 mars 1990 sur les pharmacies publiques et privées ainsi que les pharmacies d'hôpitaux (ordonnance sur les pharmacies) (RSB
+13. ordonnance du 21 mars 1990 sur les pharmacies publiques et privées ainsi que les pharmacies d'hôpitaux (ordonnance sur les pharmacies) (RSB
 813.41),
-ordonnance du 21 mars 1990 sur les drogueries (RSB 813.45).
-
+14. ordonnance du 21 mars 1990 sur les drogueries (RSB 813.45).
 Art. 92
 Entrée en vigueur
 1
@@ -2427,8 +2357,8 @@ abrogé
 abrogé
 introduit
 introduit
-titre modifié
 modifié
+titre modifié
 introduit
 introduit
 modifié
@@ -2733,8 +2663,73 @@ introduit
 18-009
 
 37
+Décision
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 811.111
+Entrée en vigueur
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 3 al. 1
+Art. 13
+Art. 13 al. 1
+Art. 48 al. 4
+Art. 50 al. 4
+Art. 52 al. 4
+Art. 54 al. 4
+Art. 65 al. 3
+Art. 86 al. 1
+Art. 87 al. 1
+
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+
+811.111
+
+38
 
 Tableau des modifications par disposition
 Elément
@@ -2744,6 +2739,7 @@ Décision
 Texte législatif
 Art. 2 al. 1, f
 Art. 2 al. 1, g
+Art. 3 al. 1
 Art. 3 al. 1, f
 Art. 3 al. 1, g
 Art. 3 al. 4
@@ -2780,12 +2776,12 @@ Art. 11 al. 4
 Art. 12 al. 3
 Art. 12 al. 3, c
 Art. 13
-Art. 13 al. 1
-Art. 14 al. 1
+Art. 13
 
 24.10.2001
 26.10.2005
 26.10.2005
+16.12.2020
 27.10.2010
 27.10.2010
 26.10.2005
@@ -2822,13 +2818,13 @@ Art. 14 al. 1
 26.10.2005
 15.11.2017
 27.10.2010
-26.10.2005
-27.10.2010
+16.12.2020
 
 Entrée en vigueur
 01.01.2002
 01.01.2006
 01.01.2006
+01.03.2021
 01.01.2011
 01.01.2011
 01.01.2006
@@ -2865,8 +2861,7 @@ Entrée en vigueur
 01.01.2006
 01.01.2018
 01.01.2011
-01.01.2006
-01.01.2011
+01.03.2021
 
 Modification
 
@@ -2875,6 +2870,7 @@ Référence ROB
 première version
 modifié
 modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -2911,12 +2907,12 @@ modifié
 introduit
 modifié
 modifié
-modifié
-modifié
+titre modifié
 
 01-79
 05-124
 05-124
+21-001
 10-96
 10-96
 05-124
@@ -2953,17 +2949,19 @@ modifié
 05-124
 18-009
 10-96
-05-124
-10-96
+21-001
+
+39
 
 811.111
-
-38
 
 Elément
 
 Décision
 
+Art. 13 al. 1
+Art. 13 al. 1
+Art. 14 al. 1
 Art. 14 al. 1, a
 Art. 15 al. 2, f
 Art. 16 al. 1
@@ -3004,11 +3002,11 @@ Art. 44 al. 4
 Art. 45 al. 1, f
 Art. 46 al. 1
 Art. 47 al. 1, c
-Art. 49 al. 1
-Art. 53 al. 1, c
-Art. 56 al. 1
-Titre 3
+Art. 48 al. 4
 
+26.10.2005
+16.12.2020
+27.10.2010
 27.10.2010
 26.10.2005
 27.10.2010
@@ -3049,12 +3047,12 @@ Titre 3
 26.10.2005
 27.10.2010
 26.10.2005
-26.10.2005
-26.10.2005
-27.10.2010
-26.10.2005
+16.12.2020
 
 Entrée en vigueur
+01.01.2006
+01.03.2021
+01.01.2011
 01.01.2011
 01.01.2006
 01.01.2011
@@ -3095,15 +3093,15 @@ Entrée en vigueur
 01.01.2006
 01.01.2011
 01.01.2006
-01.01.2006
-01.01.2006
-01.01.2011
-01.01.2006
+01.03.2021
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
 modifié
 abrogé
 modifié
@@ -3145,10 +3143,10 @@ abrogé
 modifié
 modifié
 modifié
-abrogé
-modifié
-modifié
 
+05-124
+21-001
+10-96
 10-96
 05-124
 10-96
@@ -3189,19 +3187,23 @@ modifié
 05-124
 10-96
 05-124
-05-124
-05-124
-10-96
-05-124
-
-39
+21-001
 
 811.111
+
+40
 
 Elément
 
 Décision
 
+Art. 49 al. 1
+Art. 50 al. 4
+Art. 52 al. 4
+Art. 53 al. 1, c
+Art. 54 al. 4
+Art. 56 al. 1
+Titre 3
 Art. 57 al. 2
 Art. 58 al. 1
 Art. 58 al. 2
@@ -3235,19 +3237,19 @@ Art. 64 al. 1, b
 Art. 65 al. 2
 Art. 65 al. 3
 Art. 65 al. 3
+Art. 65 al. 3
 Art. 65 al. 4
 Art. 65 al. 5
 Art. 66 al. 1
-Art. 66 al. 1, a
-Art. 66 al. 1, b
-Art. 66 al. 1, c
-Art. 66 al. 1, d
-Art. 66 al. 1, e
-Art. 66 al. 1, f
-Art. 66 al. 2
-Art. 67
 
 26.10.2005
+16.12.2020
+16.12.2020
+26.10.2005
+16.12.2020
+27.10.2010
+26.10.2005
+26.10.2005
 26.10.2005
 15.11.2017
 26.10.2005
@@ -3280,42 +3282,18 @@ Art. 67
 15.11.2017
 26.10.2005
 15.11.2017
+16.12.2020
 26.10.2005
 26.10.2005
 26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2006
 
 Entrée en vigueur
 01.01.2006
+01.03.2021
+01.03.2021
 01.01.2006
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
+01.03.2021
+01.01.2011
 01.01.2006
 01.01.2006
 01.01.2006
@@ -3323,8 +3301,9 @@ Entrée en vigueur
 01.01.2006
 01.01.2006
 01.01.2006
-01.01.2018
 01.01.2006
+01.01.2006
+01.01.2018
 01.01.2018
 01.01.2006
 01.01.2006
@@ -3334,6 +3313,22 @@ Entrée en vigueur
 01.01.2006
 01.01.2006
 01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2006
+01.01.2018
+01.03.2021
 01.01.2006
 01.01.2006
 01.01.2006
@@ -3342,6 +3337,13 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3376,40 +3378,16 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
-abrogé
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
 
 05-124
+21-001
+21-001
 05-124
-18-009
-05-124
-05-124
-05-124
-05-124
-05-124
-18-009
-18-009
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
+21-001
+10-96
 05-124
 05-124
 05-124
@@ -3417,8 +3395,9 @@ modifié
 05-124
 05-124
 05-124
-18-009
 05-124
+05-124
+18-009
 18-009
 05-124
 05-124
@@ -3431,15 +3410,39 @@ modifié
 05-124
 05-124
 05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+18-009
+05-124
+05-124
+05-124
+18-009
+05-124
+18-009
+21-001
+05-124
+05-124
+05-124
+
+41
 
 811.111
-
-40
 
 Elément
 
 Décision
 
+Art. 66 al. 1, a
+Art. 66 al. 1, b
+Art. 66 al. 1, c
+Art. 66 al. 1, d
+Art. 66 al. 1, e
+Art. 66 al. 1, f
+Art. 66 al. 2
+Art. 67
 Art. 67 al. 3
 Art. 68 al. 1
 Art. 68 al. 2
@@ -3476,103 +3479,231 @@ Titre 3.2.2
 Art. 76
 Art. 77
 Art. 78
+
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2006
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+15.11.2017
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+15.11.2017
+26.10.2005
+15.11.2017
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+15.11.2017
+15.11.2017
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+
+Entrée en vigueur
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2006
+01.01.2018
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2018
+01.01.2018
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+
+Modification
+
+Référence ROB
+
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+titre modifié
+introduit
+introduit
+abrogé
+abrogé
+abrogé
+abrogé
+
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+18-009
+05-124
+05-124
+05-124
+05-124
+18-009
+18-009
+05-124
+05-124
+05-124
+18-009
+05-124
+05-124
+05-124
+18-009
+05-124
+18-009
+18-009
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+18-009
+05-124
+05-124
+05-124
+05-124
+18-009
+18-009
+05-124
+05-124
+05-124
+05-124
+
+811.111
+
+42
+
+Elément
+
+Décision
+
 Art. 79
 Art. 80
 Art. 81
 Art. 82
 Art. 83
 Art. 84
+Art. 86 al. 1
+Art. 87 al. 1
 Titre T1
 Art. T1-1
 
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-15.11.2017
-15.11.2017
 26.10.2005
 26.10.2005
 26.10.2005
 26.10.2005
 26.10.2005
 26.10.2005
-26.10.2005
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-15.11.2017
-15.11.2017
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
-26.10.2005
+16.12.2020
+16.12.2020
 27.10.2010
 27.10.2010
 
 Entrée en vigueur
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2018
-01.01.2018
 01.01.2006
 01.01.2006
 01.01.2006
 01.01.2006
 01.01.2006
 01.01.2006
-01.01.2006
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
+01.03.2021
+01.03.2021
 01.01.2011
 01.01.2011
 
@@ -3580,96 +3711,24 @@ Modification
 
 Référence ROB
 
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-titre modifié
-introduit
-introduit
 abrogé
 abrogé
 abrogé
 abrogé
 abrogé
 abrogé
-abrogé
-abrogé
-abrogé
-abrogé
+modifié
+modifié
 introduit
 introduit
 
-18-009
-05-124
-05-124
-05-124
-05-124
-18-009
-18-009
-05-124
-05-124
-05-124
-18-009
-05-124
-05-124
-05-124
-18-009
-05-124
-18-009
-18-009
 05-124
 05-124
 05-124
 05-124
 05-124
 05-124
-05-124
-18-009
-05-124
-05-124
-05-124
-05-124
-18-009
-18-009
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
-05-124
+21-001
+21-001
 10-96
 10-96
-
-41
-
-811.111
