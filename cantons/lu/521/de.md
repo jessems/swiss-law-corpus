@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190116/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/206204/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 521
 Studienordnung
 für die Ausbildung an der Hochschule Luzern,
 FH Zentralschweiz
-vom 13. Juni 2014* (Stand 1. September 2020)
+vom 13. Juni 2014* (Stand 1. März 2021)
 
 Der Fachhochschulrat der Hochschule Luzern,
 gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011 1,
@@ -859,20 +859,16 @@ Dem Zulassungsstudium ist eine bestandene Aufnahmeprüfung für eine andere Schw
 Nr. 521
 Anhang 2 25
 
-Voraussetzungen für die Zulassung zur
-Bachelor-Ausbildung an der Hochschule Luzern –
-Wirtschaft
+Voraussetzungen für die Zulassung zur BachelorAusbildung an der Hochschule Luzern – Wirtschaft
 
 Als Zulassungsvoraussetzungen zu den Bachelor-Studiengängen gelten:
 a. aa. für den Bachelor of Science in Business Administration:
 eine eidgenössisch anerkannte Berufsmaturität mit Ausrichtung Wirtschaft und
 Dienstleistungen in Verbindung mit einer kaufmännischen Grundbildung,
 bb. für den Bachelor of Science in Business Psychology:
-eine eidgenössisch anerkannte Berufsmaturität mit Ausrichtung Wirtschaft und
-Dienstleistungen oder Gesundheit und Soziales in Verbindung mit einer kaufmännischen oder gesundheitlich-sozialen Grundbildung,
+eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen Grundbildung,
 cc. für den Bachelor of Science in Mobility, Data Science and Economics:
-eine eidgenössisch anerkannte Berufsmaturität mit Ausrichtung Technik, Architektur und Life Sciences oder Wirtschaft und Dienstleistungen in Verbindung
-mit einer technischen oder kaufmännischen Grundbildung,
+eine eidgenössisch anerkannte Berufsmaturität mit Ausrichtung Technik, Architektur und Life Sciences oder Wirtschaft und Dienstleistungen in Verbindung mit einer technischen oder kaufmännischen Grundbildung,
 b. eine eidgenössisch anerkannte Berufsmaturität ohne Grundbildung im jeweiligen
 Fachbereich und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung
 verwandten Beruf,
@@ -887,24 +883,24 @@ der Studienrichtung verwandten Beruf,
 h. ein eidgenössisches Diplom oder ein eidgenössischer Fachausweis und mindestens
 ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie
 eine bestandene Aufnahmeprüfung der Hochschule Luzern – Wirtschaft oder
+i. ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e erwähnten Abschlüsse nicht zweifelsfrei feststeht, und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie eine bestandene Aufnahmeprüfung der Hochschule Luzern – Wirtschaft
+Fassung gemäss Änderung vom 29. März 2020, rückwirkend in Kraft seit dem 1. März 2021
+(G 2021-020).
 
 25
 
-Fassung gemäss Änderung vom 18. Juni 2020, in Kraft seit dem 1. September 2020 (G 2020-048).
-
 Nr. 521
-i.
 
-ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e erwähnten Abschlüsse nicht zweifelsfrei feststeht, und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie eine bestandene Aufnahmeprüfung der Hochschule Luzern – Wirtschaft
+21
 
 sowie in jedem Fall
 j.
 
-21
-
 dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
-Das Departement regelt das Nähere zu den Aufnahmeprüfungen.
+Ergänzend wird für die Zulassung zur Bachelor-Ausbildung in Business Psychology das
+Bestehen einer psychologischen Eignungsabklärung an der Hochschule Luzern – Wirtschaft vorausgesetzt.
+Das Departement regelt das Nähere zu den Aufnahmeprüfungen und zur Eignungsabklärung.
 
 22
 
