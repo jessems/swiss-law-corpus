@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.1"
 title: "Verordnung über die Fachkommissionen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/127422/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/202067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22760"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Fachkommissionen (Fachkommissionenverordnung, FKV)
-vom 24.10.2001 (Stand 01.01.2018)
+vom 24.10.2001 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absätze 2 und 3 des Gesundheitsgesetzes vom 2. Dezember 1984 (GesG)1),
@@ -26,8 +26,7 @@ beschliesst:
 Art. 1
 Aufgaben
 1
-Die Fachkommissionen beraten die Gesundheits- und Fürsorgedirektion sowie deren Ämter und Dienststellen im Bereich der beruflichen Tätigkeiten und
-Betriebe des Gesundheitswesens.
+Die Fachkommissionen beraten die Gesundheits-, Sozial- und Integrationsdirektion sowie deren Ämter und Dienststellen im Bereich der beruflichen Tätigkeiten und Betriebe des Gesundheitswesens. *
 2
 
 Sie können insbesondere zur Begutachtung und Berichterstattung für folgende Fragen herangezogen werden:
@@ -46,11 +45,12 @@ Wahl
 1
 Die Fachkommissionspräsidentin oder der Fachkommissionspräsident und
 die Mitglieder der Fachkommissionen werden vom Regierungsrat auf Antrag
-der Gesundheits- und Fürsorgedirektion für die Dauer von vier Jahren gewählt.
+der Gesundheits-, Sozial- und Integrationsdirektion für die Dauer von vier
+Jahren gewählt. *
 2
 
-Die Vizepräsidentinnen oder Vizepräsidenten werden von den Kommissionen
-bestimmt.
+Die Vizepräsidentinnen und Vizepräsidenten werden von den Kommissionen
+bestimmt. *
 
 1)
 
@@ -71,8 +71,8 @@ Kommissionen2) entschädigt. Spezielle Bestimmungen für öffentlich-rechtlich
 Angestellte bleiben vorbehalten.
 2
 
-Die Gesundheits- und Fürsorgedirektion regelt durch Beschluss im Rahmen
-ihrer Ausgabenbefugnis die Entschädigung
+Die Gesundheits-, Sozial- und Integrationsdirektion regelt durch Beschluss im
+Rahmen ihrer Ausgabenbefugnis die Entschädigung *
 a
 b
 
@@ -86,16 +86,16 @@ Die Fachkommissionen werden durch die Präsidentinnen und Präsidenten zu
 Sitzungen einberufen, so oft die Geschäfte es erfordern.
 2
 
-Die Gesundheits- und Fürsorgedirektion kann jederzeit zu Sitzungen aufbieten.
+Die Gesundheits-, Sozial- und Integrationsdirektion kann jederzeit zu Sitzungen aufbieten. *
 Art. 5
 Fachausschüsse, Gutachten
 1
 Die Fachkommissionen können Fachausschüsse, einzelne Kommissionsmitglieder oder das Sekretariat mit der Vorbereitung einzelner Geschäfte betrauen.
 2
 
-Sie können mit Zustimmung der mit dem Sekretariat betrauten Stelle der Gesundheits- und Fürsorgedirektion Gutachten durch Dritte erstellen lassen, wenn
-sie bei der Beurteilung der ihnen unterbreiteten Fragen nicht über hinreichende
-Fachkenntnisse verfügen.
+Sie können mit Zustimmung der mit dem Sekretariat betrauten Stelle der Gesundheits-, Sozial- und Integrationsdirektion Gutachten durch Dritte erstellen
+lassen, wenn sie bei der Beurteilung der ihnen unterbreiteten Fragen nicht über
+hinreichende Fachkenntnisse verfügen. *
 Art. 6
 Beschlussfassung, Stimmrecht
 1
@@ -137,33 +137,15 @@ Protokolle
 Über jede Kommissionssitzung ist ein Protokoll zu führen. Das Protokoll enthält wenigstens sämtliche Beschlüsse und die wichtigsten Erwägungen.
 
 2…*
-Art. 9 *
-
-…
-
-Art. 10 *
-
-…
+Art. 9–10 * …
 
 3. … *
-Art. 11 *
-
-…
-
-Art. 12 *
+Art. 11–12 *
 
 …
 
 4…*
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
-
-Art. 15 *
+Art. 13–15 *
 
 …
 
@@ -173,25 +155,24 @@ Zusammensetzung
 1
 Der Fachkommission natürliche Heilmethoden gehören an:
 a
-b
-c
 
 je eine Fachexpertin oder ein Fachexperte der Heilpraktik, der Homöopathie, der Akupunktur, der traditionellen chinesischen Medizin, der Osteopathie,
+b
 eine Vertreterin oder ein Vertreter der Kollegialen Instanz für Komplementärmedizin der medizinischen Fakultät der Universität Bern (KIKOM),
+c
 eine fachfremde Präsidentin oder ein fachfremder Präsident.
-
-152.221.121.1
-
-4
-
 2
-
 Die Kantonsärztin oder der Kantonsarzt und die Kantonsapothekerin oder der
 Kantonsapotheker nehmen mit beratender Stimme teil.
 Art. 17
 Sekretariat
 1
-Das Sekretariat wird durch das Kantonsarztamt der Gesundheits- und Fürsorgedirektion geführt.
+Das Sekretariat wird durch das Kantonsarztamt der Gesundheits-, Sozial- und
+Integrationsdirektion geführt. *
+
+152.221.121.1
+
+4
 
 6 Übergangs- und Schlussbestimmungen
 Art. 18
@@ -231,6 +212,13 @@ Beschluss
 15.11.2017
 15.11.2017
 15.11.2017
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 Inkrafttreten
 01.01.2002
@@ -244,6 +232,13 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Element
 Erlass
@@ -257,6 +252,13 @@ Titel 4
 Art. 13
 Art. 14
 Art. 15
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 3 Abs. 2
+Art. 4 Abs. 2
+Art. 5 Abs. 2
+Art. 17 Abs. 1
 
 Änderung
 Erstfassung
@@ -270,6 +272,13 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 01-80
@@ -283,6 +292,13 @@ BAG-Fundstelle
 18-009
 18-009
 18-009
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 
 152.221.121.1
 
@@ -291,6 +307,12 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 3 Abs. 2
+Art. 4 Abs. 2
+Art. 5 Abs. 2
 Titel 2
 Art. 9
 Art. 10
@@ -301,9 +323,16 @@ Titel 4
 Art. 13
 Art. 14
 Art. 15
+Art. 17 Abs. 1
 
 Beschluss
 24.10.2001
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 15.11.2017
 15.11.2017
 15.11.2017
@@ -314,9 +343,16 @@ Beschluss
 15.11.2017
 15.11.2017
 15.11.2017
+16.12.2020
 
 Inkrafttreten
 01.01.2002
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2018
 01.01.2018
 01.01.2018
@@ -327,9 +363,16 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.03.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -340,9 +383,16 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 BAG-Fundstelle
 01-80
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 18-009
 18-009
 18-009
@@ -353,3 +403,4 @@ BAG-Fundstelle
 18-009
 18-009
 18-009
+21-001
