@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192532/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200136/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.01.2021)
+vom 22.02.1995 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -2742,6 +2742,12 @@ Anhang 05C
 Anhang 04B
 Anhang 05A
 
+20.01.2021
+
+01.03.2021
+
+Anhang 06
+
 Änderung
 Inhalt geändert
 Inhalt geändert
@@ -2774,6 +2780,7 @@ Inhalt geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 
 BAG-Fundstelle
 18-086
@@ -2798,6 +2805,7 @@ BAG-Fundstelle
 19-084
 20-066
 20-133
+21-006
 
 27
 
@@ -4275,6 +4283,7 @@ Anhang 06
 Anhang 06
 Anhang 06
 Anhang 06
+Anhang 06
 Anhang 07
 Anhang 07
 Anhang 07
@@ -4308,6 +4317,7 @@ Beschluss
 21.05.2014
 05.11.2014
 16.09.2015
+20.01.2021
 09.08.1995
 09.10.1996
 18.12.1996
@@ -4341,6 +4351,7 @@ Inkrafttreten
 01.08.2014
 01.01.2015
 01.01.2016
+01.03.2021
 01.10.1995
 01.01.1997
 01.04.1997
@@ -4373,7 +4384,6 @@ Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
-Anhang 08
 
 17.09.1997
 21.01.1998
@@ -4386,7 +4396,6 @@ Anhang 08
 26.10.2005
 16.08.2006
 20.06.2007
-29.10.2008
 29.10.2008
 
 01.01.1998
@@ -4401,9 +4410,9 @@ Anhang 08
 01.11.2006
 01.09.2007
 01.01.2009
-01.01.2009
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4448,7 +4457,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
 19-062
@@ -4463,6 +4471,7 @@ BAG-Fundstelle
 14-52
 14-109
 15-64
+21-006
 95-48
 96-85
 97-16
@@ -4494,10 +4503,10 @@ BAG-Fundstelle
 06-91
 07-75
 08-124
-08-125
 
 35
 Element
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4532,6 +4541,7 @@ Anhang 10
 
 154.21
 Beschluss
+29.10.2008
 14.10.2009
 22.09.2010
 24.11.2010
@@ -4565,6 +4575,7 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.01.2009
 01.01.2010
 01.01.2011
 01.02.2011
@@ -4613,6 +4624,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name geändert
 Inhalt geändert
 aufgehoben
@@ -4631,6 +4643,7 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+08-125
 09-118
 10-76
 10-104
@@ -8909,7 +8922,7 @@ Taxpunkte
 154.21-A6
 
 Anhang 6: Gebührentarif der Finanzdirektion
-(Stand 01.01.2016)
+(Stand 01.03.2021)
 
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
@@ -8945,12 +8958,10 @@ Mahnungen für noch nicht eingereichte Steuererklärungen
 
 Ausserordentliche EDV-Dienstleistungen
 
-Amtliche Bescheinigungen über die Erfüllung der Voraussetzungen für die unbe2.8
-schränkte Steuerpflicht beim Vollzug der Doppelbesteuerungsabkommen
-Amtliche Schätzung des Ertragswertes gemäss Artikel 87 des Bundesgesetzes über
+Amtliche Bescheinigungen über die Erfüllung der Voraussetzungen für die unbeschränkte Steuerpflicht beim Vollzug der Doppelbesteuerungsabkommen
+Amtliche Schätzung des Ertragswertes gemäss Artikel 87 des Bundesgesetzes
 2.9
-1
-das bäuerliche Bodenrecht
+über das bäuerliche Bodenrecht1
 2.10 Mahnungen im Inkassoverfahren
 3.
 Personalamt
@@ -8959,20 +8970,21 @@ Erstellen von Statistiken und Ausarbeiten von Berichten über Gehalt, Sozialzula
 usw.
 Erstellen von umfangreichen rückwirkenden oder prospektiven Gehaltsberechnun3.2
 gen
+2.8
+
+1
+
 3.3
 
 Erstellen von Informatik-Auswertungen
 
 3.4
 4.
+4.1
 
 Informatikberatung in Personalbereich
 Amt für Informatik und Organisation
-Arbeits- und Ausbildungshilfsmittel wie Broschüren, Anleitungen, Programme, Disketten usw.
-
-4.1
-
-1
+Arbeits- und Ausbildungshilfsmittel wie Broschüren, Anleitungen, Programme usw.
 
 SR 211.412.11
 
@@ -8994,34 +9006,35 @@ nach Zeitaufwand
 nach Zeitaufwand
 nach Gesamtaufwand
 nach Zeitaufwand
-
 30 bis 1000
 
 2
 
-Dienstleistungen im Bereich des Registerwesens,
+154.21-A6
+4.2
+
+Dienstleistungen nach Artikel 40 Absatz 3 GERES V (BSG 152.051)
 Bekanntgabe von Registerdaten in Form einer einfachen Liste, ausgewählt nach
-Attributen und evtl. als zufällige Stichprobe
+Merkmalen, pro Liste
 Bekanntgabe von Registerdaten in Form einer komplexen Liste, ausgewählt nach
 4.2.2
-Datengruppen (stratifiziert nach einem Attribut)
+Datengruppen und geordnet nach einem Merkmal, pro Liste
+Bekanntgabe von Registerdaten im Abruf- oder Meldeverfahren, pro Benutzer4.2.2a konto und Jahr (exkl. externe Kosten, diese werden zusätzlich in Rechnung gestellt)
 Bekanntgabe von Registerdaten in Form einer programmierten Liste mit Selektion
-4.2.3
-nach Datengruppen (stratifiziert nach mehreren Attributen)
-4.2.4 Andere Dienstleistungen im Bereich des Registerwesens
+4.2.3 nach Datengruppen und geordnet nach mehreren Merkmalen, pro Liste (exkl. externe Kosten, diese werden zusätzlich in Rechnung gestellt)
+Andere Dienstleistungen im Bereich des Registerwesens (exkl. externe Kosten,
+4.2.4
+diese werden zusätzlich in Rechnung gestellt)
 Zertifikat nach Artikel 20 Absatz 2 der Verordnung über das öffentliche Beschaf4.3
 fungswesen (ÖBV, BSG 731.21)
 5.
 ...
-
-154.21-A6
-
-4.2
-
 4.2.1
 
 1500
 3300
+1500
+
 nach Zeitaufwand
 nach Zeitaufwand
 100
