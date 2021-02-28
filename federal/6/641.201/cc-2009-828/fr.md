@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Ordonnance du 27 novembre 2009 régissant la taxe sur la valeur ajoutée (OTVA)"
 short: "OTVA"
 lang: "fr"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2009-828-20210201-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2009-828-20210301-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>régissant la taxe sur la valeur ajoutée[^1]*
 
 (OTVA)
 
-du 27 novembre 2009 (Etat le 1<sup>er</sup> février 2021)
+du 27 novembre 2009 (Etat le 1<sup>er</sup> mars 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1568,7 +1568,7 @@ L’exonération de l’impôt n’est applicable qu’aux livraisons et aux pre
 
 ###### Art. 147 Obligation de conserver les documents (art. 107, al. 1, let. a, LTVA)
 
-L’assujetti doit conserver tous les originaux des formules officielles utilisées avec les autres pièces justificatives, en vertu de l’art. 70, al. 2, LTVA. En ce qui concerne les formules officielles transmises et conservées électroniquement, les dispositions des art. 122 à 125 sont applicables par analogie.
+L’assujetti doit conserver tous les originaux des formules officielles utilisées avec les autres pièces justificatives, en vertu de l’art. 70, al. 2, LTVA. En ce qui concerne les formules officielles transmises et conservées électroniquement, les dispositions de l’art. 122[^136] sont applicables par analogie.
 
 ###### Art. 148 Déduction de l’impôt préalable (art. 107, al. 1, let. a, LTVA)
 
@@ -1578,7 +1578,7 @@ L’impôt grevant les livraisons, les importations de biens et les prestations 
 
 <sup>1</sup> Dans les cas d’exonération de l’impôt au sens de l’art. 144, al. 1, let. a, si les conditions de l’exonération de l’impôt au sens des art. 144 et 145 ne sont pas remplies ou si elles ne le sont plus ultérieurement, le bénéficiaire institutionnel ou la personne bénéficiaire a l’obligation de payer à l’assujetti le montant correspondant à l’impôt. Si ce montant n’est pas payé, il est dû par l’assujetti, dans la mesure où celui-ci a commis une faute. Lors de l’acquisition de prestations de services d’entreprises qui ont leur siège à l’étranger, les bénéficiaires institutionnels et les personnes bénéficiaires ont l’obligation de payer l’impôt après coup.
 
-<sup>2</sup> Les Conventions de Vienne du 18 avril 1961 sur les relations diplomatiques[^136] et du 24 avril 1963 sur les relations consulaires[^137] ainsi que les accords de siège sont réservés.
+<sup>2</sup> Les Conventions de Vienne du 18 avril 1961 sur les relations diplomatiques[^137] et du 24 avril 1963 sur les relations consulaires[^138] ainsi que les accords de siège sont réservés.
 
 ###### Art. 150 Imposition volontaire des prestations exclues du champ de l’impôt (art. 107, al. 1, let. a, LTVA)
 
@@ -1590,14 +1590,14 @@ L’AFC peut autoriser l’imposition volontaire des prestations mentionnées à
 
 <sup>1</sup>
 
-A droit au remboursement de l’impôt acquitté en vertu de l’art. 28, al. 1, let. a et c, LTVA quiconque importe des biens ou se fait fournir en Suisse, à titre onéreux, des prestations et qui, en outre:[^138]
+A droit au remboursement de l’impôt acquitté en vertu de l’art. 28, al. 1, let. a et c, LTVA quiconque importe des biens ou se fait fournir en Suisse, à titre onéreux, des prestations et qui, en outre:[^139]
 
 - a. a son domicile, son siège social ou des établissements stables à l’étranger;
 - b. n’est pas assujetti sur le territoire suisse;
 - c. sous réserve de l’al. 2, ne fournit aucune prestation sur le territoire suisse, et
 - d. prouve à l’AFC sa qualité d’entrepreneur dans le pays où il a son domicile, son siège social ou des établissements stables.
 
-<sup>2</sup> Le droit au remboursement de l’impôt demeure lorsque le requérant est libéré de l’assujettissement en vertu de l’art. 10, al. 2, let. b, LTVA et ne renonce pas à cette libération.[^139]
+<sup>2</sup> Le droit au remboursement de l’impôt demeure lorsque le requérant est libéré de l’assujettissement en vertu de l’art. 10, al. 2, let. b, LTVA et ne renonce pas à cette libération.[^140]
 
 <sup>3</sup> Le remboursement de l’impôt suppose que l’État dans lequel l’entreprise étrangère déposant la demande a son domicile, le siège de son activité commerciale ou des établissements stables accorde la réciprocité.
 
@@ -1615,13 +1615,13 @@ La réciprocité est réputée garantie si:
 
 ###### Art. 153 Étendue du remboursement de l’impôt (art. 107, al. 1, let. b, LTVA)
 
-<sup>1</sup> Le remboursement de l’impôt correspond dans son étendue et ses restrictions au droit à la déduction de l’impôt préalable selon les art. 28 à 30 et 33, al. 2, LTVA. Le montant du remboursement ne dépasse pas celui de l’impôt calculé d’après le taux prévu par la loi pour la prestation concernée. La TVA acquittée sur des prestations qui ne sont pas soumises à la TVA selon la LTVA ou qui en sont exonérées n’est pas remboursée.[^140]
+<sup>1</sup> Le remboursement de l’impôt correspond dans son étendue et ses restrictions au droit à la déduction de l’impôt préalable selon les art. 28 à 30 et 33, al. 2, LTVA. Le montant du remboursement ne dépasse pas celui de l’impôt calculé d’après le taux prévu par la loi pour la prestation concernée. La TVA acquittée sur des prestations qui ne sont pas soumises à la TVA selon la LTVA ou qui en sont exonérées n’est pas remboursée.[^141]
 
-<sup>2</sup> Les agences de voyages et les organisateurs de manifestations ayant leur siège à l’étranger n’ont pas droit au remboursement de l’impôt qui leur a été facturé en Suisse lors de l’acquisition de biens et de prestations de services qu’ils refacturent à leurs clients.[^141]
+<sup>2</sup> Les agences de voyages et les organisateurs de manifestations ayant leur siège à l’étranger n’ont pas droit au remboursement de l’impôt qui leur a été facturé en Suisse lors de l’acquisition de biens et de prestations de services qu’ils refacturent à leurs clients.[^142]
 
 <sup>3</sup> Les montants de l’impôt remboursables ne sont restitués que si leur somme atteint au moins 500 francs par année civile.
 
-###### Art. 154[^142] Période sur laquelle porte le remboursement (art. 107, al. 1, let. b, LTVA)
+###### Art. 154[^143] Période sur laquelle porte le remboursement (art. 107, al. 1, let. b, LTVA)
 
 <sup>1</sup> La période sur laquelle porte le remboursement correspond à l’année civile. La demande de remboursement doit être déposée dans les six mois suivant la fin de l’année civile au cours de laquelle la prestation a été facturée.
 
@@ -1643,13 +1643,13 @@ La réciprocité est réputée garantie si:
 
 Si l’impôt est remboursé plus de 180 jours après la réception par l’AFC de la demande complète, un intérêt rémunératoire à fixer par le DFF est versé depuis le 181<sup>e</sup> jour jusqu’au remboursement, à condition que l’État concerné accorde la réciprocité.
 
-# Titre 8 Organe consultatif en matière de TVA[^143]
+# Titre 8 Organe consultatif en matière de TVA[^144]
 
-###### Art. 157[^144] Position (art. 109 LTVA)
+###### Art. 157[^145] Position (art. 109 LTVA)
 
-L’organe consultatif en matière de TVA (organe consultatif) est une commission extraparlementaire au sens de l’art. 57*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^145].
+L’organe consultatif en matière de TVA (organe consultatif) est une commission extraparlementaire au sens de l’art. 57*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^146].
 
-###### Art. 158[^146] Composition de l’organe consultatif (art. 109 LTVA)
+###### Art. 158[^147] Composition de l’organe consultatif (art. 109 LTVA)
 
 L’organe consultatif se compose de quatorze membres permanents.
 
@@ -1657,11 +1657,11 @@ L’organe consultatif se compose de quatorze membres permanents.
 
 <sup>1</sup> L’organe consultatif siège selon les besoins. C’est le président qui envoie les convocations.
 
-<sup>1bis</sup> L’AFC participe à titre consultatif aux séances de l’organe consultatif.[^147]
+<sup>1bis</sup> L’AFC participe à titre consultatif aux séances de l’organe consultatif.[^148]
 
-<sup>2</sup> Elle assume les tâches administratives de secrétariat et rédige les procès-verbaux; ceux-ci contiennent les recommandations de l’organe consultatif ainsi que les éventuels avis de la majorité et des minorités.[^148]
+<sup>2</sup> Elle assume les tâches administratives de secrétariat et rédige les procès-verbaux; ceux-ci contiennent les recommandations de l’organe consultatif ainsi que les éventuels avis de la majorité et des minorités.[^149]
 
-###### Art. 160[^149] Avis et recommandations (art. 109 LTVA)
+###### Art. 160[^150] Avis et recommandations (art. 109 LTVA)
 
 L’organe consultatif adresse ses avis et ses recommandations au DFF. Il peut indiquer les avis de la majorité et des minorités.
 
@@ -1669,11 +1669,11 @@ L’organe consultatif adresse ses avis et ses recommandations au DFF. Il peut i
 
 <sup>1</sup> L’organe consultatif n’a aucune compétence décisionnelle.
 
-<sup>2</sup> La décision concernant la fixation de la pratique incombe à l’AFC.[^150]
+<sup>2</sup> La décision concernant la fixation de la pratique incombe à l’AFC.[^151]
 
-###### Art. 162[^151] Information du public
+###### Art. 162[^152] Information du public
 
-<sup>1</sup> Les délibérations et les documents soumis à l’organe consultatif ou établis par celui-ci sont confidentiels. Ceci ne s’applique pas aux projets de détermination de la pratique de l’AFC; ceux-ci sont publiés sur le site Internet de l’AFC[^152] simultanément à l’envoi de la convocation à la séance de l’organe consultatif durant laquelle ils seront probablement traités.
+<sup>1</sup> Les délibérations et les documents soumis à l’organe consultatif ou établis par celui-ci sont confidentiels. Ceci ne s’applique pas aux projets de détermination de la pratique de l’AFC; ceux-ci sont publiés sur le site Internet de l’AFC[^153] simultanément à l’envoi de la convocation à la séance de l’organe consultatif durant laquelle ils seront probablement traités.
 
 <sup>2</sup> Avec l’accord de l’AFC, l’organe consultatif peut informer le public des affaires qu’il traite.
 
@@ -1683,7 +1683,7 @@ L’organe consultatif adresse ses avis et ses recommandations au DFF. Il peut i
 
 ###### Art. 163
 
-L’ordonnance du 29 mars 2000 relative à la loi sur la TVA[^153] est abrogée.
+L’ordonnance du 29 mars 2000 relative à la loi sur la TVA[^154] est abrogée.
 
 ## Chapitre 2 Dispositions transitoires
 
@@ -1695,8 +1695,8 @@ Le cessionnaire ne répond que de la taxe sur la valeur ajoutée sur les créanc
 
 Les dispositions sur le dégrèvement ultérieur de l’impôt préalable ne s’appliquent pas:
 
-- a.[^154] aux éléments qui ne constituent pas des contre-prestations (art. 18, al. 2, LTVA) et qui n’entraînent plus, dès l’entrée en vigueur du nouveau droit selon l’art. 33, al. 1, LTVA, une réduction de la déduction de l’impôt préalable;
-- b. aux propres prestations imposées dans le cadre des prestations à soi-même dans le domaine de la construction conformément à l’art. 9, al. 2, de la loi du 2 septembre 1999 sur la TVA[^155].
+- a.[^155] aux éléments qui ne constituent pas des contre-prestations (art. 18, al. 2, LTVA) et qui n’entraînent plus, dès l’entrée en vigueur du nouveau droit selon l’art. 33, al. 1, LTVA, une réduction de la déduction de l’impôt préalable;
+- b. aux propres prestations imposées dans le cadre des prestations à soi-même dans le domaine de la construction conformément à l’art. 9, al. 2, de la loi du 2 septembre 1999 sur la TVA[^156].
 
 ###### Art. 166 Possibilités de choix (art. 37 et 114 LTVA)
 
@@ -1704,13 +1704,13 @@ Les dispositions sur le dégrèvement ultérieur de l’impôt préalable ne s�
 
 <sup>2</sup> Les délais prévus à l’art. 98, al. 2, de la présente ordonnance pour le passage de la méthode effective à la méthode des taux forfaitaires et inversement commencent à courir à l’entrée en vigueur de la loi.
 
-<sup>3</sup> Pour les cas dans lesquels l’art. 114, al. 2, LTVA prévoit un délai de 90 jours, ce délai prime le délai de 60 jours prévu aux art. 79, 81 et 98 de la présente ordonnance.[^156]
+<sup>3</sup> Pour les cas dans lesquels l’art. 114, al. 2, LTVA prévoit un délai de 90 jours, ce délai prime le délai de 60 jours prévu aux art. 79, 81 et 98 de la présente ordonnance.[^157]
 
-###### Art. 166a[^157] Disposition transitoire relative à la modification du 18 octobre 2017 (art. 10, al. 1, let. a, LTVA)
+###### Art. 166a[^158] Disposition transitoire relative à la modification du 18 octobre 2017 (art. 10, al. 1, let. a, LTVA)
 
 Pour les entreprises étrangères ne possédant pas d’établissement stable sur le territoire suisse qui ont fourni des prestations imposables sur le territoire suisse durant les douze mois qui ont précédé l’entrée en vigueur de la présente ordonnance, la libération de l’assujettissement visée à l’art. 9*a* prend fin dès l’entrée en vigueur de l’ordonnance, si ces entreprises ont atteint durant ces douze mois le seuil du chiffre d’affaires fixé à l’art. 10, al. 2, let. a ou c, LTVA avec les prestations qui ne sont pas exclues du champ de l’impôt fournies sur le territoire suisse et à l’étranger et que l’on peut présumer qu’elles continueront de fournir des prestations imposables sur le territoire suisse durant les douze mois suivant l’entrée en vigueur. Si les prestations n’ont pas été fournies durant l’ensemble des douze mois précédant l’entrée en vigueur, le chiffre d’affaires doit être extrapolé à l’année.
 
-###### Art. 166b[^158] Disposition transitoire relative à la modification du 15 août 2018 (art. 7, al. 3, let. b, LTVA)
+###### Art. 166b[^159] Disposition transitoire relative à la modification du 15 août 2018 (art. 7, al. 3, let. b, LTVA)
 
 En cas de livraison sur le territoire suisse de biens en provenance de l’étranger en franchise d’impôt sur les importations en raison du montant minime de l’impôt, l’assujettissement du fournisseur de la prestation est donné au moment de l’entrée en vigueur de la modification du 15 août 2018, lorsque celui-ci a réalisé, durant les douze mois précédents, un chiffre d’affaires d’au moins 100 000 francs sur des livraisons de ce genre et que l’on peut présumer qu’il effectuera également de telles livraisons durant les douze mois suivant l’entrée en vigueur.
 
@@ -1759,7 +1759,7 @@ En cas de livraison sur le territoire suisse de biens en provenance de l’étra
 [^35]: Introduite par le ch. I de l’O du 30 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3839).
 [^36]: Introduite par le ch. II de l’O du 18 déc. 2020 (Tests rapides SARS-CoV-2) (RO 2020 5801). Nouvelle teneur selon le ch. II 1 de l’O du 12 mars 2021, en vigueur du 28 janv. au 31 déc. 2021 (RO 2021 145).
 [^37]: RS 818.101.24
-[^38]: Introduite par le ch. II de l’O du 27 janv. 2021, en vigueur du 1er fév. au 31 déc. 2021 (RO 2021 53).
+[^38]: Introduite par le ch. II de l’O du 27 janv. 2021, en vigueur du 1er fév. au 31 déc. 2021 (RO 2021 53). Erratum du 1er mars. 2021, ne concerne que le texte italien (RO 2021 122).
 [^39]: Abrogé par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6307).
 [^40]: Abrogé par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6307).
 [^41]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
@@ -1857,26 +1857,27 @@ En cas de livraison sur le territoire suisse de biens en provenance de l’étra
 [^133]: RS 641.611
 [^134]: RS 631.144.0
 [^135]: RS 631.145.0
-[^136]: RS 0.191.01
-[^137]: RS 0.191.02
-[^138]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
+[^136]: Le renvoi a été adapté au 1er janv. 2018 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^137]: RS 0.191.01
+[^138]: RS 0.191.02
 [^139]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
 [^140]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
 [^141]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
-[^142]: Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3143).
-[^143]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4739).
+[^142]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
+[^143]: Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3143).
 [^144]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4739).
-[^145]: RS 172.010
-[^146]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
-[^147]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
-[^148]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
+[^145]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4739).
+[^146]: RS 172.010
+[^147]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
+[^148]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
 [^149]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
 [^150]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
 [^151]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
-[^152]: www.estv.admin.ch > Taxe sur la valeur ajoutée > Informations spécialisées > Organe consultatif en matière de TVA.
-[^153]: [RO 2000 1347, 2001 3294 ch. II 4, 2004 5387, 2006 2353 4705 ch. II 45, 2007 1469 annexe 4 ch. 24 6657 annexe ch. 9]
-[^154]: Nouvelle teneur selon le ch. I de l’O du 18 juin 2010, en vigueur depuis le 1er janv. 2010 (RO 2010 2833).
-[^155]: [RO 2000 1300]
-[^156]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3839).
-[^157]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
-[^158]: Introduit par le ch. I de l’O du 15 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3143).
+[^152]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
+[^153]: www.estv.admin.ch > Taxe sur la valeur ajoutée > Informations spécialisées > Organe consultatif en matière de TVA.
+[^154]: [RO 2000 1347, 2001 3294 ch. II 4, 2004 5387, 2006 2353 4705 ch. II 45, 2007 1469 annexe 4 ch. 24 6657 annexe ch. 9]
+[^155]: Nouvelle teneur selon le ch. I de l’O du 18 juin 2010, en vigueur depuis le 1er janv. 2010 (RO 2010 2833).
+[^156]: [RO 2000 1300]
+[^157]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3839).
+[^158]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6307).
+[^159]: Introduit par le ch. I de l’O du 15 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3143).
