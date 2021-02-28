@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Verordnung vom 1. Oktober 1984 über den Erwerb von Grundstücken durch Personen im Ausland (BewV)"
 short: "BewV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20080101/de/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20080101-de-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20210301/de/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20210301-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Erwerb von Grundstücken <br>durch Personen im Ausland
 
 (BewV)
 
-vom 1. Oktober 1984 (Stand am 1. Januar 2008)
+vom 1. Oktober 1984 (Stand am 1. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -46,17 +46,22 @@ Als andere Rechte, die dem Erwerber eine ähnliche Stellung wie dem Eigentümer 
 
 ###### Art. 2[^6] Personen im Ausland
 
-<sup>1</sup> Staatsangehörige der Mitgliedstaaten der Europäischen Gemeinschaft (EG) und der Europäischen Freihandelsassoziation (EFTA) gelten nicht als Personen im Ausland, wenn sie in der Schweiz Wohnsitz nach den Artikeln 23, 24 Absatz 1, 25 und 26 des Zivilgesetzbuches[^7] (ZGB) haben (Art. 5 Abs. 1 Bst. a BewG).
+<sup>1</sup>
 
-<sup>2</sup> Die Rechtmässigkeit des Wohnsitzes setzt ausserdem eine gültige Kurzaufenthalts‑, Aufenthalts‑ oder Niederlassungsbewilligung EG-EFTA (Art. 4 Abs. 1 und Art. 5 der V vom 23. Mai 2001[^8] über die Einführung des freien Personenverkehrs; VEP) zur Wohnsitznahme voraus.
+Nicht als Personen im Ausland gelten die folgenden Personen, sofern sie ihren Wohnsitz nach den Artikeln 23, 24 Absatz 1, 25 und 26 des Zivilgesetzbuchs (ZGB)[^7] in der Schweiz haben:
 
-<sup>3</sup> Als Personen, die nicht das Recht haben, sich in der Schweiz niederzulassen (Art. 5 Abs. 1 Bst. a<sup>bis</sup> BewG), gelten Ausländer ohne gültige Niederlassungsbewilligung (Art. 34 des Ausländer- und Integrationsgesetzes vom 16. Dez. 2005[^9] (AIG)[^10].[^11]
+- a. Staatsangehörige der Mitgliedstaaten der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA);
+- b. Staatsangehörige des Vereinigten Königreichs von Grossbritannien und Nordirland nach Artikel 5 Absatz 1 Buchstabe a Ziffer 2 BewG.[^8]
+
+<sup>2</sup> Die Rechtmässigkeit des Wohnsitzes setzt ausserdem eine gültige Kurzaufenthalts‑, Aufenthalts‑ oder Niederlassungsbewilligung EU-EFTA (Art. 4 Abs. 1 und Art. 5 der V vom 23. Mai 2001[^9] über die Einführung des freien Personenverkehrs; VEP) zur Wohnsitznahme voraus.[^10]
+
+<sup>3</sup> Als Personen, die nicht das Recht haben, sich in der Schweiz niederzulassen (Art. 5 Abs. 1 Bst. a<sup>bis</sup> BewG), gelten Ausländer ohne gültige Niederlassungsbewilligung (Art. 34 des Ausländer- und Integrationsgesetzes vom 16. Dez. 2005[^11] (AIG)[^12].[^13]
 
 <sup>4</sup> Ausländer, die für ihren rechtmässigen Aufenthalt keiner Bewilligung der Fremdenpolizei bedürfen (Art. 5 Abs. 3), unterliegen der Bewilligungspflicht für den Erwerb von Grundstücken wie Ausländer, die einer Bewilligung der Fremdenpolizei bedürfen.
 
 # 2. Kapitel: Bewilligungs- und Verweigerungsgründe
 
-###### Art. 3[^12] Erstellung und gewerbsmässige Vermietung von Wohnraum
+###### Art. 3[^14] Erstellung und gewerbsmässige Vermietung von Wohnraum
 
 Die Verwendung des Grundstückes für die Erstellung oder gewerbsmässige Vermietung von Wohnraum, der nicht zu einem Hotel oder Apparthotel gehört, begründet keine Betriebsstätte im Sinne von Artikel 2 Absatz 2 Buchstabe a BewG.
 
@@ -68,15 +73,15 @@ Die Verwendung des Grundstückes für die Erstellung oder gewerbsmässige Vermie
 
 ###### Art. 5 Hauptwohnung
 
-<sup>1</sup> Der Wohnsitz, der zum bewilligungsfreien Erwerb einer Hauptwohnung berechtigt (Art. 2 Abs. 2 Bst. b BewG), bestimmt sich nach den Artikeln 23, 24 Absatz 1, 25 und 26 ZGB[^13].[^14]
+<sup>1</sup> Der Wohnsitz, der zum bewilligungsfreien Erwerb einer Hauptwohnung berechtigt (Art. 2 Abs. 2 Bst. b BewG), bestimmt sich nach den Artikeln 23, 24 Absatz 1, 25 und 26 ZGB[^15].[^16]
 
-<sup>2</sup> Die Rechtmässigkeit des Wohnsitzes setzt ausserdem die gültige Aufenthaltsbewilligung zur Wohnsitznahme (Art. 33 AIG[^15]) oder eine andere entsprechende Berechtigung voraus.[^16]
+<sup>2</sup> Die Rechtmässigkeit des Wohnsitzes setzt ausserdem die gültige Aufenthaltsbewilligung zur Wohnsitznahme (Art. 33 AIG[^17]) oder eine andere entsprechende Berechtigung voraus.[^18]
 
 <sup>3</sup>
 
 Eine andere Berechtigung steht zu, wenn im Übrigen die Voraussetzungen des Wohnsitzes vorliegen, den Personen im Dienste:
 
-- a.[^17] institutioneller Begünstigter nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^18], sofern sie im Besitz einer Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten sind;
+- a.[^19] institutioneller Begünstigter nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^20], sofern sie im Besitz einer Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten sind;
 - b. von Betriebsstellen ausländischer Bahn-, Post- und Zollverwaltungen mit Sitz in der Schweiz (Dienstausweis).
 
 ###### Art. 6 Zweitwohnung
@@ -87,15 +92,18 @@ Eine andere Berechtigung steht zu, wenn im Übrigen die Voraussetzungen des Wohn
 
 ###### Art. 7 Apparthotels
 
-<sup>1</sup> ...[^19]
+<sup>1</sup> ...[^21]
 
-<sup>2</sup> Die dauernde hotelmässige Bewirtschaftung (Art. 10 Bst. b BewG) wird sichergestellt, indem die Stockwerkeigentümer im Begründungsakt und im Verwaltungs- und Nutzungsreglement (Art. 712*d* ff. ZGB[^20]) darauf verpflichtet werden; die Bewilligungen werden unter den dafür vorgeschriebenen Auflagen erteilt (Art. 11 Abs. 2 Bst. g).
+<sup>2</sup> Die dauernde hotelmässige Bewirtschaftung (Art. 10 Bst. b BewG) wird sichergestellt, indem die Stockwerkeigentümer im Begründungsakt und im Verwaltungs- und Nutzungsreglement (Art. 712*d* ff. ZGB[^22]) darauf verpflichtet werden; die Bewilligungen werden unter den dafür vorgeschriebenen Auflagen erteilt (Art. 11 Abs. 2 Bst. g).
 
 <sup>3</sup> Vorbehalten bleiben die nach kantonalem Recht für einen Hotelbetrieb erforderlichen Bewilligungen.
 
-###### Art. 8[^21] Erwerb einer Wohnung durch eine natürliche Person
+###### Art. 8[^23] Erwerb einer Wohnung durch eine natürliche Person
 
-Als Erwerb einer Wohnung durch eine natürliche Person (Art. 2 Abs. 2 Bst. b, 7 Bst. j, 8 Abs. 3 sowie 9 Abs. 1 Bst. c und Abs. 2 BewG) gilt der unmittelbare Erwerb auf deren persönlichen Namen und bei Mieteraktiengesellschaften, deren Gründung vor dem 1. Februar 1974 erfolgte, der Erwerb von Anteilen im entsprechenden Umfang.
+Als Erwerb einer Wohnung durch eine natürliche Person (Art. 2 Abs. 2 Bst. b, 7 Bst. j Ziff. 1 und 2, 8 Abs. 3 sowie 9 Abs. 1 Bst. c und Abs. 2 BewG) gilt:
+
+- a. der unmittelbare Erwerb auf deren persönlichen Namen;
+- b. bei Mieteraktiengesellschaften, deren Gründung vor dem 1. Februar 1974 erfolgte, der Erwerb von Anteilen im entsprechenden Umfang.
 
 ###### Art. 9 Bewilligungskontingente
 
@@ -103,23 +111,23 @@ Als Erwerb einer Wohnung durch eine natürliche Person (Art. 2 Abs. 2 Bst. b, 7 
 
 <sup>2</sup> Die Bewilligungen werden im Zeitpunkt der Zusicherung an den Veräusserer durch die zuständige Behörde (Grundsatzbewilligung) oder, wenn keine Zusicherung vorliegt, im Zeitpunkt der Erteilung an den Erwerber auf das Kontingent angerechnet.
 
-<sup>3</sup> In einem Jahr nicht gebrauchte Kontingentseinheiten werden auf das folgende Jahr übertragen.[^22]
+<sup>3</sup> In einem Jahr nicht gebrauchte Kontingentseinheiten werden auf das folgende Jahr übertragen.[^24]
 
-<sup>4</sup> Werden sie auch bis zum 31. Oktober des folgenden Jahres nicht gebraucht, so verteilt sie das Bundesamt für Justiz auf die Kantone, die bis zu diesem Zeitpunkt ihr Kontingent ausgeschöpft und um Zuteilung weiterer Einheiten nachgesucht haben.[^23]
+<sup>4</sup> Werden sie auch bis zum 31. Oktober des folgenden Jahres nicht gebraucht, so verteilt sie das Bundesamt für Justiz auf die Kantone, die bis zu diesem Zeitpunkt ihr Kontingent ausgeschöpft und um Zuteilung weiterer Einheiten nachgesucht haben.[^25]
 
-<sup>5</sup> Die Anzahl der zusätzlichen Einheiten für einen Kanton darf die Hälfte seines Jahreskontingents (Anhang 1) nicht überschreiten.[^24]
+<sup>5</sup> Die Anzahl der zusätzlichen Einheiten für einen Kanton darf die Hälfte seines Jahreskontingents (Anhang 1) nicht überschreiten.[^26]
 
-<sup>6</sup> Verlangen die Kantone mehr zusätzliche Einheiten, als zur Verfügung stehen, so erfolgt die Verteilung im Verhältnis der Jahreskontingente der ersuchenden Kantone.[^25]
+<sup>6</sup> Verlangen die Kantone mehr zusätzliche Einheiten, als zur Verfügung stehen, so erfolgt die Verteilung im Verhältnis der Jahreskontingente der ersuchenden Kantone.[^27]
 
-<sup>7</sup> Die auf das folgende Jahr übertragenen (Abs. 3) wie auch die vom Bundesamt für Justiz zugeteilten zusätzlichen Einheiten (Abs. 4) verfallen, wenn sie bis zum 31. Dezember dieses Jahres nicht gebraucht werden.[^26]
+<sup>7</sup> Die auf das folgende Jahr übertragenen (Abs. 3) wie auch die vom Bundesamt für Justiz zugeteilten zusätzlichen Einheiten (Abs. 4) verfallen, wenn sie bis zum 31. Dezember dieses Jahres nicht gebraucht werden.[^28]
 
 ###### Art. 10 Zulässige Fläche
 
-<sup>1</sup> ...[^27]
+<sup>1</sup> ...[^29]
 
-<sup>2</sup> Die Nettowohnfläche von Zweitwohnungen im Sinne von Artikel 9 Absatz 1 Buchstabe c BewG, Ferienwohnungen und Wohneinheiten in Apparthotels darf 200 m<sup>2</sup> in der Regel nicht übersteigen.[^28]
+<sup>2</sup> Die Nettowohnfläche von Zweitwohnungen im Sinne von Artikel 9 Absatz 1 Buchstabe c BewG, Ferienwohnungen und Wohneinheiten in Apparthotels darf 200 m<sup>2</sup> in der Regel nicht übersteigen.[^30]
 
-<sup>3</sup> Ausserdem darf für Zweitwohnungen im Sinne von Artikel 9 Absatz 1 Buchstabe c BewG und für Ferienwohnungen, die nicht im Stockwerkeigentum stehen, die Gesamtfläche des Grundstückes 1000 m<sup>2</sup> in der Regel nicht übersteigen.[^29]
+<sup>3</sup> Ausserdem darf für Zweitwohnungen im Sinne von Artikel 9 Absatz 1 Buchstabe c BewG und für Ferienwohnungen, die nicht im Stockwerkeigentum stehen, die Gesamtfläche des Grundstückes 1000 m<sup>2</sup> in der Regel nicht übersteigen.[^31]
 
 <sup>4</sup> Ein nachträglicher Mehrerwerb darf nur im Rahmen der zulässigen Fläche erfolgen.
 
@@ -127,7 +135,7 @@ Als Erwerb einer Wohnung durch eine natürliche Person (Art. 2 Abs. 2 Bst. b, 7 
 
 ###### Art. 11 Bedingungen und Auflagen
 
-<sup>1</sup> Der Erwerb einer Zweitwohnung im Sinne von Artikel 9 Absatz 1 Buchstabe c BewG, einer Ferienwohnung oder einer Wohneinheit in einem Apparthotel darf, wenn dem Erwerber, seinem Ehegatten, seiner eingetragenen Partnerin oder seinem eingetragenen Partner oder einem Kind unter 18 Jahren bereits eine solche Wohnung gehört, nur unter der Bedingung bewilligt werden, dass diese Wohnung vorher veräussert wird (Art. 12 Bst. d BewG).[^30]
+<sup>1</sup> Der Erwerb einer Zweitwohnung im Sinne von Artikel 9 Absatz 1 Buchstabe c BewG, einer Ferienwohnung oder einer Wohneinheit in einem Apparthotel darf, wenn dem Erwerber, seinem Ehegatten, seiner eingetragenen Partnerin oder seinem eingetragenen Partner oder einem Kind unter 18 Jahren bereits eine solche Wohnung gehört, nur unter der Bedingung bewilligt werden, dass diese Wohnung vorher veräussert wird (Art. 12 Bst. d BewG).[^32]
 
 <sup>2</sup>
 
@@ -135,9 +143,9 @@ An die Bewilligungen sind in der Regel mindestens die folgenden, im Grundbuch an
 
 - a. die Verpflichtung, das Grundstück dauernd zu dem Zwecke zu verwenden, für den der Erwerb bewilligt wird, und für jede Änderung des Verwendungszweckes die Einwilligung der Bewilligungsbehörde einzuholen;
 - b. bei Bauland die Verpflichtung, den Bau innert bestimmter Frist zu beginnen und für alle erheblichen Änderungen der Baupläne die Einwilligung der Bewilligungsbehörde einzuholen;
-- c.[^31] bei Grundstücken, die als Kapitalanlage ausländischer Versicherer, der Personalvorsorge, gemeinnützigen Zwecken oder dem sozialen Wohnungsbau dienen, eine vom Erwerb an gerechnete zehnjährige Sperrfrist für die Wiederveräusserung;
+- c.[^33] bei Grundstücken, die als Kapitalanlage ausländischer Versicherer, der Personalvorsorge, gemeinnützigen Zwecken oder dem sozialen Wohnungsbau dienen, eine vom Erwerb an gerechnete zehnjährige Sperrfrist für die Wiederveräusserung;
 - d. bei Grundstücken des sozialen Wohnungsbaus das Verbot für den Erwerber, Wohnungen selber zu benützen;
-- e.[^32] bei Zweitwohnungen im Sinne von Artikel 9 Absatz 1 Buchstabe c BewG die Verpflichtung, sie innert zweier Jahre zu veräussern, wenn der Erwerber sie nicht mehr als solche verwendet;
+- e.[^34] bei Zweitwohnungen im Sinne von Artikel 9 Absatz 1 Buchstabe c BewG die Verpflichtung, sie innert zweier Jahre zu veräussern, wenn der Erwerber sie nicht mehr als solche verwendet;
 - f. bei Ferienwohnungen das Verbot, sie ganzjährig zu vermieten;
 - g. bei Apparthotels die Verpflichtung, die Wohneinheit dem Betriebsinhaber zur Bewirtschaftung gemäss dem Begründungsakt des Stockwerkeigentums und dem Verwaltungs- und Nutzungsreglement (Art. 7) zu überlassen;
 - h. beim Erwerb von Anteilen an Immobiliengesellschaften das Verbot, die Anteile während der Sperrfrist (Bst. c) zu veräussern oder zu verpfänden, und die Verpflichtung, die Titel auf den Namen des Erwerbers bei einer Depositenstelle, die der Kanton bestimmt, unwiderruflich zu hinterlegen.
@@ -156,17 +164,17 @@ An die Bewilligungen sind in der Regel mindestens die folgenden, im Grundbuch an
 
 <sup>3</sup> Die Kantone regeln den Verfall der Zusicherungen von Bewilligungen an Veräusserer (Grundsatzbewilligungen).
 
-<sup>4</sup> Grundsatzbewilligungen, die nicht befristet worden sind, verfallen am 31. Dezember 2000, soweit von ihnen nicht Gebrauch gemacht worden ist.[^33]
+<sup>4</sup> Grundsatzbewilligungen, die nicht befristet worden sind, verfallen am 31. Dezember 2000, soweit von ihnen nicht Gebrauch gemacht worden ist.[^35]
 
-###### Art. 13–14[^34]
+###### Art. 13–14[^36]
 
 # 3. Kapitel: Behörden und Verfahren
 
 ###### Art. 15 Feststellung der Bewilligungspflicht
 
-<sup>1</sup> Der Erwerber ersucht die Bewilligungsbehörde um ihren Entscheid über die Bewilligungspflicht (Art. 2 und 4–7 BewG), wenn diese sich nicht ohne weiteres ausschliessen lässt (Art. 17 Abs. 1 BewG).[^35]
+<sup>1</sup> Der Erwerber ersucht die Bewilligungsbehörde um ihren Entscheid über die Bewilligungspflicht (Art. 2 und 4–7 BewG), wenn diese sich nicht ohne weiteres ausschliessen lässt (Art. 17 Abs. 1 BewG).[^37]
 
-<sup>2</sup> Steht der Entscheid einer Bundesbehörde zu (Art. 7 Bst. h, 16 Abs. 1 Bst. a BewG), so richtet der Erwerber sein Gesuch an die kantonale Bewilligungsbehörde zuhanden der Bundesbehörde. Die Verfahren für den Erwerb von Grundstücken nach dem 3. Kapitel des Gaststaatgesetzes vom 22. Juni 2007[^36] werden in der Gaststaatverordnung vom 7. Dezember 2007[^37] geregelt (Art. 7*a* BewG).[^38]
+<sup>2</sup> Steht der Entscheid einer Bundesbehörde zu (Art. 7 Bst. h, 16 Abs. 1 Bst. a BewG), so richtet der Erwerber sein Gesuch an die kantonale Bewilligungsbehörde zuhanden der Bundesbehörde. Die Verfahren für den Erwerb von Grundstücken nach dem 3. Kapitel des Gaststaatgesetzes vom 22. Juni 2007[^38] werden in der Gaststaatverordnung vom 7. Dezember 2007[^39] geregelt (Art. 7*a* BewG).[^40]
 
 <sup>3</sup>
 
@@ -188,15 +196,15 @@ Die Bestimmung über die örtliche Zuständigkeit im Falle des Erwerbes von Ante
 
 ###### Art. 18 Prüfung und Beweiserhebung
 
-<sup>1</sup> Grundbuchamt, Handelsregisteramt und Steigerungsbehörde überlassen, unter Vorbehalt der Artikel 18*a* und 18*b,* eine nähere Prüfung der Bewilligungspflicht und gegebenenfalls die Beweiserhebung darüber der Bewilligungsbehörde, an die sie den Erwerber verweisen (Art. 18 Abs. 1 und 2 sowie 19 Abs. 2 BewG; Art. 15 Abs. 3 Bst. a).[^39]
+<sup>1</sup> Grundbuchamt, Handelsregisteramt und Steigerungsbehörde überlassen, unter Vorbehalt der Artikel 18*a* und 18*b,* eine nähere Prüfung der Bewilligungspflicht und gegebenenfalls die Beweiserhebung darüber der Bewilligungsbehörde, an die sie den Erwerber verweisen (Art. 18 Abs. 1 und 2 sowie 19 Abs. 2 BewG; Art. 15 Abs. 3 Bst. a).[^41]
 
-<sup>2</sup> Öffentliche Urkunden erbringen für durch sie bezeugte Tatsache vollen Beweis, wenn die Urkundsperson darin bescheinigt, sich über die Tatsachen aus eigener Wahrnehmung vergewissert zu haben, und wenn keine Anhaltspunkte dafür bestehen, dass die Tatsachen nicht zutreffen (Art. 9 ZGB[^40]).
+<sup>2</sup> Öffentliche Urkunden erbringen für durch sie bezeugte Tatsache vollen Beweis, wenn die Urkundsperson darin bescheinigt, sich über die Tatsachen aus eigener Wahrnehmung vergewissert zu haben, und wenn keine Anhaltspunkte dafür bestehen, dass die Tatsachen nicht zutreffen (Art. 9 ZGB[^42]).
 
-<sup>3</sup> Allgemeine Erklärungen, die lediglich Voraussetzungen der Bewilligungspflicht bestreiten oder Voraussetzungen der Bewilligung behaupten, erbringen in keinem Falle Beweis; vorbehalten bleiben Erklärungen über die beabsichtigte Nutzung des Grundstücks (Art. 18*a*).[^41]
+<sup>3</sup> Allgemeine Erklärungen, die lediglich Voraussetzungen der Bewilligungspflicht bestreiten oder Voraussetzungen der Bewilligung behaupten, erbringen in keinem Falle Beweis; vorbehalten bleiben Erklärungen über die beabsichtigte Nutzung des Grundstücks (Art. 18*a*).[^43]
 
-<sup>4</sup> Als Geschäftsbücher (Art. 22 Abs. 3 BewG) gelten auch das Aktienbuch (Art. 685 OR[^42]), das Anteilbuch (Art. 790 OR) und das Genossenschafterverzeichnis (Art. 835 OR).
+<sup>4</sup> Als Geschäftsbücher (Art. 22 Abs. 3 BewG) gelten auch das Aktienbuch (Art. 685 OR[^44]), das Anteilbuch (Art. 790 OR) und das Genossenschafterverzeichnis (Art. 835 OR).
 
-###### Art. 18a[^43] Prüfung durch Grundbuchamt und Steigerungsbehörde
+###### Art. 18a[^45] Prüfung durch Grundbuchamt und Steigerungsbehörde
 
 <sup>1</sup>
 
@@ -216,13 +224,13 @@ Für einen Erwerb nach Artikel 2 Absatz 2 Buchstabe b BewG (Hauptwohnung) ist au
 
 <sup>3</sup>
 
-Für den Erwerb einer Zweitwohnung durch einen Grenzgänger in der Region des Arbeitsorts (Art. 7 Bst. j BewG) ist auf die Verweisung zu verzichten, wenn:
+Für den Erwerb einer Zweitwohnung durch einen Grenzgänger in der Region des Arbeitsorts (Art. 7 Bst. j Ziff. 1 und 2 BewG) ist auf die Verweisung zu verzichten, wenn:[^46]
 
-- a. der Erwerber eine gültige Grenzgängerbewilligung EG-EFTA (Art. 4 Abs. 1 VEP[^44]) vorlegt;
+- a.[^47] der Erwerber eine gültige Grenzgängerbewilligung EU-EFTA (Art. 4 Abs. 1 VEP[^48]) vorlegt;
 - b. er schriftlich erklärt, das Grundstück als Zweitwohnung zu erwerben;
-- c. die Fläche des Grundstücks 1000 m<sup>2</sup> nicht übersteigt.[^45]
+- c. die Fläche des Grundstücks 1000 m<sup>2</sup> nicht übersteigt.[^49]
 
-###### Art. 18b[^46] Prüfung durch das Handelsregisteramt
+###### Art. 18b[^50] Prüfung durch das Handelsregisteramt
 
 Das Handelsregisteramt verweist die anmeldende Person in der Regel nur dann an die Bewilligungsbehörde (Art. 18 Abs. 1), wenn die Eintragung in das Handelsregister im Zusammenhang mit einer Beteiligung einer Person im Ausland an einer vermögensfähigen Gesellschaft ohne juristische Persönlichkeit oder an einer juristischen Person steht, deren tatsächlicher Zweck der Erwerb von Grundstücken ist (Art. 4 Abs. 1 Bst. b und e BewG; Art. 1 Abs. 1 Bst. a und b), die nicht nach Artikel 2 Absatz 2 Buchstabe a BewG ohne Bewilligung erworben werden können.
 
@@ -232,11 +240,11 @@ Das Handelsregisteramt verweist die anmeldende Person in der Regel nur dann an d
 
 Die Bewilligungsbehörde holt, bevor sie entscheidet, die Stellungnahme ein:
 
-- a. der Eidgenössischen Finanzmarktaufsicht[^47], wenn es sich um die Bewilligungspflicht für den Erwerb von Anteilen an einem Immobilienanlagefonds ohne regelmässigen Markt oder an einem ähnlichen Vermögen handelt (Art. 4 Abs. 1 Bst. c BewG);
-- b. der Eidgenössischen Finanzmarktaufsicht[^48], wenn es sich um die Bewilligung für den Erwerb als Anlage ausländischer und ausländisch beherrschter Versicherungseinrichtungen (Art. 8 Abs. 1 Bst. b BewG) oder um den Widerruf von Auflagen (Art. 11 Abs. 4) handelt;
+- a. der Eidgenössischen Finanzmarktaufsicht[^51], wenn es sich um die Bewilligungspflicht für den Erwerb von Anteilen an einem Immobilienanlagefonds ohne regelmässigen Markt oder an einem ähnlichen Vermögen handelt (Art. 4 Abs. 1 Bst. c BewG);
+- b. der Eidgenössischen Finanzmarktaufsicht[^52], wenn es sich um die Bewilligung für den Erwerb als Anlage ausländischer und ausländisch beherrschter Versicherungseinrichtungen (Art. 8 Abs. 1 Bst. b BewG) oder um den Widerruf von Auflagen (Art. 11 Abs. 4) handelt;
 - c. der kantonalen Steuerbehörde darüber, ob der Erwerber für das Grundstück von der direkten Bundessteuer befreit ist, wenn es sich um die Bewilligung für den Erwerb zur Personalvorsorge inländischer Betriebsstätten oder zu gemeinnützigen Zwecken handelt (Art. 8 Abs. 1 Bst. c BewG);
 - d. der zuständigen kantonalen Behörde, wenn das Grundstück dem sozialen Wohnungsbau dient oder sich darauf solche neu erstellten Wohnungen befinden (Art. 9 Abs. 1 Bst. a BewG);
-- e.[^49] der zuständigen kantonalen und Bundesbehörden darüber, ob Interessen vorliegen, die den Erwerb einer Zweitwohnung im Sinne von Artikel 9 Absatz 1 Buchstabe c BewG rechtfertigen.
+- e.[^53] der zuständigen kantonalen und Bundesbehörden darüber, ob Interessen vorliegen, die den Erwerb einer Zweitwohnung im Sinne von Artikel 9 Absatz 1 Buchstabe c BewG rechtfertigen.
 
 <sup>2</sup> Die Bewilligungsbehörde kann die Stellungnahme anderer Bundes- oder kantonalen Behörden einholen, um einen Sachverhalt abzuklären (Art. 22 Abs. 1 und 24 Abs. 1 BewG).
 
@@ -246,9 +254,9 @@ Die Bewilligungsbehörde holt, bevor sie entscheidet, die Stellungnahme ein:
 
 Die Statistik über den Erwerb von Grundstücken durch Personen im Ausland (Art. 24 Abs. 3 BewG) erfasst:
 
-- a.[^50] die Anzahl der Bewilligungen für den Erwerb von Ferienwohnungen und Wohneinheiten in Apparthotels, Ort, Art und Fläche des Grundstückes, Staatsangehörigkeit des Erwerbers und die entsprechenden Handänderungen;
-- b. ...[^51]
-- c.[^52] den schweizerischen Rückerwerb von Ferienwohnungen und Wohneinheiten in Apparthotels.
+- a.[^54] die Anzahl der Bewilligungen für den Erwerb von Ferienwohnungen und Wohneinheiten in Apparthotels, Ort, Art und Fläche des Grundstückes, Staatsangehörigkeit des Erwerbers und die entsprechenden Handänderungen;
+- b. ...[^55]
+- c.[^56] den schweizerischen Rückerwerb von Ferienwohnungen und Wohneinheiten in Apparthotels.
 
 <sup>2</sup> Die Grundbuchverwalter melden die entsprechenden Eintragungen dem Bundesamt für Justiz unverzüglich und unentgeltlich mit dem Formular, das ihnen das Bundesamt zur Verfügung stellt; die Kantone können bestimmen, dass die Meldungen über die Bewilligungs- oder beschwerdeberechtigte Behörde erfolgen.
 
@@ -266,10 +274,10 @@ Die Statistik über den Erwerb von Grundstücken durch Personen im Ausland (Art.
 
 Es werden aufgehoben:
 
-- a. die Verordnung vom 21. Dezember 1973[^53] über den Erwerb von Grundstücken durch Personen im Ausland;
-- b. die Verfügung vom 25. März 1964[^54] des Eidgenössischen Militärdepartementes betreffend den Erwerb von Grundstücken in der Nähe wichtiger militärischer Anlagen durch Personen im Ausland.
+- a. die Verordnung vom 21. Dezember 1973[^57] über den Erwerb von Grundstücken durch Personen im Ausland;
+- b. die Verfügung vom 25. März 1964[^58] des Eidgenössischen Militärdepartementes betreffend den Erwerb von Grundstücken in der Nähe wichtiger militärischer Anlagen durch Personen im Ausland.
 
-<sup>2</sup> Auflagen aufgrund von Bewilligungen, die nach dem früheren Recht (BB vom 23. März 1961[^55] über den Erwerb von Grundstücken durch Personen im Ausland, BRB vom 26. Juni 1972[^56] betreffend Verbot der Anlage ausländischer Gelder in inländischen Grundstücken und V vom 10. Nov. 1976[^57] über den Erwerb von Grundstücken in Fremdenverkehrsorten durch Personen im Ausland) erteilt worden sind, bleiben in Kraft; vorbehalten bleiben Absatz 2 der Schlussbestimmungen der Änderung vom 30. April 1997[^58] sowie die Schlussbestimmungen der Änderungen vom 8. Oktober 1999[^59] und 14. Dezember 2001[^60] des BewG.[^61]
+<sup>2</sup> Auflagen aufgrund von Bewilligungen, die nach dem früheren Recht (BB vom 23. März 1961[^59] über den Erwerb von Grundstücken durch Personen im Ausland, BRB vom 26. Juni 1972[^60] betreffend Verbot der Anlage ausländischer Gelder in inländischen Grundstücken und V vom 10. Nov. 1976[^61] über den Erwerb von Grundstücken in Fremdenverkehrsorten durch Personen im Ausland) erteilt worden sind, bleiben in Kraft; vorbehalten bleiben Absatz 2 der Schlussbestimmungen der Änderung vom 30. April 1997[^62] sowie die Schlussbestimmungen der Änderungen vom 8. Oktober 1999[^63], vom 14. Dezember 2001[^64] und vom 25. September 2020[^65] des BewG.[^66]
 
 ###### Art. 22 Inkrafttreten
 
@@ -353,63 +361,68 @@ Anhang 2
 ## 8 Mitteilung mit Zeitpunkt, Verteiler und Rechtsmittelbelehrung
 
 [^1]: AS 1984 1164 SR 211.412.41
-[^2]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
+[^2]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
 [^3]: Fassung gemäss Anhang Ziff. 3 der Handelsregisterverordnung vom 21. April 2004, in Kraft seit 1. Juli 2004 (AS 2004 2669).
 [^4]: SR 220
 [^5]: SR 221.301
 [^6]: Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
 [^7]: SR 210
-[^8]: [AS 2002 1729]. Heute: der V vom 22. Mai 2002 (SR 142.203).
-[^9]: SR 142.20
-[^10]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^11]: Fassung gemäss Ziff. I 2 der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5627).
-[^12]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[^13]: SR 210
-[^14]: Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
-[^15]: SR 142.20
-[^16]: Fassung gemäss Ziff. I 2 der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5627).
-[^17]: Fassung gemäss Anhang Ziff. 5 der Gaststaatverordnung vom 7. Dez. 2007 (SR 192.121).
-[^18]: SR 192.12
-[^19]: Aufgehoben durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[^20]: SR 210
-[^21]: Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
-[^22]: Fassung gemäss Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2117).
-[^23]: Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2117).
-[^24]: Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2117).
+[^8]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. März 2021 (AS 2021 87).
+[^9]: SR 142.203
+[^10]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. März 2021 (AS 2021 87).
+[^11]: SR 142.20
+[^12]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^13]: Fassung gemäss Ziff. I 2 der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5627).
+[^14]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
+[^15]: SR 210
+[^16]: Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
+[^17]: SR 142.20
+[^18]: Fassung gemäss Ziff. I 2 der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5627).
+[^19]: Fassung gemäss Anhang Ziff. 5 der Gaststaatverordnung vom 7. Dez. 2007 (SR 192.121).
+[^20]: SR 192.12
+[^21]: Aufgehoben durch Ziff. I der V vom 10. Sept. 1997, mit Wirkung seit 1. Okt. 1997 (AS 1997 2122).
+[^22]: SR 210
+[^23]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. März 2021 (AS 2021 87).
+[^24]: Fassung gemäss Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2117).
 [^25]: Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2117).
 [^26]: Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2117).
-[^27]: Aufgehoben durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[^28]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1635).
-[^29]: Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
-[^30]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2923).
-[^31]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[^32]: Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
-[^33]: Eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[^34]: Aufgehoben durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[^35]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[^36]: SR 192.12
-[^37]: SR 192.121
-[^38]: Fassung gemäss Anhang Ziff. 5 der Gaststaatverordnung vom 7. Dez. 2007 (SR 192.121).
-[^39]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[^40]: SR 210
-[^41]: Zweiter Satzteil eingefügt durch Ziff. I der V vom 10. Sept. 19977 (AS 1997 2122).
-[^42]: SR 220. Siehe heute Art. 686.
-[^43]: Eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[^44]: [AS 2002 1729]. Heute: der V vom 22. Mai 2002 (SR 142.203).
-[^45]: Eingefügt durch Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
-[^46]: Eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[^47]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^48]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^49]: Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
-[^50]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[^51]: Aufgehoben durch Ziff. I der V vom 23. Nov. 1988 (AS 1988 1998).
-[^52]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122).
-[^53]: [AS 1974 94 1010, 1976 607]
-[^54]: [AS 1964 322]
-[^55]: [AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914. AS 1984 1148 Art. 37 Abs. 1]
-[^56]: [AS 1972 1062. AS 1974 94 Art. 26]
-[^57]: [AS 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
-[^58]: AS 1997 2086
-[^59]: AS 2002 701
-[^60]: AS 2002 685
-[^61]: Zweiter Satzteil eingefügt durch Ziff. I der V vom 10. Sept. 1997 (AS 1997 2122). Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
+[^27]: Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2117).
+[^28]: Eingefügt durch Ziff. I der V vom 10. Juni 1996, in Kraft seit 1. Aug. 1996 (AS 1996 2117).
+[^29]: Aufgehoben durch Ziff. I der V vom 10. Sept. 1997, mit Wirkung seit 1. Okt. 1997 (AS 1997 2122).
+[^30]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1635).
+[^31]: Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
+[^32]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2923).
+[^33]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
+[^34]: Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
+[^35]: Eingefügt durch Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
+[^36]: Aufgehoben durch Ziff. I der V vom 10. Sept. 1997, mit Wirkung seit 1. Okt. 1997 (AS 1997 2122).
+[^37]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
+[^38]: SR 192.12
+[^39]: SR 192.121
+[^40]: Fassung gemäss Anhang Ziff. 5 der Gaststaatverordnung vom 7. Dez. 2007 (SR 192.121).
+[^41]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
+[^42]: SR 210
+[^43]: Zweiter Satzteil eingefügt durch Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
+[^44]: SR 220. Siehe heute Art. 686.
+[^45]: Eingefügt durch Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
+[^46]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. März 2021 (AS 2021 87).
+[^47]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. März 2021 (AS 2021 87).
+[^48]: SR 142.203
+[^49]: Eingefügt durch Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
+[^50]: Eingefügt durch Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
+[^51]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^52]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^53]: Fassung gemäss Ziff. I der V vom 23. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1115).
+[^54]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
+[^55]: Aufgehoben durch Ziff. I der V vom 23. Nov. 1988, mit Wirkung seit 1. Jan. 1989 (AS 1988 1998).
+[^56]: Fassung gemäss Ziff. I der V vom 10. Sept. 1997, in Kraft seit 1. Okt. 1997 (AS 1997 2122).
+[^57]: [AS 1974 94 1010, 1976 607]
+[^58]: [AS 1964 322]
+[^59]: AS 1961 203, 1965 1239, 1970 1199, 1974 83, 1977 1689 Ziff. II, 1982 1914
+[^60]: AS 1972 1062
+[^61]: AS 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614
+[^62]: AS 1997 2086
+[^63]: AS 2002 701
+[^64]: AS 2002 685
+[^65]: BBl 2020 7907
+[^66]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. März 2021 (AS 2021 87).
