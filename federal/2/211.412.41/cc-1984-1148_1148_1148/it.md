@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148"
 title: "Legge federale del 16 dicembre 1983 sull'acquisto di fondi da parte di persone all'estero (LAFE)"
 short: "LAFE"
 lang: "it"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20130301/it/xml/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20130301-it-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20210301/it/xml/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20210301-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sull’acquisto di fondi da parte di persone all’estero
 
 (LAFE)
 
-del 16 dicembre 1983 (Stato 1° marzo 2013)
+del 16 dicembre 1983 (Stato 1° marzo 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti la competenza della Confederazione in materia di affari esteri[^1] nonché gli <br>articoli 64 e 64<sup>bis</sup> della Costituzione federale[^2] (Cost.);[^3]<sup><br></sup>visto il messaggio del Consiglio federale del 16 settembre 1981[^4],
+visti gli articoli 54 capoverso 1, 122 capoverso 1 e 123 capoverso 1 della Costituzione federale (Cost.)[^1];[^2]<sup><br></sup>visto il messaggio del Consiglio federale del 16 settembre 1981[^3],
 
 decreta:
 
@@ -40,9 +40,9 @@ L’acquisto non necessita di autorizzazione se:
 
 - a. il fondo serve come stabilimento permanente di un commercio, di un’industria o di un’altra impresa esercitata in forma commerciale, di un’azienda artigianale o di una libera professione;
 - b. il fondo serve alla persona fisica acquirente quale abitazione principale nel luogo del suo domicilio legale ed effettivo; oppure
-- c. sussiste un’eccezione giusta l’articolo 7.[^5]
+- c. sussiste un’eccezione giusta l’articolo 7.[^4]
 
-<sup>3</sup> Con l’acquisto di fondi di cui al capoverso 2 lettera a possono essere acquistate abitazioni, o superfici riservate all’uopo, in forza di norme sulla quota abitativa.[^6]
+<sup>3</sup> Con l’acquisto di fondi di cui al capoverso 2 lettera a possono essere acquistate abitazioni, o superfici riservate all’uopo, in forza di norme sulla quota abitativa.[^5]
 
 ###### Art. 3 Diritto federale e diritto cantonale
 
@@ -59,15 +59,15 @@ L’acquisto non necessita di autorizzazione se:
 È considerato acquisto di un fondo:
 
 - a. l’acquisto della proprietà, di un diritto di superficie, di un diritto di abitazione o dell’usufrutto su un fondo;
-- b.[^7] la partecipazione a una società senza personalità giuridica il cui scopo effettivo è l’acquisto di fondi;
-- c.[^8] l’acquisto della proprietà o dell’usufrutto su una partecipazione a un fondo immobiliare, i cui certificati di partecipazione non sono negoziati regolarmente sul mercato, oppure su un patrimonio analogo;
-- c<sup>bis</sup>.[^9] l’acquisto della proprietà o dell’usufrutto su un’azione di una SICAV immobiliare, le cui azioni non sono negoziate regolarmente sul mercato, oppure su un patrimonio analogo;
-- d.[^10] ...
-- e.[^11] l’acquisto della proprietà o dell’usufrutto su una quota di una persona giuridica il cui scopo effettivo è l’acquisto di fondi, nella misura in cui le quote di questa persona giuridica non sono quotate in una borsa in Svizzera;
-- f.[^12] la costituzione e l’esercizio di un diritto di compera, di prelazione o di ricupera su un fondo oppure su quote secondo le lettere b, c ed e;
+- b.[^6] la partecipazione a una società senza personalità giuridica il cui scopo effettivo è l’acquisto di fondi;
+- c.[^7] l’acquisto della proprietà o dell’usufrutto su una partecipazione a un fondo immobiliare, i cui certificati di partecipazione non sono negoziati regolarmente sul mercato, oppure su un patrimonio analogo;
+- c<sup>bis</sup>.[^8] l’acquisto della proprietà o dell’usufrutto su un’azione di una SICAV immobiliare, le cui azioni non sono negoziate regolarmente sul mercato, oppure su un patrimonio analogo;
+- d.[^9] ...
+- e.[^10] l’acquisto della proprietà o dell’usufrutto su una quota di una persona giuridica il cui scopo effettivo è l’acquisto di fondi, nella misura in cui le quote di questa persona giuridica non sono quotate in una borsa in Svizzera;
+- f.[^11] la costituzione e l’esercizio di un diritto di compera, di prelazione o di ricupera su un fondo oppure su quote secondo le lettere b, c ed e;
 - g. l’acquisto di altri diritti che procurano all’acquirente una posizione analoga a quella del proprietario di un fondo.
 
-<sup>2</sup> È considerato acquisto di un fondo anche il mantenimento di diritti su un fondo che non può essere acquistato senza autorizzazione giusta l’articolo 2 capoverso 2 lettera a da parte di una persona giuridica o di una società senza personalità giuridica ma con capacità patrimoniale che trasferisce all’estero la sede statutaria o effettiva.[^13]
+<sup>2</sup> È considerato acquisto di un fondo anche il mantenimento di diritti su un fondo che non può essere acquistato senza autorizzazione giusta l’articolo 2 capoverso 2 lettera a da parte di una persona giuridica o di una società senza personalità giuridica ma con capacità patrimoniale che trasferisce all’estero la sede statutaria o effettiva.[^12]
 
 ###### Art. 5 Persone all’estero
 
@@ -75,7 +75,10 @@ L’acquisto non necessita di autorizzazione se:
 
 Sono considerate persone all’estero:
 
-- a.[^14] i cittadini degli Stati membri della Comunità europea o dell’Associazione europea di libero scambio che non hanno il domicilio legale ed effettivo in Svizzera;
+- a.[^13]
+  i cittadini seguenti che non hanno il domicilio legale ed effettivo in Svizzera:
+  - 1. i cittadini degli Stati membri dell’Unione europea o dell’Associazione europea di libero scambio,
+  - 2. i cittadini del Regno Unito di Gran Bretagna e Irlanda del Nord ai quali si applica l’articolo 22 numero 2 dell’Accordo del 25 febbraio 2019[^14] tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone;
 - a.<sup>bis</sup>[^15] i cittadini di altri Stati esteri che non hanno il diritto di stabilirsi in Svizzera;
 - b. le persone giuridiche o le società senza personalità giuridica ma con capacità patrimoniale, che hanno la sede statutaria o effettiva all’estero;
 - c. le persone giuridiche o le società senza personalità giuridica ma con capacità patrimoniale, che hanno la sede statutaria e effettiva in Svizzera e nelle quali persone all’estero occupano una posizione preponderante;
@@ -127,11 +130,14 @@ Non sottostanno all’obbligo dell’autorizzazione:
 - g. l’acquirente di superficie esigue in seguito a una rettificazione di confine oppure, qualora trattisi di proprietà per piani, in seguito a un aumento della quota di valore;
 - h.[^24] l’acquirente, se lo esige l’interesse superiore della Confederazione; la superficie non può però essere superiore a quanto è necessario per lo scopo dell’utilizzazione del fondo;
 - i.[^25] le persone fisiche che acquistano un’abitazione in seguito alla liquidazione di una persona giuridica costituita prima del 1° febbraio 1974 e il cui scopo effettivo è l’acquisto di fondi, qualora esse abbiano acquistato conformemente alle disposizioni allora in vigore, in misura corrispondente, quote di tale persona giuridica;
-- j.[^26] i cittadini degli Stati membri della Comunità europea o dell’Associazione europea di libero scambio che, come frontalieri, acquistano un’abitazione secondaria nella regione del loro luogo di lavoro.
+- j.[^26]
+  i cittadini seguenti che, come frontalieri, acquistano un’abitazione secondaria nella regione del loro luogo di lavoro:
+  - 1. i cittadini degli Stati membri dell’Unione europea o dell’Associazione europea di libero scambio,
+  - 2. i cittadini del Regno Unito di Gran Bretagna e Irlanda del Nord ai quali si applica l’articolo 22 numero 3 dell’Accordo del 25 febbraio 2019[^27] tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione
 
-###### Art. 7a[^27] Beneficiari istituzionali di privilegi, immunità e facilitazioni
+###### Art. 7a[^28] Beneficiari istituzionali di privilegi, immunità e facilitazioni
 
-L’acquisto di un fondo effettuato per scopi ufficiali da beneficiari istituzionali di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 della legge del 22 giugno 2007[^28] sullo Stato ospite è disciplinato esclusivamente dal capitolo 3 della legge sullo Stato ospite.
+L’acquisto di un fondo effettuato per scopi ufficiali da beneficiari istituzionali di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 della legge del 22 giugno 2007[^29] sullo Stato ospite è disciplinato esclusivamente dal capitolo 3 della legge sullo Stato ospite.
 
 # Capitolo 3: Motivi per la concessione e il diniego dell’autorizzazione
 
@@ -141,28 +147,28 @@ L’acquisto di un fondo effettuato per scopi ufficiali da beneficiari istituzio
 
 L’acquisto è autorizzato, se il fondo deve servire:
 
-- a.[^29] ...
+- a.[^30] ...
 - b. come investimento di capitali risultante dall’attività di istituti d’assicurazione stranieri o preponderantemente in mano straniera, autorizzati a esercitare in Svizzera, sempreché siano osservati i principi d’investimento generalmente riconosciuti e il valore di tutti i fondi dell’acquirente non superi quello delle riserve che l’autorità di sorveglianza sulle assicurazioni considera tecnicamente necessarie per l’attività svolta in Svizzera;
 - c. per la previdenza in favore del personale di stabilimenti d’impresa indigeni oppure per scopi esclusivamente d’utilità pubblica, se, per il fondo, l’acquirente è esente dall’imposta federale diretta;
-- d.[^30] per la copertura di crediti, garantiti da pegno, di banche o istituti di assicurazione stranieri o preponderantemente in mano straniera, autorizzati a esercitare in Svizzera, nel quadro di realizzazioni forzate o concordati.
+- d.[^31] per la copertura di crediti, garantiti da pegno, di banche o istituti di assicurazione stranieri o preponderantemente in mano straniera, autorizzati a esercitare in Svizzera, nel quadro di realizzazioni forzate o concordati.
 
-<sup>2</sup> A un erede, che sottostà all’obbligo dell’autorizzazione e non può far valere motivi per la medesima, l’acquisto è autorizzato con l’onere[^31] che il fondo venga nuovamente alienato entro due anni dall’acquisto. Se l’erede dimostra di avere con il fondo legami stretti degni di essere protetti, l’autorizzazione può essere rilasciata senza questo onere.[^32]
+<sup>2</sup> A un erede, che sottostà all’obbligo dell’autorizzazione e non può far valere motivi per la medesima, l’acquisto è autorizzato con l’onere[^32] che il fondo venga nuovamente alienato entro due anni dall’acquisto. Se l’erede dimostra di avere con il fondo legami stretti degni di essere protetti, l’autorizzazione può essere rilasciata senza questo onere.[^33]
 
-<sup>3</sup> A una persona fisica, che intende acquistare da un’altra un’abitazione principale, secondaria o di vacanza oppure un’unità d’abitazione in un apparthotel e non può far valere motivi per l’autorizzazione in mancanza di disposizioni cantonali o in seguito a un blocco locale delle autorizzazioni, l’acquisto è autorizzato nei casi di rigore. È considerato caso di rigore una imprevedibile situazione d’emergenza dell’alienante, sorta successivamente e alla quale egli può unicamente ovviare alienando il fondo a una persona all’estero. ...[^33].
+<sup>3</sup> A una persona fisica, che intende acquistare da un’altra un’abitazione principale, secondaria o di vacanza oppure un’unità d’abitazione in un apparthotel e non può far valere motivi per l’autorizzazione in mancanza di disposizioni cantonali o in seguito a un blocco locale delle autorizzazioni, l’acquisto è autorizzato nei casi di rigore. È considerato caso di rigore una imprevedibile situazione d’emergenza dell’alienante, sorta successivamente e alla quale egli può unicamente ovviare alienando il fondo a una persona all’estero. ...[^34].
 
-###### Art. 9 Motivi cantonali d’autorizzazione[^34]
+###### Art. 9 Motivi cantonali d’autorizzazione[^35]
 
 <sup>1</sup>
 
 I Cantoni possono stabilire per legge che l’acquisto è autorizzato se il fondo:
 
 - a. serve per la costruzione, senza aiuto federale, di abitazioni sociali giusta il diritto cantonale in luoghi dove vi è penuria d’abitazioni o è appena stato edificato con siffatte abitazioni;
-- b.[^35] ...
+- b.[^36] ...
 - c. serve come abitazione secondaria di una persona fisica in un luogo con il quale essa mantiene rapporti strettissimi e degni di protezione, finché questi sussistono.
 
 <sup>2</sup> I Cantoni possono inoltre stabilire per legge che l’autorizzazione può essere accordata, nei limiti dei propri contingenti, a una persona fisica che acquista un fondo come abitazione di vacanza o come unità d’abitazione in un apparthotel.
 
-<sup>3</sup> I Cantoni designano i luoghi in cui l’acquisto di abitazioni di vacanza o di unità d’abitazione in apparthotel da parte di persone all’estero è necessario per promuovere il turismo.[^36]
+<sup>3</sup> I Cantoni designano i luoghi in cui l’acquisto di abitazioni di vacanza o di unità d’abitazione in apparthotel da parte di persone all’estero è necessario per promuovere il turismo.[^37]
 
 <sup>4</sup>
 
@@ -170,7 +176,7 @@ Un’autorizzazione non è computata nel contingente:
 
 - a. se l’alienante ha già ottenuto l’autorizzazione per l’acquisto dell’abitazione di vacanza o dell’unità d’abitazione in un apparthotel;
 - b. se essa è rilasciata giusta l’articolo 8 capoverso 3;
-- c. per l’acquisto di una parte di comproprietà di un’abitazione di vacanza o di un’unità di abitazione in un apparthotel, a condizione che l’acquisto di un’altra parte di comproprietà della medesima abitazione di vacanza o unità d’abitazione in un apparthotel sia già stato computato nel contingente.[^37]
+- c. per l’acquisto di una parte di comproprietà di un’abitazione di vacanza o di un’unità di abitazione in un apparthotel, a condizione che l’acquisto di un’altra parte di comproprietà della medesima abitazione di vacanza o unità d’abitazione in un apparthotel sia già stato computato nel contingente.[^38]
 
 ###### Art. 10 Apparthotel
 
@@ -180,7 +186,7 @@ Per apparthotel s’intende un albergo nuovo o da rinnovare, appartenente, in pr
 - b. l’esercizio alberghiero delle unità d’abitazione, incluse quelle appartenenti all’esercente, dev’essere duraturo e pari almeno al 65 per cento delle pertinenti quote di valore;
 - c. l’offerta di prestazioni dev’essere adeguata e l’albergo costruito ed esercitato in modo idoneo, nonché presumibilmente redditivo, secondo una perizia della Società svizzera del credito alberghiero.
 
-###### Art. 11[^38] Contingenti d’autorizzazioni
+###### Art. 11[^39] Contingenti d’autorizzazioni
 
 <sup>1</sup> Il Consiglio federale stabilisce i contingenti cantonali annui delle autorizzazioni per l’acquisto di appartamenti di vacanza e di unità d’abitazione in apparthotel nei limiti di un numero massimo previsto per l’insieme del Paese, tenendo conto degli interessi superiori dello Stato e degli interessi economici del Paese.
 
@@ -197,8 +203,8 @@ L’autorizzazione è negata in ogni caso se:
 - a. il fondo serve a un collocamento di capitali non ammesso dalla presente legge;
 - b. la superficie del fondo è superiore a quanto è necessario per lo scopo dell’utilizzazione;
 - c. l’acquirente ha tentato di eludere la presente legge;
-- d.[^39] l’acquirente di un’abitazione secondaria ai sensi dell’articolo 9 capoverso 1 lettera c, di un’abitazione di vacanza o di un’unità d’abitazione in un apparthotel, il suo coniuge, il suo partner registrato o i suoi figli minori di 18 anni sono già proprietari di una tale abitazione in Svizzera;
-- e.[^40] ...
+- d.[^40] l’acquirente di un’abitazione secondaria ai sensi dell’articolo 9 capoverso 1 lettera c, di un’abitazione di vacanza o di un’unità d’abitazione in un apparthotel, il suo coniuge, il suo partner registrato o i suoi figli minori di 18 anni sono già proprietari di una tale abitazione in Svizzera;
+- e.[^41] ...
 - f. l’acquisto contrasta con interessi superiori dello Stato.
 
 ###### Art. 13 Limitazioni cantonali ulteriori
@@ -252,9 +258,9 @@ Il Consiglio federale, sentito il governo cantonale interessato, accerta se:
 - a. trattisi di un acquisto per il quale l’acquirente, per motivi inerenti all’interesse superiore della Confederazione, è dispensato dall’autorizzazione;
 - b. l’acquisto contrasti con interessi superiori dello Stato; nel caso affermativo, nega l’autorizzazione.
 
-<sup>2</sup> ...[^41]
+<sup>2</sup> ...[^42]
 
-<sup>3</sup> ...[^42]
+<sup>3</sup> ...[^43]
 
 <sup>4</sup> Negli altri casi la competenza spetta al Dipartimento federale di giustizia e polizia e, nella misura in cui la presente legge lo preveda, all’Ufficio federale di giustizia.
 
@@ -274,7 +280,7 @@ Il Consiglio federale, sentito il governo cantonale interessato, accerta se:
 
 <sup>3</sup> Contro la decisione negativa dell’ufficiale del registro fondiario e dell’ufficiale del registro di commercio è ammissibile il ricorso all’autorità cantonale di ricorso competente secondo la presente legge; questo ricorso sostituisce quello all’autorità di vigilanza per il registro fondiario o il registro di commercio.
 
-<sup>4</sup> ...[^43]
+<sup>4</sup> ...[^44]
 
 ###### Art. 19 Incanto nell’esecuzione forzata
 
@@ -310,7 +316,7 @@ Il diritto di ricorso spetta:
 
 <sup>4</sup> L’autorità cantonale di ricorso notifica la decisione, con la motivazione e l’indicazione dei rimedi giuridici, alle persone legittimate a ricorrere, all’autorità di prima istanza e, gratuitamente, alle autorità legittimate a ricorrere.
 
-###### Art. 21[^44] Ricorso alle autorità federali
+###### Art. 21[^45] Ricorso alle autorità federali
 
 <sup>1</sup> Il ricorso alle autorità federali è retto dalle disposizioni generali sull’amministrazione della giustizia federale.
 
@@ -320,7 +326,7 @@ Il diritto di ricorso spetta:
 
 <sup>1</sup> L’autorità di prima istanza e l’autorità cantonale di ricorso accertano i fatti, d’ufficio. Esse si fondano soltanto su allegazioni da esse esaminate e di cui hanno, se del caso, assunto le prove.
 
-<sup>2</sup> L’autorità di prima istanza, l’autorità cantonale di ricorso, i Tribunali della Confederazione e, in mancanza di un procedimento dinanzi a tali autorità, l’autorità cantonale legittimata a ricorrere e l’Ufficio federale di giustizia possono chiedere informazioni su tutti i fatti rilevanti per l’obbligo dell’autorizzazione o per l’autorizzazione stessa.[^45]
+<sup>2</sup> L’autorità di prima istanza, l’autorità cantonale di ricorso, i Tribunali della Confederazione e, in mancanza di un procedimento dinanzi a tali autorità, l’autorità cantonale legittimata a ricorrere e l’Ufficio federale di giustizia possono chiedere informazioni su tutti i fatti rilevanti per l’obbligo dell’autorizzazione o per l’autorizzazione stessa.[^46]
 
 <sup>3</sup> È tenuto a fornire informazioni chiunque, d’ufficio, professionalmente, contrattualmente o come organo di una persona giuridica, di una società senza personalità giuridica o di un fondo d’investimento, partecipa, mediante finanziamento o altrimenti, alla preparazione, alla conclusione o all’esecuzione di un negozio giuridico concernente l’acquisto; a domanda, deve consentire anche l’esame dei libri commerciali, della corrispondenza o dei documenti giustificativi e produrli.
 
@@ -344,11 +350,11 @@ Il diritto di ricorso spetta:
 
 ## Sezione 1: Diritto amministrativo
 
-###### Art. 25 Revoca dell’autorizzazione e accertamento successivo dell’obbligo dell’autorizzazione[^46]
+###### Art. 25 Revoca dell’autorizzazione e accertamento successivo dell’obbligo dell’autorizzazione[^47]
 
 <sup>1</sup> L’autorizzazione è revocata d’ufficio se l’acquirente l’ha ottenuta fraudolentemente fornendo indicazioni inesatte oppure se, nonostante diffida, non adempie un onere.
 
-<sup>1bis</sup> L’obbligo dell’autorizzazione è accertato successivamente d’ufficio se l’acquirente ha fornito all’autorità competente, all’ufficiale del registro fondiario o del registro di commercio indicazioni inesatte o incomplete su fatti che sono rilevanti per l’obbligo dell’autorizzazione.[^47]
+<sup>1bis</sup> L’obbligo dell’autorizzazione è accertato successivamente d’ufficio se l’acquirente ha fornito all’autorità competente, all’ufficiale del registro fondiario o del registro di commercio indicazioni inesatte o incomplete su fatti che sono rilevanti per l’obbligo dell’autorizzazione.[^48]
 
 <sup>2</sup> Sono fatte salve le sanzioni secondo il diritto in materia di stranieri.
 
@@ -381,10 +387,10 @@ Hanno la conseguenza che:
 
 <sup>1</sup>
 
-L’autorità cantonale legittimata a ricorrere oppure, se essa non agisce, l’Ufficio federale di giustizia promuove contro le parti:[^48]
+L’autorità cantonale legittimata a ricorrere oppure, se essa non agisce, l’Ufficio federale di giustizia promuove contro le parti:[^49]
 
 - a. l’azione di ripristino dello stato anteriore se il fondo è stato acquistato in base a un negozio giuridico nullo per mancanza d’autorizzazione;
-- b. l’azione di scioglimento della persona giuridica con devoluzione del suo patrimonio all’ente pubblico, nel caso previsto dall’articolo 57 capoverso 3 del Codice civile svizzero[^49].
+- b. l’azione di scioglimento della persona giuridica con devoluzione del suo patrimonio all’ente pubblico, nel caso previsto dall’articolo 57 capoverso 3 del Codice civile svizzero[^50].
 
 <sup>2</sup> Se il ripristino dello stato anteriore è impossibile o inopportuno, il giudice ordina il pubblico incanto secondo le prescrizioni sulla realizzazione forzata dei fondi. L’acquirente può esigere soltanto il rimborso delle sue spese d’acquisizione; un’eccedenza eventuale spetta al Cantone.
 
@@ -404,9 +410,9 @@ Le due azioni devono essere promosse:
 
 ###### Art. 28 Elusione dell’obbligo d’autorizzazione
 
-<sup>1</sup> Chiunque, intenzionalmente, esegue un negozio giuridico nullo per mancanza d’autorizzazione oppure, come erede sottostante all’obbligo dell’autorizzazione, non la chiede entro il termine prescritto è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^50]
+<sup>1</sup> Chiunque, intenzionalmente, esegue un negozio giuridico nullo per mancanza d’autorizzazione oppure, come erede sottostante all’obbligo dell’autorizzazione, non la chiede entro il termine prescritto è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^51]
 
-<sup>2</sup> Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a tre anni o una pena pecuniaria non inferiore a 180 aliquote giornaliere.[^51]
+<sup>2</sup> Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a tre anni o una pena pecuniaria non inferiore a 180 aliquote giornaliere.[^52]
 
 <sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa sino a 50 000 franchi.
 
@@ -414,13 +420,13 @@ Le due azioni devono essere promosse:
 
 ###### Art. 29 Indicazioni inesatte
 
-<sup>1</sup> Chiunque, intenzionalmente, dà all’autorità competente, all’ufficiale del registro fondiario o del registro di commercio indicazioni inesatte o incomplete su fatti rilevanti per l’obbligo dell’autorizzazione o per l’autorizzazione stessa, oppure profitta subdolamente dell’errore in cui l’autorità si trova, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^52]
+<sup>1</sup> Chiunque, intenzionalmente, dà all’autorità competente, all’ufficiale del registro fondiario o del registro di commercio indicazioni inesatte o incomplete su fatti rilevanti per l’obbligo dell’autorizzazione o per l’autorizzazione stessa, oppure profitta subdolamente dell’errore in cui l’autorità si trova, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^53]
 
 <sup>2</sup> Chiunque, per negligenza, dà indicazioni inesatte o incomplete è punito con li multa sino a 50 000 franchi.
 
 ###### Art. 30 Inadempimento di oneri
 
-<sup>1</sup> Chiunque, intenzionalmente, disattende un onere, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^53]
+<sup>1</sup> Chiunque, intenzionalmente, disattende un onere, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^54]
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa sino a 50 000 franchi.
 
@@ -430,7 +436,7 @@ Le due azioni devono essere promosse:
 
 ###### Art. 31 Rifiuto d’informare o di produrre documenti
 
-Chiunque si rifiuta di adempiere l’obbligo d’informazione o d’edizione impostogli dall’autorità competente con la comminatoria delle pene previste nel presente articolo, è punito con una multa sino a 50 000 franchi.[^54] È esente da pena se può invocare un segreto professionale di cui all’articolo 321 del Codice penale svizzero[^55].
+Chiunque si rifiuta di adempiere l’obbligo d’informazione o d’edizione impostogli dall’autorità competente con la comminatoria delle pene previste nel presente articolo, è punito con una multa sino a 50 000 franchi.[^55] È esente da pena se può invocare un segreto professionale di cui all’articolo 321 del Codice penale svizzero[^56].
 
 ###### Art. 32 Prescrizione
 
@@ -448,11 +454,11 @@ L’azione penale si prescrive:
 
 <sup>1</sup> Chiunque, per il fatto di un’infrazione, ottiene un profitto illecito che non può essere rimosso mediante azione dev’essere obbligato a pagare al Cantone, prima che l’azione penale si prescriva, una somma corrispondente, indipendentemente dalla punibilità di una determinata persona.
 
-<sup>2</sup> I doni e altri profitti sono devoluti allo Stato giusta gli articoli 70 a 72 del Codice penale[^56].[^57]
+<sup>2</sup> I doni e altri profitti sono devoluti allo Stato giusta gli articoli 70 a 72 del Codice penale[^57].[^58]
 
 ###### Art. 34 Infrazioni commesse nella gestione dell’azienda
 
-Alle infrazioni commesse nella gestione dell’azienda sono applicabili per analogia gli articoli 6 e 7 della legge federale del 22 marzo 1974[^58] sul diritto penale amministrativo.
+Alle infrazioni commesse nella gestione dell’azienda sono applicabili per analogia gli articoli 6 e 7 della legge federale del 22 marzo 1974[^59] sul diritto penale amministrativo.
 
 ###### Art. 35 Procedimento penale
 
@@ -460,7 +466,7 @@ Alle infrazioni commesse nella gestione dell’azienda sono applicabili per anal
 
 <sup>2</sup> Ogni apertura di procedimento penale, come anche le dichiarazioni di non doversi procedere, i decreti penali e le sentenze penali vanno comunicati, senza indugio e gratuitamente, al Ministero pubblico della Confederazione; quest’ultimo può ognora chiedere informazioni sullo stato di un procedimento penale pendente.
 
-<sup>3</sup> ...[^59]
+<sup>3</sup> ...[^60]
 
 # Capitolo 6: Disposizioni finali
 
@@ -470,29 +476,29 @@ Alle infrazioni commesse nella gestione dell’azienda sono applicabili per anal
 
 <sup>2</sup> Oltre alle necessarie disposizioni esecutive, i Cantoni possono emanare provvisoriamente, mediante ordinanza non sottostante a referendum, anche disposizioni legislative complementari, in quanto vi siano autorizzati dalla presente legge; queste ordinanze rimangono in vigore sino all’emanazione di disposizioni legislative, ma in ogni caso non oltre tre anni dall’entrata in vigore della presente legge.
 
-<sup>3</sup> Le disposizioni cantonali e comunali devono essere comunicate all’Ufficio federale di giustizia.[^60]
+<sup>3</sup> Le disposizioni cantonali e comunali devono essere comunicate all’Ufficio federale di giustizia.[^61]
 
 ###### Art. 37 Diritto previgente: abrogazione e modificazione
 
-<sup>1</sup> Il decreto federale del 23 marzo 1961[^61] sull’acquisto di fondi da parte di persone all’estero è abrogato.
+<sup>1</sup> Il decreto federale del 23 marzo 1961[^62] sull’acquisto di fondi da parte di persone all’estero è abrogato.
 
-<sup>2</sup> ...[^62]
+<sup>2</sup> ...[^63]
 
 ###### Art. 38 Disposizione transitoria
 
-La presente legge e le disposizioni esecutive emanate in virtù di essa sono applicabili alle autorizzazioni concesse in prima istanza dopo la sua entrata in vigore, in quanto non siano fondate su autorizzazioni di massima definitive secondo il diritto previgente[^63].
+La presente legge e le disposizioni esecutive emanate in virtù di essa sono applicabili alle autorizzazioni concesse in prima istanza dopo la sua entrata in vigore, in quanto non siano fondate su autorizzazioni di massima definitive secondo il diritto previgente[^64].
 
 ###### Art. 39 Contingenti delle autorizzazioni
 
-Per il primo biennio, il Consiglio federale stabilisce il numero massimo, previsto per l’insieme del Paese, delle autorizzazioni per l’acquisto di abitazioni di vacanza[^64] e di unità d’abitazione in apparthotel a due terzi al massimo del numero medio delle autorizzazioni concesse nei cinque anni precedenti l’entrata in vigore della presente legge per l’acquisto di residenze secondarie a tenore del diritto previgente.
+Per il primo biennio, il Consiglio federale stabilisce il numero massimo, previsto per l’insieme del Paese, delle autorizzazioni per l’acquisto di abitazioni di vacanza[^65] e di unità d’abitazione in apparthotel a due terzi al massimo del numero medio delle autorizzazioni concesse nei cinque anni precedenti l’entrata in vigore della presente legge per l’acquisto di residenze secondarie a tenore del diritto previgente.
 
 ###### Art. 40 Referendum ed entrata in vigore
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-<sup>2</sup> Essa entra in vigore il 1° gennaio 1985 se, prima di questa data, l’iniziativa popolare «contro la svendita del territorio» è ritirata o respinta[^65]. Nel caso contrario, l’entrata in vigore è fissata dal Consiglio federale.
+<sup>2</sup> Essa entra in vigore il 1° gennaio 1985 se, prima di questa data, l’iniziativa popolare «contro la svendita del territorio» è ritirata o respinta[^66]. Nel caso contrario, l’entrata in vigore è fissata dal Consiglio federale.
 
-# Disposizioni finali della modifica del 30 aprile 1997[^66]
+# Disposizioni finali della modifica del 30 aprile 1997[^67]
 
 <sup>1</sup> La modifica della presente legge è applicabile ai negozi giuridici conclusi prima della sua entrata in vigore, ma che non sono stati ancora eseguiti o non sono ancora stati oggetto di una decisione passata in giudicato.
 
@@ -500,83 +506,90 @@ Per il primo biennio, il Consiglio federale stabilisce il numero massimo, previs
 
 <sup>3</sup> Qualora non possa accertare senz’altro se un onere è decaduto per legge, l’ufficiale del registro fondiario indirizza i notificanti all’autorità di prima istanza; l’articolo 18 capoverso 1 è applicabile per analogia.
 
-# Disposizioni finali della modifica dell’8 ottobre 1999[^67]
+# Disposizioni finali della modifica dell’8 ottobre 1999[^68]
 
-Le disposizioni finali della modifica del 30 aprile 1997[^68] sono applicabili per analogia alla presente modifica.
+Le disposizioni finali della modifica del 30 aprile 1997[^69] sono applicabili per analogia alla presente modifica.
 
-# Disposizioni finali della modifica del 14 dicembre 2001 [^69]
+# Disposizioni finali della modifica del 14 dicembre 2001 [^70]
 
 La presente modifica è applicabile ai negozi giuridici conclusi prima della sua entrata in vigore, ma che non sono ancora stati eseguiti o non sono ancora stati oggetto di una decisione passata in giudicato.
 
-Data dell’entrata in vigore: 1° gennaio 1985[^70]
+# Disposizione finale della modifica del 25 settembre 2020[^71]
 
-[^1]: Questa attribuzione di competenze corrisponde all’art. 54 cpv. 1 della Cost. del 18 apr. 1999 (RU 1999 2556).
-[^2]: [CS 1 3]. A queste disp. corrispondono ora gli art. 122 e 123 della Cost. del 18 apr. 1999 (RS 101).
-[^3]: Nuovo testo giusta il n. 4 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^4]: FF 1981 III 521
+Le disposizioni finali della modifica del 30 aprile 1997[^72] si applicano per analogia alla modifica del 25 settembre 2020.
+
+Data dell’entrata in vigore: 1° gennaio 1985[^73]
+
+[^1]: RS 101
+[^2]: Nuovo testo giusta l’all. n. 1 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero l’Accordo tra la Svizzera e il Regno Unito sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone, in vigore dal 1° mar. 2021 (RU 2021 85; FF 2020 915).
+[^3]: FF 1981 III 521
+[^4]: Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
 [^5]: Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^6]: Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^7]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^8]: Nuovo testo giusta il n. 1 dell’all. alla LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^9]: Introdotta dal n. III 1 della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^10]: Abrogata dal n. I della LF del 30 apr. 1997, con effetto dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^11]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005 (RU 2005 1337; FF 2003 3753).
+[^6]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
+[^7]: Nuovo testo giusta l’all. n. 1 della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^8]: Introdotta dal n. III 1 della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^9]: Abrogata dal n. I della LF del 30 apr. 1997, con effetto dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
+[^10]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005 (RU 2005 1337; FF 2003 3753).
+[^11]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
 [^12]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^13]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^14]: Nuovo testo giusta il n. I 2 della LF del 14 dic. 2001 relativa alle disposizioni concernenti la libera circolazione delle persone dell’Acc. di emendamento della Conv. istitutiva dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685; FF 2001 4435).
+[^13]: Nuovo testo giusta l’all. n. 1 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero l’Accordo tra la Svizzera e il Regno Unito sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone, in vigore dal 1° mar. 2021 (RU 2021 85; FF 2020 915).
+[^14]: RS 0.142.113.672
 [^15]: Introdotta dal n. I 2 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
 [^16]: Nuovo testo giusta il n. I 2 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092).
 [^17]: Abrogato dal n. I della LF del 30 apr. 1997, con effetto dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
 [^18]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005 (RU 2005 1337; FF 2003 3753).
-[^19]: Introdotto dal n. 1 dell’all. alla LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
-[^20]: Introdotto dal n. 1 dell’all. alla LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^19]: Introdotto dall’all. n. 1 della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
+[^20]: Introdotto dall’all. n. 1 della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585; FF 2012 3229).
 [^21]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^22]: Nuovo testo giusta il n. 10 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^22]: Nuovo testo giusta l’all. n. 10 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 [^23]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005 (RU 2005 1337; FF 2003 3753).
-[^24]: Nuovo testo giusta il n. II 3 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
+[^24]: Nuovo testo giusta l’all. n. II 3 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 [^25]: Introdotta dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^26]: Introdotta dal n. I 2 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092). Nuovo testo giusta il n. I 2 della LF del 14 dic. 2001 relativa alle disposizioni concernenti la libera circolazione delle persone dell’Acc. di emendamento della Conv. istitutiva dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685; FF 2001 4435).
-[^27]: Introdotto n. II 3 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
-[^28]: RS 192.12
-[^29]: Abrogata dal n. I della LF del 30 apr. 1997, con effetto dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^30]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^31]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC - RU 1974 1051).
-[^32]: Per. introdotto dal n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005 (RU 2005 1337; FF 2003 3753).
-[^33]: Per. abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° set. 2002 (RU 2002 2467; FF 2002 2413).
-[^34]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° set. 2002 (RU 2002 2467; FF 2002 2413).
-[^35]: Abrogata dal n. I della LF del 30 apr. 1997, con effetto dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^36]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005 (RU 2005 1337; FF 2003 3753).
-[^37]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° set. 2002 (RU 2002 2467; FF 2002 2413).
-[^38]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° set. 2002 (RU 2002 2467; FF 2002 2413).
-[^39]: Nuovo testo giusta il n. 10 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^40]: Abrogata dal n. I della LF del 30 apr. 1997, con effetto dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^41]: Abrogato dal n. II 3 dell’all. alla LF del 22 giu. 2007 sullo Stato ospite, con effetto dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
-[^42]: Abrogato dal n. I della LF del 30 apr. 1997, con effetto dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
+[^26]: Introdotta dal n. I 2 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701; FF 1999 5092). Nuovo testo giusta l’all. n. 1 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero l’Accordo tra la Svizzera e il Regno Unito sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone, in vigore dal 1° mar. 2021 (RU 2021 85; FF 2020 915).
+[^27]: RS 0.142.113.672
+[^28]: Introdotto l’all. n. II 3 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
+[^29]: RS 192.12
+[^30]: Abrogata dal n. I della LF del 30 apr. 1997, con effetto dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
+[^31]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
+[^32]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC - RU 1974 1051).
+[^33]: Per. introdotto dal n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005 (RU 2005 1337; FF 2003 3753).
+[^34]: Per. abrogato dal n. I della LF del 22 mar. 2002, con effetto dal 1° set. 2002 (RU 2002 2467; FF 2002 2413).
+[^35]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° set. 2002 (RU 2002 2467; FF 2002 2413).
+[^36]: Abrogata dal n. I della LF del 30 apr. 1997, con effetto dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
+[^37]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005 (RU 2005 1337; FF 2003 3753).
+[^38]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° set. 2002 (RU 2002 2467; FF 2002 2413).
+[^39]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° set. 2002 (RU 2002 2467; FF 2002 2413).
+[^40]: Nuovo testo giusta l’all. n. 10 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^41]: Abrogata dal n. I della LF del 30 apr. 1997, con effetto dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
+[^42]: Abrogato dall’all. n. II 3 della LF del 22 giu. 2007 sullo Stato ospite, con effetto dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 [^43]: Abrogato dal n. I della LF del 30 apr. 1997, con effetto dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^44]: Nuovo testo giusta il n. 17 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2006 (RU 2006 2197 1069; FF 2001 3764).
-[^45]: Nuovo testo giusta il n. 17 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2006 (RU 2006 2197 1069; FF 2001 3764).
-[^46]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^47]: Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
-[^48]: Nuovo testo giusta il n. 4 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^49]: RS 210
-[^50]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^44]: Abrogato dal n. I della LF del 30 apr. 1997, con effetto dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
+[^45]: Nuovo testo giusta l’all. n. 17 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2006 (RU 2006 2197 1069; FF 2001 3764).
+[^46]: Nuovo testo giusta l’all. n. 17 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2006 (RU 2006 2197 1069; FF 2001 3764).
+[^47]: Nuovo testo giusta il n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
+[^48]: Introdotto dal n. I della LF del 30 apr. 1997, in vigore dal 1° ott. 1997 (RU 1997 2086; FF 1997 II 1022).
+[^49]: Nuovo testo giusta l’all. n. 4 della L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^50]: RS 210
 [^51]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 [^52]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 [^53]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 [^54]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^55]: RS 311.0. Vedi anche l’art. 321bis.
-[^56]: RS 311.0
-[^57]: Nuovo testo giusta l’art. 334 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^58]: RS 313.0
-[^59]: Abrogato dal n. II 6 dell’all. 1 al codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^60]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005 (RU 2005 1337; FF 2003 3753).
-[^61]: [RU 1961 213, 1965 1240, 1970 1195, 1974 83, 1977 1689 n. II, 1982 1914]
-[^62]: La mod. può essere consultata alla RU 1984 1148.
-[^63]: [RU 1972 1238. RU 1974 95 art. 26] [RU 1974 109, 1975 107 1303, 1976 607. RU 1976 2389 art. 5 cpv. 3], [RU 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
-[^64]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC - RU 1974 1051).
-[^65]: L’iniziativa è stata respinta il 20 mag. 1984 (FF 1984 II 922).
-[^66]: RU 1997 2086; FF 1997 II 1022
-[^67]: RU 2002 701; FF 1999 5092
-[^68]: RU 1997 2086
-[^69]: RU 2002 685; FF 2001 4435
-[^70]: DCF del 27 mar. 1984.
+[^55]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^56]: RS 311.0. Vedi anche l’art. 321bis.
+[^57]: RS 311.0
+[^58]: Nuovo testo giusta l’art. 334 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^59]: RS 313.0
+[^60]: Abrogato dall’all. 1 n. II 6 del Codice di procedura penale del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^61]: Nuovo testo giusta il n. I della LF dell’8 ott. 2004, in vigore dal 1° apr. 2005 (RU 2005 1337; FF 2003 3753).
+[^62]: [RU 1961 213, 1965 1240, 1970 1195, 1974 83, 1977 1689 n. II, 1982 1914]
+[^63]: La mod. può essere consultata alla RU 1984 1148.
+[^64]: [RU 1972 1238. RU 1974 95 art. 26] [RU 1974 109, 1975 107 1303, 1976 607. RU 1976 2389 art. 5 cpv. 3], [RU 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
+[^65]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC - RU 1974 1051).
+[^66]: L’iniziativa è stata respinta il 20 mag. 1984 (FF 1984 II 922).
+[^67]: RU 1997 2086; FF 1997 II 1022
+[^68]: RU 2002 701; FF 1999 5092
+[^69]: RU 1997 2086
+[^70]: RU 2002 685; FF 2001 4435
+[^71]: RU 2021 85; FF 2020 915
+[^72]: RU 1997 2086
+[^73]: DCF del 27 mar. 1984.
