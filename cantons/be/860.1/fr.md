@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192553/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/201976/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'aide sociale (LASoc)
-du 11.06.2001 (état au 01.01.2021)
+du 11.06.2001 (état au 01.03.2021)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -373,22 +373,21 @@ Conseil-exécutif
 Le Conseil-exécutif
 a
 b
-c
-d
+c*
+d*
 e
 
 définit les axes et objectifs stratégiques de l'aide sociale;
 demande au Grand Conseil de libérer les moyens financiers requis;
-approuve les modèles, les planifications et les rapports élaborés par la Direction de la santé publique et de la prévoyance sociale;
+approuve les modèles, les planifications et les rapports élaborés par la Direction de la santé, des affaires sociales et de l’intégration;
 fixe les principes du controlling stratégique et prend connaissance des
-contrôles de résultats réalisés par la Direction de la santé publique et de
-la prévoyance sociale;
+contrôles de résultats réalisés par la Direction de la santé, des affaires sociales et de l’intégration;
 remplit d'autres tâches prévues par la présente loi.
 
 Art. 14
-Direction de la santé publique et de la prévoyance sociale
+Direction de la santé, des affaires sociales et de l’intégration *
 1
-La Direction de la santé publique et de la prévoyance sociale
+La Direction de la santé, des affaires sociales et de l’intégration *
 a
 b
 c
@@ -422,13 +421,13 @@ Les communes assurent et exécutent les prestations de l'aide sociale individuel
 l'efficacité.
 2
 
-Elles aident la Direction de la santé publique et de la prévoyance sociale à
+Elles aident la Direction de la santé, des affaires sociales et de l’intégration à
 mettre sur pied des prestations d'aide sociale institutionnelle et les proposent
-avec l'autorisation de cette dernière.
+avec l'autorisation de cette dernière. *
 3
 
 Elles peuvent financer elles-mêmes des prestations de l’aide sociale institutionnelle non admises à la compensation des charges par la Direction de la
-santé publique et de la prévoyance sociale. *
+santé, des affaires sociales et de l’intégration. *
 Art. 16
 
 Autorités sociales
@@ -486,8 +485,8 @@ en se prononçant à titre consultatif sur des questions relevant de la compéte
 4
 Elle assume des tâches de controlling et de planification en inventoriant les
 besoins en prestations dans la commune et en rendant compte à la Direction
-de la santé publique et de la prévoyance sociale de ses activités et du travail
-du service social.
+de la santé, des affaires sociales et de l’intégration de ses activités et du travail
+du service social. *
 5
 
 Les communes peuvent déléguer à l’autorité sociale des tâches relevant de
@@ -548,18 +547,19 @@ fixent le montant de l'aide et octroient les prestations.
 
 Ils remplissent également des tâches relevant de la législation spéciale, notamment en matière d’aide au recouvrement et d’avance des contributions
 d’entretien ainsi que de protection de l’enfant et de l’adulte, ou d’un contrat de
-prestations passé entre l’organisme responsable et la Direction de la santé publique et de la prévoyance sociale. *
+prestations passé entre l’organisme responsable et la Direction de la santé,
+des affaires sociales et de l’intégration. *
 3
 
 Les organismes responsables des services sociaux rendent régulièrement
-compte à la Direction de la santé publique et de la prévoyance sociale et lui
-fournissent les données requises.
+compte à la Direction de la santé, des affaires sociales et de l’intégration et lui
+fournissent les données requises. *
 Art. 19a * Service d’inspection sociale
 1
-La Direction de la santé publique et de la prévoyance sociale veille à ce que
-tous les services sociaux du canton aient, dans des cas dûment motivés, la
-possibilité de faire appel à un inspecteur social ou à une inspectrice sociale
-pour établir des faits spécifiques.
+La Direction de la santé, des affaires sociales et de l’intégration veille à ce
+que tous les services sociaux du canton aient, dans des cas dûment motivés,
+la possibilité de faire appel à un inspecteur social ou à une inspectrice sociale
+pour établir des faits spécifiques. *
 2
 
 Les communes peuvent mettre sur pied des services d’inspection sociale
@@ -567,11 +567,11 @@ chargés d’effectuer des enquêtes au sens des articles 50a ss ou charger des
 tiers d’effectuer de telles enquêtes.
 3
 
-La Direction de la santé publique et de la prévoyance sociale peut engager
+La Direction de la santé, des affaires sociales et de l’intégration peut engager
 elle-même des inspecteurs sociaux et des inspectrices sociales ou charger des
 tiers de mener des inspections sociales au sens des articles 50a ss en
 concluant avec eux des contrats de prestations qui règlent la nature, la quantité
-et la qualité des prestations ainsi que leur rétribution et les modalités d’assu rance-qualité.
+et la qualité des prestations ainsi que leur rétribution et les modalités d’assu rance-qualité. *
 4
 
 Le canton et les communes peuvent instituer des organismes de droit privé
@@ -614,8 +614,8 @@ tâches et l’organisation. Il peut lui adjoindre une ou plusieurs personnes re
 Art. 21
 Organes de médiation
 1
-La Direction de la santé publique et de la prévoyance sociale peut encourager
-la mise sur pied d'organes de médiation dans le domaine de l'aide sociale institutionnelle et les soutenir.
+La Direction de la santé, des affaires sociales et de l’intégration peut encourager la mise sur pied d'organes de médiation dans le domaine de l'aide sociale
+institutionnelle et les soutenir. *
 
 3 Aide sociale individuelle
 3.1 Dispositions générales
@@ -1062,11 +1062,7 @@ l’asile et des réfugiés (LAAR)1) est réservé. *
 2a
 
 Le Conseil-exécutif peut prévoir une autre autorité compétente pour les personnes visées à l’alinéa 1, en particulier dans les cas où ces dernières cohabitent avec des personnes bénéficiant d’une assistance en vertu de la LAAR. *
-3
-
-…*
-
-4
+3–4
 
 …*
 
@@ -1084,7 +1080,7 @@ RSB 861.1
 
 Art. 46c * Délégation à des tiers
 1
-La Direction de la santé, des affaires sociales et de l'intégration et les communes peuvent déléguer l’octroi de l’aide sociale au sens de l'article 46a relevant de leur compétence à des organismes responsables publics ou privés par
+La Direction de la santé, des affaires sociales et de l’intégration et les communes peuvent déléguer l’octroi de l’aide sociale au sens de l'article 46a relevant de leur compétence à des organismes responsables publics ou privés par
 le biais de contrats de prestations. Ces organismes peuvent rendre des décisions dans les limites des compétences qui leur sont déléguées. *
 2
 
@@ -1111,8 +1107,7 @@ Art. 48
 2. Contribution des biens de bourgeoisie
 1
 Les communes et les corporations bourgeoises qui n'exercent pas l'aide sociale bourgeoise sont tenues de verser chaque année une contribution des
-biens de bourgeoisie à la Direction de la santé publique et de la prévoyance
-sociale.
+biens de bourgeoisie à la Direction de la santé, des affaires sociales et de l’intégration. *
 2
 
 Les contributions des biens de bourgeoisie dues par les communes et les corporations bourgeoises sont calculées en fonction de leur capacité économique.
@@ -1272,9 +1267,8 @@ dossier de la personne concernée.
 Au terme de l’inspection sociale, le service social informe la personne concernée de l’administration des preuves.
 4
 
-Les services sociaux rendent compte chaque année à la Direction de la santé
-publique et de la prévoyance sociale des inspections effectuées ainsi que des
-résultats obtenus.
+Les services sociaux rendent compte chaque année à la Direction de la santé, des affaires sociales et de l’intégration des inspections effectuées ainsi que
+des résultats obtenus. *
 Art. 51
 Décision
 1
@@ -1289,7 +1283,7 @@ Protection juridique *
 1
 Les décisions émanant d’un service social ou d’un organisme responsable
 public ou privé relevant de la compétence d’une commune peuvent faire l’objet
-d’un recours auprès du préfet ou de la préfète. La Direction de la santé pu blique et de la prévoyance sociale connaît pour sa part des recours formés
+d’un recours auprès du préfet ou de la préfète. La Direction de la santé, des af faires sociales et de l’intégration connaît pour sa part des recours formés
 contre les décisions rendues par un organisme responsable public ou privé qui
 relève de sa compétence. *
 2
@@ -1324,15 +1318,7 @@ l'aide sociale individuelle sont admises à la compensation des charges conform�
 Les dépenses des communes bourgeoises ne sont pas admises à la compensation des charges.
 
 3.8 … *
-Art. 55 *
-
-…
-
-Art. 56 *
-
-…
-
-Art. 57 *
+Art. 55–57 *
 
 …*
 
@@ -1354,37 +1340,39 @@ responsables privés ou des particuliers (fournisseurs de prestations). *
 Art. 59
 Inventaire des besoins et planification
 1
-La Direction de la santé publique et de la prévoyance sociale inventorie et
-analyse régulièrement les besoins en prestations.
+La Direction de la santé, des affaires sociales et de l’intégration inventorie et
+analyse régulièrement les besoins en prestations. *
 2
 
 Se fondant sur l'analyse des besoins, elle planifie les prestations et élabore
 des modèles.
+3
+
+Ce faisant, elle tient compte des bases de planification, des rapports et des
+données remis par les communes et les fournisseurs de prestations.
 
 25
 
 860.1
 
-3
-
-Ce faisant, elle tient compte des bases de planification, des rapports et des
-données remis par les communes et les fournisseurs de prestations.
 Art. 60 *
 Mise sur pied
 1
 Dans les limites des ressources disponibles et des directives stratégiques du
-Conseil-exécutif, la Direction de la santé publique et de la prévoyance sociale
-met sur pied les prestations nécessaires.
+Conseil-exécutif, la Direction de la santé, des affaires sociales et de l’intégration met sur pied les prestations nécessaires. *
 2
 
-a
-b
+A cette fin,
+
+a*
+b*
 c
 
-A cette fin,
-le service compétent de la Direction de la santé publique et de la prévoyance sociale conclut des contrats de prestations avec les fournisseurs
+le service compétent de la Direction de la santé, des affaires sociales et
+de l’intégration conclut des contrats de prestations avec les fournisseurs
 de prestations;
-le service compétent de la Direction de la santé publique et de la prévoyance sociale autorise les communes à mettre sur pied des prestations
+le service compétent de la Direction de la santé, des affaires sociales et
+de l’intégration autorise les communes à mettre sur pied des prestations
 au sens de l’article 71a;
 le canton, à titre exceptionnel, fournit lui-même des prestations.
 
@@ -1404,17 +1392,12 @@ contrat stipulant que ses habitants peuvent en bénéficier.
 Art. 61
 Collaboration intercantonale
 1
-La Direction de la santé publique et de la prévoyance sociale et les communes peuvent faire appel à des fournisseurs de prestations extracantonaux
-pour assurer les prestations requises si la couverture des besoins l'exige.
+La Direction de la santé, des affaires sociales et de l’intégration et les communes peuvent faire appel à des fournisseurs de prestations extracantonaux
+pour assurer les prestations requises si la couverture des besoins l'exige. *
 2
 
 En cas de nécessité, le Conseil-exécutif peut conclure avec d'autres cantons
 des contrats réglant la collaboration, les conditions d'admission dans les institutions concernées et la prise en charge des coûts.
-
-860.1
-
-26
-
 Art. 62
 
 Contrats de prestations
@@ -1423,6 +1406,11 @@ Contrats de prestations
 Les contrats de prestations sont conclus pour une durée déterminée avec des
 fournisseurs de prestations individuels ou avec des groupes ou associations de
 fournisseurs.
+
+860.1
+
+26
+
 2
 
 Les contrats de prestations sont conclus de manière à garantir l'égalité de
@@ -1443,11 +1431,7 @@ la législation sur les subventions cantonales, que les fournisseurs de prestati
 
 Ils règlent en outre les conditions auxquelles les prestations sont payantes ou
 gratuites pour les bénéficiaires. *
-3
-
-…*
-
-4
+3–4
 
 …*
 
@@ -1467,37 +1451,38 @@ Surveillance
 1
 Quiconque propose des prestations mises sur pied par le canton ou doit requérir une autorisation cantonale pour les fournir est soumis à la surveillance
 du canton.
+2
+
+Les communes surveillent les fournisseurs des prestations qu’elles mettent
+sur pied et peuvent porter à la compensation des charges moyennant approbation de la Direction de la santé, des affaires sociales et de l’intégration ou qui
+requièrent une autorisation communale. *
+3
+
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration contrôle périodiquement si les fournisseurs de prestations remplissent les exigences légales requises pour l’exercice de leur activité et si
+leurs prestations sont de bonne qualité. *
 
 27
 
 860.1
 
-2
-
-Les communes surveillent les fournisseurs des prestations qu’elles mettent
-sur pied et peuvent porter à la compensation des charges moyennant approbation de la Direction de la santé publique et de la prévoyance sociale ou qui requièrent une autorisation communale.
-3
-
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale contrôle périodiquement si les fournisseurs de prestations remplissent
-les exigences légales requises pour l’exercice de leur activité et si leurs prestations sont de bonne qualité.
 Art. 66 *
 Autorisation obligatoire
 1
 Les fournisseurs de prestations qui exploitent une institution résidentielle offrant aux pensionnaires logement, nourriture, prise en charge et soins doivent
 disposer d’une autorisation d’exploiter du service compétent de la Direction de
-la santé publique et de la prévoyance sociale.
+la santé, des affaires sociales et de l’intégration. *
 2
 
-Les écoles spécialisées doivent disposer d’une autorisation d’exploiter du service compétent de la Direction de la santé publique et de la prévoyance sociale. *
+Les écoles spécialisées doivent disposer d’une autorisation d’exploiter du service compétent de la Direction de la santé, des affaires sociales et de l’intégration. *
 3
 
 Le Conseil-exécutif peut déléguer aux communes la compétence de délivrer
 les autorisations aux ménages privés prenant en charge des personnes tributaires de soins.
 Art. 66a * Conditions d’octroi
 1
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale délivre l’autorisation lorsque le fournisseur de prestations
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration délivre l’autorisation lorsque le fournisseur de prestations *
 a
 b
 c
@@ -1516,30 +1501,31 @@ besoins thérapeutiques des enfants et des adolescents.
 2
 Le Conseil-exécutif règle les modalités de détail concernant les conditions et
 la procédure d’octroi de l’autorisation par voie d’ordonnance.
-
-860.1
-
-28
-
 Art. 66b * Restrictions à l’autorisation
 1
 L’autorisation peut être assortie de conditions ou de charges ou délivrée pour
 une durée limitée.
 Art. 66c * Retrait et extinction de l’autorisation
 1
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale retire l’autorisation d’exploiter lorsque les conditions d’octroi ne sont
-plus remplies ou s’il constate, ultérieurement, que celle-ci n’aurait pas dû être
-délivrée.
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration retire l’autorisation d’exploiter lorsque les conditions d’octroi ne
+sont plus remplies ou s’il constate, ultérieurement, que celle-ci n’aurait pas dû
+être délivrée. *
 2
 
 L’autorisation s’éteint avec la cessation des activités de prise en charge, de
 soins ou de formation du fournisseur de prestations.
+
+860.1
+
+28
+
 Art. 66d * Mesures à l’encontre du ou de la titulaire d’une autorisation
 1
 En cas de violation du devoir de diligence lié à l’entreprise, de non-respect
 des charges ou des conditions dont est assortie l’autorisation ou d’infraction à
-la présente loi ou à ses dispositions d’exécution, le service compétent de la Direction de la santé publique et de la prévoyance sociale peut prononcer à l’encontre du ou de la titulaire de l’autorisation d’exploiter les mesures suivantes:
+la présente loi ou à ses dispositions d’exécution, le service compétent de la Direction de la santé, des affaires sociales et de l’intégration peut prononcer à
+l’encontre du ou de la titulaire de l’autorisation d’exploiter les mesures suivantes: *
 a
 b
 c
@@ -1554,32 +1540,36 @@ temps.
 Art. 66e * Obligation de collaborer
 1
 Les fournisseurs de prestations remettent les renseignements nécessaires au
-service compétent de la Direction de la santé publique et de la prévoyance sociale ou de la commune, lui donnent accès aux dossiers ainsi qu’aux locaux et
-aux équipements et la soutiennent dans tous les domaines dans la mesure nécessaire pour qu’il puisse assumer son mandat de surveillance.
+service compétent de la Direction de la santé, des affaires sociales et de l’inté gration ou de la commune, lui donnent accès aux dossiers ainsi qu’aux locaux
+et aux équipements et la soutiennent dans tous les domaines dans la mesure
+nécessaire pour qu’il puisse assumer son mandat de surveillance. *
 2
 
 Leurs organes et leurs auxiliaires ne peuvent pas invoquer d’obligations légales de garder le secret vis-à-vis du service compétent de la Direction de la
-santé publique et de la prévoyance sociale ou de la commune.
+santé, des affaires sociales et de l’intégration ou de la commune. *
 3
 
 Les fournisseurs de prestations sont tenus de remettre à la Direction de la
-santé publique et de la prévoyance sociale les données relatives à l’exploitation, aux prestations et à la qualité nécessaires pour la surveillance et le pilotage.
+santé, des affaires sociales et de l’intégration les données relatives à l’exploitation, aux prestations et à la qualité nécessaires pour la surveillance et le pilotage. *
+Art. 66f * Assistance administrative
+1
+Les autorités judiciaires et administratives annoncent sans retard au service
+compétent de la Direction de la santé, des affaires sociales et de l’intégration
+les faits susceptibles de constituer une violation du devoir de diligence lié à
+l’entreprise. *
+Art. 66g * Prescription
+1
+La poursuite administrative se prescrit par deux ans à compter de la date à laquelle le service compétent de la Direction de la santé, des affaires sociales et
+de l’intégration a eu connaissance des faits incriminés. *
 
 29
 
 860.1
 
-Art. 66f * Assistance administrative
-1
-Les autorités judiciaires et administratives annoncent sans retard au service
-compétent de la Direction de la santé publique et de la prévoyance sociale les
-faits susceptibles de constituer une violation du devoir de diligence lié à l’entreprise.
-Art. 66g * Prescription
-1
-La poursuite administrative se prescrit par deux ans à compter de la date à laquelle le service compétent de la Direction de la santé publique et de la prévoyance sociale a eu connaissance des faits incriminés.
 2
 
-Le délai de prescription est interrompu par tout acte d’instruction ou de procédure que le service compétent de la Direction de la santé publique et de la prévoyance sociale, une autorité de poursuite pénale ou un tribunal opère en rapport avec les faits incriminés.
+Le délai de prescription est interrompu par tout acte d’instruction ou de procédure que le service compétent de la Direction de la santé, des affaires sociales
+et de l’intégration, une autorité de poursuite pénale ou un tribunal opère en rapport avec les faits incriminés. *
 3
 
 La poursuite administrative se prescrit en tout cas par dix ans à compter du
@@ -1591,8 +1581,11 @@ Art. 67 *
 Besoin de soins et d’encadrement des adultes dû à un handicap
 ou à l’âge
 1
-La Direction de la santé publique et de la prévoyance sociale assure les prestations requises en faveur des adultes nécessitant des soins et un encadrement en raison d’un handicap ou de l’âge.
+La Direction de la santé, des affaires sociales et de l’intégration assure les
+prestations requises en faveur des adultes nécessitant des soins et un encadrement en raison d’un handicap ou de l’âge. *
 2
+
+Il s’agit notamment des prestations fournies par
 
 a
 b
@@ -1601,8 +1594,6 @@ d
 e
 f
 g
-
-Il s’agit notamment des prestations fournies par
 
 les centres de consultation et d’information,
 les foyers d’hébergement et les foyers médicalisés,
@@ -1613,22 +1604,16 @@ les services d’assistance,
 les services de transport.
 3
 …*
-
-860.1
-
-30
-
 Art. 68 *
 
 Besoin de soins, d’encadrement ou de formation particulière des
 enfants et adolescents dû à un handicap
 1
-La Direction de la santé publique et de la prévoyance sociale assure les prestations requises en faveur des enfants et des adolescents nécessitant des
+La Direction de la santé, des affaires sociales et de l’intégration assure les
+prestations requises en faveur des enfants et des adolescents nécessitant des
 soins, un encadrement ou une formation particulière en raison d’un handicap
-ou d’un autre trouble.
+ou d’un autre trouble. *
 2
-
-Il s’agit notamment des prestations fournies par
 
 a
 b
@@ -1637,13 +1622,20 @@ d
 e
 f
 
+Il s’agit notamment des prestations fournies par
 les centres de consultation et d’information,
 les foyers pour enfants et adolescents,
 les organisations d’aide et de soins à domicile,
 les écoles spécialisées,
 les services d’assistance,
 les services de transport.
+
+860.1
+
+30
+
 3
+
 Les prestations sont mises sur pied en tenant compte de l’offre proposée
 dans le cadre de l’école obligatoire. *
 Art. 69
@@ -1651,8 +1643,8 @@ Art. 69
 Promotion de la santé et aide aux toxicomanes
 1. Prestations
 1
-La Direction de la santé publique et de la prévoyance sociale assure les prestations requises pour la promotion de la santé, la prévention de la toxicomanie
-et l'aide aux toxicomanes. *
+La Direction de la santé, des affaires sociales et de l’intégration assure les
+prestations requises pour la promotion de la santé, la prévention de la toxicomanie et l'aide aux toxicomanes. *
 2
 
 Il s'agit notamment des prestations fournies par les institutions de prévention,
@@ -1669,18 +1661,6 @@ Le Fonds est alimenté par la part allouée au canton de Berne sur le produit
 net de la Régie fédérale des alcools, par la redevance d'alcool conformément à
 l'article 41, alinéa 1 de la loi du 11 novembre 1993 sur l'hôtellerie et la restaura tion (LHR)2) et par la part de l'impôt fédéral sur les maisons de jeu conformément à l'article 22, alinéa 1 de la loi cantonale du 10 juin 2020 sur les jeux d'argent (LCJAr)3). D'autres ressources peuvent être versées au Fonds par des
 tiers. *
-1)
-2)
-3)
-
-Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
-RSB 935.11
-RSB 935.52
-
-31
-
-860.1
-
 3
 
 Les ressources du Fonds sont utilisées pour financer des mesures et des institutions relevant de la promotion de la santé en général, de la prévention de la
@@ -1690,17 +1670,31 @@ Art. 71 *
 Insertion sociale
 1. Prestations assurées par le canton
 1
-La Direction de la santé publique et de la prévoyance sociale assure les prestations requises pour l’insertion sociale, en particulier dans les domaines suivants:
+La Direction de la santé, des affaires sociales et de l’intégration assure les
+prestations requises pour l’insertion sociale, en particulier dans les domaines
+suivants: *
 a
 b
 c
 d
-e*
+1)
+2)
+3)
 
 centres de puériculture,
 centres de consultation conjugale, partenariale et familiale,
 centres de désendettement,
 foyers d’accueil pour femmes,
+Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
+RSB 935.11
+RSB 935.52
+
+31
+
+860.1
+
+e*
+
 les services de conseil et d’assistance pour les personnes exerçant la
 prostitution.
 
@@ -1732,17 +1726,13 @@ les exigences minimales auxquelles doivent satisfaire les prestations.
 Art. 72 *
 Insertion professionnelle et programmes d’occupation
 1
-La Direction de la santé publique et de la prévoyance sociale assure les prestations requises en vue de l’occupation, du placement et de la réinsertion professionnelle des chômeurs et chômeuses qui n’ont pas droit à des indemnités
-de l’assurance-chômage.
+La Direction de la santé, des affaires sociales et de l’intégration assure les
+prestations requises en vue de l’occupation, du placement et de la réinsertion
+professionnelle des chômeurs et chômeuses qui n’ont pas droit à des indemnités de l’assurance-chômage. *
 2
 
 Elle veille à répartir équitablement les prestations à l’échelle régionale lors de
 la conclusion des contrats de prestations.
-
-860.1
-
-32
-
 3
 
 Elle fixe chaque année le montant global maximum des coûts pouvant être
@@ -1758,8 +1748,13 @@ du marché du travail.
 Art. 73
 Mesures particulières
 1
-La Direction de la santé publique et de la prévoyance sociale peut prendre
-des mesures particulières pour atteindre le but et les objectifs de l'aide sociale.
+La Direction de la santé, des affaires sociales et de l’intégration peut prendre
+des mesures particulières pour atteindre le but et les objectifs de l'aide sociale. *
+
+860.1
+
+32
+
 2
 
 Elle peut notamment mettre sur pied des prestations répondant à des besoins
@@ -1783,11 +1778,7 @@ contributions allouées à leurs fournisseurs ou à leurs bénéficiaires. *
 2
 
 Les contributions sont octroyées par contrat ou par décision. Elles sont admises à la compensation des charges conformément aux dispositions des articles 78 ss.
-3
-
-…*
-
-4
+3–4
 
 …*
 
@@ -1797,27 +1788,26 @@ Les contributions peuvent être allouées aux fournisseurs de prestations sous
 forme de subventions d’exploitation ou d’investissement. Le Conseil-exécutif
 peut édicter des prescriptions concernant les coûts pris en compte pour l’octroi
 des contributions.
-
-33
-
-860.1
-
 2
 
-La Direction de la santé publique et de la prévoyance sociale ou, moyennant
-son autorisation, les communes peuvent verser aux fournisseurs de prestations
-des contributions aux coûts de liquidation d’institutions sociales ou d‘un plan
-social en cas de suppression de postes.
+La Direction de la santé, des affaires sociales et de l’intégration ou, moyennant son autorisation, les communes peuvent verser aux fournisseurs de prestations des contributions aux coûts de liquidation d’institutions sociales ou d‘un
+plan social en cas de suppression de postes. *
 Art. 74b *
 
 Contributions aux bénéficiaires de prestations
 1. Conditions d’octroi
 1
-La Direction de la santé publique et de la prévoyance sociale alloue des
+La Direction de la santé, des affaires sociales et de l’intégration alloue des
 contributions aux personnes devant recourir à des prestations de l’aide sociale
 institutionnelle, pour autant qu’elles ne puissent pas être financées par des
-subventions d’exploitation de la Direction de la santé publique et de la pré voyance sociale, des prestations de tiers ou des prestations personnelles des
-bénéficiaires.
+subventions d’exploitation de la Direction de la santé, des affaires sociales et
+de l’intégration, des prestations de tiers ou des prestations personnelles des
+bénéficiaires. *
+
+33
+
+860.1
+
 2
 
 Elle octroie les contributions par voie de décision après évaluation des besoins des personnes concernées.
@@ -1832,8 +1822,9 @@ les coûts pris en compte pour l’octroi des contributions.
 
 Art. 74c * 2. Usage réservé et remboursement
 1
-La Direction de la santé publique et de la prévoyance sociale s’assure que les
-bénéficiaires des contributions en font l’usage prévu et peut, à cette fin, les verser à des tiers.
+La Direction de la santé, des affaires sociales et de l’intégration s’assure que
+les bénéficiaires des contributions en font l’usage prévu et peut, à cette fin, les
+verser à des tiers. *
 2
 
 Les personnes ayant perçu des contributions de manière illicite ou n’en ayant
@@ -1857,31 +1848,35 @@ dans une mesure équitable.
 Le Conseil-exécutif peut édicter des prescriptions réglant plus précisément la
 fixation du montant de la contribution, la tarification des prestations et la prise
 en compte des fonds propres des fournisseurs de prestations.
+Art. 75a * Financement des soins
+1
+Conformément à l’article 25a de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)1), la Direction de la santé, des affaires sociales et de
+l’intégration rémunère les fournisseurs de prestations pour les coûts des soins
+qui ne sont pas pris en charge par les assurances sociales et les bénéficiaires
+de prestations. *
+2
+
+Le Conseil-exécutif peut fixer des forfaits et règle par voie d’ordonnance la
+participation aux coûts des bénéficiaires de prestations.
+
+1)
+
+RS 832.10
 
 860.1
 
 34
 
-Art. 75a * Financement des soins
-1
-Conformément à l’article 25a de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)1), la Direction de la santé publique et de la prévoyance
-sociale rémunère les fournisseurs de prestations pour les coûts des soins qui
-ne sont pas pris en charge par les assurances sociales et les bénéficiaires de
-prestations.
-2
-
-Le Conseil-exécutif peut fixer des forfaits et règle par voie d’ordonnance la
-participation aux coûts des bénéficiaires de prestations.
 Art. 76
 Contributions cantonales
 1
-Le canton verse des contributions aux fournisseurs que la Direction de la santé publique et de la prévoyance sociale a mandatés pour fournir des prestations.
+Le canton verse des contributions aux fournisseurs que la Direction de la santé, des affaires sociales et de l’intégration a mandatés pour fournir des prestations. *
 2
 
 Le Conseil-exécutif est seul compétent pour arrêter les dépenses correspondantes.
 3
 
-Le Conseil-exécutif peut déléguer tout ou partie de cette compétence à la Direction de la santé publique et de la prévoyance sociale.
+Le Conseil-exécutif peut déléguer tout ou partie de cette compétence à la Direction de la santé, des affaires sociales et de l’intégration. *
 Art. 77
 Contributions communales
 1
@@ -1897,17 +1892,9 @@ se fonde sur un contrat de droit public.
 4a.1 Généralités *
 Art. 77b *
 1
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale peut prendre des mesures touchant la formation et le perfectionnement
-dans les professions de la santé non universitaires, quand la relève est menacée dans les entreprises des fournisseurs de prestations visés à l’alinéa 2.
-1)
-
-RS 832.10
-
-35
-
-860.1
-
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration peut prendre des mesures touchant la formation et le perfectionnement dans les professions de la santé non universitaires, quand la relève est
+menacée dans les entreprises des fournisseurs de prestations visés à l’alinéa 2. *
 2
 
 Les dispositions sur la formation et le perfectionnement s’appliquent aux fournisseurs de prestations suivants:
@@ -1919,6 +1906,10 @@ b
 les services d’aide et de soins à domicile.
 3
 Le Conseil-exécutif désigne par voie d’ordonnance les professions de la santé non universitaires concernées.
+
+35
+
+860.1
 
 4a.2 Formation et perfectionnement pratiques *
 Art. 77c * Obligation
@@ -1934,11 +1925,11 @@ objectifs ainsi que les thèmes de la formation et du perfectionnement pratiques
 dans les professions de la santé non universitaires désignées par le Conseilexécutif.
 Art. 77e * Prestation de formation et de perfectionnement
 1
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale fixe la prestation de formation et de perfectionnement à réaliser par
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration fixe la prestation de formation et de perfectionnement à réaliser par
 chaque fournisseur durant l’exercice annuel. Pour ce faire, il se fonde sur la
 planification cantonale des soins et sur les consignes cantonales relatives au
-calcul du potentiel de formation.
+calcul du potentiel de formation. *
 2
 
 Les consignes cantonales relatives au calcul du potentiel de formation
@@ -1955,27 +1946,27 @@ de prestations dans les secteurs hospitalier et ambulatoire.
 3
 Le fournisseur de prestations peut organiser la formation et le perfectionnement lui-même ou en charger un autre fournisseur de prestations situé dans le
 canton de Berne.
+4
+
+Le Conseil-exécutif fixe la pondération applicable à chaque place de formation et de perfectionnement par voie d’ordonnance et édicte les consignes relatives au calcul du potentiel de formation des fournisseurs de prestations.
 
 860.1
 
 36
 
-4
-
-Le Conseil-exécutif fixe la pondération applicable à chaque place de formation et de perfectionnement par voie d’ordonnance et édicte les consignes relatives au calcul du potentiel de formation des fournisseurs de prestations.
 Art. 77f * Indemnisation
 1
 A la fin de l’exercice annuel, le fournisseur de prestations communique au
-service compétent de la Direction de la santé publique et de la prévoyance sociale, pour chaque profession de la santé non universitaire, le nombre de semaines de formation et de perfectionnement qui ont eu lieu pendant ledit exercice.
+service compétent de la Direction de la santé, des affaires sociales et de l’inté gration, pour chaque profession de la santé non universitaire, le nombre de semaines de formation et de perfectionnement qui ont eu lieu pendant ledit exercice. *
 2
 
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale indemnise le fournisseur pour la prestation de formation et de perfectionnement réalisée pendant l’exercice annuel. Il déduit du montant versé les
-sommes que le fournisseur de prestations touche en vertu de la LAMal.
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration indemnise le fournisseur pour la prestation de formation et de perfectionnement réalisée pendant l’exercice annuel. Il déduit du montant versé
+les sommes que le fournisseur de prestations touche en vertu de la LAMal. *
 3
 
 ll peut verser des avances périodiques au fournisseur de prestations durant
-l’exercice pour la formation et le perfectionnement convenus.
+l’exercice pour la formation et le perfectionnement convenus. *
 4
 
 Le Conseil-exécutif définit les détails du versement de l’indemnité par voie
@@ -1998,20 +1989,20 @@ compensatoire et en particulier le montant de la marge de tolérance.
 
 Si le fournisseur de prestations peut prouver qu’il n’est pas responsable du
 dépassement de la marge de tolérance, il est renoncé au versement compensatoire.
-
-37
-
-860.1
-
 Art. 77h *
 
 Remise des données
 1. Obligation
 1
 Les fournisseurs de prestations remettent dans le délai imparti au service
-compétent de la Direction de la santé publique et de la prévoyance sociale
+compétent de la Direction de la santé, des affaires sociales et de l’intégration
 toutes les données requises pour les vérifications découlant des articles 77e à
-77g.
+77g. *
+
+37
+
+860.1
+
 2
 
 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance. Il
@@ -2020,31 +2011,26 @@ date de remise.
 Art. 77i * 2. Sanction
 1
 Si un fournisseur de prestations ne communique pas les données requises ou
-ne respecte pas les directives du Conseilexécutif en la matière, le service compétent de la Direction de la santé publique et de la prévoyance sociale perçoit
-de sa part un montant pouvant atteindre 20 000 francs.
+ne respecte pas les directives du Conseil-exécutif en la matière, le service
+compétent de la Direction de la santé, des affaires sociales et de l’intégration
+perçoit de sa part un montant pouvant atteindre 20'000 francs. *
 Art. 77k * Délégation de compétences
 1
-Le Conseil-exécutif peut déléguer à la Direction de la santé publique et de la
-prévoyance sociale ses compétences concernant la réglementation de la formation et du perfectionnement dans les professions de la santé non universitaires par voie d’ordonnance.
+Le Conseil-exécutif peut déléguer à la Direction de la santé, des affaires sociales et de l’intégration ses compétences concernant la réglementation de la
+formation et du perfectionnement dans les professions de la santé non universitaires par voie d’ordonnance. *
 
 4a.3 Formation et perfectionnement théoriques du personnel des
 fournisseurs de prestations *
 Art. 77l * But
 1
 Afin de garantir la relève dans les professions de la santé non universitaires,
-le service compétent de la Direction de la santé publique et de la prévoyance
-sociale peut octroyer aux fournisseurs de prestations établis dans le canton de
-Berne des subventions à la formation et au perfectionnement théoriques de
-leur personnel.
+le service compétent de la Direction de la santé, des affaires sociales et de l’intégration peut octroyer aux fournisseurs de prestations établis dans le canton
+de Berne des subventions à la formation et au perfectionnement théoriques de
+leur personnel. *
 2
 
-La Direction de la santé publique et de la prévoyance sociale soumet un rapport annuel au Conseil-exécutif. Ce rapport porte en particulier sur le montant
-des subventions.
-
-860.1
-
-38
-
+La Direction de la santé, des affaires sociales et de l’intégration soumet un
+rapport annuel au Conseil-exécutif. Ce rapport porte en particulier sur le montant des subventions. *
 Art. 77m * Conditions
 1
 Des subventions peuvent être octroyées pour la formation et le perfectionnement du personnel du fournisseur de prestations quand il s’agit d’une profession de la santé non universitaire reconnue par le Conseil-exécutif, dont le besoin est attesté dans la planification cantonale des soins.
@@ -2053,6 +2039,10 @@ Art. 77n * Montant des subventions
 Les subventions couvrent les dépenses de formation et de perfectionnement
 des institutions, facturées aux fournisseurs de prestations ou aux personnes
 engagées par ceux-ci.
+
+860.1
+
+38
 
 5 Compensation des charges
 Art. 78
@@ -2086,28 +2076,31 @@ Charges des communes
 Les charges suivantes des communes sont admises à la compensation des
 charges:
 a
+b
+
+c
+d*
+
 1)
 
 l’aide matérielle accordée aux personnes dans le besoin;
+les frais imputables de traitement et de perfectionnement du personnel
+spécialisé et du personnel administratif employés par les services sociaux
+dans le domaine de l’aide sociale individuelle et des tâches attribuées par
+la législation spéciale;
+les traitements des stagiaires employés par les services sociaux;
+80 pour cent des contributions imputables versées aux fournisseurs de
+prestations dans le domaine de l’aide sociale institutionnelle, à condition
+qu’elles aient été accordées conformément aux dispositions légales et
+avec l’autorisation du service compétent de la Direction de la santé, des
+affaires sociales et de l’intégration;
+
 RSB 631.1
 
 39
 
 860.1
 
-b
-
-les frais imputables de traitement et de perfectionnement du personnel
-spécialisé et du personnel administratif employés par les services sociaux
-dans le domaine de l’aide sociale individuelle et des tâches attribuées par
-la législation spéciale;
-c
-les traitements des stagiaires employés par les services sociaux;
-d
-80 pour cent des contributions imputables versées aux fournisseurs de
-prestations dans le domaine de l’aide sociale institutionnelle, à condition
-qu’elles aient été accordées conformément aux dispositions légales et
-avec l’autorisation du service compétent de la Direction de la santé publique et de la prévoyance sociale;
 d1 * au moins 80 pour cent des dépenses imputables engagées pour les prestations visées à l’article 71a, alinéa 1, lettre a;
 e
 les dépenses imputables engagées pour les prestations fournies conformément à l’article 71a, alinéa 1, lettre d;
@@ -2137,36 +2130,38 @@ Il peut fixer des forfaits ou prévoir des formes de rétribution axée sur les 
 compensation des charges.
 Art. 80b * Taxe de compensation
 1
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale peut exiger des communes n’ayant pas satisfait à l’obligation d’exploiter
-un service social le versement d’une taxe de compensation.
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration peut exiger des communes n’ayant pas satisfait à l’obligation d’exploiter un service social le versement d’une taxe de compensation. *
 2
 
 Le montant de la taxe est calculé en fonction des dépenses engagées par le
 canton dès lors qu’il doit mettre sur pied les prestations d’un service social pour
 les habitants et habitantes de la commune concernée.
-
-860.1
-
-40
-
 Art. 80c * Sanctions contre les communes
 1
 Si une commune ou l’organisme responsable d’un service social lui fournit,
 pour l’établissement du décompte de compensation des charges, des données
 incomplètes ou fausses ou ne lui remet pas ou pas dans les délais les rapports
-et statistiques nécessaires, le service compétent de la Direction de la santé publique et de la prévoyance sociale peut
+et statistiques nécessaires, le service compétent de la Direction de la santé,
+des affaires sociales et de l’intégration peut *
 a
 
 exclure de la compensation des charges tout ou partie des dépenses de
 la commune concernée ou
+
+860.1
+
+40
+
 b
+
 retenir des paiements dus à cette dernière jusqu’à ce qu’elle ait remis les
 données complétées ou corrigées.
 2
 Si le service social contrevient systématiquement aux normes de calcul de
-l’aide matérielle, le service compétent de la Direction de la santé publique et de
-la prévoyance sociale peut exclure les dépenses de la commune de la compensation des charges pendant la période concernée.
+l’aide matérielle, le service compétent de la Direction de la santé, des affaires
+sociales et de l’intégration peut exclure les dépenses de la commune de la
+compensation des charges pendant la période concernée. *
 3
 
 La préfecture prend les mesures de surveillance requises.
@@ -2176,8 +2171,8 @@ Art. 80d *
 Charges imputables des communes
 1. Bonus et malus
 1
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale évalue chaque année l’efficacité et les prestations des services sociaux.
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration évalue chaque année l’efficacité et les prestations des services sociaux. *
 2
 
 L’évaluation porte en particulier sur le rapport coûts–efficacité du versement
@@ -2200,21 +2195,21 @@ structurels (valeur de comparaison).
 2
 
 Le Conseil-exécutif détermine par voie d’ordonnance quels facteurs structurels sont inclus dans le calcul et comment les résultats sont établis.
-
-41
-
-860.1
-
 3
 
 Les services sociaux et les communes peuvent faire appel aux conseils de la
-Direction de la santé publique et de la prévoyance sociale pour améliorer leur
-situation.
+Direction de la santé, des affaires sociales et de l’intégration pour améliorer
+leur situation. *
 Art. 80f * 3. Calcul et notification
 1
 Le bonus est égal à dix pour cent de la différence positive entre la valeur de
 comparaison extrapolée au nombre total d’habitants et les dépenses effectives,
 mais ne dépasse pas 20 francs par habitant.
+
+41
+
+860.1
+
 2
 
 Le malus est égal à dix pour cent du montant de la différence négative entre
@@ -2224,13 +2219,13 @@ la valeur de comparaison extrapolée au nombre total d’habitants et les dépen
 Le bonus ou le malus est respectivement crédité ou débité à toutes les communes affiliées au service social concerné.
 4
 
-La Direction de la santé publique et de la prévoyance sociale notifie sa décision de verser un bonus ou d’infliger un malus aux organismes responsables
-des services sociaux avec le décompte de compensation des charges.
+La Direction de la santé, des affaires sociales et de l’intégration notifie sa décision de verser un bonus ou d’infliger un malus aux organismes responsables
+des services sociaux avec le décompte de compensation des charges. *
 Art. 80g * Livraison de données par les communes
 1
 Les communes sont tenues de remettre régulièrement au service compétent
-de la Direction de la santé publique et de la prévoyance sociale les données
-requises pour pouvoir contrôler les dépenses qu’elles ont portées à la compensation des charges.
+de la Direction de la santé, des affaires sociales et de l’intégration les données
+requises pour pouvoir contrôler les dépenses qu’elles ont portées à la compensation des charges. *
 2
 
 Les données relevant de l’aide sociale individuelle doivent permettre au service compétent d’évaluer individuellement chaque dossier.
@@ -2241,20 +2236,16 @@ dépenses et les revenus générés par la mise à disposition des prestations a
 que sur l’ampleur de ces dernières.
 4
 
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale veille à ce que les données transmises par voie électronique soient
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration veille à ce que les données transmises par voie électronique soient
 pseudonymisées. L’attribution des pseudonymes est du ressort exclusif de la
 commune et ceux-ci peuvent être utilisés uniquement avec le logiciel géré par
-la Direction de la santé publique et de la prévoyance sociale au sens de l’alinéa 5.
-
-860.1
-
-42
-
+la Direction de la santé, des affaires sociales et de l’intégration au sens de l’alinéa 5. *
 5
 
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale traite les données avec un logiciel exploité par cette dernière, qui permet
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration traite les données avec un logiciel exploité par cette dernière, qui
+permet *
 a
 b
 c
@@ -2264,10 +2255,16 @@ une révision des dossiers axée sur les risques,
 une évaluation en série des données saisies,
 l’établissement d’un benchmarking,
 le calcul des bonus et des malus des services sociaux.
+
+860.1
+
+42
+
 6
+
 La responsabilité de la protection des données au sens de l’article 8, alinéa 2
 de la loi du 19 février 1986 sur la protection des données (LCPD) 1) incombe au
-service compétent de la Direction de la santé publique et de la prévoyance sociale.
+service compétent de la Direction de la santé, des affaires sociales et de l’inté gration. *
 7
 
 …*
@@ -2275,9 +2272,9 @@ service compétent de la Direction de la santé publique et de la prévoyance so
 Art. 81
 Répartition
 1
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale détermine chaque année le montant total des dépenses admises à la
-compensation des charges pour le canton et les communes.
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration détermine chaque année le montant total des dépenses admises à
+la compensation des charges pour le canton et les communes. *
 2
 
 Le montant total des dépenses admises à la compensation des charges est
@@ -2289,32 +2286,35 @@ Le service compétent de la Direction des finances calcule la part de chaque
 commune selon les dispositions de la LPFC.
 2
 
-La Direction de la santé publique et de la prévoyance sociale détermine les
-communes recevant un bonus et celles frappées d’un malus selon les articles
-80d à 80f et détermine le solde positif ou négatif devant être imputé à la compensation des charges conformément à l’article 3. *
+La Direction de la santé, des affaires sociales et de l’intégration détermine les
+communes recevant un bonus et celles frappées d’un malus selon les articles 80d à 80f et détermine le solde positif ou négatif devant être imputé à la
+compensation des charges conformément à l’article 3. *
 3
 
 Le solde résultant du paiement d’un bonus ou d’un malus est porté au décompte de compensation des charges de l’exercice suivant. *
 4
 
-Lorsque la part d'une commune est plus faible que le montant de ses dépenses admissibles à la compensation des charges, la Direction de la santé
-publique et de la prévoyance sociale rembourse la différence. Lorsque la part
+Lorsque la part d'une commune est plus faible que le montant de ses dépenses admissibles à la compensation des charges, la Direction de la santé,
+des affaires sociales et de l’intégration rembourse la différence. Lorsque la part
 d'une commune est plus élevée que le montant de ses dépenses admissibles à
-la compensation des charges, la commune rembourse la différence à la Direction de la santé publique et de la prévoyance sociale. 2)
+la compensation des charges, la commune rembourse la différence à la Direction de la santé, des affaires sociales et de l’intégration. 2) *
+5
+
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration notifie aux communes par voie de décision les parts dues et les différences de montant.3) *
+
 1)
 2)
+3)
 
 RSB 152.04
 Ancien alinéa 2
+Ancien alinéa 3
 
 43
 
 860.1
 
-5
-
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale notifie aux communes par voie de décision les parts dues et les diffé rences de montant.3)
 Art. 83
 Procédure
 1
@@ -2328,8 +2328,8 @@ Dispositions d'exécution
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 2
 
-Il peut déléguer tout ou partie de cette compétence à la Direction de la santé
-publique et de la prévoyance sociale.
+Il peut déléguer tout ou partie de cette compétence à la Direction de la santé,
+des affaires sociales et de l’intégration. *
 Art. 85
 Disposition pénale
 1
@@ -2351,20 +2351,16 @@ tenue de rembourser.
 
 Les dépenses enregistrées par le canton et les communes en 2001 sont
 prises en compte pour la compensation des charges 2002 en vertu des dispo sitions de la présente loi. Les corrections se référant à l'an 2000 sont comptabilisées selon l'ancien droit.
-
-3)
-
-Ancien alinéa 3
-
-860.1
-
-44
-
 4
 
 En attendant que les prestations de l'aide sociale institutionnelle soient fournies conformément aux dispositions de la présente loi, les dépenses y relatives
 du canton et des communes sont portées à la compensation des charges, pour
 autant qu'elles soient soumises à la répartition des charges en vertu de la législation sur les œuvres sociales au moment de l'entrée en vigueur de la présente loi. Cette disposition ne concerne pas les domaines cantonalisés.
+
+860.1
+
+44
+
 Art. 87
 Délais d'introduction
 1
@@ -2392,12 +2388,6 @@ Les actes législatifs suivants sont modifiés:
 3.
 4.
 5.
-1)
-2)
-3)
-4)
-
-5)
 
 Loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS)1)
 Loi du 6 février 1980 sur l'aide au recouvrement et les avances de contributions d'entretien pour enfants2)
@@ -2406,6 +2396,25 @@ et sur d'autres mesures de l'assistance personnelle (LPLA) 3)
 Loi du 21 janvier 1993 sur le régime applicable aux mineurs délinquants
 (LRM)4)
 Loi du 8 juin 1997 sur la police (LPol)5)
+
+Art. 89
+Abrogation d'actes législatifs
+1
+Les actes législatifs suivants sont abrogés:
+1.
+2.
+
+1)
+2)
+3)
+4)
+
+5)
+
+loi du 3 décembre 1961 sur les uvres sociales (LOS) (RSB 860.1),
+décret du 17 septembre 1968 concernant les dépenses de l'Etat et des
+communes pour les foyers, hospices et asiles (RSB 862.1),
+
 RSB 211.1
 RSB 213.22
 Abrogée par L du 1. 2. 2012 sur la protection de l'enfant et de l'adulte (LPEA), RSB 213.316
@@ -2416,21 +2425,8 @@ RSB 551.1
 
 860.1
 
-Art. 89
-Abrogation d'actes législatifs
-1
-Les actes législatifs suivants sont abrogés:
-1.
-2.
 3.
-4.
-5.
-6.
-7.
 
-loi du 3 décembre 1961 sur les uvres sociales (LOS) (RSB 860.1),
-décret du 17 septembre 1968 concernant les dépenses de l'Etat et des
-communes pour les foyers, hospices et asiles (RSB 862.1),
 ordonnance du 29 juin 1962 concernant les prestations de l'Etat et des
 communes à des institutions particulières de prévoyance et d'aide sociale
 (RSB 862.2),
@@ -2441,6 +2437,11 @@ décret du 7 novembre 1972 sur la répartition des charges pour les uvres
 sociales (RSB 867.11),
 décret du 19 février 1962 sur les contributions des biens de bourgeoisie
 (RSB 867.21).
+
+4.
+5.
+6.
+7.
 
 Art. 90
 Entrée en vigueur
@@ -3181,6 +3182,30 @@ Décision
 03.12.2019
 03.12.2019
 10.06.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 860.1
 Entrée en vigueur
@@ -3204,6 +3229,30 @@ Entrée en vigueur
 01.07.2020
 01.07.2020
 01.01.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Elément
 
@@ -3231,6 +3280,30 @@ Art. 46b
 Art. 46c al. 1
 Art. 80 al. 1, d1
 Art. 70 al. 2
+Art. 13 al. 1, c
+Art. 13 al. 1, d
+Art. 14
+Art. 14 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 17 al. 4
+Art. 19 al. 2
+Art. 19 al. 3
+Art. 19a al. 1
+Art. 19a al. 3
+Art. 21 al. 1
+Art. 46c al. 1
+Art. 48 al. 1
+Art. 50g al. 4
+Art. 52 al. 1
+Art. 59 al. 1
+Art. 60 al. 1
+Art. 60 al. 2, a
+Art. 60 al. 2, b
+Art. 61 al. 1
+Art. 65 al. 2
+Art. 65 al. 3
+Art. 66 al. 1
 
 introduit
 introduit
@@ -3251,6 +3324,30 @@ introduit
 abrogé
 modifié
 introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 13-89
@@ -3273,10 +3370,304 @@ modifié
 20-053
 20-053
 20-115
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+
+860.1
+Décision
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+
+50
+Entrée en vigueur
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 66 al. 2
+Art. 66a al. 1
+Art. 66c al. 1
+Art. 66d al. 1
+Art. 66e al. 1
+Art. 66e al. 2
+Art. 66e al. 3
+Art. 66f al. 1
+Art. 66g al. 1
+Art. 66g al. 2
+Art. 67 al. 1
+Art. 68 al. 1
+Art. 69 al. 1
+Art. 71 al. 1
+Art. 72 al. 1
+Art. 73 al. 1
+Art. 74a al. 2
+Art. 74b al. 1
+Art. 74c al. 1
+Art. 75a al. 1
+Art. 76 al. 1
+Art. 76 al. 3
+Art. 77b al. 1
+Art. 77e al. 1
+Art. 77f al. 1
+Art. 77f al. 2
+Art. 77f al. 3
+Art. 77h al. 1
+Art. 77i al. 1
+Art. 77k al. 1
+Art. 77l al. 1
+Art. 77l al. 2
+Art. 80 al. 1, d
+Art. 80b al. 1
+Art. 80c al. 1
+Art. 80c al. 2
+Art. 80d al. 1
+Art. 80e al. 3
+Art. 80f al. 4
+Art. 80g al. 1
+Art. 80g al. 4
+Art. 80g al. 5
+Art. 80g al. 6
+Art. 81 al. 1
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+
+51
+Décision
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+
+860.1
+Entrée en vigueur
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 82 al. 2
+Art. 82 al. 4
+Art. 82 al. 5
+Art. 84 al. 2
+
+modifié
+modifié
+modifié
+modifié
+
+21-001
+21-001
+21-001
+21-001
 
 860.1
 
-50
+52
 
 Tableau des modifications par disposition
 Elément
@@ -3292,19 +3683,31 @@ Art. 8a al. 2, d
 Art. 8a al. 2, e
 Art. 8b
 Art. 8c
+Art. 13 al. 1, c
+Art. 13 al. 1, d
+Art. 14
+Art. 14 al. 1
 Art. 14 al. 1, f
+Art. 15 al. 2
+Art. 15 al. 3
 Art. 15 al. 3
 Art. 16 al. 2
 Art. 16 al. 3
 Art. 16 al. 4
 Art. 17
+Art. 17 al. 4
 Art. 18 al. 2
 Art. 18 al. 3
 Art. 19 al. 2
+Art. 19 al. 2
+Art. 19 al. 3
 Art. 19a
+Art. 19a al. 1
+Art. 19a al. 3
 Art. 19b
 Art. 19b al. 3
 Art. 20
+Art. 21 al. 1
 Art. 30 al. 2
 Art. 32 al. 3
 Art. 33
@@ -3312,18 +3715,6 @@ Art. 34
 Art. 34 al. 4
 Art. 40
 Art. 41
-Art. 42 al. 1
-Art. 43
-Art. 44
-Art. 44a
-Art. 44b
-Art. 45
-Art. 46
-Art. 46 al. 3
-Art. 46 al. 4
-Art. 46a
-Art. 46a al. 1, a
-Art. 46a al. 2
 
 11.06.2001
 24.01.2011
@@ -3334,19 +3725,31 @@ Art. 46a al. 2
 01.02.2012
 24.01.2011
 24.01.2011
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+24.01.2011
+16.12.2020
+24.01.2011
+16.12.2020
 24.01.2011
 24.01.2011
 24.01.2011
 24.01.2011
-24.01.2011
-24.01.2011
+16.12.2020
 01.02.2011
 01.02.2011
 01.02.2012
+16.12.2020
+16.12.2020
 01.02.2011
+16.12.2020
+16.12.2020
 24.01.2011
 19.11.2015
 24.01.2011
+16.12.2020
 24.01.2011
 08.09.2005
 02.09.2014
@@ -3354,18 +3757,6 @@ Art. 46a al. 2
 16.06.2011
 24.01.2011
 08.09.2005
-24.01.2011
-24.01.2011
-24.01.2011
-01.02.2011
-24.01.2011
-24.01.2011
-20.01.2009
-28.03.2006
-24.01.2011
-20.01.2009
-24.01.2011
-24.01.2011
 
 Entrée en vigueur
 01.01.2002
@@ -3377,19 +3768,31 @@ Entrée en vigueur
 01.01.2013
 01.01.2012
 01.01.2012
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
+01.03.2021
 01.01.2012
 01.01.2012
 01.01.2013
+01.03.2021
+01.03.2021
 01.01.2012
+01.03.2021
+01.03.2021
 01.01.2012
 01.01.2017
 01.01.2012
+01.03.2021
 01.01.2012
 01.01.2007
 01.01.2016
@@ -3397,18 +3800,6 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2007
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2010
-01.01.2010
-01.01.2012
-01.01.2010
-01.01.2012
-01.01.2012
 
 Modification
 
@@ -3423,20 +3814,9 @@ modifié
 abrogé
 introduit
 introduit
-abrogé
 modifié
 modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
+titre modifié
 modifié
 abrogé
 modifié
@@ -3444,15 +3824,26 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
 introduit
+modifié
+modifié
+introduit
+modifié
+modifié
 modifié
 modifié
 modifié
 abrogé
-introduit
+modifié
+modifié
 modifié
 modifié
 
@@ -3465,19 +3856,31 @@ modifié
 12-47
 11-104
 11-104
+21-001
+21-001
+21-001
+21-001
+11-104
+21-001
+11-104
+21-001
 11-104
 11-104
 11-104
 11-104
-11-104
-11-104
+21-001
 11-105
 11-105
 12-47
+21-001
+21-001
 11-105
+21-001
+21-001
 11-104
 16-068
 11-104
+21-001
 11-104
 06-39
 15-16
@@ -3485,6 +3888,200 @@ modifié
 11-116
 11-104
 06-39
+
+53
+
+860.1
+
+Elément
+
+Décision
+
+Art. 42 al. 1
+Art. 43
+Art. 44
+Art. 44a
+Art. 44b
+Art. 45
+Art. 46
+Art. 46 al. 3
+Art. 46 al. 4
+Art. 46a
+Art. 46a al. 1, a
+Art. 46a al. 2
+Art. 46a al. 2
+Art. 46a al. 2a
+Art. 46a al. 3
+Art. 46a al. 4
+Art. 46b
+Art. 46b
+Art. 46c
+Art. 46c al. 1
+Art. 46c al. 1
+Art. 48 al. 1
+Art. 50 al. 2
+Art. 50 al. 3
+Art. 50 al. 4
+Art. 50 al. 5
+Art. 50a
+Art. 50b
+Art. 50c
+Art. 50d
+Art. 50e
+Art. 50f
+Art. 50g
+Art. 50g al. 4
+Art. 52
+Art. 52 al. 1
+Art. 52 al. 1
+Art. 52 al. 2
+Art. 52 al. 3
+Titre 3.8
+Art. 55
+Art. 56
+Art. 57
+Art. 57
+
+24.01.2011
+24.01.2011
+24.01.2011
+01.02.2011
+24.01.2011
+24.01.2011
+20.01.2009
+28.03.2006
+24.01.2011
+20.01.2009
+24.01.2011
+24.01.2011
+03.12.2019
+03.12.2019
+24.01.2011
+24.01.2011
+24.01.2011
+03.12.2019
+24.01.2011
+03.12.2019
+16.12.2020
+16.12.2020
+01.02.2012
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
+16.12.2020
+24.01.2011
+24.01.2011
+16.12.2020
+01.02.2012
+24.01.2011
+20.01.2009
+20.01.2009
+20.01.2009
+26.06.2003
+20.01.2009
+
+Entrée en vigueur
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2010
+01.01.2010
+01.01.2012
+01.01.2010
+01.01.2012
+01.01.2012
+01.07.2020
+01.07.2020
+01.01.2012
+01.01.2012
+01.01.2012
+01.07.2020
+01.01.2012
+01.07.2020
+01.03.2021
+01.03.2021
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.03.2021
+01.01.2012
+01.01.2012
+01.03.2021
+01.01.2013
+01.01.2012
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2004
+01.01.2010
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+titre modifié
+abrogé
+
 11-104
 11-104
 11-104
@@ -3497,48 +4094,57 @@ modifié
 09-78
 11-104
 11-104
-
-51
+20-053
+20-053
+11-104
+11-104
+11-104
+20-053
+11-104
+20-053
+21-001
+21-001
+12-47
+11-105
+11-105
+11-105
+11-105
+11-105
+11-105
+11-105
+11-105
+11-105
+11-105
+21-001
+11-104
+11-104
+21-001
+12-47
+11-104
+09-78
+09-78
+09-78
+03-111
+09-78
 
 860.1
+
+54
 
 Elément
 
 Décision
 
-Art. 46a al. 2
-Art. 46a al. 2a
-Art. 46a al. 3
-Art. 46a al. 4
-Art. 46b
-Art. 46b
-Art. 46c
-Art. 46c al. 1
-Art. 50 al. 2
-Art. 50 al. 3
-Art. 50 al. 4
-Art. 50 al. 5
-Art. 50a
-Art. 50b
-Art. 50c
-Art. 50d
-Art. 50e
-Art. 50f
-Art. 50g
-Art. 52
-Art. 52 al. 1
-Art. 52 al. 2
-Art. 52 al. 3
-Titre 3.8
-Art. 55
-Art. 56
-Art. 57
-Art. 57
 Art. 58 al. 1
 Art. 58 al. 2
 Art. 58 al. 3
+Art. 59 al. 1
 Art. 60
+Art. 60 al. 1
+Art. 60 al. 2, a
+Art. 60 al. 2, b
 Art. 60a
+Art. 61 al. 1
 Art. 63 al. 1
 Art. 63 al. 2
 Art. 63 al. 3
@@ -3548,42 +4154,42 @@ Art. 64 al. 1
 Art. 64 al. 2
 Titre 4.2
 Art. 65
+Art. 65 al. 2
+Art. 65 al. 3
 Art. 66
+Art. 66 al. 1
 Art. 66 al. 2
+Art. 66 al. 2
+Art. 66a
+Art. 66a al. 1
+Art. 66b
+Art. 66c
+Art. 66c al. 1
+Art. 66d
+Art. 66d al. 1
+Art. 66e
+Art. 66e al. 1
+Art. 66e al. 2
+Art. 66e al. 3
+Art. 66f
+Art. 66f al. 1
+Art. 66g
+Art. 66g al. 1
+Art. 66g al. 2
+Art. 67
+Art. 67 al. 1
+Art. 67 al. 3
 
-03.12.2019
-03.12.2019
-24.01.2011
-24.01.2011
-24.01.2011
-03.12.2019
-24.01.2011
-03.12.2019
-01.02.2012
 01.02.2011
 01.02.2011
 01.02.2011
+16.12.2020
 01.02.2011
+16.12.2020
+16.12.2020
+16.12.2020
 01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-24.01.2011
-24.01.2011
-01.02.2012
-24.01.2011
-20.01.2009
-20.01.2009
-20.01.2009
-26.06.2003
-20.01.2009
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
+16.12.2020
 09.09.2015
 09.09.2015
 13.06.2013
@@ -3593,43 +4199,43 @@ Art. 66 al. 2
 01.02.2011
 24.01.2011
 24.01.2011
+16.12.2020
+16.12.2020
+24.01.2011
+16.12.2020
+24.01.2011
+16.12.2020
+24.01.2011
+16.12.2020
 24.01.2011
 24.01.2011
+16.12.2020
+24.01.2011
+16.12.2020
+24.01.2011
+16.12.2020
+16.12.2020
+16.12.2020
+24.01.2011
+16.12.2020
+24.01.2011
+16.12.2020
+16.12.2020
+01.02.2011
+16.12.2020
+01.02.2011
 
 Entrée en vigueur
-01.07.2020
-01.07.2020
 01.01.2012
 01.01.2012
 01.01.2012
-01.07.2020
+01.03.2021
 01.01.2012
-01.07.2020
-01.01.2013
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2004
-01.01.2010
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
+01.03.2021
 01.01.2017
 01.01.2017
 01.01.2014
@@ -3639,46 +4245,46 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2012
+01.03.2021
+01.03.2021
 01.01.2012
+01.03.2021
 01.08.2013
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
 
 Modification
 
 Référence ROB
 
 modifié
-introduit
-abrogé
-abrogé
-introduit
-abrogé
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-titre modifié
-abrogé
-modifié
 modifié
 abrogé
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -3690,40 +4296,40 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
 
-20-053
-20-053
-11-104
-11-104
-11-104
-20-053
-11-104
-20-053
-12-47
 11-105
 11-105
 11-105
+21-001
 11-105
+21-001
+21-001
+21-001
 11-105
-11-105
-11-105
-11-105
-11-105
-11-105
-11-104
-11-104
-12-47
-11-104
-09-78
-09-78
-09-78
-03-111
-09-78
-11-105
-11-105
-11-105
-11-105
-11-105
+21-001
 16-079
 16-079
 13-89
@@ -3733,34 +4339,53 @@ modifié
 11-105
 11-104
 11-104
+21-001
+21-001
+11-104
+21-001
+11-104
+21-001
+11-104
+21-001
 11-104
 11-104
+21-001
+11-104
+21-001
+11-104
+21-001
+21-001
+21-001
+11-104
+21-001
+11-104
+21-001
+21-001
+11-105
+21-001
+11-105
+
+55
 
 860.1
-
-52
 
 Elément
 
 Décision
 
-Art. 66a
-Art. 66b
-Art. 66c
-Art. 66d
-Art. 66e
-Art. 66f
-Art. 66g
-Art. 67
-Art. 67 al. 3
 Art. 68
+Art. 68 al. 1
 Art. 68 al. 3
+Art. 69 al. 1
 Art. 69 al. 1
 Art. 70 al. 2
 Art. 71
+Art. 71 al. 1
 Art. 71 al. 1, e
 Art. 71a
 Art. 72
+Art. 72 al. 1
+Art. 73 al. 1
 Titre 4.4
 Art. 74
 Art. 74 al. 1
@@ -3769,43 +4394,43 @@ Art. 74 al. 3
 Art. 74 al. 4
 Art. 74 al. 4
 Art. 74a
+Art. 74a al. 2
 Art. 74b
+Art. 74b al. 1
 Art. 74c
+Art. 74c al. 1
 Art. 75 al. 1
 Art. 75a
+Art. 75a al. 1
+Art. 76 al. 1
+Art. 76 al. 3
 Titre 4.4a
 Art. 77a
 Titre 4a
 Titre 4a.1
 Art. 77b
+Art. 77b al. 1
 Titre 4a.2
 Art. 77c
 Art. 77d
 Art. 77e
+Art. 77e al. 1
 Art. 77f
-Art. 77g
-Art. 77h
-Art. 77i
-Art. 77k
-Titre 4a.3
+Art. 77f al. 1
 
-24.01.2011
-24.01.2011
-24.01.2011
-24.01.2011
-24.01.2011
-24.01.2011
-24.01.2011
+01.02.2011
+16.12.2020
 01.02.2011
 01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
+16.12.2020
 10.06.2020
 01.02.2011
+16.12.2020
 07.06.2012
 01.02.2011
 01.02.2011
+16.12.2020
+16.12.2020
 01.02.2011
 01.02.2011
 01.02.2011
@@ -3814,44 +4439,44 @@ Titre 4a.3
 05.06.2005
 01.02.2011
 01.02.2011
+16.12.2020
+01.02.2011
+16.12.2020
+01.02.2011
+16.12.2020
 01.02.2011
 01.02.2011
-01.02.2011
-01.02.2011
+16.12.2020
+16.12.2020
+16.12.2020
 24.01.2011
 24.01.2011
 13.06.2013
 13.06.2013
 13.06.2013
+16.12.2020
 13.06.2013
 13.06.2013
 13.06.2013
 13.06.2013
+16.12.2020
 13.06.2013
-13.06.2013
-13.06.2013
-13.06.2013
-13.06.2013
-13.06.2013
+16.12.2020
 
 Entrée en vigueur
 01.01.2012
+01.03.2021
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
+01.03.2021
 01.01.2021
 01.01.2012
+01.03.2021
 01.04.2013
 01.01.2012
 01.01.2012
+01.03.2021
+01.03.2021
 01.01.2012
 01.01.2012
 01.01.2012
@@ -3860,46 +4485,46 @@ Entrée en vigueur
 01.01.2006
 01.01.2012
 01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
 01.01.2012
 01.01.2012
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
+01.01.2014
+01.01.2014
+01.01.2014
+01.03.2021
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
+01.03.2021
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
+01.03.2021
 
 Modification
 
 Référence ROB
 
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 modifié
-abrogé
 modifié
 introduit
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
+modifié
+modifié
 modifié
 modifié
 titre modifié
@@ -3909,6 +4534,19 @@ abrogé
 modifié
 abrogé
 introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 introduit
 introduit
 modifié
@@ -3916,36 +4554,23 @@ introduit
 introduit
 introduit
 introduit
+modifié
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
+modifié
 
-11-104
-11-104
-11-104
-11-104
-11-104
-11-104
-11-104
+11-105
+21-001
 11-105
 11-105
-11-105
-11-105
-11-105
+21-001
 20-115
 11-105
+21-001
 13-1
 11-105
 11-105
+21-001
+21-001
 11-105
 11-105
 11-105
@@ -3954,27 +4579,269 @@ introduit
 05-106
 11-105
 11-105
+21-001
+11-105
+21-001
+11-105
+21-001
 11-105
 11-105
-11-105
-11-105
+21-001
+21-001
+21-001
 11-104
 11-104
 13-89
 13-89
 13-89
+21-001
 13-89
 13-89
 13-89
 13-89
+21-001
 13-89
-13-89
-13-89
-13-89
-13-89
-13-89
+21-001
 
-53
+860.1
+
+56
+
+Elément
+
+Décision
+
+Art. 77f al. 2
+Art. 77f al. 3
+Art. 77g
+Art. 77h
+Art. 77h al. 1
+Art. 77i
+Art. 77i al. 1
+Art. 77k
+Art. 77k al. 1
+Titre 4a.3
+Art. 77l
+Art. 77l al. 1
+Art. 77l al. 2
+Art. 77m
+Art. 77n
+Art. 79 al. 1, a
+Art. 79 al. 1, d
+Art. 80
+Art. 80 al. 1, d
+Art. 80 al. 1, d1
+Art. 80a
+Art. 80b
+Art. 80b al. 1
+Art. 80c
+Art. 80c al. 1
+Art. 80c al. 2
+Art. 80d
+Art. 80d al. 1
+Art. 80e
+Art. 80e al. 3
+Art. 80f
+Art. 80f al. 4
+Art. 80g
+Art. 80g al. 1
+Art. 80g al. 4
+Art. 80g al. 5
+Art. 80g al. 6
+Art. 80g al. 7
+Art. 81 al. 1
+Art. 82 al. 2
+Art. 82 al. 2
+Art. 82 al. 3
+Art. 82 al. 4
+Art. 82 al. 5
+
+16.12.2020
+16.12.2020
+13.06.2013
+13.06.2013
+16.12.2020
+13.06.2013
+16.12.2020
+13.06.2013
+16.12.2020
+13.06.2013
+13.06.2013
+16.12.2020
+16.12.2020
+13.06.2013
+13.06.2013
+01.02.2011
+01.02.2011
+01.02.2011
+16.12.2020
+03.12.2019
+01.02.2011
+01.02.2011
+16.12.2020
+01.02.2011
+16.12.2020
+16.12.2020
+01.02.2011
+16.12.2020
+01.02.2011
+16.12.2020
+01.02.2011
+16.12.2020
+24.01.2011
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+02.09.2014
+16.12.2020
+01.02.2011
+16.12.2020
+01.02.2011
+16.12.2020
+16.12.2020
+
+Entrée en vigueur
+01.03.2021
+01.03.2021
+01.01.2014
+01.01.2014
+01.03.2021
+01.01.2014
+01.03.2021
+01.01.2014
+01.03.2021
+01.01.2014
+01.01.2014
+01.03.2021
+01.03.2021
+01.01.2014
+01.01.2014
+01.01.2012
+01.01.2012
+01.01.2012
+01.03.2021
+01.07.2020
+01.01.2012
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2016
+01.03.2021
+01.01.2012
+01.03.2021
+01.01.2012
+01.03.2021
+01.03.2021
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-001
+21-001
+13-89
+13-89
+21-001
+13-89
+21-001
+13-89
+21-001
+13-89
+13-89
+21-001
+21-001
+13-89
+13-89
+11-105
+11-105
+11-105
+21-001
+20-053
+11-105
+11-105
+21-001
+11-105
+21-001
+21-001
+11-105
+21-001
+11-105
+21-001
+11-105
+21-001
+11-104
+21-001
+21-001
+21-001
+21-001
+15-16
+21-001
+11-105
+21-001
+11-105
+21-001
+21-001
+
+57
 
 860.1
 
@@ -3982,66 +4849,18 @@ Elément
 
 Décision
 
-Art. 77l
-Art. 77m
-Art. 77n
-Art. 79 al. 1, a
-Art. 79 al. 1, d
-Art. 80
-Art. 80 al. 1, d1
-Art. 80a
-Art. 80b
-Art. 80c
-Art. 80d
-Art. 80e
-Art. 80f
-Art. 80g
-Art. 80g al. 7
-Art. 82 al. 2
-Art. 82 al. 3
+Art. 84 al. 2
 Art. 85 al. 1
 Titre T1
 Art. T1-1
 
-13.06.2013
-13.06.2013
-13.06.2013
-01.02.2011
-01.02.2011
-01.02.2011
-03.12.2019
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-01.02.2011
-24.01.2011
-02.09.2014
-01.02.2011
-01.02.2011
+16.12.2020
 14.12.2004
 01.02.2011
 01.02.2011
 
 Entrée en vigueur
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2012
-01.01.2012
-01.01.2012
-01.07.2020
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2016
-01.01.2012
-01.01.2012
+01.03.2021
 01.01.2007
 01.01.2012
 01.01.2012
@@ -4050,44 +4869,12 @@ Modification
 
 Référence ROB
 
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-modifié
 modifié
 modifié
 introduit
 introduit
 
-13-89
-13-89
-13-89
-11-105
-11-105
-11-105
-20-053
-11-105
-11-105
-11-105
-11-105
-11-105
-11-105
-11-104
-15-16
-11-105
-11-105
+21-001
 06-129
 11-105
 11-105
