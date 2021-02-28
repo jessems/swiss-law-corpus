@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210208/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210208-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210301-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (Etat le 8 février 2021)
+du 16 janvier 2019 (Etat le 1<sup>er</sup> mars 2021)
 
 Le Conseil fédéral suisse,
 
@@ -562,21 +562,21 @@ Annexe 2
 
 |  | Fr. |
 |---|---|
-| I. Loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)**[^13]** |  |
+| I. Loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^13] |  |
 | 1001. Ne pas collaborer à l’obtention de documents de voyage (art. 120, al. 1, let. e, LEI) | 100 |
-| II. Loi du 26 juin 1998 sur l’asile (LAsi)**[^14]** |  |
+| II. Loi du 26 juin 1998 sur l’asile (LAsi)[^14] |  |
 | 2001. Violer l’obligation d’informer en refusant de donner un renseignement (art. 116, let. a, LAsi) | 200 |
-| III. Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)**[^15]** |  |
+| III. Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)[^15] |  |
 | 3001. Violer l’obligation d’indiquer les prix ou le prix unitaire (art. 24, al. 1, let. a, et al. 2, LCD) | 200 |
-| IV. Loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)**[^16]** | [tab] |
+| IV. Loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)[^16] | [tab] |
 | 4001. Violer l’interdiction de cueillir, déterrer, arracher, emmener, mettre en vente, vendre, acheter ou détruire au maximum 5 plantes sauvages des espèces désignées à l’annexe 2 OPN[^17] (art. 24*a*, al. 1, let. b, LPN, art. 20, al. 1 et 5, OPN) | 100 |
-| V. Loi fédérale du 20 juin 1997 sur les armes (LArm)**[^18]** |  |
+| V. Loi fédérale du 20 juin 1997 sur les armes (LArm)[^18] |  |
 | 5001. Omettre de conserver sur soi le permis de port d’armes (art. 34, al. 1, let. h, LArm) | 20 |
 | 5002. Transporter une arme à feu sans avoir séparé l’arme des munitions (art. 34, al. 1, let. n, LArm) | 300 |
-| VI. Loi fédérale du 19 mars 2010 sur la vignette autoroutière (LVA)**[^19]** |  |
+| VI. Loi fédérale du 19 mars 2010 sur la vignette autoroutière (LVA)[^19] |  |
 | 6001. Emprunter une route nationale soumise à redevance sans avoir acheté la vignette nécessaire pour la période de taxation (art. 14, al. 1, en rel. avec les art. 7 et 8 LVA) | 200 |
 | 6002. Emprunter une route nationale soumise à redevance sans avoir collé la vignette nécessaire pour la période de taxation directement sur le véhicule ou à l’emplacement prescrit ou en ayant collé une vignette endommagée (art. 14, al. 1, en rel. avec les art. 7 et 8 LVA) | 200 |
-| VII. Loi fédérale du 3 octobre 1975 sur la navigation intérieure (LNI)**[^20]** |  |
+| VII. Loi fédérale du 3 octobre 1975 sur la navigation intérieure (LNI)[^20] |  |
 | **1.****Dispositions administratives** | [tab] |
 | 7100. Ne pas être muni des documents exigés (art. 45 et 46 LNI, art. 8 ONI[^21], art. 1.06 RNC[^22]) |  |
 | 1. Ne pas être muni du permis de conduire exigé (art. 45 LNI, art. 8 ONI, art. 1.06 RNC) | 20 |
@@ -654,17 +654,17 @@ Annexe 2
 | 7504. Plonger dans les voies navigables marquées (art. 40, al. 1, LNI, art. 11.04, al. 2, RNC) | 100 |
 | 7505. Ne pas observer le signal d’interdiction A14 figurant à l’annexe 4 ONI (art. 40, al. 1, LNI en rel. avec l’art. 36, al. 1, ONI) | 50 |
 | 7506. Utiliser sans droit un scooter de plongée (art. 40, al. 1, LNI, art. 54*a*, al. 1 et 2, ONI) | 100 |
-| VIII. Loi fédérale du 3 octobre 1951 sur les stupéfiants (LStup)**[^25]** |  |
+| VIII. Loi fédérale du 3 octobre 1951 sur les stupéfiants (LStup)[^25] |  |
 | 8001. Consommer illicitement et intentionnellement des stupéfiants ayant des effets de type cannabique (art. 19*a*, ch. 1, LStup) | 100 |
-| IX. Loi du 7 octobre 1983 sur la protection de l’environnement (LPE)**[^26]** |  |
+| IX. Loi du 7 octobre 1983 sur la protection de l’environnement (LPE)[^26] |  |
 | 9001. Utiliser un point de collecte des déchets public en dehors des horaires prescrits (art. 61, al. 1, let. a, art. 12, al. 1, let. c, LPE) | 50 |
 | 9002. Ne pas être muni du document de suivi lors du transport de déchets (art. 61, al. 1, let. k, LPE, art. 31, al. 4<sup>bis</sup> et 6, OMoD[^27]) | 100 |
-| X. Loi fédérale du 3 octobre 2008 sur la protection contre le tabagisme passif**[^28]** |  |
+| X. Loi fédérale du 3 octobre 2008 sur la protection contre le tabagisme passif[^28] |  |
 | 10001. Fumer dans des espaces fermés accessibles au public (art. 2, al. 1, et art. 5, al. 1, let. a, de la loi sur la protection contre le tabagisme passif) | 80 |
 | **XI.****Loi du 4 octobre 1991 sur les forêts (LFo)**[^29] | [tab] |
 | 11001. Ne pas observer les limitations d’accès dans certaines zones forestières (art. 14, al. 2, let. a, et 43, al. 1, let. c, LFo) | 100 |
 | 11002. Circuler sans droit en forêt et sur des routes forestières avec des véhicules à moteur (art. 15 et 43, al. 1, let. d, LFo) | 100 |
-| XII. Loi du 20 juin 1986 sur la chasse (LChP)**[^30]** | [tab] |
+| XII. Loi du 20 juin 1986 sur la chasse (LChP)[^30] | [tab] |
 | 12001. Pénétrer sans motif suffisant sur le territoire de chasse muni d’une arme de tir (art. 18, al. 1, let. b, et al. 3, LChP) | 200 |
 | 12002. Laisser chasser des chiens (art. 18, al. 1, let. d, et al. 3, LChP) | 150 |
 | 12003. Pénétrer ou circuler dans les zones de tranquillité pour la faune sauvage en dehors des chemins et itinéraires qu’il est autorisé d’y emprunter (art. 18, al. 1, let. e, et al. 3, LChP, art. 4<sup>ter</sup> OChP[^31]) | 150 |
@@ -685,12 +685,12 @@ Annexe 2
 | 14002. Offrir des marchandises ou des services en violation des interdictions ou restrictions prévues (art. 14, al. 1, let. e, et al. 2 de la loi fédérale sur le commerce itinérant) | 200 |
 | 14003. Ne pas porter sur soi l’autorisation de pratiquer le commerce itinérant dans l’exercice de cette activité (art. 14, al. 1, let. f, et al. 2 de la loi fédérale sur le commerce itinérant) | 20 |
 | **XV.****...** |  |
-| XVI. Ordonnance COVID-19 du 19 juin 2020 situation particulière**[^37]** | [tab] |
-| 16001. Organisation d’une manifestation privée interdite (art. 13, let. d, en relation avec l’art. 6, al. 1 et 2, de l’ordonnance COVID-19 situation particulière) | [tab]200 |
+| XVI. Ordonnance COVID-19 du 19 juin 2020 situation particulière[^37] | [tab] |
+| 16001. Organisation d’une manifestation privée interdite (art. 13, let. d, en relation avec l’art. 6, al. 2, de l’ordonnance COVID-19 situation particulière) | [tab]200 |
 | 16002. Participation à une manifestation interdite (art. 13, let. d, en relation avec l’art. 6, al. 1 et 2, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
 | 16003. Infractions à l’obligation de porter un masque facial dans les véhicules des transports publics, dans les espaces clos et extérieurs accessibles au public des installations et des établissements, y compris les marchés, ainsi que dans les zones d’attente des gares, des arrêts de bus et de tram et des remontées mécaniques, dans les gares, les aéroports ou d’autres zones d’accès aux transports publics (art. 13, let. f, en relation avec les art. 3*a*, al. 1, et 3*b*, al. 1 et 2, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
-| 16004. Participation à un rassemblement dans l’espace public de plus de 5 personnes ou dépassant le nombre maximal de personnes fixé par le canton (art. 13, let. g, en relation avec les art. 3*c*, al. 1, et 8, al. 1, de l’ordonnance COVID-19 situation particulière) | [tab]50 |
-| 16005. Infractions à l’obligation de consommer assis dans un établissement de restauration ou un bar réservé aux clients d’un hôtel (art. 13, let. h, en relation avec l’art. 5*a*, al. 2, let. d, ch. 2, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
+| 16004. Participation à un rassemblement dans l’espace public de plus de 15 personnes ou dépassant le nombre maximal de personnes fixé par le canton (art. 13, let. g, en relation avec les art. 3*c*, al. 1, et 8, al. 1, de l’ordonnance COVID-19 situation particulière) | [tab]50 |
+| 16005. ... | [tab] |
 | 16006. Infractions à l’obligation de porter un masque facial lors de la participation à une manifestation politique ou de la société civile ou à une récolte de signatures (art. 13, let. i, en relation avec l’art. 6*c*, al. 2, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
 | **XVII.****Loi du 28 septembre 2012 sur les épidémies (LEp)**[^38]**, en relation avec l’ordonnance COVID-19 du 27 janvier 2021 mesures dans <br>****le domaine du transport international de voyageurs**[^39] | [tab] |
 | 17001. Ne pas fournir la preuve d’un résultat négatif à une analyse de biologie moléculaire pour le SARS-CoV-2 lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp, en relation avec l’art. 7, al. 1, de l’ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs) | [tab]200 |
