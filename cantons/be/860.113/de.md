@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199185/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Angebote zur sozialen Integration (ASIV)
-vom 02.11.2011 (Stand 01.01.2021)
+vom 02.11.2011 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 71a Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1),
@@ -71,7 +71,7 @@ Art. 3
 Ermächtigung
 1. Begriff
 1
-Das Sozialamt (SOA) der Gesundheits- und Fürsorgedirektion (GEF) ermächtigt eine Gemeinde durch Verfügung, Aufwendungen für ein bestimmtes Leistungsangebot zur sozialen Integration dem Lastenausgleich zuzuführen.
+Das Amt für Integration und Soziales (AIS) der Gesundheits-, Sozial- und Integrationsdirektion (GSI) ermächtigt eine Gemeinde durch Verfügung, Aufwendungen für ein bestimmtes Leistungsangebot zur sozialen Integration dem Lastenausgleich zuzuführen. *
 2
 
 Die Ermächtigung wird in der Regel für eine Dauer von vier Jahren ausgestellt.
@@ -85,9 +85,9 @@ Art. 4
 1
 Die Ermächtigung wird von Amtes wegen oder auf Gesuch der Gemeinde
 angepasst oder aufgehoben, falls
-a
+a*
 
-das SOA feststellt, dass der Bedarf nicht mehr ausgewiesen ist oder sich
+das AIS feststellt, dass der Bedarf nicht mehr ausgewiesen ist oder sich
 verändert hat,
 b
 die zur Verfügung stehenden finanziellen Mittel des Kantons es erfordern,
@@ -109,18 +109,19 @@ Behörde, die für die Aufsicht über die Leistungserbringer zuständig ist.
 
 Die Behörde führt mindestens einmal jährlich, bei Bedarf auch unangemeldet,
 einen Aufsichtsbesuch durch.
-3
-
-Sie kann für die Ausübung der Aufsicht unabhängige, sachkundige Personen
-oder Fachstellen beiziehen.
 
 3
 
 860.113
 
+3
+
+Sie kann für die Ausübung der Aufsicht unabhängige, sachkundige Personen
+oder Fachstellen beiziehen.
 4
 
-Das SOA beaufsichtigt die vom Kanton bereitgestellten Angebote und überprüft regelmässig, ob die Gemeinden ihre Aufsicht wahrnehmen.
+Das AIS beaufsichtigt die vom Kanton bereitgestellten Angebote und überprüft
+regelmässig, ob die Gemeinden ihre Aufsicht wahrnehmen. *
 
 2 Familienergänzende Kinderbetreuung
 2.1 Allgemeines
@@ -161,20 +162,21 @@ Die Zugänglichkeit des Angebots richtet sich nach Artikel 60a SHG.
 Falls nicht genügend Plätze oder Betreuungsstunden zur Verfügung stehen,
 müssen die Leistungserbringer Kinder nach folgender Priorität aufnehmen:
 a
+b
 
 Vorrang haben Kinder von Eltern, die zur Existenzsicherung erwerbstätig
 sein müssen, und Kinder, die aufgrund der sozialen Situation im Elternhaus dringend eine familienergänzende Betreuung benötigen.
-b
 Falls darüber hinaus Plätze vorhanden sind, können Kinder aufgenommen werden, die wegen der Erwerbstätigkeit der Eltern oder für ihre
 soziale Integration eine familienergänzende Betreuung benötigen.
-3
-Kinder aus andern Kantonen sind nur aufzunehmen, wenn die Plätze nicht mit
-Kindern aus bernischen Gemeinden besetzt werden können.
 
 860.113
 
 4
 
+3
+
+Kinder aus andern Kantonen sind nur aufzunehmen, wenn die Plätze nicht mit
+Kindern aus bernischen Gemeinden besetzt werden können.
 4
 
 Die Gemeinden stellen sicher, dass bei Aufnahme von Kindern mit Wohnsitz
@@ -199,7 +201,7 @@ sie von Tagesfamilien erbracht wird.
 Art. 10
 Angebotsverteilung
 1
-Das SOA sorgt für eine angemessene regionale Angebotsverteilung.
+Das AIS sorgt für eine angemessene regionale Angebotsverteilung. *
 2
 
 Falls die zur Deckung des nachgewiesenen Bedarfs erforderlichen Aufwendungen die bewilligten finanziellen Mittel des Kantons übersteigen, werden die
@@ -223,18 +225,18 @@ Kindertagesstätten, die zusätzlich zu den über den Lastenausgleich finanziert
 Aufsicht der zuständigen Gemeinde.
 2
 
-Das SOA informiert das Kantonale Jugendamt jährlich über die Anzahl der
-nicht subventionierten Plätze.
-3
-
-Kindertagesstätten mit einer Betriebsbewilligung des Kantonalen Jugendamts
-unterstehen der Aufsicht dieses Amts, auch wenn sie zusätzlich über Plätze
-verfügen, die über den Lastenausgleich finanziert werden.
+Das AIS informiert das Kantonale Jugendamt jährlich über die Anzahl der
+nicht subventionierten Plätze. *
 
 5
 
 860.113
 
+3
+
+Kindertagesstätten mit einer Betriebsbewilligung des Kantonalen Jugendamts
+unterstehen der Aufsicht dieses Amts, auch wenn sie zusätzlich über Plätze
+verfügen, die über den Lastenausgleich finanziert werden.
 4
 
 Tagesfamilienorganisationen unterstehen der Aufsicht der zuständigen
@@ -275,22 +277,21 @@ Art. 15
 1
 Die Zahl und die Qualifikation der Mitarbeiterinnen und Mitarbeiter ist auf die
 Betreuungsbedürfnisse der Kinder abzustimmen.
-Art. 16
-3. Betreuungsschlüssel
-1
-Bei der Betreuung der Kinder muss mindestens das folgende Personal anwesend sein:
-a
-b
-
-bis 12 Plätze: zwei Betreuungspersonen, davon mindestens eine ausgebildete,
-13 bis 18 Plätze: drei Betreuungspersonen, davon mindestens zwei ausgebildete,
 
 860.113
 
 6
 
-c
+Art. 16
+3. Betreuungsschlüssel
+1
+Bei der Betreuung der Kinder muss mindestens das folgende Personal anwesend sein:
+a
 
+bis 12 Plätze: zwei Betreuungspersonen, davon mindestens eine ausgebildete,
+b
+13 bis 18 Plätze: drei Betreuungspersonen, davon mindestens zwei ausgebildete,
+c
 19 bis 24 Plätze: vier Betreuungspersonen, davon mindestens zwei ausgebildete,
 d
 25 bis 30 Plätze: fünf Betreuungspersonen, davon mindestens drei ausgebildete,
@@ -322,6 +323,11 @@ Art. 18
 5. Qualifikation des Personals
 1
 Als ausgebildete Betreuungspersonen gelten Personen mit einem eidgenössischen Fähigkeitszeugnis als Fachfrau oder Fachmann Betreuung (Fachrichtung Kinderbetreuung) oder einer anderen gleichwertigen Ausbildung.
+
+7
+
+860.113
+
 2
 
 Betreuungspersonen ohne pädagogische oder sozialpädagogische Ausbildung müssen über Erfahrung und Grundkompetenzen im Umgang mit Kindern
@@ -333,11 +339,6 @@ Art. 19
 6. Standort, Räumlichkeiten
 1
 Standort, Räumlichkeiten und Einrichtungen müssen den Bedürfnissen der jeweiligen Altersstufe der Kinder entsprechen.
-
-7
-
-860.113
-
 2
 
 Es ist ausreichend Platz für Gemeinschaftsaktivitäten, Rückzugsmöglichkeiten und Aktivitäten im Freien vorzusehen.
@@ -372,26 +373,25 @@ Sie sind dafür verantwortlich, dass die Qualität der Betreuung in den Tagesfam
 
 a
 b
-c
-d
-e
-f
-
 1)
 
 Insbesondere sind sie dafür besorgt, dass
 die Aufgaben der Vermittlungsstelle umschrieben sind,
 die Eignung der Tageseltern geprüft wird,
+SR 210
+
+860.113
+c
+d
+e
+f
+
+8
+
 die Vermittlerinnen und Vermittler über eine den Anforderungen entsprechende Grundausbildung verfügen,
 die Tageseltern der Meldepflicht gemäss Artikel 6 Absatz 1 der Pflegekinderverordnung nachkommen,
 die Tageseltern einen Einführungskurs besuchen,
 ein Angebot an Weiterbildung für Mitarbeiterinnen und Mitarbeiter der Vermittlungsstelle und für Tageseltern besteht und genutzt wird.
-
-SR 210
-
-860.113
-
-8
 
 2.3 Gebühren und Betreuungsgutscheine *
 Art. 20a *
@@ -619,8 +619,8 @@ Vom 31. Tag an ist ein Verzugszins in der Höhe von fünf Prozent geschuldet.
 Art. 34
 Anpassung der Tarifansätze
 1
-Die GEF kann die für die Berechnung der Gebühren massgebenden Tarifansätze nach Artikel 25 und 29 jeweils auf den 1. August im Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter
-anpassen.
+Die GSI kann die für die Berechnung der Gebühren massgebenden Tarifansätze nach Artikel 25 und 29 jeweils auf den 1. August im Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter
+anpassen. *
 
 2.3.2 Betreuungsgutscheine *
 Art. 34a * Definition
@@ -713,7 +713,7 @@ der höhere Betreuungskosten verursacht.
 
 4
 
-Die GEF bestimmt die Anforderungen an den Bedarf nach Absatz 1 sowie Absatz 3 durch Direktionsverordnung.
+Die GSI bestimmt die Anforderungen an den Bedarf nach Absatz 1 sowie Absatz 3 durch Direktionsverordnung. *
 Art. 34e * Erforderliches Beschäftigungspensum
 1
 Das erforderliche, gemeinsame Beschäftigungspensum bei einem Bedarf
@@ -735,7 +735,7 @@ b
 Bei einem Bedarf nach Artikel 34d Absatz 1 Buchstabe f besteht kein erforderliches Beschäftigungspensum.
 4
 
-Die GEF legt die Regeln zur Bestimmung des erforderlichen Beschäftigungspensums durch Direktionsverordnung fest.
+Die GSI legt die Regeln zur Bestimmung des erforderlichen Beschäftigungspensums durch Direktionsverordnung fest. *
 Art. 34f * Vergünstigtes Betreuungspensum
 1
 Das vergünstigte Betreuungspensum entspricht der Betreuungsdauer pro Monat, die durch einen Betreuungsgutschein vergünstigt wird.
@@ -812,8 +812,8 @@ Ein Bedarf nach Artikel 34d Absatz 3 wird einkommensunabhängig durch eine
 Pauschale abgegolten.
 4
 
-Die GEF bestimmt die Berechnung der Betreuungseinheit in einer Kindertagesstätte und in einer Tagesfamilie sowie die Höhe der Pauschale nach Absatz
-3 durch Direktionsverordnung.
+Die GSI bestimmt die Berechnung der Betreuungseinheit in einer Kindertagesstätte und in einer Tagesfamilie sowie die Höhe der Pauschale nach Absatz
+3 durch Direktionsverordnung. *
 
 860.113
 
@@ -891,7 +891,7 @@ vollständigen Gesuchs und ab Beginn des Betreuungsverhältnisses ausgestellt. D
 Ausnahmefällen früher ausstellen.
 5
 
-Die GEF kann die Einzelheiten durch Direktionsverordnung regeln.
+Die GSI kann die Einzelheiten durch Direktionsverordnung regeln. *
 
 Art. 34p * Mitwirkungspflicht
 1
@@ -920,12 +920,11 @@ die Kosten für das vereinbarte Betreuungspensum.
 3
 Die Wohnsitzgemeinde kann die Angaben der Eltern nach Artikel 8c Absatz 3
 SHG bei den Steuerbehörden und auf der Gemeinderegistersysteme-Plattform
-(GERES) mit dem Zugriff auf die erforderlichen Daten gemäss dem Gesetz
-vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG) 1)
-überprüfen.
+(GERES-Plattform) mit dem Zugriff auf die erforderlichen Daten gemäss Verordnung vom 20. Januar 2021 über die Gemeinderegistersysteme-Plattform
+(GERES V)1) überprüfen. *
 1)
 
-BSG 152.05
+BSG 152.051
 
 860.113
 
@@ -1061,7 +1060,7 @@ Absatz 1 die Voraussetzungen nach Artikel 20 zu erfüllen.
 3
 
 Die Zulassung wird auf Gesuch hin und nach Einreichen der erforderlichen
-Belege durch das SOA erteilt.
+Belege durch das AIS erteilt. *
 4
 
 Für das Zulassungsverfahren werden keine Gebühren erhoben.
@@ -1069,7 +1068,7 @@ Für das Zulassungsverfahren werden keine Gebühren erhoben.
 5
 
 Sind die Voraussetzungen für die Zulassung nach Absatz 1 nicht mehr erfüllt,
-hebt das SOA die Zulassung auf.
+hebt das AIS die Zulassung auf. *
 
 2.4 Lastenausgleichsberechtigte Aufwendungen
 Art. 35
@@ -1127,7 +1126,7 @@ die übrigen Betriebserträge (ohne freiwillige zweckbestimmte Zuwendungen Dritt
 Bundes und Erträge für Verpflegung).
 2
 Falls eine Gemeinde für die von ihr finanzierten Angebote weniger hohe Gebühren in Rechnung stellt als diese Verordnung vorsieht, hat sie die Differenz
-zum Ertrag gemäss Gebührentarif selbst zu tragen. Für die Ermittlung der lastenausgleichsberechtigten Aufwendungen sind die Erträge nach dem Gebührentarif zu berechnen und gegenüber dem SOA auszuweisen.
+zum Ertrag gemäss Gebührentarif selbst zu tragen. Für die Ermittlung der lastenausgleichsberechtigten Aufwendungen sind die Erträge nach dem Gebührentarif zu berechnen und gegenüber dem AIS auszuweisen. *
 
 860.113
 
@@ -1171,9 +1170,9 @@ Gebührenertrag aller Leistungsangebote im ganzen Kanton pro Betreuungstag
 oder pro Betreuungsstunde in die Berechnung einbezogen.
 3
 
-Das SOA ermittelt jährlich die durchschnittlichen Gebührenerträge und gibt
-sie den Gemeinden jeweils für die Lastenausgleichsabrechnung des Folgejahrs
-bekannt.
+Das AIS ermittelt jährlich die durchschnittlichen Gebührenerträge und gibt sie
+den Gemeinden jeweils für die Lastenausgleichsabrechnung des Folgejahrs
+bekannt. *
 Art. 42
 Gewinn und Verlust
 1
@@ -1190,9 +1189,8 @@ Ein Gewinn ist für Zwecke der familienergänzenden Kinderbetreuung zu verwenden
 Art. 43
 Anpassung der Abgeltungsansätze
 1
-Die GEF kann die Ansätze gemäss den Artikeln 37 Absatz 2 und 39 jeweils
-auf Jahresbeginn im Umfang der vom Regierungsrat für das Kantonspersonal
-beschlossenen Anhebung der Gehälter anpassen.
+Die GSI kann die Ansätze gemäss den Artikeln 37 Absatz 2 und 39 jeweils auf
+Jahresbeginn im Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter anpassen. *
 Art. 43a * Selbstbehalt im Betreuungsgutscheinsystem
 1
 Zum Lastenausgleich zugelassen sind die Aufwendungen der Gemeinden für
@@ -1210,8 +1208,8 @@ Für die Berechnung des Selbstbehalts werden die im Kanton durchschnittlichen Au
 berücksichtigt.
 4
 
-Das SOA ermittelt jährlich den Selbstbehalt aufgrund der Aufwendungen des
-Vorjahres und gibt ihn den Gemeinden jeweils für die Lastenausgleichsabrechnung im Folgejahr bekannt.
+Das AIS ermittelt jährlich den Selbstbehalt aufgrund der Aufwendungen des
+Vorjahres und gibt ihn den Gemeinden jeweils für die Lastenausgleichsabrechnung im Folgejahr bekannt. *
 
 3 Offene Kinder- und Jugendarbeit
 3.1 Allgemeines
@@ -1272,13 +1270,13 @@ Bereitstellung von überregionalen Angeboten für Kinder und Jugendliche.
 Art. 48
 Einzugsgebiet
 1
-Das SOA erteilt Ermächtigungen für Leistungsangebote der offenen Kinderund Jugendarbeit an Gemeinden oder Einzugsgebiete mit mehreren Gemeinden, in denen mindestens 2000 Kinder und Jugendliche bis zum vollendeten
-zwanzigsten Altersjahr wohnen.
+Das AIS erteilt Ermächtigungen für Leistungsangebote der offenen Kinderund Jugendarbeit an Gemeinden oder Einzugsgebiete mit mehreren Gemeinden, in denen mindestens 2000 Kinder und Jugendliche bis zum vollendeten
+zwanzigsten Altersjahr wohnen. *
 2
 
 In begründeten Einzelfällen, insbesondere in grenznahen Gebieten, kann das
-SOA Ermächtigungen für Gemeinden oder Einzugsgebiete ausstellen, welche
-die Anforderungen nicht erfüllen.
+AIS Ermächtigungen für Gemeinden oder Einzugsgebiete ausstellen, welche
+die Anforderungen nicht erfüllen. *
 Art. 49
 
 Leistungsbereiche
@@ -1359,8 +1357,8 @@ Zum Lastenausgleich zugelassen sind 80 Prozent der anrechenbaren Beiträge der G
 Art. 58
 Anrechenbare Beiträge
 1
-Das SOA legt in den Ermächtigungen den Höchstbetrag der anrechenbaren
-Beiträge fest.
+Das AIS legt in den Ermächtigungen den Höchstbetrag der anrechenbaren
+Beiträge fest. *
 2
 
 Als anrechenbar gelten die Beiträge an den Nettoaufwand der Leistungserbringer, soweit damit der Höchstbetrag gemäss Absatz 1 nicht überschritten
@@ -1396,8 +1394,8 @@ Der Grundbetrag wird um einen Franken pro Altersjahr gekürzt, für das in einem
 
 4
 
-Die GEF kann den Grundbetrag gemäss Absatz 1 Buchstabe a jeweils auf
-Jahresbeginn im Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter anpassen.
+Die GSI kann den Grundbetrag gemäss Absatz 1 Buchstabe a jeweils auf
+Jahresbeginn im Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter anpassen. *
 Art. 60 *
 
 …
@@ -1406,11 +1404,11 @@ Art. 60 *
 Art. 61
 1
 Gesuche um Erteilung einer Ermächtigung sind jeweils bis spätestens am 31.
-März des der Vierjahresperiode vorangehenden Jahres beim SOA einzureichen.
+März des der Vierjahresperiode vorangehenden Jahres beim AIS einzureichen. *
 2
 
 Gesuche, die nach der Frist gemäss Absatz 1 eingereicht werden, müssen bis
-spätestens am 31. März des Folgejahres eingereicht werden und die entsprechende Ermächtigung erfolgt ab dem darauffolgenden Jahresbeginn und lediglich bis zum Ablauf der laufenden, vierjährigen Ermächtigungsperiode.
+spätestens am 31. März des Folgejahres eingereicht werden, und die entspre chende Ermächtigung erfolgt ab dem darauffolgenden Jahresbeginn und lediglich bis zum Ablauf der laufenden, vierjährigen Ermächtigungsperiode. *
 
 4 Übergangsbestimmungen
 Art. 62
@@ -2029,7 +2027,14 @@ Beschluss
 03.02.2020
 20.05.2020
 20.05.2020
-29.01.2021
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 32
 Inkrafttreten
@@ -2070,7 +2075,14 @@ Inkrafttreten
 01.01.2020
 01.08.2020
 01.08.2020
-01.01.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Element
 Art. 34g
@@ -2110,7 +2122,14 @@ Titel T5
 Art. T5-1
 Art. 43a Abs. 2
 Art. 43a Abs. 2a
-Art. 59 Abs. 1, a
+Art. 3 Abs. 1
+Art. 4 Abs. 1, a
+Art. 5 Abs. 4
+Art. 10 Abs. 1
+Art. 11 Abs. 2
+Art. 34 Abs. 1
+Art. 34d Abs. 4
+Art. 34e Abs. 4
 
 Änderung
 eingefügt
@@ -2151,6 +2170,13 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 19-009
@@ -2190,16 +2216,120 @@ BAG-Fundstelle
 20-017
 20-052
 20-052
-21-012
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 
 33
+Beschluss
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+20.01.2021
+29.01.2021
 
 860.113
+Inkrafttreten
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2021
+
+Element
+Art. 34k Abs. 4
+Art. 34o Abs. 5
+Art. 34x Abs. 3
+Art. 34x Abs. 5
+Art. 38 Abs. 2
+Art. 41 Abs. 3
+Art. 43 Abs. 1
+Art. 43a Abs. 4
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 58 Abs. 1
+Art. 59 Abs. 4
+Art. 61 Abs. 1
+Art. 61 Abs. 2
+Art. 34p Abs. 3
+Art. 59 Abs. 1, a
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-006
+21-012
+
+860.113
+
+34
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1
 Art. 3 Abs. 3
+Art. 4 Abs. 1, a
+Art. 5 Abs. 4
+Art. 10 Abs. 1
+Art. 11 Abs. 2
 Art. 16 Abs. 2
 Art. 19a
 Art. 19a Abs. 1
@@ -2235,15 +2365,15 @@ Art. 27
 Art. 27 Abs. 1
 Art. 27 Abs. 2
 Art. 27 Abs. 3
-Art. 27 Abs. 3
-Art. 27 Abs. 4
-Art. 29 Abs. 1
-Art. 29 Abs. 1
-Art. 29 Abs. 1
 
 Beschluss
 02.11.2011
+16.12.2020
 13.02.2019
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 16.11.2016
 16.11.2016
 21.06.2017
@@ -2279,15 +2409,15 @@ Beschluss
 16.11.2016
 16.11.2016
 16.11.2016
-13.02.2019
-16.11.2016
-27.03.2012
-03.03.2014
-27.04.2015
 
 Inkrafttreten
 01.01.2012
+01.03.2021
 01.04.2019
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2017
 01.01.2017
 01.08.2017
@@ -2323,15 +2453,15 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
-01.04.2019
-01.01.2017
-01.08.2012
-01.08.2014
-01.08.2015
 
 Änderung
 Erstfassung
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -2367,15 +2497,15 @@ Titel geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 11-133
+21-001
 19-009
+21-001
+21-001
+21-001
+21-001
 16-083
 16-083
 17-030
@@ -2411,20 +2541,20 @@ BAG-Fundstelle
 16-083
 16-083
 16-083
-19-009
-16-083
-12-32
-14-33
-15-38
 
-860.113
+35
 Element
+Art. 27 Abs. 3
+Art. 27 Abs. 4
 Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
 Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 1
 Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
@@ -2434,39 +2564,39 @@ Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
 Art. 29 Abs. 2
+Art. 34 Abs. 1
 Titel 2.3.2
 Art. 34a
 Art. 34b
 Art. 34c
 Art. 34d
+Art. 34d Abs. 4
 Art. 34e
+Art. 34e Abs. 4
 Art. 34f
 Art. 34g
 Art. 34h
 Art. 34i
 Art. 34k
+Art. 34k Abs. 4
 Art. 34l
 Art. 34m
 Art. 34n
 Art. 34o
+Art. 34o Abs. 5
 Art. 34p
+Art. 34p Abs. 3
 Art. 34q
 Art. 34r
 Art. 34s
-Art. 34t
-Art. 34u
-Art. 34v
-Art. 34w
-Art. 34x
-Art. 35 Abs. 1
-Art. 35 Abs. 2
-Art. 36 Abs. 1, c
-Art. 37 Abs. 2
-Art. 37 Abs. 2
-Art. 37 Abs. 2
 
-34
+860.113
 Beschluss
+13.02.2019
+16.11.2016
+27.03.2012
+03.03.2014
+27.04.2015
 25.01.2016
 06.02.2017
 09.02.2018
@@ -2482,38 +2612,38 @@ Beschluss
 13.02.2019
 09.10.2019
 03.02.2020
+16.12.2020
 13.02.2019
 13.02.2019
 13.02.2019
 13.02.2019
 13.02.2019
+16.12.2020
+13.02.2019
+16.12.2020
 13.02.2019
 13.02.2019
 13.02.2019
 13.02.2019
 13.02.2019
+16.12.2020
 13.02.2019
 13.02.2019
 13.02.2019
 13.02.2019
+16.12.2020
+13.02.2019
+20.01.2021
 13.02.2019
 13.02.2019
 13.02.2019
-13.02.2019
-13.02.2019
-13.02.2019
-13.02.2019
-13.02.2019
-13.02.2019
-13.02.2019
-16.11.2016
-13.02.2019
-16.11.2016
-17.03.2012
-03.03.2014
-27.04.2015
 
 Inkrafttreten
+01.04.2019
+01.01.2017
+01.08.2012
+01.08.2014
+01.08.2015
 01.08.2016
 01.01.2017
 01.01.2018
@@ -2529,39 +2659,36 @@ Inkrafttreten
 01.04.2019
 01.08.2019
 01.01.2020
+01.03.2021
 01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
+01.03.2021
+01.04.2019
+01.03.2021
 01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
+01.03.2021
 01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
+01.03.2021
+01.04.2019
+01.03.2021
 01.04.2019
 01.04.2019
 01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.01.2017
-01.04.2019
-01.01.2017
-01.01.2012
-01.01.2014
-01.01.2015
 
 Änderung
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2576,25 +2703,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2602,12 +2714,30 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-aufgehoben
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
+19-009
+16-083
+12-32
+14-33
+15-38
 16-010
 17-014
 18-017
@@ -2623,39 +2753,47 @@ BAG-Fundstelle
 19-009
 19-053
 20-017
+21-001
 19-009
 19-009
 19-009
 19-009
 19-009
+21-001
+19-009
+21-001
 19-009
 19-009
 19-009
 19-009
 19-009
+21-001
 19-009
 19-009
 19-009
 19-009
+21-001
+19-009
+21-006
 19-009
 19-009
 19-009
-19-009
-19-009
-19-009
-19-009
-19-009
-19-009
-19-009
-16-083
-19-009
-16-083
-12-32
-14-33
-15-38
 
-35
+860.113
 Element
+Art. 34t
+Art. 34u
+Art. 34v
+Art. 34w
+Art. 34x
+Art. 34x Abs. 3
+Art. 34x Abs. 5
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 36 Abs. 1, c
+Art. 37 Abs. 2
+Art. 37 Abs. 2
+Art. 37 Abs. 2
 Art. 37 Abs. 2, a
 Art. 37 Abs. 2, a
 Art. 37 Abs. 2, a
@@ -2666,10 +2804,17 @@ Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
+Art. 38 Abs. 2
+Art. 41 Abs. 3
+Art. 43 Abs. 1
 Art. 43a
 Art. 43a Abs. 2
 Art. 43a Abs. 2a
+Art. 43a Abs. 4
 Art. 47 Abs. 1, c
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 58 Abs. 1
 Art. 59 Abs. 1
 Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
@@ -2678,7 +2823,202 @@ Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
+Art. 59 Abs. 4
 Art. 60
+Art. 61 Abs. 1
+
+36
+Beschluss
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+16.12.2020
+16.12.2020
+16.11.2016
+13.02.2019
+16.11.2016
+17.03.2012
+03.03.2014
+27.04.2015
+25.01.2016
+06.02.2017
+09.02.2018
+08.02.2019
+03.02.2020
+25.01.2016
+06.02.2017
+09.02.2018
+08.02.2019
+03.02.2020
+16.12.2020
+16.12.2020
+16.12.2020
+13.02.2019
+20.05.2020
+20.05.2020
+16.12.2020
+16.11.2016
+16.12.2020
+16.12.2020
+16.12.2020
+03.03.2014
+27.04.2015
+25.01.2016
+06.02.2017
+09.02.2018
+08.02.2019
+03.02.2020
+29.01.2021
+16.12.2020
+13.12.2017
+16.12.2020
+
+Inkrafttreten
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.03.2021
+01.03.2021
+01.01.2017
+01.04.2019
+01.01.2017
+01.01.2012
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.03.2021
+01.03.2021
+01.03.2021
+01.04.2019
+01.08.2020
+01.08.2020
+01.03.2021
+01.01.2017
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.03.2021
+01.01.2019
+01.03.2021
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+BAG-Fundstelle
+19-009
+19-009
+19-009
+19-009
+19-009
+21-001
+21-001
+16-083
+19-009
+16-083
+12-32
+14-33
+15-38
+16-010
+17-014
+18-017
+19-005
+20-017
+16-010
+17-014
+18-017
+19-005
+20-017
+21-001
+21-001
+21-001
+19-009
+20-052
+20-052
+21-001
+16-083
+21-001
+21-001
+21-001
+14-33
+15-38
+16-010
+17-014
+18-017
+19-005
+20-017
+21-012
+21-001
+17-071
+21-001
+
+37
+Element
+Art. 61 Abs. 2
 Titel T1
 Art. T1-1
 Titel T2
@@ -2697,29 +3037,7 @@ Anhang 1a
 
 860.113
 Beschluss
-25.01.2016
-06.02.2017
-09.02.2018
-08.02.2019
-03.02.2020
-25.01.2016
-06.02.2017
-09.02.2018
-08.02.2019
-03.02.2020
-13.02.2019
-20.05.2020
-20.05.2020
-16.11.2016
-03.03.2014
-27.04.2015
-25.01.2016
-06.02.2017
-09.02.2018
-08.02.2019
-03.02.2020
-29.01.2021
-13.12.2017
+16.12.2020
 16.11.2016
 16.11.2016
 06.02.2017
@@ -2737,29 +3055,7 @@ Beschluss
 13.02.2019
 
 Inkrafttreten
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.04.2019
-01.08.2020
-01.08.2020
-01.01.2017
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2019
+01.03.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2778,28 +3074,6 @@ Inkrafttreten
 
 Änderung
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -2817,29 +3091,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
-16-010
-17-014
-18-017
-19-005
-20-017
-16-010
-17-014
-18-017
-19-005
-20-017
-19-009
-20-052
-20-052
-16-083
-14-33
-15-38
-16-010
-17-014
-18-017
-19-005
-20-017
-21-012
-17-071
+21-001
 16-083
 16-083
 17-014
