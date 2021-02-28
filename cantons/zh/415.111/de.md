@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111"
 title: "Universitätsordnung der Universität Zürich"
 lang: "de"
-version: "2020-05-04"
-source: "https://zh.odat.ch/cc/415.111-109.html"
+version: "2021-03-01"
+source: "https://zh.odat.ch/cc/415.111-112.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21925"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -561,6 +561,10 @@ Der Universitätsrat erlässt ein Organisationsreglement[^19].
 
 <sup>5</sup> Über die Verhandlungen des Senats führt das Generalsekretariat Protokoll.[^4]
 
+###### § 52a[^20] Durchführungsvorbehalt
+
+Für die Durchführung der Sitzungen des Senats auf schriftlichem Weg oder in elektronischer Form gilt § 82 b.
+
 ### C. Universitätsleitung[^1]
 
 ###### § 53[^1] Zusammensetzung
@@ -704,11 +708,15 @@ Die Erweiterte Universitätsleitung erlässt ein Organisationsreglement.
 
 <sup>4</sup> Die Erweiterte Universitätsleitung kann bestimmte Geschäfte der Schweigepflicht unterstellen.
 
+###### § 61a[^20] Durchführungsvorbehalt
+
+Für die Durchführung der Sitzungen der Erweiterten Universitätsleitung auf schriftlichem Weg oder in elektronischer Form gilt § 82 b.
+
 ### E. Universitätsanwältin oder Universitätsanwalt[^1]
 
 ###### § 62[^1] Aufgaben
 
-Die Aufgaben der Universitätsanwältin oder des Universitätsanwalts richten sich nach der Disziplinarverordnung[^20].
+Die Aufgaben der Universitätsanwältin oder des Universitätsanwalts richten sich nach der Disziplinarverordnung[^21].
 
 ### F. Kommissionen[^4]
 
@@ -724,7 +732,7 @@ Die Aufgaben der Universitätsanwältin oder des Universitätsanwalts richten si
 
 ###### § 63[^1] Rekurskommission
 
-Zusammensetzung, Organisation und Aufgaben der Rekurskommission richten sich nach der Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen[^21].
+Zusammensetzung, Organisation und Aufgaben der Rekurskommission richten sich nach der Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen[^22].
 
 ###### § 64[^1] Evaluationsstelle
 
@@ -732,7 +740,7 @@ Zusammensetzung, Organisation und Aufgaben der Rekurskommission richten sich nac
 
 <sup>2</sup> Die Leitung der Evaluationsstelle obliegt einer oder mehreren wissenschaftlich qualifizierten Personen.
 
-<sup>3</sup> Zusammensetzung und Aufgaben der Evaluationsstelle richten sich nach dem Evaluationsreglement der Universität Zürich[^22].
+<sup>3</sup> Zusammensetzung und Aufgaben der Evaluationsstelle richten sich nach dem Evaluationsreglement der Universität Zürich[^23].
 
 ###### § 65 Gleichstellungskommission
 
@@ -892,9 +900,8 @@ Wahl, Zusammensetzung und Aufgaben der Personalkommission werden in der Personal
 
 <sup>6</sup> Den Fakultäten obliegt unter Vorbehalt der Genehmigung durch die Universitätsleitung die Umbenennung von Instituten.
 
-<sup>7</sup> Den Fakultäten obliegen in abschliessender Kompetenz
+<sup>7</sup> Den Fakultäten obliegen in abschliessender Kompetenz 1. die Bewilligung von Gastprofessuren,
 
-- 1. die Bewilligung von Gastprofessuren,
 - 2. die Anstellung von externen Lehrpersonen,
 - 3. die Verteilung der Ressourcen auf die Institute und weitere Organisationseinheiten.
 
@@ -905,17 +912,17 @@ Wahl, Zusammensetzung und Aufgaben der Personalkommission werden in der Personal
 - 3. die Vorbereitung des Vorlesungsverzeichnisses für ihren Bereich,
 - 4. die Information nach innen und aussen über die Arbeit und Entwicklung in der Fakultät.
 
-###### § 80a[^23] Berufungs- und Beförderungskommissionen
+###### § 80a[^24] Berufungs- und Beförderungskommissionen
 
 Die Berufungs- und Beförderungskommissionen der Fakultäten stellen zuhanden der Universitätsleitung Antrag auf Berufung und Beförderung von Professorinnen und Professoren.
 
-### B. Sonderregelungen für die Medizinische Fakultät[^24]
+### B. Sonderregelungen für die Medizinische Fakultät[^25]
 
-###### § 80b[^24] Grundsatz
+###### § 80b[^25] Grundsatz
 
-Für die Medizinische Fakultät gelten die §§ 74–80 a, vorbehältlich abweichender Regelungen in der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^25] sowie in den nachfolgenden Bestimmungen.
+Für die Medizinische Fakultät gelten die §§ 74–80 a, vorbehältlich abweichender Regelungen in der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^26] sowie in den nachfolgenden Bestimmungen.
 
-###### § 80c[^24] Direktorium
+###### § 80c[^25] Direktorium
 
 <sup>1</sup> Die Leitung der Medizinischen Fakultät obliegt dem Direktorium.
 
@@ -933,9 +940,9 @@ Für die Medizinische Fakultät gelten die §§ 74–80 a, vorbehältlich abweic
 
 <sup>6</sup> Im Übrigen obliegt ihm die Vorbereitung und Umsetzung von Geschäften im Zuständigkeitsbereich der Direktorin oder des Direktors Universitäre Medizin bzw. der Dekanin oder des Dekans.
 
-###### § 80d[^24] Direktorin oder Direktor Universitäre Medizin
+###### § 80d[^25] Direktorin oder Direktor Universitäre Medizin
 
-<sup>1</sup> Der Direktorin oder dem Direktor Universitäre Medizin obliegt die Koordination und operative Leitung des Netzwerks Universitäre Medizin Zürich nach Massgabe der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich[^25].
+<sup>1</sup> Der Direktorin oder dem Direktor Universitäre Medizin obliegt die Koordination und operative Leitung des Netzwerks Universitäre Medizin Zürich nach Massgabe der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich[^26].
 
 <sup>2</sup> Sie oder er ist ferner zuständig insbesondere für die[^1]
 
@@ -949,7 +956,7 @@ Für die Medizinische Fakultät gelten die §§ 74–80 a, vorbehältlich abweic
 
 <sup>3</sup> Sie oder er kann bestimmte Aufgaben an die Dekanin oder den Dekan und deren bzw. dessen Stellvertreterin oder Stellvertreter übertragen.
 
-###### § 80e[^24] Dekanin oder Dekan
+###### § 80e[^25] Dekanin oder Dekan
 
 <sup>1</sup> Die Dekanin oder der Dekan und deren bzw. dessen Stellvertreterin oder Stellvertreter leiten die Fakultät, soweit dafür nicht die Direktorin oder der Direktor Universitäre Medizin zuständig ist.
 
@@ -967,9 +974,9 @@ Für die Medizinische Fakultät gelten die §§ 74–80 a, vorbehältlich abweic
 
 <sup>3</sup> Sie wirken mit an der Vorbereitung und Umsetzung der Geschäfte im Zuständigkeitsbereich der Direktorin oder des Direktors Universitäre Medizin.
 
-###### § 80f[^24] Organisationsreglement
+###### § 80f[^25] Organisationsreglement
 
-Das Organisationsreglement der Medizinischen Fakultät[^26] regelt die Einzelheiten.
+Das Organisationsreglement der Medizinischen Fakultät[^27] regelt die Einzelheiten.
 
 ### C. Institute und weitere Organisationseinheiten[^1]
 
@@ -999,13 +1006,23 @@ Das Organisationsreglement der Medizinischen Fakultät[^26] regelt die Einzelhei
 - 2. die Verteilung der zugewiesenen Ressourcen innerhalb des Instituts,
 - 3. die Berichterstattung für ihren Bereich.
 
-###### § 82a[^27] Weitere Organisationseinheiten
+###### § 82a[^28] Weitere Organisationseinheiten
 
 <sup>1</sup> Die Fakultäten können weitere Organisationseinheiten bilden und ihnen Kompetenzen übertragen.
 
 <sup>2</sup> Es können auch fakultätsübergreifende Organisationseinheiten gebildet werden.
 
 <sup>3</sup> Für die weiteren Organisationseinheiten können analoge Organe wie für die Fakultäten geschaffen werden.
+
+## 4. Abschnitt: Durchführung von Versammlungen und Sitzungen31
+
+###### § 82b[^20] Auf schriftlichem Weg oder in elektronischer Form
+
+<sup>1</sup> Bei Versammlungen und Sitzungen von Organen und Gremien der Universität, der Fakultäten und der Institute kann die Leitung in begründeten Fällen anordnen, dass die Teilnehmerinnen und Teilnehmer ihre Rechte auf schriftlichem Weg oder in elektronischer Form ausüben.
+
+<sup>2</sup> Anwesenheitsquoren und Teilnahmepflichten gelten unter den Bedingungen von Abs. 1 sinngemäss.
+
+<sup>3</sup> Die Leitung muss die Durchführung der Versammlung oder Sitzung auf schriftlichem Weg oder in elektronischer Form spätestens beim Versand der Traktanden schriftlich mitteilen oder elektronisch veröffentlichen.
 
 # 6. Teil: Schluss- und Übergangsbestimmungen[^5]
 
@@ -1025,15 +1042,7 @@ Das Organisationsreglement der Medizinischen Fakultät[^26] regelt die Einzelhei
 
 <sup>3</sup> Titularprofessorinnen und -professoren, die vor dem 1. August 2017 ernannt worden sind, haben das Recht, den Titel bis 31. Juli 2023 weiterzuführen. Vorbehalten bleibt der Entzug des Titels aus wichtigen Gründen. Lehrleistungen und Entschädigung richten sich nach Abs. 1.
 
-###### § 85[^28] Durchführung von Versammlungen und Sitzungen auf schriftlichem Weg oder in elektronischer Form
-
-<sup>1</sup> Bei Versammlungen und Sitzungen, insbesondere des Senats, der Erweiterten Universitätsleitung, der Fakultäten und der Institute, kann die Leitung anordnen, dass die Teilnehmerinnen und Teilnehmer ihre Rechte auf schriftlichem Weg oder in elektronischer Form ausüben.
-
-<sup>2</sup> Anwesenheitsquoren und Teilnahmepflichten gelten unter den Bedingungen von Abs. 1 sinngemäss.
-
-<sup>3</sup> Die Leitung muss die Durchführung der Versammlung oder Sitzung auf schriftlichem Weg oder in elektronischer Form spätestens vier Tage im Voraus schriftlich mitteilen oder elektronisch veröffentlichen.
-
-<sup>4</sup> Diese Bestimmung gilt so lange wie die Verordnung 2 über Massnahmen zur Bekämpfung des Coronavirus vom 13. März 2020[^29] oder eine Nachfolgeregelung.
+###### § 85[^29]
 
 [^1]: Fassung gemäss URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-01-31). In Kraft seit 1. April 2020.
 [^2]: OS 55, 12.
@@ -1054,14 +1063,16 @@ Das Organisationsreglement der Medizinischen Fakultät[^26] regelt die Einzelhei
 [^17]: LS 415.34.
 [^18]: LS 415.111.2.
 [^19]: LS 415.111.1.
-[^20]: LS 415.33.
-[^21]: LS 415.111.7.
-[^22]: LS 415.115.
-[^23]: Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar 2006.
-[^24]: Eingefügt durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In Kraft seit 1. August 2018.
-[^25]: LS 415.16.
-[^26]: LS 415.431.
-[^27]: Nummerierung gemäss URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-01-31). In Kraft seit 1. April 2020.
-[^28]: Eingefügt durch URB vom 16. April 2020 (OS 75, 247; ABl 2020-04-24). In Kraft seit 4. Mai 2020.
-[^29]: SR 818.101.24.
+[^20]: Eingefügt durch URB vom 7. Dezember 2020 (OS 76, 40; ABl 2020-12-18). In Kraft seit 1. März 2021.
+[^21]: LS 415.33.
+[^22]: LS 415.111.7.
+[^23]: LS 415.115.
+[^24]: Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar 2006.
+[^25]: Eingefügt durch URB vom 30. Januar 2017 (OS 72, 339; ABl 2017-03-03). In Kraft seit 1. August 2018.
+[^26]: LS 415.16.
+[^27]: LS 415.431.
+[^28]: Nummerierung gemäss URB vom 16. Dezember 2019 (OS 75, 131; ABl 2020-01-31). In Kraft seit 1. April 2020.
+[^29]: Aufgehoben durch URB vom 7. Dezember 2020 (OS 76, 40; ABl 2020-12-18). In Kraft seit 1. März 2021.
 [^30]: SR 220.
+[^31]: SR 818.101.24.
+[^32]: Eingefügt durch URB vom 16. April 2020 (OS 75, 247; ABl 2020-04-24). In Kraft seit 4. Mai 2020.
