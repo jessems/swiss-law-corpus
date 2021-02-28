@@ -1,176 +1,98 @@
 ---
 jurisdiction: "BL"
 number: "630.11"
-title: "Verordnung zum Gesetz über die Sportförderung"
+title: "Verordnung über die Sportförderung"
 lang: "de"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/7711/de"
+version: "2021-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/630.11/versions/2908/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2110"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 630.11
 
-Verordnung
-zum Gesetz über die Sportförderung
-Vom 20. Juni 2006 (Stand 1. Juni 2006)
+Verordnung<br>über die Sportförderung
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestüzt auf § 74 Absatz 2
-der Verfassung vom 17. Mai 1984 des Kantons Basel-Landschaft, beschliesst:
-§ 1
-Förderung von Bewegung und Sport
-1
-Bewegungs- und Sporttätigkeiten werden in Form von Kursen, Lagern, Einzelanlässen und Veranstaltungen unterstützt.
-§ 2
-Jugendsport Baselland
-1
-Kinder und Jugendliche bis zum vollendeten 10. Altersjahr sollen sich ihrer
-Neigung entsprechend durch zeit- und altersgerechte Leitung und Betreuung
-bewegen und Sport treiben.
-2
-Der Kanton unterstützt die Verbände und Vereine bei der Förderung der Kinder und Jugendlichen.
-3
-Für Jugendliche bis zum 20. Altersjahr können Sporttätigkeiten ausserhalb
-der Bundesinstitution Jugend + Sport (kurz: J+S) unterstützt und organisiert
-werden.
-§ 3
-Jugend + Sport
-1
-J+S ermöglicht Jugendlichen ab dem 10. Geburtstag Sport ganzheitlich zu erleben und mitzugestalten. J+S gestaltet und fördert nebst dem Schulsport jugendgerechten Sport auf freiwilliger Basis und unterstützt unter pädagogischen, sozialen und gesundheitlichen Gesichtspunkten die Entwicklung und
-Entfaltung junger Menschen.
-2
-Das Sportamt sorgt für die Durchführung von Feriensportwochen und Veranstaltungen im Rahmen von J+S, organisiert und unterstützt die Aus-, Fort- und
-Weiterbildung der Leiterinnen und Leiter sowie J+S-Coaches in Zusammenarbeit mit dem Bundesamt für Sport (BASPO) sowie den Verbänden.
-§ 4
-Erwachsenensport
-1
-Mit Aufbau- und Schulungsprogrammen sowie Aktionen sollen einerseits Angebote zu regelmässiger Bewegung und Sport hinführen und es sollen andererseits gezielte, dem Alter entsprechende Programme angeboten werden.
+Vom 09.02.2021 (Stand 01.03.2021)
 
-* Änderungstabellen am Schluss des Erlasses
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-GS 35.0940
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Gesetz vom 7. März 1991[^2] über die Sportförderung,
 
-2
+beschliesst:
 
-630.11
+###### § 1 Grundsatz
 
-2
+<sup>1</sup> Der Kanton fördert und unterstützt Sporttätigkeiten von Verbänden, Vereinen und öffentlich-rechtlichen Institutionen, die zur Erhaltung und Steigerung der sportlichen und körperlichen Leistungsfähigkeit, der Lebensqualität und des Wohlbefindens aller Altersgruppen führen.
 
-Trägerorganisationen sind Verbände, Vereine, privatrechtliche und öffentlich-rechtliche Institutionen, kommerzielle Anbieterinnen und Anbieter oder
-spezielle Gruppen.
-§ 5
-Ausbildung
-1
-Das Sportamt sorgt in Zusammenarbeit mit den Fachorganisationen und den
-Verbänden für die Aus-, Fort- und Weiterbildung der Personen, die in Sportverbänden, Sportvereinen oder bei kommerziellen Sportanbietern administrativ
-oder technisch tätig sind.
-2
-Voraussetzungen für die Zulassung zur Aus-, Fort- oder Weiterbildung sind
-Erfahrung, Können und Wissen im Sport, Neigung und Eignung zum Erteilen
-von Sportunterricht mit Kindern, Jugendlichen und Erwachsenen oder ausgeprägte administrative sowie organisatorische Fähigkeiten und persönliche Qualitäten.
-3
-Das Sportamt sorgt in Zusammenarbeit mit den Fachorganisationen für die
-Aus-, Fort- und Weiterbildung der Personen, welche sich im nicht organisierten
-niederschwelligen Breitensport engagieren, mit dem Ziel, möglichst viele Personen zu regelmässiger Bewegung hinzuführen.
-4
-Das Sportamt kann weitere Fachausbildungen wie Seminarien und Workshops im Bereich Bewegung und Sport anbieten.
-5
-Das Sportamt schlägt dem BASPO nach Absprache mit dem entsprechenden
-Verband Personen für die Ausbildung zu Fachexpertinnen und Fachexperten
-vor.
-§ 6
-Fachkommission für Sportfragen
-1
-Der Regierungsrat wählt eine Fachkommission für Sportfragen (Sportkommission).
-2
-Sie besteht aus maximal 11 Mitgliedern und setzt sich aus Vertretungen des
-öffentlich-rechtlichen und des privatrechtlichen Sports zusammen. Sie konstituiert sich selbst.
-3
-Die Sportkommission berät den Regierungsrat, die Bildungs- Kultur- und
-Sportdirektion und das Sportamt. Sie unterstützt die Bestrebungen von Sportund Jugendverbänden sowie weiterer Institutionen.
-4
-Die Bildungs-, Kultur- und Sportdirektion kann weitere Fachgruppen bilden
-und diesen weitere Aufgaben übertragen.
-§ 7
-Aufhebung bisherigen Rechts
-1
-Die Verordnung vom 17. September 19911) zum Gesetz über die Sportförderung wird aufgehoben
+###### § 2 Form der Unterstützung
 
-1) GS 30.644, SGS 630.11
+<sup>1</sup> Der Kanton unterstützt Sporttätigkeiten in Form von Kursen, Lagern, Veranstaltungen und Projekten.
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 3 Angebot
 
-GS 35.0940
+<sup>1</sup> Der Kanton führt eigene Sporttätigkeiten und Anlässe durch, insbesondere:
 
-3
+- a. die Feriensportwochen für Kinder und Jugendliche;
+- b. den Baselbieter Team-OL;
+- c. den Familiensporttag;
+- d. das Aktionsprogramm BLyb SPORTlich;
+- e. das Spiel ohne Grenzen;
+- f. den School Dance Award;
+- g. die Verleihung der Baselbieter Sportpreise;
+- h. das Förderprogramm Talent Eye;
+- i. das Förderprogramm Kinder- und Jugendsport Baselland (KJSBL).
 
-630.11
+###### § 4 Aus-, Fort- und Weiterbildung
 
-§ 8
-In-Kraft-Treten
-1
-Die Verordnung tritt rückwirkend am 1. Juni 2006 in Kraft.
+<sup>1</sup> Der Kanton stellt in Zusammenarbeit mit dem Bundesamt für Sport, Swiss Olympic, den Partnerkantonen, den Sportverbänden und anderen Institutionen die Aus-, Fort- und Weiterbildung von Sportleiterinnen und -leitern sowie Sportfunktionären sicher.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Er kann zudem Aus-, Fort- und Weiterbildungen im Bereich der Sportförderung und des Sportmanagements anbieten.
 
-GS 35.0940
+###### § 5 Beratung
 
-630.11
+<sup>1</sup> Der Kanton bietet im Breiten- und Leistungssport Beratungsleistungen für Sportvereine, Sportverbände, Gemeinden, Jugendorganisationen, Schulen sowie Sportlerinnen und Sportler an.
 
-4
+###### § 6 Vermittlung
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>1</sup> Der Kanton orientiert die Bevölkerung über die Sportangebote und die öffentlich zugängliche Sportinfrastruktur.
 
-Inkraft seit
+<sup>2</sup> Der Kanton stellt Sportveranstalterinnen und -veranstaltern mobile Sportinfrastrukturen und Sportmaterial zur Verfügung.
 
-Element
+###### § 7 Fachkommission für Sportfragen
 
-Wirkung
+<sup>1</sup> Der Regierungsrat wählt eine Fachkommission für Sportfragen (Sportkommission).
 
-Publiziert mit
+<sup>2</sup> Sie besteht aus maximal 11 Mitgliedern und setzt sich aus Vertretungen des öffentlich-rechtlichen und des privatrechtlichen Sports zusammen. Sie umfasst:
 
-20.06.2006
+- a. 1 Vertretung des Sportamts;
+- b. 1 Vertretung der Gesundheitsförderung (Amt für Gesundheit der Volkswirtschafts- und Gesundheitsdirektion);
+- c. 3 Vertretungen der IG Baselbieter Sportverbände;
+- d. 1 Vertretung des Basellandschaftlichen Vereins für Sport in der Schule (BLVSS);
+- e. 1 Vertretung der Vereinigung Basellandschaftlicher Sportjournalisten;
+- f. bis zu 4 weitere Mitglieder, die in Ergänzung zu den unter a–e genannten Mitgliedern eine ausgewogene Vertretung aller Sportbereiche, insbesondere von Kinder-, Jugend- und Erwachsenensport, Breiten- und Leistungssport sowie Bau und Betrieb von Sportanlagen gewährleisten.
 
-01.06.2006
+<sup>3</sup> Die Geschäftsführung obliegt dem Sportamt.
 
-Erlass
+<sup>4</sup> Im Übrigen konstituiert sich die Sportkommission selbst.
 
-Erstfassung
+<sup>5</sup> Die Sportkommission berät den Regierungsrat, die Bildungs-, Kultur- und Sportdirektion sowie das Sportamt.
 
-GS 35.0940
+<sup>6</sup> Die Bildungs-, Kultur- und Sportdirektion kann weitere Fachgruppen bilden und diesen weitere Aufgaben übertragen.
 
-* Änderungstabellen am Schluss des Erlasses
+GS 2021.009
 
-GS 35.0940
+# Änderungstabelle - Nach Beschlussdatum
 
-630.11
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 09.02.2021 | 01.03.2021 | Erlass | Erstfassung | GS 2021.009 |
 
-5
+# Änderungstabelle - Nach Paragraf
 
-Änderungstabelle - Nach Artikel
-Element
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 09.02.2021 | 01.03.2021 | Erstfassung | GS 2021.009 |
 
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-20.06.2006
-
-01.06.2006
-
-Erstfassung
-
-GS 35.0940
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0940
+[^1]: SGS 100
+[^2]: SGS 630
