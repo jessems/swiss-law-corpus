@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/199185/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les prestations d’insertion sociale (OPIS)
-du 02.11.2011 (état au 01.01.2021)
+du 02.11.2011 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 71a, alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LA-Soc) 1),
@@ -72,8 +72,8 @@ Art. 3
 Autorisation d’admission à la compensation des charges
 1. Définition
 1
-L’Office des affaires sociales (OAS) de la Direction de la santé publique et de
-la prévoyance sociale (SAP) autorise par voie de décision une commune à porter à la compensation des charges les dépenses encourues pour une prestation d’insertion sociale donnée.
+L’Office de l’intégration et de l’action sociale (OIAS) de la Direction de la santé, des affaires sociales et de l’intégration (DSSI) autorise par voie de décision
+une commune à porter à la compensation des charges les dépenses encourues pour une prestation d’insertion sociale donnée. *
 2
 
 L’autorisation est en général établie pour une durée de quatre ans.
@@ -87,11 +87,11 @@ Art. 4
 2. Adaptation et révocation
 1
 L’autorisation est adaptée ou révoquée d’office ou sur demande de la commune, si
-a
+a*
 b
 c
 
-l’OAS constate que le besoin n’est plus attesté ou a changé;
+l’OIAS constate que le besoin n’est plus attesté ou a changé;
 la situation financière du canton l’exige;
 les conditions et les charges inscrites dans l’autorisation ne sont pas respectées et d’autres sanctions sont restées sans effet ou si
 d
@@ -113,7 +113,7 @@ Elle peut confier l’exercice de la surveillance à des tiers ou à des service
 spécialisés indépendants.
 4
 
-L’OAS surveille les prestations mises sur pied par le canton et contrôle régulièrement si les communes assument leur tâche de surveillance.
+L’OIAS surveille les prestations mises sur pied par le canton et contrôle régulièrement si les communes assument leur tâche de surveillance. *
 
 3
 
@@ -201,7 +201,7 @@ la prise en charge est assurée par une famille d’accueil.
 Art. 10
 Répartition des prestations
 1
-L’OAS veille à répartir équitablement les prestations à l’échelle régionale.
+L’OIAS veille à répartir équitablement les prestations à l’échelle régionale. *
 2
 
 Si le besoin est attesté, mais que les dépenses requises pour le couvrir dépassent les moyens financiers du canton qui ont été approuvés, les demandes
@@ -225,8 +225,8 @@ Surveillance
 Les garderies disposant de places non subventionnées en sus de places financées par le biais de la compensation des charges sont soumises à la surveillance de la commune compétente.
 2
 
-L’OAS communique chaque année le nombre de places non subventionnées
-à l’Office des mineurs du canton de Berne.
+L’OIAS communique chaque année le nombre de places non subventionnées
+à l’Office des mineurs du canton de Berne. *
 
 5
 
@@ -646,9 +646,9 @@ Un intérêt moratoire de cinq pour cent est dû dès le 31e jour.
 Art. 34
 Adaptation des tarifs
 1
-La SAP peut adapter les tarifs déterminants pour le calcul des émoluments
+La DSSI peut adapter les tarifs déterminants pour le calcul des émoluments
 selon les articles 25 et 29 avec effet au 1 er août à hauteur de l’augmentation
-des traitements arrêtée par le Conseil-exécutif pour le personnel cantonal.
+des traitements arrêtée par le Conseil-exécutif pour le personnel cantonal. *
 
 2.3.2 Bons de garde *
 Art. 34a * Définition
@@ -738,7 +738,7 @@ d’activité minimal exigé. Des exceptions sont possibles dans des cas particu
 Un besoin supplémentaire est reconnu aux parents dont les enfants présentent des besoins particuliers entraînant des frais de prise en charge extraordinaires.
 4
 
-La SAP définit les conditions requises en matière de besoin au sens des alinéas 1 et 3 par voie d’ordonnance de Direction.
+La DSSI définit les conditions requises en matière de besoin au sens des alinéas 1 et 3 par voie d’ordonnance de Direction. *
 Art. 34e * Taux d’activité minimal requis
 1
 En cas de besoin au sens de l’article 34d, alinéa 1, lettres a à e, le taux d’activité minimal requis pour un couple se monte à
@@ -764,7 +764,7 @@ b
 En cas de besoin au sens de l’article 34d, alinéa 1, lettre f, aucun taux d’activité minimal n’est exigé.
 4
 
-La SAP définit par voie d’ordonnance de Direction les règles servant à déterminer le taux d’activité minimal requis.
+La DSSI définit par voie d’ordonnance de Direction les règles servant à déterminer le taux d’activité minimal requis. *
 Art. 34f * Taux de prise en charge subventionné
 1
 Le taux de prise en charge subventionné correspond à la durée de prise en
@@ -845,9 +845,8 @@ Un besoin au sens de l’article 34d, alinéa 3 est subventionné au moyen d’u
 forfait indépendamment du revenu des parents.
 4
 
-La SAP définit par voie d’ordonnance de Direction l’unité de prise en charge
-en garderie et en famille d’accueil ainsi que le montant du forfait visé à l’alinéa
-3.
+La DSSI définit par voie d’ordonnance de Direction l’unité de prise en charge
+en garderie et en famille d’accueil ainsi que le montant du forfait visé à l’alinéa 3. *
 Art. 34l * Subvention maximale par unité de prise en charge
 1
 La subvention maximale suivante est accordée aux parents d’enfants d’âge
@@ -925,7 +924,7 @@ d’une demande complète et à partir du début de la prise en charge. Elle peu
 faire plus tôt à titre exceptionnel, dans des cas particuliers justifiés.
 5
 
-La SAP peut régler les détails par voie d'ordonnance de Direction.
+La DSSI peut régler les détails par voie d'ordonnance de Direction. *
 
 Art. 34p * Obligation de collaborer
 1
@@ -953,8 +952,9 @@ les frais pour le taux de prise en charge convenu.
 3
 La commune de domicile peut vérifier les informations fournies par les parents conformément à l’article 8c, alinéa 3 LASoc auprès des autorités fiscales
 et par l’intermédiaire de la plate-forme des systèmes des registres communaux
-(GERES) en accédant aux données requises selon la loi du 28 novembre 2006
-sur l’harmonisation des registres officiels (LReg)1).
+(GERES) en accédant aux données requises selon l'ordonnance du 20 janvier
+2021 sur la plate-forme des systèmes des registres communaux (O
+GERES)1). *
 Art. 34q * Changement de situation
 1
 Les parents communiquent sans délai à leur commune de domicile tout changement de situation survenu après l’émission du bon de garde.
@@ -976,7 +976,7 @@ si le revenu déterminant sans déduction forfaitaire liée à la taille de la f
 l’article 34m, alinéa 2;
 si la taille de la famille change;
 lorsque l’enfant atteint son premier anniversaire;
-RSB 152.05
+RSB 152.051
 
 860.113
 
@@ -1098,14 +1098,15 @@ Outre les conditions fixées à l’alinéa 1, les organisations d’accueil fam
 jour doivent satisfaire aux exigences visées à l’article 20.
 3
 
-L’admission dans le système est accordée par l’OAS sur demande et après
-remise des justificatifs requis.
+L’admission dans le système est accordée par l’OIAS sur demande et après
+remise des justificatifs requis. *
 4
 
 Aucun émolument n’est perçu pour la procédure d’admission dans le système.
 5
 
-Si les conditions visées à l’alinéa 1 ne sont plus remplies, l’OAS suspend l’admission dans le système.
+Si les conditions visées à l’alinéa 1 ne sont plus remplies, l’OIAS suspend
+l’admission dans le système. *
 
 2.4 Dépenses admises à la compensation des charges
 Art. 35
@@ -1169,8 +1170,8 @@ autres recettes d’exploitation (sans les donations volontaires de tiers à aff
 2
 Si une commune facture pour une prestation qu’elle finance un tarif inférieur à
 celui prévu par la présente ordonnance, la différence lui incombe et le montant
-porté à la compensation des charges qu’elle soumet à l’OAS doit être calculé
-sur la base des recettes qu’elle aurait obtenues en appliquant le tarif des émoluments.
+porté à la compensation des charges qu’elle soumet à l’OIAS doit être calculé
+sur la base des recettes qu’elle aurait obtenues en appliquant le tarif des émoluments. *
 Art. 39
 Forfait de formation
 1
@@ -1211,8 +1212,8 @@ le canton et non pas en fonction du produit effectif des émoluments résultant
 des prestations proposées par chaque commune.
 3
 
-L’OAS détermine chaque année le produit moyen des émoluments et le communique aux communes pour le décompte de compensation des charges de
-l’exercice suivant.
+L’OIAS détermine chaque année le produit moyen des émoluments et le communique aux communes pour le décompte de compensation des charges de
+l’exercice suivant. *
 Art. 42
 Profits et pertes
 1
@@ -1224,9 +1225,9 @@ extrafamilial et, en premier lieu, à la création de réserves pour couvrir d�
 Art. 43
 Adaptation du montant des rémunérations
 1
-La SAP peut adapter le montant des rémunérations au sens de l’article 37,
+La DSSI peut adapter le montant des rémunérations au sens de l’article 37,
 alinéa 2 et de l’article 39 avec effet au début d’une année à hauteur de l’augmentation des traitements arrêtée par le Conseil-exécutif pour le personnel
-cantonal.
+cantonal. *
 Art. 43a * Franchise dans le système des bons de garde
 1
 Sont admises à la compensation des charges les dépenses encourues par
@@ -1251,9 +1252,9 @@ de garde émis en faveur des personnes visées à l’article 2, alinéa 1 de la
 Elle est calculée sur la base des dépenses moyennes encourues dans le canton pour un taux de prise en charge subventionné de 100 pour cent.
 4
 
-L’OAS détermine chaque année la franchise en se fondant sur les dépenses
+L’OIAS détermine chaque année la franchise en se fondant sur les dépenses
 de l’année précédente et la communique aux communes pour le décompte de
-compensation des charges de l’exercice suivant.
+compensation des charges de l’exercice suivant. *
 
 3 Animation de jeunesse
 3.1 Généralités
@@ -1317,14 +1318,14 @@ des adolescents.
 Art. 48
 Bassin de population
 1
-L’OAS délivre des autorisations d’admission à la compensation des charges
+L’OIAS délivre des autorisations d’admission à la compensation des charges
 pour les prestations d’animation de jeunesse à des communes ou à des bassins de population regroupant plusieurs communes et comptant au moins 2000
-enfants et adolescents jusqu’à l’âge de 20 ans révolus.
+enfants et adolescents jusqu’à l’âge de 20 ans révolus. *
 2
 
 Dans des cas dûment motivés, en particulier dans les régions proches des
 frontières du canton, il peut établir des autorisations pour des communes ou
-des bassins de population ne remplissant pas les exigences requises.
+des bassins de population ne remplissant pas les exigences requises. *
 Art. 49
 
 Domaines de prestations
@@ -1412,9 +1413,9 @@ titre de franchise.
 Art. 58
 Subventions imputables
 1
-L’OAS notifie dans les autorisations d’admission à la compensation des
+L’OIAS notifie dans les autorisations d’admission à la compensation des
 charges le montant maximal pouvant être porté à la compensation des
-charges.
+charges. *
 2
 
 Sont considérées comme imputables les subventions allouées pour les
@@ -1449,9 +1450,9 @@ indiquées en annexe.
 Le montant de base est réduit d’un franc par année d’âge pour laquelle aucune prestation n’est proposée dans le bassin de population considéré.
 4
 
-La SAP peut adapter le montant de base selon l’alinéa 1, lettre a avec effet au
-début d’une année à hauteur de l’augmentation des traitements arrêtée par le
-Conseil-exécutif pour le personnel cantonal.
+La DSSI peut adapter le montant de base selon l’alinéa 1, lettre a avec effet
+au début d’une année à hauteur de l’augmentation des traitements arrêtée par
+le Conseil-exécutif pour le personnel cantonal. *
 Art. 60 *
 
 …
@@ -1463,12 +1464,12 @@ Art. 60 *
 3.4 Procédure
 Art. 61
 1
-Les demandes d’admission à la compensation des charges doivent être soumises à l’OAS au plus tard le 31 mars de l’année précédant la période quadriennale.
+Les demandes d’admission à la compensation des charges doivent être soumises à l’OIAS au plus tard le 31 mars de l’année précédant la période qua driennale. *
 2
 
 Les demandes déposées après le délai fixé à l’alinéa 1 doivent être soumises
 au plus tard le 31 mars de l’exercice suivant. L’ autorisation prend alors effet au
-début de l’année d’après et n’est valable que jusqu’à la fin de la période quadriennale en cours.
+début de l’année d’après et n’est valable que jusqu’à la fin de la période quadriennale en cours. *
 
 4 Dispositions transitoires
 Art. 62
@@ -2096,7 +2097,11 @@ Décision
 03.02.2020
 20.05.2020
 20.05.2020
-29.01.2021
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 32
 Entrée en vigueur
@@ -2139,7 +2144,11 @@ Entrée en vigueur
 01.01.2020
 01.08.2020
 01.08.2020
-01.01.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Elément
 
@@ -2186,7 +2195,11 @@ Titre T5
 Art. T5-1
 Art. 43a al. 2
 Art. 43a al. 2a
-Art. 59 al. 1, a
+Art. 3 al. 1
+Art. 4 al. 1, a
+Art. 5 al. 4
+Art. 10 al. 1
+Art. 11 al. 2
 
 introduit
 introduit
@@ -2228,6 +2241,10 @@ introduit
 modifié
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
 
 19-009
 19-009
@@ -2268,11 +2285,125 @@ modifié
 20-017
 20-052
 20-052
-21-012
+21-001
+21-001
+21-001
+21-001
+21-001
 
 33
+Décision
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+20.01.2021
+29.01.2021
 
 860.113
+Entrée en vigueur
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 34 al. 1
+Art. 34d al. 4
+Art. 34e al. 4
+Art. 34k al. 4
+Art. 34o al. 5
+Art. 34x al. 3
+Art. 34x al. 5
+Art. 38 al. 2
+Art. 41 al. 3
+Art. 43 al. 1
+Art. 43a al. 4
+Art. 48 al. 1
+Art. 48 al. 2
+Art. 58 al. 1
+Art. 59 al. 4
+Art. 61 al. 1
+Art. 61 al. 2
+Art. 34p al. 3
+Art. 59 al. 1, a
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-006
+21-012
+
+860.113
+
+34
 
 Tableau des modifications par disposition
 Elément
@@ -2280,7 +2411,12 @@ Elément
 Décision
 
 Texte législatif
+Art. 3 al. 1
 Art. 3 al. 3
+Art. 4 al. 1, a
+Art. 5 al. 4
+Art. 10 al. 1
+Art. 11 al. 2
 Art. 16 al. 2
 Art. 19a
 Art. 19a al. 1
@@ -2315,14 +2451,14 @@ Art. 25 al. 2
 Art. 27
 Art. 27 al. 1
 Art. 27 al. 2
-Art. 27 al. 3
-Art. 27 al. 3
-Art. 27 al. 4
-Art. 29 al. 1
-Art. 29 al. 1
 
 02.11.2011
+16.12.2020
 13.02.2019
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 16.11.2016
 16.11.2016
 21.06.2017
@@ -2357,15 +2493,15 @@ Art. 29 al. 1
 16.11.2016
 16.11.2016
 16.11.2016
-16.11.2016
-13.02.2019
-16.11.2016
-27.03.2012
-03.03.2014
 
 Entrée en vigueur
 01.01.2012
+01.03.2021
 01.04.2019
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2017
 01.01.2017
 01.08.2017
@@ -2400,18 +2536,18 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
-01.04.2019
-01.01.2017
-01.08.2012
-01.08.2014
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 modifié
@@ -2446,14 +2582,14 @@ modifié
 titre modifié
 modifié
 modifié
-modifié
-modifié
-introduit
-modifié
-modifié
 
 11-133
+21-001
 19-009
+21-001
+21-001
+21-001
+21-001
 16-083
 16-083
 17-030
@@ -2488,20 +2624,18 @@ modifié
 16-083
 16-083
 16-083
-16-083
-19-009
-16-083
-12-32
-14-33
+
+35
 
 860.113
-
-34
 
 Elément
 
 Décision
 
+Art. 27 al. 3
+Art. 27 al. 3
+Art. 27 al. 4
 Art. 29 al. 1
 Art. 29 al. 1
 Art. 29 al. 1
@@ -2509,6 +2643,8 @@ Art. 29 al. 1
 Art. 29 al. 1
 Art. 29 al. 1
 Art. 29 al. 1
+Art. 29 al. 1
+Art. 29 al. 1
 Art. 29 al. 2
 Art. 29 al. 2
 Art. 29 al. 2
@@ -2518,35 +2654,35 @@ Art. 29 al. 2
 Art. 29 al. 2
 Art. 29 al. 2
 Art. 29 al. 2
+Art. 34 al. 1
 Titre 2.3.2
 Art. 34a
 Art. 34b
 Art. 34c
 Art. 34d
+Art. 34d al. 4
 Art. 34e
+Art. 34e al. 4
 Art. 34f
 Art. 34g
 Art. 34h
 Art. 34i
 Art. 34k
+Art. 34k al. 4
 Art. 34l
 Art. 34m
 Art. 34n
 Art. 34o
+Art. 34o al. 5
 Art. 34p
+Art. 34p al. 3
 Art. 34q
-Art. 34r
-Art. 34s
-Art. 34t
-Art. 34u
-Art. 34v
-Art. 34w
-Art. 34x
-Art. 35 al. 1
-Art. 35 al. 2
-Art. 36 al. 1, c
-Art. 37 al. 2
 
+16.11.2016
+13.02.2019
+16.11.2016
+27.03.2012
+03.03.2014
 27.04.2015
 25.01.2016
 06.02.2017
@@ -2563,36 +2699,36 @@ Art. 37 al. 2
 13.02.2019
 09.10.2019
 03.02.2020
+16.12.2020
 13.02.2019
 13.02.2019
 13.02.2019
 13.02.2019
 13.02.2019
+16.12.2020
+13.02.2019
+16.12.2020
 13.02.2019
 13.02.2019
 13.02.2019
 13.02.2019
 13.02.2019
+16.12.2020
 13.02.2019
 13.02.2019
 13.02.2019
 13.02.2019
+16.12.2020
 13.02.2019
+20.01.2021
 13.02.2019
-13.02.2019
-13.02.2019
-13.02.2019
-13.02.2019
-13.02.2019
-13.02.2019
-13.02.2019
-13.02.2019
-16.11.2016
-13.02.2019
-16.11.2016
-17.03.2012
 
 Entrée en vigueur
+01.01.2017
+01.04.2019
+01.01.2017
+01.08.2012
+01.08.2014
 01.08.2015
 01.08.2016
 01.01.2017
@@ -2609,34 +2745,29 @@ Entrée en vigueur
 01.04.2019
 01.08.2019
 01.01.2020
+01.03.2021
 01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
+01.03.2021
+01.04.2019
+01.03.2021
 01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
+01.03.2021
 01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
+01.03.2021
 01.04.2019
+01.03.2021
 01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.01.2017
-01.04.2019
-01.01.2017
-01.01.2012
 
 Modification
 
@@ -2644,6 +2775,8 @@ Référence ROB
 
 modifié
 modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -2658,25 +2791,10 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -2684,9 +2802,27 @@ introduit
 introduit
 modifié
 introduit
-abrogé
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
 
+16-083
+19-009
+16-083
+12-32
+14-33
 15-38
 16-010
 17-014
@@ -2703,45 +2839,53 @@ modifié
 19-009
 19-053
 20-017
+21-001
 19-009
 19-009
 19-009
 19-009
 19-009
+21-001
+19-009
+21-001
 19-009
 19-009
 19-009
 19-009
 19-009
+21-001
 19-009
 19-009
 19-009
 19-009
+21-001
 19-009
+21-006
 19-009
-19-009
-19-009
-19-009
-19-009
-19-009
-19-009
-19-009
-19-009
-16-083
-19-009
-16-083
-12-32
-
-35
 
 860.113
+
+36
 
 Elément
 
 Décision
 
+Art. 34r
+Art. 34s
+Art. 34t
+Art. 34u
+Art. 34v
+Art. 34w
+Art. 34x
+Art. 34x al. 3
+Art. 34x al. 5
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 36 al. 1, c
 Art. 37 al. 2
 Art. 37 al. 2
+Art. 37 al. 2
 Art. 37 al. 2, a
 Art. 37 al. 2, a
 Art. 37 al. 2, a
@@ -2752,10 +2896,17 @@ Art. 37 al. 2, b
 Art. 37 al. 2, b
 Art. 37 al. 2, b
 Art. 37 al. 2, b
+Art. 38 al. 2
+Art. 41 al. 3
+Art. 43 al. 1
 Art. 43a
 Art. 43a al. 2
 Art. 43a al. 2a
+Art. 43a al. 4
 Art. 47 al. 1, c
+Art. 48 al. 1
+Art. 48 al. 2
+Art. 58 al. 1
 Art. 59 al. 1
 Art. 59 al. 1, a
 Art. 59 al. 1, a
@@ -2764,7 +2915,204 @@ Art. 59 al. 1, a
 Art. 59 al. 1, a
 Art. 59 al. 1, a
 Art. 59 al. 1, a
+
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+13.02.2019
+16.12.2020
+16.12.2020
+16.11.2016
+13.02.2019
+16.11.2016
+17.03.2012
+03.03.2014
+27.04.2015
+25.01.2016
+06.02.2017
+09.02.2018
+08.02.2019
+03.02.2020
+25.01.2016
+06.02.2017
+09.02.2018
+08.02.2019
+03.02.2020
+16.12.2020
+16.12.2020
+16.12.2020
+13.02.2019
+20.05.2020
+20.05.2020
+16.12.2020
+16.11.2016
+16.12.2020
+16.12.2020
+16.12.2020
+03.03.2014
+27.04.2015
+25.01.2016
+06.02.2017
+09.02.2018
+08.02.2019
+03.02.2020
+29.01.2021
+
+Entrée en vigueur
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.03.2021
+01.03.2021
+01.01.2017
+01.04.2019
+01.01.2017
+01.01.2012
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.03.2021
+01.03.2021
+01.03.2021
+01.04.2019
+01.08.2020
+01.08.2020
+01.03.2021
+01.01.2017
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+19-009
+21-001
+21-001
+16-083
+19-009
+16-083
+12-32
+14-33
+15-38
+16-010
+17-014
+18-017
+19-005
+20-017
+16-010
+17-014
+18-017
+19-005
+20-017
+21-001
+21-001
+21-001
+19-009
+20-052
+20-052
+21-001
+16-083
+21-001
+21-001
+21-001
+14-33
+15-38
+16-010
+17-014
+18-017
+19-005
+20-017
+21-012
+
+37
+
+860.113
+
+Elément
+
+Décision
+
+Art. 59 al. 4
 Art. 60
+Art. 61 al. 1
+Art. 61 al. 2
 Titre T1
 Art. T1-1
 Titre T2
@@ -2781,31 +3129,10 @@ Titre T5
 Art. T5-1
 Annexe 1a
 
-03.03.2014
-27.04.2015
-25.01.2016
-06.02.2017
-09.02.2018
-08.02.2019
-03.02.2020
-25.01.2016
-06.02.2017
-09.02.2018
-08.02.2019
-03.02.2020
-13.02.2019
-20.05.2020
-20.05.2020
-16.11.2016
-03.03.2014
-27.04.2015
-25.01.2016
-06.02.2017
-09.02.2018
-08.02.2019
-03.02.2020
-29.01.2021
+16.12.2020
 13.12.2017
+16.12.2020
+16.12.2020
 16.11.2016
 16.11.2016
 06.02.2017
@@ -2823,31 +3150,10 @@ Annexe 1a
 13.02.2019
 
 Entrée en vigueur
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
+01.03.2021
 01.01.2019
-01.01.2020
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.04.2019
-01.08.2020
-01.08.2020
-01.01.2017
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2019
+01.03.2021
+01.03.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2869,30 +3175,9 @@ Modification
 Référence ROB
 
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 abrogé
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -2909,31 +3194,10 @@ introduit
 introduit
 introduit
 
-14-33
-15-38
-16-010
-17-014
-18-017
-19-005
-20-017
-16-010
-17-014
-18-017
-19-005
-20-017
-19-009
-20-052
-20-052
-16-083
-14-33
-15-38
-16-010
-17-014
-18-017
-19-005
-20-017
-21-012
+21-001
 17-071
+21-001
+21-001
 16-083
 16-083
 17-014
