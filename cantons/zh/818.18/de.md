@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.18"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-10"
-source: "https://www.lexfind.ch/tolv/193917/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32851"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Einrichtungen
 zeitbetriebe sowie Betriebe mit personenbezogenen Dienstleistungen,
 müssen zwischen 22.00 und 06.00 Uhr geschlossen bleiben.
 
-1. 1. 21 - 111
+1. 4. 21 - 112
 
 1
 
@@ -67,9 +67,9 @@ Menschenansammlungen
 im öffentlichen
 Raum
 
-§ 7.7 Menschenansammlungen sowie politische und zivilgesellschaftliche Kundgebungen und Unterschriftensammlungen mit mehr
-als zehn Personen im öffentlichen Raum, namentlich auf Strassen, auf
-öffentlichen Plätzen, auf Spazierwegen und in Parkanlagen, sind verboten.
+§ 7.10 Menschenansammlungen sowie politische und zivilgesellschaftliche Kundgebungen und Unterschriftensammlungen mit mehr
+als fünfzehn Personen im öffentlichen Raum, namentlich auf Strassen,
+auf öffentlichen Plätzen, auf Spazierwegen und in Parkanlagen, sind verboten.
 
 Verbot von
 Sonntagsund Feiertagsverkauf
@@ -88,8 +88,8 @@ vergleichbare Darbietungen, die im öffentlichen Raum Menschenansammlungen verur
 1
 
 OS 75, 403; Begründung siehe ABl 2020-08-26.
-Inkrafttreten: 27. August 2020. Die Verordnung gilt bis zum 28. Februar 2021
-(ABl 2021-01-15).
+Inkrafttreten: 27. August 2020. Die Verordnung gilt bis zum 30. April 2021
+(ABl 2021-03-23).
 3 LS 822.4.
 4 SR 818.101.
 5 SR 818.101.26.
@@ -101,6 +101,8 @@ In Kraft seit 10. Dezember 2020.
 Kraft seit 10. Dezember 2020.
 9 Aufgehoben durch RRB vom 8. Dezember 2020 (OS 75, 547; ABl 2020-12-09).
 In Kraft seit 10. Dezember 2020.
+10 Fassung gemäss RRB vom 24. Februar 2021 (OS 76, 64; ABl 2021-02-26). In
+Kraft seit 1. März 2021.
 2
 
 2
