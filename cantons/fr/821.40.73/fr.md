@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2021-02-22"
-source: "https://www.lexfind.ch/tolv/199381/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200522/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Ordonnance relative aux mesures cantonales pour freiner la
 propagation du coronavirus
-du 10.11.2020 (version entrée en vigueur le 22.02.2021)
+du 10.11.2020 (version entrée en vigueur le 01.03.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
@@ -246,8 +246,9 @@ Art. 11
 Autres formations et cours
 1
 Conformément à l'ordonnance fédérale COVID-19 situation particulière,
-l'enseignement en présentiel est interdit pour les personnes de plus de 16 ans,
-y compris dans le domaine des loisirs. L'enseignement peut être donné à distance.
+l'enseignement en présentiel est interdit pour les personnes nées en 2000 ou
+avant, y compris dans le domaine des loisirs. L'enseignement peut être donné
+à distance.
 2
 En cas d'impossibilité d'assurer un enseignement à distance et si les activités
 didactiques sont indispensables à la filière de formation certifiante et considérées comme essentielles (sécurité et secours, santé, social et intégration), l'enseignement peut se dérouler en présentiel avec 30 participants et participantes
@@ -256,77 +257,18 @@ au maximum et moyennant le port du masque facial et le respect de la distance in
 Les leçons particulières et individuelles demeurent autorisées.
 4
 Des dérogations peuvent être octroyées en application de l'article 7 de l'ordonnance fédérale COVID-19 situation particulière.
+Art. 12
 
+…
 6
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 
-Art. 12
-Mesures relatives aux activités sportives et de danse
-1
-Les personnes de moins de 16 ans peuvent pratiquer la danse et tous les
-types d'activités sportives, sans aucune restriction et sans port du masque facial.
-2
-Pour les personnes de plus de 16 ans, les activités sportives et de danse im pliquant un contact physique (p. ex. football, hockey, basketball, sports de
-combat, danse sportive) sont interdites. Pour ces disciplines, les entraînements individuels sans contact physique sont autorisés et les exercices techniques en groupe sans contact physique sont autorisés en extérieur seulement.
-3
-Les activités sportives d'entraînement en plein air sans contact physique, à
-l'exclusion des compétitions, à titre individuel ou en groupes de 5 personnes
-au maximum sont autorisées.
-a) …
-b) …
-4
-Le port du masque facial n'est pas obligatoire lorsque l'activité sportive autorisée se déroule en extérieur. Sont réservés les plans de protection relatifs
-aux domaines skiables et aux sports de neige.
-5
-Les activités sportives, notamment les activités d'entraînement et les compétitions, sont autorisées, également en intérieur, pour:
-a) les sportifs et sportives de haut niveau appartenant à l'un des cadres nationaux ou l'une des équipes nationales d'une fédération sportive nationale et s'entraînant à titre individuel, en groupes d'au maximum 15 personnes ou dans des équipes de compétition fixes;
-b) les équipes appartenant à une ligue majoritairement professionnelle.
-6
-Les cours d'éducation physique dispensés dans le cadre scolaire sont réservés, moyennant le port du masque facial, sauf en extérieur, et le respect des
-règles relatives aux sports de contact. Un plan de protection est obligatoire.
-7
-Les leçons particulières et individuelles en extérieur demeurent autorisées.
-8
-…
 Art. 13
 
-Mesures relatives aux activités dans le domaine de la culture
-(musique, chant et théâtre)
-1
-Les personnes de moins de 16 ans peuvent pratiquer toutes les activités
-culturelles, sauf le chant, sans aucune restriction et sans port du masque facial.
-
-7
-
-821.40.73
-
-COVID-19, mesures cantonales – O
-
-Dans le domaine de la culture, les activités suivantes, y compris l'utilisation
-des installations et établissements nécessaires à cette fin, sont autorisées:
-a) dans le domaine non professionnel:
-1.
-les répétitions effectuées à titre individuel après 16 ans;
-2.
-les répétitions en groupe d'au maximum 5 personnes de plus de 16
-ans si les personnes concernées portent un masque facial et respectent la distance interpersonnelle; elles peuvent renoncer au
-masque facial dans de grands locaux, à condition que des règles
-supplémentaires en matière de distance interpersonnelle et la limitation des capacités soient appliquées;
-b) dans le domaine professionnel: les répétitions d'artistes ou d'ensembles
-ainsi que les concerts et représentations sans public.
-2a
-Les représentations et spectacles sont interdits dans le domaine non professionnel.
-3
-Les activités de répétition exercées par des chœurs ou impliquant des chanteurs et chanteuses ne sont autorisées que pour les professionnels et si des
-mesures de protection spécifiques sont mises en place.
-4
-Les leçons particulières et individuelles demeurent autorisées.
-5
-La pratique du chant dans les classes primaires de 1H à 8H est autorisée.
-2
+…
 
 Art. 13a Dérogations
 1
@@ -341,7 +283,7 @@ conduite et des Directions concernées.
 Art. 14
 Durée de validité
 1
-Les présentes mesures portent effet jusqu'au 28 février 2021. En fonction de
+Les présentes mesures portent effet jusqu'au 31 mars 2021. En fonction de
 la situation sanitaire, elles peuvent être adaptées ou leur durée de validité,
 prolongée. Sont réservées les éventuelles mesures ultérieures prévues par le
 droit fédéral.
@@ -350,7 +292,7 @@ Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020,
 publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures
 cantonales pour freiner la propagation du coronavirus.
 
-8
+7
 
 821.40.73
 
@@ -437,6 +379,8 @@ Art. 14 al. 1
 Art. 2 al. 1
 Art. 2 al. 1a
 Art. 2 al. 2, c)
+Art. 2a
+Art. 3a al. 2
 Art. 3b al. 1, j)
 Art. 3b al. 1, k)
 Art. 3b al. 1, l)
@@ -456,8 +400,6 @@ Art. 13 al. 2, a), 1.
 Art. 13 al. 2, a), 2.
 Art. 13 al. 2, b)
 Art. 13 al. 2a
-Art. 2a
-Art. 3a al. 2
 Art. 2 al. 2, a)
 
 Type de
@@ -489,6 +431,8 @@ modifié
 modifié
 introduit
 modifié
+introduit
+modifié
 modifié
 abrogé
 abrogé
@@ -508,8 +452,6 @@ modifié
 modifié
 modifié
 introduit
-introduit
-modifié
 modifié
 
 Entrée en
@@ -541,30 +483,30 @@ vigueur
 18.12.2020
 18.12.2020
 18.12.2020
-18.12.2020
-19.12.2020
-19.12.2020
-19.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
 12.12.2020
 12.12.2020
+18.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
 27.12.2020
 
-9
+8
 
 Source (ROF depuis 2002)
 2020_145
@@ -613,8 +555,8 @@ Source (ROF depuis 2002)
 2020_180
 2020_180
 2020_180
-ROF 2020_180
-ROF 2020_180
+2020_180
+2020_180
 2020_186
 
 821.40.73
@@ -670,6 +612,10 @@ Elément touché
 19.01.2021
 08.02.2021
 08.02.2021
+02.03.2021
+02.03.2021
+02.03.2021
+02.03.2021
 
 Art. 2a
 Art. 3a al. 1
@@ -717,6 +663,10 @@ Art. 13 al. 1
 Art. 14 al. 1
 Art. 6 al. 1
 Art. 7 al. 3
+Art. 11 al. 1
+Art. 12
+Art. 13
+Art. 14 al. 1
 
 Type de
 modification
@@ -766,8 +716,10 @@ modifié
 modifié
 modifié
 modifié
-
-10
+modifié
+abrogé
+abrogé
+modifié
 
 Entrée en
 vigueur
@@ -817,6 +769,12 @@ vigueur
 19.01.2021
 22.02.2021
 22.02.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
+9
 
 Source (ROF depuis 2002)
 2020_186
@@ -865,6 +823,10 @@ Source (ROF depuis 2002)
 2021_006
 2021_014
 2021_014
+2021_028
+2021_028
+2021_028
+2021_028
 
 821.40.73
 
@@ -1024,7 +986,7 @@ Adoption
 14.12.2020
 22.12.2020
 
-11
+10
 
 Entrée en
 vigueur
@@ -1096,12 +1058,12 @@ Source (ROF depuis 2002)
 2021_006
 2021_006
 2021_006
-ROF 2020_180
+2020_180
 2020_186
 2020_173
 2020_173
 2020_186
-ROF 2020_180
+2020_180
 2020_186
 2020_186
 2021_001
@@ -1148,6 +1110,8 @@ Art. 4 al. 1
 Art. 6 al. 1
 Art. 7 al. 3
 Art. 11 al. 1
+Art. 11 al. 1
+Art. 12
 Art. 12 al. 1
 Art. 12 al. 1
 Art. 12 al. 2
@@ -1162,6 +1126,7 @@ Art. 12 al. 5
 Art. 12 al. 6
 Art. 12 al. 7
 Art. 12 al. 8
+Art. 13
 Art. 13 al. 1
 Art. 13 al. 1
 Art. 13 al. 2, a), 1.
@@ -1174,6 +1139,7 @@ Art. 13 al. 5
 Art. 13a
 Art. 13a al. 1
 Art. 13a al. 2
+Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
@@ -1198,6 +1164,8 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+modifié
 modifié
 modifié
 modifié
@@ -1211,6 +1179,7 @@ modifié
 modifié
 modifié
 abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -1223,6 +1192,7 @@ introduit
 introduit
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1245,6 +1215,8 @@ Adoption
 08.02.2021
 08.02.2021
 06.01.2021
+02.03.2021
+02.03.2021
 14.12.2020
 19.01.2021
 14.12.2020
@@ -1259,6 +1231,7 @@ Adoption
 06.01.2021
 06.01.2021
 06.01.2021
+02.03.2021
 14.12.2020
 19.01.2021
 14.12.2020
@@ -1276,8 +1249,9 @@ Adoption
 22.12.2020
 06.01.2021
 19.01.2021
+02.03.2021
 
-12
+11
 
 Entrée en
 vigueur
@@ -1296,6 +1270,8 @@ vigueur
 22.02.2021
 22.02.2021
 09.01.2021
+01.03.2021
+01.03.2021
 18.12.2020
 19.01.2021
 18.12.2020
@@ -1310,6 +1286,7 @@ vigueur
 09.01.2021
 09.01.2021
 09.01.2021
+01.03.2021
 18.12.2020
 19.01.2021
 18.12.2020
@@ -1327,6 +1304,7 @@ vigueur
 27.12.2020
 09.01.2021
 19.01.2021
+01.03.2021
 
 Source (ROF depuis 2002)
 2021_001
@@ -1344,6 +1322,8 @@ Source (ROF depuis 2002)
 2021_014
 2021_014
 2021_001
+2021_028
+2021_028
 2020_180
 2021_006
 2020_180
@@ -1358,6 +1338,7 @@ Source (ROF depuis 2002)
 2021_001
 2021_001
 2021_001
+2021_028
 2020_180
 2021_006
 2020_180
@@ -1375,3 +1356,4 @@ Source (ROF depuis 2002)
 2020_186
 2021_001
 2021_006
+2021_028

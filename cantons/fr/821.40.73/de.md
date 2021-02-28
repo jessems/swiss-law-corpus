@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2021-02-22"
-source: "https://www.lexfind.ch/tolv/199381/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200522/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Verordnung über kantonale Massnahmen zur Eindämmung
 der Ausbreitung des Coronavirus
-vom 10.11.2020 (Fassung in Kraft getreten am 22.02.2021)
+vom 10.11.2020 (Fassung in Kraft getreten am 01.03.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz; EpG);
@@ -254,8 +254,8 @@ gemäss der Gesetzgebung über den Finanzhaushalt des Staates.
 Art. 11
 Andere Bildungsgänge und Kurse
 1
-Gemäss der COVID-19-Verordnung besondere Lage des Bundes ist Präsenzunterricht für Personen ab 16 Jahren verboten, auch im Freizeitbereich.
-Fernunterricht ist möglich.
+Gemäss der COVID-19-Verordnung besondere Lage des Bundes ist Präsenzunterricht für Personen mit Jahrgang 2000 oder älter verboten, auch im
+Freizeitbereich. Fernunterricht ist möglich.
 
 6
 
@@ -276,75 +276,13 @@ des Bundes können Ausnahmen bewilligt werden.
 2
 
 Art. 12
-Massnahmen in den Bereichen sportliche Aktivitäten und Tanz
-1
-Personen unter 16 Jahren dürfen ohne Einschränkung und ohne Gesichtsmaske tanzen und alle übrigen Sportarten ausüben.
-2
-Für Personen ab 16 Jahren sind Tanzen und Sportarten mit Körperkontakt
-(z. B. Fussball, Hockey, Basketball, Kampfsport, Tanzsport) verboten. Bei
-diesen Sportarten sind individuelle Trainings ohne Körperkontakt erlaubt und
-Technikübungen in Gruppen ohne Körperkontakt sind nur im Freien gestattet.
-3
-Sporttrainings im Freien ohne Körperkontakt, mit Ausnahme von Wettkämpfen, sind einzeln und in Gruppen von bis zu 5 Personen erlaubt.
-a) …
-b) …
-4
-Auf das Tragen einer Gesichtsmaske kann verzichtet werden, wenn die
-sportliche Aktivität im Freien stattfindet. Die Schutzkonzepte für Skigebiete
-und Wintersportarten bleiben vorbehalten.
-5
-Sportliche Aktivitäten, namentlich Trainings und Wettkämpfe, sind auch
-drinnen erlaubt für:
-a) Leistungssportlerinnen und -sportler, die dem nationalen Kader oder
-dem Nationalteam eines nationalen Sportverbands angehören und die
-als Einzelpersonen, in Gruppen bis zu 15 Personen oder als beständige
-Wettkampfteams trainieren;
-b) Teams, die einer Liga mit überwiegend professionellem Spielbetrieb
-angehören.
-6
-Vorbehalten bleibt der Turn- und Sportunterricht im schulischen Rahmen,
-sofern Gesichtsmasken getragen werden (ausser im Freien) und die Regeln zu
-den Sportarten mit Körperkontakt eingehalten werden. Ein Schutzkonzept ist
-obligatorisch.
-7
-Privat- und Einzellektionen im Freien sind weiterhin erlaubt.
-8
+
 …
-7
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
 
 Art. 13
 
-Massnahmen bei Aktivitäten im Kulturbereich (Musik, Gesang
-und Theater)
-1
-Personen unter 16 Jahren dürfen alle kulturellen Aktivitäten ausser Singen
-ohne Einschränkung und ohne Gesichtsmaske ausüben.
-2
-Im Kulturbereich sind folgende Aktivitäten zulässig, einschliesslich der
-Nutzung der hierfür notwendigen Einrichtungen und Betriebe:
-a) im nichtprofessionellen Bereich:
-1.
-Proben von Einzelpersonen ab 16 Jahren;
-2.
-Proben in Gruppen bis zu 5 Personen ab 16 Jahren, wenn eine Gesichtsmaske getragen und der Abstand zwischen den Personen
-eingehalten wird; auf das Tragen einer Gesichtsmaske kann in
-grossen Räumen verzichtet werden, wenn zusätzliche Abstandsvorgaben und Kapazitätsbeschränkungen gelten;
-b) im professionellen Bereich: Proben von Künstlerinnen und Künstlern
-oder Ensembles sowie Konzerte und Aufführungen ohne Publikum.
-2a
-Im nichtprofessionellen Bereich sind Vorstellungen und Aufführungen verboten.
-3
-Proben von Chören oder solche mit Sängerinnen und Sängern sind nur für
-professionelle Künstlerinnen und Künstler zulässig und nur, wenn spezifische
-Schutzmassnahmen umgesetzt werden.
-4
-Privat- und Einzellektionen sind weiterhin erlaubt.
-5
-In den Primarklassen der 1H bis 8H ist Singen erlaubt.
+…
+
 Art. 13a Abweichungen
 1
 Erleichterungen nach Artikel 7 der COVID-19-Verordnung besondere Lage
@@ -355,22 +293,14 @@ und der betroffenen Direktionen Abweichungen von den Massnahmen gemäss dieser V
 Art. 14
 Geltungsdauer
 1
-Diese Massnahmen gelten bis 28. Februar 2021. Je nach gesundheitlicher
-Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer
+Diese Massnahmen gelten bis 31. März 2021. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer
 verlängert werden. Allfällige spätere bundesrechtliche Massnahmen bleiben
 vorbehalten.
-
-8
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
+2
 Sie ersetzen die Massnahmen gemäss Beschluss vom 3. November 2020
 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus, der im Amtsblatt vom 6. November 2020 veröffentlicht wurde.
-2
 
-9
+7
 
 821.40.73
 
@@ -456,6 +386,8 @@ Art. 14 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1a
 Art. 2 Abs. 2, c)
+Art. 2a
+Art. 3a Abs. 2
 Art. 3b Abs. 1, j)
 Art. 3b Abs. 1, k)
 Art. 3b Abs. 1, l)
@@ -475,8 +407,6 @@ Art. 13 Abs. 2, a), 1.
 Art. 13 Abs. 2, a), 2.
 Art. 13 Abs. 2, b)
 Art. 13 Abs. 2a
-Art. 2a
-Art. 3a Abs. 2
 Art. 2 Abs. 2, a)
 Art. 2a
 
@@ -508,6 +438,8 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -527,12 +459,10 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
 geändert
 aufgehoben
 
-10
+8
 
 Inkrafttreten
 10.11.2020
@@ -562,27 +492,27 @@ Inkrafttreten
 18.12.2020
 18.12.2020
 18.12.2020
-18.12.2020
-19.12.2020
-19.12.2020
-19.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
 12.12.2020
 12.12.2020
+18.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
 27.12.2020
 27.12.2020
 
@@ -633,8 +563,8 @@ Quelle (ASF seit 2002)
 2020_180
 2020_180
 2020_180
-ROF 2020_180
-ROF 2020_180
+2020_180
+2020_180
 2020_186
 2020_186
 
@@ -687,6 +617,10 @@ Beschluss
 19.01.2021
 08.02.2021
 08.02.2021
+02.03.2021
+02.03.2021
+02.03.2021
+02.03.2021
 
 Berührtes Element
 Art. 3a Abs. 1
@@ -734,6 +668,10 @@ Art. 13 Abs. 1
 Art. 14 Abs. 1
 Art. 6 Abs. 1
 Art. 7 Abs. 3
+Art. 11 Abs. 1
+Art. 12
+Art. 13
+Art. 14 Abs. 1
 
 Änderungstyp
 geändert
@@ -781,8 +719,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 
-11
+9
 
 Inkrafttreten
 27.12.2020
@@ -830,6 +772,10 @@ Inkrafttreten
 19.01.2021
 22.02.2021
 22.02.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Quelle (ASF seit 2002)
 2020_186
@@ -877,6 +823,10 @@ Quelle (ASF seit 2002)
 2021_006
 2021_014
 2021_014
+2021_028
+2021_028
+2021_028
+2021_028
 
 821.40.73
 
@@ -1038,7 +988,7 @@ Beschluss
 22.12.2020
 06.01.2021
 
-12
+10
 
 Inkrafttreten
 10.11.2020
@@ -1110,12 +1060,12 @@ Quelle (ASF seit 2002)
 2021_006
 2021_006
 2021_006
-ROF 2020_180
+2020_180
 2020_186
 2020_173
 2020_173
 2020_186
-ROF 2020_180
+2020_180
 2020_186
 2020_186
 2021_001
@@ -1162,6 +1112,8 @@ Art. 4 Abs. 1
 Art. 6 Abs. 1
 Art. 7 Abs. 3
 Art. 11 Abs. 1
+Art. 11 Abs. 1
+Art. 12
 Art. 12 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 2
@@ -1176,6 +1128,7 @@ Art. 12 Abs. 5
 Art. 12 Abs. 6
 Art. 12 Abs. 7
 Art. 12 Abs. 8
+Art. 13
 Art. 13 Abs. 1
 Art. 13 Abs. 1
 Art. 13 Abs. 2, a), 1.
@@ -1188,6 +1141,7 @@ Art. 13 Abs. 5
 Art. 13a
 Art. 13a Abs. 1
 Art. 13a Abs. 2
+Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
@@ -1210,6 +1164,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1223,6 +1179,7 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1235,6 +1192,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1256,6 +1214,8 @@ Beschluss
 08.02.2021
 08.02.2021
 06.01.2021
+02.03.2021
+02.03.2021
 14.12.2020
 19.01.2021
 14.12.2020
@@ -1270,6 +1230,7 @@ Beschluss
 06.01.2021
 06.01.2021
 06.01.2021
+02.03.2021
 14.12.2020
 19.01.2021
 14.12.2020
@@ -1287,8 +1248,9 @@ Beschluss
 22.12.2020
 06.01.2021
 19.01.2021
+02.03.2021
 
-13
+11
 
 Inkrafttreten
 27.12.2020
@@ -1305,6 +1267,8 @@ Inkrafttreten
 22.02.2021
 22.02.2021
 09.01.2021
+01.03.2021
+01.03.2021
 18.12.2020
 19.01.2021
 18.12.2020
@@ -1319,6 +1283,7 @@ Inkrafttreten
 09.01.2021
 09.01.2021
 09.01.2021
+01.03.2021
 18.12.2020
 19.01.2021
 18.12.2020
@@ -1336,6 +1301,7 @@ Inkrafttreten
 27.12.2020
 09.01.2021
 19.01.2021
+01.03.2021
 
 Quelle (ASF seit 2002)
 2020_186
@@ -1352,6 +1318,8 @@ Quelle (ASF seit 2002)
 2021_014
 2021_014
 2021_001
+2021_028
+2021_028
 2020_180
 2021_006
 2020_180
@@ -1366,6 +1334,7 @@ Quelle (ASF seit 2002)
 2021_001
 2021_001
 2021_001
+2021_028
 2020_180
 2021_006
 2020_180
@@ -1383,3 +1352,4 @@ Quelle (ASF seit 2002)
 2020_186
 2021_001
 2021_006
+2021_028
