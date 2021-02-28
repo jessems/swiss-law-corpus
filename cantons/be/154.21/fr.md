@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192532/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200136/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.01.2021)
+du 22.02.1995 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -2834,6 +2834,12 @@ Annexe 05C
 Annexe 04B
 Annexe 05A
 
+20.01.2021
+
+01.03.2021
+
+Annexe 06
+
 Titre et contenu
 modifiés
 Titre et contenu
@@ -2861,6 +2867,7 @@ Contenu modifié
 Contenu modifié
 Titre et contenu
 modifiés
+Contenu modifié
 
 19-062
 19-062
@@ -2880,6 +2887,7 @@ modifiés
 19-084
 20-066
 20-133
+21-006
 
 154.21
 
@@ -4413,6 +4421,7 @@ Annexe 06
 Annexe 06
 Annexe 06
 Annexe 06
+Annexe 06
 Annexe 07
 Annexe 07
 Annexe 07
@@ -4440,6 +4449,7 @@ Annexe 07
 21.05.2014
 05.11.2014
 16.09.2015
+20.01.2021
 09.08.1995
 09.10.1996
 18.12.1996
@@ -4468,6 +4478,7 @@ Entrée en vigueur
 01.08.2014
 01.01.2015
 01.01.2016
+01.03.2021
 01.10.1995
 01.01.1997
 01.04.1997
@@ -4504,7 +4515,6 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
-Annexe 08
 
 17.09.1997
 21.01.1998
@@ -4522,7 +4532,6 @@ Annexe 08
 14.10.2009
 22.09.2010
 24.11.2010
-04.05.2011
 
 01.01.1998
 01.04.1998
@@ -4540,12 +4549,12 @@ Annexe 08
 01.01.2010
 01.01.2011
 01.02.2011
-01.08.2011
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4589,7 +4598,6 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 
 04-86
 05-35
@@ -4598,6 +4606,7 @@ Contenu modifié
 14-52
 14-109
 15-64
+21-006
 95-48
 96-85
 97-16
@@ -4633,7 +4642,6 @@ Contenu modifié
 09-118
 10-76
 10-104
-11-44
 
 154.21
 
@@ -4656,6 +4664,7 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -4671,6 +4680,7 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+04.05.2011
 26.10.2011
 09.11.2011
 25.01.2012
@@ -4700,6 +4710,7 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.08.2011
 01.01.2012
 01.01.2012
 01.04.2012
@@ -4743,6 +4754,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 Titre modifié
 Contenu modifié
 abrogé
@@ -4760,6 +4772,7 @@ Contenu modifié
 introduit
 Contenu modifié
 
+11-44
 11-125
 11-134
 12-22
@@ -9374,12 +9387,12 @@ d'utilité publique ou de bienfaisance.
 154.21-A6
 
 Annexe 6: Emoluments de la Direction des finances
-(état au 01.01.2016)
+(état au 01.03.2021)
 
-Les émoluments suivants sont exprimés en points. Leur équivalent en francs
-est obtenu en multipliant le nombre de points par la valeur du point indiquée à
-l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
-régis par l'article 8 de la partie générale.
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article
+4 de la partie générale. Les émoluments fixés en fonction du temps sont régis
+par l'article 8 de la partie générale.
 Points
 1.
 1.1
@@ -9405,11 +9418,14 @@ Points
 4.
 4.1
 
+1
+
+RS 211.412.11
+
 Administration des finances
 Décisions concernant la péréquation financière directe
 Prestations extraordinaires du service des statistiques
-Publications de la section Péréquation financière en matière de
-statistiques
+Publications de la section Péréquation financière en matière de statistiques
 Intendance des impôts
 Décisions de sursis en matière fiscale
 Décisions et avis préalables en matière fiscale
@@ -9423,17 +9439,16 @@ Prestations de services informatiques extraordinaires
 Attestation officielle en vue de l'exécution d'une convention de
 double imposition certifiant que les conditions requises pour l'assujettissement illimité sont remplies
 Estimation officielle de la valeur de rendement selon l'article 87 de
-la loi fédérale sur le droit foncier rural
+la loi fédérale sur le droit foncier rural 1
 Rappel en procédure d’encaissement
 Office du personnel
-Etablir des statistiques et préparer des rapports concernant les
-traitements, les allocations sociales, etc.
+Etablir des statistiques et préparer des rapports concernant les traitements, les allocations sociales, etc.
 Effectuer de fastidieux calculs de traitement rétrospectifs ou prospectifs
 Effectuer des évaluations informatiques
 Fournir des conseils en matière d'informatique dans le domaine du
 personnel
 Office d'informatique et d'organisation
-Matériel de travail et de formation tel que brochures, guides, programmes, disquettes, etc.
+Matériel de travail et de formation tel que brochures, guides, programmes, etc.
 
 gratuit
 selon le temps requis
@@ -9460,36 +9475,43 @@ selon le temps requis
 
 2
 
+154.21-A6
+
 4.2
 4.2.1
-
 4.2.2
 
+4.2.2a
+
 4.2.3
+
 4.2.4
 4.3
 5.
 
-154.21-A6
-
-Services en matière de tenue des registres
+Services selon l’article 40, alinéa 3 O GERES (RSB 152.051)
 Communication de données des registres sous forme de liste
-simple, triée par attributs et éventuellement sous forme d'échantillon prélevé au hasard
-Communication de données des registres sous forme de liste
-complexe, triée par groupes de données (stratifiés selon un attribut)
-Communication de données des registres sous forme de liste
-programmée avec sélection par groupes de données (stratifiés
-selon plusieurs attributs)
-Autres services en matière de tenue des registres
+simple, triée par caractères, par liste
+Communication de données des registres sous forme de liste complexe, triée par groupes de données et classée par caractère, par
+liste
+Communication de données des registres en procédure d’appel ou
+d’annonce, par compte d’utilisateur et par an (hors coûts externes,
+qui sont facturés en plus)
+Communication de données des registres sous forme de liste programmée avec sélection par groupes de données et classée selon
+plusieurs caractères (hors coûts externes, qui sont facturés en
+plus)
+Autres services en matière de tenue des registres (hors coûts externes, qui sont facturés en plus)
 Certificat au sens de l'article 20, alinéa 2 de l'ordonnance sur les
 marchés publics (OCMP; RSB 731.21)
 ...
 
 1500
-
 3300
 
+1500
+
 selon le temps requis
+
 selon le temps requis
 100
 
