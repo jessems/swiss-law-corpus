@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "940.12"
 title: "Verordnung zum Wirtschafts- und Arbeitsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/940.12/versions/4441/show_as_json"
+version: "2021-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/940.12/versions/5064/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16487"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Wirtschafts- und Arbeitsgesetz
 
 (VWAG)
 
-Vom 22.09.2015 (Stand 01.01.2016)
+Vom 22.09.2015 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -242,6 +242,16 @@ beschliesst:
 
 <sup>3</sup> Die stellvertretende Person ist berechtigt und verpflichtet, in allen Bereichen der Betriebsführung selbständig zu handeln.
 
+## 2.5. Kleinspiele\*
+
+###### § 22<sup>bis</sup>\* Altersgrenze (G § 38)
+
+<sup>1</sup> Minderjährige sind zu bewilligungspflichtigen Kleinspielen nicht zugelassen.
+
+<sup>2</sup> Die Bewilligungsbehörde kann die Altersgrenze herabsetzen oder ganz aufheben. Massgebend ist das Gefährdungspotenzial des Spiels in Bezug auf Spielsucht und unangemessene Spieleinsätze.
+
+<sup>3</sup> Bei kleinen Pokerturnieren darf die Bewilligungsbehörde die Altersgrenze nicht unter 16 Jahre herabsetzen.
+
 # 3. Wirtschaftsförderung
 
 ## 3.1. Allgemeine Wirtschaftsförderung
@@ -343,9 +353,26 @@ beschliesst:
 
 ### 3.1.3. Durchführung
 
+#### 3.1.3.1 Allgemeines\*
+
 ###### § 34 Auskünfte und Unterlagen (G § 71)
 
 <sup>1</sup> Die Gesuchsteller haben sämtliche für die Beurteilung des Gesuches notwendigen Auskünfte zu erteilen und alle benötigten Unterlagen gemäss den Vorgaben der Wirtschaftsförderungsstelle einzureichen.
+
+#### 3.1.3.2. Transparenz\*
+
+###### § 34<sup>bis</sup>\* Förderungsmassnahmen (G § 71)
+
+<sup>1</sup> Einmal jährlich werden veröffentlicht:
+
+- a) Einmalige Förderungsmassnahmen der Fachstelle Standortförderung im Berichtsjahr in der Höhe von 5'000 Franken und mehr, unter Angabe der Empfängerin oder des Empfängers sowie der Beitragshöhe;
+- b) jährlich wiederkehrende Förderungsmassnahmen der Fachstelle Standortförderung, die im Berichtsjahr in der Höhe von 5'000 Franken und mehr ausgerichtet werden, unter Angabe der Empfängerin oder des Empfängers sowie der Beitragshöhe und Beitragsdauer.
+
+###### § 34<sup>ter</sup>\* Steuererleichterungen (G § 71)
+
+<sup>1</sup> Bewilligte Anträge auf Steuererleichterung im Berichtsjahr werden, unter Angabe der Empfängerin oder des Empfängers, des Standortes, des Erleichterungssatzes und der Dauer der Steuererleichterung sowie der Anzahl Arbeitsplätze, die dadurch geschaffen oder neu ausgerichtet werden sollen, einmal jährlich veröffentlicht.
+
+#### 3.1.3.3 Finanzierung\*
 
 ###### § 35 Rückstellungen (G § 72)
 
@@ -401,21 +428,28 @@ beschliesst:
 - b) gastwirtschaftliche Tätigkeiten;
 - c) Handel mit alkoholhaltigen Getränken;
 - d) Sexarbeit;
-- e) Lotterie und Geschicklichkeitsspiele;
+- e)\* Kleinspiele;
 - f) Arbeit in Industrie, Gewerbe und Handel;
-- g) allgemeine Wirtschaftsförderung;
-- h) Tourismusförderung;
-- i) wirtschaftliche Landesversorgung;
+- g)\* …
+- h)\* …
+- i)\* …
 - j) Messwesen;
 - k) in die Schweiz entstandte Arbeitnehmer und Arbeitnehmerinnen;
 - l) Filmwesen;
 - m) Vollzug aller in § 3 WAG[^24] aufgeführten Bundesgesetzgebungen.
 
+<sup>1<sup>bis</sup></sup> Der Chef oder die Chefin des Kantonalen Führungsstabes ist kantonale Zentralstelle für die wirtschaftliche Landesversorgung.\*
+
 <sup>2</sup> Das Volkswirtschaftsdepartement ist zuständige Behörde für:
 
 - a) den Entscheid über Streitfälle bezüglich des Rechts auf Auskunft und Einsichtnahme der Tripartiten Kommission in notwendige Dokumente der Betriebe gemäss Artikel 360b Absatz 5 OR [^25];
 - b) die Anordnung von Sanktionen gemäss Artikel 13 Absatz 1 Bundesgesetz gegen die Schwarzarbeit [^26];
-- c) den Vollzug aller Aufgaben der wirtschaftlichen Landesversorgung, soweit sie im Gesetz nicht anderen Organen übertragen sind.
+- c)\* …
+
+<sup>2<sup>bis</sup></sup> Das Departementssekretariat des Volkswirtschaftsdepartementes ist zuständige Behörde für:\*
+
+- a) Standortförderung;
+- b) Tourismusförderung.
 
 <sup>3</sup> Das Volkswirtschaftsdepartement ist zudem Beschwerdeinstanz im Sinne von § 84 Absatz 2 und § 87 WAG[^27].
 
@@ -425,7 +459,13 @@ beschliesst:
 
 <sup>1</sup> Sind für die Durchführung eines gastwirtschaftlichen Gelegenheitsanlasses, neben einer Bewilligung nach § 9 Absatz 2 WAG[^28], weitere kantonale oder kommunale Bewilligungen im Sinne von § 11 Absatz 4 WAG[^29] erforderlich, so ist die zuständige Behörde der Einwohnergemeinde Leitbehörde.
 
-<sup>2</sup> In dieser Funktion koordiniert sie die verschiedenen Verfahren und eröffnet alle Entscheide gleichzeitig und aufeinander abgestimmt.
+<sup>1<sup>bis</sup></sup> Bei überkommunalen oder regionalen Anlässen ist diejenige Einwohnergemeinde Leitbehörde, auf deren Gebiet die Hauptattraktivität aus gastwirtschaftlicher Sicht stattfindet.\*
+
+<sup>1<sup>ter</sup></sup> Bei Zuständigkeitskonflikten sprechen sich die Einwohnergemeinden ab und legen die Leitbehörde fest. Können sich die Einwohnergemeinden nicht einigen, bestimmt das Amt für Wirtschaft und Arbeit die Leitbehörde.\*
+
+<sup>2</sup> Die zuständige Behörde der Einwohnergemeinde koordiniert die verschiedenen Verfahren und eröffnet alle Entscheide gleichzeitig und aufeinander abgestimmt.\*
+
+<sup>2<sup>bis</sup></sup> Die zuständige Behörde der Einwohnergemeinde führt die nach Artikel 41 Absatz 2 des Bundesgesetzes über Geldspiele[^30] bewilligungsfreien Kleinlotterien in der Anlassbewilligung auf und stellt der zuständigen kantonalen Behörde davon eine Kopie zu.\*
 
 <sup>3</sup> Der Polizei Kanton Solothurn ist eine Kopie der Anlassbewilligung zuzustellen.
 
@@ -444,12 +484,48 @@ GS 2015, 48
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 22.09.2015 | 01.01.2016 | Erlass | Erstfassung | GS 2015, 48 |
+| 24.11.2020 | 01.03.2021 | Titel 2.5. | eingefügt | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 22<sup>bis</sup> | eingefügt | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | Titel 3.1.3.1 | eingefügt | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | Titel 3.1.3.2. | eingefügt | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 34<sup>bis</sup> | eingefügt | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 34<sup>ter</sup> | eingefügt | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | Titel 3.1.3.3 | eingefügt | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 41 Abs. 1, e) | geändert | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 41 Abs. 1, g) | aufgehoben | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 41 Abs. 1, h) | aufgehoben | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 41 Abs. 1, i) | aufgehoben | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 41 Abs. 1<sup>bis</sup> | eingefügt | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 41 Abs. 2, c) | aufgehoben | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 41 Abs. 2<sup>bis</sup> | eingefügt | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 42 Abs. 1<sup>bis</sup> | eingefügt | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 42 Abs. 1<sup>ter</sup> | eingefügt | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 42 Abs. 2 | geändert | GS 2020, 75 |
+| 24.11.2020 | 01.03.2021 | § 42 Abs. 2<sup>bis</sup> | eingefügt | GS 2020, 75 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.09.2015 | 01.01.2016 | Erstfassung | GS 2015, 48 |
+| Titel 2.5. | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
+| § 22<sup>bis</sup> | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
+| Titel 3.1.3.1 | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
+| Titel 3.1.3.2. | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
+| § 34<sup>bis</sup> | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
+| § 34<sup>ter</sup> | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
+| Titel 3.1.3.3 | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
+| § 41 Abs. 1, e) | 24.11.2020 | 01.03.2021 | geändert | GS 2020, 75 |
+| § 41 Abs. 1, g) | 24.11.2020 | 01.03.2021 | aufgehoben | GS 2020, 75 |
+| § 41 Abs. 1, h) | 24.11.2020 | 01.03.2021 | aufgehoben | GS 2020, 75 |
+| § 41 Abs. 1, i) | 24.11.2020 | 01.03.2021 | aufgehoben | GS 2020, 75 |
+| § 41 Abs. 1<sup>bis</sup> | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
+| § 41 Abs. 2, c) | 24.11.2020 | 01.03.2021 | aufgehoben | GS 2020, 75 |
+| § 41 Abs. 2<sup>bis</sup> | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
+| § 42 Abs. 1<sup>bis</sup> | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
+| § 42 Abs. 1<sup>ter</sup> | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
+| § 42 Abs. 2 | 24.11.2020 | 01.03.2021 | geändert | GS 2020, 75 |
+| § 42 Abs. 2<sup>bis</sup> | 24.11.2020 | 01.03.2021 | eingefügt | GS 2020, 75 |
 
 [^1]: BGS 940.11.
 [^2]: BGS 940.11.
@@ -480,3 +556,4 @@ GS 2015, 48
 [^27]: BGS 940.11.
 [^28]: BGS 940.11.
 [^29]: BGS 940.11.
+[^30]: Bundesgesetz über Geldspiele (Geldspielgesetz, BGS) vom 29. September 2017 (SR 935.11).
