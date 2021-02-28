@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/691"
 title: "Bundesgesetz vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG)"
 short: "HFKG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2014-691-20200101-de-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2014-691-20210301-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Förderung der Hochschulen und die <br>Koordination im
 
 (Hochschulförderungs- und -koordinationsgesetz, HFKG)
 
-vom 30. September 2011 (Stand am 1. Januar 2020)
+vom 30. September 2011 (Stand am 1. März 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -394,7 +394,7 @@ Für die institutionelle Akkreditierung gelten die folgenden Voraussetzungen:
 - b. Die universitäre Hochschule und die Fachhochschule bieten Lehre, Forschung und Dienstleistungen in mehreren Disziplinen oder Fachbereichen an.
 - c. Die Hochschule und die andere Institution des Hochschulbereichs sowie ihr Träger bieten Gewähr dafür, dass die Institution auf Dauer betrieben werden kann.
 
-<sup>2</sup> Der Hochschulrat konkretisiert die Voraussetzungen in Akkreditierungsrichtlinien. Dabei trägt er den Besonderheiten und der Autonomie von universitären Hochschulen, Fachhochschulen, pädagogischen Hochschulen und anderen Institutionen des Hochschulbereichs Rechnung.
+<sup>2</sup> Der Hochschulrat konkretisiert die Voraussetzungen in einer Verordnung.[^10] Dabei trägt er den Besonderheiten und der Autonomie von universitären Hochschulen, Fachhochschulen, pädagogischen Hochschulen und anderen Institutionen des Hochschulbereichs Rechnung.
 
 ###### Art. 31 Voraussetzungen für die Programmakkreditierung
 
@@ -779,13 +779,13 @@ Als Verwaltungsmassnahmen fallen insbesondere in Betracht:
 - b. die Auferlegung von Auflagen;
 - c. der Entzug der Akkreditierung.
 
-<sup>3</sup> Die Verwaltungsmassnahmen der Subventionsbehörden des Bundes richten sich nach dem Subventionsgesetz vom 5. Oktober 1990[^10], diejenigen der Kantone nach dem Hochschulkonkordat.
+<sup>3</sup> Die Verwaltungsmassnahmen der Subventionsbehörden des Bundes richten sich nach dem Subventionsgesetz vom 5. Oktober 1990[^11], diejenigen der Kantone nach dem Hochschulkonkordat.
 
 ###### Art. 65 Rechtsschutz
 
 <sup>1</sup> Verfügungen, die aufgrund dieses Gesetzes, seiner Ausführungsbestimmungen oder der Zusammenarbeitsvereinbarung erlassen werden, können mit Beschwerde beim Bundesverwaltungsgericht angefochten werden.
 
-<sup>2</sup> Verfügungen des Bundesrates über die Beitragsberechtigung sowie des Akkreditierungsrates über die Akkreditierung sind nicht anfechtbar.
+<sup>2</sup> Verfügungen des Bundesrates über die Beitragsberechtigung sind nicht anfechtbar.[^12]
 
 <sup>3</sup> Im Übrigen gelten die allgemeinen Bestimmungen der Bundesrechtspflege.
 
@@ -823,7 +823,7 @@ Der Bundesrat erlässt die Ausführungsbestimmungen, soweit der Vollzug dieses G
 
 ###### Art. 68 Allgemeinverbindlicherklärung von Hochschulkonkordaten
 
-Die Allgemeinverbindlicherklärung interkantonaler Verträge im Hochschulbereich richtet sich nach Artikel 14 des Bundesgesetzes vom 3. Oktober 2003[^11] über den Finanz- und Lastenausgleich.
+Die Allgemeinverbindlicherklärung interkantonaler Verträge im Hochschulbereich richtet sich nach Artikel 14 des Bundesgesetzes vom 3. Oktober 2003[^13] über den Finanz- und Lastenausgleich.
 
 ###### Art. 69 Evaluation
 
@@ -838,7 +838,7 @@ Der Bundesrat unterbreitet der Bundesversammlung alle vier Jahre einen Bericht �
 
 <sup>2</sup> Er hört dazu vorgängig den Hochschulrat an.
 
-###### Art. 70[^12] Anerkennung ausländischer Abschlüsse
+###### Art. 70[^14] Anerkennung ausländischer Abschlüsse
 
 <sup>1</sup> Das zuständige Bundesamt anerkennt auf Gesuch hin mit Verfügung ausländische Abschlüsse im Hochschulbereich für die Ausübung eines reglementierten Berufs.
 
@@ -875,7 +875,7 @@ Die prüfungsfreie Zulassung zum Fachhochschulstudium auf der Bachelorstufe in d
 
 <sup>3</sup>
 
-Für die Zulassung zum Fachhochschulstudium auf der Bachelorstufe in den Bereichen Gesundheit, soziale Arbeit, Musik, Theater und andere Künste, angewandte Psychologie sowie angewandte Linguistik gelten die folgenden am 31. August 2004[^13] massgeblichen Beschlüsse:
+Für die Zulassung zum Fachhochschulstudium auf der Bachelorstufe in den Bereichen Gesundheit, soziale Arbeit, Musik, Theater und andere Künste, angewandte Psychologie sowie angewandte Linguistik gelten die folgenden am 31. August 2004[^15] massgeblichen Beschlüsse:
 
 - a. Beschluss der Plenarversammlung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über den Fachhochschulbereich Gesundheit;
 - b. Beschluss der Plenarversammlung der Erziehungsdirektorenkonferenz über den Fachhochschulbereich soziale Arbeit;
@@ -899,9 +899,9 @@ Das zuständige Departement bestimmt:
 
 <sup>1</sup> Die Hochschulen und die anderen Institutionen des Hochschulbereichs müssen sich bis spätestens acht Jahre nach Inkrafttreten dieses Gesetzes institutionell akkreditieren lassen.
 
-<sup>1bis</sup> Das Gesuch um Beitragsberechtigung ist innerhalb eines Monats nach der institutionellen Akkreditierung beim Bundesrat einzureichen.[^14]
+<sup>1bis</sup> Das Gesuch um Beitragsberechtigung ist innerhalb eines Monats nach der institutionellen Akkreditierung beim Bundesrat einzureichen.[^16]
 
-<sup>2</sup> Die Beitragsberechtigungen aufgrund des Universitätsförderungsgesetzes vom 8. Oktober 1999[^15] sowie des Fachhochschulgesetzes vom 6. Oktober 1995[^16] bleiben bis zur Entscheidung des Bundesrates über die Beitragsberechtigung nach diesem Gesetz bestehen.[^17] Die pädagogischen Hochschulen sowie die ETH und die anderen eidgenössischen Institutionen des Hochschulbereichs gelten bis zur Entscheidung des Schweizerischen Akkreditierungsrates über die institutionelle Akkreditierung, längstens jedoch bis acht Jahre nach Inkrafttreten dieses Gesetzes, bezüglich projektgebundenen Beiträgen als beitragsberechtigt.
+<sup>2</sup> Die Beitragsberechtigungen aufgrund des Universitätsförderungsgesetzes vom 8. Oktober 1999[^17] sowie des Fachhochschulgesetzes vom 6. Oktober 1995[^18] bleiben bis zur Entscheidung des Bundesrates über die Beitragsberechtigung nach diesem Gesetz bestehen.[^19] Die pädagogischen Hochschulen sowie die ETH und die anderen eidgenössischen Institutionen des Hochschulbereichs gelten bis zur Entscheidung des Schweizerischen Akkreditierungsrates über die institutionelle Akkreditierung, längstens jedoch bis acht Jahre nach Inkrafttreten dieses Gesetzes, bezüglich projektgebundenen Beiträgen als beitragsberechtigt.
 
 <sup>3</sup> Die Hochschulen und die anderen Institutionen des Hochschulbereichs, die nach dem 1. Januar 2011 nach bisherigem Recht akkreditiert worden sind, gelten bis acht Jahre nach Inkrafttreten dieses Gesetzes als institutionell akkreditiert.
 
@@ -919,9 +919,9 @@ Für die Hochschulen und die anderen Institutionen des Hochschulbereichs, die ni
 
 <sup>1</sup> Die Titel für eidgenössisch anerkannte Fachhochschul-, Bachelor-, Master- oder Weiterbildungsmasterdiplome nach bisherigem Recht bleiben geschützt.
 
-<sup>2</sup> Der Bundesrat regelt das Verfahren zur Überführung anerkannter höherer Fachschulen in Fachhochschulen und die Titelführung der bisherigen Absolventinnen und Absolventen.[^18]
+<sup>2</sup> Der Bundesrat regelt das Verfahren zur Überführung anerkannter höherer Fachschulen in Fachhochschulen und die Titelführung der bisherigen Absolventinnen und Absolventen.[^20]
 
-<sup>3</sup> Das zuständige Bundesamt sorgt für die notwendigen Umwandlungen von nach bisherigem Recht verliehenen Titeln. Es kann Dritte mit dieser Aufgabe beauftragen. Diese können für ihre Leistungen Gebühren erheben.[^19]
+<sup>3</sup> Das zuständige Bundesamt sorgt für die notwendigen Umwandlungen von nach bisherigem Recht verliehenen Titeln. Es kann Dritte mit dieser Aufgabe beauftragen. Diese können für ihre Leistungen Gebühren erheben.[^21]
 
 ###### Art. 79 Vorläufige Regelungen der Kantone im Fachhochschulbereich
 
@@ -931,8 +931,8 @@ Die Kantonsregierungen können die Anpassungen ihrer Fachhochschulgesetzgebungen
 
 Der Bundesrat kann bei einer Inkraftsetzung nach Artikel 81 Absatz 3 vorsehen, dass die folgenden Bestimmungen für längstens fünf Jahre anwendbar bleiben:
 
-- a. Universitätsförderungsgesetz vom 8. Oktober 1999[^20]: die Bestimmungen über die Bundesbeiträge (Art. 13–21) sowie Artikel 23;
-- b. Fachhochschulgesetz vom 6. Oktober 1995[^21]: die Bestimmungen über die Bundesbeiträge (Art. 18–21) sowie Artikel 23.
+- a. Universitätsförderungsgesetz vom 8. Oktober 1999[^22]: die Bestimmungen über die Bundesbeiträge (Art. 13–21) sowie Artikel 23;
+- b. Fachhochschulgesetz vom 6. Oktober 1995[^23]: die Bestimmungen über die Bundesbeiträge (Art. 18–21) sowie Artikel 23.
 
 ## 4. Abschnitt: Referendum und Inkrafttreten
 
@@ -944,7 +944,7 @@ Der Bundesrat kann bei einer Inkraftsetzung nach Artikel 81 Absatz 3 vorsehen, d
 
 <sup>3</sup> Er setzt die Bestimmungen über die gesamtschweizerische hochschulpolitische Koordination und Aufgabenteilung (6. Kap.; Art. 36–40), über die Finanzierung (7. Kap.; Art. 41–44) und die Bundesbeiträge (8. Kap.; Art. 45–61) spätestens fünf Jahre nach Inkrafttreten der übrigen Bestimmungen in Kraft.
 
-Datum des Inkrafttretens:[^22] <br>Die Artikel 1–35, 45, 46 und 62–81 am 1. Januar 2015; <br>die Artikel 36–44 und 47–49, 51–61 am 1. Januar 2017; <br>Artikel 50 am 1. Januar 2020[^23].
+Datum des Inkrafttretens:[^24] <br>Die Artikel 1–35, 45, 46 und 62–81 am 1. Januar 2015; <br>die Artikel 36–44 und 47–49, 51–61 am 1. Januar 2017; <br>Artikel 50 am 1. Januar 2020[^25].
 
 An
 
@@ -958,14 +958,14 @@ I
 
 Die nachstehenden Bundesgesetze werden aufgehoben:
 
-- 1. Universitätsförderungsgesetz vom 8. Oktober 1999[^24];
-- 2. Fachhochschulgesetz vom 6. Oktober 1995[^25].
+- 1. Universitätsförderungsgesetz vom 8. Oktober 1999[^26];
+- 2. Fachhochschulgesetz vom 6. Oktober 1995[^27].
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^26]
+…[^28]
 
 [^1]: SR 101
 [^2]: BBl 2009 4561
@@ -976,20 +976,22 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^7]: Fassung gemäss Anhang Ziff. 1 des Innosuisse-Gesetzes vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4259; BBl 2015 9487).
 [^8]: Fassung gemäss Art. 57 Abs. 3 des BG vom 14. Dez. 2012 über die Förderung der Forschung und der Innovation, in Kraft seit 1. Jan. 2014 (AS 2013 4425; BBl 2011 8827).
 [^9]: Die Bezeichnung des Rates wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Jan. 2018 angepasst.
-[^10]: SR 616.1
-[^11]: SR 613.2
-[^12]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017 (AS 2017 159; BBl 2016 3089).
-[^13]: Nicht in der AS veröffentlicht. Der Text dieser Beschlüsse kann beim Staatssekretariat für Bildung, Forschung und Innovation (SBFI), Einsteinstrasse 2, 3003 Bern, bezogen und unter www.sbfi.admin.ch eingesehen werden.
-[^14]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017 (AS 2017 159; BBl 2016 3089).
-[^15]: [AS 2000 948, 2003 187 Anhang Ziff. II 3, 2004 2013, 2007 5779 Ziff. II 5, 2008 307 3437 Ziff. II 18, 2012 3655 Ziff. I 10]
-[^16]: [AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Anhang Ziff. 37, 2012 3655 Ziff. I 11]
-[^17]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017 (AS 2017 159; BBl 2016 3089).
-[^18]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017 (AS 2017 159; BBl 2016 3089).
-[^19]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017 (AS 2017 159; BBl 2016 3089).
-[^20]: AS 2000 948, 2003 187 Anhang Ziff. II 3, 2007 5779, 2012 3655
-[^21]: AS 1996 2588, 2005 4635
-[^22]: BRB vom 12. Nov. 2014
-[^23]: BRB vom 23. Nov. 2016 (AS 2016 4855).
-[^24]: [AS 2000 948, 2003 187 Anhang Ziff. II 3, 2004 2013, 2007 5779 Ziff. II 5, 2008 307 3437 Ziff. II 18, 2012 3655 Ziff. I 10]
-[^25]: [AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Anhang Ziff. 37, 2012 3655 Ziff. I 11]
-[^26]: Die Änderungen können unter AS 2014 4103 konsultiert werden.
+[^10]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. März 2021 (AS 2021 68; BBl 2020 3681).
+[^11]: SR 616.1
+[^12]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. März 2021 (AS 2021 68; BBl 2020 3681).
+[^13]: SR 613.2
+[^14]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017 (AS 2017 159; BBl 2016 3089).
+[^15]: Nicht in der AS veröffentlicht. Der Text dieser Beschlüsse kann beim Staatssekretariat für Bildung, Forschung und Innovation (SBFI), Einsteinstrasse 2, 3003 Bern, bezogen und unter: www.sbfi.admin.ch eingesehen werden.
+[^16]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017 (AS 2017 159; BBl 2016 3089).
+[^17]: [AS 2000 948; 2003 187 Anhang Ziff. II 3; 2004 2013; 2007 5779 Ziff. II 5; 2008 307, 3437 Ziff. II 18; 2012 3655 Ziff. I 10]
+[^18]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Anhang Ziff. 37; 2012 3655 Ziff. I 11]
+[^19]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017 (AS 2017 159; BBl 2016 3089).
+[^20]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017 (AS 2017 159; BBl 2016 3089).
+[^21]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017 (AS 2017 159; BBl 2016 3089).
+[^22]: AS 2000 948; 2003 187 Anhang Ziff. II 3; 2007 5779; 2012 3655
+[^23]: AS 1996 2588; 2005 4635
+[^24]: BRB vom 12. Nov. 2014
+[^25]: BRB vom 23. Nov. 2016 (AS 2016 4855).
+[^26]: [AS 2000 948; 2003 187 Anhang Ziff. II 3; 2004 2013; 2007 5779 Ziff. II 5; 2008 307, 3437 Ziff. II 18; 2012 3655 Ziff. I 10]
+[^27]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Anhang Ziff. 37; 2012 3655 Ziff. I 11]
+[^28]: Die Änderungen können unter AS 2014 4103 konsultiert werden.
