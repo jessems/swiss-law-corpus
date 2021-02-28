@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "152.051"
-title: "Verordnung über die Harmonisierung amtlicher Register"
+title: "Verordnung über die Gemeinderegistersysteme-Plattform"
 lang: "fr"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/188236/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200121/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -14,423 +14,495 @@ format: "pdf"
 152.051
 
 Ordonnance
-sur l'harmonisation des registres officiels (OReg)
-du 12.03.2008 (état au 01.05.2020)
+sur la plate-forme des systèmes des registres communaux (O GERES)
+du 20.01.2021 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 2 à 4, 6, 14 et 15 de la loi du 28 novembre 2006 sur l’harmonisation des registres officiels (LReg)1), l’article 8, alinéa 3 de la loi du 12 septembre
-1985 sur l’établissement et le séjour des Suisses (LES) 2) et l’article 18a de la loi
-du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS)3),
+vu les articles 7, 8, 10, 13, alinéa 2, 16 et 17 à 22 de la loi du 10 mars 2020 sur
+les fichiers centralisés de données personnelles (LFDP) 1), l'article 8, alinéa 3
+de la loi du 12 septembre 1985 sur l'établissement et le séjour des Suisses
+(LES)2) et l'article 18a de la loi du 28 mai 1911 sur l'introduction du Code civil
+suisse (LiCCS)3),
 sur proposition de la Direction des finances,
 arrête:
 
 1 Dispositions générales
 Art. 1
-Définitions
+Objet
 1
-Dans la présente ordonnance,
-a*
-b
+La présente ordonnance règle la plate-forme des systèmes des registres
+communaux (plate-forme GERES) et son exploitation.
+2
 
-c
-d
-e
-f
-g
+La plate-forme GERES est un fichier centralisé de données personnelles au
+sens de l'article 4, alinéa 1, lettre b LFDP.
+Art. 2
+Champ d'application
+1
+La présente ordonnance s'applique aux autorités au sens de l'article 2, alinéa
+6 et à leurs mandataires au sens de l'article 16 de la loi du 19 février 1986 sur
+la protection des données (LCPD)4).
+2
+
+Les autorités et leurs mandataires sont soit transmetteurs ou transmetteuses,
+soit interrogateurs ou interrogatrices de données personnelles figurant sur la
+plate-forme GERES.
 
 1)
-
-Réseau longues distances: réseau de communications longues distances
-de l’administration cantonale,
-EGID est l’identificateur de bâtiment conformément à l’article 6, lettre c de
-la loi fédérale du 23 juin 2006 sur l’harmonisation des registres des habitants et d’autres registres officiels de personnes (loi sur l’harmonisation
-des registres, LHR)4),
-le terme événement signifie la modification d’un identificateur ou d’un caractère et la raison de cette modification,
-EWID est l’identificateur de logement conformément à l’article 6, lettre d
-LHR,
-RegBL signifie Registre fédéral des bâtiments et des logements,
-le terme de communes regroupe les communes municipales et les communes mixtes,
-OIO est le titre abrégé de l’Office d’informatique et d’organisation du canton de Berne,
 
 RSB 152.05
 RSB 122.11
 3)
 RSB 211.1
 4)
-RS 431.02
+RSB 152.04
 * Tableaux des modifications à la fin du document
-08-40
+21-006
 2)
 
 152.051
 
 2
-
-h*
-
-IDE signifie numéro d’identification des entreprises selon l’article 3, alinéa
-1, lettre a de la loi fédérale du 18 juin 2010 sur le numéro d’identification
-des entreprises (LIDE)1);
-i * NA désigne le numéro d’assuré conformément à l’article 50c de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants
-(LAVS)2),3)
-k * ICI est le titre abrégé de l’Intendance des impôts du canton de Berne.
-2
-Au surplus, les termes utilisés dans la LHR et la LReg s’appliquent par analogie à la présente ordonnance.
-Art. 2
-Droits d’accès
-1
-Les données traitées dans la plate-forme GERES et dans la GCP, les limites
-de l’accès et les droits d’accès sont régis par l’annexe 1 en ce qui concerne la
-plate-forme GERES, et par les annexes 2 et 3 en ce qui concerne la GCP.
-2
-
-A moins que les annexes 1 et 3 ne contiennent une réglementation plus détaillée, les droits d’accès à GERES et à la GCP dont jouit une autorité habilitée
-valent également pour les services qui lui sont subordonnés hiérarchiquement. *
-3
-
-Les droits d’accès à GERES d’une commune et de ses organes ne s’appliquent en principe qu’aux données qui concernent les personnes établies ou
-séjournant dans cette commune (profil 2, annexe 1). Les communes peuvent
-consulter les données de toutes les personnes répertoriées dans la plate-forme
-GERES conformément au profil 2a pour en suivre les départs et les arrivées.
-De plus, les services sociaux régionaux peuvent consulter conformément au
-profil 2b les données de toutes les personnes qui font partie des communes de
-leur région. *
-4
-
-Les droits d’accès des communes bourgeoises, des paroisses, des différentes communautés religieuses reconnues de droit public et de leurs organes
-ne s’appliquent qu’aux données qui concernent les membres de la commune
-ou de la communauté concernée.
-5
-
-Les droits d’accès n’autorisent à traiter les données personnelles que pour
-accomplir les tâches prescrites par la loi.
-
-1)
-2)
-3)
-
-RS 431.03
-RS 831.10
-Ancienne lettre h
-
-3
-
-152.051
 
 Art. 3
-Comptes utilisateur
+But
 1
-Les autorités habilitées exercent leurs droits d’accès par l’intermédiaire de
-leurs organes et de leurs membres. Ceux-ci disposent de comptes utilisateur
-GERES ou GCP personnels.
-2
+La plate-forme GERES sert
+a
 
-Pour les systèmes d’information qui échangent des données avec la plateforme GERES ou avec la GCP, il est possible d’ouvrir des comptes utilisateur
-impersonnels.
-3
+b
+c
 
-Les comptes utilisateur sont associés à des possibilités d’accès définies sous
-forme de profils détaillés dans les limites des droits d’accès des autorités
-concernées.
-4
-
-…*
+à accomplir les tâches incombant au canton en vertu de la loi fédérale du
+23 juin 2006 sur l'harmonisation des registres des habitants et d’autres registres officiels de personnes (loi sur l'harmonisation de registres, LHR) 1),
+de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration
+(LEI)2) et de la LES;
+de source de données permettant aux autorités mentionnées à l'article 2
+d'accomplir leurs tâches légales;
+à établir des statistiques et à d'autres fonctions prévues par les législations cantonale et fédérale.
 
 Art. 4
-Réglementation des droits d’accès
+Définitions
 1
-Les autorités habilitées définissent dans les limites de leurs droits d’accès,
-pour elles-mêmes et pour les services qui leur sont subordonnés hiérarchiquement, au moyen d’une réglementation des droits d’accès, *
+Dans la présente ordonnance,
 a
-
-quels profils détaillés sont octroyés à quels membres d’autorités et à
-quels systèmes d’information,
-b * quels membres d’autorités peuvent demander à l’OIO ou à l’ICI l’ouverture, la modification ou la suppression de comptes utilisateur.
-2
-Ce faisant, elles veillent à ce que personne ne dispose de plus de possibilités
-de traitement de données qu’il ne lui est nécessaire pour accomplir ses tâches.
-3
-
-Elles communiquent à l’OIO, qui les publie sur internet, leur réglementation
-des droits d’accès et leurs profils détaillés ainsi que ceux des services qui leur
-sont subordonnés hiérarchiquement, de même que toute modification y relative. *
-4
-
-Les communes, les communes bourgeoises et les paroisses édictent la réglementation des droits d’accès sous la forme d’une ordonnance du conseil communal; les Directions et les autres services habilités l’édictent sous la forme
-d’une directive administrative.
-5
-
-Des comptes utilisateurs ne peuvent être ouverts que sur la base des réglementations des droits d’accès et des profils détaillés que comprennent les profils définis aux annexes 1 et 2. *
-
-152.051
-
-4
-
-Art. 5
-Abandon de certaines obligations de s’annoncer
-1
-L’annexe 4 détermine quelles données personnelles ne doivent plus être annoncées à quelles autorités dès lors qu’elles ont été communiquées au
-contrôle des habitants (contrôle des étrangers inclus) (art. 11, al. 1 LReg).
-
-2 Plate-forme GERES
-2.1 Données des communes devant être transmises
-Art. 6
-Fourniture des données
-1
-Les communes transmettent sur la plate-forme GERES les données conformément à l’annexe1 des personnes établies dans la commune ou y séjournant,
-pour autant que les identificateurs et caractères correspondants soient gérés
-au contrôle des habitants, au contrôle des étrangers ou dans le registre des
-électeurs.
-2
-
-L’OIO peut ordonner une nouvelle fourniture des données et donner aux communes l’instruction de vérifier la qualité des données de leurs registres en utilisant le service de validation de l’Office fédéral de la statistique. *
-Art. 7
-Annonce de modifications
-1
-Une fois que les données ont été définitivement transférées, les communes
-transfèrent au fur et à mesure sur la plate-forme GERES les événements
-concernant les identificateurs et les caractères conformément à l’article 6, alinéa 1.
-2
-
-Le transfert intervient: *
-
-a*
 b
-
-75 jours avant chaque votation et élection, pour les événements relatifs
-au registre des électeurs (données figurant dans l’annexe 1, chiffre 11),
-en continu, mais au moins une fois par jour ouvré, pour tous les autres
-événements.
-
-2.2 Transfert des données par les communes
-Art. 8
-1
-…*
-2
-
-Forme de transfert des données
-
-Elles utilisent pour ce faire un logiciel de gestion de registre disposant d’une
-interface que l’OIO a certifiée pour le transfert des données sur la plate-forme
-GERES (art. 25).
-
-5
-
-152.051
-
-Art. 9
-Administration et correction des données
-1
-Le canton met gratuitement à la disposition des communes sur la plate-forme
-GERES un logiciel indépendant de la plate-forme qui leur permet d’administrer
-et de corriger les données transférées.
-2
-
-Les communes vérifient les événements transférés au moins une fois par semaine au moyen de ce logiciel et corrigent les éventuelles erreurs constatées
-dans les registres concernés.
-Art. 10
-Accès au réseau longues distances *
-1
-L’accès au réseau longues distances est accordé aux communes. L’OIO peut,
-sur demande, octroyer un accès au réseau longues distances à d’autres services extérieurs à l’administration cantonale qui sont habilités à consulter des
-données de la plate-forme GERES ou de la GCP ou qui ont besoin de cet accès pour accomplir des tâches publiques. *
-2
-
-L’OIO fixe par voie de décision les conditions d’accès au réseau longues distances en respectant les dispositions suivantes: *
-a*
-
-b
-c*
-
-pour les communes municipales et les communes bourgeoises désignées
-à l’article 14, lettre c, l’accès au réseau longues distances est gratuit via
-un raccordement et les limites du volume de prestations normal fixé par
-l’OIO. Tous les coûts de revient occasionnés au canton par des raccordements supplémentaires ou par l’utilisation du réseau longues distances
-par d’autres services doivent être remboursés;
-les conditions d’accès à BEWAN définissent la nature et le volume de
-l’équipement mis à la disposition de la commune pour accéder à BEWAN
-en fonction de la taille de cette dernière;
-elles précisent en outre les mesures pour garantir la sécurité de l'information et la protection des données ainsi que les charges que le service utilisant BEWAN doit respecter en matière de sécurité. Les charges correspondent par analogie à celles qui s’appliquent aux services de l’administration cantonale raccordés à BEWAN.
-
-Art. 11
-Contribution de conversion
-1
-Une fois que les données ont été définitivement transférées, le canton paie
-aux communes le montant unique de 2,18 francs par ensemble complet de
-données des habitants transféré.
-2
-
-Ce droit s’éteint si les données n’ont pas été définitivement transférées le 30
-septembre 2009. En cas de retard non imputable aux communes, l’OIO peut
-prolonger ce délai d’un an au maximum par voie de décision.
-
-152.051
-
-6
-
-2.3 Fourniture de données visant à assister l’harmonisation des
-registres
-Art. 12
-Fourniture de données conformément à l’article 8, alinéa 3 LES
-1
-Le conseil communal peut, par voie de décision, obliger des services industriels à transmettre régulièrement et gratuitement à la commune les données
-nécessaires à la détermination et la mise à jour de l’EWID des personnes établies ou séjournant dans la commune.
-2
-
-La décision présume que
-
-a
-
-les services industriels fournissent leurs prestations sur le territoire de la
-commune,
-b
-les services industriels gèrent les données exigées dans le cadre de leur
-activité,
 c
-les circonstances permettent de penser qu’il est possible d’exiger que les
-services industriels fournissent ces données.
-3
-La décision précise les données à communiquer, le groupe de personnes
-concerné ainsi que la forme et la périodicité du transfert de données.
-4
 
-Lorsqu’un service industriel ne fournit pas les données exigées, la commune
-peut, en plus d’autres mesures de contrainte administrative, percevoir auprès
-de celui-ci des émoluments dépendant du montant des frais que la détermination et la mise à jour de l’EWID entraînent pour la commune.
-5
-
-Si une commune le demande, l’OIO peut exploiter une plate-forme électronique plus sûre pour le transfert des données conformément au présent article,
-qui permette également le transfert de données sous forme ordonnée systématiquement selon des normes reconnues.
-Art. 13 *
-
-…
-
-Art. 14 *
-
-Consultation de données de GERES par d’autres unités administratives
-1
-Les autorités suivantes ont accès aux données traitées sur la plate-forme
-GERES en procédure d'appel ou en procédure d'annonce dans les limites de
-leurs droits d’accès conformément à l'annexe 1: *
-a*
-
-dans le champ d’activité de la Chancellerie d’Etat:
-1. * le Domaine des droits politiques et ses mandataires, pour la mise en
-place du vote électronique,
-
-7
-
-152.051
-
-b*
-
-c*
+EGID est l'identificateur de bâtiments au sens de l'article 6, lettre c LHR;
+EWID est l'identificateur de logement selon l'article 6, lettre d LHR;
+RegBL désigne le Registre fédéral des bâtiments et des logements défini
+à l'article 1 de l'ordonnance fédérale du 9 juin 2017 sur le Registre fédéral
+des bâtiments et des logements (ORegBL)3);
+d
+le terme «événement» désigne la modification d’un identificateur ou d’un
+caractère et la raison de cette modification;
+e
+Sedex est la plate-forme informatique centrale de communication selon
+l'article 2, lettre b de l'ordonnance fédérale du 21 novembre 2007 sur
+l'harmonisation de registres (OHR) 4), que la Confédération met à la disposition des services autorisés pour la transmission sécurisée de données
+(secure data exchange);
+f
+NAVS est le numéro AVS selon l'article 50c de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)5);
+g
+l'historisation désigne l'enregistrement des modifications des données lors
+de leur sauvegarde dans le fichier centralisé de données.
+2
+Au surplus, les termes utilisés dans la présente ordonnance sont définis dans
+la LHR et la LFDP.
 
 1)
 2)
 3)
 4)
+5)
 
-2. * l'Office du bilinguisme, de la législation et des ressources, pour la répétition de la votation de la commune de Moutier quant à son appartenance cantonale;
-dans le champ d’activité de la Direction de l’économie publique:
-1. * l’Office de l’agriculture et de la nature, pour l’accomplissement de
-ses tâches en matière de protection des animaux,
-2. * l’Office de l’économie bernoise, Service de l’emploi, pour la vérification du droit des demandeurs et demandeuses d’emploi aux prestations;
-dans le champ d’activité de la Direction de la santé publique et de la prévoyance sociale:
-1. * l’Office du médecin cantonal pour l’examen des demandes de garantie de prise en charge des frais pour les traitements fournis à l’extérieur du canton à des personnes au bénéfice d’une assurance-maladie domiciliées dans le canton, conformément à l’article 41, alinéa 3
-de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) 1)
-et l’Office des hôpitaux pour la gestion des factures pour les traitements fournis à des personnes domiciliées dans le canton de Berne
-qui doivent être cofinancés par le canton en vertu de la LAMal ou de
-la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI) 2),
-2. * la Centrale d’appels sanitaires urgents au sens de l’article 82 de la
-loi sur 13 juin 2013 sur les soins hospitaliers (LSH) 3), pour l’identification des patients et patientes ainsi que des membres de leur famille,
-3. * la gestion administratives des patients des hôpitaux figurant sur la
-liste cantonale conformément à l’article 17, alinéa 1 LSH, pour l’exécution de leur obligation légale de prendre en charge et de soigner,
-et acquérir les données sur les patients nécessaires à cet effet,
-4. * les points d’appui des centres de puériculture compétents en fonction du domicile de l’enfant visés à l'article 71, lettre a de la loi du 11
-juin 2001 sur l’aide sociale (LASoc) 4), pour entrer en contact avec les
-mères et les pères,
-5. * l’Université de Berne, Institut de pathologie, pour la tenue du registre
-des tumeurs,
-6. * la Ligue bernoise contre le cancer pour la réalisation du programme
-de dépistage du cancer du sein réalisé par mammographie;
+RS 431.02
+RS 142.20
+RS 431.841
+RS 431.021
+RS 831.10
 
-RS 832.10
-RS 831.20
-RSB 812.11
-RSB 860.1
+3
 
 152.051
-d*
 
-e*
+2 Plate-forme GERES
+2.1 Exploitation et responsabilité
+Art. 5
+1
+L'Office d'informatique et d'organisation (OIO) est chargé de l'exploitation de
+la plate-forme GERES et en est, à ce titre, responsable au sens des articles 13
+et suivants LFDP.
+2
+
+Il utilise un système de comparaison entre les données figurant sur GERES et
+les fichiers de données des utilisateurs et utilisatrices, permettant de mettre les
+différences en évidence.
+
+2.2 Contenu
+Art. 6
+Principe
+1
+La plate-forme GERES contient les données personnelles et dispose des
+fonctionnalités, qui sont nécessaires à la réalisation des buts énoncés à l'article 3.
+Art. 7
+Personnes et leurs caractères
+1
+La plate-forme GERES gère les données des personnes établies ou en séjour
+au sens des articles 3 et 4 LES et de l'article 12 LEI.
+2
+
+Elle contient les caractères suivants sur les personnes mentionnées à l'alinéa 1:
+a
+b
+c
+d
+e
+f
 
 1)
+2)
+3)
+
+les caractères énoncés aux articles 6 et 7 LHR,
+les caractères énoncés à l'article 8 en relation avec l'article 49 de l'ordonnance fédérale du 28 avril 2004 sur l'état civil (OEC) 1),
+la langue de correspondance conformément à l'article 6 de la Constitution
+cantonale du 6 juin 1993 (ConstC)2),
+le blocage d'adresses et de renseignements selon l'article 13 LCPD,
+la communication limitée de données selon l'article 14 LCPD,
+la saisie des documents d'identité et autres documents officiels selon l'article 237, alinéa 2, lettre b du Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP)3),
+
+RS 211.112.2
+RSB 101.1
+RS 312.0
+
+152.051
+g
+
+4
+
+les caractères énoncés à l'article 2 de l'ordonnance du 18 juin 1986 sur
+l'établissement et le séjour des Suisses (OES)4).
+
+Art. 8
+Etendue territoriale et durée de conservation des données
+1
+La plate-forme GERES permet d'interroger ou d'annoncer des données relatives à des personnes d'une commune municipale ou d'une paroisse, d'un ensemble de communes municipales ou de paroisses ou de tout le territoire cantonal.
+2
+
+Grâce à l'historisation, la plate-forme GERES permet d'afficher les annonces
+d'événements antérieurs, dans la limite de celles des cinq années précédant la
+plus récente.
+Art. 9
+Données personnelles particulièrement dignes de protection
+1
+La plate-forme GERES héberge les données personnelles et les caractères
+particulièrement dignes de protection suivants (art. 3 LCPD):
+a
+b
+c
+d
+e
+f
+
+l'appartenance à une Eglise nationale ou à une communauté religieuse
+reconnue de droit public (confession),
+la saisie des documents d'identité et autres documents officiels,
+les parents nourriciers,
+la curatelle de portée générale,
+la tutelle,
+l'identificateur de la relation avec l'APEA.
+
+Art. 10
+Fonctionnalités
+1
+La plate-forme GERES dispose de fonctionnalités permettant un profilage ou
+l'édition de données personnelles particulièrement dignes de protection sous
+une autre forme. Ces fonctionnalités sont les suivantes:
+a
+b
+c
+d
+e
+f
+g
+h
+
+historisation des événements;
+affichage des personnes vivant dans le même ménage;
+identité de l'époux ou de l'épouse;
+liens entre parents et enfants, y compris parents nourriciers ou adoptifs;
+identité de la personne exerçant la tutelle;
+identité de la personne exerçant la curatelle de portée générale;
+identité de la personne titulaire d'un mandat pour cause d'inaptitude;
+mention de la saisie des documents d'identité et autres documents officiels.
+2
+Les autres fonctionnalités sont énumérées et décrites à l'annexe 2.
+4)
+
+RSB 122.161
+
+5
+
+152.051
+
+Art. 11
+Nécessité impérative
+1
+Le traitement de données personnelles particulièrement dignes de protection
+et l'utilisation des fonctionnalités sont autorisés à la condition qu'ils soient impérativement nécessaires à l'accomplissement des tâches légales (art. 5, al. 4
+LFDP).
+Art. 12
+Profil de base
+1
+La plate-forme GERES dispose d'un profil de base regroupant les caractères
+figurant à l'annexe 1.
+2
+
+a
+b
+c
+
+Le profil de base
+ne comprend aucune fonctionnalité permettant un profilage ou l'édition de
+données personnelles particulièrement dignes de protection sous une
+autre forme;
+est accessible à toutes les autorités ayant besoin de ces données personnelles pour accomplir leurs tâches légales;
+n'indique les personnes dont la communication des données est limitée
+conformément à l'article 14 LCPD qu'aux autorités habilitées par la loi.
+
+Art. 13
+Profils standard
+1
+La plate-forme GERES dispose de profils standard pouvant comprendre des
+caractères personnels particulièrement dignes de protection ou des profils de
+personnes générés à l'aide de fonctionnalités.
+2
+
+Les profils standard comprennent les caractères figurant à l'annexe 1.
+
+3
+
+Ils n'indiquent les personnes dont la communication des données est limitée
+conformément à l'article 14 LCPD qu'aux autorités habilitées par la loi.
+Art. 14
+Utilisation systématique du NAVS
+1
+Les autorités sont autorisées à utiliser systématiquement le NAVS comme numéro d'identification des personnes, à condition qu'elles en aient besoin pour
+accomplir leurs tâches légales.
+Art. 15
+Blocages et limitations de la communication de données
+1
+Les blocages d'adresses et de renseignements au sens de l'article 13 LCPD
+vis-à-vis des particuliers sont mentionnés sur la plate-forme GERES.
+2
+
+Les données personnelles dont la communication est limitée conformément à
+l'article 14 LCPD ne sont pas communiquées aux autorités, ni à leurs mandataires ou à leurs systèmes en procédure d'appel ou en procédure d'annonce.
+
+152.051
+
+6
+
+Art. 16
+Accès malgré la communication limitée des données
+1
+Les autorités suivantes ont accès à la plate-forme GERES en procédure d'appel ou en procédure d'annonce, soit directement soit via leurs propres systèmes, même en cas de communication limitée des données:
+a
+b
+c
+d
+e
+
+la Police cantonale,
+la police sanitaire,
+les autorités de l'état civil,
+les autorités de migration,
+l'OIO.
+2
+Ces données doivent être communiquées à d'autres autorités ou à des particuliers qui en font la demande si leurs intérêts sont prépondérants par rapport
+à l'intérêt public ou aux intérêts privés fondant la limitation de la communication.
+3
+
+L'OIO statue ces demandes. Il consulte la personne concernée à moins que
+cela ne soit contraire à l'intérêt prépondérant du demandeur ou de la demandeuse. Il peut aussi consulter les autorités chargées de la collecte des données.
+
+3 Sécurité de l'information et protection des données
+3.1 Généralités
+Art. 17
+1
+L'OIO répond, dans son domaine d'autorité, de la sécurité de l'information et
+de la protection des données (SIPD) de la plate-forme GERES, conformément
+à la législation sur la protection des données et à la législation spéciale.
+2
+
+a
+b
+
+L'OIO
+
+définit les mesures de SIPD à mettre en place dans un plan SIPD;
+édicte les instructions ou décisions techniques de mise en œuvre des mesures de SIPD et conclut les contrats nécessaires;
+c
+veille à ce que les utilisateurs et utilisatrices de la plate-forme GERES
+soient formés correctement.
+3
+La mise en œuvre des mesures de SIPD est périodiquement contrôlée par
+audits réalisés par des tiers externes.
+
+7
+
+152.051
+
+3.2 Réglementation et gestion des droits d'accès
+Art. 18
+Forme et champ d'application
+1
+Les Directions et la Chancellerie d'Etat règlent, par voie d'ordonnance de Direction, les droits à demander l’accès et les droits d’accès, ainsi que l'accès via
+des systèmes. La Direction de la magistrature les arrête par voie de règlement.
+2
+
+La réglementation des droits d'accès s'applique aux unités suivantes de l'au torité qui les édicte:
+a
+b
+
+unités administratives qui lui sont subordonnées;
+organisations indépendantes chargées de tâches publiques et soumises à
+une surveillance;
+c
+mandataires, qui traitent des données personnelles sur mandat de l'autorité.
+3
+En principe, les autorités au sens de la loi du 16 mars 1998 sur les communes (LCo)1) et de la loi du 21 mars 2018 sur les Eglises nationales bernoises
+(loi sur les Eglises nationales, LEgN)2) sont habilitées à déposer des demandes
+d'accès et disposent des droits d'accès conformément à l'annexe 3.
+4
+
+Elles règlent, par voie d'ordonnance, les droits de demande d'accès et les
+droits d'accès, qui vont au-delà de ceux fixés à l'annexe 3, des unités administratives qui leur sont subordonnées, des organisations indépendantes chargées de tâches publiques et soumises à une surveillance, ainsi que de leurs
+mandataires ou de leurs systèmes.
+Art. 19
+Contenu
+1
+La réglementation des droits d'accès détermine
+a
+b
+c
+d
+e
+f
+g
+1)
+2)
+
+les unités administratives, services, sections ou domaines des autorités
+ou autres organisations chargées de tâches publiques disposant d'un droit
+d'accès;
+les mandataires disposant d'un droit d'accès;
+le but du traitement de données selon les lettres a et b,
+les fonctions des autorités ou de leurs mandataires habilitant à l'accès;
+les systèmes des autorités ou de leurs mandataires disposant d'un droit
+d'accès;
+l'attribution du profil de base ou des profils standard par fonction ou système;
+l'attribution des fonctionnalités par fonction ou système;
+RSB 170.11
+RSB 410.11
+
+152.051
 
 8
 
-dans le champ d’activité de la Direction de la justice, des affaires communales et des affaires ecclésiastiques:
-1. * les bureaux du registre foncier, pour pouvoir évaluer les demandes
-d'exonération de l'impôt sur les mutations,
-2. * les préfectures, pour l’exécution de leurs tâches concernant les successions et l’état civil, ainsi qu’en matière de violence domestique,
-3. * les autorités de protection de l'enfant et de l'adulte, pour l'accomplissement de leurs tâches légales,
-4. * les communes bourgeoises d’Aarberg, de Berne (corporations comprises), de Bienne, de Bözingen, de Berthoud et de Thoune, pour
-l’exécution de leurs tâches dans le domaine social,
-5. * les paroisses et les paroisses générales des Eglises nationales, pour
-la gestion de leur registre des membres et des électeurs,
-6. * l’Office des assurances sociales pour la surveillance dans le domaine de l’assurance obligatoire des soins et pour la mise en œuvre
-de la réduction des primes,
-7. * la Caisse de compensation du canton de Berne pour l’exécution de
-la législation dans ses domaines d’activité;
-dans le champ d'activité de la Direction de la police et des affaires militaires:
-1. * la Police cantonale, pour l’accomplissement des tâches qui lui sont
-confiées en vertu de l'article 1, alinéa 1 de la loi du 8 juin 1997 sur la
-police (LPol)1),
-2. * l'Office de l'exécution judiciaire, pour l'accomplissement des tâches
-d'exécution judiciaire,
-3. * l’Office de la population et des migrations, pour la délivrance des documents d’identité et pour l’accomplissement des tâches qui lui incombent en matière d’état civil et du Service des migrations,
-4. * l’Office de la circulation routière et de la navigation, pour l’établissement et le retrait de permis et d’autorisations ainsi que pour l’accomplissement des tâches qui lui incombent dans le domaine de la perception d’impôts de circulation et d’émoluments,
-5. * l’Office de la sécurité civile, du sport et des affaires militaires pour le
-recrutement des personnes astreintes au service de défense et au
-service civil ainsi que pour l’exécution des prescriptions sur la taxe
-d’exemption de l’obligation de servir;
+h
 
-RSB 551.1
+les fonctions des autorités ou mandataires habilitant à demander la création, la modification ou la suppression d'un compte d'utilisateur.
+2
+Seuls les responsables d'une unité administrative, d'une section, d'un service
+ou d'un domaine d'une autorité ou de mandataires peuvent être habilités à demander à l'OIO de créer, modifier ou supprimer un compte d'utilisateur selon
+l'alinéa 1, lettre h pour les fonctions ou systèmes relevant de leur responsabilité.
+Art. 20
+Procédure
+1
+Avant d'être édictée et avant toute révision, la règlementation des droits d'accès doit être soumise, pour avis, à l'autorité de surveillance de la protection des
+données compétente (art. 11, al. 1 LFDP). La date de l'avis doit être mentionnée dans la règlementation.
+2
+
+Une fois que la règlementation des droit d'accès ou sa révision est entrée en
+vigueur, elle doit être envoyée à l'OIO pour qu'il la publie sur Internet, à moins
+qu'elle ne soit publiée dans le Recueil systématique des lois bernoises (RSB).
+3
+
+La réglementation des droit d'accès est publiée si elle est conforme aux articles 19 et 20, alinéa 1. Dans le cas contraire, l'OIO la retourne pour rectification.
+Art. 21
+Gestion des droits d'accès
+1
+L'OIO crée des comptes d'utilisateur distincts nominatifs pour les organes des
+autorités, organisations indépendantes chargées de tâches publiques et mandataires autorisés et non nominatifs pour les systèmes, à condition que la demande repose sur une règlementation des droits d'accès à jour et publiée.
+2
+
+Il rejette la demande si la réglementation des droits d'accès n'est pas publiée,
+n'est pas à jour ou ne remplit pas les conditions énoncées aux articles 19 et 20,
+alinéa 1.
+Art. 22
+Règles spéciales de traitement
+1
+Les règles spéciales de traitement suivantes s'appliquent aux autorités de
+groupes de personnes sans limite territoriale précise selon l'article 8, alinéa 1:
+a
+b
+c
+
+communes bourgeoises,
+autorité bourgeoisiale de protection de l'enfant et de l'adulte,
+paroisses et paroisses générales, dont les frontières ne suivent pas celles
+des communes municipales.
 
 9
-f*
 
 152.051
 
-dans le champ d’activité de la Direction des finances: l’ICI, pour procéder
-à la taxation fiscale, après validation spéciale des données correspondantes par les communes; la région Berne-Mittelland de l’ICI a en outre
-accès au caractère Lieu d’origine pour la taxation des employés du Département fédéral des affaires étran-gères (DFAE) domiciliés à l’étranger,
-le domaine Support aux com-munes de l’ICI a accès à l’ensemble des caractères;
-g * dans le champ d’activité de la Direction de l’instruction publique:
-1. * le Secrétariat général de la Direction de l’instruction publique, pour la
-planification, l’évaluation et la saisie des statistiques en matière de
-formation,
-2. * l’Office des services centralisés de la Direction de l’instruction publique, pour le calcul des subsides de formation,
-3. * l'Office de l'enseignement secondaire du 2e degré et de la formation
-professionnelle, pour le relevé des besoins en formations transitoires;
-h * dans le champ d’activité des autorités de justice:
-1. * les tribunaux civils et pénaux ainsi que le Ministère public, pour l’enregistrement des données des participants aux procédures,
-2. * le Service de coordination chargé du casier judiciaire et des profils
-d'ADN de la Direction de la magistrature, pour la saisie de données
-dans le casier judiciaire informatisé VOSTRA.
-i* …
-k* …
-l* …
-m* …
-n* …
-o* …
-p* …
-q* …
-r* …
-s* …
-t* …
-u* …
-v* …
+2
+
+Ces autorités sont exclusivement autorisées à traiter les données personnelles concernant les membres de leur groupe. Elles doivent procéder de la
+manière suivante:
+a
+
+L'autorité interrogeant la plate-forme GERES identifie la personne dont
+elle veut consulter les données au moyen de son NAVS, ou, si elle ne le
+connaît pas, en indiquant ses nom, prénom et date de naissance.
+b
+La plate-forme GERES lui communique les données de la personne ainsi
+identifiée, dans la limite de ses droits d'accès et des données qu'elle demande.
+3
+L'OIO contrôle par sondages, au moins une fois par an, la validité de leurs
+sessions d'interrogation de GERES. En cas de signes d'abus, il bloque l'interrogation de données au moyen du compte d'utilisateur concerné jusqu'à ce que
+l'autorité demandeuse prouve qu'elle a un droit d'accès.
+4
+
+Ces règles de traitement s'appliquent tant que ces groupes de personnes ne
+peuvent pas être indiqués sur la plate-forme GERES.
+
+3.3 Destruction des données
+Art. 23
+1
+L'OIO détruit les données d'une personne au plus tard cinq ans après que la
+commune a annoncé son départ ou son décès.
+2
+
+La destruction de données personnelles sur la plate-forme GERES n'affecte
+pas les éventuelles obligations de gérer ou de conserver des données personnelles dans d'autres fichiers centralisés de données.
+
+4 Organisation
+4.1 Fourniture de données par les communes
+Art. 24
+Transmission de données
+1
+Les communes transmettent les données personnelles de leur registre des
+habitants à la plate-forme GERES via Sedex.
+Art. 25
+Numéro administratif de logement
+1
+Les communes peuvent attribuer un numéro administratif aux logements et
+gérer ces numéros dans leur registre des habitants.
 
 152.051
 
@@ -438,651 +510,441 @@ v* …
 
 2
 
-Lorsque l’habilitation à appeler des données de GERES porte uniquement sur
-les données d’un ensemble limité de personnes et qu’il n’est pas possible de
-déterminer clairement si une personne fait ou non partie de cet ensemble, il
-convient d’appeler les données comme suit: *
-a*
-
-Le service appelant identifie la personne dont il veut appeler les données
-à l’aide de son NA. S’il ne dispose pas de celui-ci, il doit le faire au moins
-à l’aide du nom, du prénom et de la date de naissance de la personne.
-b * La plate-forme GERES transmet au service appelant, dans les limites de
-sa demande et du droit d’accès dont il dispose, les données de la personne ainsi désignée.
-c * L’OIO contrôle la plausibilité des demandes régulièrement, au minimum
-tous les trois mois, en procédant à des sondages. En cas de suspicion
-d’abus, il bloque l’appel des données par le compte utilisateur concerné
-jusqu’à ce que le droit d’accès du service appelant soit établi.
+Elles transmettent ce numéro à l'autorité fédérale chargée de la tenue
+du RegBL en tant que «numéro de logement attribué par le canton ou la commune» selon l'article 8, alinéa 3, lettre b ORegBL.
 3
-Les règles de traitement spécifiées à l’alinéa 2 s’appliquent aux services appelants suivants: *
-a
-b
-c
 
-les paroisses et les paroisses générales,
-les communes bourgeoises,
-l’autorité bourgeoisiale de protection de l’enfant et de l’adulte.
-
-2.4 Numéro de logement *
-Art. 14a * Numéro administratif de logement
+Elles peuvent déléguer à des tiers l'attribution de ces numéros et les charger
+de l'attribution des personnes aux logements, afin de pouvoir assurer la tenue
+des registres officiels.
+Art. 26
+Plaque de numérotation des logements
 1
-Les communes peuvent attribuer un numéro administratif de logement et le
-gérer dans le registre des habitants (contrôle des étrangers inclus).
+Les communes peuvent inscrire le numéro administratif de logement sur certains ou tous les logements de leur territoire.
 2
 
-Elles transmettent ce numéro au service chargé de la tenue du RegBL en tant
-que «numéro de logement du canton ou de la commune», conformément à l’article 5, alinéa 2, lettre c de l’ordonnance du 31 mai 2000 du Conseil fédéral sur
-le Registre fédéral des bâtiments et des logements1).
+Leur plan de numérotation, ainsi que la forme et l'emplacement des plaques
+numérotées doivent répondre aux recommandations de l'Office fédéral de la
+statistique.
 3
 
-Elles peuvent mandater des tiers pour attribuer les numéros et procéder à l’affectation de personnes aux logements qui est nécessaire pour la tenue des registres officiels.
-Art. 15
-Numérotation physique des logements *
+Les propriétaires et les habitants des logements ont l'obligation de signaler à
+la commune toute plaque numérotée ayant été endommagée ou décrochée.
+Art. 27
+Modifications et leur annonce
 1
-Les communes peuvent faire placer le numéro administratif de logement sur
-tous les logements se trouvant sur leur territoire, ou sur certains seulement. *
+Les données personnelles figurant sur la plate-forme GERES sont en principe
+modifiées exclusivement par l'annonce d'un événement émanant de la commune compétente.
+2
+
+A titre exceptionnel, l'OIO peut lui-même modifier des données personnelles
+figurant sur la plate-forme GERES, à condition que
+a
+b
+
+la commune ne puisse pas s'en charger pour des raisons techniques et
+qu'elle l’ait investi de ce mandat par écrit en exposant ses motivations.
+3
+Les communes transmettent au fur et à mesure à la plate-forme GERES,
+mais au moins une fois par jour ouvré, les événements se rapportant à des caractères personnels figurant dans leurs registres.
+4
+
+Les annonces à effectuer en perspective du vote électronique interviennent
+conformément à l'ordonnance du 27 octobre 2010 sur le vote électronique des
+électeurs et électrices suisses de l'étranger (OVEESE)1).
+
 1)
 
-RS 431.841
+RSB 141.114
 
 11
 
 152.051
 
-2
+Art. 28
+Obligations d'annonce
+1
+L'annonce au contrôle des habitants fait simultanément office d'annonce au
+sens de l'article 27 de la loi fédérale du 3 février 1995 sur l'armée et l'adminis tration militaire (loi sur l'armée, LAAM) 1) et de l'article 25, alinéa 1, lettres a et b
+de l'ordonnance fédérale du 11 novembre 2020 sur la protection civile (OPCi) 2).
+Art. 29
+Responsabilité et rectification des données
+1
+Les communes
+a
 
-Le schéma de numérotation ainsi que la conception et le placement des
-plaques numérotées obéissent aux recommandations de l’Office fédéral de la
-statistique.
+répondent de l'exactitude des données personnelles gérées sur la plateforme GERES;
+b
+veillent à la rectification des données et à l'envoi d'une annonce correspondante à la plate-forme GERES dès qu'elles constatent des différences
+entre ces données et celles de leur service de contrôle des habitants.
+2
+Les communes qui reçoivent un message d'erreur de la plate-forme GERES,
+de l'OIO ou du service de contrôle de celui-ci transmettent les données personnelles rectifiées dans un délai de cinq jours ouvrés.
 3
 
-Les propriétaires des logements et les personnes qui y logent ont l’obligation
-d’accorder aux personnes chargées de la numérotation l’accès jusque devant
-la porte du logement et de leur indiquer le nom et le prénom des personnes qui
-y habitent.
-4
-
-Ils ont l’obligation d’informer la commune en cas de détérioration ou de disparition des plaques numérotées.
-
-2.5 Surveillance
-Art. 16
+L'OIO peut ordonner à ces communes de transmettre à nouveau les données
+et de contrôler la qualité des données de leur registre.
+Art. 30
+Renseignements détenus par des services industriels
 1
-La surveillance des communes dans le domaine de la législation sur l’harmonisation des registres officiels obéit à la législation sur les communes.
+Les communes peuvent, par voie de décision, charger les services industriels
+de leur transmettre régulièrement et gratuitement les données nécessaires à la
+détermination et à la mise à jour de l'EGID et de l’EWID des personnes établies
+ou séjournant sur le territoire communal, à condition que
+a
+b
 
-3. Gestion centrale des personnes (GCP)
-Art. 17
-But *
-1
-La Gestion centrale des personnes (GCP) sert à l’exécution de la législation
-sur les impôts et aux services désignés à l’article 18, alinéa 2, pour accomplir
-les tâches que leur prescrit la loi. *
-a* …
-b* …
-c* …
-d* …
+ces services fournissent leurs prestations sur le territoire communal;
+ces services gèrent les données personnelles demandées dans l'exercice
+de leur activité;
+c
+la transmission puisse être exigée de ces services au vu des circonstances.
 2
-L’annexe 2 indique les données gérées dans la GCP et décrit les profils d’accès existants. *
-a*
-b*
+La décision définit les données personnelles à transmettre et le cercle des
+personnes concernées, ainsi que la forme et la périodicité de la transmission.
+3
 
-…
-…
+Si ces services ne transmettent pas les données personnelles demandées, la
+commune peut, entre autres mesures de contrainte administrative, leur facturer
+un émolument proportionnel à la charge de travail que lui occasionnent la détermination et la mise à jour de l'EGID et de l'EWID.
+1)
+2)
 
-Art. 18
-Utilisation *
-1
-La GCP est utilisée par l’ICI et les autorités communales des impôts. *
-a*
-b*
-c*
-d*
-
-…
-…
-…
-…
+RS 510.10
+RS 520.11
 
 152.051
-2
 
 12
 
-Les systèmes et autorités suivants y ont en outre accès : *
-
-a*
-b*
-
-le registre foncier électronique,
-les autres systèmes de données sur les immeubles de l’administration
-cantonale, notamment les applications de la mensuration officielle,
-c * le système de l’Office des assurances sociales pour l’exécution de la LAMal et pour l’exécution de la réduction des primes,
-d * les applications des offices des poursuites et faillites,
-e* …
-e1 * les systèmes d'informations financières de l'administration cantonale et
-des établissements cantonaux de droit public,
-f * l’Office du registre du commerce,
-g* …
-g1 * le Tribunal administratif,
-h * la Commission des recours en matière fiscale,
-i * le Bureau d’encaissement des amendes des autorités judiciaires,
-k * l’Office de la circulation routière et de la navigation.
-3
-Les droits d’accès dont disposent les services mentionnés aux alinéas 1 et 2
-sont réglés à l’annexe 3. *
-a*
-b*
-c*
-d*
-e*
-f*
-
-…
-…
-…
-…
-…
-…
-
-Art. 19
-Comptes utilisateurs *
+4.2 Traitement des données du canton
+Art. 31
+Compétence
 1
-L’ICI ouvre des comptes utilisateurs auxquels sont affectés des droits d’accès
-individuels. *
-a* …
-b* …
-c* …
+L'OIO accomplit les tâches incombant au canton en vertu de la LFDP et de la
+LHR, si nécessaire en collaboration avec d'autres autorités de l'administration
+cantonale.
 2
-Les Directions, la Chancellerie d’Etat et la Direction de la magistrature désignent, dans une directive administrative conformément à l’article 4, alinéa 4, *
-a*
-b*
 
-les profils affectés aux membres d’autorités et aux systèmes d’informations, et
-les membres d’autorités de l’ICI qui peuvent demander l’ouverture, la modification et la suppression des comptes utilisateurs.
+Il est en particulier l'autorité chargée de coordonner et d'appliquer les mesures d'harmonisation des registres et d'assurer le contrôle de qualité au sens
+de l'article 9 LHR.
+3
+
+Il transmet aux autorités habilitées les données personnelles figurant sur la
+plate-forme GERES, dans le respect du droit fédéral et de la législation spéciale.
+Art. 32
+Communication de données
+1
+Dans le cadre de l'assistance administrative selon l'article 10 LCPD, l’OIO
+peut, au cas par cas, communiquer des données personnelles provenant de la
+plate-forme GERES à des fins de recherche, d'élaboration de la jurisprudence,
+de statistiques ou de planification conformément à l'article 15 LCPD.
+2
+
+Toute communication de données intervenant plusieurs fois dans l'année ou
+de manière continue requiert une réglementation des droits d'accès au sens
+des articles 18 et suivants.
+3
+
+A la demande de l'autorité habilitée à utiliser la plate-forme GERES, l'OIO est
+autorisé à communiquer des données personnelles à des mandataires aux
+conditions suivantes:
+a
+b
+
+l'autorité a délégué le traitement des données à ces tiers par contrat;
+les mandataires sont habilités à traiter les données en vertu de la réglementation des droits d'accès arrêtée par l'autorité (art. 19, al. 1, lit. b).
+4
+L'OIO arrête les conditions et charges auxquelles est subordonnée la communication de données aux autorités dotées de la personnalité juridique ou à leurs
+mandataires, en particulier:
+a
+b
+c
+d
+e
+
+la base légale fondant le traitement des données;
+le but du traitement des données;
+le profil de base ou les profils standard, ainsi que les fonctionnalités déterminant les données communicables;
+l'obligation de respecter les dispositions de SIPD;
+les éventuels émoluments à percevoir.
 
 13
 
 152.051
 
-3
-
-Elles communiquent à l’ICI la réglementation des droits d’accès et toutes les
-modifications de ceux-ci. L’ICI publie les règles concernant les droits d’accès
-sur internet. *
-4
-
-Les responsables de l’autorité communale des impôts, l’administrateur ou
-l’administratrice des finances de la commune ou le ou la secrétaire communale
-déposent les demandes d’ouverture, de modification ou de suppression de
-comptes utilisateurs au nom de l’autorité communale des impôts. Les responsables de l’autorité des impôts ainsi que les collaborateurs et collaboratrices de
-celle-ci disposent des droits d’accès conformément à l’annexe 3. *
-Art. 20
-Sécurité de l’information et protection des données *
+5 Exigences techniques
+5.1 Instructions et normes
+Art. 33
 1
-L’ICI exploite la GCP. Elle est responsable de la sécurité de l’information et de
-la protection des données. Elle définit les exigences concernant le traitement
-des données et est responsable de la suppression des données. *
-a* …
-b* …
+L'OIO édicte les instructions techniques d'harmonisation des registres cantonaux et définit les normes de traitement des données personnelles sur la plateforme GERES.
 2
-L’ICI prend des mesures appropriées aux plans technique et organisationnel
-pour que seuls les services et les personnes habilitées accèdent à la GCP. Elle
-peut édicter des instructions à cet effet. Elle veille en particulier à garantir les
-points suivants: *
-a*
 
-protection contre les accès et les modifications: une authentification sécurisée des personnes et services habilités ainsi qu’une description détaillée
-de leurs droits de lecture et d’écriture respectifs empêchent la consultation, la communication, la transmission ou la modification non autorisée
-des données de la GCP. Les données de la GCP sont transmises exclusivement sous forme codée;
-b * contrôle des accès et des modifications: les modifications des données de
-la GCP et les accès en lecture à ces données sont consignés et contrôlés;
-c * disponibilité: les contrats conclus avec l’exploitante de la GCP prévoient
-une sauvegarde régulière des données. Ils garantissent que la GCP est
-constamment disponible et que sa disponibilité est rapidement rétablie
-après une défaillance.
+L'OIO
+
+a
+b
+
+définit les spécifications d'interface avec la plate-forme GERES;
+détermine quelles versions de ces spécifications sont autorisées pour la
+transmission de données à la plate-forme GERES;
+c
+tient compte des consignes de la Confédération, l'état de la technique et
+des normes établies en la matière.
 3
-L’ICI insère et supprime, sur demande écrite des personnes concernées, les
-mentions de blocage dans la GCP (art. 10, al. 1 LReg). *
-4
+Il veille à ce que ses instructions soient accessibles au public.
 
-La responsabilité des données de la GCP appartient à l’ICI. Le numéro GCP
-ne peut être tenu que par les registres qui peuvent accéder à la GCP. *
+5.2 Certification des logiciels d'interface des registres des habitants
+Art. 34
+Principe
+1
+Sur demande écrite, l'OIO contrôle et certifie les logiciels d'interface servant à
+transmettre des données personnelles des registres des habitants à la plateforme GERES.
+2
+
+Les demandeurs et demandeuses sont tenus de collaborer au contrôle.
+
+3
+
+La certification atteste que la version du logiciel d'interface ayant été contrôlée est appropriée à la transmission de données à la plate-forme GERES et
+qu'elle est agréée.
+Art. 35
+Personnes habilitées à demander la certification
+1
+Est habilité à déposer une demande quiconque établit les deux preuves suivantes:
+a
+b
+
+Il ou elle veut développer un logiciel d'interface entre la plate-forme
+GERES et un logiciel d'exploitation d'un registre des habitants, qui est utilisé ou qu'il est prévu d'utiliser dans un proche avenir dans le canton.
+Il ou elle détient les droits de reproduction et de modification du logiciel
+d'interface et du logiciel d'exploitation du registre des habitants concerné
+dont il faut disposer pour mettre en œuvre les spécifications d'interface et
+les exigences pour la certification et il ou elle est en capacité d'y pourvoir.
 
 152.051
 
 14
 
-5
-
-L’ICI exploite un centre de clearing à la fois pour la GCP et pour la plateforme GERES. Elle exploite le centre de clearing pour la plate-forme GERES
-sur mandat et sous la responsabilité de l’OIO. *
-Art. 21
-Formes et coût de l’utilisation *
+Art. 36
+Logiciels d'Interface autorisés
 1
-L’utilisation de la GCP est automatisée via le réseau de communications
-longues distances et avec une interface entre l’application de gestion de registre et la GCP, ou interactive via le réseau de communications longues distances avec un logiciel mis à disposition par l’ICI. *
-a* …
-b* …
-2
-L’utilisation de la GCP est en principe gratuite. L’ICI peut facturer les charges
-correspondant à des prestations particulières. *
-
-4 Tâches de l’OIO
-4.1 Généralités
-Art. 22
-Compétences générales
-1
-L’OIO accomplit, si nécessaire en collaboration avec d’autres services de l’administration cantonale, les tâches du canton qui découlent de la LReg et de ses
-dispositions d’exécution lorsque ces textes législatifs ou d’autres n’en disposent pas autrement. Ses compétences consistent en particulier à
+Seul un logiciel d'interface qui répond exactement à toutes les normes actuellement en vigueur de l'association eCH est autorisé pour transmettre des données à la plate-forme GERES. Ces normes sont les suivantes:
 a
-b*
-c*
-d*
-e*
-f*
-g*
-h*
+b
+c
+d
 
-assurer, conformément à l’article 9 LHR, la coordination, l’application des
-mesures d’harmonisation et le contrôle de qualité s’y rapportant,
-exploiter la plate-forme GERES,
-gérer les droits d’accès de cette application,
-…
-…
-supprimer les données sur la plate-forme GERES conformément à la
-LReg,
-transférer, conformément à la législation fédérale et à la législation spéciale, les données de la plate-forme GERES aux services habilités,
-…
+eCH-0006 - Normes concernant les données: catégories d’étrangers,
+eCH-0007 - Norme concernant les données: communes,
+eCH-0008 - Norme concernant les données: Etats et territoires,
+eCH-0010 - Norme concernant les données: adresses postales des personnes physiques, raisons sociales, organisations et autorités,
+e
+eCH-0011 - Norme concernant les données: données concernant les personnes,
+f
+eCH-0020 - Norme d'interface - Motifs d’annonce Registre des personnes,
+g
+eCH-0021 - Norme concernant les données: données complémentaires
+relatives aux personnes,
+h
+eCH-0044 - Norme concernant les données: échange d’identifications de
+personnes,
+i
+eCH-0045 - Norme d'interface Registre électoral,
+k
+eCH-0058 - Norme d’interface Cadre d’annonce,
+l
+eCH-0135 - Norme concernant les données: lieu d'origine.
+2
+Les normes de transmission de données sont celles de Sedex selon les articles 11 et suivants OHR.
+Art. 37
+Charges
+1
+La certification est délivrée à charge, pour les détenteurs ou détentrices du
+droit de propriété, de communiquer sans délai à l'OIO, et en lui indiquant le numéro de la version, si et dans quelle mesure
+a
+
+une modification fonctionnelle est apportée au logiciel d'interface ou au logiciel d'exploitation du registre des habitants concerné, dont il ne peut pas
+être exclu qu'elle n'a aucune incidence sur la fonction du logiciel d'interface contrôlé dans le cadre de la procédure de certification;
+b
+les droits de propriété du logiciel d'interface ou du logiciel d'exploitation du
+registre des habitants concerné sont cédés à un tiers.
+2
+L'OIO peut assortir la certification d'autres charges.
+Art. 38
+Retrait et expiration
+1
+L'OIO peut à tout moment retirer la certification, notamment
+a
+
+en cas de modification des fondements effectifs, juridiques ou techniques
+de la certification;
 
 15
 
 152.051
 
-Art. 22a * Communication de données
-1
-L’OIO peut, au cas par cas, communiquer à des autorités des données de la
-plate-forme GERES dans le cadre des articles 10 ou 15 de la loi du 19 février
-1986 sur la protection des données (LCPD)1). *
-2
-
-Il peut communiquer régulièrement
-
-a
-
-aux organisations chargées par la Direction de la santé publique et de la
-prévoyance sociale de mener des programmes de dépistage du cancer
-du sein réalisé par mammographie: les données nécessaires pour contacter les femmes du groupe d’âge concerné,
-à l’Office de la sécurité civile, du sport et des affaires militaires: des
-adresses d’enfants afin de les informer sur les programmes de promotion
-du sport et de la santé.
-
 b
 
-Art. 23
-Sécurité de l’information et protection des données *
-1
-L’OIO est responsable de la sécurité de l’information et de la protection des
-données dans le domaine de la plate-forme GERES et du réseau longues distances. *
+en cas de manquement aux charges attachées à la certification.
+La certification expire d'elle-même lorsque la version du logiciel d'interface
+mis en œuvre dans la version contrôlée n’est plus admise pour la transmission
+de données à la plate-forme GERES.
 2
 
-Il prend des mesures techniques et organisationnelles pour garantir notamment les points suivants:
-a*
+6 Coûts
+Art. 39
 
-b*
+Emoluments de sommation pour non-traitement des erreurs signalées
+1
+Au terme du délai de cinq jours prévu à l'article 29, alinéa 2 pour rectifier une
+erreur signalée, l'OIO envoie une sommation à la commune en lui impartissant
+un nouveau délai de cinq jours ouvrés.
+2
 
-c*
+Si la commune n'a toujours pas réagi au terme de ce nouveau délai, l'OIO lui
+envoie une seconde sommation et lui facture 50 francs d'émolument de sommation par erreur signalée n'ayant pas été traitée.
+Art. 40
+Fourniture de données
+1
+Les données sont fournies gratuitement aux autorités de l'administration cantonale qui ne sont pas dotées de la personnalité juridique, ainsi qu'aux paroisses et aux communes municipales ou bourgeoises, sauf pour ce qui
+concerne les coûts d'utilisation de Sedex, que l'OIO peut leur refacturer.
+2
 
-d*
+L'OIO facture en plus les autres coûts externes aux organisations autonomes
+chargées de tâches publiques incombant à l'administration cantonale et aux
+autorités au sens de la LCo ou de la LEgN.
+3
 
+Il facture les coûts, aussi bien internes qu'externes, à toute organisation interrogeant GERES qui poursuit aussi un but commercial.
+Art. 41
+Certification
+1
+La certification est en principe gratuite.
+2
+
+Les demandeurs et demandeuses supportent leurs propres frais.
+
+3
+
+L'OIO peut facturer des émoluments conformément à l'article 8 de l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale
+(ordonnance sur les émoluments; OEmo) 1) en fonction du temps requis lorsque
+la certification ou son retrait représente une charge de travail particulière, imputable aux demandeurs et demandeuses, notamment suite à leur manque de
+coopération.
 1)
 
-protection contre les accès et les modifications: une authentification sécurisée des personnes et services habilités ainsi qu’une description détaillée
-de leurs droits de lecture et d’écriture respectifs empêchent la consultation, la communication, la transmission ou la modification non autorisée
-des données de la plate-forme GERES. Les données de la plate-forme
-GERES sont transmises exclusivement sous forme codée;
-contrôle des accès et des modifications: toutes les modifications de données sur la plate-forme GERES de même que tout accès en lecture présentant un risque élevé d’abus sont enregistrés et vérifiés par sondage au
-minimum tous les trois mois quant à leur régularité. Les enregistrements
-sont conservés pendant six mois;
-disponibilité: les contrats conclus avec l’exploitante de la plate-forme
-GERES prévoient une sauvegarde régulière des données. Ils garantissent
-que la plate-forme GERES est constamment disponible et que sa disponibilité est rapidement rétablie après une défaillance;
-audits: la mise en œuvre des mesures visant la sécurité de l'information et
-la protection des données est régulièrement vérifiée par des tiers.
-
-RSB 152.04
+RSB 154.21
 
 152.051
 
 16
 
-3
-
-Il définit les mesures à adopter en se fondant sur une analyse de risques réalisée conformément au niveau de la technique et aux normes éprouvées.
-4
-
-Pour mettre en œuvre ces mesures, il édicte des instructions, arrête des décisions ou conclut des contrats.
-5
-
-Il veille à ce que les utilisateurs et utilisatrices de la plate-forme GERES bénéficient d’une formation appropriée. *
-Art. 24
-Instructions spéciales
+7 Dispositions transitoires et dispositions finales
+Art. 42
+Droit transitoire
 1
-L’OIO édicte les instructions spéciales qui sont nécessaires à l’harmonisation
-des registres cantonaux.
+Les limitations de communication de données au sens des articles 15, alinéa 2 et 16, alinéa 1 doivent être mises en œuvre sur la plate-forme GERES
+dans les trois ans suivant l'entrée en vigueur de la présente ordonnance.
 2
 
-Il fixe les exigences requises pour le traitement des données sur la plateforme GERES. *
+Les réglementations des droits d'accès au sens des articles 18 et suivants
+doivent être édictées ou actualisées dans un délai d'un an à compter de l'entrée en vigueur de la présente ordonnance. Passé ce délai, l'OIO rejettera toute
+demande de création ou de modification de comptes d'utilisateur et supprimera
+les comptes existants.
 3
 
-Il définit la spécification des interfaces pour la plate-forme GERES et désigne
-les versions de cette spécification qui sont autorisées pour le transfert des données sur la plate-forme GERES (art. 27).
-4
-
-Il se réfère, pour la mise en œuvre du présent article, aux consignes de la
-Confédération, au progrès technique et aux normes en vigueur aux plans technique et professionnel.
-5
-
-Il rend les instructions au sens du présent article accessibles sur internet.
-
-4.2 Certification des interfaces des logiciels de gestion de registre des
-communes
-Art. 25
-Principe
+Les droits d'accès au sens de l'article 14 en relation avec l'annexe 1 de l'ordonnance du 12 mars 2008 sur l'harmonisation des registres officiels (OReg) 1)
+sont valables jusqu'à l'entrée en vigueur des réglementations des droits d'accès.
+Art. 43
+Modifications d'actes législatifs
 1
-L’OIO examine et certifie, sur requête écrite, des interfaces logicielles pour le
-transfert de données sur la plate-forme GERES.
-2
-
-Les requérants et requérantes sont tenus de coopérer à l’examen.
-
-3
-
-La certification atteste que la version de l’interface qui a fait l’objet de l’examen est appropriée et autorisée pour le transfert des données sur la plateforme GERES.
-Art. 26
-Qualité pour requérir
-1
-A qualité pour requérir quiconque peut prouver
+Les actes législatifs suivants sont modifiés:
 a
+b
+c
+d
+e
+f
 
-qu’il veut développer une interface entre la plate-forme GERES et un logiciel de gestion de registre de la commune commercialisé dans le canton
-ou dont la commercialisation est en vue, et
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+ordonnance du 23 décembre 2009 portant introduction de la loi fédérale
+sur les documents d'identité (OiLDI)2),
+ordonnance du 10 décembre 1980 concernant le registre des électeurs
+(ORE)3),
+ordonnance du 27 octobre 2010 sur le vote électronique des électeurs et
+électrices suisses de l'étranger (OVEESE)4),
+ordonnance du 24 janvier 2018 sur les technologies de l’information et de
+la communication de l’administration cantonale (OTIC)5),
+ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction des finances (ordonnance d'organisation FIN, OO FIN) 6),
+ordonnance du 22 février 1995 fixant les émoluments de l'administration
+cantonale (ordonnance sur les émoluments; OEmo) 7),
+
+RSB 152.051
+RSB 123.22
+RSB 141.113
+RSB 141.114
+RSB 152.042
+RSB 152.221.171
+RSB 154.21
 
 17
 
 152.051
 
-b
+g
 
-qu’il est habilité et en mesure de faire des copies et de modifier le logiciel
-d’interface et le logiciel de gestion de registre de la commune qui en fait
-partie dans les limites où cela est nécessaire pour remplir les conditions
-relatives à l’interface et pour obtenir la certification (ayant droit).
+ordonnance du 24 avril 2019 sur les Eglises nationales bernoises
+(OEgN)8),
+ordonnance du 2 novembre 2011 sur les prestations d’insertion sociale
+(OPIS)2).
 
-Art. 27
-Interfaces autorisées
+h
+
+Art. 44
+Abrogation d'un acte législatif
 1
-Sont autorisées pour le transfert des données sur la plate-forme GERES les
-interfaces qui répondent correctement et totalement à l’une des spécifications
-suivantes:
-a*
-
-b
-
-normes de l’Association eCH «eCH-0011 Données des habitants», «eCH0020 Liste d’évènements liés au Contrôle de l’habitant», «eCH-0021 Données supplémentaires de personnes» et «eCH-0045 Données registre
-électoral» ou
-spécification d’interface pour la plate-forme GERES dans l’une des versions qui sont désignées comme étant autorisées sur le site internet de
-l’OIO.
-
-Art. 28
-Charges
+L'ordonnance du 12 mars 2008 sur l'harmonisation des registres officiels
+(OReg)3) est abrogée.
+Art. 45
+Entrée en vigueur
 1
-La certification est délivrée assortie de la charge, pour les ayants droit, d’informer immédiatement l’OIO en lui communiquant le numéro de version
-concernée, lorsque
-a
-
-le logiciel d’interface ou le logiciel de gestion de registre de la commune
-qui en fait partie subit une modification fonctionnelle dont il n’est pas à exclure qu’elle ait des répercussions sur la fonction du logiciel d’interface
-ayant été examinée dans le cadre de la certification,
-b
-les droits sur le logiciel d’interface ou sur le logiciel de gestion de registre
-de la commune qui en fait partie passent à des tiers,
-et de lui indiquer dans quelle mesure ces changements interviennent.
+La présente ordonnance entre en vigueur le 1er mars 2021.
 2
 
-L’OIO peut assortir la certification d’autres charges.
+L'article 15, alinéa 2 et l'article 16, alinéa 1 s'appliquent à partir du 1 er mars
+2024.
 
-Art. 29
-Retrait et expiration
-1
-L’OIO peut à tout moment retirer la certification, notamment en cas de
-a
+Berne, le 20 janvier 2021
 
-modification des bases effectives, juridiques ou techniques de la certification,
-b
-violation des charges de certification.
-2
-La certification expire d’emblée lorsque la version de la spécification du logiciel mise en oeuvre par la version de l’interface examinée n’est plus habilitée
-pour le transfert des données sur la plate-forme GERES.
+8)
+2)
+3)
+
+RSB 410.111
+RSB 860.113
+RSB 152.051
+
+Au nom du Conseil-exécutif,
+le président: Schnegg
+le chancelier: Auer
 
 152.051
 
 18
 
-Art. 30
-Coût
-1
-La certification est en principe gratuite.
-2
-
-Les requérants et requérantes assument leurs propres frais.
-
-3
-
-L’OIO peut percevoir des émoluments fixés en fonction du temps selon l’article 8 de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (ordonnance sur les émoluments; OEmo) 1) si l’octroi ou le retrait de la certification lui cause des frais particuliers que les requérants doivent
-assumer, notamment pour cause d’insuffisance de coopération.
-
-4.3 Décisions
-Art. 31
-1
-L’OIO fixe ou constate par voie de décision, notamment : *
-a
-b
-c*
-d
-e*
-f*
-g
-h
-
-la date des transferts de données (art. 6), après consultation informelle de
-la commune,
-l’aboutissement du transfert définitif des données,
-les conditions d’accès au réseau longues distances (art. 10, al. 2),
-le droit des communes à rémunération (art. 11),
-…
-la mise en œuvre des mesures visant la sécurité de l'information et la protection des données (art. 23, al. 4),
-le refus d’octroyer ou le retrait de la certification de l’interface logicielle
-(art. 25 et 29),
-l’octroi de la certification de l’interface logicielle assorti de charges supplémentaires (art. 28, al. 2).
-
-5 Dispositions transitoires et dispositions finales
-Art. 32 *
-
-…
-
-Art. 33 *
-
-…
-
-Art. 34 *
-
-…
-
-Art. 35 *
-
-…
-
-1)
-
-RSB 154.21
-
-19
-
-152.051
-
-Art. 36
-Modification d’actes législatifs
-1
-Les actes législatifs suivants sont modifiés:
-1.
-2.
-3.
-4.
-5.
-
-Ordonnance du 18 juin 1986 sur l’établissement et le séjour des Suisses
-(OES):1)
-Ordonnance du 19 juillet 1972 concernant l’établissement et le séjour des
-étrangers:2)
-Ordonnance du 10 décembre 1980 concernant le registre des électeurs
-(ORE):3)
-Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction des finances (Ordonnance d’organisation FIN, OO FIN): 4)
-Ordonnance du 19 octobre 1994 concernant les indemnités versées aux
-communes pour la tenue des registres ecclésiastiques:5)
-
-Art. 37
-Abrogation d’un acte législatif
-1
-L’ordonnance du 14 décembre 2005 sur l’harmonisation des données avec
-les systèmes d’informations financières (ordonnance sur l’harmonisation des
-données financières, OHDF; RSB 152.041.2) est abrogée.
-Art. 38
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er juin 2008.
-
-T1 Dispositions transitoires de la modification du 30.06.2010 *
-Art. T1-1 *
-1
-Le droit de l'Office de la population et des migrations d'accéder aux caractères des chiffres 1.6.1 à 1.6.10 de l'annexe 1 de l'OReg ne s'applique qu'à
-partir du 1er janvier 2011.
-2
-
-Les communes mettent en œuvre l'article 14, lettre h de l'ordonnance concernant le registre des électeurs jusqu'au 30 novembre 2011 au plus tard.
-
-1)
-2)
-
-3)
-4)
-5)
-
-RSB 122.161
-Abrogée par O du 14. 10. 2009 portant introduction de la loi fédérale sur l’asile et de la loi fédé rale sur les étrangers (OiLFAE); RSB 122.201
-RSB 141.113
-RSB 152.221.171
-RSB 415.11
-
-152.051
-Berne, le 12 mars 2008
-
-20
-Au nom du Conseil-exécutif,
-le président: Gasche
-le chancelier: Nuspliger
-
-Le Département fédéral de l'intérieur a pris acte de la présente ordonnance le
-8 mai 2008.
-
-21
-
-152.051
-
 Tableau des modifications par date de décision
 Décision
-12.03.2008
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-30.06.2010
-30.06.2010
-30.06.2010
-30.06.2010
-30.06.2010
-30.06.2010
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-24.10.2012
-24.10.2012
-24.10.2012
-24.10.2012
-24.10.2012
-24.10.2012
-24.10.2012
-24.10.2012
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
+20.01.2021
 
 Entrée en vigueur
-01.06.2008
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.09.2010
-01.09.2010
-01.09.2010
-01.09.2010
-01.09.2010
-01.09.2010
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.03.2021
 
 Elément
 
@@ -1091,1059 +953,14 @@ Modification
 Référence ROB
 
 Texte législatif
-Art. 10 al. 2, a
-Titre 2.4
-Art. 14a
-Art. 15
-Art. 15 al. 1
-Art. 18 al. 1, a
-Art. 18 al. 2, h
-Art. 34 al. 1
-Art. 34 al. 3
-Art. 34 al. 5
-Annexe 2
-Art. 6 al. 2
-Art. 7 al. 2
-Art. 14
-Art. 27 al. 1, a
-Titre T1
-Art. T1-1
-Art. 14 al. 1, k
-Art. 14 al. 1, l
-Art. 14 al. 1, m
-Art. 18 al. 1
-Art. 18 al. 2, d
-Art. 18 al. 2, g
-Art. 14 al. 1, k
-Art. 18 al. 2, d
-Art. 1 al. 1, h
-Art. 14 al. 1, c
-Art. 14 al. 1, e
-Art. 14 al. 1, n
-Art. 14 al. 1, o
-Art. 14 al. 1, p
-Art. 22a
-Annexe 2
-Art. 14 al. 1, d
-Art. 14 al. 1, f
-Art. 14 al. 1, q
-Art. 14 al. 1, r
-Art. 14 al. 1, s
-Art. 14 al. 1, t
-Art. 14 al. 1, u
 
 première version
-modifié
-modifié
-introduit
-titre modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-introduit
-Contenu modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-Contenu modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
 
-08-40
-09-81
-09-81
-09-81
-09-81
-09-81
-09-81
-09-81
-09-81
-09-81
-09-81
-09-81
-10-60
-10-60
-10-60
-10-60
-10-60
-10-60
-11-120
-11-120
-11-120
-11-120
-11-120
-11-120
-11-129
-11-129
-12-96
-12-96
-12-96
-12-96
-12-96
-12-96
-12-96
-12-96
-14-99
-14-99
-14-99
-14-99
-14-99
-14-99
-14-99
+21-006
+
+19
 
 152.051
-Décision
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-
-22
-Entrée en vigueur
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 14 al. 1, v
-Art. 18 al. 2, e
-Annexe 1
-Annexe 3
-Art. 1 al. 1, a
-Art. 1 al. 1, i
-Art. 1 al. 1, k
-Art. 2 al. 2
-Art. 2 al. 3
-Art. 3 al. 4
-Art. 4 al. 1
-Art. 4 al. 1, b
-Art. 4 al. 3
-Art. 4 al. 5
-Art. 7 al. 2, a
-Art. 8 al. 1
-Art. 10
-Art. 10 al. 1
-Art. 10 al. 2
-Art. 10 al. 2, a
-Art. 13
-Art. 14 al. 1
-Art. 14 al. 1, a
-Art. 14 al. 1, b
-Art. 14 al. 1, b, 1.
-Art. 14 al. 1, b, 2.
-Art. 14 al. 1, c
-Art. 14 al. 1, c, 1.
-Art. 14 al. 1, c, 2.
-Art. 14 al. 1, c, 3.
-Art. 14 al. 1, c, 4.
-Art. 14 al. 1, c, 5.
-Art. 14 al. 1, c, 6.
-Art. 14 al. 1, d
-Art. 14 al. 1, d, 1.
-Art. 14 al. 1, d, 2.
-Art. 14 al. 1, d, 3.
-Art. 14 al. 1, d, 4.
-Art. 14 al. 1, d, 5.
-Art. 14 al. 1, d, 6.
-Art. 14 al. 1, d, 7.
-Art. 14 al. 1, e
-Art. 14 al. 1, e, 1.
-Art. 14 al. 1, e, 2.
-
-introduit
-abrogé
-Contenu modifié
-Contenu modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-
-14-99
-14-99
-14-99
-14-99
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-
-23
-Décision
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-
-152.051
-Entrée en vigueur
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 14 al. 1, e, 3.
-Art. 14 al. 1, e, 4.
-Art. 14 al. 1, e, 5.
-Art. 14 al. 1, f
-Art. 14 al. 1, g
-Art. 14 al. 1, g, 1.
-Art. 14 al. 1, g, 2.
-Art. 14 al. 1, g, 3.
-Art. 14 al. 1, h
-Art. 14 al. 1, h, 1.
-Art. 14 al. 1, h, 2.
-Art. 14 al. 1, i
-Art. 14 al. 1, k
-Art. 14 al. 1, l
-Art. 14 al. 1, m
-Art. 14 al. 1, n
-Art. 14 al. 1, o
-Art. 14 al. 1, p
-Art. 14 al. 1, q
-Art. 14 al. 1, r
-Art. 14 al. 1, s
-Art. 14 al. 1, t
-Art. 14 al. 1, u
-Art. 14 al. 1, v
-Art. 14 al. 2
-Art. 14 al. 2, a
-Art. 14 al. 2, b
-Art. 14 al. 2, c
-Art. 14 al. 3
-Art. 17
-Art. 17 al. 1
-Art. 17 al. 1, a
-Art. 17 al. 1, b
-Art. 17 al. 1, c
-Art. 17 al. 1, d
-Art. 17 al. 2
-Art. 17 al. 2, a
-Art. 17 al. 2, b
-Art. 18
-Art. 18 al. 1
-Art. 18 al. 1, b
-Art. 18 al. 1, c
-Art. 18 al. 1, d
-Art. 18 al. 2
-
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-introduit
-introduit
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-
-152.051
-Décision
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-
-24
-Entrée en vigueur
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 18 al. 2, a
-Art. 18 al. 2, b
-Art. 18 al. 2, c
-Art. 18 al. 2, d
-Art. 18 al. 2, e1
-Art. 18 al. 2, f
-Art. 18 al. 2, g1
-Art. 18 al. 2, h
-Art. 18 al. 2, i
-Art. 18 al. 2, k
-Art. 18 al. 3
-Art. 18 al. 3, a
-Art. 18 al. 3, b
-Art. 18 al. 3, c
-Art. 18 al. 3, d
-Art. 18 al. 3, e
-Art. 18 al. 3, f
-Art. 19
-Art. 19 al. 1
-Art. 19 al. 1, a
-Art. 19 al. 1, b
-Art. 19 al. 1, c
-Art. 19 al. 2
-Art. 19 al. 2, a
-Art. 19 al. 2, b
-Art. 19 al. 3
-Art. 19 al. 4
-Art. 20
-Art. 20 al. 1
-Art. 20 al. 1, a
-Art. 20 al. 1, b
-Art. 20 al. 2
-Art. 20 al. 2, a
-Art. 20 al. 2, b
-Art. 20 al. 2, c
-Art. 20 al. 3
-Art. 20 al. 4
-Art. 20 al. 5
-Art. 21
-Art. 21 al. 1
-Art. 21 al. 1, a
-Art. 21 al. 1, b
-Art. 21 al. 2
-Art. 22 al. 1, b
-
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-introduit
-introduit
-modifié
-introduit
-titre modifié
-modifié
-abrogé
-abrogé
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-titre modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-
-25
-Décision
-
-152.051
-Elément
-
-Modification
-
-Référence ROB
-
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-
-Entrée en vigueur
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-
-Art. 22 al. 1, c
-Art. 22 al. 1, d
-Art. 22 al. 1, e
-Art. 22 al. 1, f
-Art. 22 al. 1, g
-Art. 22 al. 1, h
-Art. 22a al. 1
-Art. 23 al. 1
-Art. 23 al. 2, a
-Art. 23 al. 2, b
-Art. 23 al. 2, c
-Art. 23 al. 5
-Art. 24 al. 2
-Art. 31 al. 1
-Art. 31 al. 1, c
-Art. 31 al. 1, e
-Art. 32
-Art. 33
-Art. 34
-Art. 35
-Annexe 1
-
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-
-09.12.2015
-
-01.02.2016
-
-Annexe 3
-
-08.06.2016
-08.06.2016
-22.08.2018
-22.08.2018
-22.08.2018
-24.04.2019
-20.11.2019
-20.11.2019
-20.11.2019
-20.11.2019
-20.11.2019
-20.11.2019
-20.11.2019
-22.04.2020
-22.04.2020
-22.04.2020
-22.04.2020
-
-01.08.2016
-01.08.2016
-01.12.2018
-01.12.2018
-01.12.2018
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-
-Art. 14 al. 1, e, 2.
-Annexe 1
-Art. 14 al. 1
-Art. 14 al. 1, e
-Art. 14 al. 1, e, 2.
-Annexe 1
-Art. 10 al. 2, c
-Art. 20
-Art. 20 al. 1
-Art. 23
-Art. 23 al. 1
-Art. 23 al. 2, d
-Art. 31 al. 1, f
-Art. 14 al. 1, a
-Art. 14 al. 1, a, 1.
-Art. 14 al. 1, a, 2.
-Annexe 1
-
-modifié
-abrogé
-abrogé
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-Titre et contenu
-modifiés
-Titre et contenu
-modifiés
-modifié
-Contenu modifié
-modifié
-modifié
-modifié
-Contenu modifié
-modifié
-titre modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-Contenu modifié
-
-16-001
-16-042
-16-042
-18-060
-18-060
-18-060
-19-033
-19-080
-19-080
-19-080
-19-080
-19-080
-19-080
-19-080
-20-036
-20-036
-20-036
-20-036
-
-152.051
-
-26
 
 Tableau des modifications par disposition
 Elément
@@ -2151,5140 +968,1230 @@ Elément
 Décision
 
 Texte législatif
-Art. 1 al. 1, a
-Art. 1 al. 1, h
-Art. 1 al. 1, i
-Art. 1 al. 1, k
-Art. 2 al. 2
-Art. 2 al. 3
-Art. 3 al. 4
-Art. 4 al. 1
-Art. 4 al. 1, b
-Art. 4 al. 3
-Art. 4 al. 5
-Art. 6 al. 2
-Art. 7 al. 2
-Art. 7 al. 2, a
-Art. 8 al. 1
-Art. 10
-Art. 10 al. 1
-Art. 10 al. 2
-Art. 10 al. 2, a
-Art. 10 al. 2, a
-Art. 10 al. 2, c
-Art. 13
-Art. 14
-Art. 14 al. 1
-Art. 14 al. 1
-Art. 14 al. 1, a
-Art. 14 al. 1, a
-Art. 14 al. 1, a, 1.
-Art. 14 al. 1, a, 2.
-Art. 14 al. 1, b
-Art. 14 al. 1, b, 1.
-Art. 14 al. 1, b, 2.
-Art. 14 al. 1, c
-Art. 14 al. 1, c
-Art. 14 al. 1, c, 1.
-Art. 14 al. 1, c, 2.
-Art. 14 al. 1, c, 3.
-Art. 14 al. 1, c, 4.
-Art. 14 al. 1, c, 5.
-Art. 14 al. 1, c, 6.
 
-12.03.2008
-09.12.2015
-24.10.2012
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-30.06.2010
-30.06.2010
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-01.07.2009
-09.12.2015
-20.11.2019
-09.12.2015
-30.06.2010
-09.12.2015
-22.08.2018
-09.12.2015
-22.04.2020
-22.04.2020
-22.04.2020
-09.12.2015
-09.12.2015
-09.12.2015
-24.10.2012
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
+20.01.2021
 
 Entrée en vigueur
-01.06.2008
-01.02.2016
-01.01.2013
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.09.2010
-01.09.2010
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.10.2009
-01.02.2016
-01.01.2020
-01.02.2016
-01.09.2010
-01.02.2016
-01.12.2018
-01.02.2016
-01.05.2020
-01.05.2020
-01.05.2020
-01.02.2016
-01.02.2016
-01.02.2016
-01.01.2013
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
+01.03.2021
 
 Modification
 
 Référence ROB
 
 première version
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-abrogé
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 
-08-40
-16-001
-12-96
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-10-60
-10-60
-16-001
-16-001
-16-001
-16-001
-16-001
-09-81
-16-001
-19-080
-16-001
-10-60
-16-001
-18-060
-16-001
-20-036
-20-036
-20-036
-16-001
-16-001
-16-001
-12-96
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
+21-006
 
-27
+1.9
 
-152.051
+1.10
 
-Elément
-
-Décision
-
-Art. 14 al. 1, d
-Art. 14 al. 1, d
-Art. 14 al. 1, d, 1.
-Art. 14 al. 1, d, 2.
-Art. 14 al. 1, d, 3.
-Art. 14 al. 1, d, 4.
-Art. 14 al. 1, d, 5.
-Art. 14 al. 1, d, 6.
-Art. 14 al. 1, d, 7.
-Art. 14 al. 1, e
-Art. 14 al. 1, e
-Art. 14 al. 1, e
-Art. 14 al. 1, e, 1.
-Art. 14 al. 1, e, 2.
-Art. 14 al. 1, e, 2.
-Art. 14 al. 1, e, 2.
-Art. 14 al. 1, e, 3.
-Art. 14 al. 1, e, 4.
-Art. 14 al. 1, e, 5.
-Art. 14 al. 1, f
-Art. 14 al. 1, f
-Art. 14 al. 1, g
-Art. 14 al. 1, g, 1.
-Art. 14 al. 1, g, 2.
-Art. 14 al. 1, g, 3.
-Art. 14 al. 1, h
-Art. 14 al. 1, h, 1.
-Art. 14 al. 1, h, 2.
-Art. 14 al. 1, i
-Art. 14 al. 1, k
-Art. 14 al. 1, k
-Art. 14 al. 1, k
-Art. 14 al. 1, l
-Art. 14 al. 1, l
-Art. 14 al. 1, m
-Art. 14 al. 1, m
-Art. 14 al. 1, n
-Art. 14 al. 1, n
-Art. 14 al. 1, o
-Art. 14 al. 1, o
-Art. 14 al. 1, p
-Art. 14 al. 1, p
-Art. 14 al. 1, q
-Art. 14 al. 1, q
-
-29.10.2014
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-24.10.2012
-09.12.2015
-22.08.2018
-09.12.2015
-09.12.2015
-08.06.2016
-22.08.2018
-09.12.2015
-09.12.2015
-09.12.2015
-29.10.2014
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-26.10.2011
-26.10.2011
-09.12.2015
-26.10.2011
-09.12.2015
-26.10.2011
-09.12.2015
-24.10.2012
-09.12.2015
-24.10.2012
-09.12.2015
-24.10.2012
-09.12.2015
-29.10.2014
-09.12.2015
-
-Entrée en vigueur
-01.01.2015
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.01.2013
-01.02.2016
-01.12.2018
-01.02.2016
-01.02.2016
-01.08.2016
-01.12.2018
-01.02.2016
-01.02.2016
-01.02.2016
-01.01.2015
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.01.2012
-01.01.2012
-01.02.2016
-01.01.2012
-01.02.2016
-01.01.2012
-01.02.2016
-01.01.2013
-01.02.2016
-01.01.2013
-01.02.2016
-01.01.2013
-01.02.2016
-01.01.2015
-01.02.2016
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-abrogé
-introduit
-modifié
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-
-14-99
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-12-96
-16-001
-18-060
-16-001
-16-001
-16-042
-18-060
-16-001
-16-001
-16-001
-14-99
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-11-120
-11-129
-16-001
-11-120
-16-001
-11-120
-16-001
-12-96
-16-001
-12-96
-16-001
-12-96
-16-001
-14-99
-16-001
-
-152.051
-
-28
-
-Elément
-
-Décision
-
-Art. 14 al. 1, r
-Art. 14 al. 1, r
-Art. 14 al. 1, s
-Art. 14 al. 1, s
-Art. 14 al. 1, t
-Art. 14 al. 1, t
-Art. 14 al. 1, u
-Art. 14 al. 1, u
-Art. 14 al. 1, v
-Art. 14 al. 1, v
-Art. 14 al. 2
-Art. 14 al. 2, a
-Art. 14 al. 2, b
-Art. 14 al. 2, c
-Art. 14 al. 3
-Titre 2.4
-Art. 14a
-Art. 15
-Art. 15 al. 1
-Art. 17
-Art. 17 al. 1
-Art. 17 al. 1, a
-Art. 17 al. 1, b
-Art. 17 al. 1, c
-Art. 17 al. 1, d
-Art. 17 al. 2
-Art. 17 al. 2, a
-Art. 17 al. 2, b
-Art. 18
-Art. 18 al. 1
-Art. 18 al. 1
-Art. 18 al. 1, a
-Art. 18 al. 1, b
-Art. 18 al. 1, c
-Art. 18 al. 1, d
-Art. 18 al. 2
-Art. 18 al. 2, a
-Art. 18 al. 2, b
-Art. 18 al. 2, c
-Art. 18 al. 2, d
-Art. 18 al. 2, d
-Art. 18 al. 2, d
-Art. 18 al. 2, e
-Art. 18 al. 2, e1
-
-29.10.2014
-09.12.2015
-29.10.2014
-09.12.2015
-29.10.2014
-09.12.2015
-29.10.2014
-09.12.2015
-29.10.2014
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-26.10.2011
-09.12.2015
-01.07.2009
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-26.10.2011
-26.10.2011
-09.12.2015
-29.10.2014
-09.12.2015
-
-Entrée en vigueur
-01.01.2015
-01.02.2016
-01.01.2015
-01.02.2016
-01.01.2015
-01.02.2016
-01.01.2015
-01.02.2016
-01.01.2015
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.01.2012
-01.02.2016
-01.10.2009
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.01.2012
-01.01.2012
-01.02.2016
-01.01.2015
-01.02.2016
-
-Modification
-
-Référence ROB
-
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-titre modifié
-modifié
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-titre modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-
-14-99
-16-001
-14-99
-16-001
-14-99
-16-001
-14-99
-16-001
-14-99
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-09-81
-09-81
-09-81
-09-81
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-11-120
-16-001
-09-81
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-11-120
-11-129
-16-001
-14-99
-16-001
-
-29
-
-152.051
-
-Elément
-
-Décision
-
-Art. 18 al. 2, f
-Art. 18 al. 2, g
-Art. 18 al. 2, g1
-Art. 18 al. 2, h
-Art. 18 al. 2, h
-Art. 18 al. 2, i
-Art. 18 al. 2, k
-Art. 18 al. 3
-Art. 18 al. 3, a
-Art. 18 al. 3, b
-Art. 18 al. 3, c
-Art. 18 al. 3, d
-Art. 18 al. 3, e
-Art. 18 al. 3, f
-Art. 19
-Art. 19 al. 1
-Art. 19 al. 1, a
-Art. 19 al. 1, b
-Art. 19 al. 1, c
-Art. 19 al. 2
-Art. 19 al. 2, a
-Art. 19 al. 2, b
-Art. 19 al. 3
-Art. 19 al. 4
-Art. 20
-Art. 20
-Art. 20 al. 1
-Art. 20 al. 1
-Art. 20 al. 1, a
-Art. 20 al. 1, b
-Art. 20 al. 2
-Art. 20 al. 2, a
-Art. 20 al. 2, b
-Art. 20 al. 2, c
-Art. 20 al. 3
-Art. 20 al. 4
-Art. 20 al. 5
-Art. 21
-Art. 21 al. 1
-Art. 21 al. 1, a
-Art. 21 al. 1, b
-Art. 21 al. 2
-Art. 22 al. 1, b
-Art. 22 al. 1, c
-
-09.12.2015
-26.10.2011
-09.12.2015
-01.07.2009
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-20.11.2019
-09.12.2015
-20.11.2019
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-
-Entrée en vigueur
-01.02.2016
-01.01.2012
-01.02.2016
-01.10.2009
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.01.2020
-01.02.2016
-01.01.2020
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-
-Modification
-
-Référence ROB
-
-modifié
-abrogé
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-titre modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-introduit
-introduit
-modifié
-introduit
-titre modifié
-titre modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-titre modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-
-16-001
-11-120
-16-001
-09-81
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-19-080
-16-001
-19-080
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-16-001
-
-152.051
-
-30
-
-Elément
-
-Décision
-
-Art. 22 al. 1, d
-Art. 22 al. 1, e
-Art. 22 al. 1, f
-Art. 22 al. 1, g
-Art. 22 al. 1, h
-Art. 22a
-Art. 22a al. 1
-Art. 23
-Art. 23 al. 1
-Art. 23 al. 1
-Art. 23 al. 2, a
-Art. 23 al. 2, b
-Art. 23 al. 2, c
-Art. 23 al. 2, d
-Art. 23 al. 5
-Art. 24 al. 2
-Art. 27 al. 1, a
-Art. 31 al. 1
-Art. 31 al. 1, c
-Art. 31 al. 1, e
-Art. 31 al. 1, f
-Art. 32
-Art. 33
-Art. 34
-Art. 34 al. 1
-Art. 34 al. 3
-Art. 34 al. 5
-Art. 35
-Titre T1
-Art. T1-1
-Annexe 1
-Annexe 1
-
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-09.12.2015
-24.10.2012
-09.12.2015
-20.11.2019
-09.12.2015
-20.11.2019
-09.12.2015
-09.12.2015
-09.12.2015
-20.11.2019
-09.12.2015
-09.12.2015
-30.06.2010
-09.12.2015
-09.12.2015
-09.12.2015
-20.11.2019
-09.12.2015
-09.12.2015
-09.12.2015
-01.07.2009
-01.07.2009
-01.07.2009
-09.12.2015
-30.06.2010
-30.06.2010
-29.10.2014
-09.12.2015
-
-Entrée en vigueur
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.01.2013
-01.02.2016
-01.01.2020
-01.02.2016
-01.01.2020
-01.02.2016
-01.02.2016
-01.02.2016
-01.01.2020
-01.02.2016
-01.02.2016
-01.09.2010
-01.02.2016
-01.02.2016
-01.02.2016
-01.01.2020
-01.02.2016
-01.02.2016
-01.02.2016
-01.10.2009
-01.10.2009
-01.10.2009
-01.02.2016
-01.09.2010
-01.09.2010
-01.01.2015
-01.02.2016
-
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 2
-Annexe 2
-Annexe 3
-Annexe 3
-
-08.06.2016
-24.04.2019
-22.04.2020
-01.07.2009
-24.10.2012
-29.10.2014
-09.12.2015
-
-01.08.2016
-01.01.2020
-01.05.2020
-01.10.2009
-01.01.2013
-01.01.2015
-01.02.2016
-
-Modification
-
-Référence ROB
-
-abrogé
-abrogé
-modifié
-modifié
-abrogé
-introduit
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-introduit
-abrogé
-introduit
-introduit
-Contenu modifié
-Titre et contenu
-modifiés
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Titre et contenu
-modifiés
-
-16-001
-16-001
-16-001
-16-001
-16-001
-12-96
-16-001
-19-080
-16-001
-19-080
-16-001
-16-001
-16-001
-19-080
-16-001
-16-001
-10-60
-16-001
-16-001
-16-001
-19-080
-16-001
-16-001
-16-001
-09-81
-09-81
-09-81
-16-001
-10-60
-10-60
-14-99
-16-001
-16-042
-19-033
-20-036
-09-81
-12-96
-14-99
-16-001
-
-Office d'informatique et d'organisation et Intendance des impôts, Support aux communes
-Autorité de contrôle des habitants d'une commune bernoise
-Autorité de contrôle des habitants d'une commune bernoise, dans tout le canton
-Services sociaux régionaux, communes de la région
-Autorité des impôts d'une commune bernoise
-Intendance des impôts du canton de Berne
-Intendance des impôts du canton de Berne, Région Berne-Mittelland, Taxation DFAE
-Caisse de compensation du canton de Berne
-Communes bourgeoises
-Office de la population et des migrations
-Office de la sécurité civile, du sport et des affaires militaires
-Section des droits politiques de la Chancellerie
-d'Etat, y compris ses mandataires
-Police cantonale
-Paroisses et paroisses générales
-Points d'appui des centres de puériculture
-Office des assurances sociales
-Service de coordination chargé du casier judiciaire et ADN
-Centrale d'appels sanitaires urgents
-Office du médecin cantonal et Office des hôpitaux
-Autorité de protection de l'enfant et de l'adulte
-Office de l'enseignement secondaire du 2e degré
-et de la formation professionnelle
-Office de l’enseignement secondaire du 2e degré
-et de la formation professionnelle, Case management Formation professionnelle
-Université de Berne, registre des tumeurs
-Hôpitaux figurant sur la liste des hôpitaux, gestion administrative des patients
-Office de la circulation routière et de la navigation
-Ministère public
-Office de l'économie bernoise
-Bureaux du registre foncier
-Office des services centralisés INS
+N°
+Caractères
 
 1
-2
-2a
-2b
-3
-4
-4a
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-18a
-19
-20
-21
-22
-23
-24
-25
+Personne
 
+1.1
 Nom officiel
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+X
 
 1.2
 Prénoms
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+X
 
 1.3
 Date de naissance
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+X
 
 1.4
 Date de décès
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+X
 
 1.5
-Sexe
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+Lieu de décès
 
 1.6
-M
-M
-L
-L
-L
-
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-1.8
-Religion
-Langue de correspondance
-Blocage des données
+Sexe
 
 1.7
 
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+Confession / début de validité
 
-1.9
-Blocage des papiers
-M
-M
-L
-L
-L
-L
-L
-L
-
-1.10
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-M
-M
-L
-L
-L
-L
-L
-L
-L
-
-M
-M
-L
-L
-L
-L
-L
-L
-L
-
-M
-M
-L
-L
-L
-
-1.14
-Etat civil
-Date du changement
-d'état civil
-Date de séparation
-Motif de dissolution (d'un
-partenariat enregistré)
-Séparation
+1.8
 
 1.11
 
-1.12
-
-1.13
-
-M
-M
-L
-L
-L
-
-1.15
-Lieu de naissance
-M
-M
-L
-L
+Langue de correspondance
+Blocage d'adresse / début et fin de
+validité
+Blocage de renseignement / début et
+fin de validité
+Saisie des documents d'identité / début
+et fin de validité
 
 2
-Noms
+
+Etat civil
 
 2.1
-Prénom usuel
-M
-M
-L
-L
-L
-L
-L
+
+Etat civil
+
+X
 
 2.2
-Noms d'alliance
-M
-M
-L
-L
-L
-L
-L
-L
-L
 
-2.3
-Nom de célibataire
-M
-M
-L
-L
-L
-L
-L
-L
-L
+Date de changement d'état civil
 
-2.4
-Nom alias
-M
-M
-L
-L
-L
+X
 
-2.5
+Profil standard 12 : saisie des documents
+d’identité et autres documents officiels
 
-Autre nom
-Nom officiel de la mère à
-la naissance
-Nom officiel du père à la
-naissance
-Données d'adresse
-(établiss., séjour ou
-autre domicile)
-M
-M
-L
-L
-L
+Profil standard 11 : ménage
 
-2.6
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+Profil standard 10 : confession
 
-2.7
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+Profil standard 9 : lien parents / enfants
 
-3
-L
+Profil standard 7 : mesures de protection de
+l'adulte
+Profil standard 8 : mesures de protection de
+l'enfant
 
-L
-L
-L
-L
+Profil standard 6 : numéro SYMIC
 
-L
-L
+Profil standard 5 : droit des étrangers
 
-L
+Profil standard 4 : mouvement de population
 
-L
+Profil standard 3 : état civil
 
-L
-L
-L
+Profil standard 2 : lieu d’origine / nationalité
 
-L
-L
-L
-L
+Profil standard
+standard 2
+1 :: numéro AVS
+Profil
 
-L
-L
-
-L
-
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-L
-
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-
-L
-L
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-L
-
-L
-
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-
-L
-
-Office du bilinguisme, de la législation et des
-ressources de la Chancellerie d’Etat
-
-L
-
-Ligue bernoise contre le cancer, Screening dusein
-
-L
-
-Office de l'agriculture et de la nature
-
-1.1
-
-Office de l'exécution judiciaire
-
-Personne
-
-Tribunaux civils et pénaux
-
-Caractères
-
-1.
-
-Préfectures
-
-N°
-
-Secrétariat général de l'INS
+Profil de base
 
 1
 152.051-A1
 
-Annexe 1 aux articles 2, alinéas 1 à 3, 4, alinéa 5, 6, alinéa 1, 7, alinéa 2 et 14, alinéa 1
+Annexe 1 aux articles 12 et 13 O GERES
 
-(état au 01.05.2020)
+(état au 01.03.21)
 
-Droits d’accès à GERES
+Profil de base et profils standard de la plate-forme GERES
 
-26
-27
-28
-29
-30
-31
-32
+X
 
-L
-L
-L
-L
-L
-L
-L
+X
 
-L
-L
-L
-L
-L
-L
-L
-L
+X
 
-L
-L
-L
-L
-L
-L
-L
-L
+X
 
-L
-L
-L
-L
-L
-L
-L
-L
+X
 
-L
-L
-L
-L
-L
-L
+X
 
-L
-L
+X
 
-L
-L
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-L
-
-L
-
-M
-M
-
-3.3
-Catégorie de ménage
-M
-M
-
-3.4
-Date de déménagement
-M
-M
-
-3.5
-M
-
-4.1
-Adresse
-Autre domicile (établissement / séjour)
-Adresse postale et données de contact
-Nationalité/Lieu d'origine
-Statut nationalité
-
-3.6
-
-3.7
-
-4
-
-4.2
-Nationalité
-
-4.3
-
-5.3
-Lieu d'origine
-Date d'acquisition lieu
-d'origine
-Date d'expatriation du
-lieu d'origine
-Cause d'acquisition du
-lieu d'origine
-Nom sur le passeport
-étranger
-Date de fin de validité de
-l'autorisation
-Catégorie d'étranger
-(permis A, B, etc.)
-Relations/Protection de
-l'enfant et de l'adulte
-Droit de garde
-Conjoint / Partenariat enregistré
-Parents
+2.3
 
 4.4
 
-4.5
-
-4.6
-
-4.7
-
-4.8
-
-4.9
-
-5
-
-5.1
-
-5.2
-
-5.4
-
-5.5
-
-5.6
-
-5.7
-
-5.8
-
-5.9
-L
-L
-
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-
-M
-M
-L
-L
-L
-L
-L
-
-M
-M
-L
-L
-
-M
-M
-L
-L
-L
-
-M
-M
-L
-L
-L
-
-M
-M
-L
-
-M
-M
-L
-L
-
-M
-M
-L
-L
-
-M
-M
-L
-
-M
-M
-L
-L
-
-M
-M
-L
-L
-L
-L
-
-M
-M
-L
-L
-L
-L
-
-M
-M
-L
-L
-L
-
-M
-M
-L
-L
-L
-L
-
-Parents adoptifs
-M
-M
-L
-L
-
-Enfants
-Curatelle de portée générale (CC 398)
-Tuteur
-Mandataire pour cause
-d'inaptitude
-Base légale
-M
-M
-L
-L
-L
-L
-
-M
-M
-L
-L
-
-M
-M
-L
-L
-
-M
-M
-L
-L
-
-M
-M
-L
-
-L
-L
-L
-
-L
-
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
+Date de déménagement
 
-L
-L
-L
-L
-L
-L
+X
 
-L
-L
-L
-L
+X
 
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+2.4
+Date de séparation
+Motif de dissolution (partenariat enregistré)
 
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
+2.5
+Séparation
+X
 
-L
-L
-L
-L
-L
-L
-L
-L
-L
+2.6
+Fin de la séparation
+X
 
-L
-L
-L
+2.7
+Certificat officiel de l’état civil
+X
 
-Office du bilinguisme, de la législation et des
-ressources de la Chancellerie d’Etat
+2.8
+Lieu de naissance
 
-L
+3
+Noms
 
-Ligue bernoise contre le cancer, Screening dusein
+3.1
+Prénom usuel
+X
 
-L
+3.2
+Nom d’alliance
+X
 
-Office de l'agriculture et de la nature
+3.3
+Nom de célibataire
+X
 
-L
+3.4
+Nom alias
+X
 
-Office de l'exécution judiciaire
+3.5
+Autre nom
+X
 
-L
+3.6
+Nom de naissance officiel de la mère
+X
 
-Tribunaux civils et pénaux
+3.7
 
-L
+Nom de naissance officiel du père
 
-Préfectures
+X
 
-L
-
-Secrétariat général de l'INS
-
-L
-
-Office des services centralisés INS
-
-L
-
-Bureaux du registre foncier
-
-L
-
-Office de l'économie bernoise
-
-L
-
-L
-
-Ministère public
-
-L
-
-L
-
-Office de la circulation routière et de la navigation
-
-L
-
-L
-
-Hôpitaux figurant sur la liste des hôpitaux, gestion administrative des patients
-
-L
-
-Office de l’enseignement secondaire du 2e degré
-et de la formation professionnelle, Case management Formation professionnelle
-Université de Berne, registre des tumeurs
-
-L
-
-Office de l'enseignement secondaire du 2e degré
-et de la formation professionnelle
-
-L
-
-Autorité de protection de l'enfant et de l'adulte
-
-8
-
-Office du médecin cantonal et Office des hôpitaux
-
-7
-
-Centrale d'appels sanitaires urgents
-
-6
-
-Service de coordination chargé du casier judiciaire et ADN
-
-5
-
-Office des assurances sociales
-
-4a
-
-Points d'appui des centres de puériculture
+3.8
 
 4
 
-Paroisses et paroisses générales
+Nom étranger selon déclaration
+Adresses (établissement, séjour ou
+autre domicile)
 
-3
-
-Police cantonale
-
-2b
-
-Section des droits politiques de la Chancellerie
-d'Etat, y compris ses mandataires
-
-Office de la sécurité civile, du sport et des affaires militaires
-
-M
-
-EWID
-
-Office de la population et des migrations
-
-M
-
-3.2
-
-Communes bourgeoises
-
-2a
-
-Caisse de compensation du canton de Berne
-
-2
+4.1
 
 EGID
 
-Intendance des impôts du canton de Berne, Région Berne-Mittelland, Taxation DFAE
+X
 
-1
-
-3.1
-
-Intendance des impôts du canton de Berne
-
-Autorité de contrôle des habitants d'une commune bernoise, dans tout le canton
-
-Caractères
-
-Autorité des impôts d'une commune bernoise
-
-Autorité de contrôle des habitants d'une commune bernoise
-
-N°
-
-Services sociaux régionaux, communes de la région
-
-Office d'informatique et d'organisation et Intendance des impôts, Support aux communes
-
-2
-152.051-A1
-
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-18a
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-
-19
-
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-7
-
-Activité professionnelle
-M
-M
-L
-L
-L
-L
-
-M
-M
-L
-L
-L
-L
-
-7.4
-Adresse de l'employeur
-M
-M
-L
-L
-L
-L
-L
-L
-L
-
-7.5
-Lieu de travail
-M
-M
-L
-L
-L
-L
-L
-
-8
-Arrivée/Départ
-
-8.1
-Date d'arrivée
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-8.2
-Lieu de provenance
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-8.3
-Date de départ
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-8.4
-Lieu de destination
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-9
-
-M
-M
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-9.2
-Identificateurs
-NAVS13 (numéro
-d'assurance )
-ID commune
-
-9.1
-
-M
-M
-L
-L
-L
-L
-
-9.3
-Numéro SYMIC
-M
-M
-L
-L
-
-10
-Divers
-
-10.1
-Statut de la personne
-M
-M
-L
-L
-
-10.2
-Code d'erreur
-M
-M
-L
-
-10.3
-
-Commune d'annonce
-Caractères du registre
-des électeurs
-Droit de vote et éligibilité
-Eligibilité
-Droit de vote et éligibilité
-– Confédération
-Droit de vote et éligibilité
-– canton
-Droit de vote et éligibilité
-– région
-Droit de vote et éligibilité
-– commune
-M
-M
-L
-
-11
-
-11.1
-
-11.1.1
-M
-M
-L
-
-M
-M
-L
-
-11.1.2
-M
-M
-L
-
-11.1.3
-M
-M
-L
-
-11.1.4
-M
-M
-L
-
-11.1.5
-M
-M
-L
-
-Centrale d'appels sanitaires urgents
-
-7.3
-
-Service de coordination chargé du casier judiciaire et ADN
-
-L
-
-Office des assurances sociales
-
-M
-
-Points d'appui des centres de puériculture
-
-M
-
-Paroisses et paroisses générales
-
-Employeur
-
-Police cantonale
-
-7.2
-
-Section des droits politiques de la Chancellerie
-d'Etat, y compris ses mandataires
-
-M
-
-Office de la sécurité civile, du sport et des affaires militaires
-
-M
-
-Office de la population et des migrations
-
-6.1
-
-Communes bourgeoises
-
-2
-
-Caisse de compensation du canton de Berne
-
-1
-
-Intendance des impôts du canton de Berne, Région Berne-Mittelland, Taxation DFAE
-
-7.1
-Ménage
-Personnes dans le ménage
-Professions (encore attribut GERES ; n'est
-plus fourni faute d'intégrité des données)
-Profession
-
-Intendance des impôts du canton de Berne
-
-6
-
-Autorité des impôts d'une commune bernoise
-
-Caractères
-
-Services sociaux régionaux, communes de la région
-
-Autorité de contrôle des habitants d'une commune bernoise
-
-N°
-
-Autorité de contrôle des habitants d'une commune bernoise, dans tout le canton
-
-Office d'informatique et d'organisation et Intendance des impôts, Support aux communes
-
-2a
-2b
-3
-4
-4a
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-
-L
-L
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-
-L
-
-L
-
-Autorité de protection de l'enfant et de l'adulte
-Office de l'enseignement secondaire du 2e degré
-et de la formation professionnelle
-Office de l’enseignement secondaire du 2e degré
-et de la formation professionnelle, Case management Formation professionnelle
-Université de Berne, registre des tumeurs
-Hôpitaux figurant sur la liste des hôpitaux, gestion administrative des patients
-Office de la circulation routière et de la navigation
-Ministère public
-Office de l'économie bernoise
-Bureaux du registre foncier
-Office des services centralisés INS
-Secrétariat général de l'INS
-
-L
-
-Office du médecin cantonal et Office des hôpitaux
-16
-17
-18
-18a
-20
-21
-22
-23
-24
-25
-26
-
-L
-L
-
-L
-
-L
-L
-L
-
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-L
-
-Tribunaux civils et pénaux
-Office de l'exécution judiciaire
-Office de l'agriculture et de la nature
-Ligue bernoise contre le cancer, Screening dusein
-Office du bilinguisme, de la législation et des
-ressources de la Chancellerie d’Etat
-
-19
-
-Préfectures
-
-3
-152.051-A1
-
-27
-28
-29
-30
-31
-32
-
-L
-L
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-
-N°
-
-11.2
-
-11.2.1
-
-11.2.2
-
-11.2.3
-
-11.2.4
-
-11.3
-
-11.3.1
-
-11.3.2
-
-Autorité de contrôle des habitants d'une commune bernoise
-Autorité de contrôle des habitants d'une commune bernoise, dans tout le canton
-Services sociaux régionaux, communes de la région
-Autorité des impôts d'une commune bernoise
-Intendance des impôts du canton de Berne
-Intendance des impôts du canton de Berne, Région Berne-Mittelland, Taxation DFAE
-Caisse de compensation du canton de Berne
-Communes bourgeoises
-Office de la population et des migrations
-Office de la sécurité civile, du sport et des affaires militaires
-Section des droits politiques de la Chancellerie
-d'Etat, y compris ses mandataires
-Police cantonale
-Paroisses et paroisses générales
-Points d'appui des centres de puériculture
-Office des assurances sociales
-Service de coordination chargé du casier judiciaire et ADN
-Centrale d'appels sanitaires urgents
-Office du médecin cantonal et Office des hôpitaux
-Autorité de protection de l'enfant et de l'adulte
-Office de l'enseignement secondaire du 2e degré
-et de la formation professionnelle
-Office de l’enseignement secondaire du 2e degré
-et de la formation professionnelle, Case management Formation professionnelle
-Université de Berne, registre des tumeurs
-Hôpitaux figurant sur la liste des hôpitaux, gestion administrative des patients
-Office de la circulation routière et de la navigation
-Ministère public
-Office de l'économie bernoise
-Bureaux du registre foncier
-Office des services centralisés INS
-Secrétariat général de l'INS
-Préfectures
-Tribunaux civils et pénaux
-Office de l'exécution judiciaire
-Office de l'agriculture et de la nature
-Ligue bernoise contre le cancer, Screening dusein
-Office du bilinguisme, de la législation et des
-ressources de la Chancellerie d’Etat
-
-Caractères
-Cercle électoral (désignation, abréviation et
-numéro)
-Cercle électoral pour
-droit de vote et éligibilité
-– Confédération
-Cercle électoral pour
-droit de vote et éligibilité
-– canton
-Cercle électoral pour
-droit de vote et éligibilité
-– région
-Cercle électoral pour
-droit de vote et éligibilité
-– commune
-Suisses et Suissesses
-de l’étranger
-Suisse ou Suissesse de
-l’étranger (oui/non)
-Pour les Suisses et Suissesses de l’étranger:
-date de l’inscription dans
-le registre des électeurs
-
-Office d'informatique et d'organisation et Intendance des impôts, Support aux communes
-
-4
-152.051-A1
-
-1
-2
-2a
-2b
-3
-4
-4a
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-18a
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-
-M
-M
-L
-
-M
-M
-L
-
-M
-M
-L
-
-M
-M
-L
-
-M
-M
-L
-
-M
-M
-L
-
-Légende:
-
-M: habilitation à lire et à écrire
-L: habilitation limitée à la lecture
-
-Autorités:
-
-1. Office d’informatique et d’organisation du canton de Berne et Intendance des impôts, Support aux communes
-2. Autorité de contrôle de l’habitant d’une commune bernoise
-2a. Autorité de contrôle des habitants d’une commune bernoise, dans tout le canton
-2b. Services sociaux régionaux, communes de la région
-3. Autorité des impôts d’une commune bernoise
-4. Intendance des impôts du canton de Berne
-4a. Intendance des impôts du canton de Berne, Région Berne-Mittelland, Taxation DFAE
-5. Caisse de compensation du canton de Berne
-6. Communes bourgeoises
-7. Office de la population et des migrations
-8. Office de la sécurité civile, du sport et des affaires militaires
-9. Section des droits politiques de la Chancellerie d’Etat, y compris ses mandataires
-10. Police cantonale
-11. Paroisses et paroisses générales
-12. Points d’appui des centres de puériculture
-13. Office des assurances sociales
-19
-
-5
-14. Service de coordination chargé du casier judiciaire et ADN
-15. Centrale d’appels sanitaires urgents
-16. Office du médecin cantonal et Office des hôpitaux
-17. Autorité de protection de l’enfant et de l’adulte
-18. Office de l’enseignement secondaire du 2e degré et de la formation professionnelle
-18a. Office de l’enseignement secondaire du 2e degré et de la formation professionnelle, Case management Formation professionnelle
-19. Université de Berne, registre des tumeurs
-20. Hôpitaux figurant sur la liste des hôpitaux, gestion administrative des patients
-21. Office de la circulation routière et de la navigation
-22. Ministère public
-23. Office de l’économie bernoise
-24. Bureaux du registre foncier
-25. Office des services centralisés de l’INS
-26. Secrétariat général de l’INS
-27. Préfectures
-28. Tribunaux civils et pénaux
-29. Office de l'exécution judiciaire
-30. Office de l’agriculture et de la nature
-31. Ligue bernoise contre le cancer, Screening du sein
-32. Office du bilinguisme, de la législation et des ressources de la Chancellerie d’Etat
-
-152.051-A1
-
-1
-
-152.051-A2
-
-Annexe 2 aux articles 2, 3 et 34
-(état au 01.01.2013)
-
-Profils GCP
-No
-1.1
-1.1.1
-1.1.2
-1.1.3
-1.1.4
-1.1.5
-1.1.6
-1.2
-1.2.1
-1.2.2
-1.2.3
-1.2.4
-1.2.5
-1.2.6
-1.2.7
-1.2.8
-1.2.9
-1.2.10
-1.2.11
-1.2.12
-1.2.13
-1.2.14
-1.2.15
-1.2.16
-1.2.17
-1.2.18
-1.2.19
-1.2.20
-1.3
-1.3.1
-1.3.2
-
-1
-
-Caractères
-Données générales
-Numéro GCP
-Numéro d’assuré au sens de la LAVS
-Groupe de personnes (personne physique/personne morale/collectivité/ communauté
-de personnes)
-Langue de correspondance
-Blocage d’adresse (art. 13, al. 3 LCPD1)
-Blocage d’information (art. 13, al. 1 LCPD)
-Données concernant le droit des personnes
-Formule de politesse
-Titre
-Nom officiel
-Nom pour l’adresse
-Nom de célibataire
-Prénoms
-Prénom usuel
-Initiale du prénom usuel
-Nom de naissance
-Date de naissance
-Année de naissance
-Nationalité
-Sexe
-Religion
-Indication si des époux sont séparés ou pourquoi
-un partenariat enregistré est dissous, et si des
-partenaires enregistrés vivent dans des domiciles
-séparés
-Date de séparation des époux ou de séparation
-de domicile des partenaires enregistrés
-Etat civil
-Date du décès
-Numéro de l’ancien Registre central des étrangers de la Confédération
-Période de validité des données de droit des
-personnes et des données générales
-Indications sur les personnes morales et les
-autorités
-Raison sociale ou dénomination de l’autorité
-Siège
-
-RSB 152.04
-
-3
-
-Profils
-4
-5
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-M
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-L
-L
-
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-M
-M
-M
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-L
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-L
-
-L
-
-L
-
-M
-
-0
-
-1
-
-L
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-2
-
-6
-
-7
-
-8
-
-L
-
-L
-
-L
-
-M
-
-L
-L
-
-L
-L
-
-L
-L
-
-M
-M
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-M
-M
-
-9
-
-2
-1.3.3
-1.3.4
-1.3.5
-1.3.6
-1.3.7
-1.3.8
-1.3.9
-1.3.10
-1.3.11
-1.3.12
-1.4
-1.4.1
-1.4.2
-1.4.3
-1.4.4
-1.4.5
-1.4.6
-1.4.7
-1.4.8
-1.4.9
-1.4.10
-1.4.11
-1.4.12
-1.4.13
-2.
-2.1
-2.1.1
-2.1.2
-2.1.3
-2.1.4
-2.1.5
-2.2
-2.2.1
-2.2.2
-2.2.3
-2.2.4
-
-152.051-A2
-Forme juridique
-Branche
-Date de fondation
-Année de fondation
-Date de liquidation
-Numéro d’identification d’entreprise de l’Office
-fédéral du registre du commerce (EHRA-ID)
-Numéro d’identification d’entreprise à 13 chiffres
-(HR-ID/CH)
-Période de validité des données sur les personnes morales
-Numéro d’identification d’entreprise (IDE)
-Statut de l’inscription au registre IDE
-Indications sur des collectivités,
-communautés de personnes et raisons
-individuelles
-Dénomination de la collectivité, de la
-communauté de personnes ou de la raison
-individuelle
-Siège
-Type
-Branche
-Formule de politesse
-Date de fondation
-Année de fondation
-Date de liquidation
-Numéro d’identification d’entreprise de l’Office
-fédéral du registre du commerce (EHRA-ID)
-Numéro d’identification d’entreprise à 13 chiffres
-(HR-ID/CH)
-Période de validité des indications sur les
-collectivités, communautés de personnes et
-raisons individuelles
-Numéro d’identification d’entreprise (IDE)
-Statut de l’inscription au registre IDE
-Données concernant l’adresse
-Adresse d’établissement de personnes physiques
-Adresse (ligne de complément d’adresse, nom
-de la rue, numéro de maison, numéro postal
-d’acheminement, lieu)
-Numéro administratif de logement
-Lieu à l’étranger avec numéro postal
-d’acheminement (code postal)
-Pays
-Période de validité des données d’adresse
-d’établissement
-Adresse du siège de personnes morales, de
-collectivités et de communautés de personnes
-Ligne de complément d’adresse
-Nom de la rue
-Numéro de maison
-Numéro administratif de logement
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-
-M
-M
-M
-M
-M
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-L
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-L
-
-L
-L
-
-L
-L
-
-M
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-L
-L
-L
-L
-L
-L
-
-L
-
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-L
-
-M
-M
-M
-M
-M
-M
-M
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-M
-
-L
-L
-
-L
-L
-
-L
-L
-
-M
-M
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-M
-M
-
-L
-
-L
-L
-L
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-L
-L
-L
-L
-
-M
-M
-M
-M
-
-3
-2.2.5
-2.2.6
-2.2.7
-2.2.8
-2.2.9
-2.2.10
-2.2.11
-2.3
-2.3.1
-2.3.2
-2.3.3
-2.3.4
-2.3.5
-2.3.6
-2.4
-2.4.1
-2.4.2
-2.4.3
-2.4.4
-2.4.5
-2.4.6
-2.4.7
-2.4.8
-2.4.9
-2.4.10
-2.4.11
-2.5
-2.5.1
-2.5.2
-2.5.3
-2.5.4
-2.5.5
-2.5.6
-2.5.7
-2.6
-2.6.1
-2.6.2
-2.6.3
-
-152.051-A2
-Numéro postal d’acheminement
-Lieu
-Lieu à l’étranger avec numéro postal
-d’acheminement (code postal)
-Pays
-Période de validité des données d’adresse du
-siège
-Indications sur la personne de référence
-Période de validité des indications sur la
-personne de référence
-Adresse de séjour de personnes physiques
-Adresse
-Numéro administratif de logement
-Lieu à l’étranger avec numéro postal
-d’acheminement (code postal)
-Pays
-Indications sur la personne de référence
-Période de validité des indications sur la
-personne de référence
-Adresse postale de personnes physiques et
-de personnes morales, de collectivités et de
-communautés de personnes
-Ligne de complément d’adresse
-Nom de la rue
-Numéro de maison
-Numéro administratif de logement
-Numéro postal d’acheminement
-Lieu
-Lieu à l’étranger avec numéro postal
-d’acheminement (code postal)
-Pays
-Période de validité de l’adresse postale
-Indications sur la personne de référence
-Période de validité des indications sur la
-personne de référence
-Case postale de personnes physiques et de
-personnes morales, de collectivités et de
-communautés de personnes
-Ligne de complément d’adresse
-Case postale
-Numéro postal d’acheminement
-Lieu
-Période de validité de la case postale
-Indications sur la personne de référence
-Période de validité des indications sur la
-personne de référence
-Adresse électronique de personnes physiques et de personnes morales, de collectivités et de communautés de personnes
-Adresse électronique (messagerie électronique/
-téléphone/télécopie)
-Texte supplémentaire (dénominations)
-Période de validité de l’adresse électronique
-
-L
-L
-
-L
-L
-
-L
-L
-
-M
-
-L
-L
-
-L
-L
-
-L
-L
-
-M
-M
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-M
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-M
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-M
-M
-M
-M
-M
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-L
-L
-L
-
-M
-M
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-L
-L
-L
-L
-L
-L
-
-M
-M
-M
-M
-M
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-M
-
-M
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-M
-M
-
-4
-3.
-3.1
-3.1.1
-3.1.2
-3.1.3
-3.1.4
-3.2
-3.2.1
-3.2.2
-3.2.3
-4.
-4.1
-4.1.1
-4.1.2
 4.2
-4.2.1
 
-4.2.2
-4.2.3
+EWID
+
+X
+
 4.3
 
-4.3.1
+Catégorie de ménage (administratif,
+collectif, privé)
 
-4.3.2
-4.3.3
+X
 
-152.051-A2
-Données concernant le compte de personnes
-physiques et de personnes morales, de
-collectivités et de communautés de
-personnes
-Compte bancaire
-Numéro de clearing bancaire
-Numéro de compte bancaire
-International Bank Account Number (IBAN)
-Période de validité des données du compte
-bancaire
-Compte postal
-Office des chèques postaux (deux premiers
-chiffres du numéro postal d’acheminement du
-service chargé de tenir le compte)
-Numéro de compte postal
-Période de validité des données du compte
-postal
-Données concernant la relation
-Relation de mariage et de partenariat enregistré
-Numéro GCP de l’époux/ se ou du/de la partenaire (y compris les caractères 1.1.2, 1.2.4, 1.2.7,
-1.2.15, 1.2.17, 2.1.1–2.1.2)
-Période de validité des données concernant la
-relation d’un mariage ou d’un partenariat enregistré
-Tutelle ou curatelle exercée par une personne
-physique
-Numéro GCP du tuteur/de la tutrice/du
-curateur/de la curatrice (y compris les caractères
-1.1.2, 1.2.3, 1.2.7, 1.2.15, 1.2.17, 1.3.1, 1.4.1,
-2.1.1–2.1.3, 2.2.2–2.2.6)
-Numéro GCP de la personne sous tutelle ou
-sous curatelle de portée générale (y compris les
-caractères 1.1.2, 1.2.3, 1.2.4, 1.2.7, 1.2.15,
-1.2.17, 2.1.1–2.1.4)
-Période de validité de la relation de tutelle ou de
-curatelle (point de vue de la personne mandatée)
-Tutelle ou curatelle exercée par une personne
-agissant pour une autorité ou à titre professionnel
-Numéro GCP du tuteur/de la tutrice/du
-curateur/de la curatrice (y compris les caractères
-1.1.2, 1.2.3, 1.2.7, 1.2.15, 1.2.17, 1.3.1, 1.4.1,
-2.1.1, 2.2.2– 2.2.8)
-Numéro GCP de la personne sous tutelle ou
-sous curatelle de portée générale (y compris les
-caractères 1.1.2, 1.2.3, 1.2.7, 1.2.15, 1.2.17,
-2.1.1– 2.1.3)
-Période de validité de la relation de tutelle ou de
-curatelle (point de vue de la personne mandatée)
+X
 
-L
-L
-L
+X
 
-L
-L
+X
 
-L
+Profil standard 12 : saisie des documents
+d’identité et autres documents officiels
 
-M
+Profil standard 11 : ménage
 
-L
-L
-L
+Profil standard 10 : confession
 
-L
-L
-L
+Profil standard 9 : lien parents / enfants
 
-M
-M
+Profil standard 7 : mesures de protection de
+l'adulte
+Profil standard 8 : mesures de protection de
+l'enfant
 
-L
-L
+Profil standard 6 : numéro SYMIC
 
-L
+Profil standard 5 : droit des étrangers
 
-L
+Profil standard 4 : mouvement de population
 
-L
+Profil standard 3 : état civil
 
-M
+Profil standard 2 : lieu d’origine / nationalité
 
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-M
-
-L
-
-M
-
-L
-
-L
-
-M
-
-L
-
-L
-
-M
-
-L
-
-L
-
-M
-
-L
-
-L
-
-M
-
-L
-
-L
-
-M
-
-L
-
-L
-
-M
-
-5
-
-152.051-A2
-
-Légende:
-M: habilitation à lire et à écrire
-L: habilitation limitée à la lecture
-
-Profils:
-No
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
-
-Nom du profil
-Profil de base
-Transfert de données dans les systèmes d’informations financières
-Maintenance
-Transfert de données dans le système AS/400 de l’Intendance cantonale des impôts
-Consultation étendue
-Consultation étendue avec les indications concernant la tutelle et la curatelle de portée générale
-Modification des données des comptes
-Consultation des données des comptes
-Modification des données standard
-Modification des données de tutelle et de curatelle de portée générale
-
-1
-
-152.051-A3
-
-Annexe 3 aux articles 2, alinéas 1 et 2, 18, alinéa 3 et 19, alinéa 4
-(état au 01.02.2016)
-
-Affectation des profils GCP
-N°
-
-Caractères
-
+Profil standard
+standard 2
+1 :: numéro AVS
 Profil
-0
 
-1
-
-Direction des finances:
-
-1.1
-
-Systèmes de taxation fiscale
-et de perception des impôts
-de l'Intendance cantonale
-des impôts
-Système d'informations financières de l'administration
-cantonale et des établissements cantonaux de droit
-public
-
-1.2
+Profil de base
 
 2
+152.051-A1
 
-2.1
+4.5
 
-3
+Adresse
 
-3.1
+4.6
 
-Direction des travaux
-publics, des transports et
-de l'énergie:
-Systèmes de données sur
-les immeubles de l'administration cantonale, notamment
-les applications de la mensuration officielle*
-Direction de la justice, des
-affaires communales et
-des affaires ecclésiastiques:
-Office du registre du commerce du canton de Berne*
+Autre domicile (établissement / séjour)
 
-L
+4.7
 
-1
+Adresse de notification et coordonnées
+contact, début / fin de validité
 
-2
+X
 
-3
-
-4
-
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-5
-
-6
-
-7
-
-8
-
-L
-
-M
-
-M
-
-L
-
-M
-
-M
-
-9
-
-2
-
-152.051-A3
-
-N°
-
-Caractères
-
-3.2
-
-Système de l'Office des assurances sociales pour
-l'exécution de la loi fédérale
-du 18 mars 1994 sur l'assurance-maladie (LAMal) et
-pour l'exécution de la réduction des primes*
-Applications des offices des
-poursuites et faillites*
-Registre foncier électronique*
-
-3.3
-3.4
-
-4
-4.1
-5.0
 5.1
 
+Statut de la nationalité
+
+X
+
 5.2
+
+Nationalité
+
+X
+
 5.3
 
+Début de validité de la nationalité
+
+X
+
+5.4
+
+Lieu d’origine
+
+X
+
+5.5
+
+Date d’acquisition du lieu d’origine
+
+X
+
+5.6
+
+Date d’expatriation du lieu d’origine
+
+X
+
+5.7
+
+Nom inscrit sur le passeport étranger
+
+X
+
+5.8
+
+Catégorie d’étranger (permis A, B, etc.)
+Début de validité de la catégorie
+d’étranger
+
+X
+
+X
+
 6
+
+Fin de validité du permis pour étranger
+Liens / protection de l'enfant et de
+l'adulte
+
 6.1
+
+Droit de garde
 
 6.2
 
-Direction de la police et
-des affaires militaires:
-Office de la circulation routière et de la navigation*
-Autorités judiciaires:
-Commission des recours en
-matière fiscale du canton de
-Berne*
-Tribunal administratif du canton de Berne*
-Bureau d'encaissement des
-amendes des autorités judiciaires*
-Autorités fiscales des
-communes:
-Systèmes des autorités fiscales des communes de Berne,
-Bienne et Thoune
-Systèmes des autorités fiscales des autres communes
+Conjoint / partenaire enregistré
 
-Profil
-0
-L
+6.3
 
-1
+Parents
 
-2
+6.4
 
-3
+Parents nourriciers
 
-L
+6.5
 
-4
-L
+Enfants
+Curatelle de portée générale
+(art. 398 CC)
+
+6.6
+
+X
+
+X
+
+X
+
+X
+X
+X
+X
+X
+
+Profil standard 12 : saisie des documents
+d’identité et autres documents officiels
+
+Profil standard 11 : ménage
+
+Profil standard 10 : confession
+
+Profil standard 9 : lien parents / enfants
+
+X
+
+Lieu d’origine / nationalité
+
+5.10
+
+Profil standard 7 : mesures de protection de
+l'adulte
+Profil standard 8 : mesures de protection de
+l'enfant
+
+X
 
 5
 
-6
+5.9
 
-7
+Profil standard 6 : numéro SYMIC
 
-8
+Profil standard 5 : droit des étrangers
 
-9
+Profil standard 4 : mouvement de population
 
-L
-L
+Profil standard 3 : état civil
 
-M
+Profil standard 2 : lieu d’origine / nationalité
 
-L
+Profil standard
+standard 2
+1 :: numéro AVS
+Profil
 
-L
+152.051-A1
 
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-M
-
-M
-
-M
-
-M
+Profil de base
 
 3
 
-152.051-A3
+6.7
+Tutelle
 
-Légende:
-M: Affectation du profil correspondant prévu à l'annexe 2, qui inclut l'habilitation
-à lire et à écrire.
-L: Affectation du profil correspondant prévu à l'annexe 2, qui n'inclut que des
-habilitations à la lecture.
-*: Les profils attribués ne contiennent aucune indication relative à la religion
-(annexe 2, ch. 1.2.14) ni aucune donnée de contact en cas de tutelle ou de
-curatelle (annexe 2, ch. 4.2 et 4.3).
+6.8
 
-Profils:
-Voir la légende de l'annexe 2.
+Mandat pour cause d'inaptitude
+Début de validité de la mesure de
+l'APEA
+X
+
+6.9
+X
+X
+
+6.10
+Base légale
+X
+X
+
+7
+Ménage
+
+7.1
+Personnes dans le ménage
+
+8
+Arrivée / départ
+
+8.1
+Date d’arrivée
+X
+
+8.2
+Localité de provenance
+X
+
+8.3
+Date de départ
+X
+
+8.4
+Localité de destination
+X
+
+9
+Identificateurs
+
+9.1
+Numéro AVS
+
+9.2
+
+Identifiant communal des personnes
+
+9.3
+
+Numéro SYMIC
+
+9.4
+
+Identificateur du lien avec l’APEA
+
+10
+
+Divers
+
+10.1
+
+Statut de la personne
+
+10.2
+
+Code d’erreur
+
+10.3
+
+Commune d’annonce
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Profil standard 12 : saisie des documents
+d’identité et autres documents officiels
+
+Profil standard 11 : ménage
+
+Profil standard 10 : confession
+
+Profil standard 9 : lien parents / enfants
+
+Profil standard 7 : mesures de protection de
+l'adulte
+Profil standard 8 : mesures de protection de
+l'enfant
+
+Profil standard 6 : numéro SYMIC
+
+Profil standard 5 : droit des étrangers
+
+Profil standard 4 : mouvement de population
+
+Profil standard 3 : état civil
+
+Profil standard 2 : lieu d’origine / nationalité
+
+Profil standard
+standard 2
+1 :: numéro AVS
+Profil
+
+Profil de base
+
+4
+152.051-A1
 
 1
+Annexe 2 à l’article 10 O GERES
 
-152.051-A4
+152.051-A2
 
-Annexe 4 à l’article 5
-(état au 01.06.2008)
+(état au 01.03.21)
+Fonctionnalités de la plate-forme GERES
+N°
 
-Abandon des obligations de s’annoncer
-No
+Fonctionnalité
 
-Personnes
+Descriptif
+
+Etendue
 
 1.
 
-Habitant-e-s
+Droit de modification
+
+Saisir et modifier des données dans GERES
+
+Toutes
 
 2.
+
+Historisation
+
+Afficher les événements et leur modification par personne
+
+Par année, 5 dernières années au plus
+
 3.
+
+Etendue territoriale des données
+
+Afficher les données personnelles par commune municipale
+
+Une, plusieurs, tout le canton
+
 4.
 
-Membres de l’armée et de la protection civile
-Moniteurs et monitrices de l’organisation Jeunesse et Sport (J+S)
-Locataires de logements de l’Office des
-immeubles et des constructions (OIC)
+Age
 
-Données
-Caractères conformément
-à l’annexe 1
-Caractères conformément
-au profil 0 de l’annexe 2
-Caractères conformément
-au profil 0 de l’annexe 2
+Afficher les données personnelles par âge
 
-Autorité
-Organes de la commune de
-domicile
+Un, plusieurs, tous
 
-Etat civil
+5.
 
-OIC
+Sexe
 
-Chef de section
-J+S et Office fédéral du
-sport
+Afficher les données personnelles par sexe
+
+Féminin, masculin, indéterminé, plusieurs, tous
+
+6.
+
+Confession
+
+Afficher les données personnelles par confession
+
+Toutes, inconnue, réformée évangélique, réformée française,
+catholique romaine, catholique romaine française, catholique
+chrétienne, communes israélites / juives, sans appartenance
+à une communauté religieuse reconnue par l'Etat
+
+7.
+
+Nationalité
+
+Afficher les données personnelles par nationalité
+
+Une, plusieurs, toutes
+
+8.
+
+Statut des personnes (active,
+partie, décédée)
+
+Personne domiciliée dans la commune municipale, l'ayant
+quittée ou décédée
+
+Active (domiciliée), inactive (partie, décédée), tous
+
+9.
+
+Relation d'annonce (établissement, séjour, autre domicile)
+
+Information sur le type de domicile annoncé selon le catalogue officiel des caractères de l'OFS
+
+Tous, établissement, séjour à la semaine, autre domicile
+
+10.
+
+Art. 14 LCPD, personnes bloquées
+
+Autorités pouvant voir les données malgré la communication
+restreinte des données
+
+Toutes, limitation
+
+1
+Annexe 3 à l’article 18 O GERES
+
+152.051-A3
+
+(état au 01.03.21)
+
+Profil standard 10 : confession
+
+Profil standard 11: ménage
+
+Profil standard 12 : saisie des documents d’identité
+et autres documents officiels
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Personnel des services sociaux (régionaux)
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Personnel du bureau des impôts
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Personnel de l'agence AVS (régionale)
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Direction et personnel de l'administration d'école
+(régionale)
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Art. 14 LCPD, accès aux données des personnes
+bloquées
+
+Profil standard 9 : lien parents / enfants
+
+X
+
+Relation d'annonce (établissement; séjour, autre
+domicile)
+
+Profil standard 8 : mesures de protection de l'enfant
+
+X
+
+Statut (active, partie, décédée)
+
+Profil standard 7 : mesures de protection de l'adulte
+
+X
+
+Nationalité
+
+Profil standard 6 : numéro SYMIC
+
+X
+
+Confession
+
+Profil standard 5 : droit des étrangers
+
+X
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+X
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Com.
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Cant.
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Com.
+
+0-17
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Sexe
+
+Profil standard 4 : mouvement de population
+
+X
+
+Age
+
+Profil standard 3 : état civil
+
+X
+
+Etendue territoriale des données
+
+Profil standard 2 : lieu d’origine / nationalité
+
+X
+
+Personnel du Contrôle des habitants, données de tout
+le territoire cantonal
+
+Habilitation à demander : direction et suppléance
+direction
+
+Historisation
+
+Profil standard 1 : numéro AVS
+
+Personnel du Contrôle des habitants, données de la
+commune
+
+Autorités communales
+
+Droit de modification
+
+Profil de base
+
+Réglementation des droits d'accès des communes à la plate-forme GERES
+
+X
+
+X
+
+Com.
+
+Tout
+
+Tout
+
+X
+
+Cant.
+
+Tout
+
+X
+
+Com.
+
+X
+
+X
+
+X
+
+X
+X
+
+Communes municipales / communes mixtes
+
+X
+
+X
+X
+
+X
+
+Tout
+
+X
+
+Tout
+
+Cant.
+
+Tout
+
+Tout
+
+X
+
+Com.
+
+Tout
+
+Tout
+
+X
+
+Cant.
+
+Tout
+
+Tout
+
+X
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+Un
+
+Tout
+
+Tout
+
+Tout
+
+Tout
+
+CH
+
+Tout
+
+Tout
+
+Paroisse et paroisse générale
+Ecclésiastiques, direction du secrétariat, diaconie
+sociale
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Personnel chargé des registres
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Personnel de l'Autorité de protection de l'enfant et de
+l'adulte
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Personnel des services sociaux
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Communes bourgeoises
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Cant.
+
+Tout
+
+Tout
+
+CH
+
+Tout
+
+Tout
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Cant.
+
+Tout
+
+Tout
+
+CH
+
+Tout
+
+Tout
+
+Art. 14 LCPD, accès aux données des personnes
+bloquées
+
+Tout
+
+Tout
+
+Nationalité
+
+Cant.
+
+X
+
+Tout
+
+Confession
+
+Tout
+
+Historisation
+
+Droit de modification
+
+Tout
+
+Relation d'annonce (établissement; séjour, autre
+domicile)
+
+X
+
+Profil standard 12 : saisie des documents d’identité
+et autres documents officiels
+
+X
+
+Profil standard 11: ménage
+
+X
+
+Cant.
+
+Statut (active, partie, décédée)
+
+X
+
+X
+
+Sexe
+
+X
+
+X
+
+Age
+
+X
+
+X
+
+Etendue territoriale des données
+
+X
+
+X
+
+Profil standard 10 : confession
+
+X
+
+X
+
+Profil standard 9 : lien parents / enfants
+
+Personnel chargé de la sauvegarde de la dévolution de
+l'hérédité (art. 551 CC: scellés, inventaire, etc.)
+
+X
+
+Profil standard 8 : mesures de protection de l'enfant
+
+X
+
+X
+
+Profil standard 7 : mesures de protection de l'adulte
+
+X
+
+Profil standard 6 : numéro SYMIC
+
+Personnel de la police des migrations et des étrangers
+de Berne, Thoune et Bienne
+
+Profil standard 5 : droit des étrangers
+
+X
+
+Profil standard 4 : mouvement de population
+
+X
+
+Habilitation à demander : direction et suppléance
+direction
+
+Profil standard 3 : état civil
+
+Personnel de la centrale d'appels sanitaires urgents de
+Berne
+
+Autorités communales
+
+Profil standard 2 : lieu d’origine / nationalité
+
+Profil standard 1 : numéro AVS
+
+152.051-A3
+
+Profil de base
+
+2
+
+X
+X
