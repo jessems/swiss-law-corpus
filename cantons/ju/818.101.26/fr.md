@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2021-01-22"
-source: "https://www.lexfind.ch/tolv/195015/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200530/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -110,92 +110,33 @@ COVID-19 en situation particulière2).
 Mesures
 cantonales
 supplémentaires
-a) Carnaval
+a) …
 
-Art. 66) 1 Les manifestations privées à l’extérieur et les rassemblements dans
-l’espace public en lien avec Carnaval sont interdits, même s’ils réunissent au
-plus 5 personnes.
-2
+Art. 69)
 
-Cette interdiction ne concerne pas les enfants de moins de 14 ans. Les
-groupes doivent être constitués d’au maximum 5 personnes, y compris les
-personnes chargées de l’encadrement.
 b) …
 
 Art. 77)
+
+c) …
+
+Art. 89)
+
 2
 
 818.101.26
 
-c) Etablissements à
-caractère
-érotique
+d) …
 
-Art. 88) Les établissements à caractère érotique sont fermés au public.
+Art. 99)
 
-d) Pratique du
-sport à titre privé
-par les enfants et
-les adolescents
-de moins de 16
-ans
+e) …
 
-Art. 98) En complément aux dispositions figurant dans l’ordonnance fédérale
-sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation
-particulière2) (6e, al. 1, lettre a), les règles suivantes s’appliquent à la pratique
-du sport à titre individuel, dans le cadre d'associations ou clubs sportifs ou de
-cours organisés, par les enfants et les adolescents :
-a) pour les enfants de moins de 12 ans, les groupes doivent être constitués
-d’au maximum 15 personnes, y compris les personnes chargées de
-l’encadrement;
-b) pour les adolescents dont l’âge est compris entre 12 et 15 ans :
-- les groupes doivent être constitués d’au maximum 15 personnes, y
-compris les personnes chargées de l’encadrement;
-- les sports de contact sont interdits;
-- une distance de 1,5 m est maintenue entre les participants; à défaut,
-ceux-ci portent un masque;
+Art. 109)
 
-e) Utilisation des
-infrastructures
-sportives par les
-enfants et les
-adolescents de
-moins de 16 ans
+f) …
 
-Art. 108) En complément aux dispositions figurant dans l’ordonnance fédérale
-sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation
-particulière2) (art. 5d, al. 2), les règles suivantes s’appliquent à l’utilisation
-d’infrastructures sportives par les enfants et les adolescents de moins de 16
-ans :
-a) un maximum de 15 personnes peut être accueilli simultanément dans le
-même espace ou local;
-b) les douches dans les vestiaires ne peuvent pas être utilisées;
-c) dans les vestiaires, le port du masque est obligatoire pour les personnes de
-plus de 12 ans (sous réserve des cas de dispense pour motifs médicaux) et
-la distance requise entre les personnes doit être respectée.
-
-f) Activités
-d’enfants et
-d’adolescents de
-moins de 16 ans
-dans le domaine
-de la culture
-
-Art. 118) En complément aux dispositions figurant dans l’ordonnance fédérale
-sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation
-particulière2) (art. 5d, al. 2, et 6f, al. 2, lettre a, chiffre 1), les règles suivantes
-s’appliquent aux activités dans le domaine de la culture :
-a) pour les enfants de moins de 12 ans, les groupes doivent être constitués d’au
-maximum 15 personnes, y compris les personnes chargées de l’encadrement;
-b) pour les adolescents dont l’âge est compris entre 12 et 15 ans :
-- les groupes doivent être constitués d’au maximum 15 personnes, y
-compris les personnes chargées de l’encadrement;
-- une distance de 1,5 m est maintenue entre les participants; à défaut,
-ceux-ci portent un masque.
-
-3
-
-818.101.26
+Art. 119)
 
 g) Dispositions
 particulières pour
@@ -214,7 +155,7 @@ pour des raisons particulières, notamment médicales.
 
 d’éducation physique :
 a) les leçons peuvent avoir lieu à l’intérieur;
-b) les sports de contact sont interdits;
+b) …9)
 c) une distance de 1,5 m est maintenue entre les élèves; à défaut, ceux-ci
 portent un masque.
 3 Dans les écoles du secondaire II, les règles suivantes s’appliquent aux leçons
@@ -225,9 +166,6 @@ b) les sports de contact sont interdits;
 c) une distance de 1,5 m est maintenue entre les étudiants;
 d) si les leçons ont lieu à l’intérieur, le port du masque est en outre obligatoire.
 Art. 137)
-
-i
-
 Art. 147)
 
 Abrogation
@@ -237,6 +175,10 @@ L’ordonnance du 25 novembre 2020 portant introduction de
 l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière est abrogée.
 
+3
+
+818.101.26
+
 Entrée en
 vigueur et durée
 de validité
@@ -245,10 +187,6 @@ Art. 16 1 La présente ordonnance entre en vigueur le 22 décembre 2020.
 2 Sa durée de validité est liée à celle de l'ordonnance fédérale sur les mesures
 
 destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
-
-4
-
-818.101.26
 3 Les articles 6 à 13 déploient leurs effets jusqu’au 21 janvier 2021 à minuit.
 
 Delémont, le 21 décembre 2020
@@ -268,6 +206,8 @@ La chancelière : Gladys Winkler Docourt
 7)
 8)
 
+9)
+
 RS 818.101
 RS 818.101.26
 RSJU 101
@@ -277,10 +217,8 @@ Nouvelle teneur selon ch. I de l’ordonnance du 19 janvier 2021, en vigueur dep
 22 janvier 2021
 Abrogé par le ch. I de l’ordonnance du 19 janvier 2021, en vigueur depuis le 22 janvier 2021
 Cette disposition est prorogée jusqu’au 28 février 2021 à minuit selon le ch. II de
-l’ordonnance du 19 janvier 2021
+l’ordonnance du 19 janvier 2021. Cette disposition est prorogée jusqu’au 18 avril 2021 à
+minuit selon le ch. II de l’ordonnance du 25 février 2021
+Abrogé(e) par le ch. I de l’ordonnance du 25 février 2021, en vigueur depuis le 1er mars 2021
 
-5
-
-818.101.26
-
-6
+4
