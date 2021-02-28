@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/105940/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/201997/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la santé publique * (LSP)
-du 02.12.1984 (état au 01.12.2018)
+du 02.12.1984 (état au 01.03.2021)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -148,18 +148,19 @@ Tâches de l'Etat
 1
 Le Conseil-exécutif exerce la haute surveillance sur la santé publique.
 Art. 8 *
-2 Direction de la santé publique et de la prévoyance sociale
+2 Direction de la santé, des affaires sociales et de l’intégration *
 1
-La Direction de la santé publique et de la prévoyance sociale applique la présente loi dans tous les domaines où aucune autre autorité ou institution n'est
-déclarée compétente.
+La Direction de la santé, des affaires sociales et de l’intégration applique la
+présente loi dans tous les domaines où aucune autre autorité ou institution
+n'est déclarée compétente. *
 2
 
 Elle est compétente pour délier une personne du secret professionnel au
 sens de l'article 321, chiffre 2 du Code pénal suisse1).
 3
 
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale accorde et retire les autorisations prévues par la présente loi. *
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration accorde et retire les autorisations prévues par la présente loi. *
 4
 
 …*
@@ -167,11 +168,10 @@ sociale accorde et retire les autorisations prévues par la présente loi. *
 Art. 9
 3 Collège de santé; commissions spéciales
 1
-Le Collège de santé assiste le Conseil-exécutif, les directions compétentes
+Le Collège de santé assiste le Conseil-exécutif, les Directions compétentes
 ainsi que les autorités de police et les autorités judiciaires dans les domaines
 spécialisés régis par la présente loi. Les membres en sont nommés par le
-Conseil-exécutif sur proposition de la Direction de la santé publique et de la
-prévoyance sociale. *
+Conseil-exécutif sur proposition de la Direction de la santé, des affaires sociales et de l’intégration. *
 2
 
 Le Conseil-exécutif est autorisé à constituer d'autres commissions pour
@@ -192,7 +192,7 @@ RS 311.0
 Art. 10
 4 Planification de la santé publique, évaluation
 1
-La Direction de la santé publique et de la prévoyance sociale procède à la
+La Direction de la santé, des affaires sociales et de l’intégration procède à la
 planification de la santé publique, puis à l'évaluation des expériences faites. *
 2
 
@@ -200,10 +200,9 @@ Les principes de la planification de la santé publique sont soumis à l'approba
 3
 
 Les institutions de la santé publique qui bénéficient du soutien financier des
-pouvoirs publics se doivent de mettre à la disposition de la Direction de la santé publique et de la prévoyance sociale , tout en garantissant la protection de la
-personnalité, les informations qui sont nécessaires à la planification et à l'évaluation. Lorsque les institutions non subventionnées fournissent spontanément
-les informations nécessaires, elles peuvent recevoir une indemnité appropriée
-pour le travail effectué. *
+pouvoirs publics se doivent de mettre à la disposition de la Direction de la santé, des affaires sociales et de l’intégration , tout en garantissant la protection de
+la personnalité, les informations qui sont nécessaires à la planification et à
+l'évaluation. Lorsque les institutions non subventionnées fournissent spontanément les informations nécessaires, elles peuvent recevoir une indemnité appropriée pour le travail effectué. *
 Art. 11 *
 
 …
@@ -272,8 +271,8 @@ Autorisation d'exercer
 1 Principe
 1
 Celui ou celle qui exerce une activité sanitaire soumise à des exigences particulières pour assurer la qualité des soins médicaux doit requérir l'autorisation
-au service compétent de la Direction de la santé publique et de la prévoyance
-sociale.
+au service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration. *
 2
 
 Le Conseil-exécutif désigne les activités ou professions qui requièrent une
@@ -315,10 +314,8 @@ soient titulaires d'un certificat de capacité reconnu par le droit fédéral, i
 b
 bénéficient de l'expérience pratique requise;
 c * soient dignes de confiance et présentent, tant physiquement que psychiquement, les garanties nécessaires à un exercice irréprochable de la profession;
-d* …
-e* …
-f* …
-g* …
+d–g *
+…
 2
 L’autorisation d’exercer une profession médicale universitaire à titre indépendant est octroyée conformément aux conditions fixées à l’article 36 LPMéd. *
 3
@@ -328,15 +325,6 @@ L’autorisation peut être soumise à des restrictions temporelles, géographiq
 
 Le requérant ou la requérante est tenu(e) de fournir tous les documents nécessaires pour examiner sa demande ou s'assurer qu'il ou elle respecte les
 conditions ou charges dont est assortie l'autorisation.1)
-
-1)
-
-Anciens alinéas 3 et 4
-
-7
-
-811.01
-
 5
 
 Le Conseil-exécutif définit par voie d'ordonnance les exigences requises pour
@@ -344,21 +332,33 @@ la reconnaissance de certificats de capacité étrangers, à moins qu'un accord
 international n'en dispose autrement. La reconnaissance peut en particulier
 être subordonnée à la condition que l'Etat étranger applique la réciprocité en la
 matière.2)
+
+1)
+2)
+
+Anciens alinéas 3 et 4
+Anciens alinéas 3 et 4
+
+7
+
+811.01
+
 Art. 16 *
 
 Autorisation d'exploiter
 1 Principe
 1
 Les entreprises exerçant des activités soumises à autorisation doivent disposer d’une autorisation d’exploiter du service compétent de la Direction de la
-santé publique et de la prévoyance sociale dès lors que les locaux et les équipements ou les prestations qu’elles proposent requièrent un contrôle du canton
-visant à protéger la santé. *
+santé, des affaires sociales et de l’intégration dès lors que les locaux et les
+équipements ou les prestations qu’elles proposent requièrent un contrôle du
+canton visant à protéger la santé. *
 2
 
 Le Conseil-exécutif désigne les entreprises qui sont soumises à autorisation
 et réglemente les contrôles de qualité.
 Art. 16a * 2 Exceptions
 1
-Les entreprises titulaires d'une autorisation d'exploiter en vertu de la législation sur les hôpitaux ou les œuvres sociales ou d'autres dispositions spéciales
+Les entreprises titulaires d'une autorisation d'exploiter en vertu de la législa tion sur les hôpitaux ou les œuvres sociales ou d'autres dispositions spéciales
 cantonales ou fédérales sont dispensées d'une autorisation au sens de la présente loi.
 Art. 16b * 3 Conditions d'octroi de l'autorisation
 1
@@ -382,31 +382,32 @@ temps ou assortie de conditions ou de charges si des faits concrets le justifien
 
 Le requérant ou la requérante est tenu(e) de fournir tous les documents nécessaires pour examiner sa demande ou s'assurer qu'il ou elle respecte les
 conditions ou charges dont est assortie l'autorisation.
-2)
-
-Anciens alinéas 3 et 4
-
-811.01
-
-8
-
 Art. 17 *
 
 Mesures administratives
 1 Retrait de l’autorisation
 1
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale retire une autorisation d’exercer ou d’exploiter si les conditions requises
-pour son octroi ne sont plus remplies ou s’il constate, ultérieurement, que celleci n’aurait pas dû être délivrée.
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration retire une autorisation d’exercer ou d’exploiter si les conditions requises pour son octroi ne sont plus remplies ou s’il constate, ultérieurement,
+que celle-ci n’aurait pas dû être délivrée. *
+
+811.01
+
+8
+
 Art. 17a * 2 Mesures disciplinaires
 1
 En cas de violation des devoirs professionnels ou d’autres prescriptions de
-santé publique, le service compétent de la Direction de la santé publique et de
-la prévoyance sociale peut prononcer à l’encontre du ou de la titulaire de l’autorisation d’exercer les mesures disciplinaires prévues à l’article 43 LPMéd.
-Art. 17b * 3 Mesures à l’encontre des titulaires d’une autorisation d’exploiter
+santé publique, le service compétent de la Direction de la santé, des affaires
+sociales et de l’intégration peut prononcer à l’encontre du ou de la titulaire de
+l’autorisation d’exercer les mesures disciplinaires prévues à l’article 43 LPMéd. *
+Art. 17b *
+
+3 Mesures à l’encontre des titulaires d’une autorisation d’exploiter *
 1
-En cas de violation du devoir de diligence lié à l’entreprise ou d’autres prescriptions de santé publique, le service compétent de la Direction de la santé
-publique et de la prévoyance sociale peut prononcer à l’encontre du ou de la ti tulaire de l’autorisation d’exploiter les mesures suivantes:
+En cas de violation du devoir de diligence lié à l’entreprise ou d’autres prescriptions de santé publique, le service compétent de la Direction de la santé,
+des affaires sociales et de l’intégration peut prononcer à l’encontre du ou de la
+titulaire de l’autorisation d’exploiter les mesures suivantes: *
 a
 b
 c
@@ -421,8 +422,9 @@ retirée.
 Art. 17c * 4 Obligation d’informer
 1
 Les autorités judiciaires et administratives annoncent sans retard au service
-compétent de la Direction de la santé publique et de la prévoyance sociale les
-faits susceptibles de constituer une violation du devoir de diligence lié à la profession ou à l’entreprise.
+compétent de la Direction de la santé, des affaires sociales et de l’intégration
+les faits susceptibles de constituer une violation du devoir de diligence lié à la
+profession ou à l’entreprise. *
 Art. 18 *
 5 Prescription *
 1
@@ -434,11 +436,6 @@ Libre exercice
 1
 Les activités sanitaires non soumises à autorisation au sens de l'article 15
 peuvent en principe être exercées librement.
-
-9
-
-811.01
-
 2
 
 Les personnes fournissant des prestations au sens du 1 er alinéa ne sont pas
@@ -447,7 +444,13 @@ a
 
 à exercer une activité diagnostique ou thérapeutique requérant les
 connaissances d'un professionnel ou d'une professionnelle de la santé;
+
+9
+
+811.01
+
 b
+
 à traiter des maladies contagieuses au sens de la législation sur les épidémies;
 c
 à faire de la publicité trompeuse ou mensongère ni à utiliser des titres ou
@@ -457,30 +460,40 @@ Si certaines activités exercées librement sont susceptibles de présenter un
 danger pour la santé, le Conseil-exécutif peut prescrire qu'elles soient pratiquées uniquement par des personnes placées sous la surveillance et la responsabilité d'un professionnel ou d'une professionnelle de la santé.
 Art. 19a * 2 Mesures de l'autorité de surveillance
 1
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale peut interdire ou restreindre le libre exercice d'une activité sanitaire si
-elle met en danger la santé des personnes traitées ou y porte atteinte.
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration peut interdire ou restreindre le libre exercice d'une activité sanitaire
+si elle met en danger la santé des personnes traitées ou y porte atteinte. *
 2
 
 Lorsqu'il existe une présomption sérieuse qu'une activité mette la santé en
-danger, le service compétent de la Direction de la santé publique et de la prévoyance sociale peut exiger la preuve de son caractère inoffensif. A titre préventif, il peut en interdire l'exercice si cela s'avère nécessaire pour protéger les
-personnes traitées.
+danger, le service compétent de la Direction de la santé, des affaires sociales
+et de l’intégration peut exiger la preuve de son caractère inoffensif. A titre pré ventif, il peut en interdire l'exercice si cela s'avère nécessaire pour protéger les
+personnes traitées. *
 Art. 20 *
 Communications, publication
 1
-Les professionnels de la santé dont l'activité requiert une autorisation communiquent au service compétent de la Direction de la santé publique et de la prévoyance sociale l'adresse de leur cabinet et l'arrêt définitif de leur activité.
+Les professionnels de la santé dont l'activité requiert une autorisation communiquent au service compétent de la Direction de la santé, des affaires sociales
+et de l’intégration l'adresse de leur cabinet et l'arrêt définitif de leur activité. *
 2
 
 Les titulaires d'une autorisation d'exercer ou d'exploiter sont inscrits dans un
-registre officiel tenu par le service compétent de la Direction de la santé publique et de la prévoyance sociale, dont la consultation est gratuite.
+registre officiel tenu par le service compétent de la Direction de la santé, des
+affaires sociales et de l’intégration, dont la consultation est gratuite. *
 3
 
-La Direction de la santé publique et de la prévoyance sociale peut rendre public le registre au sens de l’alinéa 2 au moyen d’une procédure d’appel sur Internet. *
+La Direction de la santé, des affaires sociales et de l’intégration peut rendre
+public le registre au sens de l’alinéa 2 au moyen d’une procédure d’appel sur
+Internet. *
 4
 
 Le retrait d'une autorisation d'exercer ou d'exploiter de même que l'interdiction
 d'exercer une activité sanitaire font l'objet d'une publication officielle si l'intérêt
 public le justifie.1)
+Art. 21 *
+Dispositions d'exécution, réserve du droit de rang supérieur
+1
+Le Conseil-exécutif édicte par voie d'ordonnance les dispositions d'exécution
+concernant l'admission des personnes à exercer une activité sanitaire.
 1)
 
 Ancien alinéa 3
@@ -489,11 +502,6 @@ Ancien alinéa 3
 
 10
 
-Art. 21 *
-Dispositions d'exécution, réserve du droit de rang supérieur
-1
-Le Conseil-exécutif édicte par voie d'ordonnance les dispositions d'exécution
-concernant l'admission des personnes à exercer une activité sanitaire.
 2
 
 Les dérogations prévues par des traités internationaux ou par le droit fédéral
@@ -518,7 +526,7 @@ ou d’une patiente.
 2
 
 Ils sont tenus d’informer celui-ci ou celle-ci de leur éventuel problème de
-conscience avant d’entamer le traitement. Ils doivent en outre exposer clairement leur position à leur employeur et communiquer sans tarder leurs éventuelles réserves.
+conscience avant d’entamer le traitement. Ils doivent en outre exposer claire ment leur position à leur employeur et communiquer sans tarder leurs éventuelles réserves.
 Art. 24 *
 
 …
@@ -532,18 +540,16 @@ nécessaires.
 2
 
 Ils peuvent se faire remplacer uniquement par des personnes titulaires d'une
-autorisation d'exercer la même activité.
+autorisation d'exercer la même activité. *
+3
+
+En cas de maladie, de vacances ou d'empêchement momentané, ils peuvent,
+avec l'accord du service compétent de la Direction de la santé, des affaires sociales et de l’intégration, être remplacés par une personne non titulaire de l'autorisation d'exercer, pour autant qu'elle possède les qualifications professionnelles requises. *
 
 11
 
 811.01
 
-3
-
-En cas de maladie, de vacances ou d'empêchement momentané, ils peuvent,
-avec l'accord du service compétent de la Direction de la santé publique et de la
-prévoyance sociale, être remplacés par une personne non titulaire de l'autorisation d'exercer, pour autant qu'elle possède les qualifications professionnelles
-requises.
 Art. 26 *
 Documentation obligatoire
 1
@@ -553,11 +559,11 @@ des informations fournies aux patients et patientes.
 2
 
 Les dossiers doivent être conservés en toute sécurité aussi longtemps qu'ils
-revêtent de l'importance pour la santé du patient ou de la patiente, mais au mi nimum pendant dix ans. Le Conseil-exécutif peut fixer des durées plus longues
+revêtent de l'importance pour la santé du patient ou de la patiente, mais au minimum pendant dix ans. Le Conseil-exécutif peut fixer des durées plus longues
 pour certaines activités si l'intérêt du patient ou de la patiente le justifie.
 3
 
-La durée de l'obligation fixée au 2e alinéa est également valable en cas de
+La durée de l'obligation fixée au 2 e alinéa est également valable en cas de
 cessation d'activité. Les professionnels de la santé doivent alors s'assurer que
 les dossiers sont conservés conformément au devoir de discrétion et qu'ils sont
 accessibles aux patients et patientes.
@@ -568,8 +574,7 @@ ou en les transmettant au professionnel ou à la professionnelle de la santé as
 5
 
 Si des professionnels de la santé manquent à leur obligation de conserver les
-documents, le service compétent de la Direction de la santé publique et de la
-prévoyance sociale peut ordonner à leurs frais une exécution par substitution.
+documents, le service compétent de la Direction de la santé, des affaires sociales et de l’intégration peut ordonner à leurs frais une exécution par substitution. *
 Art. 27 *
 Devoir de discrétion
 1
@@ -579,19 +584,18 @@ et toutes les observations dont ils prennent note.
 2
 
 lls sont libérés de leur devoir de discrétion lorsque le patient ou la patiente ou
-le service compétent de la Direction de la santé publique et de la prévoyance
-sociale les autorisent à donner des renseignements ou lorsqu'une disposition
-légale prévoit un droit ou une obligation d'informer.
-
-811.01
-
-12
-
+le service compétent de la Direction de la santé, des affaires sociales et de l’intégration les autorisent à donner des renseignements ou lorsqu'une disposition
+légale prévoit un droit ou une obligation d'informer. *
 Art. 28 *
 Droit et obligation d'informer
 1
 Les professionnels de la santé sont tenus de déclarer immédiatement aux autorités compétentes de poursuite pénale tout décès extraordinaire constaté
 dans l'exercice de leur profession.
+
+811.01
+
+12
+
 2
 
 Ils sont habilités, en dépit du secret professionnel qui les lie, à informer les
@@ -618,11 +622,7 @@ et de la loi sur la procédure pénale applicable aux mineurs (LiCPM) 2). *
 
 D'autres droits et obligations d'informer prévus dans la législation spéciale
 sont réservés.
-Art. 29 *
-
-…
-
-Art. 30 *
+Art. 29–30 *
 
 …
 
@@ -638,6 +638,13 @@ urgences. Ils en assurent eux-mêmes l'organisation ou la confient aux associati
 
 Dans les localités comptant au moins deux pharmacies publiques, celles-ci
 sont tenues d'assurer une permanence pour l'approvisionnement en médicaments.
+3
+
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration doit être informé de l'organisation du service des urgences. Il la
+règle lui-même si elle n'est pas assurée par une personne ou une association
+désignée à cet effet et tranche les différends y relatifs. *
+
 1)
 2)
 
@@ -648,11 +655,6 @@ RSB 271.1
 
 811.01
 
-3
-
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale doit être informé de l'organisation du service des urgences. Il la règle
-lui-même si elle n'est pas assurée par une personne ou une association désignée à cet effet et tranche les différends y relatifs.
 Art. 30b * 2 Exceptions
 1
 L'obligation de participer au service des urgences disparaît si, pour de justes
@@ -661,7 +663,7 @@ ou l'en ont exclue.
 2
 
 Les personnes dispensées ou exclues du service des urgences peuvent être
-obligées d'y participer ultérieurement si le motif de la dispense ou de l'exclu sion devient caduc ou si cela s'avère nécessaire pour assurer l'assistance médicale.
+obligées d'y participer ultérieurement si le motif de la dispense ou de l'exclusion devient caduc ou si cela s'avère nécessaire pour assurer l'assistance médicale.
 3
 
 Les professionnels de la santé ne participant pas au service des urgences
@@ -687,28 +689,27 @@ de la santé.
 Art. 32 *
 2 Pharmacies privées
 1
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale autorise à tenir une pharmacie privée
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration autorise à tenir une pharmacie privée *
 a
-b
 
 les médecins exerçant dans des localités où la dispensation de médicaments en urgence n'est pas assurée par au moins deux pharmacies publiques;
+b
 les institutions de santé publique, dans la mesure où leur activité le requiert et pour autant qu'un pharmacien, une pharmacienne ou un médecin
 titulaire d'une autorisation d'exercer en assume la responsabilité.
+2
+Dans les autres cas, l'octroi de l'autorisation relève par analogie des dispositions de l'article 16b.
 
 811.01
 
 14
 
-2
-
-Dans les autres cas, l'octroi de l'autorisation relève par analogie des dispositions de l'article 16b.
 Art. 33 *
 3 Stocks de médicaments
 1
 Les professionnels de la santé doivent conserver leurs stocks conformément
-aux règles de l'art. Le service compétent de la Direction de la santé publique et
-de la prévoyance sociale en contrôle périodiquement le respect par sondage.
+aux règles de l'art. Le service compétent de la Direction de la santé, des affaires sociales et de l’intégration en contrôle périodiquement le respect par
+sondage. *
 Art. 34 *
 Recherche expérimentale sur l'être humain
 1
@@ -745,17 +746,17 @@ Il est possible d'effectuer le prélèvement d'un organe pour garantir le diagno
 3
 
 Les dispositions de la procédure pénale et les mesures spécifiques du service
-compétent de la Direction de la santé publique et de la prévoyance sociale
-destinées à garantir le diagnostic sont réservées.
+compétent de la Direction de la santé, des affaires sociales et de l’intégration
+destinées à garantir le diagnostic sont réservées. *
+Art. 35a * Prélèvement d'organes et de tissus *
+1
+Le prélèvement d’organes et de tissus à des fins de transplantation est régi
+par la législation fédérale sur la transplantation. *
 
 15
 
 811.01
 
-Art. 35a * Prélèvement d'organes et de tissus *
-1
-Le prélèvement d’organes et de tissus à des fins de transplantation est régi
-par la législation fédérale sur la transplantation. *
 2
 
 Le prélèvement de tissus à des fins de recherche est autorisé lorsque ni la
@@ -786,8 +787,7 @@ Le Conseil-exécutif édicte par voie d'ordonnance des dispositions d'exécution
 sur les droits et les devoirs des professionnels de la santé. Il peut déléguer
 l'édiction et l'exécution des dispositions d'exécution concernant l'exercice de la
 profession ainsi que la formation postgrade à des institutions intercantonales, à
-des personnes ou organisations privées ou à la Direction de la santé publique
-et de la prévoyance sociale.
+des personnes ou organisations privées ou à la Direction de la santé, des affaires sociales et de l’intégration. *
 
 2.3 … *
 3 Droits et devoirs des patients et des patientes *
@@ -797,19 +797,20 @@ Informations
 1
 Les professionnels de la santé sont tenus de fournir à leurs patients et patientes des informations complètes en termes appropriés et compréhensibles
 dans le domaine relevant de leur compétence.
-
-811.01
 2
-
-16
-
-Les informations doivent porter en particulier
 
 a
 
+Les informations doivent porter en particulier
 sur l'état de santé du patient ou de la patiente et, dans le domaine relevant de la compétence du professionnel ou de la professionnelle de la
 santé, sur le diagnostic posé,
+
+811.01
+
+16
+
 b
+
 sur l'objet, les modalités, le but, les risques, les avantages et inconvénients et les coûts des mesures prévues à titre préventif, diagnostique ou
 thérapeutique,
 c
@@ -851,14 +852,8 @@ consentement après avoir été informé(e).
 
 En cas d'urgence, le consentement est présumé si la mesure s'impose immédiatement pour préserver la vie ou la santé du patient ou de la patiente et si
 personne n'a connaissance d'une manifestation d'opinion contraire. Le consentement doit être demandé dès que les circonstances le permettent.
-Art. 40a *
+Art. 40a–40b *
 
-…
-
-17
-Art. 40b *
-
-811.01
 …
 
 Art. 40c * Dispositions d'exécution
@@ -866,28 +861,12 @@ Art. 40c * Dispositions d'exécution
 Le Conseil-exécutif édicte des dispositions d'exécution concernant les droits
 et les devoirs des patients.
 
+17
+
+811.01
+
 3.2 … *
-Art. 41 *
-
-…
-
-Art. 41a *
-
-…
-
-Art. 41b *
-
-…
-
-Art. 41c *
-
-…
-
-Art. 41d *
-
-…
-
-Art. 41e *
+Art. 41–41e *
 
 …
 
@@ -897,11 +876,7 @@ Frais de la police sanitaire et de l'administration
 1
 L'Etat et les communes assument les frais occasionnés par l'application de la
 présente loi en matière de police sanitaire et d'administration.
-Art. 43 *
-
-…
-
-Art. 43a *
+Art. 43–43a *
 
 …
 
@@ -914,28 +889,7 @@ Art. 45
 Emoluments
 1
 La perception d'émoluments est régie par les dispositions de la loi sur les finances de l'Etat de Berne1).
-Art. 45a *
-
-…
-
-Art. 45b *
-
-…
-
-1)
-
-Abrogée, actuellement L du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP);
-RSB 620.0
-
-811.01
-
-18
-
-Art. 45c *
-
-…
-
-Art. 45d *
+Art. 45a–45d *
 
 …
 
@@ -946,8 +900,23 @@ Voies de recours
 1
 Les voies de recours contre des décisions ainsi que les actions intentées
 contre l'Etat et les communes sont régies par les dispositions de la loi sur la
-procédure et la juridiction administratives 1) et les dispositions de la loi sur les
-communes2).
+procédure et la juridiction administratives 2) et les dispositions de la loi sur les
+communes3).
+
+1)
+
+2)
+3)
+
+Abrogée, actuellement L du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP);
+RSB 620.0
+RSB 155.21
+RSB 170.11
+
+811.01
+
+18
+
 Art. 47 *
 
 Dispositions pénales
@@ -973,17 +942,6 @@ Art. 48 *
 1
 Celui qui enfreint d’autres dispositions de la présente loi ou des actes législatifs s’y rapportant est puni de l’amende. Les infractions graves ou répétées
 peuvent être punies d’une amende de 50'000 francs au plus.
-
-1)
-2)
-
-RSB 155.21
-RSB 170.11
-
-19
-
-811.01
-
 Art. 49
 3 Infractions commises dans une entreprise par un mandataire
 1
@@ -1001,18 +959,23 @@ Lorsque le chef d'entreprise, l'employeur, le mandant ou le représenté est une
 personne morale, une société en nom collectif ou en commandite, une entreprise individuelle ou une collectivité sans personnalité juridique, le 2 e alinéa
 s'applique aux organes et à leurs membres, aux associés gérants, dirigeants
 effectifs ou liquidateurs fautifs.
+
+19
+
+811.01
+
 Art. 49a * 4 Information
 1
-Les tribunaux communiquent au service compétent de la Direction de la santé
-publique et de la prévoyance sociale les jugements entrés en force concernant
-des violations d'obligations commises par des professionnels de la santé.
+Les tribunaux communiquent au service compétent de la Direction de la santé, des affaires sociales et de l’intégration les jugements entrés en force
+concernant des violations d'obligations commises par des professionnels de la
+santé. *
 Art. 50
 
 Confiscation; déchéance d'avantages pécuniaires acquis de manière illicite
 1
-Le service compétent de la Direction de la santé publique et de la prévoyance
-sociale est autorisé à ordonner la confiscation administrative d'installations ou
-d'objets servant ou ayant servi à une activité illicite. *
+Le service compétent de la Direction de la santé, des affaires sociales et de
+l’intégration est autorisé à ordonner la confiscation administrative d'installations
+ou d'objets servant ou ayant servi à une activité illicite. *
 2
 
 Les avantages pécuniaires qui sont le produit d'une infraction à la présente loi
@@ -1023,10 +986,6 @@ de Berne, quel que soit le caractère répréhensible de l'infraction.
 Si une personne ne possède plus les biens lui ayant permis d'acquérir un
 avantage illicite, elle doit verser à l'Etat une somme équivalente à l'avantage
 illicite.
-
-811.01
-
-20
 
 5.2 Dispositions transitoires et introductives
 Art. 51
@@ -1048,6 +1007,11 @@ le délai d'un an.
 Les demandes d'autorisation au sens de l'article 29 doivent être déposées à
 la Direction de l'hygiène publique dans l'année qui suit l'entrée en vigueur de la
 présente loi.
+
+811.01
+
+20
+
 3
 
 Lorsque, après l'entrée en vigueur de la présente loi, l'ouverture d'une pharmacie publique supplémentaire entraîne la suppression des conditions ayant
@@ -1067,10 +1031,6 @@ mars 1865 concernant l'exercice des professions médicales.
 Art. 55 *
 
 …
-
-21
-
-811.01
 
 T1 Dispositions transitoires de la modification du 16.03.1993 *
 Art. T1-1 *
@@ -1097,8 +1057,10 @@ b
 les autorisations accordées pour des activités sanitaires au sens de l'article 15 et pour des entreprises conformément à l'article 16 qui ne requièrent plus d'autorisation et
 les autorisations pour lesquelles le Conseil-exécutif a prévu une durée limitée par voie d'ordonnance.
 
+21
 Berne, le 16 février 1984
 
+811.01
 Au nom du Grand Conseil,
 le président: Bärtschi
 le vice-chancelier: Nuspliger
@@ -1606,6 +1568,13 @@ Décision
 09.09.2015
 23.01.2018
 23.01.2018
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 24
 Entrée en vigueur
@@ -1646,6 +1615,13 @@ Entrée en vigueur
 01.01.2017
 01.12.2018
 01.12.2018
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Elément
 
@@ -1690,6 +1666,13 @@ Art. 18
 Art. 4 al. 2
 Art. 28 al. 3
 Art. 28 al. 3a
+Art. 8
+Art. 8 al. 1
+Art. 8 al. 3
+Art. 9 al. 1
+Art. 10 al. 1
+Art. 10 al. 3
+Art. 15 al. 1
 
 modifié
 abrogé
@@ -1728,6 +1711,13 @@ titre modifié
 modifié
 modifié
 introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 10-86
 10-86
@@ -1766,10 +1756,142 @@ introduit
 16-079
 18-074
 18-074
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 
 25
+Décision
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 811.01
+Entrée en vigueur
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 16 al. 1
+Art. 17 al. 1
+Art. 17a al. 1
+Art. 17b
+Art. 17b al. 1
+Art. 17c al. 1
+Art. 19a al. 1
+Art. 19a al. 2
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 20 al. 3
+Art. 25 al. 2
+Art. 25 al. 3
+Art. 26 al. 5
+Art. 27 al. 2
+Art. 30a al. 3
+Art. 32 al. 1
+Art. 33 al. 1
+Art. 35 al. 3
+Art. 38 al. 1
+Art. 49a al. 1
+Art. 50 al. 1
+
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+
+811.01
+
+26
 
 Tableau des modifications par disposition
 Elément
@@ -1800,15 +1922,22 @@ Art. 5 al. 2, d
 Art. 5 al. 2, e
 Art. 5 al. 2, f
 Art. 8
+Art. 8
+Art. 8 al. 1
+Art. 8 al. 3
 Art. 8 al. 3
 Art. 8 al. 4
 Art. 9 al. 1
+Art. 9 al. 1
 Art. 10 al. 1
+Art. 10 al. 1
+Art. 10 al. 3
 Art. 10 al. 3
 Art. 11
 Titre 2
 Art. 14
 Art. 15
+Art. 15 al. 1
 Art. 15 al. 3
 Art. 15a
 Art. 15b
@@ -1820,13 +1949,6 @@ Art. 15b al. 1, g
 Art. 15b al. 2
 Art. 15b al. 3
 Art. 16
-Art. 16 al. 1
-Art. 16a
-Art. 16b
-Art. 17
-Art. 17a
-Art. 17b
-Art. 17c
 
 première version
 modifié
@@ -1845,15 +1967,22 @@ modifié
 19.01.2010
 19.01.2010
 10.03.1993
+16.12.2020
+16.12.2020
 29.10.1997
+16.12.2020
 29.10.1997
 10.03.1993
+16.12.2020
 10.03.1993
+16.12.2020
 10.03.1993
+16.12.2020
 28.03.2006
 06.02.2001
 06.02.2001
 06.02.2001
+16.12.2020
 19.01.2010
 06.02.2001
 06.02.2001
@@ -1865,13 +1994,6 @@ modifié
 19.01.2010
 19.01.2010
 06.02.2001
-19.01.2010
-06.02.2001
-06.02.2001
-19.01.2010
-19.01.2010
-19.01.2010
-13.06.2013
 
 01.01.1994
 01.01.2002
@@ -1884,15 +2006,22 @@ modifié
 01.01.2011
 01.01.2011
 01.01.1993
+01.03.2021
+01.03.2021
 01.01.1998
+01.03.2021
 01.01.1998
 01.01.1993
+01.03.2021
 01.01.1993
+01.03.2021
 01.01.1993
+01.03.2021
 01.01.2010
 01.01.2002
 01.01.2002
 01.01.2002
+01.03.2021
 01.01.2011
 01.01.2002
 01.01.2002
@@ -1904,13 +2033,6 @@ modifié
 01.01.2011
 01.01.2011
 01.01.2002
-01.01.2011
-01.01.2002
-01.01.2002
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2014
 
 modifié
 modifié
@@ -1923,22 +2045,17 @@ modifié
 modifié
 introduit
 modifié
+titre modifié
+modifié
+modifié
 modifié
 abrogé
 modifié
 modifié
 modifié
-abrogé
 modifié
 modifié
 modifié
-introduit
-introduit
-introduit
-modifié
-abrogé
-abrogé
-abrogé
 abrogé
 modifié
 modifié
@@ -1946,10 +2063,15 @@ modifié
 modifié
 introduit
 introduit
+introduit
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
 modifié
 modifié
-introduit
-introduit
+modifié
 
 1993 d 233 | f 245
 01-83
@@ -1962,15 +2084,22 @@ introduit
 10-86
 10-86
 1993 d 221 | f 224
+21-001
+21-001
 97-95
+21-001
 97-95
 1993 d 221 | f 224
+21-001
 1993 d 221 | f 224
+21-001
 1993 d 221 | f 224
+21-001
 08-134, 09-90
 01-83
 01-83
 01-83
+21-001
 10-86
 01-83
 01-83
@@ -1981,251 +2110,6 @@ introduit
 10-86
 10-86
 10-86
-01-83
-10-86
-01-83
-01-83
-10-86
-10-86
-10-86
-13-89
-
-811.01
-
-26
-
-Elément
-
-Décision
-
-Art. 18
-Art. 18
-Art. 19
-Art. 19a
-Art. 20
-Art. 20 al. 3
-Art. 21
-Titre 2.2
-Art. 22
-Art. 22
-Art. 22
-Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 27
-Art. 28
-Art. 28 al. 3
-Art. 28 al. 3
-Art. 28 al. 3a
-Art. 28 al. 4
-Art. 29
-Art. 30
-Art. 30a
-Art. 30b
-Art. 30b al. 3
-Art. 31
-Art. 32
-Art. 33
-Art. 34
-Art. 34 al. 2
-Art. 35
-Art. 35a
-Art. 35a
-Art. 35a al. 1
-Art. 35a al. 2
-Art. 35a al. 3
-Art. 35b
-Art. 36
-Art. 37 al. 1
-Art. 38
-Titre 2.3
-Titre 3
-Titre 3.1
-
-19.01.2010
-13.06.2013
-06.02.2001
-06.02.2001
-06.02.2001
-19.01.2010
-06.02.2001
-06.02.2001
-25.06.1996
-09.09.1997
-19.01.2010
-19.01.2010
-19.01.2010
-06.02.2001
-06.02.2001
-06.02.2001
-06.02.2001
-01.02.2012
-23.01.2018
-23.01.2018
-11.06.2009
-19.01.2010
-19.01.2010
-06.02.2001
-06.02.2001
-19.01.2010
-19.01.2010
-06.02.2001
-06.02.2001
-06.02.2001
-01.02.2012
-06.02.2001
-06.02.2001
-28.11.2006
-28.11.2006
-28.11.2006
-28.11.2006
-28.11.2006
-19.01.2010
-28.11.2006
-06.02.2001
-06.02.2001
-06.02.2001
-06.02.2001
-
-Entrée en vigueur
-01.01.2011
-01.01.2014
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2011
-01.01.2002
-01.01.2002
-01.02.1997
-01.07.1998
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2013
-01.12.2018
-01.12.2018
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2002
-01.01.2002
-01.01.2011
-01.01.2011
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2013
-01.01.2002
-01.01.2002
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.07.2007
-01.01.2011
-01.07.2007
-01.01.2002
-01.01.2002
-01.01.2002
-01.01.2002
-
-Modification
-
-Référence ROB
-
-modifié
-titre modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-abrogé
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-
-10-86
-13-89
-01-83
-01-83
-01-83
-10-86
-01-83
-01-83
-97-3
-98-12
-10-86
-10-86
-10-86
-01-83
-01-83
-01-83
-01-83
-12-47
-18-074
-18-074
-09-148, 10-44
-10-86
-10-86
-01-83
-01-83
-10-86
-10-86
-01-83
-01-83
-01-83
-12-47
-01-83
-01-83
-07-51
-07-51
-07-51
-07-51
-07-51
-10-86
-07-51
-01-83
-01-83
-01-83
 01-83
 
 27
@@ -2236,6 +2120,271 @@ Elément
 
 Décision
 
+Art. 16 al. 1
+Art. 16 al. 1
+Art. 16a
+Art. 16b
+Art. 17
+Art. 17 al. 1
+Art. 17a
+Art. 17a al. 1
+Art. 17b
+Art. 17b
+Art. 17b al. 1
+Art. 17c
+Art. 17c al. 1
+Art. 18
+Art. 18
+Art. 19
+Art. 19a
+Art. 19a al. 1
+Art. 19a al. 2
+Art. 20
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 20 al. 3
+Art. 20 al. 3
+Art. 21
+Titre 2.2
+Art. 22
+Art. 22
+Art. 22
+Art. 23
+Art. 24
+Art. 25
+Art. 25 al. 2
+Art. 25 al. 3
+Art. 26
+Art. 26 al. 5
+Art. 27
+Art. 27 al. 2
+Art. 28
+Art. 28 al. 3
+Art. 28 al. 3
+Art. 28 al. 3a
+Art. 28 al. 4
+Art. 29
+
+19.01.2010
+16.12.2020
+06.02.2001
+06.02.2001
+19.01.2010
+16.12.2020
+19.01.2010
+16.12.2020
+19.01.2010
+16.12.2020
+16.12.2020
+13.06.2013
+16.12.2020
+19.01.2010
+13.06.2013
+06.02.2001
+06.02.2001
+16.12.2020
+16.12.2020
+06.02.2001
+16.12.2020
+16.12.2020
+19.01.2010
+16.12.2020
+06.02.2001
+06.02.2001
+25.06.1996
+09.09.1997
+19.01.2010
+19.01.2010
+19.01.2010
+06.02.2001
+16.12.2020
+16.12.2020
+06.02.2001
+16.12.2020
+06.02.2001
+16.12.2020
+06.02.2001
+01.02.2012
+23.01.2018
+23.01.2018
+11.06.2009
+19.01.2010
+
+Entrée en vigueur
+01.01.2011
+01.03.2021
+01.01.2002
+01.01.2002
+01.01.2011
+01.03.2021
+01.01.2011
+01.03.2021
+01.01.2011
+01.03.2021
+01.03.2021
+01.01.2014
+01.03.2021
+01.01.2011
+01.01.2014
+01.01.2002
+01.01.2002
+01.03.2021
+01.03.2021
+01.01.2002
+01.03.2021
+01.03.2021
+01.01.2011
+01.03.2021
+01.01.2002
+01.01.2002
+01.02.1997
+01.07.1998
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2002
+01.03.2021
+01.03.2021
+01.01.2002
+01.03.2021
+01.01.2002
+01.03.2021
+01.01.2002
+01.01.2013
+01.12.2018
+01.12.2018
+01.01.2011
+01.01.2011
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+
+10-86
+21-001
+01-83
+01-83
+10-86
+21-001
+10-86
+21-001
+10-86
+21-001
+21-001
+13-89
+21-001
+10-86
+13-89
+01-83
+01-83
+21-001
+21-001
+01-83
+21-001
+21-001
+10-86
+21-001
+01-83
+01-83
+97-3
+98-12
+10-86
+10-86
+10-86
+01-83
+21-001
+21-001
+01-83
+21-001
+01-83
+21-001
+01-83
+12-47
+18-074
+18-074
+09-148, 10-44
+10-86
+
+811.01
+
+28
+
+Elément
+
+Décision
+
+Art. 30
+Art. 30a
+Art. 30a al. 3
+Art. 30b
+Art. 30b al. 3
+Art. 31
+Art. 32
+Art. 32 al. 1
+Art. 33
+Art. 33 al. 1
+Art. 34
+Art. 34 al. 2
+Art. 35
+Art. 35 al. 3
+Art. 35a
+Art. 35a
+Art. 35a al. 1
+Art. 35a al. 2
+Art. 35a al. 3
+Art. 35b
+Art. 36
+Art. 37 al. 1
+Art. 38
+Art. 38 al. 1
+Titre 2.3
+Titre 3
+Titre 3.1
 Art. 39
 Art. 39a
 Art. 39a al. 2
@@ -2253,27 +2402,34 @@ Art. 41e
 Titre 4
 Art. 43
 Art. 43a
-Art. 45a
-Art. 45a
-Art. 45b
-Art. 45b
-Art. 45c
-Art. 45c
-Art. 45d
-Art. 45d
-Titre 5
-Art. 46
-Art. 47
-Art. 47 al. 1
-Art. 48
-Art. 49a
-Art. 50 al. 1
-Art. 55
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
 
+19.01.2010
+06.02.2001
+16.12.2020
+06.02.2001
+19.01.2010
+19.01.2010
+06.02.2001
+16.12.2020
+06.02.2001
+16.12.2020
+06.02.2001
+01.02.2012
+06.02.2001
+16.12.2020
+06.02.2001
+28.11.2006
+28.11.2006
+28.11.2006
+28.11.2006
+28.11.2006
+19.01.2010
+28.11.2006
+06.02.2001
+16.12.2020
+06.02.2001
+06.02.2001
+06.02.2001
 06.02.2001
 06.02.2001
 31.03.2008
@@ -2291,28 +2447,35 @@ Art. T2-1
 06.02.2001
 27.11.2000
 27.11.2000
-29.11.2000
-05.06.2005
-29.11.2000
-05.06.2005
-29.11.2000
-05.06.2005
-29.11.2000
-05.06.2005
-06.02.2001
-17.09.1992
-06.02.2001
-14.12.2004
-14.12.2004
-06.02.2001
-29.10.1997
-16.03.1993
-16.03.1993
-16.03.1993
-06.02.2001
-06.02.2001
 
 Entrée en vigueur
+01.01.2011
+01.01.2002
+01.03.2021
+01.01.2002
+01.01.2011
+01.01.2011
+01.01.2002
+01.03.2021
+01.01.2002
+01.03.2021
+01.01.2002
+01.01.2013
+01.01.2002
+01.03.2021
+01.01.2002
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.07.2007
+01.01.2011
+01.07.2007
+01.01.2002
+01.03.2021
+01.01.2002
+01.01.2002
+01.01.2002
 01.01.2002
 01.01.2002
 01.12.2008
@@ -2330,31 +2493,38 @@ Entrée en vigueur
 01.01.2002
 01.01.2002
 01.01.2002
-01.08.2001
-01.01.2006
-01.08.2001
-01.01.2006
-01.08.2001
-01.01.2006
-01.08.2001
-01.01.2006
-01.01.2002
-15.12.1992
-01.01.2002
-01.01.2007
-01.01.2007
-01.01.2002
-01.01.1998
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.2002
-01.01.2002
 
 Modification
 
 Référence ROB
 
+abrogé
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 introduit
 modifié
@@ -2372,27 +2542,34 @@ abrogé
 modifié
 abrogé
 abrogé
-modifié
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-introduit
-introduit
-introduit
-introduit
 
+10-86
+01-83
+21-001
+01-83
+10-86
+10-86
+01-83
+21-001
+01-83
+21-001
+01-83
+12-47
+01-83
+21-001
+01-83
+07-51
+07-51
+07-51
+07-51
+07-51
+10-86
+07-51
+01-83
+21-001
+01-83
+01-83
+01-83
 01-83
 01-83
 08-102
@@ -2410,6 +2587,112 @@ introduit
 01-83
 01-48
 01-48
+
+29
+
+811.01
+
+Elément
+
+Décision
+
+Art. 45a
+Art. 45a
+Art. 45b
+Art. 45b
+Art. 45c
+Art. 45c
+Art. 45d
+Art. 45d
+Titre 5
+Art. 46
+Art. 47
+Art. 47 al. 1
+Art. 48
+Art. 49a
+Art. 49a al. 1
+Art. 50 al. 1
+Art. 50 al. 1
+Art. 55
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
+
+29.11.2000
+05.06.2005
+29.11.2000
+05.06.2005
+29.11.2000
+05.06.2005
+29.11.2000
+05.06.2005
+06.02.2001
+17.09.1992
+06.02.2001
+14.12.2004
+14.12.2004
+06.02.2001
+16.12.2020
+29.10.1997
+16.12.2020
+16.03.1993
+16.03.1993
+16.03.1993
+06.02.2001
+06.02.2001
+
+Entrée en vigueur
+01.08.2001
+01.01.2006
+01.08.2001
+01.01.2006
+01.08.2001
+01.01.2006
+01.08.2001
+01.01.2006
+01.01.2002
+15.12.1992
+01.01.2002
+01.01.2007
+01.01.2007
+01.01.2002
+01.03.2021
+01.01.1998
+01.03.2021
+01.01.1994
+01.01.1994
+01.01.1994
+01.01.2002
+01.01.2002
+
+Modification
+
+Référence ROB
+
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+introduit
+
 01-43
 05-106
 01-43
@@ -2424,7 +2707,9 @@ introduit
 06-129
 06-129
 01-83
+21-001
 97-95
+21-001
 1993 d 233 | f 245
 1993 d 233 | f 245
 1993 d 233 | f 245
