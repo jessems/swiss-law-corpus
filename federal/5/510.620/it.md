@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20210101-it-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2008-389-20210301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla geoinformazione
 
 (OGI)
 
-del 21 maggio 2008 (Stato 1° gennaio 2021)
+del 21 maggio 2008 (Stato 1° marzo 2021) (Stato 1° marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -52,7 +52,8 @@ Ai sensi della presente ordinanza si intende per:
 - h. *servizio di ricerca*: servizio in Internet che consente di cercare geoservizi e, sulla base di corrispondenti geometadati, raccolte di geodati;
 - i. *servizio di rappresentazione*: servizio in Internet che consente di visualizzare, ingrandire, rimpicciolire e trasferire raccolte di geodati rappresentabili, di sovrapporre dati, di visualizzare contenuti di geometadati rilevanti per i dati e di navigare all’interno dei geodati;
 - j. *servizio di telecaricamento*: servizio in Internet che consente di telecaricare copie di raccolte complete di geodati o di parti di raccolte di geodati e, se eseguibile, di accedervi direttamente;
-- l. *servizio di trasformazione*: servizio in Internet per la trasformazione di raccolte di geodati.
+- k.[^3] *servizio di trasformazione**:* servizio in Internet per la trasformazione di raccolte di geodati;
+- l.[^4] *dati pubblici aperti:* geodati di base che sono liberamente accessibili e per i quali non sono riscossi emolumenti per l’accesso e l’utilizzazione.
 
 ###### Art. 3 Qualità dei dati
 
@@ -159,7 +160,7 @@ Se le prescrizioni delle leggi tecniche non contengono disposizioni concernenti 
 
 ###### Art. 15 Archiviazione
 
-<sup>1</sup> Se la competenza ai sensi dell’articolo 8 capoverso 1 LGI spetta a un servizio della Confederazione, l’archiviazione si basa sulla legge federale del 26 giugno 1998[^3] sull’archiviazione e sulle relative prescrizioni di esecuzione.
+<sup>1</sup> Se la competenza ai sensi dell’articolo 8 capoverso 1 LGI spetta a un servizio della Confederazione, l’archiviazione si basa sulla legge federale del 26 giugno 1998[^5] sull’archiviazione e sulle relative prescrizioni di esecuzione.
 
 <sup>2</sup> Se la competenza spetta ai Cantoni, questi ultimi designano mediante atto legislativo il servizio competente per l’archiviazione.
 
@@ -167,7 +168,7 @@ Se le prescrizioni delle leggi tecniche non contengono disposizioni concernenti 
 
 ###### Art. 16 Concezione in materia di archiviazione
 
-<sup>1</sup> Se la competenza ai sensi dell’articolo 8 capoverso 1 LGI spetta a un servizio della Confederazione, l’archiviazione si basa sulla legge federale del 26 giugno 1998[^4] sull’archiviazione e sulle relative prescrizioni di esecuzione.
+<sup>1</sup> Se la competenza ai sensi dell’articolo 8 capoverso 1 LGI spetta a un servizio della Confederazione, l’archiviazione si basa sulla legge federale del 26 giugno 1998[^6] sull’archiviazione e sulle relative prescrizioni di esecuzione.
 
 <sup>2</sup>
 
@@ -293,7 +294,17 @@ In caso di utilizzazione illecita di geodati di base, la procedura per la conces
 
 ###### Art. 28 Utilizzazione per uso privato
 
-All’utilizzazione per uso privato si applicano per analogia le pertinenti disposizioni della legge del 9 ottobre 1992[^5] sul diritto d’autore.
+All’utilizzazione per uso privato si applicano per analogia le pertinenti disposizioni della legge del 9 ottobre 1992[^7] sul diritto d’autore.
+
+###### Art. 28a[^8] Dati pubblici aperti
+
+<sup>1</sup> Mediante geoservizi, il servizio competente di cui all’articolo 8 capoverso 1 LGI può rendere accessibili quali dati pubblici aperti i geodati di base del livello di autorizzazione all’accesso A.
+
+<sup>2</sup> Nel caso di dati pubblici aperti, l’autorizzazione di utilizzare i dati è considerata accordata.
+
+<sup>3</sup> In caso di utilizzazione eccessiva, inadeguata o abusiva, l’accesso può essere limitato o negato.
+
+<sup>4</sup> Per impedire un’utilizzazione eccessiva, inadeguata e abusiva il servizio competente può sorvegliare il libero accesso mediante strumenti adeguati, compresa la registrazione di indirizzi IP.
 
 ###### Art. 29 Protezione dei dati
 
@@ -352,7 +363,7 @@ L’Ufficio federale di topografia gestisce i seguenti geoservizi intersettorial
 - c. servizio per la trasformazione tra i quadri di riferimento ufficiali (art. 4);
 - d. servizio per la trasformazione tra i sistemi e i quadri di riferimento ufficiali (art. 4 e 5) e altri sistemi e quadri di riferimento geodetici (art. 6);
 - e. accesso interconnesso ai geodati di base;
-- f.[^6] servizi degli indirizzi.
+- f.[^9] servizi degli indirizzi.
 
 # Sezione 10: Scambio di dati tra autorità
 
@@ -399,7 +410,7 @@ L’indennità forfettaria è stabilita in considerazione dei seguenti elementi:
 - b. indennità e sussidi finanziari concessi dalla Confederazione;
 - c. entità stimata delle riscossioni di emolumenti.
 
-###### Art. 42a[^7] Organizzazioni internazionali
+###### Art. 42a[^10] Organizzazioni internazionali
 
 <sup>1</sup> Lo scambio di dati con organizzazioni internazionali sulla base di obblighi di diritto internazionale è considerato scambio di dati tra autorità.
 
@@ -407,106 +418,59 @@ L’indennità forfettaria è stabilita in considerazione dei seguenti elementi:
 
 # Sezione 11: Principi su cui si fonda la riscossione dell’emolumento da parte della Confederazione
 
-###### Art. 43[^8] Campo di applicazione della sezione
+###### Art. 43[^11] Campo di applicazione della sezione
 
 <sup>1</sup> La presente sezione si applica a tutte le decisioni e a tutti i servizi per i quali sono riscossi emolumenti conformemente alla presente ordinanza.
 
-<sup>2</sup> La presente sezione non si applica allo scambio tra autorità né all’utilizzazione da parte di autorità nel quadro del rispettivo mandato legale se sussiste un disciplinamento contrattuale ai sensi dell’articolo 14 capoverso 3 LGI. È fatto salvo l’articolo 41.[^9]
+<sup>2</sup> La presente sezione non si applica allo scambio tra autorità né all’utilizzazione da parte di autorità nel quadro del rispettivo mandato legale se sussiste un disciplinamento contrattuale ai sensi dell’articolo 14 capoverso 3 LGI. È fatto salvo l’articolo 41.[^12]
 
-###### Art. 43a[^10] Applicabilità dell’ordinanza generale sugli emolumenti
+###### Art. 43a[^13] Applicabilità dell’ordinanza generale sugli emolumenti
 
-Nella misura in cui la presente ordinanza non preveda disciplinamenti speciali, sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^11] sugli emolumenti.
+Nella misura in cui la presente ordinanza non preveda disciplinamenti speciali, sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^14] sugli emolumenti.
 
-###### Art. 44[^12] Calcolo dell’emolumento
+###### Art. 44[^15] Emolumenti
 
 <sup>1</sup>
 
-L’emolumento per l’utilizzazione di geodati di base si compone:
+Non sono riscossi emolumenti per:
 
-- a. dell’emolumento di base, dedotti gli eventuali sconti (art. 45–45*c*);
-- b. dei costi di approntamento fissi;
-- c. dei costi di approntamento variabili;
-- d. dei costi di trasporto.
+- a. l’accesso ai dati pubblici aperti di cui all’articolo 28*a*;
+- b. l’accesso ai geoservizi di cui agli articoli 35 e 36 e la loro utilizzazione;
+- c. l’utilizzazione di geodati di base a prescindere dal genere di accesso e dal genere di utilizzazione;
+- d. l’utilizzazione di prodotti ufficiali digitali liberamente accessibili ai sensi dell’articolo 28*a*.
+
+<sup>2</sup> In caso di utilizzazione eccessiva di questi dati, servizi e prodotti possono essere riscossi emolumenti. Essi corrispondono a un contributo adeguato ai costi infrastrutturali per il numero eccessivo di consultazioni o il volume eccessivo di dati.
+
+<sup>3</sup>
+
+Sono riscossi emolumenti per:
+
+- a. l’accesso a geodati di base che non sono considerati dati pubblici aperti secondo l’articolo 28*a*;
+- b. l’accesso a geodati di base che non è possibile mediante geoservizi;
+- c. prestazioni di servizio particolari;
+- d. i prodotti, i servizi e le prestazioni di cui all’articolo 46;
+
+<sup>4</sup> Per quanto la presente ordinanza e le tariffe degli emolumenti dei Dipartimenti non prevedano disciplinamenti e non sussistano disposizioni contrattuali, è riscosso un emolumento in funzione del tempo impiegato.
+
+<sup>5</sup> I costi di approntamento e i costi di trasporto possono essere fatturati in aggiunta agli emolumenti di cui ai capoversi 3 e 4.
+
+**Art. 44***a*[^16] Costi di approntamento
+
+<sup>1</sup> Per indennizzare costi di approntamento al di fuori dell’accesso secondo l’articolo 28*a* è riscosso un emolumento conformemente alle tariffe degli emolumenti del Dipartimento.
 
 <sup>2</sup>
 
-L’emolumento di base è calcolato come segue:
+Per l’approntamento sono inoltre riscossi i seguenti emolumenti:
 
-- a. in caso di utilizzazione per uso privato: moltiplicando il numero di unità di informazione consegnate per l’aliquota conformemente alle tariffe degli emolumenti del Dipartimento;
-- b. in caso di utilizzazione commerciale: moltiplicando il numero di unità di informazione impiegate nel prodotto finale per l’aliquota conformemente alle tariffe degli emolumenti del Dipartimento e per il numero dei prodotti ceduti nell’ambito dell’utilizzazione commerciale.
+- a. supporto di dati: prezzo di fabbricazione per unità;
 
-<sup>3</sup> Chi utilizza geodati di base a scopi commerciali è tenuto al pagamento dell’emolumento di base per l’utilizzazione commerciale indipendentemente dal fatto che i geodati di base impiegati siano stati ottenuti presso l’Ufficio federale competente o presso terzi.
+b. imballaggio e spedizione: 0–25 franchi per unità di spedizione.
 
-<sup>4</sup> Chi è titolare di un’autorizzazione all’utilizzazione commerciale e non presenta un prodotto finale entro 12 mesi o entro un termine più lungo convenuto per contratto è tenuto al pagamento dell’emolumento di base conformemente al capoverso 2 lettera a.
+###### Art. 45[^17] Imposta sul valore aggiunto
 
-###### Art. 45[^13] Sconti
+L’imposta sul valore aggiunto è riscossa, in aggiunta agli emolumenti, per le prestazioni ufficiali che vi sono soggette.
 
-<sup>1</sup>
-
-Nelle tariffe degli emolumenti del Dipartimento possono essere previsti sconti in base:
-
-- a. all’intensità dell’utilizzazione;
-- b. alla durata dell’utilizzazione;
-- c. a un particolare genere di utilizzazione;
-- d. alla quantità di unità di informazione;
-- e. alla cifra d’affari.
-
-<sup>2</sup> Gli sconti sono calcolati moltiplicando l’emolumento di base per un fattore di sconto. Possono essere cumulati, tranne in presenza di diversi sconti in base a diversi generi particolari di utilizzazione.
-
-###### Art. 45a[^14] Sconti in caso di utilizzazione per uso privato
-
-<sup>1</sup> Se la funzionalità o l’utilizzabilità dei geodati di base è ridotta a causa dell’intensità della loro utilizzazione per uso privato o in seguito a una loro trasformazione, è concesso uno sconto.
-
-<sup>2</sup> Per gli abbonati è applicato un fattore di sconto particolare.
-
-###### Art. 45b[^15] Sconti in caso di utilizzazione commerciale
-
-<sup>1</sup> Se, nel prodotto finale, la rilevanza, la funzionalità o l’utilizzabilità dei geodati di base è ridotta a causa dell’intensità della loro utilizzazione commerciale o in seguito a una loro trasformazione, è concesso uno sconto.
-
-<sup>2</sup>
-
-Per i seguenti generi particolari di utilizzazione commerciale sono applicabili i fattori di sconto indicati qui di seguito. L’utente:
-
-- a. è un’istituzione o un’organizzazione di utilità pubblica esentata dall’obbligo fiscale e utilizza i dati nel quadro delle proprie attività statutarie: 0,5;
-- b. è un istituto d'insegnamento statale o riconosciuto dallo Stato e utilizza i dati nel quadro del proprio mandato di formazione: 0,5;
-- c. utilizza i dati esclusivamente per rivenderli: da 0,5 a 0,7;
-- d. utilizza i dati in mezzi didattici: 0,5;
-- e. utilizza i dati per trasmetterli ad abbonati: 0,3.
-
-###### Art. 45c[^16] Sconti in base alla quantità e alla cifra d’affari
-
-<sup>1</sup>
-
-Sono concessi sconti di quantità in base:
-
-- a. al numero di unità di informazione;
-- b. all’entità della tiratura;
-- c. al numero di transazioni.
-
-<sup>2</sup> Per la rivendita di prodotti editoriali è concesso uno sconto sulla cifra d’affari in base alla cifra d’affari per anno civile.
-
-<sup>3</sup> Gli sconti giusta il capoverso 1 lettere a e c non possono essere cumulati.
-
-###### Art. 45d[^17] Costi di approntamento fissi
-
-Per indennizzare i costi di approntamento fissi sono riscossi i seguenti emolumenti:
-
-- a. approntamento fuori rete (offline) in forma analogica o digitale: 50 franchi al massimo per ogni ordinazione pervenuta;
-- b. approntamento in rete (online) in forma digitale: 30 franchi al massimo per ogni ordinazione pervenuta o 3000 franchi al massimo l’anno per ogni collegamento.
-
-###### Art. 45e[^18] Costi di approntamento variabili
-
-<sup>1</sup>
-
-Per indennizzare i costi di approntamento variabili sono riscossi, in caso di approntamento fuori rete (offline), i seguenti emolumenti:
-
-- a. supporto di dati analogico o digitale: prezzo di fabbricazione per unità;
-- b. scrittura dei dati sul supporto di dati: 20–500 franchi per unità;
-- c. imballaggio e spedizione: 5–25 franchi per unità di spedizione.
-
-<sup>2</sup> Per indennizzare i costi di approntamento variabili è riscosso, in caso di approntamento in rete (online), un emolumento conformemente alle tariffe degli emolumenti del Dipartimento.
-
-<sup>3</sup> Con gli abbonati e con gli utenti commerciali può essere convenuto per contratto un emolumento forfettario per un numero determinato o illimitato di unità di informazione o di utilizzazioni di un geoservizio.
+###### Art. 45a–45e[^18]
 
 ###### Art. 45f[^19] Costi di trasporto
 
@@ -521,58 +485,35 @@ Per indennizzare i costi di approntamento variabili sono riscossi, in caso di ap
 Sono riscossi emolumenti forfettari per:
 
 - a. carte e atlanti analogici;
-- b. casi particolari di pubblicazione di geodati di base;
+- b.[^21] l’utilizzazione di servizi e prestazioni particolari;
 - c. software;
 - d. rapporti e studi;
-- e. l’elenco ufficiale delle località;
-- f. prestazioni ufficiali di raccolte e di servizi d’informazione geologica;
+- [tab] e. e f.[^22] ...
 - g. modifiche di autorizzazioni e licenze;
 - h. la procedura per l’autorizzazione a posteriori (art. 27);
 - i. la decisione di distruzione o di confisca (art. 33).
 
-<sup>2</sup>
+<sup>2</sup> Oltre all’emolumento forfettario possono essere riscossi i costi di approntamento e i costi di trasporto. [^23]
 
-Oltre all’emolumento forfettario sono riscossi:
+<sup>3</sup> ... [^24]
 
-- a. i costi di approntamento fissi conformemente all’articolo 45*d*;
-- b. i costi di imballaggio e i costi di spedizione conformemente all’articolo 45*e* capoverso 1 lettera c;
-- c. i costi di trasporto conformemente all’articolo 45*f*.
+###### Art. 46a[^25] Tariffe degli emolumenti
 
-<sup>3</sup> Le rimanenti disposizioni degli articoli 44–45*f* non sono applicabili.
+<sup>1</sup> Il Dipartimento competente emana le tariffe degli emolumenti. Esso vi stabilisce le aliquote per gli emolumenti di cui all’articolo 44 capoversi 2–4, i costi di approntamento e gli emolumenti forfetari.
 
-###### Art. 46a[^21] Tariffe degli emolumenti
+<sup>2</sup> Nelle tariffe degli emolumenti, esso può prevedere eccezioni alla riscossione degli emolumenti o riduzioni degli emolumenti se:
 
-Il Dipartimento competente emana le tariffe degli emolumenti. Nel quadro delle tariffe degli emolumenti, esso stabilisce le aliquote per l’emolumento di base, i fattori di sconto, i costi di approntamento e gli emolumenti forfettari.
+a. ciò è nell’interesse della Confederazione;
 
-###### Art. 47 Esenzione dagli emolumenti
+b. l’utilizzazione avviene a scopi di formazione e di ricerca.
 
-<sup>1</sup>
-
-Sono esentati dagli emolumenti per l’utilizzazione dei geodati di base della Confederazione, fatta eccezione per i costi di approntamento e di distribuzione:
-
-- a. gli istituti di formazione pubblici della Confederazione, dei Cantoni e dei Comuni: in caso di utilizzazione per uso privato;
-- b. gli istituti di ricerca della Confederazione e dei Cantoni: in caso di utilizzazione per uso privato;
-- c. le organizzazioni di utilità pubblica esentate dall’obbligo fiscale: per tutte le utilizzazioni, ad eccezione della trasmissione a terzi.
-
-<sup>1bis</sup>
-
-L’utilizzazione di dati della misurazione nazionale cartografica è esentata dagli emolumenti se i dati:
-
-- a. subiscono una profonda trasformazione e la loro esportazione è dimostrata; o
-- b. subiscono una profonda trasformazione all’estero e sono ivi distribuiti.[^22]
-
-<sup>2</sup>
-
-Nei casi di cui al capoverso 1 può essere riscosso un emolumento se le domande di accesso e di utilizzazione:
-
-- a. sono manifestamente insensate, abusive o di contenuto querulomane;
-- b. necessitano di un onere di elaborazione straordinario, ad esempio perché implicanti vaste ricerche, particolari procedimenti di riproduzione o una particolare elaborazione elettronica.
+###### Art. 47[^26]
 
 # Sezione 12: Coordinamento e partecipazione
 
 ###### Art. 48 Organo di coordinamento
 
-<sup>1</sup> Per il coordinamento nel settore della geoinformazione della Confederazione è istituito un organo di coordinamento ai sensi dell’articolo 55 della legge del 21 marzo 1997[^23] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>1</sup> Per il coordinamento nel settore della geoinformazione della Confederazione è istituito un organo di coordinamento ai sensi dell’articolo 55 della legge del 21 marzo 1997[^27] sull’organizzazione del Governo e dell’Amministrazione.
 
 <sup>2</sup>
 
@@ -623,7 +564,7 @@ La modifica del diritto vigente è disciplinata nell’allegato 2.
 
 <sup>1</sup> Per l’applicazione degli articoli 3, 8–19 e 34–36 è concesso ai Cantoni un termine di cinque anni dall’entrata in vigore della presente ordinanza. Se la presente ordinanza rimanda a norme e ad altri criteri tecnici non ancora esistenti al momento della sua entrata in vigore, il termine transitorio è valevole a partire dal momento in cui dette norme e direttive sono comunicate ai Cantoni.
 
-<sup>1bis</sup> Per i geodati di base che rappresentano restrizioni di diritto pubblico della proprietà si applicano gli articoli 25–30 dell’ordinanza del 2 settembre 2009[^24] sul Catasto delle restrizioni di diritto pubblico della proprietà.[^25]
+<sup>1bis</sup> Per i geodati di base che rappresentano restrizioni di diritto pubblico della proprietà si applicano gli articoli 25–30 dell’ordinanza del 2 settembre 2009[^28] sul Catasto delle restrizioni di diritto pubblico della proprietà.[^29]
 
 <sup>2</sup>
 
@@ -634,7 +575,7 @@ Per il passaggio del sistema e del quadro di riferimento planimetrici da CH1903/
 
 <sup>3</sup> L’articolo 4 capoverso 1 lettera a sarà abrogato il 1° gennaio 2021.
 
-###### Art. 53a[^26] Disposizioni transitorie della modifica del 18 novembre 2009
+###### Art. 53a[^30] Disposizioni transitorie della modifica del 18 novembre 2009
 
 <sup>1</sup> Alle procedure di autorizzazione pendenti sono applicabili i disciplinamenti sugli emolumenti vigenti prima dell’entrata in vigore della presente modifica.
 
@@ -740,7 +681,7 @@ Allegato 1
 | Ubicazioni degli incidenti stradali | RS *741.57* | USTRA |  |  | B |  | 95 |
 | Zone riservate per gli impianti ferroviari | RS *742.101* art. 18*n* | UFT |  | X | A | X | 96 |
 | Allineamenti per gli impianti ferroviari | RS *742.101* art. 18*q* | UFT |  | X | A | X | 97 |
-| Rete ferroviaria e stazioni per i trasporti pubblici | RS *510.625* art. 28 RS *742.120*[^27] art.4 RS *745.1* art. 13 cpv. 2 | UFT |  |  | A | X | 98 |
+| Rete ferroviaria e stazioni per i trasporti pubblici | RS *510.625* art. 28 RS *742.120*[^31] art.4 RS *745.1* art. 13 cpv. 2 | UFT |  |  | A | X | 98 |
 | Impianti di trasporto a fune soggetti a concessione federale | RS *743.011* art. 10 | UFT |  |  | A | X | 99 |
 | Limitazioni per la navigazione interna | RS *747.201* art. 3 | Cantoni [UFT] |  |  | A | X | 100 |
 | Piano settoriale dei trasporti, parte Infrastruttura Navigazione | RS *747.219.1* art. 5 RS *700.1*art. 14 segg. | UFT [ARE] |  |  | A | X | 101 |
@@ -792,7 +733,7 @@ Allegato 1
 | Zone declive | RS *910.1* art. 178 cpv. 5 RS *910.13* art. 43 e 45 | UFAG |  |  | A | X | 152 |
 | Superfici agricole | RS *910.1* art. 178 cpv. 5; RS *910.13* art. 38, 45, 55, 56, 58–60, 63, 64, 113, all. 1–4; RS *910.91* art. 6, 9, 13, 14, 16, 24 | Cantoni [UFAG] |  |  | A | X | 153 |
 | Sorveglianza del territorio (organismi nocivi particolarmente pericolosi) | RS *916.20* art. 18 | Cantoni <br>[UFAG, UFAM] |  |  | A | X | 154 |
-| Epizoozie soggette all’obbligo di notifica | RS *916.401* art. 65 | USAV[^28] |  |  | A |  | 155 |
+| Epizoozie soggette all’obbligo di notifica | RS *916.401* art. 65 | USAV[^32] |  |  | A |  | 155 |
 | Margini statici della foresta | RS *921.0*art. 10 cpv. 2, 13 RS *921.01* art. 12*a* | Cantoni [UFAM] |  | X | A | X | 157 |
 | Linee di distanza dalla foresta | RS *921.0* art. 17 | Cantoni [UFAM] |  | X | A | X | 159 |
 | Riserve forestali | RS *921.0* art. 20 cpv. 4 RS *921.01* art. 41 | Cantoni [UFAM] |  | X | A | X | 160 |
@@ -814,7 +755,7 @@ Allegato 1
 | Convenzione per la protezione del patrimonio mondiale culturale e naturale (patrimonio universale UNESCO, siti culturali) | RS *0.451.41* | UFC |  |  | A | X | 179 |
 | Atlante statistico della Svizzera | RS *510.62*art. 22 segg. RS *510.626* art. 23 | UST |  |  | A |  | 180 |
 | Elenco ufficiale delle località con il numero postale d’avviamento e il perimetro | RS *510.625* art. 24 | swisstopo |  |  | A | X | 181 |
-| Banca dati sul radon | RS *814.501* art. 162[^29] | Cantoni [UFSP] |  |  | B |  | 182 |
+| Banca dati sul radon | RS *814.501* art. 162[^33] | Cantoni [UFSP] |  |  | B |  | 182 |
 | Sicurezza dell’approvvigionamento elettrico: comprensori di rete | RS *734.7* art. 5 cpv. 1 | Cantoni [ElCom] |  |  | A | X | 183 |
 | Itinerari cantonali dei trasporti speciali | RS *741.11* art. 78 segg. | Cantoni [USTRA] |  |  | A | X | 184 |
 | Dissodamenti e rimboschimento compensativo | RS *921.0* art. 5, 7 RS *921.01* art. 7, 8 | Cantoni [UFAM] |  |  | A |  | 185 |
@@ -825,8 +766,8 @@ Allegato 1
 | Spazio riservato alle acque | RS *814.20* art. 36*a* RS *814.201* art. 41*a*, 41*b* | Cantoni [UFAM] |  | X | A | X | 190 |
 | Pianificazione delle rivitalizzazioni delle acque | RS *814.20* art. 38*a* RS *814.201* art. 41*d* | Cantoni [UFAM] |  |  | A | X | 191 |
 | Pianificazione del risanamento nell’ambito della forza idrica e relativi rapporti | RS *814.20* art. 83*b* RS *814.201* art. 41*f*, 42*b* RS *923.01*art. 9*b* | Cantoni [UFAM] |  |  | A |  | 192 |
-| Impianti di accumulazione sottoposti a vigilanza federale | RS *721.101* art. 2, 3 al. 2, 22, 24 RS *721.101.1* art. 29[^30] | UFE |  |  | A | X | 193 |
-| Impianti di accumulazione sottoposti a vigilanza cantonale | RS *721.101*art. 2, 23, 24[^31] | Cantoni [UFE] |  |  | A | X | 194 |
+| Impianti di accumulazione sottoposti a vigilanza federale | RS *721.101* art. 2, 3 al. 2, 22, 24 RS *721.101.1* art. 29[^34] | UFE |  |  | A | X | 193 |
+| Impianti di accumulazione sottoposti a vigilanza cantonale | RS *721.101*art. 2, 23, 24[^35] | Cantoni [UFE] |  |  | A | X | 194 |
 | Zone di tranquillità per la selvaggina (compresa la rete di percorsi) | RS *922.01* art. 4<sup>ter</sup> | Cantoni [UFAM] |  |  | A | X | 195 |
 | Elenco ufficiale delle vie | RS *510.625* art. 26*a* | swisstopo | X |  | A | X | 196 |
 | Elenco ufficiale degli indirizzi degli edifici | RS *510.625* art. 26*c* | swisstopo | X |  | A | X | 197 |
@@ -863,37 +804,41 @@ Allegato 2
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^32]
+...[^36]
 
 [^1]: RS 510.62
 [^2]: Nuovo testo giusta l’all. n. 3 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^3]: RS 152.1
-[^4]: RS 152.1
-[^5]: rs 231.1
-[^6]: Introdotta dall’all. 2 n. II 2 dell’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
-[^7]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^8]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^9]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6653).
+[^3]: Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^4]: Introdotta dal n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^5]: RS 152.1
+[^6]: RS 152.1
+[^7]: rs 231.1
+[^8]: Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^9]: Introdotta dall’all. 2 n. II 2 dell’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
 [^10]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^11]: RS 172.041.1
-[^12]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^13]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^14]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^15]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^16]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^17]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^18]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+[^11]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+[^12]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6653).
+[^13]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+[^14]: RS 172.041.1
+[^15]: Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^16]: Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^17]: Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^18]: Introdotti dal n. I dell’O del 18 nov. 2009 (RU 2009 6189). Abrogati dal n. I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
 [^19]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
 [^20]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^21]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^22]: Introdotto dal n. I dell’O del 28 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1791).
-[^23]: RS 172.010
-[^24]: RS 510.622.4
-[^25]: Introdotto dall’all. n. 2 dell’O del 2 set. 2009 sul Catasto delle restrizioni di diritto pubblico della proprietà, in vigore dal 1° ott. 2009 (RU 2009 4723).
-[^26]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-[^27]: [RU 1999 689, 2009 5981 art. 26 lett. c].
-[^28]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014.
-[^29]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2018.
-[^30]: I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^31]: I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^32]: Le mod. possono essere consultate alla RU 2008 2809.
+[^21]: Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^22]: Abrogate dal n. I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
+[^23]: Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^24]: Abrogato dal n. I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
+[^25]: Introdotto dal n. I dell’O del 18 nov. 2009 (RU 2009 6189). Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° mar. 2021 (RU 2021 37).
+[^26]: Abrogato dal n. I dell’O del 3 apr. 2020, con effetto dal 1° mar. 2021 (RU 2021 37).
+[^27]: RS 172.010
+[^28]: RS 510.622.4
+[^29]: Introdotto dall’all. n. 2 dell’O del 2 set. 2009 sul Catasto delle restrizioni di diritto pubblico della proprietà, in vigore dal 1° ott. 2009 (RU 2009 4723).
+[^30]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+[^31]: [RU 1999 689, 2009 5981 art. 26 lett. c].
+[^32]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014.
+[^33]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2018.
+[^34]: I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^35]: I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^36]: Le mod. possono essere consultate alla RU 2008 2809.
