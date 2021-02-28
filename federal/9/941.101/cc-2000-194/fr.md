@@ -4,8 +4,8 @@ sr: "941.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/194"
 title: "Ordonnance du 12 avril 2000 sur la monnaie (O sur la monnaie)"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-194-20190101-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2000-194-20210301-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance<br>sur la monnaie
 
 (O sur la monnaie)
 
-du 12 avril 2000 (Etat le 1<sup>er</sup> janvier 2019)
+du 12 avril 2000 (État le 1<sup>er</sup> mars 2021)
 
 Le Conseil fédéral suisse,
 
-vu les art. 1, 4, 5 et 6 de la loi fédérale du 22 décembre 1999 sur l’unité monétaire et les moyens de paiement[^1],<br>vu l’art. 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées à améliorer les finances fédérales[^2],
+vu les art. 4, 5 et 6 de la loi fédérale du 22 décembre 1999 sur l’unité monétaire<br>et les moyens de paiement[^1],[^2]
 
 arrête:
 
@@ -37,7 +37,7 @@ Les dénominations officielles de l’unité monétaire suisse et leurs abrévia
 
 <sup>1</sup> Les monnaies courantes ont les valeurs nominales et les caractéristiques suivantes:
 
-| Valeur nominale | Diamètre (millimètres) | Poids<br>(grammes) | Tranche<br>(marque distinctive) | Alliage |
+| Valeur<br>nominale | Diamètre<br>(millimètres) | Poids<br>(grammes) | Tranche<br>(marque distinctive) | Alliage |
 |---|---|---|---|---|
 | 5 fr. | 31 | 13,2 | Inscription en relief | Cupronickel |
 | 2 fr. | 27 | 8,8 | Cannelures | Cupronickel |
@@ -69,11 +69,27 @@ Le DFF établit le programme de frappe des monnaies courantes en accord avec la 
 
 <sup>4</sup> Les gros consommateurs de monnaies et les déposants de grandes quantités de monnaies peuvent être assujettis à des conditions spéciales.
 
-###### Art. 6 Retrait de la circulation
+###### Art. 6[^6] Retrait de la circulation
 
-<sup>1</sup> La Banque nationale suisse retire de la circulation les monnaies usées, détériorées ou qui n’ont plus cours.
+<sup>1</sup> La Banque nationale suisse retire de la circulation les pièces usées, détériorées ou qui n’ont plus cours.
 
-<sup>2</sup> Les monnaies usées sont remboursées à leur valeur nominale; pour les monnaies détériorées, une déduction peut être opérée sur la valeur nominale.
+<sup>2</sup> Les pièces usées et détériorées sont remboursées à leur valeur nominale.
+
+<sup>3</sup>
+
+La Banque nationale suisse n’accepte les pièces détériorées que si les conditions suivantes sont remplies:
+
+- a. le personnel chargé de la réception et du contrôle des pièces ne s’expose à aucun danger lors de l’accomplissement de ces tâches;
+- b. les pièces détériorées sont exemptes de toute substance ou matière étrangère;
+- c. les pièces détériorées sont identifiables en tant qu’unité et peuvent être traitées mécaniquement.
+
+<sup>4</sup> La Banque nationale suisse remet les pièces livrées non conformes aux conditions énoncées à l’al. 3 à la Monnaie fédérale. Cette dernière les élimine de façon appropriée. Le déposant peut demander la restitution, à ses frais, des monnaies livrées.
+
+<sup>5</sup> La Monnaie fédérale vérifie l’authenticité des pièces suspectes qui lui sont livrées.
+
+<sup>6</sup> La Banque nationale suisse peut prélever une indemnité correspondant au temps de travail extraordinaire qu’elle consacre à la réception des pièces détériorées et à la préparation de leur contrôle et déduire le montant de cette indemnité de la valeur nominale devant être remboursée.
+
+<sup>7</sup> Tout litige est réglé par décision de l’Administration fédérale des finances.
 
 ###### Art. 7 Fausse monnaie
 
@@ -85,23 +101,31 @@ Le DFF établit le programme de frappe des monnaies courantes en accord avec la 
 
 <sup>4</sup> La Banque nationale remplace à leur valeur nominale les pièces de monnaie suspectes qui s’avèrent authentiques.
 
+###### Art. 7a[^7] Conventions avec la Banque nationale suisse
+
+<sup>1</sup> Afin de régler la collaboration et la coordination en matière d’émission et de circulation de monnaies, le DFF peut conclure des conventions avec la Banque nationale suisse.
+
+<sup>2</sup> Il peut déléguer à l’Administration fédérale des finances la conclusion de conventions administratives ou techniques n’entraînant pas de dépenses importantes.
+
 ###### Art. 8 Abrogation du droit en vigueur
 
 Sont abrogés:
 
-- a. l’ordonnance du 19 novembre 1997 sur la monnaie[^6];
-- b. l’arrêté du Conseil fédéral du 1<sup>er</sup> avril 1971 mettant hors cours les pièces de monnaie en argent[^7];
-- c. l’ordonnance du 2 juillet 1980 sur le remplacement des pièces de cinq centimes[^8].
+- a. l’ordonnance du 19 novembre 1997 sur la monnaie[^8];
+- b. l’arrêté du Conseil fédéral du 1<sup>er</sup> avril 1971 mettant hors cours les pièces de monnaie en argent[^9];
+- c. l’ordonnance du 2 juillet 1980 sur le remplacement des pièces de cinq centimes[^10].
 
 ###### Art. 9 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2000.
 
 [^1]: RS 941.10
-[^2]: RS 611.010
-[^3]: Nouvelle teneur selon l’art. 2 de l’O du 12 avril 2006 sur la mise hors cours des pièces d’un centime, en vigueur depuis le 1er janv. 2007 (RO 2006 1799).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3149).
-[^5]: Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 24 oct. 2012 relative à la L sur l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
-[^6]: [RO 1997 2757, 1999 704 ch. II 32]
-[^7]: [RO 1971 366 1289]
-[^8]: [RO 1980 895, 1981 498]
+[^2]: Nouvelle teneur selon le ch. I de l’O du 18 décembre 2020, en vigueur depuis le 1er mars 2021 (RO 2021 46).
+[^3]: Nouvelle teneur selon l’art. 2 de l’O du 12 avril 2006 sur la mise hors cours des pièces d’un centime, en vigueur depuis le 1er janvier 2007 (RO 2006 1799).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 1er janvier 2019 (RO 2018 3149).
+[^5]: Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 24 oct. 2012 relative à la L sur l’organisation de la Poste, en vigueur depuis le 1er décembre 2012 (RO 2012 6089).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 46).
+[^7]: Introduit par le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 46).
+[^8]: [RO 1997 2757, 1999 704 ch. II 32]
+[^9]: [RO 1971 366 1289]
+[^10]: [RO 1980 895, 1981 498]
