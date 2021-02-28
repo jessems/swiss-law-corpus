@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.11"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-20"
-source: "https://bl.clex.ch/api/de/texts_of_law/961.11/versions/2884/show_as_json"
+version: "2021-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/961.11/versions/2917/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33009"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (Covid-19 Vo BL)
 
-Vom 10.11.2020 (Stand 20.01.2021)
+Vom 10.11.2020 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -29,17 +29,7 @@ beschliesst:
 
 <sup>2</sup> Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu verhindern und Übertragungsketten zu unterbrechen.
 
-###### § 2 Maskenpflicht in Betrieben
-
-<sup>1</sup> In Innenräumen von Betrieben sind alle Personen verpflichtet, eine Gesichtsmaske zu tragen.
-
-<sup>2</sup> Davon ausgenommen sind:
-
-- a. Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können;
-- b. Personen, die sich alleine in abgetrennten Räumen (Einzelbüros) aufhalten;
-- c. Tätigkeiten, bei denen aus Sicherheitsgründen oder aufgrund der Art der Tätigkeit keine Gesichtsmaske getragen werden kann.
-
-<sup>3</sup> Es gelten zudem die Ausnahmen von der Maskenpflicht gemäss Art. 3b Abs. 2 Covid-19-Verordnung besondere Lage[^4].
+###### § 2 \* …
 
 ###### § 3 Maskenpflicht in Bildungseinrichtungen
 
@@ -80,7 +70,7 @@ beschliesst:
 
 ###### § 7 Strafbestimmung
 
-<sup>1</sup> Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss Art. 83 Abs. 1 Bst. j Epidemiengesetz[^5] mit Busse bestraft
+<sup>1</sup> Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss Art. 83 Abs. 1 Bst. j Epidemiengesetz[^4] mit Busse bestraft
 
 GS 2020.085
 
@@ -96,12 +86,14 @@ GS 2020.085
 | 18.01.2021 | 20.01.2021 | § 3 Abs. 2, Bst. a. | geändert | GS 2021.003 |
 | 18.01.2021 | 20.01.2021 | § 4 Abs. 2, Bst. a. | geändert | GS 2021.003 |
 | 18.01.2021 | 20.01.2021 | § 4 Abs. 2, Bst. e. | geändert | GS 2021.003 |
+| 23.02.2021 | 01.03.2021 | § 2 | aufgehoben | GS 2021.015 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.11.2020 | 11.11.2020 | Erstfassung | GS 2020.085 |
+| § 2 | 23.02.2021 | 01.03.2021 | aufgehoben | GS 2021.015 |
 | § 3 Abs. 2, Bst. a. | 18.01.2021 | 20.01.2021 | geändert | GS 2021.003 |
 | § 4 Abs. 2, Bst. a. | 18.01.2021 | 20.01.2021 | geändert | GS 2021.003 |
 | § 4 Abs. 2, Bst. e. | 18.01.2021 | 20.01.2021 | geändert | GS 2021.003 |
@@ -113,5 +105,4 @@ GS 2020.085
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: SR 818.101.1
-[^4]: SR 818.101.26
-[^5]: SR 818.101
+[^4]: SR 818.101
