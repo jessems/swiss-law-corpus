@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-23"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5187/show_as_json"
+version: "2021-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5194/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 3. November 2020 (Stand 23. Januar 2021)
+Vom 3. November 2020 (Stand 1. März 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -47,22 +47,22 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-###### § 3a \* Schliessung von Einrichtungen im Sportbereich
+###### § 3a Einrichtungen im Sportbereich \*
 
-<sup>1</sup> Turnhallen, Hallenbäder, Tanzstudios, Fitness- und Wellnesszentren, Eissportanlagen und Innenräume von sonstigen Sportanlagen und Sportstadien, jeweils einschliesslich der Garderoben, sind geschlossen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Zulässig ist die Nutzung von Turnhallen und Hallenbädern einschliesslich der Garderoben für Schülerinnen und Schüler der Primarstufe für den obligatorischen und freiwilligen Schulsport sowie die Nutzung von Turnhallen ohne Garderoben für Schülerinnen und Schüler der Sekundarstufe für alternativen Unterricht.
+<sup>2</sup> Die Nutzung von Turnhallen ist für Schülerinnen und Schüler der Sekundarstufe im Rahmen des Schulsports nur für alternativen Unterricht zulässig. \*
 
-<sup>2<sup>bis</sup></sup> Zulässig ist die Nutzung von Turnhallen, Hallenbädern, Tanzstudios, Eissportanlagen und Innenräumen von sonstigen Sportanlagen einschliesslich der Garderoben für ausserschulische Sportaktivitäten von Kindern und Jugendlichen vor ihrem 16. Geburtstag in festen Gruppen bis zu 15 Personen. \*
+<sup>2<sup>bis</sup></sup> … \*
 
-<sup>3</sup> Abs. 1 gilt nicht für Trainingsaktivitäten und Wettkämpfe beziehungsweise Wettkampfspiele gemäss Art. 6e Abs. 1 lit. c und d Covid-19-Verordnung besondere Lage sowie für Prüfungen zur Erlangung eines Studien- oder Lehrabschlusses bei Bildungsgängen im Bereich Sport, Tanz, Bewegung und Gesundheit. \*
+<sup>3</sup> Die Nutzung von Turnhallen und Hallenbädern sowie Innenräumen von sonstigen Sportanlagen und Sportstadien ist für Prüfungen zur Erlangung eines Studien- oder Lehrabschlusses bei Bildungsgängen im Bereich Sport, Tanz, Bewegung und Gesundheit zulässig. \*
 
 ###### § 3b \* Schliessung von weiteren Einrichtungen und Betrieben
 
 <sup>1</sup> Folgende öffentlich zugängliche Einrichtungen und Betriebe sind für das Publikum geschlossen:
 
 - a) Spielsalons und Casinos;
-- b ) Innenräume von Freizeit- und Unterhaltungseinrichtungen (namentlich Jugendtreffpunkte oder Bowling- und Billiardcenter);
+- b ) \* Innenräume von Freizeit- und Unterhaltungseinrichtungen (namentlich Bowling- und Billiardcenter) mit Ausnahme von Jugendtreffpunkten;
 - c) \* Bordell- und Erotikbetriebe, Cabarets und ähnliche Lokale. Prostitution ist verboten.
 
 ###### § 3c \* …
@@ -73,8 +73,10 @@ beschliesst:
 
 <sup>2</sup> Davon ausgenommen sind:
 
-- a) \* Schülerinnen und Schüler der Primarstufe;
-- b) Personen, die aus besonderen Gründen, insbesondere aus medizinischen, keine Gesichtsmaske tragen können.
+- a) \* Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser sie besuchen eine Mehrjahrgangsklasse mit Schülerinnen und Schülern der 5. bzw. 6. Primarschulklasse;
+- b) \* Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere aus medizinischen, keine Gesichtsmaske tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind.
+
+<sup>3</sup> Weitere Ausnahmen können im kantonalen Schutzkonzept für die Volksschulen geregelt werden. \*
 
 ###### § 5 Strafbestimmung
 
@@ -99,15 +101,20 @@ KB 04.11.2020
 | 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. c) | eingefügt | KB 21.11.2020 |
 | 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. d) | eingefügt | KB 21.11.2020 |
 | 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. e) | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3a | eingefügt | KB 21.11.2020 |
 | 19.11.2020 | 23.11.2020 | § 3b | eingefügt | KB 21.11.2020 |
-| 08.12.2020 | 14.12.2020 | § 3a Abs. 3 | geändert | KB 12.12.2020 |
 | 15.12.2020 | 21.12.2020 | § 3 Abs. 3 | aufgehoben | KB 19.12.2020 |
 | 15.12.2020 | 21.12.2020 | § 3b Abs. 1, lit. c) | geändert | KB 19.12.2020 |
 | 15.12.2020 | 21.12.2020 | § 3c | aufgehoben | KB 19.12.2020 |
-| 30.12.2020 | 04.01.2021 | § 4 Abs. 2, lit. a) | geändert | KB 02.01.2021 |
-| 19.01.2021 | 23.01.2021 | § 3a Abs. 2<sup>bis</sup> | eingefügt | KB 20.01.2021 |
 | 19.01.2021 | 23.01.2021 | § 5 Abs. 1 | geändert | KB 20.01.2021 |
+| 24.02.2021 | 01.03.2021 | § 3a | Titel geändert | KB 27.02.2021 |
+| 24.02.2021 | 01.03.2021 | § 3a Abs. 1 | aufgehoben | KB 27.02.2021 |
+| 24.02.2021 | 01.03.2021 | § 3a Abs. 2 | geändert | KB 27.02.2021 |
+| 24.02.2021 | 01.03.2021 | § 3a Abs. 2<sup>bis</sup> | aufgehoben | KB 27.02.2021 |
+| 24.02.2021 | 01.03.2021 | § 3a Abs. 3 | geändert | KB 27.02.2021 |
+| 24.02.2021 | 01.03.2021 | § 3b Abs. 1, lit. b ) | geändert | KB 27.02.2021 |
+| 24.02.2021 | 01.03.2021 | § 4 Abs. 2, lit. a) | geändert | KB 27.02.2021 |
+| 24.02.2021 | 01.03.2021 | § 4 Abs. 2, lit. b) | geändert | KB 27.02.2021 |
+| 24.02.2021 | 01.03.2021 | § 4 Abs. 3 | eingefügt | KB 27.02.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -123,17 +130,22 @@ KB 04.11.2020
 | § 3 Abs. 2, lit. d) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
 | § 3 Abs. 2, lit. e) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
 | § 3 Abs. 3 | 15.12.2020 | 21.12.2020 | aufgehoben | KB 19.12.2020 |
-| § 3a | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3a Abs. 2<sup>bis</sup> | 19.01.2021 | 23.01.2021 | eingefügt | KB 20.01.2021 |
-| § 3a Abs. 3 | 08.12.2020 | 14.12.2020 | geändert | KB 12.12.2020 |
+| § 3a | 24.02.2021 | 01.03.2021 | Titel geändert | KB 27.02.2021 |
+| § 3a Abs. 1 | 24.02.2021 | 01.03.2021 | aufgehoben | KB 27.02.2021 |
+| § 3a Abs. 2 | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
+| § 3a Abs. 2<sup>bis</sup> | 24.02.2021 | 01.03.2021 | aufgehoben | KB 27.02.2021 |
+| § 3a Abs. 3 | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
 | § 3b | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
+| § 3b Abs. 1, lit. b ) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
 | § 3b Abs. 1, lit. c) | 15.12.2020 | 21.12.2020 | geändert | KB 19.12.2020 |
 | § 3c | 15.12.2020 | 21.12.2020 | aufgehoben | KB 19.12.2020 |
-| § 4 Abs. 2, lit. a) | 30.12.2020 | 04.01.2021 | geändert | KB 02.01.2021 |
+| § 4 Abs. 2, lit. a) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
+| § 4 Abs. 2, lit. b) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
+| § 4 Abs. 3 | 24.02.2021 | 01.03.2021 | eingefügt | KB 27.02.2021 |
 | § 5 Abs. 1 | 19.01.2021 | 23.01.2021 | geändert | KB 20.01.2021 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: SR 818.101.1
 [^4]: SG 300.100
-[^5]: Die Befristung für die §§ 3 - 4 wird neu bis 28. Februar 2021 festgelegt (RRB vom 19.01.2021, KB 20.01.2021)
+[^5]: Die Befristung für die §§ 3 - 4 wird neu bis 31. März 2021 festgelegt (RRB vom 24.02.2021, KB 27.02.2021)
