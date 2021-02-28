@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20210101-de-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20210301-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Geoinformation
 
 (Geoinformationsverordnung, GeoIV)
 
-vom 21. Mai 2008 (Stand am 1. Januar 2021)
+vom 21. Mai 2008 (Stand am 1. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -52,7 +52,8 @@ In dieser Verordnung bedeuten:
 - h. *Suchdienst:* Internetdienst, mit dem nach Geodiensten und, auf der Grundlage entsprechender Geometadaten, nach Geodatensätzen gesucht werden kann;
 - i. *Darstellungsdienst:* Internetdienst, mit dem darstellbare Geodatensätze angezeigt, vergrössert, verkleinert und verschoben, Daten überlagert und die für die Daten relevanten Inhalte von Geometadaten angezeigt werden können und der ein Navigieren in den Geodaten ermöglicht;
 - j. *Download-Dienst:* Internetdienst, der das Herunterladen von Kopien vollständiger Geodatensätze oder von Teilen davon und, wenn durchführbar, den direkten Zugriff darauf ermöglicht;
-- k. *Transformationsdienst:* Internetdienst zur Umwandlung von Geodatensätzen.
+- k. *Transformationsdienst:* Internetdienst zur Umwandlung von Geodatensätzen;
+- l.[^3] *offene Verwaltungsdaten:* Geobasisdaten, die frei zugänglich sind und bei denen für Zugang und Nutzung keine Gebühren erhoben werden.
 
 ###### Art. 3 Datenqualität
 
@@ -159,7 +160,7 @@ Enthalten die fachgesetzlichen Vorschriften keine Bestimmungen über Zeitpunkt u
 
 ###### Art. 15 Archivierung
 
-<sup>1</sup> Liegt die Zuständigkeit nach Artikel 8 Absatz 1 GeoIG bei einer Stelle des Bundes, richtet sich die Archivierung nach dem Archivierungsgesetz vom 26. Juni 1998[^3] und den zugehörigen Ausführungsvorschriften.
+<sup>1</sup> Liegt die Zuständigkeit nach Artikel 8 Absatz 1 GeoIG bei einer Stelle des Bundes, richtet sich die Archivierung nach dem Archivierungsgesetz vom 26. Juni 1998[^4] und den zugehörigen Ausführungsvorschriften.
 
 <sup>2</sup> Liegt die Zuständigkeit beim Kanton, bezeichnet dieser durch Rechtssatz die für die Archivierung zuständige Stelle.
 
@@ -167,7 +168,7 @@ Enthalten die fachgesetzlichen Vorschriften keine Bestimmungen über Zeitpunkt u
 
 ###### Art. 16 Archivierungskonzept
 
-<sup>1</sup> Liegt die Zuständigkeit nach Artikel 8 Absatz 1 GeoIG bei einer Stelle des Bundes, richtet sich die Archivierung nach dem Archivierungsgesetz vom 26. Juni 1998[^4] und den zugehörigen Ausführungsvorschriften.
+<sup>1</sup> Liegt die Zuständigkeit nach Artikel 8 Absatz 1 GeoIG bei einer Stelle des Bundes, richtet sich die Archivierung nach dem Archivierungsgesetz vom 26. Juni 1998[^5] und den zugehörigen Ausführungsvorschriften.
 
 <sup>2</sup>
 
@@ -293,7 +294,17 @@ Werden Geobasisdaten widerrechtlich genutzt, so wird das Verfahren zur Erteilung
 
 ###### Art. 28 Nutzung zum Eigengebrauch
 
-Für die Nutzung zum Eigengebrauch gelten die entsprechenden Bestimmungen des Urheberrechtsgesetzes vom 9. Oktober 1992[^5] sinngemäss.
+Für die Nutzung zum Eigengebrauch gelten die entsprechenden Bestimmungen des Urheberrechtsgesetzes vom 9. Oktober 1992[^6] sinngemäss.
+
+###### Art. 28a[^7] Offene Verwaltungsdaten
+
+<sup>1</sup> Die nach Artikel 8 Absatz 1 GeoIG zuständige Stelle kann Geobasisdaten der Zugangsberechtigungsstufe A durch Geodienste als offene Verwaltungsdaten zugänglich machen.
+
+<sup>2</sup> Bei offenen Verwaltungsdaten gilt die Einwilligung zur Nutzung als erteilt.
+
+<sup>3</sup> Bei übermässiger, unangemessener oder missbräuchlicher Nutzung kann der Zugang eingeschränkt oder verweigert werden.
+
+<sup>4</sup> Zur Verhinderung von übermässiger, unangemessener und missbräuchlicher Nutzung kann die zuständige Stelle den freien Zugang durch geeignete Instrumente, einschliesslich der Erfassung von IP-Adressen, überwachen.
 
 ###### Art. 29 Datenschutz
 
@@ -352,7 +363,7 @@ Das Bundesamt für Landestopografie betreibt folgende sachbereichsübergreifende
 - c. Dienst für die Transformation zwischen den amtlichen Bezugsrahmen (Art. 4);
 - d. Dienst für die Transformation zwischen den amtlichen Bezugssystemen und ‑rahmen (Art. 4 und 5) und anderen geodätischen Bezugssystemen und ‑rahmen (Art. 6);
 - e. vernetzter Zugang zu den Geobasisdaten;
-- f.[^6] Adressdienste.
+- f.[^8] Adressdienste.
 
 # 10. Abschnitt: Datenaustausch unter Behörden
 
@@ -399,7 +410,7 @@ Die pauschale Abgeltung wird unter Berücksichtigung folgender Elemente festgele
 - b. gewährte Abgeltungen und Finanzhilfen des Bundes;
 - c. geschätzte Gebühreneinnahmen.
 
-###### Art. 42a[^7] Internationale Organisationen
+###### Art. 42a[^9] Internationale Organisationen
 
 <sup>1</sup> Der Datenaustausch mit internationalen Organisationen auf der Grundlage völkerrechtlicher Verpflichtungen gilt als Datenaustausch unter Behörden.
 
@@ -407,172 +418,102 @@ Die pauschale Abgeltung wird unter Berücksichtigung folgender Elemente festgele
 
 # 11. Abschnitt: Grundsätze für die Gebührenregelungen des Bundes
 
-###### Art. 43[^8] Geltungsbereich des Abschnitts
+###### Art. 43[^10] Geltungsbereich des Abschnitts
 
 <sup>1</sup> Dieser Abschnitt findet auf alle Verfügungen und Dienstleistungen Anwendung, für die nach dieser Verordnung Gebühren erhoben werden.
 
-<sup>2</sup> Er gilt nicht für den Austausch unter Behörden und die Nutzung durch Behörden im Rahmen ihres gesetzlichen Auftrags, wenn eine vertragliche Regelung nach Artikel 14 Absatz 3 GeoIG besteht. Vorbehalten bleibt Artikel 41.[^9]
+<sup>2</sup> Er gilt nicht für den Austausch unter Behörden und die Nutzung durch Behörden im Rahmen ihres gesetzlichen Auftrags, wenn eine vertragliche Regelung nach Artikel 14 Absatz 3 GeoIG besteht. Vorbehalten bleibt Artikel 41.[^11]
 
-###### Art. 43a[^10] Anwendbarkeit der Allgemeinen Gebührenverordnung
+###### Art. 43a[^12] Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^11].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^13].
 
-###### Art. 44[^12] Gebührenbemessung
+###### Art. 44[^14] Gebühren
 
 <sup>1</sup>
 
-Die Gebühr für die Nutzung von Geobasisdaten setzt sich zusammen aus:
+Keine Gebühren werden erhoben für:
 
-- a. der Grundgebühr, vermindert durch allfällige Rabatte (Art. 45–45*c*);
-- b. den festen Bereitstellungskosten;
-- c. den variablen Bereitstellungskosten;
-- d. den Transportkosten.
+- a. den Zugang zu den offenen Verwaltungsdaten nach Artikel 28*a*;
+- b. den Zugang zu den Geodiensten nach den Artikeln 35 und 36 und deren Nutzung;
+- c. die Nutzung von Geobasisdaten, unabhängig von der Art des Zugangs und der Art der Nutzung;
+- d. die Nutzung von digitalen amtlichen Produkten, zu denen freier Zugang im Sinne von Artikel 28*a* gewährt wird.
+
+<sup>2</sup> Gebühren können erhoben werden bei übermässiger Nutzung dieser Daten, Dienste und Produkte. Sie entsprechen einem angemessenen Beitrag an die Infrastrukturkosten für die übermässige Anzahl Abfragen oder das übermässige Datenvolumen.
+
+<sup>3</sup>
+
+Gebühren werden erhoben für:
+
+- a. den Zugang zu Geobasisdaten, die nicht als offene Verwaltungsdaten nach Artikel 28*a* gelten;
+- b. den Zugang zu Geobasisdaten, der nicht über Geodienste möglich ist;
+- c. besondere Dienstleistungen;
+- d. die Produkte, Dienste und Leistungen nach Artikel 46 Absatz 1.
+
+<sup>4</sup> Soweit diese Verordnung und der Gebührentarif des zuständigen Departements keine anderen Regelungen enthalten und keine vertraglichen Regelungen bestehen, wird eine Gebühr nach Zeitaufwand erhoben.
+
+<sup>5</sup> Bereitstellungs- und Transportkosten können zusätzlich zu den Gebühren nach den Absätzen 3 und 4 in Rechnung gestellt werden.
+
+###### Art. 44a[^15] Bereitstellungskosten
+
+<sup>1</sup> Zur Abgeltung des Aufwands für die Bereitstellung ausserhalb des Zugangs nach Artikel 28*a* wird eine Gebühr nach dem Gebührentarif des Departements erhoben.
 
 <sup>2</sup>
 
-Die Grundgebühr wird berechnet:
+Für die Bereitstellung werden zusätzlich die folgenden Kosten in Rechnung gestellt:
 
-- a. für die Nutzung zum Eigengebrauch: durch Multiplikation der abgegebenen Anzahl Informationseinheiten mit dem Ansatz nach dem Gebührentarif des Departements;
-- b. für die gewerbliche Nutzung: durch Multiplikation der im Endprodukt verwendeten Anzahl Informationseinheiten mit dem Ansatz nach dem Gebührentarif des Departements und mit der Anzahl der bei der gewerblichen Nutzung weitergegebenen Produkte.
+- a. Datenträger: Einstandspreis pro Einheit;
+- b. Verpackung und Versand: 0–25 Franken pro Versandeinheit.
 
-<sup>3</sup> Wer Geobasisdaten gewerblich nutzt, schuldet die Grundgebühr für die gewerbliche Nutzung unabhängig davon, ob die genutzten Geobasisdaten beim zuständigen Bundesamt oder bei Dritten bezogen werden.
+###### Art. 45[^16] Mehrwertsteuer
 
-<sup>4</sup> Wer eine Einwilligung zur gewerblichen Nutzung besitzt und innerhalb von 12 Monaten oder einer längeren, vertraglich festgelegten Frist kein Endprodukt vorlegt, schuldet die Grundgebühr nach Absatz 2 Buchstabe a.
+Für die amtlichen Leistungen, die der Mehrwertsteuer unterliegen, wird die Steuer zusätzlich zu den Gebühren erhoben.
 
-###### Art. 45[^13] Rabatte
+###### Art. 45a–45e[^17]
 
-<sup>1</sup>
-
-Der Gebührentarif des Departements kann Rabatte vorsehen aufgrund:
-
-- a. der Intensität der Nutzung;
-- b. der Dauer der Nutzung;
-- c. einer besonderen Art der Nutzung;
-- d. der Menge der Informationseinheiten;
-- e. der Umsätze.
-
-<sup>2</sup> Die Rabatte werden durch Multiplikation der Grundgebühr mit einem Rabattfaktor berechnet. Sie können kumuliert werden, ausser es handle sich um mehrere Rabatte aufgrund verschiedener besonderer Arten der Nutzung.
-
-###### Art. 45a[^14] Rabatte für die Nutzung zum Eigengebrauch
-
-<sup>1</sup> Wird die Funktionalität oder Nutzbarkeit der Geobasisdaten durch die Intensität ihrer Nutzung zum Eigengebrauch oder durch ihre Umarbeitung vermindert, so wird ein Rabatt gewährt.
-
-<sup>2</sup> Für Abonnentinnen und Abonnenten wird ein besonderer Rabattfaktor angewendet.
-
-###### Art. 45b[^15] Rabatte für die gewerbliche Nutzung
-
-<sup>1</sup> Wird die Bedeutung, Funktionalität oder Nutzbarkeit der Geobasisdaten im Endprodukt durch die Intensität ihrer gewerblichen Nutzung oder durch ihre Umarbeitung vermindert, so wird ein Rabatt gewährt.
-
-<sup>2</sup>
-
-Für folgende besondere Arten der gewerblichen Nutzung gelten die nachfolgenden Rabattfaktoren. Die Nutzerin oder der Nutzer:
-
-- a. ist eine steuerbefreite gemeinnützige Institution oder Organisation und nutzt die Daten im Rahmen ihrer statutarischen Tätigkeiten: 0,5;
-- b. ist eine staatliche oder staatlich anerkannte Bildungseinrichtung und nutzt die Daten im Rahmen ihres Bildungsauftrags: 0,5;
-- c. nutzt die Daten ausschliesslich zum Wiederverkauf: 0,5 bis 0,7;
-- d. nutzt die Daten in Lehrmitteln: 0,5;
-- e. nutzt die Daten zur Weitergabe an Abonnentinnen und Abonnenten: 0,3.
-
-###### Art. 45c[^16] Rabatte nach Mengen und Umsätzen
-
-<sup>1</sup>
-
-Mengenrabatte werden gewährt aufgrund:
-
-- a. der Anzahl Informationseinheiten;
-- b. der Höhe der Auflage;
-- c. der Anzahl Transaktionen.
-
-<sup>2</sup> Für den Wiederverkauf von Verlagsprodukten wird ein Umsatzrabatt aufgrund des Umsatzes pro Kalenderjahr gewährt.
-
-<sup>3</sup> Rabatte nach Absatz 1 Buchstaben a und c dürfen nicht kumuliert werden.
-
-###### Art. 45d[^17] Feste Bereitstellungskosten
-
-Zur Abgeltung der festen Bereitstellungskosten werden folgende Gebühren erhoben:
-
-- a. nicht netzgebundene Bereitstellung (offline) in analoger oder digitaler Form: höchstens 50 Franken für jede eingegangene Bestellung;
-- b. netzgebundene Bereitstellung (online) in digitaler Form: entweder höchstens 30 Franken für jede eingegangene Bestellung oder höchstens 3000 Franken pro Jahr für jeden Anschluss.
-
-###### Art. 45e[^18] Variable Bereitstellungskosten
-
-<sup>1</sup>
-
-Zur Abgeltung der variablen Bereitstellungskosten bei nicht netzgebundener Bereitstellung (offline) werden die folgenden Gebühren erhoben:
-
-- a. analoger oder digitaler Datenträger: Einstandspreis pro Einheit;
-- b. Beschreiben des Datenträgers: 20–500 Franken pro Einheit;
-- c. Verpackung und Versand: 5–25 Franken pro Versandeinheit.
-
-<sup>2</sup> Zur Abgeltung der variablen Bereitstellungskosten bei netzgebundener Bereitstellung (online) wird eine Gebühr nach dem Gebührentarif des Departements erhoben.
-
-<sup>3</sup> Mit Abonnentinnen und Abonnenten sowie gewerblichen Nutzerinnen und Nutzern kann vertraglich eine Pauschale für eine bestimmte oder unbeschränkte Anzahl Informationseinheiten oder Anzahl Benutzungen eines Geodienstes vereinbart werden.
-
-###### Art. 45f[^19] Transportkosten
+###### Art. 45f[^18] Transportkosten
 
 <sup>1</sup> Das Porto wird entsprechend den Tarifen der Schweizerischen Post in Rechnung gestellt.
 
 <sup>2</sup> Erfolgt der Transport aus technischen Gründen oder auf Wunsch der Bestellerin oder des Bestellers mit anderen Anbieterinnen und Anbietern von Transportdiensten, so werden die effektiven Transportkosten in Rechnung gestellt.
 
-###### Art. 46[^20] Pauschalgebühren
+###### Art. 46[^19] Pauschalgebühren
 
 <sup>1</sup>
 
 Pauschalgebühren werden erhoben für:
 
 - a. analoge Karten und Atlanten;
-- b. besondere Fälle der Veröffentlichung von Geobasisdaten;
+- b.[^20] die Nutzung besonderer Dienste und Leistungen;
 - c. Software;
 - d. Berichte und Studien;
-- e. das amtliche Ortschaftenverzeichnis;
-- f. amtliche Leistungen von Sammlungen und geologischen Informationsstellen;
+- e. und f.[^21] ...
 - g. Änderungen von Einwilligungen und Lizenzen;
 - h. das Verfahren der nachträglichen Einwilligung (Art. 27);
 - i. die Verfügung der Vernichtung oder Einziehung (Art. 33).
 
-<sup>2</sup>
+<sup>2</sup> Zusätzlich zur Pauschalgebühr können die Bereitstellungskosten und die Transportkosten erhoben werden.[^22]
 
-Zusätzlich zur Pauschalgebühr erhoben werden:
+<sup>3</sup> ...[^23]
 
-- a. die festen Bereitstellungskosten nach Artikel 45*d*;
-- b. die Verpackungs- und Versandkosten nach Artikel 45*e* Absatz 1 Buchstabe c;
-- c. die Transportkosten nach Artikel 45*f*.
+###### Art. 46a[^24] Gebührentarif
 
-<sup>3</sup> Die übrigen Bestimmungen der Artikel 44–45*f* sind nicht anwendbar.
-
-###### Art. 46a[^21] Gebührentarife
-
-Das zuständige Departement erlässt einen Gebührentarif. Darin legt es die Ansätze für die Grundgebühr, die Rabattfaktoren, die Bereitstellungskosten und die Pauschalgebühren fest.
-
-###### Art. 47 Gebührenfreiheit
-
-<sup>1</sup>
-
-Von einer Gebühr für die Nutzung der Geobasisdaten des Bundes mit Ausnahme des Bereitstellungs- und Vertriebsaufwands befreit sind:
-
-- a. öffentliche Bildungsinstitutionen des Bundes, der Kantone und der Gemeinden: für den Eigengebrauch;
-- b. Forschungsinstitutionen des Bundes und der Kantone: für den Eigengebrauch;
-- c. steuerbefreite gemeinnützige Organisationen: für alle Nutzungen, ausser für die Weitergabe an Dritte.
-
-<sup>1bis</sup>
-
-Von einer Gebühr befreit ist die Nutzung von Daten der kartografischen Landesvermessung, die:
-
-- a. tiefgreifend umgearbeitet und nachweislich ins Ausland ausgeführt werden; oder
-- b. im Ausland tiefgreifend umgearbeitet und vertrieben werden.[^22]
+<sup>1</sup> Das zuständige Departement erlässt einen Gebührentarif. Darin legt es die Ansätze für die Gebühren nach Artikel 44 Absätze 2–4, die Bereitstellungskosten und die Pauschalgebühren fest.
 
 <sup>2</sup>
 
-In den Fällen nach Absatz 1 kann eine Gebühr erhoben werden, wenn die Gesuche um Zugang und Nutzung:
+Es kann im Gebührentarif Ausnahmen von der Gebührenerhebung oder Gebührenreduktionen vorsehen, wenn:
 
-- a. offensichtlich unsinnig, missbräuchlich oder querulatorisch sind;
-- b. einen ausserordentlichen Bearbeitungsaufwand erfordern, beispielsweise durch umfangreiche Recherchen, besondere Arten der Reproduktion oder eine besondere elektronische Verarbeitung.
+- a. dies im Interesse des Bundes liegt;
+- b. die Nutzung für Bildungs- und Forschungszwecke erfolgt.
+
+###### Art. 47[^25]
 
 # 12. Abschnitt: Koordination, Mitwirkung
 
 ###### Art. 48 Koordinationsorgan
 
-<sup>1</sup> Für die Koordination im Bereich der Geoinformation des Bundes wird ein Koordinationsorgan nach Artikel 55 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^23] eingesetzt.
+<sup>1</sup> Für die Koordination im Bereich der Geoinformation des Bundes wird ein Koordinationsorgan nach Artikel 55 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^26] eingesetzt.
 
 <sup>2</sup>
 
@@ -623,7 +564,7 @@ Die Änderung bisherigen Rechts wird im Anhang 2 geregelt.
 
 <sup>1</sup> Für die Umsetzung der Artikel 3, 8–19 und 34–36 wird den Kantonen eine Frist von fünf Jahren ab dem Inkrafttreten dieser Verordnung gewährt. Verweist die Verordnung auf technische Normen und Vorgaben, die beim Inkrafttreten noch nicht bestehen, so gilt die Übergangsfrist ab dem Zeitpunkt, in dem diese den Kantonen mitgeteilt werden.
 
-<sup>1bis</sup> Für die Geobasisdaten, die öffentlich-rechtliche Eigentumsbeschränkungen abbilden, gelten die Artikel 25–30 der Verordnung vom 2. September 2009[^24] über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen.[^25]
+<sup>1bis</sup> Für die Geobasisdaten, die öffentlich-rechtliche Eigentumsbeschränkungen abbilden, gelten die Artikel 25–30 der Verordnung vom 2. September 2009[^27] über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen.[^28]
 
 <sup>2</sup>
 
@@ -634,7 +575,7 @@ Für den Wechsel des Lagebezugssystems und -rahmens von CH1903/LV03 zu CH1903+/L
 
 <sup>3</sup> Artikel 4 Absatz 1 Buchstabe a tritt am 1. Januar 2021 ausser Kraft.
 
-###### Art. 53a[^26] Übergangsbestimmungen zur Änderung vom 18. November 2009
+###### Art. 53a[^29] Übergangsbestimmungen zur Änderung vom 18. November 2009
 
 <sup>1</sup> Für hängige Einwilligungsverfahren gelten die vor dem Inkrafttreten der Änderung geltenden Gebührenregelungen.
 
@@ -740,7 +681,7 @@ Anhang 1
 | Strassenverkehrsunfallorte | SR *741.57* | ASTRA |  |  | B |  | 95 |
 | Projektierungszonen Eisenbahnanlagen | SR *742.101* Art. 18*n* | BAV |  | X | A | X | 96 |
 | Baulinien Eisenbahnanlagen | SR *742.101*Art. 18*q* | BAV |  | X | A | X | 97 |
-| Schienennetz und Haltestellen des öffentlichen Verkehrs | SR *510.625* <br>Art. 28 SR *742.120*[^27]<br>Art. 4 SR *745.1* Art. 13 Abs. 2 | BAV |  |  | A | X | 98 |
+| Schienennetz und Haltestellen des öffentlichen Verkehrs | SR *510.625* <br>Art. 28 SR *742.120*[^30]<br>Art. 4 SR *745.1* Art. 13 Abs. 2 | BAV |  |  | A | X | 98 |
 | Seilbahnen mit Bundeskonzession | SR *743.011*, <br>Art. 10 | BAV |  |  | A | X | 99 |
 | Einschränkungen für die Binnenschifffahrt | SR *747.201* Art. 3 | Kantone <br>[BAV] |  |  | A | X | 100 |
 | Sachplan Verkehr, Teil Infrastruktur Schifffahrt | SR *747.219.1* Art. 5 SR *700.1* Art. 14 ff. | BAV [ARE] |  |  | A | X | 101 |
@@ -792,7 +733,7 @@ Anhang 1
 | Hanglagen | SR *910.1* Art. 178 Abs. 5 SR *910.13* Art. 43 und 45 | BLW |  |  | A | X | 152 |
 | Landwirtschaftliche Kulturflächen | SR *910.1* <br>Art. 178 Abs. 5 SR *910.13* <br>Art. 38, 45, 55, 56, 58–60, 63, 64, 113, Anhang 1–4 SR *910.91* Art. 6, 9, 13, 14, 16, 24 | Kantone <br>[BLW] |  |  | A | X | 153 |
 | Gebietsüberwachung besonders gefährlicher Schadorganismen | SR *916.20* Art. 18 | Kantone <br>[BLW, BAFU] |  |  | A | X | 154 |
-| Meldepflichtige <br>Tierseuchen | SR *916.401* <br>Art. 65 | BLV[^28] |  |  | A |  | 155 |
+| Meldepflichtige <br>Tierseuchen | SR *916.401* <br>Art. 65 | BLV[^31] |  |  | A |  | 155 |
 | Statische Waldgrenzen | SR *921.0*Art. 10 Abs. 2, 13 SR *921.01* Art. 12*a* | Kantone [BAFU] |  | X | A | X | 157 |
 | Waldabstandslinien | SR *921.0* Art. 17 | Kantone [BAFU] |  | X | A | X | 159 |
 | Waldreservate | SR *921.0* Art. 20 Abs. 4 SR *921.01* Art. 41 | Kantone [BAFU] |  | X | A | X | 160 |
@@ -814,7 +755,7 @@ Anhang 1
 | Übereinkommen zum Schutz des Kultur- und Naturgutes der Welt (UNESCO-Welterbe Kulturstätten) | SR *0.451.41* | BAK |  |  | A | X | 179 |
 | Statistischer Atlas der Schweiz | SR *510.62* <br>Art. 22 ff. SR *510.626* <br>Art. 23 | BFS |  |  | A |  | 180 |
 | Amtliches Ortschaftenverzeichnis mit Postleitzahl und Perimeter | SR *510.625* <br>Art. 24 | swisstopo |  |  | A | X | 181 |
-| Radondatenbank | SR *814.501* <br>Art. 162[^29] | Kantone<br>[BAG] |  |  | B |  | 182 |
+| Radondatenbank | SR *814.501* <br>Art. 162[^32] | Kantone<br>[BAG] |  |  | B |  | 182 |
 | Stromversorgungssicherheit: Netzgebiete | SR *734.7* <br>Art. 5 Abs. 1 | Kantone <br>[ElCom] |  |  | A | X | 183 |
 | Kantonale Ausnahmetransportrouten | SR *741.11* Art. 78 ff. | Kantone [ASTRA] |  |  | A | X | 184 |
 | Rodungen und Rodungsersatz | SR *921.0* <br>Art. 5, 7 SR *921.01* <br>Art. 7, 8 | Kantone <br>[BAFU] |  |  | A |  | 185 |
@@ -825,8 +766,8 @@ Anhang 1
 | Gewässerraum | SR *814.20* Art. 36*a* SR *814.201* Art. 41*a*, 41*b* | Kantone [BAFU] |  | X | A | X | 190 |
 | Planung der Revitalisierungen von Gewässern | SR *814.20* <br>Art. 38*a* SR *814.201* <br>Art. 41*d* | Kantone <br>[BAFU] |  |  | A | X | 191 |
 | Planung und Berichterstattung der Sanierung Wasserkraft | SR *814.20* <br>Art. 83*b* SR *814.201* <br>Art. 41*f*, 42*b* SR *923.01* Art. 9*b* | Kantone <br>[BAFU] |  |  | A |  | 192 |
-| Stauanlagen unter Bundesaufsicht | SR *721.101*<br>Art. 2, 3 Abs. 2, 22, 24 SR *721.101.1*<br>Art. 29[^30] | BFE |  |  | A | X | 193 |
-| Stauanlagen unter <br>kantonaler Aufsicht | SR *721.101*<br>Art. 2, 23, 24[^31] | Kantone <br>[BFE] |  |  | A | X | 194 |
+| Stauanlagen unter Bundesaufsicht | SR *721.101*<br>Art. 2, 3 Abs. 2, 22, 24 SR *721.101.1*<br>Art. 29[^33] | BFE |  |  | A | X | 193 |
+| Stauanlagen unter <br>kantonaler Aufsicht | SR *721.101*<br>Art. 2, 23, 24[^34] | Kantone <br>[BFE] |  |  | A | X | 194 |
 | Ruhezonen für Wildtiere (inkl. Routennetz) | SR *922.01* Art. 4<sup>ter</sup> | Kantone [BAFU] |  |  | A | X | 195 |
 | Amtliches Verzeichnis der Strassen | SR *510.625* Art. 26*a* | swisstopo | X |  | A | X | 196 |
 | Amtliches Verzeichnis der Gebäudeadressen | SR *510.625* Art. 26*c* | swisstopo | X |  | A | X | 197 |
@@ -863,37 +804,40 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^32]
+...[^35]
 
 [^1]: SR 510.62
 [^2]: Fassung gemäss Anhang Ziff. 3 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
-[^3]: SR 152.1
+[^3]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
 [^4]: SR 152.1
-[^5]: SR 231.1
-[^6]: Eingefügt durch Anhang 2 Ziff. II 2 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
-[^7]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^8]: Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^9]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6653).
-[^10]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^11]: SR 172.041.1
-[^12]: Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^13]: Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^14]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^15]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^16]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^17]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
+[^5]: SR 152.1
+[^6]: SR 231.1
+[^7]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^8]: Eingefügt durch Anhang 2 Ziff. II 2 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+[^9]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
+[^10]: Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
+[^11]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6653).
+[^12]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
+[^13]: SR 172.041.1
+[^14]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^15]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^16]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^17]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009 (AS 2009 6189). Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
 [^18]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^19]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^20]: Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^21]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^22]: Eingefügt durch Ziff. I der V vom 28. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1791).
-[^23]: SR 172.010
-[^24]: SR 510.622.4
-[^25]: Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (AS 2009 4723).
-[^26]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^27]: [AS 1999 689, 2009 5981 Art. 26 Bst. c].
-[^28]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst.
-[^29]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2018 angepasst.
-[^30]: Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^31]: Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^32]: Die Änderungen können unter AS 2008 2809 konsultiert werden.
+[^19]: Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
+[^20]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^21]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
+[^22]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^23]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
+[^24]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009 (AS 2009 6189). Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^25]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
+[^26]: SR 172.010
+[^27]: SR 510.622.4
+[^28]: Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (AS 2009 4723).
+[^29]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
+[^30]: [AS 1999 689, 2009 5981 Art. 26 Bst. c].
+[^31]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst.
+[^32]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2018 angepasst.
+[^33]: Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^34]: Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^35]: Die Änderungen können unter AS 2008 2809 konsultiert werden.
