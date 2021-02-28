@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.042"
 title: "Verordnung über die Informations- und Telekommunikationstechnik der Kantonsverwaltung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/134504/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24115"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les technologies de l’information et de la communication de
 l’administration cantonale (OTIC)
-du 24.01.2018 (état au 01.01.2020)
+du 24.01.2018 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 21, alinéa 1 de la loi du 20 juin 1995 sur l'organisation du Conseilexécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -95,8 +95,8 @@ Logiciel libre: logiciel distribué par le détenteur ou la détentrice du droit
 d'auteur avec le code source ouvert et dont la licence autorise toutes les
 personnes, sans distinction, gratuitement et à quelque fin que ce soit, à
 l'utiliser, le modifier et le redistribuer (y compris les œuvres dérivées).
-g
-CST: comité stratégique TIC.
+g * CST: comité stratégique TIC,
+h * WAN: réseau étendu de l'administration cantonale (wide area network).
 2
 Les TIC sont divisés en trois couches:
 a
@@ -359,6 +359,51 @@ autorités puissent accomplir leurs tâches, pour autant que la législation sp�
 Il fournit, à des unités administratives et à d'autres organisations cantonales
 ou communales chargées de tâches publiques, d'autres prestations TIC sur la
 base de contrats de prestations.
+Art. 15a * Utilisation du WAN
+1
+Les autorités au sens de l'article 2, alinéa 6 et leurs mandataires au sens de
+l'article 16 LCPD reçoivent l'accès au WAN du canton si cela est nécessaire à
+l'accomplissement de leurs tâches légales ou contractuelles.
+2
+
+L'accès au WAN se fait au moyen d'un routeur fourni par l'OIO ou d'un dispositif d'authentification VPN ou via VDI.
+3
+
+L'OIO arrête, par voie de décision, les conditions et charges auxquelles
+doivent se conformer les autorités et mandataires dotés de la personnalité juridique pour pouvoir accéder au WAN, en particulier,
+a
+b
+
+la base légale et le but de l'accès au WAN,
+le type et la quantité des dispositifs d'accès mis à disposition par le canton
+selon la taille de l'autorité,
+c
+l'obligation de respecter les dispositions de SIPD,
+d
+les coûts et les émoluments.
+4
+Les conditions et charges sont analogues à celles fixées dans les instructions
+administratives internes applicables aux autorités de l'administration cantonale
+raccordées au WAN.
+Art. 15b * Coût d'utilisation du WAN
+1
+Les autorités de l'administration cantonale sans personnalité juridique, les
+communes municipales ou bourgeoises et les paroisses utilisent gratuitement
+le WAN.
+
+152.042
+
+8
+
+2
+
+Les coûts externes de l'OIO sont facturés aux autres organisations autonomes chargées de tâches publiques incombant à l'administration cantonale et
+aux autorités au sens de la loi sur les communes ou de la loi sur les Eglises
+nationales bernoises.
+3
+
+Les coûts, aussi bien externes qu'internes, sont facturés aux utilisateurs et
+utilisatrices du WAN qui poursuivent aussi un but commercial.
 Art. 16
 Autres tâches
 1
@@ -392,9 +437,9 @@ peut faire appel à d’autres personnes.
 Il constitue des groupes de travail qui observent l’évolution dans certains domaines spécialisés relevant de ses compétences et qui le secondent dans son
 travail.
 
-152.042
+9
 
-8
+152.042
 
 3 Organisation fonctionnelle
 Art. 18
@@ -449,20 +494,18 @@ RSB 152.221.111
 RSB 152.221.121
 RSB 152.221.141
 
-9
-
 152.042
-
 e
+f
+g
+
+10
 
 ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction des finances (ordonnance d'organisation FIN, OO FIN)1),
 ordonnance du 27 novembre 2002 sur l'organisation et les tâches de la
 Direction de l'instruction publique (ordonnance d'organisation INS,
 OO INS)2),
 ordonnance du 9 septembre 2009 sur l’organisation et le pilotage de l’administration décentralisée de la Direction de la justice, des affaires communales et des affaires ecclésiastiques (OOPAD)3).
-
-f
-g
 
 Art. 21
 Entrée en vigueur
@@ -483,20 +526,28 @@ Au nom du Conseil-exécutif,
 le président: Pulver
 le chancelier: Auer
 
-152.042
+11
 
-10
+152.042
 
 Tableau des modifications par date de décision
 Décision
 24.01.2018
 20.11.2019
 20.11.2019
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
 
 Entrée en vigueur
 01.03.2018
 01.01.2020
 01.01.2020
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Elément
 
@@ -507,18 +558,30 @@ Référence ROB
 Texte législatif
 Art. 1 al. 3
 Art. 13 al. 1, c
+Art. 3 al. 1, g
+Art. 3 al. 1, h
+Art. 15a
+Art. 15b
 
 première version
 modifié
 modifié
+modifié
+introduit
+introduit
+introduit
 
 18-012
 19-080
 19-080
-
-11
+21-006
+21-006
+21-006
+21-006
 
 152.042
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -527,16 +590,28 @@ Décision
 
 Texte législatif
 Art. 1 al. 3
+Art. 3 al. 1, g
+Art. 3 al. 1, h
 Art. 13 al. 1, c
+Art. 15a
+Art. 15b
 
 24.01.2018
 20.11.2019
+20.01.2021
+20.01.2021
 20.11.2019
+20.01.2021
+20.01.2021
 
 Entrée en vigueur
 01.03.2018
 01.01.2020
+01.03.2021
+01.03.2021
 01.01.2020
+01.03.2021
+01.03.2021
 
 Modification
 
@@ -545,7 +620,15 @@ Référence ROB
 première version
 modifié
 modifié
+introduit
+modifié
+introduit
+introduit
 
 18-012
 19-080
+21-006
+21-006
 19-080
+21-006
+21-006
