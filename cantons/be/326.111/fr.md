@@ -3,260 +3,133 @@ jurisdiction: "BE"
 number: "326.111"
 title: "Kantonale Opferhilfeverordnung"
 lang: "fr"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190094/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/253499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21649"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance cantonale sur l’aide aux victimes d’infractions (OCAVI)
 
-326.111
-
-Ordonnance
-cantonale sur l’aide aux victimes d’infractions (OCAVI)
-du 28.04.2010 (état au 01.09.2020)
+du 28.04.2010 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 7, alinéa 3 et l’article 8, alinéa 3 de la loi du 2 septembre 2009 por tant introduction de la loi fédérale sur l’aide aux victimes d’infractions (LiLAVI) 1),
+
+vu l’article 7, alinéa 3 et l’article 8, alinéa 3 de la loi du 2 septembre 2009 portant introduction de la loi fédérale sur l’aide aux victimes d’infractions (LiLAVI)[^1],
+
 sur proposition de la Direction de la santé publique et de la prévoyance sociale,
+
 arrête:
 
-1 Dispositions générales
-Art. 1
-Formulaires
-1
-Les demandes de prestations doivent être déposées au moyen des formulaires préparés à cet effet par la Direction de la santé publique et de la prévoyance sociale.
-Art. 2
-Garanties de participation aux frais
-1
-Des garanties de participation aux frais peuvent être octroyées sur demande
-pour les prestations de l’aide immédiate et pour les contributions aux frais pour
-l’aide à plus long terme fournie par un tiers.
+# 1 Dispositions générales
 
-2 Aide immédiate
-Art. 3
-1
-L’aide immédiate comprend en règle générale au plus
-a*
-b
-c
-d
-e
+###### Art. 1 Formulaires
 
-35 nuits d’hébergement d’urgence,
-21 jours de dépannage financier,
-4 heures d’assistance juridique,
-10 heures d’assistance psychologique,
-1 200 francs pour chacune des assistances médicale, sociale et matérielle.
-2
-L’étendue de l’aide immédiate est régie par les dispositions sur les contributions aux frais pour l’aide à plus long terme fournie par un tiers.
-1)
+<sup>1</sup> Les demandes de prestations doivent être déposées au moyen des formulaires préparés à cet effet par la Direction de la santé, des affaires sociales et de l’intégration. \*
 
-RSB 326.1
-* Tableaux des modifications à la fin du document
-10-39
+###### Art. 2 Garanties de participation aux frais
 
-326.111
+<sup>1</sup> Des garanties de participation aux frais peuvent être octroyées sur demande pour les prestations de l’aide immédiate et pour les contributions aux frais pour l’aide à plus long terme fournie par un tiers.
 
-2
+# 2 Aide immédiate
 
-3
+###### Art. 3
 
-Les centres de consultation rendent compte séparément des montants qui
-dépassent les valeurs maximales fixées à l’alinéa 1.
+<sup>1</sup> L’aide immédiate comprend en règle générale au plus
 
-3 Contribution aux frais pour l’aide à plus long terme fournie par
-un tiers
-Art. 4
-Assistance juridique
-1
-La garantie de participation aux frais d’assistance juridique est en règle générale octroyée à raison de 15 heures au maximum par domaine juridique pour
-des clarifications ou par instance pour des procédures.
-2
+- a \* 35 nuits d’hébergement d’urgence,
+- b 21 jours de dépannage financier,
+- c 4 heures d’assistance juridique,
+- d 10 heures d’assistance psychologique,
+- e 1 200 francs pour chacune des assistances médicale, sociale et matérielle.
 
-D’autres garanties de participation aux frais peuvent être octroyées.
+<sup>2</sup> L’étendue de l’aide immédiate est régie par les dispositions sur les contributions aux frais pour l’aide à plus long terme fournie par un tiers.
 
-3
+<sup>3</sup> Les centres de consultation rendent compte séparément des montants qui dépassent les valeurs maximales fixées à l’alinéa 1.
 
-Le tarif horaire est régi par les dispositions sur la rémunération des avocats et
-avocates commis d’office conformément à la législation sur les avocats et les
-avocates. *
-4
+# 3 Contribution aux frais pour l’aide à plus long terme fournie par un tiers
 
-Le forfait octroyé pour les dépens dans les procédures d’indemnisation et de
-réparation morale s’élève de 500 à 800 francs. Si les dépenses sont supérieures, elles peuvent être prises en charge au tarif prévu à l’alinéa 3, avec im putation des revenus déterminants de l’ayant droit.
-Art. 5
+###### Art. 4 Assistance juridique
 
-Assistance psychologique
-1 Fournisseur et étendue
-1
-Des contributions peuvent être octroyées pour l’assistance psychologique dispensée
-a
-b
+<sup>1</sup> La garantie de participation aux frais d’assistance juridique est en règle générale octroyée à raison de 15 heures au maximum par domaine juridique pour des clarifications ou par instance pour des procédures.
 
-par un ou une médecin spécialiste en psychiatrie et psychothérapie,
-par un ou une médecin spécialiste en psychiatrie et psychothérapie d’enfants et d’adolescents, ou
-c
-par un ou une psychothérapeute au bénéfice d’une autorisation d’exercer
-relevant du droit fédéral ou cantonal.
-2
-En dérogation à l’alinéa 1, des contributions peuvent être octroyées, après recours à une expertise, pour une assistance psychologique dispensée par
-d’autres thérapeutes.
-3
+<sup>2</sup> D’autres garanties de participation aux frais peuvent être octroyées.
 
-Un rapport de thérapie actualisé doit être joint à toute demande de contribution.
-4
+<sup>3</sup> Le tarif horaire est régi par les dispositions sur la rémunération des avocats et avocates commis d’office conformément à la législation sur les avocats et les avocates. \*
 
-Le tarif horaire d’une thérapie selon l’alinéa 1, lettre c et l’alinéa 2 s’élève au
-maximum à 150 francs, hors débours et TVA.
+<sup>4</sup> Le forfait octroyé pour les dépens dans les procédures d’indemnisation et de réparation morale s’élève de 500 à 800 francs. Si les dépenses sont supérieures, elles peuvent être prises en charge au tarif prévu à l’alinéa 3, avec imputation des revenus déterminants de l’ayant droit.
 
-3
+###### Art. 5 Assistance psychologique 1 Fournisseur et étendue
 
-326.111
+<sup>1</sup> Des contributions peuvent être octroyées pour l’assistance psychologique dispensée
 
-Art. 6
-2 Garantie de participation aux frais
-1
-Une garantie de participation aux frais est octroyée en règle générale pour 30
-heures d’assistance psychologique au maximum.
-2
+- a par un ou une médecin spécialiste en psychiatrie et psychothérapie,
+- b par un ou une médecin spécialiste en psychiatrie et psychothérapie d’enfants et d’adolescents, ou
+- c par un ou une psychothérapeute au bénéfice d’une autorisation d’exercer relevant du droit fédéral ou cantonal.
 
-Une garantie de participation aux frais supplémentaire peut être octroyée
-pour 30 heures au maximum.
-3
+<sup>2</sup> En dérogation à l’alinéa 1, des contributions peuvent être octroyées, après recours à une expertise, pour une assistance psychologique dispensée par d’autres thérapeutes.
 
-Dans des cas exceptionnels, d’autres garanties de participation aux frais
-peuvent être octroyées, après recours à une expertise.
-Art. 7
-Aide matérielle
-1
-L’étendue du dépannage financier est régie par l’article 8 de l’ordonnance du
-24 octobre 2001 sur l’aide sociale (OASoc)1). *
+<sup>3</sup> Un rapport de thérapie actualisé doit être joint à toute demande de contribution.
 
-4 Dispositions transitoires et finales
-Art. 8
-Disposition transitoire
-1
-Les demandes de contributions déposées avant l’entrée en vigueur de la présente ordonnance sont traitées selon l’ancien droit.
-Art. 9
-Abrogation d’un acte législatif
-1
-L’ordonnance du 13 janvier 1993 portant exécution de la loi fédérale du 4 octobre 1991 sur l’aide aux victimes d'infractions (RSB 326.111) est abrogée.
-Art. 10
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er juillet 2010.
+<sup>4</sup> Le tarif horaire d’une thérapie selon l’alinéa 1, lettre c et l’alinéa 2 s’élève au maximum à 150 francs, hors débours et TVA.
 
-T1 Disposition transitoire de la modification du 20.10.2010 *
-Art. T1-1 *
-1
-L'ancien droit s'applique aux demandes pendantes de contributions aux frais
-déposées avant l'entrée en vigueur de la présente modification.
+###### Art. 6 2 Garantie de participation aux frais
 
-Berne, le 28 avril 2010
+<sup>1</sup> Une garantie de participation aux frais est octroyée en règle générale pour 30 heures d’assistance psychologique au maximum.
 
-1)
+<sup>2</sup> Une garantie de participation aux frais supplémentaire peut être octroyée pour 30 heures au maximum.
 
-RSB 860.111
+<sup>3</sup> Dans des cas exceptionnels, d’autres garanties de participation aux frais peuvent être octroyées, après recours à une expertise.
 
-Au nom du Conseil-exécutif,
-le président: Käser
-le chancelier: Nuspliger
+###### Art. 7 Aide matérielle
 
-326.111
+<sup>1</sup> L’étendue du dépannage financier est régie par l’article 8 de l’ordonnance du 24 octobre 2001 sur l’aide sociale (OASoc)[^2]. \*
 
-4
+# 4 Dispositions transitoires et finales
+
+###### Art. 8 Disposition transitoire
+
+<sup>1</sup> Les demandes de contributions déposées avant l’entrée en vigueur de la présente ordonnance sont traitées selon l’ancien droit.
+
+###### Art. 9 Abrogation d’un acte législatif
+
+<sup>1</sup> L’ordonnance du 13 janvier 1993 portant exécution de la loi fédérale du 4 octobre 1991 sur l’aide aux victimes d'infractions (RSB 326.111) est abrogée.
+
+###### Art. 10 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2010.
+
+# T1 Disposition transitoire de la modification du 20.10.2010 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> L'ancien droit s'applique aux demandes pendantes de contributions aux frais déposées avant l'entrée en vigueur de la présente modification.
+
+Berne, le 28 avril 2010 Au nom du Conseil-exécutif, le président: Käser le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-28.04.2010
-20.10.2010
-20.10.2010
-20.10.2010
-27.04.2016
-01.07.2020
 
-Entrée en vigueur
-28.04.2010
-01.01.2011
-01.01.2011
-01.01.2011
-01.05.2016
-01.09.2020
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 4 al. 3
-Titre T1
-Art. T1-1
-Art. 7 al. 1
-Art. 3 al. 1, a
-
-première version
-modifié
-introduit
-introduit
-modifié
-modifié
-
-10-39
-10-81
-10-81
-10-81
-16-036
-20-071
-
-5
-
-326.111
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 28.04.2010 | 28.04.2010 | Texte législatif | première version | 10-39 |
+| 20.10.2010 | 01.01.2011 | Art. 4 al. 3 | modifié | 10-81 |
+| 20.10.2010 | 01.01.2011 | Titre T1 | introduit | 10-81 |
+| 20.10.2010 | 01.01.2011 | Art. T1-1 | introduit | 10-81 |
+| 27.04.2016 | 01.05.2016 | Art. 7 al. 1 | modifié | 16-036 |
+| 01.07.2020 | 01.09.2020 | Art. 3 al. 1, a | modifié | 20-071 |
+| 16.12.2020 | 01.03.2021 | Art. 1 al. 1 | modifié | 21-001 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 28.04.2010 | 28.04.2010 | première version | 10-39 |
+| Art. 1 al. 1 | 16.12.2020 | 01.03.2021 | modifié | 21-001 |
+| Art. 3 al. 1, a | 01.07.2020 | 01.09.2020 | modifié | 20-071 |
+| Art. 4 al. 3 | 20.10.2010 | 01.01.2011 | modifié | 10-81 |
+| Art. 7 al. 1 | 27.04.2016 | 01.05.2016 | modifié | 16-036 |
+| Titre T1 | 20.10.2010 | 01.01.2011 | introduit | 10-81 |
+| Art. T1-1 | 20.10.2010 | 01.01.2011 | introduit | 10-81 |
 
-Texte législatif
-Art. 3 al. 1, a
-Art. 4 al. 3
-Art. 7 al. 1
-Titre T1
-Art. T1-1
-
-28.04.2010
-01.07.2020
-20.10.2010
-27.04.2016
-20.10.2010
-20.10.2010
-
-Entrée en vigueur
-28.04.2010
-01.09.2020
-01.01.2011
-01.05.2016
-01.01.2011
-01.01.2011
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-modifié
-modifié
-introduit
-introduit
-
-10-39
-20-071
-10-81
-16-036
-10-81
-10-81
+[^1]: RSB 326.1
+[^2]: RSB 860.111
