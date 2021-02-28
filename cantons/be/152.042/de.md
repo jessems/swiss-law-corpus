@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.042"
 title: "Verordnung über die Informations- und Telekommunikationstechnik der Kantonsverwaltung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/134504/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24115"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Informations- und Telekommunikationstechnik der
 Kantonsverwaltung (ICTV)
-vom 24.01.2018 (Stand 01.01.2020)
+vom 24.01.2018 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1 des Gesetzes vom 20 Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG) 1),
@@ -93,8 +93,8 @@ f
 Open Source: Software, die von der Inhaberin oder vom Inhaber des Urheberrechts als Quelltext öffentlich verfügbar gemacht wird und deren Lizenz allen Personen unterschiedslos, kostenlos und ohne Rücksicht auf
 den Zweck die Nutzung, Änderung und Weiterverbreitung der Software
 einschliesslich daraus abgeleiteter Werke erlaubt,
-g
-SIA: Strategischer ICT-Ausschuss.
+g * SIA: Strategischer ICT-Ausschuss,
+h * WAN: Weitbereichsdatennetz der Kantonsverwaltung (wide area network).
 2
 Die ICT gliedert sich in folgende drei Schichten:
 a
@@ -346,10 +346,48 @@ vorsieht.
 Es erbringt weitere ICT-Leistungen für Organisationseinheiten der Verwaltung
 und andere kantonale oder kommunale Träger öffentlicher Aufgaben auf der
 Basis von Leistungsvereinbarungen.
+Art. 15a * WAN-Nutzung
+1
+Die Behörden nach Artikel 2 Absatz 6 sowie deren Beauftragten nach Artikel
+16 KDSG erhalten einen Zugang zum WAN des Kantons, sofern dies zur Erfüllung ihrer gesetzlichen oder vertraglichen Aufgaben erforderlich ist.
+2
+
+Der Zugang zum WAN erfolgt über vom KAIO gelieferte Router, über VPNToken oder über VDI.
+3
+
+Gegenüber den Behörden und Beauftragten mit eigener Rechtspersönlichkeit
+verfügt das KAIO die Bedingungen und Auflagen für den Zugang zum WAN,
+insbesondere
+a
+b
+
+die Rechtsgrundlage und den Zweck des WAN-Zugangs,
+die Art und Menge der vom Kanton zur Verfügung gestellten Zugangsausrüstung nach Massgabe der Grösse der Behörde,
+c
+die Verpflichtung zur Einhaltung der ISDS-Vorschriften,
+d
+die Kosten und Gebühren.
+4
+Die Bedingungen und Auflagen entsprechen sinngemäss denjenigen, die gemäss den verwaltungsinternen Weisungen für die an das WAN angeschlossenen Behörden der Kantonsverwaltung gelten.
+Art. 15b * Kosten der WAN-Nutzung
+1
+Die WAN-Nutzung durch die Behörden der Kantonsverwaltung ohne Rechtspersönlichkeit sowie die Einwohner-, Burger- und Kirchgemeinden erfolgt
+kostenlos.
+2
+
+Für die WAN-Nutzung durch die anderen autonomen Trägerinnen und Trägern öffentlicher Aufgaben der Kantonsverwaltung und nach den Bestimmungen des Gemeindegesetzes oder des Gesetzes über die Landeskirchen werden die externen Kosten des KAIO auferlegt.
+3
+
+WAN-Nutzende, die auch einen kommerziellen Zweck verfolgen, werden sowohl die internen als auch die externen Kosten auferlegt.
 Art. 16
 Weitere Aufgaben
 1
 Das KAIO setzt die Gesetzgebung über die Harmonisierung amtlicher Register um.
+
+152.042
+
+8
+
 2
 
 Es kann im Auftrag der für die Applikation verantwortlichen Behörden Software, über deren Rechte der Kanton verfügt, unter den Bedingungen einer OpenSource-Lizenz veröffentlichen.
@@ -383,27 +421,28 @@ ICT-Prozesse
 1
 Der SIA regelt die für die gesamte Verwaltung geltenden Prozesse der ICT
 durch Weisungen.
-
-152.042
-
-8
-
 Art. 19
 ICT-Kostenmanagement
 1
 Das ICT-Kostenmanagement
 a
+b
+c
+d
 
 stellt die Transparenz der Gestehungskosten und der Verwendung der in
 der ganzen Verwaltung eingesetzten ICT-Leistungen her,
-b
 weist die Kostenentwicklung aus, namentlich durch eine jährliche Berichterstattung,
-c
 stellt Einsparungen dem Zusatzbedarf betreffend Menge und Qualität gegenüber,
-d
 schafft mit Kennzahlen und Zielgrössen Anreize, den Resourceneinsatz
 zu optimieren.
+
+9
+
+152.042
+
 2
+
 Das KAIO verrechnet grundsätzlich externe (durch Dritte anfallende) Kosten
 der von ihm vermittelten Leistungen verursachergerecht den DIR/STA/JUS
 oder ihren Ämtern. Eigenleistungen des KAIO werden nicht weiterverrechnet.
@@ -418,12 +457,8 @@ b
 c
 d
 e
-
-1)
-2)
-3)
-4)
-5)
+f
+g
 
 Verordnung vom 18. Oktober 1995 über die Organisation des Regierungsrates (Organisationsverordnung RR; OrV RR)1),
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Volkswirtschaftsdirektion (Organisationsverordnung VOL; OrV
@@ -433,100 +468,137 @@ GEF; OrV GEF)3),
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Polizei- und Militärdirektion (Organisationsverordnung POM; OrV
 POM)4),
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Finanzdirektion (Organisationsverordnung FIN; OrV FIN) 5),
-
-BSG 152.11
-BSG 152.221.111
-BSG 152.221.121
-BSG 152.221.141
-BSG 152.221.171
-
-9
-
-152.042
-
-f
-
 Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der Erziehungsdirektion (Organisationsverordnung ERZ; OrV
 ERZ)6),
 Verordnung vom 9. September 2009 über die Organisation und Steuerung
 der dezentralen Verwaltung der Justiz-, Gemeinde- und Kirchendirektion
-(OSDV)2).
-
-g
+(OSDV)7).
 
 Art. 21
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. März 2018 in Kraft.
 
-Bern, 24. Januar 2018
-
-6)
+1)
 2)
+3)
+4)
+5)
+6)
+7)
 
+BSG 152.11
+BSG 152.221.111
+BSG 152.221.121
+BSG 152.221.141
+BSG 152.221.171
 BSG 152.221.181
 BSG 152.322.1
 
+152.042
+Bern, 24. Januar 2018
+
+10
 Im Namen des Regierungsrates
 Der Präsident: Pulver
 Der Staatsschreiber: Auer
 
-152.042
+11
 
-10
+152.042
 
 Änderungstabelle - nach Beschluss
 Beschluss
 24.01.2018
 20.11.2019
 20.11.2019
+20.01.2021
+20.01.2021
+20.01.2021
+20.01.2021
 
 Inkrafttreten
 01.03.2018
 01.01.2020
 01.01.2020
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Element
 Erlass
 Art. 1 Abs. 3
 Art. 13 Abs. 1, c
+Art. 3 Abs. 1, g
+Art. 3 Abs. 1, h
+Art. 15a
+Art. 15b
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 18-012
 19-080
 19-080
-
-11
+21-006
+21-006
+21-006
+21-006
 
 152.042
+
+12
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 1 Abs. 3
+Art. 3 Abs. 1, g
+Art. 3 Abs. 1, h
 Art. 13 Abs. 1, c
+Art. 15a
+Art. 15b
 
 Beschluss
 24.01.2018
 20.11.2019
+20.01.2021
+20.01.2021
 20.11.2019
+20.01.2021
+20.01.2021
 
 Inkrafttreten
 01.03.2018
 01.01.2020
+01.03.2021
+01.03.2021
 01.01.2020
+01.03.2021
+01.03.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 18-012
 19-080
+21-006
+21-006
 19-080
+21-006
+21-006
