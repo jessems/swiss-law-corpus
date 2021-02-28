@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.111"
 title: "Verordnung über die bernischen Landeskirchen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/134583/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/213815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24145"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les Eglises nationales bernoises (OEgN)
-du 24.04.2019 (état au 01.01.2020)
+du 24.04.2019 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 37 de la loi du 21 mars 2018 sur les Eglises nationales bernoises (loi
@@ -200,8 +200,7 @@ des émoluments de la commune.
 Art. 14
 Déclaration de sortie
 1
-Toute personne qui entend sortir d’une Eglise nationale est tenue de l’indiquer
-dans une déclaration écrite et signée de sa main.
+Toute personne qui entend sortir d’une Eglise nationale est tenue de l’indiquer dans une déclaration écrite et signée de sa main.
 2
 
 La déclaration de sortie doit être adressée au conseil de paroisse ou à un service que ce dernier aura désigné à cet effet.
@@ -365,8 +364,8 @@ La personne concernée a le droit de voter et d’élire dans la nouvelle parois
 Art. 26
 Impôt paroissial
 1
-Toute personne membre de l’Eglise qui est domiciliée dans la partie germanophone du canton est assujettie à l’impôt dans la paroisse germanophone où se
-trouve son domicile.
+Toute personne membre de l’Eglise qui est domiciliée dans la partie germanophone du canton est assujettie à l’impôt dans la paroisse germanophone où
+se trouve son domicile.
 2
 
 Les paroisses générales comprenant des paroisses francophones sont habilitées à exiger les impôts paroissiaux de leurs membres francophones domiciliés
@@ -389,8 +388,9 @@ En cas de transfert au cours d’une année civile, les prétentions sont propor
 saisies par le canton
 Art. 27
 1
-Les droits d’accès et l’étendue de l’accès des paroisses et paroisses générales aux données de la plate-forme GERES sont régis par les dispositions applicables au profil d’utilisateur 11 de l’annexe 1 de l’ordonnance du 12 mars
-2008 sur l’harmonisation des registres officiels (OReg) 1).
+Les droits d’accès et l’étendue de l’accès des paroisses et paroisses générales aux données de la plate-forme des systèmes des registres communaux
+(plate-forme GERES) sont régis par l’ordonnance du 20 janvier 2021 sur la
+plate-forme des systèmes des registres communaux (O GERES)1). *
 
 8 Subventions cantonales pour les prestations d’intérêt général
 Art. 28
@@ -410,11 +410,11 @@ RSB 152.051
 Art. 29
 Compte rendu
 1
-Tous les six ans, au plus tard à fin janvier de la quatrième année de la période
-de subventionnement, les Eglises nationales rendent compte au délégué ou à
-la déléguée aux affaires ecclésiastiques et religieuses de l’utilisation des subventions au sens de l'article 31 LEgN pendant les deux premières années de la
-période en cours et les quatre dernières années de la période précédente, ainsi que des prestations d’intérêt général qu’elles ont fournies pendant ce même
-laps de temps.
+Tous les six ans, au plus tard à fin janvier de la quatrième année de la période de subventionnement, les Eglises nationales rendent compte au délégué
+ou à la déléguée aux affaires ecclésiastiques et religieuses de l’utilisation des
+subventions au sens de l'article 31 LEgN pendant les deux premières années
+de la période en cours et les quatre dernières années de la période précédente, ainsi que des prestations d’intérêt général qu’elles ont fournies pendant
+ce même laps de temps.
 2
 
 Le compte rendu porte également sur les ressources employées par les paroisses, les paroisses générales et les entités régionales.
@@ -632,8 +632,8 @@ a
 ordonnance du 9 novembre 2005 sur le perfectionnement et le congé de
 formation des ecclésiastiques des Eglises nationales3),
 b
-ordonnance du 19 octobre 2011 sur les rapports de travail des titulaires de
-poste d’ecclésiastique ou d’ecclésiastique auxiliaire (OREA)4),
+ordonnance du 19 octobre 2011 sur les rapports de travail des titulaires
+de poste d’ecclésiastique ou d’ecclésiastique auxiliaire (OREA)4),
 c
 ordonnance du 10 septembre 2008 concernant les indemnités versées
 lors de suppléances pour l'exercice de fonctions pastorales (ordonnance
@@ -718,23 +718,14 @@ Moutier
 Art. A1-2 Région administrative du Seeland
 1
 L'arrondissement administratif de Biel/Bienne comprend les paroisses suivantes:
-1*
-2*
-3*
-4*
-5*
-6*
-7*
-8*
-
-Paroisse générale de Bienne, composée de la deutschsprachige Kirchgemeinde Biel et de la paroisse française de Bienne
-Bürglen
-Gottstatt
-Lengnau
-Nidau
-Pieterlen
-Pilgerweg Bielersee
-Sutz
+1 * Paroisse générale de Bienne, composée de la deutschsprachige Kirchgemeinde Biel et de la paroisse française de Bienne
+2 * Bürglen
+3 * Gottstatt
+4 * Lengnau
+5 * Nidau
+6 * Pieterlen
+7 * Pilgerweg Bielersee
+8 * Sutz
 
 15
 
@@ -881,9 +872,7 @@ Art. A1-4 Région administrative de Berne-Mittelland
 1
 L'arrondissement administratif de Berne-Mittelland comprend les paroisses
 suivantes: *
-1*
-
-Paroisse générale de Berne, composée de douze paroisses: Bethlehem,
+1 * Paroisse générale de Berne, composée de douze paroisses: Bethlehem,
 Bümpliz, paroisse de l'Eglise réformée de Berne, Frieden, Heiliggeist, Johannes, Markus, Matthäus Bern und Bremgarten, Münster, Nydegg, Paulus, Petrus
 2 * Bernisch und freiburgisch Ferenbalm
 3 * Bernisch und freiburgisch Kerzers
@@ -1104,22 +1093,13 @@ Art. A2-4 Région administrative de Berne-Mittelland
 1
 L'arrondissement administratif de Berne-Mittelland comprend les paroisses
 suivantes: *
-1*
-
-Paroisse générale de Berne et environs, composée de douze paroisses:
-Dreifaltigkeit, Bern; Sankt Marien, Bern; Sankt Antonius, Bern; Sankt Mauritius, Bern; Bruderklaus, Bern; Heiligkreuz, Bern; Guthirt, Ostermundigen;
-Sankt Martin, Worb; Sankt Franziskus, Zollikofen; Sankt Josef, Köniz;
-Sankt Michael, Wabern; paroisse de langue française de Berne et environs
+1 * Paroisse générale de Berne et environs, composée de douze paroisses:
+Dreifaltigkeit, Bern; Sankt Marien, Bern; Sankt Antonius, Bern; Sankt
+Mauritius, Bern; Bruderklaus, Bern; Heiligkreuz, Bern; Guthirt, Ostermundigen; Sankt Martin, Worb; Sankt Franziskus, Zollikofen; Sankt Josef, Köniz; Sankt Michael, Wabern; paroisse de langue française de Berne et environs
 2 * Konolfingen
 3 * Münsingen
-4* …
-5* …
-6* …
-7* …
-8* …
-9* …
-10 * …
-11 * …
+4–11 *
+…
 2
 …*
 Art. A2-5 Région administrative de l'Oberland
@@ -1153,23 +1133,21 @@ suivantes:
 Interlaken
 Oberhasli-Brienz
 
-410.111
-
-22
-
 A3 Annexe 3 à l'article 18: nom des paroisses catholiques
 chrétiennes
 Art. A3-1 Paroisses
 1
 Les paroisses catholiques chrétiennes sont les suivantes:
 1
-2*
-3*
+Bern
+2 * Bienne
+3 * Saint-Imier
+
+410.111
 4
 
-Bern
-Bienne
-Saint-Imier
+22
+
 Thun
 
 Berne, le 24 avril 2019
@@ -1444,6 +1422,7 @@ Décision
 06.11.2019
 06.11.2019
 06.11.2019
+20.01.2021
 
 24
 Entrée en vigueur
@@ -1488,6 +1467,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.03.2021
 
 Elément
 
@@ -1536,6 +1516,7 @@ Art. A2-4 al. 2
 Art. A2-5 al. 3
 Art. A3-1 al. 1, 2
 Art. A3-1 al. 1, 3
+Art. 27 al. 1
 
 introduit
 introduit
@@ -1578,6 +1559,7 @@ abrogé
 modifié
 modifié
 modifié
+modifié
 
 19-068
 19-068
@@ -1620,6 +1602,7 @@ modifié
 19-068
 19-068
 19-068
+21-006
 
 25
 
@@ -1631,6 +1614,7 @@ Elément
 Décision
 
 Texte législatif
+Art. 27 al. 1
 Art. A1-1 al. 1, 11
 Art. A1-1 al. 1, 18
 Art. A1-2 al. 1, 1
@@ -1670,10 +1654,9 @@ Art. A1-4 al. 1, 23
 Art. A1-4 al. 1, 24
 Art. A1-4 al. 1, 25
 Art. A1-4 al. 1, 26
-Art. A1-4 al. 1, 27
 
 24.04.2019
-06.11.2019
+20.01.2021
 06.11.2019
 06.11.2019
 06.11.2019
@@ -1716,7 +1699,7 @@ Art. A1-4 al. 1, 27
 
 Entrée en vigueur
 01.01.2020
-01.01.2020
+01.03.2021
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1763,14 +1746,6 @@ Référence ROB
 
 première version
 modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 abrogé
 modifié
@@ -1781,13 +1756,21 @@ modifié
 modifié
 modifié
 modifié
+abrogé
 modifié
 modifié
 modifié
 modifié
 modifié
 modifié
-introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -1804,7 +1787,7 @@ introduit
 introduit
 
 19-033
-19-068
+21-006
 19-068
 19-068
 19-068
@@ -1853,6 +1836,7 @@ Elément
 
 Décision
 
+Art. A1-4 al. 1, 27
 Art. A1-4 al. 1, 28
 Art. A1-4 al. 1, 29
 Art. A1-4 al. 1, 30
@@ -1895,6 +1879,7 @@ Art. A2-5 al. 3
 Art. A3-1 al. 1, 2
 Art. A3-1 al. 1, 3
 
+06.11.2019
 06.11.2019
 06.11.2019
 06.11.2019
@@ -1979,6 +1964,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2020
 
 Modification
 
@@ -2003,6 +1989,7 @@ introduit
 introduit
 introduit
 introduit
+introduit
 abrogé
 introduit
 introduit
@@ -2026,6 +2013,7 @@ modifié
 modifié
 modifié
 
+19-068
 19-068
 19-068
 19-068

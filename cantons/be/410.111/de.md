@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.111"
 title: "Verordnung über die bernischen Landeskirchen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/134583/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/213815/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24145"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die bernischen Landeskirchen (LKV)
-vom 24.04.2019 (Stand 01.01.2020)
+vom 24.04.2019 (Stand 01.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 37 des Gesetzes vom 21. März 2018 über die bernischen
@@ -39,7 +39,7 @@ Art. 3
 
 Beauftragte oder Beauftragte für kirchliche und religiöse Angelegenheiten
 1
-Die oder der Beauftrage für kirchliche und religiöse Angelegenheiten
+Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten
 a
 b
 c
@@ -48,8 +48,7 @@ d
 
 bereitet sämtliche Geschäfte in kirchlichen und religiösen Angelegenheiten der Direktion für Inneres und Justiz vor,
 prüft und beurteilt die von den Landeskirchen in ihren Berichten ausgewiesenen Leistungen im gesamtgesellschaftlichen Interesse,
-verhandelt mit den Landeskirchen über den Beitrag nach Artikel 31 Absatz
-1 LKG und den jeweiligen Anteil jeder Landeskirche,
+verhandelt mit den Landeskirchen über den Beitrag nach Artikel 31 Absatz 1 LKG und den jeweiligen Anteil jeder Landeskirche,
 veranlasst die Auszahlung der Beiträge des Kantons,
 
 BSG 410.11
@@ -211,10 +210,7 @@ SR 831.10
 Art. 16
 Zeitpunkt
 1
-Der Austritt gilt als zu jenem Zeitpunkt vollzogen, in dem die Austrittserklärung
-der zuständigen Stelle (Art. 14 Abs. 2), der Schweizerischen Post oder einer
-schweizerischen diplomatischen oder konsularischen Vertretung übergeben
-wird.
+Der Austritt gilt als zu jenem Zeitpunkt vollzogen, in dem die Austrittserklärung der zuständigen Stelle (Art. 14 Abs. 2), der Schweizerischen Post oder einer schweizerischen diplomatischen oder konsularischen Vertretung übergeben wird.
 Art. 17
 
 Information der Einwohnergemeinde oder der gemischten
@@ -371,9 +367,8 @@ wohnhaften französischsprachigen Mitglieder bei den deutschsprachigen Kirchgeme
 3
 
 Zweisprachige Kirchgemeinden, die für ihre französischsprachigen Mitglieder
-ein grösseres Gemeindegebiet aufweisen als für die deutschsprachigen (Art. 11
-Abs. 3 LKG), können die Kirchensteuern ihrer französischsprachigen Mitglieder
-bei den deutschsprachigen Kirchgemeinden am Wohnsitz dieser Mitglieder einfordern.
+ein grösseres Gemeindegebiet aufweisen als für die deutschsprachigen (Art.
+11 Abs. 3 LKG), können die Kirchensteuern ihrer französischsprachigen Mitglieder bei den deutschsprachigen Kirchgemeinden am Wohnsitz dieser Mitglieder einfordern.
 4
 
 Für die Bestimmung des Anspruchs können die Kirchgemeinden bei der Steuerverwaltung einmal jährlich die dafür notwendigen Informationen (steuerbares
@@ -387,8 +382,8 @@ beim Kanton erfasste Daten
 Art. 27
 1
 Die Zugangsberechtigung und der Umfang des Zugangs der Kirchgemeinden
-und Gesamtkirchgemeinden zu den Daten der GERES-Plattform richten sich
-nach den Bestimmungen des Benutzerprofils Nr. 11 des Anhangs 1 der Verordnung vom 12. März 2008 über die Harmonisierung amtlicher Register (RegV) 1)
+und Gesamtkirchgemeinden zu den Daten der Gemeinderegistersysteme-Plattform (GERES-Plattform) richten sich nach der Verordnung vom 20. Januar
+2021 über die Gemeinderegistersysteme-Plattform (GERES V)1). *
 
 8 Beiträge des Kantons für Leistungen im
 gesamtgesellschaftlichen Interesse
@@ -475,7 +470,7 @@ Art. 34
 Festlegen der Höhe des Beitrags an die Landeskirchen für die
 nächste Beitragsperiode
 1
-Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten verhandelt mit den Landeskirchen über die Höhe des Beitrags des Kantons nach Artikel 31 Absatz 1 LKG für die folgende Beitragsperiode und unterbreitet das Re sultat der Direktion für Inneres und Justiz zur Genehmigung.
+Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten verhandelt mit den Landeskirchen über die Höhe des Beitrags des Kantons nach Artikel 31 Absatz 1 LKG für die folgende Beitragsperiode und unterbreitet das Resultat der Direktion für Inneres und Justiz zur Genehmigung.
 2
 
 Können sich die oder der Beauftragte für kirchliche und religiöse Angelegenheiten und die Landeskirchen über die Höhe nicht einigen oder genehmigt die
@@ -700,9 +695,7 @@ BSG 910.112
 Art. A1-2 Verwaltungsregion Seeland
 1
 Der Verwaltungskreis Biel/Bienne umfasst die folgenden Kirchgemeinden:
-1*
-
-Gesamtkirchgemeinde Biel, umfassend die deutschsprachige Kirchgemeinde Biel und die Paroisse française de Bienne
+1 * Gesamtkirchgemeinde Biel, umfassend die deutschsprachige Kirchgemeinde Biel und die Paroisse française de Bienne
 2 * Bürgelen
 3 * Gottstatt
 4 * Lengnau
@@ -856,9 +849,7 @@ Wynigen
 Art. A1-4 Verwaltungsregion Bern-Mittelland
 1
 Der Verwaltungskreis Bern-Mittelland umfasst die folgenden Kirchgemeinden: *
-1*
-
-Gesamtkirchgemeinde Bern, umfassend die zwölf Kirchgemeinden Bethlehem, Bümpliz, Paroisse de l'Eglise réformée de Berne, Frieden, Heiliggeist, Johannes, Markus, Matthäus Bern und Bremgarten, Münster, Nydegg, Paulus, Petrus
+1 * Gesamtkirchgemeinde Bern, umfassend die zwölf Kirchgemeinden Bethlehem, Bümpliz, Paroisse de l'Eglise réformée de Berne, Frieden, Heiliggeist, Johannes, Markus, Matthäus Bern und Bremgarten, Münster, Nydegg, Paulus, Petrus
 2 * Bernisch und freiburgisch Ferenbalm
 3 * Bernisch und freiburgisch Kerzers
 4 * Belp, Belpberg und Toffen
@@ -1059,13 +1050,12 @@ Der Verwaltungskreis Oberaargau umfasst die folgende Kirchgemeinde:
 1
 2
 
-Langenthal
-Der Verwaltungskreis Emmental umfasst die folgenden Kirchgemeinden:
-
 1
 2
 3
 
+Langenthal
+Der Verwaltungskreis Emmental umfasst die folgenden Kirchgemeinden:
 Burgdorf
 Utzenstorf
 Langnau im Emmental
@@ -1073,20 +1063,12 @@ Langnau im Emmental
 Art. A2-4 Verwaltungsregion Bern-Mittelland
 1
 Der Verwaltungskreis Bern-Mittelland umfasst die folgenden Kirchgemeinden: *
-1*
-
-Gesamtkirchgemeinde Bern und Umgebung, umfassend die zwölf Kirchgemeinden Dreifaltigkeit, Bern; Sankt Marien, Bern; Sankt Antonius, Bern;
+1 * Gesamtkirchgemeinde Bern und Umgebung, umfassend die zwölf Kirchgemeinden Dreifaltigkeit, Bern; Sankt Marien, Bern; Sankt Antonius, Bern;
 Sankt Mauritius, Bern; Bruderklaus, Bern; Heiligkreuz, Bern; Guthirt, Ostermundigen; Sankt Martin, Worb; Sankt Franziskus, Zollikofen; Sankt Josef, Köniz; Sankt Michael, Wabern; Paroisse de langue française de Berne et environs
 2 * Konolfingen
 3 * Münsingen
-4* …
-5* …
-6* …
-7* …
-8* …
-9* …
-10 * …
-11 * …
+4–11 *
+…
 2
 …*
 Art. A2-5 Verwaltungsregion Oberland
@@ -1101,14 +1083,9 @@ Der Verwaltungskreis Obersimmental-Saanen umfasst die folgende Kirchgemeinde:
 1
 
 Gstaad
-
-21
-
-410.111
-
+Der Verwaltungskreis Frutigen-Niedersimmental umfasst die folgenden Kirchgemeinden: *
 3
 
-Der Verwaltungskreis Frutigen-Niedersimmental umfasst die folgenden Kirchgemeinden: *
 1
 2
 
@@ -1121,6 +1098,10 @@ Der Verwaltungskreis Interlaken-Oberhasli umfasst die folgenden Kirchgemeinden:
 
 Interlaken
 Oberhasli-Brienz
+
+21
+
+410.111
 
 A3 Anhang 3 zu Artikel 18 Absatz 3: Namen der christkatholischen
 Kirchgemeinden
@@ -1161,48 +1142,48 @@ Inkrafttreten
 01.01.2020
 
 06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
 
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
 01.01.2020
 
 06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
+
+01.01.2020
+
 06.11.2019
 
 01.01.2020
+
+06.11.2019
+
 01.01.2020
+
+06.11.2019
+
 01.01.2020
+
+06.11.2019
+
 01.01.2020
+
+06.11.2019
+
 01.01.2020
+
+06.11.2019
+
 01.01.2020
+
+06.11.2019
+
 01.01.2020
+
+06.11.2019
+
 01.01.2020
-01.01.2020
+
+06.11.2019
+06.11.2019
+
 01.01.2020
 01.01.2020
 
@@ -1240,43 +1221,43 @@ Art. A1-1 Abs. 1,
 11
 Art. A1-1 Abs. 1,
 18
-Art. A1-2 Abs. 1, 1
-Art. A1-2 Abs. 1, 2
-Art. A1-2 Abs. 1, 3
-Art. A1-2 Abs. 1, 4
-Art. A1-2 Abs. 1, 5
-Art. A1-2 Abs. 1, 6
-Art. A1-2 Abs. 1, 7
-Art. A1-2 Abs. 1, 8
-Art. A1-2 Abs. 1, 9
+Art. A1-2 Abs. 1,
+1
+Art. A1-2 Abs. 1,
+2
+Art. A1-2 Abs. 1,
+3
+Art. A1-2 Abs. 1,
+4
+Art. A1-2 Abs. 1,
+5
+Art. A1-2 Abs. 1,
+6
+Art. A1-2 Abs. 1,
+7
+Art. A1-2 Abs. 1,
+8
+Art. A1-2 Abs. 1,
+9
 Art. A1-2 Abs. 2,
 16
 Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1, 1
-Art. A1-4 Abs. 1, 2
-Art. A1-4 Abs. 1, 3
-Art. A1-4 Abs. 1, 4
-Art. A1-4 Abs. 1, 5
-Art. A1-4 Abs. 1, 6
-Art. A1-4 Abs. 1, 7
-Art. A1-4 Abs. 1, 8
-Art. A1-4 Abs. 1, 9
 Art. A1-4 Abs. 1,
-10
+1
 Art. A1-4 Abs. 1,
-11
+2
 Art. A1-4 Abs. 1,
-12
+3
 Art. A1-4 Abs. 1,
-13
+4
 Art. A1-4 Abs. 1,
-14
+5
 Art. A1-4 Abs. 1,
-15
+6
 Art. A1-4 Abs. 1,
-16
+7
 Art. A1-4 Abs. 1,
-17
+8
 
 Änderung
 Erstfassung
@@ -1291,48 +1272,48 @@ aufgehoben
 19-068
 
 geändert
+
+19-068
+
 geändert
+
+19-068
+
 geändert
+
+19-068
+
 geändert
+
+19-068
+
 geändert
+
+19-068
+
 geändert
+
+19-068
+
 geändert
+
+19-068
+
 geändert
+
+19-068
+
 aufgehoben
-geändert
 
 19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
+
+geändert
+
 19-068
 
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
 19-068
 19-068
 
@@ -1344,23 +1325,23 @@ geändert
 
 19-068
 
-eingefügt
+geändert
 
 19-068
 
-eingefügt
+geändert
 
 19-068
 
-eingefügt
+geändert
 
 19-068
 
-eingefügt
+geändert
 
 19-068
 
-eingefügt
+geändert
 
 19-068
 
@@ -1463,6 +1444,24 @@ Inkrafttreten
 01.01.2020
 
 Element
+Art. A1-4 Abs. 1,
+9
+Art. A1-4 Abs. 1,
+10
+Art. A1-4 Abs. 1,
+11
+Art. A1-4 Abs. 1,
+12
+Art. A1-4 Abs. 1,
+13
+Art. A1-4 Abs. 1,
+14
+Art. A1-4 Abs. 1,
+15
+Art. A1-4 Abs. 1,
+16
+Art. A1-4 Abs. 1,
+17
 Art. A1-4 Abs. 1,
 18
 Art. A1-4 Abs. 1,
@@ -1491,40 +1490,22 @@ Art. A1-4 Abs. 1,
 30
 Art. A1-4 Abs. 1,
 31
-Art. A1-4 Abs. 1,
-32
-Art. A1-4 Abs. 1,
-33
-Art. A1-4 Abs. 1,
-34
-Art. A1-4 Abs. 1,
-35
-Art. A1-4 Abs. 1,
-36
-Art. A1-4 Abs. 1,
-37
-Art. A1-4 Abs. 1,
-38
-Art. A1-4 Abs. 1,
-39
-Art. A1-4 Abs. 1,
-40
 
 Änderung
-eingefügt
+geändert
 
 BAG-Fundstelle
 19-068
 
-eingefügt
+geändert
 
 19-068
 
-eingefügt
+geändert
 
 19-068
 
-eingefügt
+geändert
 
 19-068
 
@@ -1635,6 +1616,42 @@ Inkrafttreten
 01.01.2020
 
 06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
 06.11.2019
 
 01.01.2020
@@ -1646,31 +1663,7 @@ Inkrafttreten
 
 06.11.2019
 06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
 
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
 01.01.2020
 01.01.2020
 
@@ -1680,15 +1673,37 @@ Inkrafttreten
 
 06.11.2019
 06.11.2019
-06.11.2019
-06.11.2019
 
 01.01.2020
 01.01.2020
+
+06.11.2019
+
 01.01.2020
+
+06.11.2019
+
 01.01.2020
 
 Element
+Art. A1-4 Abs. 1,
+32
+Art. A1-4 Abs. 1,
+33
+Art. A1-4 Abs. 1,
+34
+Art. A1-4 Abs. 1,
+35
+Art. A1-4 Abs. 1,
+36
+Art. A1-4 Abs. 1,
+37
+Art. A1-4 Abs. 1,
+38
+Art. A1-4 Abs. 1,
+39
+Art. A1-4 Abs. 1,
+40
 Art. A1-4 Abs. 1,
 41
 Art. A1-4 Abs. 1,
@@ -1707,26 +1722,17 @@ Art. A1-5 Abs. 1,
 Art. A1-5 Abs. 1,
 14
 Art. A1-5 Abs. 2
-Art. A1-5 Abs. 3, 2
-Art. A1-5 Abs. 3, 5
+Art. A1-5 Abs. 3,
+2
+Art. A1-5 Abs. 3,
+5
 Art. A2-4 Abs. 1
-Art. A2-4 Abs. 1, 1
-Art. A2-4 Abs. 1, 2
-Art. A2-4 Abs. 1, 3
-Art. A2-4 Abs. 1, 4
-Art. A2-4 Abs. 1, 5
-Art. A2-4 Abs. 1, 6
-Art. A2-4 Abs. 1, 7
-Art. A2-4 Abs. 1, 8
-Art. A2-4 Abs. 1, 9
 Art. A2-4 Abs. 1,
-10
+1
 Art. A2-4 Abs. 1,
-11
-Art. A2-4 Abs. 2
-Art. A2-5 Abs. 3
-Art. A3-1 Abs. 1, 2
-Art. A3-1 Abs. 1, 3
+2
+Art. A2-4 Abs. 1,
+3
 
 Änderung
 eingefügt
@@ -1754,6 +1760,42 @@ eingefügt
 
 19-068
 
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
+eingefügt
+
+19-068
+
 aufgehoben
 eingefügt
 
@@ -1766,31 +1808,7 @@ eingefügt
 
 aufgehoben
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
 19-068
 19-068
 
@@ -1798,48 +1816,379 @@ aufgehoben
 
 19-068
 
-aufgehoben
-geändert
 geändert
 geändert
 
 19-068
 19-068
+
+geändert
+
 19-068
+
+geändert
+
 19-068
 
 25
 
 410.111
+
+Beschluss
+06.11.2019
+
+Inkrafttreten
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+06.11.2019
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+01.01.2020
+
+06.11.2019
+
+01.01.2020
+
+20.01.2021
+
+01.03.2021
+
+Element
+Art. A2-4 Abs. 1,
+4
+Art. A2-4 Abs. 1,
+5
+Art. A2-4 Abs. 1,
+6
+Art. A2-4 Abs. 1,
+7
+Art. A2-4 Abs. 1,
+8
+Art. A2-4 Abs. 1,
+9
+Art. A2-4 Abs. 1,
+10
+Art. A2-4 Abs. 1,
+11
+Art. A2-4 Abs. 2
+Art. A2-5 Abs. 3
+Art. A3-1 Abs. 1,
+2
+Art. A3-1 Abs. 1,
+3
+Art. 27 Abs. 1
+
+Änderung
+aufgehoben
+
+BAG-Fundstelle
+19-068
+
+aufgehoben
+
+19-068
+
+aufgehoben
+
+19-068
+
+aufgehoben
+
+19-068
+
+aufgehoben
+
+19-068
+
+aufgehoben
+
+19-068
+
+aufgehoben
+
+19-068
+
+aufgehoben
+
+19-068
+
+aufgehoben
+geändert
+geändert
+
+19-068
+19-068
+19-068
+
+geändert
+
+19-068
+
+geändert
+
+21-006
+
+410.111
+
+26
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 27 Abs. 1
 Art. A1-1 Abs. 1,
 11
 Art. A1-1 Abs. 1,
 18
-Art. A1-2 Abs. 1, 1
-Art. A1-2 Abs. 1, 2
-Art. A1-2 Abs. 1, 3
-Art. A1-2 Abs. 1, 4
-Art. A1-2 Abs. 1, 5
-Art. A1-2 Abs. 1, 6
-Art. A1-2 Abs. 1, 7
-Art. A1-2 Abs. 1, 8
-Art. A1-2 Abs. 1, 9
+Art. A1-2 Abs. 1,
+1
+Art. A1-2 Abs. 1,
+2
+Art. A1-2 Abs. 1,
+3
+Art. A1-2 Abs. 1,
+4
+Art. A1-2 Abs. 1,
+5
+Art. A1-2 Abs. 1,
+6
+Art. A1-2 Abs. 1,
+7
+Art. A1-2 Abs. 1,
+8
+Art. A1-2 Abs. 1,
+9
 Art. A1-2 Abs. 2,
 16
 Art. A1-4 Abs. 1
-Art. A1-4 Abs. 1, 1
-Art. A1-4 Abs. 1, 2
-Art. A1-4 Abs. 1, 3
-Art. A1-4 Abs. 1, 4
-Art. A1-4 Abs. 1, 5
-Art. A1-4 Abs. 1, 6
-Art. A1-4 Abs. 1, 7
-Art. A1-4 Abs. 1, 8
-Art. A1-4 Abs. 1, 9
+Art. A1-4 Abs. 1,
+1
+Art. A1-4 Abs. 1,
+2
+Art. A1-4 Abs. 1,
+3
+Art. A1-4 Abs. 1,
+4
+Art. A1-4 Abs. 1,
+5
+Art. A1-4 Abs. 1,
+6
+Art. A1-4 Abs. 1,
+7
+Art. A1-4 Abs. 1,
+8
+
+Beschluss
+24.04.2019
+20.01.2021
+06.11.2019
+
+Inkrafttreten
+01.01.2020
+01.03.2021
+01.01.2020
+
+Änderung
+Erstfassung
+geändert
+geändert
+
+BAG-Fundstelle
+19-033
+21-006
+19-068
+
+06.11.2019
+
+01.01.2020
+
+aufgehoben
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+aufgehoben
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+06.11.2019
+
+01.01.2020
+01.01.2020
+
+geändert
+geändert
+
+19-068
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+27
+Element
+Art. A1-4 Abs. 1,
+9
 Art. A1-4 Abs. 1,
 10
 Art. A1-4 Abs. 1,
@@ -1856,181 +2205,6 @@ Art. A1-4 Abs. 1,
 16
 Art. A1-4 Abs. 1,
 17
-
-Beschluss
-24.04.2019
-06.11.2019
-
-Inkrafttreten
-01.01.2020
-01.01.2020
-
-Änderung
-Erstfassung
-geändert
-
-BAG-Fundstelle
-19-033
-19-068
-
-06.11.2019
-
-01.01.2020
-
-aufgehoben
-
-19-068
-
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-
-06.11.2019
-
-01.01.2020
-
-geändert
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-geändert
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-410.111
-Element
 Art. A1-4 Abs. 1,
 18
 Art. A1-4 Abs. 1,
@@ -2059,6 +2233,198 @@ Art. A1-4 Abs. 1,
 30
 Art. A1-4 Abs. 1,
 31
+
+410.111
+Beschluss
+06.11.2019
+
+Inkrafttreten
+01.01.2020
+
+Änderung
+geändert
+
+BAG-Fundstelle
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+410.111
+Element
 Art. A1-4 Abs. 1,
 32
 Art. A1-4 Abs. 1,
@@ -2077,198 +2443,6 @@ Art. A1-4 Abs. 1,
 39
 Art. A1-4 Abs. 1,
 40
-
-26
-Beschluss
-06.11.2019
-
-Inkrafttreten
-01.01.2020
-
-Änderung
-eingefügt
-
-BAG-Fundstelle
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-06.11.2019
-
-01.01.2020
-
-eingefügt
-
-19-068
-
-27
-Element
 Art. A1-4 Abs. 1,
 41
 Art. A1-4 Abs. 1,
@@ -2287,28 +2461,19 @@ Art. A1-5 Abs. 1,
 Art. A1-5 Abs. 1,
 14
 Art. A1-5 Abs. 2
-Art. A1-5 Abs. 3, 2
-Art. A1-5 Abs. 3, 5
+Art. A1-5 Abs. 3,
+2
+Art. A1-5 Abs. 3,
+5
 Art. A2-4 Abs. 1
-Art. A2-4 Abs. 1, 1
-Art. A2-4 Abs. 1, 2
-Art. A2-4 Abs. 1, 3
-Art. A2-4 Abs. 1, 4
-Art. A2-4 Abs. 1, 5
-Art. A2-4 Abs. 1, 6
-Art. A2-4 Abs. 1, 7
-Art. A2-4 Abs. 1, 8
-Art. A2-4 Abs. 1, 9
 Art. A2-4 Abs. 1,
-10
+1
 Art. A2-4 Abs. 1,
-11
-Art. A2-4 Abs. 2
-Art. A2-5 Abs. 3
-Art. A3-1 Abs. 1, 2
-Art. A3-1 Abs. 1, 3
+2
+Art. A2-4 Abs. 1,
+3
 
-410.111
+28
 Beschluss
 06.11.2019
 
@@ -2362,6 +2527,78 @@ eingefügt
 19-068
 
 06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+eingefügt
+
+19-068
+
+06.11.2019
 06.11.2019
 
 01.01.2020
@@ -2383,60 +2620,158 @@ eingefügt
 
 06.11.2019
 06.11.2019
+
+01.01.2020
+01.01.2020
+
+aufgehoben
+geändert
+
+19-068
+19-068
+
 06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
+
+01.01.2020
+
+aufgehoben
+
+19-068
+
 06.11.2019
 06.11.2019
 
 01.01.2020
 01.01.2020
+
+geändert
+geändert
+
+19-068
+19-068
+
+06.11.2019
+
 01.01.2020
+
+geändert
+
+19-068
+
+06.11.2019
+
 01.01.2020
+
+geändert
+
+19-068
+
+29
+Element
+Art. A2-4 Abs. 1,
+4
+Art. A2-4 Abs. 1,
+5
+Art. A2-4 Abs. 1,
+6
+Art. A2-4 Abs. 1,
+7
+Art. A2-4 Abs. 1,
+8
+Art. A2-4 Abs. 1,
+9
+Art. A2-4 Abs. 1,
+10
+Art. A2-4 Abs. 1,
+11
+Art. A2-4 Abs. 2
+Art. A2-5 Abs. 3
+Art. A3-1 Abs. 1,
+2
+Art. A3-1 Abs. 1,
+3
+
+410.111
+Beschluss
+06.11.2019
+
+Inkrafttreten
 01.01.2020
+
+Änderung
+aufgehoben
+
+BAG-Fundstelle
+19-068
+
+06.11.2019
+
 01.01.2020
+
+aufgehoben
+
+19-068
+
+06.11.2019
+
 01.01.2020
+
+aufgehoben
+
+19-068
+
+06.11.2019
+
 01.01.2020
+
+aufgehoben
+
+19-068
+
+06.11.2019
+
 01.01.2020
+
+aufgehoben
+
+19-068
+
+06.11.2019
+
 01.01.2020
+
+aufgehoben
+
+19-068
+
+06.11.2019
+
 01.01.2020
+
+aufgehoben
+
+19-068
+
+06.11.2019
+
+01.01.2020
+
+aufgehoben
+
+19-068
+
+06.11.2019
+06.11.2019
+06.11.2019
+
 01.01.2020
 01.01.2020
 01.01.2020
 
 aufgehoben
 geändert
-aufgehoben
 geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
-19-068
 19-068
 19-068
 19-068
@@ -2445,26 +2780,6 @@ aufgehoben
 
 01.01.2020
 
-aufgehoben
-
-19-068
-
-06.11.2019
-06.11.2019
-06.11.2019
-06.11.2019
-
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-aufgehoben
-geändert
-geändert
 geändert
 
-19-068
-19-068
-19-068
 19-068
