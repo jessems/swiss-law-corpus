@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.611"
 title: "Kantonale Grundbuchverordnung"
 lang: "de"
-version: "2015-01-02"
-source: "https://www.lexfind.ch/tolv/94118/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/244734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18686"
 format: "pdf"
 ---
@@ -13,17 +13,17 @@ format: "pdf"
 
 Kantonale Grundbuchverordnung
 (kGBV)
-vom 05.11.2014 (Stand 02.01.2015)
+vom 05.11.2014 (Stand 01.03.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 953 und folgende des Schweizerischen Zivilgesetzbuchs;
-eingesehen die bundesrechtliche Grundbuchverordnung vom 23. September 2011(GBV);
+eingesehen die bundesrechtliche Grundbuchverordnung vom 23. September
+2011(GBV);
 eingesehen die Artikel 66 und folgende und 184 und folgende des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 24. März 1998
 (EGZG);
-eingesehen das Gesetz über die Handänderungssteuer vom 15. März
-2012;
+eingesehen das Gesetz über die Handänderungssteuer vom 15. März 2012;
 auf Antrag des Departements für Volkswirtschaft, Energie und Raumentwicklung,
-verordnet: 1)
+verordnet:1)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -41,22 +41,21 @@ die Organisation der Grundbuchämter;
 die Grundbuchführung;
 die Grundbuchgebühren.
 
-1)
-
 In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Statuts oder
 der Funktion in gleicher Weise für Mann oder Frau.
 * Änderungstabellen am Schluss des Erlasses
+1)
 
 1
 
 211.611
 2 Organisation der Grundbuchämter
 Art. 2
+1
 
 Grundbuchkreise
 
 Für die Führung des Grundbuchs werden ein oder mehrere Kreise gebildet.
-1
 
 Die Einteilung der Kreise und der Sitz der Grundbuchämter sind im Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EGZGB) geregelt.
 2
@@ -108,8 +107,7 @@ Grundbuchverwaltersitzungen
 Das Grundbuchinspektorat führt zur Vereinheitlichung der Rechtsanwendung jährlich mindestens vier Grundbuchverwaltersitzungen durch.
 1
 
-Die Grundbuchverwalter sind verpflichtet, an den Sitzungen persönlich
-teilzunehmen.
+Die Grundbuchverwalter sind verpflichtet, an den Sitzungen persönlich teilzunehmen.
 2
 
 2
@@ -122,8 +120,7 @@ Art. 8
 
 Lokalitäten
 
-Das Grundbuchamt muss für die Öffentlichkeit zugänglich und mit Ausnahme von Ämtern der Dienststelle, in welche es einverleibt ist, räumlich
-getrennt sein.
+Das Grundbuchamt muss für die Öffentlichkeit zugänglich und mit Ausnahme von Ämtern der Dienststelle, in welche es einverleibt ist, räumlich getrennt sein.
 1
 
 Art. 9
@@ -157,9 +154,8 @@ Art. 12
 
 Haftpflicht
 
-Der Kanton versichert die Angestellten des Grundbuchinspektorats und
-der Grundbuchämter gegen Schadenersatzansprüche aus fehlerhafter
-Grundbuchführung.
+Der Kanton versichert die Angestellten des Grundbuchinspektorats und der
+Grundbuchämter gegen Schadenersatzansprüche aus fehlerhafter Grundbuchführung.
 1
 
 Mündliche Auskünfte der Angestellten des Grundbuchinspektorats und der
@@ -182,8 +178,8 @@ Art. 14
 
 Amtssprache
 
-Das Grundbuch wird in den Grundbuchkreisen des Oberwallis in deutscher Sprache und in den Grundbuchkreisen des Mittel- und Unterwallis in
-französischer Sprache geführt.
+Das Grundbuch wird in den Grundbuchkreisen des Oberwallis in deutscher
+Sprache und in den Grundbuchkreisen des Mittel- und Unterwallis in französischer Sprache geführt.
 1
 
 2
@@ -202,16 +198,17 @@ Art. 16
 
 Unterschriftsbeglaubigung
 
-Der Grundbuchverwalter und seine Vertretung haben die Befugnis, gemäss den Bestimmungen des EGZGB, Unterschriften im Zusammenhang
-mit Grundbuchanmeldungen zu beglaubigen.
+Der Grundbuchverwalter und seine Vertretung haben die Befugnis, gemäss
+den Bestimmungen des EGZGB, Unterschriften im Zusammenhang mit
+Grundbuchanmeldungen zu beglaubigen.
 1
 
 Art. 17
 
 Eigentümerregister
 
-Die Grundbuchämter führen ein Eigentümerregister im Sinne von Artikel
-11 GBV.
+Die Grundbuchämter führen ein Eigentümerregister im Sinne von Artikel 11
+GBV.
 1
 
 Art. 18
@@ -229,11 +226,11 @@ Art. 19
 
 Grundbuchanmeldungen
 
-Betrifft die Grundbuchanmeldung Grundstücke in mehreren Grundbuchkreisen, erfolgt die Anmeldung mit den Belegen in jedem betroffenen
-Grundbuchamt.
+Betrifft die Grundbuchanmeldung Grundstücke in mehreren Grundbuchkreisen, erfolgt die Anmeldung mit den Belegen in jedem betroffenen Grundbuchamt.
 1
 
-Als Beleg für den Rechtsgrundausweis hat die Urkundsperson die Urschrift und eine beglaubigte Abschrift einzureichen.
+Als Beleg für den Rechtsgrundausweis hat die Urkundsperson die Urschrift
+und eine beglaubigte Abschrift einzureichen.
 2
 
 Privaturkunden und behördliche Verfügungen sind dem Grundbuchamt im
@@ -245,7 +242,8 @@ Bei der Anmeldung durch Vertretung ist der Nachweis der Vertretungsmacht oder ei
 Personen einzureichen. Diese Unterlagen werden zusammen mit den Belegen aufbewahrt.
 4
 
-Bei Anmeldungen, in denen der Rechtsgrundausweis öffentlich beurkundet wird, sind die Urkundspersonen verpflichtet, die Anmeldungen vorzunehmen.
+Bei Anmeldungen, in denen der Rechtsgrundausweis öffentlich beurkundet
+wird, sind die Urkundspersonen verpflichtet, die Anmeldungen vorzunehmen.
 5
 
 Anmeldungsbelege müssen die betroffenen Grundstücke sowie deren
@@ -265,8 +263,8 @@ dauernde Rechte, erteilen die zuständigen Grundbuchämter die Grundstücksnumme
 1
 
 Auf dem Hauptbuchblatt wird auf die betroffene Gewässerstrecke gemäss
-Übersichtsplan hingewiesen und die Wasserrechtsverzeichnisnummer in
-die Grundstücksbeschreibung aufgenommen.
+Übersichtsplan hingewiesen und die Wasserrechtsverzeichnisnummer in die
+Grundstücksbeschreibung aufgenommen.
 2
 
 Betrifft die Grundbuchanmeldung Grundstücke in mehreren Grundbuchkreisen oder Grundstücke im selben Grundbuchkreis, erfolgt die Immatrikulation der Wasserrechtskonzession in der Gemeinde mit der grössten
@@ -277,8 +275,8 @@ Art. 21
 
 Stockwerkeigentum
 
-Die technischen Vorschriften zur Errichtung von Stockwerkeigentum sind
-in einer Weisung des Grundbuchinspektorats geregelt.
+Die technischen Vorschriften zur Errichtung von Stockwerkeigentum sind in
+einer Weisung des Grundbuchinspektorats geregelt.
 1
 
 5
@@ -293,8 +291,9 @@ oder an einem anderen sicheren Ort im Sinne von Artikel 37 Absatz 4 GBV
 aufbewahrt.
 1
 
-Die übrigen Grundbuchakten werden in den Grundbuchämtern aufbewahrt.
 2
+
+Die übrigen Grundbuchakten werden in den Grundbuchämtern aufbewahrt.
 
 Die Archivierung und das Einsichtsrecht in die Belege richten sich nach
 den gesetzlichen Bestimmungen über das Grundbuch.
@@ -304,9 +303,7 @@ Art. 23
 
 Dienstbarkeitsplan
 
-Der Grundbuchverwalter kann in Bezug auf die örtliche Lage einer Dienstbarkeit, welche sich nur auf einen Teil des Grundstücks beschränkt, die
-Darstellung auf einem Plan, der von einem Geometer unterzeichnet ist,
-verlangen.
+Der Grundbuchverwalter kann in Bezug auf die örtliche Lage einer Dienstbarkeit, welche sich nur auf einen Teil des Grundstücks beschränkt, die Darstellung auf einem Plan, der von einem Geometer unterzeichnet ist, verlangen.
 1
 
 Art. 24
@@ -322,7 +319,8 @@ Eintragung von Teilpfandrechten
 
 Werden mehrere Grundstücke für dieselbe Forderung verpfändet, ohne
 dass ein Gesamtpfand errichtet werden soll, und haben die Parteien für die
-Verteilung nichts bestimmt, so weist der Grundbuchverwalter die Anmeldung ab (Art. 113 Abs. 2 GBV).
+Verteilung nichts bestimmt, so weist der Grundbuchverwalter die Anmeldung
+ab (Art. 113 Abs. 2 GBV).
 1
 
 Art. 26
@@ -336,22 +334,24 @@ Art. 27
 
 Kantonales Grundbuch
 
-Bis zur Einführung des eidgenössischen Grundbuchs sind die bestehenden Eintragungs- und Grundpfandregister in buch- oder loseblattform weiter zu führen.
+Bis zur Einführung des eidgenössischen Grundbuchs sind die bestehenden
+Eintragungs- und Grundpfandregister in buch- oder loseblattform weiter zu
+führen.
 1
 
-6
-
-211.611
 Für die Anlage und Führung der kantonalen Transkriptions- und Grundpfandregister sind die Bestimmungen für das eidgenössische Grundbuch
 analog anwendbar.
 2
 
+6
+
+211.611
 Art. 28
 
 Elektronischer Geschäftsverkehr
 
-Die Regelung des elektronischen Geschäftsverkehrs bildet Gegenstand
-einer separaten Verordnung.
+Die Grundbuchämter sind berechtigt elektronischen Geschäftsverkehr
+durchzuführen. Die Regelung bildet Gegenstand einer separaten Verordnung. *
 1
 
 4 Grundbuchgebühren
@@ -395,19 +395,19 @@ Das Grundbuchamt kann für seine Gebühren einen Vorschuss verlangen.
 Zur Sicherung der Gebühr, kann das Grundbuchamt die Unterlagen zurückbehalten.
 2
 
-7
-
-211.611
 Die zur Vertretung berechtigte Person kann ihrerseits einen Vorschuss für
 die Gebühren verlangen.
 3
 
+7
+
+211.611
 Art. 32
 
 Verhältnismässige Gebühr
 
-Die Bemessungsgrundlage für die verhältnismässige Gebühr entspricht
-der Bemessungsgrundlage von Artikel 11 des Gesetzes über die Handänderungssteuer.
+Die Bemessungsgrundlage für die verhältnismässige Gebühr entspricht der
+Bemessungsgrundlage von Artikel 11 des Gesetzes über die Handänderungssteuer.
 1
 
 2
@@ -415,9 +415,7 @@ der Bemessungsgrundlage von Artikel 11 des Gesetzes über die Handänderungssteu
 Es werden folgende verhältnismässige Gebühren festgelegt:
 
 a)
-
 b)
-
 c)
 
 d)
@@ -426,49 +424,42 @@ e)
 
 f)
 
-Eintragung von Eigentumsrechten an Grundstücken
-2‰, mindestens 100 Franken und höchs
-tens 5'000 Franken
-Errichtung Papierschuldbrief, je Titel
-2.5‰, mindestens 100 Franken und höchstens 2'500 Franken
-Errichtung von Registerschuldbriefen sowie
-Grundpfandverschreibungen
-1‰, mindestens 10
-0 Franken und höchstens 2'500 Franken
-Erhöhung sowie Pfandauswechslung von Papierschuldbriefen
-2.5‰, mindestens 100 Franken un
-d höchstens 2'500 Franken
-Erhöhung sowie Pfandauswechslung bei Registerschuldbriefen sowie Grundpfandverschreibungen
-1‰, mindestens 100 Franken und höchstens
-2'500 Franken
-Umwandlung von Registerschuldbriefen in Papierschuldbriefe
-1.5‰, mindestens 100 Franken
+Eintragung von Eigentumsrechten an Grundstücken 2‰, mindestens 100 Franken und höchstens 5'000 Franken
+Errichtung Papierschuldbrief, je Titel 2.5‰, mindestens 100 Franken
 und höchstens 2'500 Franken
+Errichtung von Registerschuldbriefen sowie
+Grundpfandverschreibungen 1‰, mindestens 100 Franken und höchstens 2'500 Franken
+Erhöhung sowie Pfandauswechslung von Papierschuldbriefen
+2.5‰, mindestens 100 Franken und höchstens 2'500
+Franken
+Erhöhung sowie Pfandauswechslung bei Registerschuldbriefen sowie Grundpfandverschreibungen
+1‰, mindestens 100 Franken und höchstens 2'500 Franken
+Umwandlung von Registerschuldbriefen in Papierschuldbriefe 1.5‰, mindestens 100 Franken und höchstens 2'500
+Franken
 
 Bei der Berechnung der verhältnismässigen Gebühr wird die Bemessungsgrundlage auf 1'000 Franken aufgerundet.
 3
 
-Bei Anmeldungen in mehreren Grundbuchämtern gelten die Höchstbeträge pro Grundbuchamt.
+Bei Anmeldungen in mehreren Grundbuchämtern gelten die Höchstbeträge
+pro Grundbuchamt.
 4
 
-Ist der Wert der verschiedenen Grundstücke nicht angegeben, wird die
-Gebühr in jedem Grundbuchamt im Verhältnis zu den Katasterwerten aufgeteilt.
+Ist der Wert der verschiedenen Grundstücke nicht angegeben, wird die Gebühr in jedem Grundbuchamt im Verhältnis zu den Katasterwerten aufgeteilt.
 5
 
 Vorstehender Gebührentarif ist analog auf alle nicht ausdrücklich erwähnten Fälle anzuwenden.
 6
 
-8
-
-211.611
 Art. 33
 
 Feste Gebühr
 
-Eine feste Gebühr wird unabhängig von der verhältnismässigen Gebühr
-erhoben.
+Eine feste Gebühr wird unabhängig von der verhältnismässigen Gebühr erhoben.
 1
 
+8
+
+211.611
 Die feste Gebühr wird wie folgt festgesetzt und pro Anzahl Rechtsgeschäfte gemäss den Buchstaben a, b und c pauschal erhoben:
 2
 
@@ -510,13 +501,14 @@ Anmerkungen:
 3.2. Änderung, pro Anmerkung,
 4.
 Bemerkungen, pro Bemerkung,
+5.
+Namen-, Firmen-, Sitz- und Rechtsformänderungen, je Änderung;
+
 9
 
 211.611
-5.
 c)
 
-Namen-, Firmen-, Sitz- und Rechtsformänderungen, je Änderung;
 20 Franken für nachfolgende Rechtsgeschäfte:
 1.
 Stockwerkeigentum:
@@ -558,16 +550,16 @@ Auskunftserteilung und Nachforschungen
 Die einfache mündliche Auskunftserteilung ist in der Regel unentgeltlich.
 
 Die Beantwortung von Voranfragen, spezifische Nachforschungen sowie
-Korrespondenzen sind gebührenpflichtig und werden nach dem Zeitaufwand verrechnet. Die Mindestgebühr beträgt Fr. 20.-. Der Stundenansatz
-beträgt für Grundbuchmitarbeiter 70 Franken und für Grundbuchjuristen 150 Franken.
+Korrespondenzen sind gebührenpflichtig und werden nach dem Zeitaufwand
+verrechnet. Die Mindestgebühr beträgt Fr. 20.-. Der Stundenansatz beträgt
+für Grundbuchmitarbeiter 70 Franken und für Grundbuchjuristen 150 Franken.
 2
 
 Art. 36
 
 Grundbuchauszüge und Lastenverzeichnisse
 
-Für die Errichtung eines Grundbuchauszuges wird ein Betrag von 20
-Franken und zusätzlich 5 Franken für jedes weitere Blatt erhoben.
+Für die Errichtung eines Grundbuchauszuges wird ein Betrag von 20 Franken und zusätzlich 5 Franken für jedes weitere Blatt erhoben.
 1
 
 10
@@ -603,8 +595,9 @@ Art. 39
 
 Rechtsmittel
 
-Beschwerden gegen Entscheide der Grundbuchämter sind innert 30 Tagen an den Staatsrat zu richten. Das Verfahren bestimmt sich nach Artikel
-69 EGZGB.
+Beschwerden gegen Entscheide der Grundbuchämter sind innert 30 Tagen
+an den Staatsrat zu richten. Das Verfahren bestimmt sich nach Artikel 69
+EGZGB.
 1
 
 Das Grundbuchinspektorat ist im Namen der kantonalen Aufsichtsbehörde
@@ -662,18 +655,23 @@ in Kraft.
 Änderungstabelle - Nach Beschluss
 Beschluss
 05.11.2014
+23.12.2020
 
 Inkrafttreten
 02.01.2015
+01.03.2021
 
 Element
 Erlass
+Art. 28 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 Quelle Publikation
 BO/Abl. 1/2015
+RO/AGS 2020-130
 
 13
 
@@ -682,17 +680,22 @@ BO/Abl. 1/2015
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 28 Abs. 1
 
 14
 
 Beschluss
 05.11.2014
+23.12.2020
 
 Inkrafttreten
 02.01.2015
+01.03.2021
 
 Änderung
 Erstfassung
+geändert
 
 Quelle Publikation
 BO/Abl. 1/2015
+RO/AGS 2020-130
