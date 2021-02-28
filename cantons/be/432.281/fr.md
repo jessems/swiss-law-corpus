@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.281"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/130972/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200140/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23284"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures de pédagogie spécialisée (Ordonnance sur la pédagogie
 spécialisée, OPSpéc)
-du 08.05.2013 (état au 01.08.2013)
+du 08.05.2013 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 66a, alinéa 2, 74b, alinéa 3 et 84 de la loi du 11 juin 2001 sur
@@ -46,9 +46,8 @@ le régime de l’autorisation et la surveillance des écoles spécialisées.
 Art. 2
 Subsidiarité
 1
-Les subventions et les indemnités au sens de la présente ordonnance sont
-allouées uniquement si et dans la mesure où les ayants droit ou des tiers ne
-sont pas tenus d’y pourvoir.
+Les subventions et les indemnités au sens de la présente ordonnance sont allouées uniquement si et dans la mesure où les ayants droit ou des tiers ne sont
+pas tenus d’y pourvoir.
 
 1)
 
@@ -93,16 +92,14 @@ lié au handicap ou à un autre trouble
 a
 
 lorsqu’à l’âge préscolaire, il est établi que leurs possibilités de formation
-sont compromises ou qu’ils ne pourront pas suivre l’enseignement
-dispensé à l’école obligatoire sans soutien spécifique;
+sont compromises ou qu’ils ne pourront pas suivre l’enseignement dispensé à l’école obligatoire sans soutien spécifique;
 b
 lorsqu’à l’âge scolaire, leurs possibilités de formation sont compromises et
 qu’ils ne peuvent pas être scolarisés à l’école ordinaire ou ne peuvent pas
 l’être sans soutien spécifique et
 c
-lorsqu’à l’âge postscolaire jusqu’à vingt ans au plus, un soutien
-logopédique ou psychomoteur ou une scolarisation spécialisée est
-nécessaire à leur insertion scolaire ou professionnelle.
+lorsqu’à l’âge postscolaire jusqu’à vingt ans au plus, un soutien logopédique ou psychomoteur ou une scolarisation spécialisée est nécessaire à
+leur insertion scolaire ou professionnelle.
 2
 Il existe un besoin lié au handicap dans le cas d’enfants et adolescents
 a
@@ -111,8 +108,7 @@ c
 
 souffrant d’un handicap mental dont le quotient d’intelligence ne dépasse
 pas 75;
-aveugles ou atteints de graves troubles de la vue dont l’acuité visuelle
-binoculaire reste inférieure à 0,3 après correction;
+aveugles ou atteints de graves troubles de la vue dont l’acuité visuelle binoculaire reste inférieure à 0,3 après correction;
 sourds ou atteints de graves troubles de l’ouïe dont la perte d’ouïe
 moyenne de la meilleure oreille est d’au moins 30 dB dans l’audiogramme
 tonal ou d’une valeur équivalente dans l’audiogramme vocal;
@@ -123,8 +119,7 @@ tonal ou d’une valeur équivalente dans l’audiogramme vocal;
 
 d
 
-souffrant d’un lourd handicap physique ou de graves troubles de la
-perception ou de la motricité;
+souffrant d’un lourd handicap physique ou de graves troubles de la perception ou de la motricité;
 e
 atteints de graves difficultés d’élocution;
 f
@@ -132,8 +127,7 @@ atteints de graves troubles du comportement et
 g
 ne remplissant pas entièrement l’une des conditions énumérées aux
 lettres a à f, si l’on prend isolément leurs atteintes à la santé, mais ne
-pouvant pas fréquenter l’école obligatoire en raison du cumul de ces
-dernières.
+pouvant pas fréquenter l’école obligatoire en raison du cumul de ces dernières.
 3
 Un besoin de formation particulière lié à un autre trouble existe également
 lorsque les possibilités de formation sont compromises par l’entourage proche.
@@ -144,8 +138,7 @@ Relations intercantonales
 1
 La prise en charge des coûts des mesures de pédagogie spécialisée pour les
 enfants et adolescents scolarisés dans une institution située dans un autre
-canton est régie par la Convention intercantonale du 20 septembre 2002
-relative aux institutions sociales (CIIS)1).
+canton est régie par la Convention intercantonale du 20 septembre 2002 relative aux institutions sociales (CIIS)1).
 2
 
 Si ce dernier n’a pas adhéré à la CIIS, la compensation des coûts est assurée
@@ -155,8 +148,8 @@ Art. 7
 1
 La garantie de participation aux frais de l’institution de l’autre canton prévue
 par la CIIS ou par voie de convention bilatérale est octroyée par l’Office des
-personnes âgées et handicapées (OPAH) de la Direction de la santé publique
-et de la prévoyance sociale.
+personnes âgées et des personnes handicapées (OPAH) de la Direction de la
+santé, des affaires sociales et de l’intégration. *
 2
 
 Elle requiert que l’OPAH ait reconnu le droit aux prestations de pédagogie
@@ -167,38 +160,30 @@ spécialisée au sens de la présente ordonnance.
 Art. 8
 Principe
 1
-La scolarisation spécialisée est effectuée séparément dans une école
-spécialisée ou, dans des cas particuliers, sur un mode intégratif à l’école
-obligatoire.
+La scolarisation spécialisée est effectuée séparément dans une école spécialisée ou, dans des cas particuliers, sur un mode intégratif à l’école obligatoire.
+2
 
+Elle nécessite une autorisation d’autre forme de scolarisation au sens de l’article 18, alinéa 2 LEO pendant la scolarité obligatoire.
 1)
 
 RSB 862.71
 
 432.281
+3
 
 4
-
-2
-
-Elle nécessite une autorisation d’autre forme de scolarisation au sens de
-l’article 18, alinéa 2 LEO pendant la scolarité obligatoire.
-3
 
 L’OPAH pilote et finance les écoles spécialisées par contrat de prestations.
 
 Art. 9
 Objectifs d’apprentissage et plan de progression
 1
-Les objectifs de l’enseignement spécialisé s’inspirent de ceux de l’école
-obligatoire.
+Les objectifs de l’enseignement spécialisé s’inspirent de ceux de l’école obligatoire.
 2
 
-Les écoles spécialisées définissent les objectifs individuels en matière
-d’apprentissage et de prestation des différents élèves dans un plan de
-progression et prennent en considération leur niveau de développement, leur
-handicap spécifique, leurs capacités intellectuelles, sociales et émotionnelles
-ainsi que les conditions d’apprentissage.
+Les écoles spécialisées définissent les objectifs individuels en matière d’apprentissage et de prestation des différents élèves dans un plan de progression
+et prennent en considération leur niveau de développement, leur handicap spécifique, leurs capacités intellectuelles, sociales et émotionnelles ainsi que les
+conditions d’apprentissage.
 3
 
 Elles établissent au moins une fois par année un rapport d’évaluation sur les
@@ -234,50 +219,41 @@ par la législation sur l’enseignement obligatoire si l’enseignement est dis
 conformément aux plans d’études.
 2
 
-Lorsque le plan d’études sert uniquement de référence, les directives de la
-législation sur l’enseignement obligatoire font office d’indications auxquelles il
-est possible de déroger dans des cas particuliers.
-
-5
-
-432.281
-
+Lorsque le plan d’études sert uniquement de référence, les directives de la législation sur l’enseignement obligatoire font office d’indications auxquelles il est
+possible de déroger dans des cas particuliers.
 Art. 12
 2. Année scolaire
 1
 L’année scolaire commence administrativement le 1er août.
+
+5
 2
 
+432.281
 Celle de la scolarisation spécialisée compte 38 ou 39 semaines.
 
 Art. 13
 3. Horaires-blocs
 1
-Le modèle d’horaires-blocs des écoles spécialisées correspond dans la
-mesure du possible à celui de l’école obligatoire.
+Le modèle d’horaires-blocs des écoles spécialisées correspond dans la mesure du possible à celui de l’école obligatoire.
 Art. 14
 4. Autres prescriptions
 1
-La Direction de la santé publique et de la prévoyance sociale peut édicter par
-voie d’ordonnance des prescriptions sur l’étendue des leçons ainsi que de la
-taille des classes et des groupes dans l’enseignement.
+La Direction de la santé, des affaires sociales et de l’intégration peut édicter
+par voie d’ordonnance des prescriptions sur l’étendue des leçons ainsi que la
+taille des classes et des groupes dans l’enseignement. *
 
 2.2.3 Scolarisation spécialisée intégrée
 Art. 15
 Dispositions générales
 1
-Les enfants et adolescents souffrant d’un handicap mental peuvent être
-scolarisés de façon intégrative à l’école obligatoire à certaines conditions.
+Les enfants et adolescents souffrant d’un handicap mental peuvent être scolarisés de façon intégrative à l’école obligatoire à certaines conditions.
 2
 
-Les conditions de la scolarisation intégrative et l’autorisation requise sont
-régies par l’ordonnance du 19 septembre 2007 régissant les mesures
-pédagogiques particulières à l’école enfantine et à l’école obligatoire (OMPP) 1).
+Les conditions de la scolarisation intégrative et l’autorisation requise sont régies par l’ordonnance du 19 septembre 2007 régissant les mesures pédagogiques particulières à l’école enfantine et à l’école obligatoire (OMPP) 1).
 3
 
-Les enfants et adolescents restent élèves de l’école spécialisée chargée
-d’appliquer les mesures de pédagogie spécialisée durant leur scolarisation
-intégrative.
+Les enfants et adolescents restent élèves de l’école spécialisée chargée d’appliquer les mesures de pédagogie spécialisée durant leur scolarisation intégrative.
 Art. 16
 Fréquentation des cours
 1
@@ -294,7 +270,10 @@ Soutien pédagogique spécialisé
 1
 L’OPAH finance les prestations de soutien pédagogique spécialisé nécessaire
 à la scolarisation spécialisée intégrée.
+2
 
+Il charge les écoles spécialisées de fournir les prestations requises pour le
+soutien pédagogique spécialisé par contrat de prestations et autorise les leçons nécessaires sous forme de contingents.
 1)
 
 RSB 432.271.1
@@ -303,11 +282,6 @@ RSB 432.271.1
 
 6
 
-2
-
-Il charge les écoles spécialisées de fournir les prestations requises pour le
-soutien pédagogique spécialisé par contrat de prestations et autorise les
-leçons nécessaires sous forme de contingents.
 Art. 18
 2. Prestations
 1
@@ -333,8 +307,7 @@ c
 le besoin de scolarisation spécialisée est présenté;
 la scolarisation correspond au besoin de formation et
 le soutien pédagogique spécialisé est dispensé par des personnes ayant
-suivi la formation reconnue par la Conférence suisse des directeurs
-cantonaux de l’instruction publique (CDIP).
+suivi la formation reconnue par la Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP).
 2
 Le nombre maximal de leçons de soutien est fixé à l’article 18, alinéa 2.
 3
@@ -343,16 +316,13 @@ L’OPAH fixe le montant de la subvention par leçon, qu’il verse directement 
 l’école.
 4
 
-La subvention correspond au coût effectif du salaire du personnel de
-l’établissement privé, sans dépasser cependant les coûts de traitements selon
-la législation sur le statut du personnel enseignant.
+La subvention correspond au coût effectif du salaire du personnel de l’établissement privé, sans dépasser cependant les coûts de traitements selon la législation sur le statut du personnel enseignant.
 
 2.4 Mesures pédago-thérapeutiques
 Art. 20
 Dispositions générales
 1
-Sont considérées comme mesures pédago-thérapeutiques au sens de la
-présente ordonnance
+Sont considérées comme mesures pédago-thérapeutiques au sens de la présente ordonnance
 a
 b
 c
@@ -361,15 +331,16 @@ l’éducation précoce spécialisée,
 la logopédie et
 la psychomotricité.
 
+Art. 21
+Condition
+1
+L’OPAH octroie sur demande des indemnités pour des mesures pédago-thérapeutiques dispensées par des personnes ayant suivi la formation adéquate
+et reconnue par la CDIP.
+
 7
 
 432.281
 
-Art. 21
-Condition
-1
-L’OPAH octroie sur demande des indemnités pour des mesures pédagothérapeutiques dispensées par des personnes ayant suivi la formation
-adéquate et reconnue par la CDIP.
 Art. 22
 Exécution
 1
@@ -377,9 +348,8 @@ L’exécution des mesures pédago-thérapeutiques est régie par les directives
 de qualité des associations professionnelles correspondantes.
 2
 
-La Direction de la santé publique et de la prévoyance sociale peut édicter, par
-voie d’ordonnance, des prescriptions supplémentaires concernant l’exécution
-et la qualité.
+La Direction de la santé, des affaires sociales et de l’intégration peut édicter,
+par voie d’ordonnance, des prescriptions supplémentaires concernant l’exécution et la qualité. *
 Art. 23
 Education précoce spécialisée
 1
@@ -416,19 +386,18 @@ dispensé par les écoles spécialisées.
 A l’âge postscolaire, elles présentent en principe un lien matériel et temporel
 étroit avec la mesure de logopédie ou de psychomotricité exécutée durant la
 période scolaire.
-
-432.281
-
-8
-
 Art. 25
 
 Financement
 1. Principe
 1
 L’OPAH octroie des indemnités pour les mesures pédago-thérapeutiques,
-qu’il fixe sur une base tarifaire et verse directement aux fournisseurs de
-prestations.
+qu’il fixe sur une base tarifaire et verse directement aux fournisseurs de prestations.
+
+432.281
+
+8
+
 2
 
 Il pilote et finance les prestations du Service éducatif itinérant du canton de
@@ -440,9 +409,9 @@ Il finance les mesures de logopédie et de psychomotricité destinées aux
 Art. 26
 2. Conventions
 1
-La Direction de la santé publique et de la prévoyance sociale passe avec les
-associations professionnelles des thérapeutes une convention tarifaire fixant
-l’indemnité due pour les mesures pédago-thérapeutiques.
+La Direction de la santé, des affaires sociales et de l’intégration passe avec
+les associations professionnelles des thérapeutes une convention tarifaire
+fixant l’indemnité due pour les mesures pédago-thérapeutiques. *
 2
 
 Les personnes offrant des mesures pédago-thérapeutique qui ne sont pas
@@ -450,8 +419,7 @@ membres d’une association, ne peuvent pas les facturer à un tarif plus élev�
 3
 
 Il est possible de fixer des tarifs à l’heure, à la prestation ou au forfait, en
-veillant à ce qu’ils respectent les principes économiques, à ce qu’ils soient
-applicables de manière efficace et structurés selon des critères objectifs.
+veillant à ce qu’ils respectent les principes économiques, à ce qu’ils soient applicables de manière efficace et structurés selon des critères objectifs.
 4
 
 Si aucun accord n’est trouvé, les contrats tarifaires en vigueur continuent de
@@ -459,8 +427,7 @@ s’appliquer.
 Art. 27
 3. Frais incombant aux ayants droit
 1
-Les ayants droit sont tenus de payer eux-mêmes les frais des séances
-auxquelles ils n’ont pas assisté sans s’excuser.
+Les ayants droit sont tenus de payer eux-mêmes les frais des séances auxquelles ils n’ont pas assisté sans s’excuser.
 
 3 Prise en charge à caractère résidentiel
 Art. 28
@@ -475,31 +442,29 @@ Il subventionne sur demande les frais de prise en charge résidentielle hors
 foyer scolaire spécialisé des enfants et des adolescents qui en ont besoin pour
 suivre la scolarisation spécialisée ou qui, de par leur handicap, requièrent un
 hébergement pour fréquenter l’école obligatoire.
-
-9
 3
 
 a
 b
 
-432.281
 La subvention est accordée en particulier lorsqu’en raison du handicap,
 le déplacement quotidien jusqu’à l’école obligatoire ou l’école spécialisée
 adéquate la plus proche ne peut être raisonnablement exigé et
 qu’une assistance et des soins globaux sont nécessaires dans le cadre de
 la scolarisation spécialisée séparée.
 
+9
+
+432.281
+
 Art. 29
 Foyers scolaires spécialisés
 1
 L’octroi d’une contribution aux frais de prise en charge résidentielle en foyer
-scolaire spécialisé présuppose la fréquentation de l’école spécialisée
-correspondante.
+scolaire spécialisé présuppose la fréquentation de l’école spécialisée correspondante.
 2
 
-Une prolongation de la prise en charge résidentielle, afin de garantir le
-passage de l’école spécialisée à l’école obligatoire, nécessite une autorisation
-délivrée sur demande par l’OPAH et ne peut dépasser une année.
+Une prolongation de la prise en charge résidentielle, afin de garantir le passage de l’école spécialisée à l’école obligatoire, nécessite une autorisation délivrée sur demande par l’OPAH et ne peut dépasser une année.
 Art. 30
 Durée
 1
@@ -536,11 +501,6 @@ liés à leur handicap lorsqu’ils fréquentent l’école obligatoire.
 2
 Les frais sont subventionnés jusqu’à deux ans au plus tard après avoir été
 engagés.
-
-432.281
-
-10
-
 Art. 33
 Prise en charge des frais
 1
@@ -550,20 +510,22 @@ pour un trajet direct.
 
 S’il n’est pas possible d’atteindre l’école spécialisée par les transports publics,
 le coût du transport organisé par celle-ci est indemnisé.
+
+432.281
+
+10
+
 3
 
-Des subventions sont accordées pour l’utilisation d’un autre moyen de
-transport privé lorsque celui-ci est nécessaire.
+Des subventions sont accordées pour l’utilisation d’un autre moyen de transport privé lorsque celui-ci est nécessaire.
 Art. 34
 Accompagnement
 1
-Les frais de transport d’un accompagnateur ou d’une accompagnatrice
-indispensable sont également remboursés.
+Les frais de transport d’un accompagnateur ou d’une accompagnatrice indispensable sont également remboursés.
 Art. 35
 Distance
 1
-Sont remboursés tout au plus les frais de transport jusqu’à l’institution
-appropriée la plus proche.
+Sont remboursés tout au plus les frais de transport jusqu’à l’institution appropriée la plus proche.
 Art. 36
 Indemnité kilométrique
 1
@@ -571,8 +533,8 @@ L’indemnisation du transport organisé par l’école spécialisée ou du tran
 privé est calculée sur la base d’un tarif au kilomètre.
 2
 
-La Direction de la santé publique et de la prévoyance sociale fixe le tarif au
-kilomètre par voie d’ordonnance.
+La Direction de la santé, des affaires sociales et de l’intégration fixe le tarif au
+kilomètre par voie d’ordonnance. *
 3
 
 Le tarif au kilomètre pour les transports effectués par des proches ne doit pas
@@ -593,6 +555,12 @@ ou, en raison de leur handicap, à l’école obligatoire.
 Une demande n’est pas nécessaire si les repas et la prise en charge de midi
 sont assurés par l’école fréquentée et font partie intégrante de la scolarisation
 spécialisée séparée.
+Art. 38
+Financement
+1
+L’OPAH finance les frais de repas et de prise en charge au sein de l’école
+spécialisée par contrat de prestations, une participation aux frais étant prélevée
+par cette école spécialisée auprès des parents.
 1)
 
 RSB 153.011.1
@@ -601,29 +569,20 @@ RSB 153.011.1
 
 432.281
 
-Art. 38
-Financement
-1
-L’OPAH finance les frais de repas et de prise en charge au sein de l’école
-spécialisée par contrat de prestations, une participation aux frais étant prélevée
-par cette école spécialisée auprès des parents.
 2
 
 Dans les autres cas, l’OPAH verse directement un montant de sept francs par
-repas de midi aux personnes ou à l’institution qui accueillent l’enfant ou
-l’adolescent.
+repas de midi aux personnes ou à l’institution qui accueillent l’enfant ou l’adolescent.
 
 6 Procédure
 Art. 39
 Demande
 1
-Sauf cas exceptionnels où la procédure d’octroi de subventions et
-d’indemnités ou d’autorisation de mesures est ouverte d’office, une demande
-doit être déposée.
+Sauf cas exceptionnels où la procédure d’octroi de subventions et d’indemnités ou d’autorisation de mesures est ouverte d’office, une demande doit être
+déposée.
 2
 
-Elle est adressée par les ayants droit à l’OPAH au moyen de la formule
-officielle téléchargeable sur Internet.
+Elle est adressée par les ayants droit à l’OPAH au moyen de la formule officielle téléchargeable sur Internet.
 3
 
 Les rapports des médecins, des thérapeutes, des services spécialisés et
@@ -635,10 +594,8 @@ Rétroactivité
 Le droit aux prestations prend effet lors du dépôt de la demande.
 2
 
-Dans des cas exceptionnels, les subventions à la scolarisation spécialisée
-séparée et aux prestations afférentes peuvent être accordées avec effet
-rétroactif au début de l’année scolaire durant laquelle la demande a été
-déposée.
+Dans des cas exceptionnels, les subventions à la scolarisation spécialisée séparée et aux prestations afférentes peuvent être accordées avec effet rétroactif
+au début de l’année scolaire durant laquelle la demande a été déposée.
 Art. 41
 
 Examen
@@ -649,29 +606,26 @@ L’OPAH examine si les conditions d’octroi sont remplies.
 
 Ce faisant, il veille à l’indépendance de l’organe d’évaluation des besoins par
 rapport à celui d’exécution.
-
-432.281
-
-12
-
 Art. 42
 2. Procédure d’évaluation standardisée
 1
 Un rapport du service psychologique pour enfants et adolescents du canton
 de Berne, du service de pédopsychiatrie ou d’un autre service approprié sert
-de base à l’examen des demandes d’octroi de mesures de scolarisation
-spécialisée séparée ou de soutien pédagogique spécialisé dans un
-établissement privé de la scolarité obligatoire.
+de base à l’examen des demandes d’octroi de mesures de scolarisation spécialisée séparée ou de soutien pédagogique spécialisé dans un établissement
+privé de la scolarité obligatoire.
 Art. 43
 Décision
 1
-L’OPAH prend et notifie ses décisions en principe par voie de décision
-formelle.
+L’OPAH prend et notifie ses décisions en principe par voie de décision formelle.
+
+432.281
+
+12
+
 2
 
 Les décisions favorables peuvent être prises et notifiées sous une autre
-forme. Sur demande, l’OPAH est toutefois tenu de rendre une décision
-formelle.
+forme. Sur demande, l’OPAH est toutefois tenu de rendre une décision formelle.
 Art. 44
 Frais de procédure
 1
@@ -685,9 +639,7 @@ Principe
 L’OPAH délivre les autorisations d’exploiter aux écoles spécialisées.
 2
 
-Il consulte préalablement l’Office de l’enseignement préscolaire et obligatoire,
-du conseil et de l’orientation de la Direction de l’instruction publique quant aux
-aspects scolaires.
+Il consulte préalablement l’Office de l’école obligatoire et du conseil de la Direction de l’instruction publique et de la culture quant aux aspects scolaires. *
 Art. 46
 Demande
 1
@@ -695,39 +647,30 @@ La procédure d’octroi de l’autorisation est engagée moyennant le dépôt d
 demande.
 2
 
-Celle-ci est présentée par l’institution en double exemplaire sur formule
-officielle.
+Celle-ci est présentée par l’institution en double exemplaire sur formule officielle.
 Art. 47
 Conditions
 1
 La direction de l’école possède la formation nécessaire reconnue par la CDIP
 ou une formation qualifiée de suffisante par l’OPAH pour exercer son activité.
-
-13
-
-432.281
-
 2
 
-Les personnes auxquelles est confiée l’exécution des mesures scolaires,
-éducatives, pédago-thérapeutiques ou paramédicales possèdent la formation
-nécessaire reconnue par la CDIP ou par l’Office fédéral de la formation
-professionnelle et de la technologie pour exercer leur activité.
+Les personnes auxquelles est confiée l’exécution des mesures scolaires, éducatives, pédago-thérapeutiques ou paramédicales possèdent la formation nécessaire reconnue par la CDIP ou par l’Office fédéral de la formation professionnelle et de la technologie pour exercer leur activité.
 3
 
 Le contrôle médical et dentaire est garanti et, si la nature du handicap l’exige,
 il est fait appel à des spécialistes.
 4
 
-Par analogie à la législation sur l’école obligatoire, l’école dispose d’un
-règlement portant en particulier sur les absences et les dispenses.
+Par analogie à la législation sur l’école obligatoire, l’école dispose d’un règlement portant en particulier sur les absences et les dispenses.
 Art. 48
 Modifications
 1
-Les écoles spécialisées autorisées signalent à l’avance à l’OPAH les
-modifications majeures qu’elles prévoient d’effectuer dans la gestion et dans
-l’organisation de leur établissement, en particulier les changements de
-direction.
+Les écoles spécialisées autorisées signalent à l’avance à l’OPAH les modifications majeures qu’elles prévoient d’effectuer dans la gestion et dans l’organisation de leur établissement, en particulier les changements de direction.
+
+13
+
+432.281
 
 7.2 Surveillance
 Art. 49
@@ -737,14 +680,12 @@ L’OPAH exerce la surveillance des écoles spécialisées.
 2
 
 Pour les questions concernant la surveillance scolaire, il fait appel à l’Office
-de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation de la
-Direction de l’instruction publique.
+de l’école obligatoire et du conseil de la Direction de l’instruction publique et de
+la culture. *
 Art. 50
 Contrôles
 1
-L’OPAH vérifie l’application des prescriptions légales et des charges
-contenues dans les autorisations en procédant à des visites de contrôle
-régulières.
+L’OPAH vérifie l’application des prescriptions légales et des charges contenues dans les autorisations en procédant à des visites de contrôle régulières.
 2
 
 Il peut demander des rapports et ordonner que des contrôles soient effectués
@@ -758,11 +699,6 @@ Dès que le présent article entre en vigueur, l’OPAH peut rendre des décisio
 concernant l’octroi de subventions ou d’indemnités ainsi que l’autorisation de
 mesures (art. 39) déployant leur effet juridique à compter de l’entrée en vigueur
 de la présente ordonnance.
-
-432.281
-
-14
-
 Art. 52
 Mise en œuvre
 1
@@ -772,8 +708,7 @@ Art. 53
 Compensation des transferts de charges
 1
 Les transferts de charges résultant des effets de la présente ordonnance sont
-opérés conformément à l’article 29b de la loi du 27 novembre 2000 sur la
-péréquation financière et la compensation des charges (LPFC) 1).
+opérés conformément à l’article 29b de la loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges (LPFC) 1).
 
 9 Dispositions finales
 Art. 54
@@ -781,13 +716,21 @@ Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
-2.
+1)
+2)
 
 Ordonnance du 19 septembre 2007 régissant les mesures pédagogiques
 particulières à l’école enfantine et à l’école obligatoire (OMPP) 2)
-Ordonnance sur les institutions pédagogiques et sociopédagogiques
-cantonales de la Direction de la santé publique et de la prévoyance
-sociale (Ordonnance sur les institutions pédagogiques, OIPS) 3)
+RSB 631.1
+RSB 432.271.1
+
+432.281
+2.
+
+14
+
+Ordonnance sur les institutions pédagogiques et sociopédagogiques cantonales de la Direction de la santé publique et de la prévoyance sociale
+(Ordonnance sur les institutions pédagogiques, OIPS) 1)
 
 Art. 55
 Entrée en vigueur
@@ -801,17 +744,13 @@ L’article 51 entre en vigueur le 1er juin 2013.
 3
 
 Elle est publiée en application des articles 7 et 8 (publication extraordinaire)
-de la loi du 18 janvier 1993 sur les publications officielles (LPO) 4).
+de la loi du 18 janvier 1993 sur les publications officielles (LPO) 2).
 
 Berne, le 8 mai 2013
 
 1)
 2)
-3)
-4)
 
-RSB 631.1
-RSB 432.271.1
 RSB 862.61
 RSB 103.1
 
@@ -826,10 +765,23 @@ le chancelier: Nuspliger
 Tableau des modifications par date de décision
 Décision
 08.05.2013
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.06.2013
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Elément
 
@@ -838,10 +790,31 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 7 al. 1
+Art. 14 al. 1
+Art. 22 al. 2
+Art. 26 al. 1
+Art. 36 al. 2
+Art. 45 al. 2
+Art. 49 al. 2
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 13-42
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 
 432.281
 
@@ -853,17 +826,51 @@ Elément
 Décision
 
 Texte législatif
+Art. 7 al. 1
+Art. 14 al. 1
+Art. 22 al. 2
+Art. 26 al. 1
+Art. 36 al. 2
+Art. 45 al. 2
+Art. 49 al. 2
 
 08.05.2013
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.06.2013
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 13-42
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
