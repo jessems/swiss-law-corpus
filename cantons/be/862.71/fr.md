@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.71"
 title: "Regierungsratsbeschluss betreffend den Beitritt des Kantons Bern zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)"
 lang: "fr"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/101800/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200124/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19799"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Arrêté du Conseil-exécutif
 concernant l'adhésion du canton de Berne à la Convention intercantonale
 relative aux institutions sociales (CIIS) *
-du 10.12.2003 (état au 01.06.2019)
+du 10.12.2003 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 61, alinéa 2 de la loi du 11 juin 2001 sur l'aide sociale (LASoc 1)),
@@ -37,8 +37,8 @@ L'adhésion porte sur tous les domaines mentionnés à l'article 2, alinéa 1 de
 convention.
 Art. 3
 1
-L'Office des personnes âgées et handicapées de la SAP est désigné comme
-office de liaison au sens de l'article 10 de la convention.
+L'Office des personnes âgées et des personnes handicapées de la DSSI est
+désigné comme office de liaison au sens de l'article 10 de la convention. *
 Art. 4
 1
 Les Directions dressent une liste des institutions relevant de leur compétence
@@ -60,8 +60,9 @@ ROB 19-025
 Art. 5
 1
 Les directives édictées par le comité de la Conférence de la convention
-conformément à l'article 9, lettre g) CIIS sont publiées sous forme de renvoi
-dans le Recueil officiel des lois bernoises sur avis de la SAP.
+conformément à l'article 9, alinéa 1, lettre g de la convention sont publiées
+sous forme de renvoi dans le Recueil officiel des lois bernoises sur avis de la
+DSSI. *
 Art. 6
 1
 Le canton de Berne dénonce son affiliation à la Convention intercantonale du
@@ -91,9 +92,13 @@ Entrée en vigueur
 
 24.04.2019
 24.04.2019
+16.12.2020
+16.12.2020
 
 01.06.2019
 01.06.2019
+01.03.2021
+01.03.2021
 
 Elément
 
@@ -105,6 +110,8 @@ Texte législatif
 Titre de l'acte législatif
 Art. 1 al. 1
 Art. 1 al. 2
+Art. 3 al. 1
+Art. 5 al. 1
 
 première version
 modifié
@@ -114,9 +121,13 @@ modifié
 
 modifié
 introduit
+modifié
+modifié
 
 19-025
 19-025
+21-001
+21-001
 
 862.71
 
@@ -142,6 +153,8 @@ Texte législatif
 Titre de l'acte législatif
 Art. 1 al. 1
 Art. 1 al. 2
+Art. 3 al. 1
+Art. 5 al. 1
 
 première version
 modifié
@@ -151,12 +164,20 @@ modifié
 
 24.04.2019
 24.04.2019
+16.12.2020
+16.12.2020
 
 01.06.2019
 01.06.2019
+01.03.2021
+01.03.2021
 
 modifié
 introduit
+modifié
+modifié
 
 19-025
 19-025
+21-001
+21-001
