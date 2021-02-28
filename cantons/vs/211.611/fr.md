@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.611"
 title: "Kantonale Grundbuchverordnung"
 lang: "fr"
-version: "2015-01-02"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.611/versions/1684/show_as_json"
+version: "2021-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.611/versions/2788/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18686"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>cantonale sur le registre foncier
 
 (OcRF)
 
-du 05.11.2014 (état 02.01.2015)
+du 05.11.2014 (état 01.03.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -189,7 +189,7 @@ ordonne:[^1]
 
 ###### Art. 28 Transactions électroniques
 
-<sup>1</sup> La réglementation concernant les transactions électroniques sera prévue dans une ordonnance séparée.
+<sup>1</sup> Les offices du registre foncier sont habilités à communiquer et à conduire des transactions par voie électronique. La réglementation est prévue dans une ordonnance séparée. \*
 
 # 4 Emoluments du registre foncier
 
@@ -348,11 +348,13 @@ RCV BO/Abl. 1/2015
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 05.11.2014 | 02.01.2015 | Acte législatif | première version | BO/Abl. 1/2015 |
+| 23.12.2020 | 01.03.2021 | Art. 28 al. 1 | modifié | RO/AGS 2020-130 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 05.11.2014 | 02.01.2015 | première version | BO/Abl. 1/2015 |
+| Art. 28 al. 1 | 23.12.2020 | 01.03.2021 | modifié | RO/AGS 2020-130 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
