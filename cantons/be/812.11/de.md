@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.11"
 title: "Spitalversorgungsgesetz"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/105574/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/201994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20147"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 812.11
 
 Spitalversorgungsgesetz (SpVG)
-vom 13.06.2013 (Stand 01.02.2019)
+vom 13.06.2013 (Stand 01.03.2021)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 41 der Kantonsverfassung 1) und gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)2),
@@ -88,7 +88,7 @@ Er regelt ihre Zusammensetzung, ihre Aufgaben und ernennt ihre Mitglieder.
 
 3
 
-Er kann durch Verordnung die Zuständigkeit zur Ernennung der Kommissionsmitglieder an die Gesundheits- und Fürsorgedirektion übertragen.
+Er kann durch Verordnung die Zuständigkeit zur Ernennung der Kommissionsmitglieder an die Gesundheits-, Sozial- und Integrationsdirektion übertragen. *
 Art. 5
 Ombudsstelle
 1
@@ -100,7 +100,8 @@ Art. 6
 Versorgungsplanung
 1. Inhalt
 1
-Die Gesundheits- und Fürsorgedirektion plant die Versorgung der Bevölkerung des Kantons mit Leistungen nach Artikel 2.
+Die Gesundheits-, Sozial- und Integrationsdirektion plant die Versorgung der
+Bevölkerung des Kantons mit Leistungen nach Artikel 2. *
 2
 
 Die Versorgungsplanung legt die Versorgungsziele fest, weist den Bedarf an
@@ -146,12 +147,8 @@ Art. 9
 1
 Die Leistungsverträge regeln zusätzlich zu den Vorgaben gemäss der Staatsbeitragsgesetzgebung die allfällige Pflicht zur Zusammenarbeit mit anderen
 Leistungserbringern. *
-a* …
-b* …
-c* …
-d* …
-e* …
 2
+
 Werden Leistungsverträge mit Leistungserbringern abgeschlossen, für welche
 die Pflichten dieses Gesetzes nicht gelten, können diese vertraglich zu deren
 Erfüllung verpflichtet werden.
@@ -159,20 +156,21 @@ Art. 10
 3. Verletzung der Leistungsverträge
 1
 Verletzt ein Leistungserbringer vertragliche Pflichten, kann die zuständige
-Stelle der Gesundheits- und Fürsorgedirektion die Abgeltung nach erfolgloser
-Mahnung kürzen, einstellen oder sie samt Zins seit der Auszahlung zurückfordern.
+Stelle der Gesundheits-, Sozial- und Integrationsdirektion die Abgeltung nach
+erfolgloser Mahnung kürzen, einstellen oder sie samt Zins seit der Auszahlung
+zurückfordern. *
 2
 
 Bei schwerwiegenden Pflichtverletzungen können die Leistungsverträge fristlos gekündigt werden.
+Art. 11
+4. Betriebsveräusserung
+1
+Veräussert ein Leistungserbringer während der Laufzeit eines Leistungsvertrags seinen Betrieb, so kann die zuständige Stelle der Gesundheits-, Sozialund Integrationsdirektion den Vertrag fristlos kündigen. *
 
 812.11
 
 4
 
-Art. 11
-4. Betriebsveräusserung
-1
-Veräussert ein Leistungserbringer während der Laufzeit eines Leistungsvertrags seinen Betrieb, so kann die zuständige Stelle der Gesundheits- und Fürsorgedirektion den Vertrag fristlos kündigen.
 Art. 12
 Sicherstellung der Versorgung
 1
@@ -194,7 +192,10 @@ dies für die Sicherstellung der Versorgung notwendig ist.
 Art. 13
 Beiträge an Organisationen
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann im Rahmen der dafür bewilligten Ausgaben Beiträge an Organisationen des Spitalund Rettungswesens gewähren. Die Beiträge werden insbesondere Organisationen gewährt, die Grundlagenarbeit leisten oder Koordinationsaufgaben übernehmen.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann im Rahmen der dafür bewilligten Ausgaben Beiträge an Organisationen
+des Spital- und Rettungswesens gewähren. Die Beiträge werden insbesondere
+Organisationen gewährt, die Grundlagenarbeit leisten oder Koordinationsaufgaben übernehmen. *
 
 2 Spitalversorgung
 2.1 Allgemeines
@@ -210,15 +211,15 @@ Versorgungsbereiche
 1
 Die regionale umfassende akutstationäre Grundversorgung wird durch die
 RSZ und andere Leistungserbringer sichergestellt.
+2
+
+Die regionale umfassende psychiatrische Grundversorgung wird durch die
+Regionalen Psychiatrischen Dienste (RPD), die RSZ und andere Leistungserbringer sichergestellt.
 
 5
 
 812.11
 
-2
-
-Die regionale umfassende psychiatrische Grundversorgung wird durch die
-Regionalen Psychiatrischen Dienste (RPD), die RSZ und andere Leistungserbringer sichergestellt.
 3
 
 Die kantonsweite Versorgung mit hoch spezialisierten Spitalleistungen wird in
@@ -263,10 +264,12 @@ Zudem berücksichtigt er insbesondere
 
 a
 b
+
 1)
 
 die angebotene Sozialberatung und das Patientenmanagement nach Artikel 52,
 die angebotene Spitalseelsorge nach Artikel 53.
+
 BSG 842.11
 
 812.11
@@ -278,7 +281,7 @@ BSG 842.11
 Art. 19
 Rechtsform
 1
-Die RSZ werden als Aktiengesellschaften nach Artikel 620 ff. des Obligationenrechts (OR)2) geführt. Sie verfolgen einen öffentlichen Zweck im Sinn der
+Die RSZ werden als Aktiengesellschaften nach Artikel 620 ff. des Obligationenrechts (OR)1) geführt. Sie verfolgen einen öffentlichen Zweck im Sinn der
 Steuergesetzgebung.
 2
 
@@ -318,7 +321,7 @@ oder mehrere Direktionen delegieren.
 Er berücksichtigt bei der Wahl des Verwaltungsrats eines RSZ die regionalen
 Interessen im Rahmen der ihm zustehenden Aktionärsrechte angemessen. Die
 Mitglieder des Verwaltungsrats dürfen nicht der kantonalen Verwaltung angehören.
-2)
+1)
 
 SR 220
 
@@ -352,7 +355,7 @@ Die RSZ nutzen diese Handlungsspielräume aus.
 Art. 26
 Weitere Aufgaben und Tätigkeiten
 1
-Zusätzlich zu den Leistungsaufträgen kann die Gesundheits- und Fürsorgedirektion den RSZ durch Leistungsverträge weitere Aufgaben übertragen.
+Zusätzlich zu den Leistungsaufträgen kann die Gesundheits-, Sozial- und Integrationsdirektion den RSZ durch Leistungsverträge weitere Aufgaben übertragen. *
 2
 
 Die RSZ können weitere Tätigkeiten ausüben, wenn diese in einem sachlich
@@ -460,8 +463,7 @@ der umfassenden Grundversorgung, soweit dies für die Ausbildung, die Lehre,
 die Forschung oder die Versorgungssicherheit notwendig und wirtschaftlich ist.
 4
 
-Die Gesundheits- und Fürsorgedirektion kann den Universitätsspitälern zusätzlich zu den Leistungsaufträgen weitere Aufgaben durch Leistungsverträge
-übertragen.
+Die Gesundheits-, Sozial- und Integrationsdirektion kann den Universitätsspitälern zusätzlich zu den Leistungsaufträgen weitere Aufgaben durch Leistungsverträge übertragen. *
 5
 
 Die Universitätsspitäler können Leistungen der Lehre und der Forschung zugunsten Dritter erbringen, soweit diese Leistungen mindestens kostendeckend
@@ -538,10 +540,7 @@ Leistungsvolumens ergreifen die Leistungserbringer und die Versicherer geeignete
 Art. 42
 Beschluss des Grossen Rates
 1
-Stellt die Gesundheits- und Fürsorgedirektion in einem Versorgungsbereich
-ein medizinisch nicht gerechtfertigtes Wachstum des Leistungsvolumens fest,
-kann der Grosse Rat auf Antrag des Regierungsrates beschliessen, dass die
-Gesundheits- und Fürsorgedirektion eine Lenkungsabgabe erhebt.
+Stellt die Gesundheits-, Sozial- und Integrationsdirektion in einem Versorgungsbereich ein medizinisch nicht gerechtfertigtes Wachstum des Leistungsvolumens fest, kann der Grosse Rat auf Antrag des Regierungsrates beschliessen, dass die Gesundheits-, Sozial- und Integrationsdirektion eine Lenkungsabgabe erhebt. *
 Art. 43
 
 Lenkungsabgabe in der Akutsomatik
@@ -574,9 +573,10 @@ Summe der überschrittenen Case-Mixe.
 Art. 45
 3. Individuelle Bemessung
 1
-Die Gesundheits- und Fürsorgedirektion erhebt gegenüber einem im Kanton
-Bern gelegenen Listenspital eine Lenkungsabgabe, wenn es seinen individuellen Case-Mix des Vorjahres um mehr als 6,1 Prozent im ersten Jahr nach Inkrafttreten des Gesetzes und um mehr als 2,5 Prozent in den Folgejahren
-überschritten hat.
+Die Gesundheits-, Sozial- und Integrationsdirektion erhebt gegenüber einem
+im Kanton Bern gelegenen Listenspital eine Lenkungsabgabe, wenn es seinen
+individuellen Case-Mix des Vorjahres um mehr als 6,1 Prozent im ersten Jahr
+nach Inkrafttreten des Gesetzes und um mehr als 2,5 Prozent in den Folgejahren überschritten hat. *
 2
 
 Die Höhe der Lenkungsabgabe für das Listenspital ergibt sich proportional zu
@@ -612,9 +612,11 @@ Summe der überschrittenen Leistungsvolumen.
 Art. 48
 3. Individuelle Bemessung
 1
-Die Gesundheits- und Fürsorgedirektion erhebt gegenüber einem im Kanton
-Bern gelegenen Listenspital eine Lenkungsabgabe, wenn es sein Leistungsvolumen im ersten Jahr nach Inkrafttreten des Gesetzes um mehr als 6,1 Prozent
-und in den Folgejahren um mehr als 2,5 Prozent überschritten hat.
+Die Gesundheits-, Sozial- und Integrationsdirektion erhebt gegenüber einem
+im Kanton Bern gelegenen Listenspital eine Lenkungsabgabe, wenn es sein
+Leistungsvolumen im ersten Jahr nach Inkrafttreten des Gesetzes um mehr als
+6,1 Prozent und in den Folgejahren um mehr als 2,5 Prozent überschritten
+hat. *
 2
 
 Die Höhe der Lenkungsabgabe für das Listenspital ergibt sich proportional zu
@@ -728,14 +730,14 @@ Die Listenspitäler und Listengeburtshäuser führen ein Lebenszyklusmanagement 
 
 2
 
-Sie bringen der zuständigen Stelle der Gesundheits- und Fürsorgedirektion
-das Lebenszyklusmanagement und den Investitionskostenanteil der Abgeltung
-nach Artikel 49a KVG abzüglich den Anlagenutzungskosten zur Kenntnis.
+Sie bringen der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion das Lebenszyklusmanagement und den Investitionskostenanteil
+der Abgeltung nach Artikel 49a KVG abzüglich den Anlagenutzungskosten zur
+Kenntnis. *
 3
 
-Die Gesundheits- und Fürsorgedirektion definiert gemeinsam mit den Listenspitälern und Listengeburtshäusern die aus dem Lebenszyklusmanagement
-darzustellenden Kennzahlen, die Periodizität sowie die abzugebende Form der
-Daten.
+Die Gesundheits-, Sozial- und Integrationsdirektion definiert gemeinsam mit
+den Listenspitälern und Listengeburtshäusern die aus dem Lebenszyklusmanagement darzustellenden Kennzahlen, die Periodizität sowie die abzugebende
+Form der Daten. *
 4
 
 Das Nähere regelt der Regierungsrat durch Verordnung.
@@ -743,8 +745,8 @@ Das Nähere regelt der Regierungsrat durch Verordnung.
 Art. 57
 Sanktionen
 1
-Verletzt ein Leistungserbringer teilweise oder vollständig eine Pflicht nach Artikel 49 bis 56, erhebt die zuständige Stelle der Gesundheits- und Fürsorgedirektion ihm gegenüber für das betreffende Jahr einen Betrag nach Massgabe
-von Absatz 2 bis 5.
+Verletzt ein Leistungserbringer teilweise oder vollständig eine Pflicht nach Artikel 49 bis 56, erhebt die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion ihm gegenüber für das betreffende Jahr einen Betrag nach
+Massgabe von Absatz 2 bis 5. *
 2
 
 Bei einer Verletzung der Pflicht nach Artikel 49 entspricht der Betrag für das
@@ -766,8 +768,8 @@ b
 der Anzahl stationärer Austritte bei Leistungserbringern der Akutsomatik,
 der Anzahl stationärer Pflegetage bei Leistungserbringern der Rehabilitation oder Psychiatrie.
 5
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion passt die Beträge nach Absatz 2 und 4 jährlich dem Landesindex der Konsumentenpreise
-an.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+passt die Beträge nach Absatz 2 und 4 jährlich dem Landesindex der Konsumentenpreise an. *
 
 1)
 
@@ -789,10 +791,9 @@ Art. 59
 Abgeltung ambulanter Spitalversorgungsleistungen
 1. Zweck
 1
-Zur Förderung der ambulanten Spitalversorgung kann die Gesundheits- und
-Fürsorgedirektion im Rahmen der dafür bewilligten Ausgaben ambulante
-Spitalversorgungsleistungen der im Kanton Bern gelegenen Listenspitäler und
-Listengeburtshäuser über Leistungsverträge abgelten.
+Zur Förderung der ambulanten Spitalversorgung kann die Gesundheits-,
+Sozial- und Integrationsdirektion im Rahmen der dafür bewilligten Ausgaben
+ambulante Spitalversorgungsleistungen der im Kanton Bern gelegenen Listenspitäler und Listengeburtshäuser über Leistungsverträge abgelten. *
 2
 
 Die kantonale Abgeltung erfolgt zusätzlich zu derjenigen der Krankenversicherer.
@@ -800,7 +801,7 @@ Art. 60
 2. Voraussetzungen
 1
 Die ambulanten Spitalversorgungsleistungen können zusätzlich abgegolten
-werden, wenn die Leistung auf der kantonalen Liste der ambulanten Spitalver sorgungsleistungen nach Artikel 62 aufgeführt ist.
+werden, wenn die Leistung auf der kantonalen Liste der ambulanten Spitalversorgungsleistungen nach Artikel 62 aufgeführt ist.
 Art. 61
 3. Pauschalen
 1
@@ -808,8 +809,9 @@ Die ambulanten Spitalversorgungsleistungen werden aufgrund von Normwerten durch 
 Art. 62
 4. Ausführungsbestimmungen
 1
-Die Gesundheits- und Fürsorgedirektion definiert gemeinsam mit den Listenspitälern und Geburtshäusern die Liste der ambulanten Spitalversorgungsleistungen. Der Regierungsrat erlässt die Bemessungsregeln für die Pauschalen
-durch Verordnung.
+Die Gesundheits-, Sozial- und Integrationsdirektion definiert gemeinsam mit
+den Listenspitälern und Geburtshäusern die Liste der ambulanten Spitalversorgungsleistungen. Der Regierungsrat erlässt die Bemessungsregeln für die
+Pauschalen durch Verordnung. *
 
 17
 
@@ -821,8 +823,10 @@ Abgeltung der Leistungen der integrierten Versorgung
 1. Zweck
 1
 Zur Sicherstellung einer bedarfsgerechten und wirtschaftlichen Versorgung
-kann die Gesundheits- und Fürsorgedirektion im Rahmen der dafür bewilligten
-Ausgaben Leistungen der integrierten Versorgung der im Kanton Bern gelegenen Listenspitäler und Listengeburtshäuser über Leistungsverträge abgelten.
+kann die Gesundheits-, Sozial- und Integrationsdirektion im Rahmen der dafür
+bewilligten Ausgaben Leistungen der integrierten Versorgung der im Kanton
+Bern gelegenen Listenspitäler und Listengeburtshäuser über Leistungsverträge
+abgelten. *
 Art. 64
 2. Voraussetzungen
 1
@@ -837,9 +841,9 @@ durch Pauschalen abgegolten.
 Art. 66
 Abgeltung zusätzlicher Leistungen
 1
-Zur Verbesserung der Versorgung kann die Gesundheits- und Fürsorgedirektion im Rahmen der dafür bewilligten Ausgaben den im Kanton Bern gelegenen
-Listenspitälern und Listengeburtshäusern die Leistungen, die nicht bereits nach
-Artikel 49 KVG finanziert sind, über Leistungsverträge abgelten.
+Zur Verbesserung der Versorgung kann die Gesundheits-, Sozial- und Integrationsdirektion im Rahmen der dafür bewilligten Ausgaben den im Kanton
+Bern gelegenen Listenspitälern und Listengeburtshäusern die Leistungen, die
+nicht bereits nach Artikel 49 KVG finanziert sind, über Leistungsverträge abgelten. *
 2
 
 Sie kann insbesondere die Leistungen der Schwangerschaftsberatungsstellen
@@ -849,23 +853,23 @@ Art. 67
 Abgeltung von Vorhalteleistungen
 1. Zweck
 1
-Die Gesundheits- und Fürsorgedirektion kann im Rahmen der dafür bewilligten Ausgaben versorgungsnotwendige Vorhalteleistungen von Listenspitälern
-und Listengeburtshäusern abgelten.
+Die Gesundheits-, Sozial- und Integrationsdirektion kann im Rahmen der dafür bewilligten Ausgaben versorgungsnotwendige Vorhalteleistungen von Listenspitälern und Listengeburtshäusern abgelten. *
 Art. 68
 2. Voraussetzungen
 1
 Vorhalteleistungen können abgegolten werden, wenn sie
 a
-b
 
 trotz effizientem Betrieb nicht mit Versicherungsleistungen und Leistungen
 der Selbstzahler finanziert werden können und
-aufgrund der kantonalen Versorgungsplanung versorgungsnotwendig sind
-oder aufgrund von Verhältnissen, die sich seit der letzten Versorgungsplanung wesentlich verändert haben, versorgungsnotwendig geworden sind.
 
 812.11
+b
 
 18
+
+aufgrund der kantonalen Versorgungsplanung versorgungsnotwendig sind
+oder aufgrund von Verhältnissen, die sich seit der letzten Versorgungsplanung wesentlich verändert haben, versorgungsnotwendig geworden sind.
 
 Art. 69
 3. Pauschalen
@@ -878,9 +882,8 @@ Beiträge für Restrukturierungen
 1. Zweck
 1
 Zur Förderung von Restrukturierungen im Sinne der Versorgungsplanung
-kann die Gesundheits- und Fürsorgedirektion den im Kanton Bern gelegenen
-Listenspitälern und Listengeburtshäusern im Rahmen der dafür bewilligten
-Ausgaben Beiträge gewähren.
+kann die Gesundheits-, Sozial- und Integrationsdirektion den im Kanton Bern
+gelegenen Listenspitälern und Listengeburtshäusern im Rahmen der dafür bewilligten Ausgaben Beiträge gewähren. *
 2
 
 Beiträge können an den Umbau der Infrastruktur, an die Liquidationskosten,
@@ -931,8 +934,9 @@ Bürgschaften und Darlehen zur Sicherstellung der Liquidität
 1. Zweck
 1
 Zur Sicherstellung der Liquidität der Listenspitäler und Listengeburtshäuser
-bei Investitionen kann die Gesundheits- und Fürsorgedirektion im Rahmen der
-dafür bewilligten Ausgaben Bürgschaften nach Artikel 492 bis 512 OR und verzinsliche Darlehen gewähren.
+bei Investitionen kann die Gesundheits-, Sozial- und Integrationsdirektion im
+Rahmen der dafür bewilligten Ausgaben Bürgschaften nach Artikel 492 bis 512
+OR und verzinsliche Darlehen gewähren. *
 Art. 74
 2. Voraussetzungen
 1
@@ -960,8 +964,7 @@ Beiträge für Investitionen
 1
 Zur Ermöglichung der für die Versorgung notwendigen Investitionen, deren
 Kosten durch die pauschale Abgeltung nach Artikel 49a KVG nicht gedeckt
-sind, kann die Gesundheits- und Fürsorgedirektion den Listenspitälern und Listengeburtshäusern im Rahmen der dafür bewilligten Ausgaben Beiträge
-gewähren.
+sind, kann die Gesundheits-, Sozial- und Integrationsdirektion den Listenspitälern und Listengeburtshäusern im Rahmen der dafür bewilligten Ausgaben Beiträge gewähren. *
 Art. 77
 2. Voraussetzungen
 1
@@ -987,8 +990,7 @@ Art. 78
 Rückerstattungspflicht
 1. Voraussetzungen
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion fordert den Beitrag für Restrukturierungen nach Artikel 70 und den Beitrag für Investitionen
-nach Artikel 76 zurück, wenn die Beitragsempfängerin oder der Beitragsempfänger
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion fordert den Beitrag für Restrukturierungen nach Artikel 70 und den Beitrag für Investitionen nach Artikel 76 zurück, wenn die Beitragsempfängerin oder der Beitragsempfänger *
 a
 b
 c
@@ -1018,8 +1020,9 @@ werden.
 2.6.3 Rückgriffsrecht
 Art. 81
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion macht die nach
-Artikel 79a KVG auf den Kanton übergegangenen Ansprüche geltend.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+macht die nach Artikel 79a KVG auf den Kanton übergegangenen Ansprüche
+geltend. *
 2
 
 Sie kann die Geltendmachung vertraglich an einen Dritten übertragen und bestimmen, dass die Erbringer von Spital- und Rettungsleistungen ihre Datenlieferungspflicht nach Artikel 127 Absatz 1 Buchstabe h direkt gegenüber diesem
@@ -1051,8 +1054,8 @@ Organisation
 Der Kanton betreibt die Sanitätsnotrufzentrale.
 2
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann durch
-Leistungsvertrag einen Dritten mit dem Betrieb der Sanitätsnotrufzentrale beauftragen.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann durch Leistungsvertrag einen Dritten mit dem Betrieb der Sanitätsnotrufzentrale beauftragen. *
 3
 
 Sie kann durch Leistungsverträge Dritte mit dem Betrieb der Sanitätsnotrufzentrale für Teile des Kantonsgebiets beauftragen, soweit dies die Versorgung
@@ -1102,9 +1105,11 @@ Im Übrigen sind die Bestimmungen über die Organisation und über die Beteiligu
 3.1.3 Weitere Leistungserbringer
 Art. 87
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann durch
-Leistungsverträge weiteren inner-, ausser- oder interkantonalen Rettungsdiensten Aufgaben des Rettungswesens übertragen, insbesondere spezialisierten
-Rettungsdiensten für die Rettung zu Wasser und durch die Luft.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann durch Leistungsverträge weiteren inner-, ausser- oder interkantonalen
+Rettungsdiensten Aufgaben des Rettungswesens übertragen, insbesondere
+spezialisierten Rettungsdiensten für die Rettung zu Wasser und durch die
+Luft. *
 
 3.1.4 Kantonale Rettungsorganisation
 Art. 88
@@ -1118,7 +1123,8 @@ Der Regierungsrat kann die einheitliche Beschaffung und den einheitlichen
 Einsatz der Infrastruktur von Leistungserbringern durch Verordnung regeln.
 2
 
-Er kann diese Befugnis durch Verordnung an die Gesundheits- und Fürsorgedirektion übertragen.
+Er kann diese Befugnis durch Verordnung an die Gesundheits-, Sozial- und
+Integrationsdirektion übertragen. *
 
 23
 
@@ -1159,7 +1165,9 @@ Artikel 84, 87 und 88 sinngemäss anwendbar.
 Art. 96
 Sanktionen
 1
-Verletzt ein Leistungserbringer teilweise oder vollständig eine Pflicht nach Artikel 92, 50 oder 56, erhebt die zuständige Stelle der Gesundheits- und Fürsorgedirektion ihm gegenüber für das betreffende Jahr einen Betrag nach Massgabe von Absatz 2 bis 5.
+Verletzt ein Leistungserbringer teilweise oder vollständig eine Pflicht nach Artikel 92, 50 oder 56, erhebt die zuständige Stelle der Gesundheits-, Sozial- und
+Integrationsdirektion ihm gegenüber für das betreffende Jahr einen Betrag
+nach Massgabe von Absatz 2 bis 5. *
 
 812.11
 
@@ -1181,15 +1189,16 @@ betreffende Jahr der Anzahl Rettungseinsätze multipliziert mit maximal zwölf
 Franken.
 5
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion passt die Beträge nach Absatz 2 und 4 jährlich dem Landesindex der Konsumentenpreise
-an.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+passt die Beträge nach Absatz 2 und 4 jährlich dem Landesindex der Konsumentenpreise an. *
 
 3.4 Leistungsverträge
 Art. 97
 Abschluss
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion schliesst mit
-den Leistungserbringern des Rettungswesens Leistungsverträge ab.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+schliesst mit den Leistungserbringern des Rettungswesens Leistungsverträge
+ab. *
 Art. 98
 Inhalt
 1
@@ -1207,7 +1216,7 @@ b
 privat praktizierenden Ärztinnen und Ärzten mit Berufsausübungsbewilligung des Kantons Bern.
 2
 Die Verträge mit Dritten sind schriftlich abzuschliessen und der zuständigen
-Stelle der Gesundheits- und Fürsorgedirektion zur Kenntnis zu bringen.
+Stelle der Gesundheits-, Sozial- und Integrationsdirektion zur Kenntnis zu bringen. *
 
 25
 
@@ -1268,7 +1277,9 @@ Die Artikel 70 bis 72 sowie 76 bis 80 sind auf die Erbringer von Rettungsleistun
 4.1 Allgemeine Bestimmungen
 Art. 103
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann Massnahmen im Bereich der ärztlichen und pharmazeutischen Weiterbildung und im Bereich der Aus- und Weiterbildung in nichtuniversitären Gesundheitsberufen ergreifen, wenn die Sicherstellung des beruflichen Nachwuchses in der Spitalversorgung und im Rettungswesen gefährdet ist.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann Massnahmen im Bereich der ärztlichen und pharmazeutischen Weiterbildung und im Bereich der Aus- und Weiterbildung in nichtuniversitären Gesundheitsberufen ergreifen, wenn die Sicherstellung des beruflichen Nachwuchses
+in der Spitalversorgung und im Rettungswesen gefährdet ist. *
 2
 
 Sie kann zu diesem Zweck Leistungsverträge mit Leistungserbringern oder
@@ -1289,8 +1300,9 @@ hat.
 Art. 105
 Abgeltung
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann Leistungsverträge mit Leistungserbringern abschliessen, die durch das Medizinalberufegesetz anerkannte ärztliche oder pharmazeutische Weiterbildungen
-durchführen.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann Leistungsverträge mit Leistungserbringern abschliessen, die durch das
+MedBG anerkannte ärztliche oder pharmazeutische Weiterbildungen durchführen. *
 2
 
 Der Regierungsrat regelt die Einzelheiten zur Höhe der Abgeltung durch Verordnung. Er legt Pauschalen fest und berücksichtigt insbesondere die Arbeitsleistung, welche die in Weiterbildung stehenden Personen erbringen.
@@ -1322,9 +1334,8 @@ vom Regierungsrat bezeichneten nichtuniversitären Gesundheitsberufen.
 Art. 108
 Aus- und Weiterbildungsleistung
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion legt gegenüber
-jedem Leistungserbringer die in einem Rechnungsjahr zu erbringende Aus- und
-Weiterbildungsleistung fest. Sie stützt sich dabei auf die kantonale Versorgungsplanung und die kantonalen Vorgaben über das Ausbildungspotenzial.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion legt
+gegenüber jedem Leistungserbringer die in einem Rechnungsjahr zu erbringende Aus- und Weiterbildungsleistung fest. Sie stützt sich dabei auf die kantonale Versorgungsplanung und die kantonalen Vorgaben über das Ausbildungspotenzial. *
 2
 
 Die kantonalen Vorgaben zur Berechnung des Ausbildungspotenzials des
@@ -1353,19 +1364,17 @@ durch Verordnung und macht Vorgaben zum Ausbildungspotenzial der Leistungserbrin
 Art. 109
 Abgeltung
 1
-Der Leistungserbringer meldet der zuständigen Stelle der Gesundheits- und
-Fürsorgedirektion am Ende des Rechnungsjahres für jeden nichtuniversitären
-Gesundheitsberuf die Aus- und Weiterbildungswochen, die während des Rechnungsjahres erbracht worden sind.
+Der Leistungserbringer meldet der zuständigen Stelle der Gesundheits-,
+Sozial- und Integrationsdirektion am Ende des Rechnungsjahres für jeden nichtuniversitären Gesundheitsberuf die Aus- und Weiterbildungswochen, die während des Rechnungsjahres erbracht worden sind. *
 2
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion entrichtet dem
-Leistungserbringer die Abgeltung für die im Rechnungsjahr erbrachte Aus- und
-Weiterbildungsleistung. Vergütungen für die Aus- und Weiterbildungsleistung,
-die der Leistungserbringer nach KVG erhält, werden davon abgezogen.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion entrichtet dem Leistungserbringer die Abgeltung für die im Rechnungsjahr erbrachte Aus- und Weiterbildungsleistung. Vergütungen für die Aus- und Weiterbildungsleistung, die der Leistungserbringer nach KVG erhält, werden davon
+abgezogen. *
 3
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann dem Leistungserbringer während des Rechnungsjahres periodische Vorschüsse auf der
-Grundlage der festgelegten Aus- und Weiterbildungsleistung ausrichten.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann dem Leistungserbringer während des Rechnungsjahres periodische Vorschüsse auf der Grundlage der festgelegten Aus- und Weiterbildungsleistung
+ausrichten. *
 4
 
 Der Regierungsrat regelt die Einzelheiten zur Entrichtung der Abgeltung durch
@@ -1389,8 +1398,8 @@ Wird der Toleranzwert überschritten, wird auf eine Ausgleichszahlung verzichtet
 Art. 111
 Delegation
 1
-Der Regierungsrat kann seine Regelungskompetenzen im Bereich der nichtuniversitären Aus- und Weiterbildung durch Verordnung an die Gesundheits- und
-Fürsorgedirektion übertragen.
+Der Regierungsrat kann seine Regelungskompetenzen im Bereich der nichtuniversitären Aus- und Weiterbildung durch Verordnung an die Gesundheits-,
+Sozial- und Integrationsdirektion übertragen. *
 
 29
 
@@ -1401,13 +1410,11 @@ Leistungserbringer
 Art. 112
 Zweck
 1
-Zur Sicherung des beruflichen Nachwuchses in den nichtuniversitären Gesundheitsberufen kann die zuständige Stelle der Gesundheits- und Fürsorgedirektion den im Kanton Bern gelegenen Leistungserbringern Beiträge für die
-theoretische Aus- und Weiterbildung ihres Personals gewähren.
+Zur Sicherung des beruflichen Nachwuchses in den nichtuniversitären Gesundheitsberufen kann die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion den im Kanton Bern gelegenen Leistungserbringern Beiträge für die theoretische Aus- und Weiterbildung ihres Personals gewähren. *
 2
 
-Die Gesundheits- und Fürsorgedirektion erstattet dem Regierungsrat jährlich
-Bericht. Sie gibt darin insbesondere Auskunft über die Höhe der gewährten
-Beiträge.
+Die Gesundheits-, Sozial- und Integrationsdirektion erstattet dem Regierungsrat jährlich Bericht. Sie gibt darin insbesondere Auskunft über die Höhe der
+gewährten Beiträge. *
 Art. 113
 Voraussetzungen
 1
@@ -1424,10 +1431,9 @@ Weiterbildung durchführen, dem Leistungserbringer oder der beim Leistungserbrin
 Art. 115
 Modellversuche
 1
-Die Gesundheits- und Fürsorgedirektion kann Modellversuche durchführen
-oder im Rahmen der dafür bewilligten Ausgaben mit Beiträgen fördern, um
-neue oder veränderte Methoden, Konzepte, Regelungen, Formen oder Abläufe
-zu erproben
+Die Gesundheits-, Sozial- und Integrationsdirektion kann Modellversuche
+durchführen oder im Rahmen der dafür bewilligten Ausgaben mit Beiträgen fördern, um neue oder veränderte Methoden, Konzepte, Regelungen, Formen
+oder Abläufe zu erproben *
 a
 b
 
@@ -1457,7 +1463,8 @@ Die Modellversuche müssen auf die Erzielung medizinischer, versorgungstechnisch
 c
 Sie sind durch ein Controlling zu begleiten und müssen evaluiert werden.
 3
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion regelt die Modellversuche in Leistungsverträgen mit den Leistungserbringern oder mit anderen geeigneten Organisationen.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion regelt die Modellversuche in Leistungsverträgen mit den Leistungserbringern
+oder mit anderen geeigneten Organisationen. *
 4
 
 Der Finanzbedarf für die Modellversuche ist in der Versorgungsplanung oder
@@ -1472,9 +1479,8 @@ Der Regierungsrat kann zur Durchführung von Modellversuchen Versuchsverordnunge
 Art. 116
 Beiträge für medizinische Innovationen
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann den Universitätsspitälern und anderen Listenspitälern im Rahmen der dafür bewilligten
-Ausgaben Beiträge zur Förderung einzelner medizinischer Innovationen
-gewähren.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann den Universitätsspitälern und anderen Listenspitälern im Rahmen der dafür bewilligten Ausgaben Beiträge zur Förderung einzelner medizinischer Innovationen gewähren. *
 2
 
 Beiträge werden nur gewährt, wenn die Kosten der medizinischen Innovation
@@ -1510,8 +1516,8 @@ Aufsicht
 Wer Leistungen nach diesem Gesetz erbringt, ist der kantonalen Aufsicht unterstellt.
 2
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion überprüft periodisch, ob die Leistungserbringer die gesetzlichen Voraussetzungen für ihre
-Tätigkeit erfüllen.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+überprüft periodisch, ob die Leistungserbringer die gesetzlichen Voraussetzungen für ihre Tätigkeit erfüllen. *
 Art. 119
 Betriebsbewilligung
 1
@@ -1519,8 +1525,7 @@ Wer Leistungen nach diesem Gesetz erbringt, bedarf einer Betriebsbewilligung.
 Art. 120
 Spitäler und Geburtshäuser
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion erteilt die
-Betriebsbewilligung für Spitäler und Geburtshäuser, wenn der Leistungserbringer
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion erteilt die Betriebsbewilligung für Spitäler und Geburtshäuser, wenn der Leistungserbringer *
 a
 b
 c
@@ -1541,8 +1546,7 @@ den Nachweis einer genügenden Betriebshaftpflichtversicherung erbringt.
 Art. 121
 Rettungsdienste
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion erteilt die
-Betriebsbewilligung für Rettungsdienste, wenn der Leistungserbringer
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion erteilt die Betriebsbewilligung für Rettungsdienste, wenn der Leistungserbringer *
 a
 2)
 
@@ -1578,10 +1582,9 @@ Die Betriebsbewilligung kann teilweise, befristet oder unter Bedingungen erteilt
 Art. 123
 Entzug und Erlöschen der Betriebsbewilligung
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion entzieht eine
-Betriebsbewilligung, wenn ihre Voraussetzungen nicht mehr erfüllt sind oder
-nachträglich Tatsachen festgestellt werden, aufgrund derer sie zu verweigern
-gewesen wäre.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion entzieht eine Betriebsbewilligung, wenn ihre Voraussetzungen nicht mehr erfüllt
+sind oder nachträglich Tatsachen festgestellt werden, aufgrund derer sie zu
+verweigern gewesen wäre. *
 2
 
 Die Betriebsbewilligung erlischt mit der Aufgabe der Tätigkeit.
@@ -1590,8 +1593,9 @@ Art. 124
 
 Massnahmen gegen Inhaberinnen oder Inhaber einer Betriebsbewilligung
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann bei Verletzung betrieblicher Pflichten, Missachtung von Bedingungen oder Auflagen
-oder Verstoss gegen die Vorschriften der Spitalversorgungsgesetzgebung gegen die Inhaberin oder den Inhaber einer Betriebsbewilligung anordnen:
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann bei Verletzung betrieblicher Pflichten, Missachtung von Bedingungen oder
+Auflagen oder Verstoss gegen die Vorschriften der Spitalversorgungsgesetzgebung gegen die Inhaberin oder den Inhaber einer Betriebsbewilligung anordnen: *
 a
 b
 c
@@ -1613,17 +1617,19 @@ SR 943.02
 Art. 125
 Aufsicht durch Dritte
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann Dritte beauftragen, bei den Leistungserbringern Kontrollen im Rahmen der Aufsicht
-durchzuführen und ihr Bericht zu erstatten.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+kann Dritte beauftragen, bei den Leistungserbringern Kontrollen im Rahmen
+der Aufsicht durchzuführen und ihr Bericht zu erstatten. *
 Art. 126
 Verjährung
 1
 Die administrative Verfolgung verjährt mit Ablauf von zwei Jahren, nachdem
-die zuständige Stelle der Gesundheits- und Fürsorgedirektion vom beanstandeten Vorfall Kenntnis erhalten hat.
+die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion vom
+beanstandeten Vorfall Kenntnis erhalten hat. *
 2
 
-Die Frist wird durch jede Untersuchungs- und Prozesshandlung über den beanstandeten Vorfall unterbrochen, welche die zuständige Stelle der Gesundheits- und Fürsorgedirektion, eine Strafverfolgungsbehörde oder ein Gericht
-vornimmt.
+Die Frist wird durch jede Untersuchungs- und Prozesshandlung über den beanstandeten Vorfall unterbrochen, welche die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion, eine Strafverfolgungsbehörde oder ein
+Gericht vornimmt. *
 3
 
 Die administrative Verfolgung verjährt in jedem Fall mit Ablauf von zehn
@@ -1635,8 +1641,8 @@ Art. 127
 Datenlieferung
 1. Pflicht
 1
-Die Erbringer von Spital- und Rettungsleistungen liefern der zuständigen Stelle der Gesundheits- und Fürsorgedirektion innert angesetzter Frist alle Daten,
-die erforderlich sind für
+Die Erbringer von Spital- und Rettungsleistungen liefern der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion innert angesetzter Frist
+alle Daten, die erforderlich sind für *
 a
 
 die Planung der Spitalversorgung, die Planung des Rettungswesens und
@@ -1670,7 +1676,8 @@ Art. 128
 2. Sanktion
 1
 Liefert ein Leistungserbringer die Daten nicht oder nicht nach den Vorgaben
-des Regierungsrates, erhebt die zuständige Stelle der Gesundheits- und Fürsorgedirektion ihm gegenüber für das betreffende Jahr einen Betrag von maximal zwölf Franken multipliziert mit
+des Regierungsrates, erhebt die zuständige Stelle der Gesundheits-, Sozialund Integrationsdirektion ihm gegenüber für das betreffende Jahr einen Betrag
+von maximal zwölf Franken multipliziert mit *
 a
 b
 
@@ -1679,11 +1686,14 @@ der Anzahl stationärer Pflegetage bei Leistungserbringern der Rehabilitation od
 c
 der Anzahl Rettungseinsätze bei Leistungserbringern des Rettungswesens.
 2
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion passt den Betrag nach Absatz 1 jährlich dem Landesindex der Konsumentenpreise an.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+passt den Betrag nach Absatz 1 jährlich dem Landesindex der Konsumentenpreise an. *
 Art. 129
 Datenveröffentlichung
 1
-Die Gesundheits- und Fürsorgedirektion ist berechtigt, die nach Bundesvorgaben bei den Leistungserbringern erhobenen betriebsbezogenen Daten zu bearbeiten und so zu veröffentlichen, dass die einzelnen Leistungserbringer ersichtlich sind.
+Die Gesundheits-, Sozial- und Integrationsdirektion ist berechtigt, die nach
+Bundesvorgaben bei den Leistungserbringern erhobenen betriebsbezogenen
+Daten zu bearbeiten und so zu veröffentlichen, dass die einzelnen Leistungserbringer ersichtlich sind. *
 2
 
 Sie kann zudem in einem allgemein zugänglichen Medium folgende Daten
@@ -1698,37 +1708,35 @@ c
 den Zustand und die Refinanzierbarkeit der Infrastrukturen der Listenspitäler und Listengeburtshäuser.
 3
 Als allgemein zugängliches Medium gilt insbesondere das Internet.
-Art. 130
-Datenschutz
-1
-Leistungserbringer, denen kantonale Aufgaben übertragen sind, die Kommissionen nach Artikel 4 und die Ombudsstelle nach Artikel 5 unterstehen den Bestimmungen des kantonalen Datenschutzgesetzes vom 19. Februar 1986
-(KDSG)1).
-1)
-
-BSG 152.04
 
 35
 
 812.11
 
+Art. 130
+Datenschutz
+1
+Leistungserbringer, denen kantonale Aufgaben übertragen sind, die Kommissionen nach Artikel 4 und die Ombudsstelle nach Artikel 5 unterstehen den Bestimmungen des kantonalen Datenschutzgesetzes vom 19. Februar 1986
+(KDSG)1).
+
 9 Mitwirkungs- und Meldepflichten
 Art. 131
 Mitwirkungspflichten
 1
-Die Leistungserbringer erteilen der zuständigen Stelle der Gesundheits- und
-Fürsorgedirektion oder der von ihr beauftragten Person unentgeltlich Auskünfte, gewähren ihr unentgeltlich Einsicht in Akten, verschaffen ihr Zutritt zu den
-Grundstücken, Betrieben, Räumen sowie Einrichtungen und unterstützen sie in
-allen Belangen, soweit dies für die Erfüllung der Aufgaben des Kantons erforderlich ist.
+Die Leistungserbringer erteilen der zuständigen Stelle der Gesundheits-,
+Sozial- und Integrationsdirektion oder der von ihr beauftragten Person unentgeltlich Auskünfte, gewähren ihr unentgeltlich Einsicht in Akten, verschaffen ihr
+Zutritt zu den Grundstücken, Betrieben, Räumen sowie Einrichtungen und unterstützen sie in allen Belangen, soweit dies für die Erfüllung der Aufgaben des
+Kantons erforderlich ist. *
 2
 
 Ihre Organe und Hilfspersonen können sich gegenüber der zuständigen Stelle
-der Gesundheits- und Fürsorgedirektion oder der von ihr beauftragten Person
-nicht auf gesetzliche oder vertragliche Geheimhaltungspflichten berufen.
+der Gesundheits-, Sozial- und Integrationsdirektion oder der von ihr beauftragten Person nicht auf gesetzliche oder vertragliche Geheimhaltungspflichten
+berufen. *
 Art. 132
 Meldepflichten
 1
 Die Inhaberinnen und Inhaber von Betriebsbewilligungen des Kantons Bern
-melden der zuständigen Stelle der Gesundheits- und Fürsorgedirektion
+melden der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion *
 a
 
 wesentliche Änderungen des Betriebskonzepts, des Notfallkonzepts oder
@@ -1738,11 +1746,19 @@ unverzüglich andere wesentliche Änderungen, welche die Erfüllung von
 übertragenen öffentlichen Aufgaben beeinträchtigen könnten.
 2
 Die Inhaberinnen und Inhaber einer Betriebsbewilligung eines anderen
-Kantons melden der zuständigen Stelle der Gesundheits- und Fürsorgedirektion ihre Tätigkeit auf dem Gebiet des Kantons Bern.
+Kantons melden der zuständigen Stelle der Gesundheits-, Sozial- und Integrationsdirektion ihre Tätigkeit auf dem Gebiet des Kantons Bern. *
 3
 
 Die Gerichts- und Verwaltungsbehörden melden der zuständigen Stelle der
-Gesundheits- und Fürsorgedirektion unverzüglich Vorfälle, bei denen betriebliche Pflichten verletzt worden sein könnten.
+Gesundheits-, Sozial- und Integrationsdirektion unverzüglich Vorfälle, bei denen betriebliche Pflichten verletzt worden sein könnten. *
+
+1)
+
+BSG 152.04
+
+812.11
+
+36
 
 10 Strafbestimmungen
 Art. 133
@@ -1750,11 +1766,6 @@ Unwahre Angaben
 1
 Wer in der Absicht, eine Betriebsbewilligung zu erwirken oder ihre Einschränkung oder ihren Entzug zu verhindern, wissentlich unwahre Angaben über wesentliche Tatsachen macht oder solche Tatsachen verheimlicht, wird mit Busse
 bis 100'000 Franken bestraft.
-
-812.11
-
-36
-
 Art. 134
 Handeln als Leistungserbringer ohne Bewilligung
 1
@@ -1786,12 +1797,6 @@ Das Verwaltungsgericht beurteilt unter Vorbehalt von Artikel 117 auf Klage hin
 als einzige kantonale Instanz Streitigkeiten aus öffentlich-rechtlichen Verträgen
 aufgrund dieses Gesetzes. *
 
-12 Verrechnung von Forderungen
-Art. 138
-1
-Der Kanton kann Forderungen gegenüber dem Leistungserbringer mit Forderungen des Leistungserbringers gegenüber dem Kanton verrechnen, sofern
-beide Forderungen fällig sind und ihre Rechtsgrundlage in der Krankenversicherungs- oder Spitalversorgungsgesetzgebung haben.
-
 1)
 
 BSG 155.21
@@ -1799,6 +1804,12 @@ BSG 155.21
 37
 
 812.11
+
+12 Verrechnung von Forderungen
+Art. 138
+1
+Der Kanton kann Forderungen gegenüber dem Leistungserbringer mit Forderungen des Leistungserbringers gegenüber dem Kanton verrechnen, sofern
+beide Forderungen fällig sind und ihre Rechtsgrundlage in der Krankenversicherungs- oder Spitalversorgungsgesetzgebung haben.
 
 13 Ausgabenbewilligung
 Art. 139
@@ -1821,14 +1832,13 @@ die Abgeltung zusätzlicher Leistungen,
 die Abgeltung von Vorhalteleistungen,
 die Ausgaben für die ärztliche und pharmazeutische Weiterbildung.
 2
-Die Gesundheits- und Fürsorgedirektion beschliesst über die Verwendung
-des Rahmenkredits.
+Die Gesundheits-, Sozial- und Integrationsdirektion beschliesst über die Verwendung des Rahmenkredits. *
 3
-
-Sie bewilligt die Ausgaben für
 
 a
 b
+
+Sie bewilligt die Ausgaben für
 
 die Abgeltung der Leistungserbringer des Rettungswesens,
 die Aus- und Weiterbildung in nichtuniversitären Gesundheitsberufen.
@@ -1836,6 +1846,10 @@ die Aus- und Weiterbildung in nichtuniversitären Gesundheitsberufen.
 Die Befugnis zur Bewilligung anderer Ausgaben richtet sich nach der
 Kantonsverfassung und der Gesetzgebung über die Steuerung von Finanzen
 und Leistungen.
+
+812.11
+
+38
 
 14 Übergangsbestimmungen
 14.1 Übergang der Bezirks- und Regionalspitäler in die neuen
@@ -1854,14 +1868,6 @@ Schiedskommission
 1
 Für die Überführung der bisherigen Bezirks- und Regionalspitäler besteht
 eine fünfköpfige Schiedskommission.
-1)
-
-http://www.lexfind.ch/dtah/23464/2/
-
-812.11
-
-38
-
 2
 
 Das Verwaltungsgericht bestimmt die Präsidentin oder den Präsidenten sowie
@@ -1881,6 +1887,15 @@ Gewinnbeteiligung
 Veräussert ein RSZ bis am 31. Dezember 2015 Objekte, die von den Spitalträgerschaften nach Artikel 29 und 30a SpG übernommen worden sind, so sind
 die früheren Eigentümerinnen und Eigentümer oder an deren Stelle die an der
 entsprechenden früheren Spitalträgerschaft beteiligten Gemeinden anteilmässig an einem allfälligen Gewinn zu beteiligen.
+
+1)
+
+http://www.lexfind.ch/dtah/23464/2/
+
+39
+
+812.11
+
 Art. 143
 Baurechte
 1
@@ -1904,10 +1919,6 @@ oder den früheren Eigentümer zurückübertragen.
 2
 
 Der Boden wird unentgeltlich zurückübertragen.
-
-39
-
-812.11
 
 3
 
@@ -1935,9 +1946,14 @@ Art. 146
 Wird das Rückerwerbsrecht ausgeübt, so fallen die betroffenen Objekte an
 die Spitalträgerschaft oder die Gemeinde, die das Objekt seinerzeit dem
 Kanton übertragen hat.
+
+812.11
+
+40
+
 2
 
-Besteht die Spitalträgerschaft nicht mehr oder nicht mehr in der ursprüngli chen Zusammensetzung, so wird das Objekt den ursprünglich an der Spitalträgerschaft beteiligten Gemeinden im Verhältnis ihrer im Jahr 2005 geltenden
+Besteht die Spitalträgerschaft nicht mehr oder nicht mehr in der ursprünglichen Zusammensetzung, so wird das Objekt den ursprünglich an der Spitalträgerschaft beteiligten Gemeinden im Verhältnis ihrer im Jahr 2005 geltenden
 Beitragspflicht gegenüber der Trägerschaft zu Miteigentum übertragen.
 Art. 147
 Haftung
@@ -1957,10 +1973,6 @@ oder Ausgaben vergrössert worden sind.
 
 Die Absätze 1 und 2 sind sinngemäss anwendbar auf Gemeinden, die an einer Spitalträgerschaft nach Artikel 30a SpG beteiligt waren.
 
-812.11
-
-40
-
 14.2 Verselbstständigung der kantonalen psychiatrischen Kliniken und
 der UPD als Aktiengesellschaften
 Art. 148
@@ -1978,13 +1990,18 @@ Bis zu ihrer Verselbstständigung erheben die kantonalen psychiatrischen Klinike
 41 Prozent der Honorare aus privatärztlicher Tätigkeit.
 2
 
-Als privatärztliche Tätigkeit gilt eine Tätigkeit,
-
 a
 
+Als privatärztliche Tätigkeit gilt eine Tätigkeit,
 die eine Ärztin oder ein Arzt persönlich an stationär oder ambulant behandelten Patientinnen und Patienten der kantonalen psychiatrischen Kliniken
 oder der UPD oder im Rahmen der privaten Sprechstunde erbringt,
+
+41
+
+812.11
+
 b
+
 bei der die Infrastruktur der kantonalen psychiatrischen Kliniken oder der
 UPD in Anspruch genommen wird,
 c
@@ -2004,17 +2021,14 @@ Chefärztinnen und Chefärzten,
 leitenden Ärztinnen und leitenden Ärzten,
 Belegärztinnen und Belegärzten mit spitalexterner Praxis.
 
-41
-
-812.11
-
 14.3 Ambulante Spitalversorgungsleistungen
 Art. 150
 1
 Bis zum Vorliegen der Liste der ambulanten Spitalversorgungsleistungen und
-der Bemessungsregeln für die Pauschalen nach Artikel 62 kann die Gesundheits- und Fürsorgedirektion den im Kanton Bern gelegenen Listenspitälern
-und Listengeburtshäusern ambulante Spitalversorgungsleistungen über Leistungsverträge abgelten, wenn die ambulante Spitalversorgung nicht auf andere
-Weise sichergestellt oder weiterentwickelt werden kann und ein Verzicht unzumutbare Folgen für die Bevölkerung hätte.
+der Bemessungsregeln für die Pauschalen nach Artikel 62 kann die Gesundheits-, Sozial- und Integrationsdirektion den im Kanton Bern gelegenen Listenspitälern und Listengeburtshäusern ambulante Spitalversorgungsleistungen
+über Leistungsverträge abgelten, wenn die ambulante Spitalversorgung nicht
+auf andere Weise sichergestellt oder weiterentwickelt werden kann und ein
+Verzicht unzumutbare Folgen für die Bevölkerung hätte. *
 
 14.4 Lebenszyklusmanagement
 Art. 151
@@ -2023,6 +2037,14 @@ Bis zum Vorliegen der Definitionen zu den Kennzahlen, zur Periodizität sowie
 zur abzugebenden Form der Daten nach Artikel 56 Absatz 3 richtet sich das
 Lebenszyklusmanagement nach Artikel 11 und 12 der Einführungsverordnung
 vom 2. November 2011 zur Änderung vom 21. Dezember 2007 des Bundesgesetzes über die Krankenversicherung (EV KVG)1).
+
+1)
+
+BSG 842.111.2
+
+812.11
+
+42
 
 14.5 Weitere Übergangsbestimmungen
 Art. 152
@@ -2040,22 +2062,11 @@ Ausgaben nach Artikel 152 abgerechnet worden sind.
 
 Die bei der Auflösung allfällig noch vorhandenen Mittel werden der laufenden
 Rechnung des Kantons gutgeschrieben.
-
-1)
-2)
-
-BSG 842.111.2
-http://www.lexfind.ch/dtah/56513/2/
-
-812.11
-
-42
-
 Art. 154
 Rückerstattungspflicht
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion fordert den
-nach Artikel 31 SpVG 2005 oder nach Artikel 153 gewährten Beitrag an ein Investitionsprojekt zurück, wenn die Beitragsempfängerin oder der Beitragsempfänger
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion fordert den nach Artikel 31 SpVG 2005 oder nach Artikel 153 gewährten Beitrag
+an ein Investitionsprojekt zurück, wenn die Beitragsempfängerin oder der Beitragsempfänger *
 a
 b
 c
@@ -2085,6 +2096,14 @@ d
 In Härtefällen kann ganz oder teilweise auf eine Rückerstattung verzichtet
 werden.
 
+2)
+
+http://www.lexfind.ch/dtah/56513/2/
+
+43
+
+812.11
+
 15 Schlussbestimmungen
 Art. 155
 Ausführungsbestimmungen
@@ -2097,25 +2116,12 @@ Folgende Erlasse werden geändert:
 1.
 2.
 3.
-
-1)
-2)
-3)
+4.
 
 Steuergesetz vom 21. Mai 2000 (StG)1)
 Gesundheitsgesetz vom 2. Dezember 1984 (GesG)2)
 Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze
 über die Kranken-, die Unfall- und die Militärversicherung (EG KUMV) 3)
-BSG 661.11
-BSG 811.01
-BSG 842.11
-
-43
-
-812.11
-
-4.
-
 Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)4)
 
 Art. 157
@@ -2145,9 +2151,14 @@ Die Vizestaatsschreiberin: Aeschmann
 
 RRB Nr. 1564 vom 20. November 2013:
 Inkraftsetzung auf den 1. Januar 2014
-
+1)
+2)
+3)
 4)
 
+BSG 661.11
+BSG 811.01
+BSG 842.11
 BSG 860.1
 
 812.11
@@ -2166,6 +2177,38 @@ Beschluss
 13.06.2018
 13.06.2018
 13.06.2018
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 Inkrafttreten
 01.01.2014
@@ -2178,6 +2221,38 @@ Inkrafttreten
 01.02.2019
 01.02.2019
 01.02.2019
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Element
 Erlass
@@ -2190,6 +2265,38 @@ Art. 9 Abs. 1, e
 Art. 117 Abs. 1
 Art. 117 Abs. 2
 Art. 137 Abs. 2
+Art. 4 Abs. 3
+Art. 6 Abs. 1
+Art. 10 Abs. 1
+Art. 11 Abs. 1
+Art. 13 Abs. 1
+Art. 26 Abs. 1
+Art. 34 Abs. 4
+Art. 42 Abs. 1
+Art. 45 Abs. 1
+Art. 48 Abs. 1
+Art. 56 Abs. 2
+Art. 56 Abs. 3
+Art. 57 Abs. 1
+Art. 57 Abs. 5
+Art. 59 Abs. 1
+Art. 62 Abs. 1
+Art. 63 Abs. 1
+Art. 66 Abs. 1
+Art. 67 Abs. 1
+Art. 70 Abs. 1
+Art. 73 Abs. 1
+Art. 76 Abs. 1
+Art. 78 Abs. 1
+Art. 81 Abs. 1
+Art. 83 Abs. 2
+Art. 87 Abs. 1
+Art. 89 Abs. 2
+Art. 96 Abs. 1
+Art. 96 Abs. 5
+Art. 97 Abs. 1
+Art. 99 Abs. 2
+Art. 103 Abs. 1
 
 Änderung
 Erstfassung
@@ -2201,6 +2308,38 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -2214,68 +2353,594 @@ BAG-Fundstelle
 19-003
 19-003
 19-003
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 
 45
+Beschluss
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 812.11
+Inkrafttreten
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+
+Element
+Art. 105 Abs. 1
+Art. 108 Abs. 1
+Art. 109 Abs. 1
+Art. 109 Abs. 2
+Art. 109 Abs. 3
+Art. 111 Abs. 1
+Art. 112 Abs. 1
+Art. 112 Abs. 2
+Art. 115 Abs. 1
+Art. 115 Abs. 3
+Art. 116 Abs. 1
+Art. 118 Abs. 2
+Art. 120 Abs. 1
+Art. 121 Abs. 1
+Art. 123 Abs. 1
+Art. 124 Abs. 1
+Art. 125 Abs. 1
+Art. 126 Abs. 1
+Art. 126 Abs. 2
+Art. 127 Abs. 1
+Art. 128 Abs. 1
+Art. 128 Abs. 2
+Art. 129 Abs. 1
+Art. 131 Abs. 1
+Art. 131 Abs. 2
+Art. 132 Abs. 1
+Art. 132 Abs. 2
+Art. 132 Abs. 3
+Art. 139 Abs. 2
+Art. 150 Abs. 1
+Art. 154 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+
+812.11
+
+46
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 4 Abs. 3
+Art. 6 Abs. 1
 Art. 9 Abs. 1
 Art. 9 Abs. 1, a
 Art. 9 Abs. 1, b
 Art. 9 Abs. 1, c
 Art. 9 Abs. 1, d
 Art. 9 Abs. 1, e
-Art. 117 Abs. 1
-Art. 117 Abs. 2
-Art. 137 Abs. 2
+Art. 10 Abs. 1
+Art. 11 Abs. 1
+Art. 13 Abs. 1
+Art. 26 Abs. 1
+Art. 34 Abs. 4
+Art. 42 Abs. 1
+Art. 45 Abs. 1
+Art. 48 Abs. 1
+Art. 56 Abs. 2
+Art. 56 Abs. 3
+Art. 57 Abs. 1
+Art. 57 Abs. 5
+Art. 59 Abs. 1
+Art. 62 Abs. 1
+Art. 63 Abs. 1
+Art. 66 Abs. 1
+Art. 67 Abs. 1
+Art. 70 Abs. 1
+Art. 73 Abs. 1
+Art. 76 Abs. 1
+Art. 78 Abs. 1
+Art. 81 Abs. 1
+Art. 83 Abs. 2
+Art. 87 Abs. 1
+Art. 89 Abs. 2
+Art. 96 Abs. 1
+Art. 96 Abs. 5
+Art. 97 Abs. 1
+Art. 99 Abs. 2
+Art. 103 Abs. 1
+Art. 105 Abs. 1
+Art. 108 Abs. 1
+Art. 109 Abs. 1
 
 Beschluss
 13.06.2013
+16.12.2020
+16.12.2020
 09.09.2015
 09.09.2015
 09.09.2015
 09.09.2015
 09.09.2015
 09.09.2015
-13.06.2018
-13.06.2018
-13.06.2018
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 Inkrafttreten
 01.01.2014
+01.03.2021
+01.03.2021
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
-01.02.2019
-01.02.2019
-01.02.2019
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 geändert
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
 13-89
+21-001
+21-001
 16-079
 16-079
 16-079
 16-079
 16-079
 16-079
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+
+47
+Element
+Art. 109 Abs. 2
+Art. 109 Abs. 3
+Art. 111 Abs. 1
+Art. 112 Abs. 1
+Art. 112 Abs. 2
+Art. 115 Abs. 1
+Art. 115 Abs. 3
+Art. 116 Abs. 1
+Art. 117 Abs. 1
+Art. 117 Abs. 2
+Art. 118 Abs. 2
+Art. 120 Abs. 1
+Art. 121 Abs. 1
+Art. 123 Abs. 1
+Art. 124 Abs. 1
+Art. 125 Abs. 1
+Art. 126 Abs. 1
+Art. 126 Abs. 2
+Art. 127 Abs. 1
+Art. 128 Abs. 1
+Art. 128 Abs. 2
+Art. 129 Abs. 1
+Art. 131 Abs. 1
+Art. 131 Abs. 2
+Art. 132 Abs. 1
+Art. 132 Abs. 2
+Art. 132 Abs. 3
+Art. 137 Abs. 2
+Art. 139 Abs. 2
+Art. 150 Abs. 1
+Art. 154 Abs. 1
+
+812.11
+Beschluss
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+13.06.2018
+13.06.2018
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+13.06.2018
+16.12.2020
+16.12.2020
+16.12.2020
+
+Inkrafttreten
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.02.2019
+01.02.2019
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.02.2019
+01.03.2021
+01.03.2021
+01.03.2021
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 19-003
 19-003
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 19-003
+21-001
+21-001
+21-001
