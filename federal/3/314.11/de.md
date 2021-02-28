@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210208/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210208-de-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210301-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 8. Februar 2021)
+vom 16. Januar 2019 (Stand am 1. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -692,14 +692,13 @@ Anhang 2
 | 14003. Nichtmitführen der Bewilligung bei der Ausübung des Reisendengewerbes (Art. 14 Abs. 1 Bst. f und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]20 |
 | XV. ... |  |
 | XVI. Covid-19-Verordnung besondere Lage vom 19. Juni 2020**[^37]** |  |
-| 16001. Durchführung einer unzulässigen privaten Veranstaltung (Art. 13 Bst. d i.V.m. Art. 6 Abs. 1 und 2 Covid-19-Verordnung besondere Lage) | [tab]200 |
+| [tab]16001. Durchführung einer unzulässigen privaten Veranstaltung (Art. 13 Bst. d i.V.m. Art. 6 Abs. 2 Covid-19-Verordnung besondere Lage) | [tab]200 |
 | 16002. Teilnahme an einer unzulässigen Veranstaltung (Art. 13 Bst. d i.V.m. Art. 6 Abs. 1 und 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
 | 16003. Unbefugtes Nichttragen einer Gesichtsmaske in Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen und Aussenbereichen von Einrichtungen und Betrieben, einschliesslich Märkten, in Wartebereichen von Bahn, Bus, Tram und Seilbahnen oder in Bahnhöfen, Flughäfen oder anderen Zugangsbereichen des öffentlichen Verkehrs (Art. 13 Bst. f i.V.m. Art. 3*a* Abs. 1 und 3*b* Abs. 1 und 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
-| 16004. Sich-Aufhalten in einer Menschenansammlung im öffentlichen Raum, die mehr als 5 Personen oder mehr als die kantonal festgelegte Höchstzahl an Personen umfasst (Art. 13 Bst. g i.V.m. Art. 3*c* Abs. 1 sowie Art. 8 Abs. 1 Covid-Verordnung besondere Lage) | [tab]50 |
-| 16005. Verstoss als Gast gegen die Sitzpflicht in Restaurations- und Barbetrieben für Hotelgäste (Art. 13 Bst. h i.V.m. Art. 5*a* Abs. 2 Bst. d Ziff. 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
+| 16004. Sich-Aufhalten in einer Menschenansammlung im öffentlichen Raum, die mehr als 15 Personen oder mehr als die kantonal festgelegte Höchstzahl an Personen umfasst (Art. 13 Bst. g i.V.m. Art. 3*c* Abs. 1 sowie Art. 8 Abs. 1 Covid-19-Verordnung besondere Lage) | [tab]50 |
+| 16005. ... | [tab] |
 | 16006. Unbefugtes Nichttragen einer Gesichtsmaske an einer politischen oder zivilgesellschaftlichen Kundgebung oder einer Unterschriftensammlung (Art. 13 Bst. i i.V.m. Art. 6*c* Abs. 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
-| **XVII.****Epidemiengesetz vom 28. September 2012**[^38]**(EpG) i.V.m. <br>****Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021**[^39][tab]17001. Fehlender Nachweis einer molekularbiologischen Analyse auf <br>Sars-Cov-2 mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 7 Abs. 1 Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)[tab]200[tab]17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 und 2 <br>Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)[tab]100 [tab] | [tab] |
-| **XVII.****Epidemiengesetz vom 28. September 2012**[^40]**(EpG) i.V.m. <br>****Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021**[^41] | [tab] |
+| **XVII.****Epidemiengesetz vom 28. September 2012**[^38]**(EpG) i.V.m. <br>****Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021**[^39] | [tab] |
 | 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf <br>Sars-Cov-2 mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 7 Abs. 1 Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs) | [tab]200 |
 | [tab]17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 und 2 <br>Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs) | [tab]100 |
 
@@ -711,7 +710,7 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^42]
+...[^40]
 
 [^1]: SR 314.1
 [^2]: SR 741.01
@@ -752,6 +751,4 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^37]: SR 818.101.26
 [^38]: SR 818.101
 [^39]: SR 818.101.27
-[^40]: SR 818.101
-[^41]: SR 818.101.27
-[^42]: Die Änderungen können unter AS 2019 529 konsultiert werden.
+[^40]: Die Änderungen können unter AS 2019 529 konsultiert werden.
