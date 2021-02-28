@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordinanza del 1<sup>o</sup> ottobre 1984 sull'acquisto di fondi da parte di persone all'estero (OAFE)"
 short: "OAFE"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20080101/it/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20080101-it-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20210301/it/xml/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20210301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’acquisto di fondi da parte <br>di persone all’estero
 
 (OAFE)
 
-del 1° ottobre 1984 (Stato 1° gennaio 2008) (Stato 1° gennaio 2008)
+del 1° ottobre 1984 (Stato 1° marzo 2021) (Stato 1° marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -46,17 +46,22 @@ Per altri diritti che procurano all’acquirente una posizione analoga a quella 
 
 ###### Art. 2[^7] Persone all’estero
 
-<sup>1</sup> I cittadini degli Stati membri della Comunità europea (CE) o dell’Associazione europea di libero scambio (AELS) non sono considerati persone all’estero (art. 5 cpv. 1 lett. a LAFE) se hanno il domicilio in Svizzera giusta gli articoli 23, 24 capoverso 1, 25 e 26 del Codice civile[^8] (CC).
+<sup>1</sup>
 
-<sup>2</sup> La legittimità del domicilio presuppone inoltre un permesso per dimoranti temporanei, di dimora o di domicilio CE-AELS valido (art. 4 cpv. 1 e 5 dell’O del 23 mag. 2001[^9] sull’introduzione della libera circolazione delle persone, OLCP) per la costituzione di un domicilio.
+Non sono considerati persone all’estero (art. 5 cpv. 1 lett. a LAFE), se hanno il domicilio in Svizzera giusta gli articoli 23, 24 capoverso 1, 25 e 26 del Codice civile (CC)[^8]:
 
-<sup>3</sup> Sono considerate persone che non hanno il diritto di stabilirsi in Svizzera (art. 5 cpv. 1 lett. a<sup>bis</sup> LAFE) gli stranieri senza un permesso di domicilio valido (art. 34 della LF del 16 dicembre 2005[^10] sugli stranieri e la loro integrazione; LStrI[^11]).[^12]
+- a. i cittadini degli Stati membri dell’Unione europea (UE) o dell’Associazione europea di libero scambio (AELS);
+- b. i cittadini del Regno Unito di Gran Bretagna e Irlanda del Nord giusta l’articolo 5 capoverso 1 lettera a numero 2 LAFE.[^9]
+
+<sup>2</sup> La legittimità del domicilio presuppone inoltre un permesso per dimoranti temporanei, di dimora o di domicilio UE / AELS valido (art. 4 cpv. 1 e 5 dell’O del 23 maggio 2001[^10] sull’introduzione della libera circolazione delle persone, OLCP) per la costituzione di un domicilio.[^11]
+
+<sup>3</sup> Sono considerate persone che non hanno il diritto di stabilirsi in Svizzera (art. 5 cpv. 1 lett. a<sup>bis</sup> LAFE) gli stranieri senza un permesso di domicilio valido (art. 34 della LF del 16 dicembre 2005[^12] sugli stranieri e la loro integrazione; LStrI[^13]).[^14]
 
 <sup>4</sup> Gli stranieri che per il soggiorno conforme alla legge non necessitano di un’autorizzazione della polizia degli stranieri (art. 5 cpv. 3) sottostanno all’obbligo dell’autorizzazione per l’acquisto di fondi come gli stranieri che necessitano di un’autorizzazione della polizia degli stranieri.
 
 # Capitolo 2: Motivi per la concessione e il diniego dell’autorizzazione
 
-###### Art. 3[^13] Costruzione e locazione a titolo professionale di abitazioni
+###### Art. 3[^15] Costruzione e locazione a titolo professionale di abitazioni
 
 L’utilizzo di un fondo per la costruzione o la locazione a titolo professionale di abitazioni non appartenenti a un albergo o a un apparthotel non costituisce stabilimento d’impresa ai sensi dell’articolo 2 capoverso 2 lettera a LAFE.
 
@@ -68,15 +73,15 @@ L’utilizzo di un fondo per la costruzione o la locazione a titolo professional
 
 ###### Art. 5 Abitazione principale
 
-<sup>1</sup> Il domicilio che giustifica l’acquisto senza autorizzazione di un’abitazione principale (art. 2 cpv. 2 lett. b LAFE) è determinato dagli articoli 23, 24 capoverso 1, 25 e 26 CC[^14].[^15]
+<sup>1</sup> Il domicilio che giustifica l’acquisto senza autorizzazione di un’abitazione principale (art. 2 cpv. 2 lett. b LAFE) è determinato dagli articoli 23, 24 capoverso 1, 25 e 26 CC[^16].[^17]
 
-<sup>2</sup> La legittimità del domicilio presuppone inoltre la validità del permesso di dimora (art. 33 LStrI[^16]), oppure un’autorizzazione corrispondente.[^17]
+<sup>2</sup> La legittimità del domicilio presuppone inoltre la validità del permesso di dimora (art. 33 LStrI[^18]), oppure un’autorizzazione corrispondente.[^19]
 
 <sup>3</sup>
 
 Sono considerate al beneficio di un’autorizzazione corrispondente, quando sono d’altronde date le premesse del domicilio, le persone al servizio di:
 
-- a.[^18] beneficiari istituzionali di cui all’articolo 2 capoverso 1 della legge del 22 giugno 2007[^19] sullo Stato ospite se beneficiano di una carta di legittimazione del Dipartimento federale degli affari esteri;
+- a.[^20] beneficiari istituzionali di cui all’articolo 2 capoverso 1 della legge del 22 giugno 2007[^21] sullo Stato ospite se beneficiano di una carta di legittimazione del Dipartimento federale degli affari esteri;
 - b. uffici d’amministrazioni estere delle ferrovie, delle poste e delle dogane con sede in Svizzera (certificato di servizio).
 
 ###### Art. 6 Abitazione secondaria
@@ -87,15 +92,18 @@ Sono considerate al beneficio di un’autorizzazione corrispondente, quando sono
 
 ###### Art. 7 Apparthotel
 
-<sup>1</sup> ...[^20]
+<sup>1</sup> ...[^22]
 
-<sup>2</sup> L’esercizio alberghiero permanente (art. 10 lett. b LAFE) è assicurato se l’atto di costituzione ed il regolamento d’amministrazione e d’utilizzazione (art. 712*d* segg. CC[^21]) obbligano i comproprietari a mettere le loro unità d’abitazione a disposizione dell’esercente; le autorizzazioni accordate dovranno essere gravate degli oneri prescritti appositamente (art. 11 cpv. 2 lett. g).
+<sup>2</sup> L’esercizio alberghiero permanente (art. 10 lett. b LAFE) è assicurato se l’atto di costituzione ed il regolamento d’amministrazione e d’utilizzazione (art. 712*d* segg. CC[^23]) obbligano i comproprietari a mettere le loro unità d’abitazione a disposizione dell’esercente; le autorizzazioni accordate dovranno essere gravate degli oneri prescritti appositamente (art. 11 cpv. 2 lett. g).
 
 <sup>3</sup> Sono fatte salve le autorizzazioni necessarie per l’esercizio alberghiero giusta il diritto cantonale.
 
-###### Art. 8[^22] Acquisto di un’abitazione da parte di una persona fisica
+###### Art. 8[^24] Acquisto di un’abitazione da parte di una persona fisica
 
-È considerato acquisto di un’abitazione da parte di una persona fisica (art. 2 cpv. 2 lett. b, 7 lett. j, 8 cpv. 3 e 9 cpv. 1 lett. c e cpv. 2 LAFE) l’acquisto diretto in proprio nome e, quando si tratti di società di azionisti-inquilini costituite prima del 1° febbraio 1974, l’acquisto di quote in ragione corrispondente.
+È considerato acquisto di un’abitazione da parte di una persona fisica (art. 2 cpv. 2 lett. b, 7 lett. j n. 1 e 2, 8 cpv. 3, nonché 9 cpv. 1 lett. c e 2 LAFE):
+
+- a. l’acquisto diretto in proprio nome;
+- b. quando si tratta di società di azionisti-inquilini costituite prima del 1° febbraio 1974, l’acquisto di quote in ragione corrispondente.
 
 ###### Art. 9 Contingenti d’autorizzazioni
 
@@ -103,23 +111,23 @@ Sono considerate al beneficio di un’autorizzazione corrispondente, quando sono
 
 <sup>2</sup> Le autorizzazioni sono computate al contingente dalle autorità competenti al momento dell’assicurazione data all’alienante (autorizzazione di massima) o, qualora non ci fosse assicurazione, al momento del rilascio all’acquirente.
 
-<sup>3</sup> Le unità di contingente non utilizzate in un anno sono riportate all’anno successivo.[^23]
+<sup>3</sup> Le unità di contingente non utilizzate in un anno sono riportate all’anno successivo.[^25]
 
-<sup>4</sup> Se non vengono utilizzate nemmeno entro il 31 ottobre dell’anno successivo, l’Ufficio federale di giustizia le ripartisce fra i Cantoni che hanno esaurito il loro contingente entro tale data e che hanno richiesto l’attribuzione di unità supplementari.[^24]
+<sup>4</sup> Se non vengono utilizzate nemmeno entro il 31 ottobre dell’anno successivo, l’Ufficio federale di giustizia le ripartisce fra i Cantoni che hanno esaurito il loro contingente entro tale data e che hanno richiesto l’attribuzione di unità supplementari.[^26]
 
-<sup>5</sup> Il numero di unità supplementari attribuite ad un Cantone non può superare la metà del suo contingente annuale (allegato 1).[^25]
+<sup>5</sup> Il numero di unità supplementari attribuite ad un Cantone non può superare la metà del suo contingente annuale (allegato 1).[^27]
 
-<sup>6</sup> Se i Cantoni richiedono più unità supplementari di quante ve ne siano a disposizione, la ripartizione viene effettuata proporzionalmente ai contingenti annuali dei Cantoni richiedenti.[^26]
+<sup>6</sup> Se i Cantoni richiedono più unità supplementari di quante ve ne siano a disposizione, la ripartizione viene effettuata proporzionalmente ai contingenti annuali dei Cantoni richiedenti.[^28]
 
-<sup>7</sup> Le unità riportate all’anno successivo (cpv. 3) e le unità supplementari distribuite dall’Ufficio federale di giustizia (cpv. 4) decadono se non vengono utilizzate entro il 31 dicembre di tale anno.[^27]
+<sup>7</sup> Le unità riportate all’anno successivo (cpv. 3) e le unità supplementari distribuite dall’Ufficio federale di giustizia (cpv. 4) decadono se non vengono utilizzate entro il 31 dicembre di tale anno.[^29]
 
 ###### Art. 10 Superficie ammessa
 
-<sup>1</sup> ...[^28]
+<sup>1</sup> ...[^30]
 
-<sup>2</sup> La superficie abitabile netta delle abitazioni secondarie nel senso dell’articolo 9 capoverso 1 lettera c LAFE, delle abitazioni di vacanza e delle unità d’abitazione in apparthotel non deve superare di regola i 200 m<sup>2</sup>.[^29]
+<sup>2</sup> La superficie abitabile netta delle abitazioni secondarie nel senso dell’articolo 9 capoverso 1 lettera c LAFE, delle abitazioni di vacanza e delle unità d’abitazione in apparthotel non deve superare di regola i 200 m<sup>2</sup>.[^31]
 
-<sup>3</sup> Inoltre, per le abitazioni secondarie ai sensi dell’articolo 9 capoverso 1 lettera c LAFE e le abitazioni di vacanza che non sono costituite in proprietà per piani, la superficie totale del fondo non deve di regola eccedere i 1000 m<sup>2</sup>.[^30]
+<sup>3</sup> Inoltre, per le abitazioni secondarie ai sensi dell’articolo 9 capoverso 1 lettera c LAFE e le abitazioni di vacanza che non sono costituite in proprietà per piani, la superficie totale del fondo non deve di regola eccedere i 1000 m<sup>2</sup>.[^32]
 
 <sup>4</sup> Un successivo acquisto aggiuntivo può avvenire soltanto nei limiti della superficie ammessa.
 
@@ -127,7 +135,7 @@ Sono considerate al beneficio di un’autorizzazione corrispondente, quando sono
 
 ###### Art. 11 Condizioni e oneri
 
-<sup>1</sup> Se l’acquirente, il coniuge, il partner registrato o un suo figlio minore di 18 anni sono già proprietari di un’abitazione secondaria ai sensi dell’articolo 9 capoverso 1 lettera c LAFE, di un’abitazione di vacanza o di un’unità di abitazione in apparthotel, l’acquisto di un altro fondo di tale genere può essere autorizzato unicamente alla condizione che il primo fondo venga precedentemente alienato (art. 12 lett. d LAFE).[^31]
+<sup>1</sup> Se l’acquirente, il coniuge, il partner registrato o un suo figlio minore di 18 anni sono già proprietari di un’abitazione secondaria ai sensi dell’articolo 9 capoverso 1 lettera c LAFE, di un’abitazione di vacanza o di un’unità di abitazione in apparthotel, l’acquisto di un altro fondo di tale genere può essere autorizzato unicamente alla condizione che il primo fondo venga precedentemente alienato (art. 12 lett. d LAFE).[^33]
 
 <sup>2</sup>
 
@@ -135,9 +143,9 @@ Le autorizzazioni sono di regola subordinate almeno ai seguenti oneri da menzion
 
 - a. l’obbligo di usare il fondo permanentemente per lo scopo per cui l’acquisto è autorizzato e di chiedere il consenso dell’autorità di prima istanza per ogni modifica dello scopo d’utilizzazione;
 - b. per i terreni edificabili, l’obbligo di cominciare la costruzione entro un dato termine e di chiedere il consenso dell’autorità di prima istanza per ogni modifica rilevante dei piani di costruzione;
-- c.[^32] per i fondi che servono come investimento di capitali di assicuratori stranieri, per la previdenza in favore del personale, per scopi di utilità pubblica oppure per la costruzione di abitazioni sociali, un divieto di alienazione decennale a contare dall’acquisto;
+- c.[^34] per i fondi che servono come investimento di capitali di assicuratori stranieri, per la previdenza in favore del personale, per scopi di utilità pubblica oppure per la costruzione di abitazioni sociali, un divieto di alienazione decennale a contare dall’acquisto;
 - d. per i fondi concernenti le abitazioni sociali, il divieto all’acquirente di usare personalmente le abitazioni;
-- e.[^33] per le abitazioni secondarie ai sensi dell’articolo 9 capoverso 1 lettera c LAFE, l’obbligo di alienarle entro due anni qualora l’acquirente non le usi più come tali;
+- e.[^35] per le abitazioni secondarie ai sensi dell’articolo 9 capoverso 1 lettera c LAFE, l’obbligo di alienarle entro due anni qualora l’acquirente non le usi più come tali;
 - f. per le abitazioni di vacanza, il divieto di locarle tutto l’anno;
 - g. per gli apparthotel, l’obbligo di lasciare le unità d’abitazione agli esercenti per la gestione alberghiera in conformità con l’atto di costituzione della proprietà per piani e il regolamento di amministrazione e di utilizzazione (art. 7);
 - h. per l’acquisto di quote di società immobiliari, il divieto di alienare o costituire in pegno le quote durante il divieto di alienazione (lett. c) e l’obbligo di depositare irrevocabilmente i titoli a nome dell’acquirente presso una cassa di depositi designata dal Cantone.
@@ -156,17 +164,17 @@ Le autorizzazioni sono di regola subordinate almeno ai seguenti oneri da menzion
 
 <sup>3</sup> I Cantoni determinano la decadenza delle assicurazioni riguardanti le autorizzazioni agli alienanti (autorizzazioni di massima).
 
-<sup>4</sup> Le autorizzazioni di massima che non prevedono una scadenza decadono il 31 dicembre 2000, nella misura in cui non siano state utilizzate.[^34]
+<sup>4</sup> Le autorizzazioni di massima che non prevedono una scadenza decadono il 31 dicembre 2000, nella misura in cui non siano state utilizzate.[^36]
 
-###### Art. 13 e 14[^35]
+###### Art. 13 e 14[^37]
 
 # Capitolo 3: Autorità e procedura
 
 ###### Art. 15 Accertamento dell’obbligo dell’autorizzazione
 
-<sup>1</sup> L’acquirente chiede una decisione d’accertamento all’autorità di prima istanza quando l’obbligo dell’autorizzazione (art. 2 e 4–7 LAFE) non può essere escluso a priori (art. 17 cpv. 1 LAFE).[^36]
+<sup>1</sup> L’acquirente chiede una decisione d’accertamento all’autorità di prima istanza quando l’obbligo dell’autorizzazione (art. 2 e 4–7 LAFE) non può essere escluso a priori (art. 17 cpv. 1 LAFE).[^38]
 
-<sup>2</sup> Qualora la decisione sia di competenza di un’autorità federale (art. 7 lett. h, 16 cpv. 1 lett. a LAFE), l’acquirente invia la propria richiesta all’autorità cantonale di prima istanza a destinazione dell’autorità federale. Le procedure applicabili agli acquisti di fondi di cui al capitolo 3 della legge del 22 giugno 2007[^37] sullo Stato ospite sono disciplinate nell’ordinanza del 7 dicembre 2007[^38] sullo Stato ospite (art. 7*a* LAFE).[^39]
+<sup>2</sup> Qualora la decisione sia di competenza di un’autorità federale (art. 7 lett. h, 16 cpv. 1 lett. a LAFE), l’acquirente invia la propria richiesta all’autorità cantonale di prima istanza a destinazione dell’autorità federale. Le procedure applicabili agli acquisti di fondi di cui al capitolo 3 della legge del 22 giugno 2007[^39] sullo Stato ospite sono disciplinate nell’ordinanza del 7 dicembre 2007[^40] sullo Stato ospite (art. 7*a* LAFE).[^41]
 
 <sup>3</sup>
 
@@ -188,15 +196,15 @@ La disposizione attinente alla competenza per territorio in caso di acquisto di 
 
 ###### Art. 18 Esame e assunzione delle prove
 
-<sup>1</sup> Fatti salvi gli articoli 18*a*e 18*b*, l’ufficio del registro fondiario, l’ufficio del registro di commercio e l’autorità dell’incanto lasciano all’autorità di prima istanza, a cui rinviano il richiedente (art. 18 cpv. 1 e 2 e 19 cpv. 2 LAFE; art. 15 cpv. 3 lett. a), la cura di procedere ad un esame approfondito dell’obbligo dell’autorizzazione e, se del caso, all’assunzione delle prove.[^40]
+<sup>1</sup> Fatti salvi gli articoli 18*a*e 18*b*, l’ufficio del registro fondiario, l’ufficio del registro di commercio e l’autorità dell’incanto lasciano all’autorità di prima istanza, a cui rinviano il richiedente (art. 18 cpv. 1 e 2 e 19 cpv. 2 LAFE; art. 15 cpv. 3 lett. a), la cura di procedere ad un esame approfondito dell’obbligo dell’autorizzazione e, se del caso, all’assunzione delle prove.[^42]
 
-<sup>2</sup> I pubblici documenti fanno piena prova dei fatti che attestano se il pubblico ufficiale vi certifica d’averli verificati di persona e nulla venga ad infirmare la loro pertinenza (art. 9 CC[^41]).
+<sup>2</sup> I pubblici documenti fanno piena prova dei fatti che attestano se il pubblico ufficiale vi certifica d’averli verificati di persona e nulla venga ad infirmare la loro pertinenza (art. 9 CC[^43]).
 
-<sup>3</sup> Dichiarazioni generiche che contestano unicamente l’esistenza delle condizioni dell’obbligo dell’autorizzazione o che affermano l’adempimento delle condizioni per ottenere l’autorizzazione, non hanno in alcun caso forza probante; restano salve le dichiarazioni relative al previsto utilizzo del fondo (art. 18*a*).[^42]
+<sup>3</sup> Dichiarazioni generiche che contestano unicamente l’esistenza delle condizioni dell’obbligo dell’autorizzazione o che affermano l’adempimento delle condizioni per ottenere l’autorizzazione, non hanno in alcun caso forza probante; restano salve le dichiarazioni relative al previsto utilizzo del fondo (art. 18*a*).[^44]
 
-<sup>4</sup> Sono libri commerciali (art. 22 cpv. 3 LAFE) anche il libro delle azioni (art. 685[^43] CO[^44]), il libro delle quote (art. 790 CO) e l’elenco dei soci (art. 835 CO).
+<sup>4</sup> Sono libri commerciali (art. 22 cpv. 3 LAFE) anche il libro delle azioni (art. 685[^45] CO[^46]), il libro delle quote (art. 790 CO) e l’elenco dei soci (art. 835 CO).
 
-###### Art. 18a[^45] Esame da parte dell’ufficio del registro fondiario e dell’autorità dell’incanto
+###### Art. 18a[^47] Esame da parte dell’ufficio del registro fondiario e dell’autorità dell’incanto
 
 <sup>1</sup>
 
@@ -216,13 +224,13 @@ Nel caso di un acquisto secondo l’articolo 2 capoverso 2 lettera b LAFE (abita
 
 <sup>3</sup>
 
-Nel caso di un acquisto di un’abitazione secondaria da parte di un frontaliere nella regione del suo luogo di lavoro (art. 7 lett. j LAFE), si rinuncia al rinvio se:
+Nel caso di un acquisto di un’abitazione secondaria da parte di un frontaliere nella regione del suo luogo di lavoro (art. 7 lett. j n. 1 e 2 LAFE), si rinuncia al rinvio se:[^48]
 
-- a. l’acquirente presenta un permesso per frontalieri CE-AELS valido (art. 4 cpv. 1 OLCP[^46]);
+- a.[^49] l’acquirente presenta un permesso per frontalieri UE / AELS valido (art. 4 cpv. 1 OLCP[^50]);
 - b. l’acquirente dichiara in forma scritta di acquistare il fondo quale abitazione secondaria;
-- c. la superficie del fondo non supera i 1000 m<sup>2</sup>.[^47]
+- c. la superficie del fondo non supera i 1000 m<sup>2</sup>.[^51]
 
-###### Art. 18b[^48] Esame da parte dell’ufficio del registro di commercio
+###### Art. 18b[^52] Esame da parte dell’ufficio del registro di commercio
 
 L’ufficio del registro di commercio rinvia il richiedente all’autorità di prima istanza (art. 18 cpv. 1) di regola solamente se l’iscrizione nel registro di commercio è legata alla partecipazione di una persona all’estero ad una società senza personalità giuridica ma con capacità patrimoniale oppure ad una persona giuridica, il cui scopo effettivo è l’acquisto di fondi (art. 4 cpv. 1 lett. b ed e LAFE; art. 1 cpv. 1 lett. a e b) che non possono essere acquistati senza autorizzazione in virtù dell’articolo 2 capoverso 2 lettera a LAFE.
 
@@ -232,11 +240,11 @@ L’ufficio del registro di commercio rinvia il richiedente all’autorità di p
 
 Prima di prendere una decisione, l’autorità di prima istanza chiede il parere:
 
-- a. dell'Autorità federale di sorveglianza sui mercati finanziari[^49], quando si tratti dell’obbligo dell’autorizzazione per l’acquisto di parti di fondi di investimento immobiliari i cui certificati di partecipazione non sono negoziati regolarmente sul mercato o di parti di un patrimonio analogo (art. 4 cpv. 1 lett. c LAFE);
-- b. dell’Autorità di sorveglianza dei mercati finanziari[^50], quando si tratti dell’autorizzazione per acquisto di un fondo come investimento da parte di istituti d’assicurazione stranieri o preponderantemente in mano straniera (art. 8 cpv. 1 lett. b LAFE) o quando si tratti di revoca di oneri (art. 11 cpv. 4);
+- a. dell'Autorità federale di sorveglianza sui mercati finanziari[^53], quando si tratti dell’obbligo dell’autorizzazione per l’acquisto di parti di fondi di investimento immobiliari i cui certificati di partecipazione non sono negoziati regolarmente sul mercato o di parti di un patrimonio analogo (art. 4 cpv. 1 lett. c LAFE);
+- b. dell’Autorità di sorveglianza dei mercati finanziari[^54], quando si tratti dell’autorizzazione per acquisto di un fondo come investimento da parte di istituti d’assicurazione stranieri o preponderantemente in mano straniera (art. 8 cpv. 1 lett. b LAFE) o quando si tratti di revoca di oneri (art. 11 cpv. 4);
 - c. dell’autorità fiscale cantonale, che accerta se l’acquirente sia esente dall’imposta federale diretta per il fondo in questione, quando quest’ultimo sia utilizzato per la previdenza in favore del personale di stabilimenti d’impresa indigeni oppure per scopi d’utilità pubblica (art. 8 cpv. 1 lett. c LAFE);
 - d. dell’autorità cantonale competente, quando si tratti di un fondo che serve per la costruzione di abitazioni sociali o che è appena stato edificato con siffatte abitazioni (art. 9 cpv. 1 lett. a LAFE);
-- e.[^51] delle autorità cantonale e federale competenti quando si tratti di stabilire se esistano interessi che giustificano l’acquisto di una abitazione secondaria ai sensi dell’articolo 9 capoverso 1 lettera c LAFE.
+- e.[^55] delle autorità cantonale e federale competenti quando si tratti di stabilire se esistano interessi che giustificano l’acquisto di una abitazione secondaria ai sensi dell’articolo 9 capoverso 1 lettera c LAFE.
 
 <sup>2</sup> L’autorità di prima istanza può chiedere il parere di altre autorità federali o cantonali per accertare i fatti (art. 22 cpv. 1 e 24 cpv. 1 LAFE).
 
@@ -246,9 +254,9 @@ Prima di prendere una decisione, l’autorità di prima istanza chiede il parere
 
 La statistica sull’acquisto di fondi da parte di persone all’estero (art. 24 cpv. 3 LAFE) verte su:
 
-- a.[^52] il numero di autorizzazioni per l’acquisto di abitazioni di vacanza e unità d’abitazione in apparthotel, il luogo, il tipo di fondo, la superficie, la cittadinanza dell’acquirente ed i relativi trasferimenti di proprietà;
-- b.[^53] ...
-- c.[^54] il riacquisto svizzero di abitazioni di vacanza e unità d’abitazione in apparthotel.
+- a.[^56] il numero di autorizzazioni per l’acquisto di abitazioni di vacanza e unità d’abitazione in apparthotel, il luogo, il tipo di fondo, la superficie, la cittadinanza dell’acquirente ed i relativi trasferimenti di proprietà;
+- b.[^57] ...
+- c.[^58] il riacquisto svizzero di abitazioni di vacanza e unità d’abitazione in apparthotel.
 
 <sup>2</sup> L’ufficiale del registro fondiario comunica senza indugi e gratuitamente le relative iscrizioni all’Ufficio federale di giustizia, tramite modulo procuratogli da quest’ultimo; i Cantoni possono stabilire che le comunicazioni vengano trasmesse dalle autorità di prima istanza o dall’autorità legittimata a ricorrere.
 
@@ -266,10 +274,10 @@ La statistica sull’acquisto di fondi da parte di persone all’estero (art. 24
 
 Sono abrogate:
 
-- a. l’ordinanza del 21 dicembre 1973[^55] sull’acquisto di fondi da parte di persone all’estero;
-- b. l’ordinanza del 25 marzo 1964[^56] del Dipartimento militare federale concernente l’acquisto di fondi situati in prossimità di opere militari importanti, da parte di persone all’estero.
+- a. l’ordinanza del 21 dicembre 1973[^59] sull’acquisto di fondi da parte di persone all’estero;
+- b. l’ordinanza del 25 marzo 1964[^60] del Dipartimento militare federale concernente l’acquisto di fondi situati in prossimità di opere militari importanti, da parte di persone all’estero.
 
-<sup>2</sup> Gli oneri derivanti da autorizzazioni rilasciate conformemente al diritto previgente (DF del 23 mar. 1961[^57] sull’acquisto di fondi da parte di persone all’estero, DCF del 26 giu. 1972[^58] che vieta l’investimento di capitali stranieri in immobili svizzeri e O del 10 nov. 1976[^59] sull’acquisto di fondi in luoghi turistici da parte di persone all’estero), restano in vigore; rimangono salvi il capoverso 2 delle disposizioni finali della modifica del 30 aprile 1997[^60] e le disposizioni finali della modifica dell’8 ottobre 1999[^61] e del 14 dicembre 2001[^62] della LAFE.[^63]
+<sup>2</sup> Gli oneri derivanti da autorizzazioni rilasciate conformemente al diritto previgente (DF del 23 marzo 1961[^61] sull’acquisto di fondi da parte di persone all’estero, DCF del 26 giugno 1972[^62] che vieta l’investimento di capitali stranieri in immobili svizzeri e O del 10 novembre 1976[^63] sull’acquisto di fondi in luoghi turistici da parte di persone all’estero), restano in vigore; rimangono salvi il capoverso 2 delle disposizioni finali della modifica del 30 aprile 1997[^64] e le disposizioni finali delle modifiche dell’8 ottobre 1999[^65], del 14 dicembre 2001[^66] e del 25 settembre 2020[^67] della LAFE.[^68]
 
 ###### Art. 22 Entrata in vigore
 
@@ -356,63 +364,68 @@ Allegato 2
 [^1]: RS 211.412.41
 [^2]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
 [^3]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^4]: Nuovo testo giusta il n. 3 dell’all. all’O del 21 apr. 2004, in vigore dal 1° lug. 2004 (RU 2004 2669).
+[^4]: Nuovo testo giusta l’all. n. 3 dell’O del 21 apr. 2004, in vigore dal 1° lug. 2004 (RU 2004 2669).
 [^5]: RS 220
 [^6]: RS 221.301
 [^7]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
 [^8]: RS 210
-[^9]: [RU 2002 1729]. Ora:dell’O del 22 mag. 2002 (RS 142.203).
-[^10]: RS 142.20
-[^11]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
-[^12]: Nuovo testo giusta il n. I 2 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5627).
-[^13]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^14]: RS 210
-[^15]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
-[^16]: RS 142.20
-[^17]: Nuovo testo giusta il n. I 2 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5627).
-[^18]: Nuovo testo giusta il n. 5 dell’all. all’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
-[^19]: RS 192.12
-[^20]: Abrogato dal n. I dell’O del 10 set. 1997, con effetto dal 1° ott. 1997 (RU 1997 2122).
-[^21]: RS 210
-[^22]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
-[^23]: Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
-[^24]: Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
-[^25]: Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
+[^9]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
+[^10]: RS 142.203
+[^11]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
+[^12]: RS 142.20
+[^13]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
+[^14]: Nuovo testo giusta il n. I 2 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5627).
+[^15]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^16]: RS 210
+[^17]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
+[^18]: RS 142.20
+[^19]: Nuovo testo giusta il n. I 2 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5627).
+[^20]: Nuovo testo giusta l’all. n. 5 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
+[^21]: RS 192.12
+[^22]: Abrogato dal n. I dell’O del 10 set. 1997, con effetto dal 1° ott. 1997 (RU 1997 2122).
+[^23]: RS 210
+[^24]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
+[^25]: Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
 [^26]: Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
 [^27]: Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
-[^28]: Abrogato dal n. I dell’O del 10 set. 1997, con effetto dal 1° ott. 1997 (RU 1997 2122).
-[^29]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1635).
-[^30]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
-[^31]: Nuovo testo giusta il n. 2 dell’all. 2 all’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^32]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^33]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
-[^34]: Introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^35]: Abrogati dal n. I dell’O del 10 set. 1997, con effetto dal 1° ott. 1997 (RU 1997 2122).
-[^36]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^37]: RS 192.12
-[^38]: RS 192.121
-[^39]: Nuovo testo giusta il n. 5 dell’all. all’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
-[^40]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^41]: RS 210
-[^42]: Per. introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^43]: Ora: art. 686
-[^44]: RS 220
-[^45]: Introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^46]: [RU 2002 1729]. Ora:dell’O del 22 mag. 2002 (RS 142.203).
-[^47]: Introdotto dal n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
-[^48]: Introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^49]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^50]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^51]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
-[^52]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^53]: Abrogata dal n. I dell’O del 23 nov. 1988 (RU 1988 1998).
-[^54]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
-[^55]: [RU 1974 95 998, 1976 607 884 1746]
-[^56]: [RU 1964 314]
-[^57]: [RU 1961 213, 1965 1240, 1970 1195, 1974 83, 1977 1689 n. II, 1982 1914. RU 1984 1148 art. 37 cpv. 1]
-[^58]: [RU 1972 1238. RU 1974 95 art. 26]
-[^59]: [RU 1976 2389, 1979 806, 1980 1875, 1981 2070, 1983 1614]
-[^60]: RU 1997 2086
-[^61]: RU 2002 701
-[^62]: RU 2002 685
-[^63]: Per. introdotto dal n. I dell’O del 10 set. 1997 (RU 1997 2122). Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
+[^28]: Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
+[^29]: Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2117).
+[^30]: Abrogato dal n. I dell’O del 10 set. 1997, con effetto dal 1° ott. 1997 (RU 1997 2122).
+[^31]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1635).
+[^32]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
+[^33]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+[^34]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^35]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
+[^36]: Introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^37]: Abrogati dal n. I dell’O del 10 set. 1997, con effetto dal 1° ott. 1997 (RU 1997 2122).
+[^38]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^39]: RS 192.12
+[^40]: RS 192.121
+[^41]: Nuovo testo giusta l’all. n. 5 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
+[^42]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^43]: RS 210
+[^44]: Per. introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^45]: Ora: art. 686
+[^46]: RS 220
+[^47]: Introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^48]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
+[^49]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
+[^50]: RS 142.203
+[^51]: Introdotto dal n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
+[^52]: Introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^53]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^54]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^55]: Nuovo testo giusta il n. I dell’O del 23 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1115).
+[^56]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^57]: Abrogata dal n. I dell’O del 23 nov. 1988, con effetto dal 1° gen. 1989 (RU 1988 1998).
+[^58]: Nuovo testo giusta il n. I dell’O del 10 set. 1997, in vigore dal 1° ott. 1997 (RU 1997 2122).
+[^59]: [RU 1974 95 998, 1976 607 884 1746]
+[^60]: [RU 1964 314]
+[^61]: [RU 1961 213, 1965 1240, 1970 1195, 1974 83, 1977 1689 n. II, 1982 1914]
+[^62]: [RU 1972 1238]
+[^63]: [RU 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
+[^64]: RU 1997 2086
+[^65]: RU 2002 701
+[^66]: RU 2002 685
+[^67]: FF 2020 6959
+[^68]: Nuovo testo giusta il n. I dell’O del 20 gen. 2021, in vigore dal 1° mar. 2021 (RU 2021 87).
