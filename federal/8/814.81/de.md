@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20210101-de-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20210301-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zur Reduktion von Risiken beim Umgang <br>mit bestimmten besonders
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
 
-vom 18. Mai 2005 (Stand am 1. Januar 2021)
+vom 18. Mai 2005 (Stand am 1. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -1545,9 +1545,12 @@ Anhang 1.10
 
 <sup>2</sup> Die Aufschrift muss in mindestens zwei Amtssprachen abgefasst, gut sichtbar, leserlich und unverwischbar sein.
 
-## 4 Übergangsbestimmung zur Änderung vom 31. Oktober 2018
+## 4 Übergangsbestimmung zur Änderung vom 1. Februar 2021
 
-Stoffe, die durch die Verordnung (EU) 2018/675[^73] neu in Anhang XVII Anlagen 1–6 der EU-REACH-Verordnung aufgenommen worden sind, sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen bis zum 31. Mai 2019 an die breite Öffentlichkeit abgegeben werden.
+Die folgenden Stoffe, die durch die Verordnung (EU) 2020/2096[^73] neu in Anhang XVII Anlagen 1–6 der EU-REACH-Verordnung aufgenommen worden sind, sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen noch bis zum folgenden Zeitpunkt an die breite Öffentlichkeit abgegeben werden:
+
+- a. bis zum 4. Juli 2021: die Stoffe Pyrocatechol (CAS 120-80-9), Acetaldehyd (CAS 75-07-0), Spirodiclofen (CAS 148477-71-8), 2-Benzyl-2-dimethylamino-4′- morpholinobutyrophenon (CAS 119313-12-1), Propiconazol (CAS 60207-90-1) und 1-Vinylimidazol (CAS 1072-63-5);
+- b. bis zum 30. September 2021: alle Stoffe, die nicht unter Buchstabe a fallen.
 
 Anhang 1.11
 
@@ -2822,7 +2825,7 @@ Einer Bewilligung des BAFU bedarf, wer folgende Stoffe und Zubereitungen, die so
 | Fentinacetat | 900-95-8 |
 | Fenvalerat | 51630-58-1 |
 | Flurenol | 467-69-6 |
-| Fluzilazol | 85509-19-9 |
+| Flusilazol | 85509-19-9 |
 | Furathiocarb | 65907-30-4 |
 | Guazatin | 108173-90-6 |
 | Hexaconazol | 79983-71-4 |
@@ -4546,11 +4549,11 @@ a. nach den Absätzen 1 und 2 in Verkehr gebracht worden sind; oder
 [^66]: Die Liste der Staaten kann im Internet bei der ICAO unter www.icao.int > About ICAO > List Member States abgerufen werden.
 [^67]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2017/1347, ABl. L 192 vom 24.7.2017, S. 1.
 [^68]: In Kraft ab 1. Juni 2021 (AS 2019 1495).
-[^69]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2018/675, ABl. L 114 vom 4.5.2018, S. 4.
-[^70]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2018/669, ABl. L 115 vom 4.5.2018, S. 1.
+[^69]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2020/2096, ABl. L 425 vom 16.12.2020, S. 3.
+[^70]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch die delegierte Verordnung (EU) 2020/1182, ABl. L 261 vom 11.8.2020, S.2.
 [^71]: Siehe Fussnote zu Ziffer 1 Absatz 1.
 [^72]: SR 817.02
-[^73]: Verordnung (EU) 2018/675 der Kommission vom 2. Mai 2018 zur Änderung der Anlagen zu Anhang XVII der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) betreffend CMR-Stoffe, Fassung gemäss ABl. L 114 vom 4.5.2018, S. 4.
+[^73]: Verordnung (EU) 2020/2096 der Kommission vom 15. Dezember 2020 zur Änderung von Anhang XVII der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) in Bezug auf krebserzeugende, erbgutverändernde oder fortpflanzungsgefährdende Stoffe, unter die Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates fallende Produkte, persistente organische Schadstoffe, bestimmte flüssige Stoffe oder Gemische, Nonylphenol und Prüfverfahren für Azofarbstoffe, Fassung gemäss ABl. L 425 vom 16.12.2020, S. 3.
 [^74]: Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom 30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom 31.12.2008, S. 1. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter http://eur-lex.europa.eu/ abrufbar.
 [^75]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr.618/2012, ABl. L 179 vom 11.7.2012, S. 3.
 [^76]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch Richtlinie 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.

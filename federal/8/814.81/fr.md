@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20210101-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20210301-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réduction des risques liés à l’utilisation de substanc
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)
 
-du 18 mai 2005 (Etat le 1<sup>er</sup> janvier 2021)
+du 18 mai 2005 (Etat le 1<sup>er</sup> mars 2021)
 
 Le Conseil fédéral suisse,
 
@@ -439,7 +439,7 @@ Annexe 1.2
 
 ## 3 Liste des composés organiques halogénés interdits
 
-- a. *Systèmes polycycliq**ues aliphatiques*
+- a. *Systèmes polycycliques aliphatiques*
   - – isodrine (n<sup>o</sup> CAS 465-73-6),
   - – kélévane (n<sup>o</sup> CAS 4234-79-1),
   - – strobane (n<sup>o</sup> CAS 8001-50-1),
@@ -469,7 +469,7 @@ Annexe 1.2
 - h. *Acides trichlorophénoxycarboxyliques et leurs dérivés*
   - – acide trichloro-2,4,5 phénoxyacétique (n<sup>o</sup> CAS 93-76-5) et ses sels, ainsi que les composés de trichloro-2,4,5 phénoxyacétyle,
   - – acide (trichloro-2,4,5 phénoxy)-2 propionique (n<sup>o</sup> CAS 93-72-1) et ses sels, ainsi que les composés de (trichloro-2,4,5 phénoxy)-2 propionyle;
-- i. *1,2,4-trichlorobenzène (n**<sup>o</sup>**CAS 120**-82-1).*
+- i. *1,2,4-trichlorobenzène (n**<sup>o</sup>**CAS 120-82-1).*
 
 Annexe 1.3
 
@@ -1515,7 +1515,7 @@ Annexe 1.10
 
 ## 1 Interdiction
 
-<sup>1</sup> Il est interdit de remettre au grand public les substances cancérogènes, mutagènes ou toxiques pour la reproduction visées à l’annexe XVII, appendices 1 à 6, du règlement (CE) n<sup>o</sup> 1907/2006[^66] (règlement UE-REACH), ainsi que des substances et préparations qui en contiennent, lorsque leur titre massique dépasse la valeur déterminante selon l’annexe I, section 1.1.2.2, du règlement (CE) n<sup>o</sup> 1272/2008[^67] (règlement UE-CLP).
+<sup>1</sup> Il est interdit de remettre au grand public les substances cancérogènes, mutagènes ou toxiques pour la reproduction visées à l’annexe XVII, appendices 1 à 6, du règlement (CE) n<sup>o</sup> 1907/2006 (règlement UE-REACH)[^66], ainsi que des substances et préparations qui en contiennent, lorsque leur titre massique dépasse la valeur déterminante selon l’annexe I, section 1.1.2.2, du règlement (CE) n<sup>o</sup> 1272/2008 (règlement UE-CLP)[^67].
 
 <sup>2</sup> Après entente avec l’OFEV et le SECO, l’OFSP adapte l’al. 1 aux modifications de l’annexe XVII, appendices 1 à 6, du règlement (CE) n<sup>o</sup> 1907/2006.
 
@@ -1547,9 +1547,12 @@ Annexe 1.10
 
 <sup>2</sup> Cette mention doit être rédigée en deux langues officielles au moins et être visible, bien lisible et indélébile.
 
-## 4 Disposition transitoire de la modification du 31 octobre 2018
+## 4 Disposition transitoire de la modification du 1<sup>er</sup> février 2021
 
-Les substances qui, en vertu du règlement (UE) 2018/675[^70] sont désormais mentionnées à l’annexe XVII, appendices 1 à 6, du règlement UE-REACH ainsi que les substances et préparations qui en contiennent peuvent être remises au grand public jusqu’au 31 mai 2019.
+Les substances suivantes, qui, en vertu du règlement (UE) 2020/2096<sup>[^70]</sup> sont désormais mentionnées à l’annexe XVII, appendices 1 à 6, du règlement UE-REACH, ainsi que les substances et préparations qui en contiennent peuvent être remises au grand public jusqu’aux dates suivantes:
+
+- a. jusqu’au 4 julliet 2021: les substances pyrocatéchol (CAS 120-80-9), acétaldéhyde (CAS 75-07-0), spirodiclofène (CAS 148477-71-8), 2-benzyl-2-diméthylamino-4′-morpholinobutyrophénone (CAS 119313-12-1), propiconazole (CAS 60207-90-1) et 1-vinylimidazole (CAS 1072-63-5);
+- b. jusqu’au 30 septembre 2021: toutes les substances non couvertes par la let. a.
 
 Annexe 1.11
 
@@ -4542,11 +4545,11 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^63]: La liste des pays concernés peut être consultée sur le site Internet de l’OACI: www.icao.int > Au sujet de l’OACI > Liste – États membres de l’OACI.
 [^64]: Directive 2007/46/CE du Parlement européen et du Conseil du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules (directive-cadre), JO L 263 du 9.10.2007, p. 1; modifiée en dernier lieu par le règlement (UE) 2017/1347, JO L 192 du 24.7.2017, p. 1.
 [^65]: Entre en vigueur le 1er juin 2021 (RO 2019 1495).
-[^66]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) 2018/675, JO L 114 du 4.5.2018, p. 4.
-[^67]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement (UE) 2018/669, JO L 115 du 4.5.2018, p. 1.
+[^66]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) 2020/2096, JO L 425 du 16.12.2020, p. 3.
+[^67]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement délégué (UE) no 2020/1182, JO L 261 du 11.8.2020, p. 2.
 [^68]: Voir la note relative au ch. 1, al. 1.
 [^69]: RS 817.02
-[^70]: Règlement (UE) 2018/675 de la Commission du 2 mai 2018 modifiant les appendices de l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH) en ce qui concerne les substances CMR, version du JO L 114 du 4.5.2018, p. 4.
+[^70]: Règlement (UE) 2020/2096 de la Commission du 15 décembre 2020 modifiant l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), en ce qui concerne les substances cancérogènes, mutagènes ou toxiques pour la reproduction (CMR), les dispositifs relevant du règlement (UE) 2017/745 du Parlement européen et du Conseil, les polluants organiques persistants, certaines substances ou certains mélanges liquides, le nonylphénol et les méthodes d’essai pour les colorants azoïques, version selon JO L 425 du 16.12.2020, p. 3.
 [^71]: Directive 1999/45/CE du Parlement européen et du Conseil du 31 mai 1999 concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses, JO L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par le R (CE) no 1272/2008, JO L 353 du 31.12.2008, p. 1. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être consultés à l’adresse http://eur-lex.europa.eu.
 [^72]: R (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le R (CE) no 1907/2006 (JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le R (UE) no 618/2012, JO L 179 du 11.7.2012, p. 3.
 [^73]: Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1, modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009 p. 6.
