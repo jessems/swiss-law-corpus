@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "123.22"
 title: "Einführungsverordnung zum eidgenössischen Ausweisgesetz"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/132526/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200142/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23609"
 format: "pdf"
 ---
@@ -15,15 +15,12 @@ format: "pdf"
 
 Ordonnance
 portant introduction de la loi fédérale sur les documents d'identité (OiLDI)
-du 23.12.2009 (état au 01.08.2012)
+du 23.12.2009 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 4, alinéa 1, 5, alinéa 1 et 12, alinéa 3 de la loi fédérale du 22 juin
-2001 sur les documents d’identité des ressortissants suisses (loi sur les
-documents d’identité, LDI)1), l’article 124, alinéa 2 de la loi fédérale du 16
-décembre 2005 sur les étrangers (LEtr) 2) et l’article 9, alinéa 2 de l’ordonnance
-du 20 septembre 2002 sur les documents d’identité des ressortissants suisses
-(ordonnance sur les documents d’identité, OLDI) 3),
+2001 sur les documents d’identité des ressortissants suisses (loi sur les documents d’identité, LDI)1), l’article 124, alinéa 2 de la loi fédérale du 16 décembre
+2005 sur les étrangers (LEtr) 2) et l’article 9, alinéa 2 de l’ordonnance du 20 septembre 2002 sur les documents d’identité des ressortissants suisses (ordonnance sur les documents d’identité, OLDI)3),
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 
@@ -32,9 +29,8 @@ Art. 1
 Compétence
 1
 Le Service des documents d’identité (SDI) de l’Office de la population et des
-migrations (OPM) remplit en tant qu’autorité d’établissement les tâches
-concernant les documents d’identité des ressortissants suisses domiciliés dans
-le canton de Berne.
+migrations (OPM) remplit en tant qu’autorité d’établissement les tâches concernant les documents d’identité des ressortissants suisses domiciliés dans le
+canton de Berne.
 2
 
 L’OPM peut déléguer certaines tâches à un autre de ses services.
@@ -77,8 +73,7 @@ canton de Berne.
 3
 
 Après l’entrée en vigueur des dispositions fédérales y relatives, le SDI saisit
-également les données biométriques pour les documents d’identité de la
-population étrangère du canton de Berne établis par des autorités suisses.
+également les données biométriques pour les documents d’identité de la population étrangère du canton de Berne établis par des autorités suisses.
 Art. 4
 Langues officielles
 1
@@ -95,25 +90,20 @@ l’allemand dans les autres régions administratives.
 Art. 5
 Rendez-vous
 1
-La demande de documents d’identité se fait uniquement après prise de
-rendez-vous par téléphone ou sur internet, et toujours en se présentant en
-personne au centre de documents d’identité. L’alinéa 3 est réservé.
+La demande de documents d’identité se fait uniquement après prise de rendez-vous par téléphone ou sur internet, et toujours en se présentant en personne au centre de documents d’identité. L’alinéa 3 est réservé.
 2
 
-Il est également obligatoire de prendre un rendez-vous pour la saisie de
-données biométriques prévue à l’article 3, alinéas 2 et 3.
+Il est également obligatoire de prendre un rendez-vous pour la saisie de données biométriques prévue à l’article 3, alinéas 2 et 3.
 3
 
 La demande d’un passeport provisoire ne nécessite pas de rendez-vous. Si la
-demande est déposée durant les heures d’ouverture officielles et que les
-documents sont complets, le passeport provisoire est établi le jour même.
+demande est déposée durant les heures d’ouverture officielles et que les documents sont complets, le passeport provisoire est établi le jour même.
 Art. 6
 Lieu de la démarche préalable
 1
 Les personnes requérantes domiciliées dans le canton de Berne peuvent se
 présenter dans un centre de documents d’identité du canton de Berne de leur
-choix pour demander un document d’identité ordinaire ou y faire saisir des
-données biométriques (art. 3, al. 2 et 3).
+choix pour demander un document d’identité ordinaire ou y faire saisir des données biométriques (art. 3, al. 2 et 3).
 2
 
 Les passeports provisoires peuvent uniquement être demandés et établis au
@@ -130,11 +120,9 @@ Le SDI peut dispenser la personne requérante de l’obligation de se présenter
 personnellement, conformément à l’article 12, alinéa 4 OLDI.
 2
 
-Si la personne requérante est dispensée de l’obligation de se présenter
-personnellement, les données personnelles ainsi que les données
-biométriques sont saisies par un collaborateur ou une collaboratrice de
-l’autorité d’établissement au lieu de domicile ou de séjour du citoyen ou de la
-citoyenne, au moyen d’une station de saisie mobile.
+Si la personne requérante est dispensée de l’obligation de se présenter personnellement, les données personnelles ainsi que les données biométriques
+sont saisies par un collaborateur ou une collaboratrice de l’autorité d’établissement au lieu de domicile ou de séjour du citoyen ou de la citoyenne, au moyen
+d’une station de saisie mobile.
 3
 
 Cette possibilité n’existe qu’à l’intérieur du canton de Berne.
@@ -142,25 +130,20 @@ Cette possibilité n’existe qu’à l’intérieur du canton de Berne.
 Art. 8
 Enregistrement de l’image du visage
 1
-Seul le SDI procède à l’enregistrement de l’image du visage en tant que
-photographie pour établir l’ensemble des documents. Les photographies sous
+Seul le SDI procède à l’enregistrement de l’image du visage en tant que photographie pour établir l’ensemble des documents. Les photographies sous
 forme digitale ou papier amenées par les personnes requérantes ne sont pas
 admises.
 Art. 9
 Données personnelles
 1
-Conformément à l’article 10, alinéa1 OLDI, les données personnelles du
-registre informatisé de l’état civil (Infostar) servent de base pour l’établissement
-de documents d’identité destinés aux ressortissants suisses. A titre
-complémentaire, l’OPM peut avoir recours aux données du registre du contrôle
-des habitants conformément à l’ordonnance du 12 mars 2008 sur
-l’harmonisation des registres officiels (OReg) 1) par le biais des systèmes des
-registres communaux (GERES) et de la gestion centrale des personnes.
+Conformément à l’article 10, alinéa1 OLDI, les données personnelles du registre informatisé de l’état civil (Infostar) servent de base pour l’établissement
+de documents d’identité destinés aux ressortissants suisses. A titre complémentaire, l'Office de la population peut avoir recours aux données du registre
+du contrôle des habitants conformément à l’ordonnance du 20 janvier 2021 sur
+la plate-forme des systèmes des registres communaux (O GERES) 1). *
 Art. 10
 Documents requis
 1
-L’OPM peut notamment exiger des personnes requérantes ou de leurs
-représentants légaux les documents supplémentaires suivants:
+L’OPM peut notamment exiger des personnes requérantes ou de leurs représentants légaux les documents supplémentaires suivants:
 a
 b
 c
@@ -212,15 +195,13 @@ Emoluments
 1. En général
 1
 S’agissant de l’établissement de documents d’identité et d’autres prestations,
-les émoluments ainsi que les suppléments facultatifs ou obligatoires sont
-perçus conformément à l’article 47 OLDI.
+les émoluments ainsi que les suppléments facultatifs ou obligatoires sont perçus conformément à l’article 47 OLDI.
 Art. 14
 2. En cas d’annonce de perte
 1
 S’agissant de l’établissement d’avis de perte de documents d’identité, les
-émoluments de la POCA sont régis par l’annexe V C, chiffre 5.1.2 de
-l’ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (ordonnance sur les émoluments; OEmo)1).
+émoluments de la POCA sont régis par l’annexe V C, chiffre 5.1.2 de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale
+(ordonnance sur les émoluments; OEmo)1).
 2
 
 L’émolument est partagé entre l’OPM et la POCA à raison de 50 pour cent à
@@ -228,9 +209,7 @@ chacune des deux entités.
 Art. 15 *
 3. Autres cas
 1
-S’agissant de l’établissement d’une copie d’un document d’identité et de
-l’apposition d’un certificat de conformité sur une copie, les émoluments sont
-perçus conformément à l'annexe V A OEmo.
+S’agissant de l’établissement d’une copie d’un document d’identité et de l’apposition d’un certificat de conformité sur une copie, les émoluments sont perçus conformément à l'annexe V A OEmo.
 
 1)
 
@@ -254,8 +233,7 @@ Le SDI décide des moyens de paiement admis.
 Art. 17
 2. Exception
 1
-Si des émoluments ou des suppléments surviennent en vertu de l’article 8
-indépendamment de la démarche préalable dans un centre de documents
+Si des émoluments ou des suppléments surviennent en vertu de l’article 8 indépendamment de la démarche préalable dans un centre de documents
 d’identité ou de la saisie au moyen de la station mobile, leur montant peut être
 facturé.
 
@@ -271,9 +249,7 @@ Il peut prévoir des heures d’ouverture du lundi au samedi.
 Art. 19
 Abrogation d’un acte législatif
 1
-L’ordonnance du 23 octobre 2002 portant introduction de l’ordonnance
-fédérale sur les documents d’identité des ressortissants suisses (ordonnance
-cantonale sur les documents d’identité, OCDI (RSB 123.21) est abrogée.
+L’ordonnance du 23 octobre 2002 portant introduction de l’ordonnance fédérale sur les documents d’identité des ressortissants suisses (ordonnance cantonale sur les documents d’identité, OCDI (RSB 123.21) est abrogée.
 Art. 20
 Entrée en vigueur
 1
@@ -357,11 +333,12 @@ Tableau des modifications par date de décision
 Décision
 23.12.2009
 23.05.2012
+20.01.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.03.2010
 01.08.2012
+01.03.2021
 
 Elément
 
@@ -371,12 +348,15 @@ Référence ROB
 
 Texte législatif
 Art. 15
+Art. 9 al. 1
 
 première version
+modifié
 modifié
 
 10-11
 12-45
+21-006
 
 123.22
 
@@ -388,14 +368,16 @@ Elément
 Décision
 
 Texte législatif
+Art. 9 al. 1
 Art. 15
 
 23.12.2009
+20.01.2021
 23.05.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.03.2010
+01.03.2021
 01.08.2012
 
 Modification
@@ -404,6 +386,8 @@ Référence ROB
 
 première version
 modifié
+modifié
 
 10-11
+21-006
 12-45
