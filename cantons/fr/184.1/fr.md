@@ -1,20 +1,22 @@
 ---
 jurisdiction: "FR"
 number: "184.1"
-title: "Gesetz über den E-Government-Schalter des Staates"
+title: "E-Government-Gesetz"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/196064/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/211144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33324"
 format: "pdf"
 ---
 
 184.1
-Loi sur le guichet de cyberadministration de l'Etat (LGCyb)
-du 02.11.2016 (version entrée en vigueur le 01.01.2021)
+Loi sur la cyberadministration (LCyb)
+du 18.12.2020 (version entrée en vigueur le 01.03.2021)
 
 Le Grand Conseil du canton de Fribourg
 Vu le message 2016-CE-41 du Conseil d'Etat du 30 août 2016;
+Vu le message 2019-CE-239 du Conseil d'Etat du 21 avril 2020;
+Vu le message complémentaire 2019-CE-239 du Conseil d'Etat du 22 septembre 2020;
 Sur la proposition de cette autorité,
 
 Décrète:
@@ -31,6 +33,23 @@ les principes généraux de la cyberadministration cantonale.
 Le guichet virtuel vise à rendre les opérations administratives plus aisées et
 plus économiques pour les usagers et usagères et plus efficientes pour l'administration en fournissant un point d'accès central aux prestations électroniques.
 Art. 2
+Application aux communes
+1
+Les communes (y compris les établissements communaux et les associations
+de communes) participent aux solutions informatiques de la cyberadministration conformément aux dispositions de l'article 33.
+2
+Leur sont en outre applicables les dispositions de la section 4 sur l'externalisation ainsi que, dans la mesure fixée par l'article 7, les dispositions de la section 2 sur le guichet virtuel.
+3
+L'implication de certaines communes dans la phase pilote de mise en œuvre
+et d'exploitation du Référentiel cantonal est définie par le Conseil d'Etat.
+
+1
+
+184.1
+
+Cyberadministration – L
+
+Art. 3
 Terminologie
 1
 Dans la présente loi, le terme ou l'expression:
@@ -41,21 +60,21 @@ c) «transaction» désigne une transmission électronique de données entre
 un usager ou une usagère et une autorité administrative, ou entre autorités administratives;
 d) «prestation» désigne une activité ou un résultat fourni par une autorité
 administrative à la suite d'un processus déclenché par une transaction;
-
-1
-
-184.1
-
-Guichet de cyberadministration de l'Etat – L
-
-e)
-
-«guichet virtuel» désigne l'infrastructure sécurisée s'appuyant sur les
+e) «guichet virtuel» désigne l'infrastructure sécurisée s'appuyant sur les
 technologies de l'information et de la communication par laquelle les
 usagers et usagères obtiennent des informations ou des prestations de
 l'administration.
+f)
+«cyberadministration» désigne l'utilisation des technologies de l'information et de la communication aussi bien dans le fonctionnement et
+l'organisation des collectivités publiques que dans leurs relations avec
+les tiers;
+g) «externalisation» désigne une forme de sous-traitance impliquant la délocalisation du traitement de données ou de la gestion d'outils informatiques sur les infrastructures du sous-traitant;
+h) «sous-traitant» désigne une personne privée ou un organe public relevant d'une autre collectivité qui traite des données ou gère des outils informatiques pour le compte d'une autorité administrative.
+2
 
-Art. 3
+Guichet virtuel
+
+Art. 4
 Prestations concernées
 1
 Le guichet virtuel permet aux usagers et usagères en particulier:
@@ -64,18 +83,39 @@ administratives et d'en obtenir des prestations;
 b) de consulter leur compte de cyberadministration et de suivre l'avancement des affaires les concernant;
 c) de consentir à l'usage automatique de certaines données personnelles à
 des fins déterminées.
+
 2
+
+184.1
+
+Cyberadministration – L
+
 La fourniture de prestations par le biais du guichet virtuel est assurée de manière progressive en fonction des projets retenus conformément à la réglementation de la gestion de l'informatique et des télécommunications dans
 l'administration cantonale.
 3
 Le guichet virtuel indique quelles autorités administratives offrent des prestations par le biais du guichet virtuel, quelles sont ces prestations, quelles
 transactions peuvent ou doivent être réalisées par ce biais et quels outils et
 standards informatiques doivent être utilisés.
-Art. 4
+2
+
+Art. 5
+Traitements de données personnelles
+1
+Les traitements de données personnelles nécessaires en vue de la délivrance
+de la prestation ou du service demandé requièrent le consentement libre et
+éclairé de la personne concernée. Ils sont soumis à la législation sur la protection des données.
+2
+Lorsque le consentement a été donné en vue d'une prestation périodique, la
+personne concernée a la possibilité de retirer son consentement en tout temps
+et sans motif.
+3
+La preuve du consentement donné est conservée et doit pouvoir être démontrée en tout temps.
+4
+Les données traitées par le guichet virtuel sont conservées pendant une durée limitée. Le Conseil d'Etat règle les détails.
+Art. 6
 Frais et émoluments
 1
-L'utilisation du guichet virtuel est gratuite. En revanche, les frais d'accès (télécommunication, moyen d'authentification, etc.) sont à la charge des usagers
-et usagères.
+L'utilisation du guichet virtuel est gratuite.
 2
 Un émolument peut toutefois être prévu dans le contrat d'utilisation lorsqu'une catégorie d'usagers ou d'usagères a accès à des prestations particulières occasionnant des frais aux autorités administratives.
 3
@@ -85,23 +125,24 @@ ou une intervention technique particulière.
 Les émoluments relatifs aux prestations elles-mêmes sont dus conformément à la législation applicable.
 5
 Le Conseil d'Etat peut, par voie d'ordonnance, prévoir certains avantages financiers afin d'encourager le recours au guichet virtuel.
-
-2
+Art. 7
+Communes
+1
+Sur la base de conventions de droit administratif passées avec l'Etat, les
+communes (y compris les établissements communaux et les associations de
+communes) peuvent offrir leurs propres prestations par le biais du guichet
+virtuel.
+3
 
 184.1
 
-Guichet de cyberadministration de l'Etat – L
+Cyberadministration – L
 
-Art. 5
-Communes
-1
-Les communes (y compris les établissements communaux et les associations
-de communes) participent aux solutions informatiques de la cyberadministration, conformément aux dispositions de l'article 20.
+Les conventions définissent en particulier la participation des communes
+aux frais d'investissement et de fonctionnement du guichet virtuel.
 2
-Sur la base d'une convention de droit administratif passée avec l'Etat, elles
-peuvent également offrir leurs propres prestations par le biais du guichet virtuel. La convention définit en particulier la participation de la commune aux
-frais d'investissement et de fonctionnement du guichet virtuel.
-Art. 6
+
+Art. 8
 Autres fournisseurs
 1
 Sur la base d'une convention de droit administratif passée avec l'Etat,
@@ -111,7 +152,7 @@ procédures administratives.
 2
 La convention définit en particulier les prestations concernées et la participation de l'organe tiers aux frais d'investissement et de fonctionnement du
 guichet virtuel. Elle rappelle en outre les exigences de la législation en matière de protection des données.
-Art. 7
+Art. 9
 Responsabilité des collectivités publiques
 1
 Les collectivités publiques ne répondent pas des dommages, directs ou indirects, résultant soit de l'incapacité d'accéder au guichet virtuel ou d'utiliser celui-ci, soit de la falsification de données par de tierces personnes. Le cas
@@ -119,30 +160,40 @@ d'acte illicite de leurs agents et agentes demeure réservé.
 2
 La responsabilité pour le traitement des données personnelles est régie par
 la législation sur la protection des données.
-Art. 8
+Art. 10
 Responsabilité des autres fournisseurs
 1
-Les autres fournisseurs de prestations (art. 6) sont seuls responsables des
+Les autres fournisseurs de prestations (art. 8) sont seuls responsables des
 données fournies et des dommages qui pourraient en résulter.
-Art. 9
+Art. 11
 Responsabilité des usagers et usagères
 1
 Les usagers et usagères sont responsables de leur propre système informatique, notamment de sa protection contre des actions malveillantes.
 2
 Ils supportent toutes les conséquences de l'utilisation de leurs droits d'accès
 par une tierce personne à qui ils ont communiqué leurs moyens d'identification et d'authentification.
+Art. 12
+Protection des données par défaut et consentement
+1
+Le guichet de cyberadministration et les applications qu'il supporte sont préréglés pour assurer par défaut que seules les données personnelles nécessaires
+au regard de chaque finalité spécifique du traitement sont traitées.
+2
+La personne concernée peut consentir à un traitement élargi de ses données
+afin de bénéficier de services et/ou de prestations supplémentaires.
 
-3
+4
 
 184.1
 
-Guichet de cyberadministration de l'Etat – L
+Cyberadministration – L
 
-2
-
-Accès au guichet
-
-Art. 10
+Art. 13
+Participation à des organisations intercantonales
+1
+Le Conseil d'Etat peut décider de participer à une organisation intercantonale dans le but de partager des compétences et de développer des solutions
+communes relatives au guichet virtuel. Il peut lui déléguer des tâches dans ce
+domaine.
+Art. 14
 Droit d'accès
 1
 La personne qui souhaite procéder à une transaction par le biais du guichet
@@ -151,8 +202,8 @@ concernée, des moyens d'authentification et, le cas échéant, d'identification
 nécessaires. L'accès est en outre subordonné à l'acceptation d'un contrat d'utilisation, passé par voie électronique ou par écrit.
 2
 Afin d'identifier cette personne et de lui attribuer l'accès à des prestations,
-les organes chargés de la gestion du guichet virtuel ou de la solution concernée utilisent le référentiel cantonal (art. 13ss) ainsi que les informations existant dans les registres et bases de données pertinents.
-Art. 11
+les organes chargés de la gestion du guichet virtuel ou de la solution concernée utilisent le Référentiel cantonal (art. 17ss) ainsi que les informations existant dans les registres et bases de données pertinents.
+Art. 15
 Représentation
 1
 En cas de représentation légale ou contractuelle, l'accès aux données et aux
@@ -163,42 +214,38 @@ des pouvoirs de représentation auprès de l'organe chargé de la gestion du gui
 En cas de représentation contractuelle, la procuration définit clairement
 l'étendue des pouvoirs de représentation, et en particulier les prestations
 concernées. Elle peut être révoquée en tout temps.
-Art. 12
+Art. 16
 Historique
 1
 Le guichet enregistre, durant une période limitée, les données nécessaires:
 a) pour offrir aux usagers et usagères une vue des transactions qui les
 concernent;
 b) pour permettre l'exploitation du guichet.
+
+5
+
+184.1
+
+Cyberadministration – L
+
 3
-3.1
 
-Cyberadministration
-Identificateur de personne et référentiel
+Référentiel cantonal
 
-Art. 13
+Art. 17
 Principes
 1
 Pour mettre à la disposition des autorités administratives, de manière centralisée et sûre, des données de référence fiables, la présente loi autorise la création:
 a) d'un identificateur unique de personne;
-
-4
-
-184.1
-
-Guichet de cyberadministration de l'Etat – L
-
-b)
-
-d'une plate-forme informatique gérant un référentiel des personnes et
-des données de base (ci-après: référentiel cantonal);
+b) d'une plate-forme informatique gérant un référentiel des personnes et
+des données de base (ci-après: Référentiel cantonal);
 c) de registres et bases de données adaptés aux exigences d'interopérabilité
 accrue des processus et prestations transversaux.
 2
-Le référentiel cantonal est un ensemble de données communes à plusieurs
+Le Référentiel cantonal est un ensemble de données communes à plusieurs
 applications, qui ne contient que des données personnelles non sensibles au
 sens de la législation sur la protection des données ou dont l'utilisation dans
-le référentiel a été dûment autorisée. Il contient également les données nécessaires à l'exploitation du guichet.
+le Référentiel a été dûment autorisée. Il contient également les données nécessaires à l'exploitation du guichet.
 3
 Les données de base sont des informations non sensibles et d'utilité générale, comme des informations sur les organes des collectivités publiques
 (noms et adresses des communes et des unités administratives, etc.), des
@@ -206,81 +253,222 @@ adresses postales, la liste des pays ainsi que des nomenclatures standardisées
 (titres civils, genres, nationalités, types de personnes morales, etc.).
 4
 La gestion des registres et des bases de données repose sur les autorisations
-prévues par la législation spéciale. L'article 21 de la présente loi demeure réservé.
-Art. 14
+prévues par la législation spéciale. L'article 35 de la présente loi demeure réservé.
+Art. 18
 Identificateur de personne
 1
 L'identificateur est un numéro non signifiant et immuable qui est attribué à
 une unique personne physique ou morale à des fins d'identification.
 2
 Un numéro qui n'est plus utilisé ne doit pas être attribué à une autre personne.
-Art. 15
+Art. 19
 Référentiel des personnes physiques
 1
-L'enregistrement des personnes physiques dans le référentiel cantonal
+L'enregistrement des personnes physiques dans le Référentiel cantonal
 contient en particulier les données suivantes:
 a) nom, prénom et adresses (de domicile et postales);
 b) données de contact telles que numéros de téléphone et adresses électroniques;
 c) date de naissance et de décès;
-d) numéro de l'identificateur de personne;
-e) état civil;
-f)
-identificateur de personne du conjoint ou de la conjointe, ou du ou de la
-partenaire enregistré-e;
-g) identificateur de la personne qui représente légalement ou volontairement la personne concernée;
 
-5
+6
 
 184.1
 
-Guichet de cyberadministration de l'Etat – L
+Cyberadministration – L
 
+d)
+e)
+f)
+g)
 h)
 i)
 j)
+k)
 
-identificateur non signifiant (notamment fédéral) utilisé transversalement dans l'administration;
+numéro de l'identificateur de personne;
+état civil;
+identificateur de personne du conjoint ou de la conjointe, ou du ou de la
+partenaire enregistré-e;
+identificateur de la personne qui représente légalement ou volontairement la personne concernée;
+numéro AVS;
+identificateurs sectoriels utilisés par les métiers;
 langue de correspondance;
 autres données fournies volontairement par l'usager ou l'usagère.
 
-Art. 16
+Art. 20
+Utilisation systématique du numéro AVS – Principes
+1
+En application de l'article 50e al. 3 de la loi fédérale du 20 décembre 1946
+sur l'assurance-vieillesse et survivants, l'utilisation systématique du numéro
+AVS dans le Référentiel cantonal est autorisée dans les buts suivants:
+a) identifier de manière sûre et univoque les personnes physiques recensées;
+b) assurer un taux d'exactitude des données traitées le plus élevé possible;
+c) actualiser automatiquement les données d'une personne en cas de changement.
+2
+L'utilisation du numéro AVS à d'autres fins que celles qui sont décrites à
+l'alinéa 1 est prohibée. En particulier, il est interdit de faire usage du numéro
+AVS comme moyen d'apparier des données entre elles à des fins de profilage
+ou d'investigation. Les lois spéciales sont réservées.
+3
+Dans la mesure où une loi fédérale ou cantonale autorise d'autres organes
+publics ou des tiers à traiter cette donnée, le numéro AVS peut leur être communiqué par voie d'appel.
+Art. 21
+Utilisation systématique du numéro AVS – Mesures de sécurité
+1
+Le numéro AVS est protégé contre tout traitement non autorisé par des mesures organisationnelles et techniques appropriées, adaptées à l'évolution des
+technologies disponibles et conformes aux exigences du droit fédéral.
+2
+L'Autorité cantonale de la transparence, de la protection des données et de la
+médiation est consultée sur le choix des mesures à mettre en place.
+
+7
+
+184.1
+
+Cyberadministration – L
+
+Art. 22
 Référentiel des personnes morales
 1
-L'enregistrement d'une personne morale dans le référentiel cantonal comprend en particulier les données suivantes:
+L'enregistrement d'une personne morale dans le Référentiel cantonal comprend en particulier les données suivantes:
 a) raison sociale et adresses;
 b) données de contact telles que numéros de téléphone et adresses électroniques;
 c) numéro de l'identificateur de personne;
 d) date de fondation ou de dissolution de la personne morale;
 e) identificateurs de personne des membres des organes ou des représentants ou représentantes de la personne morale concernée;
 f)
-identificateur non signifiant (notamment fédéral) utilisé transversalement dans l'administration;
+numéro unique d'identification des entreprises (ci-après: numéro IDE)
+au sens de la loi fédérale du 18 juin 2010 sur le numéro d'identification
+des entreprises (LIDE) et numéro d'enregistrement non significatif (ciaprès: numéro REE) au sens de l'article 10 de la loi fédérale du 9 oc tobre 1992 sur la statistique;
 g) langue de correspondance;
 h) autres données fournies volontairement par l'usager ou l'usagère.
-Art. 17
-Protection et sécurité des données
+Art. 23
+Utilisation systématique des numéros IDE et REE – Principes
 1
-Le référentiel cantonal contient également les éventuelles mentions concernant la fiabilité des données et les restrictions de l'accès aux données.
+Le numéro IDE et le numéro REE peuvent être utilisés systématiquement
+dans le Référentiel cantonal dans les buts suivants:
+a) identifier de manière sûre et univoque les personnes morales recensées;
+b) assurer un taux d'exactitude des données traitées le plus élevé possible;
+c) actualiser automatiquement les données d'une personne en cas de changement.
 2
-La présente loi autorise le traitement par voie d'appel des données du référentiel cantonal si l'application appelante bénéficie d'une base légale autorisant le traitement de ces données.
+L'utilisation des numéros IDE et REE à d'autres fins que celles qui sont décrites à l'alinéa 1 est prohibée. En particulier, il est interdit de faire usage des
+numéros IDE et REE comme moyen d'apparier des données entre elles à des
+fins de profilage ou d'investigation. Les lois spéciales sont réservées.
 3
-Des mesures de sécurité protègent les données personnelles contre toute atteinte à leur confidentialité et contre tout traitement non autorisé. Elles garantissent notamment qu'une application n'accède qu'aux données personnelles
-nécessaires pour la fourniture de la prestation requise.
-3.2
+Les numéros IDE et REE peuvent être communiqués par voie d'appel à
+d'autres organes publics ou à des tiers dans la mesure où le droit fédéral le
+permet et conformément aux conditions posées par celui-ci.
 
-Principes généraux en matière de cyberadministration
-
-Art. 18
-Stratégie
-1
-Le Conseil d'Etat adopte la stratégie cantonale de cyberadministration en tenant compte de la stratégie suisse en ce domaine.
-
-6
+8
 
 184.1
 
-Guichet de cyberadministration de l'Etat – L
+Cyberadministration – L
 
-Art. 19
+Art. 24
+
+Utilisation systématique des numéros IDE et REE – Mesures de
+sécurité
+1
+Les numéros IDE et REE sont protégés contre tout traitement non autorisé
+par des mesures organisationnelles et techniques appropriées, adaptées à
+l'évolution des technologies disponibles et conformes aux exigences du droit
+fédéral.
+Art. 25
+Protection et sécurité des données
+1
+Le Référentiel cantonal contient également les éventuelles mentions concernant la fiabilité des données et les restrictions de l'accès aux données.
+2
+La présente loi autorise le traitement par voie d'appel des données du Référentiel cantonal si l'application appelante bénéficie d'une base légale autorisant le traitement de ces données.
+3
+Des mesures de sécurité protègent les données personnelles contre toute atteinte à leur confidentialité et contre tout traitement non autorisé. Elles garantissent notamment qu'une application n'accède qu'aux données personnelles
+nécessaires pour la fourniture de la prestation requise.
+Art. 26
+Organe responsable du Référentiel cantonal
+1
+Le Conseil d'Etat désigne l'organe responsable du Référentiel cantonal, qui
+a qualité de responsable du fichier au sens de la législation sur la protection
+des données.
+2
+L'organe responsable est autorisé à utiliser de manière systématique les numéros AVS, IDE et REE conformément à la présente loi.
+4 Externalisation
+Art. 27
+Principes
+1
+Le traitement électronique de données et la gestion d'outils informatiques
+peuvent être externalisés aux conditions de la présente section.
+2
+Sont toutefois réservées:
+a) les exigences prévues par la législation sur la protection des données,
+lorsque l'externalisation porte sur le traitement de données personnelles;
+b) les exigences particulières de l'article 54 de la Constitution du canton de
+Fribourg du 16 mai 2004, lorsque l'externalisation implique une délégation de tâches à des tiers au sens de cette disposition.
+
+9
+
+184.1
+
+Cyberadministration – L
+
+Art. 28
+Respect des secrets particuliers
+1
+Le traitement de données qui font l'objet d'une obligation légale ou contractuelle de garder le secret ne peut être externalisé que si la confidentialité à
+l'égard du sous-traitant est assurée de manière que ce dernier ne puisse avoir
+accès à leur contenu.
+2
+Lorsque le sous-traitant doit impérativement avoir accès aux données pour
+des raisons techniques, le contrat d'externalisation fixe les exigences particulières nécessaires, en particulier l'engagement du sous-traitant de n'accéder au
+contenu des données qu'avec le consentement exprès de l'autorité administrative qui procède à l'externalisation et l'obligation de tenir un journal des accès.
+Art. 29
+Mesures de sécurité
+1
+L'intégrité, l'authenticité, la disponibilité et la confidentialité du patrimoine
+informationnel concerné par une externalisation ainsi que la pérennité de sa
+conservation et de son exploitation doivent être garanties par des mesures organisationnelles et techniques appropriées et adaptées à l'évolution des technologies disponibles.
+2
+Lorsque l'externalisation concerne des données indispensables au fonctionnement de l'administration, la continuité des activités externalisées doit, en
+cas d'incident, être garantie par un dispositif adéquat.
+Art. 30
+Responsabilités
+1
+L'autorité administrative qui procède à une externalisation demeure responsable de la pérennité de la conservation et de l'exploitation de son patrimoine
+informationnel. En particulier:
+a) elle prend les précautions commandées par les circonstances quant au
+choix du sous-traitant, à son instruction et à sa surveillance;
+b) elle assure la sécurité des données et de ses propres systèmes d'information par la conclusion d'un contrat qui décrit au minimum l'objet, la nature, la finalité et la durée de l'externalisation, les catégories de données
+concernées ainsi que les obligations et les droits de chaque partie;
+c) elle ne confie pas au sous-traitant des traitements qu'elle ne serait pas en
+droit d'effectuer elle-même;
+d) elle veille à ce que les données et les outils informatiques concernés par
+une externalisation puissent être récupérés en tout temps, notamment
+dans le but de changer de sous-traitant, de procéder à leur réinternalisation ou de les verser aux archives historiques.
+
+10
+
+184.1
+
+Cyberadministration – L
+
+Lorsque l'externalisation concerne plusieurs autorités différentes au sein
+d'une même collectivité publique, une autorité principalement responsable est
+désignée.
+3
+Au sein de l'administration cantonale, la responsabilité de la mise en œuvre
+et du suivi des règles de la présente section est assumée conjointement par
+l'autorité administrative et par le service en charge de l'informatique 1). Sont
+réservés les cas dans lesquels l'autorité administrative gère de manière autonome ses systèmes informatiques.
+2
+
+5
+
+Développement de la cyberadministration
+
+Art. 31
+Stratégie
+1
+Le Conseil d'Etat adopte la stratégie cantonale de cyberadministration en tenant compte de la stratégie suisse en ce domaine.
+Art. 32
 Solutions uniformes
 1
 Dans toute la mesure utile, les projets nouveaux et les modifications importantes d'applications existantes prévoient la fourniture des prestations par le
@@ -294,7 +482,7 @@ fournies;
 e) les données publiques ouvertes;
 f)
 l'archivage.
-Art. 20
+Art. 33
 Communes
 1
 Dans toute la mesure du possible, les communes (y compris les établissements communaux et les associations de communes) utilisent, pour fournir
@@ -304,7 +492,16 @@ l'Etat.
 L'Etat et les communes règlent par des conventions de droit administratif les
 questions liées à la création et à l'exploitation des solutions mutualisées, dans
 la mesure où ces questions ne sont pas réglées par une loi.
-3
+1)
+
+Actuellement: Service de l'informatique et des télécommunications.
+
+11
+
+184.1
+
+Cyberadministration – L
+
 L'Etat peut imposer aux communes l'utilisation des solutions qu'il développe
 et gère à ses propres frais; les communes sont préalablement entendues. Dans
 ce cas, les communes supportent d'ordinaire leurs frais d'équipement, de formation et de connexion ainsi que d'éventuels travaux qu'elles délégueraient à
@@ -313,120 +510,86 @@ des tiers.
 Lorsque les nouvelles solutions imposées par l'Etat entrent en conflit avec
 celles qui ont déjà été mises en place par une ou des communes, l'Etat doit en
 tenir compte et assurer gratuitement un transfert de données efficace et fiable.
-Art. 21
+3
+
+Art. 34
+Moyen d'identification électronique
+1
+L'accès aux prestations électroniques fournies par l'Etat et les communes est
+en principe subordonné à l'utilisation par les usagers et usagères d'un moyen
+d'identification électronique.
+2
+Pour certaines prestations, l'Etat peut imposer l'utilisation d'un moyen
+d'identification électronique déterminé qui doit répondre au niveau d'exigences prévu pour les prestations concernées; les frais d'utilisation sont alors
+pris en charge par l'Etat.
+3
+L'Etat peut mettre en place des autorités d'enregistrement qui procèdent gratuitement à la vérification de l'identité des personnes détentrices du ou des
+moyens d'identification électronique choisis. D'entente avec l'Etat, les communes peuvent également offrir ce service.
+4
+Le Conseil d'Etat règle les modalités par voie d'ordonnance.
+Art. 35
 Dérogation en matière de protection des données
 1
-Après consultation de l'Autorité cantonale de la transparence et de la protection des données, le Conseil d'Etat peut autoriser le traitement automatisé de
-données sensibles si cela paraît indispensable pour réaliser un essai pilote ou
-préparer une application pendant la procédure d'adoption ou d'adaptation de
-sa base légale. Les éventuelles mentions concernant la fiabilité des données et
-les restrictions de l'accès aux données doivent toutefois être prises en compte.
+Le traitement automatisé de données personnelles sensibles dans des projets
+pilotes ou pendant la phase d'adoption ou d'adaptation des bases légales est
+régi par la loi sur la protection des données.
+6
 
-7
+Disposition transitoire
+
+Art. 36
+1
+Pour autant que besoin, les contrats d'externalisation conclus avant l'entrée
+en vigueur de la présente loi sont adaptés aux exigences de la section relative
+à l'externalisation lors de leur renouvellement, mais au plus tard dans un délai
+de cinq ans.
+2
+Les modalités de la gestion du consentement prévu à l'article 5 et de l'utilisation des moyens d'identification électronique mentionnés à l'article 34 sont
+mises en œuvre progressivement, mais au plus tard dans un délai de trois ans.
+
+12
 
 184.1
 
-Guichet de cyberadministration de l'Etat – L
-
-Une phase d'essai peut être considérée comme indispensable pour traiter les
-données:
-a) si l'accomplissement des tâches nécessite l'introduction d'innovations
-techniques dont les effets doivent être évalués;
-b) si l'accomplissement des tâches nécessite la prise de mesures organisationnelles ou techniques importantes dont l'efficacité doit être examinée, notamment dans le cadre d'une collaboration entre les organes fédéraux et les cantons.
-3
-L'organe responsable transmet, au plus tard deux ans après la mise en œuvre
-de la phase d'essai, un rapport d'évaluation au Conseil d'Etat. Dans ce rapport,
-il lui propose la poursuite ou l'interruption du traitement.
-4
-Si le Conseil d'Etat autorise la poursuite du traitement, il engage immédiatement la procédure législative pour donner une base légale formelle au traitement de ces données.
-2
-
-4
-
-Dispositions finales
-
-Art. 22
-Modification
-1
-Le code du 23 mai 1991 de procédure et de juridiction administrative (RSF
-150.1) est modifié conformément à l'annexe 1) de la présente loi.
-Art. 23
-Entrée en vigueur et referendum
-1
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 2)
-2
-La présente loi est soumise au referendum législatif. Elle n'est pas soumise
-au referendum financier.
-
-1)
-2)
-
-Annexe modificatrice non reproduite dans le RSF.
-Date d'entrée en vigueur: 1er janvier 2017 (ACE 20.12.2016).
-
-8
-
-184.1
-
-Guichet de cyberadministration de l'Etat – L
+Cyberadministration – L
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-02.11.2016
-21.08.2020
-21.08.2020
+18.12.2020
 
 Acte
-Art. 5 al. 1
-Art. 20 al. 1
 
 Type de
 modification
 acte de base
-modifié
-modifié
 
 Entrée en
 vigueur
-01.01.2017
-01.01.2021
-01.01.2021
+01.03.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.01.2017
-01.01.2021
-01.01.2021
+01.03.2021
 
 Source (ROF depuis 2002)
 
-2016_138
-2020_098
-2020_098
+2020_195
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 5 al. 1
-Art. 20 al. 1
 
 Type de
 modification
 acte de base
-modifié
-modifié
 
 Adoption
-02.11.2016
-21.08.2020
-21.08.2020
+18.12.2020
 
-9
+13
 
-2016_138
-2020_098
-2020_098
+2020_195
