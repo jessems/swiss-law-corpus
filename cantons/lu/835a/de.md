@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-23"
-source: "https://www.lexfind.ch/tolv/194447/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200079/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 835a
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19Epidemie
 (VCov19)
-vom 13. Oktober 2020 (Stand 23. Januar 2021)
+vom 13. Oktober 2020 (Stand 1. März 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012 1, Artikel 8 der
@@ -229,7 +229,7 @@ Nr. 835a
 
 2bis
 
-Die §§ 2a, 3a, 4a, 5 und 5b gelten bis 28. Februar 2021. *
+Die §§ 2a, 3a, 4a, 5 und 5b gelten bis 31. März 2021. *
 
 5
 
@@ -299,6 +299,7 @@ Titel 3a
 § 10 Abs. 2
 § 10 Abs. 2bis
 § 10 Abs. 2bis
+§ 10 Abs. 2bis
 
 20.10.2020
 23.10.2020
@@ -349,6 +350,7 @@ Titel 3a
 29.10.2020
 11.12.2020
 19.01.2021
+25.02.2021
 
 21.10.2020
 24.10.2020
@@ -399,6 +401,7 @@ Titel 3a
 31.10.2020
 12.12.2020
 23.01.2021
+01.03.2021
 
 geändert
 geändert
@@ -448,6 +451,7 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
 geändert
 
 Fundstelle G
@@ -501,6 +505,7 @@ G 2020-076
 G 2020-080
 G 2020-098
 G 2021-009
+G 2021-012
 
 Nr. 835a
 
@@ -568,6 +573,7 @@ Erstfassung
 21.12.2020
 19.01.2021
 19.01.2021
+25.02.2021
 
 21.10.2020
 21.10.2020
@@ -618,6 +624,7 @@ Erstfassung
 22.12.2020
 23.01.2021
 23.01.2021
+01.03.2021
 
 Titel 2
 §2
@@ -668,6 +675,7 @@ Titel 3a
 § 2a Abs. 3
 § 8a
 § 10 Abs. 2bis
+§ 10 Abs. 2bis
 
 geändert
 aufgehoben
@@ -717,6 +725,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 
 Fundstelle G
@@ -770,3 +779,4 @@ G 2021-001
 G 2021-001
 G 2021-009
 G 2021-009
+G 2021-012
