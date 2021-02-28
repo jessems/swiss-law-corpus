@@ -1,403 +1,286 @@
 ---
 jurisdiction: "GL"
 number: "IV G/5/3"
-title: "Beschluss über den Schutz des Feucht- und Trockenbiotops «Feldbach» Mollis"
+title: "Beschluss über den Schutz des Amphibienlaichgebietes «Feldbach» Mollis"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/194068/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/243030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7447"
 format: "pdf"
 ---
 
 IV G/5/3
-Beschluss über den Schutz des Feucht- und
-Trockenbiotops «Feldbach» Mollis
-Vom 13. Oktober 1981 (Stand 7. Mai 2006)
+Beschluss über den Schutz des Amphibienlaichgebietes
+«Feldbach» Mollis
+(Schutzbeschluss Feldbach)
+Vom 24. November 2020 (Stand 1. März 2021)
 
 Der Regierungsrat,
-gestützt auf Artikel 11 des Gesetzes vom 2. Mai 1971 über den Natur- und
-Heimatschutz1), *
-beschliesst:
+gestützt auf Artikel 11 des Gesetzes über den Natur- und Heimatschutz1), Artikel 18a Absatz 2 des Bundesgesetzes über den Natur- und Heimatschutz2)
+und Artikel 5–8 der Amphibienlaichgebiete-Verordnung3),
+erlässt:
 Art. 1
 
 Geltungsbereich
 
-Um das bestehende und gemäss Projekt der Stiftung «Pro Mollis» von 1980
-noch auszubauende Feucht- und Trockenbiotop im «Feldbach» in der natürlichen Eigenart und Schönheit als Landschafts-, Pflanzen- und Tierschutzgebiet sowie als Erholungslandschaft zu erhalten, wird das nachfolgend umschriebene, in der Gemeinde Mollis liegende Gebiet gemäss den in diesem
-Beschluss festgelegten Bestimmungen geschützt:
-a.
-Westgrenze: Kantonsstrasse (exkl.) Mollis–Netstal;
-b.
-Südgrenze: Nördlicher Hangfuss des dortigen Hügels;
-c.
-Ostgrenze: Waldrand östlich des Strässchens;
-d.
-Nordgrenze: asphaltierte Zufahrtsstrasse und Abstellplätze (exkl.).
+Das Schutzgebiet Feldbach umfasst das im Schutzzonenplan bezeichnete
+Gebiet.
 2
-Das Gebiet umfasst folgende Parzellen:
+Es werden folgende Zonen ausgeschieden:
 a.
-Gemeinde Mollis Parz. Nr. 1334 (bewässertes Streueland);
+Zone 1: Kernzone;
 b.
-Eidg. Militärdepartement, Teile der Parz. Nrn. 1198 und 957
-(Feucht- und Trockengebiete, Wasserflächen, Wiesland, Fahrweg).
+Zone 2: Umgebungszone.
 3
-Das Schutzgebiet wird in zwei Zonen eingeteilt:
-a.
-Zone I: Feucht- und Trockengebiet;
-b.
-Zone II: Wiesland (70 m langer und 25 m breiter Streifen an der
-Südgrenze des Schutzgebietes und schmaler Streifen zwischen
-Weg und Waldrand an der Ostgrenze).
-4
-Das Schutzgebiet ist im Gelände mit Tafeln bezeichnet. Die Grenzen der
-Zonen sind auf dem zu diesen Bestimmungen gehörenden Plan 1:1000 dargestellt.
+Die einzelnen Zonen sind im Schutzzonenplan dargestellt und abgegrenzt.
 1
 
 Art. 2
 
-Allgemeine Vorschriften für das ganze Schutzgebiet
+Ziele
 
-Im ganzen Gebiet sind alle Vorkehrungen und Einrichtungen, die im Landschaftsbild störend in Erscheinung treten oder Pflanzen, Tiere und Gewässer schädigen, gefährden oder stören, verboten.
-1
-
-1)
-
-GS IV G/1/1
-
-SBE II/2 109
-
-1
-
-IV G/5/3
-Insbesondere sind verboten:
-a.
-das Errichten von Bauten aller Art, von Mauern, Einfriedungen, Reklamevorrichtungen, Freileitungen, Parkplätzen und dergleichen;
-wenn keine andere Möglichkeiten bestehen, ist das Erstellen elektrischer Einrichtungen längs der Kantonsstrasse im Grenzbereich
-des Biotops mit den Dienstbarkeitsberechtigten vorgängig abzusprechen;
-b.
-das Zelten, Campieren und Feuern;
-c.
-Abgraben, Ablagerungen und Terrainveränderungen aller Art;
-d.
-das Pflücken, Ausgraben und Beseitigen von Pflanzen aller Art
-(Kleinpflanzen, Sträucher, Bäume usw.) sowie das Fangen oder
-Stören der Tiere und ihrer Gelege;
-e.
-das Baden in den Gewässern und das Befahren derselben mit
-Booten aller Art;
-f.
-das Anbringen von Hartbelägen auf den Wegen;
-g.
-das Ausüben der Jagd und der Fischerei, ausgenommen jagdliche
-Massnahmen im Zusammenhang mit der Nachsuche von waidwundem Wild;
-h.
-die Verwendung von Pestiziden und Düngern;
-i.
-Aufforstungen;
-k.
-das Einsetzen fremder und nicht standortgemässer Pflanzen und
-Tiere.
-3
-Das Entfernen, Versetzen und Neuanpflanzen von Bäumen und Sträuchern
-und Pflanzen jeglicher Art bedarf einer Bewilligung der Abteilung Umweltschutz und Energie (Abteilung). *
-4
-Das Schutzgebiet darf nur auf den bestehenden, markierten Wegen betreten werden. Sofern Eislauf betrieben werden soll, sind geeignete Flächen auf
-Parzelle Nr. 1334 (in Nachachtung des Gemeindeversammlungsbeschlusses
-vom 19. Dezember 1962) in Zusammenarbeit mit den Dienstbarkeitsberechtigten auszuscheiden. Für diesen Fall ist eine provisorische Umzäunung zu
-erstellen und die Einhaltung der Schutzvorschriften speziell zu überwachen.
-5
-Auf dem Strässchen längs der östlichen Grenze gilt das allgemeine Fahrverbot, ausgenommen für die Bedürfnisse der Waldwirtschaft und des Militärs.
-6
-Das Schutzgebiet ist im Sinne des Schutzzieles nach den Weisungen der
-Abteilung durch die Stiftung «Pro Mollis» zu hegen. *
+Das Schutzgebiet soll als Biotop sowie als bedeutendes Element der Landschaft ungeschmälert erhalten bleiben.
 2
+Die im Gebiet vorkommenden wildlebenden Pflanzen, Tiere und Pilze sollen vor Schädigung, Gefährdung oder Störung bewahrt werden.
+3
+Die Amphibienvorkommen im Schutzgebiet sollen gesichert und ihr
+Lebensraum bei sich bietenden Gelegenheiten im Sinne des Bundesrechts
+verbessert werden.
+1
 
 Art. 3
 
-Besondere Vorschriften für die Zone I
+Bestimmungen für das ganze Gebiet
 
-Die Zone I umfasst die eigentlichen Feucht- und Trockengebiete und die
-Teiche.
+Im ganzen Schutzgebiet sind alle Nutzungen, Vorkehrungen und Einrichtungen, die im Landschaftsbild nachteilig in Erscheinung treten oder Pflanzen, Tiere oder Pilze gefährden oder stören verboten.
 2
-Die Schilf- und Seggenbestände sind wie bis anhin jährlich einmal zwischen dem 15. September und 15. März zu schneiden. Eine Verlandung und
-Verbuschung derselben ist zu vermeiden. Das Schnittgut ist abzuführen.
-Entwässerungen sind untersagt.
+Insbesondere sind verboten:
+a.
+das Errichten von Bauten und Anlagen aller Art (Gebäude, Mauern,
+Reklamevorrichtungen, Antennen, Freileitungen und dergleichen),
+die nicht zwingend für die bestimmungsgemässe Nutzung des Gebietes notwendig sind oder ausserhalb des Schutzgebietes realisiert werden können;
+1
+
+1)
+2)
+3)
+
+GS IV G/1/1
+SR 451
+SR 451.34
+
+SBE 2021 05
+
+1
+
+IV G/5/3
+das Entfachen von Feuern, das Lagern, Zelten und Campieren sowie das Überlassen von Standplätzen zum Aufstellen von Wohnwagen, Zelten und dergleichen;
+c.
+Ablagerungen, Abgrabungen und Terrainveränderungen jeder Art;
+d.
+das Ausbringen von Düngern und die Verwendung von Pestiziden
+jeglicher Art;
+e.
+Ackerbau, Gartenbau sowie die Beweidung mit Nutz- oder Haustieren;
+f.
+das Deponieren von Laub-, Garten- oder sonstigen Abfällen;
+g.
+das Befahren, Betreten und Reiten abseits der markierten Wege;
+h.
+das Aussetzen und Einbringen von Pflanzen, Tieren oder Pilzen;
+i.
+das Pflücken, Sammeln, Ausgraben oder Zerstören von wildwachsenden Pflanzen oder Pilzen;
+j.
+das Töten, Verletzen, Fangen oder Stören von Tieren sowie die
+Beschädigung, Zerstörung oder Entfernung ihrer Eier, Larven,
+Puppen, Nester oder Brutstätten;
+k.
+das Ausüben der Jagd;
+l.
+das Ausüben der Fischerei;
+m.
+die Vornahme von Entwässerungen und das Einleiten von Abwässern oder belastetem Oberflächenwasser;
+n.
+das Baden;
+o.
+das Befahren der Gewässer mit Booten und Schwimmkörpern aller Art;
+p.
+das Füttern von Tieren.
+3
+Hunde sind im Schutzgebiet an der Leine zu führen.
+b.
+
+Art. 4
+1
+
+Die Gewässer sind soweit wie möglich fischfrei zu halten.
+
+Art. 5
+1
+
+Besondere Vorschriften für die Zone 1 (Kernzone)
+
+Besondere Vorschriften für die Zone 2 (Umgebungszone)
+
+Die Lagerung von Holz ist zulässig.
+
+Art. 6
+
+Ausnahmen
+
+Die Abteilung Umweltschutz und Energie kann Ausnahmen von diesen Bestimmungen bewilligen, wenn besondere Verhältnisse, insbesondere öffentliche Interessen, dies rechtfertigen, keine Beeinträchtigungen von Schutzzielen zu erwarten sind und übergeordnetes Recht dies zulässt.
+2
+Die Bewilligungen sind zu befristen, soweit es sich nicht um Bauten oder
+Anlagen handelt.
+3
+Eingriffe für den Hochwasserschutz, insbesondere die Freilegung verschütteter Gerinne und Sammler, sind zulässig. Soweit Biotope oder geschützte
+Arten betroffen sind, sind die Eingriffe schonend vorzunehmen beziehungsweise nach Möglichkeit wieder rückgängig zu machen.
 1
 
 2
 
 IV G/5/3
-Im nördlichen Teil, d. h. längs der dortigen Fahrpisten, ist die Bepflanzung
-derart niedrig zu halten, dass die darauf fahrenden Flugzeuge nicht gehindert werden (15 m Abstand längs Fahrbahn).
+Standortgebundene Tätigkeiten für die Bewirtschaftung des Waldes innerhalb und ausserhalb des Schutzgebietes, insbesondere das Befahren der
+Rückegassen und Wege, sowie die kurzfristige Lagerung von Holz sind zulässig. Voraussetzung ist, dass die Arbeiten innerhalb des Schutzgebietes
+gemäss dem Pflegeplan und ausserhalb davon gemäss den einschlägigen
+Vorgaben und Strategien für die Waldpflege und die Waldbewirtschaftung
+erfolgen.
+5
+Das Betreten und, soweit notwendig, das Befahren zum Zwecke der Pflege, des Unterhalts oder der Kontrolle ist zulässig durch:
+a.
+die jeweiligen Bewirtschafterinnen und Bewirtschafter sowie die
+Grundeigentümerinnen und Grundeigentümer und ihre Beauftragten;
+b.
+Organe des Bundes, des Kantons, der Gemeinden und ihre jeweiligen Beauftragten.
+6
+Der Unterhalt der militärischen Anlagen im Schutzgebiet sowie die Errichtung von Freifeldantennen durch die Armee auf den Unterständen im
+Schutzgebiet sind zulässig.
 4
-Die Teiche sind fischfrei zu halten.
+
+Art. 7
+
+Pflege, Unterhalt und Pflegeplan
+
+Das Schutzgebiet ist fachgerecht zu unterhalten und zu pflegen. Die dafür
+erforderlichen Massnahmen sind von den Verboten gemäss Artikel 3 ausgenommen. Sie werden im Pflegeplan festgelegt.
+2
+Die Abteilung Umweltschutz und Energie beschliesst den Pflegeplan nach
+Anhörung der Grundeigentümerinnen und Grundeigentümer, der Gemeinde
+Glarus Nord, der interessierten Organisationen und kantonalen Fachstellen. Der Pflegeplan wird periodisch überprüft.
+3
+Die Abteilung Umweltschutz und Energie trägt die Kosten für die Massnahmen gemäss dem Pflegeplan, soweit sie nicht von Dritten finanziert werden.
+1
+
+Art. 8
+
+Vollzug
+
+Der Vollzug dieses Beschlusses erfolgt durch die Abteilung Umweltschutz
+und Energie. Vorbehalten bleiben ausdrückliche andere Zuständigkeiten gemäss der übergeordneten Gesetzgebung oder in diesem Beschluss.
+2
+Für die Schutzgebietskontrolle ist Artikel 40 der Kantonalen Natur- und
+Heimatschutzverordnung4) massgeblich.
+1
+
+Art. 9
+
+Unterhaltsverträge
+
+Die Abteilung Umweltschutz und Energie sichert die Pflege und den Unterhalt der Flächen gemäss dem Pflegeplan durch Verträge mit den Grundeigentümerinnen und Grundeigentümern sowie den Bewirtschafterinnen und
+Bewirtschaftern.
+1
+
+4)
+
+GS IV G/1/2
+
 3
 
-Art. 4
-
-Besondere Vorschriften für die Zone II
-
-Die Zone II umfasst das Wiesland am Süd- und Ostrand des Schutzgebietes.
+IV G/5/3
+Mit Zustimmung der Grundeigentümerinnen und Grundeigentümer können
+Pflegemassnahmen durch die Abteilung Umweltschutz und Energie oder
+von der Abteilung beauftragte Dritte durchgeführt werden.
 2
-Die landwirtschaftliche Nutzung ist unter Vorbehalt der Absätze 3 und 4 gestattet.
-3
-Die Düngung mit Natur- und Kunstdüngern sowie die Beweidung sind verboten.
-4
-Die Wiesen sind ein- bis zweimal jährlich und nicht vor Mitte Juni zu
-schneiden; das Gras bzw. das Heu ist abzuführen.
+
+Art. 10
+
+Strafbestimmungen
+
+Widerhandlungen gegen diese Bestimmungen werden gemäss Artikel 20
+des Gesetzes über den Natur- und Heimatschutz bestraft. Vorbehalten bleiben weitergehende Strafbestimmungen des eidgenössischen oder kantonalen Rechts.
 1
 
-Art. 5 *
+Art. 11
 
-Ausnahmen
+Wiederherstellung
 
-Die Abteilung kann nach Anhören der Bodeneigentümer und der Stiftung
-«Pro Mollis» Ausnahmen von diesen Bestimmungen bewilligen, wenn öffentliche oder wissenschaftliche Interessen dies rechtfertigen.
+Die Wiederherstellung des ursprünglichen Zustandes bei Widerhandlungen
+gegen die vorliegenden Bestimmungen richtet sich nach Artikel 22 des Gesetzes über den Natur- und Heimatschutz.
 1
 
-Art. 6
-
-Wiederherstellung, Strafbestimmung *
-
-Bei Übertretungen dieser Bestimmungen kann die Abteilung die Wiederherstellung des früheren Zustandes verlangen. Wird eine solche Anordnung
-nicht befolgt, so ist die Abteilung berechtigt, die notwendigen Massnahmen
-auf Kosten des Fehlbaren durchführen zu lassen. *
-2
-Widerhandlungen gegen diese Bestimmungen werden gemäss Artikel 16
-des Gesetzes über den Natur- und Heimatschutz bestraft; vorbehalten bleiben weitergehende Strafbestimmungen des eidgenössischen und kantonalen Rechtes.
-1
-
-Art. 7 *
+Art. 12
 1
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz 1).
+Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz5).
 
-Art. 8 *
-
-Vollzug
-
-Der Vollzug obliegt der Abteilung im Einvernehmen mit der Gemeinde Mollis. Für die Betreuungs- und Überwachungsfunktionen steht ihr die Stiftung
-«Pro Mollis» zur Verfügung. Es können auch private Organisationen des Naturschutzes zugezogen werden.
-1
-
-1)
-
-GS III G/1
-
-3
-
-IV G/5/3
-Art. 9
-
-Inkrafttreten
-
-Dieser Beschluss tritt auf den 1. November 1981 in Kraft und wird im
-Grundbuch als Dienstbarkeit zulasten der Grundeigentümer (Gemeinde Mollis, Parz. Nr. 1334; EMD, Teil der Parz. Nrn. 1198 und 957) und zugunsten
-des Kantons und des Schweizerischen Bundes für Naturschutz eingetragen.
-1
+5)
 
 4
 
-IV G/5/3
+GS III G/1
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+2724100
 
-Inkrafttreten
+2724200
 
-Element
+2724300
 
-Änderung
+2724400
 
-SBE Fundstelle
+Kantonales Naturschutzgebiet
+Amphibienlaichgebiet Feldbach, Mollis
+Schutzzonenplan
+1216300
 
-28.03.1989
+1216300
 
-28.03.1989
+Schutzgebiet
+Schutzgebietsgrenze
+Zonierung
+Zone 1: Amphibienlaichgebiet
+Zone 2: Umgebungszone
+Regierungsratsbeschluss § 576 vom 24.11.2020
 
-Art. 7
+1216200
 
-totalrevidiert
+1216200
 
-SBE IV/1 15
+1216100
 
-21.03.2006
+1216100
 
-07.05.2006
+1216000
 
-Ingress
+1216000
 
-geändert
+1215900
 
-SBE IX/7 358
+1215900
 
-21.03.2006
+1215800
 
-07.05.2006
+1215800
 
-Art. 2 Abs. 3
+2724100
 
-geändert
+2724200
 
-SBE IX/7 358
+2724300
 
-21.03.2006
+Kartendaten: Kanton Glarus und Glarner Gemeinden | Kartengrundlage: Swissimage (c) 2019 Bundesamt für Landestopografie, Plan für das Grundbuch
 
-07.05.2006
+2724400
 
-Art. 2 Abs. 6
-
-geändert
-
-SBE IX/7 358
-
-21.03.2006
-
-07.05.2006
-
-Art. 5
-
-totalrevidiert
-
-SBE IX/7 358
-
-21.03.2006
-
-07.05.2006
-
-Art. 6
-
-Sachüberschrift geänd.
-
-SBE IX/7 358
-
-21.03.2006
-
-07.05.2006
-
-Art. 6 Abs. 1
-
-geändert
-
-SBE IX/7 358
-
-21.03.2006
-
-07.05.2006
-
-Art. 8
-
-totalrevidiert
-
-SBE IX/7 358
-
-5
-
-IV G/5/3
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Ingress
-
-21.03.2006
-
-07.05.2006
-
-geändert
-
-SBE IX/7 358
-
-Art. 2 Abs. 3
-
-21.03.2006
-
-07.05.2006
-
-geändert
-
-SBE IX/7 358
-
-Art. 2 Abs. 6
-
-21.03.2006
-
-07.05.2006
-
-geändert
-
-SBE IX/7 358
-
-Art. 5
-
-21.03.2006
-
-07.05.2006
-
-totalrevidiert
-
-SBE IX/7 358
-
-Art. 6
-
-21.03.2006
-
-07.05.2006
-
-Sachüberschrift geänd.
-
-SBE IX/7 358
-
-Art. 6 Abs. 1
-
-21.03.2006
-
-07.05.2006
-
-geändert
-
-SBE IX/7 358
-
-Art. 7
-
-28.03.1989
-
-28.03.1989
-
-totalrevidiert
-
-SBE IV/1 15
-
-Art. 8
-
-21.03.2006
-
-07.05.2006
-
-totalrevidiert
-
-SBE IX/7 358
-
-6
-
-IV G/5/3
-Anhang: Plan
-Stand: 01. November 1981
-
-IV G/6
-
-Schutz des Feucht- und Trockenbiotops «Feldbach» Mollis – B
-
-2
-
-1
+Druck: 24.11.2020 / A3
