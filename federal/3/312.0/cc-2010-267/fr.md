@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP)"
 short: "CPP"
 lang: "fr"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20200201/fr/xml/fedlex-data-admin-ch-eli-cc-2010-267-20200201-fr-xml-3.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2010-267-20210301-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Code de procédure pénale suisse
 
 (Code de procédure pénale, CPP)
 
-du 5 octobre 2007 (Etat le 1<sup>er</sup> février 2020)
+du 5 octobre 2007 (Etat le 1<sup>er</sup> mars 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -4046,6 +4046,32 @@ Le tribunal apprécie librement:
 
 <sup>4</sup> Il donne à la personne concernée et aux autorités l’occasion de s’exprimer sur les décisions envisagées et de soumettre leurs propositions.
 
+###### Art. 364a[^156] Détention pour des motifs de sûreté ordonnée en vue d’une décision judiciaire ultérieure indépendante
+
+<sup>1</sup>
+
+L’autorité compétente pour l’introduction de la procédure tendant à rendre une décision judiciaire ultérieure indépendante peut faire arrêter le condamné s’il y a de sérieuses raisons de penser:
+
+- a. que l’exécution d’une peine ou d’une mesure privative de liberté sera ordonnée à son encontre, et
+- b.
+  qu’il:
+  - 1. se soustraira à son exécution, ou qu’il
+  - 2. commettra à nouveau un crime ou un délit grave.
+
+<sup>2</sup> Les art. 222 à 228 sont applicables par analogie à la procédure.
+
+<sup>3</sup> L’autorité compétente transmet le dossier et sa demande dès que possible au tribunal qui rend la décision ultérieure indépendante.
+
+###### Art. 364b[^157] Détention pour des motifs de sûreté pendant la procédure judiciaire
+
+<sup>1</sup> La direction de la procédure peut faire arrêter le condamné aux conditions de l’art. 364*a*, al. 1.
+
+<sup>2</sup> Elle mène une procédure de détention en appliquant par analogie l’art. 224 et propose au tribunal des mesures de contrainte ou à la direction de la procédure de la juridiction d’appel d’ordonner la détention pour des motifs de sûreté. Les art. 225 et 226 sont applicables par analogie à la procédure.
+
+<sup>3</sup> L’art. 227 est applicable par analogie à la procédure lorsqu’il y a eu détention pour des motifs de sûreté.
+
+<sup>4</sup> Au surplus, les art. 222 et 230 à 233 sont applicables par analogie.
+
 ###### Art. 365 Décision
 
 <sup>1</sup> Le tribunal statue sur la base du dossier. Il peut aussi ordonner des débats.
@@ -4121,7 +4147,7 @@ La procédure par défaut ne peut être engagée qu’aux conditions suivantes:
 
 ###### Art. 372 Conditions et compétence
 
-<sup>1</sup> Si un cautionnement préventif prévu à l’art. 66 CP[^156] ne peut être ordonné dans le cadre de la procédure pénale engagée contre le prévenu, une procédure indépendante est engagée.
+<sup>1</sup> Si un cautionnement préventif prévu à l’art. 66 CP[^158] ne peut être ordonné dans le cadre de la procédure pénale engagée contre le prévenu, une procédure indépendante est engagée.
 
 <sup>2</sup> Si le prévenu est en détention parce qu’il risque de passer à l’acte ou de récidiver, le cautionnement préventif n’est pas ordonné.
 
@@ -4129,7 +4155,7 @@ La procédure par défaut ne peut être engagée qu’aux conditions suivantes:
 
 ###### Art. 373 Procédure
 
-<sup>1</sup> Le ministère public interroge les personnes concernées, puis transmet le dossier au tribunal des mesures de contrainte. Celui-ci ordonne les mesures prévues à l’art. 66 CP[^157]. La personne concernée peut recourir devant l’autorité de recours contre la décision ordonnant la mise en détention.
+<sup>1</sup> Le ministère public interroge les personnes concernées, puis transmet le dossier au tribunal des mesures de contrainte. Celui-ci ordonne les mesures prévues à l’art. 66 CP[^159]. La personne concernée peut recourir devant l’autorité de recours contre la décision ordonnant la mise en détention.
 
 <sup>2</sup> La personne menacée dispose des mêmes droits que la partie plaignante. Elle peut pour de justes motifs être astreinte à fournir des sûretés pour couvrir les frais de procédure et les indemnités.
 
@@ -4143,7 +4169,7 @@ La procédure par défaut ne peut être engagée qu’aux conditions suivantes:
 
 ###### Art. 374 Conditions et procédure
 
-<sup>1</sup> Si le prévenu est irresponsable et que la punissabilité au sens de l’art. 19, al. 4, ou 263 CP[^158] n’entre pas en ligne de compte, le ministère public demande par écrit au tribunal de première instance de prononcer une mesure au sens des art. 59 à 61, 63, 64, 67, 67*b* ou 67*e* CP, sans prononcer le classement de la procédure pour irresponsabilité du prévenu.[^159]
+<sup>1</sup> Si le prévenu est irresponsable et que la punissabilité au sens de l’art. 19, al. 4, ou 263 CP[^160] n’entre pas en ligne de compte, le ministère public demande par écrit au tribunal de première instance de prononcer une mesure au sens des art. 59 à 61, 63, 64, 67, 67*b* ou 67*e* CP, sans prononcer le classement de la procédure pour irresponsabilité du prévenu.[^161]
 
 <sup>2</sup>
 
@@ -4217,7 +4243,7 @@ Le Ministère public de la Confédération peut recourir contre des décisions c
 
 <sup>2</sup> La partie plaignante ne peut pas interjeter recours sur la question de la peine ou de la mesure prononcée.
 
-<sup>3</sup> Si le prévenu, le condamné ou la partie plaignante décèdent, leurs proches au sens de l’art. 110, al. 1, CP[^160] peuvent, dans l’ordre de succession, interjeter recours ou poursuivre la procédure à condition que leurs intérêts juridiquement protégés aient été lésés.
+<sup>3</sup> Si le prévenu, le condamné ou la partie plaignante décèdent, leurs proches au sens de l’art. 110, al. 1, CP[^162] peuvent, dans l’ordre de succession, interjeter recours ou poursuivre la procédure à condition que leurs intérêts juridiquement protégés aient été lésés.
 
 ###### Art. 383 Fourniture de sûretés
 
@@ -4494,7 +4520,7 @@ La juridiction d’appel ne peut traiter l’appel en procédure écrite que:
 - b. si seules les conclusions civiles sont attaquées;
 - c. si le jugement de première instance ne porte que sur des contraventions et que l’appel ne porte pas sur une déclaration de culpabilité pour un crime ou un délit;
 - d. si seuls des frais, des indemnités ou la réparation du tort moral sont attaqués;
-- e. si seules des mesures au sens des art. 66 à 73 CP[^161] sont attaquées.
+- e. si seules des mesures au sens des art. 66 à 73 CP[^163] sont attaquées.
 
 <sup>2</sup>
 
@@ -4549,7 +4575,7 @@ Toute personne lésée par un jugement entré en force, une ordonnance pénale, 
 
 <sup>2</sup>
 
-La révision pour violation de la Convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales (CEDH)[^162] peut être demandée aux conditions suivantes:
+La révision pour violation de la Convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales (CEDH)[^164] peut être demandée aux conditions suivantes:
 
 - a. la Cour européenne des droits de l’homme a constaté dans un arrêt définitif une violation de la CEDH ou de ses protocoles;
 - b. une indemnité n’est pas de nature à remédier aux effets de la violation;
@@ -4668,7 +4694,7 @@ On entend notamment par débours:
 
 <sup>1</sup> Les frais de procédure sont mis à la charge de la Confédération ou du canton qui a conduit la procédure; les dispositions contraires du présent code sont réservées.
 
-<sup>2</sup> et <sup>3</sup> ... [^163]
+<sup>2</sup> et <sup>3</sup> ... [^165]
 
 ###### Art. 424 Calcul et émoluments
 
@@ -4849,7 +4875,7 @@ Les jugements et les autres décisions de clôture contre lesquels un moyen de r
 
 ###### Art. 439 Exécution des peines et des mesures
 
-<sup>1</sup> La Confédération et les cantons désignent les autorités compétentes pour l’exécution des peines et des mesures et règlent la procédure; les réglementations spéciales prévues par le présent code et par le CP[^164] sont réservées.
+<sup>1</sup> La Confédération et les cantons désignent les autorités compétentes pour l’exécution des peines et des mesures et règlent la procédure; les réglementations spéciales prévues par le présent code et par le CP[^166] sont réservées.
 
 <sup>2</sup> L’autorité d’exécution édicte un ordre d’exécution de peine.
 
@@ -4888,7 +4914,7 @@ Elle défère le cas dans les cinq jours à compter de la mise en détention:
 
 ###### Art. 442 Exécution des décisions sur le sort des frais de procédure et des autres prestations financières
 
-<sup>1</sup> Le recouvrement des frais de procédure, des peines pécuniaires, des amendes et des autres prestations financières découlant d’une procédure pénale est régi par les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^165].
+<sup>1</sup> Le recouvrement des frais de procédure, des peines pécuniaires, des amendes et des autres prestations financières découlant d’une procédure pénale est régi par les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^167].
 
 <sup>2</sup> Les créances portant sur les frais de procédure se prescrivent par dix ans à compter du jour où la décision sur les frais est entrée en force. L’intérêt moratoire se monte à 5 %.
 
@@ -4898,7 +4924,7 @@ Elle défère le cas dans les cinq jours à compter de la mise en détention:
 
 ###### Art. 443 Exécution des décisions portant sur des prétentions civiles
 
-Dans la mesure où le jugement porte sur des conclusions civiles, il est exécuté conformément au droit de procédure civile applicable au lieu de l’exécution et à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^166].
+Dans la mesure où le jugement porte sur des conclusions civiles, il est exécuté conformément au droit de procédure civile applicable au lieu de l’exécution et à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^168].
 
 ###### Art. 444 Publications officielles
 
@@ -4982,7 +5008,7 @@ L’art. 453 est applicable par analogie aux oppositions contre les ordonnancesp
 
 Lorsque des procédures introduites par la partie plaignante selon l’ancien droit cantonal étaient pendantes devant un tribunal de première instance avant l’entrée en vigueur du présent code, elles se poursuivent jusqu’à la clôture de la procédure de première instance selon l’ancien droit, devant le tribunal compétent jusqu’alors.
 
-### Section 5[^167] Disposition transitoire de la modification du 28 septembre 2012
+### Section 5[^169] Disposition transitoire de la modification du 28 septembre 2012
 
 ###### Art. 456a
 
@@ -4996,7 +5022,7 @@ Les auditions accomplies dans le cadre des procédures en cours après l’entr�
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^168]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^170]
 
 Annexe 1
 
@@ -5008,14 +5034,14 @@ I
 
 Sont abrogées:
 
-- 1. la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale[^169];
-- 2. la loi fédérale du 20 juin 2003 sur l’investigation secrète[^170].
+- 1. la loi fédérale du 15 juin 1934 sur la procédure pénale fédérale[^171];
+- 2. la loi fédérale du 20 juin 2003 sur l’investigation secrète[^172].
 
 II
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-...[^171]
+...[^173]
 
 Annexe 2
 
@@ -5025,7 +5051,7 @@ Annexe 2
 
 ## 1. C Coordination de l’art. 305, al. 2, let. b, CPP avec la nouvelle LAVI
 
-Quel que soit l’ordre dans lequel le code de procédure pénale du 5 octobre 2007 (CPP) et la loi du 23 mars 2007 sur l’aide aux victimes (nouvelle LAVI)*[^172]* entrent en vigueur*[^173]*, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, l’art. 305, al. 2, let. b, CPP est modifié comme suit:
+Quel que soit l’ordre dans lequel le code de procédure pénale du 5 octobre 2007 (CPP) et la loi du 23 mars 2007 sur l’aide aux victimes (nouvelle LAVI)*[^174]* entrent en vigueur*[^175]*, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, l’art. 305, al. 2, let. b, CPP est modifié comme suit:
 
 ...
 
@@ -5033,7 +5059,7 @@ Quel que soit l’ordre dans lequel le code de procédure pénale du 5 octobre 2
 
 Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le ch. 9 de l’annexe 1 du CPP devient caduc et la nouvelle LAVI est modifiée conformément au ch. 10 de l’annexe 1 du CPP.
 
-## 3. C Coordination de la procédure pénale militaire du 23 mars 1979[^174] (annexe 1, ch. 12, CPP) avec la nouvelle LAVI
+## 3. C Coordination de la procédure pénale militaire du 23 mars 1979[^176] (annexe 1, ch. 12, CPP) avec la nouvelle LAVI
 
 Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, les art. 84a, 104, al. 3, et 118, al. 2 du ch. 12 de l’annexe 1 du CPP ont la teneur suivante:
 
@@ -5196,22 +5222,24 @@ Quel que soit l’ordre dans lequel le CPP et la nouvelle LAVI entrent en vigueu
 [^153]: Abrogée par l’annexe ch. 3 de la LF du 19 juin 2015 (Réforme du droit des sanctions), avec effet au 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
 [^154]: RS 311.0
 [^155]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^156]: RS 311.0
-[^157]: RS 311.0
+[^156]: Introduit par le ch. I de la LF du 25 sept. 2020 (Détention pour des motifs de sûreté dans le cadre d’une procédure ultérieure indépendante), en vigueur depuis le 1er mars 2021 (RO 2021 75; FF 2019 6351).
+[^157]: Introduit par le ch. I de la LF du 25 sept. 2020 (Détention pour des motifs de sûreté dans le cadre d’une procédure ultérieure indépendante), en vigueur depuis le 1er mars 2021 (RO 2021 75; FF 2019 6351).
 [^158]: RS 311.0
-[^159]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et de l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^159]: RS 311.0
 [^160]: RS 311.0
-[^161]: RS 311.0
-[^162]: RS 0.101
-[^163]: Abrogés par l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, avec effet au 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
-[^164]: RS 311.0
-[^165]: RS 281.1
-[^166]: RS 281.1
-[^167]: Introduite par le ch. I 2 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-[^168]: ACF du 31 mars 2010
-[^169]: [RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725 ch. II, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205 anexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463 annexe ch. 3, 2009 6605 annexe ch. II 3]
-[^170]: [RO 2004 1409, 2006 2197 annexe ch. 29 5437 art. 2 ch. 2, 2007 5437 annexe ch. II 6]
-[^171]: Les mod. peuvent être consultées au RO 2010 1881.
-[^172]: RS 312.5
-[^173]: La nouvelle LAVI est entrée en vigueur le 1er janv. 2009.
-[^174]: RS 322.1
+[^161]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et de l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^162]: RS 311.0
+[^163]: RS 311.0
+[^164]: RS 0.101
+[^165]: Abrogés par l’annexe ch. II 7 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, avec effet au 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
+[^166]: RS 311.0
+[^167]: RS 281.1
+[^168]: RS 281.1
+[^169]: Introduite par le ch. I 2 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
+[^170]: ACF du 31 mars 2010
+[^171]: [RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725 ch. II, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205 anexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463 annexe ch. 3, 2009 6605 annexe ch. II 3]
+[^172]: [RO 2004 1409, 2006 2197 annexe ch. 29 5437 art. 2 ch. 2, 2007 5437 annexe ch. II 6]
+[^173]: Les mod. peuvent être consultées au RO 2010 1881.
+[^174]: RS 312.5
+[^175]: La nouvelle LAVI est entrée en vigueur le 1er janv. 2009.
+[^176]: RS 322.1
