@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "651"
 title: "Loi concernant la péréquation financière"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/48967/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200628/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9241"
 format: "pdf"
 ---
@@ -475,7 +475,7 @@ premières années, un montant de 1 million de francs est affecté annuellement
 au fonds d'aide aux fusions (art. 10 du décret sur la fusion de communes 3))
 par le fonds de péréquation financière. Dès la quatrième année, l'alimentation
 passe à 0,5 million de francs jusqu'à ce que l'alimentation totale du fonds
-d'aide aux fusions atteigne 10 millions de francs.
+d'aide aux fusions atteigne 13 millions de francs.34)
 
 8
 
@@ -822,7 +822,7 @@ Article 99
 République et Canton du Jura13) est modifié comme il suit :
 Article 6
 …14)
-8 Le décret du 24 mars 1999 sur le financement de la gestion des déchets15)
+8 Le décret du 24 mars 1999 sur le financement de la gestion des déchets 15)
 
 est modifié comme il suit :
 Article 9, alinéa 3
@@ -949,6 +949,8 @@ RSJU 410.11
 32) RS 642.11
 33) Nouvelle teneur du titre selon le ch. l de la loi du 4 septembre 2019, en vigueur depuis le
 1er janvier 2020
+34) Nouvelle teneur selon le ch. l de la loi du 9 décembre 2020, en vigueur depuis le 1 er mars
+2021
 2)
 
 16
