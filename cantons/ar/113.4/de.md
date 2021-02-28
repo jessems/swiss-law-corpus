@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "113.4"
 title: "Verordnung über COVID-19-Massnahmen: Bevölkerung"
 lang: "de"
-version: "2021-01-20"
-source: "https://www.lexfind.ch/tolv/194291/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33003"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über COVID-19-Massnahmen: Bevölkerung
-vom 12. Dezember 2020 (Stand 20. Januar 2021)
+vom 12. Dezember 2020 (Stand 1. März 2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 40 des Epidemiengesetzes (EpG)1), Art. 8 der Covid-19-Verordnung besondere Lage2) und Art. 59 Abs. 1 lit. a des Gesundheitsgesetzes3),
@@ -74,7 +74,7 @@ Ausserrhodische Gesetzessammlung
 
 Geltungsdauer
 
-Die Massnahmen dieser Verordnung dauern bis und mit 28. Februar 2021,
+Die Massnahmen dieser Verordnung dauern bis und mit 31. März 2021,
 24.00 Uhr. *
 
 2
@@ -88,26 +88,31 @@ Beschluss
 19.01.2021
 19.01.2021
 19.01.2021
+27.02.2021
 
 Inkrafttreten
 20.01.2021
 20.01.2021
 20.01.2021
+01.03.2021
 
 Element
 Art. 1 Abs. 1
 Art. 2
+Art. 5 Abs. 1
 Art. 5 Abs. 1
 
 Änderung
 aufgehoben
 aufgehoben
 geändert
+geändert
 
 Lf. Nr. / Abl.
 1419 / 22.01.2021
 1419 / 22.01.2021
 1419 / 22.01.2021
+1424 / 01.03.2021
 
 3
 
@@ -120,6 +125,7 @@ Element
 Art. 1 Abs. 1
 Art. 2
 Art. 5 Abs. 1
+Art. 5 Abs. 1
 
 4
 
@@ -127,18 +133,22 @@ Beschluss
 19.01.2021
 19.01.2021
 19.01.2021
+27.02.2021
 
 Inkrafttreten
 20.01.2021
 20.01.2021
 20.01.2021
+01.03.2021
 
 Änderung
 aufgehoben
 aufgehoben
+geändert
 geändert
 
 Lf. Nr. / Abl.
 1419 / 22.01.2021
 1419 / 22.01.2021
 1419 / 22.01.2021
+1424 / 01.03.2021
