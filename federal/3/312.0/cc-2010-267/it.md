@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP)"
 short: "CPP"
 lang: "it"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20200201/it/xml/fedlex-data-admin-ch-eli-cc-2010-267-20200201-it-xml-3.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2010-267-20210301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Codice di diritto processuale penale svizzero
 
 (Codice di procedura penale, CPP)
 
-del 5 ottobre 2007 (Stato 1° febbraio 2020)
+del 5 ottobre 2007 (Stato 1° marzo 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -4046,6 +4046,32 @@ Il tribunale di primo grado decide liberamente se:
 
 <sup>4</sup> Il giudice offre alle persone e autorità interessate l’opportunità di esprimersi sulla decisione prevista e di presentare istanze e conclusioni.
 
+###### Art. 364a[^157] Carcerazione di sicurezza in vista di una decisione giudiziaria indipendente successiva
+
+<sup>1</sup>
+
+L’autorità cui compete l’avvio della procedura per l’emanazione di una decisione giudiziaria indipendente successiva può far arrestare il condannato se vi è seriamente da attendersi che:
+
+- a. contro di lui sarà disposta l’esecuzione di una sanzione privativa della libertà; e
+- b.
+  egli:
+  - 1. si sottrarrà all’esecuzione, o
+  - 2. commetterà nuovamente un crimine o un grave delitto.
+
+<sup>2</sup> La procedura è retta per analogia dagli articoli 222–228.
+
+<sup>3</sup> L’autorità competente trasmette quanto prima gli atti corrispondenti, unitamente alla sua richiesta, al giudice cui compete la decisione indipendente successiva.
+
+###### Art. 364b[^158] Carcerazione di sicurezza durante il procedimento giudiziario
+
+<sup>1</sup> Chi dirige il procedimento può far arrestare il condannato alle condizioni di cui all’articolo 364*a* capoverso 1.
+
+<sup>2</sup> Chi dirige il procedimento svolge una procedura di carcerazione applicando per analogia l’articolo 224 e propone al giudice dei provvedimenti coercitivi o a chi dirige il procedimento in sede di appello di ordinare la carcerazione di sicurezza. La procedura è retta per analogia dagli articoli 225 e 226.
+
+<sup>3</sup> Se è già stata ordinata la carcerazione di sicurezza, la procedura è retta per analogia dall’articolo 227.
+
+<sup>4</sup> Per altro, sono applicabili per analogia gli articoli 222 e 230–233.
+
 ###### Art. 365 Decisione
 
 <sup>1</sup> Il giudice decide in base agli atti. Può anche disporre che si svolga un dibattimento.
@@ -4121,7 +4147,7 @@ La procedura contumaciale può essere svolta soltanto se:
 
 ###### Art. 372 Presupposti e competenza
 
-<sup>1</sup> Se la prestazione di una cauzione preventiva secondo l’articolo 66 CP[^157] non può essere ordinata nell’ambito del procedimento penale contro l’imputato, è avviata una procedura indipendente.
+<sup>1</sup> Se la prestazione di una cauzione preventiva secondo l’articolo 66 CP[^159] non può essere ordinata nell’ambito del procedimento penale contro l’imputato, è avviata una procedura indipendente.
 
 <sup>2</sup> La prestazione di una cauzione preventiva non è ordinata qualora l’imputato sia incarcerato per pericolo di recidiva o di messa in atto della minaccia proferita.
 
@@ -4129,7 +4155,7 @@ La procedura contumaciale può essere svolta soltanto se:
 
 ###### Art. 373 Procedura
 
-<sup>1</sup> Il pubblico ministero interroga le persone coinvolte e trasmette in seguito gli atti al giudice dei provvedimenti coercitivi. Questi ordina le misure di cui all’articolo 66 CP[^158]. Se è disposta la carcerazione l’interessato può interporre reclamo presso la giurisdizione di reclamo.
+<sup>1</sup> Il pubblico ministero interroga le persone coinvolte e trasmette in seguito gli atti al giudice dei provvedimenti coercitivi. Questi ordina le misure di cui all’articolo 66 CP[^160]. Se è disposta la carcerazione l’interessato può interporre reclamo presso la giurisdizione di reclamo.
 
 <sup>2</sup> Il minacciato dispone degli stessi diritti dell’accusatore privato. In casi motivati, può essere obbligato a prestare una cauzione per le spese procedurali e le indennità.
 
@@ -4143,7 +4169,7 @@ La procedura contumaciale può essere svolta soltanto se:
 
 ###### Art. 374 Presupposti e procedura
 
-<sup>1</sup> Se lʼimputato non è penalmente imputabile e se lʼapplicazione degli articoli 19 capoverso 4 o 263 CP[^159] non entra in considerazione, il pubblico ministero propone per scritto al tribunale di primo grado una misura di cui agli articoli 59–61, 63, 64, 67, 67*b* o 67*e* CP, senza prima abbandonare il procedimento per incapacità penale dellʼimputato.[^160]
+<sup>1</sup> Se lʼimputato non è penalmente imputabile e se lʼapplicazione degli articoli 19 capoverso 4 o 263 CP[^161] non entra in considerazione, il pubblico ministero propone per scritto al tribunale di primo grado una misura di cui agli articoli 59–61, 63, 64, 67, 67*b* o 67*e* CP, senza prima abbandonare il procedimento per incapacità penale dellʼimputato.[^162]
 
 <sup>2</sup>
 
@@ -4217,7 +4243,7 @@ Il pubblico ministero della Confederazione può interporre ricorso contro le dec
 
 <sup>2</sup> L’accusatore privato non può impugnare una decisione riguardo alla sanzione inflitta.
 
-<sup>3</sup> Alla morte dell’imputato, del condannato o dell’accusatore privato, i congiunti giusta l’articolo 110 capoverso 1 CP[^161] sono legittimati, nell’ordine di successibilità, a interporre ricorso o a continuare la procedura di ricorso già avviata dal defunto, purché siano lesi nei loro interessi giuridicamente protetti.
+<sup>3</sup> Alla morte dell’imputato, del condannato o dell’accusatore privato, i congiunti giusta l’articolo 110 capoverso 1 CP[^163] sono legittimati, nell’ordine di successibilità, a interporre ricorso o a continuare la procedura di ricorso già avviata dal defunto, purché siano lesi nei loro interessi giuridicamente protetti.
 
 ###### Art. 383 Cauzione
 
@@ -4494,7 +4520,7 @@ Il tribunale d’appello può trattare l’appello in procedura scritta se:
 - b. sono impugnati soltanto i punti della sentenza relativi agli aspetti civili;
 - c. la sentenza di primo grado concerne unicamente contravvenzioni e nell’appello non si chiede una condanna per un crimine o un delitto;
 - d. sono impugnate soltanto le conseguenze in materia di spese, di indennità e di riparazione del torto morale;
-- e. sono impugnate soltanto misure ai sensi degli articoli 66–73 CP[^162].
+- e. sono impugnate soltanto misure ai sensi degli articoli 66–73 CP[^164].
 
 <sup>2</sup>
 
@@ -4549,7 +4575,7 @@ Chi è aggravato da una sentenza passata in giudicato, da un decreto d’accusa,
 
 <sup>2</sup>
 
-La revisione per violazione della Convenzione europea del 4 novembre 1950[^163] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) può essere chiesta se:
+La revisione per violazione della Convenzione europea del 4 novembre 1950[^165] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) può essere chiesta se:
 
 - a. la Corte europea dei diritti dell’uomo ha accertato con sentenza definitiva che la CEDU o i suoi Protocolli sono stati violati;
 - b. un’indennità non è atta a compensare le conseguenze della violazione; e
@@ -4668,7 +4694,7 @@ Sono ritenute disborsi in particolare le spese per:
 
 <sup>1</sup> Le spese procedurali sono sostenute dalla Confederazione o dal Cantone che ha condotto il procedimento; sono fatte salve disposizioni derogatorie del presente Codice.
 
-<sup>2</sup> e<sup>3</sup> …[^164]
+<sup>2</sup> e<sup>3</sup> …[^166]
 
 ###### Art. 424 Calcolo ed emolumenti
 
@@ -4849,7 +4875,7 @@ Le sentenze e le altre decisioni che concludono il procedimento contro le quali 
 
 ###### Art. 439 Esecuzione delle pene e delle misure
 
-<sup>1</sup> La Confederazione e i Cantoni designano le autorità competenti per l’esecuzione delle pene e delle misure e stabiliscono la relativa procedura; sono fatte salve le norme speciali previste nel presente Codice e nel CP[^165].
+<sup>1</sup> La Confederazione e i Cantoni designano le autorità competenti per l’esecuzione delle pene e delle misure e stabiliscono la relativa procedura; sono fatte salve le norme speciali previste nel presente Codice e nel CP[^167].
 
 <sup>2</sup> L’autorità d’esecuzione emette un ordine d’esecuzione.
 
@@ -4888,7 +4914,7 @@ Entro cinque giorni dall’incarcerazione, l’autorità d’esecuzione sottopon
 
 ###### Art. 442 Esecuzione delle decisioni concernenti le spese procedurali e le altre prestazioni finanziarie
 
-<sup>1</sup> Le spese procedurali, le pene pecuniarie, le multe e le altre prestazioni finanziarie da fornire nell’ambito del procedimento penale sono riscosse conformemente alle disposizioni della legge federale dell’11 aprile 1889[^166] sull’esecuzione e sul fallimento.
+<sup>1</sup> Le spese procedurali, le pene pecuniarie, le multe e le altre prestazioni finanziarie da fornire nell’ambito del procedimento penale sono riscosse conformemente alle disposizioni della legge federale dell’11 aprile 1889[^168] sull’esecuzione e sul fallimento.
 
 <sup>2</sup> Le pretese per spese procedurali si prescrivono in dieci anni a decorrere dal giudicato della decisione sulle spese. L’interesse moratorio è del 5 per cento.
 
@@ -4898,7 +4924,7 @@ Entro cinque giorni dall’incarcerazione, l’autorità d’esecuzione sottopon
 
 ###### Art. 443 Esecuzione delle sentenze penali quanto agli aspetti civili
 
-Nella misura in cui concernono pretese civili, le sentenze sono eseguite conformemente alla procedura civile vigente nel luogo dell’esecuzione e alla legge federale dell’11 aprile 1889[^167] sull’esecuzione e sul fallimento.
+Nella misura in cui concernono pretese civili, le sentenze sono eseguite conformemente alla procedura civile vigente nel luogo dell’esecuzione e alla legge federale dell’11 aprile 1889[^169] sull’esecuzione e sul fallimento.
 
 ###### Art. 444 Pubblicazioni ufficiali
 
@@ -4982,7 +5008,7 @@ All’opposizione contro i decreti d’accusa si applica per analogia l’artico
 
 Sino alla chiusura del procedimento di primo grado, i procedimenti su azione penale privata secondo il diritto cantonale anteriore pendenti dinanzi a un giudice di primo grado al momento dell’entrata in vigore del presente Codice sono continuati secondo il diritto anteriore dal medesimo giudice.
 
-### Sezione 5:[^168] Disposizione transitoria della modifica del 28 settembre 2012
+### Sezione 5:[^170] Disposizione transitoria della modifica del 28 settembre 2012
 
 ###### Art. 456a
 
@@ -4996,7 +5022,7 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^169] 1° gennaio 2011
+Data dell’entrata in vigore:[^171] 1° gennaio 2011
 
 Allegato 1
 
@@ -5008,14 +5034,14 @@ I
 
 Sono abrogate:
 
-- 1. la legge federale del 15 giugno 1934[^170] sulla procedura penale;
-- 2. la legge federale del 20 giugno 2003[^171] sull’inchiesta mascherata.
+- 1. la legge federale del 15 giugno 1934[^172] sulla procedura penale;
+- 2. la legge federale del 20 giugno 2003[^173] sull’inchiesta mascherata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^172]
+…[^174]
 
 Allegato 2
 
@@ -5023,9 +5049,9 @@ Allegato 2
 
 # Disposizioni di coordinamento con altri nuovi atti normativi
 
-## 1. Coordinamento dell’art. 305 cpv. 2 lett. b del Codice di procedura penale con la nuova legge concernente l’aiuto alle vittime di reati[^173]
+## 1. Coordinamento dell’art. 305 cpv. 2 lett. b del Codice di procedura penale con la nuova legge concernente l’aiuto alle vittime di reati[^175]
 
-*Indipendentemente dal fatto che entri prima in vigore la legge federale del 23 marzo 2007*[^174]*concernente l’aiuto alle vittime di reati (nuova LAV) o il Codice di proced**u**ra penale del 5 ottobre 2007* *(CPP), alla seconda di queste entrate in vigore o in caso di entr**a**ta in vigore simultanea delle due leggi, l’ar**ticolo 305 capoverso 2 lettera b del prese**n**te Codice avrà il seguente tenore:*
+*Indipendentemente dal fatto che entri prima in vigore la legge federale del 23 marzo 2007*[^176]*concernente l’aiuto alle vittime di reati (nuova LAV) o il Codice di proced**u**ra penale del 5 ottobre 2007* *(CPP), alla seconda di queste entrate in vigore o in caso di entr**a**ta in vigore simultanea delle due leggi, l’ar**ticolo 305 capoverso 2 lettera b del prese**n**te Codice avrà il seguente tenore:*
 
 …
 
@@ -5035,13 +5061,13 @@ Allegato 2
 
 ## 3. Coordinamento della procedura penale militare (allegato 1 n. 12 CPP) con la nuova LAV
 
-*Indipendentemente dal fatto che entri prima in vigore la nuova LAV o il CPP, alla seconda di queste entrate in vigore o in caso di entrata in vigore simu**l**tanea delle due leggi, gli ar**ticoli 84a, 104 capoverso 3 e 118 capoverso 2 della procedura penale militare del 23 marzo 1979*[^175]*nel tenore del numero 12 dell’allegato 1 CPP risulteranno modificate come segue:*
+*Indipendentemente dal fatto che entri prima in vigore la nuova LAV o il CPP, alla seconda di queste entrate in vigore o in caso di entrata in vigore simu**l**tanea delle due leggi, gli ar**ticoli 84a, 104 capoverso 3 e 118 capoverso 2 della procedura penale militare del 23 marzo 1979*[^177]*nel tenore del numero 12 dell’allegato 1 CPP risulteranno modificate come segue:*
 
 …
 
 ## Coordinamento della presente modifica del Codice di procedura penale con il decreto federale del 18 dicembre 2015 che approva e traspone nel diritto svizzero la Convenzione internazionale per la protezione di tutte le persone dalla sparizione forzata, allegato 2 numero 2 (Codice di procedura penale)
 
-*Indipendentemente dal fatto che entri prima in vigore la presente modifica del Codice di procedura penale o la modifica del 18 dicembre 2015*[^176]*, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due modi**fiche l’articolo 269 capoverso 2 lettera a del Codice di procedura penale avrà il tenore seguente:*
+*Indipendentemente dal fatto che entri prima in vigore la presente modifica del Codice di procedura penale o la modifica del 18 dicembre 2015*[^178]*, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due modi**fiche l’articolo 269 capoverso 2 lettera a del Codice di procedura penale avrà il tenore seguente:*
 
 *...*
 
@@ -5201,23 +5227,25 @@ Allegato 2
 [^154]: Abrogata dall’all. n. 3 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), con effetto dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
 [^155]: RS 311.0
 [^156]: Nuovo testo giusta l’all. n. 5 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^157]: RS 311.0
-[^158]: RS 311.0
+[^157]: Introdotto dal n. I della LF del 25 set. 2020 (Carcerazione di sicurezza nel quadro di una procedura indipendente successiva), in vigore dal 1° mar. 2021 (RU 2021 75; FF 2019 5523).
+[^158]: Introdotto dal n. I della LF del 25 set. 2020 (Carcerazione di sicurezza nel quadro di una procedura indipendente successiva), in vigore dal 1° mar. 2021 (RU 2021 75; FF 2019 5523).
 [^159]: RS 311.0
-[^160]: Nuovo testo giusta l’all. n. 1 della LF del 13 dic. 2013 sull’interdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU 2014 2055;FF 2012 7765).
+[^160]: RS 311.0
 [^161]: RS 311.0
-[^162]: RS 311.0
-[^163]: RS 0.101
-[^164]: Abrogati dall’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, con effetto dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
-[^165]: RS 311.0
-[^166]: RS 281.1
-[^167]: RS 281.1
-[^168]: Introdotta dal n. I 2 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-[^169]: DCF del 31 mar. 2010.
-[^170]: [CS 3 286; RU 1971 777n. III 4, 1974 1857 all. n. 2, 1978 688 art. 88 n. 4, 1979 1170, 1992 288 all. n. 15 2465 all. n. 2, 1993 1993, 1997 2465 all. n. 7, 2000 505 n. I 3 2719 n. II 3 2725n. II, 2001 118 n. I 3 3071 n. II 1 3096 all. n. 2 3308, 2003 2133 all. n. 9, 2004 1633 n. I 4, 2005 5685 all. n. 19, 2006 1205 all. n. 10, 2007 6087, 2008 1607 all. n. 1 4989 all. 1 n. 6 5463 all. n. 3, 2009 6605 all. n. II 3]
-[^171]: [RU 2004 1409, 2006 2197 all. n. 29 5437 art. 2 n. 2, 2007 5437 all. n. II 6]
-[^172]: Le mod. possono essere consultate alla RU 2010 1881.
-[^173]: La nuova LAV è entrata in vigore il 1° gen. 2009.
-[^174]: RS 312.5
-[^175]: RS 322.0
-[^176]: RU 2016 4687
+[^162]: Nuovo testo giusta l’all. n. 1 della LF del 13 dic. 2013 sull’interdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU 2014 2055;FF 2012 7765).
+[^163]: RS 311.0
+[^164]: RS 311.0
+[^165]: RS 0.101
+[^166]: Abrogati dall’all. n. II 7 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, con effetto dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^167]: RS 311.0
+[^168]: RS 281.1
+[^169]: RS 281.1
+[^170]: Introdotta dal n. I 2 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
+[^171]: DCF del 31 mar. 2010.
+[^172]: [CS 3 286; RU 1971 777n. III 4, 1974 1857 all. n. 2, 1978 688 art. 88 n. 4, 1979 1170, 1992 288 all. n. 15 2465 all. n. 2, 1993 1993, 1997 2465 all. n. 7, 2000 505 n. I 3 2719 n. II 3 2725n. II, 2001 118 n. I 3 3071 n. II 1 3096 all. n. 2 3308, 2003 2133 all. n. 9, 2004 1633 n. I 4, 2005 5685 all. n. 19, 2006 1205 all. n. 10, 2007 6087, 2008 1607 all. n. 1 4989 all. 1 n. 6 5463 all. n. 3, 2009 6605 all. n. II 3]
+[^173]: [RU 2004 1409, 2006 2197 all. n. 29 5437 art. 2 n. 2, 2007 5437 all. n. II 6]
+[^174]: Le mod. possono essere consultate alla RU 2010 1881.
+[^175]: La nuova LAV è entrata in vigore il 1° gen. 2009.
+[^176]: RS 312.5
+[^177]: RS 322.0
+[^178]: RU 2016 4687
