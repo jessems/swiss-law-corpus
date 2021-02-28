@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.16"
 title: "Verordnung über das kantonale Bezugssystem von Daten von Personen, von Organisationen und von Verzeichnissen (Pilotprojekt)"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/196822/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33327"
 format: "pdf"
 ---
@@ -13,20 +13,20 @@ format: "pdf"
 Verordnung über das kantonale Bezugssystem von Daten
 von Personen, von Organisationen und von Verzeichnissen
 (Pilotprojekt)
-vom 24.06.2019 (Fassung in Kraft getreten am 01.08.2019)
+vom 24.06.2019 (Fassung in Kraft getreten am 01.03.2021)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 2. November 2016 über den E-GovernmentSchalter des Staates (E-GovSchG), insbesondere auf die Artikel 13–16 und
-21;
+gestützt auf das Gesetz vom 2. November 2016 über den E-GovernmentSchalter des Staates (E-GovSchG), umgewandelt in das E-GovernmentGesetz vom 18. Dezember 2020 (E-GovG), insbesondere auf die Artikel 17–
+22 und 35;
 gestützt auf die Stellungnahme der Kantonalen Behörde für Öffentlichkeit
 und Datenschutz vom 4. Februar 2019;
 in Erwägung:
 Der Aufbau eines kantonalen Bezugssystems, das verifizierte und aktualisierte Referenzdaten von Personen und Organisationen, die direkt mit den Organen des Staates interagieren oder in Verbindung stehen, enthält, ist ein wesentlicher Schritt zur Festigung der Basis für die Digitalisierung der Verwaltung.
-Die Bestimmungen des E-GovSchG erlauben jetzt schon die Schaffung einer
-solchen Infrastruktur, aber sie müssen vervollständigt und präzisiert werden.
-Gemäss Artikel 21 E-GovSchG kann der Staatsrat die Einführung von befristeten Pilotprojekten im Bereich der Digitalisierung erlauben, bevor die definitiven formellen gesetzlichen Grundlagen angenommen werden. Der Vorteil
-ist, dass diese dadurch besser, präziser und, was die Dichte betrifft, sicherer
-werden.
+Die Bestimmungen des E-GovG erlauben jetzt schon die Schaffung einer solchen Infrastruktur, aber sie müssen vervollständigt und präzisiert werden.
+Gemäss Artikel 35 E-GovG kann der Staatsrat die Einführung von befristeten
+Pilotprojekten im Bereich der Digitalisierung erlauben, bevor die definitiven
+formellen gesetzlichen Grundlagen angenommen werden. Der Vorteil ist,
+dass diese dadurch besser, präziser und, was die Dichte betrifft, sicherer werden.
 Langfristig hat dieses Bezugssystem das Ziel, die vereinheitlichte und verifizierte Hauptinformationsquelle für Referenzdaten für die öffentlichen Organe
 des Kantons Freiburg zu werden.
 Auf Antrag der Finanzdirektion und der Staatskanzlei,
@@ -117,8 +117,7 @@ Datenvorverarbeitung
 1
 Für die Umsetzung und den Betrieb des kantonalen Bezugssystems bewilligt diese Verordnung:
 a) die systematische Zuweisung einer eindeutigen User-ID im Sinne von
-Artikel 14 E-GovSchG an jede Person oder Organisation, die mit einem
-Organ des Staats interagiert oder in Verbindung steht;
+Artikel 18 E-GovG an jede Person oder Organisation, die mit einem Organ des Staats interagiert oder in Verbindung steht;
 
 3
 
@@ -657,29 +656,53 @@ Kantonale Bezugssystem von Daten – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 24.06.2019
+09.02.2021
+09.02.2021
 
 Berührtes Element
 Erlass
+Ingress
+Art. 6 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.08.2019
+01.03.2021
+01.03.2021
+
+Quelle (ASF seit 2002)
 2019_053
+2021_017
+2021_017
+
+Inkrafttreten
+01.08.2019
+01.03.2021
+01.03.2021
+
+Quelle (ASF seit 2002)
+2019_053
+2021_017
+2021_017
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Ingress
+Art. 6 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
 Beschluss
 24.06.2019
+09.02.2021
+09.02.2021
 
 17
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.08.2019
-2019_053
