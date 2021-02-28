@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.1"
 title: "Verordnung über die Fachkommissionen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/127422/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/202067/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22760"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les commissions spécialisées (OCom)
-du 24.10.2001 (état au 01.01.2018)
+du 24.10.2001 (état au 01.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 9, alinéas 2 et 3 de la loi du 2 décembre 1984 sur la santé publique
@@ -27,9 +27,9 @@ arrête:
 Art. 1
 Tâches
 1
-Les commissions spécialisées conseillent la Direction de la santé publique et
-de la prévoyance sociale, ses offices et ses services pour tout ce qui a trait aux
-activités professionnelles et aux entreprises du secteur sanitaire.
+Les commissions spécialisées conseillent la Direction de la santé, des affaires
+sociales et de l’intégration, ses offices et ses services pour tout ce qui a trait
+aux activités professionnelles et aux entreprises du secteur sanitaire. *
 2
 
 Elles peuvent notamment être appelées à rendre des expertises ou des rapports sur les questions suivantes:
@@ -47,12 +47,12 @@ Art. 2
 Election
 1
 Le président ou la présidente ainsi que les membres des commissions spécialisées sont élus pour quatre ans par le Conseil-exécutif, sur proposition de la
-Direction de la santé publique et de la prévoyance sociale.
+Direction de la santé, des affaires sociales et de l’intégration. *
 2
 
 1)
 
-Les commissions choisissent leur vice-président ou vice-présidente.
+Les commissions choisissent leur vice-président ou vice-présidente. *
 
 RSB 811.01
 * Tableaux des modifications à la fin du document
@@ -67,12 +67,13 @@ Indemnités
 1
 Les indemnités dues aux membres des commissions spécialisées sont régies
 par l'ordonnance du 2 juillet 1980 concernant les indemnités journalières et de
-déplacement des membres de commissions cantonales2). Les dispositions spéciales applicables aux employés dont l'engagement relève du droit public sont
+déplacement des membres de commissions cantonales 2). Les dispositions spéciales applicables aux employés dont l'engagement relève du droit public sont
 réservées.
 2
 
 Dans le cadre de sa compétence en matière d'autorisation de dépenses, la
-Direction de la santé publique et de la prévoyance sociale règle par voie de décision les indemnités versées
+Direction de la santé, des affaires sociales et de l’intégration règle par voie de
+décision les indemnités versées *
 a
 b
 
@@ -86,7 +87,8 @@ Le président ou la présidente de la commission spécialisée convoque les
 séances aussi souvent que l'exigent les affaires à traiter.
 2
 
-La Direction de la santé publique et de la prévoyance sociale peut à tout moment convoquer une séance.
+La Direction de la santé, des affaires sociales et de l’intégration peut à tout
+moment convoquer une séance. *
 Art. 5
 Sous-commissions, expertises
 1
@@ -94,8 +96,10 @@ Les commissions spécialisées peuvent confier la préparation de certaines affa
 secrétariat.
 2
 
-D'entente avec l'organe de la Direction de la santé publique et de la prévoyance sociale qui assure le secrétariat, elles peuvent demander des expertises à des tiers lorsque leurs membres ne disposent pas des connaissances
-requises pour traiter les questions qui leur sont soumises.
+D'entente avec l'organe de la Direction de la santé, des affaires sociales et de
+l’intégration qui assure le secrétariat, elles peuvent demander des expertises à
+des tiers lorsque leurs membres ne disposent pas des connaissances requises
+pour traiter les questions qui leur sont soumises. *
 Art. 6
 Quorum, droit de vote
 1
@@ -138,33 +142,15 @@ Un procès-verbal doit être établi pour chaque séance, sur lequel figureront 
 moins les décisions et les principaux considérants.
 
 2…*
-Art. 9 *
-
-…
-
-Art. 10 *
-
-…
+Art. 9–10 * …
 
 3. … *
-Art. 11 *
-
-…
-
-Art. 12 *
+Art. 11–12 *
 
 …
 
 4…*
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
-
-Art. 15 *
+Art. 13–15 *
 
 …
 
@@ -174,29 +160,27 @@ Composition
 1
 La Commission spécialisée pour les médecines douces se compose
 a
-b
 
 d'un expert ou d'une experte pour chacune des disciplines suivantes: naturopathie, homéopathie, acupuncture, médecine traditionnelle chinoise et
 ostéopathie;
+b
 d'un représentant ou d'une représentante de la Kollegiale Instanz für
 Komplementärmedizin (KIKOM) de la Faculté de médecine de l'Université
 de Berne;
+c
+d'un président ou d'une présidente profane en la matière.
+2
+Le médecin cantonal et le pharmacien cantonal ou la pharmacienne cantonale participent à la commission avec voix consultative.
 
 152.221.121.1
 
 4
 
-c
-
-d'un président ou d'une présidente profane en la matière.
-Le médecin cantonal et le pharmacien cantonal ou la pharmacienne cantonale participent à la commission avec voix consultative.
-2
-
 Art. 17
 Secrétariat
 1
 Le secrétariat est assuré par l'Office du médecin cantonal de la Direction de
-la santé publique et de la prévoyance sociale.
+la santé, des affaires sociales et de l’intégration. *
 
 6 Dispositions transitoires et dispositions finales
 Art. 18
@@ -239,6 +223,13 @@ Décision
 15.11.2017
 15.11.2017
 15.11.2017
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 
 Entrée en vigueur
 01.01.2002
@@ -252,6 +243,13 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 
 Elément
 
@@ -270,6 +268,13 @@ Titre 4
 Art. 13
 Art. 14
 Art. 15
+Art. 1 al. 1
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 3 al. 2
+Art. 4 al. 2
+Art. 5 al. 2
+Art. 17 al. 1
 
 première version
 abrogé
@@ -282,6 +287,13 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 01-80
 01-80
@@ -294,6 +306,13 @@ abrogé
 18-009
 18-009
 18-009
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 
 152.221.121.1
 
@@ -305,6 +324,12 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 1
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 3 al. 2
+Art. 4 al. 2
+Art. 5 al. 2
 Titre 2
 Art. 9
 Art. 10
@@ -315,8 +340,15 @@ Titre 4
 Art. 13
 Art. 14
 Art. 15
+Art. 17 al. 1
 
 24.10.2001
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
 15.11.2017
 15.11.2017
 15.11.2017
@@ -327,9 +359,16 @@ Art. 15
 15.11.2017
 15.11.2017
 15.11.2017
+16.12.2020
 
 Entrée en vigueur
 01.01.2002
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
 01.01.2018
 01.01.2018
 01.01.2018
@@ -340,12 +379,19 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.03.2021
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -356,8 +402,15 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
 
 01-80
+21-001
+21-001
+21-001
+21-001
+21-001
+21-001
 18-009
 18-009
 18-009
@@ -368,3 +421,4 @@ abrogé
 18-009
 18-009
 18-009
+21-001
