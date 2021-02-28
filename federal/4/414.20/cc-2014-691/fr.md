@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/691"
 title: "Loi fédérale du 30 septembre 2011 sur l'encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles (Loi sur l'encouragement et la coordination des hautes écoles, LEHE)"
 short: "LEHE"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-691-20200101-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2014-691-20210301-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’encouragement des hautes écoles et la coordination da
 
 (Loi sur l’encouragement et la coordination des hautes écoles, LEHE)
 
-du 30 septembre 2011 (Etat le 1<sup>er</sup> janvier 2020)
+du 30 septembre 2011 (État le 1<sup>er</sup> mars 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -394,7 +394,7 @@ L’accréditation d’institution est accordée aux conditions suivantes:
 - b. la haute école universitaire ou la haute école spécialisée offre un enseignement, une recherche et des prestations de services dans plusieurs disciplines ou domaines d’études;
 - c. la haute école ou toute autre institution du domaine des hautes écoles, de même que la collectivité responsable, présentent les garanties suffisantes pour garantir la pérennité de l’institution.
 
-<sup>2</sup> Le Conseil des hautes écoles précise les conditions dans des directives d’accréditation. Il tient compte à cet effet de la spécificité et de l’autonomie des hautes écoles universitaires, des hautes écoles spécialisées, des hautes écoles pédagogiques et des autres institutions du domaine des hautes écoles.
+<sup>2</sup> Le Conseil des hautes écoles précise les conditions d’accréditation dans une ordonnance.[^11] Il tient compte à cet effet de la spécificité et de l’autonomie des hautes écoles universitaires, des hautes écoles spécialisées, des hautes écoles pédagogiques et des autres institutions du domaine des hautes écoles.
 
 ###### Art. 31 Conditions de l’accréditation de programmes
 
@@ -779,13 +779,13 @@ Les mesures administratives applicables sont notamment:
 - b. des charges;
 - c. le retrait de l’accréditation.
 
-<sup>3</sup> Les mesures administratives des autorités de subventionnement de la Confédération sont régies par la loi du 5 octobre 1990 sur les subventions[^11], celles des cantons, par le concordat sur les hautes écoles.
+<sup>3</sup> Les mesures administratives des autorités de subventionnement de la Confédération sont régies par la loi du 5 octobre 1990 sur les subventions[^12], celles des cantons, par le concordat sur les hautes écoles.
 
 ###### Art. 65 Voies de droit
 
 <sup>1</sup> Les décisions prises en vertu de la présente loi et de ses dispositions d’exécution ou en vertu de la convention de coopération peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.
 
-<sup>2</sup> Les décisions du Conseil fédéral concernant le droit aux contributions et les décisions du Conseil d’accréditation concernant l’accréditation ne sont pas sujettes à recours.
+<sup>2</sup> Les décisions du Conseil fédéral concernant le droit aux contributions ne sont pas sujettes à recours.[^13]
 
 <sup>3</sup> Au surplus, les dispositions générales de la procédure fédérale sont applicables.
 
@@ -823,7 +823,7 @@ Le Conseil fédéral édicte les dispositions d’exécution dans la mesure où 
 
 ###### Art. 68 Déclaration de force obligatoire générale de concordats intercantonaux
 
-La déclaration de force obligatoire générale de conventions intercantonales dans le domaine des hautes écoles est régie par l’art. 14 de la loi fédérale du 3 octobre 2003 sur la péréquation financière et la compensation des charges[^12].
+La déclaration de force obligatoire générale de conventions intercantonales dans le domaine des hautes écoles est régie par l’art. 14 de la loi fédérale du 3 octobre 2003 sur la péréquation financière et la compensation des charges[^14].
 
 ###### Art. 69 Évaluation
 
@@ -838,7 +838,7 @@ Le Conseil fédéral soumet tous les quatre ans à l’Assemblée fédérale un 
 
 <sup>2</sup> Le Conseil fédéral consulte préalablement le Conseil des hautes écoles.
 
-###### Art. 70[^13] Reconnaissance de diplômes étrangers
+###### Art. 70[^15] Reconnaissance de diplômes étrangers
 
 <sup>1</sup> L’office fédéral compétent reconnaît, sur demande et par voie de décision, des diplômes étrangers dans le domaine des hautes écoles aux fins d’exercer une profession réglementée.
 
@@ -875,7 +875,7 @@ L’admission sans examen en cycle bachelor dans une haute école spécialisée 
 
 <sup>3</sup>
 
-Pour l’admission en cycle bachelor dans une haute école spécialisée dans les domaines d’études santé, travail social, musique, arts de la scène et autres arts, psychologie appliquée et linguistique appliquée, les décisions ci-après valables au 31 août 2004[^14] sont applicables:
+Pour l’admission en cycle bachelor dans une haute école spécialisée dans les domaines d’études santé, travail social, musique, arts de la scène et autres arts, psychologie appliquée et linguistique appliquée, les décisions ci-après valables au 31 août 2004[^16] sont applicables:
 
 - a. décision de l’assemblée plénière de la Conférence suisse des directeurs cantonaux de la santé pour la formation en santé dans le cadre des hautes écoles spécialisées;
 - b. décision de l’assemblée plénière de la Conférence des directeurs cantonaux de l’instruction publique pour la formation en travail social dans le cadre des hautes écoles spécialisées;
@@ -899,9 +899,9 @@ Le département compétent fixe:
 
 <sup>1</sup> Les hautes écoles et les autres institutions du domaine des hautes écoles doivent obtenir leur accréditation d’institution au plus tard dans les huit ans qui suivent l’entrée en vigueur de la présente loi.
 
-<sup>1bis</sup> La demande de reconnaissance du droit aux contributions doit être déposée auprès du Conseil fédéral dans un délai d’un mois après l’octroi de l’accréditation d’institution.[^15]
+<sup>1bis</sup> La demande de reconnaissance du droit aux contributions doit être déposée auprès du Conseil fédéral dans un délai d’un mois après l’octroi de l’accréditation d’institution.[^17]
 
-<sup>2</sup> Le droit aux contributions fondé sur la loi du 8 octobre 1999 sur l’aide aux universités[^16] et sur la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées[^17] est acquis jusqu’à ce que le Conseil fédéral statue sur le droit aux contributions prévu par la présente loi.[^18] Les hautes écoles pédagogiques, les EPF et les autres institutions fédérales du domaine des hautes écoles ont droit aux contributions liées à des projets jusqu’à ce que le Conseil suisse d’accréditation statue sur leur accréditation d’institution, mais au plus pendant les huit ans qui suivent l’entrée en vigueur de la présente loi.
+<sup>2</sup> Le droit aux contributions fondé sur la loi du 8 octobre 1999 sur l’aide aux universités[^18] et sur la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées[^19] est acquis jusqu’à ce que le Conseil fédéral statue sur le droit aux contributions prévu par la présente loi.[^20] Les hautes écoles pédagogiques, les EPF et les autres institutions fédérales du domaine des hautes écoles ont droit aux contributions liées à des projets jusqu’à ce que le Conseil suisse d’accréditation statue sur leur accréditation d’institution, mais au plus pendant les huit ans qui suivent l’entrée en vigueur de la présente loi.
 
 <sup>3</sup> Les hautes écoles et autres institutions du domaine des hautes écoles qui ont été accréditées après le 1<sup>er</sup> janvier 2011 selon l’ancien droit sont considérées comme accréditées pendant les huit ans qui suivent l’entrée en vigueur de la présente loi.
 
@@ -919,9 +919,9 @@ Le droit à l’appellation et les sanctions pénales ou administratives prévue
 
 <sup>1</sup> Les titres décernés conformément à l’ancien droit pour les diplômes de hautes écoles spécialisées de bachelor, de master ou de master de formation continue reconnus par la Confédération sont protégés.
 
-<sup>2</sup> Le Conseil fédéral règle les modalités du changement de statut des écoles supérieures reconnues en hautes écoles spécialisées et le port des titres décernés selon l’ancien droit.[^19]
+<sup>2</sup> Le Conseil fédéral règle les modalités du changement de statut des écoles supérieures reconnues en hautes écoles spécialisées et le port des titres décernés selon l’ancien droit.[^21]
 
-<sup>3</sup> L’Office fédéral compétent veille, le cas échéant, à la conversion des titres décernés selon l’ancien droit. Il peut confier cette tâche à des tiers. Ceux-ci peuvent percevoir des émoluments pour leurs prestations.[^20]
+<sup>3</sup> L’Office fédéral compétent veille, le cas échéant, à la conversion des titres décernés selon l’ancien droit. Il peut confier cette tâche à des tiers. Ceux-ci peuvent percevoir des émoluments pour leurs prestations.[^22]
 
 ###### Art. 79 Réglementations provisoires des cantons dans le domaine des hautes écoles spécialisées
 
@@ -931,8 +931,8 @@ Les gouvernements des cantons peuvent adapter leur législation respective en ma
 
 En cas de mise en vigueur de la présente loi selon l’art. 81, al. 3, le Conseil fédéral peut prévoir que les dispositions suivantes restent applicables pendant cinq ans au plus:
 
-- a. les art. 13 à 21 (subventions fédérales) et 23 de la loi fédérale du 8 octobre 1999 sur l’aide aux universités[^21];
-- b. les art. 18 à 21 (subventions fédérales) et 23 de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées[^22].
+- a. les art. 13 à 21 (subventions fédérales) et 23 de la loi fédérale du 8 octobre 1999 sur l’aide aux universités[^23];
+- b. les art. 18 à 21 (subventions fédérales) et 23 de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées[^24].
 
 ## Section 4 Référendum et entrée en vigueur
 
@@ -944,7 +944,7 @@ En cas de mise en vigueur de la présente loi selon l’art. 81, al. 3, le Conse
 
 <sup>3</sup> Les dispositions relatives à la coordination de la politique des hautes écoles à l’échelle nationale et à la répartition des tâches (chap. 6, art. 36 à 40), au financement (chap. 7, art. 41 à 44) et aux contributions fédérales (chap. 8, art. 45 à 61) entrent en vigueur au plus tard cinq ans après l’entrée en vigueur des autres dispositions.
 
-Date de l’entrée en vigueur:<br>art. 1 à 35, 45, 46 et 62 à 81: 1<sup>er</sup> janv. 2015[^23]<br>art. 36 à 44, 47 à 49 et 51 à 61: 1<sup>er</sup> janv. 2017[^24]<br>art. 50: 1<sup>er</sup> janv. 2020[^25]
+Date de l’entrée en vigueur:<br>art. 1 à 35, 45, 46 et 62 à 81: 1<sup>er</sup> janv. 2015[^25]<br>art. 36 à 44, 47 à 49 et 51 à 61: 1<sup>er</sup> janv. 2017[^26]<br>art. 50: 1<sup>er</sup> janv. 2020[^27]
 
 Annexe
 
@@ -956,14 +956,14 @@ I
 
 Les lois suivantes sont abrogées:
 
-- 1. loi fédérale du 8 octobre 1999 sur l’aide aux universités[^26];
-- 2. loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées[^27].
+- 1. loi fédérale du 8 octobre 1999 sur l’aide aux universités[^28];
+- 2. loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées[^29].
 
 II
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^28]
+…[^30]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -975,21 +975,23 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^8]: Nouvelle teneur selon l’annexe ch. 1 de la L du 17 juin 2016 sur Innosuisse, en vigueur depuis le 1er janv. 2018 (RO 2016 4259; FF 2015 8661).
 [^9]: Nouvelle teneur selon l’art. 57, al. 3, de la LF du 14 déc. 2012 sur l’encouragement de la recherche et de l’innovation, en vigueur depuis le 1er janv. 2014 (RO 2013 4425; FF 2011 8089).
 [^10]: La désignation du conseil a été adaptée au 1er janv. 2018 en application de l’art. 20, al. 2, de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989).
-[^11]: RS 616.1
-[^12]: RS 613.2
-[^13]: Nouvelle teneur selon le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 159; FF 2016 2917).
-[^14]: Non publiées au RO. Ces décisions peuvent être obtenues auprès de du Secrétariat d’état à la formation, à la recherche et à l’innovation (SEFRI), Einsteinstrasse 2, 3003 Berne et consultées sur le site www.sbfi.admin.ch
-[^15]: Introduit par le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 159; FF 2016 2917).
-[^16]: RO 2000 948, 2003 187, 2004 2013, 2007 5779, 2008 307 3437, 2011 5871, 2012 3655
-[^17]: RO 1996 2588, 2002 953, 2005 4635, 2006 2197 3459, 2012 3655
-[^18]: Nouvelle teneur selon le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 159; FF 2016 2917).
-[^19]: Nouvelle teneur selon le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 159; FF 2016 2917).
-[^20]: Introduit par le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 159; FF 2016 2917).
-[^21]: RO 2000 948, 2003 187, 2007 5779, 2012 3655
-[^22]: RO 1996 2588, 2005 4635
-[^23]: ACF du 12 nov. 2014
-[^24]: ACF du 12 nov. 2014
-[^25]: ACF du 23 nov. 2016 (RO 2016 4855).
-[^26]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2012 3655 ch. I 10]
-[^27]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11]
-[^28]: Les mod. peuvent être consultées au RO 2014 4103.
+[^11]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 68; FF 2020 3577).
+[^12]: RS 616.1
+[^13]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 68; FF 2020 3577).
+[^14]: RS 613.2
+[^15]: Nouvelle teneur selon le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 159; FF 2016 2917).
+[^16]: Non publiées au RO. Ces décisions peuvent être obtenues auprès de du Secrétariat d’état à la formation, à la recherche et à l’innovation (SEFRI), Einsteinstrasse 2, 3003 Berne et consultées sur le site www.sbfi.admin.ch
+[^17]: Introduit par le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 159; FF 2016 2917).
+[^18]: RO 2000 948, 2003 187, 2004 2013, 2007 5779, 2008 307 3437, 2011 5871, 2012 3655
+[^19]: RO 1996 2588, 2002 953, 2005 4635, 2006 2197 3459, 2012 3655
+[^20]: Nouvelle teneur selon le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 159; FF 2016 2917).
+[^21]: Nouvelle teneur selon le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 159; FF 2016 2917).
+[^22]: Introduit par le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 159; FF 2016 2917).
+[^23]: RO 2000 948, 2003 187, 2007 5779, 2012 3655
+[^24]: RO 1996 2588, 2005 4635
+[^25]: ACF du 12 nov. 2014
+[^26]: ACF du 12 nov. 2014
+[^27]: ACF du 23 nov. 2016 (RO 2016 4855).
+[^28]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2012 3655 ch. I 10]
+[^29]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11]
+[^30]: Les mod. peuvent être consultées au RO 2014 4103.
