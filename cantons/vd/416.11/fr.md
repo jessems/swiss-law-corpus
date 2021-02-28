@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "416.11"
 title: "LOI sur l'aide aux études et à la formation professionnelle"
 lang: "fr"
-version: "2021-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/924cf209-f7b8-4338-9a2e-4e008e7504cc/html"
+version: "2021-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/416.11?id=f639ccbd-15e3-4ec1-9f24-482f7edac40d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23727"
 format: "portal-html"
 ---
@@ -19,9 +19,9 @@ du 1 juillet 2014
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 66 de la Constitution fédérale
+vu l'article 66 de la Constitution fédérale[^1]
 
-vu l'Accord intercantonal du 18 juin 2009 sur l'harmonisation des régimes de bourses d'études[^1]
+vu l'Accord intercantonal du 18 juin 2009 sur l'harmonisation des régimes de bourses d'études[^2]
 
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -55,7 +55,7 @@ décrète
 
 <sup>1</sup> L'Etat veille à mettre en place une information systématique et généralisée des aides proposées et des conditions auxquelles elles peuvent être obtenues.
 
-###### Art. 6 Autorité en charge de l'application de la présente loi[^2]
+###### Art. 6 Autorité en charge de l'application de la présente loi[^3]
 
 <sup>1</sup> Le département en charge de l'action sociale (ci-après : le département) est l'autorité compétente pour l'application de la présente loi.
 
@@ -79,7 +79,7 @@ décrète
 - d. personnes titulaires d'un permis d'établissement ;
 - e. personnes titulaires d'une autorisation de séjour et domiciliées en Suisse depuis au moins 5 ans ;
 - f. personnes reconnues comme réfugiées ou apatrides par la Suisse ;
-- g. personnes admises à titre provisoire qui ne sont pas reconnues comme réfugiées et dont les parents ne bénéficient pas de prestations de la loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA)[^3].
+- g. personnes admises à titre provisoire qui ne sont pas reconnues comme réfugiées et dont les parents ne bénéficient pas de prestations de la loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA)[^4].
 
 <sup>2</sup> Les personnes séjournant dans le Canton de Vaud à des fins exclusives de formation n'ont pas droit à une aide de l'Etat.
 
@@ -164,19 +164,23 @@ décrète
 - b. pour la formation entreprise lorsqu'elle ne permet pas d'obtenir un titre plus élevé ;
 - c. dans les autres cas expressément prévus par la présente loi.
 
-<sup>3</sup> Le règlement[^4] détermine le montant maximal qui peut être accordé sous forme de prêt à une même personne.
+<sup>3</sup> Le règlement[^5] détermine le montant maximal qui peut être accordé sous forme de prêt à une même personne.
 
-###### Art. 17 Durée[^5] – a) Relative
+###### Art. 17 Durée[^6] – a) Relative
 
 <sup>1</sup> Sauf circonstances particulières, l'aide financière de l'Etat ne s'étend pas au-delà de la durée minimale prévue par la réglementation applicable à la formation suivie prolongée de deux semestres.
+
+<sup>1bis</sup> Le Conseil d'Etat peut prévoir la possibilité de déroger à la durée minimale prévue par la réglementation applicable à la formation. Il édicte les dispositions nécessaires à cet effet.
 
 <sup>2</sup> Dans les cas de formation à temps partiel, la durée du droit à une allocation est prolongée en conséquence.
 
 <sup>3</sup> En cas de circonstances particulières au sens du premier alinéa, seule une allocation sous forme de prêt peut être octroyée.
 
-###### Art. 18 b) Absolue[^6]
+###### Art. 18 b) Absolue[^7]
 
 <sup>1</sup> Une allocation sous forme de bourse ne peut être octroyée pour une formation ou part de formation entreprise ou poursuivie après une durée totale de dix années de formation postobligatoire.
+
+<sup>1bis</sup> Le Conseil d'Etat peut prévoir la possibilité de déroger à la durée totale de dix ans. Il édicte les dispositions nécessaires à cet effet.
 
 <sup>2</sup> Sont réservés les cas de :
 
@@ -215,11 +219,11 @@ décrète
 
 <sup>4</sup> La capacité financière est définie par la différence entre les charges normales et le revenu déterminant.
 
-<sup>5</sup> La loi du 9 novembre 2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (LHPS)[^7] est applicable en ce qui concerne la notion de revenu déterminant, la définition de l'unité économique de référence et la hiérarchisation des prestations sociales.
+<sup>5</sup> La loi du 9 novembre 2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (LHPS)[^8] est applicable en ce qui concerne la notion de revenu déterminant, la définition de l'unité économique de référence et la hiérarchisation des prestations sociales.
 
-###### Art. 22 Revenu déterminant[^8]
+###### Art. 22 Revenu déterminant[^9]
 
-<sup>1</sup> Dans le cadre de la présente loi, le revenu déterminant comprend le revenu déterminant unifié, au sens de l'article 6 LHPS[^7] , auquel est ajoutée toute prestation financière accordée par un tiers ou une institution publique ou privée.
+<sup>1</sup> Dans le cadre de la présente loi, le revenu déterminant comprend le revenu déterminant unifié, au sens de l'article 6 LHPS[^8] , auquel est ajoutée toute prestation financière accordée par un tiers ou une institution publique ou privée.
 
 <sup>2</sup> …
 
@@ -266,7 +270,7 @@ décrète
 
 ###### Art. 27 c) Subrogation
 
-<sup>1</sup> Lorsque l'Etat accorde un prêt en application de l'article 25, alinéa 1, il peut se subroger aux droits du requérant créancier de l'obligation d'entretien, pour autant que le revenu de ses parents dépasse les valeurs seuils découlant de l'article 328, alinéa 1, du Code civil .
+<sup>1</sup> Lorsque l'Etat accorde un prêt en application de l'article 25, alinéa 1, il peut se subroger aux droits du requérant créancier de l'obligation d'entretien, pour autant que le revenu de ses parents dépasse les valeurs seuils découlant de l'article 328, alinéa 1, du Code civil[^10] .
 
 ###### Art. 28 Statut de requérant indépendant
 
@@ -298,7 +302,7 @@ décrète
 
 ###### Art. 30 Frais de formation
 
-<sup>1</sup> Sont notamment considérés comme frais de formation et reconnus aux conditions fixées par le règlement[^4] , les écolages et diverses taxes d'études, le matériel et les manuels, ainsi que les autres frais accessoires nécessités par les études et non pris en compte dans le revenu déterminant, tels que ceux liés aux transports ou à un logement séparé de celui des parents en raison de la distance.
+<sup>1</sup> Sont notamment considérés comme frais de formation et reconnus aux conditions fixées par le règlement[^5] , les écolages et diverses taxes d'études, le matériel et les manuels, ainsi que les autres frais accessoires nécessités par les études et non pris en compte dans le revenu déterminant, tels que ceux liés aux transports ou à un logement séparé de celui des parents en raison de la distance.
 
 <sup>2</sup> Les frais de formation sont établis sur la base de montants forfaitaires tels que déterminés et fixés par le Conseil d'Etat sur préavis de la Commission cantonale des bourses d'études.
 
@@ -367,11 +371,13 @@ décrète
 
 ## Section I Procédure
 
-###### Art. 39 Dépôt de la demande[^9]
+###### Art. 39 Dépôt de la demande[^11]
 
 <sup>1</sup> Celui qui veut exercer son droit aux prestations doit présenter sa demande sur formule officielle.
 
 <sup>2</sup> Elle doit être signée du requérant et, s'il est mineur, de son représentant légal.
+
+<sup>3</sup> En dérogation à l'alinéa 2, le Conseil d'Etat peut prévoir la possibilité de déposer une demande de bourse par voie électronique. Il édicte les dispositions nécessaires à cet effet.
 
 ###### Art. 40 Effet de la demande
 
@@ -389,7 +395,7 @@ décrète
 
 <sup>1</sup> Une réclamation peut être ouverte à l'encontre des décisions rendues en première instance en vertu de la présente loi.
 
-<sup>2</sup> La loi du 28 octobre 2008 sur la procédure administrative (LPA-VD)[^10] est applicable pour le surplus.
+<sup>2</sup> La loi du 28 octobre 2008 sur la procédure administrative (LPA-VD)[^12] est applicable pour le surplus.
 
 ## Section II Dispositions pénales
 
@@ -399,15 +405,15 @@ décrète
 
 <sup>2</sup> Toute autre contravention à la présente loi, à ses dispositions d'exécution ou à des décisions fondées sur celles-ci, est passible d'une amende de mille francs au plus et de dix mille francs au plus dans les cas graves ou en cas de récidive.
 
-<sup>3</sup> Ces infractions sont réprimées conformément à la loi du 19 mai 2009 sur les contraventions (LContr)[^11] .
+<sup>3</sup> Ces infractions sont réprimées conformément à la loi du 19 mai 2009 sur les contraventions (LContr)[^13] .
 
 ## Section III Protection des données
 
-###### Art. 44 Traitement de données[^12]
+###### Art. 44 Traitement de données[^14]
 
-<sup>1</sup> Le service est une autorité au sens de l'article 12, alinéa 1, LHPS[^7] . Les dispositions de la LHPS relatives à la protection des données, respectivement le chapitre IV Base centralisée de données sociales et protection des données, sont applicables à toutes les données collectées par le service et ce pour tous les membres de l'unité économique de référence au sens de l'article 23.
+<sup>1</sup> Le service est une autorité au sens de l'article 12, alinéa 1, LHPS[^8] . Les dispositions de la LHPS relatives à la protection des données, respectivement le chapitre IV Base centralisée de données sociales et protection des données, sont applicables à toutes les données collectées par le service et ce pour tous les membres de l'unité économique de référence au sens de l'article 23.
 
-<sup>2</sup> Le service peut collecter des données supplémentaires nécessaires à l'application de la présente loi, y compris des données sensibles, au sens de la loi vaudoise du 11 septembre 2007 sur la protection des données personnelles (LPrD)[^13] .
+<sup>2</sup> Le service peut collecter des données supplémentaires nécessaires à l'application de la présente loi, y compris des données sensibles, au sens de la loi vaudoise du 11 septembre 2007 sur la protection des données personnelles (LPrD)[^15] .
 
 <sup>3</sup> Les données ne sont traitées, en particulier s'agissant de la collecte, que dans la mesure nécessaire à l'application de la présente loi.
 
@@ -415,11 +421,11 @@ décrète
 
 <sup>5</sup> Pour le surplus, la LPrD est applicable.
 
-###### Art. 45 Communication de données[^14]
+###### Art. 45 Communication de données[^16]
 
 <sup>1</sup> Le service peut transmettre aux Centres sociaux régionaux, les données au sens de l'article 44, alinéa 2, si elles sont nécessaires à la détermination de leurs prestations.
 
-<sup>2</sup> Le service peut échanger avec le service en charge de l'aide sociale les données concernant les personnes au bénéfice de mesures d'insertion sociale au sens des articles 47 et suivants de la loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV)[^15] , si elles sont nécessaires à l'accomplissement de ses tâches.
+<sup>2</sup> Le service peut échanger avec le service en charge de l'aide sociale les données concernant les personnes au bénéfice de mesures d'insertion sociale au sens des articles 47 et suivants de la loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV)[^17] , si elles sont nécessaires à l'accomplissement de ses tâches.
 
 <sup>3</sup> Un échange d'informations peut intervenir entre le service et les établissements de formation concernés, notamment pour les cas d'interruption de formation.
 
@@ -479,21 +485,21 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Accord intercantonal du 18.06.2009 sur l'harmonisation des régimes de bourses d'études (BLV 416.91)
-[^2]: Historique: Modif. 2 du 06.10.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
-[^3]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
-[^4]: Règlement du 11.11.2015 d'application de la loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11.1)
-[^5]: Historique: Modif. 3 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Introduction Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Art. 18, Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Art. 39, Al. 3; entrée en vigueur au 01.03.2021)
-[^6]: Historique: Modif. 3 du 08.12.2020 (Introduction Art. 17, Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Art. 39, Al. 3; entrée en vigueur au 01.03.2021)
-[^7]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-[^8]: Historique: Modif. 1 du 08.12.2015 (Abrogation Al. 2; entrée en vigueur au 01.01.2017)
-[^9]: Historique: Modif. 3 du 08.12.2020 (Introduction Art. 17, Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Art. 18, Al. 1bis; entrée en vigueur au 01.03.2021; Introduction Al. 3; entrée en vigueur au 01.03.2021) / Modif. 4 du 31.03.2026 (Modification Al. 1-3; entrée en vigueur au 01.01.2027; Introduction Al. 4; entrée en vigueur au 01.01.2027; Introduction Art. 44, Al. 1, a-d; entrée en vigueur au 01.01.2027; Introduction Art. 44a; entrée en vigueur au 01.01.2027; Introduction Art. 45, Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 45a; entrée en vigueur au 01.01.2027; Introduction Art. 45b; entrée en vigueur au 01.01.2027)
-[^10]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^11]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^12]: Historique: Modif. 4 du 31.03.2026 (Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027; Introduction Al. 1, a-d; entrée en vigueur au 01.01.2027; Abrogation Al. 2-3; entrée en vigueur au 01.01.2027; Modification Al. 4; entrée en vigueur au 01.01.2027; Abrogation Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 44a; entrée en vigueur au 01.01.2027; Introduction Art. 45, Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 45a; entrée en vigueur au 01.01.2027; Introduction Art. 45b; entrée en vigueur au 01.01.2027)
-[^13]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^14]: Historique: Modif. 4 du 31.03.2026 (Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2027; Introduction Art. 44, Al. 1, a-d; entrée en vigueur au 01.01.2027; Introduction Art. 44a; entrée en vigueur au 01.01.2027; Modification Al. 1-4; entrée en vigueur au 01.01.2027; Introduction Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 45a; entrée en vigueur au 01.01.2027; Introduction Art. 45b; entrée en vigueur au 01.01.2027)
-[^15]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[^16]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^17]: Code civil suisse du 10 décembre 1907, RS 210
+[^1]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^2]: Accord intercantonal du 18.06.2009 sur l'harmonisation des régimes de bourses d'études (BLV 416.91)
+[^3]: Historique: Modif. 2 du 06.10.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^4]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
+[^5]: Règlement du 11.11.2015 d'application de la loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11.1)
+[^6]: Historique: Modif. 3 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Introduction Al. 1bis; entrée en vigueur au 01.03.2021)
+[^7]: Historique: Modif. 3 du 08.12.2020 (Introduction Al. 1bis; entrée en vigueur au 01.03.2021)
+[^8]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[^9]: Historique: Modif. 1 du 08.12.2015 (Abrogation Al. 2; entrée en vigueur au 01.01.2017)
+[^10]: Code civil suisse du 10 décembre 1907, RS 210
+[^11]: Historique: Modif. 3 du 08.12.2020 (Introduction Al. 3; entrée en vigueur au 01.03.2021) / Modif. 4 du 31.03.2026 (Modification Al. 1-3; entrée en vigueur au 01.01.2027; Introduction Al. 4; entrée en vigueur au 01.01.2027; Introduction Art. 44, Al. 1, a-d; entrée en vigueur au 01.01.2027; Introduction Art. 44a; entrée en vigueur au 01.01.2027; Introduction Art. 45, Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 45a; entrée en vigueur au 01.01.2027; Introduction Art. 45b; entrée en vigueur au 01.01.2027)
+[^12]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^13]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^14]: Historique: Modif. 4 du 31.03.2026 (Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027; Introduction Al. 1, a-d; entrée en vigueur au 01.01.2027; Abrogation Al. 2-3; entrée en vigueur au 01.01.2027; Modification Al. 4; entrée en vigueur au 01.01.2027; Abrogation Al. 5; entrée en vigueur au 01.01.2027; Introduction Art. 44a; entrée en vigueur au 01.01.2027; Introduction Art. 45, Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 45a; entrée en vigueur au 01.01.2027; Introduction Art. 45b; entrée en vigueur au 01.01.2027)
+[^15]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^16]: Historique: Modif. 4 du 31.03.2026 (Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2027; Introduction Art. 44, Al. 1, a-d; entrée en vigueur au 01.01.2027; Introduction Art. 44a; entrée en vigueur au 01.01.2027; Modification Al. 1-4; entrée en vigueur au 01.01.2027; Introduction Al. 5-6; entrée en vigueur au 01.01.2027; Introduction Art. 45a; entrée en vigueur au 01.01.2027; Introduction Art. 45b; entrée en vigueur au 01.01.2027)
+[^17]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 [^18]: Service de l'enseignement spécialisé et de l'appui à la formation
