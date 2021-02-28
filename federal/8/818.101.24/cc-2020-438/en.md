@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210208/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210208-en-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210301/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210301-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 8 February 2021)
+of 19 June 2020 (Status as of 1 March 2021)
 
 The Swiss Federal Council,
 
@@ -911,12 +911,12 @@ According to the current state of science, a high risk can only be assumed for c
 
 - – Congenital heart disease according to the individual assessment of the attending cardiologist
 
-## 3. Chronic respiratory diseases
+## 3. Chronic lung and respiratory diseases
 
 - – Chronic obstructive lung diseases GOLD Grade II-IV
 - – Pulmonary emphysema
 - – Unmanaged asthma, in particular serious bronchial asthma
-- – Interstitial lung diseases
+- – Interstitial lung diseases / pulmonary fibrosis
 - – Active lung cancer
 - – Pulmonary arterial hypertension
 - – Pulmonary vascular disease
@@ -924,18 +924,19 @@ According to the current state of science, a high risk can only be assumed for c
 - – Cystic fibrosis
 - – Chronic lung infections (atypical mycobacteriosis, bronchiectasis, etc.)
 - – Ventilated patients
+- – Diseases involving a severely reduced lung capacity
 
 ## 4. Diabetes
 
-- – Diabetes mellitus, with long-term complications or a HbA1c von > 8%
+- – Diabetes mellitus, with long-term complications or a HbA1c of > 8% or more
 
 ## 5. Diseases/Therapies that weaken the immune system
 
-- – Serious immunosuppression (e.g. CD4+< 200µl)
+- – Serious immunosuppression (e.g. HIV infection with a CD4+ T-cell count < 200µl)
 - – Neutropenia ≥ 1 week
 - – Lymphocytopenia <0.2x109/L
 - – Hereditary immunodeficiencies
-- – Use of medication that suppresses the immune defences (such as long-term use of glucocorticoids, monoclonal antibodies, cytostatics, etc.)
+- – Use of medication that suppresses the immune defences (such as long-term use of glucocorticoids (prednisolone equivalent > 20 mg/day), monoclonal antibodies, cytostatics, biologics, etc.)
 - – Aggressive lymphomas (all entities)
 - – Acute lymphatic leukaemia
 - – Acute myeloid leukaemia
@@ -947,6 +948,9 @@ According to the current state of science, a high risk can only be assumed for c
 - – Chronic lymphatic leukaemia
 - – Multiple myeloma
 - – Sickle-cell disease
+- – Bone marrow transplants
+- – Organ transplants
+- – Persons on a waiting list for a transplant
 
 ## 6. Cancer
 
@@ -956,10 +960,18 @@ According to the current state of science, a high risk can only be assumed for c
 
 - – Patients with a Body Mass Index (BMI) of 40 kg/m<sup>2</sup> or more
 
+### 8. Liver disease
+
+- – Cirrhosis of the liver
+
+### 9. Kidney disease
+
+- – Chronic renal insufficiency from GFR < 60 ml/min
+
 [^1]: SR 818.102
 [^2]: SR 812.21
 [^3]: SR 818.101
-[^4]: Amended by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 5).
+[^4]: Amended by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 31 March 2021 (AS 2021 5, 109).
 [^5]: Amended by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders, Entry and Admission for Residence and Employment), in force since 6 July 2020 (AS 2020 2611).
 [^6]: SR 142.20
 [^7]: SR 0.142.112.681
@@ -1018,10 +1030,10 @@ According to the current state of science, a high risk can only be assumed for c
 [^60]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
 [^61]: SR 832.112.31
 [^62]: Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 14 Sept. 2020 (AS 2020 3695).
-[^63]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 28 Feb. 2021 (AS 2021 5).
+[^63]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 31 March 2021 (AS 2021 5, 109).
 [^64]: SR 830.31
 [^65]: SR 818.101.26
-[^66]: [AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. II]
+[^66]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 n. II]
 [^67]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 18 Sept. 2020 (AS 2020 3695).
 [^68]: Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
 [^69]: Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).

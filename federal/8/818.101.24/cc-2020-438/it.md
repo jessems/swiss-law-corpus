@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210208/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210208-it-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 8 febbraio 2021) (Stato 8 febbraio 2021)
+del 19 giugno 2020 (Stato 1° marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -491,8 +491,6 @@ Allegato 1
 
 # Elenco dei Paesi e delle regioni a rischio
 
-# Elenco dei Paesi e delle regioni a rischio
-
 Tutti gli Stati al di fuori dello spazio Schengen, tranne:
 
 - – Andorra
@@ -850,12 +848,12 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 
 - – Cardiopatia congenita dopo valutazione individuale da parte del cardiologo curante
 
-## 3. Malattie croniche delle vie respiratorie
+## 3. Malattie croniche dei polmoni e delle vie respiratorie
 
 - – Malattie polmonari ostruttive croniche allo stadio GOLD II–IV
 - – Enfisema polmonare
 - – Forme di asma bronchiale particolarmente severe e non controllate
-- – Malattie polmonari interstiziali
+- – Pneumopatie interstiziali / fibrosi polmonare
 - – Cancro attivo ai polmoni
 - – Ipertensione arteriosa polmonare
 - – Malattia vascolare polmonare
@@ -863,18 +861,19 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 - – Fibrosi cistica
 - – Infezioni polmonari croniche (micobatteriosi atipiche, bronchiectasie ecc.)
 - – Pazienti sottoposti a respirazione artificiale
+- – Malattie che riducono gravemente la capacità polmonare
 
 ## 4. Diabete
 
-- – Diabete mellito, con complicanze tardive o con un valore di HbA1c > 8 %
+- – Diabete mellito, con complicanze tardive o con un valore di HbA1c uguale o superiore all’8 per cento
 
 ## 5. Malattie o terapie che indeboliscono il sistema immunitario
 
-- – Immunodepressione severa (p. es. CD4+ < 200µl)
+- – Immunosoppressione grave (p. es. infezione da HIV con un numero di linfociti T CD4+ < 200/µl)
 - – Neutropenia (< 1000 neutrofili/µl) durante ≥ 1 settimana
 - – Linfocitopenia (< 200 linfociti/µl)
 - – Immunodeficienze ereditarie
-- – Assunzione di medicamenti che sopprimono la risposta immunitaria (p. es. assunzione prolungata di glucocorticoidi, anticorpi monoclonali, citostatici ecc.)
+- – Assunzione di medicamenti che sopprimono la risposta immunitaria (p. es. assunzione prolungata di glucocorticoidi (equivalente di prednisolone > 20 mg/giorno), anticorpi monoclonali, citostatici, terapie biologiche ecc.)
 - – Linfomi aggressivi (tutti i tipi)
 - – Leucemia linfatica acuta
 - – Leucemia mieloide acuta
@@ -886,6 +885,9 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 - – Leucemia linfatica cronica
 - – Mieloma multiplo
 - – Anemia falciforme
+- – Trapianto di midollo osseo
+- – Trapianto di organi
+- – Persone in lista d’attesa per un trapianto
 
 ## 6. Cancro
 
@@ -893,12 +895,20 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 
 ## 7. Obesità
 
-- – Pazienti con un indice di massa corporea (IMC) pari o superiore a 40 kg/m<sup>2</sup>
+- – Pazienti con un indice di massa corporea (IMC) pari o superiore a 35 kg/m<sup>2</sup>
+
+### 8. Epatopatia
+
+- – Cirrosi epatica
+
+### 9. Nefropatia
+
+- – Insufficienza renale cronica, a partire da GFR < 60 ml/min
 
 [^1]: RS 818.102
 [^2]: RS 812.21
 [^3]: RS 818.101
-[^4]: Nuovo testo giusta il n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
+[^4]: Nuovo testo giusta il n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 mar. 2021 (RU 2021 5, 109).
 [^5]: Nuovo testo giusta il n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere, dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vigore dal 6 lug. 2020 (RU 2020 2611).
 [^6]: RS 142.20
 [^7]: RS 0.142.112.681
@@ -957,7 +967,7 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 [^60]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
 [^61]: RS 832.112.31
 [^62]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 14 set. 2020 (RU 2020 3695).
-[^63]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 5).
+[^63]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 mar. 2021 (RU 2021 5, 109).
 [^64]: RS 830.31
 [^65]: RS 818.101.26
 [^66]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
