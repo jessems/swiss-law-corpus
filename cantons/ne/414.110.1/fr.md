@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.1"
 title: "Règlement général des filières de maturité professionnelle"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200569/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/206455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10888"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 général des filières de maturité professionnelle
 
 Etat au
-1er janvier 2021
+1er mars 2021
 
 La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -126,7 +126,6 @@ suivantes :
 a) avoir suivi l'anglais pendant toute la 11e ;
 b) avoir suivi au moins 3 disciplines en niveau 2 pendant toute la 11e parmi les
 5 disciplines à niveaux du cycle 3 ;
-c) comptabiliser 29 points sur les 5 disciplines à niveaux en fin de 11e.
 
 6)
 7)
@@ -134,12 +133,15 @@ c) comptabiliser 29 points sur les 5 disciplines à niveaux en fin de 11e.
 2
 
 Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1 er janvier 2021
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
-(FO 2020 N° 33) avec effet au 1er janvier 2021
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat, A du 24 juin 2019 (FO
+2020 N° 33) avec effet au 1er janvier 2021 et A du 4 mars 2021 (FO 2021 N° 10) avec effet au
+1er mars 2021
 
 414.110.1
-Les conditions d’inscription font partie intégrantes des conditions d’admission ;
-si elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
+c) comptabiliser 29 points sur les 5 disciplines à niveaux en fin de 11e.
+Les conditions d’inscription font partie intégrante des conditions d’admission ;
+si elles ne sont pas remplies, l’élève ne peut être admis-e en fin d’année, sous
+réserve de l’article 10a.
 3
 
 4
@@ -165,7 +167,8 @@ a) avoir suivi l’anglais pendant toute la 11e ;
 b) comptabiliser 26 points dans les 5 disciplines à niveaux du cycle 3 en fin de
 11e.
 Les conditions d’inscription font partie intégrante des conditions d’admission ;
-si elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
+si elles ne sont pas remplies, l’élève ne peut être admis-e en fin d’année, sous
+réserve de l’article 10a.
 3
 
 4
@@ -193,30 +196,32 @@ a) avoir suivi l’anglais pendant toute la 11e ;
 b) comptabiliser 26 points sur les 5 disciplines à niveaux du cycle 3 en fin de
 11e.
 Les conditions d’inscription font partie intégrante des conditions d’admission ;
-si elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
+si elles ne sont pas remplies, l’élève ne peut être admis-e en fin d’année, sous
+réserve de l’article 10a.
 3
 
 4
 
 Pour ceux qui ont terminé leur scolarité obligatoire avant 2018, sont admis les
 élèves promus de la section de maturité ainsi que ceux de la section moderne
-et d’une classe de raccordement qui ont rempli les conditions de promotion au
-terme du premier et du second semestre de 11e année avec un total de 18 points
-au moins en français, allemand, anglais ou italien et mathématiques et qui sont
-au bénéfice d’un contrat d’apprentissage.
-
 8)
 
 9)
 
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
-(FO 2020 N° 33) avec effet au 1er janvier 2021
-Introduit par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et modifié par A du 24
-juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat, A du 24 juin 2019 (FO
+2020 N° 33) avec effet au 1er janvier 2021 et A du 4 mars 2021 (FO 2021 N° 10) avec effet au
+1er mars 2021
+Introduit par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat, modifié par A du 24 juin
+2019 (FO 2020 N° 33) avec effet au 1 er janvier 2021 et A du 4 mars 2021 (FO 2021 N° 10)
+avec effet au 1er mars 2021
 
 3
 
 414.110.1
+et d’une classe de raccordement qui ont rempli les conditions de promotion au
+terme du premier et du second semestre de 11e année avec un total de 18 points
+au moins en français, allemand, anglais ou italien et mathématiques et qui sont
+au bénéfice d’un contrat d’apprentissage.
 5
 
 Pour la MP Economie & services, sont admis également les élèves promus de
@@ -285,12 +290,6 @@ gratuitement une voie de maturité professionnelle subséquente. Le service se
 prononce sur une éventuelle dérogation.
 6
 
-Clause d'âge
-
-Art. 11 L'école se prononce, dans chaque cas, sur l'admission des élèves et
-auditeurs dont l'âge dépasse de plus de deux ans la norme reconnue pour un
-degré scolaire déterminé.
-
 10)
 
 Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
@@ -300,7 +299,24 @@ Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 
 4
 
 414.110.1
-Capacité d’accueil Art. 1212) 1Le nombre d’élèves à plein temps est fixé par le département.
+Inscription et
+admission tardive
+
+Art. 10a12) 1L’élève qui ne remplissait pas les conditions d’inscription au
+semestre (art. 6, 7 ou 7a, al. 1) mais qui remplit celles fixées en fin de 11 ème
+année (art. 6, 7 ou 7a, al. 2) peut déposer une demande d’admission tardive.
+Si la capacité d’accueil le permet, l’admission est accordée à titre provisoire et
+l’article 10, alinéa 3 est applicable ; l’admission tardive ne peut être demandée
+qu’une seule fois.
+2
+
+Clause d'âge
+
+Art. 11 L'école se prononce, dans chaque cas, sur l'admission des élèves et
+auditeurs dont l'âge dépasse de plus de deux ans la norme reconnue pour un
+degré scolaire déterminé.
+
+Capacité d’accueil Art. 1213) 1Le nombre d’élèves à plein temps est fixé par le département.
 en filières en école
 2
 à plein temps
@@ -356,6 +372,15 @@ international de langue.
 
 Le service décide des dispenses en matière d'examen.
 
+12)
+13)
+
+Introduit par A du 4 mars 2021 (FO 2021 N° 10) avec effet au 1er mars 2021
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+5
+
+414.110.1
 CHAPITRE 3
 Personnes en formation
 Statut
@@ -368,7 +393,7 @@ Elles ont l'obligation de suivre tous les cours prévus à l'horaire.
 
 Pratique
 
-Art. 18a13)
+Art. 18a14)
 
 1
 
@@ -378,16 +403,6 @@ Les filières CFC/MP1 sont intégrées dans la pratique.
 
 Un stage en entreprise ou institution peut être imposé durant la formation. La
 personne en formation ne peut s’y soustraire.
-
-12)
-13)
-
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Introduit par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
-
-5
-
-414.110.1
 Une directive de la direction de l’école précise les modalités et conditions du
 stage.
 3
@@ -451,6 +466,13 @@ La note globale (moyenne générale) correspond à la moyenne de toutes les
 notes de branches prises en compte, arrondie à la première décimale.
 Bulletin semestriel
 
+14)
+
+6
+
+Introduit par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
+
+414.110.1
 Art. 22 1Au terme de chaque semestre, l'école délivre un bulletin qui décide de
 la promotion dans le semestre suivant.
 2
@@ -465,18 +487,8 @@ pas, mais doit figurer dans le bulletin.
 Conditions de
 promotion
 
-Art. 2314) 1Sauf dispositions particulières, pour être promues dans le semestre
+Art. 2315) 1Sauf dispositions particulières, pour être promues dans le semestre
 subséquent, les personnes en formation doivent avoir effectué toutes les
-
-14)
-
-6
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016, A du 30 août
-2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018 et A du 26 juin 2018 (FO
-2018 N° 28) avec effet au 20 août 2018
-
-414.110.1
 évaluations fixées par branche et par filière et satisfaire aux conditions
 cumulatives suivantes:
 a) remplir, pour les filières en école à plein temps, les conditions de la formation
@@ -527,6 +539,16 @@ une fois.
 La répétition porte sur deux semestres minimum et il n'est tenu compte d'aucun
 acquis, à l'exception des notes d'examen et des notes suffisantes de branches
 dont l'enseignement est terminé.
+
+15)
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016, A du 30 août
+2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018 et A du 26 juin 2018 (FO
+2018 N° 28) avec effet au 20 août 2018
+
+7
+
+414.110.1
 Répétition refusée
 
 Art. 27 La répétition peut être refusée, notamment lorsque l'échec est dû à des
@@ -536,20 +558,13 @@ insuffisants.
 Exclusion
 de la filière
 
-Art. 2815) Est exclue de l’enseignement menant à la maturité professionnelle la
+Art. 2816) Est exclue de l’enseignement menant à la maturité professionnelle la
 personne:
 - qui est non promue et qui ne peut bénéficier d’une promotion conditionnelle
 ou répéter l’année;
 - qui suit l’enseignement menant à la maturité professionnelle post-CFC en un
 an et qui ne remplit pas les conditions de promotion.
 
-15)
-
-Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018
-
-7
-
-414.110.1
 Changement
 de filière
 
@@ -558,7 +573,7 @@ un changement de filière.
 
 Exceptions
 
-Art. 3016) La direction peut accorder une promotion conditionnelle en maturité
+Art. 3017) La direction peut accorder une promotion conditionnelle en maturité
 post-CFC à temps complet ou une promotion conditionnelle supplémentaire en
 maturité intégrée et en maturité post-CFC à temps partiel lorsque, pour cause
 de maladie, ou de circonstances particulières, les résultats ne répondraient pas
@@ -606,9 +621,20 @@ Des directives particulières peuvent fixer ces modalités.
 
 Manquements
 
-Art. 3417) 1En cas d'indiscipline ou de manquement grave durant un examen
+Art. 3418) 1En cas d'indiscipline ou de manquement grave durant un examen
 (telles que fraude ou tentative de fraude), les candidat-e-s sont exclu-e-s de la
 procédure de qualification menant à la maturité professionnelle. Le renvoi est
+
+16)
+
+Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016
+18) Teneur selon A du 11 janvier 2021 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+17)
+
+8
+
+414.110.1
 considéré comme un échec à la session en cours. Les candidat-e-s ne peuvent
 se prévaloir d'aucun acquis.
 En cas d’absence ou de retard injustifié à un examen comptant dans la
@@ -626,15 +652,6 @@ Si, ultérieurement, il est prouvé que les affirmations du candidat ou de la
 candidate sont fausses, le travail sera considéré comme non exécuté.
 Jury d'examen
 
-16)
-17)
-
-8
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016
-Teneur selon A du 11 janvier 2021 (FO 2021 N° 2) avec effet au 1 er janvier 2021
-
-414.110.1
 Art. 36 1Tous les examens sont appréciés et notés par un jury d'examen
 composé d'au minimum deux personnes, dont l'enseignant ou l'enseignante et
 un expert ou une experte.
@@ -654,7 +671,7 @@ d'examen selon l'article 17 et selon la directive du service.
 Travail
 interdisciplinaire
 
-Art. 3818) 1Le travail interdisciplinaire constitue une branche de la maturité
+Art. 3819) 1Le travail interdisciplinaire constitue une branche de la maturité
 professionnelle.
 2
 
@@ -677,7 +694,7 @@ Le dossier relatif au TIP remis après le délai imparti est sanctionné par la 
 sanctionné par la note 1.0.
 Calcul des notes
 
-Art. 3919) 1La note d'école correspond à la moyenne des notes de tous les
+Art. 3920) 1La note d'école correspond à la moyenne des notes de tous les
 bulletins semestriels. Elle est arrondie au demi-point ou à l'entier.
 2
 
@@ -687,6 +704,16 @@ prestations d'examen dans la branche considérée. Elle est arrondie au demipoin
 
 La note de branche correspond soit à la note d'école, soit à la combinaison de
 la note d'école et de la note d'examen, arrondie au demi-point ou à l'entier.
+
+19)
+20)
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
+
+9
+
+414.110.1
 4
 
 La note globale correspond à la moyenne des notes de branche, arrondie à la
@@ -694,7 +721,7 @@ première décimale.
 Conditions de
 réussite
 
-Art. 4020) 1Pour obtenir la maturité professionnelle, les candidats doivent
+Art. 4021) 1Pour obtenir la maturité professionnelle, les candidats doivent
 satisfaire aux conditions cumulatives suivantes:
 a) remplir les conditions d'obtention du CFC;
 b) obtenir dans les branches de maturité professionnelle:
@@ -702,16 +729,6 @@ b) obtenir dans les branches de maturité professionnelle:
 – pas plus de deux moyennes de branche inférieures à 4.0;
 – une somme des écarts entre les notes insuffisantes et la note 4.0 inférieure
 ou égale à 2.0.
-18)
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016
-Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
-20) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016
-19)
-
-9
-
-414.110.1
 2
 
 Les conditions de réussite restent identiques si une ou des dispenses d'examen
@@ -775,6 +792,13 @@ Lorsque la personne ne suit pas d'enseignement, seule compte la note
 d'examen. Dans les branches du domaine complémentaire, un examen
 particulier doit être passé.
 
+21)
+
+10
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016
+
+414.110.1
 CHAPITRE 6
 Dispositions financières
 Ecolage
@@ -795,22 +819,19 @@ photocopies et supportent leurs frais de matériel.
 
 Un départ en cours d'année scolaire ne donne pas lieu à remboursement.
 
-10
-
-414.110.1
 TITRE II
 Dispositions particulières
 CHAPITRE PREMIER
 Maturité arts visuels et arts appliqués
 Admission
 
-Art. 4721) En dérogation aux articles 6 à 7, sont admis les élèves qui ont réussi
+Art. 4722) En dérogation aux articles 6 à 7, sont admis les élèves qui ont réussi
 le concours d'entrée et l'examen d'admission en maturité professionnelle arts
 visuels et arts appliqués.
 
 Promotion
 
-Art. 4822) 1En complément à l’article 23 et pour être promues dans le semestre
+Art. 4823) 1En complément à l’article 23 et pour être promues dans le semestre
 subséquent, l’ensemble des moyennes finales de branches de maturité déjà
 obtenues par les personnes en formation ne doit pas constituer en soi une
 situation d’échec à la maturité professionnelle.
@@ -831,6 +852,9 @@ Arts appliqués, arts, culture
 Information et communication
 Mathématiques
 
+Diplôme de l'Ecole Art. 50
+d'arts appliqués
+
 Forme
 oral
 écrit et oral
@@ -839,14 +863,24 @@ pratique et oral
 pratique et écrit
 écrit
 
-Diplôme de l'Ecole Art. 50 1Pour obtenir le diplôme de l'Ecole d'arts appliqués (appelé diplôme
-d'arts appliqués
-N'mod dans la formation de créateur ou créatrice de vêtements N'mod) au terme
+1
 
+Pour obtenir le diplôme de l'Ecole d'arts appliqués (appelé diplôme
+N'mod dans la formation de créateur ou créatrice de vêtements N'mod) au terme
 de sa formation, l'élève doit satisfaire aux conditions cumulatives suivantes:
 a) obtenir une moyenne générale annuelle de toutes les branches de 4.0 au
 moins;
 b) obtenir une moyenne annuelle dans la branche "Atelier" de 4.0 au moins;
+
+22)
+23)
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Teneur selon A du 1er avril 2020 (FO 2020 N° 14) avec effet à la rentrée scolaire 2020-2021
+
+11
+
+414.110.1
 c) ne pas avoir plus de trois moyennes annuelles de branche inférieures à 4.0;
 d) la somme des écarts entre les moyennes annuelles de branche insuffisantes
 et 4.0 doit être inférieure ou égale à 3.0;
@@ -859,33 +893,22 @@ dans des directives de l'école.
 
 CHAPITRE 2
 Maturité économie et services, type "économie"
-Art. 5123)
-
-21)
-
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Teneur selon A du 1er avril 2020 (FO 2020 N° 14) avec effet à la rentrée scolaire 2020-2021
-23) Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-22)
-
-11
-
-414.110.1
+Art. 5124)
 Formation en
 école à plein
 temps
 
 Art. 52 Les filières maturité économie et services, type "économie" en école à
 plein temps font l'objet de deux règlements cantonaux séparés:
-a) filière selon le modèle 3i (intégré)24);
-b) filière selon le modèle 3+1 (concentré)25).
+a) filière selon le modèle 3i (intégré)25);
+b) filière selon le modèle 3+1 (concentré)26).
 
 Passage et
 promotion entre
 les différentes
 filières
 
-Art. 5326) 1L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de
+Art. 5327) 1L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de
 non-promotion pour les branches CFC et qui n'a bénéficié d'aucune promotion
 conditionnelle dans le profil M, est soit promu conditionnellement dans le profil
 M ou soit recommandé pour un passage en profil E.
@@ -913,14 +936,26 @@ l'entreprise formatrice, le service et la personne en formation.
 Examen de
 maturité
 
-Manquements
-
 Art. 54 L'examen de maturité porte sur les branches suivantes:
 Branches
 
 Forme
 
 Français
+
+écrit et oral
+
+24)
+
+Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+RSN 414.110.15.1
+26) RSN 414.110.15.2
+27) Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018
+25)
+
+12
+
+414.110.1
 Allemand ou Italien
 Anglais
 Mathématiques
@@ -929,29 +964,18 @@ Economie et droit
 
 écrit et oral
 écrit et oral
-écrit et oral
 écrit
 écrit
 écrit
 
-Art. 54a27) En complément à l’article 34, alinéa 1, en cas d'indiscipline ou de
+Manquements
+
+Art. 54a28) En complément à l’article 34, alinéa 1, en cas d'indiscipline ou de
 manquement grave durant un examen dans des branches menant au CFC et à
 la maturité professionnelle, les candidat-e-s sont exclu-e-s des procédures de
 qualification menant aux deux titres. Le renvoi est considéré comme un échec à
 la session en cours. Les candidat-e-s ne peuvent se prévaloir d'aucun acquis.
 
-24)
-
-RSN 414.110.15.1
-RSN 414.110.15.2
-26) Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018
-27) Introduit par A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016 et modifié par A
-du 7 janvier 2021 (FO 2021 N° 2) avec effet au 1 er janvier 2021
-25)
-
-12
-
-414.110.1
 Articulation de la
 maturité
 professionnelle
@@ -999,7 +1023,7 @@ CHAPITRE 3
 Maturité santé et maturité travail social
 Admission
 
-Art. 5728) En dérogation à l’article 6, sont admis les élèves qui ont réussi le
+Art. 5729) En dérogation à l’article 6, sont admis les élèves qui ont réussi le
 cours de maturité et sensibilisation à la profession.
 
 Promotion pour le
@@ -1022,6 +1046,15 @@ Un stage interrompu, sauf cas exceptionnel, est sanctionné par la note 1.0.
 
 Un stage insuffisant peut être répété une seule fois.
 
+28)
+
+Introduit par A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016 et modifié par A
+du 7 janvier 2021 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+29) Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+13
+
+414.110.1
 Promotion pour le
 CFC d'assistante
 socio-éducative et
@@ -1044,13 +1077,6 @@ Un stage insuffisant peut être répété une seule fois.
 Examen de
 maturité
 
-28)
-
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-
-13
-
-414.110.1
 Art. 60 L'examen de maturité porte sur les branches suivantes:
 Branches
 
@@ -1098,8 +1124,8 @@ Forme
 
 CHAPITRE 5
 Maturité technique, architecture et sciences de la vie
-Art. 6229)
-Art. 6330)
+Art. 6230)
+Art. 6331)
 Examen de
 maturité
 
@@ -1109,35 +1135,33 @@ Français
 Allemand
 Anglais
 Mathématiques (branche fondamentale)
-Sciences naturelles (physique, chimie)
-Mathématiques (branche spécifique)
+30)
+31)
+
+14
 
 Forme
 écrit et oral
 écrit et oral
 écrit et oral
 écrit
+
+Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Abrogé par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
+
+414.110.1
+Sciences naturelles (physique, chimie)
+Mathématiques (branche spécifique)
+
 écrit
 écrit
 
-CHAPITRE 631)
+CHAPITRE 632)
 Maturité économie et services, type « services » (nouveau)
 Examen de
 maturité
 
-Art. 64a32) L'examen de maturité porte sur les branches suivantes :
-
-29)
-
-Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Abrogé par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
-31) Introduit par A du 23 décembre 2020 (FO 2021 N° 2) avec effet au 1 er janvier 2021
-32) Introduit par A du 23 décembre 2020 (FO 2021 N° 2) avec effet au 1 er janvier 2021
-30)
-
-14
-
-414.110.1
+Art. 64a33) L'examen de maturité porte sur les branches suivantes :
 Branches
 
 Forme
@@ -1184,7 +1208,7 @@ Abrogation
 
 Art. 66 Le présent règlement abroge:
 – le règlement organique des lycées d'enseignement professionnel, du 12 mai
-199933).
+199934).
 
 Recours
 
@@ -1194,12 +1218,14 @@ Château, 2001 Neuchâtel.
 2
 
 Le recours doit être adressé par écrit conformément à la loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197934).
+la juridiction administratives (LPJA), du 27 juin 197935).
 
+32)
+
+Introduit par A du 23 décembre 2020 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+Introduit par A du 23 décembre 2020 (FO 2021 N° 2) avec effet au 1er janvier 2021
+34) FO 1999 N° 37
+35) RSN 152.130
 33)
-34)
-
-FO 1999 N° 37
-RSN 152.130
 
 15
