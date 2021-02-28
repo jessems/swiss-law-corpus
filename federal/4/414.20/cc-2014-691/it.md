@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/691"
 title: "Legge federale del 30 settembre 2011 sulla promozione e sul coordinamento del settore universitario svizzero (LPSU)"
 short: "LPSU"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2014-691-20200101-it-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2014-691-20210301-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sulla promozione e sul coordinamento<br>del settore universita
 
 (LPSU)
 
-del 30 settembre 2011 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 30 settembre 2011 (Stato 1° marzo 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 63*a*, 64 capoverso 2, 66 capoverso 1 e 95 capoverso 1 <br>della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 29 maggio 2009[^2],
+visti gli articoli 63*a*, 64 capoverso 2, 66 capoverso 1 e 95 capoverso 1 <br>della Costituzione federale[^1]; <br>visto il messaggio del Consiglio federale del 29 maggio 2009[^2],
 
 decreta:
 
@@ -394,7 +394,7 @@ L’accreditamento istituzionale è concesso se sono soddisfatte le seguenti con
 - b. le università, i PF e le scuole universitarie professionali offrono un insegnamento, una ricerca e servizi in più discipline o settori di studio;
 - c. le scuole universitarie e gli altri istituti accademici, come pure gli enti che ne sono responsabili, presentano le garanzie per un esercizio duraturo.
 
-<sup>2</sup> Il Consiglio delle scuole universitarie stabilisce le condizioni in direttive di accreditamento. A tal fine tiene conto delle particolarità e dell’autonomia delle università, dei PF, delle scuole universitarie professionali, delle alte scuole pedagogiche e degli altri istituti accademici.
+<sup>2</sup> Il Consiglio delle scuole universitarie stabilisce in un’ordinanza le condizioni per l’accreditamento.[^10] A tal fine tiene conto delle particolarità e dell’autonomia delle università, dei PF, delle scuole universitarie professionali, delle alte scuole pedagogiche e degli altri istituti accademici.
 
 ###### Art. 31 Condizioni per l’accreditamento di programmi
 
@@ -680,7 +680,11 @@ I sussidi per gli investimenti edili sono concessi se il progetto:
 - c. soddisfa le esigenze della ripartizione dei compiti e della cooperazione tra le scuole universitarie;
 - d. soddisfa elevati standard ecologici ed energetici; e
 - e. soddisfa le esigenze dei disabili.
-- [tab] <sup>2</sup> I sussidi per le spese locative sono concessi se:
+
+<sup>2</sup>
+
+I sussidi per le spese locative sono concessi se:
+
 - a. l’utilizzo genera ogni anno costi superiori a 300 000 franchi;
 - b. l’utilizzo è convenuto per almeno cinque anni;
 - c. l’utilizzo risponde a principi economici;
@@ -775,13 +779,13 @@ Si applicano in particolare i seguenti provvedimenti amministrativi:
 - b. l’imposizione di oneri;
 - c. la revoca dell’accreditamento.
 
-<sup>3</sup> I provvedimenti amministrativi presi dalle autorità federali competenti in materia di sussidi sono retti dalla legge del 5 ottobre 1990[^10] sui sussidi, quelli adottati dai Cantoni dal Concordato sulle scuole universitarie.
+<sup>3</sup> I provvedimenti amministrativi presi dalle autorità federali competenti in materia di sussidi sono retti dalla legge del 5 ottobre 1990[^11] sui sussidi, quelli adottati dai Cantoni dal Concordato sulle scuole universitarie.
 
 ###### Art. 65 Rimedi giuridici
 
 <sup>1</sup> Le decisioni emanate in virtù della presente legge, delle sue disposizioni di esecuzione o della Convenzione sulla cooperazione possono essere impugnate mediante ricorso al Tribunale amministrativo federale.
 
-<sup>2</sup> Le decisioni del Consiglio federale in merito al diritto ai sussidi e del Consiglio di accreditamento in merito all’accreditamento non sono impugnabili.
+<sup>2</sup> Le decisioni del Consiglio federale in merito al diritto ai sussidi non sono impugnabili.[^12]
 
 <sup>3</sup> Per il rimanente si applicano le disposizioni generali sull’amministrazione della giustizia federale.
 
@@ -819,7 +823,7 @@ Il Consiglio federale emana le disposizioni d’esecuzione nella misura in cui l
 
 ###### Art. 68 Conferimento dell’obbligatorietà generale ai Concordati sulle scuole universitarie
 
-Il conferimento dell’obbligatorietà generale agli accordi intercantonali nel settore delle scuole universitarie è retto dall’articolo 14 della legge federale del 3 ottobre 2003[^11] concernente la perequazione finanziaria e la compensazione degli oneri.
+Il conferimento dell’obbligatorietà generale agli accordi intercantonali nel settore delle scuole universitarie è retto dall’articolo 14 della legge federale del 3 ottobre 2003[^13] concernente la perequazione finanziaria e la compensazione degli oneri.
 
 ###### Art. 69 Valutazione
 
@@ -834,7 +838,7 @@ Il Consiglio federale sottopone ogni quattro anni all’Assemblea federale un ra
 
 <sup>2</sup> Il Consiglio federale sente dapprima il Consiglio delle scuole universitarie.
 
-###### Art. 70[^12] Riconoscimento di diplomi esteri
+###### Art. 70[^14] Riconoscimento di diplomi esteri
 
 <sup>1</sup> Su richiesta, l’ufficio federale competente riconosce con decisione formale i diplomi esteri del settore universitario ai fini dell’esercizio di una professione regolamentata.
 
@@ -871,7 +875,7 @@ L’ammissione senza esami in una scuola universitaria professionale a livello d
 
 <sup>3</sup>
 
-Per l’ammissione a livello di bachelor in una scuola universitaria professionale nei campi della sanità, del lavoro sociale, della musica, del teatro e delle altre arti, della psicologia applicata, nonché della linguistica applicata fanno stato le seguenti decisioni determinanti al 31 agosto 2004[^13]:
+Per l’ammissione a livello di bachelor in una scuola universitaria professionale nei campi della sanità, del lavoro sociale, della musica, del teatro e delle altre arti, della psicologia applicata, nonché della linguistica applicata fanno stato le seguenti decisioni determinanti al 31 agosto 2004[^15]:
 
 - a. decisione dell’Assemblea generale della Conferenza nazionale dei direttori cantonali della sanità per la formazione nel settore sanitario nell’ambito delle scuole universitarie professionali;
 - b. decisione dell’Assemblea generale della Conferenza dei direttori cantonali dell’istruzione pubblica per la formazione in lavoro sociale nell’ambito delle scuole universitarie professionali;
@@ -895,9 +899,9 @@ Il Dipartimento competente definisce:
 
 <sup>1</sup> Le scuole universitarie e gli altri istituti accademici devono ottenere un accreditamento istituzionale al più tardi otto anni dopo l’entrata in vigore della presente legge.
 
-<sup>1bis</sup> La domanda di riconoscimento del diritto ai sussidi va presentata al Consiglio federale entro un mese dall’accreditamento istituzionale.[^14]
+<sup>1bis</sup> La domanda di riconoscimento del diritto ai sussidi va presentata al Consiglio federale entro un mese dall’accreditamento istituzionale.[^16]
 
-<sup>2</sup> Il diritto ai sussidi secondo la legge dell’8 ottobre 1999[^15] sull’aiuto alle università e secondo la legge del 6 ottobre 1995[^16] sulle scuole universitarie professionali permane fino alla decisione del Consiglio federale sul diritto ai sussidi secondo la presente legge.[^17] Le alte scuole pedagogiche, i PF e gli altri istituti accademici federali hanno diritto a sussidi vincolati a progetti fino alla decisione del Consiglio svizzero di accreditamento sull’accreditamento istituzionale, ma al massimo per otto anni dall’entrata in vigore della presente legge.
+<sup>2</sup> Il diritto ai sussidi secondo la legge dell’8 ottobre 1999[^17] sull’aiuto alle università e secondo la legge del 6 ottobre 1995[^18] sulle scuole universitarie professionali permane fino alla decisione del Consiglio federale sul diritto ai sussidi secondo la presente legge.[^19] Le alte scuole pedagogiche, i PF e gli altri istituti accademici federali hanno diritto a sussidi vincolati a progetti fino alla decisione del Consiglio svizzero di accreditamento sull’accreditamento istituzionale, ma al massimo per otto anni dall’entrata in vigore della presente legge.
 
 <sup>3</sup> L’accreditamento istituzionale delle scuole universitarie e degli altri istituti accademici ottenuto dopo il 1° gennaio 2011 secondo il diritto anteriore vale per otto anni dall’entrata in vigore della presente legge.
 
@@ -915,9 +919,9 @@ Per le scuole universitarie e gli altri istituti accademici che non hanno ottenu
 
 <sup>1</sup> I titoli riconosciuti dalla Confederazione e conferiti conformemente al diritto anteriore in virtù dei diplomi delle scuole universitarie professionali, dei bachelor, dei master o dei master di perfezionamento, rimangono protetti.
 
-<sup>2</sup> Il Consiglio federale disciplina la procedura di trasformazione delle scuole specializzate superiori riconosciute in scuole universitarie professionali e definisce i titoli conferiti secondo il diritto anteriore.[^18]
+<sup>2</sup> Il Consiglio federale disciplina la procedura di trasformazione delle scuole specializzate superiori riconosciute in scuole universitarie professionali e definisce i titoli conferiti secondo il diritto anteriore.[^20]
 
-<sup>3</sup> L’ufficio federale competente provvede, se necessario, alla conversione dei titoli conferiti secondo il diritto anteriore. Può delegare questo compito a terzi. I terzi possono riscuotere emolumenti per le loro prestazioni.[^19]
+<sup>3</sup> L’ufficio federale competente provvede, se necessario, alla conversione dei titoli conferiti secondo il diritto anteriore. Può delegare questo compito a terzi. I terzi possono riscuotere emolumenti per le loro prestazioni.[^21]
 
 ###### Art. 79 Disciplinamenti provvisori dei Cantoni nel settore delle scuole universitarie professionali
 
@@ -927,8 +931,8 @@ Nei cinque anni successivi all’entrata in vigore della presente legge, i Gover
 
 In caso di entrata in vigore secondo l’articolo 81 capoverso 3, il Consiglio federale può prevedere che le disposizioni delle leggi seguenti restano applicabili per cinque anni al massimo:
 
-- a. le disposizioni sui sussidi federali (art. 13‒21) e l’articolo 23 della legge dell’8 ottobre 1999[^20] sull’aiuto alle università;
-- b. le disposizioni sui sussidi federali (art. 18‒21) e l’articolo 23 della legge federale del 6 ottobre 1995[^21] sulle scuole universitarie professionali.
+- a. le disposizioni sui sussidi federali (art. 13‒21) e l’articolo 23 della legge dell’8 ottobre 1999[^22] sull’aiuto alle università;
+- b. le disposizioni sui sussidi federali (art. 18‒21) e l’articolo 23 della legge federale del 6 ottobre 1995[^23] sulle scuole universitarie professionali.
 
 ## Sezione 4: Referendum ed entrata in vigore
 
@@ -940,7 +944,7 @@ In caso di entrata in vigore secondo l’articolo 81 capoverso 3, il Consiglio f
 
 <sup>3</sup> Le disposizioni relative al coordinamento della politica universitaria a livello nazionale e alla ripartizione dei compiti (cap. 6, art. 36–40), al finanziamento (cap. 7, art. 41–44) e ai sussidi federali (cap. 8, art. 45–61) entrano in vigore entro cinque anni dall’entrata in vigore delle altre disposizioni.
 
-Data dell’entrata in vigore: <br>art. 1–35, 45, 46 e 62–81: 1° gennaio 2015[^22]<br>art. 36–44 e 47–49 e 51–61: 1° gennaio 2017[^23]<br>art. 50: 1° gen. 2020[^24]
+Data dell’entrata in vigore: <br>art. 1–35, 45, 46 e 62–81: 1° gennaio 2015[^24]<br>art. 36–44 e 47–49 e 51–61: 1° gennaio 2017[^25]<br>art. 50: 1° gen. 2020[^26]
 
 Allegato
 
@@ -952,39 +956,41 @@ I
 
 Le leggi federali qui appresso sono abrogate:
 
-- 1. legge dell’8 ottobre 1999[^25] sull’aiuto alle università;
-- 2. legge federale del 6 ottobre 1995[^26] sulle scuole universitarie professionali.
+- 1. legge dell’8 ottobre 1999[^27] sull’aiuto alle università;
+- 2. legge federale del 6 ottobre 1995[^28] sulle scuole universitarie professionali.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^27]
+...[^29]
 
 [^1]: RU 2014 4103 RS 101
 [^2]: FF 2009 3925
 [^3]: RS 414.110
-[^4]: Nuovo testo giusta il n. 1 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259; FF 2015 7833).
+[^4]: Nuovo testo l’all. n. 1 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259; FF 2015 7833).
 [^5]: La designazione è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
 [^6]: Priva d’oggetto.
-[^7]: Nuovo testo giusta il n. 1 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259; FF 2015 7833).
+[^7]: Nuovo testo giusta l’all. n. 1 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259; FF 2015 7833).
 [^8]: Nuovo testo giusta l’art. 57 cpv. 3 della LF del 14 dic. 2012 sulla promozione della ricerca e dell’innovazione, in vigore dal 1° gen. 2014 (RU 2013 4425; FF 2011 7811).
 [^9]: La designazione del consiglio è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2015 3989), con effetto dal 1° gen. 2018.
-[^10]: RS 616.1
-[^11]: RS 613.2
-[^12]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 159; FF 2016 2701).
-[^13]: Non pubblicate nella RU. Il testo di queste Dec. può essere richiesto alla Segreteria di Stato per la formazione, la ricerca e l’innovazione(SEFRI), Einsteinstrasse 2, 3003 Berna e consultato all’indirizzo www.sbfi.admin.ch.
-[^14]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 159; FF 2016 2701).
-[^15]: [RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II 18, 2011 5871, 2012 3655 n. 11. RU 2014 4103 all. n. I 1]
-[^16]: [RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. 11. RU 2014 4103 all. n. I 2]
-[^17]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 159; FF 2016 2701).
-[^18]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 159; FF 2016 2701).
-[^19]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 159; FF 2016 2701).
-[^20]: RU 2000 948, 2003 187, 2007 5779, 2012 3655
-[^21]: RU 1996 2588, 2005 4635
-[^22]: DCF del 12 nov. 2014.
-[^23]: DCF del 12 nov. 2014.
-[^24]: DCF del 23 nov. 2016 (RU 2016 4855).
-[^25]: [RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II 18, 2011 5871, 2012 3655 n. I 10]
-[^26]: [RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. I 11]
-[^27]: Le mod. possono essere consultate alla RU 2014 4103.
+[^10]: Nuovo testo giusta il n. I della LF del 25 set. 2020, in vigore dal 1° mar. 2021 (RU 2021 68; FF 2020 3235).
+[^11]: RS 616.1
+[^12]: Nuovo testo giusta il n. I della LF del 25 set. 2020, in vigore dal 1° mar. 2021 (RU 2021 68; FF 2020 3235).
+[^13]: RS 613.2
+[^14]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 159; FF 2016 2701).
+[^15]: Non pubblicate nella RU. Il testo di queste Dec. può essere richiesto alla Segreteria di Stato per la formazione, la ricerca e l’innovazione(SEFRI), Einsteinstrasse 2, 3003 Berna e consultato all’indirizzo www.sbfi.admin.ch.
+[^16]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 159; FF 2016 2701).
+[^17]: [RU 2000 948; 2003 187 all. n. II 3; 2004 2013; 2007 5779 n. II 5; 2008 307, 3437 n. II 18; 2011 5871; 2012 3655 n. 11. RU 2014 4103 all. n. I 1]
+[^18]: [RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. 11. RU 2014 4103 all. n. I 2]
+[^19]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 159; FF 2016 2701).
+[^20]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 159; FF 2016 2701).
+[^21]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 159; FF 2016 2701).
+[^22]: RU 2000 948, 2003 187, 2007 5779, 2012 3655
+[^23]: RU 1996 2588, 2005 4635
+[^24]: DCF del 12 nov. 2014.
+[^25]: DCF del 12 nov. 2014.
+[^26]: DCF del 23 nov. 2016 (RU 2016 4855).
+[^27]: [RU 2000 948; 2003 187 all. n. II 3; 2004 2013; 2007 5779 n. II 5; 2008 307, 3437 n. II 18; 2011 5871; 2012 3655 n. I 10]
+[^28]: [RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. I 11]
+[^29]: Le mod. possono essere consultate alla RU 2014 4103.
