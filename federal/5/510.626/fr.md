@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/394"
 title: "Ordonnance du 21 mai 2008 sur la mensuration nationale (OMN)"
 short: "OMN"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/394/20080701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-394-20080701-fr-xml-1.xml"
+version: "2021-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/394/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2008-394-20210301-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la mensuration nationale
 
 (OMN)
 
-du 21 mai 2008 (Etat le 1<sup>er</sup> juillet 2008)
+du 21 mai 2008 (Etat le 1<sup>er</sup> mars 2021)
 
 Le Conseil fédéral suisse
 
@@ -122,11 +122,11 @@ Les géoservices géodésiques, topographiques et cartographiques font partie de
 
 ###### Art. 12 Collaboration technique avec l’étranger
 
-<sup>1</sup> L’Office fédéral de topographie collabore, dans le domaine de la mensuration nationale, avec des services des Etats voisins et avec des organisations internationales.
+<sup>1</sup> L’Office fédéral de topographie collabore, dans le domaine de la mensuration nationale, avec des services des États voisins et avec des organisations internationales.
 
 <sup>2</sup> Il participe à l’élaboration de normes et de systèmes aux niveaux européen et mondial.
 
-<sup>3</sup> Il peut conclure lui-même des traités de portée mineure avec d’autres Etats et avec des organisations internationales relatifs à la collaboration technique dans le domaine de la mensuration nationale, dans la limite des budgets et des dépenses autorisés.
+<sup>3</sup> Il peut conclure lui-même des traités de portée mineure avec d’autres États et avec des organisations internationales relatifs à la collaboration technique dans le domaine de la mensuration nationale, dans la limite des budgets et des dépenses autorisés.
 
 # Section 2 Frontière nationale
 
@@ -206,7 +206,7 @@ L’Office fédéral de topographie fixe les normes de qualité applicables aux 
 
 | Nom de l’ensemble de cartes | Service compétent de la Confédération |
 |---|---|
-| Atlas de la Suisse | Ecole polytechnique fédérale de Zurich |
+| Atlas de la Suisse | École polytechnique fédérale de Zurich |
 | Cartes géologiques | Office fédéral de topographie |
 | Cartes géophysiques | Office fédéral de topographie |
 | Cartes géotechniques | Office fédéral de topographie |
@@ -266,11 +266,11 @@ L’Office fédéral de topographie gère l’Institut géographique militaire s
 
 # Section 7 Utilisation
 
-###### Art. 29
+###### Art. 29[^7]
 
-<sup>1</sup> Le DDPS peut spécifier les géodonnées de base et les géoservices de la mensuration nationale qui peuvent en principe être utilisés sans autorisation.
+<sup>1</sup> L’Office fédéral de topographie spécifie les géodonnées de base et les géoservices de la mensuration nationale qui peuvent être utilisés sans autorisation.
 
-<sup>2</sup> L’Office fédéral de topographie spécifie en détail les géodonnées de base et les géoservices de la mensuration nationale qui peuvent être utilisés sans autorisation.
+<sup>2</sup> Il définit en particulier les géodonnées de base de la mensuration nationale qui sont considérées comme des données publiques en libre accès au sens de l’art. 28*a* OGéo[^8] et qui sont donc librement utilisables.
 
 # Section 8 Dispositions finales
 
@@ -278,11 +278,7 @@ L’Office fédéral de topographie gère l’Institut géographique militaire s
 
 La modification du droit en vigueur est réglée en annexe.
 
-###### Art. 31 Dispositions transitoires
-
-<sup>1</sup> Pour les atlas nationaux, des contrats de droit public doivent être conclus dans un délai de deux ans à compter de l’entrée en vigueur de la présente ordonnance. Les décisions et contrats existants restent valables jusqu’à la conclusion de tels contrats.
-
-<sup>2</sup> Les contrats existant à l’entrée en vigueur de la présente ordonnance qui concernent l’utilisation de géodonnées de base et de géoservices de la mensuration nationale, ainsi que les émoluments perçus, restent valables jusqu’à l’échéance convenue, mais au plus tard jusqu’à l’entrée en vigueur de nouvelles dispositions d’exécution régissant les émoluments perçus pour l’utilisation des géoinformations de la Confédération ou jusqu’au 31 décembre 2009.
+###### Art. 31[^9]
 
 ###### Art. 32 Entrée en vigueur
 
@@ -296,7 +292,7 @@ Annexe
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-…[^7]
+...[^10]
 
 [^1]: RS 170.512
 [^2]: RS 172.010
@@ -304,4 +300,7 @@ Les ordonnances suivantes sont modifiées comme suit:
 [^4]: RS 510.620
 [^5]: RS 510.620
 [^6]: RS 512.271
-[^7]: Les mod. peuvent être consultées au RO 2008 2871.
+[^7]: Nouvelle teneur selon le ch. II 2 de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
+[^8]: RS 510.620
+[^9]: Abrogé par le ch. II 2 de l’O du 3 avr. 2020, avec effet au 1er mars 2021 (RO 2021 37).
+[^10]: Les mod. peuvent être consultées au RO 2008 2871.
