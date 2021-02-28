@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "152.05"
-title: "Gesetz über die Harmonisierung amtlicher Register"
+title: "Gesetz über die zentralen Personendatensammlungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/130632/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/200139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23212"
 format: "pdf"
 ---
@@ -14,453 +14,905 @@ format: "pdf"
 152.05
 
 Gesetz
-über die Harmonisierung amtlicher Register (RegG)
-vom 28.11.2006 (Stand 01.01.2013)
+über die zentralen Personendatensammlungen
+(Personendatensammlungsgesetz, PDSG)
+vom 10.03.2020 (Stand 01.03.2021)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf die Artikel 8 bis 12 und 21 Absatz 1 des Bundesgesetzes vom 23.
-Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG)1) und Artikel 50e
-Absatz 3 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und
-Hinterlassenenversicherung (AHVG)2),
-auf Antrag des Regierungsrates,
+gestützt auf die Artikel 8 Absätze 2 bis 4, Artikel 10 Absatz 1, Artikel 12 Absatz
+1 und Artikel 21 Absatz 1 des Bundesgesetzes vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister
+(Registerharmonisierungsgesetz, RHG)1) sowie Artikel 50e Absatz 3 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)2),
+auf Antrag des Regierungsrates
 beschliesst:
 
-1 Zweck und Geltungsbereich
+1 Allgemeine Bestimmungen
 Art. 1
+Zweck
 1
-Dieses Gesetz bezweckt die Vereinfachung des gesetzlich vorgesehenen
-Austauschs von Personendaten zwischen den Registern nach Absatz 3 durch
-deren Harmonisierung.
-2
-
-Es sieht hierzu eine kantonale Informatikplattform vor (Gemeinderegistersysteme-Plattform, im Folgenden GERES-Plattform) und regelt den entsprechenden Datenaustausch und Datenabruf.
-3
-
-Es gilt für
-
+Dieses Gesetz bezweckt
 a
 b
 
-die zentrale Personenverwaltung (ZPV) gemäss Artikel 5,
-das Einwohnerregister (inkl. Fremdenkontrolle), das Stimmregister sowie
-das Register für die Einkommens- und Vermögenssteuer der Gemeinden,
+die effiziente zentrale Bearbeitung von Personendaten,
+den Aufbau, die Vereinheitlichung und den Betrieb von zentralen Personendatensammlungen,
 c
-die weiteren vom Regierungsrat durch Verordnung bestimmten amtlichen
-Register, die mit einem Melde- oder Abrufverfahren auf die GERES-Plattform oder auf die ZPV zugreifen (Art. 4 Abs. 2, Art. 5 Abs. 4, Art. 8 Abs. 1,
-Art. 14 Abs. 1 Bst. g, Art. 16).
-4
-In diesem Gesetz bezeichnet «Personenidentifikator» eine Nummer, die einer
-Person zur Identifikation zugeordnet wird und deren Aufbau keine Rückschlüsse auf Personendaten erlaubt.
+die richtige und vollständige sowie sichere und einheitliche Führung der
+Personendaten nach Massgabe ihres Inhalts und Verwendungszwecks,
+d
+die Harmonisierung der Personendaten.
+2
+Es dient damit als Grundlage für die elektronische Verwaltungsführung im
+Rahmen der gesetzlichen Aufgabenerfüllung der Behörden des Kantons.
+Art. 2
+Geltungsbereich
+1
+Dieses Gesetz gilt für die Behörden nach Artikel 2 Absatz 6 des Datenschutzgesetzes vom 19. Februar 1986 (KDSG)3).
 1)
 
 SR 431.02
 SR 831.10
-* Änderungstabellen am Schluss des Erlasses
-07-50
-2)
-
-152.05
-
-2
-
-2 Aufgaben der Gemeinden
-Art. 2
-Elektronische Registerführung
-1
-Die Gemeinden führen das Einwohnerregister (inkl. Fremdenkontrolle), das
-Stimmregister sowie das Register für die Einkommens- und Vermögenssteuer
-elektronisch.
-2
-
-Sie führen das Register für die Einkommens- und Vermögenssteuer mit Software, die vom Kanton angeboten wird. Der Kanton kann zusätzlich entsprechende Hardware anbieten.
-3
-
-Der Regierungsrat kann durch Verordnung vorsehen, dass den Gemeinden
-für die elektronische Führung des Einwohnerregisters (inkl. Fremdenkontrolle)
-und des Stimmregisters Hardware oder Software zur Verfügung gestellt wird
-und die Gemeinden bei der Registerführung technisch oder durch einen einmaligen Umstellungsbeitrag unterstützt werden.
-Art. 3
-Datenlieferung
-1
-Die Gemeinden übermitteln die Daten des Einwohnerregisters (inkl. Fremdenkontrolle) auf die GERES-Plattform und aktualisieren sie.
-2
-
-Der Regierungsrat kann die Gemeinden durch Verordnung verpflichten, auch
-die Daten des Stimmregisters oder Teile davon auf die GERES-Plattform zu
-übermitteln und sie auf dem neusten Stand zu halten.
-3
-
-Er legt unter Berücksichtigung des entstehenden Nutzens die Abgeltung der
-Gemeinden für die Ein- und Nachführung der Gebäude- und Wohnungsidentifikatoren gemäss Artikel 6 Buchstabe c und d RHG durch Verordnung fest.
-4
-
-Er kann durch Verordnung vorsehen, dass den Gemeinden elektronische
-Übermittlungssysteme gegen Entgelt zur Verfügung gestellt werden.
-
-3 Aufgaben des Kantons
-Art. 4
-GERES-Plattform
-1
-Die zuständige Stelle der Finanzdirektion betreibt die GERES-Plattform, auf
-der die nach Artikel 3 gelieferten Daten, einschliesslich der besonders schützenswerten Daten, gespeichert werden.
-2
-
-a
-
-Die GERES-Plattform dient
-der zuständigen Stelle der Finanzdirektion zum Abgleich der Daten mit
-der ZPV nach Artikel 5,
-
-3
-
-152.05
-
-b
-
-der zuständigen Stelle der Finanzdirektion im Abrufverfahren zur Überprüfung der Berechtigung des Abzugs nach Artikel 40 Absatz 2 des Steuergesetzes vom 21. Mai 2000 (StG)1),
-c
-kantonalen Behörden als Grundlage für die Feststellung von Änderungen
-in der Einwohnerkontrolle (inkl. Fremdenkontrolle) in Abruf- oder Meldeverfahren, die vom Regierungsrat durch Verordnung bezeichnet werden,
-d
-bei einem Wegzug einer Person aus einer Gemeinde dazu, der betreffenden Gemeinde Meldung über den bevorstehenden Zuzug zu erstatten,
-e
-den Gemeinden als Grundlage für Datenlieferungen, soweit sie hierzu ermächtigt oder verpflichtet sind,
-f
-statistischen Zwecken, namentlich für die Durchführung der eidgenössischen Volkszählung.
-3
-Den Gemeinden verbleibt die Herrschaft über ihre auf der GERES-Plattform
-aufbewahrten Daten.
-4
-
-Die Verantwortung für den Datenschutz im Sinne von Artikel 8 Absatz 2 des
-Datenschutzgesetzes vom 19. Februar 1986 (KDSG) 2) trägt die zuständige
-Stelle der Finanzdirektion.
-Art. 5
-Zentrale Personenverwaltung (ZPV)
-1
-Die zuständige Stelle der Finanzdirektion betreibt die Zentrale Personenverwaltung (ZPV), auf der Daten der natürlichen und juristischen Personen und ihrer Vertretungen bearbeitet werden, die
-a
-b
-
-auf der GERES-Plattform erfasst worden sind,
-infolge eines Verwaltungsverfahrens oder einer Kundenbeziehung mit
-kantonalen Behörden erfasst worden sind, sofern die besondere Gesetzgebung keine Ausnahme vorsieht,
-c
-infolge einer Steuerbeziehung zum Kanton Bern erfasst worden sind,
-d
-infolge eines Grundbucheintrags im Kanton Bern erfasst worden sind.
-2
-Der ZPV-Eintrag einer natürlichen Person enthält insbesondere folgende Daten, soweit sie vorliegen:
-a
-b
-c
-d
-e
-f
-1)
-2)
-
-Name, Vorname und Adresse,
-Kontaktangaben wie Telefonnummern und E-Mail-Adressen,
-Kontoangaben für den Zahlungsverkehr,
-Geburtsdatum,
-ZPV-Nummer,
-Versichertennummer nach AHVG,
-BSG 661.11
+3)
 BSG 152.04
+* Änderungstabellen am Schluss des Erlasses
+21-005
+2)
 
 152.05
 
-4
+2
+
+Art. 3
+Gegenstand
+1
+Dieses Gesetz regelt
+a
+b
+
+die Bearbeitung der Daten von natürlichen oder juristischen Personen in
+zentralen Personendatensammlungen,
+die Umsetzung des RHG.
+
+Art. 4
+Begriffe
+1
+In diesem Gesetz bedeuten
+a
+b
+
+c
+d
+
+e
+f
 
 g
 h
-
-Zivilstand,
-Zugehörigkeit zu einer Landeskirche oder einer öffentlich-rechtlich anerkannten Religionsgemeinschaft,
 i
-Sperrvermerke nach Artikel 13 KDSG,
-k
-einen Personenidentifikator des Ehegatten oder der eingetragenen Partnerin beziehungsweise des eingetragenen Partners,
-l * von Personen, die unter einer Beistandschaft stehen, einen Personenidentifikator der dafür zuständigen Person,
-m Korrespondenzsprache.
+
+Personendatensammlung: Eine Datensammlung nach Artikel 2 Absatz 2
+des KDSG;
+Zentrale Personendatensammlung: Eine elektronische Personendatensammlung, die das Bearbeiten der Personendaten durch mehrere Behörden ermöglicht und als zentrale Personendatensammlung bezeichnet
+wird;
+Merkmal: Eigenschaft einer Person, die objektiv erfasst und beschrieben
+werden kann (Art. 3 Bst. f RHG);
+Basisprofil: Eine bezeichnete Gruppe von Merkmalen, die keine besonders schützenswerten Personendaten enthalten, kein Profiling nach der
+einschlägigen Gesetzgebung ermöglichen und deren Bekanntgabe nicht
+nach Artikel 14 KDSG eingeschränkt ist, z. B. Name, Vornamen und Korrespondenzsprache;
+Standardprofil: Eine bezeichnete Gruppe von Merkmalen, die auch besonders schützenswerte Personendaten enthalten können;
+Funktionalität: Eine besondere Art der Datenbearbeitung, die mit der Software der Datensammlung möglich ist, z. B. die Kombination von verschiedenen Personendaten, die Festlegung des örtlichen, zeitlichen oder sachlichen Umfangs der Datensammlung oder die Erteilung von Bearbeitungsrechten;
+Benutzerkonto: Eine auf eine natürliche Person oder auf ein System lautende Berechtigung für den Zugriff auf eine Personendatensammlung;
+Abrufverfahren: Datenbezug aus zentralen Personendatensammlungen
+mittels Internet-Zugriff;
+Meldeverfahren: Datenbekanntgabe mittels Meldung über die zentrale Informatik- und Kommunikationsplattform des Bundes (Sedex).
+
+Art. 5
+Grundsätze
+1
+Der Kanton führt zentrale Personendatensammlungen, die den Behörden zur
+Erfüllung ihrer gesetzlichen Aufgaben zur Verfügung stehen.
+
 3
-Der ZPV-Eintrag einer juristischen Person enthält insbesondere folgende Daten, soweit sie vorliegen:
+
+152.05
+
+2
+
+Eine zentrale Personendatensammlung enthält diejenigen Merkmale, die von
+mehreren Behörden zur Erfüllung ihrer gesetzlichen Aufgaben nach der besonderen Gesetzgebung des Bundes und des Kantons benötigt werden und bearbeitet werden dürfen.
+3
+
+Die mit dem Vollzug der besonderen Gesetzgebung betrauten Behörden können in zentralen Personendatensammlungen im Abruf- oder Meldeverfahren
+diejenigen Personendaten bearbeiten, die sie zur Erfüllung ihrer gesetzlichen
+Aufgaben benötigen.
+4
+
+Soweit für die Erfüllung ihrer gesetzlichen Aufgaben zwingend erforderlich,
+können die Behörden in zentralen Personendatensammlungen auch besonders
+schützenswerte Personendaten bearbeiten. Der Anhang 1 legt die einzelnen
+Daten, Datenkategorien und Funktionalitäten fest und ordnet diese den betreffenden Gesetzen zu.
+
+2 Inhalt, Organisation und Zugriff
+Art. 6
+Inhalt
+1
+Eine zentrale Personendatensammlung verfügt über ein Basisprofil und über
+so viele Standardprofile und Funktionalitäten wie nötig.
+Art. 7
+Organisation
+1
+Der Regierungsrat bezeichnet die zentralen Personendatensammlungen
+durch Verordnung und regelt dabei
 a
 b
 c
 d
+e
+f
+g
+h
+i
 
-Firma und Adresse,
-Kontaktangaben wie Telefonnummern und E-Mail-Adressen,
-Kontoangaben für den Zahlungsverkehr,
-bundesrechtlich vorgesehene Personenidentifikatoren oder Unternehmensnummern.
+1)
+
+den Zweck der Personendatensammlung;
+die innerhalb einer Direktion, der Staatskanzlei oder der Justiz für die Personendatensammlung verantwortliche Behörde;
+die in der Datensammlung enthaltenen Personendaten;
+den örtlichen und zeitlichen Datenumfang;
+die besonders schützenswerten Personendaten;
+das Basisprofil;
+die Standardprofile;
+die Funktionalitäten, die ein Profiling ermöglichen oder die in anderer
+Form besonders schützenswerte Personendaten erzeugen;
+die Behörden, die trotz Sperre der Datenbekanntgabe nach Artikel
+14 KDSG nach der besonderen Gesetzgebung zugriffsberechtig sind; 1)
+
+Durch die Redaktionskommission am 23. Oktober 2020 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
+
+152.05
+k
+l
+m
+n
+
 4
-Die ZPV dient der zuständigen Stelle der Finanzdirektion für die Erfüllung ihrer Aufgaben sowie weiteren kantonalen und kommunalen Behörden als
-zentrale Adress- und Kontaktdatei im Abruf- oder Meldeverfahren sowie statistischen Zwecken.
-Art. 6
-ZPV-Nummer
+
+den Zeitpunkt und die weiteren Modalitäten der Vernichtung der Personendaten;
+die besonderen Anforderungen an die Informationssicherheit und den Datenschutz;
+die weiteren technischen, organisatorischen und finanziellen Einzelheiten;
+allfällige Einschränkungen für die Bearbeitung von Personendatensammlungen.
+
+Art. 8
+Berechtigungen für den Zugriff
 1
-Die ZPV-Nummer ist ein Personenidentifikator gemäss Artikel 1 Absatz 4.
+Der Regierungsrat regelt durch Verordnung die Berechtigung für den Zugriff
+auf zentrale Personendatensammlungen.
 2
 
-Sie wird den in der ZPV erfassten Personen zugeordnet und in den vom Regierungsrat durch Verordnung bezeichneten amtlichen Registern geführt.
-3
+a
 
-Hat sich die betroffene Person im Kanton Bern zur Niederlassung oder zum
-Aufenthalt angemeldet, so wird die ZPV-Nummer von der Gemeinde in das
-Einwohnerregister (inkl. Fremdenkontrolle) übernommen.
-4
+b
 
-Besonders schützenswerte Daten (Art. 3 KDSG) oder Angaben über Massnahmen des Kindes- und Erwachsenenschutzes dürfen in Verbindung mit der
-ZPV-Nummer weder öffentlich zugänglich gemacht noch in Unterlagen oder
-Dateien verwendet werden, die zur Legitimation gegenüber Privaten Verwendung finden. *
-5
+Er kann vorsehen, dass
+die Direktionen, die Staatskanzlei und die Justiz die Zugriffsrechte ihrer
+unterstellten Organisationseinheiten sowie der anderen Trägerinnen und
+Träger öffentlicher Aufgaben in ihrem Aufgabenbereich durch Direktionsverordnungen oder Reglemente regeln,
+die Behörden nach dem Gemeindegesetz vom 16. März 1998 (GG) 2) und
+dem Gesetz vom 21. März 2018 über die bernischen Landeskirchen
+(Landeskirchengesetz, LKG)3) die Zugriffsrechte ihrer unterstellten Organisationseinheiten sowie beaufsichtigten anderen Trägerinnen und Trägern
+öffentlicher Aufgaben durch Verordnung regeln.
 
-Eine frei gewordene ZPV-Nummer darf nicht einer anderen Person zugeordnet werden.
+Art. 9
+Voraussetzungen für den Zugriff
+1
+Wer Berechtigungsregeln nach Artikel 8 erlässt,
+a
+b
+
+sieht den Zugriff auf zentrale Personendatensammlungen nur vor, wenn
+für die Datenbearbeitung eine ausreichende gesetzliche Grundlage nach
+Massgabe der Datenschutzgesetzgebung besteht;
+stellt sicher, dass die berechtigten Behörden nur über diejenigen Personendaten, Funktionalitäten und Zugriffsrechte verfügen, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen, und Gewähr für die Einhaltung der Informationssicherheits- und Datenschutzvorschriften bieten.
+
+Art. 10
+Zugriff auf Basisprofile
+1
+Der Regierungsrat kann vorsehen, dass Basisprofile allen Behörden zur Verfügung stehen, die diese Personendaten zur Erfüllung der gesetzlichen Aufgaben benötigen.
+2)
+3)
+
+BSG 170.11
+BSG 410.11
 
 5
 
 152.05
 
-Art. 7
-Datenabgleich
-1
-Die zuständige Stelle der Finanzdirektion gleicht die Daten der ZPV regelmässig anhand der ZPV-Nummer mit den auf der GERES-Plattform gespeicherten Daten ab.
-2
-
-Sie erstattet den Gemeinden Meldung, falls die Daten der ZPV aktueller sind
-als die auf der GERES-Plattform gespeicherten Daten.
-Art. 8
-Abrufverfahren
-1
-Die Gemeinden und die kantonalen Behörden haben im Abrufverfahren elektronischen Zugriff auf diejenigen Daten der ZPV, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
-2
-
-Im Rahmen des Abrufverfahrens nach Absatz 1 haben die Gemeinden auch
-Zugriff auf die besonders schützenswerten Daten der ZPV.
-
-4 Weitere Bestimmungen
-Art. 9
-Systematische Verwendung der Versichertennummer nach AHVG
-1
-Stellen und Institutionen, die mit dem Vollzug von kantonalem Recht betraut
-sind, dürfen zu diesem Zweck die Versichertennummer nach AHVG systematisch verwenden, wenn die Bedingungen des Bundesrechts erfüllt sind.
-2
-
-Die besondere Gesetzgebung kann Einschränkungen oder Auflagen vorsehen.
-Art. 10
-Datensperre
-1
-Sperrvermerke im Einwohnerregister nach Artikel 13 Absatz 1 oder 3 KDSG
-werden auch in die GERES-Plattform und die ZPV übernommen. Die betroffene Person kann bei der zuständigen Stelle der Finanzdirektion den Sperrvermerk aus der ZPV entfernen lassen oder ihn nur für die ZPV verlangen.
-2
-
-Datenbekanntgaben aus der GERES-Plattform und der ZPV an Private sind
-unzulässig. Für die Auskunftserteilung durch die Einwohnerkontrolle gelten die
-Bestimmungen des KDSG.
 Art. 11
-Meldepflichten
+Prüfung, Anwendung und Publikation der Berechtigungsregeln
 1
-Wenn jemand bei der Einwohnerkontrolle (inkl. Fremdenkontrolle) ihn betreffende Daten ändern lässt, erfüllt er damit auch allfällige weitere Pflichten, diese
-Änderung bei kantonalen Behörden zu melden, die auf die ZPV zurückgreifen.
-Entgegenstehende bundesrechtliche Meldepflichten bleiben vorbehalten.
+Wer Berechtigungsregeln nach Artikel 8 erlässt, legt sie vorgängig der zuständigen Datenschutzaufsichtsstelle zur Stellungnahme vor (Art. 34 Abs. 1 Bst. k
+KDSG). Die Stellungnahme kann in der Form eines begründeten Antrags erfolgen (Art. 35 Abs. 3 KDSG).
+2
+
+Die für eine zentrale Personendatensammlung verantwortliche Organisationseinheit stellt sicher, dass die Benutzerkonti gemäss den Berechtigungsregeln
+verwaltet werden.
+3
+
+Sie veröffentlicht die Verordnungen der Behörden nach GG und LKG im Internet, nachdem die Publikation nach den Vorschriften der Gemeindegesetzgebung stattgefunden hat.
+
+3 Identifikationsnummern
+Art. 12
+1
+Die Behörden des Kantons nutzen als Personen-Identifikationsnummer die
+Versichertennummer gemäss AHVG, die Unternehmens- oder eine andere Identifikationsnummer des Bundes, wenn die Bedingungen der Bundesgesetzgebung erfüllt sind.
+2
+
+Der Regierungsrat kann für den Kanton eine eigene Identifikationsnummer für
+natürliche und juristische Personen durch Verordnung vorsehen.
+
+4 Datenverantwortung, Informationssicherheit und Datenschutz
+Art. 13
+Datenverantwortung
+1
+Die Behörde, die nach der besonderen Gesetzgebung für die Erfassung und
+Aktualisierung von Personendaten zuständig ist, verantwortet die Richtigkeit
+und die Vollständigkeit der entsprechenden Merkmale in den zentralen Personendatensammlungen.
+2
+
+Der Regierungsrat kann vorsehen, dass das Einsichtsrecht nach Artikel 21
+Absatz 4 KDSG in zentrale Personendatensammlungen durch die betroffene
+Person direkt und auf elektronischem Weg ausgeübt werden kann.
 
 152.05
 
 6
 
-2
-
-Die Einwohnerkontrolle teilt der betroffenen Person mit, welche Meldepflichten mit der Änderungsmeldung erfüllt sind.
-3
-
-Erhalten kommunale oder kantonale Behörden über die GERES-Plattform
-oder die ZPV Kenntnis von einem meldepflichtigen Sachverhalt, fordern sie die
-betroffene Person mit angemessener Nachfrist zur Meldung auf.
-Art. 12
-Datenführung und -vernichtung auf der GERES-Plattform
-1
-Die Mutation von Daten auf der GERES-Plattform erfolgt ausschliesslich auf
-dem Wege der Datenlieferung nach Artikel 3.
-2
-
-Daten, die gemäss Meldung der zuständigen Gemeinde nicht mehr in den
-von der Meldepflicht betroffenen Registern geführt werden, werden von der zuständigen Stelle der Finanzdirektion auf der GERES-Plattform als passiv gekennzeichnet und spätestens fünf Jahre nach der Meldung der Gemeinde ver nichtet.
-3
-
-Die Vernichtung von Daten auf der GERES-Plattform hat keinen Einfluss auf
-allfällige Verpflichtungen zur Führung oder Aufbewahrung von Daten in anderen Datensammlungen.
-Art. 13
-Datenführung und -vernichtung in der ZPV
-1
-Die zuständige Stelle der Finanzdirektion prüft mindestens alle fünf Jahre, ob
-für eine Person, deren Daten in der ZPV, nicht aber aktiv auf der GERES-Plattform geführt werden, weiterhin Gründe für eine Datenführung nach Artikel 5 Absatz 1 Buchstabe b, c oder d bestehen. Bestehen die Gründe nicht mehr, sind
-die Daten zehn Jahre nach der Prüfung von Amtes wegen in der ZPV zu vernichten.
-2
-
-Seit zehn Jahren nicht mehr benötigte Daten nach Absatz 1 werden auf Gesuch hin in der ZPV vernichtet.
-3
-
-Die Vernichtung von Daten in der ZPV hat keinen Einfluss auf allfällige Verpflichtungen zur Führung oder Aufbewahrung von Daten in anderen Datensammlungen.
-
-5 Ausführungsbestimmungen des Regierungsrates
 Art. 14
+Informationssicherheit und Datenschutz
 1
-Der Regierungsrat erlässt die nötigen Ausführungsbestimmungen, namentlich
-über
-a
+Jede Behörde, die eine zentrale Personendatensammlung betreibt, auf eine
+solche zugreift oder deren Personendaten in anderer Weise bearbeitet, ist in
+ihrem Herrschaftsbereich für die Informationssicherheit und den Datenschutz
+nach Massgabe der Datenschutz- und besonderen Gesetzgebung verantwortlich.
+Art. 15
+Sperren und Einschränkungen der Datenbekanntgabe
+1
+Auskunfts- und Adresssperren nach Artikel 13 KDSG sowie Einschränkungen
+der Datenbekanntgabe nach Artikel 14 KDSG sind in den zentralen Personendatensammlungen umzusetzen.
+2
 
-die elektronische Registerführung,
+Die betroffene Person kann Sperren oder Einschränkungen der Datenbekanntgabe bei der zuständigen Behörde vornehmen oder löschen lassen.
+Art. 16
+Datenvernichtung
+1
+Personendaten, die gemäss Feststellung der verantwortlichen Behörde nach Artikel 13 nicht mehr in den zentralen Personendatensammlungen geführt werden dürfen, sind nach den Fristen der besonderen Gesetzgebung und
+den Verordnungen des Regierungsrates zur entsprechenden zentralen Personendatensammlung zu vernichten.
+
+5 Kosten für Fehlerbehebung und Datenlieferung
+Art. 17
+1
+Der Regierungsrat regelt, ob und nach welchen Kriterien der Aufwand, der
+durch die vorschriftswidrige Erfassung oder Veränderung von Personendaten verursacht worden ist, von der für den Betrieb verantwortlichen Organisationseinheit den Verursacherinnen und Verursachern in Rechnung gestellt wird.
+2
+
+Er regelt die Verrechnung der Kosten für die Nutzung der Informatik- und Telekommunikationsmittel der Kantonsverwaltung.
+3
+
+Er kann vorsehen, dass für die Lieferung von Personendaten an Behörden
+ausserhalb der zentralen Kantonsverwaltung Gebühren erhoben werden, wenn
+die Personendaten auch kommerziell genutzt werden.
 
 7
 
 152.05
 
+6 Registerwesen
+Art. 18
+Elektronische Registerführung
+1
+Der Kanton betreibt eine zentrale Personendatensammlung zur Erfüllung der
+Aufgaben gemäss dem RHG sowie dem Gesetz vom 12. September 1985 über
+Niederlassung und Aufenthalt der Schweizer (GNA) 1).
+2
+
+Die zentrale Personendatensammlung enthält insbesondere auch diese besonders schützenswerten Personendaten:
+a
 b
 
-die technischen Anforderungen an die Datenlieferung und die Schnittstellen,
+Konfession,
+Angaben über den persönlichen Geheimbereich, insbesondere den seelischen, geistigen und körperlichen Zustand,
 c
-die Abruf- und Meldeverfahren,
+Ausweis- und Schriftensperre nach Artikel 237 Absatz 2 Buchstabe b der
+Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)2),
 d
-die Berechtigungen der einzelnen Stellen,
+Angaben zum Kindes- und Erwachsenenschutz,
 e
-die Informationssicherheit,
+Angaben zum Haushalt,
 f
-die Abgeltung der Gemeinden,
-g
-weitere Verfahren zum Abgleich der GERES-Plattform und der ZPV mit
-anderen elektronischen amtlichen Registern, um die Datenaktualität und
--qualität zu gewährleisten,
-h
-die Zertifizierung elektronischer Schnittstellen zu den harmonisierten Registern,
-i
-die Zuständigkeiten für die Durchführung und Koordination der Registerharmonisierung durch den Kanton,
-k
-die Durchführung der eidgenössischen Volkszählungen und anderer statistischer Erhebungen des Bundes im Kanton einschliesslich der Kostenregelung,
-l
-die Erfassung und Nachführung der Daten gemäss Artikel 5 der eidgenössischen Verordnung vom 31. Mai 2000 über das eidgenössische Gebäude- und Wohnungsregister (GWR-VO)1)
-m die physische Wohnungsnummerierung; er kann diese Befugnis ganz
-oder teilweise den Gemeinden übertragen.
-2
-Die Bestimmungen über die Informationssicherheit und den Datenschutz werden durch geeignete technische und organisatorische Massnahmen umgesetzt.
-
-6 Übergangs- und Schlussbestimmungen
-Art. 15
-Übergangsfrist
+Funktionalitäten nach Artikel 7 Absatz 1 Buchstabe h.
+3
+Sie dient den Behörden auch für ihre weitere Erfüllung gesetzlicher Aufgaben.
+Art. 19
+Einwohnerregister
 1
-Die Gemeinden richten die elektronische Registerführung nach Artikel 2 und
-die Datenlieferung nach Artikel 3 bis spätestens am 31. Dezember 2008 ein.
+Die Gemeinden führen das Einwohnerregister einschliesslich der Fremdenkontrolle sowie das Stimmregister elektronisch.
 2
 
-Der Regierungsrat kann die Übergangsfrist erstrecken.
-
-Art. 16
-Änderung von Erlassen
+Der Regierungsrat kann hierfür durch Verordnung den Gemeinden Hard- und
+Software zur Verfügung stellen lassen oder vorsehen, dass sie bei der Registerführung technisch oder finanziell unterstützt werden.
+Art. 20
+Datenlieferung durch die Gemeinden
 1
-Folgende Erlasse werden geändert:
-1.
+Die Gemeinden übermitteln die Personendaten ihrer Einwohnerregister laufend an die zentrale Personendatensammlung nach Artikel 18 Absatz 1.
+2
+
+Der Regierungsrat bezeichnet eine sichere Übermittlungsplattform, worüber
+die Datenlieferung zu erfolgen hat.
+3
+
+Er regelt die weiteren technischen, organisatorischen und finanziellen Einzelheiten durch Verordnung.
 
 1)
 2)
 
-Gesetz vom 12. September 1985 über Niederlassung und Aufenthalt der
-Schweizer (GNA)2):
-SR 431.841
-BSB 122.11
+BSG 122.11
+SR 312.0
 
 152.05
-2.
-3.
-4.
 
 8
 
-Datenschutzgesetz vom 19. Februar 19863):
-Gesetz vom 28. Mai 1911 betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches (EG ZGB)3):
-Steuergesetz vom 21. Mai 2000 (StG)4):
-
-Art. 17
-Inkrafttreten
+Art. 21
+Datenlieferung durch den Kanton
 1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+Die vom Regierungsrat bezeichnete Behörde stellt sicher, dass die von der
+Bundesgesetzgebung bestimmten Personendaten an die zuständige Bundesbehörde übermittelt werden.
+2
 
-Bern, 28. November 2006
+Der Regierungsrat regelt die technischen, organisatorischen und finanziellen
+Einzelheiten durch Verordnung.
+Art. 22
+Meldung einer Person
+1
+Wenn eine Person bei der Einwohnerkontrolle sie betreffende Daten ändern
+lässt, muss sie diese Änderung den kantonalen Behörden, die auf die entsprechenden Personendatensammlungen zugreifen können, nicht mehr melden.
+Bundesrechtliche Meldepflichten bleiben vorbehalten.
+2
 
-Im Namen des Grossen Rates
-Der Präsident: Lüthi
-Der Vizestaatsschreiber: Krähenbühl
+Die Einwohnerkontrolle teilt der betroffenen Person mit, welche Meldepflichten mit der Änderungsmeldung erfüllt sind.
+3
 
-RRB Nr. 817 vom 9. Mai 2007:
-Inkraftsetzung auf den 1. Juli 2007
-Vom Eidgenössischen Departement des Innern zur Kenntnis genommen am 5.
-Dezember 2007.
+Erhalten zuständige Behörden Kenntnis von einem meldepflichtigen Sachverhalt, fordern sie die betroffene Person mit angemessener Nachfrist zur Meldung auf.
+Art. 23
+Datenvernichtung
+1
+Personendaten, die gemäss Meldung der Gemeinde nicht mehr in den von
+der Meldepflicht betroffenen Registern geführt werden müssen, werden von der
+verantwortlichen Organisationseinheit spätestens fünf Jahre nach der Meldung
+der Gemeinde vernichtet.
 
-3)
-3)
-4)
+7 Übergangs- und Schlussbestimmungen
+Art. 24
+Konkurrenz- und Übergangsbestimmung
+1
+Artikel 5 Absatz 4 inklusive Anhang 1 geht abweichenden Bestimmungen
+anderer Gesetze über die Bearbeitung besonders schützenswerter Personendaten in zentralen Personendatensammlungen vor.
+2
 
-BSG 152.04
-BSG 211.1
+Absatz 1 gilt, bis besondere Gesetze die Bearbeitung besonders schützenswerter Personendaten in ihrem Anwendungsbereich abschliessend regeln.
+Art. 25
+Änderung eines Erlasses
+1
+Das Steuergesetz vom 21. Mai 2000 (StG)1) wird geändert.
+
+1)
+
 BSG 661.11
 
 9
 
 152.05
 
-Änderungstabelle - nach Beschluss
-Beschluss
-28.11.2006
-01.02.2012
-01.02.2012
-
+Art. 26
+Aufhebung eines Erlasses
+1
+Das Gesetz vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG)2) wird aufgehoben.
+Art. 27
 Inkrafttreten
-01.07.2007
-01.01.2013
-01.01.2013
+1
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-Element
-Erlass
-Art. 5 Abs. 2, l
-Art. 6 Abs. 4
+8 Anhang 1 zu Artikel 5 Absatz 4
+Art. A1-1
+1
+Die Daten, Datenkategorien und Funktionalitäten nach Artikel 5 Absatz 4 sind
+a
+b
 
-Änderung
-Erstfassung
-geändert
-geändert
+Konfession,
+Angaben über den persönlichen Geheimbereich, insbesondere den seelischen, geistigen und körperlichen Zustand,
+c
+Ausweis- und Schriftensperre nach Artikel 237 Absatz 2 Buchstabe b
+StPO,
+d
+Angaben zum Kindes- und Erwachsenenschutz,
+e
+Angaben zum Haushalt,
+f
+Funktionalitäten nach Artikel 7 Absatz 1 Buchstabe h.
+2
+Bei der Erfüllung der Aufgaben gemäss den nachfolgenden Gesetzen ist die
+Bearbeitung der aufgelisteten Daten, Datenkategorien und Funktionalitäten zulässig, sofern die Verhältnismässigkeit gewahrt bleibt (Art. 5 Abs. 3 KDSG):
+Nr.
 
-BAG-Fundstelle
-07-50
-12-47
-12-47
+Gesetz
+
+I.
+
+Bundesgesetze
+
+1.
+
+Schweizerische Zivilprozessordnung (Zivilprozessordnung,
+ZPO; SR 272)
+
+2.
+
+Schweizerische Strafprozess- a, c, d, e, f
+ordnung (Strafprozessordnung,
+StPO; SR 312.0)
+
+3.
+
+Schweizerische Jugendstrafprozessordnung (Jugendstrafprozessordnung, JStPO;
+SR 312.1)
+
+2)
+
+BSG 152.05
+
+Daten, Datenkategorien und
+Funktionalitäten (Abs. 1)
+
+a, d, e, f
+
+a, c, d, e, f
 
 152.05
 
 10
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 5 Abs. 2, l
-Art. 6 Abs. 4
+Nr.
 
+Gesetz
+
+Daten, Datenkategorien und
+Funktionalitäten (Abs. 1)
+
+4.
+
+Bundesgesetz über die Armee
+und die Militärverwaltung (Militärgesetz, MG; SR 510.10)
+
+c, d, e, f
+
+5.
+
+Bundesgesetz über den Bevöl- d, e, f
+kerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG;
+SR 520.1)
+
+6.
+
+Bundesgesetz über die Wehrpflichtersatzabgabe (WPEG;
+SR 661)
+
+c, d
+
+7.
+
+Bundesgesetz über die Registrierung von Krebserkrankungen (Krebsregistrierungsgesetz, KRG; SR 818.33)
+
+d, f
+
+8.
+
+Bundesgesetz über die Invalidenversicherung (IVG;
+SR 831.20)
+
+d, f
+
+9.
+
+Bundesgesetz über die Krankenversicherung (KVG;
+SR 832.10)
+
+d, f
+
+10.
+
+Bundesgesetz über die Unfallversicherung (UVG;
+SR 832.20)
+
+d, f
+
+II.
+
+Gesetze Kanton Bern
+
+1.
+
+Gesetz über das Kantons- und
+Gemeindebürgerrecht (Kantonales Bürgerrechtsgesetz,
+KBüG; BSG 121.1)
+
+c, d, e, f
+
+2.
+
+Gesetz über Niederlassung
+und Aufenthalt der Schweizer
+(GNA; BSG122.11)
+
+a, c, d, e, f
+
+3.
+
+Gesetz über die politischen
+Rechte (PRG; BSG 141.1)
+
+f
+
+11
+
+152.05
+
+Nr.
+
+Gesetz
+
+Daten, Datenkategorien und
+Funktionalitäten (Abs. 1)
+
+4.
+
+Gesetz über die Regierungsstatthalterinnen und Regierungsstatthalter (RStG;
+BSG 152.321)
+
+d, e, f
+
+5.
+
+Personalgesetz (PG;
+BSG 153.01)
+
+a, b, d, f
+
+6.
+
+Gesetz über die Organisation
+der Gerichtsbehörden und der
+Staatsanwaltschaft (GSOG;
+BSG 161.1)
+
+a, c, d, e, f
+
+7.
+
+Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB;
+BSG 211.1)
+
+d, e, f
+
+8.
+
+Gesetz über den Kindes- und
+Erwachsenenschutz (KESG;
+BSG 213.316)
+
+b, d, e, f
+
+9.
+
+Einführungsgesetz zum Bundesgesetz vom 16. Dezember
+1983 über den Erwerb von
+Grundstücken durch Personen
+im Ausland (EG BewG;
+BSG 215.126.1)
+
+d, e, f
+
+10.
+
+Gesetz betreffend die Handän- f
+derungssteuer (HG;
+BSG 215.326.2)
+
+11.
+
+Kantonales Geoinformationsgesetz (KGeolG;
+BSG 215.341)
+
+12.
+
+Einführungsgesetz zur Zivilpro- a, c, d, e, f
+zessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ;
+BSG 271.1)
+
+f
+
+152.05
+
+12
+
+Nr.
+
+Gesetz
+
+Daten, Datenkategorien und
+Funktionalitäten (Abs. 1)
+
+13.
+
+Gesetz über den Justizvollzug
+(Justizvollzugsgesetz, JVG;
+BSG 341.1)
+
+c, d, e, f
+
+14.
+
+Gesetz über die bernischen
+a, d, f
+Landeskirchen (Landeskirchengesetz, LKG; BSG 410.11)
+
+15.
+
+Volksschulgesetz (VSG;
+BSG 432.210)
+
+d, e, f
+
+16.
+
+Mittelschulgesetz (MiSG;
+BSG 433.12)
+
+d, e
+
+17.
+
+Gesetz über die Berufsbildung, d, e
+die Weiterbildung und die
+Berufsberatung (BerG;
+BSG 435.11)
+
+18.
+
+Gesetz über die Ausbildungsbeiträge (ABG; BSG 438.31)
+
+d
+
+19.
+
+Kantonales Bevölkerungsschutz- und Zivilschutzgesetz
+(KBZG; BSG 521.1)
+
+d, f
+
+20.
+
+Polizeigesetz (PolG;
+BSG 551.1)
+
+c, d, e, f
+
+21.
+
+Gesetz über die Steuerung von f
+Finanzen und Leistungen
+(FLG; BSG 620.0)
+
+22.
+
+Gesetz über die Finanzkontrol- a, b, d, e, f
+le (Kantonales Finanzkontrollgesetz, KFKG; BSG 622.1)
+
+23.
+
+Steuergesetz (StG; BSG
+661.11)
+
+a, c, d, e, f
+
+24.
+
+Gesetz über See- und Flussufer (See- und Flussufergesetz, SFG; BSG 704.1)
+
+f
+
+25.
+
+Baugesetz (BauG; BSG 721.0) f
+
+13
+
+152.05
+
+Nr.
+
+Gesetz
+
+Daten, Datenkategorien und
+Funktionalitäten (Abs. 1)
+
+26.
+
+Strassengesetz (SG;
+BSG 732.11)
+
+f
+
+27.
+
+Gesetz über Gewässerunterf
+halt und Wasserbau (Wasserbaugesetz, WBG; BSG 751.11)
+
+28.
+
+Spitalversorgungsgesetz
+(SpVG; BSG 812.11)
+
+d, f
+
+29.
+
+Kantonales Gewässerschutzgesetz (KGSchG; BSG 821.0)
+
+f
+
+30.
+
+Gesetz über die Abfälle (Abfall- f
+gesetz, AbfG; BSG 822.1)
+
+31.
+
+Gesetz über die Familienzulagen (KFamZG; BSG 832.71)
+
+d, f
+
+32.
+
+Einführungsgesetz zum Bundesgesetz über die Alters- und
+Hinterlassenenversicherung
+(EG AHVG; BSG 841.11)
+
+d, f
+
+33.
+
+Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (EG ELG;
+BSG 841.31)
+
+d, f
+
+34.
+
+Gesetz betreffend die Einführung der Bundesgesetze über
+die Kranken-, die Unfall- und
+die Militärversicherung (EG
+KUMV; BSG 842.11)
+
+d, e, f
+
+35.
+
+Gesetz über die öffentliche
+Sozialhilfe (Sozialhilfegesetz,
+SHG; BSG 860.1)
+
+d, e, f
+
+36.
+
+Feuerschutz- und Feuerwehrgesetz (FFG; BSG 871.11)
+
+d, e, f
+
+152.05
+
+14
+
+Nr.
+
+Gesetz
+
+37.
+
+Kantonales Landwirtschaftsge- d, e, f
+setz (KLwG; BSG 910.1)
+
+38.
+
+Hundegesetz (BSG 916.31)
+
+39.
+
+Gesetz über Jagd und Wildtier- f
+schutz (JWG; BSG 922.11)
+
+40.
+
+Gastgewerbegesetz (GGG;
+BSG 935.11)
+
+41.
+
+Einführungsgesetz zum Ausc, d, e, f
+länder- und Integrationsgesetz
+sowie zum Asylgesetz (EG AIG
+und AsylG; BSG 122.20)
+
+Bern, 10. März 2020
+
+Daten, Datenkategorien und
+Funktionalitäten (Abs. 1)
+
+d, e
+
+d, e, f
+
+Im Namen des Grossen Rates
+Der Präsident: Zaugg-Graf
+Der Generalsekretär: Trees
+
+Auszug aus dem Protokoll des Regierungsrates vom 12. August 2020
+Der Regierungsrat stellt fest, dass vom Referendumsrecht zum Gesetz über
+die zentralen Personendatensammlungen (Personendatensammlungsgesetz,
+PDSG) innerhalb der festgesetzten Frist kein Gebrauch gemacht worden ist.
+Das Gesetz ist in die Bernische Amtliche Gesetzessammlung aufzunehmen.
+Für getreuen Protokollauszug
+Der Staatsschreiber: Auer
+RRB Nr. 53 vom 20. Januar 2021:
+Inkraftsetzung auf den 1. März 2021
+
+15
+
+152.05
+
+Änderungstabelle - nach Beschluss
 Beschluss
-28.11.2006
-01.02.2012
-01.02.2012
+10.03.2020
 
 Inkrafttreten
-01.07.2007
-01.01.2013
-01.01.2013
+01.03.2021
+
+Element
+Erlass
 
 Änderung
 Erstfassung
-geändert
-geändert
 
 BAG-Fundstelle
-07-50
-12-47
-12-47
+21-005
+
+152.05
+
+16
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+10.03.2020
+
+Inkrafttreten
+01.03.2021
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+21-005
