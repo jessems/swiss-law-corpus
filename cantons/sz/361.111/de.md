@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.111"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2020-09-29"
-source: "https://www.lexfind.ch/tolv/199201/de"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/219128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16544"
 format: "pdf-layout"
 ---
@@ -195,27 +195,21 @@ Als Revisionsstelle im Sinne von Art. 64a Abs. 3 KVG gelten die externen Revisio
 
 Mit dem Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zum Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung vom 11. Dezember 2007[^15] aufgehoben.
 
-###### § 23 Anmeldefrist für das Anspruchsjahr 2020
+###### § 23[^16] Anmeldefristen für die Anspruchsjahre 2022 und 2023
 
-<sup>1</sup> Die Anmeldung für das Anspruchsjahr 2020 ist bis spätestens am 31. Dezember des Anspruchsjahres einzureichen.
+<sup>1</sup> Die Anmeldung für die Anspruchsjahre 2022 bzw. 2023 ist bis spätestens 31. Dezember des jeweiligen Anspruchsjahres einzureichen.
 
-<sup>2</sup> Zur Anmeldung berechtigt sind auch Personen, auf deren Gesuch um Prämienverbilligung für das Anspruchsjahr 2020 wegen Verspätung nicht eingetreten wurde.
+<sup>2</sup> Bei Personen, über deren Gesuch für das Anspruchsjahr 2022 bzw. 2023 bereits rechtskräftig entschieden wurde, werden wesentliche Änderungen der wirtschaftlichen Verhältnisse nach § 14 Abs. 2 berücksichtigt.
 
-<sup>3</sup> Bei Personen, über deren Gesuch für das Anspruchsjahr 2020 bereits rechtskräftig entschieden wurde, werden wesentliche Änderungen der wirtschaftlichen Verhältnisse nach § 14 Abs. 2 berücksichtigt.
-
-###### § 23a Anmeldefrist für das Anspruchsjahr 2021
-
-<sup>1</sup> Die Anmeldung für das Anspruchsjahr 2021 ist bis spätestens 31. Dezember des Anspruchsjahres einzureichen.
-
-<sup>2</sup> Bei Personen, über deren Gesuch für das Anspruchsjahr 2021 bereits rechtskräftig entschieden wurde, werden wesentliche Änderungen der wirtschaftlichen Verhältnisse nach § 14 Abs. 2 berücksichtigt.
+###### § 23a[^17]
 
 ###### § 24 Inkrafttreten, Publikation
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.[^16]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.[^18]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 23-60 mit Änderungen vom 8. September 2015 (GS 24-51), vom 25. September 2018 (GS 25-29), vom 7. April 2020 (GS 26-2) und vom 15. September 2020 (GS 26-19).
+[^1]: GS 23-60 mit Änderungen vom 8. September 2015 (GS 24-51), vom 25. September 2018 (GS 25-29), vom 7. April 2020 (GS 26-2), vom 15. September 2020 (GS 26-19), vom 23. Februar 2021 (GS 26-42) und vom 22. Februar 2022 (GS 26-70).
 [^2]: SRSZ 361.000.
 [^3]: Ingress in der Fassung vom 25. September 2018.
 [^4]: SR 830.1.
@@ -230,4 +224,6 @@ Mit dem Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zum Gesetz �
 [^13]: SR 832.10.
 [^14]: SR 281.1.
 [^15]: GS 21-158.
-[^16]: Abl 2012 2878; Änderungen vom 8. September 2015 am 1. September 2016 (Abl 2015 2066), vom 25. September 2018 am 1. Januar 2019 (Abl 2018 2323), vom 7. April 2020 am 14. April 2020 (Abl 2020 916) und vom 15. September 2020 am 29. September 2020 (Abl 2020 2372) in Kraft getreten.
+[^16]: Überschrift, Abs. 1 und 2 in der Fassung vom 22. Februar 2022.
+[^17]: Aufgehoben am 23. Februar 2021.
+[^18]: Abl 2012 2878; Änderungen vom 8. September 2015 am 1. September 2016 (Abl 2015 2066), vom 25. September 2018 am 1. Januar 2019 (Abl 2018 2323), vom 7. April 2020 am 14. April 2020 (Abl 2020 916), vom 15. September 2020 am 29. September 2020 (Abl 2020 2372), vom 23. Februar 2021 am 1. März 2021 (Abl 2021 530) und vom 22. Februar 2022 am 1. März 2022 (Abl 2022 546) in Kraft getreten.
