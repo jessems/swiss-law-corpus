@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "901.811"
 title: "Ordonnance concernant les mesures de soutien aux entreprises jurassiennes en difficulté suite à l’épidémie de COVID-19"
 lang: "fr"
-version: "2021-01-14"
-source: "https://www.lexfind.ch/tolv/201016/fr"
+version: "2021-03-01"
+source: "https://www.lexfind.ch/tolv/202110/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33226"
 format: "pdf"
 ---
@@ -320,7 +320,7 @@ cautionnements ou des prêts prévus ci-après.
 
 Des avances peuvent être versées pour les entreprises qui ont dû cesser
 leurs activités ou ont été fortement touchées entre le 1 er novembre 2020 et
-le 28 février 2021, selon les modalités suivantes :
+le 31 mars 2021, selon les modalités suivantes11) :
 – l’entreprise n’est pas en mesure, au moment du dépôt de la demande,
 de produire l’ensemble des justificatifs permettant de déterminer le
 montant des charges incompressibles non couvertes;
@@ -458,7 +458,7 @@ cautionnements ou des prêts prévus ci-après.
 
 Des avances peuvent être versées pour les entreprises qui ont dû cesser
 leurs activités ou ont été fortement touchées entre le 1 er novembre 2020 et
-le 28 février 2021, selon les modalités suivantes :
+le 31 mars 2021, selon les modalités suivantes11) :
 
 10
 
@@ -704,23 +704,35 @@ Forfait de 500 francs par demande, mais au max. trois demandes par
 entreprise9)
 
 1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
 
 RS 818.102
 RS 951.262
-3) RSJU 101
-4) RSJU 901.81
-5) RSJU 621
-6) RS 951.261
-7) RSJU 901.1
-8) Abrogé(e) par le ch. I de l'ordonnance du 2 février 2021, en vigueur depuis le 14 janvier 2021
-9) Nouvelle teneur selon le ch. I de l'ordonnance du 2 février 2021, en vigueur depuis le
+RSJU 101
+RSJU 901.81
+RSJU 621
+RS 951.261
+RSJU 901.1
+Abrogé(e) par le ch. I de l'ordonnance du 2 février 2021, en vigueur depuis le 14 janvier 2021
+Nouvelle teneur selon le ch. I de l'ordonnance du 2 février 2021, en vigueur depuis le
 14 janvier 2021
-10) Introduit(e) par le ch. I de l'ordonnance du 2 février 2021, en vigueur depuis le 14 janvier
-2021
-2)
 
 17
 
 901.811
+
+10) Introduit(e) par le ch. I de l'ordonnance du 2 février 2021, en vigueur depuis le 14 janvier
+
+2021
+11) Nouvelle teneur selon le ch. I de l'ordonnance du 2 mars 2021, en vigueur depuis le 1 er mars
+
+2021
 
 18
