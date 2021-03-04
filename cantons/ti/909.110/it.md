@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "909.110"
 title: "Decreto esecutivo concernente l’adozione di misure a favore dei casi di rigore ai sensi dell’ordinanza COVID-19 sui casi di rigore"
 lang: "it"
-version: "2021-01-29"
-source: "https://www.lexfind.ch/tolv/195166/it"
+version: "2021-03-05"
+source: "https://www.lexfind.ch/tolv/200498/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33311"
 format: "pdf"
 ---
@@ -51,6 +51,12 @@ d) erogare i fondi per le misure a favore dei casi di rigore;
 e) gestire una banca dati delle imprese sostenute;
 f) monitorare il rispetto delle limitazioni di impiego tramite autocertificazioni e controlli a campione;
 g) comminare le sanzioni previste per infrazioni all’art. 12 cpv. 1 del decreto legislativo.
+Criteri e condizioni
+Art. 3a1 1I criteri da rispettare e le condizioni di sostegno per i casi di rigore finanziati da
+Confederazione e Cantone, per quanto non stabilito a livello federale, sono regolati dal presente
+decreto esecutivo.
+2I criteri da rispettare e le condizioni di sostegno per i casi di rigore finanziati interamente dalla
+Confederazione sono regolati dalle norme federali.
 Settori beneficiari
 (art. 3 cpv. 1 lett. a decreto legislativo)
 1Possono beneficiare dell’aiuto per i casi di rigore ai sensi dell’art. 3 cpv. 1 lett. a del
@@ -61,7 +67,14 @@ decreto legislativo le imprese che non sono state oggetto di una decisione di ch
 eventi, manifestazioni e intrattenimento;
 –
 viaggi, trasporti terrestri non regolari;
+1
+
+Art. introdotto dal DE 3.3.2021; in vigore dal 5.3.2021 - BU 2021, 83.
+1
+
+909.110
 –
+
 servizi di alloggio, limitatamente al turismo degli affari e alle strutture senza servizi di
 ristorazione;
 –
@@ -69,18 +82,20 @@ organizzazione di convegni e fiere.
 2Per essere considerate casi di rigore ai sensi dell’art. 3 cpv. 1 lett. a del decreto legislativo, le
 imprese devono generare almeno il 66% della loro cifra d’affari annuale in relazione ai settori
 elencati al cpv. 1 o in relazione ai settori oggetto di chiusura.
+3I settori di un’impresa, chiaramente delimitati mediante una contabilità per settore, che
+corrispondono a un settore chiuso per ordine delle autorità a partire dal 1° novembre 2020 per
+almeno 40 giorni e che dimostrano, in 12 mesi consecutivi tra gennaio 2020 e giugno 2021, d’aver
+perso nei settori chiusi almeno il 40% della cifra d’affari rispetto alla media degli anni 2018 e 2019,
+possono beneficiare dell’aiuto ai sensi dell’art. 3 lett. a del decreto legislativo limitatamente ai settori
+chiusi, a condizione che l’impresa non sia stata in grado di coprire i costi fissi dei settori chiusi.2
 Chiusura per ordine dell’autorità
 (art. 3 cpv. 1 lett. b decreto legislativo)
-1
-
-909.110
 1Non è considerata chiusa per ordine dell’autorità l’impresa che prima di marzo 2020
 Art. 5
 generava oltre il 66% della cifra d’affari con il commercio online o l’impresa che nel periodo di
 chiusura ordinata è stata in grado di coprire i costi fissi con i ricavi provenienti segnatamente da
 forme alternative di vendita o da altri ricavi, al netto dei costi variabili effettivi.
 2La verifica di cui al cpv. 1 è attestata dall’impresa tramite autocertificazione.
-
 Percentuali d’aiuto e cifre massime
 1Le percentuali e le soglie di cui agli art. 6 e 6bis del decreto legislativo sono determinate
 Art. 6
@@ -119,7 +134,16 @@ c) inoltrare la richiesta di contributo o di fideiussione tramite il sito intern
 Entrata in vigore
 Art. 11
 Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra in
-vigore immediatamente.1
+vigore immediatamente.3
+2
+3
+
+Cpv. introdotto dal DE 3.3.2021; in vigore dal 5.3.2021 - BU 2021, 83.
+Entrata in vigore: 29 gennaio 2021 - BU 2021, 49.
+2
+
+909.110
+
 Pubblicato nel BU 2021, 49.
 Allegato
 (art. 6)
@@ -129,41 +153,6 @@ Settore
 Ristorazione e bar
 Discoteche e sale da ballo
 Negozi (compresi baracconisti), mercati
-1
-
-% della cifra
-d’affari media
-annua 2018/2019
-10
-10
-6
-
-Limite massimo
-del contributo in
-franchi
-450'000
-450'000
-320'000
-
-Fideiussione
-% della cifra
-d’affari media
-annua 2018/2019
-15
-15
-11
-
-Limite massimo
-della fideiussione
-in franchi
-650'000
-650'000
-520'000
-
-Entrata in vigore: 29 gennaio 2021 - BU 2021, 49.
-2
-
-909.110
 all’aperto (tranne alimentare)
 Attività sportive e per il benessere, di
 intrattenimento e di divertimento
@@ -172,6 +161,40 @@ Agenzie di viaggio
 Trasporti terrestri non regolari
 Servizi di alloggio (turismo degli affari e
 strutture senza ristorazione)
+
+Fideiussione
+
+% della cifra
+d’affari media
+annua 2018/2019
+10
+10
+
+Limite massimo
+del contributo in
+franchi
+450'000
+450'000
+
+% della cifra
+d’affari media
+annua 2018/2019
+15
+15
+
+Limite massimo
+della fideiussione
+in franchi
+650'000
+650'000
+
+6
+
+320'000
+
+11
+
+520'000
 
 10
 
