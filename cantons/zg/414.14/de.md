@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.14"
 title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.14/versions/1934/show_as_json"
+version: "2021-03-06"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.14/versions/2222/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Reglement<br>über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien
 
-Vom 2. Mai 2008 (Stand 1. Januar 2019)
+Vom 2. Mai 2008 (Stand 6. März 2021)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
-gestützt auf die Verordnung des Bundesrates bzw. das Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsausweisen (MAR) vom 16. Januar bzw. 15. Februar 1995[^1] sowie auf § 3 Bst. d des Gesetzes über die kantonalen Schulen vom 27. September 1990[^2] und auf § 76 Abs. 2 des Schulgesetzes vom 27. September 1990[^3],
+gestützt auf das Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsausweisen (MAR) vom 16. Januar 1995[^1] bzw. die Verordnung des Bundesrats über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV) vom 15. Februar 1995 sowie auf § 3 Bst. d des Gesetzes über die kantonalen Schulen vom 27. September 1990[^2], \*
 
 verfügt:
 
@@ -131,17 +131,17 @@ verfügt:
 
 ###### § 9 Maturitätsfächer
 
-<sup>1</sup> Für die Erteilung des Maturitätszeugnisses sind die Noten in den folgenden Fächern massgebend:
+<sup>1</sup> Für die Erteilung des Maturitätsausweises sind die Noten in den folgenden Fächern massgebend: \*
 
 - 1. Deutsch
 - 2. Zweite Landessprache (Französisch oder Italienisch)
 - 3. Dritte Sprache (Englisch oder dritte Landessprache oder Latein)
 - 4. Mathematik
-- 5. \* Biologie[^4]
-- 6. \* Chemie[^5]
-- 7. \* Physik[^6]
-- 8. \* Geschichte[^7]
-- 9. \* Geografie[^8]
+- 5. \* Biologie[^3]
+- 6. \* Chemie[^4]
+- 7. \* Physik[^5]
+- 8. \* Geschichte[^6]
+- 9. \* Geografie[^7]
 - 10. Bildnerisches Gestalten oder Musik
 - 11. Schwerpunktfach
 - 12. Ergänzungsfach
@@ -167,7 +167,7 @@ verfügt:
 - b) \* Schwerpunktfach Biologie und Chemie
 - c) \* Ergänzungsfach Anwendungen der Mathematik
 - d) \* Ergänzungsfach Chemie
-- e) \* Ergänzungsfach Biologie, Chemie und Physik[^9]
+- e) \* …
 
 <sup>3</sup> Die Maturitätsnote ist jene Note, die dem Durchschnitt von Erfahrungsnote und Prüfungsnote am nächsten liegt. Liegt der Durchschnitt genau in der Mitte zwischen zwei möglichen Maturitätsnoten, entscheiden die oder der Examinierende und die Prüfungsexpertin bzw. der Prüfungsexperte gemeinsam über Auf- oder Abrunden. \*
 
@@ -226,20 +226,20 @@ verfügt:
 - c) die Bezeichnung der Schule;
 - d) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin bzw. des Inhabers;
 - e) die Angabe der Zeit, während der die Inhaberin bzw. der Inhaber die Schule besucht hat, mit Datum des Eintritts und des Austritts;
-- f) die Noten der Maturitätsfächer nach § 10;
+- f) \* die Noten der Maturitätsfächer nach § 9;
 - g) das Thema der Maturaarbeit;
 - h) \* gegebenenfalls den Hinweis auf die Zweisprachigkeit der Matura mit Angabe der zweiten Sprache;
 - i) die Unterschrift der Vorsteherin oder des Vorstehers der Direktion für Bildung und Kultur und der Schulleiterin bzw. des Schulleiters.
 
 ###### § 19 Zusätzliche Fächer
 
-<sup>1</sup> Der Maturitätsausweis kann ausser den Noten der Maturitätsfächer noch solche in weiteren Fächern enthalten, sofern diese während mindestens acht Semesterlektionen unterrichtet wurden und im betreffenden Fach eine Abschlussprüfung abgelegt wurde. \*
+<sup>1</sup> Der Maturitätsausweis enthält ausser den Noten der Maturitätsfächer die Noten der obligatorischen Fächer und des Sports. Die Angabe der Noten zusätzlicher Fächer bedarf der Genehmigung durch die Maturitätskommission. \*
 
-<sup>2</sup> Die Erfahrungsnote entspricht der letzten Zeugnisnote. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Es wird jene Note eingetragen, die dem Durchschnitt von Erfahrungsnote und Prüfungsnote am nächsten liegt. Liegt der Durchschnitt genau in der Mitte zwischen zwei möglichen Noten, entscheiden die oder der Examinierende und die Prüfungsexpertin bzw. der Prüfungsexperte gemeinsam über Auf- oder Abrunden. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Noten für nur kantonal vorgeschriebene oder frei gewählte Fächer sind ausdrücklich als solche zu bezeichnen und grafisch abzutrennen. \*
+<sup>4</sup> Die Noten der zusätzlichen Fächer sind ausdrücklich als solche zu bezeichnen und grafisch abzutrennen. \*
 
 # 6. Schlussbestimmungen
 
@@ -367,12 +367,21 @@ GS 29, 737
 | 11.07.2018 | 01.08.2018 | § 8 Abs. 4 | geändert | GS 2018/026 |
 | 11.07.2018 | 01.08.2018 | § 8 Abs. 5 | eingefügt | GS 2018/026 |
 | 15.01.2019 | 01.01.2019 | § 3 Abs. 1 | geändert | GS 2019/010 |
+| 25.02.2021 | 06.03.2021 | Ingress | geändert | GS 2021/014 |
+| 25.02.2021 | 06.03.2021 | § 9 Abs. 1 | geändert | GS 2021/014 |
+| 25.02.2021 | 06.03.2021 | § 12 Abs. 2, e) | aufgehoben | GS 2021/014 |
+| 25.02.2021 | 06.03.2021 | § 18 Abs. 1, f) | geändert | GS 2021/014 |
+| 25.02.2021 | 06.03.2021 | § 19 Abs. 1 | geändert | GS 2021/014 |
+| 25.02.2021 | 06.03.2021 | § 19 Abs. 2 | aufgehoben | GS 2021/014 |
+| 25.02.2021 | 06.03.2021 | § 19 Abs. 3 | aufgehoben | GS 2021/014 |
+| 25.02.2021 | 06.03.2021 | § 19 Abs. 4 | geändert | GS 2021/014 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2008 | 02.05.2008 | Erstfassung | GS 29, 737 |
+| Ingress | 25.02.2021 | 06.03.2021 | geändert | GS 2021/014 |
 | § 1 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 2 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 3 Abs. 1 | 26.02.2013 | 01.01.2013 | geändert | GS 2013/008 |
@@ -422,6 +431,7 @@ GS 29, 737
 | § 8 Abs. 4 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 8 Abs. 4 | 11.07.2018 | 01.08.2018 | geändert | GS 2018/026 |
 | § 8 Abs. 5 | 11.07.2018 | 01.08.2018 | eingefügt | GS 2018/026 |
+| § 9 Abs. 1 | 25.02.2021 | 06.03.2021 | geändert | GS 2021/014 |
 | § 9 Abs. 1, 5. | 24.06.2014 | 01.08.2014 | geändert | GS 2014/032 |
 | § 9 Abs. 1, 6. | 24.06.2014 | 01.08.2014 | geändert | GS 2014/032 |
 | § 9 Abs. 1, 7. | 24.06.2014 | 01.08.2014 | geändert | GS 2014/032 |
@@ -440,6 +450,7 @@ GS 29, 737
 | § 12 Abs. 2, d) | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/037 |
 | § 12 Abs. 2, e) | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/037 |
 | § 12 Abs. 2, e) | 21.11.2016 | 01.01.2017 | geändert | GS 2017/034 |
+| § 12 Abs. 2, e) | 25.02.2021 | 06.03.2021 | aufgehoben | GS 2021/014 |
 | § 12 Abs. 3 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 13 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 13 Abs. 2 | 04.09.2012 | 01.08.2012 | geändert | GS 31, 683 |
@@ -465,11 +476,16 @@ GS 29, 737
 | § 16 Abs. 5 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 17 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 18 Abs. 1, a) | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
+| § 18 Abs. 1, f) | 25.02.2021 | 06.03.2021 | geändert | GS 2021/014 |
 | § 18 Abs. 1, h) | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 19 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
+| § 19 Abs. 1 | 25.02.2021 | 06.03.2021 | geändert | GS 2021/014 |
 | § 19 Abs. 2 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
+| § 19 Abs. 2 | 25.02.2021 | 06.03.2021 | aufgehoben | GS 2021/014 |
 | § 19 Abs. 3 | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/037 |
+| § 19 Abs. 3 | 25.02.2021 | 06.03.2021 | aufgehoben | GS 2021/014 |
 | § 19 Abs. 4 | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/037 |
+| § 19 Abs. 4 | 25.02.2021 | 06.03.2021 | geändert | GS 2021/014 |
 | § 19a | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/037 |
 | § 20 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/037 |
 | § 21 Abs. 1, b) | 24.04.2009 | 01.05.2009 | geändert | GS 30, 109 |
@@ -477,10 +493,8 @@ GS 29, 737
 
 [^1]: BGS 411.3
 [^2]: BGS 414.11
-[^3]: BGS 412.11
+[^3]: Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
 [^4]: Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
 [^5]: Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
-[^6]: Kantonsschule Menzingen: inklusive Integrationsfach Naturwissenschaften (4. Klasse)
+[^6]: Kantonsschule Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften (4. Klasse)
 [^7]: Kantonsschule Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften (4. Klasse)
-[^8]: Kantonsschule Menzingen: inklusive Integrationsfach Geistes- und Sozialwissenschaften (4. Klasse)
-[^9]: Das Ergänzungsfach Biologie, Chemie und Physik wird nur an der Kantonsschule Menzingen geführt.
