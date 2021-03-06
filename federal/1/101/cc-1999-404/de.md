@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1999-404-20210101-de-xml-1.xml"
+version: "2021-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20210307/de/xml/fedlex-data-admin-ch-eli-cc-1999-404-20210307-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Bundesverfassung <br>der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 1. Januar 2021)
+vom 18. April 1999 (Stand am 7. März 2021)
 
 **Präambel**
 
@@ -105,6 +105,14 @@ Jede Person hat Anspruch darauf, von den staatlichen Organen ohne Willkür und n
 <sup>2</sup> Jeder Mensch hat das Recht auf persönliche Freiheit, insbesondere auf körperliche und geistige Unversehrtheit und auf Bewegungsfreiheit.
 
 <sup>3</sup> Folter und jede andere Art grausamer, unmenschlicher oder erniedrigender Behandlung oder Bestrafung sind verboten.
+
+###### Art. 10a[^3] Verbot der Verhüllung des eigenen Gesichts[^4]*
+
+<sup>1</sup> Niemand darf sein Gesicht im öffentlichen Raum und an Orten verhüllen, die öffentlich zugänglich sind oder an denen grundsätzlich von jedermann beanspruchbare Dienstleistungen angeboten werden; das Verbot gilt nicht für Sakralstätten.
+
+<sup>2</sup> Niemand darf eine Person zwingen, ihr Gesicht aufgrund ihres Geschlechts zu verhüllen.
+
+<sup>3</sup> Das Gesetz sieht Ausnahmen vor. Diese umfassen ausschliesslich Gründe der Gesundheit, der Sicherheit, der klimatischen Bedingungen und des einheimischen Brauchtums.
 
 ###### Art. 11 Schutz der Kinder und Jugendlichen
 
@@ -226,7 +234,7 @@ Die Freiheit der Kunst ist gewährleistet.
 
 <sup>3</sup> Jede Person, die nicht über die erforderlichen Mittel verfügt, hat Anspruch auf unentgeltliche Rechtspflege, wenn ihr Rechtsbegehren nicht aussichtslos erscheint. Soweit es zur Wahrung ihrer Rechte notwendig ist, hat sie ausserdem Anspruch auf unentgeltlichen Rechtsbeistand.
 
-###### Art. 29a[^3] Rechtsweggarantie
+###### Art. 29a[^5] Rechtsweggarantie
 
 Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch eine richterliche Behörde. Bund und Kantone können durch Gesetz die richterliche Beurteilung in Ausnahmefällen ausschliessen.
 
@@ -305,7 +313,7 @@ Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch eine ric
 Er erleichtert die Einbürgerung von:
 
 - a. Personen der dritten Ausländergeneration;
-- b. staatenlosen Kindern.[^4]
+- b. staatenlosen Kindern.[^6]
 
 ###### Art. 39 Ausübung der politischen Rechte
 
@@ -355,13 +363,13 @@ Bund und Kantone setzen sich in Ergänzung zu persönlicher Verantwortung und pr
 
 <sup>1</sup> Der Bund erfüllt die Aufgaben, die ihm die Bundesverfassung zuweist.
 
-<sup>2</sup> …[^5]
+<sup>2</sup> ...[^7]
 
 ###### Art. 43 Aufgaben der Kantone
 
 Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erfüllen.
 
-###### Art. 43a[^6] Grundsätze für die Zuweisung und Erfüllung staatlicher Aufgaben
+###### Art. 43a[^8] Grundsätze für die Zuweisung und Erfüllung staatlicher Aufgaben
 
 <sup>1</sup> Der Bund übernimmt nur die Aufgaben, welche die Kraft der Kantone übersteigen oder einer einheitlichen Regelung durch den Bund bedürfen.
 
@@ -393,15 +401,15 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 
 <sup>1</sup> Die Kantone setzen das Bundesrecht nach Massgabe von Verfassung und Gesetz um.
 
-<sup>2</sup> Bund und Kantone können miteinander vereinbaren, dass die Kantone bei der Umsetzung von Bundesrecht bestimmte Ziele erreichen und zu diesem Zweck Programme ausführen, die der Bund finanziell unterstützt.[^7]
+<sup>2</sup> Bund und Kantone können miteinander vereinbaren, dass die Kantone bei der Umsetzung von Bundesrecht bestimmte Ziele erreichen und zu diesem Zweck Programme ausführen, die der Bund finanziell unterstützt.[^9]
 
-<sup>3</sup> Der Bund belässt den Kantonen möglichst grosse Gestaltungsfreiheit und trägt den kantonalen Besonderheiten Rechnung.[^8]
+<sup>3</sup> Der Bund belässt den Kantonen möglichst grosse Gestaltungsfreiheit und trägt den kantonalen Besonderheiten Rechnung.[^10]
 
 ###### Art. 47 Eigenständigkeit der Kantone
 
 <sup>1</sup> Der Bund wahrt die Eigenständigkeit der Kantone.
 
-<sup>2</sup> Er belässt den Kantonen ausreichend eigene Aufgaben und beachtet ihre Organisationsautonomie. Er belässt den Kantonen ausreichende Finanzierungsquellen und trägt dazu bei, dass sie über die notwendigen finanziellen Mittel zur Erfüllung ihrer Aufgaben verfügen.[^9]
+<sup>2</sup> Er belässt den Kantonen ausreichend eigene Aufgaben und beachtet ihre Organisationsautonomie. Er belässt den Kantonen ausreichende Finanzierungsquellen und trägt dazu bei, dass sie über die notwendigen finanziellen Mittel zur Erfüllung ihrer Aufgaben verfügen.[^11]
 
 ###### Art. 48 Verträge zwischen Kantonen
 
@@ -416,19 +424,19 @@ Die Kantone bestimmen, welche Aufgaben sie im Rahmen ihrer Zuständigkeiten erf�
 Die Kantone können interkantonale Organe durch interkantonalen Vertrag zum Erlass rechtsetzender Bestimmungen ermächtigen, die einen interkantonalen Vertrag umsetzen, sofern der Vertrag:
 
 - a. nach dem gleichen Verfahren, das für die Gesetzgebung gilt, genehmigt worden ist;
-- b. die inhaltlichen Grundzüge der Bestimmungen festlegt.[^10]
+- b. die inhaltlichen Grundzüge der Bestimmungen festlegt.[^12]
 
-<sup>5</sup> Die Kantone beachten das interkantonale Recht.[^11]
+<sup>5</sup> Die Kantone beachten das interkantonale Recht.[^13]
 
-###### Art. 48a[^12] Allgemeinverbindlicherklärung und Beteiligungspflicht
+###### Art. 48a[^14] Allgemeinverbindlicherklärung und Beteiligungspflicht
 
 <sup>1</sup>
 
 Auf Antrag interessierter Kantone kann der Bund in folgenden Aufgabenbereichen interkantonale Verträge allgemein verbindlich erklären oder Kantone zur Beteiligung an interkantonalen Verträgen verpflichten:
 
 - a. Straf- und Massnahmenvollzug;
-- b.[^13] Schulwesen hinsichtlich der in Artikel 62 Absatz 4 genannten Bereiche;
-- c.[^14] kantonale Hochschulen;
+- b.[^15] Schulwesen hinsichtlich der in Artikel 62 Absatz 4 genannten Bereiche;
+- c.[^16] kantonale Hochschulen;
 - d. Kultureinrichtungen von überregionaler Bedeutung;
 - e. Abfallbewirtschaftung;
 - f. Abwasserreinigung;
@@ -522,7 +530,7 @@ Auf Antrag interessierter Kantone kann der Bund in folgenden Aufgabenbereichen i
 
 <sup>2</sup> Die Armee dient der Kriegsverhinderung und trägt bei zur Erhaltung des Friedens; sie verteidigt das Land und seine Bevölkerung. Sie unterstützt die zivilen Behörden bei der Abwehr schwerwiegender Bedrohungen der inneren Sicherheit und bei der Bewältigung anderer ausserordentlicher Lagen. Das Gesetz kann weitere Aufgaben vorsehen.
 
-<sup>3</sup> Der Einsatz der Armee ist Sache des Bundes.[^15]
+<sup>3</sup> Der Einsatz der Armee ist Sache des Bundes.[^17]
 
 ###### Art. 59 Militär- und Ersatzdienst
 
@@ -540,7 +548,7 @@ Auf Antrag interessierter Kantone kann der Bund in folgenden Aufgabenbereichen i
 
 <sup>1</sup> Die Militärgesetzgebung sowie Organisation, Ausbildung und Ausrüstung der Armee sind Sache des Bundes.
 
-<sup>2</sup> …[^16]
+<sup>2</sup> ...[^18]
 
 <sup>3</sup> Der Bund kann militärische Einrichtungen der Kantone gegen angemessene Entschädigung übernehmen.
 
@@ -558,35 +566,35 @@ Auf Antrag interessierter Kantone kann der Bund in folgenden Aufgabenbereichen i
 
 ### 3. Abschnitt: Bildung, Forschung und Kultur
 
-###### Art. 61a[^17] Bildungsraum Schweiz
+###### Art. 61a[^19] Bildungsraum Schweiz
 
 <sup>1</sup> Bund und Kantone sorgen gemeinsam im Rahmen ihrer Zuständigkeiten für eine hohe Qualität und Durchlässigkeit des Bildungsraumes Schweiz.
 
 <sup>2</sup> Sie koordinieren ihre Anstrengungen und stellen ihre Zusammenarbeit durch gemeinsame Organe und andere Vorkehren sicher.
 
-<sup>3</sup> Sie setzen sich bei der Erfüllung ihrer Aufgaben[^18] dafür ein, dass allgemein bildende und berufsbezogene Bildungswege eine gleichwertige gesellschaftliche Anerkennung finden.
+<sup>3</sup> Sie setzen sich bei der Erfüllung ihrer Aufgaben[^20] dafür ein, dass allgemein bildende und berufsbezogene Bildungswege eine gleichwertige gesellschaftliche Anerkennung finden.
 
-###### Art. 62 Schulwesen[^19]*
+###### Art. 62 Schulwesen[^21]*
 
 <sup>1</sup> Für das Schulwesen sind die Kantone zuständig.
 
-<sup>2</sup> Sie sorgen für einen ausreichenden Grundschulunterricht, der allen Kindern offen steht. Der Grundschulunterricht ist obligatorisch und untersteht staatlicher Leitung oder Aufsicht. An öffentlichen Schulen ist er unentgeltlich.[^20]
+<sup>2</sup> Sie sorgen für einen ausreichenden Grundschulunterricht, der allen Kindern offen steht. Der Grundschulunterricht ist obligatorisch und untersteht staatlicher Leitung oder Aufsicht. An öffentlichen Schulen ist er unentgeltlich.[^22]
 
-<sup>3</sup> Die Kantone sorgen für eine ausreichende Sonderschulung aller behinderten Kinder und Jugendlichen bis längstens zum vollendeten 20. Altersjahr.[^21]
+<sup>3</sup> Die Kantone sorgen für eine ausreichende Sonderschulung aller behinderten Kinder und Jugendlichen bis längstens zum vollendeten 20. Altersjahr.[^23]
 
-<sup>4</sup> Kommt auf dem Koordinationsweg keine Harmonisierung des Schulwesens im Bereich des Schuleintrittsalters und der Schulpflicht, der Dauer und Ziele der Bildungsstufen und von deren Übergängen sowie der Anerkennung von Abschlüssen zustande, so erlässt der Bund die notwendigen Vorschriften.[^22]
+<sup>4</sup> Kommt auf dem Koordinationsweg keine Harmonisierung des Schulwesens im Bereich des Schuleintrittsalters und der Schulpflicht, der Dauer und Ziele der Bildungsstufen und von deren Übergängen sowie der Anerkennung von Abschlüssen zustande, so erlässt der Bund die notwendigen Vorschriften.[^24]
 
-<sup>5</sup> Der Bund regelt den Beginn des Schuljahres.[^23]
+<sup>5</sup> Der Bund regelt den Beginn des Schuljahres.[^25]
 
-<sup>6</sup> Bei der Vorbereitung von Erlassen des Bundes, welche die Zuständigkeit der Kantone betreffen, kommt der Mitwirkung der Kantone besonderes Gewicht zu.[^24]
+<sup>6</sup> Bei der Vorbereitung von Erlassen des Bundes, welche die Zuständigkeit der Kantone betreffen, kommt der Mitwirkung der Kantone besonderes Gewicht zu.[^26]
 
-###### Art. 63[^25] Berufsbildung
+###### Art. 63[^27] Berufsbildung
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die Berufsbildung.
 
 <sup>2</sup> Er fördert ein breites und durchlässiges Angebot im Bereich der Berufsbildung.
 
-###### Art. 63a[^26] Hochschulen
+###### Art. 63a[^28] Hochschulen
 
 <sup>1</sup> Der Bund betreibt die Eidgenössischen Technischen Hochschulen. Er kann weitere Hochschulen und andere Institutionen des Hochschulbereichs errichten, übernehmen oder betreiben.
 
@@ -600,13 +608,13 @@ Auf Antrag interessierter Kantone kann der Bund in folgenden Aufgabenbereichen i
 
 ###### Art. 64 Forschung
 
-<sup>1</sup> Der Bund fördert die wissenschaftliche Forschung und die Innovation.[^27]
+<sup>1</sup> Der Bund fördert die wissenschaftliche Forschung und die Innovation.[^29]
 
-<sup>2</sup> Er kann die Förderung insbesondere davon abhängig machen, dass die Qualitätssicherung und die Koordination sichergestellt sind.[^28]
+<sup>2</sup> Er kann die Förderung insbesondere davon abhängig machen, dass die Qualitätssicherung und die Koordination sichergestellt sind.[^30]
 
 <sup>3</sup> Er kann Forschungsstätten errichten, übernehmen oder betreiben.
 
-###### Art. 64a[^29] Weiterbildung
+###### Art. 64a[^31] Weiterbildung
 
 <sup>1</sup> Der Bund legt Grundsätze über die Weiterbildung fest.
 
@@ -616,23 +624,23 @@ Auf Antrag interessierter Kantone kann der Bund in folgenden Aufgabenbereichen i
 
 ###### Art. 65 Statistik
 
-<sup>1</sup> Der Bund erhebt die notwendigen statistischen Daten über den Zustand und die Entwicklung von Bevölkerung, Wirtschaft, Gesellschaft, Bildung, Forschung, Raum und Umwelt in der Schweiz.[^30]
+<sup>1</sup> Der Bund erhebt die notwendigen statistischen Daten über den Zustand und die Entwicklung von Bevölkerung, Wirtschaft, Gesellschaft, Bildung, Forschung, Raum und Umwelt in der Schweiz.[^32]
 
 <sup>2</sup> Er kann Vorschriften über die Harmonisierung und Führung amtlicher Register erlassen, um den Erhebungsaufwand möglichst gering zu halten.
 
-###### Art. 66 Ausbildungsbeiträge[^31]
+###### Art. 66 Ausbildungsbeiträge[^33]
 
-<sup>1</sup> Der Bund kann den Kantonen Beiträge an ihre Aufwendungen für Ausbildungsbeiträge an Studierende von Hochschulen und anderen Institutionen des höheren Bildungswesens gewähren. Er kann die interkantonale Harmonisierung der Ausbildungsbeiträge fördern und Grundsätze für die Ausrichtung von Ausbildungsbeiträgen festlegen.[^32]
+<sup>1</sup> Der Bund kann den Kantonen Beiträge an ihre Aufwendungen für Ausbildungsbeiträge an Studierende von Hochschulen und anderen Institutionen des höheren Bildungswesens gewähren. Er kann die interkantonale Harmonisierung der Ausbildungsbeiträge fördern und Grundsätze für die Ausrichtung von Ausbildungsbeiträgen festlegen.[^34]
 
 <sup>2</sup> Er kann zudem in Ergänzung zu den kantonalen Massnahmen und unter Wahrung der kantonalen Schulhoheit eigene Massnahmen zur Förderung der Ausbildung ergreifen.
 
-###### Art. 67 Förderung von Kindern und Jugendlichen[^33]
+###### Art. 67 Förderung von Kindern und Jugendlichen[^35]
 
 <sup>1</sup> Bund und Kantone tragen bei der Erfüllung ihrer Aufgaben den besonderen Förderungs- und Schutzbedürfnissen von Kindern und Jugendlichen Rechnung.
 
-<sup>2</sup> Der Bund kann in Ergänzung zu kantonalen Massnahmen die ausserschulische Arbeit mit Kindern und Jugendlichen unterstützen.[^34]
+<sup>2</sup> Der Bund kann in Ergänzung zu kantonalen Massnahmen die ausserschulische Arbeit mit Kindern und Jugendlichen unterstützen.[^36]
 
-###### Art. 67a[^35] Musikalische Bildung
+###### Art. 67a[^37] Musikalische Bildung
 
 <sup>1</sup> Bund und Kantone fördern die musikalische Bildung, insbesondere von Kindern und Jugendlichen.
 
@@ -680,7 +688,7 @@ Auf Antrag interessierter Kantone kann der Bund in folgenden Aufgabenbereichen i
 
 <sup>2</sup> Bund und Kantone können im Rahmen ihrer Zuständigkeit Massnahmen treffen zur Wahrung des öffentlichen Friedens zwischen den Angehörigen der verschiedenen Religionsgemeinschaften.
 
-<sup>3</sup> Der Bau von Minaretten ist verboten.[^36]
+<sup>3</sup> Der Bau von Minaretten ist verboten.[^38]
 
 ### 4. Abschnitt: Umwelt und Raumplanung
 
@@ -704,7 +712,7 @@ Bund und Kantone streben ein auf Dauer ausgewogenes Verhältnis zwischen der Nat
 
 <sup>3</sup> Bund und Kantone berücksichtigen bei der Erfüllung ihrer Aufgaben die Erfordernisse der Raumplanung.
 
-###### Art. 75a[^37] Vermessung
+###### Art. 75a[^39] Vermessung
 
 <sup>1</sup> Die Landesvermessung ist Sache des Bundes.
 
@@ -712,7 +720,7 @@ Bund und Kantone streben ein auf Dauer ausgewogenes Verhältnis zwischen der Nat
 
 <sup>3</sup> Er kann Vorschriften erlassen über die Harmonisierung amtlicher Informationen, welche Grund und Boden betreffen.
 
-###### Art. 75b[^38] Zweitwohnungen[^39]*
+###### Art. 75b[^40] Zweitwohnungen[^41]*
 
 <sup>1</sup> Der Anteil von Zweitwohnungen am Gesamtbestand der Wohneinheiten und der für Wohnzwecke genutzten Bruttogeschossfläche einer Gemeinde ist auf höchstens 20 Prozent beschränkt.
 
@@ -779,7 +787,7 @@ Er regelt insbesondere:
 
 Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffentliche Werke errichten und betreiben oder ihre Errichtung unterstützen.
 
-###### Art. 81a[^40] Öffentlicher Verkehr
+###### Art. 81a[^42] Öffentlicher Verkehr
 
 <sup>1</sup> Bund und Kantone sorgen für ein ausreichendes Angebot an öffentlichem Verkehr auf Schiene, Strasse, Wasser und mit Seilbahnen in allen Landesgegenden. Die Belange des Schienengüterverkehrs sind dabei angemessen zu berücksichtigen.
 
@@ -793,13 +801,13 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 <sup>3</sup> Die Benützung öffentlicher Strassen ist gebührenfrei. Die Bundesversammlung kann Ausnahmen bewilligen.
 
-###### Art. 83[^41] Strasseninfrastruktur
+###### Art. 83[^43] Strasseninfrastruktur
 
 <sup>1</sup> Bund und Kantone sorgen für eine ausreichende Strasseninfrastruktur in allen Landesgegenden.
 
 <sup>2</sup> Der Bund stellt die Errichtung eines Netzes von Nationalstrassen und dessen Benutzbarkeit sicher. Er baut, betreibt und unterhält die Nationalstrassen. Er trägt die Kosten dafür. Er kann die Aufgabe ganz oder teilweise öffentlichen, privaten oder gemischten Trägerschaften übertragen.
 
-###### Art. 84 Alpenquerender Transitverkehr[^42]*
+###### Art. 84 Alpenquerender Transitverkehr[^44]*
 
 <sup>1</sup> Der Bund schützt das Alpengebiet vor den negativen Auswirkungen des Transitverkehrs. Er begrenzt die Belastungen durch den Transitverkehr auf ein Mass, das für Menschen, Tiere und Pflanzen sowie ihre Lebensräume nicht schädlich ist.
 
@@ -807,19 +815,19 @@ Der Bund kann im Interesse des ganzen oder eines grossen Teils des Landes öffen
 
 <sup>3</sup> Die Transitstrassen-Kapazität im Alpengebiet darf nicht erhöht werden. Von dieser Beschränkung ausgenommen sind Umfahrungsstrassen, die Ortschaften vom Durchgangsverkehr entlasten.
 
-###### Art. 85 Schwerverkehrsabgabe[^43]*
+###### Art. 85 Schwerverkehrsabgabe[^45]*
 
 <sup>1</sup> Der Bund kann auf dem Schwerverkehr eine leistungs- oder verbrauchsabhängige Abgabe erheben, soweit der Schwerverkehr der Allgemeinheit Kosten verursacht, die nicht durch andere Leistungen oder Abgaben gedeckt sind.
 
-<sup>2</sup> Der Reinertrag der Abgabe wird zur Deckung von Kosten verwendet, die im Zusammenhang mit dem Landverkehr stehen.[^44]
+<sup>2</sup> Der Reinertrag der Abgabe wird zur Deckung von Kosten verwendet, die im Zusammenhang mit dem Landverkehr stehen.[^46]
 
 <sup>3</sup> Die Kantone werden am Reinertrag beteiligt. Bei der Bemessung der Anteile sind die besonderen Auswirkungen der Abgabe in Berg- und Randgebieten zu berücksichtigen.
 
-###### Art. 85a[^45] Abgabe für die Benützung der Nationalstrassen
+###### Art. 85a[^47] Abgabe für die Benützung der Nationalstrassen
 
 Der Bund erhebt eine Abgabe für die Benützung der Nationalstrassen durch Motorfahrzeuge und Anhänger, die nicht der Schwerverkehrsabgabe unterstehen.
 
-###### Art. 86[^46] Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr[^47]*
+###### Art. 86[^48] Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr[^49]*
 
 <sup>1</sup> Die Nationalstrassen sowie die Beiträge an Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen im Zusammenhang mit dem Strassenverkehr werden über einen Fonds finanziert.
 
@@ -852,11 +860,11 @@ Für folgende Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr 
 
 <sup>5</sup> Ist der Bedarf in der Spezialfinanzierung ausgewiesen und soll in der Spezialfinanzierung eine angemessene Rückstellung gebildet werden, so sind Erträge aus der Verbrauchssteuer nach Artikel 131 Absatz 1 Buchstabe d, statt dem Fonds zuzuweisen, der Spezialfinanzierung gutzuschreiben.
 
-###### Art. 87 Eisenbahnen und weitere Verkehrsträger[^48]*
+###### Art. 87 Eisenbahnen und weitere Verkehrsträger[^50]*
 
 Die Gesetzgebung über den Eisenbahnverkehr, die Seilbahnen, die Schifffahrt sowie über die Luft- und Raumfahrt ist Sache des Bundes.
 
-###### Art. 87a[^49] Eisenbahninfrastruktur[^50]*
+###### Art. 87a[^51] Eisenbahninfrastruktur[^52]*
 
 <sup>1</sup> Der Bund trägt die Hauptlast der Finanzierung der Eisenbahninfrastruktur.
 
@@ -873,7 +881,7 @@ Die Eisenbahninfrastruktur wird über einen Fonds finanziert. Dem Fonds werden f
 
 <sup>4</sup> Das Gesetz kann eine ergänzende Finanzierung durch Dritte vorsehen.
 
-###### Art. 87b[^51] Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Luftverkehr
+###### Art. 87b[^53] Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Luftverkehr
 
 Für die folgenden Aufgaben und Aufwendungen im Zusammenhang mit dem Luftverkehr werden die Hälfte des Reinertrags der Verbrauchssteuer auf Flugtreibstoffen und der Zuschlag auf der Verbrauchssteuer auf Flugtreibstoffen verwendet:
 
@@ -881,7 +889,7 @@ Für die folgenden Aufgaben und Aufwendungen im Zusammenhang mit dem Luftverkehr
 - b. Beiträge an Sicherheitsmassnahmen zur Abwehr widerrechtlicher Handlungen gegen den Luftverkehr, namentlich von Terroranschlägen und Entführungen, soweit diese Massnahmen nicht staatlichen Behörden obliegen;
 - c. Beiträge an Massnahmen zur Förderung eines hohen technischen Sicherheitsniveaus im Luftverkehr.
 
-###### Art. 88[^52] Fuss-, Wander- und Velowege
+###### Art. 88[^54] Fuss-, Wander- und Velowege
 
 <sup>1</sup> Der Bund legt Grundsätze über Fuss-, Wander- und Velowegnetze fest.
 
@@ -903,7 +911,7 @@ Für die folgenden Aufgaben und Aufwendungen im Zusammenhang mit dem Luftverkehr
 
 <sup>5</sup> Der Bund trägt in seiner Energiepolitik den Anstrengungen der Kantone und Gemeinden sowie der Wirtschaft Rechnung; er berücksichtigt die Verhältnisse in den einzelnen Landesgegenden und die wirtschaftliche Tragbarkeit.
 
-###### Art. 90 Kernenergie[^53]*
+###### Art. 90 Kernenergie[^55]*
 
 Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
@@ -943,7 +951,7 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>4</sup> Abweichungen vom Grundsatz der Wirtschaftsfreiheit, insbesondere auch Massnahmen, die sich gegen den Wettbewerb richten, sind nur zulässig, wenn sie in der Bundesverfassung vorgesehen oder durch kantonale Regalrechte begründet sind.
 
-###### Art. 95 Privatwirtschaftliche Erwerbstätigkeit[^54]*
+###### Art. 95 Privatwirtschaftliche Erwerbstätigkeit[^56]*
 
 <sup>1</sup> Der Bund kann Vorschriften erlassen über die Ausübung der privatwirtschaftlichen Erwerbstätigkeit.
 
@@ -956,7 +964,7 @@ Zum Schutz der Volkswirtschaft, des Privateigentums und der Aktionärinnen und A
 - a. Die Generalversammlung stimmt jährlich über die Gesamtsumme aller Vergütungen (Geld und Wert der Sachleistungen) des Verwaltungsrates, der Geschäftsleitung und des Beirates ab. Sie wählt jährlich die Verwaltungsratspräsidentin oder den Verwaltungsratspräsidenten und einzeln die Mitglieder des Verwaltungsrates und des Vergütungsausschusses sowie die unabhängige Stimmrechtsvertreterin oder den unabhängigen Stimmrechtsvertreter. Die Pensionskassen stimmen im Interesse ihrer Versicherten ab und legen offen, wie sie gestimmt haben. Die Aktionärinnen und Aktionäre können elektronisch fernabstimmen; die Organ- und Depotstimmrechtsvertretung ist untersagt.
 - b. Die Organmitglieder erhalten keine Abgangs- oder andere Entschädigung, keine Vergütung im Voraus, keine Prämie für Firmenkäufe und -verkäufe und keinen zusätzlichen Berater- oder Arbeitsvertrag von einer anderen Gesellschaft der Gruppe. Die Führung der Gesellschaft kann nicht an eine juristische Person delegiert werden.
 - c. Die Statuten regeln die Höhe der Kredite, Darlehen und Renten an die Organmitglieder, deren Erfolgs- und Beteiligungspläne und deren Anzahl Mandate ausserhalb des Konzerns sowie die Dauer der Arbeitsverträge der Geschäftsleitungsmitglieder.
-- d. Widerhandlung gegen die Bestimmungen nach den Buchstaben a–c wird mit Freiheitsstrafe bis zu drei Jahren und Geldstrafe bis zu sechs Jahresvergütungen bestraft.[^55]
+- d. Widerhandlung gegen die Bestimmungen nach den Buchstaben a–c wird mit Freiheitsstrafe bis zu drei Jahren und Geldstrafe bis zu sechs Jahresvergütungen bestraft.[^57]
 
 ###### Art. 96 Wettbewerbspolitik
 
@@ -1015,13 +1023,13 @@ Er trifft Massnahmen:
 
 <sup>2</sup> In besonderen Fällen kann er Massnahmen treffen zum Schutz der inländischen Wirtschaft. Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
 
-###### Art. 102 Landesversorgung[^56]*
+###### Art. 102 Landesversorgung[^58]*
 
 <sup>1</sup> Der Bund stellt die Versorgung des Landes mit lebenswichtigen Gütern und Dienstleistungen sicher für den Fall machtpolitischer oder kriegerischer Bedrohungen sowie in schweren Mangellagen, denen die Wirtschaft nicht selbst zu begegnen vermag. Er trifft vorsorgliche Massnahmen.
 
 <sup>2</sup> Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
 
-###### Art. 103 Strukturpolitik[^57]*
+###### Art. 103 Strukturpolitik[^59]*
 
 Der Bund kann wirtschaftlich bedrohte Landesgegenden unterstützen sowie Wirtschaftszweige und Berufe fördern, wenn zumutbare Selbsthilfemassnahmen zur Sicherung ihrer Existenz nicht ausreichen. Er kann nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
 
@@ -1050,7 +1058,7 @@ Er richtet die Massnahmen so aus, dass die Landwirtschaft ihre multifunktionalen
 
 <sup>4</sup> Er setzt dafür zweckgebundene Mittel aus dem Bereich der Landwirtschaft und allgemeine Bundesmittel ein.
 
-###### Art. 104a[^58] Ernährungssicherheit
+###### Art. 104a[^60] Ernährungssicherheit
 
 Zur Sicherstellung der Versorgung der Bevölkerung mit Lebensmitteln schafft der Bund Voraussetzungen für:
 
@@ -1064,7 +1072,7 @@ Zur Sicherstellung der Versorgung der Bevölkerung mit Lebensmitteln schafft der
 
 Die Gesetzgebung über Herstellung, Einfuhr, Reinigung und Verkauf gebrannter Wasser ist Sache des Bundes. Der Bund trägt insbesondere den schädlichen Wirkungen des Alkoholkonsums Rechnung.
 
-###### Art. 106[^59] Geldspiele
+###### Art. 106[^61] Geldspiele
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die Geldspiele; er trägt dabei den Interessen der Kantone Rechnung.
 
@@ -1110,7 +1118,7 @@ Die Kantone sind zuständig für die Bewilligung und die Beaufsichtigung:
 
 <sup>2</sup> Er kann Vorschriften über die Allgemeinverbindlicherklärung von Rahmenmietverträgen erlassen. Solche dürfen nur allgemeinverbindlich erklärt werden, wenn sie begründeten Minderheitsinteressen sowie regionalen Verschiedenheiten angemessen Rechnung tragen und die Rechtsgleichheit nicht beeinträchtigen.
 
-###### Art. 110 Arbeit[^60]*
+###### Art. 110 Arbeit[^62]*
 
 <sup>1</sup>
 
@@ -1144,7 +1152,7 @@ Der Bund kann Vorschriften erlassen über:
 Er beachtet dabei folgende Grundsätze:
 
 - a. Die Versicherung ist obligatorisch.
-- a<sup>bis</sup>.[^61] Sie gewährt Geld- und Sachleistungen.
+- a<sup>bis</sup>.[^63] Sie gewährt Geld- und Sachleistungen.
 - b. Die Renten haben den Existenzbedarf angemessen zu decken.
 - c. Die Höchstrente beträgt maximal das Doppelte der Mindestrente.
 - d. Die Renten werden mindestens der Preisentwicklung angepasst.
@@ -1154,21 +1162,21 @@ Er beachtet dabei folgende Grundsätze:
 Die Versicherung wird finanziert:
 
 - a. durch Beiträge der Versicherten, wobei die Arbeitgeberinnen und Arbeitgeber für ihre Arbeitnehmerinnen und Arbeitnehmer die Hälfte der Beiträge bezahlen;
-- b.[^62] durch Leistungen des Bundes.
+- b.[^64] durch Leistungen des Bundes.
 
-<sup>4</sup> Die Leistungen des Bundes betragen höchstens die Hälfte der Ausgaben.[^63]
+<sup>4</sup> Die Leistungen des Bundes betragen höchstens die Hälfte der Ausgaben.[^65]
 
 <sup>5</sup> Die Leistungen des Bundes werden in erster Linie aus dem Reinertrag der Tabaksteuer, der Steuer auf gebrannten Wassern und der Abgabe aus dem Betrieb von Spielbanken gedeckt.
 
-<sup>6</sup> …[^64]
+<sup>6</sup> ...[^66]
 
-###### Art. 112a[^65] Ergänzungsleistungen
+###### Art. 112a[^67] Ergänzungsleistungen
 
 <sup>1</sup> Bund und Kantone richten Ergänzungsleistungen aus an Personen, deren Existenzbedarf durch die Leistungen der Alters-, Hinterlassenen- und Invalidenversicherung nicht gedeckt ist.
 
 <sup>2</sup> Das Gesetz legt den Umfang der Ergänzungsleistungen sowie die Aufgaben und Zuständigkeiten von Bund und Kantonen fest.
 
-###### Art. 112b[^66] Förderung der Eingliederung Invalider[^67]*
+###### Art. 112b[^68] Förderung der Eingliederung Invalider[^69]*
 
 <sup>1</sup> Der Bund fördert die Eingliederung Invalider durch die Ausrichtung von Geld- und Sachleistungen. Zu diesem Zweck kann er Mittel der Invalidenversicherung verwenden.
 
@@ -1176,13 +1184,13 @@ Die Versicherung wird finanziert:
 
 <sup>3</sup> Das Gesetz legt die Ziele der Eingliederung und die Grundsätze und Kriterien fest.
 
-###### Art. 112c[^68] Betagten- und Behindertenhilfe[^69]*
+###### Art. 112c[^70] Betagten- und Behindertenhilfe[^71]*
 
 <sup>1</sup> Die Kantone sorgen für die Hilfe und Pflege von Betagten und Behinderten zu Hause.
 
 <sup>2</sup> Der Bund unterstützt gesamtschweizerische Bestrebungen zu Gunsten Betagter und Behinderter. Zu diesem Zweck kann er Mittel aus der Alters-, Hinterlassenen- und Invalidenversicherung verwenden.
 
-###### Art. 113 Berufliche Vorsorge[^70]*
+###### Art. 113 Berufliche Vorsorge[^72]*
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die berufliche Vorsorge.
 
@@ -1238,7 +1246,7 @@ Bedürftige werden von ihrem Wohnkanton unterstützt. Der Bund regelt die Ausnah
 
 <sup>2</sup> Er kann die Kranken- und die Unfallversicherung allgemein oder für einzelne Bevölkerungsgruppen obligatorisch erklären.
 
-###### Art. 117a[^71] Medizinische Grundversorgung
+###### Art. 117a[^73] Medizinische Grundversorgung
 
 <sup>1</sup> Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für eine ausreichende, allen zugängliche medizinische Grundversorgung von hoher Qualität. Sie anerkennen und fördern die Hausarztmedizin als einen wesentlichen Bestandteil dieser Grundversorgung.
 
@@ -1261,11 +1269,11 @@ Er erlässt Vorschriften über:
 - b. die Bekämpfung übertragbarer, stark verbreiteter oder bösartiger Krankheiten von Menschen und Tieren;
 - c. den Schutz vor ionisierenden Strahlen.
 
-###### Art. 118a[^72] Komplementärmedizin
+###### Art. 118a[^74] Komplementärmedizin
 
 Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Berücksichtigung der Komplementärmedizin.
 
-###### Art. 118b[^73] Forschung am Menschen
+###### Art. 118b[^75] Forschung am Menschen
 
 <sup>1</sup> Der Bund erlässt Vorschriften über die Forschung am Menschen, soweit der Schutz seiner Würde und seiner Persönlichkeit es erfordert. Er wahrt dabei die Forschungsfreiheit und trägt der Bedeutung der Forschung für Gesundheit und Gesellschaft Rechnung.
 
@@ -1288,13 +1296,13 @@ Der Bund erlässt Vorschriften über den Umgang mit menschlichem Keim- und Erbgu
 
 - a. Alle Arten des Klonens und Eingriffe in das Erbgut menschlicher Keimzellen und Embryonen sind unzulässig.
 - b. Nichtmenschliches Keim- und Erbgut darf nicht in menschliches Keimgut eingebracht oder mit ihm verschmolzen werden.
-- c.[^74] Die Verfahren der medizinisch unterstützten Fortpflanzung dürfen nur angewendet werden, wenn die Unfruchtbarkeit oder die Gefahr der Übertragung einer schweren Krankheit nicht anders behoben werden kann, nicht aber um beim Kind bestimmte Eigenschaften herbeizuführen oder um Forschung zu betreiben; die Befruchtung menschlicher Eizellen ausserhalb des Körpers der Frau ist nur unter den vom Gesetz festgelegten Bedingungen erlaubt; es dürfen nur so viele menschliche Eizellen ausserhalb des Körpers der Frau zu Embryonen entwickelt werden, als für die medizinisch unterstützte Fortpflanzung notwendig sind.
+- c.[^76] Die Verfahren der medizinisch unterstützten Fortpflanzung dürfen nur angewendet werden, wenn die Unfruchtbarkeit oder die Gefahr der Übertragung einer schweren Krankheit nicht anders behoben werden kann, nicht aber um beim Kind bestimmte Eigenschaften herbeizuführen oder um Forschung zu betreiben; die Befruchtung menschlicher Eizellen ausserhalb des Körpers der Frau ist nur unter den vom Gesetz festgelegten Bedingungen erlaubt; es dürfen nur so viele menschliche Eizellen ausserhalb des Körpers der Frau zu Embryonen entwickelt werden, als für die medizinisch unterstützte Fortpflanzung notwendig sind.
 - d. Die Embryonenspende und alle Arten von Leihmutterschaft sind unzulässig.
 - e. Mit menschlichem Keimgut und mit Erzeugnissen aus Embryonen darf kein Handel getrieben werden.
 - f. Das Erbgut einer Person darf nur untersucht, registriert oder offenbart werden, wenn die betroffene Person zustimmt oder das Gesetz es vorschreibt.
 - g. Jede Person hat Zugang zu den Daten über ihre Abstammung.
 
-###### Art. 119a[^75] Transplantationsmedizin
+###### Art. 119a[^77] Transplantationsmedizin
 
 <sup>1</sup> Der Bund erlässt Vorschriften auf dem Gebiet der Transplantation von Organen, Geweben und Zellen. Er sorgt dabei für den Schutz der Menschenwürde, der Persönlichkeit und der Gesundheit.
 
@@ -1302,7 +1310,7 @@ Der Bund erlässt Vorschriften über den Umgang mit menschlichem Keim- und Erbgu
 
 <sup>3</sup> Die Spende von menschlichen Organen, Geweben und Zellen ist unentgeltlich. Der Handel mit menschlichen Organen ist verboten.
 
-###### Art. 120 Gentechnologie im Ausserhumanbereich[^76]*
+###### Art. 120 Gentechnologie im Ausserhumanbereich[^78]*
 
 <sup>1</sup> Der Mensch und seine Umwelt sind vor Missbräuchen der Gentechnologie geschützt.
 
@@ -1310,7 +1318,7 @@ Der Bund erlässt Vorschriften über den Umgang mit menschlichem Keim- und Erbgu
 
 ### 9. Abschnitt: Aufenthalt und Niederlassung von Ausländerinnen und Ausländern
 
-###### Art. 121 Gesetzgebung im Ausländer- und Asylbereich[^77]* [^78]
+###### Art. 121 Gesetzgebung im Ausländer- und Asylbereich[^79]* [^80]
 
 <sup>1</sup> Die Gesetzgebung über die Ein- und Ausreise, den Aufenthalt und die Niederlassung von Ausländerinnen und Ausländern sowie über die Gewährung von Asyl ist Sache des Bundes.
 
@@ -1321,15 +1329,15 @@ Der Bund erlässt Vorschriften über den Umgang mit menschlichem Keim- und Erbgu
 Sie verlieren unabhängig von ihrem ausländerrechtlichen Status ihr Aufenthaltsrecht sowie alle Rechtsansprüche auf Aufenthalt in der Schweiz, wenn sie:
 
 - a. wegen eines vorsätzlichen Tötungsdelikts, wegen einer Vergewaltigung oder eines anderen schweren Sexualdelikts, wegen eines anderen Gewaltdelikts wie Raub, wegen Menschenhandels, Drogenhandels oder eines Einbruchsdelikts rechtskräftig verurteilt worden sind; oder
-- b. missbräuchlich Leistungen der Sozialversicherungen oder der Sozialhilfe bezogen haben.[^79]
+- b. missbräuchlich Leistungen der Sozialversicherungen oder der Sozialhilfe bezogen haben.[^81]
 
-<sup>4</sup> Der Gesetzgeber umschreibt die Tatbestände nach Absatz 3 näher. Er kann sie um weitere Tatbestände ergänzen.[^80]
+<sup>4</sup> Der Gesetzgeber umschreibt die Tatbestände nach Absatz 3 näher. Er kann sie um weitere Tatbestände ergänzen.[^82]
 
-<sup>5</sup> Ausländerinnen und Ausländer, die nach den Absätzen 3 und 4 ihr Aufenthaltsrecht sowie alle Rechtsansprüche auf Aufenthalt in der Schweiz verlieren, sind von der zuständigen Behörde aus der Schweiz auszuweisen und mit einem Einreiseverbot von 5–15 Jahren zu belegen. Im Wiederholungsfall ist das Einreiseverbot auf 20 Jahre anzusetzen.[^81]
+<sup>5</sup> Ausländerinnen und Ausländer, die nach den Absätzen 3 und 4 ihr Aufenthaltsrecht sowie alle Rechtsansprüche auf Aufenthalt in der Schweiz verlieren, sind von der zuständigen Behörde aus der Schweiz auszuweisen und mit einem Einreiseverbot von 5–15 Jahren zu belegen. Im Wiederholungsfall ist das Einreiseverbot auf 20 Jahre anzusetzen.[^83]
 
-<sup>6</sup> Wer das Einreiseverbot missachtet oder sonstwie illegal in die Schweiz einreist, macht sich strafbar. Der Gesetzgeber erlässt die entsprechenden Bestimmungen.[^82]
+<sup>6</sup> Wer das Einreiseverbot missachtet oder sonstwie illegal in die Schweiz einreist, macht sich strafbar. Der Gesetzgeber erlässt die entsprechenden Bestimmungen.[^84]
 
-###### Art. 121a[^83] Steuerung der Zuwanderung[^84]*
+###### Art. 121a[^85] Steuerung der Zuwanderung[^86]*
 
 <sup>1</sup> Die Schweiz steuert die Zuwanderung von Ausländerinnen und Ausländern eigenständig.
 
@@ -1343,13 +1351,13 @@ Sie verlieren unabhängig von ihrem ausländerrechtlichen Status ihr Aufenthalts
 
 ### 10. Abschnitt: Zivilrecht, Strafrecht, Messwesen
 
-###### Art. 122[^85] Zivilrecht
+###### Art. 122[^87] Zivilrecht
 
 <sup>1</sup> Die Gesetzgebung auf dem Gebiet des Zivilrechts und des Zivilprozessrechts ist Sache des Bundes.
 
 <sup>2</sup> Für die Organisation der Gerichte und die Rechtsprechung in Zivilsachen sind die Kantone zuständig, soweit das Gesetz nichts anderes vorsieht.
 
-###### Art. 123[^86] Strafrecht
+###### Art. 123[^88] Strafrecht
 
 <sup>1</sup> Die Gesetzgebung auf dem Gebiet des Strafrechts und des Strafprozessrechts ist Sache des Bundes.
 
@@ -1361,9 +1369,9 @@ Der Bund kann Vorschriften zum Straf- und Massnahmenvollzug erlassen. Er kann de
 
 - a. für die Errichtung von Anstalten;
 - b. für Verbesserungen im Straf- und Massnahmenvollzug;
-- c. an Einrichtungen, die erzieherische Massnahmen an Kindern, Jugendlichen und jungen Erwachsenen vollziehen.[^87]
+- c. an Einrichtungen, die erzieherische Massnahmen an Kindern, Jugendlichen und jungen Erwachsenen vollziehen.[^89]
 
-###### Art. 123a[^88]
+###### Art. 123a[^90]
 
 <sup>1</sup> Wird ein Sexual- oder Gewaltstraftäter in den Gutachten, die für das Gerichtsurteil nötig sind, als extrem gefährlich erachtet und nicht therapierbar eingestuft, ist er wegen des hohen Rückfallrisikos bis an sein Lebensende zu verwahren. Frühzeitige Entlassung und Hafturlaub sind ausgeschlossen.
 
@@ -1371,11 +1379,11 @@ Der Bund kann Vorschriften zum Straf- und Massnahmenvollzug erlassen. Er kann de
 
 <sup>3</sup> Alle Gutachten zur Beurteilung der Sexual- und Gewaltstraftäter sind von mindestens zwei voneinander unabhängigen, erfahrenen Fachleuten unter Berücksichtigung aller für die Beurteilung wichtigen Grundlagen zu erstellen.
 
-###### Art. 123b[^89] Unverjährbarkeit der Strafverfolgung und der Strafe bei sexuellen und bei pornografischen Straftaten an Kindern vor der Pubertät
+###### Art. 123b[^91] Unverjährbarkeit der Strafverfolgung und der Strafe bei sexuellen und bei pornografischen Straftaten an Kindern vor der Pubertät
 
 Die Verfolgung sexueller oder pornografischer Straftaten an Kindern vor der Pubertät und die Strafe für solche Taten sind unverjährbar.
 
-###### Art. 123c[^90] Massnahme nach Sexualdelikten an Kindern oder an zum Widerstand unfähigen oder urteilsunfähigen Personen
+###### Art. 123c[^92] Massnahme nach Sexualdelikten an Kindern oder an zum Widerstand unfähigen oder urteilsunfähigen Personen
 
 Personen, die verurteilt werden, weil sie die sexuelle Unversehrtheit eines Kindes oder einer abhängigen Person beeinträchtigt haben, verlieren endgültig das Recht, eine berufliche oder ehrenamtliche Tätigkeit mit Minderjährigen oder Abhängigen auszuüben.
 
@@ -1389,7 +1397,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 ## 3. Kapitel: Finanzordnung
 
-###### Art. 126[^91] Haushaltführung
+###### Art. 126[^93] Haushaltführung
 
 <sup>1</sup> Der Bund hält seine Ausgaben und Einnahmen auf Dauer im Gleichgewicht.
 
@@ -1409,21 +1417,21 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>3</sup> Die interkantonale Doppelbesteuerung ist untersagt. Der Bund trifft die erforderlichen Massnahmen.
 
-###### Art. 128 Direkte Steuern[^92]*
+###### Art. 128 Direkte Steuern[^94]*
 
 <sup>1</sup>
 
 Der Bund kann eine direkte Steuer erheben:
 
 - a. von höchstens 11,5 Prozent auf dem Einkommen der natürlichen Personen;
-- b.[^93] von höchstens 8,5 Prozent auf dem Reinertrag der juristischen Personen;
-- c.[^94] …
+- b.[^95] von höchstens 8,5 Prozent auf dem Reinertrag der juristischen Personen;
+- c.[^96] ...
 
 <sup>2</sup> Der Bund nimmt bei der Festsetzung der Tarife auf die Belastung durch die direkten Steuern der Kantone und Gemeinden Rücksicht.
 
 <sup>3</sup> Bei der Steuer auf dem Einkommen der natürlichen Personen werden die Folgen der kalten Progression periodisch ausgeglichen.
 
-<sup>4</sup> Die Steuer wird von den Kantonen veranlagt und eingezogen. Vom Rohertrag der Steuer fallen ihnen mindestens 17 Prozent zu. Der Anteil kann bis auf 15 Prozent gesenkt werden, sofern die Auswirkungen des Finanzausgleichs dies erfordern.[^95]
+<sup>4</sup> Die Steuer wird von den Kantonen veranlagt und eingezogen. Vom Rohertrag der Steuer fallen ihnen mindestens 17 Prozent zu. Der Anteil kann bis auf 15 Prozent gesenkt werden, sofern die Auswirkungen des Finanzausgleichs dies erfordern.[^97]
 
 ###### Art. 129 Steuerharmonisierung
 
@@ -1433,19 +1441,19 @@ Der Bund kann eine direkte Steuer erheben:
 
 <sup>3</sup> Der Bund kann Vorschriften gegen ungerechtfertigte steuerliche Vergünstigungen erlassen.
 
-###### Art. 130[^96] Mehrwertsteuer[^97]*
+###### Art. 130[^98] Mehrwertsteuer[^99]*
 
 <sup>1</sup> Der Bund kann auf Lieferungen von Gegenständen und auf Dienstleistungen einschliesslich Eigenverbrauch sowie auf Einfuhren eine Mehrwertsteuer mit einem Normalsatz von höchstens 6,5 Prozent und einem reduzierten Satz von mindestens 2,0 Prozent erheben.
 
-<sup>2</sup> Das Gesetz kann für die Besteuerung der Beherbergungsleistungen einen Satz zwischen dem reduzierten Satz und dem Normalsatz festlegen.[^98]
+<sup>2</sup> Das Gesetz kann für die Besteuerung der Beherbergungsleistungen einen Satz zwischen dem reduzierten Satz und dem Normalsatz festlegen.[^100]
 
-<sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters-, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann in der Form eines Bundesgesetzes der Normalsatz um höchstens 1 Prozentpunkt und der reduzierte Satz um höchstens 0,3 Prozentpunkte erhöht werden.[^99]
+<sup>3</sup> Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters-, Hinterlassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann in der Form eines Bundesgesetzes der Normalsatz um höchstens 1 Prozentpunkt und der reduzierte Satz um höchstens 0,3 Prozentpunkte erhöht werden.[^101]
 
-<sup>3bis</sup> Zur Finanzierung der Eisenbahninfrastruktur werden die Sätze um 0,1 Prozentpunkte erhöht.[^100]
+<sup>3bis</sup> Zur Finanzierung der Eisenbahninfrastruktur werden die Sätze um 0,1 Prozentpunkte erhöht.[^102]
 
 <sup>4</sup> 5 Prozent des nicht zweckgebundenen Ertrags werden für die Prämienverbilligung in der Krankenversicherung zu Gunsten unterer Einkommensschichten verwendet, sofern nicht durch Gesetz eine andere Verwendung zur Entlastung unterer Einkommensschichten festgelegt wird.
 
-###### Art. 131 Besondere Verbrauchssteuern[^101]*
+###### Art. 131 Besondere Verbrauchssteuern[^103]*
 
 <sup>1</sup>
 
@@ -1462,9 +1470,9 @@ Der Bund kann besondere Verbrauchssteuern erheben auf:
 Er kann zudem erheben:
 
 - a. einen Zuschlag auf der Verbrauchssteuer auf allen Treibstoffen, ausser den Flugtreibstoffen;
-- b. eine Abgabe, wenn für das Motorfahrzeug andere Antriebsmittel als Treibstoffe nach Absatz 1 Buchstabe e verwendet werden.[^102]
+- b. eine Abgabe, wenn für das Motorfahrzeug andere Antriebsmittel als Treibstoffe nach Absatz 1 Buchstabe e verwendet werden.[^104]
 
-<sup>2bis</sup> Reichen die Mittel für die Erfüllung der in Artikel 87*b* vorgesehenen Aufgaben im Zusammenhang mit dem Luftverkehr nicht aus, so erhebt der Bund auf den Flugtreibstoffen einen Zuschlag auf der Verbrauchssteuer.[^103]
+<sup>2bis</sup> Reichen die Mittel für die Erfüllung der in Artikel 87*b* vorgesehenen Aufgaben im Zusammenhang mit dem Luftverkehr nicht aus, so erhebt der Bund auf den Flugtreibstoffen einen Zuschlag auf der Verbrauchssteuer.[^105]
 
 <sup>3</sup> Die Kantone erhalten 10 Prozent des Reinertrags aus der Besteuerung der gebrannten Wasser. Diese Mittel sind zur Bekämpfung der Ursachen und Wirkungen von Suchtproblemen zu verwenden.
 
@@ -1472,7 +1480,7 @@ Er kann zudem erheben:
 
 <sup>1</sup> Der Bund kann auf Wertpapieren, auf Quittungen von Versicherungsprämien und auf anderen Urkunden des Handelsverkehrs eine Stempelsteuer erheben; ausgenommen von der Stempelsteuer sind Urkunden des Grundstück- und Grundpfandverkehrs.
 
-<sup>2</sup> Der Bund kann auf dem Ertrag von beweglichem Kapitalvermögen, auf Lotteriegewinnen und auf Versicherungsleistungen eine Verrechnungssteuer erheben. Vom Steuerertrag fallen 10 Prozent den Kantonen zu.[^104]
+<sup>2</sup> Der Bund kann auf dem Ertrag von beweglichem Kapitalvermögen, auf Lotteriegewinnen und auf Versicherungsleistungen eine Verrechnungssteuer erheben. Vom Steuerertrag fallen 10 Prozent den Kantonen zu.[^106]
 
 ###### Art. 133 Zölle
 
@@ -1482,7 +1490,7 @@ Die Gesetzgebung über Zölle und andere Abgaben auf dem grenzüberschreitenden 
 
 Was die Bundesgesetzgebung als Gegenstand der Mehrwertsteuer, der besonderen Verbrauchssteuern, der Stempelsteuer und der Verrechnungssteuer bezeichnet oder für steuerfrei erklärt, dürfen die Kantone und Gemeinden nicht mit gleichartigen Steuern belasten.
 
-###### Art. 135[^105] Finanz- und Lastenausgleich
+###### Art. 135[^107] Finanz- und Lastenausgleich
 
 <sup>1</sup> Der Bund erlässt Vorschriften über einen angemessenen Finanz- und Lastenausgleich zwischen Bund und Kantonen sowie zwischen den Kantonen.
 
@@ -1516,11 +1524,11 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 ###### Art. 138 Volksinitiative auf Totalrevision der Bundesverfassung
 
-<sup>1</sup> 100 000 Stimmberechtigte können innert 18 Monaten seit der amtlichen Veröffentlichung ihrer Initiative eine Totalrevision der Bundesverfassung vorschlagen.[^106]
+<sup>1</sup> 100 000 Stimmberechtigte können innert 18 Monaten seit der amtlichen Veröffentlichung ihrer Initiative eine Totalrevision der Bundesverfassung vorschlagen.[^108]
 
 <sup>2</sup> Dieses Begehren ist dem Volk zur Abstimmung zu unterbreiten.
 
-###### Art. 139[^107] Volksinitiative auf Teilrevision der Bundesverfassung
+###### Art. 139[^109] Volksinitiative auf Teilrevision der Bundesverfassung
 
 <sup>1</sup> 100 000 Stimmberechtigte können innert 18 Monaten seit der amtlichen Veröffentlichung ihrer Initiative eine Teilrevision der Bundesverfassung verlangen.
 
@@ -1532,11 +1540,11 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 
 <sup>5</sup> Eine Initiative in der Form des ausgearbeiteten Entwurfs wird Volk und Ständen zur Abstimmung unterbreitet. Die Bundesversammlung empfiehlt die Initiative zur Annahme oder zur Ablehnung. Sie kann der Initiative einen Gegenentwurf gegenüberstellen.
 
-###### Art. 139a[^108]
+###### Art. 139a[^110]
 
-###### Art. 139b[^109] Verfahren bei Initiative und Gegenentwurf
+###### Art. 139b[^111] Verfahren bei Initiative und Gegenentwurf
 
-<sup>1</sup> Die Stimmberechtigten stimmen gleichzeitig über die Initiative und den Gegenentwurf ab.[^110]
+<sup>1</sup> Die Stimmberechtigten stimmen gleichzeitig über die Initiative und den Gegenentwurf ab.[^112]
 
 <sup>2</sup> Sie können beiden Vorlagen zustimmen. In der Stichfrage können sie angeben, welcher Vorlage sie den Vorrang geben, falls beide angenommen werden.
 
@@ -1557,15 +1565,15 @@ Volk und Ständen werden zur Abstimmung unterbreitet:
 Dem Volk werden zur Abstimmung unterbreitet:
 
 - a. die Volksinitiativen auf Totalrevision der Bundesverfassung;
-- a<sup>bis</sup>.[^111] …
-- b.[^112] die Volksinitiativen auf Teilrevision der Bundesverfassung in der Form der allgemeinen Anregung, die von der Bundesversammlung abgelehnt worden sind;
+- a<sup>bis</sup>.[^113] ...
+- b.[^114] die Volksinitiativen auf Teilrevision der Bundesverfassung in der Form der allgemeinen Anregung, die von der Bundesversammlung abgelehnt worden sind;
 - c. die Frage, ob eine Totalrevision der Bundesverfassung durchzuführen ist, bei Uneinigkeit der beiden Räte.
 
 ###### Art. 141 Fakultatives Referendum
 
 <sup>1</sup>
 
-Verlangen es 50 000 Stimmberechtigte oder acht Kantone innerhalb von 100 Tagen seit der amtlichen Veröffentlichung des Erlasses, so werden dem Volk zur Abstimmung vorgelegt:[^113]
+Verlangen es 50 000 Stimmberechtigte oder acht Kantone innerhalb von 100 Tagen seit der amtlichen Veröffentlichung des Erlasses, so werden dem Volk zur Abstimmung vorgelegt:[^115]
 
 - a. Bundesgesetze;
 - b. dringlich erklärte Bundesgesetze, deren Geltungsdauer ein Jahr übersteigt;
@@ -1574,11 +1582,11 @@ Verlangen es 50 000 Stimmberechtigte oder acht Kantone innerhalb von 100 Tagen s
   völkerrechtliche Verträge, die:
   - 1. unbefristet und unkündbar sind,
   - 2. den Beitritt zu einer internationalen Organisation vorsehen,
-  - 3.[^114] wichtige rechtsetzende Bestimmungen enthalten oder deren Umsetzung den Erlass von Bundesgesetzen erfordert.
+  - 3.[^116] wichtige rechtsetzende Bestimmungen enthalten oder deren Umsetzung den Erlass von Bundesgesetzen erfordert.
 
-<sup>2</sup> …[^115]
+<sup>2</sup> ...[^117]
 
-###### Art. 141a[^116] Umsetzung von völkerrechtlichen Verträgen
+###### Art. 141a[^118] Umsetzung von völkerrechtlichen Verträgen
 
 <sup>1</sup> Untersteht der Genehmigungsbeschluss eines völkerrechtlichen Vertrags dem obligatorischen Referendum, so kann die Bundesversammlung die Verfassungsänderungen, die der Umsetzung des Vertrages dienen, in den Genehmigungsbeschluss aufnehmen.
 
@@ -1691,9 +1699,9 @@ Die Bundesversammlung verfügt über Parlamentsdienste. Sie kann Dienststellen d
 Das Gesetz sieht Bestimmungen vor, um sicherzustellen, dass bei Uneinigkeit der Räte Beschlüsse zu Stande kommen über:
 
 - a. die Gültigkeit oder Teilungültigkeit einer Volksinitiative;
-- b.[^117] die Umsetzung einer vom Volk angenommenen Volksinitiative in Form der allgemeinen Anregung;
-- c.[^118] die Umsetzung eines vom Volk gutgeheissenen Bundesbeschlusses zur Einleitung einer Totalrevision der Bundesverfassung;
-- d. den Voranschlag oder einen Nachtrag.[^119]
+- b.[^119] die Umsetzung einer vom Volk angenommenen Volksinitiative in Form der allgemeinen Anregung;
+- c.[^120] die Umsetzung eines vom Volk gutgeheissenen Bundesbeschlusses zur Einleitung einer Totalrevision der Bundesverfassung;
+- d. den Voranschlag oder einen Nachtrag.[^121]
 
 ###### Art. 157 Gemeinsame Verhandlung
 
@@ -1723,9 +1731,9 @@ Der Zustimmung der Mehrheit der Mitglieder jedes der beiden Räte bedürfen jedo
 
 - a. die Dringlicherklärung von Bundesgesetzen;
 - b. Subventionsbestimmungen sowie Verpflichtungskredite und Zahlungsrahmen, die neue einmalige Ausgaben von mehr als 20 Millionen Franken oder neue wiederkehrende Ausgaben von mehr als 2 Millionen Franken nach sich ziehen;
-- c.[^120] die Erhöhung der Gesamtausgaben bei ausserordentlichem Zahlungsbedarf nach Artikel 126 Absatz 3.
+- c.[^122] die Erhöhung der Gesamtausgaben bei ausserordentlichem Zahlungsbedarf nach Artikel 126 Absatz 3.
 
-<sup>4</sup> Die Bundesversammlung kann die Beträge nach Absatz 3 Buchstabe b mit einer Verordnung der Teuerung anpassen.[^121]
+<sup>4</sup> Die Bundesversammlung kann die Beträge nach Absatz 3 Buchstabe b mit einer Verordnung der Teuerung anpassen.[^123]
 
 ###### Art. 160 Initiativrecht und Antragsrecht
 
@@ -1852,9 +1860,9 @@ Der Bundesrat ist die oberste leitende und vollziehende Behörde des Bundes.
 
 <sup>2</sup> Die Mitglieder des Bundesrates werden von der Bundesversammlung nach jeder Gesamterneuerung des Nationalrates gewählt.
 
-<sup>3</sup> Sie werden aus allen Schweizerbürgerinnen und Schweizerbürgern, welche als Mitglieder des Nationalrates wählbar sind, auf die Dauer von vier Jahren gewählt.[^122]
+<sup>3</sup> Sie werden aus allen Schweizerbürgerinnen und Schweizerbürgern, welche als Mitglieder des Nationalrates wählbar sind, auf die Dauer von vier Jahren gewählt.[^124]
 
-<sup>4</sup> Dabei ist darauf Rücksicht zu nehmen, dass die Landesgegenden und Sprachregionen angemessen vertreten sind.[^123]
+<sup>4</sup> Dabei ist darauf Rücksicht zu nehmen, dass die Landesgegenden und Sprachregionen angemessen vertreten sind.[^125]
 
 ###### Art. 176 Vorsitz
 
@@ -1949,7 +1957,7 @@ Der Bundesrat hat zudem folgende Aufgaben und Befugnisse:
 
 <sup>2</sup> Das Gesetz kann dem Bundesrat weitere Aufgaben und Befugnisse übertragen.
 
-## 4. Kapitel:[^124] Bundesgericht und andere richterliche Behörden
+## 4. Kapitel:[^126] Bundesgericht und andere richterliche Behörden
 
 ###### Art. 188 Stellung des Bundesgerichts
 
@@ -1972,7 +1980,7 @@ Das Bundesgericht beurteilt Streitigkeiten wegen Verletzung:
 - e. der Gemeindeautonomie und anderer Garantien der Kantone zu Gunsten von öffentlich-rechtlichen Körperschaften;
 - f. von eidgenössischen und kantonalen Bestimmungen über die politischen Rechte.
 
-<sup>1bis</sup> …[^125]
+<sup>1bis</sup> ...[^127]
 
 <sup>2</sup> Es beurteilt Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen.
 
@@ -1994,7 +2002,7 @@ Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen recht
 
 <sup>4</sup> Für offensichtlich unbegründete Beschwerden kann das Gesetz ein vereinfachtes Verfahren vorsehen.
 
-###### Art. 191a[^126] Weitere richterliche Behörden des Bundes
+###### Art. 191a[^128] Weitere richterliche Behörden des Bundes
 
 <sup>1</sup> Der Bund bestellt ein Strafgericht; dieses beurteilt erstinstanzlich Straffälle, die das Gesetz der Gerichtsbarkeit des Bundes zuweist. Das Gesetz kann weitere Zuständigkeiten des Bundesstrafgerichts begründen.
 
@@ -2046,7 +2054,7 @@ Die ganz oder teilweise revidierte Bundesverfassung tritt in Kraft, wenn sie von
 
 ## 2. Kapitel: Übergangsbestimmungen
 
-###### Art. 196 Übergangsbestimmungen gemäss Bundesbeschluss vom <br>18. Dezember 1998 über eine neue Bundesverfassung[^127]
+###### Art. 196 Übergangsbestimmungen gemäss Bundesbeschluss vom <br>18. Dezember 1998 über eine neue Bundesverfassung[^129]
 
 #### Übergangsbestimmung zu Art. 84 (Alpenquerender Transitverkehr)
 
@@ -2073,7 +2081,7 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 
 <sup>3</sup> Die Abgabesätze können in der Form eines Bundesgesetzes angepasst werden, sofern die Strassenverkehrskosten dies rechtfertigen.
 
-<sup>4</sup> Ausserdem kann der Bundesrat die Tarifkategorie ab 12 t nach Absatz 2 auf dem Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz vom 19. Dezember 1958[^128] anpassen.
+<sup>4</sup> Ausserdem kann der Bundesrat die Tarifkategorie ab 12 t nach Absatz 2 auf dem Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz vom 19. Dezember 1958[^130] anpassen.
 
 <sup>5</sup> Der Bundesrat bestimmt für Fahrzeuge, die nicht das ganze Jahr in der Schweiz im Verkehr stehen, entsprechend abgestufte Abgabesätze; er berücksichtigt den Erhebungsaufwand.
 
@@ -2081,19 +2089,19 @@ Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach d
 
 <sup>7</sup> Auf dem Weg der Gesetzgebung kann ganz oder teilweise auf diese Abgabe verzichtet werden.
 
-<sup>8</sup> Diese Bestimmung gilt bis zum Inkrafttreten des Schwerverkehrsabgabegesetzes vom 19. Dezember 1997[^129].
+<sup>8</sup> Diese Bestimmung gilt bis zum Inkrafttreten des Schwerverkehrsabgabegesetzes vom 19. Dezember 1997[^131].
 
-#### Übergangsbestimmungen zu Art. 86 (Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr), Art. 87 (Eisenbahnen und weitere Verkehrsträger) und Art. 87a (Eisenbahninfrastruktur)[^130]
+#### Übergangsbestimmungen zu Art. 86 (Verwendung von Abgaben für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr), Art. 87 (Eisenbahnen und weitere Verkehrsträger) und Art. 87a (Eisenbahninfrastruktur)[^132]
 
 <sup>1</sup> Die Eisenbahngrossprojekte umfassen die Neue Eisenbahn-Alpentransversale (NEAT), BAHN 2000, den Anschluss der Ost- und Westschweiz an das europäische Eisenbahn-Hochleistungsnetz sowie die Verbesserung des Lärmschutzes entlang der Eisenbahnstrecken durch aktive und passive Massnahmen.
 
-<sup>2</sup> Bis zum Abschluss von Verzinsung und Rückzahlung der Bevorschussung des Fonds nach Artikel 87*a* Absatz 2 werden die Mittel nach Artikel 86 Absatz 2 Buchstabe e statt dem Fonds nach Artikel 86 Absatz 2 der Spezialfinanzierung Strassenverkehr nach Artikel 86 Absatz 4 gutgeschrieben.[^131]
+<sup>2</sup> Bis zum Abschluss von Verzinsung und Rückzahlung der Bevorschussung des Fonds nach Artikel 87*a* Absatz 2 werden die Mittel nach Artikel 86 Absatz 2 Buchstabe e statt dem Fonds nach Artikel 86 Absatz 2 der Spezialfinanzierung Strassenverkehr nach Artikel 86 Absatz 4 gutgeschrieben.[^133]
 
-<sup>2bis</sup> Der Bundesrat kann die Mittel nach Absatz 2 bis zum 31. Dezember 2018 zur Finanzierung der Eisenbahninfrastruktur und anschliessend zur Verzinsung und zur Rückzahlung der Bevorschussung des Fonds nach Artikel 87*a* Absatz 2 verwenden. Die Mittel berechnen sich nach Artikel 86 Absatz 2 Buchstabe e.[^132]
+<sup>2bis</sup> Der Bundesrat kann die Mittel nach Absatz 2 bis zum 31. Dezember 2018 zur Finanzierung der Eisenbahninfrastruktur und anschliessend zur Verzinsung und zur Rückzahlung der Bevorschussung des Fonds nach Artikel 87*a* Absatz 2 verwenden. Die Mittel berechnen sich nach Artikel 86 Absatz 2 Buchstabe e.[^134]
 
-<sup>2ter</sup> Der Prozentsatz nach Artikel 86 Absatz 2 Buchstabe f gilt zwei Jahre nach Inkrafttreten dieser Bestimmung. Davor beträgt er 5 Prozent.[^133]
+<sup>2ter</sup> Der Prozentsatz nach Artikel 86 Absatz 2 Buchstabe f gilt zwei Jahre nach Inkrafttreten dieser Bestimmung. Davor beträgt er 5 Prozent.[^135]
 
-<sup>3</sup> Die Eisenbahngrossprojekte nach Absatz 1 werden über den Fonds nach Artikel 87*a* Absatz 2 finanziert.[^134]
+<sup>3</sup> Die Eisenbahngrossprojekte nach Absatz 1 werden über den Fonds nach Artikel 87*a* Absatz 2 finanziert.[^136]
 
 <sup>4</sup> Die vier Eisenbahngrossprojekte gemäss Absatz 1 werden in der Form von Bundesgesetzen beschlossen. Für jedes Grossprojekt als Ganzes sind Bedarf und Ausführungsreife nachzuweisen. Beim NEAT-Projekt bilden die einzelnen Bauphasen Bestandteil des Bundesgesetzes. Die Bundesversammlung bewilligt die erforderlichen Mittel mit Verpflichtungskrediten. Der Bundesrat genehmigt die Bauetappen und bestimmt den Zeitplan.
 
@@ -2117,116 +2125,120 @@ Bis zum Erlass einer Bundesgesetzgebung sind die Kantone zur gegenseitigen Anerk
 
 Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfassung bestehende Regelungen beibehalten, welche zur Sicherung der Existenz bedeutender Teile eines bestimmten Zweigs des Gastgewerbes die Eröffnung von Betrieben vom Bedürfnis abhängig machen.
 
-#### 8.[^135] …
+#### 8.[^137] ...
 
 #### Übergangsbestimmung zu Art. 110 Abs. 3 (Bundesfeiertag)
 
 <sup>1</sup> Bis zum Inkrafttreten der geänderten Bundesgesetzgebung regelt der Bundesrat die Einzelheiten.
 
-<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^136] nicht angerechnet.
+<sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^138] nicht angerechnet.
 
-#### 10.[^137] …
+#### 10.[^139] ...
 
 #### Übergangsbestimmung zu Art. 113 (Berufliche Vorsorge)
 
 Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die volle Beitragszeit verfügen, sollen je nach Höhe ihres Einkommens innert 10 bis 20 Jahren nach Inkrafttreten des Gesetzes den gesetzlich vorgeschriebenen Mindestschutz erhalten.
 
-#### 12.[^138] …
+#### 12.[^140] ...
 
-#### 13.[^139] Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
+#### 13.[^141] Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
 
 Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2035 befristet.
 
-#### 14.[^140] Übergangsbestimmung zu Art. 130 (Mehrwertsteuer)[^141]
+#### 14.[^142] Übergangsbestimmung zu Art. 130 (Mehrwertsteuer)[^143]
 
-<sup>1</sup> Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2035 befristet.[^142]
+<sup>1</sup> Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2035 befristet.[^144]
 
-<sup>2</sup> Zur Sicherung der Finanzierung der Invalidenversicherung hebt der Bundesrat die Mehrwertsteuersätze vom 1. Januar 2011 bis 31. Dezember 2017 wie folgt an: …
+<sup>2</sup> Zur Sicherung der Finanzierung der Invalidenversicherung hebt der Bundesrat die Mehrwertsteuersätze vom 1. Januar 2011 bis 31. Dezember 2017 wie folgt an: ...
 
-<sup>3</sup> Der Ertrag aus der Anhebung nach Absatz 2 wird vollumfänglich dem Ausgleichsfonds der Invalidenversicherung zugewiesen.[^143]
+<sup>3</sup> Der Ertrag aus der Anhebung nach Absatz 2 wird vollumfänglich dem Ausgleichsfonds der Invalidenversicherung zugewiesen.[^145]
 
-<sup>4</sup> Zur Sicherung der Finanzierung der Eisenbahninfrastruktur hebt der Bundesrat die Steuersätze nach Artikel 25 des Mehrwertsteuergesetzes vom 12. Juni 2009[^144] ab 1. Januar 2018 um 0,1 Prozentpunkt an, im Fall einer Verlängerung der Frist gemäss Absatz 1 bis längstens 31. Dezember 2030.[^145]
+<sup>4</sup> Zur Sicherung der Finanzierung der Eisenbahninfrastruktur hebt der Bundesrat die Steuersätze nach Artikel 25 des Mehrwertsteuergesetzes vom 12. Juni 2009[^146] ab 1. Januar 2018 um 0,1 Prozentpunkt an, im Fall einer Verlängerung der Frist gemäss Absatz 1 bis längstens 31. Dezember 2030.[^147]
 
-<sup>5</sup> Der Ertrag aus der Anhebung nach Absatz 4 wird vollumfänglich dem Fonds nach Artikel 87*a* zugewiesen.[^146]
+<sup>5</sup> Der Ertrag aus der Anhebung nach Absatz 4 wird vollumfänglich dem Fonds nach Artikel 87*a* zugewiesen.[^148]
 
-#### 15.[^147] …
+#### 15.[^149] ...
 
-#### 16.[^148] …
+#### 16.[^150] ...
 
-###### Art. 197[^149] Übergangsbestimmungen nach Annahme der Bundesverfassung vom 18. April 1999
+###### Art. 197[^151] Übergangsbestimmungen nach Annahme der Bundesverfassung vom 18. April 1999
 
 #### Beitritt der Schweiz zur UNO
 
 <sup>1</sup> Die Schweiz tritt der Organisation der Vereinten Nationen bei.
 
-<sup>2</sup> Der Bundesrat wird ermächtigt, an den Generalsekretär der Organisation der Vereinten Nationen (UNO) ein Gesuch der Schweiz um Aufnahme in diese Organisation und eine Erklärung zur Erfüllung der in der UN-Charta[^150] enthaltenen Verpflichtungen zu richten.
+<sup>2</sup> Der Bundesrat wird ermächtigt, an den Generalsekretär der Organisation der Vereinten Nationen (UNO) ein Gesuch der Schweiz um Aufnahme in diese Organisation und eine Erklärung zur Erfüllung der in der UN-Charta[^152] enthaltenen Verpflichtungen zu richten.
 
-#### 2.[^151] Übergangsbestimmung zu Art. 62 (Schulwesen)
+#### 2.[^153] Übergangsbestimmung zu Art. 62 (Schulwesen)
 
-Die Kantone übernehmen ab Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003[^152] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen die bisherigen Leistungen der Invalidenversicherung an die Sonderschulung (einschliesslich der heilpädagogischen Früherziehung gemäss Art. 19 des BG vom 19. Juni 1959[^153] über die Invalidenversicherung), bis sie über kantonal genehmigte Sonderschulkonzepte verfügen, mindestens jedoch während drei Jahren.
+Die Kantone übernehmen ab Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003[^154] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen die bisherigen Leistungen der Invalidenversicherung an die Sonderschulung (einschliesslich der heilpädagogischen Früherziehung gemäss Art. 19 des BG vom 19. Juni 1959[^155] über die Invalidenversicherung), bis sie über kantonal genehmigte Sonderschulkonzepte verfügen, mindestens jedoch während drei Jahren.
 
-#### 3.[^154] Übergangsbestimmung zu Art. 83 (Nationalstrassen)
+#### 3.[^156] Übergangsbestimmung zu Art. 83 (Nationalstrassen)
 
-Die Kantone erstellen die im Bundesbeschluss vom 21. Juni 1960[^155] über das Nationalstrassennetz aufgeführten Nationalstrassen (Stand bei Inkrafttreten des BB vom 3. Okt. 2003[^156] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen) nach den Vorschriften und unter der Oberaufsicht des Bundes fertig. Bund und Kantone tragen die Kosten gemeinsam. Der Kostenanteil der einzelnen Kantone richtet sich nach ihrer Belastung durch die Nationalstrassen, nach ihrem Interesse an diesen Strassen und nach ihrer finanziellen Leistungsfähigkeit.
+Die Kantone erstellen die im Bundesbeschluss vom 21. Juni 1960[^157] über das Nationalstrassennetz aufgeführten Nationalstrassen (Stand bei Inkrafttreten des BB vom 3. Okt. 2003[^158] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen) nach den Vorschriften und unter der Oberaufsicht des Bundes fertig. Bund und Kantone tragen die Kosten gemeinsam. Der Kostenanteil der einzelnen Kantone richtet sich nach ihrer Belastung durch die Nationalstrassen, nach ihrem Interesse an diesen Strassen und nach ihrer finanziellen Leistungsfähigkeit.
 
-#### 4.[^157] Übergangsbestimmung zu Art. 112b (Förderung der Eingliederung Invalider)
+#### 4.[^159] Übergangsbestimmung zu Art. 112b (Förderung der Eingliederung Invalider)
 
-Die Kantone übernehmen ab Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003[^158] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen die bisherigen Leistungen der Invalidenversicherung an Anstalten, Werkstätten und Wohnheime, bis sie über genehmigte Behindertenkonzepte verfügen, welche auch die Gewährung kantonaler Beiträge an Bau und Betrieb von Institutionen mit ausserkantonalen Platzierungen regeln, mindestens jedoch während drei Jahren.
+Die Kantone übernehmen ab Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003[^160] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen die bisherigen Leistungen der Invalidenversicherung an Anstalten, Werkstätten und Wohnheime, bis sie über genehmigte Behindertenkonzepte verfügen, welche auch die Gewährung kantonaler Beiträge an Bau und Betrieb von Institutionen mit ausserkantonalen Platzierungen regeln, mindestens jedoch während drei Jahren.
 
-#### 5.[^159] Übergangsbestimmung zu Art. 112c (Betagten- und Behindertenhilfe)
+#### 5.[^161] Übergangsbestimmung zu Art. 112c (Betagten- und Behindertenhilfe)
 
-Die bisherigen Leistungen gemäss Artikel 101<sup>bis</sup> des Bundesgesetzes vom 20. Dezember 1946[^160] über die Alters- und Hinterlassenenversicherung an die Hilfe und Pflege zu Hause für Betagte und Behinderte werden durch die Kantone weiter ausgerichtet bis zum Inkrafttreten einer kantonalen Finanzierungsregelung für die Hilfe und Pflege zu Hause.
+Die bisherigen Leistungen gemäss Artikel 101<sup>bis</sup> des Bundesgesetzes vom 20. Dezember 1946[^162] über die Alters- und Hinterlassenenversicherung an die Hilfe und Pflege zu Hause für Betagte und Behinderte werden durch die Kantone weiter ausgerichtet bis zum Inkrafttreten einer kantonalen Finanzierungsregelung für die Hilfe und Pflege zu Hause.
 
-#### 7.[^161] Übergangsbestimmung zu Art. 120 (Gentechnologie im Ausserhumanbereich)
+#### 7.[^163] Übergangsbestimmung zu Art. 120 (Gentechnologie im Ausserhumanbereich)
 
 Die schweizerische Landwirtschaft bleibt für die Dauer von fünf Jahren nach Annahme dieser Verfassungsbestimmung gentechnikfrei. Insbesondere dürfen weder eingeführt noch in Verkehr gebracht werden:
 
 - a. gentechnisch veränderte vermehrungsfähige Pflanzen, Pflanzenteile und Saatgut, welche für die landwirtschaftliche, gartenbauliche oder forstwirtschaftliche Anwendung in der Umwelt bestimmt sind;
 - b. gentechnisch veränderte Tiere, welche für die Produktion von Lebensmitteln und anderen landwirtschaftlichen Erzeugnissen bestimmt sind.
 
-#### 8.[^162] Übergangsbestimmung zu Art. 121 (Aufenthalt und Niederlassung von Ausländerinnen und Ausländern)
+#### 8.[^164] Übergangsbestimmung zu Art. 121 (Aufenthalt und Niederlassung von Ausländerinnen und Ausländern)
 
 Der Gesetzgeber hat innert fünf Jahren seit Annahme von Artikel 121 Absätze 3–6 durch Volk und Stände die Tatbestände nach Artikel 121 Absatz 3 zu definieren und zu ergänzen und die Strafbestimmungen bezüglich illegaler Einreise nach Artikel 121 Absatz 6 zu erlassen.
 
-#### 9.[^163] Übergangsbestimmungen zu Art. 75b (Zweitwohnungen)
+#### 9.[^165] Übergangsbestimmungen zu Art. 75b (Zweitwohnungen)
 
 <sup>1</sup> Tritt die entsprechende Gesetzgebung nach Annahme von Artikel 75*b* nicht innerhalb von zwei Jahren in Kraft, so erlässt der Bundesrat die nötigen Ausführungsbestimmungen über Erstellung, Verkauf und Registrierung im Grundbuch durch Verordnung.
 
 <sup>2</sup> Baubewilligungen für Zweitwohnungen, die zwischen dem 1. Januar des auf die Annahme von Artikel 75*b* folgenden Jahres und dem Inkrafttreten der Ausführungsbestimmungen erteilt werden, sind nichtig.
 
-#### 10.[^164] Übergangsbestimmung zu Art. 95 Abs. 3
+#### 10.[^166] Übergangsbestimmung zu Art. 95 Abs. 3
 
 Bis zum Inkrafttreten der gesetzlichen Bestimmungen erlässt der Bundesrat innerhalb eines Jahres nach Annahme von Artikel 95 Absatz 3 durch Volk und Stände die erforderlichen Ausführungsbestimmungen.
 
-#### 11.[^165] Übergangsbestimmung zu Art. 121a (Steuerung der Zuwanderung)
+#### 11.[^167] Übergangsbestimmung zu Art. 121a (Steuerung der Zuwanderung)
 
 <sup>1</sup> Völkerrechtliche Verträge, die Artikel 121*a* widersprechen, sind innerhalb von drei Jahren nach dessen Annahme durch Volk und Stände neu zu verhandeln und anzupassen.
 
 <sup>2</sup> Ist die Ausführungsgesetzgebung zu Artikel 121*a* drei Jahre nach dessen Annahme durch Volk und Stände noch nicht in Kraft getreten, so erlässt der Bundesrat auf diesen Zeitpunkt hin die Ausführungsbestimmungen vorübergehend auf dem Verordnungsweg.
 
-Datum des Inkrafttretens: 1. Januar 2000[^166]
+#### 12.[^168] Übergangsbestimmung zu Art. 10a <br>(Verbot der Verhüllung des eigenen Gesichts)
+
+Die Ausführungsgesetzgebung zu Artikel 10*a* ist innert zweier Jahre nach dessen Annahme durch Volk und Stände zu erarbeiten.
+
+Datum des Inkrafttretens: 1. Januar 2000[^169]
 
 # Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
 II
 
-<sup>1</sup> Die Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874[^167] wird aufgehoben.
+<sup>1</sup> Die Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874[^170] wird aufgehoben.
 
 <sup>2</sup> Die folgenden Bestimmungen der Bundesverfassung, die in Gesetzesrecht zu überführen sind, gelten weiter bis zum Inkrafttreten der entsprechenden gesetzlichen Bestimmungen:
 
-a. Art. 32<sup>quater</sup> Abs. 6*[^168]*
+a. Art. 32<sup>quater</sup> Abs. 6*[^171]*
 
 Das Hausieren mit geistigen Getränken sowie ihr Verkauf im Umherziehen sind untersagt.
 
-b. Art. 36<sup>quinquies</sup> Abs. 1 erster Satz, 2 zweiter–letzter Satz und 4 zweiter Satz*[^169]*
+b. Art. 36<sup>quinquies</sup> Abs. 1 erster Satz, 2 zweiter–letzter Satz und 4 zweiter Satz*[^172]*
 
-<sup>1</sup> Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter Klasse auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu einem Gesamtgewicht von je 3,5 Tonnen eine jährliche Abgabe von 40 Franken. …
+<sup>1</sup> Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter Klasse auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu einem Gesamtgewicht von je 3,5 Tonnen eine jährliche Abgabe von 40 Franken. ...
 
-<sup>2</sup> … Der Bundesrat kann bestimmte Fahrzeuge von der Abgabe befreien und Sonderregelungen treffen, insbesondere für Fahrten im Grenzbereich. Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein und überwachen die Einhaltung der Vorschriften bei allen Fahrzeugen.
+<sup>2</sup> ... Der Bundesrat kann bestimmte Fahrzeuge von der Abgabe befreien und Sonderregelungen treffen, insbesondere für Fahrten im Grenzbereich. Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein und überwachen die Einhaltung der Vorschriften bei allen Fahrzeugen.
 
-<sup>4</sup> … Das Gesetz kann die Abgabe auf weitere Fahrzeugkategorien, die nicht der Schwerverkehrsabgabe unterstehen, ausdehnen.
+<sup>4</sup> ... Das Gesetz kann die Abgabe auf weitere Fahrzeugkategorien, die nicht der Schwerverkehrsabgabe unterstehen, ausdehnen.
 
-c. Art. 121<sup>bis</sup> Abs. 1, 2 und Abs. 3 erster und zweiter Satz*[^170]*
+c. Art. 121<sup>bis</sup> Abs. 1, 2 und Abs. 3 erster und zweiter Satz*[^173]*
 
 <sup>1</sup> Beschliesst die Bundesversammlung einen Gegenentwurf, so werden den Stimmberechtigten auf dem gleichen Stimmzettel drei Fragen vorgelegt. Jeder Stimmberechtigte kann uneingeschränkt erklären:
 
@@ -2236,7 +2248,7 @@ c. Art. 121<sup>bis</sup> Abs. 1, 2 und Abs. 3 erster und zweiter Satz*[^170]*
 
 <sup>2</sup> Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen fallen ausser Betracht.
 
-<sup>3</sup> Werden sowohl das Volksbegehren als auch der Gegenentwurf angenommen, so entscheidet das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage mehr Volks- und mehr Standesstimmen erzielt. …
+<sup>3</sup> Werden sowohl das Volksbegehren als auch der Gegenentwurf angenommen, so entscheidet das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage mehr Volks- und mehr Standesstimmen erzielt. ...
 
 III
 
@@ -3180,6 +3192,8 @@ Gesetze
 - – Inhalt 164
 - – Rechtsgleichheit 8
 - – Vollzug 182
+
+**Gesichtsverhüllung**, Verbot 10*a*
 
 **Gestaltungsfreiheit** der Kantone 46
 
@@ -4505,6 +4519,8 @@ Verhandlungen
 - – der Räte 156, 157
 - – Verhandlungsfähigkeit der Räte 159
 
+**Verhüllung** des Gesichts 10*a*
+
 **Verkauf** gebrannter Wasser 105
 
 Verkehr
@@ -4819,27 +4835,27 @@ Zuständigkeiten
 
 [^1]: Angenommen in der Volksabstimmung vom 18. April 1999 (BB vom 18. Dez. 1998, BRB vom 11. Aug. 1999 – AS 1999 2556; BBl 1997 I 1, 1999 162 5986).
 [^2]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^3]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
-[^4]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 12. Febr. 2017 (BB vom 30. Sept. 2016, BRB vom 13. April 2017 – AS 2017 2643; BBl 2015 769 1327, 2017 3387).
-[^5]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^6]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^7]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^3]: Angenommen in der Volksabstimmung vom 7. März 2021, in Kraft seit 7. März 2021 (BB vom 19. Juni 2020, BRB vom 31. Mai 2021 – AS 2021 310; BBl 2017 6447; 2019 2913; 2020 5507; 2021 1185).
+[^4]: * Mit Übergangsbestimmung.
+[^5]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+[^6]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 12. Febr. 2017 (BB vom 30. Sept. 2016, BRB vom 13. April 2017 – AS 2017 2643; BBl 2015 769 1327, 2017 3387).
+[^7]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^8]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^9]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^10]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^11]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^12]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^13]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^14]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^15]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^16]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^17]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^18]: Berichtigt von der Redaktionskommission der BVers, Art. 58 Abs. 1 ParlG (SR 171.10).
-[^19]: * Mit Übergangsbestimmung.
-[^20]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^21]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^13]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^14]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^15]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^16]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^17]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^18]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^19]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^20]: Berichtigt von der Redaktionskommission der BVers, Art. 58 Abs. 1 ParlG (SR 171.10).
+[^21]: * Mit Übergangsbestimmung.
 [^22]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^23]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^23]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^24]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 [^25]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 [^26]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
@@ -4851,139 +4867,142 @@ Zuständigkeiten
 [^32]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 [^33]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 [^34]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^35]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 23. Sept. 2012 (BB vom 15. März 2012, BRB vom 29. Jan. 2013 – AS 2013 435; BBl 2009 613, 2010 1, 2012 3443 6899, 2013 1135).
-[^36]: Angenommen in der Volksabstimmung vom 29. Nov. 2009, in Kraft seit 29. Nov. 2009 (BB vom 12. Juni 2009, BRB vom 5. Mai 2010 – AS 2010 2161; BBl 2008 6851 7603, 2009 4381, 2010 3437).
-[^37]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^38]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
-[^39]: * Mit Übergangsbestimmung.
-[^40]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^41]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^42]: * Mit Übergangsbestimmung.
-[^43]: * Mit Übergangsbestimmung.
-[^44]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^45]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^46]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018, Abs. 2 Bst. g und 3 Bst. g in in Kraft seit 1. Jan. 2020 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^47]: * Mit Übergangsbestimmung.
-[^48]: * Mit Übergangsbestimmung.
-[^49]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^35]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^36]: Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 21. Mai 2006 (BB vom 16. Dez. 2005, BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^37]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 23. Sept. 2012 (BB vom 15. März 2012, BRB vom 29. Jan. 2013 – AS 2013 435; BBl 2009 613, 2010 1, 2012 3443 6899, 2013 1135).
+[^38]: Angenommen in der Volksabstimmung vom 29. Nov. 2009, in Kraft seit 29. Nov. 2009 (BB vom 12. Juni 2009, BRB vom 5. Mai 2010 – AS 2010 2161; BBl 2008 6851 7603, 2009 4381, 2010 3437).
+[^39]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^40]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
+[^41]: * Mit Übergangsbestimmung.
+[^42]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^43]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^44]: * Mit Übergangsbestimmung.
+[^45]: * Mit Übergangsbestimmung.
+[^46]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^47]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^48]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018, Abs. 2 Bst. g und 3 Bst. g in in Kraft seit 1. Jan. 2020 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^49]: * Mit Übergangsbestimmung.
 [^50]: * Mit Übergangsbestimmung.
-[^51]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^52]: Angenommen in der Volksabstimmung vom 23. Sept. 2018, in Kraft seit 23. Sept. 2018 (BB vom 13. März 2018, BRB vom 27. Jan. 2019 – AS 2019 525; BBl 2016 1791, 2017 5901, 2018 1859, 2019 1311).
-[^53]: * Mit Übergangsbestimmung.
-[^54]: * Mit Übergangsbestimmung.
-[^55]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 – AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
+[^51]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^52]: * Mit Übergangsbestimmung.
+[^53]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^54]: Angenommen in der Volksabstimmung vom 23. Sept. 2018, in Kraft seit 23. Sept. 2018 (BB vom 13. März 2018, BRB vom 27. Jan. 2019 – AS 2019 525; BBl 2016 1791, 2017 5901, 2018 1859, 2019 1311).
+[^55]: * Mit Übergangsbestimmung.
 [^56]: * Mit Übergangsbestimmung.
-[^57]: * Mit Übergangsbestimmung.
-[^58]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 24. Sept. 2017 (BB vom 14. März 2017, BRB vom 30. Nov. 2017 – AS 2017 6735; BBl 2014 6135, 2015 5753, 2017 2495 7829).
-[^59]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 29. Sept. 2011, BRB vom 20. Juni 2012 – AS 2012 3629; BBl 2009 7019, 2010 7961, 2012 6623).
-[^60]: * Mit Übergangsbestimmung.
-[^61]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^62]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^57]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 – AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
+[^58]: * Mit Übergangsbestimmung.
+[^59]: * Mit Übergangsbestimmung.
+[^60]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 24. Sept. 2017 (BB vom 14. März 2017, BRB vom 30. Nov. 2017 – AS 2017 6735; BBl 2014 6135, 2015 5753, 2017 2495 7829).
+[^61]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 29. Sept. 2011, BRB vom 20. Juni 2012 – AS 2012 3629; BBl 2009 7019, 2010 7961, 2012 6623).
+[^62]: * Mit Übergangsbestimmung.
 [^63]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^64]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^64]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^65]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^66]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^67]: * Mit Übergangsbestimmung.
+[^66]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^67]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^68]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^69]: * Mit Übergangsbestimmung.
-[^70]: * Mit Übergangsbestimmung.
-[^71]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 18. Mai 2014 (BB vom 19. Sept. 2013, BRB vom 18. Aug. 2014 – AS 2014 2769; BBl 2010 2939, 2011 7553, 2013 7347, 2014 6349).
-[^72]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 17. Mai 2009 (BB vom 3. Okt. 2008, BRB vom 21. Okt. 2009 – AS 2009 5325; BBl 2005 6001, 2006 7591, 2008 8229, 2009 7539).
-[^73]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 7. März 2010 (BB vom 25. Sept. 2009, BRB vom 15. April 2010 – AS 2010 1569; BBl 2007 6713, 2009 6649, 2010 2625).
-[^74]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 14. Juni 2015 (BB vom 12. Dez. 2014, BRB vom 21. Aug. 2015 – AS 2015 2887; BBl 2013 5853, 2014 9675, 2015 6313).
-[^75]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 26. Juni 1998, BRB vom 23. März 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768).
-[^76]: * Mit Übergangsbestimmung.
-[^77]: * Mit Übergangsbestimmung.
-[^78]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
-[^79]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^80]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^70]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^71]: * Mit Übergangsbestimmung.
+[^72]: * Mit Übergangsbestimmung.
+[^73]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 18. Mai 2014 (BB vom 19. Sept. 2013, BRB vom 18. Aug. 2014 – AS 2014 2769; BBl 2010 2939, 2011 7553, 2013 7347, 2014 6349).
+[^74]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 17. Mai 2009 (BB vom 3. Okt. 2008, BRB vom 21. Okt. 2009 – AS 2009 5325; BBl 2005 6001, 2006 7591, 2008 8229, 2009 7539).
+[^75]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 7. März 2010 (BB vom 25. Sept. 2009, BRB vom 15. April 2010 – AS 2010 1569; BBl 2007 6713, 2009 6649, 2010 2625).
+[^76]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 14. Juni 2015 (BB vom 12. Dez. 2014, BRB vom 21. Aug. 2015 – AS 2015 2887; BBl 2013 5853, 2014 9675, 2015 6313).
+[^77]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 26. Juni 1998, BRB vom 23. März 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768).
+[^78]: * Mit Übergangsbestimmung.
+[^79]: * Mit Übergangsbestimmung.
+[^80]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
 [^81]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
 [^82]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^83]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
-[^84]: * Mit Übergangsbestimmung.
-[^85]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
-[^86]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. April 2003 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 – AS 2002 3148; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
-[^87]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^88]: Angenommen in der Volksabstimmung vom 8. Febr. 2004, in Kraft seit 8. Febr. 2004 (BB vom 20. Juni 2003, BRB vom 21. April 2004 – AS 2004 2341; BBl 2000 3336, 2001 3433, 2003 4434, 2004 2199).
-[^89]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 30. Nov. 2008 (BB vom 13. Juni 2008, BRB vom 23. Jan. 2009 – AS 2009 471; BBl 2006 3657, 2007 5369, 2008 5245, 2009 605).
-[^90]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 18. Mai 2014 (BRB vom 20. Febr. 2014 – AS 2014 2771; BBl 2009 7021, 2011 4435, 2012 8819, 2014 6349 1779).
-[^91]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-[^92]: * Mit Übergangsbestimmung.
-[^93]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^94]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^95]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^96]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^97]: * Mit Übergangsbestimmung.
-[^98]: Vom 1. Jan. 2018 bis längstens zum 31. Dez. 2027 beträgt der Sondersatz für Beherbergungsleistungen 3,7 % (Art. 25 Abs. 4 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).
-[^99]: Vom 1. Jan. 2018 bis längstens zum 31. Dez. 2030 betragen die Mehrwertsteuersätze 7,7 % (Normalsatz) und 2,5 % (ermässigter Satz) (Art. 25 Abs. 1 und 2 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).
-[^100]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^101]: * Mit Übergangsbestimmung.
-[^102]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^103]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^104]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^105]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^106]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^107]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^108]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Dieser Art. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
-[^109]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Abs. 2 und 3 in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Abs. 1 in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
-[^110]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^111]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Dieser Bst. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
+[^83]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^84]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^85]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
+[^86]: * Mit Übergangsbestimmung.
+[^87]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+[^88]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. April 2003 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 – AS 2002 3148; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+[^89]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^90]: Angenommen in der Volksabstimmung vom 8. Febr. 2004, in Kraft seit 8. Febr. 2004 (BB vom 20. Juni 2003, BRB vom 21. April 2004 – AS 2004 2341; BBl 2000 3336, 2001 3433, 2003 4434, 2004 2199).
+[^91]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 30. Nov. 2008 (BB vom 13. Juni 2008, BRB vom 23. Jan. 2009 – AS 2009 471; BBl 2006 3657, 2007 5369, 2008 5245, 2009 605).
+[^92]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 18. Mai 2014 (BRB vom 20. Febr. 2014 – AS 2014 2771; BBl 2009 7021, 2011 4435, 2012 8819, 2014 6349 1779).
+[^93]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^94]: * Mit Übergangsbestimmung.
+[^95]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^96]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^97]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^98]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^99]: * Mit Übergangsbestimmung.
+[^100]: Vom 1. Jan. 2018 bis längstens zum 31. Dez. 2027 beträgt der Sondersatz für Beherbergungsleistungen 3,7 % (Art. 25 Abs. 4 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).
+[^101]: Vom 1. Jan. 2018 bis längstens zum 31. Dez. 2030 betragen die Mehrwertsteuersätze 7,7 % (Normalsatz) und 2,5 % (ermässigter Satz) (Art. 25 Abs. 1 und 2 des Mehrwertsteuergesetzes vom 12. Juni 2009 – SR 641.20).
+[^102]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^103]: * Mit Übergangsbestimmung.
+[^104]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^105]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^106]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^107]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^108]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^109]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^110]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Dieser Art. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
+[^111]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Abs. 2 und 3 in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Abs. 1 in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
 [^112]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^113]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^114]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^115]: Aufgehoben in der Volksabstimmung vom 9. Febr. 2003, mit Wirkung seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^113]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Dieser Bst. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
+[^114]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^115]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
 [^116]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^117]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^118]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^119]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Bst. a und d in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^120]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-[^121]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-[^122]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
-[^123]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
-[^124]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
-[^125]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Dieser Abs. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
-[^126]: Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit 1. April 2003 und die Abs. 2 und 3 seit 1. Sept. 2005 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 und 2. März 2005 – AS 2002 3148, 2005 1475; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2004 4787).
-[^127]: Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
-[^128]: SR 741.01
-[^129]: SR 641.81
-[^130]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^131]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^117]: Aufgehoben in der Volksabstimmung vom 9. Febr. 2003, mit Wirkung seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^118]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^119]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^120]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^121]: Angenommen in der Volksabstimmung vom 9. Febr. 2003, Bst. a und d in Kraft seit 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^122]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^123]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 2. Dez. 2001 (BB vom 22. Juni 2001, BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^124]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
+[^125]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Jan. 2000 (BB vom 9. Okt. 1998, BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
+[^126]: Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+[^127]: Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept. 2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Dieser Abs. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
+[^128]: Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit 1. April 2003 und die Abs. 2 und 3 seit 1. Sept. 2005 (BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 24. Sept. 2002 und 2. März 2005 – AS 2002 3148, 2005 1475; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2004 4787).
+[^129]: Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
+[^130]: SR 741.01
+[^131]: SR 641.81
 [^132]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
 [^133]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^134]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^135]: Art. 106 hat seit dem 11. März 2012 eine neue Fassung.
-[^136]: SR 822.11
-[^137]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^138]: Art. 126 hat seit dem 2. Dez. 2001 eine neue Fassung.
-[^139]: Angenommen in der Volksabstimmung vom 4. März 2018, in Kraft seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
-[^140]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^141]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
-[^142]: Angenommen in der Volksabstimmung vom 4. März 2018, in Kraft seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
+[^134]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^135]: Angenommen in der Volksabstimmung vom 12. Febr. 2017, in Kraft seit 1. Jan. 2018 (BB vom 30. Sept. 2016, BRB vom 10. Nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^136]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^137]: Art. 106 hat seit dem 11. März 2012 eine neue Fassung.
+[^138]: SR 822.11
+[^139]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^140]: Art. 126 hat seit dem 2. Dez. 2001 eine neue Fassung.
+[^141]: Angenommen in der Volksabstimmung vom 4. März 2018, in Kraft seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
+[^142]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
 [^143]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
-[^144]: SR 641.20
-[^145]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^146]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^147]: Aufgehoben in der Volksabstimmung vom 4. März 2018, mit Wirkung seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
-[^148]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^149]: Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
-[^150]: SR 0.120
-[^151]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^152]: AS 2007 5765
-[^153]: SR 831.20
-[^154]: Art. 83 hat heute eine neue Fassung. Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^155]: SR 725.113.11
-[^156]: AS 2007 5765
-[^157]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^144]: Angenommen in der Volksabstimmung vom 4. März 2018, in Kraft seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
+[^145]: Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
+[^146]: SR 641.20
+[^147]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^148]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^149]: Aufgehoben in der Volksabstimmung vom 4. März 2018, mit Wirkung seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
+[^150]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^151]: Angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit 3. März 2002 (BB vom 5. Okt. 2001, BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
+[^152]: SR 0.120
+[^153]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^154]: AS 2007 5765
+[^155]: SR 831.20
+[^156]: Art. 83 hat heute eine neue Fassung. Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^157]: SR 725.113.11
 [^158]: AS 2007 5765
 [^159]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^160]: SR 831.10
-[^161]: Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005 (BB vom 17. Juni 2005, BRB vom 19. Jan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061).
-[^162]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^163]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
-[^164]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 – AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
-[^165]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
-[^166]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
-[^167]: [BS 1 3; AS 1949 1511, 1951 606, 1957 1027, 1958 362 768 770, 1959 224 912, 1961 476, 1962 749 1637 1804, 1964 97, 1966 1672, 1969 1249, 1970 1649, 1971 325 905 907, 1972 1481 1484, 1973 429 1051 1455, 1974 721, 1975 1205, 1976 713 715 2003, 1977 807 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150, 151 658 659 1025 1026 1648, 1987 282 1125, 1988 352, 1991 246 247 1122, 1992 1578 1579, 1993 3040 3041, 1994 258 263 265 267 1096 1097 1099 1101, 1995 1455, 1996 1490 1491 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^168]: Art. 105
-[^169]: Art. 86 Abs. 2
-[^170]: Siehe heute: Art. 139b
+[^160]: AS 2007 5765
+[^161]: Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^162]: SR 831.10
+[^163]: Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 27. Nov. 2005 (BB vom 17. Juni 2005, BRB vom 19. Jan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061).
+[^164]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010 (BB vom 18. Juni 2010, BRB 17. März 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^165]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 11. März 2012 (BB vom 17. Juni 2011, BRB vom 20. Juni 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
+[^166]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 3. März 2013 (BRB vom 15. Nov. 2012 und 30. April 2013 – AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
+[^167]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 9. Febr. 2014 (BB vom 27. Sept. 2013, BRB vom 13. Mai 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
+[^168]: Angenommen in der Volksabstimmung vom 7. März 2021, in Kraft seit 7. März 2021 (BB vom 19. Juni 2020, BRB vom 31. Mai 2021 – AS 2021 310; BBl 2017 6447; 2019 2913; 2020 5507; 2021 1185).
+[^169]: BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
+[^170]: [BS 1 3; AS 1949 1511, 1951 606, 1957 1027, 1958 362 768 770, 1959 224 912, 1961 476, 1962 749 1637 1804, 1964 97, 1966 1672, 1969 1249, 1970 1649, 1971 325 905 907, 1972 1481 1484, 1973 429 1051 1455, 1974 721, 1975 1205, 1976 713 715 2003, 1977 807 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150, 151 658 659 1025 1026 1648, 1987 282 1125, 1988 352, 1991 246 247 1122, 1992 1578 1579, 1993 3040 3041, 1994 258 263 265 267 1096 1097 1099 1101, 1995 1455, 1996 1490 1491 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^171]: Art. 105
+[^172]: Art. 86 Abs. 2
+[^173]: Siehe heute: Art. 139b
