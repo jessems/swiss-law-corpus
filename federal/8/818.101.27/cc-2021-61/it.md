@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinanza del 27 gennaio 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210225/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210225-it-xml-1.xml"
+version: "2021-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210308/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210308-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>il coronavirus (COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 27 gennaio 2021 (Stato 25 febbraio 2021)
+del 27 gennaio 2021 (Stato 8 marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -236,7 +236,7 @@ Allegato 1
 
 (art. 2 cpv. 2)
 
-# Elenchi degli Stati e delle regioni con rischio elevato di contagio<sup>[^13]</sup>
+# Elenchi degli Stati e delle regioni con rischio elevato di contagio[^13]
 
 ## 1. Stati e regioni
 
@@ -244,9 +244,15 @@ Albania
 
 Andorra
 
+Antigua e Barbuda
+
 Bahrein
 
+Barbados
+
 Brasile
+
+Cile
 
 Emirati Arabi Uniti
 
@@ -256,13 +262,21 @@ Irlanda
 
 Israele
 
+Kuwait
+
 Lettonia
 
 Libano
 
 Lituania
 
+Lussemburgo
+
+Maldive
+
 Malta
+
+Moldova
 
 Monaco
 
@@ -270,13 +284,19 @@ Montenegro
 
 Paesi Bassi
 
+Perù
+
 Portogallo
+
+Repubblica Ceca
+
+Regno Unito
+
+Saint Vincent e Grenadine
 
 San Marino
 
-Santa-Lucia
-
-Saint Vincent e Grenadine
+Santa Lucia
 
 Seicelle
 
@@ -292,13 +312,9 @@ Spagna
 
 Sudafrica
 
-Repubblica Ceca
-
-Regno Unito
-
 Stati Uniti
 
-## 2. Regioni degli Stati limitrofi
+### 2. Regioni degli Stati limitrofi
 
 Regioni in Francia:
 
@@ -313,15 +329,23 @@ Regioni in Francia:
 
 Regioni in Italia:
 
+- – Regione Abruzzo
+- – Regione Campania
 - – Regione Emilia Romagna
 - – Regione Friuli Venezia Giulia
+- – Regione Liguria
 - – Regione Marche
+- – Regione Molise
 - – Regione Puglia
+- – Regione Toscana
 - – Regione Umbria
 
 Regioni in Austria:
 
+- – Land Bassa Austria
+- – Land Carinzia
 - – Land Salisburgo
+- – Land Stiria
 
 Allegato 2
 
