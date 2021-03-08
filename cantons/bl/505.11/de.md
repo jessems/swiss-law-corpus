@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "505.11"
 title: "Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2021-02-12"
-source: "https://www.lexfind.ch/tolv/199243/de"
+version: "2021-03-09"
+source: "https://www.lexfind.ch/tolv/200538/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33308"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über Härtefallmassnahmen für Unternehmen im
 Zusammenhang mit Covid-19 (Härtefallverordnung BL)
-Vom 26. Januar 2021 (Stand 12. Februar 2021)
+Vom 26. Januar 2021 (Stand 9. März 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -98,12 +98,12 @@ und einer branchenspezifischen Fixkostenquote gemäss Anhang 1.
 4
 Es gelten die Mindestanforderungen und Höchstgrenzen gemäss Art. 2–4
 und Art. 8 Abs. 2 und 4 der Covid-19-Härtefallverordnung des Bundes.
-§ 5
-Vermögens- und Kapitalsituation
+§ 4a *
+Branchenzugehörigkeit
 1
-In Bezug auf Art. 4 Abs. 1 der Covid-19-Härtefallverordnung des Bundes gilt
-für Rückerstattungen oder für Darlehen an Eigentümer oder an ausländische
-Gruppengesellschaften eine Wesentlichkeitsgrenze von maximal 10 % des Afonds-perdu-Beitrags, jedoch maximal CHF 10'000.–.
+Die Branchenzugehörigkeit des antragstellenden Unternehmens richtet sich
+nach dem Eintrag im Betriebs- und Unternehmensregister (BUR) des Bundesamtes für Statistik.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.006
@@ -112,6 +112,17 @@ GS 2021.006
 
 505.11
 
+§ 4b *
+Erhöhung des maximalen Beitrags
+1
+Eine Erhöhung des maximalen Beitrags gemäss Art. 8 Abs. 2bis der Covid-19Härtefallverordnung des Bundes ist nur möglich, wenn das antragstellende Unternehmen in einem Sanierungskonzept über 4 Jahre aufzeigen kann, dass
+das Unternehmen gewinnbringend betrieben werden kann.
+§ 5
+Vermögens- und Kapitalsituation
+1
+In Bezug auf Art. 4 Abs. 1 der Covid-19-Härtefallverordnung des Bundes gilt
+für Rückerstattungen oder für Darlehen an Eigentümer oder an ausländische
+Gruppengesellschaften eine Wesentlichkeitsgrenze von maximal 10 % des Afonds-perdu-Beitrags. *
 § 6
 Verbürgte Bankkredite
 1
@@ -136,6 +147,14 @@ e.
 Der Zinssatz für den durch den Kanton besicherten Teil des Kredits beträgt grundsätzlich 0 %. Er wird durch den Kanton jährlich überprüft und
 in Anlehnung an die Zinssätze des Bundes für die Covid-19 Überbrückungskredite festgelegt.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.006
+
+4
+
+505.11
+
 3 Verfahren
 § 7
 Zuständigkeiten
@@ -154,17 +173,7 @@ die Ergreifung geeigneter Massnahmen zur Wiedereinbringung des Forderungsbetrags
 f.
 die periodische Information des Regierungsrats über die genehmigten
 und abgelehnten Gesuche.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2021.006
-
-4
-
-505.11
-
 2
-
 Die Standortförderung und die Finanzverwaltung werden insbesondere unterstützt von der kantonalen Steuerverwaltung, vom Kantonalen Amt für Industrie,
 Gewerbe und Arbeit, vom Betreibungs- und Konkursamt sowie von der Eidgenössischen Steuerverwaltung (Hauptabteilung Mehrwertsteuer) für Abklärungen und Datenbekanntgaben im Rahmen der Gesuchsprüfung und der Missbrauchsbekämpfung.
 3
@@ -190,6 +199,14 @@ Frist zur Gesuchseinreichung
 1
 Gesuche können bis spätestens 30. September 2021 eingereicht werden.
 Verspätet eingereichte Gesuche werden ohne weitere Begründung abgelehnt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.006
+
+5
+
+505.11
+
 § 10
 Einzureichende Unterlagen
 1
@@ -206,17 +223,7 @@ e.
 AHV-Jahresdeklaration 2019;
 f.
 aktuelles BVG-Prämienkonto.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2021.006
-
-5
-
-505.11
-
 2
-
 Unternehmen, welche Härtefallmassnahmen im Sinne von § 4 dieser Verordnung beantragen, haben folgende Unterlagen einzureichen:
 a.
 Unterlagen gemäss Abs. 1;
@@ -251,11 +258,6 @@ Innert 10 Tagen kann bei der Standortförderung eine beschwerdefähige Verfügun
 Gegen die Verfügung kann innert 10 Tagen, vom Empfang der Verfügung an
 gerechnet beim Regierungsrat schriftlich und begründet Beschwerde erhoben
 werden.
-§ 12
-Anspruch auf die finanzielle Unterstützung
-1
-Es besteht kein Anspruch auf eine finanzielle Unterstützung im Sinne dieser
-Verordnung.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -265,6 +267,11 @@ GS 2021.006
 
 505.11
 
+§ 12
+Anspruch auf die finanzielle Unterstützung
+1
+Es besteht kein Anspruch auf eine finanzielle Unterstützung im Sinne dieser
+Verordnung.
 § 13
 Rückforderung von Härtefallhilfen
 1
@@ -346,6 +353,46 @@ eingefügt
 
 GS 2021.013
 
+09.03.2021
+
+09.03.2021
+
+§ 4a
+
+eingefügt
+
+GS 2021.025
+
+09.03.2021
+
+09.03.2021
+
+§ 4b
+
+eingefügt
+
+GS 2021.025
+
+09.03.2021
+
+09.03.2021
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2021.025
+
+09.03.2021
+
+09.03.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.025
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.006
@@ -395,6 +442,36 @@ geändert
 
 GS 2021.013
 
+§ 4a
+
+09.03.2021
+
+09.03.2021
+
+eingefügt
+
+GS 2021.025
+
+§ 4b
+
+09.03.2021
+
+09.03.2021
+
+eingefügt
+
+GS 2021.025
+
+§ 5 Abs. 1
+
+09.03.2021
+
+09.03.2021
+
+geändert
+
+GS 2021.025
+
 Anhang 1
 
 12.02.2021
@@ -404,6 +481,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2021.013
+
+Anhang 1
+
+09.03.2021
+
+09.03.2021
+
+Inhalt geändert
+
+GS 2021.025
 
 Anhang 2
 
@@ -421,7 +508,7 @@ GS 2021.006
 
 1
 
-Anhang 1 zu SGS 505.11, Stand 12.02.2021
+Anhang 1 zu SGS 505.11, Stand 09.03.2021
 
 Anhang 1: Fixkostenquoten nach Branchen gemäss
 Bundesamt für Statistik
@@ -551,7 +638,7 @@ Herstellung von Datenverarbeitungsgeräten, elektronischen und optischen Erzeugn
 
 2
 
-Anhang 1 zu SGS 505.11, Stand 12.02.2021
+Anhang 1 zu SGS 505.11, Stand 09.03.2021
 27
 
 Herstellung von elektrischen Ausrüstungen
@@ -707,7 +794,7 @@ Gastronomie
 
 3
 
-Anhang 1 zu SGS 505.11, Stand 12.02.2021
+Anhang 1 zu SGS 505.11, Stand 09.03.2021
 58
 
 Verlagswesen
@@ -744,6 +831,24 @@ Erbringung von Dienstleistungen der Informationstechnologie
 Informationsdienstleistungen
 
 25,8 %
+
+64
+
+Erbringung von Finanzdienstleistungen
+
+31,4 % *
+
+65
+
+Versicherungen, Rückversicherungen und Pensionskassen (ohne Sozialversicherung)
+
+31,4 % *
+
+66
+
+Mit Finanz- und Versicherungsdienstleistungen verbundene Tätigkeiten
+
+31,4 % *
 
 68
 
@@ -823,6 +928,9 @@ Gebäudebetreuung; Garten- und Landschaftsbau
 
 23,4 %
 
+4
+
+Anhang 1 zu SGS 505.11, Stand 09.03.2021
 82
 
 Erbringung von wirtschaftlichen Dienstleistungen für
@@ -836,6 +944,12 @@ Erziehung und Unterricht
 
 45,7 %
 
+86
+
+Gesundheitswesen
+
+34,8 % *
+
 87
 
 Heime (ohne Erholungs- und Ferienheime)
@@ -848,9 +962,6 @@ Sozialwesen (ohne Heime)
 
 41,7 %
 
-4
-
-Anhang 1 zu SGS 505.11, Stand 12.02.2021
 90
 
 Kreative, künstlerische und unterhaltende Tätigkeiten
@@ -895,6 +1006,9 @@ Erbringung von sonstigen überwiegend persönlichen
 Dienstleistungen
 
 30,9 %
+
+* Für diese Branchen liegen keine statistischen Werte vor. Die Quoten wurden
+anhand vergleichbarer Branchen approximiert.
 
 1
 
