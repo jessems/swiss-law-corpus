@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.65"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien"
 lang: "fr"
-version: "2020-09-11"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.65/versions/6587/show_as_json"
+version: "2021-03-09"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.65/versions/6788/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32560"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (MEM COVID-19)
 
-du 05.05.2020 (version entrée en vigueur le 11.09.2020)
+du 05.05.2020 (version entrée en vigueur le 09.03.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -114,6 +114,22 @@ Arrête:
 
 <sup>4</sup> En remplissant la formule de demande, les requérants autorisent le SG-DEE à échanger toutes les données contenues dans leurs demandes avec d'autres autorités publiques (fédérales, cantonales et communales) qu'ils délient de leur secret de fonction, bancaire et fiscal, en relation avec le traitement de ces données.
 
+###### Art. 4a Prolongation de la contribution à fonds perdu
+
+<sup>1</sup> En complément aux articles 3 et 4 ci-avant, les conditions d'octroi et les modalités de traitement des demandes de contributions en raison de la prolongation sont les suivantes:
+
+- a) étendue de l'aide pour 2021: l'Etat prend en charge 50 % des pertes publicitaires par rapport à l'exercice 2019 pour la même période, compensées par d'éventuels revenus supplémentaires dus à une hausse des abonnements;
+- b) demande unique: un bénéficiaire ne peut formuler qu'une seule demande pour l'ensemble des titres qu'il fait paraître et distribue sur le territoire cantonal;
+- c) délai de dépôt des demandes: les demandes doivent être déposées au plus tard
+  -  jusqu'au 30 avril 2021 pour le 1<sup>er</sup> trimestre 2021;
+  -  jusqu'au 31 juillet 2021 pour le 2<sup>e</sup> trimestre 2021;
+  -  jusqu'au 31 octobre 2021 pour le 3<sup>e</sup> trimestre 2021;
+  -  jusqu'au 31 janvier 2022 pour le 4<sup>e</sup> trimestre 2021.
+
+<sup>2</sup> Ces conditions d'octroi et modalités s'appliquent aussi bien pour la presse écrite que pour les médias radiodiffusés et télédiffusés.
+
+<sup>3</sup> En fonction de l'évolution des situations épidémique et économique et de la levée de l'état extraordinaire au sens de l'article 117 Cst., le Conseil d'Etat se réserve d'interrompre la mesure ou d'abroger les chiffres 2, 3 et/ou 4 de l'alinéa 1 let. c du présent article.
+
 ###### Art. 5 Divers
 
 <sup>1</sup> Il n'existe pas de droit à l'obtention de l'aide financière.
@@ -126,6 +142,8 @@ Arrête:
 
 <sup>2</sup> A défaut d'approbation par le Grand Conseil, elle expire au terme du délai d'une année prévu par l'article 117 Cst.
 
+<sup>3</sup> Les alinéas 1 et 2 du présent article s'appliquent à l'article 4a de la présente ordonnance à compter de l'entrée en vigueur des modifications y liées.
+
 2020_051
 
 # Tableau des modifications – Par date d'adoption
@@ -134,10 +152,14 @@ Arrête:
 |---|---|---|---|---|
 | 05.05.2020 | Acte | acte de base | 08.05.2020 | 2020_051 |
 | 01.09.2020 | Art. 6 | introduit | 11.09.2020 | 2020_106 |
+| 09.03.2021 | Art. 4a | introduit | 09.03.2021 | 2021_032 |
+| 09.03.2021 | Art. 6 al. 3 | introduit | 09.03.2021 | 2021_032 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 05.05.2020 | 08.05.2020 | 2020_051 |
+| Art. 4a | introduit | 09.03.2021 | 09.03.2021 | 2021_032 |
 | Art. 6 | introduit | 01.09.2020 | 11.09.2020 | 2020_106 |
+| Art. 6 al. 3 | introduit | 09.03.2021 | 09.03.2021 | 2021_032 |
