@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/5"
 title: "Verordnung zum Spezialfonds Härtefallunterstützungen für Unternehmen im Zusammenhang mit der Covid-19-Pandemie"
 lang: "de"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/195145/de"
+version: "2021-03-09"
+source: "https://www.lexfind.ch/tolv/200508/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33135"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VIII A/61/5
 Verordnung zum Spezialfonds Härtefallunterstützungen
 für Unternehmen im Zusammenhang mit der Covid-19Pandemie
 (kantonale Härtefallverordnung, kHFV)
-Vom 22. Dezember 2020 (Stand 1. Februar 2021)
+Vom 22. Dezember 2020 (Stand 9. März 2021)
 
 Der Regierungsrat,
 gestützt auf die Covid-19-Härtefallverordnung1),
@@ -37,7 +37,7 @@ b.
 spätestens seit dem 1. Oktober 2020 ihren Sitz im Kanton Glarus
 haben;
 c. *
-im Kanton Glarus eine operative Geschäftstätigkeit ausüben, sodass ein signifikanter Lohnkostenanteil im Kanton Glarus anfällt;
+……
 d. *
 keine substantiellen Betreibungen aufweisen;
 e. *
@@ -83,29 +83,28 @@ ist. *
 
 Art. 3
 
-Beitragsart und -höhe
+Unterstützungsbeiträge *
 
-Die Unterstützung wird in Form nicht rückzahlbarer Beiträge im Rahmen
-der bei Eintritt der Rechtskraft der jeweiligen Entscheide verfügbaren Mittel
-gewährt. *
+Die Unterstützungsbeiträge sollen die ungedeckten Fixkosten abgelten und
+werden in Form nicht rückzahlbarer Beiträge im Rahmen der bei Eintritt der
+Rechtskraft der jeweiligen Entscheide verfügbaren Mittel gewährt. *
 2
 Die Berechnung des individuellen Härtefallbeitrags (H) richtet sich nach folgender Formel (in Franken), wobei höchstens der jeweils tiefste Betrag zur
 Auszahlung gelangt:
 1
 
-H = 0.5 (A1 + A2) - B - C - D - E ≤ 0.05 (A1 + A2) ≤ 500 000 ≤
-40 000 pro VZÄ
+H = 0.5 (A1 + A2) - B - C - D - E ≤ 0.1 (A1 + A2) ≤ 750 000 ≤ 80 000 pro VZÄ
 *
 2a
 Für Unternehmen nach Artikel 5b Covid-19-Härtefallverordnung gilt folgende Formel (in Franken), wobei höchstens der jeweils tiefste Betrag zur
 Auszahlung gelangt:
-H = 0.5 (A1 + A2) ≤ 0.025 (A1 + A2) ≤ 250 000 ≤ 20 000 pro VZÄ
+H = 0.025 (A1 + A2) ≤ 750 000 ≤ 40 000 pro VZÄ
 *
 2b
 Unter den Voraussetzungen nach Artikel 8 Absatz 2 bis Covid-19-Härtefallverordnung gilt folgende Formel (in Franken), wobei höchstens der jeweils
 tiefste Betrag zur Auszahlung gelangt:
 H = 0.5 (A1 + A2) - B - C - D - E - F ≤ 0.1 (A1 + A2) ≤ 1 500 000 ≤
-40 000 pro VZÄ
+80 000 pro VZÄ
 *
 3
 Für die Formeln in den Absätzen 2–2b gilt: *
@@ -131,8 +130,8 @@ VZÄ: * Vollzeitäquivalent.
 
 VIII A/61/5
 Für Unternehmen, welche bereits vor dem 18. Januar 2021 von einer behördlichen Schliessung betroffen wurden und diese Massnahme besonders
-hart trifft, kann der Wert pro VZÄ bis höchstens 40 000 und der Beitragssatz
-bis zehn Prozent erhöht werden. *
+hart trifft, kann abweichend von Absatz 2a der Wert pro VZÄ bis höchstens
+80 000 und der Beitragssatz bis zwanzig Prozent erhöht werden. *
 5
 Es besteht weder Anspruch auf Unterstützung noch auf vollständige Ausschöpfung des sich nach diesem Artikel ergebenden Beitrags. *
 4a
@@ -210,10 +209,11 @@ Art. 6
 
 Missbrauchbekämpfung
 
-Der Kanton führt Stichproben durch, namentlich zur Mittelverwendung
-nach Artikel 6 Covid-19-Härtefallverordnung.
+Die kantonale Finanzkontrolle führt laufend Stichproben durch. Sie kann
+Hilfspersonen beiziehen. Dabei überprüft sie die Gesuchunterlagen vertieft
+und namentlich auch die Mittelverwendung nach Artikel 6 Covid-19-Härtefallverordnung. *
 2
-Der Kanton kann Beiträge zurückfordern, namentlich wenn:
+Sie kann Beiträge zurückfordern, namentlich wenn: *
 a.
 sich Gesuchangaben als unrichtig oder unvollständig erweisen;
 b.
@@ -450,6 +450,96 @@ geändert
 
 SBE 2021 04
 
+09.03.2021
+
+09.03.2021
+
+Art. 2 Abs. 1, c.
+
+aufgehoben
+
+SBE 2021 07
+
+09.03.2021
+
+09.03.2021
+
+Art. 3
+
+Sachüberschrift geänd.
+
+SBE 2021 07
+
+09.03.2021
+
+09.03.2021
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2021 07
+
+09.03.2021
+
+09.03.2021
+
+Art. 3 Abs. 2
+
+geändert
+
+SBE 2021 07
+
+09.03.2021
+
+09.03.2021
+
+Art. 3 Abs. 2a
+
+geändert
+
+SBE 2021 07
+
+09.03.2021
+
+09.03.2021
+
+Art. 3 Abs. 2b
+
+geändert
+
+SBE 2021 07
+
+09.03.2021
+
+09.03.2021
+
+Art. 3 Abs. 4a
+
+geändert
+
+SBE 2021 07
+
+09.03.2021
+
+09.03.2021
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2021 07
+
+09.03.2021
+
+09.03.2021
+
+Art. 6 Abs. 2
+
+geändert
+
+SBE 2021 07
+
 5
 
 VIII A/61/5
@@ -474,6 +564,16 @@ Art. 2 Abs. 1, c.
 geändert
 
 SBE 2021 04
+
+Art. 2 Abs. 1, c.
+
+09.03.2021
+
+09.03.2021
+
+aufgehoben
+
+SBE 2021 07
 
 Art. 2 Abs. 1, d.
 
@@ -515,6 +615,16 @@ eingefügt
 
 SBE 2021 04
 
+Art. 3
+
+09.03.2021
+
+09.03.2021
+
+Sachüberschrift geänd.
+
+SBE 2021 07
+
 Art. 3 Abs. 1
 
 01.02.2021
@@ -524,6 +634,16 @@ Art. 3 Abs. 1
 geändert
 
 SBE 2021 04
+
+Art. 3 Abs. 1
+
+09.03.2021
+
+09.03.2021
+
+geändert
+
+SBE 2021 07
 
 Art. 3 Abs. 2
 
@@ -535,7 +655,37 @@ geändert
 
 SBE 2021 04
 
+Art. 3 Abs. 2
+
+09.03.2021
+
+09.03.2021
+
+geändert
+
+SBE 2021 07
+
 Art. 3 Abs. 2a
+
+01.02.2021
+
+01.02.2021
+
+eingefügt
+
+SBE 2021 04
+
+Art. 3 Abs. 2a
+
+09.03.2021
+
+09.03.2021
+
+geändert
+
+SBE 2021 07
+
+Art. 3 Abs. 2b
 
 01.02.2021
 
@@ -547,13 +697,13 @@ SBE 2021 04
 
 Art. 3 Abs. 2b
 
-01.02.2021
+09.03.2021
 
-01.02.2021
+09.03.2021
 
-eingefügt
+geändert
 
-SBE 2021 04
+SBE 2021 07
 
 Art. 3 Abs. 3
 
@@ -625,6 +775,16 @@ eingefügt
 
 SBE 2021 04
 
+Art. 3 Abs. 4a
+
+09.03.2021
+
+09.03.2021
+
+geändert
+
+SBE 2021 07
+
 Art. 3 Abs. 5
 
 01.02.2021
@@ -674,5 +834,25 @@ Art. 5 Abs. 3
 geändert
 
 SBE 2021 04
+
+Art. 6 Abs. 1
+
+09.03.2021
+
+09.03.2021
+
+geändert
+
+SBE 2021 07
+
+Art. 6 Abs. 2
+
+09.03.2021
+
+09.03.2021
+
+geändert
+
+SBE 2021 07
 
 6
