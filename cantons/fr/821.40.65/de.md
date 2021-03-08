@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.65"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien"
 lang: "de"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190973/de"
+version: "2021-03-09"
+source: "https://www.lexfind.ch/tolv/200585/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32560"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die wirtschaftlichen Massnahmen
 zur Abfederung der Auswirkungen des Coronavirus
 im Bereich der Medien (WMME-COVID-19)
-vom 05.05.2020 (Fassung in Kraft getreten am 11.09.2020)
+vom 05.05.2020 (Fassung in Kraft getreten am 09.03.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -208,6 +208,41 @@ erhöht.
 Mit dem Ausfüllen des Gesuchformulars ermächtigen die Gesuchstellerinnen und Gesuchsteller das GS-VWD, sämtliche im Gesuch enthaltenen Daten
 mit anderen Behörden (Bund, Kanton und Gemeinde) auszutauschen. Zu diesem Zweck entbinden sie diese von ihrem Amts-, Bank- und Steuergeheimnis
 im Zusammenhang mit der Bearbeitung dieser Daten.
+Art. 4a
+Verlängerung des A-fonds-perdu-Beitrags
+1
+In Ergänzung von Artikel 3 und 4 gelten die folgenden Bedingungen für die
+Gewährung der Beiträge und die Modalitäten für die Bearbeitung der Gesuche infolge der Verlängerung:
+a) Umfang des Beitrags für 2021: Der Staat übernimmt 50 % der gegenüber dem Jahr 2019 weggefallenen Werbeeinnahmen nach Kompensation allfälliger Mehreinnahmen aus dem Verkauf zusätzlicher Abonnemente;
+
+5
+
+COVID-19, wirtschaftliche Massnahmen im Bereich der Medien - V
+
+821.40.65
+
+b)
+
+Einmaliges Gesuch: Ein Empfänger kann nur ein Gesuch stellen, das
+für alle auf dem Kantonsgebiet ausgetragenen Zeitungen gilt;
+c) Frist für die Gesuchstellung: Die Gesuche sind spätestens einzureichen
+bis:
+1.
+30. April 2021, für das 1. Quartal 2021;
+2.
+31. Juli 2021, für das 2. Quartal 2021;
+3.
+31. Oktober 2021, für das 3. Quartal 2021;
+4.
+31. Januar 2022, für das 4. Quartal 2021.
+2
+Diese Bedingungen und Modalitäten für die Gewährung der Beiträge gelten
+sowohl für die Printmedien als auch für die Radio- und Fernsehveranstalter.
+3
+Der Staatsrat behält sich das Recht vor, je nach epidemiologischer und
+wirtschaftlicher Lage und dem Zeitpunkt, zu dem die ausserordentliche Lage
+im Sinne von Artikel 117 KV aufgehoben wird, die Massnahme abzubrechen
+beziehungsweise Absatz 1 Bst. c Ziff. 2, 3, und/oder 4 aufzuheben.
 Art. 5
 Verschiedenes
 1
@@ -216,13 +251,6 @@ Es besteht kein Anspruch auf diese Finanzhilfe.
 Im Übrigen gelten Artikel 26–28 des Gesetzes vom 3. Oktober 1996 über
 die Wirtschaftsförderung (WFG) und Artikel 28 und 29 WFR über die Pflichten des Empfängers, die Rückerstattung zu Unrecht geleisteter Zahlungen
 und die strafrechtliche Verfolgung.
-
-5
-
-COVID-19, wirtschaftliche Massnahmen im Bereich der Medien - V
-
-821.40.65
-
 Art. 6
 Geltungsdauer
 1
@@ -231,6 +259,9 @@ bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen e
 2
 Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist
 von einem Jahr nach Artikel 117 KV aus.
+3
+Die Absätze 1 und 2 dieses Artikels gelten für Artikel 4a ab Inkrafttreten
+der mit ihm eingeführten Änderungen.
 
 6
 
@@ -242,38 +273,62 @@ COVID-19, wirtschaftliche Massnahmen im Bereich der Medien - V
 Beschluss
 05.05.2020
 01.09.2020
+09.03.2021
+09.03.2021
 
 Berührtes Element
 Erlass
 Art. 6
+Art. 4a
+Art. 6 Abs. 3
 
 Änderungstyp
 Grunderlass
 eingefügt
+eingefügt
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 08.05.2020
-2020_051
 11.09.2020
+09.03.2021
+09.03.2021
+
+Quelle (ASF seit 2002)
+2020_051
 2020_106
+2021_032
+2021_032
+
+Inkrafttreten
+08.05.2020
+09.03.2021
+11.09.2020
+09.03.2021
+
+Quelle (ASF seit 2002)
+2020_051
+2021_032
+2020_106
+2021_032
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 4a
 Art. 6
+Art. 6 Abs. 3
 
 Änderungstyp
 Grunderlass
 eingefügt
+eingefügt
+eingefügt
 
 Beschluss
 05.05.2020
+09.03.2021
 01.09.2020
+09.03.2021
 
 7
-
-Inkrafttreten Quelle (ASF seit 2002)
-08.05.2020
-2020_051
-11.09.2020
-2020_106
