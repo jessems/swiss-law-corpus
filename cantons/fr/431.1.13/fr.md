@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.13"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2020/21"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2021/22"
 lang: "fr"
-version: "2020-03-03"
-source: "https://www.lexfind.ch/tolv/184045/fr"
+version: "2021-03-09"
+source: "https://www.lexfind.ch/tolv/200663/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6628"
 format: "pdf"
 ---
@@ -12,21 +12,20 @@ format: "pdf"
 431.1.13
 Ordonnance concernant la capacité d'accueil et le test
 d'aptitudes pour le Bachelor of Medicine (BMed)
-à l'Université de Fribourg pour l'année académique 2020/21
-du 03.03.2020 (version entrée en vigueur le 03.03.2020)
+à l'Université de Fribourg pour l'année académique 2021/22
+du 09.03.2021 (version entrée en vigueur le 09.03.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l'Université (LUni);
 Considérant:
-Le 27 février 2020, la Conférence suisse des hautes écoles, après avoir
+Le 25 février 2021, la Conférence suisse des hautes écoles, après avoir
 constaté que les capacités d'accueil étaient une nouvelle fois largement dépassées et que des transferts d'une université à l'autre ne parvenaient pas à résoudre les problèmes posés, a renouvelé sa recommandation aux cantons universitaires de Bâle-Ville, Bâle-Campagne, Berne, Fribourg, Tessin et Zurich
 ainsi qu'au Conseil des EPF de procéder au test d'aptitudes pour les études de
 médecine humaine et dentaire.
 Procéder au test d'aptitudes à Fribourg assure aux étudiants et étudiantes la
 possibilité de poursuivre leurs études dans une autre université, étant donné
 qu'une grande partie d'entre eux continuent leurs études dans l'une des universités alémaniques qui ont introduit le test d'aptitudes.
-Le Rectorat de l'Université de Fribourg, en sa séance du 27 janvier 2020, a
-préavisé favorablement le recours au test d'aptitudes dans ces conditions.
+Le Rectorat de l'Université de Fribourg, en sa séance du 8 février 2021, a préavisé favorablement le recours au test d'aptitudes dans ces conditions.
 Sur la proposition de la Direction de l'instruction publique, de la culture et du
 sport,
 
@@ -35,14 +34,17 @@ Art. 1
 Champ d'application
 1
 La présente ordonnance règle la limitation de l'accès au Bachelor of Medicine (BMed) par le biais d'un test d'aptitudes.
-Art. 2
-Capacité d'accueil
-1
-Pour l'année académique 2020/21, la capacité d'accueil pour la première année d'études de médecine humaine a été fixée à 120 places.
 
 1
 
 431.1.13
+
+Université, Bachelor of Medicine (BMed) – O
+
+Art. 2
+Capacité d'accueil
+1
+Pour l'année académique 2021/22, la capacité d'accueil pour la première année d'études de médecine humaine a été fixée à 125 places.
 Art. 3
 Inscription aux études de médecine humaine
 1
@@ -65,13 +67,13 @@ Participation aux frais
 Les candidats et candidates doivent s'acquitter d'une participation de
 200 francs aux frais liés au déroulement du test d'aptitudes.
 2
-Toute personne n'ayant pas versé ce montant jusqu'au 19 mai 2020 au plus
+Toute personne n'ayant pas versé ce montant jusqu'au 25 mai 2021 au plus
 tard à swissuniversities n'est pas admise à passer le test d'aptitudes. Son inscription est considérée comme retirée.
 Art. 7
 Date du test d'aptitudes
 1
 Conformément à la décision de la Conférence suisse des hautes écoles, le
-test d'aptitudes pour l'année académique 2020/21 est fixé au 3 juillet 2020.
+test d'aptitudes pour l'année académique 2021/22 est fixé au 9 juillet 2021.
 Art. 8
 Irrégularités pendant le test d'aptitudes
 1
@@ -85,10 +87,12 @@ imparti.
 3
 Lorsque le renvoi d'un candidat ou d'une candidate est prononcé en cours de
 test pour cause de fraude ou que la fraude est constatée à l'issue du test d'aptitudes, le résultat de celui-ci est de zéro point.
-
 2
 
 431.1.13
+
+Université, Bachelor of Medicine (BMed) – O
+
 Cette réglementation s'applique aux candidats et candidates qui ont indiqué
 l'Université de Fribourg en premier choix, quel que soit l'endroit où se déroule le test d'aptitudes. Les candidats et candidates qui contestent la mesure
 prise à leur égard peuvent demander au Rectorat de l'Université de rendre une
@@ -137,6 +141,9 @@ transfert, ont obtenu une place d'études à l'Université de Fribourg.
 3
 
 431.1.13
+
+Université, Bachelor of Medicine (BMed) – O
+
 Art. 12
 Confirmation de la place d'études
 1
@@ -162,9 +169,9 @@ sont disponibles.
 2
 Les étudiants et étudiantes qui désirent quitter la médecine dentaire pour la
 médecine humaine peuvent être admis dès la deuxième année d'études, à
-condition que les résultats obtenus au test d'aptitudes correspondent aux résultats exigés pour la volée d'études correspondante en médecine humaine.
-De surcroît, les autres conditions d'admission doivent être satisfaites et des
-places d'études doivent être disponibles.
+condition que les résultats obtenus au test d'aptitudes aient donné droit à l'admission en médecine humaine au moment où ils ont passé le test. De surcroît,
+les autres conditions d'admission doivent être satisfaites et des places d'études
+doivent être disponibles.
 3
 Les étudiants et étudiantes qui, après des études de master réussies en médecine humaine, dentaire ou vétérinaire ou en chiropratique (MMed), souhaitent
 effectuer des études en médecine humaine peuvent être admis, dans la mesure
@@ -185,6 +192,9 @@ candidates étrangers aux études de médecine à l'Université de Fribourg.
 4
 
 431.1.13
+
+Université, Bachelor of Medicine (BMed) – O
+
 Art. 15
 Voies de droit
 1
@@ -197,12 +207,14 @@ Commission de recours de l'Université de Fribourg.
 5
 
 431.1.13
+
+Université, Bachelor of Medicine (BMed) – O
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-03.03.2020
+09.03.2021
 
 Acte
 
@@ -212,17 +224,17 @@ acte de base
 
 Entrée en
 vigueur
-03.03.2020
+09.03.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-03.03.2020
+09.03.2021
 
 Source (ROF depuis 2002)
 
-2020_023
+2021_033
 
 Tableau des modifications – Par article
 Elément touché
@@ -233,8 +245,8 @@ modification
 acte de base
 
 Adoption
-03.03.2020
+09.03.2021
 
 6
 
-2020_023
+2021_033
