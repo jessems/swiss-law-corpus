@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2020-12-02"
-source: "https://www.lexfind.ch/tolv/199488/fr"
+version: "2021-03-10"
+source: "https://www.lexfind.ch/tolv/200531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -155,7 +155,7 @@ g) la commission cantonale d'accès à la culture;
 h) la commission consultative du Fonds cantonal d'art contemporain;
 i) le conseil consultatif du sport;
 j) la commission cantonale d’aide au sport;
-k) l’organe cantonal de répartition des bénéfices de la Loterie de la Suisse romande.
+k) l’organe genevois de répartition des bénéfices de la Loterie romande. (55)
 
 Chapitre II Nomination des membres des commissions
 Art. 9 Procédure en général
@@ -536,15 +536,18 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 52. n. : 18A, 22A
 53. n. : 1/c, 2/h; a. : 1 ( d. : 8A >> 1)
 54. n.t. : 2/g
+55. n.t. : 8/k
 
 15.01.2020
 30.09.2020
 14.10.2020
 25.11.2020
+03.03.2021
 
 18.01.2020
 06.10.2020
 17.10.2020
 02.12.2020
+10.03.2021
 
 Modifications :
