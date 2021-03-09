@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AI"
 number: "923.013"
-title: "Standeskommissionsbeschluss über die Fischerei 2020"
+title: "Standeskommissionsbeschluss über die Fischerei 2021"
 lang: "de"
-version: "2020-02-10"
-source: "https://www.lexfind.ch/tolv/188157/de"
+version: "2021-03-10"
+source: "https://www.lexfind.ch/tolv/200515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32237"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ Kanton Appenzell Innerrhoden
 923.013
 
 Standeskommissionsbeschluss über die
-Fischerei 2020
+Fischerei 2021 *
 (StKB Fischerei)
-vom 4. Februar 2020 (Stand 10. Februar 2020)
+vom 4. Februar 2020 (Stand 10. März 2021)
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestütz auf Art. 2 Abs. 1 der Fischereiverordnung vom 28. Oktober 1996
-(FischV),
+gestützt auf Art. 2 Abs. 1 der Fischereiverordnung vom 28. Oktober 1996
+(FischV), *
 beschliesst:
 
 I. Fangzeiten
@@ -27,14 +27,14 @@ Art. 1
 
 Fangzeiten
 
-In Fliessgewässern kann vom 11. April bis am 12. September gefischt werden.
+In Fliessgewässern kann vom 10. April bis am 11. September gefischt werden. *
 1
 
-In den Bergseen kann vom 11. April bis am 26. September gefischt werden.
+In den Bergseen kann vom 10. April bis am 25. September gefischt werden. *
 2
 
-Mit Wochen- und Tagespatenten kann vom 1. Mai bis am 12. September
-gefischt werden.
+Mit Wochen- und Tagespatenten kann vom 1. Mai bis am 11. September
+gefischt werden. *
 3
 
 II. Mindestmasse und Fangzahlen
@@ -131,7 +131,7 @@ Schongewässer
 
 Als Schongewässer, in denen jeder Fischfang verboten ist, gelten:
 
-a.
+a. *
 b.
 c.
 d.
@@ -139,8 +139,8 @@ e.
 f.
 Art. 7
 
-die Schwarz und der Kronbach bis zur Kantonsgrenze mit sämtlichen
-Nebengewässern, ausser dem Wissbach;
+die Schwarz bis zur Bahnbrücke beim Neffenmoos mit sämtlichen
+Nebengewässern;
 der Mühlelibach im Unterrain bis zur Einmündung in die Sitter;
 das Rosenbächli bis zur Einmündung in den Kaubach;
 die Sitter zwischen dem Brauereiwuhr und dem Mettlenwuhr;
@@ -223,6 +223,66 @@ Erstfassung
 
 2020-3
 
+02.03.2021
+
+10.03.2021
+
+Erlasstitel
+
+geändert
+
+2021-5
+
+02.03.2021
+
+10.03.2021
+
+Ingress
+
+geändert
+
+2021-5
+
+02.03.2021
+
+10.03.2021
+
+Art. 1 Abs. 1
+
+geändert
+
+2021-5
+
+02.03.2021
+
+10.03.2021
+
+Art. 1 Abs. 2
+
+geändert
+
+2021-5
+
+02.03.2021
+
+10.03.2021
+
+Art. 1 Abs. 3
+
+geändert
+
+2021-5
+
+02.03.2021
+
+10.03.2021
+
+Art. 6 Abs. 1, a.
+
+geändert
+
+2021-5
+
 5
 
 923.013
@@ -249,6 +309,66 @@ Erlass
 Erstfassung
 
 2020-3
+
+Erlasstitel
+
+02.03.2021
+
+10.03.2021
+
+geändert
+
+2021-5
+
+Ingress
+
+02.03.2021
+
+10.03.2021
+
+geändert
+
+2021-5
+
+Art. 1 Abs. 1
+
+02.03.2021
+
+10.03.2021
+
+geändert
+
+2021-5
+
+Art. 1 Abs. 2
+
+02.03.2021
+
+10.03.2021
+
+geändert
+
+2021-5
+
+Art. 1 Abs. 3
+
+02.03.2021
+
+10.03.2021
+
+geändert
+
+2021-5
+
+Art. 6 Abs. 1, a.
+
+02.03.2021
+
+10.03.2021
+
+geändert
+
+2021-5
 
 6
 
