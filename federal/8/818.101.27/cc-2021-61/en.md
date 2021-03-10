@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinance of 27 January 2021 on Measures to Combat the Coronavirus (COVID-19) in International Passenger Transport (COVID-19 Ordinance on International Passenger Transport Measures)"
 lang: "en"
-version: "2021-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210308/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210308-en-xml-1.xml"
+version: "2021-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210311/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210311-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>on Measures to Combat <br>the Coronavirus (COVID-19) in <br>Intern
 
 (COVID-19 Ordinance on International Passenger Transport Measures)
 
-of 27 January 2021 (Status as of 8 March 2021)
+of 27 January 2021 (Status as of 11 March 2021)
 
 The Swiss Federal Council,
 
@@ -292,8 +292,6 @@ Netherlands
 
 Peru
 
-Portugal
-
 San Marino
 
 Serbia
@@ -304,11 +302,7 @@ Slovakia
 
 Slovenia
 
-Spain
-
-St. Lucia
-
-St. Vincent and the Grenadines
+St Lucia
 
 South Africa
 
