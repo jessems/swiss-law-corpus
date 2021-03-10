@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordonnance du 27 janvier 2021 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210308/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210308-fr-xml-1.xml"
+version: "2021-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210311/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210311-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre le coronavirus (COVID-
 
 (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)
 
-du 27 janvier 2021 (Etat le 8 mars 2021)
+du 27 janvier 2021 (Etat le 11 mars 2021)
 
 Le Conseil fédéral suisse,
 
@@ -234,7 +234,7 @@ Annexe 1
 
 (art. 2, al. 2)
 
-# Liste des États et zones présentant un risque élevé d’infection[^13]
+# Liste des États et zones présentant un risque élevé d’infection<sup>[^13]</sup>
 
 ## 1. États et zones
 
@@ -255,8 +255,6 @@ Brésil
 Chili
 
 Émirats arabes unis
-
-Espagne
 
 Estonie
 
@@ -286,19 +284,15 @@ Monaco
 
 Monténégro
 
+Pays-Bas (Royaume des)
+
 Pérou
-
-Portugal
-
-Royaume des Pays-Bas
 
 Royaume-Uni
 
 Sainte-Lucie
 
 Saint-Marin
-
-Saint-Vincent-et-les Grenadines
 
 Serbie
 
@@ -318,7 +312,7 @@ Zones en France:
 
 - – Région Centre-Val de Loire
 - – Région Hauts-de-France
-- – Région Île de France
+- – Région Île-de-France
 - – Région Normandie
 - – Région Nouvelle-Aquitaine
 - – Région Occitanie
