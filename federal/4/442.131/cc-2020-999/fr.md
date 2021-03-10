@@ -4,8 +4,8 @@ sr: "442.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/999"
 title: "Ordonnance du DFI du 29 octobre 2020 instituant un régime d'encouragement relatif au programme «Jeunesse et Musique»"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/999/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-999-20210101-fr-xml-1.xml"
+version: "2021-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/999/20210311/fr/xml/fedlex-data-admin-ch-eli-cc-2020-999-20210311-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFI<br>instituant un régime d’encouragement<br>relatif au programme «Jeunesse et Musique»
 
-du 29 octobre 2020 (Etat le 1<sup>er</sup> janvier 2021)
+du 29 octobre 2020 (État le 11 mars 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -141,7 +141,7 @@ Quiconque entend proposer des cours ou des camps J+M (organisateur) doit:
 - b. être constitué conformément au droit suisse ou liechtensteinois;
 - c. avoir son siège en Suisse ou au Liechtenstein.
 
-<sup>2</sup> Les écoles de musique et les écoles ne peuvent recevoir des contributions de l’OFC que pour des camps qui ont lieu en dehors de l’enseignement scolaire.
+<sup>2</sup> Les écoles de musique et les écoles ne peuvent recevoir des contributions de l’OFC que pour des cours et des camps qui ont lieu en dehors de l’enseignement scolaire.[^2]
 
 ###### Art. 13 Participation
 
@@ -175,7 +175,7 @@ Si les inscriptions des organisateurs dépassent les moyens financiers disponibl
 - b. contingents par domaine musical;
 - c. contingents selon l’âge des participants.
 
-# Section 5 Secrérariat J+M
+# Section 5 Secrétariat J+M
 
 ###### Art. 17 Tâches
 
@@ -193,11 +193,12 @@ Si les inscriptions des organisateurs dépassent les moyens financiers disponibl
 
 ###### Art. 19 Disposition transitoire
 
-L’ordonnance du DFI du 25 novembre 2015 instituant un régime d’encouragement relatif au programme «jeunesse et musique» pour les années 2016 à 2020[^2] s’applique aux demandes déposées avant l’entrée en vigueur de la présente ordonnance.
+L’ordonnance du DFI du 25 novembre 2015 instituant un régime d’encouragement relatif au programme «jeunesse et musique» pour les années 2016 à 2020[^3] s’applique aux demandes déposées avant l’entrée en vigueur de la présente ordonnance.
 
 ###### Art. 20 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
 
 [^1]: RS 442.1
-[^2]: [RO 2015 5631]
+[^2]: Erratum du 11 mars 2021 (RO 2021 141).
+[^3]: [RO 2015 5631]
