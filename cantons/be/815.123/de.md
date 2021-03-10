@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200191/de"
+version: "2021-03-11"
+source: "https://www.lexfind.ch/tolv/200613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 01.03.2021)
+vom 04.11.2020 (Stand 11.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1 und Artikel 40 Absatz 1 und Absatz 2 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer
@@ -248,10 +248,9 @@ für den Zeitraum von 10 bis 15 Tagen ab Eintritt in Quarantäne gesetzt werden.
 2
 
 Eingewiesene Personen, die sich in Quarantäne befinden, können sich während einer Stunde am Tag ausserhalb ihrer Zelle an der frischen Luft aufhalten.
-Art. 16d * Besuche
-1
-Besuche in den Vollzugseinrichtungen gemäss Artikel 6 bis 10 und 13 JVV
-sind untersagt, mit Ausnahme von Besuchen hinter einer Trennscheibe von Anwältinnen und Anwälten.
+3
+
+Im Übrigen gelten die Bestimmungen zur Kontaktquarantäne gemäss Covid19-Verordnung besondere Lage sinngemäss. *
 
 1)
 2)
@@ -265,14 +264,16 @@ BSG 341.11
 
 6
 
+Art. 16d * Besuche
+1
+Besuche in den Vollzugseinrichtungen gemäss Artikel 6 bis 10 und 13 JVV
+sind unter Einhaltung von Schutzmassnahmen, namentlich Trennscheiben, Hygienemasken und Abstandsregeln, und unter Vorbehalt von Absatz 2 zulässig. *
 2
 
-Die Leitung der Vollzugseinrichtung kann ausnahmsweise andere amtliche
-Besuche genehmigen.
+Das Besuchskontingent gemäss Artikel 68 Absatz 1 JVV kann aus organisatorischen Gründen von der Vollzugseinrichtung eingeschränkt werden. *
 3
 
-Das Amt für Justizvollzug kann zur Aufrechterhaltung der Beziehungen zur
-Aussenwelt Ersatzmassnahmen vorsehen wie Videotelefonie, die an das Besuchskontingent angerechnet werden kann.
+Das Amt für Justizvollzug sieht zum Ausgleich von Beschränkungen des Besuchskontingents Ersatzmassnahmen vor wie Videotelefonie, die an das Besuchskontingent angerechnet werden können. *
 Art. 16e * Ausgang und Urlaub
 1
 In Vollzugseinrichtungen gemäss Artikel 6 bis 10 und 13 JVV sind Ausgänge
@@ -301,13 +302,11 @@ Art. 16h * Weitere organisatorische Massnahmen
 Das Amt für Justizvollzug ergreift weitere notwendige organisatorische Massnahmen, um
 a
 b
-
 1)
 
 die Kontakte innerhalb der Vollzugseinrichtungen gemäss Artikel 6 bis 10
 und 13 JVV möglichst gering zu halten,
 zu verhindern, dass das Coronavirus von aussen eindringt.
-
 BSG 341.1
 
 7
@@ -877,6 +876,10 @@ Beschluss
 25.02.2021
 25.02.2021
 25.02.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
 
 14
 Inkrafttreten
@@ -916,6 +919,10 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
 
 Element
 Art. 6a
@@ -954,6 +961,10 @@ Art. 20d
 Art. 6a Abs. 1
 Art. 28 Abs. 2b
 Art. 28 Abs. 3a
+Art. 16c Abs. 3
+Art. 16d Abs. 1
+Art. 16d Abs. 2
+Art. 16d Abs. 3
 
 Änderung
 eingefügt
@@ -985,6 +996,10 @@ geändert
 eingefügt
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1030,6 +1045,10 @@ BAG-Fundstelle
 21-015
 21-015
 21-015
+21-022
+21-022
+21-022
+21-022
 
 15
 
@@ -1260,7 +1279,11 @@ BAG-Fundstelle
 Element
 Art. 16b
 Art. 16c
+Art. 16c Abs. 3
 Art. 16d
+Art. 16d Abs. 1
+Art. 16d Abs. 2
+Art. 16d Abs. 3
 Art. 16e
 Art. 16f
 Art. 16g
@@ -1299,7 +1322,11 @@ Art. 28 Abs. 3a
 Beschluss
 20.01.2021
 20.01.2021
+03.03.2021
 20.01.2021
+03.03.2021
+03.03.2021
+03.03.2021
 20.01.2021
 20.01.2021
 20.01.2021
@@ -1337,7 +1364,11 @@ Beschluss
 Inkrafttreten
 21.01.2021
 21.01.2021
+11.03.2021
 21.01.2021
+11.03.2021
+11.03.2021
+11.03.2021
 21.01.2021
 21.01.2021
 21.01.2021
@@ -1377,6 +1408,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1413,7 +1448,11 @@ geändert
 BAG-Fundstelle
 21-004
 21-004
+21-022
 21-004
+21-022
+21-022
+21-022
 21-004
 21-004
 21-004

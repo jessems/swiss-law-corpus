@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200191/fr"
+version: "2021-03-11"
+source: "https://www.lexfind.ch/tolv/200613/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 01.03.2021)
+du 04.11.2020 (état au 11.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1 et 40, alinéas 1 et 2 de la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l’homme (loi sur
@@ -262,10 +262,10 @@ quinze jours à compter de son entrée dans l'établissement d'exécution.
 
 Les personnes détenues qui observent une quarantaine sont autorisées à
 quitter leur cellule une heure par jour pour prendre l'air.
-Art. 16d * Visites
-1
-Les visites au sein des établissements d'exécution au sens des articles 6 à 10
-et 13 OEJ sont interdites à l'exception des visites d'avocats et d'avocates derrière une vitre de séparation.
+3
+
+Au surplus, les dispositions de l'ordonnance COVID-19 situation particulière
+sur la quarantaine-contact s'appliquent par analogie. *
 
 1)
 2)
@@ -279,14 +279,20 @@ RSB 341.11
 
 6
 
+Art. 16d * Visites
+1
+Les visites au sein des établissements d'exécution au sens des articles 6 à 10
+et 13 OEJ sont admises dans le respect de mesures de protection, notamment
+vitres de séparation, masques d'hygiène et règles de distance, et sous réserve
+de l'alinéa 2. *
 2
 
-Chaque direction d'établissement d'exécution peut autoriser à titre exceptionnel d'autres visites officielles.
+L'établissement d'exécution peut diminuer le contingent de visites découlant
+de l'article 68, alinéa 1 OEJ pour des raisons d'organisation. *
 3
 
-Pour que les personnes détenues restent en contact avec l'extérieur, l'Office
-de l'exécution judiciaire peut prévoir des mesures de remplacement comme la
-visioconférence qui peuvent être comptabilisées dans le contingent de visites.
+Afin de compenser une diminution du contingent de visites, l'Office de l'exécution judiciaire prévoit des mesures de remplacement comme la visioconférence
+qui peuvent être comptabilisées dans le contingent de visites. *
 Art. 16e * Sorties et congés
 1
 Dans les établissements d'exécution au sens des articles 6 à 10 et 13 OEJ,
@@ -312,13 +318,11 @@ Art. 16h * Mesures organisationnelles supplémentaires
 L'Office de l'exécution judiciaire prend des mesures organisationnelles supplémentaires pour
 a
 b
-
 1)
 
 réduire autant que possible les contacts au sein des établissements
 d'exécution au sens des articles 6 à 10 et 13 OEJ ;
 empêcher les contaminations dues à l'extérieur.
-
 RSB 341.1
 
 7
@@ -895,6 +899,10 @@ Décision
 25.02.2021
 25.02.2021
 25.02.2021
+03.03.2021
+03.03.2021
+03.03.2021
+03.03.2021
 
 14
 Entrée en vigueur
@@ -935,6 +943,10 @@ Entrée en vigueur
 01.03.2021
 01.03.2021
 01.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
 
 Elément
 
@@ -979,6 +991,10 @@ Art. 20d
 Art. 6a al. 1
 Art. 28 al. 2b
 Art. 28 al. 3a
+Art. 16c al. 3
+Art. 16d al. 1
+Art. 16d al. 2
+Art. 16d al. 3
 
 modifié
 introduit
@@ -1010,6 +1026,10 @@ modifié
 introduit
 abrogé
 modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -1055,6 +1075,10 @@ modifié
 21-015
 21-015
 21-015
+21-022
+21-022
+21-022
+21-022
 
 15
 
@@ -1291,7 +1315,11 @@ Décision
 Titre 2.7
 Art. 16b
 Art. 16c
+Art. 16c al. 3
 Art. 16d
+Art. 16d al. 1
+Art. 16d al. 2
+Art. 16d al. 3
 Art. 16e
 Art. 16f
 Art. 16g
@@ -1329,7 +1357,11 @@ Art. 28 al. 3a
 20.01.2021
 20.01.2021
 20.01.2021
+03.03.2021
 20.01.2021
+03.03.2021
+03.03.2021
+03.03.2021
 20.01.2021
 20.01.2021
 20.01.2021
@@ -1368,7 +1400,11 @@ Entrée en vigueur
 21.01.2021
 21.01.2021
 21.01.2021
+11.03.2021
 21.01.2021
+11.03.2021
+11.03.2021
+11.03.2021
 21.01.2021
 21.01.2021
 21.01.2021
@@ -1412,6 +1448,10 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+introduit
 introduit
 introduit
 introduit
@@ -1448,7 +1488,11 @@ modifié
 21-004
 21-004
 21-004
+21-022
 21-004
+21-022
+21-022
+21-022
 21-004
 21-004
 21-004
