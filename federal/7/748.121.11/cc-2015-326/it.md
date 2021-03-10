@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/326"
 title: "Ordinanza del DATEC del 20 maggio 2015 concernente le norme di circolazione per aeromobili (ONCA)"
 short: "ONCA"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/326/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2015-326-20190101-it-xml-1.xml"
+version: "2021-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/326/20210311/it/xml/fedlex-data-admin-ch-eli-cc-2015-326-20210311-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza del DATEC <br>concernente le norme di circolazione per aeromobili
 
 (ONCA)
 
-del 20 maggio 2015 (Stato 1° gennaio 2019)
+del 20 maggio 2015 (Stato 11 marzo 2021)
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia <br>e delle comunicazioni (DATEC),
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC),
 
-visto l’articolo 75 dell’ordinanza del 14 novembre 1973[^1] sulla navigazione aerea;<br>in applicazione del regolamento di esecuzione (UE) n. 923/2012[^2] nella versione vincolante per la Svizzera conformemente al numero 5 dell’allegato dell’accordo <br>del 21 giugno 1999[^3] tra la Confederazione Svizzera e la Comunità europea <br>sul trasporto aereo,
+visto l’articolo 75 dell’ordinanza del 14 novembre 1973[^1] sulla navigazione aerea;<br>in applicazione del regolamento di esecuzione (UE) n. 923/2012[^2] nella versione vincolante per la Svizzera conformemente al numero 5 dell’allegato dell’accordo del 21 giugno 1999[^3] <br>tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo,
 
 ordina:
 
@@ -41,7 +41,7 @@ Le norme di circolazione ai sensi della presente ordinanza si applicano allo spa
 
 <sup>1</sup> La presente ordinanza non si applica agli aeromobili dell’aviazione militare; a questi ultimi si applicano le prescrizioni emanate dal Comando delle Forze aeree d’intesa con l’Ufficio federale dell’aviazione civile (UFAC) sulla base dell’articolo 107 della legge federale del 21 dicembre 1948[^4] sulla navigazione aerea.
 
-<sup>2</sup> A eccezione dell’articolo 9, la presente ordinanza non si applica ai lanci con paracadute, ai cervi volanti, ai paracadute ascensionali, ai palloni frenati e agli aeromobili senza occupanti; a essi si applica l’ordinanza del DATEC del 24 novembre 1994[^5] sulle categorie speciali di aeromobili.
+<sup>2</sup> A eccezione dell’articolo 9, la presente ordinanza non si applica ai lanci con paracadute, ai cervi volanti, ai paracadute ascensionali, ai palloni frenati e agli aeromobili senza occupanti; a essi si applica l’ordinanza del DATEC del 24 novembre 1994[^5] sulle categorie speciali di aeromobili.[^6]
 
 <sup>3</sup> Agli alianti da pendio e agli alianti da pendio con propulsore elettrico si applicano le norme di circolazione per gli alianti, sempre che l’ordinanza del 24 novembre 1994 sulle categorie speciali di aeromobili non stabilisca altrimenti.
 
@@ -57,7 +57,7 @@ Le modalità di utilizzazione delle classi di spazio aereo in Svizzera sono stab
 
 ###### Art. 6 Rinvio alle norme SERA
 
-Alle disposizioni dell’allegato al regolamento di esecuzione (UE) n. 923/2012 si farà riferimento con la sigla «SERA»[^6] e il numero corrispondente.
+Alle disposizioni dell’allegato al regolamento di esecuzione (UE) n. 923/2012 si farà riferimento con la sigla «SERA»[^7] e il numero corrispondente.
 
 # Capitolo 2: Norme di circolazione generali
 
@@ -109,7 +109,7 @@ Nel quadro dell’organizzazione dello spazio aereo, per garantire la sicurezza 
 - a. zone regolamentate secondo la norma SERA.3145;
 - b. zone pericolose secondo l’articolo 2 numero 65 del regolamento di esecuzione (UE) n. 923/2012.
 
-###### Art. 10a[^7] Restrizioni per il pilotaggio di determinati aeromobili negli aeroporti nazionali
+###### Art. 10a[^8] Restrizioni per il pilotaggio di determinati aeromobili negli aeroporti nazionali
 
 Negli aeroporti di Ginevra e Zurigo è vietato il pilotaggio di autogiri e velivoli a propulsione elettrica dotati di comandi aerodinamici.
 
@@ -137,7 +137,7 @@ Un aliante che vola lungo un pendio non può sorpassare un altro aliante che vol
 
 ###### Art. 15 Zona d’informazione di volo
 
-<sup>1</sup> Una zona d’informazione di volo (FIZ[^8]) è uno spazio aereo definito attorno a un aerodromo all’interno del quale un servizio informazioni di volo aeroportuale (AFIS[^9]) offre un servizio d’informazione di volo e un servizio d’allarme.
+<sup>1</sup> Una zona d’informazione di volo (FIZ[^9]) è uno spazio aereo definito attorno a un aerodromo all’interno del quale un servizio informazioni di volo aeroportuale (AFIS[^10]) offre un servizio d’informazione di volo e un servizio d’allarme.
 
 <sup>2</sup> Un AFIS è un servizio che fornisce ai piloti informazioni per garantire uno svolgimento del volo sicuro ed efficiente nei pressi dell’aerodromo nonché sulle piste e sulle vie di rullaggio.
 
@@ -151,17 +151,17 @@ Un aliante che vola lungo un pendio non può sorpassare un altro aliante che vol
 
 <sup>1</sup> L’obbligo di presentare il piano di volo si basa sulla norma SERA.4001.
 
-<sup>2</sup> Per i voli con alianti e con palloni oltre i confini nazionali non è necessario presentare un piano di volo se gli Stati esteri interessati non lo richiedono (SERA.4001 lett. b n. 5). Nella Pubblicazione di informazioni aeronautiche[^10] sono elencati gli Stati che non richiedono il piano di volo.
+<sup>2</sup> Per i voli con alianti e con palloni oltre i confini nazionali non è necessario presentare un piano di volo se gli Stati esteri interessati non lo richiedono (SERA.4001 lett. b n. 5). Nella Pubblicazione di informazioni aeronautiche[^11] sono elencati gli Stati che non richiedono il piano di volo.
 
 <sup>3</sup> Per facilitare il compito del servizio di ricerca e salvataggio, un piano di volo può essere presentato anche per voli a vista per i quali non vige l’obbligo di presentazione.
 
-<sup>4</sup> L’esercente di un aerodromo dotato di servizio di controllo del traffico aereo può chiedere al competente organo di controllo del traffico aereo, in applicazione della norma SERA.4001 lettera d, scadenze più brevi per la presentazione dei piani di volo. Scadenze più brevi possono essere autorizzate purché sia garantito il flusso del traffico. L’esercente dell’aerodromo fa pubblicare le scadenze più brevi nella Pubblicazione di informazioni aeronautiche.[^11]
+<sup>4</sup> L’esercente di un aerodromo dotato di servizio di controllo del traffico aereo può chiedere al competente organo di controllo del traffico aereo, in applicazione della norma SERA.4001 lettera d, scadenze più brevi per la presentazione dei piani di volo. Scadenze più brevi possono essere autorizzate purché sia garantito il flusso del traffico. L’esercente dell’aerodromo fa pubblicare le scadenze più brevi nella Pubblicazione di informazioni aeronautiche.[^12]
 
 ###### Art. 17 Contenuto del piano di volo
 
-<sup>1</sup> Un piano di volo deve contenere le informazioni previste dal modulo standard[^12] dell’ICAO[^13].
+<sup>1</sup> Un piano di volo deve contenere le informazioni previste dal modulo standard[^13] dell’ICAO[^14].
 
-<sup>2</sup> Un piano di volo semplificato ai sensi della norma SERA.4001 lettera a che considera soltanto la parte di un volo per cui è necessaria un’autorizzazione ATC[^14], può essere presentato per radio contemporaneamente alla richiesta d’autorizzazione.
+<sup>2</sup> Un piano di volo semplificato ai sensi della norma SERA.4001 lettera a che considera soltanto la parte di un volo per cui è necessaria un’autorizzazione ATC[^15], può essere presentato per radio contemporaneamente alla richiesta d’autorizzazione.
 
 <sup>3</sup> Se impiegato nel piano di volo, il termine «aerodromo» può designare anche luoghi di atterraggio utilizzati da aeromobili che prevedono tipi di impieghi particolari, come gli elicotteri o gli aerostati.
 
@@ -171,7 +171,7 @@ L’esercente di un aerodromo può esigere che i decolli previsti vengano notifi
 
 ###### Art. 19 Modulo per voli di distanza
 
-Per i voli con aliante o le ascensioni con palloni all’estero, per il quali non deve essere presentato alcun piano di volo (art. 16 cpv. 2), deve essere compilato e recato a bordo il modulo per voli di distanza[^15] rilasciato dall’UFAC.
+Per i voli con aliante o le ascensioni con palloni all’estero, per il quali non deve essere presentato alcun piano di volo (art. 16 cpv. 2), deve essere compilato e recato a bordo il modulo per voli di distanza[^16] rilasciato dall’UFAC.
 
 ## Sezione 4: Servizi della sicurezza aerea
 
@@ -197,7 +197,7 @@ Su richiesta di un aeromobile negli spazi aerei delle classi D ed E, l’organo 
 
 ###### Art. 21 Segnalazione di posizione
 
-<sup>1</sup> Al momento del sorvolo di ogni punto di riporto dichiarato obbligatorio nella Pubblicazione di informazioni aeronautiche[^16] devono essere spontaneamente trasmesse al competente organo di controllo del traffico aereo le pertinenti informazioni richieste, sempre che tale organo non abbia espressamente ordinato il contrario.
+<sup>1</sup> Al momento del sorvolo di ogni punto di riporto dichiarato obbligatorio nella Pubblicazione di informazioni aeronautiche[^17] devono essere spontaneamente trasmesse al competente organo di controllo del traffico aereo le pertinenti informazioni richieste, sempre che tale organo non abbia espressamente ordinato il contrario.
 
 <sup>2</sup> Ove i punti di riporto non siano specificati, i singoli riporti vengono trasmessi conformemente alle istruzioni del competente organo di controllo del traffico aereo.
 
@@ -222,9 +222,9 @@ Se durante un volo in condizioni meteorologiche di volo strumentale il collegame
 
 <sup>3</sup> Se l’autorizzazione relativa ai livelli vale soltanto per una parte della rotta, il volo è mantenuto agli ultimi livelli comunicati e confermati fino ai punti specificati nell’autorizzazione. In seguito è mantenuto ai livelli di crociera specificati nel piano di volo presentato.
 
-<sup>4</sup> ...[^17]
+<sup>4</sup> ...[^18]
 
-<sup>5</sup> Sono fatte salve le procedure locali speciali contenute nella Pubblicazione di informazioni aeronautiche[^18].
+<sup>5</sup> Sono fatte salve le procedure locali speciali contenute nella Pubblicazione di informazioni aeronautiche[^19].
 
 # Capitolo 3: Regole del volo a vista
 
@@ -232,9 +232,9 @@ Se durante un volo in condizioni meteorologiche di volo strumentale il collegame
 
 ###### Art. 23 Disposizioni generali
 
-<sup>1</sup> Di giorno, i voli a vista sono effettuati in modo tale che, a eccezione dei capoversi 3 e 4, possano essere rispettati i valori minimi di visibilità e di distanza dalle nubi conformemente alla norma SERA.5001.[^19]
+<sup>1</sup> Di giorno, i voli a vista sono effettuati in modo tale che, a eccezione dei capoversi 3 e 4, possano essere rispettati i valori minimi di visibilità e di distanza dalle nubi conformemente alla norma SERA.5001.[^20]
 
-<sup>2</sup> ... [^20]
+<sup>2</sup> ... [^21]
 
 <sup>3</sup> Nello spazio aereo della classe G il volo può essere effettuato fuori dalle nubi e in vista permanente del suolo.
 
@@ -242,16 +242,16 @@ Se durante un volo in condizioni meteorologiche di volo strumentale il collegame
 
 La visibilità minima in volo nello spazio aereo della classe G è di 5000 m. Una visibilità minima in volo di 1500 m è ammessa per voli effettuati:
 
-- a. a velocità pari a 140 nodi IAS[^21], o inferiori, che consentano di vedere altri aeromobili o eventuali ostacoli in tempo utile per evitare collisioni;
+- a. a velocità pari a 140 nodi IAS[^22], o inferiori, che consentano di vedere altri aeromobili o eventuali ostacoli in tempo utile per evitare collisioni;
 - b. in circostanze in cui la probabilità di incontrare altri aeromobili è scarsa, per esempio in zone a bassa intensità di circolazione o per voli di lavoro a bassa quota.
 
 <sup>5</sup> Gli elicotteri possono operare nello spazio aereo della classe G con una visibilità minima di 800 m purché volino a una velocità che consenta di vedere altri aeromobili o eventuali ostacoli in tempo utile per evitare collisioni. Visibilità minime in volo inferiori a 800 m possono essere consentite in casi speciali, per esempio per voli del servizio medico, operazioni di ricerca e salvataggio e operazioni antincendio.
 
-<sup>6</sup> I limiti diurni e notturni sono fissati nella Pubblicazione di informazioni aeronautiche[^22].
+<sup>6</sup> I limiti diurni e notturni sono fissati nella Pubblicazione di informazioni aeronautiche[^23].
 
 <sup>7</sup> In caso di utilizzo di elicotteri in situazioni speciali, come voli del servizio medico, operazioni di ricerca e salvataggio e operazioni antincendio, è ammessa una deroga alle condizioni previste nella norma SERA.5010 lettere a e b.
 
-###### Art. 24[^23] Decolli di elicotteri e di palloni con nebbia alta o bassa
+###### Art. 24[^24] Decolli di elicotteri e di palloni con nebbia alta o bassa
 
 <sup>1</sup>
 
@@ -278,7 +278,7 @@ Per i voli in aliante nelle nubi vale quanto segue:
 
 ###### Art. 26 Zone di volo a vela
 
-<sup>1</sup> Le zone di volo a vela sono fissate nella Pubblicazione di informazioni aeronautiche[^24]. Sono pubblicate come zone regolamentate.
+<sup>1</sup> Le zone di volo a vela sono fissate nella Pubblicazione di informazioni aeronautiche[^25]. Sono pubblicate come zone regolamentate.
 
 <sup>2</sup>
 
@@ -291,12 +291,12 @@ All’interno delle zone di volo a vela dello spazio aereo della classe E gli al
 
 Le regole relative alle zone di volo a vela non si applicano:
 
-- a. all’interno delle zone di controllo attive (CTR[^25]);
-- b. nelle regioni di controllo terminali (TMA[^26]);
+- a. all’interno delle zone di controllo attive (CTR[^26]);
+- b. nelle regioni di controllo terminali (TMA[^27]);
 - c. negli spazi aerei della classe G;
 - d. nelle altre zone regolamentate o pericolose.
 
-<sup>4</sup> Una regione di controllo terminale è la parte di un’area di controllo normalmente situata alla confluenza di rotte ATS[^27] nelle vicinanze di uno o più aerodromi importanti.
+<sup>4</sup> Una regione di controllo terminale è la parte di un’area di controllo normalmente situata alla confluenza di rotte ATS[^28] nelle vicinanze di uno o più aerodromi importanti.
 
 <sup>5</sup> I voli strumentali sono vietati all’interno delle zone di volo a vela.
 
@@ -312,16 +312,16 @@ Durante i voli notturni a vista devono essere rispettati i seguenti valori minim
 
 - a. visibilità in volo: 8 km;
 - b. distanza orizzontale dalle nubi: 1,5 km;
-- c.[^28] distanza verticale dalle nubi: 300 m (1000 piedi);
-- d.[^29] contatto visivo con la superficie: ininterrotto fino a 900 m (3000 piedi) di altezza sul livello del mare o 300 m (1000 piedi) di altezza sul livello del suolo; è determinante l’altezza maggiore.
+- c.[^29] distanza verticale dalle nubi: 300 m (1000 piedi);
+- d.[^30] contatto visivo con la superficie: ininterrotto fino a 900 m (3000 piedi) di altezza sul livello del mare o 300 m (1000 piedi) di altezza sul livello del suolo; è determinante l’altezza maggiore.
 
-<sup>4</sup> Nel caso di aerodromi privi di un organo di controllo del traffico aereo attivo, è ammessa la deroga ai valori minimi secondo il capoverso 3 previa autorizzazione del capo dell’aerodromo, se l’aerodromo e l’aeromobile permangono in contatto visivo. I valori minimi secondo la norma SERA.5001 devono tuttavia essere in ogni caso rispettati.[^30]
+<sup>4</sup> Nel caso di aerodromi privi di un organo di controllo del traffico aereo attivo, è ammessa la deroga ai valori minimi secondo il capoverso 3 previa autorizzazione del capo dell’aerodromo, se l’aerodromo e l’aeromobile permangono in contatto visivo. I valori minimi secondo la norma SERA.5001 devono tuttavia essere in ogni caso rispettati.[^31]
 
-<sup>5</sup> Per i voli in elicottero sono ammesse deroghe ai valori minimi secondo i capoversi 3 e 4 in casi speciali, per esempio per voli del servizio medico, operazioni di ricerca e di salvataggio e voli per operazioni antincendio.[^31]
+<sup>5</sup> Per i voli in elicottero sono ammesse deroghe ai valori minimi secondo i capoversi 3 e 4 in casi speciali, per esempio per voli del servizio medico, operazioni di ricerca e di salvataggio e voli per operazioni antincendio.[^32]
 
 <sup>6</sup> Durante i voli a vista notturni l’aeromobile deve stabilire e mantenere una comunicazione sul canale radio appropriato del servizio di controllo del traffico aereo, se disponibile.
 
-<sup>7</sup> Voli speciali in base alle regole del volo a vista nelle zone di controllo sono possibili conformemente alla norma SERA.5010 e in deroga al capoverso 3.[^32]
+<sup>7</sup> Voli speciali in base alle regole del volo a vista nelle zone di controllo sono possibili conformemente alla norma SERA.5010 e in deroga al capoverso 3.[^33]
 
 ###### Art. 28 Quote minime di volo
 
@@ -342,7 +342,7 @@ Per quanto necessario, è ammessa l’inosservanza delle quote minime di volo un
 
 ## Sezione 2: Equipaggiamento con transponder
 
-###### Art. 29[^33] Obbligo di recare a bordo e di utilizzare
+###### Art. 29[^34] Obbligo di recare a bordo e di utilizzare
 
 <sup>1</sup>
 
@@ -357,7 +357,7 @@ Gli aeromobili motorizzati devono recare a bordo e utilizzare per i voli a vista
 Un transponder secondo il capoverso 1 deve inoltre essere recato a bordo e utilizzato durante:
 
 - a. ascensioni in pallone notturne in tutti le classi di spazio aereo;
-- b.[^34] voli a vista con aeromobili motorizzati o non motorizzati effettuati in uno spazio aereo della classe G a un’altezza superiore a 300 m (1000 piedi) sul livello del suolo secondo i valori minimi di cui all’articolo 23 capoverso 3;
+- b.[^35] voli a vista con aeromobili motorizzati o non motorizzati effettuati in uno spazio aereo della classe G a un’altezza superiore a 300 m (1000 piedi) sul livello del suolo secondo i valori minimi di cui all’articolo 23 capoverso 3;
 - c. decolli di elicotteri e di palloni con nebbia alta e bassa ai sensi dell’articolo 24 in tutte le classi di spazio aereo.
 
 <sup>3</sup> Inoltre, nelle zone di utilizzazione obbligatoria del transponder definite dall’UFAC sulla base del regolamento di esecuzione (UE) n. 923/2012, la presenza a bordo e l’utilizzo di un transponder in modo S che risponda ai requisiti elencati al capoverso 1 sono obbligatori.
@@ -366,11 +366,11 @@ Un transponder secondo il capoverso 1 deve inoltre essere recato a bordo e utili
 
 <sup>5</sup> Il competente organo di controllo del traffico aereo può impartire un’istruzione che, contrariamente a quanto stabilito ai capoversi 1 e 4, esiga lo spegnimento del transponder.
 
-###### Art. 29a[^35] Prescrizioni operative
+###### Art. 29a[^36] Prescrizioni operative
 
 <sup>1</sup> L’esercizio dei transponder si basa sulle norme SERA.13001 lettera b, SERA.13005 lettere a e b, SERA.13010 lettera a, nonché SERA.13015 lettera a.
 
-<sup>2</sup> I codici da utilizzare figurano nella Pubblicazione di informazioni aeronautiche[^36].
+<sup>2</sup> I codici da utilizzare figurano nella Pubblicazione di informazioni aeronautiche[^37].
 
 <sup>3</sup> Gli operatori di aeromobili si accertano che i dati trasmessi dal transponder in modo S siano corretti, completi e aggiornati. Ciò vale anche per i dati trasmessi su base volontaria.
 
@@ -383,7 +383,7 @@ Un transponder secondo il capoverso 1 deve inoltre essere recato a bordo e utili
 Per i voli strumentali valgono le seguenti quote minime di volo:
 
 - a. in regioni montuose di più di 3050 m sopra il livello del mare: almeno 600 m (2000 piedi) sopra l’ostacolo più elevato situato in un raggio di 8 km intorno alla posizione stimata dell’aeromobile;
-- b. altrove: almeno 300 m (1000 piedi) sopra l’ostacolo più elevato situato in un raggio di 8 km intorno alla posizione stimata dell’aeromobile.[^37]
+- b. altrove: almeno 300 m (1000 piedi) sopra l’ostacolo più elevato situato in un raggio di 8 km intorno alla posizione stimata dell’aeromobile.[^38]
 
 <sup>2</sup> Si può derogare alle quote minime di volo per le esigenze di decollo e di atterraggio.
 
@@ -399,7 +399,7 @@ Per i voli strumentali valgono le seguenti quote minime di volo:
 
 ###### Art. 32 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del DATEC del 4 maggio 1981[^38] concernente le norme di circolazione per aeromobili è abrogata.
+<sup>1</sup> L’ordinanza del DATEC del 4 maggio 1981[^39] concernente le norme di circolazione per aeromobili è abrogata.
 
 <sup>2</sup> La modifica di un altro atto normativo è disciplinata nell’allegato 2.
 
@@ -421,11 +421,11 @@ Allegato 1
 |---|---|---|
 | A | Non utilizzata in Svizzera |  |
 | B | Non utilizzata in Svizzera |  |
-| C | – Spazio aereo superiore a FL195[^39]– Aree terminali di controllo (TMA) con forte traffico di volo strumentale– Giura-Altipiano FL100 fino a FL195– Aerovia attraverso le Alpi– Alpi:– durante le ore di esercizio MIL FL130 fino a FL195, fuori dalle ore di esercizio MIL FL150 fino a FL195 | secondo carta aeronautica 1:500 000[^40] e Pubblicazione di informazioni aeronautiche[^41] |
+| C | – Spazio aereo superiore a FL195[^40]– Aree terminali di controllo (TMA) con forte traffico di volo strumentale– Giura-Altipiano FL100 fino a FL195– Aerovia attraverso le Alpi– Alpi:– durante le ore di esercizio MIL FL130 fino a FL195, fuori dalle ore di esercizio MIL FL150 fino a FL195 | secondo carta aeronautica 1:500 000[^41] e Pubblicazione di informazioni aeronautiche[^42] |
 | D | – Aree terminali di controllo (TMA) con traffico di volo strumentale– Zone di controllo (CTR) | secondo carta aeronautica 1:500 000 e Pubblicazione di informazioni aeronautiche |
 | E | – Al di fuori di G, D e C | secondo carta aeronautica 1:500 000 e Pubblicazione di informazioni aeronautiche |
 | F | Non utilizzata in Svizzera |  |
-| G | – Dal suolo fino a 600 m (2000 piedi) AGL[^42] | secondo carta aeronautica 1:500 000 e Pubblicazione di informazioni aeronautiche |
+| G | – Dal suolo fino a 600 m (2000 piedi) AGL[^43] | secondo carta aeronautica 1:500 000 e Pubblicazione di informazioni aeronautiche |
 
 Allegato 2
 
@@ -433,48 +433,49 @@ Allegato 2
 
 # Modifica di un altro atto normativo
 
-…[^43]
+...[^44]
 
 [^1]: RS 748.01
 [^2]: Regolamento di esecuzione (UE) n. 923/2012 della Commissione, del 26 settembre 2012, che stabilisce regole dell’aria comuni e disposizioni operative concernenti servizi e procedure della navigazione aerea e che modifica il regolamento di esecuzione (UE) n. 1035/2011 e i regolamenti (CE) n. 1265/2007, (CE) n. 1794/2006, (CE) n. 730/2006, (CE) n. 1033/2006 e (UE) n. 255/2010.
 [^3]: RS 0.748.127.192.68
 [^4]: RS 748.0
 [^5]: RS 748.941
-[^6]: SERA = Standardised European Rules of the Air (norme europee standardizzate sullo spazio aereo).
-[^7]: Introdotto dal n. I dell’O del DATEC del 24 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2177).
-[^8]: FIZ = Flight Information Zone
-[^9]: AFIS = Aerodrome Flight Information Service.
-[^10]: La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
-[^11]: Introdotto dal n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
-[^12]: Il modulo standard si trova nella Pubblicazione di informazioni aeronautiche. Quest’ultima può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
-[^13]: ICAO = International Civil Aviation Organisation (Organizzazione internazionale dell’aviazione civile).
-[^14]: ATC = Air Traffic Control (controllo del traffico aereo).
-[^15]: Il modulo per voli di distanza può essere richiesto all’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
-[^16]: La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
-[^17]: Abrogato dal n. I dell’O del DATEC del 13 set. 2017, con effetto 12 ott. 2017 (RU 2017 5067).
-[^18]: La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
-[^19]: Nuovo testo giusta n. I dell’O del DATEC del 10 ott. 2018, in vigore 1° gen. 2019 (RU 2018 3847).
-[^20]: Abrogato dal n. I dell’O del DATEC del 13 set. 2017, con effetto 12 ott. 2017 (RU 2017 5067).
-[^21]: IAS = Indicated Air Speed (velocità di volo indicata).
-[^22]: La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
-[^23]: Nuovo testo giusta n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
-[^24]: La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
-[^25]: CTR = Control Zone.
-[^26]: TMA = Terminal Control Area.
-[^27]: ATS = Air Traffic Service (servizi di traffico aereo).
-[^28]: Nuovo testo giusta n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
-[^29]: Introdotta dal n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
-[^30]: Nuovo testo giusta n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
+[^6]: La correzione dell’11 mar. 2021 concerne soltanto il testo francese (RU 2021 143).
+[^7]: SERA = Standardised European Rules of the Air (norme europee standardizzate sullo spazio aereo).
+[^8]: Introdotto dal n. I dell’O del DATEC del 24 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2177).
+[^9]: FIZ = Flight Information Zone
+[^10]: AFIS = Aerodrome Flight Information Service.
+[^11]: La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
+[^12]: Introdotto dal n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
+[^13]: Il modulo standard si trova nella Pubblicazione di informazioni aeronautiche. Quest’ultima può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
+[^14]: ICAO = International Civil Aviation Organisation (Organizzazione internazionale dell’aviazione civile).
+[^15]: ATC = Air Traffic Control (controllo del traffico aereo).
+[^16]: Il modulo per voli di distanza può essere richiesto all’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
+[^17]: La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
+[^18]: Abrogato dal n. I dell’O del DATEC del 13 set. 2017, con effetto 12 ott. 2017 (RU 2017 5067).
+[^19]: La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
+[^20]: Nuovo testo giusta n. I dell’O del DATEC del 10 ott. 2018, in vigore 1° gen. 2019 (RU 2018 3847).
+[^21]: Abrogato dal n. I dell’O del DATEC del 13 set. 2017, con effetto 12 ott. 2017 (RU 2017 5067).
+[^22]: IAS = Indicated Air Speed (velocità di volo indicata).
+[^23]: La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
+[^24]: Nuovo testo giusta n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
+[^25]: La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
+[^26]: CTR = Control Zone.
+[^27]: TMA = Terminal Control Area.
+[^28]: ATS = Air Traffic Service (servizi di traffico aereo).
+[^29]: Nuovo testo giusta n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
+[^30]: Introdotta dal n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
 [^31]: Nuovo testo giusta n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
 [^32]: Nuovo testo giusta n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
 [^33]: Nuovo testo giusta n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
-[^34]: Nuovo testo giusta n. I dell’O del DATEC del 10 ott. 2018, in vigore 1° gen. 2019 (RU 2018 3847).
-[^35]: Introdotto dal n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
-[^36]: La pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
-[^37]: Nuovo testo giusta n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
-[^38]: [RU 1981 1066, 1985 1908 n. II, 1989 560, 1992 548, 1993 1377 2354, 1994 3076 art. 22 n. 1, 1996 2802, 1997 905, 2001 511, 2006 4279 4701, 2008 639, 2011 1153]
-[^39]: FL = Flight Level (livello di volo).
-[^40]: La pubblicazione può essere richiesta, a pagamento, all’Ufficio federale di topografia, 3084 Wabern e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
-[^41]: La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
-[^42]: AGL = Above Ground Level (altezza sul livello del suolo)
-[^43]: La mod. può essere consultata alla RU 2015 1643.
+[^34]: Nuovo testo giusta n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
+[^35]: Nuovo testo giusta n. I dell’O del DATEC del 10 ott. 2018, in vigore 1° gen. 2019 (RU 2018 3847).
+[^36]: Introdotto dal n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
+[^37]: La pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
+[^38]: Nuovo testo giusta n. I dell’O del DATEC del 13 set. 2017, in vigore 12 ott. 2017 (RU 2017 5067).
+[^39]: [RU 1981 1066; 1985 1908 n. II; 1989 560; 1992 548; 1993 1377, 2354; 1994 3076 art. 22 n. 1; 1996 2802; 1997 905; 2001 511; 2006 4279, 4701; 2008 639; 2011 1153]
+[^40]: FL = Flight Level (livello di volo).
+[^41]: La pubblicazione può essere richiesta, a pagamento, all’Ufficio federale di topografia, 3084 Wabern e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
+[^42]: La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale dell’aviazione civile (UFAC), 3003 Berna.
+[^43]: AGL = Above Ground Level (altezza sul livello del suolo)
+[^44]: La mod. può essere consultata alla RU 2015 1643.
