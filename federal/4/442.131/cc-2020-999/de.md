@@ -4,8 +4,8 @@ sr: "442.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/999"
 title: "Verordnung des EDI vom 29. Oktober 2020 über das Förderungskonzept zum Programm «Jugend und Musik»"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/999/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-999-20210101-de-xml-1.xml"
+version: "2021-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/999/20210311/de/xml/fedlex-data-admin-ch-eli-cc-2020-999-20210311-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EDI<br>über das Förderungskonzept <br>zum Programm «Jugend und Musik»
 
-vom 29. Oktober 2020 (Stand am 1. Januar 2021)
+vom 29. Oktober 2020 (Stand am 11. März 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -141,7 +141,7 @@ Wer J+M-Kurse oder -Lager anbieten will (Trägerschaft), muss:
 - b. nach schweizerischem oder liechtensteinischem Recht konstituiert sein;
 - c. seinen Sitz in der Schweiz oder in Liechtenstein haben.
 
-<sup>2</sup> Musikschulen und Schulen können nur Beiträge für Kurse und Lager erhalten, die ausserhalb des ordentlichen Unterrichts stattfinden.
+<sup>2</sup> Musikschulen und Schulen können nur Beiträge für Kurse und Lager erhalten, die ausserhalb des ordentlichen Unterrichts stattfinden.[^2]
 
 ###### Art. 13 Teilnahme
 
@@ -193,11 +193,12 @@ Wer J+M-Kurse oder -Lager anbieten will (Trägerschaft), muss:
 
 ###### Art. 19 Übergangsbestimmung
 
-Für Gesuche, die vor Inkrafttreten dieser Verordnung eingereicht wurden, gilt die Verordnung des EDI vom 25. November 2015[^2] über das Förderungskonzept 2016–2020 zum Programm «jugend+musik».
+Für Gesuche, die vor Inkrafttreten dieser Verordnung eingereicht wurden, gilt die Verordnung des EDI vom 25. November 2015[^3] über das Förderungskonzept 2016–2020 zum Programm «jugend+musik».
 
 ###### Art. 20 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 
 [^1]: SR 442.1
-[^2]: [AS 2015 5631]
+[^2]: Die Berichtigung vom 11. März 2021 betrifft nur den französischen Text (AS 2021 141).
+[^3]: [AS 2015 5631]

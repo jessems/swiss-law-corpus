@@ -4,8 +4,8 @@ sr: "442.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/999"
 title: "Ordinanza del DFI del 29 ottobre 2020 concernente il regime di promozione in favore del programma Gioventù e Musica"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/999/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-999-20210101-it-xml-1.xml"
+version: "2021-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/999/20210311/it/xml/fedlex-data-admin-ch-eli-cc-2020-999-20210311-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFI<br>concernente il regime di promozione <br>in favore del programma Gioventù e Musica
 
-del 29 ottobre 2020 (Stato 1° gennaio 2021)
+del 29 ottobre 2020 (Stato 11 marzo 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -141,7 +141,7 @@ Chi intende proporre corsi o campi G+M (ente promotore) deve:
 - b. essere costituito secondo il diritto svizzero o del Liechtenstein;
 - c. avere la propria sede in Svizzera o nel Liechtenstein.
 
-<sup>2</sup> Le scuole di musica e le scuole possono ricevere contributi soltanto per corsi e campi che si tengono al di fuori del normale orario scolastico.
+<sup>2</sup> Le scuole di musica e le scuole possono ricevere contributi soltanto per corsi e campi che si tengono al di fuori del normale orario scolastico.[^2]
 
 ###### Art. 13 Partecipazione
 
@@ -193,11 +193,12 @@ Se le richieste degli enti promotori superano i mezzi finanziari disponibili, l�
 
 ###### Art. 19 Disposizione transitoria
 
-Alle richieste presentate prima dell’entrata in vigore della presente ordinanza si applica l’ordinanza del DFI del 25 novembre 2015<sup>[^2]</sup> concernente il regime di promozione 2016–2020 in favore del programma Gioventù e Musica.
+Alle richieste presentate prima dell’entrata in vigore della presente ordinanza si applica l’ordinanza del DFI del 25 novembre 2015<sup>[^3]</sup> concernente il regime di promozione 2016–2020 in favore del programma Gioventù e Musica.
 
 ###### Art. 20 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2021.
 
 [^1]: RS 442.1
-[^2]: [RU 2015 5631]
+[^2]: La correzione dell’11 mar. 2021 concerne soltanto il testo francese (RU 2021 141).
+[^3]: [RU 2015 5631]
