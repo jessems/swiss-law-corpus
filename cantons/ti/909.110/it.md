@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "909.110"
 title: "Decreto esecutivo concernente l’adozione di misure a favore dei casi di rigore ai sensi dell’ordinanza COVID-19 sui casi di rigore"
 lang: "it"
-version: "2021-03-05"
-source: "https://www.lexfind.ch/tolv/200498/it"
+version: "2021-03-12"
+source: "https://www.lexfind.ch/tolv/200580/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33311"
 format: "pdf"
 ---
@@ -78,7 +78,9 @@ Art. introdotto dal DE 3.3.2021; in vigore dal 5.3.2021 - BU 2021, 83.
 servizi di alloggio, limitatamente al turismo degli affari e alle strutture senza servizi di
 ristorazione;
 –
-organizzazione di convegni e fiere.
+organizzazione di convegni e fiere;
+–
+lavanderie.2
 2Per essere considerate casi di rigore ai sensi dell’art. 3 cpv. 1 lett. a del decreto legislativo, le
 imprese devono generare almeno il 66% della loro cifra d’affari annuale in relazione ai settori
 elencati al cpv. 1 o in relazione ai settori oggetto di chiusura.
@@ -87,7 +89,7 @@ corrispondono a un settore chiuso per ordine delle autorità a partire dal 1° n
 almeno 40 giorni e che dimostrano, in 12 mesi consecutivi tra gennaio 2020 e giugno 2021, d’aver
 perso nei settori chiusi almeno il 40% della cifra d’affari rispetto alla media degli anni 2018 e 2019,
 possono beneficiare dell’aiuto ai sensi dell’art. 3 lett. a del decreto legislativo limitatamente ai settori
-chiusi, a condizione che l’impresa non sia stata in grado di coprire i costi fissi dei settori chiusi.2
+chiusi, a condizione che l’impresa non sia stata in grado di coprire i costi fissi dei settori chiusi.3
 Chiusura per ordine dell’autorità
 (art. 3 cpv. 1 lett. b decreto legislativo)
 1Non è considerata chiusa per ordine dell’autorità l’impresa che prima di marzo 2020
@@ -132,20 +134,19 @@ con abilitazione dell’ASR che effettuerà le verifiche secondo le direttive em
 dell’economia;
 c) inoltrare la richiesta di contributo o di fideiussione tramite il sito internet dedicato.
 Entrata in vigore
-Art. 11
-Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra in
-vigore immediatamente.3
 2
 3
 
+Cpv. modificato dal DE 10.3.2021; in vigore dal 12.3.2021 - BU 2021, 87.
 Cpv. introdotto dal DE 3.3.2021; in vigore dal 5.3.2021 - BU 2021, 83.
-Entrata in vigore: 29 gennaio 2021 - BU 2021, 49.
 2
 
 909.110
-
+Art. 11
+Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra in
+vigore immediatamente.4
 Pubblicato nel BU 2021, 49.
-Allegato
+Allegato5
 (art. 6)
 Percentuale della cifra d’affari considerata per il sostegno e importo massimo
 Contributi a fondo perso
@@ -161,6 +162,10 @@ Agenzie di viaggio
 Trasporti terrestri non regolari
 Servizi di alloggio (turismo degli affari e
 strutture senza ristorazione)
+Lavanderie
+
+4
+5
 
 Fideiussione
 
@@ -228,4 +233,14 @@ in franchi
 
 750'000
 
+10
+
+450’000
+
+15
+
+650’000
+
+Entrata in vigore: 29 gennaio 2021 - BU 2021, 49.
+Allegato modificato dal DE 10.3.2021; in vigore dal 12.3.2021 - BU 2021, 87.
 3
