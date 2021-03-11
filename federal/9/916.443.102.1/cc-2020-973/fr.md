@@ -4,16 +4,16 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/973"
 title: "Ordonnance de l'OSAV instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2021-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/973/20210304/fr/xml/fedlex-data-admin-ch-eli-cc-2020-973-20210304-fr-xml-1.xml"
+version: "2021-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/973/20210312/fr/xml/fedlex-data-admin-ch-eli-cc-2020-973-20210312-fr-xml-1.xml"
 format: "akn"
 ---
 
 916.443.102.1
 
-Ordonnance de l’OSAV<br>instituant des mesures destinées à prévenir l’introduction de l’influenza aviaire présente dans certains États membres de l’Union européenne et en Irlande du Nord**[^1]**
+Ordonnance de l’OSAV<br>instituant des mesures destinées à prévenir l’introduction de l’influenza aviaire présente dans certains États membres de l’Union européenne et en Irlande du Nord[^1]
 
-du 15 décembre 2020 (Etat le 4 mars 2021)
+du 15 décembre 2020 (Etat le 12 mars 2021)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -60,7 +60,7 @@ Sont admises les importations d’œufs de fabrication qui:
 Sont admises les importations d’œufs à couver si:
 
 - a. ils sont destinés à la production de vaccins;
-- b.[^7] l’autorité compétente de l’État membre de l’Union européenne (UE) concerné ou l’autorité compétente d’Irlande du Nord a autorisé l’exportation selon les conditions prévues à l’art. 4 de la décision d’exécution (UE) 2020/1809[^8], et
+- b.[^7] l’autorité compétente de l’État membre de l’Union européenne (UE) concerné ou l’autorité compétente d’Irlande du Nord a autorisé l’exportation selon les conditions prévues à l’art. 4 de la décision d’exécution (UE) 2020/1809[^8], et que
 - c. le lot est accompagné d’un certificat sanitaire sur lequel doit figurer la mention suivante: «L’envoi satisfait aux conditions de police sanitaire fixées par la décision d’exécution (UE) 2020/1809 de la Commission».
 
 ###### Art. 6 Abrogation d’un autre acte
@@ -71,32 +71,34 @@ L’ordonnance de l’OSAV du 16 janvier 2020 instituant des mesures destinées 
 
 La présente ordonnance entre en vigueur le 17 décembre 2020.
 
-Annexe 1
+Annexe
 
 (art. 1 à 5)
 
-# 1 Zones de protection et zones de surveillance dans les États membres de l’UE concernés et en Irlande du Nord
+# États membres et zones concernés
+
+## 1 Zones de protection et zones de surveillance dans les États membres de l’UE concernés et en Irlande du Nord
 
 Les États membres de l’UE et d’autres zones concernés ainsi que les zones de protection et les zones de surveillance sont inscrits dans la décision d’exécution suivante:
 
 | Acte législatif de l’UE | Titre et date de publication du texte législatif et de l’acte modificateur |
 |---|---|
-| Décision d’exécution (UE) 2020/1809 | Décision d’exécution (UE) 2020/1809 de la Commission <br>du 30 novembre 2020 concernant certaines mesures de protection motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 402 du 1.12.2020, p. 144, modifiée en dernier lieu par la décision d’exécution (UE) 2021/335, JO L 66 du 25.2.2021, p. 5 |
+| Décision d’exécution (UE) 2020/1809 | Décision d’exécution (UE) 2020/1809 de la Commission du 30 novembre 2020 concernant certaines mesures de protection motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 402 du 1.12.2020, p. 144; modifiée en dernier lieu par la décision d’exécution (UE) 2021/396, JO L 78 du 5.3.2021, p. 1 |
 
 Dans son annexe, la décision d’exécution énumère les zones de protection et les zones de surveillance comme suit:
 
 - Partie A Zones de protection
 - Partie B Zones de surveillance
 
-# 2 États membres de l’UE et autres zones concernés
+## 2 États membres de l’UE et autres zones concernés
 
 Des zones de protection et des zones de surveillance ont été délimitées dans les États membres de l’UE suivants et les autres zones suivantes:
 
 Allemagne
 
-Belgique
-
 Bulgarie
+
+Danemark
 
 Estonie
 
@@ -104,17 +106,13 @@ Finlande
 
 France
 
-Hongrie
-
-Irlande du Nord
-
 Italie
+
+Pays-Bas
 
 Pologne
 
 Roumanie
-
-Slovaquie
 
 Suède
 
@@ -126,6 +124,6 @@ Tchéquie
 [^4]: Directive 2002/99/CE du Conseil du 16 décembre 2002 fixant les règles de police sanitaire régissant la production, la transformation, la distribution et l’introduction des produits d’origine animale destinés à la consommation humaine, JO L 18 du 23.1.2003, p. 11; modifiée en dernier lieu par la directive 2013/20/UE, JO L 158 du 10.6.2013, p. 234.
 [^5]: Directive 2005/94/CE du Conseil du 20 décembre 2005 concernant des mesures communautaires de lutte contre l’influenza aviaire et abrogeant la directive 92/40/CEE, JO L 10 du 14 janvier 2006, p. 16; modifiée en dernier lieu par la décision d’exécution (UE) 2018/662, JO L 110 du 30.4.2018, p. 134.
 [^6]: Voir note de bas de page relative à l’art. 3, al. 2, let. a.
-[^7]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 2 mars 2021, en vigueur depuis le 4 mars 2021 (RO 2021 127).
-[^8]: Décision d’exécution (UE) 2020/1809 de la Commission du 30 novembre 2020 concernant certaines mesures de protection motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 402 du 1.12.2020, p. 144, modifiée en dernier lieu par la décision d’exécution (UE) 2021/335, JO L 66 du 25.2.2021, p. 5
+[^7]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 10 mars 2021, en vigueur depuis le 12 mars 2021 (RO 2021 142).
+[^8]: Décision d’exécution (UE) 2020/1809 de la Commission du 30 novembre 2020 concernant certaines mesures de protection motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 402 du 1.12.2020, p. 144, modifiée en dernier lieu par la décision d’exécution (UE) 2021/396, JO L 78 du 5.3.2021, p. 1
 [^9]: [RO 2020 153 4929]
