@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "741.280"
 title: "Decreto esecutivo concernente le condizioni per l’ottenimento degli incentivi per l’acquisto di automobili totalmente elettriche e per l’installazione di stazioni di ricarica a domicilio e presso datori di lavoro"
 lang: "it"
-version: "2019-06-25"
-source: "https://www.lexfind.ch/tolv/132057/it"
+version: "2021-03-12"
+source: "https://www.lexfind.ch/tolv/200579/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23515"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ destinato a incentivare l’acquisto di veicoli elettrici e lo sviluppo dell’i
 elettrica domestica e sul posto di lavoro del 13 marzo 2019;
 – la legge cantonale sull’energia dell’8 febbraio 1994 (Len);
 – il Piano energetico cantonale, piano d’azione 2013, del 5 novembre 2014;
-– il Piano di risanamento dell’aria 2017 del 30 maggio 2018;
+– il Piano di risanamento dell’aria 2017 del 30 maggio 2018,
 decreta:
 Capitolo primo
 Generalità
@@ -100,9 +100,9 @@ nome per un periodo di almeno 6 mesi.
 dopo l’immatricolazione dell’automobile, allegando copia della licenza di circolazione e della fattura
 indicante l’avvenuto premio di 2’000 franchi sul prezzo ufficiale svizzero di listino ai sensi del cpv. 4.
 Stazioni di ricarica per automobili elettriche
-1Per l’installazione di una stazione di ricarica per automobili elettriche a domicilio o
+1Per l’installazione in Ticino di una stazione di ricarica per automobili elettriche a
 Art. 6
-presso datori di lavoro è concesso un incentivo forfettario di 500 franchi.
+domicilio o presso datori di lavoro è concesso un incentivo forfettario di 500 franchi.1
 2L’erogazione dell’incentivo di cui al cpv. 1 è subordinata alla disponibilità del credito quadro di cui
 all’art. 2.
 3L’incentivo di cui al cpv. 1 è concesso a datori di lavoro solo se la stazione di ricarica elettrica è
@@ -129,13 +129,14 @@ unicamente se sono rispettati i termini di cui all’art. 6 cpv. 8.
 Entrata in vigore
 1Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra
 Art. 8
-immediatamente in vigore.1
+immediatamente in vigore.2
 2Esso decade con l’esaurimento del credito.
-
 1
+2
 
 2
 
+Cpv. modificato dal DE 10.3.2021; in vigore dal 12.3.2021 - BU 2021, 88.
 Entrata in vigore: 25 giugno 2019 - BU 2019, 237.
 
 741.280
